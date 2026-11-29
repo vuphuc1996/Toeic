@@ -56,7 +56,7 @@ class AssessmentBankContractTests(unittest.TestCase):
     def test_current_all_bank_contracts_and_inventory(self):
         data = MODULE.build(ROOT)
         self.assertEqual(data["structuralErrors"], [])
-        self.assertEqual(len(data["policyFlags"]), 57)
+        self.assertEqual(len(data["policyFlags"]), 91)
         self.assertTrue(all("missing editorialStatus" in flag for flag in data["policyFlags"]))
         self.assertTrue(data["sourcesUnchanged"])
         self.assertEqual(data["totals"]["questions"], 847)
@@ -65,8 +65,8 @@ class AssessmentBankContractTests(unittest.TestCase):
         self.assertEqual(data["banks"]["separatePart5"]["questions"], 80)
         self.assertEqual(data["banks"]["grammar"]["questions"], 169)
         self.assertEqual(data["totals"]["approvedForMock"], 70)
-        self.assertEqual(data["totals"]["humanReviewRequired"], 595)
-        self.assertEqual(data["totals"]["practiceSupport"], 182)
+        self.assertEqual(data["totals"]["humanReviewRequired"], 608)
+        self.assertEqual(data["totals"]["practiceSupport"], 169)
         self.assertEqual(data["totals"]["blocked"], 0)
         self.assertEqual(data["duplicateChoiceIdCount"], 0)
 
@@ -174,7 +174,7 @@ class AssessmentBankContractTests(unittest.TestCase):
         self.assertTrue(summary["sourcesUnchanged"])
         self.assertEqual(summary["totals"]["questions"], 847)
         self.assertEqual(summary["structuralErrorCount"], 0)
-        self.assertEqual(summary["policyFlagCount"], 57)
+        self.assertEqual(summary["policyFlagCount"], 91)
 
 
 if __name__ == "__main__":

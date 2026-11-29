@@ -21,3 +21,6 @@ python -m unittest discover -s tools/tests -p 'test_assessment_bank_contracts.py
 This is a structural contract audit, not a semantic answer review, distractor validity study, or ETS certification. Reserve records remain in human review. Unknown editorial statuses are blocked rather than assumed approved. Missing editorial status is unclassified and routed to human review rather than assumed approved.
 
 The tool is read-only. It never writes vocabulary, passages, transcripts, question text, options, answer keys, choice IDs, editorial status, learner IndexedDB data, UI or deployment configuration.
+## Candidate snapshot at v2.95.86
+
+The current source snapshot contains 847 questions/exercises across the four audited banks. With fail-closed editorial-state handling, 70 Listening/Reading questions carry an approved editorial status, 608 records remain in human review (including 245 questions in units missing an editorial status, 283 reserve questions and the separate 80-question Part 5 practice bank), and 169 Grammar exercises remain practice support. There are 91 Listening/Reading units with missing editorial status. These are source-state counts, not a semantic correctness or Mock readiness certification.
