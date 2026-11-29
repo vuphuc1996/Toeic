@@ -16,7 +16,7 @@ SOURCE_FILES = {
     "part5": "data/practice/part5-sentence-completion.json",
     "grammar": "data/grammar/lessons.json",
 }
-APPROVED_STATUSES = {None, "", "approved-for-mock", "internal-editorial-reviewed"}
+APPROVED_STATUSES = {"approved-for-mock", "internal-editorial-reviewed"}
 RESERVE_STATUS = "reserve-pending-independent-review"
 
 
@@ -29,7 +29,7 @@ def status_bucket(item: dict[str, Any]) -> str:
     status = item.get("editorialStatus")
     if status in APPROVED_STATUSES:
         return "approved"
-    if status == RESERVE_STATUS:
+    if status == RESERVE_STATUS or status is None or status == "":
         return "human-review"
     return "blocked"
 
@@ -136,6 +136,10 @@ def audit_data(listening_items: object, reading_items: object, part5_bank: objec
             if bucket == "blocked":
                 policy_flags.append(
                     f"{name}/{unit_id}: unknown editorialStatus {item.get('editorialStatus')!r}; Mock eligibility blocked"
+                )
+            elif bucket == "human-review" and item.get("editorialStatus") in (None, ""):
+                policy_flags.append(
+                    f"{name}/{unit_id}: missing editorialStatus; treated as unclassified and excluded from Mock"
                 )
             for question_index, question in enumerate(questions, 1):
                 summary["questions"] += 1

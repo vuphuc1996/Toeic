@@ -56,15 +56,16 @@ class AssessmentBankContractTests(unittest.TestCase):
     def test_current_all_bank_contracts_and_inventory(self):
         data = MODULE.build(ROOT)
         self.assertEqual(data["structuralErrors"], [])
-        self.assertEqual(data["policyFlags"], [])
+        self.assertEqual(len(data["policyFlags"]), 57)
+        self.assertTrue(all("missing editorialStatus" in flag for flag in data["policyFlags"]))
         self.assertTrue(data["sourcesUnchanged"])
         self.assertEqual(data["totals"]["questions"], 847)
         self.assertEqual(data["banks"]["listening"]["questions"], 311)
         self.assertEqual(data["banks"]["reading"]["questions"], 287)
         self.assertEqual(data["banks"]["separatePart5"]["questions"], 80)
         self.assertEqual(data["banks"]["grammar"]["questions"], 169)
-        self.assertEqual(data["totals"]["approvedForMock"], 302)
-        self.assertEqual(data["totals"]["humanReviewRequired"], 363)
+        self.assertEqual(data["totals"]["approvedForMock"], 70)
+        self.assertEqual(data["totals"]["humanReviewRequired"], 595)
         self.assertEqual(data["totals"]["practiceSupport"], 182)
         self.assertEqual(data["totals"]["blocked"], 0)
         self.assertEqual(data["duplicateChoiceIdCount"], 0)
@@ -124,6 +125,16 @@ class AssessmentBankContractTests(unittest.TestCase):
         self.assertTrue(any("duplicate stable question id" in error for error in errors))
         self.assertTrue(any("option explanation must be non-empty" in error for error in errors))
 
+    def test_missing_editorial_status_is_unclassified_and_never_approved(self):
+        legacy = [{
+            "id": "legacy-unit", "part": "Part 1",
+            "questions": [question("legacy-q")],
+        }]
+        data = fixture(listening=legacy)
+        self.assertEqual(data["banks"]["listening"]["approvedForMock"], 0)
+        self.assertEqual(data["banks"]["listening"]["humanReviewRequired"], 1)
+        self.assertTrue(any("missing editorialStatus" in flag for flag in data["policyFlags"]))
+
     def test_reserve_and_unknown_editorial_statuses_are_never_approved(self):
         reserve = [{
             "id": "reserve-unit", "part": "Part 1",
@@ -163,7 +174,7 @@ class AssessmentBankContractTests(unittest.TestCase):
         self.assertTrue(summary["sourcesUnchanged"])
         self.assertEqual(summary["totals"]["questions"], 847)
         self.assertEqual(summary["structuralErrorCount"], 0)
-        self.assertEqual(summary["policyFlagCount"], 0)
+        self.assertEqual(summary["policyFlagCount"], 57)
 
 
 if __name__ == "__main__":
