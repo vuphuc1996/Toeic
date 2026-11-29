@@ -25,3 +25,6 @@ python -m unittest tools.tests.test_vocabulary_quality_dashboard
 ## Acceptance boundary
 
 This tooling batch is not a content release, production deployment, or evidence of TOEIC readiness. GitHub Actions must pass on the exact candidate HEAD before it can be accepted.
+## Current-release missing US IPA inventory
+
+The CI pipeline pins `cmudict==1.1.3`, rebuilds a release-keyed missing-US-IPA queue from every canonical vocabulary record, and renders matching JSON and Markdown reports. The inventory must cover every canonical record whose US IPA field is blank, including newly added vocabulary batches. CMUdict ARPABET candidates remain source evidence only: no candidate is converted into canonical IPA or automatically applied. Exact-headword misses and multiple pronunciations remain explicit human-review work. The report is an inventory and triage aid, not a pronunciation approval.

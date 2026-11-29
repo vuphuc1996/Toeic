@@ -160,8 +160,17 @@ jobs:
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_backfill_025.py' -v
       - name: Unit tests — major release quality audit / glossary metrics
         run: python -m unittest discover -s tools/tests -p 'test_major_release_quality_audit_025.py' -v
+      - name: Install pinned CMUdict source for IPA review inventory
+        run: python -m pip install --disable-pip-version-check cmudict==1.1.3
       - name: Unit tests — missing US IPA review queue
         run: python -m unittest discover -s tools/tests -p 'test_missing_ipa_review_queue.py' -v
+      - name: Unit tests — current-release canonical missing IPA inventory
+        run: python -m unittest discover -s tools/tests -p 'test_missing_ipa_current_inventory.py' -v
+      - name: Generate release-keyed missing US IPA review inventory (read-only)
+        run: |
+          VERSION=$(python -c "import json; print(json.load(open('data/manifest.json', encoding='utf-8'))['version'])")
+          python tools/build_missing_ipa_review_queue.py --output "docs/reports/MISSING_US_IPA_CMUdict_REVIEW_QUEUE_v${VERSION}.json"
+          python tools/render_missing_ipa_review_queue.py --input "docs/reports/MISSING_US_IPA_CMUdict_REVIEW_QUEUE_v${VERSION}.json" --output "docs/reports/MISSING_US_IPA_CMUdict_REVIEW_QUEUE_v${VERSION}.md"
       - name: Unit tests — missing US IPA Markdown review report
         run: python -m unittest discover -s tools/tests -p 'test_missing_ipa_markdown_report.py' -v
       - name: Unit tests — sync_version

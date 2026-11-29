@@ -15,6 +15,7 @@ def render(payload: dict) -> str:
     counts = payload.get('statusCounts', {})
     lines = [
         '# Missing US IPA — CMUdict Review Queue', '',
+        f"- Release snapshot: **v{payload.get('release', 'unversioned')}****",
         f"- Missing US IPA records: **{payload.get('canonicalMissingUsIpaCount', len(records))}**",
         f"- Source: **{payload.get('source', 'unspecified')}**",
         f"- Source package version: **{payload.get('sourcePackage', 'unknown')} {payload.get('sourcePackageVersion', 'unknown')}**",
