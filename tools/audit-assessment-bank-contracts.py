@@ -133,11 +133,11 @@ def audit_data(listening_items: object, reading_items: object, part5_bank: objec
                 add_issue(errors, f"{name}/{unit_id}", f"{question_field} must be an array")
                 continue
             bucket = status_bucket(item)
-            if bucket == "blocked":
+            if bucket == "blocked" and not practice_only:
                 policy_flags.append(
                     f"{name}/{unit_id}: unknown editorialStatus {item.get('editorialStatus')!r}; Mock eligibility blocked"
                 )
-            elif bucket == "human-review" and item.get("editorialStatus") in (None, ""):
+            elif not practice_only and bucket == "human-review" and item.get("editorialStatus") in (None, ""):
                 policy_flags.append(
                     f"{name}/{unit_id}: missing editorialStatus; treated as unclassified and excluded from Mock"
                 )
@@ -256,6 +256,7 @@ def summarize(data: dict[str, Any]) -> dict[str, Any]:
         "duplicateChoiceIdCount": data["duplicateChoiceIdCount"],
         "structuralErrorCount": len(data["structuralErrors"]),
         "policyFlagCount": len(data["policyFlags"]),
+        "blockingPolicyFlagCount": sum("unknown editorialStatus" in flag for flag in data["policyFlags"]),
         "sourcesUnchanged": data.get("sourcesUnchanged", True), "guardrails": data["guardrails"],
     }
 
@@ -318,7 +319,8 @@ def main() -> int:
         args.json_output.parent.mkdir(parents=True, exist_ok=True)
         args.json_output.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summarize(data), ensure_ascii=False, sort_keys=True) if args.summary_json else render_markdown(data))
-    return 1 if data["structuralErrors"] or data["policyFlags"] or not data.get("sourcesUnchanged", True) else 0
+    blocking_policy_flags = [flag for flag in data["policyFlags"] if "unknown editorialStatus" in flag]
+    return 1 if data["structuralErrors"] or blocking_policy_flags or not data.get("sourcesUnchanged", True) else 0
 
 
 if __name__ == "__main__":

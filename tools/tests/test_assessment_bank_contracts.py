@@ -175,6 +175,7 @@ class AssessmentBankContractTests(unittest.TestCase):
         self.assertEqual(summary["totals"]["questions"], 847)
         self.assertEqual(summary["structuralErrorCount"], 0)
         self.assertEqual(summary["policyFlagCount"], 91)
+        self.assertEqual(summary["blockingPolicyFlagCount"], 0)
 
 
 if __name__ == "__main__":
