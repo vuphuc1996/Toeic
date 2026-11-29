@@ -363,6 +363,10 @@ jobs:
         run: python -m unittest discover -s tools/tests -p 'test_seven_part_content_audit.py' -v
       - name: Audit 7-part TOEIC content & evidence quality
         run: python tools/audit-seven-part-content.py
+      - name: Unit tests — cross-bank assessment identity and answer-key contracts
+        run: python -m unittest discover -s tools/tests -p 'test_assessment_bank_contracts.py' -v
+      - name: Audit Listening/Reading/Practice/Grammar bank contracts (read-only)
+        run: python tools/audit-assessment-bank-contracts.py --summary-json
       - name: Generate 33-criterion learning-outcome evidence mapping
         run: python tools/audit-learning-outcome-evidence.py
       - name: Unit tests — Full-Mock readiness consolidation
