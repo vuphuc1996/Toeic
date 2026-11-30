@@ -32,3 +32,6 @@ The CI pipeline pins `cmudict==1.1.3`, rebuilds a release-keyed missing-US-IPA q
 ## POS/sense-aware IPA editorial triage
 
 The release-keyed CMUdict queue now exposes each canonical sense (index, POS, CEFR and Vietnamese meaning) beside its headword-level pronunciation candidates. This is a review join only: CMUdict does not identify the project's canonical sense or POS for each pronunciation. Each sense row is explicitly unassigned_to_sense and requires human confirmation against an independent pronunciation source. No IPA is converted or written into canonical records by this queue.
+
+
+The POS/sense summary also reports canonical POS and CEFR distributions, and the Markdown sense queue displays both Vietnamese meanings and English definitions. These fields are copied only from canonical source records to support editorial review; they do not assign pronunciation variants to a sense.

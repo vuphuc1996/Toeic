@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from collections import Counter
 from importlib.metadata import PackageNotFoundError, version as package_version
 from pathlib import Path
 from typing import Any
@@ -34,8 +35,10 @@ def build_sense_review(record: dict[str, Any]) -> list[dict[str, Any]]:
     return rows
 
 
-def summarize_sense_review(queue: list[dict[str, Any]]) -> dict[str, int]:
+def summarize_sense_review(queue: list[dict[str, Any]]) -> dict[str, Any]:
     sense_rows = [sense for row in queue for sense in row.get("sense_review", [])]
+    pos_counts = Counter(sense.get("pos") or "<missing>" for sense in sense_rows)
+    cefr_counts = Counter(sense.get("cefr_level") or "<missing>" for sense in sense_rows)
     return {
         "candidate_headwords": len(queue),
         "candidate_sense_rows": len(sense_rows),
@@ -46,6 +49,8 @@ def summarize_sense_review(queue: list[dict[str, Any]]) -> dict[str, int]:
             sense.get("candidate_association") == "unassigned_to_sense" for sense in sense_rows
         ),
         "sense_rows_requiring_human_review": sum(bool(sense.get("review_required")) for sense in sense_rows),
+        "pos_counts": dict(sorted(pos_counts.items())),
+        "cefr_counts": dict(sorted(cefr_counts.items())),
     }
 
 

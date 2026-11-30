@@ -50,6 +50,10 @@ def render(payload: dict) -> str:
         for key, label in labels:
             if key in sense_summary:
                 lines.append(f"| {label} | {sense_summary[key]} |")
+        for key, label in (("pos_counts", "POS distribution"), ("cefr_counts", "CEFR distribution")):
+            if key in sense_summary:
+                distribution = ", ".join(f"{name}: {count}" for name, count in sense_summary[key].items()) or "—"
+                lines.append(f"| {label} | {safe(distribution)} |")
 
     lines += [
         "", "## Candidate and review records", "",
@@ -67,21 +71,21 @@ def render(payload: dict) -> str:
         "", "## POS / sense-level editorial queue", "",
         "> The source pronunciation dictionary is headword-level. The ARPABET variants are deliberately not assigned to any POS or sense.",
         "",
-        "| Word | Canonical ID | Sense | POS | CEFR | Vietnamese sense | IPA association |",
-        "|---|---|---:|---|---|---|---|",
+        "| Word | Canonical ID | Sense | POS | CEFR | Vietnamese meaning | English definition | IPA association |",
+        "|---|---|---:|---|---|---|---|---|",
     ]
     for row in records:
         senses = row.get("sense_review", [])
         if not senses:
             lines.append(
-                f"| {safe(row.get('word'))} | {safe(row.get('id'))} | — | — | — | No valid canonical sense row | Unassigned |"
+                f"| {safe(row.get('word'))} | {safe(row.get('id'))} | — | — | — | No valid canonical sense row | — | Unassigned |"
             )
             continue
         for sense in senses:
             lines.append(
                 f"| {safe(row.get('word'))} | {safe(row.get('id'))} | {int(sense.get('sense_index', 0)) + 1} | "
                 f"{safe(sense.get('pos'))} | {safe(sense.get('cefr_level'))} | {safe(sense.get('meaning_vi'))} | "
-                f"{safe(sense.get('candidate_association', 'unassigned_to_sense'))} |"
+                f"{safe(sense.get('definition_en'))} | {safe(sense.get('candidate_association', 'unassigned_to_sense'))} |"
             )
 
     lines += [

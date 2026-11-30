@@ -69,6 +69,8 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         self.assertEqual(summary["unassigned_sense_rows"], summary["candidate_sense_rows"])
         self.assertEqual(summary["sense_rows_requiring_human_review"], summary["candidate_sense_rows"])
         self.assertLessEqual(summary["multi_sense_headwords"], summary["candidate_headwords"])
+        self.assertEqual(sum(summary["pos_counts"].values()), summary["candidate_sense_rows"])
+        self.assertEqual(sum(summary["cefr_counts"].values()), summary["candidate_sense_rows"])
 
     def test_queue_is_deterministically_sorted_and_counts_reconcile(self):
         keys = [(row["word"].casefold(), row["id"]) for row in self.queue]
