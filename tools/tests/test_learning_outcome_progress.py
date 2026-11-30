@@ -40,7 +40,7 @@ class LearningOutcomeProgressTests(unittest.TestCase):
         shell = json.loads(sw.split("const APP_SHELL = ", 1)[1].split(";", 1)[0])
         version = json.loads((ROOT / 'data/manifest.json').read_text(encoding='utf-8'))['version']
         for resources in (required, shell):
-            self.assertIn('./assets/js/learning-outcome-progress.js', resources)
+            self.assertNotIn('./assets/js/learning-outcome-progress.js', resources)
             self.assertIn(f'./assets/js/learning-outcome-progress.js?__release={version}', resources)
             self.assertIn('./data/learning-path/objective-criterion-map.json', resources)
 
