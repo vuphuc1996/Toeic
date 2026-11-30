@@ -66,6 +66,23 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn("refreshPracticeModeAvailability();", APP)
         self.assertIn("Ôn nhanh 5 phút", practice)
 
+    def test_primary_navigation_and_table_labels_use_sentence_case_vietnamese(self):
+        self.assertIn('<div class="nav-group-label">Học tập</div>', HTML)
+        self.assertIn('<div class="nav-group-label">Cài đặt</div>', HTML)
+        self.assertIn('<th>Từ vựng</th>', HTML)
+        self.assertIn('<th>Loại từ</th>', HTML)
+        self.assertNotIn('>HỌC TẬP</div>', HTML)
+        self.assertNotIn('>CẤU HÌNH</div>', HTML)
+        self.assertNotIn('>LEARNING OUTCOME TRACKER</', HTML)
+        self.assertNotIn('>VOCABULARY LIBRARY</', HTML)
+
+    def test_generated_vocabulary_editor_labels_use_sentence_case(self):
+        for label in ('Từ tiếng Anh *', 'Phiên âm IPA', 'Loại từ chính *',
+                      'Chủ đề (có thể chọn nhiều)', 'Nghĩa tiếng Việt *',
+                      'Giải thích tiếng Anh', 'Từ đồng nghĩa', 'Từ trái nghĩa',
+                      'Ví dụ tiếng Anh', 'Dịch ví dụ', 'Cụm từ thường đi cùng'):
+            self.assertIn(label, APP)
+
     def test_tts_settings_keep_simple_controls_visible_and_advanced_controls_collapsed(self):
         panel = HTML.split('<section class="panel settings-panel tts-settings-panel">', 1)[1].split('</section>', 1)[0]
         advanced = panel.split('<details class="tts-advanced">', 1)[1].split('</details>', 1)[0]
