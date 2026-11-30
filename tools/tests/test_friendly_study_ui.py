@@ -114,6 +114,12 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn(".ds-skeleton {", CSS)
         self.assertIn("@media (prefers-reduced-motion: reduce)", CSS)
 
+    def test_app_info_contains_release_identity_and_google_note_avoids_internal_parameter(self):
+        info = HTML.split('id="settings"', 1)[1]
+        self.assertIn("Phase 5 · v2.95.88 · GitHub-only", info)
+        self.assertNotIn("udm=50", HTML)
+        self.assertNotIn("Chế độ GitHub-only", HTML)
+
     def test_keyboard_focus_and_mobile_label_font_have_no_important_override(self):
         self.assertIn(".practice-mode-tile:focus-visible", CSS)
         self.assertIn(".practice-more-modes > summary:focus-visible", CSS)

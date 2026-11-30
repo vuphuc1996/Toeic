@@ -442,7 +442,7 @@
                   <button type="button" class="secondary-button" id="refreshSpeechVoices">Làm mới giọng đọc</button>
                   <button type="button" class="secondary-button" id="previewDefaultVoice">▶ Nghe thử giọng mặc định</button>
                 </div>
-                <div class="tts-settings-note"><strong>Nhịp đọc:</strong> Nhấn Nghe để đưa nội dung vào bộ phát ngay. Listening Part 1 giữ khoảng nghỉ 1,5 giây sau nhãn A–D trước khi đọc mô tả; luyện tập và thi thử dùng chung kịch bản.</div>
+                <div class="tts-settings-note"><strong>Nhịp đọc:</strong> Nhấn Nghe để đưa nội dung vào bộ phát ngay. Listening Part 1: nghỉ 1,5 giây rồi mới đọc mô tả sau nhãn A–D; luyện tập và thi thử dùng chung kịch bản.</div>
               </div>
             </details>
           </section>
@@ -453,7 +453,7 @@
         <details class="panel settings-info-panel">
           <summary><strong>Thông tin ứng dụng</strong><span>Giới thiệu về cách lưu trữ và vận hành</span></summary>
           <div class="settings-info-copy">
-            <p><strong>TOEIC Dictionary v2.95.88 · Phase 5</strong> chạy trên GitHub Pages, không cần tài khoản hoặc máy chủ riêng.</p>
+            <p><strong>TOEIC Dictionary · Phase 5 · v2.95.88 · GitHub-only</strong> chạy trên GitHub Pages, không cần tài khoản hoặc máy chủ riêng.</p>
             <p>Nội dung học được tải từ các tệp phát hành; tiến độ, lịch sử, cài đặt và từ vựng cá nhân được lưu trên thiết bị bằng IndexedDB. Service Worker lưu tài nguyên cốt lõi để hỗ trợ học ngoại tuyến sau lần tải đầu.</p>
           </div>
         </details>
@@ -471,10 +471,10 @@
             <div class="toolbar-actions"><button class="secondary-button" id="importButton"><svg class="ui-icon button-icon"><use href="#icon-upload"></use></svg> Import JSON / CSV</button><button class="secondary-button" id="exportCsvButton"><svg class="ui-icon button-icon"><use href="#icon-download"></use></svg> CSV</button><button class="primary-button" id="exportJsonButton"><svg class="ui-icon button-icon"><use href="#icon-download"></use></svg> Export JSON</button><input type="file" id="importFile" accept=".json,.csv,application/json,text/csv" hidden></div>
           </div>
           <div class="data-filter-row">
-            <label class="field"><span class="field-label">Nguồn DỮ LIỆU</span><select id="dataSourceFilter"><option value="all">Tất cả dữ liệu</option><option value="base">Từ vựng gốc (chỉ đọc)</option><option value="personal">Từ vựng cá nhân</option><option value="overrides">Bản cá nhân chỉnh từ gốc</option></select></label>
+            <label class="field"><span class="field-label">Nguồn dữ liệu</span><select id="dataSourceFilter"><option value="all">Tất cả dữ liệu</option><option value="base">Từ vựng gốc (chỉ đọc)</option><option value="personal">Từ vựng cá nhân</option><option value="overrides">Bản cá nhân chỉnh từ gốc</option></select></label>
             <label class="field"><span class="field-label">Lọc chữ cái</span><select id="dataLetterFilter"><option value="">Tất cả A–Z</option></select></label>
-            <label class="field"><span class="field-label">LỌC Chủ đề</span><select id="dataTopicFilter"><option value="">Tất cả chủ đề</option></select></label>
-            <label class="field"><span class="field-label">LỌC Loại từ</span><select id="dataPosFilter"><option value="">Tất cả loại từ</option><option value="n">Danh từ (n)</option><option value="v">Động từ (v)</option><option value="adj">Tính từ (adj)</option><option value="adv">Trạng từ (adv)</option><option value="prep">Giới từ (prep)</option><option value="conj">Liên từ (conj)</option><option value="pron">Đại từ (pron)</option></select></label>
+            <label class="field"><span class="field-label">Lọc chủ đề</span><select id="dataTopicFilter"><option value="">Tất cả chủ đề</option></select></label>
+            <label class="field"><span class="field-label">Lọc loại từ</span><select id="dataPosFilter"><option value="">Tất cả loại từ</option><option value="n">Danh từ (n)</option><option value="v">Động từ (v)</option><option value="adj">Tính từ (adj)</option><option value="adv">Trạng từ (adv)</option><option value="prep">Giới từ (prep)</option><option value="conj">Liên từ (conj)</option><option value="pron">Đại từ (pron)</option></select></label>
             <button class="secondary-button data-reset-button" id="resetDataFilters">Đặt lại bộ lọc</button>
           </div>
           <div class="results-bar"><span id="dataCount">—</span><span id="storageLabel">Từ vựng cá nhân được lưu riêng trên thiết bị</span></div>
@@ -589,7 +589,7 @@
       <div class="ai-oneway-intro"><span class="ai-oneway-badge"><svg class="ui-icon"><use href="#icon-sparkles"></use></svg></span><div><strong>Một yêu cầu phân tích duy nhất</strong><p>TOEIC đã tự chuẩn bị toàn bộ ngữ cảnh. Nhấn nút bên dưới để gửi trực tiếp truy vấn sang Google AI Mode. Trong TOEIC, bạn chỉ có thể đóng bảng này; không có ô nhập câu hỏi tiếp theo.</p></div></div>
       <div class="ai-oneway-context"><small>NỘI DUNG ĐANG PHÂN TÍCH</small><strong id="googleSearchSummary">Nội dung học tập hiện tại</strong><details><summary>Xem toàn bộ prompt sẽ gửi</summary><textarea id="googleSearchContext" readonly rows="12" aria-label="Prompt đã tạo tự động"></textarea></details></div>
       <button type="button" class="primary-button ai-oneway-run" id="runGoogleAIButton"><svg class="ui-icon button-icon"><use href="#icon-sparkles"></use></svg> Tra cứu và chạy Google AI Mode một lần</button>
-      <p class="google-search-note"><strong>Lưu ý:</strong> Google AI Mode là dịch vụ bên ngoài. Ứng dụng gửi nội dung qua truy vấn Google Search AI Mode (udm=50) và mở kết quả ở tab riêng. Google có thể thay đổi tham số này; trang Google có thể vẫn cung cấp tính năng hỏi tiếp mà TOEIC không kiểm soát được. Không có iframe/API riêng được Google cam kết cho việc nhúng AI Mode.</p>
+      <p class="google-search-note"><strong>Lưu ý:</strong> Google AI Mode là dịch vụ bên ngoài; nội dung bạn chọn sẽ được gửi qua Google Search và mở ở tab riêng. Google có thể thay đổi cách hoạt động của dịch vụ này.</p>
     </section>
   </div>
   <div class="install-invite-backdrop" id="installInviteBackdrop" hidden>
