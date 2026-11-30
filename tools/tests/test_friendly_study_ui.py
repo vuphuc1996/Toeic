@@ -52,6 +52,18 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn("./assets/css/friendly-study.css", SW)
         self.assertIn("friendly-study-v1", SW)
 
+    def test_tts_settings_keep_simple_controls_visible_and_advanced_controls_collapsed(self):
+        panel = HTML.split('<section class="panel settings-panel tts-settings-panel">', 1)[1].split('</section>', 1)[0]
+        advanced = panel.split('<details class="tts-advanced">', 1)[1].split('</details>', 1)[0]
+        for control in ('ttsDefaultGender', 'ttsAccent', 'ttsRate'):
+            self.assertIn(f'id="{control}"', panel)
+            self.assertNotIn(f'id="{control}"', advanced)
+        for control in ('ttsMaleVoice', 'ttsFemaleVoice', 'ttsPitch', 'ttsVolume',
+                        'ttsWordPause', 'ttsSentencePause', 'refreshSpeechVoices',
+                        'previewDefaultVoice'):
+            self.assertIn(f'id="{control}"', advanced)
+        self.assertIn('<summary><strong>Nâng cao</strong>', panel)
+
     def test_mobile_styles_use_shared_tokens_and_reduce_motion(self):
         self.assertIn(".skill-tile-grid", CSS)
         self.assertIn("@media (max-width: 640px)", CSS)
