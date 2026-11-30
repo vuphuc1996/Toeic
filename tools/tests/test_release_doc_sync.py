@@ -18,6 +18,24 @@ class ReleaseDocSyncTests(unittest.TestCase):
         cls.current_version = (ROOT / "docs/versions/CURRENT_VERSION.md").read_text(encoding="utf-8")
         cls.previous_version = (ROOT / "docs/versions/PREVIOUS_VERSION.md").read_text(encoding="utf-8")
         cls.master_status = (ROOT / "docs/MASTER_STATUS.md").read_text(encoding="utf-8")
+        cls.index_html = (ROOT / "index.html").read_text(encoding="utf-8")
+
+    def test_index_html_release_markers_match_manifest(self):
+        # Every 2.95.x release marker in the user-facing HTML must match the
+        # canonical manifest version, including the collapsed App Info panel.
+        versions = re.findall(r"(?<![0-9.])v?(2\\.95\\.\\d+)(?![0-9.])", self.index_html)
+        self.assertTrue(versions, "index.html must expose at least one 2.95.x release marker")
+        mismatches = sorted({version for version in versions if version != self.version})
+        self.assertEqual(
+            mismatches,
+            [],
+            f"index.html contains stale release markers; manifest={self.version}, found={mismatches}",
+        )
+        self.assertIn(
+            f"TOEIC Dictionary · Phase 5 · {self.version}",
+            self.index_html,
+            "App Info must display the canonical release version",
+        )
 
     def test_docs_readme_relative_report_and_doc_links_resolve(self):
         self.assertIn(f"- Current release: `{self.version}`.", self.docs_readme)
