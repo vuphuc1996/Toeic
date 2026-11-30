@@ -66,6 +66,16 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn("refreshPracticeModeAvailability();", APP)
         self.assertIn("Ôn nhanh 5 phút", practice)
 
+    def test_grammar_and_reading_filters_use_canonical_cefr_levels_without_data_rewrites(self):
+        self.assertIn("const cefrLevels=['A1','A2','B1','B2'];", APP)
+        self.assertIn("function itemMatchesCefrLevel(itemLevel,selectedLevel)", APP)
+        self.assertIn("itemMatchesCefrLevel(item.level,level)", APP)
+        self.assertIn("match(/[ABC][12]/g)", APP)
+        for level in ("A1", "A2", "B1", "B2"):
+            self.assertIn(f"'{level}'", APP)
+        self.assertNotIn("grammarLevels.map", APP)
+        self.assertNotIn("readingLevels.map", APP)
+
     def test_primary_navigation_and_table_labels_use_sentence_case_vietnamese(self):
         self.assertIn('<div class="nav-group-label">Học tập</div>', HTML)
         self.assertIn('<div class="nav-group-label">Cài đặt</div>', HTML)

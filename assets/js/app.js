@@ -582,14 +582,13 @@ function populateFilters(){
   const grammarCategories=[...new Set(state.grammarLessons.map(x=>x.category).filter(Boolean))].sort();
   const grammarPartFilter=$('#grammarPartFilter');if(grammarPartFilter)grammarPartFilter.innerHTML='<option value="">Tất cả Part</option>'+['Part 5','Part 6'].map(x=>`<option value="${x}">${x==='Part 5'?'Part 5 · Incomplete Sentences':'Part 6 · Text Completion'}</option>`).join('');
   $('#grammarCategoryFilter').innerHTML='<option value="">Tất cả nhóm</option>'+grammarCategories.map(x=>`<option value="${escapeHtml(x)}">${escapeHtml(x)}</option>`).join('');
-  const grammarLevels=[...new Set(state.grammarLessons.map(x=>x.level).filter(Boolean))].sort();
-  $('#grammarLevelFilter').innerHTML='<option value="">Tất cả cấp độ</option>'+grammarLevels.map(x=>`<option value="${escapeHtml(x)}">${escapeHtml(x)}</option>`).join('');
+  const cefrLevels=['A1','A2','B1','B2'];
+  $('#grammarLevelFilter').innerHTML='<option value="">Tất cả cấp độ</option>'+cefrLevels.map(x=>`<option value="${x}">${x}</option>`).join('');
   const readingParts=[...new Set(state.readings.map(x=>x.part).filter(Boolean))].sort();
   const readingPartFilter=$('#readingPartFilter');if(readingPartFilter)readingPartFilter.innerHTML='<option value="">Tất cả Part</option>'+readingParts.map(x=>`<option value="${escapeHtml(x)}">${escapeHtml(x)}</option>`).join('');
   const readingTopics=[...new Set(state.readings.map(x=>x.topic).filter(Boolean))].sort();
   $('#readingTopicFilter').innerHTML='<option value="">Tất cả chủ đề</option>'+readingTopics.map(x=>`<option value="${escapeHtml(x)}">${escapeHtml(x)}</option>`).join('');
-  const readingLevels=[...new Set(state.readings.map(x=>x.level).filter(Boolean))].sort();
-  $('#readingLevelFilter').innerHTML='<option value="">Tất cả cấp độ</option>'+readingLevels.map(x=>`<option value="${escapeHtml(x)}">${escapeHtml(x)}</option>`).join('');
+  $('#readingLevelFilter').innerHTML='<option value="">Tất cả cấp độ</option>'+cefrLevels.map(x=>`<option value="${x}">${x}</option>`).join('');
   const listeningLevels=[...new Set(state.listening.map(x=>x.level).filter(Boolean))].sort();
   $('#listeningLevelFilter').innerHTML='<option value="">Tất cả cấp độ</option>'+listeningLevels.map(x=>`<option value="${escapeHtml(x)}">${escapeHtml(x)}</option>`).join('');
 }
@@ -2698,11 +2697,16 @@ function answerFoundationQuestion(button){
 }
 
 
+function itemMatchesCefrLevel(itemLevel,selectedLevel){
+  if(!selectedLevel)return true;
+  const levels=String(itemLevel||'').toUpperCase().match(/[ABC][12]/g)||[];
+  return levels.includes(String(selectedLevel).toUpperCase());
+}
 function renderGrammarLibrary(){
   const q=normalizeText($('#grammarSearch').value), category=$('#grammarCategoryFilter').value, level=$('#grammarLevelFilter').value, part=$('#grammarPartFilter')?.value||'';
   const list=state.grammarLessons.filter(item=>{
     if(category&&item.category!==category)return false;
-    if(level&&item.level!==level)return false;
+    if(level&&!itemMatchesCefrLevel(item.level,level))return false;
     const parts=Array.isArray(item.parts)?item.parts:(item.partFocus?[item.partFocus]:[]);
     if(part&&!parts.includes(part))return false;
     return !q||normalizeText([item.title,item.category,item.summary,item.formula,item.explanation,parts.join(' ')].join(' ')).includes(q);
@@ -3112,7 +3116,7 @@ async function answerGrammarExercise(button){return stagePracticeBatchAnswer('gr
 
 function renderReadingLibrary(){
   const q=normalizeText($('#readingSearch').value),topic=$('#readingTopicFilter').value,level=$('#readingLevelFilter').value,part=$('#readingPartFilter')?.value||'';
-  const list=state.readings.filter(item=>{if(part&&item.part!==part)return false;if(topic&&item.topic!==topic)return false;if(level&&item.level!==level)return false;return !q||normalizeText([item.title,item.topic,item.level,item.passage,...(item.vocabulary||[]).map(x=>x.word)].join(' ')).includes(q);});
+  const list=state.readings.filter(item=>{if(part&&item.part!==part)return false;if(topic&&item.topic!==topic)return false;if(level&&!itemMatchesCefrLevel(item.level,level))return false;return !q||normalizeText([item.title,item.topic,item.level,item.passage,...(item.vocabulary||[]).map(x=>x.word)].join(' ')).includes(q);});
   $('#readingCount').textContent=`${list.length} / ${state.readings.length} bài đọc`;
   $('#readingCardList').innerHTML=list.map(item=>{const progress=ensurePracticeProgress(state.readingProgress[item.id]||{});const done=countAttemptedPracticeQuestions(progress,(item.questions||[]).length);const sourceText=item.passage||(item.documents||[]).map(doc=>doc.content||'').join(' ')||'';const preview=(sourceText||item.questions?.[0]?.question||'Bộ câu hỏi luyện TOEIC theo Part.').replace(/\s+/g,' ').slice(0,190);const wordCount=Number(item.wordCount)>0?Number(item.wordCount):sourceText.split(/\s+/).filter(Boolean).length;const wordMeta=item.part==='Part 5'?`${(item.questions||[]).length} câu luyện`:`${wordCount} từ`;return `<article class="learning-card reading-card"><div class="learning-card-top"><span class="learning-category">${escapeHtml(item.part||'Reading')} · ${escapeHtml(item.documentType||item.topic)}</span><span class="learning-level">${escapeHtml(item.level)}</span></div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(preview)}${preview.length>=190?'…':''}</p><div class="reading-card-meta"><span>${wordMeta}</span><span>${done}/${(item.questions||[]).length} câu đã làm</span></div><div class="learning-card-footer"><small>${escapeHtml(item.part||'Reading')} · TOEIC Practice</small><button class="secondary-button" data-reading-open="${escapeHtml(item.id)}">Đọc bài <span>→</span></button></div></article>`;}).join('');
   $('#readingEmpty').hidden=list.length>0;
