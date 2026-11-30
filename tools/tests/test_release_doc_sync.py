@@ -23,7 +23,7 @@ class ReleaseDocSyncTests(unittest.TestCase):
     def test_index_html_release_markers_match_manifest(self):
         # Every 2.95.x release marker in the user-facing HTML must match the
         # canonical manifest version, including the collapsed App Info panel.
-        versions = re.findall(r"(?<![0-9.])v?(2\\.95\\.\\d+)(?![0-9.])", self.index_html)
+        versions = re.findall(r"(?<![0-9.])v?(2\.95\.\d+)(?![0-9.])", self.index_html)
         self.assertTrue(versions, "index.html must expose at least one 2.95.x release marker")
         mismatches = sorted({version for version in versions if version != self.version})
         self.assertEqual(
