@@ -23,9 +23,10 @@ class PWAReadinessTests(unittest.TestCase):
         missing = [p for p in shell if p != "./" and not (ROOT / p.split("?", 1)[0].removeprefix("./")).is_file()]
         self.assertEqual(missing, [])
         self.assertIn("./data/listening/listening-library.json", required)
-        self.assertIn("./assets/js/mock-engine.js", required)
-        self.assertIn("./assets/js/practice-progress.js", required)
-        self.assertIn("./assets/js/sentence-completion.js", required)
+        version = self.manifest["version"]
+        self.assertIn(f"./assets/js/mock-engine.js?__release={version}", required)
+        self.assertIn(f"./assets/js/practice-progress.js?__release={version}", required)
+        self.assertIn(f"./assets/js/sentence-completion.js?__release={version}", required)
         self.assertIn("./data/practice/part5-sentence-completion.json", required)
         self.assertIn("./data/learning-path/foundation-reading-extended.json", required)
 
