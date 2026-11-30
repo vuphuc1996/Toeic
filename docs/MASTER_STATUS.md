@@ -1,21 +1,28 @@
-## Candidate release — v2.95.87 (2026-11-30)
+## Candidate release — v2.95.88 (2026-11-30)
 
-- **Validated application source HEAD:** `9a469e8b35fe50aac8c23a41640fb7d2741cd095` (`candidate`). GitHub Validate [run 46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) **PASS** (152/152 steps, 934 Python tests PASS). GitHub Pages [run 46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) built and deployed candidate SHA to `https://vuphuc1996.github.io/Toeic/` (classic Pages branch publishing configured to `candidate` in repository Settings).
+- **Starting candidate HEAD:** `98a26cacf67be75f28b424dc4756f097b0928c7a` (`candidate`). Latest CI-validated predecessor SHA (`v2.95.87`): `9a469e8b35fe50aac8c23a41640fb7d2741cd095` (GitHub Validate [run 46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430), Pages [run 46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087)).
 - **Production branch:** `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`.
 
 # TOEIC Dictionary — Master Status
 
-**Phiên bản mã nguồn đang kiểm kê:** v2.95.87
+**Phiên bản mã nguồn đang kiểm kê:** v2.95.88
 
-## Current release — v2.95.87
+## Current release — v2.95.88
 
+- **Phase 2 — Friendly Study Responsive & Visual QA (`assets/css/friendly-study.css`):** fixed horizontal overflow, toolbar clipping, and cramped mobile card grids across 15 viewports (`320px–1920px`), 3 zoom levels (`125%/150%/200%`), `large`/`xlarge` font scales, and `834x1194` portrait vs `1194x834` landscape navigation switching (`288/288` Playwright Chromium surface checks, `0` console/page/layout errors). Documented in `reports/RESPONSIVE_VISUAL_QA_v2.95.88.md` with 27 screenshots in `reports/qa_screenshots_v2.95.88/`.
+- **Phase 3 — Vocabulary Batch 031 Intake & P1 Remediation:** added **33** verified headwords in `data/vocabulary/batch-031.json` and letter JSONs (**1,281 → 1,314** headwords; US IPA blank = `1,149 / 1,314 = 87.44%`, `165` missing queued in `reports/MISSING_US_IPA_REVIEW_QUEUE_v2.95.88.md`) and extended `tools/baseline-ids.json` + `1281` migration profile. Remediated confirmed P1 `prospect-n` in `data/vocabulary/P.json` (`P1: 9 → 8`, `flaggedWords: 85 → 84`); `8` automated false positives kept untouched.
+- **Phase 4 — Guided Learning Pathway Stage B1–C1:** added `data/learning-path/b1-c1.json` (**30** lessons: `10 B1`, `10 B2`, `10 C1`, `90` recognition Qs, `30` application tasks) loaded alongside the untouched `23`-lesson `pre-a1-a1.json` foundation bank and precached in `sw.js`. Guided pathway stage presence rises **3/6 (50.0%) → 6/6 (100.0%)**, lifting the provisional weighted curriculum-build index from **77.16% → 84.88%**.
+- **Protected boundaries & acceptance gates:** Listening (**102** approved / **196** reserve / **13** practice-only / **311** raw; **12** Part 1 photos), Reading (**200** approved / **87** Part 7 reserve / **80** Separate Part 5), `32/33` instrumented criteria, and IndexedDB v1 storage remain untouched. Local verification & FullSource packaging PASS; remote `v2.95.88` CI/Pages deployment and physical-device QA remain **PENDING / UNVERIFIED**; `main` (`256ca21461e78a7685bed773ddd622a64050e33a`) stays **NOT ACCEPTED**.
+
+## Previous release — v2.95.87
+
+- **Exact-SHA hosted baseline:** `9a469e8b35fe50aac8c23a41640fb7d2741cd095` (`candidate`), Validate [run 46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) PASS (152/152 steps, 934 Python tests PASS), Pages [run 46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) PASS.
 - **Batch B1 — Vocabulary completeness audit:** fixed `tools/audit-vocabulary-record-completeness.py` so optional `headword.ipa_uk` (`ipaCoverage.uk`) does not trigger false `P3` reviewQueue entries (`P3 = 0`).
 - **Batch B2 — Source-confirmed US IPA backfill (Batch 030):** applied **47** Cambridge `cald4-us` US IPAs via `patches/v2.95.87/batch-001-us-ipa.json` and recorded provenance in `data/vocabulary/batch-030.json`. US IPA coverage advances **1,102 → 1,149 / 1,281** (**86.03% → 89.70%**); `P2` missing US IPA decreases **179 → 132** (`40` Batch 028 + `60` Batch 029 + `32` excluded pre-028 stay blank; see `reports/MISSING_US_IPA_REVIEW_QUEUE_v2.95.87.md`).
 - **Batch B3 — Read-only vocabulary editorial quality audit:** added `tools/audit-vocabulary-editorial-quality.py`, flagging **85/1,281** records (`P1=9, P2=29, P3=47`, read-only) for human review. Structured P1 human review worksheet generated in `reports/VOCABULARY_P1_HUMAN_REVIEW_WORKSHEET.md`.
 - **Batch C — Mock readiness & distractor hygiene:** reconciled `tools/audit-mock-readiness.py` Part 1 bottleneck prose to the current **12** Part 1 photos (`8` approved + `4` reserve); strengthened `tools/audit-distractors.py` (`check_question_integrity`) with non-empty explanation and choice-prefix hygiene checks without altering any answer key. Reconciled Listening reserve to **196** across all reports.
 - **Batch D — Criterion mapping guards:** factored `audit_mapping_data` in `tools/audit-objective-criterion-map.py`, added fail-closed Reading reserve rejection outside `reading-part-7-information-location`, and added negative tests rejecting duplicate tuples, empty `questionKey`, reserve misuse, and uninstrumented `listening-part-1-paraphrase-recognition` mapping (`1,163` links / `651` unique keys / `26/27` TOEIC / `32/33` total).
 - **Batches A, E, F — PWA/Doc/Package governance:** expanded `tools/tests/test_pwa_readiness.py`, added `tools/tests/test_release_doc_sync.py`, separated acceptance gates, synchronized version/cache markers to `v2.95.87`, generated `v2.95.87` audit reports, and verified FullSource ZIP + extracted replay.
-- **Acceptance gates:** `Source Release Accepted` = VERIFIED; `FullSource Package Accepted` = VERIFIED; `Candidate CI Verified` = PASS (Validate run 46348913430, 934 tests PASS); `Pages Deployment Verified` = DEPLOYED TO PUBLIC URL (Pages run 46348913087 to https://vuphuc1996.github.io/Toeic/); `Installed-PWA Offline Verified` = UNVERIFIED; `Production Deployment Accepted (main)` = NOT ACCEPTED.
 
 ## Previous release — v2.95.86
 

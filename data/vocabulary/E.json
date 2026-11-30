@@ -2950,6 +2950,111 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "ergonomic-adj",
+      "word": "ergonomic",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "công thái học, thiết kế tối ưu hóa tư thế",
+          "definition_en": "designed to maximize comfort, posture, and physical efficiency while minimizing workplace strain and fatigue",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The firm furnished the open-plan office with ergonomic chairs to help prevent employee repetitive strain injuries.",
+          "vi": "Công ty đã trang bị cho văn phòng mở các loại ghế công thái học để giúp phòng ngừa chấn thương do vận động lặp lại cho nhân viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "ergonomic chair",
+        "ergonomic keyboard",
+        "ergonomic assessment"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "eyewash-n",
+      "word": "eyewash",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "trạm rửa mắt khẩn cấp",
+          "definition_en": "a dedicated plumbing apparatus designed to flush corrosive chemicals or hazardous dust immediately from the eyes in an industrial emergency",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The safety inspector confirmed that the emergency eyewash station was unobstructed and fully operational.",
+          "vi": "Thanh tra an toàn đã xác nhận rằng trạm rửa mắt khẩn cấp không bị vật cản và hoạt động hoàn hảo.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "emergency eyewash station",
+        "eyewash unit",
+        "inspect the eyewash"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "excess-baggage-n",
+      "word": "excess baggage",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành lý quá cước, vượt trọng lượng quy định",
+          "definition_en": "passenger luggage that exceeds the airline's standard weight or piece allowances and incurs supplementary freight fees",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The international passenger paid a surcharge at the check-in desk for twenty kilograms of excess baggage.",
+          "vi": "Hành khách quốc tế đã trả một khoản phụ phí tại quầy làm thủ tục cho 20 kg hành lý quá cước.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "excess baggage fee",
+        "excess baggage charges",
+        "pay for excess baggage"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

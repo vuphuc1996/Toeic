@@ -653,6 +653,41 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "headhunter-n",
+      "word": "headhunter",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chuyên gia tuyển dụng nhân sự cấp cao",
+          "definition_en": "an executive search specialist or recruitment agency hired to find and attract qualified senior candidates for specialized positions",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The board retained a reputable headhunter to identify qualified candidates for the vacant chief executive officer role.",
+          "vi": "Hội đồng quản trị đã thuê một chuyên gia săn đầu người uy tín để tìm kiếm các ứng viên đạt chuẩn cho vị trí tổng giám đốc còn trống.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "executive headhunter",
+        "hire a headhunter",
+        "retain a headhunter"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

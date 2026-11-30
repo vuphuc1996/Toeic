@@ -191,7 +191,7 @@ def composite_sha_reversing_vocabulary_patch(paths, root: Path, patch_rel: str) 
     id_to_path = {}
     documents = {}
     later_addition_ids: set[str] = set()
-    for batch_name in ("batch-026.json", "batch-028.json", "batch-029.json"):
+    for batch_name in ("batch-026.json", "batch-028.json", "batch-029.json", "batch-031.json"):
         batch_path = root / "data/vocabulary" / batch_name
         if batch_path.exists():
             batch_data = json.loads(batch_path.read_text(encoding="utf-8"))
@@ -279,6 +279,16 @@ def composite_sha_reversing_vocabulary_patch(paths, root: Path, patch_rel: str) 
                 raise AssertionError(f"Word Family batch references missing canonical ID: {entry_id}")
             record["word_family"] = copy.deepcopy(entry.get("before", []))
             restored_word_family_ids.add(entry_id)
+    # Reverse v2.95.88 reviewed P1 editorial remediation on prospect-n before hashing historical state.
+    prospect_path = id_to_path.get("prospect-n")
+    if prospect_path is not None:
+        prospect_record = next((row for row in documents[prospect_path]["words"] if row.get("id") == "prospect-n"), None)
+        if prospect_record and prospect_record.get("examples") and prospect_record["examples"][0].get("en") == "The sales team contacted twelve promising prospects this week.":
+            prospect_record["examples"][0] = {
+                "en": "The sales team contacted twelve prospective clients this week.",
+                "vi": "Đội ngũ bán hàng đã liên hệ mười hai khách hàng tiềm năng trong tuần này.",
+                "sense_index": 0,
+            }
     # Reverse v2.95.87 US IPA backfill before v2.95.54 patch reversal if present.
     ipa_030_path = root / "patches/v2.95.87/batch-001-us-ipa.json"
     patch_ops = []

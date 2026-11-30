@@ -11,6 +11,7 @@ INDEX = (
     "<link rel=\"manifest\" href=\"./manifest.webmanifest?__release={v}\">\n"
     "<link rel=\"stylesheet\" href=\"./assets/css/app.css?__release={v}\">\n"
     "<link rel=\"stylesheet\" href=\"./assets/css/design-system.css?__release={v}\">\n"
+    "<link rel=\"stylesheet\" href=\"./assets/css/friendly-study.css?__release={v}\">\n"
     "<script type=\"module\" src=\"./assets/js/app.js?__release={v}\"></script>\n"
     "<title>TOEIC Dictionary v{v} – Flashcard Learning</title>\n"
     '<div class="sidebar-version">Phase 5 · v{v} · GitHub-only</div>\n'

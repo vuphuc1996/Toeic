@@ -74,10 +74,11 @@ class ReleaseDocSyncTests(unittest.TestCase):
         self.assertNotIn("Candidate CI Verified (`v2.95.87`) | **PENDING**", self.readme)
 
     def test_inventory_totals_consistency_across_docs(self):
-        # Vocabulary
-        self.assertIn("1,281", self.current_version)
+        # Vocabulary & Guided Pathway
+        self.assertIn("1,314", self.current_version)
         self.assertIn("1,149", self.current_version)
-        self.assertIn("132", self.current_version)
+        self.assertIn("165", self.current_version)
+        self.assertIn("6/6", self.current_version)
 
         # Listening
         self.assertIn("102", self.current_version)

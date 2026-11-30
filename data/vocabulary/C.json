@@ -6987,6 +6987,286 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "counteroffer-n",
+      "word": "counteroffer",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lời đề nghị đối ứng",
+          "definition_en": "an offer made in response to another offer during a negotiation, proposing alternative terms or pricing",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The vendor rejected our initial proposal and submitted a counteroffer with a five percent discount.",
+          "vi": "Nhà cung cấp đã từ chối đề xuất ban đầu của chúng tôi và đưa ra lời đề nghị đối ứng với mức chiết khấu 5%.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "submit a counteroffer",
+        "accept a counteroffer",
+        "reject a counteroffer"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "concessionaire-n",
+      "word": "concessionaire",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đơn vị được nhượng quyền kinh doanh",
+          "definition_en": "a person or commercial enterprise that has been granted the exclusive right to sell goods or provide services on another party's premises",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The airport authority selected a new food service concessionaire for the international terminal.",
+          "vi": "Cơ quan quản lý sân bay đã chọn một đơn vị nhượng quyền dịch vụ ăn uống mới cho nhà ga quốc tế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "airport concessionaire",
+        "concessionaire agreement",
+        "licensed concessionaire"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "cross-docking-n",
+      "word": "cross-docking",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "kỹ thuật phân phối chuyển tiếp không lưu kho",
+          "definition_en": "a logistics procedure where incoming cargo is directly transferred to outbound vehicles with little or no intermediate storage",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Implementing cross-docking at the central hub reduced inventory holding costs by twenty percent.",
+          "vi": "Việc triển khai chuyển tiếp không lưu kho tại trung tâm phân phối đã giảm 20% chi phí lưu kho.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "cross-docking facility",
+        "cross-docking operation",
+        "cross-docking warehouse"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "consignment-agreement-n",
+      "word": "consignment agreement",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thỏa thuận bán hàng ký gửi",
+          "definition_en": "a contractual agreement in which goods are placed in the custody of a vendor who pays the supplier only after items are sold",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Under the consignment agreement, the retailer returns any unsold merchandise at the end of the quarter.",
+          "vi": "Theo thỏa thuận bán hàng ký gửi, nhà bán lẻ sẽ trả lại bất kỳ hàng hóa nào chưa bán được vào cuối quý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sign a consignment agreement",
+        "consignment agreement terms",
+        "standard consignment agreement"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "chart-of-accounts-n",
+      "word": "chart of accounts",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hệ thống tài khoản kế toán",
+          "definition_en": "a structured index of all accounts used in an organization's general ledger to categorize financial transactions",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The auditor reviewed the corporate chart of accounts to ensure that travel expenses were categorized consistently.",
+          "vi": "Kiểm toán viên đã xem xét hệ thống tài khoản kế toán doanh nghiệp để đảm bảo các chi phí đi lại được phân loại nhất quán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "standard chart of accounts",
+        "update the chart of accounts",
+        "corporate chart of accounts"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "capital-expenditure-n",
+      "word": "capital expenditure",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chi phí đầu tư tài sản cố định (CapEx)",
+          "definition_en": "funds allocated by a corporation to purchase, upgrade, or maintain long-term physical assets such as facilities and machinery",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The board of directors approved a capital expenditure of five million dollars to automate the assembly line.",
+          "vi": "Hội đồng quản trị đã thông qua khoản chi phí đầu tư tài sản cố định 5 triệu đô la để tự động hóa dây chuyền lắp ráp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "approve capital expenditure",
+        "annual capital expenditure",
+        "capital expenditure budget"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "cancellation-fee-n",
+      "word": "cancellation fee",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phí hủy đặt chỗ hoặc dịch vụ",
+          "definition_en": "a penalty charge assessed when a customer terminates a scheduled travel booking, hotel reservation, or service agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TRAVEL",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Passengers who cancel their flight reservations within twenty-four hours of departure will be charged a cancellation fee.",
+          "vi": "Hành khách hủy đặt chỗ chuyến bay trong vòng 24 giờ trước giờ khởi hành sẽ phải chịu phí hủy dịch vụ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "incur a cancellation fee",
+        "waive the cancellation fee",
+        "charge a cancellation fee"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "courtesy-shuttle-n",
+      "word": "courtesy shuttle",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "xe buýt đưa đón miễn phí",
+          "definition_en": "a complimentary motor transit service provided by a hotel, airport, or conference venue for transport between designated destinations",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HOTEL",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Hotel guests can take the complimentary courtesy shuttle directly to the downtown convention center.",
+          "vi": "Khách lưu trú tại khách sạn có thể đi xe buýt đưa đón miễn phí thẳng đến trung tâm hội nghị trung tâm thành phố.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "airport courtesy shuttle",
+        "courtesy shuttle service",
+        "hotel courtesy shuttle"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

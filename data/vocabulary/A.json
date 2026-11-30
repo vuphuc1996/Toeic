@@ -5803,6 +5803,76 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "attrition-n",
+      "word": "attrition",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự hao hụt nhân sự tự nhiên",
+          "definition_en": "the gradual reduction in workforce numbers as employees resign or retire without being immediately replaced",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Management decided to reduce operational overhead through natural staff attrition rather than involuntary layoffs.",
+          "vi": "Ban quản lý đã quyết định giảm chi phí hoạt động thông qua sự hao hụt nhân sự tự nhiên thay vì sa thải bắt buộc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "staff attrition",
+        "attrition rate",
+        "natural attrition"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "asphyxiation-n",
+      "word": "asphyxiation",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự ngạt khí, thiếu dưỡng khí trong không gian kín",
+          "definition_en": "a life-threatening condition caused by severe deprivation of oxygen or excessive toxic gas concentration in an enclosed workspace",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Safety protocols require technicians entering confined storage tanks to wear breathing apparatus to prevent asphyxiation.",
+          "vi": "Các quy chuẩn an toàn yêu cầu kỹ thuật viên khi vào bể chứa kín phải đeo thiết bị thở để phòng ngừa sự ngạt khí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "risk of asphyxiation",
+        "prevent asphyxiation",
+        "asphyxiation hazard"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

@@ -47,6 +47,7 @@ MARKERS: tuple[Marker, ...] = (
     Marker("index.html application release meta", "index.html", (rf'<meta name="app-release" content="({SEMVER})">',)),
     Marker("index.html app CSS cache key", "index.html", (rf'href="\./assets/css/app\.css\?__release=({SEMVER})"',)),
     Marker("index.html design-system CSS cache key", "index.html", (rf'href="\./assets/css/design-system\.css\?__release=({SEMVER})"',)),
+    Marker("index.html friendly-study CSS cache key", "index.html", (rf'href="\./assets/css/friendly-study\.css\?__release=({SEMVER})"',)),
     Marker("index.html app module cache key", "index.html", (rf'src="\./assets/js/app\.js\?__release=({SEMVER})"',)),
     Marker("index.html manifest cache key", "index.html", (rf'href="\./manifest\.webmanifest\?__release=({SEMVER})"',)),
     Marker("index.html sidebar", "index.html", (rf'<div class="sidebar-version">Phase 5 · v({SEMVER}) · GitHub-only</div>',)),

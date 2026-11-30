@@ -49,7 +49,8 @@ def build():
     glossary_unflagged = glossary_records - glossary_audit["flagged_entries"]
 
     foundation = load("data/learning-path/pre-a1-a1.json")["lessons"]
-    stages = {str(x.get("level", "")).upper() for x in foundation}
+    b1_c1_lessons = load("data/learning-path/b1-c1.json")["lessons"]
+    stages = {str(x.get("level", "")).upper() for x in [*foundation, *b1_c1_lessons]}
     stage_order = plan["denominators"]["guided_pathway_stages"]
     stage_count = sum(1 for stage in stage_order if stage in stages)
 

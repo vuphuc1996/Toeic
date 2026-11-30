@@ -1343,6 +1343,41 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "waybill-n",
+      "word": "waybill",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vận đơn giao nhận hàng hóa",
+          "definition_en": "a formal document providing comprehensive details and shipping instructions relating to a consignment of goods",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The customs officer examined the air waybill to verify the sender and recipient addresses.",
+          "vi": "Nhân viên hải quan đã kiểm tra vận đơn hàng không để xác minh địa chỉ người gửi và người nhận.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "air waybill",
+        "sea waybill",
+        "inspect the waybill"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

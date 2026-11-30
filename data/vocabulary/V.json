@@ -1128,6 +1128,41 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "ventilation-system-n",
+      "word": "ventilation system",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hệ thống thông gió tòa nhà",
+          "definition_en": "mechanical equipment engineered to circulate fresh air and exhaust stale or contaminated air throughout an enclosed facility",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Building maintenance replaced the primary air filters in the central ventilation system to improve indoor air quality.",
+          "vi": "Bộ phận bảo trì tòa nhà đã thay thế các bộ lọc khí chính trong hệ thống thông gió trung tâm để cải thiện chất lượng không khí trong nhà.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "install a ventilation system",
+        "central ventilation system",
+        "inspect the ventilation system"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

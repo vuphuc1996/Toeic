@@ -71,7 +71,10 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
             self.assertTrue(row["url"] if "url" in row else row["sourceUrl"])
 
     def test_patch_operations_preserve_preconditions_and_id_sha(self):
-        actual_sha = hashlib.sha256("\n".join(sorted(self.records)).encode("utf-8")).hexdigest()
+        batch_031_ids = {row["id"] for row in read_json("data/vocabulary/batch-031.json")["words"]}
+        base_ids = set(self.records) - batch_031_ids
+        self.assertEqual(len(base_ids), 1281)
+        actual_sha = hashlib.sha256("\n".join(sorted(base_ids)).encode("utf-8")).hexdigest()
         self.assertEqual(self.patch["idSetSha256"], actual_sha)
         sources = {row["id"]: row for row in self.patch["sourceEvidence"]}
         guards = {row["id"]: row["word"] for row in self.patch["identityGuard"]}
@@ -94,7 +97,7 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
         self.assertEqual(len(excluded_ids), 32)
         for rid in excluded_ids:
             self.assertEqual((self.records[rid].get("phonetic") or {}).get("us", ""), "", rid)
-        for batch_rel, expected_count in (("data/vocabulary/batch-028.json", 40), ("data/vocabulary/batch-029.json", 60)):
+        for batch_rel, expected_count in (("data/vocabulary/batch-028.json", 40), ("data/vocabulary/batch-029.json", 60), ("data/vocabulary/batch-031.json", 33)):
             rows = read_json(batch_rel)["words"]
             self.assertEqual(len(rows), expected_count)
             for row in rows:
@@ -103,12 +106,11 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
     def test_us_ipa_coverage_and_remaining_blank_balance(self):
         populated = sum(1 for row in self.records.values() if (row.get("phonetic") or {}).get("us", "").strip())
         missing = len(self.records) - populated
-        self.assertEqual(len(self.records), 1281)
+        self.assertEqual(len(self.records), 1314)
         self.assertEqual(populated, 1149)
-        self.assertEqual(missing, 132)
+        self.assertEqual(missing, 165)
         ratio = populated / len(self.records)
-        self.assertAlmostEqual(ratio, 0.8969555, places=5)
-        self.assertEqual(f"{ratio * 100:.2f}%", "89.70%")
+        self.assertAlmostEqual(ratio, 1149 / 1314, places=5)
 
     def test_pos_formatting_regression_and_table_escaping(self):
         from tools.report_us_ipa_backfill import format_pos  # type: ignore

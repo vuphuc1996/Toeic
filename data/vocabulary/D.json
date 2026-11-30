@@ -3550,6 +3550,76 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "demurrage-n",
+      "word": "demurrage",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phí lưu tàu, phí lưu container quá hạn",
+          "definition_en": "a charge payable to a shipping company for detaining a freight ship or container beyond the agreed loading or unloading period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Port congestion caused significant delivery delays and resulted in unexpected demurrage fees.",
+          "vi": "Tình trạng tắc nghẽn cảng đã gây ra sự chậm trễ giao hàng đáng kể và phát sinh phí lưu tàu ngoài dự kiến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "demurrage fees",
+        "demurrage charges",
+        "incur demurrage"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "decontamination-n",
+      "word": "decontamination",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình khử nhiễm, làm sạch chất độc hại",
+          "definition_en": "the systematic process of neutralizing and removing chemical, biological, or radioactive contaminants from premises and equipment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The laboratory underwent thorough decontamination before researchers were permitted to re-enter the facility.",
+          "vi": "Phòng thí nghiệm đã trải qua quy trình khử nhiễm kỹ lưỡng trước khi các nhà nghiên cứu được phép quay trở lại cơ sở.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "decontamination procedure",
+        "decontamination station",
+        "thorough decontamination"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

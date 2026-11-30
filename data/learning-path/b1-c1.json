@@ -1,0 +1,2444 @@
+{
+  "schemaVersion": 1,
+  "track": "B1 → B2 → C1",
+  "title": "Lộ trình trung cấp và nâng cao từ B1 đến C1",
+  "description": "Lộ trình tiếp nối sau Pre-A1, A1 và A2, gồm 30 bài học qua ba chặng B1 (10 bài), B2 (10 bài) và C1 (10 bài) gắn với ngữ cảnh công việc và TOEIC; kết quả luyện tập chỉ mang tính tự kiểm tra cục bộ, không phải chứng nhận CEFR.",
+  "lessons": [
+    {
+      "id": "b1-workplace-routines",
+      "order": 1,
+      "title": "Mô tả quy trình và tần suất công việc hằng ngày",
+      "level": "B1",
+      "objective": "Trình bày các bước trong quy trình chuẩn (SOP) và mức độ thường xuyên bằng từ nối trình tự.",
+      "explanation": "Ở trình độ B1, khi giải thích quy trình làm việc lặp lại, ta dùng thì hiện tại đơn (present simple) kết hợp các từ nối trình tự (first, next, subsequently, finally) và trạng từ chỉ tần suất đặt trước động từ thường hoặc sau động từ to be.",
+      "focus": "First, staff log incoming parcels. · Our team conducts inventory checks weekly.",
+      "examples": [
+        {
+          "en": "First, the receptionist verifies the visitor badge before issuing a pass.",
+          "vi": "Đầu tiên, lễ tân kiểm tra thẻ khách trước khi cấp thẻ ra vào."
+        },
+        {
+          "en": "The warehouse team is usually required to submit stock logs by 5 p.m.",
+          "vi": "Nhóm kho hàng thường được yêu cầu nộp nhật ký tồn kho trước 5 giờ chiều."
+        }
+      ],
+      "tip": "Trạng từ tần suất (always, usually, rarely) đứng sau 'be' nhưng đứng trước động từ thường.",
+      "question": "Choose the correct routine statement: “The quality team ___ the equipment every Friday.”",
+      "choices": [
+        "inspects",
+        "inspecting",
+        "inspected",
+        "is inspect"
+      ],
+      "answerIndex": 0,
+      "rationale": "Quy trình lặp lại mỗi thứ Sáu dùng hiện tại đơn ngôi thứ ba số ít 'inspects'.",
+      "questionBank": [
+        {
+          "id": "b1-workplace-routines::q1",
+          "question": "Choose the correct routine statement: “The quality team ___ the equipment every Friday.”",
+          "choices": [
+            "inspects",
+            "inspecting",
+            "inspected",
+            "is inspect"
+          ],
+          "answerIndex": 0,
+          "rationale": "Quy trình lặp lại mỗi thứ Sáu dùng hiện tại đơn ngôi thứ ba số ít 'inspects'."
+        },
+        {
+          "id": "b1-workplace-routines::q2",
+          "question": "Complete the sequence: “___, verify the purchase order; then, sign the receipt.”",
+          "choices": [
+            "Finally",
+            "First",
+            "Therefore",
+            "Although"
+          ],
+          "answerIndex": 1,
+          "rationale": "Từ 'First' mở đầu trình tự các bước trước 'then'."
+        },
+        {
+          "id": "b1-workplace-routines::q3",
+          "question": "Where does 'usually' belong? “Weekly reports ___ submitted on Monday morning.”",
+          "choices": [
+            "usually are",
+            "be usually",
+            "are usually",
+            "are submit usually"
+          ],
+          "answerIndex": 2,
+          "rationale": "Trạng từ tần suất 'usually' đứng sau trợ động từ/động từ to be 'are'."
+        }
+      ],
+      "applicationTask": {
+        "id": "b1-workplace-routines::apply1",
+        "prompt": "You are writing an onboarding checklist for a new warehouse assistant. Which line is clearest?",
+        "choices": [
+          "First, scan every incoming box and record its serial number.",
+          "First, scanning every incoming box to recorded serial number.",
+          "Usually scan box first, yesterday we did.",
+          "Every box are scan before log."
+        ],
+        "answerIndex": 0,
+        "rationale": "Câu mệnh lệnh bắt đầu bằng 'First, + động từ nguyên mẫu' giúp hướng dẫn quy trình rõ ràng.",
+        "focus": "Sequence routine workplace steps cleanly in an SOP.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b1-scheduling-meetings",
+      "order": 2,
+      "title": "Sắp xếp, điều chỉnh và xác nhận lịch họp",
+      "level": "B1",
+      "objective": "Thương lượng giờ họp, thông báo dời lịch và xác nhận lại thông tin thời gian chính xác.",
+      "explanation": "Khi bàn về lịch trình đã ấn định hoặc đề nghị đổi giờ họp, dùng thì hiện tại tiếp diễn cho kế hoạch cá nhân, thì hiện tại đơn cho lịch cố định, và các cụm như reschedule for, move forward/back, confirm availability.",
+      "focus": "Can we reschedule the briefing for Thursday? · The budget review starts at 10 a.m.",
+      "examples": [
+        {
+          "en": "We are moving the client briefing back to 3 p.m. on Tuesday.",
+          "vi": "Chúng tôi đang dời buổi họp ngắn với khách hàng lùi lại sang 3 giờ chiều thứ Ba."
+        },
+        {
+          "en": "Could you confirm your availability for a 30-minute call tomorrow?",
+          "vi": "Bạn vui lòng xác nhận lịch trống cho cuộc gọi 30 phút vào ngày mai được không?"
+        }
+      ],
+      "tip": "Dùng 'reschedule [event] for [new time]' để nêu thời điểm mới và 'on + ngày/thứ', 'at + giờ'.",
+      "question": "Choose the correct preposition: “Let's reschedule the supplier call ___ Thursday morning.”",
+      "choices": [
+        "at",
+        "in",
+        "from",
+        "for"
+      ],
+      "answerIndex": 3,
+      "rationale": "Cấu trúc chuẩn là 'reschedule something for + thời điểm mới'.",
+      "questionBank": [
+        {
+          "id": "b1-scheduling-meetings::q1",
+          "question": "Choose the correct preposition: “Let's reschedule the supplier call ___ Thursday morning.”",
+          "choices": [
+            "at",
+            "in",
+            "from",
+            "for"
+          ],
+          "answerIndex": 3,
+          "rationale": "Cấu trúc chuẩn là 'reschedule something for + thời điểm mới'."
+        },
+        {
+          "id": "b1-scheduling-meetings::q2",
+          "question": "Which sentence asks politely to change a meeting time?",
+          "choices": [
+            "Would 2 p.m. work better for everyone?",
+            "Change the meeting now.",
+            "The meeting was moved next week ago.",
+            "I am busy never on Friday."
+          ],
+          "answerIndex": 0,
+          "rationale": "'Would [time] work better for everyone?' là cách đề nghị đổi lịch lịch sự trong môi trường công sở."
+        },
+        {
+          "id": "b1-scheduling-meetings::q3",
+          "question": "Complete the email line: “The quarterly planning session ___ at 9:30 a.m. in Room B.”",
+          "choices": [
+            "begin",
+            "begins",
+            "beginning",
+            "are beginning"
+          ],
+          "answerIndex": 1,
+          "rationale": "Lịch trình cố định của cuộc họp chia hiện tại đơn ngôi thứ ba số ít 'begins'."
+        }
+      ],
+      "applicationTask": {
+        "id": "b1-scheduling-meetings::apply1",
+        "prompt": "A client cannot attend the 10 a.m. session and asks for an afternoon slot. Which reply confirms the change?",
+        "choices": [
+          "We rescheduled the session in yesterday afternoon.",
+          "We have rescheduled the session for 2:30 p.m. today; please let me know if that suits you.",
+          "The session is postpone at 2:30 p.m. to confirm.",
+          "You must join at 10 a.m. because schedule."
+        ],
+        "answerIndex": 1,
+        "rationale": "Dùng 'rescheduled ... for 2:30 p.m.' và hỏi lại xác nhận rất tự nhiên và chính xác.",
+        "focus": "Confirm a rescheduled meeting with clear time details.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b1-customer-support",
+      "order": 3,
+      "title": "Tiếp nhận phản hồi và đề xuất hướng xử lý cho khách hàng",
+      "level": "B1",
+      "objective": "Làm rõ sự cố khách hàng gặp phải, xin lỗi chuyên nghiệp và nêu bước xử lý tiếp theo.",
+      "explanation": "Trong email chăm sóc khách hàng, ta kết hợp câu xin lỗi lịch sự (We apologize for the inconvenience), mô tả hành động đang kiểm tra (look into the issue) và đề xuất giải pháp cụ thể (issue a full refund / ship a replacement).",
+      "focus": "We are currently looking into your order. · We will ship a replacement right away.",
+      "examples": [
+        {
+          "en": "Thank you for bringing this billing error to our attention.",
+          "vi": "Cảm ơn quý khách đã thông báo lỗi thanh toán này cho chúng tôi."
+        },
+        {
+          "en": "We can either issue a full refund or dispatch a replacement unit today.",
+          "vi": "Chúng tôi có thể hoàn tiền toàn bộ hoặc gửi thiết bị thay thế ngay hôm nay."
+        }
+      ],
+      "tip": "Dùng 'apologize for + N/V-ing' (xin lỗi vì điều gì) và 'look into + N' (xem xét, kiểm tra vấn đề).",
+      "question": "Complete the apology: “We apologize ___ the delay in delivering your shipment.”",
+      "choices": [
+        "about",
+        "to",
+        "for",
+        "with"
+      ],
+      "answerIndex": 2,
+      "rationale": "Cụm cố định là 'apologize for something'.",
+      "questionBank": [
+        {
+          "id": "b1-customer-support::q1",
+          "question": "Complete the apology: “We apologize ___ the delay in delivering your shipment.”",
+          "choices": [
+            "about",
+            "to",
+            "for",
+            "with"
+          ],
+          "answerIndex": 2,
+          "rationale": "Cụm cố định là 'apologize for something'."
+        },
+        {
+          "id": "b1-customer-support::q2",
+          "question": "Which verb phrase means 'investigate a customer's complaint'?",
+          "choices": [
+            "give up",
+            "turn down",
+            "put off",
+            "look into"
+          ],
+          "answerIndex": 3,
+          "rationale": "'look into' nghĩa là xem xét, điều tra một vấn đề."
+        },
+        {
+          "id": "b1-customer-support::q3",
+          "question": "Which sentence offers a clear next step to a dissatisfied buyer?",
+          "choices": [
+            "We have arranged a replacement at no additional charge.",
+            "Why did you buy the wrong item?",
+            "The warehouse never makes mistakes.",
+            "Please wait forever for an answer."
+          ],
+          "answerIndex": 0,
+          "rationale": "Nêu rõ giải pháp cụ thể 'arranged a replacement at no additional charge' thể hiện hỗ trợ chuyên nghiệp."
+        }
+      ],
+      "applicationTask": {
+        "id": "b1-customer-support::apply1",
+        "prompt": "A customer received a damaged monitor and wants an urgent solution. Select the best support response.",
+        "choices": [
+          "We are sorry to the monitor and will ship next month maybe.",
+          "Your monitor is broken, so please fix it yourself.",
+          "We apologize for the damaged unit and will dispatch a replacement today via express courier.",
+          "Thank you for damage; refund is impossible."
+        ],
+        "answerIndex": 2,
+        "rationale": "Câu trả lời xin lỗi đúng cấu trúc và đưa ra phương án thay thế kịp thời.",
+        "focus": "Acknowledge a service issue and propose a clear next step.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b1-comparing-quotations",
+      "order": 4,
+      "title": "So sánh báo giá và đề xuất phương án mua sắm",
+      "level": "B1",
+      "objective": "Đối chiếu chi phí, thời gian giao hàng và độ tin cậy giữa các nhà cung cấp.",
+      "explanation": "Để so sánh báo giá trong TOEIC, sử dụng so sánh hơn (more cost-effective than, faster than), so sánh bằng (as reliable as) và các từ bổ trợ mức độ (significantly, slightly, much) trước tính từ so sánh.",
+      "focus": "Vendor B is slightly more expensive than Vendor A, but much faster.",
+      "examples": [
+        {
+          "en": "Although Supplier B charges slightly more, their delivery schedule is far more reliable.",
+          "vi": "Mặc dù Nhà cung cấp B tính phí cao hơn một chút, lịch giao hàng của họ đáng tin cậy hơn nhiều."
+        },
+        {
+          "en": "Option A is not as flexible as Option B regarding urgent orders.",
+          "vi": "Phương án A không linh hoạt bằng Phương án B đối với các đơn hàng khẩn."
+        }
+      ],
+      "tip": "Không dùng 'more' cùng với đuôi '-er' (tránh *more faster*); dùng 'much/far/slightly' để nhấn mạnh.",
+      "question": "Choose the correct comparative form: “The local supplier's quote is ___ than last year's rate.”",
+      "choices": [
+        "more lower",
+        "significantly lower",
+        "lowest",
+        "as lower"
+      ],
+      "answerIndex": 1,
+      "rationale": "Tính từ ngắn 'lower' không đi với 'more', nhưng có thể bổ nghĩa bằng 'significantly'.",
+      "questionBank": [
+        {
+          "id": "b1-comparing-quotations::q1",
+          "question": "Choose the correct comparative form: “The local supplier's quote is ___ than last year's rate.”",
+          "choices": [
+            "more lower",
+            "significantly lower",
+            "lowest",
+            "as lower"
+          ],
+          "answerIndex": 1,
+          "rationale": "Tính từ ngắn 'lower' không đi với 'more', nhưng có thể bổ nghĩa bằng 'significantly'."
+        },
+        {
+          "id": "b1-comparing-quotations::q2",
+          "question": "Complete the comparison: “Printer Model X is just as ___ as Model Y.”",
+          "choices": [
+            "economically",
+            "more economical",
+            "economical",
+            "economy"
+          ],
+          "answerIndex": 2,
+          "rationale": "Cấu trúc so sánh bằng 'as + tính từ nguyên mẫu + as' cần tính từ 'economical'."
+        },
+        {
+          "id": "b1-comparing-quotations::q3",
+          "question": "Which sentence makes a balanced purchasing recommendation?",
+          "choices": [
+            "Vendor A is expensive than B.",
+            "Vendor B is the most cheapest and bestest.",
+            "We buy Vendor B without check price.",
+            "We recommend Vendor B because their warranty covers three full years."
+          ],
+          "answerIndex": 3,
+          "rationale": "Nêu đề xuất kèm lý do cụ thể (bảo hành 3 năm) đúng chuẩn văn phong mua sắm."
+        }
+      ],
+      "applicationTask": {
+        "id": "b1-comparing-quotations::apply1",
+        "prompt": "Your manager asks why you prefer Vendor C despite a 4% higher price. Which rationale is best?",
+        "choices": [
+          "We like Vendor C more better.",
+          "Vendor C is more expensive and also slower than everyone.",
+          "Vendor C is as cheaper as Vendor A.",
+          "Vendor C is slightly costlier, yet their two-day delivery avoids costly production delays."
+        ],
+        "answerIndex": 3,
+        "rationale": "Câu dùng đúng cấu trúc nhượng bộ và so sánh ('slightly costlier') kèm lợi ích rõ ràng.",
+        "focus": "Compare supplier quotes and justify a recommendation.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b1-business-travel",
+      "order": 5,
+      "title": "Thay đổi đặt chỗ và xử lý sự cố công tác",
+      "level": "B1",
+      "objective": "Thông báo thay đổi lịch bay/khách sạn, nêu lý do bằng cụm giới từ và yêu cầu xác nhận.",
+      "explanation": "Khi giao tiếp về đi lại công tác, chú ý phân biệt due to / because of + danh từ với because + mệnh đề, cùng các từ vựng TOEIC quen thuộc như itinerary, boarding pass, complimentary upgrade, cancellation fee.",
+      "focus": "The flight was delayed due to severe weather. · Please update my hotel reservation.",
+      "examples": [
+        {
+          "en": "Due to an unexpected schedule change, I need to move my return flight to Friday evening.",
+          "vi": "Do thay đổi lịch trình ngoài dự kiến, tôi cần dời chuyến bay khứ hồi sang tối thứ Sáu."
+        },
+        {
+          "en": "Could you confirm whether changing the hotel check-in date incurs a penalty?",
+          "vi": "Bạn có thể xác nhận giúp việc đổi ngày nhận phòng khách sạn có phát sinh phí phạt không?"
+        }
+      ],
+      "tip": "Sau 'due to' hoặc 'because of' luôn là cụm danh từ; chỉ dùng 'because' trước một mệnh đề S + V.",
+      "question": "Choose the correct connector: “The train was canceled ___ a signal failure.”",
+      "choices": [
+        "due to",
+        "because",
+        "although",
+        "since"
+      ],
+      "answerIndex": 0,
+      "rationale": "'a signal failure' là cụm danh từ nên cần giới từ kép 'due to'.",
+      "questionBank": [
+        {
+          "id": "b1-business-travel::q1",
+          "question": "Choose the correct connector: “The train was canceled ___ a signal failure.”",
+          "choices": [
+            "due to",
+            "because",
+            "although",
+            "since"
+          ],
+          "answerIndex": 0,
+          "rationale": "'a signal failure' là cụm danh từ nên cần giới từ kép 'due to'."
+        },
+        {
+          "id": "b1-business-travel::q2",
+          "question": "Which phrase asks about extra charges when modifying a booking?",
+          "choices": [
+            "Give me free ticket immediately.",
+            "Is there a fee for changing my departure date?",
+            "Where is my luggage never?",
+            "The hotel cost very much fee."
+          ],
+          "answerIndex": 1,
+          "rationale": "'Is there a fee for + V-ing?' là mẫu câu hỏi phí thay đổi đặt chỗ chuẩn xác."
+        },
+        {
+          "id": "b1-business-travel::q3",
+          "question": "What does 'itinerary' refer to in business travel?",
+          "choices": [
+            "A factory safety helmet",
+            "A receipt for office stationery",
+            "A detailed plan or schedule of a trip",
+            "A payroll tax deduction"
+          ],
+          "answerIndex": 2,
+          "rationale": "'Itinerary' là lịch trình chi tiết của chuyến đi công tác."
+        }
+      ],
+      "applicationTask": {
+        "id": "b1-business-travel::apply1",
+        "prompt": "Your conference ended early and you want an earlier return flight. Which message to the travel desk is appropriate?",
+        "choices": [
+          "Since the conference finished ahead of schedule, could you check availability on the 4 p.m. flight?",
+          "Because the conference finished early, so give me 4 p.m. flight.",
+          "Due to the conference finished early, change my flight.",
+          "I want fly home earlier without confirm."
+        ],
+        "answerIndex": 0,
+        "rationale": "Dùng 'Since + mệnh đề' đúng ngữ pháp và yêu cầu kiểm tra chỗ lịch sự.",
+        "focus": "Request a travel itinerary modification politely and clearly.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b1-operations-safety",
+      "order": 6,
+      "title": "Mô tả quy trình vận hành và yêu cầu an toàn lao động",
+      "level": "B1",
+      "objective": "Diễn đạt nghĩa vụ bắt buộc, điều cấm và hướng dẫn bảo hộ trong nhà xưởng/văn phòng.",
+      "explanation": "Để diễn đạt quy định bắt buộc trong vận hành, dùng must / have to / be required to + V nguyên mẫu; để diễn đạt điều bị cấm, dùng must not / are prohibited from + V-ing (phân biệt với don't have to = không cần thiết).",
+      "focus": "Visitors must wear safety goggles. · Staff are not required to bring personal tools.",
+      "examples": [
+        {
+          "en": "All technicians are required to wear protective gloves in the assembly zone.",
+          "vi": "Mọi kỹ thuật viên đều bắt buộc phải đeo găng tay bảo hộ trong khu vực lắp ráp."
+        },
+        {
+          "en": "Unauthorized personnel must not enter the chemical storage room.",
+          "vi": "Người không có thẩm quyền không được phép bước vào phòng chứa hóa chất."
+        }
+      ],
+      "tip": "Nhớ sự khác biệt: 'must not' = bị cấm; 'don't have to' = không bắt buộc (tùy chọn).",
+      "question": "Choose the correct modal meaning 'prohibited': “Employees ___ smoke anywhere near the fuel tanks.”",
+      "choices": [
+        "don't have to",
+        "needn't",
+        "might not",
+        "must not"
+      ],
+      "answerIndex": 3,
+      "rationale": "'must not' diễn đạt sự nghiêm cấm tuyệt đối vì an toàn.",
+      "questionBank": [
+        {
+          "id": "b1-operations-safety::q1",
+          "question": "Choose the correct modal meaning 'prohibited': “Employees ___ smoke anywhere near the fuel tanks.”",
+          "choices": [
+            "don't have to",
+            "needn't",
+            "might not",
+            "must not"
+          ],
+          "answerIndex": 3,
+          "rationale": "'must not' diễn đạt sự nghiêm cấm tuyệt đối vì an toàn."
+        },
+        {
+          "id": "b1-operations-safety::q2",
+          "question": "Complete the safety notice: “Contractors are ___ to sign in at the security desk.”",
+          "choices": [
+            "required",
+            "requiring",
+            "require",
+            "requires"
+          ],
+          "answerIndex": 0,
+          "rationale": "Cấu trúc bị động 'are required to + V' dùng cho quy định chính thức."
+        },
+        {
+          "id": "b1-operations-safety::q3",
+          "question": "What does 'You don't have to print the manual' mean?",
+          "choices": [
+            "Printing is forbidden",
+            "Printing is optional, not necessary",
+            "You must print two copies",
+            "You are fined if you print"
+          ],
+          "answerIndex": 1,
+          "rationale": "'don't have to' nghĩa là không cần thiết, không bắt buộc."
+        }
+      ],
+      "applicationTask": {
+        "id": "b1-operations-safety::apply1",
+        "prompt": "Write a clear safety rule for loading-dock staff operating forklifts.",
+        "choices": [
+          "Operators don't have to stop at blind corners if busy.",
+          "Operators must sound the horn before entering any blind corner.",
+          "Operators are prohibited to wear seatbelts.",
+          "Operators must wearing helmets always."
+        ],
+        "answerIndex": 1,
+        "rationale": "'must + động từ nguyên mẫu' diễn đạt quy tắc an toàn bắt buộc chính xác.",
+        "focus": "State mandatory workplace safety rules accurately.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b1-reporting-trends",
+      "order": 7,
+      "title": "Tóm tắt xu hướng số liệu và chi tiết minh họa",
+      "level": "B1",
+      "objective": "Phân biệt thì quá khứ đơn và hiện tại hoàn thành khi báo cáo biến động doanh số, chi phí.",
+      "explanation": "Khi mô tả số liệu có mốc thời gian đã kết thúc (in Q1, last year), dùng thì quá khứ đơn. Khi xu hướng kéo dài tới hiện tại (since January, over the past quarter), dùng hiện tại hoàn thành. Phân biệt increase by (tăng thêm bao nhiêu) và increase to (tăng lên mức nào).",
+      "focus": "Online sales rose by 12% last quarter. · Costs have remained steady since March.",
+      "examples": [
+        {
+          "en": "Revenue rose by 15% in the third quarter following the software launch.",
+          "vi": "Doanh thu đã tăng thêm 15% trong quý 3 sau khi ra mắt phần mềm."
+        },
+        {
+          "en": "Customer retention has improved steadily since we introduced live chat support.",
+          "vi": "Tỷ lệ giữ chân khách hàng đã cải thiện đều đặn từ khi chúng tôi triển khai hỗ trợ trò chuyện trực tuyến."
+        }
+      ],
+      "tip": "Giới từ sau 'increase/rise/drop': 'by' chỉ mức chênh lệch (+15%), 'to' chỉ mốc kết quả cuối (to $2M).",
+      "question": "Choose the correct tense: “Operating expenses ___ by 8% in 2025.”",
+      "choices": [
+        "have fallen",
+        "fall",
+        "fell",
+        "will falling"
+      ],
+      "answerIndex": 2,
+      "rationale": "Mốc thời gian đã kết thúc 'in 2025' đòi hỏi thì quá khứ đơn 'fell'.",
+      "questionBank": [
+        {
+          "id": "b1-reporting-trends::q1",
+          "question": "Choose the correct tense: “Operating expenses ___ by 8% in 2025.”",
+          "choices": [
+            "have fallen",
+            "fall",
+            "fell",
+            "will falling"
+          ],
+          "answerIndex": 2,
+          "rationale": "Mốc thời gian đã kết thúc 'in 2025' đòi hỏi thì quá khứ đơn 'fell'."
+        },
+        {
+          "id": "b1-reporting-trends::q2",
+          "question": "Choose the correct preposition: “Monthly output increased from 4,000 units ___ 4,800 units.”",
+          "choices": [
+            "by",
+            "at",
+            "with",
+            "to"
+          ],
+          "answerIndex": 3,
+          "rationale": "Cặp giới từ chỉ điểm đầu và điểm cuối là 'from ... to ...'."
+        },
+        {
+          "id": "b1-reporting-trends::q3",
+          "question": "Complete the update: “Support ticket volume ___ stable since April.”",
+          "choices": [
+            "has remained",
+            "remained",
+            "remains yesterday",
+            "is remain"
+          ],
+          "answerIndex": 0,
+          "rationale": "Có 'since April' kéo dài tới hiện tại nên dùng hiện tại hoàn thành 'has remained'."
+        }
+      ],
+      "applicationTask": {
+        "id": "b1-reporting-trends::apply1",
+        "prompt": "Summarize a chart showing support response times dropping from 24 hours to 6 hours since June.",
+        "choices": [
+          "Average response times drops to 6 hours since June.",
+          "Average response times dropped by 6 hours since June.",
+          "Average response times have dropped from 24 hours to 6 hours since June.",
+          "Average response times have fell from 24 hours by 6 hours."
+        ],
+        "answerIndex": 2,
+        "rationale": "Thì hiện tại hoàn thành đi với 'since June' và cặp 'from ... to ...' mô tả chính xác mức giảm.",
+        "focus": "Report numerical trends accurately with tense and prepositions.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b1-recruitment-experience",
+      "order": 8,
+      "title": "Mô tả kinh nghiệm làm việc và phản hồi phỏng vấn",
+      "level": "B1",
+      "objective": "Trình bày quá trình công tác, trách nhiệm chính và thành tựu bằng thì và giới từ phù hợp.",
+      "explanation": "Trong CV và phỏng vấn, dùng hiện tại hoàn thành cho vị trí đang đảm nhiệm (have worked here for five years / since 2021) và quá khứ đơn cho công việc cũ. Cụm 'responsible for + V-ing/N' hoặc 'in charge of + V-ing/N' dùng để nêu trách nhiệm.",
+      "focus": "I have managed vendor accounts for four years. · I was responsible for training new hires.",
+      "examples": [
+        {
+          "en": "I have coordinated regional logistics for three years at my current firm.",
+          "vi": "Tôi đã điều phối hậu cần khu vực được ba năm tại công ty hiện tại."
+        },
+        {
+          "en": "In my previous role, I was responsible for auditing monthly expense claims.",
+          "vi": "Ở vị trí trước đây, tôi chịu trách nhiệm kiểm tra các yêu cầu thanh toán chi phí hằng tháng."
+        }
+      ],
+      "tip": "'For + khoảng thời gian' (for 3 years), còn 'since + mốc thời gian' (since 2023). Sau giới từ 'for/of' dùng V-ing.",
+      "question": "Choose the correct phrase: “She has led the QA team ___ 2022.”",
+      "choices": [
+        "for",
+        "since",
+        "during",
+        "from"
+      ],
+      "answerIndex": 1,
+      "rationale": "2022 là mốc thời gian bắt đầu nên dùng 'since' với thì hiện tại hoàn thành.",
+      "questionBank": [
+        {
+          "id": "b1-recruitment-experience::q1",
+          "question": "Choose the correct phrase: “She has led the QA team ___ 2022.”",
+          "choices": [
+            "for",
+            "since",
+            "during",
+            "from"
+          ],
+          "answerIndex": 1,
+          "rationale": "2022 là mốc thời gian bắt đầu nên dùng 'since' với thì hiện tại hoàn thành."
+        },
+        {
+          "id": "b1-recruitment-experience::q2",
+          "question": "Complete the sentence: “As team lead, he is responsible for ___ weekly schedules.”",
+          "choices": [
+            "prepare",
+            "prepared",
+            "preparing",
+            "to prepare"
+          ],
+          "answerIndex": 2,
+          "rationale": "Sau giới từ 'for' trong 'responsible for' phải dùng danh động từ V-ing ('preparing')."
+        },
+        {
+          "id": "b1-recruitment-experience::q3",
+          "question": "Which interview answer describes a completed past role accurately?",
+          "choices": [
+            "I responsible for inventory in 2020.",
+            "Before Acme, I have work as analyst since two years.",
+            "I am working there from 2019 to 2020.",
+            "Before joining Acme, I worked as an inventory analyst for two years."
+          ],
+          "answerIndex": 3,
+          "rationale": "Công việc đã kết thúc trước khi sang công ty mới chia quá khứ đơn ('worked') và 'for two years'."
+        }
+      ],
+      "applicationTask": {
+        "id": "b1-recruitment-experience::apply1",
+        "prompt": "An interviewer asks about your main duty in your current role. Select the clearest B1 response.",
+        "choices": [
+          "My duty is work with clients for yesterday.",
+          "I am charge for onboard corporate clients since two years.",
+          "I was responsible to onboarding clients now.",
+          "I have been in charge of onboarding corporate clients and tracking renewal dates."
+        ],
+        "answerIndex": 3,
+        "rationale": "Cấu trúc 'have been in charge of + V-ing' diễn đạt đúng nhiệm vụ hiện tại.",
+        "focus": "Describe job responsibilities and tenure clearly.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b1-finance-invoices",
+      "order": 9,
+      "title": "Giải thích chênh lệch hóa đơn, thanh toán và chi phí",
+      "level": "B1",
+      "objective": "Trình bày nguyên nhân, đối chiếu số tiền và nêu hướng điều chỉnh hóa đơn/chi phí.",
+      "explanation": "Khi xử lý sai lệch tài chính hoặc hóa đơn, sử dụng liên từ chỉ nguyên nhân – kết quả (as a result, consequently, therefore) và cấu trúc chỉ sự tương phản (however, while) để giải thích ngắn gọn, khách quan.",
+      "focus": "Two items were billed twice; therefore, we have issued a credit note.",
+      "examples": [
+        {
+          "en": "An outdated tax rate was applied to the invoice; as a result, the total was overstated.",
+          "vi": "Thuế suất cũ đã được áp dụng cho hóa đơn; kết quả là tổng số tiền bị tính cao hơn thực tế."
+        },
+        {
+          "en": "Please review the attached breakdown and let us know if any discrepancies remain.",
+          "vi": "Vui lòng xem bảng kê chi tiết đính kèm và cho chúng tôi biết nếu vẫn còn chênh lệch nào."
+        }
+      ],
+      "tip": "'Therefore' và 'as a result' thường đứng đầu mệnh đề mới (sau dấu chấm phẩy hoặc dấu chấm) và có dấu phẩy theo sau.",
+      "question": "Choose the correct connector: “The discount code expired yesterday; ___, the system charged the standard fee.”",
+      "choices": [
+        "therefore",
+        "although",
+        "despite",
+        "unless"
+      ],
+      "answerIndex": 0,
+      "rationale": "Mệnh đề sau nêu kết quả trực tiếp của việc mã giảm giá hết hạn nên dùng 'therefore'.",
+      "questionBank": [
+        {
+          "id": "b1-finance-invoices::q1",
+          "question": "Choose the correct connector: “The discount code expired yesterday; ___, the system charged the standard fee.”",
+          "choices": [
+            "therefore",
+            "although",
+            "despite",
+            "unless"
+          ],
+          "answerIndex": 0,
+          "rationale": "Mệnh đề sau nêu kết quả trực tiếp của việc mã giảm giá hết hạn nên dùng 'therefore'."
+        },
+        {
+          "id": "b1-finance-invoices::q2",
+          "question": "What does 'discrepancy' mean on a financial statement?",
+          "choices": [
+            "An automatic bonus payment",
+            "An unexpected difference between two figures that should match",
+            "A signed delivery receipt",
+            "A bank holiday notice"
+          ],
+          "answerIndex": 1,
+          "rationale": "'Discrepancy' chỉ sự chênh lệch hoặc không khớp giữa hai số liệu cần đối chiếu."
+        },
+        {
+          "id": "b1-finance-invoices::q3",
+          "question": "Complete the finance note: “___ the duplicate charge, we will refund $120 by Friday.”",
+          "choices": [
+            "Because",
+            "In spite",
+            "Because of",
+            "Result in"
+          ],
+          "answerIndex": 2,
+          "rationale": "'the duplicate charge' là cụm danh từ nên cần 'Because of'."
+        }
+      ],
+      "applicationTask": {
+        "id": "b1-finance-invoices::apply1",
+        "prompt": "A vendor invoice includes a shipping charge that was supposed to be waived. Write the clearest clarification.",
+        "choices": [
+          "According to our contract, shipping is complimentary over $500; therefore, please adjust the invoice.",
+          "Shipping is free, because adjust the invoice now.",
+          "Therefore our contract, shipping is error.",
+          "Although shipping is free, so please pay $50."
+        ],
+        "answerIndex": 0,
+        "rationale": "Nêu căn cứ hợp đồng trước, nối với 'therefore, please adjust...' rất mạch lạc.",
+        "focus": "Explain an invoice discrepancy objectively and request adjustment.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b1-digital-troubleshooting",
+      "order": 10,
+      "title": "Hướng dẫn công cụ số và khắc phục sự cố thường gặp",
+      "level": "B1",
+      "objective": "Đưa ra hướng dẫn từng bước và phương án dự phòng bằng câu điều kiện loại 0 và loại 1.",
+      "explanation": "Khi hướng dẫn sử dụng phần mềm hoặc xử lý lỗi kỹ thuật phổ biến, ta dùng câu điều kiện loại 0 (If + S + V hiện tại, V mệnh lệnh/hiện tại) cho quy tắc chung và câu điều kiện loại 1 (If + S + V hiện tại, S + will/can + V) cho tình huống cụ thể.",
+      "focus": "If the page freezes, clear your browser cache. · If the issue persists, IT will reset your token.",
+      "examples": [
+        {
+          "en": "If you forget your password, click the reset link on the sign-in screen.",
+          "vi": "Nếu bạn quên mật khẩu, hãy nhấp vào liên kết đặt lại trên màn hình đăng nhập."
+        },
+        {
+          "en": "If restarting the router does not restore access, our help desk will assign a technician.",
+          "vi": "Nếu việc khởi động lại bộ định tuyến không khôi phục kết nối, bộ phận hỗ trợ sẽ cử kỹ thuật viên."
+        }
+      ],
+      "tip": "Trong mệnh đề 'If' của câu điều kiện loại 0 và 1, không dùng 'will' (nói *If it persists*, không nói *If it will persist*).",
+      "question": "Choose the correct conditional clause: “If the error code ___ again, take a screenshot for IT.”",
+      "choices": [
+        "will appear",
+        "appearing",
+        "appeared",
+        "appears"
+      ],
+      "answerIndex": 3,
+      "rationale": "Mệnh đề điều kiện loại 0/1 chia hiện tại đơn ('appears'), không dùng 'will'.",
+      "questionBank": [
+        {
+          "id": "b1-digital-troubleshooting::q1",
+          "question": "Choose the correct conditional clause: “If the error code ___ again, take a screenshot for IT.”",
+          "choices": [
+            "will appear",
+            "appearing",
+            "appeared",
+            "appears"
+          ],
+          "answerIndex": 3,
+          "rationale": "Mệnh đề điều kiện loại 0/1 chia hiện tại đơn ('appears'), không dùng 'will'."
+        },
+        {
+          "id": "b1-digital-troubleshooting::q2",
+          "question": "Which instruction uses a clear troubleshooting imperative?",
+          "choices": [
+            "Before calling support, check that the USB cable is firmly connected.",
+            "Checking USB cable before support call will good.",
+            "If cable loose, you will forgot.",
+            "Why didn't you plug cable?"
+          ],
+          "answerIndex": 0,
+          "rationale": "Mệnh đề trạng ngữ 'Before + V-ing' kết hợp câu mệnh lệnh 'check that...' rất rõ ràng."
+        },
+        {
+          "id": "b1-digital-troubleshooting::q3",
+          "question": "Complete the ticket reply: “Unless you save the draft first, your edits ___ lost.”",
+          "choices": [
+            "were",
+            "will be",
+            "are been",
+            "would"
+          ],
+          "answerIndex": 1,
+          "rationale": "'Unless + hiện tại đơn' tương đương 'If not', mệnh đề chính loại 1 dùng 'will be'."
+        }
+      ],
+      "applicationTask": {
+        "id": "b1-digital-troubleshooting::apply1",
+        "prompt": "A colleague cannot log into the shared portal after a password update. Give the best first troubleshooting step.",
+        "choices": [
+          "If you will clear cookies, the portal maybe work.",
+          "Clear your browser cookies and try signing in again; if that fails, contact the IT desk.",
+          "Deleting all your computer files before sign in.",
+          "Unless contact IT, don't press anything."
+        ],
+        "answerIndex": 1,
+        "rationale": "Câu hướng dẫn kết hợp câu mệnh lệnh + câu điều kiện loại 1 mạch lạc, dễ làm theo.",
+        "focus": "Give actionable troubleshooting steps with zero/first conditionals.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b2-conditional-concessions",
+      "order": 1,
+      "title": "Đàm phán điều khoản và nhượng bộ có điều kiện",
+      "level": "B2",
+      "objective": "Sử dụng liên từ điều kiện trang trọng (provided that, on condition that, as long as, unless) trong thương lượng.",
+      "explanation": "Ở mức B2, khi đưa ra điều kiện nhượng bộ trong đàm phán, ta thay 'if' bằng provided (that), on condition that, hoặc as long as để nhấn mạnh ranh giới ràng buộc, và unless (= if not) để nêu ngoại lệ.",
+      "focus": "We can extend a 5% discount provided that the order is finalized by Friday.",
+      "examples": [
+        {
+          "en": "Our team will waive the setup fee on condition that you commit to an annual plan.",
+          "vi": "Nhóm chúng tôi sẽ miễn phí thiết lập với điều kiện quý khách cam kết gói hằng năm."
+        },
+        {
+          "en": "As long as the components pass inspection tomorrow, assembly can proceed on schedule.",
+          "vi": "Miễn là linh kiện đạt kiểm định vào ngày mai, việc lắp ráp có thể tiến hành đúng lịch."
+        }
+      ],
+      "tip": "Sau 'provided that / as long as / on condition that' dùng thì hiện tại đơn để nói về điều kiện tương lai.",
+      "question": "Choose the formal conditional connector: “We will approve overtime ___ the client covers the rush fee.”",
+      "choices": [
+        "provided that",
+        "unless",
+        "despite",
+        "whereas"
+      ],
+      "answerIndex": 0,
+      "rationale": "'provided that' nghĩa là 'với điều kiện là', phù hợp ngữ cảnh đồng ý có ràng buộc.",
+      "questionBank": [
+        {
+          "id": "b2-conditional-concessions::q1",
+          "question": "Choose the formal conditional connector: “We will approve overtime ___ the client covers the rush fee.”",
+          "choices": [
+            "provided that",
+            "unless",
+            "despite",
+            "whereas"
+          ],
+          "answerIndex": 0,
+          "rationale": "'provided that' nghĩa là 'với điều kiện là', phù hợp ngữ cảnh đồng ý có ràng buộc."
+        },
+        {
+          "id": "b2-conditional-concessions::q2",
+          "question": "Complete the clause: “The warranty remains valid ___ the unit is opened by unauthorized technicians.”",
+          "choices": [
+            "as long as",
+            "unless",
+            "provided",
+            "so that"
+          ],
+          "answerIndex": 1,
+          "rationale": "'unless' (trừ khi) diễn đạt điều kiện khiến bảo hành mất hiệu lực."
+        },
+        {
+          "id": "b2-conditional-concessions::q3",
+          "question": "Which sentence uses correct tense with 'on condition that'?",
+          "choices": [
+            "We sign on condition that you will ship today.",
+            "We signed on condition that you shipping.",
+            "We will sign on condition that you ship the first batch this week.",
+            "On condition that shipped, we sign."
+          ],
+          "answerIndex": 2,
+          "rationale": "Mệnh đề chính dùng 'will sign', mệnh đề sau 'on condition that' dùng hiện tại đơn 'ship'."
+        }
+      ],
+      "applicationTask": {
+        "id": "b2-conditional-concessions::apply1",
+        "prompt": "You agree to deliver 500 units early, ONLY IF the client pays a 30% deposit today. Choose the best sentence.",
+        "choices": [
+          "We can expedite delivery provided that a 30% deposit is received today.",
+          "We can expedite delivery unless you pay a 30% deposit today.",
+          "We expedite delivery despite a 30% deposit today.",
+          "As long as you don't pay today, we expedite delivery."
+        ],
+        "answerIndex": 0,
+        "rationale": "'provided that' diễn đạt chính xác điều kiện tiên quyết để giao hàng nhanh.",
+        "focus": "Negotiate clear conditional concessions in business correspondence.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b2-executive-proposals",
+      "order": 2,
+      "title": "Viết đề xuất dự án và tóm tắt điều hành",
+      "level": "B2",
+      "objective": "Trình bày mục đích, lợi ích chiến lược và nhấn mạnh trọng tâm bằng cấu trúc mục đích và chẻ câu.",
+      "explanation": "Văn phong đề xuất điều hành (executive summary) dùng cụm chỉ mục đích trang trọng (in order to, with the aim of + V-ing, so that) và cấu trúc nhấn mạnh (What the audit revealed was... / It is the delay that increases costs).",
+      "focus": "With the aim of reducing downtime, we propose upgrading the backup servers.",
+      "examples": [
+        {
+          "en": "We are restructuring the intake workflow with the aim of cutting approval time in half.",
+          "vi": "Chúng tôi đang tái cấu trúc quy trình tiếp nhận nhằm mục tiêu rút ngắn một nửa thời gian phê duyệt."
+        },
+        {
+          "en": "What the pilot data shows is that automated reminders noticeably reduce missed appointments.",
+          "vi": "Điều mà dữ liệu thử nghiệm cho thấy là lời nhắc tự động giúp giảm đáng kể số lịch hẹn bị lỡ."
+        }
+      ],
+      "tip": "Phân biệt 'in order to + V nguyên mẫu' với 'with the aim of + V-ing' và 'so that + S + modal + V'.",
+      "question": "Choose the correct form: “The grant was approved with the aim of ___ regional training centers.”",
+      "choices": [
+        "expand",
+        "expanded",
+        "to expand",
+        "expanding"
+      ],
+      "answerIndex": 3,
+      "rationale": "Sau giới từ 'of' trong 'with the aim of' phải dùng danh động từ V-ing ('expanding').",
+      "questionBank": [
+        {
+          "id": "b2-executive-proposals::q1",
+          "question": "Choose the correct form: “The grant was approved with the aim of ___ regional training centers.”",
+          "choices": [
+            "expand",
+            "expanded",
+            "to expand",
+            "expanding"
+          ],
+          "answerIndex": 3,
+          "rationale": "Sau giới từ 'of' trong 'with the aim of' phải dùng danh động từ V-ing ('expanding')."
+        },
+        {
+          "id": "b2-executive-proposals::q2",
+          "question": "Complete the purpose clause: “Backup copies are encrypted ___ confidential records remain protected.”",
+          "choices": [
+            "so that",
+            "in order to",
+            "due to",
+            "because of"
+          ],
+          "answerIndex": 0,
+          "rationale": "Theo sau là một mệnh đề hoàn chỉnh (S + V) nên cần liên từ 'so that'."
+        },
+        {
+          "id": "b2-executive-proposals::q3",
+          "question": "Which sentence uses a cleft structure to emphasize the primary bottleneck?",
+          "choices": [
+            "Because caused the bottleneck was manual check.",
+            "What caused the bottleneck was the manual invoice verification step.",
+            "It was the manual step who delayed.",
+            "What did cause bottleneck is manual."
+          ],
+          "answerIndex": 1,
+          "rationale": "Cấu trúc chẻ 'What caused ... was ...' nhấn mạnh nguyên nhân trọng tâm một cách mạch lạc."
+        }
+      ],
+      "applicationTask": {
+        "id": "b2-executive-proposals::apply1",
+        "prompt": "Write an opening purpose sentence for a proposal to automate warehouse barcode scanning.",
+        "choices": [
+          "We propose deploying scanners with the aim of eliminate errors.",
+          "We propose deploying handheld scanners in order to eliminate manual entry errors during stocktakes.",
+          "We propose scanners so that eliminate errors quickly.",
+          "What we propose is eliminate scanners for errors."
+        ],
+        "answerIndex": 1,
+        "rationale": "Cấu trúc 'in order to + V nguyên mẫu' rõ ràng, chuẩn văn phong đề xuất.",
+        "focus": "Frame strategic objectives cleanly in proposals and summaries.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b2-root-cause-escalation",
+      "order": 3,
+      "title": "Phân tích nguyên nhân gốc rễ và báo cáo vượt cấp",
+      "level": "B2",
+      "objective": "Phân biệt result from / stem from / result in và sử dụng câu bị động tường thuật khách quan.",
+      "explanation": "Trong báo cáo sự cố B2, phân biệt hướng nhân quả rất quan trọng: A stems/results from B (A bắt nguồn từ B) ngược với B results in A (B dẫn đến A). Dùng bị động khách quan (It is estimated that... / The outage is thought to have stemmed from...) để tránh quy kết cảm tính.",
+      "focus": "The billing backlog stemmed from a server sync failure. · It is believed that two batches were affected.",
+      "examples": [
+        {
+          "en": "The shipment delay resulted from an incomplete customs declaration at the port.",
+          "vi": "Sự chậm trễ giao hàng bắt nguồn từ tờ khai hải quan chưa đầy đủ tại cảng."
+        },
+        {
+          "en": "The software patch is thought to have resolved the synchronization error.",
+          "vi": "Bản vá phần mềm được cho là đã khắc phục lỗi đồng bộ."
+        }
+      ],
+      "tip": "Nhớ mẹo: 'result FROM' = do bởi (From = nguồn gốc); 'result IN' = dẫn tới (In = kết quả).",
+      "question": "Choose the correct verb-preposition pair: “The late delivery ___ an unexpected port strike.”",
+      "choices": [
+        "resulted in",
+        "led into",
+        "stemmed from",
+        "brought about by"
+      ],
+      "answerIndex": 2,
+      "rationale": "Sự chậm trễ là kết quả, cuộc đình công là nguyên nhân -> dùng 'stemmed from'.",
+      "questionBank": [
+        {
+          "id": "b2-root-cause-escalation::q1",
+          "question": "Choose the correct verb-preposition pair: “The late delivery ___ an unexpected port strike.”",
+          "choices": [
+            "resulted in",
+            "led into",
+            "stemmed from",
+            "brought about by"
+          ],
+          "answerIndex": 2,
+          "rationale": "Sự chậm trễ là kết quả, cuộc đình công là nguyên nhân -> dùng 'stemmed from'."
+        },
+        {
+          "id": "b2-root-cause-escalation::q2",
+          "question": "Choose the correct causal direction: “Unchecked data entry errors can ___ inaccurate financial forecasts.”",
+          "choices": [
+            "stem from",
+            "result from",
+            "arise from",
+            "result in"
+          ],
+          "answerIndex": 3,
+          "rationale": "Lỗi nhập liệu là nguyên nhân dẫn tới dự báo sai -> dùng 'result in'."
+        },
+        {
+          "id": "b2-root-cause-escalation::q3",
+          "question": "Complete the objective escalation note: “The network disruption is estimated ___ around forty branches.”",
+          "choices": [
+            "to have affected",
+            "affecting",
+            "to affected",
+            "have affected"
+          ],
+          "answerIndex": 0,
+          "rationale": "Bị động tường thuật cho sự việc đã xảy ra dùng 'is estimated to have + past participle'."
+        }
+      ],
+      "applicationTask": {
+        "id": "b2-root-cause-escalation::apply1",
+        "prompt": "Escalate a recurring login outage caused by expired SSL certificates without blaming individuals.",
+        "choices": [
+          "Someone forgot certificates, so it resulted from outage.",
+          "The outage resulted in an expired certificate and stemmed from a disruption.",
+          "Initial diagnostics indicate that the outage stemmed from an expired certificate, resulting in a 40-minute disruption.",
+          "The outage is thought affecting forty staff because result in."
+        ],
+        "answerIndex": 2,
+        "rationale": "Cụm 'stemmed from [cause], resulting in [effect]' trình bày đúng cả hai chiều nhân quả.",
+        "focus": "Separate root cause from downstream impact in incident escalations.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b2-contract-obligations",
+      "order": 4,
+      "title": "Điều khoản hợp đồng, trách nhiệm và ngoại lệ pháp lý",
+      "level": "B2",
+      "objective": "Đọc hiểu và diễn đạt các cụm ràng buộc hợp đồng như subject to, in accordance with, notwithstanding, liable for.",
+      "explanation": "Văn bản hợp đồng TOEIC thường dùng các cụm giới từ nén nghĩa: subject to (phụ thuộc vào / chịu sự điều chỉnh của), in accordance with (tuân theo), liable for (chịu trách nhiệm bồi thường về), notwithstanding (bất chấp / mặc dù).",
+      "focus": "All payments are subject to final invoice verification. · Neither party shall be liable for force majeure delays.",
+      "examples": [
+        {
+          "en": "Reimbursements will be processed in accordance with the company travel policy.",
+          "vi": "Các khoản hoàn trả sẽ được xử lý tuân theo chính sách công tác của công ty."
+        },
+        {
+          "en": "Deliveries remain subject to customs clearance and local port regulations.",
+          "vi": "Việc giao hàng vẫn phụ thuộc vào thông quan hải quan và quy định cảng địa phương."
+        }
+      ],
+      "tip": "'Subject to' vừa có thể mang nghĩa 'tùy thuộc vào điều kiện' (subject to approval), vừa mang nghĩa 'phải chịu' (subject to a fee).",
+      "question": "Choose the accurate contract phrase: “All subcontractors must handle client records ___ data protection laws.”",
+      "choices": [
+        "liable for",
+        "in accordance with",
+        "regardless to",
+        "subject from"
+      ],
+      "answerIndex": 1,
+      "rationale": "'in accordance with' nghĩa là phù hợp/tuân theo quy định.",
+      "questionBank": [
+        {
+          "id": "b2-contract-obligations::q1",
+          "question": "Choose the accurate contract phrase: “All subcontractors must handle client records ___ data protection laws.”",
+          "choices": [
+            "liable for",
+            "in accordance with",
+            "regardless to",
+            "subject from"
+          ],
+          "answerIndex": 1,
+          "rationale": "'in accordance with' nghĩa là phù hợp/tuân theo quy định."
+        },
+        {
+          "id": "b2-contract-obligations::q2",
+          "question": "Which phrase correctly expresses legal/financial responsibility?",
+          "choices": [
+            "The carrier is subject to damage you.",
+            "The carrier is liable to damaging in transit.",
+            "The carrier is liable for damage occurring during transit.",
+            "The carrier is accordance with damage."
+          ],
+          "answerIndex": 2,
+          "rationale": "Cụm chuẩn là 'be liable for + danh từ/hành vi gây thiệt hại'."
+        },
+        {
+          "id": "b2-contract-obligations::q3",
+          "question": "What does 'This price quote is subject to confirmation' mean?",
+          "choices": [
+            "The quote is final and cannot change under any condition",
+            "The quote violates tax policy",
+            "The quote has already been canceled",
+            "The quote still depends on official approval before becoming final"
+          ],
+          "answerIndex": 3,
+          "rationale": "'subject to confirmation' nghĩa là cần được xác nhận chính thức mới có hiệu lực."
+        }
+      ],
+      "applicationTask": {
+        "id": "b2-contract-obligations::apply1",
+        "prompt": "State in a vendor addendum that expedited fees apply unless delivery occurs within 48 hours.",
+        "choices": [
+          "Subject with timelines, fee applies.",
+          "In accordance to delays, vendor is liable on 10% fee.",
+          "This order is liable of expedited confirmation.",
+          "Notwithstanding standard timelines, expedited shipments are subject to a 10% surcharge unless delivered within 48 hours."
+        ],
+        "answerIndex": 3,
+        "rationale": "Dùng 'subject to a 10% surcharge unless...' chính xác theo ngôn ngữ hợp đồng.",
+        "focus": "Interpret and draft precise contractual conditions and liabilities.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b2-risk-mitigation",
+      "order": 5,
+      "title": "Lập kế hoạch dự phòng và giảm thiểu rủi ro",
+      "level": "B2",
+      "objective": "Diễn đạt kịch bản giả định và đảo ngữ điều kiện trang trọng với should để chuẩn bị phương án B.",
+      "explanation": "Để lập kế hoạch dự phòng chuyên nghiệp, dùng câu điều kiện loại 2 cho giả định hiện tại/tương lai khó xảy ra (If supply dropped...), hoặc đảo ngữ trang trọng loại 1 với Should + S + V (Should a delay occur, we will activate...) thay cho If.",
+      "focus": "Should a primary supplier fail to deliver, we will activate our secondary vendor.",
+      "examples": [
+        {
+          "en": "Should severe weather disrupt flights, the team will switch to virtual briefings.",
+          "vi": "Nếu thời tiết xấu làm gián đoạn chuyến bay, nhóm sẽ chuyển sang họp trực tuyến."
+        },
+        {
+          "en": "If the backup generator failed during an outage, operations would halt within ten minutes.",
+          "vi": "Nếu máy phát dự phòng hỏng khi mất điện, hoạt động sẽ ngừng trong vòng mười phút."
+        }
+      ],
+      "tip": "Trong đảo ngữ điều kiện loại 1: 'Should + S + V nguyên mẫu' đã thay thế hoàn toàn chữ 'If' — không viết *If should a delay occur*.",
+      "question": "Choose the correct formal contingency opening: “___ any equipment malfunction during testing, notify Safety immediately.”",
+      "choices": [
+        "Should",
+        "If should",
+        "Were",
+        "Had"
+      ],
+      "answerIndex": 0,
+      "rationale": "'Should + S + V nguyên mẫu' (Should any equipment malfunction) là đảo ngữ của 'If any equipment should malfunction'.",
+      "questionBank": [
+        {
+          "id": "b2-risk-mitigation::q1",
+          "question": "Choose the correct formal contingency opening: “___ any equipment malfunction during testing, notify Safety immediately.”",
+          "choices": [
+            "Should",
+            "If should",
+            "Were",
+            "Had"
+          ],
+          "answerIndex": 0,
+          "rationale": "'Should + S + V nguyên mẫu' (Should any equipment malfunction) là đảo ngữ của 'If any equipment should malfunction'."
+        },
+        {
+          "id": "b2-risk-mitigation::q2",
+          "question": "Complete the risk assessment: “If our cloud region ___ offline, traffic would fail over automatically.”",
+          "choices": [
+            "goes",
+            "went",
+            "will go",
+            "has gone"
+          ],
+          "answerIndex": 1,
+          "rationale": "Mệnh đề chính dùng 'would fail over' (điều kiện loại 2) nên mệnh đề If chia quá khứ đơn 'went'."
+        },
+        {
+          "id": "b2-risk-mitigation::q3",
+          "question": "Which sentence outlines an effective mitigation plan?",
+          "choices": [
+            "Should suppliers failed, we stopped.",
+            "If there is risk, we will just wait and hope.",
+            "Maintaining dual suppliers ensures continuity even if one facility experiences downtime.",
+            "Were a risk happens, we panic."
+          ],
+          "answerIndex": 2,
+          "rationale": "Câu nêu giải pháp giảm thiểu rủi ro rõ ràng và đúng ngữ pháp."
+        }
+      ],
+      "applicationTask": {
+        "id": "b2-risk-mitigation::apply1",
+        "prompt": "Draft a contingency clause for a product launch memo in case shipping containers arrive late.",
+        "choices": [
+          "Should customs clearance delay the container arrival, we will prioritize air freight for launch samples.",
+          "If should customs delay containers, we would air freight.",
+          "Should customs delayed containers, we air freight.",
+          "Were customs delay containers, we will ship."
+        ],
+        "answerIndex": 0,
+        "rationale": "Đảo ngữ 'Should + S + V nguyên mẫu, S + will + V' chính xác và trang trọng.",
+        "focus": "Write formal contingency statements using inverted conditionals.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b2-policy-compliance",
+      "order": 6,
+      "title": "Thông báo chính sách và yêu cầu tuân thủ nội bộ",
+      "level": "B2",
+      "objective": "Truyền đạt quy định mới một cách rõ ràng, trung lập bằng cấu trúc bị động và động từ tuân thủ.",
+      "explanation": "Thông báo chính sách nội bộ ở trình độ B2 ưu tiên giọng văn trung lập, tránh mệnh lệnh thô cứng bằng cách dùng is/are expected to, must comply with, is strictly prohibited, effective [date].",
+      "focus": "All staff are expected to complete cybersecurity training by October 31.",
+      "examples": [
+        {
+          "en": "Effective November 1, all expense claims must be submitted through the digital portal.",
+          "vi": "Kể từ ngày 1 tháng 11, mọi yêu cầu thanh toán chi phí phải được gửi qua cổng trực tuyến."
+        },
+        {
+          "en": "Employees are expected to comply with the updated visitor sign-in guidelines.",
+          "vi": "Nhân viên được yêu cầu tuân thủ hướng dẫn đăng ký khách mới cập nhật."
+        }
+      ],
+      "tip": "Chú ý giới từ đi kèm: 'comply WITH' (tuân thủ quy định), 'adhere TO' (tuân theo), không dùng *comply to*.",
+      "question": "Choose the correct preposition: “Every department must comply ___ the revised retention schedule.”",
+      "choices": [
+        "to",
+        "at",
+        "for",
+        "with"
+      ],
+      "answerIndex": 3,
+      "rationale": "Động từ 'comply' luôn đi với giới từ 'with'.",
+      "questionBank": [
+        {
+          "id": "b2-policy-compliance::q1",
+          "question": "Choose the correct preposition: “Every department must comply ___ the revised retention schedule.”",
+          "choices": [
+            "to",
+            "at",
+            "for",
+            "with"
+          ],
+          "answerIndex": 3,
+          "rationale": "Động từ 'comply' luôn đi với giới từ 'with'."
+        },
+        {
+          "id": "b2-policy-compliance::q2",
+          "question": "Complete the policy announcement: “___ immediately, external USB drives are disabled on company laptops.”",
+          "choices": [
+            "Effective",
+            "Effectively",
+            "Effect",
+            "Affecting"
+          ],
+          "answerIndex": 0,
+          "rationale": "Cụm cố định trong thông báo chính sách là 'Effective immediately / Effective [date]'."
+        },
+        {
+          "id": "b2-policy-compliance::q3",
+          "question": "Which wording sounds appropriately formal for an HR compliance notice?",
+          "choices": [
+            "Don't ever share passwords or you're fired!",
+            "Staff are strictly prohibited from sharing login credentials with third parties.",
+            "Sharing password is very bad thing to do.",
+            "You shouldn't maybe share passwords."
+          ],
+          "answerIndex": 1,
+          "rationale": "'are strictly prohibited from + V-ing' truyền đạt quy định bảo mật dứt khoát và chuyên nghiệp."
+        }
+      ],
+      "applicationTask": {
+        "id": "b2-policy-compliance::apply1",
+        "prompt": "Announce a new requirement that remote staff verify logins with two-factor authentication starting next Monday.",
+        "choices": [
+          "Effectively next Monday, staff must comply to two-factor login.",
+          "Effective next Monday, all remote personnel are required to enable two-factor authentication.",
+          "Remote staff must adhering with two-factor next Monday.",
+          "Please do two-factor because policy says so."
+        ],
+        "answerIndex": 1,
+        "rationale": "Cụm 'Effective next Monday' kết hợp 'are required to' đúng chuẩn thông báo nội bộ.",
+        "focus": "Communicate compliance policy updates with formal, neutral tone.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b2-constructive-feedback",
+      "order": 7,
+      "title": "Đánh giá hiệu suất và góp ý mang tính xây dựng",
+      "level": "B2",
+      "objective": "Đưa nhận xét cân bằng giữa điểm mạnh và điểm cần cải thiện bằng modal hedging và mệnh đề tương phản.",
+      "explanation": "Khi góp ý hiệu suất hoặc rà soát quy trình, ta tránh phê phán gay gắt bằng modal hoàn thành (could have verified = lẽ ra có thể kiểm tra) hoặc gợi ý (might consider + V-ing), và đặt điểm mạnh song song với điểm cần sửa bằng whereas / while.",
+      "focus": "While your analysis was thorough, earlier stakeholder sign-off could have prevented delays.",
+      "examples": [
+        {
+          "en": "While the presentation covered every financial metric, a shorter summary slide would enhance clarity.",
+          "vi": "Dù bài thuyết trình bao quát mọi chỉ số tài chính, một trang tóm tắt ngắn hơn sẽ tăng tính rõ ràng."
+        },
+        {
+          "en": "The team might consider automating daily reconciliations to reduce manual workload.",
+          "vi": "Nhóm có thể cân nhắc tự động hóa đối chiếu hằng ngày để giảm khối lượng thao tác thủ công."
+        }
+      ],
+      "tip": "Cấu trúc 'could have + V3' chỉ điều đáng lẽ có thể làm khác đi trong quá khứ; 'consider + V-ing' không dùng to-V.",
+      "question": "Choose the correct structure: “Our team should consider ___ a template before the next audit.”",
+      "choices": [
+        "to standardize",
+        "standardize",
+        "standardizing",
+        "standardized"
+      ],
+      "answerIndex": 2,
+      "rationale": "Sau động từ 'consider' luôn dùng danh động từ V-ing ('standardizing').",
+      "questionBank": [
+        {
+          "id": "b2-constructive-feedback::q1",
+          "question": "Choose the correct structure: “Our team should consider ___ a template before the next audit.”",
+          "choices": [
+            "to standardize",
+            "standardize",
+            "standardizing",
+            "standardized"
+          ],
+          "answerIndex": 2,
+          "rationale": "Sau động từ 'consider' luôn dùng danh động từ V-ing ('standardizing')."
+        },
+        {
+          "id": "b2-constructive-feedback::q2",
+          "question": "Complete the balanced feedback: “___ the draft meets technical specs, the executive tone needs refinement.”",
+          "choices": [
+            "Unless",
+            "Because",
+            "Therefore",
+            "While"
+          ],
+          "answerIndex": 3,
+          "rationale": "'While' đặt ở đầu câu nêu nhượng bộ tương phản ('Mặc dù bản nháp đạt yêu cầu kỹ thuật, nhưng...')."
+        },
+        {
+          "id": "b2-constructive-feedback::q3",
+          "question": "Which remark offers constructive hindsight without personal blame?",
+          "choices": [
+            "Confirming the delivery window earlier could have avoided warehouse congestion.",
+            "You always ruin handoffs.",
+            "Nobody checked anything properly.",
+            "You might considered to check earlier."
+          ],
+          "answerIndex": 0,
+          "rationale": "Chủ ngữ là hành động ('Confirming...') + 'could have avoided' tập trung vào giải pháp thay vì công kích cá nhân."
+        }
+      ],
+      "applicationTask": {
+        "id": "b2-constructive-feedback::apply1",
+        "prompt": "Review a colleague's report that has strong data but lacks clear next steps.",
+        "choices": [
+          "You could having added actions if you considered to read it.",
+          "Your cost breakdown is okay, but the ending is completely useless.",
+          "While your cost breakdown is well supported, adding an action table at the end would make priorities clearer.",
+          "Whereas the data is good, I don't like this report."
+        ],
+        "answerIndex": 2,
+        "rationale": "Nhận xét cân bằng dùng 'While...' ghi nhận điểm mạnh trước rồi đề xuất cải thiện cụ thể.",
+        "focus": "Deliver balanced, actionable performance and deliverable feedback.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b2-vendor-accountability",
+      "order": 8,
+      "title": "Xử lý chậm trễ chuỗi cung ứng và ràng buộc nhà cung cấp",
+      "level": "B2",
+      "objective": "Phân tích sai sót đã qua bằng câu điều kiện loại 3 và nêu trách nhiệm khắc phục của đối tác.",
+      "explanation": "Khi trao đổi về lỗi giao hàng hoặc vi phạm cam kết đã xảy ra, câu điều kiện loại 3 (If + S + had + V3, S + would have + V3) diễn tả kết quả khác đi nếu đối tác làm đúng hạn; kết hợp cụm fail to + V và be held accountable for.",
+      "focus": "If the vendor had notified us earlier, we would have adjusted the production line.",
+      "examples": [
+        {
+          "en": "Had the supplier reported the component shortage on Tuesday, we would have sourced an alternative.",
+          "vi": "Giá mà nhà cung cấp báo thiếu linh kiện vào thứ Ba, chúng tôi đã tìm nguồn thay thế."
+        },
+        {
+          "en": "Contractors who fail to meet agreed milestones may be held accountable for resulting downtime.",
+          "vi": "Nhà thầu không đạt các mốc đã thỏa thuận có thể phải chịu trách nhiệm cho thời gian ngừng trệ phát sinh."
+        }
+      ],
+      "tip": "Nhớ cặp 'fail TO + V nguyên mẫu' (không làm được việc gì) và đảo ngữ loại 3 'Had + S + V3' (= If + S + had + V3).",
+      "question": "Choose the correct third conditional: “If the shipment had cleared customs on time, assembly ___ yesterday.”",
+      "choices": [
+        "will finish",
+        "would have finished",
+        "finished",
+        "had finished"
+      ],
+      "answerIndex": 1,
+      "rationale": "Mệnh đề điều kiện loại 3 ('had cleared') yêu cầu mệnh đề chính dùng 'would have + V3'.",
+      "questionBank": [
+        {
+          "id": "b2-vendor-accountability::q1",
+          "question": "Choose the correct third conditional: “If the shipment had cleared customs on time, assembly ___ yesterday.”",
+          "choices": [
+            "will finish",
+            "would have finished",
+            "finished",
+            "had finished"
+          ],
+          "answerIndex": 1,
+          "rationale": "Mệnh đề điều kiện loại 3 ('had cleared') yêu cầu mệnh đề chính dùng 'would have + V3'."
+        },
+        {
+          "id": "b2-vendor-accountability::q2",
+          "question": "Complete the accountability clause: “Vendors that ___ notify us 48 hours ahead forfeit the rush bonus.”",
+          "choices": [
+            "failing for",
+            "fail in",
+            "fail to",
+            "failed of"
+          ],
+          "answerIndex": 2,
+          "rationale": "Cấu trúc chuẩn là 'fail to + động từ nguyên mẫu'."
+        },
+        {
+          "id": "b2-vendor-accountability::q3",
+          "question": "Which sentence uses correct third-conditional inversion?",
+          "choices": [
+            "Had received the specs, we have updated.",
+            "Did we received the specs, we would update.",
+            "If had we received the specs, we would updated.",
+            "Had we received the revised specs earlier, we would have updated the mold."
+          ],
+          "answerIndex": 3,
+          "rationale": "Đảo ngữ điều kiện loại 3 dùng 'Had + S + V3, S + would have + V3'."
+        }
+      ],
+      "applicationTask": {
+        "id": "b2-vendor-accountability::apply1",
+        "prompt": "Write a firm follow-up to a freight forwarder who missed two consecutive delivery windows.",
+        "choices": [
+          "If you had alert us, we will adjust.",
+          "If your team alerted us, we would rerouted yesterday.",
+          "Vendors failing for notify us will accountable.",
+          "Had your dispatch team alerted us to the delay, we would have rerouted urgent pallets to another carrier."
+        ],
+        "answerIndex": 3,
+        "rationale": "Đảo ngữ điều kiện loại 3 diễn đạt hệ quả một cách đanh thép, chuyên nghiệp.",
+        "focus": "Address vendor misses firmly using third conditionals.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b2-budget-variance",
+      "order": 9,
+      "title": "Dự báo ngân sách và giải trình chênh lệch chi phí",
+      "level": "B2",
+      "objective": "Giải thích khoản vượt/tiết kiệm ngân sách bằng danh từ hóa và động từ bù trừ (offset, outweigh, attribute).",
+      "explanation": "Trong báo cáo tài chính B2, dùng danh từ hóa (overrun, fluctuation, allocation) và các động từ học thuật/kinh doanh chính xác: be attributed to (được cho là do), offset (bù đắp cho), outweigh (vượt trội hơn/nặng hơn).",
+      "focus": "Higher utility costs were largely offset by reduced travel expenditure.",
+      "examples": [
+        {
+          "en": "The 6% variance in logistics spending is primarily attributed to seasonal fuel surcharges.",
+          "vi": "Mức chênh lệch 6% trong chi phí hậu cần chủ yếu do phụ phí nhiên liệu theo mùa."
+        },
+        {
+          "en": "Long-term maintenance savings easily outweigh the initial installation expense.",
+          "vi": "Khoản tiết kiệm bảo trì dài hạn dễ dàng vượt trội hơn chi phí lắp đặt ban đầu."
+        }
+      ],
+      "tip": "Chú ý 'be attributed TO + nguyên nhân' (quy cho nguyên nhân), còn 'offset + N' là ngoại động từ (không thêm *offset against/with* khi chỉ cần nghĩa bù trừ trực tiếp).",
+      "question": "Choose the best verb: “Lower packaging expenses helped ___ the rise in raw material prices.”",
+      "choices": [
+        "offset",
+        "attribute",
+        "outweigh to",
+        "fluctuate"
+      ],
+      "answerIndex": 0,
+      "rationale": "'offset' nghĩa là bù trừ phần tăng giá nguyên vật liệu.",
+      "questionBank": [
+        {
+          "id": "b2-budget-variance::q1",
+          "question": "Choose the best verb: “Lower packaging expenses helped ___ the rise in raw material prices.”",
+          "choices": [
+            "offset",
+            "attribute",
+            "outweigh to",
+            "fluctuate"
+          ],
+          "answerIndex": 0,
+          "rationale": "'offset' nghĩa là bù trừ phần tăng giá nguyên vật liệu."
+        },
+        {
+          "id": "b2-budget-variance::q2",
+          "question": "Complete the financial note: “The Q4 budget surplus was ___ stricter overtime controls.”",
+          "choices": [
+            "offset by",
+            "attributed to",
+            "resulted in",
+            "complied with"
+          ],
+          "answerIndex": 1,
+          "rationale": "'attributed to' dùng để chỉ nguyên nhân tạo nên khoản thặng dư ngân sách."
+        },
+        {
+          "id": "b2-budget-variance::q3",
+          "question": "Which sentence compares costs and benefits concisely?",
+          "choices": [
+            "The gains are attribute to licensing fee.",
+            "The productivity gains outweigh than the licensing fee.",
+            "The productivity gains outweigh the software licensing fee.",
+            "The licensing fee is offset to gains."
+          ],
+          "answerIndex": 2,
+          "rationale": "'outweigh' không đi với 'than' — nói thẳng 'A outweighs B'."
+        }
+      ],
+      "applicationTask": {
+        "id": "b2-budget-variance::apply1",
+        "prompt": "Explain to the finance committee why IT spending rose 4% while total department spend stayed under budget.",
+        "choices": [
+          "A 4% increase in cloud licensing was fully offset by deferred hardware purchases, keeping total spend on target.",
+          "Cloud licensing increased 4%, which attributed to staying under budget by offset.",
+          "Cloud licensing outweighed than hardware purchases.",
+          "The hardware offset to cloud increase 4%."
+        ],
+        "answerIndex": 0,
+        "rationale": "Dùng 'was fully offset by...' giải thích chính xác cơ chế bù trừ chi phí.",
+        "focus": "Justify budget variances clearly with finance verbs.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "b2-diplomatic-consensus",
+      "order": 10,
+      "title": "Bất đồng quan điểm lịch sự và xây dựng đồng thuận",
+      "level": "B2",
+      "objective": "Thừa nhận góc nhìn đối phương trước khi đề xuất phương án dung hòa bằng liên từ nhượng bộ.",
+      "explanation": "Trong họp hành B2, tránh phản bác trực diện bằng cấu trúc hai vế: thừa nhận điểm hợp lý (While I appreciate..., Valid as that concern is...) rồi mới đưa ra đề xuất khác hoặc trung gian (regardless of, even though, I would suggest...).",
+      "focus": "While I see the benefit of launching early, delaying by one week protects quality.",
+      "examples": [
+        {
+          "en": "While I appreciate the urgency of the campaign, releasing untested copy carries reputational risk.",
+          "vi": "Dù tôi hiểu tính cấp bách của chiến dịch, việc phát hành nội dung chưa kiểm thử tiềm ẩn rủi ro uy tín."
+        },
+        {
+          "en": "Regardless of which vendor is selected, all teams must adopt the same tracking format.",
+          "vi": "Bất kể nhà cung cấp nào được chọn, mọi nhóm đều phải áp dụng chung một mẫu theo dõi."
+        }
+      ],
+      "tip": "Phân biệt: 'even though + mệnh đề S + V' vs 'despite / in spite of + danh từ/V-ing'; 'regardless of + danh từ/wh-clause'.",
+      "question": "Choose the correct concession connector: “___ the tight deadline, the QA review cannot be skipped.”",
+      "choices": [
+        "Even though",
+        "Whereas",
+        "Although",
+        "Despite"
+      ],
+      "answerIndex": 3,
+      "rationale": "'the tight deadline' là cụm danh từ nên cần giới từ 'Despite'.",
+      "questionBank": [
+        {
+          "id": "b2-diplomatic-consensus::q1",
+          "question": "Choose the correct concession connector: “___ the tight deadline, the QA review cannot be skipped.”",
+          "choices": [
+            "Even though",
+            "Whereas",
+            "Although",
+            "Despite"
+          ],
+          "answerIndex": 3,
+          "rationale": "'the tight deadline' là cụm danh từ nên cần giới từ 'Despite'."
+        },
+        {
+          "id": "b2-diplomatic-consensus::q2",
+          "question": "Complete the diplomatic turn: “I understand your concern about cost; ___, phased rollout reduces upfront exposure.”",
+          "choices": [
+            "however",
+            "therefore",
+            "moreover",
+            "similarly"
+          ],
+          "answerIndex": 0,
+          "rationale": "Hai vế đối lập quan điểm nên cần liên từ chuyển ý 'however'."
+        },
+        {
+          "id": "b2-diplomatic-consensus::q3",
+          "question": "Which response handles disagreement constructively during a planning meeting?",
+          "choices": [
+            "Your idea makes no sense.",
+            "That raises a fair point on speed; at the same time, may we pilot it with one region first?",
+            "Even though your point, I refuse it.",
+            "Regardless your concern, we proceed."
+          ],
+          "answerIndex": 1,
+          "rationale": "Ghi nhận quan điểm đối tác ('fair point') rồi đề xuất bước thử nghiệm dung hòa."
+        }
+      ],
+      "applicationTask": {
+        "id": "b2-diplomatic-consensus::apply1",
+        "prompt": "A director wants to skip pilot testing to save two weeks. Express disagreement diplomatically and propose a compromise.",
+        "choices": [
+          "Despite I value the target, skipping testing is wrong.",
+          "While I value meeting the Q3 target, running a three-day pilot catches critical defects without derailing the launch.",
+          "Even though your target, we will not skip anything.",
+          "Regardless of your bad idea, we must test."
+        ],
+        "answerIndex": 1,
+        "rationale": "Cấu trúc 'While I value..., [proposal]...' vừa tôn trọng mục tiêu chung vừa giữ nguyên tắc chất lượng.",
+        "focus": "Bridge differing stakeholder views toward practical consensus.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "c1-negative-inversion",
+      "order": 1,
+      "title": "Đảo ngữ nhấn mạnh với trạng từ phủ định trong văn bản điều hành",
+      "level": "C1",
+      "objective": "Sử dụng đảo ngữ sau trạng từ phủ định hoặc giới hạn (Not only, Seldom, Rarely, Under no circumstances) để tạo trọng lượng tu từ.",
+      "explanation": "Khi các cụm phủ định/hạn chế đứng đầu câu (Not only, Seldom, Never, Only after, Under no circumstances), mệnh đề ngay sau phải đảo trợ động từ lên trước chủ ngữ (tương tự câu hỏi): Not only did costs fall, but accuracy also improved.",
+      "focus": "Not only did automation cut lead times, but it also reduced error rates. · Under no circumstances should unverified keys be deployed.",
+      "examples": [
+        {
+          "en": "Seldom have regional teams achieved full inventory reconciliation ahead of schedule.",
+          "vi": "Hiếm khi các nhóm khu vực hoàn tất đối chiếu tồn kho trước thời hạn như vậy."
+        },
+        {
+          "en": "Under no circumstances should customer payment details be stored in unencrypted spreadsheets.",
+          "vi": "Trong mọi trường hợp, tuyệt đối không lưu thông tin thanh toán của khách hàng trong bảng tính không mã hóa."
+        }
+      ],
+      "tip": "Với cấu trúc 'Only after / Only when + mệnh đề 1, mệnh đề 2 đảo ngữ', phép đảo ngữ nằm ở mệnh đề CHÍNH phía sau, không đảo ngay sau Only after.",
+      "question": "Choose the inverted continuation: “Not only ___ the compliance audit, but the plant also set a safety record.”",
+      "choices": [
+        "did the facility pass",
+        "the facility passed",
+        "passed the facility",
+        "has the facility pass"
+      ],
+      "answerIndex": 0,
+      "rationale": "Sau 'Not only' đầu câu ở thì quá khứ đơn phải đảo trợ động từ 'did' trước chủ ngữ và giữ 'pass' nguyên mẫu.",
+      "questionBank": [
+        {
+          "id": "c1-negative-inversion::q1",
+          "question": "Choose the inverted continuation: “Not only ___ the compliance audit, but the plant also set a safety record.”",
+          "choices": [
+            "did the facility pass",
+            "the facility passed",
+            "passed the facility",
+            "has the facility pass"
+          ],
+          "answerIndex": 0,
+          "rationale": "Sau 'Not only' đầu câu ở thì quá khứ đơn phải đảo trợ động từ 'did' trước chủ ngữ và giữ 'pass' nguyên mẫu."
+        },
+        {
+          "id": "c1-negative-inversion::q2",
+          "question": "Complete the policy directive: “Under no circumstances ___ confidential drafts outside the internal network.”",
+          "choices": [
+            "staff may share",
+            "may staff share",
+            "share staff",
+            "staff should sharing"
+          ],
+          "answerIndex": 1,
+          "rationale": "'Under no circumstances' đứng đầu câu kéo theo đảo modal 'may' lên trước chủ ngữ 'staff'."
+        },
+        {
+          "id": "c1-negative-inversion::q3",
+          "question": "Where does inversion occur with 'Only after'? “Only after the vendor signed the NDA ___.”",
+          "choices": [
+            "were released we the specs",
+            "we released the technical specs",
+            "did we release the technical specs",
+            "had released we the specs"
+          ],
+          "answerIndex": 2,
+          "rationale": "Với 'Only after + mệnh đề phụ', phần đảo ngữ thực hiện ở mệnh đề chính ('did we release')."
+        }
+      ],
+      "applicationTask": {
+        "id": "c1-negative-inversion::apply1",
+        "prompt": "Emphasize in a board update that the new workflow both lowered unit costs and shortened fulfillment.",
+        "choices": [
+          "Not only did the revised workflow lower unit costs, but it also shortened order fulfillment by 18 hours.",
+          "Not only the revised workflow lowered costs, it also shortened fulfillment.",
+          "Seldom the workflow lowered costs and shortened fulfillment.",
+          "Under no circumstances did the workflow lowered costs."
+        ],
+        "answerIndex": 0,
+        "rationale": "Đảo ngữ chuẩn 'Not only did + S + V nguyên mẫu, but it also...' tạo hiệu ứng nhấn mạnh cấp điều hành.",
+        "focus": "Apply negative and restrictive inversion for executive emphasis.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "c1-hedging-executive",
+      "order": 2,
+      "title": "Ngôn ngữ rào đón điều hành và giới hạn suy diễn",
+      "level": "C1",
+      "objective": "Trình bày nhận định thận trọng, có căn cứ bằng hedging (appear to indicate, tentatively, warrant further review).",
+      "explanation": "Ở trình độ C1, báo cáo phân tích tránh khẳng định tuyệt đối khi dữ liệu chưa đầy đủ. Ta sử dụng hedging chính xác: động từ thận trọng (appear/seem/tend to), trạng từ mức độ (to a large extent, tentatively), và cụm đề xuất kiểm chứng (warrant further investigation).",
+      "focus": "Preliminary figures appear to indicate a seasonal dip. · These findings warrant further verification.",
+      "examples": [
+        {
+          "en": "Early survey responses appear to indicate stronger adoption among mid-sized accounts.",
+          "vi": "Các phản hồi khảo sát ban đầu dường như cho thấy mức độ tiếp nhận cao hơn ở nhóm khách hàng vừa."
+        },
+        {
+          "en": "While the variance is minor, the recurring pattern warrants further investigation before Q4.",
+          "vi": "Dù mức chênh lệch nhỏ, mô thức lặp lại này cần được kiểm tra sâu hơn trước quý 4."
+        }
+      ],
+      "tip": "Hedging không có nghĩa là thiếu quyết đoán; nó giúp ranh giới bằng chứng minh bạch và tránh suy diễn quá phạm vi dữ liệu.",
+      "question": "Choose the accurately hedged claim: “Initial pilot metrics ___ a modest improvement in retention.”",
+      "choices": [
+        "prove beyond any doubt",
+        "must always force",
+        "guarantee permanently",
+        "appear to suggest"
+      ],
+      "answerIndex": 3,
+      "rationale": "'appear to suggest' phản ánh đúng mức độ suy luận thận trọng từ dữ liệu thử nghiệm ban đầu.",
+      "questionBank": [
+        {
+          "id": "c1-hedging-executive::q1",
+          "question": "Choose the accurately hedged claim: “Initial pilot metrics ___ a modest improvement in retention.”",
+          "choices": [
+            "prove beyond any doubt",
+            "must always force",
+            "guarantee permanently",
+            "appear to suggest"
+          ],
+          "answerIndex": 3,
+          "rationale": "'appear to suggest' phản ánh đúng mức độ suy luận thận trọng từ dữ liệu thử nghiệm ban đầu."
+        },
+        {
+          "id": "c1-hedging-executive::q2",
+          "question": "What does 'warrant further review' mean in an audit summary?",
+          "choices": [
+            "Deserve or justify additional examination",
+            "Have already been finally approved",
+            "Are exempt from inspection",
+            "Must be discarded immediately"
+          ],
+          "answerIndex": 0,
+          "rationale": "'warrant' (động từ) ở ngữ cảnh trang trọng nghĩa là đòi hỏi, xứng đáng được kiểm tra thêm."
+        },
+        {
+          "id": "c1-hedging-executive::q3",
+          "question": "Complete the disclaimer: “___, the drop seems tied to regional holiday closures rather than pricing.”",
+          "choices": [
+            "Absolutely",
+            "Tentatively",
+            "Irrefutably",
+            "Carelessly"
+          ],
+          "answerIndex": 1,
+          "rationale": "'Tentatively' (tạm thời / bước đầu) đánh dấu kết luận sơ bộ còn chờ xác minh."
+        }
+      ],
+      "applicationTask": {
+        "id": "c1-hedging-executive::apply1",
+        "prompt": "Present positive Q1 retention numbers from a 30-user pilot without claiming long-term enterprise certainty.",
+        "choices": [
+          "The 30-user pilot proves retention is permanently solved for all markets.",
+          "The 30-user pilot results tentatively indicate improved retention, though larger-scale tracking is warranted.",
+          "The pilot appears proving absolute certainty everywhere.",
+          "These numbers guarantee no churn will ever occur."
+        ],
+        "answerIndex": 1,
+        "rationale": "Kết hợp 'tentatively indicate' và 'though larger-scale tracking is warranted' giữ chuẩn xác phạm vi bằng chứng.",
+        "focus": "Calibrate analytical claims accurately to the strength of evidence.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "c1-legal-modality",
+      "order": 3,
+      "title": "Sắc thái động từ khuyết thiếu trong quy định và hợp đồng",
+      "level": "C1",
+      "objective": "Phân biệt shall (nghĩa vụ pháp lý), may (quyền hạn), is deemed to (được coi là), without prejudice to.",
+      "explanation": "Trong văn bản quy phạm và hợp đồng C1, 'shall' diễn đạt nghĩa vụ bắt buộc (thay cho will thông thường), 'may' diễn đạt quyền tùy chọn hợp pháp, 'is deemed to' quy định trạng thái pháp lý mặc nhiên, còn 'without prejudice to' bảo lưu các quyền khác không bị ảnh hưởng.",
+      "focus": "The Licensee shall submit quarterly reports. · Failure to respond within 14 days is deemed to constitute acceptance.",
+      "examples": [
+        {
+          "en": "Either party may terminate this agreement upon thirty days' written notice.",
+          "vi": "Mỗi bên có quyền chấm dứt thỏa thuận này khi có thông báo bằng văn bản trước ba mươi ngày."
+        },
+        {
+          "en": "This amendment applies without prejudice to any rights accrued prior to the effective date.",
+          "vi": "Phụ lục sửa đổi này được áp dụng mà không làm phương hại đến các quyền phát sinh trước ngày hiệu lực."
+        }
+      ],
+      "tip": "Trong hợp đồng tiếng Anh hiện đại, tránh dùng lẫn 'will' và 'shall' cho nghĩa vụ: giữ 'shall' nhất quán cho nghĩa vụ bắt buộc và 'may' cho quyền lựa chọn.",
+      "question": "In a service contract, which modal confers a discretionary right rather than a mandatory duty?",
+      "choices": [
+        "shall",
+        "must",
+        "may",
+        "is obligated to"
+      ],
+      "answerIndex": 2,
+      "rationale": "'may' trao quyền được làm (không bắt buộc phải làm), khác với nghĩa vụ 'shall/must'.",
+      "questionBank": [
+        {
+          "id": "c1-legal-modality::q1",
+          "question": "In a service contract, which modal confers a discretionary right rather than a mandatory duty?",
+          "choices": [
+            "shall",
+            "must",
+            "may",
+            "is obligated to"
+          ],
+          "answerIndex": 2,
+          "rationale": "'may' trao quyền được làm (không bắt buộc phải làm), khác với nghĩa vụ 'shall/must'."
+        },
+        {
+          "id": "c1-legal-modality::q2",
+          "question": "Complete the clause: “Notice delivered by certified courier ___ to have been received on the second business day.”",
+          "choices": [
+            "is complying",
+            "shall may",
+            "prejudices",
+            "is deemed"
+          ],
+          "answerIndex": 3,
+          "rationale": "'is deemed to have been received' là cấu trúc quy định mốc hiệu lực pháp lý chuẩn."
+        },
+        {
+          "id": "c1-legal-modality::q3",
+          "question": "What does 'without prejudice to' communicate in a settlement letter?",
+          "choices": [
+            "Exercising this option does not waive or weaken other existing rights or claims",
+            "All previous rights are permanently erased",
+            "The party admits full legal fault immediately",
+            "No written notice is required"
+          ],
+          "answerIndex": 0,
+          "rationale": "'without prejudice to' bảo vệ các quyền/yêu cầu khác không bị ảnh hưởng."
+        }
+      ],
+      "applicationTask": {
+        "id": "c1-legal-modality::apply1",
+        "prompt": "Draft a clause allowing a buyer to cancel within 10 days while keeping existing warranty protections intact.",
+        "choices": [
+          "Cancellation is deemed to erase all prior warranties.",
+          "The Buyer shall cancel without prejudice against warranty.",
+          "The Buyer may cancel within ten business days, without prejudice to any statutory warranty remedies.",
+          "The Buyer must may cancel if deemed."
+        ],
+        "answerIndex": 2,
+        "rationale": "Dùng đúng quyền lựa chọn 'may' và cụm bảo lưu 'without prejudice to'.",
+        "focus": "Distinguish obligation, discretion, and legal preservation accurately.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "c1-client-recovery",
+      "order": 4,
+      "title": "Khôi phục niềm tin khách hàng chiến lược bằng mệnh đề phân từ",
+      "level": "C1",
+      "objective": "Kết nối nguyên nhân, nhận thức bối cảnh và hành động khắc phục gọn gàng bằng participle clauses.",
+      "explanation": "Mệnh đề phân từ (Having + V3, V-ing..., Past participle...) cho phép nén hai ý liên tiếp thành một câu điều hành mạch lạc. Lưu ý chủ ngữ của mệnh đề chính BẮT BUỘC phải là chủ thể thực hiện hành động trong mệnh đề phân từ để tránh lỗi dangling participle.",
+      "focus": "Having audited the account, we have assigned a dedicated engineer.",
+      "examples": [
+        {
+          "en": "Having reviewed the escalation log in full, our director authorized an immediate service credit.",
+          "vi": "Sau khi rà soát toàn bộ nhật ký vượt cấp, giám đốc của chúng tôi đã phê duyệt khoản khấu trừ dịch vụ ngay lập tức."
+        },
+        {
+          "en": "Recognizing the disruption to your launch schedule, we have prioritized your ticket.",
+          "vi": "Nhận thức rõ sự gián đoạn đối với lịch ra mắt của quý vị, chúng tôi đã đưa yêu cầu của quý vị lên mức ưu tiên."
+        }
+      ],
+      "tip": "Kiểm tra lỗi treo chủ ngữ (dangling participle): *Having reviewed the file, the refund was sent* là SAI vì 'the refund' không thể 'review' — phải viết *Having reviewed the file, we sent the refund*.",
+      "question": "Choose the sentence without a dangling participle:",
+      "choices": [
+        "Having verified the outage logs, a root-cause brief was issued.",
+        "Having verified the outage logs, the support team issued a root-cause brief.",
+        "Recognizing the delay, the courier truck compensated the client.",
+        "Reviewed carefully, our team found two errors in the draft."
+      ],
+      "answerIndex": 1,
+      "rationale": "Chủ ngữ 'the support team' là đối tượng thực hiện 'Having verified', khớp hoàn toàn về ngữ pháp.",
+      "questionBank": [
+        {
+          "id": "c1-client-recovery::q1",
+          "question": "Choose the sentence without a dangling participle:",
+          "choices": [
+            "Having verified the outage logs, a root-cause brief was issued.",
+            "Having verified the outage logs, the support team issued a root-cause brief.",
+            "Recognizing the delay, the courier truck compensated the client.",
+            "Reviewed carefully, our team found two errors in the draft."
+          ],
+          "answerIndex": 1,
+          "rationale": "Chủ ngữ 'the support team' là đối tượng thực hiện 'Having verified', khớp hoàn toàn về ngữ pháp."
+        },
+        {
+          "id": "c1-client-recovery::q2",
+          "question": "Complete the executive recovery note: “___ the urgency of your audit, we have assigned two senior specialists.”",
+          "choices": [
+            "Recognized",
+            "Having recognize",
+            "Recognizing",
+            "To recognized"
+          ],
+          "answerIndex": 2,
+          "rationale": "Phân từ hiện tại 'Recognizing' diễn tả sự nhìn nhận đồng thời của 'we'."
+        },
+        {
+          "id": "c1-client-recovery::q3",
+          "question": "Which participle form shows an action completed BEFORE the main clause decision?",
+          "choices": [
+            "To having consulted, the committee decided.",
+            "Consulting next month, the committee approved.",
+            "Consulted by the waiver, legal approved.",
+            "Having consulted both legal and finance, the committee approved the waiver."
+          ],
+          "answerIndex": 3,
+          "rationale": "'Having + V3' nhấn mạnh việc tham vấn đã hoàn tất trước khi ra quyết định."
+        }
+      ],
+      "applicationTask": {
+        "id": "c1-client-recovery::apply1",
+        "prompt": "Write an opening recovery sentence to a key enterprise account after your team finished investigating their billing error.",
+        "choices": [
+          "Recognized your error, we updated the profile.",
+          "Having audited every invoice, the credit was automatically applied.",
+          "Auditing the overcharge, your invoice was incorrect.",
+          "Having audited every invoice since Q1, we have credited the overcharge and updated your billing profile."
+        ],
+        "answerIndex": 3,
+        "rationale": "'Having audited..., we have credited...' đảm bảo đồng nhất chủ ngữ và tính liên tục.",
+        "focus": "Use participle clauses smoothly without dangling modifiers.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "c1-cross-cultural-tone",
+      "order": 5,
+      "title": "Điều chỉnh sắc thái liên văn hóa và đàm phán tinh tế",
+      "level": "C1",
+      "objective": "Giảm nhẹ yêu cầu nhạy cảm và thăm dò phương án bằng giả định lịch sự (Were we to..., Might it be feasible...).",
+      "explanation": "Trong đàm phán cấp cao hoặc liên văn hóa, câu hỏi trực tiếp hay mệnh lệnh dễ gây áp lực. C1 dùng cấu trúc giả định lịch sự như Were we to + V (nếu chúng ta...), Might it be feasible to..., hoặc I wonder whether we might explore... để mở không gian thương lượng.",
+      "focus": "Were we to stagger the rollout, could your regional team support phase one?",
+      "examples": [
+        {
+          "en": "Were we to extend the payment window to 45 days, would your firm commit to annual volume?",
+          "vi": "Nếu chúng tôi gia hạn kỳ thanh toán lên 45 ngày, quý công ty có thể cam kết sản lượng năm không?"
+        },
+        {
+          "en": "Might it be feasible to split the delivery into two tranches so neither warehouse is overloaded?",
+          "vi": "Liệu có khả thi không nếu chia lô giao hàng thành hai đợt để không kho nào bị quá tải?"
+        }
+      ],
+      "tip": "'Were + S + to + V' là đảo ngữ điều kiện loại 2 dùng thăm dò kịch bản một cách lịch thiệp, không áp đặt.",
+      "question": "Choose the diplomatic hypothetical framing: “___ the kickoff by one week, both legal teams could finalize review.”",
+      "choices": [
+        "Were we to defer",
+        "If we will defer",
+        "Were we deferred",
+        "Should we deferred"
+      ],
+      "answerIndex": 0,
+      "rationale": "'Were we to defer' là đảo ngữ giả định lịch sự tương đương 'If we deferred / were to defer'.",
+      "questionBank": [
+        {
+          "id": "c1-cross-cultural-tone::q1",
+          "question": "Choose the diplomatic hypothetical framing: “___ the kickoff by one week, both legal teams could finalize review.”",
+          "choices": [
+            "Were we to defer",
+            "If we will defer",
+            "Were we deferred",
+            "Should we deferred"
+          ],
+          "answerIndex": 0,
+          "rationale": "'Were we to defer' là đảo ngữ giả định lịch sự tương đương 'If we deferred / were to defer'."
+        },
+        {
+          "id": "c1-cross-cultural-tone::q2",
+          "question": "Which phrasing best softens a request to revise a senior partner's draft timeline?",
+          "choices": [
+            "Your timeline is unrealistic; rewrite it.",
+            "Might we revisit the May milestones slightly so compliance has adequate sign-off time?",
+            "You must change May immediately.",
+            "Were you to fail, it's on you."
+          ],
+          "answerIndex": 1,
+          "rationale": "'Might we revisit... slightly so...' mở hướng điều chỉnh cộng tác, tránh đối đầu."
+        },
+        {
+          "id": "c1-cross-cultural-tone::q3",
+          "question": "Complete the exploratory question: “I wonder whether it would be ___ to test the integration in staging first.”",
+          "choices": [
+            "redundant",
+            "compulsory",
+            "feasible",
+            "negligible"
+          ],
+          "answerIndex": 2,
+          "rationale": "'feasible' (khả thi) phù hợp với cấu trúc thăm dò lịch sự 'wonder whether it would be feasible'."
+        }
+      ],
+      "applicationTask": {
+        "id": "c1-cross-cultural-tone::apply1",
+        "prompt": "Propose splitting a large software migration into two phases to a cautious partner.",
+        "choices": [
+          "Were we to phase the migration across two weekends, operational risk to live orders would remain minimal.",
+          "You must split the migration into two weekends regardless.",
+          "Were we phased the migration, risk will minimal.",
+          "Might it feasible that we forced two weekends?"
+        ],
+        "answerIndex": 0,
+        "rationale": "Đảo ngữ 'Were we to phase...' vừa đề xuất giải pháp cụ thể vừa tôn trọng sự thận trọng của đối tác.",
+        "focus": "Explore high-stakes compromises tactfully with inverted conditionals.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "c1-data-synthesis",
+      "order": 6,
+      "title": "Tổng hợp dữ liệu phức hợp và giới hạn phạm vi kết luận",
+      "level": "C1",
+      "objective": "Phân biệt tương quan với nhân quả và giới hạn lập luận bằng insofar as, albeit, disproportionately.",
+      "explanation": "Báo cáo phân tích C1 đòi hỏi độ chính xác khái niệm cao: tránh đánh đồng tương quan với nhân quả (correlation does not establish causation), giới hạn phạm vi đúng đắn (insofar as = trong chừng mực mà), và diễn đạt ngoại lệ nhỏ (albeit = mặc dù chỉ).",
+      "focus": "The trend is encouraging insofar as new accounts are concerned, albeit from a small base.",
+      "examples": [
+        {
+          "en": "Correlation between overtime and output does not establish causation without workload controls.",
+          "vi": "Mối tương quan giữa làm thêm giờ và sản lượng không chứng minh quan hệ nhân quả nếu thiếu kiểm soát khối lượng việc."
+        },
+        {
+          "en": "Support tickets declined by 14%, albeit primarily among returning enterprise subscribers.",
+          "vi": "Số phiếu hỗ trợ đã giảm 14%, mặc dù chủ yếu ở nhóm khách hàng doanh nghiệp quay lại."
+        }
+      ],
+      "tip": "Chú ý: 'albeit' thường nối trực tiếp cụm giới từ, tính từ hoặc trạng từ (không cần lặp lại động từ to be).",
+      "question": "Choose the accurate scope qualifier: “The benchmark is useful ___ it reflects real checkout traffic.”",
+      "choices": [
+        "whereas to",
+        "albeit",
+        "notwithstanding",
+        "insofar as"
+      ],
+      "answerIndex": 3,
+      "rationale": "'insofar as' giới hạn mức độ hữu ích của chỉ số theo đúng điều kiện dữ liệu phản ánh.",
+      "questionBank": [
+        {
+          "id": "c1-data-synthesis::q1",
+          "question": "Choose the accurate scope qualifier: “The benchmark is useful ___ it reflects real checkout traffic.”",
+          "choices": [
+            "whereas to",
+            "albeit",
+            "notwithstanding",
+            "insofar as"
+          ],
+          "answerIndex": 3,
+          "rationale": "'insofar as' giới hạn mức độ hữu ích của chỉ số theo đúng điều kiện dữ liệu phản ánh."
+        },
+        {
+          "id": "c1-data-synthesis::q2",
+          "question": "Complete the nuance clause: “Regional margins improved, ___ at a slower pace than projected.”",
+          "choices": [
+            "albeit",
+            "insofar",
+            "due to",
+            "unless"
+          ],
+          "answerIndex": 0,
+          "rationale": "'albeit + cụm giới từ' bổ sung một chi tiết hạn chế nhưng không phủ nhận vế chính."
+        },
+        {
+          "id": "c1-data-synthesis::q3",
+          "question": "Which statement maintains analytical rigor when interpreting survey data?",
+          "choices": [
+            "Because login frequency rose, retention is 100% caused by logins.",
+            "Higher login frequency correlates with renewal, though it does not prove causation.",
+            "Logins are disproportionately albeit causation.",
+            "Insofar as proven, correlation equals causation."
+          ],
+          "answerIndex": 1,
+          "rationale": "Tách bạch rõ ràng giữa 'correlates with' và 'prove causation'."
+        }
+      ],
+      "applicationTask": {
+        "id": "c1-data-synthesis::apply1",
+        "prompt": "Report a 9% productivity gain that occurred mainly in one department using a small sample.",
+        "choices": [
+          "Throughput rose 9%, proving permanent improvement across every division.",
+          "Overall throughput rose 9%, albeit disproportionately concentrated in Team East where the sample size remains modest.",
+          "Throughput rose 9% insofar causation was established.",
+          "Team East caused 9% growth, albeit proves nothing."
+        ],
+        "answerIndex": 1,
+        "rationale": "Kết hợp 'albeit disproportionately concentrated...' thể hiện chính xác mức độ và giới hạn mẫu.",
+        "focus": "Synthesize nuanced quantitative findings without overclaiming.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "c1-restructuring-clarity",
+      "order": 7,
+      "title": "Truyền thông tái cấu trúc và kiểm soát tính mơ hồ",
+      "level": "C1",
+      "objective": "Diễn đạt quá trình chuyển tiếp rõ ràng với with a view to, pending ratification, supersede.",
+      "explanation": "Trong thông báo thay đổi tổ chức hoặc quy chế, ngôn từ mơ hồ gây hoang mang cho nhân viên. Trình độ C1 sử dụng chính xác pending (trong khi chờ đợi), supersede (thay thế hiệu lực cho), và with a view to + V-ing (với định hướng nhằm...).",
+      "focus": "This org chart supersedes the 2025 charter, pending final board ratification.",
+      "examples": [
+        {
+          "en": "We are consolidating regional desks with a view to streamlining client handoffs.",
+          "vi": "Chúng tôi đang hợp nhất các bộ phận khu vực với định hướng tinh gọn việc bàn giao khách hàng."
+        },
+        {
+          "en": "Existing reporting lines remain active pending formal ratification of the Q2 charter.",
+          "vi": "Các tuyến báo cáo hiện hành vẫn giữ nguyên hiệu lực trong khi chờ phê chuẩn chính thức điều lệ quý 2."
+        }
+      ],
+      "tip": "Lưu ý bẫy TOEIC kinh điển: trong 'with a view TO', chữ 'to' là giới từ nên động từ theo sau BẮT BUỘC ở dạng V-ing.",
+      "question": "Choose the correct verb form: “Operations are merging teams with a view to ___ duplicate handoffs.”",
+      "choices": [
+        "eliminate",
+        "eliminated",
+        "eliminating",
+        "be eliminated"
+      ],
+      "answerIndex": 2,
+      "rationale": "'to' trong 'with a view to' là giới từ nên đi với V-ing ('eliminating').",
+      "questionBank": [
+        {
+          "id": "c1-restructuring-clarity::q1",
+          "question": "Choose the correct verb form: “Operations are merging teams with a view to ___ duplicate handoffs.”",
+          "choices": [
+            "eliminate",
+            "eliminated",
+            "eliminating",
+            "be eliminated"
+          ],
+          "answerIndex": 2,
+          "rationale": "'to' trong 'with a view to' là giới từ nên đi với V-ing ('eliminating')."
+        },
+        {
+          "id": "c1-restructuring-clarity::q2",
+          "question": "Which verb means 'replace an older rule or document with a newer valid version'?",
+          "choices": [
+            "fluctuate",
+            "prohibit",
+            "defer",
+            "supersede"
+          ],
+          "answerIndex": 3,
+          "rationale": "'supersede' nghĩa là thay thế (văn bản/quy định mới có hiệu lực thay bản cũ)."
+        },
+        {
+          "id": "c1-restructuring-clarity::q3",
+          "question": "What does 'pending final ratification' mean in an organizational memo?",
+          "choices": [
+            "Waiting until official approval is formally granted",
+            "Permanently rejected by leadership",
+            "Already finalized two quarters ago",
+            "Optional for regional managers"
+          ],
+          "answerIndex": 0,
+          "rationale": "'pending + danh từ' chỉ trạng thái tạm thời trong lúc chờ phê duyệt chính thức."
+        }
+      ],
+      "applicationTask": {
+        "id": "c1-restructuring-clarity::apply1",
+        "prompt": "Inform staff that an updated travel reimbursement guide replaces the 2024 guide once Finance signs off.",
+        "choices": [
+          "Pending to ratify, all guidelines are deleted today.",
+          "With a view to supersede 2024, Finance signed already.",
+          "Pending Finance sign-off next week, the 2024 guidelines remain in force before being superseded by the revised policy.",
+          "The new guide supersedes nothing pending with a view to sign."
+        ],
+        "answerIndex": 2,
+        "rationale": "Nêu rõ quy định hiện hành trong thời gian chờ ('Pending...') và thời điểm thay thế ('superseded by...'), tránh khoảng trống mơ hồ.",
+        "focus": "Eliminate transition ambiguity in organizational communications.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "c1-counterfactual-policy",
+      "order": 8,
+      "title": "Lập luận phản thực tế và đánh giá tác động chính sách",
+      "level": "C1",
+      "objective": "Xây dựng lập luận đánh giá chính sách bằng but for, Had + S + V3, và mệnh đề điều kiện hỗn hợp.",
+      "explanation": "Để đánh giá quyết định hoặc chính sách đã triển khai, C1 dùng phép phản thực tế (counterfactual): Had the committee delayed..., But for the backup reserve... (= nếu không có...), và điều kiện hỗn hợp (Had we invested earlier, we would now enjoy...) nối nguyên nhân quá khứ với kết quả hiện tại.",
+      "focus": "But for the automated alerts, the outage would have gone unnoticed overnight.",
+      "examples": [
+        {
+          "en": "But for the emergency reserve fund, the plant could not have sustained operations in Q1.",
+          "vi": "Nếu không nhờ quỹ dự phòng khẩn cấp, nhà máy đã không thể duy trì vận hành trong quý 1."
+        },
+        {
+          "en": "Had we standardized templates two years ago, regional onboarding would be far smoother today.",
+          "vi": "Giá mà chúng ta chuẩn hóa biểu mẫu cách đây hai năm thì việc hội nhập nhân sự khu vực hôm nay đã trôi chảy hơn nhiều."
+        }
+      ],
+      "tip": "'But for + cụm danh từ' có thể thay thế cả mệnh đề 'If it hadn't been for...' trong văn phong trang trọng.",
+      "question": "Choose the exact counterfactual preposition: “___ the legal team's rapid intervention, the dispute would have escalated.”",
+      "choices": [
+        "Insofar as",
+        "But for",
+        "Notwithstanding",
+        "Albeit"
+      ],
+      "answerIndex": 1,
+      "rationale": "'But for + N' nghĩa là 'Nếu không có sự can thiệp kịp thời của bộ phận pháp chế...'.",
+      "questionBank": [
+        {
+          "id": "c1-counterfactual-policy::q1",
+          "question": "Choose the exact counterfactual preposition: “___ the legal team's rapid intervention, the dispute would have escalated.”",
+          "choices": [
+            "Insofar as",
+            "But for",
+            "Notwithstanding",
+            "Albeit"
+          ],
+          "answerIndex": 1,
+          "rationale": "'But for + N' nghĩa là 'Nếu không có sự can thiệp kịp thời của bộ phận pháp chế...'."
+        },
+        {
+          "id": "c1-counterfactual-policy::q2",
+          "question": "Complete the mixed conditional: “Had the firm modernized its ERP in 2023, staff ___ manual reconciliations today.”",
+          "choices": [
+            "had not run",
+            "will not run",
+            "would not be running",
+            "would not ran"
+          ],
+          "answerIndex": 2,
+          "rationale": "Nguyên nhân quá khứ ('Had ... modernized') kéo theo kết quả ở hiện tại ('today') -> dùng 'would not be running'."
+        },
+        {
+          "id": "c1-counterfactual-policy::q3",
+          "question": "Which sentence evaluates a policy intervention concisely?",
+          "choices": [
+            "Had not the cap introduced, budget rose.",
+            "If the cap wasn't introduced, spending exceeded 22%.",
+            "But for introduced the cap, spending would exceed.",
+            "Had the cap not been introduced, travel spending would have exceeded budget by 22%."
+          ],
+          "answerIndex": 3,
+          "rationale": "Đảo ngữ phủ định loại 3 chuẩn: 'Had the cap NOT been introduced...' (không đảo 'Had not the cap')."
+        }
+      ],
+      "applicationTask": {
+        "id": "c1-counterfactual-policy::apply1",
+        "prompt": "Argue in a post-mortem review that early vendor diversification prevented a Q3 production halt.",
+        "choices": [
+          "If we wouldn't diversify, Q3 stopped completely.",
+          "Had not we diversified vendors, assembly would stop.",
+          "But for we diversified early, Q3 stopped.",
+          "But for our earlier vendor diversification, port congestion would have halted assembly lines throughout Q3."
+        ],
+        "answerIndex": 3,
+        "rationale": "'But for + cụm danh từ, S + would have + V3' thể hiện lập luận phản thực tế sắc bén.",
+        "focus": "Evaluate policy impact cleanly with counterfactual syntax.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "c1-crisis-alignment",
+      "order": 9,
+      "title": "Thông cáo khủng hoảng và đồng bộ các bên liên quan",
+      "level": "C1",
+      "objective": "Sử dụng mệnh đề quan hệ với giới từ (whereby, by which, in respect of which) để làm rõ cơ chế phối hợp.",
+      "explanation": "Trong thông cáo sự cố hoặc quy trình phối hợp đa bên, C1 dùng giới từ + đại từ quan hệ (the mechanism by which, a protocol whereby, the terms in respect of which) để tránh câu dài rời rạc và xác định rõ vai trò từng bên.",
+      "focus": "We have established a protocol whereby all affected clients receive hourly updates.",
+      "examples": [
+        {
+          "en": "Management instituted a tiered escalation channel whereby critical tickets bypass initial triage.",
+          "vi": "Ban lãnh đạo đã thiết lập kênh báo cáo phân tầng, theo đó các sự cố nghiêm trọng bỏ qua bước sàng lọc ban đầu."
+        },
+        {
+          "en": "The framework sets clear benchmarks against which vendor recovery will be measured.",
+          "vi": "Khung đánh giá đặt ra các chuẩn mực rõ ràng để làm thước đo cho quá trình khôi phục của nhà cung cấp."
+        }
+      ],
+      "tip": "Trong cụm 'giới từ + which/whom' (by which, against which), KHÔNG được dùng 'that' (*by that* là sai ngữ pháp).",
+      "question": "Choose the correct prepositional relative pronoun: “The board approved a mechanism ___ audit findings are tracked weekly.”",
+      "choices": [
+        "whereby",
+        "by that",
+        "whereof it",
+        "which by"
+      ],
+      "answerIndex": 0,
+      "rationale": "'whereby' (= by which / according to which) giới thiệu cơ chế vận hành một quy trình.",
+      "questionBank": [
+        {
+          "id": "c1-crisis-alignment::q1",
+          "question": "Choose the correct prepositional relative pronoun: “The board approved a mechanism ___ audit findings are tracked weekly.”",
+          "choices": [
+            "whereby",
+            "by that",
+            "whereof it",
+            "which by"
+          ],
+          "answerIndex": 0,
+          "rationale": "'whereby' (= by which / according to which) giới thiệu cơ chế vận hành một quy trình."
+        },
+        {
+          "id": "c1-crisis-alignment::q2",
+          "question": "Complete the formal criterion sentence: “These are the service levels ___ our SLA credits are calculated.”",
+          "choices": [
+            "on that",
+            "on which",
+            "whom on",
+            "whereby to"
+          ],
+          "answerIndex": 1,
+          "rationale": "Giới từ 'on' đặt trước 'which' (based on these levels -> on which); không dùng 'that' sau giới từ."
+        },
+        {
+          "id": "c1-crisis-alignment::q3",
+          "question": "Which crisis update clearly assigns stakeholder responsibility?",
+          "choices": [
+            "We have a liaison whereby people call.",
+            "Operations made a liaison through that press asks.",
+            "Operations has designated a single liaison through whom all press inquiries are routed.",
+            "The mechanism by that we recover is secret."
+          ],
+          "answerIndex": 2,
+          "rationale": "'through whom' dùng đúng cho đại từ chỉ người ('a single liaison') sau giới từ."
+        }
+      ],
+      "applicationTask": {
+        "id": "c1-crisis-alignment::apply1",
+        "prompt": "Describe a new communication protocol where regional leads send consolidated status digests every four hours.",
+        "choices": [
+          "We have launched a crisis cadence whereby regional leads submit consolidated digests every four hours.",
+          "We launched a cadence by that leads report.",
+          "We created a protocol through whom digests are sent.",
+          "The cadence against that leads report is hourly."
+        ],
+        "answerIndex": 0,
+        "rationale": "'whereby + S + V' diễn tả rõ cơ chế phối hợp trong tình huống khủng hoảng.",
+        "focus": "Define multi-stakeholder crisis mechanisms with prepositional relatives.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    },
+    {
+      "id": "c1-rhetorical-precision",
+      "order": 10,
+      "title": "Lập luận thuyết phục và cấu trúc song song cấp cao",
+      "level": "C1",
+      "objective": "Kết hợp song song cấu trúc (parallelism), far from + V-ing và be it ... or ... để kết luận có sức nặng.",
+      "explanation": "Một kết luận thuyết phục ở cấp độ C1 đảm bảo cấu trúc song song chặt chẽ giữa các vế, dùng be it A or B để bao quát các tình huống, far from + V-ing để bác bỏ nhận định sai, và all the more + tính từ để nhấn mạnh tính cấp thiết.",
+      "focus": "Far from slowing delivery, automated checks make release handoffs all the more reliable.",
+      "examples": [
+        {
+          "en": "Be it an internal audit or an external inspection, consistent documentation remains our strongest safeguard.",
+          "vi": "Dù là kiểm toán nội bộ hay thanh tra bên ngoài, hồ sơ nhất quán vẫn là lá chắn vững chắc nhất của chúng ta."
+        },
+        {
+          "en": "Far from adding bureaucracy, standardized templates make cross-team reviews all the more efficient.",
+          "vi": "Không hề làm tăng tính quan liêu, các biểu mẫu chuẩn hóa khiến việc rà soát liên phòng ban càng hiệu quả hơn."
+        }
+      ],
+      "tip": "Kiểm tra cấu trúc song song: các yếu tố nối bằng 'and / or / both...and / not only...but also' phải cùng từ loại (cùng danh từ, cùng V-ing, hoặc cùng mệnh đề).",
+      "question": "Choose the option with strict grammatical parallelism:",
+      "choices": [
+        "Success depends on clear ownership, to escalate, and following.",
+        "Success depends on clear ownership, escalating timely, and to follow through.",
+        "Success depends on clearly owning, timely escalation, and follow-through.",
+        "Success depends on clear ownership, timely escalation, and consistent follow-through."
+      ],
+      "answerIndex": 3,
+      "rationale": "Cả ba thành phần đều là cụm danh từ đồng dạng ('tính từ + danh từ').",
+      "questionBank": [
+        {
+          "id": "c1-rhetorical-precision::q1",
+          "question": "Choose the option with strict grammatical parallelism:",
+          "choices": [
+            "Success depends on clear ownership, to escalate, and following.",
+            "Success depends on clear ownership, escalating timely, and to follow through.",
+            "Success depends on clearly owning, timely escalation, and follow-through.",
+            "Success depends on clear ownership, timely escalation, and consistent follow-through."
+          ],
+          "answerIndex": 3,
+          "rationale": "Cả ba thành phần đều là cụm danh từ đồng dạng ('tính từ + danh từ')."
+        },
+        {
+          "id": "c1-rhetorical-precision::q2",
+          "question": "Complete the rhetorical rebuttal: “Far from ___ innovation, clear guardrails give teams confidence to ship.”",
+          "choices": [
+            "stifling",
+            "stifle",
+            "to stifle",
+            "stifled"
+          ],
+          "answerIndex": 0,
+          "rationale": "Sau giới từ 'from' trong 'Far from' phải dùng danh động từ V-ing ('stifling')."
+        },
+        {
+          "id": "c1-rhetorical-precision::q3",
+          "question": "What does 'Be it A or B' accomplish at the start of a formal recommendation?",
+          "choices": [
+            "Excludes both A and B from consideration",
+            "Covers two contrasting cases inclusively with concise formal emphasis",
+            "Postpones a decision until next year",
+            "Replaces a third conditional hypothesis"
+          ],
+          "answerIndex": 1,
+          "rationale": "'Be it A or B' (= whether it is A or B) bao quát trang trọng cả hai trường hợp."
+        }
+      ],
+      "applicationTask": {
+        "id": "c1-rhetorical-precision::apply1",
+        "prompt": "Write a persuasive closing statement showing that rigorous QA accelerates rather than slows product delivery.",
+        "choices": [
+          "Far from delay launches, QA is making delivery and to predict milestones.",
+          "Far from delaying launches, rigorous QA eliminates late rework, making every milestone all the more predictable.",
+          "Be it launch or delaying, QA slow down nothing.",
+          "Rigorous QA depends on speed, thoroughness, and to be consistent."
+        ],
+        "answerIndex": 1,
+        "rationale": "'Far from + V-ing' kết hợp 'making every milestone all the more predictable' tạo kết luận chặt chẽ, thuyết phục.",
+        "focus": "Craft persuasive executive conclusions with balanced parallelism.",
+        "evidenceType": "contextual-application-mcq"
+      }
+    }
+  ],
+  "evidencePolicy": {
+    "minimumUniqueQuestions": 3,
+    "practiceAccuracyThreshold": 0.8,
+    "label": "practice_threshold_met",
+    "disclaimer": "A lesson practice threshold is a local learning signal, not CEFR certification or proof of transfer to real communication. Listening and speaking are not measured by this question bank."
+  }
+}

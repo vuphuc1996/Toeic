@@ -3407,8 +3407,8 @@
       "verb_forms": null,
       "examples": [
         {
-          "en": "The sales team contacted twelve prospective clients this week.",
-          "vi": "Đội ngũ bán hàng đã liên hệ mười hai khách hàng tiềm năng trong tuần này.",
+          "en": "The sales team contacted twelve promising prospects this week.",
+          "vi": "Đội ngũ kinh doanh đã liên hệ với mười hai khách hàng tiềm năng đầy triển vọng trong tuần này.",
           "sense_index": 0
         }
       ],
@@ -4148,6 +4148,47 @@
         "mandatory password reset"
       ],
       "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "procure-v",
+      "word": "procure",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thu mua, cung ứng vật tư",
+          "definition_en": "to obtain goods, materials, or services for an organization, especially through a formal purchasing process",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "procure",
+        "vs_es": "procures",
+        "v2": "procured",
+        "v3": "procured",
+        "ving": "procuring"
+      },
+      "examples": [
+        {
+          "en": "The purchasing department aims to procure industrial machinery from certified local suppliers.",
+          "vi": "Phòng thu mua đặt mục tiêu cung ứng máy móc công nghiệp từ các nhà cung cấp địa phương đã được chứng nhận.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "procure supplies",
+        "procure equipment",
+        "procure materials"
+      ],
+      "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
     }
   ]

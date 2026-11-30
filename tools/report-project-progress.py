@@ -14,6 +14,7 @@ def main():
     listening=load('data/listening/listening-library.json')['listening']
     readings=load('data/readings/reading-library.json')['readings']
     foundation=load('data/learning-path/pre-a1-a1.json')['lessons']
+    b1_c1_lessons=load('data/learning-path/b1-c1.json')['lessons']
     alphabet_sounds=load('data/learning-path/alphabet-sounds.json')['letters']
     foundation_listening_all=load('data/learning-path/foundation-listening.json')['clips']
     foundation_listening_core=[x for x in foundation_listening_all if not x.get('supplementary')]
@@ -40,7 +41,7 @@ def main():
     objective_total=sum(len(load(path)[collection]) for path,collection in objective_collections)
     objective_mapped=len({(x['resourceFile'],x['resourceCollection'],rid) for x in objective_map for rid in x.get('resourceIds',[])})
     diag=load('data/learning-path/placement-diagnostic.json')['questions']
-    stages={str(x.get('level','')).upper() for x in foundation}
+    stages={str(x.get('level','')).upper() for x in [*foundation,*b1_c1_lessons]}
     listening_q=sum(len(x.get('questions',[])) for x in listening)
     reading_q=sum(len(x.get('questions',[])) for x in readings)
     p5n=len(p5.get('questions',[]))

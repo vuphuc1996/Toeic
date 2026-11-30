@@ -4196,6 +4196,76 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "sole-source-adj",
+      "word": "sole-source",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thu mua từ nguồn duy nhất (chỉ định thầu)",
+          "definition_en": "characterizing a contract or procurement awarded to a single supplier without open competitive bidding",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The agency justified a sole-source contract because only one manufacturer possessed the specialized technology.",
+          "vi": "Cơ quan đã giải trình hợp đồng chỉ định thầu vì chỉ có duy nhất một nhà sản xuất sở hữu công nghệ chuyên dụng này.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sole-source contract",
+        "sole-source procurement",
+        "sole-source supplier"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "stevedore-n",
+      "word": "stevedore",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "công nhân hoặc doanh nghiệp bốc dỡ hàng cảng",
+          "definition_en": "a person or firm employed at a dock to load and unload cargo from ships",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The terminal operator hired additional stevedores to handle the surge in container volume.",
+          "vi": "Đơn vị vận hành bến cảng đã thuê thêm công nhân bốc dỡ để xử lý lượng hàng container tăng đột biến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "stevedore company",
+        "hire stevedores",
+        "port stevedore crew"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

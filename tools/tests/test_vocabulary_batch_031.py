@@ -1,0 +1,85 @@
+"""Regression checks for TOEIC vocabulary expansion Batch 031."""
+from __future__ import annotations
+import json
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def read_json(rel: str):
+    return json.loads((ROOT / rel).read_text(encoding="utf-8"))
+
+
+class VocabularyBatch031Tests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.manifest = read_json("data/manifest.json")
+        cls.batch = read_json("data/vocabulary/batch-031.json")
+        cls.canonical = {}
+        cls.canonical_letter = {}
+        cls.by_word = {}
+        for item in cls.manifest["letters"]:
+            doc = read_json(item["file"].removeprefix("./"))
+            for row in doc["words"]:
+                cls.canonical[row["id"]] = row
+                cls.canonical_letter[row["id"]] = item["letter"]
+                cls.by_word[row["word"].casefold()] = row
+
+    def test_batch_metadata_and_inventory_delta(self):
+        self.assertEqual(self.batch["batch"], "031")
+        self.assertEqual(self.batch["version"], "2.95.88")
+        self.assertEqual(self.batch["count"], 33)
+        self.assertEqual(len(self.batch["words"]), 33)
+        ids = [row["id"] for row in self.batch["words"]]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertEqual(self.manifest["totalWords"], 1314)
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1281)
+        self.assertEqual(self.manifest["releaseAdditionIds"], ids)
+        profile_1281 = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1281)
+        self.assertEqual(profile_1281["releaseAdditionIds"], ids)
+        self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
+        self.assertEqual(self.batch["ipaSummary"]["populated"], 0)
+        self.assertEqual(self.batch["ipaSummary"]["leftBlank"], 33)
+        self.assertEqual(self.batch["reciprocalLinksSummary"]["addedReciprocalLinks"], 0)
+
+    def test_every_batch_record_matches_its_canonical_letter_inventory(self):
+        for row in self.batch["words"]:
+            self.assertIn(row["id"], self.canonical)
+            self.assertEqual(self.canonical[row["id"]], row)
+            self.assertEqual(row["word"][0].upper(), self.canonical_letter[row["id"]])
+            self.assertEqual(row["cefr_level"], row["senses"][0]["cefr_level"])
+            self.assertEqual(row["word_family"], [])
+            has_verb = any(s.get("pos") == "v" for s in row["senses"])
+            if has_verb:
+                self.assertIsInstance(row["verb_forms"], dict)
+                self.assertEqual(row["verb_forms"]["v1"], row["word"])
+            else:
+                self.assertIsNone(row["verb_forms"])
+            self.assertFalse(row["phonetic"].get("us"))
+            self.assertGreaterEqual(len(row["collocations"]), 3)
+            self.assertTrue(row["examples"][0]["en"].strip())
+            self.assertTrue(row["examples"][0]["vi"].strip())
+            self.assertEqual(row["examples"][0]["sense_index"], 0)
+
+    def test_new_headwords_are_unique_and_topics_are_canonical(self):
+        words = [row["word"].casefold() for row in self.batch["words"]]
+        self.assertEqual(len(words), len(set(words)))
+        categories = {item["id"] for item in read_json("data/categories.json")["categories"]}
+        for row in self.batch["words"]:
+            self.assertTrue(row["topics"])
+            self.assertTrue(set(row["topics"]).issubset(categories))
+            self.assertTrue(all(sense["definition_en"].strip() and sense["meaning_vi"].strip() for sense in row["senses"]))
+
+    def test_prospect_p1_example_remediation_preserved(self):
+        prospect = self.canonical["prospect-n"]
+        self.assertIn("promising prospects", prospect["examples"][0]["en"])
+        self.assertIn("khách hàng tiềm năng", prospect["examples"][0]["vi"])
+
+    def test_ci_registers_this_batch_test(self):
+        workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
+        self.assertIn("-p 'test_vocabulary_batch_031.py'", workflow)
+
+
+if __name__ == "__main__":
+    unittest.main()

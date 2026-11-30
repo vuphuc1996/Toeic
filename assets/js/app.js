@@ -1,23 +1,23 @@
-import { LocalNotificationProvider } from './notification-provider.js?__release=2.95.87';
-import { buildRobotLearningInsights } from './robot-learning-insights.js?__release=2.95.87';
-import { MOCK_MODES, createMockExam, getExamQuestions, getMockSectionForTime, scoreMockExam, countMockPool, isQuestionMockEligible } from './mock-engine.js?__release=2.95.87';
-import { buildMockScoreReadiness } from './mock-score-readiness.js?__release=2.95.87';
-import { archiveAllPracticeAnswersForRetry, archivePracticeAnswerForRetry, countAttemptedPracticeQuestions, ensurePracticeProgress, getPracticeAttemptCount, getPracticeAttemptHistory, recordPracticeAnswer, summarizePracticeProgress, stagePracticeChoice, getPracticeDraftChoice, getPracticeDraftEntries, isPracticeDraftSetComplete, summarizePracticeDraftSet, commitPracticeDraftSet } from './practice-progress.js?__release=2.95.87';
-import { chooseSentenceCompletionQuestion, validateSentenceCompletionBank } from './sentence-completion.js?__release=2.95.87';
-import { buildObjectiveResourceIndex, buildObjectiveCriterionIndex, ensureObjectiveProgress, recordObjectiveAttempt, recordExplanationRubric, summarizeAllObjectives, summarizeOutcomeCriteria, summarizeCriterionWeaknesses, listDueRecallItems } from './learning-outcome-progress.js?__release=2.95.87';
-import { recordFoundationAttempt, summarizeFoundationLesson, recordFoundationApplicationAttempt, summarizeFoundationApplication, recordFoundationRecallAttempt, listDueFoundationRecallItems, recordFoundationProductionAttempt, recordFoundationProductionRevision, summarizeFoundationOutcomeProgress, summarizeFoundationProductionPortfolio, buildFoundationProductionPortfolioMarkdown } from './foundation-evidence.js?__release=2.95.87';
-import { recordFoundationReadingAttempt, summarizeFoundationReading } from './foundation-reading-evidence.js?__release=2.95.87';
-import { recordFoundationListeningAttempt, summarizeFoundationListening } from './foundation-listening-evidence.js?__release=2.95.87';
-import { recordAlphabetSoundPractice, summarizeAlphabetSoundProgress } from './alphabet-sound-progress.js?__release=2.95.87';
-import { buildMockQuestionSchedule, getMockScheduledQuestion, getMockTransitionLeadIn, getMockQuestionTimeRemaining } from './mock-flow.js?__release=2.95.87';
-import { detectLegacyReleaseAdditionRepair } from './vocabulary-release-integrity.js?__release=2.95.87';
-import { createRobotBuddy } from './robot-buddy.js?__release=2.95.87';
-import { renderAdditionalFlashSenses } from './flashcard-senses.js?__release=2.95.87';
-import { getLearnerFacingRelatedGlossaryDefinition } from './related-glossary-quality.js?__release=2.95.87';
-import { createLearnerBackup, validateLearnerBackup } from './learner-data-backup.js?__release=2.95.87';
+import { LocalNotificationProvider } from './notification-provider.js?__release=2.95.88';
+import { buildRobotLearningInsights } from './robot-learning-insights.js?__release=2.95.88';
+import { MOCK_MODES, createMockExam, getExamQuestions, getMockSectionForTime, scoreMockExam, countMockPool, isQuestionMockEligible } from './mock-engine.js?__release=2.95.88';
+import { buildMockScoreReadiness } from './mock-score-readiness.js?__release=2.95.88';
+import { archiveAllPracticeAnswersForRetry, archivePracticeAnswerForRetry, countAttemptedPracticeQuestions, ensurePracticeProgress, getPracticeAttemptCount, getPracticeAttemptHistory, recordPracticeAnswer, summarizePracticeProgress, stagePracticeChoice, getPracticeDraftChoice, getPracticeDraftEntries, isPracticeDraftSetComplete, summarizePracticeDraftSet, commitPracticeDraftSet } from './practice-progress.js?__release=2.95.88';
+import { chooseSentenceCompletionQuestion, validateSentenceCompletionBank } from './sentence-completion.js?__release=2.95.88';
+import { buildObjectiveResourceIndex, buildObjectiveCriterionIndex, ensureObjectiveProgress, recordObjectiveAttempt, recordExplanationRubric, summarizeAllObjectives, summarizeOutcomeCriteria, summarizeCriterionWeaknesses, listDueRecallItems } from './learning-outcome-progress.js?__release=2.95.88';
+import { recordFoundationAttempt, summarizeFoundationLesson, recordFoundationApplicationAttempt, summarizeFoundationApplication, recordFoundationRecallAttempt, listDueFoundationRecallItems, recordFoundationProductionAttempt, recordFoundationProductionRevision, summarizeFoundationOutcomeProgress, summarizeFoundationProductionPortfolio, buildFoundationProductionPortfolioMarkdown } from './foundation-evidence.js?__release=2.95.88';
+import { recordFoundationReadingAttempt, summarizeFoundationReading } from './foundation-reading-evidence.js?__release=2.95.88';
+import { recordFoundationListeningAttempt, summarizeFoundationListening } from './foundation-listening-evidence.js?__release=2.95.88';
+import { recordAlphabetSoundPractice, summarizeAlphabetSoundProgress } from './alphabet-sound-progress.js?__release=2.95.88';
+import { buildMockQuestionSchedule, getMockScheduledQuestion, getMockTransitionLeadIn, getMockQuestionTimeRemaining } from './mock-flow.js?__release=2.95.88';
+import { detectLegacyReleaseAdditionRepair } from './vocabulary-release-integrity.js?__release=2.95.88';
+import { createRobotBuddy } from './robot-buddy.js?__release=2.95.88';
+import { renderAdditionalFlashSenses } from './flashcard-senses.js?__release=2.95.88';
+import { getLearnerFacingRelatedGlossaryDefinition } from './related-glossary-quality.js?__release=2.95.88';
+import { createLearnerBackup, validateLearnerBackup } from './learner-data-backup.js?__release=2.95.88';
 
 // Keep this release marker synchronized with data/manifest.json and sw.js.
-const APP_RELEASE_VERSION = '2.95.87';
+const APP_RELEASE_VERSION = '2.95.88';
 function releaseDataUrl(path, version = APP_RELEASE_VERSION) {
   const url = new URL(path, document.baseURI);
   url.searchParams.set('__release', version);
@@ -256,13 +256,14 @@ async function loadData() {
   const declaredTotal=manifest.letters.reduce((sum,item)=>sum+(Number.isInteger(item.count)?item.count:0),0);
   if(!Number.isInteger(manifest.totalWords)||declaredTotal!==manifest.totalWords) throw new Error(`Manifest không nhất quán: tổng count A–Z là ${declaredTotal}, totalWords là ${manifest.totalWords}.`);
   const fetchReleaseJson=(path)=>fetch(releaseDataUrl(path,manifest.version),{cache:'reload'});
-  const [categoryResponse,relatedResponse,grammarResponse,readingResponse,listeningResponse,foundationResponse,foundationReadingResponse,foundationReadingExtendedResponse,foundationListeningResponse,alphabetSoundResponse,placementResponse,placementMapResponse,objectiveMapResponse,objectiveOutcomesResponse,objectiveCriterionMapResponse,...letterResponses]=await Promise.all([
+  const [categoryResponse,relatedResponse,grammarResponse,readingResponse,listeningResponse,foundationResponse,b1c1Response,foundationReadingResponse,foundationReadingExtendedResponse,foundationListeningResponse,alphabetSoundResponse,placementResponse,placementMapResponse,objectiveMapResponse,objectiveOutcomesResponse,objectiveCriterionMapResponse,...letterResponses]=await Promise.all([
     fetchReleaseJson(manifest.categories),
     fetchReleaseJson('./data/related-terms.json').catch(()=>null),
     fetchReleaseJson('./data/grammar/lessons.json'),
     fetchReleaseJson('./data/readings/reading-library.json'),
     fetchReleaseJson('./data/listening/listening-library.json'),
     fetchReleaseJson('./data/learning-path/pre-a1-a1.json'),
+    fetchReleaseJson('./data/learning-path/b1-c1.json'),
     fetchReleaseJson('./data/learning-path/foundation-reading.json'),
     fetchReleaseJson('./data/learning-path/foundation-reading-extended.json'),
     fetchReleaseJson('./data/learning-path/foundation-listening.json'),
@@ -279,6 +280,7 @@ async function loadData() {
   if(!readingResponse.ok) throw new Error('Không đọc được thư viện đọc hiểu.');
   if(!listeningResponse.ok) throw new Error('Không đọc được thư viện nghe hiểu.');
   if(!foundationResponse.ok) throw new Error('Không đọc được lộ trình học từ đầu.');
+  if(!b1c1Response.ok) throw new Error('Không đọc được lộ trình B1–C1.');
   if(!foundationReadingResponse.ok) throw new Error('Không đọc được thư viện đọc hiểu Foundation.');
   if(!foundationReadingExtendedResponse.ok) throw new Error('Không đọc được thư viện đọc hiểu A2 mở rộng.');
   if(!foundationListeningResponse.ok) throw new Error('Không đọc được thư viện nghe hiểu Foundation.');
@@ -288,7 +290,7 @@ async function loadData() {
   if(!objectiveMapResponse.ok) throw new Error('Không đọc được bản đồ mục tiêu học tập.');
   if(!objectiveOutcomesResponse.ok) throw new Error('Không đọc được khung tiêu chí kết quả học tập.');
   if(!objectiveCriterionMapResponse.ok) throw new Error('Không đọc được bản đồ câu hỏi–tiêu chí kết quả học tập.');
-  const [categoryData,grammarData,readingData,listeningData,foundationData,foundationReadingData,foundationReadingExtendedData,foundationListeningData,alphabetSoundData,placementData,placementMapData,objectiveMapData,objectiveOutcomesData,objectiveCriterionMapData]=await Promise.all([categoryResponse.json(),grammarResponse.json(),readingResponse.json(),listeningResponse.json(),foundationResponse.json(),foundationReadingResponse.json(),foundationReadingExtendedResponse.json(),foundationListeningResponse.json(),alphabetSoundResponse.json(),placementResponse.json(),placementMapResponse.json(),objectiveMapResponse.json(),objectiveOutcomesResponse.json(),objectiveCriterionMapResponse.json()]);
+  const [categoryData,grammarData,readingData,listeningData,foundationData,b1c1Data,foundationReadingData,foundationReadingExtendedData,foundationListeningData,alphabetSoundData,placementData,placementMapData,objectiveMapData,objectiveOutcomesData,objectiveCriterionMapData]=await Promise.all([categoryResponse.json(),grammarResponse.json(),readingResponse.json(),listeningResponse.json(),foundationResponse.json(),b1c1Response.json(),foundationReadingResponse.json(),foundationReadingExtendedResponse.json(),foundationListeningResponse.json(),alphabetSoundResponse.json(),placementResponse.json(),placementMapResponse.json(),objectiveMapResponse.json(),objectiveOutcomesResponse.json(),objectiveCriterionMapResponse.json()]);
   const sentenceCompletionResponse=await fetchReleaseJson('./data/practice/part5-sentence-completion.json');
   if(!sentenceCompletionResponse.ok)throw new Error('Không đọc được ngân hàng TOEIC Part 5.');
   const sentenceCompletionData=await sentenceCompletionResponse.json();
@@ -315,7 +317,7 @@ async function loadData() {
   state.grammarLessons=Array.isArray(grammarData.lessons)?grammarData.lessons:[];
   state.readings=Array.isArray(readingData.readings)?readingData.readings:[];
   state.listening=Array.isArray(listeningData.listening)?listeningData.listening:[];
-  state.foundationLessons=Array.isArray(foundationData.lessons)?foundationData.lessons:[];
+  state.foundationLessons=[...(Array.isArray(foundationData.lessons)?foundationData.lessons:[]),...(Array.isArray(b1c1Data.lessons)?b1c1Data.lessons:[])];
   state.foundationReadingPassages=Array.isArray(foundationReadingData.passages)?foundationReadingData.passages:[];
   state.foundationReadingExtendedPassages=Array.isArray(foundationReadingExtendedData.passages)?foundationReadingExtendedData.passages:[];
   try{const saved=JSON.parse(localStorage.getItem('toeic:foundation-reading-progress:v1')||'{}');state.foundationReadingProgress=saved&&typeof saved==='object'?saved:{};}catch{state.foundationReadingProgress={};}
@@ -2343,7 +2345,7 @@ function finalizePlacementDiagnostic(){
  const domainRows=Object.values(domainCounts).map(d=>`<div class="placement-result-row"><strong>${escapeHtml(d.label)}</strong><span>${d.correct}/${d.total} câu đúng</span></div>`).join('');
  openLearningDetail({kind:'learning-detail',title:'Kết quả đánh giá điểm bắt đầu',subtitle:'Kết quả tham khảo từ bài kiểm tra ngắn',eyebrow:'YOUR PERSONAL START POINT',content:`<section class="foundation-question"><p class="foundation-kicker">ĐỀ XUẤT ĐIỂM BẮT ĐẦU</p><h2>${recommended}</h2><p>${recommended==='PRE-A1'?'Nên bắt đầu từ nền tảng và điều chỉnh sau khi học thêm.':`Bạn có thể bắt đầu từ ${recommended}; không cần hoàn thành các chặng thấp hơn trước.`}</p></section><section class="detail-section"><h3>Kết quả theo cấp độ</h3>${rows}</section><section class="detail-section"><h3>Kết quả theo nhóm nội dung</h3>${domainRows||'<p>Chưa có bản đồ nội dung để phân tích.</p>'}<p class="placement-disclaimer">Nhóm nội dung chỉ phản ánh các câu đã làm trong bài kiểm tra này, không phải điểm kỹ năng toàn diện.</p></section><section class="detail-section placement-question-review"><h3>Xem lại từng câu và đáp án</h3>${qs.map((q,i)=>{const selected=s.answers[q.id],ok=selected===q.answerIndex;return `<article class="mock-review-question"><h4>Câu ${i+1} · ${ok?'Đúng':'Chưa đúng'}</h4><p>${escapeHtml(q.prompt)}</p><p>Bạn chọn: <strong>${escapeHtml(q.choices[selected]||'Chưa trả lời')}</strong></p><p>Đáp án: <strong>${escapeHtml(q.choices[q.answerIndex]||'')}</strong></p><p>${escapeHtml(q.rationale||'')}</p></article>`;}).join('')}</section><p class="placement-disclaimer">Ngưỡng gợi ý: ít nhất 3/4 câu đúng ở cấp độ đó. Đây chỉ là mẫu trắc nghiệm ngắn về từ vựng, ngữ pháp và đọc hiểu; chưa đánh giá nghe, nói, viết, tốc độ xử lý hay toàn bộ năng lực CEFR/TOEIC.</p><button type="button" class="primary-button" data-placement-apply="${recommended}">Áp dụng ${recommended} làm điểm bắt đầu</button><button type="button" class="secondary-button" data-placement-retry>Làm lại bài đánh giá</button>`});
 }
-function applyPlacementLevel(level){if(!['PRE-A1','A1','A2','B1'].includes(level))return;state.foundationStartLevel=level;try{localStorage.setItem('toeic:learning-start-level:v1',level);}catch{}closeLearningFocus();renderFoundationPath();toast(`Đã đặt điểm bắt đầu ${level}.`);}
+function applyPlacementLevel(level){if(!['PRE-A1','A1','A2','B1','B2','C1'].includes(level))return;state.foundationStartLevel=level;try{localStorage.setItem('toeic:learning-start-level:v1',level);}catch{}closeLearningFocus();renderFoundationPath();toast(`Đã đặt điểm bắt đầu ${level}.`);}
 
 function foundationProductionTasks(lesson){
  const tasks=[lesson?.productionTask,...(Array.isArray(lesson?.additionalProductionTasks)?lesson.additionalProductionTasks:[])].filter(task=>task&&typeof task==='object'&&String(task.id||'').trim());
@@ -2402,7 +2404,7 @@ function renderFoundationPath(){
  }).join(''):`<article class="learning-card foundation-card foundation-empty"><div class="learning-card-top"><span class="learning-category">${escapeHtml(selected)}</span><span class="learning-level">Đang xây dựng</span></div><h3>Chặng ${escapeHtml(selected)} chưa được phát hành</h3><p>Không tự động đưa bạn quay về Pre-A1/A1. Bạn vẫn có thể tiếp tục với từ điển, Ngữ pháp, Đọc hiểu, Nghe và Thi thử hiện có.</p><div class="learning-card-footer"><small>Nội dung sẽ được bổ sung theo lộ trình.</small><button type="button" class="secondary-button" data-go="dictionary">Mở từ điển →</button></div></article>`;
 }
 function renderFoundationOutcomeDashboard(selected, lessons) {
- const stageOrder={'PRE-A1':0,'A1':1,'A2':2};
+ const stageOrder={'PRE-A1':0,'A1':1,'A2':2,'B1':3,'B2':4,'C1':5};
  const hostLevels=selected==='ALL'?Object.keys(stageOrder):Object.keys(stageOrder).filter(level=>stageOrder[level]>=(stageOrder[selected]??0));
  const outcomes=summarizeFoundationOutcomeProgress(state.foundationProgress,lessons,state.foundationOutcomeRegistry||{},Date.now());
  const groups=[

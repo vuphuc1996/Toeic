@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the remaining 132 missing US IPA review queue without fabricating phonetic data."""
+"""Build the remaining missing US IPA review queue without fabricating phonetic data."""
 from __future__ import annotations
 
 import argparse
@@ -21,6 +21,8 @@ def build_queue(root: Path = ROOT) -> dict[str, Any]:
     version = manifest["version"]
 
     patch_path = root / f"patches/v{version}/batch-001-us-ipa.json"
+    if not patch_path.is_file():
+        patch_path = root / "patches/v2.95.87/batch-001-us-ipa.json"
     patch = json.loads(patch_path.read_text(encoding="utf-8")) if patch_path.is_file() else {}
     excluded_pre028 = {row["id"]: row for row in patch.get("excludedPre028Candidates", [])}
 
@@ -29,6 +31,9 @@ def build_queue(root: Path = ROOT) -> dict[str, Any]:
 
     b29_path = root / "data/vocabulary/batch-029.json"
     b29_ids = {w["id"] for w in json.loads(b29_path.read_text(encoding="utf-8"))["words"]} if b29_path.is_file() else set()
+
+    b31_path = root / "data/vocabulary/batch-031.json"
+    b31_ids = {w["id"] for w in json.loads(b31_path.read_text(encoding="utf-8"))["words"]} if b31_path.is_file() else set()
 
     records: list[dict[str, Any]] = []
     total_canonical = 0
@@ -65,6 +70,9 @@ def build_queue(root: Path = ROOT) -> dict[str, Any]:
             elif rid in b29_ids:
                 warning = "Batch 029 advanced vocabulary expansion headword; phonetic review pending"
                 category = "batch_029_expansion"
+            elif rid in b31_ids:
+                warning = "Batch 031 domain vocabulary expansion headword; phonetic review pending"
+                category = "batch_031_expansion"
             else:
                 warning = "General canonical vocabulary missing US IPA; phonetic review pending"
                 category = "general_missing"
@@ -98,7 +106,7 @@ def build_queue(root: Path = ROOT) -> dict[str, Any]:
         "title": f"Remaining US IPA Review Queue ({len(records)} records)",
         "policy": (
             "No IPA values are fabricated, inferred from spelling, or silently chosen between "
-            "contrasting pronunciations. All 132 blank records remain strictly unmutated in canonical "
+            f"contrasting pronunciations. All {len(records)} blank records remain strictly unmutated in canonical "
             "vocabulary files pending independent authoritative verification."
         ),
         "totalCanonical": total_canonical,

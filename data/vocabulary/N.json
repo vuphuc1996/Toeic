@@ -703,6 +703,41 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "no-show-n",
+      "word": "no-show",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khách không đến theo lịch hẹn đã xác nhận",
+          "definition_en": "a client, guest, or traveler who has a confirmed appointment or reservation but fails to arrive without providing prior notice",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HOTEL",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Because the conference attendees were no-shows, the restaurant released their private dining room to walk-in patrons.",
+          "vi": "Vì những người tham dự hội nghị đã không đến theo lịch hẹn, nhà hàng đã chuyển phòng ăn riêng của họ cho khách vãng lai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "no-show penalty",
+        "no-show rate",
+        "hotel no-show"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

@@ -1910,6 +1910,41 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "telecommuting-n",
+      "word": "telecommuting",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chế độ làm việc từ xa",
+          "definition_en": "the regular practice of working from a home office or remote location using networked computers and communications tools",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company updated its employee handbook to establish clear performance metrics for hybrid telecommuting.",
+          "vi": "Công ty đã cập nhật sổ tay nhân viên để thiết lập các chỉ số đánh giá hiệu quả rõ ràng cho chế độ làm việc từ xa kết hợp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "telecommuting policy",
+        "enable telecommuting",
+        "hybrid telecommuting"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

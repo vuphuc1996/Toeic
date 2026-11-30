@@ -1,0 +1,1223 @@
+{
+  "schemaVersion": 1,
+  "batch": "031",
+  "version": "2.95.88",
+  "focus": "Under-covered TOEIC domains: Procurement & Contracts, Logistics & Shipping, Accounting & Finance, HR & Workplace Policy, Facilities & Safety, and Customer Service & Business Travel",
+  "count": 33,
+  "editorialStatus": "original editorial draft; independent lexical review pending; CEFR levels are editorial estimates by sense",
+  "sourcePolicy": "Definitions, Vietnamese meanings, TOEIC workplace examples and collocations are project-authored editorial content based on docs/reports/VOCABULARY_BATCH_031_CANDIDATE_QUEUE.md. No US IPA is supplied in this batch because pronunciation entries were not independently source-verified. No Word Family links are added without an exact, sense-matched canonical relationship. CEFR labels are editorial estimates, not official alignment.",
+  "sources": [],
+  "ipaSummary": {
+    "populated": 0,
+    "leftBlank": 33,
+    "blankWords": [
+      "counteroffer",
+      "concessionaire",
+      "procure",
+      "request for proposal",
+      "sole-source",
+      "liquidated damages",
+      "demurrage",
+      "waybill",
+      "stevedore",
+      "cross-docking",
+      "replenish",
+      "consignment agreement",
+      "bookkeeping",
+      "liquidity",
+      "chart of accounts",
+      "capital expenditure",
+      "attrition",
+      "headhunter",
+      "telecommuting",
+      "job fair",
+      "job rotation",
+      "asphyxiation",
+      "decontamination",
+      "ergonomic",
+      "eyewash",
+      "lockout",
+      "retrofitting",
+      "ventilation system",
+      "cancellation fee",
+      "courtesy shuttle",
+      "no-show",
+      "lost and found",
+      "excess baggage"
+    ]
+  },
+  "reciprocalLinksSummary": {
+    "addedReciprocalLinks": 0,
+    "modifiedExistingRecords": 0,
+    "note": "All 33 new records have empty word_family arrays. No relationship was inferred from topic similarity or surface spelling."
+  },
+  "words": [
+    {
+      "id": "counteroffer-n",
+      "word": "counteroffer",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lời đề nghị đối ứng",
+          "definition_en": "an offer made in response to another offer during a negotiation, proposing alternative terms or pricing",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The vendor rejected our initial proposal and submitted a counteroffer with a five percent discount.",
+          "vi": "Nhà cung cấp đã từ chối đề xuất ban đầu của chúng tôi và đưa ra lời đề nghị đối ứng với mức chiết khấu 5%.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "submit a counteroffer",
+        "accept a counteroffer",
+        "reject a counteroffer"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "concessionaire-n",
+      "word": "concessionaire",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đơn vị được nhượng quyền kinh doanh",
+          "definition_en": "a person or commercial enterprise that has been granted the exclusive right to sell goods or provide services on another party's premises",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The airport authority selected a new food service concessionaire for the international terminal.",
+          "vi": "Cơ quan quản lý sân bay đã chọn một đơn vị nhượng quyền dịch vụ ăn uống mới cho nhà ga quốc tế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "airport concessionaire",
+        "concessionaire agreement",
+        "licensed concessionaire"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "procure-v",
+      "word": "procure",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thu mua, cung ứng vật tư",
+          "definition_en": "to obtain goods, materials, or services for an organization, especially through a formal purchasing process",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "procure",
+        "vs_es": "procures",
+        "v2": "procured",
+        "v3": "procured",
+        "ving": "procuring"
+      },
+      "examples": [
+        {
+          "en": "The purchasing department aims to procure industrial machinery from certified local suppliers.",
+          "vi": "Phòng thu mua đặt mục tiêu cung ứng máy móc công nghiệp từ các nhà cung cấp địa phương đã được chứng nhận.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "procure supplies",
+        "procure equipment",
+        "procure materials"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "request-for-proposal-n",
+      "word": "request for proposal",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "yêu cầu báo giá và giải pháp (RFP)",
+          "definition_en": "a formal document that outlines a project's requirements and invites contractors to bid on supplying the required solution",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The logistics firm issued a request for proposal to several enterprise software developers.",
+          "vi": "Công ty vận chuyển đã phát hành hồ sơ yêu cầu báo giá tới một số đơn vị phát triển phần mềm doanh nghiệp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "issue a request for proposal",
+        "draft a request for proposal",
+        "evaluate a request for proposal"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "sole-source-adj",
+      "word": "sole-source",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thu mua từ nguồn duy nhất (chỉ định thầu)",
+          "definition_en": "characterizing a contract or procurement awarded to a single supplier without open competitive bidding",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The agency justified a sole-source contract because only one manufacturer possessed the specialized technology.",
+          "vi": "Cơ quan đã giải trình hợp đồng chỉ định thầu vì chỉ có duy nhất một nhà sản xuất sở hữu công nghệ chuyên dụng này.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sole-source contract",
+        "sole-source procurement",
+        "sole-source supplier"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "liquidated-damages-n",
+      "word": "liquidated damages",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tiền bồi thường thiệt hại được định trước",
+          "definition_en": "a predetermined amount of compensation agreed upon by the parties to a contract to be paid if one party breaches the agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The construction contract included a liquidated damages clause of two thousand dollars per day of delay.",
+          "vi": "Hợp đồng xây dựng bao gồm điều khoản bồi thường thiệt hại ước tính hai nghìn đô la cho mỗi ngày chậm trễ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "liquidated damages clause",
+        "pay liquidated damages",
+        "assess liquidated damages"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "demurrage-n",
+      "word": "demurrage",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phí lưu tàu, phí lưu container quá hạn",
+          "definition_en": "a charge payable to a shipping company for detaining a freight ship or container beyond the agreed loading or unloading period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Port congestion caused significant delivery delays and resulted in unexpected demurrage fees.",
+          "vi": "Tình trạng tắc nghẽn cảng đã gây ra sự chậm trễ giao hàng đáng kể và phát sinh phí lưu tàu ngoài dự kiến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "demurrage fees",
+        "demurrage charges",
+        "incur demurrage"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "waybill-n",
+      "word": "waybill",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vận đơn giao nhận hàng hóa",
+          "definition_en": "a formal document providing comprehensive details and shipping instructions relating to a consignment of goods",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The customs officer examined the air waybill to verify the sender and recipient addresses.",
+          "vi": "Nhân viên hải quan đã kiểm tra vận đơn hàng không để xác minh địa chỉ người gửi và người nhận.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "air waybill",
+        "sea waybill",
+        "inspect the waybill"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "stevedore-n",
+      "word": "stevedore",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "công nhân hoặc doanh nghiệp bốc dỡ hàng cảng",
+          "definition_en": "a person or firm employed at a dock to load and unload cargo from ships",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The terminal operator hired additional stevedores to handle the surge in container volume.",
+          "vi": "Đơn vị vận hành bến cảng đã thuê thêm công nhân bốc dỡ để xử lý lượng hàng container tăng đột biến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "stevedore company",
+        "hire stevedores",
+        "port stevedore crew"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "cross-docking-n",
+      "word": "cross-docking",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "kỹ thuật phân phối chuyển tiếp không lưu kho",
+          "definition_en": "a logistics procedure where incoming cargo is directly transferred to outbound vehicles with little or no intermediate storage",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Implementing cross-docking at the central hub reduced inventory holding costs by twenty percent.",
+          "vi": "Việc triển khai chuyển tiếp không lưu kho tại trung tâm phân phối đã giảm 20% chi phí lưu kho.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "cross-docking facility",
+        "cross-docking operation",
+        "cross-docking warehouse"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "replenish-v",
+      "word": "replenish",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bổ sung, làm đầy lại lượng tồn kho",
+          "definition_en": "to refill or restock inventory or materials to a required level",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "replenish",
+        "vs_es": "replenishes",
+        "v2": "replenished",
+        "v3": "replenished",
+        "ving": "replenishing"
+      },
+      "examples": [
+        {
+          "en": "The store manager called the regional warehouse to replenish shelves before the holiday weekend.",
+          "vi": "Quản lý cửa hàng đã gọi điện tới kho khu vực để bổ sung hàng lên kệ trước dịp cuối tuần nghỉ lễ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "replenish stock",
+        "replenish inventory",
+        "replenish supplies"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "consignment-agreement-n",
+      "word": "consignment agreement",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thỏa thuận bán hàng ký gửi",
+          "definition_en": "a contractual agreement in which goods are placed in the custody of a vendor who pays the supplier only after items are sold",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Under the consignment agreement, the retailer returns any unsold merchandise at the end of the quarter.",
+          "vi": "Theo thỏa thuận bán hàng ký gửi, nhà bán lẻ sẽ trả lại bất kỳ hàng hóa nào chưa bán được vào cuối quý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sign a consignment agreement",
+        "consignment agreement terms",
+        "standard consignment agreement"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "bookkeeping-n",
+      "word": "bookkeeping",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghiệp vụ ghi chép sổ sách kế toán",
+          "definition_en": "the systematic activity of recording the financial transactions and accounts of a business",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Accurate bookkeeping is essential for preparing transparent financial statements at year-end.",
+          "vi": "Việc ghi chép sổ sách kế toán chính xác là điều cần thiết để lập báo cáo tài chính minh bạch vào cuối năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "double-entry bookkeeping",
+        "bookkeeping system",
+        "accurate bookkeeping"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "liquidity-n",
+      "word": "liquidity",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tính thanh khoản tài chính",
+          "definition_en": "the degree to which an enterprise has readily available cash or assets that can quickly be converted into cash without loss of value",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The chief financial officer maintained adequate liquidity to cover short-term operating liabilities.",
+          "vi": "Giám đốc tài chính đã duy trì tính thanh khoản đầy đủ để chi trả cho các khoản nợ ngắn hạn trong hoạt động.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "maintain liquidity",
+        "liquidity ratio",
+        "cash liquidity"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "chart-of-accounts-n",
+      "word": "chart of accounts",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hệ thống tài khoản kế toán",
+          "definition_en": "a structured index of all accounts used in an organization's general ledger to categorize financial transactions",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The auditor reviewed the corporate chart of accounts to ensure that travel expenses were categorized consistently.",
+          "vi": "Kiểm toán viên đã xem xét hệ thống tài khoản kế toán doanh nghiệp để đảm bảo các chi phí đi lại được phân loại nhất quán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "standard chart of accounts",
+        "update the chart of accounts",
+        "corporate chart of accounts"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "capital-expenditure-n",
+      "word": "capital expenditure",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chi phí đầu tư tài sản cố định (CapEx)",
+          "definition_en": "funds allocated by a corporation to purchase, upgrade, or maintain long-term physical assets such as facilities and machinery",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The board of directors approved a capital expenditure of five million dollars to automate the assembly line.",
+          "vi": "Hội đồng quản trị đã thông qua khoản chi phí đầu tư tài sản cố định 5 triệu đô la để tự động hóa dây chuyền lắp ráp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "approve capital expenditure",
+        "annual capital expenditure",
+        "capital expenditure budget"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "attrition-n",
+      "word": "attrition",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự hao hụt nhân sự tự nhiên",
+          "definition_en": "the gradual reduction in workforce numbers as employees resign or retire without being immediately replaced",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Management decided to reduce operational overhead through natural staff attrition rather than involuntary layoffs.",
+          "vi": "Ban quản lý đã quyết định giảm chi phí hoạt động thông qua sự hao hụt nhân sự tự nhiên thay vì sa thải bắt buộc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "staff attrition",
+        "attrition rate",
+        "natural attrition"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "headhunter-n",
+      "word": "headhunter",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chuyên gia tuyển dụng nhân sự cấp cao",
+          "definition_en": "an executive search specialist or recruitment agency hired to find and attract qualified senior candidates for specialized positions",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The board retained a reputable headhunter to identify qualified candidates for the vacant chief executive officer role.",
+          "vi": "Hội đồng quản trị đã thuê một chuyên gia săn đầu người uy tín để tìm kiếm các ứng viên đạt chuẩn cho vị trí tổng giám đốc còn trống.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "executive headhunter",
+        "hire a headhunter",
+        "retain a headhunter"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "telecommuting-n",
+      "word": "telecommuting",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chế độ làm việc từ xa",
+          "definition_en": "the regular practice of working from a home office or remote location using networked computers and communications tools",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company updated its employee handbook to establish clear performance metrics for hybrid telecommuting.",
+          "vi": "Công ty đã cập nhật sổ tay nhân viên để thiết lập các chỉ số đánh giá hiệu quả rõ ràng cho chế độ làm việc từ xa kết hợp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "telecommuting policy",
+        "enable telecommuting",
+        "hybrid telecommuting"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "job-fair-n",
+      "word": "job fair",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ngày hội việc làm, hội chợ nghề nghiệp",
+          "definition_en": "an organized event where job seekers meet corporate recruiters and submit resumes to various employers",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Human resources representatives attended the university job fair to recruit graduating engineering students.",
+          "vi": "Đại diện phòng nhân sự đã tham dự ngày hội việc làm của trường đại học để tuyển dụng sinh viên tốt nghiệp ngành kỹ thuật.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "annual job fair",
+        "attend a job fair",
+        "university job fair"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "job-rotation-n",
+      "word": "job rotation",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "luân chuyển công việc định kỳ",
+          "definition_en": "the structured lateral transfer of staff members among different departments or roles to broaden professional competence",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The management trainee curriculum incorporates job rotation across finance, sales, and supply chain operations.",
+          "vi": "Chương trình đào tạo quản trị viên tập sự kết hợp luân chuyển công việc qua các bộ phận tài chính, bán hàng và chuỗi cung ứng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "job rotation program",
+        "implement job rotation",
+        "department job rotation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "asphyxiation-n",
+      "word": "asphyxiation",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự ngạt khí, thiếu dưỡng khí trong không gian kín",
+          "definition_en": "a life-threatening condition caused by severe deprivation of oxygen or excessive toxic gas concentration in an enclosed workspace",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Safety protocols require technicians entering confined storage tanks to wear breathing apparatus to prevent asphyxiation.",
+          "vi": "Các quy chuẩn an toàn yêu cầu kỹ thuật viên khi vào bể chứa kín phải đeo thiết bị thở để phòng ngừa sự ngạt khí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "risk of asphyxiation",
+        "prevent asphyxiation",
+        "asphyxiation hazard"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "decontamination-n",
+      "word": "decontamination",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình khử nhiễm, làm sạch chất độc hại",
+          "definition_en": "the systematic process of neutralizing and removing chemical, biological, or radioactive contaminants from premises and equipment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The laboratory underwent thorough decontamination before researchers were permitted to re-enter the facility.",
+          "vi": "Phòng thí nghiệm đã trải qua quy trình khử nhiễm kỹ lưỡng trước khi các nhà nghiên cứu được phép quay trở lại cơ sở.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "decontamination procedure",
+        "decontamination station",
+        "thorough decontamination"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "ergonomic-adj",
+      "word": "ergonomic",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "công thái học, thiết kế tối ưu hóa tư thế",
+          "definition_en": "designed to maximize comfort, posture, and physical efficiency while minimizing workplace strain and fatigue",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The firm furnished the open-plan office with ergonomic chairs to help prevent employee repetitive strain injuries.",
+          "vi": "Công ty đã trang bị cho văn phòng mở các loại ghế công thái học để giúp phòng ngừa chấn thương do vận động lặp lại cho nhân viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "ergonomic chair",
+        "ergonomic keyboard",
+        "ergonomic assessment"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "eyewash-n",
+      "word": "eyewash",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "trạm rửa mắt khẩn cấp",
+          "definition_en": "a dedicated plumbing apparatus designed to flush corrosive chemicals or hazardous dust immediately from the eyes in an industrial emergency",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The safety inspector confirmed that the emergency eyewash station was unobstructed and fully operational.",
+          "vi": "Thanh tra an toàn đã xác nhận rằng trạm rửa mắt khẩn cấp không bị vật cản và hoạt động hoàn hảo.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "emergency eyewash station",
+        "eyewash unit",
+        "inspect the eyewash"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "lockout-n",
+      "word": "lockout",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình khóa cách ly nguồn năng lượng nguy hiểm",
+          "definition_en": "an industrial safety protocol that physically locks energy isolation devices to ensure machinery cannot be energized during maintenance",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Maintenance technicians strictly followed the lockout tagout procedure before servicing the high-voltage electrical panel.",
+          "vi": "Các kỹ thuật viên bảo trì đã tuân thủ nghiêm ngặt quy trình khóa cách ly nguồn điện trước khi sửa chữa bảng điện cao thế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "lockout tagout procedure",
+        "lockout device",
+        "safety lockout"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "retrofitting-n",
+      "word": "retrofitting",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự cải tạo, trang bị bổ sung thiết bị hiện đại",
+          "definition_en": "the addition of modern equipment, energy-efficient fixtures, or safety mechanisms to an older building or industrial system",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The commercial building reduced electricity consumption through the retrofitting of automated LED lighting controls.",
+          "vi": "Tòa nhà thương mại đã giảm tiêu thụ điện năng thông qua việc cải tạo bổ sung hệ thống điều khiển chiếu sáng LED tự động.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "building retrofitting",
+        "retrofitting project",
+        "energy retrofitting"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "ventilation-system-n",
+      "word": "ventilation system",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hệ thống thông gió tòa nhà",
+          "definition_en": "mechanical equipment engineered to circulate fresh air and exhaust stale or contaminated air throughout an enclosed facility",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Building maintenance replaced the primary air filters in the central ventilation system to improve indoor air quality.",
+          "vi": "Bộ phận bảo trì tòa nhà đã thay thế các bộ lọc khí chính trong hệ thống thông gió trung tâm để cải thiện chất lượng không khí trong nhà.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "install a ventilation system",
+        "central ventilation system",
+        "inspect the ventilation system"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "cancellation-fee-n",
+      "word": "cancellation fee",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phí hủy đặt chỗ hoặc dịch vụ",
+          "definition_en": "a penalty charge assessed when a customer terminates a scheduled travel booking, hotel reservation, or service agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TRAVEL",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Passengers who cancel their flight reservations within twenty-four hours of departure will be charged a cancellation fee.",
+          "vi": "Hành khách hủy đặt chỗ chuyến bay trong vòng 24 giờ trước giờ khởi hành sẽ phải chịu phí hủy dịch vụ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "incur a cancellation fee",
+        "waive the cancellation fee",
+        "charge a cancellation fee"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "courtesy-shuttle-n",
+      "word": "courtesy shuttle",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "xe buýt đưa đón miễn phí",
+          "definition_en": "a complimentary motor transit service provided by a hotel, airport, or conference venue for transport between designated destinations",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HOTEL",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Hotel guests can take the complimentary courtesy shuttle directly to the downtown convention center.",
+          "vi": "Khách lưu trú tại khách sạn có thể đi xe buýt đưa đón miễn phí thẳng đến trung tâm hội nghị trung tâm thành phố.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "airport courtesy shuttle",
+        "courtesy shuttle service",
+        "hotel courtesy shuttle"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "no-show-n",
+      "word": "no-show",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khách không đến theo lịch hẹn đã xác nhận",
+          "definition_en": "a client, guest, or traveler who has a confirmed appointment or reservation but fails to arrive without providing prior notice",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HOTEL",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Because the conference attendees were no-shows, the restaurant released their private dining room to walk-in patrons.",
+          "vi": "Vì những người tham dự hội nghị đã không đến theo lịch hẹn, nhà hàng đã chuyển phòng ăn riêng của họ cho khách vãng lai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "no-show penalty",
+        "no-show rate",
+        "hotel no-show"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "lost-and-found-n",
+      "word": "lost and found",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bộ phận hoặc quầy quản lý đồ thất lạc",
+          "definition_en": "a designated administrative counter or repository where misplaced personal items are held for owner retrieval",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The passenger contacted the airline lost and found department to report an umbrella left in the seating lounge.",
+          "vi": "Hành khách đã liên hệ với bộ phận quản lý đồ thất lạc của hãng hàng không để báo cáo một chiếc ô để quên tại phòng chờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "lost and found counter",
+        "turn in to lost and found",
+        "airline lost and found"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "excess-baggage-n",
+      "word": "excess baggage",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành lý quá cước, vượt trọng lượng quy định",
+          "definition_en": "passenger luggage that exceeds the airline's standard weight or piece allowances and incurs supplementary freight fees",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The international passenger paid a surcharge at the check-in desk for twenty kilograms of excess baggage.",
+          "vi": "Hành khách quốc tế đã trả một khoản phụ phí tại quầy làm thủ tục cho 20 kg hành lý quá cước.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "excess baggage fee",
+        "excess baggage charges",
+        "pay for excess baggage"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    }
+  ]
+}

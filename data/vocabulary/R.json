@@ -4382,6 +4382,117 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "request-for-proposal-n",
+      "word": "request for proposal",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "yêu cầu báo giá và giải pháp (RFP)",
+          "definition_en": "a formal document that outlines a project's requirements and invites contractors to bid on supplying the required solution",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The logistics firm issued a request for proposal to several enterprise software developers.",
+          "vi": "Công ty vận chuyển đã phát hành hồ sơ yêu cầu báo giá tới một số đơn vị phát triển phần mềm doanh nghiệp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "issue a request for proposal",
+        "draft a request for proposal",
+        "evaluate a request for proposal"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "replenish-v",
+      "word": "replenish",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bổ sung, làm đầy lại lượng tồn kho",
+          "definition_en": "to refill or restock inventory or materials to a required level",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "replenish",
+        "vs_es": "replenishes",
+        "v2": "replenished",
+        "v3": "replenished",
+        "ving": "replenishing"
+      },
+      "examples": [
+        {
+          "en": "The store manager called the regional warehouse to replenish shelves before the holiday weekend.",
+          "vi": "Quản lý cửa hàng đã gọi điện tới kho khu vực để bổ sung hàng lên kệ trước dịp cuối tuần nghỉ lễ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "replenish stock",
+        "replenish inventory",
+        "replenish supplies"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "retrofitting-n",
+      "word": "retrofitting",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự cải tạo, trang bị bổ sung thiết bị hiện đại",
+          "definition_en": "the addition of modern equipment, energy-efficient fixtures, or safety mechanisms to an older building or industrial system",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The commercial building reduced electricity consumption through the retrofitting of automated LED lighting controls.",
+          "vi": "Tòa nhà thương mại đã giảm tiêu thụ điện năng thông qua việc cải tạo bổ sung hệ thống điều khiển chiếu sáng LED tự động.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "building retrofitting",
+        "retrofitting project",
+        "energy retrofitting"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

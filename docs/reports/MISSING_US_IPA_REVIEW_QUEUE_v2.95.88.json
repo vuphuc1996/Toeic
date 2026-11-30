@@ -1,0 +1,3165 @@
+{
+  "schemaVersion": 1,
+  "release": "2.95.88",
+  "title": "Remaining US IPA Review Queue (165 records)",
+  "policy": "No IPA values are fabricated, inferred from spelling, or silently chosen between contrasting pronunciations. All 165 blank records remain strictly unmutated in canonical vocabulary files pending independent authoritative verification.",
+  "totalCanonical": 1314,
+  "populatedUsIpa": 1149,
+  "missingUsIpa": 165,
+  "coveragePercentage": "87.44%",
+  "categoryCounts": {
+    "batch_028_word_family": 40,
+    "batch_029_expansion": 60,
+    "excluded_pre028_ambiguous": 32,
+    "batch_031_expansion": 33
+  },
+  "records": [
+    {
+      "id": "access-badge-n",
+      "word": "access badge",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "thẻ ra vào; thẻ kiểm soát truy cập",
+          "definition_en": "a card or credential used to identify a person and permit entry to specified areas"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/access-badge",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "access-panel-n",
+      "word": "access panel",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "nắp/cửa thăm kỹ thuật; tấm che lối tiếp cận",
+          "definition_en": "a removable cover or small door that allows technicians to reach equipment or services inside a wall, ceiling, or enclosure"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/access-panel",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "accrued-interest-n",
+      "word": "accrued interest",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "lãi dồn tích; tiền lãi phát sinh chưa thanh toán",
+          "definition_en": "interest accumulated on a loan or investment since the previous payment date that has not yet been paid or received"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/accrued-interest",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "advocate-vn",
+      "word": "advocate",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 2,
+      "senses": [
+        {
+          "pos": "v",
+          "cefr_level": "B2",
+          "meaning_vi": "ủng hộ; công khai tán thành",
+          "definition_en": "to publicly support an idea, policy, or course of action"
+        },
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "người ủng hộ; người biện hộ",
+          "definition_en": "a person who publicly supports an idea, policy, or another person"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/advocate",
+      "ambiguityWarning": "POS pronunciation contrast (/ˈæd.və.keɪt/ verb vs /ˈæd.və.kət/ noun).",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "affiliate-n",
+      "word": "affiliate",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n/v",
+          "cefr_level": "B2",
+          "meaning_vi": "đơn vị liên kết; liên kết",
+          "definition_en": "an organization connected to a larger one; to connect formally"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/affiliate",
+      "ambiguityWarning": "POS pronunciation contrast (/əˈfɪl.i.eɪt/ verb vs /əˈfɪl.i.ət/ noun).",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "agenda-item-n",
+      "word": "agenda item",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "mục trong chương trình nghị sự",
+          "definition_en": "an individual topic or task scheduled for discussion at a formal meeting"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/agenda-item",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "air-duct-n",
+      "word": "air duct",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "ống dẫn khí; ống thông gió",
+          "definition_en": "a passage or channel that carries heated, cooled, or ventilated air through a building"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/air-duct",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "air-quality-n",
+      "word": "air quality",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "chất lượng không khí",
+          "definition_en": "the condition of the air in an indoor or outdoor environment, especially in relation to pollutants and particles"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/air-quality",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "applicant-pool-n",
+      "word": "applicant pool",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "nguồn ứng viên dự tuyển",
+          "definition_en": "the group of qualified individuals who have submitted applications for a job opening"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/applicant-pool",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "approximate-adjv",
+      "word": "approximate",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 2,
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "B2",
+          "meaning_vi": "xấp xỉ; gần đúng",
+          "definition_en": "close to an exact amount, number, or value but not completely accurate"
+        },
+        {
+          "pos": "v",
+          "cefr_level": "B2",
+          "meaning_vi": "ước tính; gần bằng",
+          "definition_en": "to be close to an exact amount, number, or value"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/approximate",
+      "ambiguityWarning": "POS pronunciation contrast (/əˈprɑːk.sə.mət/ adj vs /əˈprɑːk.sə.meɪt/ verb).",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "asbestos-n",
+      "word": "asbestos",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "amiăng; vật liệu chứa amiăng",
+          "definition_en": "a fibrous mineral material formerly used in some building products because it resists heat, but whose fibres can seriously harm health"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/asbestos",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "asphyxiation-n",
+      "word": "asphyxiation",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "sự ngạt khí, thiếu dưỡng khí trong không gian kín",
+          "definition_en": "a life-threatening condition caused by severe deprivation of oxygen or excessive toxic gas concentration in an enclosed workspace"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/asphyxiation",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "attrition-n",
+      "word": "attrition",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "sự hao hụt nhân sự tự nhiên",
+          "definition_en": "the gradual reduction in workforce numbers as employees resign or retire without being immediately replaced"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/attrition",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "audit-trail-n",
+      "word": "audit trail",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "dấu vết kiểm toán; hồ sơ truy vết giao dịch",
+          "definition_en": "a chronological set of records that documents the sequence of financial or system actions for verification"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/audit-trail",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "background-check-n",
+      "word": "background check",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "xác minh lý lịch và quá trình công tác",
+          "definition_en": "the formal verification of a job candidate's employment history, credentials, and references prior to hiring"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/background-check",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "backorder-n",
+      "word": "backorder",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "đơn hàng chưa thể giao do thiếu hàng",
+          "definition_en": "an order for goods that are temporarily unavailable"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/backorder",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "balance-sheet-n",
+      "word": "balance sheet",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "bảng cân đối kế toán",
+          "definition_en": "a financial statement summarizing a company's assets, liabilities, and shareholders' equity at a specific date"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/balance-sheet",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "bill-of-lading-n",
+      "word": "bill of lading",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "vận đơn",
+          "definition_en": "an official carrier receipt listing the goods accepted for transport and specifying delivery terms"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/bill-of-lading",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "boardroom-n",
+      "word": "boardroom",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "phòng họp ban lãnh đạo",
+          "definition_en": "a formal meeting room equipped for executive leadership or a board of directors"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/boardroom",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "boiler-n",
+      "word": "boiler",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "nồi hơi; lò đun nước",
+          "definition_en": "a closed vessel or unit that heats water or produces steam for a heating system or industrial process"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/boiler",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "boiler-room-n",
+      "word": "boiler room",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "phòng đặt nồi hơi",
+          "definition_en": "a dedicated room in a building where a boiler and related heating equipment are installed"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/boiler-room",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "bookkeeping-n",
+      "word": "bookkeeping",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "nghiệp vụ ghi chép sổ sách kế toán",
+          "definition_en": "the systematic activity of recording the financial transactions and accounts of a business"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/bookkeeping",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "brand-awareness-n",
+      "word": "brand awareness",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "mức độ nhận diện thương hiệu",
+          "definition_en": "the extent to which target customers recognize and recall a company's name or products"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/brand-awareness",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "breakout-session-n",
+      "word": "breakout session",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "phiên thảo luận nhóm chuyên đề",
+          "definition_en": "a smaller workshop or focused discussion held separately from the main conference gathering"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/breakout-session",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "building-code-n",
+      "word": "building code",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "quy chuẩn xây dựng; bộ quy định xây dựng",
+          "definition_en": "a set of legal requirements governing the design, construction, alteration, and occupancy of buildings"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/building-code",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "building-inspection-n",
+      "word": "building inspection",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "việc kiểm tra công trình/tòa nhà",
+          "definition_en": "an examination of a building to assess its condition and check whether specified requirements have been met"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/building-inspection",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "building-maintenance-n",
+      "word": "building maintenance",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "công tác bảo trì tòa nhà",
+          "definition_en": "the ongoing work of operating, cleaning, inspecting, and repairing a building and its systems"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/building-maintenance",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "building-manager-n",
+      "word": "building manager",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "quản lý tòa nhà",
+          "definition_en": "a person responsible for coordinating a building's daily operations, maintenance, and services for occupants"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/building-manager",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "building-permit-n",
+      "word": "building permit",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "giấy phép xây dựng",
+          "definition_en": "official authorization from a local authority to carry out specified construction or alteration work"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/building-permit",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "bulk-discount-n",
+      "word": "bulk discount",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "chiết khấu mua số lượng lớn",
+          "definition_en": "a reduced unit price offered when a buyer purchases a large quantity of items in a single order"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/bulk-discount",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "cancellation-fee-n",
+      "word": "cancellation fee",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "phí hủy đặt chỗ hoặc dịch vụ",
+          "definition_en": "a penalty charge assessed when a customer terminates a scheduled travel booking, hotel reservation, or service agreement"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/cancellation-fee",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "capital-expenditure-n",
+      "word": "capital expenditure",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "chi phí đầu tư tài sản cố định (CapEx)",
+          "definition_en": "funds allocated by a corporation to purchase, upgrade, or maintain long-term physical assets such as facilities and machinery"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/capital-expenditure",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "cargo-manifest-n",
+      "word": "cargo manifest",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "bảng kê khai hàng hóa vận chuyển",
+          "definition_en": "a detailed inventory document listing all freight items carried on a ship, aircraft, or truck"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/cargo-manifest",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "cash-flow-n",
+      "word": "cash flow",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "dòng tiền",
+          "definition_en": "the total movement of money entering and leaving a business during a given operating period"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/cash-flow",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "chart-of-accounts-n",
+      "word": "chart of accounts",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "hệ thống tài khoản kế toán",
+          "definition_en": "a structured index of all accounts used in an organization's general ledger to categorize financial transactions"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/chart-of-accounts",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "cold-call-n",
+      "word": "cold call",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "cuộc gọi chào hàng trực tiếp chưa hẹn trước",
+          "definition_en": "an unsolicited telephone call or visit made by a salesperson to a prospective customer"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/cold-call",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "compensation-package-n",
+      "word": "compensation package",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "gói lương thưởng và phúc lợi",
+          "definition_en": "the total combination of salary, bonuses, health insurance, and other benefits offered to an employee"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/compensation-package",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "concessionaire-n",
+      "word": "concessionaire",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "đơn vị được nhượng quyền kinh doanh",
+          "definition_en": "a person or commercial enterprise that has been granted the exclusive right to sell goods or provide services on another party's premises"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/concessionaire",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "conference-badge-n",
+      "word": "conference badge",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "thẻ đeo đại biểu hội nghị",
+          "definition_en": "an identification card worn by event participants for admission to halls and sessions"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/conference-badge",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "connecting-flight-n",
+      "word": "connecting flight",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "chuyến bay nối chuyến",
+          "definition_en": "a subsequent flight a traveler boards at an intermediate airport to reach a final destination"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/connecting-flight",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "consignment-agreement-n",
+      "word": "consignment agreement",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "thỏa thuận bán hàng ký gửi",
+          "definition_en": "a contractual agreement in which goods are placed in the custody of a vendor who pays the supplier only after items are sold"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/consignment-agreement",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "consignor-n",
+      "word": "consignor",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "người gửi hàng; bên giao hàng cho đơn vị vận chuyển hoặc bên nhận",
+          "definition_en": "a person or company that sends goods to another person or company, usually for delivery or sale"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/consignor",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "cost-overrun-n",
+      "word": "cost overrun",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "chi phí vượt dự toán; đội vốn",
+          "definition_en": "an unexpected increase in actual project expenses beyond the originally approved budget"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/cost-overrun",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "counteroffer-n",
+      "word": "counteroffer",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "lời đề nghị đối ứng",
+          "definition_en": "an offer made in response to another offer during a negotiation, proposing alternative terms or pricing"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/counteroffer",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "courtesy-shuttle-n",
+      "word": "courtesy shuttle",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "xe buýt đưa đón miễn phí",
+          "definition_en": "a complimentary motor transit service provided by a hotel, airport, or conference venue for transport between designated destinations"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/courtesy-shuttle",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "credit-memo-n",
+      "word": "credit memo",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "phiếu ghi có; thông báo điều chỉnh giảm công nợ",
+          "definition_en": "a commercial document issued by a seller reducing the amount a buyer owes on a previous invoice"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/credit-memo",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "cross-docking-n",
+      "word": "cross-docking",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "kỹ thuật phân phối chuyển tiếp không lưu kho",
+          "definition_en": "a logistics procedure where incoming cargo is directly transferred to outbound vehicles with little or no intermediate storage"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/cross-docking",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "customs-clearance-n",
+      "word": "customs clearance",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "thủ tục thông quan",
+          "definition_en": "official authorization from customs authorities allowing imported or exported goods to enter or leave a country"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/customs-clearance",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "decontamination-n",
+      "word": "decontamination",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "quy trình khử nhiễm, làm sạch chất độc hại",
+          "definition_en": "the systematic process of neutralizing and removing chemical, biological, or radioactive contaminants from premises and equipment"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/decontamination",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "deficiency-n",
+      "word": "deficiency",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "sự thiếu hụt; thiếu sót; khiếm khuyết",
+          "definition_en": "a shortcoming or failure to meet a required standard, amount, or condition"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/deficiency",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "delegate-v",
+      "word": "delegate",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "v/n",
+          "cefr_level": "B2",
+          "meaning_vi": "ủy quyền; người được ủy quyền",
+          "definition_en": "to give a task or responsibility to another person, usually with the authority to complete it"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/delegate",
+      "ambiguityWarning": "POS pronunciation contrast (/ˈdel.ə.ɡeɪt/ verb vs /ˈdel.ə.ɡət/ noun).",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "demurrage-n",
+      "word": "demurrage",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "phí lưu tàu, phí lưu container quá hạn",
+          "definition_en": "a charge payable to a shipping company for detaining a freight ship or container beyond the agreed loading or unloading period"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/demurrage",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "direct-deposit-n",
+      "word": "direct deposit",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "chuyển khoản lương hoặc tiền trực tiếp vào tài khoản",
+          "definition_en": "the electronic transfer of wages or reimbursements directly into a recipient's bank account"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/direct-deposit",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "drainage-n",
+      "word": "drainage",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "hệ thống thoát nước; việc tiêu thoát nước",
+          "definition_en": "the system or process used to collect and carry excess water away from an area"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/drainage",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "drywall-n",
+      "word": "drywall",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "tấm thạch cao; vách thạch cao",
+          "definition_en": "a building material made from gypsum board and used to form interior walls and ceilings"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/drywall",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "ductwork-n",
+      "word": "ductwork",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "hệ thống ống dẫn khí",
+          "definition_en": "the network of ducts that distributes heated, cooled, or ventilated air through a building"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/ductwork",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "duplicate-adj",
+      "word": "duplicate",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "B1",
+          "meaning_vi": "trùng lặp; bản sao",
+          "definition_en": "exactly the same as another item, or repeated when only one copy is needed"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/duplicate",
+      "ambiguityWarning": "Noun/adj/verb polysemy & contrasting verb/adj pronunciation (/ˈduː.plə.kət/ vs /ˈduː.plə.keɪt/).",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "ergonomic-adj",
+      "word": "ergonomic",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "B2",
+          "meaning_vi": "công thái học, thiết kế tối ưu hóa tư thế",
+          "definition_en": "designed to maximize comfort, posture, and physical efficiency while minimizing workplace strain and fatigue"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/ergonomic",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "excess-baggage-n",
+      "word": "excess baggage",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "hành lý quá cước, vượt trọng lượng quy định",
+          "definition_en": "passenger luggage that exceeds the airline's standard weight or piece allowances and incurs supplementary freight fees"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/excess-baggage",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "exit-interview-n",
+      "word": "exit interview",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "buổi phỏng vấn nghỉ việc",
+          "definition_en": "a structured discussion held between human resources and a departing employee to gather feedback"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/exit-interview",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "expense-voucher-n",
+      "word": "expense voucher",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "chứng từ thanh toán chi phí",
+          "definition_en": "an accounting form submitted with receipts to authorize payment or reimbursement for business expenses"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/expense-voucher",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "eyewash-n",
+      "word": "eyewash",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "trạm rửa mắt khẩn cấp",
+          "definition_en": "a dedicated plumbing apparatus designed to flush corrosive chemicals or hazardous dust immediately from the eyes in an industrial emergency"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/eyewash",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "financing-n",
+      "word": "financing",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "việc cấp vốn; nguồn tài trợ tài chính",
+          "definition_en": "the provision of money or credit needed to pay for a project, purchase, or business activity"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/financing",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "fire-drill-n",
+      "word": "fire drill",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "diễn tập phòng cháy và thoát hiểm",
+          "definition_en": "a scheduled practice evacuation to test emergency exits and staff readiness in case of fire"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/fire-drill",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "focus-group-n",
+      "word": "focus group",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "nhóm thảo luận khảo sát thị trường",
+          "definition_en": "a small, demographically diverse panel gathered to give guided feedback on a product or campaign"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/focus-group",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "franchisor-n",
+      "word": "franchisor",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "bên nhượng quyền",
+          "definition_en": "a company that grants the right to operate a franchise"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/franchisor",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "freight-charge-n",
+      "word": "freight charge",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "cước phí vận chuyển hàng hóa",
+          "definition_en": "the fee billed by a carrier for transporting commercial goods from an origin to a destination"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/freight-charge",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "grievance-procedure-n",
+      "word": "grievance procedure",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "quy trình giải quyết khiếu nại",
+          "definition_en": "the formal process for handling employee complaints"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/grievance-procedure",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "gross-margin-n",
+      "word": "gross margin",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "biên lợi nhuận gộp",
+          "definition_en": "the difference between net sales revenue and direct production costs, often expressed as a percentage"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/gross-margin",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "groundskeeping-n",
+      "word": "groundskeeping",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "công tác chăm sóc khuôn viên",
+          "definition_en": "the work of maintaining lawns, trees, shrubs, paths, and other outdoor areas around a property"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/groundskeeping",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "gutter-n",
+      "word": "gutter",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "máng xối; máng thoát nước mái nhà",
+          "definition_en": "a channel fixed along the edge of a roof to collect and carry rainwater away from a building"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/gutter",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "handrail-n",
+      "word": "handrail",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "tay vịn; lan can vịn",
+          "definition_en": "a rail fixed beside stairs or a ramp to provide support for people moving along it"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/handrail",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "headhunter-n",
+      "word": "headhunter",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "chuyên gia tuyển dụng nhân sự cấp cao",
+          "definition_en": "an executive search specialist or recruitment agency hired to find and attract qualified senior candidates for specialized positions"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/headhunter",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "incurrence-n",
+      "word": "incurrence",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "sự phát sinh (chi phí/nghĩa vụ)",
+          "definition_en": "the act of becoming subject to a cost or liability"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/incurrence",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "inquiry-n",
+      "word": "inquiry",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "câu hỏi; yêu cầu thông tin",
+          "definition_en": "a request for information, or an official examination of a matter"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/inquiry",
+      "ambiguityWarning": "Competing US primary stress variants across dictionaries (/ˈɪn.kwɚ.i/ vs /ɪnˈkwaɪ.ɚ.i/).",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "inspection-report-n",
+      "word": "inspection report",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "báo cáo kiểm tra; biên bản kiểm định",
+          "definition_en": "a written record of findings from a formal examination of a building, system, or process"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/inspection-report",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "installation-n",
+      "word": "installation",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "việc lắp đặt; thiết bị được lắp đặt",
+          "definition_en": "the process of putting equipment, systems, or components in place and making them ready for use"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/installation",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "insulation-n",
+      "word": "insulation",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "vật liệu/cách nhiệt; sự cách âm",
+          "definition_en": "material installed in a building or piece of equipment to reduce heat transfer or sound transmission"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/insulation",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "inventory-control-n",
+      "word": "inventory control",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "kiểm soát hàng tồn kho",
+          "definition_en": "the process of monitoring and managing stock"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/inventory-control",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "invoiceable-adj",
+      "word": "invoiceable",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "C1",
+          "meaning_vi": "có thể xuất hóa đơn",
+          "definition_en": "able to be charged and included on an invoice"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/invoiceable",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "itinerary-change-n",
+      "word": "itinerary change",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "thay đổi lịch trình chuyến đi",
+          "definition_en": "a modification to previously booked flights, hotel nights, or business travel times"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/itinerary-change",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "job-fair-n",
+      "word": "job fair",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "A2",
+          "meaning_vi": "ngày hội việc làm, hội chợ nghề nghiệp",
+          "definition_en": "an organized event where job seekers meet corporate recruiters and submit resumes to various employers"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/job-fair",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "job-rotation-n",
+      "word": "job rotation",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "luân chuyển công việc định kỳ",
+          "definition_en": "the structured lateral transfer of staff members among different departments or roles to broaden professional competence"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/job-rotation",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "job-shadowing-n",
+      "word": "job shadowing",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "quan sát công việc thực tế cùng nhân viên giàu kinh nghiệm",
+          "definition_en": "a workplace training method in which a trainee observes an experienced staff member during daily tasks"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/job-shadowing",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "keynote-speaker-n",
+      "word": "keynote speaker",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "diễn giả chính của hội nghị",
+          "definition_en": "the featured presenter who delivers the main opening or thematic address at an event"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/keynote-speaker",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "liquidated-damages-n",
+      "word": "liquidated damages",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "tiền bồi thường thiệt hại được định trước",
+          "definition_en": "a predetermined amount of compensation agreed upon by the parties to a contract to be paid if one party breaches the agreement"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/liquidated-damages",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "liquidity-n",
+      "word": "liquidity",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "tính thanh khoản tài chính",
+          "definition_en": "the degree to which an enterprise has readily available cash or assets that can quickly be converted into cash without loss of value"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/liquidity",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "lockout-n",
+      "word": "lockout",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "quy trình khóa cách ly nguồn năng lượng nguy hiểm",
+          "definition_en": "an industrial safety protocol that physically locks energy isolation devices to ensure machinery cannot be energized during maintenance"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/lockout",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "lost-and-found-n",
+      "word": "lost and found",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "A2",
+          "meaning_vi": "bộ phận hoặc quầy quản lý đồ thất lạc",
+          "definition_en": "a designated administrative counter or repository where misplaced personal items are held for owner retrieval"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/lost-and-found",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "loyalty-program-n",
+      "word": "loyalty program",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "chương trình khách hàng thân thiết",
+          "definition_en": "a rewards system offering points, discounts, or perks to repeat buyers or frequent travelers"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/loyalty-program",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "maintenance-log-n",
+      "word": "maintenance log",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "nhật ký bảo trì",
+          "definition_en": "a record used to document inspections, repairs, service dates, and other maintenance work"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/maintenance-log",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "maintenance-schedule-n",
+      "word": "maintenance schedule",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "lịch bảo trì; kế hoạch bảo dưỡng",
+          "definition_en": "a planned timetable for routine inspections, servicing, and repairs"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/maintenance-schedule",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "market-share-n",
+      "word": "market share",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "thị phần",
+          "definition_en": "the percentage of total industry sales or revenue captured by a particular company or brand"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/market-share",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "masonry-n",
+      "word": "masonry",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "công việc xây gạch/đá; nghề xây nề",
+          "definition_en": "the craft or work of building with materials such as brick, stone, or concrete blocks"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/masonry",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "moisture-n",
+      "word": "moisture",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "độ ẩm; hơi ẩm",
+          "definition_en": "the amount of water present in a material, surface, or surrounding environment"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/moisture",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "mold-n",
+      "word": "mold",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "nấm mốc",
+          "definition_en": "a type of fungus that can grow on damp building materials, surfaces, and stored products"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/mold",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "no-show-n",
+      "word": "no-show",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "khách không đến theo lịch hẹn đã xác nhận",
+          "definition_en": "a client, guest, or traveler who has a confirmed appointment or reservation but fails to arrive without providing prior notice"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/no-show",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "non-disclosure-agreement-n",
+      "word": "non-disclosure agreement",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "thỏa thuận bảo mật; cam kết không tiết lộ thông tin",
+          "definition_en": "a legal contract requiring one or more parties to keep specified information confidential and not disclose it to others"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/non-disclosure-agreement",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "noncompliant-adj",
+      "word": "noncompliant",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "C1",
+          "meaning_vi": "không tuân thủ",
+          "definition_en": "not following a rule, standard, or requirement"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/noncompliant",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "notarized-adj",
+      "word": "notarized",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "C1",
+          "meaning_vi": "đã được công chứng",
+          "definition_en": "officially certified by a notary"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/notarized",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "notice-to-vacate-n",
+      "word": "notice to vacate",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "thông báo yêu cầu rời khỏi mặt bằng/nhà thuê",
+          "definition_en": "a written communication requiring a tenant to leave rented premises by a stated date; applicable legal requirements vary by jurisdiction"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/notice-to-vacate",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "occupancy-permit-n",
+      "word": "occupancy permit",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "giấy phép đưa công trình vào sử dụng",
+          "definition_en": "an official document issued by a local authority confirming that a building may be occupied for an approved use"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/occupancy-permit",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "occupational-safety-n",
+      "word": "occupational safety",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "an toàn lao động",
+          "definition_en": "the prevention of accidents and injuries at work"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/occupational-safety",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "onboarding-process-n",
+      "word": "onboarding process",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "quy trình hội nhập nhân viên mới",
+          "definition_en": "the series of administrative, technical, and training steps used to integrate new hires into a company"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/onboarding-process",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "order-fulfillment-n",
+      "word": "order fulfillment",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "quy trình xử lý và giao hoàn tất đơn hàng",
+          "definition_en": "the complete process of receiving, picking, packing, and shipping customer orders accurately"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/order-fulfillment",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "overhead-cost-n",
+      "word": "overhead cost",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "chi phí quản lý chung",
+          "definition_en": "a regular operating expense not directly tied to production"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/overhead-cost",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "password-reset-n",
+      "word": "password reset",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "đặt lại mật khẩu",
+          "definition_en": "the security procedure for clearing an old access credential and setting a new login password"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/password-reset",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "payroll-deduction-n",
+      "word": "payroll deduction",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "khoản khấu trừ lương",
+          "definition_en": "an amount taken from an employee’s wages"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/payroll-deduction",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "per-diem-n",
+      "word": "per diem",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n/adj",
+          "cefr_level": "C1",
+          "meaning_vi": "phụ cấp theo ngày; tính theo ngày",
+          "definition_en": "a daily allowance for expenses while traveling"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/per-diem",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "performance-appraisal-n",
+      "word": "performance appraisal",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "đánh giá hiệu suất làm việc",
+          "definition_en": "a periodic formal review in which a manager evaluates an employee's achievements and development goals"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/performance-appraisal",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "personnel-file-n",
+      "word": "personnel file",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "hồ sơ nhân sự",
+          "definition_en": "a record containing information about an employee"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/personnel-file",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "personnel-manager-n",
+      "word": "personnel manager",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "quản lý nhân sự",
+          "definition_en": "a manager responsible for employee administration"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/personnel-manager",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "petty-cash-n",
+      "word": "petty cash",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "quỹ tiền mặt chi tiêu vặt",
+          "definition_en": "a small fund of cash kept on office premises to pay for minor day-to-day workplace expenses"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/petty-cash",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "point-of-sale-n",
+      "word": "point of sale",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "điểm bán hàng; quầy thanh toán",
+          "definition_en": "the physical location or checkout terminal where a retail transaction is completed"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/point-of-sale",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "price-quote-n",
+      "word": "price quote",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "bảng báo giá",
+          "definition_en": "a formal written statement telling a prospective buyer the exact cost for specified products or services"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/price-quote",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "probationary-period-n",
+      "word": "probationary period",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "thời gian thử việc",
+          "definition_en": "an initial trial phase at the start of employment during which performance and suitability are evaluated"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/probationary-period",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "procure-v",
+      "word": "procure",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "v",
+          "cefr_level": "B2",
+          "meaning_vi": "thu mua, cung ứng vật tư",
+          "definition_en": "to obtain goods, materials, or services for an organization, especially through a formal purchasing process"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/procure",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "product-recall-n",
+      "word": "product recall",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "thu hồi sản phẩm lỗi",
+          "definition_en": "an official request to return or replace manufactured items found to contain a safety or quality defect"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/product-recall",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "promotional-offer-n",
+      "word": "promotional offer",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "ưu đãi khuyến mãi",
+          "definition_en": "a temporary discount, bonus, or special package designed to attract buyers and boost sales"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/promotional-offer",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "reimbursement-form-n",
+      "word": "reimbursement form",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "biểu mẫu đề nghị hoàn tiền chi phí",
+          "definition_en": "a standardized claim sheet used by staff to request repayment for authorized out-of-pocket expenses"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/reimbursement-form",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "repair-estimate-n",
+      "word": "repair estimate",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "báo giá sửa chữa; dự toán chi phí sửa chữa",
+          "definition_en": "a document estimating the expected cost of repairing damaged equipment or property"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/repair-estimate",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "replenish-v",
+      "word": "replenish",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "v",
+          "cefr_level": "B2",
+          "meaning_vi": "bổ sung, làm đầy lại lượng tồn kho",
+          "definition_en": "to refill or restock inventory or materials to a required level"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/replenish",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "request-for-proposal-n",
+      "word": "request for proposal",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "yêu cầu báo giá và giải pháp (RFP)",
+          "definition_en": "a formal document that outlines a project's requirements and invites contractors to bid on supplying the required solution"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/request-for-proposal",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "restocking-fee-n",
+      "word": "restocking fee",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "phí nhập lại kho khi trả hàng",
+          "definition_en": "a handling charge deducted by a seller when non-defective merchandise is returned for a refund"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/restocking-fee",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "retiree-n",
+      "word": "retiree",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "người đã nghỉ hưu",
+          "definition_en": "a person who has retired from work"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/retiree",
+      "ambiguityWarning": "Competing US stress variants across Cambridge editions (/rɪˈtaɪ.riː/ vs /rɪtaɪˈriː/).",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "retrofitting-n",
+      "word": "retrofitting",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "sự cải tạo, trang bị bổ sung thiết bị hiện đại",
+          "definition_en": "the addition of modern equipment, energy-efficient fixtures, or safety mechanisms to an older building or industrial system"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/retrofitting",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "return-policy-n",
+      "word": "return policy",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "chính sách đổi trả hàng",
+          "definition_en": "the published rules specifying when and how customers may send back purchases for exchange or refund"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/return-policy",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "revenue-stream-n",
+      "word": "revenue stream",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "nguồn doanh thu",
+          "definition_en": "a source from which a business earns income"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/revenue-stream",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "roof-inspection-n",
+      "word": "roof inspection",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "việc kiểm tra mái nhà",
+          "definition_en": "an examination of a roof's condition, covering, drainage, and associated components"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/roof-inspection",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "roof-leak-n",
+      "word": "roof leak",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "chỗ dột mái; hiện tượng mái nhà bị rò nước",
+          "definition_en": "a place on a roof where water enters through a damaged or poorly sealed area"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/roof-leak",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "room-upgrade-n",
+      "word": "room upgrade",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "nâng hạng phòng",
+          "definition_en": "a move to a larger or higher-category hotel room than originally reserved"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/room-upgrade",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "round-trip-adj",
+      "word": "round-trip",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "A2",
+          "meaning_vi": "khứ hồi",
+          "definition_en": "covering travel from a point of departure to a destination and back to the original starting point"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/round-trip",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "safety-inspection-n",
+      "word": "safety inspection",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "việc kiểm tra an toàn",
+          "definition_en": "a formal check of a workplace, building, or operation to identify hazards and assess compliance with safety requirements"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/safety-inspection",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "sales-forecast-n",
+      "word": "sales forecast",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "dự báo doanh số bán hàng",
+          "definition_en": "an analytical projection of expected revenue or unit volume over a future selling period"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/sales-forecast",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "seat-assignment-n",
+      "word": "seat assignment",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "số ghế được chỉ định",
+          "definition_en": "the designated seat number allocated to a passenger on a flight, train, or conference hall"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/seat-assignment",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "service-charge-n",
+      "word": "service charge",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "phí dịch vụ; khoản phí phục vụ",
+          "definition_en": "an additional fee for a service or shared facility, often charged regularly or under an agreement"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/service-charge",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "service-request-n",
+      "word": "service request",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "yêu cầu hỗ trợ/yêu cầu dịch vụ",
+          "definition_en": "a recorded request asking a service or maintenance team to address a problem or provide assistance"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/service-request",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "severance-pay-n",
+      "word": "severance pay",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "tiền trợ cấp thôi việc",
+          "definition_en": "money paid to an employee when employment is terminated"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/severance-pay",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "shuttle-bus-n",
+      "word": "shuttle bus",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "A2",
+          "meaning_vi": "xe buýt trung chuyển",
+          "definition_en": "a scheduled vehicle operating frequent short-distance trips between hubs such as stations, hotels, and campuses"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/shuttle-bus",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "site-inspection-n",
+      "word": "site inspection",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "việc kiểm tra hiện trường/công trường",
+          "definition_en": "an examination of a particular property or construction location to check progress, quality, or compliance"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/site-inspection",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "smoke-detector-n",
+      "word": "smoke detector",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "thiết bị/cảm biến phát hiện khói",
+          "definition_en": "a device that detects smoke and provides an audible or visual warning of a possible fire"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/smoke-detector",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "sole-source-adj",
+      "word": "sole-source",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "B2",
+          "meaning_vi": "thu mua từ nguồn duy nhất (chỉ định thầu)",
+          "definition_en": "characterizing a contract or procurement awarded to a single supplier without open competitive bidding"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/sole-source",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "sprinkler-n",
+      "word": "sprinkler",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "đầu phun nước; vòi phun tự động",
+          "definition_en": "a device or system that sprays water through one or more heads, commonly for landscape irrigation or automatic fire suppression"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/sprinkler",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "stevedore-n",
+      "word": "stevedore",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "công nhân hoặc doanh nghiệp bốc dỡ hàng cảng",
+          "definition_en": "a person or firm employed at a dock to load and unload cargo from ships"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/stevedore",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "structural-damage-n",
+      "word": "structural damage",
+      "category": "batch_028_word_family",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "hư hại kết cấu công trình",
+          "definition_en": "physical harm or deformation affecting a building's load-bearing elements or other structural components"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/structural-damage",
+      "ambiguityWarning": "Batch 028 Word Family expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "system-backup-n",
+      "word": "system backup",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "bản sao lưu hệ thống",
+          "definition_en": "an encrypted copy of server files and databases preserved for disaster recovery"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/system-backup",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "tax-exemption-n",
+      "word": "tax exemption",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "miễn thuế",
+          "definition_en": "a legal reduction or removal of tax liability granted to qualified organizations, goods, or transactions"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/tax-exemption",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "telecommuting-n",
+      "word": "telecommuting",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "chế độ làm việc từ xa",
+          "definition_en": "the regular practice of working from a home office or remote location using networked computers and communications tools"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/telecommuting",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "time-zone-n",
+      "word": "time zone",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "A2",
+          "meaning_vi": "múi giờ",
+          "definition_en": "a geographic region that observes a uniform standard clock time for commercial and daily use"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/time-zone",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "tuition-reimbursement-n",
+      "word": "tuition reimbursement",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "chính sách hoàn trả học phí",
+          "definition_en": "an employer benefit that repays approved course fees after an employee completes relevant training"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/tuition-reimbursement",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "underwriting-n",
+      "word": "underwriting",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "nghiệp vụ thẩm định/bảo lãnh tài chính",
+          "definition_en": "the process of assessing and accepting financial risk"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/underwriting",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "unit-cost-n",
+      "word": "unit cost",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "đơn giá; chi phí trên một đơn vị sản phẩm",
+          "definition_en": "the total expenditure incurred to produce, store, or buy a single unit of a product or service"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/unit-cost",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "vendor-list-n",
+      "word": "vendor list",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "danh sách nhà cung cấp được phê duyệt",
+          "definition_en": "a maintained directory of external suppliers approved to provide goods or services to an organization"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/vendor-list",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "ventilation-n",
+      "word": "ventilation",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "sự thông gió; hệ thống thông gió",
+          "definition_en": "the process or system of bringing fresh air into a room or building and removing stale air"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/ventilation",
+      "ambiguityWarning": "Locked blank by existing v2.71.0 CMUdict exclusion policy test.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "ventilation-system-n",
+      "word": "ventilation system",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "hệ thống thông gió tòa nhà",
+          "definition_en": "mechanical equipment engineered to circulate fresh air and exhaust stale or contaminated air throughout an enclosed facility"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/ventilation-system",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "warehouseman-n",
+      "word": "warehouseman",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "nhân viên kho",
+          "definition_en": "a person who works in a warehouse"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/warehouseman",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "warranty-claim-n",
+      "word": "warranty claim",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "yêu cầu bảo hành",
+          "definition_en": "a formal customer request for repair, replacement, or service covered under a product guarantee"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/warranty-claim",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "waybill-n",
+      "word": "waybill",
+      "category": "batch_031_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "vận đơn giao nhận hàng hóa",
+          "definition_en": "a formal document providing comprehensive details and shipping instructions relating to a consignment of goods"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/waybill",
+      "ambiguityWarning": "Batch 031 domain vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "withdrawal-n",
+      "word": "withdrawal",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "việc rút tiền; sự rút lui",
+          "definition_en": "the act of taking money out of an account or removing something"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/withdrawal",
+      "ambiguityWarning": "Competing US consonant voicing variants across Cambridge editions (/wɪðˈdrɑː.əl/ vs /wɪθˈdrɔ·əl/).",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "workflow-n",
+      "word": "workflow",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "quy trình làm việc",
+          "definition_en": "the structured sequence of operational steps through which a piece of work passes from initiation to completion"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/workflow",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "workforce-planning-n",
+      "word": "workforce planning",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "hoạch định nguồn nhân lực",
+          "definition_en": "the systematic process of forecasting staffing needs and aligning talent supply with business goals"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/workforce-planning",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "working-capital-n",
+      "word": "working capital",
+      "category": "batch_029_expansion",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "vốn lưu động",
+          "definition_en": "the funds available to meet a company's short-term operational obligations, calculated as current assets minus current liabilities"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/working-capital",
+      "ambiguityWarning": "Batch 029 advanced vocabulary expansion headword; phonetic review pending",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "workplace-safety-n",
+      "word": "workplace safety",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "an toàn tại nơi làm việc",
+          "definition_en": "the condition of a work environment being free from hazards"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/workplace-safety",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "year-end-n",
+      "word": "year-end",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n/adj",
+          "cefr_level": "B1",
+          "meaning_vi": "cuối năm; thời điểm kết thúc năm tài chính",
+          "definition_en": "the end of a calendar or financial year"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/year-end",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    },
+    {
+      "id": "zero-based-budgeting-n",
+      "word": "zero-based budgeting",
+      "category": "excluded_pre028_ambiguous",
+      "senseCount": 1,
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "C1",
+          "meaning_vi": "lập ngân sách từ con số không",
+          "definition_en": "a budgeting method that requires every expense to be justified each period"
+        }
+      ],
+      "candidateSourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/zero-based-budgeting",
+      "ambiguityWarning": "No exact-headword US IPA entry in Cambridge cald4-us.",
+      "verificationStatus": "pending_independent_phonetic_review",
+      "reviewerDecision": "review_only_no_auto_apply",
+      "appliedIpa": ""
+    }
+  ]
+}

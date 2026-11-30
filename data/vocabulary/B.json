@@ -2146,6 +2146,41 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "bookkeeping-n",
+      "word": "bookkeeping",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghiệp vụ ghi chép sổ sách kế toán",
+          "definition_en": "the systematic activity of recording the financial transactions and accounts of a business",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Accurate bookkeeping is essential for preparing transparent financial statements at year-end.",
+          "vi": "Việc ghi chép sổ sách kế toán chính xác là điều cần thiết để lập báo cáo tài chính minh bạch vào cuối năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "double-entry bookkeeping",
+        "bookkeeping system",
+        "accurate bookkeeping"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

@@ -47,7 +47,8 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn("data-font-scale", APP)
 
     def test_new_stylesheet_is_precached_and_cache_revision_is_bumped(self):
-        self.assertIn("friendly-study.css?__release=2.95.87", HTML)
+        version = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))["version"]
+        self.assertIn(f"friendly-study.css?__release={version}", HTML)
         self.assertIn("./assets/css/friendly-study.css", SW)
         self.assertIn("friendly-study-v1", SW)
 
@@ -58,6 +59,15 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn("@media (prefers-reduced-motion:reduce)", CSS)
         self.assertNotIn("@import", CSS)
         self.assertNotIn("https://", CSS)
+
+    def test_responsive_overflow_and_wrapping_guards_present(self):
+        self.assertIn(".alphabet-grid { grid-template-columns:repeat(6,minmax(0,1fr)); }", CSS)
+        self.assertIn(".alphabet-grid { grid-template-columns:repeat(5,minmax(0,1fr)); }", CSS)
+        self.assertIn(".grammar-library-toolbar { grid-template-columns:repeat(2,minmax(0,1fr)); }", CSS)
+        self.assertIn(".mock-question-line,.mock-group-audio { flex-wrap:wrap; }", CSS)
+        self.assertIn(".mock-hero-score>i { max-width:100%; white-space:normal; text-align:center; line-height:1.25; }", CSS)
+        self.assertIn(".mock-guided-flow { grid-template-columns:minmax(0,1fr); }", CSS)
+        self.assertIn(".mock-guided-flow-copy { min-width:0; overflow-wrap:anywhere; }", CSS)
 
 
 if __name__ == "__main__":

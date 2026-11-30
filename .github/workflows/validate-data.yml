@@ -209,6 +209,10 @@ jobs:
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_028.py' -v
       - name: Unit tests — vocabulary Batch 029
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_029.py' -v
+      - name: Unit tests — vocabulary Batch 031
+        run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_031.py' -v
+      - name: Unit tests — guided learning pathway B1-C1
+        run: python -m unittest discover -s tools/tests -p 'test_learning_pathway_b1_c1.py' -v
       - name: Unit tests — TOEIC score readiness
         run: |
           node --check assets/js/mock-score-readiness.js

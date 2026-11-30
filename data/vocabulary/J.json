@@ -366,6 +366,76 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "job-fair-n",
+      "word": "job fair",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ngày hội việc làm, hội chợ nghề nghiệp",
+          "definition_en": "an organized event where job seekers meet corporate recruiters and submit resumes to various employers",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Human resources representatives attended the university job fair to recruit graduating engineering students.",
+          "vi": "Đại diện phòng nhân sự đã tham dự ngày hội việc làm của trường đại học để tuyển dụng sinh viên tốt nghiệp ngành kỹ thuật.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "annual job fair",
+        "attend a job fair",
+        "university job fair"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "job-rotation-n",
+      "word": "job rotation",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "luân chuyển công việc định kỳ",
+          "definition_en": "the structured lateral transfer of staff members among different departments or roles to broaden professional competence",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The management trainee curriculum incorporates job rotation across finance, sales, and supply chain operations.",
+          "vi": "Chương trình đào tạo quản trị viên tập sự kết hợp luân chuyển công việc qua các bộ phận tài chính, bán hàng và chuỗi cung ứng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "job rotation program",
+        "implement job rotation",
+        "department job rotation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }
