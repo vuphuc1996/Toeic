@@ -91,7 +91,7 @@ class ReleaseShellCoherenceTests(unittest.TestCase):
 
     def test_every_visible_version_label_in_index_matches_manifest(self):
         version = MANIFEST["version"]
-        visible_versions = re.findall(r"\\bv(\\d+\\.\\d+\\.\\d+)\\b", HTML)
+        visible_versions = re.findall(r"\bv(\d+\.\d+\.\d+)\b", HTML)
         self.assertTrue(visible_versions, "expected at least one visible vX.Y.Z label in index.html")
         self.assertEqual(set(visible_versions), {version}, "stale vX.Y.Z release label in index.html")
 

@@ -3572,7 +3572,7 @@ function closeGoogleSearchPanel(){
   $('#googleSearchBackdrop').hidden=true;document.body.classList.remove('google-search-open');
 }
 function buildOneWayGoogleAIUrl(prompt){
-  // udm=50 is the currently observed Google Search AI Mode selector; Google does not document it as a stable public API.
+  // Tham số mở Google AI Mode thuộc dịch vụ Google và có thể thay đổi.
   const url=new URL('https://www.google.com/search');url.searchParams.set('udm','50');url.searchParams.set('q',prompt);url.searchParams.set('hl','vi');return url.href;
 }
 function openGoogleSearch(){
