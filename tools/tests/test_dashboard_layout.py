@@ -18,7 +18,7 @@ class DashboardLayoutTests(unittest.TestCase):
 
     def test_diagnostics_has_a_clear_title_and_description_hierarchy(self):
         self.assertIn('class="toeic-progress-header"', HTML)
-        self.assertIn('<p class="eyebrow">ĐÁNH GIÁ TOEIC</p>', HTML)
+        self.assertIn('<p class="eyebrow">Đánh giá TOEIC</p>', HTML)
         self.assertIn('<h2>Tiến độ theo kỹ năng &amp; Part</h2>', HTML)
         self.assertIn('class="toeic-progress-description"', HTML)
 
