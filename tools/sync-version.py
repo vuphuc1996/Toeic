@@ -50,7 +50,7 @@ MARKERS: tuple[Marker, ...] = (
     Marker("index.html friendly-study CSS cache key", "index.html", (rf'href="\./assets/css/friendly-study\.css\?__release=({SEMVER})"',)),
     Marker("index.html app module cache key", "index.html", (rf'src="\./assets/js/app\.js\?__release=({SEMVER})"',)),
     Marker("index.html manifest cache key", "index.html", (rf'href="\./manifest\.webmanifest\?__release=({SEMVER})"',)),
-    Marker("index.html sidebar", "index.html", (rf'<div class="sidebar-version">Phase 5 · v({SEMVER}) · GitHub-only</div>',)),
+    Marker("index.html app information", "index.html", (rf"<strong>TOEIC Dictionary · Phase 5 · ({SEMVER}) · GitHub-only</strong>",)),
     Marker("index.html phase-note", "index.html", (rf"<strong>TOEIC Dictionary · GitHub Pages product v({SEMVER}):</strong>",)),
     Marker("index.html footer", "index.html", (rf"<span>GitHub Pages product · v({SEMVER})</span>",)),
     Marker("docs/README.md title", "docs/README.md", (rf"\A# TOEIC Dictionary v({SEMVER})",)),

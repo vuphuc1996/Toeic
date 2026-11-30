@@ -14,7 +14,7 @@ INDEX = (
     "<link rel=\"stylesheet\" href=\"./assets/css/friendly-study.css?__release={v}\">\n"
     "<script type=\"module\" src=\"./assets/js/app.js?__release={v}\"></script>\n"
     "<title>TOEIC Dictionary v{v} – Flashcard Learning</title>\n"
-    '<div class="sidebar-version">Phase 5 · v{v} · GitHub-only</div>\n'
+    '<p><strong>TOEIC Dictionary · Phase 5 · {v} · GitHub-only</strong> chạy trên GitHub Pages.</p>\\n'
     "<p><strong>TOEIC Dictionary · GitHub Pages product v{v}:</strong> note</p>\n"
     "<span>GitHub Pages product · v{v}</span>\n"
 )
