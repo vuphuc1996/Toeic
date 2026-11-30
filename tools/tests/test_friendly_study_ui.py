@@ -77,8 +77,8 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertNotIn("readingLevels.map", APP)
 
     def test_mock_result_eyebrow_keeps_sentence_case(self):
-        self.assertNotIn("exam.modeLabel.toUpperCase()", APP)
-        self.assertIn('${escapeHtml(exam.modeLabel)} · Kết quả luyện tập', APP)
+        self.assertNotIn('<p class="eyebrow">${escapeHtml(exam.modeLabel.toUpperCase())}', APP)
+        self.assertIn('<p class="eyebrow">${escapeHtml(exam.modeLabel)} · Kết quả luyện tập</p>', APP)
 
     def test_primary_navigation_and_table_labels_use_sentence_case_vietnamese(self):
         self.assertIn('<div class="nav-group-label">Học tập</div>', HTML)
