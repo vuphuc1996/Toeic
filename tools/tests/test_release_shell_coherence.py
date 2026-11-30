@@ -89,6 +89,12 @@ class ReleaseShellCoherenceTests(unittest.TestCase):
         init = APP[init_start:init_end]
         self.assertLess(init.index("shellRelease!==APP_RELEASE_VERSION"), init.index("bindEvents()"))
 
+    def test_every_visible_version_label_in_index_matches_manifest(self):
+        version = MANIFEST["version"]
+        visible_versions = re.findall(r"\\bv(\\d+\\.\\d+\\.\\d+)\\b", HTML)
+        self.assertTrue(visible_versions, "expected at least one visible vX.Y.Z label in index.html")
+        self.assertEqual(set(visible_versions), {version}, "stale vX.Y.Z release label in index.html")
+
     def test_mock_engine_module_import_is_release_keyed(self):
         version = MANIFEST["version"]
         mock_engine = (ROOT / "assets/js/mock-engine.js").read_text(encoding="utf-8")
