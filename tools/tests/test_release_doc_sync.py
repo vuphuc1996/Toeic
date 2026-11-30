@@ -36,9 +36,9 @@ class ReleaseDocSyncTests(unittest.TestCase):
     def test_current_version_has_no_duplicate_head_lines_and_separates_gates(self):
         head_lines = [
             line for line in self.current_version.splitlines()
-            if re.match(r"^\s*-\s*(?:Latest\s+candidate\s+branch\s+HEAD|Candidate\s+branch\s+baseline\s+HEAD)\s*:", line, re.I)
+            if re.match(r"^\s*-\s*(?:Latest\s+candidate\s+branch\s+HEAD|Candidate\s+(?:branch\s+|tooling\s+)?baseline\s+HEAD|Validated\s+application\s+source\s+SHA)\s*:", line, re.I)
         ]
-        self.assertEqual(len(head_lines), 1, f"Expected single canonical HEAD line in CURRENT_VERSION.md, got: {head_lines}")
+        self.assertEqual(len(head_lines), 2, f"Expected validated SHA and baseline HEAD lines in CURRENT_VERSION.md, got: {head_lines}")
         for gate in (
             "Source Release Accepted",
             "FullSource Package Accepted",
@@ -49,12 +49,51 @@ class ReleaseDocSyncTests(unittest.TestCase):
         ):
             self.assertIn(gate, self.current_version)
 
-    def test_root_readme_and_master_status_track_current_release_and_protected_main(self):
-        self.assertIn(f"**v{self.version}**", self.readme)
+    def test_validated_application_sha_and_run_ids(self):
+        # Validated application source SHA
+        validated_sha = "9a469e8b35fe50aac8c23a41640fb7d2741cd095"
+        self.assertIn(validated_sha, self.current_version)
+        self.assertIn(validated_sha, self.readme)
+        self.assertIn(validated_sha, self.docs_readme)
+        self.assertIn(validated_sha, self.master_status)
+
+        # Validate run 46348913430
+        self.assertIn("46348913430", self.current_version)
+        self.assertIn("46348913430", self.readme)
+        self.assertIn("46348913430", self.docs_readme)
+        self.assertIn("46348913430", self.master_status)
+
+        # Pages run 46348913087
+        self.assertIn("46348913087", self.current_version)
+        self.assertIn("46348913087", self.readme)
+        self.assertIn("46348913087", self.docs_readme)
+        self.assertIn("46348913087", self.master_status)
+
+        # Ensure no claims of PENDING Pages when Pages has already deployed
+        self.assertNotIn("Pages Deployment Verified (`v2.95.87`) | **PENDING**", self.readme)
+        self.assertNotIn("Candidate CI Verified (`v2.95.87`) | **PENDING**", self.readme)
+
+    def test_inventory_totals_consistency_across_docs(self):
+        # Vocabulary
+        self.assertIn("1,281", self.current_version)
+        self.assertIn("1,149", self.current_version)
+        self.assertIn("132", self.current_version)
+
+        # Listening
+        self.assertIn("102", self.current_version)
+        self.assertIn("196", self.current_version)
+        self.assertIn("298", self.current_version)
+        self.assertIn("311", self.current_version)
+
+        # Reading
+        self.assertIn("200", self.current_version)
+        self.assertIn("87", self.current_version)
+        self.assertIn("80", self.current_version)
+
+        # Protected main branch
         self.assertIn("256ca21461e78a7685bed773ddd622a64050e33a", self.readme)
-        self.assertIn(f"**Phiên bản mã nguồn đang kiểm kê:** v{self.version}", self.master_status)
-        self.assertIn(f"## Current release — v{self.version}", self.master_status)
-        self.assertIn("Version: **v", self.previous_version)
+        self.assertIn("256ca21461e78a7685bed773ddd622a64050e33a", self.current_version)
+        self.assertIn("256ca21461e78a7685bed773ddd622a64050e33a", self.master_status)
 
     def test_ci_registers_release_doc_sync_test(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")

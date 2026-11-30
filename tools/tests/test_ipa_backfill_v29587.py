@@ -35,6 +35,25 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
         self.assertEqual(len(self.patch["operations"]), 47)
         self.assertIn("independent phonetic review pending", self.patch["editorialStatus"])
 
+    def test_exact_set_equality_and_uniqueness_across_batch_and_patch(self):
+        batch_ids = [row["id"] for row in self.batch["records"]]
+        op_ids = [op["id"] for op in self.patch["operations"]]
+        source_ids = [row["id"] for row in self.patch["sourceEvidence"]]
+        guard_ids = [row["id"] for row in self.patch["identityGuard"]]
+
+        # Uniqueness in every list
+        self.assertEqual(len(batch_ids), len(set(batch_ids)), "Batch 030 IDs must be strictly unique")
+        self.assertEqual(len(op_ids), len(set(op_ids)), "Patch operation IDs must be strictly unique")
+        self.assertEqual(len(source_ids), len(set(source_ids)), "Source evidence IDs must be strictly unique")
+        self.assertEqual(len(guard_ids), len(set(guard_ids)), "Identity guard IDs must be strictly unique")
+        self.assertEqual(len(batch_ids), 47)
+
+        # Exact set equality among all four collections
+        batch_set = set(batch_ids)
+        self.assertEqual(batch_set, set(op_ids), "Batch IDs and Patch operation IDs must be set-equal")
+        self.assertEqual(batch_set, set(source_ids), "Batch IDs and Source evidence IDs must be set-equal")
+        self.assertEqual(batch_set, set(guard_ids), "Batch IDs and Identity guard IDs must be set-equal")
+
     def test_every_applied_ipa_matches_canonical_and_cambridge_evidence(self):
         seen = set()
         for row in self.batch["records"]:
@@ -87,6 +106,35 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
         self.assertEqual(len(self.records), 1281)
         self.assertEqual(populated, 1149)
         self.assertEqual(missing, 132)
+        ratio = populated / len(self.records)
+        self.assertAlmostEqual(ratio, 0.8969555, places=5)
+        self.assertEqual(f"{ratio * 100:.2f}%", "89.70%")
+
+    def test_pos_formatting_regression_and_table_escaping(self):
+        from tools.report_us_ipa_backfill import format_pos  # type: ignore
+
+        cases = {
+            "n": "n",
+            "v": "v",
+            "adj": "adj",
+            "adv": "adv",
+            "n/v": "n/v",
+            "adj/n": "adj/n",
+            "n|v": "n\\|v",
+        }
+        for token, expected in cases.items():
+            result = format_pos(token)
+            self.assertEqual(result, expected, f"Failed POS formatting for {token!r}")
+            self.assertNotIn("a, d, j", result)
+            self.assertNotIn("a, d, v", result)
+            self.assertNotIn("n, /, v", result)
+
+        list_cases = {
+            ("n", "v"): "n, v",
+            ("adj", "n"): "adj, n",
+        }
+        for tokens, expected in list_cases.items():
+            self.assertEqual(format_pos(list(tokens)), expected)
 
     def test_ci_registers_this_batch_test(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")

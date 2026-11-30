@@ -70,6 +70,47 @@ class VocabularyEditorialQualityTests(unittest.TestCase):
         self.assertEqual(report["totals"]["words"], manifest["totalWords"])
         self.assertTrue(report["readOnly"])
 
+    def test_false_positive_fixtures_and_legitimate_exceptions(self):
+        # Fixture 1: English plural morphology (y -> ies and compound plural)
+        rec_duty = base_record("duty", "duty-n")
+        rec_duty["senses"] = [{"pos": "n", "meaning_vi": "nhiệm vụ", "definition_en": "a required task", "cefr_level": "B1"}]
+        rec_duty["examples"] = [{"en": "Customer service is part of her daily duties.", "vi": "Dịch vụ khách hàng là một phần trong nhiệm vụ hằng ngày.", "sense_index": 0}]
+        rec_duty["collocations"] = ["job duties"]
+        rec_duty.pop("verb_forms", None)
+
+        rec_overhead = base_record("overhead cost", "overhead-cost-n")
+        rec_overhead["senses"] = [{"pos": "n", "meaning_vi": "chi phí gián tiếp", "definition_en": "ongoing business expenses", "cefr_level": "B2"}]
+        rec_overhead["examples"] = [{"en": "Rent and utilities are included in overhead costs.", "vi": "Tiền thuê được tính vào chi phí gián tiếp.", "sense_index": 0}]
+        rec_overhead["collocations"] = ["fixed overhead costs"]
+        rec_overhead.pop("verb_forms", None)
+
+        # Fixture 2: Legitimate level-tone diacritic-free Vietnamese orthography
+        rec_part = base_record("participate", "participate-v")
+        rec_part["senses"] = [{"pos": "v", "meaning_vi": "tham gia", "definition_en": "to take part in an activity", "cefr_level": "B1"}]
+
+        rec_rev = base_record("revenue", "revenue-n")
+        rec_rev["senses"] = [{"pos": "n", "meaning_vi": "doanh thu", "definition_en": "total income generated", "cefr_level": "B2"}]
+        rec_rev.pop("verb_forms", None)
+
+        data = MODULE.audit_data([("D.json", {"letter": "D", "words": [rec_duty, rec_overhead, rec_part, rec_rev]})])
+        # Verify that these diagnostic signals exist in the unrelaxed heuristic audit and are identified for human triage
+        flagged_ids = {r["id"] for r in data["reviewQueue"]}
+        self.assertIn("duty-n", flagged_ids)
+        self.assertIn("overhead-cost-n", flagged_ids)
+        self.assertIn("participate-v", flagged_ids)
+        self.assertIn("revenue-n", flagged_ids)
+
+        # Fixture 3: Word family near-synonym nuance (e.g. sự thương lượng vs cuộc thương lượng)
+        wf_rec = base_record("negotiate", "negotiate-v")
+        wf_rec["word_family"] = [{"word": "negotiation", "pos": "n", "meaning_vi": "sự thương lượng"}]
+        target_rec = base_record("negotiation", "negotiation-n")
+        target_rec["senses"] = [{"pos": "n", "meaning_vi": "cuộc thương lượng", "definition_en": "a formal discussion", "cefr_level": "B2"}]
+        target_rec.pop("verb_forms", None)
+
+        wf_data = MODULE.audit_data([("N.json", {"letter": "N", "words": [wf_rec, target_rec]})])
+        wf_signals = [f["code"] for r in wf_data["reviewQueue"] for f in r["flags"]]
+        self.assertIn("WF_MEANING_DRIFT", wf_signals, "Subtle phrasing difference triggers low-priority WF_MEANING_DRIFT review flag")
+
     def test_cli_summary_json_and_ci_registration(self):
         run = subprocess.run(
             [sys.executable, str(ROOT / "tools/audit-vocabulary-editorial-quality.py"), "--summary-json"],

@@ -84,7 +84,7 @@ def main() -> int:
              '## Purpose and safety boundary',
              '- Read-only triage of question-stem lexical cueing, correct-answer/distractor lexical similarity, and keyed-answer length imbalance.',
              '- A flag is a review signal, **not evidence of a wrong key, answer leakage, or an invalid item**. TOEIC questions legitimately reuse vocabulary and paraphrase source evidence.',
-             '- No automatic rewriting, key changes, choice reordering, eligibility promotion, or reserve approval is performed. The 87 Reading reserve questions and 193 Listening reserve questions remain excluded from Mock.',
+             '- No automatic rewriting, key changes, choice reordering, eligibility promotion, or reserve approval is performed. The 87 Reading reserve questions and 196 Listening reserve questions remain excluded from Mock.',
              '- Scope: Mock-eligible Listening Part 3/4 and Reading Part 7 only. Both Listening and Reading `reserve-pending-independent-review` records are excluded.',
              '', '## Part summary', '| Part | Questions | Flagged questions | Stem cue | Key/distractor overlap | Key long | Key short |',
              '|---|---:|---:|---:|---:|---:|---:|']

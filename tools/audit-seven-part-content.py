@@ -740,7 +740,7 @@ def render_markdown(report: dict[str, Any]) -> str:
         "## 7. Honest Release Boundary",
         "",
         "- Zero canonical IDs, choices, answer keys, translations, or `editorialStatus` values were modified by this audit.",
-        "- All 193 Listening reserve items, 87 Reading Part 7 reserve items, and 80 Separate Part 5 items remain `reserve-pending-independent-review` (`HUMAN_REVIEW_REQUIRED`).",
+        "- All 196 Listening reserve items, 87 Reading Part 7 reserve items, and 80 Separate Part 5 items remain `reserve-pending-independent-review` (`HUMAN_REVIEW_REQUIRED`).",
         "- Structural integrity (`0` structural errors) confirms machine-verifiable schema, choice uniqueness, answer-key bounds, asset links, and evidence pointers; it does **not** certify semantic uniqueness or ETS equivalence.",
         "",
     ]

@@ -27,25 +27,25 @@ An offline-first, TOEIC-focused English vocabulary and practice PWA. The project
 | --- | --- |
 | Application version | **v2.95.87** |
 | Development branch | `candidate` |
-| Candidate branch baseline HEAD | `678c4ca27c39599252a63b7a6565778441c5717c` (branched cleanly for local v2.95.87 release commit) |
-| Last hosted GitHub Validate (predecessor) | **PASS on `d5cefa69` / `cf00856a`** — [run 46137090655](https://github.com/vuphuc1996/Toeic/actions/runs/46137090655) / [run 46158867176](https://github.com/vuphuc1996/Toeic/actions/runs/46158867176); **PENDING** for unpushed v2.95.87 commit |
-| Last hosted GitHub Pages (predecessor) | **PASS on `d5cefa69` / `cf00856a`** — [run 46137089787](https://github.com/vuphuc1996/Toeic/actions/runs/46137089787) / [run 46158866095](https://github.com/vuphuc1996/Toeic/actions/runs/46158866095); **PENDING** for unpushed v2.95.87 commit |
+| Validated application source HEAD | `9a469e8b35fe50aac8c23a41640fb7d2741cd095` |
+| GitHub Actions Validate run | **SUCCESS** — [run 46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) (934 Python tests PASS, all 152 steps completed) |
+| GitHub Pages deployment | **DEPLOYED (candidate)** — [run 46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) to `https://vuphuc1996.github.io/Toeic/` (Note: candidate deployed to shared public URL due to repository Pages branch setting; stop-before-push governance active) |
 | Production promotion | **Not accepted** — `main` remains protected at `256ca21461e78a7685bed773ddd622a64050e33a` |
 
-The **v2.95.87** candidate release completes Batch 030 source-confirmed US IPA updates (**47** Cambridge `cald4-us` entries added; US IPA coverage rises **1,102 → 1,149 / 1,281**), separates optional `headword.ipa_uk` completeness from false `P3` review debt, adds a read-only Vocabulary Editorial Quality audit (`85` flagged words across `1,281` records for human triage), updates Part 1 Mock-readiness reporting to reflect the **12** existing Part 1 photographs (**8** approved + **4** reserve), strengthens distractor/criterion fail-closed guards and PWA shell checks, and reconciles release governance docs. Listening approved Mock pool stays **102** (reserve **196**); Reading approved stays **200** (Part 7 reserve **87**, Separate Part 5 review-only **80**).
+The **v2.95.87** candidate release completes Batch 030 source-confirmed US IPA updates (**47** Cambridge `cald4-us` entries added; US IPA coverage rises **1,102 → 1,149 / 1,281**), separates optional `headword.ipa_uk` completeness from false `P3` review debt, adds a read-only Vocabulary Editorial Quality audit (`85` flagged words across `1,281` records for human triage), updates Part 1 Mock-readiness reporting to reflect the **12** existing Part 1 photographs (**8** approved + **4** reserve), strengthens distractor/criterion fail-closed guards and PWA shell checks, and reconciles release governance docs. Listening approved Mock pool stays **102** (reserve **196**, raw inventory **311**); Reading approved stays **200** (Part 7 reserve **87**, Separate Part 5 review-only **80**).
 
 The provisional weighted curriculum-build index is **77.16%**. This is a content/instrumentation build indicator, not learner mastery, an estimated TOEIC score, or a claim that the entire product is complete.
 
-## Acceptance gates
+## Acceptance gates (strictly separated)
 
 | Gate | Status | Basis |
 | --- | --- | --- |
-| Source Release Accepted (`v2.95.87`) | **LOCAL VERIFIED** | Full local Python/Node suites, schema/integrity/editorial audits & release sync pass (note local container lacks `pip` / `cmudict==1.1.3` for the 4 CMUdict-dependent modules) |
-| FullSource Package Accepted (`v2.95.87`) | **VERIFIED ON REPLAY** | `TOEIC_Dictionary_v2.95.87_FullSource.zip` clean git archive build, SHA-256 & extracted replay checks |
-| Candidate CI Verified (`v2.95.87`) | **PENDING** | Requires push to `origin/candidate` and remote GitHub Actions execution |
-| Pages Deployment Verified (`v2.95.87`) | **PENDING** | Requires remote Pages build/deploy on pushed `candidate` commit |
-| Installed-PWA / Offline Verified | **PENDING** | Physical/browser worker update & offline relaunch not yet executed |
-| Production Deployment Accepted (`main`) | **NOT ACCEPTED** | `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a` |
+| Source Release Accepted (`v2.95.87`) | **VERIFIED** | Full Python (934 tests on CI runner) / Node suites, data/schema integrity & release synchronization pass |
+| FullSource Package Accepted (`v2.95.87`) | **VERIFIED ON REPLAY** | `TOEIC_Dictionary_v2.95.87_FullSource.zip` clean git archive build, SHA-256 `ae252a423d9cd93125cfdf9f65b67d3d24f935c38f26ebf60cd672f451053d04` & extracted replay checks |
+| Candidate CI Verified (`v2.95.87`) | **PASS** | Validated on candidate SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095` via GitHub Actions [run 46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) (934 Python tests PASS) |
+| Pages Deployment Verified (`v2.95.87`) | **DEPLOYED TO PUBLIC URL** | Executed via GitHub Pages [run 46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on candidate SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095` to `https://vuphuc1996.github.io/Toeic/` |
+| Installed-PWA / Offline Verified | **UNVERIFIED** | Physical/browser worker update & offline relaunch not yet executed |
+| Production Deployment Accepted (`main`) | **NOT ACCEPTED** | `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`; production promotion requires explicit owner authorization |
 
 ## Project documentation
 

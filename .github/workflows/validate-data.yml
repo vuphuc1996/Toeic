@@ -454,5 +454,7 @@ jobs:
         run: python tools/audit-vocabulary-editorial-quality.py --summary-json
       - name: Unit tests — release governance documentation synchronization
         run: python -m unittest discover -s tools/tests -p 'test_release_doc_sync.py' -v
+      - name: Unit tests — deterministic cross-report inventory reconciliation
+        run: python -m unittest discover -s tools/tests -p 'test_cross_report_inventory_reconciliation.py' -v
       - name: Full Python test discovery (all test modules)
         run: python -m unittest discover -s tools/tests -v
