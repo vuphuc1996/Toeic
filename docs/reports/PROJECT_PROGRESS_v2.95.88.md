@@ -77,4 +77,3 @@ These ratios show whether a field is populated, not whether its content is accur
 ## Reporting rule
 
 A percentage is shown only when a defensible target or denominator exists. Otherwise the report says “Chưa đo được” and records the current inventory without inventing a target.
-
