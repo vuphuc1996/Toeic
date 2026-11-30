@@ -1,8 +1,8 @@
 # TOEIC Dictionary — Design System & UI Governance
 
-**Effective candidate:** v2.64.0
-**Profile:** `Calm Study Blue` (`design/design-profile.json`)
-**Status:** `calm-study-blue` is the conditional implementation/audit default only; owner approval is still pending
+**Effective candidate:** v2.95.87
+**Profile:** `Friendly Study` (`design/design-profile.json`)
+**Status:** `friendly-study` is the owner-approved profile for candidate UI preview
 **Runtime stylesheet:** `assets/css/design-system.css` (loaded after `assets/css/app.css`)
 
 ## 1. Product design direction
@@ -15,7 +15,7 @@ The design priorities are:
 2. **One hierarchy:** page title → section title → card title → body copy → supporting metadata. A component's role, not its feature name, determines its typography.
 3. **Consistent surfaces:** panels, cards, controls and dialogs use the shared border, radius, spacing and shadow tokens.
 4. **Content-first responsive layout:** cards reflow when space is insufficient. Do not shrink type to preserve a fixed number of columns.
-5. **Native accessibility:** local system font stack, keyboard focus ring, 44 px touch targets, readable contrast and reduced-motion support.
+5. **Native accessibility:** local system font stack, keyboard focus ring, 48 px touch targets, readable contrast and reduced-motion support.
 
 ## 2. Canonical design profile — source of truth
 
@@ -32,15 +32,15 @@ The synchronizer updates two generated regions in `design-system.css`: the `DESI
 
 | Role | Token | Default | Use |
 |---|---|---|---|
-| Canvas | `--ds-color-canvas` | `#F4F7FB` | Main application background |
+| Canvas | `--ds-color-canvas` | `#F4F6FA` | Main application background |
 | Surface | `--ds-color-surface` | `#FFFFFF` | Cards, panels and dialogs |
 | Subtle surface | `--ds-color-surface-subtle` | `#F8FAFD` | Secondary containers |
-| Soft brand surface | `--ds-color-brand-soft` | `#EAF2FC` | Selected/active states |
+| Soft brand surface | `--ds-color-brand-soft` | `#D6E9FB` | Selected/active states |
 | Primary text | `--ds-color-ink` | `#1B2F49` | Headings and important content |
 | Secondary text | `--ds-color-muted` | `#63758C` | Supporting copy |
 | Border | `--ds-color-border` | `#E0E7F0` | Card and control boundaries |
-| Primary brand | `--ds-color-brand` | `#1D568F` | Primary actions and highlights |
-| Deep brand | `--ds-color-brand-deep` | `#153C70` | Navigation and strong emphasis |
+| Primary brand | `--ds-color-brand` | `#1B4F85` | Primary actions and highlights |
+| Deep brand | `--ds-color-brand-deep` | `#14305A` | Navigation and strong emphasis |
 | Accent | `--ds-color-accent` | `#16876C` | Positive progress and confirmation |
 | Warning / danger | `--ds-color-warning` / `--ds-color-danger` | `#A96A19` / `#C64D4D` | Semantic status only |
 
@@ -58,14 +58,14 @@ Use the native system font stack from `--ds-font-family`. It avoids an external 
 | Main reading copy | `--ds-font-body` | Fluid 15–16 px |
 | Supporting copy / card description | `--ds-font-support` | 14 px |
 | Form label | `--ds-font-label` | 13 px |
-| Caption / metadata | `--ds-font-caption` | 12.5 px |
+| Caption / metadata | `--ds-font-caption` | 13 px |
 | Input / button | `--ds-font-control` / `--ds-font-button` | 14.5 px |
 | Long reading passage | `--ds-font-passage` | 15 px |
 
 **Rules:**
 
 - Essential instructions, answer options, passage text, explanation and card descriptions must never be reduced to microtext to fit a layout.
-- 12.5 px is the enforced lower limit for visible text in the current baseline. The generated legacy floor audits all fixed `px`/`rem` declarations in `app.css` and the legacy prefix of `design-system.css` below that size and raises them to the shared caption token. New features must use the semantic tokens; do not introduce sub-12.5 px exceptions. Larger page, section, card and body roles are reasserted after the legacy floor so the floor does not flatten the hierarchy.
+- 13 px is the enforced lower limit for visible text in the current baseline. The generated legacy floor audits all fixed `px`/`rem` declarations in `app.css` and the legacy prefix of `design-system.css` below that size and raises them to the shared caption token. New features must use the semantic tokens; do not introduce sub-13 px exceptions. Larger page, section, card and body roles are reasserted after the legacy floor so the floor does not flatten the hierarchy.
 - Numeric score, word headword and test timer may use a dedicated larger display size, but must keep the same font family and weight logic.
 - Never use arbitrary `font-size` values in a new feature. Choose a semantic role token. If no role fits, propose a token in `design-profile.json` and document its use.
 - Prefer line-height 1.55–1.7 for reading and 1.3–1.45 for headings.
@@ -79,14 +79,14 @@ Use the native system font stack from `--ds-font-family`. It avoids an external 
 | Card radius | `--ds-radius-card` | 16 px |
 | Panel radius | `--ds-radius-panel` | 18 px |
 | Pill radius | `--ds-radius-pill` | 999 px |
-| Touch target | `--ds-touch-target` | 44 px minimum |
+| Touch target | `--ds-touch-target` | 48 px minimum |
 | Content maximum | `--ds-content-max` | 1600 px |
 
 Panels use the panel radius and low elevation. Cards use the card radius and subtle elevation. Inputs and buttons use the control radius. Avoid combining several shadow styles in one section. Use the spacing scale; do not introduce arbitrary 7 px / 13 px / 19 px spacing without a documented reason.
 
 ### 4.1. Thông số quy định (mặc định có điều kiện)
 
-`calm-study-blue` được dùng làm mặc định kỹ thuật tạm thời để thống nhất các màn hình và thiết lập ratchet CSS. Đây **không phải** xác nhận rằng chủ dự án đã duyệt phong cách cuối cùng. Không đổi `design/design-profile.json` từ trạng thái `proposed-default-awaiting-user-preferences` cho tới khi chủ dự án xác nhận.
+`friendly-study` được dùng làm mặc định kỹ thuật tạm thời để thống nhất các màn hình và thiết lập ratchet CSS. Đây **không phải** xác nhận rằng chủ dự án đã duyệt phong cách cuối cùng. Không đổi `design/design-profile.json` từ trạng thái `proposed-default-awaiting-user-preferences` cho tới khi chủ dự án xác nhận.
 
 #### Font và thang chữ
 
@@ -96,7 +96,7 @@ Panels use the panel radius and low elevation. Cards use the card radius and sub
 
 | Bậc | Token | Cỡ chữ tham chiếu | Line-height |
 |---|---|---:|---:|
-| Caption | `--ds-font-caption` | 12.5 px | 1.45 |
+| Caption | `--ds-font-caption` | 13 px | 1.45 |
 | Label | `--ds-font-label` | 13 px | 1.45 |
 | Supporting | `--ds-font-support` | 14 px | 1.55–1.62 |
 | Control / button | `--ds-font-control` / `--ds-font-button` | 14.5 px | 1.25–1.45 |
@@ -122,7 +122,7 @@ Chỉ chấp nhận các mức `400`, `500`, `600`, `700`, `800`. Không thêm `
 | Bo góc pill/chip | `--ds-radius-pill` | 999 px |
 | Elevation thấp | `--ds-shadow-panel` | 2 px / 10 px, opacity thấp |
 | Elevation card | `--ds-shadow-card` | 4 px / 16 px |
-| Elevation nổi/modal/banner | `--ds-shadow-float` | 16 px / 44 px |
+| Elevation nổi/modal/banner | `--ds-shadow-float` | 16 px / 48 px |
 | Spacing | `--ds-space-1`…`--ds-space-6`, `--ds-space-8`, `--ds-space-10` | 4 / 8 / 12 / 16 / 20 / 24 / 32 / 40 px |
 
 Không tạo box-shadow hoặc radius tùy biến mới trong `app.css`. Dùng `none` khi component không cần elevation; mọi biến thể khác phải được định nghĩa trong profile trước.
@@ -159,12 +159,12 @@ Các cặp 640/641, 850/851 và 1199/1200 là hai phía của cùng ba ranh gi�
 
 | Component | Quy định dùng chung |
 |---|---|
-| Button | Dùng `.primary-button` / `.secondary-button`; cao tối thiểu 44 px; font `--ds-font-button`; radius control; màu brand/surface theo vai trò |
-| Input / select / textarea | Cao tối thiểu 44 px; dùng font control; không thu nhỏ chữ để tránh overflow; iPhone có thể cần 16 px để tránh Safari auto-zoom |
+| Button | Dùng `.primary-button` / `.secondary-button`; cao tối thiểu 48 px; font `--ds-font-button`; radius control; màu brand/surface theo vai trò |
+| Input / select / textarea | Cao tối thiểu 48 px; dùng font control; không thu nhỏ chữ để tránh overflow; iPhone có thể cần 16 px để tránh Safari auto-zoom |
 | Card | Dùng `.learning-card` hoặc `.panel`; surface, border, radius card/panel, shadow token; nội dung được phép tăng chiều cao |
 | Modal | Dùng modal dùng chung; radius panel, shadow float, focus-visible và đóng bằng bàn phím; không tạo overlay riêng theo module |
 | Chip | Dùng pill radius, màu ngữ nghĩa và font label/caption; trạng thái phân biệt được cả bằng chữ/icon, không chỉ màu |
-| Tab | Dùng token màu brand cho active, muted cho inactive; focus rõ; vùng chạm tối thiểu 44 px |
+| Tab | Dùng token màu brand cho active, muted cho inactive; focus rõ; vùng chạm tối thiểu 48 px |
 | Update banner | Dùng surface, border, radius panel, shadow float, font label/caption và spacing token; nằm trên mobile navigation, tôn trọng safe-area |
 
 #### Quy trình thêm token và ratchet
@@ -186,12 +186,12 @@ Các vi phạm đã có trong baseline chỉ là `WARNING`; vi phạm mới, tha
 | Section panel | White surface, shared panel border/radius, panel header, body spacing from tokens |
 | Content card | Shared card border/radius/shadow, card title, body copy and optional metadata footer |
 | Selection card | Entire card is one clear action; title 17–19 px, description 14 px, visible selected/focus state |
-| Primary button | Brand fill, white text, 44 px minimum, 14.5 px label |
-| Secondary button | White surface, border, brand text, 44 px minimum |
-| Form control | 44 px minimum; 16 px input text on iPhone where needed to avoid automatic Safari zoom |
+| Primary button | Brand fill, white text, 48 px minimum, 14.5 px label |
+| Secondary button | White surface, border, brand text, 48 px minimum |
+| Form control | 48 px minimum; 16 px input text on iPhone where needed to avoid automatic Safari zoom |
 | Question / answer | Question 15–16 px; options 14.5–15 px; adequate line spacing and 44–48 px target |
 | Result / score | Score is prominent; explanation and recommendation remain 14 px or larger |
-| Mobile navigation | Five destinations, safe-area aware, caption about 12–12.5 px; must not steal vertical room from content |
+| Mobile navigation | Five destinations, safe-area aware, caption about 12–13 px; must not steal vertical room from content |
 
 A feature can add a layout class, not a private theme. It should reuse `.panel`, `.panel-header`, `.learning-card`, `.primary-button`, `.secondary-button` and the semantic type tokens wherever possible.
 
@@ -202,7 +202,7 @@ A feature can add a layout class, not a private theme. It should reuse `.panel`,
 - Part 1 uses local JPG sources only. All nine optimized JPGs are included in the full-source archive; strict validation requires a 4:3 landscape image, at least 1280×960 pixels and no more than 400,000 bytes. Keep attribution and original source type intact; do not introduce an SVG fallback or generated placeholder.
 - New image units must use the same frame component and must declare a stable `data-photo-id` only when a reviewed crop focal point is necessary. Do not add unique width/height rules to an individual image.
 - Cards in the same grid row have equal outer height and a common footer baseline. Titles reserve a two-line baseline; normal descriptions reserve three lines as a minimum but are never clipped or line-clamped. Longer copy expands the row naturally.
-- Card buttons may wrap to multiple lines, keep a minimum 44 px touch target, and must not force `white-space: nowrap`. Internal content uses `min-width: 0` and `overflow-wrap: anywhere` where long labels or IDs could otherwise escape the card.
+- Card buttons may wrap to multiple lines, keep a minimum 48 px touch target, and must not force `white-space: nowrap`. Internal content uses `min-width: 0` and `overflow-wrap: anywhere` where long labels or IDs could otherwise escape the card.
 - Responsive alphabet-sound cards use four columns on desktop, three at 851–1100 px, two at 641–850 px and 320–640 px, and one at 360 px or less. Other card grids select columns from available content width and their documented breakpoints. Do not assume the CSS viewport equals the physical display diagonal.
 
 ## 6. Responsive layout contract
@@ -237,7 +237,7 @@ Before implementing a new module:
 
 ## 8. Design brief — owner preferences to confirm
 
-The current `Calm Study Blue` profile is a safe and readable default, not a claim that all aesthetic preferences have been finalized. Complete the design brief in the conversation (or edit `docs/DESIGN_BRIEF_TEMPLATE.md`). Once approved, update `design/design-profile.json`, regenerate CSS tokens and record the approved profile here.
+The current `Friendly Study` profile is a safe and readable default, not a claim that all aesthetic preferences have been finalized. Complete the design brief in the conversation (or edit `docs/DESIGN_BRIEF_TEMPLATE.md`). Once approved, update `design/design-profile.json`, regenerate CSS tokens and record the approved profile here.
 
 ## 9. Release gate
 
@@ -250,3 +250,17 @@ python -m unittest discover -s tools/tests -p 'test_design_profile.py' -v
 ```
 
 Also run `tools/tests/test_learning_surface_consistency.py`, `test_visual_composition.py`, `test_alphabet_sound_lab.py` and the responsive test group. Browser viewport simulation must be described as simulation; it is not proof of physical-device QA. Remote GitHub Actions, GitHub Pages and iOS/Android PWA QA must be reported separately.
+
+
+## Friendly Study — owner-approved candidate profile (2026-11-30)
+
+Keep the existing SVG icon sprite, Robot Buddy identity, mobile navigation, learning navigation and TOEIC analytics. This design layer changes presentation and information architecture, not assessment rules or learner records.
+
+- Home keeps vocabulary/library totals, review count, accuracy, due items, visible practice action and four skill entry points.
+- The dedicated Progress page retains Listening and Reading Parts 1–7, objective progress, all 27 TOEIC criteria, recall queue and vocabulary mastery.
+- Use Vietnamese sentence case for learner copy while keeping TOEIC Part labels recognizable.
+- Body text starts at 16 px, captions at 13 px, controls at 16 px, buttons at 15.5 px and standard touch targets at 48 px.
+- Learner font scale is 1.0 / 1.125 / 1.25 and is persisted in the existing `appSettings` record.
+- Mobile bottom navigation and group sheet remain; Progress is accessible within the Học tập group.
+- `assets/css/friendly-study.css` contains non-generated component recipes; canonical tokens and the legacy font floor remain synchronized by `tools/sync-design-profile.py`.
+- No remote font, framework, CDN, API, IndexedDB schema change, data-bank edit, Mock/SRS logic change, or answer-key change is part of this UI-only change.

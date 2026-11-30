@@ -18,7 +18,7 @@ class DesignProfileTests(unittest.TestCase):
         cls.css = CSS_PATH.read_text(encoding="utf-8")
 
     def test_profile_defines_all_semantic_design_roles(self):
-        self.assertEqual(self.profile["profileId"], "calm-study-blue")
+        self.assertEqual(self.profile["profileId"], "friendly-study")
         variables = self.profile["cssVariables"]
         for token in (
             "--ds-font-family", "--ds-font-body", "--ds-font-support",
@@ -70,7 +70,7 @@ class DesignProfileTests(unittest.TestCase):
         guide = (ROOT / "docs" / "DESIGN_SYSTEM.md").read_text(encoding="utf-8")
         self.assertIn("Visual governance — do not create design islands", guide)
         self.assertIn("design/design-profile.json", guide)
-        self.assertIn("12.5 px is the enforced lower limit", guide)
+        self.assertIn("13 px is the enforced lower limit", guide)
         self.assertIn("DESIGN_LEGACY_FONT_FLOOR", self.css)
 
 

@@ -227,6 +227,7 @@ jobs:
       - name: Validate canonical design profile
         run: |
           python tools/sync-design-profile.py --check
+          python tools/check_design_profile.py design/design-profile.json
           python -m unittest discover -s tools/tests -p 'test_design_profile.py' -v
       - name: Unit tests — question_evidence
         run: python -m unittest discover -s tools/tests -p 'test_question_evidence.py' -v

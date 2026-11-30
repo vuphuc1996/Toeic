@@ -7,13 +7,14 @@
   <meta name="application-name" content="TOEIC Dictionary">
   <meta name="app-release" content="2.95.87">
   <meta name="description" content="Từ điển TOEIC A–Z, Smart Practice, Grammar, Reading, Listening và phát âm – vận hành trên GitHub Pages.">
-  <title>TOEIC Dictionary v2.95.87 – Robot Buddy Progressive Replies</title>
+  <title>TOEIC Dictionary – Friendly Study</title>
   <link rel="manifest" href="./manifest.webmanifest?__release=2.95.87">
   <link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/css/app.css?__release=2.95.87">
   <link rel="stylesheet" href="./assets/css/design-system.css?__release=2.95.87">
+  <link rel="stylesheet" href="./assets/css/friendly-study.css?__release=2.95.87">
 </head>
-<body>
+<body data-theme="friendly-study">
   <div class="app-update-banner" id="appUpdateBanner" role="status" aria-live="polite" hidden>
     <div class="app-update-copy"><strong>Có bản mới</strong><small>Bản cập nhật đã sẵn sàng để áp dụng.</small></div>
     <button type="button" class="primary-button" id="appUpdateApply">Tải lại</button>
@@ -66,6 +67,7 @@
       <div class="sidebar-caption">KHÔNG GIAN HỌC TẬP</div>
       <nav class="side-nav">
         <button class="nav-item active" data-page="dashboard" title="Trang chủ" aria-label="Trang chủ"><span class="nav-icon"><svg class="ui-icon"><use href="#icon-home"></use></svg></span>Trang chủ</button>
+        <button class="nav-item" data-page="progress" title="Tiến độ học" aria-label="Tiến độ học"><span class="nav-icon"><svg class="ui-icon"><use href="#icon-trending"></use></svg></span>Tiến độ học</button>
         <button class="nav-item" data-page="foundation" title="Lộ trình học" aria-label="Lộ trình học"><span class="nav-icon"><svg class="ui-icon"><use href="#icon-target"></use></svg></span>Lộ trình học</button>
         <button class="nav-item" data-page="dictionary" title="Từ vựng" aria-label="Từ vựng"><span class="nav-icon"><svg class="ui-icon"><use href="#icon-book-open"></use></svg></span>Từ vựng</button>
         <button class="nav-item" data-page="practice" title="Ôn tập" aria-label="Ôn tập"><span class="nav-icon"><svg class="ui-icon"><use href="#icon-brain"></use></svg></span>Ôn tập</button>
@@ -81,7 +83,7 @@
       </nav>
       <div class="sidebar-bottom">
         <div class="local-state"><span class="status-dot"></span><span><strong>Dữ liệu cục bộ</strong><small>Lưu riêng trên thiết bị</small></span></div>
-        <div class="sidebar-version">Phase 5 · v2.95.87 · GitHub-only</div>
+        <div class="sidebar-version">Học TOEIC theo nhịp của bạn</div>
       </div>
     </aside>
 
@@ -101,89 +103,89 @@
 
       <section class="page active" id="page-dashboard">
         <div class="page-heading">
-          <div><p class="eyebrow">LEARNING WORKSPACE</p><h1>Xin chào! Cùng mở từ điển TOEIC nhé.</h1><p class="muted">Không gian luyện TOEIC chuyên sâu · phát triển theo đủ 7 Parts.</p></div>
+          <div><p class="eyebrow">KHÔNG GIAN HỌC CỦA BẠN</p><h1>Hôm nay mình học gì?</h1><p class="muted">Mỗi ngày một bước nhỏ để tiến gần hơn đến mục tiêu TOEIC.</p></div>
           <div class="heading-date" id="todayLabel"></div>
         </div>
+        <div class="ds-buddy-bubble"><svg class="ui-icon" aria-hidden="true"><use href="#icon-robot"></use></svg><p><strong>Robot Buddy nhắn bạn:</strong> Hãy học đều mỗi ngày, xem lại phần còn yếu và ghi nhận từng tiến bộ nhỏ nhé!</p></div>
         <div class="metric-grid">
-          <article class="metric-card"><div class="metric-icon blue"><svg class="ui-icon"><use href="#icon-book-open"></use></svg></div><div><span>Từ vựng gốc GitHub</span><strong id="metricWords">—</strong><small id="metricWordsStatus">Đang đối chiếu dữ liệu phát hành…</small></div></article>
-          <article class="metric-card"><div class="metric-icon purple"><svg class="ui-icon"><use href="#icon-grid"></use></svg></div><div><span>Chủ đề</span><strong id="metricTopics">—</strong><small>Có thể lọc nhiều chủ đề</small></div></article>
-          <article class="metric-card"><div class="metric-icon green"><svg class="ui-icon"><use href="#icon-check-circle"></use></svg></div><div><span>Chữ cái đã có dữ liệu</span><strong id="metricLetters">—</strong><small>Trên tổng số 26 chữ cái</small></div></article>
+          <article class="metric-card"><div class="metric-icon blue"><svg class="ui-icon"><use href="#icon-book-open"></use></svg></div><div><span>Từ vựng trong thư viện</span><strong id="metricWords">—</strong><small id="metricWordsStatus">Số từ đang có trong từ điển</small></div></article>
+          <article class="metric-card"><div class="metric-icon purple"><svg class="ui-icon"><use href="#icon-grid"></use></svg></div><div><span>Chủ đề</span><strong id="metricTopics">—</strong><small>Khám phá từ vựng theo ngữ cảnh</small></div></article>
+          <article class="metric-card"><div class="metric-icon green"><svg class="ui-icon"><use href="#icon-check-circle"></use></svg></div><div><span>Chữ cái có dữ liệu</span><strong id="metricLetters">—</strong><small>Khám phá từ vựng từ A đến Z</small></div></article>
         </div>
-        <section class="panel practice-home-panel">
-          <div class="practice-home-copy"><p class="eyebrow">SMART REVIEW</p><h3>Học một chút mỗi ngày, ghi nhớ lâu hơn.</h3><p>Theo dõi số lượt ôn, độ chính xác và những từ cần củng cố. Hệ thống tự ưu tiên nội dung phù hợp với kết quả của bạn.</p></div>
+        <section class="panel practice-home-panel ds-hero">
+          <div class="practice-home-copy"><p class="eyebrow">GỢI Ý CHO HÔM NAY</p><h3>Tiếp tục hành trình chinh phục TOEIC</h3><p>Hoàn thành một phiên luyện tập ngắn và ôn lại những nội dung bạn đang cần củng cố.</p><button type="button" class="text-button ds-progress-link" data-go="progress">Xem phân tích tiến độ →</button></div>
           <div class="practice-home-metrics"><span>Đã luyện tập<strong id="homeReviewed">0</strong></span><span>Độ chính xác<strong id="homeAccuracy">0%</strong></span><span>Cần học/ôn<strong id="homeDue">0</strong></span></div>
-          <button class="primary-button" data-go="practice">Bắt đầu ôn tập <svg class="ui-icon button-icon"><use href="#icon-arrow-right"></use></svg></button>
+          <button class="primary-button primary-button--highlight primary-button--lg" data-go="practice">Bắt đầu học <svg class="ui-icon button-icon"><use href="#icon-arrow-right"></use></svg></button>
         </section>
-        <section class="toeic-progress-panel" id="toeicProgressPanel" aria-label="Tiến độ TOEIC theo từng Part">
-          <header class="toeic-progress-header">
-            <div class="toeic-progress-intro">
-              <p class="eyebrow">TOEIC LEARNING DIAGNOSTICS</p>
-              <div class="toeic-progress-title-line"><h2>Tiến độ theo kỹ năng &amp; Part</h2><span class="learning-category">TOEIC · L+R</span></div>
-              <p class="toeic-progress-description">Mỗi kỹ năng là một hàng độc lập, dùng cùng chiều rộng và kích thước thẻ. Cấu trúc có thể mở rộng thành Writing, Speaking và IELTS mà không phải ghép các nhóm Part vào hai cột lệch nhau.</p>
-            </div>
-          </header>
-          <div class="toeic-progress-columns" id="assessmentProgressTracks">
-            <section class="toeic-progress-group" data-progress-exam="toeic" data-progress-skill="listening" aria-label="TOEIC Listening Part 1 đến 4">
-              <div class="toeic-progress-heading"><strong>LISTENING · PART 1–4</strong><small>100 câu trong đề chuẩn</small></div>
-              <div class="toeic-part-grid" id="toeicListeningParts"></div>
-            </section>
-            <section class="toeic-progress-group" data-progress-exam="toeic" data-progress-skill="reading" aria-label="TOEIC Reading Part 5 đến 7">
-              <div class="toeic-progress-heading"><strong>READING · PART 5–7</strong><small>100 câu trong đề chuẩn</small></div>
-              <div class="toeic-part-grid" id="toeicReadingParts"></div>
-            </section>
+        <section class="panel skill-panel" aria-label="Chọn kỹ năng muốn học">
+          <header class="panel-header"><div><h3>Chọn kỹ năng muốn học</h3><p class="muted">Bắt đầu từ phần bạn muốn cải thiện.</p></div></header>
+          <div class="skill-tile-grid">
+            <button type="button" class="skill-tile" data-skill="vocab" data-go="dictionary"><svg class="ui-icon"><use href="#icon-book-open"></use></svg><span><strong>Từ vựng</strong><small>Tra cứu và ghi nhớ</small></span></button>
+            <button type="button" class="skill-tile" data-skill="grammar" data-go="grammar"><svg class="ui-icon"><use href="#icon-bookmark"></use></svg><span><strong>Ngữ pháp</strong><small>Học cấu trúc câu</small></span></button>
+            <button type="button" class="skill-tile" data-skill="reading" data-go="reading"><svg class="ui-icon"><use href="#icon-grid"></use></svg><span><strong>Reading</strong><small>Luyện đọc hiểu TOEIC</small></span></button>
+            <button type="button" class="skill-tile" data-skill="listening" data-go="listening"><svg class="ui-icon"><use href="#icon-bell"></use></svg><span><strong>Listening</strong><small>Luyện nghe hiểu TOEIC</small></span></button>
           </div>
-          <div class="toeic-priority-row"><svg class="ui-icon" aria-hidden="true"><use href="#icon-target"></use></svg><p id="toeicPriorityText" role="status" aria-live="polite">Hoàn thành một số câu luyện tập để hệ thống xác định Part cần ưu tiên.</p></div>
         </section>
-        <section class="panel objective-progress-panel" aria-label="Tiến độ theo mục tiêu học tập">
-          <header class="objective-progress-header"><div><p class="eyebrow">LEARNING OUTCOME TRACKER</p><h2>Theo dõi mục tiêu học tập</h2><p class="muted">Đánh giá theo câu hỏi độc lập đã làm: tối thiểu 10 câu và từ 80% đúng. Đây là ngưỡng luyện tập nội bộ, chưa thay thế đánh giá từng kỹ năng chuyên sâu.</p></div></header>
-          <div class="objective-progress-grid" id="learningObjectiveProgress"><p class="muted">Đang tải dữ liệu mục tiêu học tập…</p></div>
-          <details class="objective-criteria-details">
-            <summary><span><strong>Tiến độ theo 27 tiêu chí TOEIC</strong><small>Ánh xạ câu hỏi, số câu bạn đã làm, độ chính xác và cổng duyệt nội dung.</small></span><span class="objective-criteria-count" id="learningOutcomeCriterionCount">Đang tải…</span></summary>
-            <div class="objective-criteria-groups" id="learningOutcomeCriteria"><p class="muted">Đang tải tiêu chí kỹ năng…</p></div>
-          </details>
-        </section>
-        <section class="panel recall-queue-panel" aria-label="Hàng đợi ôn nhớ lại">
-          <header class="panel-header recall-queue-header">
-            <div class="recall-queue-heading">
-              <p class="eyebrow">SPACED RECALL</p>
-              <h2>Hàng đợi ôn nhớ lại</h2>
-              <p class="muted">Các câu hỏi đến hạn theo lịch ôn cá nhân. Mở một mục sẽ đưa bạn đến đúng nội dung để luyện lại; thao tác mở không tự ghi nhận kết quả.</p>
-            </div>
-            <span class="library-count recall-queue-count" id="learningRecallQueueCount" aria-label="Số mục đến hạn">0 mục đến hạn</span>
-          </header>
-          <div class="recall-queue-list" id="learningRecallQueue"><p class="muted">Đang tải lịch ôn…</p></div>
-        </section>
-        <section class="panel level-meter-panel" aria-label="Chỉ số năng lực học tập">
-          <div class="level-meter-copy"><p class="eyebrow">PERSONAL LEARNING INDEX</p><h3>Thước đo tiến độ từ vựng</h3><p class="muted">Chỉ số nội bộ dựa trên số từ đã ghi nhớ và độ chính xác khi ôn tập; chưa phải chứng chỉ CEFR hoặc điểm TOEIC.</p></div>
-          <div class="level-meter-value"><strong id="learningLevelLabel">Chưa đủ dữ liệu</strong><span id="learningLevelDetail">Hãy bắt đầu ôn tập để hệ thống đánh giá.</span></div>
-          <div class="level-meter-track"><span id="learningLevelProgress"></span></div>
-          <div class="level-meter-scale"><span>A1</span><span>A2</span><span>B1</span><span>B2</span></div>
-        </section>
-        <div class="dashboard-grid">
-          <section class="panel welcome-panel">
-            <div class="panel-kicker">YOUR PERSONAL ENGLISH REFERENCE</div>
-            <h2>Từ điển TOEIC A–Z</h2>
-            <p>Tra cứu theo chữ cái, lọc theo chủ đề hoặc loại từ. Mỗi từ có nghĩa, phiên âm, ví dụ và các mối liên hệ từ vựng khi có dữ liệu.</p>
-            <button class="primary-button" data-go="dictionary">Mở từ điển <svg class="ui-icon button-icon"><use href="#icon-arrow-right"></use></svg></button>
-            <div class="welcome-book-art" aria-hidden="true"><svg><use href="#icon-book-open"></use></svg><span>TOEIC<br>DICTIONARY</span></div>
-          </section>
-          <section class="panel quick-panel">
-            <div class="panel-header"><div><h3>Truy cập nhanh</h3><p class="muted">Các khu vực học tập và quản lý</p></div></div>
-            <button class="quick-link" data-go="dictionary"><span class="quick-symbol"><svg class="ui-icon"><use href="#icon-book-open"></use></svg></span><span><strong>Tra cứu từ vựng</strong><small>Alphabet, chủ đề và loại từ</small></span><b>→</b></button>
-            <button class="quick-link" data-go="practice"><span class="quick-symbol"><svg class="ui-icon"><use href="#icon-brain"></use></svg></span><span><strong>Bắt đầu ôn tập</strong><small>Câu hỏi ngẫu nhiên, ưu tiên từ còn yếu</small></span><b>→</b></button>
-            <button class="quick-link" data-go="mock"><span class="quick-symbol"><svg class="ui-icon"><use href="#icon-clipboard-check"></use></svg></span><span><strong>Thi thử TOEIC</strong><small>15 phút, 60 phút hoặc 200 câu · chấm điểm từng kỹ năng</small></span><b>→</b></button>
-          <button class="quick-link" data-go="grammar"><span class="quick-symbol"><svg class="ui-icon"><use href="#icon-bookmark"></use></svg></span><span><strong>Học ngữ pháp</strong><small>Cấu trúc câu, thì và loại từ</small></span><b>→</b></button>
-            <button class="quick-link" data-go="reading"><span class="quick-symbol violet"><svg class="ui-icon"><use href="#icon-grid"></use></svg></span><span><strong>Đọc hiểu TOEIC</strong><small>Đoạn văn, từ vựng và câu hỏi</small></span><b>→</b></button>
-            <button class="quick-link" data-go="listening"><span class="quick-symbol"><svg class="ui-icon"><use href="#icon-bell"></use></svg></span><span><strong>Nghe hiểu TOEIC</strong><small>Hội thoại, thông báo và câu hỏi nghe</small></span><b>→</b></button>
-          </section>
-        </div>
         <section class="panel alphabet-panel">
           <div class="panel-header"><div><h3>Khám phá theo chữ cái</h3><p class="muted">Chọn một chữ cái để xem danh sách từ.</p></div><button class="text-button" data-go="dictionary">Xem tất cả <svg class="ui-icon inline-icon"><use href="#icon-arrow-right"></use></svg></button></div>
           <div class="alphabet-grid" id="dashboardAlphabet"></div>
         </section>
-        <div class="phase-note"><span><svg class="ui-icon"><use href="#icon-info"></use></svg></span><p><strong>TOEIC Dictionary · GitHub Pages product v2.95.87:</strong> Từ điển gốc chỉ đọc; từ cá nhân, tiến độ và cấu hình lưu riêng trên thiết bị. Robot Buddy kết hợp thư viện hội thoại, quy tắc và ngữ cảnh hiện tại để phản hồi từng phần; có thể phân tích tiến độ học trên thiết bị theo chế độ chỉ đọc khi người dùng bật tính năng. Các nút Google AI phân tích theo từng bài học cũ vẫn được giữ và chỉ mở khi bạn chủ động chọn. Thông báo cục bộ không bảo đảm khi đóng hoàn toàn ứng dụng.</p></div>
+        <div class="phase-note"><span><svg class="ui-icon"><use href="#icon-info"></use></svg></span><p>Các chỉ số học tập được tổng hợp từ lịch sử luyện tập đã lưu trên thiết bị. Mở mục Tiến độ học để xem kết quả từng Part, mục tiêu và nội dung nên cải thiện.</p></div>
       </section>
 
+
+            <section class="page" id="page-progress">
+        <div class="page-heading">
+          <div><p class="eyebrow">TIẾN ĐỘ HỌC TẬP</p><h1>Kết quả và hướng cải thiện</h1><p class="muted">Theo dõi 7 Part TOEIC, mục tiêu kỹ năng, lịch ôn và mức độ ghi nhớ của bạn.</p></div>
+          <button type="button" class="primary-button" data-go="practice">Luyện tập tiếp</button>
+        </div>
+        <section class="progress-page-intro"><p>Đây là khu vực đánh giá chi tiết. Hãy dùng kết quả để chọn Part cần ưu tiên, xem tiêu chí đã đạt và ôn lại nội dung đến hạn.</p></section>
+        <section class="toeic-progress-panel" id="toeicProgressPanel" aria-label="Tiến độ TOEIC theo từng Part">
+                  <header class="toeic-progress-header">
+                    <div class="toeic-progress-intro">
+                      <p class="eyebrow">TOEIC LEARNING DIAGNOSTICS</p>
+                      <div class="toeic-progress-title-line"><h2>Tiến độ theo kỹ năng &amp; Part</h2><span class="learning-category">TOEIC · L+R</span></div>
+                      <p class="toeic-progress-description">Mỗi kỹ năng là một hàng độc lập, dùng cùng chiều rộng và kích thước thẻ. Cấu trúc có thể mở rộng thành Writing, Speaking và IELTS mà không phải ghép các nhóm Part vào hai cột lệch nhau.</p>
+                    </div>
+                  </header>
+                  <div class="toeic-progress-columns" id="assessmentProgressTracks">
+                    <section class="toeic-progress-group" data-progress-exam="toeic" data-progress-skill="listening" aria-label="TOEIC Listening Part 1 đến 4">
+                      <div class="toeic-progress-heading"><strong>LISTENING · PART 1–4</strong><small>100 câu trong đề chuẩn</small></div>
+                      <div class="toeic-part-grid" id="toeicListeningParts"></div>
+                    </section>
+                    <section class="toeic-progress-group" data-progress-exam="toeic" data-progress-skill="reading" aria-label="TOEIC Reading Part 5 đến 7">
+                      <div class="toeic-progress-heading"><strong>READING · PART 5–7</strong><small>100 câu trong đề chuẩn</small></div>
+                      <div class="toeic-part-grid" id="toeicReadingParts"></div>
+                    </section>
+                  </div>
+                  <div class="toeic-priority-row"><svg class="ui-icon" aria-hidden="true"><use href="#icon-target"></use></svg><p id="toeicPriorityText" role="status" aria-live="polite">Hoàn thành một số câu luyện tập để hệ thống xác định Part cần ưu tiên.</p></div>
+                </section>
+                <section class="panel objective-progress-panel" aria-label="Tiến độ theo mục tiêu học tập">
+                  <header class="objective-progress-header"><div><p class="eyebrow">LEARNING OUTCOME TRACKER</p><h2>Theo dõi mục tiêu học tập</h2><p class="muted">Đánh giá theo câu hỏi độc lập đã làm: tối thiểu 10 câu và từ 80% đúng. Đây là ngưỡng luyện tập nội bộ, chưa thay thế đánh giá từng kỹ năng chuyên sâu.</p></div></header>
+                  <div class="objective-progress-grid" id="learningObjectiveProgress"><p class="muted">Đang tải dữ liệu mục tiêu học tập…</p></div>
+                  <details class="objective-criteria-details">
+                    <summary><span><strong>Tiến độ theo 27 tiêu chí TOEIC</strong><small>Ánh xạ câu hỏi, số câu bạn đã làm, độ chính xác và cổng duyệt nội dung.</small></span><span class="objective-criteria-count" id="learningOutcomeCriterionCount">Đang tải…</span></summary>
+                    <div class="objective-criteria-groups" id="learningOutcomeCriteria"><p class="muted">Đang tải tiêu chí kỹ năng…</p></div>
+                  </details>
+                </section>
+                <section class="panel recall-queue-panel" aria-label="Hàng đợi ôn nhớ lại">
+                  <header class="panel-header recall-queue-header">
+                    <div class="recall-queue-heading">
+                      <p class="eyebrow">SPACED RECALL</p>
+                      <h2>Hàng đợi ôn nhớ lại</h2>
+                      <p class="muted">Các câu hỏi đến hạn theo lịch ôn cá nhân. Mở một mục sẽ đưa bạn đến đúng nội dung để luyện lại; thao tác mở không tự ghi nhận kết quả.</p>
+                    </div>
+                    <span class="library-count recall-queue-count" id="learningRecallQueueCount" aria-label="Số mục đến hạn">0 mục đến hạn</span>
+                  </header>
+                  <div class="recall-queue-list" id="learningRecallQueue"><p class="muted">Đang tải lịch ôn…</p></div>
+                </section>
+                <section class="panel level-meter-panel" aria-label="Chỉ số năng lực học tập">
+                  <div class="level-meter-copy"><p class="eyebrow">PERSONAL LEARNING INDEX</p><h3>Thước đo tiến độ từ vựng</h3><p class="muted">Chỉ số nội bộ dựa trên số từ đã ghi nhớ và độ chính xác khi ôn tập; chưa phải chứng chỉ CEFR hoặc điểm TOEIC.</p></div>
+                  <div class="level-meter-value"><strong id="learningLevelLabel">Chưa đủ dữ liệu</strong><span id="learningLevelDetail">Hãy bắt đầu ôn tập để hệ thống đánh giá.</span></div>
+                  <div class="level-meter-track"><span id="learningLevelProgress"></span></div>
+                  <div class="level-meter-scale"><span>A1</span><span>A2</span><span>B1</span><span>B2</span></div>
+                </section>
+      </section>
 
       <section class="page" id="page-foundation">
         <div class="page-heading compact-heading"><div><p class="eyebrow">PERSONAL LEARNING PATH</p><h1>Lộ trình học theo trình độ</h1><p class="muted">Chọn điểm bắt đầu phù hợp. Bạn không cần học lại những cấp độ đã nắm vững.</p></div></div>
@@ -380,6 +382,14 @@
       <section class="page" id="page-settings">
         <div class="page-heading compact-heading"><div><p class="eyebrow">PERSONAL PREFERENCES</p><h1>Cấu hình</h1><p class="muted">Thiết lập thông báo, nhịp ôn tập và hành vi sau khi trả lời.</p></div></div>
         <div class="settings-layout">
+          <section class="panel settings-panel settings-font-panel" aria-labelledby="fontScaleTitle">
+            <div class="panel-header"><div><h3 id="fontScaleTitle"><svg class="ui-icon"><use href="#icon-settings"></use></svg> Cỡ chữ</h3><p class="muted">Chọn kích thước dễ đọc trên thiết bị của bạn.</p></div></div>
+            <div class="font-scale-options" id="fontScaleOptions" role="group" aria-label="Chọn cỡ chữ">
+              <button type="button" class="font-scale-option" data-font-scale="1" aria-pressed="true"><strong>Vừa</strong><small>100%</small></button>
+              <button type="button" class="font-scale-option" data-font-scale="1.125" aria-pressed="false"><strong>Lớn</strong><small>112,5%</small></button>
+              <button type="button" class="font-scale-option" data-font-scale="1.25" aria-pressed="false"><strong>Rất lớn</strong><small>125%</small></button>
+            </div>
+          </section>
           <section class="panel settings-panel">
             <div class="panel-header"><div><h3><svg class="ui-icon"><use href="#icon-bell"></use></svg> Thông báo và nhắc học</h3><p class="muted">Chạy cục bộ trên thiết bị, không cần dịch vụ bên ngoài.</p></div><span class="reminder-status-dot" id="reminderStatusDot"></span></div>
             <label class="reminder-toggle"><span><strong>Bật nhắc nhở học tập</strong><small>Nhắc câu hỏi mới hoặc lời động viên nếu câu trước chưa được trả lời.</small></span><input type="checkbox" id="reminderEnabled"><i></i></label>
@@ -424,6 +434,13 @@
             <div class="panel-header"><div><h3><svg class="ui-icon"><use href="#icon-database"></use></svg> Lưu trữ và quyền riêng tư</h3><p class="muted">Ứng dụng không cần backend cho chức năng học cá nhân.</p></div></div>
             <ul class="settings-bullet-list"><li>Từ vựng và kiến thức đọc từ tệp JSON trên GitHub Pages.</li><li>Tiến độ, lịch sử và cấu hình lưu trong IndexedDB trên thiết bị.</li><li>Không gửi lịch sử học lên máy chủ.</li><li>Google AI Mode chỉ mở khi bạn chủ động chọn chức năng phân tích; nội dung được gửi qua truy vấn Google bên ngoài, không có API key hoặc gửi dữ liệu ngầm.</li><li>Có thể Export JSON để sao lưu và chuyển thiết bị.</li></ul>
           </section>
+        <details class="panel settings-info-panel">
+          <summary><strong>Thông tin ứng dụng</strong><span>Giới thiệu về cách lưu trữ và vận hành</span></summary>
+          <div class="settings-info-copy">
+            <p><strong>TOEIC Dictionary v2.95.87</strong> là ứng dụng học TOEIC chạy trên GitHub Pages, không cần tài khoản hoặc máy chủ riêng.</p>
+            <p>Từ điển và nội dung học được tải từ các tệp phát hành. Tiến độ, lịch sử, cài đặt và từ vựng cá nhân được lưu trên thiết bị bằng IndexedDB; Service Worker lưu bộ tài nguyên cốt lõi để hỗ trợ sử dụng ngoại tuyến sau khi đã tải ứng dụng.</p>
+          </div>
+        </details>
         </div>
       </section>
 
