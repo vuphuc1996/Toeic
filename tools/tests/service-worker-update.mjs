@@ -15,8 +15,8 @@ const requiredAssets = JSON.parse(swSource.match(/const REQUIRED = (\[.*?\]);/s)
 const appShellAssets = JSON.parse(swSource.match(/const APP_SHELL = (\[.*?\]);/s)[1]);
 const releaseVersion = swSource.match(/const VERSION = '([^']+)'/)[1];
 for (const assets of [requiredAssets, appShellAssets]) {
-  assert.ok(assets.includes('./assets/js/flashcard-senses.js'), 'legacy module path remains covered');
   assert.ok(assets.includes(`./assets/js/flashcard-senses.js?__release=${releaseVersion}`), 'release-keyed module URL must be precached');
+  assert.ok(!assets.includes('./assets/js/flashcard-senses.js'), 'unversioned duplicate module URL must not be precached');
 }
 
 
