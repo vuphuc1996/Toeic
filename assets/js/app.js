@@ -25,6 +25,50 @@ function releaseDataUrl(path, version = APP_RELEASE_VERSION) {
   url.searchParams.set('__shell', version);
   return url.toString();
 }
+async function fetchReleaseResponse(path, version = APP_RELEASE_VERSION, forceFresh = false) {
+  const url = new URL(releaseDataUrl(path, version));
+  // __sync is intentionally preserved by the worker cache-key normalizer so a forced
+  // network response can replace the canonical cached entry after a mixed deployment.
+  if (forceFresh) url.searchParams.set('__sync', `${version}-${Date.now()}`);
+  return fetch(url.toString(), { cache: forceFresh ? 'no-store' : 'reload' });
+}
+async function fetchFreshReleaseResponse(path, version = APP_RELEASE_VERSION) {
+  const response = await fetchReleaseResponse(path, version, true);
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  return response;
+}
+async function fetchReleaseResponseWithRetry(path, version = APP_RELEASE_VERSION) {
+  let initialFailure = 'không xác định';
+  try {
+    const response = await fetchReleaseResponse(path, version);
+    if (response.ok) return response;
+    initialFailure = `HTTP ${response.status}`;
+  } catch (error) {
+    initialFailure = error?.message || String(error);
+  }
+  try {
+    return await fetchFreshReleaseResponse(path, version);
+  } catch (error) {
+    throw new Error(`Không thể đồng bộ tài nguyên ${path}: lần tải đầu (${initialFailure}), lần tải mới (${error?.message || String(error)}).`);
+  }
+}
+async function readReleaseJson(path, response, version = APP_RELEASE_VERSION) {
+  try {
+    return await response.json();
+  } catch (firstError) {
+    let fresh;
+    try {
+      fresh = await fetchFreshReleaseResponse(path, version);
+    } catch (syncError) {
+      throw new Error(`Không thể đọc ${path}; tải lại sau đồng bộ cũng thất bại: ${syncError?.message || String(syncError)}.`);
+    }
+    try {
+      return await fresh.json();
+    } catch (secondError) {
+      throw new Error(`Dữ liệu ${path} vẫn không phải JSON hợp lệ sau khi tải mới: ${secondError?.message || firstError?.message || 'lỗi JSON'}.`);
+    }
+  }
+}
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const icon = (name, cls='ui-icon') => `<svg class="${cls}" aria-hidden="true"><use href="#icon-${name}"></use></svg>`;
@@ -248,14 +292,19 @@ async function loadData() {
   // A release query is intentional: an older active Service Worker may still be
   // controlling an installed PWA while the new HTML/footer is already visible.
   // A new query key forces that worker to miss its old cache and fetch this release.
-  const manifestResponse=await fetch(releaseDataUrl('./data/manifest.json'),{cache:'reload'});
-  if(!manifestResponse.ok) throw new Error(`Không đọc được manifest.json (${manifestResponse.status}).`);
-  const manifest=await manifestResponse.json();
-  if(manifest.version!==APP_RELEASE_VERSION) throw new Error(`Lệch phiên bản dữ liệu: giao diện ${APP_RELEASE_VERSION}, manifest ${manifest.version||'không xác định'}. Hãy cập nhật lại bản phát hành đầy đủ.`);
+  const manifestResponse=await fetchReleaseResponseWithRetry('./data/manifest.json',APP_RELEASE_VERSION);
+  let manifest=await readReleaseJson('./data/manifest.json',manifestResponse,APP_RELEASE_VERSION);
+  if(manifest.version!==APP_RELEASE_VERSION){
+    // A valid but stale manifest can survive a partially propagated Pages/CDN update.
+    // Bypass the worker's canonical data cache once before reporting a release mismatch.
+    const freshManifest=await fetchFreshReleaseResponse('./data/manifest.json',APP_RELEASE_VERSION);
+    manifest=await readReleaseJson('./data/manifest.json',freshManifest,APP_RELEASE_VERSION);
+  }
+  if(manifest.version!==APP_RELEASE_VERSION) throw new Error(`Lệch phiên bản dữ liệu sau khi đồng bộ lại: giao diện ${APP_RELEASE_VERSION}, manifest ${manifest.version||'không xác định'}. Hãy tải lại toàn bộ bản phát hành.`);
   if(!Array.isArray(manifest.letters)||!manifest.letters.length) throw new Error('Manifest không có danh sách dữ liệu từ vựng A–Z hợp lệ.');
   const declaredTotal=manifest.letters.reduce((sum,item)=>sum+(Number.isInteger(item.count)?item.count:0),0);
   if(!Number.isInteger(manifest.totalWords)||declaredTotal!==manifest.totalWords) throw new Error(`Manifest không nhất quán: tổng count A–Z là ${declaredTotal}, totalWords là ${manifest.totalWords}.`);
-  const fetchReleaseJson=(path)=>fetch(releaseDataUrl(path,manifest.version),{cache:'reload'});
+  const fetchReleaseJson=(path)=>fetchReleaseResponseWithRetry(path,manifest.version);
   const [categoryResponse,relatedResponse,grammarResponse,readingResponse,listeningResponse,foundationResponse,b1c1Response,foundationReadingResponse,foundationReadingExtendedResponse,foundationListeningResponse,alphabetSoundResponse,placementResponse,placementMapResponse,objectiveMapResponse,objectiveOutcomesResponse,objectiveCriterionMapResponse,...letterResponses]=await Promise.all([
     fetchReleaseJson(manifest.categories),
     fetchReleaseJson('./data/related-terms.json').catch(()=>null),
@@ -290,20 +339,42 @@ async function loadData() {
   if(!objectiveMapResponse.ok) throw new Error('Không đọc được bản đồ mục tiêu học tập.');
   if(!objectiveOutcomesResponse.ok) throw new Error('Không đọc được khung tiêu chí kết quả học tập.');
   if(!objectiveCriterionMapResponse.ok) throw new Error('Không đọc được bản đồ câu hỏi–tiêu chí kết quả học tập.');
-  const [categoryData,grammarData,readingData,listeningData,foundationData,b1c1Data,foundationReadingData,foundationReadingExtendedData,foundationListeningData,alphabetSoundData,placementData,placementMapData,objectiveMapData,objectiveOutcomesData,objectiveCriterionMapData]=await Promise.all([categoryResponse.json(),grammarResponse.json(),readingResponse.json(),listeningResponse.json(),foundationResponse.json(),b1c1Response.json(),foundationReadingResponse.json(),foundationReadingExtendedResponse.json(),foundationListeningResponse.json(),alphabetSoundResponse.json(),placementResponse.json(),placementMapResponse.json(),objectiveMapResponse.json(),objectiveOutcomesResponse.json(),objectiveCriterionMapResponse.json()]);
+  const [categoryData,grammarData,readingData,listeningData,foundationData,b1c1Data,foundationReadingData,foundationReadingExtendedData,foundationListeningData,alphabetSoundData,placementData,placementMapData,objectiveMapData,objectiveOutcomesData,objectiveCriterionMapData]=await Promise.all([
+    readReleaseJson(manifest.categories,categoryResponse,manifest.version),
+    readReleaseJson('./data/grammar/lessons.json',grammarResponse,manifest.version),
+    readReleaseJson('./data/readings/reading-library.json',readingResponse,manifest.version),
+    readReleaseJson('./data/listening/listening-library.json',listeningResponse,manifest.version),
+    readReleaseJson('./data/learning-path/pre-a1-a1.json',foundationResponse,manifest.version),
+    readReleaseJson('./data/learning-path/b1-c1.json',b1c1Response,manifest.version),
+    readReleaseJson('./data/learning-path/foundation-reading.json',foundationReadingResponse,manifest.version),
+    readReleaseJson('./data/learning-path/foundation-reading-extended.json',foundationReadingExtendedResponse,manifest.version),
+    readReleaseJson('./data/learning-path/foundation-listening.json',foundationListeningResponse,manifest.version),
+    readReleaseJson('./data/learning-path/alphabet-sounds.json',alphabetSoundResponse,manifest.version),
+    readReleaseJson('./data/learning-path/placement-diagnostic.json',placementResponse,manifest.version),
+    readReleaseJson('./data/learning-path/placement-objective-map.json',placementMapResponse,manifest.version),
+    readReleaseJson('./data/learning-path/objective-resource-map.json',objectiveMapResponse,manifest.version),
+    readReleaseJson('./data/learning-path/objective-outcomes.json',objectiveOutcomesResponse,manifest.version),
+    readReleaseJson('./data/learning-path/objective-criterion-map.json',objectiveCriterionMapResponse,manifest.version)
+  ]);
   const sentenceCompletionResponse=await fetchReleaseJson('./data/practice/part5-sentence-completion.json');
   if(!sentenceCompletionResponse.ok)throw new Error('Không đọc được ngân hàng TOEIC Part 5.');
-  const sentenceCompletionData=await sentenceCompletionResponse.json();
-  if(relatedResponse?.ok){const relatedData=await relatedResponse.json();state.relatedTerms=new Map((relatedData.terms||[]).map(item=>[normalizedAnswer(item.term),item]));}else{state.relatedTerms=new Map();}
+  const sentenceCompletionData=await readReleaseJson('./data/practice/part5-sentence-completion.json',sentenceCompletionResponse,manifest.version);
+  if(relatedResponse?.ok){const relatedData=await readReleaseJson('./data/related-terms.json',relatedResponse,manifest.version);state.relatedTerms=new Map((relatedData.terms||[]).map(item=>[normalizedAnswer(item.term),item]));}else{state.relatedTerms=new Map();}
   const loaded=[];
   for(let i=0;i<letterResponses.length;i++){
-    const response=letterResponses[i];
+    let response=letterResponses[i];
     const entry=manifest.letters[i];
-    if(!response.ok) throw new Error(`Không đọc được dữ liệu chữ ${entry.letter} (${response.status}).`);
-    const payload=await response.json();
-    if(!Array.isArray(payload.words)) throw new Error(`Tệp ${entry.letter}.json không có mảng words.`);
-    if(payload.letter!==entry.letter) throw new Error(`Sai dữ liệu chữ ${entry.letter}: payload tự khai báo chữ ${payload.letter||'trống'}.`);
-    if(payload.words.length!==entry.count) throw new Error(`Dữ liệu từ vựng chữ ${entry.letter} chưa đồng bộ: manifest yêu cầu ${entry.count}, tải được ${payload.words.length}. Ứng dụng đã dừng để tránh hiển thị số từ sai.`);
+    let payload=await readReleaseJson(entry.file,response,manifest.version);
+    const isSyncedLetter=data=>Boolean(data&&data.letter===entry.letter&&Array.isArray(data.words)&&data.words.length===entry.count);
+    if(!isSyncedLetter(payload)){
+      // The manifest may arrive before one letter shard reaches the same Pages edge.
+      // Force that shard through the network and refresh the worker's canonical cache key.
+      response=await fetchFreshReleaseResponse(entry.file,manifest.version);
+      payload=await readReleaseJson(entry.file,response,manifest.version);
+    }
+    if(!Array.isArray(payload.words)) throw new Error(`Tệp ${entry.letter}.json không có mảng words sau khi đồng bộ lại.`);
+    if(payload.letter!==entry.letter) throw new Error(`Sai dữ liệu chữ ${entry.letter} sau khi đồng bộ lại: payload tự khai báo chữ ${payload.letter||'trống'}.`);
+    if(payload.words.length!==entry.count) throw new Error(`Dữ liệu từ vựng chữ ${entry.letter} vẫn chưa đồng bộ sau khi tải mới: manifest yêu cầu ${entry.count}, tải được ${payload.words.length}. Ứng dụng đã dừng để bảo vệ dữ liệu.`);
     loaded.push(...payload.words.map(normalizeRecord));
   }
   const uniqueIds=new Set(loaded.map(item=>item.id));
@@ -4158,5 +4229,43 @@ async function registerSW(){
     return null;
   }
 }
-async function init(){try{const shellRelease=document.querySelector('meta[name="app-release"]')?.content;if(shellRelease!==APP_RELEASE_VERSION)throw new Error(`HTML/JavaScript release mismatch: HTML ${shellRelease||'missing'} · JS ${APP_RELEASE_VERSION}`);bindEvents();updateDate();renderDeviceGreeting();await loadData();await initializePractice();loadMockState();if(state.pendingMockResult&&!state.pendingSinglePractice)showPendingMockResult();await initializeRobotCompanion();}catch(err){console.error('TOEIC startup aborted:',err);const metric=$('#metricWords');if(metric)metric.textContent='!';const status=$('#metricWordsStatus');if(status){status.textContent=`KHỞI TẠO CHƯA HOÀN TẤT · ${err.message}`;status.dataset.integrity='mismatch';}const resultCount=$('#resultCount');if(resultCount)resultCount.textContent='Không thể khởi tạo ứng dụng';const updateBanner=$('#appUpdateBanner');if(updateBanner){updateBanner.hidden=false;const copy=updateBanner.querySelector('.app-update-copy small');if(copy)copy.textContent='Bản ứng dụng chưa đồng bộ. Hãy tải lại để nhận cùng một phiên bản.';}toast(`Không khởi tạo được ứng dụng: ${err.message}`,'error');}await registerSW();initializeInstallInvite();}
+async function init(){
+  let startupStage='kiểm tra phiên bản giao diện';
+  try{
+    const shellRelease=document.querySelector('meta[name="app-release"]')?.content;
+    if(shellRelease!==APP_RELEASE_VERSION)throw new Error(`HTML/JavaScript release mismatch: HTML ${shellRelease||'missing'} · JS ${APP_RELEASE_VERSION}`);
+    bindEvents();
+    updateDate();
+    renderDeviceGreeting();
+    startupStage='đồng bộ manifest và dữ liệu từ vựng A–Z';
+    await loadData();
+    startupStage='khôi phục tiến độ và cài đặt học tập';
+    await initializePractice();
+    startupStage='khôi phục trạng thái bài thi';
+    loadMockState();
+    if(state.pendingMockResult&&!state.pendingSinglePractice)showPendingMockResult();
+    startupStage='khởi tạo Robot Buddy';
+    await initializeRobotCompanion();
+  }catch(err){
+    const startupError=`${startupStage}: ${err?.message||String(err)}`;
+    console.error('TOEIC startup aborted:',startupError,err);
+    const metric=$('#metricWords');
+    if(metric)metric.textContent='!';
+    const status=$('#metricWordsStatus');
+    if(status){status.textContent=`KHỞI TẠO CHƯA HOÀN TẤT · ${startupError}`;status.dataset.integrity='mismatch';}
+    const resultCount=$('#resultCount');
+    if(resultCount)resultCount.textContent='Không thể khởi tạo ứng dụng';
+    const updateBanner=$('#appUpdateBanner');
+    if(updateBanner){
+      updateBanner.hidden=false;
+      const copy=updateBanner.querySelector('.app-update-copy small');
+      if(copy)copy.textContent='Ứng dụng phát hiện tài nguyên chưa đồng bộ. Hãy tải lại sau khi kết nối mạng ổn định.';
+      const button=$('#appUpdateApply');
+      if(button){button.textContent='Tải lại và đồng bộ';button.onclick=()=>window.location.reload();}
+    }
+    toast(`Không khởi tạo được ứng dụng · ${startupError}`,'error');
+  }
+  await registerSW();
+  initializeInstallInvite();
+}
 init();

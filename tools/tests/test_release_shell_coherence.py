@@ -100,6 +100,33 @@ class ReleaseShellCoherenceTests(unittest.TestCase):
         mock_engine = (ROOT / "assets/js/mock-engine.js").read_text(encoding="utf-8")
         self.assertIn(f"./mock-flow.js?__release={version}", mock_engine)
 
+    def test_startup_recovers_from_mixed_release_manifest_and_vocabulary_shards(self):
+        self.assertIn("async function fetchReleaseResponse", APP)
+        self.assertIn("async function fetchFreshReleaseResponse", APP)
+        self.assertIn("async function fetchReleaseResponseWithRetry", APP)
+        self.assertIn("async function readReleaseJson", APP)
+        self.assertIn("fetchReleaseResponseWithRetry('./data/manifest.json'", APP)
+        self.assertIn("if(manifest.version!==APP_RELEASE_VERSION)", APP)
+        self.assertIn("const freshManifest=await fetchFreshReleaseResponse('./data/manifest.json'", APP)
+        self.assertIn("if(!isSyncedLetter(payload))", APP)
+        self.assertIn("Dữ liệu từ vựng chữ ${entry.letter} vẫn chưa đồng bộ sau khi tải mới", APP)
+
+    def test_forced_release_sync_bypasses_and_repairs_service_worker_cache(self):
+        self.assertIn("url.searchParams.set('__sync'", APP)
+        self.assertIn("const forceReleaseSync = requestUrl.searchParams.has('__sync')", SW)
+        self.assertIn("cacheUrl.searchParams.delete('__sync')", SW)
+        self.assertRegex(
+            SW,
+            r"if\s*\(!forceReleaseSync\)\s*\{\s*const cached\s*=\s*await cache\.match\(cacheKey\)",
+        )
+        self.assertIn("const UI_CACHE_REVISION = 'friendly-study-v3'", SW)
+
+    def test_startup_error_reports_the_failed_initialization_stage_and_offers_retry(self):
+        self.assertIn("let startupStage='kiểm tra phiên bản giao diện'", APP)
+        self.assertIn("startupStage='đồng bộ manifest và dữ liệu từ vựng A–Z'", APP)
+        self.assertIn("KHỞI TẠO CHƯA HOÀN TẤT · ${startupError}", APP)
+        self.assertIn("Tải lại và đồng bộ", APP)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

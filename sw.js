@@ -1,5 +1,5 @@
 const VERSION = '2.95.88';
-const UI_CACHE_REVISION = 'friendly-study-v2';
+const UI_CACHE_REVISION = 'friendly-study-v3';
 const CACHE_NAME = `toeic-vocab-github-only-v${VERSION}-${UI_CACHE_REVISION}`;
 const OLD_CACHE_PREFIX = 'toeic-vocab-github-only-v';
 
@@ -75,15 +75,21 @@ self.addEventListener('fetch', event => {
   const cacheableData = requestUrl.pathname.includes('/data/');
   if (cacheableData) {
     // Release query parameters bypass older workers' stale cache keys. Within this
-    // versioned cache, strip both release keys so precached canonical data remains usable offline.
+    // versioned cache, normalize all synchronization keys to one canonical data entry.
+    const forceReleaseSync = requestUrl.searchParams.has('__sync');
     event.respondWith((async () => {
       const cache = await caches.open(CACHE_NAME);
       const cacheUrl = new URL(request.url);
       cacheUrl.searchParams.delete('__release');
       cacheUrl.searchParams.delete('__shell');
+      cacheUrl.searchParams.delete('__sync');
       const cacheKey = new Request(cacheUrl.toString(), { method: 'GET' });
-      const cached = await cache.match(cacheKey);
-      if (cached) return cached;
+      // A forced sync must bypass a stale canonical entry, then replace it with the
+      // network response so later reads and offline launches use the repaired copy.
+      if (!forceReleaseSync) {
+        const cached = await cache.match(cacheKey);
+        if (cached) return cached;
+      }
       const fresh = await fetch(request);
       if (fresh.ok) await cache.put(cacheKey, fresh.clone());
       return fresh;
