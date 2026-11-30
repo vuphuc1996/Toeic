@@ -287,7 +287,7 @@
       </section>
 
       <section class="page" id="page-practice">
-        <div class="page-heading compact-heading"><div><p class="eyebrow">SMART REVIEW WORKSPACE</p><h1>Trung tâm ôn tập</h1><p class="muted">Ôn từ mới, củng cố từ yếu và ghi nhớ theo khoảng cách phù hợp.</p></div><button class="primary-button" id="newQuestionButton"><svg class="ui-icon button-icon"><use href="#icon-play"></use></svg> Bắt đầu ôn tập</button></div>
+        <div class="page-heading compact-heading"><div><p class="eyebrow">SMART REVIEW WORKSPACE</p><h1>Trung tâm ôn tập</h1><p class="muted">Ôn từ mới, củng cố từ yếu và ghi nhớ theo khoảng cách phù hợp.</p></div><button class="primary-button" id="newQuestionButton"><svg class="ui-icon button-icon"><use href="#icon-play"></use></svg> Ôn nhanh 5 phút</button></div>
         <div class="practice-stats">
           <article class="practice-stat"><span>Đã luyện tập</span><strong id="practiceReviewed">0</strong><small>Lượt trả lời</small></article>
           <article class="practice-stat"><span>Độ chính xác</span><strong id="practiceAccuracy">0%</strong><small>Tỷ lệ trả lời đúng</small></article>
@@ -297,16 +297,23 @@
         <section class="practice-dashboard-grid">
           <section class="panel practice-mode-panel">
             <div class="panel-header"><div><h3>Chọn dạng ôn tập</h3><p class="muted">Chọn kiểu câu hỏi rồi bắt đầu một phiên tập trung.</p></div><span class="practice-mode-mark">✦</span></div>
-            <div class="practice-mode-grid" id="practiceModeGrid">
-              <button type="button" class="practice-mode-tile is-selected" data-practice-mode="random" aria-pressed="true"><b>🎯</b><span><strong>Thông minh</strong><small>Ưu tiên từ yếu và từ đến hạn</small></span></button>
-              <button type="button" class="practice-mode-tile" data-practice-mode="word-to-meaning" aria-pressed="false"><b>🔤</b><span><strong>Từ → Nghĩa</strong><small>Nhận biết nghĩa tiếng Việt</small></span></button>
-              <button type="button" class="practice-mode-tile" data-practice-mode="meaning-to-word" aria-pressed="false"><b>✍️</b><span><strong>Nghĩa → Từ</strong><small>Gợi nhớ cách viết tiếng Anh</small></span></button>
-              <button type="button" class="practice-mode-tile" data-practice-mode="missing" aria-pressed="false"><b>🧩</b><span><strong>Điền chữ thiếu</strong><small>Ghi nhớ mặt chữ</small></span></button>
-              <button type="button" class="practice-mode-tile" data-practice-mode="pos" aria-pressed="false"><b>🏷️</b><span><strong>Loại từ</strong><small>Nhận diện danh, động, tính từ</small></span></button>
-              <button type="button" class="practice-mode-tile" data-practice-mode="synonym" aria-pressed="false"><b>🔗</b><span><strong>Đồng nghĩa</strong><small>Mở rộng vốn từ liên quan</small></span></button>
-              <button type="button" class="practice-mode-tile" data-practice-mode="antonym" aria-pressed="false"><b>↔️</b><span><strong>Trái nghĩa</strong><small>Phân biệt sắc thái từ vựng</small></span></button>
-              <button type="button" class="practice-mode-tile" data-practice-mode="verb" aria-pressed="false"><b>📝</b><span><strong>Dạng động từ</strong><small>V1, V2, V3 và V-ing</small></span></button>
-              <button type="button" class="practice-mode-tile practice-mode-tile-featured" data-practice-mode="sentence-completion" aria-pressed="false"><b>🧩</b><span><strong>TOEIC Part 5 · Điền từ</strong><small>Hoàn thành câu theo ngữ pháp và ngữ cảnh</small></span></button>
+            <div id="practiceModeGrid">
+              <div class="practice-mode-grid practice-mode-primary-grid">
+                <button type="button" class="practice-mode-tile is-selected" data-practice-mode="random" aria-pressed="true"><b>🎯</b><span><strong>Ôn thông minh</strong><small>Ưu tiên từ yếu và từ đến hạn</small></span></button>
+                <button type="button" class="practice-mode-tile" data-practice-mode="word-to-meaning" aria-pressed="false"><b>🔤</b><span><strong>Từ → Nghĩa</strong><small>Nhận biết nghĩa tiếng Việt</small></span></button>
+                <button type="button" class="practice-mode-tile" data-practice-mode="meaning-to-word" aria-pressed="false"><b>✍️</b><span><strong>Nghĩa → Từ</strong><small>Gợi nhớ cách viết tiếng Anh</small></span></button>
+                <button type="button" class="practice-mode-tile" data-practice-mode="missing" aria-pressed="false"><b>🧩</b><span><strong>Điền chữ thiếu</strong><small>Ghi nhớ mặt chữ</small></span></button>
+              </div>
+              <details class="practice-more-modes" id="practiceMoreModes">
+                <summary><strong>Xem thêm</strong><span>Các dạng luyện tập bổ sung</span></summary>
+                <div class="practice-mode-grid practice-mode-more">
+                  <button type="button" class="practice-mode-tile" data-practice-mode="pos" aria-pressed="false"><b>🏷️</b><span><strong>Nhận diện loại từ</strong><small>Danh từ, động từ, tính từ và trạng từ</small></span></button>
+                  <button type="button" class="practice-mode-tile" data-practice-mode="synonym" aria-pressed="false"><b>🔗</b><span><strong>Từ đồng nghĩa</strong><small>Mở rộng vốn từ liên quan</small></span></button>
+                  <button type="button" class="practice-mode-tile" data-practice-mode="antonym" aria-pressed="false"><b>↔️</b><span><strong>Từ trái nghĩa</strong><small>Phân biệt sắc thái từ vựng</small></span></button>
+                  <button type="button" class="practice-mode-tile" data-practice-mode="verb" aria-pressed="false"><b>📝</b><span><strong>Dạng động từ</strong><small>V1, V2, V3 và V-ing</small></span></button>
+                  <button type="button" class="practice-mode-tile practice-mode-tile-featured" data-practice-mode="sentence-completion" aria-pressed="false"><b>🧩</b><span><strong>TOEIC Part 5 · Điền từ</strong><small>Hoàn thành câu theo ngữ pháp và ngữ cảnh</small></span></button>
+                </div>
+              </details>
             </div>
           </section>
           <aside class="practice-side">

@@ -52,6 +52,20 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn("./assets/css/friendly-study.css", SW)
         self.assertIn("friendly-study-v1", SW)
 
+    def test_practice_modes_are_grouped_and_hidden_when_data_is_unavailable(self):
+        practice = HTML.split('<section class="page" id="page-practice">', 1)[1].split(
+            '<section class="page" id="page-grammar">', 1
+        )[0]
+        for mode in ("random", "word-to-meaning", "meaning-to-word", "missing"):
+            self.assertIn(f'data-practice-mode="{mode}"', practice.split('<details class="practice-more-modes">', 1)[0])
+        more = practice.split('<details class="practice-more-modes" id="practiceMoreModes">', 1)[1].split('</details>', 1)[0]
+        for mode in ("pos", "synonym", "antonym", "verb", "sentence-completion"):
+            self.assertIn(f'data-practice-mode="{mode}"', more)
+        self.assertIn("function refreshPracticeModeAvailability()", APP)
+        self.assertIn("isPracticeModeAvailable(tile.dataset.practiceMode", APP)
+        self.assertIn("refreshPracticeModeAvailability();", APP)
+        self.assertIn("Ôn nhanh 5 phút", practice)
+
     def test_tts_settings_keep_simple_controls_visible_and_advanced_controls_collapsed(self):
         panel = HTML.split('<section class="panel settings-panel tts-settings-panel">', 1)[1].split('</section>', 1)[0]
         advanced = panel.split('<details class="tts-advanced">', 1)[1].split('</details>', 1)[0]

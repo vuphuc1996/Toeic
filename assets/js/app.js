@@ -905,6 +905,37 @@ function eligibleModes(word) {
   if (word.verb_forms && ['vs_es','v2','v3','ving'].some(k => word.verb_forms[k])) modes.push('verb');
   return modes;
 }
+function isPracticeModeAvailable(mode, vocabulary=getPracticeVocabulary()) {
+  if(mode==='random')return vocabulary.length>0;
+  if(mode==='sentence-completion')return (state.sentenceCompletionItems||[]).length>0;
+  return vocabulary.some(word=>eligibleModes(word).includes(mode));
+}
+function refreshPracticeModeAvailability() {
+  const vocabulary=getPracticeVocabulary();
+  const tiles=$('#practiceModeGrid [data-practice-mode]');
+  for(const tile of tiles){
+    const available=isPracticeModeAvailable(tile.dataset.practiceMode,vocabulary);
+    tile.hidden=!available;
+    tile.disabled=!available;
+    tile.setAttribute('aria-hidden',String(!available));
+  }
+  const more=$('#practiceMoreModes');
+  if(more){
+    const hasAvailableMore=$('#practiceMoreModes [data-practice-mode]').some(tile=>!tile.hidden);
+    more.hidden=!hasAvailableMore;
+    if(!hasAvailableMore)more.open=false;
+  }
+  const select=$('#practiceMode');
+  if(select){
+    for(const option of select.options){
+      if(!option.value)continue;
+      const available=isPracticeModeAvailable(option.value,vocabulary);
+      option.hidden=!available;
+      option.disabled=!available;
+    }
+    if(!isPracticeModeAvailable(select.value,vocabulary))select.value='random';
+  }
+}
 function wordWeight(word, now=Date.now()) {
   const p = getWordProgress(word.id);
   if (!p.reviewCount) return 3.5;
@@ -1667,7 +1698,7 @@ async function initializePractice() {
     if(state.currentQuestion?.word){const oldWord=String(state.currentQuestion.word);const newWord=displayWord(oldWord);state.currentQuestion.prompt=String(state.currentQuestion.prompt||'').split(oldWord).join(newWord);state.currentQuestion.word=newWord;if(state.currentQuestion.expectedWord&&state.currentQuestion.expectedDisplay)state.currentQuestion.expectedDisplay=displayWord(state.currentQuestion.expectedDisplay);}
   }
   if(state.currentQuestion&&!state.words.some(w=>w.id===state.currentQuestion.wordId)){state.currentQuestion=null;state.questionAnswered=false;}
-  updatePracticeStats(); renderQuestion(); renderReminderStatus(); syncSettingsUI();
+  updatePracticeStats(); renderQuestion(); renderReminderStatus(); syncSettingsUI(); refreshPracticeModeAvailability();
   if(state.reminder.enabled&&!state.reminder.nextAt){state.reminder.nextAt=Date.now()+state.reminder.intervalMinutes*60000;await dbSet('reminderSettings',state.reminder);}
   setInterval(()=>{checkReminder();renderReminderStatus();},15000);
   document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseAutoAdvance();else {checkReminder();resumeAutoAdvance();}});
