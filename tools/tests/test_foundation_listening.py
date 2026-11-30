@@ -156,7 +156,7 @@ class FoundationListeningTests(unittest.TestCase):
         path = "./assets/js/foundation-listening-evidence.js"
         data_path = "./data/learning-path/foundation-listening.json"
         for resources in arrays:
-            self.assertIn(path, resources)
+            self.assertNotIn(path, resources)
             self.assertIn(f"{path}?__release={version}", resources)
             self.assertIn(data_path, resources)
 
