@@ -203,5 +203,64 @@ class ObjectiveCriterionMapTests(unittest.TestCase):
         self.assertTrue(any("paraphraseMechanism" in err for err in AUDIT.validate_part7_paraphrase_evidence(resource, question, dict(sample, paraphraseMechanism="unsupported"))))
         self.assertTrue(any("answerQuote" in err for err in AUDIT.validate_part7_paraphrase_evidence(resource, question, dict(sample, answerQuote="Wrong answer"))))
 
+    def test_audit_mapping_data_fails_closed_on_duplicates_missing_keys_reserves_and_uninstrumented(self):
+        import copy
+        base_map = AUDIT.load(AUDIT.MAP_PATH)
+        base_reg = AUDIT.load(AUDIT.REGISTRY_PATH)
+        base_res = AUDIT.load(AUDIT.RESOURCE_PATH)
+
+        # Verify clean baseline passes and Part 1 paraphrase stays deliberately uninstrumented
+        clean_errors, clean_stats = AUDIT.audit_mapping_data(base_map, base_reg, base_res)
+        self.assertEqual(clean_errors, [])
+        self.assertEqual(clean_stats["verified"], 1163)
+        self.assertNotIn("listening-part-1-paraphrase-recognition", base_map["mappingCountsByCriterion"])
+
+        # 1. Duplicate (objectiveId, criterionId, questionKey) tuple rejected
+        dup_map = copy.deepcopy(base_map)
+        dup_map["mappings"].append(dict(dup_map["mappings"][0]))
+        dup_errors, _ = AUDIT.audit_mapping_data(dup_map, base_reg, base_res)
+        self.assertTrue(any("duplicate objective/criterion/question tuple" in e for e in dup_errors))
+
+        # 2. Missing stable questionKey rejected
+        no_key_map = copy.deepcopy(base_map)
+        bad_row = dict(no_key_map["mappings"][0])
+        bad_row["questionKey"] = ""
+        no_key_map["mappings"][0] = bad_row
+        no_key_errors, _ = AUDIT.audit_mapping_data(no_key_map, base_reg, base_res)
+        self.assertTrue(any("missing stable questionKey" in e for e in no_key_errors))
+
+        # 3. Mapping any Listening reserve item fails closed
+        l_res_map = copy.deepcopy(base_map)
+        listening_row = next(r for r in l_res_map["mappings"] if r["objectiveId"].startswith("listening-"))
+        def inject_listening_reserve(rel):
+            data = AUDIT.load(rel)
+            if rel == "data/listening/listening-library.json":
+                for item in data.get("listening", []):
+                    if item.get("id") == listening_row["resourceId"]:
+                        item["editorialStatus"] = "reserve-pending-independent-review"
+            return data
+        l_res_errors, _ = AUDIT.audit_mapping_data(l_res_map, base_reg, base_res, loader=inject_listening_reserve)
+        self.assertTrue(any("Listening reserve" in e or "reserve resource" in e for e in l_res_errors))
+
+        # 4. Mapping any Reading reserve item outside information-location fails closed
+        r_para_row = next(r for r in base_map["mappings"] if r["criterionId"] == "reading-part-7-paraphrase-inference")
+        def inject_reading_reserve(rel):
+            data = AUDIT.load(rel)
+            if rel == "data/readings/reading-library.json":
+                for item in data.get("readings", []):
+                    if item.get("id") == r_para_row["resourceId"]:
+                        item["editorialStatus"] = "reserve-pending-independent-review"
+            return data
+        r_res_errors, _ = AUDIT.audit_mapping_data(copy.deepcopy(base_map), base_reg, base_res, loader=inject_reading_reserve)
+        self.assertTrue(any("reserve" in e for e in r_res_errors))
+
+        # 5. Mapping onto deliberately uninstrumented listening-part-1-paraphrase-recognition fails closed
+        p1_map = copy.deepcopy(base_map)
+        p1_existing = next(r for r in p1_map["mappings"] if r["criterionId"] == "listening-part-1-visual-audio-match")
+        p1_map["mappings"].append(dict(p1_existing, criterionId="listening-part-1-paraphrase-recognition"))
+        p1_errors, _ = AUDIT.audit_mapping_data(p1_map, base_reg, base_res)
+        self.assertTrue(any("uninstrumented criterion" in e for e in p1_errors))
+
+
 if __name__ == "__main__":
     unittest.main()

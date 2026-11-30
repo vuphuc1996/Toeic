@@ -48,7 +48,32 @@ class PWAReadinessTests(unittest.TestCase):
     def test_cache_version_matches_data_manifest(self):
         version = self.manifest["version"]
         self.assertIn(f"const VERSION = '{version}'", self.sw)
+        self.assertIn("const OLD_CACHE_PREFIX = 'toeic-vocab-github-only-v'", self.sw)
         self.assertIn(f"toeic-vocab-github-only-v${{VERSION}}", self.sw)
+        self.assertIn("key.startsWith(OLD_CACHE_PREFIX) && key !== CACHE_NAME", self.sw)
+
+        pkg = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
+        self.assertEqual(pkg["version"], version)
+        index_html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn(f"?__release={version}", index_html)
+        app_js = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+        self.assertIn(f"?__release={version}", app_js)
+        mock_engine_js = (ROOT / "assets/js/mock-engine.js").read_text(encoding="utf-8")
+        self.assertIn(f"?__release={version}", mock_engine_js)
+
+    def test_optional_assets_exist_and_active_data_files_are_required(self):
+        optional = self.array("OPTIONAL")
+        required_base = {p.split("?", 1)[0].removeprefix("./") for p in self.array("REQUIRED")}
+        missing_optional = [p for p in optional if not (ROOT / p.split("?", 1)[0].removeprefix("./")).is_file()]
+        self.assertEqual(missing_optional, [])
+
+        excluded = {"data/verbs/irregular-verbs.json"}
+        for path in sorted((ROOT / "data").rglob("*.json")):
+            rel = path.relative_to(ROOT).as_posix()
+            if rel.startswith("data/vocabulary/batch-") or rel in excluded:
+                continue
+            self.assertIn(rel, required_base, f"Active runtime data file missing from sw.js REQUIRED: {rel}")
+
 
 if __name__ == "__main__":
     unittest.main()

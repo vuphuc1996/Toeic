@@ -386,10 +386,12 @@ def validate_part7_paraphrase_evidence(resource: dict, question: dict, row: dict
                 errors.append("Part 7 paraphrase evidenceBasis must include the paraphraseRationale")
     return errors
 
-def main() -> int:
-    mapping_doc = load(MAP_PATH)
-    registry = load(REGISTRY_PATH)
-    resource_doc = load(RESOURCE_PATH)
+def audit_mapping_data(
+    mapping_doc: dict,
+    registry: dict,
+    resource_doc: dict,
+    loader=load,
+) -> tuple[list[str], dict[str, int]]:
     objectives = {row["id"]: row for row in resource_doc.get("objectives", [])}
     outcomes = {
         outcome["id"]: group["objectiveId"]
@@ -403,6 +405,7 @@ def main() -> int:
     unique_rows: set[tuple[str, str, str]] = set()
     verified = 0
     listening_reserve_mappings = 0
+    reading_reserve_non_loc_mappings = 0
     cross_document_verified = 0
     part2_lexical_trap_verified = 0
     part4_inference_verified = 0
@@ -449,7 +452,7 @@ def main() -> int:
 
         rel = parent["resourceFile"]
         if rel not in source_cache:
-            source = load(rel)
+            source = loader(rel)
             source_cache[rel] = source.get(parent["resourceCollection"], [])
         items = source_cache[rel]
         if objective_id == "part5-sentence-completion":
@@ -517,10 +520,15 @@ def main() -> int:
                 if purpose_errors:
                     errors.extend(f"{label}: {error}" for error in purpose_errors)
                     continue
-            if objective_id.startswith("listening-") and resource.get("editorialStatus") == "reserve-pending-independent-review":
-                listening_reserve_mappings += 1
-                errors.append(f"{label}: Listening reserve item {resource_id} is mapped")
-                continue
+            if resource.get("editorialStatus") == "reserve-pending-independent-review":
+                if objective_id.startswith("listening-"):
+                    listening_reserve_mappings += 1
+                    errors.append(f"{label}: Listening reserve item {resource_id} is mapped")
+                    continue
+                if objective_id.startswith("reading-") and criterion_id != "reading-part-7-information-location":
+                    reading_reserve_non_loc_mappings += 1
+                    errors.append(f"{label}: Reading reserve item {resource_id} is mapped outside information-location ({criterion_id})")
+                    continue
         verified += 1
 
     declared_counts = mapping_doc.get("mappingCountsByCriterion", {})
@@ -555,6 +563,8 @@ def main() -> int:
         errors.append(f"expected 1 TOEIC criterion to remain uninstrumented; found {len(uninstrumented_toeic)}")
     if listening_reserve_mappings:
         errors.append(f"{listening_reserve_mappings} Listening reserve mappings were detected")
+    if reading_reserve_non_loc_mappings:
+        errors.append(f"{reading_reserve_non_loc_mappings} Reading reserve mappings were detected outside information-location")
     if counts.get("listening-part-2-distractor-resistance", 0) < 10:
         errors.append("Part 2 distractor-resistance criterion must retain at least 10 unique mapped questions")
     if part2_lexical_trap_verified != counts.get("listening-part-2-distractor-resistance", 0):
@@ -589,21 +599,40 @@ def main() -> int:
         for outcome in group.get("outcomes", [])
         if str(outcome.get("status", "")).startswith("instrumented_")
     )
+    stats = {
+        "verified": verified,
+        "totalRows": len(rows),
+        "uniqueQuestions": len(unique_questions),
+        "mappedCriteria": len(mapped_criteria),
+        "totalInstrumented": total_instrumented,
+        "totalOutcomes": total_outcomes,
+        "uninstrumentedToeic": len(uninstrumented_toeic),
+        "crossDocumentVerified": cross_document_verified,
+        "part2LexicalTrapVerified": part2_lexical_trap_verified,
+        "part4InferenceVerified": part4_inference_verified,
+        "part6DiscourseVerified": part6_discourse_verified,
+        "part7ParaphraseVerified": part7_paraphrase_verified,
+    }
+    return errors, stats
+
+
+def main() -> int:
+    errors, stats = audit_mapping_data(load(MAP_PATH), load(REGISTRY_PATH), load(RESOURCE_PATH))
     if errors:
         print("\n".join(f"FAIL: {error}" for error in errors))
         return 1
     print(
-        f"PASS: {verified}/{len(rows)} question-to-criterion links match canonical bank IDs; "
-        f"{len(unique_questions)} unique stable question IDs; {len(mapped_criteria)}/27 TOEIC criteria mapped; "
-        f"{total_instrumented}/{total_outcomes} total criteria have a local evidence path; "
-        f"{len(uninstrumented_toeic)} TOEIC criteria deliberately remain uninstrumented; "
+        f"PASS: {stats['verified']}/{stats['totalRows']} question-to-criterion links match canonical bank IDs; "
+        f"{stats['uniqueQuestions']} unique stable question IDs; {stats['mappedCriteria']}/27 TOEIC criteria mapped; "
+        f"{stats['totalInstrumented']}/{stats['totalOutcomes']} total criteria have a local evidence path; "
+        f"{stats['uninstrumentedToeic']} TOEIC criteria deliberately remain uninstrumented; "
         "0 Listening reserve items mapped."
     )
-    print(f"PASS: {cross_document_verified} Part 7 cross-document mappings have internally reviewed, two-source quote evidence.")
-    print(f"PASS: {part2_lexical_trap_verified} Part 2 lexical-trap mappings have exact audio, wrong-choice, repeated-cue and mismatch evidence.")
-    print(f"PASS: {part4_inference_verified} Part 4 next-step/action mappings have exact audio quote and inference rationale evidence.")
-    print(f"PASS: {part6_discourse_verified} Part 6 discourse mappings have internally reviewed passage quote, correct-choice and relation evidence.")
-    print(f"PASS: {part7_paraphrase_verified} Part 7 paraphrase/inference mappings have non-reserve passage quote, canonical answer, mechanism and rationale evidence.")
+    print(f"PASS: {stats['crossDocumentVerified']} Part 7 cross-document mappings have internally reviewed, two-source quote evidence.")
+    print(f"PASS: {stats['part2LexicalTrapVerified']} Part 2 lexical-trap mappings have exact audio, wrong-choice, repeated-cue and mismatch evidence.")
+    print(f"PASS: {stats['part4InferenceVerified']} Part 4 next-step/action mappings have exact audio quote and inference rationale evidence.")
+    print(f"PASS: {stats['part6DiscourseVerified']} Part 6 discourse mappings have internally reviewed passage quote, correct-choice and relation evidence.")
+    print(f"PASS: {stats['part7ParaphraseVerified']} Part 7 paraphrase/inference mappings have non-reserve passage quote, canonical answer, mechanism and rationale evidence.")
     print("PASS: Part 7 second-review gate and Separate Part 5 independent-review gate remain active.")
     print("NOTE: Mapping inventory is not learner practice evidence, editorial approval, CEFR/ETS mastery or TOEIC score readiness.")
     return 0

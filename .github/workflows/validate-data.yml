@@ -446,5 +446,13 @@ jobs:
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_quality_dashboard.py' -v
       - name: Vocabulary & Glossary Quality Dashboard CI summary (read-only)
         run: python tools/build-vocabulary-quality-dashboard.py --summary-json
+      - name: Unit tests — US IPA backfill batch 030 (v2.95.87)
+        run: python -m unittest discover -s tools/tests -p 'test_ipa_backfill_v29587.py' -v
+      - name: Unit tests — read-only vocabulary editorial quality audit
+        run: python -m unittest discover -s tools/tests -p 'test_vocabulary_editorial_quality.py' -v
+      - name: Vocabulary editorial quality audit summary (read-only)
+        run: python tools/audit-vocabulary-editorial-quality.py --summary-json
+      - name: Unit tests — release governance documentation synchronization
+        run: python -m unittest discover -s tools/tests -p 'test_release_doc_sync.py' -v
       - name: Full Python test discovery (all test modules)
         run: python -m unittest discover -s tools/tests -v

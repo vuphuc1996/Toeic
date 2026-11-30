@@ -39,6 +39,35 @@ def norm(value: str) -> str:
     return re.sub(r'[^a-z0-9]+', '', value.casefold())
 
 
+def check_question_integrity(
+    item_id: str,
+    qn: int,
+    q: dict,
+    expected_choices: int = 4,
+    bucket: str = "",
+) -> list[str]:
+    """Validate structural choice uniqueness, answer key bounds, prefix hygiene, and explanation presence."""
+    prefix = f"{item_id} Q{qn}: {bucket + ' ' if bucket else ''}"
+    errors: list[str] = []
+    choices = q.get('choices', [])
+    if not isinstance(choices, list) or len(choices) != expected_choices:
+        errors.append(f"{prefix}expected {expected_choices} choices, got {len(choices) if isinstance(choices, list) else type(choices).__name__}")
+        return errors
+    normalized = [norm(str(c)) for c in choices]
+    if len(normalized) != len(set(normalized)):
+        errors.append(f"{prefix}duplicate normalized choices")
+    for ci, choice in enumerate(choices):
+        if re.match(r"^\(?[A-D][\).:]\s+", str(choice)):
+            errors.append(f"{prefix}choice {ci} leaks option-letter prefix: {choice!r}")
+    answer_index = q.get('answerIndex')
+    if not isinstance(answer_index, int) or isinstance(answer_index, bool) or not 0 <= answer_index < len(choices):
+        errors.append(f"{prefix}invalid answerIndex {answer_index!r}")
+    explanation = q.get('explanation') or q.get('explanation_vi') or ''
+    if not isinstance(explanation, str) or not explanation.strip():
+        errors.append(f"{prefix}missing non-empty explanation")
+    return errors
+
+
 def main() -> int:
     listening_all = [x for x in load('data/listening/listening-library.json', 'listening')
                      if x.get('part') in ('Part 3', 'Part 4')]
@@ -69,18 +98,13 @@ def main() -> int:
                     mock_questions.append((qn, q))
             item_rows.append((library, item['id'], len(mock_questions)))
             for qn, q in mock_questions:
-                choices = q.get('choices', [])
                 expected = 3 if part == 'Part 2' else 4
-                if len(choices) != expected:
-                    errors.append(f"{item['id']} Q{qn}: expected 4 choices, got {len(choices)}")
+                q_errors = check_question_integrity(item['id'], qn, q, expected_choices=expected)
+                if q_errors:
+                    errors.extend(q_errors)
                     continue
-                normalized = [norm(c) for c in choices]
-                if len(normalized) != len(set(normalized)):
-                    errors.append(f"{item['id']} Q{qn}: duplicate normalized choices")
-                answer_index = q.get('answerIndex')
-                if not isinstance(answer_index, int) or not 0 <= answer_index < len(choices):
-                    errors.append(f"{item['id']} Q{qn}: invalid answerIndex {answer_index!r}")
-                    continue
+                choices = q['choices']
+                answer_index = q['answerIndex']
                 distribution[answer_index] += 1
                 counts[part] += 1
                 rows.append((library, item['id'], qn, choices[answer_index],
@@ -89,31 +113,13 @@ def main() -> int:
         distributions[part] = distribution
 
     for item_id, qn, q in practice_only_questions:
-        choices = q.get('choices', [])
-        if len(choices) != 4:
-            errors.append(f"{item_id} Q{qn}: practice-only item expected 4 choices, got {len(choices)}")
-            continue
-        normalized = [norm(c) for c in choices]
-        if len(normalized) != len(set(normalized)):
-            errors.append(f"{item_id} Q{qn}: practice-only item has duplicate normalized choices")
-        answer_index = q.get('answerIndex')
-        if not isinstance(answer_index, int) or not 0 <= answer_index < len(choices):
-            errors.append(f"{item_id} Q{qn}: practice-only item has invalid answerIndex {answer_index!r}")
+        errors.extend(check_question_integrity(item_id, qn, q, expected_choices=4, bucket='practice-only item'))
 
     # Reserve items are structurally checked but excluded from the historic answer-position balance
     # until they receive an independent editorial/distractor review.
     for item in reserve:
         for qn, q in enumerate(item.get('questions', []), 1):
-            choices = q.get('choices', [])
-            if len(choices) != 4:
-                errors.append(f"{item['id']} Q{qn}: reserve item expected 4 choices, got {len(choices)}")
-                continue
-            normalized = [norm(c) for c in choices]
-            if len(normalized) != len(set(normalized)):
-                errors.append(f"{item['id']} Q{qn}: reserve item has duplicate normalized choices")
-            answer_index = q.get('answerIndex')
-            if not isinstance(answer_index, int) or not 0 <= answer_index < len(choices):
-                errors.append(f"{item['id']} Q{qn}: reserve item has invalid answerIndex {answer_index!r}")
+            errors.extend(check_question_integrity(item['id'], qn, q, expected_choices=4, bucket='reserve item'))
 
     expected_counts = {part: counts[part] for part in ('Part 3', 'Part 4', 'Part 7')}
     for part, expected in expected_counts.items():

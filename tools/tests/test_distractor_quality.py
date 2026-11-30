@@ -1,3 +1,4 @@
+import importlib.util
 import json
 import re
 import unittest
@@ -128,6 +129,30 @@ class DistractorQualityTests(unittest.TestCase):
         self.assertIn('draftAnswers', progress)
         self.assertIn('attemptHistory', app)
         self.assertIn('retryPracticeQuestion', app)
+
+
+    def test_distractor_integrity_guard_rejects_prefix_leaks_and_missing_explanations(self):
+        spec = importlib.util.spec_from_file_location("audit_distractors", ROOT / "tools/audit-distractors.py")
+        assert spec and spec.loader
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+
+        clean = {
+            "choices": ["Check the invoice", "Call maintenance", "Schedule a briefing", "File a receipt"],
+            "answerIndex": 0,
+            "explanation": "Người nói yêu cầu kiểm tra hóa đơn trước khi thanh toán.",
+        }
+        self.assertEqual(mod.check_question_integrity("sample-unit", 1, clean), [])
+
+        leaked = dict(clean, choices=["(A) Check the invoice", "Call maintenance", "Schedule a briefing", "File a receipt"])
+        self.assertTrue(any("option-letter prefix" in e for e in mod.check_question_integrity("sample-unit", 1, leaked)))
+
+        no_exp = dict(clean, explanation="   ")
+        self.assertTrue(any("missing non-empty explanation" in e for e in mod.check_question_integrity("sample-unit", 1, no_exp)))
+
+        for item in [x for x in self.listening if x.get("part") in ("Part 3", "Part 4")] + [x for x in self.reading if x.get("part") == "Part 7"]:
+            for qn, q in enumerate(item.get("questions", []), 1):
+                self.assertEqual(mod.check_question_integrity(item["id"], qn, q), [])
 
 
 if __name__ == '__main__':

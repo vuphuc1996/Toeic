@@ -19,7 +19,7 @@ def ratio(ok,total):
     return round(ok*100/total,2) if total else 100.0
 
 def audit_data(inputs):
-    totals=Counter(); missing=Counter(); cefr=Counter(); pos=Counter()
+    totals=Counter(); missing=Counter(); optional_missing=Counter(); cefr=Counter(); pos=Counter()
     errors=[]; queue=[]; ids={}; heads={}; by_letter={}
     for filename,doc in sorted(inputs):
         letter=str(doc.get("letter") or Path(filename).stem).upper()
@@ -45,10 +45,14 @@ def audit_data(inputs):
                 local[f"missing:{scope}.{field}"]+=1
                 issues.append({"scope":scope,"field":field,"detail":detail,"code":code})
             phon=record.get("phonetic") if isinstance(record.get("phonetic"),dict) else {}
-            for dialect in ("us","uk"):
-                totals[f"ipa.{dialect}.total"]+=1
-                if present(phon.get(dialect)): totals[f"ipa.{dialect}.present"]+=1
-                else: miss("headword",f"ipa_{dialect}",f"Missing {dialect.upper()} IPA","IPA_MISSING")
+            totals["ipa.us.total"]+=1
+            if present(phon.get("us")): totals["ipa.us.present"]+=1
+            else: miss("headword","ipa_us","Missing US IPA","IPA_MISSING")
+            totals["ipa.uk.total"]+=1
+            if present(phon.get("uk")): totals["ipa.uk.present"]+=1
+            else:
+                optional_missing["headword.ipa_uk"]+=1
+                local["optional_missing:headword.ipa_uk"]+=1
             for field in ("topics","level_basis"):
                 totals[f"headword.{field}.total"]+=1
                 if present(record.get(field)): totals[f"headword.{field}.present"]+=1
@@ -111,7 +115,7 @@ def audit_data(inputs):
       "senseCoverage":{f:{"present":totals[f"sense.{f}.present"],"total":totals[f"sense.{f}.total"],"missing":totals[f"sense.{f}.total"]-totals[f"sense.{f}.present"],"percent":ratio(totals[f"sense.{f}.present"],totals[f"sense.{f}.total"])} for f in ("pos","meaning_vi","definition_en","cefr_level")} | {"example_link":{"present":totals["sense_rows"]-missing["sense.example_link"],"total":totals["sense_rows"],"missing":missing["sense.example_link"],"percent":ratio(totals["sense_rows"]-missing["sense.example_link"],totals["sense_rows"])}},
       "exampleCoverage":{f:{"present":totals[f"example.{f}.present"],"total":totals[f"example.{f}.total"],"missing":totals[f"example.{f}.total"]-totals[f"example.{f}.present"],"percent":ratio(totals[f"example.{f}.present"],totals[f"example.{f}.total"])} for f in ("en","vi")},
       "verbFormCoverage":{f:{"present":totals[f"verb.{f}.present"],"total":totals[f"verb.{f}.total"],"missing":totals[f"verb.{f}.total"]-totals[f"verb.{f}.present"],"percent":ratio(totals[f"verb.{f}.present"],totals[f"verb.{f}.total"])} for f in VERB_FORMS},
-      "missingByField":dict(sorted(missing.items())),"invalidSenseCefrCount":totals["invalid_sense_cefr"],"cefrSenseDistribution":dict(sorted(cefr.items())),"posSenseDistribution":dict(sorted(pos.items())),
+      "missingByField":dict(sorted(missing.items())),"optionalMissingByField":dict(sorted(optional_missing.items())),"invalidSenseCefrCount":totals["invalid_sense_cefr"],"cefrSenseDistribution":dict(sorted(cefr.items())),"posSenseDistribution":dict(sorted(pos.items())),
       "byLetter":{k:dict(sorted(v.items())) for k,v in sorted(by_letter.items())},"structuralErrors":errors,"reviewQueue":queue,"readOnly":True
     }
 
@@ -134,8 +138,10 @@ def build(root=ROOT):
     return result
 
 def summarize(data):
-    keys=("release","totals","ipaCoverage","senseCoverage","exampleCoverage","verbFormCoverage","missingByField","invalidSenseCefrCount","cefrSenseDistribution","posSenseDistribution")
-    result={k:data[k] for k in keys}; result["readOnly"]=data["readOnly"]
+    keys=("totals","ipaCoverage","senseCoverage","exampleCoverage","verbFormCoverage","missingByField","optionalMissingByField","invalidSenseCefrCount","cefrSenseDistribution","posSenseDistribution")
+    result={"release":data.get("release","fixture")}
+    for k in keys: result[k]=data[k]
+    result["readOnly"]=data["readOnly"]
     result["priorityCounts"]={p:sum(r["priority"]==p for r in data["reviewQueue"]) for p in ("P1","P2","P3")}
     return result
 

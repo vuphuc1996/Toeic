@@ -21,6 +21,7 @@ python -m unittest discover -s tools/tests -p 'test_vocabulary_record_completene
 ## Interpretation and protection
 
 - P1 prioritizes required sense metadata, sense-linked examples, bilingual example fields and verb forms.
-- P2 prioritizes missing US IPA. UK IPA is measured but is not treated as a universal blocking requirement.
+- P2 prioritizes missing US IPA.
+- Optional UK IPA (`headword.ipa_uk`) is tracked under `ipaCoverage.uk` and `optionalMissingByField` without creating false `P3` review debt on otherwise complete records.
 - A populated field is not proof of lexical accuracy, official CEFR alignment or editorial acceptance.
 - The audit never changes canonical vocabulary, IPA, examples, IDs, learner data or UI.

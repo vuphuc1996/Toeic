@@ -1,27 +1,32 @@
-## Candidate synchronization — 2026-11-28 (documentation-only)
+## Candidate release — v2.95.87 (2026-11-30)
 
-- Latest candidate HEAD: `cf00856a9aea6dce4bcce2ad1b8498fc9b3efb6d` — replaces the stale Google AI Studio starter README with TOEIC Dictionary project, architecture, verification-boundary and local-development guidance.
-- This is a documentation-only commit. The application release remains **v2.95.86** and its validated application/source snapshot remains `d5cefa69610bc381a802127d5f9f000d88e48df8`; no application runtime, vocabulary, question bank, answer key, learner data or UI files changed in this commit.
-- Exact candidate Validate [run 46158867176](https://github.com/vuphuc1996/Toeic/actions/runs/46158867176): **PASS**.
-- Exact candidate Pages build/deployment [run 46158866095](https://github.com/vuphuc1996/Toeic/actions/runs/46158866095): **PASS**.
-- Production `main` remains unchanged at `256ca21461e78a7685bed773ddd622a64050e33a`. Candidate deployment is not production promotion.
+- **Candidate branch baseline HEAD:** `678c4ca27c39599252a63b7a6565778441c5717c` (`candidate`; branched cleanly for local v2.95.87 commit). Prior hosted `v2.95.86` runs ([Validate 46137090655](https://github.com/vuphuc1996/Toeic/actions/runs/46137090655) / [Validate 46158867176](https://github.com/vuphuc1996/Toeic/actions/runs/46158867176) and [Pages 46137089787](https://github.com/vuphuc1996/Toeic/actions/runs/46137089787) / [Pages 46158866095](https://github.com/vuphuc1996/Toeic/actions/runs/46158866095)) apply to predecessor `v2.95.86` only.
+- **Production branch:** `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`.
 
 # TOEIC Dictionary — Master Status
 
-**Phiên bản mã nguồn đang kiểm kê:** v2.95.86
+**Phiên bản mã nguồn đang kiểm kê:** v2.95.87
 
-**Source-level acceptance evidence:** The owner confirmed that candidate source baseline `7b8d80f1eef1523b5c2f31f0361a51c90011da7e` passed **865/865 unit tests**, build/compilation checks and syntax/lint checks. See `reports/RELEASE_ACCEPTANCE_v2.95.85.md`. This is owner-supplied evidence; do not label it as a newly reproduced local run or as GitHub Actions/Pages acceptance.
+## Current release — v2.95.87
 
-## Current release — v2.95.86
+- **Batch B1 — Vocabulary completeness audit:** fixed `tools/audit-vocabulary-record-completeness.py` so optional `headword.ipa_uk` (`ipaCoverage.uk`) does not trigger false `P3` reviewQueue entries (`P3 = 0`).
+- **Batch B2 — Source-confirmed US IPA backfill (Batch 030):** applied **47** Cambridge `cald4-us` US IPAs via `patches/v2.95.87/batch-001-us-ipa.json` and recorded provenance in `data/vocabulary/batch-030.json`. US IPA coverage advances **1,102 → 1,149 / 1,281** (**86.03% → 89.70%**); `P2` missing US IPA decreases **179 → 132** (`40` Batch 028 + `60` Batch 029 + `32` excluded pre-028 stay blank). See `reports/US_IPA_BACKFILL_v2.95.87.md`.
+- **Batch B3 — Read-only vocabulary editorial quality audit:** added `tools/audit-vocabulary-editorial-quality.py`, flagging **85/1,281** records (`P1=9, P2=29, P3=47`, read-only) for human review. See `reports/VOCABULARY_EDITORIAL_QUALITY_v2.95.87.md`.
+- **Batch C — Mock readiness & distractor hygiene:** reconciled `tools/audit-mock-readiness.py` Part 1 bottleneck prose to the current **12** Part 1 photos (`8` approved + `4` reserve); strengthened `tools/audit-distractors.py` (`check_question_integrity`) with non-empty explanation and choice-prefix hygiene checks without altering any answer key.
+- **Batch D — Criterion mapping guards:** factored `audit_mapping_data` in `tools/audit-objective-criterion-map.py`, added fail-closed Reading reserve rejection outside `reading-part-7-information-location`, and added negative tests rejecting duplicate tuples, empty `questionKey`, reserve misuse, and uninstrumented `listening-part-1-paraphrase-recognition` mapping (`1,163` links / `651` unique keys / `26/27` TOEIC / `32/33` total).
+- **Batches A, E, F — PWA/Doc/Package governance:** expanded `tools/tests/test_pwa_readiness.py`, added `tools/tests/test_release_doc_sync.py`, separated acceptance gates, synchronized version/cache markers to `v2.95.87`, generated `v2.95.87` audit reports, and verified FullSource ZIP + extracted replay.
+- **Acceptance gates:** `Source Release Accepted` = LOCAL VERIFIED (non-`cmudict` suites; `cmudict==1.1.3` missing in local container); `FullSource Package Accepted` = VERIFIED; `Candidate CI Verified` / `Pages Deployment Verified` / `Installed-PWA Offline Verified` = PENDING; `Production Deployment Accepted (main)` = NOT ACCEPTED.
 
-- **Baseline:** v2.95.85 exact source HEAD `7b8d80f1eef1523b5c2f31f0361a51c90011da7e`; the owner confirmed 865/865 tests, build and syntax/lint PASS for that predecessor only.
+## Previous release — v2.95.86
+
+- **Baseline:** v2.95.85 exact source HEAD `7b8d80f1eef1523b5c2f31f0361a51c90011da7e`; the owner confirmed 865/865 tests, build and syntax/lint PASS for that predecessor only (`reports/RELEASE_ACCEPTANCE_v2.95.85.md`).
 - **Part 1 Batch 018:** three photo-description practice resources added using existing repository JPGs: construction plans, laboratory microscope and supermarket shelf. Their Google Imagen provenance is recorded in `assets/listening/ATTRIBUTION.csv`.
 - **Listening inventory:** resources **145 → 148**, questions **308 → 311**. Part 1 has **12** resources/questions: **8** currently eligible and **4** pending independent review.
 - **Mock protection:** all three new resources remain `reserve-pending-independent-review` (resource-level Mock exclusion); their question records do not use the practice-only `mockEligible: false` flag; approved Listening stays **102** and reserve becomes **196**. Reading approved remains **200**, Part 7 reserve **87**, separate Part 5 review-only **80**, and Part 4 practice-only **13**.
 - **Outcome protection:** Part 1 visual/audio and delayed-retention mappings remain **8** each. `listening-part-1-paraphrase-recognition` remains deliberately uninstrumented. New photo resources are not added to the criterion map.
 - **Project progress:** provisional weighted measurable curriculum-build index remains **77.16%**; stable objective-resource mapping increases from **379/379** to **382/382**. This is an inventory/build indicator, not learner mastery.
 - **Protected boundaries:** canonical vocabulary IDs, existing question/choice IDs and answer keys, IndexedDB v1 learner data, UI/layout/navigation and Robot Buddy remain unchanged. Candidate only; `main` remains the protected production backup.
-- **Acceptance:** candidate Validate run [46137090655](https://github.com/vuphuc1996/Toeic/actions/runs/46137090655) **PASS, 152/152 steps** on source SHA `d5cefa69610bc381a802127d5f9f000d88e48df8`; full Python discovery **871 tests PASS**, JavaScript syntax and version sync PASS. Candidate Pages run [46137089787](https://github.com/vuphuc1996/Toeic/actions/runs/46137089787) **PASS** (Jekyll build, artifact upload, deploy and status report). FullSource ZIP/replay, installed-PWA offline propagation and physical-device QA remain pending. This is candidate acceptance only; `main` remains untouched.
+- **Acceptance:** candidate Validate run [46137090655](https://github.com/vuphuc1996/Toeic/actions/runs/46137090655) **PASS, 152/152 steps** on source SHA `d5cefa69610bc381a802127d5f9f000d88e48df8`; full Python discovery **871 tests PASS**, JavaScript syntax and version sync PASS. Candidate Pages run [46137089787](https://github.com/vuphuc1996/Toeic/actions/runs/46137089787) **PASS**. Also documentation commit `cf00856` passed Validate [46158867176](https://github.com/vuphuc1996/Toeic/actions/runs/46158867176) and Pages [46158866095](https://github.com/vuphuc1996/Toeic/actions/runs/46158866095).
 
 ## Previous release — v2.95.85
 

@@ -227,7 +227,7 @@ def render_markdown(report: dict[str, Any]) -> str:
         "|---|---:|---:|---:|---:|---|",
     ]
     rows_meta = [
-        ("Listening Part 1", 6, "Needs >=12Q for 2 disjoint Full forms; even post-review cap is 9Q (hard photo bottleneck)."),
+        ("Listening Part 1", 6, f"1x approved ({app['Listening Part 1']}/6 Qs; 2 surplus); {app['Listening Part 1'] + res['Listening Part 1']}Q total if all {res['Listening Part 1']} reserves pass review."),
         ("Listening Part 2", 25, "1 exact form (0 surplus); 2nd Full form reuses 25/25 until 36 reserve units pass review."),
         ("Listening Part 3", 39, "1 exact form (0 surplus); 2nd Full form reuses 39/39 until 28 reserve units pass review."),
         ("Listening Part 4", 30, "1 exact form (0 surplus); 2nd Full form reuses 30/30 until 24 reserve units pass review."),
@@ -268,7 +268,12 @@ def render_markdown(report: dict[str, Any]) -> str:
         f"- **Minimum overlap on 2nd Full Listening form**: **{report['listeningSecondFullFormMinOverlap']}%** (`{report['listeningSecondFullFormMinOverlap']}/100` reused: 4 Part 1 + 25 Part 2 + 39 Part 3 + 30 Part 4; only 2 unused Part 1 questions remain).",
         f"- **Post-review ceiling if all {report['listeningReserveTotal']} Listening reserves were approved**: "
         f"Part 1 = {pr['Part 1']}/12, Part 2 = {pr['Part 2']}/50, Part 3 = {pr['Part 3']}/78, Part 4 = {pr['Part 4']}/60. "
-        f"Combined disjoint 100Q Listening forms remain **{report['listeningPostReviewDisjointFullForms']}** because **Listening Part 1 only has {pr['Part 1']} total photographs (3 short of the 12 needed for 2 disjoint Full forms)**.",
+        + (
+            f"Conditional post-review disjoint 100Q Listening ceiling becomes **{report['listeningPostReviewDisjointFullForms']}** "
+            f"({pr['Part 1']} Part 1 photos = {pr['Part 1'] // 6}×6; current pre-review capacity remains **1** form due to {report['listeningApprovedTotal']} approved Listening questions)."
+            if report['listeningPostReviewDisjointFullForms'] >= 2
+            else f"Combined disjoint 100Q Listening forms remain **{report['listeningPostReviewDisjointFullForms']}** due to Part-level photo/item caps."
+        ),
         "- **Reading independence**: Approved Reading (`200Q`) packs into **2 completely disjoint 100Q Full forms** preserving indivisible Part 6 and Part 7 single/multi-passage blocks (`readingTwoDisjointFullFormsVerified = "
         + ("true" if report["readingTwoDisjointFullFormsVerified"] else "false")
         + "`).",

@@ -279,7 +279,13 @@ def composite_sha_reversing_vocabulary_patch(paths, root: Path, patch_rel: str) 
                 raise AssertionError(f"Word Family batch references missing canonical ID: {entry_id}")
             record["word_family"] = copy.deepcopy(entry.get("before", []))
             restored_word_family_ids.add(entry_id)
-    for operation in patch.get("operations", []):
+    # Reverse v2.95.87 US IPA backfill before v2.95.54 patch reversal if present.
+    ipa_030_path = root / "patches/v2.95.87/batch-001-us-ipa.json"
+    patch_ops = []
+    if ipa_030_path.exists():
+        patch_ops.extend(json.loads(ipa_030_path.read_text(encoding="utf-8")).get("operations", []))
+    patch_ops.extend(patch.get("operations", []))
+    for operation in patch_ops:
         path = id_to_path[operation["id"]]
         record = next(row for row in documents[path]["words"] if row["id"] == operation["id"])
         pointer = operation["path"].strip("/").split("/")

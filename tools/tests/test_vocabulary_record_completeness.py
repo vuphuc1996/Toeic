@@ -22,9 +22,34 @@ class VocabularyRecordCompletenessTests(unittest.TestCase):
         self.assertEqual(json.dumps(row,sort_keys=True),before)
         self.assertEqual(data["totals"]["words"],1); self.assertEqual(data["totals"]["senseRows"],2)
         self.assertEqual(data["ipaCoverage"]["us"]["missing"],0); self.assertEqual(data["ipaCoverage"]["uk"]["missing"],1)
+        self.assertEqual(data["optionalMissingByField"].get("headword.ipa_uk"),1)
+        self.assertNotIn("headword.ipa_uk",data["missingByField"])
         self.assertEqual(data["senseCoverage"]["example_link"]["missing"],1)
         self.assertEqual(data["senseCoverage"]["example_link"]["present"] + data["senseCoverage"]["example_link"]["missing"], data["senseCoverage"]["example_link"]["total"])
         self.assertEqual(data["structuralErrors"],[])
+
+    def test_complete_record_missing_only_optional_uk_ipa_has_zero_review_issues(self):
+        row=record()
+        row["examples"].append({"en":"You should apply in writing.","vi":"Bạn nên nộp đơn bằng văn bản.","sense_index":1})
+        data=MODULE.audit_data([("A.json",{"letter":"A","words":[row]})])
+        self.assertEqual(data["ipaCoverage"]["uk"]["missing"],1)
+        self.assertEqual(data["optionalMissingByField"]["headword.ipa_uk"],1)
+        self.assertEqual(data["missingByField"],{})
+        self.assertEqual(data["reviewQueue"],[])
+        self.assertEqual(data["totals"]["recordsWithIssues"],0)
+        summary=MODULE.summarize(data)
+        self.assertEqual(summary["priorityCounts"],{"P1":0,"P2":0,"P3":0})
+
+    def test_missing_us_ipa_triggers_p2_without_uk_ipa_noise(self):
+        row=record()
+        row["phonetic"]={}
+        row["examples"].append({"en":"You should apply in writing.","vi":"Bạn nên nộp đơn bằng văn bản.","sense_index":1})
+        data=MODULE.audit_data([("A.json",{"letter":"A","words":[row]})])
+        self.assertEqual(data["missingByField"],{"headword.ipa_us":1})
+        self.assertEqual(data["optionalMissingByField"],{"headword.ipa_uk":1})
+        self.assertEqual(len(data["reviewQueue"]),1)
+        self.assertEqual(data["reviewQueue"][0]["priority"],"P2")
+        self.assertEqual([i["field"] for i in data["reviewQueue"][0]["issues"]],["ipa_us"])
 
     def test_missing_required_sense_fields_and_verb_forms_are_p1(self):
         row=record(); row["senses"][0]["meaning_vi"]=""; row["verb_forms"]["v3"]=""
@@ -65,5 +90,6 @@ class VocabularyRecordCompletenessTests(unittest.TestCase):
           cwd=ROOT,capture_output=True,text=True,encoding="utf-8",check=True)
         summary=json.loads(run.stdout); manifest=json.loads((ROOT/"data/manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(summary["release"],manifest["version"]); self.assertEqual(summary["totals"]["words"],manifest["totalWords"])
+        self.assertNotIn("headword.ipa_uk",summary["missingByField"])
 
 if __name__=="__main__": unittest.main()

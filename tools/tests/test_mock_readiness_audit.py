@@ -40,6 +40,10 @@ class MockReadinessAuditTests(unittest.TestCase):
         self.assertEqual(self.report["modes"]["full"]["disjointReadingForms"], 2)
         self.assertEqual(self.report["modes"]["half"]["disjointFullCombinedForms"], 2)
         self.assertIn("Zero ETS scaled score claims", self.md)
+        self.assertNotIn("post-review cap is 9Q", self.md)
+        self.assertNotIn("3 short of the 12", self.md)
+        self.assertIn("Part 1 = 12/12", self.md)
+        self.assertIn("12 Part 1 photos", self.md)
 
     def test_cli_generates_report_cleanly(self):
         with tempfile.TemporaryDirectory() as tmp:

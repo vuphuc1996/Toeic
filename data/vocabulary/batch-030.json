@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "batch": "030",
+  "release": "2.95.87",
+  "title": "Cambridge-verified US IPA backfill for 47 existing TOEIC headwords",
+  "editorialStatus": "source-checked IPA additions; independent phonetic review pending",
+  "sourcePolicy": "US IPA is extracted from exact-headword Cambridge Dictionary cald4-us entries matching the canonical POS and having one unambiguous pronunciation across all covered canonical POS. Multi-POS contrasting pronunciations, competing stress variants, compounds without exact cald4-us entries, ventilation-n, Batch 028 (40), and Batch 029 (60) are explicitly excluded.",
+  "count": 47,
+  "excludedPre028Count": 32,
+  "records": [
+    {
+      "id": "apprentice-n",
+      "word": "apprentice",
+      "pos": "n",
+      "phonetic": {
+        "us": "/əˈpren.t̬ɪs/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/apprentice"
+    },
+    {
+      "id": "bargain-n",
+      "word": "bargain",
+      "pos": "n/v",
+      "phonetic": {
+        "us": "/ˈbɑːr.ɡɪn/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/bargain"
+    },
+    {
+      "id": "clerical-adj",
+      "word": "clerical",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈkler.ɪ.kəl/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/clerical"
+    },
+    {
+      "id": "consumption-n",
+      "word": "consumption",
+      "pos": "n",
+      "phonetic": {
+        "us": "/kənˈsʌmp.ʃən/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/consumption"
+    },
+    {
+      "id": "coordinate-v",
+      "word": "coordinate",
+      "pos": "v",
+      "phonetic": {
+        "us": "/koʊˈɔːr.dən.eɪt/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/coordinate"
+    },
+    {
+      "id": "coverage-n",
+      "word": "coverage",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈkʌv.ɚ.ɪdʒ/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/coverage"
+    },
+    {
+      "id": "deliberately-adv",
+      "word": "deliberately",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/dɪˈlɪb.ɚ.ət.li/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/deliberately"
+    },
+    {
+      "id": "deliverable-n",
+      "word": "deliverable",
+      "pos": "n",
+      "phonetic": {
+        "us": "/dɪˈlɪv.ɚ.ə.bəl/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/deliverable"
+    },
+    {
+      "id": "designate-v",
+      "word": "designate",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈdez.ɪɡ.neɪt/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/designate"
+    },
+    {
+      "id": "diverse-adj",
+      "word": "diverse",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/dɪˈvɝːs/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/diverse"
+    },
+    {
+      "id": "fiscal-year-n",
+      "word": "fiscal year",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈfɪs.kəl ˌjɪr/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/fiscal-year"
+    },
+    {
+      "id": "franchisee-n",
+      "word": "franchisee",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˌfræn.tʃaɪˈziː/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/franchisee"
+    },
+    {
+      "id": "handling-n",
+      "word": "handling",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈhænd.lɪŋ/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/handling"
+    },
+    {
+      "id": "incentive-n",
+      "word": "incentive",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ɪnˈsen.t̬ɪv/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/incentive"
+    },
+    {
+      "id": "incentivize-v",
+      "word": "incentivize",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ɪnˈsen.t̬ə.vaɪz/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/incentivize"
+    },
+    {
+      "id": "indemnity-n",
+      "word": "indemnity",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ɪnˈdem.nə.t̬i/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/indemnity"
+    },
+    {
+      "id": "interim-adj",
+      "word": "interim",
+      "pos": "adj/n",
+      "phonetic": {
+        "us": "/ˈɪn.t̬ɚ.ɪm/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/interim"
+    },
+    {
+      "id": "jurisdiction-n",
+      "word": "jurisdiction",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˌdʒʊr.ɪsˈdɪk.ʃən/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/jurisdiction"
+    },
+    {
+      "id": "labor-intensive-adj",
+      "word": "labor-intensive",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˌleɪ.bɚ.ɪnˈten.sɪv/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/labor-intensive"
+    },
+    {
+      "id": "maintenance-n",
+      "word": "maintenance",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈmeɪn.tən.əns/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/maintenance"
+    },
+    {
+      "id": "mobilization-n",
+      "word": "mobilization",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˌmoʊ.bəl.əˈzeɪ.ʃən/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/mobilization"
+    },
+    {
+      "id": "negligence-n",
+      "word": "negligence",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈneɡ.lə.dʒəns/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/negligence"
+    },
+    {
+      "id": "negotiator-n",
+      "word": "negotiator",
+      "pos": "n",
+      "phonetic": {
+        "us": "/nɪˈɡoʊ.ʃi.eɪ.t̬ɚ/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/negotiator"
+    },
+    {
+      "id": "notarize-v",
+      "word": "notarize",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈnoʊ.t̬ə.raɪz/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/notarize"
+    },
+    {
+      "id": "outage-n",
+      "word": "outage",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈaʊ.t̬ɪdʒ/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/outage"
+    },
+    {
+      "id": "overdue-adj",
+      "word": "overdue",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˌoʊ.vɚˈduː/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/overdue"
+    },
+    {
+      "id": "overhead-n",
+      "word": "overhead",
+      "pos": "n/adj",
+      "phonetic": {
+        "us": "/ˈoʊ.vɚ.hed/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/overhead"
+    },
+    {
+      "id": "postage-n",
+      "word": "postage",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈpoʊ.stɪdʒ/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/postage"
+    },
+    {
+      "id": "postponement-n",
+      "word": "postponement",
+      "pos": "n",
+      "phonetic": {
+        "us": "/poʊstˈpoʊn.mənt/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/postponement"
+    },
+    {
+      "id": "prescribe-v",
+      "word": "prescribe",
+      "pos": "v",
+      "phonetic": {
+        "us": "/prɪˈskraɪb/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/prescribe"
+    },
+    {
+      "id": "proceeds-n",
+      "word": "proceeds",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈproʊ.siːdz/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/proceeds"
+    },
+    {
+      "id": "productivity-n",
+      "word": "productivity",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˌproʊ.dəkˈtɪv.ə.t̬i/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/productivity"
+    },
+    {
+      "id": "promptly-adv",
+      "word": "promptly",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/ˈprɑːmpt.li/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/promptly"
+    },
+    {
+      "id": "provisionally-adv",
+      "word": "provisionally",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/prəˈvɪʒ.ən.əl.i/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/provisionally"
+    },
+    {
+      "id": "recurring-adj",
+      "word": "recurring",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/rɪˈkɝː.ɪŋ/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/recurring"
+    },
+    {
+      "id": "reliable-adj",
+      "word": "reliable",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/rɪˈlaɪ.ə.bəl/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/reliable"
+    },
+    {
+      "id": "remittance-n",
+      "word": "remittance",
+      "pos": "n",
+      "phonetic": {
+        "us": "/rɪˈmɪt̬.əns/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/remittance"
+    },
+    {
+      "id": "rescind-v",
+      "word": "rescind",
+      "pos": "v",
+      "phonetic": {
+        "us": "/rɪˈsɪnd/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/rescind"
+    },
+    {
+      "id": "resign-v",
+      "word": "resign",
+      "pos": "v",
+      "phonetic": {
+        "us": "/rɪˈzaɪn/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/resign"
+    },
+    {
+      "id": "resignation-n",
+      "word": "resignation",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˌrez.ɪɡˈneɪ.ʃən/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/resignation"
+    },
+    {
+      "id": "retain-v",
+      "word": "retain",
+      "pos": "v",
+      "phonetic": {
+        "us": "/rɪˈteɪn/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/retain"
+    },
+    {
+      "id": "retainer-n",
+      "word": "retainer",
+      "pos": "n",
+      "phonetic": {
+        "us": "/rɪˈteɪ.nɚ/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/retainer"
+    },
+    {
+      "id": "retirement-n",
+      "word": "retirement",
+      "pos": "n",
+      "phonetic": {
+        "us": "/rɪˈtaɪr.mənt/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/retirement"
+    },
+    {
+      "id": "severance-n",
+      "word": "severance",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈsev.ɚ.əns/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/severance"
+    },
+    {
+      "id": "shortage-n",
+      "word": "shortage",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈʃɔːr.t̬ɪdʒ/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/shortage"
+    },
+    {
+      "id": "surcharge-n",
+      "word": "surcharge",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈsɝː.tʃɑːrdʒ/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/surcharge"
+    },
+    {
+      "id": "validity-n",
+      "word": "validity",
+      "pos": "n",
+      "phonetic": {
+        "us": "/vəˈlɪd.ə.t̬i/"
+      },
+      "source": "Cambridge Dictionary US English (cald4-us, accessed 2026-11-29)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/validity"
+    }
+  ],
+  "excludedPre028Candidates": [
+    {
+      "id": "advocate-vn",
+      "word": "advocate",
+      "reason": "POS pronunciation contrast (/ˈæd.və.keɪt/ verb vs /ˈæd.və.kət/ noun)."
+    },
+    {
+      "id": "affiliate-n",
+      "word": "affiliate",
+      "reason": "POS pronunciation contrast (/əˈfɪl.i.eɪt/ verb vs /əˈfɪl.i.ət/ noun)."
+    },
+    {
+      "id": "approximate-adjv",
+      "word": "approximate",
+      "reason": "POS pronunciation contrast (/əˈprɑːk.sə.mət/ adj vs /əˈprɑːk.sə.meɪt/ verb)."
+    },
+    {
+      "id": "backorder-n",
+      "word": "backorder",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "consignor-n",
+      "word": "consignor",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "delegate-v",
+      "word": "delegate",
+      "reason": "POS pronunciation contrast (/ˈdel.ə.ɡeɪt/ verb vs /ˈdel.ə.ɡət/ noun)."
+    },
+    {
+      "id": "duplicate-adj",
+      "word": "duplicate",
+      "reason": "Noun/adj/verb polysemy & contrasting verb/adj pronunciation (/ˈduː.plə.kət/ vs /ˈduː.plə.keɪt/)."
+    },
+    {
+      "id": "financing-n",
+      "word": "financing",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "franchisor-n",
+      "word": "franchisor",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "grievance-procedure-n",
+      "word": "grievance procedure",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "incurrence-n",
+      "word": "incurrence",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "inquiry-n",
+      "word": "inquiry",
+      "reason": "Competing US primary stress variants across dictionaries (/ˈɪn.kwɚ.i/ vs /ɪnˈkwaɪ.ɚ.i/)."
+    },
+    {
+      "id": "inventory-control-n",
+      "word": "inventory control",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "invoiceable-adj",
+      "word": "invoiceable",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "noncompliant-adj",
+      "word": "noncompliant",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "notarized-adj",
+      "word": "notarized",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "occupational-safety-n",
+      "word": "occupational safety",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "overhead-cost-n",
+      "word": "overhead cost",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "payroll-deduction-n",
+      "word": "payroll deduction",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "per-diem-n",
+      "word": "per diem",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "personnel-file-n",
+      "word": "personnel file",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "personnel-manager-n",
+      "word": "personnel manager",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "retiree-n",
+      "word": "retiree",
+      "reason": "Competing US stress variants across Cambridge editions (/rɪˈtaɪ.riː/ vs /rɪtaɪˈriː/)."
+    },
+    {
+      "id": "revenue-stream-n",
+      "word": "revenue stream",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "severance-pay-n",
+      "word": "severance pay",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "underwriting-n",
+      "word": "underwriting",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "ventilation-n",
+      "word": "ventilation",
+      "reason": "Locked blank by existing v2.71.0 CMUdict exclusion policy test."
+    },
+    {
+      "id": "warehouseman-n",
+      "word": "warehouseman",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "withdrawal-n",
+      "word": "withdrawal",
+      "reason": "Competing US consonant voicing variants across Cambridge editions (/wɪðˈdrɑː.əl/ vs /wɪθˈdrɔ·əl/)."
+    },
+    {
+      "id": "workplace-safety-n",
+      "word": "workplace safety",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "year-end-n",
+      "word": "year-end",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    },
+    {
+      "id": "zero-based-budgeting-n",
+      "word": "zero-based budgeting",
+      "reason": "No exact-headword US IPA entry in Cambridge cald4-us."
+    }
+  ]
+}
