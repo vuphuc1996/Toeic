@@ -1429,7 +1429,7 @@ input, select, textarea { border-color: var(--ds-color-border-strong); }
 /* Navigation is secondary to learning content but remains comfortably legible. */
 .nav-item { font-size: 14px; }
 .breadcrumb { font-size: 13px; }
-.mobile-bottom-nav button small { font-size: 12px !important; }
+.mobile-bottom-nav button small { font-size: var(--ds-font-caption); }
 .mobile-bottom-nav button { min-height: 54px; }
 
 /* Consistent responsive reflow; no physical-device-specific breakpoints. */

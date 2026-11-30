@@ -105,6 +105,23 @@ class FriendlyStudyUiTests(unittest.TestCase):
             self.assertIn(f'id="{control}"', advanced)
         self.assertIn('<summary><strong>Nâng cao</strong>', panel)
 
+    def test_loading_placeholders_use_shared_skeletons_and_reduced_motion(self):
+        for marker in ('id="learningObjectiveProgress"', 'id="learningOutcomeCriterionCount"',
+                       'id="learningOutcomeCriteria"', 'id="learningRecallQueue"',
+                       'id="foundationPathNote"', 'id="resultCount"', 'id="ttsVoiceStatus"'):
+            fragment = HTML[HTML.index(marker) - 120:HTML.index(marker) + 240]
+            self.assertIn("ds-skeleton", fragment, marker)
+        self.assertIn(".ds-skeleton {", CSS)
+        self.assertIn("@media (prefers-reduced-motion: reduce)", CSS)
+
+    def test_keyboard_focus_and_mobile_label_font_have_no_important_override(self):
+        self.assertIn(".practice-mode-tile:focus-visible", CSS)
+        self.assertIn(".practice-more-modes > summary:focus-visible", CSS)
+        self.assertIn(".tts-advanced > summary:focus-visible", CSS)
+        self.assertNotRegex(CSS, r"mobile-bottom-nav[^}]*small[^}]*!important")
+        design = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
+        self.assertNotRegex(design, r"mobile-bottom-nav[^}]*small[^}]*!important")
+
     def test_mobile_styles_use_shared_tokens_and_reduce_motion(self):
         self.assertIn(".skill-tile-grid", CSS)
         self.assertIn("@media (max-width: 640px)", CSS)

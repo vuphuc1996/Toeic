@@ -161,10 +161,10 @@
                 </section>
                 <section class="panel objective-progress-panel" aria-label="Tiến độ theo mục tiêu học tập">
                   <header class="objective-progress-header"><div><p class="eyebrow">Theo dõi mục tiêu học tập</p><h2>Theo dõi mục tiêu học tập</h2><p class="muted">Đánh giá theo câu hỏi độc lập đã làm: tối thiểu 10 câu và từ 80% đúng. Đây là ngưỡng luyện tập nội bộ, chưa thay thế đánh giá từng kỹ năng chuyên sâu.</p></div></header>
-                  <div class="objective-progress-grid" id="learningObjectiveProgress"><p class="muted">Đang tải dữ liệu mục tiêu học tập…</p></div>
+                  <div class="objective-progress-grid" id="learningObjectiveProgress" aria-label="Đang tải mục tiêu học tập"><span class="ds-skeleton ds-skeleton-line" aria-hidden="true"></span><span class="ds-skeleton ds-skeleton-line ds-skeleton-medium" aria-hidden="true"></span><span class="ds-skeleton ds-skeleton-line ds-skeleton-short" aria-hidden="true"></span></div>
                   <details class="objective-criteria-details">
-                    <summary><span><strong>Tiến độ theo 27 tiêu chí TOEIC</strong><small>Ánh xạ câu hỏi, số câu bạn đã làm, độ chính xác và cổng duyệt nội dung.</small></span><span class="objective-criteria-count" id="learningOutcomeCriterionCount">Đang tải…</span></summary>
-                    <div class="objective-criteria-groups" id="learningOutcomeCriteria"><p class="muted">Đang tải tiêu chí kỹ năng…</p></div>
+                    <summary><span><strong>Tiến độ theo 27 tiêu chí TOEIC</strong><small>Ánh xạ câu hỏi, số câu bạn đã làm, độ chính xác và cổng duyệt nội dung.</small></span><span class="objective-criteria-count" id="learningOutcomeCriterionCount" aria-label="Đang tải"><span class="ds-skeleton ds-skeleton-inline" aria-hidden="true"></span></span></summary>
+                    <div class="objective-criteria-groups" id="learningOutcomeCriteria" aria-label="Đang tải tiêu chí"><span class="ds-skeleton ds-skeleton-line" aria-hidden="true"></span><span class="ds-skeleton ds-skeleton-line ds-skeleton-medium" aria-hidden="true"></span></div>
                   </details>
                 </section>
                 <section class="panel recall-queue-panel" aria-label="Hàng đợi ôn nhớ lại">
@@ -176,7 +176,7 @@
                     </div>
                     <span class="library-count recall-queue-count" id="learningRecallQueueCount" aria-label="Số mục đến hạn">0 mục đến hạn</span>
                   </header>
-                  <div class="recall-queue-list" id="learningRecallQueue"><p class="muted">Đang tải lịch ôn…</p></div>
+                  <div class="recall-queue-list" id="learningRecallQueue" aria-label="Đang tải lịch ôn"><span class="ds-skeleton ds-skeleton-line" aria-hidden="true"></span><span class="ds-skeleton ds-skeleton-line ds-skeleton-short" aria-hidden="true"></span></div>
                 </section>
                 <section class="panel level-meter-panel" aria-label="Chỉ số năng lực học tập">
                   <div class="level-meter-copy"><p class="eyebrow">Chỉ số học tập cá nhân</p><h3>Thước đo tiến độ từ vựng</h3><p class="muted">Chỉ số nội bộ dựa trên số từ đã ghi nhớ và độ chính xác khi ôn tập; chưa phải chứng chỉ CEFR hoặc điểm TOEIC.</p></div>
@@ -218,7 +218,7 @@
             </div>
           </div>
         </section>
-        <div class="phase-note foundation-path-note" role="status"><span aria-hidden="true">ⓘ</span><p id="foundationPathNote">Đang tải lộ trình học…</p></div>
+        <div class="phase-note foundation-path-note" role="status"><span aria-hidden="true">ⓘ</span><p id="foundationPathNote" aria-label="Đang tải lộ trình"><span class="ds-skeleton ds-skeleton-line ds-skeleton-medium" aria-hidden="true"></span></p></div>
         <div id="foundationOutcomeDashboard" class="foundation-outcome-dashboard" aria-live="polite"></div>
         <div class="learning-card-grid foundation-card-grid" id="foundationLessonList"></div>
       </section>
@@ -270,7 +270,7 @@
             <label class="field"><span class="field-label">Nguồn</span><select id="dictionarySourceFilter"><option value="all">Tất cả nguồn</option><option value="base">Từ điển gốc</option><option value="personal">Từ cá nhân</option></select></label>
             <button class="secondary-button reset-button" id="resetFilters">Đặt lại</button>
           </div>
-          <div class="results-bar"><span id="resultCount">Đang tải dữ liệu...</span><span id="activeFilters"></span></div>
+          <div class="results-bar"><span id="resultCount" aria-label="Đang tải dữ liệu"><span class="ds-skeleton ds-skeleton-inline" aria-hidden="true"></span></span><span id="activeFilters"></span></div>
           <div class="word-table-wrap"><table class="word-table"><thead><tr><th>Từ vựng</th><th>Loại từ</th><th>Nghĩa tiếng Việt</th><th>Chủ đề</th><th></th></tr></thead><tbody id="wordTableBody"></tbody></table></div>
           <div class="word-card-list" id="wordCardList"></div>
           <div class="empty-state" id="dictionaryEmpty" hidden><div>⌕</div><strong>Không tìm thấy từ phù hợp</strong><p>Thử thay đổi từ khóa hoặc bộ lọc.</p></div>
@@ -421,7 +421,7 @@
             <details class="tts-advanced">
               <summary><strong>Nâng cao</strong><span>Chọn giọng cụ thể và điều chỉnh âm thanh</span></summary>
               <div class="tts-advanced-content">
-                <div class="tts-voice-status" id="ttsVoiceStatus" aria-live="polite">Đang tải danh sách giọng đọc từ thiết bị…</div>
+                <div class="tts-voice-status" id="ttsVoiceStatus" aria-live="polite" aria-label="Đang tải danh sách giọng đọc"><span class="ds-skeleton ds-skeleton-line ds-skeleton-medium" aria-hidden="true"></span></div>
                 <div class="tts-voice-grid">
                   <div class="tts-voice-card">
                     <label class="field"><span class="field-label">Giọng nam trên thiết bị</span><select id="ttsMaleVoice"><option value="">Tự chọn giọng phù hợp</option></select></label>
