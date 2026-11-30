@@ -119,8 +119,9 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn("@media (prefers-reduced-motion: reduce)", CSS)
 
     def test_app_info_contains_release_identity_and_google_note_avoids_internal_parameter(self):
-        info = HTML.split('id="settings"', 1)[1]
-        self.assertIn("Phase 5 · v2.95.88 · GitHub-only", info)
+        info = HTML.split('id="page-settings"', 1)[1]
+        self.assertIn("<strong>TOEIC Dictionary · Phase 5 · 2.95.88 · GitHub-only</strong>", info)
+        self.assertNotIn('class="sidebar-version">Phase 5', HTML)
         self.assertNotIn("udm=50", HTML)
         self.assertNotIn("Chế độ GitHub-only", HTML)
 
@@ -128,9 +129,14 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn(".practice-mode-tile:focus-visible", CSS)
         self.assertIn(".practice-more-modes > summary:focus-visible", CSS)
         self.assertIn(".tts-advanced > summary:focus-visible", CSS)
-        self.assertNotRegex(CSS, r"mobile-bottom-nav[^}]*small[^}]*!important")
+        self.assertNotRegex(CSS, r"\.mobile-bottom-nav button small\s*\{[^}]*!important")
         design = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
-        self.assertNotRegex(design, r"mobile-bottom-nav[^}]*small[^}]*!important")
+        generated_floor = design.split("/* DESIGN_LEGACY_FONT_FLOOR:BEGIN */", 1)[1].split(
+            "/* DESIGN_LEGACY_FONT_FLOOR:END */", 1
+        )[0]
+        self.assertNotIn(".mobile-bottom-nav button small", generated_floor)
+        self.assertIn(":not(.mobile-bottom-nav button small)", design)
+        self.assertNotRegex(design, r"\.mobile-bottom-nav button small\s*\{[^}]*!important")
 
     def test_mobile_styles_use_shared_tokens_and_reduce_motion(self):
         self.assertIn(".skill-tile-grid", CSS)
