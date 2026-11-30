@@ -6,7 +6,7 @@ Status: candidate-only, read-only inventory.
 
 - Counts canonical headwords and senses from every manifest letter file.
 - Measures US/UK IPA, sense POS/meaning/definition/CEFR, bilingual examples, sense/example links and required verb-form fields.
-- Separates structural manifest/identity errors from editorial coverage gaps.
+- Separates structural manifest/identity errors from editorial coverage gaps. Invalid but populated CEFR labels are counted separately from missing CEFR fields.
 - Produces per-letter, POS, CEFR and deterministic P1/P2/P3 review summaries.
 
 ## Run

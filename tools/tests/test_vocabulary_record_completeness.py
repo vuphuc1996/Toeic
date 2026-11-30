@@ -23,6 +23,7 @@ class VocabularyRecordCompletenessTests(unittest.TestCase):
         self.assertEqual(data["totals"]["words"],1); self.assertEqual(data["totals"]["senseRows"],2)
         self.assertEqual(data["ipaCoverage"]["us"]["missing"],0); self.assertEqual(data["ipaCoverage"]["uk"]["missing"],1)
         self.assertEqual(data["senseCoverage"]["example_link"]["missing"],1)
+        self.assertEqual(data["senseCoverage"]["example_link"]["present"] + data["senseCoverage"]["example_link"]["missing"], data["senseCoverage"]["example_link"]["total"])
         self.assertEqual(data["structuralErrors"],[])
 
     def test_missing_required_sense_fields_and_verb_forms_are_p1(self):
@@ -37,6 +38,13 @@ class VocabularyRecordCompletenessTests(unittest.TestCase):
         data=MODULE.audit_data([("A.json",{"letter":"A","words":[one,two]})])
         self.assertTrue(any("duplicate headword" in e for e in data["structuralErrors"]))
         self.assertTrue(any("invalid sense_index" in e for e in data["structuralErrors"]))
+
+    def test_invalid_cefr_is_separate_from_missing_cefr(self):
+        row=record(); row["senses"][0]["cefr_level"]="C2"
+        data=MODULE.audit_data([("A.json",{"letter":"A","words":[row]})])
+        self.assertEqual(data["invalidSenseCefrCount"],1)
+        self.assertEqual(data["senseCoverage"]["cefr_level"]["missing"],0)
+        self.assertTrue(any(i["code"]=="CEFR_INVALID" for i in data["reviewQueue"][0]["issues"]))
 
     def test_coverage_arithmetic_reconciles(self):
         data=MODULE.audit_data([("A.json",{"letter":"A","words":[record()]})])

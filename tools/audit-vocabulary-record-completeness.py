@@ -85,7 +85,9 @@ def audit_data(inputs):
                 if p: pos[p]+=1
                 level=str(sense.get("cefr_level") or "").strip().upper()
                 if level in CEFR: cefr[level]+=1
-                elif level: miss("sense","cefr_level",f"Invalid CEFR {level}","CEFR_INVALID")
+                elif level:
+                    totals["invalid_sense_cefr"]+=1
+                    issues.append({"scope":"sense","field":"cefr_level","detail":f"Invalid CEFR {level}","code":"CEFR_INVALID"})
                 if si not in linked: miss("sense","example_link",f"Sense {si} has no linked example","SENSE_EXAMPLE_UNCOVERED")
             verb=any(isinstance(s,dict) and str(s.get("pos") or "").strip().lower() in VERB_POS for s in senses)
             if verb:
@@ -106,10 +108,10 @@ def audit_data(inputs):
     return {
       "totals":{"words":totals["words"],"senses":totals["senses"],"senseRows":totals["sense_rows"],"examples":totals["examples"],"verbRecords":totals["verb_records"],"recordsWithIssues":len(queue),"issueCount":sum(x["issueCount"] for x in queue),"structuralErrorCount":len(errors)},
       "ipaCoverage":{d:{"present":totals[f"ipa.{d}.present"],"total":totals[f"ipa.{d}.total"],"missing":totals[f"ipa.{d}.total"]-totals[f"ipa.{d}.present"],"percent":ratio(totals[f"ipa.{d}.present"],totals[f"ipa.{d}.total"])} for d in ("us","uk")},
-      "senseCoverage":{f:{"present":totals[f"sense.{f}.present"],"total":totals[f"sense.{f}.total"],"missing":totals[f"sense.{f}.total"]-totals[f"sense.{f}.present"],"percent":ratio(totals[f"sense.{f}.present"],totals[f"sense.{f}.total"])} for f in ("pos","meaning_vi","definition_en","cefr_level")},
+      "senseCoverage":{f:{"present":totals[f"sense.{f}.present"],"total":totals[f"sense.{f}.total"],"missing":totals[f"sense.{f}.total"]-totals[f"sense.{f}.present"],"percent":ratio(totals[f"sense.{f}.present"],totals[f"sense.{f}.total"])} for f in ("pos","meaning_vi","definition_en","cefr_level")} | {"example_link":{"present":totals["sense_rows"]-missing["sense.example_link"],"total":totals["sense_rows"],"missing":missing["sense.example_link"],"percent":ratio(totals["sense_rows"]-missing["sense.example_link"],totals["sense_rows"])}},
       "exampleCoverage":{f:{"present":totals[f"example.{f}.present"],"total":totals[f"example.{f}.total"],"missing":totals[f"example.{f}.total"]-totals[f"example.{f}.present"],"percent":ratio(totals[f"example.{f}.present"],totals[f"example.{f}.total"])} for f in ("en","vi")},
       "verbFormCoverage":{f:{"present":totals[f"verb.{f}.present"],"total":totals[f"verb.{f}.total"],"missing":totals[f"verb.{f}.total"]-totals[f"verb.{f}.present"],"percent":ratio(totals[f"verb.{f}.present"],totals[f"verb.{f}.total"])} for f in VERB_FORMS},
-      "missingByField":dict(sorted(missing.items())),"cefrSenseDistribution":dict(sorted(cefr.items())),"posSenseDistribution":dict(sorted(pos.items())),
+      "missingByField":dict(sorted(missing.items())),"invalidSenseCefrCount":totals["invalid_sense_cefr"],"cefrSenseDistribution":dict(sorted(cefr.items())),"posSenseDistribution":dict(sorted(pos.items())),
       "byLetter":{k:dict(sorted(v.items())) for k,v in sorted(by_letter.items())},"structuralErrors":errors,"reviewQueue":queue,"readOnly":True
     }
 
@@ -132,7 +134,7 @@ def build(root=ROOT):
     return result
 
 def summarize(data):
-    keys=("release","totals","ipaCoverage","senseCoverage","exampleCoverage","verbFormCoverage","missingByField","cefrSenseDistribution","posSenseDistribution")
+    keys=("release","totals","ipaCoverage","senseCoverage","exampleCoverage","verbFormCoverage","missingByField","invalidSenseCefrCount","cefrSenseDistribution","posSenseDistribution")
     result={k:data[k] for k in keys}; result["readOnly"]=data["readOnly"]
     result["priorityCounts"]={p:sum(r["priority"]==p for r in data["reviewQueue"]) for p in ("P1","P2","P3")}
     return result
@@ -142,7 +144,7 @@ def render(data):
       "> Read-only field-coverage inventory. Presence is not proof of lexical accuracy, CEFR alignment or editorial approval.","",
       f"- Words: **{data['totals']['words']}**",f"- Sense rows: **{data['totals']['senseRows']}**",f"- Examples: **{data['totals']['examples']}**",
       f"- Verb records: **{data['totals']['verbRecords']}**",f"- Records with review flags: **{data['totals']['recordsWithIssues']}**",
-      f"- Review flags: **{data['totals']['issueCount']}**",f"- Structural errors: **{data['totals']['structuralErrorCount']}**",
+      f"- Review flags: **{data['totals']['issueCount']}**",f"- Structural errors: **{data['totals']['structuralErrorCount']}**",f"- Invalid CEFR labels: **{data['invalidSenseCefrCount']}**",
       "","## IPA coverage","","| Dialect | Present | Total | Missing | Coverage |","|---|---:|---:|---:|---:|"]
     for k,v in data["ipaCoverage"].items(): lines.append(f"| {k.upper()} | {v['present']} | {v['total']} | {v['missing']} | {v['percent']:.2f}% |")
     for title,key in (("Sense coverage","senseCoverage"),("Example coverage","exampleCoverage"),("Verb form coverage","verbFormCoverage")):
