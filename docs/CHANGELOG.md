@@ -1,3 +1,10 @@
+## Candidate IPA review pipeline enhancement (2026-11-30; no application version bump)
+
+- Expanded the release-keyed missing-US-IPA queue with canonical per-sense review rows: sense index, POS, CEFR and Vietnamese meaning.
+- Explicitly marked all CMUdict headword-level pronunciation candidates as unassigned_to_sense; CMUdict is not treated as a POS/sense mapping source.
+- Added reconciled counts for candidate headwords, sense rows, single-/multi-sense words, unassigned candidates and required human reviews.
+- Extended current-inventory and Markdown rendering tests. Canonical vocabulary/IPA, learner data, UI and Mock eligibility remain unchanged.
+
 ## Candidate quality-tooling follow-up (2026-11-29; no application version bump)
 
 - Exposed the unique unresolved synonym/antonym target count in the consolidated Vocabulary & Glossary Quality Dashboard.

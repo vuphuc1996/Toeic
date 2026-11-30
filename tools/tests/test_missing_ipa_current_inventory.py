@@ -5,9 +5,8 @@ import json
 import re
 import unittest
 from pathlib import Path
-
 import cmudict
-from tools.build_missing_ipa_review_queue import collect
+from tools.build_missing_ipa_review_queue import collect, summarize_sense_review
 from tools.cmudict_ipa import load_records
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -21,10 +20,8 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         cls.queue = collect(cls.records, cmudict.dict())
 
     def test_queue_covers_exactly_every_canonical_blank_us_ipa_id(self):
-        expected = {
-            rid for rid, row in self.records.items()
-            if not (row.get("phonetic") or {}).get("us", "").strip()
-        }
+        expected = {rid for rid, row in self.records.items()
+                    if not (row.get("phonetic") or {}).get("us", "").strip()}
         actual = [row["id"] for row in self.queue]
         self.assertEqual(len(actual), len(set(actual)))
         self.assertEqual(set(actual), expected)
@@ -41,6 +38,7 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         for row in self.queue:
             self.assertEqual(row["word"], self.records[row["id"]]["word"])
             self.assertEqual(row["decision"], "review_only_no_auto_apply")
+            self.assertEqual(row["pronunciation_scope"], "headword_level_not_pos_or_sense_tagged")
             self.assertIn(row["status"], {
                 "single_pronunciation_candidate", "multiple_pronunciations_review",
                 "no_exact_dictionary_entry", "empty_dictionary_entry",
@@ -48,6 +46,29 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
             for variant in row["arpabet_variants"]:
                 self.assertTrue(variant)
                 self.assertTrue(all(TOKEN.fullmatch(token) for token in variant))
+
+    def test_each_pos_sense_row_matches_canonical_and_keeps_ipa_unassigned(self):
+        for row in self.queue:
+            canonical = self.records[row["id"]]
+            senses = canonical.get("senses", [])
+            self.assertEqual(row["sense_count"], len(senses))
+            self.assertEqual(len(row["sense_review"]), len(senses))
+            for index, sense_row in enumerate(row["sense_review"]):
+                source = senses[index]
+                self.assertEqual(sense_row["sense_index"], index)
+                self.assertEqual(sense_row["pos"], source.get("pos", ""))
+                self.assertEqual(sense_row["cefr_level"], source.get("cefr_level", ""))
+                self.assertEqual(sense_row["meaning_vi"], source.get("meaning_vi", ""))
+                self.assertEqual(sense_row["candidate_association"], "unassigned_to_sense")
+                self.assertTrue(sense_row["review_required"])
+
+    def test_sense_review_summary_reconciles(self):
+        summary = summarize_sense_review(self.queue)
+        self.assertEqual(summary["candidate_headwords"], len(self.queue))
+        self.assertEqual(summary["candidate_sense_rows"], sum(len(row["sense_review"]) for row in self.queue))
+        self.assertEqual(summary["unassigned_sense_rows"], summary["candidate_sense_rows"])
+        self.assertEqual(summary["sense_rows_requiring_human_review"], summary["candidate_sense_rows"])
+        self.assertLessEqual(summary["multi_sense_headwords"], summary["candidate_headwords"])
 
     def test_queue_is_deterministically_sorted_and_counts_reconcile(self):
         keys = [(row["word"].casefold(), row["id"]) for row in self.queue]
