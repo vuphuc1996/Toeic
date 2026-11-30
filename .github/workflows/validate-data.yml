@@ -354,6 +354,10 @@ jobs:
         run: python -m unittest discover -s tools/tests -p 'test_sentence_completion.py' -v
       - name: Validate vocabulary data (structure, ID integrity, APP_SHELL, ratchet baseline)
         run: python tools/validate-data.py
+      - name: Unit tests — vocabulary record completeness inventory
+        run: python -m unittest discover -s tools/tests -p 'test_vocabulary_record_completeness.py' -v
+      - name: Audit canonical vocabulary completeness (read-only)
+        run: python tools/audit-vocabulary-record-completeness.py --summary-json
       - name: Validate TOEIC learning content (Listening/Reading/Grammar)
         run: python tools/validate-learning-content.py
       - name: Validate Part 1 photo binaries and mixed-source attribution
