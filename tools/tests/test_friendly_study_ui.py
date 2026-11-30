@@ -50,7 +50,7 @@ class FriendlyStudyUiTests(unittest.TestCase):
         version = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))["version"]
         self.assertIn(f"friendly-study.css?__release={version}", HTML)
         self.assertIn("./assets/css/friendly-study.css", SW)
-        self.assertIn("friendly-study-v1", SW)
+        self.assertIn("friendly-study-v2", SW)
 
     def test_practice_modes_are_grouped_and_hidden_when_data_is_unavailable(self):
         practice = HTML.split('<section class="page" id="page-practice">', 1)[1].split(

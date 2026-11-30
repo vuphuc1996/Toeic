@@ -29,6 +29,25 @@ class PWAReadinessTests(unittest.TestCase):
         self.assertIn("./data/practice/part5-sentence-completion.json", required)
         self.assertIn("./data/learning-path/foundation-reading-extended.json", required)
 
+    def test_precache_has_one_canonical_entry_per_resource(self):
+        for name in ("REQUIRED", "APP_SHELL"):
+            resources = self.array(name)
+            canonical = [path.split("?", 1)[0] for path in resources]
+            self.assertEqual(len(canonical), len(set(canonical)),
+                             f"{name} contains duplicate resource URLs with different queries")
+
+    def test_vocabulary_batch_031_is_provenance_not_runtime_precache(self):
+        batch = ROOT / "data/vocabulary/batch-031.json"
+        self.assertTrue(batch.is_file(), "Batch 031 source ledger should remain in the repository")
+        for name in ("REQUIRED", "APP_SHELL"):
+            canonical = {path.split("?", 1)[0].removeprefix("./") for path in self.array(name)}
+            self.assertNotIn("data/vocabulary/batch-031.json", canonical)
+        app = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+        self.assertNotIn("batch-031.json", app)
+        required = {path.split("?", 1)[0].removeprefix("./") for path in self.array("REQUIRED")}
+        for letter in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
+            self.assertIn(f"data/vocabulary/{letter}.json", required)
+
     def test_part1_uses_jpg_only_and_has_no_svg_fallback_assets(self):
         required = self.array("REQUIRED")
         shell = self.array("APP_SHELL")
