@@ -6,9 +6,9 @@
 - Target development branch: `candidate`
 - Protected production branch: `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`
 - Release package: `TOEIC_Dictionary_v2.95.88_FullSource.zip`.
-- Test report: `reports/TEST_REPORT_TOEIC_Dictionary_v2.95.88.md`.
+- Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.88.md`.
 - Change manifest: `reports/CHANGE_MANIFEST_v2.95.88.md`
-- Command log: `reports/COMMAND_LOG_INDEX_v2.95.88.md`
+- Command log: no separate index is published for this snapshot; see the change manifest.
 - Responsive & visual QA report: `reports/RESPONSIVE_VISUAL_QA_v2.95.88.md`
 - Mock & Listening readiness reports: `reports/TOEIC_MOCK_READINESS_v2.95.88.md`, `reports/TOEIC_LISTENING_READINESS_v2.95.88.md`
 - Vocabulary IPA & Editorial Quality reports: `reports/VOCABULARY_EDITORIAL_QUALITY_v2.95.88.md`, `reports/VOCABULARY_QUALITY_DASHBOARD_v2.95.88.md`, `reports/MISSING_US_IPA_REVIEW_QUEUE_v2.95.88.md`, `reports/WORD_FAMILY_GRAPH_AUDIT_v2.95.88.md`, `reports/VOCABULARY_RELATIONSHIP_GRAPH_AUDIT_v2.95.88.md`

@@ -3,10 +3,10 @@
 This documentation describes the current TOEIC-first GitHub Pages candidate. Source changes, local Playwright QA and local release evidence are tracked separately from remote GitHub Actions CI, Pages deployment, installed-PWA behavior and physical-device acceptance.
 
 - Current release: `2.95.88`.
-- Current release test report: `reports/TEST_REPORT_TOEIC_Dictionary_v2.95.88.md`.
+- Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.88.md`.
 - Current project progress: `reports/PROJECT_PROGRESS_v2.95.88.md` and `reports/PROJECT_PROGRESS_INDEX_v2.95.88.md` — provisional weighted measurable curriculum-build index **84.88%** (`6/6` guided pathway stages represented, **1,314** headwords), not learner mastery or TOEIC score readiness.
 - Current change manifest: `reports/CHANGE_MANIFEST_v2.95.88.md`.
-- Current command-log index: `reports/COMMAND_LOG_INDEX_v2.95.88.md`.
+- Separate command-log index: not published for this snapshot; the change manifest above lists the reviewed source files and changes.
 - Current responsive & visual QA: `reports/RESPONSIVE_VISUAL_QA_v2.95.88.md` (`288/288` Playwright viewport/zoom/font-scale surface checks, 0 console/page/layout errors; physical devices unverified).
 - Current Full-Mock readiness: `reports/TOEIC_MOCK_READINESS_v2.95.88.md` — Listening approved 102 / reserve 196; Reading approved 200 / Part 7 reserve 87; Separate Part 5 review-only 80.
 - Current Listening pool readiness: `reports/TOEIC_LISTENING_READINESS_v2.95.88.md` — approved/reserve counts by part and conditional 2-form post-review ceiling (`12/12` Part 1 photos across 8 eligible + 4 reserve).

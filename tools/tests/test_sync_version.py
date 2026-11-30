@@ -44,14 +44,12 @@ class SyncVersionTests(unittest.TestCase):
         (self.root / "index.html").write_text(index or INDEX.format(v=v), encoding="utf-8")
         readme_text = readme or f"# TOEIC Dictionary v{v}\n\ntext v0.0.1 stays\n"
         newline = "\r\n" if "\r\n" in readme_text else "\n"
-        if "Current release test report:" not in readme_text:
-            readme_text += f"- Current release test report: `reports/TEST_REPORT_TOEIC_Dictionary_v{v}.md`." + newline
-        if "Current command-log index:" not in readme_text:
-            readme_text += f"- Current command-log index: `reports/COMMAND_LOG_INDEX_v{v}.md`." + newline
+        if "Current release quality audit:" not in readme_text:
+            readme_text += f"- Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v{v}.md`." + newline
         (self.root / "docs" / "README.md").write_text(readme_text, encoding="utf-8")
         (self.root / "docs" / "versions").mkdir(parents=True, exist_ok=True)
         (self.root / "docs" / "versions" / "CURRENT_VERSION.md").write_text(
-            f"# Current Version\n\n- Current source: **v{v}** — current.\n- Release package: `TOEIC_Dictionary_v{v}_FullSource.zip`.\n- Test report: `reports/TEST_REPORT_TOEIC_Dictionary_v{v}.md`.\n",
+            f"# Current Version\n\n- Current source: **v{v}** — current.\n- Release package: `TOEIC_Dictionary_v{v}_FullSource.zip`.\n- Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v{v}.md`.\n",
             encoding="utf-8",
         )
         (self.root / "docs" / "MASTER_STATUS.md").write_text(
@@ -132,12 +130,12 @@ class SyncVersionTests(unittest.TestCase):
         self.assertEqual(code, 0, out)
         self.assertEqual((self.root / "docs" / "README.md").read_text(encoding="utf-8"),
                          "# TOEIC Dictionary v1.2.3\n\ntext v0.0.1 stays\n"
-                         "- Current release test report: `reports/TEST_REPORT_TOEIC_Dictionary_v1.2.3.md`.\n"
-                         "- Current command-log index: `reports/COMMAND_LOG_INDEX_v1.2.3.md`.\n")
+                         "- Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v1.2.3.md`.\n"
+)
         current_version = (self.root / "docs" / "versions" / "CURRENT_VERSION.md").read_text(encoding="utf-8")
         self.assertIn("Current source: **v1.2.3**", current_version)
         self.assertIn("TOEIC_Dictionary_v1.2.3_FullSource.zip", current_version)
-        self.assertIn("TEST_REPORT_TOEIC_Dictionary_v1.2.3.md", current_version)
+        self.assertIn("MAJOR_RELEASE_QUALITY_AUDIT_v1.2.3.md", current_version)
         self.assertIn("old v9.9.9 stays", (self.root / "docs" / "MASTER_STATUS.md").read_text(encoding="utf-8"))
         self.assertEqual(changelog_before, sha(self.root / "docs" / "CHANGELOG.md"))
         self.assertEqual(self.tool("--check")[0], 0)
@@ -214,8 +212,8 @@ class SyncVersionTests(unittest.TestCase):
         self.tool("--apply")
         raw = (self.root / "docs" / "README.md").read_bytes()
         self.assertEqual(raw, b"# TOEIC Dictionary v1.2.3\r\n\r\nbody\r\n"
-                               b"- Current release test report: `reports/TEST_REPORT_TOEIC_Dictionary_v1.2.3.md`.\r\n"
-                               b"- Current command-log index: `reports/COMMAND_LOG_INDEX_v1.2.3.md`.\r\n")
+                               b"- Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v1.2.3.md`.\r\n"
+)
 
     def test_apply_updates_mock_engine_cache_key_when_present(self):
         mock_engine = self.root / "assets" / "js" / "mock-engine.js"
