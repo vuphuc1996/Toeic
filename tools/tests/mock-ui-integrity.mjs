@@ -23,7 +23,8 @@ assert.match(engine, /usageCounts = null/);
 assert.match(app, /countMockPool\s*\(\s*rows\s*,\s*parts\s*\)/, 'mockPoolCount must delegate to countMockPool');
 assert.match(app, /\.filter\(isQuestionMockEligible\)\.length/, 'eligibleByPart must filter question-level mockEligible flags');
 assert.match(css, /\.mock-score-dial/);
-assert.match(sw, /"\.\/assets\/js\/mock-engine\.js"/);
+assert.match(sw, /"\.\/assets\/js\/mock-engine\.js\?__release=\d+\.\d+\.\d+"/);
+assert.doesNotMatch(sw, /"\.\/assets\/js\/mock-engine\.js"/, 'Service Worker must not precache an unversioned duplicate');
 assert.doesNotMatch(app, /dbSet\(['"]mock-/i, 'mock state must not be written into IndexedDB');
 
 console.log(`Mock UI integrity PASS: ${ids.length} unique HTML IDs, three modes, split skill report, persistent usage ledger, no IndexedDB writes.`);
