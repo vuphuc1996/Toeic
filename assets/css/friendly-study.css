@@ -44,6 +44,8 @@ h1,h2,h3,.page-heading h1,.panel-header h2,.panel-header h3,.metric-card strong,
 .practice-home-metrics span { min-width:0; padding:var(--ds-space-3); border:var(--ds-border-width) solid var(--ds-color-border); border-radius:var(--ds-radius-control); background:var(--ds-color-surface); color:var(--ds-color-muted); font-size:var(--ds-font-caption); line-height:var(--ds-line-caption); }
 .practice-home-metrics strong { display:block; margin-top:var(--ds-space-1); color:var(--ds-color-ink); font-size:var(--ds-font-card-title); font-variant-numeric:tabular-nums; }
 .practice-home-panel>.primary-button { grid-area:action; justify-self:start; min-height:var(--ds-touch-target-large); border-radius:var(--ds-radius-button); background:var(--ds-color-highlight); border-color:var(--ds-color-highlight); color:var(--ds-color-brand-deep); box-shadow:var(--ds-shadow-highlight); }
+.primary-button--highlight { background:var(--ds-color-highlight); border-color:var(--ds-color-highlight); color:var(--ds-color-brand-deep); box-shadow:var(--ds-shadow-highlight); }
+.primary-button--lg { min-height:var(--ds-touch-target-large); }
 .primary-button,.secondary-button,.text-button { min-height:var(--ds-touch-target); border-radius:var(--ds-radius-button); font-size:var(--ds-font-button); font-weight:700; }
 .primary-button { background:var(--ds-color-brand-deep); border-color:var(--ds-color-brand-deep); color:var(--ds-color-surface); }
 .secondary-button { background:var(--ds-color-surface); border-color:var(--ds-color-border-strong); color:var(--ds-color-brand); }

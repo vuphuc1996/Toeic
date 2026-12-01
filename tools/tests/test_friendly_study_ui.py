@@ -261,5 +261,53 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn("TOEIC FULL TEST", HTML)
         self.assertNotIn("Ôn nhanh 5 phút", HTML)
 
+
+    def test_p2_tablet_odd_cards_receive_balanced_full_row_layout(self):
+        design = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
+        self.assertIn(".metric-grid > .metric-card:last-child:nth-child(odd) { grid-column: 1 / -1; }", design)
+        self.assertIn(".mock-mode-grid > .mock-mode-card:last-child:nth-child(odd) { grid-column: 1 / -1; }", design)
+        self.assertIn("max-width: 850px", design)
+        self.assertIn("max-width: 1100px", design)
+
+    def test_p2_decorative_glyphs_and_loading_skeletons_are_accessible(self):
+        empty_icons = re.findall(r'<div class="empty-state"[^>]*>\s*<div([^>]*)>([⌕∑▤♫])</div>', HTML)
+        self.assertEqual(len(empty_icons), 5)
+        self.assertTrue(all('aria-hidden="true"' in attrs for attrs, _glyph in empty_icons))
+        practice = HTML.split('<section class="page" id="page-practice">', 1)[1].split(
+            '<section class="page" id="page-grammar">', 1
+        )[0]
+        practice_icons = re.findall(r'<b([^>]*)>[^<]+</b>', practice)
+        self.assertEqual(len(practice_icons), 9)
+        self.assertTrue(all('aria-hidden="true"' in attrs for attrs in practice_icons))
+        for element_id in ("learningObjectiveProgress", "learningOutcomeCriteria",
+                           "learningRecallQueue", "foundationPathNote", "ttsVoiceStatus"):
+            opening = re.search(rf'<(?:div|p)[^>]*id="{element_id}"[^>]*>', HTML)
+            self.assertIsNotNone(opening, element_id)
+            self.assertNotIn("aria-label=", opening.group(0), element_id)
+        self.assertEqual(HTML.count('class="sr-only">Đang tải…</span>'), 5)
+        app_css = (ROOT / "assets/css/app.css").read_text(encoding="utf-8")
+        self.assertIn(".sr-only{", app_css)
+        self.assertNotIn('aria-busy="true"', HTML)
+
+    def test_p2_sidebar_navigation_uses_distinct_semantic_icons(self):
+        for symbol in ('id="icon-headphones"', 'id="icon-file-text"', 'id="icon-text"'):
+            self.assertIn(symbol, HTML)
+        self.assertIn('data-page="grammar" title="Ngữ pháp" aria-label="Ngữ pháp"><span class="nav-icon"><svg class="ui-icon"><use href="#icon-text"', HTML)
+        self.assertIn('data-page="reading" title="Đọc hiểu" aria-label="Đọc hiểu"><span class="nav-icon"><svg class="ui-icon"><use href="#icon-file-text"', HTML)
+        self.assertIn('data-page="listening" title="Nghe" aria-label="Nghe"><span class="nav-icon"><svg class="ui-icon"><use href="#icon-headphones"', HTML)
+
+    def test_p2_manifest_theme_and_primary_button_modifiers_are_defined(self):
+        manifest = json.loads((ROOT / "manifest.webmanifest").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["theme_color"], "#14305A")
+        self.assertIn('<meta name="theme-color" content="#14305A">', HTML)
+        friendly = (ROOT / "assets/css/friendly-study.css").read_text(encoding="utf-8")
+        self.assertIn(".primary-button--highlight {", friendly)
+        self.assertIn(".primary-button--lg { min-height:var(--ds-touch-target-large); }", friendly)
+
+    def test_p2_objective_panel_uses_distinct_eyebrow(self):
+        progress = HTML.split('class="objective-progress-header"', 1)[1].split("</header>", 1)[0]
+        self.assertIn("<p class=\"eyebrow\">Mục tiêu kỹ năng</p>", progress)
+        self.assertIn("<h2>Theo dõi mục tiêu học tập</h2>", progress)
+
 if __name__ == "__main__":
     unittest.main()
