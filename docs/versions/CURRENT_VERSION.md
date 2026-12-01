@@ -14,6 +14,8 @@
 - Project progress: `reports/PROJECT_PROGRESS_v2.95.90.md` and `reports/PROJECT_PROGRESS_INDEX_v2.95.90.md`; provisional weighted curriculum-build index **85.15%** (not learner mastery).
 - Responsive & visual QA remains governed by the existing UI freeze; this batch makes no UI changes.
 
+- Batch 031 IPA review addendum: 14/33 candidates were rechecked against exact Cambridge US pronunciation pages and a guarded v2.95.91 patch was prepared; it is not applied. Canonical vocabulary and official IPA coverage remain unchanged at 1,149/1,354 populated (205 blank). Exact-SHA validation for the new patch is pending.
+
 ## Acceptance gates (strictly separated)
 
 1. **Source Release Accepted (`v2.95.90`):** **PENDING** — source tree prepared on `candidate`; exact-SHA validation has not yet run.

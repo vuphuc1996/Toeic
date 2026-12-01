@@ -1,3 +1,11 @@
+## Candidate data review — v2.95.90 follow-up: 14 Batch 031 US IPA values rechecked (2026-12-01; patch-only, not a runtime release)
+
+- Rechecked all 14 Cambridge US candidate transcriptions on their exact pronunciation pages.
+- Added consolidated, guarded `batch-003-us-ipa-verified.json` for the future v2.95.91 application. Every operation targets only `/phonetic/us`, requires the current value to be blank, and carries exact ID/headword/POS evidence.
+- Added CI regression coverage for exact IPA values, source URLs, canonical identity, scope and unapplied state.
+- No canonical vocabulary, manifest, runtime version, learner data, question bank, scoring or Mock eligibility changed. Official US IPA remains 1,149/1,354 populated and 205 blank.
+- This is not release acceptance; the patch must be applied only with full version/hash synchronization and exact-SHA validation.
+
 ## Candidate data review — v2.95.90 preparation: Batch 031 US IPA evidence (2026-12-01; review-only, not a runtime release)
 
 - Recorded 14/33 Batch 031 US IPA candidates with exact-headword Cambridge US pronunciation URLs across the two v2.95.90 review patches.

@@ -1,21 +1,19 @@
 # Batch 031 — US IPA Source Review (v2.95.90 preparation)
 
-**Status:** review evidence recorded; canonical IPA values are not yet applied.
+**Status:** source recheck completed for 14 candidates; canonical IPA remains unapplied.
 
 ## Inventory
 
 - Batch 031 canonical headwords: **33**
-- Cambridge US pronunciation candidates captured: **14 / 33**
-- Additional candidates in this second intake: **4**
-- Remaining Batch 031 entries without a source-checked candidate in these review patches: **19**
-- Canonical vocabulary values changed: **0**
-- Current project US IPA coverage remains **1,149 / 1,314 (87.44%)**; the full missing queue remains **165** until approved canonical application.
+- Cambridge US pronunciation candidates recorded: **14 / 33**
+- Rechecked against the exact Cambridge US pronunciation display on 2026-12-01: **14 / 14**
+- Remaining Batch 031 entries without a source-checked candidate: **19**
+- Canonical vocabulary values changed by this review: **0**
+- Official project US IPA coverage remains **1,149 / 1,354 (84.86%)** with **205** blank entries. The 14 source rechecks do not change official coverage until a guarded application is accepted.
 
-Both review patches are explicitly marked prepared_not_applied. Every item still needs independent phonetic review before the controlled /phonetic/us field can be changed. No IPA is inferred from spelling, and no existing identity, sense, definition, example, relationship or CEFR value is changed.
+## Rechecked candidates
 
-## Source-checked candidates
-
-| ID | Headword | US IPA | Cambridge evidence |
+| ID | Headword | Cambridge US IPA | Exact source page |
 |---|---|---|---|
 | procure-v | procure | /prəˈkjʊr/ | [Cambridge](https://dictionary.cambridge.org/pronunciation/english/procure) |
 | bookkeeping-n | bookkeeping | /ˈbʊkˌkiː.pɪŋ/ | [Cambridge](https://dictionary.cambridge.org/pronunciation/english/bookkeeping) |
@@ -32,9 +30,25 @@ Both review patches are explicitly marked prepared_not_applied. Every item still
 | stevedore-n | stevedore | /ˈstiː.və.dɔːr/ | [Cambridge](https://dictionary.cambridge.org/pronunciation/english/stevedore) |
 | eyewash-n | eyewash | /ˈaɪ.wɑːʃ/ | [Cambridge](https://dictionary.cambridge.org/pronunciation/english/eyewash) |
 
-## Controlled boundaries
+The Cambridge US display for attrition renders the final schwa-plus-n as a line-separated sequence; the patch stores the normalized syllable form `/əˈtrɪʃ.ən/`. No phoneme was changed in that normalization.
 
-- Patch 001 records the first 10 candidates; patch 002 records the next 4.
-- Allowed canonical path if a later application is approved: /phonetic/us only.
-- No canonical letter file, data/manifest.json, ID, word-family link, definition, Vietnamese meaning, example, CEFR label, learner record or scoring data is modified by this review intake.
-- CI verifies ID/word/POS alignment, Cambridge source URLs, IPA field formatting, unique identities, review-only state and continued blank canonical fields.
+## Guarded application handoff
+
+The consolidated patch is `patches/v2.95.90/batch-003-us-ipa-verified.json`.
+
+- Patch application status: `source_verified_pending_guarded_application`.
+- Base/target data version: `2.95.90 → 2.95.91`.
+- Exactly 14 operations, each restricted to `/phonetic/us` and guarded by `expect: {old: ""}`.
+- Canonical ID, headword and POS are checked against the current manifest.
+- The patch does **not** alter the canonical files, manifest fingerprints, version markers or the official missing-IPA denominator.
+- A dedicated test checks the exact 14-ID/value set, source URLs, canonical identity, blank preconditions and workflow registration.
+
+Do not apply this patch onto v2.95.90 without preparing the complete v2.95.91 version bump, updating all affected manifest Git Blob SHA-1 fingerprints, refreshing the missing-IPA report and running exact-SHA validation. Stop on any non-empty existing `phonetic.us` value or any ID/headword/POS mismatch.
+
+## Source evidence
+
+The page URLs above are the corresponding Cambridge English pronunciation pages, which display separate UK and US transcriptions. The values in this review are taken from the US line. These sources verify the presented transcription, not audio quality or a universal pronunciation across all English accents.
+
+## Remaining Batch 031 queue
+
+19 other Batch 031 headwords still have no exact-headword source-checked US IPA in these patches. They remain blank; no IPA is generated from spelling or related-word pronunciation.

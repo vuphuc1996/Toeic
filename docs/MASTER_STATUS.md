@@ -1,3 +1,11 @@
+## Batch 031 US IPA recheck — 2026-12-01 (14 source values verified; patch not applied)
+
+- Rechecked **14/14** Batch 031 candidates against their exact Cambridge US pronunciation pages; values and source URLs are consolidated in `patches/v2.95.90/batch-003-us-ipa-verified.json`.
+- Added a guarded 14-operation patch with precondition `/phonetic/us == ""`, exact canonical identity checks and a dedicated CI test. Patch status is `source_verified_pending_guarded_application`, target is v2.95.91.
+- Canonical vocabulary files and `data/manifest.json` remain unchanged; Batch 031 fields remain blank, and official US IPA counts remain 1,149/1,354 populated and 205 blank.
+- Before applying: bump all release markers, update SHA-1 fingerprints for every affected letter shard, regenerate current release reports, and pass exact-SHA CI. Do not apply to v2.95.90.
+- Detailed evidence: `docs/reports/US_IPA_SOURCE_REVIEW_BATCHES_v2.95.90.md`.
+
 ## Batch 032 editorial review — 2026-12-01 (read-only triage; candidate only)
 
 - Reviewed all 40 records in `data/vocabulary/batch-032.json`. The batch remains an original editorial draft with `sources: []`; it is **not externally source-verified**.
