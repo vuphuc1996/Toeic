@@ -1,7 +1,7 @@
 # TOEIC Dictionary v2.95.90 — Batch 032 — Source Quality Audit
 
-Date: 2026-12-01  
-Branch: `candidate`  
+Date: 2026-12-01
+Branch: `candidate`
 Parent: `ef12384bfd08e416c496b6cd3f153e5c3d2b94c0`
 
 ## Scope
