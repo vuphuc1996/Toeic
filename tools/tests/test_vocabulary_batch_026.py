@@ -30,6 +30,7 @@ class VocabularyBatch026Tests(unittest.TestCase):
         cls.batch_029 = read_json("data/vocabulary/batch-029.json")
         cls.batch_031 = read_json("data/vocabulary/batch-031.json")
         cls.batch_032 = read_json("data/vocabulary/batch-032.json")
+        cls.batch_032 = read_json("data/vocabulary/batch-032.json")
         cls.cmu_ledger = read_json("tools/vocabulary-batch-026-cmudict-v2.95.72.json")
         cls.patch = read_json("patches/v2.95.72/batch-001-word-family-expansion.json")
         cls.patch_027 = read_json("patches/v2.95.73/batch-001-word-family-reciprocity.json")
@@ -57,7 +58,7 @@ class VocabularyBatch026Tests(unittest.TestCase):
         self.assertEqual(self.manifest["totalWords"], 1354)
         self.assertEqual(self.manifest["previousReleaseTotalWords"], 1314)
         batch_ids = [w["id"] for w in self.batch["words"]]
-        self.assertEqual(self.manifest["releaseAdditionIds"], [w["id"] for w in self.batch_031["words"]])
+        self.assertEqual(self.manifest["releaseAdditionIds"], [w["id"] for w in self.batch_032["words"]])
         self.assertEqual(self.patch["count"], 40)
         self.assertEqual([r["id"] for r in self.patch["records"]], batch_ids)
         profile_1141 = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1141)
