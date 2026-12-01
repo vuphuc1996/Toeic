@@ -9,4 +9,3 @@
 - Safety: no vocabulary or question data JSON changed; IndexedDB v1 and learner records are untouched; no ID, answer, scoring or Mock-eligibility changes; no UI redesign; no backend/Cloudflare.
 - Verification state: predecessor exact-SHA CI passes on 1e935a582ab95a69864f131b35c41e314513485e (run 46413646387, 975 Python tests). New tests are included but await execution on the new candidate SHA. FullSource and device/offline verification are not claimed.
 - Publishing gate: the latest candidate Pages run 46413644630 was a non-preview deployment. Confirm Pages source is exclusively main before updating the candidate branch ref. main remains unchanged.
-

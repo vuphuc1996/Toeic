@@ -35,4 +35,3 @@ No vocabulary/question payload, canonical vocabulary ID/headword, relation, ques
 - FullSource packaging: not generated in this batch.
 - Installed PWA / offline propagation / physical devices: unverified.
 - Production main: untouched and not accepted.
-
