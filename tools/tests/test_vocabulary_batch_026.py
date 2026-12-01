@@ -55,7 +55,7 @@ class VocabularyBatch026Tests(unittest.TestCase):
         for marker_rel in ("index.html", "assets/js/app.js", "sw.js", "docs/versions/CURRENT_VERSION.md"):
             self.assertIn(version, (ROOT / marker_rel).read_text(encoding="utf-8"), marker_rel)
         self.assertEqual(self.manifest["totalWords"], 1354)
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1281)
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1314)
         self.assertEqual(self.manifest["previousReleaseTotalWords"], 1281)
         batch_ids = [w["id"] for w in self.batch["words"]]
         self.assertEqual(self.manifest["releaseAdditionIds"], [w["id"] for w in self.batch_031["words"]])
