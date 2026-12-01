@@ -240,6 +240,9 @@ class FriendlyStudyUiTests(unittest.TestCase):
         footer = design.split(".learning-card-footer small,", 1)[1].split(".learning-card-footer .secondary-button", 1)[0]
         self.assertNotIn("-webkit-line-clamp", footer)
         self.assertNotIn("overflow: hidden", footer)
+        self.assertEqual(PROFILE["cssVariables"]["--ds-shadow-current-group"],
+                         "0 0 0 2px color-mix(in srgb, var(--ds-color-brand) 12%, transparent)")
+        self.assertIn(".mock-question-group.is-current-group { border-color: var(--ds-color-brand); box-shadow: var(--ds-shadow-current-group); }", design)
         for token in ("var(--ds-color-border)", "var(--ds-radius-panel)", "var(--ds-color-surface)",
                       "var(--ds-font-body)", "var(--ds-color-muted)", "var(--ds-color-success)",
                       "var(--ds-color-danger)", "var(--ds-color-brand)"):

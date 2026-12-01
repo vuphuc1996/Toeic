@@ -113,7 +113,8 @@
     "--ds-color-skill-listening-bg": "#CFF1E2",
     "--ds-color-skill-listening-ink": "#0F5C41",
     "--ds-color-skill-listening-bar": "#5CCB9B",
-    "--ds-color-focus": "#1B4F85"
+    "--ds-color-focus": "#1B4F85",
+    "--ds-shadow-current-group": "0 0 0 2px color-mix(in srgb, var(--ds-color-brand) 12%, transparent)"
   },
   "breakpoints": {
     "phoneMaxPx": 640,

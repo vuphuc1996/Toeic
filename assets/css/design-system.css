@@ -523,6 +523,7 @@ img, svg, video, canvas { max-width: 100%; }
   --ds-color-skill-listening-ink: #0F5C41;
   --ds-color-skill-listening-bar: #5CCB9B;
   --ds-color-focus: #1B4F85;
+  --ds-shadow-current-group: 0 0 0 2px color-mix(in srgb, var(--ds-color-brand) 12%, transparent);
 }
 /* DESIGN_PROFILE_TOKENS:END */
 
@@ -1916,7 +1917,7 @@ body :where(.mock-exam-brand strong, .mock-exam-timer span,
 .flash-quiz-review-row p { margin: 7px 0 0; font-size: var(--ds-font-support); line-height: 1.5; overflow-wrap: anywhere; }
 .flash-quiz-review-row.is-correct { border-left: 4px solid var(--ds-color-success); }
 .flash-quiz-review-row.is-wrong { border-left: 4px solid var(--ds-color-danger); }
-.mock-question-group.is-current-group { border-color: var(--ds-color-brand); box-shadow: 0 0 0 2px color-mix(in srgb, var(--ds-color-brand) 12%, transparent); }
+.mock-question-group.is-current-group { border-color: var(--ds-color-brand); box-shadow: var(--ds-shadow-current-group); }
 .mock-question-card.is-current { scroll-margin-block: 115px; }
 @media (max-width: 560px) {
   .assessment-result-stats { gap: 7px; }
