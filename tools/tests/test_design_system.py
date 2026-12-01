@@ -74,7 +74,7 @@ class DesignSystemTests(unittest.TestCase):
     def test_legacy_metadata_uses_the_shared_caption_role(self):
         self.assertIn("Content floor: important text never inherits a legacy micro-size", CSS)
         self.assertIn("font-size: max(var(--ds-font-caption), 1em) !important", CSS)
-        self.assertRegex(CSS, r"\.mobile-bottom-nav button small\s*\{\s*font-size: var\(--ds-font-caption\);")
+        self.assertRegex(CSS, r"\.mobile-bottom-nav button small\s*\{\s*font-size: var\(--ds-font-nav-caption\);")
         self.assertNotRegex(CSS, r"\.mobile-bottom-nav button small\s*\{[^}]*!important")
 
     def test_compact_buttons_use_the_canonical_button_role(self):
