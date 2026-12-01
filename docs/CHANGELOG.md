@@ -1,3 +1,9 @@
+## Candidate documentation — Batch 032 source evidence matrix (2026-12-01; read-only)
+
+- Added a 40-headword source matrix distinguishing dictionary evidence, official jurisdiction-specific references and unresolved editorial/sense issues.
+- Highlighted the accounts-payable example/sense mismatch, cash-advance banking-vs-travel-advance collision, air-freight spelling variant and policy-sensitive terms.
+- No canonical vocabulary or runtime code changed.
+
 ## Candidate data integrity repair — v2.95.90 Batch 032 append-only shard order (2026-12-01; no runtime version bump)
 
 - Found that Batch 032 insertion had reordered existing entries in 16 letter shards; prior record fields were unchanged, but the historical composite-hash guard correctly rejected the order change.

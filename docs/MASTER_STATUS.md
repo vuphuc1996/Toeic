@@ -1,3 +1,10 @@
+## Batch 032 source evidence matrix — 2026-12-01 (40 references located; editorial approval pending)
+
+- Added a 40-headword source evidence matrix with dictionary/official-reference URLs, jurisdiction caveats and sense-alignment findings: `docs/reports/VOCABULARY_BATCH_032_SOURCE_EVIDENCE_v2.95.90.md`.
+- Two high-priority sense checks: `accounts-payable-n` has a department-sense example but an amount-sense definition; `cash-advance-n` uses an employer travel-advance example while Cambridge records banking/credit-card senses. These are review issues, not silent canonical edits.
+- Batch 032 source metadata remains `sources: []` until each record receives exact, reviewed provenance. The matrix does not approve all definitions, translations, examples, collocations or CEFR estimates.
+- No canonical word record, IPA field, question bank, scoring, Mock eligibility or learner storage was changed by this documentation task.
+
 ## Batch 032 append-only shard integrity repair — 2026-12-01 (historical CI remediation; release acceptance pending)
 
 - Root cause found for Validate run 46601097106: Batch 032 records were inserted into sorted positions in 16 letter shards, changing the order of pre-existing records. The old record fields remained identical, but the reorder broke the historical composite-hash regression in `test_related_glossary_batch_036.py`.
