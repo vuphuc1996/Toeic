@@ -1,3 +1,12 @@
+## Batch 032 editorial review — 2026-12-01 (read-only triage; candidate only)
+
+- Reviewed all 40 records in `data/vocabulary/batch-032.json`. The batch remains an original editorial draft with `sources: []`; it is **not externally source-verified**.
+- Read-only review flagged 12 specialist/policy records for jurisdiction-aware terminology review and several definition/usage refinements. Detailed per-record queue: `docs/reports/VOCABULARY_BATCH_032_EDITORIAL_REVIEW_v2.95.90.md`.
+- All 40 Batch 032 US IPA fields remain deliberately blank. No IPA was inferred or applied.
+- The 14 Batch 031 Cambridge-linked IPA candidates remain `prepared_not_applied`; this review does not approve their canonical application.
+- No canonical data, manifest, question bank, scoring, Mock eligibility, IndexedDB v1 or learner data was modified by this editorial-review intake. No UI, backend or Cloudflare work. `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`.
+- This is documentation-only triage; it does not claim a new exact-SHA test run, Pages deployment, FullSource package, or release acceptance.
+
 ## Candidate release — v2.95.90 (2026-12-01; Batch 032 source update; exact-SHA CI/Pages pending; main unchanged)
 
 - Batch 032 parent HEAD: `ef12384bfd08e416c496b6cd3f153e5c3d2b94c0` (`candidate`). One source tree prepared for the 40-word addition; the branch update is protected by an expected-SHA lease.
