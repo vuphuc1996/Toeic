@@ -25,26 +25,28 @@ An offline-first, TOEIC-focused English vocabulary and practice PWA. The project
 
 | Item | Current state |
 | --- | --- |
-| Application version | **v2.95.88** |
+| Application version | **v2.95.89** |
 | Development branch | `candidate` |
-| Starting candidate baseline HEAD | `98a26cacf67be75f28b424dc4756f097b0928c7a` |
+| Candidate baseline HEAD (v2.95.88 start) | `98a26cacf67be75f28b424dc4756f097b0928c7a` |
 | Latest CI-validated predecessor SHA (`v2.95.87`) | `9a469e8b35fe50aac8c23a41640fb7d2741cd095` |
-| GitHub Actions Validate (`v2.95.87` predecessor) | **SUCCESS** — [run 46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) (934 Python tests PASS; `v2.95.88` CI run pending push) |
-| GitHub Pages deployment (`v2.95.87` predecessor) | **DEPLOYED (candidate)** — [run 46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) to `https://vuphuc1996.github.io/Toeic/` (`v2.95.88` pending push) |
+| GitHub Actions Validate (`v2.95.87` historical predecessor) | **SUCCESS** — [run 46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) (934 Python tests PASS) |
+| Latest v2.95.89 Validate attempt | **FAILED — documentation sync only** — [run 46565696203](https://github.com/vuphuc1996/Toeic/actions/runs/46565696203), corrected docs are being re-tested |
+| GitHub Pages deployment (`v2.95.87` historical predecessor) | **DEPLOYED (candidate)** — [run 46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) |
+| v2.95.89 candidate Pages deployment | **SUCCESS** — [run 46565694644](https://github.com/vuphuc1996/Toeic/actions/runs/46565694644) to `https://vuphuc1996.github.io/Toeic/` |
 | Production promotion | **Not accepted** — `main` remains protected at `256ca21461e78a7685bed773ddd622a64050e33a` |
 
-The **v2.95.88** candidate release completes the Friendly Study responsive/visual audit across 15 viewports/zoom/font-scale combinations (`288/288` surface checks, 0 errors), adds Vocabulary Batch 031 (**33** verified headwords; canonical inventory **1,281 → 1,314** with blank US IPA and `1,149` populated = `87.44%`), remediates confirmed P1 `prospect-n` (`P1: 9 → 8`, `flaggedWords: 85 → 84`), and adds the **30**-lesson Guided Learning Pathway Stage `B1`–`C1` (`data/learning-path/b1-c1.json` loaded alongside the untouched `23`-lesson Pre-A1/A1/A2 bank → **6/6 stages represented**). Listening approved Mock pool stays **102** (reserve **196**, raw inventory **311**); Reading approved stays **200** (Part 7 reserve **87**, Separate Part 5 review-only **80**).
+The **v2.95.88** predecessor release completes the Friendly Study responsive/visual audit across 15 viewports/zoom/font-scale combinations (`288/288` surface checks, 0 errors), adds Vocabulary Batch 031 (**33** verified headwords; canonical inventory **1,281 → 1,314** with blank US IPA and `1,149` populated = `87.44%`), remediates confirmed P1 `prospect-n` (`P1: 9 → 8`, `flaggedWords: 85 → 84`), and adds the **30**-lesson Guided Learning Pathway Stage `B1`–`C1` (`data/learning-path/b1-c1.json` loaded alongside the untouched `23`-lesson Pre-A1/A1/A2 bank → **6/6 stages represented**). Listening approved Mock pool stays **102** (reserve **196**, raw inventory **311**); Reading approved stays **200** (Part 7 reserve **87**, Separate Part 5 review-only **80**).
 
-The provisional weighted curriculum-build index is **84.88%**. This is a content/instrumentation build indicator, not learner mastery, an estimated TOEIC score, or a claim that the entire product is complete.
+The provisional weighted curriculum-build index remains **84.88%**. This is a content/instrumentation build indicator, not learner mastery, an estimated TOEIC score, or a claim that the entire product is complete.
 
 ## Acceptance gates (strictly separated)
 
 | Gate | Status | Basis |
 | --- | --- | --- |
-| Source Release Accepted (`v2.95.88`) | **LOCAL VERIFIED** | Headless Playwright responsive QA (`288/288`), Python/Node test suites (`cmudict` offline test skipped/CI-bound), data/schema integrity & release synchronization pass |
-| FullSource Package Accepted (`v2.95.88`) | **VERIFIED ON REPLAY** | `TOEIC_Dictionary_v2.95.88_FullSource.zip` clean `git archive` build & extracted replay checks |
-| Candidate CI Verified (`v2.95.88`) | **PENDING** | Latest hosted CI PASS is `v2.95.87` on `9a469e8b35fe50aac8c23a41640fb7d2741cd095` via [run 46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) |
-| Pages Deployment Verified (`v2.95.88`) | **PENDING** | Latest hosted Pages deploy is `v2.95.87` via [run 46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) to `https://vuphuc1996.github.io/Toeic/` |
+| Source Release Accepted (`v2.95.89`) | **PENDING RE-TEST** | Candidate startup fix and runtime data-integrity batch; exact-SHA Validate is being re-run after documentation-sync corrections |
+| FullSource Package Accepted (`v2.95.89`) | **NOT GENERATED** | This batch prioritizes startup recovery and data synchronization; no package acceptance is claimed |
+| Candidate CI Verified (`v2.95.89`) | **PENDING RE-TEST** | Latest exact-SHA attempt [46565696203](https://github.com/vuphuc1996/Toeic/actions/runs/46565696203) found three release-documentation sync assertions; fixes are being re-tested |
+| Pages Deployment Verified (`v2.95.89`) | **PASS** | Candidate Pages run [46565694644](https://github.com/vuphuc1996/Toeic/actions/runs/46565694644) succeeded on candidate source SHA `8084e3e590bfae7496daa5a53872668344265251` |
 | Installed-PWA / Offline Verified | **UNVERIFIED** | Physical smartphone/tablet hardware & live service-worker cache propagation remain unverified |
 | Production Deployment Accepted (`main`) | **NOT ACCEPTED** | `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`; production promotion requires explicit owner authorization |
 

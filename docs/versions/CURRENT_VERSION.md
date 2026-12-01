@@ -1,11 +1,12 @@
 # Current Version — TOEIC Dictionary v2.95.89
 
 - Current source: **v2.95.89** — exact Git Blob SHA-1 verification for all 44 runtime JSON assets; mixed-release startup recovery and Service Worker cache revision hardening. No vocabulary, question, scoring, or learner-storage data changed.
-- Latest CI-validated predecessor: `1e935a582ab95a69864f131b35c41e314513485e` (`candidate`, Validate run 46413646387; 975 Python tests PASS)
+- Validated application source SHA: `9a469e8b35fe50aac8c23a41640fb7d2741cd095` (`candidate`, v2.95.87 historical baseline; Validate run 46348913430 and Pages run 46348913087)
 - Candidate tooling baseline HEAD: `98a26cacf67be75f28b424dc4756f097b0928c7a` (`candidate`, starting point for `v2.95.88`)
+- Latest v2.95.88 CI predecessor (not evidence for v2.95.89): `1e935a582ab95a69864f131b35c41e314513485e` — Validate run 46413646387 PASS, 975 Python tests.
 - Target development branch: `candidate`
 - Protected production branch: `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`
-- Release package: `TOEIC_Dictionary_v2.95.89_FullSource.zip`.
+- FullSource package: **NOT GENERATED** for this synchronization/startup-recovery batch.
 - Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.89.md`.
 - Change manifest: `reports/CHANGE_MANIFEST_v2.95.89.md`
 - Command log: no separate index is published for this snapshot; see the change manifest.
@@ -17,11 +18,11 @@
 
 ## Acceptance gates (strictly separated)
 
-1. **Source Release Accepted (v2.95.89):** **PENDING** until the prepared candidate commit is attached to candidate and the exact-SHA Validate workflow passes.
+1. **Source Release Accepted (`v2.95.89`):** **PENDING** until the latest candidate SHA passes its exact-SHA Validate workflow.
 2. **FullSource Package Accepted (v2.95.89):** **NOT GENERATED** in this synchronization-fix batch.
-3. **Candidate CI Verified (v2.95.89):** **PENDING**. Predecessor v2.95.88 Validate run 46413646387 passed on 1e935a582ab95a69864f131b35c41e314513485e (975 Python tests); it does not validate this new batch.
-4. **Pages Deployment Verified (v2.95.89):** **BLOCKED pending publishing-source isolation**. Predecessor Pages run 46413644630 completed on candidate as a non-preview deployment. Confirm repository Pages publishes exclusively from main before moving the candidate ref.
-*Governance Note:* No candidate ref update is performed while Pages publishing-source isolation is unverified; main stays unchanged.
+3. **Candidate CI Verified (`v2.95.89`):** **PENDING RE-TEST**. Validate run [46565696203](https://github.com/vuphuc1996/Toeic/actions/runs/46565696203) on candidate SHA `8084e3e590bfae7496daa5a53872668344265251` failed three release-documentation synchronization assertions; the full Python discovery step was skipped. The current documentation correction restores the contract without weakening tests.
+4. **Pages Deployment Verified (`v2.95.89`):** **PASS for candidate source SHA `8084e3e590bfae7496daa5a53872668344265251`** — GitHub Pages run [46565694644](https://github.com/vuphuc1996/Toeic/actions/runs/46565694644) completed successfully. The documentation-only follow-up will trigger a fresh run.
+*Governance Note:* `candidate` is the active development/QA branch. `main` remains the production comparison baseline and is unchanged.
 5. **Installed-PWA / Offline Verified:** **UNVERIFIED** (physical mobile/tablet hardware and live service-worker cache propagation remain unverified).
 6. **Production Deployment Accepted on `main`:** **NOT ACCEPTED** (`main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`; production promotion requires explicit owner authorization).
 

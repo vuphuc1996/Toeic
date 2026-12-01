@@ -2,7 +2,7 @@
 
 ## Review status
 
-Prepared candidate batch; not yet branch-published or release-accepted. Base candidate SHA: 1e935a582ab95a69864f131b35c41e314513485e. This report distinguishes source review from CI, Pages deployment and physical-device acceptance.
+Candidate batch is committed on the active `candidate` branch; release acceptance remains pending exact-SHA Validate re-test. Base candidate SHA: 1e935a582ab95a69864f131b35c41e314513485e. This report distinguishes source review from CI, Pages deployment and physical-device acceptance.
 
 ## Finding addressed
 

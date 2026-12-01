@@ -1,8 +1,8 @@
-## Candidate release — v2.95.89 (2026-12-01; prepared, awaiting safe candidate-ref update)
+## Candidate release — v2.95.89 (2026-12-01; active on candidate; documentation-sync re-test required)
 
-- Candidate base HEAD: 1e935a582ab95a69864f131b35c41e314513485e (candidate, v2.95.88). Previous candidate Validate run 46413646387 passed with 975 Python tests; Pages run 46413644630 completed for this SHA but was a non-preview deployment.
+- Candidate batch base: 1e935a582ab95a69864f131b35c41e314513485e (v2.95.88). Candidate source commit `8084e3e590bfae7496daa5a53872668344265251` passed GitHub Pages build/deployment [run 46565694644](https://github.com/vuphuc1996/Toeic/actions/runs/46565694644); Validate [run 46565696203](https://github.com/vuphuc1996/Toeic/actions/runs/46565696203) failed three documentation-sync assertions, so the corrected docs in this follow-up require a fresh exact-SHA Validate run.
 - Startup restore failure fix: `refreshPracticeModeAvailability()` now uses `$$()` for all practice-mode tile collections, preventing `tiles is not iterable` and the related `.some()` call failure when restoring progress/settings. No local values are deleted or rewritten.
-- Deployment isolation gate: the last candidate push triggered a public Pages deployment (preview: false). The repository Pages publishing source must be independently confirmed as main before moving the candidate ref. No main changes or promotion are included.
+- Branch policy: `candidate` is the active development, bug-fix and QA branch. The Pages workflow has deployed the current candidate source; production promotion to `main` remains a separate, explicit acceptance gate. `main` is unchanged.
 - Synchronization fix: add a manifest Git Blob SHA-1 fingerprint for exactly 44 required runtime JSON assets (manifest excluded from self-hash), verify response bytes before JSON parsing, and bypass the Service Worker cache once on mismatch. Fail closed with a specific asset path if fresh bytes still do not match.
 - Regression coverage: test exact SHA coverage of all required data JSON assets, calculate each fingerprint from local raw bytes, prove same-length payload mutation changes the fingerprint, and verify runtime loader enforcement.
 - Release/cache coherence: bump app/manifest/Service Worker/package/docs version to v2.95.89 and Service Worker UI cache revision to friendly-study-v4.
@@ -17,7 +17,7 @@
 - Runtime data integrity: 44/44 JSON payload files referenced in Service Worker REQUIRED are listed in the manifest and validated against their exact Git Blob SHA-1 before parsing. The manifest itself is checked by release version because it cannot safely self-hash.
 - Mixed-release recovery: a fingerprint mismatch forces one cache-bypassing network fetch; a second mismatch stops initialization and identifies the exact file rather than silently using stale data.
 - Data/learner safety: no vocabulary or learning-question payload changed. IndexedDB v1 storage, canonical IDs, choice IDs, answer keys, scoring, reserve/Mock eligibility and the 84.88% provisional curriculum-build index are unchanged.
-- Acceptance gates: source release and exact-SHA CI are pending until this prepared commit is attached to candidate; FullSource is not generated; Pages publishing-source isolation is a required precondition; physical installed-PWA/offline verification remains unverified; main remains not accepted.
+- Acceptance gates: source release and candidate CI remain pending a fresh exact-SHA validation after documentation corrections; FullSource is not generated; candidate Pages build/deployment passed on the source SHA above; physical installed-PWA/offline verification remains unverified; `main` remains not accepted.
 
 ## Previous candidate baseline — v2.95.88 (2026-11-30)
 
