@@ -1,4 +1,4 @@
-"""Word Family reciprocal-link and self-reference remediation tests across historical v2.95.73 and current v2.95.76."""
+"""Word Family regression tests for historical v2.95.73 and pre-Batch-032 v2.95.88 snapshots."""
 from __future__ import annotations
 import copy
 import importlib.util
@@ -54,6 +54,7 @@ class VocabularyBatch027Tests(unittest.TestCase):
         cls.batch_028 = json.loads((ROOT / "data/vocabulary/batch-028.json").read_text(encoding="utf-8"))
         cls.batch_029 = json.loads((ROOT / "data/vocabulary/batch-029.json").read_text(encoding="utf-8"))
         cls.batch_031 = json.loads((ROOT / "data/vocabulary/batch-031.json").read_text(encoding="utf-8"))
+        cls.batch_032 = json.loads((ROOT / "data/vocabulary/batch-032.json").read_text(encoding="utf-8"))
 
     def _build_v29573_snapshot(self):
         documents = copy.deepcopy(self.documents)
@@ -98,7 +99,8 @@ class VocabularyBatch027Tests(unittest.TestCase):
         version = self.manifest["version"]
         for marker_rel in ("index.html", "assets/js/app.js", "sw.js", "docs/versions/CURRENT_VERSION.md"):
             self.assertIn(version, (ROOT / marker_rel).read_text(encoding="utf-8"), marker_rel)
-        self.assertEqual(self.manifest["totalWords"], 1314)
+        self.assertEqual(self.manifest["totalWords"], 1354)
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1314)
         self.assertEqual(self.patch["baseDataVersion"], "2.95.72")
         self.assertEqual(self.patch["targetDataVersion"], "2.95.73")
         self.assertEqual(self.patch["canonicalHeadwordCount"], 1181)
@@ -134,7 +136,7 @@ class VocabularyBatch027Tests(unittest.TestCase):
                     self.assertFalse(any(row.get("word", "").casefold() == owner_word
                                          for row in owner.get("word_family", [])))
 
-    def test_current_v29576_accessible_to_access_uses_verb_sense_and_zero_structural_defects(self):
+    def test_pre_batch032_accessible_to_access_snapshot_has_expected_graph_metrics(self):
         accessible = self.records["accessible"]
         access = self.records["access"]
         access_links = [row for row in accessible.get("word_family", [])
@@ -146,7 +148,17 @@ class VocabularyBatch027Tests(unittest.TestCase):
         self.assertTrue(verb_senses)
         self.assertIn("truy cập; tiếp cận", [s.get("meaning_vi") for s in verb_senses])
 
-        report = AUDIT.load_source(ROOT)
+        # Rebuild the exact pre-Batch-032 snapshot rather than treating its 1,314
+        # historical headwords as the current inventory after Batch 032.
+        batch_032_ids = {row["id"] for row in self.batch_032["words"]}
+        historical_documents = [
+            (path.name, {
+                **document,
+                "words": [row for row in document["words"] if row["id"] not in batch_032_ids],
+            })
+            for path, document in self.documents.items()
+        ]
+        report = AUDIT.audit_data(historical_documents)
         self.assertEqual(report["headwords"], 1314)
         self.assertEqual(report["headwords_with_family"], 331)
         self.assertEqual(report["link_count"], 428)
