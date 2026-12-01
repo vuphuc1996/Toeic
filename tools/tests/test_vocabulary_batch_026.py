@@ -29,6 +29,7 @@ class VocabularyBatch026Tests(unittest.TestCase):
         cls.batch_028 = read_json("data/vocabulary/batch-028.json")
         cls.batch_029 = read_json("data/vocabulary/batch-029.json")
         cls.batch_031 = read_json("data/vocabulary/batch-031.json")
+        cls.batch_032 = read_json("data/vocabulary/batch-032.json")
         cls.cmu_ledger = read_json("tools/vocabulary-batch-026-cmudict-v2.95.72.json")
         cls.patch = read_json("patches/v2.95.72/batch-001-word-family-expansion.json")
         cls.patch_027 = read_json("patches/v2.95.73/batch-001-word-family-reciprocity.json")
@@ -53,7 +54,8 @@ class VocabularyBatch026Tests(unittest.TestCase):
         version = self.manifest["version"]
         for marker_rel in ("index.html", "assets/js/app.js", "sw.js", "docs/versions/CURRENT_VERSION.md"):
             self.assertIn(version, (ROOT / marker_rel).read_text(encoding="utf-8"), marker_rel)
-        self.assertEqual(self.manifest["totalWords"], 1314)
+        self.assertEqual(self.manifest["totalWords"], 1354)
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1281)
         self.assertEqual(self.manifest["previousReleaseTotalWords"], 1281)
         batch_ids = [w["id"] for w in self.batch["words"]]
         self.assertEqual(self.manifest["releaseAdditionIds"], [w["id"] for w in self.batch_031["words"]])
@@ -96,6 +98,7 @@ class VocabularyBatch026Tests(unittest.TestCase):
         later_ids = {row["id"] for row in read_json("data/vocabulary/batch-028.json")["words"]}
         later_ids.update(row["id"] for row in read_json("data/vocabulary/batch-029.json")["words"])
         later_ids.update(row["id"] for row in read_json("data/vocabulary/batch-031.json")["words"])
+        later_ids.update(row["id"] for row in self.batch_032["words"])
         for document in documents.values():
             document["words"] = [row for row in document["words"] if row["id"] not in later_ids]
         restored = reverse_batch_027_word_family(documents, ROOT)
