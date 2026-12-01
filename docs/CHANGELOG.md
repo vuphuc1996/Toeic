@@ -1,3 +1,10 @@
+## Candidate data review — v2.95.90 preparation: Batch 031 US IPA evidence (2026-12-01; review-only, not a runtime release)
+
+- Recorded 14/33 Batch 031 US IPA candidates with exact-headword Cambridge US pronunciation URLs across the two v2.95.90 review patches.
+- Kept every candidate in prepared_not_applied state pending independent phonetic review. No canonical vocabulary shard, manifest fingerprint, application version, learner record, question bank, answer key, score or Mock eligibility changed.
+- Added a dedicated regression test and CI registration to guard ID/word/POS alignment, source URL shape, IPA format, uniqueness and unchanged blank canonical fields.
+- Current missing US IPA remains 165 and coverage remains 1,149/1,314 (87.44%) until approved canonical application.
+
 ## v2.95.89 — Exact Runtime Data Integrity & Mixed-Release Startup Recovery (2026-12-01)
 
 - Startup restore failure (assets/js/app.js): fixed `tiles is not iterable` by using the `$()` collection selector for both practice-mode tile iteration and the additional-mode `.some()` query. The stored progress/settings values and IndexedDB remain untouched.

@@ -453,6 +453,8 @@ jobs:
         run: python tools/build-vocabulary-quality-dashboard.py --summary-json
       - name: Unit tests — US IPA backfill batch 030 (v2.95.87)
         run: python -m unittest discover -s tools/tests -p 'test_ipa_backfill_v29587.py' -v
+      - name: Unit tests — Batch 031 source-checked US IPA review (review-only)
+        run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29590.py' -v
       - name: Unit tests — read-only vocabulary editorial quality audit
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_editorial_quality.py' -v
       - name: Vocabulary editorial quality audit summary (read-only)

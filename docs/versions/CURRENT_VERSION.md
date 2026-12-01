@@ -1,7 +1,8 @@
 # Current Version — TOEIC Dictionary v2.95.89
 
 - Current source: **v2.95.89** — exact Git Blob SHA-1 verification for all 44 runtime JSON assets; mixed-release startup recovery and Service Worker cache revision hardening. No vocabulary, question, scoring, or learner-storage data changed.
-- Validated application source SHA: `9a469e8b35fe50aac8c23a41640fb7d2741cd095` (`candidate`, v2.95.87 historical baseline; Validate run 46348913430 and Pages run 46348913087)
+- Historical v2.95.87 validated application SHA: `9a469e8b35fe50aac8c23a41640fb7d2741cd095` (Validate run 46348913430 and Pages run 46348913087)
+- Latest exact-SHA Validate: `431a469b834ea98e9cecc650221bdfce26921b95` (`candidate`, run 46574298347, **980/980 tests PASS**)
 - Candidate tooling baseline HEAD: `98a26cacf67be75f28b424dc4756f097b0928c7a` (`candidate`, starting point for `v2.95.88`)
 - Latest v2.95.88 CI predecessor (not evidence for v2.95.89): `1e935a582ab95a69864f131b35c41e314513485e` — Validate run 46413646387 PASS, 975 Python tests.
 - Target development branch: `candidate`
@@ -18,13 +19,15 @@
 
 ## Acceptance gates (strictly separated)
 
-1. **Source Release Accepted (`v2.95.89`):** **PENDING** until the latest candidate SHA passes its exact-SHA Validate workflow.
+1. **Source Release Accepted (`v2.95.89`):** **PASS** — exact-SHA Validate run 46574298347 completed successfully with 980/980 tests on candidate SHA `431a469b834ea98e9cecc650221bdfce26921b95`.
 2. **FullSource Package Accepted (v2.95.89):** **NOT GENERATED** in this synchronization-fix batch.
 3. **Candidate CI Verified (`v2.95.89`):** **PENDING RE-TEST**. Validate run [46566405403](https://github.com/vuphuc1996/Toeic/actions/runs/46566405403) on candidate SHA `ff80c02fbb08cfa27cdc2b674298353f52a4949b` ran 980 tests (979 PASS, 1 FAIL): a Friendly Study app-info assertion hard-coded v2.95.88. It now derives the expected version from data/manifest.json; a fresh exact-SHA test is pending.
 4. **Pages Deployment Verified (`v2.95.89`):** **PASS** — candidate Pages run [46566404414](https://github.com/vuphuc1996/Toeic/actions/runs/46566404414) completed successfully on SHA `ff80c02fbb08cfa27cdc2b674298353f52a4949b`.
 *Governance Note:* `candidate` is the active development/QA branch. `main` remains the production comparison baseline and is unchanged.
 5. **Installed-PWA / Offline Verified:** **UNVERIFIED** (physical mobile/tablet hardware and live service-worker cache propagation remain unverified).
 6. **Production Deployment Accepted on `main`:** **NOT ACCEPTED** (`main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`; production promotion requires explicit owner authorization).
+
+- **Batch 031 US IPA source review (v2.95.90 preparation):** 14/33 exact-headword Cambridge US pronunciation candidates captured in review-only patches; independent phonetic review remains required; canonical IPA coverage remains 1,149/1,314 and the 165-item missing queue is unchanged.
 
 ## Inventory & protected boundaries
 

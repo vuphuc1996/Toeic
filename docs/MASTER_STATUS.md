@@ -1,6 +1,6 @@
-## Candidate release — v2.95.89 (2026-12-01; active on candidate; documentation-sync re-test required)
+## Candidate release — v2.95.89 (2026-12-01; exact-SHA Validate PASS; main unchanged)
 
-- Candidate batch base: 1e935a582ab95a69864f131b35c41e314513485e (v2.95.88). Candidate source SHA ff80c02fbb08cfa27cdc2b674298353f52a4949b passed Pages run [46566404414](https://github.com/vuphuc1996/Toeic/actions/runs/46566404414). Validate [46566405403](https://github.com/vuphuc1996/Toeic/actions/runs/46566405403) ran 980 tests (979 PASS, 1 FAIL): one app-info assertion hard-coded v2.95.88; the test now reads version from data/manifest.json. Fresh exact-SHA validation pending.
+- Candidate batch base: 1e935a582ab95a69864f131b35c41e314513485e (v2.95.88). Candidate Pages run [46566404414](https://github.com/vuphuc1996/Toeic/actions/runs/46566404414) passed on SHA `ff80c02fbb08cfa27cdc2b674298353f52a4949b`. Corrected exact-SHA Validate run [46574298347](https://github.com/vuphuc1996/Toeic/actions/runs/46574298347) passed **980/980 Python tests** on SHA `431a469b834ea98e9cecc650221bdfce26921b95`.
 - Startup restore failure fix: `refreshPracticeModeAvailability()` now uses `$$()` for all practice-mode tile collections, preventing `tiles is not iterable` and the related `.some()` call failure when restoring progress/settings. No local values are deleted or rewritten.
 - Branch policy: `candidate` is the active development, bug-fix and QA branch. The Pages workflow has deployed the current candidate source; production promotion to `main` remains a separate, explicit acceptance gate. `main` is unchanged.
 - Synchronization fix: add a manifest Git Blob SHA-1 fingerprint for exactly 44 required runtime JSON assets (manifest excluded from self-hash), verify response bytes before JSON parsing, and bypass the Service Worker cache once on mismatch. Fail closed with a specific asset path if fresh bytes still do not match.
@@ -17,7 +17,14 @@
 - Runtime data integrity: 44/44 JSON payload files referenced in Service Worker REQUIRED are listed in the manifest and validated against their exact Git Blob SHA-1 before parsing. The manifest itself is checked by release version because it cannot safely self-hash.
 - Mixed-release recovery: a fingerprint mismatch forces one cache-bypassing network fetch; a second mismatch stops initialization and identifies the exact file rather than silently using stale data.
 - Data/learner safety: no vocabulary or learning-question payload changed. IndexedDB v1 storage, canonical IDs, choice IDs, answer keys, scoring, reserve/Mock eligibility and the 84.88% provisional curriculum-build index are unchanged.
-- Acceptance gates: source release and candidate CI remain pending a fresh exact-SHA validation after documentation corrections; FullSource is not generated; candidate Pages build/deployment passed on the source SHA above; physical installed-PWA/offline verification remains unverified; `main` remains not accepted.
+- Acceptance gates: Source Release Accepted and Candidate CI Verified PASS on exact SHA `431a469b834ea98e9cecc650221bdfce26921b95`; FullSource package is not generated; Pages passed on the earlier runtime-identical SHA `ff80c02fbb08cfa27cdc2b674298353f52a4949b`; physical installed-PWA/offline verification remains unverified; `main` remains not accepted.
+
+## Batch 031 US IPA source review — v2.95.90 preparation (2026-12-01)
+
+- Source-checked **14/33** Batch 031 US IPA candidates against exact-headword Cambridge pronunciation pages; 10 are recorded in patch 001 and 4 in patch 002. All 14 remain `prepared_not_applied` pending independent phonetic review.
+- Canonical vocabulary files and manifest fingerprints are unchanged by this review intake; official coverage remains **1,149/1,314 (87.44%)**, with **165** blank US IPA records in the current review inventory.
+- Added a dedicated regression test and CI registration for ID/word/POS alignment, Cambridge source URLs, IPA field formatting, review-only state and unchanged canonical blank fields.
+- Details: `docs/reports/US_IPA_SOURCE_REVIEW_BATCHES_v2.95.90.md`.
 
 ## Previous candidate baseline — v2.95.88 (2026-11-30)
 
