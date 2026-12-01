@@ -1,7 +1,7 @@
 # Current Version — TOEIC Dictionary v2.95.89
 
 - Current source: **v2.95.89** — exact Git Blob SHA-1 verification for all 44 runtime JSON assets; mixed-release startup recovery and Service Worker cache revision hardening. No vocabulary, question, scoring, or learner-storage data changed.
-- Historical v2.95.87 validated application SHA: `9a469e8b35fe50aac8c23a41640fb7d2741cd095` (Validate run 46348913430 and Pages run 46348913087)
+- Validated application source SHA: `9a469e8b35fe50aac8c23a41640fb7d2741cd095` (historical v2.95.87 baseline; Validate run 46348913430 and Pages run 46348913087)
 - Latest exact-SHA Validate: `431a469b834ea98e9cecc650221bdfce26921b95` (`candidate`, run 46574298347, **980/980 tests PASS**)
 - Candidate tooling baseline HEAD: `98a26cacf67be75f28b424dc4756f097b0928c7a` (`candidate`, starting point for `v2.95.88`)
 - Latest v2.95.88 CI predecessor (not evidence for v2.95.89): `1e935a582ab95a69864f131b35c41e314513485e` — Validate run 46413646387 PASS, 975 Python tests.
