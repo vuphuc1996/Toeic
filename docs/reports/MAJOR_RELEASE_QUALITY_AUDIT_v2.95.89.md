@@ -37,4 +37,3 @@ No vocabulary/question payload, canonical vocabulary ID/headword, relation, ques
 - Production main: untouched and not accepted.
 - Candidate Pages: run [46566404414](https://github.com/vuphuc1996/Toeic/actions/runs/46566404414) passed on SHA `ff80c02fbb08cfa27cdc2b674298353f52a4949b`.
 - Candidate Validate: run [46566405403](https://github.com/vuphuc1996/Toeic/actions/runs/46566405403) ran 980 tests (979 PASS, 1 FAIL). The only failure was a stale v2.95.88 app-info assertion; the test now reads the expected version from `data/manifest.json`. Fresh exact-SHA validation pending.
-
