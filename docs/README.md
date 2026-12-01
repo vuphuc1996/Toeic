@@ -3,7 +3,7 @@
 This documentation describes the current TOEIC-first GitHub Pages candidate. Source changes, local Playwright QA and local release evidence are tracked separately from remote GitHub Actions CI, Pages deployment, installed-PWA behavior and physical-device acceptance.
 
 - Current release: `2.95.89`.
-- Current candidate batch: runtime JSON fingerprint verification (44 assets) and the `tiles is not iterable` startup fix; candidate exact-SHA CI is being re-run after release-documentation synchronization.
+- Current candidate batch: runtime JSON fingerprint verification (44 assets) and the `tiles is not iterable` startup fix; the remaining stale app-info test assertion now reads the version from manifest, pending exact-SHA re-test.
 - Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.89.md`.
 - Current project progress: `reports/PROJECT_PROGRESS_v2.95.88.md` and `reports/PROJECT_PROGRESS_INDEX_v2.95.88.md` — provisional weighted measurable curriculum-build index **84.88%** (`6/6` guided pathway stages represented, **1,314** headwords), not learner mastery or TOEIC score readiness.
 - Current change manifest: `reports/CHANGE_MANIFEST_v2.95.89.md`.
@@ -18,7 +18,7 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 - Current learning-outcome evidence audit: `reports/TOEIC_LEARNING_OUTCOME_EVIDENCE_v2.95.88.md` — **26/27** TOEIC criteria instrumented (`32/33` total) across **1,163** stable question-to-criterion links and **651** unique stable question IDs; `listening-part-1-paraphrase-recognition` stays deliberately uninstrumented (`0` links).
 - Historical candidate v2.95.87 validated application source SHA: `9a469e8b35fe50aac8c23a41640fb7d2741cd095`; GitHub Validate [run 46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) (**934 Python tests PASS**) and GitHub Pages [run 46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) both passed for that predecessor.
 - Candidate v2.95.88 predecessor SHA `1e935a582ab95a69864f131b35c41e314513485e` passed Validate [run 46413646387](https://github.com/vuphuc1996/Toeic/actions/runs/46413646387) (**975 Python tests PASS**).
-- Candidate v2.95.89 Validate [run 46565696203](https://github.com/vuphuc1996/Toeic/actions/runs/46565696203) failed the documentation-sync test group (three assertions); runtime/release-shell/responsive checks before that group passed. Documentation-only corrections are being pushed for a new exact-SHA run. Pages [run 46565694644](https://github.com/vuphuc1996/Toeic/actions/runs/46565694644) succeeded for candidate SHA `8084e3e590bfae7496daa5a53872668344265251`.
+- Candidate v2.95.89 Validate [run 46566405403](https://github.com/vuphuc1996/Toeic/actions/runs/46566405403) ran 980 tests (979 PASS, 1 FAIL); the sole failure was a stale hard-coded v2.95.88 app-info assertion, now changed to read data/manifest.json. Candidate Pages [run 46566404414](https://github.com/vuphuc1996/Toeic/actions/runs/46566404414) succeeded on SHA `ff80c02fbb08cfa27cdc2b674298353f52a4949b`. The latest test-only follow-up needs a fresh exact-SHA run.
 - Current version ledger: `versions/CURRENT_VERSION.md`.
 - Previous version ledger: `versions/PREVIOUS_VERSION.md`.
 - Master project status: `MASTER_STATUS.md`.
@@ -35,4 +35,4 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 
 ## Acceptance boundary
 
-Local source validation, Playwright Chromium responsive visual QA (`288/288` checks), non-`cmudict` Python/Node tests, and FullSource ZIP packaging apply to the **v2.95.88** predecessor. For v2.95.89, GitHub Pages candidate build/deployment [run 46565694644](https://github.com/vuphuc1996/Toeic/actions/runs/46565694644) passed on candidate SHA `8084e3e590bfae7496daa5a53872668344265251`; Validate [run 46565696203](https://github.com/vuphuc1996/Toeic/actions/runs/46565696203) exposed three release-documentation sync failures, now corrected for re-test. Installed-PWA cache propagation and physical-device QA remain unverified. Production promotion to `main` (`256ca21461e78a7685bed773ddd622a64050e33a`) is not accepted.
+Predecessor v2.95.88 has local responsive/visual QA (`288/288` checks) and FullSource replay evidence. For v2.95.89, candidate Pages run 46566404414 passed on SHA ff80c02fbb08cfa27cdc2b674298353f52a4949b; Validate run 46566405403 executed 980 tests (979 PASS, 1 FAIL), the only failure was the stale app-info assertion now updated to read data/manifest.json. The new exact-SHA Validate and Pages runs are pending. Installed-PWA propagation and physical-device QA remain unverified; production promotion to main is not accepted.

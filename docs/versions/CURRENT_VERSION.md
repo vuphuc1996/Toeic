@@ -20,8 +20,8 @@
 
 1. **Source Release Accepted (`v2.95.89`):** **PENDING** until the latest candidate SHA passes its exact-SHA Validate workflow.
 2. **FullSource Package Accepted (v2.95.89):** **NOT GENERATED** in this synchronization-fix batch.
-3. **Candidate CI Verified (`v2.95.89`):** **PENDING RE-TEST**. Validate run [46565696203](https://github.com/vuphuc1996/Toeic/actions/runs/46565696203) on candidate SHA `8084e3e590bfae7496daa5a53872668344265251` failed three release-documentation synchronization assertions; the full Python discovery step was skipped. The current documentation correction restores the contract without weakening tests.
-4. **Pages Deployment Verified (`v2.95.89`):** **PASS for candidate source SHA `8084e3e590bfae7496daa5a53872668344265251`** — GitHub Pages run [46565694644](https://github.com/vuphuc1996/Toeic/actions/runs/46565694644) completed successfully. The documentation-only follow-up will trigger a fresh run.
+3. **Candidate CI Verified (`v2.95.89`):** **PENDING RE-TEST**. Validate run [46566405403](https://github.com/vuphuc1996/Toeic/actions/runs/46566405403) on candidate SHA `ff80c02fbb08cfa27cdc2b674298353f52a4949b` ran 980 tests (979 PASS, 1 FAIL): a Friendly Study app-info assertion hard-coded v2.95.88. It now derives the expected version from data/manifest.json; a fresh exact-SHA test is pending.
+4. **Pages Deployment Verified (`v2.95.89`):** **PASS** — candidate Pages run [46566404414](https://github.com/vuphuc1996/Toeic/actions/runs/46566404414) completed successfully on SHA `ff80c02fbb08cfa27cdc2b674298353f52a4949b`.
 *Governance Note:* `candidate` is the active development/QA branch. `main` remains the production comparison baseline and is unchanged.
 5. **Installed-PWA / Offline Verified:** **UNVERIFIED** (physical mobile/tablet hardware and live service-worker cache propagation remain unverified).
 6. **Production Deployment Accepted on `main`:** **NOT ACCEPTED** (`main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`; production promotion requires explicit owner authorization).

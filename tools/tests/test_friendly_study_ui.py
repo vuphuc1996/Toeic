@@ -129,7 +129,8 @@ class FriendlyStudyUiTests(unittest.TestCase):
 
     def test_app_info_contains_release_identity_and_google_note_avoids_internal_parameter(self):
         info = HTML.split('id="page-settings"', 1)[1]
-        self.assertIn("<strong>TOEIC Dictionary · Phase 5 · 2.95.88 · GitHub-only</strong>", info)
+        version = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))["version"]
+        self.assertIn(f"<strong>TOEIC Dictionary · Phase 5 · {version} · GitHub-only</strong>", info)
         self.assertNotIn('class="sidebar-version">Phase 5', HTML)
         self.assertNotIn("udm=50", HTML)
         self.assertNotIn("Chế độ GitHub-only", HTML)
