@@ -52,7 +52,7 @@
 
 # TOEIC Dictionary — Master Status
 
-**Phiên bản mã nguồn đang kiểm kê:** v2.95.89
+**Phiên bản mã nguồn đang kiểm kê:** v2.95.90
 
 ## Previous release detail — v2.95.89
 

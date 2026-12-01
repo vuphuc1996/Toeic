@@ -1,3 +1,13 @@
+## v2.95.90 — Batch 032 vocabulary data intake and quality remediation (2026-12-01)
+
+- Added 40 TOEIC workplace vocabulary records across 16 canonical letter shards, raising the canonical inventory from 1,314 to 1,354.
+- Restored the exact v2.95.89 record order in all 16 affected shards and appended the 40 new records; append-only regression tests verify every old prefix Git blob SHA-1 and the ordered new suffix.
+- Corrected two validator findings in Batch 032: the `notice-period-n` bilingual example now contains the complete headword, and `import-quota-n` now uses the complete-headword collocation `import quota allocation`.
+- Added a 40-headword source evidence matrix and a human editorial review queue. Batch 032 remains an original editorial draft with `sources: []`; specialist/legal terms, sense boundaries and CEFR estimates still require independent review.
+- US IPA remains 1,149 / 1,354 populated (84.86%) and 205 blank. No IPA is inferred for the 40 Batch 032 records. Fourteen Batch 031 Cambridge US IPA candidates are held in a guarded v2.95.91 patch and remain unapplied.
+- Protected scope: no question banks, question/choice IDs, answer keys, scoring, Mock eligibility, IndexedDB v1, learner records, UI redesign, backend or Cloudflare changes. Production `main` remains unchanged.
+- Release acceptance remains separate: FullSource package, exact-SHA Validate, Pages, physical installed-PWA/offline and production promotion are not implied by this changelog entry.
+
 ## Candidate documentation — Batch 032 source evidence matrix (2026-12-01; read-only)
 
 - Added a 40-headword source matrix distinguishing dictionary evidence, official jurisdiction-specific references and unresolved editorial/sense issues.
