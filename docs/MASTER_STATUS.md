@@ -1,13 +1,34 @@
-## Candidate release — v2.95.88 (2026-11-30)
+## Candidate release — v2.95.89 (2026-12-01; prepared, awaiting safe candidate-ref update)
+
+- Candidate base HEAD: 1e935a582ab95a69864f131b35c41e314513485e (candidate, v2.95.88). Previous candidate Validate run 46413646387 passed with 975 Python tests; Pages run 46413644630 completed for this SHA but was a non-preview deployment.
+- Startup restore failure fix: `refreshPracticeModeAvailability()` now uses `$$()` for all practice-mode tile collections, preventing `tiles is not iterable` and the related `.some()` call failure when restoring progress/settings. No local values are deleted or rewritten.
+- Deployment isolation gate: the last candidate push triggered a public Pages deployment (preview: false). The repository Pages publishing source must be independently confirmed as main before moving the candidate ref. No main changes or promotion are included.
+- Synchronization fix: add a manifest Git Blob SHA-1 fingerprint for exactly 44 required runtime JSON assets (manifest excluded from self-hash), verify response bytes before JSON parsing, and bypass the Service Worker cache once on mismatch. Fail closed with a specific asset path if fresh bytes still do not match.
+- Regression coverage: test exact SHA coverage of all required data JSON assets, calculate each fingerprint from local raw bytes, prove same-length payload mutation changes the fingerprint, and verify runtime loader enforcement.
+- Release/cache coherence: bump app/manifest/Service Worker/package/docs version to v2.95.89 and Service Worker UI cache revision to friendly-study-v4.
+- Protected boundaries: no vocabulary/question payload edits, canonical ID changes, answer-key/scoring changes, Mock eligibility changes, IndexedDB name/version/schema/migrations, UI redesign, or backend/Cloudflare work.
+
+# TOEIC Dictionary — Master Status
+
+**Phiên bản mã nguồn đang kiểm kê:** v2.95.89
+
+## Current release — v2.95.89
+
+- Runtime data integrity: 44/44 JSON payload files referenced in Service Worker REQUIRED are listed in the manifest and validated against their exact Git Blob SHA-1 before parsing. The manifest itself is checked by release version because it cannot safely self-hash.
+- Mixed-release recovery: a fingerprint mismatch forces one cache-bypassing network fetch; a second mismatch stops initialization and identifies the exact file rather than silently using stale data.
+- Data/learner safety: no vocabulary or learning-question payload changed. IndexedDB v1 storage, canonical IDs, choice IDs, answer keys, scoring, reserve/Mock eligibility and the 84.88% provisional curriculum-build index are unchanged.
+- Acceptance gates: source release and exact-SHA CI are pending until this prepared commit is attached to candidate; FullSource is not generated; Pages publishing-source isolation is a required precondition; physical installed-PWA/offline verification remains unverified; main remains not accepted.
+
+## Previous candidate baseline — v2.95.88 (2026-11-30)
 
 - **Starting candidate HEAD:** `98a26cacf67be75f28b424dc4756f097b0928c7a` (`candidate`). Latest CI-validated predecessor SHA (`v2.95.87`): `9a469e8b35fe50aac8c23a41640fb7d2741cd095` (GitHub Validate [run 46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430), Pages [run 46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087)).
 - **Production branch:** `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`.
 
 # TOEIC Dictionary — Master Status
 
-**Phiên bản mã nguồn đang kiểm kê:** v2.95.88
+**Phiên bản mã nguồn tại snapshot cũ:** v2.95.88
 
-## Current release — v2.95.88
+## Previous release — v2.95.88
 
 - **Phase 2 — Friendly Study Responsive & Visual QA (`assets/css/friendly-study.css`):** fixed horizontal overflow, toolbar clipping, and cramped mobile card grids across 15 viewports (`320px–1920px`), 3 zoom levels (`125%/150%/200%`), `large`/`xlarge` font scales, and `834x1194` portrait vs `1194x834` landscape navigation switching (`288/288` Playwright Chromium surface checks, `0` console/page/layout errors). Documented in `reports/RESPONSIVE_VISUAL_QA_v2.95.88.md` with 27 screenshots in `reports/qa_screenshots_v2.95.88/`.
 - **Phase 3 — Vocabulary Batch 031 Intake & P1 Remediation:** added **33** verified headwords in `data/vocabulary/batch-031.json` and letter JSONs (**1,281 → 1,314** headwords; US IPA blank = `1,149 / 1,314 = 87.44%`, `165` missing queued in `reports/MISSING_US_IPA_REVIEW_QUEUE_v2.95.88.md`) and extended `tools/baseline-ids.json` + `1281` migration profile. Remediated confirmed P1 `prospect-n` in `data/vocabulary/P.json` (`P1: 9 → 8`, `flaggedWords: 85 → 84`); `8` automated false positives kept untouched.

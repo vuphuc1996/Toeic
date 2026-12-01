@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2.95.88",
+  "version": "2.95.89",
   "letters": [
     {
       "letter": "A",
@@ -2250,5 +2250,51 @@
         "excess-baggage-n"
       ]
     }
-  ]
+  ],
+  "integrity": {
+    "./data/categories.json": "344f648eff31226df78d36580c39524b3f2d3669",
+    "./data/grammar/lessons.json": "58b421285199069aafe4164391e99069bae08dbb",
+    "./data/learning-path/alphabet-sounds.json": "44005f9ef5a2cc98c9f141c2a5f643f58fe59cab",
+    "./data/learning-path/b1-c1.json": "b0f37b39ea27a448c8c1d3a3a119dbe569bbea44",
+    "./data/learning-path/foundation-listening.json": "255c05f90ac6e4dbfcbd5d11248f6834066daa29",
+    "./data/learning-path/foundation-reading-extended.json": "dbd8fa4a0451e09f12df178292566047cc38b401",
+    "./data/learning-path/foundation-reading.json": "605993570634ab4e8fadc98d67fccfa0ec497f92",
+    "./data/learning-path/objective-criterion-map.json": "51fb8f13d1fc001b28d8562d3529cc36184f1ed0",
+    "./data/learning-path/objective-outcomes.json": "5ac2766cd564929e62f6bdc632610b8c833cf085",
+    "./data/learning-path/objective-resource-map.json": "9d98212efc144264fdb424731ab1a64007db8a45",
+    "./data/learning-path/placement-diagnostic.json": "0d1650a8a7dea20d42d1f6906b8379ebfed3bba3",
+    "./data/learning-path/placement-objective-map.json": "d87b855c1f3fffda0693695acf4af4e09ee6f104",
+    "./data/learning-path/pre-a1-a1.json": "4ed6fb49eed432fe69fbc1cd7bc399eaf1cfd286",
+    "./data/listening/listening-library.json": "6018455362d74dca1119b955065daf10a2127688",
+    "./data/practice/part5-sentence-completion.json": "88a6de0067f15c88b1664545acd072c055eed4a7",
+    "./data/readings/reading-library.json": "d5317015d1b06e3c536a4e831ddb8a474d32d311",
+    "./data/related-terms.json": "e89b8249517bc48725005d5da947b40920adbe89",
+    "./data/robot/robot-library.json": "b37f8ab7beff61f5b3a11a4ac20a58d3c3b36e60",
+    "./data/vocabulary/A.json": "47adf52dec6cba22d5e267c4c0af7adb55db2b78",
+    "./data/vocabulary/B.json": "6beb824e7c47ff85dec3ff7aa93c00ebd8937a38",
+    "./data/vocabulary/C.json": "4adc34ace3c401d0f25a420fc978c7ae0a54be58",
+    "./data/vocabulary/D.json": "e339df7b8e4f86daa613b4efb357828a067deb26",
+    "./data/vocabulary/E.json": "bf3949277d64602a97d04d8c5ce41cc4e1d70f6f",
+    "./data/vocabulary/F.json": "f695d7708a8c97f03d3fc9331608a8b656bc2582",
+    "./data/vocabulary/G.json": "5208819fa5e7ca4524a94c76d61c331b71bf1a68",
+    "./data/vocabulary/H.json": "af1a0b8271aec3a6d1c136a6705b830324ca382b",
+    "./data/vocabulary/I.json": "5f28504e88eaf13270a184e8cc7e481210ba54f7",
+    "./data/vocabulary/J.json": "f48ae1c041aba8431e05ba928ba843c6c8728f0b",
+    "./data/vocabulary/K.json": "547c31d293dbfed2194b931ac1534fc2d5eed340",
+    "./data/vocabulary/L.json": "ac75af60affb95b409672f7cef200d049764fa37",
+    "./data/vocabulary/M.json": "1f9ff873f94571e8d1f5ed8a09417e3651e35531",
+    "./data/vocabulary/N.json": "b1c58f1eeaa6cd1b0f3ba62958b381fb00449ba5",
+    "./data/vocabulary/O.json": "27b7bb8104565803bfc5c1218c43ee909ba63bbf",
+    "./data/vocabulary/P.json": "8bb4ae97d907befa1c089d010125c3ea65845764",
+    "./data/vocabulary/Q.json": "b6032a489f7ec333346f3da2bff7a45ca2d1c642",
+    "./data/vocabulary/R.json": "75183d00ba341074a44471494703e72131726b32",
+    "./data/vocabulary/S.json": "e6e387684ed7e4cf623b44d30f4c1ac6b201a56e",
+    "./data/vocabulary/T.json": "b14460e551fe617384269ae245225317ea98373e",
+    "./data/vocabulary/U.json": "b10abc2498c0ccfdd66ed07820c6a39676165e60",
+    "./data/vocabulary/V.json": "8a65b9ab88d74ec20f4c89b5b7503e5ff97221ab",
+    "./data/vocabulary/W.json": "5603aa22846bf5cfbb84a2dff3de666f78031cf4",
+    "./data/vocabulary/X.json": "8322c0af222bf14ce0344446f9a758ff70f9eb41",
+    "./data/vocabulary/Y.json": "d9514f337a54f699771b305e726b07a83c9a483d",
+    "./data/vocabulary/Z.json": "99b184847e8958db83a7e7aad6903022eae5d00e"
+  }
 }

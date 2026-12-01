@@ -50,7 +50,16 @@ class FriendlyStudyUiTests(unittest.TestCase):
         version = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))["version"]
         self.assertIn(f"friendly-study.css?__release={version}", HTML)
         self.assertIn("./assets/css/friendly-study.css", SW)
-        self.assertIn("friendly-study-v3", SW)
+        self.assertIn("friendly-study-v4", SW)
+
+    def test_practice_mode_collection_selectors_are_iterable(self):
+        start = APP.index("function refreshPracticeModeAvailability()")
+        end = APP.index("\n}", start)
+        function = APP[start:end]
+        self.assertIn("const tiles=" + "$" * 2 + "('#practiceModeGrid [data-practice-mode]')", function)
+        self.assertIn("hasAvailableMore=" + "$" * 2 + "('#practiceMoreModes [data-practice-mode]').some", function)
+        self.assertNotIn("const tiles=" + "$" + "('#practiceModeGrid [data-practice-mode]')", function)
+        self.assertNotIn("hasAvailableMore=" + "$" + "('#practiceMoreModes [data-practice-mode]').some", function)
 
     def test_practice_modes_are_grouped_and_hidden_when_data_is_unavailable(self):
         practice = HTML.split('<section class="page" id="page-practice">', 1)[1].split(

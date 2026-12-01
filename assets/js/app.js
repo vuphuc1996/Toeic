@@ -1,23 +1,23 @@
-import { LocalNotificationProvider } from './notification-provider.js?__release=2.95.88';
-import { buildRobotLearningInsights } from './robot-learning-insights.js?__release=2.95.88';
-import { MOCK_MODES, createMockExam, getExamQuestions, getMockSectionForTime, scoreMockExam, countMockPool, isQuestionMockEligible } from './mock-engine.js?__release=2.95.88';
-import { buildMockScoreReadiness } from './mock-score-readiness.js?__release=2.95.88';
-import { archiveAllPracticeAnswersForRetry, archivePracticeAnswerForRetry, countAttemptedPracticeQuestions, ensurePracticeProgress, getPracticeAttemptCount, getPracticeAttemptHistory, recordPracticeAnswer, summarizePracticeProgress, stagePracticeChoice, getPracticeDraftChoice, getPracticeDraftEntries, isPracticeDraftSetComplete, summarizePracticeDraftSet, commitPracticeDraftSet } from './practice-progress.js?__release=2.95.88';
-import { chooseSentenceCompletionQuestion, validateSentenceCompletionBank } from './sentence-completion.js?__release=2.95.88';
-import { buildObjectiveResourceIndex, buildObjectiveCriterionIndex, ensureObjectiveProgress, recordObjectiveAttempt, recordExplanationRubric, summarizeAllObjectives, summarizeOutcomeCriteria, summarizeCriterionWeaknesses, listDueRecallItems } from './learning-outcome-progress.js?__release=2.95.88';
-import { recordFoundationAttempt, summarizeFoundationLesson, recordFoundationApplicationAttempt, summarizeFoundationApplication, recordFoundationRecallAttempt, listDueFoundationRecallItems, recordFoundationProductionAttempt, recordFoundationProductionRevision, summarizeFoundationOutcomeProgress, summarizeFoundationProductionPortfolio, buildFoundationProductionPortfolioMarkdown } from './foundation-evidence.js?__release=2.95.88';
-import { recordFoundationReadingAttempt, summarizeFoundationReading } from './foundation-reading-evidence.js?__release=2.95.88';
-import { recordFoundationListeningAttempt, summarizeFoundationListening } from './foundation-listening-evidence.js?__release=2.95.88';
-import { recordAlphabetSoundPractice, summarizeAlphabetSoundProgress } from './alphabet-sound-progress.js?__release=2.95.88';
-import { buildMockQuestionSchedule, getMockScheduledQuestion, getMockTransitionLeadIn, getMockQuestionTimeRemaining } from './mock-flow.js?__release=2.95.88';
-import { detectLegacyReleaseAdditionRepair } from './vocabulary-release-integrity.js?__release=2.95.88';
-import { createRobotBuddy } from './robot-buddy.js?__release=2.95.88';
-import { renderAdditionalFlashSenses } from './flashcard-senses.js?__release=2.95.88';
-import { getLearnerFacingRelatedGlossaryDefinition } from './related-glossary-quality.js?__release=2.95.88';
-import { createLearnerBackup, validateLearnerBackup } from './learner-data-backup.js?__release=2.95.88';
+import { LocalNotificationProvider } from './notification-provider.js?__release=2.95.89';
+import { buildRobotLearningInsights } from './robot-learning-insights.js?__release=2.95.89';
+import { MOCK_MODES, createMockExam, getExamQuestions, getMockSectionForTime, scoreMockExam, countMockPool, isQuestionMockEligible } from './mock-engine.js?__release=2.95.89';
+import { buildMockScoreReadiness } from './mock-score-readiness.js?__release=2.95.89';
+import { archiveAllPracticeAnswersForRetry, archivePracticeAnswerForRetry, countAttemptedPracticeQuestions, ensurePracticeProgress, getPracticeAttemptCount, getPracticeAttemptHistory, recordPracticeAnswer, summarizePracticeProgress, stagePracticeChoice, getPracticeDraftChoice, getPracticeDraftEntries, isPracticeDraftSetComplete, summarizePracticeDraftSet, commitPracticeDraftSet } from './practice-progress.js?__release=2.95.89';
+import { chooseSentenceCompletionQuestion, validateSentenceCompletionBank } from './sentence-completion.js?__release=2.95.89';
+import { buildObjectiveResourceIndex, buildObjectiveCriterionIndex, ensureObjectiveProgress, recordObjectiveAttempt, recordExplanationRubric, summarizeAllObjectives, summarizeOutcomeCriteria, summarizeCriterionWeaknesses, listDueRecallItems } from './learning-outcome-progress.js?__release=2.95.89';
+import { recordFoundationAttempt, summarizeFoundationLesson, recordFoundationApplicationAttempt, summarizeFoundationApplication, recordFoundationRecallAttempt, listDueFoundationRecallItems, recordFoundationProductionAttempt, recordFoundationProductionRevision, summarizeFoundationOutcomeProgress, summarizeFoundationProductionPortfolio, buildFoundationProductionPortfolioMarkdown } from './foundation-evidence.js?__release=2.95.89';
+import { recordFoundationReadingAttempt, summarizeFoundationReading } from './foundation-reading-evidence.js?__release=2.95.89';
+import { recordFoundationListeningAttempt, summarizeFoundationListening } from './foundation-listening-evidence.js?__release=2.95.89';
+import { recordAlphabetSoundPractice, summarizeAlphabetSoundProgress } from './alphabet-sound-progress.js?__release=2.95.89';
+import { buildMockQuestionSchedule, getMockScheduledQuestion, getMockTransitionLeadIn, getMockQuestionTimeRemaining } from './mock-flow.js?__release=2.95.89';
+import { detectLegacyReleaseAdditionRepair } from './vocabulary-release-integrity.js?__release=2.95.89';
+import { createRobotBuddy } from './robot-buddy.js?__release=2.95.89';
+import { renderAdditionalFlashSenses } from './flashcard-senses.js?__release=2.95.89';
+import { getLearnerFacingRelatedGlossaryDefinition } from './related-glossary-quality.js?__release=2.95.89';
+import { createLearnerBackup, validateLearnerBackup } from './learner-data-backup.js?__release=2.95.89';
 
 // Keep this release marker synchronized with data/manifest.json and sw.js.
-const APP_RELEASE_VERSION = '2.95.88';
+const APP_RELEASE_VERSION = '2.95.89';
 function releaseDataUrl(path, version = APP_RELEASE_VERSION) {
   const url = new URL(path, document.baseURI);
   url.searchParams.set('__release', version);
@@ -52,20 +52,53 @@ async function fetchReleaseResponseWithRetry(path, version = APP_RELEASE_VERSION
     throw new Error(`Không thể đồng bộ tài nguyên ${path}: lần tải đầu (${initialFailure}), lần tải mới (${error?.message || String(error)}).`);
   }
 }
-async function readReleaseJson(path, response, version = APP_RELEASE_VERSION) {
+async function gitBlobSha1(response) {
+  if (!globalThis.crypto?.subtle) {
+    throw new Error('Trình duyệt không hỗ trợ Web Crypto để xác minh tính toàn vẹn dữ liệu.');
+  }
+  const bytes = new Uint8Array(await response.clone().arrayBuffer());
+  const header = new TextEncoder().encode('blob ' + bytes.byteLength + '\0');
+  const payload = new Uint8Array(header.length + bytes.length);
+  payload.set(header, 0);
+  payload.set(bytes, header.length);
+  const digest = await globalThis.crypto.subtle.digest('SHA-1', payload);
+  return Array.from(new Uint8Array(digest), value => value.toString(16).padStart(2, '0')).join('');
+}
+async function verifyReleaseResponse(path, response, version, manifest) {
+  const expected = manifest?.integrity?.[path];
+  if (!/^[a-f0-9]{40}$/.test(expected || '')) {
+    throw new Error('Manifest thiếu fingerprint SHA-1 hợp lệ cho ' + path + '.');
+  }
+  const actual = await gitBlobSha1(response);
+  if (actual === expected) return response;
+  // Same-version/same-count data can still be stale. Bypass the worker cache once.
+  const fresh = await fetchFreshReleaseResponse(path, version);
+  const freshHash = await gitBlobSha1(fresh);
+  if (freshHash !== expected) {
+    throw new Error('Tệp dữ liệu ' + path + ' vẫn không đồng bộ sau khi tải mới (fingerprint ' +
+      freshHash.slice(0, 12) + '; manifest ' + expected.slice(0, 12) + ').');
+  }
+  return fresh;
+}
+async function readReleaseJson(path, response, version = APP_RELEASE_VERSION, manifest = null) {
+  let verifiedResponse = response;
+  if (manifest) verifiedResponse = await verifyReleaseResponse(path, response, version, manifest);
   try {
-    return await response.json();
+    return await verifiedResponse.json();
   } catch (firstError) {
     let fresh;
     try {
       fresh = await fetchFreshReleaseResponse(path, version);
+      if (manifest) fresh = await verifyReleaseResponse(path, fresh, version, manifest);
     } catch (syncError) {
-      throw new Error(`Không thể đọc ${path}; tải lại sau đồng bộ cũng thất bại: ${syncError?.message || String(syncError)}.`);
+      throw new Error('Không thể đọc ' + path + '; tải mới không vượt qua xác minh dữ liệu: ' +
+        (syncError?.message || String(syncError)) + '.');
     }
     try {
       return await fresh.json();
     } catch (secondError) {
-      throw new Error(`Dữ liệu ${path} vẫn không phải JSON hợp lệ sau khi tải mới: ${secondError?.message || firstError?.message || 'lỗi JSON'}.`);
+      throw new Error('Dữ liệu ' + path + ' vẫn không phải JSON hợp lệ sau khi tải mới: ' +
+        (secondError?.message || firstError?.message || 'lỗi JSON') + '.');
     }
   }
 }
@@ -340,37 +373,37 @@ async function loadData() {
   if(!objectiveOutcomesResponse.ok) throw new Error('Không đọc được khung tiêu chí kết quả học tập.');
   if(!objectiveCriterionMapResponse.ok) throw new Error('Không đọc được bản đồ câu hỏi–tiêu chí kết quả học tập.');
   const [categoryData,grammarData,readingData,listeningData,foundationData,b1c1Data,foundationReadingData,foundationReadingExtendedData,foundationListeningData,alphabetSoundData,placementData,placementMapData,objectiveMapData,objectiveOutcomesData,objectiveCriterionMapData]=await Promise.all([
-    readReleaseJson(manifest.categories,categoryResponse,manifest.version),
-    readReleaseJson('./data/grammar/lessons.json',grammarResponse,manifest.version),
-    readReleaseJson('./data/readings/reading-library.json',readingResponse,manifest.version),
-    readReleaseJson('./data/listening/listening-library.json',listeningResponse,manifest.version),
-    readReleaseJson('./data/learning-path/pre-a1-a1.json',foundationResponse,manifest.version),
-    readReleaseJson('./data/learning-path/b1-c1.json',b1c1Response,manifest.version),
-    readReleaseJson('./data/learning-path/foundation-reading.json',foundationReadingResponse,manifest.version),
-    readReleaseJson('./data/learning-path/foundation-reading-extended.json',foundationReadingExtendedResponse,manifest.version),
-    readReleaseJson('./data/learning-path/foundation-listening.json',foundationListeningResponse,manifest.version),
-    readReleaseJson('./data/learning-path/alphabet-sounds.json',alphabetSoundResponse,manifest.version),
-    readReleaseJson('./data/learning-path/placement-diagnostic.json',placementResponse,manifest.version),
-    readReleaseJson('./data/learning-path/placement-objective-map.json',placementMapResponse,manifest.version),
-    readReleaseJson('./data/learning-path/objective-resource-map.json',objectiveMapResponse,manifest.version),
-    readReleaseJson('./data/learning-path/objective-outcomes.json',objectiveOutcomesResponse,manifest.version),
-    readReleaseJson('./data/learning-path/objective-criterion-map.json',objectiveCriterionMapResponse,manifest.version)
+    readReleaseJson(manifest.categories,categoryResponse,manifest.version,manifest),
+    readReleaseJson('./data/grammar/lessons.json',grammarResponse,manifest.version,manifest),
+    readReleaseJson('./data/readings/reading-library.json',readingResponse,manifest.version,manifest),
+    readReleaseJson('./data/listening/listening-library.json',listeningResponse,manifest.version,manifest),
+    readReleaseJson('./data/learning-path/pre-a1-a1.json',foundationResponse,manifest.version,manifest),
+    readReleaseJson('./data/learning-path/b1-c1.json',b1c1Response,manifest.version,manifest),
+    readReleaseJson('./data/learning-path/foundation-reading.json',foundationReadingResponse,manifest.version,manifest),
+    readReleaseJson('./data/learning-path/foundation-reading-extended.json',foundationReadingExtendedResponse,manifest.version,manifest),
+    readReleaseJson('./data/learning-path/foundation-listening.json',foundationListeningResponse,manifest.version,manifest),
+    readReleaseJson('./data/learning-path/alphabet-sounds.json',alphabetSoundResponse,manifest.version,manifest),
+    readReleaseJson('./data/learning-path/placement-diagnostic.json',placementResponse,manifest.version,manifest),
+    readReleaseJson('./data/learning-path/placement-objective-map.json',placementMapResponse,manifest.version,manifest),
+    readReleaseJson('./data/learning-path/objective-resource-map.json',objectiveMapResponse,manifest.version,manifest),
+    readReleaseJson('./data/learning-path/objective-outcomes.json',objectiveOutcomesResponse,manifest.version,manifest),
+    readReleaseJson('./data/learning-path/objective-criterion-map.json',objectiveCriterionMapResponse,manifest.version,manifest)
   ]);
   const sentenceCompletionResponse=await fetchReleaseJson('./data/practice/part5-sentence-completion.json');
   if(!sentenceCompletionResponse.ok)throw new Error('Không đọc được ngân hàng TOEIC Part 5.');
-  const sentenceCompletionData=await readReleaseJson('./data/practice/part5-sentence-completion.json',sentenceCompletionResponse,manifest.version);
-  if(relatedResponse?.ok){const relatedData=await readReleaseJson('./data/related-terms.json',relatedResponse,manifest.version);state.relatedTerms=new Map((relatedData.terms||[]).map(item=>[normalizedAnswer(item.term),item]));}else{state.relatedTerms=new Map();}
+  const sentenceCompletionData=await readReleaseJson('./data/practice/part5-sentence-completion.json',sentenceCompletionResponse,manifest.version,manifest);
+  if(relatedResponse?.ok){const relatedData=await readReleaseJson('./data/related-terms.json',relatedResponse,manifest.version,manifest);state.relatedTerms=new Map((relatedData.terms||[]).map(item=>[normalizedAnswer(item.term),item]));}else{state.relatedTerms=new Map();}
   const loaded=[];
   for(let i=0;i<letterResponses.length;i++){
     let response=letterResponses[i];
     const entry=manifest.letters[i];
-    let payload=await readReleaseJson(entry.file,response,manifest.version);
+    let payload=await readReleaseJson(entry.file,response,manifest.version,manifest);
     const isSyncedLetter=data=>Boolean(data&&data.letter===entry.letter&&Array.isArray(data.words)&&data.words.length===entry.count);
     if(!isSyncedLetter(payload)){
       // The manifest may arrive before one letter shard reaches the same Pages edge.
       // Force that shard through the network and refresh the worker's canonical cache key.
       response=await fetchFreshReleaseResponse(entry.file,manifest.version);
-      payload=await readReleaseJson(entry.file,response,manifest.version);
+      payload=await readReleaseJson(entry.file,response,manifest.version,manifest);
     }
     if(!Array.isArray(payload.words)) throw new Error(`Tệp ${entry.letter}.json không có mảng words sau khi đồng bộ lại.`);
     if(payload.letter!==entry.letter) throw new Error(`Sai dữ liệu chữ ${entry.letter} sau khi đồng bộ lại: payload tự khai báo chữ ${payload.letter||'trống'}.`);
@@ -982,7 +1015,7 @@ function isPracticeModeAvailable(mode, vocabulary=getPracticeVocabulary()) {
 }
 function refreshPracticeModeAvailability() {
   const vocabulary=getPracticeVocabulary();
-  const tiles=$('#practiceModeGrid [data-practice-mode]');
+  const tiles=$$('#practiceModeGrid [data-practice-mode]');
   for(const tile of tiles){
     const available=isPracticeModeAvailable(tile.dataset.practiceMode,vocabulary);
     tile.hidden=!available;
@@ -991,7 +1024,7 @@ function refreshPracticeModeAvailability() {
   }
   const more=$('#practiceMoreModes');
   if(more){
-    const hasAvailableMore=$('#practiceMoreModes [data-practice-mode]').some(tile=>!tile.hidden);
+    const hasAvailableMore=$$('#practiceMoreModes [data-practice-mode]').some(tile=>!tile.hidden);
     more.hidden=!hasAvailableMore;
     if(!hasAvailableMore)more.open=false;
   }

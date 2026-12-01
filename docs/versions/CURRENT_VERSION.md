@@ -1,13 +1,13 @@
-# Current Version — TOEIC Dictionary v2.95.88
+# Current Version — TOEIC Dictionary v2.95.89
 
-- Current source: **v2.95.88** — Friendly Study responsive/visual QA & CSS fixes, Vocabulary Batch 031 intake (33 headwords → 1,314), P1 `prospect-n` editorial remediation, and Guided Learning Pathway Stage B1–C1 completion (30 lessons → 6/6 stages).
-- Validated application source SHA: `9a469e8b35fe50aac8c23a41640fb7d2741cd095` (`candidate`, latest CI-validated predecessor `v2.95.87`)
+- Current source: **v2.95.89** — exact Git Blob SHA-1 verification for all 44 runtime JSON assets; mixed-release startup recovery and Service Worker cache revision hardening. No vocabulary, question, scoring, or learner-storage data changed.
+- Latest CI-validated predecessor: `1e935a582ab95a69864f131b35c41e314513485e` (`candidate`, Validate run 46413646387; 975 Python tests PASS)
 - Candidate tooling baseline HEAD: `98a26cacf67be75f28b424dc4756f097b0928c7a` (`candidate`, starting point for `v2.95.88`)
 - Target development branch: `candidate`
 - Protected production branch: `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`
-- Release package: `TOEIC_Dictionary_v2.95.88_FullSource.zip`.
-- Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.88.md`.
-- Change manifest: `reports/CHANGE_MANIFEST_v2.95.88.md`
+- Release package: `TOEIC_Dictionary_v2.95.89_FullSource.zip`.
+- Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.89.md`.
+- Change manifest: `reports/CHANGE_MANIFEST_v2.95.89.md`
 - Command log: no separate index is published for this snapshot; see the change manifest.
 - Responsive & visual QA report: `reports/RESPONSIVE_VISUAL_QA_v2.95.88.md`
 - Mock & Listening readiness reports: `reports/TOEIC_MOCK_READINESS_v2.95.88.md`, `reports/TOEIC_LISTENING_READINESS_v2.95.88.md`
@@ -17,11 +17,11 @@
 
 ## Acceptance gates (strictly separated)
 
-1. **Source Release Accepted (`v2.95.88`):** **LOCAL VERIFIED** (validators, audits, Playwright responsive audit 288/288, Node suites, and non-`cmudict` Python unit suites PASS locally; `cmudict==1.1.3` unavailable in local offline Python runtime).
-2. **FullSource Package Accepted (`v2.95.88`):** Built & replay-verified locally after `candidate` commit (`TOEIC_Dictionary_v2.95.88_FullSource.zip` via `tools/package_source.py`).
-3. **Candidate CI Verified (`v2.95.88`):** **PENDING** (latest remote GitHub Actions CI PASS was `v2.95.87` Validate [run 46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) on `9a469e8b35fe50aac8c23a41640fb7d2741cd095` — 152/152 steps, 934 Python tests PASS).
-4. **Pages Deployment Verified (`v2.95.88`):** **PENDING** (latest remote GitHub Pages deployment was `v2.95.87` Pages [run 46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on `9a469e8b35fe50aac8c23a41640fb7d2741cd095` to `https://vuphuc1996.github.io/Toeic/`).
-   *Governance Note:* Repository Settings -> Pages must remain configured to publish exclusively from `main` once updated by the owner; candidate commits do not target `main`.
+1. **Source Release Accepted (v2.95.89):** **PENDING** until the prepared candidate commit is attached to candidate and the exact-SHA Validate workflow passes.
+2. **FullSource Package Accepted (v2.95.89):** **NOT GENERATED** in this synchronization-fix batch.
+3. **Candidate CI Verified (v2.95.89):** **PENDING**. Predecessor v2.95.88 Validate run 46413646387 passed on 1e935a582ab95a69864f131b35c41e314513485e (975 Python tests); it does not validate this new batch.
+4. **Pages Deployment Verified (v2.95.89):** **BLOCKED pending publishing-source isolation**. Predecessor Pages run 46413644630 completed on candidate as a non-preview deployment. Confirm repository Pages publishes exclusively from main before moving the candidate ref.
+*Governance Note:* No candidate ref update is performed while Pages publishing-source isolation is unverified; main stays unchanged.
 5. **Installed-PWA / Offline Verified:** **UNVERIFIED** (physical mobile/tablet hardware and live service-worker cache propagation remain unverified).
 6. **Production Deployment Accepted on `main`:** **NOT ACCEPTED** (`main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`; production promotion requires explicit owner authorization).
 

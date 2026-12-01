@@ -1,5 +1,6 @@
 """Guard against mixed HTML/JavaScript/CSS releases in a cache-first PWA."""
 from __future__ import annotations
+import hashlib
 import json
 import re
 import unittest
@@ -17,6 +18,11 @@ def read_array(name: str):
     if not match:
         raise AssertionError(f"Service Worker {name} array missing")
     return json.loads(match.group(1))
+
+def git_blob_sha1(raw: bytes) -> str:
+    header = b"blob " + str(len(raw)).encode("ascii") + b"\0"
+    return hashlib.sha1(header + raw).hexdigest()
+
 
 
 class ReleaseShellCoherenceTests(unittest.TestCase):
@@ -119,13 +125,56 @@ class ReleaseShellCoherenceTests(unittest.TestCase):
             SW,
             r"if\s*\(!forceReleaseSync\)\s*\{\s*const cached\s*=\s*await cache\.match\(cacheKey\)",
         )
-        self.assertIn("const UI_CACHE_REVISION = 'friendly-study-v3'", SW)
+        self.assertIn("const UI_CACHE_REVISION = 'friendly-study-v4'", SW)
+
+    def test_practice_mode_availability_uses_iterable_dom_collections(self):
+        start = APP.index("function refreshPracticeModeAvailability()")
+        end = APP.index("\n}", start)
+        function = APP[start:end]
+        self.assertIn("const tiles=" + "$" * 2 + "('#practiceModeGrid [data-practice-mode]')", function)
+        self.assertIn("hasAvailableMore=" + "$" * 2 + "('#practiceMoreModes [data-practice-mode]').some", function)
+        self.assertNotIn("const tiles=" + "$" + "('#practiceModeGrid [data-practice-mode]')", function)
+        self.assertNotIn("hasAvailableMore=" + "$" + "('#practiceMoreModes [data-practice-mode]').some", function)
 
     def test_startup_error_reports_the_failed_initialization_stage_and_offers_retry(self):
         self.assertIn("let startupStage='kiểm tra phiên bản giao diện'", APP)
         self.assertIn("startupStage='đồng bộ manifest và dữ liệu từ vựng A–Z'", APP)
         self.assertIn("KHỞI TẠO CHƯA HOÀN TẤT · ${startupError}", APP)
         self.assertIn("Tải lại và đồng bộ", APP)
+
+    def test_manifest_integrity_covers_every_required_runtime_json_payload(self):
+        required = set(read_array("REQUIRED"))
+        runtime_json = {
+            path for path in required
+            if path.startswith("./data/") and path.endswith(".json")
+            and path != "./data/manifest.json"
+        }
+        integrity = MANIFEST.get("integrity")
+        self.assertIsInstance(integrity, dict)
+        self.assertEqual(len(runtime_json), 44)
+        self.assertEqual(set(integrity), runtime_json)
+        for path, expected in integrity.items():
+            self.assertRegex(expected, r"^[a-f0-9]{40}$", path)
+            raw = (ROOT / path.removeprefix("./")).read_bytes()
+            self.assertEqual(git_blob_sha1(raw), expected, path)
+
+    def test_git_blob_integrity_detects_same_length_payload_mutation(self):
+        path = next(iter(MANIFEST["integrity"]))
+        raw = (ROOT / path.removeprefix("./")).read_bytes()
+        offset = raw.index(b'"')
+        mutated = bytearray(raw)
+        mutated[offset] = ord("!")
+        self.assertEqual(len(raw), len(mutated))
+        self.assertNotEqual(git_blob_sha1(raw), git_blob_sha1(bytes(mutated)))
+
+    def test_runtime_json_is_verified_against_manifest_before_parsing(self):
+        self.assertIn("async function gitBlobSha1", APP)
+        self.assertIn("globalThis.crypto?.subtle", APP)
+        self.assertIn("digest('SHA-1'", APP)
+        self.assertIn("manifest?.integrity?.[path]", APP)
+        self.assertIn("verifyReleaseResponse(path, response, version, manifest)", APP)
+        self.assertIn("readReleaseJson(manifest.categories,categoryResponse,manifest.version,manifest)", APP)
+        self.assertIn("readReleaseJson(entry.file,response,manifest.version,manifest)", APP)
 
 
 if __name__ == "__main__":
