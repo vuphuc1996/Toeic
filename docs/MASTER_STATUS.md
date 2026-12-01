@@ -1,3 +1,10 @@
+## Candidate UI/UX release v2.95.91 — 2026-12-01 (P0–P2; candidate only)
+
+- Applied the owner-approved UI/UX scope: high-contrast keyboard focus; Guided Exam status typography and live-region semantics; explicit accessible names for seven search inputs; learner-scaled captions with fixed mobile navigation labels; distinct skill/practice/font-scale tile hierarchy; skip link and active-page semantics; untruncated card-footer content; tokenized assessment/flash-review/current-question styles; odd final-card tablet balancing; screen-reader loading announcements; semantic sidebar icons; PWA/browser theme-color alignment; and definitions for the existing primary-button modifiers.
+- The only JavaScript behavior-layer edit is the expressly permitted `navigate(page)` accessibility update to set/remove `aria-current="page"`; learning flow, timer logic, scoring, question selection, Mock eligibility and storage behavior were not changed.
+- P0–P2 exact-SHA evidence before version/cache synchronization: Validate run [46635349481](https://github.com/vuphuc1996/Toeic/actions/runs/46635349481), **1,015/1,015 Python tests PASS**, CSS token ratchet and canonical design profile PASS; GitHub Pages run [46635348369](https://github.com/vuphuc1996/Toeic/actions/runs/46635348369) deployed successfully on SHA `6e0df07694832c41d1cd3f7506cfcc22375fcb6f`.
+- Version/cache synchronization is tracked as release marker work to `v2.95.91` and `friendly-study-v5`; the final commit has its own CI and Pages gates. FullSource packaging, physical installed-PWA/offline checks and production promotion remain separate acceptance items. `main` stays unchanged at `256ca21461e78a7685bed773ddd622a64050e33a`.
+
 ## Batch 032 source evidence matrix — 2026-12-01 (40 references located; editorial approval pending)
 
 - Added a 40-headword source evidence matrix with dictionary/official-reference URLs, jurisdiction caveats and sense-alignment findings: `docs/reports/VOCABULARY_BATCH_032_SOURCE_EVIDENCE_v2.95.90.md`.
@@ -52,7 +59,7 @@
 
 # TOEIC Dictionary — Master Status
 
-**Phiên bản mã nguồn đang kiểm kê:** v2.95.90
+**Phiên bản mã nguồn đang kiểm kê:** v2.95.91
 
 ## Previous release detail — v2.95.89
 
