@@ -118,6 +118,15 @@ class VocabularyBatch032Tests(unittest.TestCase):
                 self.assertEqual([row["id"] for row in suffix], expected_suffix)
                 self.assertTrue(all(row["id"] not in batch_ids for row in prefix))
 
+    def test_notice_period_and_import_quota_pass_headword_specific_content_guards(self):
+        notice = next(row for row in self.batch["words"] if row["id"] == "notice-period-n")
+        quota = next(row for row in self.batch["words"] if row["id"] == "import-quota-n")
+
+        self.assertIn("notice period", notice["examples"][0]["en"].casefold())
+        self.assertIn("Thời hạn báo trước", notice["examples"][0]["vi"])
+        self.assertEqual(quota["collocations"][2], "import quota allocation")
+        self.assertIn("import quota", quota["collocations"][2])
+
     def test_ci_registers_this_batch_test(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
         self.assertIn("-p 'test_vocabulary_batch_032.py'", workflow)
