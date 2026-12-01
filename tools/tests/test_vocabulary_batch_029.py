@@ -35,7 +35,6 @@ class VocabularyBatch029Tests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(self.manifest["totalWords"], 1354)
         self.assertEqual(self.manifest["previousReleaseTotalWords"], 1314)
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1281)
         profile_1221 = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1221)
         self.assertEqual(profile_1221["releaseAdditionIds"][:60], ids)
         self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
