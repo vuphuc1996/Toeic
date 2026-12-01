@@ -1,3 +1,11 @@
+## Batch 032 append-only shard integrity repair — 2026-12-01 (historical CI remediation; release acceptance pending)
+
+- Root cause found for Validate run 46601097106: Batch 032 records were inserted into sorted positions in 16 letter shards, changing the order of pre-existing records. The old record fields remained identical, but the reorder broke the historical composite-hash regression in `test_related_glossary_batch_036.py`.
+- Repair: each affected shard was reconstructed from its exact v2.95.89 blob at `431a469b834ea98e9cecc650221bdfce26921b95`, then only the new Batch 032 records for that letter were appended. No pre-existing record is edited or reordered.
+- `data/vocabulary/batch-032.json` records the 16 prior counts and exact old Git blob SHA-1 values. A new test recomputes every old-prefix Git blob SHA-1 and checks that the ordered suffix IDs match the 40 batch records.
+- `data/manifest.json` fingerprints are refreshed for all 16 corrected letter shards. Total remains 1,354; existing canonical fields, IDs, IPA, CEFR, examples and relations remain unchanged.
+- This is a data-integrity correction, not release acceptance. Exact-SHA Validate and Pages must pass before further release work or handoff.
+
 ## Batch 031 US IPA recheck — 2026-12-01 (14 source values verified; patch not applied)
 
 - Rechecked **14/14** Batch 031 candidates against their exact Cambridge US pronunciation pages; values and source URLs are consolidated in `patches/v2.95.90/batch-003-us-ipa-verified.json`.

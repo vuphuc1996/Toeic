@@ -1456,5 +1456,41 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
     }
-  ]
+  ],
+  "previousLetterCounts": {
+    "A": 142,
+    "C": 180,
+    "D": 86,
+    "E": 74,
+    "F": 46,
+    "I": 64,
+    "J": 11,
+    "K": 6,
+    "L": 40,
+    "M": 40,
+    "N": 17,
+    "O": 43,
+    "P": 106,
+    "S": 106,
+    "T": 48,
+    "W": 36
+  },
+  "previousLetterGitBlobSha1": {
+    "A": "47adf52dec6cba22d5e267c4c0af7adb55db2b78",
+    "C": "4adc34ace3c401d0f25a420fc978c7ae0a54be58",
+    "D": "e339df7b8e4f86daa613b4efb357828a067deb26",
+    "E": "bf3949277d64602a97d04d8c5ce41cc4e1d70f6f",
+    "F": "f695d7708a8c97f03d3fc9331608a8b656bc2582",
+    "I": "5f28504e88eaf13270a184e8cc7e481210ba54f7",
+    "J": "f48ae1c041aba8431e05ba928ba843c6c8728f0b",
+    "K": "547c31d293dbfed2194b931ac1534fc2d5eed340",
+    "L": "ac75af60affb95b409672f7cef200d049764fa37",
+    "M": "1f9ff873f94571e8d1f5ed8a09417e3651e35531",
+    "N": "b1c58f1eeaa6cd1b0f3ba62958b381fb00449ba5",
+    "O": "27b7bb8104565803bfc5c1218c43ee909ba63bbf",
+    "P": "8bb4ae97d907befa1c089d010125c3ea65845764",
+    "S": "e6e387684ed7e4cf623b44d30f4c1ac6b201a56e",
+    "T": "b14460e551fe617384269ae245225317ea98373e",
+    "W": "5603aa22846bf5cfbb84a2dff3de666f78031cf4"
+  }
 }

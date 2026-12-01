@@ -100,76 +100,6 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "maintenance-log-n",
-      "word": "maintenance log",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nhật ký bảo trì",
-          "definition_en": "a record used to document inspections, repairs, service dates, and other maintenance work",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Technicians must enter each repair in the maintenance log.",
-          "vi": "Kỹ thuật viên phải ghi lại từng lần sửa chữa vào nhật ký bảo trì.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "update the maintenance log",
-        "maintenance log entry",
-        "equipment maintenance log"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "maintenance-schedule-n",
-      "word": "maintenance schedule",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "lịch bảo trì; kế hoạch bảo dưỡng",
-          "definition_en": "a planned timetable for routine inspections, servicing, and repairs",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The maintenance schedule includes monthly checks of the fire alarm system.",
-          "vi": "Lịch bảo trì bao gồm việc kiểm tra hệ thống báo cháy hằng tháng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "follow the maintenance schedule",
-        "maintenance schedule update",
-        "preventive maintenance schedule"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "malfunction-nv",
       "word": "malfunction",
       "phonetic": {
@@ -564,76 +494,6 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "market-share-n",
-      "word": "market share",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thị phần",
-          "definition_en": "the percentage of total industry sales or revenue captured by a particular company or brand",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "MARKETING",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Strong online distribution helped the beverage maker expand its domestic market share.",
-          "vi": "Hệ thống phân phối trực tuyến mạnh đã giúp hãng đồ uống mở rộng thị phần trong nước.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "gain market share",
-        "domestic market share",
-        "market share growth"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "masonry-n",
-      "word": "masonry",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "công việc xây gạch/đá; nghề xây nề",
-          "definition_en": "the craft or work of building with materials such as brick, stone, or concrete blocks",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The contractor specializes in masonry repairs on historic office buildings.",
-          "vi": "Nhà thầu chuyên sửa chữa phần xây gạch đá tại các tòa nhà văn phòng lịch sử.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "masonry work",
-        "masonry contractor",
-        "masonry repair"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "material-n",
       "word": "material",
       "cefr_level": "A2",
@@ -671,40 +531,6 @@
         "raw material",
         "training material"
       ]
-    },
-    {
-      "id": "maternity-leave-n",
-      "word": "maternity leave",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nghỉ thai sản",
-          "definition_en": "a period of authorized absence from work granted to a woman before or after the birth of a child",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The employee arranged her maternity leave with the human resources department.",
-          "vi": "Nhân viên đã sắp xếp thời gian nghỉ thai sản với phòng nhân sự.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "maternity leave benefits",
-        "take maternity leave",
-        "maternity leave policy"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "measure-v",
@@ -1144,40 +970,6 @@
       ]
     },
     {
-      "id": "minimum-order-quantity-n",
-      "word": "minimum order quantity",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "số lượng đặt hàng tối thiểu",
-          "definition_en": "the smallest number of units that a supplier is willing to accept in a single order",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "PURCHASING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The supplier's minimum order quantity is 500 units per shipment.",
-          "vi": "Số lượng đặt hàng tối thiểu của nhà cung cấp là 500 đơn vị mỗi lô.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "minimum order quantity requirement",
-        "meet the minimum order quantity",
-        "minimum order quantity per item"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "minute-n",
       "word": "minute",
       "phonetic": {
@@ -1358,76 +1150,6 @@
       "collocations": [
         "mobilize resources",
         "mobilize a team"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "moisture-n",
-      "word": "moisture",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "độ ẩm; hơi ẩm",
-          "definition_en": "the amount of water present in a material, surface, or surrounding environment",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "ENVIRONMENT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The sensor measures moisture behind the wall panels.",
-          "vi": "Cảm biến đo độ ẩm phía sau các tấm ốp tường.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "moisture level",
-        "measure moisture",
-        "moisture sensor"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "mold-n",
-      "word": "mold",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nấm mốc",
-          "definition_en": "a type of fungus that can grow on damp building materials, surfaces, and stored products",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "HEALTH"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The property team hired a specialist to remove mold from the basement.",
-          "vi": "Đội quản lý bất động sản thuê chuyên gia loại bỏ nấm mốc khỏi tầng hầm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "remove mold",
-        "mold inspection",
-        "mold damage"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
@@ -1738,6 +1460,284 @@
         "motivate a team",
         "highly motivated"
       ]
+    },
+    {
+      "id": "maintenance-log-n",
+      "word": "maintenance log",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhật ký bảo trì",
+          "definition_en": "a record used to document inspections, repairs, service dates, and other maintenance work",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Technicians must enter each repair in the maintenance log.",
+          "vi": "Kỹ thuật viên phải ghi lại từng lần sửa chữa vào nhật ký bảo trì.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "update the maintenance log",
+        "maintenance log entry",
+        "equipment maintenance log"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "maintenance-schedule-n",
+      "word": "maintenance schedule",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lịch bảo trì; kế hoạch bảo dưỡng",
+          "definition_en": "a planned timetable for routine inspections, servicing, and repairs",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The maintenance schedule includes monthly checks of the fire alarm system.",
+          "vi": "Lịch bảo trì bao gồm việc kiểm tra hệ thống báo cháy hằng tháng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "follow the maintenance schedule",
+        "maintenance schedule update",
+        "preventive maintenance schedule"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "masonry-n",
+      "word": "masonry",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "công việc xây gạch/đá; nghề xây nề",
+          "definition_en": "the craft or work of building with materials such as brick, stone, or concrete blocks",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The contractor specializes in masonry repairs on historic office buildings.",
+          "vi": "Nhà thầu chuyên sửa chữa phần xây gạch đá tại các tòa nhà văn phòng lịch sử.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "masonry work",
+        "masonry contractor",
+        "masonry repair"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "mold-n",
+      "word": "mold",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nấm mốc",
+          "definition_en": "a type of fungus that can grow on damp building materials, surfaces, and stored products",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The property team hired a specialist to remove mold from the basement.",
+          "vi": "Đội quản lý bất động sản thuê chuyên gia loại bỏ nấm mốc khỏi tầng hầm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "remove mold",
+        "mold inspection",
+        "mold damage"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "moisture-n",
+      "word": "moisture",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "độ ẩm; hơi ẩm",
+          "definition_en": "the amount of water present in a material, surface, or surrounding environment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The sensor measures moisture behind the wall panels.",
+          "vi": "Cảm biến đo độ ẩm phía sau các tấm ốp tường.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "moisture level",
+        "measure moisture",
+        "moisture sensor"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "market-share-n",
+      "word": "market share",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thị phần",
+          "definition_en": "the percentage of total industry sales or revenue captured by a particular company or brand",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Strong online distribution helped the beverage maker expand its domestic market share.",
+          "vi": "Hệ thống phân phối trực tuyến mạnh đã giúp hãng đồ uống mở rộng thị phần trong nước.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "gain market share",
+        "domestic market share",
+        "market share growth"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "maternity-leave-n",
+      "word": "maternity leave",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghỉ thai sản",
+          "definition_en": "a period of authorized absence from work granted to a woman before or after the birth of a child",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The employee arranged her maternity leave with the human resources department.",
+          "vi": "Nhân viên đã sắp xếp thời gian nghỉ thai sản với phòng nhân sự.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "maternity leave benefits",
+        "take maternity leave",
+        "maternity leave policy"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "minimum-order-quantity-n",
+      "word": "minimum order quantity",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "số lượng đặt hàng tối thiểu",
+          "definition_en": "the smallest number of units that a supplier is willing to accept in a single order",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The supplier's minimum order quantity is 500 units per shipment.",
+          "vi": "Số lượng đặt hàng tối thiểu của nhà cung cấp là 500 đơn vị mỗi lô.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "minimum order quantity requirement",
+        "meet the minimum order quantity",
+        "minimum order quantity per item"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

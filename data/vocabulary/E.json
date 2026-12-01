@@ -573,49 +573,6 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "elimination-n",
-      "word": "elimination",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ɪ.ˌlɪ.mə.ˈneɪ.ʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B2",
-          "meaning_vi": "sự loại bỏ",
-          "definition_en": "the complete removal or exclusion of unnecessary steps, errors, or items",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "QUALITY",
-        "BUSINESS"
-      ],
-      "word_family": [
-        {
-          "word": "eliminate",
-          "pos": "v",
-          "meaning_vi": "loại bỏ; loại trừ; khử"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The elimination of duplicate paper forms cut invoice processing times in half.",
-          "vi": "Việc loại bỏ các biểu mẫu giấy trùng lặp đã giúp giảm một nửa thời gian xử lý hóa đơn.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "elimination of waste",
-        "error elimination",
-        "gradual elimination"
-      ]
-    },
-    {
       "id": "embark-v",
       "word": "embark",
       "phonetic": {
@@ -865,40 +822,6 @@
       "level_basis": "editorial-estimate"
     },
     {
-      "id": "employee-turnover-n",
-      "word": "employee turnover",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "tỷ lệ nhân viên nghỉ việc và được thay thế",
-          "definition_en": "the rate at which employees leave an organization and are replaced over a particular period",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The company introduced flexible schedules to reduce employee turnover.",
-          "vi": "Công ty áp dụng lịch làm việc linh hoạt để giảm tỷ lệ nhân viên nghỉ việc.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "high employee turnover",
-        "reduce employee turnover",
-        "employee turnover rate"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "employer-n",
       "word": "employer",
       "cefr_level": "A2",
@@ -1001,41 +924,6 @@
         "employment contract",
         "employment opportunities"
       ]
-    },
-    {
-      "id": "employment-agency-n",
-      "word": "employment agency",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "công ty môi giới việc làm",
-          "definition_en": "a business that helps people find jobs and helps employers recruit workers",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "HR",
-        "CAREER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The employment agency sent three qualified candidates for the accounting position.",
-          "vi": "Công ty môi giới việc làm đã gửi ba ứng viên đủ tiêu chuẩn cho vị trí kế toán.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "private employment agency",
-        "register with an employment agency",
-        "employment agency fee"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "enclose-v",
@@ -1751,41 +1639,6 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "ergonomic-adj",
-      "word": "ergonomic",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "công thái học, thiết kế tối ưu hóa tư thế",
-          "definition_en": "designed to maximize comfort, posture, and physical efficiency while minimizing workplace strain and fatigue",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HEALTH",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The firm furnished the open-plan office with ergonomic chairs to help prevent employee repetitive strain injuries.",
-          "vi": "Công ty đã trang bị cho văn phòng mở các loại ghế công thái học để giúp phòng ngừa chấn thương do vận động lặp lại cho nhân viên.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "ergonomic chair",
-        "ergonomic keyboard",
-        "ergonomic assessment"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "error-n",
       "word": "error",
       "cefr_level": "A2",
@@ -2252,41 +2105,6 @@
       "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
     },
     {
-      "id": "excess-baggage-n",
-      "word": "excess baggage",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hành lý quá cước, vượt trọng lượng quy định",
-          "definition_en": "passenger luggage that exceeds the airline's standard weight or piece allowances and incurs supplementary freight fees",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "AIRPORT",
-        "TRAVEL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The international passenger paid a surcharge at the check-in desk for twenty kilograms of excess baggage.",
-          "vi": "Hành khách quốc tế đã trả một khoản phụ phí tại quầy làm thủ tục cho 20 kg hành lý quá cước.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "excess baggage fee",
-        "excess baggage charges",
-        "pay for excess baggage"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "exchange-v",
       "word": "exchange",
       "cefr_level": "A2",
@@ -2545,41 +2363,6 @@
       "collocations": []
     },
     {
-      "id": "exit-interview-n",
-      "word": "exit interview",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "buổi phỏng vấn nghỉ việc",
-          "definition_en": "a structured discussion held between human resources and a departing employee to gather feedback",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "MEETING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Human resources schedules a confidential exit interview during an employee's final week.",
-          "vi": "Phòng nhân sự sắp xếp một buổi phỏng vấn nghỉ việc bảo mật trong tuần làm việc cuối của nhân viên.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "conduct an exit interview",
-        "exit interview feedback",
-        "schedule an exit interview"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "expedite-v",
       "word": "expedite",
       "phonetic": {
@@ -2709,119 +2492,6 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate"
-    },
-    {
-      "id": "expense-account-n",
-      "word": "expense account",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "tài khoản hoặc hạn mức chi phí công tác",
-          "definition_en": "a company account or approved budget used to record and pay for an employee's business expenses",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Each department has an expense account for approved business travel.",
-          "vi": "Mỗi phòng ban có một tài khoản chi phí dành cho các chuyến công tác được phê duyệt.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "company expense account",
-        "expense account policy",
-        "charge to an expense account"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "expense-voucher-n",
-      "word": "expense voucher",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chứng từ thanh toán chi phí",
-          "definition_en": "an accounting form submitted with receipts to authorize payment or reimbursement for business expenses",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "TRAVEL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Attach itemized hotel receipts to your travel expense voucher before Friday.",
-          "vi": "Hãy đính kèm hóa đơn khách sạn chi tiết vào chứng từ chi phí công tác trước thứ Sáu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "submit an expense voucher",
-        "travel expense voucher",
-        "approve an expense voucher"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "expensive-adj",
-      "word": "expensive",
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ɪk.ˈspen.sɪv/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "cefr_level": "A2",
-          "meaning_vi": "đắt đỏ",
-          "definition_en": "costing a large amount of money relative to typical alternatives or budgets",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "SHOPPING"
-      ],
-      "word_family": [
-        {
-          "word": "expense",
-          "pos": "n",
-          "meaning_vi": "chi phí; khoản tiêu dùng"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Overnight air freight is too expensive for heavy bulk furniture.",
-          "vi": "Vận tải hàng không qua đêm quá đắt đỏ đối với đồ nội thất cồng kềnh.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "expensive equipment",
-        "too expensive",
-        "prohibitively expensive"
-      ]
     },
     {
       "id": "experience-v",
@@ -2958,41 +2628,6 @@
         "date of expiration"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "export-license-n",
-      "word": "export license",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "giấy phép xuất khẩu",
-          "definition_en": "official permission required to export particular goods from a country",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "SHIPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The manufacturer obtained an export license before shipping the controlled equipment.",
-          "vi": "Nhà sản xuất đã xin giấy phép xuất khẩu trước khi vận chuyển thiết bị thuộc diện kiểm soát.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "apply for an export license",
-        "export license requirement",
-        "valid export license"
-      ],
-      "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -3161,6 +2796,197 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "elimination-n",
+      "word": "elimination",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ɪ.ˌlɪ.mə.ˈneɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "sự loại bỏ",
+          "definition_en": "the complete removal or exclusion of unnecessary steps, errors, or items",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "BUSINESS"
+      ],
+      "word_family": [
+        {
+          "word": "eliminate",
+          "pos": "v",
+          "meaning_vi": "loại bỏ; loại trừ; khử"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The elimination of duplicate paper forms cut invoice processing times in half.",
+          "vi": "Việc loại bỏ các biểu mẫu giấy trùng lặp đã giúp giảm một nửa thời gian xử lý hóa đơn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "elimination of waste",
+        "error elimination",
+        "gradual elimination"
+      ]
+    },
+    {
+      "id": "expensive-adj",
+      "word": "expensive",
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ɪk.ˈspen.sɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "A2",
+          "meaning_vi": "đắt đỏ",
+          "definition_en": "costing a large amount of money relative to typical alternatives or budgets",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "SHOPPING"
+      ],
+      "word_family": [
+        {
+          "word": "expense",
+          "pos": "n",
+          "meaning_vi": "chi phí; khoản tiêu dùng"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Overnight air freight is too expensive for heavy bulk furniture.",
+          "vi": "Vận tải hàng không qua đêm quá đắt đỏ đối với đồ nội thất cồng kềnh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "expensive equipment",
+        "too expensive",
+        "prohibitively expensive"
+      ]
+    },
+    {
+      "id": "exit-interview-n",
+      "word": "exit interview",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "buổi phỏng vấn nghỉ việc",
+          "definition_en": "a structured discussion held between human resources and a departing employee to gather feedback",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Human resources schedules a confidential exit interview during an employee's final week.",
+          "vi": "Phòng nhân sự sắp xếp một buổi phỏng vấn nghỉ việc bảo mật trong tuần làm việc cuối của nhân viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "conduct an exit interview",
+        "exit interview feedback",
+        "schedule an exit interview"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "expense-voucher-n",
+      "word": "expense voucher",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chứng từ thanh toán chi phí",
+          "definition_en": "an accounting form submitted with receipts to authorize payment or reimbursement for business expenses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Attach itemized hotel receipts to your travel expense voucher before Friday.",
+          "vi": "Hãy đính kèm hóa đơn khách sạn chi tiết vào chứng từ chi phí công tác trước thứ Sáu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "submit an expense voucher",
+        "travel expense voucher",
+        "approve an expense voucher"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "ergonomic-adj",
+      "word": "ergonomic",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "công thái học, thiết kế tối ưu hóa tư thế",
+          "definition_en": "designed to maximize comfort, posture, and physical efficiency while minimizing workplace strain and fatigue",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The firm furnished the open-plan office with ergonomic chairs to help prevent employee repetitive strain injuries.",
+          "vi": "Công ty đã trang bị cho văn phòng mở các loại ghế công thái học để giúp phòng ngừa chấn thương do vận động lặp lại cho nhân viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "ergonomic chair",
+        "ergonomic keyboard",
+        "ergonomic assessment"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "eyewash-n",
       "word": "eyewash",
       "phonetic": {},
@@ -3193,6 +3019,180 @@
         "inspect the eyewash"
       ],
       "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "excess-baggage-n",
+      "word": "excess baggage",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành lý quá cước, vượt trọng lượng quy định",
+          "definition_en": "passenger luggage that exceeds the airline's standard weight or piece allowances and incurs supplementary freight fees",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The international passenger paid a surcharge at the check-in desk for twenty kilograms of excess baggage.",
+          "vi": "Hành khách quốc tế đã trả một khoản phụ phí tại quầy làm thủ tục cho 20 kg hành lý quá cước.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "excess baggage fee",
+        "excess baggage charges",
+        "pay for excess baggage"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "employee-turnover-n",
+      "word": "employee turnover",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tỷ lệ nhân viên nghỉ việc và được thay thế",
+          "definition_en": "the rate at which employees leave an organization and are replaced over a particular period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company introduced flexible schedules to reduce employee turnover.",
+          "vi": "Công ty áp dụng lịch làm việc linh hoạt để giảm tỷ lệ nhân viên nghỉ việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "high employee turnover",
+        "reduce employee turnover",
+        "employee turnover rate"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "employment-agency-n",
+      "word": "employment agency",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "công ty môi giới việc làm",
+          "definition_en": "a business that helps people find jobs and helps employers recruit workers",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The employment agency sent three qualified candidates for the accounting position.",
+          "vi": "Công ty môi giới việc làm đã gửi ba ứng viên đủ tiêu chuẩn cho vị trí kế toán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "private employment agency",
+        "register with an employment agency",
+        "employment agency fee"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "expense-account-n",
+      "word": "expense account",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tài khoản hoặc hạn mức chi phí công tác",
+          "definition_en": "a company account or approved budget used to record and pay for an employee's business expenses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Each department has an expense account for approved business travel.",
+          "vi": "Mỗi phòng ban có một tài khoản chi phí dành cho các chuyến công tác được phê duyệt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "company expense account",
+        "expense account policy",
+        "charge to an expense account"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "export-license-n",
+      "word": "export license",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giấy phép xuất khẩu",
+          "definition_en": "official permission required to export particular goods from a country",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The manufacturer obtained an export license before shipping the controlled equipment.",
+          "vi": "Nhà sản xuất đã xin giấy phép xuất khẩu trước khi vận chuyển thiết bị thuộc diện kiểm soát.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "apply for an export license",
+        "export license requirement",
+        "valid export license"
+      ],
+      "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     }
   ]

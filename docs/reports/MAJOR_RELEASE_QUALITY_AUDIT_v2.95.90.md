@@ -25,6 +25,10 @@ Batch 032 adds 40 original editorial noun records to 16 existing vocabulary lett
 - US IPA blank: **205** (165 pre-existing plus 40 Batch 032).
 - The lower IPA percentage is an expected denominator effect, not a regression in existing pronunciations.
 
+## Historical ordering integrity remediation
+
+The initial preparation reordered existing records while inserting Batch 032. All 16 affected shards have now been reconstructed from exact v2.95.89 blobs, with Batch 032 records appended after the original records. The updated regression test checks the exact historical prefix Git blob SHA-1 per shard and the ordered new suffix IDs. No existing record field is changed. Exact-SHA CI after this repair remains pending.
+
 ## Editorial and acceptance boundaries
 
 The 40 entries are original editorial drafts. Specialist/legal meanings and CEFR estimates require independent lexical review. No external-source review or pronunciation verification is claimed by this report. Exact-SHA project test suite and hosted workflows are pending for the new commit. FullSource package, installed-PWA/offline and physical-device acceptance are not claimed.

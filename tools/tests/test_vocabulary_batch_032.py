@@ -88,6 +88,36 @@ class VocabularyBatch032Tests(unittest.TestCase):
         self.assertIn("independent lexical review pending", self.batch["editorialStatus"])
         self.assertIn("No US IPA is supplied", self.batch["sourcePolicy"])
 
+    def test_batch_032_is_append_only_and_preserves_exact_v29589_shard_prefixes(self):
+        previous_counts = self.batch["previousLetterCounts"]
+        previous_blob_shas = self.batch["previousLetterGitBlobSha1"]
+        self.assertEqual(set(previous_counts), set(previous_blob_shas))
+        self.assertEqual(len(previous_counts), 16)
+        batch_ids = {row["id"] for row in self.batch["words"]}
+
+        for letter, previous_count in previous_counts.items():
+            with self.subTest(letter=letter):
+                entry = next(item for item in self.manifest["letters"] if item["letter"] == letter)
+                document = read_json(entry["file"].removeprefix("./"))
+                prefix = document["words"][:previous_count]
+                suffix = document["words"][previous_count:]
+                old_payload = (json.dumps(
+                    {"schemaVersion": document["schemaVersion"], "letter": letter, "words": prefix},
+                    ensure_ascii=False,
+                    indent=2,
+                ) + "\\n").encode("utf-8")
+                git_blob = hashlib.sha1(
+                    b"blob " + str(len(old_payload)).encode("ascii") + b"\\0" + old_payload
+                ).hexdigest()
+                self.assertEqual(git_blob, previous_blob_shas[letter])
+
+                expected_suffix = [
+                    row["id"] for row in self.batch["words"]
+                    if row["word"][0].upper() == letter
+                ]
+                self.assertEqual([row["id"] for row in suffix], expected_suffix)
+                self.assertTrue(all(row["id"] not in batch_ids for row in prefix))
+
     def test_ci_registers_this_batch_test(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
         self.assertIn("-p 'test_vocabulary_batch_032.py'", workflow)

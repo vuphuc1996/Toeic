@@ -10,6 +10,12 @@
 - Synchronized package, app module, HTML and Service Worker release markers to 2.95.90.
 - Updated release status, progress and editorial review documentation.
 
+## Append-only ordering correction
+
+- Reconstructed the 16 affected shards from exact v2.95.89 source blobs and appended the Batch 032 records after all prior entries.
+- Added `previousLetterCounts` and `previousLetterGitBlobSha1` to the Batch 032 ledger; regression tests verify exact old prefix blob hashes and the ordered suffix IDs.
+- Refreshed the 16 corresponding manifest Git blob SHA-1 fingerprints. Counts and canonical identity totals are unchanged.
+
 ## Protected scope
 
 No existing canonical vocabulary record was intentionally edited; existing IDs and headwords remain. No Listening, Reading, Grammar, question/choice IDs, answer keys, scoring, Mock eligibility, IndexedDB v1 schema/data, UI layout, backend or Cloudflare configuration changed. `main` is not a target of this change.

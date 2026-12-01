@@ -198,41 +198,6 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "occupancy-permit-n",
-      "word": "occupancy permit",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "giấy phép đưa công trình vào sử dụng",
-          "definition_en": "an official document issued by a local authority confirming that a building may be occupied for an approved use",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The occupancy permit was issued after the final safety inspection.",
-          "vi": "Giấy phép đưa công trình vào sử dụng được cấp sau đợt kiểm tra an toàn cuối cùng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "obtain an occupancy permit",
-        "occupancy permit application",
-        "occupancy permit inspection"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "occupant-n",
       "word": "occupant",
       "phonetic": {
@@ -580,41 +545,6 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "onboarding-process-n",
-      "word": "onboarding process",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quy trình hội nhập nhân viên mới",
-          "definition_en": "the series of administrative, technical, and training steps used to integrate new hires into a company",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "An updated checklist streamlined the onboarding process for remote engineers.",
-          "vi": "Danh mục kiểm tra cập nhật đã tinh gọn quy trình hội nhập cho các kỹ sư làm việc từ xa.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "smooth onboarding process",
-        "complete the onboarding process",
-        "employee onboarding process"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "operate-v",
       "word": "operate",
       "phonetic": {
@@ -721,93 +651,6 @@
       "collocations": [
         "business operation",
         "daily operations"
-      ]
-    },
-    {
-      "id": "operational-adj",
-      "word": "operational",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ˌɑ.pɚ.ˈeɪ.ʃə.nəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "cefr_level": "B2",
-          "meaning_vi": "thuộc vận hành",
-          "definition_en": "related to day-to-day business functioning or ready for active service",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "FACILITY",
-        "TECHNOLOGY"
-      ],
-      "word_family": [
-        {
-          "word": "operate",
-          "pos": "v",
-          "meaning_vi": "vận hành; hoạt động; điều hành"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The modernized sorting hub becomes fully operational early Monday morning.",
-          "vi": "Trung tâm phân loại hiện đại hóa sẽ chính thức vận hành hoàn chỉnh vào sáng sớm thứ Hai.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "fully operational",
-        "operational costs",
-        "operational efficiency"
-      ]
-    },
-    {
-      "id": "operator-n",
-      "word": "operator",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ˈɑ.pɚ.ˌeɪ.tɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B1",
-          "meaning_vi": "người vận hành",
-          "definition_en": "a worker or specialist who controls a machine, vehicle, telephone switchboard, or system",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY",
-        "FACILITY"
-      ],
-      "word_family": [
-        {
-          "word": "operate",
-          "pos": "v",
-          "meaning_vi": "vận hành; hoạt động; điều hành"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Every crane operator must hold a renewed safety license on site.",
-          "vi": "Mỗi người vận hành cần cẩu phải mang theo chứng chỉ an toàn còn hiệu lực tại công trường.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "machine operator",
-        "system operator",
-        "certified operator"
       ]
     },
     {
@@ -972,76 +815,6 @@
         "place an order",
         "order confirmation"
       ]
-    },
-    {
-      "id": "order-fulfillment-n",
-      "word": "order fulfillment",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quy trình xử lý và giao hoàn tất đơn hàng",
-          "definition_en": "the complete process of receiving, picking, packing, and shipping customer orders accurately",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "CUSTOMER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Automating barcode scans cut average order fulfillment time to under four hours.",
-          "vi": "Tự động hóa quét mã vạch đã rút ngắn thời gian xử lý và giao hoàn tất đơn hàng xuống dưới bốn giờ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "order fulfillment center",
-        "order fulfillment rate",
-        "streamline order fulfillment"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "order-processing-n",
-      "word": "order processing",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quy trình xử lý đơn hàng",
-          "definition_en": "the series of steps involved in receiving, checking, preparing, and dispatching a customer order",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "PURCHASING",
-        "SHIPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Automated order processing reduced the time between checkout and dispatch.",
-          "vi": "Quy trình xử lý đơn hàng tự động đã rút ngắn thời gian từ lúc thanh toán đến khi gửi hàng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "order processing system",
-        "order processing time",
-        "automated order processing"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "organize-v",
@@ -1811,6 +1584,233 @@
         "business owner",
         "property owner"
       ]
+    },
+    {
+      "id": "operational-adj",
+      "word": "operational",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˌɑ.pɚ.ˈeɪ.ʃə.nəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "B2",
+          "meaning_vi": "thuộc vận hành",
+          "definition_en": "related to day-to-day business functioning or ready for active service",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FACILITY",
+        "TECHNOLOGY"
+      ],
+      "word_family": [
+        {
+          "word": "operate",
+          "pos": "v",
+          "meaning_vi": "vận hành; hoạt động; điều hành"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The modernized sorting hub becomes fully operational early Monday morning.",
+          "vi": "Trung tâm phân loại hiện đại hóa sẽ chính thức vận hành hoàn chỉnh vào sáng sớm thứ Hai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "fully operational",
+        "operational costs",
+        "operational efficiency"
+      ]
+    },
+    {
+      "id": "operator-n",
+      "word": "operator",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˈɑ.pɚ.ˌeɪ.tɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "người vận hành",
+          "definition_en": "a worker or specialist who controls a machine, vehicle, telephone switchboard, or system",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "FACILITY"
+      ],
+      "word_family": [
+        {
+          "word": "operate",
+          "pos": "v",
+          "meaning_vi": "vận hành; hoạt động; điều hành"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Every crane operator must hold a renewed safety license on site.",
+          "vi": "Mỗi người vận hành cần cẩu phải mang theo chứng chỉ an toàn còn hiệu lực tại công trường.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "machine operator",
+        "system operator",
+        "certified operator"
+      ]
+    },
+    {
+      "id": "occupancy-permit-n",
+      "word": "occupancy permit",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giấy phép đưa công trình vào sử dụng",
+          "definition_en": "an official document issued by a local authority confirming that a building may be occupied for an approved use",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The occupancy permit was issued after the final safety inspection.",
+          "vi": "Giấy phép đưa công trình vào sử dụng được cấp sau đợt kiểm tra an toàn cuối cùng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "obtain an occupancy permit",
+        "occupancy permit application",
+        "occupancy permit inspection"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "order-fulfillment-n",
+      "word": "order fulfillment",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình xử lý và giao hoàn tất đơn hàng",
+          "definition_en": "the complete process of receiving, picking, packing, and shipping customer orders accurately",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Automating barcode scans cut average order fulfillment time to under four hours.",
+          "vi": "Tự động hóa quét mã vạch đã rút ngắn thời gian xử lý và giao hoàn tất đơn hàng xuống dưới bốn giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "order fulfillment center",
+        "order fulfillment rate",
+        "streamline order fulfillment"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "onboarding-process-n",
+      "word": "onboarding process",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình hội nhập nhân viên mới",
+          "definition_en": "the series of administrative, technical, and training steps used to integrate new hires into a company",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "An updated checklist streamlined the onboarding process for remote engineers.",
+          "vi": "Danh mục kiểm tra cập nhật đã tinh gọn quy trình hội nhập cho các kỹ sư làm việc từ xa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "smooth onboarding process",
+        "complete the onboarding process",
+        "employee onboarding process"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "order-processing-n",
+      "word": "order processing",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình xử lý đơn hàng",
+          "definition_en": "the series of steps involved in receiving, checking, preparing, and dispatching a customer order",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Automated order processing reduced the time between checkout and dispatch.",
+          "vi": "Quy trình xử lý đơn hàng tự động đã rút ngắn thời gian từ lúc thanh toán đến khi gửi hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "order processing system",
+        "order processing time",
+        "automated order processing"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

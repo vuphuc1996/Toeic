@@ -387,84 +387,6 @@
       "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
     },
     {
-      "id": "decontamination-n",
-      "word": "decontamination",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quy trình khử nhiễm, làm sạch chất độc hại",
-          "definition_en": "the systematic process of neutralizing and removing chemical, biological, or radioactive contaminants from premises and equipment",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HEALTH",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The laboratory underwent thorough decontamination before researchers were permitted to re-enter the facility.",
-          "vi": "Phòng thí nghiệm đã trải qua quy trình khử nhiễm kỹ lưỡng trước khi các nhà nghiên cứu được phép quay trở lại cơ sở.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "decontamination procedure",
-        "decontamination station",
-        "thorough decontamination"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "dedicate-v",
-      "word": "dedicate",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ˈde.də.ˌkeɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "cefr_level": "B1",
-          "meaning_vi": "dành riêng; cống hiến",
-          "definition_en": "to give time, effort, or resources to a particular purpose",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "HR",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "examples": [
-        {
-          "en": "The company dedicated a training room to new employees.",
-          "vi": "Công ty dành riêng một phòng đào tạo cho nhân viên mới.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "dedicate time to",
-        "dedicated team",
-        "dedicated workspace"
-      ],
-      "verb_forms": {
-        "v1": "dedicate",
-        "vs_es": "dedicates",
-        "v2": "dedicated",
-        "v3": "dedicated",
-        "ving": "dedicateing"
-      }
-    },
-    {
       "id": "deduct-v",
       "word": "deduct",
       "phonetic": {
@@ -716,41 +638,6 @@
         "temporary deferment"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "deficiency-n",
-      "word": "deficiency",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sự thiếu hụt; thiếu sót; khiếm khuyết",
-          "definition_en": "a shortcoming or failure to meet a required standard, amount, or condition",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "QUALITY",
-        "CONSTRUCTION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The inspection report identified a safety deficiency near the rear exit.",
-          "vi": "Báo cáo kiểm tra xác định một thiếu sót về an toàn gần lối thoát phía sau.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "identify a deficiency",
-        "safety deficiency",
-        "correct a deficiency"
-      ],
-      "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -1102,40 +989,6 @@
       "level_basis": "editorial-estimate"
     },
     {
-      "id": "delivery-note-n",
-      "word": "delivery note",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "phiếu giao hàng",
-          "definition_en": "a document sent with goods that lists the items and quantities being delivered",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "SHIPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Please sign the delivery note after checking the number of cartons.",
-          "vi": "Vui lòng ký phiếu giao hàng sau khi kiểm tra số lượng thùng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "sign a delivery note",
-        "delivery note number",
-        "attach a delivery note"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "demolition-n",
       "word": "demolition",
       "phonetic": {
@@ -1223,84 +1076,6 @@
         "demonstrate how to use"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "demonstration-n",
-      "word": "demonstration",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ˌde.mən.ˈstreɪ.ʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B1",
-          "meaning_vi": "sự trình diễn; minh chứng",
-          "definition_en": "a practical explanation or live display showing how a product, process, or idea works",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "MARKETING"
-      ],
-      "word_family": [
-        {
-          "word": "demonstrate",
-          "pos": "v",
-          "meaning_vi": "chứng minh; trình bày; thể hiện"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Technicians ran a live product demonstration for thirty visiting distributors.",
-          "vi": "Kỹ thuật viên đã thực hiện phần trình diễn sản phẩm trực tiếp cho ba mươi nhà phân phối tham quan.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "product demonstration",
-        "live demonstration",
-        "clear demonstration"
-      ]
-    },
-    {
-      "id": "demurrage-n",
-      "word": "demurrage",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "phí lưu tàu, phí lưu container quá hạn",
-          "definition_en": "a charge payable to a shipping company for detaining a freight ship or container beyond the agreed loading or unloading period",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Port congestion caused significant delivery delays and resulted in unexpected demurrage fees.",
-          "vi": "Tình trạng tắc nghẽn cảng đã gây ra sự chậm trễ giao hàng đáng kể và phát sinh phí lưu tàu ngoài dự kiến.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "demurrage fees",
-        "demurrage charges",
-        "incur demurrage"
-      ],
-      "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -2038,41 +1813,6 @@
       "collocations": []
     },
     {
-      "id": "direct-deposit-n",
-      "word": "direct deposit",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chuyển khoản lương hoặc tiền trực tiếp vào tài khoản",
-          "definition_en": "the electronic transfer of wages or reimbursements directly into a recipient's bank account",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BANKING",
-        "HR"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "New employees may enroll in direct deposit through the secure payroll portal.",
-          "vi": "Nhân viên mới có thể đăng ký nhận lương chuyển khoản trực tiếp qua cổng bảng lương bảo mật.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "direct deposit authorization",
-        "enroll in direct deposit",
-        "receive payment by direct deposit"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "disburse-v",
       "word": "disburse",
       "phonetic": {
@@ -2455,49 +2195,6 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "discrimination-n",
-      "word": "discrimination",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/dɪ.ˌskrɪ.mə.ˈneɪ.ʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B2",
-          "meaning_vi": "sự phân biệt đối xử",
-          "definition_en": "unfair treatment of individuals or groups based on personal traits rather than merit",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "HR",
-        "LEGAL"
-      ],
-      "word_family": [
-        {
-          "word": "discriminate",
-          "pos": "v",
-          "meaning_vi": "phân biệt; đối xử phân biệt"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Company policy bans workplace discrimination in hiring, pay, and promotions.",
-          "vi": "Chính sách công ty nghiêm cấm phân biệt đối xử tại nơi làm việc trong tuyển dụng, trả lương và thăng tiến.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "workplace discrimination",
-        "age discrimination",
-        "prevent discrimination"
-      ]
     },
     {
       "id": "disembark-v",
@@ -3335,41 +3032,6 @@
       ]
     },
     {
-      "id": "drainage-n",
-      "word": "drainage",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hệ thống thoát nước; việc tiêu thoát nước",
-          "definition_en": "the system or process used to collect and carry excess water away from an area",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "ENVIRONMENT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The new drainage system directs rainwater away from the loading area.",
-          "vi": "Hệ thống thoát nước mới dẫn nước mưa ra khỏi khu vực bốc dỡ hàng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "drainage system",
-        "drainage maintenance",
-        "stormwater drainage"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "drought-n",
       "word": "drought",
       "cefr_level": "B2",
@@ -3400,76 +3062,6 @@
         }
       ],
       "collocations": []
-    },
-    {
-      "id": "drywall-n",
-      "word": "drywall",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "tấm thạch cao; vách thạch cao",
-          "definition_en": "a building material made from gypsum board and used to form interior walls and ceilings",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The workers repaired the drywall after the electrical installation was completed.",
-          "vi": "Công nhân sửa vách thạch cao sau khi hoàn tất việc lắp đặt hệ thống điện.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "repair drywall",
-        "drywall installation",
-        "drywall partition"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "ductwork-n",
-      "word": "ductwork",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hệ thống ống dẫn khí",
-          "definition_en": "the network of ducts that distributes heated, cooled, or ventilated air through a building",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The engineers replaced damaged ductwork above the conference rooms.",
-          "vi": "Các kỹ sư đã thay thế hệ thống ống dẫn khí bị hư hỏng phía trên các phòng hội nghị.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "inspect the ductwork",
-        "damaged ductwork",
-        "ductwork installation"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "due-adj",
@@ -3654,6 +3246,414 @@
         "job duties",
         "duty manager"
       ]
+    },
+    {
+      "id": "dedicate-v",
+      "word": "dedicate",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˈde.də.ˌkeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "dành riêng; cống hiến",
+          "definition_en": "to give time, effort, or resources to a particular purpose",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "examples": [
+        {
+          "en": "The company dedicated a training room to new employees.",
+          "vi": "Công ty dành riêng một phòng đào tạo cho nhân viên mới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "dedicate time to",
+        "dedicated team",
+        "dedicated workspace"
+      ],
+      "verb_forms": {
+        "v1": "dedicate",
+        "vs_es": "dedicates",
+        "v2": "dedicated",
+        "v3": "dedicated",
+        "ving": "dedicateing"
+      }
+    },
+    {
+      "id": "demonstration-n",
+      "word": "demonstration",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˌde.mən.ˈstreɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "sự trình diễn; minh chứng",
+          "definition_en": "a practical explanation or live display showing how a product, process, or idea works",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "word_family": [
+        {
+          "word": "demonstrate",
+          "pos": "v",
+          "meaning_vi": "chứng minh; trình bày; thể hiện"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Technicians ran a live product demonstration for thirty visiting distributors.",
+          "vi": "Kỹ thuật viên đã thực hiện phần trình diễn sản phẩm trực tiếp cho ba mươi nhà phân phối tham quan.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "product demonstration",
+        "live demonstration",
+        "clear demonstration"
+      ]
+    },
+    {
+      "id": "discrimination-n",
+      "word": "discrimination",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/dɪ.ˌskrɪ.mə.ˈneɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "sự phân biệt đối xử",
+          "definition_en": "unfair treatment of individuals or groups based on personal traits rather than merit",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [
+        {
+          "word": "discriminate",
+          "pos": "v",
+          "meaning_vi": "phân biệt; đối xử phân biệt"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Company policy bans workplace discrimination in hiring, pay, and promotions.",
+          "vi": "Chính sách công ty nghiêm cấm phân biệt đối xử tại nơi làm việc trong tuyển dụng, trả lương và thăng tiến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "workplace discrimination",
+        "age discrimination",
+        "prevent discrimination"
+      ]
+    },
+    {
+      "id": "drainage-n",
+      "word": "drainage",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hệ thống thoát nước; việc tiêu thoát nước",
+          "definition_en": "the system or process used to collect and carry excess water away from an area",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The new drainage system directs rainwater away from the loading area.",
+          "vi": "Hệ thống thoát nước mới dẫn nước mưa ra khỏi khu vực bốc dỡ hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "drainage system",
+        "drainage maintenance",
+        "stormwater drainage"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "ductwork-n",
+      "word": "ductwork",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hệ thống ống dẫn khí",
+          "definition_en": "the network of ducts that distributes heated, cooled, or ventilated air through a building",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The engineers replaced damaged ductwork above the conference rooms.",
+          "vi": "Các kỹ sư đã thay thế hệ thống ống dẫn khí bị hư hỏng phía trên các phòng hội nghị.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "inspect the ductwork",
+        "damaged ductwork",
+        "ductwork installation"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "drywall-n",
+      "word": "drywall",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tấm thạch cao; vách thạch cao",
+          "definition_en": "a building material made from gypsum board and used to form interior walls and ceilings",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The workers repaired the drywall after the electrical installation was completed.",
+          "vi": "Công nhân sửa vách thạch cao sau khi hoàn tất việc lắp đặt hệ thống điện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "repair drywall",
+        "drywall installation",
+        "drywall partition"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "deficiency-n",
+      "word": "deficiency",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự thiếu hụt; thiếu sót; khiếm khuyết",
+          "definition_en": "a shortcoming or failure to meet a required standard, amount, or condition",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The inspection report identified a safety deficiency near the rear exit.",
+          "vi": "Báo cáo kiểm tra xác định một thiếu sót về an toàn gần lối thoát phía sau.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "identify a deficiency",
+        "safety deficiency",
+        "correct a deficiency"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "direct-deposit-n",
+      "word": "direct deposit",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chuyển khoản lương hoặc tiền trực tiếp vào tài khoản",
+          "definition_en": "the electronic transfer of wages or reimbursements directly into a recipient's bank account",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "New employees may enroll in direct deposit through the secure payroll portal.",
+          "vi": "Nhân viên mới có thể đăng ký nhận lương chuyển khoản trực tiếp qua cổng bảng lương bảo mật.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "direct deposit authorization",
+        "enroll in direct deposit",
+        "receive payment by direct deposit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "demurrage-n",
+      "word": "demurrage",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phí lưu tàu, phí lưu container quá hạn",
+          "definition_en": "a charge payable to a shipping company for detaining a freight ship or container beyond the agreed loading or unloading period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Port congestion caused significant delivery delays and resulted in unexpected demurrage fees.",
+          "vi": "Tình trạng tắc nghẽn cảng đã gây ra sự chậm trễ giao hàng đáng kể và phát sinh phí lưu tàu ngoài dự kiến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "demurrage fees",
+        "demurrage charges",
+        "incur demurrage"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "decontamination-n",
+      "word": "decontamination",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình khử nhiễm, làm sạch chất độc hại",
+          "definition_en": "the systematic process of neutralizing and removing chemical, biological, or radioactive contaminants from premises and equipment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The laboratory underwent thorough decontamination before researchers were permitted to re-enter the facility.",
+          "vi": "Phòng thí nghiệm đã trải qua quy trình khử nhiễm kỹ lưỡng trước khi các nhà nghiên cứu được phép quay trở lại cơ sở.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "decontamination procedure",
+        "decontamination station",
+        "thorough decontamination"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "delivery-note-n",
+      "word": "delivery note",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phiếu giao hàng",
+          "definition_en": "a document sent with goods that lists the items and quantities being delivered",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please sign the delivery note after checking the number of cartons.",
+          "vi": "Vui lòng ký phiếu giao hàng sau khi kiểm tra số lượng thùng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sign a delivery note",
+        "delivery note number",
+        "attach a delivery note"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

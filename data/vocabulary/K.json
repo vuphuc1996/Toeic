@@ -44,41 +44,6 @@
       ]
     },
     {
-      "id": "key-performance-indicator-n",
-      "word": "key performance indicator",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chỉ số đánh giá hiệu quả chính",
-          "definition_en": "a measurable value used to assess how successfully an organization or employee is achieving an important objective",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Customer retention is a key performance indicator for the service team.",
-          "vi": "Tỷ lệ giữ chân khách hàng là một chỉ số đánh giá hiệu quả chính của đội ngũ dịch vụ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "key performance indicator",
-        "define a key performance indicator",
-        "track key performance indicators"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "keynote-n",
       "word": "keynote",
       "phonetic": {
@@ -116,41 +81,6 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate"
-    },
-    {
-      "id": "keynote-speaker-n",
-      "word": "keynote speaker",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "diễn giả chính của hội nghị",
-          "definition_en": "the featured presenter who delivers the main opening or thematic address at an event",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "EVENT",
-        "MEETING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Our keynote speaker will open the annual logistics summit at nine o'clock.",
-          "vi": "Diễn giả chính của chúng ta sẽ khai mạc hội nghị thượng đỉnh hậu cần thường niên lúc chín giờ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "introduce the keynote speaker",
-        "featured keynote speaker",
-        "conference keynote speaker"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "kitchen-n",
@@ -279,6 +209,76 @@
         "knowledgeable advisor",
         "highly knowledgeable"
       ]
+    },
+    {
+      "id": "keynote-speaker-n",
+      "word": "keynote speaker",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "diễn giả chính của hội nghị",
+          "definition_en": "the featured presenter who delivers the main opening or thematic address at an event",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Our keynote speaker will open the annual logistics summit at nine o'clock.",
+          "vi": "Diễn giả chính của chúng ta sẽ khai mạc hội nghị thượng đỉnh hậu cần thường niên lúc chín giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "introduce the keynote speaker",
+        "featured keynote speaker",
+        "conference keynote speaker"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "key-performance-indicator-n",
+      "word": "key performance indicator",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chỉ số đánh giá hiệu quả chính",
+          "definition_en": "a measurable value used to assess how successfully an organization or employee is achieving an important objective",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Customer retention is a key performance indicator for the service team.",
+          "vi": "Tỷ lệ giữ chân khách hàng là một chỉ số đánh giá hiệu quả chính của đội ngũ dịch vụ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "key performance indicator",
+        "define a key performance indicator",
+        "track key performance indicators"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

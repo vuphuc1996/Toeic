@@ -1,3 +1,10 @@
+## Candidate data integrity repair — v2.95.90 Batch 032 append-only shard order (2026-12-01; no runtime version bump)
+
+- Found that Batch 032 insertion had reordered existing entries in 16 letter shards; prior record fields were unchanged, but the historical composite-hash guard correctly rejected the order change.
+- Reconstructed each affected shard from exact v2.95.89 Git blob content and appended the 40 Batch 032 records after the prior entries.
+- Recorded prior counts and Git blob SHA-1 fingerprints in the Batch 032 ledger. Added an append-only regression test verifying exact historical prefix blob hashes and ordered new suffix IDs.
+- Refreshed manifest fingerprints for the 16 corrected shards. Canonical word count and identity totals remain unchanged.
+
 ## Candidate data review — v2.95.90 follow-up: 14 Batch 031 US IPA values rechecked (2026-12-01; patch-only, not a runtime release)
 
 - Rechecked all 14 Cambridge US candidate transcriptions on their exact pronunciation pages.

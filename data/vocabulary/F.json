@@ -592,41 +592,6 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "fire-drill-n",
-      "word": "fire drill",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "diễn tập phòng cháy và thoát hiểm",
-          "definition_en": "a scheduled practice evacuation to test emergency exits and staff readiness in case of fire",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "HEALTH"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "All office personnel evacuated smoothly during Tuesday's morning fire drill.",
-          "vi": "Toàn thể nhân viên văn phòng đã sơ tán trật tự trong buổi diễn tập thoát hiểm sáng thứ Ba.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "scheduled fire drill",
-        "conduct a fire drill",
-        "participate in a fire drill"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "fireproof-adj",
       "word": "fireproof",
       "phonetic": {
@@ -966,49 +931,6 @@
       "level_basis": "editorial-estimate"
     },
     {
-      "id": "flexibly-adv",
-      "word": "flexibly",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ˈflek.sə.bli/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "cefr_level": "B2",
-          "meaning_vi": "một cách linh hoạt",
-          "definition_en": "in an adaptable way that adjusts easily to changing circumstances or schedules",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "HR",
-        "BUSINESS"
-      ],
-      "word_family": [
-        {
-          "word": "flexible",
-          "pos": "adj",
-          "meaning_vi": "linh hoạt; mềm dẻo"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Support agents work flexibly across evening shifts during seasonal sales.",
-          "vi": "Nhân viên hỗ trợ làm việc linh hoạt theo các ca tối trong mùa khuyến mãi.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "respond flexibly",
-        "schedule flexibly",
-        "operate flexibly"
-      ]
-    },
-    {
       "id": "flight-attendant-n",
       "word": "flight attendant",
       "cefr_level": "A2",
@@ -1155,41 +1077,6 @@
         "prices fluctuate",
         "fluctuate significantly"
       ]
-    },
-    {
-      "id": "focus-group-n",
-      "word": "focus group",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nhóm thảo luận khảo sát thị trường",
-          "definition_en": "a small, demographically diverse panel gathered to give guided feedback on a product or campaign",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "MARKETING",
-        "MEETING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Feedback from a consumer focus group led designers to simplify the bottle cap.",
-          "vi": "Phản hồi từ nhóm thảo luận khảo sát người tiêu dùng đã giúp đội thiết kế đơn giản hóa nắp chai.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "conduct a focus group",
-        "focus group study",
-        "focus group participant"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "forecast-v",
@@ -1348,41 +1235,6 @@
         "foreseeable risk"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "forklift-n",
-      "word": "forklift",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "xe nâng hàng",
-          "definition_en": "a powered industrial vehicle with two metal arms used to lift and move heavy loads",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "A2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "SHIPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "A trained operator used a forklift to move the pallets into storage.",
-          "vi": "Một người vận hành đã qua đào tạo sử dụng xe nâng để chuyển các pa-lét vào kho.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "operate a forklift",
-        "forklift operator",
-        "forklift truck"
-      ],
-      "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -1578,41 +1430,6 @@
       "level_basis": "editorial-estimate"
     },
     {
-      "id": "freight-charge-n",
-      "word": "freight charge",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "cước phí vận chuyển hàng hóa",
-          "definition_en": "the fee billed by a carrier for transporting commercial goods from an origin to a destination",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The supplier agreed to waive the freight charge on expedited replacement shipments.",
-          "vi": "Nhà cung cấp đồng ý miễn cước phí vận chuyển đối với các lô hàng thay thế chuyển nhanh.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "prepaid freight charge",
-        "standard freight charge",
-        "waive the freight charge"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "frequent-adj",
       "word": "frequent",
       "cefr_level": "B1",
@@ -1779,41 +1596,6 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "fulfillment-center-n",
-      "word": "fulfillment center",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "trung tâm xử lý và hoàn tất đơn hàng",
-          "definition_en": "a warehouse where customer orders are stored, picked, packed, and prepared for dispatch",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "SHOPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Online orders are packed at the fulfillment center before being dispatched.",
-          "vi": "Các đơn đặt hàng trực tuyến được đóng gói tại trung tâm xử lý đơn hàng trước khi gửi đi.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "automated fulfillment center",
-        "fulfillment center operations",
-        "fulfillment center staff"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "function-v",
       "word": "function",
       "cefr_level": "A2",
@@ -1869,6 +1651,224 @@
         "main function",
         "function properly"
       ]
+    },
+    {
+      "id": "flexibly-adv",
+      "word": "flexibly",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˈflek.sə.bli/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "cefr_level": "B2",
+          "meaning_vi": "một cách linh hoạt",
+          "definition_en": "in an adaptable way that adjusts easily to changing circumstances or schedules",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [
+        {
+          "word": "flexible",
+          "pos": "adj",
+          "meaning_vi": "linh hoạt; mềm dẻo"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Support agents work flexibly across evening shifts during seasonal sales.",
+          "vi": "Nhân viên hỗ trợ làm việc linh hoạt theo các ca tối trong mùa khuyến mãi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "respond flexibly",
+        "schedule flexibly",
+        "operate flexibly"
+      ]
+    },
+    {
+      "id": "freight-charge-n",
+      "word": "freight charge",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "cước phí vận chuyển hàng hóa",
+          "definition_en": "the fee billed by a carrier for transporting commercial goods from an origin to a destination",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The supplier agreed to waive the freight charge on expedited replacement shipments.",
+          "vi": "Nhà cung cấp đồng ý miễn cước phí vận chuyển đối với các lô hàng thay thế chuyển nhanh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prepaid freight charge",
+        "standard freight charge",
+        "waive the freight charge"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "focus-group-n",
+      "word": "focus group",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhóm thảo luận khảo sát thị trường",
+          "definition_en": "a small, demographically diverse panel gathered to give guided feedback on a product or campaign",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Feedback from a consumer focus group led designers to simplify the bottle cap.",
+          "vi": "Phản hồi từ nhóm thảo luận khảo sát người tiêu dùng đã giúp đội thiết kế đơn giản hóa nắp chai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "conduct a focus group",
+        "focus group study",
+        "focus group participant"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "fire-drill-n",
+      "word": "fire drill",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "diễn tập phòng cháy và thoát hiểm",
+          "definition_en": "a scheduled practice evacuation to test emergency exits and staff readiness in case of fire",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All office personnel evacuated smoothly during Tuesday's morning fire drill.",
+          "vi": "Toàn thể nhân viên văn phòng đã sơ tán trật tự trong buổi diễn tập thoát hiểm sáng thứ Ba.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "scheduled fire drill",
+        "conduct a fire drill",
+        "participate in a fire drill"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "forklift-n",
+      "word": "forklift",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "xe nâng hàng",
+          "definition_en": "a powered industrial vehicle with two metal arms used to lift and move heavy loads",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A trained operator used a forklift to move the pallets into storage.",
+          "vi": "Một người vận hành đã qua đào tạo sử dụng xe nâng để chuyển các pa-lét vào kho.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "operate a forklift",
+        "forklift operator",
+        "forklift truck"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "fulfillment-center-n",
+      "word": "fulfillment center",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "trung tâm xử lý và hoàn tất đơn hàng",
+          "definition_en": "a warehouse where customer orders are stored, picked, packed, and prepared for dispatch",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Online orders are packed at the fulfillment center before being dispatched.",
+          "vi": "Các đơn đặt hàng trực tuyến được đóng gói tại trung tâm xử lý đơn hàng trước khi gửi đi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "automated fulfillment center",
+        "fulfillment center operations",
+        "fulfillment center staff"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }
