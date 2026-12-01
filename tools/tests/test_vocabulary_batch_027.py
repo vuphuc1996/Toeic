@@ -62,6 +62,7 @@ class VocabularyBatch027Tests(unittest.TestCase):
             {row["id"] for row in self.batch_028["words"]}
             | {row["id"] for row in self.batch_029["words"]}
             | {row["id"] for row in self.batch_031["words"]}
+            | {row["id"] for row in self.batch_032["words"]}
         )
         for document in documents.values():
             document["words"] = [row for row in document["words"] if row["id"] not in later_ids]

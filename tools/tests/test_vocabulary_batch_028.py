@@ -35,6 +35,8 @@ class VocabularyBatch028Tests(unittest.TestCase):
         self.assertEqual(self.manifest["previousReleaseTotalWords"], 1314)
         profile_1181 = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1181)
         self.assertEqual(profile_1181["releaseAdditionIds"][:40], ids)
+        self.assertEqual(profile_1181["releaseAdditionIds"][-40:], [row["id"] for row in read_json("data/vocabulary/batch-032.json")["words"]])
+        self.assertEqual(len(profile_1181["releaseAdditionIds"]), 173)
         self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
         self.assertEqual(self.batch["ipaSummary"]["populated"], 0)
         self.assertEqual(self.batch["ipaSummary"]["leftBlank"], 40)
