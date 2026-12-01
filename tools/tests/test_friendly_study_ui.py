@@ -181,7 +181,7 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn("color: var(--ds-color-muted);", flow)
         self.assertIn("font-size: var(--ds-font-caption);", flow)
         self.assertIn('content: "Đang làm";', flow)
-        self.assertNotRegex(flow, r"\.mock-guided-flow-time (?:small|span)\\s*\\{[^}]*font-size:\\s*(?:8|9|10)px")
+        self.assertNotRegex(flow, r"\.mock-guided-flow-time (?:small|span)\s*\{[^}]*font-size:\s*(?:8|9|10)px")
         guided = HTML.split('id="mockGuidedFlow"', 1)[1].split("</section>", 1)[0]
         self.assertNotIn('aria-live="polite"', guided.split(">", 1)[0])
         self.assertIn('id="mockFlowLeadIn" aria-live="polite"', guided)
@@ -189,8 +189,10 @@ class FriendlyStudyUiTests(unittest.TestCase):
 
     def test_p0_mock_answers_use_shared_button_and_minimum_height_tokens(self):
         design = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
-        self.assertIn(".mock-choice-button { min-height: var(--ds-option-min); font-size: var(--ds-font-button) !important;", design)
-        self.assertNotIn(".mock-choice-button > strong { font-size: 13px !important; }", design)
+        self.assertIn(".mock-choice-button { min-height: var(--ds-option-min); line-height: 1.5; }", design)
+        self.assertNotIn(".mock-choice-button>strong,", design)
+        self.assertNotRegex(design, r"\.mock-choice-button\s*\{[^}]*font-size:[^}]*!important")
+        self.assertIn(".mock-choice-button, .mock-audio-button, .mock-map-button", design)
 
     def test_p0_search_controls_have_explicit_accessible_names(self):
         labels = {

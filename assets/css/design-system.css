@@ -960,8 +960,6 @@ body :where(
   .metric-icon,
   .mobile-group-option small,
   .mock-audio-button,
-  .mock-choice-button,
-  .mock-choice-button>strong,
   .mock-exam-bottom,
   .mock-exam-bottom button,
   .mock-exam-brand small,
@@ -1410,7 +1408,7 @@ input, select, textarea { border-color: var(--ds-color-border-strong); }
 .mock-question-line h4,
 .mock-review-question h4 { font-size: 16px !important; line-height: 1.58; }
 .mock-reading-passage pre { font-size: 15px !important; line-height: 1.72; }
-.mock-choice-button { min-height: var(--ds-option-min); font-size: var(--ds-font-button) !important; line-height: 1.5; }
+.mock-choice-button { min-height: var(--ds-option-min); line-height: 1.5; }
 .mock-exam-sectionbar p,
 .mock-map-head strong,
 .mock-map-head small,
