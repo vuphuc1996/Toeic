@@ -93,9 +93,9 @@ class ReleaseDocSyncTests(unittest.TestCase):
 
     def test_inventory_totals_consistency_across_docs(self):
         # Vocabulary & Guided Pathway
-        self.assertIn("1,314", self.current_version)
+        self.assertIn("1,354", self.current_version)
         self.assertIn("1,149", self.current_version)
-        self.assertIn("165", self.current_version)
+        self.assertIn("205", self.current_version)
         self.assertIn("6/6", self.current_version)
 
         # Listening

@@ -1,0 +1,97 @@
+"""Regression checks for TOEIC vocabulary expansion Batch 032."""
+from __future__ import annotations
+
+import hashlib
+import json
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def read_json(rel: str):
+    return json.loads((ROOT / rel).read_text(encoding="utf-8"))
+
+
+class VocabularyBatch032Tests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.manifest = read_json("data/manifest.json")
+        cls.batch = read_json("data/vocabulary/batch-032.json")
+        cls.baseline = read_json("tools/baseline-ids.json")
+        cls.canonical = {}
+        cls.canonical_letter = {}
+        for item in cls.manifest["letters"]:
+            doc = read_json(item["file"].removeprefix("./"))
+            for row in doc["words"]:
+                cls.canonical[row["id"]] = row
+                cls.canonical_letter[row["id"]] = item["letter"]
+
+    def test_release_metadata_and_inventory_delta(self):
+        self.assertEqual(self.batch["batch"], "032")
+        self.assertEqual(self.batch["version"], "2.95.90")
+        self.assertEqual(self.batch["count"], 40)
+        self.assertEqual(len(self.batch["words"]), 40)
+        ids = [row["id"] for row in self.batch["words"]]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertEqual(self.manifest["version"], "2.95.90")
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1314)
+        self.assertEqual(self.manifest["totalWords"], 1354)
+        self.assertEqual(self.manifest["releaseAdditionIds"], ids)
+        profile = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1314)
+        self.assertEqual(profile["releaseAdditionIds"], ids)
+        self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
+        self.assertEqual(self.batch["ipaSummary"]["populated"], 0)
+        self.assertEqual(self.batch["ipaSummary"]["leftBlank"], 40)
+        self.assertEqual(self.batch["reciprocalLinksSummary"]["addedReciprocalLinks"], 0)
+
+    def test_each_batch_record_matches_canonical_inventory(self):
+        for row in self.batch["words"]:
+            with self.subTest(record=row["id"]):
+                self.assertIn(row["id"], self.canonical)
+                self.assertEqual(self.canonical[row["id"]], row)
+                self.assertEqual(row["word"][0].upper(), self.canonical_letter[row["id"]])
+                self.assertEqual(row["senses"][0]["pos"], "n")
+                self.assertEqual(row["cefr_level"], row["senses"][0]["cefr_level"])
+                self.assertEqual(row["phonetic"], {})
+                self.assertEqual(row["word_family"], [])
+                self.assertIsNone(row["verb_forms"])
+                self.assertGreaterEqual(len(row["collocations"]), 3)
+                self.assertTrue(row["examples"][0]["en"].strip())
+                self.assertTrue(row["examples"][0]["vi"].strip())
+                self.assertEqual(row["examples"][0]["sense_index"], 0)
+
+    def test_headwords_topics_and_cefr_delta_are_consistent(self):
+        words = [row["word"].casefold() for row in self.batch["words"]]
+        ids = [row["id"] for row in self.batch["words"]]
+        self.assertEqual(len(words), len(set(words)))
+        self.assertEqual(len(ids), len(set(ids)))
+        categories = {item["id"] for item in read_json("data/categories.json")["categories"]}
+        for row in self.batch["words"]:
+            self.assertTrue(row["topics"])
+            self.assertTrue(set(row["topics"]).issubset(categories))
+            self.assertTrue(all(s["definition_en"].strip() and s["meaning_vi"].strip() for s in row["senses"]))
+        delta = {level: sum(1 for row in self.batch["words"] if row["cefr_level"] == level)
+                 for level in ("A1", "A2", "B1", "B2", "C1")}
+        self.assertEqual(delta, {"A1": 0, "A2": 2, "B1": 16, "B2": 13, "C1": 9})
+        self.assertEqual(self.batch["cefrDelta"], delta)
+        self.assertEqual(self.manifest["cefrLevels"], {"A1": 61, "A2": 244, "B1": 378, "B2": 521, "C1": 150})
+
+    def test_canonical_baseline_matches_the_full_release_inventory(self):
+        canonical_ids = sorted(self.canonical)
+        self.assertEqual(self.baseline["count"], 1354)
+        self.assertEqual(self.baseline["ids"], canonical_ids)
+        self.assertEqual(self.baseline["idSetSha256"], hashlib.sha256("\n".join(canonical_ids).encode("utf-8")).hexdigest())
+
+    def test_source_and_ipa_policy_is_explicit(self):
+        self.assertEqual(self.batch["sources"], [])
+        self.assertIn("independent lexical review pending", self.batch["editorialStatus"])
+        self.assertIn("No US IPA is supplied", self.batch["sourcePolicy"])
+
+    def test_ci_registers_this_batch_test(self):
+        workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
+        self.assertIn("-p 'test_vocabulary_batch_032.py'", workflow)
+
+
+if __name__ == "__main__":
+    unittest.main()

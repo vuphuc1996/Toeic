@@ -1,4 +1,14 @@
-## Candidate release — v2.95.89 (2026-12-01; exact-SHA Validate PASS; main unchanged)
+## Candidate release — v2.95.90 (2026-12-01; Batch 032 source update; exact-SHA CI/Pages pending; main unchanged)
+
+- Batch 032 parent HEAD: `ef12384bfd08e416c496b6cd3f153e5c3d2b94c0` (`candidate`). One source tree prepared for the 40-word addition; the branch update is protected by an expected-SHA lease.
+- Vocabulary inventory: **1,314 → 1,354** canonical headwords; 40 new original editorial noun records across 16 letter shards. Target progress: **27.08% of 5,000**.
+- IPA: **1,149 / 1,354 (84.86%)** populated; **205** deliberately blank entries, comprising the previous 165-item queue plus 40 unreviewed Batch 032 records. No IPA is fabricated.
+- CEFR editorial delta: A2 +2, B1 +16, B2 +13, C1 +9. These are editorial estimates, not official classifications. No new Word Family links.
+- Weighted measurable curriculum-build index: **85.15%** provisional, based on the current 1,354 headword denominator; not learner mastery or production acceptance.
+- Validation boundary: record structure, uniqueness, ID baseline, CEFR delta and Git blob hash calculations are checked while preparing the source tree; full project tests, remote CI and Pages deployment remain pending. FullSource package not generated.
+- Protected scope: no listening/reading/grammar questions, question/choice IDs, answer keys, scoring, Mock eligibility, IndexedDB v1, learner data, UI redesign, backend or Cloudflare changes. `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`.
+
+## Previous candidate release — v2.95.89 (2026-12-01; predecessor CI evidence; main unchanged)
 
 - Candidate batch base: 1e935a582ab95a69864f131b35c41e314513485e (v2.95.88). Candidate Pages run [46566404414](https://github.com/vuphuc1996/Toeic/actions/runs/46566404414) passed on SHA `ff80c02fbb08cfa27cdc2b674298353f52a4949b`. Corrected exact-SHA Validate run [46574298347](https://github.com/vuphuc1996/Toeic/actions/runs/46574298347) passed **980/980 Python tests** on SHA `431a469b834ea98e9cecc650221bdfce26921b95`.
 - Startup restore failure fix: `refreshPracticeModeAvailability()` now uses `$$()` for all practice-mode tile collections, preventing `tiles is not iterable` and the related `.some()` call failure when restoring progress/settings. No local values are deleted or rewritten.
@@ -12,7 +22,7 @@
 
 **Phiên bản mã nguồn đang kiểm kê:** v2.95.89
 
-## Current release — v2.95.89
+## Previous release detail — v2.95.89
 
 - Runtime data integrity: 44/44 JSON payload files referenced in Service Worker REQUIRED are listed in the manifest and validated against their exact Git Blob SHA-1 before parsing. The manifest itself is checked by release version because it cannot safely self-hash.
 - Mixed-release recovery: a fingerprint mismatch forces one cache-bypassing network fetch; a second mismatch stops initialization and identifies the exact file rather than silently using stale data.

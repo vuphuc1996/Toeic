@@ -1,0 +1,1460 @@
+{
+  "schemaVersion": 1,
+  "batch": "032",
+  "version": "2.95.90",
+  "focus": "TOEIC workplace operations: HR and payroll, accounting, purchasing, logistics, customs, facilities, and trade compliance",
+  "count": 40,
+  "editorialStatus": "original editorial draft; independent lexical review pending; CEFR levels are editorial estimates by sense",
+  "sourcePolicy": "Headwords were checked against the existing canonical letter inventories before inclusion. Definitions, Vietnamese meanings, workplace examples and collocations are original project-authored editorial drafts; specialist/legal wording and sense boundaries require independent lexical review. No US IPA is supplied because exact-headword pronunciation evidence has not been independently reviewed. No Word Family links are added without an exact, sense-matched canonical relationship. CEFR labels are editorial estimates, not official alignment.",
+  "sources": [],
+  "ipaSummary": {
+    "populated": 0,
+    "leftBlank": 40,
+    "blankWords": [
+      "annual leave",
+      "accounts payable",
+      "accounts receivable",
+      "administrative leave",
+      "air freight",
+      "cargo handling",
+      "career break",
+      "code of conduct",
+      "customs broker",
+      "cycle count",
+      "cash advance",
+      "certificate of origin",
+      "delivery note",
+      "employee turnover",
+      "employment agency",
+      "expense account",
+      "export license",
+      "forklift",
+      "fulfillment center",
+      "import license",
+      "import quota",
+      "job description",
+      "key performance indicator",
+      "loading bay",
+      "maternity leave",
+      "minimum order quantity",
+      "notice period",
+      "order processing",
+      "packing list",
+      "parental leave",
+      "pay raise",
+      "pay stub",
+      "power outage",
+      "purchase requisition",
+      "safety stock",
+      "security deposit",
+      "sick leave",
+      "succession planning",
+      "trade agreement",
+      "work permit"
+    ]
+  },
+  "reciprocalLinksSummary": {
+    "addedReciprocalLinks": 0,
+    "modifiedExistingRecords": 0,
+    "note": "All 40 new records have empty word_family arrays. No relationship was inferred from topic similarity or surface spelling."
+  },
+  "cefrDelta": {
+    "A1": 0,
+    "A2": 2,
+    "B1": 16,
+    "B2": 13,
+    "C1": 9
+  },
+  "words": [
+    {
+      "id": "annual-leave-n",
+      "word": "annual leave",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghỉ phép năm",
+          "definition_en": "paid time away from work that an employee can use for vacation or personal reasons",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Employees must request annual leave at least two weeks before their planned vacation.",
+          "vi": "Nhân viên phải xin nghỉ phép năm ít nhất hai tuần trước kỳ nghỉ dự kiến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "take annual leave",
+        "annual leave entitlement",
+        "annual leave request"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "accounts-payable-n",
+      "word": "accounts payable",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "các khoản phải trả",
+          "definition_en": "money that a business owes to suppliers for goods or services it has received, usually on credit",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The accounts payable team checks supplier invoices before the Friday payment run.",
+          "vi": "Bộ phận kế toán công nợ phải trả kiểm tra hóa đơn nhà cung cấp trước đợt thanh toán vào thứ Sáu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "accounts payable department",
+        "accounts payable ledger",
+        "outstanding accounts payable"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "accounts-receivable-n",
+      "word": "accounts receivable",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "các khoản phải thu",
+          "definition_en": "money that customers owe a business for goods or services already supplied",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The accountant contacted the client about an overdue accounts receivable balance.",
+          "vi": "Kế toán đã liên hệ khách hàng về khoản phải thu quá hạn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "accounts receivable balance",
+        "accounts receivable department",
+        "overdue accounts receivable"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "administrative-leave-n",
+      "word": "administrative leave",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghỉ tạm thời theo quyết định quản lý",
+          "definition_en": "a temporary period when an employee is relieved of normal duties, often while an internal review is conducted",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The director was placed on administrative leave while the audit was underway.",
+          "vi": "Giám đốc được tạm thời miễn nhiệm vụ trong thời gian cuộc kiểm toán đang diễn ra.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "paid administrative leave",
+        "place someone on administrative leave",
+        "administrative leave policy"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "air-freight-n",
+      "word": "air freight",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vận tải hàng hóa bằng đường hàng không",
+          "definition_en": "the transportation of goods by aircraft",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The urgent replacement parts were sent by air freight to meet the production deadline.",
+          "vi": "Các linh kiện thay thế khẩn cấp được gửi bằng đường hàng không để kịp thời hạn sản xuất.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "air freight service",
+        "air freight charge",
+        "ship by air freight"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "cargo-handling-n",
+      "word": "cargo handling",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc bốc dỡ và xử lý hàng hóa",
+          "definition_en": "the loading, unloading, moving, and sorting of goods during transportation",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Cargo handling fees are listed separately on the port invoice.",
+          "vi": "Phí bốc dỡ hàng hóa được liệt kê riêng trên hóa đơn cảng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "cargo handling equipment",
+        "cargo handling fee",
+        "cargo handling operations"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "career-break-n",
+      "word": "career break",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thời gian tạm ngừng sự nghiệp",
+          "definition_en": "a period when someone stops working, usually to study, travel, or deal with personal responsibilities",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CAREER",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "She took a career break to complete a professional qualification.",
+          "vi": "Cô ấy tạm ngừng công việc một thời gian để hoàn thành một chứng chỉ nghề nghiệp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "take a career break",
+        "return from a career break",
+        "planned career break"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "code-of-conduct-n",
+      "word": "code of conduct",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy tắc ứng xử",
+          "definition_en": "a set of rules describing the standards of behaviour expected from members of an organization",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All new employees must sign the code of conduct during orientation.",
+          "vi": "Tất cả nhân viên mới phải ký xác nhận quy tắc ứng xử trong buổi định hướng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "employee code of conduct",
+        "comply with the code of conduct",
+        "code of conduct policy"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "customs-broker-n",
+      "word": "customs broker",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đại lý khai báo hải quan",
+          "definition_en": "a person or company authorized to prepare customs documents and arrange clearance for imported or exported goods",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Our customs broker prepared the import declaration before the shipment arrived.",
+          "vi": "Đại lý khai báo hải quan của chúng tôi đã chuẩn bị tờ khai nhập khẩu trước khi lô hàng đến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "licensed customs broker",
+        "appoint a customs broker",
+        "customs broker fee"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "cycle-count-n",
+      "word": "cycle count",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc kiểm kê luân phiên",
+          "definition_en": "a method of inventory control in which selected items are counted regularly rather than counting all stock at once",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The warehouse conducts a cycle count of high-value items every Monday.",
+          "vi": "Kho tiến hành kiểm kê luân phiên các mặt hàng có giá trị cao vào mỗi thứ Hai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "conduct a cycle count",
+        "cycle count schedule",
+        "cycle count variance"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "cash-advance-n",
+      "word": "cash advance",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản tiền tạm ứng",
+          "definition_en": "money given or borrowed before it is normally due, often to cover expenses that will be incurred later",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The regional manager requested a cash advance to cover local travel expenses.",
+          "vi": "Quản lý khu vực đã yêu cầu tạm ứng tiền để chi trả các khoản đi lại tại địa phương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "request a cash advance",
+        "approve a cash advance",
+        "cash advance limit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "certificate-of-origin-n",
+      "word": "certificate of origin",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giấy chứng nhận xuất xứ",
+          "definition_en": "an official document stating the country in which exported goods were produced or manufactured",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The exporter attached a certificate of origin to the customs documents.",
+          "vi": "Nhà xuất khẩu đã đính kèm giấy chứng nhận xuất xứ vào bộ chứng từ hải quan.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "issue a certificate of origin",
+        "certificate of origin form",
+        "verify a certificate of origin"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "delivery-note-n",
+      "word": "delivery note",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phiếu giao hàng",
+          "definition_en": "a document sent with goods that lists the items and quantities being delivered",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please sign the delivery note after checking the number of cartons.",
+          "vi": "Vui lòng ký phiếu giao hàng sau khi kiểm tra số lượng thùng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sign a delivery note",
+        "delivery note number",
+        "attach a delivery note"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "employee-turnover-n",
+      "word": "employee turnover",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tỷ lệ nhân viên nghỉ việc và được thay thế",
+          "definition_en": "the rate at which employees leave an organization and are replaced over a particular period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company introduced flexible schedules to reduce employee turnover.",
+          "vi": "Công ty áp dụng lịch làm việc linh hoạt để giảm tỷ lệ nhân viên nghỉ việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "high employee turnover",
+        "reduce employee turnover",
+        "employee turnover rate"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "employment-agency-n",
+      "word": "employment agency",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "công ty môi giới việc làm",
+          "definition_en": "a business that helps people find jobs and helps employers recruit workers",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The employment agency sent three qualified candidates for the accounting position.",
+          "vi": "Công ty môi giới việc làm đã gửi ba ứng viên đủ tiêu chuẩn cho vị trí kế toán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "private employment agency",
+        "register with an employment agency",
+        "employment agency fee"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "expense-account-n",
+      "word": "expense account",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tài khoản hoặc hạn mức chi phí công tác",
+          "definition_en": "a company account or approved budget used to record and pay for an employee's business expenses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Each department has an expense account for approved business travel.",
+          "vi": "Mỗi phòng ban có một tài khoản chi phí dành cho các chuyến công tác được phê duyệt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "company expense account",
+        "expense account policy",
+        "charge to an expense account"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "export-license-n",
+      "word": "export license",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giấy phép xuất khẩu",
+          "definition_en": "official permission required to export particular goods from a country",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The manufacturer obtained an export license before shipping the controlled equipment.",
+          "vi": "Nhà sản xuất đã xin giấy phép xuất khẩu trước khi vận chuyển thiết bị thuộc diện kiểm soát.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "apply for an export license",
+        "export license requirement",
+        "valid export license"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "forklift-n",
+      "word": "forklift",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "xe nâng hàng",
+          "definition_en": "a powered industrial vehicle with two metal arms used to lift and move heavy loads",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A trained operator used a forklift to move the pallets into storage.",
+          "vi": "Một người vận hành đã qua đào tạo sử dụng xe nâng để chuyển các pa-lét vào kho.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "operate a forklift",
+        "forklift operator",
+        "forklift truck"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "fulfillment-center-n",
+      "word": "fulfillment center",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "trung tâm xử lý và hoàn tất đơn hàng",
+          "definition_en": "a warehouse where customer orders are stored, picked, packed, and prepared for dispatch",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Online orders are packed at the fulfillment center before being dispatched.",
+          "vi": "Các đơn đặt hàng trực tuyến được đóng gói tại trung tâm xử lý đơn hàng trước khi gửi đi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "automated fulfillment center",
+        "fulfillment center operations",
+        "fulfillment center staff"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "import-license-n",
+      "word": "import license",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giấy phép nhập khẩu",
+          "definition_en": "official permission required to bring particular goods into a country",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The distributor applied for an import license before ordering the regulated devices.",
+          "vi": "Nhà phân phối đã xin giấy phép nhập khẩu trước khi đặt mua các thiết bị thuộc diện quản lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "apply for an import license",
+        "import license requirement",
+        "valid import license"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "import-quota-n",
+      "word": "import quota",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hạn ngạch nhập khẩu",
+          "definition_en": "a government limit on the quantity or value of a product that may be imported during a specified period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The new import quota limits the amount of steel that can enter the country.",
+          "vi": "Hạn ngạch nhập khẩu mới giới hạn lượng thép được phép đưa vào quốc gia.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "import quota limit",
+        "impose an import quota",
+        "quota allocation"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "job-description-n",
+      "word": "job description",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bản mô tả công việc",
+          "definition_en": "a written summary of the duties, responsibilities, and qualifications required for a job",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The job description lists the required qualifications and daily responsibilities.",
+          "vi": "Bản mô tả công việc liệt kê các tiêu chuẩn cần có và trách nhiệm hằng ngày.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "write a job description",
+        "job description template",
+        "detailed job description"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "key-performance-indicator-n",
+      "word": "key performance indicator",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chỉ số đánh giá hiệu quả chính",
+          "definition_en": "a measurable value used to assess how successfully an organization or employee is achieving an important objective",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Customer retention is a key performance indicator for the service team.",
+          "vi": "Tỷ lệ giữ chân khách hàng là một chỉ số đánh giá hiệu quả chính của đội ngũ dịch vụ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "key performance indicator",
+        "define a key performance indicator",
+        "track key performance indicators"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "loading-bay-n",
+      "word": "loading bay",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khu vực bốc dỡ hàng",
+          "definition_en": "a designated area at a building where vehicles are loaded or unloaded",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Drivers must wait at the loading bay until a dock supervisor directs them.",
+          "vi": "Tài xế phải chờ tại khu vực bốc dỡ cho đến khi người giám sát bến hướng dẫn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "loading bay door",
+        "loading bay schedule",
+        "loading bay area"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "maternity-leave-n",
+      "word": "maternity leave",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghỉ thai sản",
+          "definition_en": "a period of authorized absence from work granted to a woman before or after the birth of a child",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The employee arranged her maternity leave with the human resources department.",
+          "vi": "Nhân viên đã sắp xếp thời gian nghỉ thai sản với phòng nhân sự.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "maternity leave benefits",
+        "take maternity leave",
+        "maternity leave policy"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "minimum-order-quantity-n",
+      "word": "minimum order quantity",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "số lượng đặt hàng tối thiểu",
+          "definition_en": "the smallest number of units that a supplier is willing to accept in a single order",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The supplier's minimum order quantity is 500 units per shipment.",
+          "vi": "Số lượng đặt hàng tối thiểu của nhà cung cấp là 500 đơn vị mỗi lô.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "minimum order quantity requirement",
+        "meet the minimum order quantity",
+        "minimum order quantity per item"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "notice-period-n",
+      "word": "notice period",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thời hạn báo trước",
+          "definition_en": "the amount of time an employee or contracting party must give before leaving a job or ending an agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Employees are required to give four weeks' notice before resigning.",
+          "vi": "Nhân viên phải báo trước bốn tuần trước khi nghỉ việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "serve a notice period",
+        "contractual notice period",
+        "notice period requirement"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "order-processing-n",
+      "word": "order processing",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình xử lý đơn hàng",
+          "definition_en": "the series of steps involved in receiving, checking, preparing, and dispatching a customer order",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Automated order processing reduced the time between checkout and dispatch.",
+          "vi": "Quy trình xử lý đơn hàng tự động đã rút ngắn thời gian từ lúc thanh toán đến khi gửi hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "order processing system",
+        "order processing time",
+        "automated order processing"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "packing-list-n",
+      "word": "packing list",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phiếu kê đóng gói",
+          "definition_en": "a document that lists the contents, quantities, and package details of a shipment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The packing list shows the contents and weight of each package.",
+          "vi": "Phiếu kê đóng gói thể hiện thành phần và trọng lượng của từng kiện hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prepare a packing list",
+        "packing list details",
+        "packing list discrepancy"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "parental-leave-n",
+      "word": "parental leave",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghỉ phép dành cho cha mẹ",
+          "definition_en": "a period of authorized absence from work granted to a parent after the birth or adoption of a child",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Both parents may request parental leave under the company's family policy.",
+          "vi": "Cả cha và mẹ đều có thể xin nghỉ phép theo chính sách gia đình của công ty.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "paid parental leave",
+        "parental leave policy",
+        "take parental leave"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "pay-raise-n",
+      "word": "pay raise",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc tăng lương",
+          "definition_en": "an increase in the amount of money an employee is paid for their work",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The technician received a pay raise after completing the certification program.",
+          "vi": "Kỹ thuật viên được tăng lương sau khi hoàn thành chương trình chứng chỉ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "annual pay raise",
+        "receive a pay raise",
+        "pay raise request"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "pay-stub-n",
+      "word": "pay stub",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phiếu lương chi tiết",
+          "definition_en": "a document showing an employee's earnings, deductions, and take-home pay for a pay period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Employees can download their pay stub from the payroll portal.",
+          "vi": "Nhân viên có thể tải phiếu lương chi tiết từ cổng thông tin tiền lương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "electronic pay stub",
+        "pay stub deduction",
+        "review a pay stub"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "power-outage-n",
+      "word": "power outage",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự cố mất điện",
+          "definition_en": "a temporary interruption in the supply of electricity to a building or area",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A power outage interrupted operations at the regional office for two hours.",
+          "vi": "Sự cố mất điện đã làm gián đoạn hoạt động tại văn phòng khu vực trong hai giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "unexpected power outage",
+        "power outage warning",
+        "prolonged power outage"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "purchase-requisition-n",
+      "word": "purchase requisition",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phiếu yêu cầu mua hàng nội bộ",
+          "definition_en": "an internal document requesting approval to purchase goods or services before a purchase order is issued",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The department head approved a purchase requisition for replacement monitors.",
+          "vi": "Trưởng bộ phận đã phê duyệt phiếu yêu cầu mua màn hình thay thế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "submit a purchase requisition",
+        "approve a purchase requisition",
+        "purchase requisition form"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "safety-stock-n",
+      "word": "safety stock",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lượng hàng tồn kho an toàn",
+          "definition_en": "extra inventory kept to reduce the risk of running out of goods when demand rises or deliveries are delayed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The warehouse increased its safety stock to protect against supply delays.",
+          "vi": "Kho đã tăng lượng hàng tồn kho an toàn để phòng ngừa việc giao hàng bị chậm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "maintain safety stock",
+        "safety stock level",
+        "safety stock inventory"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "security-deposit-n",
+      "word": "security deposit",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tiền đặt cọc bảo đảm",
+          "definition_en": "money paid in advance and held to cover possible damage, unpaid rent, or other obligations under an agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The landlord will return the security deposit after the office inspection.",
+          "vi": "Chủ nhà sẽ hoàn trả tiền đặt cọc sau khi kiểm tra văn phòng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "refundable security deposit",
+        "pay a security deposit",
+        "security deposit receipt"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "sick-leave-n",
+      "word": "sick leave",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghỉ ốm",
+          "definition_en": "authorized time away from work because an employee is ill or needs medical care",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Employees should notify their supervisor before taking sick leave.",
+          "vi": "Nhân viên nên thông báo cho quản lý trước khi nghỉ ốm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "take sick leave",
+        "paid sick leave",
+        "sick leave request"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "succession-planning-n",
+      "word": "succession planning",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hoạch định kế nhiệm",
+          "definition_en": "the process of identifying and preparing employees to take over important roles when current staff leave or retire",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Succession planning helps the company prepare employees for leadership roles.",
+          "vi": "Hoạch định kế nhiệm giúp công ty chuẩn bị nhân sự cho các vị trí lãnh đạo.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "succession planning process",
+        "succession planning strategy",
+        "succession planning program"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "trade-agreement-n",
+      "word": "trade agreement",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hiệp định thương mại",
+          "definition_en": "a formal arrangement between countries or trading parties that sets out rules and conditions for trade",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The trade agreement lowers tariffs on selected agricultural products.",
+          "vi": "Hiệp định thương mại giảm thuế quan đối với một số nông sản được lựa chọn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "bilateral trade agreement",
+        "negotiate a trade agreement",
+        "trade agreement terms"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "work-permit-n",
+      "word": "work permit",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giấy phép lao động",
+          "definition_en": "official authorization allowing a person, often a foreign national, to work legally in a particular country",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Foreign employees must obtain a valid work permit before starting their jobs.",
+          "vi": "Người lao động nước ngoài phải có giấy phép lao động hợp lệ trước khi bắt đầu công việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "valid work permit",
+        "apply for a work permit",
+        "work permit application"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    }
+  ]
+}

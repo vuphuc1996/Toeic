@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "2.95.89",
+  "version": "2.95.90",
   "letters": [
     {
       "letter": "A",
       "file": "./data/vocabulary/A.json",
-      "count": 142
+      "count": 147
     },
     {
       "letter": "B",
@@ -15,22 +15,22 @@
     {
       "letter": "C",
       "file": "./data/vocabulary/C.json",
-      "count": 180
+      "count": 187
     },
     {
       "letter": "D",
       "file": "./data/vocabulary/D.json",
-      "count": 86
+      "count": 87
     },
     {
       "letter": "E",
       "file": "./data/vocabulary/E.json",
-      "count": 74
+      "count": 78
     },
     {
       "letter": "F",
       "file": "./data/vocabulary/F.json",
-      "count": 46
+      "count": 48
     },
     {
       "letter": "G",
@@ -45,42 +45,42 @@
     {
       "letter": "I",
       "file": "./data/vocabulary/I.json",
-      "count": 64
+      "count": 66
     },
     {
       "letter": "J",
       "file": "./data/vocabulary/J.json",
-      "count": 11
+      "count": 12
     },
     {
       "letter": "K",
       "file": "./data/vocabulary/K.json",
-      "count": 6
+      "count": 7
     },
     {
       "letter": "L",
       "file": "./data/vocabulary/L.json",
-      "count": 40
+      "count": 41
     },
     {
       "letter": "M",
       "file": "./data/vocabulary/M.json",
-      "count": 40
+      "count": 42
     },
     {
       "letter": "N",
       "file": "./data/vocabulary/N.json",
-      "count": 17
+      "count": 18
     },
     {
       "letter": "O",
       "file": "./data/vocabulary/O.json",
-      "count": 43
+      "count": 44
     },
     {
       "letter": "P",
       "file": "./data/vocabulary/P.json",
-      "count": 106
+      "count": 112
     },
     {
       "letter": "Q",
@@ -95,12 +95,12 @@
     {
       "letter": "S",
       "file": "./data/vocabulary/S.json",
-      "count": 106
+      "count": 110
     },
     {
       "letter": "T",
       "file": "./data/vocabulary/T.json",
-      "count": 48
+      "count": 49
     },
     {
       "letter": "U",
@@ -115,7 +115,7 @@
     {
       "letter": "W",
       "file": "./data/vocabulary/W.json",
-      "count": 36
+      "count": 37
     },
     {
       "letter": "X",
@@ -134,51 +134,58 @@
     }
   ],
   "categories": "./data/categories.json",
-  "totalWords": 1314,
+  "totalWords": 1354,
   "cefrLevels": {
     "A1": 61,
-    "A2": 242,
-    "B1": 362,
-    "B2": 508,
-    "C1": 141
+    "A2": 244,
+    "B1": 378,
+    "B2": 521,
+    "C1": 150
   },
   "levelClassification": "editorial-estimate; review by sense before claiming official CEFR alignment",
   "totalTopics": 32,
-  "previousReleaseTotalWords": 1281,
+  "previousReleaseTotalWords": 1314,
   "releaseAdditionIds": [
-    "counteroffer-n",
-    "concessionaire-n",
-    "procure-v",
-    "request-for-proposal-n",
-    "sole-source-adj",
-    "liquidated-damages-n",
-    "demurrage-n",
-    "waybill-n",
-    "stevedore-n",
-    "cross-docking-n",
-    "replenish-v",
-    "consignment-agreement-n",
-    "bookkeeping-n",
-    "liquidity-n",
-    "chart-of-accounts-n",
-    "capital-expenditure-n",
-    "attrition-n",
-    "headhunter-n",
-    "telecommuting-n",
-    "job-fair-n",
-    "job-rotation-n",
-    "asphyxiation-n",
-    "decontamination-n",
-    "ergonomic-adj",
-    "eyewash-n",
-    "lockout-n",
-    "retrofitting-n",
-    "ventilation-system-n",
-    "cancellation-fee-n",
-    "courtesy-shuttle-n",
-    "no-show-n",
-    "lost-and-found-n",
-    "excess-baggage-n"
+    "annual-leave-n",
+    "accounts-payable-n",
+    "accounts-receivable-n",
+    "administrative-leave-n",
+    "air-freight-n",
+    "cargo-handling-n",
+    "career-break-n",
+    "code-of-conduct-n",
+    "customs-broker-n",
+    "cycle-count-n",
+    "cash-advance-n",
+    "certificate-of-origin-n",
+    "delivery-note-n",
+    "employee-turnover-n",
+    "employment-agency-n",
+    "expense-account-n",
+    "export-license-n",
+    "forklift-n",
+    "fulfillment-center-n",
+    "import-license-n",
+    "import-quota-n",
+    "job-description-n",
+    "key-performance-indicator-n",
+    "loading-bay-n",
+    "maternity-leave-n",
+    "minimum-order-quantity-n",
+    "notice-period-n",
+    "order-processing-n",
+    "packing-list-n",
+    "parental-leave-n",
+    "pay-raise-n",
+    "pay-stub-n",
+    "power-outage-n",
+    "purchase-requisition-n",
+    "safety-stock-n",
+    "security-deposit-n",
+    "sick-leave-n",
+    "succession-planning-n",
+    "trade-agreement-n",
+    "work-permit-n"
   ],
   "releaseRepairProfiles": [
     {
@@ -2249,6 +2256,51 @@
         "lost-and-found-n",
         "excess-baggage-n"
       ]
+    },
+    {
+      "previousTotalWords": 1314,
+      "releaseAdditionIds": [
+        "annual-leave-n",
+        "accounts-payable-n",
+        "accounts-receivable-n",
+        "administrative-leave-n",
+        "air-freight-n",
+        "cargo-handling-n",
+        "career-break-n",
+        "code-of-conduct-n",
+        "customs-broker-n",
+        "cycle-count-n",
+        "cash-advance-n",
+        "certificate-of-origin-n",
+        "delivery-note-n",
+        "employee-turnover-n",
+        "employment-agency-n",
+        "expense-account-n",
+        "export-license-n",
+        "forklift-n",
+        "fulfillment-center-n",
+        "import-license-n",
+        "import-quota-n",
+        "job-description-n",
+        "key-performance-indicator-n",
+        "loading-bay-n",
+        "maternity-leave-n",
+        "minimum-order-quantity-n",
+        "notice-period-n",
+        "order-processing-n",
+        "packing-list-n",
+        "parental-leave-n",
+        "pay-raise-n",
+        "pay-stub-n",
+        "power-outage-n",
+        "purchase-requisition-n",
+        "safety-stock-n",
+        "security-deposit-n",
+        "sick-leave-n",
+        "succession-planning-n",
+        "trade-agreement-n",
+        "work-permit-n"
+      ]
     }
   ],
   "integrity": {
@@ -2270,29 +2322,29 @@
     "./data/readings/reading-library.json": "d5317015d1b06e3c536a4e831ddb8a474d32d311",
     "./data/related-terms.json": "e89b8249517bc48725005d5da947b40920adbe89",
     "./data/robot/robot-library.json": "b37f8ab7beff61f5b3a11a4ac20a58d3c3b36e60",
-    "./data/vocabulary/A.json": "47adf52dec6cba22d5e267c4c0af7adb55db2b78",
+    "./data/vocabulary/A.json": "b5a0ce0d3351777f0fae0e60c84658a5deed85b0",
     "./data/vocabulary/B.json": "6beb824e7c47ff85dec3ff7aa93c00ebd8937a38",
-    "./data/vocabulary/C.json": "4adc34ace3c401d0f25a420fc978c7ae0a54be58",
-    "./data/vocabulary/D.json": "e339df7b8e4f86daa613b4efb357828a067deb26",
-    "./data/vocabulary/E.json": "bf3949277d64602a97d04d8c5ce41cc4e1d70f6f",
-    "./data/vocabulary/F.json": "f695d7708a8c97f03d3fc9331608a8b656bc2582",
+    "./data/vocabulary/C.json": "da48831c2175a96b48121df53beb2f432451d96a",
+    "./data/vocabulary/D.json": "48b363949ea860cf46b6cc861bd503bd19db3afd",
+    "./data/vocabulary/E.json": "f691c1a3f64f617677b2d0aa2425cd7a38ca939f",
+    "./data/vocabulary/F.json": "ea0c00d6bb9ac39489cf7822275915bf6d82181a",
     "./data/vocabulary/G.json": "5208819fa5e7ca4524a94c76d61c331b71bf1a68",
     "./data/vocabulary/H.json": "af1a0b8271aec3a6d1c136a6705b830324ca382b",
-    "./data/vocabulary/I.json": "5f28504e88eaf13270a184e8cc7e481210ba54f7",
-    "./data/vocabulary/J.json": "f48ae1c041aba8431e05ba928ba843c6c8728f0b",
-    "./data/vocabulary/K.json": "547c31d293dbfed2194b931ac1534fc2d5eed340",
-    "./data/vocabulary/L.json": "ac75af60affb95b409672f7cef200d049764fa37",
-    "./data/vocabulary/M.json": "1f9ff873f94571e8d1f5ed8a09417e3651e35531",
-    "./data/vocabulary/N.json": "b1c58f1eeaa6cd1b0f3ba62958b381fb00449ba5",
-    "./data/vocabulary/O.json": "27b7bb8104565803bfc5c1218c43ee909ba63bbf",
-    "./data/vocabulary/P.json": "8bb4ae97d907befa1c089d010125c3ea65845764",
+    "./data/vocabulary/I.json": "64ed3bc36663da02d5085c2c8c9a13c93aa7f393",
+    "./data/vocabulary/J.json": "bd2945b9cc5c262728395f980a13be22547318b4",
+    "./data/vocabulary/K.json": "d51a590bfafe6500e6dbde254b6cac1922f2dc08",
+    "./data/vocabulary/L.json": "1ae4c2b12f62c709eb0c36023723e92f408fcbd6",
+    "./data/vocabulary/M.json": "d34fd4d137d76059000f4db68bf607cd98163a97",
+    "./data/vocabulary/N.json": "ac5f6c3b1ee369bd3d957ca680c72c73e3d67e0d",
+    "./data/vocabulary/O.json": "de8401e70c626dac7661fe54fdead226e285c03c",
+    "./data/vocabulary/P.json": "c247f0a397f819da403f800941c35d004049883b",
     "./data/vocabulary/Q.json": "b6032a489f7ec333346f3da2bff7a45ca2d1c642",
     "./data/vocabulary/R.json": "75183d00ba341074a44471494703e72131726b32",
-    "./data/vocabulary/S.json": "e6e387684ed7e4cf623b44d30f4c1ac6b201a56e",
-    "./data/vocabulary/T.json": "b14460e551fe617384269ae245225317ea98373e",
+    "./data/vocabulary/S.json": "08be823ca5bf159d88800851a575c656fa828029",
+    "./data/vocabulary/T.json": "70c15aa583150715682aec301aa55a16a8d71970",
     "./data/vocabulary/U.json": "b10abc2498c0ccfdd66ed07820c6a39676165e60",
     "./data/vocabulary/V.json": "8a65b9ab88d74ec20f4c89b5b7503e5ff97221ab",
-    "./data/vocabulary/W.json": "5603aa22846bf5cfbb84a2dff3de666f78031cf4",
+    "./data/vocabulary/W.json": "e6e5438e2b37b2b6a2f590be5e3fcd2003be9e69",
     "./data/vocabulary/X.json": "8322c0af222bf14ce0344446f9a758ff70f9eb41",
     "./data/vocabulary/Y.json": "d9514f337a54f699771b305e726b07a83c9a483d",
     "./data/vocabulary/Z.json": "99b184847e8958db83a7e7aad6903022eae5d00e"

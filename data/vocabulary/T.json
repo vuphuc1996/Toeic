@@ -124,6 +124,41 @@
       ]
     },
     {
+      "id": "tax-exemption-n",
+      "word": "tax exemption",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "miễn thuế",
+          "definition_en": "a legal reduction or removal of tax liability granted to qualified organizations, goods, or transactions",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Nonprofit buyers must attach a valid tax exemption certificate at checkout.",
+          "vi": "Người mua là tổ chức phi lợi nhuận phải đính kèm giấy chứng nhận miễn thuế hợp lệ khi thanh toán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "tax exemption certificate",
+        "qualify for tax exemption",
+        "claim a tax exemption"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "team-n",
       "word": "team",
       "cefr_level": "A1",
@@ -243,6 +278,41 @@
       ]
     },
     {
+      "id": "telecommuting-n",
+      "word": "telecommuting",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chế độ làm việc từ xa",
+          "definition_en": "the regular practice of working from a home office or remote location using networked computers and communications tools",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company updated its employee handbook to establish clear performance metrics for hybrid telecommuting.",
+          "vi": "Công ty đã cập nhật sổ tay nhân viên để thiết lập các chỉ số đánh giá hiệu quả rõ ràng cho chế độ làm việc từ xa kết hợp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "telecommuting policy",
+        "enable telecommuting",
+        "hybrid telecommuting"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "temperature-n",
       "word": "temperature",
       "cefr_level": "A2",
@@ -273,6 +343,49 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "temporarily-adv",
+      "word": "temporarily",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˌtem.pɚ.ˈe.rə.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "cefr_level": "B1",
+          "meaning_vi": "tạm thời",
+          "definition_en": "for a limited period only, rather than permanently",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "FACILITY"
+      ],
+      "word_family": [
+        {
+          "word": "temporary",
+          "pos": "adj",
+          "meaning_vi": "tạm thời; có thời hạn"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Bridge repairs temporarily diverted delivery trucks onto the coastal highway.",
+          "vi": "Việc sửa chữa cầu tạm thời điều hướng xe tải giao hàng sang tuyến đường ven biển.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "temporarily closed",
+        "temporarily suspended",
+        "temporarily assigned"
+      ]
     },
     {
       "id": "temporary-adj",
@@ -889,6 +1002,41 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "time-zone-n",
+      "word": "time zone",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "múi giờ",
+          "definition_en": "a geographic region that observes a uniform standard clock time for commercial and daily use",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Remember to specify the recipient's local time zone on international call invitations.",
+          "vi": "Hãy nhớ ghi rõ múi giờ địa phương của người nhận trên thư mời cuộc gọi quốc tế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "different time zone",
+        "local time zone",
+        "time zone conversion"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "timesheet-n",
       "word": "timesheet",
       "phonetic": {
@@ -1007,6 +1155,41 @@
         "trade agreement",
         "foreign trade"
       ]
+    },
+    {
+      "id": "trade-agreement-n",
+      "word": "trade agreement",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hiệp định thương mại",
+          "definition_en": "a formal arrangement between countries or trading parties that sets out rules and conditions for trade",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The trade agreement lowers tariffs on selected agricultural products.",
+          "vi": "Hiệp định thương mại giảm thuế quan đối với một số nông sản được lựa chọn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "bilateral trade agreement",
+        "negotiate a trade agreement",
+        "trade agreement terms"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "training-n",
@@ -1213,6 +1396,49 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "transferable-adj",
+      "word": "transferable",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/træns.ˈfɝ.ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "B2",
+          "meaning_vi": "có thể chuyển nhượng",
+          "definition_en": "capable of being passed, moved, or legally assigned from one person, role, or account to another",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR"
+      ],
+      "word_family": [
+        {
+          "word": "transfer",
+          "pos": "v",
+          "meaning_vi": "chuyển; điều chuyển; chuyển khoản"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Unused training credits are not transferable to another employee's profile.",
+          "vi": "Tín chỉ đào tạo chưa sử dụng không thể chuyển nhượng sang hồ sơ của nhân viên khác.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "transferable skills",
+        "non-transferable ticket",
+        "transferable balance"
+      ]
     },
     {
       "id": "transit-n",
@@ -1657,6 +1883,41 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "tuition-reimbursement-n",
+      "word": "tuition reimbursement",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chính sách hoàn trả học phí",
+          "definition_en": "an employer benefit that repays approved course fees after an employee completes relevant training",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "EDUCATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Staff seeking tuition reimbursement must obtain supervisor approval before enrollment.",
+          "vi": "Nhân viên muốn được hoàn trả học phí phải xin phê duyệt của cấp trên trước khi đăng ký học.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "apply for tuition reimbursement",
+        "tuition reimbursement policy",
+        "eligible for tuition reimbursement"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "turnover-n",
       "word": "turnover",
       "phonetic": {
@@ -1719,232 +1980,6 @@
         }
       ],
       "collocations": []
-    },
-    {
-      "id": "temporarily-adv",
-      "word": "temporarily",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ˌtem.pɚ.ˈe.rə.li/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "cefr_level": "B1",
-          "meaning_vi": "tạm thời",
-          "definition_en": "for a limited period only, rather than permanently",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "OFFICE",
-        "FACILITY"
-      ],
-      "word_family": [
-        {
-          "word": "temporary",
-          "pos": "adj",
-          "meaning_vi": "tạm thời; có thời hạn"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Bridge repairs temporarily diverted delivery trucks onto the coastal highway.",
-          "vi": "Việc sửa chữa cầu tạm thời điều hướng xe tải giao hàng sang tuyến đường ven biển.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "temporarily closed",
-        "temporarily suspended",
-        "temporarily assigned"
-      ]
-    },
-    {
-      "id": "transferable-adj",
-      "word": "transferable",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/træns.ˈfɝ.ə.bəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "cefr_level": "B2",
-          "meaning_vi": "có thể chuyển nhượng",
-          "definition_en": "capable of being passed, moved, or legally assigned from one person, role, or account to another",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "HR"
-      ],
-      "word_family": [
-        {
-          "word": "transfer",
-          "pos": "v",
-          "meaning_vi": "chuyển; điều chuyển; chuyển khoản"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Unused training credits are not transferable to another employee's profile.",
-          "vi": "Tín chỉ đào tạo chưa sử dụng không thể chuyển nhượng sang hồ sơ của nhân viên khác.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "transferable skills",
-        "non-transferable ticket",
-        "transferable balance"
-      ]
-    },
-    {
-      "id": "tax-exemption-n",
-      "word": "tax exemption",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "miễn thuế",
-          "definition_en": "a legal reduction or removal of tax liability granted to qualified organizations, goods, or transactions",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Nonprofit buyers must attach a valid tax exemption certificate at checkout.",
-          "vi": "Người mua là tổ chức phi lợi nhuận phải đính kèm giấy chứng nhận miễn thuế hợp lệ khi thanh toán.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "tax exemption certificate",
-        "qualify for tax exemption",
-        "claim a tax exemption"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "tuition-reimbursement-n",
-      "word": "tuition reimbursement",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chính sách hoàn trả học phí",
-          "definition_en": "an employer benefit that repays approved course fees after an employee completes relevant training",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "EDUCATION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Staff seeking tuition reimbursement must obtain supervisor approval before enrollment.",
-          "vi": "Nhân viên muốn được hoàn trả học phí phải xin phê duyệt của cấp trên trước khi đăng ký học.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "apply for tuition reimbursement",
-        "tuition reimbursement policy",
-        "eligible for tuition reimbursement"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "time-zone-n",
-      "word": "time zone",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "múi giờ",
-          "definition_en": "a geographic region that observes a uniform standard clock time for commercial and daily use",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "A2"
-        }
-      ],
-      "topics": [
-        "TIME",
-        "TRAVEL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Remember to specify the recipient's local time zone on international call invitations.",
-          "vi": "Hãy nhớ ghi rõ múi giờ địa phương của người nhận trên thư mời cuộc gọi quốc tế.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "different time zone",
-        "local time zone",
-        "time zone conversion"
-      ],
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "telecommuting-n",
-      "word": "telecommuting",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chế độ làm việc từ xa",
-          "definition_en": "the regular practice of working from a home office or remote location using networked computers and communications tools",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "HR",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The company updated its employee handbook to establish clear performance metrics for hybrid telecommuting.",
-          "vi": "Công ty đã cập nhật sổ tay nhân viên để thiết lập các chỉ số đánh giá hiệu quả rõ ràng cho chế độ làm việc từ xa kết hợp.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "telecommuting policy",
-        "enable telecommuting",
-        "hybrid telecommuting"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

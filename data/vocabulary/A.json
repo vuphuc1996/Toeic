@@ -280,6 +280,76 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "access-badge-n",
+      "word": "access badge",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thẻ ra vào; thẻ kiểm soát truy cập",
+          "definition_en": "a card or credential used to identify a person and permit entry to specified areas",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Employees must display their access badge when entering the equipment room.",
+          "vi": "Nhân viên phải xuất trình thẻ ra vào khi vào phòng thiết bị.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "display an access badge",
+        "renew an access badge",
+        "access badge reader"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "access-panel-n",
+      "word": "access panel",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nắp/cửa thăm kỹ thuật; tấm che lối tiếp cận",
+          "definition_en": "a removable cover or small door that allows technicians to reach equipment or services inside a wall, ceiling, or enclosure",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The technician opened the access panel to inspect the ventilation controls.",
+          "vi": "Kỹ thuật viên mở nắp thăm kỹ thuật để kiểm tra bộ điều khiển thông gió.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "open the access panel",
+        "access panel cover",
+        "electrical access panel"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "accessibility-n",
       "word": "accessibility",
       "phonetic": {
@@ -720,6 +790,74 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "accounts-payable-n",
+      "word": "accounts payable",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "các khoản phải trả",
+          "definition_en": "money that a business owes to suppliers for goods or services it has received, usually on credit",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The accounts payable team checks supplier invoices before the Friday payment run.",
+          "vi": "Bộ phận kế toán công nợ phải trả kiểm tra hóa đơn nhà cung cấp trước đợt thanh toán vào thứ Sáu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "accounts payable department",
+        "accounts payable ledger",
+        "outstanding accounts payable"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "accounts-receivable-n",
+      "word": "accounts receivable",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "các khoản phải thu",
+          "definition_en": "money that customers owe a business for goods or services already supplied",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The accountant contacted the client about an overdue accounts receivable balance.",
+          "vi": "Kế toán đã liên hệ khách hàng về khoản phải thu quá hạn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "accounts receivable balance",
+        "accounts receivable department",
+        "overdue accounts receivable"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "accreditation-n",
       "word": "accreditation",
       "phonetic": {
@@ -846,6 +984,41 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "accrued-interest-n",
+      "word": "accrued interest",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lãi dồn tích; tiền lãi phát sinh chưa thanh toán",
+          "definition_en": "interest accumulated on a loan or investment since the previous payment date that has not yet been paid or received",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The quarterly statement includes accrued interest on the corporate credit line.",
+          "vi": "Báo cáo quý bao gồm tiền lãi dồn tích trên hạn mức tín dụng doanh nghiệp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "accrued interest calculation",
+        "accrued interest payable",
+        "record accrued interest"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "accumulate-v",
       "word": "accumulate",
       "phonetic": {
@@ -897,6 +1070,49 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "accumulation-n",
+      "word": "accumulation",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ək.ˌjum.jə.ˈleɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "sự tích lũy",
+          "definition_en": "the gradual gathering or buildup of something over a period of time",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [
+        {
+          "word": "accumulate",
+          "pos": "v",
+          "meaning_vi": "tích lũy; tích tụ"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Monthly reserve transfers allowed a steady accumulation of emergency funds.",
+          "vi": "Việc chuyển tiền dự phòng hằng tháng giúp tích lũy đều đặn quỹ khẩn cấp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "steady accumulation",
+        "capital accumulation",
+        "accumulation of data"
+      ]
     },
     {
       "id": "accurate-adj",
@@ -977,6 +1193,49 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "acknowledgment-n",
+      "word": "acknowledgment",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/æk.ˈnɑ.lɪdʒ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "sự công nhận; xác nhận",
+          "definition_en": "a formal recognition or written confirmation that something has been received or accepted",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "OFFICE"
+      ],
+      "word_family": [
+        {
+          "word": "acknowledge",
+          "pos": "v",
+          "meaning_vi": "thừa nhận; công nhận; xác nhận đã nhận"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please reply with a brief acknowledgment once the signed contract arrives.",
+          "vi": "Vui lòng phản hồi kèm xác nhận ngắn gọn khi hợp đồng đã ký được gửi đến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "written acknowledgment",
+        "acknowledgment receipt",
+        "formal acknowledgment"
+      ]
     },
     {
       "id": "acquisition-n",
@@ -1112,6 +1371,92 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "adaptable-adj",
+      "word": "adaptable",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ə.ˈdæp.tə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "B2",
+          "meaning_vi": "có khả năng thích nghi",
+          "definition_en": "able to change behavior or methods smoothly to fit new conditions or demands",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "CAREER",
+        "HR"
+      ],
+      "word_family": [
+        {
+          "word": "adapt",
+          "pos": "v",
+          "meaning_vi": "thích nghi; điều chỉnh cho phù hợp"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Regional managers prefer adaptable staff who handle shifting schedules calmly.",
+          "vi": "Các quản lý khu vực ưu tiên nhân sự có khả năng thích nghi với lịch làm việc thay đổi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "highly adaptable",
+        "adaptable workflow",
+        "adaptable team"
+      ]
+    },
+    {
+      "id": "adaptation-n",
+      "word": "adaptation",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˌæ.dəp.ˈteɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "sự thích nghi; sự điều chỉnh",
+          "definition_en": "the process of adjusting a plan, design, or approach to suit different circumstances",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "EDUCATION"
+      ],
+      "word_family": [
+        {
+          "word": "adapt",
+          "pos": "v",
+          "meaning_vi": "thích nghi; điều chỉnh cho phù hợp"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Our training manual underwent an adaptation before the overseas rollout.",
+          "vi": "Tài liệu đào tạo của chúng tôi đã trải qua một đợt điều chỉnh trước khi triển khai ở nước ngoài.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "quick adaptation",
+        "software adaptation",
+        "adaptation process"
+      ]
     },
     {
       "id": "additional-adj",
@@ -1481,6 +1826,41 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "administrative-leave-n",
+      "word": "administrative leave",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghỉ tạm thời theo quyết định quản lý",
+          "definition_en": "a temporary period when an employee is relieved of normal duties, often while an internal review is conducted",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The director was placed on administrative leave while the audit was underway.",
+          "vi": "Giám đốc được tạm thời miễn nhiệm vụ trong thời gian cuộc kiểm toán đang diễn ra.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "paid administrative leave",
+        "place someone on administrative leave",
+        "administrative leave policy"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "administrator-n",
       "word": "administrator",
       "phonetic": {
@@ -1845,6 +2225,41 @@
       ]
     },
     {
+      "id": "agenda-item-n",
+      "word": "agenda item",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "mục trong chương trình nghị sự",
+          "definition_en": "an individual topic or task scheduled for discussion at a formal meeting",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The final agenda item concerns parking permits for the downtown annex.",
+          "vi": "Mục cuối cùng trong chương trình nghị sự liên quan đến thẻ đỗ xe cho tòa nhà phụ ở trung tâm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "first agenda item",
+        "add an agenda item",
+        "prioritize an agenda item"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "agent-n",
       "word": "agent",
       "phonetic": {
@@ -1959,6 +2374,111 @@
         "reach an agreement"
       ],
       "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "air-duct-n",
+      "word": "air duct",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ống dẫn khí; ống thông gió",
+          "definition_en": "a passage or channel that carries heated, cooled, or ventilated air through a building",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Maintenance staff will clean each air duct during the weekend shutdown.",
+          "vi": "Nhân viên bảo trì sẽ vệ sinh từng ống dẫn khí trong đợt tạm ngừng hoạt động cuối tuần.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "air duct cleaning",
+        "clean an air duct",
+        "air duct inspection"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "air-freight-n",
+      "word": "air freight",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vận tải hàng hóa bằng đường hàng không",
+          "definition_en": "the transportation of goods by aircraft",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The urgent replacement parts were sent by air freight to meet the production deadline.",
+          "vi": "Các linh kiện thay thế khẩn cấp được gửi bằng đường hàng không để kịp thời hạn sản xuất.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "air freight service",
+        "air freight charge",
+        "ship by air freight"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "air-quality-n",
+      "word": "air quality",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chất lượng không khí",
+          "definition_en": "the condition of the air in an indoor or outdoor environment, especially in relation to pollutants and particles",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The building manager ordered an air quality test after several employees reported headaches.",
+          "vi": "Quản lý tòa nhà yêu cầu kiểm tra chất lượng không khí sau khi một số nhân viên bị đau đầu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "indoor air quality",
+        "air quality test",
+        "air quality monitoring"
+      ],
+      "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -2794,6 +3314,41 @@
       ]
     },
     {
+      "id": "annual-leave-n",
+      "word": "annual leave",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghỉ phép năm",
+          "definition_en": "paid time away from work that an employee can use for vacation or personal reasons",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Employees must request annual leave at least two weeks before their planned vacation.",
+          "vi": "Nhân viên phải xin nghỉ phép năm ít nhất hai tuần trước kỳ nghỉ dự kiến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "take annual leave",
+        "annual leave entitlement",
+        "annual leave request"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "annually-adv",
       "word": "annually",
       "phonetic": {
@@ -3041,6 +3596,43 @@
       "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
     },
     {
+      "id": "appliance-n",
+      "word": "appliance",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ə.ˈplaɪ.əns/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "thiết bị gia dụng/điện",
+          "definition_en": "a machine used for a particular purpose, especially in a home or office",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "examples": [
+        {
+          "en": "All electrical appliances must be inspected annually.",
+          "vi": "Tất cả thiết bị điện phải được kiểm tra hằng năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "electrical appliance",
+        "office appliance",
+        "household appliance"
+      ],
+      "verb_forms": null
+    },
+    {
       "id": "applicable-adj",
       "word": "applicable",
       "phonetic": {
@@ -3138,6 +3730,41 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "applicant-pool-n",
+      "word": "applicant pool",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nguồn ứng viên dự tuyển",
+          "definition_en": "the group of qualified individuals who have submitted applications for a job opening",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Extending the posting deadline helped widen the applicant pool for the analyst role.",
+          "vi": "Gia hạn thời gian đăng tuyển đã giúp mở rộng nguồn ứng viên cho vị trí chuyên viên phân tích.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "diverse applicant pool",
+        "expand the applicant pool",
+        "screen the applicant pool"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "application-n",
@@ -3991,6 +4618,119 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "asbestos-n",
+      "word": "asbestos",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "amiăng; vật liệu chứa amiăng",
+          "definition_en": "a fibrous mineral material formerly used in some building products because it resists heat, but whose fibres can seriously harm health",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The contractor must arrange an asbestos inspection before renovating the older office wing.",
+          "vi": "Nhà thầu phải bố trí kiểm tra amiăng trước khi cải tạo khu văn phòng cũ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "asbestos removal",
+        "asbestos inspection",
+        "asbestos-containing material"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "asphyxiation-n",
+      "word": "asphyxiation",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự ngạt khí, thiếu dưỡng khí trong không gian kín",
+          "definition_en": "a life-threatening condition caused by severe deprivation of oxygen or excessive toxic gas concentration in an enclosed workspace",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Safety protocols require technicians entering confined storage tanks to wear breathing apparatus to prevent asphyxiation.",
+          "vi": "Các quy chuẩn an toàn yêu cầu kỹ thuật viên khi vào bể chứa kín phải đeo thiết bị thở để phòng ngừa sự ngạt khí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "risk of asphyxiation",
+        "prevent asphyxiation",
+        "asphyxiation hazard"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "assemble-v",
+      "word": "assemble",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ə.ˈsem.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "lắp ráp; tập hợp",
+          "definition_en": "to put parts together or bring people together in one place",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "examples": [
+        {
+          "en": "Technicians will assemble the new display units on Monday.",
+          "vi": "Kỹ thuật viên sẽ lắp ráp các quầy trưng bày mới vào thứ Hai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "assemble equipment",
+        "assemble a team",
+        "fully assembled"
+      ],
+      "verb_forms": {
+        "v1": "assemble",
+        "vs_es": "assembles",
+        "v2": "assembled",
+        "v3": "assembled",
+        "ving": "assembleing"
+      }
+    },
+    {
       "id": "assembly-n",
       "word": "assembly",
       "phonetic": {
@@ -4238,6 +4978,49 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "assignment-n",
+      "word": "assignment",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ə.ˈsaɪn.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "nhiệm vụ; bài tập",
+          "definition_en": "a specific piece of work, task, or project allocated to someone as part of a job or course",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [
+        {
+          "word": "assign",
+          "pos": "v",
+          "meaning_vi": "giao; phân công; chỉ định"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Each junior analyst received a clear assignment for Tuesday's audit.",
+          "vi": "Mỗi chuyên viên phân tích trẻ nhận một nhiệm vụ cụ thể cho đợt kiểm toán thứ Ba.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "work assignment",
+        "project assignment",
+        "complete an assignment"
+      ]
     },
     {
       "id": "assistance-n",
@@ -4636,6 +5419,41 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "attrition-n",
+      "word": "attrition",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự hao hụt nhân sự tự nhiên",
+          "definition_en": "the gradual reduction in workforce numbers as employees resign or retire without being immediately replaced",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Management decided to reduce operational overhead through natural staff attrition rather than involuntary layoffs.",
+          "vi": "Ban quản lý đã quyết định giảm chi phí hoạt động thông qua sự hao hụt nhân sự tự nhiên thay vì sa thải bắt buộc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "staff attrition",
+        "attrition rate",
+        "natural attrition"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "audit-n",
       "word": "audit",
       "phonetic": {
@@ -4666,6 +5484,41 @@
       "collocations": [
         "external audit",
         "audit report"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "audit-trail-n",
+      "word": "audit trail",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "dấu vết kiểm toán; hồ sơ truy vết giao dịch",
+          "definition_en": "a chronological set of records that documents the sequence of financial or system actions for verification",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Every expense approval generates a clear audit trail in the accounting software.",
+          "vi": "Mỗi lần phê duyệt chi phí đều tạo ra một hồ sơ truy vết kiểm toán rõ ràng trong phần mềm kế toán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "complete audit trail",
+        "digital audit trail",
+        "maintain an audit trail"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
@@ -4800,6 +5653,49 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "authentication-n",
+      "word": "authentication",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ɔ.ˌθen.tə.ˈkeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "sự xác thực",
+          "definition_en": "the process of verifying the identity of a user, document, or digital record",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "QUALITY"
+      ],
+      "word_family": [
+        {
+          "word": "authentic",
+          "pos": "adj",
+          "meaning_vi": "xác thực; chân thực; đáng tin là thật"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Two-factor authentication protects every payroll portal against unauthorized access.",
+          "vi": "Cơ chế xác thực hai lớp bảo vệ toàn bộ cổng lương khỏi truy cập trái phép.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "user authentication",
+        "two-factor authentication",
+        "authentication check"
+      ]
     },
     {
       "id": "authorization-n",
@@ -5150,729 +6046,6 @@
         "win an award",
         "award a contract"
       ]
-    },
-    {
-      "id": "appliance-n",
-      "word": "appliance",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ə.ˈplaɪ.əns/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B1",
-          "meaning_vi": "thiết bị gia dụng/điện",
-          "definition_en": "a machine used for a particular purpose, especially in a home or office",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "TECHNOLOGY"
-      ],
-      "word_family": [],
-      "examples": [
-        {
-          "en": "All electrical appliances must be inspected annually.",
-          "vi": "Tất cả thiết bị điện phải được kiểm tra hằng năm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "electrical appliance",
-        "office appliance",
-        "household appliance"
-      ],
-      "verb_forms": null
-    },
-    {
-      "id": "assemble-v",
-      "word": "assemble",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ə.ˈsem.bəl/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "cefr_level": "B1",
-          "meaning_vi": "lắp ráp; tập hợp",
-          "definition_en": "to put parts together or bring people together in one place",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "examples": [
-        {
-          "en": "Technicians will assemble the new display units on Monday.",
-          "vi": "Kỹ thuật viên sẽ lắp ráp các quầy trưng bày mới vào thứ Hai.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "assemble equipment",
-        "assemble a team",
-        "fully assembled"
-      ],
-      "verb_forms": {
-        "v1": "assemble",
-        "vs_es": "assembles",
-        "v2": "assembled",
-        "v3": "assembled",
-        "ving": "assembleing"
-      }
-    },
-    {
-      "id": "accumulation-n",
-      "word": "accumulation",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ək.ˌjum.jə.ˈleɪ.ʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B2",
-          "meaning_vi": "sự tích lũy",
-          "definition_en": "the gradual gathering or buildup of something over a period of time",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [
-        {
-          "word": "accumulate",
-          "pos": "v",
-          "meaning_vi": "tích lũy; tích tụ"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Monthly reserve transfers allowed a steady accumulation of emergency funds.",
-          "vi": "Việc chuyển tiền dự phòng hằng tháng giúp tích lũy đều đặn quỹ khẩn cấp.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "steady accumulation",
-        "capital accumulation",
-        "accumulation of data"
-      ]
-    },
-    {
-      "id": "acknowledgment-n",
-      "word": "acknowledgment",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/æk.ˈnɑ.lɪdʒ.mənt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B2",
-          "meaning_vi": "sự công nhận; xác nhận",
-          "definition_en": "a formal recognition or written confirmation that something has been received or accepted",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "COMMUNICATION",
-        "OFFICE"
-      ],
-      "word_family": [
-        {
-          "word": "acknowledge",
-          "pos": "v",
-          "meaning_vi": "thừa nhận; công nhận; xác nhận đã nhận"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Please reply with a brief acknowledgment once the signed contract arrives.",
-          "vi": "Vui lòng phản hồi kèm xác nhận ngắn gọn khi hợp đồng đã ký được gửi đến.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "written acknowledgment",
-        "acknowledgment receipt",
-        "formal acknowledgment"
-      ]
-    },
-    {
-      "id": "adaptable-adj",
-      "word": "adaptable",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ə.ˈdæp.tə.bəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "cefr_level": "B2",
-          "meaning_vi": "có khả năng thích nghi",
-          "definition_en": "able to change behavior or methods smoothly to fit new conditions or demands",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "CAREER",
-        "HR"
-      ],
-      "word_family": [
-        {
-          "word": "adapt",
-          "pos": "v",
-          "meaning_vi": "thích nghi; điều chỉnh cho phù hợp"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Regional managers prefer adaptable staff who handle shifting schedules calmly.",
-          "vi": "Các quản lý khu vực ưu tiên nhân sự có khả năng thích nghi với lịch làm việc thay đổi.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "highly adaptable",
-        "adaptable workflow",
-        "adaptable team"
-      ]
-    },
-    {
-      "id": "adaptation-n",
-      "word": "adaptation",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ˌæ.dəp.ˈteɪ.ʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B2",
-          "meaning_vi": "sự thích nghi; sự điều chỉnh",
-          "definition_en": "the process of adjusting a plan, design, or approach to suit different circumstances",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "EDUCATION"
-      ],
-      "word_family": [
-        {
-          "word": "adapt",
-          "pos": "v",
-          "meaning_vi": "thích nghi; điều chỉnh cho phù hợp"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Our training manual underwent an adaptation before the overseas rollout.",
-          "vi": "Tài liệu đào tạo của chúng tôi đã trải qua một đợt điều chỉnh trước khi triển khai ở nước ngoài.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "quick adaptation",
-        "software adaptation",
-        "adaptation process"
-      ]
-    },
-    {
-      "id": "assignment-n",
-      "word": "assignment",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ə.ˈsaɪn.mənt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B1",
-          "meaning_vi": "nhiệm vụ; bài tập",
-          "definition_en": "a specific piece of work, task, or project allocated to someone as part of a job or course",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "HR",
-        "OFFICE"
-      ],
-      "word_family": [
-        {
-          "word": "assign",
-          "pos": "v",
-          "meaning_vi": "giao; phân công; chỉ định"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Each junior analyst received a clear assignment for Tuesday's audit.",
-          "vi": "Mỗi chuyên viên phân tích trẻ nhận một nhiệm vụ cụ thể cho đợt kiểm toán thứ Ba.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "work assignment",
-        "project assignment",
-        "complete an assignment"
-      ]
-    },
-    {
-      "id": "authentication-n",
-      "word": "authentication",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ɔ.ˌθen.tə.ˈkeɪ.ʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B2",
-          "meaning_vi": "sự xác thực",
-          "definition_en": "the process of verifying the identity of a user, document, or digital record",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY",
-        "QUALITY"
-      ],
-      "word_family": [
-        {
-          "word": "authentic",
-          "pos": "adj",
-          "meaning_vi": "xác thực; chân thực; đáng tin là thật"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Two-factor authentication protects every payroll portal against unauthorized access.",
-          "vi": "Cơ chế xác thực hai lớp bảo vệ toàn bộ cổng lương khỏi truy cập trái phép.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "user authentication",
-        "two-factor authentication",
-        "authentication check"
-      ]
-    },
-    {
-      "id": "asbestos-n",
-      "word": "asbestos",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "amiăng; vật liệu chứa amiăng",
-          "definition_en": "a fibrous mineral material formerly used in some building products because it resists heat, but whose fibres can seriously harm health",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "HEALTH"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The contractor must arrange an asbestos inspection before renovating the older office wing.",
-          "vi": "Nhà thầu phải bố trí kiểm tra amiăng trước khi cải tạo khu văn phòng cũ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "asbestos removal",
-        "asbestos inspection",
-        "asbestos-containing material"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "access-badge-n",
-      "word": "access badge",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thẻ ra vào; thẻ kiểm soát truy cập",
-          "definition_en": "a card or credential used to identify a person and permit entry to specified areas",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "OFFICE",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Employees must display their access badge when entering the equipment room.",
-          "vi": "Nhân viên phải xuất trình thẻ ra vào khi vào phòng thiết bị.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "display an access badge",
-        "renew an access badge",
-        "access badge reader"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "access-panel-n",
-      "word": "access panel",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nắp/cửa thăm kỹ thuật; tấm che lối tiếp cận",
-          "definition_en": "a removable cover or small door that allows technicians to reach equipment or services inside a wall, ceiling, or enclosure",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "CONSTRUCTION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The technician opened the access panel to inspect the ventilation controls.",
-          "vi": "Kỹ thuật viên mở nắp thăm kỹ thuật để kiểm tra bộ điều khiển thông gió.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "open the access panel",
-        "access panel cover",
-        "electrical access panel"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "air-duct-n",
-      "word": "air duct",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "ống dẫn khí; ống thông gió",
-          "definition_en": "a passage or channel that carries heated, cooled, or ventilated air through a building",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "CONSTRUCTION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Maintenance staff will clean each air duct during the weekend shutdown.",
-          "vi": "Nhân viên bảo trì sẽ vệ sinh từng ống dẫn khí trong đợt tạm ngừng hoạt động cuối tuần.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "air duct cleaning",
-        "clean an air duct",
-        "air duct inspection"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "air-quality-n",
-      "word": "air quality",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chất lượng không khí",
-          "definition_en": "the condition of the air in an indoor or outdoor environment, especially in relation to pollutants and particles",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "ENVIRONMENT",
-        "HEALTH"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The building manager ordered an air quality test after several employees reported headaches.",
-          "vi": "Quản lý tòa nhà yêu cầu kiểm tra chất lượng không khí sau khi một số nhân viên bị đau đầu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "indoor air quality",
-        "air quality test",
-        "air quality monitoring"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "accrued-interest-n",
-      "word": "accrued interest",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "lãi dồn tích; tiền lãi phát sinh chưa thanh toán",
-          "definition_en": "interest accumulated on a loan or investment since the previous payment date that has not yet been paid or received",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BANKING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The quarterly statement includes accrued interest on the corporate credit line.",
-          "vi": "Báo cáo quý bao gồm tiền lãi dồn tích trên hạn mức tín dụng doanh nghiệp.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "accrued interest calculation",
-        "accrued interest payable",
-        "record accrued interest"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "audit-trail-n",
-      "word": "audit trail",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "dấu vết kiểm toán; hồ sơ truy vết giao dịch",
-          "definition_en": "a chronological set of records that documents the sequence of financial or system actions for verification",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "TECHNOLOGY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Every expense approval generates a clear audit trail in the accounting software.",
-          "vi": "Mỗi lần phê duyệt chi phí đều tạo ra một hồ sơ truy vết kiểm toán rõ ràng trong phần mềm kế toán.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "complete audit trail",
-        "digital audit trail",
-        "maintain an audit trail"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "applicant-pool-n",
-      "word": "applicant pool",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nguồn ứng viên dự tuyển",
-          "definition_en": "the group of qualified individuals who have submitted applications for a job opening",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "CAREER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Extending the posting deadline helped widen the applicant pool for the analyst role.",
-          "vi": "Gia hạn thời gian đăng tuyển đã giúp mở rộng nguồn ứng viên cho vị trí chuyên viên phân tích.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "diverse applicant pool",
-        "expand the applicant pool",
-        "screen the applicant pool"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "agenda-item-n",
-      "word": "agenda item",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "mục trong chương trình nghị sự",
-          "definition_en": "an individual topic or task scheduled for discussion at a formal meeting",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "MEETING",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The final agenda item concerns parking permits for the downtown annex.",
-          "vi": "Mục cuối cùng trong chương trình nghị sự liên quan đến thẻ đỗ xe cho tòa nhà phụ ở trung tâm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "first agenda item",
-        "add an agenda item",
-        "prioritize an agenda item"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "attrition-n",
-      "word": "attrition",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sự hao hụt nhân sự tự nhiên",
-          "definition_en": "the gradual reduction in workforce numbers as employees resign or retire without being immediately replaced",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "HR",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Management decided to reduce operational overhead through natural staff attrition rather than involuntary layoffs.",
-          "vi": "Ban quản lý đã quyết định giảm chi phí hoạt động thông qua sự hao hụt nhân sự tự nhiên thay vì sa thải bắt buộc.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "staff attrition",
-        "attrition rate",
-        "natural attrition"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "asphyxiation-n",
-      "word": "asphyxiation",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sự ngạt khí, thiếu dưỡng khí trong không gian kín",
-          "definition_en": "a life-threatening condition caused by severe deprivation of oxygen or excessive toxic gas concentration in an enclosed workspace",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "HEALTH",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Safety protocols require technicians entering confined storage tanks to wear breathing apparatus to prevent asphyxiation.",
-          "vi": "Các quy chuẩn an toàn yêu cầu kỹ thuật viên khi vào bể chứa kín phải đeo thiết bị thở để phòng ngừa sự ngạt khí.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "risk of asphyxiation",
-        "prevent asphyxiation",
-        "asphyxiation hazard"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

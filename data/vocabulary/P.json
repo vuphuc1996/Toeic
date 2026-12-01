@@ -148,6 +148,40 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "packing-list-n",
+      "word": "packing list",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phiếu kê đóng gói",
+          "definition_en": "a document that lists the contents, quantities, and package details of a shipment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The packing list shows the contents and weight of each package.",
+          "vi": "Phiếu kê đóng gói thể hiện thành phần và trọng lượng của từng kiện hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prepare a packing list",
+        "packing list details",
+        "packing list discrepancy"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "pallet-n",
       "word": "pallet",
       "phonetic": {
@@ -217,6 +251,40 @@
         "parcel delivery"
       ],
       "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "parental-leave-n",
+      "word": "parental leave",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghỉ phép dành cho cha mẹ",
+          "definition_en": "a period of authorized absence from work granted to a parent after the birth or adoption of a child",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Both parents may request parental leave under the company's family policy.",
+          "vi": "Cả cha và mẹ đều có thể xin nghỉ phép theo chính sách gia đình của công ty.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "paid parental leave",
+        "parental leave policy",
+        "take parental leave"
+      ],
+      "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -436,6 +504,41 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "password-reset-n",
+      "word": "password reset",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đặt lại mật khẩu",
+          "definition_en": "the security procedure for clearing an old access credential and setting a new login password",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Contact the IT help desk if your password reset link expires before activation.",
+          "vi": "Hãy liên hệ bộ phận hỗ trợ công nghệ thông tin nếu liên kết đặt lại mật khẩu hết hạn trước khi kích hoạt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "request a password reset",
+        "password reset link",
+        "mandatory password reset"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "patent-n",
       "word": "patent",
       "phonetic": {
@@ -468,6 +571,76 @@
       "collocations": [
         "patent application",
         "patent protection"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "pay-raise-n",
+      "word": "pay raise",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc tăng lương",
+          "definition_en": "an increase in the amount of money an employee is paid for their work",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The technician received a pay raise after completing the certification program.",
+          "vi": "Kỹ thuật viên được tăng lương sau khi hoàn thành chương trình chứng chỉ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "annual pay raise",
+        "receive a pay raise",
+        "pay raise request"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "pay-stub-n",
+      "word": "pay stub",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phiếu lương chi tiết",
+          "definition_en": "a document showing an employee's earnings, deductions, and take-home pay for a pay period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Employees can download their pay stub from the payroll portal.",
+          "vi": "Nhân viên có thể tải phiếu lương chi tiết từ cổng thông tin tiền lương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "electronic pay stub",
+        "pay stub deduction",
+        "review a pay stub"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
@@ -931,6 +1104,41 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "performance-appraisal-n",
+      "word": "performance appraisal",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đánh giá hiệu suất làm việc",
+          "definition_en": "a periodic formal review in which a manager evaluates an employee's achievements and development goals",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Annual salary adjustments are determined after each manager submits a performance appraisal.",
+          "vi": "Mức điều chỉnh lương hằng năm được xác định sau khi mỗi quản lý nộp bản đánh giá hiệu suất.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "annual performance appraisal",
+        "performance appraisal form",
+        "conduct a performance appraisal"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "perishable-adj",
       "word": "perishable",
       "phonetic": {
@@ -1167,6 +1375,41 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "petty-cash-n",
+      "word": "petty cash",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quỹ tiền mặt chi tiêu vặt",
+          "definition_en": "a small fund of cash kept on office premises to pay for minor day-to-day workplace expenses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Submit a signed receipt before withdrawing postage money from petty cash.",
+          "vi": "Hãy nộp biên lai có chữ ký trước khi rút tiền bưu phí từ quỹ tiền mặt chi tiêu vặt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "petty cash box",
+        "petty cash voucher",
+        "replenish petty cash"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "pharmacy-n",
       "word": "pharmacy",
       "cefr_level": "A2",
@@ -1296,6 +1539,41 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "point-of-sale-n",
+      "word": "point of sale",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "điểm bán hàng; quầy thanh toán",
+          "definition_en": "the physical location or checkout terminal where a retail transaction is completed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHOPPING",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All retail branches upgraded their point of sale terminals to accept contactless cards.",
+          "vi": "Tất cả chi nhánh bán lẻ đã nâng cấp thiết bị tại điểm bán hàng để chấp nhận thẻ không tiếp xúc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "point of sale terminal",
+        "point of sale display",
+        "point of sale system"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "policy-n",
@@ -1667,6 +1945,41 @@
         "potential customer",
         "growth potential"
       ]
+    },
+    {
+      "id": "power-outage-n",
+      "word": "power outage",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự cố mất điện",
+          "definition_en": "a temporary interruption in the supply of electricity to a building or area",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A power outage interrupted operations at the regional office for two hours.",
+          "vi": "Sự cố mất điện đã làm gián đoạn hoạt động tại văn phòng khu vực trong hai giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "unexpected power outage",
+        "power outage warning",
+        "prolonged power outage"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "precaution-n",
@@ -2173,6 +2486,41 @@
       ]
     },
     {
+      "id": "price-quote-n",
+      "word": "price quote",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bảng báo giá",
+          "definition_en": "a formal written statement telling a prospective buyer the exact cost for specified products or services",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Purchasing requested a revised price quote from three certified printing vendors.",
+          "vi": "Phòng mua hàng đã yêu cầu bảng báo giá cập nhật từ ba nhà cung cấp in ấn được chứng nhận.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "request a price quote",
+        "written price quote",
+        "valid price quote"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "price-tag-n",
       "word": "price tag",
       "cefr_level": "A2",
@@ -2307,6 +2655,41 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "probationary-period-n",
+      "word": "probationary period",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thời gian thử việc",
+          "definition_en": "an initial trial phase at the start of employment during which performance and suitability are evaluated",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Full medical coverage takes effect once a new hire finishes the ninety-day probationary period.",
+          "vi": "Bảo hiểm y tế đầy đủ có hiệu lực sau khi nhân viên mới hoàn thành thời gian thử việc chín mươi ngày.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "ninety-day probationary period",
+        "complete the probationary period",
+        "extend a probationary period"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "procedure-n",
       "word": "procedure",
       "cefr_level": "B1",
@@ -2424,6 +2807,47 @@
         "application process",
         "process a request"
       ]
+    },
+    {
+      "id": "procure-v",
+      "word": "procure",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thu mua, cung ứng vật tư",
+          "definition_en": "to obtain goods, materials, or services for an organization, especially through a formal purchasing process",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "procure",
+        "vs_es": "procures",
+        "v2": "procured",
+        "v3": "procured",
+        "ving": "procuring"
+      },
+      "examples": [
+        {
+          "en": "The purchasing department aims to procure industrial machinery from certified local suppliers.",
+          "vi": "Phòng thu mua đặt mục tiêu cung ứng máy móc công nghiệp từ các nhà cung cấp địa phương đã được chứng nhận.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "procure supplies",
+        "procure equipment",
+        "procure materials"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "procurement-n",
@@ -2609,6 +3033,41 @@
         "new product",
         "product launch"
       ]
+    },
+    {
+      "id": "product-recall-n",
+      "word": "product recall",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thu hồi sản phẩm lỗi",
+          "definition_en": "an official request to return or replace manufactured items found to contain a safety or quality defect",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The appliance firm announced a voluntary product recall for heaters built in April.",
+          "vi": "Hãng thiết bị gia dụng đã công bố thu hồi tự nguyện đối với các máy sưởi sản xuất trong tháng Tư.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "voluntary product recall",
+        "product recall notice",
+        "issue a product recall"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "production-quota-n",
@@ -3202,6 +3661,41 @@
       "collocations": []
     },
     {
+      "id": "promotional-offer-n",
+      "word": "promotional offer",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ưu đãi khuyến mãi",
+          "definition_en": "a temporary discount, bonus, or special package designed to attract buyers and boost sales",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "This seasonal promotional offer expires at midnight on Sunday.",
+          "vi": "Ưu đãi khuyến mãi theo mùa này sẽ hết hạn vào nửa đêm Chủ nhật.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "seasonal promotional offer",
+        "redeem a promotional offer",
+        "limited-time promotional offer"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "promptly-adv",
       "word": "promptly",
       "phonetic": {
@@ -3789,43 +4283,39 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "purpose-n",
-      "word": "purpose",
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate",
-      "phonetic": {
-        "us": "/ˈpɝː.pəs/"
-      },
+      "id": "purchase-requisition-n",
+      "word": "purchase requisition",
+      "phonetic": {},
       "senses": [
         {
           "pos": "n",
-          "cefr_level": "A2",
-          "meaning_vi": "mục đích",
-          "definition_en": "the reason for doing or making something",
-          "synonyms": [
-            "aim",
-            "objective"
-          ],
-          "antonyms": []
+          "meaning_vi": "phiếu yêu cầu mua hàng nội bộ",
+          "definition_en": "an internal document requesting approval to purchase goods or services before a purchase order is issued",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
         }
       ],
       "topics": [
-        "BUSINESS",
-        "DAILY"
+        "PURCHASING",
+        "OFFICE"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "The purpose of the meeting is to review sales.",
-          "vi": "Mục đích cuộc họp là xem xét doanh số.",
+          "en": "The department head approved a purchase requisition for replacement monitors.",
+          "vi": "Trưởng bộ phận đã phê duyệt phiếu yêu cầu mua màn hình thay thế.",
           "sense_index": 0
         }
       ],
       "collocations": [
-        "for this purpose",
-        "main purpose"
-      ]
+        "submit a purchase requisition",
+        "approve a purchase requisition",
+        "purchase requisition form"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "purchasing-n",
@@ -3871,325 +4361,43 @@
       ]
     },
     {
-      "id": "petty-cash-n",
-      "word": "petty cash",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quỹ tiền mặt chi tiêu vặt",
-          "definition_en": "a small fund of cash kept on office premises to pay for minor day-to-day workplace expenses",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Submit a signed receipt before withdrawing postage money from petty cash.",
-          "vi": "Hãy nộp biên lai có chữ ký trước khi rút tiền bưu phí từ quỹ tiền mặt chi tiêu vặt.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "petty cash box",
-        "petty cash voucher",
-        "replenish petty cash"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "price-quote-n",
-      "word": "price quote",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "bảng báo giá",
-          "definition_en": "a formal written statement telling a prospective buyer the exact cost for specified products or services",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "PURCHASING",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Purchasing requested a revised price quote from three certified printing vendors.",
-          "vi": "Phòng mua hàng đã yêu cầu bảng báo giá cập nhật từ ba nhà cung cấp in ấn được chứng nhận.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "request a price quote",
-        "written price quote",
-        "valid price quote"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "performance-appraisal-n",
-      "word": "performance appraisal",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "đánh giá hiệu suất làm việc",
-          "definition_en": "a periodic formal review in which a manager evaluates an employee's achievements and development goals",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "CAREER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Annual salary adjustments are determined after each manager submits a performance appraisal.",
-          "vi": "Mức điều chỉnh lương hằng năm được xác định sau khi mỗi quản lý nộp bản đánh giá hiệu suất.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "annual performance appraisal",
-        "performance appraisal form",
-        "conduct a performance appraisal"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "probationary-period-n",
-      "word": "probationary period",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thời gian thử việc",
-          "definition_en": "an initial trial phase at the start of employment during which performance and suitability are evaluated",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Full medical coverage takes effect once a new hire finishes the ninety-day probationary period.",
-          "vi": "Bảo hiểm y tế đầy đủ có hiệu lực sau khi nhân viên mới hoàn thành thời gian thử việc chín mươi ngày.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "ninety-day probationary period",
-        "complete the probationary period",
-        "extend a probationary period"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "point-of-sale-n",
-      "word": "point of sale",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "điểm bán hàng; quầy thanh toán",
-          "definition_en": "the physical location or checkout terminal where a retail transaction is completed",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHOPPING",
-        "TECHNOLOGY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "All retail branches upgraded their point of sale terminals to accept contactless cards.",
-          "vi": "Tất cả chi nhánh bán lẻ đã nâng cấp thiết bị tại điểm bán hàng để chấp nhận thẻ không tiếp xúc.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "point of sale terminal",
-        "point of sale display",
-        "point of sale system"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "product-recall-n",
-      "word": "product recall",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thu hồi sản phẩm lỗi",
-          "definition_en": "an official request to return or replace manufactured items found to contain a safety or quality defect",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "QUALITY",
-        "CUSTOMER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The appliance firm announced a voluntary product recall for heaters built in April.",
-          "vi": "Hãng thiết bị gia dụng đã công bố thu hồi tự nguyện đối với các máy sưởi sản xuất trong tháng Tư.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "voluntary product recall",
-        "product recall notice",
-        "issue a product recall"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "promotional-offer-n",
-      "word": "promotional offer",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "ưu đãi khuyến mãi",
-          "definition_en": "a temporary discount, bonus, or special package designed to attract buyers and boost sales",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "MARKETING",
-        "SHOPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "This seasonal promotional offer expires at midnight on Sunday.",
-          "vi": "Ưu đãi khuyến mãi theo mùa này sẽ hết hạn vào nửa đêm Chủ nhật.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "seasonal promotional offer",
-        "redeem a promotional offer",
-        "limited-time promotional offer"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "password-reset-n",
-      "word": "password reset",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "đặt lại mật khẩu",
-          "definition_en": "the security procedure for clearing an old access credential and setting a new login password",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Contact the IT help desk if your password reset link expires before activation.",
-          "vi": "Hãy liên hệ bộ phận hỗ trợ công nghệ thông tin nếu liên kết đặt lại mật khẩu hết hạn trước khi kích hoạt.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "request a password reset",
-        "password reset link",
-        "mandatory password reset"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "procure-v",
-      "word": "procure",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "thu mua, cung ứng vật tư",
-          "definition_en": "to obtain goods, materials, or services for an organization, especially through a formal purchasing process",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "PURCHASING",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "procure",
-        "vs_es": "procures",
-        "v2": "procured",
-        "v3": "procured",
-        "ving": "procuring"
+      "id": "purpose-n",
+      "word": "purpose",
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate",
+      "phonetic": {
+        "us": "/ˈpɝː.pəs/"
       },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "A2",
+          "meaning_vi": "mục đích",
+          "definition_en": "the reason for doing or making something",
+          "synonyms": [
+            "aim",
+            "objective"
+          ],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "DAILY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
       "examples": [
         {
-          "en": "The purchasing department aims to procure industrial machinery from certified local suppliers.",
-          "vi": "Phòng thu mua đặt mục tiêu cung ứng máy móc công nghiệp từ các nhà cung cấp địa phương đã được chứng nhận.",
+          "en": "The purpose of the meeting is to review sales.",
+          "vi": "Mục đích cuộc họp là xem xét doanh số.",
           "sense_index": 0
         }
       ],
       "collocations": [
-        "procure supplies",
-        "procure equipment",
-        "procure materials"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+        "for this purpose",
+        "main purpose"
+      ]
     }
   ]
 }

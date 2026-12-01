@@ -223,6 +223,41 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "warranty-claim-n",
+      "word": "warranty claim",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "yêu cầu bảo hành",
+          "definition_en": "a formal customer request for repair, replacement, or service covered under a product guarantee",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Include the product serial number and receipt when submitting an online warranty claim.",
+          "vi": "Hãy đính kèm số sê-ri sản phẩm và hóa đơn khi gửi yêu cầu bảo hành trực tuyến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "file a warranty claim",
+        "process a warranty claim",
+        "valid warranty claim"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "waste-v",
       "word": "waste",
       "cefr_level": "A2",
@@ -268,6 +303,41 @@
         "reduce waste",
         "waste time"
       ]
+    },
+    {
+      "id": "waybill-n",
+      "word": "waybill",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vận đơn giao nhận hàng hóa",
+          "definition_en": "a formal document providing comprehensive details and shipping instructions relating to a consignment of goods",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The customs officer examined the air waybill to verify the sender and recipient addresses.",
+          "vi": "Nhân viên hải quan đã kiểm tra vận đơn hàng không để xác minh địa chỉ người gửi và người nhận.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "air waybill",
+        "sea waybill",
+        "inspect the waybill"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "wednesday-n",
@@ -951,6 +1021,76 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "work-permit-n",
+      "word": "work permit",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giấy phép lao động",
+          "definition_en": "official authorization allowing a person, often a foreign national, to work legally in a particular country",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Foreign employees must obtain a valid work permit before starting their jobs.",
+          "vi": "Người lao động nước ngoài phải có giấy phép lao động hợp lệ trước khi bắt đầu công việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "valid work permit",
+        "apply for a work permit",
+        "work permit application"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "workflow-n",
+      "word": "workflow",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình làm việc",
+          "definition_en": "the structured sequence of operational steps through which a piece of work passes from initiation to completion",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Standardizing invoice templates improved approval workflow across regional offices.",
+          "vi": "Chuẩn hóa mẫu hóa đơn đã cải thiện quy trình phê duyệt giữa các văn phòng khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "approval workflow",
+        "streamline workflow",
+        "automated workflow"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "workforce-n",
       "word": "workforce",
       "phonetic": {
@@ -983,6 +1123,76 @@
         "workforce planning"
       ],
       "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "workforce-planning-n",
+      "word": "workforce planning",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hoạch định nguồn nhân lực",
+          "definition_en": "the systematic process of forecasting staffing needs and aligning talent supply with business goals",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Department heads met with recruitment specialists for quarterly workforce planning.",
+          "vi": "Trưởng các bộ phận đã họp với chuyên viên tuyển dụng để hoạch định nguồn nhân lực theo quý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "strategic workforce planning",
+        "workforce planning model",
+        "quarterly workforce planning"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "working-capital-n",
+      "word": "working capital",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vốn lưu động",
+          "definition_en": "the funds available to meet a company's short-term operational obligations, calculated as current assets minus current liabilities",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The manufacturer secured a short-term loan to strengthen seasonal working capital.",
+          "vi": "Nhà sản xuất đã thu xếp một khoản vay ngắn hạn để củng cố vốn lưu động theo mùa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "working capital requirement",
+        "sufficient working capital",
+        "working capital loan"
+      ],
+      "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -1203,181 +1413,6 @@
         "worldwide sales",
         "worldwide network"
       ]
-    },
-    {
-      "id": "working-capital-n",
-      "word": "working capital",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "vốn lưu động",
-          "definition_en": "the funds available to meet a company's short-term operational obligations, calculated as current assets minus current liabilities",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BANKING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The manufacturer secured a short-term loan to strengthen seasonal working capital.",
-          "vi": "Nhà sản xuất đã thu xếp một khoản vay ngắn hạn để củng cố vốn lưu động theo mùa.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "working capital requirement",
-        "sufficient working capital",
-        "working capital loan"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "workforce-planning-n",
-      "word": "workforce planning",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hoạch định nguồn nhân lực",
-          "definition_en": "the systematic process of forecasting staffing needs and aligning talent supply with business goals",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "HR",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Department heads met with recruitment specialists for quarterly workforce planning.",
-          "vi": "Trưởng các bộ phận đã họp với chuyên viên tuyển dụng để hoạch định nguồn nhân lực theo quý.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "strategic workforce planning",
-        "workforce planning model",
-        "quarterly workforce planning"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "warranty-claim-n",
-      "word": "warranty claim",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "yêu cầu bảo hành",
-          "definition_en": "a formal customer request for repair, replacement, or service covered under a product guarantee",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "CUSTOMER",
-        "QUALITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Include the product serial number and receipt when submitting an online warranty claim.",
-          "vi": "Hãy đính kèm số sê-ri sản phẩm và hóa đơn khi gửi yêu cầu bảo hành trực tuyến.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "file a warranty claim",
-        "process a warranty claim",
-        "valid warranty claim"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "workflow-n",
-      "word": "workflow",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quy trình làm việc",
-          "definition_en": "the structured sequence of operational steps through which a piece of work passes from initiation to completion",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "OFFICE",
-        "TECHNOLOGY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Standardizing invoice templates improved approval workflow across regional offices.",
-          "vi": "Chuẩn hóa mẫu hóa đơn đã cải thiện quy trình phê duyệt giữa các văn phòng khu vực.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "approval workflow",
-        "streamline workflow",
-        "automated workflow"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "waybill-n",
-      "word": "waybill",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "vận đơn giao nhận hàng hóa",
-          "definition_en": "a formal document providing comprehensive details and shipping instructions relating to a consignment of goods",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "TRANSPORT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The customs officer examined the air waybill to verify the sender and recipient addresses.",
-          "vi": "Nhân viên hải quan đã kiểm tra vận đơn hàng không để xác minh địa chỉ người gửi và người nhận.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "air waybill",
-        "sea waybill",
-        "inspect the waybill"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

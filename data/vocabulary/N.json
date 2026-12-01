@@ -3,6 +3,49 @@
   "letter": "N",
   "words": [
     {
+      "id": "necessarily-adv",
+      "word": "necessarily",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˌne.sə.ˈse.rə.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "cefr_level": "B1",
+          "meaning_vi": "tất yếu",
+          "definition_en": "as a fixed, unavoidable, or guaranteed result in every situation",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "DAILY"
+      ],
+      "word_family": [
+        {
+          "word": "necessary",
+          "pos": "adj",
+          "meaning_vi": "cần thiết; thiết yếu"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Lower unit prices do not necessarily reduce total annual maintenance spending.",
+          "vi": "Đơn giá thấp hơn không tất yếu làm giảm tổng chi phí bảo trì hằng năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "not necessarily",
+        "necessarily mean",
+        "necessarily require"
+      ]
+    },
+    {
       "id": "necessary-adj",
       "word": "necessary",
       "phonetic": {
@@ -324,6 +367,76 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "no-show-n",
+      "word": "no-show",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khách không đến theo lịch hẹn đã xác nhận",
+          "definition_en": "a client, guest, or traveler who has a confirmed appointment or reservation but fails to arrive without providing prior notice",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HOTEL",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Because the conference attendees were no-shows, the restaurant released their private dining room to walk-in patrons.",
+          "vi": "Vì những người tham dự hội nghị đã không đến theo lịch hẹn, nhà hàng đã chuyển phòng ăn riêng của họ cho khách vãng lai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "no-show penalty",
+        "no-show rate",
+        "hotel no-show"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "non-disclosure-agreement-n",
+      "word": "non-disclosure agreement",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thỏa thuận bảo mật; cam kết không tiết lộ thông tin",
+          "definition_en": "a legal contract requiring one or more parties to keep specified information confidential and not disclose it to others",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All consultants must sign a non-disclosure agreement before reviewing the acquisition documents.",
+          "vi": "Tất cả chuyên gia tư vấn phải ký thỏa thuận bảo mật trước khi xem xét hồ sơ mua lại doanh nghiệp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sign a non-disclosure agreement",
+        "breach a non-disclosure agreement",
+        "non-disclosure agreement clause"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "noncompliance-n",
       "word": "noncompliance",
       "phonetic": {
@@ -545,6 +658,76 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "notice-period-n",
+      "word": "notice period",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thời hạn báo trước",
+          "definition_en": "the amount of time an employee or contracting party must give before leaving a job or ending an agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Employees are required to give four weeks' notice before resigning.",
+          "vi": "Nhân viên phải báo trước bốn tuần trước khi nghỉ việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "serve a notice period",
+        "contractual notice period",
+        "notice period requirement"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "notice-to-vacate-n",
+      "word": "notice to vacate",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thông báo yêu cầu rời khỏi mặt bằng/nhà thuê",
+          "definition_en": "a written communication requiring a tenant to leave rented premises by a stated date; applicable legal requirements vary by jurisdiction",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The tenant received a notice to vacate before the lease renewal date.",
+          "vi": "Người thuê nhận được thông báo yêu cầu rời khỏi mặt bằng trước ngày gia hạn hợp đồng thuê.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "issue a notice to vacate",
+        "notice to vacate period",
+        "receive a notice to vacate"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "notify-v",
       "word": "notify",
       "cefr_level": "B1",
@@ -590,154 +773,6 @@
         "notify customers",
         "notify in advance"
       ]
-    },
-    {
-      "id": "necessarily-adv",
-      "word": "necessarily",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ˌne.sə.ˈse.rə.li/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "cefr_level": "B1",
-          "meaning_vi": "tất yếu",
-          "definition_en": "as a fixed, unavoidable, or guaranteed result in every situation",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "DAILY"
-      ],
-      "word_family": [
-        {
-          "word": "necessary",
-          "pos": "adj",
-          "meaning_vi": "cần thiết; thiết yếu"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Lower unit prices do not necessarily reduce total annual maintenance spending.",
-          "vi": "Đơn giá thấp hơn không tất yếu làm giảm tổng chi phí bảo trì hằng năm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "not necessarily",
-        "necessarily mean",
-        "necessarily require"
-      ]
-    },
-    {
-      "id": "non-disclosure-agreement-n",
-      "word": "non-disclosure agreement",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thỏa thuận bảo mật; cam kết không tiết lộ thông tin",
-          "definition_en": "a legal contract requiring one or more parties to keep specified information confidential and not disclose it to others",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "All consultants must sign a non-disclosure agreement before reviewing the acquisition documents.",
-          "vi": "Tất cả chuyên gia tư vấn phải ký thỏa thuận bảo mật trước khi xem xét hồ sơ mua lại doanh nghiệp.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "sign a non-disclosure agreement",
-        "breach a non-disclosure agreement",
-        "non-disclosure agreement clause"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "notice-to-vacate-n",
-      "word": "notice to vacate",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thông báo yêu cầu rời khỏi mặt bằng/nhà thuê",
-          "definition_en": "a written communication requiring a tenant to leave rented premises by a stated date; applicable legal requirements vary by jurisdiction",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "REAL_ESTATE",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The tenant received a notice to vacate before the lease renewal date.",
-          "vi": "Người thuê nhận được thông báo yêu cầu rời khỏi mặt bằng trước ngày gia hạn hợp đồng thuê.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "issue a notice to vacate",
-        "notice to vacate period",
-        "receive a notice to vacate"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "no-show-n",
-      "word": "no-show",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "khách không đến theo lịch hẹn đã xác nhận",
-          "definition_en": "a client, guest, or traveler who has a confirmed appointment or reservation but fails to arrive without providing prior notice",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "HOTEL",
-        "TRAVEL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Because the conference attendees were no-shows, the restaurant released their private dining room to walk-in patrons.",
-          "vi": "Vì những người tham dự hội nghị đã không đến theo lịch hẹn, nhà hàng đã chuyển phòng ăn riêng của họ cho khách vãng lai.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "no-show penalty",
-        "no-show rate",
-        "hotel no-show"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

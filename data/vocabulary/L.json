@@ -970,6 +970,41 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "liquidated-damages-n",
+      "word": "liquidated damages",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tiền bồi thường thiệt hại được định trước",
+          "definition_en": "a predetermined amount of compensation agreed upon by the parties to a contract to be paid if one party breaches the agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The construction contract included a liquidated damages clause of two thousand dollars per day of delay.",
+          "vi": "Hợp đồng xây dựng bao gồm điều khoản bồi thường thiệt hại ước tính hai nghìn đô la cho mỗi ngày chậm trễ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "liquidated damages clause",
+        "pay liquidated damages",
+        "assess liquidated damages"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "liquidation-n",
       "word": "liquidation",
       "phonetic": {
@@ -1002,6 +1037,41 @@
         "liquidation sale"
       ],
       "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "liquidity-n",
+      "word": "liquidity",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tính thanh khoản tài chính",
+          "definition_en": "the degree to which an enterprise has readily available cash or assets that can quickly be converted into cash without loss of value",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The chief financial officer maintained adequate liquidity to cover short-term operating liabilities.",
+          "vi": "Giám đốc tài chính đã duy trì tính thanh khoản đầy đủ để chi trả cho các khoản nợ ngắn hạn trong hoạt động.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "maintain liquidity",
+        "liquidity ratio",
+        "cash liquidity"
+      ],
+      "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -1070,6 +1140,41 @@
         "litigation costs"
       ],
       "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "loading-bay-n",
+      "word": "loading bay",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khu vực bốc dỡ hàng",
+          "definition_en": "a designated area at a building where vehicles are loaded or unloaded",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Drivers must wait at the loading bay until a dock supervisor directs them.",
+          "vi": "Tài xế phải chờ tại khu vực bốc dỡ cho đến khi người giám sát bến hướng dẫn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "loading bay door",
+        "loading bay schedule",
+        "loading bay area"
+      ],
+      "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -1221,6 +1326,41 @@
       ]
     },
     {
+      "id": "lockout-n",
+      "word": "lockout",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình khóa cách ly nguồn năng lượng nguy hiểm",
+          "definition_en": "an industrial safety protocol that physically locks energy isolation devices to ensure machinery cannot be energized during maintenance",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Maintenance technicians strictly followed the lockout tagout procedure before servicing the high-voltage electrical panel.",
+          "vi": "Các kỹ thuật viên bảo trì đã tuân thủ nghiêm ngặt quy trình khóa cách ly nguồn điện trước khi sửa chữa bảng điện cao thế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "lockout tagout procedure",
+        "lockout device",
+        "safety lockout"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "logistical-adj",
       "word": "logistical",
       "phonetic": {
@@ -1295,6 +1435,41 @@
       ]
     },
     {
+      "id": "lost-and-found-n",
+      "word": "lost and found",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bộ phận hoặc quầy quản lý đồ thất lạc",
+          "definition_en": "a designated administrative counter or repository where misplaced personal items are held for owner retrieval",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The passenger contacted the airline lost and found department to report an umbrella left in the seating lounge.",
+          "vi": "Hành khách đã liên hệ với bộ phận quản lý đồ thất lạc của hãng hàng không để báo cáo một chiếc ô để quên tại phòng chờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "lost and found counter",
+        "turn in to lost and found",
+        "airline lost and found"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "loyalty-n",
       "word": "loyalty",
       "phonetic": {
@@ -1328,6 +1503,41 @@
         "customer loyalty",
         "loyalty program",
         "brand loyalty"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "loyalty-program-n",
+      "word": "loyalty program",
+      "phonetic": {},
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chương trình khách hàng thân thiết",
+          "definition_en": "a rewards system offering points, discounts, or perks to repeat buyers or frequent travelers",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Members of the hotel loyalty program receive complimentary breakfast and late checkout.",
+          "vi": "Thành viên chương trình khách hàng thân thiết của khách sạn được miễn phí bữa sáng và trả phòng muộn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "join a loyalty program",
+        "customer loyalty program",
+        "loyalty program rewards"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
@@ -1369,181 +1579,6 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate"
-    },
-    {
-      "id": "loyalty-program-n",
-      "word": "loyalty program",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chương trình khách hàng thân thiết",
-          "definition_en": "a rewards system offering points, discounts, or perks to repeat buyers or frequent travelers",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "CUSTOMER",
-        "MARKETING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Members of the hotel loyalty program receive complimentary breakfast and late checkout.",
-          "vi": "Thành viên chương trình khách hàng thân thiết của khách sạn được miễn phí bữa sáng và trả phòng muộn.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "join a loyalty program",
-        "customer loyalty program",
-        "loyalty program rewards"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "liquidated-damages-n",
-      "word": "liquidated damages",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "tiền bồi thường thiệt hại được định trước",
-          "definition_en": "a predetermined amount of compensation agreed upon by the parties to a contract to be paid if one party breaches the agreement",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "PURCHASING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The construction contract included a liquidated damages clause of two thousand dollars per day of delay.",
-          "vi": "Hợp đồng xây dựng bao gồm điều khoản bồi thường thiệt hại ước tính hai nghìn đô la cho mỗi ngày chậm trễ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "liquidated damages clause",
-        "pay liquidated damages",
-        "assess liquidated damages"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "liquidity-n",
-      "word": "liquidity",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "tính thanh khoản tài chính",
-          "definition_en": "the degree to which an enterprise has readily available cash or assets that can quickly be converted into cash without loss of value",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BANKING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The chief financial officer maintained adequate liquidity to cover short-term operating liabilities.",
-          "vi": "Giám đốc tài chính đã duy trì tính thanh khoản đầy đủ để chi trả cho các khoản nợ ngắn hạn trong hoạt động.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "maintain liquidity",
-        "liquidity ratio",
-        "cash liquidity"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "lockout-n",
-      "word": "lockout",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quy trình khóa cách ly nguồn năng lượng nguy hiểm",
-          "definition_en": "an industrial safety protocol that physically locks energy isolation devices to ensure machinery cannot be energized during maintenance",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HEALTH",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Maintenance technicians strictly followed the lockout tagout procedure before servicing the high-voltage electrical panel.",
-          "vi": "Các kỹ thuật viên bảo trì đã tuân thủ nghiêm ngặt quy trình khóa cách ly nguồn điện trước khi sửa chữa bảng điện cao thế.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "lockout tagout procedure",
-        "lockout device",
-        "safety lockout"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "lost-and-found-n",
-      "word": "lost and found",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "bộ phận hoặc quầy quản lý đồ thất lạc",
-          "definition_en": "a designated administrative counter or repository where misplaced personal items are held for owner retrieval",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "A2"
-        }
-      ],
-      "topics": [
-        "CUSTOMER",
-        "AIRPORT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The passenger contacted the airline lost and found department to report an umbrella left in the seating lounge.",
-          "vi": "Hành khách đã liên hệ với bộ phận quản lý đồ thất lạc của hãng hàng không để báo cáo một chiếc ô để quên tại phòng chờ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "lost and found counter",
-        "turn in to lost and found",
-        "airline lost and found"
-      ],
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }
