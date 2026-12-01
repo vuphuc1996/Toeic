@@ -960,6 +960,8 @@ body :where(
   .metric-icon,
   .mobile-group-option small,
   .mock-audio-button,
+  .mock-choice-button,
+  .mock-choice-button>strong,
   .mock-exam-bottom,
   .mock-exam-bottom button,
   .mock-exam-brand small,

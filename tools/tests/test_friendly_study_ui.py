@@ -190,9 +190,10 @@ class FriendlyStudyUiTests(unittest.TestCase):
     def test_p0_mock_answers_use_shared_button_and_minimum_height_tokens(self):
         design = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
         self.assertIn(".mock-choice-button { min-height: var(--ds-option-min); line-height: 1.5; }", design)
-        self.assertNotIn(".mock-choice-button>strong,", design)
         self.assertNotRegex(design, r"\.mock-choice-button\s*\{[^}]*font-size:[^}]*!important")
-        self.assertIn(".mock-choice-button, .mock-audio-button, .mock-map-button", design)
+        self.assertNotRegex(design, r"\.mock-choice-button\s*>\s*strong\s*\{[^}]*font-size:")
+        self.assertIn("  .mock-choice-button, .mock-audio-button, .mock-map-button,", design)
+        self.assertIn("font-size: var(--ds-font-button) !important;", design)
 
     def test_p0_search_controls_have_explicit_accessible_names(self):
         labels = {
