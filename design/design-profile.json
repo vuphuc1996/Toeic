@@ -23,7 +23,8 @@
     "--ds-font-family": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Noto Sans\", Arial, sans-serif",
     "--ds-font-body": "calc(16px * var(--ds-scale, 1))",
     "--ds-font-support": "calc(14px * var(--ds-scale, 1))",
-    "--ds-font-caption": "13px",
+    "--ds-font-caption": "calc(13px * var(--ds-scale, 1))",
+    "--ds-font-nav-caption": "13px",
     "--ds-font-label": "calc(13px * var(--ds-scale, 1))",
     "--ds-font-control": "calc(16px * var(--ds-scale, 1))",
     "--ds-font-button": "calc(15.5px * var(--ds-scale, 1))",
@@ -147,7 +148,8 @@
     "button": "--ds-font-button",
     "minimumTouchTarget": "--ds-touch-target",
     "cardRadius": "--ds-radius-card",
-    "panelRadius": "--ds-radius-panel"
+    "panelRadius": "--ds-radius-panel",
+    "navCaption": "--ds-font-nav-caption"
   },
   "profileRevision": "3.0.0"
 }

@@ -94,7 +94,7 @@ h1,h2,h3,.page-heading h1,.panel-header h2,.panel-header h3,.metric-card strong,
 .phase-note p { font-size:var(--ds-font-support); line-height:var(--ds-line-body); }
 body button { font-family:var(--ds-font-family); font-size:var(--ds-font-button); }
 body input,body select,body textarea { font-family:var(--ds-font-family); font-size:var(--ds-font-control); line-height:var(--ds-line-body); border-radius:var(--ds-radius-control); }
-body[data-theme="friendly-study"] .mobile-bottom-nav button small { font-size:var(--ds-font-caption); line-height:var(--ds-line-caption); }
+body[data-theme="friendly-study"] .mobile-bottom-nav button small { font-size:var(--ds-font-nav-caption); line-height:var(--ds-line-caption); }
 .mock-choice-button,.choice-option { min-height:var(--ds-option-min); border-radius:var(--ds-radius-control); }
 .mock-reading-passage,.reading-passage { max-width:var(--ds-reading-line-max); font-size:var(--ds-font-passage); line-height:var(--ds-line-body); }
 .hl-word { background:linear-gradient(transparent 52%,var(--ds-color-highlight) 52%,var(--ds-color-highlight) 92%,transparent 92%); padding:0 .12em; border-radius:var(--ds-space-1); -webkit-box-decoration-break:clone; box-decoration-break:clone; }

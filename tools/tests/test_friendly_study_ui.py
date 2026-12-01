@@ -73,7 +73,7 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn("function refreshPracticeModeAvailability()", APP)
         self.assertIn("isPracticeModeAvailable(tile.dataset.practiceMode", APP)
         self.assertIn("refreshPracticeModeAvailability();", APP)
-        self.assertIn("Ôn nhanh 5 phút", practice)
+        self.assertIn("Bắt đầu ôn tập", practice)
 
     def test_grammar_and_reading_filters_use_canonical_cefr_levels_without_data_rewrites(self):
         self.assertIn("const cefrLevels=['A1','A2','B1','B2'];", APP)
@@ -209,6 +209,54 @@ class FriendlyStudyUiTests(unittest.TestCase):
             self.assertRegex(HTML, rf'id="{element_id}"[^>]*aria-label="{label}"')
         self.assertIn('<kbd aria-hidden="true">Ctrl K</kbd>', HTML)
         self.assertIn('<span aria-hidden="true">⌕</span>', HTML)
+
+
+    def test_p1_caption_scales_but_mobile_navigation_caption_stays_fixed(self):
+        self.assertEqual(PROFILE["cssVariables"]["--ds-font-caption"], "calc(13px * var(--ds-scale, 1))")
+        self.assertEqual(PROFILE["cssVariables"]["--ds-font-nav-caption"], "13px")
+        design = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
+        self.assertIn(".mobile-bottom-nav button small { font-size: var(--ds-font-nav-caption);", design)
+        self.assertIn("font-size:var(--ds-font-nav-caption)", CSS)
+
+    def test_p1_semantic_tiles_keep_distinct_typography_roles(self):
+        design = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
+        self.assertIn(".skill-tile strong { font-family:var(--ds-font-heading); font-size:var(--ds-font-card-title);", CSS)
+        self.assertIn(".skill-tile small { display:block; margin-top:var(--ds-space-1); color:currentColor; font-size:var(--ds-font-caption);", CSS)
+        self.assertIn(".font-scale-option strong { font-size:var(--ds-font-label); }", CSS)
+        self.assertIn(".font-scale-option small { color:var(--ds-color-muted); font-size:var(--ds-font-caption); }", CSS)
+        self.assertIn("body button :where(span, small, strong):where(:not(.mobile-bottom-nav button small)) { font-size: inherit; }", design)
+        self.assertNotIn("font-size: inherit !important", design)
+
+    def test_p1_skip_link_and_current_navigation_state_are_accessible(self):
+        self.assertIn('<a class="skip-link" href="#main-content">Bỏ qua đến nội dung chính</a>', HTML)
+        self.assertIn('<main class="main-area" id="main-content" tabindex="-1">', HTML)
+        self.assertGreaterEqual(HTML.count('aria-current="page"'), 2)
+        navigate = APP.split("function navigate(page){", 1)[1].split("\\nfunction ", 1)[0]
+        self.assertIn("b.setAttribute('aria-current','page')", navigate)
+        self.assertIn("b.removeAttribute('aria-current')", navigate)
+
+    def test_p1_footer_copy_is_not_clamped_and_old_component_tokens_are_replaced(self):
+        design = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
+        footer = design.split(".learning-card-footer small,", 1)[1].split(".learning-card-footer .secondary-button", 1)[0]
+        self.assertNotIn("-webkit-line-clamp", footer)
+        self.assertNotIn("overflow: hidden", footer)
+        for token in ("var(--ds-color-border)", "var(--ds-radius-panel)", "var(--ds-color-surface)",
+                      "var(--ds-font-body)", "var(--ds-color-muted)", "var(--ds-color-success)",
+                      "var(--ds-color-danger)", "var(--ds-color-brand)"):
+            self.assertIn(token, design)
+        transcript = design.split(".foundation-listening-transcript-turns > div > strong", 1)[1].split("}", 1)[0]
+        self.assertIn("var(--ds-color-muted-strong)", transcript)
+        self.assertNotIn("var(--ds-color-text-secondary)", transcript)
+
+    def test_p1_static_ui_copy_uses_sentence_case_and_truthful_practice_label(self):
+        for label in ("Listening · Part 1–4", "Reading · Part 5–7", "Kiểm tra nhanh",
+                      "Thi thử rút gọn", "Bài thi chưa hoàn tất", "Bản đồ câu hỏi",
+                      "Nhiệm vụ từ vựng hôm nay", "Lượt học từ vựng",
+                      "Chuẩn bị câu tiếp theo", "Nội dung đang phân tích",
+                      "Bắt đầu ôn tập"):
+            self.assertIn(label, HTML)
+        self.assertIn("TOEIC FULL TEST", HTML)
+        self.assertNotIn("Ôn nhanh 5 phút", HTML)
 
 if __name__ == "__main__":
     unittest.main()

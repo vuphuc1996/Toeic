@@ -704,7 +704,11 @@ function navigate(page){
   if(state.activePage==='practice'&&page!=='practice') pauseAutoAdvance();
   state.activePage=page;
   $$('.page').forEach(p=>p.classList.toggle('active',p.id===`page-${page}`));
-  $$('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
+  $('[data-page]').forEach(b=>{
+    const selected=b.dataset.page===page;
+    b.classList.toggle('active',selected);
+    if(selected)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');
+  });
   const titles={dashboard:'Trang chủ',progress:'Tiến độ học',foundation:'Lộ trình học',dictionary:'Từ vựng',flashcards:'Flashcard từ vựng',practice:'Ôn tập',mock:'Thi thử TOEIC',grammar:'Ngữ pháp',reading:'Đọc hiểu',listening:'Nghe hiểu',data:'Từ vựng cá nhân',settings:'Cấu hình'};
   $('#pageTitle').textContent=titles[page]||'Tổng quan';
   if(page==='dictionary') renderDictionary();

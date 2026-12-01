@@ -41,12 +41,21 @@ def expected_block(profile: dict) -> str:
     return "\n".join(lines)
 
 
+def caption_floor_px(caption: str) -> float:
+    fixed = re.fullmatch(r"\s*([0-9.]+)px\s*", caption)
+    scaled = re.fullmatch(
+        r"\s*calc\(\s*([0-9.]+)px\s*\*\s*var\(\s*--ds-scale(?:\s*,\s*1)?\s*\)\s*\)\s*",
+        caption,
+    )
+    match = fixed or scaled
+    if not match:
+        raise ValueError("--ds-font-caption must be fixed px or a --ds-scale calc() token")
+    return float(match.group(1))
+
+
 def expected_legacy_floor(profile: dict) -> tuple[str, int]:
     caption = profile.get("cssVariables", {}).get("--ds-font-caption", "12.5px")
-    m = re.fullmatch(r"\s*([0-9.]+)px\s*", caption)
-    if not m:
-        raise ValueError("--ds-font-caption must be a fixed px value to audit legacy floors")
-    floor_px = float(m.group(1))
+    floor_px = caption_floor_px(caption)
 
     # Include feature styles and the legacy pre-profile section of design-system.css.
     # Only scan the prefix before generated/shared rules to avoid self-reference.

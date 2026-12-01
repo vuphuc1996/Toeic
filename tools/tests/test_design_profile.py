@@ -1,6 +1,7 @@
 """Tests the canonical design profile and its generated CSS token block."""
 import json
 import re
+import importlib.util
 import subprocess
 import sys
 import unittest
@@ -9,6 +10,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PROFILE_PATH = ROOT / "design" / "design-profile.json"
 CSS_PATH = ROOT / "assets" / "css" / "design-system.css"
+SYNC_SPEC = importlib.util.spec_from_file_location("sync_design_profile", ROOT / "tools" / "sync-design-profile.py")
+SYNC_MODULE = importlib.util.module_from_spec(SYNC_SPEC)
+SYNC_SPEC.loader.exec_module(SYNC_MODULE)
 
 
 class DesignProfileTests(unittest.TestCase):
@@ -22,7 +26,7 @@ class DesignProfileTests(unittest.TestCase):
         variables = self.profile["cssVariables"]
         for token in (
             "--ds-font-family", "--ds-font-body", "--ds-font-support",
-            "--ds-font-caption", "--ds-font-label", "--ds-font-control",
+            "--ds-font-caption", "--ds-font-nav-caption", "--ds-font-label", "--ds-font-control",
             "--ds-font-button", "--ds-font-card-title", "--ds-font-section-title",
             "--ds-font-page-title", "--ds-color-canvas", "--ds-color-surface",
             "--ds-color-ink", "--ds-color-muted", "--ds-color-border",
@@ -30,6 +34,11 @@ class DesignProfileTests(unittest.TestCase):
             "--ds-touch-target", "--ds-content-max",
         ):
             self.assertIn(token, variables)
+
+
+    def test_caption_floor_parser_accepts_fixed_and_scaled_semantic_tokens(self):
+        self.assertEqual(SYNC_MODULE.caption_floor_px("13px"), 13.0)
+        self.assertEqual(SYNC_MODULE.caption_floor_px("calc(13px * var(--ds-scale, 1))"), 13.0)
 
     def test_profile_has_content_first_responsive_widths(self):
         self.assertEqual(self.profile["breakpoints"]["phoneMaxPx"], 640)
