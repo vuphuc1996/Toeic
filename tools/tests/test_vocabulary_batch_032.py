@@ -105,9 +105,9 @@ class VocabularyBatch032Tests(unittest.TestCase):
                     {"schemaVersion": document["schemaVersion"], "letter": letter, "words": prefix},
                     ensure_ascii=False,
                     indent=2,
-                ) + "\\n").encode("utf-8")
+                ) + "\n").encode("utf-8")
                 git_blob = hashlib.sha1(
-                    b"blob " + str(len(old_payload)).encode("ascii") + b"\\0" + old_payload
+                    b"blob " + str(len(old_payload)).encode("ascii") + b"\0" + old_payload
                 ).hexdigest()
                 self.assertEqual(git_blob, previous_blob_shas[letter])
 
