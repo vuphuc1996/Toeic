@@ -186,10 +186,11 @@ input:focus-visible,
 select:focus-visible,
 textarea:focus-visible,
 summary:focus-visible {
-  outline: 3px solid rgba(59, 125, 190, .42);
+  outline: 3px solid var(--ds-color-focus);
   outline-offset: 2px;
-  box-shadow: var(--ds-focus);
+  box-shadow: none;
 }
+.ds-hero :focus-visible { outline-color: var(--ds-color-highlight); }
 input, select, textarea { max-width: 100%; }
 img, svg, video, canvas { max-width: 100%; }
 
@@ -506,6 +507,7 @@ img, svg, video, canvas { max-width: 100%; }
   --ds-color-skill-listening-bg: #CFF1E2;
   --ds-color-skill-listening-ink: #0F5C41;
   --ds-color-skill-listening-bar: #5CCB9B;
+  --ds-color-focus: #1B4F85;
 }
 /* DESIGN_PROFILE_TOKENS:END */
 
@@ -1408,8 +1410,7 @@ input, select, textarea { border-color: var(--ds-color-border-strong); }
 .mock-question-line h4,
 .mock-review-question h4 { font-size: 16px !important; line-height: 1.58; }
 .mock-reading-passage pre { font-size: 15px !important; line-height: 1.72; }
-.mock-choice-button { min-height: 48px; font-size: 14.5px !important; line-height: 1.5; }
-.mock-choice-button > strong { font-size: 13px !important; }
+.mock-choice-button { min-height: var(--ds-option-min); font-size: var(--ds-font-button) !important; line-height: 1.5; }
 .mock-exam-sectionbar p,
 .mock-map-head strong,
 .mock-map-head small,
@@ -1842,25 +1843,23 @@ body :where(.mock-exam-brand strong, .mock-exam-timer span,
 }
 .mock-guided-flow-copy { min-width: 0; display: grid; gap: 3px; }
 .mock-guided-flow-copy .eyebrow { margin: 0; font-size: 10px; }
-.mock-guided-flow-copy strong { color: #23496b; font-size: 15px; line-height: 1.35; }
-.mock-guided-flow-copy p { margin: 0; color: #72859a; font-size: 12px; line-height: 1.45; }
+.mock-guided-flow-copy strong { color: var(--ds-color-ink); font-size: 15px; line-height: 1.35; }
+.mock-guided-flow-copy p { margin: 0; color: var(--ds-color-muted); font-size: var(--ds-font-support); line-height: 1.45; }
 .mock-guided-flow-time { min-width: 86px; display: grid; justify-items: end; gap: 2px; }
-.mock-guided-flow-time small { color: #8292a4; font-size: 9px; font-weight: 800; letter-spacing: .08em; }
-.mock-guided-flow-time strong { color: #1d568f; font-size: 23px; font-variant-numeric: tabular-nums; line-height: 1.1; }
-.mock-guided-flow-time span { color: #8292a4; font-size: 10px; }
+.mock-guided-flow-time small { color: var(--ds-color-muted); font-weight: 800; letter-spacing: 0; }
+.mock-guided-flow-time strong { color: var(--ds-color-brand); font-size: 23px; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.mock-guided-flow-time span { color: var(--ds-color-muted); font-size: var(--ds-font-caption); letter-spacing: 0; }
 .mock-guided-flow-track { position: absolute; height: 4px; inset: auto 15px 8px; overflow: hidden; border-radius: 99px; background: #e8eef4; }
 .mock-guided-flow-track i { display: block; width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #2f78ae, #62ad95); transition: width .25s linear; }
 .mock-question-card.is-current { position: relative; border-radius: 12px; background: #f4f9ff; box-shadow: 0 0 0 2px #6a9bc7 inset; padding-inline: 10px; }
-.mock-question-card.is-current::before { content: "ĐANG LÀM"; display: inline-block; margin: 0 0 7px; padding: 3px 7px; border-radius: 99px; background: #dcecf8; color: #245983; font-size: 9px; font-weight: 850; letter-spacing: .08em; }
+.mock-question-card.is-current::before { content: "Đang làm"; display: inline-block; margin: 0 0 7px; padding: 3px 9px; border-radius: 99px; background: #dcecf8; color: var(--ds-color-brand); font-size: var(--ds-font-caption); font-weight: 700; letter-spacing: 0; }
 .mock-map-button.is-current { outline: 2px solid #2f78ae; outline-offset: 2px; background: #e7f2fb; color: #1d568f; font-weight: 900; }
 .mock-question-card { scroll-margin-top: 190px; }
 @media (max-width: 760px) {
   .mock-guided-flow { margin: 8px 9px 0; padding: 11px 12px 15px; gap: 7px 10px; }
   .mock-guided-flow-copy strong { font-size: 13px; }
-  .mock-guided-flow-copy p { font-size: 11px; }
   .mock-guided-flow-time { min-width: 66px; }
   .mock-guided-flow-time strong { font-size: 19px; }
-  .mock-guided-flow-time small { font-size: 8px; }
   .mock-question-card { scroll-margin-top: 150px; }
 }
 @media (prefers-reduced-motion: reduce) {

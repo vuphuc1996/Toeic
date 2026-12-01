@@ -166,5 +166,46 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn(".mock-guided-flow-copy { min-width:0; overflow-wrap:anywhere; }", CSS)
 
 
+
+    def test_p0_focus_ring_uses_profile_token_and_clear_outline(self):
+        design = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
+        self.assertEqual(PROFILE["cssVariables"]["--ds-color-focus"], "#1B4F85")
+        self.assertIn("outline: 3px solid var(--ds-color-focus);", design)
+        self.assertIn("outline-offset: 2px;", design)
+        self.assertIn("box-shadow: none;", design)
+        self.assertIn(".ds-hero :focus-visible", design)
+
+    def test_p0_mock_guided_flow_has_readable_semantic_typography_and_live_regions(self):
+        design = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
+        flow = design.split("/* Time-boxed exam navigation", 1)[1].split("/* v2.66.0", 1)[0]
+        self.assertIn("color: var(--ds-color-muted);", flow)
+        self.assertIn("font-size: var(--ds-font-caption);", flow)
+        self.assertIn('content: "Đang làm";', flow)
+        self.assertNotRegex(flow, r"\.mock-guided-flow-time (?:small|span)\\s*\\{[^}]*font-size:\\s*(?:8|9|10)px")
+        guided = HTML.split('id="mockGuidedFlow"', 1)[1].split("</section>", 1)[0]
+        self.assertNotIn('aria-live="polite"', guided.split(">", 1)[0])
+        self.assertIn('id="mockFlowLeadIn" aria-live="polite"', guided)
+        self.assertIn('id="mockFlowCountdown" role="timer"', guided)
+
+    def test_p0_mock_answers_use_shared_button_and_minimum_height_tokens(self):
+        design = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
+        self.assertIn(".mock-choice-button { min-height: var(--ds-option-min); font-size: var(--ds-font-button) !important;", design)
+        self.assertNotIn(".mock-choice-button > strong { font-size: 13px !important; }", design)
+
+    def test_p0_search_controls_have_explicit_accessible_names(self):
+        labels = {
+            "globalSearch": "Tìm từ vựng",
+            "dictionarySearch": "Tìm từ vựng hoặc nghĩa tiếng Việt",
+            "flashTopicSearch": "Tìm chủ đề flashcard",
+            "grammarSearch": "Tìm bài ngữ pháp",
+            "readingSearch": "Tìm bài đọc",
+            "listeningSearch": "Tìm bài nghe",
+            "dataSearch": "Tìm trong dữ liệu cá nhân",
+        }
+        for element_id, label in labels.items():
+            self.assertRegex(HTML, rf'id="{element_id}"[^>]*aria-label="{label}"')
+        self.assertIn('<kbd aria-hidden="true">Ctrl K</kbd>', HTML)
+        self.assertIn('<span aria-hidden="true">⌕</span>', HTML)
+
 if __name__ == "__main__":
     unittest.main()
