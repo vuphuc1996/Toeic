@@ -2012,6 +2012,6 @@ body :where(.mock-exam-brand strong, .mock-exam-timer span,
 @media (min-width: 641px) and (max-width: 850px) {
   .metric-grid > .metric-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
-@media (min-width: 641px) and (max-width: 1100px) {
+@media (min-width: 641px) and (max-width: 1199px) {
   .mock-mode-grid > .mock-mode-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }

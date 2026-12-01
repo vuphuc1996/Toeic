@@ -267,7 +267,7 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn(".metric-grid > .metric-card:last-child:nth-child(odd) { grid-column: 1 / -1; }", design)
         self.assertIn(".mock-mode-grid > .mock-mode-card:last-child:nth-child(odd) { grid-column: 1 / -1; }", design)
         self.assertIn("max-width: 850px", design)
-        self.assertIn("max-width: 1100px", design)
+        self.assertIn("max-width: 1199px", design)
 
     def test_p2_decorative_glyphs_and_loading_skeletons_are_accessible(self):
         empty_icons = re.findall(r'<div class="empty-state"[^>]*>\s*<div([^>]*)>([⌕∑▤♫])</div>', HTML)
