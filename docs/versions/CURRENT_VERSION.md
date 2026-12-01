@@ -6,7 +6,7 @@
 - Latest v2.95.88 CI predecessor (not evidence for v2.95.89): `1e935a582ab95a69864f131b35c41e314513485e` — Validate run 46413646387 PASS, 975 Python tests.
 - Target development branch: `candidate`
 - Protected production branch: `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`
-- FullSource package: **NOT GENERATED** for this synchronization/startup-recovery batch.
+- Release package: `TOEIC_Dictionary_v2.95.89_FullSource.zip`. **NOT GENERATED** for this synchronization/startup-recovery batch.
 - Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.89.md`.
 - Change manifest: `reports/CHANGE_MANIFEST_v2.95.89.md`
 - Command log: no separate index is published for this snapshot; see the change manifest.
