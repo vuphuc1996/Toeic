@@ -58,7 +58,7 @@ class PWAReadinessTests(unittest.TestCase):
             self.assertIn(path, required)
             self.assertIn(path, shell)
             self.assertIn(path, integrity)
-        self.assertIn("const UI_CACHE_REVISION = 'friendly-study-v11'", self.sw)
+        self.assertIn("const UI_CACHE_REVISION = 'friendly-study-v12'", self.sw)
     def test_part1_uses_jpg_only_and_has_no_svg_fallback_assets(self):
         required = self.array("REQUIRED")
         shell = self.array("APP_SHELL")
