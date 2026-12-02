@@ -1,3 +1,13 @@
+## Candidate QA follow-up v2.95.97 — IPA-008 alternate-spelling US IPA (2026-12-02)
+
+- Applied two source-verified Cambridge US pronunciations with explicit alternate-spelling evidence: `backorder-n` from “back order (US also backorder)” and `franchisor-n` from “franchiser (also franchisor)”.
+- Only `/phonetic/us` changed; exact canonical ID, spelling, POS, CEFR and empty-value preconditions were checked. Ledger: `patches/v2.95.97/batch-005-us-ipa-application.json`; report: `docs/reports/US_IPA_REVIEW_BATCH_008_v2.95.97.md`.
+- Canonical inventory remains **1,434**. Populated US IPA increases **1,263 → 1,265 (88.21%)**; blank backlog decreases **171 → 169 (11.79%)**. Exclusive review groups now reconcile as 145 compounds + 5 multi-POS + 4 competing variants + 15 policy-locked/specialized = 169.
+- Updated B/F vocabulary shard Git blob fingerprints in `data/manifest.json`; advanced Service Worker cache revision from `friendly-study-v14` to `friendly-study-v15` so clients fetch the corrected shards.
+- Added IPA-008 source, inventory, backlog and historical-prefix regressions; updated Batch 032/033/034 snapshot reconstruction and release documentation sync tests.
+- No canonical ID/headword, POS, CEFR, definitions, Vietnamese meanings, examples, collocations, relationships, IndexedDB v1, learner data, question/choice IDs, answer keys, scoring, Mock eligibility or UI/CSS changed.
+- Candidate-only. Exact-SHA GitHub Validate and Pages runs are pending for the new IPA-008 source/test/doc commit. Installed-PWA/offline testing remains unverified. Protected `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`.
+
 ## Candidate QA follow-up v2.95.97 — IPA-007 US pronunciation and backlog update (2026-12-02)
 
 - Applied Cambridge US pronunciation `/ˌnɑːn.kəmˈplaɪ.ənt/` to canonical `noncompliant-adj`. The Cambridge US dictionary entry labels `non-compliant` and explicitly lists `noncompliant` as an alternate spelling; identity guard POS adj, CEFR C1, old `phonetic.us == ""`.

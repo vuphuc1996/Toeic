@@ -38,8 +38,8 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
             bool((row.get("phonetic") or {}).get("us", "").strip())
             for row in self.records.values()
         )
-        self.assertEqual(populated, 1263)
-        self.assertEqual(len(self.queue), 171)
+        self.assertEqual(populated, 1265)
+        self.assertEqual(len(self.queue), 169)
         self.assertEqual(populated + len(self.queue), self.manifest["totalWords"])
 
     def test_batch_032_remains_in_missing_queue_and_batch_033_is_not_missing(self):
@@ -141,6 +141,28 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
             (self.records["noncompliant-adj"].get("phonetic") or {}).get("us"),
             "/ˌnɑːn.kəmˈplaɪ.ənt/",
         )
+
+    def test_ipa008_source_guarded_applications_are_populated_and_removed_from_queue(self):
+        patch = json.loads((ROOT / "patches/v2.95.97/batch-005-us-ipa-application.json").read_text(encoding="utf-8"))
+        queue_ids = {row["id"] for row in self.queue}
+        self.assertEqual(patch["batch"], "IPA-008")
+        self.assertEqual(patch["count"], 2)
+        self.assertEqual(patch["allowedPaths"], ["/phonetic/us"])
+        expected = {
+            "backorder-n": "/ˈbæk ˌɔːr.dɚ/",
+            "franchisor-n": "/ˈfræn.tʃaɪ.zɚ/",
+        }
+        operations = {row["id"]: row for row in patch["operations"]}
+        for record_id, ipa in expected.items():
+            self.assertIn(record_id, operations)
+            self.assertEqual(operations[record_id]["path"], "/phonetic/us")
+            self.assertEqual(operations[record_id]["expect"], {"old": ""})
+            self.assertEqual(operations[record_id]["new"], ipa)
+            self.assertNotIn(record_id, queue_ids)
+            self.assertEqual((self.records[record_id].get("phonetic") or {}).get("us"), ipa)
+        evidence = {row["id"]: row for row in patch["sourceEvidence"]}
+        self.assertIn("US also backorder", evidence["backorder-n"]["source"])
+        self.assertIn("also franchisor", evidence["franchisor-n"]["source"])
 
     def test_new_vocabulary_batch_029_tracks_current_canonical_ipa_state(self):
         batch = json.loads((ROOT / "data/vocabulary/batch-029.json").read_text(encoding="utf-8"))

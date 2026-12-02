@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "toeic-v2.95.97-us-ipa-review-batch-008",
+  "baseDataVersion": "2.95.97",
+  "targetDataVersion": "2.95.97",
+  "batch": "IPA-008",
+  "title": "Two explicit alternate-spelling Cambridge US pronunciations applied",
+  "applicationStatus": "applied_guarded",
+  "appliedOn": "2026-12-02",
+  "count": 2,
+  "allowedPaths": [
+    "/phonetic/us"
+  ],
+  "precondition": {
+    "path": "/phonetic/us",
+    "oldValue": ""
+  },
+  "changedShardFiles": [
+    "data/vocabulary/B.json",
+    "data/vocabulary/F.json"
+  ],
+  "identityGuard": [
+    {
+      "id": "backorder-n",
+      "word": "backorder",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "franchisor-n",
+      "word": "franchisor",
+      "pos": "n",
+      "cefr": "C1"
+    }
+  ],
+  "operations": [
+    {
+      "id": "backorder-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈbæk ˌɔːr.dɚ/"
+    },
+    {
+      "id": "franchisor-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈfræn.tʃaɪ.zɚ/"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "id": "backorder-n",
+      "word": "backorder",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˈbæk ˌɔːr.dɚ/",
+      "sourceIpaRaw": "/ˈbæk ˌɔːr.dɚ/",
+      "source": "Cambridge Dictionary US English — back order (US also backorder)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/back-order",
+      "dictionaryUrl": "https://dictionary.cambridge.org/us/dictionary/english/back-order",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/back-order",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97_explicit_alternate_spelling"
+    },
+    {
+      "id": "franchisor-n",
+      "word": "franchisor",
+      "pos": "n",
+      "cefr": "C1",
+      "appliedIpa": "/ˈfræn.tʃaɪ.zɚ/",
+      "sourceIpaRaw": "/ˈfræn.tʃaɪ.zɚ/",
+      "source": "Cambridge Dictionary US English — franchiser (also franchisor)",
+      "sourceUrl": "https://dictionary.cambridge.org/us/dictionary/english/franchiser",
+      "dictionaryUrl": "https://dictionary.cambridge.org/us/dictionary/english/franchiser",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/franchiser",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97_explicit_alternate_spelling"
+    }
+  ],
+  "invariantChecks": {
+    "canonicalHeadwordCount": 1434,
+    "canonicalIdsChanged": 0,
+    "sensesChanged": 0,
+    "definitionsChanged": 0,
+    "meaningsViChanged": 0,
+    "examplesChanged": 0,
+    "collocationsChanged": 0,
+    "topicsChanged": 0,
+    "relationshipsChanged": 0,
+    "indexedDbSchemaChanged": false,
+    "learnerDataChanged": false,
+    "assessmentIdsChanged": 0,
+    "answerKeysChanged": 0,
+    "scoringChanged": 0,
+    "mockEligibilityChanged": 0
+  },
+  "invariants": [
+    "Only /phonetic/us changed in exactly two canonical records.",
+    "Cambridge explicitly lists backorder as a US spelling of back order and franchisor as an alternate spelling of franchiser.",
+    "The displayed Cambridge US IPA strings are retained without phoneme inference or stress modification.",
+    "Canonical IDs, headwords, POS, CEFR, definitions, Vietnamese meanings, examples, collocations, topics and relationships are unchanged.",
+    "IndexedDB v1, learner data, assessment question/choice IDs, answer keys, scoring and Mock eligibility are unchanged."
+  ]
+}

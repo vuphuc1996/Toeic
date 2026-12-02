@@ -32,10 +32,11 @@ class VocabularyBatch033Tests(unittest.TestCase):
                             "patches/v2.95.96/batch-001-us-ipa-application.json",
                             "patches/v2.95.97/batch-001-us-ipa-application.json",
                             "patches/v2.95.97/batch-003-us-ipa-application.json",
-                            "patches/v2.95.97/batch-004-us-ipa-application.json"):
+                            "patches/v2.95.97/batch-004-us-ipa-application.json",
+                            "patches/v2.95.97/batch-005-us-ipa-application.json"):
             ledger = read_json(ledger_path)
             cls.ipa_operations.update({item["id"]: item["new"] for item in ledger["operations"]})
-            if ledger.get("batch") in {"IPA-006", "IPA-007"}:
+            if ledger.get("batch") in {"IPA-006", "IPA-007", "IPA-008"}:
                 cls.ipa_blank_value_restore_ids.update(item["id"] for item in ledger["operations"])
 
         cls.baseline = read_json("tools/baseline-ids.json")

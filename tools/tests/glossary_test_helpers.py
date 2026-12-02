@@ -289,6 +289,20 @@ def composite_sha_reversing_vocabulary_patch(paths, root: Path, patch_rel: str) 
                 "vi": "Đội ngũ bán hàng đã liên hệ mười hai khách hàng tiềm năng trong tuần này.",
                 "sense_index": 0,
             }
+    # Reverse IPA-008 first. backorder and franchisor had explicit blank
+    # phonetic.us fields before their source-verified alternate spellings were applied.
+    ipa_008_path = root / "patches/v2.95.97/batch-005-us-ipa-application.json"
+    if ipa_008_path.exists():
+        ipa_008 = json.loads(ipa_008_path.read_text(encoding="utf-8"))
+        for operation in ipa_008.get("operations", []):
+            path = id_to_path.get(operation["id"])
+            if path is None:
+                raise AssertionError(f"IPA-008 references missing historical vocabulary ID: {operation['id']}")
+            record = next(row for row in documents[path]["words"] if row["id"] == operation["id"])
+            phonetic = record.setdefault("phonetic", {})
+            if phonetic.get("us") != operation["new"]:
+                raise AssertionError(f"IPA-008 current value mismatch for {operation['id']}")
+            phonetic["us"] = operation["expect"]["old"]
     # Reverse IPA-007 first. noncompliant-adj also had an explicit blank
     # phonetic.us key before application; restore the ledger's exact old value.
     ipa_007_path = root / "patches/v2.95.97/batch-004-us-ipa-application.json"

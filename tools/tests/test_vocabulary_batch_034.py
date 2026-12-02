@@ -174,8 +174,14 @@ class VocabularyBatch034Tests(unittest.TestCase):
             with self.subTest(letter=letter):
                 entry = next(x for x in self.manifest["letters"] if x["letter"] == letter)
                 document = read_json(entry["file"].removeprefix("./"))
-                prefix = document["words"][:previous_count]
+                prefix = json.loads(json.dumps(document["words"][:previous_count]))
                 suffix = document["words"][previous_count:]
+                ipa008 = read_json("patches/v2.95.97/batch-005-us-ipa-application.json")
+                ipa008_values = {row["id"]: row["new"] for row in ipa008["operations"]}
+                for row in prefix:
+                    if row["id"] in ipa008_values:
+                        self.assertEqual((row.get("phonetic") or {}).get("us"), ipa008_values[row["id"]])
+                        row.setdefault("phonetic", {})["us"] = ""
                 old_payload = (json.dumps(
                     {"schemaVersion": document["schemaVersion"], "letter": letter, "words": prefix},
                     ensure_ascii=False, indent=2,

@@ -41,7 +41,7 @@ class UsIpaReviewBatchV29597Tests(unittest.TestCase):
         self.assertEqual(self.manifest["version"], "2.95.97")
         self.assertEqual(self.manifest["totalWords"], 1434)
         populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in self.canonical.values())
-        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1434, 1263, 171))
+        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1434, 1265, 169))
         self.assertEqual(self.ledger["baseDataVersion"], "2.95.96")
         self.assertEqual(self.ledger["targetDataVersion"], "2.95.97")
         self.assertEqual(self.ledger["batch"], "IPA-005")
