@@ -15,7 +15,7 @@ def read_json(rel: str):
 
 def git_blob_sha1(raw: bytes) -> str:
     return hashlib.sha1(
-        b"blob " + str(len(raw)).encode("ascii") + b"\\0" + raw
+        b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw
     ).hexdigest()
 
 
@@ -103,7 +103,7 @@ class VocabularyBatch033Tests(unittest.TestCase):
         self.assertIn("docs/reports/VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md",
                       self.batch["sources"])
         report = report_path.read_text(encoding="utf-8")
-        self.assertIn("does **not** claim", report)
+        self.assertIn("does not claim that all 40 external pages", report)
         self.assertIn("sourceEvidence", report)
 
     def test_batch_033_is_append_only_and_preserves_recorded_shard_prefixes(self):
@@ -120,7 +120,7 @@ class VocabularyBatch033Tests(unittest.TestCase):
                 old_payload = (json.dumps(
                     {"schemaVersion": document["schemaVersion"], "letter": letter, "words": prefix},
                     ensure_ascii=False, indent=2,
-                ) + "\\n").encode("utf-8")
+                ) + "\n").encode("utf-8")
                 self.assertEqual(git_blob_sha1(old_payload), previous_blob_shas[letter])
                 expected_suffix = [
                     row["id"] for row in self.batch["words"]
@@ -134,7 +134,7 @@ class VocabularyBatch033Tests(unittest.TestCase):
         self.assertEqual(self.baseline["count"], 1394)
         self.assertEqual(self.baseline["ids"], canonical_ids)
         self.assertEqual(self.baseline["idSetSha256"],
-                         hashlib.sha256("\\n".join(canonical_ids).encode("utf-8")).hexdigest())
+                         hashlib.sha256("\n".join(canonical_ids).encode("utf-8")).hexdigest())
 
     def test_batch_033_test_is_registered_in_candidate_ci(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
