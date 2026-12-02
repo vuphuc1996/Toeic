@@ -38,8 +38,8 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
             bool((row.get("phonetic") or {}).get("us", "").strip())
             for row in self.records.values()
         )
-        self.assertEqual(populated, 1265)
-        self.assertEqual(len(self.queue), 169)
+        self.assertEqual(populated, 1266)
+        self.assertEqual(len(self.queue), 168)
         self.assertEqual(populated + len(self.queue), self.manifest["totalWords"])
 
     def test_batch_032_remains_in_missing_queue_and_batch_033_is_not_missing(self):
@@ -163,6 +163,23 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         evidence = {row["id"]: row for row in patch["sourceEvidence"]}
         self.assertIn("US also backorder", evidence["backorder-n"]["source"])
         self.assertIn("also franchisor", evidence["franchisor-n"]["source"])
+
+    def test_ipa009_year_end_source_guarded_application_is_removed_from_queue(self):
+        patch = json.loads((ROOT / "patches/v2.95.97/batch-006-us-ipa-application.json").read_text(encoding="utf-8"))
+        queue_ids = {row["id"] for row in self.queue}
+        self.assertEqual(patch["batch"], "IPA-009")
+        self.assertEqual(patch["count"], 1)
+        self.assertEqual(patch["allowedPaths"], ["/phonetic/us"])
+        operation = patch["operations"][0]
+        self.assertEqual(operation["id"], "year-end-n")
+        self.assertEqual(operation["path"], "/phonetic/us")
+        self.assertEqual(operation["expect"], {"old": ""})
+        self.assertEqual(operation["new"], "/ˌjɪr ˈend/")
+        self.assertNotIn("year-end-n", queue_ids)
+        self.assertEqual(self.records["year-end-n"]["phonetic"]["us"], "/ˌjɪr ˈend/")
+        source = patch["sourceEvidence"][0]
+        self.assertEqual(source["sourceUrl"], "https://dictionary.cambridge.org/us/pronunciation/english/year-end")
+        self.assertEqual(source["appliedIpa"], "/ˌjɪr ˈend/")
 
     def test_new_vocabulary_batch_029_tracks_current_canonical_ipa_state(self):
         batch = json.loads((ROOT / "data/vocabulary/batch-029.json").read_text(encoding="utf-8"))

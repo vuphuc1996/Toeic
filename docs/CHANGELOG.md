@@ -1,3 +1,13 @@
+## Candidate QA follow-up v2.95.97 — IPA-009 exact year-end US pronunciation (2026-12-02)
+
+- Applied one Cambridge US pronunciation to exact canonical headword `year-end` (`year-end-n`, POS `n/adj`, CEFR `B1`): `/ˌjɪr ˈend/`. Cambridge US pronunciation page: `https://dictionary.cambridge.org/us/pronunciation/english/year-end`.
+- Exact guard: canonical ID, hyphenated headword, combined POS, CEFR and prior `phonetic.us == ""`; only `/phonetic/us` changed. Ledger: `patches/v2.95.97/batch-006-us-ipa-application.json`; report: `docs/reports/US_IPA_REVIEW_BATCH_009_v2.95.97.md`.
+- Canonical inventory remains **1,434**. Populated US IPA increases **1,265 → 1,266 (88.28%)**; blank backlog decreases **169 → 168 (11.72%)**. Exclusive groups reconcile as 145 compounds + 5 multi-POS + 4 competing variants + 14 policy-locked/specialized = 168.
+- Updated Y-shard Git blob fingerprint and advanced Service Worker cache revision from `friendly-study-v15` to `friendly-study-v16`.
+- Added exact-source ledger, IPA-009 regression, current inventory/backlog tests, historical reversal and CI registration; refreshed documentation and cache lifecycle assertions.
+- No canonical ID/headword, POS/CEFR, definition, Vietnamese meaning, example, collocation, relationship, IndexedDB v1, learner data, question/choice ID, answer key, scoring, Mock eligibility or UI/CSS changed beyond the specified `phonetic.us` field.
+- Candidate-only; exact-SHA GitHub Validate and Pages checks are pending. Last accepted IPA-008 QA SHA `9199f4646c00d266f385cb910ed39ae4c946b03d` passed Validate run 46872075099 (1,074 tests) and Pages run 46872074195. Protected `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`.
+
 ## Candidate QA follow-up v2.95.97 — IPA-008 alternate-spelling US IPA (2026-12-02)
 
 - Applied two source-verified Cambridge US pronunciations with explicit alternate-spelling evidence: `backorder-n` from “back order (US also backorder)” and `franchisor-n` from “franchiser (also franchisor)”.

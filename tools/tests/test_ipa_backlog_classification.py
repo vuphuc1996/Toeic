@@ -26,13 +26,13 @@ class IpaBacklogClassificationTests(unittest.TestCase):
     def test_canonical_ipa_balance_reconciles(self):
         self.assertEqual(self.manifest["version"], "2.95.97")
         self.assertEqual(self.manifest["totalWords"], 1434)
-        self.assertEqual(self.result["populated_us_ipa"], 1265)
+        self.assertEqual(self.result["populated_us_ipa"], 1266)
         self.assertEqual(self.result["missing_us_ipa"], EXPECTED_MISSING)
         self.assertEqual(
             self.result["populated_us_ipa"] + self.result["missing_us_ipa"],
             self.result["canonical_total"],
         )
-        self.assertEqual(self.result["coverage_percent"], 88.21)
+        self.assertEqual(self.result["coverage_percent"], 88.28)
 
     def test_four_groups_are_mutually_exclusive_and_complete(self):
         groups = self.result["groups"]
@@ -42,7 +42,7 @@ class IpaBacklogClassificationTests(unittest.TestCase):
                 "multi_word_compounds": 145,
                 "multi_pos_divergent": 5,
                 "competing_us_variants": 4,
-                "policy_locked_specialized": 15,
+                "policy_locked_specialized": 14,
             },
         )
         flattened = [rid for group in groups.values() for rid in group]
@@ -114,6 +114,22 @@ class IpaBacklogClassificationTests(unittest.TestCase):
         self.assertEqual({row["id"] for row in patch["operations"]}, set(expected))
         self.assertEqual({row["id"] for row in patch["sourceEvidence"]}, set(expected))
 
+    def test_ipa009_year_end_exact_hyphenated_headword_is_populated_and_unlocked(self):
+        row = self.records["year-end-n"]
+        self.assertEqual(row["word"], "year-end")
+        self.assertEqual(row["senses"][0]["pos"], "n/adj")
+        self.assertEqual(row["senses"][0]["cefr_level"], "B1")
+        self.assertEqual(row["phonetic"]["us"], "/ˌjɪr ˈend/")
+        self.assertNotIn("year-end-n", self.result["groups"]["policy_locked_specialized"])
+        self.assertNotIn("year-end-n", self.result["groups"]["multi_word_compounds"])
+        patch = json.loads(
+            (ROOT / "patches/v2.95.97/batch-006-us-ipa-application.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(patch["batch"], "IPA-009")
+        self.assertEqual(patch["count"], 1)
+        self.assertEqual(patch["allowedPaths"], ["/phonetic/us"])
+        self.assertEqual([row["id"] for row in patch["operations"]], ["year-end-n"])
+
     def test_forklift_is_counted_once_in_policy_locked_group(self):
         groups = self.result["groups"]
         self.assertIn("forklift-n", groups["policy_locked_specialized"])
@@ -138,7 +154,7 @@ class IpaBacklogClassificationTests(unittest.TestCase):
         ).read_text(encoding="utf-8")
         self.assertIn("`forklift-n` is not counted in this group", report)
         self.assertIn("145** multi-word open/hyphenated compounds + **5**", report)
-        self.assertIn("15** policy-locked/specialized entries = **169**", report)
+        self.assertIn("14** policy-locked/specialized entries = **168**", report)
         workflow = (
             ROOT / ".github/workflows/validate-data.yml"
         ).read_text(encoding="utf-8")
