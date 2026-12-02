@@ -1,3 +1,12 @@
+## Candidate data quality release v2.95.92 — 2026-12-01 (Batch 032 source verification & remediation; candidate only)
+
+- Verified all **40/40** Batch 032 canonical noun records against opened Cambridge Dictionary (`40/40` + variant/cross-ref URLs), Oxford Learner's Dictionaries (`16/40`), Merriam-Webster (`8/40`), Longman LDOCE (`cash-advance`), eCFR `19 CFR §111.1`, IRS Publications 463 & 15, WTO Rules of Origin / RTA, Encyclopædia Britannica, and ASCM/APICS standards (`docs/reports/VOCABULARY_BATCH_032_SOURCE_VERIFICATION_v2.95.92.md`).
+- Confirmed **14/40** records unchanged and applied **26** source-backed lexical fixes identically to `data/vocabulary/batch-032.json` and the tail entries of the 13 affected canonical letter shards (`A, C, D, E, I, K, M, N, O, P, S, T, W`), resolving all P1 (`accounts-payable-n`, `cash-advance-n`, `air-freight-n`), P2, and 12 policy/legal terms (**0 `HOLD`**, **0 `UNVERIFIED`**).
+- Recorded verified provenance in `data/vocabulary/batch-032.json` (`qualityCompletionVersion: "2.95.92"`, `editorialStatus: "source-verified-v2.95.92"`, `sourcePolicy`, and structured `sources` metadata) while preserving all **1,314** predecessor records/Git Blob SHA-1 prefixes and the **1,354** total headword inventory.
+- Recomputed Git Blob SHA-1 `integrity` hashes for all **44** runtime JSON assets in `data/manifest.json` (`version: "2.95.92"`), synchronized release markers, and bumped `UI_CACHE_REVISION` in `sw.js` to `friendly-study-v6`.
+- Protected scope: all 40 Batch 032 US IPA fields remain deliberately blank (`phonetic: {}`; **1,149 / 1,354 = 84.86%** populated, **205** blank), `patches/v2.95.90/batch-003-us-ipa-verified.json` remains unapplied, `word_family: []` unchanged, and zero changes were made to UI/UX, CSS, HTML layout, question banks, answer keys, scoring, Mock eligibility, IndexedDB v1, learner records, backend, or `main` (`256ca21461e78a7685bed773ddd622a64050e33a`).
+- Remote GitHub Actions Validate, GitHub Pages deployment, FullSource ZIP packaging, installed-PWA offline propagation, and physical-device QA remain separate acceptance gates pending execution on the committed `v2.95.92` candidate SHA.
+
 ## Candidate UI/UX release v2.95.91 — 2026-12-01 (P0–P2; candidate only)
 
 - Applied the owner-approved UI/UX scope: high-contrast keyboard focus; Guided Exam status typography and live-region semantics; explicit accessible names for seven search inputs; learner-scaled captions with fixed mobile navigation labels; distinct skill/practice/font-scale tile hierarchy; skip link and active-page semantics; untruncated card-footer content; tokenized assessment/flash-review/current-question styles; odd final-card tablet balancing; screen-reader loading announcements; semantic sidebar icons; PWA/browser theme-color alignment; and definitions for the existing primary-button modifiers.
@@ -59,7 +68,7 @@
 
 # TOEIC Dictionary — Master Status
 
-**Phiên bản mã nguồn đang kiểm kê:** v2.95.91
+**Phiên bản mã nguồn đang kiểm kê:** v2.95.92
 
 ## Previous release detail — v2.95.89
 

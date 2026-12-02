@@ -4310,7 +4310,7 @@
         {
           "pos": "n",
           "meaning_vi": "tiền đặt cọc bảo đảm",
-          "definition_en": "money paid in advance and held to cover possible damage, unpaid rent, or other obligations under an agreement",
+          "definition_en": "money paid in advance and held to cover possible damage, unpaid rent, or other obligations, subject to the terms of the agreement",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -4380,7 +4380,7 @@
         {
           "pos": "n",
           "meaning_vi": "hoạch định kế nhiệm",
-          "definition_en": "the process of identifying and preparing employees to take over important roles when current staff leave or retire",
+          "definition_en": "the process of identifying and developing employees to fill senior management or key leadership roles when current leaders leave or retire",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -4402,7 +4402,7 @@
       "collocations": [
         "succession planning process",
         "succession planning strategy",
-        "succession planning program"
+        "executive succession planning"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"

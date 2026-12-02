@@ -51,7 +51,7 @@ class FriendlyStudyUiTests(unittest.TestCase):
         version = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))["version"]
         self.assertIn(f"friendly-study.css?__release={version}", HTML)
         self.assertIn("./assets/css/friendly-study.css", SW)
-        self.assertIn("friendly-study-v5", SW)
+        self.assertIn("friendly-study-v6", SW)
 
     def test_practice_mode_collection_selectors_are_iterable(self):
         start = APP.index("function refreshPracticeModeAvailability()")

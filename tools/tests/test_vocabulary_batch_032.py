@@ -30,11 +30,12 @@ class VocabularyBatch032Tests(unittest.TestCase):
     def test_release_metadata_and_inventory_delta(self):
         self.assertEqual(self.batch["batch"], "032")
         self.assertEqual(self.batch["version"], "2.95.90")
+        self.assertEqual(self.batch["qualityCompletionVersion"], "2.95.92")
         self.assertEqual(self.batch["count"], 40)
         self.assertEqual(len(self.batch["words"]), 40)
         ids = [row["id"] for row in self.batch["words"]]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(self.manifest["version"], "2.95.91")
+        self.assertEqual(self.manifest["version"], "2.95.92")
         self.assertEqual(self.manifest["previousReleaseTotalWords"], 1314)
         self.assertEqual(self.manifest["totalWords"], 1354)
         self.assertEqual(self.manifest["releaseAdditionIds"], ids)
@@ -84,9 +85,11 @@ class VocabularyBatch032Tests(unittest.TestCase):
         self.assertEqual(self.baseline["idSetSha256"], hashlib.sha256("\n".join(canonical_ids).encode("utf-8")).hexdigest())
 
     def test_source_and_ipa_policy_is_explicit(self):
-        self.assertEqual(self.batch["sources"], [])
-        self.assertIn("independent lexical review pending", self.batch["editorialStatus"])
-        self.assertIn("No US IPA is supplied", self.batch["sourcePolicy"])
+        self.assertGreaterEqual(len(self.batch["sources"]), 5)
+        self.assertTrue(any("dictionary.cambridge.org" in item for item in self.batch["sources"]))
+        self.assertIn("docs/reports/VOCABULARY_BATCH_032_SOURCE_VERIFICATION_v2.95.92.md", self.batch["sources"])
+        self.assertIn("source-verified vocabulary quality completion (v2.95.92)", self.batch["editorialStatus"])
+        self.assertIn("deliberately blank", self.batch["sourcePolicy"])
 
     def test_batch_032_is_append_only_and_preserves_exact_v29589_shard_prefixes(self):
         previous_counts = self.batch["previousLetterCounts"]
@@ -121,11 +124,21 @@ class VocabularyBatch032Tests(unittest.TestCase):
     def test_notice_period_and_import_quota_pass_headword_specific_content_guards(self):
         notice = next(row for row in self.batch["words"] if row["id"] == "notice-period-n")
         quota = next(row for row in self.batch["words"] if row["id"] == "import-quota-n")
+        ap = next(row for row in self.batch["words"] if row["id"] == "accounts-payable-n")
+        ca = next(row for row in self.batch["words"] if row["id"] == "cash-advance-n")
+        af = next(row for row in self.batch["words"] if row["id"] == "air-freight-n")
+        kpi = next(row for row in self.batch["words"] if row["id"] == "key-performance-indicator-n")
 
         self.assertIn("notice period", notice["examples"][0]["en"].casefold())
         self.assertIn("Thời hạn báo trước", notice["examples"][0]["vi"])
         self.assertEqual(quota["collocations"][2], "import quota allocation")
         self.assertIn("import quota", quota["collocations"][2])
+        self.assertNotIn("team", ap["examples"][0]["en"].casefold())
+        self.assertNotIn("department", " ".join(ap["collocations"]).casefold())
+        self.assertIn("credit card", ca["senses"][0]["definition_en"].casefold())
+        self.assertIn("cardholder", ca["examples"][0]["en"].casefold())
+        self.assertEqual(af["word"], "air freight")
+        self.assertNotEqual(kpi["collocations"][0], kpi["word"])
 
     def test_ci_registers_this_batch_test(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")

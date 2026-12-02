@@ -2,11 +2,19 @@
   "schemaVersion": 1,
   "batch": "032",
   "version": "2.95.90",
+  "qualityCompletionVersion": "2.95.92",
   "focus": "TOEIC workplace operations: HR and payroll, accounting, purchasing, logistics, customs, facilities, and trade compliance",
   "count": 40,
-  "editorialStatus": "original editorial draft; independent lexical review pending; CEFR levels are editorial estimates by sense",
-  "sourcePolicy": "Headwords were checked against the existing canonical letter inventories before inclusion. Definitions, Vietnamese meanings, workplace examples and collocations are original project-authored editorial drafts; specialist/legal wording and sense boundaries require independent lexical review. No US IPA is supplied because exact-headword pronunciation evidence has not been independently reviewed. No Word Family links are added without an exact, sense-matched canonical relationship. CEFR labels are editorial estimates, not official alignment.",
-  "sources": [],
+  "editorialStatus": "source-verified vocabulary quality completion (v2.95.92); all 40 records checked against dictionary/domain sources; CEFR levels remain editorial estimates by sense",
+  "sourcePolicy": "All 40 Batch 032 records were audited in v2.95.92 against opened Cambridge Dictionary, Oxford Learner's Dictionaries, Merriam-Webster, Longman (LDOCE), and trade/regulatory references (eCFR 19 CFR Part 111, WTO Rules of Origin & RTA, IRS Pub 463/15, Encyclopædia Britannica, ASCM/APICS, ICC/WCO, US DOL FMLA, US CBP) in docs/reports/VOCABULARY_BATCH_032_SOURCE_VERIFICATION_v2.95.92.md. No US IPA is supplied because Batch 032 pronunciation entries remain deliberately blank. No Word Family links are added without an exact, sense-matched canonical relationship. CEFR labels are editorial estimates, not official alignment.",
+  "sources": [
+    "Cambridge Dictionary (https://dictionary.cambridge.org/dictionary/english/)",
+    "Oxford Learner's Dictionaries (https://www.oxfordlearnersdictionaries.com/definition/english/)",
+    "Merriam-Webster Dictionary (https://www.merriam-webster.com/dictionary/)",
+    "Longman Dictionary of Contemporary English (https://www.ldoceonline.com/dictionary/cash-advance)",
+    "eCFR 19 CFR Part 111.1, WTO Rules of Origin & RTA, IRS Pub 463/15, Encyclopædia Britannica, ASCM/APICS, ICC/WCO, US DOL FMLA, US CBP Quota",
+    "docs/reports/VOCABULARY_BATCH_032_SOURCE_VERIFICATION_v2.95.92.md"
+  ],
   "ipaSummary": {
     "populated": 0,
     "leftBlank": 40,
@@ -74,7 +82,7 @@
         {
           "pos": "n",
           "meaning_vi": "nghỉ phép năm",
-          "definition_en": "paid time away from work that an employee can use for vacation or personal reasons",
+          "definition_en": "paid time away from work each year that an employee is allowed to take for vacation or personal reasons",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "A2"
@@ -109,7 +117,7 @@
         {
           "pos": "n",
           "meaning_vi": "các khoản phải trả",
-          "definition_en": "money that a business owes to suppliers for goods or services it has received, usually on credit",
+          "definition_en": "amounts shown in a company's accounting records that it owes to suppliers or creditors for goods or services received",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -122,13 +130,13 @@
       "verb_forms": null,
       "examples": [
         {
-          "en": "The accounts payable team checks supplier invoices before the Friday payment run.",
-          "vi": "Bộ phận kế toán công nợ phải trả kiểm tra hóa đơn nhà cung cấp trước đợt thanh toán vào thứ Sáu.",
+          "en": "The company settled its overdue accounts payable before the end of the quarter.",
+          "vi": "Công ty đã thanh toán các khoản phải trả quá hạn trước khi kết thúc quý.",
           "sense_index": 0
         }
       ],
       "collocations": [
-        "accounts payable department",
+        "accounts payable balance",
         "accounts payable ledger",
         "outstanding accounts payable"
       ],
@@ -163,7 +171,7 @@
       ],
       "collocations": [
         "accounts receivable balance",
-        "accounts receivable department",
+        "collect accounts receivable",
         "overdue accounts receivable"
       ],
       "cefr_level": "B2",
@@ -177,7 +185,7 @@
         {
           "pos": "n",
           "meaning_vi": "nghỉ tạm thời theo quyết định quản lý",
-          "definition_en": "a temporary period when an employee is relieved of normal duties, often while an internal review is conducted",
+          "definition_en": "a temporary period when an employee is relieved of normal work duties for a special reason, such as an administrative review or workplace emergency",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -211,8 +219,8 @@
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "vận tải hàng hóa bằng đường hàng không",
-          "definition_en": "the transportation of goods by aircraft",
+          "meaning_vi": "vận tải hàng hóa bằng đường hàng không; hàng hóa vận chuyển bằng máy bay",
+          "definition_en": "commercial goods transported by aircraft, or the system of shipping cargo by air",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -247,7 +255,7 @@
         {
           "pos": "n",
           "meaning_vi": "việc bốc dỡ và xử lý hàng hóa",
-          "definition_en": "the loading, unloading, moving, and sorting of goods during transportation",
+          "definition_en": "the activity of loading, unloading, and moving goods onto or off ships, aircraft, or trucks during transport",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -281,7 +289,7 @@
         {
           "pos": "n",
           "meaning_vi": "thời gian tạm ngừng sự nghiệp",
-          "definition_en": "a period when someone stops working, usually to study, travel, or deal with personal responsibilities",
+          "definition_en": "a period of time when someone chooses to step away from paid work temporarily, for example to study, travel, or care for family",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -316,7 +324,7 @@
         {
           "pos": "n",
           "meaning_vi": "quy tắc ứng xử",
-          "definition_en": "a set of rules describing the standards of behaviour expected from members of an organization",
+          "definition_en": "a formal set of rules describing the standards of behavior expected from employees or members of an organization",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -351,7 +359,7 @@
         {
           "pos": "n",
           "meaning_vi": "đại lý khai báo hải quan",
-          "definition_en": "a person or company authorized to prepare customs documents and arrange clearance for imported or exported goods",
+          "definition_en": "a person or company authorized under applicable customs rules to prepare declarations, arrange duty payment, and clear imported or exported goods",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -420,8 +428,8 @@
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "khoản tiền tạm ứng",
-          "definition_en": "money given or borrowed before it is normally due, often to cover expenses that will be incurred later",
+          "meaning_vi": "khoản tiền ứng qua thẻ tín dụng hoặc khoản vay ngắn hạn",
+          "definition_en": "cash withdrawn from a bank or automated teller using a credit card, or a short-term loan on which interest begins accruing immediately",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -434,14 +442,14 @@
       "verb_forms": null,
       "examples": [
         {
-          "en": "The regional manager requested a cash advance to cover local travel expenses.",
-          "vi": "Quản lý khu vực đã yêu cầu tạm ứng tiền để chi trả các khoản đi lại tại địa phương.",
+          "en": "The bank charges a transaction fee whenever a cardholder takes a cash advance.",
+          "vi": "Ngân hàng thu phí giao dịch mỗi khi chủ thẻ rút tiền ứng trước qua thẻ tín dụng.",
           "sense_index": 0
         }
       ],
       "collocations": [
-        "request a cash advance",
-        "approve a cash advance",
+        "take a cash advance",
+        "cash advance fee",
         "cash advance limit"
       ],
       "cefr_level": "B2",
@@ -455,7 +463,7 @@
         {
           "pos": "n",
           "meaning_vi": "giấy chứng nhận xuất xứ",
-          "definition_en": "an official document stating the country in which exported goods were produced or manufactured",
+          "definition_en": "an official trade document certifying the country of origin of exported goods under applicable rules of origin",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -490,7 +498,7 @@
         {
           "pos": "n",
           "meaning_vi": "phiếu giao hàng",
-          "definition_en": "a document sent with goods that lists the items and quantities being delivered",
+          "definition_en": "a document sent with a shipment listing the items and quantities delivered, often signed by the recipient to confirm receipt",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -592,8 +600,8 @@
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "tài khoản hoặc hạn mức chi phí công tác",
-          "definition_en": "a company account or approved budget used to record and pay for an employee's business expenses",
+          "meaning_vi": "khoản hoặc chế độ chi phí công tác được công ty chi trả",
+          "definition_en": "an employer-approved arrangement or spending allowance under which an employee's business travel and work-related expenses are paid or reimbursed",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -607,8 +615,8 @@
       "verb_forms": null,
       "examples": [
         {
-          "en": "Each department has an expense account for approved business travel.",
-          "vi": "Mỗi phòng ban có một tài khoản chi phí dành cho các chuyến công tác được phê duyệt.",
+          "en": "The sales representative charged her hotel bill to her company expense account.",
+          "vi": "Đại diện kinh doanh đã ghi hóa đơn khách sạn vào khoản chi phí công tác của công ty.",
           "sense_index": 0
         }
       ],
@@ -628,7 +636,7 @@
         {
           "pos": "n",
           "meaning_vi": "giấy phép xuất khẩu",
-          "definition_en": "official permission required to export particular goods from a country",
+          "definition_en": "an official government document or authorization required under national trade controls to export specified regulated goods",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -733,7 +741,7 @@
         {
           "pos": "n",
           "meaning_vi": "giấy phép nhập khẩu",
-          "definition_en": "official permission required to bring particular goods into a country",
+          "definition_en": "an official government document authorizing a person or business to bring specified regulated goods into a country",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -838,7 +846,7 @@
         {
           "pos": "n",
           "meaning_vi": "chỉ số đánh giá hiệu quả chính",
-          "definition_en": "a measurable value used to assess how successfully an organization or employee is achieving an important objective",
+          "definition_en": "a key metric or indicator used to evaluate how effectively an organization, project, or employee is achieving important objectives",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -858,7 +866,7 @@
         }
       ],
       "collocations": [
-        "key performance indicator",
+        "set a key performance indicator",
         "define a key performance indicator",
         "track key performance indicators"
       ],
@@ -908,7 +916,7 @@
         {
           "pos": "n",
           "meaning_vi": "nghỉ thai sản",
-          "definition_en": "a period of authorized absence from work granted to a woman before or after the birth of a child",
+          "definition_en": "a period of authorized absence from work granted to a woman before and after giving birth, subject to employer policy or local law",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -963,7 +971,7 @@
       "collocations": [
         "minimum order quantity requirement",
         "meet the minimum order quantity",
-        "minimum order quantity per item"
+        "set a minimum order quantity"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
@@ -976,7 +984,7 @@
         {
           "pos": "n",
           "meaning_vi": "thời hạn báo trước",
-          "definition_en": "the amount of time an employee or contracting party must give before leaving a job or ending an agreement",
+          "definition_en": "the required period between giving formal notice of resignation or dismissal and the final day of work under an employment or service contract",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -990,8 +998,8 @@
       "verb_forms": null,
       "examples": [
         {
-          "en": "The employee's notice period is four weeks, as stated in the employment contract.",
-          "vi": "Thời hạn báo trước của nhân viên là bốn tuần, theo quy định trong hợp đồng lao động.",
+          "en": "An employee must work a four-week notice period after resigning, as stated in the employment contract.",
+          "vi": "Thời hạn báo trước mà nhân viên phải làm việc sau khi xin nghỉ là bốn tuần, theo quy định trong hợp đồng lao động.",
           "sense_index": 0
         }
       ],
@@ -1011,7 +1019,7 @@
         {
           "pos": "n",
           "meaning_vi": "quy trình xử lý đơn hàng",
-          "definition_en": "the series of steps involved in receiving, checking, preparing, and dispatching a customer order",
+          "definition_en": "the business workflow of receiving customer orders and preparing or delivering the requested products or services",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -1080,7 +1088,7 @@
         {
           "pos": "n",
           "meaning_vi": "nghỉ phép dành cho cha mẹ",
-          "definition_en": "a period of authorized absence from work granted to a parent after the birth or adoption of a child",
+          "definition_en": "a period of authorized time away from work allowing a parent to care for a child, such as after birth or adoption, under employer policy or local law",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -1149,7 +1157,7 @@
         {
           "pos": "n",
           "meaning_vi": "phiếu lương chi tiết",
-          "definition_en": "a document showing an employee's earnings, deductions, and take-home pay for a pay period",
+          "definition_en": "a paper or digital statement showing an employee's earnings, deductions, and net pay for a pay period",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -1289,7 +1297,7 @@
         {
           "pos": "n",
           "meaning_vi": "tiền đặt cọc bảo đảm",
-          "definition_en": "money paid in advance and held to cover possible damage, unpaid rent, or other obligations under an agreement",
+          "definition_en": "money paid in advance and held to cover possible damage, unpaid rent, or other obligations, subject to the terms of the agreement",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -1359,7 +1367,7 @@
         {
           "pos": "n",
           "meaning_vi": "hoạch định kế nhiệm",
-          "definition_en": "the process of identifying and preparing employees to take over important roles when current staff leave or retire",
+          "definition_en": "the process of identifying and developing employees to fill senior management or key leadership roles when current leaders leave or retire",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -1381,7 +1389,7 @@
       "collocations": [
         "succession planning process",
         "succession planning strategy",
-        "succession planning program"
+        "executive succession planning"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
@@ -1394,7 +1402,7 @@
         {
           "pos": "n",
           "meaning_vi": "hiệp định thương mại",
-          "definition_en": "a formal arrangement between countries or trading parties that sets out rules and conditions for trade",
+          "definition_en": "a formal agreement between two or more countries or customs territories setting rules and conditions for international trade",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -1429,7 +1437,7 @@
         {
           "pos": "n",
           "meaning_vi": "giấy phép lao động",
-          "definition_en": "official authorization allowing a person, often a foreign national, to work legally in a particular country",
+          "definition_en": "an official government document authorizing a person, typically a foreign national, to work legally in a country under local regulations",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"

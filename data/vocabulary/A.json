@@ -5882,7 +5882,7 @@
         {
           "pos": "n",
           "meaning_vi": "nghỉ phép năm",
-          "definition_en": "paid time away from work that an employee can use for vacation or personal reasons",
+          "definition_en": "paid time away from work each year that an employee is allowed to take for vacation or personal reasons",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "A2"
@@ -5917,7 +5917,7 @@
         {
           "pos": "n",
           "meaning_vi": "các khoản phải trả",
-          "definition_en": "money that a business owes to suppliers for goods or services it has received, usually on credit",
+          "definition_en": "amounts shown in a company's accounting records that it owes to suppliers or creditors for goods or services received",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -5930,13 +5930,13 @@
       "verb_forms": null,
       "examples": [
         {
-          "en": "The accounts payable team checks supplier invoices before the Friday payment run.",
-          "vi": "Bộ phận kế toán công nợ phải trả kiểm tra hóa đơn nhà cung cấp trước đợt thanh toán vào thứ Sáu.",
+          "en": "The company settled its overdue accounts payable before the end of the quarter.",
+          "vi": "Công ty đã thanh toán các khoản phải trả quá hạn trước khi kết thúc quý.",
           "sense_index": 0
         }
       ],
       "collocations": [
-        "accounts payable department",
+        "accounts payable balance",
         "accounts payable ledger",
         "outstanding accounts payable"
       ],
@@ -5971,7 +5971,7 @@
       ],
       "collocations": [
         "accounts receivable balance",
-        "accounts receivable department",
+        "collect accounts receivable",
         "overdue accounts receivable"
       ],
       "cefr_level": "B2",
@@ -5985,7 +5985,7 @@
         {
           "pos": "n",
           "meaning_vi": "nghỉ tạm thời theo quyết định quản lý",
-          "definition_en": "a temporary period when an employee is relieved of normal duties, often while an internal review is conducted",
+          "definition_en": "a temporary period when an employee is relieved of normal work duties for a special reason, such as an administrative review or workplace emergency",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -6019,8 +6019,8 @@
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "vận tải hàng hóa bằng đường hàng không",
-          "definition_en": "the transportation of goods by aircraft",
+          "meaning_vi": "vận tải hàng hóa bằng đường hàng không; hàng hóa vận chuyển bằng máy bay",
+          "definition_en": "commercial goods transported by aircraft, or the system of shipping cargo by air",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"

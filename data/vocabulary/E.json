@@ -3132,8 +3132,8 @@
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "tài khoản hoặc hạn mức chi phí công tác",
-          "definition_en": "a company account or approved budget used to record and pay for an employee's business expenses",
+          "meaning_vi": "khoản hoặc chế độ chi phí công tác được công ty chi trả",
+          "definition_en": "an employer-approved arrangement or spending allowance under which an employee's business travel and work-related expenses are paid or reimbursed",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -3147,8 +3147,8 @@
       "verb_forms": null,
       "examples": [
         {
-          "en": "Each department has an expense account for approved business travel.",
-          "vi": "Mỗi phòng ban có một tài khoản chi phí dành cho các chuyến công tác được phê duyệt.",
+          "en": "The sales representative charged her hotel bill to her company expense account.",
+          "vi": "Đại diện kinh doanh đã ghi hóa đơn khách sạn vào khoản chi phí công tác của công ty.",
           "sense_index": 0
         }
       ],
@@ -3168,7 +3168,7 @@
         {
           "pos": "n",
           "meaning_vi": "giấy phép xuất khẩu",
-          "definition_en": "official permission required to export particular goods from a country",
+          "definition_en": "an official government document or authorization required under national trade controls to export specified regulated goods",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"

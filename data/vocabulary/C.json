@@ -7276,7 +7276,7 @@
         {
           "pos": "n",
           "meaning_vi": "việc bốc dỡ và xử lý hàng hóa",
-          "definition_en": "the loading, unloading, moving, and sorting of goods during transportation",
+          "definition_en": "the activity of loading, unloading, and moving goods onto or off ships, aircraft, or trucks during transport",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -7310,7 +7310,7 @@
         {
           "pos": "n",
           "meaning_vi": "thời gian tạm ngừng sự nghiệp",
-          "definition_en": "a period when someone stops working, usually to study, travel, or deal with personal responsibilities",
+          "definition_en": "a period of time when someone chooses to step away from paid work temporarily, for example to study, travel, or care for family",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -7345,7 +7345,7 @@
         {
           "pos": "n",
           "meaning_vi": "quy tắc ứng xử",
-          "definition_en": "a set of rules describing the standards of behaviour expected from members of an organization",
+          "definition_en": "a formal set of rules describing the standards of behavior expected from employees or members of an organization",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -7380,7 +7380,7 @@
         {
           "pos": "n",
           "meaning_vi": "đại lý khai báo hải quan",
-          "definition_en": "a person or company authorized to prepare customs documents and arrange clearance for imported or exported goods",
+          "definition_en": "a person or company authorized under applicable customs rules to prepare declarations, arrange duty payment, and clear imported or exported goods",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -7449,8 +7449,8 @@
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "khoản tiền tạm ứng",
-          "definition_en": "money given or borrowed before it is normally due, often to cover expenses that will be incurred later",
+          "meaning_vi": "khoản tiền ứng qua thẻ tín dụng hoặc khoản vay ngắn hạn",
+          "definition_en": "cash withdrawn from a bank or automated teller using a credit card, or a short-term loan on which interest begins accruing immediately",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -7463,14 +7463,14 @@
       "verb_forms": null,
       "examples": [
         {
-          "en": "The regional manager requested a cash advance to cover local travel expenses.",
-          "vi": "Quản lý khu vực đã yêu cầu tạm ứng tiền để chi trả các khoản đi lại tại địa phương.",
+          "en": "The bank charges a transaction fee whenever a cardholder takes a cash advance.",
+          "vi": "Ngân hàng thu phí giao dịch mỗi khi chủ thẻ rút tiền ứng trước qua thẻ tín dụng.",
           "sense_index": 0
         }
       ],
       "collocations": [
-        "request a cash advance",
-        "approve a cash advance",
+        "take a cash advance",
+        "cash advance fee",
         "cash advance limit"
       ],
       "cefr_level": "B2",
@@ -7484,7 +7484,7 @@
         {
           "pos": "n",
           "meaning_vi": "giấy chứng nhận xuất xứ",
-          "definition_en": "an official document stating the country in which exported goods were produced or manufactured",
+          "definition_en": "an official trade document certifying the country of origin of exported goods under applicable rules of origin",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
