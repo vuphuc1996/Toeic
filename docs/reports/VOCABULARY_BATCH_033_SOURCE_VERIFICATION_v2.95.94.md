@@ -84,6 +84,6 @@ The table below is generated from the structured `sourceEvidence` records alread
 
 ## 4. Release gate
 
-At the time of this audit, the ledger identifies itself as `2.95.94`, while the runtime manifest and application shell still identify the current candidate release as `2.95.93`. This report does **not** promote the Batch 033 ledger to an accepted runtime release. Version/cache synchronization, historical-test updates, exact-SHA CI and Pages metadata must be completed and verified separately before source-release acceptance.
+The runtime manifest, package, HTML/application entry points, Mock module and Service Worker are now synchronized to `2.95.94`, with Service Worker cache revision `friendly-study-v8`. Batch 032 and Batch 033 regression tests are registered in candidate CI. Exact-SHA GitHub Actions and Pages build/deployment still require verification on the final candidate HEAD; this evidence report does **not** constitute Source Release Accepted or Production Deployment Accepted.
 
 **Audit outcome:** the embedded source-evidence ledger is structurally complete (all listed consistency checks pass). Editorial source verification and release acceptance remain separate.
