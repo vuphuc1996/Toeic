@@ -13,6 +13,7 @@
 - Follow-up QA also corrected the historical Word Family snapshot reconstruction: both post-baseline 40-record additions (Batch 032 and Batch 033) are excluded when rebuilding the 1,314-headword pre-Batch-032 graph; current canonical inventory assertion is 1,394.
 - Preserved the manifest lineage assertion: `previousReleaseTotalWords` is **1,354** for the immediately prior data baseline, while the separate historical Word Family graph reconstruction remains **1,314** after excluding both later 40-record batches.
 - Batch 028's historical source records are now compared against current canonical entries with only the exact IPA-004 `/phonetic/us` differences normalized via the guarded ledger; current total and previous-release metadata are 1,394 and 1,354 respectively.
+- Corrected Batch 028 lineage assertions to reconcile all five source expansion batches (028: 40, 029: 60, 031: 33, 032: 40, 033: 40 = **213** additions above the 1,181 profile baseline). The 1,354 previous-release count remains its separate immediate-prior marker.
 ## v2.95.95 — Batch 031 guarded US IPA application (2026-12-02)
 
 - Applied 14 Cambridge US pronunciation values from the previously source-verified Batch 031 patch, each guarded by canonical ID/headword/POS and an empty existing `phonetic.us` value. Only `phonetic.us` is written.

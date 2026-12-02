@@ -15,6 +15,12 @@ class VocabularyBatch028Tests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = read_json("data/manifest.json")
         cls.batch = read_json("data/vocabulary/batch-028.json")
+        cls.ipa_ledger = read_json("patches/v2.95.96/batch-001-us-ipa-application.json")
+        cls.ipa_operations = {item["id"]: item for item in cls.ipa_ledger["operations"]}
+        cls.batch_029 = read_json("data/vocabulary/batch-029.json")
+        cls.batch_031 = read_json("data/vocabulary/batch-031.json")
+        cls.batch_032 = read_json("data/vocabulary/batch-032.json")
+        cls.batch_033 = read_json("data/vocabulary/batch-033.json")
         cls.canonical = {}
         cls.canonical_letter = {}
         cls.by_word = {}
@@ -35,9 +41,17 @@ class VocabularyBatch028Tests(unittest.TestCase):
         self.assertEqual(self.manifest["totalWords"], 1394)
         self.assertEqual(self.manifest["previousReleaseTotalWords"], 1354)
         profile_1181 = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1181)
-        self.assertEqual(profile_1181["releaseAdditionIds"][:40], ids)
-        self.assertEqual(profile_1181["releaseAdditionIds"][-40:], [row["id"] for row in read_json("data/vocabulary/batch-032.json")["words"]])
-        self.assertEqual(len(profile_1181["releaseAdditionIds"]), 173)
+        expected_lineage = (
+            ids
+            + [row["id"] for row in self.batch_029["words"]]
+            + [row["id"] for row in self.batch_031["words"]]
+            + [row["id"] for row in self.batch_032["words"]]
+            + [row["id"] for row in self.batch_033["words"]]
+        )
+        self.assertEqual(profile_1181["releaseAdditionIds"], expected_lineage)
+        self.assertEqual(len(profile_1181["releaseAdditionIds"]), 213)
+        self.assertEqual(self.manifest["totalWords"], 1181 + len(expected_lineage))
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1354)
         self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
         self.assertEqual(self.batch["ipaSummary"]["populated"], 0)
         self.assertEqual(self.batch["ipaSummary"]["leftBlank"], 40)

@@ -1,3 +1,9 @@
+## Candidate QA follow-up v2.95.96 — 2026-12-02 (Batch 028 source lineage; candidate only)
+
+- The Batch 028 regression's second run exposed two omitted test setup fields and a stale lineage slice assumption. The current 1,181-headword repair profile includes five exact expansion groups in order: Batch 028 (40), Batch 029 (60), Batch 031 (33), Batch 032 (40), Batch 033 (40), for 213 additional IDs and a current total of 1,394.
+- Updated test setup to load the IPA-004 ledger and the four related archived batch files. Lineage is now asserted as the exact concatenation of all five batch ID arrays, rather than treating Batch 032 as the final 40 IDs.
+- The separate `previousReleaseTotalWords` remains 1,354. Source snapshot comparison continues to normalize only ledger-listed `/phonetic/us` mutations and preserves equality for all other fields.
+- This change is test/docs only; no vocabulary data or runtime source changed.
 ## Candidate QA follow-up v2.95.96 — 2026-12-02 (Batch 028 historical snapshot; candidate only)
 
 - Validate showed Batch 028's frozen source snapshot no longer byte-matches the canonical records because IPA-004 legitimately populated `boiler-n` (and any later ledger-listed Batch 028 targets must remain explicitly accounted for).
