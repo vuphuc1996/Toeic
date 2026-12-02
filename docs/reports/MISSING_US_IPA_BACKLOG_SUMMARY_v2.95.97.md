@@ -7,12 +7,12 @@ Date: 2026-12-02 · Primary branch: `candidate` · Canonical inventory snapshot
 | Measure | Count |
 |---|---:|
 | Canonical headwords | **1,434** |
-| US IPA populated | **1,261** |
-| US IPA blank / review backlog | **173** |
-| US IPA coverage | **87.94%** |
-| Missing share | **12.06%** |
+| US IPA populated | **1,262** |
+| US IPA blank / review backlog | **172** |
+| US IPA coverage | **88.01%** |
+| Missing share | **11.99%** |
 
-Reconciliation: **1,261 populated + 173 blank = 1,434 canonical headwords**. Counts are computed from all 26 canonical A–Z shards; historical batch totals are not used as a substitute.
+Reconciliation: **1,262 populated + 172 blank = 1,434 canonical headwords**. Counts are computed from all 26 canonical A–Z shards; historical batch totals are not used as a substitute.
 
 ## Backlog by initial letter
 
@@ -27,11 +27,11 @@ Reconciliation: **1,261 populated + 173 blank = 1,434 canonical headwords**. Cou
 | G | 3 | T | 4 |
 | H | 0 | U | 2 |
 | I | 8 | V | 3 |
-| J | 4 | W | 7 |
+| J | 4 | W | 6 |
 | K | 2 | X | 0 |
 | L | 4 | Y | 1 |
 | M | 5 | Z | 1 |
-| **A–M subtotal** | **99** | **N–Z subtotal** | **74** |
+| **A–M subtotal** | **99** | **N–Z subtotal** | **73** |
 
 Total remaining: **173**.
 
@@ -40,24 +40,29 @@ Total remaining: **173**.
 | CEFR tag | Headwords |
 |---|---:|
 | A2 | 7 |
-| B1 | 42 |
+| B1 | 41 |
 | B2 | 93 |
 | C1 | 31 |
 | **Total** | **173** |
 
 These are current editorial CEFR tags attached to the blank headwords. They are not external CEFR certification and are not used to infer pronunciation.
 
-## Human-review classification of the 173 remaining blank records
+## Human-review classification of the 172 remaining blank records
 
 - **Multi-word open/hyphenated business compounds (145 entries):** e.g., `accounts payable`, `access badge`, `notice period`, `safety stock` (including the 39 open/hyphenated records from Batch 032). `forklift-n` is not counted in this group; it is classified only in the policy-locked group below. Open compounds lack standalone single-headword Cambridge US pronunciation entries.
 - **Multi-POS divergent stress/vowel headwords (5 entries):** `advocate-vn`, `affiliate-n`, `approximate-adjv`, `delegate-v`, `duplicate-adj` (held per rule 1.2 because canonical schema holds a single `phonetic.us` slot).
 - **Competing US pronunciation variants (4 entries):** `asbestos-n`, `inquiry-n`, `retiree-n`, `withdrawal-n`.
-- **Policy-locked / specialized derivative single entries (19 entries):** `ventilation-n` (locked blank in v2.71.0 tests), `backorder-n`, `consignor-n`, `counteroffer-n`, `cross-docking-n`, `ductwork-n`, `financing-n`, `franchisor-n`, `groundskeeping-n`, `incurrence-n`, `invoiceable-adj`, `noncompliant-adj`, `notarized-adj`, `round-trip-adj`, `sole-source-adj`, `underwriting-n`, `warehouseman-n`, `year-end-n`, plus `forklift-n` (Batch 032 policy).
+- **Policy-locked / specialized derivative single entries (18 entries):** `ventilation-n` (locked blank in v2.71.0 tests), `backorder-n`, `consignor-n`, `counteroffer-n`, `cross-docking-n`, `ductwork-n`, `financing-n`, `franchisor-n`, `groundskeeping-n`, `incurrence-n`, `invoiceable-adj`, `noncompliant-adj`, `notarized-adj`, `round-trip-adj`, `sole-source-adj`, `underwriting-n`, `year-end-n`, plus `forklift-n` (Batch 032 policy).
 
 ## Classification reconciliation
 
-The four review groups are mutually exclusive and reconcile to the live canonical blank-US-IPA inventory: **145** multi-word open/hyphenated compounds + **5** multi-POS divergent headwords + **4** competing US pronunciation variants + **19** policy-locked/specialized entries = **173** unique IDs. `forklift-n` is included only in the 19-entry policy-locked group; among Batch 032's 40 blank-IPA records, 39 are multi-word compounds and one is `forklift-n`.
+The four review groups are mutually exclusive and reconcile to the live canonical blank-US-IPA inventory: **145** multi-word open/hyphenated compounds + **5** multi-POS divergent headwords + **4** competing US pronunciation variants + **18** policy-locked/specialized entries = **172** unique IDs. `forklift-n` is included only in the 18-entry policy-locked group; among Batch 032's 40 blank-IPA records, 39 are multi-word compounds and one is `forklift-n`.
 
 ## IPA review pass IPA-005 — 9 exact-headword US values applied
 
 Nine remaining headwords were matched to their exact Cambridge Dictionary pronunciation pages. Each canonical record was checked by ID, exact headword, POS, existing CEFR label and an empty prior `phonetic.us` field. Only `/phonetic/us` was updated. See [`patches/v2.95.97/batch-001-us-ipa-application.json`](../../patches/v2.95.97/batch-001-us-ipa-application.json) and [`US_IPA_REVIEW_BATCH_005_v2.95.97.md`](US_IPA_REVIEW_BATCH_005_v2.95.97.md).
+
+## IPA review pass IPA-006 — one exact-headword US value applied
+
+The Cambridge Dictionary pronunciation page for the exact headword **warehouseman** explicitly reports US `/ˈwer.haʊs.mən/`. Canonical identity guard: `warehouseman-n`, POS `n`, CEFR `B1`, and prior `phonetic.us` empty. Only `/phonetic/us` was updated. See [IPA-006 review report](US_IPA_REVIEW_BATCH_006_v2.95.97.md) and [guarded application ledger](../../patches/v2.95.97/batch-003-us-ipa-application.json).
+
