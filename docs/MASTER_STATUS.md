@@ -1,3 +1,8 @@
+## Candidate QA follow-up v2.95.96 — 2026-12-02 (Batch 026 historical graph; candidate only)
+
+- The exact-SHA Validate run after Batch 012 repair exposed three stale checks in `test_vocabulary_batch_026.py`: current total 1,354 (now 1,394), current latest release IDs pointing to Batch 032 (now Batch 033), and historical v2.95.72 graph reconstruction missing Batch 033 in the later-ID exclusion set.
+- Added Batch 033 to test setup, releaseAdditionIds lineage, and historical graph reconstruction exclusions. Preserved the v2.95.72 expected graph metrics (1,181 headwords, 322 with family, 420 links, and historical mismatch counts).
+- Direct previous-release marker remains 1,354. No canonical records or app runtime were changed.
 ## Candidate QA follow-up v2.95.96 — 2026-12-02 (Batch 012 previous-release marker; candidate only)
 
 - Exact-SHA Validate at `ef70d421238d6f5dd4470070cbaa24014856c8c6` isolated a final Batch 012 stale assertion: `previousReleaseTotalWords` was still expected to be 1,314. The field is 1,354 in the current manifest.
