@@ -1,3 +1,8 @@
+## Candidate QA follow-up v2.95.96 — 2026-12-02 (release version marker repair; candidate only)
+
+- Version sync pinpointed one missing exact marker: `docs/README.md` lacked `Current release quality audit` in the canonical format required by `tools/sync-version.py`.
+- Added the exact version-keyed marker without removing the descriptive audit link. Corrected the IPA-004 ledger path from the old Batch 031 ledger to `../patches/v2.95.96/batch-001-us-ipa-application.json`.
+- No source data or runtime marker changed.
 ## Candidate QA follow-up v2.95.96 — 2026-12-02 (Batch 026 historical graph; candidate only)
 
 - The exact-SHA Validate run after Batch 012 repair exposed three stale checks in `test_vocabulary_batch_026.py`: current total 1,354 (now 1,394), current latest release IDs pointing to Batch 032 (now Batch 033), and historical v2.95.72 graph reconstruction missing Batch 033 in the later-ID exclusion set.

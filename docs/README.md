@@ -8,10 +8,11 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 - Current US IPA inventory: **1,212 / 1,394 (86.94%)** populated; **182** blank.
 - Batch 031 application: [guarded US IPA application report](reports/US_IPA_BATCH_031_APPLICATION_v2.95.95.md); 14 values applied, 19 of the 33 Batch 031 records remain blank.
 - Current remaining backlog: [182-record missing-US-IPA summary](reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.96.md), with A–Z and CEFR breakdowns.
-- IPA-004 review and application: `reports/US_IPA_REVIEW_BATCH_004_v2.95.96.md`; ledger: `patches/v2.95.95/batch-001-us-ipa-application.json`.
+- IPA-004 review and application: `reports/US_IPA_REVIEW_BATCH_004_v2.95.96.md`; ledger: `../patches/v2.95.96/batch-001-us-ipa-application.json`.
 - Batch 031 original source patch remains immutable: `patches/v2.95.90/batch-003-us-ipa-verified.json`; application ledger: `patches/v2.95.95/batch-001-us-ipa-application.json`.
 - Batch 032 source-verification report: `reports/VOCABULARY_BATCH_032_SOURCE_VERIFICATION_v2.95.92.md` (40/40 noun records reviewed separately); its 40 IPA fields remain deliberately blank.
 - Batch 033 evidence ledger: [source-evidence integration audit](reports/VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md); 40/40 US IPA populated and no new relations.
+- Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.96.md`.
 - Current release audit: [major release quality audit](reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.96.md).
 - Current change manifest: [change manifest v2.95.96](reports/CHANGE_MANIFEST_v2.95.96.md).
 - Current project progress: [v2.95.95 progress](reports/PROJECT_PROGRESS_v2.95.95.md) and [weighted index](reports/PROJECT_PROGRESS_INDEX_v2.95.95.md). Provisional weighted index **85.42%**; current headword inventory is **1,394 / 5,000 (27.88%)**.
