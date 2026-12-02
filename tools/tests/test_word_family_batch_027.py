@@ -19,10 +19,18 @@ class WordFamilyBatch027Tests(unittest.TestCase):
         cls.report = audit_mod.load_source(ROOT)
 
     def test_canonical_headword_and_graph_counts(self):
-        self.assertEqual(self.report["headwords"], 1354)
+        self.assertEqual(self.report["headwords"], 1394)
         self.assertEqual(self.report["headwords_with_family"], 331)
         self.assertEqual(self.report["link_count"], 428)
         self.assertEqual(len(self.report["missing_targets"]), 50)
+
+    def test_batch_033_additions_do_not_expand_word_family_graph(self):
+        import json
+        batch = json.loads((ROOT / "data/vocabulary/batch-033.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(batch["words"]), 40)
+        self.assertTrue(all(row.get("word_family") == [] for row in batch["words"]))
+        self.assertEqual(self.report["headwords"], 1394)
+        self.assertEqual(self.report["link_count"], 428)
 
     def test_structural_integrity_zero_defects(self):
         self.assertEqual(len(self.report["duplicate_headwords"]), 0)
