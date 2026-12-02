@@ -23,36 +23,26 @@ An offline-first, TOEIC-focused English vocabulary and practice PWA. The project
 
 ## Current candidate status
 
-Isolated navigation scroll-reset fix (**v2.95.93**): fixed `navigate(page)` in `assets/js/app.js` with `resetMainNavigationScroll()` / `applyMainNavigationScrollReset()` and `$$('[data-page]')` so switching to a different page instantaneously resets page-level scroll roots (`document.scrollingElement`, `document.documentElement`, `document.body`, `#main-content`, `window`) to `(0, 0)` while preserving active-page scroll and all internal scroll containers. Vocabulary/Batch 032 (**1,354** headwords; US IPA **1,149 / 1,354 = 84.86%**; 44 JSON `integrity` hashes), question banks, CSS/HTML layout, and IndexedDB v1 remain untouched. Exact-SHA remote CI and Pages verification for `v2.95.93` remain pending until pushed; `main` remains untouched.
+Candidate release **v2.95.94 — Vocabulary Batch 033 + release/runtime synchronization**:
+40 canonical headwords were appended (17 verbs, 15 adjectives, 8 adverbs), taking the dictionary from **1,354 to 1,394** headwords. The batch has 40 unique IDs and 40 structured Cambridge dictionary / US pronunciation evidence rows; all 40 US IPA fields are populated. The integration report validates the evidence ledger's internal consistency but does not claim that every external page was independently reopened or that the batch has passed separate editorial review. Batch 032's 40 intentionally blank IPA fields remain unchanged.
+
+The runtime shell, manifest, package and Service Worker are synchronized to **v2.95.94**; the Service Worker cache revision is **friendly-study-v8**. The 44 manifest integrity entries were checked against the GitHub blobs for the runtime JSON payloads before this version-only manifest marker update. Batch 033 added no relationship edges. IndexedDB v1, learner records, assessment banks, question/choice IDs, answer keys, scoring and Mock eligibility are protected.
 
 | Item | Current state |
 | --- | --- |
-| Application version | **v2.95.93** |
-| Development branch | `candidate` |
-| Starting baseline HEAD (`v2.95.92`) | `902b0f013049dbc52629be5cdc4b8efc03a76c85` |
-| Latest CI-validated predecessor SHA (`v2.95.87`) | `9a469e8b35fe50aac8c23a41640fb7d2741cd095` |
-| GitHub Actions Validate (`v2.95.87` historical predecessor) | **SUCCESS** — [run 46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) (934 Python tests PASS) |
-| Recent candidate exact-SHA Validate predecessors | **SUCCESS** — `v2.95.89` [run 46574298347](https://github.com/vuphuc1996/Toeic/actions/runs/46574298347) (980/980 tests on `431a469b834ea98e9cecc650221bdfce26921b95`); `v2.95.91` [run 46635349481](https://github.com/vuphuc1996/Toeic/actions/runs/46635349481) (1,015/1,015 tests on `6e0df07694832c41d1cd3f7506cfcc22375fcb6f`); not evidence for `v2.95.93` |
-| GitHub Pages deployment (`v2.95.87` historical predecessor) | **DEPLOYED (candidate)** — [run 46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) |
-| Recent candidate Pages deployments | **SUCCESS (predecessor SHAs)** — `v2.95.89` [run 46566404414](https://github.com/vuphuc1996/Toeic/actions/runs/46566404414) (`ff80c02fbb08cfa27cdc2b674298353f52a4949b`); `v2.95.91` [run 46635348369](https://github.com/vuphuc1996/Toeic/actions/runs/46635348369) (`6e0df07694832c41d1cd3f7506cfcc22375fcb6f`) |
-| Production promotion | **Not accepted** — `main` remains protected at `256ca21461e78a7685bed773ddd622a64050e33a` |
+| Application version | **v2.95.94** |
+| Development and QA branch | `candidate` |
+| Canonical vocabulary | **1,394** headwords |
+| Batch 033 | **40** records; source-evidence ledger internally complete; editorial review remains separate |
+| Runtime manifest integrity | **44/44** payload blob fingerprints matched at the audited pre-marker snapshot; marker update does not alter payload hashes |
+| Weighted measurable curriculum-build index | **85.42%** provisional; see [v2.95.94 progress index](docs/reports/PROJECT_PROGRESS_INDEX_v2.95.94.md) |
+| Candidate exact-SHA CI | **PENDING** — must be verified on the final candidate HEAD |
+| Candidate Pages build/deployment | **PENDING** — must be verified on the final candidate HEAD |
+| Installed-PWA/offline and physical devices | **UNVERIFIED** |
+| FullSource package | **NOT GENERATED** |
+| Production promotion | **NOT ACCEPTED** — `main` remains protected and untouched |
 
-The **v2.95.92** predecessor release verified all **40/40** Batch 032 noun records against authoritative references (**14** unchanged, **26** remediated). Earlier **v2.95.88** completed the Friendly Study responsive/visual audit across 15 viewports/zoom/font-scale combinations (`288/288` surface checks, 0 errors), added Vocabulary Batch 031 (**33** verified headwords), and added the **30**-lesson Guided Learning Pathway Stage `B1`–`C1` (**6/6 stages represented**). Listening approved Mock pool stays **102** (reserve **196**, raw inventory **311**); Reading approved stays **200** (Part 7 reserve **87**, Separate Part 5 review-only **80**).
-
-Fourteen Batch 031 US IPA candidates remain in the guarded, unapplied patch (`patches/v2.95.90/batch-003-us-ipa-verified.json`) pending a dedicated phonetic release. See [the v2.95.90 review report](docs/reports/US_IPA_SOURCE_REVIEW_BATCHES_v2.95.90.md) and [the Batch 032 verification report](docs/reports/VOCABULARY_BATCH_032_SOURCE_VERIFICATION_v2.95.92.md).
-
-The provisional weighted curriculum-build index is **85.15%** after recalculating the vocabulary workstream at 1,354 headwords. This is a content/instrumentation build indicator, not learner mastery, an estimated TOEIC score, or a claim that the entire product is complete.
-
-## Acceptance gates (strictly separated)
-
-| Gate | Status | Basis |
-| --- | --- | --- |
-| Source Release Accepted (`v2.95.93`) | **PENDING** | Local workspace validation passes; remote exact-SHA CI has not yet executed for `v2.95.93` |
-| FullSource Package Accepted (`v2.95.93`) | **NOT GENERATED** | FullSource package has not been created for `v2.95.93` |
-| Candidate CI Verified (`v2.95.93`) | **PENDING** | `v2.95.93` requires a fresh exact-SHA remote Validate run |
-| Pages Deployment Verified (`v2.95.93`) | **PENDING** | No remote Pages deployment for the `v2.95.93` commit SHA is claimed |
-| Installed-PWA / Offline Verified | **UNVERIFIED** | Physical smartphone/tablet hardware & live service-worker cache propagation remain unverified |
-| Production Deployment Accepted (`main`) | **NOT ACCEPTED** | `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`; production promotion requires explicit owner authorization |
+The long-range vocabulary target remains **5,000**; current inventory is **27.88%** of that target. The weighted index uses the pre-existing **3,000** minimum denominator and unchanged workstream weights; only the live vocabulary numerator increased from 1,354 to 1,394. This is not learner mastery or a TOEIC score prediction.
 
 ## Project documentation
 
