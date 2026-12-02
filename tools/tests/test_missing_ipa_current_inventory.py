@@ -38,8 +38,8 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
             bool((row.get("phonetic") or {}).get("us", "").strip())
             for row in self.records.values()
         )
-        self.assertEqual(populated, 1261)
-        self.assertEqual(len(self.queue), 173)
+        self.assertEqual(populated, 1262)
+        self.assertEqual(len(self.queue), 172)
         self.assertEqual(populated + len(self.queue), self.manifest["totalWords"])
 
     def test_batch_032_remains_in_missing_queue_and_batch_033_is_not_missing(self):
@@ -107,6 +107,24 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
             (self.records[rid].get("phonetic") or {}).get("us", "").strip()
             for rid in batch034_ids
         ))
+
+    def test_ipa006_warehouseman_application_is_populated_and_removed_from_queue(self):
+        patch = json.loads((ROOT / "patches/v2.95.97/batch-003-us-ipa-application.json").read_text(encoding="utf-8"))
+        queue_ids = {row["id"] for row in self.queue}
+        self.assertEqual(patch["baseDataVersion"], "2.95.97")
+        self.assertEqual(patch["targetDataVersion"], "2.95.97")
+        self.assertEqual(patch["batch"], "IPA-006")
+        self.assertEqual(patch["count"], 1)
+        self.assertEqual(patch["allowedPaths"], ["/phonetic/us"])
+        operation = patch["operations"][0]
+        self.assertEqual(operation["id"], "warehouseman-n")
+        self.assertEqual(operation["expect"], {"old": ""})
+        self.assertEqual(operation["new"], "/ˈwer.haʊs.mən/")
+        self.assertNotIn("warehouseman-n", queue_ids)
+        self.assertEqual(
+            (self.records["warehouseman-n"].get("phonetic") or {}).get("us"),
+            "/ˈwer.haʊs.mən/",
+        )
 
     def test_new_vocabulary_batch_029_tracks_current_canonical_ipa_state(self):
         batch = json.loads((ROOT / "data/vocabulary/batch-029.json").read_text(encoding="utf-8"))

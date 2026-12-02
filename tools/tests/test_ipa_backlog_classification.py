@@ -26,13 +26,13 @@ class IpaBacklogClassificationTests(unittest.TestCase):
     def test_canonical_ipa_balance_reconciles(self):
         self.assertEqual(self.manifest["version"], "2.95.97")
         self.assertEqual(self.manifest["totalWords"], 1434)
-        self.assertEqual(self.result["populated_us_ipa"], 1261)
+        self.assertEqual(self.result["populated_us_ipa"], 1262)
         self.assertEqual(self.result["missing_us_ipa"], EXPECTED_MISSING)
         self.assertEqual(
             self.result["populated_us_ipa"] + self.result["missing_us_ipa"],
             self.result["canonical_total"],
         )
-        self.assertEqual(self.result["coverage_percent"], 87.94)
+        self.assertEqual(self.result["coverage_percent"], 88.01)
 
     def test_four_groups_are_mutually_exclusive_and_complete(self):
         groups = self.result["groups"]
@@ -42,7 +42,7 @@ class IpaBacklogClassificationTests(unittest.TestCase):
                 "multi_word_compounds": 145,
                 "multi_pos_divergent": 5,
                 "competing_us_variants": 4,
-                "policy_locked_specialized": 19,
+                "policy_locked_specialized": 18,
             },
         )
         flattened = [rid for group in groups.values() for rid in group]
@@ -64,6 +64,16 @@ class IpaBacklogClassificationTests(unittest.TestCase):
                 2,
                 f"{rid} ({word}) is not a multi-word/hyphenated compound",
             )
+
+    def test_ipa006_warehouseman_is_populated_and_removed_from_policy_locked_queue(self):
+        records, _manifest = load_inventory()
+        row = records["warehouseman-n"]
+        self.assertEqual(row["word"], "warehouseman")
+        self.assertEqual(row["senses"][0]["pos"], "n")
+        self.assertEqual(row["senses"][0]["cefr_level"], "B1")
+        self.assertEqual(row["phonetic"]["us"], "/ˈwer.haʊs.mən/")
+        self.assertNotIn("warehouseman-n", self.result["groups"]["policy_locked_specialized"])
+        self.assertNotIn("warehouseman-n", self.result["groups"]["multi_word_compounds"])
 
     def test_forklift_is_counted_once_in_policy_locked_group(self):
         groups = self.result["groups"]
@@ -89,6 +99,7 @@ class IpaBacklogClassificationTests(unittest.TestCase):
         ).read_text(encoding="utf-8")
         self.assertIn("`forklift-n` is not counted in this group", report)
         self.assertIn("145** multi-word open/hyphenated compounds + **5**", report)
+        self.assertIn("18** policy-locked/specialized entries = **172**", report)
         workflow = (
             ROOT / ".github/workflows/validate-data.yml"
         ).read_text(encoding="utf-8")
