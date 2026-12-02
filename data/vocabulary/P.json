@@ -4153,7 +4153,9 @@
     {
       "id": "procure-v",
       "word": "procure",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/prəˈkjʊr/"
+      },
       "senses": [
         {
           "pos": "v",

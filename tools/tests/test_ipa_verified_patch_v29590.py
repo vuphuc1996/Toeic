@@ -1,4 +1,4 @@
-"""Guard the 14 source-rechecked Batch 031 US IPA operations without applying them."""
+"""Guard historical Batch 031 source evidence and its v2.95.95 guarded application."""
 from __future__ import annotations
 
 import json
@@ -35,6 +35,7 @@ class VerifiedUsIpaPatchV29590Tests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = read_json("data/manifest.json")
         cls.patch = read_json(PATCH_PATH)
+        cls.application = read_json("patches/v2.95.95/batch-001-us-ipa-application.json")
         cls.canonical = {}
         for entry in cls.manifest["letters"]:
             payload = read_json(entry["file"].removeprefix("./"))
@@ -49,7 +50,7 @@ class VerifiedUsIpaPatchV29590Tests(unittest.TestCase):
         self.assertEqual(self.patch["count"], 14)
         self.assertEqual(self.patch["allowedPaths"], ["/phonetic/us"])
         self.assertEqual(self.patch["applicationStatus"], "source_verified_pending_guarded_application")
-        self.assertEqual(self.manifest["version"], "2.95.94")
+        self.assertEqual(self.manifest["version"], "2.95.95")
 
     def test_patch_records_match_the_exact_verified_inventory(self):
         actual = {
@@ -85,14 +86,31 @@ class VerifiedUsIpaPatchV29590Tests(unittest.TestCase):
                     f"https://dictionary.cambridge.org/pronunciation/english/{word}",
                 )
 
-    def test_canonical_ids_words_and_pos_match_and_all_ipa_remain_unapplied(self):
+    def test_canonical_ids_words_and_pos_match_and_guarded_ipa_is_applied(self):
         for rid, (word, pos, ipa) in EXPECTED.items():
             with self.subTest(record=rid):
                 self.assertIn(rid, self.canonical)
                 record = self.canonical[rid]
                 self.assertEqual(record["word"], word)
                 self.assertIn(pos, {sense["pos"] for sense in record["senses"]})
-                self.assertEqual((record.get("phonetic") or {}).get("us", ""), "")
+                self.assertEqual((record.get("phonetic") or {}).get("us", ""), ipa)
+
+    def test_guarded_application_artifact_matches_all_14_source_verified_operations(self):
+        application = self.application
+        self.assertEqual(application["applicationStatus"], "applied_guarded")
+        self.assertEqual(application["baseDataVersion"], "2.95.94")
+        self.assertEqual(application["targetDataVersion"], "2.95.95")
+        self.assertEqual(application["count"], 14)
+        self.assertEqual(application["allowedPaths"], ["/phonetic/us"])
+        operations = application["operations"]
+        self.assertEqual(len(operations), 14)
+        self.assertEqual({op["id"] for op in operations}, set(EXPECTED))
+        for op in operations:
+            with self.subTest(record=op["id"]):
+                self.assertEqual(op["path"], "/phonetic/us")
+                self.assertEqual(op["expect"], {"old": ""})
+                self.assertEqual(op["new"], EXPECTED[op["id"]][2])
+                self.assertEqual(self.canonical[op["id"]]["phonetic"]["us"], op["new"])
 
     def test_ci_registers_this_verification_guard(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")

@@ -4235,7 +4235,9 @@
     {
       "id": "stevedore-n",
       "word": "stevedore",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈstiː.və.dɔːr/"
+      },
       "senses": [
         {
           "pos": "n",

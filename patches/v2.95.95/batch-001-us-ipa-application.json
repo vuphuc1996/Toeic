@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "toeic-v2.95.95-us-ipa-batch031-003",
+  "baseDataVersion": "2.95.94",
+  "targetDataVersion": "2.95.95",
+  "batch": "031",
+  "title": "Guarded application of 14 source-verified US IPA values",
+  "applicationStatus": "applied_guarded",
+  "appliedOn": "2026-12-02",
+  "sourcePatch": "patches/v2.95.90/batch-003-us-ipa-verified.json",
+  "count": 14,
+  "allowedPaths": [
+    "/phonetic/us"
+  ],
+  "precondition": {
+    "path": "/phonetic/us",
+    "oldValue": ""
+  },
+  "identityGuard": [
+    {
+      "id": "procure-v",
+      "word": "procure",
+      "pos": "v"
+    },
+    {
+      "id": "bookkeeping-n",
+      "word": "bookkeeping",
+      "pos": "n"
+    },
+    {
+      "id": "replenish-v",
+      "word": "replenish",
+      "pos": "v"
+    },
+    {
+      "id": "liquidity-n",
+      "word": "liquidity",
+      "pos": "n"
+    },
+    {
+      "id": "ergonomic-adj",
+      "word": "ergonomic",
+      "pos": "adj"
+    },
+    {
+      "id": "waybill-n",
+      "word": "waybill",
+      "pos": "n"
+    },
+    {
+      "id": "no-show-n",
+      "word": "no-show",
+      "pos": "n"
+    },
+    {
+      "id": "telecommuting-n",
+      "word": "telecommuting",
+      "pos": "n"
+    },
+    {
+      "id": "demurrage-n",
+      "word": "demurrage",
+      "pos": "n"
+    },
+    {
+      "id": "headhunter-n",
+      "word": "headhunter",
+      "pos": "n"
+    },
+    {
+      "id": "attrition-n",
+      "word": "attrition",
+      "pos": "n"
+    },
+    {
+      "id": "lockout-n",
+      "word": "lockout",
+      "pos": "n"
+    },
+    {
+      "id": "stevedore-n",
+      "word": "stevedore",
+      "pos": "n"
+    },
+    {
+      "id": "eyewash-n",
+      "word": "eyewash",
+      "pos": "n"
+    }
+  ],
+  "operations": [
+    {
+      "id": "procure-v",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/prəˈkjʊr/"
+    },
+    {
+      "id": "bookkeeping-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈbʊkˌkiː.pɪŋ/"
+    },
+    {
+      "id": "replenish-v",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/rɪˈplen.ɪʃ/"
+    },
+    {
+      "id": "liquidity-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/lɪˈkwɪd.ə.t̬i/"
+    },
+    {
+      "id": "ergonomic-adj",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˌɝː.ɡəˈnɑː.mɪk/"
+    },
+    {
+      "id": "waybill-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈweɪ.bɪl/"
+    },
+    {
+      "id": "no-show-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˌnoʊˈʃoʊ/"
+    },
+    {
+      "id": "telecommuting-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈtel.ə.kə.mjuː.t̬ɪŋ/"
+    },
+    {
+      "id": "demurrage-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/dɪˈmɝː.ɪdʒ/"
+    },
+    {
+      "id": "headhunter-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈhedˌhʌn.t̬ɚ/"
+    },
+    {
+      "id": "attrition-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/əˈtrɪʃ.ən/"
+    },
+    {
+      "id": "lockout-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈlɑːk.aʊt/"
+    },
+    {
+      "id": "stevedore-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈstiː.və.dɔːr/"
+    },
+    {
+      "id": "eyewash-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈaɪ.wɑːʃ/"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "id": "procure-v",
+      "word": "procure",
+      "pos": "v",
+      "ipa": "/prəˈkjʊr/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/procure",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "verification": "displayed Cambridge US transcription checked against candidate IPA"
+    },
+    {
+      "id": "bookkeeping-n",
+      "word": "bookkeeping",
+      "pos": "n",
+      "ipa": "/ˈbʊkˌkiː.pɪŋ/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/bookkeeping",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "verification": "displayed Cambridge US transcription checked against candidate IPA"
+    },
+    {
+      "id": "replenish-v",
+      "word": "replenish",
+      "pos": "v",
+      "ipa": "/rɪˈplen.ɪʃ/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/replenish",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "verification": "displayed Cambridge US transcription checked against candidate IPA"
+    },
+    {
+      "id": "liquidity-n",
+      "word": "liquidity",
+      "pos": "n",
+      "ipa": "/lɪˈkwɪd.ə.t̬i/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/liquidity",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "verification": "displayed Cambridge US transcription checked against candidate IPA"
+    },
+    {
+      "id": "ergonomic-adj",
+      "word": "ergonomic",
+      "pos": "adj",
+      "ipa": "/ˌɝː.ɡəˈnɑː.mɪk/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/ergonomic",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "verification": "displayed Cambridge US transcription checked against candidate IPA"
+    },
+    {
+      "id": "waybill-n",
+      "word": "waybill",
+      "pos": "n",
+      "ipa": "/ˈweɪ.bɪl/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/waybill",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "verification": "displayed Cambridge US transcription checked against candidate IPA"
+    },
+    {
+      "id": "no-show-n",
+      "word": "no-show",
+      "pos": "n",
+      "ipa": "/ˌnoʊˈʃoʊ/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/no-show",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "verification": "displayed Cambridge US transcription checked against candidate IPA"
+    },
+    {
+      "id": "telecommuting-n",
+      "word": "telecommuting",
+      "pos": "n",
+      "ipa": "/ˈtel.ə.kə.mjuː.t̬ɪŋ/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/telecommuting",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "verification": "displayed Cambridge US transcription checked against candidate IPA"
+    },
+    {
+      "id": "demurrage-n",
+      "word": "demurrage",
+      "pos": "n",
+      "ipa": "/dɪˈmɝː.ɪdʒ/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/demurrage",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "verification": "displayed Cambridge US transcription checked against candidate IPA"
+    },
+    {
+      "id": "headhunter-n",
+      "word": "headhunter",
+      "pos": "n",
+      "ipa": "/ˈhedˌhʌn.t̬ɚ/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/headhunter",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "verification": "displayed Cambridge US transcription checked against candidate IPA"
+    },
+    {
+      "id": "attrition-n",
+      "word": "attrition",
+      "pos": "n",
+      "ipa": "/əˈtrɪʃ.ən/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/attrition",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "verification": "displayed Cambridge US transcription checked against candidate IPA"
+    },
+    {
+      "id": "lockout-n",
+      "word": "lockout",
+      "pos": "n",
+      "ipa": "/ˈlɑːk.aʊt/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/lockout",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "verification": "displayed Cambridge US transcription checked against candidate IPA"
+    },
+    {
+      "id": "stevedore-n",
+      "word": "stevedore",
+      "pos": "n",
+      "ipa": "/ˈstiː.və.dɔːr/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/stevedore",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "verification": "displayed Cambridge US transcription checked against candidate IPA"
+    },
+    {
+      "id": "eyewash-n",
+      "word": "eyewash",
+      "pos": "n",
+      "ipa": "/ˈaɪ.wɑːʃ/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/eyewash",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "verification": "displayed Cambridge US transcription checked against candidate IPA"
+    }
+  ],
+  "changedShardFiles": [
+    "data/vocabulary/A.json",
+    "data/vocabulary/B.json",
+    "data/vocabulary/D.json",
+    "data/vocabulary/E.json",
+    "data/vocabulary/H.json",
+    "data/vocabulary/L.json",
+    "data/vocabulary/N.json",
+    "data/vocabulary/P.json",
+    "data/vocabulary/R.json",
+    "data/vocabulary/S.json",
+    "data/vocabulary/T.json",
+    "data/vocabulary/W.json"
+  ],
+  "invariants": {
+    "canonicalHeadwordCount": 1394,
+    "canonicalIdsChanged": 0,
+    "headwordsChanged": 0,
+    "sensesChanged": 0,
+    "definitionsOrTranslationsChanged": 0,
+    "examplesChanged": 0,
+    "collocationsChanged": 0,
+    "wordFamilyOrRelationsChanged": 0,
+    "indexedDbSchemaChanged": false,
+    "assessmentQuestionIdsChanged": 0,
+    "choiceIdsChanged": 0,
+    "answerKeysChanged": 0,
+    "mockEligibilityChanged": 0
+  },
+  "notes": [
+    "All 14 operations were guarded by exact canonical ID, headword, POS, and an empty prior phonetic.us field.",
+    "The verified IPA value was read from the exact Cambridge English pronunciation/US entry for the corresponding headword.",
+    "Only the canonical /phonetic/us property was written; no IPA was inferred from spelling or CMUdict ARPABET.",
+    "The original source-verification patch remains preserved as historical evidence; this file records the application release."
+  ]
+}

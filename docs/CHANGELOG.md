@@ -1,3 +1,13 @@
+## v2.95.95 — Batch 031 guarded US IPA application (2026-12-02)
+
+- Applied 14 Cambridge US pronunciation values from the previously source-verified Batch 031 patch, each guarded by canonical ID/headword/POS and an empty existing `phonetic.us` value. Only `phonetic.us` is written.
+- Updated the 12 affected vocabulary letter shards and matching 12 entries in the 44-key manifest integrity map. Canonical headword total and IDs remain 1,394 / unchanged.
+- US IPA inventory: **1,203/1,394 (86.30%)** populated; **191** blank. Batch 031: 14 applied, 19 blank; Batch 032: 40 blank; Batch 033: 40 populated.
+- Synchronized manifest, package, index, app, Mock module and Service Worker to v2.95.95; bumped UI cache revision to `friendly-study-v9`.
+- Updated regression guards for historical IPA batches, the 14-operation application ledger, current missing queue, A–Z/CEFR backlog, startup/restore, DOM collection misuse, vocabulary release integrity, navigation and Service Worker lifecycle.
+- No new vocabulary was added; POS, CEFR, meanings, definitions, examples, collocations, relations, IndexedDB v1, learner data or assessment content were not changed. `main` remains untouched.
+- Exact-SHA CI and Pages state remain separate acceptance gates; no production deployment or FullSource package is claimed.
+
 ## v2.95.94 — Vocabulary Batch 033 and release synchronization (2026-12-02)
 
 - Continued v2.95.94 IPA QA: reconciled current inventory to **1,189/1,394 (85.29%)** populated US IPA and **205** blanks; published `MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.94.md` with A–Z distribution. Batch 032 remains 40/40 blank; Batch 033 remains 40/40 populated.

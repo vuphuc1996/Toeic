@@ -51,7 +51,7 @@ class FriendlyStudyUiTests(unittest.TestCase):
         version = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))["version"]
         self.assertIn(f"friendly-study.css?__release={version}", HTML)
         self.assertIn("./assets/css/friendly-study.css", SW)
-        self.assertIn("friendly-study-v8", SW)
+        self.assertIn("friendly-study-v9", SW)
 
     def test_practice_mode_collection_selectors_are_iterable(self):
         start = APP.index("function refreshPracticeModeAvailability()")
@@ -61,6 +61,54 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn("hasAvailableMore=" + "$" * 2 + "('#practiceMoreModes [data-practice-mode]').some", function)
         self.assertNotIn("const tiles=" + "$" + "('#practiceModeGrid [data-practice-mode]')", function)
         self.assertNotIn("hasAvailableMore=" + "$" + "('#practiceMoreModes [data-practice-mode]').some", function)
+
+    def test_startup_initialization_orders_release_sync_before_learning_restore(self):
+        start = APP.index("async function init(){")
+        end = APP.index("\n}", start)
+        startup = APP[start:end]
+        steps = [
+            "if(shellRelease!==APP_RELEASE_VERSION)",
+            "bindEvents();",
+            "await loadData();",
+            "await initializePractice();",
+            "loadMockState();",
+            "await initializeRobotCompanion();",
+        ]
+        positions = [startup.index(step) for step in steps]
+        self.assertEqual(positions, sorted(positions))
+        self.assertIn("await registerSW();", startup)
+        self.assertIn("initializeInstallInvite();", startup)
+        self.assertIn("KHỞI TẠO CHƯA HOÀN TẤT", startup)
+        self.assertIn("const startupError=", startup)
+
+    def test_learner_backup_restore_validates_and_exports_safety_copy_before_writes(self):
+        start = APP.index("async function restoreLearnerBackupFile(file){")
+        end = APP.index("\n}", start)
+        restore = APP[start:end]
+        steps = [
+            "await validateLearnerBackup(parsed)",
+            "if(!confirm(summary))return;",
+            "await buildFullLearnerBackup()",
+            "await openDB()",
+            "store.put(entry.value,entry.key)",
+            "for(const entry of validated.localStorageEntries)localStorage.setItem",
+        ]
+        positions = [restore.index(step) for step in steps]
+        self.assertEqual(positions, sorted(positions))
+        self.assertIn("store.clear();", restore)
+        self.assertIn("rollbackError", restore)
+        self.assertIn("finally{db.close();}", restore)
+        self.assertIn("indexedDB.open(DB_NAME, 1)", APP)
+
+    def test_candidate_ci_keeps_startup_navigation_and_pwa_behavioural_suites(self):
+        workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
+        for command in (
+            "node tools/tests/runtime-render-smoke.mjs",
+            "node tools/tests/navigation-scroll-reset.mjs",
+            "node tools/tests/service-worker-update.mjs",
+            "node tools/tests/vocabulary-release-integrity.mjs",
+        ):
+            self.assertIn(command, workflow)
 
     def test_single_node_query_helper_is_never_used_as_a_collection(self):
         # $() is a single-node querySelector helper; collection traversal must use $$().

@@ -1,4 +1,4 @@
-"""Guard review-only Cambridge US IPA candidate batches without mutating canonical data."""
+"""Keep historical review ledgers distinct from the later guarded canonical IPA application."""
 from __future__ import annotations
 
 import json
@@ -27,10 +27,11 @@ class UsIpaReviewBatchV29590Tests(unittest.TestCase):
             for record in payload["words"]:
                 cls.canonical[record["id"]] = record
         cls.patches = [read_json(path) for path in PATCH_PATHS]
+        cls.applied_patch = read_json("patches/v2.95.90/batch-003-us-ipa-verified.json")
         cls.records = [record for patch in cls.patches for record in patch["records"]]
 
     def test_batch_metadata_and_version_lineage(self):
-        self.assertEqual(self.manifest["version"], "2.95.94")
+        self.assertEqual(self.manifest["version"], "2.95.95")
         self.assertEqual([patch["batchId"] for patch in self.patches], [
             "v2.95.90-us-ipa-001",
             "v2.95.90-us-ipa-002",
@@ -81,17 +82,23 @@ class UsIpaReviewBatchV29590Tests(unittest.TestCase):
                     "source_checked_pending_independent_phonetic_review",
                 )
 
-    def test_review_patches_cannot_be_mistaken_for_applied_canonical_data(self):
+    def test_review_ledgers_remain_historical_and_guarded_values_match_canonical(self):
         self.assertNotIn("operations", self.patches[0])
         self.assertNotIn("operations", self.patches[1])
+        self.assertEqual([patch["applicationStatus"] for patch in self.patches],
+                         ["prepared_not_applied", "prepared_not_applied"])
+        verified = {row["id"]: row for row in self.applied_patch["records"]}
+        self.assertEqual(len(verified), 14)
         for candidate in self.records:
             canonical = self.canonical[candidate["id"]]
+            applied = verified[candidate["id"]]
             self.assertEqual(
                 (canonical.get("phonetic") or {}).get("us", ""),
-                "",
-                f"{candidate['id']} must remain blank until approved application",
+                applied["phonetic"]["us"],
+                f"{candidate['id']} must match the later source-verified guarded patch",
             )
-            self.assertEqual(set(candidate["phonetic"]), {"us"})
+            self.assertEqual(candidate["reviewStatus"],
+                             "source_checked_pending_independent_phonetic_review")
 
     def test_ci_registers_this_review_batch_test(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")

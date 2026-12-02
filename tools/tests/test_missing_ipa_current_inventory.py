@@ -28,14 +28,14 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         self.assertEqual(len(actual), len(expected))
 
     def test_current_release_ipa_balance_reconciles_to_manifest(self):
-        self.assertEqual(self.manifest["version"], "2.95.94")
+        self.assertEqual(self.manifest["version"], "2.95.95")
         self.assertEqual(self.manifest["totalWords"], 1394)
         populated = sum(
             bool((row.get("phonetic") or {}).get("us", "").strip())
             for row in self.records.values()
         )
-        self.assertEqual(populated, 1189)
-        self.assertEqual(len(self.queue), 205)
+        self.assertEqual(populated, 1203)
+        self.assertEqual(len(self.queue), 191)
         self.assertEqual(populated + len(self.queue), self.manifest["totalWords"])
 
     def test_batch_032_remains_in_missing_queue_and_batch_033_is_not_missing(self):
@@ -56,6 +56,19 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
             (self.records[rid].get("phonetic") or {}).get("us", "").strip()
             for rid in batch033_ids
         ))
+
+    def test_batch_031_guarded_ipa_application_is_populated_and_excluded_from_queue(self):
+        patch = json.loads((ROOT / "patches/v2.95.95/batch-001-us-ipa-application.json").read_text(encoding="utf-8"))
+        queue_ids = {row["id"] for row in self.queue}
+        self.assertEqual(patch["count"], 14)
+        for operation in patch["operations"]:
+            rid = operation["id"]
+            self.assertNotIn(rid, queue_ids)
+            self.assertEqual(
+                (self.records[rid].get("phonetic") or {}).get("us", ""),
+                operation["new"],
+                rid,
+            )
 
     def test_new_vocabulary_batch_029_is_included_in_the_queue(self):
         batch = json.loads((ROOT / "data/vocabulary/batch-029.json").read_text(encoding="utf-8"))

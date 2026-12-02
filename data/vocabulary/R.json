@@ -4421,7 +4421,9 @@
     {
       "id": "replenish-v",
       "word": "replenish",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/rɪˈplen.ɪʃ/"
+      },
       "senses": [
         {
           "pos": "v",

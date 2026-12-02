@@ -657,7 +657,9 @@
     {
       "id": "headhunter-n",
       "word": "headhunter",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈhedˌhʌn.t̬ɚ/"
+      },
       "senses": [
         {
           "pos": "n",

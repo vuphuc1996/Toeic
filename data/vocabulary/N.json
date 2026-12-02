@@ -707,7 +707,9 @@
     {
       "id": "no-show-n",
       "word": "no-show",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˌnoʊˈʃoʊ/"
+      },
       "senses": [
         {
           "pos": "n",

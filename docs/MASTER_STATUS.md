@@ -1,3 +1,14 @@
+## Candidate release v2.95.95 — 2026-12-02 (Batch 031 guarded US IPA application; candidate only)
+
+- Applied **14** source-verified Cambridge US pronunciation values to previously empty `phonetic.us` fields after exact canonical ID/headword/POS checks and empty-value preconditions. Only the pronunciation field was changed in the 12 affected letter shards.
+- New application ledger: `patches/v2.95.95/batch-001-us-ipa-application.json`; immutable source review patch remains `patches/v2.95.90/batch-003-us-ipa-verified.json`.
+- Canonical headword inventory remains **1,394** and existing IDs/relations remain unchanged. US IPA populated increases **1,189 → 1,203 (86.30%)**; blanks decrease **205 → 191 (13.70%)**.
+- Batch 031 now has 14 applied and 19 remaining blank. Batch 032 remains 40/40 intentionally blank; Batch 033 remains 40/40 populated. No new headword data was added in this release.
+- Updated 12 SHA-1 Git blob entries in the manifest's 44-key integrity map. Runtime shell/manifest/package/JS modules and Service Worker are synchronized to **v2.95.95**, cache revision **friendly-study-v9**.
+- Regression coverage includes current IPA inventory and exact application operations, historical vocabulary baselines, vocabulary release integrity, init/load/restore order, DOM collection misuse, navigation scroll reset and Service Worker update/cache lifecycle.
+- Protected scope: IndexedDB v1, learner records, assessment IDs/answer keys/scoring/Mock eligibility, reserve exclusions and UI freeze. No Cloudflare/backend changes. `main` remains protected at `256ca21461e78a7685bed773ddd622a64050e33a`.
+- Acceptance boundary: final exact-SHA candidate Actions and Pages metadata must be verified separately. Installed-PWA/offline and device QA remain unverified; no FullSource package or production acceptance is claimed.
+
 ## Candidate QA continuation v2.95.94 — 2026-12-02 (US IPA backlog reconciliation; candidate only)
 
 - Reconciled current canonical A–Z IPA inventory: **1,394** headwords, **1,189** populated US IPA (**85.29%**) and **205** blank (**14.71%**). Per-letter totals sum to 205; CEFR tags for blank headwords sum to A2 7 / B1 47 / B2 114 / C1 37.

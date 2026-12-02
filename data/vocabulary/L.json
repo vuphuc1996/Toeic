@@ -1443,7 +1443,9 @@
     {
       "id": "liquidity-n",
       "word": "liquidity",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/lɪˈkwɪd.ə.t̬i/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -1478,7 +1480,9 @@
     {
       "id": "lockout-n",
       "word": "lockout",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈlɑːk.aʊt/"
+      },
       "senses": [
         {
           "pos": "n",

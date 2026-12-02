@@ -1914,7 +1914,9 @@
     {
       "id": "telecommuting-n",
       "word": "telecommuting",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈtel.ə.kə.mjuː.t̬ɪŋ/"
+      },
       "senses": [
         {
           "pos": "n",

@@ -36,7 +36,7 @@ class VocabularyBatch032Tests(unittest.TestCase):
         self.assertEqual(len(self.batch["words"]), 40)
         ids = [row["id"] for row in self.batch["words"]]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(self.manifest["version"], "2.95.94")
+        self.assertEqual(self.manifest["version"], "2.95.95")
         self.assertEqual(self.manifest["previousReleaseTotalWords"], 1354)
         self.assertEqual(self.manifest["totalWords"], 1394)
         batch33_ids = [row["id"] for row in self.batch33["words"]]

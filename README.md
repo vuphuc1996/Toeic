@@ -23,33 +23,33 @@ An offline-first, TOEIC-focused English vocabulary and practice PWA. The project
 
 ## Current candidate status
 
-Candidate release **v2.95.94 — Vocabulary Batch 033 + release/runtime synchronization**:
-40 canonical headwords were appended (17 verbs, 15 adjectives, 8 adverbs), taking the dictionary from **1,354 to 1,394** headwords. The batch has 40 unique IDs and 40 structured Cambridge dictionary / US pronunciation evidence rows; all 40 US IPA fields are populated. The integration report validates the evidence ledger's internal consistency but does not claim that every external page was independently reopened or that the batch has passed separate editorial review. Batch 032's 40 intentionally blank IPA fields remain unchanged.
+Candidate release **v2.95.95 — Batch 031 guarded US IPA application** on `candidate`.
 
-The runtime shell, manifest, package and Service Worker are synchronized to **v2.95.94**; the Service Worker cache revision is **friendly-study-v8**. The 44 manifest integrity entries were checked against the GitHub blobs for the runtime JSON payloads before this version-only manifest marker update. Batch 033 added no relationship edges. IndexedDB v1, learner records, assessment banks, question/choice IDs, answer keys, scoring and Mock eligibility are protected.
+Fourteen exact-headword Cambridge US pronunciation values from the previously source-verified Batch 031 patch have been applied with ID, headword, POS and empty-field preconditions. Only `phonetic.us` was changed in the 12 affected letter shards. The dictionary remains at **1,394** headwords; no new lexical records were added in this release.
 
 | Item | Current state |
-| --- | --- |
-| Application version | **v2.95.94** |
+|---|---|
+| Application version | **v2.95.95** |
 | Development and QA branch | `candidate` |
-| Canonical vocabulary | **1,394** headwords |
-| US IPA coverage | **1,189 / 1,394 (85.29%)**; **205** blank; see [current backlog summary](docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.94.md) |
-| Batch 033 | **40** records; source-evidence ledger internally complete; editorial review remains separate |
-| Runtime manifest integrity | **44/44** payload blob fingerprints matched at the audited pre-marker snapshot; marker update does not alter payload hashes |
-| Weighted measurable curriculum-build index | **85.42%** provisional; see [v2.95.94 progress index](docs/reports/PROJECT_PROGRESS_INDEX_v2.95.94.md) |
-| Candidate exact-SHA CI | **PENDING** — must be verified on the final candidate HEAD |
-| Candidate Pages build/deployment | **PENDING** — must be verified on the final candidate HEAD |
+| Canonical vocabulary | **1,394** headwords; IDs unchanged |
+| US IPA coverage | **1,203 / 1,394 (86.30%)**; **191** blank; see [backlog summary](docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.95.md) |
+| Batch 031 IPA remediation | **14** guarded values applied; 19 Batch 031 entries remain blank |
+| Batch 032 | **40/40** remain deliberately blank |
+| Batch 033 | **40/40** have US IPA |
+| Manifest integrity | **44** runtime JSON fingerprints; 12 letter-shard hashes updated |
+| Service Worker | `friendly-study-v9`; shell and manifest version 2.95.95 |
+| Weighted measurable curriculum-build index | **85.42%** provisional; unchanged because headword total is unchanged |
+| Candidate exact-SHA CI | **PENDING** on final candidate HEAD |
+| Candidate Pages build/deployment | **PENDING** on final candidate HEAD |
 | Installed-PWA/offline and physical devices | **UNVERIFIED** |
 | FullSource package | **NOT GENERATED** |
-| Production promotion | **NOT ACCEPTED** — `main` remains protected and untouched |
+| Production promotion | **NOT ACCEPTED** — `main` remains protected |
 
-- Protected production comparison baseline: `main` remains at `256ca21461e78a7685bed773ddd622a64050e33a`; `candidate` is not promoted.
+The remaining 191-record IPA backlog is based on canonical A–Z data. Ambiguous or unverified pronunciations remain blank; CMUdict candidates are not automatically converted or applied. No new TOEIC vocabulary batch is being mixed into this IPA remediation release.
 
-The long-range vocabulary target remains **5,000**; current inventory is **27.88%** of that target. The weighted index uses the pre-existing **3,000** minimum denominator and unchanged workstream weights; only the live vocabulary numerator increased from 1,354 to 1,394. This is not learner mastery or a TOEIC score prediction.
+The v2.95.87 source snapshot previously recorded Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`. These are historical predecessor results, not verification for v2.95.95.
 
-## Historical verification reference
-
-The v2.95.87 source snapshot previously recorded Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on application source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`. These are historical predecessor results and do **not** verify the current v2.95.94 candidate HEAD.
+- Protected production comparison baseline: `main` at `256ca21461e78a7685bed773ddd622a64050e33a`; candidate is not promoted.
 
 ## Project documentation
 

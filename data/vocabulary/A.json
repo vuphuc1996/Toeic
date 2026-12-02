@@ -5807,7 +5807,9 @@
     {
       "id": "attrition-n",
       "word": "attrition",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/əˈtrɪʃ.ən/"
+      },
       "senses": [
         {
           "pos": "n",

@@ -2954,7 +2954,9 @@
     {
       "id": "ergonomic-adj",
       "word": "ergonomic",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˌɝː.ɡəˈnɑː.mɪk/"
+      },
       "senses": [
         {
           "pos": "adj",
@@ -2989,7 +2991,9 @@
     {
       "id": "eyewash-n",
       "word": "eyewash",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈaɪ.wɑːʃ/"
+      },
       "senses": [
         {
           "pos": "n",

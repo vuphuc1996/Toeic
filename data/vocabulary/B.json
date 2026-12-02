@@ -2150,7 +2150,9 @@
     {
       "id": "bookkeeping-n",
       "word": "bookkeeping",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈbʊkˌkiː.pɪŋ/"
+      },
       "senses": [
         {
           "pos": "n",

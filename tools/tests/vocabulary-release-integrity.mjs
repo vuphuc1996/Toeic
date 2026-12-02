@@ -27,6 +27,9 @@ const batch028 = JSON.parse(await readFile(new URL('../../data/vocabulary/batch-
 const batch029 = JSON.parse(await readFile(new URL('../../data/vocabulary/batch-029.json', import.meta.url), 'utf8'));
 const batch031 = JSON.parse(await readFile(new URL('../../data/vocabulary/batch-031.json', import.meta.url), 'utf8'));
 const batch032 = JSON.parse(await readFile(new URL('../../data/vocabulary/batch-032.json', import.meta.url), 'utf8'));
+const batch033 = JSON.parse(await readFile(new URL('../../data/vocabulary/batch-033.json', import.meta.url), 'utf8'));
+const ipaApplication = JSON.parse(await readFile(new URL('../../patches/v2.95.95/batch-001-us-ipa-application.json', import.meta.url), 'utf8'));
+const ipaVerifiedPatch = JSON.parse(await readFile(new URL('../../patches/v2.95.90/batch-003-us-ipa-verified.json', import.meta.url), 'utf8'));
 const ipaPatch024 = JSON.parse(await readFile(new URL('../../patches/v2.95.18/batch-001-ipa.json', import.meta.url), 'utf8'));
 const relatedPatch021 = JSON.parse(await readFile(new URL('../../patches-related-terms/v2.95.14/related-terms-001.json', import.meta.url), 'utf8'));
 const relatedPatch022 = JSON.parse(await readFile(new URL('../../patches-related-terms/v2.95.15/related-terms-001.json', import.meta.url), 'utf8'));
@@ -42,10 +45,10 @@ assert.deepEqual(glossaryBatch027.records.map(entry => entry.term).sort(), ['act
 
 assert.match(manifest.version, /^\d+\.\d+\.\d+$/);
 assert.equal(manifest.version, JSON.parse(await readFile(new URL('../../data/manifest.json', import.meta.url), 'utf8')).version, 'release manifest matches current candidate');
-assert.equal(manifest.totalWords, 1354);
-assert.equal(manifest.previousReleaseTotalWords, 1314);
+assert.equal(manifest.totalWords, 1394);
+assert.equal(manifest.previousReleaseTotalWords, 1354);
 assert.equal(manifest.releaseAdditionIds.length, 40);
-assert.deepEqual(manifest.releaseAdditionIds, batch032.words.map(word => word.id), 'release delta IDs match Batch 032');
+assert.deepEqual(manifest.releaseAdditionIds, batch033.words.map(word => word.id), 'release delta IDs match Batch 033');
 assert.equal(manifest.letters.length, 26);
 let total = 0;
 const ids = new Set();
@@ -65,7 +68,32 @@ for (const entry of manifest.letters) {
   }
 }
 assert.equal(total, manifest.totalWords);
-assert.equal(ids.size, 1354);
+const expectedApplied = new Map(ipaVerifiedPatch.operations.map(op => [op.id, op.new]));
+assert.equal(ipaApplication.applicationStatus, 'applied_guarded');
+assert.equal(ipaApplication.baseDataVersion, '2.95.94');
+assert.equal(ipaApplication.targetDataVersion, '2.95.95');
+assert.equal(ipaApplication.count, 14);
+assert.deepEqual(ipaApplication.allowedPaths, ['/phonetic/us']);
+assert.equal(ipaApplication.operations.length, 14);
+assert.deepEqual(
+  ipaApplication.operations.map(op => op.id).sort(),
+  [...expectedApplied.keys()].sort(),
+  'guarded application must cover exactly the 14 source-verified Batch 031 IDs'
+);
+for (const op of ipaApplication.operations) {
+  assert.equal(op.path, '/phonetic/us');
+  assert.deepEqual(op.expect, { old: '' });
+  assert.equal(op.new, expectedApplied.get(op.id));
+  const canonical = baseWords.find(row => row.id === op.id);
+  assert.ok(canonical, `missing canonical IPA identity ${op.id}`);
+  assert.equal(canonical.word, op.identity?.word ?? ipaApplication.identityGuard.find(row => row.id === op.id)?.word);
+  assert.equal(canonical.phonetic?.us, op.new, `guarded US IPA value did not reach canonical shard: ${op.id}`);
+}
+assert.equal(batch033.words.length, 40);
+assert.equal(batch033.ipaSummary.populated, 40);
+assert.equal(batch033.ipaSummary.leftBlank, 0);
+
+assert.equal(ids.size, 1394);
 assert.equal(batch009.words.length, 34);
 assert.ok(batch009.words.every(word => ids.has(word.id)));
 assert.equal(batch010.words.length, 37);
@@ -88,7 +116,7 @@ assert.equal(batch029.ipaSummary.populated, 0);
 assert.equal(batch029.ipaSummary.leftBlank, 60);
 assert.ok(batch029.words.every(word => ids.has(word.id)));
 assert.equal(batch031.words.length, 33);
-assert.equal(batch031.ipaSummary.populated, 0);
+assert.equal(batch031.ipaSummary.populated, 0, 'historical Batch 031 draft remains a blank source snapshot');
 assert.equal(batch031.ipaSummary.leftBlank, 33);
 assert.ok(batch031.words.every(word => ids.has(word.id)));
 assert.equal(batch032.words.length, 40);

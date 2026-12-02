@@ -3554,7 +3554,9 @@
     {
       "id": "demurrage-n",
       "word": "demurrage",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/dɪˈmɝː.ɪdʒ/"
+      },
       "senses": [
         {
           "pos": "n",
