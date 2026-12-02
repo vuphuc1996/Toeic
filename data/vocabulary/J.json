@@ -471,6 +471,88 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "jeopardize-v",
+      "word": "jeopardize",
+      "phonetic": {
+        "us": "/ˈdʒep.ɚ.daɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "gây nguy hại; đe dọa đến",
+          "definition_en": "to put an agreement, project, or reputation at risk of harm or failure",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "LEGAL",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "jeopardize",
+        "vs_es": "jeopardizes",
+        "v2": "jeopardized",
+        "v3": "jeopardized",
+        "ving": "jeopardizing"
+      },
+      "examples": [
+        {
+          "en": "Repeated shipping delays could jeopardize our long-term partnership with the overseas retailer.",
+          "vi": "Việc giao hàng chậm trễ nhiều lần có thể gây nguy hại cho mối quan hệ đối tác dài hạn của chúng ta với nhà bán lẻ nước ngoài.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "jeopardize a deal",
+        "jeopardize safety",
+        "jeopardize a timeline"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "jointly-adv",
+      "word": "jointly",
+      "phonetic": {
+        "us": "/ˈdʒɔɪnt.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "cùng nhau; liên kết",
+          "definition_en": "together by two or more people, teams, or organizations sharing effort or responsibility",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MEETING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Both engineering firms jointly designed the solar roof installed at our logistics hub.",
+          "vi": "Cả hai công ty kỹ thuật đã cùng nhau thiết kế hệ thống mái năng lượng mặt trời lắp đặt tại trung tâm hậu cần của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "jointly develop",
+        "jointly manage",
+        "jointly hosted by"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

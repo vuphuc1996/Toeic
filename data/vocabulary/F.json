@@ -1869,6 +1869,170 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "finalize-v",
+      "word": "finalize",
+      "phonetic": {
+        "us": "/ˈfaɪ.nəl.aɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "hoàn tất; chốt lại",
+          "definition_en": "to complete and agree on the final version or details of a plan or document",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "EVENT",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "finalize",
+        "vs_es": "finalizes",
+        "v2": "finalized",
+        "v3": "finalized",
+        "ving": "finalizing"
+      },
+      "examples": [
+        {
+          "en": "Organizers hope to finalize the conference speaker lineup before printing the brochures.",
+          "vi": "Ban tổ chức hy vọng sẽ chốt danh sách diễn giả hội nghị trước khi in ấn tài liệu giới thiệu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "finalize the schedule",
+        "finalize a contract",
+        "finalize travel arrangements"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "forfeit-v",
+      "word": "forfeit",
+      "phonetic": {
+        "us": "/ˈfɔːr.fɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bị mất quyền; mất tiền cọc",
+          "definition_en": "to lose the right to keep a deposit, privilege, or opportunity as a penalty for breaking a rule",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HOTEL",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "forfeit",
+        "vs_es": "forfeits",
+        "v2": "forfeited",
+        "v3": "forfeited",
+        "ving": "forfeiting"
+      },
+      "examples": [
+        {
+          "en": "Guests who cancel within twenty-four hours of check-in will forfeit their room deposit.",
+          "vi": "Khách hủy phòng trong vòng hai mươi bốn giờ trước khi nhận phòng sẽ bị mất khoản tiền đặt cọc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "forfeit a deposit",
+        "forfeit the right",
+        "forfeit a discount"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "fragile-adj",
+      "word": "fragile",
+      "phonetic": {
+        "us": "/ˈfrædʒ.əl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dễ vỡ; dễ hư hỏng",
+          "definition_en": "easily broken or damaged if dropped or handled carelessly",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "SHOPPING",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Packers wrapped each fragile ceramic vase in foam cushioning before sealing the export carton.",
+          "vi": "Nhân viên đóng gói đã bọc từng chiếc bình gốm dễ vỡ bằng lớp xốp đệm trước khi niêm phong thùng xuất khẩu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "fragile items",
+        "handle fragile goods",
+        "fragile label"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "formerly-adv",
+      "word": "formerly",
+      "phonetic": {
+        "us": "/ˈfɔːr.mɚ.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "trước đây; từng là",
+          "definition_en": "in the past, before a later change of role, name, or ownership",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "CAREER",
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Ms. Ortiz, who formerly directed European marketing, now oversees global partner relations.",
+          "vi": "Bà Ortiz, người trước đây từng điều hành tiếp thị tại châu Âu, hiện phụ trách quan hệ đối tác toàn cầu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "formerly known as",
+        "formerly employed at",
+        "formerly served as"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

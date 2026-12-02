@@ -3194,6 +3194,88 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "evacuate-v",
+      "word": "evacuate",
+      "phonetic": {
+        "us": "/ɪˈvæk.ju.eɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "sơ tán",
+          "definition_en": "to move people out of a dangerous building or area to a safer place",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "AIRPORT",
+        "HOTEL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "evacuate",
+        "vs_es": "evacuates",
+        "v2": "evacuated",
+        "v3": "evacuated",
+        "ving": "evacuating"
+      },
+      "examples": [
+        {
+          "en": "Alarms sounded at noon, prompting hotel guests and staff to evacuate calmly through the north exit.",
+          "vi": "Chuông báo động vang lên vào buổi trưa khiến khách lưu trú và nhân viên khách sạn bình tĩnh sơ tán qua lối thoát phía bắc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "evacuate the building",
+        "evacuate passengers safely",
+        "evacuate immediately"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "exclusively-adv",
+      "word": "exclusively",
+      "phonetic": {
+        "us": "/ɪksˈkluː.sɪv.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "độc quyền; dành riêng",
+          "definition_en": "only for one person, group, or purpose and not shared with others",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "SHOPPING",
+        "HOTEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The executive lounge on the top floor is reserved exclusively for loyalty program members.",
+          "vi": "Phòng chờ hạng thương gia ở tầng cao nhất được dành riêng cho hội viên chương trình khách hàng thân thiết.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "available exclusively to",
+        "sold exclusively online",
+        "reserved exclusively for"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

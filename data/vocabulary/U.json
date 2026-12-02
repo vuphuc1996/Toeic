@@ -943,6 +943,44 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "upcoming-adj",
+      "word": "upcoming",
+      "phonetic": {
+        "us": "/ˈʌpˌkʌm.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "sắp tới; sắp diễn ra",
+          "definition_en": "happening soon in the near future",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "MEETING",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Marketing staff prepared product samples to distribute at next week's upcoming trade exposition.",
+          "vi": "Nhân viên tiếp thị đã chuẩn bị các mẫu sản phẩm để phát tại triển lãm thương mại sắp tới vào tuần sau.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "upcoming event",
+        "upcoming trade show",
+        "upcoming deadline"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

@@ -1579,6 +1579,44 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "lucrative-adj",
+      "word": "lucrative",
+      "phonetic": {
+        "us": "/ˈluː.krə.t̬ɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "sinh lời cao; béo bở",
+          "definition_en": "producing a large amount of profit or financial return",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Securing a lucrative government maintenance contract stabilized the firm's earnings for three years.",
+          "vi": "Việc giành được hợp đồng bảo trì sinh lời cao của chính phủ đã giúp công ty ổn định thu nhập trong ba năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "lucrative contract",
+        "lucrative market",
+        "lucrative opportunity"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

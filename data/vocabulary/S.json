@@ -4406,6 +4406,296 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "scrutinize-v",
+      "word": "scrutinize",
+      "phonetic": {
+        "us": "/ˈskruː.t̬ən.aɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xem xét kỹ lưỡng; thẩm tra",
+          "definition_en": "to examine a document, figure, or proposal very carefully for errors or details",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "QUALITY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "scrutinize",
+        "vs_es": "scrutinizes",
+        "v2": "scrutinized",
+        "v3": "scrutinized",
+        "ving": "scrutinizing"
+      },
+      "examples": [
+        {
+          "en": "External auditors will scrutinize every quarterly tax filing before issuing their formal report.",
+          "vi": "Kiểm toán viên độc lập sẽ thẩm tra kỹ lưỡng từng hồ sơ khai thuế quý trước khi phát hành báo cáo chính thức.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "scrutinize financial records",
+        "scrutinize contract terms",
+        "scrutinize a proposal"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "solicit-v",
+      "word": "solicit",
+      "phonetic": {
+        "us": "/səˈlɪs.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "kêu gọi; thu thập ý kiến",
+          "definition_en": "to ask people or organizations for feedback, bids, funding, or support",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "CUSTOMER",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "solicit",
+        "vs_es": "solicits",
+        "v2": "solicited",
+        "v3": "solicited",
+        "ving": "soliciting"
+      },
+      "examples": [
+        {
+          "en": "After the workshop, the training team sent a brief survey to solicit participant feedback.",
+          "vi": "Sau hội thảo, nhóm đào tạo đã gửi một khảo sát ngắn để thu thập ý kiến phản hồi của người tham dự.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "solicit feedback",
+        "solicit vendor bids",
+        "solicit customer opinions"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "streamline-v",
+      "word": "streamline",
+      "phonetic": {
+        "us": "/ˈstriːm.laɪn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tinh giản; hợp lý hóa quy trình",
+          "definition_en": "to make an organization, system, or process simpler, faster, and more efficient",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TECHNOLOGY",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "streamline",
+        "vs_es": "streamlines",
+        "v2": "streamlined",
+        "v3": "streamlined",
+        "ving": "streamlining"
+      },
+      "examples": [
+        {
+          "en": "Installing barcode scanners helped the distribution warehouse streamline its daily parcel sorting.",
+          "vi": "Việc lắp đặt máy quét mã vạch đã giúp kho phân phối tinh giản quy trình phân loại bưu kiện hằng ngày.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "streamline operations",
+        "streamline the approval process",
+        "streamline workflow"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "subsidize-v",
+      "word": "subsidize",
+      "phonetic": {
+        "us": "/ˈsʌb.sə.daɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trợ cấp; hỗ trợ chi phí",
+          "definition_en": "to pay part of the cost of something so that the price stays lower for users or employees",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "subsidize",
+        "vs_es": "subsidizes",
+        "v2": "subsidized",
+        "v3": "subsidized",
+        "ving": "subsidizing"
+      },
+      "examples": [
+        {
+          "en": "The employer agreed to subsidize monthly rail passes for staff commuting from neighboring towns.",
+          "vi": "Người sử dụng lao động đã đồng ý trợ cấp vé tàu tháng cho nhân viên đi làm từ các thị trấn lân cận.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "subsidize commuting costs",
+        "subsidize employee meals",
+        "subsidize training programs"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "spacious-adj",
+      "word": "spacious",
+      "phonetic": {
+        "us": "/ˈspeɪ.ʃəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "rộng rãi; thoáng đãng",
+          "definition_en": "large and having plenty of room to move around comfortably",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "HOTEL",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The renovated convention hall features spacious breakout rooms suitable for parallel workshops.",
+          "vi": "Trung tâm hội nghị mới cải tạo có các phòng thảo luận nhóm rộng rãi phù hợp cho các chuyên đề song song.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "spacious office",
+        "spacious conference room",
+        "spacious lobby"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "stringent-adj",
+      "word": "stringent",
+      "phonetic": {
+        "us": "/ˈstrɪn.dʒənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nghiêm ngặt; khắt khe",
+          "definition_en": "very strict, precise, and strictly enforced regarding standards or regulations",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "QUALITY",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Lenders enforce stringent credit checks before approving commercial loans for newly founded firms.",
+          "vi": "Các tổ chức cho vay áp dụng kiểm tra tín dụng nghiêm ngặt trước khi phê duyệt khoản vay thương mại cho doanh nghiệp mới thành lập.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "stringent regulations",
+        "stringent quality standards",
+        "stringent requirements"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "separately-adv",
+      "word": "separately",
+      "phonetic": {
+        "us": "/ˈsep.ɚ.ət.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "riêng rẽ; tách biệt",
+          "definition_en": "individually or apart from others rather than together in one group or package",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "HOTEL",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Replacement printer cables are sold separately and are not packed inside the starter box.",
+          "vi": "Dây cáp máy in thay thế được bán riêng rẽ và không đóng gói bên trong hộp bộ khởi đầu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sold separately",
+        "shipped separately",
+        "billed separately"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

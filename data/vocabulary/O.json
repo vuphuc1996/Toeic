@@ -1811,6 +1811,44 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "obsolete-adj",
+      "word": "obsolete",
+      "phonetic": {
+        "us": "/ˌɑːb.səˈliːt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "lỗi thời; không còn sử dụng",
+          "definition_en": "no longer used or needed because newer and more effective technology has replaced it",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "FACILITY",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Cloud accounting tools rendered paper ledger books obsolete across all regional offices.",
+          "vi": "Các công cụ kế toán đám mây đã khiến sổ cái giấy trở nên lỗi thời tại tất cả văn phòng khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "obsolete equipment",
+        "become obsolete",
+        "replace obsolete systems"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

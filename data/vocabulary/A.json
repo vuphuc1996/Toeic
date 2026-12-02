@@ -6046,6 +6046,164 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "adhere-v",
+      "word": "adhere",
+      "phonetic": {
+        "us": "/ədˈhɪr/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tuân thủ; bám sát",
+          "definition_en": "to follow a rule, standard, or agreement carefully and consistently",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "QUALITY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "adhere",
+        "vs_es": "adheres",
+        "v2": "adhered",
+        "v3": "adhered",
+        "ving": "adhering"
+      },
+      "examples": [
+        {
+          "en": "Every contractor on the construction site must strictly adhere to our updated safety rules.",
+          "vi": "Mọi nhà thầu tại công trường phải tuân thủ nghiêm ngặt các quy định an toàn mới cập nhật của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "adhere to regulations",
+        "adhere strictly to standards",
+        "adhere to a schedule"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "affordable-adj",
+      "word": "affordable",
+      "phonetic": {
+        "us": "/əˈfɔːr.də.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "giá cả phải chăng; hợp túi tiền",
+          "definition_en": "reasonably priced so that most customers or businesses can pay for it",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "SHOPPING",
+        "HOTEL",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Business travelers appreciate finding affordable lodging within walking distance of the downtown station.",
+          "vi": "Người đi công tác đánh giá cao việc tìm được chỗ lưu trú giá phải chăng chỉ cách ga trung tâm một quãng đi bộ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "affordable pricing",
+        "affordable rates",
+        "affordable housing"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "accordingly-adv",
+      "word": "accordingly",
+      "phonetic": {
+        "us": "/əˈkɔːr.dɪŋ.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "tương ứng; cho phù hợp",
+          "definition_en": "in a way that matches or responds appropriately to a particular situation or instruction",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Client demand shifted toward digital subscriptions, so our budget was adjusted accordingly.",
+          "vi": "Nhu cầu khách hàng chuyển sang gói đăng ký số nên ngân sách của chúng tôi đã được điều chỉnh cho phù hợp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "plan accordingly",
+        "adjust budgets accordingly",
+        "act accordingly"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "adversely-adv",
+      "word": "adversely",
+      "phonetic": {
+        "us": "/ædˈvɝːs.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "bất lợi; theo hướng tiêu cực",
+          "definition_en": "in a way that harms, weakens, or creates an unfavorable result",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "WEATHER",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Severe winter storms adversely affected regional freight deliveries throughout February.",
+          "vi": "Các cơn bão mùa đông khắc nghiệt đã ảnh hưởng bất lợi đến hoạt động giao nhận hàng hóa khu vực suốt tháng Hai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "adversely affect sales",
+        "adversely impact operations",
+        "be adversely affected"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

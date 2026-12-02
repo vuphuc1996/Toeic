@@ -1980,6 +1980,82 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "tentative-adj",
+      "word": "tentative",
+      "phonetic": {
+        "us": "/ˈten.t̬ə.t̬ɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tạm thời; dự kiến",
+          "definition_en": "planned or agreed provisionally and still subject to later confirmation or change",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "TRAVEL",
+        "EVENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please review the tentative itinerary and let the coordinator know if your flight times change.",
+          "vi": "Vui lòng xem qua lịch trình dự kiến và báo cho điều phối viên biết nếu giờ bay của bạn thay đổi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "tentative schedule",
+        "tentative agreement",
+        "tentative date"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "timely-adj",
+      "word": "timely",
+      "phonetic": {
+        "us": "/ˈtaɪm.li/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "kịp thời; đúng lúc",
+          "definition_en": "happening or arriving at the most useful or appropriate moment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "CUSTOMER",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Suppliers promised timely deliveries of raw materials ahead of the peak manufacturing quarter.",
+          "vi": "Các nhà cung cấp cam kết giao nguyên vật liệu kịp thời trước quý sản xuất cao điểm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "timely delivery",
+        "in a timely manner",
+        "timely response"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

@@ -7510,6 +7510,164 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "curtail-v",
+      "word": "curtail",
+      "phonetic": {
+        "us": "/kɚˈteɪl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cắt giảm; hạn chế",
+          "definition_en": "to reduce or limit spending, operations, or an activity earlier than planned",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "curtail",
+        "vs_es": "curtails",
+        "v2": "curtailed",
+        "v3": "curtailed",
+        "ving": "curtailing"
+      },
+      "examples": [
+        {
+          "en": "Management decided to curtail nonessential travel expenses until quarterly revenue improves.",
+          "vi": "Ban giám đốc quyết định cắt giảm chi phí đi công tác không thiết yếu cho đến khi doanh thu quý cải thiện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "curtail operating costs",
+        "curtail business travel",
+        "curtail production"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "compatible-adj",
+      "word": "compatible",
+      "phonetic": {
+        "us": "/kəmˈpæt̬.ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tương thích; phù hợp với nhau",
+          "definition_en": "able to work or exist together smoothly without conflict or modification",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "PURCHASING",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Before ordering replacement monitors, confirm they remain compatible with existing office docking stations.",
+          "vi": "Trước khi đặt mua màn hình thay thế, hãy xác nhận chúng vẫn tương thích với các bộ kết nối văn phòng hiện có.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "compatible software",
+        "fully compatible with",
+        "hardware compatible"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "competent-adj",
+      "word": "competent",
+      "phonetic": {
+        "us": "/ˈkɑːm.pə.t̬ənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "có năng lực; thành thạo",
+          "definition_en": "having the necessary skill, knowledge, and experience to do a job well",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Hiring competent bilingual technicians reduced customer wait times across our regional service desk.",
+          "vi": "Việc tuyển dụng các kỹ thuật viên song ngữ có năng lực đã rút ngắn thời gian chờ của khách hàng tại quầy hỗ trợ khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "competent staff",
+        "highly competent manager",
+        "competent in handling"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "concise-adj",
+      "word": "concise",
+      "phonetic": {
+        "us": "/kənˈsaɪs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ngắn gọn; súc tích",
+          "definition_en": "giving clear and complete information in very few words without unnecessary detail",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "MEETING",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Executives requested a concise one-page summary rather than the full forty-page appendix.",
+          "vi": "Các giám đốc điều hành yêu cầu một bản tóm tắt một trang súc tích thay vì toàn bộ phụ lục bốn mươi trang.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "concise summary",
+        "concise report",
+        "clear and concise"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

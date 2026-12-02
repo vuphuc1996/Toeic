@@ -1,0 +1,2220 @@
+{
+  "schemaVersion": 1,
+  "batch": "033",
+  "version": "2.95.94",
+  "focus": "Balanced TOEIC Listening & Reading non-noun expansion (verbs, adjectives, adverbs) across high-utility workplace, travel, hotel, customer, legal, finance, shipping, and meeting contexts with Cambridge-verified US IPA",
+  "count": 40,
+  "editorialStatus": "source-verified expansion batch (v2.95.94); all 40 records carry Cambridge-verified US IPA; definitions, collocations, examples, and Vietnamese meanings checked; CEFR levels remain editorial estimates by sense",
+  "sourcePolicy": "Every Batch 033 headword, part of speech, sense meaning, and US IPA transcription was checked against Cambridge Dictionary (dictionary.cambridge.org) English and US pronunciation entries and recorded in sourceEvidence and docs/reports/VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md. Zero UK IPA and zero unverified/inferred IPA were included. No Word Family links or related-term references were added to preserve existing historical graph invariants.",
+  "sources": [
+    "Cambridge Dictionary — English Dictionary (https://dictionary.cambridge.org/dictionary/english/)",
+    "Cambridge Dictionary — US Pronunciation Pages (https://dictionary.cambridge.org/pronunciation/english/)",
+    "docs/reports/VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md"
+  ],
+  "posSummary": {
+    "v": 17,
+    "adj": 15,
+    "adv": 8
+  },
+  "ipaSummary": {
+    "populated": 40,
+    "leftBlank": 0,
+    "sourceVerifiedWords": [
+      "adhere",
+      "curtail",
+      "defer",
+      "disseminate",
+      "evacuate",
+      "finalize",
+      "forfeit",
+      "itemize",
+      "jeopardize",
+      "prohibit",
+      "rectify",
+      "retrieve",
+      "revoke",
+      "scrutinize",
+      "solicit",
+      "streamline",
+      "subsidize",
+      "affordable",
+      "compatible",
+      "competent",
+      "concise",
+      "fragile",
+      "hazardous",
+      "lucrative",
+      "negligible",
+      "obsolete",
+      "punctual",
+      "spacious",
+      "stringent",
+      "tentative",
+      "timely",
+      "upcoming",
+      "accordingly",
+      "adversely",
+      "exclusively",
+      "formerly",
+      "immediately",
+      "jointly",
+      "periodically",
+      "separately"
+    ],
+    "blankWords": []
+  },
+  "reciprocalLinksSummary": {
+    "addedReciprocalLinks": 0,
+    "modifiedExistingRecords": 0,
+    "note": "All 40 Batch 033 records keep word_family: [] and empty synonyms/antonyms arrays; no existing canonical records were altered."
+  },
+  "cefrDelta": {
+    "A1": 0,
+    "A2": 2,
+    "B1": 11,
+    "B2": 21,
+    "C1": 6
+  },
+  "previousLetterCounts": {
+    "A": 147,
+    "C": 187,
+    "D": 87,
+    "E": 78,
+    "F": 48,
+    "H": 17,
+    "I": 66,
+    "J": 12,
+    "L": 41,
+    "N": 18,
+    "O": 44,
+    "P": 112,
+    "R": 109,
+    "S": 110,
+    "T": 49,
+    "U": 21
+  },
+  "previousLetterGitBlobSha1": {
+    "A": "45c484718f3335a8271270cbee262104d071d0a0",
+    "C": "42146bb73f39d50611867a9690f985ff0a1cf6ce",
+    "D": "483354c5d11506933a5766c6b9fa9419f7e18eae",
+    "E": "c1881ee9db3cc1a9039db5f70df6921d8221ba10",
+    "F": "fc2cb88807f90bf1299c337b97fefb4a96768a01",
+    "H": "af1a0b8271aec3a6d1c136a6705b830324ca382b",
+    "I": "16dae53d48fe66a8a287aadf4fb848f94a2cb5e5",
+    "J": "75c0424882759fa8576874f2f77ae4ad2304f259",
+    "L": "98f5bfee69947997e556e7650f4a33302ce24e0e",
+    "N": "9157452a0ca7efcf1a1b10477e7ed5f51b9ab493",
+    "O": "aaec5af2720d34e26cee16c536a92b6f7a758ac7",
+    "P": "8e4c43dd598fd19e0f673c064b42f38ceb178180",
+    "R": "75183d00ba341074a44471494703e72131726b32",
+    "S": "cff2448019299f59c92166378305e420df47274b",
+    "T": "9d64f2963e711c952916889121157246376b03bd",
+    "U": "b10abc2498c0ccfdd66ed07820c6a39676165e60"
+  },
+  "sourceEvidence": [
+    {
+      "id": "adhere-v",
+      "word": "adhere",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ədˈhɪr/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/adhere",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/adhere",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "curtail-v",
+      "word": "curtail",
+      "pos": "v",
+      "phonetic": {
+        "us": "/kɚˈteɪl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/curtail",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/curtail",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "defer-v",
+      "word": "defer",
+      "pos": "v",
+      "phonetic": {
+        "us": "/dɪˈfɝː/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/defer",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/defer",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "disseminate-v",
+      "word": "disseminate",
+      "pos": "v",
+      "phonetic": {
+        "us": "/dɪˈsem.ə.neɪt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/disseminate",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/disseminate",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "evacuate-v",
+      "word": "evacuate",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ɪˈvæk.ju.eɪt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/evacuate",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/evacuate",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "finalize-v",
+      "word": "finalize",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈfaɪ.nəl.aɪz/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/finalize",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/finalize",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "forfeit-v",
+      "word": "forfeit",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈfɔːr.fɪt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/forfeit",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/forfeit",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "itemize-v",
+      "word": "itemize",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈaɪ.t̬ə.maɪz/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/itemize",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/itemize",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "jeopardize-v",
+      "word": "jeopardize",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈdʒep.ɚ.daɪz/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/jeopardize",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/jeopardize",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "prohibit-v",
+      "word": "prohibit",
+      "pos": "v",
+      "phonetic": {
+        "us": "/proʊˈhɪb.ɪt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/prohibit",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/prohibit",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "rectify-v",
+      "word": "rectify",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈrek.tə.faɪ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/rectify",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/rectify",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "retrieve-v",
+      "word": "retrieve",
+      "pos": "v",
+      "phonetic": {
+        "us": "/rɪˈtriːv/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/retrieve",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/retrieve",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "revoke-v",
+      "word": "revoke",
+      "pos": "v",
+      "phonetic": {
+        "us": "/rɪˈvoʊk/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/revoke",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/revoke",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "scrutinize-v",
+      "word": "scrutinize",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈskruː.t̬ən.aɪz/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/scrutinize",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/scrutinize",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "solicit-v",
+      "word": "solicit",
+      "pos": "v",
+      "phonetic": {
+        "us": "/səˈlɪs.ɪt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/solicit",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/solicit",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "streamline-v",
+      "word": "streamline",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈstriːm.laɪn/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/streamline",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/streamline",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "subsidize-v",
+      "word": "subsidize",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈsʌb.sə.daɪz/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/subsidize",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/subsidize",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "affordable-adj",
+      "word": "affordable",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/əˈfɔːr.də.bəl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/affordable",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/affordable",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "compatible-adj",
+      "word": "compatible",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/kəmˈpæt̬.ə.bəl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/compatible",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/compatible",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "competent-adj",
+      "word": "competent",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈkɑːm.pə.t̬ənt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/competent",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/competent",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "concise-adj",
+      "word": "concise",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/kənˈsaɪs/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/concise",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/concise",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "fragile-adj",
+      "word": "fragile",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈfrædʒ.əl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/fragile",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/fragile",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "hazardous-adj",
+      "word": "hazardous",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈhæz.ɚ.dəs/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/hazardous",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/hazardous",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "lucrative-adj",
+      "word": "lucrative",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈluː.krə.t̬ɪv/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/lucrative",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/lucrative",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "negligible-adj",
+      "word": "negligible",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈneɡ.lə.dʒə.bəl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/negligible",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/negligible",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "obsolete-adj",
+      "word": "obsolete",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˌɑːb.səˈliːt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/obsolete",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/obsolete",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "punctual-adj",
+      "word": "punctual",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈpʌŋk.tʃu.əl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/punctual",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/punctual",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "spacious-adj",
+      "word": "spacious",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈspeɪ.ʃəs/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/spacious",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/spacious",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "stringent-adj",
+      "word": "stringent",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈstrɪn.dʒənt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/stringent",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/stringent",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "tentative-adj",
+      "word": "tentative",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈten.t̬ə.t̬ɪv/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/tentative",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/tentative",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "timely-adj",
+      "word": "timely",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈtaɪm.li/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/timely",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/timely",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "upcoming-adj",
+      "word": "upcoming",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈʌpˌkʌm.ɪŋ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/upcoming",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/upcoming",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "accordingly-adv",
+      "word": "accordingly",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/əˈkɔːr.dɪŋ.li/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/accordingly",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/accordingly",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "adversely-adv",
+      "word": "adversely",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/ædˈvɝːs.li/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/adversely",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/adversely",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "exclusively-adv",
+      "word": "exclusively",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/ɪksˈkluː.sɪv.li/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/exclusively",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/exclusively",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "formerly-adv",
+      "word": "formerly",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/ˈfɔːr.mɚ.li/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/formerly",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/formerly",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "immediately-adv",
+      "word": "immediately",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/ɪˈmiː.di.ət.li/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/immediately",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/immediately",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "jointly-adv",
+      "word": "jointly",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/ˈdʒɔɪnt.li/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/jointly",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/jointly",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "periodically-adv",
+      "word": "periodically",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/ˌpɪr.iˈɑː.dɪ.kəl.i/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/periodically",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/periodically",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    },
+    {
+      "id": "separately-adv",
+      "word": "separately",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/ˈsep.ɚ.ət.li/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/separately",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/separately",
+      "verificationStatus": "source_verified_us_ipa_v2.95.94"
+    }
+  ],
+  "words": [
+    {
+      "id": "adhere-v",
+      "word": "adhere",
+      "phonetic": {
+        "us": "/ədˈhɪr/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tuân thủ; bám sát",
+          "definition_en": "to follow a rule, standard, or agreement carefully and consistently",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "QUALITY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "adhere",
+        "vs_es": "adheres",
+        "v2": "adhered",
+        "v3": "adhered",
+        "ving": "adhering"
+      },
+      "examples": [
+        {
+          "en": "Every contractor on the construction site must strictly adhere to our updated safety rules.",
+          "vi": "Mọi nhà thầu tại công trường phải tuân thủ nghiêm ngặt các quy định an toàn mới cập nhật của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "adhere to regulations",
+        "adhere strictly to standards",
+        "adhere to a schedule"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "curtail-v",
+      "word": "curtail",
+      "phonetic": {
+        "us": "/kɚˈteɪl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cắt giảm; hạn chế",
+          "definition_en": "to reduce or limit spending, operations, or an activity earlier than planned",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "curtail",
+        "vs_es": "curtails",
+        "v2": "curtailed",
+        "v3": "curtailed",
+        "ving": "curtailing"
+      },
+      "examples": [
+        {
+          "en": "Management decided to curtail nonessential travel expenses until quarterly revenue improves.",
+          "vi": "Ban giám đốc quyết định cắt giảm chi phí đi công tác không thiết yếu cho đến khi doanh thu quý cải thiện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "curtail operating costs",
+        "curtail business travel",
+        "curtail production"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "defer-v",
+      "word": "defer",
+      "phonetic": {
+        "us": "/dɪˈfɝː/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trì hoãn; hoãn lại",
+          "definition_en": "to delay a decision, payment, or action until a later time",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "MEETING",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "defer",
+        "vs_es": "defers",
+        "v2": "deferred",
+        "v3": "deferred",
+        "ving": "deferring"
+      },
+      "examples": [
+        {
+          "en": "Board members voted to defer the expansion proposal until next month's budget review.",
+          "vi": "Các thành viên hội đồng quản trị đã bỏ phiếu hoãn đề xuất mở rộng đến buổi rà soát ngân sách tháng tới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "defer payment",
+        "defer a decision",
+        "defer the launch"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "disseminate-v",
+      "word": "disseminate",
+      "phonetic": {
+        "us": "/dɪˈsem.ə.neɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phổ biến; truyền đạt rộng rãi",
+          "definition_en": "to spread information, guidelines, or news widely to many people",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "MARKETING",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "disseminate",
+        "vs_es": "disseminates",
+        "v2": "disseminated",
+        "v3": "disseminated",
+        "ving": "disseminating"
+      },
+      "examples": [
+        {
+          "en": "Human resources will disseminate the revised handbook to regional branches via email.",
+          "vi": "Phòng nhân sự sẽ phổ biến cuốn sổ tay sửa đổi đến các chi nhánh khu vực qua thư điện tử.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "disseminate information",
+        "disseminate guidelines",
+        "disseminate findings"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "evacuate-v",
+      "word": "evacuate",
+      "phonetic": {
+        "us": "/ɪˈvæk.ju.eɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "sơ tán",
+          "definition_en": "to move people out of a dangerous building or area to a safer place",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "AIRPORT",
+        "HOTEL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "evacuate",
+        "vs_es": "evacuates",
+        "v2": "evacuated",
+        "v3": "evacuated",
+        "ving": "evacuating"
+      },
+      "examples": [
+        {
+          "en": "Alarms sounded at noon, prompting hotel guests and staff to evacuate calmly through the north exit.",
+          "vi": "Chuông báo động vang lên vào buổi trưa khiến khách lưu trú và nhân viên khách sạn bình tĩnh sơ tán qua lối thoát phía bắc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "evacuate the building",
+        "evacuate passengers safely",
+        "evacuate immediately"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "finalize-v",
+      "word": "finalize",
+      "phonetic": {
+        "us": "/ˈfaɪ.nəl.aɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "hoàn tất; chốt lại",
+          "definition_en": "to complete and agree on the final version or details of a plan or document",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "EVENT",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "finalize",
+        "vs_es": "finalizes",
+        "v2": "finalized",
+        "v3": "finalized",
+        "ving": "finalizing"
+      },
+      "examples": [
+        {
+          "en": "Organizers hope to finalize the conference speaker lineup before printing the brochures.",
+          "vi": "Ban tổ chức hy vọng sẽ chốt danh sách diễn giả hội nghị trước khi in ấn tài liệu giới thiệu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "finalize the schedule",
+        "finalize a contract",
+        "finalize travel arrangements"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "forfeit-v",
+      "word": "forfeit",
+      "phonetic": {
+        "us": "/ˈfɔːr.fɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bị mất quyền; mất tiền cọc",
+          "definition_en": "to lose the right to keep a deposit, privilege, or opportunity as a penalty for breaking a rule",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HOTEL",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "forfeit",
+        "vs_es": "forfeits",
+        "v2": "forfeited",
+        "v3": "forfeited",
+        "ving": "forfeiting"
+      },
+      "examples": [
+        {
+          "en": "Guests who cancel within twenty-four hours of check-in will forfeit their room deposit.",
+          "vi": "Khách hủy phòng trong vòng hai mươi bốn giờ trước khi nhận phòng sẽ bị mất khoản tiền đặt cọc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "forfeit a deposit",
+        "forfeit the right",
+        "forfeit a discount"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "itemize-v",
+      "word": "itemize",
+      "phonetic": {
+        "us": "/ˈaɪ.t̬ə.maɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "liệt kê từng khoản; kê chi tiết",
+          "definition_en": "to list every individual expense, charge, or item separately on a bill or statement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HOTEL",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "itemize",
+        "vs_es": "itemizes",
+        "v2": "itemized",
+        "v3": "itemized",
+        "ving": "itemizing"
+      },
+      "examples": [
+        {
+          "en": "Accounting asks employees to itemize meals and transportation separately on reimbursement claims.",
+          "vi": "Bộ phận kế toán yêu cầu nhân viên kê chi tiết tiền ăn và đi lại riêng biệt trong phiếu đề nghị hoàn chi phí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "itemize expenses",
+        "itemize a receipt",
+        "itemize deductions"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "jeopardize-v",
+      "word": "jeopardize",
+      "phonetic": {
+        "us": "/ˈdʒep.ɚ.daɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "gây nguy hại; đe dọa đến",
+          "definition_en": "to put an agreement, project, or reputation at risk of harm or failure",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "LEGAL",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "jeopardize",
+        "vs_es": "jeopardizes",
+        "v2": "jeopardized",
+        "v3": "jeopardized",
+        "ving": "jeopardizing"
+      },
+      "examples": [
+        {
+          "en": "Repeated shipping delays could jeopardize our long-term partnership with the overseas retailer.",
+          "vi": "Việc giao hàng chậm trễ nhiều lần có thể gây nguy hại cho mối quan hệ đối tác dài hạn của chúng ta với nhà bán lẻ nước ngoài.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "jeopardize a deal",
+        "jeopardize safety",
+        "jeopardize a timeline"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "prohibit-v",
+      "word": "prohibit",
+      "phonetic": {
+        "us": "/proʊˈhɪb.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nghiêm cấm; cấm",
+          "definition_en": "to officially forbid an action or item by law, policy, or rule",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "FACILITY",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "prohibit",
+        "vs_es": "prohibits",
+        "v2": "prohibited",
+        "v3": "prohibited",
+        "ving": "prohibiting"
+      },
+      "examples": [
+        {
+          "en": "Airport security rules strictly prohibit carrying liquids above one hundred milliliters in hand luggage.",
+          "vi": "Quy định an ninh sân bay nghiêm cấm mang chất lỏng vượt quá một trăm mililít trong hành lý xách tay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prohibit smoking",
+        "prohibit unauthorized access",
+        "strictly prohibit"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "rectify-v",
+      "word": "rectify",
+      "phonetic": {
+        "us": "/ˈrek.tə.faɪ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "khắc phục; sửa chữa sai sót",
+          "definition_en": "to correct a mistake, billing error, or unsatisfactory situation",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "QUALITY",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "rectify",
+        "vs_es": "rectifies",
+        "v2": "rectified",
+        "v3": "rectified",
+        "ving": "rectifying"
+      },
+      "examples": [
+        {
+          "en": "Customer support acted swiftly to rectify the duplicate charge on the client's monthly invoice.",
+          "vi": "Bộ phận hỗ trợ khách hàng đã nhanh chóng xử lý để khắc phục khoản thu trùng trên hóa đơn hằng tháng của khách.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "rectify an error",
+        "rectify a billing issue",
+        "rectify the problem"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "retrieve-v",
+      "word": "retrieve",
+      "phonetic": {
+        "us": "/rɪˈtriːv/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "lấy lại; truy xuất",
+          "definition_en": "to find and bring back stored files, baggage, or items from a place or system",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "AIRPORT",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "retrieve",
+        "vs_es": "retrieves",
+        "v2": "retrieved",
+        "v3": "retrieved",
+        "ving": "retrieving"
+      },
+      "examples": [
+        {
+          "en": "Technicians were able to retrieve all archived client records from the backup server overnight.",
+          "vi": "Các kỹ thuật viên đã có thể truy xuất toàn bộ hồ sơ khách hàng lưu trữ từ máy chủ dự phòng qua đêm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "retrieve stored data",
+        "retrieve checked luggage",
+        "retrieve archived files"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "revoke-v",
+      "word": "revoke",
+      "phonetic": {
+        "us": "/rɪˈvoʊk/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thu hồi; hủy bỏ hiệu lực",
+          "definition_en": "to officially cancel a license, permit, privilege, or access right",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "revoke",
+        "vs_es": "revokes",
+        "v2": "revoked",
+        "v3": "revoked",
+        "ving": "revoking"
+      },
+      "examples": [
+        {
+          "en": "Security staff revoke building keycards as soon as a temporary badge expires.",
+          "vi": "Nhân viên an ninh thu hồi thẻ ra vào tòa nhà ngay khi thẻ tạm hết hiệu lực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "revoke access",
+        "revoke a license",
+        "revoke a permit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "scrutinize-v",
+      "word": "scrutinize",
+      "phonetic": {
+        "us": "/ˈskruː.t̬ən.aɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xem xét kỹ lưỡng; thẩm tra",
+          "definition_en": "to examine a document, figure, or proposal very carefully for errors or details",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "QUALITY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "scrutinize",
+        "vs_es": "scrutinizes",
+        "v2": "scrutinized",
+        "v3": "scrutinized",
+        "ving": "scrutinizing"
+      },
+      "examples": [
+        {
+          "en": "External auditors will scrutinize every quarterly tax filing before issuing their formal report.",
+          "vi": "Kiểm toán viên độc lập sẽ thẩm tra kỹ lưỡng từng hồ sơ khai thuế quý trước khi phát hành báo cáo chính thức.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "scrutinize financial records",
+        "scrutinize contract terms",
+        "scrutinize a proposal"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "solicit-v",
+      "word": "solicit",
+      "phonetic": {
+        "us": "/səˈlɪs.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "kêu gọi; thu thập ý kiến",
+          "definition_en": "to ask people or organizations for feedback, bids, funding, or support",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "CUSTOMER",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "solicit",
+        "vs_es": "solicits",
+        "v2": "solicited",
+        "v3": "solicited",
+        "ving": "soliciting"
+      },
+      "examples": [
+        {
+          "en": "After the workshop, the training team sent a brief survey to solicit participant feedback.",
+          "vi": "Sau hội thảo, nhóm đào tạo đã gửi một khảo sát ngắn để thu thập ý kiến phản hồi của người tham dự.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "solicit feedback",
+        "solicit vendor bids",
+        "solicit customer opinions"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "streamline-v",
+      "word": "streamline",
+      "phonetic": {
+        "us": "/ˈstriːm.laɪn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tinh giản; hợp lý hóa quy trình",
+          "definition_en": "to make an organization, system, or process simpler, faster, and more efficient",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TECHNOLOGY",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "streamline",
+        "vs_es": "streamlines",
+        "v2": "streamlined",
+        "v3": "streamlined",
+        "ving": "streamlining"
+      },
+      "examples": [
+        {
+          "en": "Installing barcode scanners helped the distribution warehouse streamline its daily parcel sorting.",
+          "vi": "Việc lắp đặt máy quét mã vạch đã giúp kho phân phối tinh giản quy trình phân loại bưu kiện hằng ngày.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "streamline operations",
+        "streamline the approval process",
+        "streamline workflow"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "subsidize-v",
+      "word": "subsidize",
+      "phonetic": {
+        "us": "/ˈsʌb.sə.daɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trợ cấp; hỗ trợ chi phí",
+          "definition_en": "to pay part of the cost of something so that the price stays lower for users or employees",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "subsidize",
+        "vs_es": "subsidizes",
+        "v2": "subsidized",
+        "v3": "subsidized",
+        "ving": "subsidizing"
+      },
+      "examples": [
+        {
+          "en": "The employer agreed to subsidize monthly rail passes for staff commuting from neighboring towns.",
+          "vi": "Người sử dụng lao động đã đồng ý trợ cấp vé tàu tháng cho nhân viên đi làm từ các thị trấn lân cận.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "subsidize commuting costs",
+        "subsidize employee meals",
+        "subsidize training programs"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "affordable-adj",
+      "word": "affordable",
+      "phonetic": {
+        "us": "/əˈfɔːr.də.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "giá cả phải chăng; hợp túi tiền",
+          "definition_en": "reasonably priced so that most customers or businesses can pay for it",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "SHOPPING",
+        "HOTEL",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Business travelers appreciate finding affordable lodging within walking distance of the downtown station.",
+          "vi": "Người đi công tác đánh giá cao việc tìm được chỗ lưu trú giá phải chăng chỉ cách ga trung tâm một quãng đi bộ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "affordable pricing",
+        "affordable rates",
+        "affordable housing"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "compatible-adj",
+      "word": "compatible",
+      "phonetic": {
+        "us": "/kəmˈpæt̬.ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tương thích; phù hợp với nhau",
+          "definition_en": "able to work or exist together smoothly without conflict or modification",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "PURCHASING",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Before ordering replacement monitors, confirm they remain compatible with existing office docking stations.",
+          "vi": "Trước khi đặt mua màn hình thay thế, hãy xác nhận chúng vẫn tương thích với các bộ kết nối văn phòng hiện có.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "compatible software",
+        "fully compatible with",
+        "hardware compatible"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "competent-adj",
+      "word": "competent",
+      "phonetic": {
+        "us": "/ˈkɑːm.pə.t̬ənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "có năng lực; thành thạo",
+          "definition_en": "having the necessary skill, knowledge, and experience to do a job well",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Hiring competent bilingual technicians reduced customer wait times across our regional service desk.",
+          "vi": "Việc tuyển dụng các kỹ thuật viên song ngữ có năng lực đã rút ngắn thời gian chờ của khách hàng tại quầy hỗ trợ khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "competent staff",
+        "highly competent manager",
+        "competent in handling"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "concise-adj",
+      "word": "concise",
+      "phonetic": {
+        "us": "/kənˈsaɪs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ngắn gọn; súc tích",
+          "definition_en": "giving clear and complete information in very few words without unnecessary detail",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "MEETING",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Executives requested a concise one-page summary rather than the full forty-page appendix.",
+          "vi": "Các giám đốc điều hành yêu cầu một bản tóm tắt một trang súc tích thay vì toàn bộ phụ lục bốn mươi trang.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "concise summary",
+        "concise report",
+        "clear and concise"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "fragile-adj",
+      "word": "fragile",
+      "phonetic": {
+        "us": "/ˈfrædʒ.əl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dễ vỡ; dễ hư hỏng",
+          "definition_en": "easily broken or damaged if dropped or handled carelessly",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "SHOPPING",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Packers wrapped each fragile ceramic vase in foam cushioning before sealing the export carton.",
+          "vi": "Nhân viên đóng gói đã bọc từng chiếc bình gốm dễ vỡ bằng lớp xốp đệm trước khi niêm phong thùng xuất khẩu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "fragile items",
+        "handle fragile goods",
+        "fragile label"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "hazardous-adj",
+      "word": "hazardous",
+      "phonetic": {
+        "us": "/ˈhæz.ɚ.dəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nguy hiểm; độc hại",
+          "definition_en": "dangerous to human health, safety, or the surrounding environment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "ENVIRONMENT",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Workers transporting hazardous chemicals must wear protective gloves and follow containment checklists.",
+          "vi": "Nhân công vận chuyển hóa chất nguy hiểm phải đeo găng tay bảo hộ và tuân theo bảng kiểm soát an toàn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "hazardous materials",
+        "hazardous waste disposal",
+        "hazardous conditions"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "lucrative-adj",
+      "word": "lucrative",
+      "phonetic": {
+        "us": "/ˈluː.krə.t̬ɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "sinh lời cao; béo bở",
+          "definition_en": "producing a large amount of profit or financial return",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Securing a lucrative government maintenance contract stabilized the firm's earnings for three years.",
+          "vi": "Việc giành được hợp đồng bảo trì sinh lời cao của chính phủ đã giúp công ty ổn định thu nhập trong ba năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "lucrative contract",
+        "lucrative market",
+        "lucrative opportunity"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "negligible-adj",
+      "word": "negligible",
+      "phonetic": {
+        "us": "/ˈneɡ.lə.dʒə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "không đáng kể; quá nhỏ",
+          "definition_en": "so small or unimportant as to have almost no noticeable effect",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "QUALITY",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Replacing old lighting fixtures created only a negligible disruption while cutting electricity bills noticeably.",
+          "vi": "Việc thay thế các bộ đèn cũ chỉ gây gián đoạn không đáng kể trong khi giảm rõ rệt hóa đơn tiền điện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "negligible impact",
+        "negligible cost",
+        "negligible difference"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "obsolete-adj",
+      "word": "obsolete",
+      "phonetic": {
+        "us": "/ˌɑːb.səˈliːt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "lỗi thời; không còn sử dụng",
+          "definition_en": "no longer used or needed because newer and more effective technology has replaced it",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "FACILITY",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Cloud accounting tools rendered paper ledger books obsolete across all regional offices.",
+          "vi": "Các công cụ kế toán đám mây đã khiến sổ cái giấy trở nên lỗi thời tại tất cả văn phòng khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "obsolete equipment",
+        "become obsolete",
+        "replace obsolete systems"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "punctual-adj",
+      "word": "punctual",
+      "phonetic": {
+        "us": "/ˈpʌŋk.tʃu.əl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đúng giờ",
+          "definition_en": "arriving, happening, or completed at the exact scheduled time without being late",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "HR",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Airport shuttle drivers maintained a punctual twenty-minute schedule throughout the holiday weekend.",
+          "vi": "Các tài xế xe buýt trung chuyển sân bay đã duy trì lịch trình đúng giờ mỗi hai mươi phút suốt kỳ nghỉ cuối tuần.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "punctual arrival",
+        "punctual attendance",
+        "be punctual for meetings"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "spacious-adj",
+      "word": "spacious",
+      "phonetic": {
+        "us": "/ˈspeɪ.ʃəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "rộng rãi; thoáng đãng",
+          "definition_en": "large and having plenty of room to move around comfortably",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "HOTEL",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The renovated convention hall features spacious breakout rooms suitable for parallel workshops.",
+          "vi": "Trung tâm hội nghị mới cải tạo có các phòng thảo luận nhóm rộng rãi phù hợp cho các chuyên đề song song.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "spacious office",
+        "spacious conference room",
+        "spacious lobby"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "stringent-adj",
+      "word": "stringent",
+      "phonetic": {
+        "us": "/ˈstrɪn.dʒənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nghiêm ngặt; khắt khe",
+          "definition_en": "very strict, precise, and strictly enforced regarding standards or regulations",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "QUALITY",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Lenders enforce stringent credit checks before approving commercial loans for newly founded firms.",
+          "vi": "Các tổ chức cho vay áp dụng kiểm tra tín dụng nghiêm ngặt trước khi phê duyệt khoản vay thương mại cho doanh nghiệp mới thành lập.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "stringent regulations",
+        "stringent quality standards",
+        "stringent requirements"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "tentative-adj",
+      "word": "tentative",
+      "phonetic": {
+        "us": "/ˈten.t̬ə.t̬ɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tạm thời; dự kiến",
+          "definition_en": "planned or agreed provisionally and still subject to later confirmation or change",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "TRAVEL",
+        "EVENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please review the tentative itinerary and let the coordinator know if your flight times change.",
+          "vi": "Vui lòng xem qua lịch trình dự kiến và báo cho điều phối viên biết nếu giờ bay của bạn thay đổi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "tentative schedule",
+        "tentative agreement",
+        "tentative date"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "timely-adj",
+      "word": "timely",
+      "phonetic": {
+        "us": "/ˈtaɪm.li/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "kịp thời; đúng lúc",
+          "definition_en": "happening or arriving at the most useful or appropriate moment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "CUSTOMER",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Suppliers promised timely deliveries of raw materials ahead of the peak manufacturing quarter.",
+          "vi": "Các nhà cung cấp cam kết giao nguyên vật liệu kịp thời trước quý sản xuất cao điểm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "timely delivery",
+        "in a timely manner",
+        "timely response"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "upcoming-adj",
+      "word": "upcoming",
+      "phonetic": {
+        "us": "/ˈʌpˌkʌm.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "sắp tới; sắp diễn ra",
+          "definition_en": "happening soon in the near future",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "MEETING",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Marketing staff prepared product samples to distribute at next week's upcoming trade exposition.",
+          "vi": "Nhân viên tiếp thị đã chuẩn bị các mẫu sản phẩm để phát tại triển lãm thương mại sắp tới vào tuần sau.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "upcoming event",
+        "upcoming trade show",
+        "upcoming deadline"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "accordingly-adv",
+      "word": "accordingly",
+      "phonetic": {
+        "us": "/əˈkɔːr.dɪŋ.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "tương ứng; cho phù hợp",
+          "definition_en": "in a way that matches or responds appropriately to a particular situation or instruction",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Client demand shifted toward digital subscriptions, so our budget was adjusted accordingly.",
+          "vi": "Nhu cầu khách hàng chuyển sang gói đăng ký số nên ngân sách của chúng tôi đã được điều chỉnh cho phù hợp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "plan accordingly",
+        "adjust budgets accordingly",
+        "act accordingly"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "adversely-adv",
+      "word": "adversely",
+      "phonetic": {
+        "us": "/ædˈvɝːs.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "bất lợi; theo hướng tiêu cực",
+          "definition_en": "in a way that harms, weakens, or creates an unfavorable result",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "WEATHER",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Severe winter storms adversely affected regional freight deliveries throughout February.",
+          "vi": "Các cơn bão mùa đông khắc nghiệt đã ảnh hưởng bất lợi đến hoạt động giao nhận hàng hóa khu vực suốt tháng Hai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "adversely affect sales",
+        "adversely impact operations",
+        "be adversely affected"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "exclusively-adv",
+      "word": "exclusively",
+      "phonetic": {
+        "us": "/ɪksˈkluː.sɪv.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "độc quyền; dành riêng",
+          "definition_en": "only for one person, group, or purpose and not shared with others",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "SHOPPING",
+        "HOTEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The executive lounge on the top floor is reserved exclusively for loyalty program members.",
+          "vi": "Phòng chờ hạng thương gia ở tầng cao nhất được dành riêng cho hội viên chương trình khách hàng thân thiết.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "available exclusively to",
+        "sold exclusively online",
+        "reserved exclusively for"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "formerly-adv",
+      "word": "formerly",
+      "phonetic": {
+        "us": "/ˈfɔːr.mɚ.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "trước đây; từng là",
+          "definition_en": "in the past, before a later change of role, name, or ownership",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "CAREER",
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Ms. Ortiz, who formerly directed European marketing, now oversees global partner relations.",
+          "vi": "Bà Ortiz, người trước đây từng điều hành tiếp thị tại châu Âu, hiện phụ trách quan hệ đối tác toàn cầu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "formerly known as",
+        "formerly employed at",
+        "formerly served as"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "immediately-adv",
+      "word": "immediately",
+      "phonetic": {
+        "us": "/ɪˈmiː.di.ət.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "ngay lập tức",
+          "definition_en": "right away without any delay or waiting",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "CUSTOMER",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Visitors should notify reception immediately if a security badge is lost or damaged.",
+          "vi": "Khách đến thăm cần thông báo ngay lập tức cho quầy lễ tân nếu thẻ an ninh bị mất hoặc hư hỏng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "respond immediately",
+        "effective immediately",
+        "notify immediately"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "jointly-adv",
+      "word": "jointly",
+      "phonetic": {
+        "us": "/ˈdʒɔɪnt.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "cùng nhau; liên kết",
+          "definition_en": "together by two or more people, teams, or organizations sharing effort or responsibility",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MEETING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Both engineering firms jointly designed the solar roof installed at our logistics hub.",
+          "vi": "Cả hai công ty kỹ thuật đã cùng nhau thiết kế hệ thống mái năng lượng mặt trời lắp đặt tại trung tâm hậu cần của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "jointly develop",
+        "jointly manage",
+        "jointly hosted by"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "periodically-adv",
+      "word": "periodically",
+      "phonetic": {
+        "us": "/ˌpɪr.iˈɑː.dɪ.kəl.i/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "định kỳ; theo từng đợt",
+          "definition_en": "happening repeatedly at regular intervals over time",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "QUALITY",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Maintenance crews periodically inspect the elevator cables to guarantee passenger safety.",
+          "vi": "Đội bảo trì kiểm tra định kỳ hệ thống cáp thang máy để bảo đảm an toàn cho hành khách.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "inspect periodically",
+        "review periodically",
+        "update periodically"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "separately-adv",
+      "word": "separately",
+      "phonetic": {
+        "us": "/ˈsep.ɚ.ət.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "riêng rẽ; tách biệt",
+          "definition_en": "individually or apart from others rather than together in one group or package",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "HOTEL",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Replacement printer cables are sold separately and are not packed inside the starter box.",
+          "vi": "Dây cáp máy in thay thế được bán riêng rẽ và không đóng gói bên trong hộp bộ khởi đầu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sold separately",
+        "shipped separately",
+        "billed separately"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    }
+  ]
+}

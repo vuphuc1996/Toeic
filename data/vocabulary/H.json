@@ -688,6 +688,44 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "hazardous-adj",
+      "word": "hazardous",
+      "phonetic": {
+        "us": "/ˈhæz.ɚ.dəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nguy hiểm; độc hại",
+          "definition_en": "dangerous to human health, safety, or the surrounding environment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "ENVIRONMENT",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Workers transporting hazardous chemicals must wear protective gloves and follow containment checklists.",
+          "vi": "Nhân công vận chuyển hóa chất nguy hiểm phải đeo găng tay bảo hộ và tuân theo bảng kiểm soát an toàn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "hazardous materials",
+        "hazardous waste disposal",
+        "hazardous conditions"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

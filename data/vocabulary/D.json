@@ -3654,6 +3654,94 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "defer-v",
+      "word": "defer",
+      "phonetic": {
+        "us": "/dɪˈfɝː/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trì hoãn; hoãn lại",
+          "definition_en": "to delay a decision, payment, or action until a later time",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "MEETING",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "defer",
+        "vs_es": "defers",
+        "v2": "deferred",
+        "v3": "deferred",
+        "ving": "deferring"
+      },
+      "examples": [
+        {
+          "en": "Board members voted to defer the expansion proposal until next month's budget review.",
+          "vi": "Các thành viên hội đồng quản trị đã bỏ phiếu hoãn đề xuất mở rộng đến buổi rà soát ngân sách tháng tới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "defer payment",
+        "defer a decision",
+        "defer the launch"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "disseminate-v",
+      "word": "disseminate",
+      "phonetic": {
+        "us": "/dɪˈsem.ə.neɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phổ biến; truyền đạt rộng rãi",
+          "definition_en": "to spread information, guidelines, or news widely to many people",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "MARKETING",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "disseminate",
+        "vs_es": "disseminates",
+        "v2": "disseminated",
+        "v3": "disseminated",
+        "ving": "disseminating"
+      },
+      "examples": [
+        {
+          "en": "Human resources will disseminate the revised handbook to regional branches via email.",
+          "vi": "Phòng nhân sự sẽ phổ biến cuốn sổ tay sửa đổi đến các chi nhánh khu vực qua thư điện tử.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "disseminate information",
+        "disseminate guidelines",
+        "disseminate findings"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

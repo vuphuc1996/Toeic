@@ -4493,6 +4493,138 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "rectify-v",
+      "word": "rectify",
+      "phonetic": {
+        "us": "/ˈrek.tə.faɪ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "khắc phục; sửa chữa sai sót",
+          "definition_en": "to correct a mistake, billing error, or unsatisfactory situation",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "QUALITY",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "rectify",
+        "vs_es": "rectifies",
+        "v2": "rectified",
+        "v3": "rectified",
+        "ving": "rectifying"
+      },
+      "examples": [
+        {
+          "en": "Customer support acted swiftly to rectify the duplicate charge on the client's monthly invoice.",
+          "vi": "Bộ phận hỗ trợ khách hàng đã nhanh chóng xử lý để khắc phục khoản thu trùng trên hóa đơn hằng tháng của khách.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "rectify an error",
+        "rectify a billing issue",
+        "rectify the problem"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "retrieve-v",
+      "word": "retrieve",
+      "phonetic": {
+        "us": "/rɪˈtriːv/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "lấy lại; truy xuất",
+          "definition_en": "to find and bring back stored files, baggage, or items from a place or system",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "AIRPORT",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "retrieve",
+        "vs_es": "retrieves",
+        "v2": "retrieved",
+        "v3": "retrieved",
+        "ving": "retrieving"
+      },
+      "examples": [
+        {
+          "en": "Technicians were able to retrieve all archived client records from the backup server overnight.",
+          "vi": "Các kỹ thuật viên đã có thể truy xuất toàn bộ hồ sơ khách hàng lưu trữ từ máy chủ dự phòng qua đêm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "retrieve stored data",
+        "retrieve checked luggage",
+        "retrieve archived files"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "revoke-v",
+      "word": "revoke",
+      "phonetic": {
+        "us": "/rɪˈvoʊk/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thu hồi; hủy bỏ hiệu lực",
+          "definition_en": "to officially cancel a license, permit, privilege, or access right",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "revoke",
+        "vs_es": "revokes",
+        "v2": "revoked",
+        "v3": "revoked",
+        "ving": "revoking"
+      },
+      "examples": [
+        {
+          "en": "Security staff revoke building keycards as soon as a temporary badge expires.",
+          "vi": "Nhân viên an ninh thu hồi thẻ ra vào tòa nhà ngay khi thẻ tạm hết hiệu lực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "revoke access",
+        "revoke a license",
+        "revoke a permit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

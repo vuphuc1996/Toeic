@@ -4398,6 +4398,126 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "prohibit-v",
+      "word": "prohibit",
+      "phonetic": {
+        "us": "/proʊˈhɪb.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nghiêm cấm; cấm",
+          "definition_en": "to officially forbid an action or item by law, policy, or rule",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "FACILITY",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "prohibit",
+        "vs_es": "prohibits",
+        "v2": "prohibited",
+        "v3": "prohibited",
+        "ving": "prohibiting"
+      },
+      "examples": [
+        {
+          "en": "Airport security rules strictly prohibit carrying liquids above one hundred milliliters in hand luggage.",
+          "vi": "Quy định an ninh sân bay nghiêm cấm mang chất lỏng vượt quá một trăm mililít trong hành lý xách tay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prohibit smoking",
+        "prohibit unauthorized access",
+        "strictly prohibit"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "punctual-adj",
+      "word": "punctual",
+      "phonetic": {
+        "us": "/ˈpʌŋk.tʃu.əl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đúng giờ",
+          "definition_en": "arriving, happening, or completed at the exact scheduled time without being late",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "HR",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Airport shuttle drivers maintained a punctual twenty-minute schedule throughout the holiday weekend.",
+          "vi": "Các tài xế xe buýt trung chuyển sân bay đã duy trì lịch trình đúng giờ mỗi hai mươi phút suốt kỳ nghỉ cuối tuần.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "punctual arrival",
+        "punctual attendance",
+        "be punctual for meetings"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "periodically-adv",
+      "word": "periodically",
+      "phonetic": {
+        "us": "/ˌpɪr.iˈɑː.dɪ.kəl.i/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "định kỳ; theo từng đợt",
+          "definition_en": "happening repeatedly at regular intervals over time",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "QUALITY",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Maintenance crews periodically inspect the elevator cables to guarantee passenger safety.",
+          "vi": "Đội bảo trì kiểm tra định kỳ hệ thống cáp thang máy để bảo đảm an toàn cho hành khách.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "inspect periodically",
+        "review periodically",
+        "update periodically"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

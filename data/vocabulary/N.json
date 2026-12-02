@@ -773,6 +773,44 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "negligible-adj",
+      "word": "negligible",
+      "phonetic": {
+        "us": "/ˈneɡ.lə.dʒə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "không đáng kể; quá nhỏ",
+          "definition_en": "so small or unimportant as to have almost no noticeable effect",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "QUALITY",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Replacing old lighting fixtures created only a negligible disruption while cutting electricity bills noticeably.",
+          "vi": "Việc thay thế các bộ đèn cũ chỉ gây gián đoạn không đáng kể trong khi giảm rõ rệt hóa đơn tiền điện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "negligible impact",
+        "negligible cost",
+        "negligible difference"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

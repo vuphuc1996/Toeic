@@ -2641,6 +2641,88 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "itemize-v",
+      "word": "itemize",
+      "phonetic": {
+        "us": "/ˈaɪ.t̬ə.maɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "liệt kê từng khoản; kê chi tiết",
+          "definition_en": "to list every individual expense, charge, or item separately on a bill or statement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HOTEL",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "itemize",
+        "vs_es": "itemizes",
+        "v2": "itemized",
+        "v3": "itemized",
+        "ving": "itemizing"
+      },
+      "examples": [
+        {
+          "en": "Accounting asks employees to itemize meals and transportation separately on reimbursement claims.",
+          "vi": "Bộ phận kế toán yêu cầu nhân viên kê chi tiết tiền ăn và đi lại riêng biệt trong phiếu đề nghị hoàn chi phí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "itemize expenses",
+        "itemize a receipt",
+        "itemize deductions"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "immediately-adv",
+      "word": "immediately",
+      "phonetic": {
+        "us": "/ɪˈmiː.di.ət.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "ngay lập tức",
+          "definition_en": "right away without any delay or waiting",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "CUSTOMER",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Visitors should notify reception immediately if a security badge is lost or damaged.",
+          "vi": "Khách đến thăm cần thông báo ngay lập tức cho quầy lễ tân nếu thẻ an ninh bị mất hoặc hư hỏng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "respond immediately",
+        "effective immediately",
+        "notify immediately"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }
