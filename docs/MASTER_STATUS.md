@@ -1,3 +1,8 @@
+## Candidate QA follow-up v2.95.96 — 2026-12-02 (manifest lineage vs historical graph; candidate only)
+
+- Validate confirmed the historical Word Family reconstruction now matches its 1,314-headword target after excluding both Batch 032 and Batch 033. The remaining failure was a separate manifest lineage field: `previousReleaseTotalWords` is 1,354, the count preceding those two 40-record additions.
+- Updated only the test assertion to 1,354. Kept the historical graph snapshot assertion at 1,314 and retained the graph quality metrics.
+- No data, manifest, app runtime, or pronunciation content changed.
 ## Candidate QA follow-up v2.95.96 — 2026-12-02 (historical Word Family snapshot; candidate only)\n\n- Validate's next run exposed two stale assertions in `test_vocabulary_batch_027.py`: the current canonical count was hard-coded to 1,354 and the 1,314-headword historical graph rebuilt after removing Batch 032 but not Batch 033.\n- Updated the current total guard to **1,394** and made the historical reconstruction exclude both disjoint 40-record batches, Batch 032 and Batch 033, then retained the historical graph quality assertions.\n- The 1,314 historical inventory is explicitly reconstructed; it is not used as the current manifest count. No canonical records, pronunciations, graph data, learner data, app code or release markers were modified.\n## Candidate QA follow-up v2.95.96 — 2026-12-02 (dynamic Batch 029 IPA regression; candidate only)
 
 - GitHub Validate identified one stale historical assertion in `test_missing_ipa_current_inventory.py`: Batch 029 archived 60 source rows, but a subset may now have a guarded US IPA value and must therefore leave the live missing queue.
