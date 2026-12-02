@@ -9,11 +9,13 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 - Current release audit: [major release quality audit](reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.94.md).
 - Current change manifest: [change manifest v2.95.94](reports/CHANGE_MANIFEST_v2.95.94.md).
 - Current project progress: [v2.95.94 progress](reports/PROJECT_PROGRESS_v2.95.94.md) and [weighted index](reports/PROJECT_PROGRESS_INDEX_v2.95.94.md). Provisional weighted index **85.42%**; current vocabulary is **1,394 / 5,000 (27.88%)**.
+- Current blank-US-IPA backlog summary: `reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.94.md` — **205** blank canonical headwords; no automatic IPA backfill.
 - US IPA inventory: **1,189 / 1,394 (85.29%)** populated; **205** blank. The 40 Batch 032 entries remain blank; Batch 033 contributes 40 populated US IPA fields.
 - Current responsive/visual QA reference: `reports/RESPONSIVE_VISUAL_QA_v2.95.88.md` (historical 288/288 surface checks; physical devices remain unverified).
 - Current Full-Mock readiness reference: `reports/TOEIC_MOCK_READINESS_v2.95.88.md` — Listening approved 102 / reserve 196; Reading approved 200 / Part 7 reserve 87; Separate Part 5 review-only 80.
 - Current Listening pool reference: `reports/TOEIC_LISTENING_READINESS_v2.95.88.md`.
 - Current outcome evidence reference: `reports/TOEIC_LEARNING_OUTCOME_EVIDENCE_v2.95.88.md` — 32/33 total criteria instrumented (Foundation 6/6, TOEIC 26/27), 1,163 criterion/question links across 651 unique question IDs.
+- Protected production comparison baseline: `main` remains at `256ca21461e78a7685bed773ddd622a64050e33a`; `candidate` is not promoted.
 - Candidate CI and Pages acceptance for the final v2.95.94 SHA: **PENDING**. Previous SHA success does not substitute for exact-SHA verification.
 - Installed-PWA/offline and physical-device behavior: **UNVERIFIED**. FullSource package: **NOT GENERATED**. Production promotion to `main`: **NOT ACCEPTED**.
 - Master status: `MASTER_STATUS.md`; current version ledger: `versions/CURRENT_VERSION.md`; changelog: `CHANGELOG.md`.
