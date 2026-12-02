@@ -44,8 +44,8 @@ Nine additional exact-headword Cambridge US pronunciation values have been appli
 | Manifest integrity | **44** runtime JSON fingerprints; updated for all modified A–Z shards |
 | Service Worker | `friendly-study-v15`; shell and manifest version 2.95.97 |
 | Weighted measurable curriculum-build index | **85.68%** provisional (`1,434 / 3,000` minimum; `28.68%` of 5,000 target) |
-| Candidate exact-SHA CI | **PENDING** for IPA-008 final HEAD; previous IPA-007 SHA `abc9253ac4f369e51786120a8e6eef253be7d872` passed Validate(https://github.com/vuphuc1996/Toeic/actions/runs/46868530501); 1,067 Python tests, SHA `abc9253ac4f369e51786120a8e6eef253be7d872` |
-| Candidate Pages build/deployment | **PENDING** for IPA-008 final HEAD; previous IPA-007 SHA `abc9253ac4f369e51786120a8e6eef253be7d872` passed Pages(https://github.com/vuphuc1996/Toeic/actions/runs/46868528910), same SHA |
+| Candidate exact-SHA CI | **PENDING** for IPA-008 final HEAD; previous IPA-007 SHA `abc9253ac4f369e51786120a8e6eef253be7d872` passed [Validate run 46868530501](https://github.com/vuphuc1996/Toeic/actions/runs/46868530501); 1,067 Python tests, SHA `abc9253ac4f369e51786120a8e6eef253be7d872` |
+| Candidate Pages build/deployment | **PENDING** for IPA-008 final HEAD; previous IPA-007 SHA `abc9253ac4f369e51786120a8e6eef253be7d872` passed [Pages run 46868528910](https://github.com/vuphuc1996/Toeic/actions/runs/46868528910), same SHA |
 | Last accepted IPA-007 source QA SHA | `abc9253ac4f369e51786120a8e6eef253be7d872` (1,067 Python tests; exact-SHA Validate and Pages PASS) |
 | Current IPA-008 source QA | **PENDING** exact-SHA Validate and Pages for the new candidate HEAD |
 | Batch 034 editorial follow-up | **OPEN** — manual collocation review remains; no vocabulary content changed in the QA-only follow-up |
@@ -53,7 +53,7 @@ Nine additional exact-headword Cambridge US pronunciation values have been appli
 | FullSource package | **NOT GENERATED** |
 | Production promotion | **NOT ACCEPTED** — `main` remains protected |
 
-The remaining 169-record IPA backlog is based on canonical A–Z data, now reconciled into mutually exclusive groups (145 multi-word compounds, 5 multi-POS divergent terms, 4 competing-variant terms, and 17 policy-locked/specialized entries). `forklift-n` appears only in the policy-locked group. Ambiguous or unverified pronunciations remain blank; CMUdict candidates are not automatically converted or applied.
+The remaining 169-record IPA backlog is based on canonical A–Z data, now reconciled into mutually exclusive groups (145 multi-word compounds, 5 multi-POS divergent terms, 4 competing-variant terms, and 15 policy-locked/specialized entries). `forklift-n` appears only in the policy-locked group. Ambiguous or unverified pronunciations remain blank; CMUdict candidates are not automatically converted or applied.
 
 The v2.95.97 final QA SHA has exact-SHA Validate and Pages evidence linked above. The older v2.95.87 source snapshot's Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095` remain historical predecessor results.
 

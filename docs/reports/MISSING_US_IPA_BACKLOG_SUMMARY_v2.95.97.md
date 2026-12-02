@@ -56,7 +56,7 @@ These are current editorial CEFR tags attached to the blank headwords. They are 
 
 ## Classification reconciliation
 
-The four review groups are mutually exclusive and reconcile to the live canonical blank-US-IPA inventory: **145** multi-word open/hyphenated compounds + **5** multi-POS divergent headwords + **4** competing US pronunciation variants + **15** policy-locked/specialized entries = **169** unique IDs. `forklift-n` is included only in the 17-entry policy-locked group; among Batch 032's 40 blank-IPA records, 39 are multi-word compounds and one is `forklift-n`.
+The four review groups are mutually exclusive and reconcile to the live canonical blank-US-IPA inventory: **145** multi-word open/hyphenated compounds + **5** multi-POS divergent headwords + **4** competing US pronunciation variants + **15** policy-locked/specialized entries = **169** unique IDs. `forklift-n` is included only in the 15-entry policy-locked group; among Batch 032's 40 blank-IPA records, 39 are multi-word compounds and one is `forklift-n`.
 
 ## IPA review pass IPA-005 — 9 exact-headword US values applied
 
