@@ -1,3 +1,8 @@
+## Candidate QA follow-up v2.95.96 — 2026-12-02 (legacy Batch 012 migration inventory; candidate only)
+
+- Validate progressed through Batch 033 after the historical prefix corrections and exposed a stale `test_vocabulary_batch_012.py` assertion: current total was still hard-coded at 1,354, and the manifest's latest `releaseAdditionIds` was still assumed to point to Batch 032.
+- Updated the legacy test to current canonical total **1,394**, immediate previous release total **1,354**, and latest release IDs = Batch 033. The 1,100-word legacy repair profile now expects **294** later IDs and explicitly checks the final 40 are Batch 033. Its first 37 Batch 012 IDs and editorial/IPA guards remain intact.
+- No production data, learner state or runtime code changed.
 ## Candidate QA follow-up v2.95.96 — 2026-12-02 (Batch 033 historical shard hash; candidate only)
 
 - The next Validate run passed Batch 032 and reached Batch 033. Eleven subtests failed where the pre-Batch-033 prefix still contained IPA values applied after the frozen source hash was recorded.
