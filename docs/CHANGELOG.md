@@ -1,3 +1,4 @@
+- Batch 012 migration assertion synchronized: current `totalWords=1,394`, direct previous release `previousReleaseTotalWords=1,354`; legacy 1,100 repair profile remains 294 additions through Batch 033.
 - Batch 033's pre-expansion prefix SHA-1 check now reconstructs its exact historical base by reverting the same ledger-declared US IPA values, while retaining the original stored blob hashes and exact 40-record suffix checks.
 - Updated the v2.71 Batch 012 migration test for the 1,394-headword live inventory: immediate previous total is 1,354; the latest releaseAdditionIds now point to Batch 033; the 1,100-word repair profile contains 294 later additions through Batch 033 (including 40 after the 1,354 baseline).
 - Historical batch-regression sweep: Batch 029/031 metadata and canonical comparisons now account for the current 1,394 inventory, 1,354 immediate prior-release marker, and IPA-only mutations explicitly named by the v2.95.95/v2.95.96 application ledgers.

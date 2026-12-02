@@ -53,7 +53,7 @@ class VocabularyBatch012Tests(unittest.TestCase):
 
     def test_release_delta_and_migration_profile_are_exact(self):
         self.assertEqual(self.manifest['totalWords'], 1394)
-        self.assertEqual(self.manifest['previousReleaseTotalWords'], 1314)
+        self.assertEqual(self.manifest['previousReleaseTotalWords'], 1354)
         self.assertEqual(self.manifest['releaseAdditionIds'], [row['id'] for row in self.current_batch['words']])
         self.assertEqual(self.current_batch['batch'], '033')
         profile = next(x for x in self.manifest['releaseRepairProfiles'] if x['previousTotalWords'] == 1100)

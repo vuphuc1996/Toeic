@@ -1,3 +1,8 @@
+## Candidate QA follow-up v2.95.96 — 2026-12-02 (Batch 012 previous-release marker; candidate only)
+
+- Exact-SHA Validate at `ef70d421238d6f5dd4470070cbaa24014856c8c6` isolated a final Batch 012 stale assertion: `previousReleaseTotalWords` was still expected to be 1,314. The field is 1,354 in the current manifest.
+- Corrected only that test expectation. `totalWords=1,394`, latest `releaseAdditionIds`=Batch 033, and legacy 1,100 repair profile=294 additions remain protected.
+- No data, manifest or runtime files changed.
 ## Candidate QA follow-up v2.95.96 — 2026-12-02 (legacy Batch 012 migration inventory; candidate only)
 
 - Validate progressed through Batch 033 after the historical prefix corrections and exposed a stale `test_vocabulary_batch_012.py` assertion: current total was still hard-coded at 1,354, and the manifest's latest `releaseAdditionIds` was still assumed to point to Batch 032.
