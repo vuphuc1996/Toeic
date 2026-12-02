@@ -6,7 +6,7 @@
 - Updated W-shard Git blob SHA-1 fingerprint, backlog report, 26-shard classification audit, IPA inventory regression, release documentation regression, and Service Worker cache revision from `friendly-study-v12` to `friendly-study-v13`.
 - Existing Batch 034 editorial QA remains in place: 40/40 records reviewed and 6 guarded example/collocation corrections.
 - Candidate-only. Application version remains v2.95.97; IndexedDB v1, learner records, question IDs, choice IDs, answer keys, scoring, Mock eligibility and UI/CSS are unchanged.
-- Current candidate CI and Pages acceptance are pending for the IPA-006 final SHA. The earlier pre-IPA-006 SHA `ce895b189089553966e27d592b0eb4191d81f101` had 1,062 Python tests and Validate/Pages PASS; that result is not reused as evidence for IPA-006.
+- Exact-SHA Validate run [46865980297](https://github.com/vuphuc1996/Toeic/actions/runs/46865980297) **PASS** on `e3cb401c350a499b656e58cceaaab94595d350f3`; full Python discovery **1,065 tests, OK**. GitHub Pages build/deploy run [46865977508](https://github.com/vuphuc1996/Toeic/actions/runs/46865977508) **PASS** on the same SHA.
 - Protected `main` remains at `256ca21461e78a7685bed773ddd622a64050e33a`.
 
 - Restored the exact `docs/README.md` current release quality-audit marker required by `tools/sync-version.py --check`, while keeping its reader-friendly audit link. Corrected the IPA-004 ledger path to `../patches/v2.95.96/batch-001-us-ipa-application.json`.
