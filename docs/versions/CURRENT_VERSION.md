@@ -5,20 +5,21 @@
 - Release package: `TOEIC_Dictionary_v2.95.97_FullSource.zip`. **NOT GENERATED**; this is the registered package name only.
 - Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.97.md`.
 - Runtime version markers: `data/manifest.json`, `package.json`, `index.html`, `assets/js/app.js`, `assets/js/mock-engine.js` and `sw.js` identify v2.95.97.
-- Service Worker cache revision: `friendly-study-v13`; release-keyed app-shell, CSS and JS resources use `__release=2.95.97`.
+- Service Worker cache revision: `friendly-study-v14`; release-keyed app-shell, CSS and JS resources use `__release=2.95.97`.
 - Candidate tooling baseline HEAD: `23948fb578ac0ba6eb6bdbd10b0312fbdd238182` (starting parent checkpoint for this release; not the final v2.95.97 candidate tip).
 - Validated application source SHA: `9a469e8b35fe50aac8c23a41640fb7d2741cd095` (historical v2.95.87 only; GitHub Validate run `46348913430` and Pages run `46348913087`; not evidence for v2.95.97).
 - Vocabulary inventory increases **1,394 → 1,434** canonical headwords via **Batch 034** (40 source-verified verbs, adjectives, and adverbs).
 - IPA-005 guarded application: **9** exact-headword Cambridge US pronunciation values were applied to `phonetic.us` only (`boardroom-n`, `concessionaire-n`, `decontamination-n`, `drainage-n`, `drywall-n`, `gutter-n`, `handrail-n`, `mold-n`, `retrofitting-n`). Application ledger: `patches/v2.95.97/batch-001-us-ipa-application.json`.
 - IPA-006 guarded application: **1** exact-headword Cambridge US pronunciation value applied to `warehouseman-n` (`/ˈwer.haʊs.mən/`) from the exact Cambridge US pronunciation page; only `phonetic.us` changed. Ledger: `patches/v2.95.97/batch-003-us-ipa-application.json`.
-- US IPA inventory: **1,262 / 1,434 (88.01%)** populated; **172** headwords remain blank (**11.99%**). Previous v2.95.96 balance was 1,212 populated / 182 blank.
-- Remaining missing-US-IPA distribution: A 17, B 13, C 24, D 5, E 7, F 7, G 3, H 0, I 8, J 4, K 2, L 4, M 5, N 5, O 6, P 18, Q 0, R 11, S 16, T 4, U 2, V 3, W 6, X 0, Y 1, Z 1. CEFR editorial tags: A2 7 / B1 41 / B2 93 / C1 31. See [v2.95.97 missing IPA backlog](../reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md).
+- IPA-007 guarded application: **1** Cambridge US pronunciation applied to `noncompliant-adj` (`/ˌnɑːn.kəmˈplaɪ.ənt/`); Cambridge explicitly lists `noncompliant` as the alternate spelling of `non-compliant`. Only `phonetic.us` changed. Ledger: `patches/v2.95.97/batch-004-us-ipa-application.json`.
+- US IPA inventory: **1,263 / 1,434 (88.08%)** populated; **171** headwords remain blank (**11.92%). Previous v2.95.96 balance was 1,212 populated / 182 blank.
+- Remaining missing-US-IPA distribution: A 17, B 13, C 24, D 5, E 7, F 7, G 3, H 0, I 8, J 4, K 2, L 4, M 5, N 4, O 6, P 18, Q 0, R 11, S 16, T 4, U 2, V 3, W 6, X 0, Y 1, Z 1. CEFR editorial tags: A2 7 / B1 41 / B2 93 / C1 30. See [v2.95.97 missing IPA backlog](../reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md).
 - Batch boundaries: Batch 031 has 15 populated (14 in v2.95.95 + 1 in IPA-004) and 18 blank; Batch 032 remains 40/40 deliberately blank; Batch 033 remains 40/40 populated; Batch 034 is 40/40 populated.
 - Manifest retains **44** runtime JSON integrity fingerprints refreshed for all modified A–Z shards. Existing 1,394 canonical IDs/headwords remain unchanged.
 - Regression coverage includes IPA-005 identity/POS/CEFR/source/empty-value guards, Batch 034 source-evidence/append-only checks, current backlog reconciliation, historical IPA lineage, startup release checks, navigation scroll reset, Service Worker update/cache lifecycle, app-shell precache and Git-blob integrity.
 - Batch 034 editorial QA follow-up: all 40 records reviewed; 6 targeted collocation/example corrections are documented in `reports/VOCABULARY_BATCH_034_EDITORIAL_QA_v2.95.97.md` and guarded by `patches/v2.95.97/batch-002-vocabulary-editorial-corrections.json`. POS/CEFR/IPA/IDs and all 40 headwords are unchanged.
 - PWA update: Service Worker cache revision advanced to `friendly-study-v12` so corrected vocabulary shards are fetched into a fresh cache; application version remains v2.95.97.
-- Missing US IPA editorial groups are now reconciled by a read-only audit and CI regression: 145 multi-word compounds, 5 multi-POS divergent entries, 4 competing variants and 18 policy-locked/specialized entries; categories are mutually exclusive, including forklift-n only in the policy-locked group.
+- Missing US IPA editorial groups are now reconciled by a read-only audit and CI regression: 145 multi-word compounds, 5 multi-POS divergent entries, 4 competing variants and 17 policy-locked/specialized entries; categories are mutually exclusive, including forklift-n only in the policy-locked group.
 - Weighted measurable curriculum-build index advances to **85.68%**; long-range 5,000-headword coverage is **28.68%**. These are build indicators, not learner attainment or TOEIC readiness.
 - Guided pathway stage presence remains **6/6**. Listening reference: **102** approved, **196** reserve, **298** approved + reserve, **311** rows in wider bank inventory. Reading reference: **200** approved, **87** reserve, separate Part 5 review-only **80**. Reserve/review-only content remains excluded from Mock.
 - Protected scope: IndexedDB v1 schema and learner-local records; all 1,434 canonical IDs/headwords and existing relationships; question IDs, choice IDs, answer keys, scoring and Mock eligibility. No UI/CSS redesign, Cloudflare, backend or hosted AI change. `main` remains protected at `256ca21461e78a7685bed773ddd622a64050e33a`.
@@ -30,9 +31,9 @@
 
 ## Acceptance gates
 
-- Source Release Accepted: **PASS** for exact candidate QA SHA `e3cb401c350a499b656e58cceaaab94595d350f3`.
-- Candidate CI Verified: **PASS** for exact candidate QA SHA `e3cb401c350a499b656e58cceaaab94595d350f3` (Validate run 46865980297; full Python discovery 1,065/1,065).
-- Pages Deployment Verified: **PASS** for exact candidate QA SHA `e3cb401c350a499b656e58cceaaab94595d350f3` (Pages run 46865977508).
+- Source Release Accepted: **PENDING** for the IPA-007 candidate update.
+- Candidate CI Verified: **PENDING** for the IPA-007 candidate update.
+- Pages Deployment Verified: **PENDING** for the IPA-007 candidate update.
 - Installed-PWA / Offline Verified: **UNVERIFIED**.
 - FullSource Package Accepted: **PENDING**; package **NOT GENERATED**.
 - Production Deployment Accepted on `main`: **NOT ACCEPTED**.
@@ -41,7 +42,8 @@
 
 - [IPA-005 source review and guarded application](../reports/US_IPA_REVIEW_BATCH_005_v2.95.97.md)
 - [IPA-006 source review and guarded application](../reports/US_IPA_REVIEW_BATCH_006_v2.95.97.md)
-- [Remaining 172-headword missing US IPA backlog](../reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md)
+- [IPA-007 source review and guarded application](../reports/US_IPA_REVIEW_BATCH_007_v2.95.97.md)
+- [Remaining 171-headword missing US IPA backlog](../reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md)
 - [Batch 034 source evidence verification](../reports/VOCABULARY_BATCH_034_SOURCE_VERIFICATION_v2.95.97.md)
 - `patches/v2.95.97/batch-001-us-ipa-application.json`
 - [Change manifest](../reports/CHANGE_MANIFEST_v2.95.97.md)

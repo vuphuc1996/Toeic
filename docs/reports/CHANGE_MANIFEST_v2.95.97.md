@@ -11,8 +11,10 @@ Date: 2026-12-02 · Branch: `candidate` · Base release: v2.95.96
 | `data/vocabulary/batch-034.json` & `data/vocabulary/{A,B,C,D,E,I,M,O,P,R,S,T,U}.json` | Appended **40** source-verified non-noun TOEIC headwords (17 verbs, 15 adjectives, 8 adverbs; 40/40 US IPA populated) |
 | `data/vocabulary/{C,D,I,P}.json` & `data/vocabulary/batch-034.json` | Applied six guarded Batch 034 collocation/example editorial corrections; canonical IDs/POS/CEFR/IPA and inventory unchanged |
 | `patches/v2.95.97/batch-002-vocabulary-editorial-corrections.json` | Guarded old-value/new-value ledger for six editorial corrections |
-| `sw.js` | Advanced Service Worker cache revision to `friendly-study-v13` to refresh corrected runtime vocabulary cache |
+| `sw.js` | Advanced Service Worker cache revision to `friendly-study-v14` to refresh corrected runtime vocabulary cache |
 | `data/vocabulary/W.json` & `patches/v2.95.97/batch-003-us-ipa-application.json` | IPA-006 applied one exact-headword Cambridge US pronunciation to `warehouseman-n`; updated manifest Git-blob SHA-1 for W shard |
+| `data/vocabulary/N.json` & `patches/v2.95.97/batch-004-us-ipa-application.json` | IPA-007 applied one Cambridge US IPA to `noncompliant-adj` (explicit alternate spelling); updated manifest Git-blob SHA-1 for N shard |
+| `docs/reports/US_IPA_REVIEW_BATCH_007_v2.95.97.md` | IPA-007 source evidence, canonical ID/POS/CEFR/empty-value precondition and applied US IPA |
 | `docs/reports/US_IPA_REVIEW_BATCH_006_v2.95.97.md` | IPA-006 source evidence, canonical ID/POS/CEFR/empty-value precondition and applied US IPA |
 | `data/manifest.json` | Version `2.95.97`; `totalWords: 1434`, `previousReleaseTotalWords: 1394`; updated letter counts, CEFR counts, legacy repair profiles, and all 44 Git blob SHA-1 integrity fingerprints |
 | `tools/baseline-ids.json` | Updated canonical baseline ID set to **1,434** unique sorted IDs and updated `idSetSha256` |

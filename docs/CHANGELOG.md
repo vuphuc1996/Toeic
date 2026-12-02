@@ -1,3 +1,14 @@
+## Candidate QA follow-up v2.95.97 — IPA-007 US pronunciation and backlog update (2026-12-02)
+
+- Applied Cambridge US pronunciation `/ˌnɑːn.kəmˈplaɪ.ənt/` to canonical `noncompliant-adj`. The Cambridge US dictionary entry labels `non-compliant` and explicitly lists `noncompliant` as an alternate spelling; identity guard POS adj, CEFR C1, old `phonetic.us == ""`.
+- Only `/phonetic/us` changed. Source/application ledger: `patches/v2.95.97/batch-004-us-ipa-application.json`; review report: `docs/reports/US_IPA_REVIEW_BATCH_007_v2.95.97.md`.
+- Canonical inventory remains **1,434**. Populated US IPA increases **1,262 → 1,263 (88.08%)**; blank backlog decreases **172 → 171 (11.92%)**. Exclusive groups: 145 compounds, 5 multi-POS, 4 competing variants, 17 policy-locked/specialized.
+- Updated N-shard Git blob SHA-1, backlog and quality reports, classification/inventory regressions, historical IPA prefix reconstruction and release documentation.
+- Service Worker cache revision advanced from `friendly-study-v13` to `friendly-study-v14`; application release remains v2.95.97.
+- `franchisor-n`, `notarized-adj`, `underwriting-n` and other unverified/variant entries remain blank; this batch applies only the one alternate spelling with explicit Cambridge US transcription.
+- Candidate-only. No IndexedDB v1, learner data, assessment IDs/answer keys/scoring, Mock eligibility or UI/CSS changes. `main` remains at `256ca21461e78a7685bed773ddd622a64050e33a`.
+- Exact-SHA CI and Pages acceptance are pending for the new IPA-007 candidate tip; the previous IPA-006 QA SHA `e3cb401c350a499b656e58cceaaab94595d350f3` passed 1,065 Python tests and Pages deployment.
+
 ## Candidate QA follow-up v2.95.97 — IPA-006 exact US pronunciation and current backlog reconciliation (2026-12-02)
 
 - Applied one exact-headword Cambridge US pronunciation to canonical `warehouseman-n`: `/ˈwer.haʊs.mən/`; POS n, CEFR B1, prior US IPA blank. Only `/phonetic/us` was changed.
