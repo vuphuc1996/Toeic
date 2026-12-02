@@ -96,6 +96,8 @@ class ReleaseDocSyncTests(unittest.TestCase):
         self.assertIn("1,394", self.current_version)
         self.assertIn("1,189", self.current_version)
         self.assertIn("205", self.current_version)
+        self.assertTrue((ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.94.md").is_file())
+        self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.94.md", self.docs_readme)
         self.assertIn("1,354", self.current_version)  # immediately preceding release inventory
         self.assertIn("6/6", self.current_version)
 
