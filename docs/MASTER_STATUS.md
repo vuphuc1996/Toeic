@@ -1,3 +1,14 @@
+## Candidate QA follow-up v2.95.97 — IPA-006 exact US pronunciation and current backlog reconciliation (2026-12-02)
+
+- Applied one exact-headword Cambridge US pronunciation to canonical `warehouseman-n`: `/ˈwer.haʊs.mən/`; POS n, CEFR B1, prior US IPA blank. Only `/phonetic/us` was changed.
+- Source/application ledger: `patches/v2.95.97/batch-003-us-ipa-application.json`; review report: `docs/reports/US_IPA_REVIEW_BATCH_006_v2.95.97.md`.
+- Canonical inventory remains **1,434**. Populated US IPA increases **1,261 → 1,262 (88.01%)**; missing backlog decreases **173 → 172 (11.99%)**. Remaining groups: 145 compounds, 5 multi-POS, 4 competing variants, 18 policy-locked/specialized. `warehouseman-n` is no longer in the missing inventory.
+- Updated W-shard Git blob SHA-1 fingerprint, backlog report, 26-shard classification audit, IPA inventory regression, release documentation regression, and Service Worker cache revision from `friendly-study-v12` to `friendly-study-v13`.
+- Existing Batch 034 editorial QA remains in place: 40/40 records reviewed and 6 guarded example/collocation corrections.
+- Candidate-only. Application version remains v2.95.97; IndexedDB v1, learner records, question IDs, choice IDs, answer keys, scoring, Mock eligibility and UI/CSS are unchanged.
+- Current candidate CI and Pages acceptance are pending for the IPA-006 final SHA. The earlier pre-IPA-006 SHA `ce895b189089553966e27d592b0eb4191d81f101` had 1,062 Python tests and Validate/Pages PASS; that result is not reused as evidence for IPA-006.
+- Protected `main` remains at `256ca21461e78a7685bed773ddd622a64050e33a`.
+
 ## Candidate QA follow-up v2.95.97 — Batch 034 editorial review and PWA cache refresh (2026-12-02)
 
 - Manually reviewed all 40 Batch 034 records for collocations, English examples and Vietnamese translations; applied six targeted editorial corrections across `cautiously-adv`, `imperative-adj`, `paramount-adj`, `customary-adj`, `disposable-adj` and `innovative-adj`.
