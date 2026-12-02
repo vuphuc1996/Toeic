@@ -1,3 +1,9 @@
+## Candidate QA follow-up v2.95.96 — 2026-12-02 (Batch 033 historical shard hash; candidate only)
+
+- The next Validate run passed Batch 032 and reached Batch 033. Eleven subtests failed where the pre-Batch-033 prefix still contained IPA values applied after the frozen source hash was recorded.
+- Updated Batch 033's SHA-1 reconstruction to copy its prefix, verify every ledger-listed value against v2.95.95/v2.95.96 application evidence, revert only the `phonetic.us` values in the copy, and hash the reconstructed historical prefix against the original recorded SHA-1.
+- The 40 Batch 033 rows, source evidence, canonical IDs, final suffix order and expected prefix hashes remain unchanged.
+- No runtime or canonical data mutation was introduced; this is a regression-only correction.
 ## Candidate QA follow-up v2.95.96 — 2026-12-02 (Batch 032 historical shard hash; candidate only)
 
 - GitHub Validate passed earlier vocabulary batch gates and then isolated 11 subtest failures in Batch 032's historical prefix SHA-1 assertion across the shards affected by the controlled IPA applications.

@@ -2,6 +2,7 @@
 - Batch 029/031/032/033 lineage tests now reconcile the exact current releaseAdditionIds sequence across Batch 028 (40), Batch 029 (60), Batch 031 (33), Batch 032 (40) and Batch 033 (40), with the appropriate historical profile windows (173/113/80).
 - Batch 032/033 tests now expect the current manifest version v2.95.96 while preserving their own historical batch versions and Batch 032's intentionally blank IPA policy.
 - Batch 032 append-only SHA-1 prefix checks now reconstruct the v2.95.89 source state by reverting only ledger-declared US IPA values from v2.95.95/v2.95.96 before hashing; all remaining prefix bytes and suffix order are still guarded.
+- Batch 033's pre-expansion prefix SHA-1 check now reconstructs its exact historical base by reverting the same ledger-declared US IPA values, while retaining the original stored blob hashes and exact 40-record suffix checks.
 ## v2.95.96 — Source-Verified US IPA Review Pass IPA-004 (2026-12-02)
 
 - Applied **9** exact-headword Cambridge US pronunciation values to previously blank `phonetic.us` fields: asphyxiation, boiler, deficiency, insulation, installation, masonry, moisture, sprinkler and workflow.

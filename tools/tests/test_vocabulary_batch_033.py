@@ -1,6 +1,7 @@
 """Regression checks for source-evidenced TOEIC vocabulary expansion Batch 033."""
 from __future__ import annotations
 
+import copy
 import hashlib
 import json
 import unittest
@@ -24,6 +25,11 @@ class VocabularyBatch033Tests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = read_json("data/manifest.json")
         cls.batch = read_json("data/vocabulary/batch-033.json")
+        cls.ipa_operations = {}
+        for ledger_path in ("patches/v2.95.95/batch-001-us-ipa-application.json",
+                            "patches/v2.95.96/batch-001-us-ipa-application.json"):
+            ledger = read_json(ledger_path)
+            cls.ipa_operations.update({item["id"]: item["new"] for item in ledger["operations"]})
         cls.baseline = read_json("tools/baseline-ids.json")
         cls.categories = {x["id"] for x in read_json("data/categories.json")["categories"]}
         cls.canonical = {}
@@ -115,8 +121,15 @@ class VocabularyBatch033Tests(unittest.TestCase):
             with self.subTest(letter=letter):
                 entry = next(x for x in self.manifest["letters"] if x["letter"] == letter)
                 document = read_json(entry["file"].removeprefix("./"))
-                prefix = document["words"][:previous_count]
+                prefix = copy.deepcopy(document["words"][:previous_count])
                 suffix = document["words"][previous_count:]
+                for row in prefix:
+                    expected_ipa = self.ipa_operations.get(row["id"])
+                    if expected_ipa:
+                        self.assertEqual((row.get("phonetic") or {}).get("us"), expected_ipa, row["id"])
+                        row.setdefault("phonetic", {}).pop("us", None)
+                        if not row["phonetic"]:
+                            row["phonetic"] = {}
                 old_payload = (json.dumps(
                     {"schemaVersion": document["schemaVersion"], "letter": letter, "words": prefix},
                     ensure_ascii=False, indent=2,
