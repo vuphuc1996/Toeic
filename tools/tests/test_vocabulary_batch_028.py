@@ -1,5 +1,6 @@
 """Regression checks for TOEIC vocabulary expansion Batch 028."""
 from __future__ import annotations
+import copy
 import json
 import unittest
 from pathlib import Path
@@ -31,8 +32,8 @@ class VocabularyBatch028Tests(unittest.TestCase):
         self.assertEqual(len(self.batch["words"]), 40)
         ids = [row["id"] for row in self.batch["words"]]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(self.manifest["totalWords"], 1354)
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1314)
+        self.assertEqual(self.manifest["totalWords"], 1394)
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1354)
         profile_1181 = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1181)
         self.assertEqual(profile_1181["releaseAdditionIds"][:40], ids)
         self.assertEqual(profile_1181["releaseAdditionIds"][-40:], [row["id"] for row in read_json("data/vocabulary/batch-032.json")["words"]])
@@ -45,7 +46,14 @@ class VocabularyBatch028Tests(unittest.TestCase):
     def test_every_batch_record_matches_its_canonical_letter_inventory(self):
         for row in self.batch["words"]:
             self.assertIn(row["id"], self.canonical)
-            self.assertEqual(self.canonical[row["id"]], row)
+            current = copy.deepcopy(self.canonical[row["id"]])
+            historical = copy.deepcopy(row)
+            operation = self.ipa_operations.get(row["id"])
+            if operation:
+                self.assertFalse((historical.get("phonetic") or {}).get("us", "").strip())
+                self.assertEqual((current.get("phonetic") or {}).get("us"), operation["new"])
+                current.setdefault("phonetic", {}).pop("us", None)
+            self.assertEqual(current, historical)
             self.assertEqual(row["word"][0].upper(), self.canonical_letter[row["id"]])
             self.assertEqual(row["cefr_level"], row["senses"][0]["cefr_level"])
             self.assertEqual(row["word_family"], [])

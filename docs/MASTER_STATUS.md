@@ -1,3 +1,9 @@
+## Candidate QA follow-up v2.95.96 — 2026-12-02 (Batch 028 historical snapshot; candidate only)
+
+- Validate showed Batch 028's frozen source snapshot no longer byte-matches the canonical records because IPA-004 legitimately populated `boiler-n` (and any later ledger-listed Batch 028 targets must remain explicitly accounted for).
+- Updated the regression to load the IPA-004 ledger and normalize only `/phonetic/us` for IDs explicitly listed there; all other record fields remain exact-equality protected. The archived Batch 028 row itself must still have blank IPA, and the canonical value must equal the ledger's applied value.
+- Corrected current manifest assertions to totalWords **1,394** and previousReleaseTotalWords **1,354**, preserving the existing historical 1,181 repair-profile addition checks.
+- No canonical data or runtime changed in this test-only follow-up.
 ## Candidate QA follow-up v2.95.96 — 2026-12-02 (manifest lineage vs historical graph; candidate only)
 
 - Validate confirmed the historical Word Family reconstruction now matches its 1,314-headword target after excluding both Batch 032 and Batch 033. The remaining failure was a separate manifest lineage field: `previousReleaseTotalWords` is 1,354, the count preceding those two 40-record additions.

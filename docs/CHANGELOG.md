@@ -12,6 +12,7 @@
 - Post-commit Validate follow-up: the historical Batch 029 IPA test now derives blank/already-populated subsets from the current canonical records instead of requiring all 60 archived source rows to remain blank.
 - Follow-up QA also corrected the historical Word Family snapshot reconstruction: both post-baseline 40-record additions (Batch 032 and Batch 033) are excluded when rebuilding the 1,314-headword pre-Batch-032 graph; current canonical inventory assertion is 1,394.
 - Preserved the manifest lineage assertion: `previousReleaseTotalWords` is **1,354** for the immediately prior data baseline, while the separate historical Word Family graph reconstruction remains **1,314** after excluding both later 40-record batches.
+- Batch 028's historical source records are now compared against current canonical entries with only the exact IPA-004 `/phonetic/us` differences normalized via the guarded ledger; current total and previous-release metadata are 1,394 and 1,354 respectively.
 ## v2.95.95 — Batch 031 guarded US IPA application (2026-12-02)
 
 - Applied 14 Cambridge US pronunciation values from the previously source-verified Batch 031 patch, each guarded by canonical ID/headword/POS and an empty existing `phonetic.us` value. Only `phonetic.us` is written.
