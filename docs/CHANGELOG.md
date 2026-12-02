@@ -1,5 +1,9 @@
 ## v2.95.94 — Vocabulary Batch 033 and release synchronization (2026-12-02)
 
+- Continued v2.95.94 IPA QA: reconciled current inventory to **1,189/1,394 (85.29%)** populated US IPA and **205** blanks; published `MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.94.md` with A–Z distribution. Batch 032 remains 40/40 blank; Batch 033 remains 40/40 populated.
+- Corrected historical Batch 031 IPA patch tests to read the current v2.95.94 manifest while preserving their v2.95.90/v2.95.91 patch lineage. Updated the historical v2.95.87 backfill regression to exclude all subsequent batches from the original identity hash and reconcile the current inventory.
+- Added current-IPA regression assertions: exact 1,394/1,189/205 reconciliation, Batch 032 inclusion in the missing queue, and Batch 033 exclusion. Added documentation synchronization checks for current IPA metrics and explicit historical-vs-current CI/Pages evidence.
+
 - Added 40 canonical vocabulary records: 17 verbs, 15 adjectives and 8 adverbs; inventory increases from 1,354 to 1,394. Batch 033 carries 40 unique IDs, 40 structured source-evidence rows, 40 populated US IPA values and CEFR delta A2 +2 / B1 +11 / B2 +21 / C1 +6.
 - Added `VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md`, a structural/internal-consistency audit of the embedded evidence ledger. It explicitly does not claim that every external page was independently reopened or that all lexical/editorial fields have passed independent review.
 - Synchronized `data/manifest.json`, `package.json`, `index.html`, `assets/js/app.js`, `assets/js/mock-engine.js` and `sw.js` to v2.95.94; bumped the Service Worker UI cache revision from `friendly-study-v7` to `friendly-study-v8`.
