@@ -7,8 +7,8 @@
   "appliedOn": "2026-12-02",
   "count": 6,
   "allowedPaths": [
-    "/examples",
-    "/collocations"
+    "/collocations",
+    "/examples"
   ],
   "preconditions": "Each operation checks exact canonical ID/headword and old field value. No ID, headword, POS, CEFR, phonetic, topic, family, synonym, antonym or relationship field may change.",
   "operations": [
