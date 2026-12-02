@@ -87,7 +87,7 @@ class IpaBacklogClassificationTests(unittest.TestCase):
         report = (
             ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md"
         ).read_text(encoding="utf-8")
-        self.assertIn("forklift-n is not counted in this group", report)
+        self.assertIn("`forklift-n` is not counted in this group", report)
         self.assertIn("145** multi-word open/hyphenated compounds + **5**", report)
         workflow = (
             ROOT / ".github/workflows/validate-data.yml"
