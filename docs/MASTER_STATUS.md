@@ -1,3 +1,9 @@
+## Candidate QA follow-up v2.95.96 — 2026-12-02 (Batch 032 historical shard hash; candidate only)
+
+- GitHub Validate passed earlier vocabulary batch gates and then isolated 11 subtest failures in Batch 032's historical prefix SHA-1 assertion across the shards affected by the controlled IPA applications.
+- The test now loads both guarded application ledgers, verifies each current prefix IPA equals its recorded applied value, removes only those `/phonetic/us` values in a copy, and hashes the reconstructed historical v2.95.89 prefix against the stored original Git blob SHA-1.
+- Original canonical shards, Batch 032 source data, batch suffix ordering, Batch 032's deliberately blank phonetics and Batch 033's later suffix remain unchanged.
+- This is a test/docs-only correction. No weakening of append-only checks or replacement of the expected SHA-1 values.
 ## Candidate QA continuation v2.95.96 — 2026-12-02 (batch 029/031/032/033 regression synchronization; candidate only)
 
 - Continued from exact-SHA Validate diagnostics. The stale vocabulary batch tests had historical metadata and snapshot assumptions that predated the current Batch 032/033 expansions and guarded IPA applications.
