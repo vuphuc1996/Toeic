@@ -19,22 +19,22 @@
 - Manifest retains **44** runtime JSON integrity fingerprints refreshed for all modified A–Z shards. Existing 1,394 canonical IDs/headwords remain unchanged.
 - Regression coverage includes IPA-005 identity/POS/CEFR/source/empty-value guards, Batch 034 source-evidence/append-only checks, current backlog reconciliation, historical IPA lineage, startup release checks, navigation scroll reset, Service Worker update/cache lifecycle, app-shell precache and Git-blob integrity.
 - Batch 034 editorial QA follow-up: all 40 records reviewed; 6 targeted collocation/example corrections are documented in `reports/VOCABULARY_BATCH_034_EDITORIAL_QA_v2.95.97.md` and guarded by `patches/v2.95.97/batch-002-vocabulary-editorial-corrections.json`. POS/CEFR/IPA/IDs and all 40 headwords are unchanged.
-- PWA update: Service Worker cache revision advanced to `friendly-study-v12` so corrected vocabulary shards are fetched into a fresh cache; application version remains v2.95.97.
+- PWA update: Service Worker cache revision advanced to `friendly-study-v14` so corrected vocabulary shards are fetched into a fresh cache; application version remains v2.95.97.
 - Missing US IPA editorial groups are now reconciled by a read-only audit and CI regression: 145 multi-word compounds, 5 multi-POS divergent entries, 4 competing variants and 17 policy-locked/specialized entries; categories are mutually exclusive, including forklift-n only in the policy-locked group.
 - Weighted measurable curriculum-build index advances to **85.68%**; long-range 5,000-headword coverage is **28.68%**. These are build indicators, not learner attainment or TOEIC readiness.
 - Guided pathway stage presence remains **6/6**. Listening reference: **102** approved, **196** reserve, **298** approved + reserve, **311** rows in wider bank inventory. Reading reference: **200** approved, **87** reserve, separate Part 5 review-only **80**. Reserve/review-only content remains excluded from Mock.
 - Protected scope: IndexedDB v1 schema and learner-local records; all 1,434 canonical IDs/headwords and existing relationships; question IDs, choice IDs, answer keys, scoring and Mock eligibility. No UI/CSS redesign, Cloudflare, backend or hosted AI change. `main` remains protected at `256ca21461e78a7685bed773ddd622a64050e33a`.
 
-- Exact candidate QA source SHA: `e3cb401c350a499b656e58cceaaab94595d350f3` (IPA-006 included; full source-data, regression and PWA cache update set).
-- Exact-SHA validation: [GitHub Validate run 46857447635](https://github.com/vuphuc1996/Toeic/actions/runs/46857447635) — **success**; full Python discovery **1,062 tests, OK**.
-- Pages build and deployment: [GitHub Pages run 46857445994](https://github.com/vuphuc1996/Toeic/actions/runs/46857445994) — **success** on the same candidate SHA.
+- Exact candidate QA source SHA: `abc9253ac4f369e51786120a8e6eef253be7d872` (IPA-007 included; full source-data, regression and PWA cache update set).
+- Exact-SHA GitHub Validate [run 46868530501](https://github.com/vuphuc1996/Toeic/actions/runs/46868530501) **PASS** on `abc9253ac4f369e51786120a8e6eef253be7d872`; full Python unittest discovery **1,067 tests, OK**.
+- Exact-SHA GitHub Pages build and deploy [run 46868528910](https://github.com/vuphuc1996/Toeic/actions/runs/46868528910) **PASS** on the same SHA.
 - The missing-US-IPA backlog is reconciled by a read-only audit and CI regression.
 
 ## Acceptance gates
 
-- Source Release Accepted: **PENDING** for the IPA-007 candidate update.
-- Candidate CI Verified: **PENDING** for the IPA-007 candidate update.
-- Pages Deployment Verified: **PENDING** for the IPA-007 candidate update.
+- Source Release Accepted: **PASS** for exact candidate QA SHA `abc9253ac4f369e51786120a8e6eef253be7d872`.
+- Candidate CI Verified: **PASS** for exact candidate QA SHA `abc9253ac4f369e51786120a8e6eef253be7d872` (Validate run 46868530501; full Python discovery 1,067/1,067).
+- Pages Deployment Verified: **PASS** for exact candidate QA SHA `abc9253ac4f369e51786120a8e6eef253be7d872` (Pages run 46868528910).
 - Installed-PWA / Offline Verified: **UNVERIFIED**.
 - FullSource Package Accepted: **PENDING**; package **NOT GENERATED**.
 - Production Deployment Accepted on `main`: **NOT ACCEPTED**.

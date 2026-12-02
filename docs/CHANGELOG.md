@@ -7,7 +7,8 @@
 - Service Worker cache revision advanced from `friendly-study-v13` to `friendly-study-v14`; application release remains v2.95.97.
 - `franchisor-n`, `notarized-adj`, `underwriting-n` and other unverified/variant entries remain blank; this batch applies only the one alternate spelling with explicit Cambridge US transcription.
 - Candidate-only. No IndexedDB v1, learner data, assessment IDs/answer keys/scoring, Mock eligibility or UI/CSS changes. `main` remains at `256ca21461e78a7685bed773ddd622a64050e33a`.
-- Exact-SHA CI and Pages acceptance are pending for the new IPA-007 candidate tip; the previous IPA-006 QA SHA `e3cb401c350a499b656e58cceaaab94595d350f3` passed 1,065 Python tests and Pages deployment.
+- Exact-SHA GitHub Validate [run 46868530501](https://github.com/vuphuc1996/Toeic/actions/runs/46868530501) **PASS** on `abc9253ac4f369e51786120a8e6eef253be7d872`; full Python unittest discovery **1,067 tests, OK**.
+- Exact-SHA GitHub Pages build and deploy [run 46868528910](https://github.com/vuphuc1996/Toeic/actions/runs/46868528910) **PASS** on the same SHA.
 
 ## Candidate QA follow-up v2.95.97 — IPA-006 exact US pronunciation and current backlog reconciliation (2026-12-02)
 

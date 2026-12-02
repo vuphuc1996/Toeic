@@ -20,8 +20,8 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 - Current release audit: [major release quality audit](reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.97.md).
 - Current change manifest: [change manifest v2.95.97](reports/CHANGE_MANIFEST_v2.95.97.md).
 - Current project progress: [v2.95.95 progress](reports/PROJECT_PROGRESS_v2.95.95.md) and [weighted index](reports/PROJECT_PROGRESS_INDEX_v2.95.95.md). Provisional weighted index **85.68%**; current headword inventory is **1,434 / 5,000 (28.68%)**.
-- Previous exact-SHA QA baseline before IPA-007: `e3cb401c350a499b656e58cceaaab94595d350f3` — [Validate run 46865980297](https://github.com/vuphuc1996/Toeic/actions/runs/46865980297), **1,065 tests PASS**, [Pages run 46865977508](https://github.com/vuphuc1996/Toeic/actions/runs/46865977508) PASS.
-- IPA-007 candidate Validate and Pages acceptance are pending for the new candidate HEAD.
+- Exact-SHA GitHub Validate [run 46868530501](https://github.com/vuphuc1996/Toeic/actions/runs/46868530501) **PASS** on `abc9253ac4f369e51786120a8e6eef253be7d872`; full Python unittest discovery **1,067 tests, OK**.
+- Exact-SHA GitHub Pages build and deploy [run 46868528910](https://github.com/vuphuc1996/Toeic/actions/runs/46868528910) **PASS** on the same SHA.
 - Missing-US-IPA classification is now audited by a read-only 26-shard tool and CI test: 145 compounds, 5 multi-POS, 4 competing variants and 17 policy-locked/specialized IDs, mutually exclusive; `forklift-n` occurs only in the last group.
 - Installed-PWA/offline and physical-device behavior: **UNVERIFIED**. FullSource package: **NOT GENERATED**. Production promotion to `main`: **NOT ACCEPTED**.
 - Protected production comparison baseline: `main` at `256ca21461e78a7685bed773ddd622a64050e33a`; candidate is not promoted.
@@ -39,4 +39,4 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 
 ## Acceptance boundary
 
-Source Release Accepted and Production Deployment Accepted are separate gates. Exact-SHA candidate CI and Pages deployment for IPA-006 QA SHA `e3cb401c350a499b656e58cceaaab94595d350f3` are **PASS**. Installed-PWA/offline behavior and physical-device QA remain **UNVERIFIED**; FullSource package is not generated and production promotion to `main` is not accepted.
+Source Release Accepted and Production Deployment Accepted are separate gates. Exact-SHA candidate CI and Pages deployment for IPA-007 QA SHA `abc9253ac4f369e51786120a8e6eef253be7d872` are **PASS**. Installed-PWA/offline behavior and physical-device QA remain **UNVERIFIED**; FullSource package is not generated and production promotion to `main` is not accepted.

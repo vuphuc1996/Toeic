@@ -43,9 +43,9 @@ Nine additional exact-headword Cambridge US pronunciation values have been appli
 | Manifest integrity | **44** runtime JSON fingerprints; updated for all modified A–Z shards |
 | Service Worker | `friendly-study-v14`; shell and manifest version 2.95.97 |
 | Weighted measurable curriculum-build index | **85.68%** provisional (`1,434 / 3,000` minimum; `28.68%` of 5,000 target) |
-| Candidate exact-SHA CI | **PENDING** for IPA-007 candidate HEAD; previous IPA-006 validation was 1,065 tests PASS |
-| Candidate Pages build/deployment | **PENDING** for IPA-007 candidate HEAD |
-| Final IPA-006 source QA SHA | `e3cb401c350a499b656e58cceaaab94595d350f3` (1,065 Python tests; Validate and Pages PASS) |
+| Candidate exact-SHA CI | **PASS** — [Validate run 46868530501](https://github.com/vuphuc1996/Toeic/actions/runs/46868530501); 1,067 Python tests, SHA `abc9253ac4f369e51786120a8e6eef253be7d872` |
+| Candidate Pages build/deployment | **PASS** — [Pages run 46868528910](https://github.com/vuphuc1996/Toeic/actions/runs/46868528910), same SHA |
+| Final IPA-007 source QA SHA | `abc9253ac4f369e51786120a8e6eef253be7d872` (1,067 Python tests; exact-SHA Validate and Pages PASS) |
 | Batch 034 editorial follow-up | **OPEN** — manual collocation review remains; no vocabulary content changed in the QA-only follow-up |
 | Installed-PWA/offline and physical devices | **UNVERIFIED** |
 | FullSource package | **NOT GENERATED** |
