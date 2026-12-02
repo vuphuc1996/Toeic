@@ -32,9 +32,13 @@ Every selected record was checked against the canonical A–Z shard before appli
 
 - **Multi-POS phonetic divergence** (single `phonetic.us` slot vs contrasting noun/verb/adj stress): `advocate-vn`, `affiliate-n`, `approximate-adjv`, `delegate-v`, `duplicate-adj`.
 - **Competing US pronunciation variants**: `asbestos-n`, `inquiry-n`, `retiree-n`, `withdrawal-n`.
-- **Policy-locked or unverified single-entry forms**: `ventilation-n` (v2.71.0 policy lock), `backorder-n`, `consignor-n`, `counteroffer-n`, `cross-docking-n`, `ductwork-n`, `financing-n`, `forklift-n` (Batch 032), `franchisor-n`, `groundskeeping-n`, `incurrence-n`, `invoiceable-adj`, `noncompliant-adj`, `notarized-adj`, `round-trip-adj`, `sole-source-adj`, `underwriting-n`, `warehouseman-n`, `year-end-n`.
+- **Policy-locked or unverified single-entry forms**: `ventilation-n` (v2.71.0 policy lock), `backorder-n`, `consignor-n`, `counteroffer-n`, `cross-docking-n`, `ductwork-n`, `financing-n`, `forklift-n` (Batch 032), `franchisor-n`, `groundskeeping-n`, `incurrence-n`, `invoiceable-adj`, `noncompliant-adj`, `notarized-adj`, `round-trip-adj`, `sole-source-adj`, `underwriting-n`, `year-end-n`.
 - **Multi-word compounds (145 entries)**: standard dictionaries rarely publish single-entry open-compound US IPA; held for separate compound pronunciation review (including 39 remaining Batch 032 compounds + 1 `forklift-n`).
 
 ## Application ledger
 
 `patches/v2.95.97/batch-001-us-ipa-application.json` contains the guarded operations, exact canonical identity guards, Cambridge source URLs, normalized IPA values and precondition checks.
+
+## Subsequent review
+
+The exact-headword Cambridge US pronunciation for `warehouseman` was subsequently verified and applied in **IPA-006** to canonical `warehouseman-n` only. See [IPA-006 report](US_IPA_REVIEW_BATCH_006_v2.95.97.md). It is therefore no longer part of the current 172-record blank backlog.
