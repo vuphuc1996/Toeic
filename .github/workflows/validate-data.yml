@@ -166,6 +166,10 @@ jobs:
         run: python -m unittest discover -s tools/tests -p 'test_missing_ipa_review_queue.py' -v
       - name: Unit tests — current-release canonical missing IPA inventory
         run: python -m unittest discover -s tools/tests -p 'test_missing_ipa_current_inventory.py' -v
+      - name: Unit tests — exclusive missing US IPA backlog classification
+        run: python -m unittest discover -s tools/tests -p 'test_ipa_backlog_classification.py' -v
+      - name: Audit current missing US IPA classification
+        run: python tools/audit_ipa_backlog_classification.py
       - name: Generate release-keyed missing US IPA review inventory (read-only)
         run: |
           VERSION=$(python -c "import json; print(json.load(open('data/manifest.json', encoding='utf-8'))['version'])")

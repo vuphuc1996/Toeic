@@ -1,0 +1,100 @@
+"""Regression tests for exclusive v2.95.97 missing-US-IPA backlog classification."""
+from __future__ import annotations
+
+import json
+import unittest
+from pathlib import Path
+
+from tools.audit_ipa_backlog_classification import (
+    EXPECTED_MISSING,
+    MULTI_POS_IDS,
+    POLICY_LOCKED_IDS,
+    VARIANT_IDS,
+    classify_missing,
+    load_inventory,
+)
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+class IpaBacklogClassificationTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.records, cls.manifest = load_inventory()
+        cls.result = classify_missing(cls.records)
+
+    def test_canonical_ipa_balance_reconciles(self):
+        self.assertEqual(self.manifest["version"], "2.95.97")
+        self.assertEqual(self.manifest["totalWords"], 1434)
+        self.assertEqual(self.result["populated_us_ipa"], 1261)
+        self.assertEqual(self.result["missing_us_ipa"], EXPECTED_MISSING)
+        self.assertEqual(
+            self.result["populated_us_ipa"] + self.result["missing_us_ipa"],
+            self.result["canonical_total"],
+        )
+        self.assertEqual(self.result["coverage_percent"], 87.94)
+
+    def test_four_groups_are_mutually_exclusive_and_complete(self):
+        groups = self.result["groups"]
+        self.assertEqual(
+            self.result["group_counts"],
+            {
+                "multi_word_compounds": 145,
+                "multi_pos_divergent": 5,
+                "competing_us_variants": 4,
+                "policy_locked_specialized": 19,
+            },
+        )
+        flattened = [rid for group in groups.values() for rid in group]
+        self.assertEqual(len(flattened), len(set(flattened)))
+        expected_missing = {
+            rid for rid, row in self.records.items()
+            if not (row.get("phonetic") or {}).get("us", "").strip()
+        }
+        self.assertEqual(set(flattened), expected_missing)
+        self.assertEqual(set(groups["multi_pos_divergent"]), MULTI_POS_IDS)
+        self.assertEqual(set(groups["competing_us_variants"]), VARIANT_IDS)
+        self.assertEqual(set(groups["policy_locked_specialized"]), POLICY_LOCKED_IDS)
+
+    def test_compound_group_contains_only_multiword_or_hyphenated_forms(self):
+        for rid in self.result["groups"]["multi_word_compounds"]:
+            word = str(self.records[rid].get("word") or "")
+            self.assertGreaterEqual(
+                len(word.replace("-", " ").split()),
+                2,
+                f"{rid} ({word}) is not a multi-word/hyphenated compound",
+            )
+
+    def test_forklift_is_counted_once_in_policy_locked_group(self):
+        groups = self.result["groups"]
+        self.assertIn("forklift-n", groups["policy_locked_specialized"])
+        self.assertNotIn("forklift-n", groups["multi_word_compounds"])
+        batch032 = json.loads(
+            (ROOT / "data/vocabulary/batch-032.json").read_text(encoding="utf-8")
+        )
+        batch032_ids = {row["id"] for row in batch032["words"]}
+        self.assertEqual(len(batch032_ids), 40)
+        self.assertEqual(
+            len(batch032_ids & set(groups["multi_word_compounds"])),
+            39,
+        )
+        self.assertEqual(
+            batch032_ids & set(groups["policy_locked_specialized"]),
+            {"forklift-n"},
+        )
+
+    def test_report_and_ci_register_the_exclusive_audit(self):
+        report = (
+            ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md"
+        ).read_text(encoding="utf-8")
+        self.assertIn("forklift-n is not counted in this group", report)
+        self.assertIn("145** multi-word open/hyphenated compounds + **5**", report)
+        workflow = (
+            ROOT / ".github/workflows/validate-data.yml"
+        ).read_text(encoding="utf-8")
+        self.assertIn("test_ipa_backlog_classification.py", workflow)
+        self.assertIn("tools/audit_ipa_backlog_classification.py", workflow)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
