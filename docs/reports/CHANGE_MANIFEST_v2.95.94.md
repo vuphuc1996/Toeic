@@ -15,7 +15,7 @@ Date: 2026-12-02 · Branch: `candidate` · Previous reviewed application release
 | `sw.js` | Runtime marker 2.95.94; UI cache revision friendly-study-v8 |
 | `tools/tests/test_vocabulary_batch_032.py` | Retain historical Batch 032 checks while accounting for Batch 033 suffix and the 1,394-word inventory |
 | `tools/tests/test_vocabulary_batch_033.py` | New evidence, ID, CEFR/POS, IPA, append-only and baseline regression tests |
-| `tools/tests/test_release_shell_coherence.py`, `test_friendly_study_ui.py` | Expect friendly-study-v8 and current release marker |
+| `tools/tests/test_release_shell_coherence.py`, `test_friendly_study_ui.py` | Expect friendly-study-v8/current release; guard single-node `querySelector` misuse |
 | `.github/workflows/validate-data.yml` | Register Batch 033 regression suite |
 | `docs/reports/*v2.95.94*`, `README.md`, `docs/MASTER_STATUS.md`, `docs/CHANGELOG.md` | Evidence audit, progress dashboard, status, change and acceptance documentation |
 
@@ -35,3 +35,14 @@ The v2.95.94 candidate update was committed in isolated commits for the source-e
 ## Acceptance boundary
 
 This manifest inventories repository changes; it is not a claim that exact-SHA CI, Pages deployment, installed-PWA/offline behavior, device QA, independent editorial review or production promotion has passed.
+
+## Continued candidate QA — current US IPA inventory reconciliation
+
+- `tools/tests/test_ipa_review_batch_v29590.py` and `test_ipa_verified_patch_v29590.py`: update only the assertion for the current manifest version to v2.95.94; preserve each patch's historical base/target release IDs and keep patch records unapplied.
+- `tools/tests/test_ipa_backfill_v29587.py`: preserve the Batch 030 historical identity set by excluding later Batch 031, Batch 032 and Batch 033 additions; current coverage is asserted as 1,189/1,394 with 205 blank.
+- `tools/tests/test_missing_ipa_current_inventory.py`: assert all Batch 032 IDs remain in the queue and all Batch 033 IDs remain populated/outside the queue.
+- `tools/tests/test_release_doc_sync.py`: reconcile current inventory metrics and explicit Source/CI/Pages/FullSource/offline/production gates.
+- `docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.94.md`: release-keyed read-only backlog summary with A–Z counts and CEFR distribution.
+- `README.md`, `docs/README.md`, `docs/versions/CURRENT_VERSION.md`, changelog and master status: sync current backlog statistics and label v2.95.87 Validate/Pages run IDs as historical only.
+
+The QA continuation does not write any canonical IPA values. No application version marker change or runtime data mutation is included in this QA-only continuation.
