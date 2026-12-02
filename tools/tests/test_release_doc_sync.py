@@ -149,12 +149,12 @@ class ReleaseDocSyncTests(unittest.TestCase):
         self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.94.md", self.docs_readme)
         declared_by_letter = {
             letter: int(count)
-            for letter, count in re.findall(r"\\|\\s*([A-Z])\\s*\\|\\s*(\\d+)\\s*\\|", report)
+            for letter, count in re.findall(r"[|]\s*([A-Z])\s*[|]\s*(\d+)\s*[|]", report)
         }
         self.assertEqual(declared_by_letter, actual_by_letter)
         declared_by_cefr = {
             level: int(count)
-            for level, count in re.findall(r"\\|\\s*(A2|B1|B2|C1)\\s*\\|\\s*(\\d+)\\s*\\|", report)
+            for level, count in re.findall(r"[|]\s*(A2|B1|B2|C1)\s*[|]\s*(\d+)\s*[|]", report)
         }
         self.assertEqual(
             declared_by_cefr,
