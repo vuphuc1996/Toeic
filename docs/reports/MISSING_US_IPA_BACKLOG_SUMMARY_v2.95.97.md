@@ -33,7 +33,7 @@ Reconciliation: **1,262 populated + 172 blank = 1,434 canonical headwords**. Cou
 | M | 5 | Z | 1 |
 | **A–M subtotal** | **99** | **N–Z subtotal** | **73** |
 
-Total remaining: **173**.
+Total remaining: **172**.
 
 ## Remaining backlog by existing editorial CEFR tags
 
@@ -43,7 +43,7 @@ Total remaining: **173**.
 | B1 | 41 |
 | B2 | 93 |
 | C1 | 31 |
-| **Total** | **173** |
+| **Total** | **172** |
 
 These are current editorial CEFR tags attached to the blank headwords. They are not external CEFR certification and are not used to infer pronunciation.
 
