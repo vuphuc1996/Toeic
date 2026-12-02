@@ -25,6 +25,19 @@ Date: 2026-12-02 · Primary branch: `candidate`
 | Learner data | IndexedDB contract | v1 unchanged; no migration |
 | Assessment safety | question/choice IDs, answer keys, scoring and Mock eligibility | No Batch 033 changes |
 
+## US IPA inventory reconciliation
+
+| Measure | Result |
+|---|---:|
+| Canonical headwords | 1,394 |
+| US IPA populated | 1,189 (85.29%) |
+| US IPA blank | 205 (14.71%) |
+| Batch 032 additions still blank | 40/40 |
+| Batch 033 additions populated | 40/40 |
+| Batch 031 source-rechecked candidates still unapplied | 14 |
+
+The 205-item backlog is now summarized in `MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.94.md`. The audit is read-only; CMUdict candidates remain review-only and no pronunciation is inferred or automatically applied.
+
 ## Data quality caveat
 
 The Batch 033 evidence audit validates the embedded evidence ledger's internal completeness and the consistency of its headword/POS/US IPA fields and per-record Cambridge URLs. It does **not** mean all 40 external dictionary pages were independently reopened during this integration pass. Sense selection, examples, translations and collocations need a separate editorial review gate. CEFR labels remain editorial estimates, not official classifications.
