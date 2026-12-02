@@ -1,5 +1,6 @@
 """Regression checks for TOEIC vocabulary expansion Batch 029."""
 from __future__ import annotations
+import copy
 import json
 import unittest
 from pathlib import Path
@@ -16,6 +17,14 @@ class VocabularyBatch029Tests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = read_json("data/manifest.json")
         cls.batch = read_json("data/vocabulary/batch-029.json")
+        cls.batch_031 = read_json("data/vocabulary/batch-031.json")
+        cls.batch_032 = read_json("data/vocabulary/batch-032.json")
+        cls.batch_033 = read_json("data/vocabulary/batch-033.json")
+        cls.ipa_operations = {}
+        for ledger_path in ("patches/v2.95.95/batch-001-us-ipa-application.json",
+                            "patches/v2.95.96/batch-001-us-ipa-application.json"):
+            ledger = read_json(ledger_path)
+            cls.ipa_operations.update({item["id"]: item["new"] for item in ledger["operations"]})
         cls.canonical = {}
         cls.canonical_letter = {}
         cls.by_word = {}
@@ -33,12 +42,18 @@ class VocabularyBatch029Tests(unittest.TestCase):
         self.assertEqual(len(self.batch["words"]), 60)
         ids = [row["id"] for row in self.batch["words"]]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(self.manifest["totalWords"], 1354)
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1314)
+        self.assertEqual(self.manifest["totalWords"], 1394)
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1354)
         profile_1221 = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1221)
-        self.assertEqual(profile_1221["releaseAdditionIds"][:60], ids)
-        self.assertEqual(profile_1221["releaseAdditionIds"][-40:], [row["id"] for row in read_json("data/vocabulary/batch-032.json")["words"]])
-        self.assertEqual(len(profile_1221["releaseAdditionIds"]), 133)
+        expected_lineage = (
+            ids
+            + [row["id"] for row in self.batch_031["words"]]
+            + [row["id"] for row in self.batch_032["words"]]
+            + [row["id"] for row in self.batch_033["words"]]
+        )
+        self.assertEqual(profile_1221["releaseAdditionIds"], expected_lineage)
+        self.assertEqual(len(profile_1221["releaseAdditionIds"]), 173)
+        self.assertEqual(self.manifest["totalWords"], 1221 + len(expected_lineage))
         self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
         self.assertEqual(self.batch["ipaSummary"]["populated"], 0)
         self.assertEqual(self.batch["ipaSummary"]["leftBlank"], 60)
@@ -47,7 +62,14 @@ class VocabularyBatch029Tests(unittest.TestCase):
     def test_every_batch_record_matches_its_canonical_letter_inventory(self):
         for row in self.batch["words"]:
             self.assertIn(row["id"], self.canonical)
-            self.assertEqual(self.canonical[row["id"]], row)
+            current = copy.deepcopy(self.canonical[row["id"]])
+            historical = copy.deepcopy(row)
+            expected_ipa = self.ipa_operations.get(row["id"])
+            if expected_ipa:
+                self.assertFalse((historical.get("phonetic") or {}).get("us", "").strip())
+                self.assertEqual((current.get("phonetic") or {}).get("us"), expected_ipa)
+                current.setdefault("phonetic", {}).pop("us", None)
+            self.assertEqual(current, historical)
             self.assertEqual(row["word"][0].upper(), self.canonical_letter[row["id"]])
             self.assertEqual(row["cefr_level"], row["senses"][0]["cefr_level"])
             self.assertEqual(row["word_family"], [])

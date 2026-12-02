@@ -36,7 +36,7 @@ class VocabularyBatch032Tests(unittest.TestCase):
         self.assertEqual(len(self.batch["words"]), 40)
         ids = [row["id"] for row in self.batch["words"]]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(self.manifest["version"], "2.95.95")
+        self.assertEqual(self.manifest["version"], "2.95.96")
         self.assertEqual(self.manifest["previousReleaseTotalWords"], 1354)
         self.assertEqual(self.manifest["totalWords"], 1394)
         batch33_ids = [row["id"] for row in self.batch33["words"]]
@@ -44,7 +44,10 @@ class VocabularyBatch032Tests(unittest.TestCase):
         self.assertEqual(self.batch33["count"], 40)
         self.assertEqual(self.batch33["version"], "2.95.94")
         profile = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1314)
-        self.assertEqual(profile["releaseAdditionIds"], ids)
+        batch33_ids = [row["id"] for row in self.batch33["words"]]
+        self.assertEqual(profile["releaseAdditionIds"], ids + batch33_ids)
+        self.assertEqual(len(profile["releaseAdditionIds"]), 80)
+        self.assertEqual(self.manifest["totalWords"], 1314 + len(profile["releaseAdditionIds"]))
         self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
         self.assertEqual(self.batch["ipaSummary"]["populated"], 0)
         self.assertEqual(self.batch["ipaSummary"]["leftBlank"], 40)

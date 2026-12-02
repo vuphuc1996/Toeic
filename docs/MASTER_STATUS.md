@@ -1,3 +1,10 @@
+## Candidate QA continuation v2.95.96 — 2026-12-02 (batch 029/031/032/033 regression synchronization; candidate only)
+
+- Continued from exact-SHA Validate diagnostics. The stale vocabulary batch tests had historical metadata and snapshot assumptions that predated the current Batch 032/033 expansions and guarded IPA applications.
+- Batch 029 now reconciles current total 1,394 / previous release 1,354, its complete 173-ID lineage after the 1,221 baseline (Batch 029 + 031 + 032 + 033), and compares current records to historical snapshots while normalizing only ledger-declared `phonetic.us` values from v2.95.95 and v2.95.96.
+- Batch 031 now reconciles total 1,394 / previous release 1,354, the current 40-ID Batch 033 releaseAdditionIds list, and its full 113-ID lineage from the 1,281 baseline (Batch 031 + 032 + 033). Its canonical snapshot comparison only normalizes ledger-listed US IPA mutations.
+- Batch 032 profile from 1,314 now requires Batch 032 + Batch 033 IDs (80 total); Batch 032's 40 source rows remain deliberately blank. Batch 032 and 033 test metadata now recognizes current manifest v2.95.96 while preserving historical source batch versions.
+- No canonical vocabulary, meanings, examples, collocations, POS/CEFR, learner data, IndexedDB, app runtime or PWA files were changed in this QA follow-up.
 ## Candidate QA follow-up v2.95.96 — 2026-12-02 (Batch 028 source lineage; candidate only)
 
 - The Batch 028 regression's second run exposed two omitted test setup fields and a stale lineage slice assumption. The current 1,181-headword repair profile includes five exact expansion groups in order: Batch 028 (40), Batch 029 (60), Batch 031 (33), Batch 032 (40), Batch 033 (40), for 213 additional IDs and a current total of 1,394.
