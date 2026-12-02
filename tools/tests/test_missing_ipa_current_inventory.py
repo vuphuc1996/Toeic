@@ -27,6 +27,36 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         self.assertEqual(set(actual), expected)
         self.assertEqual(len(actual), len(expected))
 
+    def test_current_release_ipa_balance_reconciles_to_manifest(self):
+        self.assertEqual(self.manifest["version"], "2.95.94")
+        self.assertEqual(self.manifest["totalWords"], 1394)
+        populated = sum(
+            bool((row.get("phonetic") or {}).get("us", "").strip())
+            for row in self.records.values()
+        )
+        self.assertEqual(populated, 1189)
+        self.assertEqual(len(self.queue), 205)
+        self.assertEqual(populated + len(self.queue), self.manifest["totalWords"])
+
+    def test_batch_032_remains_in_missing_queue_and_batch_033_is_not_missing(self):
+        batch032 = json.loads((ROOT / "data/vocabulary/batch-032.json").read_text(encoding="utf-8"))
+        batch033 = json.loads((ROOT / "data/vocabulary/batch-033.json").read_text(encoding="utf-8"))
+        queue_ids = {row["id"] for row in self.queue}
+        batch032_ids = {row["id"] for row in batch032["words"]}
+        batch033_ids = {row["id"] for row in batch033["words"]}
+        self.assertEqual(len(batch032_ids), 40)
+        self.assertEqual(len(batch033_ids), 40)
+        self.assertTrue(batch032_ids.issubset(queue_ids))
+        self.assertTrue(batch033_ids.isdisjoint(queue_ids))
+        self.assertTrue(all(
+            not (self.records[rid].get("phonetic") or {}).get("us", "").strip()
+            for rid in batch032_ids
+        ))
+        self.assertTrue(all(
+            (self.records[rid].get("phonetic") or {}).get("us", "").strip()
+            for rid in batch033_ids
+        ))
+
     def test_new_vocabulary_batch_029_is_included_in_the_queue(self):
         batch = json.loads((ROOT / "data/vocabulary/batch-029.json").read_text(encoding="utf-8"))
         expected = {row["id"] for row in batch["words"] if not (row.get("phonetic") or {}).get("us", "").strip()}
