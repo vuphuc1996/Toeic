@@ -92,10 +92,11 @@ class ReleaseDocSyncTests(unittest.TestCase):
         self.assertNotIn("Candidate CI Verified (`v2.95.87`) | **PENDING**", self.readme)
 
     def test_inventory_totals_consistency_across_docs(self):
-        # Vocabulary & Guided Pathway
-        self.assertIn("1,354", self.current_version)
-        self.assertIn("1,149", self.current_version)
+        # Current canonical vocabulary and US IPA coverage
+        self.assertIn("1,394", self.current_version)
+        self.assertIn("1,189", self.current_version)
         self.assertIn("205", self.current_version)
+        self.assertIn("1,354", self.current_version)  # immediately preceding release inventory
         self.assertIn("6/6", self.current_version)
 
         # Listening
@@ -113,6 +114,18 @@ class ReleaseDocSyncTests(unittest.TestCase):
         self.assertIn("256ca21461e78a7685bed773ddd622a64050e33a", self.readme)
         self.assertIn("256ca21461e78a7685bed773ddd622a64050e33a", self.current_version)
         self.assertIn("256ca21461e78a7685bed773ddd622a64050e33a", self.master_status)
+
+    def test_ipa_backlog_metrics_match_current_inventory(self):
+        manifest = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))
+        records = []
+        for entry in manifest["letters"]:
+            payload = json.loads((ROOT / entry["file"].removeprefix("./")).read_text(encoding="utf-8"))
+            records.extend(payload["words"])
+        populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in records)
+        missing = len(records) - populated
+        self.assertEqual((len(records), populated, missing), (1394, 1189, 205))
+        self.assertIn("1,189 / 1,394 (85.29%)", self.current_version)
+        self.assertIn("205", self.current_version)
 
     def test_ci_registers_release_doc_sync_test(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
