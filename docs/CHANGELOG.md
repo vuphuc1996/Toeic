@@ -10,6 +10,7 @@
 - No change to IndexedDB v1, learner-local records, assessment IDs/answer keys/scoring/Mock eligibility, reserve exclusions, UI/CSS layout, Cloudflare/backend or `main`.
 - Exact-SHA GitHub Actions and Pages evidence remains pending for the final candidate tip; installed-PWA/offline, physical-device and FullSource-package acceptance are not claimed.
 - Post-commit Validate follow-up: the historical Batch 029 IPA test now derives blank/already-populated subsets from the current canonical records instead of requiring all 60 archived source rows to remain blank.
+- Follow-up QA also corrected the historical Word Family snapshot reconstruction: both post-baseline 40-record additions (Batch 032 and Batch 033) are excluded when rebuilding the 1,314-headword pre-Batch-032 graph; current canonical inventory assertion is 1,394.
 ## v2.95.95 — Batch 031 guarded US IPA application (2026-12-02)
 
 - Applied 14 Cambridge US pronunciation values from the previously source-verified Batch 031 patch, each guarded by canonical ID/headword/POS and an empty existing `phonetic.us` value. Only `phonetic.us` is written.
