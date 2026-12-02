@@ -1,3 +1,13 @@
+## v2.95.94 — Vocabulary Batch 033 and release synchronization (2026-12-02)
+
+- Added 40 canonical vocabulary records: 17 verbs, 15 adjectives and 8 adverbs; inventory increases from 1,354 to 1,394. Batch 033 carries 40 unique IDs, 40 structured source-evidence rows, 40 populated US IPA values and CEFR delta A2 +2 / B1 +11 / B2 +21 / C1 +6.
+- Added `VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md`, a structural/internal-consistency audit of the embedded evidence ledger. It explicitly does not claim that every external page was independently reopened or that all lexical/editorial fields have passed independent review.
+- Synchronized `data/manifest.json`, `package.json`, `index.html`, `assets/js/app.js`, `assets/js/mock-engine.js` and `sw.js` to v2.95.94; bumped the Service Worker UI cache revision from `friendly-study-v7` to `friendly-study-v8`.
+- Added Batch 033 regression tests and registered them in `.github/workflows/validate-data.yml`; updated Batch 032 tests to retain its historical append-only checks in the combined 1,394-headword inventory. Updated release-shell and Friendly Study cache revision assertions.
+- Preserved all prior canonical vocabulary IDs/relations; Batch 033 adds no Word Family/reciprocal edges. Batch 032's 40 blank US IPA fields remain blank. Question banks, question/choice IDs, answer keys, scoring, Mock eligibility, reserve exclusions, IndexedDB v1 and learner-local records are unchanged. No UI redesign, backend or Cloudflare work.
+- Updated the provisional measurable curriculum-build index to 85.42% using the unchanged 100% weight model and 3,000-headword minimum denominator; vocabulary numerator is now 1,394. The separate 5,000-word expansion target is 27.88% complete by inventory count.
+- Acceptance boundary: exact-SHA Actions/Pages status must be verified after final commits; installed PWA/offline/device tests and editorial source review remain separate. No FullSource package or production promotion is claimed.
+
 ## v2.95.93 — Isolated Page Navigation Scroll Reset Fix (2026-12-01)
 
 - Fixed `navigate(page)` in `assets/js/app.js` so switching from any scrolled page (such as `Lộ trình học` / `foundation`) to another page (such as `Từ vựng` / `dictionary`) resets page-level scroll position cleanly to `(0, 0)` immediately and confirms post-layout via `requestAnimationFrame`.
