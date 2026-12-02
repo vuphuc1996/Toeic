@@ -120,14 +120,48 @@ class ReleaseDocSyncTests(unittest.TestCase):
     def test_ipa_backlog_metrics_match_current_inventory(self):
         manifest = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))
         records = []
+        actual_by_letter = {}
+        actual_by_cefr = {}
         for entry in manifest["letters"]:
             payload = json.loads((ROOT / entry["file"].removeprefix("./")).read_text(encoding="utf-8"))
+            blank_rows = [
+                row for row in payload["words"]
+                if not (row.get("phonetic") or {}).get("us", "").strip()
+            ]
             records.extend(payload["words"])
+            actual_by_letter[entry["letter"]] = len(blank_rows)
+            for row in blank_rows:
+                levels = sorted({
+                    str(sense.get("cefr_level") or "")
+                    for sense in row.get("senses", [])
+                    if sense.get("cefr_level")
+                })
+                key = "/".join(levels) if levels else "unclassified"
+                actual_by_cefr[key] = actual_by_cefr.get(key, 0) + 1
+
         populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in records)
         missing = len(records) - populated
         self.assertEqual((len(records), populated, missing), (1394, 1189, 205))
         self.assertIn("1,189 / 1,394 (85.29%)", self.current_version)
         self.assertIn("205", self.current_version)
+
+        report = (ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.94.md").read_text(encoding="utf-8")
+        self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.94.md", self.docs_readme)
+        declared_by_letter = {
+            letter: int(count)
+            for letter, count in re.findall(r"\\|\\s*([A-Z])\\s*\\|\\s*(\\d+)\\s*\\|", report)
+        }
+        self.assertEqual(declared_by_letter, actual_by_letter)
+        declared_by_cefr = {
+            level: int(count)
+            for level, count in re.findall(r"\\|\\s*(A2|B1|B2|C1)\\s*\\|\\s*(\\d+)\\s*\\|", report)
+        }
+        self.assertEqual(
+            declared_by_cefr,
+            {level: count for level, count in actual_by_cefr.items() if level in {"A2", "B1", "B2", "C1"}},
+        )
+        self.assertEqual(sum(declared_by_letter.values()), 205)
+        self.assertEqual(sum(declared_by_cefr.values()), 205)
 
     def test_ci_registers_release_doc_sync_test(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
