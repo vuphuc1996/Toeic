@@ -30,7 +30,7 @@ class UsIpaReviewBatchV29590Tests(unittest.TestCase):
         cls.records = [record for patch in cls.patches for record in patch["records"]]
 
     def test_batch_metadata_and_version_lineage(self):
-        self.assertEqual(self.manifest["version"], "2.95.92")
+        self.assertEqual(self.manifest["version"], "2.95.93")
         self.assertEqual([patch["batchId"] for patch in self.patches], [
             "v2.95.90-us-ipa-001",
             "v2.95.90-us-ipa-002",

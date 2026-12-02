@@ -51,7 +51,7 @@ class FriendlyStudyUiTests(unittest.TestCase):
         version = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))["version"]
         self.assertIn(f"friendly-study.css?__release={version}", HTML)
         self.assertIn("./assets/css/friendly-study.css", SW)
-        self.assertIn("friendly-study-v6", SW)
+        self.assertIn("friendly-study-v7", SW)
 
     def test_practice_mode_collection_selectors_are_iterable(self):
         start = APP.index("function refreshPracticeModeAvailability()")
@@ -232,7 +232,10 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn('<a class="skip-link" href="#main-content">Bỏ qua đến nội dung chính</a>', HTML)
         self.assertIn('<main class="main-area" id="main-content" tabindex="-1">', HTML)
         self.assertGreaterEqual(HTML.count('aria-current="page"'), 2)
-        navigate = APP.split("function navigate(page){", 1)[1].split("\\nfunction ", 1)[0]
+        navigate = APP.split("function navigate(page){", 1)[1].split("function filteredWords(", 1)[0]
+        self.assertIn("$$('[data-page]').forEach", navigate)
+        self.assertNotIn("behavior:'smooth'", navigate)
+        self.assertIn("resetMainNavigationScroll(page)", navigate)
         self.assertIn("b.setAttribute('aria-current','page')", navigate)
         self.assertIn("b.removeAttribute('aria-current')", navigate)
 

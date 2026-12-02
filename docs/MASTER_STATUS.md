@@ -1,3 +1,11 @@
+## Candidate bug-fix release v2.95.93 — 2026-12-01 (Isolated navigation scroll reset; candidate only)
+
+- Fixed `navigate(page)` in `assets/js/app.js` with `applyMainNavigationScrollReset()` and `resetMainNavigationScroll()` so switching pages instantaneously resets page-level scroll roots (`document.scrollingElement`, `document.documentElement`, `document.body`, `#main-content`, `window.scrollTo` with `behavior: 'instant'`) to `(0, 0)` immediately and confirms post-layout via `requestAnimationFrame`. Also fixed `$$('[data-page]').forEach(...)` in `navigate(page)` so desktop sidebar and mobile bottom-nav active/`aria-current="page"` state updates and page-reset logic never abort on a single-element query.
+- Preserved current scroll position when clicking the already-active navigation item (`page === state.activePage`) and left all internal scroll containers (`.learning-focus-content`, `.robot-chat-log`, `.robot-quick-prompts`, `.word-table-wrap`, `.modal`, `#alphabetFilter`) untouched.
+- Added Node behavioral regression suite `tools/tests/navigation-scroll-reset.mjs` (registered in `.github/workflows/validate-data.yml`) and source checks in `tools/tests/test_friendly_study_ui.py`; synchronized release markers (`v2.95.93`) and Service Worker `UI_CACHE_REVISION` (`friendly-study-v7`).
+- Protected scope: zero changes to vocabulary/Batch 032 data, 44 JSON `integrity` hashes, CSS design tokens, HTML layout, question banks, IDs, answer keys, scoring, Mock eligibility, IndexedDB v1, learner records, backend, or `main` (`256ca21461e78a7685bed773ddd622a64050e33a`).
+- Verification boundary: live Chromium/Playwright browser verification was not run (Playwright/Chromium binaries unavailable in this sandbox); remote GitHub Actions Validate, GitHub Pages deployment, FullSource ZIP packaging, installed-PWA offline propagation, and physical-device QA remain separate acceptance gates pending execution on the committed `v2.95.93` candidate SHA.
+
 ## Candidate data quality release v2.95.92 — 2026-12-01 (Batch 032 source verification & remediation; candidate only)
 
 - Verified all **40/40** Batch 032 canonical noun records against opened Cambridge Dictionary (`40/40` + variant/cross-ref URLs), Oxford Learner's Dictionaries (`16/40`), Merriam-Webster (`8/40`), Longman LDOCE (`cash-advance`), eCFR `19 CFR §111.1`, IRS Publications 463 & 15, WTO Rules of Origin / RTA, Encyclopædia Britannica, and ASCM/APICS standards (`docs/reports/VOCABULARY_BATCH_032_SOURCE_VERIFICATION_v2.95.92.md`).
@@ -68,7 +76,7 @@
 
 # TOEIC Dictionary — Master Status
 
-**Phiên bản mã nguồn đang kiểm kê:** v2.95.92
+**Phiên bản mã nguồn đang kiểm kê:** v2.95.93
 
 ## Previous release detail — v2.95.89
 

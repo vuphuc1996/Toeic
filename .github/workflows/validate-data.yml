@@ -446,6 +446,7 @@ jobs:
           node tools/tests/legacy-google-ai.mjs
           node tools/tests/learner-data-backup.mjs
           node tools/tests/learner-data-backup-integration.mjs
+          node tools/tests/navigation-scroll-reset.mjs
 
       - name: Unit tests — related term explanation context
         run: python -m unittest discover -s tools/tests -p 'test_related_term_explanation_context.py' -v

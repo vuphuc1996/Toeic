@@ -23,21 +23,21 @@ An offline-first, TOEIC-focused English vocabulary and practice PWA. The project
 
 ## Current candidate status
 
-Batch 032 source verification & vocabulary quality completion (**v2.95.92**): verified all **40/40** Batch 032 noun records against opened Cambridge, Oxford, Merriam-Webster, Longman, eCFR, IRS, WTO, Britannica, and ASCM/APICS sources (**14** verified unchanged, **26** remediated identically across `data/vocabulary/batch-032.json` and 13 letter shards; **0 `HOLD`**). Canonical inventory remains **1,354** headwords (**1,314** predecessor records untouched in exact `v2.95.89` order; US IPA **1,149 / 1,354 = 84.86%** populated with **205** intentionally blank; zero inferred Word Family links). Exact-SHA remote CI and Pages verification for `v2.95.92` remain pending until pushed; `main` remains untouched.
+Isolated navigation scroll-reset fix (**v2.95.93**): fixed `navigate(page)` in `assets/js/app.js` with `resetMainNavigationScroll()` / `applyMainNavigationScrollReset()` and `$$('[data-page]')` so switching to a different page instantaneously resets page-level scroll roots (`document.scrollingElement`, `document.documentElement`, `document.body`, `#main-content`, `window`) to `(0, 0)` while preserving active-page scroll and all internal scroll containers. Vocabulary/Batch 032 (**1,354** headwords; US IPA **1,149 / 1,354 = 84.86%**; 44 JSON `integrity` hashes), question banks, CSS/HTML layout, and IndexedDB v1 remain untouched. Exact-SHA remote CI and Pages verification for `v2.95.93` remain pending until pushed; `main` remains untouched.
 
 | Item | Current state |
 | --- | --- |
-| Application version | **v2.95.92** |
+| Application version | **v2.95.93** |
 | Development branch | `candidate` |
-| Starting baseline HEAD (`v2.95.91`) | `6d74a917f2d23da698ac6928221c9e66c7edbfb6` |
+| Starting baseline HEAD (`v2.95.92`) | `902b0f013049dbc52629be5cdc4b8efc03a76c85` |
 | Latest CI-validated predecessor SHA (`v2.95.87`) | `9a469e8b35fe50aac8c23a41640fb7d2741cd095` |
 | GitHub Actions Validate (`v2.95.87` historical predecessor) | **SUCCESS** — [run 46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) (934 Python tests PASS) |
-| Recent candidate exact-SHA Validate predecessors | **SUCCESS** — `v2.95.89` [run 46574298347](https://github.com/vuphuc1996/Toeic/actions/runs/46574298347) (980/980 tests on `431a469b834ea98e9cecc650221bdfce26921b95`); `v2.95.91` [run 46635349481](https://github.com/vuphuc1996/Toeic/actions/runs/46635349481) (1,015/1,015 tests on `6e0df07694832c41d1cd3f7506cfcc22375fcb6f`); not evidence for `v2.95.92` |
+| Recent candidate exact-SHA Validate predecessors | **SUCCESS** — `v2.95.89` [run 46574298347](https://github.com/vuphuc1996/Toeic/actions/runs/46574298347) (980/980 tests on `431a469b834ea98e9cecc650221bdfce26921b95`); `v2.95.91` [run 46635349481](https://github.com/vuphuc1996/Toeic/actions/runs/46635349481) (1,015/1,015 tests on `6e0df07694832c41d1cd3f7506cfcc22375fcb6f`); not evidence for `v2.95.93` |
 | GitHub Pages deployment (`v2.95.87` historical predecessor) | **DEPLOYED (candidate)** — [run 46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) |
 | Recent candidate Pages deployments | **SUCCESS (predecessor SHAs)** — `v2.95.89` [run 46566404414](https://github.com/vuphuc1996/Toeic/actions/runs/46566404414) (`ff80c02fbb08cfa27cdc2b674298353f52a4949b`); `v2.95.91` [run 46635348369](https://github.com/vuphuc1996/Toeic/actions/runs/46635348369) (`6e0df07694832c41d1cd3f7506cfcc22375fcb6f`) |
 | Production promotion | **Not accepted** — `main` remains protected at `256ca21461e78a7685bed773ddd622a64050e33a` |
 
-The **v2.95.88** predecessor release completes the Friendly Study responsive/visual audit across 15 viewports/zoom/font-scale combinations (`288/288` surface checks, 0 errors), adds Vocabulary Batch 031 (**33** verified headwords; canonical inventory **1,281 → 1,314** with blank US IPA and `1,149` populated = `87.44%`), remediates confirmed P1 `prospect-n` (`P1: 9 → 8`, `flaggedWords: 85 → 84`), and adds the **30**-lesson Guided Learning Pathway Stage `B1`–`C1` (`data/learning-path/b1-c1.json` loaded alongside the untouched `23`-lesson Pre-A1/A1/A2 bank → **6/6 stages represented**). Listening approved Mock pool stays **102** (reserve **196**, raw inventory **311**); Reading approved stays **200** (Part 7 reserve **87**, Separate Part 5 review-only **80**).
+The **v2.95.92** predecessor release verified all **40/40** Batch 032 noun records against authoritative references (**14** unchanged, **26** remediated). Earlier **v2.95.88** completed the Friendly Study responsive/visual audit across 15 viewports/zoom/font-scale combinations (`288/288` surface checks, 0 errors), added Vocabulary Batch 031 (**33** verified headwords), and added the **30**-lesson Guided Learning Pathway Stage `B1`–`C1` (**6/6 stages represented**). Listening approved Mock pool stays **102** (reserve **196**, raw inventory **311**); Reading approved stays **200** (Part 7 reserve **87**, Separate Part 5 review-only **80**).
 
 Fourteen Batch 031 US IPA candidates remain in the guarded, unapplied patch (`patches/v2.95.90/batch-003-us-ipa-verified.json`) pending a dedicated phonetic release. See [the v2.95.90 review report](docs/reports/US_IPA_SOURCE_REVIEW_BATCHES_v2.95.90.md) and [the Batch 032 verification report](docs/reports/VOCABULARY_BATCH_032_SOURCE_VERIFICATION_v2.95.92.md).
 
@@ -47,10 +47,10 @@ The provisional weighted curriculum-build index is **85.15%** after recalculatin
 
 | Gate | Status | Basis |
 | --- | --- | --- |
-| Source Release Accepted (`v2.95.92`) | **PENDING** | Local workspace validation passes; remote exact-SHA CI has not yet executed for `v2.95.92` |
-| FullSource Package Accepted (`v2.95.92`) | **NOT GENERATED** | FullSource package has not been created for `v2.95.92` |
-| Candidate CI Verified (`v2.95.92`) | **PENDING** | `v2.95.92` requires a fresh exact-SHA remote Validate run |
-| Pages Deployment Verified (`v2.95.92`) | **PENDING** | No remote Pages deployment for the `v2.95.92` commit SHA is claimed |
+| Source Release Accepted (`v2.95.93`) | **PENDING** | Local workspace validation passes; remote exact-SHA CI has not yet executed for `v2.95.93` |
+| FullSource Package Accepted (`v2.95.93`) | **NOT GENERATED** | FullSource package has not been created for `v2.95.93` |
+| Candidate CI Verified (`v2.95.93`) | **PENDING** | `v2.95.93` requires a fresh exact-SHA remote Validate run |
+| Pages Deployment Verified (`v2.95.93`) | **PENDING** | No remote Pages deployment for the `v2.95.93` commit SHA is claimed |
 | Installed-PWA / Offline Verified | **UNVERIFIED** | Physical smartphone/tablet hardware & live service-worker cache propagation remain unverified |
 | Production Deployment Accepted (`main`) | **NOT ACCEPTED** | `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`; production promotion requires explicit owner authorization |
 
