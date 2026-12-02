@@ -7,13 +7,16 @@ MODULE=importlib.util.module_from_spec(SPEC); SPEC.loader.exec_module(MODULE)
 class RelatedGlossaryCandidateAuditTests(unittest.TestCase):
  def test_counts_reconcile(self):
   d=MODULE.collect(); manifest=__import__('json').loads((ROOT/'data/manifest.json').read_text(encoding='utf-8')); self.assertEqual(d['vocabulary_count'],manifest['totalWords']); self.assertEqual(d['glossary_count'],567); self.assertEqual(d['referenced_distinct'],804)
-  self.assertEqual(d['covered']+d['missing_distinct'],d['referenced_distinct']); self.assertEqual(d['missing_occurrences'],249); self.assertEqual(d['missing_distinct'],248); self.assertEqual(d['canonical_candidates'],2)
+  self.assertEqual(d['covered']+d['missing_distinct'],d['referenced_distinct']); self.assertEqual(d['missing_occurrences'],249); self.assertEqual(d['missing_distinct'],248); self.assertEqual(d['canonical_candidates'],4)
  def test_missing_candidates_ranked_unique_and_tiered(self):
   d=MODULE.collect(); terms=[x['term'] for x in d['missing']]
   self.assertEqual(len(terms),d['missing_distinct']); self.assertEqual(len(terms),len(set(terms)))
   self.assertEqual(d['missing'],sorted(d['missing'],key=lambda x:(-x['references'],x['term'])))
   self.assertTrue(all(x['tier'] in {'single-sense-review','multi-sense-review','no-canonical-headword'} for x in d['missing']))
   self.assertTrue(all((x['preview'] is None) == (not x['canonical']) for x in d['missing']))
+  canonical_candidates={x['term'] for x in d['missing'] if x['canonical']}
+  self.assertEqual(len(canonical_candidates),4)
+  self.assertTrue({'jeopardize','prohibit'}.issubset(canonical_candidates))
  def test_definition_categories_reconcile(self):
   d=MODULE.collect(); c=d['definition_category_counts']
   self.assertEqual(sum(c.values()),d['glossary_count']); self.assertEqual(c['missing'],0); self.assertEqual(c['placeholder'],0); self.assertEqual(c['present'],567)
