@@ -37,8 +37,9 @@ Nine additional exact-headword Cambridge US pronunciation values have been appli
 | IPA-004 & IPA-005 review | **18** total guarded US IPA values applied across IPA-004 (9) and IPA-005 (9) from exact Cambridge headword pages |
 | Batch 032 | **40/40** remain deliberately blank |
 | Batch 033 & Batch 034 | **40/40** (Batch 033) and **40/40** (Batch 034) have US IPA |
+| Batch 034 editorial QA | **40/40** reviewed; **6** collocation/example corrections applied with guarded ledger |
 | Manifest integrity | **44** runtime JSON fingerprints; updated for all modified A–Z shards |
-| Service Worker | `friendly-study-v11`; shell and manifest version 2.95.97 |
+| Service Worker | `friendly-study-v12`; shell and manifest version 2.95.97 |
 | Weighted measurable curriculum-build index | **85.68%** provisional (`1,434 / 3,000` minimum; `28.68%` of 5,000 target) |
 | Candidate exact-SHA CI | **PASS** — [Validate run 46857447635](https://github.com/vuphuc1996/Toeic/actions/runs/46857447635), final QA SHA `ce895b189089553966e27d592b0eb4191d81f101` |
 | Candidate Pages build/deployment | **PASS** — [Pages run 46857445994](https://github.com/vuphuc1996/Toeic/actions/runs/46857445994), same final QA SHA |

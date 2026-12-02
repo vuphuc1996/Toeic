@@ -3,7 +3,7 @@
 This documentation describes the current TOEIC-first GitHub Pages candidate. Source release acceptance, remote GitHub Actions CI, Pages deployment, installed-PWA behavior and physical-device acceptance are tracked as separate gates.
 
 - Current release: `2.95.97`.
-- Current candidate branch: `candidate`; Service Worker cache revision `friendly-study-v11`.
+- Current candidate branch: `candidate`; Service Worker cache revision `friendly-study-v12`.
 - Current canonical inventory: **1,434** headwords; v2.95.97 applies 9 source-verified Cambridge US IPA values in pass **IPA-005** and adds **40** non-noun headwords in **Batch 034**.
 - Current US IPA inventory: **1,261 / 1,434 (87.94%)** populated; **173** blank.
 - Batch 031 application: [guarded US IPA application report](reports/US_IPA_BATCH_031_APPLICATION_v2.95.95.md); 14 values applied (+1 `asphyxiation-n` in IPA-004), 18 of the 33 Batch 031 records remain blank.
@@ -13,6 +13,7 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 - Batch 032 source-verification report: `reports/VOCABULARY_BATCH_032_SOURCE_VERIFICATION_v2.95.92.md` (40/40 noun records reviewed separately); its 40 IPA fields remain deliberately blank.
 - Batch 033 evidence ledger: [source-evidence integration audit](reports/VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md); 40/40 US IPA populated and no new relations.
 - Batch 034 evidence ledger: [Batch 034 source-evidence verification](reports/VOCABULARY_BATCH_034_SOURCE_VERIFICATION_v2.95.97.md); 40/40 non-noun headwords with US IPA populated and no new relations.
+- Batch 034 editorial QA follow-up: [40-record editorial review and six guarded corrections](reports/VOCABULARY_BATCH_034_EDITORIAL_QA_v2.95.97.md); ledger `../patches/v2.95.97/batch-002-vocabulary-editorial-corrections.json`.
 - Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.97.md`.
 - Current release audit: [major release quality audit](reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.97.md).
 - Current change manifest: [change manifest v2.95.97](reports/CHANGE_MANIFEST_v2.95.97.md).

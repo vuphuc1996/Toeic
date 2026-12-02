@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "toeic-v2.95.97-batch-034-editorial-qa-followup-001",
+  "targetVersion": "2.95.97",
+  "batch": "034",
+  "applicationStatus": "applied_guarded",
+  "appliedOn": "2026-12-02",
+  "count": 6,
+  "allowedPaths": [
+    "/examples",
+    "/collocations"
+  ],
+  "preconditions": "Each operation checks exact canonical ID/headword and old field value. No ID, headword, POS, CEFR, phonetic, topic, family, synonym, antonym or relationship field may change.",
+  "operations": [
+    {
+      "id": "cautiously-adv",
+      "word": "cautiously",
+      "path": "/collocations",
+      "old": [
+        "proceed cautiously",
+        "optimistic cautiously",
+        "cautiously evaluate"
+      ],
+      "new": [
+        "proceed cautiously",
+        "cautiously assess risks",
+        "cautiously expand operations"
+      ],
+      "reason": "Correct invalid word order and use natural TOEIC workplace collocations."
+    },
+    {
+      "id": "imperative-adj",
+      "word": "imperative",
+      "path": "/collocations",
+      "old": [
+        "it is imperative to",
+        "an imperative requirement",
+        "an imperative need"
+      ],
+      "new": [
+        "it is imperative that",
+        "imperative to comply",
+        "an imperative need"
+      ],
+      "reason": "Replace redundant/less-natural phrasing with standard clause and infinitive patterns."
+    },
+    {
+      "id": "paramount-adj",
+      "word": "paramount",
+      "path": "/collocations",
+      "old": [
+        "of paramount importance",
+        "paramount concern",
+        "paramount priority"
+      ],
+      "new": [
+        "of paramount importance",
+        "paramount concern",
+        "a paramount consideration"
+      ],
+      "reason": "Replace redundant priority phrase with a natural adjective-noun collocation."
+    },
+    {
+      "id": "customary-adj",
+      "word": "customary",
+      "path": "/examples",
+      "old": {
+        "en": "It is customary in this international hospitality chain to offer guests complimentary refreshments on arrival.",
+        "vi": "Theo thông lệ trong chuỗi khách sạn quốc tế này là mời khách dùng đồ uống giải khát miễn phí khi đến nhận phòng.",
+        "sense_index": 0
+      },
+      "new": {
+        "en": "It is customary for this international hotel chain to offer guests complimentary refreshments upon arrival.",
+        "vi": "Chuỗi khách sạn quốc tế này có thông lệ mời khách dùng đồ uống miễn phí khi đến nhận phòng.",
+        "sense_index": 0
+      },
+      "reason": "Improve English example grammar and Vietnamese sentence naturalness."
+    },
+    {
+      "id": "disposable-adj",
+      "word": "disposable",
+      "path": "/examples",
+      "old": {
+        "en": "Rising disposable incomes in urban metropolitan centers stimulated consumer spending on electronics.",
+        "vi": "Thu nhập khả dụng ngày càng tăng ở các đô thị lớn đã kích thích chi tiêu của người tiêu dùng cho đồ điện tử.",
+        "sense_index": 0
+      },
+      "new": {
+        "en": "Rising disposable incomes in major cities stimulated consumer spending on electronics.",
+        "vi": "Thu nhập khả dụng tăng tại các thành phố lớn đã thúc đẩy chi tiêu của người tiêu dùng cho đồ điện tử.",
+        "sense_index": 0
+      },
+      "reason": "Remove redundant urban/metropolitan wording."
+    },
+    {
+      "id": "innovative-adj",
+      "word": "innovative",
+      "path": "/examples",
+      "old": {
+        "en": "The engineering team received an industry award for developing an innovative solar packaging material.",
+        "vi": "Đội ngũ kỹ sư đã nhận được giải thưởng trong ngành nhờ phát triển vật liệu đóng gói dùng năng lượng mặt trời đầy sáng tạo.",
+        "sense_index": 0
+      },
+      "new": {
+        "en": "The engineering team received an industry award for developing an innovative packaging material for solar panels.",
+        "vi": "Đội ngũ kỹ sư đã nhận được giải thưởng trong ngành nhờ phát triển một loại vật liệu đóng gói tiên tiến dành cho các tấm pin mặt trời.",
+        "sense_index": 0
+      },
+      "reason": "Clarify intended product and remove ambiguous wording."
+    }
+  ]
+}

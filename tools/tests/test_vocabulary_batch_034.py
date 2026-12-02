@@ -119,6 +119,28 @@ class VocabularyBatch034Tests(unittest.TestCase):
                     f"https://dictionary.cambridge.org/pronunciation/english/{row['word']}",
                 )
 
+    def test_editorial_qa_corrections_are_synced_and_bad_collocations_removed(self):
+        by_id = {row["id"]: row for row in self.batch["words"]}
+        expected_collocations = {
+            "cautiously-adv": ["proceed cautiously", "cautiously assess risks", "cautiously expand operations"],
+            "imperative-adj": ["it is imperative that", "imperative to comply", "an imperative need"],
+            "paramount-adj": ["of paramount importance", "paramount concern", "a paramount consideration"],
+        }
+        for record_id, expected in expected_collocations.items():
+            self.assertEqual(by_id[record_id]["collocations"], expected)
+        self.assertNotIn("optimistic cautiously", by_id["cautiously-adv"]["collocations"])
+        self.assertEqual(
+            by_id["customary-adj"]["examples"][0]["en"],
+            "It is customary for this international hotel chain to offer guests complimentary refreshments upon arrival.",
+        )
+        self.assertIn("có thông lệ", by_id["customary-adj"]["examples"][0]["vi"])
+        self.assertIn("major cities", by_id["disposable-adj"]["examples"][0]["en"])
+        self.assertIn("tiền khả dụng", by_id["disposable-adj"]["examples"][0]["vi"])
+        self.assertIn("packaging material for solar panels", by_id["innovative-adj"]["examples"][0]["en"])
+        self.assertIn("các tấm pin mặt trời", by_id["innovative-adj"]["examples"][0]["vi"])
+        for record_id in ("cautiously-adv", "customary-adj", "disposable-adj", "imperative-adj", "innovative-adj", "paramount-adj"):
+            self.assertEqual(self.canonical[record_id], by_id[record_id])
+
     def test_batch_cefr_delta_and_pos_inventory_are_consistent(self):
         delta = {level: sum(1 for row in self.batch["words"] if row["cefr_level"] == level)
                  for level in ("A1", "A2", "B1", "B2", "C1")}

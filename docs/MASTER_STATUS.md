@@ -1,3 +1,11 @@
+## Candidate QA follow-up v2.95.97 — Batch 034 editorial review and PWA cache refresh (2026-12-02)
+
+- Manually reviewed all 40 Batch 034 records for collocations, English examples and Vietnamese translations; applied six targeted editorial corrections across `cautiously-adv`, `imperative-adj`, `paramount-adj`, `customary-adj`, `disposable-adj` and `innovative-adj`.
+- Guarded editorial ledger: `patches/v2.95.97/batch-002-vocabulary-editorial-corrections.json`; editorial report: `docs/reports/VOCABULARY_BATCH_034_EDITORIAL_QA_v2.95.97.md`.
+- No headword, canonical ID, POS, CEFR estimate, US IPA, source evidence, word-family relation, topic, learner record or assessment field changed. Canonical inventory remains 1,434; US IPA coverage remains 1,261/1,434 (87.94%).
+- Service Worker cache revision advanced from `friendly-study-v11` to `friendly-study-v12`; application release remains v2.95.97. No UI/CSS changes.
+- Candidate-only. `main` remains protected at `256ca21461e78a7685bed773ddd622a64050e33a`.
+
 ## Candidate QA follow-up v2.95.97 — exclusive IPA backlog audit and exact-SHA acceptance (2026-12-02)
 
 - Added a read-only 26-shard audit and CI regression that reconcile the 173 blank-US-IPA canonical IDs into four mutually exclusive groups: 145 multi-word compounds, 5 multi-POS divergent entries, 4 competing US pronunciation variants and 19 policy-locked/specialized entries.

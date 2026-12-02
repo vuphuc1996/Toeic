@@ -5,7 +5,7 @@
 - Release package: `TOEIC_Dictionary_v2.95.97_FullSource.zip`. **NOT GENERATED**; this is the registered package name only.
 - Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.97.md`.
 - Runtime version markers: `data/manifest.json`, `package.json`, `index.html`, `assets/js/app.js`, `assets/js/mock-engine.js` and `sw.js` identify v2.95.97.
-- Service Worker cache revision: `friendly-study-v11`; release-keyed app-shell, CSS and JS resources use `__release=2.95.97`.
+- Service Worker cache revision: `friendly-study-v12`; release-keyed app-shell, CSS and JS resources use `__release=2.95.97`.
 - Candidate tooling baseline HEAD: `23948fb578ac0ba6eb6bdbd10b0312fbdd238182` (starting parent checkpoint for this release; not the final v2.95.97 candidate tip).
 - Validated application source SHA: `9a469e8b35fe50aac8c23a41640fb7d2741cd095` (historical v2.95.87 only; GitHub Validate run `46348913430` and Pages run `46348913087`; not evidence for v2.95.97).
 - Vocabulary inventory increases **1,394 → 1,434** canonical headwords via **Batch 034** (40 source-verified verbs, adjectives, and adverbs).
@@ -15,6 +15,8 @@
 - Batch boundaries: Batch 031 has 15 populated (14 in v2.95.95 + 1 in IPA-004) and 18 blank; Batch 032 remains 40/40 deliberately blank; Batch 033 remains 40/40 populated; Batch 034 is 40/40 populated.
 - Manifest retains **44** runtime JSON integrity fingerprints refreshed for all modified A–Z shards. Existing 1,394 canonical IDs/headwords remain unchanged.
 - Regression coverage includes IPA-005 identity/POS/CEFR/source/empty-value guards, Batch 034 source-evidence/append-only checks, current backlog reconciliation, historical IPA lineage, startup release checks, navigation scroll reset, Service Worker update/cache lifecycle, app-shell precache and Git-blob integrity.
+- Batch 034 editorial QA follow-up: all 40 records reviewed; 6 targeted collocation/example corrections are documented in `reports/VOCABULARY_BATCH_034_EDITORIAL_QA_v2.95.97.md` and guarded by `patches/v2.95.97/batch-002-vocabulary-editorial-corrections.json`. POS/CEFR/IPA/IDs and all 40 headwords are unchanged.
+- PWA update: Service Worker cache revision advanced to `friendly-study-v12` so corrected vocabulary shards are fetched into a fresh cache; application version remains v2.95.97.
 - Missing US IPA editorial groups are now reconciled by a read-only audit and CI regression: 145 multi-word compounds, 5 multi-POS divergent entries, 4 competing variants and 19 policy-locked/specialized entries; categories are mutually exclusive, including forklift-n only in the policy-locked group.
 - Weighted measurable curriculum-build index advances to **85.68%**; long-range 5,000-headword coverage is **28.68%**. These are build indicators, not learner attainment or TOEIC readiness.
 - Guided pathway stage presence remains **6/6**. Listening reference: **102** approved, **196** reserve, **298** approved + reserve, **311** rows in wider bank inventory. Reading reference: **200** approved, **87** reserve, separate Part 5 review-only **80**. Reserve/review-only content remains excluded from Mock.

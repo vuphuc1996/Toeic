@@ -37,3 +37,7 @@
 - All 40 records retain empty `word_family` arrays; no relationship edges were added.
 - All records are strictly appended to their respective A–Z shards (`A`, `B`, `C`, `D`, `E`, `I`, `M`, `O`, `P`, `R`, `S`, `T`, `U`), preserving all prior prefix records.
 - No Listening/Reading question bank, question ID, choice ID, answer key, score rule, Mock eligibility flag, IndexedDB v1 schema or learner record is modified.
+
+## Editorial QA follow-up — 2026-12-02
+
+A manual learner-facing QA pass reviewed all 40 Batch 034 records for collocations, English examples and Vietnamese translations. Six targeted corrections were applied to the canonical records and `data/vocabulary/batch-034.json`: corrected the invalid `optimistic cautiously` collocation; replaced redundant/less-natural collocations for `imperative` and `paramount`; clarified the customary hospitality, disposable-income and solar-panel packaging examples. No headword, ID, POS, CEFR, US IPA, source evidence, word-family or relationship field changed. The guarded correction ledger is `patches/v2.95.97/batch-002-vocabulary-editorial-corrections.json`.
