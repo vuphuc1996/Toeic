@@ -73,7 +73,8 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
     def test_patch_operations_preserve_preconditions_and_id_sha(self):
         batch_031_ids = {row["id"] for row in read_json("data/vocabulary/batch-031.json")["words"]}
         batch_032_ids = {row["id"] for row in read_json("data/vocabulary/batch-032.json")["words"]}
-        base_ids = set(self.records) - batch_031_ids - batch_032_ids
+        batch_033_ids = {row["id"] for row in read_json("data/vocabulary/batch-033.json")["words"]}
+        base_ids = set(self.records) - batch_031_ids - batch_032_ids - batch_033_ids
         self.assertEqual(len(base_ids), 1281)
         actual_sha = hashlib.sha256("\n".join(sorted(base_ids)).encode("utf-8")).hexdigest()
         self.assertEqual(self.patch["idSetSha256"], actual_sha)
@@ -103,15 +104,19 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
             self.assertEqual(len(rows), expected_count)
             for row in rows:
                 self.assertEqual((self.records[row["id"]].get("phonetic") or {}).get("us", ""), "", row["id"])
+        batch_033 = read_json("data/vocabulary/batch-033.json")["words"]
+        self.assertEqual(len(batch_033), 40)
+        for row in batch_033:
+            self.assertTrue((self.records[row["id"]].get("phonetic") or {}).get("us", "").strip(), row["id"])
 
     def test_us_ipa_coverage_and_remaining_blank_balance(self):
         populated = sum(1 for row in self.records.values() if (row.get("phonetic") or {}).get("us", "").strip())
         missing = len(self.records) - populated
-        self.assertEqual(len(self.records), 1354)
-        self.assertEqual(populated, 1149)
+        self.assertEqual(len(self.records), 1394)
+        self.assertEqual(populated, 1189)
         self.assertEqual(missing, 205)
         ratio = populated / len(self.records)
-        self.assertAlmostEqual(ratio, 1149 / 1354, places=5)
+        self.assertAlmostEqual(ratio, 1189 / 1394, places=5)
 
     def test_pos_formatting_regression_and_table_escaping(self):
         from tools.report_us_ipa_backfill import format_pos  # type: ignore
