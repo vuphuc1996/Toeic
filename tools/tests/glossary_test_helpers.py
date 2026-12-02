@@ -191,7 +191,7 @@ def composite_sha_reversing_vocabulary_patch(paths, root: Path, patch_rel: str) 
     id_to_path = {}
     documents = {}
     later_addition_ids: set[str] = set()
-    for batch_name in ("batch-026.json", "batch-028.json", "batch-029.json", "batch-031.json", "batch-032.json"):
+    for batch_name in ("batch-026.json", "batch-028.json", "batch-029.json", "batch-031.json", "batch-032.json", "batch-033.json"):
         batch_path = root / "data/vocabulary" / batch_name
         if batch_path.exists():
             batch_data = json.loads(batch_path.read_text(encoding="utf-8"))
