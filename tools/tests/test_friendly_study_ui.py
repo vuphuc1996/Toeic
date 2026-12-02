@@ -62,6 +62,23 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertNotIn("const tiles=" + "$" + "('#practiceModeGrid [data-practice-mode]')", function)
         self.assertNotIn("hasAvailableMore=" + "$" + "('#practiceMoreModes [data-practice-mode]').some", function)
 
+    def test_single_node_query_helper_is_never_used_as_a_collection(self):
+        # $() is a single-node querySelector helper; collection traversal must use $$().
+        self.assertNotRegex(
+            APP,
+            r"(?<!\\$)\\$\\(\\s*['\"][^'\"]+['\"]\\s*\\)\\s*\\.\\s*(?:forEach|map|filter|some|reduce|flatMap|sort|length)\\b",
+        )
+        self.assertNotRegex(
+            APP,
+            r"\\bfor\\s*\\(\\s*(?:const|let|var)\\s+\\w+\\s+of\\s+\\$\\(\\s*['\"][^'\"]+['\"]\\s*\\)",
+        )
+        start = APP.index("function refreshPracticeModeAvailability()")
+        end = APP.index("\\n}", start)
+        function = APP[start:end]
+        self.assertIn("const tiles=" + "$" * 2 + "('#practiceModeGrid [data-practice-mode]')", function)
+        self.assertIn("for(const tile of tiles)", function)
+        self.assertIn("$$('#practiceMoreModes [data-practice-mode]').some", function)
+
     def test_practice_modes_are_grouped_and_hidden_when_data_is_unavailable(self):
         practice = HTML.split('<section class="page" id="page-practice">', 1)[1].split(
             '<section class="page" id="page-grammar">', 1
