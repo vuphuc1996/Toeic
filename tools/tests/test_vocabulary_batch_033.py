@@ -1,0 +1,145 @@
+"""Regression checks for source-evidenced TOEIC vocabulary expansion Batch 033."""
+from __future__ import annotations
+
+import hashlib
+import json
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def read_json(rel: str):
+    return json.loads((ROOT / rel).read_text(encoding="utf-8"))
+
+
+def git_blob_sha1(raw: bytes) -> str:
+    return hashlib.sha1(
+        b"blob " + str(len(raw)).encode("ascii") + b"\\0" + raw
+    ).hexdigest()
+
+
+class VocabularyBatch033Tests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.manifest = read_json("data/manifest.json")
+        cls.batch = read_json("data/vocabulary/batch-033.json")
+        cls.baseline = read_json("tools/baseline-ids.json")
+        cls.categories = {x["id"] for x in read_json("data/categories.json")["categories"]}
+        cls.canonical = {}
+        cls.canonical_letter = {}
+        for entry in cls.manifest["letters"]:
+            document = read_json(entry["file"].removeprefix("./"))
+            for row in document["words"]:
+                cls.canonical[row["id"]] = row
+                cls.canonical_letter[row["id"]] = entry["letter"]
+
+    def test_release_metadata_and_inventory_delta(self):
+        self.assertEqual(self.batch["batch"], "033")
+        self.assertEqual(self.batch["version"], "2.95.94")
+        self.assertEqual(self.batch["count"], 40)
+        ids = [row["id"] for row in self.batch["words"]]
+        self.assertEqual(len(ids), 40)
+        self.assertEqual(len(set(ids)), 40)
+        self.assertEqual(self.manifest["version"], "2.95.94")
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1354)
+        self.assertEqual(self.manifest["totalWords"], 1394)
+        self.assertEqual(self.manifest["releaseAdditionIds"], ids)
+        self.assertEqual(sum(x["count"] for x in self.manifest["letters"]), 1394)
+        self.assertEqual(sum(self.manifest["cefrLevels"].values()), 1394)
+        self.assertEqual(
+            self.manifest["cefrLevels"],
+            {"A1": 61, "A2": 246, "B1": 389, "B2": 542, "C1": 156},
+        )
+
+    def test_each_batch_record_matches_canonical_inventory_and_evidence(self):
+        evidence_by_id = {x["id"]: x for x in self.batch["sourceEvidence"]}
+        self.assertEqual(len(evidence_by_id), 40)
+        self.assertEqual(set(evidence_by_id), {row["id"] for row in self.batch["words"]})
+        for row in self.batch["words"]:
+            with self.subTest(record=row["id"]):
+                self.assertIn(row["id"], self.canonical)
+                self.assertEqual(self.canonical[row["id"]], row)
+                self.assertEqual(row["word"][0].upper(), self.canonical_letter[row["id"]])
+                self.assertEqual(row["senses"][0]["pos"], evidence_by_id[row["id"]]["pos"])
+                self.assertEqual(row["cefr_level"], row["senses"][0]["cefr_level"])
+                self.assertTrue(row["phonetic"]["us"].strip())
+                self.assertNotIn("uk", row["phonetic"])
+                self.assertEqual(row["word_family"], [])
+                self.assertTrue(set(row["topics"]).issubset(self.categories))
+                self.assertTrue(all(s["definition_en"].strip() and s["meaning_vi"].strip()
+                                    for s in row["senses"]))
+                self.assertTrue(row["examples"] and row["examples"][0]["en"].strip()
+                                and row["examples"][0]["vi"].strip())
+                self.assertGreaterEqual(len(row["collocations"]), 3)
+                evidence = evidence_by_id[row["id"]]
+                self.assertEqual(evidence["word"], row["word"])
+                self.assertEqual(evidence["phonetic"]["us"], row["phonetic"]["us"])
+                self.assertEqual(evidence["verificationStatus"], "source_verified_us_ipa_v2.95.94")
+                self.assertTrue(evidence["dictionaryUrl"].startswith(
+                    "https://dictionary.cambridge.org/dictionary/english/"
+                ))
+                self.assertTrue(evidence["pronunciationUrl"].startswith(
+                    "https://dictionary.cambridge.org/pronunciation/english/"
+                ))
+
+    def test_batch_cefr_delta_and_pos_inventory_are_consistent(self):
+        delta = {level: sum(1 for row in self.batch["words"] if row["cefr_level"] == level)
+                 for level in ("A1", "A2", "B1", "B2", "C1")}
+        self.assertEqual(delta, {"A1": 0, "A2": 2, "B1": 11, "B2": 21, "C1": 6})
+        self.assertEqual(self.batch["cefrDelta"], delta)
+        pos = {key: sum(1 for row in self.batch["words"] if row["senses"][0]["pos"] == code)
+               for key, code in (("v", "v"), ("adj", "adj"), ("adv", "adv"))}
+        self.assertEqual(pos, {"v": 17, "adj": 15, "adv": 8})
+        self.assertEqual(self.batch["posSummary"], pos)
+        self.assertEqual(sum(pos.values()), 40)
+        self.assertEqual(self.batch["ipaSummary"]["populated"], 40)
+        self.assertEqual(self.batch["ipaSummary"]["leftBlank"], 0)
+        self.assertEqual(self.batch["reciprocalLinksSummary"]["addedReciprocalLinks"], 0)
+
+    def test_source_report_is_referenced_and_keeps_acceptance_boundary_explicit(self):
+        report_path = ROOT / "docs/reports/VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md"
+        self.assertTrue(report_path.is_file())
+        self.assertIn("docs/reports/VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md",
+                      self.batch["sources"])
+        report = report_path.read_text(encoding="utf-8")
+        self.assertIn("does **not** claim", report)
+        self.assertIn("sourceEvidence", report)
+
+    def test_batch_033_is_append_only_and_preserves_recorded_shard_prefixes(self):
+        previous_counts = self.batch["previousLetterCounts"]
+        previous_blob_shas = self.batch["previousLetterGitBlobSha1"]
+        self.assertEqual(set(previous_counts), set(previous_blob_shas))
+        self.assertEqual(len(previous_counts), 16)
+        for letter, previous_count in previous_counts.items():
+            with self.subTest(letter=letter):
+                entry = next(x for x in self.manifest["letters"] if x["letter"] == letter)
+                document = read_json(entry["file"].removeprefix("./"))
+                prefix = document["words"][:previous_count]
+                suffix = document["words"][previous_count:]
+                old_payload = (json.dumps(
+                    {"schemaVersion": document["schemaVersion"], "letter": letter, "words": prefix},
+                    ensure_ascii=False, indent=2,
+                ) + "\\n").encode("utf-8")
+                self.assertEqual(git_blob_sha1(old_payload), previous_blob_shas[letter])
+                expected_suffix = [
+                    row["id"] for row in self.batch["words"]
+                    if row["word"][0].upper() == letter
+                ]
+                self.assertEqual([row["id"] for row in suffix], expected_suffix)
+
+    def test_current_canonical_baseline_matches_all_vocabulary_ids(self):
+        canonical_ids = sorted(self.canonical)
+        self.assertEqual(len(canonical_ids), 1394)
+        self.assertEqual(self.baseline["count"], 1394)
+        self.assertEqual(self.baseline["ids"], canonical_ids)
+        self.assertEqual(self.baseline["idSetSha256"],
+                         hashlib.sha256("\\n".join(canonical_ids).encode("utf-8")).hexdigest())
+
+    def test_batch_033_test_is_registered_in_candidate_ci(self):
+        workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
+        self.assertIn("-p 'test_vocabulary_batch_033.py'", workflow)
+
+
+if __name__ == "__main__":
+    unittest.main()
