@@ -1,3 +1,12 @@
+## Candidate QA continuation v2.95.94 — 2026-12-02 (US IPA backlog reconciliation; candidate only)
+
+- Reconciled current canonical A–Z IPA inventory: **1,394** headwords, **1,189** populated US IPA (**85.29%**) and **205** blank (**14.71%**). Per-letter totals sum to 205; CEFR tags for blank headwords sum to A2 7 / B1 47 / B2 114 / C1 37.
+- Published `docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.94.md`; it is an inventory summary only and does not apply or infer IPA.
+- Protected batch boundaries: Batch 032 remains **40/40 blank** and stays in the missing queue; Batch 033 remains **40/40 populated** and is excluded. The 14 Batch 031 source-rechecked Cambridge candidates remain `source_verified_pending_guarded_application` and unapplied.
+- Fixed stale historical test expectations: Batch 031 review/verified-patch tests now recognize the current manifest release v2.95.94 while retaining old patch lineage; Batch 030 backfill identity checks subtract Batches 031, 032 and 033; current balance is asserted as 1,394/1,189/205.
+- Updated current version / docs indexes with current IPA counts and historical v2.95.87 CI/Pages provenance clearly labelled as historical, not proof for v2.95.94.
+- Added no canonical IPA writes, no vocabulary identity/relationship changes, no assessment/Mock changes, no IndexedDB v1 migration, no UI redesign, no Cloudflare/backend work. `main` remains protected at `256ca21461e78a7685bed773ddd622a64050e33a`.
+
 ## Candidate data release v2.95.94 — 2026-12-02 (Vocabulary Batch 033; GitHub-only; candidate only)
 
 - Added 40 canonical headwords in `data/vocabulary/batch-033.json`: 17 verbs, 15 adjectives and 8 adverbs; canonical inventory increases **1,354 → 1,394**. The manifest now records 40 release-addition IDs, 44 runtime JSON integrity entries, and CEFR totals A1 61 / A2 246 / B1 389 / B2 542 / C1 156.
