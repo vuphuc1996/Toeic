@@ -2,7 +2,8 @@
 
 This documentation describes the current TOEIC-first GitHub Pages candidate. Source release acceptance, remote GitHub Actions CI, Pages deployment, installed-PWA behavior and physical-device acceptance are tracked as separate gates.
 
-- Current release: `2.95.94` on `candidate`; Service Worker cache revision `friendly-study-v8`.
+- Current release: `2.95.94`.
+- Current candidate branch: `candidate`; Service Worker cache revision `friendly-study-v8`.
 - Current candidate data release: 40 Batch 033 headwords (17 verbs, 15 adjectives, 8 adverbs), bringing the canonical dictionary to **1,394** headwords.
 - Batch 033 evidence ledger: [source-evidence integration audit](reports/VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md). It verifies internal record/evidence alignment and URLs; it does not claim all external pages were reopened or that all content passed independent editorial review.
 - Batch 032 source-verification report: `reports/VOCABULARY_BATCH_032_SOURCE_VERIFICATION_v2.95.92.md` (40/40 reviewed; separate from Batch 033).
