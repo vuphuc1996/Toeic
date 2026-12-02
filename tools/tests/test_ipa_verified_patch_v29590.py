@@ -49,7 +49,7 @@ class VerifiedUsIpaPatchV29590Tests(unittest.TestCase):
         self.assertEqual(self.patch["count"], 14)
         self.assertEqual(self.patch["allowedPaths"], ["/phonetic/us"])
         self.assertEqual(self.patch["applicationStatus"], "source_verified_pending_guarded_application")
-        self.assertEqual(self.manifest["version"], "2.95.93")
+        self.assertEqual(self.manifest["version"], "2.95.94")
 
     def test_patch_records_match_the_exact_verified_inventory(self):
         actual = {
