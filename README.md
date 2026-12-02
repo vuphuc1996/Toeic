@@ -42,6 +42,8 @@ The runtime shell, manifest, package and Service Worker are synchronized to **v2
 | FullSource package | **NOT GENERATED** |
 | Production promotion | **NOT ACCEPTED** — `main` remains protected and untouched |
 
+- Protected production comparison baseline: `main` remains at `256ca21461e78a7685bed773ddd622a64050e33a`; `candidate` is not promoted.
+
 The long-range vocabulary target remains **5,000**; current inventory is **27.88%** of that target. The weighted index uses the pre-existing **3,000** minimum denominator and unchanged workstream weights; only the live vocabulary numerator increased from 1,354 to 1,394. This is not learner mastery or a TOEIC score prediction.
 
 ## Historical verification reference
