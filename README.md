@@ -33,6 +33,7 @@ The runtime shell, manifest, package and Service Worker are synchronized to **v2
 | Application version | **v2.95.94** |
 | Development and QA branch | `candidate` |
 | Canonical vocabulary | **1,394** headwords |
+| US IPA coverage | **1,189 / 1,394 (85.29%)**; **205** blank; see [current backlog summary](docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.94.md) |
 | Batch 033 | **40** records; source-evidence ledger internally complete; editorial review remains separate |
 | Runtime manifest integrity | **44/44** payload blob fingerprints matched at the audited pre-marker snapshot; marker update does not alter payload hashes |
 | Weighted measurable curriculum-build index | **85.42%** provisional; see [v2.95.94 progress index](docs/reports/PROJECT_PROGRESS_INDEX_v2.95.94.md) |
