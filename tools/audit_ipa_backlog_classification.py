@@ -10,7 +10,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_VERSION = "2.95.97"
 EXPECTED_TOTAL = 1434
-EXPECTED_MISSING = 172
+EXPECTED_MISSING = 171
 
 MULTI_POS_IDS = {
     "advocate-vn",
@@ -38,7 +38,6 @@ POLICY_LOCKED_IDS = {
     "groundskeeping-n",
     "incurrence-n",
     "invoiceable-adj",
-    "noncompliant-adj",
     "notarized-adj",
     "round-trip-adj",
     "sole-source-adj",
@@ -106,7 +105,7 @@ def classify_missing(records: dict[str, dict[str, Any]]) -> dict[str, Any]:
         "multi_word_compounds": 145,
         "multi_pos_divergent": 5,
         "competing_us_variants": 4,
-        "policy_locked_specialized": 18,
+        "policy_locked_specialized": 17,
     }
     actual_sizes = {name: len(ids) for name, ids in groups.items()}
     if actual_sizes != expected_sizes:

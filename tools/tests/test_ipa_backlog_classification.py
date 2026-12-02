@@ -26,13 +26,13 @@ class IpaBacklogClassificationTests(unittest.TestCase):
     def test_canonical_ipa_balance_reconciles(self):
         self.assertEqual(self.manifest["version"], "2.95.97")
         self.assertEqual(self.manifest["totalWords"], 1434)
-        self.assertEqual(self.result["populated_us_ipa"], 1262)
+        self.assertEqual(self.result["populated_us_ipa"], 1263)
         self.assertEqual(self.result["missing_us_ipa"], EXPECTED_MISSING)
         self.assertEqual(
             self.result["populated_us_ipa"] + self.result["missing_us_ipa"],
             self.result["canonical_total"],
         )
-        self.assertEqual(self.result["coverage_percent"], 88.01)
+        self.assertEqual(self.result["coverage_percent"], 88.08)
 
     def test_four_groups_are_mutually_exclusive_and_complete(self):
         groups = self.result["groups"]
@@ -42,7 +42,7 @@ class IpaBacklogClassificationTests(unittest.TestCase):
                 "multi_word_compounds": 145,
                 "multi_pos_divergent": 5,
                 "competing_us_variants": 4,
-                "policy_locked_specialized": 18,
+                "policy_locked_specialized": 17,
             },
         )
         flattened = [rid for group in groups.values() for rid in group]
@@ -75,6 +75,21 @@ class IpaBacklogClassificationTests(unittest.TestCase):
         self.assertNotIn("warehouseman-n", self.result["groups"]["policy_locked_specialized"])
         self.assertNotIn("warehouseman-n", self.result["groups"]["multi_word_compounds"])
 
+    def test_ipa007_noncompliant_alternate_spelling_is_populated_and_unlocked(self):
+        records, _manifest = load_inventory()
+        row = records["noncompliant-adj"]
+        self.assertEqual(row["word"], "noncompliant")
+        self.assertEqual(row["senses"][0]["pos"], "adj")
+        self.assertEqual(row["senses"][0]["cefr_level"], "C1")
+        self.assertEqual(row["phonetic"]["us"], "/ˌnɑːn.kəmˈplaɪ.ənt/")
+        self.assertNotIn("noncompliant-adj", self.result["groups"]["policy_locked_specialized"])
+        self.assertNotIn("noncompliant-adj", self.result["groups"]["multi_word_compounds"])
+        patch = json.loads(
+            (ROOT / "patches/v2.95.97/batch-004-us-ipa-application.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(patch["allowedPaths"], ["/phonetic/us"])
+        self.assertEqual(patch["sourceEvidence"][0]["verificationStatus"], "source_verified_us_ipa_v2.95.97_alternate_spelling")
+
     def test_forklift_is_counted_once_in_policy_locked_group(self):
         groups = self.result["groups"]
         self.assertIn("forklift-n", groups["policy_locked_specialized"])
@@ -99,7 +114,7 @@ class IpaBacklogClassificationTests(unittest.TestCase):
         ).read_text(encoding="utf-8")
         self.assertIn("`forklift-n` is not counted in this group", report)
         self.assertIn("145** multi-word open/hyphenated compounds + **5**", report)
-        self.assertIn("18** policy-locked/specialized entries = **172**", report)
+        self.assertIn("17** policy-locked/specialized entries = **171**", report)
         workflow = (
             ROOT / ".github/workflows/validate-data.yml"
         ).read_text(encoding="utf-8")

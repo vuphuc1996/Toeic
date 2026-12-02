@@ -103,10 +103,15 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
         ipa_006_patch = read_json("patches/v2.95.97/batch-003-us-ipa-application.json")
         ipa_006_map = {row["id"]: row["new"] for row in ipa_006_patch["operations"]}
         self.assertEqual(ipa_006_map, {"warehouseman-n": "/ˈwer.haʊs.mən/"})
+        ipa_007_patch = read_json("patches/v2.95.97/batch-004-us-ipa-application.json")
+        ipa_007_map = {row["id"]: row["new"] for row in ipa_007_patch["operations"]}
+        self.assertEqual(ipa_007_map, {"noncompliant-adj": "/ˌnɑːn.kəmˈplaɪ.ənt/"})
         for rid in excluded_ids:
             actual = (self.records[rid].get("phonetic") or {}).get("us", "")
             if rid in ipa_006_map:
                 self.assertEqual(actual, ipa_006_map[rid], rid)
+            elif rid in ipa_007_map:
+                self.assertEqual(actual, ipa_007_map[rid], rid)
             else:
                 self.assertEqual(actual, "", rid)
         subsequent_populated_ids = {
@@ -114,6 +119,7 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
             "installation-n", "masonry-n", "moisture-n", "sprinkler-n", "workflow-n",
             *ipa_005_map.keys(),
             *ipa_006_map.keys(),
+            *ipa_007_map.keys(),
         }
         for batch_rel, expected_count in (("data/vocabulary/batch-028.json", 40), ("data/vocabulary/batch-029.json", 60), ("data/vocabulary/batch-032.json", 40)):
             rows = read_json(batch_rel)["words"]
@@ -150,10 +156,10 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
         populated = sum(1 for row in self.records.values() if (row.get("phonetic") or {}).get("us", "").strip())
         missing = len(self.records) - populated
         self.assertEqual(len(self.records), 1434)
-        self.assertEqual(populated, 1262)
-        self.assertEqual(missing, 172)
+        self.assertEqual(populated, 1263)
+        self.assertEqual(missing, 171)
         ratio = populated / len(self.records)
-        self.assertAlmostEqual(ratio, 1262 / 1434, places=5)
+        self.assertAlmostEqual(ratio, 1263 / 1434, places=5)
 
     def test_pos_formatting_regression_and_table_escaping(self):
         from tools.report_us_ipa_backfill import format_pos  # type: ignore
