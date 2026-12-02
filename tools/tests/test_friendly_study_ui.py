@@ -66,14 +66,14 @@ class FriendlyStudyUiTests(unittest.TestCase):
         # $() is a single-node querySelector helper; collection traversal must use $$().
         self.assertNotRegex(
             APP,
-            r"(?<!\\$)\\$\\(\\s*['\"][^'\"]+['\"]\\s*\\)\\s*\\.\\s*(?:forEach|map|filter|some|reduce|flatMap|sort|length)\\b",
+            r"(?<!\$)\$\(\s*['\"][^'\"]+['\"]\s*\)\s*\.\s*(?:forEach|map|filter|some|reduce|flatMap|sort|length)\b",
         )
         self.assertNotRegex(
             APP,
-            r"\\bfor\\s*\\(\\s*(?:const|let|var)\\s+\\w+\\s+of\\s+\\$\\(\\s*['\"][^'\"]+['\"]\\s*\\)",
+            r"\bfor\s*\(\s*(?:const|let|var)\s+\w+\s+of\s+\$\(\s*['\"][^'\"]+['\"]\s*\)",
         )
         start = APP.index("function refreshPracticeModeAvailability()")
-        end = APP.index("\\n}", start)
+        end = APP.index("\n}", start)
         function = APP[start:end]
         self.assertIn("const tiles=" + "$" * 2 + "('#practiceModeGrid [data-practice-mode]')", function)
         self.assertIn("for(const tile of tiles)", function)
