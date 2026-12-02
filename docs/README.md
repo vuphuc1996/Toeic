@@ -18,6 +18,11 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 - Installed-PWA/offline and physical-device behavior: **UNVERIFIED**. FullSource package: **NOT GENERATED**. Production promotion to `main`: **NOT ACCEPTED**.
 - Master status: `MASTER_STATUS.md`; current version ledger: `versions/CURRENT_VERSION.md`; changelog: `CHANGELOG.md`.
 
+## Historical verification reference
+
+The v2.95.87 source snapshot previously recorded Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on application source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`. These are historical predecessor results and do **not** verify the current v2.95.94 candidate HEAD.
+
+
 ## Content and learner-data boundaries
 
 - Existing canonical vocabulary IDs/headwords and question/choice IDs/answer keys are preserved. Batch 031 appends 33 verified headwords (`1,281 → 1,314`) with blank `/phonetic/us`; only confirmed P1 `prospect-n` was remediated (`P1: 9 → 8`).
