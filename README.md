@@ -44,6 +44,10 @@ The runtime shell, manifest, package and Service Worker are synchronized to **v2
 
 The long-range vocabulary target remains **5,000**; current inventory is **27.88%** of that target. The weighted index uses the pre-existing **3,000** minimum denominator and unchanged workstream weights; only the live vocabulary numerator increased from 1,354 to 1,394. This is not learner mastery or a TOEIC score prediction.
 
+## Historical verification reference
+
+The v2.95.87 source snapshot previously recorded Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on application source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`. These are historical predecessor results and do **not** verify the current v2.95.94 candidate HEAD.
+
 ## Project documentation
 
 - [Project documentation](docs/README.md)
