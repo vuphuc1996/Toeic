@@ -1,4 +1,4 @@
-## Candidate data and release release v2.95.94 — 2026-12-02 (Vocabulary Batch 033; GitHub-only; candidate only)
+## Candidate data release v2.95.94 — 2026-12-02 (Vocabulary Batch 033; GitHub-only; candidate only)
 
 - Added 40 canonical headwords in `data/vocabulary/batch-033.json`: 17 verbs, 15 adjectives and 8 adverbs; canonical inventory increases **1,354 → 1,394**. The manifest now records 40 release-addition IDs, 44 runtime JSON integrity entries, and CEFR totals A1 61 / A2 246 / B1 389 / B2 542 / C1 156.
 - Batch 033 includes 40 unique structured source-evidence rows and 40 populated US IPA fields. The new integration report `docs/reports/VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md` verifies internal ledger consistency and per-record URL/IPA/ID matching; it does not represent independent re-opening or editorial acceptance of every external source page.
