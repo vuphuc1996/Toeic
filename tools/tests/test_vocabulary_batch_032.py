@@ -22,11 +22,16 @@ class VocabularyBatch032Tests(unittest.TestCase):
         cls.batch33 = read_json("data/vocabulary/batch-033.json")
         cls.batch34 = read_json("data/vocabulary/batch-034.json")
         cls.ipa_operations = {}
+        cls.ipa_blank_value_restore_ids = set()
         for ledger_path in ("patches/v2.95.95/batch-001-us-ipa-application.json",
                             "patches/v2.95.96/batch-001-us-ipa-application.json",
-                            "patches/v2.95.97/batch-001-us-ipa-application.json"):
+                            "patches/v2.95.97/batch-001-us-ipa-application.json",
+                            "patches/v2.95.97/batch-003-us-ipa-application.json"):
             ledger = read_json(ledger_path)
             cls.ipa_operations.update({item["id"]: item["new"] for item in ledger["operations"]})
+            if ledger.get("batch") == "IPA-006":
+                cls.ipa_blank_value_restore_ids = {item["id"] for item in ledger["operations"]}
+
         cls.baseline = read_json("tools/baseline-ids.json")
         cls.canonical = {}
         cls.canonical_letter = {}
@@ -125,9 +130,12 @@ class VocabularyBatch032Tests(unittest.TestCase):
                     expected_ipa = self.ipa_operations.get(row["id"])
                     if expected_ipa:
                         self.assertEqual((row.get("phonetic") or {}).get("us"), expected_ipa, row["id"])
-                        row.setdefault("phonetic", {}).pop("us", None)
-                        if not row["phonetic"]:
-                            row["phonetic"] = {}
+                        if row["id"] in self.ipa_blank_value_restore_ids:
+                            row.setdefault("phonetic", {})["us"] = ""
+                        else:
+                            row.setdefault("phonetic", {}).pop("us", None)
+                            if not row["phonetic"]:
+                                row["phonetic"] = {}
                 old_payload = (json.dumps(
                     {"schemaVersion": document["schemaVersion"], "letter": letter, "words": prefix},
                     ensure_ascii=False,
