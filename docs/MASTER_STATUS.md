@@ -1,3 +1,13 @@
+## Candidate QA follow-up v2.95.97 — exclusive IPA backlog audit and exact-SHA acceptance (2026-12-02)
+
+- Added a read-only 26-shard audit and CI regression that reconcile the 173 blank-US-IPA canonical IDs into four mutually exclusive groups: 145 multi-word compounds, 5 multi-POS divergent entries, 4 competing US pronunciation variants and 19 policy-locked/specialized entries.
+- Corrected the backlog explanation: Batch 032 contains 39 open/hyphenated compounds plus the single policy-locked `forklift-n`; `forklift-n` is counted only once in the policy-locked group.
+- Final QA candidate HEAD: `ce895b189089553966e27d592b0eb4191d81f101`; the two commits after the v2.95.97 source release are report/tooling/test/documentation only. No canonical vocabulary, IPA values, examples, collocations, question banks, IndexedDB v1, learner records, UI, Service Worker runtime or Mock eligibility changed.
+- Exact-SHA GitHub Validate run [46857447635](https://github.com/vuphuc1996/Toeic/actions/runs/46857447635): **success**. Full Python unittest discovery: **1,062 tests, OK**; all preceding validation steps and Node regression checks completed successfully.
+- Exact-SHA GitHub Pages build/deployment run [46857445994](https://github.com/vuphuc1996/Toeic/actions/runs/46857445994): **success**, including build, artifact upload and deploy steps.
+- Protected `main` remains at `256ca21461e78a7685bed773ddd622a64050e33a`. Installed-PWA/offline behavior, physical-device testing and FullSource packaging remain unverified/not accepted.
+- Editorial follow-up remains open: Batch 034's `cautiously-adv` collocations need a complete manual naturalness review; this QA-only follow-up did not modify the vocabulary record.
+
 ## Candidate release v2.95.97 — 2026-12-02 (IPA-005 + Vocabulary Batch 034 + Regression Hardening; candidate only)
 
 - Applied **9** exact-headword Cambridge US IPA values in pass **IPA-005** (`boardroom-n`, `concessionaire-n`, `decontamination-n`, `drainage-n`, `drywall-n`, `gutter-n`, `handrail-n`, `mold-n`, `retrofitting-n`) to previously blank `phonetic.us` fields (`patches/v2.95.97/batch-001-us-ipa-application.json`).

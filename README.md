@@ -40,15 +40,17 @@ Nine additional exact-headword Cambridge US pronunciation values have been appli
 | Manifest integrity | **44** runtime JSON fingerprints; updated for all modified A–Z shards |
 | Service Worker | `friendly-study-v11`; shell and manifest version 2.95.97 |
 | Weighted measurable curriculum-build index | **85.68%** provisional (`1,434 / 3,000` minimum; `28.68%` of 5,000 target) |
-| Candidate exact-SHA CI | **PENDING** on final candidate HEAD |
-| Candidate Pages build/deployment | **PENDING** on final candidate HEAD |
+| Candidate exact-SHA CI | **PASS** — [Validate run 46857447635](https://github.com/vuphuc1996/Toeic/actions/runs/46857447635), final QA SHA `ce895b189089553966e27d592b0eb4191d81f101` |
+| Candidate Pages build/deployment | **PASS** — [Pages run 46857445994](https://github.com/vuphuc1996/Toeic/actions/runs/46857445994), same final QA SHA |
+| Final candidate QA HEAD | `ce895b189089553966e27d592b0eb4191d81f101` (2 docs/test-only commits after v2.95.97 source release) |
+| Batch 034 editorial follow-up | **OPEN** — manual collocation review remains; no vocabulary content changed in the QA-only follow-up |
 | Installed-PWA/offline and physical devices | **UNVERIFIED** |
 | FullSource package | **NOT GENERATED** |
 | Production promotion | **NOT ACCEPTED** — `main` remains protected |
 
-The remaining 173-record IPA backlog is based on canonical A–Z data (145 multi-word compounds, 5 multi-POS divergent terms, 4 competing-variant terms, and 19 policy-locked/unverified single entries). Ambiguous or unverified pronunciations remain blank; CMUdict candidates are not automatically converted or applied.
+The remaining 173-record IPA backlog is based on canonical A–Z data, now reconciled into mutually exclusive groups (145 multi-word compounds, 5 multi-POS divergent terms, 4 competing-variant terms, and 19 policy-locked/specialized entries). `forklift-n` appears only in the policy-locked group. Ambiguous or unverified pronunciations remain blank; CMUdict candidates are not automatically converted or applied.
 
-The v2.95.87 source snapshot previously recorded Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`. These are historical predecessor results, not verification for v2.95.97.
+The v2.95.97 final QA SHA has exact-SHA Validate and Pages evidence linked above. The older v2.95.87 source snapshot's Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095` remain historical predecessor results.
 
 - Protected production comparison baseline: `main` at `256ca21461e78a7685bed773ddd622a64050e33a`; candidate is not promoted.
 

@@ -20,11 +20,16 @@
 - Guided pathway stage presence remains **6/6**. Listening reference: **102** approved, **196** reserve, **298** approved + reserve, **311** rows in wider bank inventory. Reading reference: **200** approved, **87** reserve, separate Part 5 review-only **80**. Reserve/review-only content remains excluded from Mock.
 - Protected scope: IndexedDB v1 schema and learner-local records; all 1,434 canonical IDs/headwords and existing relationships; question IDs, choice IDs, answer keys, scoring and Mock eligibility. No UI/CSS redesign, Cloudflare, backend or hosted AI change. `main` remains protected at `256ca21461e78a7685bed773ddd622a64050e33a`.
 
+- Exact candidate QA source SHA: `ce895b189089553966e27d592b0eb4191d81f101` (two documentation/test-only commits after source release v2.95.97; no vocabulary, runtime or learner data changed).
+- Exact-SHA validation: [GitHub Validate run 46857447635](https://github.com/vuphuc1996/Toeic/actions/runs/46857447635) — **success**; full Python discovery **1,062 tests, OK**.
+- Pages build and deployment: [GitHub Pages run 46857445994](https://github.com/vuphuc1996/Toeic/actions/runs/46857445994) — **success** on the same candidate SHA.
+- The missing-US-IPA backlog is reconciled by a read-only audit and CI regression.
+
 ## Acceptance gates
 
-- Source Release Accepted: **PENDING** until exact-final-SHA candidate CI and all required source checks pass.
-- Candidate CI Verified: **PENDING** for the final HEAD; no prior commit's status substitutes for this SHA.
-- Pages Deployment Verified: **PENDING** for the final HEAD; build/deployment metadata does not verify installed PWA, offline or physical-device behavior.
+- Source Release Accepted: **PASS** for exact candidate QA SHA `ce895b189089553966e27d592b0eb4191d81f101`.
+- Candidate CI Verified: **PASS** for exact candidate QA SHA `ce895b189089553966e27d592b0eb4191d81f101` (Validate run 46857447635).
+- Pages Deployment Verified: **PASS** for exact candidate QA SHA `ce895b189089553966e27d592b0eb4191d81f101` (Pages run 46857445994).
 - Installed-PWA / Offline Verified: **UNVERIFIED**.
 - FullSource Package Accepted: **PENDING**; package **NOT GENERATED**.
 - Production Deployment Accepted on `main`: **NOT ACCEPTED**.

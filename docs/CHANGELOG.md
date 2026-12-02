@@ -8,6 +8,16 @@
 - Batch 032/033 tests now expect the current manifest version v2.95.96 while preserving their own historical batch versions and Batch 032's intentionally blank IPA policy.
 - Batch 032 append-only SHA-1 prefix checks now reconstruct the v2.95.89 source state by reverting only ledger-declared US IPA values from v2.95.95/v2.95.96 before hashing; all remaining prefix bytes and suffix order are still guarded.
 - Batch 033's pre-expansion prefix SHA-1 check now reconstructs its exact historical base by reverting the same ledger-declared US IPA values, while retaining the original stored blob hashes and exact 40-record suffix checks.
+## Candidate QA follow-up v2.95.97 — exclusive IPA backlog audit and exact-SHA acceptance (2026-12-02)
+
+- Added a read-only 26-shard audit and CI regression that reconcile the 173 blank-US-IPA canonical IDs into four mutually exclusive groups: 145 multi-word compounds, 5 multi-POS divergent entries, 4 competing US pronunciation variants and 19 policy-locked/specialized entries.
+- Corrected the backlog explanation: Batch 032 contains 39 open/hyphenated compounds plus the single policy-locked `forklift-n`; `forklift-n` is counted only once in the policy-locked group.
+- Final QA candidate HEAD: `ce895b189089553966e27d592b0eb4191d81f101`; the two commits after the v2.95.97 source release are report/tooling/test/documentation only. No canonical vocabulary, IPA values, examples, collocations, question banks, IndexedDB v1, learner records, UI, Service Worker runtime or Mock eligibility changed.
+- Exact-SHA GitHub Validate run [46857447635](https://github.com/vuphuc1996/Toeic/actions/runs/46857447635): **success**. Full Python unittest discovery: **1,062 tests, OK**; all preceding validation steps and Node regression checks completed successfully.
+- Exact-SHA GitHub Pages build/deployment run [46857445994](https://github.com/vuphuc1996/Toeic/actions/runs/46857445994): **success**, including build, artifact upload and deploy steps.
+- Protected `main` remains at `256ca21461e78a7685bed773ddd622a64050e33a`. Installed-PWA/offline behavior, physical-device testing and FullSource packaging remain unverified/not accepted.
+- Editorial follow-up remains open: Batch 034's `cautiously-adv` collocations need a complete manual naturalness review; this QA-only follow-up did not modify the vocabulary record.
+
 ## v2.95.97 — IPA-005 Guarded US IPA Review + Vocabulary Batch 034 + Regression Hardening (2026-12-02)
 
 - Applied **9** exact-headword Cambridge US pronunciation values in pass **IPA-005** (`boardroom-n`, `concessionaire-n`, `decontamination-n`, `drainage-n`, `drywall-n`, `gutter-n`, `handrail-n`, `mold-n`, `retrofitting-n`), each guarded by canonical ID, headword, POS, existing CEFR label and empty prior `phonetic.us`. Only `/phonetic/us` changed in those 9 records; ledger at `patches/v2.95.97/batch-001-us-ipa-application.json`.
