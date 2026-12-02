@@ -289,6 +289,21 @@ def composite_sha_reversing_vocabulary_patch(paths, root: Path, patch_rel: str) 
                 "vi": "Đội ngũ bán hàng đã liên hệ mười hai khách hàng tiềm năng trong tuần này.",
                 "sense_index": 0,
             }
+    # Reverse IPA-006 first. Unlike the earlier additions, warehouseman-n already
+    # had an explicit blank phonetic.us key in the pre-IPA-006 source row, so restore
+    # the ledger's exact old value rather than deleting the key.
+    ipa_006_path = root / "patches/v2.95.97/batch-003-us-ipa-application.json"
+    if ipa_006_path.exists():
+        ipa_006 = json.loads(ipa_006_path.read_text(encoding="utf-8"))
+        for operation in ipa_006.get("operations", []):
+            path = id_to_path.get(operation["id"])
+            if path is None:
+                raise AssertionError(f"IPA-006 references missing historical vocabulary ID: {operation['id']}")
+            record = next(row for row in documents[path]["words"] if row["id"] == operation["id"])
+            phonetic = record.setdefault("phonetic", {})
+            if phonetic.get("us") != operation["new"]:
+                raise AssertionError(f"IPA-006 current value mismatch for {operation['id']}")
+            phonetic["us"] = operation["expect"]["old"]
     # Reverse v2.95.97 IPA-005 US IPA additions (restoring original {} phonetic dict) before earlier patch reversals.
     ipa_005_path = root / "patches/v2.95.97/batch-001-us-ipa-application.json"
     if ipa_005_path.exists():
