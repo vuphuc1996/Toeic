@@ -9,7 +9,7 @@ Date: 2026-12-02 · Branch: `candidate` · Base release: v2.95.96
 | `data/vocabulary/{B,C,D,G,H,M,R}.json` | Applied **9** exact-headword Cambridge US IPA values in pass **IPA-005** to previously blank `phonetic.us` fields |
 | `patches/v2.95.97/batch-001-us-ipa-application.json` | Guarded IPA-005 ledger with exact ID/headword/POS/CEFR/empty-value guards and Cambridge US source URLs |
 | `data/vocabulary/batch-034.json` & `data/vocabulary/{A,B,C,D,E,I,M,O,P,R,S,T,U}.json` | Appended **40** source-verified non-noun TOEIC headwords (17 verbs, 15 adjectives, 8 adverbs; 40/40 US IPA populated) |
-| `data/vocabulary/{C,D,I}.json` & `data/vocabulary/batch-034.json` | Applied six guarded Batch 034 collocation/example editorial corrections; canonical IDs/POS/CEFR/IPA and inventory unchanged |
+| `data/vocabulary/{C,D,I,P}.json` & `data/vocabulary/batch-034.json` | Applied six guarded Batch 034 collocation/example editorial corrections; canonical IDs/POS/CEFR/IPA and inventory unchanged |
 | `patches/v2.95.97/batch-002-vocabulary-editorial-corrections.json` | Guarded old-value/new-value ledger for six editorial corrections |
 | `sw.js` | Advanced Service Worker cache revision to `friendly-study-v13` to refresh corrected runtime vocabulary cache |
 | `data/vocabulary/W.json` & `patches/v2.95.97/batch-003-us-ipa-application.json` | IPA-006 applied one exact-headword Cambridge US pronunciation to `warehouseman-n`; updated manifest Git-blob SHA-1 for W shard |

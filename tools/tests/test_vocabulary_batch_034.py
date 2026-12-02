@@ -135,7 +135,7 @@ class VocabularyBatch034Tests(unittest.TestCase):
         )
         self.assertIn("có thông lệ", by_id["customary-adj"]["examples"][0]["vi"])
         self.assertIn("major cities", by_id["disposable-adj"]["examples"][0]["en"])
-        self.assertIn("tiền khả dụng", by_id["disposable-adj"]["examples"][0]["vi"])
+        self.assertIn("Thu nhập khả dụng", by_id["disposable-adj"]["examples"][0]["vi"])
         self.assertIn("packaging material for solar panels", by_id["innovative-adj"]["examples"][0]["en"])
         self.assertIn("các tấm pin mặt trời", by_id["innovative-adj"]["examples"][0]["vi"])
         for record_id in ("cautiously-adv", "customary-adj", "disposable-adj", "imperative-adj", "innovative-adj", "paramount-adj"):
