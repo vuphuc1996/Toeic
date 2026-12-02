@@ -1534,7 +1534,9 @@
     {
       "id": "masonry-n",
       "word": "masonry",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈmeɪ.sən.ri/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -1604,7 +1606,9 @@
     {
       "id": "moisture-n",
       "word": "moisture",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈmɔɪs.tʃɚ/"
+      },
       "senses": [
         {
           "pos": "n",

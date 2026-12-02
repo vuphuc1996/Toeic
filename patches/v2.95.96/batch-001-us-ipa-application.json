@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "toeic-v2.95.96-us-ipa-review-batch-004",
+  "baseDataVersion": "2.95.95",
+  "targetDataVersion": "2.95.96",
+  "batch": "IPA-004",
+  "title": "Nine exact-headword Cambridge US IPA values",
+  "applicationStatus": "applied_guarded",
+  "appliedOn": "2026-12-02",
+  "count": 9,
+  "allowedPaths": [
+    "/phonetic/us"
+  ],
+  "precondition": {
+    "path": "/phonetic/us",
+    "oldValue": ""
+  },
+  "normalizationPolicy": "Where the Cambridge pronunciation page extraction inserts visual whitespace inside a phoneme sequence, only that extraction-only whitespace is removed. Phoneme symbols, stress marks and syllable-boundary dots are preserved.",
+  "identityGuard": [
+    {
+      "id": "asphyxiation-n",
+      "word": "asphyxiation",
+      "pos": "n",
+      "cefr": "C1"
+    },
+    {
+      "id": "boiler-n",
+      "word": "boiler",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "deficiency-n",
+      "word": "deficiency",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "insulation-n",
+      "word": "insulation",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "installation-n",
+      "word": "installation",
+      "pos": "n",
+      "cefr": "B1"
+    },
+    {
+      "id": "masonry-n",
+      "word": "masonry",
+      "pos": "n",
+      "cefr": "C1"
+    },
+    {
+      "id": "moisture-n",
+      "word": "moisture",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "sprinkler-n",
+      "word": "sprinkler",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "workflow-n",
+      "word": "workflow",
+      "pos": "n",
+      "cefr": "B2"
+    }
+  ],
+  "operations": [
+    {
+      "id": "asphyxiation-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/əsˌfɪk.siˈeɪ.ʃən/"
+    },
+    {
+      "id": "boiler-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈbɔɪ.lɚ/"
+    },
+    {
+      "id": "deficiency-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/dɪˈfɪʃ.ən.si/"
+    },
+    {
+      "id": "insulation-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˌɪn.səˈleɪ.ʃən/"
+    },
+    {
+      "id": "installation-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˌɪn.stəˈleɪ.ʃən/"
+    },
+    {
+      "id": "masonry-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈmeɪ.sən.ri/"
+    },
+    {
+      "id": "moisture-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈmɔɪs.tʃɚ/"
+    },
+    {
+      "id": "sprinkler-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈsprɪŋ.kəl.ɚ/"
+    },
+    {
+      "id": "workflow-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈwɝːk.floʊ/"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "id": "asphyxiation-n",
+      "word": "asphyxiation",
+      "pos": "n",
+      "ipa": "/əsˌfɪk.siˈeɪ.ʃən/",
+      "sourceIpaRaw": "/əsˌfɪk.siˈeɪ.ʃ ə n/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/asphyxiation",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "reviewStatus": "exact_headword_US_page_checked; extraction_whitespace_normalized"
+    },
+    {
+      "id": "boiler-n",
+      "word": "boiler",
+      "pos": "n",
+      "ipa": "/ˈbɔɪ.lɚ/",
+      "sourceIpaRaw": "/ˈbɔɪ.lɚ/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/boiler",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "reviewStatus": "exact_headword_US_page_checked; extraction_whitespace_normalized"
+    },
+    {
+      "id": "deficiency-n",
+      "word": "deficiency",
+      "pos": "n",
+      "ipa": "/dɪˈfɪʃ.ən.si/",
+      "sourceIpaRaw": "/dɪˈfɪʃ.ə n.si/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/deficiency",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "reviewStatus": "exact_headword_US_page_checked; extraction_whitespace_normalized"
+    },
+    {
+      "id": "insulation-n",
+      "word": "insulation",
+      "pos": "n",
+      "ipa": "/ˌɪn.səˈleɪ.ʃən/",
+      "sourceIpaRaw": "/ˌɪn.səˈleɪ.ʃ ə n/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/insulation",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "reviewStatus": "exact_headword_US_page_checked; extraction_whitespace_normalized"
+    },
+    {
+      "id": "installation-n",
+      "word": "installation",
+      "pos": "n",
+      "ipa": "/ˌɪn.stəˈleɪ.ʃən/",
+      "sourceIpaRaw": "/ˌɪn.stəˈleɪ.ʃ ə n/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/installation",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "reviewStatus": "exact_headword_US_page_checked; extraction_whitespace_normalized"
+    },
+    {
+      "id": "masonry-n",
+      "word": "masonry",
+      "pos": "n",
+      "ipa": "/ˈmeɪ.sən.ri/",
+      "sourceIpaRaw": "/ˈmeɪ.s ə n.ri/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/masonry",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "reviewStatus": "exact_headword_US_page_checked; extraction_whitespace_normalized"
+    },
+    {
+      "id": "moisture-n",
+      "word": "moisture",
+      "pos": "n",
+      "ipa": "/ˈmɔɪs.tʃɚ/",
+      "sourceIpaRaw": "/ˈmɔɪs.tʃɚ/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/moisture",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "reviewStatus": "exact_headword_US_page_checked; extraction_whitespace_normalized"
+    },
+    {
+      "id": "sprinkler-n",
+      "word": "sprinkler",
+      "pos": "n",
+      "ipa": "/ˈsprɪŋ.kəl.ɚ/",
+      "sourceIpaRaw": "/ˈsprɪŋ.k ə l.ɚ/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/sprinkler",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "reviewStatus": "exact_headword_US_page_checked; extraction_whitespace_normalized"
+    },
+    {
+      "id": "workflow-n",
+      "word": "workflow",
+      "pos": "n",
+      "ipa": "/ˈwɝːk.floʊ/",
+      "sourceIpaRaw": "/ˈwɝːk.floʊ/",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/workflow",
+      "source": "Cambridge Dictionary — US pronunciation",
+      "reviewStatus": "exact_headword_US_page_checked; extraction_whitespace_normalized"
+    }
+  ],
+  "changedShardFiles": [
+    "data/vocabulary/A.json",
+    "data/vocabulary/B.json",
+    "data/vocabulary/D.json",
+    "data/vocabulary/I.json",
+    "data/vocabulary/M.json",
+    "data/vocabulary/S.json",
+    "data/vocabulary/W.json"
+  ],
+  "invariants": {
+    "canonicalHeadwordCount": 1394,
+    "canonicalIdsChanged": 0,
+    "headwordsChanged": 0,
+    "sensesChanged": 0,
+    "definitionsOrTranslationsChanged": 0,
+    "examplesChanged": 0,
+    "collocationsChanged": 0,
+    "wordFamilyOrRelationsChanged": 0,
+    "indexedDbSchemaChanged": false,
+    "assessmentQuestionIdsChanged": 0,
+    "choiceIdsChanged": 0,
+    "answerKeysChanged": 0,
+    "mockEligibilityChanged": 0
+  },
+  "notes": [
+    "Every target was confirmed blank in the v2.95.95 base and matched exact canonical ID, headword, POS and current CEFR label before application.",
+    "Only /phonetic/us was changed in the seven A-Z shards listed above.",
+    "Cambridge US pronunciation pages are the primary evidence for all nine transcriptions; no spelling-based inference or CMUdict conversion was used.",
+    "Records with variant or source-conflict concerns, including inquiry, withdrawal and retiree, remain blank.",
+    "Batch 032's forty intentionally blank records and Batch 033's forty populated records retain their prior status."
+  ]
+}

@@ -462,6 +462,8 @@ jobs:
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29590.py' -v
       - name: Unit tests — Batch 031 source-rechecked US IPA patch (not applied)
         run: python -m unittest discover -s tools/tests -p 'test_ipa_verified_patch_v29590.py' -v
+      - name: Unit tests — IPA-004 source-verified US IPA application
+        run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29596.py' -v
       - name: Unit tests — read-only vocabulary editorial quality audit
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_editorial_quality.py' -v
       - name: Vocabulary editorial quality audit summary (read-only)

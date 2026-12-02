@@ -49,6 +49,16 @@ class PWAReadinessTests(unittest.TestCase):
         for letter in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
             self.assertIn(f"data/vocabulary/{letter}.json", required)
 
+    def test_ipa_review_release_shards_are_required_in_cache_and_integrity_map(self):
+        required = {p.split("?", 1)[0] for p in self.array("REQUIRED")}
+        shell = {p.split("?", 1)[0] for p in self.array("APP_SHELL")}
+        integrity = self.manifest.get("integrity", {})
+        for letter in "ABDIMSW":
+            path = f"./data/vocabulary/{letter}.json"
+            self.assertIn(path, required)
+            self.assertIn(path, shell)
+            self.assertIn(path, integrity)
+        self.assertIn("const UI_CACHE_REVISION = 'friendly-study-v10'", self.sw)
     def test_part1_uses_jpg_only_and_has_no_svg_fallback_assets(self):
         required = self.array("REQUIRED")
         shell = self.array("APP_SHELL")

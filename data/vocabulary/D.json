@@ -3484,7 +3484,9 @@
     {
       "id": "deficiency-n",
       "word": "deficiency",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/dɪˈfɪʃ.ən.si/"
+      },
       "senses": [
         {
           "pos": "n",

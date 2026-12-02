@@ -23,21 +23,22 @@ An offline-first, TOEIC-focused English vocabulary and practice PWA. The project
 
 ## Current candidate status
 
-Candidate release **v2.95.95 — Batch 031 guarded US IPA application** on `candidate`.
+Candidate release **v2.95.96 — IPA-004 source-verified US IPA review** on `candidate`.
 
-Fourteen exact-headword Cambridge US pronunciation values from the previously source-verified Batch 031 patch have been applied with ID, headword, POS and empty-field preconditions. Only `phonetic.us` was changed in the 12 affected letter shards. The dictionary remains at **1,394** headwords; no new lexical records were added in this release.
+Nine additional exact-headword Cambridge US pronunciation values have been applied with ID, headword, POS and empty-field preconditions. Only `phonetic.us` was changed in seven affected letter shards. The dictionary remains at **1,394** headwords; no new lexical records were added in this release.
 
 | Item | Current state |
 |---|---|
-| Application version | **v2.95.95** |
+| Application version | **v2.95.96** |
 | Development and QA branch | `candidate` |
 | Canonical vocabulary | **1,394** headwords; IDs unchanged |
-| US IPA coverage | **1,203 / 1,394 (86.30%)**; **191** blank; see [backlog summary](docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.95.md) |
+| US IPA coverage | **1,212 / 1,394 (86.94%)**; **182** blank; see [backlog summary](docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.96.md) |
 | Batch 031 IPA remediation | **14** guarded values applied; 19 Batch 031 entries remain blank |
+| IPA-004 review | **9** additional guarded US IPA values applied from exact Cambridge headword pages |
 | Batch 032 | **40/40** remain deliberately blank |
 | Batch 033 | **40/40** have US IPA |
-| Manifest integrity | **44** runtime JSON fingerprints; 12 letter-shard hashes updated |
-| Service Worker | `friendly-study-v9`; shell and manifest version 2.95.95 |
+| Manifest integrity | **44** runtime JSON fingerprints; 7 letter-shard hashes updated |
+| Service Worker | `friendly-study-v10`; shell and manifest version 2.95.96 |
 | Weighted measurable curriculum-build index | **85.42%** provisional; unchanged because headword total is unchanged |
 | Candidate exact-SHA CI | **PENDING** on final candidate HEAD |
 | Candidate Pages build/deployment | **PENDING** on final candidate HEAD |
@@ -45,9 +46,9 @@ Fourteen exact-headword Cambridge US pronunciation values from the previously so
 | FullSource package | **NOT GENERATED** |
 | Production promotion | **NOT ACCEPTED** — `main` remains protected |
 
-The remaining 191-record IPA backlog is based on canonical A–Z data. Ambiguous or unverified pronunciations remain blank; CMUdict candidates are not automatically converted or applied. No new TOEIC vocabulary batch is being mixed into this IPA remediation release.
+The remaining 182-record IPA backlog is based on canonical A–Z data. Ambiguous or unverified pronunciations remain blank; CMUdict candidates are not automatically converted or applied. No new TOEIC vocabulary batch is being mixed into this IPA remediation release.
 
-The v2.95.87 source snapshot previously recorded Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`. These are historical predecessor results, not verification for v2.95.95.
+The v2.95.87 source snapshot previously recorded Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`. These are historical predecessor results, not verification for v2.95.96.
 
 - Protected production comparison baseline: `main` at `256ca21461e78a7685bed773ddd622a64050e33a`; candidate is not promoted.
 

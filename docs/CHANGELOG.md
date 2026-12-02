@@ -1,3 +1,14 @@
+## v2.95.96 — Source-Verified US IPA Review Pass IPA-004 (2026-12-02)
+
+- Applied **9** exact-headword Cambridge US pronunciation values to previously blank `phonetic.us` fields: asphyxiation, boiler, deficiency, insulation, installation, masonry, moisture, sprinkler and workflow.
+- Each operation is guarded by canonical ID, exact headword, POS, existing CEFR label and empty prior IPA. Only `/phonetic/us` is changed in the seven affected letter shards.
+- Updated the 7 corresponding SHA-1 Git blob entries in the 44-key `data/manifest.json` integrity map. Canonical inventory remains **1,394** headwords; all canonical IDs, senses, definitions, translations, examples, collocations and relationships remain unchanged.
+- US IPA inventory increases **1,203 → 1,212 (86.94%)**; missing backlog decreases **191 → 182 (13.06%)**. Updated A–Z / CEFR inventory report is `MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.96.md`.
+- Synchronized manifest, package, HTML, app, Mock module and Service Worker release markers to **v2.95.96** and advanced the UI cache revision to `friendly-study-v10`.
+- Added the IPA-004 source/application ledger and regression tests for exact ID/POS/CEFR/source matching, empty-value guards, inventory reconciliation, release documentation, startup, navigation and PWA shell integrity. Updated historical IPA regressions for the current inventory.
+- `inquiry`, `withdrawal` and `retiree` remain blank because the reviewed sources expose variants or non-identical US pronunciations. Batch 032 remains 40/40 deliberately blank; Batch 033 remains 40/40 populated. No new TOEIC vocabulary is added before the IPA backlog review is complete.
+- No change to IndexedDB v1, learner-local records, assessment IDs/answer keys/scoring/Mock eligibility, reserve exclusions, UI/CSS layout, Cloudflare/backend or `main`.
+- Exact-SHA GitHub Actions and Pages evidence remains pending for the final candidate tip; installed-PWA/offline, physical-device and FullSource-package acceptance are not claimed.
 ## v2.95.95 — Batch 031 guarded US IPA application (2026-12-02)
 
 - Applied 14 Cambridge US pronunciation values from the previously source-verified Batch 031 patch, each guarded by canonical ID/headword/POS and an empty existing `phonetic.us` value. Only `phonetic.us` is written.

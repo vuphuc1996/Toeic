@@ -1,5 +1,17 @@
-## Candidate release v2.95.95 — 2026-12-02 (Batch 031 guarded US IPA application; candidate only)
+## Candidate release v2.95.96 — 2026-12-02 (IPA-004 source-verified US pronunciation application; candidate only)
 
+- Applied **9** exact-headword Cambridge US IPA values to previously blank canonical `phonetic.us` fields: `asphyxiation-n`, `boiler-n`, `deficiency-n`, `insulation-n`, `installation-n`, `masonry-n`, `moisture-n`, `sprinkler-n`, and `workflow-n`.
+- Each operation was checked against exact canonical ID, headword, POS and existing CEFR, and required an empty old `phonetic.us`. The application writes only `/phonetic/us`; no spelling-derived or CMUdict-converted IPA was used.
+- Source/application ledger: `patches/v2.95.96/batch-001-us-ipa-application.json`; review report: `docs/reports/US_IPA_REVIEW_BATCH_004_v2.95.96.md`.
+- Canonical inventory remains **1,394**; US IPA populated increases **1,203 → 1,212 (86.94%)** and blank decreases **191 → 182 (13.06%)**. Current backlog report includes exact A–Z and CEFR reconciliation.
+- Seven letter shards (`A`, `B`, `D`, `I`, `M`, `S`, `W`) changed only in IPA; seven corresponding Git blob SHA-1 values were refreshed in the manifest's 44-key integrity map.
+- Runtime release markers synchronized to **v2.95.96**; Service Worker UI cache revision advanced to **friendly-study-v10**. Regression assertions were aligned with the new release and inventory.
+- Existing automated coverage now explicitly tests IPA-004 source/identity/empty-value guards, current queue balance, historical Batch 030/031 lineage, startup ordering, navigation scroll reset, service-worker lifecycle, app shell precache and Git-blob integrity.
+- Batch 032 remains 40/40 deliberately blank; Batch 033 remains 40/40 populated; Batch 031 remains 14 applied and 19 blank. `inquiry`, `withdrawal` and `retiree` remain review-only due source/variant disagreement.
+- No new vocabulary is added until the missing-US-IPA review is completed. No POS, CEFR, definition, Vietnamese translation, example, collocation, relation, question/choice ID, answer key, score rule, Mock eligibility, IndexedDB v1, learner record, UI/CSS, backend or Cloudflare change. `main` remains untouched at `256ca21461e78a7685bed773ddd622a64050e33a`.
+- Exact-SHA GitHub Actions and Pages, installed-PWA/offline propagation, physical-device QA and FullSource packaging are separate pending/unverified gates; no production promotion is claimed.
+
+## Candidate release v2.95.95 — 2026-12-02 (Batch 031 guarded US IPA application; candidate only)
 - Applied **14** source-verified Cambridge US pronunciation values to previously empty `phonetic.us` fields after exact canonical ID/headword/POS checks and empty-value preconditions. Only the pronunciation field was changed in the 12 affected letter shards.
 - New application ledger: `patches/v2.95.95/batch-001-us-ipa-application.json`; immutable source review patch remains `patches/v2.95.90/batch-003-us-ipa-verified.json`.
 - Canonical headword inventory remains **1,394** and existing IDs/relations remain unchanged. US IPA populated increases **1,189 → 1,203 (86.30%)**; blanks decrease **205 → 191 (13.70%)**.
@@ -106,7 +118,7 @@
 
 # TOEIC Dictionary — Master Status
 
-**Phiên bản mã nguồn đang kiểm kê:** v2.95.93
+**Phiên bản mã nguồn đang kiểm kê:** v2.95.96
 
 ## Previous release detail — v2.95.89
 

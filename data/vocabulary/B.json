@@ -1660,7 +1660,9 @@
     {
       "id": "boiler-n",
       "word": "boiler",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈbɔɪ.lɚ/"
+      },
       "senses": [
         {
           "pos": "n",

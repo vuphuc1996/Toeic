@@ -5844,7 +5844,9 @@
     {
       "id": "asphyxiation-n",
       "word": "asphyxiation",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/əsˌfɪk.siˈeɪ.ʃən/"
+      },
       "senses": [
         {
           "pos": "n",

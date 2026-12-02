@@ -1312,7 +1312,9 @@
     {
       "id": "workflow-n",
       "word": "workflow",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈwɝːk.floʊ/"
+      },
       "senses": [
         {
           "pos": "n",

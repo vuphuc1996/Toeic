@@ -125,10 +125,10 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
         populated = sum(1 for row in self.records.values() if (row.get("phonetic") or {}).get("us", "").strip())
         missing = len(self.records) - populated
         self.assertEqual(len(self.records), 1394)
-        self.assertEqual(populated, 1203)
-        self.assertEqual(missing, 191)
+        self.assertEqual(populated, 1212)
+        self.assertEqual(missing, 182)
         ratio = populated / len(self.records)
-        self.assertAlmostEqual(ratio, 1203 / 1394, places=5)
+        self.assertAlmostEqual(ratio, 1212 / 1394, places=5)
 
     def test_pos_formatting_regression_and_table_escaping(self):
         from tools.report_us_ipa_backfill import format_pos  # type: ignore
