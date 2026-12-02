@@ -23,32 +23,32 @@ An offline-first, TOEIC-focused English vocabulary and practice PWA. The project
 
 ## Current candidate status
 
-Candidate release **v2.95.96 — IPA-004 source-verified US IPA review** on `candidate`.
+Candidate release **v2.95.97 — IPA-005 US IPA review + Vocabulary Batch 034 + Regression Hardening** on `candidate`.
 
-Nine additional exact-headword Cambridge US pronunciation values have been applied with ID, headword, POS and empty-field preconditions. Only `phonetic.us` was changed in seven affected letter shards. The dictionary remains at **1,394** headwords; no new lexical records were added in this release.
+Nine additional exact-headword Cambridge US pronunciation values have been applied in pass **IPA-005** (`boardroom-n`, `concessionaire-n`, `decontamination-n`, `drainage-n`, `drywall-n`, `gutter-n`, `handrail-n`, `mold-n`, `retrofitting-n`), followed by **Batch 034** adding **40** source-verified non-noun TOEIC headwords (17 verbs, 15 adjectives, 8 adverbs; 40/40 US IPA populated). The dictionary increases from **1,394** to **1,434** canonical headwords.
 
 | Item | Current state |
 |---|---|
-| Application version | **v2.95.96** |
+| Application version | **v2.95.97** |
 | Development and QA branch | `candidate` |
-| Canonical vocabulary | **1,394** headwords; IDs unchanged |
-| US IPA coverage | **1,212 / 1,394 (86.94%)**; **182** blank; see [backlog summary](docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.96.md) |
-| Batch 031 IPA remediation | **14** guarded values applied; 19 Batch 031 entries remain blank |
-| IPA-004 review | **9** additional guarded US IPA values applied from exact Cambridge headword pages |
+| Canonical vocabulary | **1,434** headwords; existing IDs unchanged |
+| US IPA coverage | **1,261 / 1,434 (87.94%)**; **173** blank; see [backlog summary](docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md) |
+| Batch 031 IPA remediation | **14** guarded values applied (+1 `asphyxiation-n` in IPA-004); 18 Batch 031 entries remain blank |
+| IPA-004 & IPA-005 review | **18** total guarded US IPA values applied across IPA-004 (9) and IPA-005 (9) from exact Cambridge headword pages |
 | Batch 032 | **40/40** remain deliberately blank |
-| Batch 033 | **40/40** have US IPA |
-| Manifest integrity | **44** runtime JSON fingerprints; 7 letter-shard hashes updated |
-| Service Worker | `friendly-study-v10`; shell and manifest version 2.95.96 |
-| Weighted measurable curriculum-build index | **85.42%** provisional; unchanged because headword total is unchanged |
+| Batch 033 & Batch 034 | **40/40** (Batch 033) and **40/40** (Batch 034) have US IPA |
+| Manifest integrity | **44** runtime JSON fingerprints; updated for all modified A–Z shards |
+| Service Worker | `friendly-study-v11`; shell and manifest version 2.95.97 |
+| Weighted measurable curriculum-build index | **85.68%** provisional (`1,434 / 3,000` minimum; `28.68%` of 5,000 target) |
 | Candidate exact-SHA CI | **PENDING** on final candidate HEAD |
 | Candidate Pages build/deployment | **PENDING** on final candidate HEAD |
 | Installed-PWA/offline and physical devices | **UNVERIFIED** |
 | FullSource package | **NOT GENERATED** |
 | Production promotion | **NOT ACCEPTED** — `main` remains protected |
 
-The remaining 182-record IPA backlog is based on canonical A–Z data. Ambiguous or unverified pronunciations remain blank; CMUdict candidates are not automatically converted or applied. No new TOEIC vocabulary batch is being mixed into this IPA remediation release.
+The remaining 173-record IPA backlog is based on canonical A–Z data (145 multi-word compounds, 5 multi-POS divergent terms, 4 competing-variant terms, and 19 policy-locked/unverified single entries). Ambiguous or unverified pronunciations remain blank; CMUdict candidates are not automatically converted or applied.
 
-The v2.95.87 source snapshot previously recorded Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`. These are historical predecessor results, not verification for v2.95.96.
+The v2.95.87 source snapshot previously recorded Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`. These are historical predecessor results, not verification for v2.95.97.
 
 - Protected production comparison baseline: `main` at `256ca21461e78a7685bed773ddd622a64050e33a`; candidate is not promoted.
 

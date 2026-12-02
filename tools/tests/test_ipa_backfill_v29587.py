@@ -74,7 +74,8 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
         batch_031_ids = {row["id"] for row in read_json("data/vocabulary/batch-031.json")["words"]}
         batch_032_ids = {row["id"] for row in read_json("data/vocabulary/batch-032.json")["words"]}
         batch_033_ids = {row["id"] for row in read_json("data/vocabulary/batch-033.json")["words"]}
-        base_ids = set(self.records) - batch_031_ids - batch_032_ids - batch_033_ids
+        batch_034_ids = {row["id"] for row in read_json("data/vocabulary/batch-034.json")["words"]}
+        base_ids = set(self.records) - batch_031_ids - batch_032_ids - batch_033_ids - batch_034_ids
         self.assertEqual(len(base_ids), 1281)
         actual_sha = hashlib.sha256("\n".join(sorted(base_ids)).encode("utf-8")).hexdigest()
         self.assertEqual(self.patch["idSetSha256"], actual_sha)
@@ -99,10 +100,19 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
         self.assertEqual(len(excluded_ids), 32)
         for rid in excluded_ids:
             self.assertEqual((self.records[rid].get("phonetic") or {}).get("us", ""), "", rid)
+        ipa_005_patch = read_json("patches/v2.95.97/batch-001-us-ipa-application.json")
+        ipa_005_map = {row["id"]: row["new"] for row in ipa_005_patch["operations"]}
+        subsequent_populated_ids = {
+            "asphyxiation-n", "boiler-n", "deficiency-n", "insulation-n",
+            "installation-n", "masonry-n", "moisture-n", "sprinkler-n", "workflow-n",
+            *ipa_005_map.keys(),
+        }
         for batch_rel, expected_count in (("data/vocabulary/batch-028.json", 40), ("data/vocabulary/batch-029.json", 60), ("data/vocabulary/batch-032.json", 40)):
             rows = read_json(batch_rel)["words"]
             self.assertEqual(len(rows), expected_count)
             for row in rows:
+                if row["id"] in subsequent_populated_ids:
+                    continue
                 self.assertEqual((self.records[row["id"]].get("phonetic") or {}).get("us", ""), "", row["id"])
 
         batch_031 = read_json("data/vocabulary/batch-031.json")["words"]
@@ -110,25 +120,32 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
         verified = {row["id"]: row["new"] for row in verified_patch["operations"]}
         self.assertEqual(len(batch_031), 33)
         self.assertEqual(len(verified), 14)
+        batch_031_later_verified = {"asphyxiation-n": "/əsˌfɪk.siˈeɪ.ʃən/", **ipa_005_map}
         for row in batch_031:
             current_ipa = (self.records[row["id"]].get("phonetic") or {}).get("us", "")
             if row["id"] in verified:
                 self.assertEqual(current_ipa, verified[row["id"]], row["id"])
+            elif row["id"] in batch_031_later_verified:
+                self.assertEqual(current_ipa, batch_031_later_verified[row["id"]], row["id"])
             else:
                 self.assertEqual(current_ipa, "", row["id"])
         batch_033 = read_json("data/vocabulary/batch-033.json")["words"]
         self.assertEqual(len(batch_033), 40)
         for row in batch_033:
             self.assertTrue((self.records[row["id"]].get("phonetic") or {}).get("us", "").strip(), row["id"])
+        batch_034 = read_json("data/vocabulary/batch-034.json")["words"]
+        self.assertEqual(len(batch_034), 40)
+        for row in batch_034:
+            self.assertTrue((self.records[row["id"]].get("phonetic") or {}).get("us", "").strip(), row["id"])
 
     def test_us_ipa_coverage_and_remaining_blank_balance(self):
         populated = sum(1 for row in self.records.values() if (row.get("phonetic") or {}).get("us", "").strip())
         missing = len(self.records) - populated
-        self.assertEqual(len(self.records), 1394)
-        self.assertEqual(populated, 1212)
-        self.assertEqual(missing, 182)
+        self.assertEqual(len(self.records), 1434)
+        self.assertEqual(populated, 1261)
+        self.assertEqual(missing, 173)
         ratio = populated / len(self.records)
-        self.assertAlmostEqual(ratio, 1212 / 1394, places=5)
+        self.assertAlmostEqual(ratio, 1261 / 1434, places=5)
 
     def test_pos_formatting_regression_and_table_escaping(self):
         from tools.report_us_ipa_backfill import format_pos  # type: ignore

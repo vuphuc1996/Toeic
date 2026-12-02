@@ -4464,7 +4464,9 @@
     {
       "id": "retrofitting-n",
       "word": "retrofitting",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈret.roʊˌfɪt.ɪŋ/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -4624,6 +4626,208 @@
         "revoke access",
         "revoke a license",
         "revoke a permit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "reallocate-v",
+      "word": "reallocate",
+      "phonetic": {
+        "us": "/ˌriːˈæl.ə.keɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phân bổ lại",
+          "definition_en": "to designate or assign funds, resources, or personnel to a different purpose or department",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "reallocate",
+        "vs_es": "reallocates",
+        "v2": "reallocated",
+        "v3": "reallocated",
+        "ving": "reallocating"
+      },
+      "examples": [
+        {
+          "en": "The board decided to reallocate surplus marketing funds toward expanding cloud infrastructure.",
+          "vi": "Hội đồng quản trị đã quyết định phân bổ lại ngân sách tiếp thị thặng dư vào việc mở rộng cơ sở hạ tầng đám mây.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "reallocate resources",
+        "reallocate budget",
+        "reallocate staffing"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "restructure-v",
+      "word": "restructure",
+      "phonetic": {
+        "us": "/ˌriːˈstrʌk.tʃɚ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tái cơ cấu; sắp xếp lại tổ chức",
+          "definition_en": "to organize a business, system, or plan in a new way to make it operate more effectively",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "restructure",
+        "vs_es": "restructures",
+        "v2": "restructured",
+        "v3": "restructured",
+        "ving": "restructuring"
+      },
+      "examples": [
+        {
+          "en": "Following the merger, the company will restructure its overseas branches into regional hubs.",
+          "vi": "Sau cuộc sáp nhập, công ty sẽ tái cơ cấu các chi nhánh ở nước ngoài thành các trung tâm khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "restructure debt",
+        "restructure operations",
+        "restructure an organization"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "reasonable-adj",
+      "word": "reasonable",
+      "phonetic": {
+        "us": "/ˈriː.zən.ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "hợp lý; phải chăng (giá cả, yêu cầu)",
+          "definition_en": "fair, practical, and sensible, or not too expensive in price",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHOPPING",
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The local printing vendor offered a reasonable quotation for two thousand promotional brochures.",
+          "vi": "Nhà cung cấp dịch vụ in ấn địa phương đã đưa ra mức báo giá hợp lý cho hai nghìn tờ rơi quảng bá.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "at a reasonable price",
+        "a reasonable request",
+        "within a reasonable time"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "readily-adv",
+      "word": "readily",
+      "phonetic": {
+        "us": "/ˈred.əl.i/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "dễ dàng; sẵn sàng",
+          "definition_en": "quickly and easily without difficulty, or willingly and without hesitation",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "SHOPPING",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Essential replacement components for our industrial assembly lines are readily available in local distribution centers.",
+          "vi": "Các linh kiện thay thế thiết yếu cho các dây chuyền lắp ráp công nghiệp của chúng tôi luôn có sẵn dễ dàng tại các trung tâm phân phối địa phương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "readily available",
+        "readily accessible",
+        "readily accept"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "routinely-adv",
+      "word": "routinely",
+      "phonetic": {
+        "us": "/ruːˈtiːn.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "theo thường lệ; định kỳ đều đặn",
+          "definition_en": "as part of a regular procedure, habitual practice, or established schedule",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "OFFICE",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "System administrators routinely back up transaction databases every midnight to prevent any data loss.",
+          "vi": "Các quản trị viên hệ thống định kỳ sao lưu cơ sở dữ liệu giao dịch vào mỗi nửa đêm để ngăn ngừa mọi mất mát dữ liệu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "routinely checked",
+        "routinely performed",
+        "routinely inspected"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"

@@ -2727,6 +2727,126 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "integrate-v",
+      "word": "integrate",
+      "phonetic": {
+        "us": "/ˈɪn.t̬ə.ɡreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tích hợp; kết hợp đồng bộ",
+          "definition_en": "to combine two or more things so that they become more effective or work together smoothly",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "integrate",
+        "vs_es": "integrates",
+        "v2": "integrated",
+        "v3": "integrated",
+        "ving": "integrating"
+      },
+      "examples": [
+        {
+          "en": "The newly acquired accounting platform integrates smoothly with our existing enterprise software.",
+          "vi": "Nền tảng kế toán mới mua tích hợp mượt mà với phần mềm doanh nghiệp hiện có của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "integrate smoothly",
+        "integrate systems",
+        "integrate data into the platform"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "imperative-adj",
+      "word": "imperative",
+      "phonetic": {
+        "us": "/ɪmˈper.ə.t̬ɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "cấp bách; mang tính bắt buộc",
+          "definition_en": "extremely important, urgent, and necessary to address without delay",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "It is imperative that all flight safety protocols are verified prior to takeoff.",
+          "vi": "Điều cấp bách và bắt buộc là tất cả các quy trình an toàn bay phải được kiểm tra xác minh trước khi cất cánh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "it is imperative to",
+        "an imperative requirement",
+        "an imperative need"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "innovative-adj",
+      "word": "innovative",
+      "phonetic": {
+        "us": "/ˈɪn.ə.veɪ.tɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đổi mới; có tính sáng tạo tiên tiến",
+          "definition_en": "introducing or using new methods, original ideas, or advanced designs",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The engineering team received an industry award for developing an innovative solar packaging material.",
+          "vi": "Đội ngũ kỹ sư đã nhận được giải thưởng trong ngành nhờ phát triển vật liệu đóng gói dùng năng lượng mặt trời đầy sáng tạo.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "innovative solutions",
+        "an innovative approach",
+        "innovative technology"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

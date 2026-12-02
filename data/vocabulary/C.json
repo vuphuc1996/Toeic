@@ -7026,7 +7026,9 @@
     {
       "id": "concessionaire-n",
       "word": "concessionaire",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/kənˌseʃ.ənˈer/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -7667,6 +7669,164 @@
         "clear and concise"
       ],
       "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "correspond-v",
+      "word": "correspond",
+      "phonetic": {
+        "us": "/ˌkɔːr.əˈspɑːnd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trao đổi thư từ; tương ứng với",
+          "definition_en": "to communicate regularly by writing letters or emails, or to match or be similar to something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "correspond",
+        "vs_es": "corresponds",
+        "v2": "corresponded",
+        "v3": "corresponded",
+        "ving": "corresponding"
+      },
+      "examples": [
+        {
+          "en": "Regional branch managers correspond regularly with headquarters regarding quarterly budget adjustments.",
+          "vi": "Các giám đốc chi nhánh khu vực thường xuyên trao đổi thư từ với trụ sở chính về việc điều chỉnh ngân sách hàng quý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "correspond with clients",
+        "correspond closely",
+        "correspond to the specifications"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "cumbersome-adj",
+      "word": "cumbersome",
+      "phonetic": {
+        "us": "/ˈkʌm.bɚ.səm/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "cồng kềnh; rườm rà (thủ tục, quy trình)",
+          "definition_en": "slow, complicated, and inefficient to manage or execute in an organization",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "OFFICE",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The corporate procurement process was too cumbersome, leading management to adopt digital approvals.",
+          "vi": "Quy trình mua sắm của công ty quá rườm rà, khiến ban quản lý phải áp dụng hệ thống phê duyệt kỹ thuật số.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "cumbersome paperwork",
+        "a cumbersome procedure",
+        "cumbersome bureaucracy"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "customary-adj",
+      "word": "customary",
+      "phonetic": {
+        "us": "/ˈkʌs.tə.mer.i/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "theo phong tục; theo thông lệ thương mại",
+          "definition_en": "usual, normal, or routinely expected in a particular culture, profession, or business context",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "DAILY",
+        "HOTEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "It is customary in this international hospitality chain to offer guests complimentary refreshments on arrival.",
+          "vi": "Theo thông lệ trong chuỗi khách sạn quốc tế này là mời khách dùng đồ uống giải khát miễn phí khi đến nhận phòng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "as is customary",
+        "customary practice",
+        "customary hospitality"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "cautiously-adv",
+      "word": "cautiously",
+      "phonetic": {
+        "us": "/ˈkɑː.ʃəs.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "một cách cẩn trọng; dè dặt",
+          "definition_en": "in a careful manner, deliberately taking care to avoid risks or mistakes",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The corporate treasury team proceeded cautiously when renegotiating interest rates with commercial lenders.",
+          "vi": "Đội ngũ ngân quỹ của công ty đã tiến hành một cách cẩn trọng khi đàm phán lại lãi suất với các bên cho vay thương mại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "proceed cautiously",
+        "optimistic cautiously",
+        "cautiously evaluate"
+      ],
+      "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
     }
   ]

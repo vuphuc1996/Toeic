@@ -118,7 +118,8 @@ class VocabularyEditorialQualityTests(unittest.TestCase):
         )
         summary = json.loads(run.stdout)
         self.assertTrue(summary["readOnly"])
-        self.assertEqual(summary["totals"]["words"], 1354)
+        manifest = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(summary["totals"]["words"], manifest["totalWords"])
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
         self.assertIn("-p 'test_vocabulary_editorial_quality.py'", workflow)
 

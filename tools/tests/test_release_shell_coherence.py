@@ -125,7 +125,7 @@ class ReleaseShellCoherenceTests(unittest.TestCase):
             SW,
             r"if\s*\(!forceReleaseSync\)\s*\{\s*const cached\s*=\s*await cache\.match\(cacheKey\)",
         )
-        self.assertIn("const UI_CACHE_REVISION = 'friendly-study-v10'", SW)
+        self.assertIn("const UI_CACHE_REVISION = 'friendly-study-v11'", SW)
 
     def test_practice_mode_availability_uses_iterable_dom_collections(self):
         start = APP.index("function refreshPracticeModeAvailability()")

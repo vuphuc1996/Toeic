@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "toeic-v2.95.97-us-ipa-review-batch-005",
+  "baseDataVersion": "2.95.96",
+  "targetDataVersion": "2.95.97",
+  "batch": "IPA-005",
+  "title": "Nine exact-headword Cambridge US IPA values applied",
+  "applicationStatus": "applied_guarded",
+  "appliedOn": "2026-12-02",
+  "count": 9,
+  "allowedPaths": [
+    "/phonetic/us"
+  ],
+  "precondition": {
+    "path": "/phonetic/us",
+    "oldValue": ""
+  },
+  "normalizationPolicy": "Where the Cambridge pronunciation page extraction inserts visual whitespace inside a phoneme sequence, only that extraction-only whitespace is removed. Phoneme symbols, stress marks and syllable-boundary dots are preserved.",
+  "identityGuard": [
+    {
+      "id": "boardroom-n",
+      "word": "boardroom",
+      "pos": "n",
+      "cefr": "B1"
+    },
+    {
+      "id": "concessionaire-n",
+      "word": "concessionaire",
+      "pos": "n",
+      "cefr": "C1"
+    },
+    {
+      "id": "decontamination-n",
+      "word": "decontamination",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "drainage-n",
+      "word": "drainage",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "drywall-n",
+      "word": "drywall",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "gutter-n",
+      "word": "gutter",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "handrail-n",
+      "word": "handrail",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "mold-n",
+      "word": "mold",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "retrofitting-n",
+      "word": "retrofitting",
+      "pos": "n",
+      "cefr": "B2"
+    }
+  ],
+  "operations": [
+    {
+      "id": "boardroom-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈbɔːrd.ruːm/"
+    },
+    {
+      "id": "concessionaire-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/kənˌseʃ.ənˈer/"
+    },
+    {
+      "id": "decontamination-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˌdiː.kən.tæm.əˈneɪ.ʃən/"
+    },
+    {
+      "id": "drainage-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈdreɪ.nɪdʒ/"
+    },
+    {
+      "id": "drywall-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈdraɪ.wɑːl/"
+    },
+    {
+      "id": "gutter-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈɡʌt̬.ɚ/"
+    },
+    {
+      "id": "handrail-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈhænd.reɪl/"
+    },
+    {
+      "id": "mold-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/moʊld/"
+    },
+    {
+      "id": "retrofitting-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈret.roʊˌfɪt.ɪŋ/"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "id": "boardroom-n",
+      "word": "boardroom",
+      "pos": "n",
+      "cefr": "B1",
+      "appliedIpa": "/ˈbɔːrd.ruːm/",
+      "source": "Cambridge Dictionary — US Pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/boardroom"
+    },
+    {
+      "id": "concessionaire-n",
+      "word": "concessionaire",
+      "pos": "n",
+      "cefr": "C1",
+      "appliedIpa": "/kənˌseʃ.ənˈer/",
+      "source": "Cambridge Dictionary — US Pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/concessionaire"
+    },
+    {
+      "id": "decontamination-n",
+      "word": "decontamination",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˌdiː.kən.tæm.əˈneɪ.ʃən/",
+      "source": "Cambridge Dictionary — US Pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/decontamination"
+    },
+    {
+      "id": "drainage-n",
+      "word": "drainage",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˈdreɪ.nɪdʒ/",
+      "source": "Cambridge Dictionary — US Pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/drainage"
+    },
+    {
+      "id": "drywall-n",
+      "word": "drywall",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˈdraɪ.wɑːl/",
+      "source": "Cambridge Dictionary — US Pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/drywall"
+    },
+    {
+      "id": "gutter-n",
+      "word": "gutter",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˈɡʌt̬.ɚ/",
+      "source": "Cambridge Dictionary — US Pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/gutter"
+    },
+    {
+      "id": "handrail-n",
+      "word": "handrail",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˈhænd.reɪl/",
+      "source": "Cambridge Dictionary — US Pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/handrail"
+    },
+    {
+      "id": "mold-n",
+      "word": "mold",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/moʊld/",
+      "source": "Cambridge Dictionary — US Pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/mold"
+    },
+    {
+      "id": "retrofitting-n",
+      "word": "retrofitting",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˈret.roʊˌfɪt.ɪŋ/",
+      "source": "Cambridge Dictionary — US Pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/retrofitting"
+    }
+  ]
+}

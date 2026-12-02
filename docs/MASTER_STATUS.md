@@ -1,3 +1,12 @@
+## Candidate release v2.95.97 — 2026-12-02 (IPA-005 + Vocabulary Batch 034 + Regression Hardening; candidate only)
+
+- Applied **9** exact-headword Cambridge US IPA values in pass **IPA-005** (`boardroom-n`, `concessionaire-n`, `decontamination-n`, `drainage-n`, `drywall-n`, `gutter-n`, `handrail-n`, `mold-n`, `retrofitting-n`) to previously blank `phonetic.us` fields (`patches/v2.95.97/batch-001-us-ipa-application.json`).
+- Added **Batch 034** (`data/vocabulary/batch-034.json`): **40** source-verified non-noun TOEIC headwords (17 verbs, 15 adjectives, 8 adverbs; 40/40 US IPA populated; CEFR delta B1 +3, B2 +30, C1 +7) strictly appended to A–Z shards. Canonical headwords: **1,394 → 1,434**.
+- US IPA inventory increases **1,212 → 1,261 / 1,434 (87.94%)**; missing US IPA backlog decreases **182 → 173 (12.06%)** with explicit human-review classification (`MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md`).
+- Synchronized `data/manifest.json` (`totalWords: 1434`, `previousReleaseTotalWords: 1394`, all 44 SHA-1 Git blob integrity fingerprints, and repair profiles), `tools/baseline-ids.json`, `package.json`, `index.html`, `assets/js/app.js`, `assets/js/mock-engine.js`, and `sw.js` (`friendly-study-v11`) to **v2.95.97**.
+- Added IPA-005, Batch 034, and regression-hardening tests (`test_ipa_review_batch_v29597.py`, `test_vocabulary_batch_034.py`, `test_regression_hardening_v29597.py`) and updated CI workflow `.github/workflows/validate-data.yml`.
+- Protected scope: IndexedDB v1, learner data, question/choice IDs, answer keys, scoring, Mock eligibility, UI/CSS layout, and `main` (`256ca21461e78a7685bed773ddd622a64050e33a`) remain untouched.
+
 ## Candidate QA follow-up v2.95.96 — 2026-12-02 (release version marker repair; candidate only)
 
 - Version sync pinpointed one missing exact marker: `docs/README.md` lacked `Current release quality audit` in the canonical format required by `tools/sync-version.py`.
@@ -180,7 +189,7 @@
 
 # TOEIC Dictionary — Master Status
 
-**Phiên bản mã nguồn đang kiểm kê:** v2.95.96
+**Phiên bản mã nguồn đang kiểm kê:** v2.95.97
 
 ## Previous release detail — v2.95.89
 

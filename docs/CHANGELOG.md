@@ -8,6 +8,15 @@
 - Batch 032/033 tests now expect the current manifest version v2.95.96 while preserving their own historical batch versions and Batch 032's intentionally blank IPA policy.
 - Batch 032 append-only SHA-1 prefix checks now reconstruct the v2.95.89 source state by reverting only ledger-declared US IPA values from v2.95.95/v2.95.96 before hashing; all remaining prefix bytes and suffix order are still guarded.
 - Batch 033's pre-expansion prefix SHA-1 check now reconstructs its exact historical base by reverting the same ledger-declared US IPA values, while retaining the original stored blob hashes and exact 40-record suffix checks.
+## v2.95.97 — IPA-005 Guarded US IPA Review + Vocabulary Batch 034 + Regression Hardening (2026-12-02)
+
+- Applied **9** exact-headword Cambridge US pronunciation values in pass **IPA-005** (`boardroom-n`, `concessionaire-n`, `decontamination-n`, `drainage-n`, `drywall-n`, `gutter-n`, `handrail-n`, `mold-n`, `retrofitting-n`), each guarded by canonical ID, headword, POS, existing CEFR label and empty prior `phonetic.us`. Only `/phonetic/us` changed in those 9 records; ledger at `patches/v2.95.97/batch-001-us-ipa-application.json`.
+- Added **Batch 034** (`data/vocabulary/batch-034.json`): **40** source-verified non-noun TOEIC headwords (17 verbs, 15 adjectives, 8 adverbs) with Cambridge-verified US IPA (`40/40`), natural English–Vietnamese examples, TOEIC collocations, and CEFR delta (B1 +3, B2 +30, C1 +7). Canonical inventory increases **1,394 → 1,434**.
+- US IPA coverage increases from **1,212 / 1,394 (86.94%)** to **1,261 / 1,434 (87.94%)**; missing US IPA backlog decreases **182 → 173 (12.06%)** with explicit human-review classification for multi-POS divergent and competing-variant terms.
+- Synchronized `data/manifest.json` (`1,434` headwords, `previousReleaseTotalWords: 1,394`, all 44 SHA-1 Git blob integrity fingerprints, and legacy repair profiles), `tools/baseline-ids.json`, `package.json`, `index.html`, `assets/js/app.js`, `assets/js/mock-engine.js`, and `sw.js` (`friendly-study-v11`) to **v2.95.97**.
+- Added regression suites for IPA-005, Batch 034, startup/initialization/scroll/PWA integrity hardening, updated existing release-coherence/doc-sync/vocabulary-integrity tests, and registered all new test suites in `.github/workflows/validate-data.yml`.
+- Preserved IndexedDB v1, learner records, question/choice IDs, answer keys, scoring, Mock eligibility, UI/CSS design, and protected `main` (`256ca21461e78a7685bed773ddd622a64050e33a`).
+
 ## v2.95.96 — Source-Verified US IPA Review Pass IPA-004 (2026-12-02)
 
 - Applied **9** exact-headword Cambridge US pronunciation values to previously blank `phonetic.us` fields: asphyxiation, boiler, deficiency, insulation, installation, masonry, moisture, sprinkler and workflow.

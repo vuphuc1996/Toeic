@@ -3379,7 +3379,9 @@
     {
       "id": "drainage-n",
       "word": "drainage",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈdreɪ.nɪdʒ/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -3449,7 +3451,9 @@
     {
       "id": "drywall-n",
       "word": "drywall",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈdraɪ.wɑːl/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -3593,7 +3597,9 @@
     {
       "id": "decontamination-n",
       "word": "decontamination",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˌdiː.kən.tæm.əˈneɪ.ʃən/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -3745,6 +3751,328 @@
         "disseminate findings"
       ],
       "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "depreciate-v",
+      "word": "depreciate",
+      "phonetic": {
+        "us": "/dɪˈpriː.ʃi.eɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "khấu hao; sụt giảm giá trị",
+          "definition_en": "to lose value over time, especially commercial equipment or vehicles",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "depreciate",
+        "vs_es": "depreciates",
+        "v2": "depreciated",
+        "v3": "depreciated",
+        "ving": "depreciating"
+      },
+      "examples": [
+        {
+          "en": "Company vehicles depreciate rapidly over the first three years of commercial use.",
+          "vi": "Xe công ty bị khấu hao nhanh chóng trong ba năm đầu sử dụng vào mục đích thương mại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "depreciate over time",
+        "depreciate in value",
+        "depreciate assets annually"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "deteriorate-v",
+      "word": "deteriorate",
+      "phonetic": {
+        "us": "/dɪˈtɪr.i.ə.reɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xuống cấp; trở nên tồi tệ hơn",
+          "definition_en": "to become progressively worse in quality, condition, or performance",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "deteriorate",
+        "vs_es": "deteriorates",
+        "v2": "deteriorated",
+        "v3": "deteriorated",
+        "ving": "deteriorating"
+      },
+      "examples": [
+        {
+          "en": "Warehouse conditions deteriorated after the cooling system malfunctioned over the weekend.",
+          "vi": "Điều kiện kho bãi đã xuống cấp sau khi hệ thống làm mát gặp sự cố trong suốt dịp cuối tuần.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "deteriorate rapidly",
+        "conditions deteriorate",
+        "performance deteriorates"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "diversify-v",
+      "word": "diversify",
+      "phonetic": {
+        "us": "/daɪˈvɝː.sə.faɪ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đa dạng hóa",
+          "definition_en": "to start producing new products, offering new services, or investing in different areas",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "diversify",
+        "vs_es": "diversifies",
+        "v2": "diversified",
+        "v3": "diversified",
+        "ving": "diversifying"
+      },
+      "examples": [
+        {
+          "en": "The enterprise plans to diversify its product line to reduce reliance on domestic sales.",
+          "vi": "Doanh nghiệp có kế hoạch đa dạng hóa dòng sản phẩm để giảm bớt sự phụ thuộc vào doanh số trong nước.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "diversify investments",
+        "diversify the product line",
+        "diversify revenue streams"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "decisive-adj",
+      "word": "decisive",
+      "phonetic": {
+        "us": "/dɪˈsaɪ.sɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "mang tính quyết định; kiên quyết",
+          "definition_en": "having a key influence on the outcome of a situation, or showing an ability to make decisions quickly",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HR",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The chief executive took decisive action to stabilize cash reserves following the unforeseen supply chain disruption.",
+          "vi": "Tổng giám đốc đã có hành động quyết đoán để ổn định quỹ dự trữ tiền mặt sau sự cố gián đoạn chuỗi cung ứng ngoài dự kiến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "take decisive action",
+        "a decisive factor",
+        "a decisive victory"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "dependable-adj",
+      "word": "dependable",
+      "phonetic": {
+        "us": "/dɪˈpen.də.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đáng tin cậy; hoạt động ổn định",
+          "definition_en": "worthy of trust and consistently able to be relied upon for quality, delivery, or support",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "PURCHASING",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The manufacturer selected this logistics carrier because of its dependable on-time delivery record.",
+          "vi": "Nhà sản xuất đã chọn đơn vị vận tải này nhờ vào kỷ lục giao hàng đúng giờ rất đáng tin cậy của họ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "a dependable supplier",
+        "dependable performance",
+        "a dependable service"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "diligent-adj",
+      "word": "diligent",
+      "phonetic": {
+        "us": "/ˈdɪl.ə.dʒənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "siêng năng; cần mẫn và chu đáo",
+          "definition_en": "showing consistent care, effort, and thorough attention to detail in one's work",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Thanks to diligent market research by the regional sales team, the new product campaign succeeded.",
+          "vi": "Nhờ vào việc nghiên cứu thị trường cần mẫn và chu đáo của đội ngũ bán hàng khu vực, chiến dịch sản phẩm mới đã thành công.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "diligent efforts",
+        "diligent research",
+        "a diligent worker"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "disposable-adj",
+      "word": "disposable",
+      "phonetic": {
+        "us": "/dɪˈspoʊ.zə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dùng một lần; có thể tự do chi tiêu (thu nhập)",
+          "definition_en": "intended to be thrown away after use, or available for spending after taxes and essential expenses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "SHOPPING",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Rising disposable incomes in urban metropolitan centers stimulated consumer spending on electronics.",
+          "vi": "Thu nhập khả dụng ngày càng tăng ở các đô thị lớn đã kích thích chi tiêu của người tiêu dùng cho đồ điện tử.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "disposable income",
+        "disposable cutlery",
+        "disposable packaging"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "diligently-adv",
+      "word": "diligently",
+      "phonetic": {
+        "us": "/ˈdɪl.ə.dʒənt.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "một cách cần mẫn; chăm chỉ và chu toàn",
+          "definition_en": "in a way that shows thorough care, persistence, and continuous hard work",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CAREER",
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The legal department worked diligently to resolve outstanding patent disputes before the fiscal deadline.",
+          "vi": "Phòng pháp chế đã làm việc cần mẫn để giải quyết các tranh chấp bằng sáng chế còn tồn đọng trước thời hạn cuối năm tài chính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "work diligently",
+        "diligently investigate",
+        "diligently follow guidelines"
+      ],
+      "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
     }
   ]

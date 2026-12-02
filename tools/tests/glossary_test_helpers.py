@@ -191,7 +191,7 @@ def composite_sha_reversing_vocabulary_patch(paths, root: Path, patch_rel: str) 
     id_to_path = {}
     documents = {}
     later_addition_ids: set[str] = set()
-    for batch_name in ("batch-026.json", "batch-028.json", "batch-029.json", "batch-031.json", "batch-032.json", "batch-033.json"):
+    for batch_name in ("batch-026.json", "batch-028.json", "batch-029.json", "batch-031.json", "batch-032.json", "batch-033.json", "batch-034.json"):
         batch_path = root / "data/vocabulary" / batch_name
         if batch_path.exists():
             batch_data = json.loads(batch_path.read_text(encoding="utf-8"))
@@ -289,6 +289,16 @@ def composite_sha_reversing_vocabulary_patch(paths, root: Path, patch_rel: str) 
                 "vi": "Đội ngũ bán hàng đã liên hệ mười hai khách hàng tiềm năng trong tuần này.",
                 "sense_index": 0,
             }
+    # Reverse v2.95.97 IPA-005 US IPA additions (restoring original {} phonetic dict) before earlier patch reversals.
+    ipa_005_path = root / "patches/v2.95.97/batch-001-us-ipa-application.json"
+    if ipa_005_path.exists():
+        for operation in json.loads(ipa_005_path.read_text(encoding="utf-8")).get("operations", []):
+            path = id_to_path.get(operation["id"])
+            if path is None:
+                continue
+            record = next(row for row in documents[path]["words"] if row["id"] == operation["id"])
+            if (record.get("phonetic") or {}).get("us") == operation["new"]:
+                record["phonetic"].pop("us", None)
     # Reverse v2.95.87 US IPA backfill before v2.95.54 patch reversal if present.
     ipa_030_path = root / "patches/v2.95.87/batch-001-us-ipa.json"
     patch_ops = []

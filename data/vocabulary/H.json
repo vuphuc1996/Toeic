@@ -622,7 +622,9 @@
     {
       "id": "handrail-n",
       "word": "handrail",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈhænd.reɪl/"
+      },
       "senses": [
         {
           "pos": "n",

@@ -1571,7 +1571,9 @@
     {
       "id": "mold-n",
       "word": "mold",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/moʊld/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -1739,6 +1741,94 @@
         "minimum order quantity requirement",
         "meet the minimum order quantity",
         "set a minimum order quantity"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "maximize-v",
+      "word": "maximize",
+      "phonetic": {
+        "us": "/ˈmæk.sə.maɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tối đa hóa",
+          "definition_en": "to make something as great in amount, size, or importance as possible",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "maximize",
+        "vs_es": "maximizes",
+        "v2": "maximized",
+        "v3": "maximized",
+        "ving": "maximizing"
+      },
+      "examples": [
+        {
+          "en": "Our financial advisors help corporate clients maximize returns while keeping investment risk low.",
+          "vi": "Các cố vấn tài chính của chúng tôi giúp khách hàng doanh nghiệp tối đa hóa lợi nhuận trong khi vẫn giữ rủi ro đầu tư ở mức thấp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "maximize efficiency",
+        "maximize profits",
+        "maximize productivity"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "minimize-v",
+      "word": "minimize",
+      "phonetic": {
+        "us": "/ˈmɪn.ə.maɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "giảm thiểu; hạn chế tối đa",
+          "definition_en": "to reduce something undesirable to the smallest possible amount or degree",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "minimize",
+        "vs_es": "minimizes",
+        "v2": "minimized",
+        "v3": "minimized",
+        "ving": "minimizing"
+      },
+      "examples": [
+        {
+          "en": "Using protective packaging materials helped the exporter minimize transit damage on international shipments.",
+          "vi": "Sử dụng vật liệu đóng gói bảo vệ đã giúp nhà xuất khẩu giảm thiểu hư hỏng trong quá trình vận chuyển các lô hàng quốc tế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "minimize risks",
+        "minimize costs",
+        "minimize downtime"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"

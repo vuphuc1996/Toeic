@@ -1,0 +1,25 @@
+# Change Manifest — TOEIC Dictionary v2.95.97
+
+Date: 2026-12-02 · Branch: `candidate` · Base release: v2.95.96
+
+## Changed source and data scope
+
+| Path/group | Change |
+|---|---|
+| `data/vocabulary/{B,C,D,G,H,M,R}.json` | Applied **9** exact-headword Cambridge US IPA values in pass **IPA-005** to previously blank `phonetic.us` fields |
+| `patches/v2.95.97/batch-001-us-ipa-application.json` | Guarded IPA-005 ledger with exact ID/headword/POS/CEFR/empty-value guards and Cambridge US source URLs |
+| `data/vocabulary/batch-034.json` & `data/vocabulary/{A,B,C,D,E,I,M,O,P,R,S,T,U}.json` | Appended **40** source-verified non-noun TOEIC headwords (17 verbs, 15 adjectives, 8 adverbs; 40/40 US IPA populated) |
+| `data/manifest.json` | Version `2.95.97`; `totalWords: 1434`, `previousReleaseTotalWords: 1394`; updated letter counts, CEFR counts, legacy repair profiles, and all 44 Git blob SHA-1 integrity fingerprints |
+| `tools/baseline-ids.json` | Updated canonical baseline ID set to **1,434** unique sorted IDs and updated `idSetSha256` |
+| `package.json`, `index.html`, `assets/js/app.js`, `assets/js/mock-engine.js` | Synchronized runtime release markers and asset cache keys (`__release=2.95.97`) |
+| `sw.js` | Synchronized release version `2.95.97` and advanced `UI_CACHE_REVISION` to `friendly-study-v11` |
+| `tools/tests/` & `.github/workflows/validate-data.yml` | Added `test_ipa_review_batch_v29597.py`, `test_vocabulary_batch_034.py`, `test_regression_hardening_v29597.py`; updated release-sync/integrity assertions and registered new suites in CI |
+| `docs/reports/` & `docs/` | Added IPA-005, Missing US IPA Backlog v2.95.97, Batch 034 Source Verification, Major Release Quality Audit, and updated `CURRENT_VERSION.md`, `MASTER_STATUS.md`, `CHANGELOG.md`, `docs/README.md` |
+
+## Explicitly unchanged
+
+- Existing canonical vocabulary IDs/headwords/senses/meanings/examples/collocations/word_family edges (1,394 baseline records).
+- IndexedDB v1 schema and learner-local records.
+- Question IDs, choice IDs, answer keys, scoring, Mock eligibility and reserve exclusions.
+- UI/CSS design tokens and layout.
+- Protected production branch `main` (`256ca21461e78a7685bed773ddd622a64050e33a`).

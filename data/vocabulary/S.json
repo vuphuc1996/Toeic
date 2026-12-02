@@ -4700,6 +4700,132 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "stipulate-v",
+      "word": "stipulate",
+      "phonetic": {
+        "us": "/ˈstɪp.jə.leɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "quy định rõ trong hợp đồng; giao kèo",
+          "definition_en": "to state clearly and firmly that something must be done as a necessary condition of an agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "stipulate",
+        "vs_es": "stipulates",
+        "v2": "stipulated",
+        "v3": "stipulated",
+        "ving": "stipulating"
+      },
+      "examples": [
+        {
+          "en": "The commercial lease stipulates that the tenant is responsible for regular air conditioning maintenance.",
+          "vi": "Hợp đồng thuê mặt bằng thương mại quy định rõ rằng bên thuê chịu trách nhiệm bảo dưỡng điều hòa định kỳ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "stipulate that",
+        "as stipulated in the contract",
+        "stipulate conditions"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "surpass-v",
+      "word": "surpass",
+      "phonetic": {
+        "us": "/sɚˈpæs/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "vượt trội; vượt qua mục tiêu",
+          "definition_en": "to do or be better or greater than expected, targeted, or achieved previously",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "surpass",
+        "vs_es": "surpasses",
+        "v2": "surpassed",
+        "v3": "surpassed",
+        "ving": "surpassing"
+      },
+      "examples": [
+        {
+          "en": "Fourth-quarter revenues surpassed the management's ambitious financial forecasts by twelve percent.",
+          "vi": "Doanh thu quý IV đã vượt qua dự báo tài chính đầy tham vọng của ban quản lý mười hai phần trăm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "surpass expectations",
+        "surpass sales targets",
+        "surpass competitors"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "substantially-adv",
+      "word": "substantially",
+      "phonetic": {
+        "us": "/səbˈstæn.ʃəl.i/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "đáng kể; về cơ bản",
+          "definition_en": "to a great or significant degree, or mostly and in large part",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Operating expenses decreased substantially following the transition to solar energy across regional branch offices.",
+          "vi": "Chi phí vận hành đã giảm đáng kể sau khi chuyển đổi sang sử dụng năng lượng mặt trời tại các văn phòng chi nhánh khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "substantially higher",
+        "decrease substantially",
+        "substantially improved"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

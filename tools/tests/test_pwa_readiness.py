@@ -53,12 +53,12 @@ class PWAReadinessTests(unittest.TestCase):
         required = {p.split("?", 1)[0] for p in self.array("REQUIRED")}
         shell = {p.split("?", 1)[0] for p in self.array("APP_SHELL")}
         integrity = self.manifest.get("integrity", {})
-        for letter in "ABDIMSW":
+        for letter in "ABCDEGHIMOPRSTU":
             path = f"./data/vocabulary/{letter}.json"
             self.assertIn(path, required)
             self.assertIn(path, shell)
             self.assertIn(path, integrity)
-        self.assertIn("const UI_CACHE_REVISION = 'friendly-study-v10'", self.sw)
+        self.assertIn("const UI_CACHE_REVISION = 'friendly-study-v11'", self.sw)
     def test_part1_uses_jpg_only_and_has_no_svg_fallback_assets(self):
         required = self.array("REQUIRED")
         shell = self.array("APP_SHELL")

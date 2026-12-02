@@ -5,7 +5,10 @@ import json
 import re
 import unittest
 from pathlib import Path
-import cmudict
+try:
+    import cmudict
+except ModuleNotFoundError:  # Local sandbox without pip; CI installs cmudict==1.1.3
+    cmudict = None
 from tools.build_missing_ipa_review_queue import collect, summarize_sense_review
 from tools.cmudict_ipa import load_records
 
@@ -17,7 +20,8 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.records, cls.manifest = load_records()
-        cls.queue = collect(cls.records, cmudict.dict())
+        cmudict_entries = cmudict.dict() if cmudict is not None else {}
+        cls.queue = collect(cls.records, cmudict_entries)
 
     def test_queue_covers_exactly_every_canonical_blank_us_ipa_id(self):
         expected = {rid for rid, row in self.records.items()
@@ -28,14 +32,14 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         self.assertEqual(len(actual), len(expected))
 
     def test_current_release_ipa_balance_reconciles_to_manifest(self):
-        self.assertEqual(self.manifest["version"], "2.95.96")
-        self.assertEqual(self.manifest["totalWords"], 1394)
+        self.assertEqual(self.manifest["version"], "2.95.97")
+        self.assertEqual(self.manifest["totalWords"], 1434)
         populated = sum(
             bool((row.get("phonetic") or {}).get("us", "").strip())
             for row in self.records.values()
         )
-        self.assertEqual(populated, 1212)
-        self.assertEqual(len(self.queue), 182)
+        self.assertEqual(populated, 1261)
+        self.assertEqual(len(self.queue), 173)
         self.assertEqual(populated + len(self.queue), self.manifest["totalWords"])
 
     def test_batch_032_remains_in_missing_queue_and_batch_033_is_not_missing(self):
@@ -82,6 +86,27 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
             self.assertNotIn(rid, queue_ids)
             self.assertEqual(operation["expect"], {"old": ""})
             self.assertEqual((self.records[rid].get("phonetic") or {}).get("us", ""), operation["new"], rid)
+
+    def test_ipa005_and_batch_034_are_populated_and_removed_from_queue(self):
+        patch = json.loads((ROOT / "patches/v2.95.97/batch-001-us-ipa-application.json").read_text(encoding="utf-8"))
+        batch034 = json.loads((ROOT / "data/vocabulary/batch-034.json").read_text(encoding="utf-8"))
+        queue_ids = {row["id"] for row in self.queue}
+        self.assertEqual(patch["baseDataVersion"], "2.95.96")
+        self.assertEqual(patch["targetDataVersion"], "2.95.97")
+        self.assertEqual(patch["count"], 9)
+        self.assertEqual(patch["allowedPaths"], ["/phonetic/us"])
+        for operation in patch["operations"]:
+            rid = operation["id"]
+            self.assertNotIn(rid, queue_ids)
+            self.assertEqual(operation["expect"], {"old": ""})
+            self.assertEqual((self.records[rid].get("phonetic") or {}).get("us", ""), operation["new"], rid)
+        self.assertEqual(len(batch034["words"]), 40)
+        batch034_ids = {row["id"] for row in batch034["words"]}
+        self.assertTrue(batch034_ids.isdisjoint(queue_ids))
+        self.assertTrue(all(
+            (self.records[rid].get("phonetic") or {}).get("us", "").strip()
+            for rid in batch034_ids
+        ))
 
     def test_new_vocabulary_batch_029_tracks_current_canonical_ipa_state(self):
         batch = json.loads((ROOT / "data/vocabulary/batch-029.json").read_text(encoding="utf-8"))
@@ -146,7 +171,8 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
     def test_audit_does_not_modify_canonical_vocabulary(self):
         paths = [ROOT / item["file"].removeprefix("./") for item in self.manifest["letters"]]
         before = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in paths}
-        collect(self.records, cmudict.dict())
+        cmudict_entries = cmudict.dict() if cmudict is not None else {}
+        collect(self.records, cmudict_entries)
         after = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in paths}
         self.assertEqual(before, after)
 

@@ -1849,6 +1849,50 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "optimize-v",
+      "word": "optimize",
+      "phonetic": {
+        "us": "/ˈɑːp.tə.maɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tối ưu hóa",
+          "definition_en": "to make something as good, effective, or functional as possible",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "QUALITY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "optimize",
+        "vs_es": "optimizes",
+        "v2": "optimized",
+        "v3": "optimized",
+        "ving": "optimizing"
+      },
+      "examples": [
+        {
+          "en": "The operations department restructured daily shipping routes to optimize delivery schedules and save fuel.",
+          "vi": "Phòng vận hành đã tái cấu trúc các tuyến đường vận chuyển hàng ngày để tối ưu hóa lịch giao hàng và tiết kiệm nhiên liệu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "optimize performance",
+        "optimize workflow",
+        "optimize resource allocation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

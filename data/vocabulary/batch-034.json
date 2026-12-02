@@ -1,0 +1,2212 @@
+{
+  "schemaVersion": 1,
+  "batch": "034",
+  "version": "2.95.97",
+  "focus": "Balanced TOEIC Listening & Reading non-noun expansion (verbs, adjectives, adverbs) across high-utility workplace, finance, banking, purchasing, logistics, and quality contexts with Cambridge-verified US IPA",
+  "count": 40,
+  "editorialStatus": "source-verified expansion batch (v2.95.97); all 40 records carry Cambridge-verified US IPA; definitions, collocations, examples, and Vietnamese meanings checked; CEFR levels remain editorial estimates by sense",
+  "sourcePolicy": "Every Batch 034 headword, part of speech, sense meaning, and US IPA transcription was checked against Cambridge Dictionary (dictionary.cambridge.org) English and US pronunciation entries and recorded in sourceEvidence and docs/reports/VOCABULARY_BATCH_034_SOURCE_VERIFICATION_v2.95.97.md. Zero UK IPA and zero unverified/inferred IPA were included. No Word Family links or related-term references were added to preserve existing historical graph invariants.",
+  "sources": [
+    "Cambridge Dictionary — English Dictionary (https://dictionary.cambridge.org/dictionary/english/)",
+    "Cambridge Dictionary — US Pronunciation Pages (https://dictionary.cambridge.org/pronunciation/english/)",
+    "docs/reports/VOCABULARY_BATCH_034_SOURCE_VERIFICATION_v2.95.97.md"
+  ],
+  "posSummary": {
+    "v": 17,
+    "adj": 15,
+    "adv": 8
+  },
+  "ipaSummary": {
+    "populated": 40,
+    "leftBlank": 0,
+    "sourceVerifiedWords": [
+      "accelerate",
+      "alleviate",
+      "ascertain",
+      "depreciate",
+      "deteriorate",
+      "diversify",
+      "empower",
+      "integrate",
+      "maximize",
+      "minimize",
+      "optimize",
+      "prioritize",
+      "reallocate",
+      "restructure",
+      "stipulate",
+      "surpass",
+      "correspond",
+      "advantageous",
+      "binding",
+      "reasonable",
+      "cumbersome",
+      "customary",
+      "decisive",
+      "dependable",
+      "diligent",
+      "disposable",
+      "economical",
+      "equitable",
+      "imperative",
+      "paramount",
+      "profitable",
+      "innovative",
+      "adequately",
+      "cautiously",
+      "diligently",
+      "readily",
+      "routinely",
+      "substantially",
+      "thoroughly",
+      "unanimously"
+    ]
+  },
+  "reciprocalLinksSummary": {
+    "addedReciprocalLinks": 0,
+    "policy": "frozen"
+  },
+  "cefrDelta": {
+    "A1": 0,
+    "A2": 0,
+    "B1": 3,
+    "B2": 30,
+    "C1": 7
+  },
+  "previousLetterCounts": {
+    "A": 151,
+    "B": 57,
+    "C": 191,
+    "D": 89,
+    "E": 80,
+    "I": 68,
+    "M": 42,
+    "O": 45,
+    "P": 115,
+    "R": 112,
+    "S": 117,
+    "T": 51,
+    "U": 22
+  },
+  "previousLetterGitBlobSha1": {
+    "A": "62c9b01700b78bc5a5ff0a246fb351765e2d005d",
+    "B": "6e02fc55acc344679422fc0f0bfa4254afbd7bcb",
+    "C": "601fa0ea6b3265e77cde36ff3361e9798b652bcc",
+    "D": "d9056a4a8e8347b86b15b470049fa0ad29633b67",
+    "E": "656803343c079c3ce02452246d83348b45757cff",
+    "I": "4ddf7ad924ea1d4b196f6c1fb94e60dcfb96ea4b",
+    "M": "7b9a67857b96adc643c104a2342d2f901782b630",
+    "O": "1d55632045faa7d80e95bcd43f6f39c0bb9dccf3",
+    "P": "579b550cc0daaa49a5ca7e16b98f1f18662b9b04",
+    "R": "ea614a27d1503308c7f4611da04b4546cc83a015",
+    "S": "ed8070d230785fc6d72130b44ad911380beaa10a",
+    "T": "ed95135dcf82bc95e05235f0ec740732430b7934",
+    "U": "717bb4e20a6e2cc902b78a7f0b32a0f62d6f398f"
+  },
+  "sourceEvidence": [
+    {
+      "id": "accelerate-v",
+      "word": "accelerate",
+      "pos": "v",
+      "phonetic": {
+        "us": "/əkˈsel.ɚ.eɪt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/accelerate",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/accelerate",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "alleviate-v",
+      "word": "alleviate",
+      "pos": "v",
+      "phonetic": {
+        "us": "/əˈliː.vi.eɪt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/alleviate",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/alleviate",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "ascertain-v",
+      "word": "ascertain",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˌæs.ɚˈteɪn/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/ascertain",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/ascertain",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "depreciate-v",
+      "word": "depreciate",
+      "pos": "v",
+      "phonetic": {
+        "us": "/dɪˈpriː.ʃi.eɪt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/depreciate",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/depreciate",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "deteriorate-v",
+      "word": "deteriorate",
+      "pos": "v",
+      "phonetic": {
+        "us": "/dɪˈtɪr.i.ə.reɪt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/deteriorate",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/deteriorate",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "diversify-v",
+      "word": "diversify",
+      "pos": "v",
+      "phonetic": {
+        "us": "/daɪˈvɝː.sə.faɪ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/diversify",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/diversify",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "empower-v",
+      "word": "empower",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ɪmˈpaʊ.ɚ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/empower",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/empower",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "integrate-v",
+      "word": "integrate",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈɪn.t̬ə.ɡreɪt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/integrate",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/integrate",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "maximize-v",
+      "word": "maximize",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈmæk.sə.maɪz/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/maximize",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/maximize",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "minimize-v",
+      "word": "minimize",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈmɪn.ə.maɪz/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/minimize",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/minimize",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "optimize-v",
+      "word": "optimize",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈɑːp.tə.maɪz/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/optimize",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/optimize",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "prioritize-v",
+      "word": "prioritize",
+      "pos": "v",
+      "phonetic": {
+        "us": "/praɪˈɔːr.ə.taɪz/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/prioritize",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/prioritize",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "reallocate-v",
+      "word": "reallocate",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˌriːˈæl.ə.keɪt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/reallocate",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/reallocate",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "restructure-v",
+      "word": "restructure",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˌriːˈstrʌk.tʃɚ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/restructure",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/restructure",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "stipulate-v",
+      "word": "stipulate",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈstɪp.jə.leɪt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/stipulate",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/stipulate",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "surpass-v",
+      "word": "surpass",
+      "pos": "v",
+      "phonetic": {
+        "us": "/sɚˈpæs/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/surpass",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/surpass",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "correspond-v",
+      "word": "correspond",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˌkɔːr.əˈspɑːnd/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/correspond",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/correspond",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "advantageous-adj",
+      "word": "advantageous",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˌæd.vænˈteɪ.dʒəs/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/advantageous",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/advantageous",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "binding-adj",
+      "word": "binding",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈbaɪn.dɪŋ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/binding",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/binding",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "reasonable-adj",
+      "word": "reasonable",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈriː.zən.ə.bəl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/reasonable",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/reasonable",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "cumbersome-adj",
+      "word": "cumbersome",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈkʌm.bɚ.səm/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/cumbersome",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/cumbersome",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "customary-adj",
+      "word": "customary",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈkʌs.tə.mer.i/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/customary",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/customary",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "decisive-adj",
+      "word": "decisive",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/dɪˈsaɪ.sɪv/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/decisive",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/decisive",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "dependable-adj",
+      "word": "dependable",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/dɪˈpen.də.bəl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/dependable",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/dependable",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "diligent-adj",
+      "word": "diligent",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈdɪl.ə.dʒənt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/diligent",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/diligent",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "disposable-adj",
+      "word": "disposable",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/dɪˈspoʊ.zə.bəl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/disposable",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/disposable",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "economical-adj",
+      "word": "economical",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˌiː.kəˈnɑː.mɪ.kəl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/economical",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/economical",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "equitable-adj",
+      "word": "equitable",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈek.wə.t̬ə.bəl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/equitable",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/equitable",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "imperative-adj",
+      "word": "imperative",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ɪmˈper.ə.t̬ɪv/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/imperative",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/imperative",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "paramount-adj",
+      "word": "paramount",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈper.ə.maʊnt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/paramount",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/paramount",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "profitable-adj",
+      "word": "profitable",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈprɑː.fɪ.t̬ə.bəl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/profitable",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/profitable",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "innovative-adj",
+      "word": "innovative",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈɪn.ə.veɪ.tɪv/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/innovative",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/innovative",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "adequately-adv",
+      "word": "adequately",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/ˈæd.ə.kwət.li/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/adequately",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/adequately",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "cautiously-adv",
+      "word": "cautiously",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/ˈkɑː.ʃəs.li/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/cautiously",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/cautiously",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "diligently-adv",
+      "word": "diligently",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/ˈdɪl.ə.dʒənt.li/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/diligently",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/diligently",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "readily-adv",
+      "word": "readily",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/ˈred.əl.i/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/readily",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/readily",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "routinely-adv",
+      "word": "routinely",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/ruːˈtiːn.li/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/routinely",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/routinely",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "substantially-adv",
+      "word": "substantially",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/səbˈstæn.ʃəl.i/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/substantially",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/substantially",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "thoroughly-adv",
+      "word": "thoroughly",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/ˈθɝː.ə.li/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/thoroughly",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/thoroughly",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    },
+    {
+      "id": "unanimously-adv",
+      "word": "unanimously",
+      "pos": "adv",
+      "phonetic": {
+        "us": "/juːˈnæn.ə.məs.li/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/unanimously",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/unanimously",
+      "verificationStatus": "source_verified_us_ipa_v2.95.97"
+    }
+  ],
+  "words": [
+    {
+      "id": "accelerate-v",
+      "word": "accelerate",
+      "phonetic": {
+        "us": "/əkˈsel.ɚ.eɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đẩy nhanh; tăng tốc",
+          "definition_en": "to happen or make something happen faster or sooner than expected",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "SHIPPING",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "accelerate",
+        "vs_es": "accelerates",
+        "v2": "accelerated",
+        "v3": "accelerated",
+        "ving": "accelerating"
+      },
+      "examples": [
+        {
+          "en": "The logistics director approved overtime shifts to accelerate freight dispatch before the holidays.",
+          "vi": "Giám đốc hậu cần đã phê duyệt các ca làm thêm giờ để đẩy nhanh việc gửi hàng trước kỳ nghỉ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "accelerate delivery",
+        "accelerate project growth",
+        "accelerate the process"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "alleviate-v",
+      "word": "alleviate",
+      "phonetic": {
+        "us": "/əˈliː.vi.eɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm nhẹ bớt; giảm bớt khó khăn",
+          "definition_en": "to make pain, problems, or burdens less severe or easier to bear",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HR",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "alleviate",
+        "vs_es": "alleviates",
+        "v2": "alleviated",
+        "v3": "alleviated",
+        "ving": "alleviating"
+      },
+      "examples": [
+        {
+          "en": "Hiring seasonal staff helped alleviate the heavy workload on the accounting department during audit week.",
+          "vi": "Việc thuê thêm nhân viên thời vụ đã giúp làm nhẹ bớt khối lượng công việc nặng nề cho phòng kế toán trong tuần kiểm toán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "alleviate the workload",
+        "alleviate traffic congestion",
+        "alleviate financial pressure"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "ascertain-v",
+      "word": "ascertain",
+      "phonetic": {
+        "us": "/ˌæs.ɚˈteɪn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xác minh; tìm hiểu chắc chắn",
+          "definition_en": "to discover something or make certain of a fact through investigation",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "QUALITY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "ascertain",
+        "vs_es": "ascertains",
+        "v2": "ascertained",
+        "v3": "ascertained",
+        "ving": "ascertaining"
+      },
+      "examples": [
+        {
+          "en": "The quality assurance team conducted tests to ascertain the exact cause of the hardware failure.",
+          "vi": "Nhóm đảm bảo chất lượng đã thực hiện các kiểm tra để xác minh nguyên nhân chính xác của lỗi phần cứng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "ascertain the cause",
+        "ascertain whether",
+        "ascertain the facts"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "depreciate-v",
+      "word": "depreciate",
+      "phonetic": {
+        "us": "/dɪˈpriː.ʃi.eɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "khấu hao; sụt giảm giá trị",
+          "definition_en": "to lose value over time, especially commercial equipment or vehicles",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "depreciate",
+        "vs_es": "depreciates",
+        "v2": "depreciated",
+        "v3": "depreciated",
+        "ving": "depreciating"
+      },
+      "examples": [
+        {
+          "en": "Company vehicles depreciate rapidly over the first three years of commercial use.",
+          "vi": "Xe công ty bị khấu hao nhanh chóng trong ba năm đầu sử dụng vào mục đích thương mại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "depreciate over time",
+        "depreciate in value",
+        "depreciate assets annually"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "deteriorate-v",
+      "word": "deteriorate",
+      "phonetic": {
+        "us": "/dɪˈtɪr.i.ə.reɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xuống cấp; trở nên tồi tệ hơn",
+          "definition_en": "to become progressively worse in quality, condition, or performance",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "deteriorate",
+        "vs_es": "deteriorates",
+        "v2": "deteriorated",
+        "v3": "deteriorated",
+        "ving": "deteriorating"
+      },
+      "examples": [
+        {
+          "en": "Warehouse conditions deteriorated after the cooling system malfunctioned over the weekend.",
+          "vi": "Điều kiện kho bãi đã xuống cấp sau khi hệ thống làm mát gặp sự cố trong suốt dịp cuối tuần.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "deteriorate rapidly",
+        "conditions deteriorate",
+        "performance deteriorates"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "diversify-v",
+      "word": "diversify",
+      "phonetic": {
+        "us": "/daɪˈvɝː.sə.faɪ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đa dạng hóa",
+          "definition_en": "to start producing new products, offering new services, or investing in different areas",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "diversify",
+        "vs_es": "diversifies",
+        "v2": "diversified",
+        "v3": "diversified",
+        "ving": "diversifying"
+      },
+      "examples": [
+        {
+          "en": "The enterprise plans to diversify its product line to reduce reliance on domestic sales.",
+          "vi": "Doanh nghiệp có kế hoạch đa dạng hóa dòng sản phẩm để giảm bớt sự phụ thuộc vào doanh số trong nước.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "diversify investments",
+        "diversify the product line",
+        "diversify revenue streams"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "empower-v",
+      "word": "empower",
+      "phonetic": {
+        "us": "/ɪmˈpaʊ.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trao quyền; ủy quyền",
+          "definition_en": "to give someone the authority or freedom to do something or make decisions",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "empower",
+        "vs_es": "empowers",
+        "v2": "empowered",
+        "v3": "empowered",
+        "ving": "empowering"
+      },
+      "examples": [
+        {
+          "en": "Customer service agents are empowered to issue full refunds without managerial approval.",
+          "vi": "Các nhân viên chăm sóc khách hàng được trao quyền hoàn tiền toàn bộ mà không cần sự chấp thuận của cấp quản lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "empower employees",
+        "empower staff to decide",
+        "empower local managers"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "integrate-v",
+      "word": "integrate",
+      "phonetic": {
+        "us": "/ˈɪn.t̬ə.ɡreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tích hợp; kết hợp đồng bộ",
+          "definition_en": "to combine two or more things so that they become more effective or work together smoothly",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "integrate",
+        "vs_es": "integrates",
+        "v2": "integrated",
+        "v3": "integrated",
+        "ving": "integrating"
+      },
+      "examples": [
+        {
+          "en": "The newly acquired accounting platform integrates smoothly with our existing enterprise software.",
+          "vi": "Nền tảng kế toán mới mua tích hợp mượt mà với phần mềm doanh nghiệp hiện có của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "integrate smoothly",
+        "integrate systems",
+        "integrate data into the platform"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "maximize-v",
+      "word": "maximize",
+      "phonetic": {
+        "us": "/ˈmæk.sə.maɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tối đa hóa",
+          "definition_en": "to make something as great in amount, size, or importance as possible",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "maximize",
+        "vs_es": "maximizes",
+        "v2": "maximized",
+        "v3": "maximized",
+        "ving": "maximizing"
+      },
+      "examples": [
+        {
+          "en": "Our financial advisors help corporate clients maximize returns while keeping investment risk low.",
+          "vi": "Các cố vấn tài chính của chúng tôi giúp khách hàng doanh nghiệp tối đa hóa lợi nhuận trong khi vẫn giữ rủi ro đầu tư ở mức thấp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "maximize efficiency",
+        "maximize profits",
+        "maximize productivity"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "minimize-v",
+      "word": "minimize",
+      "phonetic": {
+        "us": "/ˈmɪn.ə.maɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "giảm thiểu; hạn chế tối đa",
+          "definition_en": "to reduce something undesirable to the smallest possible amount or degree",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "minimize",
+        "vs_es": "minimizes",
+        "v2": "minimized",
+        "v3": "minimized",
+        "ving": "minimizing"
+      },
+      "examples": [
+        {
+          "en": "Using protective packaging materials helped the exporter minimize transit damage on international shipments.",
+          "vi": "Sử dụng vật liệu đóng gói bảo vệ đã giúp nhà xuất khẩu giảm thiểu hư hỏng trong quá trình vận chuyển các lô hàng quốc tế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "minimize risks",
+        "minimize costs",
+        "minimize downtime"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "optimize-v",
+      "word": "optimize",
+      "phonetic": {
+        "us": "/ˈɑːp.tə.maɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tối ưu hóa",
+          "definition_en": "to make something as good, effective, or functional as possible",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "QUALITY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "optimize",
+        "vs_es": "optimizes",
+        "v2": "optimized",
+        "v3": "optimized",
+        "ving": "optimizing"
+      },
+      "examples": [
+        {
+          "en": "The operations department restructured daily shipping routes to optimize delivery schedules and save fuel.",
+          "vi": "Phòng vận hành đã tái cấu trúc các tuyến đường vận chuyển hàng ngày để tối ưu hóa lịch giao hàng và tiết kiệm nhiên liệu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "optimize performance",
+        "optimize workflow",
+        "optimize resource allocation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "prioritize-v",
+      "word": "prioritize",
+      "phonetic": {
+        "us": "/praɪˈɔːr.ə.taɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "ưu tiên; sắp xếp theo thứ tự quan trọng",
+          "definition_en": "to arrange items or tasks in order of importance so the most critical are dealt with first",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TIME",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "prioritize",
+        "vs_es": "prioritizes",
+        "v2": "prioritized",
+        "v3": "prioritized",
+        "ving": "prioritizing"
+      },
+      "examples": [
+        {
+          "en": "Customer service representatives are trained to prioritize safety complaints over general inquiries.",
+          "vi": "Đại diện chăm sóc khách hàng được đào tạo để ưu tiên các khiếu nại về an toàn hơn những thắc mắc chung.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prioritize tasks",
+        "prioritize urgent requests",
+        "prioritize customer safety"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "reallocate-v",
+      "word": "reallocate",
+      "phonetic": {
+        "us": "/ˌriːˈæl.ə.keɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phân bổ lại",
+          "definition_en": "to designate or assign funds, resources, or personnel to a different purpose or department",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "reallocate",
+        "vs_es": "reallocates",
+        "v2": "reallocated",
+        "v3": "reallocated",
+        "ving": "reallocating"
+      },
+      "examples": [
+        {
+          "en": "The board decided to reallocate surplus marketing funds toward expanding cloud infrastructure.",
+          "vi": "Hội đồng quản trị đã quyết định phân bổ lại ngân sách tiếp thị thặng dư vào việc mở rộng cơ sở hạ tầng đám mây.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "reallocate resources",
+        "reallocate budget",
+        "reallocate staffing"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "restructure-v",
+      "word": "restructure",
+      "phonetic": {
+        "us": "/ˌriːˈstrʌk.tʃɚ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tái cơ cấu; sắp xếp lại tổ chức",
+          "definition_en": "to organize a business, system, or plan in a new way to make it operate more effectively",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "restructure",
+        "vs_es": "restructures",
+        "v2": "restructured",
+        "v3": "restructured",
+        "ving": "restructuring"
+      },
+      "examples": [
+        {
+          "en": "Following the merger, the company will restructure its overseas branches into regional hubs.",
+          "vi": "Sau cuộc sáp nhập, công ty sẽ tái cơ cấu các chi nhánh ở nước ngoài thành các trung tâm khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "restructure debt",
+        "restructure operations",
+        "restructure an organization"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "stipulate-v",
+      "word": "stipulate",
+      "phonetic": {
+        "us": "/ˈstɪp.jə.leɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "quy định rõ trong hợp đồng; giao kèo",
+          "definition_en": "to state clearly and firmly that something must be done as a necessary condition of an agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "stipulate",
+        "vs_es": "stipulates",
+        "v2": "stipulated",
+        "v3": "stipulated",
+        "ving": "stipulating"
+      },
+      "examples": [
+        {
+          "en": "The commercial lease stipulates that the tenant is responsible for regular air conditioning maintenance.",
+          "vi": "Hợp đồng thuê mặt bằng thương mại quy định rõ rằng bên thuê chịu trách nhiệm bảo dưỡng điều hòa định kỳ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "stipulate that",
+        "as stipulated in the contract",
+        "stipulate conditions"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "surpass-v",
+      "word": "surpass",
+      "phonetic": {
+        "us": "/sɚˈpæs/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "vượt trội; vượt qua mục tiêu",
+          "definition_en": "to do or be better or greater than expected, targeted, or achieved previously",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "surpass",
+        "vs_es": "surpasses",
+        "v2": "surpassed",
+        "v3": "surpassed",
+        "ving": "surpassing"
+      },
+      "examples": [
+        {
+          "en": "Fourth-quarter revenues surpassed the management's ambitious financial forecasts by twelve percent.",
+          "vi": "Doanh thu quý IV đã vượt qua dự báo tài chính đầy tham vọng của ban quản lý mười hai phần trăm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "surpass expectations",
+        "surpass sales targets",
+        "surpass competitors"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "correspond-v",
+      "word": "correspond",
+      "phonetic": {
+        "us": "/ˌkɔːr.əˈspɑːnd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trao đổi thư từ; tương ứng với",
+          "definition_en": "to communicate regularly by writing letters or emails, or to match or be similar to something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "correspond",
+        "vs_es": "corresponds",
+        "v2": "corresponded",
+        "v3": "corresponded",
+        "ving": "corresponding"
+      },
+      "examples": [
+        {
+          "en": "Regional branch managers correspond regularly with headquarters regarding quarterly budget adjustments.",
+          "vi": "Các giám đốc chi nhánh khu vực thường xuyên trao đổi thư từ với trụ sở chính về việc điều chỉnh ngân sách hàng quý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "correspond with clients",
+        "correspond closely",
+        "correspond to the specifications"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "advantageous-adj",
+      "word": "advantageous",
+      "phonetic": {
+        "us": "/ˌæd.vænˈteɪ.dʒəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thuận lợi; có lợi ích kinh doanh",
+          "definition_en": "giving an advantage, favorable condition, or useful benefit in a transaction",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Securing long-term supplier agreements proved highly advantageous for controlling wholesale costs.",
+          "vi": "Việc đảm bảo các thỏa thuận nhà cung cấp dài hạn đã chứng tỏ rất có lợi cho việc kiểm soát chi phí bán buôn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "advantageous terms",
+        "mutually advantageous",
+        "an advantageous position"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "binding-adj",
+      "word": "binding",
+      "phonetic": {
+        "us": "/ˈbaɪn.dɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ràng buộc pháp lý; có hiệu lực thi hành",
+          "definition_en": "legally or officially requiring that a promise, contract, or decision be obeyed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Once signed by authorized representatives of both corporations, the agreement becomes legally binding.",
+          "vi": "Một khi được đại diện ủy quyền của cả hai tập đoàn ký kết, thỏa thuận sẽ có tính ràng buộc pháp lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "legally binding",
+        "a binding agreement",
+        "a binding arbitration decision"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "reasonable-adj",
+      "word": "reasonable",
+      "phonetic": {
+        "us": "/ˈriː.zən.ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "hợp lý; phải chăng (giá cả, yêu cầu)",
+          "definition_en": "fair, practical, and sensible, or not too expensive in price",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHOPPING",
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The local printing vendor offered a reasonable quotation for two thousand promotional brochures.",
+          "vi": "Nhà cung cấp dịch vụ in ấn địa phương đã đưa ra mức báo giá hợp lý cho hai nghìn tờ rơi quảng bá.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "at a reasonable price",
+        "a reasonable request",
+        "within a reasonable time"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "cumbersome-adj",
+      "word": "cumbersome",
+      "phonetic": {
+        "us": "/ˈkʌm.bɚ.səm/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "cồng kềnh; rườm rà (thủ tục, quy trình)",
+          "definition_en": "slow, complicated, and inefficient to manage or execute in an organization",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "OFFICE",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The corporate procurement process was too cumbersome, leading management to adopt digital approvals.",
+          "vi": "Quy trình mua sắm của công ty quá rườm rà, khiến ban quản lý phải áp dụng hệ thống phê duyệt kỹ thuật số.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "cumbersome paperwork",
+        "a cumbersome procedure",
+        "cumbersome bureaucracy"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "customary-adj",
+      "word": "customary",
+      "phonetic": {
+        "us": "/ˈkʌs.tə.mer.i/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "theo phong tục; theo thông lệ thương mại",
+          "definition_en": "usual, normal, or routinely expected in a particular culture, profession, or business context",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "DAILY",
+        "HOTEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "It is customary in this international hospitality chain to offer guests complimentary refreshments on arrival.",
+          "vi": "Theo thông lệ trong chuỗi khách sạn quốc tế này là mời khách dùng đồ uống giải khát miễn phí khi đến nhận phòng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "as is customary",
+        "customary practice",
+        "customary hospitality"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "decisive-adj",
+      "word": "decisive",
+      "phonetic": {
+        "us": "/dɪˈsaɪ.sɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "mang tính quyết định; kiên quyết",
+          "definition_en": "having a key influence on the outcome of a situation, or showing an ability to make decisions quickly",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HR",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The chief executive took decisive action to stabilize cash reserves following the unforeseen supply chain disruption.",
+          "vi": "Tổng giám đốc đã có hành động quyết đoán để ổn định quỹ dự trữ tiền mặt sau sự cố gián đoạn chuỗi cung ứng ngoài dự kiến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "take decisive action",
+        "a decisive factor",
+        "a decisive victory"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "dependable-adj",
+      "word": "dependable",
+      "phonetic": {
+        "us": "/dɪˈpen.də.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đáng tin cậy; hoạt động ổn định",
+          "definition_en": "worthy of trust and consistently able to be relied upon for quality, delivery, or support",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "PURCHASING",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The manufacturer selected this logistics carrier because of its dependable on-time delivery record.",
+          "vi": "Nhà sản xuất đã chọn đơn vị vận tải này nhờ vào kỷ lục giao hàng đúng giờ rất đáng tin cậy của họ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "a dependable supplier",
+        "dependable performance",
+        "a dependable service"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "diligent-adj",
+      "word": "diligent",
+      "phonetic": {
+        "us": "/ˈdɪl.ə.dʒənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "siêng năng; cần mẫn và chu đáo",
+          "definition_en": "showing consistent care, effort, and thorough attention to detail in one's work",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Thanks to diligent market research by the regional sales team, the new product campaign succeeded.",
+          "vi": "Nhờ vào việc nghiên cứu thị trường cần mẫn và chu đáo của đội ngũ bán hàng khu vực, chiến dịch sản phẩm mới đã thành công.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "diligent efforts",
+        "diligent research",
+        "a diligent worker"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "disposable-adj",
+      "word": "disposable",
+      "phonetic": {
+        "us": "/dɪˈspoʊ.zə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dùng một lần; có thể tự do chi tiêu (thu nhập)",
+          "definition_en": "intended to be thrown away after use, or available for spending after taxes and essential expenses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "SHOPPING",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Rising disposable incomes in urban metropolitan centers stimulated consumer spending on electronics.",
+          "vi": "Thu nhập khả dụng ngày càng tăng ở các đô thị lớn đã kích thích chi tiêu của người tiêu dùng cho đồ điện tử.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "disposable income",
+        "disposable cutlery",
+        "disposable packaging"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "economical-adj",
+      "word": "economical",
+      "phonetic": {
+        "us": "/ˌiː.kəˈnɑː.mɪ.kəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tiết kiệm chi phí; có hiệu quả kinh tế",
+          "definition_en": "using only the resources, energy, or money necessary, avoiding waste or unnecessary expense",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Switching to energy-efficient lighting across all company warehouses proved to be an economical choice.",
+          "vi": "Chuyển sang sử dụng hệ thống chiếu sáng tiết kiệm năng lượng trên toàn bộ kho hàng của công ty đã chứng tỏ là một lựa chọn tiết kiệm chi phí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "an economical solution",
+        "economical to operate",
+        "an economical vehicle"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "equitable-adj",
+      "word": "equitable",
+      "phonetic": {
+        "us": "/ˈek.wə.t̬ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "công bằng; bình đẳng và vô tư",
+          "definition_en": "treating everyone fairly, impartially, and in accordance with reason and equity",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The mediator helped both corporate partners establish an equitable revenue-sharing formula.",
+          "vi": "Người hòa giải đã giúp cả hai đối tác doanh nghiệp thiết lập một công thức chia sẻ doanh thu công bằng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "equitable distribution",
+        "equitable treatment",
+        "an equitable resolution"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "imperative-adj",
+      "word": "imperative",
+      "phonetic": {
+        "us": "/ɪmˈper.ə.t̬ɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "cấp bách; mang tính bắt buộc",
+          "definition_en": "extremely important, urgent, and necessary to address without delay",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "It is imperative that all flight safety protocols are verified prior to takeoff.",
+          "vi": "Điều cấp bách và bắt buộc là tất cả các quy trình an toàn bay phải được kiểm tra xác minh trước khi cất cánh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "it is imperative to",
+        "an imperative requirement",
+        "an imperative need"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "paramount-adj",
+      "word": "paramount",
+      "phonetic": {
+        "us": "/ˈper.ə.maʊnt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tối quan trọng; có ý nghĩa hàng đầu",
+          "definition_en": "more important than anything else; having supreme rank or supreme importance",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HEALTH",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Maintaining consumer data privacy is of paramount importance during this digital platform overhaul.",
+          "vi": "Việc bảo mật dữ liệu của người tiêu dùng là điều tối quan trọng trong suốt đợt đại tu nền tảng kỹ thuật số này.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "of paramount importance",
+        "paramount concern",
+        "paramount priority"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "profitable-adj",
+      "word": "profitable",
+      "phonetic": {
+        "us": "/ˈprɑː.fɪ.t̬ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "có lợi nhuận; sinh lời",
+          "definition_en": "making or likely to generate money or a financial gain after expenses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Expanding digital subscription services proved highly profitable for the publishing firm last year.",
+          "vi": "Việc mở rộng các dịch vụ đăng ký kỹ thuật số đã tỏ ra rất sinh lời đối với công ty xuất bản trong năm ngoái.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "a profitable business",
+        "highly profitable",
+        "a profitable venture"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "innovative-adj",
+      "word": "innovative",
+      "phonetic": {
+        "us": "/ˈɪn.ə.veɪ.tɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đổi mới; có tính sáng tạo tiên tiến",
+          "definition_en": "introducing or using new methods, original ideas, or advanced designs",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The engineering team received an industry award for developing an innovative solar packaging material.",
+          "vi": "Đội ngũ kỹ sư đã nhận được giải thưởng trong ngành nhờ phát triển vật liệu đóng gói dùng năng lượng mặt trời đầy sáng tạo.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "innovative solutions",
+        "an innovative approach",
+        "innovative technology"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "adequately-adv",
+      "word": "adequately",
+      "phonetic": {
+        "us": "/ˈæd.ə.kwət.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "một cách đầy đủ; thỏa đáng",
+          "definition_en": "in a way that is sufficient, satisfactory, or suitable for a specific requirement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "OFFICE",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Management must ensure all seasonal warehouse workers are adequately trained on hazardous material handling.",
+          "vi": "Ban quản lý phải đảm bảo rằng tất cả công nhân kho thời vụ được đào tạo đầy đủ về việc xử lý vật liệu nguy hại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "adequately prepared",
+        "adequately funded",
+        "adequately trained"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "cautiously-adv",
+      "word": "cautiously",
+      "phonetic": {
+        "us": "/ˈkɑː.ʃəs.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "một cách cẩn trọng; dè dặt",
+          "definition_en": "in a careful manner, deliberately taking care to avoid risks or mistakes",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The corporate treasury team proceeded cautiously when renegotiating interest rates with commercial lenders.",
+          "vi": "Đội ngũ ngân quỹ của công ty đã tiến hành một cách cẩn trọng khi đàm phán lại lãi suất với các bên cho vay thương mại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "proceed cautiously",
+        "optimistic cautiously",
+        "cautiously evaluate"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "diligently-adv",
+      "word": "diligently",
+      "phonetic": {
+        "us": "/ˈdɪl.ə.dʒənt.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "một cách cần mẫn; chăm chỉ và chu toàn",
+          "definition_en": "in a way that shows thorough care, persistence, and continuous hard work",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CAREER",
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The legal department worked diligently to resolve outstanding patent disputes before the fiscal deadline.",
+          "vi": "Phòng pháp chế đã làm việc cần mẫn để giải quyết các tranh chấp bằng sáng chế còn tồn đọng trước thời hạn cuối năm tài chính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "work diligently",
+        "diligently investigate",
+        "diligently follow guidelines"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "readily-adv",
+      "word": "readily",
+      "phonetic": {
+        "us": "/ˈred.əl.i/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "dễ dàng; sẵn sàng",
+          "definition_en": "quickly and easily without difficulty, or willingly and without hesitation",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "SHOPPING",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Essential replacement components for our industrial assembly lines are readily available in local distribution centers.",
+          "vi": "Các linh kiện thay thế thiết yếu cho các dây chuyền lắp ráp công nghiệp của chúng tôi luôn có sẵn dễ dàng tại các trung tâm phân phối địa phương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "readily available",
+        "readily accessible",
+        "readily accept"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "routinely-adv",
+      "word": "routinely",
+      "phonetic": {
+        "us": "/ruːˈtiːn.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "theo thường lệ; định kỳ đều đặn",
+          "definition_en": "as part of a regular procedure, habitual practice, or established schedule",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "OFFICE",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "System administrators routinely back up transaction databases every midnight to prevent any data loss.",
+          "vi": "Các quản trị viên hệ thống định kỳ sao lưu cơ sở dữ liệu giao dịch vào mỗi nửa đêm để ngăn ngừa mọi mất mát dữ liệu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "routinely checked",
+        "routinely performed",
+        "routinely inspected"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "substantially-adv",
+      "word": "substantially",
+      "phonetic": {
+        "us": "/səbˈstæn.ʃəl.i/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "đáng kể; về cơ bản",
+          "definition_en": "to a great or significant degree, or mostly and in large part",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Operating expenses decreased substantially following the transition to solar energy across regional branch offices.",
+          "vi": "Chi phí vận hành đã giảm đáng kể sau khi chuyển đổi sang sử dụng năng lượng mặt trời tại các văn phòng chi nhánh khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "substantially higher",
+        "decrease substantially",
+        "substantially improved"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "thoroughly-adv",
+      "word": "thoroughly",
+      "phonetic": {
+        "us": "/ˈθɝː.ə.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "một cách kỹ lưỡng; triệt để",
+          "definition_en": "in a very detailed, careful, and comprehensive way with nothing omitted",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "OFFICE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Before signing the supplier agreement, our external auditors thoroughly inspected the manufacturing plant.",
+          "vi": "Trước khi ký hợp đồng với nhà cung cấp, các kiểm toán viên độc lập của chúng tôi đã thanh tra kỹ lưỡng nhà máy sản xuất.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "thoroughly inspect",
+        "thoroughly review",
+        "thoroughly understand"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "unanimously-adv",
+      "word": "unanimously",
+      "phonetic": {
+        "us": "/juːˈnæn.ə.məs.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "nhất trí; đồng thuận hoàn toàn 100%",
+          "definition_en": "in a way that is agreed upon or supported by everyone involved without opposition",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The board of directors voted unanimously to approve the expansion budget for Southeast Asian operations.",
+          "vi": "Hội đồng quản trị đã bỏ phiếu nhất trí thông qua ngân sách mở rộng cho các hoạt động tại khu vực Đông Nam Á.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "voted unanimously",
+        "unanimously agreed",
+        "unanimously approved"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    }
+  ]
+}

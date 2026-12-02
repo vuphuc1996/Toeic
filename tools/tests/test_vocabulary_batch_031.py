@@ -19,9 +19,11 @@ class VocabularyBatch031Tests(unittest.TestCase):
         cls.batch = read_json("data/vocabulary/batch-031.json")
         cls.batch_032 = read_json("data/vocabulary/batch-032.json")
         cls.batch_033 = read_json("data/vocabulary/batch-033.json")
+        cls.batch_034 = read_json("data/vocabulary/batch-034.json")
         cls.ipa_operations = {}
         for ledger_path in ("patches/v2.95.95/batch-001-us-ipa-application.json",
-                            "patches/v2.95.96/batch-001-us-ipa-application.json"):
+                            "patches/v2.95.96/batch-001-us-ipa-application.json",
+                            "patches/v2.95.97/batch-001-us-ipa-application.json"):
             ledger = read_json(ledger_path)
             cls.ipa_operations.update({item["id"]: item["new"] for item in ledger["operations"]})
         cls.canonical = {}
@@ -41,17 +43,18 @@ class VocabularyBatch031Tests(unittest.TestCase):
         self.assertEqual(len(self.batch["words"]), 33)
         ids = [row["id"] for row in self.batch["words"]]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(self.manifest["totalWords"], 1394)
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1354)
-        self.assertEqual(self.manifest["releaseAdditionIds"], [row["id"] for row in self.batch_033["words"]])
+        self.assertEqual(self.manifest["totalWords"], 1434)
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1394)
+        self.assertEqual(self.manifest["releaseAdditionIds"], [row["id"] for row in self.batch_034["words"]])
         profile_1281 = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1281)
         expected_lineage = (
             ids
             + [row["id"] for row in self.batch_032["words"]]
             + [row["id"] for row in self.batch_033["words"]]
+            + [row["id"] for row in self.batch_034["words"]]
         )
         self.assertEqual(profile_1281["releaseAdditionIds"], expected_lineage)
-        self.assertEqual(len(profile_1281["releaseAdditionIds"]), 113)
+        self.assertEqual(len(profile_1281["releaseAdditionIds"]), 153)
         self.assertEqual(self.manifest["totalWords"], 1281 + len(expected_lineage))
         self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
         self.assertEqual(self.batch["ipaSummary"]["populated"], 0)

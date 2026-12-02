@@ -552,7 +552,9 @@
     {
       "id": "gutter-n",
       "word": "gutter",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈɡʌt̬.ɚ/"
+      },
       "senses": [
         {
           "pos": "n",

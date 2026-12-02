@@ -2082,7 +2082,9 @@
     {
       "id": "boardroom-n",
       "word": "boardroom",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈbɔːrd.ruːm/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -2184,6 +2186,44 @@
         "accurate bookkeeping"
       ],
       "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "binding-adj",
+      "word": "binding",
+      "phonetic": {
+        "us": "/ˈbaɪn.dɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ràng buộc pháp lý; có hiệu lực thi hành",
+          "definition_en": "legally or officially requiring that a promise, contract, or decision be obeyed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Once signed by authorized representatives of both corporations, the agreement becomes legally binding.",
+          "vi": "Một khi được đại diện ủy quyền của cả hai tập đoàn ký kết, thỏa thuận sẽ có tính ràng buộc pháp lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "legally binding",
+        "a binding agreement",
+        "a binding arbitration decision"
+      ],
+      "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
     }
   ]

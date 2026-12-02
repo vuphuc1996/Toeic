@@ -1,31 +1,32 @@
-# TOEIC Dictionary v2.95.96 — Project Documentation
+# TOEIC Dictionary v2.95.97 — Project Documentation
 
 This documentation describes the current TOEIC-first GitHub Pages candidate. Source release acceptance, remote GitHub Actions CI, Pages deployment, installed-PWA behavior and physical-device acceptance are tracked as separate gates.
 
-- Current release: `2.95.96`.
-- Current candidate branch: `candidate`; Service Worker cache revision `friendly-study-v10`.
-- Current canonical inventory: **1,394** headwords; v2.95.96 applies 9 source-verified Cambridge US IPA values to previously blank fields; no new headwords are added.
-- Current US IPA inventory: **1,212 / 1,394 (86.94%)** populated; **182** blank.
-- Batch 031 application: [guarded US IPA application report](reports/US_IPA_BATCH_031_APPLICATION_v2.95.95.md); 14 values applied, 19 of the 33 Batch 031 records remain blank.
-- Current remaining backlog: [182-record missing-US-IPA summary](reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.96.md), with A–Z and CEFR breakdowns.
-- IPA-004 review and application: `reports/US_IPA_REVIEW_BATCH_004_v2.95.96.md`; ledger: `../patches/v2.95.96/batch-001-us-ipa-application.json`.
+- Current release: `2.95.97`.
+- Current candidate branch: `candidate`; Service Worker cache revision `friendly-study-v11`.
+- Current canonical inventory: **1,434** headwords; v2.95.97 applies 9 source-verified Cambridge US IPA values in pass **IPA-005** and adds **40** non-noun headwords in **Batch 034**.
+- Current US IPA inventory: **1,261 / 1,434 (87.94%)** populated; **173** blank.
+- Batch 031 application: [guarded US IPA application report](reports/US_IPA_BATCH_031_APPLICATION_v2.95.95.md); 14 values applied (+1 `asphyxiation-n` in IPA-004), 18 of the 33 Batch 031 records remain blank.
+- Current remaining backlog: [173-record missing-US-IPA summary](reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md), with A–Z, CEFR, and human-review breakdowns.
+- IPA-005 review and application: `reports/US_IPA_REVIEW_BATCH_005_v2.95.97.md`; ledger: `../patches/v2.95.97/batch-001-us-ipa-application.json`.
 - Batch 031 original source patch remains immutable: `patches/v2.95.90/batch-003-us-ipa-verified.json`; application ledger: `patches/v2.95.95/batch-001-us-ipa-application.json`.
 - Batch 032 source-verification report: `reports/VOCABULARY_BATCH_032_SOURCE_VERIFICATION_v2.95.92.md` (40/40 noun records reviewed separately); its 40 IPA fields remain deliberately blank.
 - Batch 033 evidence ledger: [source-evidence integration audit](reports/VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md); 40/40 US IPA populated and no new relations.
-- Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.96.md`.
-- Current release audit: [major release quality audit](reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.96.md).
-- Current change manifest: [change manifest v2.95.96](reports/CHANGE_MANIFEST_v2.95.96.md).
-- Current project progress: [v2.95.95 progress](reports/PROJECT_PROGRESS_v2.95.95.md) and [weighted index](reports/PROJECT_PROGRESS_INDEX_v2.95.95.md). Provisional weighted index **85.42%**; current headword inventory is **1,394 / 5,000 (27.88%)**.
-- Candidate CI and Pages acceptance for the final v2.95.96 SHA: **PENDING**. Previous SHA success does not substitute for exact-SHA verification.
+- Batch 034 evidence ledger: [Batch 034 source-evidence verification](reports/VOCABULARY_BATCH_034_SOURCE_VERIFICATION_v2.95.97.md); 40/40 non-noun headwords with US IPA populated and no new relations.
+- Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.97.md`.
+- Current release audit: [major release quality audit](reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.97.md).
+- Current change manifest: [change manifest v2.95.97](reports/CHANGE_MANIFEST_v2.95.97.md).
+- Current project progress: [v2.95.95 progress](reports/PROJECT_PROGRESS_v2.95.95.md) and [weighted index](reports/PROJECT_PROGRESS_INDEX_v2.95.95.md). Provisional weighted index **85.68%**; current headword inventory is **1,434 / 5,000 (28.68%)**.
+- Candidate CI and Pages acceptance for the final v2.95.97 SHA: **PENDING**. Previous SHA success does not substitute for exact-SHA verification.
 - Installed-PWA/offline and physical-device behavior: **UNVERIFIED**. FullSource package: **NOT GENERATED**. Production promotion to `main`: **NOT ACCEPTED**.
 - Protected production comparison baseline: `main` at `256ca21461e78a7685bed773ddd622a64050e33a`; candidate is not promoted.
-- Historical v2.95.87 Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) were executed on historical SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`; they do not verify v2.95.96.
+- Historical v2.95.87 Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) were executed on historical SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`; they do not verify v2.95.97.
 - Master status: `MASTER_STATUS.md`; current version ledger: `versions/CURRENT_VERSION.md`; changelog: `CHANGELOG.md`.
 
 ## Content and learner-data boundaries
 
-- Existing canonical vocabulary IDs/headwords/relationships are preserved; 23 source-verified US IPA values have been added across the two latest guarded applications, only to previously blank `phonetic.us` fields.
-- Batch 032 remains 40/40 blank; Batch 033 remains 40/40 populated; the 19 remaining blank records from Batch 031 remain in the missing queue; Batch 032 remains 40/40 blank and Batch 033 remains 40/40 populated.
+- Existing canonical vocabulary IDs/headwords/relationships are preserved; 32 source-verified US IPA values have been added across the three guarded applications (Batch 031 14, IPA-004 9, IPA-005 9), only to previously blank `phonetic.us` fields.
+- Batch 032 remains 40/40 blank; Batch 033 remains 40/40 populated; Batch 034 is 40/40 populated; 18 remaining blank records from Batch 031 remain in the missing queue.
 - Guided Learning Pathway stages B1, B2 and C1 load alongside the Foundation stages (6/6 stage presence).
 - Listening reserve (196), Reading Part 7 reserve (87), Separate Part 5 review-only (80) and Part 4 practice-only (13) remain excluded from Mock.
 - Learner IndexedDB v1 schema and local records remain unchanged; no migration is introduced.
@@ -33,4 +34,4 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 
 ## Acceptance boundary
 
-Source Release Accepted and Production Deployment Accepted are separate gates. Exact-SHA candidate CI, Pages metadata, installed-PWA/offline behavior and physical-device QA for v2.95.96 remain pending/unverified; production promotion to `main` is not accepted.
+Source Release Accepted and Production Deployment Accepted are separate gates. Exact-SHA candidate CI, Pages metadata, installed-PWA/offline behavior and physical-device QA for v2.95.97 remain pending/unverified; production promotion to `main` is not accepted.

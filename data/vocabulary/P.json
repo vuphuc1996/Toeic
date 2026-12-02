@@ -4520,6 +4520,126 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "prioritize-v",
+      "word": "prioritize",
+      "phonetic": {
+        "us": "/praɪˈɔːr.ə.taɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "ưu tiên; sắp xếp theo thứ tự quan trọng",
+          "definition_en": "to arrange items or tasks in order of importance so the most critical are dealt with first",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TIME",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "prioritize",
+        "vs_es": "prioritizes",
+        "v2": "prioritized",
+        "v3": "prioritized",
+        "ving": "prioritizing"
+      },
+      "examples": [
+        {
+          "en": "Customer service representatives are trained to prioritize safety complaints over general inquiries.",
+          "vi": "Đại diện chăm sóc khách hàng được đào tạo để ưu tiên các khiếu nại về an toàn hơn những thắc mắc chung.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prioritize tasks",
+        "prioritize urgent requests",
+        "prioritize customer safety"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "paramount-adj",
+      "word": "paramount",
+      "phonetic": {
+        "us": "/ˈper.ə.maʊnt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tối quan trọng; có ý nghĩa hàng đầu",
+          "definition_en": "more important than anything else; having supreme rank or supreme importance",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HEALTH",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Maintaining consumer data privacy is of paramount importance during this digital platform overhaul.",
+          "vi": "Việc bảo mật dữ liệu của người tiêu dùng là điều tối quan trọng trong suốt đợt đại tu nền tảng kỹ thuật số này.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "of paramount importance",
+        "paramount concern",
+        "paramount priority"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "profitable-adj",
+      "word": "profitable",
+      "phonetic": {
+        "us": "/ˈprɑː.fɪ.t̬ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "có lợi nhuận; sinh lời",
+          "definition_en": "making or likely to generate money or a financial gain after expenses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Expanding digital subscription services proved highly profitable for the publishing firm last year.",
+          "vi": "Việc mở rộng các dịch vụ đăng ký kỹ thuật số đã tỏ ra rất sinh lời đối với công ty xuất bản trong năm ngoái.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "a profitable business",
+        "highly profitable",
+        "a profitable venture"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

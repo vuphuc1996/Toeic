@@ -3280,6 +3280,126 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "empower-v",
+      "word": "empower",
+      "phonetic": {
+        "us": "/ɪmˈpaʊ.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trao quyền; ủy quyền",
+          "definition_en": "to give someone the authority or freedom to do something or make decisions",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "empower",
+        "vs_es": "empowers",
+        "v2": "empowered",
+        "v3": "empowered",
+        "ving": "empowering"
+      },
+      "examples": [
+        {
+          "en": "Customer service agents are empowered to issue full refunds without managerial approval.",
+          "vi": "Các nhân viên chăm sóc khách hàng được trao quyền hoàn tiền toàn bộ mà không cần sự chấp thuận của cấp quản lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "empower employees",
+        "empower staff to decide",
+        "empower local managers"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "economical-adj",
+      "word": "economical",
+      "phonetic": {
+        "us": "/ˌiː.kəˈnɑː.mɪ.kəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tiết kiệm chi phí; có hiệu quả kinh tế",
+          "definition_en": "using only the resources, energy, or money necessary, avoiding waste or unnecessary expense",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Switching to energy-efficient lighting across all company warehouses proved to be an economical choice.",
+          "vi": "Chuyển sang sử dụng hệ thống chiếu sáng tiết kiệm năng lượng trên toàn bộ kho hàng của công ty đã chứng tỏ là một lựa chọn tiết kiệm chi phí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "an economical solution",
+        "economical to operate",
+        "an economical vehicle"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "equitable-adj",
+      "word": "equitable",
+      "phonetic": {
+        "us": "/ˈek.wə.t̬ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "công bằng; bình đẳng và vô tư",
+          "definition_en": "treating everyone fairly, impartially, and in accordance with reason and equity",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The mediator helped both corporate partners establish an equitable revenue-sharing formula.",
+          "vi": "Người hòa giải đã giúp cả hai đối tác doanh nghiệp thiết lập một công thức chia sẻ doanh thu công bằng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "equitable distribution",
+        "equitable treatment",
+        "an equitable resolution"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

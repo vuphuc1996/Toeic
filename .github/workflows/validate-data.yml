@@ -215,6 +215,8 @@ jobs:
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_032.py' -v
       - name: Unit tests — vocabulary Batch 033
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_033.py' -v
+      - name: Unit tests — vocabulary Batch 034
+        run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_034.py' -v
       - name: Unit tests — guided learning pathway B1-C1
         run: python -m unittest discover -s tools/tests -p 'test_learning_pathway_b1_c1.py' -v
       - name: Unit tests — TOEIC score readiness
@@ -464,6 +466,10 @@ jobs:
         run: python -m unittest discover -s tools/tests -p 'test_ipa_verified_patch_v29590.py' -v
       - name: Unit tests — IPA-004 source-verified US IPA application
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29596.py' -v
+      - name: Unit tests — IPA-005 source-verified US IPA application
+        run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29597.py' -v
+      - name: Unit tests — v2.95.97 startup, navigation, IndexedDB and PWA hardening
+        run: python -m unittest discover -s tools/tests -p 'test_regression_hardening_v29597.py' -v
       - name: Unit tests — read-only vocabulary editorial quality audit
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_editorial_quality.py' -v
       - name: Vocabulary editorial quality audit summary (read-only)

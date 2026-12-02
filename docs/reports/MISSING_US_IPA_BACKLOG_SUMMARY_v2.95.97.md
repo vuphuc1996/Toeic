@@ -1,0 +1,59 @@
+# TOEIC Dictionary v2.95.97 — Missing US IPA Review Backlog
+
+Date: 2026-12-02 · Primary branch: `candidate` · Canonical inventory snapshot
+
+## Current balance
+
+| Measure | Count |
+|---|---:|
+| Canonical headwords | **1,434** |
+| US IPA populated | **1,261** |
+| US IPA blank / review backlog | **173** |
+| US IPA coverage | **87.94%** |
+| Missing share | **12.06%** |
+
+Reconciliation: **1,261 populated + 173 blank = 1,434 canonical headwords**. Counts are computed from all 26 canonical A–Z shards; historical batch totals are not used as a substitute.
+
+## Backlog by initial letter
+
+| Letter | Blank records | Letter | Blank records |
+|---|---:|---|---:|
+| A | 17 | N | 5 |
+| B | 13 | O | 6 |
+| C | 24 | P | 18 |
+| D | 5 | Q | 0 |
+| E | 7 | R | 11 |
+| F | 7 | S | 16 |
+| G | 3 | T | 4 |
+| H | 0 | U | 2 |
+| I | 8 | V | 3 |
+| J | 4 | W | 7 |
+| K | 2 | X | 0 |
+| L | 4 | Y | 1 |
+| M | 5 | Z | 1 |
+| **A–M subtotal** | **99** | **N–Z subtotal** | **74** |
+
+Total remaining: **173**.
+
+## Remaining backlog by existing editorial CEFR tags
+
+| CEFR tag | Headwords |
+|---|---:|
+| A2 | 7 |
+| B1 | 42 |
+| B2 | 93 |
+| C1 | 31 |
+| **Total** | **173** |
+
+These are current editorial CEFR tags attached to the blank headwords. They are not external CEFR certification and are not used to infer pronunciation.
+
+## Human-review classification of the 173 remaining blank records
+
+- **Multi-word open/hyphenated business compounds (145 entries):** e.g., `accounts payable`, `access badge`, `notice period`, `safety stock` (including Batch 032's 40 records held blank by policy). Open compounds lack standalone single-headword Cambridge US pronunciation entries.
+- **Multi-POS divergent stress/vowel headwords (5 entries):** `advocate-vn`, `affiliate-n`, `approximate-adjv`, `delegate-v`, `duplicate-adj` (held per rule 1.2 because canonical schema holds a single `phonetic.us` slot).
+- **Competing US pronunciation variants (4 entries):** `asbestos-n`, `inquiry-n`, `retiree-n`, `withdrawal-n`.
+- **Policy-locked / specialized derivative single entries (19 entries):** `ventilation-n` (locked blank in v2.71.0 tests), `backorder-n`, `consignor-n`, `counteroffer-n`, `cross-docking-n`, `ductwork-n`, `financing-n`, `franchisor-n`, `groundskeeping-n`, `incurrence-n`, `invoiceable-adj`, `noncompliant-adj`, `notarized-adj`, `round-trip-adj`, `sole-source-adj`, `underwriting-n`, `warehouseman-n`, `year-end-n`, plus `forklift-n` (Batch 032 policy).
+
+## IPA review pass IPA-005 — 9 exact-headword US values applied
+
+Nine remaining headwords were matched to their exact Cambridge Dictionary pronunciation pages. Each canonical record was checked by ID, exact headword, POS, existing CEFR label and an empty prior `phonetic.us` field. Only `/phonetic/us` was updated. See [`patches/v2.95.97/batch-001-us-ipa-application.json`](../../patches/v2.95.97/batch-001-us-ipa-application.json) and [`US_IPA_REVIEW_BATCH_005_v2.95.97.md`](US_IPA_REVIEW_BATCH_005_v2.95.97.md).

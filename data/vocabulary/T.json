@@ -2058,6 +2058,44 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "thoroughly-adv",
+      "word": "thoroughly",
+      "phonetic": {
+        "us": "/ˈθɝː.ə.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "một cách kỹ lưỡng; triệt để",
+          "definition_en": "in a very detailed, careful, and comprehensive way with nothing omitted",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "OFFICE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Before signing the supplier agreement, our external auditors thoroughly inspected the manufacturing plant.",
+          "vi": "Trước khi ký hợp đồng với nhà cung cấp, các kiểm toán viên độc lập của chúng tôi đã thanh tra kỹ lưỡng nhà máy sản xuất.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "thoroughly inspect",
+        "thoroughly review",
+        "thoroughly understand"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

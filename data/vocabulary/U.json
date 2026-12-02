@@ -981,6 +981,44 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "unanimously-adv",
+      "word": "unanimously",
+      "phonetic": {
+        "us": "/juːˈnæn.ə.məs.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "nhất trí; đồng thuận hoàn toàn 100%",
+          "definition_en": "in a way that is agreed upon or supported by everyone involved without opposition",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The board of directors voted unanimously to approve the expansion budget for Southeast Asian operations.",
+          "vi": "Hội đồng quản trị đã bỏ phiếu nhất trí thông qua ngân sách mở rộng cho các hoạt động tại khu vực Đông Nam Á.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "voted unanimously",
+        "unanimously agreed",
+        "unanimously approved"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

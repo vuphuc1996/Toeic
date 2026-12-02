@@ -6208,6 +6208,214 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "accelerate-v",
+      "word": "accelerate",
+      "phonetic": {
+        "us": "/əkˈsel.ɚ.eɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đẩy nhanh; tăng tốc",
+          "definition_en": "to happen or make something happen faster or sooner than expected",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "SHIPPING",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "accelerate",
+        "vs_es": "accelerates",
+        "v2": "accelerated",
+        "v3": "accelerated",
+        "ving": "accelerating"
+      },
+      "examples": [
+        {
+          "en": "The logistics director approved overtime shifts to accelerate freight dispatch before the holidays.",
+          "vi": "Giám đốc hậu cần đã phê duyệt các ca làm thêm giờ để đẩy nhanh việc gửi hàng trước kỳ nghỉ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "accelerate delivery",
+        "accelerate project growth",
+        "accelerate the process"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "alleviate-v",
+      "word": "alleviate",
+      "phonetic": {
+        "us": "/əˈliː.vi.eɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm nhẹ bớt; giảm bớt khó khăn",
+          "definition_en": "to make pain, problems, or burdens less severe or easier to bear",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HR",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "alleviate",
+        "vs_es": "alleviates",
+        "v2": "alleviated",
+        "v3": "alleviated",
+        "ving": "alleviating"
+      },
+      "examples": [
+        {
+          "en": "Hiring seasonal staff helped alleviate the heavy workload on the accounting department during audit week.",
+          "vi": "Việc thuê thêm nhân viên thời vụ đã giúp làm nhẹ bớt khối lượng công việc nặng nề cho phòng kế toán trong tuần kiểm toán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "alleviate the workload",
+        "alleviate traffic congestion",
+        "alleviate financial pressure"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "ascertain-v",
+      "word": "ascertain",
+      "phonetic": {
+        "us": "/ˌæs.ɚˈteɪn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xác minh; tìm hiểu chắc chắn",
+          "definition_en": "to discover something or make certain of a fact through investigation",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "QUALITY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "ascertain",
+        "vs_es": "ascertains",
+        "v2": "ascertained",
+        "v3": "ascertained",
+        "ving": "ascertaining"
+      },
+      "examples": [
+        {
+          "en": "The quality assurance team conducted tests to ascertain the exact cause of the hardware failure.",
+          "vi": "Nhóm đảm bảo chất lượng đã thực hiện các kiểm tra để xác minh nguyên nhân chính xác của lỗi phần cứng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "ascertain the cause",
+        "ascertain whether",
+        "ascertain the facts"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "advantageous-adj",
+      "word": "advantageous",
+      "phonetic": {
+        "us": "/ˌæd.vænˈteɪ.dʒəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thuận lợi; có lợi ích kinh doanh",
+          "definition_en": "giving an advantage, favorable condition, or useful benefit in a transaction",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Securing long-term supplier agreements proved highly advantageous for controlling wholesale costs.",
+          "vi": "Việc đảm bảo các thỏa thuận nhà cung cấp dài hạn đã chứng tỏ rất có lợi cho việc kiểm soát chi phí bán buôn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "advantageous terms",
+        "mutually advantageous",
+        "an advantageous position"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "adequately-adv",
+      "word": "adequately",
+      "phonetic": {
+        "us": "/ˈæd.ə.kwət.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "một cách đầy đủ; thỏa đáng",
+          "definition_en": "in a way that is sufficient, satisfactory, or suitable for a specific requirement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "OFFICE",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Management must ensure all seasonal warehouse workers are adequately trained on hazardous material handling.",
+          "vi": "Ban quản lý phải đảm bảo rằng tất cả công nhân kho thời vụ được đào tạo đầy đủ về việc xử lý vật liệu nguy hại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "adequately prepared",
+        "adequately funded",
+        "adequately trained"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

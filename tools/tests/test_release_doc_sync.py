@@ -93,12 +93,12 @@ class ReleaseDocSyncTests(unittest.TestCase):
 
     def test_inventory_totals_consistency_across_docs(self):
         # Current canonical vocabulary and US IPA coverage
-        self.assertIn("1,394", self.current_version)
-        self.assertIn("1,212", self.current_version)
-        self.assertIn("182", self.current_version)
-        self.assertTrue((ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.96.md").is_file())
-        self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.96.md", self.docs_readme)
-        self.assertIn("1,354", self.current_version)  # immediately preceding release inventory
+        self.assertIn("1,434", self.current_version)
+        self.assertIn("1,261", self.current_version)
+        self.assertIn("173", self.current_version)
+        self.assertTrue((ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md").is_file())
+        self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md", self.docs_readme)
+        self.assertIn("1,394", self.current_version)  # immediately preceding release inventory
         self.assertIn("6/6", self.current_version)
 
         # Listening
@@ -141,15 +141,15 @@ class ReleaseDocSyncTests(unittest.TestCase):
 
         populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in records)
         missing = len(records) - populated
-        self.assertEqual((len(records), populated, missing), (1394, 1212, 182))
-        self.assertIn("1,212 / 1,394 (86.94%)", self.current_version)
-        self.assertIn("191", self.current_version)
+        self.assertEqual((len(records), populated, missing), (1434, 1261, 173))
+        self.assertIn("1,261 / 1,434 (87.94%)", self.current_version)
+        self.assertIn("182", self.current_version)
 
-        report = (ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.96.md").read_text(encoding="utf-8")
-        self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.96.md", self.docs_readme)
+        report = (ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md").read_text(encoding="utf-8")
+        self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md", self.docs_readme)
         declared_by_letter = {
             letter: int(count)
-            for letter, count in re.findall(r"[|]\s*([A-Z])\s*[|]\s*(\d+)\s*[|]", report)
+            for letter, count in re.findall(r"[|]\s*([A-Z])\s*[|]\s*(\d+)\s*(?=[|])", report)
         }
         self.assertEqual(declared_by_letter, actual_by_letter)
         declared_by_cefr = {
@@ -160,8 +160,8 @@ class ReleaseDocSyncTests(unittest.TestCase):
             declared_by_cefr,
             {level: count for level, count in actual_by_cefr.items() if level in {"A2", "B1", "B2", "C1"}},
         )
-        self.assertEqual(sum(declared_by_letter.values()), 182)
-        self.assertEqual(sum(declared_by_cefr.values()), 182)
+        self.assertEqual(sum(declared_by_letter.values()), 173)
+        self.assertEqual(sum(declared_by_cefr.values()), 173)
 
     def test_ci_registers_release_doc_sync_test(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
