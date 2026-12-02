@@ -9,6 +9,7 @@
 - `inquiry`, `withdrawal` and `retiree` remain blank because the reviewed sources expose variants or non-identical US pronunciations. Batch 032 remains 40/40 deliberately blank; Batch 033 remains 40/40 populated. No new TOEIC vocabulary is added before the IPA backlog review is complete.
 - No change to IndexedDB v1, learner-local records, assessment IDs/answer keys/scoring/Mock eligibility, reserve exclusions, UI/CSS layout, Cloudflare/backend or `main`.
 - Exact-SHA GitHub Actions and Pages evidence remains pending for the final candidate tip; installed-PWA/offline, physical-device and FullSource-package acceptance are not claimed.
+- Post-commit Validate follow-up: the historical Batch 029 IPA test now derives blank/already-populated subsets from the current canonical records instead of requiring all 60 archived source rows to remain blank.
 ## v2.95.95 — Batch 031 guarded US IPA application (2026-12-02)
 
 - Applied 14 Cambridge US pronunciation values from the previously source-verified Batch 031 patch, each guarded by canonical ID/headword/POS and an empty existing `phonetic.us` value. Only `phonetic.us` is written.

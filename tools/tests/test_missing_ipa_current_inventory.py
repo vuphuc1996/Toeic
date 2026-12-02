@@ -83,12 +83,19 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
             self.assertEqual(operation["expect"], {"old": ""})
             self.assertEqual((self.records[rid].get("phonetic") or {}).get("us", ""), operation["new"], rid)
 
-    def test_new_vocabulary_batch_029_is_included_in_the_queue(self):
+    def test_new_vocabulary_batch_029_tracks_current_canonical_ipa_state(self):
         batch = json.loads((ROOT / "data/vocabulary/batch-029.json").read_text(encoding="utf-8"))
-        expected = {row["id"] for row in batch["words"] if not (row.get("phonetic") or {}).get("us", "").strip()}
+        batch_ids = {row["id"] for row in batch["words"]}
         actual = {row["id"] for row in self.queue}
-        self.assertEqual(len(expected), 60)
-        self.assertTrue(expected.issubset(actual))
+        expected_missing = {
+            rid for rid in batch_ids
+            if not (self.records[rid].get("phonetic") or {}).get("us", "").strip()
+        }
+        already_populated = batch_ids - expected_missing
+        self.assertEqual(len(batch_ids), 60)
+        self.assertTrue(expected_missing.issubset(actual))
+        self.assertTrue(already_populated.isdisjoint(actual))
+        self.assertEqual(len(expected_missing) + len(already_populated), 60)
 
     def test_each_candidate_retains_exact_headword_and_explicit_review_only_policy(self):
         for row in self.queue:

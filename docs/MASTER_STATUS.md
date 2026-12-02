@@ -1,3 +1,9 @@
+## Candidate QA follow-up v2.95.96 — 2026-12-02 (dynamic Batch 029 IPA regression; candidate only)
+
+- GitHub Validate identified one stale historical assertion in `test_missing_ipa_current_inventory.py`: Batch 029 archived 60 source rows, but a subset may now have a guarded US IPA value and must therefore leave the live missing queue.
+- Updated the regression to compare all 60 Batch 029 IDs against the current canonical records: still-missing IDs must be present in the queue, populated IDs must be disjoint from it, and the full 60-record set must reconcile.
+- No canonical vocabulary, pronunciation, release marker, manifest integrity, app source, learner data or assessment behavior was changed by this test-only correction.
+- The initial failure was isolated to this test; prior steps in the Validate workflow completed successfully. A new candidate commit will trigger exact-SHA validation again.
 ## Candidate release v2.95.96 — 2026-12-02 (IPA-004 source-verified US pronunciation application; candidate only)
 
 - Applied **9** exact-headword Cambridge US IPA values to previously blank canonical `phonetic.us` fields: `asphyxiation-n`, `boiler-n`, `deficiency-n`, `insulation-n`, `installation-n`, `masonry-n`, `moisture-n`, `sprinkler-n`, and `workflow-n`.
