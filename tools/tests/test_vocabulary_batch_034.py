@@ -181,12 +181,19 @@ class VocabularyBatch034Tests(unittest.TestCase):
                 ipa008_values = {row["id"]: row["new"] for row in ipa008["operations"]}
                 ipa010 = read_json("patches/v2.95.98/batch-001-us-ipa-application.json")
                 ipa010_values = {row["id"]: row["new"] for row in ipa010["operations"]}
+                ipa011 = read_json("patches/v2.95.98/batch-002-us-ipa-application.json")
+                ipa011_values = {row["id"]: row["new"] for row in ipa011["operations"]}
                 for row in prefix:
                     if row["id"] in ipa008_values:
                         self.assertEqual((row.get("phonetic") or {}).get("us"), ipa008_values[row["id"]])
                         row.setdefault("phonetic", {})["us"] = ""
                     if row["id"] in ipa010_values:
                         self.assertEqual((row.get("phonetic") or {}).get("us"), ipa010_values[row["id"]])
+                        row.setdefault("phonetic", {}).pop("us", None)
+                        if not row["phonetic"]:
+                            row["phonetic"] = {}
+                    if row["id"] in ipa011_values:
+                        self.assertEqual((row.get("phonetic") or {}).get("us"), ipa011_values[row["id"]])
                         row.setdefault("phonetic", {}).pop("us", None)
                         if not row["phonetic"]:
                             row["phonetic"] = {}
