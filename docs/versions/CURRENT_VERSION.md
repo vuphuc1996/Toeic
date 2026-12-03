@@ -23,7 +23,8 @@
 - Batch 035 POS: 6 nouns + 1 verb; one verb-form record; 7/7 with Cambridge US pronunciation evidence, bilingual examples and at least three collocations.
 - CEFR editorial estimates for the seven additions: B1 +1, B2 +5, C1 +1. These are not official CEFR certifications.
 - Current CEFR inventory: A1 61; A2 246; B1 393; B2 577; C1 164 (total 1,441).
-- US IPA populated: **1,292 / 1,441 (89.66%)**; blank review backlog: **149 (10.34%)** after five exact-headword IPA-010 and fourteen exact-headword IPA-011 applications.
+- US IPA intermediate checkpoint after IPA-010 and before IPA-011: **1,278 / 1,441 (88.69%)** populated; **163** blank. IPA-011 then added fourteen exact-headword US pronunciations.
+- Current US IPA populated: **1,292 / 1,441 (89.66%)**; blank review backlog: **149 (10.34%)** after five exact-headword IPA-010 and fourteen exact-headword IPA-011 applications.
 - Backlog was 182 before later IPA-008/IPA-009 follow-up; IPA-010 and IPA-011 reduce the current exclusive classification to 126 multi-word compounds + 5 multi-POS + 4 competing US variants + 14 policy-locked/specialized = 149.
 - Quality inventory metrics: US IPA 1,292/1,441; Word Family 331/1,441; verb forms 365/1,441; collocations 1,271/1,441; synonyms 405/1,441; antonyms 210/1,441.
 
