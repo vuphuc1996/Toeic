@@ -23,7 +23,6 @@ class UsIpaSourceTriageV29597Tests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest, cls.records = canonical_records()
         cls.report = (ROOT / "docs/reports/CANDIDATE_QA_ACCEPTANCE_v2.95.97.md").read_text(encoding="utf-8")
-        cls.current_report = (ROOT / "docs/reports/CANDIDATE_QA_ACCEPTANCE_v2.95.98.md").read_text(encoding="utf-8")
         cls.forklift_review = (ROOT / "docs/reports/US_IPA_SOURCE_REVIEW_FORKLIFT_v2.95.98.md").read_text(encoding="utf-8")
         cls.batch032 = json.loads((ROOT / "data/vocabulary/batch-032.json").read_text(encoding="utf-8"))
 
@@ -54,7 +53,8 @@ class UsIpaSourceTriageV29597Tests(unittest.TestCase):
         self.assertIn("/ˈfɔrkˌlift/", self.forklift_review)
         self.assertIn("No IPA was applied", self.forklift_review)
         self.assertIn("Cambridge Academic Content Dictionary", self.forklift_review)
-        self.assertIn("forklift-n", self.current_report)
+        backlog = (ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md").read_text(encoding="utf-8")
+        self.assertIn("forklift-n", backlog)
 
     def test_latest_candidate_release_status_is_consistent_across_docs(self):
         paths = (
