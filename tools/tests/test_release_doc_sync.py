@@ -163,6 +163,30 @@ class ReleaseDocSyncTests(unittest.TestCase):
         self.assertEqual(sum(declared_by_letter.values()), 143)
         self.assertEqual(sum(declared_by_cefr.values()), 143)
 
+
+    def test_current_candidate_release_gate_evidence_is_consistent(self):
+        source_sha = "c8e4fba09881ae6a0be48ccd6979fe541ae21880"
+        validate_run = "47057554605"
+        pages_run = "47057552308"
+        acceptance = (ROOT / "docs/reports/CANDIDATE_QA_ACCEPTANCE_v2.95.98.md").read_text(encoding="utf-8")
+        change_manifest = (ROOT / "docs/reports/CHANGE_MANIFEST_v2.95.98.md").read_text(encoding="utf-8")
+
+        for document in (self.readme, self.docs_readme, self.current_version, self.master_status, acceptance, change_manifest):
+            with self.subTest(document_sha=source_sha):
+                self.assertIn(source_sha, document)
+                self.assertIn(validate_run, document)
+                self.assertIn(pages_run, document)
+
+        self.assertIn("Candidate CI Verified | **PASS**", acceptance)
+        self.assertIn("Pages Deployment Verified | **PASS**", acceptance)
+        self.assertIn("1,108 tests, OK", acceptance)
+        self.assertIn("185/185", acceptance)
+        self.assertIn("Source Release Accepted | **PENDING**", acceptance)
+        self.assertIn("Installed-PWA / Offline Verified | **UNVERIFIED**", acceptance)
+        self.assertIn("Production Deployment Accepted on main | **NOT ACCEPTED**", acceptance)
+        self.assertIn("1,298 / 1,441 (90.08%)", change_manifest)
+        self.assertIn("143** blank", change_manifest)
+
     def test_ci_registers_release_doc_sync_test(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
         self.assertIn("-p 'test_release_doc_sync.py'", workflow)

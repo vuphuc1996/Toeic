@@ -1,49 +1,52 @@
 # Change Manifest — TOEIC Dictionary v2.95.98
 
-Date: 2026-12-03 · Branch: candidate · Base release: v2.95.97
+Date: 2026-12-03 · Branch: `candidate` · Base release: v2.95.97
 
 ## Changed source and data scope
 
-| Path/group | Change |
+| Path / group | Change |
 |---|---|
-| data/vocabulary/batch-035.json | Added 7 source-evidenced TOEIC/business records: six nouns and one verb; 7/7 US IPA populated |
-| data/vocabulary/{A,D,F,S,T,W}.json | Appended 7 canonical records; previous per-letter record prefixes preserved |
-| data/manifest.json | Advanced data version to 2.95.98; 1,434 → 1,441 records; updated CEFR totals, integrity hashes and all 13 legacy migration repair profiles with the exact seven Batch 035 IDs |
-| tools/baseline-ids.json | Updated the exact canonical ID baseline to 1,441 IDs; append-only seven-ID delta |
-| docs/reports/VOCABULARY_BATCH_035_SOURCE_VERIFICATION_v2.95.98.md | Cambridge dictionary/US pronunciation evidence, POS, meanings, bilingual examples, collocations and CEFR-estimate caveats |
-| docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md | Reconciled current IPA inventory after IPA-011 at 1,292 populated / 149 blank / 1,441 total; documented IPA-010 and IPA-011 |
-| docs/reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.98.md | Refreshed vocabulary-field coverage metrics for the seven new records |
-| tools/tests/test_vocabulary_batch_035.py, tools/tests/vocabulary-release-integrity.mjs | Added source, schema, identity, CEFR, US IPA, append-only shard-prefix and all-legacy-profile restoration regressions |
-| tools/tests/test_vocabulary_batch_034.py | Retained Batch 034 insertion proof while allowing the later Batch 035 suffix |
-| tools/tests/test_ipa_backlog_classification.py, test_missing_ipa_current_inventory.py, test_release_doc_sync.py | Updated current-release inventory expectations; historical IPA-004–IPA-009 ledgers remain pinned to v2.95.97 |
-| tools/tests/test_regression_hardening_v29597.py | Updated current release and SW cache revision assertions |
-| sw.js | Advanced Service Worker cache revision to friendly-study-v20 so clients reload the changed D/E/F/M/P/S/T/W vocabulary shards; app/data version remains 2.95.98 |
-| README.md, docs/README.md, docs/MASTER_STATUS.md, docs/versions/CURRENT_VERSION.md, docs/CHANGELOG.md | Synchronize active release overview, inventory, gates, changelog and protected-branch status |
-| .github/workflows/validate-data.yml | Register dedicated Batch 035 and IPA-010/IPA-011/IPA-012 regression tests |
+| `data/vocabulary/batch-035.json` | Added 7 source-evidenced TOEIC/business records: six nouns and one verb; all 7 have US IPA, bilingual examples and collocations |
+| `data/vocabulary/{A,D,F,S,T,W}.json` | Appended the seven Batch 035 canonical records; previous shard prefixes preserved |
+| `data/manifest.json` | Canonical inventory advanced from 1,434 to 1,441; CEFR totals, integrity hashes and 13 legacy migration repair profiles synchronized |
+| `tools/baseline-ids.json` | Canonical identity baseline updated to 1,441 IDs; Batch 035 is an append-only seven-ID delta |
+| `data/vocabulary/{A,B,C}.json` | IPA-010 populated five previously blank exact compound-headword US IPA fields |
+| `patches/v2.95.98/batch-001-us-ipa-application.json`, `docs/reports/US_IPA_REVIEW_BATCH_010_v2.95.98.md` | IPA-010 evidence, exact-ID/headword/POS/CEFR/blank-value guards and review report |
+| `data/vocabulary/{D,E,F,M,P,S,T,W}.json` | IPA-011 populated fourteen previously blank exact compound-headword US IPA fields |
+| `patches/v2.95.98/batch-002-us-ipa-application.json`, `docs/reports/US_IPA_REVIEW_BATCH_011_v2.95.98.md` | IPA-011 evidence ledger and source review report |
+| `data/vocabulary/{B,E,J,L,S,W}.json` | IPA-012 populated six previously blank exact compound-headword US IPA fields; no other canonical fields changed |
+| `patches/v2.95.98/batch-003-us-ipa-application.json`, `docs/reports/US_IPA_REVIEW_BATCH_012_v2.95.98.md` | IPA-012 exact Cambridge headword sources, identity/precondition guards and review report |
+| `data/manifest.json` | Updated integrity fingerprints for every shard changed by IPA-010, IPA-011 and IPA-012 |
+| `tools/tests/test_ipa_review_batch_v29598_ipa010.py`, `test_ipa_review_batch_v29598_ipa011.py`, `test_ipa_review_batch_v29598_ipa012.py` | Dedicated source, identity, CEFR, shard-integrity, backlog and protected-invariant regressions |
+| `tools/tests/test_vocabulary_batch_028.py` through `test_vocabulary_batch_035.py` | Historical append-only reconstructions allow only IPA-ledger-authorized `phonetic.us` differences; all other snapshot fields remain guarded |
+| `tools/tests/test_ipa_backlog_classification.py`, `test_missing_ipa_current_inventory.py`, `test_release_doc_sync.py` and historical IPA suites | Updated current inventory checks and release documentation reconciliation for IPA-012 |
+| `sw.js`, `tools/tests/test_regression_hardening_v29597.py` | Service Worker cache advanced to `friendly-study-v21` so clients refresh the modified vocabulary shards; application/data version remains 2.95.98 |
+| `README.md`, `docs/README.md`, `docs/MASTER_STATUS.md`, `docs/versions/CURRENT_VERSION.md`, `docs/CHANGELOG.md` | Release overview, source evidence, inventory, gate status, changelog and protected-main status |
+| `.github/workflows/validate-data.yml` | Registers the Batch 035 and IPA-010/011/012 regression suites |
 
 ## Inventory delta
 
 - Canonical headwords: **1,434 → 1,441** (+7).
-- CEFR editorial estimates: A1 61 · A2 246 · B1 393 · B2 577 · C1 164.
-- US IPA: **1,292 / 1,441 (89.66%)** populated; **149** blank after IPA-010 and IPA-011 applied nineteen exact-headword pronunciations.
-- Batch 035 POS: **6 nouns + 1 verb**; one verb-form record (debrief-v); seven records each have three collocations.
-- No synonym/antonym edges or Word Family links were added.
+- Current US IPA: **1,298 / 1,441 (90.08%)** populated; **143** blank after IPA-010 (5), IPA-011 (14) and IPA-012 (6) applied twenty-five exact-headword pronunciations.
+- The 143 remaining blanks are mutually exclusive: **120** multi-word compounds + **5** multi-POS divergent headwords + **4** competing US variants + **14** policy-locked/specialized.
+- Batch 035: **6 nouns + 1 verb**; seven records have Cambridge US pronunciation evidence, bilingual examples and collocations.
+- CEFR values for the seven Batch 035 additions remain editorial estimates, not official CEFR certifications.
+- Service Worker cache revision: `friendly-study-v21`; app/data version: **v2.95.98**.
 
-| data/vocabulary/A.json, B.json, C.json | Only five previously empty `phonetic.us` values populated; integrity fingerprints refreshed in `data/manifest.json` |
-| patches/v2.95.98/batch-001-us-ipa-application.json, docs/reports/US_IPA_REVIEW_BATCH_010_v2.95.98.md | Added exact-source IPA-010 application ledger and review report (historical pass: five records) |
-| data/vocabulary/D.json, E.json, F.json, M.json, P.json, S.json, T.json, W.json | Populated fourteen previously blank exact-headword US IPA values; no other canonical fields changed |
-| patches/v2.95.98/batch-002-us-ipa-application.json, docs/reports/US_IPA_REVIEW_BATCH_011_v2.95.98.md | Added guarded IPA-011 application ledger and exact source review report |
-| data/manifest.json | Refreshed integrity fingerprints for eight vocabulary shards changed by IPA-011 |
-| tools/tests/test_ipa_review_batch_v29598_ipa010.py, tools/tests/test_ipa_review_batch_v29598_ipa011.py, tools/audit_ipa_backlog_classification.py | Added dedicated IPA-011 source/identity/integrity regression and updated exclusive backlog metrics from 163 to 149 |
-| sw.js, tools/tests/test_regression_hardening_v29597.py | Advanced and guarded Service Worker cache revision v20 |
 ## Protected scope
 
-- No existing canonical headword or ID is renamed, deleted or re-keyed; new records append after the existing shard rows.
-- No learner IndexedDB v1 schema, local learner data or progress is changed.
-- No Listening/Reading/Grammar/Part 5 assessment content, question/choice ID, answer key, score rule, Mock eligibility flag or reserve/review-only status is changed.
+- No existing canonical headword or ID is renamed, deleted or re-keyed; Batch 035 is append-only.
+- IPA-010/011/012 changed only previously blank `phonetic.us` fields under exact identity and empty-old-value guards.
+- No IndexedDB v1 schema, learner-local record or progress state is changed.
+- No Listening/Reading/Grammar assessment content, question/choice ID, answer key, scoring rule, Mock eligibility, reserve or review-only status is changed.
 - No UI redesign, Cloudflare, backend, hosted AI or external API dependency is introduced.
-- Protected main baseline remains 256ca21461e78a7685bed773ddd622a64050e33a; this change is candidate-only.
+- Protected production baseline remains `main` at `256ca21461e78a7685bed773ddd622a64050e33a`; all changes are candidate-only.
 
-## Acceptance
+## Exact-SHA acceptance evidence
 
-Exact application/data SHA `c8e4fba09881ae6a0be48ccd6979fe541ae21880` passed Validate run [47057554605](https://github.com/vuphuc1996/Toeic/actions/runs/47057554605) (1,108 tests; 185/185 steps) and Pages run [47057552308](https://github.com/vuphuc1996/Toeic/actions/runs/47057552308). Installed-PWA/offline, real-browser, screen-reader and physical-device testing remain separate **UNVERIFIED** gates; Source Release Accepted remains pending independent review.
+The application/data source SHA `c8e4fba09881ae6a0be48ccd6979fe541ae21880` passed:
+
+- Candidate Validate [run 47057554605](https://github.com/vuphuc1996/Toeic/actions/runs/47057554605): **PASS**, 185/185 workflow steps; full Python test discovery: **1,108 tests, OK**.
+- Pages build/deployment [run 47057552308](https://github.com/vuphuc1996/Toeic/actions/runs/47057552308): **PASS** on the same source SHA.
+
+Independent Source Release acceptance remains **PENDING**. Installed-PWA/offline, real-browser, screen-reader and physical-device checks remain **UNVERIFIED**. FullSource package remains **NOT GENERATED**. Production promotion remains **NOT ACCEPTED**.

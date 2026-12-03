@@ -50,8 +50,8 @@ The v2.95.97 predecessor applied nine exact-headword Cambridge US pronunciations
 | Manifest integrity | **44** runtime JSON fingerprints; updated for all modified A–Z shards |
 | Service Worker | `friendly-study-v21`; shell and manifest version 2.95.98; prior modal focus accessibility hardening retained |
 | Weighted measurable curriculum-build index | **85.73%** provisional (v2.95.98); headword coverage **1,441 / 5,000 (28.82%)** |
-| Candidate exact-SHA CI | **PASS** on application/data source SHA `${sha}`; [Validate run 47057554605](https://github.com/vuphuc1996/Toeic/actions/runs/47057554605), 1,108 Python tests and 185/185 successful workflow steps |
-| Candidate Pages build/deployment | **PASS** on the same exact application/data SHA `${sha}`; [Pages run 47057552308](https://github.com/vuphuc1996/Toeic/actions/runs/47057552308) |
+| Candidate exact-SHA CI | **PASS** on application/data source SHA `c8e4fba09881ae6a0be48ccd6979fe541ae21880`; [Validate run 47057554605](https://github.com/vuphuc1996/Toeic/actions/runs/47057554605), 1,108 Python tests and 185/185 successful workflow steps |
+| Candidate Pages build/deployment | **PASS** on the same exact application/data SHA `c8e4fba09881ae6a0be48ccd6979fe541ae21880`; [Pages run 47057552308](https://github.com/vuphuc1996/Toeic/actions/runs/47057552308) |
 | Last accepted IPA-008 source QA SHA | `9199f4646c00d266f385cb910ed39ae4c946b03d` (1,074 Python tests; exact-SHA Validate and Pages PASS) |
 | Prior v2.95.97 IPA-009 + modal accessibility QA | **CI + Pages PASS** on predecessor source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; does not validate v2.95.98 or IPA-010 |
 | Batch 034 editorial follow-up | **OPEN** — manual collocation review remains; no vocabulary content changed in the QA-only follow-up |
@@ -61,9 +61,9 @@ The v2.95.97 predecessor applied nine exact-headword Cambridge US pronunciations
 
 The remaining 143-record IPA backlog is based on canonical A–Z data, now reconciled into mutually exclusive groups (120 multi-word compounds, 5 multi-POS divergent terms, 4 competing-variant terms, and 14 policy-locked/specialized entries). `forklift-n` appears only in the policy-locked group. Ambiguous or unverified pronunciations remain blank; CMUdict candidates are not automatically converted or applied.
 
-The v2.95.98 application/data source SHA `${sha}` passed exact-SHA Validate run [47057554605](https://github.com/vuphuc1996/Toeic/actions/runs/47057554605) (1,108 tests; 185/185 steps) and Pages build/deployment run [47057552308](https://github.com/vuphuc1996/Toeic/actions/runs/47057552308). Earlier v2.95.97 runs remain historical predecessor evidence only. Historical v2.95.87 runs [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087), source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`, remain historical only.
+The v2.95.98 application/data source SHA `c8e4fba09881ae6a0be48ccd6979fe541ae21880` passed exact-SHA Validate run [47057554605](https://github.com/vuphuc1996/Toeic/actions/runs/47057554605) (1,108 tests; 185/185 steps) and Pages build/deployment run [47057552308](https://github.com/vuphuc1996/Toeic/actions/runs/47057552308). Earlier v2.95.97 runs remain historical predecessor evidence only. Historical v2.95.87 runs [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087), source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`, remain historical only.
 
-- Historical IPA-009 checkpoint (superseded): source SHA `07246ffd6d725279d8534567db3d1cee19f0a203`; Validate run `46873970242`; Pages status at that checkpoint was **PENDING**. The current application/runtime source has subsequently passed both Validate and Pages on `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`.
+- Historical IPA-009 checkpoint (superseded): source SHA `07246ffd6d725279d8534567db3d1cee19f0a203`; Validate run `46873970242`; Pages status at that checkpoint was **PENDING**. This is retained as historical provenance only; current v2.95.98 application/data verification is recorded in Validate run `47057554605` and Pages run `47057552308` on SHA `c8e4fba09881ae6a0be48ccd6979fe541ae21880`.
 
 - Protected production comparison baseline: `main` at `256ca21461e78a7685bed773ddd622a64050e33a`; candidate is not promoted.
 
