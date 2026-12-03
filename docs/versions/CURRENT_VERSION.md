@@ -6,12 +6,12 @@
 - Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.99.md`.
 - Runtime version markers: data/manifest.json, package.json, index.html, assets/js/app.js, assets/js/mock-engine.js and sw.js are synchronized to v2.95.99.
 - Service Worker cache revision: `friendly-study-v22`; cache-busted app-shell, CSS and JS resources use `__release=2.95.99`.
-- Candidate branch baseline HEAD: `dd047accdf85207caa5a1ee983d8b782656d6628` (after IPA-013 ledger reconciliation and `friendly-study-v22` SW cache advance).
+- Candidate release application/data baseline SHA: `a5f933d2f6a70754e4bcbc23e65bd9435bb9426c` (v2.95.99 source release; exact-SHA evidence recorded below).
 - Predecessor v2.95.98 source SHA: `c8e4fba09881ae6a0be48ccd6979fe541ae21880` (Validate run 47057554605; Pages run 47057552308).
-- Validated application source SHA: `c8e4fba09881ae6a0be48ccd6979fe541ae21880` (predecessor v2.95.98 Validate run 47057554605; Pages run 47057552308; v2.95.99 exact-SHA CI pending push).
+- Validated application/data source SHA: `a5f933d2f6a70754e4bcbc23e65bd9435bb9426c` (exact-SHA Validate run 47079014135; Pages build/deployment run 47079011872).
 - Source Release Accepted: **PENDING** independent source review and exact-SHA release acceptance.
-- Candidate CI Verified: **PENDING** remote exact-SHA run for v2.95.99 (predecessor v2.95.98 Validate run [47057554605](https://github.com/vuphuc1996/Toeic/actions/runs/47057554605) passed 1,108 tests, 185/185 steps).
-- Pages Deployment Verified: **PENDING** remote exact-SHA deploy for v2.95.99 (predecessor v2.95.98 Pages run [47057552308](https://github.com/vuphuc1996/Toeic/actions/runs/47057552308) passed).
+- Candidate CI Verified: **PASS** — exact application/data SHA `a5f933d2f6a70754e4bcbc23e65bd9435bb9426c`; [Validate run 47079014135](https://github.com/vuphuc1996/Toeic/actions/runs/47079014135), 188/188 workflow steps successful, 0 skipped.
+- Pages Deployment Verified: **PASS** — same exact SHA; [Pages run 47079011872](https://github.com/vuphuc1996/Toeic/actions/runs/47079011872), build 7/7, report-build-status 3/3 and deploy 3/3 successful.
 - Installed-PWA / Offline Verified: **UNVERIFIED**; not inferred from CI or Pages deployment.
 - FullSource Package Accepted: **PENDING**; the registered zip has not been generated or independently checked.
 - Production Deployment Accepted on `main`: **NOT ACCEPTED**. Protected main baseline remains 256ca21461e78a7685bed773ddd622a64050e33a; no promotion is authorized.
@@ -44,6 +44,6 @@
 
 ## Branch governance
 
-- Development branch: candidate. All Batch 035 edits are candidate-only.
+- Development branch: candidate. Batch 036 and all v2.95.99 release changes are candidate-only.
 - Protected production comparison: main at 256ca21461e78a7685bed773ddd622a64050e33a.
 - Candidate is not promoted. Production Deployment Accepted on main remains NOT ACCEPTED.

@@ -39,7 +39,8 @@ Following IPA-013 (+6) and IPA-014 (+7) reconciliation on the 1,441 baseline (`1
 | Service Worker | `friendly-study-v22`; shell and manifest version 2.95.99 |
 | Weighted measurable curriculum-build index | **86.06%** provisional (v2.95.99); headword coverage **1,491 / 5,000 (29.82%)** |
 | Predecessor v2.95.98 CI & Pages | **PASS** on historical source SHA `c8e4fba09881ae6a0be48ccd6979fe541ae21880`; [Validate run 47057554605](https://github.com/vuphuc1996/Toeic/actions/runs/47057554605), [Pages run 47057552308](https://github.com/vuphuc1996/Toeic/actions/runs/47057552308) |
-| Candidate exact-SHA CI & Pages (v2.95.99) | **PENDING** remote push and GitHub Actions completion on final candidate HEAD |
+| Candidate exact-SHA CI (v2.95.99) | **PASS** — `a5f933d2f6a70754e4bcbc23e65bd9435bb9426c`; [Validate run 47079014135](https://github.com/vuphuc1996/Toeic/actions/runs/47079014135), 188/188 steps successful, 0 skipped |
+| Candidate Pages build/deployment (v2.95.99) | **PASS** — same SHA; [Pages run 47079011872](https://github.com/vuphuc1996/Toeic/actions/runs/47079011872), build 7/7, status 3/3, deploy 3/3 |
 | Installed-PWA/offline and physical devices | **UNVERIFIED** |
 | FullSource package | **NOT GENERATED** |
 | Production promotion | **NOT ACCEPTED** — `main` remains protected |

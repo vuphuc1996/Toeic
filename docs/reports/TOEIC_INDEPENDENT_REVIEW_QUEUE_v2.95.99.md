@@ -9,7 +9,7 @@
 | Listening Parts 1–4 | 196 | 92 units | `editorialStatus`, `reviewScope`, `certaintyLevel`, `rationale`, `proposedCorrection`, AI triage cross-ref | Source/key fit, response fit, distractor uniqueness; P1 photo/action match |
 | Reading Part 7 | 87 | 22 resources | `editorialStatus`, `reviewScope`, `certaintyLevel`, `rationale`, `proposedCorrection`, AI triage cross-ref | Document evidence, inference, cross-document links, one-best-answer uniqueness |
 | Separate Part 5 sentence completion | 80 | 1 bank | `editorialStatus`, `reviewScope`, `certaintyLevel`, `rationale`, `proposedCorrection`, AI triage cross-ref | Grammar, naturalness, distractors, translation and one-answer uniqueness |
-| **Total** | **363** | **115** | **All 360 items protected** | **Independent review required** |
+| **Total** | **363** | **115** | **All 363 items protected** | **Independent review required** |
 
 ## Protected inventory metrics
 

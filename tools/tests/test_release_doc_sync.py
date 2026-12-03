@@ -54,7 +54,7 @@ class ReleaseDocSyncTests(unittest.TestCase):
     def test_current_version_has_no_duplicate_head_lines_and_separates_gates(self):
         head_lines = [
             line for line in self.current_version.splitlines()
-            if re.match(r"^\s*-\s*(?:Latest\s+candidate\s+branch\s+HEAD|Candidate\s+(?:branch\s+|tooling\s+)?baseline\s+HEAD|Validated\s+application\s+source\s+SHA)\s*:", line, re.I)
+            if re.match(r"^\s*-\s*(?:Latest\s+candidate\s+branch\s+HEAD|Candidate\s+(?:branch\s+|tooling\s+)?baseline\s+HEAD|Candidate\s+release\s+application/data\s+baseline\s+SHA|Validated\s+application(?:/data)?\s+source\s+SHA)\s*:", line, re.I)
         ]
         self.assertEqual(len(head_lines), 2, f"Expected validated SHA and baseline HEAD lines in CURRENT_VERSION.md, got: {head_lines}")
         for gate in (
@@ -204,6 +204,31 @@ class ReleaseDocSyncTests(unittest.TestCase):
         self.assertIn("Production Deployment Accepted on `main` | **NOT ACCEPTED**", acceptance)
         self.assertIn("1,361 / 1,491 (91.28%)", change_manifest)
         self.assertIn("130** blank", change_manifest)
+
+    def test_v29599_exact_head_ci_pages_and_review_queue_reconcile(self):
+        source_sha = "a5f933d2f6a70754e4bcbc23e65bd9435bb9426c"
+        validate_run = "47079014135"
+        pages_run = "47079011872"
+        acceptance = (ROOT / "docs/reports/CANDIDATE_QA_ACCEPTANCE_v2.95.99.md").read_text(encoding="utf-8")
+        change_manifest = (ROOT / "docs/reports/CHANGE_MANIFEST_v2.95.99.md").read_text(encoding="utf-8")
+        queue = (ROOT / "docs/reports/TOEIC_INDEPENDENT_REVIEW_QUEUE_v2.95.99.md").read_text(encoding="utf-8")
+
+        for document in (self.readme, self.docs_readme, self.current_version, self.master_status, acceptance, change_manifest):
+            with self.subTest(document_sha=source_sha):
+                self.assertIn(source_sha, document)
+                self.assertIn(validate_run, document)
+                self.assertIn(pages_run, document)
+
+        self.assertIn("Candidate CI Verified (v2.95.99 exact-SHA) | **PASS**", acceptance)
+        self.assertIn("Pages Deployment Verified (v2.95.99 exact-SHA) | **PASS**", acceptance)
+        self.assertIn("188/188", acceptance)
+        self.assertIn("build 7/7", acceptance)
+        self.assertIn("| **Total** | **363**", queue)
+        self.assertIn("All 363 items protected", queue)
+        self.assertNotIn("All 360 items protected", queue)
+        self.assertIn("| Listening Parts 1–4 | 196 |", queue)
+        self.assertIn("| Reading Part 7 | 87 |", queue)
+        self.assertIn("| Separate Part 5 sentence completion | 80 |", queue)
 
     def test_ci_registers_release_doc_sync_test(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")

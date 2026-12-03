@@ -1,6 +1,6 @@
 # Candidate QA Acceptance — TOEIC Dictionary v2.95.99
 
-Date: 2026-12-03 · Branch: `candidate`
+Date: 2026-12-03 · Branch: `candidate` · Application/data source SHA: `a5f933d2f6a70754e4bcbc23e65bd9435bb9426c`
 
 ## Scope reviewed
 
@@ -15,8 +15,8 @@ Date: 2026-12-03 · Branch: `candidate`
 | Gate | Status | Evidence |
 |---|---|---|
 | Candidate Local Validation | **PASS** | Local `validate-data.py`, `sync-version.py --check`, `audit_ipa_backlog_classification.py`, `audit-repository-integrity.py`, full Python unit suite and Node regression suites |
-| Candidate CI Verified (v2.95.99 exact-SHA) | **PENDING** | Predecessor v2.95.98 source SHA `c8e4fba09881ae6a0be48ccd6979fe541ae21880` passed Validate run [47057554605](https://github.com/vuphuc1996/Toeic/actions/runs/47057554605) (1,108 tests, 185/185 steps); v2.95.99 remote Actions run pending push |
-| Pages Deployment Verified (v2.95.99 exact-SHA) | **PENDING** | Predecessor v2.95.98 source SHA `c8e4fba09881ae6a0be48ccd6979fe541ae21880` passed Pages run [47057552308](https://github.com/vuphuc1996/Toeic/actions/runs/47057552308); v2.95.99 remote Pages run pending push |
+| Candidate CI Verified (v2.95.99 exact-SHA) | **PASS** | Exact source SHA `a5f933d2f6a70754e4bcbc23e65bd9435bb9426c`; Validate run [47079014135](https://github.com/vuphuc1996/Toeic/actions/runs/47079014135), 188/188 steps successful, 0 skipped |
+| Pages Deployment Verified (v2.95.99 exact-SHA) | **PASS** | Same exact source SHA `a5f933d2f6a70754e4bcbc23e65bd9435bb9426c`; Pages run [47079011872](https://github.com/vuphuc1996/Toeic/actions/runs/47079011872), build 7/7, report-build-status 3/3 and deploy 3/3 successful |
 | Source Release Accepted | **PENDING** | Independent source/editorial review has not yet been recorded |
 | FullSource Package Accepted | **PENDING** | The registered package `TOEIC_Dictionary_v2.95.99_FullSource.zip` has not been generated or independently checked |
 | Installed-PWA / Offline Verified | **UNVERIFIED** | No installed browser, offline/reconnect or physical-device evidence |

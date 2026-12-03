@@ -1,4 +1,5 @@
 ## Candidate release v2.95.99 — Vocabulary Batch 036 + IPA-013/014 reconciliation (2026-12-03)
+- **Exact-SHA v2.95.99 remote verification:** Candidate Validate [run 47079014135](https://github.com/vuphuc1996/Toeic/actions/runs/47079014135) **PASS** on `a5f933d2f6a70754e4bcbc23e65bd9435bb9426c` (188/188 workflow steps; zero skipped); GitHub Pages build/deployment [run 47079011872](https://github.com/vuphuc1996/Toeic/actions/runs/47079011872) **PASS** on the same SHA (build 7/7, report-build-status 3/3, deploy 3/3). This verifies CI and Pages deployment metadata, not installed-device/offline behavior.
 
 - Reconciled IPA-013 (`batch-004`) and IPA-014 (`batch-005`) ledgers and bumped Service Worker `UI_CACHE_REVISION` (`friendly-study-v21` → `friendly-study-v22`).
 - Appended **50** source-verified TOEIC/business headwords in **Batch 036** (35 nouns, 14 verbs, 1 adjective; 50/50 US IPA populated), increasing canonical inventory **1,441 → 1,491** and US IPA coverage **1,311 → 1,361 (91.28%)** while keeping the 130 blank records untouched.
