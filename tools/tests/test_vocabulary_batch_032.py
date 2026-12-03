@@ -30,7 +30,8 @@ class VocabularyBatch032Tests(unittest.TestCase):
                             "patches/v2.95.97/batch-003-us-ipa-application.json",
                             "patches/v2.95.97/batch-004-us-ipa-application.json",
                             "patches/v2.95.97/batch-005-us-ipa-application.json",
-                            "patches/v2.95.97/batch-006-us-ipa-application.json"):
+                            "patches/v2.95.97/batch-006-us-ipa-application.json",
+                            "patches/v2.95.98/batch-001-us-ipa-application.json"):
             ledger = read_json(ledger_path)
             cls.ipa_operations.update({item["id"]: item["new"] for item in ledger["operations"]})
             if ledger.get("batch") in {"IPA-006", "IPA-007", "IPA-008", "IPA-009"}:
@@ -77,7 +78,17 @@ class VocabularyBatch032Tests(unittest.TestCase):
         for row in self.batch["words"]:
             with self.subTest(record=row["id"]):
                 self.assertIn(row["id"], self.canonical)
-                self.assertEqual(self.canonical[row["id"]], row)
+                canonical_row = copy.deepcopy(self.canonical[row["id"]])
+                applied_ipa = self.ipa_operations.get(row["id"])
+                if applied_ipa:
+                    self.assertEqual(canonical_row["phonetic"]["us"], applied_ipa)
+                    if row["id"] in self.ipa_blank_value_restore_ids:
+                        canonical_row["phonetic"]["us"] = ""
+                    else:
+                        canonical_row["phonetic"].pop("us", None)
+                        if not canonical_row["phonetic"]:
+                            canonical_row["phonetic"] = {}
+                self.assertEqual(canonical_row, row)
                 self.assertEqual(row["word"][0].upper(), self.canonical_letter[row["id"]])
                 self.assertEqual(row["senses"][0]["pos"], "n")
                 self.assertEqual(row["cefr_level"], row["senses"][0]["cefr_level"])

@@ -38,7 +38,7 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 ## Content and learner-data boundaries
 
 - Existing canonical vocabulary IDs/headwords/relationships are preserved. Source-verified pronunciation updates are recorded in separate guarded IPA-004 through IPA-009 application ledgers and only target previously blank `phonetic.us` fields; each pass has an exact-ID/headword/POS/CEFR precondition.
-- Batch 032 remains 40/40 blank; Batch 033 remains 40/40 populated; Batch 034 is 40/40 populated; Batch 035 adds 7/7 source-backed records with US IPA; 18 remaining blank records from Batch 031 remain in the missing queue.
+- Batch 032's historical intake metadata remains `leftBlank=40`; two of its records (`annual leave` and `air freight`) were later source-verified in IPA-010, leaving 38/40 currently blank. Batch 033 remains 40/40 populated; Batch 034 is 40/40 populated; Batch 035 adds 7/7 source-backed records with US IPA; 18 remaining blank records from Batch 031 remain in the missing queue.
 - Guided Learning Pathway stages B1, B2 and C1 load alongside the Foundation stages (6/6 stage presence).
 - Listening reserve (196), Reading Part 7 reserve (87), Separate Part 5 review-only (80) and Part 4 practice-only (13) remain excluded from Mock.
 - Learner IndexedDB v1 schema and local records remain unchanged; no migration is introduced.

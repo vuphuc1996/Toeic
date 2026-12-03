@@ -14,6 +14,8 @@ Scope: exact compound headwords with Cambridge US pronunciation evidence.
 | `brand-awareness-n` | `brand awareness` | n / B2 | `/ˌbrænd əˈwer.nəs/` | [Cambridge](https://dictionary.cambridge.org/pronunciation/english/brand-awareness) |
 | `cash-flow-n` | `cash flow` | n / B2 | `/ˈkæʃ ˌfloʊ/` | [Cambridge](https://dictionary.cambridge.org/pronunciation/english/cash-flow) |
 
+Two records in this pass, `annual-leave-n` and `air-freight-n`, were part of Batch 032's historical 40-item blank-IPA intake. The original batch file and `ipaSummary.leftBlank = 40` remain unchanged as historical provenance; the live canonical records now contain the IPA-010 source-verified values, so 38 of those 40 records remain blank.
+
 ## Review method
 
 - Reconciled the exact canonical ID and spelling against the A–Z vocabulary shard before application.

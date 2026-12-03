@@ -15,9 +15,9 @@ Date: 2026-12-03 · Branch: candidate
 
 ## Pronunciation and source evidence
 
-- Current vocabulary payload contains **1,273** populated US IPA fields / **1,441** headwords (**88.34%**) and **168** blank US IPA fields (**11.66%**).
-- v2.95.97 predecessor balance was 1,266 / 1,434 (88.28%) populated and 168 blank. Batch 035 adds seven new records and all seven have US IPA evidence, so the backlog remains 168 rather than growing.
-- The 168 remaining blanks retain the exclusive classification: **145** multi-word compounds + **5** multi-POS pronunciation cases + **4** competing US variants + **14** policy-locked/specialized records.
+- Current vocabulary payload contains **1,278** populated US IPA fields / **1,441** headwords (**88.69%**) and **163** blank US IPA fields (**11.31%**).
+- Batch 035 added seven source-backed records with US IPA; IPA-010 then applied five guarded exact-headword Cambridge US pronunciations to existing records. The blank backlog is now 163.
+- The 163 remaining blanks retain the exclusive classification: **140** multi-word compounds + **5** multi-POS pronunciation cases + **4** competing US variants + **14** policy-locked/specialized records.
 - Batch 035 CEFR tags are editorial estimates by selected sense. Cambridge source pages support the word meaning/pronunciation, not an official CEFR label.
 - The seven additions use exact Cambridge US pronunciation entries; no IPA was inferred from spelling, copied from a component word, or converted from CMUdict.
 
@@ -25,14 +25,14 @@ Date: 2026-12-03 · Branch: candidate
 
 | Field | Populated records | Coverage |
 |---|---:|---:|
-| US IPA | 1,273 / 1,441 | **88.34%** |
+| US IPA | 1,278 / 1,441 | **88.69%** |
 | Word Family | 331 / 1,441 | **22.97%** |
 | Verb forms | 365 / 1,441 | **25.33%** |
 | Collocations | 1,271 / 1,441 | **88.20%** |
 | Synonyms | 405 / 1,441 | **28.11%** |
 | Antonyms | 210 / 1,441 | **14.57%** |
 
-Presence metrics do not prove correctness or completeness of meaning, pronunciation, usage, CEFR level or editorial approval. Batch 035 contributes three collocations per new record and one verb-form record for debrief-v.
+Presence metrics do not prove correctness or completeness of meaning, pronunciation, usage, CEFR level or editorial approval. Batch 035 contributes three collocations per new record and one verb-form record for debrief-v. IPA-010 changes only five previously blank US IPA fields.
 
 ## Project progress index
 

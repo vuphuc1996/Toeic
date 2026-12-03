@@ -5,8 +5,8 @@
 - Release package: `TOEIC_Dictionary_v2.95.98_FullSource.zip`. **NOT GENERATED**; this is the registered package name only.
 - Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.98.md`.
 - Runtime version markers: data/manifest.json, package.json, index.html, assets/js/app.js, assets/js/mock-engine.js and sw.js are synchronized to v2.95.98.
-- Service Worker cache revision: friendly-study-v18; cache-busted app-shell, CSS and JS resources use __release=2.95.98.
-- Candidate tooling baseline HEAD: b29f67736246771c048b6e7745c1374788a12fca (starting parent of Batch 035; not the final v2.95.98 candidate tip).
+- Service Worker cache revision: friendly-study-v19; cache-busted app-shell, CSS and JS resources use __release=2.95.98.
+- IPA-010 pre-application candidate HEAD: 6cc76e660680e1dc15a42862c475c0dbe115d7a3.
 - Validated application source SHA: PENDING — no exact-HEAD Validate run exists yet for v2.95.98.
 - Source Release Accepted: **PENDING** independent source review and exact-SHA release acceptance.
 - Candidate CI Verified: **PENDING** exact-HEAD GitHub Actions Validate result.
@@ -22,16 +22,16 @@
 - Batch 035 POS: 6 nouns + 1 verb; one verb-form record; 7/7 with Cambridge US pronunciation evidence, bilingual examples and at least three collocations.
 - CEFR editorial estimates for the seven additions: B1 +1, B2 +5, C1 +1. These are not official CEFR certifications.
 - Current CEFR inventory: A1 61; A2 246; B1 393; B2 577; C1 164 (total 1,441).
-- US IPA populated: **1,273 / 1,441 (88.34%)**; blank review backlog: **168 (11.66%)**. The seven new entries do not add to the backlog because all seven have source-verified US IPA.
-- Backlog was 182 before later IPA-008/IPA-009 follow-up; current exclusive classification remains 145 multi-word compounds + 5 multi-POS + 4 competing US variants + 14 policy-locked/specialized = 168.
-- Quality inventory metrics: US IPA 1,273/1,441; Word Family 331/1,441; verb forms 365/1,441; collocations 1,271/1,441; synonyms 405/1,441; antonyms 210/1,441.
+- US IPA populated: **1,278 / 1,441 (88.69%)**; blank review backlog: **163 (11.31%)** after five exact-headword IPA-010 applications.
+- Backlog was 182 before later IPA-008/IPA-009 follow-up; IPA-010 reduces the current exclusive classification to 140 multi-word compounds + 5 multi-POS + 4 competing US variants + 14 policy-locked/specialized = 163.
+- Quality inventory metrics: US IPA 1,278/1,441; Word Family 331/1,441; verb forms 365/1,441; collocations 1,271/1,441; synonyms 405/1,441; antonyms 210/1,441.
 
 ## Learning and assessment inventory
 
 - Foundation and guided pathway stage presence: **6/6**.
 - Listening inventory: 311 raw questions; 102 mock-approved; 196 reserve-pending independent review; 298 potentially available after all reserve approvals; 13 practice-only Part 4 items remain excluded from Mock.
 - Reading: 200 mock-approved questions; 87 Part 7 reserve questions; separate Part 5 review-only pool: 80 questions.
-- These counts retain existing eligibility rules. No Listening/Reading/Grammar question, choice ID, answer key, scoring formula, Mock eligibility flag or reserve status was changed in Batch 035.
+- These counts retain existing eligibility rules. No Listening/Reading/Grammar question, choice ID, answer key, scoring formula, Mock eligibility flag or reserve status was changed in Batch 035 or IPA-010.
 
 ## Candidate change and verification record
 
@@ -39,6 +39,7 @@
 - Change manifest: docs/reports/CHANGE_MANIFEST_v2.95.98.md.
 - Candidate QA acceptance: docs/reports/CANDIDATE_QA_ACCEPTANCE_v2.95.98.md.
 - Missing US IPA report: docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md.
+- IPA-010 source review and guarded application: docs/reports/US_IPA_REVIEW_BATCH_010_v2.95.98.md; patches/v2.95.98/batch-001-us-ipa-application.json.
 - Last predecessor validation: v2.95.97 application/runtime SHA 0665477cac1c5c9baaa1ab6c133317e3bd1c3467; Validate run 47024691726 (1,086 tests; 181/181 steps) and Pages run 47024689437 passed on that earlier SHA only. Those runs do not validate v2.95.98.
 - Historical v2.95.87 application source SHA 9a469e8b35fe50aac8c23a41640fb7d2741cd095; Validate run 46348913430 and Pages run 46348913087 are historical only.
 - Installed browser, screen-reader, physical device and offline/reconnect testing remains UNVERIFIED.

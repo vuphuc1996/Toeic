@@ -1,3 +1,11 @@
+## Candidate QA follow-up v2.95.98 — IPA-010 exact compound-headword US pronunciations (2026-12-03)
+
+- Applied five exact-headword Cambridge US pronunciations to annual leave, air freight, background check, brand awareness and cash flow.
+- Only previously blank `phonetic.us` fields changed, guarded by canonical ID, exact headword, noun POS, current CEFR tag and empty prior value. Ledger: `patches/v2.95.98/batch-001-us-ipa-application.json`; source report: `docs/reports/US_IPA_REVIEW_BATCH_010_v2.95.98.md`.
+- US IPA coverage increased from 1,273/1,441 (88.34%) to 1,278/1,441 (88.69%); blank backlog decreased from 168 to 163. Remaining classification: 140 multi-word compounds + 5 multi-POS + 4 competing US variants + 14 policy-locked/specialized.
+- Updated A/B/C shard integrity fingerprints and advanced Service Worker cache revision from `friendly-study-v18` to `friendly-study-v19`. Application/data version stays v2.95.98.
+- Candidate-only; exact-HEAD CI and Pages validation pending. Protected `main` remains unchanged.
+
 ## v2.95.98 — Source-verified TOEIC vocabulary Batch 035 (2026-12-03)
 
 - Added seven new canonical TOEIC/business headwords: accountability, debrief, follow-up, shortfall, turnaround, warehousing and workstation (six nouns, one verb).

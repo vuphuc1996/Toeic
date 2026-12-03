@@ -11,13 +11,13 @@ Date: 2026-12-03 · Branch: candidate · Base release: v2.95.97
 | data/manifest.json | Advanced data version to 2.95.98; 1,434 → 1,441 records; updated CEFR totals, integrity hashes and all 13 legacy migration repair profiles with the exact seven Batch 035 IDs |
 | tools/baseline-ids.json | Updated the exact canonical ID baseline to 1,441 IDs; append-only seven-ID delta |
 | docs/reports/VOCABULARY_BATCH_035_SOURCE_VERIFICATION_v2.95.98.md | Cambridge dictionary/US pronunciation evidence, POS, meanings, bilingual examples, collocations and CEFR-estimate caveats |
-| docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md | Reconciled current IPA inventory at 1,273 populated / 168 blank / 1,441 total |
+| docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md | Reconciled current IPA inventory at 1,278 populated / 163 blank / 1,441 total; documented IPA-010 |
 | docs/reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.98.md | Refreshed vocabulary-field coverage metrics for the seven new records |
 | tools/tests/test_vocabulary_batch_035.py, tools/tests/vocabulary-release-integrity.mjs | Added source, schema, identity, CEFR, US IPA, append-only shard-prefix and all-legacy-profile restoration regressions |
 | tools/tests/test_vocabulary_batch_034.py | Retained Batch 034 insertion proof while allowing the later Batch 035 suffix |
 | tools/tests/test_ipa_backlog_classification.py, test_missing_ipa_current_inventory.py, test_release_doc_sync.py | Updated current-release inventory expectations; historical IPA-004–IPA-009 ledgers remain pinned to v2.95.97 |
 | tools/tests/test_regression_hardening_v29597.py | Updated current release and SW cache revision assertions |
-| assets/js/app.js, assets/js/mock-engine.js, index.html, package.json, sw.js | Synchronize active runtime version markers and cache-busting URLs for 2.95.98; SW cache revision v18 |
+| sw.js | Advanced Service Worker cache revision to friendly-study-v19 so clients reload the changed A/B/C vocabulary shards; app/data version remains 2.95.98 |
 | README.md, docs/README.md, docs/MASTER_STATUS.md, docs/versions/CURRENT_VERSION.md, docs/CHANGELOG.md | Synchronize active release overview, inventory, gates, changelog and protected-branch status |
 | .github/workflows/validate-data.yml | Register dedicated Batch 035 regression test |
 
@@ -25,10 +25,14 @@ Date: 2026-12-03 · Branch: candidate · Base release: v2.95.97
 
 - Canonical headwords: **1,434 → 1,441** (+7).
 - CEFR editorial estimates: A1 61 · A2 246 · B1 393 · B2 577 · C1 164.
-- US IPA: **1,273 / 1,441 (88.34%)** populated; **168** blank. Backlog size is unchanged because all seven new records have US IPA evidence.
+- US IPA: **1,278 / 1,441 (88.69%)** populated; **163** blank after IPA-010 applied five exact-headword pronunciations.
 - Batch 035 POS: **6 nouns + 1 verb**; one verb-form record (debrief-v); seven records each have three collocations.
 - No synonym/antonym edges or Word Family links were added.
 
+| data/vocabulary/A.json, B.json, C.json | Only five previously empty `phonetic.us` values populated; integrity fingerprints refreshed in `data/manifest.json` |
+| patches/v2.95.98/batch-001-us-ipa-application.json, docs/reports/US_IPA_REVIEW_BATCH_010_v2.95.98.md | Added exact-source IPA-010 application ledger and review report |
+| tools/tests/test_ipa_review_batch_v29598_ipa010.py, tools/audit_ipa_backlog_classification.py | Added source/identity regression and updated exclusive backlog metrics |
+| sw.js, tools/tests/test_regression_hardening_v29597.py | Advanced and guarded Service Worker cache revision v19 |
 ## Protected scope
 
 - No existing canonical headword or ID is renamed, deleted or re-keyed; new records append after the existing shard rows.

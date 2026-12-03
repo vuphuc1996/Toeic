@@ -1,3 +1,13 @@
+## Candidate QA follow-up v2.95.98 — IPA-010 exact compound-headword US IPA (2026-12-03)
+
+- Applied five exact-headword Cambridge US pronunciations to existing compound noun records: `annual-leave-n`, `air-freight-n`, `background-check-n`, `brand-awareness-n` and `cash-flow-n`.
+- Only the five previously empty `phonetic.us` values changed. Source evidence and old-value/identity guards are recorded in `patches/v2.95.98/batch-001-us-ipa-application.json`; review report: `docs/reports/US_IPA_REVIEW_BATCH_010_v2.95.98.md`.
+- Canonical inventory remains **1,441**. Populated US IPA increases **1,273 → 1,278 (88.69%)**; blank backlog decreases **168 → 163**. Exclusive groups: **140** multi-word compounds + **5** multi-POS + **4** competing US variants + **14** policy-locked/specialized.
+- A/B/C shard integrity fingerprints were refreshed. Service Worker cache revision advanced from `friendly-study-v18` to `friendly-study-v19` so installed clients request the changed vocabulary shards; application/data release remains v2.95.98.
+- Regression coverage adds the IPA-010 exact-source/identity test, updates current inventory and backlog classification assertions, and retains all historical IPA-004–IPA-009 ledgers.
+- The separate `forklift-n` record remains blank while two Cambridge pages display different US transcriptions; see `docs/reports/US_IPA_SOURCE_REVIEW_FORKLIFT_v2.95.98.md`.
+- Candidate-only. Exact-HEAD Validate and Pages runs for the final commit are pending; browser, installed-PWA/offline and physical-device checks remain unverified. Protected `main` stays `256ca21461e78a7685bed773ddd622a64050e33a`.
+
 ## Candidate vocabulary data release v2.95.98 — Batch 035 (2026-12-03)
 
 - Candidate-only data release from parent HEAD `b29f67736246771c048b6e7745c1374788a12fca`; protected `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`.

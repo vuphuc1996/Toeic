@@ -141,7 +141,11 @@ class IpaBacklogClassificationTests(unittest.TestCase):
         self.assertEqual(len(batch032_ids), 40)
         self.assertEqual(
             len(batch032_ids & set(groups["multi_word_compounds"])),
-            39,
+            37,
+        )
+        self.assertEqual(
+            {rid for rid in batch032_ids if (self.records[rid].get("phonetic") or {}).get("us", "").strip()},
+            {"annual-leave-n", "air-freight-n"},
         )
         self.assertEqual(
             batch032_ids & set(groups["policy_locked_specialized"]),

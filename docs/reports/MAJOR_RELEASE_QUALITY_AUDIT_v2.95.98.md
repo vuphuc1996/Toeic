@@ -6,7 +6,7 @@
 
 | Field | Records | Coverage |
 |---|---:|---:|
-| Ipa Us | 1273/1441 | 88.3% |
+| Ipa Us | 1278/1441 | 88.7% |
 | Word Family | 331/1441 | 23.0% |
 | Verb Forms | 365/1441 | 25.3% |
 | Collocations | 1271/1441 | 88.2% |
@@ -16,7 +16,7 @@
 ## Batch 035 data release
 
 - Added **7** new canonical headwords with exact Cambridge US pronunciation evidence: **accountability**, **debrief**, **follow-up**, **shortfall**, **turnaround**, **warehousing**, and **workstation**.
-- Canonical inventory: **1,434 → 1,441** (+7); current US IPA coverage: **1,273 / 1,441 (88.34%)**.
+- Canonical inventory: **1,434 → 1,441** (+7); current US IPA coverage: **1,278 / 1,441 (88.69%)**.
 - Added one verb-form record (debrief-v) and seven records with three collocations each; no synonym/antonym or Word Family relationships were inferred.
 - CEFR tags for these seven senses are editorial estimates, not official Cambridge or CEFR certifications.
 
@@ -89,6 +89,8 @@
 
 1. Backfill only glossary placeholder definitions where an exact canonical headword and bilingual sense exists.
 2. Independently review remaining placeholder glosses and high-frequency unglossed relation terms; do not auto-import uncertain entries.
+- IPA-010 added five exact compound-headword Cambridge US pronunciations; remaining blank inventory is 163/1,441.
+
 3. Improve IPA and morphology only with source-backed evidence; coverage percentage is not accuracy.
 4. Complete independent review for reserve Listening, Reading Part 7 and separate Part 5 items before Mock eligibility changes.
 5. Instrument learning outcomes only when an outcome-specific evidence mapping is defensible and regression-tested.

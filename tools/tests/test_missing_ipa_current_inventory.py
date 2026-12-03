@@ -50,12 +50,15 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         batch033_ids = {row["id"] for row in batch033["words"]}
         self.assertEqual(len(batch032_ids), 40)
         self.assertEqual(len(batch033_ids), 40)
-        self.assertTrue(batch032_ids.issubset(queue_ids))
+        self.assertEqual(batch032["ipaSummary"]["leftBlank"], 40)  # historical intake snapshot
+        ipa010_batch032_ids = {"annual-leave-n", "air-freight-n"}
+        self.assertTrue(ipa010_batch032_ids.issubset(batch032_ids))
+        self.assertEqual(batch032_ids & queue_ids, batch032_ids - ipa010_batch032_ids)
+        self.assertEqual(
+            {rid for rid in batch032_ids if (self.records[rid].get("phonetic") or {}).get("us", "").strip()},
+            ipa010_batch032_ids,
+        )
         self.assertTrue(batch033_ids.isdisjoint(queue_ids))
-        self.assertTrue(all(
-            not (self.records[rid].get("phonetic") or {}).get("us", "").strip()
-            for rid in batch032_ids
-        ))
         self.assertTrue(all(
             (self.records[rid].get("phonetic") or {}).get("us", "").strip()
             for rid in batch033_ids
