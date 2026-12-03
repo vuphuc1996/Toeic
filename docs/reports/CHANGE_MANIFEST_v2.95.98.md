@@ -19,7 +19,7 @@ Date: 2026-12-03 · Branch: candidate · Base release: v2.95.97
 | tools/tests/test_regression_hardening_v29597.py | Updated current release and SW cache revision assertions |
 | sw.js | Advanced Service Worker cache revision to friendly-study-v20 so clients reload the changed D/E/F/M/P/S/T/W vocabulary shards; app/data version remains 2.95.98 |
 | README.md, docs/README.md, docs/MASTER_STATUS.md, docs/versions/CURRENT_VERSION.md, docs/CHANGELOG.md | Synchronize active release overview, inventory, gates, changelog and protected-branch status |
-| .github/workflows/validate-data.yml | Register dedicated Batch 035 and IPA-011 regression tests |
+| .github/workflows/validate-data.yml | Register dedicated Batch 035 and IPA-010/IPA-011/IPA-012 regression tests |
 
 ## Inventory delta
 
@@ -46,4 +46,4 @@ Date: 2026-12-03 · Branch: candidate · Base release: v2.95.97
 
 ## Acceptance
 
-The candidate release is not accepted until exact-HEAD Validate and Pages runs pass. Installed-PWA/offline, real-browser, screen-reader and device testing remain separate gates.
+Exact application/data SHA `c8e4fba09881ae6a0be48ccd6979fe541ae21880` passed Validate run [47057554605](https://github.com/vuphuc1996/Toeic/actions/runs/47057554605) (1,108 tests; 185/185 steps) and Pages run [47057552308](https://github.com/vuphuc1996/Toeic/actions/runs/47057552308). Installed-PWA/offline, real-browser, screen-reader and physical-device testing remain separate **UNVERIFIED** gates; Source Release Accepted remains pending independent review.

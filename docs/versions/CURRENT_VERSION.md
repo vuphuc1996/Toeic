@@ -6,12 +6,12 @@
 - Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.98.md`.
 - Runtime version markers: data/manifest.json, package.json, index.html, assets/js/app.js, assets/js/mock-engine.js and sw.js are synchronized to v2.95.98.
 - Service Worker cache revision: friendly-study-v21; cache-busted app-shell, CSS and JS resources use __release=2.95.98.
-- Candidate branch baseline HEAD: 6d7fbb4b2ec3c597ee77a55210bb033bee8ed4e9 (pre-IPA-011 application snapshot).
-- IPA-012 guarded application baseline HEAD: `bf8e0f2765b510b0649cf991ffff2e90cdd225ad`; exact resulting SHA and CI/Pages status are pending.
-- Validated application source SHA: PENDING — no exact-HEAD Validate run exists yet for v2.95.98.
+- Candidate branch baseline HEAD: `c8e4fba09881ae6a0be48ccd6979fe541ae21880` (validated application/data snapshot before documentation-only status synchronization).
+- IPA-012 guarded application parent: `bf8e0f2765b510b0649cf991ffff2e90cdd225ad`; resulting application/data SHA is recorded above.
+- Validated application source SHA: `c8e4fba09881ae6a0be48ccd6979fe541ae21880` (Validate run 47057554605; Pages run 47057552308).
 - Source Release Accepted: **PENDING** independent source review and exact-SHA release acceptance.
-- Candidate CI Verified: **PENDING** exact-HEAD GitHub Actions Validate result.
-- Pages Deployment Verified: **PENDING** exact-HEAD Pages build and deployment result.
+- Candidate CI Verified: **PASS** — [Validate run 47057554605](https://github.com/vuphuc1996/Toeic/actions/runs/47057554605), 1,108 Python tests; 185/185 workflow steps.
+- Pages Deployment Verified: **PASS** — [Pages run 47057552308](https://github.com/vuphuc1996/Toeic/actions/runs/47057552308), same application/data source SHA.
 - Installed-PWA / Offline Verified: **UNVERIFIED**; not inferred from CI or Pages deployment.
 - FullSource Package Accepted: **PENDING**; the registered zip has not been generated or independently checked.
 - Production Deployment Accepted on `main`: **NOT ACCEPTED**. Protected main baseline remains 256ca21461e78a7685bed773ddd622a64050e33a; no promotion is authorized.
@@ -46,7 +46,7 @@
 - IPA-010 source review and guarded application: docs/reports/US_IPA_REVIEW_BATCH_010_v2.95.98.md; patches/v2.95.98/batch-001-us-ipa-application.json.
 - IPA-011 source review and guarded application: docs/reports/US_IPA_REVIEW_BATCH_011_v2.95.98.md; patches/v2.95.98/batch-002-us-ipa-application.json.
 - IPA-012 source review and guarded application: docs/reports/US_IPA_REVIEW_BATCH_012_v2.95.98.md; patches/v2.95.98/batch-003-us-ipa-application.json.
-- Last predecessor validation: v2.95.97 application/runtime SHA 0665477cac1c5c9baaa1ab6c133317e3bd1c3467; Validate run 47024691726 (1,086 tests; 181/181 steps) and Pages run 47024689437 passed on that earlier SHA only. Those runs do not validate v2.95.98.
+- Exact v2.95.98 application/data source SHA `c8e4fba09881ae6a0be48ccd6979fe541ae21880` passed Validate run 47057554605 (1,108 tests; 185/185 workflow steps) and Pages run 47057552308. Earlier v2.95.97 results remain predecessor history only.
 - Historical v2.95.87 application source SHA 9a469e8b35fe50aac8c23a41640fb7d2741cd095; Validate run 46348913430 and Pages run 46348913087 are historical only.
 - Installed browser, screen-reader, physical device and offline/reconnect testing remains UNVERIFIED.
 - The application remains GitHub Pages-only, with local IndexedDB v1 learner storage. No Cloudflare, backend, server-side learner records or hosted AI was introduced.
