@@ -141,8 +141,8 @@ class ReleaseDocSyncTests(unittest.TestCase):
 
         populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in records)
         missing = len(records) - populated
-        self.assertEqual((len(records), populated, missing), (1441, 1292, 149))
-        self.assertIn("1,292 / 1,441 (89.66%)", self.current_version)
+        self.assertEqual((len(records), populated, missing), (1441, 1298, 143))
+        self.assertIn("1,298 / 1,441 (90.08%)", self.current_version)
         self.assertIn("182", self.current_version)
 
         report = (ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md").read_text(encoding="utf-8")
@@ -160,8 +160,8 @@ class ReleaseDocSyncTests(unittest.TestCase):
             declared_by_cefr,
             {level: count for level, count in actual_by_cefr.items() if level in {"A2", "B1", "B2", "C1"}},
         )
-        self.assertEqual(sum(declared_by_letter.values()), 149)
-        self.assertEqual(sum(declared_by_cefr.values()), 149)
+        self.assertEqual(sum(declared_by_letter.values()), 143)
+        self.assertEqual(sum(declared_by_cefr.values()), 143)
 
     def test_ci_registers_release_doc_sync_test(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")

@@ -26,7 +26,7 @@
 - Current CEFR inventory: A1 61; A2 246; B1 393; B2 577; C1 164 (total 1,441).
 - US IPA intermediate checkpoint after IPA-010 and before IPA-011: **1,278 / 1,441 (88.69%)** populated; **163** blank. IPA-011 then added fourteen exact-headword US pronunciations.
 - Current US IPA populated: **1,298 / 1,441 (90.08%)**; blank review backlog: **143 (9.92%)** after five IPA-010, fourteen IPA-011 and six IPA-012 exact-headword Cambridge US pronunciation applications.
-- Backlog was 182 before later IPA-008/IPA-009 follow-up; IPA-010 and IPA-011 reduce the current exclusive classification to 120 multi-word compounds + 5 multi-POS + 4 competing US variants + 14 policy-locked/specialized = 143.
+- Backlog was 182 before later IPA-008/IPA-009 follow-up; IPA-010 through IPA-012 reduce the current exclusive classification to 120 multi-word compounds + 5 multi-POS + 4 competing US variants + 14 policy-locked/specialized = 143.
 - Quality inventory metrics: US IPA 1,298/1,441; Word Family 331/1,441; verb forms 365/1,441; collocations 1,271/1,441; synonyms 405/1,441; antonyms 210/1,441.
 
 ## Learning and assessment inventory
@@ -35,7 +35,7 @@
 - Listening inventory: 311 raw questions; 102 mock-approved; 196 reserve-pending independent review; 298 potentially available after all reserve approvals; 13 practice-only Part 4 items remain excluded from Mock.
 - Reading: 200 mock-approved questions; 87 Part 7 reserve questions; separate Part 5 review-only pool: 80 questions.
 - These counts retain existing eligibility rules. No Listening/Reading/Grammar question, choice ID, answer key, scoring formula, Mock eligibility flag or reserve status was changed in Batch 035 or IPA-010.
-- Batch 032 historical intake metadata remains `leftBlank=40`; annual leave and air freight were later filled by IPA-010, leaving 38/40 currently blank.
+- Batch 032 historical intake metadata remains `leftBlank=40`; two records were filled by IPA-010, six by IPA-011 and three by IPA-012, leaving 29/40 currently blank.
 
 ## Candidate change and verification record
 
