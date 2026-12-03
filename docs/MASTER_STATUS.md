@@ -1,4 +1,12 @@
-## Candidate release v2.95.99 — Vocabulary Batch 036 + IPA-013/014 reconciliation (2026-12-03)
+## Candidate release v2.95.99 — Batch 036 + Related Glossary Batch 048 + Vocabulary Batch 037 staging (2026-12-03)
+- **Current exact-SHA verification:** Candidate Validate [run 47090996162](https://github.com/vuphuc1996/Toeic/actions/runs/47090996162) **PASS** on `7907c65d5ebb7d90138c65f420aade6a5c7bb70a` (190/190 workflow steps; 0 skipped); GitHub Pages build/deployment [run 47090994647](https://github.com/vuphuc1996/Toeic/actions/runs/47090994647) **PASS** on the same SHA (build 7/7, report-build-status 3/3, deploy 3/3).
+- Initial v2.95.99 application/data release SHA `a5f933d2f6a70754e4bcbc23e65bd9435bb9426c` remains recorded by Validate [47079014135](https://github.com/vuphuc1996/Toeic/actions/runs/47079014135) and Pages [47079011872](https://github.com/vuphuc1996/Toeic/actions/runs/47079011872).
+- Reconciled IPA-013/014; added four exact-sense related Glossary records in Batch 048; updated Service Worker `UI_CACHE_REVISION` to `friendly-study-v23`.
+- Canonical vocabulary remains **1,491** with **1,361/1,491 (91.28%)** US IPA; Glossary has **571** entries, **560/804** exact joins, **244 unique terms / 245 references** still uncovered, and two short-definition review flags.
+- Staged ten TOEIC candidates at `staging/vocabulary/batch-037-candidate.json`, outside canonical `data/`, A–Z shards and runtime cache. Batch037 is not an active vocabulary release.
+- Protected `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`; production promotion is not accepted. Installed-PWA/offline and device QA remain unverified.
+
+- Reconciled IPA-013 (`batch-004`) and IPA-014 (`batch-005`) ledgers and bumped Service Worker `UI_CACHE_REVISION` (`friendly-study-v21` → `friendly-study-v22`).
 - **Exact-SHA v2.95.99 remote verification:** Candidate Validate [run 47079014135](https://github.com/vuphuc1996/Toeic/actions/runs/47079014135) **PASS** on `a5f933d2f6a70754e4bcbc23e65bd9435bb9426c` (188/188 workflow steps; zero skipped); GitHub Pages build/deployment [run 47079011872](https://github.com/vuphuc1996/Toeic/actions/runs/47079011872) **PASS** on the same SHA (build 7/7, report-build-status 3/3, deploy 3/3). This verifies CI and Pages deployment metadata, not installed-device/offline behavior.
 
 - Reconciled IPA-013 (`batch-004`) and IPA-014 (`batch-005`) ledgers and bumped Service Worker `UI_CACHE_REVISION` (`friendly-study-v21` → `friendly-study-v22`).
