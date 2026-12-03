@@ -1552,7 +1552,9 @@
     {
       "id": "loading-bay-n",
       "word": "loading bay",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈloʊdɪŋ ˌbeɪ/"
+      },
       "senses": [
         {
           "pos": "n",

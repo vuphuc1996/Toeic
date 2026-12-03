@@ -1207,7 +1207,9 @@
     {
       "id": "working-capital-n",
       "word": "working capital",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈwɝː.kɪŋ ˌkæp.ɪ.t̬ə l/"
+      },
       "senses": [
         {
           "pos": "n",

@@ -440,7 +440,9 @@
     {
       "id": "job-description-n",
       "word": "job description",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈdʒɑːb dɪˌskrɪp.ʃ ə n/"
+      },
       "senses": [
         {
           "pos": "n",

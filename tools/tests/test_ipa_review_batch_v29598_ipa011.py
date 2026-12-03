@@ -50,7 +50,7 @@ class UsIpaReviewBatchV29598Ipa011Tests(unittest.TestCase):
         self.assertEqual(self.manifest["version"], "2.95.98")
         self.assertEqual(self.manifest["totalWords"], 1441)
         populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in self.canonical.values())
-        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1441, 1292, 149))
+        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1441, 1298, 143))
         self.assertEqual(self.ledger["batch"], "IPA-011")
         self.assertEqual(self.ledger["baseDataVersion"], "2.95.98")
         self.assertEqual(self.ledger["targetDataVersion"], "2.95.98")
@@ -130,7 +130,7 @@ class UsIpaReviewBatchV29598Ipa011Tests(unittest.TestCase):
             self.assertIn(url, report)
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
         self.assertIn("test_ipa_review_batch_v29598_ipa011.py", workflow)
-        self.assertIn("friendly-study-v20", (ROOT / "sw.js").read_text(encoding="utf-8"))
+        self.assertIn("friendly-study-v21", (ROOT / "sw.js").read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

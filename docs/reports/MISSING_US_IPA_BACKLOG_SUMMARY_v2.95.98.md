@@ -7,56 +7,76 @@ Date: 2026-12-03 · Primary branch: `candidate` · Canonical inventory snapshot
 | Measure | Count |
 |---|---:|
 | Canonical headwords | **1,441** |
-| US IPA populated | **1,292** |
-| US IPA blank / review backlog | **149** |
-| US IPA coverage | **89.66%** |
-| Missing share | **10.34%** |
+| US IPA populated | **1,298** |
+| US IPA blank / review backlog | **143** |
+| US IPA coverage | **90.08%** |
+| Missing share | **9.92%** |
 
-Reconciliation: **1,292 populated + 149 blank = 1,441 canonical headwords**. Counts are computed from all 26 canonical A–Z shards; historical batch totals are not used as a substitute.
+Reconciliation: **1,298 populated + 143 blank = 1,441 canonical headwords**. Counts are computed from all 26 canonical A–Z shards; historical batch totals are not used as a substitute.
 
 ## Backlog by initial letter
 
 | Letter | Blank records | Letter | Blank records |
 |---|---:|---|---:|
 | A | 15 | N | 4 |
-| B | 10 | O | 6 |
+| B | 9 | O | 6 |
 | C | 23 | P | 15 |
 | D | 4 | Q | 0 |
-| E | 5 | R | 11 |
-| F | 4 | S | 14 |
+| E | 4 | R | 11 |
+| F | 4 | S | 13 |
 | G | 3 | T | 3 |
 | H | 0 | U | 2 |
 | I | 8 | V | 3 |
-| J | 4 | W | 5 |
+| J | 3 | W | 4 |
 | K | 2 | X | 0 |
-| L | 4 | Y | 0 |
+| L | 3 | Y | 0 |
 | M | 3 | Z | 1 |
-| **A–M subtotal** | **85** | **N–Z subtotal** | **64** |
+| **A–M subtotal** | **81** | **N–Z subtotal** | **62** |
 
-Total remaining: **149**.
+Total remaining: **143**.
 
 ## Remaining backlog by existing editorial CEFR tags
 
 | CEFR tag | Headwords |
 |---|---:|
 | A2 | 5 |
-| B1 | 32 |
-| B2 | 83 |
-| C1 | 29 |
-| **Total** | **149** |
+| B1 | 29 |
+| B2 | 81 |
+| C1 | 28 |
+| **Total** | **143** |
 
 These are current editorial CEFR tags attached to the blank headwords. They are not external CEFR certification and are not used to infer pronunciation.
 
 ## Human-review classification of the 149 remaining blank records
 
-- **Multi-word open/hyphenated business compounds (126 entries):** e.g., `accounts payable`, `access badge`, `notice period`, `safety stock` (including 31 currently blank open/hyphenated records from Batch 032; two exact-headword compounds were populated through IPA-010 and six more through IPA-011). `forklift-n` is not counted in this group; it is classified only in the policy-locked group below. Open compounds lack standalone single-headword Cambridge US pronunciation entries.
+- **Multi-word open/hyphenated business compounds (120 entries):** e.g., `accounts payable`, `access badge`, `notice period`, `safety stock` (including 31 currently blank open/hyphenated records from Batch 032; two exact-headword compounds were populated through IPA-010 and six more through IPA-011). `forklift-n` is not counted in this group; it is classified only in the policy-locked group below. Open compounds lack standalone single-headword Cambridge US pronunciation entries.
 - **Multi-POS divergent stress/vowel headwords (5 entries):** `advocate-vn`, `affiliate-n`, `approximate-adjv`, `delegate-v`, `duplicate-adj` (held per rule 1.2 because canonical schema holds a single `phonetic.us` slot).
 - **Competing US pronunciation variants (4 entries):** `asbestos-n`, `inquiry-n`, `retiree-n`, `withdrawal-n`.
 - **Policy-locked / specialized derivative single entries (14 entries):** `ventilation-n` (locked blank in v2.71.0 tests), `consignor-n`, `counteroffer-n`, `cross-docking-n`, `ductwork-n`, `financing-n`, `groundskeeping-n`, `incurrence-n`, `invoiceable-adj`, `notarized-adj`, `round-trip-adj`, `sole-source-adj`, `underwriting-n`, plus `forklift-n` (held after exact-headword Cambridge source review: the dedicated pronunciation page and Cambridge Academic Content Dictionary display different US transcriptions; see [forklift source review](US_IPA_SOURCE_REVIEW_FORKLIFT_v2.95.98.md)). `backorder-n` and `franchisor-n` were removed from this group after IPA-008 source verification.
 
 ## Classification reconciliation
 
-The four review groups are mutually exclusive and reconcile to the live canonical blank-US-IPA inventory: **126** multi-word open/hyphenated compounds + **5** multi-POS divergent headwords + **4** competing US pronunciation variants + **14** policy-locked/specialized entries = **149** unique IDs. `forklift-n` is included only in the 14-entry policy-locked group; the historical Batch 032 intake comprised 39 multi-word compounds and one `forklift-n`; after IPA-010 and IPA-011, 31 compounds remain blank; two compounds were populated through IPA-010 and six through IPA-011, while `forklift-n` remains policy-locked.
+The four review groups are mutually exclusive and reconcile to the live canonical blank-US-IPA inventory: **120** multi-word open/hyphenated compounds + **5** multi-POS divergent headwords + **4** competing US pronunciation variants + **14** policy-locked/specialized entries = **143** unique IDs. `forklift-n` is included only in the 14-entry policy-locked group; the historical Batch 032 intake comprised 39 multi-word compounds and one `forklift-n`; after IPA-010 and IPA-011, 31 compounds remain blank; two compounds were populated through IPA-010 and six through IPA-011, while `forklift-n` remains policy-locked.
+
+## Current IPA review pass IPA-012 — six exact compound-headword US pronunciations applied
+
+Six existing single-sense noun headwords were checked by canonical ID, exact spelling, POS, matching CEFR estimate and empty prior `phonetic.us`. Cambridge pronunciation pages explicitly displayed US forms for all six exact headwords. Only `/phonetic/us` was populated; no IPA was derived from component words or CMUdict.
+
+| Canonical ID | Headword | POS / CEFR | Applied US IPA | Source |
+|---|---|---|---|---|
+| `balance-sheet-n` | balance sheet | n / B2 | `/ˈbæl.ə ns ˌʃiːt/` | [Cambridge](https://dictionary.cambridge.org/pronunciation/english/balance-sheet) |
+| `employment-agency-n` | employment agency | n / B1 | `/ɪmˈplɔɪ.mənt ˌeɪ.dʒ ə n.si/` | [Cambridge](https://dictionary.cambridge.org/us/pronunciation/english/employment-agency) |
+| `job-description-n` | job description | n / B1 | `/ˈdʒɑːb dɪˌskrɪp.ʃ ə n/` | [Cambridge](https://dictionary.cambridge.org/pronunciation/english/job-description) |
+| `loading-bay-n` | loading bay | n / B1 | `/ˈloʊdɪŋ ˌbeɪ/` | [Cambridge](https://dictionary.cambridge.org/pronunciation/english/loading-bay) |
+| `service-charge-n` | service charge | n / B2 | `/ˈsɝː.vɪs ˌtʃɑːrdʒ/` | [Cambridge](https://dictionary.cambridge.org/us/pronunciation/english/service-charge) |
+| `working-capital-n` | working capital | n / C1 | `/ˈwɝː.kɪŋ ˌkæp.ɪ.t̬ə l/` | [Cambridge](https://dictionary.cambridge.org/pronunciation/english/working-capital) |
+
+The six source transcriptions are retained as displayed by Cambridge. In particular, `loading bay` is a British term for which Cambridge lists `loading dock` as the US equivalent; the record's headword and transcription are still kept source-faithful rather than renamed.
+
+- Inventory impact: **1,292 → 1,298** populated US IPA; **149 → 143** blanks; coverage **89.66% → 90.08%**.
+- All six records leave the multi-word/hyphenated compound group; groups now reconcile as **120 + 5 + 4 + 14 = 143**.
+- Only six previously blank `phonetic.us` values changed. Exact source URLs, identity guards and zero-change invariants are in [IPA-012 review report](US_IPA_REVIEW_BATCH_012_v2.95.98.md) and [guarded application ledger](../../patches/v2.95.98/batch-003-us-ipa-application.json).
+- B/E/J/L/S/W shard integrity fingerprints were refreshed; Service Worker cache revision advances from `friendly-study-v20` to `friendly-study-v21` to refresh those changed runtime shards. App/data release remains v2.95.98.
 
 ## IPA review pass IPA-010 — five exact compound-headword US pronunciations applied
 

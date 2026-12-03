@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "toeic-v2.95.98-us-ipa-review-batch-012",
+  "baseDataVersion": "2.95.98",
+  "targetDataVersion": "2.95.98",
+  "batch": "IPA-012",
+  "title": "Six exact compound-headword Cambridge US pronunciations applied",
+  "applicationStatus": "applied_guarded",
+  "appliedOn": "2026-12-03",
+  "count": 6,
+  "allowedPaths": [
+    "/phonetic/us"
+  ],
+  "precondition": {
+    "path": "/phonetic/us",
+    "oldValue": ""
+  },
+  "changedShardFiles": [
+    "data/vocabulary/B.json",
+    "data/vocabulary/E.json",
+    "data/vocabulary/J.json",
+    "data/vocabulary/L.json",
+    "data/vocabulary/S.json",
+    "data/vocabulary/W.json"
+  ],
+  "identityGuard": [
+    {
+      "id": "balance-sheet-n",
+      "word": "balance sheet",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "employment-agency-n",
+      "word": "employment agency",
+      "pos": "n",
+      "cefr": "B1"
+    },
+    {
+      "id": "job-description-n",
+      "word": "job description",
+      "pos": "n",
+      "cefr": "B1"
+    },
+    {
+      "id": "loading-bay-n",
+      "word": "loading bay",
+      "pos": "n",
+      "cefr": "B1"
+    },
+    {
+      "id": "service-charge-n",
+      "word": "service charge",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "working-capital-n",
+      "word": "working capital",
+      "pos": "n",
+      "cefr": "C1"
+    }
+  ],
+  "operations": [
+    {
+      "id": "balance-sheet-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈbæl.ə ns ˌʃiːt/"
+    },
+    {
+      "id": "employment-agency-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ɪmˈplɔɪ.mənt ˌeɪ.dʒ ə n.si/"
+    },
+    {
+      "id": "job-description-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈdʒɑːb dɪˌskrɪp.ʃ ə n/"
+    },
+    {
+      "id": "loading-bay-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈloʊdɪŋ ˌbeɪ/"
+    },
+    {
+      "id": "service-charge-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈsɝː.vɪs ˌtʃɑːrdʒ/"
+    },
+    {
+      "id": "working-capital-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈwɝː.kɪŋ ˌkæp.ɪ.t̬ə l/"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "id": "balance-sheet-n",
+      "word": "balance sheet",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˈbæl.ə ns ˌʃiːt/",
+      "sourceIpaRaw": "/ˈbæl.ə ns ˌʃiːt/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/balance-sheet",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/balance-sheet",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "employment-agency-n",
+      "word": "employment agency",
+      "pos": "n",
+      "cefr": "B1",
+      "appliedIpa": "/ɪmˈplɔɪ.mənt ˌeɪ.dʒ ə n.si/",
+      "sourceIpaRaw": "/ɪmˈplɔɪ.mənt ˌeɪ.dʒ ə n.si/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/us/pronunciation/english/employment-agency",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/employment-agency",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "job-description-n",
+      "word": "job description",
+      "pos": "n",
+      "cefr": "B1",
+      "appliedIpa": "/ˈdʒɑːb dɪˌskrɪp.ʃ ə n/",
+      "sourceIpaRaw": "/ˈdʒɑːb dɪˌskrɪp.ʃ ə n/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/job-description",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/job-description",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "loading-bay-n",
+      "word": "loading bay",
+      "pos": "n",
+      "cefr": "B1",
+      "appliedIpa": "/ˈloʊdɪŋ ˌbeɪ/",
+      "sourceIpaRaw": "/ˈloʊdɪŋ ˌbeɪ/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/loading-bay",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/loading-bay",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "service-charge-n",
+      "word": "service charge",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˈsɝː.vɪs ˌtʃɑːrdʒ/",
+      "sourceIpaRaw": "/ˈsɝː.vɪs ˌtʃɑːrdʒ/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/us/pronunciation/english/service-charge",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/service-charge",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "working-capital-n",
+      "word": "working capital",
+      "pos": "n",
+      "cefr": "C1",
+      "appliedIpa": "/ˈwɝː.kɪŋ ˌkæp.ɪ.t̬ə l/",
+      "sourceIpaRaw": "/ˈwɝː.kɪŋ ˌkæp.ɪ.t̬ə l/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/working-capital",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/working-capital",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    }
+  ],
+  "invariantChecks": {
+    "canonicalHeadwordCount": 1441,
+    "phoneticUsValuesChanged": 6,
+    "canonicalIdsChanged": 0,
+    "headwordsChanged": 0,
+    "sensesChanged": 0,
+    "definitionsChanged": 0,
+    "meaningsViChanged": 0,
+    "examplesChanged": 0,
+    "collocationsChanged": 0,
+    "topicsChanged": 0,
+    "relationshipsChanged": 0,
+    "assessmentIdsChanged": 0,
+    "answerKeysChanged": 0,
+    "scoringChanged": 0,
+    "mockEligibilityChanged": 0,
+    "indexedDbSchemaChanged": false,
+    "learnerDataChanged": false
+  }
+}

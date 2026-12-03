@@ -55,8 +55,8 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
             bool((row.get("phonetic") or {}).get("us", "").strip())
             for row in self.records.values()
         )
-        self.assertEqual(populated, 1292)
-        self.assertEqual(len(self.queue), 149)
+        self.assertEqual(populated, 1298)
+        self.assertEqual(len(self.queue), 143)
         self.assertEqual(populated + len(self.queue), self.manifest["totalWords"])
 
     def test_batch_032_remains_in_missing_queue_and_batch_033_is_not_missing(self):

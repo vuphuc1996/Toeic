@@ -3850,7 +3850,9 @@
     {
       "id": "service-charge-n",
       "word": "service charge",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈsɝː.vɪs ˌtʃɑːrdʒ/"
+      },
       "senses": [
         {
           "pos": "n",

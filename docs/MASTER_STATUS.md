@@ -1,3 +1,11 @@
+## Candidate QA follow-up v2.95.98 — IPA-012 exact compound-headword US IPA (2026-12-03)
+
+- Applied **6** exact-headword Cambridge US pronunciations to existing single-sense noun records: balance sheet, employment agency, job description, loading bay, service charge and working capital.
+- Only six previously blank `phonetic.us` fields changed, guarded by canonical ID, exact headword, POS, CEFR estimate and blank prior value. Source transcriptions, source URLs, identity guards and invariant checks are recorded in `patches/v2.95.98/batch-003-us-ipa-application.json`; report: `docs/reports/US_IPA_REVIEW_BATCH_012_v2.95.98.md`.
+- Canonical inventory remains **1,441**. Populated US IPA increases **1,292 → 1,298 (90.08%)**; blank backlog decreases **149 → 143**. Exclusive groups: **120** multi-word compounds + **5** multi-POS + **4** competing US variants + **14** policy-locked/specialized.
+- B/E/J/L/S/W manifest integrity fingerprints were refreshed. Service Worker cache revision advances from `friendly-study-v20` to `friendly-study-v21`; app/data version remains v2.95.98.
+- Candidate-only. Exact resulting-HEAD Validate/Pages, browser, installed-PWA/offline and physical-device QA are not implied. Protected `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`.
+
 ## Candidate QA follow-up v2.95.98 — IPA-011 exact compound-headword US IPA (2026-12-03)
 
 - Applied **14** exact-headword Cambridge US pronunciations to previously blank canonical noun records: direct deposit, exit interview, expense account, fire drill, focus group, market share, maternity leave, pay raise, petty cash, power outage, sick leave, smoke detector, time zone and work permit.

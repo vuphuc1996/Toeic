@@ -3099,7 +3099,9 @@
     {
       "id": "employment-agency-n",
       "word": "employment agency",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ɪmˈplɔɪ.mənt ˌeɪ.dʒ ə n.si/"
+      },
       "senses": [
         {
           "pos": "n",

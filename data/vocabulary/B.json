@@ -1907,7 +1907,9 @@
     {
       "id": "balance-sheet-n",
       "word": "balance sheet",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈbæl.ə ns ˌʃiːt/"
+      },
       "senses": [
         {
           "pos": "n",

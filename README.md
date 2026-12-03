@@ -25,7 +25,7 @@ An offline-first, TOEIC-focused English vocabulary and practice PWA. The project
 
 - Current project progress: [v2.95.98 snapshot](docs/reports/PROJECT_PROGRESS_v2.95.98.md) and [weighted progress index](docs/reports/PROJECT_PROGRESS_INDEX_v2.95.98.md) (**85.73% provisional; not total-system completion**).
 
-Candidate release **v2.95.98 — Vocabulary Batch 035 (7 new Cambridge-source-verified TOEIC/business headwords)** on `candidate`.
+Candidate release **v2.95.98 — Batch 035 + US IPA reviews IPA-010/011/012** on `candidate`.
 
 The v2.95.97 predecessor applied nine exact-headword Cambridge US pronunciations and Batch 034 added 40 non-noun headwords. Candidate v2.95.98 adds **7** further source-verified TOEIC/business headwords in **Batch 035** (accountability, debrief, follow-up, shortfall, turnaround, warehousing and workstation; six nouns and one verb). The canonical dictionary increases from **1,434** to **1,441** headwords.
 
@@ -34,10 +34,10 @@ The v2.95.97 predecessor applied nine exact-headword Cambridge US pronunciations
 | Application version | **v2.95.98** |
 | Development and QA branch | `candidate` |
 | Canonical vocabulary | **1,441** headwords; seven additions are append-only |
-| US IPA coverage | **1,292 / 1,441 (89.66%)**; **149** blank; see [backlog summary](docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md) |
+| US IPA coverage | **1,298 / 1,441 (90.08%)**; **143** blank; see [backlog summary](docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md) |
 | Batch 031 IPA remediation | **14** guarded values applied (+1 `asphyxiation-n` in IPA-004); 18 Batch 031 entries remain blank |
 | IPA-004 & IPA-005 review | **18** total guarded US IPA values applied across IPA-004 (9) and IPA-005 (9) from exact Cambridge headword pages |
-| Batch 032 | **40/40** remain deliberately blank |
+| Batch 032 | **32/40** remain blank after eight exact-headword applications in IPA-010/011 |
 | Batch 033 & Batch 034 | **40/40** (Batch 033) and **40/40** (Batch 034) have US IPA |
 | Batch 034 editorial QA | **40/40** reviewed; **6** collocation/example corrections applied with guarded ledger |
 | IPA-006 | **1** exact-headword Cambridge US IPA applied (`warehouseman-n`); backlog **173 → 172** |
@@ -46,8 +46,9 @@ The v2.95.97 predecessor applied nine exact-headword Cambridge US pronunciations
 | IPA-009 | **1** Cambridge US pronunciation applied to exact hyphenated `year-end-n`; backlog **169 → 168** |
 | IPA-010 | **5** exact compound-headword Cambridge US pronunciations applied; backlog **168 → 163** |
 | IPA-011 | **14** exact compound-headword Cambridge US pronunciations applied; backlog **163 → 149** |
+| IPA-012 | **6** exact compound-headword Cambridge US pronunciations applied; backlog **149 → 143** |
 | Manifest integrity | **44** runtime JSON fingerprints; updated for all modified A–Z shards |
-| Service Worker | `friendly-study-v20`; shell and manifest version 2.95.98; prior modal focus accessibility hardening retained |
+| Service Worker | `friendly-study-v21`; shell and manifest version 2.95.98; prior modal focus accessibility hardening retained |
 | Weighted measurable curriculum-build index | **85.73%** provisional (v2.95.98); headword coverage **1,441 / 5,000 (28.82%)** |
 | Candidate exact-SHA CI | **PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; [Validate run 47024691726](https://github.com/vuphuc1996/Toeic/actions/runs/47024691726), 1,086 Python tests and 181/181 successful job steps |
 | Candidate Pages build/deployment | **PENDING** for v2.95.98 exact HEAD; the last predecessor Pages run [47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437) passed on v2.95.97 only |
@@ -58,7 +59,7 @@ The v2.95.97 predecessor applied nine exact-headword Cambridge US pronunciations
 | FullSource package | **NOT GENERATED** |
 | Production promotion | **NOT ACCEPTED** — `main` remains protected |
 
-The remaining 149-record IPA backlog is based on canonical A–Z data, now reconciled into mutually exclusive groups (126 multi-word compounds, 5 multi-POS divergent terms, 4 competing-variant terms, and 14 policy-locked/specialized entries). `forklift-n` appears only in the policy-locked group. Ambiguous or unverified pronunciations remain blank; CMUdict candidates are not automatically converted or applied.
+The remaining 143-record IPA backlog is based on canonical A–Z data, now reconciled into mutually exclusive groups (120 multi-word compounds, 5 multi-POS divergent terms, 4 competing-variant terms, and 14 policy-locked/specialized entries). `forklift-n` appears only in the policy-locked group. Ambiguous or unverified pronunciations remain blank; CMUdict candidates are not automatically converted or applied.
 
 The predecessor v2.95.97 application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467` passed exact-SHA Validate run [47024691726](https://github.com/vuphuc1996/Toeic/actions/runs/47024691726) and Pages run [47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437). Those runs do **not** validate v2.95.98; the new data release is pending exact-HEAD CI and Pages results. Historical v2.95.87 runs [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087), source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`, remain historical only.
 
@@ -72,6 +73,7 @@ The predecessor v2.95.97 application/runtime source SHA `0665477cac1c5c9baaa1ab6
 - [Batch 035 source verification report](docs/reports/VOCABULARY_BATCH_035_SOURCE_VERIFICATION_v2.95.98.md).
 - [IPA-010 exact-headword pronunciation review](docs/reports/US_IPA_REVIEW_BATCH_010_v2.95.98.md).
 - [IPA-011 exact-headword pronunciation review](docs/reports/US_IPA_REVIEW_BATCH_011_v2.95.98.md).
+- [IPA-012 exact-headword pronunciation review](docs/reports/US_IPA_REVIEW_BATCH_012_v2.95.98.md).
 
 ## Project documentation
 
