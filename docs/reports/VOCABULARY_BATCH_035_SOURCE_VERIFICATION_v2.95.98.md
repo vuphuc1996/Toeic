@@ -108,6 +108,8 @@ All seven records are added append-only to their matching A–Z shard. Existing 
 - IndexedDB v1 and learner-local records are not modified. No API, backend, Cloudflare or hosted AI dependency is introduced.
 - The missing-US-IPA backlog remains at 168 because all seven additions already include source-verified US IPA.
 
+- All **13** registered legacy migration repair profiles now include the exact seven Batch 035 IDs as their final suffix; each profile length reconciles to the 1,441-word current inventory.
+
 ## Acceptance boundary
 
 This is candidate source evidence only. GitHub Actions Validate, Pages build/deployment, installed-PWA/offline, real-browser, screen-reader and physical-device checks must be evaluated separately on the exact resulting candidate commit.

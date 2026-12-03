@@ -21,6 +21,7 @@ class VocabularyBatch029Tests(unittest.TestCase):
         cls.batch_032 = read_json("data/vocabulary/batch-032.json")
         cls.batch_033 = read_json("data/vocabulary/batch-033.json")
         cls.batch_034 = read_json("data/vocabulary/batch-034.json")
+        cls.batch_035 = read_json("data/vocabulary/batch-035.json")
         cls.ipa_operations = {}
         for ledger_path in ("patches/v2.95.95/batch-001-us-ipa-application.json",
                             "patches/v2.95.96/batch-001-us-ipa-application.json",
@@ -53,10 +54,11 @@ class VocabularyBatch029Tests(unittest.TestCase):
             + [row["id"] for row in self.batch_032["words"]]
             + [row["id"] for row in self.batch_033["words"]]
             + [row["id"] for row in self.batch_034["words"]]
+            + [row["id"] for row in self.batch_035["words"]]
         )
         self.assertEqual(profile_1221["releaseAdditionIds"], expected_lineage)
-        self.assertEqual(len(profile_1221["releaseAdditionIds"]), 213)
-        self.assertEqual(1221 + len(expected_lineage), 1434)
+        self.assertEqual(len(profile_1221["releaseAdditionIds"]), 220)
+        self.assertEqual(1221 + len(expected_lineage), 1441)
         self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
         self.assertEqual(self.batch["ipaSummary"]["populated"], 0)
         self.assertEqual(self.batch["ipaSummary"]["leftBlank"], 60)

@@ -53,10 +53,11 @@ class VocabularyBatch031Tests(unittest.TestCase):
             + [row["id"] for row in self.batch_032["words"]]
             + [row["id"] for row in self.batch_033["words"]]
             + [row["id"] for row in self.batch_034["words"]]
+            + [row["id"] for row in self.batch_035["words"]]
         )
         self.assertEqual(profile_1281["releaseAdditionIds"], expected_lineage)
-        self.assertEqual(len(profile_1281["releaseAdditionIds"]), 153)
-        self.assertEqual(1281 + len(expected_lineage), 1434)
+        self.assertEqual(len(profile_1281["releaseAdditionIds"]), 160)
+        self.assertEqual(1281 + len(expected_lineage), 1441)
         self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
         self.assertEqual(self.batch["ipaSummary"]["populated"], 0)
         self.assertEqual(self.batch["ipaSummary"]["leftBlank"], 33)

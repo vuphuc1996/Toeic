@@ -199,6 +199,11 @@ assert.equal(claimantEntry.word_family.find(row => row.word === 'claim').pos, 'n
 const repair1394 = manifest.releaseRepairProfiles.find(profile => profile.previousTotalWords === 1394);
 assert.ok(repair1394);
 assert.equal(repair1394.releaseAdditionIds.length, manifest.totalWords - 1394);
+for (const profile of manifest.releaseRepairProfiles) {
+  assert.deepEqual(profile.releaseAdditionIds.slice(-7), batch035.words.map(word => word.id));
+  assert.equal(profile.releaseAdditionIds.length, manifest.totalWords - profile.previousTotalWords);
+  assert.equal(new Set(profile.releaseAdditionIds).size, profile.releaseAdditionIds.length);
+}
 
 const repair1314 = manifest.releaseRepairProfiles.find(profile => profile.previousTotalWords === 1314);
 assert.ok(repair1314);

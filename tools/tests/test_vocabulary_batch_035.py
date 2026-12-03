@@ -154,6 +154,16 @@ class VocabularyBatch035Tests(unittest.TestCase):
             hashlib.sha256("\n".join(canonical_ids).encode("utf-8")).hexdigest(),
         )
 
+    def test_every_legacy_migration_profile_restores_batch_035(self):
+        current_ids = [row['id'] for row in self.batch['words']]
+        profiles = self.manifest['releaseRepairProfiles']
+        self.assertGreaterEqual(len(profiles), 13)
+        for profile in profiles:
+            with self.subTest(previous_total=profile['previousTotalWords']):
+                additions = profile['releaseAdditionIds']
+                self.assertEqual(additions[-7:], current_ids)
+                self.assertEqual(len(additions), self.manifest['totalWords'] - profile['previousTotalWords'])
+                self.assertEqual(len(additions), len(set(additions)))
     def test_source_report_documents_all_seven_records(self):
         report_path = ROOT / "docs/reports/VOCABULARY_BATCH_035_SOURCE_VERIFICATION_v2.95.98.md"
         self.assertTrue(report_path.is_file())

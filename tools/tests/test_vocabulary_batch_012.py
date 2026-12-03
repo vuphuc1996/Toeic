@@ -61,8 +61,9 @@ class VocabularyBatch012Tests(unittest.TestCase):
         self.assertEqual(len(self.current_batch['words']), 7)
         profile = next(x for x in self.manifest['releaseRepairProfiles'] if x['previousTotalWords'] == 1100)
         self.assertEqual(profile['releaseAdditionIds'][:37], [row['id'] for row in self.batch['words']])
-        self.assertEqual(profile['releaseAdditionIds'][-40:], [row['id'] for row in self.predecessor_batch['words']])
-        self.assertEqual(len(profile['releaseAdditionIds']), 334, 'legacy 1100-word snapshots restore historical additions through Batch 034')
+        self.assertEqual(profile['releaseAdditionIds'][-47:-7], [row['id'] for row in self.predecessor_batch['words']])
+        self.assertEqual(profile['releaseAdditionIds'][-7:], [row['id'] for row in self.current_batch['words']])
+        self.assertEqual(len(profile['releaseAdditionIds']), 341, 'legacy 1100-word snapshots restore all additions through Batch 035')
 
 
 if __name__ == '__main__':

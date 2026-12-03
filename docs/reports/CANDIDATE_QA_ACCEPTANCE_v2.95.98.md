@@ -9,6 +9,7 @@ Date: 2026-12-03 · Branch: candidate · Base: b29f67736246771c048b6e7745c137478
 - Data structure: POS, English definition, Vietnamese meaning, CEFR editorial estimate, US IPA, bilingual example and at least three collocations for every addition.
 - Inventory: 1,434 → 1,441 headwords; 1,273 / 1,441 US IPA populated (88.34%); blank backlog remains 168.
 - Append-only shard verification: prior A, D, F, S, T and W shard blob fingerprints are recorded in Batch 035 metadata; no old headword rows are intentionally rewritten.
+- Legacy migration repair: all 13 registered `releaseRepairProfiles` now append the exact seven Batch 035 IDs; each profile length equals `1,441 - previousTotalWords` and the JS release integrity test verifies all profiles.
 - Regression tests: Batch 035 source/identity/append-only tests, Batch 034 historical insertion proof, current IPA backlog reconciliation, baseline-ID checks and release-document synchronization.
 - Release shell: version markers advance to 2.95.98 and Service Worker cache revision advances to friendly-study-v18.
 

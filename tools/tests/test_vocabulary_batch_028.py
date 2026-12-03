@@ -25,6 +25,7 @@ class VocabularyBatch028Tests(unittest.TestCase):
         cls.batch_032 = read_json("data/vocabulary/batch-032.json")
         cls.batch_033 = read_json("data/vocabulary/batch-033.json")
         cls.batch_034 = read_json("data/vocabulary/batch-034.json")
+        cls.batch_035 = read_json("data/vocabulary/batch-035.json")
         cls.canonical = {}
         cls.canonical_letter = {}
         cls.by_word = {}
@@ -52,10 +53,11 @@ class VocabularyBatch028Tests(unittest.TestCase):
             + [row["id"] for row in self.batch_032["words"]]
             + [row["id"] for row in self.batch_033["words"]]
             + [row["id"] for row in self.batch_034["words"]]
+            + [row["id"] for row in self.batch_035["words"]]
         )
         self.assertEqual(profile_1181["releaseAdditionIds"], expected_lineage)
-        self.assertEqual(len(profile_1181["releaseAdditionIds"]), 253)
-        self.assertEqual(1181 + len(expected_lineage), 1434)
+        self.assertEqual(len(profile_1181["releaseAdditionIds"]), 260)
+        self.assertEqual(1181 + len(expected_lineage), 1441)
         self.assertEqual(self.manifest["previousReleaseTotalWords"], 1434)
         self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
         self.assertEqual(self.batch["ipaSummary"]["populated"], 0)

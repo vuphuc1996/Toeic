@@ -8,12 +8,12 @@ Date: 2026-12-03 · Branch: candidate · Base release: v2.95.97
 |---|---|
 | data/vocabulary/batch-035.json | Added 7 source-evidenced TOEIC/business records: six nouns and one verb; 7/7 US IPA populated |
 | data/vocabulary/{A,D,F,S,T,W}.json | Appended 7 canonical records; previous per-letter record prefixes preserved |
-| data/manifest.json | Advanced data version to 2.95.98; 1,434 → 1,441 records; updated CEFR totals and integrity hashes |
+| data/manifest.json | Advanced data version to 2.95.98; 1,434 → 1,441 records; updated CEFR totals, integrity hashes and all 13 legacy migration repair profiles with the exact seven Batch 035 IDs |
 | tools/baseline-ids.json | Updated the exact canonical ID baseline to 1,441 IDs; append-only seven-ID delta |
 | docs/reports/VOCABULARY_BATCH_035_SOURCE_VERIFICATION_v2.95.98.md | Cambridge dictionary/US pronunciation evidence, POS, meanings, bilingual examples, collocations and CEFR-estimate caveats |
 | docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md | Reconciled current IPA inventory at 1,273 populated / 168 blank / 1,441 total |
 | docs/reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.98.md | Refreshed vocabulary-field coverage metrics for the seven new records |
-| tools/tests/test_vocabulary_batch_035.py | Added source, schema, identity, CEFR, US IPA and append-only shard-prefix regressions |
+| tools/tests/test_vocabulary_batch_035.py, tools/tests/vocabulary-release-integrity.mjs | Added source, schema, identity, CEFR, US IPA, append-only shard-prefix and all-legacy-profile restoration regressions |
 | tools/tests/test_vocabulary_batch_034.py | Retained Batch 034 insertion proof while allowing the later Batch 035 suffix |
 | tools/tests/test_ipa_backlog_classification.py, test_missing_ipa_current_inventory.py, test_release_doc_sync.py | Updated current-release inventory expectations; historical IPA-004–IPA-009 ledgers remain pinned to v2.95.97 |
 | tools/tests/test_regression_hardening_v29597.py | Updated current release and SW cache revision assertions |
