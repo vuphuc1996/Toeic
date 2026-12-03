@@ -1,7 +1,7 @@
 # US IPA Review — Batch IPA-012 (v2.95.98)
 
-Date: 2026-12-03  
-Branch: `candidate`  
+Date: 2026-12-03
+Branch: `candidate`
 Scope: six exact compound-headword Cambridge US pronunciation applications; six guarded `phonetic.us` updates only.
 
 ## Applied records
