@@ -75,7 +75,8 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
         batch_032_ids = {row["id"] for row in read_json("data/vocabulary/batch-032.json")["words"]}
         batch_033_ids = {row["id"] for row in read_json("data/vocabulary/batch-033.json")["words"]}
         batch_034_ids = {row["id"] for row in read_json("data/vocabulary/batch-034.json")["words"]}
-        base_ids = set(self.records) - batch_031_ids - batch_032_ids - batch_033_ids - batch_034_ids
+        batch_035_ids = {row["id"] for row in read_json("data/vocabulary/batch-035.json")["words"]}
+        base_ids = set(self.records) - batch_031_ids - batch_032_ids - batch_033_ids - batch_034_ids - batch_035_ids
         self.assertEqual(len(base_ids), 1281)
         actual_sha = hashlib.sha256("\n".join(sorted(base_ids)).encode("utf-8")).hexdigest()
         self.assertEqual(self.patch["idSetSha256"], actual_sha)
@@ -164,14 +165,19 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
         for row in batch_034:
             self.assertTrue((self.records[row["id"]].get("phonetic") or {}).get("us", "").strip(), row["id"])
 
+        batch_035 = read_json("data/vocabulary/batch-035.json")["words"]
+        self.assertEqual(len(batch_035), 7)
+        for row in batch_035:
+            self.assertTrue((self.records[row["id"]].get("phonetic") or {}).get("us", "").strip(), row["id"])
+
     def test_us_ipa_coverage_and_remaining_blank_balance(self):
         populated = sum(1 for row in self.records.values() if (row.get("phonetic") or {}).get("us", "").strip())
         missing = len(self.records) - populated
-        self.assertEqual(len(self.records), 1434)
-        self.assertEqual(populated, 1266)
+        self.assertEqual(len(self.records), 1441)
+        self.assertEqual(populated, 1273)
         self.assertEqual(missing, 168)
         ratio = populated / len(self.records)
-        self.assertAlmostEqual(ratio, 1266 / 1434, places=5)
+        self.assertAlmostEqual(ratio, 1273 / 1441, places=5)
 
     def test_pos_formatting_regression_and_table_escaping(self):
         from tools.report_us_ipa_backfill import format_pos  # type: ignore
