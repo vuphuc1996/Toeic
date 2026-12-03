@@ -23,6 +23,8 @@ class UsIpaSourceTriageV29597Tests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest, cls.records = canonical_records()
         cls.report = (ROOT / "docs/reports/CANDIDATE_QA_ACCEPTANCE_v2.95.97.md").read_text(encoding="utf-8")
+        cls.current_report = (ROOT / "docs/reports/CANDIDATE_QA_ACCEPTANCE_v2.95.98.md").read_text(encoding="utf-8")
+        cls.forklift_review = (ROOT / "docs/reports/US_IPA_SOURCE_REVIEW_FORKLIFT_v2.95.98.md").read_text(encoding="utf-8")
         cls.batch032 = json.loads((ROOT / "data/vocabulary/batch-032.json").read_text(encoding="utf-8"))
 
     def test_forklift_exact_headword_record_remains_guarded_and_blank(self):
@@ -45,9 +47,16 @@ class UsIpaSourceTriageV29597Tests(unittest.TestCase):
         self.assertIn("Hold for transcription normalization review", self.report)
         self.assertIn("No IPA was auto-inferred", self.report)
 
-    def test_latest_candidate_qa_evidence_is_consistent_across_docs(self):
-        expected_sha = "07246ffd6d725279d8534567db3d1cee19f0a203"
-        expected_run = "46873970242"
+    def test_forklift_source_conflict_is_documented_and_not_auto_applied(self):
+        row = self.records["forklift-n"]
+        self.assertFalse((row.get("phonetic") or {}).get("us", "").strip())
+        self.assertIn("US/ˈfɔːrk.lɪft/", self.forklift_review)
+        self.assertIn("/ˈfɔrkˌlift/", self.forklift_review)
+        self.assertIn("No IPA was applied", self.forklift_review)
+        self.assertIn("Cambridge Academic Content Dictionary", self.forklift_review)
+        self.assertIn("forklift-n", self.current_report)
+
+    def test_latest_candidate_release_status_is_consistent_across_docs(self):
         paths = (
             "README.md",
             "docs/README.md",
@@ -57,8 +66,7 @@ class UsIpaSourceTriageV29597Tests(unittest.TestCase):
         for rel in paths:
             with self.subTest(path=rel):
                 content = (ROOT / rel).read_text(encoding="utf-8")
-                self.assertIn(expected_sha, content)
-                self.assertIn(expected_run, content)
+                self.assertIn("v2.95.98", content)
                 self.assertIn("PENDING", content)
 
     def test_ci_registers_source_triage_regression(self):
