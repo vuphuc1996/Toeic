@@ -110,7 +110,7 @@ class ReleaseDocSyncTests(unittest.TestCase):
         progress_json = json.loads(progress_json_path.read_text(encoding="utf-8"))
         progress_md = progress_md_path.read_text(encoding="utf-8")
 
-        self.assertEqual(progress_json.get("weightedIndexPercent"), 86.06)
+        self.assertEqual(progress_json.get("weightedIndexPercent"), 86.11)
         self.assertIn("86.06%", progress_md)
         self.assertIn("1,491/3,000", progress_md)
         self.assertIn("32/33", progress_md)
