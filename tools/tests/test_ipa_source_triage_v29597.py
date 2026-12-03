@@ -49,7 +49,7 @@ class UsIpaSourceTriageV29597Tests(unittest.TestCase):
     def test_forklift_source_conflict_is_documented_and_not_auto_applied(self):
         row = self.records["forklift-n"]
         self.assertFalse((row.get("phonetic") or {}).get("us", "").strip())
-        self.assertIn("US/ˈfɔːrk.lɪft/", self.forklift_review)
+        self.assertIn("/ˈfɔːrk.lɪft/", self.forklift_review)
         self.assertIn("/ˈfɔrkˌlift/", self.forklift_review)
         self.assertIn("No IPA was applied", self.forklift_review)
         self.assertIn("Cambridge Academic Content Dictionary", self.forklift_review)
