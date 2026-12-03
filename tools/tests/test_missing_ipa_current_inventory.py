@@ -16,6 +16,23 @@ ROOT = Path(__file__).resolve().parents[2]
 TOKEN = re.compile(r"^[A-Z]+[012]?$")
 
 
+IPA011_EXPECTED = {
+    "direct-deposit-n": ("direct deposit", "n", "B2", "/ˌdɪ.rekt dɪˈpɑː.zɪt/", "https://dictionary.cambridge.org/us/pronunciation/english/direct-deposit"),
+    "exit-interview-n": ("exit interview", "n", "B2", "/ˈeɡ.zɪt ˌɪn.t̬ɚ.vjuː/", "https://dictionary.cambridge.org/pronunciation/english/exit-interview"),
+    "expense-account-n": ("expense account", "n", "B1", "/ɪkˈspens əˌkaʊnt/", "https://dictionary.cambridge.org/pronunciation/english/expense-account"),
+    "fire-drill-n": ("fire drill", "n", "B1", "/ˈfaɪr ˌdrɪl/", "https://dictionary.cambridge.org/us/pronunciation/english/fire-drill"),
+    "focus-group-n": ("focus group", "n", "B2", "/ˈfoʊ.kəs ˌɡruːp/", "https://dictionary.cambridge.org/pronunciation/english/focus-group"),
+    "market-share-n": ("market share", "n", "B2", "/ˈmɑːr.kɪt ˌʃer/", "https://dictionary.cambridge.org/pronunciation/english/market-share"),
+    "maternity-leave-n": ("maternity leave", "n", "B1", "/məˈtɝː.nə.t̬i ˌliːv/", "https://dictionary.cambridge.org/us/pronunciation/english/maternity-leave"),
+    "pay-raise-n": ("pay raise", "n", "B1", "/ˈpeɪ ˌreɪz/", "https://dictionary.cambridge.org/us/pronunciation/english/pay-raise"),
+    "petty-cash-n": ("petty cash", "n", "B2", "/ˌpet̬.i ˈkæʃ/", "https://dictionary.cambridge.org/pronunciation/english/petty-cash"),
+    "power-outage-n": ("power outage", "n", "B2", "/ˈpaʊ.ɚ ˌaʊ.t̬ɪdʒ/", "https://dictionary.cambridge.org/us/pronunciation/english/power-outage"),
+    "sick-leave-n": ("sick leave", "n", "B1", "/ˈsɪk ˌliːv/", "https://dictionary.cambridge.org/pronunciation/english/sick-leave"),
+    "smoke-detector-n": ("smoke detector", "n", "B1", "/ˈsmoʊk dɪˌtek.tɚ/", "https://dictionary.cambridge.org/pronunciation/english/smoke-detector"),
+    "time-zone-n": ("time zone", "n", "A2", "/ˈtaɪm ˌzoʊn/", "https://dictionary.cambridge.org/pronunciation/english/time-zone"),
+    "work-permit-n": ("work permit", "n", "B1", "/ˈwɝːk pɚˌmɪt/", "https://dictionary.cambridge.org/pronunciation/english/work-permit"),
+}
+
 class MissingIpaCurrentInventoryTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -51,12 +68,19 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         self.assertEqual(len(batch032_ids), 40)
         self.assertEqual(len(batch033_ids), 40)
         self.assertEqual(batch032["ipaSummary"]["leftBlank"], 40)  # historical intake snapshot
-        ipa010_batch032_ids = {"annual-leave-n", "air-freight-n"}
-        self.assertTrue(ipa010_batch032_ids.issubset(batch032_ids))
-        self.assertEqual(batch032_ids & queue_ids, batch032_ids - ipa010_batch032_ids)
+        batch032_ids_populated_by_ipa010_ipa011 = {
+            "annual-leave-n", "air-freight-n",
+            "expense-account-n", "maternity-leave-n", "pay-raise-n",
+            "power-outage-n", "sick-leave-n", "work-permit-n",
+        }
+        self.assertTrue(batch032_ids_populated_by_ipa010_ipa011.issubset(batch032_ids))
+        self.assertEqual(
+            batch032_ids & queue_ids,
+            batch032_ids - batch032_ids_populated_by_ipa010_ipa011,
+        )
         self.assertEqual(
             {rid for rid in batch032_ids if (self.records[rid].get("phonetic") or {}).get("us", "").strip()},
-            ipa010_batch032_ids,
+            batch032_ids_populated_by_ipa010_ipa011,
         )
         self.assertTrue(batch033_ids.isdisjoint(queue_ids))
         self.assertTrue(all(
