@@ -17,18 +17,17 @@ class MajorReleaseQualityAudit025(unittest.TestCase):
         rows=mod.read('data/related-terms.json')['terms']
         normalized={mod.normalize_relation_term(row.get('term')) for row in rows}
         normalized.discard('')
-        # v2.95.45 Batch 038 adds five verified relation-target glosses
-        # after the v2.95.44 Batch 037 inventory; guarded sense fixes do not add rows.
-        self.assertEqual(len(rows),567)
+        # The cumulative inventory includes the four additive canonical-sense records from Batch 048 (v2.95.99).
+        self.assertEqual(len(rows),571)
         self.assertEqual(g['entries'],len(rows))
         self.assertEqual(g['uniqueEntries'],len(normalized))
         self.assertEqual(g['duplicateEntries'],len(rows)-len(normalized))
-        self.assertEqual(g['uniqueEntries'],567)
+        self.assertEqual(g['uniqueEntries'],571)
         self.assertEqual(g['duplicateEntries'],0)
         self.assertLessEqual(g['coveredUniqueTerms'],g['referencedUniqueTerms'])
         self.assertEqual(g['unglossedUniqueTerms'],g['referencedUniqueTerms']-g['coveredUniqueTerms'])
         self.assertEqual(g['canonicalVocabularySourceEntries'], sum(row.get('source') == 'canonical-vocabulary-senses' for row in rows))
-        self.assertEqual(g['canonicalVocabularySourceEntries'],205)
+        self.assertEqual(g['canonicalVocabularySourceEntries'],209)
         report = mod.REPORT.read_text(encoding='utf-8')
         self.assertIn('cumulative inventory; not this release delta', report)
         self.assertNotIn('Canonical headword sense backfills in this release', report)
