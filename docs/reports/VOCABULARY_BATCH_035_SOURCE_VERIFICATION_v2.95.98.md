@@ -15,6 +15,8 @@ Date: 2026-12-03 · Branch: candidate · Target release: v2.95.98
 | US IPA populated after addition | **1,273 / 1,441 (88.34%)** |
 | Existing US IPA backlog | **168** (unchanged) |
 
+CEFR delta (editorial estimates): **B1 +1 · B2 +5 · C1 +1**.
+
 All seven records are added append-only to their matching A–Z shard. Existing IDs/headwords, meanings, examples, collocations and relationships were not rewritten. US pronunciation values are transcribed from the US pronunciation field on the linked Cambridge pages; none are generated from spelling or converted from CMUdict. CEFR labels below are editorial estimates by sense and are not represented as official Cambridge/CEFR classifications.
 
 ## Source-reviewed records
