@@ -4,6 +4,7 @@ import vm from 'node:vm';
 
 const source = fs.readFileSync(new URL('../../assets/js/app.js', import.meta.url), 'utf8');
 const nodes = new Map();
+let activeElement = null;
 function makeNode() {
   const classes = new Set();
   return {
@@ -21,8 +22,13 @@ function makeNode() {
     },
     setAttribute(name, value) { this.attributes[name] = String(value); },
     removeAttribute(name) { delete this.attributes[name]; },
-    focus() { this.focused = true; },
-    querySelector() { return null; },
+    getAttribute(name) { return this.attributes[name] ?? null; },
+    focus() { this.focused = true; activeElement = this; },
+    querySelector(selector) { return selector === '[role="dialog"]' ? (this.dialog || null) : null; },
+    querySelectorAll() { return this.focusables || []; },
+    contains(node) { return node === this || node === this.dialog || (this.focusables || []).includes(node); },
+    closest() { return null; },
+    isConnected: true,
   };
 }
 function $(selector) {
@@ -32,7 +38,8 @@ function $(selector) {
 const context = {
   learningFocusState: { active: false, kind: '', nodes: [] },
   assessmentResultFocusState: null,
-  document: { body: { classList: { add() {}, remove() {}, contains() { return false; } } } },
+  modalReturnFocusTarget: null,
+  document: { get activeElement() { return activeElement; }, body: { classList: { add() {}, remove() {}, contains() { return false; } } } },
   state: {
     modalActionInProgress: false,
     pendingPracticeBatch: null,
@@ -86,6 +93,10 @@ function expose(name, endMarker) {
   return context.__exposed;
 }
 
+expose('modalFocusableElements', 'function focusModalLayer');
+expose('focusModalLayer', 'function handleModalLayerKeydown');
+expose('handleModalLayerKeydown', 'function restoreModalFocus');
+expose('restoreModalFocus', 'function showModalLayer');
 expose('showModalLayer', 'function hideModalLayer');
 expose('hideModalLayer', 'function openLearningFocus');
 expose('resetModalLayer', 'async function confirmPendingAssessmentResult');
@@ -100,6 +111,43 @@ expose('showAssessmentResultModal', 'function closeAssessmentResultModal');
 expose('maybeShowPracticeBatchResult', 'async function stagePracticeBatchAnswer');
 expose('confirmSinglePracticeResult', 'async function nextQuestion');
 expose('showSinglePracticeResult', 'async function confirmSinglePracticeResult');
+
+// Ordinary modals take initial focus, contain Tab navigation, and return focus to their opener.
+const modalOpener = makeNode();
+modalOpener.hidden = false;
+const modalCloseButton = makeNode();
+modalCloseButton.hidden = false;
+const modalPrimaryAction = makeNode();
+modalPrimaryAction.hidden = false;
+const modalDialog = makeNode();
+modalDialog.hidden = false;
+$('#modalLayer').focusables = [modalCloseButton, modalPrimaryAction];
+$('#modalLayer').dialog = modalDialog;
+activeElement = modalOpener;
+context.showModalLayer();
+assert.equal(activeElement, modalCloseButton, 'opening an ordinary modal must move focus to its first visible control');
+let tabPrevented = false;
+activeElement = modalCloseButton;
+context.handleModalLayerKeydown({ key: 'Tab', shiftKey: true, preventDefault() { tabPrevented = true; } });
+assert.equal(tabPrevented, true, 'Shift+Tab from the first control must be trapped');
+assert.equal(activeElement, modalPrimaryAction, 'Shift+Tab from the first control must wrap to the last');
+tabPrevented = false;
+activeElement = modalPrimaryAction;
+context.handleModalLayerKeydown({ key: 'Tab', shiftKey: false, preventDefault() { tabPrevented = true; } });
+assert.equal(tabPrevented, true, 'Tab from the last control must be trapped');
+assert.equal(activeElement, modalCloseButton, 'Tab from the last control must wrap to the first');
+tabPrevented = false;
+activeElement = modalOpener;
+context.handleModalLayerKeydown({ key: 'Tab', shiftKey: false, preventDefault() { tabPrevented = true; } });
+assert.equal(tabPrevented, true, 'focus that escapes the modal must return to its first control on Tab');
+assert.equal(activeElement, modalCloseButton);
+$('#modalLayer').focusables = [];
+context.focusModalLayer();
+assert.equal(activeElement, modalDialog, 'the dialog container is the fallback when no control is focusable');
+context.hideModalLayer();
+assert.equal(activeElement, modalOpener, 'closing a modal must restore focus to its original opener');
+$('#modalLayer').focusables = [];
+$('#modalLayer').dialog = null;
 
 // A completed single answer shows a real results modal with the three requested statistics.
 context.state.pendingSinglePractice = { wordId: 'w-1', correct: true, mode: 'word-to-meaning' };
@@ -217,4 +265,4 @@ assert.equal($('#learningFocusDialog').attributes['aria-hidden'], 'false');
 context.learningFocusState.active = false;
 $('#learningFocusBackdrop').hidden = true;
 assert.equal($('#learningFocusDialog').attributes['aria-hidden'], 'false');
-console.log('Modal dismissal workflow PASS: assessment statistics render; X/Escape dispatch safely commits or dismisses each pending state; learning progress remains saved; normal and focused modals share one dimming backdrop.');
+console.log('Modal dismissal workflow PASS: assessment statistics render; X/Escape dispatch safely commits or dismisses each pending state; modal initial focus, Tab trapping, fallback focus and opener restoration are covered; learning progress remains saved; normal and focused modals share one dimming backdrop.');

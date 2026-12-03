@@ -108,6 +108,33 @@ const icon = (name, cls='ui-icon') => `<svg class="${cls}" aria-hidden="true"><u
 
 let learningFocusState = { active:false, kind:'', nodes:[] };
 let assessmentResultFocusState = null;
+let modalReturnFocusTarget = null;
+function modalFocusableElements(){
+  const layer=$('#modalLayer');
+  if(!layer||layer.hidden)return [];
+  return [...layer.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])')]
+    .filter(node=>!node.hidden&&!node.closest?.('[hidden], [aria-hidden="true"]')&&node.getAttribute?.('aria-disabled')!=='true'&&
+      (typeof node.getClientRects!=='function'||node.getClientRects().length>0));
+}
+function focusModalLayer(){
+  const layer=$('#modalLayer');if(!layer)return;
+  const target=modalFocusableElements()[0]||layer.querySelector('[role="dialog"]')||layer;
+  target.focus?.({preventScroll:true});
+}
+function handleModalLayerKeydown(event){
+  const layer=$('#modalLayer');if(!layer||layer.hidden||event.key!=='Tab')return;
+  const focusables=modalFocusableElements();
+  if(!focusables.length){event.preventDefault();(layer.querySelector('[role="dialog"]')||layer).focus?.({preventScroll:true});return;}
+  const first=focusables[0],last=focusables[focusables.length-1],active=document.activeElement;
+  if(event.shiftKey&&(active===first||!layer.contains(active))){event.preventDefault();last.focus?.({preventScroll:true});}
+  else if(!event.shiftKey&&(active===last||!layer.contains(active))){event.preventDefault();first.focus?.({preventScroll:true});}
+}
+function restoreModalFocus(){
+  const target=modalReturnFocusTarget;modalReturnFocusTarget=null;
+  if(!target||target===document.body||target.isConnected===false||target.hidden)return;
+  if(target.closest?.('[hidden], [aria-hidden="true"]'))return;
+  target.focus?.({preventScroll:true});
+}
 function setLearningFocusHeader(title,subtitle='',eyebrow='Phiên học tập trung'){
   const titleNode=$('#learningFocusTitle'),subNode=$('#learningFocusSubtitle'),eyeNode=$('#learningFocusEyebrow');
   if(titleNode)titleNode.textContent=title||'Không gian học tập';
@@ -117,15 +144,19 @@ function setLearningFocusHeader(title,subtitle='',eyebrow='Phiên học tập tr
 function showModalLayer(){
   const root=$('#learningFocusBackdrop'),layer=$('#modalLayer'),focusDialog=$('#learningFocusDialog');
   if(!root||!layer)return;
+  const opening=layer.hidden;
+  if(opening)modalReturnFocusTarget=document.activeElement||null;
   if(!learningFocusState.active)root.classList.add('is-modal-only');
   root.hidden=false;
   layer.hidden=false;
   layer.setAttribute('aria-hidden','false');
   focusDialog?.setAttribute('aria-hidden','true');
   document.body.classList.add('has-modal-overlay');
+  if(opening)focusModalLayer();
 }
 function hideModalLayer(){
   const root=$('#learningFocusBackdrop'),layer=$('#modalLayer'),focusDialog=$('#learningFocusDialog');
+  const wasVisible=!!layer&&!layer.hidden;
   if(layer){layer.hidden=true;layer.setAttribute('aria-hidden','true');}
   document.body.classList.remove('has-modal-overlay');
   if(root?.classList.contains('is-modal-only')){
@@ -133,6 +164,7 @@ function hideModalLayer(){
     root.hidden=true;
   }
   focusDialog?.setAttribute('aria-hidden','false');
+  if(wasVisible)restoreModalFocus();
 }
 function openLearningFocus({kind='study',title,subtitle,eyebrow,elements=[]}={}){
   const backdrop=$('#learningFocusBackdrop'),host=$('#learningFocusContent');if(!backdrop||!host)return;
@@ -2384,7 +2416,9 @@ function bindEvents(){
   document.addEventListener('click',e=>{const answer=e.target.closest('[data-placement-answer]');if(answer){answerPlacementQuestion(answer);return;}if(e.target.closest('[data-placement-next]')){if(state.placementState){state.placementState.index++;renderPlacementQuestion();}return;}const apply=e.target.closest('[data-placement-apply]');if(apply){applyPlacementLevel(apply.dataset.placementApply);return;}if(e.target.closest('[data-placement-retry]')){startPlacementDiagnostic();}});
   $('#foundationStartLevel')?.addEventListener('change',e=>{const level=e.target.value;state.foundationStartLevel=['ALL','PRE-A1','A1','A2','B1','B2','C1'].includes(level)?level:'ALL';try{localStorage.setItem('toeic:learning-start-level:v1',state.foundationStartLevel);}catch{}renderFoundationPath();});
   $('#learningFocusBackdrop')?.addEventListener('click',e=>{if(e.target.id==='learningFocusBackdrop')return;});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&learningFocusState.active&&$('#modalLayer')?.hidden!==false)closeLearningFocus();});$('#modalLayer')?.addEventListener('click',e=>{if(e.target.id==='modalLayer'&&(state.practiceReviewPending||state.autoAdvanceWaiting||state.pendingPracticeBatch||state.pendingFoundationAssessment||state.pendingSinglePractice||state.pendingFlashQuizResult||state.pendingPlacementResult||state.pendingMockResult))return;if(e.target.id==='modalLayer')closeModal();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&learningFocusState.active&&$('#modalLayer')?.hidden!==false)closeLearningFocus();});
+  document.addEventListener('keydown',handleModalLayerKeydown);
+  $('#modalLayer')?.addEventListener('click',e=>{if(e.target.id==='modalLayer'&&(state.practiceReviewPending||state.autoAdvanceWaiting||state.pendingPracticeBatch||state.pendingFoundationAssessment||state.pendingSinglePractice||state.pendingFlashQuizResult||state.pendingPlacementResult||state.pendingMockResult))return;if(e.target.id==='modalLayer')closeModal();});
   $('#closeGoogleSearch').addEventListener('click',closeGoogleSearchPanel);
   $('#googleSearchBackdrop').addEventListener('click',e=>{if(e.target.id==='googleSearchBackdrop')closeGoogleSearchPanel();});
   $('#runGoogleAIButton').addEventListener('click',openGoogleSearch);

@@ -1,3 +1,13 @@
+## Candidate UI accessibility hardening v2.95.97 — modal focus management (2026-12-03)
+
+- Candidate baseline before this batch: `12d2edb0a516def630b708d7f720f28b27fcaf87`; work is restricted to branch `candidate`.
+- Fixed modal keyboard-focus behavior: initial focus, Tab / Shift+Tab containment, focus recovery, dialog fallback focus and safe opener restoration; added source-level Node regression coverage.
+- Claude N-01 is historical and already fixed in the candidate navigation path; the existing navigation regression remains the guard.
+- Service Worker UI cache revision: `friendly-study-v17`; application/data release: v2.95.97.
+- Exact-HEAD GitHub Validate / Pages results for the resulting commit: **PENDING**. Real-browser, screen-reader, installed-PWA/offline and physical-device checks: **UNVERIFIED**.
+- No canonical vocabulary, learner data, IndexedDB v1, assessment IDs/answer keys/scoring, Mock eligibility or production branch changes. Protected `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`.
+- Detailed change record: [UI accessibility fix report](reports/UI_ACCESSIBILITY_FIX_v2.95.97.md).
+
 ## Candidate QA follow-up v2.95.97 — exact-HEAD Validate acceptance and IPA source triage (2026-12-03)
 
 - Reviewed candidate HEAD `07246ffd6d725279d8534567db3d1cee19f0a203`.

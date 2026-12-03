@@ -74,7 +74,7 @@ class RegressionHardeningV29597Tests(unittest.TestCase):
     def test_service_worker_precache_and_cache_lifecycle_invariants(self):
         version = self.manifest["version"]
         self.assertIn(f"const VERSION = '{version}';", self.sw)
-        self.assertIn("const UI_CACHE_REVISION = 'friendly-study-v16';", self.sw)
+        self.assertIn("const UI_CACHE_REVISION = 'friendly-study-v17';", self.sw)
         self.assertIn("const OLD_CACHE_PREFIX = 'toeic-vocab-github-only-v';", self.sw)
         self.assertIn("key.startsWith(OLD_CACHE_PREFIX) && key !== CACHE_NAME", self.sw)
 

@@ -1,3 +1,12 @@
+## Candidate UI accessibility hardening v2.95.97 — modal focus management (2026-12-03)
+
+- Reconciled Claude's N-01 finding against the current candidate: the historical single-query navigation defect is already fixed and covered by the navigation scroll-reset regression.
+- Fixed the remaining N-02 source-level gap for ordinary modals: initial focus, Tab / Shift+Tab containment, focus recovery, fallback focus, and restoration to the original opener.
+- Added a focusable dialog fallback in `index.html`; expanded `modal-dismissal-workflow.mjs` with keyboard-focus regression assertions.
+- Advanced the Service Worker UI cache revision from `friendly-study-v16` to `friendly-study-v17`; application/data release marker remains v2.95.97.
+- No vocabulary data, learner storage, IndexedDB v1, assessment content/scoring/Mock eligibility, backend, CSS typography or responsive layout changed.
+- Exact-HEAD GitHub Validate / Pages and real-browser / installed-PWA verification are pending for the resulting commit.
+
 ## Candidate QA follow-up v2.95.97 — exact-HEAD Validate evidence and IPA source triage (2026-12-03)
 
 - Verified candidate HEAD `07246ffd6d725279d8534567db3d1cee19f0a203` against GitHub Actions Validate run [46873970242](https://github.com/vuphuc1996/Toeic/actions/runs/46873970242): **176/176** job steps successful; full Python discovery **1,081 tests, OK**.

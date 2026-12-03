@@ -5,7 +5,8 @@
 - Release package: `TOEIC_Dictionary_v2.95.97_FullSource.zip`. **NOT GENERATED**; this is the registered package name only.
 - Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.97.md`.
 - Runtime version markers: `data/manifest.json`, `package.json`, `index.html`, `assets/js/app.js`, `assets/js/mock-engine.js` and `sw.js` identify v2.95.97.
-- Service Worker cache revision: `friendly-study-v16`; release-keyed app-shell, CSS and JS resources use `__release=2.95.97`.
+- Service Worker cache revision: `friendly-study-v17`; release-keyed app-shell, CSS and JS resources use `__release=2.95.97`.
+- Candidate UI accessibility hardening: modal initial focus, Tab / Shift+Tab containment, fallback focus and opener restoration; regression coverage in `modal-dismissal-workflow.mjs`. Application/data version remains v2.95.97.
 - Candidate tooling baseline HEAD: `23948fb578ac0ba6eb6bdbd10b0312fbdd238182` (starting parent checkpoint for this release; not the final v2.95.97 candidate tip).
 - Validated application source SHA: `9a469e8b35fe50aac8c23a41640fb7d2741cd095` (historical v2.95.87 only; GitHub Validate run `46348913430` and Pages run `46348913087`; not evidence for v2.95.97).
 - Vocabulary inventory increases **1,394 → 1,434** canonical headwords via **Batch 034** (40 source-verified verbs, adjectives, and adverbs).
