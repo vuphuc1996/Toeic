@@ -1,3 +1,9 @@
+## Candidate validation follow-up — cache revision regression guard repair (2026-12-03)
+
+- Validate run [47023820621](https://github.com/vuphuc1996/Toeic/actions/runs/47023820621) on `3d0090ce85489e3f69e65cc2fdac0a0894646d37` failed only at `test_pwa_readiness.py`: a stale literal expected SW cache revision v16 after the UI patch correctly advanced it to v17.
+- Updated the generic PWA readiness assertion to accept the `friendly-study-vN` revision format; the release-hardening test retains the exact v17 expectation.
+- No runtime behavior or cache key changed in this follow-up; Validate on the new candidate HEAD is pending. Protected `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`.
+
 ## Candidate UI accessibility hardening v2.95.97 — modal focus management (2026-12-03)
 
 - Candidate baseline before this batch: `12d2edb0a516def630b708d7f720f28b27fcaf87`; work is restricted to branch `candidate`.

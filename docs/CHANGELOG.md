@@ -1,3 +1,9 @@
+## Candidate validation follow-up — cache revision regression guard repair (2026-12-03)
+
+- First Validate run [47023820621](https://github.com/vuphuc1996/Toeic/actions/runs/47023820621) on `3d0090ce85489e3f69e65cc2fdac0a0894646d37` detected a stale assertion in `test_pwa_readiness.py`: it pinned `friendly-study-v16` after this UI-only batch advanced the cache to v17.
+- Replaced the stale literal with a format check for `friendly-study-vN`; the v2.95.97 regression-hardening suite still asserts the exact current revision v17.
+- Test maintenance only; runtime Service Worker revision remains `friendly-study-v17`, app/data release remains v2.95.97. Revalidation is pending on this follow-up commit.
+
 ## Candidate UI accessibility hardening v2.95.97 — modal focus management (2026-12-03)
 
 - Reconciled Claude's N-01 finding against the current candidate: the historical single-query navigation defect is already fixed and covered by the navigation scroll-reset regression.
