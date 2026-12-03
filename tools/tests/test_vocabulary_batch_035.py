@@ -27,6 +27,8 @@ class VocabularyBatch035Tests(unittest.TestCase):
         cls.ipa010_values = {row["id"]: row["new"] for row in ipa010["operations"]}
         ipa011 = read_json("patches/v2.95.98/batch-002-us-ipa-application.json")
         cls.ipa011_values = {row["id"]: row["new"] for row in ipa011["operations"]}
+        ipa012 = read_json("patches/v2.95.98/batch-003-us-ipa-application.json")
+        cls.ipa012_values = {row["id"]: row["new"] for row in ipa012["operations"]}
         cls.baseline = read_json("tools/baseline-ids.json")
         cls.categories = {x["id"] for x in read_json("data/categories.json")["categories"]}
         cls.canonical = {}
@@ -132,6 +134,11 @@ class VocabularyBatch035Tests(unittest.TestCase):
                             row["phonetic"] = {}
                     if row["id"] in self.ipa011_values:
                         self.assertEqual((row.get("phonetic") or {}).get("us"), self.ipa011_values[row["id"]])
+                        row.setdefault("phonetic", {}).pop("us", None)
+                        if not row["phonetic"]:
+                            row["phonetic"] = {}
+                    if row["id"] in self.ipa012_values:
+                        self.assertEqual((row.get("phonetic") or {}).get("us"), self.ipa012_values[row["id"]])
                         row.setdefault("phonetic", {}).pop("us", None)
                         if not row["phonetic"]:
                             row["phonetic"] = {}
