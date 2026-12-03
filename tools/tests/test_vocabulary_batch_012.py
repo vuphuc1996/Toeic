@@ -10,7 +10,8 @@ class VocabularyBatch012Tests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.batch = json.loads((ROOT / 'data/vocabulary/batch-012.json').read_text(encoding='utf-8'))
-        cls.current_batch = json.loads((ROOT / 'data/vocabulary/batch-034.json').read_text(encoding='utf-8'))
+        cls.current_batch = json.loads((ROOT / 'data/vocabulary/batch-035.json').read_text(encoding='utf-8'))
+        cls.predecessor_batch = json.loads((ROOT / 'data/vocabulary/batch-034.json').read_text(encoding='utf-8'))
         cls.manifest = json.loads((ROOT / 'data/manifest.json').read_text(encoding='utf-8'))
         cls.records = {}
         for entry in cls.manifest['letters']:
@@ -52,13 +53,15 @@ class VocabularyBatch012Tests(unittest.TestCase):
                 self.assertIn(row['id'], self.ledger_ids, row['word'])
 
     def test_release_delta_and_migration_profile_are_exact(self):
-        self.assertEqual(self.manifest['totalWords'], 1434)
-        self.assertEqual(self.manifest['previousReleaseTotalWords'], 1394)
+        self.assertEqual(self.manifest['totalWords'], 1441)
+        self.assertEqual(self.manifest['previousReleaseTotalWords'], 1434)
         self.assertEqual(self.manifest['releaseAdditionIds'], [row['id'] for row in self.current_batch['words']])
-        self.assertEqual(self.current_batch['batch'], '034')
+        self.assertEqual(self.current_batch['batch'], '035')
+        self.assertEqual(self.predecessor_batch['batch'], '034')
+        self.assertEqual(len(self.current_batch['words']), 7)
         profile = next(x for x in self.manifest['releaseRepairProfiles'] if x['previousTotalWords'] == 1100)
         self.assertEqual(profile['releaseAdditionIds'][:37], [row['id'] for row in self.batch['words']])
-        self.assertEqual(profile['releaseAdditionIds'][-40:], [row['id'] for row in self.current_batch['words']])
+        self.assertEqual(profile['releaseAdditionIds'][-40:], [row['id'] for row in self.predecessor_batch['words']])
         self.assertEqual(len(profile['releaseAdditionIds']), 334, 'legacy 1100-word snapshots restore historical additions through Batch 034')
 
 
