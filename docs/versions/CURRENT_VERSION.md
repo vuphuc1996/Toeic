@@ -6,7 +6,7 @@
 - Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.98.md`.
 - Runtime version markers: data/manifest.json, package.json, index.html, assets/js/app.js, assets/js/mock-engine.js and sw.js are synchronized to v2.95.98.
 - Service Worker cache revision: friendly-study-v19; cache-busted app-shell, CSS and JS resources use __release=2.95.98.
-- IPA-010 pre-application candidate HEAD: 6cc76e660680e1dc15a42862c475c0dbe115d7a3.
+- Candidate branch baseline HEAD: 6cc76e660680e1dc15a42862c475c0dbe115d7a3 (pre-IPA-010 application snapshot).
 - Validated application source SHA: PENDING — no exact-HEAD Validate run exists yet for v2.95.98.
 - Source Release Accepted: **PENDING** independent source review and exact-SHA release acceptance.
 - Candidate CI Verified: **PENDING** exact-HEAD GitHub Actions Validate result.
@@ -19,6 +19,7 @@
 
 - Canonical headwords: **1,441**, increased from **1,434** in v2.95.97 and 1,394 before the v2.95.97 expansion.
 - Batch 035 adds seven entries: accountability-n, debrief-v, follow-up-n, shortfall-n, turnaround-n, warehousing-n and workstation-n.
+- IPA-010 adds US pronunciation to five existing compound nouns: annual leave, air freight, background check, brand awareness and cash flow; only previously blank `phonetic.us` fields changed.
 - Batch 035 POS: 6 nouns + 1 verb; one verb-form record; 7/7 with Cambridge US pronunciation evidence, bilingual examples and at least three collocations.
 - CEFR editorial estimates for the seven additions: B1 +1, B2 +5, C1 +1. These are not official CEFR certifications.
 - Current CEFR inventory: A1 61; A2 246; B1 393; B2 577; C1 164 (total 1,441).
@@ -32,6 +33,7 @@
 - Listening inventory: 311 raw questions; 102 mock-approved; 196 reserve-pending independent review; 298 potentially available after all reserve approvals; 13 practice-only Part 4 items remain excluded from Mock.
 - Reading: 200 mock-approved questions; 87 Part 7 reserve questions; separate Part 5 review-only pool: 80 questions.
 - These counts retain existing eligibility rules. No Listening/Reading/Grammar question, choice ID, answer key, scoring formula, Mock eligibility flag or reserve status was changed in Batch 035 or IPA-010.
+- Batch 032 historical intake metadata remains `leftBlank=40`; annual leave and air freight were later filled by IPA-010, leaving 38/40 currently blank.
 
 ## Candidate change and verification record
 
