@@ -21,7 +21,7 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 - Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.98.md`.
 - Current release audit: [major release quality audit](reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.98.md).
 - Current change manifest: [change manifest v2.95.98](reports/CHANGE_MANIFEST_v2.95.98.md).
-- Current project progress: [v2.95.95 progress](reports/PROJECT_PROGRESS_v2.95.95.md) and [weighted index](reports/PROJECT_PROGRESS_INDEX_v2.95.95.md). Provisional weighted index **85.68%** is the last published calculation (v2.95.95); current headword inventory is **1,441 / 5,000 (28.82%)**.
+- Current project progress: [v2.95.98 snapshot](reports/PROJECT_PROGRESS_v2.95.98.md) and [weighted index](reports/PROJECT_PROGRESS_INDEX_v2.95.98.md) (**85.73% provisional**, selected build indicator only; not total-system completion). Current headword inventory is **1,441 / 5,000 (28.82%)**.
 - Exact-SHA GitHub Validate [run 47024691726](https://github.com/vuphuc1996/Toeic/actions/runs/47024691726) **PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; full Python unittest discovery **1,086 tests, OK** and **181/181** job steps succeeded.
 - The predecessor IPA-008 SHA `9199f4646c00d266f385cb910ed39ae4c946b03d` had a successful Pages run [46872074195](https://github.com/vuphuc1996/Toeic/actions/runs/46872074195); this is historical and does not verify the current HEAD.
 - Exact-SHA Pages build/deployment [run 47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437) **PASS** on the same application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; installed-PWA/offline verification remains **UNVERIFIED**.

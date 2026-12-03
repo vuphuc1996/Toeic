@@ -23,6 +23,8 @@ An offline-first, TOEIC-focused English vocabulary and practice PWA. The project
 
 ## Current candidate status
 
+- Current project progress: [v2.95.98 snapshot](docs/reports/PROJECT_PROGRESS_v2.95.98.md) and [weighted progress index](docs/reports/PROJECT_PROGRESS_INDEX_v2.95.98.md) (**85.73% provisional; not total-system completion**).
+
 Candidate release **v2.95.98 — Vocabulary Batch 035 (7 new Cambridge-source-verified TOEIC/business headwords)** on `candidate`.
 
 The v2.95.97 predecessor applied nine exact-headword Cambridge US pronunciations and Batch 034 added 40 non-noun headwords. Candidate v2.95.98 adds **7** further source-verified TOEIC/business headwords in **Batch 035** (accountability, debrief, follow-up, shortfall, turnaround, warehousing and workstation; six nouns and one verb). The canonical dictionary increases from **1,434** to **1,441** headwords.
@@ -44,7 +46,7 @@ The v2.95.97 predecessor applied nine exact-headword Cambridge US pronunciations
 | IPA-009 | **1** Cambridge US pronunciation applied to exact hyphenated `year-end-n`; backlog **169 → 168** |
 | Manifest integrity | **44** runtime JSON fingerprints; updated for all modified A–Z shards |
 | Service Worker | `friendly-study-v18`; shell and manifest version 2.95.98; prior modal focus accessibility hardening retained |
-| Weighted measurable curriculum-build index | **85.68%** provisional (last calculated for v2.95.95); headword coverage now **1,441 / 5,000 (28.82%)** |
+| Weighted measurable curriculum-build index | **85.73%** provisional (v2.95.98); headword coverage **1,441 / 5,000 (28.82%)** |
 | Candidate exact-SHA CI | **PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; [Validate run 47024691726](https://github.com/vuphuc1996/Toeic/actions/runs/47024691726), 1,086 Python tests and 181/181 successful job steps |
 | Candidate Pages build/deployment | **PENDING** for v2.95.98 exact HEAD; the last predecessor Pages run [47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437) passed on v2.95.97 only |
 | Last accepted IPA-008 source QA SHA | `9199f4646c00d266f385cb910ed39ae4c946b03d` (1,074 Python tests; exact-SHA Validate and Pages PASS) |
