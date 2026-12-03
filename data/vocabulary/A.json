@@ -5881,7 +5881,9 @@
     {
       "id": "annual-leave-n",
       "word": "annual leave",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˌæn.ju.əl ˈliːv/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -6019,7 +6021,9 @@
     {
       "id": "air-freight-n",
       "word": "air freight",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈer ˌfreɪt/"
+      },
       "senses": [
         {
           "pos": "n",

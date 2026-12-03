@@ -6676,7 +6676,9 @@
     {
       "id": "cash-flow-n",
       "word": "cash flow",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈkæʃ ˌfloʊ/"
+      },
       "senses": [
         {
           "pos": "n",

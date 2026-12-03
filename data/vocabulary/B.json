@@ -2012,7 +2012,9 @@
     {
       "id": "background-check-n",
       "word": "background check",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈbæk.ɡraʊnd ˌtʃek/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -2047,7 +2049,9 @@
     {
       "id": "brand-awareness-n",
       "word": "brand awareness",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˌbrænd əˈwer.nəs/"
+      },
       "senses": [
         {
           "pos": "n",
