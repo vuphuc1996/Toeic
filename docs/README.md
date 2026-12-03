@@ -3,7 +3,7 @@
 This documentation describes the current TOEIC-first GitHub Pages candidate. Source release acceptance, remote GitHub Actions CI, Pages deployment, installed-PWA behavior and physical-device acceptance are tracked as separate gates.
 
 - Current release: `2.95.97`.
-- Current candidate branch: `candidate`; Service Worker cache revision `friendly-study-v16`.
+- Current candidate branch: `candidate`; Service Worker cache revision `friendly-study-v17`; modal keyboard-focus hardening is included.
 - Current canonical inventory: **1,434** headwords; v2.95.97 applies 9 source-verified Cambridge US IPA values in pass **IPA-005** and adds **40** non-noun headwords in **Batch 034**.
 - Current US IPA inventory: **1,266 / 1,434 (88.28%)** populated; **168** blank.
 - Batch 031 application: [guarded US IPA application report](reports/US_IPA_BATCH_031_APPLICATION_v2.95.95.md); 14 values applied (+1 `asphyxiation-n` in IPA-004), 18 of the 33 Batch 031 records remain blank.
@@ -22,9 +22,9 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 - Current release audit: [major release quality audit](reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.97.md).
 - Current change manifest: [change manifest v2.95.97](reports/CHANGE_MANIFEST_v2.95.97.md).
 - Current project progress: [v2.95.95 progress](reports/PROJECT_PROGRESS_v2.95.95.md) and [weighted index](reports/PROJECT_PROGRESS_INDEX_v2.95.95.md). Provisional weighted index **85.68%**; current headword inventory is **1,434 / 5,000 (28.68%)**.
-- Exact-SHA GitHub Validate [run 46873970242](https://github.com/vuphuc1996/Toeic/actions/runs/46873970242) **PASS** on current candidate HEAD `07246ffd6d725279d8534567db3d1cee19f0a203`; full Python unittest discovery **1,081 tests, OK** and **176/176** job steps succeeded.
+- Exact-SHA GitHub Validate [run 47024691726](https://github.com/vuphuc1996/Toeic/actions/runs/47024691726) **PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; full Python unittest discovery **1,086 tests, OK** and **181/181** job steps succeeded.
 - The predecessor IPA-008 SHA `9199f4646c00d266f385cb910ed39ae4c946b03d` had a successful Pages run [46872074195](https://github.com/vuphuc1996/Toeic/actions/runs/46872074195); this is historical and does not verify the current HEAD.
-- Exact-HEAD Pages build/deployment remains **PENDING** for `07246ffd6d725279d8534567db3d1cee19f0a203`; installed-PWA/offline verification remains **UNVERIFIED**.
+- Exact-SHA Pages build/deployment [run 47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437) **PASS** on the same application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; installed-PWA/offline verification remains **UNVERIFIED**.
 - Missing-US-IPA classification is now audited by a read-only 26-shard tool and CI test: 145 compounds, 5 multi-POS, 4 competing variants and 14 policy-locked/specialized IDs, mutually exclusive; `forklift-n` occurs only in the last group.
 - Installed-PWA/offline and physical-device behavior: **UNVERIFIED**. FullSource package: **NOT GENERATED**. Production promotion to `main`: **NOT ACCEPTED**.
 - Protected production comparison baseline: `main` at `256ca21461e78a7685bed773ddd622a64050e33a`; candidate is not promoted.
@@ -43,4 +43,4 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 
 ## Acceptance boundary
 
-Source Release Accepted and Production Deployment Accepted are separate gates. Exact-HEAD candidate Validate is **PASS** on `07246ffd6d725279d8534567db3d1cee19f0a203` (run 46873970242; 1,081 Python tests); exact-HEAD Pages deployment remains **PENDING**. Installed-PWA/offline behavior and physical-device QA remain **UNVERIFIED**; FullSource package is not generated and production promotion to `main` is not accepted.
+Source Release Accepted and Production Deployment Accepted are separate gates. Candidate CI Verified and Pages Deployment Verified are **PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467` (Validate run 47024691726; 1,086 Python tests; Pages run 47024689437). Installed-PWA/offline behavior and physical-device QA remain **UNVERIFIED**; FullSource package is not generated and production promotion to `main` is not accepted.

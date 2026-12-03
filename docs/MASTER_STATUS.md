@@ -2,7 +2,7 @@
 
 - Validate run [47024366841](https://github.com/vuphuc1996/Toeic/actions/runs/47024366841) reached full discovery (1,086 tests) with one failure: `test_friendly_study_ui.py` still expected the old v16 cache marker.
 - Updated the third stale cache-marker assertion to a `friendly-study-vN` format check; `test_regression_hardening_v29597.py` continues to enforce exact v17.
-- The registered modal focus Node regression step and preceding individual test suites completed without a reported failure. Full-discovery revalidation on the next candidate HEAD is pending. `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`.
+- Revalidation completed on application/runtime SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`: Validate run 47024691726 PASS, 1,086 Python tests OK; Pages run 47024689437 PASS. `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`.
 
 ## Candidate validation follow-up — second stale cache guard (2026-12-03)
 
@@ -22,7 +22,7 @@
 - Fixed modal keyboard-focus behavior: initial focus, Tab / Shift+Tab containment, focus recovery, dialog fallback focus and safe opener restoration; added source-level Node regression coverage.
 - Claude N-01 is historical and already fixed in the candidate navigation path; the existing navigation regression remains the guard.
 - Service Worker UI cache revision: `friendly-study-v17`; application/data release: v2.95.97.
-- Exact-HEAD GitHub Validate / Pages results for the resulting commit: **PENDING**. Real-browser, screen-reader, installed-PWA/offline and physical-device checks: **UNVERIFIED**.
+- Exact-SHA GitHub Validate [run 47024691726](https://github.com/vuphuc1996/Toeic/actions/runs/47024691726) **PASS** on application/runtime SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467` (1,086 Python tests; 181/181 steps); Pages build/deployment [run 47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437) **PASS** on the same SHA. Real-browser, screen-reader, installed-PWA/offline and physical-device checks remain **UNVERIFIED**.
 - No canonical vocabulary, learner data, IndexedDB v1, assessment IDs/answer keys/scoring, Mock eligibility or production branch changes. Protected `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`.
 - Detailed change record: [UI accessibility fix report](reports/UI_ACCESSIBILITY_FIX_v2.95.97.md).
 

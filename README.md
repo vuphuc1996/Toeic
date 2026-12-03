@@ -43,12 +43,12 @@ Nine additional exact-headword Cambridge US pronunciation values have been appli
 | IPA-008 | **2** Cambridge US IPA values applied to `backorder-n` and `franchisor-n` via explicitly listed alternate spellings; backlog **171 → 169** |
 | IPA-009 | **1** Cambridge US pronunciation applied to exact hyphenated `year-end-n`; backlog **169 → 168** |
 | Manifest integrity | **44** runtime JSON fingerprints; updated for all modified A–Z shards |
-| Service Worker | `friendly-study-v16`; shell and manifest version 2.95.97 |
+| Service Worker | `friendly-study-v17`; shell and manifest version 2.95.97; modal focus accessibility hardening included |
 | Weighted measurable curriculum-build index | **85.68%** provisional (`1,434 / 3,000` minimum; `28.68%` of 5,000 target) |
-| Candidate exact-SHA CI | **PASS** on current HEAD `07246ffd6d725279d8534567db3d1cee19f0a203`; [Validate run 46873970242](https://github.com/vuphuc1996/Toeic/actions/runs/46873970242), 1,081 Python tests and 176/176 successful job steps |
-| Candidate Pages build/deployment | **PENDING** for current HEAD `07246ffd6d725279d8534567db3d1cee19f0a203`; predecessor SHA `9199f4646c00d266f385cb910ed39ae4c946b03d` passed [Pages run 46872074195](https://github.com/vuphuc1996/Toeic/actions/runs/46872074195) |
+| Candidate exact-SHA CI | **PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; [Validate run 47024691726](https://github.com/vuphuc1996/Toeic/actions/runs/47024691726), 1,086 Python tests and 181/181 successful job steps |
+| Candidate Pages build/deployment | **PASS** on the same application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; [Pages run 47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437) completed build and artifact upload |
 | Last accepted IPA-008 source QA SHA | `9199f4646c00d266f385cb910ed39ae4c946b03d` (1,074 Python tests; exact-SHA Validate and Pages PASS) |
-| Current IPA-009 source QA | **PENDING** exact-SHA Validate and Pages for the new candidate HEAD |
+| Current IPA-009 + modal accessibility QA | **CI + Pages PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; independent Claude review is the next gate |
 | Batch 034 editorial follow-up | **OPEN** — manual collocation review remains; no vocabulary content changed in the QA-only follow-up |
 | Installed-PWA/offline and physical devices | **UNVERIFIED** |
 | FullSource package | **NOT GENERATED** |
@@ -56,7 +56,7 @@ Nine additional exact-headword Cambridge US pronunciation values have been appli
 
 The remaining 168-record IPA backlog is based on canonical A–Z data, now reconciled into mutually exclusive groups (145 multi-word compounds, 5 multi-POS divergent terms, 4 competing-variant terms, and 14 policy-locked/specialized entries). `forklift-n` appears only in the policy-locked group. Ambiguous or unverified pronunciations remain blank; CMUdict candidates are not automatically converted or applied.
 
-The v2.95.97 current candidate HEAD has exact-SHA Validate evidence linked above; exact-HEAD Pages deployment remains pending. The older v2.95.87 source snapshot's Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095` remain historical predecessor results.
+The v2.95.97 application/runtime source snapshot `0665477cac1c5c9baaa1ab6c133317e3bd1c3467` has exact-SHA Validate and Pages evidence linked above. This docs-only status reconciliation follows that validated application snapshot without changing runtime code. The older v2.95.87 source snapshot's Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095` remain historical predecessor results.
 
 - Protected production comparison baseline: `main` at `256ca21461e78a7685bed773ddd622a64050e33a`; candidate is not promoted.
 

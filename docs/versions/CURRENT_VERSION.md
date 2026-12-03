@@ -8,7 +8,8 @@
 - Service Worker cache revision: `friendly-study-v17`; release-keyed app-shell, CSS and JS resources use `__release=2.95.97`.
 - Candidate UI accessibility hardening: modal initial focus, Tab / Shift+Tab containment, fallback focus and opener restoration; regression coverage in `modal-dismissal-workflow.mjs`. Application/data version remains v2.95.97.
 - Candidate tooling baseline HEAD: `23948fb578ac0ba6eb6bdbd10b0312fbdd238182` (starting parent checkpoint for this release; not the final v2.95.97 candidate tip).
-- Validated application source SHA: `9a469e8b35fe50aac8c23a41640fb7d2741cd095` (historical v2.95.87 only; GitHub Validate run `46348913430` and Pages run `46348913087`; not evidence for v2.95.97).
+- Validated application source SHA: `0665477cac1c5c9baaa1ab6c133317e3bd1c3467` (v2.95.97 modal focus hardening; exact-SHA Validate run `47024691726`, 1,086 Python tests, 181/181 steps PASS; Pages build/deployment run `47024689437` PASS on the same SHA).
+- Historical v2.95.87 application source SHA: `9a469e8b35fe50aac8c23a41640fb7d2741cd095`; Validate run `46348913430` and Pages run `46348913087` are historical only.
 - Vocabulary inventory increases **1,394 → 1,434** canonical headwords via **Batch 034** (40 source-verified verbs, adjectives, and adverbs).
 - IPA-005 guarded application: **9** exact-headword Cambridge US pronunciation values were applied to `phonetic.us` only (`boardroom-n`, `concessionaire-n`, `decontamination-n`, `drainage-n`, `drywall-n`, `gutter-n`, `handrail-n`, `mold-n`, `retrofitting-n`). Application ledger: `patches/v2.95.97/batch-001-us-ipa-application.json`.
 - IPA-006 guarded application: **1** exact-headword Cambridge US pronunciation value applied to `warehouseman-n` (`/ˈwer.haʊs.mən/`) from the exact Cambridge US pronunciation page; only `phonetic.us` changed. Ledger: `patches/v2.95.97/batch-003-us-ipa-application.json`.
@@ -34,15 +35,15 @@
 - The missing-US-IPA backlog is reconciled by a read-only audit and CI regression.
 
 - IPA-008 exact-SHA acceptance: **PASS** on `9199f4646c00d266f385cb910ed39ae4c946b03d`; Validate run 46872075099 (1,074 Python tests) and Pages run 46872074195 both succeeded.
-- IPA-009 exact-HEAD QA: GitHub Validate **PASS** on candidate HEAD `07246ffd6d725279d8534567db3d1cee19f0a203`; [run 46873970242](https://github.com/vuphuc1996/Toeic/actions/runs/46873970242), **1,081 Python tests OK**, 176/176 job steps successful. Exact-HEAD Pages deployment remains **PENDING**.
-- IPA-009 updated the Y-shard Git blob fingerprint in the 44-entry manifest; Service Worker cache revision is now `friendly-study-v16`.
-- Latest QA report: [Candidate QA acceptance and IPA source triage](../reports/CANDIDATE_QA_ACCEPTANCE_v2.95.97.md). Exact-HEAD Validate is **PASS**; Pages deployment remains **PENDING**. The previous Pages run 46872074195 is on predecessor SHA `9199f4646c00d266f385cb910ed39ae4c946b03d` and is not reused as current evidence.
+- Modal accessibility follow-up: application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467` passed exact-SHA Validate [run 47024691726](https://github.com/vuphuc1996/Toeic/actions/runs/47024691726) (**1,086 Python tests OK; 181/181 steps**) and Pages build/deployment [run 47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437). Both workflows report the same SHA.
+- IPA-009 updated the Y-shard Git blob fingerprint in the 44-entry manifest and advanced cache to v16; the subsequent modal accessibility update advanced Service Worker UI cache to `friendly-study-v17` without changing the application/data version.
+- Latest QA report: [Candidate QA acceptance and IPA source triage](../reports/CANDIDATE_QA_ACCEPTANCE_v2.95.97.md), with modal accessibility addendum [UI Accessibility Fix](../reports/UI_ACCESSIBILITY_FIX_v2.95.97.md). Exact application/runtime SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467` has Validate and Pages PASS evidence; earlier runs remain historical.
 
 ## Acceptance gates
 
-- Source Release Accepted: **PENDING** for the IPA-009 final candidate HEAD.
-- Candidate CI Verified: **PASS** — exact candidate HEAD `07246ffd6d725279d8534567db3d1cee19f0a203`; Validate run 46873970242; 1,081 Python tests; 176/176 job steps successful.
-- Pages Deployment Verified: **PENDING** for the IPA-009 final candidate HEAD.
+- Source Release Accepted: **PENDING** independent Claude review of the current candidate snapshot.
+- Candidate CI Verified: **PASS** — application/runtime SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; Validate run 47024691726; 1,086 Python tests; 181/181 job steps successful.
+- Pages Deployment Verified: **PASS** — exact same application/runtime SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; Pages build/deployment run 47024689437.
 - Installed-PWA / Offline Verified: **UNVERIFIED**.
 - FullSource Package Accepted: **PENDING**; package **NOT GENERATED**.
 - Production Deployment Accepted on `main`: **NOT ACCEPTED**.
