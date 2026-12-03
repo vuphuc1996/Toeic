@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "batch": "048",
   "release": "2.95.99",
-  "baseFileGitBlobSha1": "6dca50bc2415415cd9a9605e2138ff60632c0d22",
+  "baseFileGitBlobSha1": "e89b8249517bc48725005d5da947b40920adbe89",
   "count": 4,
   "sourceMethod": "Exact canonical headword and sense join. Copy bilingual meaning, English definition and POS from canonical sense index 0. Relation anchors inspected in canonical A–Z vocabulary. No new definition is authored.",
   "records": [

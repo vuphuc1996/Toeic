@@ -40,7 +40,7 @@ class RelatedGlossaryBatch048Tests(unittest.TestCase):
         self.assertEqual(self.ledger["batch"], "048")
         self.assertEqual(self.ledger["release"], "2.95.99")
         self.assertEqual(self.ledger["count"], 4)
-        self.assertEqual({x["term"].casefold() for x in self.patch["operations"]}, TERMS)
+        self.assertEqual({x["set"]["term"].casefold() for x in self.patch["operations"]}, TERMS)
         self.assertEqual({x["term"].casefold() for x in self.ledger["records"]}, TERMS)
         self.assertEqual(len(self.glossary["terms"]), 571)
         normalized = [x["term"].strip().casefold() for x in self.glossary["terms"]]

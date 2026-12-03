@@ -2,7 +2,7 @@
 
 - Branch: `candidate`
 - Base release: **v2.95.99**
-- Base related-terms Git blob: `6dca50bc2415415cd9a9605e2138ff60632c0d22`
+- Base related-terms Git blob: `e89b8249517bc48725005d5da947b40920adbe89`
 - New glossary entries: **4**
 - Existing vocabulary entries changed: **0**
 - Existing synonym/antonym arrays changed: **0**
