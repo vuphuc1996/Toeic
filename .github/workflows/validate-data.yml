@@ -121,6 +121,8 @@ jobs:
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_046.py' -v
       - name: Unit tests — related glossary batch 047 (52 remediated glossary entries)
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_047.py' -v
+      - name: Unit tests — related glossary batch 048 (exact canonical sense additions)
+        run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_048.py' -v
       - name: Unit tests — transparent project progress index
         run: python -m unittest discover -s tools/tests -p 'test_project_progress_index.py' -v
       - name: Unit tests — exact canonical glossary enrichment v2.95.35
