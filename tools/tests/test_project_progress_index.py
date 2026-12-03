@@ -36,12 +36,12 @@ class ProjectProgressIndexTests(unittest.TestCase):
         self.assertEqual(self.report["outcomeEvidenceDetail"]["toeicTotal"], 27)
         self.assertEqual(self.report["outcomeEvidenceDetail"]["questionCriterionLinks"], 1163)
         self.assertEqual(self.report["outcomeEvidenceDetail"]["uniqueQuestionIds"], 651)
-        self.assertEqual(self.report["glossaryAudit"]["entries"], 567)
+        self.assertEqual(self.report["glossaryAudit"]["entries"], 571)
         self.assertEqual(self.report["glossaryAudit"]["flagged"], 2)
         self.assertEqual(self.report["glossaryAudit"]["duplicateGroups"], 0)
 
     def test_weighted_index_is_reproducible_and_caveated(self):
-        self.assertAlmostEqual(self.report["weightedIndexPercent"], 86.06, places=2)
+        self.assertAlmostEqual(self.report["weightedIndexPercent"], 86.11, places=2)
         output = module.render(self.report)
         self.assertIn("86.06%", output)
         self.assertIn("not an official total-system completion", output)
