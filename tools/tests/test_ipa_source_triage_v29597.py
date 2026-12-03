@@ -51,7 +51,7 @@ class UsIpaSourceTriageV29597Tests(unittest.TestCase):
         self.assertFalse((row.get("phonetic") or {}).get("us", "").strip())
         self.assertIn("/ˈfɔːrk.lɪft/", self.forklift_review)
         self.assertIn("/ˈfɔrkˌlift/", self.forklift_review)
-        self.assertIn("No IPA was applied", self.forklift_review)
+        self.assertIn("No canonical data, identity", self.forklift_review)
         self.assertIn("Cambridge Academic Content Dictionary", self.forklift_review)
         backlog = (ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md").read_text(encoding="utf-8")
         self.assertIn("forklift-n", backlog)

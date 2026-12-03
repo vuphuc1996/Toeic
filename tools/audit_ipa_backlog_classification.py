@@ -10,7 +10,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_VERSION = "2.95.98"
 EXPECTED_TOTAL = 1441
-EXPECTED_MISSING = 168
+EXPECTED_MISSING = 163
 
 MULTI_POS_IDS = {
     "advocate-vn",
@@ -99,7 +99,7 @@ def classify_missing(records: dict[str, dict[str, Any]]) -> dict[str, Any]:
         raise ValueError("Missing-IPA categories do not cover the canonical blank inventory.")
 
     expected_sizes = {
-        "multi_word_compounds": 145,
+        "multi_word_compounds": 140,
         "multi_pos_divergent": 5,
         "competing_us_variants": 4,
         "policy_locked_specialized": 14,

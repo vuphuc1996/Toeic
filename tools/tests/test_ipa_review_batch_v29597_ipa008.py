@@ -49,8 +49,8 @@ class UsIpaReviewBatchV29597Ipa008Tests(unittest.TestCase):
             bool((row.get("phonetic") or {}).get("us", "").strip())
             for row in self.canonical.values()
         )
-        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1441, 1273, 168))
-        self.assertAlmostEqual(populated / len(self.canonical), 1273 / 1441, places=5)
+        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1441, 1278, 163))
+        self.assertAlmostEqual(populated / len(self.canonical), 1278 / 1441, places=5)
 
     def test_ledger_has_exact_unique_operations_sources_and_guards(self):
         self.assertEqual(self.ledger["batch"], "IPA-008")
