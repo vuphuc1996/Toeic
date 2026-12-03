@@ -57,6 +57,7 @@ class VocabularyBatch027Tests(unittest.TestCase):
         cls.batch_032 = json.loads((ROOT / "data/vocabulary/batch-032.json").read_text(encoding="utf-8"))
         cls.batch_033 = json.loads((ROOT / "data/vocabulary/batch-033.json").read_text(encoding="utf-8"))
         cls.batch_034 = json.loads((ROOT / "data/vocabulary/batch-034.json").read_text(encoding="utf-8"))
+        cls.batch_035 = json.loads((ROOT / "data/vocabulary/batch-035.json").read_text(encoding="utf-8"))
 
     def _build_v29573_snapshot(self):
         documents = copy.deepcopy(self.documents)
@@ -67,6 +68,7 @@ class VocabularyBatch027Tests(unittest.TestCase):
             | {row["id"] for row in self.batch_032["words"]}
             | {row["id"] for row in self.batch_033["words"]}
             | {row["id"] for row in self.batch_034["words"]}
+            | {row["id"] for row in self.batch_035["words"]}
         )
         for document in documents.values():
             document["words"] = [row for row in document["words"] if row["id"] not in later_ids]
@@ -104,8 +106,10 @@ class VocabularyBatch027Tests(unittest.TestCase):
         version = self.manifest["version"]
         for marker_rel in ("index.html", "assets/js/app.js", "sw.js", "docs/versions/CURRENT_VERSION.md"):
             self.assertIn(version, (ROOT / marker_rel).read_text(encoding="utf-8"), marker_rel)
-        self.assertEqual(self.manifest["totalWords"], 1434)
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1394)
+        self.assertEqual(self.manifest["totalWords"], 1441)
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1434)
+        self.assertEqual(len(self.batch_035["words"]), 7)
+        self.assertTrue(all(row.get("word_family") == [] for row in self.batch_035["words"]))
         self.assertEqual(self.patch["baseDataVersion"], "2.95.72")
         self.assertEqual(self.patch["targetDataVersion"], "2.95.73")
         self.assertEqual(self.patch["canonicalHeadwordCount"], 1181)
@@ -158,12 +162,15 @@ class VocabularyBatch027Tests(unittest.TestCase):
         batch_032_ids = {row["id"] for row in self.batch_032["words"]}
         batch_033_ids = {row["id"] for row in self.batch_033["words"]}
         batch_034_ids = {row["id"] for row in self.batch_034["words"]}
-        later_batch_ids = batch_032_ids | batch_033_ids | batch_034_ids
+        batch_035_ids = {row["id"] for row in self.batch_035["words"]}
+        later_batch_ids = batch_032_ids | batch_033_ids | batch_034_ids | batch_035_ids
         self.assertEqual(len(batch_032_ids), 40)
         self.assertEqual(len(batch_033_ids), 40)
         self.assertEqual(len(batch_034_ids), 40)
+        self.assertEqual(len(batch_035_ids), 7)
         self.assertTrue(batch_032_ids.isdisjoint(batch_033_ids))
         self.assertTrue(later_batch_ids and batch_034_ids.isdisjoint(batch_032_ids | batch_033_ids))
+        self.assertTrue(batch_035_ids.isdisjoint(batch_032_ids | batch_033_ids | batch_034_ids))
         historical_documents = [
             (path.name, {
                 **document,
