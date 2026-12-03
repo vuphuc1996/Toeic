@@ -38,10 +38,10 @@ class UsIpaReviewBatchV29597Tests(unittest.TestCase):
                 cls.canonical_letter[record["id"]] = entry["letter"]
 
     def test_manifest_lineage_and_inventory(self):
-        self.assertEqual(self.manifest["version"], "2.95.97")
-        self.assertEqual(self.manifest["totalWords"], 1434)
+        self.assertEqual(self.manifest["version"], "2.95.98")
+        self.assertEqual(self.manifest["totalWords"], 1441)
         populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in self.canonical.values())
-        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1434, 1266, 168))
+        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1441, 1273, 168))
         self.assertEqual(self.ledger["baseDataVersion"], "2.95.96")
         self.assertEqual(self.ledger["targetDataVersion"], "2.95.97")
         self.assertEqual(self.ledger["batch"], "IPA-005")

@@ -27,11 +27,11 @@ class UsIpaReviewBatchV29597Ipa009Tests(unittest.TestCase):
                 cls.canonical[record["id"]] = record
 
     def test_current_manifest_inventory_and_ipa_balance(self):
-        self.assertEqual(self.manifest["version"], "2.95.97")
-        self.assertEqual(self.manifest["totalWords"], 1434)
+        self.assertEqual(self.manifest["version"], "2.95.98")
+        self.assertEqual(self.manifest["totalWords"], 1441)
         populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in self.canonical.values())
-        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1434, 1266, 168))
-        self.assertAlmostEqual(populated / len(self.canonical), 1266 / 1434, places=5)
+        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1441, 1273, 168))
+        self.assertAlmostEqual(populated / len(self.canonical), 1273 / 1441, places=5)
 
     def test_ledger_has_one_guarded_source_verified_operation(self):
         self.assertEqual(self.ledger["batch"], "IPA-009")
