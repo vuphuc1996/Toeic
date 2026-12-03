@@ -43,7 +43,7 @@ class ProjectProgressIndexTests(unittest.TestCase):
     def test_weighted_index_is_reproducible_and_caveated(self):
         self.assertAlmostEqual(self.report["weightedIndexPercent"], 86.11, places=2)
         output = module.render(self.report)
-        self.assertIn("86.06%", output)
+        self.assertIn("86.11%", output)
         self.assertIn("not an official total-system completion", output)
         self.assertIn("Mock exam approval", output)
 
