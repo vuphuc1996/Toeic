@@ -203,7 +203,7 @@ function createWorker({ active = false, failRequired = false, failOptional = fal
 // Same-version UI cache revision bump invalidates stale v21 app-shell and forces __sync refresh.
 {
   const worker = createWorker({ active: true });
-  const priorSameVersionCache = `toeic-vocab-github-only-v${releaseVersion}-friendly-study-v21`;
+  const priorSameVersionCache = `toeic-vocab-github-only-v${releaseVersion}-friendly-study-v22`;
   const expectedNewCache = `toeic-vocab-github-only-v${releaseVersion}-${uiCacheRevision}`;
   worker.cacheStore.set(priorSameVersionCache, new Map([
     ['https://example.test/Toeic/assets/js/app.js?__release=' + releaseVersion, new Response('stale app.js')]

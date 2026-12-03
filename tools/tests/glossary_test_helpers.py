@@ -6,9 +6,20 @@ from pathlib import Path
 
 
 
+def restore_batch_048(glossary: dict, root: Path) -> dict:
+    """Remove Batch 048 additive entries before reconstructing historical glossary snapshots."""
+    restored = copy.deepcopy(glossary)
+    targets = {"conversion", "jeopardize", "prohibit", "purchasing"}
+    before = len(restored["terms"])
+    restored["terms"] = [row for row in restored["terms"] if row.get("term", "").casefold() not in targets]
+    if before - len(restored["terms"]) != 4:
+        raise AssertionError("Batch 048 reversal must remove exactly four distinct glossary rows")
+    return restored
+
+
 def restore_batch_047(glossary: dict, root: Path) -> dict:
     """Reverse Batch 047, restoring the Related Glossary to its v2.95.72 state."""
-    restored = copy.deepcopy(glossary)
+    restored = restore_batch_048(glossary, root)
     patch_path = root / 'patches-related-terms/v2.95.74/related-terms-047.json'
     patch = json.loads(patch_path.read_text(encoding='utf-8'))
     by_key = {row['term'].casefold(): row for row in restored['terms']}

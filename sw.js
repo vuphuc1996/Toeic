@@ -1,5 +1,5 @@
 const VERSION = '2.95.99';
-const UI_CACHE_REVISION = 'friendly-study-v22';
+const UI_CACHE_REVISION = 'friendly-study-v23';
 const CACHE_NAME = `toeic-vocab-github-only-v${VERSION}-${UI_CACHE_REVISION}`;
 const OLD_CACHE_PREFIX = 'toeic-vocab-github-only-v';
 
