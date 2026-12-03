@@ -16,7 +16,7 @@ def read_json(path: str):
 
 
 def git_blob_sha1(raw: bytes) -> str:
-    header = b"blob " + str(len(raw)).encode("ascii") + b"\\0"
+    header = b"blob " + str(len(raw)).encode("ascii") + b"\0"
     return hashlib.sha1(header + raw).hexdigest()
 
 
@@ -81,7 +81,7 @@ class RelatedGlossaryBatch048Tests(unittest.TestCase):
     def test_guarded_addition_reconstructs_exact_pre_batch_file(self):
         restored = copy.deepcopy(self.glossary)
         restored["terms"] = [row for row in restored["terms"] if row["term"].casefold() not in TERMS]
-        payload = (json.dumps(restored, ensure_ascii=False, indent=2) + "\\n").encode("utf-8")
+        payload = (json.dumps(restored, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
         self.assertEqual(git_blob_sha1(payload), self.patch["baseFileGitBlobSha1"])
 
     def test_live_candidate_audit_reconciles(self):
