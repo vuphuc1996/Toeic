@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-BATCH_PATH = ROOT / "data/vocabulary/batch-037-candidate.json"
+BATCH_PATH = ROOT / "staging/vocabulary/batch-037-candidate.json"
 
 
 def norm(value: str) -> str:
