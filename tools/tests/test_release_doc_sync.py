@@ -206,7 +206,7 @@ class ReleaseDocSyncTests(unittest.TestCase):
         self.assertIn("130** blank", change_manifest)
 
     def test_v29599_exact_head_ci_pages_and_review_queue_reconcile(self):
-        source_sha = "7907c65d5ebb7d9386bb991ffcc3cc47250b6fb8"
+        source_sha = "7907c65d5ebb7d90138c65f420aade6a5c7bb70a"
         validate_run = "47090996162"
         pages_run = "47090994647"
         acceptance = (ROOT / "docs/reports/CANDIDATE_QA_ACCEPTANCE_v2.95.99.md").read_text(encoding="utf-8")
