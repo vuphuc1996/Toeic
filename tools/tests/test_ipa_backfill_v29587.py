@@ -113,6 +113,8 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
         ipa_009_map = {row["id"]: row["new"] for row in ipa_009_patch["operations"]}
         ipa_010_patch = read_json("patches/v2.95.98/batch-001-us-ipa-application.json")
         ipa_010_map = {row["id"]: row["new"] for row in ipa_010_patch["operations"]}
+        ipa_011_patch = read_json("patches/v2.95.98/batch-002-us-ipa-application.json")
+        ipa_011_map = {row["id"]: row["new"] for row in ipa_011_patch["operations"]}
         self.assertEqual(ipa_009_map, {"year-end-n": "/ˌjɪr ˈend/"})
         self.assertEqual(ipa_008_map, {"backorder-n": "/ˈbæk ˌɔːr.dɚ/", "franchisor-n": "/ˈfræn.tʃaɪ.zɚ/"})
         for rid in excluded_ids:
@@ -136,6 +138,7 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
             *ipa_008_map.keys(),
             *ipa_009_map.keys(),
             *ipa_010_map.keys(),
+            *ipa_011_map.keys(),
         }
         for batch_rel, expected_count in (("data/vocabulary/batch-028.json", 40), ("data/vocabulary/batch-029.json", 60), ("data/vocabulary/batch-032.json", 40)):
             rows = read_json(batch_rel)["words"]
@@ -177,10 +180,10 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
         populated = sum(1 for row in self.records.values() if (row.get("phonetic") or {}).get("us", "").strip())
         missing = len(self.records) - populated
         self.assertEqual(len(self.records), 1441)
-        self.assertEqual(populated, 1278)
-        self.assertEqual(missing, 163)
+        self.assertEqual(populated, 1292)
+        self.assertEqual(missing, 149)
         ratio = populated / len(self.records)
-        self.assertAlmostEqual(ratio, 1278 / 1441, places=5)
+        self.assertAlmostEqual(ratio, 1292 / 1441, places=5)
 
     def test_pos_formatting_regression_and_table_escaping(self):
         from tools.report_us_ipa_backfill import format_pos  # type: ignore
