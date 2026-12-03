@@ -141,7 +141,7 @@ class IpaBacklogClassificationTests(unittest.TestCase):
         self.assertEqual(len(batch032_ids), 40)
         self.assertEqual(
             len(batch032_ids & set(groups["multi_word_compounds"])),
-            31,
+            28,
         )
         self.assertEqual(
             {rid for rid in batch032_ids if (self.records[rid].get("phonetic") or {}).get("us", "").strip()},
@@ -149,6 +149,7 @@ class IpaBacklogClassificationTests(unittest.TestCase):
                 "annual-leave-n", "air-freight-n",
                 "expense-account-n", "maternity-leave-n", "pay-raise-n",
                 "power-outage-n", "sick-leave-n", "work-permit-n",
+                "employment-agency-n", "job-description-n", "loading-bay-n",
             },
         )
         self.assertEqual(

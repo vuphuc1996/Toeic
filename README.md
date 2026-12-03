@@ -37,7 +37,7 @@ The v2.95.97 predecessor applied nine exact-headword Cambridge US pronunciations
 | US IPA coverage | **1,298 / 1,441 (90.08%)**; **143** blank; see [backlog summary](docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md) |
 | Batch 031 IPA remediation | **14** guarded values applied (+1 `asphyxiation-n` in IPA-004); 18 Batch 031 entries remain blank |
 | IPA-004 & IPA-005 review | **18** total guarded US IPA values applied across IPA-004 (9) and IPA-005 (9) from exact Cambridge headword pages |
-| Batch 032 | **32/40** remain blank after eight exact-headword applications in IPA-010/011 |
+| Batch 032 | **29/40** remain blank after eleven exact-headword applications across IPA-010/011/012 |
 | Batch 033 & Batch 034 | **40/40** (Batch 033) and **40/40** (Batch 034) have US IPA |
 | Batch 034 editorial QA | **40/40** reviewed; **6** collocation/example corrections applied with guarded ledger |
 | IPA-006 | **1** exact-headword Cambridge US IPA applied (`warehouseman-n`); backlog **173 → 172** |
