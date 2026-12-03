@@ -1,3 +1,9 @@
+## Candidate validation follow-up — friendly UI cache guard repair (2026-12-03)
+
+- Validate run [47024366841](https://github.com/vuphuc1996/Toeic/actions/runs/47024366841) completed 1,086-test discovery and reported one remaining stale literal: `test_friendly_study_ui.py` expected the old `friendly-study-v16` token.
+- Replaced the literal with a revision-format assertion. The exact active revision remains guarded as `friendly-study-v17` by `test_regression_hardening_v29597.py`.
+- The modal test workflow step and other individually registered tests had passed; full-discovery revalidation is pending on this follow-up candidate commit.
+
 ## Candidate validation follow-up — second stale cache guard (2026-12-03)
 
 - Validate run [47024112416](https://github.com/vuphuc1996/Toeic/actions/runs/47024112416) on `8322253241d32e6aa68dbe3d920149ad694df012` passed PWA readiness after the prior assertion repair, then found a second v16 literal in `test_release_shell_coherence.py`.

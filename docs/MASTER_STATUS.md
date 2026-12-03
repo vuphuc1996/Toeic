@@ -1,3 +1,9 @@
+## Candidate validation follow-up — friendly UI cache guard repair (2026-12-03)
+
+- Validate run [47024366841](https://github.com/vuphuc1996/Toeic/actions/runs/47024366841) reached full discovery (1,086 tests) with one failure: `test_friendly_study_ui.py` still expected the old v16 cache marker.
+- Updated the third stale cache-marker assertion to a `friendly-study-vN` format check; `test_regression_hardening_v29597.py` continues to enforce exact v17.
+- The registered modal focus Node regression step and preceding individual test suites completed without a reported failure. Full-discovery revalidation on the next candidate HEAD is pending. `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`.
+
 ## Candidate validation follow-up — second stale cache guard (2026-12-03)
 
 - Validate run [47024112416](https://github.com/vuphuc1996/Toeic/actions/runs/47024112416) on `8322253241d32e6aa68dbe3d920149ad694df012` passed PWA readiness, then failed at release-shell coherence because its generic test still pinned cache v16.
