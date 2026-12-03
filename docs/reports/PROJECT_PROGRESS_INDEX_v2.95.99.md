@@ -1,14 +1,14 @@
 # Project Progress Dashboard — TOEIC Dictionary v2.95.99
 
-**Weighted measurable curriculum-build index: 86.06%**
+**Weighted measurable curriculum-build index: 86.11%**
 
 Model: `toeic-dictionary-measurable-build-index-v1` · Status: `provisional-transparent-model-not-an-official-acceptance-score` · Total weight: 100
 
 | Workstream | Numerator / denominator | Coverage | Weight | Contribution | Interpretation |
 |---|---:|---:|---:|---:|---|
 | Vocabulary headwords vs 3,000 minimum | 1,491/3,000 | **49.7%** | 20% | 9.94 pts | Inventory coverage only; editorial quality separate. |
-| Related glossary exact-join coverage | 556/804 | **69.2%** | 10% | 6.92 pts | Exact case-insensitive relation-target join; no sense-quality claim. |
-| Related glossary records without automated flags | 565/567 | **99.7%** | 10% | 9.96 pts | Automated screening only; not independent editorial approval. |
+| Related glossary exact-join coverage | 560/804 | **69.7%** | 10% | 6.97 pts | Exact case-insensitive relation-target join; no sense-quality claim. |
+| Related glossary records without automated flags | 569/571 | **99.6%** | 10% | 9.96 pts | Automated screening only; not independent editorial approval. |
 | Guided pathway stage presence | 6/6 | **100.0%** | 15% | 15.00 pts | Stage presence, not full-stage or lesson completion. |
 | Canonical objective-resource mapping | 382/382 | **100.0%** | 10% | 10.00 pts | Stable resource-ID mapping only; not mastery. |
 | Outcome criteria with evidence instrumentation | 32/33 | **97.0%** | 25% | 24.24 pts | Evidence collection path; not learner attainment. |
@@ -23,7 +23,7 @@ Model: `toeic-dictionary-measurable-build-index-v1` · Status: `provisional-tran
 
 ## Related Glossary quality audit
 
-- 565/567 records without automated flags (99.6%).
+- 569/571 records without automated flags (99.6%).
 - 2 records remain flagged; priority: {'high': 0, 'medium': 0, 'low': 2}; duplicate normalized groups: 0.
 - Issue counts: `{"short-definition-review": 2}`.
 - No automated flag is treated as independent editorial approval.

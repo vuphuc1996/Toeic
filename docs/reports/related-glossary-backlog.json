@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "glossaryCount": 567,
-  "uniqueUnglossedTerms": 248,
-  "uncoveredReferenceCount": 249,
+  "glossaryCount": 571,
+  "uniqueUnglossedTerms": 244,
+  "uncoveredReferenceCount": 245,
   "terms": [
     {
       "term": "disorganize",
@@ -73,16 +73,6 @@
       "sourceHeadwordCount": 1,
       "sourceHeadwords": [
         "retention"
-      ]
-    },
-    {
-      "term": "conversion",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "transition"
       ]
     },
     {
@@ -1176,16 +1166,6 @@
       ]
     },
     {
-      "term": "purchasing",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "procurement"
-      ]
-    },
-    {
       "term": "qualified",
       "references": 1,
       "synonymReferences": 1,
@@ -2076,16 +2056,6 @@
       ]
     },
     {
-      "term": "jeopardize",
-      "references": 1,
-      "synonymReferences": 0,
-      "antonymReferences": 1,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "ensure"
-      ]
-    },
-    {
       "term": "local",
       "references": 1,
       "synonymReferences": 0,
@@ -2183,16 +2153,6 @@
       "sourceHeadwordCount": 1,
       "sourceHeadwords": [
         "duty"
-      ]
-    },
-    {
-      "term": "prohibit",
-      "references": 1,
-      "synonymReferences": 0,
-      "antonymReferences": 1,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "permit"
       ]
     },
     {

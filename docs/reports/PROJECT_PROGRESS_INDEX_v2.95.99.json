@@ -3,7 +3,7 @@
   "sourceVersion": "2.95.99",
   "modelId": "toeic-dictionary-measurable-build-index-v1",
   "status": "provisional-transparent-model-not-an-official-acceptance-score",
-  "weightedIndexPercent": 86.06,
+  "weightedIndexPercent": 86.11,
   "totalWeight": 100,
   "metrics": [
     {
@@ -17,17 +17,17 @@
     },
     {
       "name": "Related glossary exact-join coverage",
-      "numerator": 556,
+      "numerator": 560,
       "denominator": 804,
-      "percent": 69.15,
+      "percent": 69.65,
       "weight": 10,
-      "contributionPoints": 6.92,
+      "contributionPoints": 6.97,
       "interpretation": "Exact case-insensitive relation-target join; no sense-quality claim."
     },
     {
       "name": "Related glossary records without automated flags",
-      "numerator": 565,
-      "denominator": 567,
+      "numerator": 569,
+      "denominator": 571,
       "percent": 99.65,
       "weight": 10,
       "contributionPoints": 9.96,
@@ -37,18 +37,18 @@
       "name": "Guided pathway stage presence",
       "numerator": 6,
       "denominator": 6,
-      "percent": 100.0,
+      "percent": 100,
       "weight": 15,
-      "contributionPoints": 15.0,
+      "contributionPoints": 15,
       "interpretation": "Stage presence, not full-stage or lesson completion."
     },
     {
       "name": "Canonical objective-resource mapping",
       "numerator": 382,
       "denominator": 382,
-      "percent": 100.0,
+      "percent": 100,
       "weight": 10,
-      "contributionPoints": 10.0,
+      "contributionPoints": 10,
       "interpretation": "Stable resource-ID mapping only; not mastery."
     },
     {
@@ -64,9 +64,9 @@
       "name": "Foundation core content coverage (3 equally weighted banks)",
       "numerator": 10000,
       "denominator": 10000,
-      "percent": 100.0,
+      "percent": 100,
       "weight": 10,
-      "contributionPoints": 10.0,
+      "contributionPoints": 10,
       "interpretation": "Reading passages, core Listening scripts and A–Z records; within existing Foundation scope only."
     }
   ],
@@ -82,9 +82,9 @@
     ]
   },
   "glossaryAudit": {
-    "entries": 567,
+    "entries": 571,
     "flagged": 2,
-    "unflagged": 565,
+    "unflagged": 569,
     "priorityCounts": {
       "high": 0,
       "medium": 0,

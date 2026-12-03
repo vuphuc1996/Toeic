@@ -1,8 +1,8 @@
 # Related-term Glossary Backlog
 
-- Glossary entries: **567**
-- Unglossed unique terms: **248**
-- Unglossed references: **249**
+- Glossary entries: **571**
+- Unglossed unique terms: **244**
+- Unglossed references: **245**
 - Queue priority: number of references, distinct source headwords, synonym references, then term.
 - Each row includes source headwords for editorial context; this is a review queue, not an automatic glossary import.
 
@@ -17,7 +17,6 @@
 | consolidation | 1 | 1 | 1 | 0 | merger |
 | contain | 1 | 1 | 1 | 0 | include |
 | continuity | 1 | 1 | 1 | 0 | retention |
-| conversion | 1 | 1 | 1 | 0 | transition |
 | customs duty | 1 | 1 | 1 | 0 | tariff |
 | defeat | 1 | 1 | 1 | 0 | failure |
 | description | 1 | 1 | 1 | 0 | specification |
@@ -127,7 +126,6 @@
 | prospective | 1 | 1 | 1 | 0 | potential |
 | protect | 1 | 1 | 1 | 0 | preserve |
 | publish | 1 | 1 | 1 | 0 | release |
-| purchasing | 1 | 1 | 1 | 0 | procurement |
 | qualified | 1 | 1 | 1 | 0 | professional |
 | questioning | 1 | 1 | 1 | 0 | interview |
 | raise | 1 | 1 | 1 | 0 | escalate |
@@ -217,7 +215,6 @@
 | invalid | 1 | 1 | 0 | 1 | valid |
 | irregular | 1 | 1 | 0 | 1 | regular |
 | irresponsibility | 1 | 1 | 0 | 1 | responsibility |
-| jeopardize | 1 | 1 | 0 | 1 | ensure |
 | local | 1 | 1 | 0 | 1 | worldwide |
 | lose | 1 | 1 | 0 | 1 | locate |
 | management | 1 | 1 | 0 | 1 | staff |
@@ -228,7 +225,6 @@
 | nontechnical | 1 | 1 | 0 | 1 | technical |
 | outside | 1 | 1 | 0 | 1 | within |
 | privilege | 1 | 1 | 0 | 1 | duty |
-| prohibit | 1 | 1 | 0 | 1 | permit |
 | prohibition | 1 | 1 | 0 | 1 | license |
 | rare | 1 | 1 | 0 | 1 | frequent |
 | rejection | 1 | 1 | 0 | 1 | proposal |

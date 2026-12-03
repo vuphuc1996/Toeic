@@ -5969,6 +5969,46 @@
       "source": "canonical-vocabulary-senses",
       "sourceHeadword": "yearly",
       "sourceRelease": "2.95.24"
+    },
+    {
+      "term": "conversion",
+      "meaning_vi": "sự chuyển đổi",
+      "definition_en": "the act of changing something from one form, currency, unit, or system into another",
+      "pos": "n",
+      "source": "canonical-vocabulary-senses",
+      "sourceHeadword": "conversion",
+      "sourceRelease": "2.95.99",
+      "sourceSenseIndex": 0
+    },
+    {
+      "term": "jeopardize",
+      "meaning_vi": "gây nguy hại; đe dọa đến",
+      "definition_en": "to put an agreement, project, or reputation at risk of harm or failure",
+      "pos": "v",
+      "source": "canonical-vocabulary-senses",
+      "sourceHeadword": "jeopardize",
+      "sourceRelease": "2.95.99",
+      "sourceSenseIndex": 0
+    },
+    {
+      "term": "prohibit",
+      "meaning_vi": "nghiêm cấm; cấm",
+      "definition_en": "to officially forbid an action or item by law, policy, or rule",
+      "pos": "v",
+      "source": "canonical-vocabulary-senses",
+      "sourceHeadword": "prohibit",
+      "sourceRelease": "2.95.99",
+      "sourceSenseIndex": 0
+    },
+    {
+      "term": "purchasing",
+      "meaning_vi": "việc mua hàng",
+      "definition_en": "the organized business activity of buying supplies, services, or goods for a company",
+      "pos": "n",
+      "source": "canonical-vocabulary-senses",
+      "sourceHeadword": "purchasing",
+      "sourceRelease": "2.95.99",
+      "sourceSenseIndex": 0
     }
   ]
 }
