@@ -1,11 +1,11 @@
-# TOEIC Dictionary v2.95.97 — Project Documentation
+# TOEIC Dictionary v2.95.98 — Project Documentation
 
 This documentation describes the current TOEIC-first GitHub Pages candidate. Source release acceptance, remote GitHub Actions CI, Pages deployment, installed-PWA behavior and physical-device acceptance are tracked as separate gates.
 
-- Current release: `2.95.97`.
-- Current candidate branch: `candidate`; Service Worker cache revision `friendly-study-v17`; modal keyboard-focus hardening is included.
-- Current canonical inventory: **1,434** headwords; v2.95.97 applies 9 source-verified Cambridge US IPA values in pass **IPA-005** and adds **40** non-noun headwords in **Batch 034**.
-- Current US IPA inventory: **1,266 / 1,434 (88.28%)** populated; **168** blank.
+- Current release: `2.95.98`.
+- Current candidate branch: `candidate`; Service Worker cache revision `friendly-study-v18`; modal keyboard-focus hardening is retained.
+- Current canonical inventory: **1,441** headwords; v2.95.98 adds **7** source-verified TOEIC/business entries in **Batch 035** (six nouns and one verb) after the 1,434-headword v2.95.97 baseline.
+- Current US IPA inventory: **1,273 / 1,441 (88.34%)** populated; **168** blank.
 - Batch 031 application: [guarded US IPA application report](reports/US_IPA_BATCH_031_APPLICATION_v2.95.95.md); 14 values applied (+1 `asphyxiation-n` in IPA-004), 18 of the 33 Batch 031 records remain blank.
 - Current remaining backlog: [168-record missing-US-IPA summary](reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md), with A–Z, CEFR, and human-review breakdowns.
 - IPA-005 review and application: `reports/US_IPA_REVIEW_BATCH_005_v2.95.97.md`; ledger: `../patches/v2.95.97/batch-001-us-ipa-application.json`.
@@ -18,26 +18,27 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 - Batch 033 evidence ledger: [source-evidence integration audit](reports/VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md); 40/40 US IPA populated and no new relations.
 - Batch 034 evidence ledger: [Batch 034 source-evidence verification](reports/VOCABULARY_BATCH_034_SOURCE_VERIFICATION_v2.95.97.md); 40/40 non-noun headwords with US IPA populated and no new relations.
 - Batch 034 editorial QA follow-up: [40-record editorial review and six guarded corrections](reports/VOCABULARY_BATCH_034_EDITORIAL_QA_v2.95.97.md); ledger `../patches/v2.95.97/batch-002-vocabulary-editorial-corrections.json`.
+- Batch 035 source verification: [seven Cambridge-source-backed TOEIC/business headwords](reports/VOCABULARY_BATCH_035_SOURCE_VERIFICATION_v2.95.98.md); all 7/7 have US IPA, POS, bilingual example and at least three collocations.
 - Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.98.md`.
 - Current release audit: [major release quality audit](reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.98.md).
 - Current change manifest: [change manifest v2.95.98](reports/CHANGE_MANIFEST_v2.95.98.md).
 - Current project progress: [v2.95.98 snapshot](reports/PROJECT_PROGRESS_v2.95.98.md) and [weighted index](reports/PROJECT_PROGRESS_INDEX_v2.95.98.md) (**85.73% provisional**, selected build indicator only; not total-system completion). Current headword inventory is **1,441 / 5,000 (28.82%)**.
-- Exact-SHA GitHub Validate [run 47024691726](https://github.com/vuphuc1996/Toeic/actions/runs/47024691726) **PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; full Python unittest discovery **1,086 tests, OK** and **181/181** job steps succeeded.
+- Predecessor v2.95.97 exact-SHA Validate [run 47024691726](https://github.com/vuphuc1996/Toeic/actions/runs/47024691726) **PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; this result does not validate v2.95.98.
 - The predecessor IPA-008 SHA `9199f4646c00d266f385cb910ed39ae4c946b03d` had a successful Pages run [46872074195](https://github.com/vuphuc1996/Toeic/actions/runs/46872074195); this is historical and does not verify the current HEAD.
-- Exact-SHA Pages build/deployment [run 47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437) **PASS** on the same application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; installed-PWA/offline verification remains **UNVERIFIED**.
+- Predecessor v2.95.97 Pages build/deployment [run 47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437) **PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; this result does not validate v2.95.98.
 - Missing-US-IPA classification is now audited by a read-only 26-shard tool and CI test: 145 compounds, 5 multi-POS, 4 competing variants and 14 policy-locked/specialized IDs, mutually exclusive; `forklift-n` occurs only in the last group.
 - Installed-PWA/offline and physical-device behavior: **UNVERIFIED**. FullSource package: **NOT GENERATED**. Production promotion to `main`: **NOT ACCEPTED**.
 - Historical IPA-009 checkpoint (superseded): source SHA `07246ffd6d725279d8534567db3d1cee19f0a203`; Validate run `46873970242`; Pages status at that checkpoint was **PENDING**. The current application/runtime source has subsequently passed both Validate and Pages on `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`.
 
 - Protected production comparison baseline: `main` at `256ca21461e78a7685bed773ddd622a64050e33a`; candidate is not promoted.
-- Historical v2.95.87 Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) were executed on historical SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`; they do not verify v2.95.97.
+- Historical v2.95.87 Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) were executed on historical SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`; they do not verify v2.95.98.
 - Latest exact-HEAD QA evidence and IPA source triage: [Candidate QA acceptance v2.95.98](reports/CANDIDATE_QA_ACCEPTANCE_v2.95.98.md).
 - Master status: `MASTER_STATUS.md`; current version ledger: `versions/CURRENT_VERSION.md`; changelog: `CHANGELOG.md`.
 
 ## Content and learner-data boundaries
 
 - Existing canonical vocabulary IDs/headwords/relationships are preserved. Source-verified pronunciation updates are recorded in separate guarded IPA-004 through IPA-009 application ledgers and only target previously blank `phonetic.us` fields; each pass has an exact-ID/headword/POS/CEFR precondition.
-- Batch 032 remains 40/40 blank; Batch 033 remains 40/40 populated; Batch 034 is 40/40 populated; 18 remaining blank records from Batch 031 remain in the missing queue.
+- Batch 032 remains 40/40 blank; Batch 033 remains 40/40 populated; Batch 034 is 40/40 populated; Batch 035 adds 7/7 source-backed records with US IPA; 18 remaining blank records from Batch 031 remain in the missing queue.
 - Guided Learning Pathway stages B1, B2 and C1 load alongside the Foundation stages (6/6 stage presence).
 - Listening reserve (196), Reading Part 7 reserve (87), Separate Part 5 review-only (80) and Part 4 practice-only (13) remain excluded from Mock.
 - Learner IndexedDB v1 schema and local records remain unchanged; no migration is introduced.
@@ -45,4 +46,4 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 
 ## Acceptance boundary
 
-Source Release Accepted and Production Deployment Accepted are separate gates. Candidate CI Verified and Pages Deployment Verified are **PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467` (Validate run 47024691726; 1,086 Python tests; Pages run 47024689437). Installed-PWA/offline behavior and physical-device QA remain **UNVERIFIED**; FullSource package is not generated and production promotion to `main` is not accepted.
+Source Release Accepted and Production Deployment Accepted are separate gates. Candidate CI Verified and Pages Deployment Verified were **PASS** for predecessor v2.95.97 on source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467` (Validate run 47024691726; Pages run 47024689437). For v2.95.98, exact-HEAD Validate and Pages remain **PENDING** until the current candidate workflow finishes. Installed-PWA/offline behavior and physical-device QA remain **UNVERIFIED**; FullSource package is not generated and production promotion to `main` is not accepted.
