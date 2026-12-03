@@ -20,6 +20,23 @@ class RelatedGlossaryCandidateAuditTests(unittest.TestCase):
  def test_definition_categories_reconcile(self):
   d=MODULE.collect(); c=d['definition_category_counts']
   self.assertEqual(sum(c.values()),d['glossary_count']); self.assertEqual(c['missing'],0); self.assertEqual(c['placeholder'],0); self.assertEqual(c['present'],567)
+ def test_current_snapshot_reconciles_with_live_metrics(self):
+  d=MODULE.collect()
+  report=(ROOT/'docs/reports/RELATED_GLOSSARY_CANDIDATE_AUDIT_CURRENT.md').read_text(encoding='utf-8')
+  expected={
+   'snapshot':'v2.95.99',
+   'vocabulary':f"Vocabulary headwords: **{d['vocabulary_count']:,}**",
+   'glossary':f"Glossary entries: **{d['glossary_count']:,}**",
+   'references':f"Referenced unique related terms: **{d['referenced_distinct']:,}**",
+   'covered':f"Covered by exact case-insensitive glossary join: **{d['covered']:,}**",
+   'missing':f"Missing unique terms: **{d['missing_distinct']:,}** (**{d['missing_occurrences']:,}** relation references)",
+   'canonical':f"Missing terms with an exact canonical headword available for sense review: **{d['canonical_candidates']}**",
+  }
+  self.assertIn(expected['snapshot'],report)
+  for key,value in expected.items():
+   if key!='snapshot':
+    with self.subTest(metric=key): self.assertIn(value,report)
+
  def test_audit_is_read_only_and_deterministic(self):
   a=MODULE.collect(); b=MODULE.collect(); self.assertEqual(a,b); report=MODULE.render(a)
   self.assertIn('Audit-only',report); self.assertIn('Review tier',report); self.assertIn('Definition audit',report)

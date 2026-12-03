@@ -1,122 +1,28 @@
-# Related Glossary Candidate Audit (read-only)
+# Related Glossary Candidate Audit — v2.95.99 (read-only)
 
-- Vocabulary headwords: **1141**
-- Glossary entries: **562**
-- Referenced terms: **804**
-- Covered: **551**
-- Missing unique terms: **253** (254 occurrences)
-- Missing terms with canonical headword: **0**
-- Definition audit: **339 present / 150 missing / 73 placeholder**
+- Snapshot source: `data/manifest.json` version **2.95.99**
+- Vocabulary headwords: **1,491**
+- Glossary entries: **567**
+- Referenced unique related terms: **804**
+- Covered by exact case-insensitive glossary join: **556**
+- Missing unique terms: **248** (**249** relation references)
+- Missing terms with an exact canonical headword available for sense review: **4**
+- Definition audit: **567 present / 0 missing / 0 placeholder**
+- Duplicate normalized glossary groups: **0** (see quality audit)
 
-## Missing candidate review tiers
+## Review interpretation
 
-| Term | References | Review tier | Canonical senses |
-|---|---:|---|---:|
-| disorganize | 2 | no-canonical-headword | 0 |
-| abandonment | 1 | no-canonical-headword | 0 |
-| ask for | 1 | no-canonical-headword | 0 |
-| careless | 1 | no-canonical-headword | 0 |
-| certainty | 1 | no-canonical-headword | 0 |
-| change | 1 | no-canonical-headword | 0 |
-| comments | 1 | no-canonical-headword | 0 |
-| communicate with | 1 | no-canonical-headword | 0 |
-| compete | 1 | no-canonical-headword | 0 |
-| compliment | 1 | no-canonical-headword | 0 |
-| conformity | 1 | no-canonical-headword | 0 |
-| connection | 1 | no-canonical-headword | 0 |
-| conserve | 1 | no-canonical-headword | 0 |
-| consideration | 1 | no-canonical-headword | 0 |
-| consistent | 1 | no-canonical-headword | 0 |
-| consolidation | 1 | no-canonical-headword | 0 |
-| contain | 1 | no-canonical-headword | 0 |
-| continuity | 1 | no-canonical-headword | 0 |
-| conversion | 1 | no-canonical-headword | 0 |
-| customs duty | 1 | no-canonical-headword | 0 |
-| debit | 1 | no-canonical-headword | 0 |
-| defeat | 1 | no-canonical-headword | 0 |
-| demote | 1 | no-canonical-headword | 0 |
-| description | 1 | no-canonical-headword | 0 |
-| destroy | 1 | no-canonical-headword | 0 |
-| destruction | 1 | no-canonical-headword | 0 |
-| details | 1 | no-canonical-headword | 0 |
-| disagree | 1 | no-canonical-headword | 0 |
-| disappoint | 1 | no-canonical-headword | 0 |
-| discussion | 1 | no-canonical-headword | 0 |
-| disservice | 1 | no-canonical-headword | 0 |
-| distant | 1 | no-canonical-headword | 0 |
-| downgrade | 1 | no-canonical-headword | 0 |
-| driver | 1 | no-canonical-headword | 0 |
-| earning capacity | 1 | no-canonical-headword | 0 |
-| employees | 1 | no-canonical-headword | 0 |
-| endure | 1 | no-canonical-headword | 0 |
-| engineer | 1 | no-canonical-headword | 0 |
-| entry-level | 1 | no-canonical-headword | 0 |
-| example | 1 | no-canonical-headword | 0 |
-| exclude | 1 | no-canonical-headword | 0 |
-| execution | 1 | no-canonical-headword | 0 |
-| existing | 1 | no-canonical-headword | 0 |
-| expand | 1 | no-canonical-headword | 0 |
-| expected | 1 | no-canonical-headword | 0 |
-| experienced | 1 | no-canonical-headword | 0 |
-| external | 1 | no-canonical-headword | 0 |
-| face | 1 | no-canonical-headword | 0 |
-| fault | 1 | no-canonical-headword | 0 |
-| field | 1 | no-canonical-headword | 0 |
-| figure out | 1 | no-canonical-headword | 0 |
-| figures | 1 | no-canonical-headword | 0 |
-| final | 1 | no-canonical-headword | 0 |
-| finance office | 1 | no-canonical-headword | 0 |
-| financial system | 1 | no-canonical-headword | 0 |
-| find | 1 | no-canonical-headword | 0 |
-| finish | 1 | no-canonical-headword | 0 |
-| fit | 1 | no-canonical-headword | 0 |
-| follow | 1 | no-canonical-headword | 0 |
-| following | 1 | no-canonical-headword | 0 |
-| forget | 1 | no-canonical-headword | 0 |
-| foundation | 1 | no-canonical-headword | 0 |
-| framework | 1 | no-canonical-headword | 0 |
-| free | 1 | no-canonical-headword | 0 |
-| garbage | 1 | no-canonical-headword | 0 |
-| general | 1 | no-canonical-headword | 0 |
-| group | 1 | no-canonical-headword | 0 |
-| grow | 1 | no-canonical-headword | 0 |
-| growth | 1 | no-canonical-headword | 0 |
-| handy | 1 | no-canonical-headword | 0 |
-| help | 1 | no-canonical-headword | 0 |
-| hesitate | 1 | no-canonical-headword | 0 |
-| high-ranking | 1 | no-canonical-headword | 0 |
-| hinder | 1 | no-canonical-headword | 0 |
-| hold-up | 1 | no-canonical-headword | 0 |
-| illegal | 1 | no-canonical-headword | 0 |
-| important | 1 | no-canonical-headword | 0 |
-| improvement | 1 | no-canonical-headword | 0 |
-| improvisation | 1 | no-canonical-headword | 0 |
-| in agreement | 1 | no-canonical-headword | 0 |
-| inability | 1 | no-canonical-headword | 0 |
-| incomplete | 1 | no-canonical-headword | 0 |
-| inconvenient | 1 | no-canonical-headword | 0 |
-| ineffective | 1 | no-canonical-headword | 0 |
-| inefficient | 1 | no-canonical-headword | 0 |
-| initial | 1 | no-canonical-headword | 0 |
-| inside | 1 | no-canonical-headword | 0 |
-| insignificant | 1 | no-canonical-headword | 0 |
-| inspire | 1 | no-canonical-headword | 0 |
-| intellectual property right | 1 | no-canonical-headword | 0 |
-| intensify | 1 | no-canonical-headword | 0 |
-| intermediation | 1 | no-canonical-headword | 0 |
-| interruption | 1 | no-canonical-headword | 0 |
-| invalid | 1 | no-canonical-headword | 0 |
-| investigation | 1 | no-canonical-headword | 0 |
-| irregular | 1 | no-canonical-headword | 0 |
-| irresponsibility | 1 | no-canonical-headword | 0 |
-| jeopardize | 1 | no-canonical-headword | 0 |
-| job | 1 | no-canonical-headword | 0 |
-| later | 1 | no-canonical-headword | 0 |
+- The 248 uncovered terms are a review queue, not permission to add every relation target to the glossary.
+- Four terms have an exact canonical headword candidate. An exact spelling match does not automatically establish POS or sense equivalence; compare each relation context with all canonical senses before applying any entry.
+- The complete prioritized uncovered-term list and its source-headword context is maintained in [RELATED_GLOSSARY_BACKLOG.md](RELATED_GLOSSARY_BACKLOG.md).
+- The measurable coverage figure records exact joins only. It does not measure definition quality, semantic appropriateness, independent editorial approval, or learner mastery.
+- No relation arrays, glossary entries, vocabulary records, question banks, answer keys, learner data, or Mock eligibility are changed by this audit.
 
-## Definition audit
+## Reproduction
 
-- Missing English definitions: **150**
-- Placeholder definitions: **73**
-- Non-placeholder definitions: **339**
+```bash
+python tools/audit-related-glossary-candidates.py
+python -m unittest discover -s tools/tests -p 'test_related_glossary_candidate_audit.py' -v
+```
 
-> Audit-only: candidate tiers and canonical previews are review aids, not permission to copy meanings. No vocabulary or glossary data is modified.
+> Read-only audit snapshot. Rebuild the report after any glossary or canonical vocabulary update.
