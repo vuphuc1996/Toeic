@@ -58,6 +58,8 @@ The remaining 168-record IPA backlog is based on canonical A–Z data, now recon
 
 The v2.95.97 application/runtime source snapshot `0665477cac1c5c9baaa1ab6c133317e3bd1c3467` has exact-SHA Validate and Pages evidence linked above. This docs-only status reconciliation follows that validated application snapshot without changing runtime code. The older v2.95.87 source snapshot's Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095` remain historical predecessor results.
 
+- Historical IPA-009 checkpoint (superseded): source SHA `07246ffd6d725279d8534567db3d1cee19f0a203`; Validate run `46873970242`; Pages status at that checkpoint was **PENDING**. The current application/runtime source has subsequently passed both Validate and Pages on `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`.
+
 - Protected production comparison baseline: `main` at `256ca21461e78a7685bed773ddd622a64050e33a`; candidate is not promoted.
 
 ## Latest candidate QA evidence

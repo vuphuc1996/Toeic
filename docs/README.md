@@ -27,6 +27,8 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 - Exact-SHA Pages build/deployment [run 47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437) **PASS** on the same application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; installed-PWA/offline verification remains **UNVERIFIED**.
 - Missing-US-IPA classification is now audited by a read-only 26-shard tool and CI test: 145 compounds, 5 multi-POS, 4 competing variants and 14 policy-locked/specialized IDs, mutually exclusive; `forklift-n` occurs only in the last group.
 - Installed-PWA/offline and physical-device behavior: **UNVERIFIED**. FullSource package: **NOT GENERATED**. Production promotion to `main`: **NOT ACCEPTED**.
+- Historical IPA-009 checkpoint (superseded): source SHA `07246ffd6d725279d8534567db3d1cee19f0a203`; Validate run `46873970242`; Pages status at that checkpoint was **PENDING**. The current application/runtime source has subsequently passed both Validate and Pages on `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`.
+
 - Protected production comparison baseline: `main` at `256ca21461e78a7685bed773ddd622a64050e33a`; candidate is not promoted.
 - Historical v2.95.87 Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) were executed on historical SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`; they do not verify v2.95.97.
 - Latest exact-HEAD QA evidence and IPA source triage: [Candidate QA acceptance v2.95.97](reports/CANDIDATE_QA_ACCEPTANCE_v2.95.97.md).

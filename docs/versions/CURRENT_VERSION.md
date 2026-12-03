@@ -39,6 +39,8 @@
 - IPA-009 updated the Y-shard Git blob fingerprint in the 44-entry manifest and advanced cache to v16; the subsequent modal accessibility update advanced Service Worker UI cache to `friendly-study-v17` without changing the application/data version.
 - Latest QA report: [Candidate QA acceptance and IPA source triage](../reports/CANDIDATE_QA_ACCEPTANCE_v2.95.97.md), with modal accessibility addendum [UI Accessibility Fix](../reports/UI_ACCESSIBILITY_FIX_v2.95.97.md). Exact application/runtime SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467` has Validate and Pages PASS evidence; earlier runs remain historical.
 
+- Historical IPA-009 checkpoint (superseded): source SHA `07246ffd6d725279d8534567db3d1cee19f0a203`; Validate run `46873970242`; Pages status at that checkpoint was **PENDING**. The current application/runtime source has subsequently passed both Validate and Pages on `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`.
+
 ## Acceptance gates
 
 - Source Release Accepted: **PENDING** independent Claude review of the current candidate snapshot.
