@@ -27,7 +27,7 @@ class GlossaryBackfill025Tests(unittest.TestCase):
         placeholders=[r for r in self.current if mod.PLACEHOLDER in r.get('definition_en','').casefold()]
         backfilled=[r for r in self.current if r.get('source')==mod.SOURCE]
         self.assertEqual(len(placeholders),0)
-        self.assertEqual(len(backfilled),205)
+        self.assertEqual(len(backfilled),209)
     def test_baseline_audit_identifies_exact_candidates(self):
         baseline=restore_batch_044({'terms':[dict(r) for r in self.current]}, ROOT)['terms']
         # Restore Batch 043's predecessor values before reconstructing the
@@ -63,15 +63,15 @@ class GlossaryBackfill025Tests(unittest.TestCase):
     def test_apply_only_replaces_eligible_fixture_rows(self):
         rows=[dict(r) for r in self.fixture_rows]
         before_terms=[r['term'] for r in rows]
-        self.assertEqual(len(rows),205)
+        self.assertEqual(len(rows),209)
         count=mod.apply(rows,self.vocabulary)
-        self.assertEqual(count,205)
+        self.assertEqual(count,209)
         self.assertEqual(before_terms,[r['term'] for r in rows])
         self.assertEqual(sum(mod.PLACEHOLDER in r.get('definition_en','').casefold() for r in rows),0)
-        self.assertEqual(sum(r.get('source')==mod.SOURCE for r in rows),205)
+        self.assertEqual(sum(r.get('source')==mod.SOURCE for r in rows),209)
     def test_apply_is_idempotent(self):
         rows=[dict(r) for r in self.fixture_rows]
-        self.assertEqual(mod.apply(rows,self.vocabulary),205)
+        self.assertEqual(mod.apply(rows,self.vocabulary),209)
         self.assertEqual(mod.apply(rows,self.vocabulary),0)
     def test_multi_sense_entry_retains_all_unique_definitions(self):
         row={'term':'record','meaning_vi':'hồ sơ; bản ghi','definition_en':mod.PLACEHOLDER}
