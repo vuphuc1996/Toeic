@@ -22,7 +22,7 @@ Date: 2026-12-02 · Branch: `candidate` · Base release: v2.95.96
 | `data/manifest.json` | Version `2.95.97`; `totalWords: 1434`, `previousReleaseTotalWords: 1394`; updated letter counts, CEFR counts, legacy repair profiles, and all 44 Git blob SHA-1 integrity fingerprints |
 | `tools/baseline-ids.json` | Updated canonical baseline ID set to **1,434** unique sorted IDs and updated `idSetSha256` |
 | `package.json`, `index.html`, `assets/js/app.js`, `assets/js/mock-engine.js` | Synchronized runtime release markers and asset cache keys (`__release=2.95.97`) |
-| `sw.js` | Synchronized release version `2.95.97`; subsequent IPA/editorial changes advanced `UI_CACHE_REVISION` to `friendly-study-v15` |
+| `sw.js` | Synchronized release version `2.95.97`; subsequent IPA-007, IPA-008 and IPA-009 source-shard updates advanced `UI_CACHE_REVISION` to `friendly-study-v16` |
 | `tools/tests/` & `.github/workflows/validate-data.yml` | Added `test_ipa_review_batch_v29597.py`, `test_vocabulary_batch_034.py`, `test_regression_hardening_v29597.py`; updated release-sync/integrity assertions and registered new suites in CI |
 | `docs/reports/` & `docs/` | Added IPA-005, Missing US IPA Backlog v2.95.97, Batch 034 Source Verification, Major Release Quality Audit, and updated `CURRENT_VERSION.md`, `MASTER_STATUS.md`, `CHANGELOG.md`, `docs/README.md` |
 

@@ -21,7 +21,7 @@ The canonical `year-end-n` record was checked by exact ID, exact hyphenated head
 - Canonical headword count remains **1,434**; no IDs, headwords, senses, POS, CEFR, definitions, Vietnamese meanings, examples, collocations, topics or relationships were changed.
 - IndexedDB v1, learner data, assessment question/choice IDs, answer keys, scoring and Mock eligibility are unchanged.
 - Coverage changes **1,265 → 1,266 / 1,434 (88.28%)**; remaining blank backlog changes **169 → 168 (11.72%)**.
-- The 14-entry policy-locked/specialized group drops to **13**? No: IPA-009 removes only `year-end-n` from the prior 15-entry group, leaving **14**.
+- After IPA-009, the policy-locked/specialized group contains **14** IDs, down from 15 before this pass; `year-end-n` is source-resolved and removed from the missing inventory.
 
 ## Deliberately not applied
 

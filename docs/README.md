@@ -22,18 +22,19 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 - Current release audit: [major release quality audit](reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.97.md).
 - Current change manifest: [change manifest v2.95.97](reports/CHANGE_MANIFEST_v2.95.97.md).
 - Current project progress: [v2.95.95 progress](reports/PROJECT_PROGRESS_v2.95.95.md) and [weighted index](reports/PROJECT_PROGRESS_INDEX_v2.95.95.md). Provisional weighted index **85.68%**; current headword inventory is **1,434 / 5,000 (28.68%)**.
-- - Exact-SHA GitHub Validate [run 46872075099](https://github.com/vuphuc1996/Toeic/actions/runs/46872075099) **PASS** on IPA-008 SHA `9199f4646c00d266f385cb910ed39ae4c946b03d`; full Python unittest discovery **1,074 tests, OK**.
-- Exact-SHA GitHub Pages build and deploy [run 46872074195](https://github.com/vuphuc1996/Toeic/actions/runs/46872074195) **PASS** on the same SHA.
-- IPA-009 exact-SHA Validate and Pages checks are **PENDING** for the current candidate.
+- Exact-SHA GitHub Validate [run 46873970242](https://github.com/vuphuc1996/Toeic/actions/runs/46873970242) **PASS** on current candidate HEAD `07246ffd6d725279d8534567db3d1cee19f0a203`; full Python unittest discovery **1,081 tests, OK** and **176/176** job steps succeeded.
+- The predecessor IPA-008 SHA `9199f4646c00d266f385cb910ed39ae4c946b03d` had a successful Pages run [46872074195](https://github.com/vuphuc1996/Toeic/actions/runs/46872074195); this is historical and does not verify the current HEAD.
+- Exact-HEAD Pages build/deployment remains **PENDING** for `07246ffd6d725279d8534567db3d1cee19f0a203`; installed-PWA/offline verification remains **UNVERIFIED**.
 - Missing-US-IPA classification is now audited by a read-only 26-shard tool and CI test: 145 compounds, 5 multi-POS, 4 competing variants and 14 policy-locked/specialized IDs, mutually exclusive; `forklift-n` occurs only in the last group.
 - Installed-PWA/offline and physical-device behavior: **UNVERIFIED**. FullSource package: **NOT GENERATED**. Production promotion to `main`: **NOT ACCEPTED**.
 - Protected production comparison baseline: `main` at `256ca21461e78a7685bed773ddd622a64050e33a`; candidate is not promoted.
 - Historical v2.95.87 Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) were executed on historical SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`; they do not verify v2.95.97.
+- Latest exact-HEAD QA evidence and IPA source triage: [Candidate QA acceptance v2.95.97](reports/CANDIDATE_QA_ACCEPTANCE_v2.95.97.md).
 - Master status: `MASTER_STATUS.md`; current version ledger: `versions/CURRENT_VERSION.md`; changelog: `CHANGELOG.md`.
 
 ## Content and learner-data boundaries
 
-- Existing canonical vocabulary IDs/headwords/relationships are preserved; 32 source-verified US IPA values have been added across the three guarded applications (Batch 031 14, IPA-004 9, IPA-005 9), only to previously blank `phonetic.us` fields.
+- Existing canonical vocabulary IDs/headwords/relationships are preserved. Source-verified pronunciation updates are recorded in separate guarded IPA-004 through IPA-009 application ledgers and only target previously blank `phonetic.us` fields; each pass has an exact-ID/headword/POS/CEFR precondition.
 - Batch 032 remains 40/40 blank; Batch 033 remains 40/40 populated; Batch 034 is 40/40 populated; 18 remaining blank records from Batch 031 remain in the missing queue.
 - Guided Learning Pathway stages B1, B2 and C1 load alongside the Foundation stages (6/6 stage presence).
 - Listening reserve (196), Reading Part 7 reserve (87), Separate Part 5 review-only (80) and Part 4 practice-only (13) remain excluded from Mock.
@@ -42,4 +43,4 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 
 ## Acceptance boundary
 
-Source Release Accepted and Production Deployment Accepted are separate gates. Exact-SHA candidate CI and Pages deployment for IPA-007 QA SHA `abc9253ac4f369e51786120a8e6eef253be7d872` are **PASS**; IPA-008 exact-SHA validation and Pages checks are pending. Installed-PWA/offline behavior and physical-device QA remain **UNVERIFIED**; FullSource package is not generated and production promotion to `main` is not accepted.
+Source Release Accepted and Production Deployment Accepted are separate gates. Exact-HEAD candidate Validate is **PASS** on `07246ffd6d725279d8534567db3d1cee19f0a203` (run 46873970242; 1,081 Python tests); exact-HEAD Pages deployment remains **PENDING**. Installed-PWA/offline behavior and physical-device QA remain **UNVERIFIED**; FullSource package is not generated and production promotion to `main` is not accepted.

@@ -33,13 +33,14 @@
 - The missing-US-IPA backlog is reconciled by a read-only audit and CI regression.
 
 - IPA-008 exact-SHA acceptance: **PASS** on `9199f4646c00d266f385cb910ed39ae4c946b03d`; Validate run 46872075099 (1,074 Python tests) and Pages run 46872074195 both succeeded.
-- IPA-009 source QA: **PENDING** exact-final-SHA GitHub Validate, Pages build/deployment and full regression results.
+- IPA-009 exact-HEAD QA: GitHub Validate **PASS** on candidate HEAD `07246ffd6d725279d8534567db3d1cee19f0a203`; [run 46873970242](https://github.com/vuphuc1996/Toeic/actions/runs/46873970242), **1,081 Python tests OK**, 176/176 job steps successful. Exact-HEAD Pages deployment remains **PENDING**.
 - IPA-009 updated the Y-shard Git blob fingerprint in the 44-entry manifest; Service Worker cache revision is now `friendly-study-v16`.
+- Latest QA report: [Candidate QA acceptance and IPA source triage](../reports/CANDIDATE_QA_ACCEPTANCE_v2.95.97.md). Exact-HEAD Validate is **PASS**; Pages deployment remains **PENDING**. The previous Pages run 46872074195 is on predecessor SHA `9199f4646c00d266f385cb910ed39ae4c946b03d` and is not reused as current evidence.
 
 ## Acceptance gates
 
 - Source Release Accepted: **PENDING** for the IPA-009 final candidate HEAD.
-- Candidate CI Verified: **PENDING** for the IPA-009 final candidate HEAD.
+- Candidate CI Verified: **PASS** — exact candidate HEAD `07246ffd6d725279d8534567db3d1cee19f0a203`; Validate run 46873970242; 1,081 Python tests; 176/176 job steps successful.
 - Pages Deployment Verified: **PENDING** for the IPA-009 final candidate HEAD.
 - Installed-PWA / Offline Verified: **UNVERIFIED**.
 - FullSource Package Accepted: **PENDING**; package **NOT GENERATED**.

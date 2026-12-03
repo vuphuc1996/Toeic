@@ -1,3 +1,11 @@
+## Candidate QA follow-up v2.95.97 — exact-HEAD Validate evidence and IPA source triage (2026-12-03)
+
+- Verified candidate HEAD `07246ffd6d725279d8534567db3d1cee19f0a203` against GitHub Actions Validate run [46873970242](https://github.com/vuphuc1996/Toeic/actions/runs/46873970242): **176/176** job steps successful; full Python discovery **1,081 tests, OK**.
+- Updated README, documentation index, current-version ledger and master status to distinguish exact-HEAD Validate PASS from exact-HEAD Pages PENDING. The prior Pages run is retained only as predecessor evidence.
+- Added read-only source triage for `forklift-n` and `ventilation-n`; neither IPA field was changed. Exact-source and historical policy gates remain explicit.
+- Corrected IPA-009 review-report wording and synchronized the change manifest to `friendly-study-v16`.
+- No canonical vocabulary data, manifest fingerprints, learner records, IndexedDB v1, assessment bank, Mock eligibility, Service Worker runtime or UI/CSS changed.
+
 ## Candidate QA follow-up v2.95.97 — IPA-009 exact year-end US pronunciation (2026-12-02)
 
 - Applied one Cambridge US pronunciation to exact canonical headword `year-end` (`year-end-n`, POS `n/adj`, CEFR `B1`): `/ˌjɪr ˈend/`. Cambridge US pronunciation page: `https://dictionary.cambridge.org/us/pronunciation/english/year-end`.

@@ -1,3 +1,11 @@
+## Candidate QA follow-up v2.95.97 — exact-HEAD Validate acceptance and IPA source triage (2026-12-03)
+
+- Reviewed candidate HEAD `07246ffd6d725279d8534567db3d1cee19f0a203`.
+- Exact-HEAD GitHub Actions Validate [run 46873970242](https://github.com/vuphuc1996/Toeic/actions/runs/46873970242) completed **successfully**; all **176/176** job steps succeeded and full Python unittest discovery reported **1,081 tests, OK**.
+- Candidate CI is verified for this exact SHA. Pages deployment for this exact SHA remains **PENDING**; predecessor Pages run 46872074195 belongs to `9199f4646c00d266f385cb910ed39ae4c946b03d` and is historical only.
+- Added read-only source triage for `forklift-n` and `ventilation-n`. Cambridge exposes an exact-headword US transcription for forklift; ventilation's retrieved IPA text requires source-format normalization review. Neither canonical `phonetic.us` value was changed; historical Batch 032 / ventilation guards remain in force.
+- Candidate-only documentation, evidence and regression work. No vocabulary data, manifest, Service Worker, IndexedDB v1, learner data, assessment IDs/answer keys/scoring, Mock eligibility or UI/CSS changed. Protected `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`.
+
 ## Candidate QA follow-up v2.95.97 — IPA-009 exact year-end US pronunciation (2026-12-02)
 
 - Applied one Cambridge US pronunciation to exact canonical headword `year-end` (`year-end-n`, POS `n/adj`, CEFR `B1`): `/ˌjɪr ˈend/`. Cambridge US pronunciation page: `https://dictionary.cambridge.org/us/pronunciation/english/year-end`.

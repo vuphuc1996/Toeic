@@ -476,6 +476,8 @@ jobs:
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29597_ipa008.py' -v
       - name: Unit tests — IPA-009 exact year-end US pronunciation
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29597_ipa009.py' -v
+      - name: Unit tests — US IPA source triage v2.95.97 (read-only)
+        run: python -m unittest discover -s tools/tests -p 'test_ipa_source_triage_v29597.py' -v
       - name: Unit tests — v2.95.97 startup, navigation, IndexedDB and PWA hardening
         run: python -m unittest discover -s tools/tests -p 'test_regression_hardening_v29597.py' -v
       - name: Unit tests — read-only vocabulary editorial quality audit
