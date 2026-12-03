@@ -1,7 +1,7 @@
 # US IPA Review — Batch IPA-011 (v2.95.98)
 
-Date: 2026-12-03  
-Branch: `candidate`  
+Date: 2026-12-03
+Branch: `candidate`
 Scope: exact compound-headword Cambridge US pronunciation evidence; fourteen guarded field updates only.
 
 ## Applied records
