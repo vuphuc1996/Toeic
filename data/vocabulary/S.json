@@ -3955,7 +3955,9 @@
     {
       "id": "smoke-detector-n",
       "word": "smoke detector",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈsmoʊk dɪˌtek.tɚ/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -4344,7 +4346,9 @@
     {
       "id": "sick-leave-n",
       "word": "sick leave",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈsɪk ˌliːv/"
+      },
       "senses": [
         {
           "pos": "n",

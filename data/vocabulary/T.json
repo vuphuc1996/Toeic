@@ -1879,7 +1879,9 @@
     {
       "id": "time-zone-n",
       "word": "time zone",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈtaɪm ˌzoʊn/"
+      },
       "senses": [
         {
           "pos": "n",

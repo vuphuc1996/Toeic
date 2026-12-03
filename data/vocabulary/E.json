@@ -2884,7 +2884,9 @@
     {
       "id": "exit-interview-n",
       "word": "exit interview",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈeɡ.zɪt ˌɪn.t̬ɚ.vjuː/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -3132,7 +3134,9 @@
     {
       "id": "expense-account-n",
       "word": "expense account",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ɪkˈspens əˌkaʊnt/"
+      },
       "senses": [
         {
           "pos": "n",

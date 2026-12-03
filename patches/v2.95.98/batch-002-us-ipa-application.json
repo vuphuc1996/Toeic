@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "toeic-v2.95.98-us-ipa-review-batch-011",
+  "baseDataVersion": "2.95.98",
+  "targetDataVersion": "2.95.98",
+  "batch": "IPA-011",
+  "title": "Fourteen exact compound-headword Cambridge US pronunciations applied",
+  "applicationStatus": "applied_guarded",
+  "appliedOn": "2026-12-03",
+  "count": 14,
+  "allowedPaths": [
+    "/phonetic/us"
+  ],
+  "precondition": {
+    "path": "/phonetic/us",
+    "oldValue": ""
+  },
+  "changedShardFiles": [
+    "data/vocabulary/D.json",
+    "data/vocabulary/E.json",
+    "data/vocabulary/F.json",
+    "data/vocabulary/M.json",
+    "data/vocabulary/P.json",
+    "data/vocabulary/S.json",
+    "data/vocabulary/T.json",
+    "data/vocabulary/W.json"
+  ],
+  "identityGuard": [
+    {
+      "id": "direct-deposit-n",
+      "word": "direct deposit",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "exit-interview-n",
+      "word": "exit interview",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "expense-account-n",
+      "word": "expense account",
+      "pos": "n",
+      "cefr": "B1"
+    },
+    {
+      "id": "fire-drill-n",
+      "word": "fire drill",
+      "pos": "n",
+      "cefr": "B1"
+    },
+    {
+      "id": "focus-group-n",
+      "word": "focus group",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "market-share-n",
+      "word": "market share",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "maternity-leave-n",
+      "word": "maternity leave",
+      "pos": "n",
+      "cefr": "B1"
+    },
+    {
+      "id": "pay-raise-n",
+      "word": "pay raise",
+      "pos": "n",
+      "cefr": "B1"
+    },
+    {
+      "id": "petty-cash-n",
+      "word": "petty cash",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "power-outage-n",
+      "word": "power outage",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "sick-leave-n",
+      "word": "sick leave",
+      "pos": "n",
+      "cefr": "B1"
+    },
+    {
+      "id": "smoke-detector-n",
+      "word": "smoke detector",
+      "pos": "n",
+      "cefr": "B1"
+    },
+    {
+      "id": "time-zone-n",
+      "word": "time zone",
+      "pos": "n",
+      "cefr": "A2"
+    },
+    {
+      "id": "work-permit-n",
+      "word": "work permit",
+      "pos": "n",
+      "cefr": "B1"
+    }
+  ],
+  "operations": [
+    {
+      "id": "direct-deposit-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˌdɪ.rekt dɪˈpɑː.zɪt/"
+    },
+    {
+      "id": "exit-interview-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈeɡ.zɪt ˌɪn.t̬ɚ.vjuː/"
+    },
+    {
+      "id": "expense-account-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ɪkˈspens əˌkaʊnt/"
+    },
+    {
+      "id": "fire-drill-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈfaɪr ˌdrɪl/"
+    },
+    {
+      "id": "focus-group-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈfoʊ.kəs ˌɡruːp/"
+    },
+    {
+      "id": "market-share-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈmɑːr.kɪt ˌʃer/"
+    },
+    {
+      "id": "maternity-leave-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/məˈtɝː.nə.t̬i ˌliːv/"
+    },
+    {
+      "id": "pay-raise-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈpeɪ ˌreɪz/"
+    },
+    {
+      "id": "petty-cash-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˌpet̬.i ˈkæʃ/"
+    },
+    {
+      "id": "power-outage-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈpaʊ.ɚ ˌaʊ.t̬ɪdʒ/"
+    },
+    {
+      "id": "sick-leave-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈsɪk ˌliːv/"
+    },
+    {
+      "id": "smoke-detector-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈsmoʊk dɪˌtek.tɚ/"
+    },
+    {
+      "id": "time-zone-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈtaɪm ˌzoʊn/"
+    },
+    {
+      "id": "work-permit-n",
+      "path": "/phonetic/us",
+      "expect": {
+        "old": ""
+      },
+      "new": "/ˈwɝːk pɚˌmɪt/"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "id": "direct-deposit-n",
+      "word": "direct deposit",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˌdɪ.rekt dɪˈpɑː.zɪt/",
+      "sourceIpaRaw": "/ˌdɪ.rekt dɪˈpɑː.zɪt/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/us/pronunciation/english/direct-deposit",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/direct-deposit",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "exit-interview-n",
+      "word": "exit interview",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˈeɡ.zɪt ˌɪn.t̬ɚ.vjuː/",
+      "sourceIpaRaw": "/ˈeɡ.zɪt ˌɪn.t̬ɚ.vjuː/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/exit-interview",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/exit-interview",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "expense-account-n",
+      "word": "expense account",
+      "pos": "n",
+      "cefr": "B1",
+      "appliedIpa": "/ɪkˈspens əˌkaʊnt/",
+      "sourceIpaRaw": "/ɪkˈspens əˌkaʊnt/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/expense-account",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/expense-account",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "fire-drill-n",
+      "word": "fire drill",
+      "pos": "n",
+      "cefr": "B1",
+      "appliedIpa": "/ˈfaɪr ˌdrɪl/",
+      "sourceIpaRaw": "/ˈfaɪr ˌdrɪl/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/us/pronunciation/english/fire-drill",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/fire-drill",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "focus-group-n",
+      "word": "focus group",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˈfoʊ.kəs ˌɡruːp/",
+      "sourceIpaRaw": "/ˈfoʊ.kəs ˌɡruːp/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/focus-group",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/focus-group",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "market-share-n",
+      "word": "market share",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˈmɑːr.kɪt ˌʃer/",
+      "sourceIpaRaw": "/ˈmɑːr.kɪt ˌʃer/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/market-share",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/market-share",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "maternity-leave-n",
+      "word": "maternity leave",
+      "pos": "n",
+      "cefr": "B1",
+      "appliedIpa": "/məˈtɝː.nə.t̬i ˌliːv/",
+      "sourceIpaRaw": "/məˈtɝː.nə.t̬i ˌliːv/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/us/pronunciation/english/maternity-leave",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/maternity-leave",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "pay-raise-n",
+      "word": "pay raise",
+      "pos": "n",
+      "cefr": "B1",
+      "appliedIpa": "/ˈpeɪ ˌreɪz/",
+      "sourceIpaRaw": "/ˈpeɪ ˌreɪz/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/us/pronunciation/english/pay-raise",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/pay-raise",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "petty-cash-n",
+      "word": "petty cash",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˌpet̬.i ˈkæʃ/",
+      "sourceIpaRaw": "/ˌpet̬.i ˈkæʃ/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/petty-cash",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/petty-cash",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "power-outage-n",
+      "word": "power outage",
+      "pos": "n",
+      "cefr": "B2",
+      "appliedIpa": "/ˈpaʊ.ɚ ˌaʊ.t̬ɪdʒ/",
+      "sourceIpaRaw": "/ˈpaʊ.ɚ ˌaʊ.t̬ɪdʒ/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/us/pronunciation/english/power-outage",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/power-outage",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "sick-leave-n",
+      "word": "sick leave",
+      "pos": "n",
+      "cefr": "B1",
+      "appliedIpa": "/ˈsɪk ˌliːv/",
+      "sourceIpaRaw": "/ˈsɪk ˌliːv/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/sick-leave",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/sick-leave",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "smoke-detector-n",
+      "word": "smoke detector",
+      "pos": "n",
+      "cefr": "B1",
+      "appliedIpa": "/ˈsmoʊk dɪˌtek.tɚ/",
+      "sourceIpaRaw": "/ˈsmoʊk dɪˌtek.tɚ/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/smoke-detector",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/smoke-detector",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "time-zone-n",
+      "word": "time zone",
+      "pos": "n",
+      "cefr": "A2",
+      "appliedIpa": "/ˈtaɪm ˌzoʊn/",
+      "sourceIpaRaw": "/ˈtaɪm ˌzoʊn/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/time-zone",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/time-zone",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    },
+    {
+      "id": "work-permit-n",
+      "word": "work permit",
+      "pos": "n",
+      "cefr": "B1",
+      "appliedIpa": "/ˈwɝːk pɚˌmɪt/",
+      "sourceIpaRaw": "/ˈwɝːk pɚˌmɪt/",
+      "source": "Cambridge Dictionary — exact-headword US pronunciation",
+      "sourceUrl": "https://dictionary.cambridge.org/pronunciation/english/work-permit",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/work-permit",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98_exact_compound_headword"
+    }
+  ],
+  "invariantChecks": {
+    "canonicalHeadwordCount": 1441,
+    "phoneticUsValuesChanged": 14,
+    "canonicalIdsChanged": 0,
+    "headwordsChanged": 0,
+    "sensesChanged": 0,
+    "definitionsChanged": 0,
+    "meaningsViChanged": 0,
+    "examplesChanged": 0,
+    "collocationsChanged": 0,
+    "topicsChanged": 0,
+    "relationshipsChanged": 0,
+    "assessmentIdsChanged": 0,
+    "answerKeysChanged": 0,
+    "scoringChanged": 0,
+    "mockEligibilityChanged": 0,
+    "indexedDbSchemaChanged": false,
+    "learnerDataChanged": false
+  },
+  "invariants": [
+    "Only fourteen previously empty phonetic.us fields were populated; each write is guarded by the exact canonical ID and old empty value.",
+    "Each record was checked against the exact compound headword spelling, single noun sense, POS=n and current editorial CEFR estimate.",
+    "All fourteen US IPA strings are transcribed from their linked Cambridge Dictionary pronunciation pages; no component-word composition, CMUdict conversion or spelling-based inference was used.",
+    "Canonical IDs/headwords, senses, definitions, Vietnamese meanings, CEFR values, examples, collocations, topics and relationships remain unchanged.",
+    "IndexedDB v1, learner-local data, assessment question/choice IDs, answer keys, scoring, Mock eligibility and reserve/review-only status remain unchanged."
+  ]
+}

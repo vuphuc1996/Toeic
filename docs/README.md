@@ -3,17 +3,18 @@
 This documentation describes the current TOEIC-first GitHub Pages candidate. Source release acceptance, remote GitHub Actions CI, Pages deployment, installed-PWA behavior and physical-device acceptance are tracked as separate gates.
 
 - Current release: `2.95.98`.
-- Current candidate branch: `candidate`; Service Worker cache revision `friendly-study-v19`; modal keyboard-focus hardening is retained.
+- Current candidate branch: `candidate`; Service Worker cache revision `friendly-study-v20`; modal keyboard-focus hardening is retained.
 - Current canonical inventory: **1,441** headwords; v2.95.98 adds **7** source-verified TOEIC/business entries in **Batch 035** (six nouns and one verb) after the 1,434-headword v2.95.97 baseline.
-- Current US IPA inventory: **1,278 / 1,441 (88.69%)** populated; **163** blank.
+- Current US IPA inventory: **1,292 / 1,441 (89.66%)** populated; **149** blank.
 - Batch 031 application: [guarded US IPA application report](reports/US_IPA_BATCH_031_APPLICATION_v2.95.95.md); 14 values applied (+1 `asphyxiation-n` in IPA-004), 18 of the 33 Batch 031 records remain blank.
-- Current remaining backlog: [163-record missing-US-IPA summary](reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md), with A–Z, CEFR, and human-review breakdowns.
+- Current remaining backlog: [149-record missing-US-IPA summary](reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md), with A–Z, CEFR, and human-review breakdowns.
 - IPA-005 review and application: `reports/US_IPA_REVIEW_BATCH_005_v2.95.97.md`; ledger: `../patches/v2.95.97/batch-001-us-ipa-application.json`.
 - IPA-006 review and application: [warehouseman-n source review](reports/US_IPA_REVIEW_BATCH_006_v2.95.97.md); ledger: `../patches/v2.95.97/batch-003-us-ipa-application.json`.
 - IPA-007 review and application: [noncompliant-adj source review](reports/US_IPA_REVIEW_BATCH_007_v2.95.97.md); ledger: `../patches/v2.95.97/batch-004-us-ipa-application.json`.
 - IPA-008 review and application: [backorder-n and franchisor-n alternate-spelling review](reports/US_IPA_REVIEW_BATCH_008_v2.95.97.md); ledger: `../patches/v2.95.97/batch-005-us-ipa-application.json`.
 - IPA-009 review and application: [year-end-n Cambridge US pronunciation review](reports/US_IPA_REVIEW_BATCH_009_v2.95.97.md); ledger: `../patches/v2.95.97/batch-006-us-ipa-application.json`.
 - IPA-010 review and application: [five exact compound-headword Cambridge US pronunciations](reports/US_IPA_REVIEW_BATCH_010_v2.95.98.md); ledger: `../patches/v2.95.98/batch-001-us-ipa-application.json`.
+- IPA-011 review and application: [fourteen exact compound-headword Cambridge US pronunciations](reports/US_IPA_REVIEW_BATCH_011_v2.95.98.md); ledger: `../patches/v2.95.98/batch-002-us-ipa-application.json`.
 - Batch 031 original source patch remains immutable: `patches/v2.95.90/batch-003-us-ipa-verified.json`; application ledger: `patches/v2.95.95/batch-001-us-ipa-application.json`.
 - Batch 032 source-verification report: `reports/VOCABULARY_BATCH_032_SOURCE_VERIFICATION_v2.95.92.md` (40/40 noun records reviewed separately); the original `leftBlank=40` intake snapshot is preserved, while 2 exact-headword records were later populated through IPA-010 and 38/40 remain currently blank.
 - Batch 033 evidence ledger: [source-evidence integration audit](reports/VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md); 40/40 US IPA populated and no new relations.
@@ -27,7 +28,7 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 - Predecessor v2.95.97 exact-SHA Validate [run 47024691726](https://github.com/vuphuc1996/Toeic/actions/runs/47024691726) **PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; this result does not validate v2.95.98.
 - The predecessor IPA-008 SHA `9199f4646c00d266f385cb910ed39ae4c946b03d` had a successful Pages run [46872074195](https://github.com/vuphuc1996/Toeic/actions/runs/46872074195); this is historical and does not verify the current HEAD.
 - Predecessor v2.95.97 Pages build/deployment [run 47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437) **PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; this result does not validate v2.95.98.
-- Missing-US-IPA classification is now audited by a read-only 26-shard tool and CI test: 140 compounds, 5 multi-POS, 4 competing variants and 14 policy-locked/specialized IDs, mutually exclusive; `forklift-n` occurs only in the last group.
+- Missing-US-IPA classification is now audited by a read-only 26-shard tool and CI test: 126 compounds, 5 multi-POS, 4 competing variants and 14 policy-locked/specialized IDs, mutually exclusive; `forklift-n` occurs only in the last group.
 - Installed-PWA/offline and physical-device behavior: **UNVERIFIED**. FullSource package: **NOT GENERATED**. Production promotion to `main`: **NOT ACCEPTED**.
 - Historical IPA-009 checkpoint (superseded): source SHA `07246ffd6d725279d8534567db3d1cee19f0a203`; Validate run `46873970242`; Pages status at that checkpoint was **PENDING**. The current application/runtime source has subsequently passed both Validate and Pages on `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`.
 

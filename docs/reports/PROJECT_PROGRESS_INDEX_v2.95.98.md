@@ -2,7 +2,7 @@
 
 **Weighted measurable curriculum-build index: 85.73%**
 
-The vocabulary inventory now contains 1,441 canonical headwords; the 3,000-headword minimum workstream numerator increased from 1,434 to 1,441. US IPA coverage is 1,278/1,441 (88.69%) with 163 blank records. Pronunciation coverage is monitored separately and is not used as an additional weighted score.
+The vocabulary inventory now contains 1,441 canonical headwords; the 3,000-headword minimum workstream numerator increased from 1,434 to 1,441. US IPA coverage is 1,292/1,441 (89.66%) with 149 blank records. Pronunciation coverage is monitored separately and is not used as an additional weighted score.
 
 Model: \`toeic-dictionary-measurable-build-index-v1\` · Status: \`provisional-transparent-model-not-an-official-acceptance-score\` · Total weight: 100
 

@@ -67,8 +67,8 @@ class UsIpaReviewBatchV29598Ipa010Tests(unittest.TestCase):
         self.assertEqual(self.manifest["version"], "2.95.98")
         self.assertEqual(self.manifest["totalWords"], 1441)
         populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in self.canonical.values())
-        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1441, 1278, 163))
-        self.assertAlmostEqual(populated / len(self.canonical), 1278 / 1441, places=5)
+        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1441, 1292, 149))
+        self.assertAlmostEqual(populated / len(self.canonical), 1292 / 1441, places=5)
 
     def test_ledger_has_exact_guarded_operations_sources_and_shards(self):
         self.assertEqual(self.ledger["batch"], "IPA-010")

@@ -26,20 +26,20 @@ class IpaBacklogClassificationTests(unittest.TestCase):
     def test_canonical_ipa_balance_reconciles(self):
         self.assertEqual(self.manifest["version"], "2.95.98")
         self.assertEqual(self.manifest["totalWords"], 1441)
-        self.assertEqual(self.result["populated_us_ipa"], 1278)
+        self.assertEqual(self.result["populated_us_ipa"], 1292)
         self.assertEqual(self.result["missing_us_ipa"], EXPECTED_MISSING)
         self.assertEqual(
             self.result["populated_us_ipa"] + self.result["missing_us_ipa"],
             self.result["canonical_total"],
         )
-        self.assertEqual(self.result["coverage_percent"], 88.69)
+        self.assertEqual(self.result["coverage_percent"], 89.66)
 
     def test_four_groups_are_mutually_exclusive_and_complete(self):
         groups = self.result["groups"]
         self.assertEqual(
             self.result["group_counts"],
             {
-                "multi_word_compounds": 140,
+                "multi_word_compounds": 126,
                 "multi_pos_divergent": 5,
                 "competing_us_variants": 4,
                 "policy_locked_specialized": 14,
@@ -157,8 +157,8 @@ class IpaBacklogClassificationTests(unittest.TestCase):
             ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md"
         ).read_text(encoding="utf-8")
         self.assertIn("`forklift-n` is not counted in this group", report)
-        self.assertIn("140** multi-word open/hyphenated compounds + **5**", report)
-        self.assertIn("14** policy-locked/specialized entries = **163**", report)
+        self.assertIn("126** multi-word open/hyphenated compounds + **5**", report)
+        self.assertIn("14** policy-locked/specialized entries = **149**", report)
         workflow = (
             ROOT / ".github/workflows/validate-data.yml"
         ).read_text(encoding="utf-8")

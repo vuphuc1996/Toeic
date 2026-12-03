@@ -3873,7 +3873,9 @@
     {
       "id": "petty-cash-n",
       "word": "petty cash",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˌpet̬.i ˈkæʃ/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -4264,7 +4266,9 @@
     {
       "id": "pay-raise-n",
       "word": "pay raise",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈpeɪ ˌreɪz/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -4334,7 +4338,9 @@
     {
       "id": "power-outage-n",
       "word": "power outage",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈpaʊ.ɚ ˌaʊ.t̬ɪdʒ/"
+      },
       "senses": [
         {
           "pos": "n",

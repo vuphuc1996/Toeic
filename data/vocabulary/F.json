@@ -1733,7 +1733,9 @@
     {
       "id": "focus-group-n",
       "word": "focus group",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈfoʊ.kəs ˌɡruːp/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -1768,7 +1770,9 @@
     {
       "id": "fire-drill-n",
       "word": "fire drill",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈfaɪr ˌdrɪl/"
+      },
       "senses": [
         {
           "pos": "n",

@@ -1645,7 +1645,9 @@
     {
       "id": "market-share-n",
       "word": "market share",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈmɑːr.kɪt ˌʃer/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -1680,7 +1682,9 @@
     {
       "id": "maternity-leave-n",
       "word": "maternity leave",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/məˈtɝː.nə.t̬i ˌliːv/"
+      },
       "senses": [
         {
           "pos": "n",

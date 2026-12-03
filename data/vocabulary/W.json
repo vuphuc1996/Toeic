@@ -1386,7 +1386,9 @@
     {
       "id": "work-permit-n",
       "word": "work permit",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈwɝːk pɚˌmɪt/"
+      },
       "senses": [
         {
           "pos": "n",

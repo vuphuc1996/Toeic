@@ -3525,7 +3525,9 @@
     {
       "id": "direct-deposit-n",
       "word": "direct deposit",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˌdɪ.rekt dɪˈpɑː.zɪt/"
+      },
       "senses": [
         {
           "pos": "n",

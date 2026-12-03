@@ -1,12 +1,12 @@
 # Current Version — TOEIC Dictionary v2.95.98
 
-- Current candidate release: **v2.95.98 — Vocabulary Batch 035 source-backed data expansion** on branch candidate.
+- Current candidate release: **v2.95.98 — Vocabulary Batch 035 source-backed data expansion + IPA-011 US pronunciation review** on branch candidate.
 - Current source: **v2.95.98**.
 - Release package: `TOEIC_Dictionary_v2.95.98_FullSource.zip`. **NOT GENERATED**; this is the registered package name only.
 - Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.95.98.md`.
 - Runtime version markers: data/manifest.json, package.json, index.html, assets/js/app.js, assets/js/mock-engine.js and sw.js are synchronized to v2.95.98.
-- Service Worker cache revision: friendly-study-v19; cache-busted app-shell, CSS and JS resources use __release=2.95.98.
-- Candidate branch baseline HEAD: 6cc76e660680e1dc15a42862c475c0dbe115d7a3 (pre-IPA-010 application snapshot).
+- Service Worker cache revision: friendly-study-v20; cache-busted app-shell, CSS and JS resources use __release=2.95.98.
+- Candidate branch baseline HEAD: 6d7fbb4b2ec3c597ee77a55210bb033bee8ed4e9 (pre-IPA-011 application snapshot).
 - Validated application source SHA: PENDING — no exact-HEAD Validate run exists yet for v2.95.98.
 - Source Release Accepted: **PENDING** independent source review and exact-SHA release acceptance.
 - Candidate CI Verified: **PENDING** exact-HEAD GitHub Actions Validate result.
@@ -19,13 +19,13 @@
 
 - Canonical headwords: **1,441**, increased from **1,434** in v2.95.97 and 1,394 before the v2.95.97 expansion.
 - Batch 035 adds seven entries: accountability-n, debrief-v, follow-up-n, shortfall-n, turnaround-n, warehousing-n and workstation-n.
-- IPA-010 adds US pronunciation to five existing compound nouns: annual leave, air freight, background check, brand awareness and cash flow; only previously blank `phonetic.us` fields changed.
+- IPA-010 added US pronunciation to five existing compound nouns: annual leave, air freight, background check, brand awareness and cash flow; IPA-011 added fourteen more exact compound headwords. Both passes changed only previously blank `phonetic.us` fields.
 - Batch 035 POS: 6 nouns + 1 verb; one verb-form record; 7/7 with Cambridge US pronunciation evidence, bilingual examples and at least three collocations.
 - CEFR editorial estimates for the seven additions: B1 +1, B2 +5, C1 +1. These are not official CEFR certifications.
 - Current CEFR inventory: A1 61; A2 246; B1 393; B2 577; C1 164 (total 1,441).
-- US IPA populated: **1,278 / 1,441 (88.69%)**; blank review backlog: **163 (11.31%)** after five exact-headword IPA-010 applications.
-- Backlog was 182 before later IPA-008/IPA-009 follow-up; IPA-010 reduces the current exclusive classification to 140 multi-word compounds + 5 multi-POS + 4 competing US variants + 14 policy-locked/specialized = 163.
-- Quality inventory metrics: US IPA 1,278/1,441; Word Family 331/1,441; verb forms 365/1,441; collocations 1,271/1,441; synonyms 405/1,441; antonyms 210/1,441.
+- US IPA populated: **1,292 / 1,441 (89.66%)**; blank review backlog: **149 (10.34%)** after five exact-headword IPA-010 and fourteen exact-headword IPA-011 applications.
+- Backlog was 182 before later IPA-008/IPA-009 follow-up; IPA-010 and IPA-011 reduce the current exclusive classification to 126 multi-word compounds + 5 multi-POS + 4 competing US variants + 14 policy-locked/specialized = 149.
+- Quality inventory metrics: US IPA 1,292/1,441; Word Family 331/1,441; verb forms 365/1,441; collocations 1,271/1,441; synonyms 405/1,441; antonyms 210/1,441.
 
 ## Learning and assessment inventory
 
@@ -42,6 +42,7 @@
 - Candidate QA acceptance: docs/reports/CANDIDATE_QA_ACCEPTANCE_v2.95.98.md.
 - Missing US IPA report: docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md.
 - IPA-010 source review and guarded application: docs/reports/US_IPA_REVIEW_BATCH_010_v2.95.98.md; patches/v2.95.98/batch-001-us-ipa-application.json.
+- IPA-011 source review and guarded application: docs/reports/US_IPA_REVIEW_BATCH_011_v2.95.98.md; patches/v2.95.98/batch-002-us-ipa-application.json.
 - Last predecessor validation: v2.95.97 application/runtime SHA 0665477cac1c5c9baaa1ab6c133317e3bd1c3467; Validate run 47024691726 (1,086 tests; 181/181 steps) and Pages run 47024689437 passed on that earlier SHA only. Those runs do not validate v2.95.98.
 - Historical v2.95.87 application source SHA 9a469e8b35fe50aac8c23a41640fb7d2741cd095; Validate run 46348913430 and Pages run 46348913087 are historical only.
 - Installed browser, screen-reader, physical device and offline/reconnect testing remains UNVERIFIED.

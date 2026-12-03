@@ -1,3 +1,11 @@
+## Candidate QA follow-up v2.95.98 — IPA-011 exact compound-headword US pronunciations (2026-12-03)
+
+- Applied fourteen Cambridge-source-backed US IPA values to exact existing noun headwords: direct deposit, exit interview, expense account, fire drill, focus group, market share, maternity leave, pay raise, petty cash, power outage, sick leave, smoke detector, time zone and work permit.
+- Guarded scope: only fourteen previously blank `phonetic.us` fields were written. Canonical IDs/headwords, POS, CEFR, definitions, Vietnamese meanings, examples, collocations, topics, relationships, IndexedDB v1, learner records and assessment data remain unchanged.
+- US IPA coverage increases from 1,278/1,441 (88.69%) to **1,292/1,441 (89.66%)**; blank backlog decreases from 163 to **149**. Current classification: 126 multi-word compounds + 5 multi-POS + 4 competing US variants + 14 policy-locked/specialized.
+- Updated D/E/F/M/P/S/T/W integrity fingerprints in `data/manifest.json`; advanced Service Worker cache revision from `friendly-study-v19` to `friendly-study-v20` so installed clients refresh updated vocabulary shards. App/data version remains v2.95.98.
+- Added IPA-011 source report, guarded application ledger and regression test; refreshed canonical backlog, release synchronization and current inventory checks.
+
 ## Candidate QA follow-up v2.95.98 — IPA-010 exact compound-headword US pronunciations (2026-12-03)
 
 - Applied five exact-headword Cambridge US pronunciations to annual leave, air freight, background check, brand awareness and cash flow.

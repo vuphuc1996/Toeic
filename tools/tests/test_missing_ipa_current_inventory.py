@@ -38,8 +38,8 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
             bool((row.get("phonetic") or {}).get("us", "").strip())
             for row in self.records.values()
         )
-        self.assertEqual(populated, 1278)
-        self.assertEqual(len(self.queue), 163)
+        self.assertEqual(populated, 1292)
+        self.assertEqual(len(self.queue), 149)
         self.assertEqual(populated + len(self.queue), self.manifest["totalWords"])
 
     def test_batch_032_remains_in_missing_queue_and_batch_033_is_not_missing(self):
@@ -183,6 +183,68 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         source = patch["sourceEvidence"][0]
         self.assertEqual(source["sourceUrl"], "https://dictionary.cambridge.org/us/pronunciation/english/year-end")
         self.assertEqual(source["appliedIpa"], "/ˌjɪr ˈend/")
+
+    def test_ipa011_source_guarded_applications_are_populated_and_removed_from_queue(self):
+        patch = json.loads((ROOT / "patches/v2.95.98/batch-002-us-ipa-application.json").read_text(encoding="utf-8"))
+        queue_ids = {row["id"] for row in self.queue}
+        self.assertEqual(patch["batch"], "IPA-011")
+        self.assertEqual(patch["baseDataVersion"], "2.95.98")
+        self.assertEqual(patch["targetDataVersion"], "2.95.98")
+        self.assertEqual(patch["applicationStatus"], "applied_guarded")
+        self.assertEqual(patch["count"], 14)
+        self.assertEqual(patch["allowedPaths"], ["/phonetic/us"])
+        self.assertEqual(patch["precondition"], {"path": "/phonetic/us", "oldValue": ""})
+        self.assertEqual(set(patch["changedShardFiles"]), {
+            "data/vocabulary/D.json", "data/vocabulary/E.json", "data/vocabulary/F.json",
+            "data/vocabulary/M.json", "data/vocabulary/P.json", "data/vocabulary/S.json",
+            "data/vocabulary/T.json", "data/vocabulary/W.json",
+        })
+        operations = {row["id"]: row for row in patch["operations"]}
+        sources = {row["id"]: row for row in patch["sourceEvidence"]}
+        guards = {row["id"]: row for row in patch["identityGuard"]}
+        self.assertEqual(set(operations), set(IPA011_EXPECTED))
+        self.assertEqual(set(sources), set(IPA011_EXPECTED))
+        self.assertEqual(set(guards), set(IPA011_EXPECTED))
+        for record_id, (word, pos, cefr, ipa, url) in IPA011_EXPECTED.items():
+            with self.subTest(record=record_id):
+                row = self.records[record_id]
+                self.assertEqual(row["word"], word)
+                self.assertEqual(len(row["senses"]), 1)
+                self.assertEqual(row["senses"][0]["pos"], pos)
+                self.assertEqual(row["cefr_level"], cefr)
+                self.assertEqual(row["senses"][0]["cefr_level"], cefr)
+                self.assertEqual((row.get("phonetic") or {}).get("us"), ipa)
+                self.assertNotIn(record_id, queue_ids)
+                self.assertEqual(operations[record_id], {
+                    "id": record_id, "path": "/phonetic/us",
+                    "expect": {"old": ""}, "new": ipa,
+                })
+                self.assertEqual(guards[record_id], {
+                    "id": record_id, "word": word, "pos": pos, "cefr": cefr,
+                })
+                source = sources[record_id]
+                self.assertEqual(source["sourceUrl"], url)
+                self.assertEqual(source["sourceIpaRaw"], ipa)
+                self.assertEqual(source["appliedIpa"], ipa)
+                self.assertEqual(source["verificationStatus"], "source_verified_us_ipa_v2.95.98_exact_compound_headword")
+        checks = patch["invariantChecks"]
+        self.assertEqual(checks["canonicalHeadwordCount"], 1441)
+        self.assertEqual(checks["phoneticUsValuesChanged"], 14)
+        for field in (
+            "canonicalIdsChanged", "headwordsChanged", "sensesChanged",
+            "definitionsChanged", "meaningsViChanged", "examplesChanged",
+            "collocationsChanged", "topicsChanged", "relationshipsChanged",
+            "assessmentIdsChanged", "answerKeysChanged", "scoringChanged",
+            "mockEligibilityChanged",
+        ):
+            self.assertEqual(checks[field], 0, field)
+        self.assertFalse(checks["indexedDbSchemaChanged"])
+        self.assertFalse(checks["learnerDataChanged"])
+        report = (ROOT / "docs/reports/US_IPA_REVIEW_BATCH_011_v2.95.98.md").read_text(encoding="utf-8")
+        for record_id, (word, _pos, _cefr, ipa, url) in IPA011_EXPECTED.items():
+            self.assertIn(record_id, report)
+            self.assertIn(ipa, report)
+            self.assertIn(url, report)
 
     def test_new_vocabulary_batch_029_tracks_current_canonical_ipa_state(self):
         batch = json.loads((ROOT / "data/vocabulary/batch-029.json").read_text(encoding="utf-8"))

@@ -1,3 +1,12 @@
+## Candidate QA follow-up v2.95.98 — IPA-011 exact compound-headword US IPA (2026-12-03)
+
+- Applied **14** exact-headword Cambridge US pronunciations to previously blank canonical noun records: direct deposit, exit interview, expense account, fire drill, focus group, market share, maternity leave, pay raise, petty cash, power outage, sick leave, smoke detector, time zone and work permit.
+- Only fourteen `phonetic.us` values changed, guarded by canonical ID, exact headword, single noun sense, CEFR estimate and blank old value. Source transcriptions, URL evidence, identity guards and invariant checks are stored in `patches/v2.95.98/batch-002-us-ipa-application.json`; report: `docs/reports/US_IPA_REVIEW_BATCH_011_v2.95.98.md`.
+- Canonical inventory remains **1,441**. Populated US IPA increases **1,278 → 1,292 (89.66%)**; blank backlog decreases **163 → 149**. Exclusive groups: **126** multi-word compounds + **5** multi-POS + **4** competing US variants + **14** policy-locked/specialized.
+- D/E/F/M/P/S/T/W shard integrity fingerprints were refreshed in `data/manifest.json`. Service Worker cache revision advanced from `friendly-study-v19` to `friendly-study-v20`; app/data release remains v2.95.98.
+- Added IPA-011 exact-source/identity regression and updated current inventory, backlog classification, documentation synchronization and cache-revision assertions. Previous IPA-010 ledger/report remain as historical provenance.
+- Candidate-only. No IndexedDB v1, learner data, assessment IDs/keys/scoring, Mock eligibility or reserve/review-only status changed. No browser, installed-PWA/offline or physical-device verification is implied by source changes.
+
 ## Candidate QA follow-up v2.95.98 — IPA-010 exact compound-headword US IPA (2026-12-03)
 
 - Applied five exact-headword Cambridge US pronunciations to existing compound noun records: `annual-leave-n`, `air-freight-n`, `background-check-n`, `brand-awareness-n` and `cash-flow-n`.
