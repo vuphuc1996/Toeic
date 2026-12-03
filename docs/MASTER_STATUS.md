@@ -1,3 +1,9 @@
+## Candidate validation follow-up — second stale cache guard (2026-12-03)
+
+- Validate run [47024112416](https://github.com/vuphuc1996/Toeic/actions/runs/47024112416) on `8322253241d32e6aa68dbe3d920149ad694df012` passed PWA readiness, then failed at release-shell coherence because its generic test still pinned cache v16.
+- Updated the second stale assertion to accept `friendly-study-vN`; exact current revision v17 remains guarded by `test_regression_hardening_v29597.py`.
+- This is test-only maintenance; no runtime code/cache revision changed. Validate on the next candidate HEAD is pending. Protected `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`.
+
 ## Candidate validation follow-up — cache revision regression guard repair (2026-12-03)
 
 - Validate run [47023820621](https://github.com/vuphuc1996/Toeic/actions/runs/47023820621) on `3d0090ce85489e3f69e65cc2fdac0a0894646d37` failed only at `test_pwa_readiness.py`: a stale literal expected SW cache revision v16 after the UI patch correctly advanced it to v17.
