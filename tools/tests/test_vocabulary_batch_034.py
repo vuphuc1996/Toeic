@@ -58,15 +58,16 @@ class VocabularyBatch034Tests(unittest.TestCase):
         for conflicting_id in ("waive-v", "cautious-adj", "prospective-adj", "versatile-adj"):
             self.assertNotIn(conflicting_id, ids)
             self.assertNotIn(conflicting_id, self.canonical)
-        self.assertEqual(self.manifest["version"], "2.95.97")
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1394)
-        self.assertEqual(self.manifest["totalWords"], 1434)
-        self.assertEqual(self.manifest["releaseAdditionIds"], ids)
-        self.assertEqual(sum(x["count"] for x in self.manifest["letters"]), 1434)
-        self.assertEqual(sum(self.manifest["cefrLevels"].values()), 1434)
+        self.assertEqual(self.manifest["version"], "2.95.98")
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1434)
+        self.assertEqual(self.manifest["totalWords"], 1441)
+        batch_035_ids = [row["id"] for row in read_json("data/vocabulary/batch-035.json")["words"]]
+        self.assertEqual(self.manifest["releaseAdditionIds"], batch_035_ids)
+        self.assertEqual(sum(x["count"] for x in self.manifest["letters"]), 1441)
+        self.assertEqual(sum(self.manifest["cefrLevels"].values()), 1441)
         self.assertEqual(
             self.manifest["cefrLevels"],
-            {"A1": 61, "A2": 246, "B1": 392, "B2": 572, "C1": 163},
+            {"A1": 61, "A2": 246, "B1": 393, "B2": 577, "C1": 164},
         )
 
     def test_each_batch_record_matches_canonical_inventory_and_evidence(self):
@@ -175,7 +176,7 @@ class VocabularyBatch034Tests(unittest.TestCase):
                 entry = next(x for x in self.manifest["letters"] if x["letter"] == letter)
                 document = read_json(entry["file"].removeprefix("./"))
                 prefix = json.loads(json.dumps(document["words"][:previous_count]))
-                suffix = document["words"][previous_count:]
+                suffix = document["words"][previous_count:previous_count + sum(1 for row in self.batch["words"] if row["word"][0].upper() == letter)]
                 ipa008 = read_json("patches/v2.95.97/batch-005-us-ipa-application.json")
                 ipa008_values = {row["id"]: row["new"] for row in ipa008["operations"]}
                 for row in prefix:
@@ -195,10 +196,10 @@ class VocabularyBatch034Tests(unittest.TestCase):
 
     def test_current_canonical_baseline_matches_all_vocabulary_ids(self):
         canonical_ids = sorted(self.canonical)
-        self.assertEqual(len(canonical_ids), 1434)
+        self.assertEqual(len(canonical_ids), 1441)
         self.assertEqual(self.baseline["schemaVersion"], 1)
-        self.assertEqual(self.baseline["createdFrom"], "2.95.97")
-        self.assertEqual(self.baseline["count"], 1434)
+        self.assertEqual(self.baseline["createdFrom"], "2.95.98")
+        self.assertEqual(self.baseline["count"], 1441)
         self.assertEqual(self.baseline["ids"], canonical_ids)
         self.assertEqual(self.baseline["idSetSha256"],
                          hashlib.sha256("\n".join(canonical_ids).encode("utf-8")).hexdigest())

@@ -2096,6 +2096,44 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "turnaround-n",
+      "word": "turnaround",
+      "phonetic": {
+        "us": "/ˈtɝːn.ɚ.aʊnd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thời gian cần để hoàn thành hoặc cung cấp một công việc, đơn hàng; sự chuyển biến tích cực trong hoạt động kinh doanh",
+          "definition_en": "the time needed to complete or supply work or an order, or a change that makes an unsuccessful business or process successful",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "SHIPPING",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The logistics provider reduced order turnaround time by improving its dispatch process.",
+          "vi": "Đơn vị logistics đã rút ngắn thời gian xử lý đơn hàng bằng cách cải thiện quy trình điều phối giao hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "turnaround time",
+        "speed up turnaround",
+        "turnaround plan"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

@@ -32,13 +32,13 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         self.assertEqual(len(actual), len(expected))
 
     def test_current_release_ipa_balance_reconciles_to_manifest(self):
-        self.assertEqual(self.manifest["version"], "2.95.97")
-        self.assertEqual(self.manifest["totalWords"], 1434)
+        self.assertEqual(self.manifest["version"], "2.95.98")
+        self.assertEqual(self.manifest["totalWords"], 1441)
         populated = sum(
             bool((row.get("phonetic") or {}).get("us", "").strip())
             for row in self.records.values()
         )
-        self.assertEqual(populated, 1266)
+        self.assertEqual(populated, 1273)
         self.assertEqual(len(self.queue), 168)
         self.assertEqual(populated + len(self.queue), self.manifest["totalWords"])
 

@@ -4074,6 +4074,50 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "debrief-v",
+      "word": "debrief",
+      "phonetic": {
+        "us": "/ˌdiːˈbriːf/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "hỏi và trao đổi chi tiết để thu thập thông tin sau khi ai đó hoàn thành nhiệm vụ",
+          "definition_en": "to question someone in detail about work or an activity they have completed in order to gather information",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "COMMUNICATION",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "debrief",
+        "vs_es": "debriefs",
+        "v2": "debriefed",
+        "v3": "debriefed",
+        "ving": "debriefing"
+      },
+      "examples": [
+        {
+          "en": "The project manager will debrief the team after the client presentation.",
+          "vi": "Quản lý dự án sẽ trao đổi chi tiết với nhóm sau buổi thuyết trình với khách hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "debrief the team",
+        "debrief participants",
+        "post-project debrief"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

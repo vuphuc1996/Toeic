@@ -1,4 +1,4 @@
-import { buildMockQuestionSchedule } from './mock-flow.js?__release=2.95.97';
+import { buildMockQuestionSchedule } from './mock-flow.js?__release=2.95.98';
 
 /**
  * TOEIC Mock Test engine.

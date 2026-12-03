@@ -2033,6 +2033,44 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "follow-up-n",
+      "word": "follow-up",
+      "phonetic": {
+        "us": "/ˈfɑː.loʊ.ʌp/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành động hoặc liên hệ tiếp theo để kiểm tra tiến độ hay tiếp tục xử lý một việc đã diễn ra",
+          "definition_en": "an action or contact made after an earlier event to check progress, obtain information, or continue a process",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "COMMUNICATION",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please schedule a follow-up call with the supplier to confirm the revised delivery date.",
+          "vi": "Vui lòng lên lịch cuộc gọi tiếp theo với nhà cung cấp để xác nhận ngày giao hàng đã điều chỉnh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "follow-up call",
+        "follow-up letter",
+        "follow-up interview"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

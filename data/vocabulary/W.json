@@ -1417,6 +1417,82 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "warehousing-n",
+      "word": "warehousing",
+      "phonetic": {
+        "us": "/ˈwer.haʊ.zɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hoạt động lưu trữ hàng hóa trong kho trước khi bán, sử dụng hoặc phân phối",
+          "definition_en": "the activity of storing goods in a warehouse before they are sold, used, or distributed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company outsourced warehousing and distribution to a regional logistics provider.",
+          "vi": "Công ty đã thuê ngoài dịch vụ kho bãi và phân phối cho một nhà cung cấp logistics trong khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "warehousing costs",
+        "warehousing contract",
+        "warehousing and distribution"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "workstation-n",
+      "word": "workstation",
+      "phonetic": {
+        "us": "/ˈwɝːkˌsteɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bàn hoặc khu vực làm việc dành cho một người, thường có máy tính; máy trạm",
+          "definition_en": "a desk or area in an office or factory where one person works, often with a computer, or the computer itself",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TECHNOLOGY",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Each employee must log in to the assigned workstation before accessing the inventory system.",
+          "vi": "Mỗi nhân viên phải đăng nhập vào máy trạm được chỉ định trước khi truy cập hệ thống kiểm kê.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "computer workstation",
+        "workstation setup",
+        "workstation equipment"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

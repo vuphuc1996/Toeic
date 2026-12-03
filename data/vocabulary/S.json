@@ -4826,6 +4826,44 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "shortfall-n",
+      "word": "shortfall",
+      "phonetic": {
+        "us": "/ˈʃɔːrt.fɑːl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản thiếu hụt so với mức cần thiết hoặc dự kiến",
+          "definition_en": "an amount by which the available level, amount, or supply is less than what is needed or expected",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The finance team identified a budget shortfall before approving the expansion plan.",
+          "vi": "Bộ phận tài chính phát hiện khoản thiếu hụt ngân sách trước khi phê duyệt kế hoạch mở rộng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "budget shortfall",
+        "funding shortfall",
+        "cover a shortfall"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

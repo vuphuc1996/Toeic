@@ -23,16 +23,16 @@ An offline-first, TOEIC-focused English vocabulary and practice PWA. The project
 
 ## Current candidate status
 
-Candidate release **v2.95.97 — IPA-005 US IPA review + Vocabulary Batch 034 + Regression Hardening** on `candidate`.
+Candidate release **v2.95.98 — Vocabulary Batch 035 (7 new Cambridge-source-verified TOEIC/business headwords)** on `candidate`.
 
-Nine additional exact-headword Cambridge US pronunciation values have been applied in pass **IPA-005** (`boardroom-n`, `concessionaire-n`, `decontamination-n`, `drainage-n`, `drywall-n`, `gutter-n`, `handrail-n`, `mold-n`, `retrofitting-n`), followed by **Batch 034** adding **40** source-verified non-noun TOEIC headwords (17 verbs, 15 adjectives, 8 adverbs; 40/40 US IPA populated). The dictionary increases from **1,394** to **1,434** canonical headwords.
+The v2.95.97 predecessor applied nine exact-headword Cambridge US pronunciations and Batch 034 added 40 non-noun headwords. Candidate v2.95.98 adds **7** further source-verified TOEIC/business headwords in **Batch 035** (accountability, debrief, follow-up, shortfall, turnaround, warehousing and workstation; six nouns and one verb). The canonical dictionary increases from **1,434** to **1,441** headwords.
 
 | Item | Current state |
 |---|---|
-| Application version | **v2.95.97** |
+| Application version | **v2.95.98** |
 | Development and QA branch | `candidate` |
-| Canonical vocabulary | **1,434** headwords; existing IDs unchanged |
-| US IPA coverage | **1,266 / 1,434 (88.28%)**; **168** blank; see [backlog summary](docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md) |
+| Canonical vocabulary | **1,441** headwords; seven additions are append-only |
+| US IPA coverage | **1,273 / 1,441 (88.34%)**; **168** blank; see [backlog summary](docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md) |
 | Batch 031 IPA remediation | **14** guarded values applied (+1 `asphyxiation-n` in IPA-004); 18 Batch 031 entries remain blank |
 | IPA-004 & IPA-005 review | **18** total guarded US IPA values applied across IPA-004 (9) and IPA-005 (9) from exact Cambridge headword pages |
 | Batch 032 | **40/40** remain deliberately blank |
@@ -43,10 +43,10 @@ Nine additional exact-headword Cambridge US pronunciation values have been appli
 | IPA-008 | **2** Cambridge US IPA values applied to `backorder-n` and `franchisor-n` via explicitly listed alternate spellings; backlog **171 → 169** |
 | IPA-009 | **1** Cambridge US pronunciation applied to exact hyphenated `year-end-n`; backlog **169 → 168** |
 | Manifest integrity | **44** runtime JSON fingerprints; updated for all modified A–Z shards |
-| Service Worker | `friendly-study-v17`; shell and manifest version 2.95.97; modal focus accessibility hardening included |
-| Weighted measurable curriculum-build index | **85.68%** provisional (`1,434 / 3,000` minimum; `28.68%` of 5,000 target) |
+| Service Worker | `friendly-study-v18`; shell and manifest version 2.95.98; prior modal focus accessibility hardening retained |
+| Weighted measurable curriculum-build index | **85.68%** provisional (last calculated for v2.95.95); headword coverage now **1,441 / 5,000 (28.82%)** |
 | Candidate exact-SHA CI | **PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; [Validate run 47024691726](https://github.com/vuphuc1996/Toeic/actions/runs/47024691726), 1,086 Python tests and 181/181 successful job steps |
-| Candidate Pages build/deployment | **PASS** on the same application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; [Pages run 47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437) completed build and artifact upload |
+| Candidate Pages build/deployment | **PENDING** for v2.95.98 exact HEAD; the last predecessor Pages run [47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437) passed on v2.95.97 only |
 | Last accepted IPA-008 source QA SHA | `9199f4646c00d266f385cb910ed39ae4c946b03d` (1,074 Python tests; exact-SHA Validate and Pages PASS) |
 | Current IPA-009 + modal accessibility QA | **CI + Pages PASS** on application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`; independent Claude review is the next gate |
 | Batch 034 editorial follow-up | **OPEN** — manual collocation review remains; no vocabulary content changed in the QA-only follow-up |
@@ -56,7 +56,7 @@ Nine additional exact-headword Cambridge US pronunciation values have been appli
 
 The remaining 168-record IPA backlog is based on canonical A–Z data, now reconciled into mutually exclusive groups (145 multi-word compounds, 5 multi-POS divergent terms, 4 competing-variant terms, and 14 policy-locked/specialized entries). `forklift-n` appears only in the policy-locked group. Ambiguous or unverified pronunciations remain blank; CMUdict candidates are not automatically converted or applied.
 
-The v2.95.97 application/runtime source snapshot `0665477cac1c5c9baaa1ab6c133317e3bd1c3467` has exact-SHA Validate and Pages evidence linked above. This docs-only status reconciliation follows that validated application snapshot without changing runtime code. The older v2.95.87 source snapshot's Validate run [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and Pages run [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087) on source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095` remain historical predecessor results.
+The predecessor v2.95.97 application/runtime source SHA `0665477cac1c5c9baaa1ab6c133317e3bd1c3467` passed exact-SHA Validate run [47024691726](https://github.com/vuphuc1996/Toeic/actions/runs/47024691726) and Pages run [47024689437](https://github.com/vuphuc1996/Toeic/actions/runs/47024689437). Those runs do **not** validate v2.95.98; the new data release is pending exact-HEAD CI and Pages results. Historical v2.95.87 runs [46348913430](https://github.com/vuphuc1996/Toeic/actions/runs/46348913430) and [46348913087](https://github.com/vuphuc1996/Toeic/actions/runs/46348913087), source SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095`, remain historical only.
 
 - Historical IPA-009 checkpoint (superseded): source SHA `07246ffd6d725279d8534567db3d1cee19f0a203`; Validate run `46873970242`; Pages status at that checkpoint was **PENDING**. The current application/runtime source has subsequently passed both Validate and Pages on `0665477cac1c5c9baaa1ab6c133317e3bd1c3467`.
 
@@ -64,7 +64,8 @@ The v2.95.97 application/runtime source snapshot `0665477cac1c5c9baaa1ab6c133317
 
 ## Latest candidate QA evidence
 
-- [Exact-HEAD Validate evidence and next IPA source triage](docs/reports/CANDIDATE_QA_ACCEPTANCE_v2.95.97.md).
+- [Exact-HEAD Candidate QA acceptance and Batch 035 evidence](docs/reports/CANDIDATE_QA_ACCEPTANCE_v2.95.98.md).
+- [Batch 035 source verification report](docs/reports/VOCABULARY_BATCH_035_SOURCE_VERIFICATION_v2.95.98.md).
 
 ## Project documentation
 

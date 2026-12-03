@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 1,
+  "batch": "035",
+  "version": "2.95.98",
+  "focus": "Source-verified TOEIC/business vocabulary: accountability, debrief, follow-up, shortfall, turnaround, warehousing and workstation.",
+  "count": 7,
+  "editorialStatus": "source_verified_editorial_estimate",
+  "sourcePolicy": "Exact Cambridge headwords and explicit US pronunciation transcriptions only. No IPA inferred from spelling or converted from another dictionary. CEFR values are editorial estimates by sense, not official certification.",
+  "sources": [
+    "docs/reports/VOCABULARY_BATCH_035_SOURCE_VERIFICATION_v2.95.98.md"
+  ],
+  "posSummary": {
+    "n": 6,
+    "v": 1
+  },
+  "ipaSummary": {
+    "populated": 7,
+    "leftBlank": 0
+  },
+  "reciprocalLinksSummary": {
+    "addedReciprocalLinks": 0
+  },
+  "cefrDelta": {
+    "A1": 0,
+    "A2": 0,
+    "B1": 1,
+    "B2": 5,
+    "C1": 1
+  },
+  "previousLetterCounts": {
+    "A": 156,
+    "D": 97,
+    "F": 52,
+    "S": 120,
+    "T": 52,
+    "W": 37
+  },
+  "previousLetterGitBlobSha1": {
+    "A": "a26332f229b4fe56e09a8b1a85aa679d31120eac",
+    "D": "87d3efcb152dd0c6865a6d82cdde28b9616d76f6",
+    "F": "de9aa41df27dd52a6a5fbf4b666e1f1db92be096",
+    "S": "d6bb44fbac68406de2569f010a96dfc2614923b9",
+    "T": "15cd522c4f19807fc2fd2c23c1905d9d9523fb2d",
+    "W": "e3d83814466887414d33786dd7c00a4fdaae428e"
+  },
+  "sourceEvidence": [
+    {
+      "id": "accountability-n",
+      "word": "accountability",
+      "pos": "n",
+      "phonetic": {
+        "us": "/əˌkaʊn.t̬əˈbɪl.ə.t̬i/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/accountability",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/accountability",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98"
+    },
+    {
+      "id": "debrief-v",
+      "word": "debrief",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˌdiːˈbriːf/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/debrief",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/debrief",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98"
+    },
+    {
+      "id": "follow-up-n",
+      "word": "follow-up",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈfɑː.loʊ.ʌp/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/follow-up",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/follow-up",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98"
+    },
+    {
+      "id": "shortfall-n",
+      "word": "shortfall",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈʃɔːrt.fɑːl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/shortfall",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/shortfall",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98"
+    },
+    {
+      "id": "turnaround-n",
+      "word": "turnaround",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈtɝːn.ɚ.aʊnd/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/turnaround",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/turnaround",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98"
+    },
+    {
+      "id": "warehousing-n",
+      "word": "warehousing",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈwer.haʊ.zɪŋ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/warehousing",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/warehousing",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98"
+    },
+    {
+      "id": "workstation-n",
+      "word": "workstation",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈwɝːkˌsteɪ.ʃən/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/workstation",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/workstation",
+      "verificationStatus": "source_verified_us_ipa_v2.95.98"
+    }
+  ],
+  "words": [
+    {
+      "id": "accountability-n",
+      "word": "accountability",
+      "phonetic": {
+        "us": "/əˌkaʊn.t̬əˈbɪl.ə.t̬i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "trách nhiệm giải trình; trách nhiệm chịu trách nhiệm và giải thích",
+          "definition_en": "the responsibility for explaining and justifying decisions or actions and accepting responsibility for their results",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The department introduced a quarterly review to improve accountability for project spending.",
+          "vi": "Bộ phận đã triển khai cuộc rà soát hằng quý để nâng cao trách nhiệm giải trình đối với chi tiêu dự án.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "corporate accountability",
+        "accountability mechanism",
+        "accountability for results"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "debrief-v",
+      "word": "debrief",
+      "phonetic": {
+        "us": "/ˌdiːˈbriːf/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "hỏi và trao đổi chi tiết để thu thập thông tin sau khi ai đó hoàn thành nhiệm vụ",
+          "definition_en": "to question someone in detail about work or an activity they have completed in order to gather information",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "COMMUNICATION",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "debrief",
+        "vs_es": "debriefs",
+        "v2": "debriefed",
+        "v3": "debriefed",
+        "ving": "debriefing"
+      },
+      "examples": [
+        {
+          "en": "The project manager will debrief the team after the client presentation.",
+          "vi": "Quản lý dự án sẽ trao đổi chi tiết với nhóm sau buổi thuyết trình với khách hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "debrief the team",
+        "debrief participants",
+        "post-project debrief"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "follow-up-n",
+      "word": "follow-up",
+      "phonetic": {
+        "us": "/ˈfɑː.loʊ.ʌp/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành động hoặc liên hệ tiếp theo để kiểm tra tiến độ hay tiếp tục xử lý một việc đã diễn ra",
+          "definition_en": "an action or contact made after an earlier event to check progress, obtain information, or continue a process",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "COMMUNICATION",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please schedule a follow-up call with the supplier to confirm the revised delivery date.",
+          "vi": "Vui lòng lên lịch cuộc gọi tiếp theo với nhà cung cấp để xác nhận ngày giao hàng đã điều chỉnh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "follow-up call",
+        "follow-up letter",
+        "follow-up interview"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "shortfall-n",
+      "word": "shortfall",
+      "phonetic": {
+        "us": "/ˈʃɔːrt.fɑːl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản thiếu hụt so với mức cần thiết hoặc dự kiến",
+          "definition_en": "an amount by which the available level, amount, or supply is less than what is needed or expected",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The finance team identified a budget shortfall before approving the expansion plan.",
+          "vi": "Bộ phận tài chính phát hiện khoản thiếu hụt ngân sách trước khi phê duyệt kế hoạch mở rộng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "budget shortfall",
+        "funding shortfall",
+        "cover a shortfall"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "turnaround-n",
+      "word": "turnaround",
+      "phonetic": {
+        "us": "/ˈtɝːn.ɚ.aʊnd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thời gian cần để hoàn thành hoặc cung cấp một công việc, đơn hàng; sự chuyển biến tích cực trong hoạt động kinh doanh",
+          "definition_en": "the time needed to complete or supply work or an order, or a change that makes an unsuccessful business or process successful",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "SHIPPING",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The logistics provider reduced order turnaround time by improving its dispatch process.",
+          "vi": "Đơn vị logistics đã rút ngắn thời gian xử lý đơn hàng bằng cách cải thiện quy trình điều phối giao hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "turnaround time",
+        "speed up turnaround",
+        "turnaround plan"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "warehousing-n",
+      "word": "warehousing",
+      "phonetic": {
+        "us": "/ˈwer.haʊ.zɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hoạt động lưu trữ hàng hóa trong kho trước khi bán, sử dụng hoặc phân phối",
+          "definition_en": "the activity of storing goods in a warehouse before they are sold, used, or distributed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company outsourced warehousing and distribution to a regional logistics provider.",
+          "vi": "Công ty đã thuê ngoài dịch vụ kho bãi và phân phối cho một nhà cung cấp logistics trong khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "warehousing costs",
+        "warehousing contract",
+        "warehousing and distribution"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "workstation-n",
+      "word": "workstation",
+      "phonetic": {
+        "us": "/ˈwɝːkˌsteɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bàn hoặc khu vực làm việc dành cho một người, thường có máy tính; máy trạm",
+          "definition_en": "a desk or area in an office or factory where one person works, often with a computer, or the computer itself",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TECHNOLOGY",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Each employee must log in to the assigned workstation before accessing the inventory system.",
+          "vi": "Mỗi nhân viên phải đăng nhập vào máy trạm được chỉ định trước khi truy cập hệ thống kiểm kê.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "computer workstation",
+        "workstation setup",
+        "workstation equipment"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    }
+  ]
+}

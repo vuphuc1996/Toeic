@@ -93,12 +93,12 @@ class ReleaseDocSyncTests(unittest.TestCase):
 
     def test_inventory_totals_consistency_across_docs(self):
         # Current canonical vocabulary and US IPA coverage
-        self.assertIn("1,434", self.current_version)
-        self.assertIn("1,266", self.current_version)
+        self.assertIn("1,441", self.current_version)
+        self.assertIn("1,273", self.current_version)
         self.assertIn("168", self.current_version)
-        self.assertTrue((ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md").is_file())
+        self.assertTrue((ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md").is_file())
         self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md", self.docs_readme)
-        self.assertIn("1,394", self.current_version)  # immediately preceding release inventory
+        self.assertIn("1,434", self.current_version)  # immediately preceding release inventory
         self.assertIn("6/6", self.current_version)
 
         # Listening
@@ -141,8 +141,8 @@ class ReleaseDocSyncTests(unittest.TestCase):
 
         populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in records)
         missing = len(records) - populated
-        self.assertEqual((len(records), populated, missing), (1434, 1266, 168))
-        self.assertIn("1,266 / 1,434 (88.28%)", self.current_version)
+        self.assertEqual((len(records), populated, missing), (1441, 1273, 168))
+        self.assertIn("1,273 / 1,441 (88.34%)", self.current_version)
         self.assertIn("182", self.current_version)
 
         report = (ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md").read_text(encoding="utf-8")

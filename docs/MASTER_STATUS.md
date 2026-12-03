@@ -1,3 +1,12 @@
+## Candidate vocabulary data release v2.95.98 — Batch 035 (2026-12-03)
+
+- Candidate-only data release from parent HEAD `b29f67736246771c048b6e7745c1374788a12fca`; protected `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`.
+- Added seven exact-headword Cambridge-source-reviewed TOEIC/business entries: accountability-n, debrief-v, follow-up-n, shortfall-n, turnaround-n, warehousing-n and workstation-n. Six nouns + one verb; 7/7 US IPA, bilingual examples and 3+ collocations.
+- Canonical inventory: 1,434 → 1,441; populated US IPA: 1,266 → 1,273; blank backlog remains 168 (88.34% coverage). CEFR values for new senses are editorial estimates only.
+- Updated manifest, six A–Z shards, ID baseline, batch evidence, data QA regressions and release markers; SW cache revision advances v17 → v18.
+- Exact-HEAD Validate/Pages are PENDING until GitHub Actions completes for the new commit. Browser/screen-reader/offline/device QA remains UNVERIFIED; no Source Release or Production Deployment acceptance is claimed.
+- No existing canonical IDs/headwords, relationships, IndexedDB v1/learner data, question/choice IDs, answer keys, scoring, Mock eligibility or reserve pools were changed.
+
 ## Candidate validation follow-up — friendly UI cache guard repair (2026-12-03)
 
 - Validate run [47024366841](https://github.com/vuphuc1996/Toeic/actions/runs/47024366841) reached full discovery (1,086 tests) with one failure: `test_friendly_study_ui.py` still expected the old v16 cache marker.
@@ -286,7 +295,7 @@
 
 # TOEIC Dictionary — Master Status
 
-**Phiên bản mã nguồn đang kiểm kê:** v2.95.97
+**Phiên bản mã nguồn đang kiểm kê:** v2.95.98
 
 ## Previous release detail — v2.95.89
 

@@ -1,4 +1,4 @@
-"""Regression tests for exclusive v2.95.97 missing-US-IPA backlog classification."""
+"""Regression tests for the current exclusive missing-US-IPA backlog classification."""
 from __future__ import annotations
 
 import json
@@ -24,15 +24,15 @@ class IpaBacklogClassificationTests(unittest.TestCase):
         cls.result = classify_missing(cls.records)
 
     def test_canonical_ipa_balance_reconciles(self):
-        self.assertEqual(self.manifest["version"], "2.95.97")
-        self.assertEqual(self.manifest["totalWords"], 1434)
-        self.assertEqual(self.result["populated_us_ipa"], 1266)
+        self.assertEqual(self.manifest["version"], "2.95.98")
+        self.assertEqual(self.manifest["totalWords"], 1441)
+        self.assertEqual(self.result["populated_us_ipa"], 1273)
         self.assertEqual(self.result["missing_us_ipa"], EXPECTED_MISSING)
         self.assertEqual(
             self.result["populated_us_ipa"] + self.result["missing_us_ipa"],
             self.result["canonical_total"],
         )
-        self.assertEqual(self.result["coverage_percent"], 88.28)
+        self.assertEqual(self.result["coverage_percent"], 88.34)
 
     def test_four_groups_are_mutually_exclusive_and_complete(self):
         groups = self.result["groups"]
@@ -150,7 +150,7 @@ class IpaBacklogClassificationTests(unittest.TestCase):
 
     def test_report_and_ci_register_the_exclusive_audit(self):
         report = (
-            ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.97.md"
+            ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md"
         ).read_text(encoding="utf-8")
         self.assertIn("`forklift-n` is not counted in this group", report)
         self.assertIn("145** multi-word open/hyphenated compounds + **5**", report)

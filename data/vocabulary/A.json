@@ -6416,6 +6416,44 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "accountability-n",
+      "word": "accountability",
+      "phonetic": {
+        "us": "/əˌkaʊn.t̬əˈbɪl.ə.t̬i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "trách nhiệm giải trình; trách nhiệm chịu trách nhiệm và giải thích",
+          "definition_en": "the responsibility for explaining and justifying decisions or actions and accepting responsibility for their results",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The department introduced a quarterly review to improve accountability for project spending.",
+          "vi": "Bộ phận đã triển khai cuộc rà soát hằng quý để nâng cao trách nhiệm giải trình đối với chi tiêu dự án.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "corporate accountability",
+        "accountability mechanism",
+        "accountability for results"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }
