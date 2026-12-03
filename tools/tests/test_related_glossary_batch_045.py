@@ -102,7 +102,7 @@ class RelatedGlossaryBatch045Tests(unittest.TestCase):
             self.assertEqual(row["meaning_vi"], restored_rows[term]["meaning_vi"])
             anchors = {(x["headword"].casefold(), x["type"]) for x in ledger[term]["relationAnchors"]}
             self.assertEqual({(h.casefold(), kind) for h, kind in self.targets[term]}, anchors)
-        self.assertEqual(len(self.rows), 567)
+        self.assertEqual(len(self.rows), 571)
 
     def test_research_method_and_editorial_gate_are_explicit(self):
         self.assertIn("web-indexed entry excerpts", self.ledger["sourceReviewMethod"])
