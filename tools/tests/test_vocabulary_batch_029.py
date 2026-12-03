@@ -27,7 +27,8 @@ class VocabularyBatch029Tests(unittest.TestCase):
                             "patches/v2.95.96/batch-001-us-ipa-application.json",
                             "patches/v2.95.97/batch-001-us-ipa-application.json",
                             "patches/v2.95.98/batch-001-us-ipa-application.json",
-                            "patches/v2.95.98/batch-002-us-ipa-application.json"):
+                            "patches/v2.95.98/batch-002-us-ipa-application.json",
+                            "patches/v2.95.98/batch-003-us-ipa-application.json"):
             ledger = read_json(ledger_path)
             cls.ipa_operations.update({item["id"]: item["new"] for item in ledger["operations"]})
         cls.canonical = {}
