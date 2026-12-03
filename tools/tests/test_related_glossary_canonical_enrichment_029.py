@@ -43,14 +43,7 @@ class EnrichmentTests(unittest.TestCase):
         normalized=[MOD.norm(r['term']) for r in rows]
         self.assertEqual(len(normalized),len(set(normalized)))
         self.assertTrue(all(r['meaning_vi'] and r['definition_en'] and r['source'] and r['sourceHeadword'] for r in rows))
-        self.assertEqual(
-            {MOD.norm(r["term"]): (r["sourceHeadword"], r["pos"]) for r in rows},
-            {
-                "jeopardize": ("jeopardize", "v"),
-                "prohibit": ("prohibit", "v"),
-            },
-            "the two remaining exact canonical bilingual candidates stay explicit review work",
-        )
+        self.assertEqual(rows, [], "all four exact canonical relation-target candidates have been applied in Batch 048")
         self.assertTrue(all(r["meaning_vi"] and r["definition_en"] for r in rows))
         self.assertTrue(all(r["source"] == MOD.SOURCE for r in rows))
         self.assertTrue(all(r["sourceHeadword"] == r["term"] for r in rows))

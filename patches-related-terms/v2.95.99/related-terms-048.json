@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "batchId": "related-glossary-048-v2.95.99",
+  "release": "2.95.99",
+  "baseFileGitBlobSha1": "6dca50bc2415415cd9a9605e2138ff60632c0d22",
+  "count": 4,
+  "allowedFields": [
+    "term",
+    "meaning_vi",
+    "definition_en",
+    "pos",
+    "source",
+    "sourceHeadword",
+    "sourceRelease",
+    "sourceSenseIndex"
+  ],
+  "operations": [
+    {
+      "op": "add",
+      "expect": {
+        "absent": true
+      },
+      "set": {
+        "term": "conversion",
+        "meaning_vi": "sự chuyển đổi",
+        "definition_en": "the act of changing something from one form, currency, unit, or system into another",
+        "pos": "n",
+        "source": "canonical-vocabulary-senses",
+        "sourceHeadword": "conversion",
+        "sourceRelease": "2.95.99",
+        "sourceSenseIndex": 0
+      },
+      "relationEvidence": {
+        "sourceHeadword": "transition",
+        "sourceId": "transition-n",
+        "sourcePos": "n",
+        "relation": "synonym",
+        "decision": "accept",
+        "note": "A process noun describing a change. The two senses overlap at the change/process core; not claimed interchangeable in every context."
+      }
+    },
+    {
+      "op": "add",
+      "expect": {
+        "absent": true
+      },
+      "set": {
+        "term": "jeopardize",
+        "meaning_vi": "gây nguy hại; đe dọa đến",
+        "definition_en": "to put an agreement, project, or reputation at risk of harm or failure",
+        "pos": "v",
+        "source": "canonical-vocabulary-senses",
+        "sourceHeadword": "jeopardize",
+        "sourceRelease": "2.95.99",
+        "sourceSenseIndex": 0
+      },
+      "relationEvidence": {
+        "sourceHeadword": "ensure",
+        "sourceId": "ensure-v",
+        "sourcePos": "v",
+        "relation": "antonym",
+        "decision": "accept",
+        "note": "Putting an outcome at risk contrasts with making the outcome certain."
+      }
+    },
+    {
+      "op": "add",
+      "expect": {
+        "absent": true
+      },
+      "set": {
+        "term": "prohibit",
+        "meaning_vi": "nghiêm cấm; cấm",
+        "definition_en": "to officially forbid an action or item by law, policy, or rule",
+        "pos": "v",
+        "source": "canonical-vocabulary-senses",
+        "sourceHeadword": "prohibit",
+        "sourceRelease": "2.95.99",
+        "sourceSenseIndex": 0
+      },
+      "relationEvidence": {
+        "sourceHeadword": "permit",
+        "sourceId": "permit-v",
+        "sourcePos": "n/v",
+        "relation": "antonym",
+        "decision": "accept",
+        "note": "The source relation is specifically to the verb sense meaning allow; the noun sense meaning authorization is not used to establish the antonym."
+      }
+    },
+    {
+      "op": "add",
+      "expect": {
+        "absent": true
+      },
+      "set": {
+        "term": "purchasing",
+        "meaning_vi": "việc mua hàng",
+        "definition_en": "the organized business activity of buying supplies, services, or goods for a company",
+        "pos": "n",
+        "source": "canonical-vocabulary-senses",
+        "sourceHeadword": "purchasing",
+        "sourceRelease": "2.95.99",
+        "sourceSenseIndex": 0
+      },
+      "relationEvidence": {
+        "sourceHeadword": "procurement",
+        "sourceId": "procurement-n",
+        "sourcePos": "n",
+        "relation": "synonym",
+        "decision": "accept",
+        "note": "Both denote the organizational activity of obtaining goods or services."
+      }
+    }
+  ]
+}

@@ -82,7 +82,7 @@ class RelatedGlossaryBatch047Tests(unittest.TestCase):
 
     def test_quality_audit_reflects_batch_047_resolution(self):
         audit = qa_mod.audit(self.glossary["terms"])
-        self.assertEqual(audit["entries"], 567)
+        self.assertEqual(audit["entries"], 571)
         self.assertEqual(audit["flagged_entries"], 2)
         self.assertEqual(audit["issue_counts"].get("placeholder-definition", 0), 0)
         self.assertEqual(audit["issue_counts"].get("missing-source-provenance", 0), 0)
