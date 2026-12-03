@@ -7,7 +7,7 @@
 - Appended records to A, D, F, S, T and W shards; refreshed manifest integrity, exact canonical ID baseline, source evidence report and data regression tests.
 - Updated active release markers to v2.95.98 and Service Worker cache revision friendly-study-v18.
 - Candidate-only. Exact-HEAD Validate and Pages results are pending; installed-PWA/offline and physical-device verification remain separate unverified gates. Protected main remains unchanged.
- 
+
 ## Candidate validation follow-up — friendly UI cache guard repair (2026-12-03)
 
 - Validate run [47024366841](https://github.com/vuphuc1996/Toeic/actions/runs/47024366841) completed 1,086-test discovery and reported one remaining stale literal: `test_friendly_study_ui.py` expected the old `friendly-study-v16` token.
