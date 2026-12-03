@@ -4120,6 +4120,162 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "deadlock-n",
+      "word": "deadlock",
+      "phonetic": {
+        "us": "/ˈded.lɑːk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thế bế tắc khi các bên không thể đạt được thỏa thuận",
+          "definition_en": "a situation during talks in which neither side will compromise and no progress is possible",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MEETING",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A mediator stepped in to break the deadlock between union leaders and plant managers.",
+          "vi": "Một hòa giải viên đã vào cuộc để phá vỡ thế bế tắc giữa lãnh đạo công đoàn và quản lý nhà máy.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "break a deadlock",
+        "reach a deadlock",
+        "contract deadlock"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "demographics-n",
+      "word": "demographics",
+      "phonetic": {
+        "us": "/ˌdem.əˈɡræf.ɪks/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "số liệu thống kê về đặc điểm dân cư như độ tuổi, thu nhập và nghề nghiệp",
+          "definition_en": "statistical data describing groups within a population by age, income, or occupation",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Marketing analysts studied local demographics before choosing a site for the flagship store.",
+          "vi": "Các nhà phân tích tiếp thị đã nghiên cứu dữ liệu nhân khẩu học địa phương trước khi chọn địa điểm mở cửa hàng chính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "customer demographics",
+        "target demographics",
+        "changing demographics"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "dismissal-n",
+      "word": "dismissal",
+      "phonetic": {
+        "us": "/dɪˈsmɪs.əl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quyết định sa thải nhân viên hoặc bác bỏ một đề nghị",
+          "definition_en": "the act of officially removing an employee from a job or rejecting a formal claim",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Repeated violations of data privacy rules can lead to immediate dismissal.",
+          "vi": "Việc tái phạm quy định bảo mật dữ liệu có thể dẫn đến quyết định sa thải ngay lập tức.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "unfair dismissal",
+        "immediate dismissal",
+        "dismissal notice"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "downsize-v",
+      "word": "downsize",
+      "phonetic": {
+        "us": "/ˈdaʊn.saɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thu hẹp quy mô nhân sự hoặc cơ sở hoạt động để cắt giảm chi phí",
+          "definition_en": "to reduce the number of employees or scale of operations to make a business leaner",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HR",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "downsize",
+        "vs_es": "downsizes",
+        "v2": "downsized",
+        "v3": "downsized",
+        "ving": "downsizing"
+      },
+      "examples": [
+        {
+          "en": "Rather than lay off engineers, the firm decided to downsize its rented office space.",
+          "vi": "Thay vì cắt giảm kỹ sư, công ty quyết định thu hẹp diện tích văn phòng đi thuê.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "downsize operations",
+        "downsize the workforce",
+        "downsize office space"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

@@ -19,7 +19,7 @@ class WordFamilyBatch027Tests(unittest.TestCase):
         cls.report = audit_mod.load_source(ROOT)
 
     def test_canonical_headword_and_graph_counts(self):
-        self.assertEqual(self.report["headwords"], 1441)
+        self.assertEqual(self.report["headwords"], 1491)
         self.assertEqual(self.report["headwords_with_family"], 331)
         self.assertEqual(self.report["link_count"], 428)
         self.assertEqual(len(self.report["missing_targets"]), 50)
@@ -33,7 +33,10 @@ class WordFamilyBatch027Tests(unittest.TestCase):
         batch_035 = json.loads((ROOT / "data/vocabulary/batch-035.json").read_text(encoding="utf-8"))
         self.assertEqual(len(batch_035["words"]), 7)
         self.assertTrue(all(row.get("word_family") == [] for row in batch_035["words"]))
-        self.assertEqual(self.report["headwords"], 1441)
+        batch_036 = json.loads((ROOT / "data/vocabulary/batch-036.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(batch_036["words"]), 50)
+        self.assertTrue(all(row.get("word_family") == [] for row in batch_036["words"]))
+        self.assertEqual(self.report["headwords"], 1491)
         self.assertEqual(self.report["link_count"], 428)
 
     def test_structural_integrity_zero_defects(self):

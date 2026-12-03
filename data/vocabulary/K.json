@@ -248,7 +248,9 @@
     {
       "id": "key-performance-indicator-n",
       "word": "key performance indicator",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˌkiː pɚˈfɔːr.məns ˌɪn.də.keɪ.t̬ɚ/"
+      },
       "senses": [
         {
           "pos": "n",

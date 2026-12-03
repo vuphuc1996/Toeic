@@ -22,13 +22,16 @@ class VocabularyBatch029Tests(unittest.TestCase):
         cls.batch_033 = read_json("data/vocabulary/batch-033.json")
         cls.batch_034 = read_json("data/vocabulary/batch-034.json")
         cls.batch_035 = read_json("data/vocabulary/batch-035.json")
+        cls.batch_036 = read_json("data/vocabulary/batch-036.json")
         cls.ipa_operations = {}
         for ledger_path in ("patches/v2.95.95/batch-001-us-ipa-application.json",
                             "patches/v2.95.96/batch-001-us-ipa-application.json",
                             "patches/v2.95.97/batch-001-us-ipa-application.json",
                             "patches/v2.95.98/batch-001-us-ipa-application.json",
                             "patches/v2.95.98/batch-002-us-ipa-application.json",
-                            "patches/v2.95.98/batch-003-us-ipa-application.json"):
+                            "patches/v2.95.98/batch-003-us-ipa-application.json",
+                            "patches/v2.95.98/batch-004-us-ipa-application.json",
+                            "patches/v2.95.98/batch-005-us-ipa-application.json"):
             ledger = read_json(ledger_path)
             cls.ipa_operations.update({item["id"]: item["new"] for item in ledger["operations"]})
         cls.canonical = {}
@@ -48,8 +51,8 @@ class VocabularyBatch029Tests(unittest.TestCase):
         self.assertEqual(len(self.batch["words"]), 60)
         ids = [row["id"] for row in self.batch["words"]]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(self.manifest["totalWords"], 1441)
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1434)
+        self.assertEqual(self.manifest["totalWords"], 1491)
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1441)
         profile_1221 = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1221)
         expected_lineage = (
             ids
@@ -58,10 +61,11 @@ class VocabularyBatch029Tests(unittest.TestCase):
             + [row["id"] for row in self.batch_033["words"]]
             + [row["id"] for row in self.batch_034["words"]]
             + [row["id"] for row in self.batch_035["words"]]
+            + [row["id"] for row in self.batch_036["words"]]
         )
         self.assertEqual(profile_1221["releaseAdditionIds"], expected_lineage)
-        self.assertEqual(len(profile_1221["releaseAdditionIds"]), 220)
-        self.assertEqual(1221 + len(expected_lineage), 1441)
+        self.assertEqual(len(profile_1221["releaseAdditionIds"]), 270)
+        self.assertEqual(1221 + len(expected_lineage), 1491)
         self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
         self.assertEqual(self.batch["ipaSummary"]["populated"], 0)
         self.assertEqual(self.batch["ipaSummary"]["leftBlank"], 60)

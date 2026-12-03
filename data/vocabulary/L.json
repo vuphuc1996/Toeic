@@ -1517,7 +1517,9 @@
     {
       "id": "lost-and-found-n",
       "word": "lost and found",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˌlɑːst.ənˈfaʊnd/"
+      },
       "senses": [
         {
           "pos": "n",

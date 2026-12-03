@@ -2,7 +2,7 @@
   "version": "2.95.98",
   "vocabulary": {
     "headwords": 1441,
-    "ipa_us": 1298,
+    "ipa_us": 1311,
     "word_family": 331,
     "verb_forms": 365,
     "collocations": 1271,
@@ -11,8 +11,8 @@
   },
   "vocabularyFieldCoverage": {
     "ipa_us": {
-      "count": 1298,
-      "percent": 90.1
+      "count": 1311,
+      "percent": 91.0
     },
     "word_family": {
       "count": 331,

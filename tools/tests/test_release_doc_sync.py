@@ -93,26 +93,26 @@ class ReleaseDocSyncTests(unittest.TestCase):
 
     def test_inventory_totals_consistency_across_docs(self):
         # Current canonical vocabulary and US IPA coverage
-        self.assertIn("1,441", self.current_version)
-        self.assertIn("1,298", self.current_version)
-        self.assertIn("143", self.current_version)
-        self.assertTrue((ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md").is_file())
-        self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md", self.docs_readme)
-        self.assertIn("1,434", self.current_version)  # immediately preceding release inventory
+        self.assertIn("1,491", self.current_version)
+        self.assertIn("1,361", self.current_version)
+        self.assertIn("130", self.current_version)
+        self.assertTrue((ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.99.md").is_file())
+        self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.99.md", self.docs_readme)
+        self.assertIn("1,441", self.current_version)  # immediately preceding release inventory
         self.assertIn("6/6", self.current_version)
 
     def test_progress_index_doc_sync(self):
-        progress_json_path = ROOT / "docs/reports/PROJECT_PROGRESS_INDEX_v2.95.98.json"
-        progress_md_path = ROOT / "docs/reports/PROJECT_PROGRESS_INDEX_v2.95.98.md"
+        progress_json_path = ROOT / "docs/reports/PROJECT_PROGRESS_INDEX_v2.95.99.json"
+        progress_md_path = ROOT / "docs/reports/PROJECT_PROGRESS_INDEX_v2.95.99.md"
         self.assertTrue(progress_json_path.is_file())
         self.assertTrue(progress_md_path.is_file())
 
         progress_json = json.loads(progress_json_path.read_text(encoding="utf-8"))
         progress_md = progress_md_path.read_text(encoding="utf-8")
 
-        self.assertEqual(progress_json.get("weightedIndexPercent"), 85.73)
-        self.assertIn("85.73%", progress_md)
-        self.assertIn("1,441/3,000", progress_md)
+        self.assertEqual(progress_json.get("weightedIndexPercent"), 86.06)
+        self.assertIn("86.06%", progress_md)
+        self.assertIn("1,491/3,000", progress_md)
         self.assertIn("32/33", progress_md)
 
         # Ensure no stale figures in progress index prose
@@ -120,8 +120,8 @@ class ReleaseDocSyncTests(unittest.TestCase):
         self.assertNotIn("149 blank records", progress_md)
 
         # Backlog summary heading matches table counts
-        backlog_md = (ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md").read_text(encoding="utf-8")
-        self.assertIn("## Human-review classification of the 143 remaining blank records", backlog_md)
+        backlog_md = (ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.99.md").read_text(encoding="utf-8")
+        self.assertIn("## Human-review classification of the 130 remaining blank records", backlog_md)
         self.assertNotIn("classification of the 149 remaining blank records", backlog_md)
 
         # Listening
@@ -164,12 +164,12 @@ class ReleaseDocSyncTests(unittest.TestCase):
 
         populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in records)
         missing = len(records) - populated
-        self.assertEqual((len(records), populated, missing), (1441, 1298, 143))
-        self.assertIn("1,298 / 1,441 (90.08%)", self.current_version)
+        self.assertEqual((len(records), populated, missing), (1491, 1361, 130))
+        self.assertIn("1,361 / 1,491 (91.28%)", self.current_version)
         self.assertIn("182", self.current_version)
 
-        report = (ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md").read_text(encoding="utf-8")
-        self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md", self.docs_readme)
+        report = (ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.99.md").read_text(encoding="utf-8")
+        self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.99.md", self.docs_readme)
         declared_by_letter = {
             letter: int(count)
             for letter, count in re.findall(r"[|]\s*([A-Z])\s*[|]\s*(\d+)\s*(?=[|])", report)
@@ -183,32 +183,27 @@ class ReleaseDocSyncTests(unittest.TestCase):
             declared_by_cefr,
             {level: count for level, count in actual_by_cefr.items() if level in {"A2", "B1", "B2", "C1"}},
         )
-        self.assertEqual(sum(declared_by_letter.values()), 143)
-        self.assertEqual(sum(declared_by_cefr.values()), 143)
-
+        self.assertEqual(sum(declared_by_letter.values()), 130)
+        self.assertEqual(sum(declared_by_cefr.values()), 130)
 
     def test_current_candidate_release_gate_evidence_is_consistent(self):
-        source_sha = "c8e4fba09881ae6a0be48ccd6979fe541ae21880"
+        predecessor_sha = "c8e4fba09881ae6a0be48ccd6979fe541ae21880"
         validate_run = "47057554605"
         pages_run = "47057552308"
-        acceptance = (ROOT / "docs/reports/CANDIDATE_QA_ACCEPTANCE_v2.95.98.md").read_text(encoding="utf-8")
-        change_manifest = (ROOT / "docs/reports/CHANGE_MANIFEST_v2.95.98.md").read_text(encoding="utf-8")
+        acceptance = (ROOT / "docs/reports/CANDIDATE_QA_ACCEPTANCE_v2.95.99.md").read_text(encoding="utf-8")
+        change_manifest = (ROOT / "docs/reports/CHANGE_MANIFEST_v2.95.99.md").read_text(encoding="utf-8")
 
         for document in (self.readme, self.docs_readme, self.current_version, self.master_status, acceptance, change_manifest):
-            with self.subTest(document_sha=source_sha):
-                self.assertIn(source_sha, document)
+            with self.subTest(document_sha=predecessor_sha):
+                self.assertIn(predecessor_sha, document)
                 self.assertIn(validate_run, document)
                 self.assertIn(pages_run, document)
 
-        self.assertIn("Candidate CI Verified | **PASS**", acceptance)
-        self.assertIn("Pages Deployment Verified | **PASS**", acceptance)
-        self.assertIn("1,108 tests, OK", acceptance)
-        self.assertIn("185/185", acceptance)
         self.assertIn("Source Release Accepted | **PENDING**", acceptance)
         self.assertIn("Installed-PWA / Offline Verified | **UNVERIFIED**", acceptance)
-        self.assertIn("Production Deployment Accepted on main | **NOT ACCEPTED**", acceptance)
-        self.assertIn("1,298 / 1,441 (90.08%)", change_manifest)
-        self.assertIn("143** blank", change_manifest)
+        self.assertIn("Production Deployment Accepted on `main` | **NOT ACCEPTED**", acceptance)
+        self.assertIn("1,361 / 1,491 (91.28%)", change_manifest)
+        self.assertIn("130** blank", change_manifest)
 
     def test_ci_registers_release_doc_sync_test(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")

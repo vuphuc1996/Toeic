@@ -22,6 +22,7 @@ class VocabularyBatch032Tests(unittest.TestCase):
         cls.batch33 = read_json("data/vocabulary/batch-033.json")
         cls.batch34 = read_json("data/vocabulary/batch-034.json")
         cls.batch35 = read_json("data/vocabulary/batch-035.json")
+        cls.batch36 = read_json("data/vocabulary/batch-036.json")
         cls.ipa_operations = {}
         cls.ipa_blank_value_restore_ids = set()
         for ledger_path in ("patches/v2.95.95/batch-001-us-ipa-application.json",
@@ -33,7 +34,9 @@ class VocabularyBatch032Tests(unittest.TestCase):
                             "patches/v2.95.97/batch-006-us-ipa-application.json",
                             "patches/v2.95.98/batch-001-us-ipa-application.json",
                             "patches/v2.95.98/batch-002-us-ipa-application.json",
-                            "patches/v2.95.98/batch-003-us-ipa-application.json"):
+                            "patches/v2.95.98/batch-003-us-ipa-application.json",
+                            "patches/v2.95.98/batch-004-us-ipa-application.json",
+                            "patches/v2.95.98/batch-005-us-ipa-application.json"):
             ledger = read_json(ledger_path)
             cls.ipa_operations.update({item["id"]: item["new"] for item in ledger["operations"]})
             if ledger.get("batch") in {"IPA-006", "IPA-007", "IPA-008", "IPA-009"}:
@@ -56,21 +59,22 @@ class VocabularyBatch032Tests(unittest.TestCase):
         self.assertEqual(len(self.batch["words"]), 40)
         ids = [row["id"] for row in self.batch["words"]]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(self.manifest["version"], "2.95.98")
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1434)
-        self.assertEqual(self.manifest["totalWords"], 1441)
+        self.assertEqual(self.manifest["version"], "2.95.99")
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1441)
+        self.assertEqual(self.manifest["totalWords"], 1491)
         batch33_ids = [row["id"] for row in self.batch33["words"]]
         batch34_ids = [row["id"] for row in self.batch34["words"]]
         batch35_ids = [row["id"] for row in self.batch35["words"]]
-        self.assertEqual(self.manifest["releaseAdditionIds"], batch35_ids)
+        batch36_ids = [row["id"] for row in self.batch36["words"]]
+        self.assertEqual(self.manifest["releaseAdditionIds"], batch36_ids)
         self.assertEqual(self.batch33["count"], 40)
         self.assertEqual(self.batch33["version"], "2.95.94")
         self.assertEqual(self.batch34["count"], 40)
         self.assertEqual(self.batch34["version"], "2.95.97")
         profile = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1314)
-        self.assertEqual(profile["releaseAdditionIds"], ids + batch33_ids + batch34_ids + batch35_ids)
-        self.assertEqual(len(profile["releaseAdditionIds"]), 127)
-        self.assertEqual(1314 + len(profile["releaseAdditionIds"]), 1441)
+        self.assertEqual(profile["releaseAdditionIds"], ids + batch33_ids + batch34_ids + batch35_ids + batch36_ids)
+        self.assertEqual(len(profile["releaseAdditionIds"]), 177)
+        self.assertEqual(1314 + len(profile["releaseAdditionIds"]), 1491)
         self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
         self.assertEqual(self.batch["ipaSummary"]["populated"], 0)
         self.assertEqual(self.batch["ipaSummary"]["leftBlank"], 40)
@@ -116,11 +120,11 @@ class VocabularyBatch032Tests(unittest.TestCase):
                  for level in ("A1", "A2", "B1", "B2", "C1")}
         self.assertEqual(delta, {"A1": 0, "A2": 2, "B1": 16, "B2": 13, "C1": 9})
         self.assertEqual(self.batch["cefrDelta"], delta)
-        self.assertEqual(self.manifest["cefrLevels"], {"A1": 61, "A2": 246, "B1": 393, "B2": 577, "C1": 164})
+        self.assertEqual(self.manifest["cefrLevels"], {"A1": 61, "A2": 246, "B1": 395, "B2": 603, "C1": 186})
 
     def test_canonical_baseline_matches_the_full_release_inventory(self):
         canonical_ids = sorted(self.canonical)
-        self.assertEqual(self.baseline["count"], 1441)
+        self.assertEqual(self.baseline["count"], 1491)
         self.assertEqual(self.baseline["ids"], canonical_ids)
         self.assertEqual(self.baseline["idSetSha256"], hashlib.sha256("\n".join(canonical_ids).encode("utf-8")).hexdigest())
 
@@ -180,7 +184,11 @@ class VocabularyBatch032Tests(unittest.TestCase):
                     row["id"] for row in self.batch35["words"]
                     if row["word"][0].upper() == letter
                 ]
-                self.assertEqual([row["id"] for row in suffix], expected_suffix + batch33_suffix + batch34_suffix + batch35_suffix)
+                batch36_suffix = [
+                    row["id"] for row in self.batch36["words"]
+                    if row["word"][0].upper() == letter
+                ]
+                self.assertEqual([row["id"] for row in suffix], expected_suffix + batch33_suffix + batch34_suffix + batch35_suffix + batch36_suffix)
                 self.assertTrue(all(row["id"] not in batch_ids for row in prefix))
 
     def test_notice_period_and_import_quota_pass_headword_specific_content_guards(self):

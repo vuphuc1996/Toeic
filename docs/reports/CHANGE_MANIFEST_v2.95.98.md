@@ -20,18 +20,18 @@ Date: 2026-12-03 · Branch: `candidate` · Base release: v2.95.97
 | `tools/tests/test_ipa_review_batch_v29598_ipa010.py`, `test_ipa_review_batch_v29598_ipa011.py`, `test_ipa_review_batch_v29598_ipa012.py` | Dedicated source, identity, CEFR, shard-integrity, backlog and protected-invariant regressions |
 | `tools/tests/test_vocabulary_batch_028.py` through `test_vocabulary_batch_035.py` | Historical append-only reconstructions allow only IPA-ledger-authorized `phonetic.us` differences; all other snapshot fields remain guarded |
 | `tools/tests/test_ipa_backlog_classification.py`, `test_missing_ipa_current_inventory.py`, `test_release_doc_sync.py` and historical IPA suites | Updated current inventory checks and release documentation reconciliation for IPA-012 |
-| `sw.js`, `tools/tests/test_regression_hardening_v29597.py` | Service Worker cache advanced to `friendly-study-v21` so clients refresh the modified vocabulary shards; application/data version remains 2.95.98 |
+| `sw.js`, `tools/tests/test_regression_hardening_v29597.py` | Service Worker cache advanced to `friendly-study-v22` so clients refresh `app.js` and the modified vocabulary shards; application/data version remains 2.95.98 |
 | `README.md`, `docs/README.md`, `docs/MASTER_STATUS.md`, `docs/versions/CURRENT_VERSION.md`, `docs/CHANGELOG.md` | Release overview, source evidence, inventory, gate status, changelog and protected-main status |
 | `.github/workflows/validate-data.yml` | Registers the Batch 035 and IPA-010/011/012 regression suites |
 
 ## Inventory delta
 
 - Canonical headwords: **1,434 → 1,441** (+7).
-- Current US IPA: **1,298 / 1,441 (90.08%)** populated; **143** blank after IPA-010 (5), IPA-011 (14) and IPA-012 (6) applied twenty-five exact-headword pronunciations.
-- The 143 remaining blanks are mutually exclusive: **120** multi-word compounds + **5** multi-POS divergent headwords + **4** competing US variants + **14** policy-locked/specialized.
+- Current US IPA: **1,311 / 1,441 (90.98%)** populated; **130** blank after IPA-010 (5), IPA-011 (14), IPA-012 (6), IPA-013 (6) and IPA-014 (7) applied thirty-eight exact-headword pronunciations.
+- The 130 remaining blanks are mutually exclusive: **107** multi-word compounds + **5** multi-POS divergent headwords + **4** competing US variants + **14** policy-locked/specialized.
 - Batch 035: **6 nouns + 1 verb**; seven records have Cambridge US pronunciation evidence, bilingual examples and collocations.
 - CEFR values for the seven Batch 035 additions remain editorial estimates, not official CEFR certifications.
-- Service Worker cache revision: `friendly-study-v21`; app/data version: **v2.95.98**.
+- Service Worker cache revision: `friendly-study-v22`; app/data version: **v2.95.98**.
 
 ## Protected scope
 

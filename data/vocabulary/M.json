@@ -1836,6 +1836,120 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "manifest-n",
+      "word": "manifest",
+      "phonetic": {
+        "us": "/ˈmæn.ə.fest/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bản kê khai chi tiết hàng hóa hoặc hành khách trên tàu, máy bay",
+          "definition_en": "an official written list of all cargo or passengers carried by a ship or aircraft",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Warehouse clerks matched each pallet barcode against the carrier's shipping manifest.",
+          "vi": "Nhân viên kho đối chiếu từng mã vạch pallet với bản kê khai vận chuyển của hãng tàu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "shipping manifest",
+        "cargo manifest",
+        "passenger manifest"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "maturity-n",
+      "word": "maturity",
+      "phonetic": {
+        "us": "/məˈtʃʊr.ə.t̬i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ngày đáo hạn của khoản đầu tư hoặc sự chín chắn, trưởng thành",
+          "definition_en": "the date when a bond or loan must be repaid, or the state of being fully developed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Corporate bonds reach maturity after five years and pay back the full principal.",
+          "vi": "Trái phiếu doanh nghiệp đến hạn thanh toán sau năm năm và hoàn trả toàn bộ tiền gốc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "maturity date",
+        "reach maturity",
+        "market maturity"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "merchandising-n",
+      "word": "merchandising",
+      "phonetic": {
+        "us": "/ˈmɝː.tʃən.daɪ.zɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghệ thuật trưng bày và xúc tiến bán hàng tại điểm bán lẻ",
+          "definition_en": "the planning and presentation of retail products in stores or online to increase sales",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "SHOPPING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Seasonal window merchandising boosted weekend foot traffic across all twelve outlets.",
+          "vi": "Việc trưng bày tủ kính theo mùa đã tăng lượng khách ghé thăm cuối tuần tại cả mười hai cửa hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "visual merchandising",
+        "merchandising display",
+        "retail merchandising"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

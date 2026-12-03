@@ -1,3 +1,9 @@
+## Candidate release v2.95.99 — Vocabulary Batch 036 + IPA-013/014 reconciliation (2026-12-03)
+
+- Reconciled IPA-013 (`batch-004`) and IPA-014 (`batch-005`) ledgers and bumped Service Worker `UI_CACHE_REVISION` (`friendly-study-v21` → `friendly-study-v22`).
+- Appended **50** source-verified TOEIC/business headwords in **Batch 036** (35 nouns, 14 verbs, 1 adjective; 50/50 US IPA populated), increasing canonical inventory **1,441 → 1,491** and US IPA coverage **1,311 → 1,361 (91.28%)** while keeping the 130 blank records untouched.
+- Protected `main` remains `256ca21461e78a7685bed773ddd622a64050e33a`; historical v2.95.87 (`9a469e8b35fe50aac8c23a41640fb7d2741cd095`, runs `46348913430` / `46348913087`) and v2.95.98 (`c8e4fba09881ae6a0be48ccd6979fe541ae21880`, runs `47057554605` / `47057552308`) remain predecessor history only.
+
 ## Candidate QA follow-up v2.95.98 — IPA-012 exact compound-headword US IPA (2026-12-03)
 
 - Applied **6** exact-headword Cambridge US pronunciations to existing single-sense noun records: balance sheet, employment agency, job description, loading bay, service charge and working capital.
@@ -322,7 +328,7 @@
 
 # TOEIC Dictionary — Master Status
 
-**Phiên bản mã nguồn đang kiểm kê:** v2.95.98
+**Phiên bản mã nguồn đang kiểm kê:** v2.95.99
 
 ## Previous release detail — v2.95.89
 

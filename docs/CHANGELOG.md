@@ -1,3 +1,11 @@
+## v2.95.99 — Batch 037 integrated vocabulary expansion, quality remediation & QA hardening (2026-12-03)
+
+- Added **50** source-verified canonical TOEIC/business headwords in Batch 036 (`addendum` through `wholesaler`: 35 nouns, 14 verbs, 1 adjective), increasing the canonical vocabulary from 1,441 to **1,491** (+50).
+- Every Batch 036 addition carries exact Cambridge Dictionary headword/POS verification, explicit US IPA (`50/50`), bilingual Vietnamese/English examples, and three collocations (`docs/reports/VOCABULARY_BATCH_036_SOURCE_VERIFICATION_v2.95.99.md`).
+- Canonical US IPA coverage rises from 1,311 / 1,441 (90.98%) to **1,361 / 1,491 (91.28%)**; the curated missing-US-IPA backlog remains cleanly unchanged at **130**.
+- Preserved append-only prefixes across all 16 touched vocabulary shards, refreshed all 44 manifest SHA-1 integrity fingerprints, updated `tools/baseline-ids.json` (1,491 IDs), and updated all 14 migration repair profiles in `data/manifest.json`.
+- Synchronized active release version markers to **v2.95.99** (`UI_CACHE_REVISION = friendly-study-v22`). Protected `main` remains untouched.
+
 ## Candidate QA follow-up v2.95.98 — IPA-012 exact compound-headword US pronunciations (2026-12-03)
 
 - Applied six Cambridge-source-backed US IPA values to exact existing noun headwords: balance sheet, employment agency, job description, loading bay, service charge and working capital.

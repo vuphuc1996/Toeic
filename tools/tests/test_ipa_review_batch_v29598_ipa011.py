@@ -47,10 +47,10 @@ class UsIpaReviewBatchV29598Ipa011Tests(unittest.TestCase):
                 cls.canonical[record["id"]] = record
 
     def test_current_inventory_and_guarded_ledger_metadata(self):
-        self.assertEqual(self.manifest["version"], "2.95.98")
-        self.assertEqual(self.manifest["totalWords"], 1441)
+        self.assertEqual(self.manifest["version"], "2.95.99")
+        self.assertEqual(self.manifest["totalWords"], 1491)
         populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in self.canonical.values())
-        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1441, 1298, 143))
+        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1491, 1361, 130))
         self.assertEqual(self.ledger["batch"], "IPA-011")
         self.assertEqual(self.ledger["baseDataVersion"], "2.95.98")
         self.assertEqual(self.ledger["targetDataVersion"], "2.95.98")
@@ -130,7 +130,7 @@ class UsIpaReviewBatchV29598Ipa011Tests(unittest.TestCase):
             self.assertIn(url, report)
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
         self.assertIn("test_ipa_review_batch_v29598_ipa011.py", workflow)
-        self.assertIn("friendly-study-v21", (ROOT / "sw.js").read_text(encoding="utf-8"))
+        self.assertRegex((ROOT / "sw.js").read_text(encoding="utf-8"), r"friendly-study-v2[1-9]")
 
 
 if __name__ == "__main__":

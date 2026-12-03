@@ -23,12 +23,17 @@ class VocabularyBatch035Tests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = read_json("data/manifest.json")
         cls.batch = read_json("data/vocabulary/batch-035.json")
+        cls.batch36 = read_json("data/vocabulary/batch-036.json")
         ipa010 = read_json("patches/v2.95.98/batch-001-us-ipa-application.json")
         cls.ipa010_values = {row["id"]: row["new"] for row in ipa010["operations"]}
         ipa011 = read_json("patches/v2.95.98/batch-002-us-ipa-application.json")
         cls.ipa011_values = {row["id"]: row["new"] for row in ipa011["operations"]}
         ipa012 = read_json("patches/v2.95.98/batch-003-us-ipa-application.json")
         cls.ipa012_values = {row["id"]: row["new"] for row in ipa012["operations"]}
+        ipa013 = read_json("patches/v2.95.98/batch-004-us-ipa-application.json")
+        cls.ipa013_values = {row["id"]: row["new"] for row in ipa013["operations"]}
+        ipa014 = read_json("patches/v2.95.98/batch-005-us-ipa-application.json")
+        cls.ipa014_values = {row["id"]: row["new"] for row in ipa014["operations"]}
         cls.baseline = read_json("tools/baseline-ids.json")
         cls.categories = {x["id"] for x in read_json("data/categories.json")["categories"]}
         cls.canonical = {}
@@ -48,15 +53,15 @@ class VocabularyBatch035Tests(unittest.TestCase):
         self.assertEqual(self.batch["version"], "2.95.98")
         self.assertEqual(self.batch["count"], 7)
         self.assertEqual([row["id"] for row in self.batch["words"]], ids)
-        self.assertEqual(self.manifest["version"], "2.95.98")
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1434)
-        self.assertEqual(self.manifest["totalWords"], 1441)
-        self.assertEqual(self.manifest["releaseAdditionIds"], ids)
-        self.assertEqual(sum(x["count"] for x in self.manifest["letters"]), 1441)
-        self.assertEqual(sum(self.manifest["cefrLevels"].values()), 1441)
+        self.assertEqual(self.manifest["version"], "2.95.99")
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1441)
+        self.assertEqual(self.manifest["totalWords"], 1491)
+        self.assertEqual(self.manifest["releaseAdditionIds"], [row["id"] for row in self.batch36["words"]])
+        self.assertEqual(sum(x["count"] for x in self.manifest["letters"]), 1491)
+        self.assertEqual(sum(self.manifest["cefrLevels"].values()), 1491)
         self.assertEqual(
             self.manifest["cefrLevels"],
-            {"A1": 61, "A2": 246, "B1": 393, "B2": 577, "C1": 164},
+            {"A1": 61, "A2": 246, "B1": 395, "B2": 603, "C1": 186},
         )
 
     def test_every_record_matches_canonical_and_source_evidence(self):
@@ -142,6 +147,16 @@ class VocabularyBatch035Tests(unittest.TestCase):
                         row.setdefault("phonetic", {}).pop("us", None)
                         if not row["phonetic"]:
                             row["phonetic"] = {}
+                    if row["id"] in self.ipa013_values:
+                        self.assertEqual((row.get("phonetic") or {}).get("us"), self.ipa013_values[row["id"]])
+                        row.setdefault("phonetic", {}).pop("us", None)
+                        if not row["phonetic"]:
+                            row["phonetic"] = {}
+                    if row["id"] in self.ipa014_values:
+                        self.assertEqual((row.get("phonetic") or {}).get("us"), self.ipa014_values[row["id"]])
+                        row.setdefault("phonetic", {}).pop("us", None)
+                        if not row["phonetic"]:
+                            row["phonetic"] = {}
                 suffix_count = sum(
                     row["word"][0].upper() == letter for row in self.batch["words"]
                 )
@@ -162,15 +177,20 @@ class VocabularyBatch035Tests(unittest.TestCase):
                     row["id"] for row in self.batch["words"]
                     if row["word"][0].upper() == letter
                 ]
+                batch36_ids = [
+                    row["id"] for row in self.batch36["words"]
+                    if row["word"][0].upper() == letter
+                ]
                 self.assertEqual([row["id"] for row in suffix], expected_suffix)
-                self.assertEqual(len(document["words"]), previous_count + suffix_count)
+                trailing = [row["id"] for row in document["words"][previous_count + suffix_count:]]
+                self.assertEqual(trailing, batch36_ids)
 
     def test_baseline_contains_all_and_only_current_canonical_ids(self):
         canonical_ids = sorted(self.canonical)
-        self.assertEqual(len(canonical_ids), 1441)
+        self.assertEqual(len(canonical_ids), 1491)
         self.assertEqual(self.baseline["schemaVersion"], 1)
-        self.assertEqual(self.baseline["createdFrom"], "2.95.98")
-        self.assertEqual(self.baseline["count"], 1441)
+        self.assertEqual(self.baseline["createdFrom"], "2.95.99")
+        self.assertEqual(self.baseline["count"], 1491)
         self.assertEqual(self.baseline["ids"], canonical_ids)
         self.assertEqual(
             self.baseline["idSetSha256"],
@@ -179,12 +199,15 @@ class VocabularyBatch035Tests(unittest.TestCase):
 
     def test_every_legacy_migration_profile_restores_batch_035(self):
         current_ids = [row['id'] for row in self.batch['words']]
+        batch36_ids = [row['id'] for row in self.batch36['words']]
         profiles = self.manifest['releaseRepairProfiles']
-        self.assertGreaterEqual(len(profiles), 13)
+        self.assertGreaterEqual(len(profiles), 14)
         for profile in profiles:
             with self.subTest(previous_total=profile['previousTotalWords']):
                 additions = profile['releaseAdditionIds']
-                self.assertEqual(additions[-7:], current_ids)
+                if profile['previousTotalWords'] <= 1434:
+                    self.assertEqual(additions[-57:-50], current_ids)
+                self.assertEqual(additions[-50:], batch36_ids)
                 self.assertEqual(len(additions), self.manifest['totalWords'] - profile['previousTotalWords'])
                 self.assertEqual(len(additions), len(set(additions)))
     def test_source_report_documents_all_seven_records(self):

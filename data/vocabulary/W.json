@@ -1497,6 +1497,44 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "wholesaler-n",
+      "word": "wholesaler",
+      "phonetic": {
+        "us": "/ˈhoʊlˌseɪ.lɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhà bán buôn chuyên phân phối số lượng lớn hàng hóa cho cửa hàng bán lẻ",
+          "definition_en": "a business that sells goods in large quantities to retailers rather than final consumers",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "SHOPPING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Independent grocers rely on regional wholesalers for chilled produce deliveries.",
+          "vi": "Các cửa hàng tạp hóa độc lập dựa vào nhà bán buôn trong vùng để nhập rau quả bảo quản lạnh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "regional wholesaler",
+        "authorized wholesaler",
+        "wholesaler network"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

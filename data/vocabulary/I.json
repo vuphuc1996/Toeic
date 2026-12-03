@@ -2847,6 +2847,82 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "importer-n",
+      "word": "importer",
+      "phonetic": {
+        "us": "/ɪmˈpɔːr.t̬ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "doanh nghiệp hoặc cá nhân nhập khẩu hàng hóa từ nước ngoài",
+          "definition_en": "a company or person that brings goods into a country from abroad for sale",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Every licensed importer must file customs declarations before containers leave the port.",
+          "vi": "Mỗi nhà nhập khẩu có giấy phép phải nộp tờ khai hải quan trước khi container rời cảng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "licensed importer",
+        "major importer",
+        "importer of record"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "infringement-n",
+      "word": "infringement",
+      "phonetic": {
+        "us": "/ɪnˈfrɪndʒ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành vi xâm phạm bản quyền, thương hiệu hoặc quyền lợi hợp pháp",
+          "definition_en": "an illegal act that violates a copyright, patent, trademark, or legal rule",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "TECHNOLOGY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Our brand team monitors online marketplaces to prevent trademark infringement.",
+          "vi": "Đội ngũ thương hiệu theo dõi các sàn trực tuyến để ngăn chặn hành vi xâm phạm nhãn hiệu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "copyright infringement",
+        "patent infringement",
+        "trademark infringement"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

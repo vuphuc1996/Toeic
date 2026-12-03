@@ -1893,6 +1893,132 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "offload-v",
+      "word": "offload",
+      "phonetic": {
+        "us": "/ˈɑːf.loʊd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "dỡ hàng hóa khỏi xe tải, tàu thuyền hoặc chuyển bớt công việc sang bên khác",
+          "definition_en": "to remove cargo from a vehicle or ship, or transfer unwanted tasks or assets elsewhere",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "offload",
+        "vs_es": "offloads",
+        "v2": "offloaded",
+        "v3": "offloaded",
+        "ving": "offloading"
+      },
+      "examples": [
+        {
+          "en": "Dock crews need two forklifts to offload refrigerated crates before 7 a.m.",
+          "vi": "Đội bến bãi cần hai xe nâng để dỡ các kiện hàng lạnh trước 7 giờ sáng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "offload cargo",
+        "offload inventory",
+        "offload routine tasks"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "offset-v",
+      "word": "offset",
+      "phonetic": {
+        "us": "/ˌɑːfˈset/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bù đắp hoặc cân bằng một khoản chi phí hay tác động bất lợi",
+          "definition_en": "to balance one cost or disadvantage against an equal opposing advantage",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "offset",
+        "vs_es": "offsets",
+        "v2": "offset",
+        "v3": "offset",
+        "ving": "offsetting"
+      },
+      "examples": [
+        {
+          "en": "Higher subscription renewals helped offset rising cloud infrastructure expenses this quarter.",
+          "vi": "Tỷ lệ gia hạn gói thuê bao cao hơn đã giúp bù đắp chi phí hạ tầng đám mây tăng trong quý này.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "offset costs",
+        "offset losses",
+        "offset carbon emissions"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "outgoing-adj",
+      "word": "outgoing",
+      "phonetic": {
+        "us": "/ˈaʊt.ɡoʊ.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "sắp rời nhiệm sở; đi ra ngoài; cởi mở thân thiện trong giao tiếp",
+          "definition_en": "leaving an official position soon, sent outward, or friendly and sociable with people",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "COMMUNICATION",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The outgoing director spent two weeks handing over active client accounts to her successor.",
+          "vi": "Giám đốc sắp mãn nhiệm dành hai tuần bàn giao các tài khoản khách hàng đang hoạt động cho người kế nhiệm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "outgoing director",
+        "outgoing mail",
+        "outgoing shipments"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

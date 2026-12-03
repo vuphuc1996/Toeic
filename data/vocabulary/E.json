@@ -3030,7 +3030,9 @@
     {
       "id": "excess-baggage-n",
       "word": "excess baggage",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ɪkˌses ˈbæɡ.ɪdʒ/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -3405,6 +3407,208 @@
         "an equitable resolution"
       ],
       "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "embezzlement-n",
+      "word": "embezzlement",
+      "phonetic": {
+        "us": "/ɪmˈbez.əl.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành vi biển thủ công quỹ hoặc tiền được giao quản lý",
+          "definition_en": "the crime of secretly stealing money or property that has been placed in one's care",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Dual-signature payment controls help prevent embezzlement inside accounting departments.",
+          "vi": "Cơ chế kiểm soát thanh toán hai chữ ký giúp ngăn ngừa biển thủ trong phòng kế toán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prevent embezzlement",
+        "embezzlement case",
+        "charged with embezzlement"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "endowment-n",
+      "word": "endowment",
+      "phonetic": {
+        "us": "/ɪnˈdaʊ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quỹ tài trợ dài hạn dùng tiền lãi để hỗ trợ tổ chức giáo dục hoặc nghiên cứu",
+          "definition_en": "money donated to an institution whose investment income supports ongoing programs",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "EDUCATION",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Alumni donations expanded the college endowment to support more technical scholarships.",
+          "vi": "Khoản đóng góp của cựu sinh viên đã mở rộng quỹ tài trợ của trường để cấp thêm học bổng kỹ thuật.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "endowment fund",
+        "university endowment",
+        "manage an endowment"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "entitle-v",
+      "word": "entitle",
+      "phonetic": {
+        "us": "/ɪnˈtaɪ.t̬əl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trao quyền hợp pháp hoặc cho phép ai đó được hưởng một chế độ",
+          "definition_en": "to give someone the official right to receive a benefit, service, or privilege",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "entitle",
+        "vs_es": "entitles",
+        "v2": "entitled",
+        "v3": "entitled",
+        "ving": "entitling"
+      },
+      "examples": [
+        {
+          "en": "Gold membership cards entitle travelers to complimentary access in all airport lounges.",
+          "vi": "Thẻ thành viên hạng vàng cho phép hành khách sử dụng miễn phí toàn bộ phòng chờ sân bay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "entitle members to",
+        "entitle employees to leave",
+        "be entitled to compensation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "equity-n",
+      "word": "equity",
+      "phonetic": {
+        "us": "/ˈek.wə.t̬i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vốn chủ sở hữu hoặc giá trị tài sản ròng sau khi trừ nợ",
+          "definition_en": "the value of ownership in a company or property after subtracting all debts",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Founders retained majority equity while raising capital from two institutional investors.",
+          "vi": "Các nhà sáng lập vẫn giữ phần lớn vốn cổ phần khi huy động vốn từ hai nhà đầu tư tổ chức.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "private equity",
+        "shareholder equity",
+        "equity stake"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "exhibit-v",
+      "word": "exhibit",
+      "phonetic": {
+        "us": "/ɪɡˈzɪb.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trưng bày sản phẩm tại triển lãm hoặc thể hiện rõ một phẩm chất",
+          "definition_en": "to display products publicly at a trade show or clearly demonstrate a quality",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "exhibit",
+        "vs_es": "exhibits",
+        "v2": "exhibited",
+        "v3": "exhibited",
+        "ving": "exhibiting"
+      },
+      "examples": [
+        {
+          "en": "Over forty robotics manufacturers will exhibit their automated loaders at next month's expo.",
+          "vi": "Hơn bốn mươi hãng chế tạo robot sẽ trưng bày máy bốc xếp tự động tại triển lãm tháng tới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "exhibit at a trade fair",
+        "exhibit new products",
+        "exhibit strong growth"
+      ],
+      "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
     }
   ]

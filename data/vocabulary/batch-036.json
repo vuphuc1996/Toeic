@@ -1,0 +1,2639 @@
+{
+  "schemaVersion": 1,
+  "batch": "036",
+  "version": "2.95.99",
+  "focus": "Major source-verified TOEIC/business expansion across HR, finance, procurement, logistics, compliance, and customer operations.",
+  "count": 50,
+  "editorialStatus": "source_verified_editorial_estimate",
+  "sourcePolicy": "Exact Cambridge headwords and explicit US pronunciation transcriptions only. No IPA inferred from spelling or converted from another dictionary. CEFR values are editorial estimates by sense, not official certification.",
+  "sources": [
+    "docs/reports/VOCABULARY_BATCH_036_SOURCE_VERIFICATION_v2.95.99.md"
+  ],
+  "posSummary": {
+    "adj": 1,
+    "n": 35,
+    "v": 14
+  },
+  "ipaSummary": {
+    "populated": 50,
+    "leftBlank": 0
+  },
+  "reciprocalLinksSummary": {
+    "addedReciprocalLinks": 0
+  },
+  "cefrDelta": {
+    "A1": 0,
+    "A2": 0,
+    "B1": 2,
+    "B2": 26,
+    "C1": 22
+  },
+  "previousLetterCounts": {
+    "A": 157,
+    "B": 58,
+    "C": 195,
+    "D": 98,
+    "E": 83,
+    "F": 53,
+    "I": 71,
+    "M": 44,
+    "O": 46,
+    "P": 118,
+    "R": 117,
+    "S": 121,
+    "W": 39
+  },
+  "previousLetterGitBlobSha1": {
+    "A": "80fb92619a58994483966dcd204a2bbdd7bdadb6",
+    "B": "c41bc5585f8c2f66024f3cda0b7e459c32ad4b7c",
+    "C": "59008f45f3f2b87825915cc84a1c4cb60a213587",
+    "D": "0addc6fa414ab7c1cef97a0629a9c81fc3ffc93a",
+    "E": "7d2d6e0433d7de29900b1363e6786d7e34675128",
+    "F": "3e9d461ec789b453181e333a4615ab56dfdf285b",
+    "I": "dc0db51cabb7809f2666b6e2af1a6bc879a52189",
+    "M": "1c7cc0fc852693d23d294af172e3f7986000ac50",
+    "O": "6db5e7a959cf386a559666035d34b01a3a2fe51a",
+    "P": "23ced834f7cac8e56da9a2fa3dae7a8a3966d0cd",
+    "R": "b2e7c72343f2021ff83823c68d146d3da9a1ff77",
+    "S": "a3203543ad4fe9828c73641938f873031904e41b",
+    "W": "8af9cce596fd46ca3b1c1462b87c2d70b8eb81b5"
+  },
+  "sourceEvidence": [
+    {
+      "id": "addendum-n",
+      "word": "addendum",
+      "pos": "n",
+      "phonetic": {
+        "us": "/əˈden.dəm/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/addendum",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/addendum",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "arbitrator-n",
+      "word": "arbitrator",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈɑːr.bə.treɪ.t̬ɚ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/arbitrator",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/arbitrator",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "bidding-n",
+      "word": "bidding",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈbɪd.ɪŋ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/bidding",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/bidding",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "brainstorm-v",
+      "word": "brainstorm",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈbreɪn.stɔːrm/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/brainstorm",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/brainstorm",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "buyout-n",
+      "word": "buyout",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈbaɪ.aʊt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/buyout",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/buyout",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "capitalize-v",
+      "word": "capitalize",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈkæp.ə.t̬əl.aɪz/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/capitalize",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/capitalize",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "caretaker-n",
+      "word": "caretaker",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈkerˌteɪ.kɚ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/caretaker",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/caretaker",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "checklist-n",
+      "word": "checklist",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈtʃek.lɪst/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/checklist",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/checklist",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "concede-v",
+      "word": "concede",
+      "pos": "v",
+      "phonetic": {
+        "us": "/kənˈsiːd/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/concede",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/concede",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "concur-v",
+      "word": "concur",
+      "pos": "v",
+      "phonetic": {
+        "us": "/kənˈkɝː/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/concur",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/concur",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "conformance-n",
+      "word": "conformance",
+      "pos": "n",
+      "phonetic": {
+        "us": "/kənˈfɔːr.məns/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/conformance",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/conformance",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "custodian-n",
+      "word": "custodian",
+      "pos": "n",
+      "phonetic": {
+        "us": "/kʌsˈtoʊ.di.ən/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/custodian",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/custodian",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "customization-n",
+      "word": "customization",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˌkʌs.tə.məˈzeɪ.ʃən/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/customization",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/customization",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "deadlock-n",
+      "word": "deadlock",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈded.lɑːk/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/deadlock",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/deadlock",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "demographics-n",
+      "word": "demographics",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˌdem.əˈɡræf.ɪks/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/demographics",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/demographics",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "dismissal-n",
+      "word": "dismissal",
+      "pos": "n",
+      "phonetic": {
+        "us": "/dɪˈsmɪs.əl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/dismissal",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/dismissal",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "downsize-v",
+      "word": "downsize",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈdaʊn.saɪz/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/downsize",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/downsize",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "embezzlement-n",
+      "word": "embezzlement",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ɪmˈbez.əl.mənt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/embezzlement",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/embezzlement",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "endowment-n",
+      "word": "endowment",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ɪnˈdaʊ.mənt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/endowment",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/endowment",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "entitle-v",
+      "word": "entitle",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ɪnˈtaɪ.t̬əl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/entitle",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/entitle",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "equity-n",
+      "word": "equity",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈek.wə.t̬i/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/equity",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/equity",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "exhibit-v",
+      "word": "exhibit",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ɪɡˈzɪb.ɪt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/exhibit",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/exhibit",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "fabricate-v",
+      "word": "fabricate",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈfæb.rɪ.keɪt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/fabricate",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/fabricate",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "forfeiture-n",
+      "word": "forfeiture",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈfɔːr.fə.tʃɚ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/forfeiture",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/forfeiture",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "importer-n",
+      "word": "importer",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ɪmˈpɔːr.t̬ɚ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/importer",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/importer",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "infringement-n",
+      "word": "infringement",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ɪnˈfrɪndʒ.mənt/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/infringement",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/infringement",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "manifest-n",
+      "word": "manifest",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈmæn.ə.fest/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/manifest",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/manifest",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "maturity-n",
+      "word": "maturity",
+      "pos": "n",
+      "phonetic": {
+        "us": "/məˈtʃʊr.ə.t̬i/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/maturity",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/maturity",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "merchandising-n",
+      "word": "merchandising",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈmɝː.tʃən.daɪ.zɪŋ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/merchandising",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/merchandising",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "offload-v",
+      "word": "offload",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈɑːf.loʊd/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/offload",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/offload",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "offset-v",
+      "word": "offset",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˌɑːfˈset/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/offset",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/offset",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "outgoing-adj",
+      "word": "outgoing",
+      "pos": "adj",
+      "phonetic": {
+        "us": "/ˈaʊt.ɡoʊ.ɪŋ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/outgoing",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/outgoing",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "patronage-n",
+      "word": "patronage",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈpæt.rə.nɪdʒ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/patronage",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/patronage",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "preside-v",
+      "word": "preside",
+      "pos": "v",
+      "phonetic": {
+        "us": "/prɪˈzaɪd/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/preside",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/preside",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "protocol-n",
+      "word": "protocol",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈproʊ.t̬ə.kɑːl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/protocol",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/protocol",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "ratify-v",
+      "word": "ratify",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈræt̬.ə.faɪ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/ratify",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/ratify",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "readership-n",
+      "word": "readership",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈriː.dɚ.ʃɪp/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/readership",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/readership",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "reclaim-v",
+      "word": "reclaim",
+      "pos": "v",
+      "phonetic": {
+        "us": "/rɪˈkleɪm/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/reclaim",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/reclaim",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "recourse-n",
+      "word": "recourse",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈriː.kɔːrs/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/recourse",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/recourse",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "redemption-n",
+      "word": "redemption",
+      "pos": "n",
+      "phonetic": {
+        "us": "/rɪˈdemp.ʃən/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/redemption",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/redemption",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "referral-n",
+      "word": "referral",
+      "pos": "n",
+      "phonetic": {
+        "us": "/rɪˈfɝː.əl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/referral",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/referral",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "remediation-n",
+      "word": "remediation",
+      "pos": "n",
+      "phonetic": {
+        "us": "/rɪˌmiː.diˈeɪ.ʃən/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/remediation",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/remediation",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "revocation-n",
+      "word": "revocation",
+      "pos": "n",
+      "phonetic": {
+        "us": "/re.vəˈkeɪ.ʃən/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/revocation",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/revocation",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "safeguard-n",
+      "word": "safeguard",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈseɪf.ɡɑːrd/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/safeguard",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/safeguard",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "shipper-n",
+      "word": "shipper",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈʃɪp.ɚ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/shipper",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/shipper",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "sponsorship-n",
+      "word": "sponsorship",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈspɑːn.sɚ.ʃɪp/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/sponsorship",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/sponsorship",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "standardize-v",
+      "word": "standardize",
+      "pos": "v",
+      "phonetic": {
+        "us": "/ˈstæn.dɚ.daɪz/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/standardize",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/standardize",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "stipulation-n",
+      "word": "stipulation",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˌstɪp.jəˈleɪ.ʃən/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/stipulation",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/stipulation",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "stockpile-n",
+      "word": "stockpile",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈstɑːk.paɪl/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/stockpile",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/stockpile",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    },
+    {
+      "id": "wholesaler-n",
+      "word": "wholesaler",
+      "pos": "n",
+      "phonetic": {
+        "us": "/ˈhoʊlˌseɪ.lɚ/"
+      },
+      "source": "Cambridge Dictionary — English & US pronunciation",
+      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/wholesaler",
+      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/wholesaler",
+      "verificationStatus": "source_verified_us_ipa_v2.95.99"
+    }
+  ],
+  "words": [
+    {
+      "id": "addendum-n",
+      "word": "addendum",
+      "phonetic": {
+        "us": "/əˈden.dəm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phụ lục bổ sung vào cuối hợp đồng hoặc tài liệu",
+          "definition_en": "a section of additional text added at the end of a contract, book, or formal document",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Legal counsel prepared a two-page addendum to clarify the revised warranty schedule.",
+          "vi": "Bộ phận pháp chế đã soạn phụ lục bổ sung dài hai trang để làm rõ lịch bảo hành sửa đổi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "contract addendum",
+        "signed addendum",
+        "attach an addendum"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "arbitrator-n",
+      "word": "arbitrator",
+      "phonetic": {
+        "us": "/ˈɑːr.bə.treɪ.t̬ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "trọng tài viên độc lập đứng ra phân xử tranh chấp",
+          "definition_en": "an independent person officially appointed to settle a disagreement without going to court",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Both parties agreed to let an external arbitrator resolve the vendor fee dispute.",
+          "vi": "Cả hai bên đồng ý để trọng tài viên bên ngoài phân xử tranh chấp phí nhà cung cấp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "independent arbitrator",
+        "appoint an arbitrator",
+        "arbitrator ruling"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "bidding-n",
+      "word": "bidding",
+      "phonetic": {
+        "us": "/ˈbɪd.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hoạt động đấu thầu hoặc trả giá để giành hợp đồng",
+          "definition_en": "the act of offering a price to buy something or win a contract in competition with others",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "BUSINESS",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Competitive bidding for the warehouse renovation closes at noon on Friday.",
+          "vi": "Đợt đấu thầu cạnh tranh cho dự án cải tạo nhà kho sẽ đóng vào trưa thứ Sáu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "competitive bidding",
+        "bidding process",
+        "open for bidding"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "brainstorm-v",
+      "word": "brainstorm",
+      "phonetic": {
+        "us": "/ˈbreɪn.stɔːrm/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cùng thảo luận nhanh để đưa ra nhiều ý tưởng giải quyết vấn đề",
+          "definition_en": "to discuss ideas rapidly as a group in order to solve a problem or plan a project",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "brainstorm",
+        "vs_es": "brainstorms",
+        "v2": "brainstormed",
+        "v3": "brainstormed",
+        "ving": "brainstorming"
+      },
+      "examples": [
+        {
+          "en": "Product designers gathered in Room B to brainstorm packaging improvements for export orders.",
+          "vi": "Nhóm thiết kế sản phẩm họp tại phòng B để cùng đề xuất ý tưởng cải tiến bao bì xuất khẩu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "brainstorm ideas",
+        "brainstorm solutions",
+        "brainstorming session"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "buyout-n",
+      "word": "buyout",
+      "phonetic": {
+        "us": "/ˈbaɪ.aʊt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thương vụ mua lại phần lớn cổ phần để nắm quyền kiểm soát doanh nghiệp",
+          "definition_en": "the purchase of enough shares in a company to gain full control over it",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Management announced a buyout of the regional distributor late yesterday afternoon.",
+          "vi": "Ban giám đốc thông báo thương vụ mua lại đơn vị phân phối khu vực vào cuối chiều qua.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "management buyout",
+        "corporate buyout",
+        "buyout offer"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "capitalize-v",
+      "word": "capitalize",
+      "phonetic": {
+        "us": "/ˈkæp.ə.t̬əl.aɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tận dụng cơ hội để thu lợi hoặc ghi nhận chi phí thành tài sản vốn",
+          "definition_en": "to take advantage of a situation for business gain, or to record spending as a capital asset",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "capitalize",
+        "vs_es": "capitalizes",
+        "v2": "capitalized",
+        "v3": "capitalized",
+        "ving": "capitalizing"
+      },
+      "examples": [
+        {
+          "en": "Our sales branch wants to capitalize on rising demand for energy-efficient appliances.",
+          "vi": "Chi nhánh bán hàng của chúng tôi muốn tận dụng nhu cầu tăng cao đối với thiết bị tiết kiệm điện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "capitalize on demand",
+        "capitalize costs",
+        "heavily capitalized"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "caretaker-n",
+      "word": "caretaker",
+      "phonetic": {
+        "us": "/ˈkerˌteɪ.kɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhân viên trông coi và bảo trì tòa nhà hoặc cơ sở vật chất",
+          "definition_en": "a person employed to look after a building and carry out minor repairs",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "HR",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Ask the building caretaker to unlock the conference wing before the guests arrive.",
+          "vi": "Hãy nhờ người trông coi tòa nhà mở khóa khu phòng hội nghị trước khi khách đến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "building caretaker",
+        "full-time caretaker",
+        "caretaker duties"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "checklist-n",
+      "word": "checklist",
+      "phonetic": {
+        "us": "/ˈtʃek.lɪst/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "danh sách các mục cần kiểm tra hoặc hoàn thành theo thứ tự",
+          "definition_en": "a written list of tasks or items to inspect so nothing important is missed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "OFFICE",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Technicians must sign the safety checklist after inspecting each conveyor motor.",
+          "vi": "Kỹ thuật viên phải ký vào bảng kiểm an toàn sau khi kiểm tra từng động cơ băng tải.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "safety checklist",
+        "inspection checklist",
+        "onboarding checklist"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "concede-v",
+      "word": "concede",
+      "phonetic": {
+        "us": "/kənˈsiːd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nhượng bộ hoặc thừa nhận một điểm bất lợi trong đàm phán",
+          "definition_en": "to admit reluctantly that something is true or allow a demand during negotiations",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "LEGAL",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "concede",
+        "vs_es": "concedes",
+        "v2": "conceded",
+        "v3": "conceded",
+        "ving": "conceding"
+      },
+      "examples": [
+        {
+          "en": "After hours of talks, the supplier chose to concede a five-percent volume discount.",
+          "vi": "Sau nhiều giờ trao đổi, nhà cung cấp quyết định nhượng bộ mức chiết khấu năm phần trăm theo số lượng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "concede a discount",
+        "concede a point",
+        "reluctantly concede"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "concur-v",
+      "word": "concur",
+      "phonetic": {
+        "us": "/kənˈkɝː/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đồng tình hoặc nhất trí với nhận định của người khác",
+          "definition_en": "to agree formally with an opinion, decision, or conclusion reached by others",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "BUSINESS",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "concur",
+        "vs_es": "concurs",
+        "v2": "concurred",
+        "v3": "concurred",
+        "ving": "concurring"
+      },
+      "examples": [
+        {
+          "en": "External auditors concur with the controller's recommendation to tighten expense approvals.",
+          "vi": "Kiểm toán viên độc lập nhất trí với đề xuất của kế toán trưởng về việc siết chặt duyệt chi phí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "concur with the findings",
+        "strongly concur",
+        "board members concur"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "conformance-n",
+      "word": "conformance",
+      "phonetic": {
+        "us": "/kənˈfɔːr.məns/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự tuân thủ đúng tiêu chuẩn kỹ thuật hoặc quy định đã ban hành",
+          "definition_en": "the state of obeying official standards, specifications, or established rules",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Every electrical component ships with a certificate verifying conformance to EU standards.",
+          "vi": "Mỗi linh kiện điện đều đi kèm chứng nhận xác minh sự tuân thủ các tiêu chuẩn của EU.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "conformance testing",
+        "certificate of conformance",
+        "strict conformance"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "custodian-n",
+      "word": "custodian",
+      "phonetic": {
+        "us": "/kʌsˈtoʊ.di.ən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người giữ gìn, bảo quản tài sản, hồ sơ hoặc cơ sở vật chất",
+          "definition_en": "someone responsible for protecting and maintaining property, records, or a public building",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "BANKING",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The night custodian reported a leaking pipe near the ground-floor mailroom.",
+          "vi": "Nhân viên bảo quản ca đêm đã báo cáo một đường ống rò rỉ gần phòng thư tầng trệt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "asset custodian",
+        "school custodian",
+        "records custodian"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "customization-n",
+      "word": "customization",
+      "phonetic": {
+        "us": "/ˌkʌs.tə.məˈzeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc tùy chỉnh sản phẩm hoặc dịch vụ theo yêu cầu riêng của khách hàng",
+          "definition_en": "the process of modifying a product or service to suit an individual customer's needs",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "MARKETING",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Software customization adds two weeks to our standard enterprise deployment schedule.",
+          "vi": "Việc tùy chỉnh phần mềm làm tăng thêm hai tuần vào lịch triển khai doanh nghiệp tiêu chuẩn của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "product customization",
+        "customization options",
+        "mass customization"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "deadlock-n",
+      "word": "deadlock",
+      "phonetic": {
+        "us": "/ˈded.lɑːk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thế bế tắc khi các bên không thể đạt được thỏa thuận",
+          "definition_en": "a situation during talks in which neither side will compromise and no progress is possible",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MEETING",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A mediator stepped in to break the deadlock between union leaders and plant managers.",
+          "vi": "Một hòa giải viên đã vào cuộc để phá vỡ thế bế tắc giữa lãnh đạo công đoàn và quản lý nhà máy.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "break a deadlock",
+        "reach a deadlock",
+        "contract deadlock"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "demographics-n",
+      "word": "demographics",
+      "phonetic": {
+        "us": "/ˌdem.əˈɡræf.ɪks/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "số liệu thống kê về đặc điểm dân cư như độ tuổi, thu nhập và nghề nghiệp",
+          "definition_en": "statistical data describing groups within a population by age, income, or occupation",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Marketing analysts studied local demographics before choosing a site for the flagship store.",
+          "vi": "Các nhà phân tích tiếp thị đã nghiên cứu dữ liệu nhân khẩu học địa phương trước khi chọn địa điểm mở cửa hàng chính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "customer demographics",
+        "target demographics",
+        "changing demographics"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "dismissal-n",
+      "word": "dismissal",
+      "phonetic": {
+        "us": "/dɪˈsmɪs.əl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quyết định sa thải nhân viên hoặc bác bỏ một đề nghị",
+          "definition_en": "the act of officially removing an employee from a job or rejecting a formal claim",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Repeated violations of data privacy rules can lead to immediate dismissal.",
+          "vi": "Việc tái phạm quy định bảo mật dữ liệu có thể dẫn đến quyết định sa thải ngay lập tức.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "unfair dismissal",
+        "immediate dismissal",
+        "dismissal notice"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "downsize-v",
+      "word": "downsize",
+      "phonetic": {
+        "us": "/ˈdaʊn.saɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thu hẹp quy mô nhân sự hoặc cơ sở hoạt động để cắt giảm chi phí",
+          "definition_en": "to reduce the number of employees or scale of operations to make a business leaner",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HR",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "downsize",
+        "vs_es": "downsizes",
+        "v2": "downsized",
+        "v3": "downsized",
+        "ving": "downsizing"
+      },
+      "examples": [
+        {
+          "en": "Rather than lay off engineers, the firm decided to downsize its rented office space.",
+          "vi": "Thay vì cắt giảm kỹ sư, công ty quyết định thu hẹp diện tích văn phòng đi thuê.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "downsize operations",
+        "downsize the workforce",
+        "downsize office space"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "embezzlement-n",
+      "word": "embezzlement",
+      "phonetic": {
+        "us": "/ɪmˈbez.əl.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành vi biển thủ công quỹ hoặc tiền được giao quản lý",
+          "definition_en": "the crime of secretly stealing money or property that has been placed in one's care",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Dual-signature payment controls help prevent embezzlement inside accounting departments.",
+          "vi": "Cơ chế kiểm soát thanh toán hai chữ ký giúp ngăn ngừa biển thủ trong phòng kế toán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prevent embezzlement",
+        "embezzlement case",
+        "charged with embezzlement"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "endowment-n",
+      "word": "endowment",
+      "phonetic": {
+        "us": "/ɪnˈdaʊ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quỹ tài trợ dài hạn dùng tiền lãi để hỗ trợ tổ chức giáo dục hoặc nghiên cứu",
+          "definition_en": "money donated to an institution whose investment income supports ongoing programs",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "EDUCATION",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Alumni donations expanded the college endowment to support more technical scholarships.",
+          "vi": "Khoản đóng góp của cựu sinh viên đã mở rộng quỹ tài trợ của trường để cấp thêm học bổng kỹ thuật.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "endowment fund",
+        "university endowment",
+        "manage an endowment"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "entitle-v",
+      "word": "entitle",
+      "phonetic": {
+        "us": "/ɪnˈtaɪ.t̬əl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trao quyền hợp pháp hoặc cho phép ai đó được hưởng một chế độ",
+          "definition_en": "to give someone the official right to receive a benefit, service, or privilege",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "entitle",
+        "vs_es": "entitles",
+        "v2": "entitled",
+        "v3": "entitled",
+        "ving": "entitling"
+      },
+      "examples": [
+        {
+          "en": "Gold membership cards entitle travelers to complimentary access in all airport lounges.",
+          "vi": "Thẻ thành viên hạng vàng cho phép hành khách sử dụng miễn phí toàn bộ phòng chờ sân bay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "entitle members to",
+        "entitle employees to leave",
+        "be entitled to compensation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "equity-n",
+      "word": "equity",
+      "phonetic": {
+        "us": "/ˈek.wə.t̬i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vốn chủ sở hữu hoặc giá trị tài sản ròng sau khi trừ nợ",
+          "definition_en": "the value of ownership in a company or property after subtracting all debts",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Founders retained majority equity while raising capital from two institutional investors.",
+          "vi": "Các nhà sáng lập vẫn giữ phần lớn vốn cổ phần khi huy động vốn từ hai nhà đầu tư tổ chức.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "private equity",
+        "shareholder equity",
+        "equity stake"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "exhibit-v",
+      "word": "exhibit",
+      "phonetic": {
+        "us": "/ɪɡˈzɪb.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trưng bày sản phẩm tại triển lãm hoặc thể hiện rõ một phẩm chất",
+          "definition_en": "to display products publicly at a trade show or clearly demonstrate a quality",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "exhibit",
+        "vs_es": "exhibits",
+        "v2": "exhibited",
+        "v3": "exhibited",
+        "ving": "exhibiting"
+      },
+      "examples": [
+        {
+          "en": "Over forty robotics manufacturers will exhibit their automated loaders at next month's expo.",
+          "vi": "Hơn bốn mươi hãng chế tạo robot sẽ trưng bày máy bốc xếp tự động tại triển lãm tháng tới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "exhibit at a trade fair",
+        "exhibit new products",
+        "exhibit strong growth"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "fabricate-v",
+      "word": "fabricate",
+      "phonetic": {
+        "us": "/ˈfæb.rɪ.keɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chế tạo linh kiện từ vật liệu thô hoặc bịa đặt thông tin sai sự thật",
+          "definition_en": "to manufacture parts or structures from raw materials, or to invent false details",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "QUALITY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "fabricate",
+        "vs_es": "fabricates",
+        "v2": "fabricated",
+        "v3": "fabricated",
+        "ving": "fabricating"
+      },
+      "examples": [
+        {
+          "en": "The local workshop can fabricate custom steel brackets within four business days.",
+          "vi": "Xưởng cơ khí địa phương có thể gia công giá đỡ thép theo yêu cầu trong vòng bốn ngày làm việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "fabricate steel frames",
+        "custom fabricate",
+        "fabricate components"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "forfeiture-n",
+      "word": "forfeiture",
+      "phonetic": {
+        "us": "/ˈfɔːr.fə.tʃɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc bị mất quyền lợi hoặc tiền đặt cọc do vi phạm điều khoản",
+          "definition_en": "the loss of property, money, or a legal right as a penalty for breaking terms",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Canceling the booth reservation inside seven days results in forfeiture of the deposit.",
+          "vi": "Hủy đặt gian hàng trong vòng bảy ngày sẽ dẫn đến việc mất khoản tiền đặt cọc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "deposit forfeiture",
+        "forfeiture clause",
+        "risk forfeiture"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "importer-n",
+      "word": "importer",
+      "phonetic": {
+        "us": "/ɪmˈpɔːr.t̬ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "doanh nghiệp hoặc cá nhân nhập khẩu hàng hóa từ nước ngoài",
+          "definition_en": "a company or person that brings goods into a country from abroad for sale",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Every licensed importer must file customs declarations before containers leave the port.",
+          "vi": "Mỗi nhà nhập khẩu có giấy phép phải nộp tờ khai hải quan trước khi container rời cảng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "licensed importer",
+        "major importer",
+        "importer of record"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "infringement-n",
+      "word": "infringement",
+      "phonetic": {
+        "us": "/ɪnˈfrɪndʒ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành vi xâm phạm bản quyền, thương hiệu hoặc quyền lợi hợp pháp",
+          "definition_en": "an illegal act that violates a copyright, patent, trademark, or legal rule",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "TECHNOLOGY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Our brand team monitors online marketplaces to prevent trademark infringement.",
+          "vi": "Đội ngũ thương hiệu theo dõi các sàn trực tuyến để ngăn chặn hành vi xâm phạm nhãn hiệu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "copyright infringement",
+        "patent infringement",
+        "trademark infringement"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "manifest-n",
+      "word": "manifest",
+      "phonetic": {
+        "us": "/ˈmæn.ə.fest/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bản kê khai chi tiết hàng hóa hoặc hành khách trên tàu, máy bay",
+          "definition_en": "an official written list of all cargo or passengers carried by a ship or aircraft",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Warehouse clerks matched each pallet barcode against the carrier's shipping manifest.",
+          "vi": "Nhân viên kho đối chiếu từng mã vạch pallet với bản kê khai vận chuyển của hãng tàu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "shipping manifest",
+        "cargo manifest",
+        "passenger manifest"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "maturity-n",
+      "word": "maturity",
+      "phonetic": {
+        "us": "/məˈtʃʊr.ə.t̬i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ngày đáo hạn của khoản đầu tư hoặc sự chín chắn, trưởng thành",
+          "definition_en": "the date when a bond or loan must be repaid, or the state of being fully developed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Corporate bonds reach maturity after five years and pay back the full principal.",
+          "vi": "Trái phiếu doanh nghiệp đến hạn thanh toán sau năm năm và hoàn trả toàn bộ tiền gốc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "maturity date",
+        "reach maturity",
+        "market maturity"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "merchandising-n",
+      "word": "merchandising",
+      "phonetic": {
+        "us": "/ˈmɝː.tʃən.daɪ.zɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghệ thuật trưng bày và xúc tiến bán hàng tại điểm bán lẻ",
+          "definition_en": "the planning and presentation of retail products in stores or online to increase sales",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "SHOPPING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Seasonal window merchandising boosted weekend foot traffic across all twelve outlets.",
+          "vi": "Việc trưng bày tủ kính theo mùa đã tăng lượng khách ghé thăm cuối tuần tại cả mười hai cửa hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "visual merchandising",
+        "merchandising display",
+        "retail merchandising"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "offload-v",
+      "word": "offload",
+      "phonetic": {
+        "us": "/ˈɑːf.loʊd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "dỡ hàng hóa khỏi xe tải, tàu thuyền hoặc chuyển bớt công việc sang bên khác",
+          "definition_en": "to remove cargo from a vehicle or ship, or transfer unwanted tasks or assets elsewhere",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "offload",
+        "vs_es": "offloads",
+        "v2": "offloaded",
+        "v3": "offloaded",
+        "ving": "offloading"
+      },
+      "examples": [
+        {
+          "en": "Dock crews need two forklifts to offload refrigerated crates before 7 a.m.",
+          "vi": "Đội bến bãi cần hai xe nâng để dỡ các kiện hàng lạnh trước 7 giờ sáng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "offload cargo",
+        "offload inventory",
+        "offload routine tasks"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "offset-v",
+      "word": "offset",
+      "phonetic": {
+        "us": "/ˌɑːfˈset/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bù đắp hoặc cân bằng một khoản chi phí hay tác động bất lợi",
+          "definition_en": "to balance one cost or disadvantage against an equal opposing advantage",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "offset",
+        "vs_es": "offsets",
+        "v2": "offset",
+        "v3": "offset",
+        "ving": "offsetting"
+      },
+      "examples": [
+        {
+          "en": "Higher subscription renewals helped offset rising cloud infrastructure expenses this quarter.",
+          "vi": "Tỷ lệ gia hạn gói thuê bao cao hơn đã giúp bù đắp chi phí hạ tầng đám mây tăng trong quý này.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "offset costs",
+        "offset losses",
+        "offset carbon emissions"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "outgoing-adj",
+      "word": "outgoing",
+      "phonetic": {
+        "us": "/ˈaʊt.ɡoʊ.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "sắp rời nhiệm sở; đi ra ngoài; cởi mở thân thiện trong giao tiếp",
+          "definition_en": "leaving an official position soon, sent outward, or friendly and sociable with people",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "COMMUNICATION",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The outgoing director spent two weeks handing over active client accounts to her successor.",
+          "vi": "Giám đốc sắp mãn nhiệm dành hai tuần bàn giao các tài khoản khách hàng đang hoạt động cho người kế nhiệm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "outgoing director",
+        "outgoing mail",
+        "outgoing shipments"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "patronage-n",
+      "word": "patronage",
+      "phonetic": {
+        "us": "/ˈpæt.rə.nɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự ủng hộ thường xuyên của khách hàng hoặc sự bảo trợ cho một tổ chức",
+          "definition_en": "the regular business support given by customers to a shop, restaurant, or service",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Hotel management thanked corporate guests for their continued patronage during renovations.",
+          "vi": "Ban quản lý khách sạn cảm ơn khách doanh nghiệp đã tiếp tục ủng hộ trong thời gian sửa chữa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "continued patronage",
+        "customer patronage",
+        "thank you for your patronage"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "preside-v",
+      "word": "preside",
+      "phonetic": {
+        "us": "/prɪˈzaɪd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chủ tọa, điều hành một cuộc họp, phiên tòa hoặc buổi lễ trang trọng",
+          "definition_en": "to be in charge of and lead a formal meeting, committee, or ceremony",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "preside",
+        "vs_es": "presides",
+        "v2": "presided",
+        "v3": "presided",
+        "ving": "presiding"
+      },
+      "examples": [
+        {
+          "en": "Vice President Takahashi will preside over tomorrow's annual shareholders meeting.",
+          "vi": "Phó chủ tịch Takahashi sẽ chủ tọa đại hội cổ đông thường niên vào ngày mai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "preside over a meeting",
+        "presiding officer",
+        "preside at the ceremony"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "protocol-n",
+      "word": "protocol",
+      "phonetic": {
+        "us": "/ˈproʊ.t̬ə.kɑːl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình chuẩn mực, nghi thức chính thức hoặc giao thức truyền dữ liệu",
+          "definition_en": "an official system of rules or procedures governing formal work or technical exchange",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "HEALTH",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Every visitor must follow lab safety protocol before entering the testing cleanroom.",
+          "vi": "Mọi khách tham quan phải tuân thủ quy trình an toàn phòng thí nghiệm trước khi vào phòng sạch kiểm thử.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "safety protocol",
+        "security protocol",
+        "follow protocol"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "ratify-v",
+      "word": "ratify",
+      "phonetic": {
+        "us": "/ˈræt̬.ə.faɪ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phê chuẩn chính thức để thỏa thuận hoặc hợp đồng có hiệu lực",
+          "definition_en": "to sign or vote formally to make an agreement, contract, or policy legally valid",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "ratify",
+        "vs_es": "ratifies",
+        "v2": "ratified",
+        "v3": "ratified",
+        "ving": "ratifying"
+      },
+      "examples": [
+        {
+          "en": "Board directors will vote next week to ratify the bilateral distribution agreement.",
+          "vi": "Hội đồng quản trị sẽ bỏ phiếu vào tuần tới để phê chuẩn thỏa thuận phân phối song phương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "ratify an agreement",
+        "ratify a contract",
+        "formally ratify"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "readership-n",
+      "word": "readership",
+      "phonetic": {
+        "us": "/ˈriː.dɚ.ʃɪp/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lượng độc giả hoặc nhóm người đọc thường xuyên một ấn phẩm",
+          "definition_en": "the total number or group of people who regularly read a publication or newsletter",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Adding bilingual summaries doubled the trade journal's monthly digital readership.",
+          "vi": "Việc bổ sung bản tóm tắt song ngữ đã giúp lượng độc giả trực tuyến hằng tháng của tạp chí chuyên ngành tăng gấp đôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "expand readership",
+        "digital readership",
+        "target readership"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "reclaim-v",
+      "word": "reclaim",
+      "phonetic": {
+        "us": "/rɪˈkleɪm/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "lấy lại tài sản, khoản thuế hoặc tái chế thu hồi vật liệu hữu ích",
+          "definition_en": "to get back money, property, or space that was lost, paid, or previously used",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "ENVIRONMENT",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "reclaim",
+        "vs_es": "reclaims",
+        "v2": "reclaimed",
+        "v3": "reclaimed",
+        "ving": "reclaiming"
+      },
+      "examples": [
+        {
+          "en": "Business travelers may reclaim value-added tax by presenting stamped hotel receipts.",
+          "vi": "Người đi công tác có thể yêu cầu hoàn thuế giá trị gia tăng bằng cách xuất trình hóa đơn khách sạn có đóng dấu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "reclaim tax",
+        "reclaim storage space",
+        "reclaimed materials"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "recourse-n",
+      "word": "recourse",
+      "phonetic": {
+        "us": "/ˈriː.kɔːrs/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "biện pháp pháp lý hoặc nguồn hỗ trợ có thể nhờ cậy khi gặp sự cố",
+          "definition_en": "a source of help or legal action available when solving a difficult problem",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "CUSTOMER",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Without written warranty proof, buyers have limited legal recourse for damaged parts.",
+          "vi": "Nếu không có chứng từ bảo hành bằng văn bản, người mua có rất ít cơ sở pháp lý để khiếu nại linh kiện hư hỏng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "legal recourse",
+        "without recourse",
+        "recourse to arbitration"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "redemption-n",
+      "word": "redemption",
+      "phonetic": {
+        "us": "/rɪˈdemp.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc quy đổi phiếu quà tặng lấy hàng hóa hoặc tất toán trái phiếu đúng hạn",
+          "definition_en": "the act of exchanging a voucher for goods, or paying back a bond or debt",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "SHOPPING",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Loyalty voucher redemption rises sharply during the last two weeks of December.",
+          "vi": "Tỷ lệ quy đổi phiếu ưu đãi thành viên tăng mạnh trong hai tuần cuối tháng Mười Hai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "voucher redemption",
+        "early redemption",
+        "redemption rate"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "referral-n",
+      "word": "referral",
+      "phonetic": {
+        "us": "/rɪˈfɝː.əl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự giới thiệu ứng viên, khách hàng hoặc chuyển tuyến chuyên môn",
+          "definition_en": "the act of directing a candidate, customer, or patient to a suitable person or service",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CUSTOMER",
+        "HEALTHCARE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Staff members receive a bonus when an employee referral completes six months of service.",
+          "vi": "Nhân viên sẽ nhận thưởng khi ứng viên được giới thiệu hoàn thành sáu tháng làm việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "employee referral",
+        "referral bonus",
+        "customer referral"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "remediation-n",
+      "word": "remediation",
+      "phonetic": {
+        "us": "/rɪˌmiː.diˈeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hoạt động khắc phục sự cố, sai sót kỹ thuật hoặc ô nhiễm môi trường",
+          "definition_en": "the process of fixing a defect, security flaw, or environmental contamination",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT",
+        "QUALITY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Environmental engineers completed soil remediation around the former fuel depot ahead of schedule.",
+          "vi": "Các kỹ sư môi trường đã hoàn tất việc xử lý khắc phục đất quanh kho nhiên liệu cũ sớm hơn kế hoạch.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "environmental remediation",
+        "remediation plan",
+        "security remediation"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "revocation-n",
+      "word": "revocation",
+      "phonetic": {
+        "us": "/re.vəˈkeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quyết định thu hồi hoặc hủy bỏ hiệu lực giấy phép hay quyền truy cập",
+          "definition_en": "the official cancellation of a license, permit, contract, or access right",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Failure to renew safety certifications triggers automatic revocation of site badges.",
+          "vi": "Không gia hạn chứng chỉ an toàn sẽ dẫn đến việc thu hồi tự động thẻ ra vào công trường.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "license revocation",
+        "access revocation",
+        "notice of revocation"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "safeguard-n",
+      "word": "safeguard",
+      "phonetic": {
+        "us": "/ˈseɪf.ɡɑːrd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "biện pháp phòng ngừa hoặc cơ chế bảo vệ nhằm tránh rủi ro thiệt hại",
+          "definition_en": "a rule, device, or procedure designed to prevent damage, loss, or unauthorized access",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "TECHNOLOGY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Encrypted backups serve as a vital safeguard against accidental payroll data deletion.",
+          "vi": "Bản sao lưu được mã hóa đóng vai trò biện pháp bảo vệ thiết yếu trước nguy cơ xóa nhầm dữ liệu lương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "privacy safeguard",
+        "built-in safeguard",
+        "regulatory safeguard"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "shipper-n",
+      "word": "shipper",
+      "phonetic": {
+        "us": "/ˈʃɪp.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bên gửi hàng hoặc đơn vị vận chuyển giao nhận hàng hóa",
+          "definition_en": "a person or company that sends goods or arranges commercial freight transport",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The express shipper guarantees next-morning delivery to major metropolitan hubs.",
+          "vi": "Đơn vị chuyển phát nhanh cam kết giao hàng vào sáng hôm sau tới các trung tâm đô thị lớn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "freight shipper",
+        "commercial shipper",
+        "shipper details"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "sponsorship-n",
+      "word": "sponsorship",
+      "phonetic": {
+        "us": "/ˈspɑːn.sɚ.ʃɪp/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản tài trợ tài chính hoặc sự bảo trợ cho sự kiện hay chương trình",
+          "definition_en": "financial support given by a company for an event, team, or public activity",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "EVENT",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Corporate sponsorship covered venue rental costs for the regional career exposition.",
+          "vi": "Khoản tài trợ của doanh nghiệp đã chi trả toàn bộ tiền thuê địa điểm cho hội chợ việc làm khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "corporate sponsorship",
+        "sponsorship package",
+        "secure sponsorship"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "standardize-v",
+      "word": "standardize",
+      "phonetic": {
+        "us": "/ˈstæn.dɚ.daɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chuẩn hóa quy trình, biểu mẫu hoặc thông số kỹ thuật theo cùng một chuẩn",
+          "definition_en": "to make processes, forms, or specifications follow one uniform standard",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "standardize",
+        "vs_es": "standardizes",
+        "v2": "standardized",
+        "v3": "standardized",
+        "ving": "standardizing"
+      },
+      "examples": [
+        {
+          "en": "Operations managers aim to standardize invoice templates across all seven subsidiaries.",
+          "vi": "Các quản lý vận hành hướng tới chuẩn hóa mẫu hóa đơn trên toàn bộ bảy công ty con.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "standardize procedures",
+        "standardize formats",
+        "standardize reporting"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "stipulation-n",
+      "word": "stipulation",
+      "phonetic": {
+        "us": "/ˌstɪp.jəˈleɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "điều kiện ràng buộc cụ thể được ghi rõ trong hợp đồng hoặc quy định",
+          "definition_en": "a specific rule or condition that must be fulfilled as part of an agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Loan approval included a clear stipulation limiting additional borrowing until 2028.",
+          "vi": "Văn bản duyệt vay bao gồm điều khoản ràng buộc rõ ràng về việc hạn chế vay thêm đến năm 2028.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "contractual stipulation",
+        "strict stipulation",
+        "under the stipulation that"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "stockpile-n",
+      "word": "stockpile",
+      "phonetic": {
+        "us": "/ˈstɑːk.paɪl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lượng hàng hóa hoặc vật tư dự trữ lớn phòng khi thiếu hụt",
+          "definition_en": "a large reserve supply of raw materials or goods stored for future use",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Factories built a three-week stockpile of aluminum sheets ahead of port maintenance.",
+          "vi": "Các nhà máy đã dự trữ lượng nhôm tấm đủ dùng trong ba tuần trước kỳ bảo trì cảng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "emergency stockpile",
+        "maintain a stockpile",
+        "inventory stockpile"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "wholesaler-n",
+      "word": "wholesaler",
+      "phonetic": {
+        "us": "/ˈhoʊlˌseɪ.lɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhà bán buôn chuyên phân phối số lượng lớn hàng hóa cho cửa hàng bán lẻ",
+          "definition_en": "a business that sells goods in large quantities to retailers rather than final consumers",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "SHOPPING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Independent grocers rely on regional wholesalers for chilled produce deliveries.",
+          "vi": "Các cửa hàng tạp hóa độc lập dựa vào nhà bán buôn trong vùng để nhập rau quả bảo quản lạnh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "regional wholesaler",
+        "authorized wholesaler",
+        "wholesaler network"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    }
+  ]
+}

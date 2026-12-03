@@ -4015,7 +4015,9 @@
     {
       "id": "point-of-sale-n",
       "word": "point of sale",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˌpɔɪnt əv ˈseɪl/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -4232,7 +4234,9 @@
     {
       "id": "parental-leave-n",
       "word": "parental leave",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/pəˌren.təl ˈliːv/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -4643,6 +4647,126 @@
         "a profitable business",
         "highly profitable",
         "a profitable venture"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "patronage-n",
+      "word": "patronage",
+      "phonetic": {
+        "us": "/ˈpæt.rə.nɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự ủng hộ thường xuyên của khách hàng hoặc sự bảo trợ cho một tổ chức",
+          "definition_en": "the regular business support given by customers to a shop, restaurant, or service",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Hotel management thanked corporate guests for their continued patronage during renovations.",
+          "vi": "Ban quản lý khách sạn cảm ơn khách doanh nghiệp đã tiếp tục ủng hộ trong thời gian sửa chữa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "continued patronage",
+        "customer patronage",
+        "thank you for your patronage"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "preside-v",
+      "word": "preside",
+      "phonetic": {
+        "us": "/prɪˈzaɪd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chủ tọa, điều hành một cuộc họp, phiên tòa hoặc buổi lễ trang trọng",
+          "definition_en": "to be in charge of and lead a formal meeting, committee, or ceremony",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "preside",
+        "vs_es": "presides",
+        "v2": "presided",
+        "v3": "presided",
+        "ving": "presiding"
+      },
+      "examples": [
+        {
+          "en": "Vice President Takahashi will preside over tomorrow's annual shareholders meeting.",
+          "vi": "Phó chủ tịch Takahashi sẽ chủ tọa đại hội cổ đông thường niên vào ngày mai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "preside over a meeting",
+        "presiding officer",
+        "preside at the ceremony"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "protocol-n",
+      "word": "protocol",
+      "phonetic": {
+        "us": "/ˈproʊ.t̬ə.kɑːl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình chuẩn mực, nghi thức chính thức hoặc giao thức truyền dữ liệu",
+          "definition_en": "an official system of rules or procedures governing formal work or technical exchange",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "HEALTH",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Every visitor must follow lab safety protocol before entering the testing cleanroom.",
+          "vi": "Mọi khách tham quan phải tuân thủ quy trình an toàn phòng thí nghiệm trước khi vào phòng sạch kiểm thử.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "safety protocol",
+        "security protocol",
+        "follow protocol"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"

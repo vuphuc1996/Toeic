@@ -223,6 +223,8 @@ jobs:
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_034.py' -v
       - name: Unit tests — vocabulary Batch 035 (Cambridge-source-backed data)
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_035.py' -v
+      - name: Unit tests — vocabulary Batch 036 (50 Cambridge-source-backed TOEIC entries)
+        run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_036.py' -v
       - name: Unit tests — guided learning pathway B1-C1
         run: python -m unittest discover -s tools/tests -p 'test_learning_pathway_b1_c1.py' -v
       - name: Unit tests — TOEIC score readiness
@@ -486,6 +488,8 @@ jobs:
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29598_ipa011.py' -v
       - name: Unit tests — IPA-012 exact compound-headword US pronunciation
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29598_ipa012.py' -v
+      - name: Unit tests — IPA-013 reconciliation and IPA-014 exact compound-headword US pronunciation
+        run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29598_ipa013.py' -v
       - name: Unit tests — v2.95.97 startup, navigation, IndexedDB and PWA hardening
         run: python -m unittest discover -s tools/tests -p 'test_regression_hardening_v29597.py' -v
       - name: Unit tests — startup, DOM collection contracts, and restore hardening

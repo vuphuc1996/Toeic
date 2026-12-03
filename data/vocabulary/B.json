@@ -1697,7 +1697,9 @@
     {
       "id": "boiler-room-n",
       "word": "boiler room",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈbɔɪ.lɚ ˌruːm/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -2230,6 +2232,125 @@
         "a binding arbitration decision"
       ],
       "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "bidding-n",
+      "word": "bidding",
+      "phonetic": {
+        "us": "/ˈbɪd.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hoạt động đấu thầu hoặc trả giá để giành hợp đồng",
+          "definition_en": "the act of offering a price to buy something or win a contract in competition with others",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "BUSINESS",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Competitive bidding for the warehouse renovation closes at noon on Friday.",
+          "vi": "Đợt đấu thầu cạnh tranh cho dự án cải tạo nhà kho sẽ đóng vào trưa thứ Sáu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "competitive bidding",
+        "bidding process",
+        "open for bidding"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "brainstorm-v",
+      "word": "brainstorm",
+      "phonetic": {
+        "us": "/ˈbreɪn.stɔːrm/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cùng thảo luận nhanh để đưa ra nhiều ý tưởng giải quyết vấn đề",
+          "definition_en": "to discuss ideas rapidly as a group in order to solve a problem or plan a project",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "brainstorm",
+        "vs_es": "brainstorms",
+        "v2": "brainstormed",
+        "v3": "brainstormed",
+        "ving": "brainstorming"
+      },
+      "examples": [
+        {
+          "en": "Product designers gathered in Room B to brainstorm packaging improvements for export orders.",
+          "vi": "Nhóm thiết kế sản phẩm họp tại phòng B để cùng đề xuất ý tưởng cải tiến bao bì xuất khẩu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "brainstorm ideas",
+        "brainstorm solutions",
+        "brainstorming session"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "buyout-n",
+      "word": "buyout",
+      "phonetic": {
+        "us": "/ˈbaɪ.aʊt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thương vụ mua lại phần lớn cổ phần để nắm quyền kiểm soát doanh nghiệp",
+          "definition_en": "the purchase of enough shares in a company to gain full control over it",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Management announced a buyout of the regional distributor late yesterday afternoon.",
+          "vi": "Ban giám đốc thông báo thương vụ mua lại đơn vị phân phối khu vực vào cuối chiều qua.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "management buyout",
+        "corporate buyout",
+        "buyout offer"
+      ],
+      "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     }
   ]

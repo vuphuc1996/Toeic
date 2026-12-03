@@ -49,14 +49,14 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         self.assertEqual(len(actual), len(expected))
 
     def test_current_release_ipa_balance_reconciles_to_manifest(self):
-        self.assertEqual(self.manifest["version"], "2.95.98")
-        self.assertEqual(self.manifest["totalWords"], 1441)
+        self.assertEqual(self.manifest["version"], "2.95.99")
+        self.assertEqual(self.manifest["totalWords"], 1491)
         populated = sum(
             bool((row.get("phonetic") or {}).get("us", "").strip())
             for row in self.records.values()
         )
-        self.assertEqual(populated, 1298)
-        self.assertEqual(len(self.queue), 143)
+        self.assertEqual(populated, 1361)
+        self.assertEqual(len(self.queue), 130)
         self.assertEqual(populated + len(self.queue), self.manifest["totalWords"])
 
     def test_batch_032_remains_in_missing_queue_and_batch_033_is_not_missing(self):
@@ -68,25 +68,36 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         self.assertEqual(len(batch032_ids), 40)
         self.assertEqual(len(batch033_ids), 40)
         self.assertEqual(batch032["ipaSummary"]["leftBlank"], 40)  # historical intake snapshot
-        batch032_ids_populated_by_ipa010_ipa012 = {
-            "annual-leave-n", "air-freight-n",
-            "expense-account-n", "maternity-leave-n", "pay-raise-n",
+        batch032_ids_populated_by_ipa010_ipa014 = {
+            "administrative-leave-n", "annual-leave-n", "air-freight-n",
+            "career-break-n", "code-of-conduct-n",
+            "expense-account-n", "fulfillment-center-n",
+            "key-performance-indicator-n", "maternity-leave-n",
+            "parental-leave-n", "pay-raise-n",
             "power-outage-n", "sick-leave-n", "work-permit-n",
             "employment-agency-n", "job-description-n", "loading-bay-n",
         }
-        self.assertTrue(batch032_ids_populated_by_ipa010_ipa012.issubset(batch032_ids))
+        self.assertTrue(batch032_ids_populated_by_ipa010_ipa014.issubset(batch032_ids))
         self.assertEqual(
             batch032_ids & queue_ids,
-            batch032_ids - batch032_ids_populated_by_ipa010_ipa012,
+            batch032_ids - batch032_ids_populated_by_ipa010_ipa014,
         )
         self.assertEqual(
             {rid for rid in batch032_ids if (self.records[rid].get("phonetic") or {}).get("us", "").strip()},
-            batch032_ids_populated_by_ipa010_ipa012,
+            batch032_ids_populated_by_ipa010_ipa014,
         )
         self.assertTrue(batch033_ids.isdisjoint(queue_ids))
         self.assertTrue(all(
             (self.records[rid].get("phonetic") or {}).get("us", "").strip()
             for rid in batch033_ids
+        ))
+        batch036 = json.loads((ROOT / "data/vocabulary/batch-036.json").read_text(encoding="utf-8"))
+        batch036_ids = {row["id"] for row in batch036["words"]}
+        self.assertEqual(len(batch036_ids), 50)
+        self.assertTrue(batch036_ids.isdisjoint(queue_ids))
+        self.assertTrue(all(
+            (self.records[rid].get("phonetic") or {}).get("us", "").strip()
+            for rid in batch036_ids
         ))
 
     def test_batch_031_guarded_ipa_application_is_populated_and_excluded_from_queue(self):

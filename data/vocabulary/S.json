@@ -4870,6 +4870,238 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "safeguard-n",
+      "word": "safeguard",
+      "phonetic": {
+        "us": "/ˈseɪf.ɡɑːrd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "biện pháp phòng ngừa hoặc cơ chế bảo vệ nhằm tránh rủi ro thiệt hại",
+          "definition_en": "a rule, device, or procedure designed to prevent damage, loss, or unauthorized access",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "TECHNOLOGY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Encrypted backups serve as a vital safeguard against accidental payroll data deletion.",
+          "vi": "Bản sao lưu được mã hóa đóng vai trò biện pháp bảo vệ thiết yếu trước nguy cơ xóa nhầm dữ liệu lương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "privacy safeguard",
+        "built-in safeguard",
+        "regulatory safeguard"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "shipper-n",
+      "word": "shipper",
+      "phonetic": {
+        "us": "/ˈʃɪp.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bên gửi hàng hoặc đơn vị vận chuyển giao nhận hàng hóa",
+          "definition_en": "a person or company that sends goods or arranges commercial freight transport",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The express shipper guarantees next-morning delivery to major metropolitan hubs.",
+          "vi": "Đơn vị chuyển phát nhanh cam kết giao hàng vào sáng hôm sau tới các trung tâm đô thị lớn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "freight shipper",
+        "commercial shipper",
+        "shipper details"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "sponsorship-n",
+      "word": "sponsorship",
+      "phonetic": {
+        "us": "/ˈspɑːn.sɚ.ʃɪp/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản tài trợ tài chính hoặc sự bảo trợ cho sự kiện hay chương trình",
+          "definition_en": "financial support given by a company for an event, team, or public activity",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "EVENT",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Corporate sponsorship covered venue rental costs for the regional career exposition.",
+          "vi": "Khoản tài trợ của doanh nghiệp đã chi trả toàn bộ tiền thuê địa điểm cho hội chợ việc làm khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "corporate sponsorship",
+        "sponsorship package",
+        "secure sponsorship"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "standardize-v",
+      "word": "standardize",
+      "phonetic": {
+        "us": "/ˈstæn.dɚ.daɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chuẩn hóa quy trình, biểu mẫu hoặc thông số kỹ thuật theo cùng một chuẩn",
+          "definition_en": "to make processes, forms, or specifications follow one uniform standard",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "standardize",
+        "vs_es": "standardizes",
+        "v2": "standardized",
+        "v3": "standardized",
+        "ving": "standardizing"
+      },
+      "examples": [
+        {
+          "en": "Operations managers aim to standardize invoice templates across all seven subsidiaries.",
+          "vi": "Các quản lý vận hành hướng tới chuẩn hóa mẫu hóa đơn trên toàn bộ bảy công ty con.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "standardize procedures",
+        "standardize formats",
+        "standardize reporting"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "stipulation-n",
+      "word": "stipulation",
+      "phonetic": {
+        "us": "/ˌstɪp.jəˈleɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "điều kiện ràng buộc cụ thể được ghi rõ trong hợp đồng hoặc quy định",
+          "definition_en": "a specific rule or condition that must be fulfilled as part of an agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Loan approval included a clear stipulation limiting additional borrowing until 2028.",
+          "vi": "Văn bản duyệt vay bao gồm điều khoản ràng buộc rõ ràng về việc hạn chế vay thêm đến năm 2028.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "contractual stipulation",
+        "strict stipulation",
+        "under the stipulation that"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "stockpile-n",
+      "word": "stockpile",
+      "phonetic": {
+        "us": "/ˈstɑːk.paɪl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lượng hàng hóa hoặc vật tư dự trữ lớn phòng khi thiếu hụt",
+          "definition_en": "a large reserve supply of raw materials or goods stored for future use",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Factories built a three-week stockpile of aluminum sheets ahead of port maintenance.",
+          "vi": "Các nhà máy đã dự trữ lượng nhôm tấm đủ dùng trong ba tuần trước kỳ bảo trì cảng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "emergency stockpile",
+        "maintain a stockpile",
+        "inventory stockpile"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

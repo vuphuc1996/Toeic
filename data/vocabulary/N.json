@@ -637,7 +637,9 @@
     {
       "id": "non-disclosure-agreement-n",
       "word": "non-disclosure agreement",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˌnɑːn.dɪˈskloʊ.ʒɚ əˌɡriː.mənt/"
+      },
       "senses": [
         {
           "pos": "n",

@@ -81,10 +81,10 @@ class UsIpaReviewBatchV29598Ipa012Tests(unittest.TestCase):
                 cls.canonical[record["id"]] = record
 
     def test_current_inventory_and_guarded_ledger_metadata(self):
-        self.assertEqual(self.manifest["version"], "2.95.98")
-        self.assertEqual(self.manifest["totalWords"], 1441)
+        self.assertEqual(self.manifest["version"], "2.95.99")
+        self.assertEqual(self.manifest["totalWords"], 1491)
         populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in self.canonical.values())
-        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1441, 1298, 143))
+        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1491, 1361, 130))
         self.assertEqual(self.ledger["batch"], "IPA-012")
         self.assertEqual(self.ledger["applicationStatus"], "applied_guarded")
         self.assertEqual(self.ledger["count"], 6)
@@ -153,11 +153,11 @@ class UsIpaReviewBatchV29598Ipa012Tests(unittest.TestCase):
             self.assertIn(expected["ipa"], report)
             self.assertIn(expected["url"], report)
         backlog = (ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md").read_text(encoding="utf-8")
-        self.assertIn("90.08%", backlog)
-        self.assertIn("120** multi-word open/hyphenated compounds", backlog)
-        self.assertIn("**143** unique IDs", backlog)
+        self.assertIn("90.98%", backlog)
+        self.assertIn("107** multi-word open/hyphenated compounds", backlog)
+        self.assertIn("**130** unique IDs", backlog)
         sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-        self.assertIn("friendly-study-v21", sw)
+        self.assertRegex(sw, r"friendly-study-v2[1-9]")
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
         self.assertIn("test_ipa_review_batch_v29598_ipa012.py", workflow)
 

@@ -27,6 +27,7 @@ class VocabularyBatch033Tests(unittest.TestCase):
         cls.batch = read_json("data/vocabulary/batch-033.json")
         cls.batch34 = read_json("data/vocabulary/batch-034.json")
         cls.batch35 = read_json("data/vocabulary/batch-035.json")
+        cls.batch36 = read_json("data/vocabulary/batch-036.json")
         cls.ipa_operations = {}
         cls.ipa_blank_value_restore_ids = set()
         for ledger_path in ("patches/v2.95.95/batch-001-us-ipa-application.json",
@@ -38,7 +39,9 @@ class VocabularyBatch033Tests(unittest.TestCase):
                             "patches/v2.95.97/batch-006-us-ipa-application.json",
                             "patches/v2.95.98/batch-001-us-ipa-application.json",
                             "patches/v2.95.98/batch-002-us-ipa-application.json",
-                            "patches/v2.95.98/batch-003-us-ipa-application.json"):
+                            "patches/v2.95.98/batch-003-us-ipa-application.json",
+                            "patches/v2.95.98/batch-004-us-ipa-application.json",
+                            "patches/v2.95.98/batch-005-us-ipa-application.json"):
             ledger = read_json(ledger_path)
             cls.ipa_operations.update({item["id"]: item["new"] for item in ledger["operations"]})
             if ledger.get("batch") in {"IPA-006", "IPA-007", "IPA-008", "IPA-009"}:
@@ -61,15 +64,15 @@ class VocabularyBatch033Tests(unittest.TestCase):
         ids = [row["id"] for row in self.batch["words"]]
         self.assertEqual(len(ids), 40)
         self.assertEqual(len(set(ids)), 40)
-        self.assertEqual(self.manifest["version"], "2.95.98")
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1434)
-        self.assertEqual(self.manifest["totalWords"], 1441)
-        self.assertEqual(self.manifest["releaseAdditionIds"], [row["id"] for row in self.batch35["words"]])
-        self.assertEqual(sum(x["count"] for x in self.manifest["letters"]), 1441)
-        self.assertEqual(sum(self.manifest["cefrLevels"].values()), 1441)
+        self.assertEqual(self.manifest["version"], "2.95.99")
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1441)
+        self.assertEqual(self.manifest["totalWords"], 1491)
+        self.assertEqual(self.manifest["releaseAdditionIds"], [row["id"] for row in self.batch36["words"]])
+        self.assertEqual(sum(x["count"] for x in self.manifest["letters"]), 1491)
+        self.assertEqual(sum(self.manifest["cefrLevels"].values()), 1491)
         self.assertEqual(
             self.manifest["cefrLevels"],
-            {"A1": 61, "A2": 246, "B1": 393, "B2": 577, "C1": 164},
+            {"A1": 61, "A2": 246, "B1": 395, "B2": 603, "C1": 186},
         )
 
     def test_each_batch_record_matches_canonical_inventory_and_evidence(self):
@@ -164,12 +167,16 @@ class VocabularyBatch033Tests(unittest.TestCase):
                     row["id"] for row in self.batch35["words"]
                     if row["word"][0].upper() == letter
                 ]
-                self.assertEqual([row["id"] for row in suffix], expected_suffix + batch34_suffix + batch35_suffix)
+                batch36_suffix = [
+                    row["id"] for row in self.batch36["words"]
+                    if row["word"][0].upper() == letter
+                ]
+                self.assertEqual([row["id"] for row in suffix], expected_suffix + batch34_suffix + batch35_suffix + batch36_suffix)
 
     def test_current_canonical_baseline_matches_all_vocabulary_ids(self):
         canonical_ids = sorted(self.canonical)
-        self.assertEqual(len(canonical_ids), 1441)
-        self.assertEqual(self.baseline["count"], 1441)
+        self.assertEqual(len(canonical_ids), 1491)
+        self.assertEqual(self.baseline["count"], 1491)
         self.assertEqual(self.baseline["ids"], canonical_ids)
         self.assertEqual(self.baseline["idSetSha256"],
                          hashlib.sha256("\n".join(canonical_ids).encode("utf-8")).hexdigest())

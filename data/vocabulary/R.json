@@ -4831,6 +4831,320 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "ratify-v",
+      "word": "ratify",
+      "phonetic": {
+        "us": "/ˈræt̬.ə.faɪ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phê chuẩn chính thức để thỏa thuận hoặc hợp đồng có hiệu lực",
+          "definition_en": "to sign or vote formally to make an agreement, contract, or policy legally valid",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "ratify",
+        "vs_es": "ratifies",
+        "v2": "ratified",
+        "v3": "ratified",
+        "ving": "ratifying"
+      },
+      "examples": [
+        {
+          "en": "Board directors will vote next week to ratify the bilateral distribution agreement.",
+          "vi": "Hội đồng quản trị sẽ bỏ phiếu vào tuần tới để phê chuẩn thỏa thuận phân phối song phương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "ratify an agreement",
+        "ratify a contract",
+        "formally ratify"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "readership-n",
+      "word": "readership",
+      "phonetic": {
+        "us": "/ˈriː.dɚ.ʃɪp/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lượng độc giả hoặc nhóm người đọc thường xuyên một ấn phẩm",
+          "definition_en": "the total number or group of people who regularly read a publication or newsletter",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Adding bilingual summaries doubled the trade journal's monthly digital readership.",
+          "vi": "Việc bổ sung bản tóm tắt song ngữ đã giúp lượng độc giả trực tuyến hằng tháng của tạp chí chuyên ngành tăng gấp đôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "expand readership",
+        "digital readership",
+        "target readership"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "reclaim-v",
+      "word": "reclaim",
+      "phonetic": {
+        "us": "/rɪˈkleɪm/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "lấy lại tài sản, khoản thuế hoặc tái chế thu hồi vật liệu hữu ích",
+          "definition_en": "to get back money, property, or space that was lost, paid, or previously used",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "ENVIRONMENT",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "reclaim",
+        "vs_es": "reclaims",
+        "v2": "reclaimed",
+        "v3": "reclaimed",
+        "ving": "reclaiming"
+      },
+      "examples": [
+        {
+          "en": "Business travelers may reclaim value-added tax by presenting stamped hotel receipts.",
+          "vi": "Người đi công tác có thể yêu cầu hoàn thuế giá trị gia tăng bằng cách xuất trình hóa đơn khách sạn có đóng dấu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "reclaim tax",
+        "reclaim storage space",
+        "reclaimed materials"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "recourse-n",
+      "word": "recourse",
+      "phonetic": {
+        "us": "/ˈriː.kɔːrs/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "biện pháp pháp lý hoặc nguồn hỗ trợ có thể nhờ cậy khi gặp sự cố",
+          "definition_en": "a source of help or legal action available when solving a difficult problem",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "CUSTOMER",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Without written warranty proof, buyers have limited legal recourse for damaged parts.",
+          "vi": "Nếu không có chứng từ bảo hành bằng văn bản, người mua có rất ít cơ sở pháp lý để khiếu nại linh kiện hư hỏng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "legal recourse",
+        "without recourse",
+        "recourse to arbitration"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "redemption-n",
+      "word": "redemption",
+      "phonetic": {
+        "us": "/rɪˈdemp.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc quy đổi phiếu quà tặng lấy hàng hóa hoặc tất toán trái phiếu đúng hạn",
+          "definition_en": "the act of exchanging a voucher for goods, or paying back a bond or debt",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "SHOPPING",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Loyalty voucher redemption rises sharply during the last two weeks of December.",
+          "vi": "Tỷ lệ quy đổi phiếu ưu đãi thành viên tăng mạnh trong hai tuần cuối tháng Mười Hai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "voucher redemption",
+        "early redemption",
+        "redemption rate"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "referral-n",
+      "word": "referral",
+      "phonetic": {
+        "us": "/rɪˈfɝː.əl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự giới thiệu ứng viên, khách hàng hoặc chuyển tuyến chuyên môn",
+          "definition_en": "the act of directing a candidate, customer, or patient to a suitable person or service",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CUSTOMER",
+        "HEALTHCARE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Staff members receive a bonus when an employee referral completes six months of service.",
+          "vi": "Nhân viên sẽ nhận thưởng khi ứng viên được giới thiệu hoàn thành sáu tháng làm việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "employee referral",
+        "referral bonus",
+        "customer referral"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "remediation-n",
+      "word": "remediation",
+      "phonetic": {
+        "us": "/rɪˌmiː.diˈeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hoạt động khắc phục sự cố, sai sót kỹ thuật hoặc ô nhiễm môi trường",
+          "definition_en": "the process of fixing a defect, security flaw, or environmental contamination",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT",
+        "QUALITY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Environmental engineers completed soil remediation around the former fuel depot ahead of schedule.",
+          "vi": "Các kỹ sư môi trường đã hoàn tất việc xử lý khắc phục đất quanh kho nhiên liệu cũ sớm hơn kế hoạch.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "environmental remediation",
+        "remediation plan",
+        "security remediation"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "revocation-n",
+      "word": "revocation",
+      "phonetic": {
+        "us": "/re.vəˈkeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quyết định thu hồi hoặc hủy bỏ hiệu lực giấy phép hay quyền truy cập",
+          "definition_en": "the official cancellation of a license, permit, contract, or access right",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Failure to renew safety certifications triggers automatic revocation of site badges.",
+          "vi": "Không gia hạn chứng chỉ an toàn sẽ dẫn đến việc thu hồi tự động thẻ ra vào công trường.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "license revocation",
+        "access revocation",
+        "notice of revocation"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     }
   ]
 }

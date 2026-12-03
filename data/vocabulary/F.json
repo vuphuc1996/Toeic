@@ -1842,7 +1842,9 @@
     {
       "id": "fulfillment-center-n",
       "word": "fulfillment center",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/fʊlˈfɪl.mənt ˌsen.t̬ɚ/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -2074,6 +2076,87 @@
         "follow-up interview"
       ],
       "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "fabricate-v",
+      "word": "fabricate",
+      "phonetic": {
+        "us": "/ˈfæb.rɪ.keɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chế tạo linh kiện từ vật liệu thô hoặc bịa đặt thông tin sai sự thật",
+          "definition_en": "to manufacture parts or structures from raw materials, or to invent false details",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "QUALITY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "fabricate",
+        "vs_es": "fabricates",
+        "v2": "fabricated",
+        "v3": "fabricated",
+        "ving": "fabricating"
+      },
+      "examples": [
+        {
+          "en": "The local workshop can fabricate custom steel brackets within four business days.",
+          "vi": "Xưởng cơ khí địa phương có thể gia công giá đỡ thép theo yêu cầu trong vòng bốn ngày làm việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "fabricate steel frames",
+        "custom fabricate",
+        "fabricate components"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "forfeiture-n",
+      "word": "forfeiture",
+      "phonetic": {
+        "us": "/ˈfɔːr.fə.tʃɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc bị mất quyền lợi hoặc tiền đặt cọc do vi phạm điều khoản",
+          "definition_en": "the loss of property, money, or a legal right as a penalty for breaking terms",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Canceling the booth reservation inside seven days results in forfeiture of the deposit.",
+          "vi": "Hủy đặt gian hàng trong vòng bảy ngày sẽ dẫn đến việc mất khoản tiền đặt cọc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "deposit forfeiture",
+        "forfeiture clause",
+        "risk forfeiture"
+      ],
+      "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     }
   ]

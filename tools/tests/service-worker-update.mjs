@@ -14,6 +14,9 @@ const css = read('assets/css/app.css');
 const requiredAssets = JSON.parse(swSource.match(/const REQUIRED = (\[.*?\]);/s)[1]);
 const appShellAssets = JSON.parse(swSource.match(/const APP_SHELL = (\[.*?\]);/s)[1]);
 const releaseVersion = swSource.match(/const VERSION = '([^']+)'/)[1];
+const uiCacheRevision = swSource.match(/const UI_CACHE_REVISION = '([^']+)'/)[1];
+const revisionNumberMatch = uiCacheRevision.match(/^friendly-study-v(\d+)$/);
+assert.ok(revisionNumberMatch && Number(revisionNumberMatch[1]) >= 22, `UI_CACHE_REVISION must be >= friendly-study-v22, got ${uiCacheRevision}`);
 for (const assets of [requiredAssets, appShellAssets]) {
   assert.ok(assets.includes(`./assets/js/flashcard-senses.js?__release=${releaseVersion}`), 'release-keyed module URL must be precached');
   assert.ok(!assets.includes('./assets/js/flashcard-senses.js'), 'unversioned duplicate module URL must not be precached');
@@ -195,6 +198,33 @@ function createWorker({ active = false, failRequired = false, failOptional = fal
   assert.equal(worker.skipWaitingCalls, 0);
   assert.equal(worker.cacheStore.has('toeic-vocab-github-only-v2.95.8'), true);
   assert.equal(worker.cacheStore.size, 1, 'incomplete new cache must be deleted while old cache is preserved');
+}
+
+// Same-version UI cache revision bump invalidates stale v21 app-shell and forces __sync refresh.
+{
+  const worker = createWorker({ active: true });
+  const priorSameVersionCache = `toeic-vocab-github-only-v${releaseVersion}-friendly-study-v21`;
+  const expectedNewCache = `toeic-vocab-github-only-v${releaseVersion}-${uiCacheRevision}`;
+  worker.cacheStore.set(priorSameVersionCache, new Map([
+    ['https://example.test/Toeic/assets/js/app.js?__release=' + releaseVersion, new Response('stale app.js')]
+  ]));
+  await worker.dispatchExtendable('install');
+  assert.equal(worker.skipWaitingCalls, 0, 'same-version revision bump must still wait for consent');
+  assert.ok(worker.cacheStore.has(priorSameVersionCache), 'prior revision cache stays intact before SKIP_WAITING');
+  assert.ok(worker.cacheStore.has(expectedNewCache), 'new revision cache must be created');
+
+  await worker.dispatchMessage({ type: 'SKIP_WAITING' });
+  await worker.dispatchExtendable('activate');
+  assert.equal(worker.cacheStore.has(priorSameVersionCache), false, 'stale v21 same-version cache must be deleted on activate');
+  assert.ok(worker.cacheStore.has(expectedNewCache), 'active v22+ cache must be preserved on activate');
+
+  // Verify forced __sync replaces canonical data entry instead of returning stale entry.
+  const dataKey = 'https://example.test/Toeic/data/manifest.json';
+  const cache = worker.cacheStore.get(expectedNewCache);
+  cache.set(dataKey, new Response('stale-manifest', { status: 200 }));
+  const synced = await worker.dispatchFetch(`${dataKey}?__release=${releaseVersion}&__sync=${releaseVersion}-1`);
+  assert.equal(await synced.clone().text(), `cached:${dataKey}?__release=${releaseVersion}&__sync=${releaseVersion}-1`);
+  assert.equal(await cache.get(dataKey).text(), `cached:${dataKey}?__release=${releaseVersion}&__sync=${releaseVersion}-1`);
 }
 
 // App UI: the user explicitly accepts the waiting worker; controllerchange reloads once.

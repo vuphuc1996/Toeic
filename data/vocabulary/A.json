@@ -5597,7 +5597,9 @@
     {
       "id": "air-duct-n",
       "word": "air duct",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈer ˌdʌkt/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -5986,7 +5988,9 @@
     {
       "id": "administrative-leave-n",
       "word": "administrative leave",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ədˌmɪn.ə.streɪ.t̬ɪv ˈliːv/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -6455,6 +6459,82 @@
         "corporate accountability",
         "accountability mechanism",
         "accountability for results"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "addendum-n",
+      "word": "addendum",
+      "phonetic": {
+        "us": "/əˈden.dəm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phụ lục bổ sung vào cuối hợp đồng hoặc tài liệu",
+          "definition_en": "a section of additional text added at the end of a contract, book, or formal document",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Legal counsel prepared a two-page addendum to clarify the revised warranty schedule.",
+          "vi": "Bộ phận pháp chế đã soạn phụ lục bổ sung dài hai trang để làm rõ lịch bảo hành sửa đổi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "contract addendum",
+        "signed addendum",
+        "attach an addendum"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "arbitrator-n",
+      "word": "arbitrator",
+      "phonetic": {
+        "us": "/ˈɑːr.bə.treɪ.t̬ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "trọng tài viên độc lập đứng ra phân xử tranh chấp",
+          "definition_en": "an independent person officially appointed to settle a disagreement without going to court",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Both parties agreed to let an external arbitrator resolve the vendor fee dispute.",
+          "vi": "Cả hai bên đồng ý để trọng tài viên bên ngoài phân xử tranh chấp phí nhà cung cấp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "independent arbitrator",
+        "appoint an arbitrator",
+        "arbitrator ruling"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"

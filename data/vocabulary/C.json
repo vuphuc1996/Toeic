@@ -7170,7 +7170,9 @@
     {
       "id": "capital-expenditure-n",
       "word": "capital expenditure",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˌkæp.ə.t̬əl ɪkˈspen.də.tʃɚ/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -7309,7 +7311,9 @@
     {
       "id": "career-break-n",
       "word": "career break",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/kəˈrɪr ˌbreɪk/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -7344,7 +7348,9 @@
     {
       "id": "code-of-conduct-n",
       "word": "code of conduct",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˌkoʊd əv ˈkɑːn.dʌkt/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -7829,6 +7835,326 @@
         "cautiously expand operations"
       ],
       "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "capitalize-v",
+      "word": "capitalize",
+      "phonetic": {
+        "us": "/ˈkæp.ə.t̬əl.aɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tận dụng cơ hội để thu lợi hoặc ghi nhận chi phí thành tài sản vốn",
+          "definition_en": "to take advantage of a situation for business gain, or to record spending as a capital asset",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "capitalize",
+        "vs_es": "capitalizes",
+        "v2": "capitalized",
+        "v3": "capitalized",
+        "ving": "capitalizing"
+      },
+      "examples": [
+        {
+          "en": "Our sales branch wants to capitalize on rising demand for energy-efficient appliances.",
+          "vi": "Chi nhánh bán hàng của chúng tôi muốn tận dụng nhu cầu tăng cao đối với thiết bị tiết kiệm điện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "capitalize on demand",
+        "capitalize costs",
+        "heavily capitalized"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "caretaker-n",
+      "word": "caretaker",
+      "phonetic": {
+        "us": "/ˈkerˌteɪ.kɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhân viên trông coi và bảo trì tòa nhà hoặc cơ sở vật chất",
+          "definition_en": "a person employed to look after a building and carry out minor repairs",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "HR",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Ask the building caretaker to unlock the conference wing before the guests arrive.",
+          "vi": "Hãy nhờ người trông coi tòa nhà mở khóa khu phòng hội nghị trước khi khách đến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "building caretaker",
+        "full-time caretaker",
+        "caretaker duties"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "checklist-n",
+      "word": "checklist",
+      "phonetic": {
+        "us": "/ˈtʃek.lɪst/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "danh sách các mục cần kiểm tra hoặc hoàn thành theo thứ tự",
+          "definition_en": "a written list of tasks or items to inspect so nothing important is missed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "OFFICE",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Technicians must sign the safety checklist after inspecting each conveyor motor.",
+          "vi": "Kỹ thuật viên phải ký vào bảng kiểm an toàn sau khi kiểm tra từng động cơ băng tải.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "safety checklist",
+        "inspection checklist",
+        "onboarding checklist"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "concede-v",
+      "word": "concede",
+      "phonetic": {
+        "us": "/kənˈsiːd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nhượng bộ hoặc thừa nhận một điểm bất lợi trong đàm phán",
+          "definition_en": "to admit reluctantly that something is true or allow a demand during negotiations",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "LEGAL",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "concede",
+        "vs_es": "concedes",
+        "v2": "conceded",
+        "v3": "conceded",
+        "ving": "conceding"
+      },
+      "examples": [
+        {
+          "en": "After hours of talks, the supplier chose to concede a five-percent volume discount.",
+          "vi": "Sau nhiều giờ trao đổi, nhà cung cấp quyết định nhượng bộ mức chiết khấu năm phần trăm theo số lượng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "concede a discount",
+        "concede a point",
+        "reluctantly concede"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "concur-v",
+      "word": "concur",
+      "phonetic": {
+        "us": "/kənˈkɝː/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đồng tình hoặc nhất trí với nhận định của người khác",
+          "definition_en": "to agree formally with an opinion, decision, or conclusion reached by others",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "BUSINESS",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "concur",
+        "vs_es": "concurs",
+        "v2": "concurred",
+        "v3": "concurred",
+        "ving": "concurring"
+      },
+      "examples": [
+        {
+          "en": "External auditors concur with the controller's recommendation to tighten expense approvals.",
+          "vi": "Kiểm toán viên độc lập nhất trí với đề xuất của kế toán trưởng về việc siết chặt duyệt chi phí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "concur with the findings",
+        "strongly concur",
+        "board members concur"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "conformance-n",
+      "word": "conformance",
+      "phonetic": {
+        "us": "/kənˈfɔːr.məns/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự tuân thủ đúng tiêu chuẩn kỹ thuật hoặc quy định đã ban hành",
+          "definition_en": "the state of obeying official standards, specifications, or established rules",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Every electrical component ships with a certificate verifying conformance to EU standards.",
+          "vi": "Mỗi linh kiện điện đều đi kèm chứng nhận xác minh sự tuân thủ các tiêu chuẩn của EU.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "conformance testing",
+        "certificate of conformance",
+        "strict conformance"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "custodian-n",
+      "word": "custodian",
+      "phonetic": {
+        "us": "/kʌsˈtoʊ.di.ən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người giữ gìn, bảo quản tài sản, hồ sơ hoặc cơ sở vật chất",
+          "definition_en": "someone responsible for protecting and maintaining property, records, or a public building",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "BANKING",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The night custodian reported a leaking pipe near the ground-floor mailroom.",
+          "vi": "Nhân viên bảo quản ca đêm đã báo cáo một đường ống rò rỉ gần phòng thư tầng trệt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "asset custodian",
+        "school custodian",
+        "records custodian"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "customization-n",
+      "word": "customization",
+      "phonetic": {
+        "us": "/ˌkʌs.tə.məˈzeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc tùy chỉnh sản phẩm hoặc dịch vụ theo yêu cầu riêng của khách hàng",
+          "definition_en": "the process of modifying a product or service to suit an individual customer's needs",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "MARKETING",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Software customization adds two weeks to our standard enterprise deployment schedule.",
+          "vi": "Việc tùy chỉnh phần mềm làm tăng thêm hai tuần vào lịch triển khai doanh nghiệp tiêu chuẩn của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "product customization",
+        "customization options",
+        "mass customization"
+      ],
+      "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
     }
   ]

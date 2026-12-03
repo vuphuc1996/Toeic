@@ -7,56 +7,62 @@ Date: 2026-12-03 · Primary branch: `candidate` · Canonical inventory snapshot
 | Measure | Count |
 |---|---:|
 | Canonical headwords | **1,441** |
-| US IPA populated | **1,298** |
-| US IPA blank / review backlog | **143** |
-| US IPA coverage | **90.08%** |
-| Missing share | **9.92%** |
+| US IPA populated | **1,311** |
+| US IPA blank / review backlog | **130** |
+| US IPA coverage | **90.98%** |
+| Missing share | **9.02%** |
 
-Reconciliation: **1,298 populated + 143 blank = 1,441 canonical headwords**. Counts are computed from all 26 canonical A–Z shards; historical batch totals are not used as a substitute.
+Reconciliation: **1,311 populated + 130 blank = 1,441 canonical headwords**. Counts are computed from all 26 canonical A–Z shards; historical batch totals are not used as a substitute.
 
 ## Backlog by initial letter
 
 | Letter | Blank records | Letter | Blank records |
 |---|---:|---|---:|
-| A | 15 | N | 4 |
-| B | 9 | O | 6 |
-| C | 23 | P | 15 |
+| A | 13 | N | 3 |
+| B | 8 | O | 6 |
+| C | 20 | P | 13 |
 | D | 4 | Q | 0 |
-| E | 4 | R | 11 |
-| F | 4 | S | 13 |
+| E | 3 | R | 11 |
+| F | 3 | S | 13 |
 | G | 3 | T | 3 |
 | H | 0 | U | 2 |
 | I | 8 | V | 3 |
 | J | 3 | W | 4 |
-| K | 2 | X | 0 |
-| L | 3 | Y | 0 |
+| K | 1 | X | 0 |
+| L | 2 | Y | 0 |
 | M | 3 | Z | 1 |
-| **A–M subtotal** | **81** | **N–Z subtotal** | **62** |
+| **A–M subtotal** | **71** | **N–Z subtotal** | **59** |
 
-Total remaining: **143**.
+Total remaining: **130**.
 
 ## Remaining backlog by existing editorial CEFR tags
 
 | CEFR tag | Headwords |
 |---|---:|
-| A2 | 5 |
-| B1 | 29 |
-| B2 | 81 |
-| C1 | 28 |
-| **Total** | **143** |
+| A2 | 4 |
+| B1 | 27 |
+| B2 | 74 |
+| C1 | 25 |
+| **Total** | **130** |
 
 These are current editorial CEFR tags attached to the blank headwords. They are not external CEFR certification and are not used to infer pronunciation.
 
-## Human-review classification of the 143 remaining blank records
+## Human-review classification of the 130 remaining blank records
 
-- **Multi-word open/hyphenated business compounds (120 entries):** e.g., `accounts payable`, `access badge`, `notice period`, `safety stock` (including 31 currently blank open/hyphenated records from Batch 032; two exact-headword compounds were populated through IPA-010 and six more through IPA-011). `forklift-n` is not counted in this group; it is classified only in the policy-locked group below. Open compounds lack standalone single-headword Cambridge US pronunciation entries.
+- **Multi-word open/hyphenated business compounds (107 entries):** e.g., `accounts payable`, `access badge`, `notice period`, `safety stock` (including 22 currently blank open/hyphenated records from Batch 032; two exact-headword compounds were populated through IPA-010, six through IPA-011, three through IPA-012, two through IPA-013, and four through IPA-014). `forklift-n` is not counted in this group; it is classified only in the policy-locked group below. Also kept blank in this group as `reviewed_unresolved` after IPA-013 check: `cold-call-n` (POS stress divergence), `job-fair-n`, `packing-list-n`, `security-deposit-n` (no Cambridge US IPA).
 - **Multi-POS divergent stress/vowel headwords (5 entries):** `advocate-vn`, `affiliate-n`, `approximate-adjv`, `delegate-v`, `duplicate-adj` (held per rule 1.2 because canonical schema holds a single `phonetic.us` slot).
 - **Competing US pronunciation variants (4 entries):** `asbestos-n`, `inquiry-n`, `retiree-n`, `withdrawal-n`.
 - **Policy-locked / specialized derivative single entries (14 entries):** `ventilation-n` (locked blank in v2.71.0 tests), `consignor-n`, `counteroffer-n`, `cross-docking-n`, `ductwork-n`, `financing-n`, `groundskeeping-n`, `incurrence-n`, `invoiceable-adj`, `notarized-adj`, `round-trip-adj`, `sole-source-adj`, `underwriting-n`, plus `forklift-n` (held after exact-headword Cambridge source review: the dedicated pronunciation page and Cambridge Academic Content Dictionary display different US transcriptions; see [forklift source review](US_IPA_SOURCE_REVIEW_FORKLIFT_v2.95.98.md)). `backorder-n` and `franchisor-n` were removed from this group after IPA-008 source verification.
 
 ## Classification reconciliation
 
-The four review groups are mutually exclusive and reconcile to the live canonical blank-US-IPA inventory: **120** multi-word open/hyphenated compounds + **5** multi-POS divergent headwords + **4** competing US pronunciation variants + **14** policy-locked/specialized entries = **143** unique IDs. `forklift-n` is included only in the 14-entry policy-locked group; the historical Batch 032 intake comprised 39 multi-word compounds and one `forklift-n`; after IPA-010, IPA-011 and IPA-012, 28 compounds remain blank; two compounds were populated through IPA-010, six through IPA-011 and three through IPA-012, while `forklift-n` remains policy-locked.
+The four review groups are mutually exclusive and reconcile to the live canonical blank-US-IPA inventory: **107** multi-word open/hyphenated compounds + **5** multi-POS divergent headwords + **4** competing US pronunciation variants + **14** policy-locked/specialized entries = **130** unique IDs. `forklift-n` is included only in the 14-entry policy-locked group; the historical Batch 032 intake comprised 39 multi-word compounds and one `forklift-n`; after IPA-010 through IPA-014, 22 compounds remain blank, while `forklift-n` remains policy-locked.
+
+## Current IPA review passes IPA-013 (+6) and IPA-014 (+7)
+
+- **IPA-013** ([report](US_IPA_REVIEW_BATCH_013_v2.95.98.md), [ledger](../../patches/v2.95.98/batch-004-us-ipa-application.json)): Reconciled the 10-item review set against live Cambridge Dictionary HTML. Applied **6** verified exact-headword noun US IPAs (`capital-expenditure-n`, `code-of-conduct-n`, `excess-baggage-n`, `lost-and-found-n`, `parental-leave-n`, `point-of-sale-n`) and kept **4** `reviewed_unresolved` entries blank (`cold-call-n`, `job-fair-n`, `packing-list-n`, `security-deposit-n`).
+- **IPA-014** ([report](US_IPA_REVIEW_BATCH_014_v2.95.98.md), [ledger](../../patches/v2.95.98/batch-005-us-ipa-application.json)): Applied **7** additional verified exact-headword compound noun US IPAs (`administrative-leave-n`, `air-duct-n`, `boiler-room-n`, `career-break-n`, `fulfillment-center-n`, `key-performance-indicator-n`, `non-disclosure-agreement-n`).
+- Combined inventory impact: **1,298 → 1,311** populated US IPA; **143 → 130** blanks; coverage **90.08% → 90.98%**.
 
 ## Current IPA review pass IPA-012 — six exact compound-headword US pronunciations applied
 

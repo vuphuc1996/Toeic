@@ -6,7 +6,7 @@
 
 | Field | Records | Coverage |
 |---|---:|---:|
-| Ipa Us | 1298/1441 | 90.1% |
+| Ipa Us | 1311/1441 | 91.0% |
 | Word Family | 331/1441 | 23.0% |
 | Verb Forms | 365/1441 | 25.3% |
 | Collocations | 1271/1441 | 88.2% |
