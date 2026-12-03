@@ -1,6 +1,7 @@
 """Regression checks for the source-verified TOEIC vocabulary Batch 035."""
 from __future__ import annotations
 
+import copy
 import hashlib
 import json
 import unittest
@@ -22,6 +23,8 @@ class VocabularyBatch035Tests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = read_json("data/manifest.json")
         cls.batch = read_json("data/vocabulary/batch-035.json")
+        ipa010 = read_json("patches/v2.95.98/batch-001-us-ipa-application.json")
+        cls.ipa010_values = {row["id"]: row["new"] for row in ipa010["operations"]}
         cls.baseline = read_json("tools/baseline-ids.json")
         cls.categories = {x["id"] for x in read_json("data/categories.json")["categories"]}
         cls.canonical = {}
@@ -118,7 +121,13 @@ class VocabularyBatch035Tests(unittest.TestCase):
             with self.subTest(letter=letter):
                 entry = next(x for x in self.manifest["letters"] if x["letter"] == letter)
                 document = read_json(entry["file"].removeprefix("./"))
-                prefix = document["words"][:previous_count]
+                prefix = copy.deepcopy(document["words"][:previous_count])
+                for row in prefix:
+                    if row["id"] in self.ipa010_values:
+                        self.assertEqual((row.get("phonetic") or {}).get("us"), self.ipa010_values[row["id"]])
+                        row.setdefault("phonetic", {}).pop("us", None)
+                        if not row["phonetic"]:
+                            row["phonetic"] = {}
                 suffix_count = sum(
                     row["word"][0].upper() == letter for row in self.batch["words"]
                 )

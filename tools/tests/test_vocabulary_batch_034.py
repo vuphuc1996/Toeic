@@ -179,10 +179,17 @@ class VocabularyBatch034Tests(unittest.TestCase):
                 suffix = document["words"][previous_count:previous_count + sum(1 for row in self.batch["words"] if row["word"][0].upper() == letter)]
                 ipa008 = read_json("patches/v2.95.97/batch-005-us-ipa-application.json")
                 ipa008_values = {row["id"]: row["new"] for row in ipa008["operations"]}
+                ipa010 = read_json("patches/v2.95.98/batch-001-us-ipa-application.json")
+                ipa010_values = {row["id"]: row["new"] for row in ipa010["operations"]}
                 for row in prefix:
                     if row["id"] in ipa008_values:
                         self.assertEqual((row.get("phonetic") or {}).get("us"), ipa008_values[row["id"]])
                         row.setdefault("phonetic", {})["us"] = ""
+                    if row["id"] in ipa010_values:
+                        self.assertEqual((row.get("phonetic") or {}).get("us"), ipa010_values[row["id"]])
+                        row.setdefault("phonetic", {}).pop("us", None)
+                        if not row["phonetic"]:
+                            row["phonetic"] = {}
                 old_payload = (json.dumps(
                     {"schemaVersion": document["schemaVersion"], "letter": letter, "words": prefix},
                     ensure_ascii=False, indent=2,
