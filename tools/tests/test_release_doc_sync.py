@@ -219,8 +219,8 @@ class ReleaseDocSyncTests(unittest.TestCase):
                 self.assertIn(validate_run, document)
                 self.assertIn(pages_run, document)
 
-        self.assertIn("Candidate CI Verified (v2.95.99 exact-SHA) | **PASS**", acceptance)
-        self.assertIn("Pages Deployment Verified (v2.95.99 exact-SHA) | **PASS**", acceptance)
+        self.assertIn("Candidate CI Verified (v2.95.99 current exact-SHA) | **PASS**", acceptance)
+        self.assertIn("Pages Deployment Verified (v2.95.99 current exact-SHA) | **PASS**", acceptance)
         self.assertIn("190/190", acceptance)
         self.assertIn("build 7/7", acceptance)
         self.assertIn("| **Total** | **363**", queue)
