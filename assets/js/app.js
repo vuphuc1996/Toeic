@@ -102,8 +102,8 @@ async function readReleaseJson(path, response, version = APP_RELEASE_VERSION, ma
     }
   }
 }
-const $ = (selector, root = document) => root.querySelector(selector);
-const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+const $ = (selector, root = document) => root ? root.querySelector(selector) : null;
+const $$ = (selector, root = document) => root ? [...root.querySelectorAll(selector)] : [];
 const icon = (name, cls='ui-icon') => `<svg class="${cls}" aria-hidden="true"><use href="#icon-${name}"></use></svg>`;
 
 let learningFocusState = { active:false, kind:'', nodes:[] };

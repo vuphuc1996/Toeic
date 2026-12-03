@@ -20,6 +20,7 @@ logs/
 # Local editor / operating-system files
 .DS_Store
 Thumbs.db
+.aistudio/
 
 # Release artifacts are generated outside the source tree
 *.zip

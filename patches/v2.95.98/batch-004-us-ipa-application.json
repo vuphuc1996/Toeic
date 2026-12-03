@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "toeic-v2.95.98-us-ipa-review-batch-013",
+  "baseDataVersion": "2.95.98",
+  "targetDataVersion": "2.95.98",
+  "batch": "IPA-013",
+  "title": "Ten exact compound-headword Cambridge US pronunciations applied",
+  "applicationStatus": "applied_guarded",
+  "appliedOn": "2026-12-03",
+  "count": 10,
+  "allowedPaths": [
+    "/phonetic/us"
+  ],
+  "precondition": {
+    "path": "/phonetic/us",
+    "oldValue": ""
+  },
+  "changedShardFiles": [
+    "data/vocabulary/C.json",
+    "data/vocabulary/E.json",
+    "data/vocabulary/J.json",
+    "data/vocabulary/L.json",
+    "data/vocabulary/P.json",
+    "data/vocabulary/S.json"
+  ],
+  "identityGuard": [
+    {
+      "id": "capital-expenditure-n",
+      "word": "capital expenditure",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "code-of-conduct-n",
+      "word": "code of conduct",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "cold-call-n",
+      "word": "cold call",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "excess-baggage-n",
+      "word": "excess baggage",
+      "pos": "n",
+      "cefr": "B1"
+    },
+    {
+      "id": "job-fair-n",
+      "word": "job fair",
+      "pos": "n",
+      "cefr": "A2"
+    },
+    {
+      "id": "lost-and-found-n",
+      "word": "lost and found",
+      "pos": "n",
+      "cefr": "A2"
+    },
+    {
+      "id": "packing-list-n",
+      "word": "packing list",
+      "pos": "n",
+      "cefr": "B1"
+    },
+    {
+      "id": "parental-leave-n",
+      "word": "parental leave",
+      "pos": "n",
+      "cefr": "B1"
+    },
+    {
+      "id": "point-of-sale-n",
+      "word": "point of sale",
+      "pos": "n",
+      "cefr": "B2"
+    },
+    {
+      "id": "security-deposit-n",
+      "word": "security deposit",
+      "pos": "n",
+      "cefr": "B1"
+    }
+  ],
+  "patches": [
+    {
+      "id": "capital-expenditure-n",
+      "word": "capital expenditure",
+      "shardFile": "data/vocabulary/C.json",
+      "path": "/phonetic/us",
+      "value": "/ˌkæp.ə.t̬əl ɪkˈspen.də.tʃɚ/",
+      "source": "https://dictionary.cambridge.org/pronunciation/english/capital-expenditure"
+    },
+    {
+      "id": "code-of-conduct-n",
+      "word": "code of conduct",
+      "shardFile": "data/vocabulary/C.json",
+      "path": "/phonetic/us",
+      "value": "/ˌkoʊd əv ˈkɑːn.dʌkt/",
+      "source": "https://dictionary.cambridge.org/pronunciation/english/code-of-conduct"
+    },
+    {
+      "id": "cold-call-n",
+      "word": "cold call",
+      "shardFile": "data/vocabulary/C.json",
+      "path": "/phonetic/us",
+      "value": "/ˌkoʊldˈkɑːl/",
+      "source": "https://dictionary.cambridge.org/us/pronunciation/english/cold-call"
+    },
+    {
+      "id": "excess-baggage-n",
+      "word": "excess baggage",
+      "shardFile": "data/vocabulary/E.json",
+      "path": "/phonetic/us",
+      "value": "/ˌekˈses ˌbæɡ.ɪdʒ/",
+      "source": "https://dictionary.cambridge.org/pronunciation/english/excess-baggage"
+    },
+    {
+      "id": "job-fair-n",
+      "word": "job fair",
+      "shardFile": "data/vocabulary/J.json",
+      "path": "/phonetic/us",
+      "value": "/ˌdʒɑːb ˈfer/",
+      "source": "https://dictionary.cambridge.org/pronunciation/english/job-fair"
+    },
+    {
+      "id": "lost-and-found-n",
+      "word": "lost and found",
+      "shardFile": "data/vocabulary/L.json",
+      "path": "/phonetic/us",
+      "value": "/ˌlɔst ən ˈfɑʊnd/",
+      "source": "https://dictionary.cambridge.org/us/pronunciation/english/lost-and-found"
+    },
+    {
+      "id": "packing-list-n",
+      "word": "packing list",
+      "shardFile": "data/vocabulary/P.json",
+      "path": "/phonetic/us",
+      "value": "/ˈpæk.ɪŋ ˌlɪst/",
+      "source": "https://dictionary.cambridge.org/pronunciation/english/packing-list"
+    },
+    {
+      "id": "parental-leave-n",
+      "word": "parental leave",
+      "shardFile": "data/vocabulary/P.json",
+      "path": "/phonetic/us",
+      "value": "/pəˌren.t̬əl ˈliːv/",
+      "source": "https://dictionary.cambridge.org/pronunciation/english/parental-leave"
+    },
+    {
+      "id": "point-of-sale-n",
+      "word": "point of sale",
+      "shardFile": "data/vocabulary/P.json",
+      "path": "/phonetic/us",
+      "value": "/ˌpɔɪnt əv ˈseɪl/",
+      "source": "https://dictionary.cambridge.org/pronunciation/english/point-of-sale"
+    },
+    {
+      "id": "security-deposit-n",
+      "word": "security deposit",
+      "shardFile": "data/vocabulary/S.json",
+      "path": "/phonetic/us",
+      "value": "/sɪˈkyʊr.ə.t̬i dɪˌpɑː.zɪt/",
+      "source": "https://dictionary.cambridge.org/us/pronunciation/english/security-deposit"
+    }
+  ]
+}

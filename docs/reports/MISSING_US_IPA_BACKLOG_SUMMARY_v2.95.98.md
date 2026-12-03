@@ -47,7 +47,7 @@ Total remaining: **143**.
 
 These are current editorial CEFR tags attached to the blank headwords. They are not external CEFR certification and are not used to infer pronunciation.
 
-## Human-review classification of the 149 remaining blank records
+## Human-review classification of the 143 remaining blank records
 
 - **Multi-word open/hyphenated business compounds (120 entries):** e.g., `accounts payable`, `access badge`, `notice period`, `safety stock` (including 31 currently blank open/hyphenated records from Batch 032; two exact-headword compounds were populated through IPA-010 and six more through IPA-011). `forklift-n` is not counted in this group; it is classified only in the policy-locked group below. Open compounds lack standalone single-headword Cambridge US pronunciation entries.
 - **Multi-POS divergent stress/vowel headwords (5 entries):** `advocate-vn`, `affiliate-n`, `approximate-adjv`, `delegate-v`, `duplicate-adj` (held per rule 1.2 because canonical schema holds a single `phonetic.us` slot).

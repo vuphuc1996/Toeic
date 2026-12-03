@@ -2,9 +2,7 @@
 
 **Weighted measurable curriculum-build index: 85.73%**
 
-The vocabulary inventory now contains 1,441 canonical headwords; the 3,000-headword minimum workstream numerator increased from 1,434 to 1,441. US IPA coverage is 1,292/1,441 (89.66%) with 149 blank records. Pronunciation coverage is monitored separately and is not used as an additional weighted score.
-
-Model: \`toeic-dictionary-measurable-build-index-v1\` · Status: \`provisional-transparent-model-not-an-official-acceptance-score\` · Total weight: 100
+Model: `toeic-dictionary-measurable-build-index-v1` · Status: `provisional-transparent-model-not-an-official-acceptance-score` · Total weight: 100
 
 | Workstream | Numerator / denominator | Coverage | Weight | Contribution | Interpretation |
 |---|---:|---:|---:|---:|---|
@@ -20,14 +18,14 @@ Model: \`toeic-dictionary-measurable-build-index-v1\` · Status: \`provisional-t
 
 - Criterion-level evidence paths: 32/33 total criteria; Foundation 6/6; TOEIC 26/27.
 - Question-level map: 1,163 criterion/question links across 651 unique question IDs.
-- Remaining TOEIC criteria without a defensible item-level mapping: \`listening-part-1-paraphrase-recognition\`.
+- Remaining TOEIC criteria without a defensible item-level mapping: `listening-part-1-paraphrase-recognition`.
 - Mapping availability and local instrumentation are not observed learner attainment or editorial approval.
 
 ## Related Glossary quality audit
 
 - 565/567 records without automated flags (99.6%).
-- 2 records remain flagged; priority: high 0, medium 0, low 2; duplicate normalized groups: 0.
-- Issue counts: \`{"short-definition-review":2}\`.
+- 2 records remain flagged; priority: {'high': 0, 'medium': 0, 'low': 2}; duplicate normalized groups: 0.
+- Issue counts: `{"short-definition-review": 2}`.
 - No automated flag is treated as independent editorial approval.
 
 ## Explicitly excluded from the index

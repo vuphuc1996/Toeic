@@ -94,12 +94,35 @@ class ReleaseDocSyncTests(unittest.TestCase):
     def test_inventory_totals_consistency_across_docs(self):
         # Current canonical vocabulary and US IPA coverage
         self.assertIn("1,441", self.current_version)
-        self.assertIn("1,278", self.current_version)
-        self.assertIn("163", self.current_version)
+        self.assertIn("1,298", self.current_version)
+        self.assertIn("143", self.current_version)
         self.assertTrue((ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md").is_file())
         self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md", self.docs_readme)
         self.assertIn("1,434", self.current_version)  # immediately preceding release inventory
         self.assertIn("6/6", self.current_version)
+
+    def test_progress_index_doc_sync(self):
+        progress_json_path = ROOT / "docs/reports/PROJECT_PROGRESS_INDEX_v2.95.98.json"
+        progress_md_path = ROOT / "docs/reports/PROJECT_PROGRESS_INDEX_v2.95.98.md"
+        self.assertTrue(progress_json_path.is_file())
+        self.assertTrue(progress_md_path.is_file())
+
+        progress_json = json.loads(progress_json_path.read_text(encoding="utf-8"))
+        progress_md = progress_md_path.read_text(encoding="utf-8")
+
+        self.assertEqual(progress_json.get("weightedIndexPercent"), 85.73)
+        self.assertIn("85.73%", progress_md)
+        self.assertIn("1,441/3,000", progress_md)
+        self.assertIn("32/33", progress_md)
+
+        # Ensure no stale figures in progress index prose
+        self.assertNotIn("1,292/1,441", progress_md)
+        self.assertNotIn("149 blank records", progress_md)
+
+        # Backlog summary heading matches table counts
+        backlog_md = (ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.98.md").read_text(encoding="utf-8")
+        self.assertIn("## Human-review classification of the 143 remaining blank records", backlog_md)
+        self.assertNotIn("classification of the 149 remaining blank records", backlog_md)
 
         # Listening
         self.assertIn("102", self.current_version)
