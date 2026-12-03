@@ -57,6 +57,16 @@ class EditorialReviewQueueTests(unittest.TestCase):
         self.assertIn('C. Một công nhân đang đẩy xe vệ sinh dọc hành lang.', section)
         self.assertIn('D. Một số chiếc ghế đang được sắp xếp gần lối vào.', section)
 
+    def test_summary_total_and_protection_count_are_generated_from_live_inventory(self):
+        total = (
+            self.metrics['listening']['reserve_questions']
+            + self.metrics['part7']['reserve_questions']
+            + self.metrics['part5']['review_pending_questions']
+        )
+        self.assertIn(f"| **Total** | **{total}** |", self.text)
+        self.assertIn(f"**All {total} items protected**", self.text)
+        self.assertNotIn("All 360 items protected", self.text)
+
     def test_packet_does_not_claim_review_or_promote_mock_reserves(self):
         self.assertIn('Independent review required', self.text)
         self.assertIn(f"the {self.metrics['listening']['reserve_questions']} reserve questions are not promoted", self.text)

@@ -80,7 +80,7 @@ def main() -> int:
         f'| Listening Parts 1–4 | {listen_count} | {len(listen_rows)} units | `editorialStatus`, `reviewScope`, `certaintyLevel`, `rationale`, `proposedCorrection`, AI triage cross-ref | Source/key fit, response fit, distractor uniqueness; P1 photo/action match |',
         f'| Reading Part 7 | {p7_count} | {len(p7_rows)} resources | `editorialStatus`, `reviewScope`, `certaintyLevel`, `rationale`, `proposedCorrection`, AI triage cross-ref | Document evidence, inference, cross-document links, one-best-answer uniqueness |',
         f'| Separate Part 5 sentence completion | {p5_count} | 1 bank | `editorialStatus`, `reviewScope`, `certaintyLevel`, `rationale`, `proposedCorrection`, AI triage cross-ref | Grammar, naturalness, distractors, translation and one-answer uniqueness |',
-        f'| **Total** | **{listen_count + p7_count + p5_count}** | **{len(listen_rows) + len(p7_rows) + 1}** | **All 360 items protected** | **Independent review required** |', '',
+        f'| **Total** | **{listen_count + p7_count + p5_count}** | **{len(listen_rows) + len(p7_rows) + 1}** | **All {listen_count + p7_count + p5_count} items protected** | **Independent review required** |', '',
         '## Protected inventory metrics', '',
         f"- Listening: **{listen_eligible_count} eligible + {listen_count} reserve + {listen_practice_only_count} practice-only = {listen_total_count} total**.",
         f"- Part 7 reserve: **{p7_count} questions**; remains separate from Listening and Part 5.",
