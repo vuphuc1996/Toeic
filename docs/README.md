@@ -16,7 +16,7 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 - IPA-010 review and application: [five exact compound-headword Cambridge US pronunciations](reports/US_IPA_REVIEW_BATCH_010_v2.95.98.md); ledger: `../patches/v2.95.98/batch-001-us-ipa-application.json`.
 - IPA-011 review and application: [fourteen exact compound-headword Cambridge US pronunciations](reports/US_IPA_REVIEW_BATCH_011_v2.95.98.md); ledger: `../patches/v2.95.98/batch-002-us-ipa-application.json`.
 - Batch 031 original source patch remains immutable: `patches/v2.95.90/batch-003-us-ipa-verified.json`; application ledger: `patches/v2.95.95/batch-001-us-ipa-application.json`.
-- Batch 032 source-verification report: `reports/VOCABULARY_BATCH_032_SOURCE_VERIFICATION_v2.95.92.md` (40/40 noun records reviewed separately); the original `leftBlank=40` intake snapshot is preserved, while 2 exact-headword records were later populated through IPA-010 and 38/40 remain currently blank.
+- Batch 032 source-verification report: `reports/VOCABULARY_BATCH_032_SOURCE_VERIFICATION_v2.95.92.md` (40/40 noun records reviewed separately); the original `leftBlank=40` intake snapshot is preserved, while 2 exact-headword records were populated through IPA-010 and 6 through IPA-011; 32/40 remain currently blank.
 - Batch 033 evidence ledger: [source-evidence integration audit](reports/VOCABULARY_BATCH_033_SOURCE_VERIFICATION_v2.95.94.md); 40/40 US IPA populated and no new relations.
 - Batch 034 evidence ledger: [Batch 034 source-evidence verification](reports/VOCABULARY_BATCH_034_SOURCE_VERIFICATION_v2.95.97.md); 40/40 non-noun headwords with US IPA populated and no new relations.
 - Batch 034 editorial QA follow-up: [40-record editorial review and six guarded corrections](reports/VOCABULARY_BATCH_034_EDITORIAL_QA_v2.95.97.md); ledger `../patches/v2.95.97/batch-002-vocabulary-editorial-corrections.json`.
@@ -40,7 +40,7 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 ## Content and learner-data boundaries
 
 - Existing canonical vocabulary IDs/headwords/relationships are preserved. Source-verified pronunciation updates are recorded in separate guarded IPA-004 through IPA-010 application ledgers and only target previously blank `phonetic.us` fields; each pass has an exact-ID/headword/POS/CEFR precondition.
-- Batch 032's historical intake metadata remains `leftBlank=40`; two of its records (`annual leave` and `air freight`) were later source-verified in IPA-010, leaving 38/40 currently blank. Batch 033 remains 40/40 populated; Batch 034 is 40/40 populated; Batch 035 adds 7/7 source-backed records with US IPA; 18 remaining blank records from Batch 031 remain in the missing queue.
+- Batch 032's historical intake metadata remains `leftBlank=40`; two of its records (`annual leave` and `air freight`) were source-verified in IPA-010 and six additional records in IPA-011, leaving 32/40 currently blank. Batch 033 remains 40/40 populated; Batch 034 is 40/40 populated; Batch 035 adds 7/7 source-backed records with US IPA; 18 remaining blank records from Batch 031 remain in the missing queue.
 - Guided Learning Pathway stages B1, B2 and C1 load alongside the Foundation stages (6/6 stage presence).
 - Listening reserve (196), Reading Part 7 reserve (87), Separate Part 5 review-only (80) and Part 4 practice-only (13) remain excluded from Mock.
 - Learner IndexedDB v1 schema and local records remain unchanged; no migration is introduced.

@@ -49,14 +49,14 @@ These are current editorial CEFR tags attached to the blank headwords. They are 
 
 ## Human-review classification of the 149 remaining blank records
 
-- **Multi-word open/hyphenated business compounds (126 entries):** e.g., `accounts payable`, `access badge`, `notice period`, `safety stock` (including the 37 currently blank open/hyphenated records from Batch 032; the exact-headword compounds annual leave and air freight were subsequently populated through IPA-010). `forklift-n` is not counted in this group; it is classified only in the policy-locked group below. Open compounds lack standalone single-headword Cambridge US pronunciation entries.
+- **Multi-word open/hyphenated business compounds (126 entries):** e.g., `accounts payable`, `access badge`, `notice period`, `safety stock` (including 31 currently blank open/hyphenated records from Batch 032; two exact-headword compounds were populated through IPA-010 and six more through IPA-011). `forklift-n` is not counted in this group; it is classified only in the policy-locked group below. Open compounds lack standalone single-headword Cambridge US pronunciation entries.
 - **Multi-POS divergent stress/vowel headwords (5 entries):** `advocate-vn`, `affiliate-n`, `approximate-adjv`, `delegate-v`, `duplicate-adj` (held per rule 1.2 because canonical schema holds a single `phonetic.us` slot).
 - **Competing US pronunciation variants (4 entries):** `asbestos-n`, `inquiry-n`, `retiree-n`, `withdrawal-n`.
 - **Policy-locked / specialized derivative single entries (14 entries):** `ventilation-n` (locked blank in v2.71.0 tests), `consignor-n`, `counteroffer-n`, `cross-docking-n`, `ductwork-n`, `financing-n`, `groundskeeping-n`, `incurrence-n`, `invoiceable-adj`, `notarized-adj`, `round-trip-adj`, `sole-source-adj`, `underwriting-n`, plus `forklift-n` (held after exact-headword Cambridge source review: the dedicated pronunciation page and Cambridge Academic Content Dictionary display different US transcriptions; see [forklift source review](US_IPA_SOURCE_REVIEW_FORKLIFT_v2.95.98.md)). `backorder-n` and `franchisor-n` were removed from this group after IPA-008 source verification.
 
 ## Classification reconciliation
 
-The four review groups are mutually exclusive and reconcile to the live canonical blank-US-IPA inventory: **126** multi-word open/hyphenated compounds + **5** multi-POS divergent headwords + **4** competing US pronunciation variants + **14** policy-locked/specialized entries = **149** unique IDs. `forklift-n` is included only in the 14-entry policy-locked group; the historical Batch 032 intake comprised 39 multi-word compounds and one `forklift-n`; after IPA-010, 37 compounds remain blank, two are now populated, and `forklift-n` remains policy-locked.
+The four review groups are mutually exclusive and reconcile to the live canonical blank-US-IPA inventory: **126** multi-word open/hyphenated compounds + **5** multi-POS divergent headwords + **4** competing US pronunciation variants + **14** policy-locked/specialized entries = **149** unique IDs. `forklift-n` is included only in the 14-entry policy-locked group; the historical Batch 032 intake comprised 39 multi-word compounds and one `forklift-n`; after IPA-010 and IPA-011, 31 compounds remain blank; two compounds were populated through IPA-010 and six through IPA-011, while `forklift-n` remains policy-locked.
 
 ## IPA review pass IPA-010 — five exact compound-headword US pronunciations applied
 
@@ -87,7 +87,7 @@ Identity guards and exact source transcriptions are recorded in [IPA-011 review 
 
 - Inventory impact: **1,278 → 1,292** populated US IPA; **163 → 149** blanks; coverage **88.69% → 89.66%**.
 - All 14 records are in the multi-word/hyphenated compound group; groups now reconcile as **126 + 5 + 4 + 14 = 149**.
-- Batch 032's original `leftBlank=40` remains historical source metadata; two records were populated in IPA-010 and 14 additional records from other batches are populated by IPA-011 only where exact source evidence matched.
+- Batch 032's original `leftBlank=40` remains historical source metadata; two records were populated in IPA-010 and 14 additional existing records were populated by IPA-011 only where exact source evidence matched; six belong to Batch 032 and eight to other canonical batches.
 
 ## IPA review pass IPA-005 — 9 exact-headword US values applied
 
