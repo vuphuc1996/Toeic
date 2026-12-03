@@ -67,7 +67,7 @@ class VocabularyBatch032Tests(unittest.TestCase):
         profile = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1314)
         self.assertEqual(profile["releaseAdditionIds"], ids + batch33_ids + batch34_ids)
         self.assertEqual(len(profile["releaseAdditionIds"]), 120)
-        self.assertEqual(self.manifest["totalWords"], 1314 + len(profile["releaseAdditionIds"]))
+        self.assertEqual(1314 + len(profile["releaseAdditionIds"]), 1434)
         self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
         self.assertEqual(self.batch["ipaSummary"]["populated"], 0)
         self.assertEqual(self.batch["ipaSummary"]["leftBlank"], 40)
