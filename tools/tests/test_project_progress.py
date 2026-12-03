@@ -26,7 +26,7 @@ class ProjectProgressTests(unittest.TestCase):
         self.assertIn(f'US IPA | {us_ipa_count:,}/{total_vocab:,} | **{pct(us_ipa_count, total_vocab)}**', out)
         self.assertIn(f'Word family | {wf_headwords:,}/{total_vocab:,} | **{pct(wf_headwords, total_vocab)}**', out)
         self.assertIn(f'Word-family directed links | {wf_links:,} links', out)
-        self.assertIn('Related-term glossary exact reference join | 556/804 | **69.2%** | 248 distinct terms / 249 occurrences remain unglossed',out)
+        self.assertIn('Related-term glossary exact reference join | 560/804 | **69.7%** | 244 distinct terms / 245 occurrences remain unglossed',out)
         self.assertIn('| Guided pathway stages represented | 6/6 | Pre-A1, A1, A2, B1, B2, C1 | **100.0%** |',out)
         self.assertIn('| Canonical objective-resource links | 382/382 |',out)
         self.assertIn('| Foundation outcome evidence wired | 6/6 | 100.0% |',out)
