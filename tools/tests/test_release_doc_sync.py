@@ -206,9 +206,9 @@ class ReleaseDocSyncTests(unittest.TestCase):
         self.assertIn("130** blank", change_manifest)
 
     def test_v29599_exact_head_ci_pages_and_review_queue_reconcile(self):
-        source_sha = "a5f933d2f6a70754e4bcbc23e65bd9435bb9426c"
-        validate_run = "47079014135"
-        pages_run = "47079011872"
+        source_sha = "7907c65d5ebb7d9386bb991ffcc3cc47250b6fb8"
+        validate_run = "47090996162"
+        pages_run = "47090994647"
         acceptance = (ROOT / "docs/reports/CANDIDATE_QA_ACCEPTANCE_v2.95.99.md").read_text(encoding="utf-8")
         change_manifest = (ROOT / "docs/reports/CHANGE_MANIFEST_v2.95.99.md").read_text(encoding="utf-8")
         queue = (ROOT / "docs/reports/TOEIC_INDEPENDENT_REVIEW_QUEUE_v2.95.99.md").read_text(encoding="utf-8")
@@ -221,7 +221,7 @@ class ReleaseDocSyncTests(unittest.TestCase):
 
         self.assertIn("Candidate CI Verified (v2.95.99 exact-SHA) | **PASS**", acceptance)
         self.assertIn("Pages Deployment Verified (v2.95.99 exact-SHA) | **PASS**", acceptance)
-        self.assertIn("188/188", acceptance)
+        self.assertIn("190/190", acceptance)
         self.assertIn("build 7/7", acceptance)
         self.assertIn("| **Total** | **363**", queue)
         self.assertIn("All 363 items protected", queue)

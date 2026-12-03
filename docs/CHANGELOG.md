@@ -1,10 +1,13 @@
-## v2.95.99 — Batch 037 integrated vocabulary expansion, quality remediation & QA hardening (2026-12-03)
+## v2.95.99 — Batch 036 canonical vocabulary, Glossary Batch 048 & QA hardening (2026-12-03)
 
 - Added **50** source-verified canonical TOEIC/business headwords in Batch 036 (`addendum` through `wholesaler`: 35 nouns, 14 verbs, 1 adjective), increasing the canonical vocabulary from 1,441 to **1,491** (+50).
 - Every Batch 036 addition carries exact Cambridge Dictionary headword/POS verification, explicit US IPA (`50/50`), bilingual Vietnamese/English examples, and three collocations (`docs/reports/VOCABULARY_BATCH_036_SOURCE_VERIFICATION_v2.95.99.md`).
 - Canonical US IPA coverage rises from 1,311 / 1,441 (90.98%) to **1,361 / 1,491 (91.28%)**; the curated missing-US-IPA backlog remains cleanly unchanged at **130**.
 - Preserved append-only prefixes across all 16 touched vocabulary shards, refreshed all 44 manifest SHA-1 integrity fingerprints, updated `tools/baseline-ids.json` (1,491 IDs), and updated all 14 migration repair profiles in `data/manifest.json`.
-- Synchronized active release version markers to **v2.95.99** (`UI_CACHE_REVISION = friendly-study-v22`). Protected `main` remains untouched.
+- Added Related Glossary Batch 048: four exact canonical-sense rows (`conversion`, `jeopardize`, `prohibit`, `purchasing`); glossary now has **571** entries, **560/804** exact joins and **244** uncovered unique targets. All four records carry canonical-sense provenance and relation-context review.
+- Advanced the Service Worker cache revision to `friendly-study-v23` and refreshed the manifest Git blob fingerprint for `data/related-terms.json` so installed clients request the modified runtime glossary.
+- Staged ten additional TOEIC vocabulary candidates in `staging/vocabulary/batch-037-candidate.json`; all ten have Cambridge US IPA evidence, POS/CEFR provenance, bilingual examples and three collocation candidates. They remain outside canonical A–Z runtime data pending separate v2.96.0 acceptance.
+- Synchronized active release version markers to **v2.95.99**. Protected `main` remains untouched.
 
 ## Candidate QA follow-up v2.95.98 — IPA-012 exact compound-headword US pronunciations (2026-12-03)
 

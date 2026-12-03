@@ -3,6 +3,7 @@
 - Proposed target release: **v2.96.0**
 - Branch: `candidate`
 - Status: **candidate staging only; not active in the A–Z runtime**
+- Staging JSON: `staging/vocabulary/batch-037-candidate.json` (deliberately outside `data/` and the Service Worker runtime cache)
 - Candidate records: **10/10**
 - Current canonical inventory: **1,491** across A–Z
 - Exact duplicate headwords found: **0**
