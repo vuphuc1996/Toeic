@@ -42,7 +42,7 @@ class RelatedGlossaryBatch048Tests(unittest.TestCase):
         self.assertEqual(self.ledger["count"], 4)
         self.assertEqual({x["set"]["term"].casefold() for x in self.patch["operations"]}, TERMS)
         self.assertEqual({x["term"].casefold() for x in self.ledger["records"]}, TERMS)
-        self.assertEqual(len(self.glossary["terms"]), 571)
+        self.assertEqual(len(self.glossary["terms"]), 601)
         normalized = [x["term"].strip().casefold() for x in self.glossary["terms"]]
         self.assertEqual(len(normalized), len(set(normalized)))
         self.assertEqual(self.patch["baseFileGitBlobSha1"], self.ledger["baseFileGitBlobSha1"])
@@ -92,11 +92,11 @@ class RelatedGlossaryBatch048Tests(unittest.TestCase):
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
         result = module.collect()
-        self.assertEqual(result["glossary_count"], 571)
+        self.assertEqual(result["glossary_count"], 601)
         self.assertEqual(result["referenced_distinct"], 804)
-        self.assertEqual(result["covered"], 560)
-        self.assertEqual(result["missing_distinct"], 244)
-        self.assertEqual(result["missing_occurrences"], 245)
+        self.assertEqual(result["covered"], 590)
+        self.assertEqual(result["missing_distinct"], 214)
+        self.assertEqual(result["missing_occurrences"], 215)
         self.assertEqual(result["canonical_candidates"], 0)
 
     def test_ci_registers_batch_048(self):

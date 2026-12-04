@@ -80,19 +80,19 @@ class RelatedGlossaryBatch047Tests(unittest.TestCase):
         self.assertEqual(reconstructed, self.patch["baseFileSha256"])
         self.assertEqual(reconstructed, self.ledger["baseRelatedTermsSha256"])
 
-    def test_quality_audit_reflects_batch_047_resolution(self):
+    def test_quality_audit_reflects_batch_049_followup_remediation(self):
         audit = qa_mod.audit(self.glossary["terms"])
-        self.assertEqual(audit["entries"], 571)
-        self.assertEqual(audit["flagged_entries"], 2)
+        self.assertEqual(audit["entries"], 601)
+        self.assertEqual(audit["flagged_entries"], 0)
         self.assertEqual(audit["issue_counts"].get("placeholder-definition", 0), 0)
         self.assertEqual(audit["issue_counts"].get("missing-source-provenance", 0), 0)
         self.assertEqual(audit["issue_counts"].get("missing-definition", 0), 0)
         self.assertEqual(audit["issue_counts"].get("missing-pos", 0), 0)
-        self.assertEqual(audit["issue_counts"].get("short-definition-review", 0), 2)
+        self.assertEqual(audit["issue_counts"].get("short-definition-review", 0), 0)
         self.assertEqual(len(audit["duplicates"]), 0)
         flagged_terms = {x["term"]: x["issues"] for x in audit["flagged"]}
-        self.assertIn("annually", flagged_terms)
-        self.assertIn("directive", flagged_terms)
+        self.assertNotIn("annually", flagged_terms)
+        self.assertNotIn("directive", flagged_terms)
         self.assertNotIn("once-a-year", flagged_terms)
 
     def test_ci_registers_this_batch_test(self):
