@@ -6,9 +6,46 @@ from pathlib import Path
 
 
 
-def restore_batch_048(glossary: dict, root: Path) -> dict:
-    """Remove Batch 048 additive entries before reconstructing historical glossary snapshots."""
+def restore_batch_049(glossary: dict, root: Path) -> dict:
+    """Reverse v2.96.0 Batch 049 additions and guarded definition corrections."""
     restored = copy.deepcopy(glossary)
+    add_path = root / "patches-related-terms/v2.96.0/related-terms-049.json"
+    correction_path = root / "patches-related-terms/v2.96.0/glossary-corrections-049.json"
+    add_patch = json.loads(add_path.read_text(encoding="utf-8"))
+    correction_patch = json.loads(correction_path.read_text(encoding="utf-8"))
+
+    by_key = {row["term"].casefold(): row for row in restored["terms"]}
+
+    # Reverse approved definition-only overrides first, preserving all identity
+    # and source fields exactly as they were before the correction patch.
+    for operation in reversed(correction_patch.get("operations", [])):
+        key = operation["term"].casefold()
+        row = by_key.get(key)
+        if row is None:
+            raise AssertionError(f"Batch 049 correction target is missing: {operation['term']}")
+        for field in operation.get("set", {}):
+            if field not in operation.get("expect", {}):
+                row.pop(field, None)
+            else:
+                row[field] = copy.deepcopy(operation["expect"][field])
+
+    # Remove only the exact terms introduced by the Batch 049 additive patch.
+    added_terms = [op["term"].casefold() for op in add_patch.get("operations", [])]
+    if len(added_terms) != 30 or len(set(added_terms)) != 30:
+        raise AssertionError("Batch 049 must declare exactly 30 distinct additive glossary terms")
+    before = len(restored["terms"])
+    restored["terms"] = [
+        row for row in restored["terms"]
+        if row.get("term", "").casefold() not in set(added_terms)
+    ]
+    if before - len(restored["terms"]) != 30:
+        raise AssertionError("Batch 049 reversal must remove exactly 30 distinct glossary rows")
+    return restored
+
+
+def restore_batch_048(glossary: dict, root: Path) -> dict:
+    restored = restore_batch_049(glossary, root)
+    """Remove Batch 048 additive entries before reconstructing historical glossary snapshots."""
     targets = {"conversion", "jeopardize", "prohibit", "purchasing"}
     before = len(restored["terms"])
     restored["terms"] = [row for row in restored["terms"] if row.get("term", "").casefold() not in targets]
