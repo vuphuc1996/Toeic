@@ -221,11 +221,11 @@ body[data-theme="friendly-study"] { --ds-topbar-height:76px; --ds-font-passage:c
   font-size:calc(18px * var(--ds-scale,1)) !important;
   line-height:1.5;
 }
-.mock-reading-passage pre,
-.reading-passage,
-.reading-passage pre,
-.reading-passage-text {
-  font-size:var(--ds-font-passage) !important;
+body[data-theme="friendly-study"] .mock-reading-passage pre,
+body[data-theme="friendly-study"] .reading-passage,
+body[data-theme="friendly-study"] .reading-passage pre,
+body[data-theme="friendly-study"] .reading-passage-text {
+  font-size:calc(16px * var(--ds-scale,1)) !important;
   line-height:1.72;
 }
 .practice-mode-tile strong {

@@ -38,6 +38,7 @@ for (const selector of ['.toeic-part-card:focus-visible','.alphabet-chip:focus-v
 }
 assert.match(friendly, /\.mock-question-line h4,[\s\S]*?font-size:calc\(18px \* var\(--ds-scale,1\)\) !important/);
 assert.ok(friendly.includes('body[data-theme="friendly-study"] { --ds-topbar-height:76px; --ds-font-passage:calc(16px * var(--ds-scale,1)); }'), "passage token must be recalculated in the Friendly Study scope");
+assert.ok(friendly.includes('body[data-theme="friendly-study"] .mock-reading-passage pre,') && friendly.includes('font-size:calc(16px * var(--ds-scale,1)) !important;'), 'Reading passage must use a theme-scoped font-scale rule that outranks legacy styles');
 assert.match(friendly, /\.practice-mode-tile strong[\s\S]*?font-size:var\(--ds-font-card-title\) !important/);
 assert.match(friendly, /@media \(max-width:380px\)[\s\S]*?#page-progress \.toeic-part-grid \{ grid-template-columns:minmax\(0,1fr\); \}/);
 assert.match(html, /class="skip-link" href="#page-content"/);
