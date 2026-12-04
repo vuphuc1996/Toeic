@@ -34,7 +34,14 @@ class RelatedGlossaryBatch045Tests(unittest.TestCase):
         # Reconstruct the v2.95.71 canonical headword set: later vocabulary batches
         # must not retroactively invalidate Batch 045 relation-target status.
         later_headwords = set()
-        for rel in ("data/vocabulary/batch-028.json", "data/vocabulary/batch-029.json"):
+        for rel in (
+            "data/vocabulary/batch-028.json",
+            "data/vocabulary/batch-029.json",
+            "data/vocabulary/batch-037.json",
+            "data/vocabulary/batch-038.json",
+            "data/vocabulary/batch-039.json",
+            "data/vocabulary/batch-040.json",
+        ):
             later_headwords.update(row["word"].casefold() for row in read_json(ROOT / rel)["words"])
         cls.headwords = set()
         cls.targets = {}
