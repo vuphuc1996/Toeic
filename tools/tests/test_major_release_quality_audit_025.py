@@ -17,12 +17,12 @@ class MajorReleaseQualityAudit025(unittest.TestCase):
         rows=mod.read('data/related-terms.json')['terms']
         normalized={mod.normalize_relation_term(row.get('term')) for row in rows}
         normalized.discard('')
-        # The cumulative inventory includes the four additive canonical-sense records from Batch 048 (v2.95.99).
-        self.assertEqual(len(rows),571)
+        # The cumulative inventory includes Batch 048 canonical-sense records and 30 Batch 049 glossary additions (v2.96.0).
+        self.assertEqual(len(rows),601)
         self.assertEqual(g['entries'],len(rows))
         self.assertEqual(g['uniqueEntries'],len(normalized))
         self.assertEqual(g['duplicateEntries'],len(rows)-len(normalized))
-        self.assertEqual(g['uniqueEntries'],571)
+        self.assertEqual(g['uniqueEntries'],601)
         self.assertEqual(g['duplicateEntries'],0)
         self.assertLessEqual(g['coveredUniqueTerms'],g['referencedUniqueTerms'])
         self.assertEqual(g['unglossedUniqueTerms'],g['referencedUniqueTerms']-g['coveredUniqueTerms'])
