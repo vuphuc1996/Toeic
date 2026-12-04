@@ -43,12 +43,19 @@ try {
       {name:route,title:expectedTitles[route]},
       {timeout:10000}
     );
-    const state=await page.evaluate(name=>({
-      current:[...document.querySelectorAll(`[data-page="${name}"][aria-current="page"]`)].length,
-      focusedInPage:!!document.querySelector(`#page-${name}`)?.contains(document.activeElement)
-    }),route);
+    const state=await page.evaluate(name=>{
+      const root=document.querySelector(`#page-${name}`);
+      const heading=root?.querySelector('.page-heading h1')||root?.querySelector('h1')||document.querySelector('#pageTitle');
+      const active=document.activeElement;
+      return {
+        current:[...document.querySelectorAll(`[data-page="${name}"][aria-current="page"]`)].length,
+        focusedInPage:!!root?.contains(active),
+        activeElement:active?{tag:active.tagName,id:active.id,className:typeof active.className==='string'?active.className:''}:null,
+        heading:heading?{tag:heading.tagName,id:heading.id,className:typeof heading.className==='string'?heading.className:''}:null
+      };
+    },route);
     assert.ok(state.current>=1,`${route}: aria-current was not synchronized`);
-    assert.equal(state.focusedInPage,true,`${route}: focus did not move to the new page heading`);
+    assert.equal(state.focusedInPage,true,`${route}: focus did not remain in the new page; active=${JSON.stringify(state.activeElement)}; target=${JSON.stringify(state.heading)}`);
   }
 
   // Verify the real browser modal focus trap, background inert state, Escape, and opener restoration.
