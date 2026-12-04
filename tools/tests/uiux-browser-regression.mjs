@@ -171,7 +171,10 @@ try {
     document.body.append(probe);
     const read=()=>{
       const size=selector=>parseFloat(getComputedStyle(probe.querySelector(selector)).fontSize);
+      const rootStyle=getComputedStyle(root);
       return {
+        scale:rootStyle.getPropertyValue('--ds-scale').trim(),
+        passageToken:rootStyle.getPropertyValue('--ds-font-passage').trim(),
         panel:size('.panel-header h3'),
         question:size('.mock-question-line h4'),
         answer:size('.mock-choice-button'),
@@ -192,7 +195,7 @@ try {
   for(const [scale,values] of Object.entries(typography)){
     assert.ok(values.panel>=20*(scale==='normal'?1:scale==='large'?1.125:1.25)-0.2,`${scale}: panel heading is below the section-title scale`);
     assert.ok(values.question>=values.answer,`${scale}: Mock question text must be at least as large as the answer option`);
-    assert.ok(values.passage>=16*(scale==='normal'?1:scale==='large'?1.125:1.25)-0.2,`${scale}: reading passage does not follow the text scale`);
+    assert.ok(values.passage>=16*(scale==='normal'?1:scale==='large'?1.125:1.25)-0.2,`${scale}: reading passage does not follow the text scale; computed=${values.passage}px; --ds-scale=${values.scale}; --ds-font-passage=${values.passageToken}`);
     assert.ok(values.practiceTitle>values.practiceDescription,`${scale}: Practice title must be larger than the description`);
   }
 
