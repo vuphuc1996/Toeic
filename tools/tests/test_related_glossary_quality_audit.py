@@ -167,6 +167,6 @@ class RelatedGlossaryEnrichmentQueueTests(unittest.TestCase):
         self.assertEqual(len({op['term'].casefold() for op in patch['operations']}), 6)
         self.assertTrue(all(set(op['set']) == {'pos', 'definition_en', 'source', 'sourceUrls', 'sourceRelease'} for op in patch['operations']))
         self.assertTrue(all(op['expect'].get('term') == op['term'] for op in patch['operations']))
-        self.assertEqual(len(glossary['terms']), 571)
+        self.assertEqual(len(glossary['terms']), 601)
         self.assertTrue(all(next(row for row in glossary['terms'] if row['term'] == op['term'])['sourceRelease'] == '2.95.51' for op in patch['operations']))
         self.assertTrue(all(op['set']['sourceUrls'][0].startswith('https://dictionary.cambridge.org/dictionary/english/') for op in patch['operations']))
