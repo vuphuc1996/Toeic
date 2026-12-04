@@ -174,7 +174,7 @@ try {
       const rootStyle=getComputedStyle(root);
       return {
         scale:rootStyle.getPropertyValue('--ds-scale').trim(),
-        passageToken:getComputedStyle(document.body).getPropertyValue('--ds-font-passage').trim(),
+        passageToken:rootStyle.getPropertyValue('--ds-font-passage-scaled').trim(),
         panel:size('.panel-header h3'),
         question:size('.mock-question-line h4'),
         answer:size('.mock-choice-button'),
