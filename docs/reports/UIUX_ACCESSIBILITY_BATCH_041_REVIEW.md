@@ -20,7 +20,8 @@
 5. The page behind the shared overlay is made inert and marked aria-hidden while an overlay is active; the original inert/aria-hidden values are restored afterward.
 6. Learning Focus now has its own Tab loop and focusin guard, and returns focus to its launch control, a stable replacement control after re-render (Flashcard topic), or the active page heading fallback.
 7. Navigation refuses to change page while Learning Focus is still in a protected/pending state; after a successful page switch it focuses the new page heading.
-8. The page title becomes a polite live announcement, and the skip link targets the page-content region after the topbar.
+8. Closing Robot Buddy while its text input owns focus returns focus to the launcher, allowing a subsequent programmatic page navigation to move focus into the destination.
+9. The page title becomes a polite live announcement, and the skip link targets the page-content region after the topbar.
 
 ### Typography and responsive UI
 
@@ -47,13 +48,24 @@
 ### Real Chromium browser regression
 
 `tools/tests/uiux-browser-regression.mjs` runs using Playwright `1.65.2` in GitHub Actions and checks:
-- all 12 application routes, title updates, `aria-current`, and page-heading focus
+- all 12 application routes, title updates, `aria-current`, and page-heading focus, including programmatic navigation while Robot Buddy's input is focused
 - real modal focus trapping, content replacement, Escape/close, background inertness, and opener restoration
 - fallback behavior when the modal opener is removed
-- Learning Focus focus trapping and opener restoration
-- Part-grid columns and horizontal overflow at 320, 360, 375, 390, 430, 768, 820, 1024, 1366, and 1920px
+- Learning Focus focus trapping and stable opener restoration after a topic-list re-render
+- Part-grid columns, horizontal overflow, and sticky Mock/topbar offset alignment at 320, 360, 375, 390, 430, 768, 820, 1024, 1366, and 1920px
 - section/question/answer/reading/practice typography at 1x, 1.125x, and 1.25x
 - focus-token contrast against white checked at a minimum of 3:1
+
+## Lightweight vocabulary-data review (read-only)
+
+The canonical missing-US-IPA backlog was reviewed for a small, source-safe correction alongside this UI/UX pass. Exact-headword Cambridge pronunciation pages for the following candidates did not display an explicit US transcription, so they remain blank rather than receiving guessed IPA:
+
+- [notice period — Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/notice-period)
+- [employee turnover — Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/employee-turnover)
+- [sales forecast — Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/sales-forecast)
+- [consignor — Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/consignor)
+
+The policy-locked competing-variant entries, including `retiree` and `withdrawal`, were not changed. This was an intentional light data QA pass, not a canonical pronunciation patch. No headword, ID, POS, CEFR tag, relation, question bank, answer key, or learner-data structure was changed.
 
 ## Deliberately out of scope
 

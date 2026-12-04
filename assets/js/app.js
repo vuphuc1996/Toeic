@@ -4264,10 +4264,14 @@ function robotShowWelcome(){
 }
 function setQuickHelpOpen(open){
   const panel=$('#quickHelpPanel'),launcher=$('#quickHelpLauncher');if(!panel||!launcher)return;
+  const returnFocusToLauncher=!open&&panel.contains(document.activeElement);
   panel.hidden=!open;launcher.setAttribute('aria-expanded',String(Boolean(open)));launcher.classList.toggle('is-open',Boolean(open));
   launcher.title=open?'Ẩn Robot Buddy':'Mở Robot Buddy';
   if(open){hideRobotIdleNudge();robotShowWelcome();launcher.classList.remove('has-update');setRobotEmotion('greeting');$('#robotChatInput')?.focus({preventScroll:true});}
-  else{scheduleRobotIdle(90000);}
+  else{
+    scheduleRobotIdle(90000);
+    if(returnFocusToLauncher)launcher.focus?.({preventScroll:true});
+  }
 }
 function toggleQuickHelp(){setQuickHelpOpen($('#quickHelpPanel')?.hidden!==false);}
 function hideRobotIdleNudge(){const node=$('#robotIdleNudge');if(node)node.hidden=true;if(robotNudgeTimer){clearTimeout(robotNudgeTimer);robotNudgeTimer=null;}}

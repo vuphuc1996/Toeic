@@ -21,6 +21,13 @@ assert.match(app, /if\(!focusClosed\|\|learningFocusState\.active\)return/);
 assert.match(app, /function focusTargetOrFallback\(target\)/);
 assert.match(app, /target\.focus\?\.\(\{preventScroll:true\}\)/);
 
+const quickHelpStart = app.indexOf('function setQuickHelpOpen(open){');
+const quickHelpEnd = app.indexOf('function toggleQuickHelp()', quickHelpStart);
+assert.ok(quickHelpStart>=0 && quickHelpEnd>quickHelpStart, 'Robot Buddy open/close handler must exist');
+const quickHelpHandler = app.slice(quickHelpStart, quickHelpEnd);
+assert.match(quickHelpHandler, /panel\\.contains\\(document\\.activeElement\\)/, 'closing Robot Buddy must detect focus inside its panel');
+assert.match(quickHelpHandler, /launcher\\.focus\\?\\.\\(\\{preventScroll:true\\}\\)/, 'closing Robot Buddy must return focus to its launcher');
+
 const singularCollectionCall = /(?<!\$)\$\(['"][^'"]*['"]\)\s*\.(?:forEach|map|filter|some|every)\b/;
 assert.doesNotMatch(app, singularCollectionCall, 'single-element $() must not be used as a collection');
 for (const selector of ['.toeic-part-card:focus-visible','.alphabet-chip:focus-visible','.flash-topic-card:focus-visible']) {

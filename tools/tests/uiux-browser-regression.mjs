@@ -29,6 +29,12 @@ try {
 
   // All twelve routes must update the visible page, current navigation state, and keyboard focus.
   for (const route of routes) {
+    if(route==='data'){
+      const buddyPanel=page.locator('#quickHelpPanel');
+      if(!await buddyPanel.isVisible())await page.locator('#quickHelpLauncher').click();
+      await page.locator('#robotChatInput').focus();
+      assert.equal(await page.evaluate(()=>document.activeElement?.id),'robotChatInput','precondition: Robot Buddy input should own focus before programmatic navigation');
+    }
     await page.evaluate(name=>{
       const button=document.querySelector(`.side-nav [data-page="${name}"]`)||document.querySelector(`.mobile-bottom-nav [data-page="${name}"]`);
       if(!button)throw new Error(`missing navigation route: ${name}`);
@@ -56,6 +62,7 @@ try {
     },route);
     assert.ok(state.current>=1,`${route}: aria-current was not synchronized`);
     assert.equal(state.focusedInPage,true,`${route}: focus did not remain in the new page; active=${JSON.stringify(state.activeElement)}; target=${JSON.stringify(state.heading)}`);
+    if(route==='data')assert.equal(await page.locator('#quickHelpPanel').evaluate(el=>el.hidden),true,'navigating away from Robot Buddy must close its panel');
   }
 
   // Return to the dictionary after the route sweep ends on Dashboard.
@@ -100,6 +107,8 @@ try {
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="flashcards"]').click());
   await page.waitForSelector('.flash-topic-card:not([disabled])');
   const flashOpener=page.locator('.flash-topic-card:not([disabled])').first();
+  const flashTopic=await flashOpener.getAttribute('data-flash-topic');
+  assert.ok(flashTopic,'Flashcard launch control must expose a stable topic identity for focus restoration');
   await flashOpener.click();
   await page.waitForFunction(()=>document.querySelector('#learningFocusDialog')&&!document.querySelector('#learningFocusBackdrop').hidden);
   assert.equal(await page.evaluate(()=>document.querySelector('#learningFocusDialog').contains(document.activeElement)),true,'focus must enter Learning Focus');
@@ -110,7 +119,7 @@ try {
   }
   await page.keyboard.press('Escape');
   await page.waitForFunction(()=>document.querySelector('#learningFocusBackdrop').hidden);
-  assert.equal(await flashOpener.evaluate(el=>el===document.activeElement),true,'Learning Focus close must restore focus to its launch control');
+  assert.equal(await page.evaluate(topic=>document.activeElement?.getAttribute('data-flash-topic')===topic,flashTopic),true,'Learning Focus close must restore focus to the matching re-rendered topic control');
 
   // Responsive Part grid and typography must follow the selected font scale.
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="progress"]').click());
@@ -124,13 +133,20 @@ try {
         columns:getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length,
         clientWidth:grid.clientWidth,
         scrollWidth:grid.scrollWidth,
-        documentWidth:document.documentElement.scrollWidth
+        documentWidth:document.documentElement.scrollWidth,
+        topbarHeight:document.querySelector('.topbar').getBoundingClientRect().height,
+        topbarToken:parseFloat(getComputedStyle(document.body).getPropertyValue('--ds-topbar-height')),
+        mockHeaderTop:parseFloat(getComputedStyle(document.querySelector('.mock-exam-header')).top),
+        mockSidebarTop:parseFloat(getComputedStyle(document.querySelector('.mock-question-sidebar')).top)
       };
     });
     const expected=width<=380?1:width<=900?2:4;
     assert.equal(measurement.columns,expected,`${width}px: unexpected Part grid column count`);
     assert.ok(measurement.scrollWidth<=measurement.clientWidth+1,`${width}px: Part grid has horizontal overflow`);
     assert.ok(measurement.documentWidth<=width+1,`${width}px: document has horizontal overflow`);
+    assert.ok(Math.abs(measurement.topbarHeight-measurement.topbarToken)<=1,`${width}px: topbar height token does not match the rendered topbar`);
+    assert.ok(Math.abs(measurement.mockHeaderTop-measurement.topbarHeight)<=1,`${width}px: Mock sticky header offset is not aligned with the topbar`);
+    assert.ok(Math.abs(measurement.mockSidebarTop-(measurement.topbarHeight+88))<=1,`${width}px: Mock question sidebar offset is not aligned with the header stack`);
   }
 
   const typography=await page.evaluate(()=>{
