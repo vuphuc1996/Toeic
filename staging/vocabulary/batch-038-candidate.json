@@ -135,12 +135,12 @@
       "cefr_level": "C1",
       "cefrStatus": "editorial-estimate-not-official",
       "phonetic": {
-        "us": "/ˌɡer.ənˈtɔːr/"
+        "us": "/ˌɡer.ə nˈtɔːr/"
       },
       "verificationStatus": "source_verified_us_ipa_candidate_batch_038",
       "dictionaryUrl": "https://dictionary.cambridge.org/us/dictionary/english/guarantor",
       "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/guarantor",
-      "sourceNote": "Cambridge US dictionary entry and US pronunciation checked; the CEFR level is an editorial estimate, not a Cambridge-published CEFR label."
+      "sourceNote": "Cambridge pronunciation page explicitly displays US /ˌɡer.ə nˈtɔːr/; CEFR is an editorial estimate, not a Cambridge-published CEFR label."
     },
     {
       "id": "lender-n",
@@ -318,7 +318,7 @@
       "collocations": [
         "request a chargeback",
         "dispute a chargeback",
-        "chargeback fee"
+        "chargeback to the merchant"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this payment term"
@@ -440,7 +440,7 @@
       "id": "guarantor-n",
       "word": "guarantor",
       "phonetic": {
-        "us": "/ˌɡer.ənˈtɔːr/"
+        "us": "/ˌɡer.ə nˈtɔːr/"
       },
       "senses": [
         {
