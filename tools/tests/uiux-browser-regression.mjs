@@ -178,7 +178,7 @@ try {
       const stylesheetDiagnostics=[];
       const collectRules=(rules,matchedSheet)=>{
         for(const rule of rules){
-          if(rule.cssRules){collectRules(rule.cssRules,matchedSheet);continue;}
+          if(rule.cssRules?.length){collectRules(rule.cssRules,matchedSheet);continue;}
           const selectorText=typeof rule.selectorText==='string'?rule.selectorText:'';
           const fontSize=rule.style?.getPropertyValue('font-size')||'';
           if(selectorText.toLowerCase().includes('reading-passage')){
@@ -227,6 +227,12 @@ try {
           bodyTheme:document.body.dataset.theme,
           insidePageContent:!!passageNode.closest('#page-content'),
           directSelectorCount:document.querySelectorAll('#page-content .mock-reading-passage pre').length,
+          explicitSelectorMatches:[
+            '#page-content .mock-reading-passage pre',
+            '#page-content .reading-passage',
+            '#page-content .reading-passage pre',
+            '#page-content .reading-passage-text'
+          ].map(selector=>({selector,matches:passageNode.matches(selector)})),
           stylesheetDiagnostics,
           parentFont:getComputedStyle(passageNode.parentElement).fontSize,
           tokenOnElement:getComputedStyle(passageNode).getPropertyValue('--ds-font-passage-ui').trim(),
