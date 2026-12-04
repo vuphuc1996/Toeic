@@ -163,12 +163,15 @@ try {
     assert.ok(Math.abs(measurement.mockSidebarTop-(measurement.topbarHeight+88))<=1,`${width}px: Mock question sidebar offset is not aligned with the header stack`);
   }
 
-  const typography=await page.evaluate(()=>{
+  const typography=await page.evaluate(async()=>{
     const root=document.documentElement;
     const probe=document.createElement('div');
     probe.id='uiux-style-probe';
     probe.innerHTML='<section class="settings-panel"><div class="panel-header"><h3>Panel title</h3></div></section><div class="mock-question-line"><h4>Question text</h4></div><button class="mock-choice-button">Answer option</button><div class="mock-reading-passage"><pre>Reading passage content</pre></div><button class="practice-mode-tile"><strong>Practice title</strong><small>Practice description</small></button>';
+    probe.style.setProperty('transition','none','important');
+    probe.querySelectorAll('*').forEach(node=>node.style.setProperty('transition','none','important'));
     document.querySelector('#page-content').append(probe);
+    const nextFrame=()=>new Promise(resolve=>requestAnimationFrame(()=>resolve()));
     const read=()=>{
       const size=selector=>parseFloat(getComputedStyle(probe.querySelector(selector)).fontSize);
       const rootStyle=getComputedStyle(root);
@@ -248,6 +251,8 @@ try {
     const results={};
     for(const [name,value] of [['normal',''],['large','large'],['xlarge','xlarge']]){
       if(value)root.dataset.fontScale=value;else delete root.dataset.fontScale;
+      await nextFrame();
+      await nextFrame();
       results[name]=read();
     }
     probe.remove();
