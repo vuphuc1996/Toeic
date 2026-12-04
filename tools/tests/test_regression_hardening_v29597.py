@@ -65,7 +65,7 @@ class RegressionHardeningV29597Tests(unittest.TestCase):
         self.assertIn("$$('[data-page]').forEach", nav_body)
         self.assertIn("setAttribute('aria-current','page')", nav_body)
         self.assertIn("removeAttribute('aria-current')", nav_body)
-        self.assertIn("if(pageChanged) resetMainNavigationScroll(page);", nav_body)
+        self.assertRegex(nav_body, r"if\(pageChanged\)\s*\{[\s\S]*?resetMainNavigationScroll\(page\);[\s\S]*?requestAnimationFrame\(")
         self.assertIn("navigationScrollResetToken", self.app)
         self.assertIn("applyMainNavigationScrollReset", self.app)
         self.assertIn("behavior:'instant'", self.app)
