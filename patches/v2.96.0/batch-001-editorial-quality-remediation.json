@@ -8,8 +8,8 @@
   "applicationStatus": "applied_guarded",
   "appliedOn": "2026-12-04",
   "allowedPaths": [
-    "/word_family/1/pos",
-    "/senses/0/definition_en"
+    "/senses/0/definition_en",
+    "/word_family/1/pos"
   ],
   "operations": [
     {
