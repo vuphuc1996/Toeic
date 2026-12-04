@@ -82,6 +82,8 @@ const context = {
 };
 vm.createContext(context);
 
+vm.runInContext('let modalBackgroundSnapshots = null;', context);
+
 function expose(name, endMarker) {
   const start = source.indexOf(`function ${name}(`);
   const asyncStart = source.indexOf(`async function ${name}(`);
@@ -93,6 +95,11 @@ function expose(name, endMarker) {
   return context.__exposed;
 }
 
+expose('isUsableFocusTarget', 'function focusActivePageFallback');
+expose('focusActivePageFallback', 'function findFocusTargetReplacement');
+expose('findFocusTargetReplacement', 'function focusTargetOrFallback');
+expose('focusTargetOrFallback', 'function modalFocusableElements');
+expose('setModalBackgroundInert', 'function modalFocusableElements');
 expose('modalFocusableElements', 'function focusModalLayer');
 expose('focusModalLayer', 'function handleModalLayerKeydown');
 expose('handleModalLayerKeydown', 'function restoreModalFocus');
@@ -125,6 +132,8 @@ $('#modalLayer').focusables = [modalCloseButton, modalPrimaryAction];
 $('#modalLayer').dialog = modalDialog;
 activeElement = modalOpener;
 context.showModalLayer();
+assert.equal($('.app-frame').inert, true, 'opening a modal must inert the application behind it');
+assert.equal($('#quickHelp').getAttribute('aria-hidden'), 'true', 'background companion surface must be hidden from assistive technology');
 assert.equal(activeElement, modalCloseButton, 'opening an ordinary modal must move focus to its first visible control');
 let tabPrevented = false;
 activeElement = modalCloseButton;
@@ -145,6 +154,8 @@ $('#modalLayer').focusables = [];
 context.focusModalLayer();
 assert.equal(activeElement, modalDialog, 'the dialog container is the fallback when no control is focusable');
 context.hideModalLayer();
+assert.equal($('.app-frame').inert, false, 'closing a modal must restore the application inert state');
+assert.equal($('#quickHelp').getAttribute('aria-hidden'), null, 'closing a modal must restore the companion aria-hidden state');
 assert.equal(activeElement, modalOpener, 'closing a modal must restore focus to its original opener');
 $('#modalLayer').focusables = [];
 $('#modalLayer').dialog = null;
