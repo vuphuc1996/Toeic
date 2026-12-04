@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="./assets/css/friendly-study.css?__release=2.95.99">
 </head>
 <body data-theme="friendly-study">
-  <a class="skip-link" href="#main-content">Bỏ qua đến nội dung chính</a>
+  <a class="skip-link" href="#page-content">Bỏ qua đến nội dung chính</a>
   <div class="app-update-banner" id="appUpdateBanner" role="status" aria-live="polite" hidden>
     <div class="app-update-copy"><strong>Có bản mới</strong><small>Bản cập nhật đã sẵn sàng để áp dụng.</small></div>
     <button type="button" class="primary-button" id="appUpdateApply">Tải lại</button>
@@ -93,7 +93,7 @@
     <main class="main-area" id="main-content" tabindex="-1">
       <header class="topbar">
         <button class="mobile-menu" id="mobileMenu" aria-label="Mở menu"><svg class="ui-icon"><use href="#icon-menu"></use></svg></button>
-        <div class="breadcrumb"><svg class="breadcrumb-book"><use href="#icon-book-open"></use></svg><span>TOEIC DICTIONARY</span><i>/</i><strong id="pageTitle">Tổng quan</strong></div>
+        <div class="breadcrumb"><svg class="breadcrumb-book"><use href="#icon-book-open"></use></svg><span>TOEIC DICTIONARY</span><i>/</i><strong id="pageTitle" aria-live="polite" aria-atomic="true">Tổng quan</strong></div>
         <div class="topbar-actions">
           <label class="global-search"><span aria-hidden="true"><svg class="ui-icon"><use href="#icon-search"></use></svg></span><input id="globalSearch" type="search" aria-label="Tìm từ vựng" placeholder="Tìm từ vựng..." autocomplete="off"><kbd aria-hidden="true">Ctrl K</kbd></label>
           <button class="icon-button install-guide-trigger" id="installButton" hidden title="Hướng dẫn thêm vào màn hình chính" aria-label="Hướng dẫn thêm vào màn hình chính"><svg class="ui-icon"><use href="#icon-download"></use></svg></button>
@@ -104,6 +104,7 @@
         </div>
       </header>
 
+      <div class="page-stack" id="page-content" tabindex="-1">
       <section class="page active" id="page-dashboard">
         <div class="page-heading">
           <div><p class="eyebrow">Không gian học của bạn</p><h1>Hôm nay mình học gì?</h1><p class="muted">Mỗi ngày một bước nhỏ để tiến gần hơn đến mục tiêu TOEIC.</p></div>
@@ -488,6 +489,8 @@
         <div class="data-footer-actions"><button class="text-button danger-text" id="resetLocalButton">Xóa dữ liệu từ vựng cá nhân</button><span class="muted">Tổng dữ liệu hiển thị: <strong id="totalDataFooter">—</strong></span></div>
       </section>
 
+      </div>
+
       <footer class="app-footer"><span>TOEIC Dictionary · Personal Learning Workspace<br><strong>Phát triển bởi Vũ Nguyễn Hoàng Phúc</strong></span><span>GitHub Pages product · v2.95.99</span></footer>
     </main>
   </div>
@@ -508,7 +511,7 @@
     </section>
   </div>
   <div class="learning-focus-backdrop" id="learningFocusBackdrop" hidden>
-    <section class="learning-focus-dialog" id="learningFocusDialog" role="dialog" aria-hidden="false" aria-modal="true" aria-labelledby="learningFocusTitle">
+    <section class="learning-focus-dialog" id="learningFocusDialog" role="dialog" aria-hidden="false" aria-modal="true" aria-labelledby="learningFocusTitle" tabindex="-1">
       <header class="learning-focus-header"><div><p class="eyebrow" id="learningFocusEyebrow">Phiên học tập trung</p><h2 id="learningFocusTitle">Không gian học tập</h2><p id="learningFocusSubtitle">Tập trung vào nội dung đang học.</p></div><button type="button" class="learning-focus-close" id="learningFocusClose" aria-label="Thoát phiên học">×</button></header>
       <div class="learning-focus-content" id="learningFocusContent"></div>
     </section>

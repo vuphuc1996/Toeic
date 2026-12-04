@@ -199,3 +199,69 @@ body[data-theme="friendly-study"] .mobile-bottom-nav button small { font-size:va
 @media (prefers-reduced-motion: reduce) {
   .ds-skeleton { animation: none; background: var(--ds-color-surface-subtle); }
 }
+
+
+/* UI/UX accessibility batch — focused overrides shared by the current Friendly Study release. */
+body[data-theme="friendly-study"] { --ds-topbar-height:76px; }
+#page-content { min-width:0; scroll-margin-top:var(--ds-topbar-height,76px); }
+#page-content:focus-visible,
+.page-heading h1:focus-visible { outline:3px solid var(--ds-color-focus); outline-offset:4px; border-radius:4px; }
+
+.panel-header h3,
+.settings-panel .panel-header h3,
+.reminder-panel .panel-header h3,
+.weak-panel .panel-header h3,
+.mock-history-panel .panel-header h3 {
+  font-size:var(--ds-font-section-title);
+  line-height:var(--ds-line-heading);
+}
+
+.mock-question-line h4,
+.mock-review-question h4 {
+  font-size:calc(18px * var(--ds-scale,1)) !important;
+  line-height:1.5;
+}
+.mock-reading-passage pre,
+.reading-passage,
+.reading-passage pre,
+.reading-passage-text {
+  font-size:var(--ds-font-passage) !important;
+  line-height:1.72;
+}
+.practice-mode-tile strong {
+  font-size:var(--ds-font-card-title) !important;
+  line-height:1.38;
+}
+.practice-mode-tile small {
+  font-size:var(--ds-font-support) !important;
+  line-height:1.55;
+}
+.mock-exam-brand small,
+.mock-exam-timer small,
+.assessment-result-stats span {
+  font-size:max(calc(13px * var(--ds-scale,1)),var(--ds-font-caption)) !important;
+}
+.mock-exam-header {
+  top:var(--ds-topbar-height,76px) !important;
+}
+.mock-question-sidebar {
+  top:calc(var(--ds-topbar-height,76px) + 72px + 16px) !important;
+}
+
+/* Keep the visible keyboard indicator consistent across custom card controls. */
+body[data-theme="friendly-study"] :where(a[href],button:not(:disabled),input:not(:disabled),select:not(:disabled),textarea:not(:disabled),summary,[tabindex]:not([tabindex="-1"])):focus-visible {
+  outline:3px solid var(--ds-color-focus);
+  outline-offset:3px;
+  box-shadow:none;
+}
+
+@media (max-width:850px) {
+  body[data-theme="friendly-study"] { --ds-topbar-height:62px; }
+}
+@media (max-width:640px) {
+  body[data-theme="friendly-study"] { --ds-topbar-height:58px; }
+}
+@media (max-width:380px) {
+  .page { padding-inline:12px; }
+  #page-progress .toeic-part-grid { grid-template-columns:minmax(0,1fr); }
+}

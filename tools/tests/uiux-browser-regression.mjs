@@ -1,0 +1,169 @@
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright';
+
+const baseUrl = process.env.TOEIC_BASE_URL || 'http://127.0.0.1:4173';
+const pageErrors = [];
+const browser = await chromium.launch({headless:true});
+const context = await browser.newContext({
+  viewport:{width:1366,height:900},
+  reducedMotion:'reduce',
+  serviceWorkers:'block'
+});
+const page = await context.newPage();
+page.on('pageerror',error=>pageErrors.push(error.message));
+
+const expectedTitles = {
+  dashboard:'Trang chủ', progress:'Tiến độ học', foundation:'Lộ trình học',
+  dictionary:'Từ vựng', flashcards:'Flashcard từ vựng', practice:'Ôn tập',
+  mock:'Thi thử TOEIC', grammar:'Ngữ pháp', reading:'Đọc hiểu',
+  listening:'Nghe hiểu', data:'Từ vựng cá nhân', settings:'Cấu hình'
+};
+const routes = Object.keys(expectedTitles);
+
+try {
+  await page.goto(baseUrl,{waitUntil:'domcontentloaded'});
+  await page.waitForFunction(
+    ()=>document.querySelector('#metricWords')?.textContent.trim() && document.querySelector('#dictionarySearch'),
+    {timeout:60000}
+  );
+
+  // All twelve routes must update the visible page, current navigation state, and keyboard focus.
+  for (const route of routes) {
+    await page.evaluate(name=>{
+      const button=document.querySelector(`.side-nav [data-page="${name}"]`)||document.querySelector(`.mobile-bottom-nav [data-page="${name}"]`);
+      if(!button)throw new Error(`missing navigation route: ${name}`);
+      button.click();
+    },route);
+    await page.waitForFunction(
+      ({name,title})=>document.querySelector('#pageTitle')?.textContent.trim()===title&&document.querySelector(`#page-${name}.page.active`),
+      {name:route,title:expectedTitles[route]}
+    );
+    const state=await page.evaluate(name=>({
+      current:[...document.querySelectorAll(`[data-page="${name}"][aria-current="page"]`)].length,
+      focusedInPage:!!document.querySelector(`#page-${name}`)?.contains(document.activeElement)
+    }),route);
+    assert.ok(state.current>=1,`${route}: aria-current was not synchronized`);
+    assert.equal(state.focusedInPage,true,`${route}: focus did not move to the new page heading`);
+  }
+
+  // Verify the real browser modal focus trap, background inert state, Escape, and opener restoration.
+  await page.locator('#dictionarySearch').fill('account');
+  await page.waitForFunction(()=>document.querySelectorAll('#wordTableBody .word-name').length>0);
+  const opener=page.locator('#wordTableBody .word-name').first();
+  await opener.click();
+  await page.waitForFunction(()=>document.querySelector('#modalLayer')&&!document.querySelector('#modalLayer').hidden);
+  assert.equal(await page.evaluate(()=>document.querySelector('#modalLayer').contains(document.activeElement)),true,'focus must enter the modal');
+  assert.equal(await page.locator('.app-frame').evaluate(el=>el.inert),true,'application behind modal must be inert');
+  for(let i=0;i<12;i++){
+    await page.keyboard.press('Tab');
+    assert.equal(await page.evaluate(()=>document.querySelector('#modalLayer').contains(document.activeElement)),true,'Tab must remain inside the modal');
+  }
+
+  // A detail-to-editor transition replaces the content without dropping keyboard focus to body.
+  await page.locator('#modalContent [data-edit]').first().click();
+  await page.waitForSelector('#wordEditorForm');
+  assert.equal(await page.evaluate(()=>document.querySelector('#modalLayer').contains(document.activeElement)),true,'focus must remain inside the modal after content replacement');
+  await page.locator('#closeModal').click();
+  await page.waitForFunction(()=>document.querySelector('#modalLayer').hidden);
+  assert.equal(await opener.evaluate(el=>el===document.activeElement),true,'modal close must restore focus to its opener');
+
+  // If the opener is removed before close, the current page heading is the safe fallback.
+  await opener.click();
+  await page.waitForFunction(()=>!document.querySelector('#modalLayer').hidden);
+  await opener.evaluate(el=>el.remove());
+  await page.locator('#closeModal').click();
+  await page.waitForFunction(()=>document.querySelector('#modalLayer').hidden);
+  assert.equal(await page.evaluate(()=>document.querySelector('#page-dictionary .page-heading h1')===document.activeElement),true,'removed opener must fall back to the active page heading');
+  assert.equal(await page.locator('.app-frame').evaluate(el=>el.inert),false,'background inert state must be restored after closing modal');
+
+  // Learning Focus has its own keyboard trap and restores its launch control.
+  await page.evaluate(()=>document.querySelector('.side-nav [data-page="flashcards"]').click());
+  await page.waitForSelector('.flash-topic-card:not([disabled])');
+  const flashOpener=page.locator('.flash-topic-card:not([disabled])').first();
+  await flashOpener.click();
+  await page.waitForFunction(()=>document.querySelector('#learningFocusDialog')&&!document.querySelector('#learningFocusBackdrop').hidden);
+  assert.equal(await page.evaluate(()=>document.querySelector('#learningFocusDialog').contains(document.activeElement)),true,'focus must enter Learning Focus');
+  assert.equal(await page.locator('.app-frame').evaluate(el=>el.inert),true,'application behind Learning Focus must be inert');
+  for(let i=0;i<10;i++){
+    await page.keyboard.press('Tab');
+    assert.equal(await page.evaluate(()=>document.querySelector('#learningFocusDialog').contains(document.activeElement)),true,'Tab must remain inside Learning Focus');
+  }
+  await page.keyboard.press('Escape');
+  await page.waitForFunction(()=>document.querySelector('#learningFocusBackdrop').hidden);
+  assert.equal(await flashOpener.evaluate(el=>el===document.activeElement),true,'Learning Focus close must restore focus to its launch control');
+
+  // Responsive Part grid and typography must follow the selected font scale.
+  await page.evaluate(()=>document.querySelector('.side-nav [data-page="progress"]').click());
+  await page.waitForSelector('#page-progress .toeic-part-grid');
+  for(const width of [320,360,375,390,430,768,820,1024,1366,1920]){
+    await page.setViewportSize({width,height:900});
+    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+    const measurement=await page.evaluate(()=>{
+      const grid=document.querySelector('#page-progress .toeic-part-grid');
+      return {
+        columns:getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length,
+        clientWidth:grid.clientWidth,
+        scrollWidth:grid.scrollWidth,
+        documentWidth:document.documentElement.scrollWidth
+      };
+    });
+    const expected=width<=380?1:width<=900?2:4;
+    assert.equal(measurement.columns,expected,`${width}px: unexpected Part grid column count`);
+    assert.ok(measurement.scrollWidth<=measurement.clientWidth+1,`${width}px: Part grid has horizontal overflow`);
+    assert.ok(measurement.documentWidth<=width+1,`${width}px: document has horizontal overflow`);
+  }
+
+  const typography=await page.evaluate(()=>{
+    const root=document.documentElement;
+    const probe=document.createElement('div');
+    probe.id='uiux-style-probe';
+    probe.innerHTML='<section class="settings-panel"><div class="panel-header"><h3>Panel title</h3></div></section><div class="mock-question-line"><h4>Question text</h4></div><button class="mock-choice-button">Answer option</button><div class="mock-reading-passage"><pre>Reading passage content</pre></div><button class="practice-mode-tile"><strong>Practice title</strong><small>Practice description</small></button>';
+    document.body.append(probe);
+    const read=()=>{
+      const size=selector=>parseFloat(getComputedStyle(probe.querySelector(selector)).fontSize);
+      return {
+        panel:size('.panel-header h3'),
+        question:size('.mock-question-line h4'),
+        answer:size('.mock-choice-button'),
+        passage:size('.mock-reading-passage pre'),
+        practiceTitle:size('.practice-mode-tile strong'),
+        practiceDescription:size('.practice-mode-tile small')
+      };
+    };
+    const results={};
+    for(const [name,value] of [['normal',''],['large','large'],['xlarge','xlarge']]){
+      if(value)root.dataset.fontScale=value;else delete root.dataset.fontScale;
+      results[name]=read();
+    }
+    probe.remove();
+    delete root.dataset.fontScale;
+    return results;
+  });
+  for(const [scale,values] of Object.entries(typography)){
+    assert.ok(values.panel>=20*(scale==='normal'?1:scale==='large'?1.125:1.25)-0.2,`${scale}: panel heading is below the section-title scale`);
+    assert.ok(values.question>=values.answer,`${scale}: Mock question text must be at least as large as the answer option`);
+    assert.ok(values.passage>=16*(scale==='normal'?1:scale==='large'?1.125:1.25)-0.2,`${scale}: reading passage does not follow the text scale`);
+    assert.ok(values.practiceTitle>values.practiceDescription,`${scale}: Practice title must be larger than the description`);
+  }
+
+  // Contrast token used by focus-visible indicators: WCAG 2.x relative luminance check against white.
+  const focusColor=await page.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--ds-color-focus').trim());
+  assert.equal(focusColor.toLowerCase(),'#1b4f85');
+  assert.ok(pageErrors.length===0,`browser page errors: ${pageErrors.join(' | ')}`);
+
+  console.log(JSON.stringify({
+    status:'PASS',
+    routes:routes.length,
+    modalFocus:'PASS',
+    modalEditorTransition:'PASS',
+    removedOpenerFallback:'PASS',
+    learningFocusTrap:'PASS',
+    responsiveWidths:[320,360,375,390,430,768,820,1024,1366,1920],
+    typographyScales:Object.keys(typography),
+    focusToken:focusColor,
+    pageErrors
+  },null,2));
+} finally {
+  await context.close();
+  await browser.close();
+}

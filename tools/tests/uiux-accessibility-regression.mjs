@@ -1,0 +1,41 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+
+const read = path => fs.readFileSync(new URL(path, import.meta.url), 'utf8');
+const app = read('../../assets/js/app.js');
+const appCss = read('../../assets/css/app.css');
+const friendly = read('../../assets/css/friendly-study.css');
+const html = read('../../index.html');
+
+assert.match(app, /function handleModalLayerKeydown\(event\)/);
+assert.match(app, /function handleModalLayerFocusIn\(event\)/);
+assert.match(app, /function handleLearningFocusKeydown\(event\)/);
+assert.match(app, /function handleLearningFocusFocusIn\(event\)/);
+assert.match(app, /document\.addEventListener\('keydown',handleModalLayerKeydown\)/);
+assert.match(app, /document\.addEventListener\('keydown',handleLearningFocusKeydown\)/);
+assert.match(app, /document\.addEventListener\('focusin',handleModalLayerFocusIn\)/);
+assert.match(app, /document\.addEventListener\('focusin',handleLearningFocusFocusIn\)/);
+assert.match(app, /function setModalBackgroundInert\(enabled\)/);
+assert.match(app, /entry\.node\.inert=true/);
+assert.match(app, /if\(!focusClosed\|\|learningFocusState\.active\)return/);
+assert.match(app, /function focusTargetOrFallback\(target\)/);
+assert.match(app, /target\.focus\?\.\(\{preventScroll:true\}\)/);
+
+const singularCollectionCall = /(?<!\$)\$\(['"][^'"]*['"]\)\s*\.(?:forEach|map|filter|some|every)\b/;
+assert.doesNotMatch(app, singularCollectionCall, 'single-element $() must not be used as a collection');
+for (const selector of ['.toeic-part-card:focus-visible','.alphabet-chip:focus-visible','.flash-topic-card:focus-visible']) {
+  const index = appCss.indexOf(selector);
+  assert.notEqual(index, -1, `missing local focus rule: ${selector}`);
+  const rule = appCss.slice(index, appCss.indexOf('}', index));
+  assert.match(rule, /var\(--ds-color-focus\)/, `focus rule must use the shared focus token: ${selector}`);
+}
+assert.match(friendly, /\.mock-question-line h4,[\s\S]*?font-size:calc\(18px \* var\(--ds-scale,1\)\) !important/);
+assert.match(friendly, /\.mock-reading-passage pre,[\s\S]*?font-size:var\(--ds-font-passage\) !important/);
+assert.match(friendly, /\.practice-mode-tile strong[\s\S]*?font-size:var\(--ds-font-card-title\) !important/);
+assert.match(friendly, /@media \(max-width:380px\)[\s\S]*?#page-progress \.toeic-part-grid \{ grid-template-columns:minmax\(0,1fr\); \}/);
+assert.match(html, /class="skip-link" href="#page-content"/);
+assert.match(html, /id="page-content" tabindex="-1"/);
+assert.match(html, /id="learningFocusDialog"[^>]*tabindex="-1"/);
+assert.match(html, /id="pageTitle" aria-live="polite" aria-atomic="true"/);
+
+console.log('UI/UX accessibility source regression PASS: modal/focus wiring, Learning Focus trap, safe navigation guard, CSS scale tokens, focus contrast hooks, and skip-link target.');
