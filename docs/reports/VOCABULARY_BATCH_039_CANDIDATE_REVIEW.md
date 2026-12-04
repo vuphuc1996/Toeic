@@ -21,13 +21,13 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 
 | Metric | Count |
 |---|---:|
-| Nouns | 22 |
+| Nouns | 20 |
 | Adjectives | 8 |
-| Verbs | 3 |
-| Adverbs | 3 |
+| Verbs | 2 |
+| Adverbs | 2 |
 | B1 editorial estimate | 4 |
-| B2 editorial estimate | 14 |
-| C1 editorial estimate | 18 |
+| B2 editorial estimate | 13 |
+| C1 editorial estimate | 15 |
 | US IPA populated | 32/32 |
 | Bilingual examples | 32/32 |
 | Collocation candidates | 96 |
@@ -64,10 +64,6 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 | creditworthy | adj | C1* | `/ˈkred.ɪtˌwɝː.ði/` |
 | uninsured | adj | B2* | `/ˌʌn.ɪnˈʃʊrd/` |
 | depository | n | C1* | `/dɪˈpɑː.zə.tɔːr.i/` |
-| fiscally | adv | C1* | `/ˈfɪs.kə.li/` |
-| financier | n | C1* | `/fɪˈnæn.si.ɚ/` |
-| tax credit | n | B2* | `/ˈtæks ˌkred.ɪt/` |
-| foreclose | v | C1* | `/fɔːrˈkloʊz/` |
 | fiscally | adv | C1* | `/ˈfɪs.kə.li/` |
 | financier | n | C1* | `/fɪˈnæn.si.ɚ/` |
 | tax credit | n | B2* | `/ˈtæks ˌkred.ɪt/` |
@@ -109,10 +105,6 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - **financier** — [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/financier) · [pronunciation page](https://dictionary.cambridge.org/pronunciation/english/financier)
 - **tax credit** — [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/tax-credit) · [pronunciation page](https://dictionary.cambridge.org/pronunciation/english/tax-credit)
 - **foreclose** — [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/foreclose) · [pronunciation page](https://dictionary.cambridge.org/pronunciation/english/foreclose)
-- **fiscally** — [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/fiscally) · [pronunciation page](https://dictionary.cambridge.org/pronunciation/english/fiscally)
-- **financier** — [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/financier) · [pronunciation page](https://dictionary.cambridge.org/pronunciation/english/financier)
-- **tax credit** — [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/tax-credit) · [pronunciation page](https://dictionary.cambridge.org/pronunciation/english/tax-credit)
-- **foreclose** — [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/foreclose) · [pronunciation page](https://dictionary.cambridge.org/pronunciation/english/foreclose)
 
 ## Record-level review
 
@@ -126,7 +118,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “She enrolled in an accountancy course to prepare for a role in the finance department.”
 - Dịch: “Cô ấy đăng ký khóa học kế toán để chuẩn bị cho vị trí trong bộ phận tài chính.”
 - Collocations: `accountancy firm`; `professional accountancy`; `accountancy practice`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/accountancy) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/accountancy)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/accountancy) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/accountancy)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 2. actuary
 
@@ -138,7 +131,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The actuary assessed the insurer's exposure before the policy was renewed.”
 - Dịch: “Chuyên gia định phí đánh giá mức độ rủi ro của công ty bảo hiểm trước khi hợp đồng được gia hạn.”
 - Collocations: `qualified actuary`; `insurance actuary`; `actuary's report`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/actuary) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/actuary)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/actuary) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/actuary)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 3. actuarial
 
@@ -150,7 +144,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The insurer used actuarial data to calculate the annual premium.”
 - Dịch: “Công ty bảo hiểm sử dụng dữ liệu định phí để tính phí bảo hiểm hằng năm.”
 - Collocations: `actuarial analysis`; `actuarial assumptions`; `actuarial valuation`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/actuarial) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/actuarial)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/actuarial) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/actuarial)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 4. amortize
 
@@ -162,7 +157,7 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The company will amortize the equipment cost over five years.”
 - Dịch: “Công ty sẽ phân bổ chi phí thiết bị trong vòng năm năm.”
 - Collocations: `amortize a loan`; `amortize an asset`; `amortize costs`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/amortize) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/amortize)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/amortize) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/amortize)
 - Pronunciation note: Cambridge lists two US pronunciations; the first displayed US variant is retained as the canonical transcription.
 
 ### 5. amortizable
@@ -175,7 +170,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “Only qualifying costs are amortizable under the company's accounting policy.”
 - Dịch: “Chỉ những chi phí đáp ứng điều kiện mới được phân bổ dần theo chính sách kế toán của công ty.”
 - Collocations: `amortizable asset`; `amortizable cost`; `amortizable intangible asset`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/amortizable) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/amortizable)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/amortizable) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/amortizable)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 6. annuity
 
@@ -187,7 +183,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The retirement plan provides an annuity after the employee reaches the eligible age.”
 - Dịch: “Kế hoạch hưu trí cung cấp khoản chi trả định kỳ sau khi nhân viên đạt độ tuổi đủ điều kiện.”
 - Collocations: `fixed annuity`; `annuity payment`; `purchase an annuity`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/annuity) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/annuity)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/annuity) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/annuity)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 7. bookkeeper
 
@@ -199,7 +196,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The bookkeeper reconciles the daily cash receipts with the sales records.”
 - Dịch: “Nhân viên kế toán đối chiếu các khoản thu tiền mặt hằng ngày với hồ sơ bán hàng.”
 - Collocations: `experienced bookkeeper`; `hire a bookkeeper`; `bookkeeper's records`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/bookkeeper) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/bookkeeper)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/bookkeeper) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/bookkeeper)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 8. credit history
 
@@ -211,7 +209,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The lender reviewed her credit history before approving the application.”
 - Dịch: “Bên cho vay đã xem xét lịch sử tín dụng của cô ấy trước khi phê duyệt hồ sơ.”
 - Collocations: `establish a credit history`; `review credit history`; `credit history report`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/credit-history) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/credit-history)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/credit-history) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/credit-history)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 9. debtor
 
@@ -223,7 +222,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The debtor agreed to a revised repayment schedule with the bank.”
 - Dịch: “Con nợ đã đồng ý với lịch trả nợ được ngân hàng điều chỉnh.”
 - Collocations: `principal debtor`; `debtor's account`; `debtor owes money`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/debtor) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/debtor)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/debtor) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/debtor)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 10. depositor
 
@@ -235,7 +235,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “Each depositor can view monthly transactions through the bank's online portal.”
 - Dịch: “Mỗi người gửi tiền có thể xem các giao dịch hằng tháng qua cổng trực tuyến của ngân hàng.”
 - Collocations: `bank depositor`; `depositor protection`; `depositor account`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/depositor) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/depositor)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/depositor) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/depositor)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 11. default
 
@@ -247,7 +248,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The borrower went into default after missing several scheduled payments.”
 - Dịch: “Người vay rơi vào tình trạng vỡ nợ sau khi bỏ lỡ nhiều kỳ thanh toán theo lịch.”
 - Collocations: `go into default`; `default on a loan`; `loan default`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/default) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/default)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/default) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/default)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 12. direct debit
 
@@ -259,7 +261,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “Customers can authorize a direct debit for their monthly utility payments.”
 - Dịch: “Khách hàng có thể ủy quyền trích nợ tự động để thanh toán hóa đơn tiện ích hằng tháng.”
 - Collocations: `set up a direct debit`; `cancel a direct debit`; `direct debit mandate`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/direct-debit) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/direct-debit)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/direct-debit) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/direct-debit)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 13. insured
 
@@ -271,7 +274,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The insured vehicle must be inspected before the claim is settled.”
 - Dịch: “Phương tiện được bảo hiểm phải được kiểm tra trước khi yêu cầu bồi thường được giải quyết.”
 - Collocations: `insured person`; `insured property`; `insured vehicle`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/insured) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/insured)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/insured) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/insured)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 14. insurance policy
 
@@ -283,7 +287,7 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The insurance policy lists the situations covered by the plan.”
 - Dịch: “Hợp đồng bảo hiểm liệt kê những trường hợp được chương trình bảo hiểm bảo vệ.”
 - Collocations: `take out an insurance policy`; `renew an insurance policy`; `insurance policy coverage`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/insurance-policy) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/insurance-policy)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/insurance-policy) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/insurance-policy)
 - Pronunciation note: The Cambridge US transcription was normalized by removing line-break spacing while retaining the displayed phonemes.
 
 ### 15. interest-bearing
@@ -296,7 +300,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The bank offers an interest-bearing account for customers' long-term savings.”
 - Dịch: “Ngân hàng cung cấp tài khoản có sinh lãi dành cho khoản tiết kiệm dài hạn của khách hàng.”
 - Collocations: `interest-bearing account`; `interest-bearing deposit`; `interest-bearing savings`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/interest-bearing) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/interest-bearing)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/interest-bearing) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/interest-bearing)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 16. mortgagor
 
@@ -308,7 +313,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The mortgagor must keep the property insured throughout the loan term.”
 - Dịch: “Bên thế chấp phải duy trì bảo hiểm cho tài sản trong suốt thời hạn vay.”
 - Collocations: `mortgagor's obligations`; `mortgagor's property`; `mortgagor's equity`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/mortgagor) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/mortgagor)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/mortgagor) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/mortgagor)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 17. pensioner
 
@@ -320,7 +326,7 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The pensioner received a statement outlining the annual benefit.”
 - Dịch: “Người hưởng lương hưu nhận được bản sao kê nêu rõ quyền lợi hằng năm.”
 - Collocations: `retired pensioner`; `pensioner benefits`; `pensioner discount`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/pensioner) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/pensioner)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/pensioner) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/pensioner)
 - Pronunciation note: Cambridge's displayed syllable spacing has been normalized for storage; no phoneme has been added.
 
 ### 18. policyholder
@@ -333,7 +339,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The policyholder must notify the insurer of any change in address.”
 - Dịch: “Chủ hợp đồng bảo hiểm phải thông báo cho công ty bảo hiểm khi thay đổi địa chỉ.”
 - Collocations: `policyholder information`; `policyholder benefits`; `policyholder premium`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/policyholder) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/policyholder)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/policyholder) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/policyholder)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 19. taxpayer
 
@@ -345,7 +352,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The taxpayer submitted the required documents before the filing deadline.”
 - Dịch: “Người nộp thuế đã nộp các giấy tờ cần thiết trước hạn chót khai thuế.”
 - Collocations: `individual taxpayer`; `taxpayer identification number`; `taxpayer's income`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/taxpayer) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/taxpayer)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/taxpayer) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/taxpayer)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 20. taxation
 
@@ -357,7 +365,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The new taxation rules will affect the company's operating costs.”
 - Dịch: “Các quy định thuế mới sẽ ảnh hưởng đến chi phí hoạt động của công ty.”
 - Collocations: `taxation policy`; `taxation system`; `taxation authorities`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/taxation) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/taxation)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/taxation) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/taxation)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 21. financially
 
@@ -369,7 +378,7 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The project is not financially viable without additional funding.”
 - Dịch: “Dự án không khả thi về mặt tài chính nếu không có thêm nguồn vốn.”
 - Collocations: `financially viable`; `financially stable`; `financially independent`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/financially) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/financially)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/financially) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/financially)
 - Pronunciation note: Cambridge displays two US variants; the first listed US variant is retained.
 
 ### 22. financial
@@ -382,7 +391,7 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The finance team prepared the financial report for the board.”
 - Dịch: “Nhóm tài chính đã chuẩn bị báo cáo tài chính để trình lên hội đồng quản trị.”
 - Collocations: `financial report`; `financial performance`; `financial position`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/financial) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/financial)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/financial) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/financial)
 - Pronunciation note: Cambridge displays two US variants; the first listed US variant is retained.
 
 ### 23. trustee
@@ -395,7 +404,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The trustee distributed the annual report to all beneficiaries.”
 - Dịch: “Người được ủy thác đã gửi báo cáo thường niên cho tất cả những người thụ hưởng.”
 - Collocations: `appointed trustee`; `trustee's duties`; `trustee account`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/trustee) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/trustee)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/trustee) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/trustee)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 24. repossession
 
@@ -407,7 +417,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The lender issued a warning before beginning repossession proceedings.”
 - Dịch: “Bên cho vay đã gửi cảnh báo trước khi bắt đầu thủ tục thu hồi tài sản.”
 - Collocations: `repossession proceedings`; `repossession notice`; `repossession order`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/repossession) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/repossession)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/repossession) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/repossession)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 25. bankrupt
 
@@ -419,7 +430,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The company went bankrupt after failing to repay its creditors.”
 - Dịch: “Công ty phá sản sau khi không thể hoàn trả các khoản nợ cho chủ nợ.”
 - Collocations: `go bankrupt`; `declared bankrupt`; `bankrupt company`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/bankrupt) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/bankrupt)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/bankrupt) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/bankrupt)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 26. creditworthy
 
@@ -431,7 +443,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “Applicants with a strong repayment record are considered creditworthy.”
 - Dịch: “Những người nộp đơn có lịch sử hoàn trả tốt được xem là đáng tin cậy về tín dụng.”
 - Collocations: `creditworthy borrower`; `creditworthy applicant`; `considered creditworthy`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/creditworthy) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/creditworthy)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/creditworthy) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/creditworthy)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 27. uninsured
 
@@ -443,7 +456,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The uninsured equipment was not covered after the incident.”
 - Dịch: “Thiết bị không được bảo hiểm không được bồi thường sau sự cố.”
 - Collocations: `uninsured motorist`; `uninsured loss`; `uninsured property`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/uninsured) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/uninsured)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/uninsured) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/uninsured)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 28. depository
 
@@ -455,7 +469,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The securities were held in a regulated depository.”
 - Dịch: “Các chứng khoán được lưu giữ tại một tổ chức lưu ký chịu sự quản lý.”
 - Collocations: `securities depository`; `central depository`; `depository institution`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/depository) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/depository)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/depository) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/depository)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 29. fiscally
 
@@ -467,7 +482,7 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The board wants a fiscally responsible plan for the next financial year.”
 - Dịch: “Hội đồng quản trị muốn có một kế hoạch có trách nhiệm về tài chính cho năm tài chính tiếp theo.”
 - Collocations: `fiscally responsible`; `fiscally sustainable`; `fiscally sound`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/fiscally) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/fiscally)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/fiscally) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/fiscally)
 - Pronunciation note: Cambridge's syllable spacing has been normalized while preserving the displayed phonemes.
 
 ### 30. financier
@@ -480,7 +495,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The financier agreed to fund the expansion in exchange for a minority stake.”
 - Dịch: “Nhà tài chính đồng ý cấp vốn cho kế hoạch mở rộng để đổi lấy một phần cổ phần thiểu số.”
 - Collocations: `private financier`; `project financier`; `financier's backing`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/financier) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/financier)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/financier) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/financier)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 31. tax credit
 
@@ -492,7 +508,8 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The company claimed a tax credit for eligible employee training costs.”
 - Dịch: “Công ty yêu cầu hưởng khoản tín thuế cho các chi phí đào tạo nhân viên đủ điều kiện.”
 - Collocations: `claim a tax credit`; `eligible tax credit`; `refundable tax credit`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/tax-credit) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/tax-credit)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/tax-credit) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/tax-credit)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ### 32. foreclose
 
@@ -504,60 +521,13 @@ All 32 CEFR values are marked as **editorial estimates**. No Cambridge level has
 - Example: “The lender may foreclose on the property if the borrower defaults.”
 - Dịch: “Bên cho vay có thể tiến hành tịch thu tài sản thế chấp nếu người vay vỡ nợ.”
 - Collocations: `foreclose on a property`; `foreclose a mortgage`; `lender forecloses on a home`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/foreclose) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/foreclose)
-
-### 33. fiscally
-
-- POS: **adv**
-- CEFR: **C1** — editorial estimate, not officially assigned by Cambridge
-- US IPA: `/ˈfɪs.kə.li/`
-- Nghĩa: xét về tài chính hoặc ngân sách, đặc biệt là tài chính công
-- English definition: in a way that relates to government or business finances
-- Example: “The board wants a fiscally responsible plan for the next financial year.”
-- Dịch: “Hội đồng quản trị muốn có một kế hoạch có trách nhiệm về tài chính cho năm tài chính tiếp theo.”
-- Collocations: `fiscally responsible`; `fiscally sustainable`; `fiscally sound`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/fiscally) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/fiscally)
-- Pronunciation note: Cambridge's syllable spacing has been normalized while preserving the displayed phonemes.
-
-### 34. financier
-
-- POS: **n**
-- CEFR: **C1** — editorial estimate, not officially assigned by Cambridge
-- US IPA: `/fɪˈnæn.si.ɚ/`
-- Nghĩa: nhà tài chính; người chuyên cung cấp hoặc quản lý nguồn vốn
-- English definition: a person or organization that provides or manages large amounts of money for businesses or projects
-- Example: “The financier agreed to fund the expansion in exchange for a minority stake.”
-- Dịch: “Nhà tài chính đồng ý cấp vốn cho kế hoạch mở rộng để đổi lấy một phần cổ phần thiểu số.”
-- Collocations: `private financier`; `project financier`; `financier's backing`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/financier) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/financier)
-
-### 35. tax credit
-
-- POS: **n**
-- CEFR: **B2** — editorial estimate, not officially assigned by Cambridge
-- US IPA: `/ˈtæks ˌkred.ɪt/`
-- Nghĩa: khoản khấu trừ trực tiếp vào số thuế phải nộp
-- English definition: an amount of money that can be taken off the tax that a person or business has to pay
-- Example: “The company claimed a tax credit for eligible employee training costs.”
-- Dịch: “Công ty yêu cầu hưởng khoản tín thuế cho các chi phí đào tạo nhân viên đủ điều kiện.”
-- Collocations: `claim a tax credit`; `eligible tax credit`; `refundable tax credit`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/tax-credit) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/tax-credit)
-
-### 36. foreclose
-
-- POS: **v**
-- CEFR: **C1** — editorial estimate, not officially assigned by Cambridge
-- US IPA: `/fɔːrˈkloʊz/`
-- Nghĩa: tịch thu hoặc thu hồi tài sản thế chấp theo thủ tục pháp lý khi người vay không trả nợ
-- English definition: to take possession of property from someone who has failed to repay a mortgage
-- Example: “The lender may foreclose on the property if the borrower defaults.”
-- Dịch: “Bên cho vay có thể tiến hành tịch thu tài sản thế chấp nếu người vay vỡ nợ.”
-- Collocations: `foreclose on a property`; `foreclose a mortgage`; `lender forecloses on a home`
-- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/foreclose) · [Cambridge US/UK pronunciation](https://dictionary.cambridge.org/pronunciation/english/foreclose)
+- Source: [Cambridge entry](https://dictionary.cambridge.org/dictionary/english/foreclose) · [Cambridge pronunciation](https://dictionary.cambridge.org/pronunciation/english/foreclose)
+- Pronunciation note: Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level.
 
 ## Duplicate and release boundary
 
-- All 32 normalized headwords were compared against all 26 canonical A–Z shards and against staged Batches 037 and 038; no exact match was found.
+- All 32 normalized headwords were compared against all 26 canonical A–Z shards and staged Batches 037 and 038; no exact match was found.
+- A duplicate candidate in the initial assembly was removed before this corrected revision; the final JSON, source ledger and report each contain exactly 32 unique records.
 - IDs are unique and follow the repository's `headword-pos` convention.
 - Each record contains an explicit POS, Vietnamese meaning, English definition, CEFR value with editorial provenance, Cambridge US IPA, one original English–Vietnamese example and three collocation candidates.
 - Verb records include inflection fields; other records do not invent verb forms.

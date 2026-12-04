@@ -11,21 +11,21 @@
   "duplicateCheck": {
     "scope": "all 26 canonical A-Z shards plus staged candidate batches 037 and 038",
     "normalization": "NFKC, trimmed/collapsed whitespace, case-folded",
-    "result": "32/32 exact normalized headwords absent from all canonical A-Z shards and staged batches 037-038"
+    "result": "32/32 exact normalized headwords absent from all 26 canonical A-Z shards and staged batches 037-038; no duplicates within this candidate batch"
   },
   "sources": [
     "Cambridge Advanced Learner's Dictionary & Thesaurus",
     "Cambridge Business English Dictionary"
   ],
   "posSummary": {
-    "n": 22,
+    "n": 20,
     "adj": 8,
-    "v": 3,
-    "adv": 3
+    "v": 2,
+    "adv": 2
   },
   "cefrDelta": {
-    "B2": 14,
-    "C1": 18,
+    "B2": 13,
+    "C1": 15,
     "B1": 4
   },
   "ipaSummary": {
@@ -423,62 +423,6 @@
       "verificationStatus": "source_verified_us_ipa_candidate_batch_039",
       "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/depository",
       "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/depository",
-      "sourceNote": "Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level."
-    },
-    {
-      "id": "fiscally-adv",
-      "word": "fiscally",
-      "pos": "adv",
-      "cefr_level": "C1",
-      "cefrStatus": "editorial-estimate-not-official",
-      "phonetic": {
-        "us": "/ˈfɪs.kə.li/"
-      },
-      "verificationStatus": "source_verified_us_ipa_candidate_batch_039",
-      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/fiscally",
-      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/fiscally",
-      "sourceNote": "Cambridge's syllable spacing has been normalized while preserving the displayed phonemes."
-    },
-    {
-      "id": "financier-n",
-      "word": "financier",
-      "pos": "n",
-      "cefr_level": "C1",
-      "cefrStatus": "editorial-estimate-not-official",
-      "phonetic": {
-        "us": "/fɪˈnæn.si.ɚ/"
-      },
-      "verificationStatus": "source_verified_us_ipa_candidate_batch_039",
-      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/financier",
-      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/financier",
-      "sourceNote": "Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level."
-    },
-    {
-      "id": "tax-credit-n",
-      "word": "tax credit",
-      "pos": "n",
-      "cefr_level": "B2",
-      "cefrStatus": "editorial-estimate-not-official",
-      "phonetic": {
-        "us": "/ˈtæks ˌkred.ɪt/"
-      },
-      "verificationStatus": "source_verified_us_ipa_candidate_batch_039",
-      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/tax-credit",
-      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/tax-credit",
-      "sourceNote": "Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level."
-    },
-    {
-      "id": "foreclose-v",
-      "word": "foreclose",
-      "pos": "v",
-      "cefr_level": "C1",
-      "cefrStatus": "editorial-estimate-not-official",
-      "phonetic": {
-        "us": "/fɔːrˈkloʊz/"
-      },
-      "verificationStatus": "source_verified_us_ipa_candidate_batch_039",
-      "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/foreclose",
-      "pronunciationUrl": "https://dictionary.cambridge.org/pronunciation/english/foreclose",
       "sourceNote": "Cambridge English Dictionary US pronunciation page checked; the listed US transcription was retained. CEFR is an editorial estimate, not a Cambridge-published level."
     },
     {
@@ -1585,162 +1529,6 @@
         "securities depository",
         "central depository",
         "depository institution"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "fiscally-adv",
-      "word": "fiscally",
-      "phonetic": {
-        "us": "/ˈfɪs.kə.li/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "meaning_vi": "xét về tài chính hoặc ngân sách, đặc biệt là tài chính công",
-          "definition_en": "in a way that relates to government or business finances",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The board wants a fiscally responsible plan for the next financial year.",
-          "vi": "Hội đồng quản trị muốn có một kế hoạch có trách nhiệm về tài chính cho năm tài chính tiếp theo.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "fiscally responsible",
-        "fiscally sustainable",
-        "fiscally sound"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "financier-n",
-      "word": "financier",
-      "phonetic": {
-        "us": "/fɪˈnæn.si.ɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nhà tài chính; người chuyên cung cấp hoặc quản lý nguồn vốn",
-          "definition_en": "a person or organization that provides or manages large amounts of money for businesses or projects",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The financier agreed to fund the expansion in exchange for a minority stake.",
-          "vi": "Nhà tài chính đồng ý cấp vốn cho kế hoạch mở rộng để đổi lấy một phần cổ phần thiểu số.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "private financier",
-        "project financier",
-        "financier's backing"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "tax-credit-n",
-      "word": "tax credit",
-      "phonetic": {
-        "us": "/ˈtæks ˌkred.ɪt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "khoản khấu trừ trực tiếp vào số thuế phải nộp",
-          "definition_en": "an amount of money that can be taken off the tax that a person or business has to pay",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "LEGAL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The company claimed a tax credit for eligible employee training costs.",
-          "vi": "Công ty yêu cầu hưởng khoản tín thuế cho các chi phí đào tạo nhân viên đủ điều kiện.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "claim a tax credit",
-        "eligible tax credit",
-        "refundable tax credit"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "foreclose-v",
-      "word": "foreclose",
-      "phonetic": {
-        "us": "/fɔːrˈkloʊz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tịch thu hoặc thu hồi tài sản thế chấp theo thủ tục pháp lý khi người vay không trả nợ",
-          "definition_en": "to take possession of property from someone who has failed to repay a mortgage",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "BANKING",
-        "FINANCE",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "foreclose",
-        "vs_es": "forecloses",
-        "v2": "foreclosed",
-        "v3": "foreclosed",
-        "ving": "foreclosing"
-      },
-      "examples": [
-        {
-          "en": "The lender may foreclose on the property if the borrower defaults.",
-          "vi": "Bên cho vay có thể tiến hành tịch thu tài sản thế chấp nếu người vay vỡ nợ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "foreclose on a property",
-        "foreclose a mortgage",
-        "lender forecloses on a home"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; not published by Cambridge"

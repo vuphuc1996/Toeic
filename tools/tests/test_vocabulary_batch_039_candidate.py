@@ -12,7 +12,7 @@ EXPECTED_WORDS = {
     "accountancy", "actuary", "actuarial", "amortize", "amortizable", "annuity", "bookkeeper", "credit history", "debtor", "depositor", "default", "direct debit", "insured", "insurance policy", "interest-bearing", "mortgagor", "pensioner", "policyholder", "taxpayer", "taxation", "financially", "financial", "trustee", "repossession", "bankrupt", "creditworthy", "uninsured", "depository", "fiscally", "financier", "tax credit", "foreclose"
 }
 EXPECTED_POS = {"n": 20, "adj": 8, "v": 2, "adv": 2}
-EXPECTED_CEFR = {"B1": 4, "B2": 12, "C1": 16}
+EXPECTED_CEFR = {"B1": 4, "B2": 13, "C1": 15}
 
 
 def norm(value: str) -> str:
