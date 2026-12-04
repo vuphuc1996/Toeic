@@ -174,22 +174,34 @@ try {
       const rootStyle=getComputedStyle(root);
       const passageNode=probe.querySelector('.mock-reading-passage pre');
       const matchedRules=[];
-      const collectRules=rules=>{
+      const stylesheetDiagnostics=[];
+      const collectRules=(rules,matchedSheet)=>{
         for(const rule of rules){
-          if(rule.cssRules){collectRules(rule.cssRules);continue;}
+          if(rule.cssRules){collectRules(rule.cssRules,matchedSheet);continue;}
           if(!rule.selectorText||!rule.style?.getPropertyValue('font-size'))continue;
           try{
-            if(passageNode.matches(rule.selectorText)){
+            const selectorMatches=passageNode.matches(rule.selectorText);
+            if(selectorMatches){
               matchedRules.push({
                 selector:rule.selectorText,
                 fontSize:rule.style.getPropertyValue('font-size'),
-                important:rule.style.getPropertyPriority('font-size')
+                important:rule.style.getPropertyPriority('font-size'),
+                href:matchedSheet
               });
             }
           }catch{}
         }
       };
-      for(const sheet of document.styleSheets){try{collectRules(sheet.cssRules);}catch{}}
+      for(const sheet of document.styleSheets){
+        let accessible=false,ruleCount=0,error='';
+        try{
+          const rules=sheet.cssRules;
+          accessible=true;
+          ruleCount=rules.length;
+          collectRules(rules,sheet.href||'inline');
+        }catch(err){error=String(err);}
+        stylesheetDiagnostics.push({href:sheet.href,disabled:sheet.disabled,accessible,ruleCount,error});
+      }
       return {
         scale:rootStyle.getPropertyValue('--ds-scale').trim(),
         passageToken:rootStyle.getPropertyValue('--ds-font-passage-ui').trim(),
@@ -200,6 +212,8 @@ try {
         passageDiagnostics:{
           bodyTheme:document.body.dataset.theme,
           insidePageContent:!!passageNode.closest('#page-content'),
+          directSelectorCount:document.querySelectorAll('#page-content .mock-reading-passage pre').length,
+          stylesheetDiagnostics,
           parentFont:getComputedStyle(passageNode.parentElement).fontSize,
           tokenOnElement:getComputedStyle(passageNode).getPropertyValue('--ds-font-passage-ui').trim(),
           inlineFont:passageNode.style.fontSize,
