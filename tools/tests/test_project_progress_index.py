@@ -26,7 +26,7 @@ class ProjectProgressIndexTests(unittest.TestCase):
 
     def test_core_denominators_and_quality_counts_are_live(self):
         metrics = {x["name"]: x for x in self.report["metrics"]}
-        self.assertEqual(metrics["Vocabulary headwords vs 3,000 minimum"]["numerator"], 1491)
+        self.assertEqual(metrics["Vocabulary headwords vs 3,000 minimum"]["numerator"], 1573)
         self.assertEqual(metrics["Vocabulary headwords vs 3,000 minimum"]["denominator"], 3000)
         self.assertEqual(metrics["Guided pathway stage presence"]["numerator"], 6)
         self.assertEqual(metrics["Guided pathway stage presence"]["denominator"], 6)
@@ -36,14 +36,14 @@ class ProjectProgressIndexTests(unittest.TestCase):
         self.assertEqual(self.report["outcomeEvidenceDetail"]["toeicTotal"], 27)
         self.assertEqual(self.report["outcomeEvidenceDetail"]["questionCriterionLinks"], 1163)
         self.assertEqual(self.report["outcomeEvidenceDetail"]["uniqueQuestionIds"], 651)
-        self.assertEqual(self.report["glossaryAudit"]["entries"], 571)
-        self.assertEqual(self.report["glossaryAudit"]["flagged"], 2)
+        self.assertEqual(self.report["glossaryAudit"]["entries"], 601)
+        self.assertEqual(self.report["glossaryAudit"]["flagged"], 0)
         self.assertEqual(self.report["glossaryAudit"]["duplicateGroups"], 0)
 
     def test_weighted_index_is_reproducible_and_caveated(self):
-        self.assertAlmostEqual(self.report["weightedIndexPercent"], 86.11, places=2)
+        self.assertAlmostEqual(self.report["weightedIndexPercent"], 87.07, places=2)
         output = module.render(self.report)
-        self.assertIn("86.11%", output)
+        self.assertIn("87.07%", output)
         self.assertIn("not an official total-system completion", output)
         self.assertIn("Mock exam approval", output)
 
