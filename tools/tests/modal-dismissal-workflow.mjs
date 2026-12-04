@@ -82,8 +82,6 @@ const context = {
 };
 vm.createContext(context);
 
-vm.runInContext('let modalBackgroundSnapshots = null;', context);
-
 function expose(name, endMarker) {
   const start = source.indexOf(`function ${name}(`);
   const asyncStart = source.indexOf(`async function ${name}(`);
@@ -99,7 +97,6 @@ expose('isUsableFocusTarget', 'function focusActivePageFallback');
 expose('focusActivePageFallback', 'function findFocusTargetReplacement');
 expose('findFocusTargetReplacement', 'function focusTargetOrFallback');
 expose('focusTargetOrFallback', 'function modalFocusableElements');
-expose('setModalBackgroundInert', 'function modalFocusableElements');
 expose('modalFocusableElements', 'function focusModalLayer');
 expose('focusModalLayer', 'function handleModalLayerKeydown');
 expose('handleModalLayerKeydown', 'function restoreModalFocus');
