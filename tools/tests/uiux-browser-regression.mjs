@@ -172,6 +172,24 @@ try {
     const read=()=>{
       const size=selector=>parseFloat(getComputedStyle(probe.querySelector(selector)).fontSize);
       const rootStyle=getComputedStyle(root);
+      const passageNode=probe.querySelector('.mock-reading-passage pre');
+      const matchedRules=[];
+      const collectRules=rules=>{
+        for(const rule of rules){
+          if(rule.cssRules){collectRules(rule.cssRules);continue;}
+          if(!rule.selectorText||!rule.style?.getPropertyValue('font-size'))continue;
+          try{
+            if(passageNode.matches(rule.selectorText)){
+              matchedRules.push({
+                selector:rule.selectorText,
+                fontSize:rule.style.getPropertyValue('font-size'),
+                important:rule.style.getPropertyPriority('font-size')
+              });
+            }
+          }catch{}
+        }
+      };
+      for(const sheet of document.styleSheets){try{collectRules(sheet.cssRules);}catch{}}
       return {
         scale:rootStyle.getPropertyValue('--ds-scale').trim(),
         passageToken:rootStyle.getPropertyValue('--ds-font-passage-ui').trim(),
@@ -179,6 +197,14 @@ try {
         question:size('.mock-question-line h4'),
         answer:size('.mock-choice-button'),
         passage:size('.mock-reading-passage pre'),
+        passageDiagnostics:{
+          bodyTheme:document.body.dataset.theme,
+          insidePageContent:!!passageNode.closest('#page-content'),
+          parentFont:getComputedStyle(passageNode.parentElement).fontSize,
+          tokenOnElement:getComputedStyle(passageNode).getPropertyValue('--ds-font-passage-ui').trim(),
+          inlineFont:passageNode.style.fontSize,
+          matchedRules
+        },
         practiceTitle:size('.practice-mode-tile strong'),
         practiceDescription:size('.practice-mode-tile small')
       };
@@ -195,7 +221,7 @@ try {
   for(const [scale,values] of Object.entries(typography)){
     assert.ok(values.panel>=20*(scale==='normal'?1:scale==='large'?1.125:1.25)-0.2,`${scale}: panel heading is below the section-title scale`);
     assert.ok(values.question>=values.answer,`${scale}: Mock question text must be at least as large as the answer option`);
-    assert.ok(values.passage>=16*(scale==='normal'?1:scale==='large'?1.125:1.25)-0.2,`${scale}: reading passage does not follow the text scale; computed=${values.passage}px; --ds-scale=${values.scale}; --ds-font-passage=${values.passageToken}`);
+    assert.ok(values.passage>=16*(scale==='normal'?1:scale==='large'?1.125:1.25)-0.2,`${scale}: reading passage does not follow the text scale; computed=${values.passage}px; --ds-scale=${values.scale}; --ds-font-passage-ui=${values.passageToken}; diagnostics=${JSON.stringify(values.passageDiagnostics)}`);
     assert.ok(values.practiceTitle>values.practiceDescription,`${scale}: Practice title must be larger than the description`);
   }
 
