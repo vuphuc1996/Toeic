@@ -2848,7 +2848,7 @@
         {
           "pos": "adv",
           "meaning_vi": "đủ mức; một cách đầy đủ",
-          "definition_en": "to the degree that is needed or adequate for a particular purpose",
+          "definition_en": "in a way that is enough or adequate for a particular purpose",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -4805,7 +4805,7 @@
         {
           "pos": "adv",
           "meaning_vi": "đáng kể; về cơ bản",
-          "definition_en": "to a great or significant degree, or mostly and in large part",
+          "definition_en": "in a way that is large in degree or importance; mainly",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -5102,6 +5102,44 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "sales-tax-n",
+      "word": "sales tax",
+      "phonetic": {
+        "us": "/ˈseɪlz ˌtæks/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thuế bán hàng; thuế đánh trên hàng hóa hoặc dịch vụ được mua",
+          "definition_en": "a tax paid by people when they buy goods or services",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "SHOPPING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The online store calculated sales tax based on the customer's delivery address.",
+          "vi": "Cửa hàng trực tuyến tính thuế bán hàng dựa trên địa chỉ giao hàng của khách.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "collect sales tax",
+        "sales tax rate",
+        "sales tax revenue"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
   ]
 }

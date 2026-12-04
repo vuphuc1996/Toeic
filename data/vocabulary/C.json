@@ -6471,7 +6471,7 @@
           "pos": "adv",
           "cefr_level": "B2",
           "meaning_vi": "đáng kể",
-          "definition_en": "to a noticeably large degree or extent that warrants attention",
+          "definition_en": "in a way that is noticeably large in degree or extent",
           "synonyms": [],
           "antonyms": []
         }
@@ -8156,6 +8156,344 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "cash-register-n",
+      "word": "cash register",
+      "phonetic": {
+        "us": "/ˈkæʃ ˌredʒ.ɪ.stɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "máy tính tiền; máy thu ngân",
+          "definition_en": "a machine in a shop or other business that records sales and holds the money received",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "SHOPPING",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The cashier checked the cash register before opening the store.",
+          "vi": "Nhân viên thu ngân kiểm tra máy tính tiền trước khi cửa hàng mở cửa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "cash register receipt",
+        "cash register drawer",
+        "cash register system"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "creditworthiness-n",
+      "word": "creditworthiness",
+      "phonetic": {
+        "us": "/ˈkred.ɪtˌwɝː.ði.nəs/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "mức độ đáng tin cậy về khả năng tín dụng",
+          "definition_en": "the degree to which a person or organization is considered able to repay borrowed money",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The lender reviewed the applicant's creditworthiness before approving the loan.",
+          "vi": "Bên cho vay đã xem xét mức độ đáng tin cậy về tín dụng của người nộp đơn trước khi phê duyệt khoản vay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "assess creditworthiness",
+        "creditworthiness assessment",
+        "creditworthiness rating"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "chargeback-n",
+      "word": "chargeback",
+      "phonetic": {
+        "us": "/ˈtʃɑːrdʒ.bæk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "yêu cầu hoàn tiền qua ngân hàng đối với giao dịch thẻ bị khiếu nại",
+          "definition_en": "a request for money paid by credit or debit card to be returned to the customer by the seller",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "CUSTOMER",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The retailer disputed the chargeback after confirming that the order had been delivered.",
+          "vi": "Nhà bán lẻ phản đối yêu cầu hoàn tiền qua ngân hàng sau khi xác nhận đơn hàng đã được giao.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "request a chargeback",
+        "dispute a chargeback",
+        "chargeback to the merchant"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this payment term"
+    },
+    {
+      "id": "credit-line-n",
+      "word": "credit line",
+      "phonetic": {
+        "us": "/ˈkred.ɪt ˌlaɪn/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hạn mức tín dụng mà cá nhân hoặc doanh nghiệp được phép vay",
+          "definition_en": "an amount of money that a person or company is allowed to borrow during a particular period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company secured a credit line to cover short-term operating expenses.",
+          "vi": "Công ty đã được cấp hạn mức tín dụng để trang trải chi phí hoạt động ngắn hạn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "secure a credit line",
+        "extend a credit line",
+        "draw down a credit line"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this specialized banking entry"
+    },
+    {
+      "id": "credit-history-n",
+      "word": "credit history",
+      "phonetic": {
+        "us": "/ˈkred.ɪt ˌhɪs.t̬ɚ.i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lịch sử tín dụng; hồ sơ về việc vay và hoàn trả nợ",
+          "definition_en": "a record of how someone has borrowed and repaid money in the past",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The lender reviewed her credit history before approving the application.",
+          "vi": "Bên cho vay đã xem xét lịch sử tín dụng của cô ấy trước khi phê duyệt hồ sơ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "establish a credit history",
+        "review credit history",
+        "credit history report"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "creditworthy-adj",
+      "word": "creditworthy",
+      "phonetic": {
+        "us": "/ˈkred.ɪtˌwɝː.ði/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "có mức độ đáng tin cậy về tín dụng; có khả năng hoàn trả khoản vay",
+          "definition_en": "considered reliable enough to be given credit or a loan",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Applicants with a strong repayment record are considered creditworthy.",
+          "vi": "Những người nộp đơn có lịch sử hoàn trả tốt được xem là đáng tin cậy về tín dụng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "creditworthy borrower",
+        "creditworthy applicant",
+        "considered creditworthy"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "capitalization-n",
+      "word": "capitalization",
+      "phonetic": {
+        "us": "/ˌkæp.ə.t̬əl.əˈzeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vốn hóa thị trường; tổng giá trị cổ phiếu của một công ty trên thị trường chứng khoán",
+          "definition_en": "the total value of a company's shares on a stock market",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company's market capitalization rose after the quarterly results exceeded analysts' expectations.",
+          "vi": "Vốn hóa thị trường của công ty tăng sau khi kết quả quý vượt kỳ vọng của các nhà phân tích.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "market capitalization",
+        "market capitalization rose",
+        "large-market-capitalization company"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "consolidation-n",
+      "word": "consolidation",
+      "phonetic": {
+        "us": "/kənˌsɑː.ləˈdeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự hợp nhất; việc kết hợp số liệu hoặc báo cáo của nhiều công ty thành một bộ",
+          "definition_en": "the process of combining the accounts of a group of companies into one set of figures",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The annual report contains a consolidation of the group's financial statements.",
+          "vi": "Báo cáo thường niên có phần hợp nhất báo cáo tài chính của toàn tập đoàn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "consolidation of accounts",
+        "group consolidation",
+        "debt consolidation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "corporation-tax-n",
+      "word": "corporation tax",
+      "phonetic": {
+        "us": "/kɔːr.pəˈreɪ.ʃən ˌtæks/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thuế thu nhập doanh nghiệp; thuế đánh trên lợi nhuận của công ty",
+          "definition_en": "tax that a company has to pay on its profits",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The finance director estimated the corporation tax payable for the current year.",
+          "vi": "Giám đốc tài chính ước tính khoản thuế thu nhập doanh nghiệp phải nộp cho năm hiện tại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "corporation tax rate",
+        "corporation tax liability",
+        "pay corporation tax"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
   ]
 }

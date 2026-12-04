@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 1,
+  "batch": "038",
+  "version": "2.96.0",
+  "focus": "TOEIC banking, lending, card transactions and payment administration",
+  "count": 10,
+  "editorialStatus": "source_verified_editorial_estimate",
+  "sourcePolicy": "No inferred pronunciation. US IPA transcribed from Cambridge US dictionary/pronunciation pages. CEFR is an editorial estimate unless Cambridge explicitly labels the selected sense. English examples are original editorial sentences with Vietnamese translations; collocations are editorial usage candidates.",
+  "sources": [
+    "docs/reports/VOCABULARY_BATCH_038_CANDIDATE_REVIEW.md"
+  ],
+  "posSummary": {
+    "n": 10
+  },
+  "ipaSummary": {
+    "populated": 10,
+    "leftBlank": 0
+  },
+  "reciprocalLinksSummary": {
+    "addedReciprocalLinks": 0
+  },
+  "cefrDelta": {
+    "B1": 3,
+    "B2": 3,
+    "C1": 4
+  },
+  "previousLetterCounts": {
+    "B": 64,
+    "C": 205,
+    "D": 102,
+    "G": 15,
+    "L": 42,
+    "P": 121
+  },
+  "previousLetterGitBlobSha1": {
+    "B": "92eb566b8d9dc3529f326249cb09857128381a1b",
+    "C": "8c59a394f6a47d6853d11e442ce10dc1795e36f0",
+    "D": "55af20e4f5751626ede0d7bfa3b21c9c6629348c",
+    "G": "edea5de4c8491ab0997c7d718559ae07229f6fc2",
+    "L": "e937e4af03c62fa37744a43405d4b046e8037484",
+    "P": "7170c4c1ae59240cd3ebaab1759e4c7a86ceb9fb"
+  },
+  "sourceEvidence": [
+    {
+      "id": "bank-statement-n",
+      "word": "bank statement",
+      "pos": "n",
+      "cefr_level": "B1",
+      "cefrStatus": "editorial-estimate-not-official",
+      "phonetic": {
+        "us": "/ˈbæŋk ˌsteɪt.mənt/"
+      },
+      "verificationStatus": "source_verified_us_ipa_v2.96.0",
+      "dictionaryUrl": "https://dictionary.cambridge.org/us/dictionary/english/bank-statement",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/bank-statement",
+      "sourceNote": "Cambridge US dictionary entry and US pronunciation checked; the CEFR level is an editorial estimate, not a Cambridge-published CEFR label."
+    },
+    {
+      "id": "book-value-n",
+      "word": "book value",
+      "pos": "n",
+      "cefr_level": "C1",
+      "cefrStatus": "editorial-estimate-not-official",
+      "phonetic": {
+        "us": "/ˈbʊk ˌvæl.juː/"
+      },
+      "verificationStatus": "source_verified_us_ipa_v2.96.0",
+      "dictionaryUrl": "https://dictionary.cambridge.org/us/dictionary/english/book-value",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/book-value",
+      "sourceNote": "Cambridge US dictionary entry and US pronunciation checked; the CEFR level is an editorial estimate, not a Cambridge-published CEFR label."
+    },
+    {
+      "id": "borrower-n",
+      "word": "borrower",
+      "pos": "n",
+      "cefr_level": "B2",
+      "cefrStatus": "editorial-estimate-not-official",
+      "phonetic": {
+        "us": "/ˈbɑːr.oʊ.ɚ/"
+      },
+      "verificationStatus": "source_verified_us_ipa_v2.96.0",
+      "dictionaryUrl": "https://dictionary.cambridge.org/us/dictionary/english/borrower",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/borrower",
+      "sourceNote": "Cambridge US dictionary entry and US pronunciation checked; the CEFR level is an editorial estimate, not a Cambridge-published CEFR label."
+    },
+    {
+      "id": "chargeback-n",
+      "word": "chargeback",
+      "pos": "n",
+      "cefr_level": "C1",
+      "cefrStatus": "editorial-estimate-not-official",
+      "phonetic": {
+        "us": "/ˈtʃɑːrdʒ.bæk/"
+      },
+      "verificationStatus": "source_verified_us_ipa_v2.96.0",
+      "dictionaryUrl": "https://dictionary.cambridge.org/us/dictionary/english/chargeback",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/chargeback",
+      "sourceNote": "Cambridge US dictionary entry and US pronunciation checked; the CEFR level is an editorial estimate, not a Cambridge-published CEFR label."
+    },
+    {
+      "id": "credit-line-n",
+      "word": "credit line",
+      "pos": "n",
+      "cefr_level": "B2",
+      "cefrStatus": "editorial-estimate-not-official",
+      "phonetic": {
+        "us": "/ˈkred.ɪt ˌlaɪn/"
+      },
+      "verificationStatus": "source_verified_us_ipa_v2.96.0",
+      "dictionaryUrl": "https://dictionary.cambridge.org/us/dictionary/english/credit-line",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/credit-line",
+      "sourceNote": "Cambridge US dictionary entry and US pronunciation checked; the CEFR level is an editorial estimate, not a Cambridge-published CEFR label."
+    },
+    {
+      "id": "debit-n",
+      "word": "debit",
+      "pos": "n",
+      "cefr_level": "B2",
+      "cefrStatus": "Cambridge Dictionary explicitly labels B2 for the noun sense",
+      "phonetic": {
+        "us": "/ˈdeb.ɪt/"
+      },
+      "verificationStatus": "source_verified_us_ipa_v2.96.0",
+      "dictionaryUrl": "https://dictionary.cambridge.org/us/dictionary/english/debit",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/debit",
+      "sourceNote": "Cambridge US dictionary entry and US pronunciation checked; Cambridge explicitly labels the selected noun sense B2."
+    },
+    {
+      "id": "due-date-n",
+      "word": "due date",
+      "pos": "n",
+      "cefr_level": "B1",
+      "cefrStatus": "editorial-estimate-not-official; payment-deadline sense selected",
+      "phonetic": {
+        "us": "/ˈduː ˌdeɪt/"
+      },
+      "verificationStatus": "source_verified_us_ipa_v2.96.0",
+      "dictionaryUrl": "https://dictionary.cambridge.org/us/dictionary/english/due-date",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/due-date",
+      "sourceNote": "Cambridge US dictionary entry and US pronunciation checked; the CEFR level is an editorial estimate, not a Cambridge-published CEFR label."
+    },
+    {
+      "id": "guarantor-n",
+      "word": "guarantor",
+      "pos": "n",
+      "cefr_level": "C1",
+      "cefrStatus": "editorial-estimate-not-official",
+      "phonetic": {
+        "us": "/ˌɡer.ə nˈtɔːr/"
+      },
+      "verificationStatus": "source_verified_us_ipa_v2.96.0",
+      "dictionaryUrl": "https://dictionary.cambridge.org/us/dictionary/english/guarantor",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/guarantor",
+      "sourceNote": "Cambridge pronunciation page explicitly displays US /ˌɡer.ə nˈtɔːr/; CEFR is an editorial estimate, not a Cambridge-published CEFR label."
+    },
+    {
+      "id": "lender-n",
+      "word": "lender",
+      "pos": "n",
+      "cefr_level": "B1",
+      "cefrStatus": "editorial-estimate-not-official; Cambridge Intermediate descriptor is not a CEFR level",
+      "phonetic": {
+        "us": "/ˈlen.dɚ/"
+      },
+      "verificationStatus": "source_verified_us_ipa_v2.96.0",
+      "dictionaryUrl": "https://dictionary.cambridge.org/us/dictionary/english/lender",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/lender",
+      "sourceNote": "Cambridge US dictionary entry and US pronunciation checked; the CEFR level is an editorial estimate, not a Cambridge-published CEFR label."
+    },
+    {
+      "id": "prepayment-n",
+      "word": "prepayment",
+      "pos": "n",
+      "cefr_level": "C1",
+      "cefrStatus": "editorial-estimate-not-official",
+      "phonetic": {
+        "us": "/ˌpriːˈpeɪ.mənt/"
+      },
+      "verificationStatus": "source_verified_us_ipa_v2.96.0",
+      "dictionaryUrl": "https://dictionary.cambridge.org/us/dictionary/english/prepayment",
+      "pronunciationUrl": "https://dictionary.cambridge.org/us/pronunciation/english/prepayment",
+      "sourceNote": "Cambridge US dictionary entry and US pronunciation checked; the CEFR level is an editorial estimate, not a Cambridge-published CEFR label."
+    }
+  ],
+  "words": [
+    {
+      "id": "bank-statement-n",
+      "word": "bank statement",
+      "phonetic": {
+        "us": "/ˈbæŋk ˌsteɪt.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sao kê ngân hàng; bản ghi các khoản tiền vào và ra khỏi tài khoản ngân hàng",
+          "definition_en": "a record showing money deposited into and withdrawn from a bank account",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please attach the latest bank statement to your loan application.",
+          "vi": "Vui lòng đính kèm sao kê ngân hàng mới nhất vào hồ sơ vay vốn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "monthly bank statement",
+        "bank statement balance",
+        "request a bank statement"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this entry"
+    },
+    {
+      "id": "book-value-n",
+      "word": "book value",
+      "phonetic": {
+        "us": "/ˈbʊk ˌvæl.juː/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giá trị ghi sổ của tài sản hoặc doanh nghiệp",
+          "definition_en": "the value assigned to an asset or company in accounting records, which may differ from its market value",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The accountant compared the asset's book value with its current market price.",
+          "vi": "Kế toán viên so sánh giá trị ghi sổ của tài sản với giá thị trường hiện tại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "net book value",
+        "book value per share",
+        "below book value"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this specialized finance entry"
+    },
+    {
+      "id": "borrower-n",
+      "word": "borrower",
+      "phonetic": {
+        "us": "/ˈbɑːr.oʊ.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người vay; cá nhân hoặc tổ chức vay tiền",
+          "definition_en": "a person or organization that borrows something, especially money from a bank",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The borrower must repay the loan in monthly installments.",
+          "vi": "Người vay phải hoàn trả khoản vay theo các kỳ trả góp hằng tháng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prospective borrower",
+        "corporate borrower",
+        "borrower profile"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this entry"
+    },
+    {
+      "id": "chargeback-n",
+      "word": "chargeback",
+      "phonetic": {
+        "us": "/ˈtʃɑːrdʒ.bæk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "yêu cầu hoàn tiền qua ngân hàng đối với giao dịch thẻ bị khiếu nại",
+          "definition_en": "a request for money paid by credit or debit card to be returned to the customer by the seller",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "CUSTOMER",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The retailer disputed the chargeback after confirming that the order had been delivered.",
+          "vi": "Nhà bán lẻ phản đối yêu cầu hoàn tiền qua ngân hàng sau khi xác nhận đơn hàng đã được giao.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "request a chargeback",
+        "dispute a chargeback",
+        "chargeback to the merchant"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this payment term"
+    },
+    {
+      "id": "credit-line-n",
+      "word": "credit line",
+      "phonetic": {
+        "us": "/ˈkred.ɪt ˌlaɪn/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hạn mức tín dụng mà cá nhân hoặc doanh nghiệp được phép vay",
+          "definition_en": "an amount of money that a person or company is allowed to borrow during a particular period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company secured a credit line to cover short-term operating expenses.",
+          "vi": "Công ty đã được cấp hạn mức tín dụng để trang trải chi phí hoạt động ngắn hạn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "secure a credit line",
+        "extend a credit line",
+        "draw down a credit line"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this specialized banking entry"
+    },
+    {
+      "id": "debit-n",
+      "word": "debit",
+      "phonetic": {
+        "us": "/ˈdeb.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản ghi nợ; khoản tiền được trừ khỏi tài khoản",
+          "definition_en": "a record of money taken out of a bank account",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Each debit appears in the left-hand column of the account statement.",
+          "vi": "Mỗi khoản ghi nợ được hiển thị ở cột bên trái của sao kê tài khoản.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "debit entry",
+        "debit balance",
+        "record a debit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "Cambridge Dictionary explicitly labels the noun sense B2"
+    },
+    {
+      "id": "due-date-n",
+      "word": "due date",
+      "phonetic": {
+        "us": "/ˈduː ˌdeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ngày đến hạn; thời hạn cuối phải thanh toán hoặc hoàn thành một việc",
+          "definition_en": "the date by which something has to be done or paid",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please pay the invoice by the due date to avoid a late fee.",
+          "vi": "Vui lòng thanh toán hóa đơn trước ngày đến hạn để tránh bị tính phí trả chậm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "payment due date",
+        "miss the due date",
+        "extend the due date"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; the payment-deadline sense is selected, not the childbirth sense"
+    },
+    {
+      "id": "guarantor-n",
+      "word": "guarantor",
+      "phonetic": {
+        "us": "/ˌɡer.ə nˈtɔːr/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người hoặc tổ chức bảo lãnh khoản vay",
+          "definition_en": "a person or organization that promises to repay a loan if the original borrower cannot pay it back",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The bank requires a guarantor before approving the applicant's loan.",
+          "vi": "Ngân hàng yêu cầu người bảo lãnh trước khi phê duyệt khoản vay của người nộp đơn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "act as a guarantor",
+        "guarantor for a loan",
+        "require a guarantor"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for the finance sense"
+    },
+    {
+      "id": "lender-n",
+      "word": "lender",
+      "phonetic": {
+        "us": "/ˈlen.dɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bên cho vay; cá nhân hoặc tổ chức cho vay tiền",
+          "definition_en": "a person or organization that lends money, especially a financial institution",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The lender reviewed the borrower's income before approving the loan.",
+          "vi": "Bên cho vay đã xem xét thu nhập của người vay trước khi phê duyệt khoản vay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "commercial lender",
+        "mortgage lender",
+        "major lender"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; Cambridge's Intermediate descriptor is not an explicit CEFR assignment"
+    },
+    {
+      "id": "prepayment-n",
+      "word": "prepayment",
+      "phonetic": {
+        "us": "/ˌpriːˈpeɪ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc thanh toán trước hạn; khoản tiền trả trước hoặc trả nợ trước hạn",
+          "definition_en": "the act or amount of paying a debt before it is due",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The contract allows prepayment of the loan without an additional fee.",
+          "vi": "Hợp đồng cho phép thanh toán khoản vay trước hạn mà không phải trả thêm phí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prepayment penalty",
+        "loan prepayment",
+        "prepayment of a loan"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for the finance sense"
+    }
+  ]
+}

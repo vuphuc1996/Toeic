@@ -4276,6 +4276,305 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "debit-n",
+      "word": "debit",
+      "phonetic": {
+        "us": "/ˈdeb.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản ghi nợ; khoản tiền được trừ khỏi tài khoản",
+          "definition_en": "a record of money taken out of a bank account",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Each debit appears in the left-hand column of the account statement.",
+          "vi": "Mỗi khoản ghi nợ được hiển thị ở cột bên trái của sao kê tài khoản.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "debit entry",
+        "debit balance",
+        "record a debit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "Cambridge Dictionary explicitly labels the noun sense B2"
+    },
+    {
+      "id": "due-date-n",
+      "word": "due date",
+      "phonetic": {
+        "us": "/ˈduː ˌdeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ngày đến hạn; thời hạn cuối phải thanh toán hoặc hoàn thành một việc",
+          "definition_en": "the date by which something has to be done or paid",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please pay the invoice by the due date to avoid a late fee.",
+          "vi": "Vui lòng thanh toán hóa đơn trước ngày đến hạn để tránh bị tính phí trả chậm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "payment due date",
+        "miss the due date",
+        "extend the due date"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; the payment-deadline sense is selected, not the childbirth sense"
+    },
+    {
+      "id": "debtor-n",
+      "word": "debtor",
+      "phonetic": {
+        "us": "/ˈdet̬.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "con nợ; cá nhân hoặc tổ chức có nghĩa vụ trả tiền",
+          "definition_en": "a person, country, or organization that owes money",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The debtor agreed to a revised repayment schedule with the bank.",
+          "vi": "Con nợ đã đồng ý với lịch trả nợ được ngân hàng điều chỉnh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "principal debtor",
+        "debtor's account",
+        "debtor owes money"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "depositor-n",
+      "word": "depositor",
+      "phonetic": {
+        "us": "/dɪˈpɑː.zə.t̬ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người gửi tiền vào ngân hàng hoặc tổ chức lưu ký",
+          "definition_en": "a person or organization that puts money into a bank account",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Each depositor can view monthly transactions through the bank's online portal.",
+          "vi": "Mỗi người gửi tiền có thể xem các giao dịch hằng tháng qua cổng trực tuyến của ngân hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "bank depositor",
+        "depositor protection",
+        "depositor account"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "default-n",
+      "word": "default",
+      "phonetic": {
+        "us": "/dɪˈfɑːlt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự vỡ nợ; việc không thực hiện nghĩa vụ thanh toán hoặc nghĩa vụ đã cam kết",
+          "definition_en": "a failure to pay money that is owed or to do something that has been legally agreed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The borrower went into default after missing several scheduled payments.",
+          "vi": "Người vay rơi vào tình trạng vỡ nợ sau khi bỏ lỡ nhiều kỳ thanh toán theo lịch.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "go into default",
+        "default on a loan",
+        "loan default"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "direct-debit-n",
+      "word": "direct debit",
+      "phonetic": {
+        "us": "/ˌdɪ.rekt ˈdeb.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ủy nhiệm thu; hình thức cho phép đơn vị nhận tiền tự động trích tiền từ tài khoản",
+          "definition_en": "an arrangement that allows an organization to take money directly from a customer's bank account",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Customers can authorize a direct debit for their monthly utility payments.",
+          "vi": "Khách hàng có thể ủy quyền trích nợ tự động để thanh toán hóa đơn tiện ích hằng tháng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "set up a direct debit",
+        "cancel a direct debit",
+        "direct debit mandate"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "depository-n",
+      "word": "depository",
+      "phonetic": {
+        "us": "/dɪˈpɑː.zə.tɔːr.i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nơi hoặc tổ chức lưu giữ tiền, chứng khoán hay tài sản có giá trị",
+          "definition_en": "a place or organization where something is stored for safekeeping",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The securities were held in a regulated depository.",
+          "vi": "Các chứng khoán được lưu giữ tại một tổ chức lưu ký chịu sự quản lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "securities depository",
+        "central depository",
+        "depository institution"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "devaluation-n",
+      "word": "devaluation",
+      "phonetic": {
+        "us": "/ˌdiː.væl.juˈeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự phá giá tiền tệ; việc giảm giá trị đồng tiền so với ngoại tệ",
+          "definition_en": "a reduction in the value of a currency compared with other currencies",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The currency devaluation increased the cost of imported materials.",
+          "vi": "Việc phá giá tiền tệ làm tăng chi phí nguyên vật liệu nhập khẩu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "currency devaluation",
+        "devaluation of the currency",
+        "prevent devaluation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
   ]
 }

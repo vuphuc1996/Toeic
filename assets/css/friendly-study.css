@@ -279,3 +279,290 @@ body[data-theme="friendly-study"] :where(a[href],button:not(:disabled),input:not
   }
   #page-progress .toeic-part-track { width:100%; min-width:0; }
 }
+
+/* Phase A UI/UX hardening — touch targets, visible focus on custom switches,
+   color-independent feedback, forced-colors support, and narrow/landscape reflow. */
+.text-button,
+.reading-audio-actions button,
+.alphabet-chip,
+.toast-close,
+.robot-mute-toggle,
+.row-action,
+.word-table .word-name,
+.word-card .word-name,
+.exercise-choice,
+.foundation-choice,
+.mock-audio-button,
+.mock-flag-button,
+.foundation-portfolio-export .secondary-button,
+.flash-topic-search input {
+  min-height:var(--ds-touch-target,48px);
+  box-sizing:border-box;
+}
+.alphabet-chip,
+.toast-close,
+.row-action.icon-action {
+  min-width:var(--ds-touch,44px);
+}
+.toast-close {
+  flex:0 0 var(--ds-touch,44px);
+  width:var(--ds-touch,44px);
+  height:var(--ds-touch,44px);
+}
+.word-table .word-name,
+.word-card .word-name,
+.row-action {
+  display:inline-flex;
+  align-items:center;
+  min-width:var(--ds-touch,44px);
+  padding-inline:var(--ds-space-2);
+}
+.flash-topic-search input {
+  width:100%;
+  box-sizing:border-box;
+}
+.practice-more-modes > summary,
+.tts-advanced > summary,
+.settings-info-panel > summary,
+.foundation-production-portfolio > summary,
+.foundation-reading-extension > summary,
+.foundation-listening-extension > summary,
+.foundation-production-extension > summary,
+.foundation-revision-workspace > summary,
+.transcript-details > summary,
+.translation-details > summary,
+.objective-criterion-group > summary,
+.mock-review-details > summary,
+.mock-review-transcript > summary,
+.practice-attempt-history summary {
+  min-height:var(--ds-touch,44px);
+  display:flex;
+  align-items:center;
+  padding-block:var(--ds-space-2);
+  box-sizing:border-box;
+}
+
+/* Ensure custom checkbox toggle switches expose a clear keyboard focus ring. */
+.reminder-toggle input:focus-visible + i,
+.reminder-toggle:has(input:focus-visible) i {
+  outline:3px solid var(--ds-color-focus);
+  outline-offset:3px;
+}
+
+/* Color-independent state markers on interactive answer options. */
+.choice-option.correct-choice,
+.exercise-choice.is-correct,
+.foundation-choice.is-correct {
+  border-color:var(--ds-color-success);
+  background:var(--ds-color-success-soft);
+  color:var(--ds-color-success-ink);
+  font-weight:700;
+}
+.choice-option.wrong-choice,
+.exercise-choice.is-wrong,
+.foundation-choice.is-wrong {
+  border-color:var(--ds-color-danger);
+  background:var(--ds-color-danger-soft);
+  color:var(--ds-color-danger-ink);
+}
+.choice-option.correct-choice::after,
+.exercise-choice.is-correct::after,
+.foundation-choice.is-correct::after {
+  content:"✓";
+  margin-left:auto;
+  padding-left:var(--ds-space-2);
+  font-weight:800;
+}
+.choice-option.wrong-choice::after,
+.exercise-choice.is-wrong::after,
+.foundation-choice.is-wrong::after {
+  content:"✕";
+  margin-left:auto;
+  padding-left:var(--ds-space-2);
+  font-weight:800;
+}
+
+/* Keep Learning Focus dialog content strictly within viewport width at large scales. */
+.learning-focus-content,
+.learning-focus-content > * {
+  min-width:0;
+  max-width:100%;
+  box-sizing:border-box;
+}
+.learning-focus-content {
+  scrollbar-gutter:auto;
+  overflow-x:clip;
+}
+.listening-player-card,
+.listening-player-head,
+.listening-audio-actions,
+.reading-audio-actions,
+.listening-speed-row,
+.word-card,
+.word-card-head,
+.reading-vocab-chip,
+.flash-related-grid,
+.sentence-breakdown {
+  min-width:0;
+  max-width:100%;
+  overflow-wrap:anywhere;
+}
+.listening-speed-row,
+.listening-audio-actions,
+.reading-audio-actions {
+  flex-wrap:wrap;
+  justify-content:flex-start;
+}
+.listening-speed-control select {
+  max-width:100%;
+}
+
+/* Responsive topbar and active mock header fixes across narrow and short-landscape viewports. */
+@media (max-width: 850px) {
+  .global-search kbd { display:none; }
+  .device-greeting-copy em { display:none; }
+  .topbar {
+    min-height:var(--ds-topbar-height,62px);
+    height:var(--ds-topbar-height,62px);
+    padding-block:var(--ds-space-1);
+    gap:var(--ds-space-2);
+  }
+  .topbar-actions {
+    min-width:0;
+    flex:1 1 auto;
+    justify-content:flex-end;
+    gap:var(--ds-space-2);
+  }
+  .global-search {
+    flex:1 1 132px;
+    min-width:120px;
+    width:auto;
+    max-width:240px;
+  }
+  .global-search input {
+    min-width:72px;
+    min-height:var(--ds-touch,44px);
+  }
+}
+
+@media (max-width: 640px) {
+  html {
+    scroll-padding-bottom:calc(82px + env(safe-area-inset-bottom));
+  }
+  .device-greeting-copy { display:none; }
+  .alphabet-chip {
+    min-width:var(--ds-touch,44px);
+    min-height:var(--ds-touch,44px);
+    height:auto;
+  }
+  .mock-exam-header {
+    position:static;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:var(--ds-space-2);
+    padding:var(--ds-space-3);
+  }
+  .mock-exam-brand { flex:1 1 170px; min-width:0; }
+  .mock-exam-timer { flex:1 1 auto; }
+  .mock-submit-button {
+    flex:1 1 140px;
+    width:auto;
+    min-height:var(--ds-touch,44px);
+    white-space:normal;
+  }
+  .mock-question-map {
+    grid-template-columns:repeat(5,minmax(0,1fr));
+  }
+  .mock-map-button {
+    min-height:var(--ds-touch,44px);
+    height:auto;
+  }
+}
+
+@media screen and (orientation: portrait) and (min-width: 641px) and (max-width: 850px) {
+  html {
+    scroll-padding-bottom:calc(82px + env(safe-area-inset-bottom));
+  }
+}
+
+@media (orientation: landscape) and (max-height: 520px) {
+  html {
+    scroll-padding-bottom:calc(68px + env(safe-area-inset-bottom));
+  }
+  .mock-exam-header {
+    position:static;
+    flex-wrap:wrap;
+    gap:var(--ds-space-2);
+    padding:var(--ds-space-2) var(--ds-space-3);
+  }
+  .mock-question-map {
+    grid-template-columns:repeat(10,minmax(0,1fr));
+  }
+  .mock-map-button {
+    min-height:var(--ds-touch,44px);
+    height:auto;
+  }
+  .quick-help-panel {
+    max-height:calc(100dvh - 80px);
+  }
+}
+
+/* Windows High Contrast / forced-colors support. */
+@media (forced-colors: active) {
+  :where(a[href],button:not(:disabled),input:not(:disabled),select:not(:disabled),textarea:not(:disabled),summary,[tabindex]:not([tabindex="-1"])):focus-visible,
+  .reminder-toggle input:focus-visible + i,
+  .reminder-toggle:has(input:focus-visible) i {
+    outline:3px solid Highlight;
+    outline-offset:3px;
+  }
+  .nav-item.active,
+  .mobile-bottom-nav button.active,
+  .font-scale-option.is-selected,
+  .practice-mode-tile.is-selected,
+  .mock-choice-button.is-selected,
+  .alphabet-chip.active,
+  .choice-option.selected,
+  .choice-option.correct-choice,
+  .choice-option.wrong-choice,
+  .exercise-choice.is-correct,
+  .exercise-choice.is-wrong,
+  .foundation-choice.is-correct,
+  .foundation-choice.is-wrong,
+  .ds-state-correct,
+  .ds-state-wrong {
+    border:2px solid Highlight;
+    forced-color-adjust:none;
+  }
+  .reminder-toggle i {
+    border:2px solid ButtonText;
+    background:ButtonFace;
+    forced-color-adjust:none;
+  }
+  .reminder-toggle i::after {
+    background:ButtonText;
+  }
+  .reminder-toggle input:checked + i {
+    border-color:Highlight;
+    background:Highlight;
+  }
+  .reminder-toggle input:checked + i::after {
+    background:HighlightText;
+  }
+  .toeic-part-track,
+  .level-meter-track,
+  .objective-progress-track,
+  .flash-progress,
+  .advance-progress-track {
+    border:1px solid ButtonText;
+    forced-color-adjust:none;
+  }
+  .toeic-part-track i,
+  .level-meter-track span,
+  .objective-progress-track i,
+  .flash-progress span,
+  .advance-progress-track span {
+    background:Highlight;
+    forced-color-adjust:none;
+  }
+}
+

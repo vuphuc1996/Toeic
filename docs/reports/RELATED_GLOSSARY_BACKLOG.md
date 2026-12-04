@@ -1,8 +1,8 @@
 # Related-term Glossary Backlog
 
-- Glossary entries: **571**
-- Unglossed unique terms: **244**
-- Unglossed references: **245**
+- Glossary entries: **601**
+- Unglossed unique terms: **214**
+- Unglossed references: **215**
 - Queue priority: number of references, distinct source headwords, synonym references, then term.
 - Each row includes source headwords for editorial context; this is a review queue, not an automatic glossary import.
 
@@ -11,60 +11,31 @@
 | Term | References | Headwords | Synonym | Antonym | Source headwords |
 |---|---:|---:|---:|---:|---|
 | disorganize | 2 | 2 | 0 | 2 | arrange, organize |
-| conformity | 1 | 1 | 1 | 0 | compliance |
 | consideration | 1 | 1 | 1 | 0 | consider |
-| consistent | 1 | 1 | 1 | 0 | regular |
-| consolidation | 1 | 1 | 1 | 0 | merger |
-| contain | 1 | 1 | 1 | 0 | include |
-| continuity | 1 | 1 | 1 | 0 | retention |
-| customs duty | 1 | 1 | 1 | 0 | tariff |
 | defeat | 1 | 1 | 1 | 0 | failure |
 | description | 1 | 1 | 1 | 0 | specification |
-| destruction | 1 | 1 | 1 | 0 | demolition |
 | details | 1 | 1 | 1 | 0 | information |
-| discussion | 1 | 1 | 1 | 0 | negotiation |
 | earning capacity | 1 | 1 | 1 | 0 | profitability |
 | employees | 1 | 1 | 1 | 0 | staff |
-| endure | 1 | 1 | 1 | 0 | withstand |
-| engineer | 1 | 1 | 1 | 0 | technician |
-| entry-level | 1 | 1 | 1 | 0 | junior |
 | example | 1 | 1 | 1 | 0 | sample |
 | execution | 1 | 1 | 1 | 0 | implementation |
-| existing | 1 | 1 | 1 | 0 | current |
-| expand | 1 | 1 | 1 | 0 | extend |
 | expected | 1 | 1 | 1 | 0 | due |
-| experienced | 1 | 1 | 1 | 0 | senior |
 | external | 1 | 1 | 1 | 0 | offsite |
-| fault | 1 | 1 | 1 | 0 | error |
 | field | 1 | 1 | 1 | 0 | industry |
 | figure out | 1 | 1 | 1 | 0 | calculate |
 | figures | 1 | 1 | 1 | 0 | data |
 | finance office | 1 | 1 | 1 | 0 | treasury |
 | financial system | 1 | 1 | 1 | 0 | economy |
-| find | 1 | 1 | 1 | 0 | locate |
-| finish | 1 | 1 | 1 | 0 | complete |
 | fit | 1 | 1 | 1 | 0 | install |
 | following | 1 | 1 | 1 | 0 | subsequent |
 | foundation | 1 | 1 | 1 | 0 | infrastructure |
-| framework | 1 | 1 | 1 | 0 | infrastructure |
 | free | 1 | 1 | 1 | 0 | available |
 | garbage | 1 | 1 | 1 | 0 | waste |
-| group | 1 | 1 | 1 | 0 | team |
-| grow | 1 | 1 | 1 | 0 | develop |
-| growth | 1 | 1 | 1 | 0 | increase |
-| handy | 1 | 1 | 1 | 0 | convenient |
 | help | 1 | 1 | 1 | 0 | support |
-| high-ranking | 1 | 1 | 1 | 0 | senior |
-| hinder | 1 | 1 | 1 | 0 | hamper |
-| hold-up | 1 | 1 | 1 | 0 | delay |
 | important | 1 | 1 | 1 | 0 | significant |
-| improvement | 1 | 1 | 1 | 0 | progress |
 | in agreement | 1 | 1 | 1 | 0 | unanimous |
-| initial | 1 | 1 | 1 | 0 | preliminary |
 | inside | 1 | 1 | 1 | 0 | within |
-| inspire | 1 | 1 | 1 | 0 | motivate |
 | intellectual property right | 1 | 1 | 1 | 0 | patent |
-| intensify | 1 | 1 | 1 | 0 | escalate |
 | intermediation | 1 | 1 | 1 | 0 | brokerage |
 | interruption | 1 | 1 | 1 | 0 | disruption |
 | investigation | 1 | 1 | 1 | 0 | research |
@@ -188,7 +159,6 @@
 | compete | 1 | 1 | 0 | 1 | cooperate |
 | compliment | 1 | 1 | 0 | 1 | complaint |
 | conserve | 1 | 1 | 0 | 1 | waste |
-| debit | 1 | 1 | 0 | 1 | credit |
 | demote | 1 | 1 | 0 | 1 | promote |
 | destroy | 1 | 1 | 0 | 1 | create |
 | disagree | 1 | 1 | 0 | 1 | reconcile |

@@ -419,7 +419,7 @@
       "term": "annually",
       "meaning_vi": "hằng năm",
       "source": "canonical-vocabulary-senses",
-      "definition_en": "once every year",
+      "definition_en": "happening or done once every year",
       "pos": "adv",
       "sourceHeadword": "annually",
       "sourceRelease": "2.95.32",
@@ -1412,6 +1412,17 @@
       "sourceSenseIndex": 0
     },
     {
+      "term": "conformity",
+      "meaning_vi": "sự tuân thủ tiêu chuẩn; sự phù hợp với quy định",
+      "pos": "n",
+      "definition_en": "behavior or practice that follows established standards, rules, or expected requirements",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/conformity"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
       "term": "connect",
       "meaning_vi": "kết nối; liên kết",
       "source": "Cambridge Dictionary; indexed dictionary entry excerpts reviewed 2026-11-26; paraphrased definition; independent editorial review pending; Join/link senses only; aligned with the existing join synonym.",
@@ -1463,6 +1474,30 @@
       "sourceSenseIndex": 0
     },
     {
+      "term": "consistent",
+      "meaning_vi": "nhất quán; ổn định; đều đặn",
+      "pos": "adj",
+      "definition_en": "always happening, performing, or behaving in the same reliable and steady manner",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/consistent"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
+      "term": "consolidation",
+      "meaning_vi": "sự hợp nhất; việc kết hợp số liệu hoặc báo cáo của nhiều công ty thành một bộ",
+      "pos": "n",
+      "definition_en": "the process of combining the accounts of a group of companies into one set of figures",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/consolidation"
+      ],
+      "sourceHeadword": "consolidation",
+      "sourceRelease": "2.96.0",
+      "sourceSenseIndex": 0
+    },
+    {
       "term": "constantly",
       "meaning_vi": "liên tục; thường xuyên",
       "source": "Cambridge Dictionary; indexed dictionary entry excerpts reviewed 2026-11-26; paraphrased definition; independent editorial review pending; Frequency sense aligned with always; retains the Cambridge distinction that constantly can mean all the time or often.",
@@ -1497,6 +1532,17 @@
       "sourceSenseIndex": 0
     },
     {
+      "term": "contain",
+      "meaning_vi": "chứa đựng; bao gồm",
+      "pos": "v",
+      "definition_en": "to hold something inside or include a particular element as part of a whole",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/contain"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
       "term": "contender",
       "meaning_vi": "đối thủ; ứng viên cạnh tranh",
       "pos": "n",
@@ -1529,6 +1575,17 @@
       ]
     },
     {
+      "term": "continuity",
+      "meaning_vi": "tính liên tục; sự duy trì không gián đoạn",
+      "pos": "n",
+      "definition_en": "the state of continuing steadily over a period of time without interruption or major change",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/continuity"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
       "term": "convention",
       "meaning_vi": "hội nghị; quy ước",
       "source": "Cambridge Dictionary; indexed entry excerpts reviewed 2026-11-25; paraphrased definition; independent editorial review pending; Meeting sense is the relation anchor; the customary-practice sense is retained to reflect “quy ước” in the existing Vietnamese gloss.",
@@ -1538,6 +1595,16 @@
         "https://dictionary.cambridge.org/dictionary/english/convention"
       ],
       "sourceRelease": "2.95.62"
+    },
+    {
+      "term": "conversion",
+      "meaning_vi": "sự chuyển đổi",
+      "definition_en": "the act of changing something from one form, currency, unit, or system into another",
+      "pos": "n",
+      "source": "canonical-vocabulary-senses",
+      "sourceHeadword": "conversion",
+      "sourceRelease": "2.95.99",
+      "sourceSenseIndex": 0
     },
     {
       "term": "convey",
@@ -1687,6 +1754,17 @@
       "sourceRelease": "2.95.50"
     },
     {
+      "term": "customs duty",
+      "meaning_vi": "thuế hải quan; thuế nhập khẩu hàng hóa",
+      "pos": "n",
+      "definition_en": "a government tax charged on goods imported from another country",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/customs-duty"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
       "term": "daily",
       "meaning_vi": "hằng ngày",
       "source": "Cambridge Dictionary; accessed 2026-11-24; paraphrased definition; independent editorial review pending; Frequency adjective/adverb sense aligned with monthly and weekly; newspaper noun sense is excluded.",
@@ -1739,6 +1817,19 @@
         "https://dictionary.cambridge.org/dictionary/english/deal-with",
         "https://dictionary.cambridge.org/dictionary/english/handle"
       ]
+    },
+    {
+      "term": "debit",
+      "meaning_vi": "khoản ghi nợ; khoản tiền được trừ khỏi tài khoản",
+      "pos": "n",
+      "definition_en": "a record of money taken out of a bank account",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/debit"
+      ],
+      "sourceHeadword": "debit",
+      "sourceRelease": "2.96.0",
+      "sourceSenseIndex": 0
     },
     {
       "term": "declaration",
@@ -1835,6 +1926,17 @@
       "sourceSenseIndex": 0
     },
     {
+      "term": "destruction",
+      "meaning_vi": "sự phá hủy; việc tháo dỡ hoàn toàn",
+      "pos": "n",
+      "definition_en": "the act or result of damaging or tearing down something completely so it no longer exists",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/destruction"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
       "term": "determine",
       "meaning_vi": "xác định; tìm ra; quyết định",
       "pos": "v",
@@ -1901,7 +2003,7 @@
       "term": "directive",
       "meaning_vi": "chỉ thị chính thức",
       "pos": "n",
-      "definition_en": "an official instruction",
+      "definition_en": "an official instruction or formal order",
       "source": "Cambridge Dictionary (accessed 2026-11-19)",
       "sourceUrls": [
         "https://dictionary.cambridge.org/dictionary/english/directive"
@@ -1938,6 +2040,17 @@
       "sourceRelease": "2.95.72",
       "pos": "v",
       "definition_en": "to talk about or examine a subject with others in order to exchange views or decide."
+    },
+    {
+      "term": "discussion",
+      "meaning_vi": "cuộc thảo luận; sự trao đổi ý kiến",
+      "pos": "n",
+      "definition_en": "a conversation in which people exchange views and consider a topic in detail",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/discussion"
+      ],
+      "sourceRelease": "2.96.0"
     },
     {
       "term": "dismiss",
@@ -2246,6 +2359,17 @@
       "sourceRelease": "2.95.52"
     },
     {
+      "term": "endure",
+      "meaning_vi": "chịu đựng; kéo dài bền bỉ",
+      "pos": "v",
+      "definition_en": "to bear something difficult or continue operating steadily over time",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/endure"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
       "term": "enforce",
       "meaning_vi": "thực thi; buộc tuân thủ",
       "definition_en": "to make sure that a law, rule, or agreement is obeyed",
@@ -2265,6 +2389,17 @@
       "sourceRelease": "2.95.72",
       "pos": "n",
       "definition_en": "a formal arrangement to meet or perform, a firm commitment, or active involvement."
+    },
+    {
+      "term": "engineer",
+      "meaning_vi": "kỹ sư; người thiết kế hoặc vận hành máy móc, hệ thống",
+      "pos": "n",
+      "definition_en": "a trained specialist who designs, builds, or maintains machines, structures, or systems",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/engineer"
+      ],
+      "sourceRelease": "2.96.0"
     },
     {
       "term": "enhance",
@@ -2338,6 +2473,17 @@
       "sourceRelease": "2.95.72",
       "pos": "n",
       "definition_en": "an item recorded in a list or ledger, the act of entering, or permission to join."
+    },
+    {
+      "term": "entry-level",
+      "meaning_vi": "ở mức khởi đầu; dành cho người mới vào nghề",
+      "pos": "adj",
+      "definition_en": "describing the lowest level of a role or organization suited for beginners",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/entry-level"
+      ],
+      "sourceRelease": "2.96.0"
     },
     {
       "term": "equilibrium",
@@ -2489,6 +2635,28 @@
       "sourceSenseIndex": 0
     },
     {
+      "term": "existing",
+      "meaning_vi": "hiện có; đang tồn tại ở thời điểm hiện tại",
+      "pos": "adj",
+      "definition_en": "currently present, active, or in use at the present time",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/existing"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
+      "term": "expand",
+      "meaning_vi": "mở rộng; gia tăng quy mô hoặc phạm vi",
+      "pos": "v",
+      "definition_en": "to increase in size, scope, or number, or make something grow larger",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/expand"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
       "term": "expenditure",
       "meaning_vi": "khoản chi; chi tiêu",
       "source": "canonical-vocabulary-senses",
@@ -2507,6 +2675,17 @@
       "sourceHeadword": "expense",
       "sourceRelease": "2.95.32",
       "sourceSenseIndex": 0
+    },
+    {
+      "term": "experienced",
+      "meaning_vi": "có kinh nghiệm; lành nghề",
+      "pos": "adj",
+      "definition_en": "having practical skill or knowledge gained from doing work over a long time",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/experienced"
+      ],
+      "sourceRelease": "2.96.0"
     },
     {
       "term": "expertise",
@@ -2528,6 +2707,17 @@
       "sourceRelease": "2.95.72",
       "pos": "v",
       "definition_en": "to alter records, figures, or statements intentionally so that they are untrue."
+    },
+    {
+      "term": "fault",
+      "meaning_vi": "lỗi; khuyết điểm; sai sót kỹ thuật",
+      "pos": "n",
+      "definition_en": "a mistake, defect, or responsibility for an error or malfunction",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/fault"
+      ],
+      "sourceRelease": "2.96.0"
     },
     {
       "term": "feasible",
@@ -2573,6 +2763,28 @@
       "sourceRelease": "2.95.62"
     },
     {
+      "term": "find",
+      "meaning_vi": "tìm thấy; phát hiện ra",
+      "pos": "v",
+      "definition_en": "to discover where something is located or recognize that something exists",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/find"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
+      "term": "finish",
+      "meaning_vi": "hoàn thành; kết thúc",
+      "pos": "v",
+      "definition_en": "to bring an activity, task, or process to its end or completion",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/finish"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
       "term": "fire",
       "meaning_vi": "sa thải; hỏa hoạn",
       "source": "Wiktionary entry excerpts reviewed 2026-11-27; paraphrased definition; independent editorial review pending; Combined dismiss-verb and fire-noun senses match 'sa thải; hỏa hoạn'.",
@@ -2603,6 +2815,17 @@
         "https://en.wiktionary.org/wiki/quarterly"
       ],
       "sourceRelease": "2.95.74"
+    },
+    {
+      "term": "framework",
+      "meaning_vi": "khuôn khổ; cấu trúc nền tảng",
+      "pos": "n",
+      "definition_en": "a supporting structure or organized set of principles used to guide planning or construction",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/framework"
+      ],
+      "sourceRelease": "2.96.0"
     },
     {
       "term": "function",
@@ -2757,6 +2980,39 @@
       "sourceSenseIndex": 0
     },
     {
+      "term": "group",
+      "meaning_vi": "nhóm; tập thể làm việc cùng nhau",
+      "pos": "n",
+      "definition_en": "a number of people or items gathered together as a single unit",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/group"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
+      "term": "grow",
+      "meaning_vi": "tăng trưởng; phát triển lớn mạnh",
+      "pos": "v",
+      "definition_en": "to increase in amount, size, or level of development",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/grow"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
+      "term": "growth",
+      "meaning_vi": "sự tăng trưởng; sự gia tăng",
+      "pos": "n",
+      "definition_en": "an increase in the size, quantity, value, or importance of something",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/growth"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
       "term": "guarantee",
       "meaning_vi": "đảm bảo; bảo hành",
       "source": "canonical-vocabulary-senses; definitions copied verbatim from the exact existing canonical headword and all listed senses; independent editorial review pending.",
@@ -2833,6 +3089,17 @@
       "sourceSenseIndex": 0
     },
     {
+      "term": "handy",
+      "meaning_vi": "tiện lợi; hữu ích và dễ dùng",
+      "pos": "adj",
+      "definition_en": "useful, practical, or conveniently placed for immediate use",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/handy"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
       "term": "hazard",
       "meaning_vi": "mối nguy",
       "pos": "n",
@@ -2864,6 +3131,28 @@
       "sourceRelease": "2.95.72"
     },
     {
+      "term": "high-ranking",
+      "meaning_vi": "cấp cao; có chức vụ cao trong tổ chức",
+      "pos": "adj",
+      "definition_en": "holding an important or senior position within an organization or government",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/high-ranking"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
+      "term": "hinder",
+      "meaning_vi": "cản trở; gây khó khăn cho tiến độ",
+      "pos": "v",
+      "definition_en": "to slow down or restrict a person's ability to make progress or act",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/hinder"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
       "term": "hire",
       "meaning_vi": "thuê; tuyển dụng",
       "source": "canonical-vocabulary-senses",
@@ -2872,6 +3161,17 @@
       "sourceHeadword": "hire",
       "sourceRelease": "2.95.32",
       "sourceSenseIndex": 0
+    },
+    {
+      "term": "hold-up",
+      "meaning_vi": "sự trì hoãn; sự đình trệ",
+      "pos": "n",
+      "definition_en": "an unexpected delay that slows down progress or movement",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/hold-up"
+      ],
+      "sourceRelease": "2.96.0"
     },
     {
       "term": "holder",
@@ -2959,6 +3259,17 @@
       "sourceSenseIndex": 0
     },
     {
+      "term": "improvement",
+      "meaning_vi": "sự cải thiện; bước tiến bộ",
+      "pos": "n",
+      "definition_en": "an occasion or process in which something becomes better in quality or performance",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/improvement"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
       "term": "inaction",
       "meaning_vi": "sự không hành động; việc không làm gì để giải quyết vấn đề",
       "pos": "n",
@@ -3041,6 +3352,17 @@
       "sourceSenseIndex": 0
     },
     {
+      "term": "initial",
+      "meaning_vi": "ban đầu; bước đầu tiên",
+      "pos": "adj",
+      "definition_en": "existing, happening, or made at the beginning of a process or period",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/initial"
+      ],
+      "sourceRelease": "2.96.0"
+    },
+    {
       "term": "initiate",
       "meaning_vi": "khởi xướng; bắt đầu",
       "source": "Cambridge Dictionary; indexed entry excerpts reviewed 2026-11-26; paraphrased definition; independent editorial review pending; Start/launch sense; aligned with the existing launch relation and Vietnamese meaning.",
@@ -3060,6 +3382,17 @@
       "sourceHeadword": "inquiry",
       "sourceRelease": "2.95.32",
       "sourceSenseIndex": 0
+    },
+    {
+      "term": "inspire",
+      "meaning_vi": "truyền cảm hứng; khích lệ tinh thần",
+      "pos": "v",
+      "definition_en": "to encourage someone to feel motivated, confident, or eager to act",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/inspire"
+      ],
+      "sourceRelease": "2.96.0"
     },
     {
       "term": "installation",
@@ -3094,6 +3427,17 @@
       "sourceHeadword": "instruction",
       "sourceRelease": "2.95.34",
       "sourceSenseIndex": 0
+    },
+    {
+      "term": "intensify",
+      "meaning_vi": "tăng cường; làm gia tăng mức độ",
+      "pos": "v",
+      "definition_en": "to become stronger, greater, or more serious, or make something do so",
+      "source": "Cambridge Dictionary (reviewed 2026-12-04)",
+      "sourceUrls": [
+        "https://dictionary.cambridge.org/dictionary/english/intensify"
+      ],
+      "sourceRelease": "2.96.0"
     },
     {
       "term": "interim",
@@ -3144,6 +3488,16 @@
       "source": "canonical-vocabulary-senses",
       "sourceHeadword": "item",
       "sourceRelease": "2.95.28",
+      "sourceSenseIndex": 0
+    },
+    {
+      "term": "jeopardize",
+      "meaning_vi": "gây nguy hại; đe dọa đến",
+      "definition_en": "to put an agreement, project, or reputation at risk of harm or failure",
+      "pos": "v",
+      "source": "canonical-vocabulary-senses",
+      "sourceHeadword": "jeopardize",
+      "sourceRelease": "2.95.99",
       "sourceSenseIndex": 0
     },
     {
@@ -4344,6 +4698,16 @@
       "sourceRelease": "2.95.71"
     },
     {
+      "term": "prohibit",
+      "meaning_vi": "nghiêm cấm; cấm",
+      "definition_en": "to officially forbid an action or item by law, policy, or rule",
+      "pos": "v",
+      "source": "canonical-vocabulary-senses",
+      "sourceHeadword": "prohibit",
+      "sourceRelease": "2.95.99",
+      "sourceSenseIndex": 0
+    },
+    {
       "term": "projection",
       "meaning_vi": "dự phóng",
       "pos": "n",
@@ -4481,6 +4845,16 @@
         "https://dictionary.cambridge.org/dictionary/english/purchaser"
       ],
       "sourceRelease": "2.95.71"
+    },
+    {
+      "term": "purchasing",
+      "meaning_vi": "việc mua hàng",
+      "definition_en": "the organized business activity of buying supplies, services, or goods for a company",
+      "pos": "n",
+      "source": "canonical-vocabulary-senses",
+      "sourceHeadword": "purchasing",
+      "sourceRelease": "2.95.99",
+      "sourceSenseIndex": 0
     },
     {
       "term": "put off",
@@ -5969,46 +6343,6 @@
       "source": "canonical-vocabulary-senses",
       "sourceHeadword": "yearly",
       "sourceRelease": "2.95.24"
-    },
-    {
-      "term": "conversion",
-      "meaning_vi": "sự chuyển đổi",
-      "definition_en": "the act of changing something from one form, currency, unit, or system into another",
-      "pos": "n",
-      "source": "canonical-vocabulary-senses",
-      "sourceHeadword": "conversion",
-      "sourceRelease": "2.95.99",
-      "sourceSenseIndex": 0
-    },
-    {
-      "term": "jeopardize",
-      "meaning_vi": "gây nguy hại; đe dọa đến",
-      "definition_en": "to put an agreement, project, or reputation at risk of harm or failure",
-      "pos": "v",
-      "source": "canonical-vocabulary-senses",
-      "sourceHeadword": "jeopardize",
-      "sourceRelease": "2.95.99",
-      "sourceSenseIndex": 0
-    },
-    {
-      "term": "prohibit",
-      "meaning_vi": "nghiêm cấm; cấm",
-      "definition_en": "to officially forbid an action or item by law, policy, or rule",
-      "pos": "v",
-      "source": "canonical-vocabulary-senses",
-      "sourceHeadword": "prohibit",
-      "sourceRelease": "2.95.99",
-      "sourceSenseIndex": 0
-    },
-    {
-      "term": "purchasing",
-      "meaning_vi": "việc mua hàng",
-      "definition_en": "the organized business activity of buying supplies, services, or goods for a company",
-      "pos": "n",
-      "source": "canonical-vocabulary-senses",
-      "sourceHeadword": "purchasing",
-      "sourceRelease": "2.95.99",
-      "sourceSenseIndex": 0
     }
   ]
 }

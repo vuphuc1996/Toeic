@@ -6538,6 +6538,272 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "accountancy-n",
+      "word": "accountancy",
+      "phonetic": {
+        "us": "/əˈkaʊn.t̬ən.si/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghề kế toán; hoạt động và chuyên môn kế toán",
+          "definition_en": "the work of keeping or checking financial accounts, especially as a profession",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "She enrolled in an accountancy course to prepare for a role in the finance department.",
+          "vi": "Cô ấy đăng ký khóa học kế toán để chuẩn bị cho vị trí trong bộ phận tài chính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "accountancy firm",
+        "professional accountancy",
+        "accountancy practice"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "actuary-n",
+      "word": "actuary",
+      "phonetic": {
+        "us": "/ˈæk.tʃu.er.i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chuyên gia định phí và đánh giá rủi ro tài chính, đặc biệt trong bảo hiểm",
+          "definition_en": "a person whose job is to calculate financial risks, especially for insurance companies",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The actuary assessed the insurer's exposure before the policy was renewed.",
+          "vi": "Chuyên gia định phí đánh giá mức độ rủi ro của công ty bảo hiểm trước khi hợp đồng được gia hạn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "qualified actuary",
+        "insurance actuary",
+        "actuary's report"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "actuarial-adj",
+      "word": "actuarial",
+      "phonetic": {
+        "us": "/ˌæk.tʃuˈer.i.əl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thuộc về chuyên gia định phí hoặc việc tính toán rủi ro tài chính",
+          "definition_en": "relating to the work of calculating financial risks, especially for insurance and pension plans",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The insurer used actuarial data to calculate the annual premium.",
+          "vi": "Công ty bảo hiểm sử dụng dữ liệu định phí để tính phí bảo hiểm hằng năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "actuarial analysis",
+        "actuarial assumptions",
+        "actuarial valuation"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "amortize-v",
+      "word": "amortize",
+      "phonetic": {
+        "us": "/ˈæm.ɔːr.taɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phân bổ hoặc hoàn trả dần một khoản nợ hay chi phí theo thời gian",
+          "definition_en": "to pay off a debt in regular amounts over a period, or to spread the cost of an asset over its useful life",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "amortize",
+        "vs_es": "amortizes",
+        "v2": "amortized",
+        "v3": "amortized",
+        "ving": "amortizing"
+      },
+      "examples": [
+        {
+          "en": "The company will amortize the equipment cost over five years.",
+          "vi": "Công ty sẽ phân bổ chi phí thiết bị trong vòng năm năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "amortize a loan",
+        "amortize an asset",
+        "amortize costs"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "amortizable-adj",
+      "word": "amortizable",
+      "phonetic": {
+        "us": "/ˌæm.ɔːrˈtaɪ.zə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "có thể được phân bổ dần hoặc khấu hao theo thời gian",
+          "definition_en": "able to be amortized over a period of time",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Only qualifying costs are amortizable under the company's accounting policy.",
+          "vi": "Chỉ những chi phí đáp ứng điều kiện mới được phân bổ dần theo chính sách kế toán của công ty.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "amortizable asset",
+        "amortizable cost",
+        "amortizable intangible asset"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "annuity-n",
+      "word": "annuity",
+      "phonetic": {
+        "us": "/əˈnjuː.ə.t̬i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản tiền được chi trả định kỳ, thường từ hợp đồng bảo hiểm hoặc kế hoạch hưu trí",
+          "definition_en": "an investment that pays someone a fixed amount of money each year, usually for the rest of their life",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The retirement plan provides an annuity after the employee reaches the eligible age.",
+          "vi": "Kế hoạch hưu trí cung cấp khoản chi trả định kỳ sau khi nhân viên đạt độ tuổi đủ điều kiện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "fixed annuity",
+        "annuity payment",
+        "purchase an annuity"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "appropriation-n",
+      "word": "appropriation",
+      "phonetic": {
+        "us": "/əˌproʊ.priˈeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản ngân sách được dành riêng cho một mục đích cụ thể",
+          "definition_en": "a sum of money set aside to be used for a particular purpose",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The board approved an appropriation for the replacement of aging equipment.",
+          "vi": "Hội đồng phê duyệt một khoản ngân sách dành riêng để thay thế thiết bị đã cũ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "budget appropriation",
+        "capital appropriation",
+        "approve an appropriation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
   ]
 }

@@ -815,6 +815,156 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "net-income-n",
+      "word": "net income",
+      "phonetic": {
+        "us": "/ˌnet ˈɪn.kʌm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thu nhập ròng; lợi nhuận ròng",
+          "definition_en": "the total income of a person or organization after tax and other costs have been paid",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The firm increased its net income by reducing administrative expenses.",
+          "vi": "Doanh nghiệp đã tăng lợi nhuận ròng bằng cách cắt giảm chi phí hành chính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "report net income",
+        "net income after tax",
+        "net income growth"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "net-worth-n",
+      "word": "net worth",
+      "phonetic": {
+        "us": "/ˌnetˈwɝːθ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giá trị tài sản ròng",
+          "definition_en": "the value of a person's or business's assets after debts have been subtracted",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The bank asked the applicant to provide a statement of personal net worth.",
+          "vi": "Ngân hàng yêu cầu người nộp đơn cung cấp bản kê khai giá trị tài sản ròng cá nhân.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "personal net worth",
+        "high net worth individual",
+        "calculate net worth"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "non-compliance-n",
+      "word": "non-compliance",
+      "phonetic": {
+        "us": "/ˌnɑːn.kəmˈplaɪ.əns/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự không tuân thủ quy định, luật hoặc tiêu chuẩn",
+          "definition_en": "the fact of not obeying a rule or law",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Repeated non-compliance with tax regulations may result in substantial penalties.",
+          "vi": "Việc liên tục không tuân thủ quy định thuế có thể dẫn đến các khoản phạt đáng kể.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "regulatory non-compliance",
+        "non-compliance risk",
+        "non-compliance with tax rules"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "non-compliant-adj",
+      "word": "non-compliant",
+      "phonetic": {
+        "us": "/ˌnɑːn.kəmˈplaɪ.ənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "không tuân thủ; không đáp ứng một quy định hoặc tiêu chuẩn",
+          "definition_en": "not obeying a particular rule or law",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The finance team rejected the non-compliant expense claims.",
+          "vi": "Bộ phận tài chính từ chối các đề nghị thanh toán chi phí không đáp ứng quy định.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "non-compliant filing",
+        "non-compliant product",
+        "remain non-compliant with regulations"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
   ]
 }

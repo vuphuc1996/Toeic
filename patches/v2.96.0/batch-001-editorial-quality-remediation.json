@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "batchId": "toeic-v2.96.0-editorial-quality-remediation-001",
+  "baseDataVersion": "2.96.0",
+  "targetDataVersion": "2.96.0",
+  "idSetSha256": "13f567dd2c07f6f1ebd1aae6ccc5d7adae27a37d2752371826a05556a8b73516",
+  "title": "Guarded P2 editorial quality remediation (word_family invalid POS label & adverb definition phrasing)",
+  "applicationStatus": "applied_guarded",
+  "appliedOn": "2026-12-04",
+  "allowedPaths": [
+    "/word_family/1/pos",
+    "/senses/0/definition_en"
+  ],
+  "operations": [
+    {
+      "id": "temporary-adj",
+      "path": "/word_family/1/pos",
+      "expect": {
+        "old": "n phrase"
+      },
+      "new": "n",
+      "reason": "Normalize invalid POS tag 'n phrase' on word_family[1] ('temporary worker') to standard canonical tag 'n' (WF_INVALID_POS)."
+    },
+    {
+      "id": "considerably-adv",
+      "path": "/senses/0/definition_en",
+      "expect": {
+        "pos": "adv",
+        "verbSense": false,
+        "old": "to a noticeably large degree or extent that warrants attention"
+      },
+      "new": "in a way that is noticeably large in degree or extent",
+      "reason": "Rephrase adverb definition without leading 'to ' infinitive marker (DEF_POS_NONVERB_INFINITIVE) while preserving sense."
+    },
+    {
+      "id": "substantially-adv",
+      "path": "/senses/0/definition_en",
+      "expect": {
+        "pos": "adv",
+        "verbSense": false,
+        "old": "to a great or significant degree, or mostly and in large part"
+      },
+      "new": "in a way that is large in degree or importance; mainly",
+      "reason": "Rephrase adverb definition without leading 'to ' infinitive marker (DEF_POS_NONVERB_INFINITIVE) while preserving sense."
+    },
+    {
+      "id": "sufficiently-adv",
+      "path": "/senses/0/definition_en",
+      "expect": {
+        "pos": "adv",
+        "verbSense": false,
+        "old": "to the degree that is needed or adequate for a particular purpose"
+      },
+      "new": "in a way that is enough or adequate for a particular purpose",
+      "reason": "Rephrase adverb definition without leading 'to ' infinitive marker (DEF_POS_NONVERB_INFINITIVE) while preserving sense."
+    }
+  ]
+}

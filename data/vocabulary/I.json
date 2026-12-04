@@ -2923,6 +2923,231 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "insurer-n",
+      "word": "insurer",
+      "phonetic": {
+        "us": "/ɪnˈʃʊr.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "công ty bảo hiểm; bên bảo hiểm",
+          "definition_en": "a person or company that provides insurance for someone or something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "HEALTHCARE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The insurer requested additional documents before processing the claim.",
+          "vi": "Công ty bảo hiểm yêu cầu bổ sung giấy tờ trước khi xử lý hồ sơ yêu cầu bồi thường.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "health insurer",
+        "commercial insurer",
+        "insurer settlement"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "insured-adj",
+      "word": "insured",
+      "phonetic": {
+        "us": "/ɪnˈʃʊrd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "được bảo hiểm; được bảo vệ theo hợp đồng bảo hiểm",
+          "definition_en": "having insurance that provides financial protection against loss or damage",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The insured vehicle must be inspected before the claim is settled.",
+          "vi": "Phương tiện được bảo hiểm phải được kiểm tra trước khi yêu cầu bồi thường được giải quyết.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "insured person",
+        "insured property",
+        "insured vehicle"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "insurance-policy-n",
+      "word": "insurance policy",
+      "phonetic": {
+        "us": "/ɪnˈʃɔːr.əns ˌpɑː.lə.si/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hợp đồng hoặc đơn bảo hiểm quy định phạm vi bảo vệ và các điều khoản bảo hiểm",
+          "definition_en": "a document that gives details of an agreement between an insurance company and a person or organization",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The insurance policy lists the situations covered by the plan.",
+          "vi": "Hợp đồng bảo hiểm liệt kê những trường hợp được chương trình bảo hiểm bảo vệ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "take out an insurance policy",
+        "renew an insurance policy",
+        "insurance policy coverage"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "interest-bearing-adj",
+      "word": "interest-bearing",
+      "phonetic": {
+        "us": "/ˈɪn.trɪstˌber.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "có sinh lãi; được trả lãi",
+          "definition_en": "earning or paying interest",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The bank offers an interest-bearing account for customers' long-term savings.",
+          "vi": "Ngân hàng cung cấp tài khoản có sinh lãi dành cho khoản tiết kiệm dài hạn của khách hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "interest-bearing account",
+        "interest-bearing deposit",
+        "interest-bearing savings"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "impairment-n",
+      "word": "impairment",
+      "phonetic": {
+        "us": "/ɪmˈper.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự suy giảm giá trị tài sản; tổn thất do giá trị ghi sổ cao hơn giá trị có thể thu hồi",
+          "definition_en": "an accounting situation in which an asset is recorded at more than the amount it could be sold for",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company recognized an impairment loss on equipment that had become obsolete.",
+          "vi": "Công ty ghi nhận khoản lỗ suy giảm giá trị đối với thiết bị đã lỗi thời.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "asset impairment",
+        "impairment loss",
+        "impairment test"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "income-tax-n",
+      "word": "income tax",
+      "phonetic": {
+        "us": "/ˈɪn.kʌm ˌtæks/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thuế thu nhập; khoản thuế đánh trên thu nhập của cá nhân hoặc tổ chức",
+          "definition_en": "a tax that a person or business has to pay on income",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The employer withheld income tax from each employee's monthly salary.",
+          "vi": "Người sử dụng lao động khấu trừ thuế thu nhập từ tiền lương hằng tháng của mỗi nhân viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "income tax return",
+        "income tax rate",
+        "pay income tax"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
   ]
 }

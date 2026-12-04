@@ -620,6 +620,81 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "guarantor-n",
+      "word": "guarantor",
+      "phonetic": {
+        "us": "/ˌɡer.ə nˈtɔːr/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người hoặc tổ chức bảo lãnh khoản vay",
+          "definition_en": "a person or organization that promises to repay a loan if the original borrower cannot pay it back",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The bank requires a guarantor before approving the applicant's loan.",
+          "vi": "Ngân hàng yêu cầu người bảo lãnh trước khi phê duyệt khoản vay của người nộp đơn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "act as a guarantor",
+        "guarantor for a loan",
+        "require a guarantor"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for the finance sense"
+    },
+    {
+      "id": "goodwill-n",
+      "word": "goodwill",
+      "phonetic": {
+        "us": "/ɡʊdˈwɪl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lợi thế thương mại; giá trị vô hình gắn với uy tín, khách hàng hoặc khả năng sinh lợi của doanh nghiệp",
+          "definition_en": "the value of a business's reputation and other intangible advantages, especially in accounting",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The acquisition price included goodwill arising from the target company's strong customer relationships.",
+          "vi": "Giá mua lại bao gồm lợi thế thương mại phát sinh từ mối quan hệ khách hàng vững chắc của công ty mục tiêu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "recognize goodwill",
+        "goodwill impairment",
+        "goodwill valuation"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
   ]
 }

@@ -1,3 +1,11 @@
+## Candidate release v2.96.0 — UI/UX Hardening, IPA-015, Batches 037–040 (+82), Editorial Remediation & Glossary Batch 049 (2026-12-04)
+- **Local verification status:** `validate-data.py`, `validate-learning-content.py`, `sync-version.py --check`, `audit_ipa_backlog_classification.py`, `audit-repository-integrity.py`, `audit-design-tokens.py`, `sync-design-profile.py --check`, full Python unit suite, Node regressions, and headless Chromium Playwright UI/UX regression **PASS** locally on `candidate`. Remote exact-SHA GitHub Actions Validate & Pages deployment for v2.96.0 are **PENDING** remote push and workflow completion.
+- **UI/UX Hardening:** Enforced >=44px touch targets, focus-visible indicators on hidden toggles, color-independent state markers, Learning Focus & Mock header wrapping, `scroll-padding-bottom`, and `@media (forced-colors: active)` in `assets/css/friendly-study.css`; updated `tools/tests/uiux-browser-regression.mjs` and `tools/tests/uiux-accessibility-regression.mjs` with live font-scale card wrapping checks and stabilized resize wait timing. Real physical-device & screen-reader QA (iOS Safari, Android WebView, VoiceOver, TalkBack, NVDA) remain **UNVERIFIED**.
+- **US IPA Re-Audit (IPA-015):** Live-audited all 130 blank `phonetic.us` entries on Cambridge Dictionary (`docs/reports/US_IPA_REVIEW_BATCH_015_v2.96.0.md`); applied `0` changes, keeping all 130 blank across 107 compounds, 5 multi-POS, 4 competing variants, and 14 policy-locked/specialized.
+- **Vocabulary Expansion (Batches 037–040):** Promoted all **82** staged source-verified TOEIC/finance/accounting/taxation words append-only into 20 canonical shards (`1,491 → 1,573`: 61 nouns, 15 adjectives, 4 verbs, 2 adverbs; 82/82 US IPA populated; CEFR B1 +13, B2 +43, C1 +26), fixed `insurer-n` `FD001` collocation (`commercial insurer`), and updated `data/manifest.json` (`totalWords: 1573`, CEFR `A1:61 / A2:246 / B1:408 / B2:646 / C1:212`) + `tools/baseline-ids.json`. Canonical US IPA coverage is **1,443 / 1,573 (91.74%)**.
+- **Editorial Quality & Related Glossary Batch 049:** Applied 4 clean `P2` fixes (`patches/v2.96.0/batch-001-editorial-quality-remediation.json`: `DEF_POS_NONVERB_INFINITIVE: 3 → 0`, `WF_INVALID_POS: 1 → 0`); fixed both short-definition flags (`annually`, `directive`) via `patches-related-terms/v2.96.0/glossary-corrections-049.json`; added **30** Cambridge-verified relation targets in Related Glossary Batch 049 (`571 → 601` entries, `590/804 (73.38%)` exact joins, `0` automated quality flags).
+- **Runtime Sync & Invariants:** Advanced Service Worker `UI_CACHE_REVISION` to `friendly-study-v24`, refreshed all 44 manifest JSON SHA-1 fingerprints. IndexedDB v1, learner data, question/choice IDs, answer keys, scoring, Mock eligibility, reserve exclusions, and protected `main` (`256ca21461e78a7685bed773ddd622a64050e33a`) remain untouched.
+
 ## Candidate release v2.95.99 — Batch 036 + Related Glossary Batch 048 + Vocabulary Batch 037 staging (2026-12-03)
 - **Current exact-SHA verification:** Candidate Validate [run 47090996162](https://github.com/vuphuc1996/Toeic/actions/runs/47090996162) **PASS** on `7907c65d5ebb7d90138c65f420aade6a5c7bb70a` (190/190 workflow steps; 0 skipped); GitHub Pages build/deployment [run 47090994647](https://github.com/vuphuc1996/Toeic/actions/runs/47090994647) **PASS** on the same SHA (build 7/7, report-build-status 3/3, deploy 3/3).
 - Initial v2.95.99 application/data release SHA `a5f933d2f6a70754e4bcbc23e65bd9435bb9426c` remains recorded by Validate [47079014135](https://github.com/vuphuc1996/Toeic/actions/runs/47079014135) and Pages [47079011872](https://github.com/vuphuc1996/Toeic/actions/runs/47079011872).
@@ -337,7 +345,7 @@
 
 # TOEIC Dictionary — Master Status
 
-**Phiên bản mã nguồn đang kiểm kê:** v2.95.99
+**Phiên bản mã nguồn đang kiểm kê:** v2.96.0
 
 ## Previous release detail — v2.95.89
 

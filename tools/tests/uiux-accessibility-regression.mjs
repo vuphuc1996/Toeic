@@ -48,5 +48,11 @@ assert.match(html, /class="skip-link" href="#page-content"/);
 assert.match(html, /id="page-content" tabindex="-1"/);
 assert.match(html, /id="learningFocusDialog"[^>]*tabindex="-1"/);
 assert.match(html, /id="pageTitle" aria-live="polite" aria-atomic="true"/);
+assert.match(friendly, /@media \(forced-colors: active\)/);
+assert.match(friendly, /\.choice-option\.correct-choice::after/);
+assert.match(friendly, /\.choice-option\.wrong-choice::after/);
+assert.match(friendly, /\.reminder-toggle input:focus-visible \+ i/);
+assert.match(friendly, /scroll-padding-bottom:calc\(82px \+ env\(safe-area-inset-bottom\)\)/);
 
-console.log('UI/UX accessibility source regression PASS: modal/focus wiring, Learning Focus trap, safe navigation guard, CSS scale tokens, focus contrast hooks, and skip-link target.');
+console.log('UI/UX accessibility source regression PASS: modal/focus wiring, Learning Focus trap, safe navigation guard, CSS scale tokens, focus contrast hooks, forced-colors/non-color states, and skip-link target.');
+

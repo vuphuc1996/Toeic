@@ -730,6 +730,44 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "hourly-adj",
+      "word": "hourly",
+      "phonetic": {
+        "us": "/ˈaʊr.li/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "theo giờ; được tính hoặc trả theo giờ",
+          "definition_en": "done, charged, or paid for each hour",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Temporary staff receive an hourly rate and submit their timesheets every Friday.",
+          "vi": "Nhân viên thời vụ nhận mức lương theo giờ và nộp bảng chấm công vào mỗi thứ Sáu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "hourly rate",
+        "hourly pay",
+        "hourly wage"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "Cambridge Dictionary level B2; adjective sense selected"
     }
   ]
 }

@@ -1535,6 +1535,82 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "write-off-n",
+      "word": "write-off",
+      "phonetic": {
+        "us": "/ˈraɪtˌɔf/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản xóa sổ; khoản nợ hoặc khoản đầu tư được ghi nhận là tổn thất",
+          "definition_en": "an amount of money that has been lost and is shown as a loss in a company's accounts",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The bank recorded a write-off for the loan that was unlikely to be repaid.",
+          "vi": "Ngân hàng ghi nhận khoản xóa sổ đối với khoản vay khó có khả năng được hoàn trả.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "bad-debt write-off",
+        "record a write-off",
+        "tax write-off"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "withholding-tax-n",
+      "word": "withholding tax",
+      "phonetic": {
+        "us": "/wɪðˈhoʊl.dɪŋ ˌtæks/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thuế khấu lưu; khoản thuế được giữ lại từ thu nhập và nộp trực tiếp cho cơ quan thuế",
+          "definition_en": "money taken from income and paid directly to the government by an employer or financial organization",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The bank deducted withholding tax from the interest paid to overseas investors.",
+          "vi": "Ngân hàng khấu trừ thuế khấu lưu từ khoản lãi trả cho các nhà đầu tư nước ngoài.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "withholding tax rate",
+        "withholding tax deduction",
+        "withholding tax certificate"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
   ]
 }

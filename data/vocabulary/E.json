@@ -3610,6 +3610,44 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "earnings-n",
+      "word": "earnings",
+      "phonetic": {
+        "us": "/ˈɝː.nɪŋz/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thu nhập; khoản tiền kiếm được; lợi nhuận",
+          "definition_en": "money received for work, or the profit made by a company during a particular period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company reported higher earnings despite rising operating costs.",
+          "vi": "Công ty báo cáo lợi nhuận cao hơn dù chi phí vận hành tăng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "annual earnings",
+        "report earnings",
+        "earnings growth"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "Cambridge Dictionary level B2"
     }
   ]
 }

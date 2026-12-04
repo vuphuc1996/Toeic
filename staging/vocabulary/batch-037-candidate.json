@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "batch": "037-candidate",
   "version": "2.96.0-candidate",
-  "status": "candidate-staging-not-runtime",
+  "status": "promoted-to-canonical-v2.96.0",
   "focus": "TOEIC finance, accounting, credit, business administration, retail operations and insurance",
   "count": 10,
   "editorialStatus": "candidate-only-pending-release-integration",
@@ -471,7 +471,7 @@
       ],
       "collocations": [
         "health insurer",
-        "insurance company",
+        "commercial insurer",
         "insurer settlement"
       ],
       "cefr_level": "B2",
@@ -551,5 +551,7 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; not published by Cambridge"
     }
-  ]
+  ],
+  "promotedInVersion": "2.96.0",
+  "canonicalBatchFile": "data/vocabulary/batch-037.json"
 }

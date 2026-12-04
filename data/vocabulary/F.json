@@ -2158,6 +2158,198 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "financially-adv",
+      "word": "financially",
+      "phonetic": {
+        "us": "/faɪˈnæn.ʃə.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "về mặt tài chính; xét theo tình hình tiền bạc",
+          "definition_en": "in a way that relates to money or financial matters",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The project is not financially viable without additional funding.",
+          "vi": "Dự án không khả thi về mặt tài chính nếu không có thêm nguồn vốn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "financially viable",
+        "financially stable",
+        "financially independent"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "financial-adj",
+      "word": "financial",
+      "phonetic": {
+        "us": "/faɪˈnæn.ʃəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thuộc về tài chính; liên quan đến tiền bạc hoặc quản lý vốn",
+          "definition_en": "relating to money or how money is managed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The finance team prepared the financial report for the board.",
+          "vi": "Nhóm tài chính đã chuẩn bị báo cáo tài chính để trình lên hội đồng quản trị.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "financial report",
+        "financial performance",
+        "financial position"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "fiscally-adv",
+      "word": "fiscally",
+      "phonetic": {
+        "us": "/ˈfɪs.kə.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "xét về tài chính hoặc ngân sách, đặc biệt là tài chính công",
+          "definition_en": "in a way that relates to government or business finances",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The board wants a fiscally responsible plan for the next financial year.",
+          "vi": "Hội đồng quản trị muốn có một kế hoạch có trách nhiệm về tài chính cho năm tài chính tiếp theo.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "fiscally responsible",
+        "fiscally sustainable",
+        "fiscally sound"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "financier-n",
+      "word": "financier",
+      "phonetic": {
+        "us": "/fɪˈnæn.si.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhà tài chính; người chuyên cung cấp hoặc quản lý nguồn vốn",
+          "definition_en": "a person or organization that provides or manages large amounts of money for businesses or projects",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The financier agreed to fund the expansion in exchange for a minority stake.",
+          "vi": "Nhà tài chính đồng ý cấp vốn cho kế hoạch mở rộng để đổi lấy một phần cổ phần thiểu số.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "private financier",
+        "project financier",
+        "financier's backing"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "foreclose-v",
+      "word": "foreclose",
+      "phonetic": {
+        "us": "/fɔːrˈkloʊz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tịch thu hoặc thu hồi tài sản thế chấp theo thủ tục pháp lý khi người vay không trả nợ",
+          "definition_en": "to take possession of property from someone who has failed to repay a mortgage",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "foreclose",
+        "vs_es": "forecloses",
+        "v2": "foreclosed",
+        "v3": "foreclosed",
+        "ving": "foreclosing"
+      },
+      "examples": [
+        {
+          "en": "The lender may foreclose on the property if the borrower defaults.",
+          "vi": "Bên cho vay có thể tiến hành tịch thu tài sản thế chấp nếu người vay vỡ nợ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "foreclose on a property",
+        "foreclose a mortgage",
+        "lender forecloses on a home"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
     }
   ]
 }

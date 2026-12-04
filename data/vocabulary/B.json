@@ -2352,6 +2352,309 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "bankruptcy-n",
+      "word": "bankruptcy",
+      "phonetic": {
+        "us": "/ˈbæŋ.krəpt.si/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tình trạng phá sản; sự mất khả năng thanh toán nợ",
+          "definition_en": "a legal or financial state in which a person or business is unable to pay debts",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The retailer filed for bankruptcy after sales fell for three consecutive quarters.",
+          "vi": "Nhà bán lẻ đã nộp đơn phá sản sau khi doanh số giảm trong ba quý liên tiếp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "file for bankruptcy",
+        "declare bankruptcy",
+        "bankruptcy proceedings"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "bondholder-n",
+      "word": "bondholder",
+      "phonetic": {
+        "us": "/ˈbɑːnd.hoʊl.dɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người hoặc tổ chức sở hữu trái phiếu",
+          "definition_en": "a person or organization that owns a bond issued by a company or government",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Each bondholder will receive an interest payment at the end of the quarter.",
+          "vi": "Mỗi chủ sở hữu trái phiếu sẽ nhận khoản thanh toán lãi vào cuối quý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "senior bondholder",
+        "bondholder rights",
+        "bondholder meeting"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "business-plan-n",
+      "word": "business plan",
+      "phonetic": {
+        "us": "/ˈbɪz.nɪs ˌplæn/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "kế hoạch kinh doanh",
+          "definition_en": "a detailed document describing a business's goals and plans for future operations",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The startup revised its business plan before meeting potential investors.",
+          "vi": "Công ty khởi nghiệp đã điều chỉnh kế hoạch kinh doanh trước khi gặp các nhà đầu tư tiềm năng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prepare a business plan",
+        "detailed business plan",
+        "business plan projections"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "bank-statement-n",
+      "word": "bank statement",
+      "phonetic": {
+        "us": "/ˈbæŋk ˌsteɪt.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sao kê ngân hàng; bản ghi các khoản tiền vào và ra khỏi tài khoản ngân hàng",
+          "definition_en": "a record showing money deposited into and withdrawn from a bank account",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please attach the latest bank statement to your loan application.",
+          "vi": "Vui lòng đính kèm sao kê ngân hàng mới nhất vào hồ sơ vay vốn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "monthly bank statement",
+        "bank statement balance",
+        "request a bank statement"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this entry"
+    },
+    {
+      "id": "book-value-n",
+      "word": "book value",
+      "phonetic": {
+        "us": "/ˈbʊk ˌvæl.juː/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giá trị ghi sổ của tài sản hoặc doanh nghiệp",
+          "definition_en": "the value assigned to an asset or company in accounting records, which may differ from its market value",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The accountant compared the asset's book value with its current market price.",
+          "vi": "Kế toán viên so sánh giá trị ghi sổ của tài sản với giá thị trường hiện tại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "net book value",
+        "book value per share",
+        "below book value"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this specialized finance entry"
+    },
+    {
+      "id": "borrower-n",
+      "word": "borrower",
+      "phonetic": {
+        "us": "/ˈbɑːr.oʊ.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người vay; cá nhân hoặc tổ chức vay tiền",
+          "definition_en": "a person or organization that borrows something, especially money from a bank",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The borrower must repay the loan in monthly installments.",
+          "vi": "Người vay phải hoàn trả khoản vay theo các kỳ trả góp hằng tháng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prospective borrower",
+        "corporate borrower",
+        "borrower profile"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this entry"
+    },
+    {
+      "id": "bookkeeper-n",
+      "word": "bookkeeper",
+      "phonetic": {
+        "us": "/ˈbʊkˌkiː.pɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhân viên ghi chép và theo dõi sổ sách kế toán",
+          "definition_en": "a person whose job is to keep records of the money received and spent by a business",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The bookkeeper reconciles the daily cash receipts with the sales records.",
+          "vi": "Nhân viên kế toán đối chiếu các khoản thu tiền mặt hằng ngày với hồ sơ bán hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "experienced bookkeeper",
+        "hire a bookkeeper",
+        "bookkeeper's records"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "bankrupt-adj",
+      "word": "bankrupt",
+      "phonetic": {
+        "us": "/ˈbæŋ.krʌpt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "phá sản; không còn khả năng thanh toán các khoản nợ",
+          "definition_en": "unable to pay what you owe because you do not have enough money",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company went bankrupt after failing to repay its creditors.",
+          "vi": "Công ty phá sản sau khi không thể hoàn trả các khoản nợ cho chủ nợ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "go bankrupt",
+        "declared bankrupt",
+        "bankrupt company"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
     }
   ]
 }

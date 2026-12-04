@@ -5145,6 +5145,126 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "repossession-n",
+      "word": "repossession",
+      "phonetic": {
+        "us": "/ˌriː.pəˈzeʃ.ən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc thu hồi tài sản do người vay không thực hiện nghĩa vụ thanh toán",
+          "definition_en": "the act of taking back property because the buyer has failed to make required payments",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The lender issued a warning before beginning repossession proceedings.",
+          "vi": "Bên cho vay đã gửi cảnh báo trước khi bắt đầu thủ tục thu hồi tài sản.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "repossession proceedings",
+        "repossession notice",
+        "repossession order"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "revalue-v",
+      "word": "revalue",
+      "phonetic": {
+        "us": "/ˌriːˈvæl.ju/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "định giá lại; xác định lại giá trị của tài sản hoặc tiền tệ",
+          "definition_en": "to calculate the value of something again, especially to give it a higher value",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "revalue",
+        "vs_es": "revalues",
+        "v2": "revalued",
+        "v3": "revalued",
+        "ving": "revaluing"
+      },
+      "examples": [
+        {
+          "en": "The auditors asked the company to revalue its property portfolio.",
+          "vi": "Kiểm toán viên yêu cầu công ty định giá lại danh mục bất động sản.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "revalue assets",
+        "revalue a property",
+        "revalue a currency"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "revaluation-n",
+      "word": "revaluation",
+      "phonetic": {
+        "us": "/riːˌvæljuːˈeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự định giá lại; việc tính lại giá trị tài sản hoặc nâng giá trị đồng tiền",
+          "definition_en": "the act of calculating the value of something again, especially to give it a higher value",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The property revaluation increased the reported value of the company's assets.",
+          "vi": "Việc định giá lại bất động sản làm tăng giá trị tài sản được báo cáo của công ty.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "asset revaluation",
+        "revaluation reserve",
+        "revaluation of property"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
   ]
 }

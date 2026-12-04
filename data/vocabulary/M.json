@@ -1950,6 +1950,82 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "mortgagor-n",
+      "word": "mortgagor",
+      "phonetic": {
+        "us": "/ˈmɔːr.ɡɪ.dʒɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bên thế chấp; người vay thế chấp tài sản để bảo đảm khoản vay",
+          "definition_en": "a person who borrows money and gives property as security for the loan",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The mortgagor must keep the property insured throughout the loan term.",
+          "vi": "Bên thế chấp phải duy trì bảo hiểm cho tài sản trong suốt thời hạn vay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "mortgagor's obligations",
+        "mortgagor's property",
+        "mortgagor's equity"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "misstatement-n",
+      "word": "misstatement",
+      "phonetic": {
+        "us": "/ˌmɪsˈsteɪt.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự trình bày sai; thông tin sai lệch trong báo cáo hoặc hồ sơ",
+          "definition_en": "a statement of facts that is false or not accurate",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The auditor identified a material misstatement in the annual financial statements.",
+          "vi": "Kiểm toán viên phát hiện một sai sót trọng yếu trong báo cáo tài chính năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "material misstatement",
+        "correct a misstatement",
+        "misstatement of financial results"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
   ]
 }

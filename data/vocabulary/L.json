@@ -1625,6 +1625,43 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "lender-n",
+      "word": "lender",
+      "phonetic": {
+        "us": "/ˈlen.dɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bên cho vay; cá nhân hoặc tổ chức cho vay tiền",
+          "definition_en": "a person or organization that lends money, especially a financial institution",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The lender reviewed the borrower's income before approving the loan.",
+          "vi": "Bên cho vay đã xem xét thu nhập của người vay trước khi phê duyệt khoản vay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "commercial lender",
+        "mortgage lender",
+        "major lender"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; Cambridge's Intermediate descriptor is not an explicit CEFR assignment"
     }
   ]
 }

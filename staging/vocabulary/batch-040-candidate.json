@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "batch": "040-candidate",
   "version": "2.96.0-candidate",
-  "status": "candidate-staging-not-runtime",
+  "status": "promoted-to-canonical-v2.96.0",
   "focus": "TOEIC corporate accounting, financial reporting, banking controls, tax administration and currency valuation",
   "count": 30,
   "editorialStatus": "candidate-only-pending-editorial-review-and-release-integration",
@@ -1599,5 +1599,7 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
-  ]
+  ],
+  "promotedInVersion": "2.96.0",
+  "canonicalBatchFile": "data/vocabulary/batch-040.json"
 }

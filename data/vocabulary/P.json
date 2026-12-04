@@ -4770,6 +4770,155 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "prepayment-n",
+      "word": "prepayment",
+      "phonetic": {
+        "us": "/ˌpriːˈpeɪ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc thanh toán trước hạn; khoản tiền trả trước hoặc trả nợ trước hạn",
+          "definition_en": "the act or amount of paying a debt before it is due",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The contract allows prepayment of the loan without an additional fee.",
+          "vi": "Hợp đồng cho phép thanh toán khoản vay trước hạn mà không phải trả thêm phí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prepayment penalty",
+        "loan prepayment",
+        "prepayment of a loan"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for the finance sense"
+    },
+    {
+      "id": "pensioner-n",
+      "word": "pensioner",
+      "phonetic": {
+        "us": "/ˈpen.ʃən.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người hưởng lương hưu hoặc trợ cấp hưu trí",
+          "definition_en": "a person who receives a pension, especially after retiring from work",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The pensioner received a statement outlining the annual benefit.",
+          "vi": "Người hưởng lương hưu nhận được bản sao kê nêu rõ quyền lợi hằng năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "retired pensioner",
+        "pensioner benefits",
+        "pensioner discount"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "policyholder-n",
+      "word": "policyholder",
+      "phonetic": {
+        "us": "/ˈpɑː.lə.siˌhoʊl.dɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người đứng tên hoặc sở hữu hợp đồng bảo hiểm",
+          "definition_en": "a person or group that owns an insurance policy",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The policyholder must notify the insurer of any change in address.",
+          "vi": "Chủ hợp đồng bảo hiểm phải thông báo cho công ty bảo hiểm khi thay đổi địa chỉ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "policyholder information",
+        "policyholder benefits",
+        "policyholder premium"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "pretax-adj",
+      "word": "pretax",
+      "phonetic": {
+        "us": "/ˌpriˈtæks/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "trước thuế; được tính hoặc xác định trước khi khấu trừ thuế",
+          "definition_en": "before tax is paid",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company reported pretax earnings of $8 million for the quarter.",
+          "vi": "Công ty báo cáo lợi nhuận trước thuế đạt 8 triệu đô la trong quý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "pretax income",
+        "pretax earnings",
+        "pretax profit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
   ]
 }

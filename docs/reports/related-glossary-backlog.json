@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "glossaryCount": 571,
-  "uniqueUnglossedTerms": 244,
-  "uncoveredReferenceCount": 245,
+  "glossaryCount": 601,
+  "uniqueUnglossedTerms": 214,
+  "uncoveredReferenceCount": 215,
   "terms": [
     {
       "term": "disorganize",
@@ -16,16 +16,6 @@
       ]
     },
     {
-      "term": "conformity",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "compliance"
-      ]
-    },
-    {
       "term": "consideration",
       "references": 1,
       "synonymReferences": 1,
@@ -33,56 +23,6 @@
       "sourceHeadwordCount": 1,
       "sourceHeadwords": [
         "consider"
-      ]
-    },
-    {
-      "term": "consistent",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "regular"
-      ]
-    },
-    {
-      "term": "consolidation",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "merger"
-      ]
-    },
-    {
-      "term": "contain",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "include"
-      ]
-    },
-    {
-      "term": "continuity",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "retention"
-      ]
-    },
-    {
-      "term": "customs duty",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "tariff"
       ]
     },
     {
@@ -106,16 +46,6 @@
       ]
     },
     {
-      "term": "destruction",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "demolition"
-      ]
-    },
-    {
       "term": "details",
       "references": 1,
       "synonymReferences": 1,
@@ -123,16 +53,6 @@
       "sourceHeadwordCount": 1,
       "sourceHeadwords": [
         "information"
-      ]
-    },
-    {
-      "term": "discussion",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "negotiation"
       ]
     },
     {
@@ -156,36 +76,6 @@
       ]
     },
     {
-      "term": "endure",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "withstand"
-      ]
-    },
-    {
-      "term": "engineer",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "technician"
-      ]
-    },
-    {
-      "term": "entry-level",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "junior"
-      ]
-    },
-    {
       "term": "example",
       "references": 1,
       "synonymReferences": 1,
@@ -206,26 +96,6 @@
       ]
     },
     {
-      "term": "existing",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "current"
-      ]
-    },
-    {
-      "term": "expand",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "extend"
-      ]
-    },
-    {
       "term": "expected",
       "references": 1,
       "synonymReferences": 1,
@@ -236,16 +106,6 @@
       ]
     },
     {
-      "term": "experienced",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "senior"
-      ]
-    },
-    {
       "term": "external",
       "references": 1,
       "synonymReferences": 1,
@@ -253,16 +113,6 @@
       "sourceHeadwordCount": 1,
       "sourceHeadwords": [
         "offsite"
-      ]
-    },
-    {
-      "term": "fault",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "error"
       ]
     },
     {
@@ -316,26 +166,6 @@
       ]
     },
     {
-      "term": "find",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "locate"
-      ]
-    },
-    {
-      "term": "finish",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "complete"
-      ]
-    },
-    {
       "term": "fit",
       "references": 1,
       "synonymReferences": 1,
@@ -366,16 +196,6 @@
       ]
     },
     {
-      "term": "framework",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "infrastructure"
-      ]
-    },
-    {
       "term": "free",
       "references": 1,
       "synonymReferences": 1,
@@ -396,46 +216,6 @@
       ]
     },
     {
-      "term": "group",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "team"
-      ]
-    },
-    {
-      "term": "grow",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "develop"
-      ]
-    },
-    {
-      "term": "growth",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "increase"
-      ]
-    },
-    {
-      "term": "handy",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "convenient"
-      ]
-    },
-    {
       "term": "help",
       "references": 1,
       "synonymReferences": 1,
@@ -443,36 +223,6 @@
       "sourceHeadwordCount": 1,
       "sourceHeadwords": [
         "support"
-      ]
-    },
-    {
-      "term": "high-ranking",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "senior"
-      ]
-    },
-    {
-      "term": "hinder",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "hamper"
-      ]
-    },
-    {
-      "term": "hold-up",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "delay"
       ]
     },
     {
@@ -486,16 +236,6 @@
       ]
     },
     {
-      "term": "improvement",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "progress"
-      ]
-    },
-    {
       "term": "in agreement",
       "references": 1,
       "synonymReferences": 1,
@@ -503,16 +243,6 @@
       "sourceHeadwordCount": 1,
       "sourceHeadwords": [
         "unanimous"
-      ]
-    },
-    {
-      "term": "initial",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "preliminary"
       ]
     },
     {
@@ -526,16 +256,6 @@
       ]
     },
     {
-      "term": "inspire",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "motivate"
-      ]
-    },
-    {
       "term": "intellectual property right",
       "references": 1,
       "synonymReferences": 1,
@@ -543,16 +263,6 @@
       "sourceHeadwordCount": 1,
       "sourceHeadwords": [
         "patent"
-      ]
-    },
-    {
-      "term": "intensify",
-      "references": 1,
-      "synonymReferences": 1,
-      "antonymReferences": 0,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "escalate"
       ]
     },
     {
@@ -1783,16 +1493,6 @@
       "sourceHeadwordCount": 1,
       "sourceHeadwords": [
         "waste"
-      ]
-    },
-    {
-      "term": "debit",
-      "references": 1,
-      "synonymReferences": 0,
-      "antonymReferences": 1,
-      "sourceHeadwordCount": 1,
-      "sourceHeadwords": [
-        "credit"
       ]
     },
     {

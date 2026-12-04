@@ -2019,6 +2019,124 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "overpayment-n",
+      "word": "overpayment",
+      "phonetic": {
+        "us": "/ˌoʊ.vɚˈpeɪ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản thanh toán thừa; số tiền đã trả cao hơn mức phải trả",
+          "definition_en": "the action of paying too much or an amount that is too much",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The customer requested a refund after noticing an overpayment on the invoice.",
+          "vi": "Khách hàng yêu cầu hoàn tiền sau khi nhận thấy hóa đơn có khoản thanh toán thừa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "tax overpayment",
+        "salary overpayment",
+        "refund an overpayment"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "overdraw-v",
+      "word": "overdraw",
+      "phonetic": {
+        "us": "/ˌoʊ.vɚˈdrɑː/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "rút vượt số dư; rút khỏi tài khoản nhiều tiền hơn số tiền hiện có",
+          "definition_en": "to take more money out of a bank account than the account contains",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "overdraw",
+        "vs_es": "overdraws",
+        "v2": "overdrew",
+        "v3": "overdrawn",
+        "ving": "overdrawing"
+      },
+      "examples": [
+        {
+          "en": "Customers may incur a fee if they overdraw their current accounts.",
+          "vi": "Khách hàng có thể bị tính phí nếu rút vượt số dư tài khoản thanh toán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "overdraw an account",
+        "overdraw by $50",
+        "overdraw a current account"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "overdrawn-adj",
+      "word": "overdrawn",
+      "phonetic": {
+        "us": "/ˌoʊ.vɚˈdrɑːn/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "bị thấu chi; tài khoản đã bị rút vượt quá số dư hiện có",
+          "definition_en": "having taken more money out of a bank account than the account contained",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The account became overdrawn after several automatic payments were processed.",
+          "vi": "Tài khoản bị thấu chi sau khi một số khoản thanh toán tự động được xử lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "overdrawn account",
+        "overdrawn by $100",
+        "become overdrawn"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "Cambridge C1 (official)"
     }
   ]
 }

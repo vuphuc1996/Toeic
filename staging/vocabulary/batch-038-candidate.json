@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "batch": "038-candidate",
   "version": "2.96.0-candidate",
-  "status": "candidate-staging-not-runtime",
+  "status": "promoted-to-canonical-v2.96.0",
   "focus": "TOEIC banking, lending, card transactions and payment administration",
   "count": 10,
   "editorialStatus": "candidate-only-pending-editorial-review-and-release-integration",
@@ -549,5 +549,7 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for the finance sense"
     }
-  ]
+  ],
+  "promotedInVersion": "2.96.0",
+  "canonicalBatchFile": "data/vocabulary/batch-038.json"
 }

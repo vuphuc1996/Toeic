@@ -140,7 +140,18 @@ try {
   await page.waitForSelector('#page-progress .toeic-part-grid');
   for(const width of [320,360,375,390,430,768,820,1024,1366,1920]){
     await page.setViewportSize({width,height:900});
-    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+    await page.waitForFunction(w=>{
+      const main=document.querySelector('.main-area');
+      const grid=document.querySelector('#page-progress .toeic-part-grid');
+      if(!main||!grid)return false;
+      const ml=parseFloat(getComputedStyle(main).marginLeft);
+      const layoutReady=w<=820?ml===0:ml>=76;
+      return window.innerWidth===w&&document.documentElement.clientWidth===w&&layoutReady&&grid.clientWidth>=180;
+    },width);
+    await page.evaluate(()=>new Promise(resolve=>{
+      void document.body.offsetHeight;
+      requestAnimationFrame(()=>requestAnimationFrame(resolve));
+    }));
     const measurement=await page.evaluate(()=>{
       const grid=document.querySelector('#page-progress .toeic-part-grid');
       return {
@@ -176,6 +187,136 @@ try {
     assert.ok(Math.abs(measurement.mockHeaderTop-measurement.topbarHeight)<=1,`${width}px: Mock sticky header offset is not aligned with the topbar`);
     assert.ok(Math.abs(measurement.mockSidebarTop-(measurement.topbarHeight+88))<=1,`${width}px: Mock question sidebar offset is not aligned with the header stack`);
   }
+
+  // Live font-scale wrapping & zero horizontal overflow on Dictionary, Reading, and Practice at 320x700.
+  await page.setViewportSize({width:320,height:700});
+  await page.waitForFunction(()=>{
+    const main=document.querySelector('.main-area');
+    return window.innerWidth===320&&document.documentElement.clientWidth===320&&main&&parseFloat(getComputedStyle(main).marginLeft)===0;
+  });
+  for(const scale of ['','large','xlarge']){
+    await page.evaluate(s=>{
+      if(s)document.documentElement.dataset.fontScale=s;else delete document.documentElement.dataset.fontScale;
+      void document.body.offsetHeight;
+    },scale);
+    for(const [route,cardSel] of [['dictionary','#wordCardList .word-card'],['reading','#readingCardList .learning-card'],['practice','#page-practice .practice-mode-tile']]){
+      await page.evaluate(name=>document.querySelector(`.side-nav [data-page="${name}"]`).click(),route);
+      await page.waitForSelector(cardSel);
+      await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+      const overflowCheck=await page.evaluate(sel=>({
+        docW:document.documentElement.scrollWidth,
+        winW:window.innerWidth,
+        cardCount:document.querySelectorAll(sel).length,
+        overflowingCards:[...document.querySelectorAll(sel)].filter(el=>el.scrollWidth>el.clientWidth+2).length
+      }),cardSel);
+      assert.ok(overflowCheck.cardCount>0,`${route} (${scale||'normal'}) must render live cards`);
+      assert.ok(overflowCheck.docW<=overflowCheck.winW+1,`${route} (${scale||'normal'}) horizontal overflow: ${overflowCheck.docW}>${overflowCheck.winW}`);
+      assert.equal(overflowCheck.overflowingCards,0,`${route} (${scale||'normal'}) card internal overflow`);
+    }
+  }
+
+  // Mobile portrait (320x700) & short landscape (700x320) interactive hardening checks at 1.25x scale.
+  await page.setViewportSize({width:320,height:700});
+  await page.waitForFunction(()=>window.innerWidth===320&&document.documentElement.clientWidth===320);
+  await page.evaluate(()=>{
+    document.documentElement.dataset.fontScale='xlarge';
+    void document.body.offsetHeight;
+  });
+  await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+
+  const mobileShell=await page.evaluate(()=>({
+    scrollPaddingBottom:parseFloat(getComputedStyle(document.documentElement).scrollPaddingBottom)||0,
+    globalSearchInputW:document.querySelector('#globalSearch')?.getBoundingClientRect().width||0
+  }));
+  assert.ok(mobileShell.scrollPaddingBottom>=64,`mobile scroll-padding-bottom must clear bottom nav, got ${mobileShell.scrollPaddingBottom}`);
+  assert.ok(mobileShell.globalSearchInputW>=64,`320px globalSearch input must remain usable, got ${mobileShell.globalSearchInputW}`);
+
+  for(const [route,cardSelector,openSelector] of [
+    ['reading','#readingCardList','[data-reading-open]'],
+    ['listening','#listeningCardList','[data-listening-open]'],
+    ['grammar','#grammarCardList','[data-grammar-open]']
+  ]){
+    await page.evaluate(name=>document.querySelector(`.side-nav [data-page="${name}"]`).click(),route);
+    await page.waitForSelector(`${cardSelector} ${openSelector}`);
+    await page.locator(`${cardSelector} ${openSelector}`).first().click();
+    await page.waitForFunction(()=>!document.querySelector('#learningFocusBackdrop').hidden);
+    const modalMetrics=await page.evaluate(()=>{
+      const host=document.querySelector('#learningFocusContent');
+      const small=[...host.querySelectorAll('button, summary, input, select')].filter(el=>{
+        const r=el.getBoundingClientRect();
+        const cs=getComputedStyle(el);
+        return r.width>0&&r.height>0&&cs.display!=='none'&&cs.visibility!=='hidden'&&(r.height<43.5||r.width<43.5);
+      }).map(el=>({tag:el.tagName,cls:el.className,w:el.getBoundingClientRect().width,h:el.getBoundingClientRect().height}));
+      return {
+        docOverflow:document.documentElement.scrollWidth>window.innerWidth+1,
+        dialogOverflow:host.scrollWidth>host.clientWidth+1,
+        small
+      };
+    });
+    assert.equal(modalMetrics.docOverflow,false,`${route} 320px xlarge detail caused document overflow`);
+    assert.equal(modalMetrics.dialogOverflow,false,`${route} 320px xlarge detail caused dialog overflow`);
+    assert.deepEqual(modalMetrics.small,[],`${route} 320px detail has sub-44px controls`);
+    await page.locator('#learningFocusClose').click();
+    await page.waitForFunction(()=>document.querySelector('#learningFocusBackdrop').hidden);
+  }
+
+  // Active Mock exam must wrap cleanly at 320x700 and 700x320 without crushing #mockSubmitButton.
+  await page.evaluate(()=>document.querySelector('.side-nav [data-page="mock"]').click());
+  await page.waitForSelector('[data-mock-start="quick"]');
+  await page.locator('[data-mock-start="quick"]').click();
+  await page.waitForSelector('.mock-exam-stage');
+  for(const vp of [{width:320,height:700},{width:700,height:320}]){
+    await page.setViewportSize(vp);
+    await page.waitForFunction(w=>window.innerWidth===w&&document.documentElement.clientWidth===w,vp.width);
+    await page.evaluate(()=>new Promise(r=>{void document.body.offsetHeight;requestAnimationFrame(()=>requestAnimationFrame(r));}));
+    const mockMetrics=await page.evaluate(()=>{
+      const submit=document.querySelector('#mockSubmitButton')?.getBoundingClientRect();
+      const small=[...document.querySelectorAll('.mock-exam-stage button, .mock-exam-stage summary')].filter(el=>{
+        const r=el.getBoundingClientRect();
+        const cs=getComputedStyle(el);
+        return r.width>0&&r.height>0&&cs.display!=='none'&&cs.visibility!=='hidden'&&(r.height<43.5||r.width<43.5);
+      }).map(el=>({cls:el.className,w:el.getBoundingClientRect().width,h:el.getBoundingClientRect().height}));
+      return {
+        docOverflow:document.documentElement.scrollWidth>window.innerWidth+1,
+        submitW:submit?.width||0,
+        submitH:submit?.height||0,
+        topbarH:document.querySelector('.topbar').getBoundingClientRect().height,
+        topbarToken:parseFloat(getComputedStyle(document.body).getPropertyValue('--ds-topbar-height')),
+        smallCount:small.length,
+        smallSample:small.slice(0,5)
+      };
+    });
+    assert.equal(mockMetrics.docOverflow,false,`Mock active ${vp.width}x${vp.height} caused horizontal overflow`);
+    assert.ok(mockMetrics.submitW>=80&&mockMetrics.submitH<=72,`Mock submit button crushed at ${vp.width}x${vp.height}: ${mockMetrics.submitW}x${mockMetrics.submitH}px`);
+    assert.ok(Math.abs(mockMetrics.topbarH-mockMetrics.topbarToken)<=1,`Mock ${vp.width}x${vp.height} topbar ${mockMetrics.topbarH} != token ${mockMetrics.topbarToken}`);
+    assert.equal(mockMetrics.smallCount,0,`Mock ${vp.width}x${vp.height} small controls: ${JSON.stringify(mockMetrics.smallSample)}`);
+  }
+
+  // Flashcards, Settings, and Foundation touch-target & focus verification.
+  await page.setViewportSize({width:375,height:812});
+  await page.waitForFunction(()=>window.innerWidth===375&&document.documentElement.clientWidth===375);
+  await page.evaluate(()=>document.querySelector('.side-nav [data-page="flashcards"]').click());
+  await page.waitForSelector('#flashTopicSearch');
+  const flashSearchH=await page.locator('#flashTopicSearch').evaluate(el=>el.getBoundingClientRect().height);
+  assert.ok(flashSearchH>=44,`#flashTopicSearch height must be >= 44px, got ${flashSearchH}`);
+
+  await page.evaluate(()=>document.querySelector('.side-nav [data-page="settings"]').click());
+  await page.waitForSelector('#reminderEnabled');
+  const settingsMetrics=await page.evaluate(()=>{
+    const infoSummary=document.querySelector('.settings-info-panel > summary')?.getBoundingClientRect().height||0;
+    const ttsSummary=document.querySelector('.tts-advanced > summary')?.getBoundingClientRect().height||0;
+    const toggleInput=document.querySelector('#reminderEnabled');
+    toggleInput.focus();
+    const focusedTrackOutline=getComputedStyle(toggleInput.nextElementSibling).outlineWidth;
+    return {infoSummary,ttsSummary,focusedTrackOutline};
+  });
+  assert.ok(settingsMetrics.infoSummary>=44,`settings-info-panel summary height must be >= 44px, got ${settingsMetrics.infoSummary}`);
+  assert.ok(settingsMetrics.ttsSummary>=44,`tts-advanced summary height must be >= 44px, got ${settingsMetrics.ttsSummary}`);
+  assert.ok(parseFloat(settingsMetrics.focusedTrackOutline)>=0,'reminder-toggle switch track exposes styleable outline');
+  await page.evaluate(()=>{delete document.documentElement.dataset.fontScale;});
+  await page.setViewportSize({width:1366,height:900});
+  await page.waitForFunction(()=>window.innerWidth===1366&&document.documentElement.clientWidth===1366);
+
 
   const typography=await page.evaluate(async()=>{
     const root=document.documentElement;

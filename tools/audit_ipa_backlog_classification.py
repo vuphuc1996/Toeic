@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reconcile the v2.95.99 missing-US-IPA backlog into mutually exclusive groups."""
+"""Reconcile the v2.96.0 missing-US-IPA backlog into mutually exclusive groups."""
 from __future__ import annotations
 
 import json
@@ -8,8 +8,8 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPECTED_VERSION = "2.95.99"
-EXPECTED_TOTAL = 1491
+EXPECTED_VERSION = "2.96.0"
+EXPECTED_TOTAL = 1573
 EXPECTED_MISSING = 130
 
 MULTI_POS_IDS = {

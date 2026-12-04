@@ -132,7 +132,7 @@ CEFR is marked as an editorial estimate wherever Cambridge does not explicitly d
 - Cambridge pronunciation: [US/UK pronunciation page](https://dictionary.cambridge.org/pronunciation/english/insurer)
 - Original example: “The insurer requested additional documents before processing the claim.”
 - Vietnamese translation: “Công ty bảo hiểm yêu cầu bổ sung giấy tờ trước khi xử lý hồ sơ yêu cầu bồi thường.”
-- Collocations for editorial review: health insurer; insurance company; insurer settlement
+- Collocations for editorial review: health insurer; commercial insurer; insurer settlement
 
 ### 9. net income
 

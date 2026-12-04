@@ -308,7 +308,7 @@
         },
         {
           "word": "temporary worker",
-          "pos": "n phrase",
+          "pos": "n",
           "meaning_vi": "lao động thời vụ"
         }
       ],
@@ -2136,6 +2136,460 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "taxpayer-n",
+      "word": "taxpayer",
+      "phonetic": {
+        "us": "/ˈtæksˌpeɪ.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người nộp thuế",
+          "definition_en": "a person or organization that pays tax",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The taxpayer submitted the required documents before the filing deadline.",
+          "vi": "Người nộp thuế đã nộp các giấy tờ cần thiết trước hạn chót khai thuế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "individual taxpayer",
+        "taxpayer identification number",
+        "taxpayer's income"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "taxation-n",
+      "word": "taxation",
+      "phonetic": {
+        "us": "/tækˈseɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc đánh thuế; hệ thống và chính sách thu thuế",
+          "definition_en": "the system or process of collecting money from people and businesses by the government",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The new taxation rules will affect the company's operating costs.",
+          "vi": "Các quy định thuế mới sẽ ảnh hưởng đến chi phí hoạt động của công ty.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "taxation policy",
+        "taxation system",
+        "taxation authorities"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "trustee-n",
+      "word": "trustee",
+      "phonetic": {
+        "us": "/ˌtrʌsˈtiː/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người được ủy thác quản lý tài sản hoặc thực hiện trách nhiệm thay mặt người khác",
+          "definition_en": "a person or organization that is legally responsible for managing money or property for another person",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The trustee distributed the annual report to all beneficiaries.",
+          "vi": "Người được ủy thác đã gửi báo cáo thường niên cho tất cả những người thụ hưởng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "appointed trustee",
+        "trustee's duties",
+        "trustee account"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "tax-credit-n",
+      "word": "tax credit",
+      "phonetic": {
+        "us": "/ˈtæks ˌkred.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản khấu trừ trực tiếp vào số thuế phải nộp",
+          "definition_en": "an amount of money that can be taken off the tax that a person or business has to pay",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company claimed a tax credit for eligible employee training costs.",
+          "vi": "Công ty yêu cầu hưởng khoản tín thuế cho các chi phí đào tạo nhân viên đủ điều kiện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "claim a tax credit",
+        "eligible tax credit",
+        "refundable tax credit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "tax-avoidance-n",
+      "word": "tax avoidance",
+      "phonetic": {
+        "us": "/ˈtæks əˌvɔɪ.dəns/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc tránh thuế bằng các phương pháp hợp pháp nhằm giảm số thuế phải nộp",
+          "definition_en": "the reduction, by legal methods, of the amount of tax that a person or company pays",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The report examined how multinational firms use legal tax avoidance measures.",
+          "vi": "Báo cáo xem xét cách các tập đoàn đa quốc gia sử dụng những biện pháp tránh thuế hợp pháp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "tax avoidance scheme",
+        "legal tax avoidance",
+        "prevent tax avoidance"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "tax-evasion-n",
+      "word": "tax evasion",
+      "phonetic": {
+        "us": "/ˈtæks ɪˌveɪ.ʒən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành vi trốn thuế bằng các phương pháp bất hợp pháp",
+          "definition_en": "illegal methods used by people or companies to reduce the tax they pay",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company faced an investigation after executives were accused of tax evasion.",
+          "vi": "Công ty bị điều tra sau khi các giám đốc bị cáo buộc trốn thuế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "tax evasion scheme",
+        "combat tax evasion",
+        "charges of tax evasion"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "tax-exempt-adj",
+      "word": "tax-exempt",
+      "phonetic": {
+        "us": "/ˌtæks.ɪɡˈzempt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "được miễn thuế; không phải chịu một loại thuế nhất định",
+          "definition_en": "used to describe income, a product, service, or financial arrangement on which no tax has to be paid",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Certain municipal bonds are tax-exempt under federal rules.",
+          "vi": "Một số trái phiếu đô thị được miễn thuế theo quy định liên bang.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "tax-exempt income",
+        "tax-exempt bond",
+        "tax-exempt organization"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "taxable-adj",
+      "word": "taxable",
+      "phonetic": {
+        "us": "/ˈtæk.sə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "chịu thuế; thuộc đối tượng phải tính thuế",
+          "definition_en": "subject to tax",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The accountant separated taxable income from exempt income before preparing the return.",
+          "vi": "Kế toán viên tách thu nhập chịu thuế khỏi thu nhập được miễn thuế trước khi lập tờ khai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "taxable income",
+        "taxable benefit",
+        "taxable transaction"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "tax-haven-n",
+      "word": "tax haven",
+      "phonetic": {
+        "us": "/ˈtæks ˌheɪ.vən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thiên đường thuế; nơi có mức thuế thấp để thu hút cá nhân hoặc doanh nghiệp",
+          "definition_en": "a place where people live or invest money so that they pay less tax than in other countries",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The investigation traced several offshore accounts to a well-known tax haven.",
+          "vi": "Cuộc điều tra lần theo một số tài khoản ở nước ngoài đến một thiên đường thuế nổi tiếng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "offshore tax haven",
+        "tax haven jurisdiction",
+        "move funds to a tax haven"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "tax-return-n",
+      "word": "tax return",
+      "phonetic": {
+        "us": "/ˈtæks rɪˌtɝːn/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tờ khai thuế; tài liệu kê khai thu nhập để xác định số thuế phải nộp",
+          "definition_en": "a document in which income is reported so that the amount of tax can be calculated",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All contractors must file a tax return by the annual deadline.",
+          "vi": "Tất cả nhà thầu phải nộp tờ khai thuế trước hạn hằng năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "file a tax return",
+        "complete a tax return",
+        "corporate tax return"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "tax-relief-n",
+      "word": "tax relief",
+      "phonetic": {
+        "us": "/ˈtæks rɪˌliːf/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản giảm thuế; cơ chế cho phép giảm số thuế phải nộp",
+          "definition_en": "a reduction in the amount of tax that has to be paid",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Small businesses may claim tax relief on eligible research expenses.",
+          "vi": "Doanh nghiệp nhỏ có thể yêu cầu giảm thuế đối với các chi phí nghiên cứu đủ điều kiện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "claim tax relief",
+        "tax relief on donations",
+        "eligible for tax relief"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "tax-base-n",
+      "word": "tax base",
+      "phonetic": {
+        "us": "/ˈtæks ˌbeɪs/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "cơ sở tính thuế; tổng giá trị thu nhập, tài sản hoặc khoản mục chịu thuế",
+          "definition_en": "the total value of income, property, and other items on which tax is charged",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The government proposed incentives to broaden the tax base.",
+          "vi": "Chính phủ đề xuất các ưu đãi nhằm mở rộng cơ sở tính thuế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "broaden the tax base",
+        "erode the tax base",
+        "property tax base"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
   ]
 }

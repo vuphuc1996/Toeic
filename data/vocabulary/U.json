@@ -1019,6 +1019,119 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "uninsured-adj",
+      "word": "uninsured",
+      "phonetic": {
+        "us": "/ˌʌn.ɪnˈʃʊrd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "không được bảo hiểm; không có hợp đồng bảo hiểm bảo vệ",
+          "definition_en": "not protected by an insurance policy",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The uninsured equipment was not covered after the incident.",
+          "vi": "Thiết bị không được bảo hiểm không được bồi thường sau sự cố.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "uninsured motorist",
+        "uninsured loss",
+        "uninsured property"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "underpayment-n",
+      "word": "underpayment",
+      "phonetic": {
+        "us": "/ˌʌn.dɚˈpeɪ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc thanh toán thiếu; khoản tiền đã trả thấp hơn số tiền phải trả",
+          "definition_en": "the act of paying less than is required or less than was originally agreed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The payroll audit uncovered an underpayment affecting several employees.",
+          "vi": "Cuộc kiểm toán tiền lương phát hiện khoản thanh toán thiếu ảnh hưởng đến một số nhân viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "underpayment of wages",
+        "tax underpayment",
+        "underpayment penalty"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "underfunded-adj",
+      "word": "underfunded",
+      "phonetic": {
+        "us": "/ˌʌn.dɚˈfʌn.dɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thiếu vốn; không được cấp đủ nguồn tài chính để hoạt động hiệu quả",
+          "definition_en": "receiving less money than is needed to continue or work effectively",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The review found that the pension scheme was seriously underfunded.",
+          "vi": "Cuộc rà soát phát hiện quỹ hưu trí bị thiếu hụt nguồn tài trợ nghiêm trọng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "underfunded pension plan",
+        "underfunded program",
+        "remain underfunded"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
   ]
 }

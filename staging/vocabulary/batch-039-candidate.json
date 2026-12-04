@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "batch": "039-candidate",
   "version": "2.96.0-candidate",
-  "status": "candidate-staging-not-runtime",
+  "status": "promoted-to-canonical-v2.96.0",
   "focus": "TOEIC accounting, credit risk, lending, insurance, pensions and tax administration",
   "count": 32,
   "editorialStatus": "candidate-only-pending-editorial-review-and-release-integration",
@@ -1689,5 +1689,7 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; not published by Cambridge"
     }
-  ]
+  ],
+  "promotedInVersion": "2.96.0",
+  "canonicalBatchFile": "data/vocabulary/batch-039.json"
 }
