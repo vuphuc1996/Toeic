@@ -168,13 +168,13 @@ try {
     const probe=document.createElement('div');
     probe.id='uiux-style-probe';
     probe.innerHTML='<section class="settings-panel"><div class="panel-header"><h3>Panel title</h3></div></section><div class="mock-question-line"><h4>Question text</h4></div><button class="mock-choice-button">Answer option</button><div class="mock-reading-passage"><pre>Reading passage content</pre></div><button class="practice-mode-tile"><strong>Practice title</strong><small>Practice description</small></button>';
-    document.body.append(probe);
+    document.querySelector('#page-content').append(probe);
     const read=()=>{
       const size=selector=>parseFloat(getComputedStyle(probe.querySelector(selector)).fontSize);
       const rootStyle=getComputedStyle(root);
       return {
         scale:rootStyle.getPropertyValue('--ds-scale').trim(),
-        passageToken:rootStyle.getPropertyValue('--ds-font-passage').trim(),
+        passageToken:rootStyle.getPropertyValue('--ds-font-passage-ui').trim(),
         panel:size('.panel-header h3'),
         question:size('.mock-question-line h4'),
         answer:size('.mock-choice-button'),

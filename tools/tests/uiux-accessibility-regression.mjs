@@ -38,8 +38,10 @@ for (const selector of ['.toeic-part-card:focus-visible','.alphabet-chip:focus-v
   assert.match(rule, /var\(--ds-color-focus\)/, `focus rule must use the shared focus token: ${selector}`);
 }
 assert.match(friendly, /\.mock-question-line h4,[\s\S]*?font-size:calc\(18px \* var\(--ds-scale,1\)\) !important/);
-assert.match(design, /--ds-font-passage:\s*calc\(16px \* var\(--ds-scale, 1\)\)/, 'the design system must expose the shared scaled passage token');
-assert.ok(friendly.includes('body[data-theme="friendly-study"] .mock-reading-passage pre,') && friendly.includes('font-size:var(--ds-font-passage,16px) !important;'), 'Reading passage must consume the shared scaled design-system token');
+assert.ok(friendly.includes('html { background:var(--ds-color-canvas); --ds-font-passage-ui:16px; }'), 'default Reading passage token must be 16px');
+assert.ok(friendly.includes('html[data-font-scale="large"] { --ds-scale:1.125; --ds-font-passage-ui:18px; }'), 'large Reading passage token must be 18px');
+assert.ok(friendly.includes('html[data-font-scale="xlarge"] { --ds-scale:1.25; --ds-font-passage-ui:20px; }'), 'extra-large Reading passage token must be 20px');
+assert.ok(friendly.includes('#page-content .mock-reading-passage pre,') && friendly.includes('font-size:var(--ds-font-passage-ui,16px) !important;'), 'Reading passage must use the page-scoped responsive scale token');
 assert.match(friendly, /\.practice-mode-tile strong[\s\S]*?font-size:var\(--ds-font-card-title\) !important/);
 assert.match(friendly, /@media \(max-width:380px\)[\s\S]*?#page-progress \.toeic-part-grid \{ grid-template-columns:minmax\(0,1fr\); \}/);
 assert.match(html, /class="skip-link" href="#page-content"/);

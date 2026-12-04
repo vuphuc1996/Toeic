@@ -27,7 +27,7 @@
 
 - Panel headings use the shared section-title token rather than fixed 13–14px overrides.
 - Mock question/review text now scales with the global font-size setting and remains at least as large as answer options.
-- Reading passage text uses the shared passage token in Mock and Reading Library.
+- Reading passage text uses a page-scoped 16/18/20px token at 1x, 1.125x, and 1.25x in Mock and Reading Library, with sufficient cascade priority over legacy rules.
 - Practice card title is restored above supporting copy in the cascade.
 - Focus outline selectors use the shared `--ds-color-focus` token.
 - Small Mock labels and assessment-result labels follow the minimum scaled reading size.
