@@ -35,8 +35,13 @@ try {
       button.click();
     },route);
     await page.waitForFunction(
-      ({name,title})=>document.querySelector('#pageTitle')?.textContent.trim()===title&&document.querySelector(`#page-${name}.page.active`),
-      {name:route,title:expectedTitles[route]}
+      ({name,title})=>{
+        const pageRoot=document.querySelector(`#page-${name}.page.active`);
+        const heading=document.querySelector(`#page-${name} .page-heading h1`)||document.querySelector(`#page-${name} h1`)||document.querySelector('#pageTitle');
+        return document.querySelector('#pageTitle')?.textContent.trim()===title&&!!pageRoot&&document.activeElement===heading;
+      },
+      {name:route,title:expectedTitles[route]},
+      {timeout:10000}
     );
     const state=await page.evaluate(name=>({
       current:[...document.querySelectorAll(`[data-page="${name}"][aria-current="page"]`)].length,
