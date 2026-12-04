@@ -408,7 +408,7 @@ function createHarness() {
   assert.match(navBlock, /\$\$\('\[data-page\]'\)\.forEach/, 'navigate() must query all [data-page] buttons using $$');
   assert.doesNotMatch(navBlock, /behavior:\s*['"]smooth['"]/, 'navigate() must never use smooth scroll for page reset');
   assert.match(navBlock, /const pageChanged=page!==state\.activePage;/, 'navigate() must compute pageChanged');
-  assert.match(navBlock, /if\(pageChanged\)\s*resetMainNavigationScroll\(page\);/, 'navigate() must call resetMainNavigationScroll only on pageChanged');
+  assert.match(navBlock, /if\(pageChanged\)\s*\{[\s\S]*?resetMainNavigationScroll\(page\);[\s\S]*?target\.focus\?\.\(\{preventScroll:true\}\)/, 'navigate() must reset scroll and move focus into the new page only after a page change');
 }
 
 // 2. Main reported flow: foundation (Lộ trình học) scrolled to bottom -> Từ vựng (dictionary)
