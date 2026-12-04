@@ -24,15 +24,15 @@ class IpaBacklogClassificationTests(unittest.TestCase):
         cls.result = classify_missing(cls.records)
 
     def test_canonical_ipa_balance_reconciles(self):
-        self.assertEqual(self.manifest["version"], "2.95.99")
-        self.assertEqual(self.manifest["totalWords"], 1491)
-        self.assertEqual(self.result["populated_us_ipa"], 1361)
+        self.assertEqual(self.manifest["version"], "2.96.0")
+        self.assertEqual(self.manifest["totalWords"], 1573)
+        self.assertEqual(self.result["populated_us_ipa"], 1443)
         self.assertEqual(self.result["missing_us_ipa"], EXPECTED_MISSING)
         self.assertEqual(
             self.result["populated_us_ipa"] + self.result["missing_us_ipa"],
             self.result["canonical_total"],
         )
-        self.assertEqual(self.result["coverage_percent"], 91.28)
+        self.assertEqual(self.result["coverage_percent"], 91.74)
 
     def test_four_groups_are_mutually_exclusive_and_complete(self):
         groups = self.result["groups"]
@@ -162,7 +162,7 @@ class IpaBacklogClassificationTests(unittest.TestCase):
 
     def test_report_and_ci_register_the_exclusive_audit(self):
         report = (
-            ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.99.md"
+            ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.96.0.md"
         ).read_text(encoding="utf-8")
         self.assertIn("`forklift-n` is not counted in this group", report)
         self.assertIn("107** multi-word open/hyphenated compounds + **5**", report)
