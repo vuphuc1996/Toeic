@@ -125,8 +125,17 @@ function focusActivePageFallback(){
   heading.focus?.({preventScroll:true});
   return true;
 }
+function findFocusTargetReplacement(target){
+  const topic=target?.getAttribute?.('data-flash-topic');
+  if(topic!==null&&topic!==undefined){
+    return $$('[data-flash-topic]').find(node=>node.getAttribute?.('data-flash-topic')===topic&&isUsableFocusTarget(node))||null;
+  }
+  return null;
+}
 function focusTargetOrFallback(target){
   if(isUsableFocusTarget(target)){target.focus?.({preventScroll:true});return true;}
+  const replacement=findFocusTargetReplacement(target);
+  if(isUsableFocusTarget(replacement)){replacement.focus?.({preventScroll:true});return true;}
   return focusActivePageFallback();
 }
 let modalBackgroundSnapshots=null;
@@ -872,8 +881,8 @@ function navigate(page){
   if(state.activePage==='mock'&&page!=='mock'&&state.mockExam?.status==='active') stopSpeech();
   if(state.activePage==='practice'&&page!=='practice') pauseAutoAdvance();
   state.activePage=page;
-  $('.page').forEach(p=>p.classList.toggle('active',p.id===`page-${page}`));
-  $('[data-page]').forEach(b=>{
+  $$('.page').forEach(p=>p.classList.toggle('active',p.id===`page-${page}`));
+  $$('[data-page]').forEach(b=>{
     const selected=b.dataset.page===page;
     b.classList.toggle('active',selected);
     if(selected)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');

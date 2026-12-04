@@ -18,7 +18,7 @@
 3. Modal focusable discovery includes visible links, enabled form controls, summary, editable content, media controls, and non-negative tabindex elements; positive tabindex and hidden/inert ancestors are excluded.
 4. Modal focus is kept inside on both Tab and programmatic focus escape.
 5. The page behind the shared overlay is made inert and marked aria-hidden while an overlay is active; the original inert/aria-hidden values are restored afterward.
-6. Learning Focus now has its own Tab loop and focusin guard, and returns focus to its launch control or the active page heading fallback.
+6. Learning Focus now has its own Tab loop and focusin guard, and returns focus to its launch control, a stable replacement control after re-render (Flashcard topic), or the active page heading fallback.
 7. Navigation refuses to change page while Learning Focus is still in a protected/pending state; after a successful page switch it focuses the new page heading.
 8. The page title becomes a polite live announcement, and the skip link targets the page-content region after the topbar.
 
@@ -53,6 +53,7 @@
 - Learning Focus focus trapping and opener restoration
 - Part-grid columns and horizontal overflow at 320, 360, 375, 390, 430, 768, 820, 1024, 1366, and 1920px
 - section/question/answer/reading/practice typography at 1x, 1.125x, and 1.25x
+- focus-token contrast against white checked at a minimum of 3:1
 
 ## Deliberately out of scope
 

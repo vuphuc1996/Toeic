@@ -18,7 +18,7 @@ const expectedTitles = {
   mock:'Thi thử TOEIC', grammar:'Ngữ pháp', reading:'Đọc hiểu',
   listening:'Nghe hiểu', data:'Từ vựng cá nhân', settings:'Cấu hình'
 };
-const routes = Object.keys(expectedTitles);
+const routes = ['progress',...Object.keys(expectedTitles).filter(route=>route!=='progress'&&route!=='dashboard'),'dashboard'];
 
 try {
   await page.goto(baseUrl,{waitUntil:'domcontentloaded'});
@@ -147,8 +147,17 @@ try {
   }
 
   // Contrast token used by focus-visible indicators: WCAG 2.x relative luminance check against white.
-  const focusColor=await page.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--ds-color-focus').trim());
-  assert.equal(focusColor.toLowerCase(),'#1b4f85');
+  const focusMetrics=await page.evaluate(()=>{
+    const hex=getComputedStyle(document.documentElement).getPropertyValue('--ds-color-focus').trim();
+    const rgb=hex.match(/^#([0-9a-f]{6})$/i);
+    if(!rgb)return {hex,contrast:0};
+    const channels=rgb[1].match(/[0-9a-f]{2}/gi).map(part=>parseInt(part,16)/255);
+    const linear=channels.map(value=>value<=0.04045?value/12.92:((value+0.055)/1.055)**2.4);
+    const luminance=0.2126*linear[0]+0.7152*linear[1]+0.0722*linear[2];
+    return {hex,contrast:1.05/(luminance+0.05)};
+  });
+  assert.equal(focusMetrics.hex.toLowerCase(),'#1b4f85');
+  assert.ok(focusMetrics.contrast>=3,`focus indicator contrast against white must be >=3:1, received ${focusMetrics.contrast.toFixed(2)}:1`);
   assert.ok(pageErrors.length===0,`browser page errors: ${pageErrors.join(' | ')}`);
 
   console.log(JSON.stringify({
@@ -160,7 +169,8 @@ try {
     learningFocusTrap:'PASS',
     responsiveWidths:[320,360,375,390,430,768,820,1024,1366,1920],
     typographyScales:Object.keys(typography),
-    focusToken:focusColor,
+    focusToken:focusMetrics.hex,
+    focusContrast:focusMetrics.contrast,
     pageErrors
   },null,2));
 } finally {
