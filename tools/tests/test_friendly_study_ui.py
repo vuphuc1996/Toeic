@@ -294,7 +294,9 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertNotIn("font-size: inherit !important", design)
 
     def test_p1_skip_link_and_current_navigation_state_are_accessible(self):
-        self.assertIn('<a class="skip-link" href="#main-content">Bỏ qua đến nội dung chính</a>', HTML)
+        self.assertIn('<a class="skip-link" href="#page-content">Bỏ qua đến nội dung chính</a>', HTML)
+        self.assertRegex(HTML, r'<div class="page-stack" id="page-content" tabindex="-1">')
+        self.assertLess(HTML.index('<header class="topbar">'), HTML.index('<div class="page-stack" id="page-content"'))
         self.assertIn('<main class="main-area" id="main-content" tabindex="-1">', HTML)
         self.assertGreaterEqual(HTML.count('aria-current="page"'), 2)
         navigate = APP.split("function navigate(page){", 1)[1].split("function filteredWords(", 1)[0]
