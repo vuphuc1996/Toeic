@@ -48,7 +48,7 @@
 ### Real Chromium browser regression
 
 `tools/tests/uiux-browser-regression.mjs` runs using Playwright `1.65.2` in GitHub Actions and checks:
-- all 12 application routes, title updates, `aria-current`, and page-heading focus, including programmatic navigation while Robot Buddy's input is focused
+- all 12 application routes, title updates, `aria-current`, and page-heading focus after clearing fresh-profile Robot Buddy onboarding state; a dedicated route case separately verifies programmatic navigation while Robot Buddy's input is focused
 - real modal focus trapping, content replacement, Escape/close, background inertness, and opener restoration
 - fallback behavior when the modal opener is removed
 - Learning Focus focus trapping and stable opener restoration after a topic-list re-render

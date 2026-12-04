@@ -27,6 +27,14 @@ try {
     {timeout:60000}
   );
 
+  // A fresh profile may auto-open Robot Buddy onboarding; close it before the route matrix.
+  // A separate route case below deliberately reopens the panel and tests its focus hand-off.
+  if(await page.locator('#quickHelpPanel').isVisible()){
+    await page.locator('#quickHelpClose').click();
+    await page.waitForFunction(()=>document.querySelector('#quickHelpPanel')?.hidden===true);
+  }
+  await page.evaluate(()=>document.activeElement?.blur?.());
+
   // All twelve routes must update the visible page, current navigation state, and keyboard focus.
   for (const route of routes) {
     if(route==='data'){
