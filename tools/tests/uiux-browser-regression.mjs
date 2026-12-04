@@ -58,6 +58,14 @@ try {
     assert.equal(state.focusedInPage,true,`${route}: focus did not remain in the new page; active=${JSON.stringify(state.activeElement)}; target=${JSON.stringify(state.heading)}`);
   }
 
+  // Return to the dictionary after the route sweep ends on Dashboard.
+  await page.locator('.side-nav [data-page="dictionary"]').click();
+  await page.waitForFunction(()=>{
+    const root=document.querySelector('#page-dictionary.page.active');
+    const heading=root?.querySelector('.page-heading h1')||root?.querySelector('h1');
+    return !!root&&document.activeElement===heading;
+  });
+
   // Verify the real browser modal focus trap, background inert state, Escape, and opener restoration.
   await page.locator('#dictionarySearch').fill('account');
   await page.waitForFunction(()=>document.querySelectorAll('#wordTableBody .word-name').length>0);
