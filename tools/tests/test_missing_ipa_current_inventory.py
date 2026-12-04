@@ -50,7 +50,7 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
 
     def test_current_release_ipa_balance_reconciles_to_manifest(self):
         self.assertEqual(self.manifest["version"], "2.96.0")
-        self.assertEqual(self.manifest["totalWords"], 1491)
+        self.assertEqual(self.manifest["totalWords"], 1573)
         populated = sum(
             bool((row.get("phonetic") or {}).get("us", "").strip())
             for row in self.records.values()
