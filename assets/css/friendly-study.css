@@ -264,4 +264,18 @@ body[data-theme="friendly-study"] :where(a[href],button:not(:disabled),input:not
 @media (max-width:380px) {
   .page { padding-inline:12px; }
   #page-progress .toeic-part-grid { grid-template-columns:minmax(0,1fr); }
+  #page-progress .toeic-part-card {
+    width:100%;
+    min-width:0;
+    max-width:100%;
+    box-sizing:border-box;
+    align-items:stretch;
+  }
+  #page-progress .toeic-part-card > * {
+    min-width:0;
+    max-width:100%;
+    overflow-wrap:anywhere;
+    white-space:normal;
+  }
+  #page-progress .toeic-part-track { width:100%; min-width:0; }
 }

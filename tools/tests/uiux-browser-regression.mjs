@@ -148,6 +148,20 @@ try {
         clientWidth:grid.clientWidth,
         scrollWidth:grid.scrollWidth,
         documentWidth:document.documentElement.scrollWidth,
+        cardMetrics:[...grid.children].map(card=>({
+          width:card.getBoundingClientRect().width,
+          clientWidth:card.clientWidth,
+          scrollWidth:card.scrollWidth,
+          minWidth:getComputedStyle(card).minWidth,
+          children:[...card.children].map(child=>({
+            className:child.className,
+            width:child.getBoundingClientRect().width,
+            clientWidth:child.clientWidth,
+            scrollWidth:child.scrollWidth,
+            minWidth:getComputedStyle(child).minWidth,
+            whiteSpace:getComputedStyle(child).whiteSpace
+          }))
+        })),
         topbarHeight:document.querySelector('.topbar').getBoundingClientRect().height,
         topbarToken:parseFloat(getComputedStyle(document.body).getPropertyValue('--ds-topbar-height')),
         mockHeaderTop:parseFloat(getComputedStyle(document.querySelector('.mock-exam-header')).top),
@@ -156,7 +170,7 @@ try {
     });
     const expected=width<=380?1:width<=900?2:4;
     assert.equal(measurement.columns,expected,`${width}px: unexpected Part grid column count`);
-    assert.ok(measurement.scrollWidth<=measurement.clientWidth+1,`${width}px: Part grid has horizontal overflow`);
+    assert.ok(measurement.scrollWidth<=measurement.clientWidth+1,`${width}px: Part grid has horizontal overflow; metrics=${JSON.stringify(measurement.cardMetrics)}`);
     assert.ok(measurement.documentWidth<=width+1,`${width}px: document has horizontal overflow`);
     assert.ok(Math.abs(measurement.topbarHeight-measurement.topbarToken)<=1,`${width}px: topbar height token does not match the rendered topbar`);
     assert.ok(Math.abs(measurement.mockHeaderTop-measurement.topbarHeight)<=1,`${width}px: Mock sticky header offset is not aligned with the topbar`);
