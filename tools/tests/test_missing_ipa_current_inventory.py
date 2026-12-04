@@ -55,7 +55,7 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
             bool((row.get("phonetic") or {}).get("us", "").strip())
             for row in self.records.values()
         )
-        self.assertEqual(populated, 1361)
+        self.assertEqual(populated, 1443)
         self.assertEqual(len(self.queue), 130)
         self.assertEqual(populated + len(self.queue), self.manifest["totalWords"])
 
