@@ -6,6 +6,7 @@ import importlib.util
 import json
 import unittest
 from pathlib import Path
+from glossary_test_helpers import restore_batch_048
 
 ROOT = Path(__file__).resolve().parents[2]
 TERMS = {"conversion", "jeopardize", "prohibit", "purchasing"}
@@ -79,8 +80,9 @@ class RelatedGlossaryBatch048Tests(unittest.TestCase):
         self.assertEqual(self.canonical["prohibit"]["senses"][0]["pos"], "v")
 
     def test_guarded_addition_reconstructs_exact_pre_batch_file(self):
-        restored = copy.deepcopy(self.glossary)
-        restored["terms"] = [row for row in restored["terms"] if row["term"].casefold() not in TERMS]
+        # The current release also contains Batch 049; restore it first, then
+        # remove the four Batch 048 records to reconstruct the exact v2.95.99 base.
+        restored = restore_batch_048(self.glossary, ROOT)
         payload = (json.dumps(restored, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
         self.assertEqual(git_blob_sha1(payload), self.patch["baseFileGitBlobSha1"])
 
