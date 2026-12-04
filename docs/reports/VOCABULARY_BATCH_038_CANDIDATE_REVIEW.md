@@ -26,7 +26,7 @@ Banking, lending, card transactions and payment administration. The batch priori
 | credit line | n | B2 | editorial-estimate-not-official | `/ˈkred.ɪt ˌlaɪn/` |
 | debit | n | B2 | Cambridge Dictionary explicitly labels B2 for the noun sense | `/ˈdeb.ɪt/` |
 | due date | n | B1 | editorial-estimate-not-official; payment-deadline sense selected | `/ˈduː ˌdeɪt/` |
-| guarantor | n | C1 | editorial-estimate-not-official | `/ˌɡer.ənˈtɔːr/` |
+| guarantor | n | C1 | editorial-estimate-not-official | `/ˌɡer.ə nˈtɔːr/` |
 | lender | n | B1 | editorial-estimate-not-official; Cambridge Intermediate descriptor is not a CEFR level | `/ˈlen.dɚ/` |
 | prepayment | n | C1 | editorial-estimate-not-official | `/ˌpriːˈpeɪ.mənt/` |
 
@@ -41,7 +41,7 @@ Only **debit** carries a Cambridge-published CEFR label (B2) for the selected no
 - **credit line** — [Cambridge dictionary](https://dictionary.cambridge.org/us/dictionary/english/credit-line) · [US pronunciation](https://dictionary.cambridge.org/us/pronunciation/english/credit-line) · US IPA: `/ˈkred.ɪt ˌlaɪn/` · CEFR: B2 (editorial-estimate-not-official)
 - **debit** — [Cambridge dictionary](https://dictionary.cambridge.org/us/dictionary/english/debit) · [US pronunciation](https://dictionary.cambridge.org/us/pronunciation/english/debit) · US IPA: `/ˈdeb.ɪt/` · CEFR: B2 (Cambridge Dictionary explicitly labels B2 for the noun sense)
 - **due date** — [Cambridge dictionary](https://dictionary.cambridge.org/us/dictionary/english/due-date) · [US pronunciation](https://dictionary.cambridge.org/us/pronunciation/english/due-date) · US IPA: `/ˈduː ˌdeɪt/` · CEFR: B1 (editorial-estimate-not-official; payment-deadline sense selected)
-- **guarantor** — [Cambridge dictionary](https://dictionary.cambridge.org/us/dictionary/english/guarantor) · [US pronunciation](https://dictionary.cambridge.org/us/pronunciation/english/guarantor) · US IPA: `/ˌɡer.ənˈtɔːr/` · CEFR: C1 (editorial-estimate-not-official)
+- **guarantor** — [Cambridge dictionary](https://dictionary.cambridge.org/us/dictionary/english/guarantor) · [US pronunciation](https://dictionary.cambridge.org/us/pronunciation/english/guarantor) · US IPA: `/ˌɡer.ə nˈtɔːr/` · CEFR: C1 (editorial-estimate-not-official)
 - **lender** — [Cambridge dictionary](https://dictionary.cambridge.org/us/dictionary/english/lender) · [US pronunciation](https://dictionary.cambridge.org/us/pronunciation/english/lender) · US IPA: `/ˈlen.dɚ/` · CEFR: B1 (editorial-estimate-not-official; Cambridge Intermediate descriptor is not a CEFR level)
 - **prepayment** — [Cambridge dictionary](https://dictionary.cambridge.org/us/dictionary/english/prepayment) · [US pronunciation](https://dictionary.cambridge.org/us/pronunciation/english/prepayment) · US IPA: `/ˌpriːˈpeɪ.mənt/` · CEFR: C1 (editorial-estimate-not-official)
 
@@ -92,7 +92,7 @@ Only **debit** carries a Cambridge-published CEFR label (B2) for the selected no
 - Editorial definition: a request for money paid by credit or debit card to be returned to the customer by the seller
 - Example: “The retailer disputed the chargeback after confirming that the order had been delivered.”
 - Dịch: “Nhà bán lẻ phản đối yêu cầu hoàn tiền qua ngân hàng sau khi xác nhận đơn hàng đã được giao.”
-- Collocations: `request a chargeback`; `dispute a chargeback`; `chargeback fee`
+- Collocations: `request a chargeback`; `dispute a chargeback`; `chargeback to the merchant`
 - Source: [Cambridge entry](https://dictionary.cambridge.org/us/dictionary/english/chargeback) · [Cambridge US pronunciation](https://dictionary.cambridge.org/us/pronunciation/english/chargeback)
 
 ### 5. credit line
@@ -135,7 +135,7 @@ Only **debit** carries a Cambridge-published CEFR label (B2) for the selected no
 
 - POS: **noun**
 - CEFR: **C1** — editorial-estimate-not-official
-- US IPA: `/ˌɡer.ənˈtɔːr/`
+- US IPA: `/ˌɡer.ə nˈtɔːr/`
 - Nghĩa: người hoặc tổ chức bảo lãnh khoản vay
 - Editorial definition: a person or organization that promises to repay a loan if the original borrower cannot pay it back
 - Example: “The bank requires a guarantor before approving the applicant's loan.”
