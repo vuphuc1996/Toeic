@@ -174,17 +174,31 @@ try {
       const rootStyle=getComputedStyle(root);
       const passageNode=probe.querySelector('.mock-reading-passage pre');
       const matchedRules=[];
+      const readingRuleCandidates=[];
       const stylesheetDiagnostics=[];
       const collectRules=(rules,matchedSheet)=>{
         for(const rule of rules){
           if(rule.cssRules){collectRules(rule.cssRules,matchedSheet);continue;}
-          if(!rule.selectorText||!rule.style?.getPropertyValue('font-size'))continue;
+          const selectorText=typeof rule.selectorText==='string'?rule.selectorText:'';
+          const fontSize=rule.style?.getPropertyValue('font-size')||'';
+          if(selectorText.toLowerCase().includes('reading-passage')){
+            let selectorMatches=false,matchError='';
+            try{selectorMatches=passageNode.matches(selectorText);}catch(err){matchError=String(err);}
+            readingRuleCandidates.push({
+              selector:selectorText,
+              fontSize,
+              important:rule.style?.getPropertyPriority('font-size')||'',
+              selectorMatches,
+              matchError,
+              href:matchedSheet
+            });
+          }
+          if(!selectorText||!fontSize)continue;
           try{
-            const selectorMatches=passageNode.matches(rule.selectorText);
-            if(selectorMatches){
+            if(passageNode.matches(selectorText)){
               matchedRules.push({
-                selector:rule.selectorText,
-                fontSize:rule.style.getPropertyValue('font-size'),
+                selector:selectorText,
+                fontSize,
                 important:rule.style.getPropertyPriority('font-size'),
                 href:matchedSheet
               });
@@ -217,7 +231,8 @@ try {
           parentFont:getComputedStyle(passageNode.parentElement).fontSize,
           tokenOnElement:getComputedStyle(passageNode).getPropertyValue('--ds-font-passage-ui').trim(),
           inlineFont:passageNode.style.fontSize,
-          matchedRules
+          matchedRules,
+          readingRuleCandidates
         },
         practiceTitle:size('.practice-mode-tile strong'),
         practiceDescription:size('.practice-mode-tile small')
