@@ -336,6 +336,11 @@ def composite_sha_reversing_vocabulary_patch(paths, root: Path, patch_rel: str) 
         for operation in reversed(editorial_patch.get("operations", [])):
             path = id_to_path.get(operation["id"])
             if path is None:
+                # Historical reconstruction deliberately excludes records first
+                # introduced by a later vocabulary batch; they are not part of
+                # the pre-release snapshot and therefore need no field reversal.
+                if operation["id"] in later_addition_ids:
+                    continue
                 raise AssertionError(f"v2.96.0 editorial patch references missing vocabulary ID: {operation['id']}")
             record = next((row for row in documents[path]["words"] if row.get("id") == operation["id"]), None)
             if record is None:
