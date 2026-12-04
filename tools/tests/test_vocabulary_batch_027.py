@@ -72,6 +72,11 @@ class VocabularyBatch027Tests(unittest.TestCase):
             | {row["id"] for row in self.batch_035["words"]}
             | {row["id"] for row in self.batch_036["words"]}
         )
+        # Batches 037–040 were added in a later release and must not leak
+        # into the reconstructed v2.95.73 snapshot.
+        for batch_name in ("batch-037.json", "batch-038.json", "batch-039.json", "batch-040.json"):
+            later_batch = json.loads((ROOT / "data/vocabulary" / batch_name).read_text(encoding="utf-8"))
+            later_ids.update(row["id"] for row in later_batch["words"])
         for document in documents.values():
             document["words"] = [row for row in document["words"] if row["id"] not in later_ids]
         restored_ids = reverse_batch_027_word_family(documents, ROOT)
@@ -108,8 +113,8 @@ class VocabularyBatch027Tests(unittest.TestCase):
         version = self.manifest["version"]
         for marker_rel in ("index.html", "assets/js/app.js", "sw.js", "docs/versions/CURRENT_VERSION.md"):
             self.assertIn(version, (ROOT / marker_rel).read_text(encoding="utf-8"), marker_rel)
-        self.assertEqual(self.manifest["totalWords"], 1491)
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1441)
+        self.assertEqual(self.manifest["totalWords"], 1573)
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1491)
         self.assertEqual(len(self.batch_035["words"]), 7)
         self.assertTrue(all(row.get("word_family") == [] for row in self.batch_035["words"]))
         self.assertEqual(self.patch["baseDataVersion"], "2.95.72")
@@ -167,11 +172,25 @@ class VocabularyBatch027Tests(unittest.TestCase):
         batch_035_ids = {row["id"] for row in self.batch_035["words"]}
         batch_036_ids = {row["id"] for row in self.batch_036["words"]}
         later_batch_ids = batch_032_ids | batch_033_ids | batch_034_ids | batch_035_ids | batch_036_ids
+        later_batch_ids_by_release = []
+        for batch_name, expected_count in (
+            ("batch-037.json", 10),
+            ("batch-038.json", 10),
+            ("batch-039.json", 32),
+            ("batch-040.json", 30),
+        ):
+            later_batch = json.loads((ROOT / "data/vocabulary" / batch_name).read_text(encoding="utf-8"))
+            later_ids = {row["id"] for row in later_batch["words"]}
+            self.assertEqual(len(later_ids), expected_count, batch_name)
+            self.assertTrue(later_batch_ids.isdisjoint(later_ids), batch_name)
+            later_batch_ids_by_release.append(later_ids)
+            later_batch_ids |= later_ids
         self.assertEqual(len(batch_032_ids), 40)
         self.assertEqual(len(batch_033_ids), 40)
         self.assertEqual(len(batch_034_ids), 40)
         self.assertEqual(len(batch_035_ids), 7)
         self.assertEqual(len(batch_036_ids), 50)
+        self.assertEqual([len(ids) for ids in later_batch_ids_by_release], [10, 10, 32, 30])
         self.assertTrue(batch_032_ids.isdisjoint(batch_033_ids))
         self.assertTrue(later_batch_ids and batch_034_ids.isdisjoint(batch_032_ids | batch_033_ids))
         self.assertTrue(batch_035_ids.isdisjoint(batch_032_ids | batch_033_ids | batch_034_ids))
