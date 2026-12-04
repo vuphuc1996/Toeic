@@ -44,8 +44,8 @@ def restore_batch_049(glossary: dict, root: Path) -> dict:
 
 
 def restore_batch_048(glossary: dict, root: Path) -> dict:
-    restored = restore_batch_049(glossary, root)
     """Remove Batch 048 additive entries before reconstructing historical glossary snapshots."""
+    restored = restore_batch_049(glossary, root)
     targets = {"conversion", "jeopardize", "prohibit", "purchasing"}
     before = len(restored["terms"])
     restored["terms"] = [row for row in restored["terms"] if row.get("term", "").casefold() not in targets]
@@ -239,7 +239,7 @@ def composite_sha_reversing_vocabulary_patch(paths, root: Path, patch_rel: str) 
     id_to_path = {}
     documents = {}
     later_addition_ids: set[str] = set()
-    for batch_name in ("batch-026.json", "batch-028.json", "batch-029.json", "batch-031.json", "batch-032.json", "batch-033.json", "batch-034.json", "batch-035.json", "batch-036.json"):
+    for batch_name in ("batch-026.json", "batch-028.json", "batch-029.json", "batch-031.json", "batch-032.json", "batch-033.json", "batch-034.json", "batch-035.json", "batch-036.json", "batch-037.json", "batch-038.json", "batch-039.json", "batch-040.json"):
         batch_path = root / "data/vocabulary" / batch_name
         if batch_path.exists():
             batch_data = json.loads(batch_path.read_text(encoding="utf-8"))
@@ -327,6 +327,34 @@ def composite_sha_reversing_vocabulary_patch(paths, root: Path, patch_rel: str) 
                 raise AssertionError(f"Word Family batch references missing canonical ID: {entry_id}")
             record["word_family"] = copy.deepcopy(entry.get("before", []))
             restored_word_family_ids.add(entry_id)
+    # Reverse v2.96.0 guarded vocabulary editorial remediation before historical hashing.
+    # This restores only the four explicit operations recorded in the release patch;
+    # canonical IDs, all other senses and every learner bank remain untouched.
+    editorial_patch_path = root / "patches/v2.96.0/batch-001-editorial-quality-remediation.json"
+    if editorial_patch_path.exists():
+        editorial_patch = json.loads(editorial_patch_path.read_text(encoding="utf-8"))
+        for operation in reversed(editorial_patch.get("operations", [])):
+            path = id_to_path.get(operation["id"])
+            if path is None:
+                raise AssertionError(f"v2.96.0 editorial patch references missing vocabulary ID: {operation['id']}")
+            record = next((row for row in documents[path]["words"] if row.get("id") == operation["id"]), None)
+            if record is None:
+                raise AssertionError(f"v2.96.0 editorial patch record not found: {operation['id']}")
+            pointer = operation["path"].strip("/").split("/")
+            target = record
+            for part in pointer[:-1]:
+                target = target[int(part)] if isinstance(target, list) else target[part]
+            last = pointer[-1]
+            current_value = target[int(last)] if isinstance(target, list) else target[last]
+            if current_value != operation["new"]:
+                raise AssertionError(
+                    f"v2.96.0 editorial patch current value mismatch for {operation['id']} at {operation['path']}"
+                )
+            old_value = operation["expect"]["old"]
+            if isinstance(target, list):
+                target[int(last)] = copy.deepcopy(old_value)
+            else:
+                target[last] = copy.deepcopy(old_value)
     # Reverse v2.95.88 reviewed P1 editorial remediation on prospect-n before hashing historical state.
     prospect_path = id_to_path.get("prospect-n")
     if prospect_path is not None:
