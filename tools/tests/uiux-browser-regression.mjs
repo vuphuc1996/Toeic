@@ -178,7 +178,6 @@ try {
       const stylesheetDiagnostics=[];
       const collectRules=(rules,matchedSheet)=>{
         for(const rule of rules){
-          if(rule.cssRules?.length){collectRules(rule.cssRules,matchedSheet);continue;}
           const selectorText=typeof rule.selectorText==='string'?rule.selectorText:'';
           const fontSize=rule.style?.getPropertyValue('font-size')||'';
           if(selectorText.toLowerCase().includes('reading-passage')){
@@ -193,17 +192,19 @@ try {
               href:matchedSheet
             });
           }
-          if(!selectorText||!fontSize)continue;
-          try{
-            if(passageNode.matches(selectorText)){
-              matchedRules.push({
-                selector:selectorText,
-                fontSize,
-                important:rule.style.getPropertyPriority('font-size'),
-                href:matchedSheet
-              });
-            }
-          }catch{}
+          if(selectorText&&fontSize){
+            try{
+              if(passageNode.matches(selectorText)){
+                matchedRules.push({
+                  selector:selectorText,
+                  fontSize,
+                  important:rule.style.getPropertyPriority('font-size'),
+                  href:matchedSheet
+                });
+              }
+            }catch{}
+          }
+          if(rule.cssRules?.length)collectRules(rule.cssRules,matchedSheet);
         }
       };
       for(const sheet of document.styleSheets){
