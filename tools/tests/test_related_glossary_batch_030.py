@@ -5,6 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 BATCH_PATH = ROOT / 'patches-related-terms' / 'v2.95.34' / 'related-terms-030.json'
+CORRECTIONS_PATH = ROOT / 'patches-related-terms' / 'v2.96.0' / 'glossary-corrections-049.json'
 
 
 def norm(value):
@@ -15,6 +16,12 @@ class RelatedGlossaryBatch030Tests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.batch = json.loads(BATCH_PATH.read_text(encoding='utf-8'))
+        cls.corrections = json.loads(CORRECTIONS_PATH.read_text(encoding='utf-8'))
+        cls.definition_overrides = {
+            norm(operation['term']): operation
+            for operation in cls.corrections.get('operations', [])
+            if operation.get('set', {}).get('definition_en')
+        }
         cls.glossary = json.loads((ROOT / 'data/related-terms.json').read_text(encoding='utf-8'))['terms']
         # Only manifest-listed A-Z files are canonical runtime vocabulary.
         # Editorial batch snapshots also live in data/vocabulary/ but are not
@@ -56,7 +63,11 @@ class RelatedGlossaryBatch030Tests(unittest.TestCase):
         for row in self.batch['records']:
             target = self.glossary_by_term[norm(row['term'])]
             source = self.vocab_by_word[norm(row['sourceHeadword'])]
-            self.assertEqual(target['definition_en'], source['senses'][0]['definition_en'])
+            override = self.definition_overrides.get(norm(row['term']))
+            expected_definition = override['set']['definition_en'] if override else source['senses'][0]['definition_en']
+            self.assertEqual(target['definition_en'], expected_definition)
+            if override:
+                self.assertEqual(override['expect']['definition_en'], source['senses'][0]['definition_en'])
             self.assertEqual(target['pos'], source['senses'][0]['pos'])
             self.assertEqual(target['meaning_vi'], row['baselineMeaningVi'])
             self.assertEqual(target['sourceHeadword'], row['sourceHeadword'])
