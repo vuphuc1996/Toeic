@@ -92,7 +92,7 @@ Only **debit** carries a Cambridge-published CEFR label (B2) for the selected no
 - Editorial definition: a request for money paid by credit or debit card to be returned to the customer by the seller
 - Example: “The retailer disputed the chargeback after confirming that the order had been delivered.”
 - Dịch: “Nhà bán lẻ phản đối yêu cầu hoàn tiền qua ngân hàng sau khi xác nhận đơn hàng đã được giao.”
-- Collocations: `request a chargeback`; `dispute a chargeback`; `chargeback to the merchant`
+- Collocations: `request a chargeback`; `dispute a chargeback`; `chargeback fee`
 - Source: [Cambridge entry](https://dictionary.cambridge.org/us/dictionary/english/chargeback) · [Cambridge US pronunciation](https://dictionary.cambridge.org/us/pronunciation/english/chargeback)
 
 ### 5. credit line
