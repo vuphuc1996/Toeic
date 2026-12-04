@@ -202,7 +202,7 @@ body[data-theme="friendly-study"] .mobile-bottom-nav button small { font-size:va
 
 
 /* UI/UX accessibility batch — focused overrides shared by the current Friendly Study release. */
-body[data-theme="friendly-study"] { --ds-topbar-height:76px; }
+body[data-theme="friendly-study"] { --ds-topbar-height:76px; --ds-font-passage:calc(16px * var(--ds-scale,1)); }
 #page-content { min-width:0; scroll-margin-top:var(--ds-topbar-height,76px); }
 #page-content:focus-visible,
 .page-heading h1:focus-visible { outline:3px solid var(--ds-color-focus); outline-offset:4px; border-radius:4px; }

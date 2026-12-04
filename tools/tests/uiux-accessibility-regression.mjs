@@ -38,6 +38,7 @@ for (const selector of ['.toeic-part-card:focus-visible','.alphabet-chip:focus-v
 }
 assert.match(friendly, /\.mock-question-line h4,[\s\S]*?font-size:calc\(18px \* var\(--ds-scale,1\)\) !important/);
 assert.match(friendly, /\.mock-reading-passage pre,[\s\S]*?font-size:var\(--ds-font-passage\) !important/);
+assert.match(friendly, /body\\[data-theme=\\"friendly-study\\"\\] \\{[^}]*--ds-font-passage:calc\\(16px \\* var\\(--ds-scale,1\\)\\)/);
 assert.match(friendly, /\.practice-mode-tile strong[\s\S]*?font-size:var\(--ds-font-card-title\) !important/);
 assert.match(friendly, /@media \(max-width:380px\)[\s\S]*?#page-progress \.toeic-part-grid \{ grid-template-columns:minmax\(0,1fr\); \}/);
 assert.match(html, /class="skip-link" href="#page-content"/);
