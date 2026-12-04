@@ -40,7 +40,8 @@ def collect():
     missing.sort(key=lambda x:(-x['references'],x['term']))
     definition_categories={key:[] for key in ('missing','placeholder','present')}
     for row in glossary: definition_categories[classify_definition(row.get('definition_en'))].append(row['term'])
-    return {'vocabulary_count':len(vocab),'glossary_count':len(glossary),'referenced_distinct':len(refs),
+    return {'version':manifest.get('version', 'unknown'),
+            'vocabulary_count':len(vocab),'glossary_count':len(glossary),'referenced_distinct':len(refs),
             'covered':sum(1 for t in refs if t in existing),'referenced_occurrences':sum(refs.values()),
             'missing_distinct':len(missing),'missing_occurrences':sum(x['references'] for x in missing),
             'canonical_candidates':sum(1 for x in missing if x['canonical']),'missing':missing,
@@ -49,7 +50,7 @@ def collect():
 
 def render(data):
     counts=data['definition_category_counts']
-    lines=['# Related Glossary Candidate Audit (read-only)','',f"- Vocabulary headwords: **{data['vocabulary_count']}**",f"- Glossary entries: **{data['glossary_count']}**",f"- Referenced terms: **{data['referenced_distinct']}**",f"- Covered: **{data['covered']}**",f"- Missing unique terms: **{data['missing_distinct']}** ({data['missing_occurrences']} occurrences)",f"- Missing terms with canonical headword: **{data['canonical_candidates']}**",f"- Definition audit: **{counts['present']} present / {counts['missing']} missing / {counts['placeholder']} placeholder**",'', '## Missing candidate review tiers','', '| Term | References | Review tier | Canonical senses |','|---|---:|---|---:|']
+    lines=[f"# Related Glossary Candidate Audit — v{data.get('version', 'unknown')} (read-only)",'',f"- Snapshot source: `data/manifest.json` version **{data.get('version', 'unknown')}**",f"- Vocabulary headwords: **{data['vocabulary_count']}**",f"- Glossary entries: **{data['glossary_count']}**",f"- Referenced terms: **{data['referenced_distinct']}**",f"- Covered: **{data['covered']}**",f"- Missing unique terms: **{data['missing_distinct']}** ({data['missing_occurrences']} occurrences)",f"- Missing terms with canonical headword: **{data['canonical_candidates']}**",f"- Definition audit: **{counts['present']} present / {counts['missing']} missing / {counts['placeholder']} placeholder**",'', '## Missing candidate review tiers','', '| Term | References | Review tier | Canonical senses |','|---|---:|---|---:|']
     for row in data['missing'][:100]: lines.append(f"| {row['term']} | {row['references']} | {row['tier']} | {row['preview']['sense_count'] if row['preview'] else 0} |")
     lines+=['','## Definition audit','',f"- Missing English definitions: **{counts['missing']}**",f"- Placeholder definitions: **{counts['placeholder']}**",f"- Non-placeholder definitions: **{counts['present']}**",'', '> Audit-only: candidate tiers and canonical previews are review aids, not permission to copy meanings. No vocabulary or glossary data is modified.','']
     return '\n'.join(lines)
