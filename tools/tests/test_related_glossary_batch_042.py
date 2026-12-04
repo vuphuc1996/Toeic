@@ -124,7 +124,7 @@ class RelatedGlossaryBatch042Tests(unittest.TestCase):
         for op in self.patch['operations']:
             self.assertLessEqual(set(op['set']), allowed)
             self.assertEqual(op['set']['pos'], EXPECTED[op['term'].casefold()][0])
-        self.assertEqual(len(self.rows), 571)
+        self.assertEqual(len(self.rows), 601)
 
     def test_vietnamese_meanings_and_relation_arrays_are_preserved(self):
         for record in self.ledger['records']:

@@ -134,7 +134,7 @@ class RelatedGlossaryBatch039Tests(unittest.TestCase):
     def test_only_glossary_rows_were_targeted(self):
         for op in self.patch['operations']:
             self.assertEqual(set(op['set']), {'pos', 'definition_en', 'source', 'sourceUrls', 'sourceRelease'})
-        self.assertEqual(len(self.rows), 571)
+        self.assertEqual(len(self.rows), 601)
 
 if __name__ == '__main__':
     unittest.main()

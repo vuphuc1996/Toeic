@@ -106,7 +106,7 @@ class RelatedGlossaryBatch044Tests(unittest.TestCase):
             self.assertTrue(expected_edges.issubset(actual), term)
             expected_ledger = {(edge["headword"].casefold(), edge["type"]) for edge in ledger[term]["relationAnchors"]}
             self.assertEqual(actual, expected_ledger, term)
-        self.assertEqual(len(self.rows), 571)
+        self.assertEqual(len(self.rows), 601)
 
     def test_source_method_and_editorial_gate_are_explicit(self):
         self.assertIn("web-indexed entry excerpts", self.ledger["sourceReviewMethod"])

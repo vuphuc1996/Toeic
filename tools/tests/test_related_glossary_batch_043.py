@@ -109,7 +109,7 @@ class RelatedGlossaryBatch043Tests(unittest.TestCase):
             self.assertEqual(set(operation["set"]), ALLOWED_FIELDS)
             self.assertEqual(operation["set"]["pos"], EXPECTED[operation["term"].casefold()][0])
             self.assertEqual(operation["expect"].get("term", "").casefold(), operation["term"].casefold())
-        self.assertEqual(len(self.rows), 571)
+        self.assertEqual(len(self.rows), 601)
 
     def test_meanings_and_relation_graph_are_unchanged(self):
         ledger = {row["term"].casefold(): row for row in self.ledger["records"]}

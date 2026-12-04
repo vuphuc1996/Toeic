@@ -106,7 +106,7 @@ class RelatedGlossaryBatch041Tests(unittest.TestCase):
     def test_vietnamese_meanings_and_relation_arrays_are_unchanged(self):
         for record in self.ledger['records']:
             self.assertEqual(self.rows[record['term'].casefold()]['meaning_vi'], record['meaning_vi_preserved'])
-        self.assertEqual(len(self.rows), 571)
+        self.assertEqual(len(self.rows), 601)
 
 if __name__ == '__main__':
     unittest.main()

@@ -242,7 +242,7 @@ class RelatedGlossaryBatch037Tests(unittest.TestCase):
     def test_glossary_has_no_duplicate_casefolded_identities(self):
         keys = [row["term"].strip().casefold() for row in self.glossary["terms"]]
         self.assertEqual(len(keys), len(set(keys)))
-        self.assertEqual(len(self.glossary["terms"]), 571)
+        self.assertEqual(len(self.glossary["terms"]), 601)
 
 
 if __name__ == "__main__":
