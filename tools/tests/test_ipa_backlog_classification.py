@@ -174,6 +174,11 @@ class IpaBacklogClassificationTests(unittest.TestCase):
             {"forklift-n"},
         )
 
+    def test_audit_uses_current_manifest_version_without_a_hardcoded_release(self):
+        audit = (ROOT / "tools/audit_ipa_backlog_classification.py").read_text(encoding="utf-8")
+        self.assertNotIn("EXPECTED_VERSION", audit)
+        self.assertNotIn("2.96.0", audit)
+        self.assertNotIn('"version": None', audit)
     def test_report_and_ci_register_the_exclusive_audit(self):
         report = (
             ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.96.0.md"

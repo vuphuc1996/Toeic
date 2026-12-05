@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reconcile the v2.96.0 missing-US-IPA backlog into mutually exclusive groups."""
+"""Reconcile the current canonical missing-US-IPA backlog into exclusive groups."""
 from __future__ import annotations
 
 import json
@@ -8,7 +8,6 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPECTED_VERSION = "2.96.0"
 EXPECTED_TOTAL = 1573
 EXPECTED_MISSING = 130
 
@@ -130,7 +129,6 @@ def classify_missing(records: dict[str, dict[str, Any]]) -> dict[str, Any]:
         for record_id in missing
     )
     return {
-        "version": EXPECTED_VERSION,
         "canonical_total": len(records),
         "populated_us_ipa": len(records) - len(missing),
         "missing_us_ipa": len(missing),
@@ -144,13 +142,10 @@ def classify_missing(records: dict[str, dict[str, Any]]) -> dict[str, Any]:
 
 def main() -> int:
     records, manifest = load_inventory()
-    if manifest.get("version") != EXPECTED_VERSION:
-        raise SystemExit(
-            f"Expected manifest {EXPECTED_VERSION}, found {manifest.get('version')!r}; update the release-keyed audit deliberately."
-        )
     if manifest.get("totalWords") != EXPECTED_TOTAL:
         raise SystemExit("Unexpected canonical vocabulary total.")
     result = classify_missing(records)
+    result["version"] = manifest["version"]
     if result["missing_us_ipa"] != EXPECTED_MISSING:
         raise SystemExit("Unexpected missing-US-IPA total.")
     print("Missing US IPA classification: PASS")
