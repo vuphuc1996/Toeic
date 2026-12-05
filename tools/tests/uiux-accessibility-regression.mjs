@@ -146,3 +146,5 @@ assert.ok(friendly.includes('#page-dictionary .dictionary-filter-rails,') && fri
 assert.ok(friendly.includes('#page-dictionary .dictionary-result-scroll .word-table th') && friendly.includes('#page-data .data-table th') && friendly.includes('#page-dictionary .dictionary-result-scroll .word-table td') && friendly.includes('#page-data .data-table td'), 'Vocabulary and Data Management table text uses shared font-size tokens');
 
 assert.doesNotMatch(html, /GitHub Pages product|Phase 5|GitHub-only/, 'Learner-facing interface hides internal build/hosting labels');
+
+assert.ok(friendly.includes('.flash-quiz-review-row.is-correct') && friendly.includes('.flash-quiz-review-row.is-wrong'), 'Flashcard answer review rows have clear correct/incorrect backgrounds');

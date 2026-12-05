@@ -1209,3 +1209,10 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 #page-data .data-table th{font-size:var(--ds-font-label)!important;line-height:1.45}
 #page-dictionary .dictionary-result-scroll .word-table td,
 #page-data .data-table td{font-size:var(--ds-font-support)!important;line-height:1.5}
+
+/* Per-answer review cards use distinct feedback while the session summary reflects the overall result. */
+.flash-quiz-review{display:grid;gap:9px}
+.flash-quiz-review-row{padding:11px 13px;border:1px solid var(--ds-color-border);border-radius:11px;background:var(--ds-color-surface)}
+.flash-quiz-review-row>div{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.flash-quiz-review-row.is-correct{border-color:#a8d9bd;background:#edf8f1;color:#176b4a}
+.flash-quiz-review-row.is-wrong{border-color:#e8b0b0;background:#fff0f0;color:#9b4141}
