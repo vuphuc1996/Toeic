@@ -59,6 +59,12 @@ class PWAReadinessTests(unittest.TestCase):
             self.assertIn(path, shell)
             self.assertIn(path, integrity)
         self.assertRegex(self.sw, r"const UI_CACHE_REVISION = 'friendly-study-v\d+'")
+    def test_topic_illustrations_are_not_precached_after_inline_svg_migration(self):
+        for name in ("OPTIONAL", "APP_SHELL"):
+            topic_assets = [path for path in self.array(name) if path.startswith("./assets/topics/")]
+            self.assertEqual(topic_assets, [], f"{name} must not precache legacy topic illustrations")
+        app = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+        self.assertNotIn("./assets/topics/", app)
     def test_part1_uses_jpg_only_and_has_no_svg_fallback_assets(self):
         required = self.array("REQUIRED")
         shell = self.array("APP_SHELL")
