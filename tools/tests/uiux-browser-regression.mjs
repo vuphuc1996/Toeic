@@ -252,7 +252,7 @@ try {
       };
     });
     const expected=width<=380?1:width<=900?2:4;
-    const expectedReading=width<=380?1:width<=900?2:3;
+    const expectedReading=width<=380?1:width<=640?2:3;
     assert.equal(measurement.columns,expected,`${width}px: unexpected Listening Part grid column count`);
     assert.equal(measurement.readingColumns,expectedReading,`${width}px: unexpected Reading Part grid column count`);
     assert.ok(measurement.priorityIconTopDelta<=5,`${width}px: priority icon is not aligned with the first text line; delta=${measurement.priorityIconTopDelta}`);
