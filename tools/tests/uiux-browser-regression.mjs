@@ -407,6 +407,24 @@ try {
   await page.waitForSelector('#flashTopicSearch');
   const flashSearchH=await page.locator('#flashTopicSearch').evaluate(el=>el.getBoundingClientRect().height);
   assert.ok(flashSearchH>=44,`#flashTopicSearch height must be >= 44px, got ${flashSearchH}`);
+  const flashTopicMetrics=await page.evaluate(()=>{
+    const cards=[...document.querySelectorAll('#flashTopicGrid .flash-topic-card')];
+    const refs=cards.map(card=>card.querySelector('.flash-topic-image svg use')?.getAttribute('href')||'');
+    return {
+      cardCount:cards.length,
+      imageCount:document.querySelectorAll('#flashTopicGrid img').length,
+      buttonCount:cards.filter(card=>card.tagName==='BUTTON').length,
+      symbolCount:refs.filter(ref=>ref.startsWith('#icon-topic-')&&!!document.getElementById(ref.slice(1))).length,
+      gridDisplay:getComputedStyle(document.querySelector('#flashTopicGrid')).display,
+      horizontalOverflow:document.querySelector('#flashTopicGrid').scrollWidth>document.querySelector('#flashTopicGrid').clientWidth+1
+    };
+  });
+  assert.equal(flashTopicMetrics.cardCount,45,'Flashcards must contain All + 32 topics + 12 macro groups');
+  assert.equal(flashTopicMetrics.imageCount,0,'Flashcard topic cards must not load legacy topic images');
+  assert.equal(flashTopicMetrics.buttonCount,45,'Every Flashcard topic must remain a button');
+  assert.equal(flashTopicMetrics.symbolCount,45,'Every Flashcard topic must resolve to a local SVG symbol');
+  assert.equal(flashTopicMetrics.gridDisplay,'grid','Flashcard topic selection must remain a grid');
+  assert.equal(flashTopicMetrics.horizontalOverflow,false,'Flashcard topic grid must not overflow horizontally');
 
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="settings"]').click());
   await page.waitForSelector('#reminderEnabled');

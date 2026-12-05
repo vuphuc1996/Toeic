@@ -1,23 +1,23 @@
-import { LocalNotificationProvider } from './notification-provider.js?__release=2.96.1';
-import { buildRobotLearningInsights } from './robot-learning-insights.js?__release=2.96.1';
-import { MOCK_MODES, createMockExam, getExamQuestions, getMockSectionForTime, scoreMockExam, countMockPool, isQuestionMockEligible } from './mock-engine.js?__release=2.96.1';
-import { buildMockScoreReadiness } from './mock-score-readiness.js?__release=2.96.1';
-import { archiveAllPracticeAnswersForRetry, archivePracticeAnswerForRetry, countAttemptedPracticeQuestions, ensurePracticeProgress, getPracticeAttemptCount, getPracticeAttemptHistory, recordPracticeAnswer, summarizePracticeProgress, stagePracticeChoice, getPracticeDraftChoice, getPracticeDraftEntries, isPracticeDraftSetComplete, summarizePracticeDraftSet, commitPracticeDraftSet } from './practice-progress.js?__release=2.96.1';
-import { chooseSentenceCompletionQuestion, validateSentenceCompletionBank } from './sentence-completion.js?__release=2.96.1';
-import { buildObjectiveResourceIndex, buildObjectiveCriterionIndex, ensureObjectiveProgress, recordObjectiveAttempt, recordExplanationRubric, summarizeAllObjectives, summarizeOutcomeCriteria, summarizeCriterionWeaknesses, listDueRecallItems } from './learning-outcome-progress.js?__release=2.96.1';
-import { recordFoundationAttempt, summarizeFoundationLesson, recordFoundationApplicationAttempt, summarizeFoundationApplication, recordFoundationRecallAttempt, listDueFoundationRecallItems, recordFoundationProductionAttempt, recordFoundationProductionRevision, summarizeFoundationOutcomeProgress, summarizeFoundationProductionPortfolio, buildFoundationProductionPortfolioMarkdown } from './foundation-evidence.js?__release=2.96.1';
-import { recordFoundationReadingAttempt, summarizeFoundationReading } from './foundation-reading-evidence.js?__release=2.96.1';
-import { recordFoundationListeningAttempt, summarizeFoundationListening } from './foundation-listening-evidence.js?__release=2.96.1';
-import { recordAlphabetSoundPractice, summarizeAlphabetSoundProgress } from './alphabet-sound-progress.js?__release=2.96.1';
-import { buildMockQuestionSchedule, getMockScheduledQuestion, getMockTransitionLeadIn, getMockQuestionTimeRemaining } from './mock-flow.js?__release=2.96.1';
-import { detectLegacyReleaseAdditionRepair } from './vocabulary-release-integrity.js?__release=2.96.1';
-import { createRobotBuddy } from './robot-buddy.js?__release=2.96.1';
-import { renderAdditionalFlashSenses } from './flashcard-senses.js?__release=2.96.1';
-import { getLearnerFacingRelatedGlossaryDefinition } from './related-glossary-quality.js?__release=2.96.1';
-import { createLearnerBackup, validateLearnerBackup } from './learner-data-backup.js?__release=2.96.1';
+import { LocalNotificationProvider } from './notification-provider.js?__release=2.96.2';
+import { buildRobotLearningInsights } from './robot-learning-insights.js?__release=2.96.2';
+import { MOCK_MODES, createMockExam, getExamQuestions, getMockSectionForTime, scoreMockExam, countMockPool, isQuestionMockEligible } from './mock-engine.js?__release=2.96.2';
+import { buildMockScoreReadiness } from './mock-score-readiness.js?__release=2.96.2';
+import { archiveAllPracticeAnswersForRetry, archivePracticeAnswerForRetry, countAttemptedPracticeQuestions, ensurePracticeProgress, getPracticeAttemptCount, getPracticeAttemptHistory, recordPracticeAnswer, summarizePracticeProgress, stagePracticeChoice, getPracticeDraftChoice, getPracticeDraftEntries, isPracticeDraftSetComplete, summarizePracticeDraftSet, commitPracticeDraftSet } from './practice-progress.js?__release=2.96.2';
+import { chooseSentenceCompletionQuestion, validateSentenceCompletionBank } from './sentence-completion.js?__release=2.96.2';
+import { buildObjectiveResourceIndex, buildObjectiveCriterionIndex, ensureObjectiveProgress, recordObjectiveAttempt, recordExplanationRubric, summarizeAllObjectives, summarizeOutcomeCriteria, summarizeCriterionWeaknesses, listDueRecallItems } from './learning-outcome-progress.js?__release=2.96.2';
+import { recordFoundationAttempt, summarizeFoundationLesson, recordFoundationApplicationAttempt, summarizeFoundationApplication, recordFoundationRecallAttempt, listDueFoundationRecallItems, recordFoundationProductionAttempt, recordFoundationProductionRevision, summarizeFoundationOutcomeProgress, summarizeFoundationProductionPortfolio, buildFoundationProductionPortfolioMarkdown } from './foundation-evidence.js?__release=2.96.2';
+import { recordFoundationReadingAttempt, summarizeFoundationReading } from './foundation-reading-evidence.js?__release=2.96.2';
+import { recordFoundationListeningAttempt, summarizeFoundationListening } from './foundation-listening-evidence.js?__release=2.96.2';
+import { recordAlphabetSoundPractice, summarizeAlphabetSoundProgress } from './alphabet-sound-progress.js?__release=2.96.2';
+import { buildMockQuestionSchedule, getMockScheduledQuestion, getMockTransitionLeadIn, getMockQuestionTimeRemaining } from './mock-flow.js?__release=2.96.2';
+import { detectLegacyReleaseAdditionRepair } from './vocabulary-release-integrity.js?__release=2.96.2';
+import { createRobotBuddy } from './robot-buddy.js?__release=2.96.2';
+import { renderAdditionalFlashSenses } from './flashcard-senses.js?__release=2.96.2';
+import { getLearnerFacingRelatedGlossaryDefinition } from './related-glossary-quality.js?__release=2.96.2';
+import { createLearnerBackup, validateLearnerBackup } from './learner-data-backup.js?__release=2.96.2';
 
 // Keep this release marker synchronized with data/manifest.json and sw.js.
-const APP_RELEASE_VERSION = '2.96.1';
+const APP_RELEASE_VERSION = '2.96.2';
 function releaseDataUrl(path, version = APP_RELEASE_VERSION) {
   const url = new URL(path, document.baseURI);
   url.searchParams.set('__release', version);
@@ -2404,10 +2404,20 @@ function flashTopicMatches(word,topic){if(topic==='ALL')return true;const group=
 function flashRecord(id){return state.words.find(w=>w.id===id)||null;}
 function flashStats(){const vals=Object.values(state.flashProgress);return {known:vals.filter(x=>(x.interval||0)>=3).length,due:vals.filter(x=>(x.dueAt||0)<=Date.now()&&(x.reps||0)>0).length,today:vals.filter(x=>x.lastSeen&&new Date(x.lastSeen).toDateString()===new Date().toDateString()).length};}
 function renderFlashHome(){
- const stats=flashStats();$('#flashKnownCount').textContent=stats.known;$('#flashDueCount').textContent=stats.due;$('#flashStreakCount').textContent=stats.today;$('#flashcardMasteryLabel').textContent=`${stats.known} từ đã ghi nhớ`;
- const cats=[{id:'ALL',label:'Học tổng hợp',description:'Trộn từ theo mức độ ghi nhớ',file:'office.webp',emoji:'🎯'},...state.categories.map(c=>({id:c.id,label:c.label,description:c.description,file:FLASH_TOPIC_META[c.id]?.file||'office.webp',emoji:FLASH_TOPIC_META[c.id]?.emoji||'📚'})),...FLASH_TOPIC_GROUPS];
+ const stats=flashStats();$('#flashKnownCount').textContent=stats.known;$('#flashDueCount').textContent=stats.due;$('#flashStreakCount').textContent=stats.today;$('#flashcardMasteryLabel').textContent=stats.known+' từ đã ghi nhớ';
+ const cats=[{id:'ALL',label:'Học tổng hợp',description:'Trộn từ theo mức độ ghi nhớ'},...state.categories.map(c=>({id:c.id,label:c.label,description:c.description})),...FLASH_TOPIC_GROUPS];
+ const groupIcons={SALES:'marketing',SUPPLY_CHAIN:'shipping',INSURANCE:'finance',MANUFACTURING:'facility',COMPLAINTS:'customer',PUBLIC_RELATIONS:'communication',RESEARCH:'technology',ENERGY:'environment',SAFETY:'health',PUBLIC_SERVICE:'legal',MEDIA:'event',PROJECT:'business'};
  const query=normalizeText($('#flashTopicSearch')?.value||'');
- $('#flashTopicGrid').innerHTML=cats.filter(c=>!query||normalizeText(`${c.label} ${c.description||''} ${c.id}`).includes(query)).map(c=>{const count=state.words.filter(w=>flashTopicMatches(w,c.id)).length;const meta=FLASH_TOPIC_META[c.id]||c;return `<button class="flash-topic-card" data-flash-topic="${escapeHtml(c.id)}" ${count<1?'disabled':''}><span class="flash-topic-image"><img loading="lazy" src="./assets/topics/${escapeHtml(meta.file||c.file||'office.webp')}" alt="Minh họa ${escapeHtml(c.label)}" decoding="async"></span><span class="flash-topic-copy"><strong><span class="flash-topic-title-icon" aria-hidden="true">${escapeHtml(meta.emoji||c.emoji||'📚')}</span>${escapeHtml(c.label)}</strong><small>${count} từ · ${escapeHtml(c.description||meta.desc||'')}</small></span><span class="flash-topic-arrow">→</span></button>`}).join('');
+ $('#flashTopicGrid').innerHTML=cats.filter(c=>!query||normalizeText(c.label+' '+(c.description||'')+' '+c.id).includes(query)).map(c=>{
+  const count=state.words.filter(w=>flashTopicMatches(w,c.id)).length;
+  const symbol=TOPIC_ICON_BY_ID[c.id]||groupIcons[c.id]||'office';
+  const description=c.description||'Học từ vựng theo ngữ cảnh.';
+  return '<button type="button" class="flash-topic-card" data-flash-topic="'+escapeHtml(c.id)+'"'+(count<1?' disabled':'')+'>'+
+   '<span class="flash-topic-image" aria-hidden="true">'+icon('topic-'+symbol)+'</span>'+
+   '<span class="flash-topic-copy"><strong>'+escapeHtml(c.label)+'</strong><small>'+count.toLocaleString('vi-VN')+' từ · '+escapeHtml(description)+'</small></span>'+
+   '<span class="flash-topic-arrow" aria-hidden="true">'+icon('arrow-right')+'</span>'+
+  '</button>';
+ }).join('');
 }
 function flashShuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
 function flashPickBatch(topic,size,exclude=[]){const now=Date.now(),pool=state.words.filter(w=>flashTopicMatches(w,topic)&&!exclude.includes(w.id));const due=pool.filter(w=>(state.flashProgress[w.id]?.dueAt||0)<=now);const ranked=flashShuffle(pool).sort((a,b)=>{const pa=state.flashProgress[a.id]||{},pb=state.flashProgress[b.id]||{};const score=x=>{const p=state.flashProgress[x.id]||{};return (p.lapses||0)*4+(p.dueAt&&p.dueAt<=now?8:0)-(p.interval||0)*.25;};return score(b)-score(a);});const dueRank=flashShuffle(due);const combined=[...dueRank,...ranked.filter(w=>!dueRank.some(d=>d.id===w.id))];return flashShuffle(combined.slice(0,Math.min(size,pool.length)));}

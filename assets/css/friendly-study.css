@@ -735,3 +735,34 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
   .topic-disc-indicator { display:grid; }
 }
 @media (prefers-reduced-motion:reduce) { .topic-disc { transition:none; } .topic-disc:hover { transform:none; } }
+
+
+/* v2.96.2 — Flashcard topic selectors share the inline SVG visual language. */
+.flash-topic-image {
+  flex: 0 0 56px;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  background: var(--flash-topic-icon-bg, #edf3f9);
+  color: var(--flash-topic-icon-color, #356b9c);
+}
+.flash-topic-image .ui-icon { width: 25px; height: 25px; }
+.flash-topic-image img { display: none; }
+.flash-topic-card:nth-child(6n + 1) .flash-topic-image { --flash-topic-icon-bg:#eaf2fb; --flash-topic-icon-color:#2d6498; }
+.flash-topic-card:nth-child(6n + 2) .flash-topic-image { --flash-topic-icon-bg:#eaf5ef; --flash-topic-icon-color:#39775b; }
+.flash-topic-card:nth-child(6n + 3) .flash-topic-image { --flash-topic-icon-bg:#f1edfa; --flash-topic-icon-color:#7355a5; }
+.flash-topic-card:nth-child(6n + 4) .flash-topic-image { --flash-topic-icon-bg:#fbf1e6; --flash-topic-icon-color:#94612e; }
+.flash-topic-card:nth-child(6n + 5) .flash-topic-image { --flash-topic-icon-bg:#e8f4f4; --flash-topic-icon-color:#28777b; }
+.flash-topic-card:nth-child(6n + 6) .flash-topic-image { --flash-topic-icon-bg:#f8edf1; --flash-topic-icon-color:#96546f; }
+.flash-topic-copy strong { display:block; line-height:1.35; }
+.flash-topic-arrow { display:grid; place-items:center; }
+.flash-topic-arrow .ui-icon { width:17px; height:17px; }
+@media (max-width:760px) {
+  .flash-topic-image { flex-basis:52px; width:52px; height:52px; }
+}
+@media (max-width:390px) {
+  .flash-topic-image { flex-basis:56px; width:56px; height:56px; }
+}
