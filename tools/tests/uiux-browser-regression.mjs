@@ -58,7 +58,18 @@ try {
       },
       {name:route,title:expectedTitles[route]},
       {timeout:10000}
-    );
+    ).catch(async error=>{
+      const diagnostic=await page.evaluate(name=>({
+        expected:name,
+        pageTitle:document.querySelector('#pageTitle')?.textContent.trim()||null,
+        activePages:[...document.querySelectorAll('.page.active')].map(el=>el.id),
+        expectedPageExists:!!document.querySelector(`#page-${name}.page`),
+        expectedHeading:(document.querySelector(`#page-${name} .page-heading h1`)||document.querySelector(`#page-${name} h1`))?.textContent.trim()||null,
+        activeElement:document.activeElement?{tag:document.activeElement.tagName,id:document.activeElement.id,className:typeof document.activeElement.className==='string'?document.activeElement.className:''}:null,
+        quickHelpOpen:document.querySelector('#quickHelpPanel')?.hidden===false
+      }),route);
+      throw new Error(`Navigation/focus failed for route ${route}: ${JSON.stringify(diagnostic)}; ${error.message}`);
+    });
     const state=await page.evaluate(name=>{
       const root=document.querySelector(`#page-${name}`);
       const heading=root?.querySelector('.page-heading h1')||root?.querySelector('h1')||document.querySelector('#pageTitle');
