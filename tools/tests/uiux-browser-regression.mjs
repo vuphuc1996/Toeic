@@ -26,12 +26,8 @@ try {
     ()=>document.querySelector('#metricWords')?.textContent.trim() && document.querySelector('#dictionarySearch'),
     {timeout:60000}
   );
-  // init() awaits initializeRobotCompanion() after loading the vocabulary and learner settings.
-  // Wait for the fresh-profile onboarding panel so the route matrix does not race the final init stage.
-  await page.waitForFunction(
-    ()=>document.querySelector('#quickHelpPanel')?.hidden===false,
-    {timeout:60000}
-  );
+  // Robot Buddy onboarding may already have been completed in the test context.
+  // Its optional auto-open must not gate Dictionary UI regression; the data-route case opens it explicitly when needed.
 
   // A fresh profile may auto-open Robot Buddy onboarding; close it before the route matrix.
   // A separate route case below deliberately reopens the panel and tests its focus hand-off.
