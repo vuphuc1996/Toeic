@@ -816,11 +816,26 @@ function updateOverview(){
 const TOPIC_ICON_BY_ID=Object.freeze({TIME:'time',OFFICE:'office',BUSINESS:'business',MEETING:'meeting',TRAVEL:'travel',TRANSPORT:'transport',HR:'hr',FINANCE:'finance',PURCHASING:'purchasing',CUSTOMER:'customer',SHIPPING:'shipping',TECHNOLOGY:'technology',MARKETING:'marketing',FACILITY:'facility',QUALITY:'quality',DAILY:'daily',LEGAL:'legal',HEALTH:'health',ENVIRONMENT:'environment',EDUCATION:'education',FOOD:'food',HOTEL:'hotel',EVENT:'event',COMMUNICATION:'communication',CONSTRUCTION:'construction',SHOPPING:'shopping',BANKING:'banking',CAREER:'career',WEATHER:'weather',HEALTHCARE:'healthcare',AIRPORT:'airport',REAL_ESTATE:'real-estate'});
 function rebuildTopicWordIndex(){
  const index=new Map();
+ const groupsBySource=new Map();
+ for(const group of FLASH_TOPIC_GROUPS){
+  for(const sourceId of group.sources){
+   let groups=groupsBySource.get(sourceId);
+   if(!groups){groups=[];groupsBySource.set(sourceId,groups);}
+   groups.push(group.id);
+  }
+ }
  for(const word of state.words||[]){
   const topics=new Set(Array.isArray(word.topics)?word.topics:[]);
+  const matchedGroups=new Set();
   for(const topicId of topics){
    let words=index.get(topicId);
    if(!words){words=[];index.set(topicId,words);}
+   words.push(word);
+   for(const groupId of groupsBySource.get(topicId)||[])matchedGroups.add(groupId);
+  }
+  for(const groupId of matchedGroups){
+   let words=index.get(groupId);
+   if(!words){words=[];index.set(groupId,words);}
    words.push(word);
   }
  }
@@ -2424,7 +2439,7 @@ const FLASH_TOPIC_GROUPS=[
  {id:'MEDIA',label:'Truyền thông & giải trí',description:'Nội dung, quảng bá, sự kiện và phương tiện',file:'event.svg',emoji:'🎬',sources:['MARKETING','COMMUNICATION','EVENT']},
  {id:'PROJECT',label:'Quản lý dự án',description:'Kế hoạch, tiến độ, cuộc họp và nguồn lực',file:'meeting.webp',emoji:'🗂️',sources:['BUSINESS','MEETING','TIME','FACILITY']}
 ];
-function flashTopicMatches(word,topic){if(topic==='ALL')return true;const group=FLASH_TOPIC_GROUPS.find(x=>x.id===topic);return group?group.sources.some(id=>(word.topics||[]).includes(id)):(word.topics||[]).includes(topic);}
+function flashTopicCandidates(topic='ALL'){return topic==='ALL'?state.words:(state.topicWordIndex.get(topic)||[]);}
 function flashRecord(id){return state.words.find(w=>w.id===id)||null;}
 function flashStats(){const vals=Object.values(state.flashProgress);return {known:vals.filter(x=>(x.interval||0)>=3).length,due:vals.filter(x=>(x.dueAt||0)<=Date.now()&&(x.reps||0)>0).length,today:vals.filter(x=>x.lastSeen&&new Date(x.lastSeen).toDateString()===new Date().toDateString()).length};}
 function renderFlashHome(){
@@ -2433,7 +2448,7 @@ function renderFlashHome(){
  const groupIcons={SALES:'marketing',SUPPLY_CHAIN:'shipping',INSURANCE:'finance',MANUFACTURING:'facility',COMPLAINTS:'customer',PUBLIC_RELATIONS:'communication',RESEARCH:'technology',ENERGY:'environment',SAFETY:'health',PUBLIC_SERVICE:'legal',MEDIA:'event',PROJECT:'business'};
  const query=normalizeText($('#flashTopicSearch')?.value||'');
  $('#flashTopicGrid').innerHTML=cats.filter(c=>!query||normalizeText(c.label+' '+(c.description||'')+' '+c.id).includes(query)).map(c=>{
-  const count=state.words.filter(w=>flashTopicMatches(w,c.id)).length;
+  const count=flashTopicCandidates(c.id).length;
   const symbol=TOPIC_ICON_BY_ID[c.id]||groupIcons[c.id]||'office';
   const description=c.description||'Học từ vựng theo ngữ cảnh.';
   return '<button type="button" class="flash-topic-card" data-flash-topic="'+escapeHtml(c.id)+'"'+(count<1?' disabled':'')+'>'+
@@ -2444,7 +2459,7 @@ function renderFlashHome(){
  }).join('');
 }
 function flashShuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
-function flashPickBatch(topic,size,exclude=[]){const now=Date.now(),pool=state.words.filter(w=>flashTopicMatches(w,topic)&&!exclude.includes(w.id));const due=pool.filter(w=>(state.flashProgress[w.id]?.dueAt||0)<=now);const ranked=flashShuffle(pool).sort((a,b)=>{const pa=state.flashProgress[a.id]||{},pb=state.flashProgress[b.id]||{};const score=x=>{const p=state.flashProgress[x.id]||{};return (p.lapses||0)*4+(p.dueAt&&p.dueAt<=now?8:0)-(p.interval||0)*.25;};return score(b)-score(a);});const dueRank=flashShuffle(due);const combined=[...dueRank,...ranked.filter(w=>!dueRank.some(d=>d.id===w.id))];return flashShuffle(combined.slice(0,Math.min(size,pool.length)));}
+function flashPickBatch(topic,size,exclude=[]){const now=Date.now(),pool=flashTopicCandidates(topic).filter(w=>!exclude.includes(w.id));const due=pool.filter(w=>(state.flashProgress[w.id]?.dueAt||0)<=now);const ranked=flashShuffle(pool).sort((a,b)=>{const pa=state.flashProgress[a.id]||{},pb=state.flashProgress[b.id]||{};const score=x=>{const p=state.flashProgress[x.id]||{};return (p.lapses||0)*4+(p.dueAt&&p.dueAt<=now?8:0)-(p.interval||0)*.25;};return score(b)-score(a);});const dueRank=flashShuffle(due);const combined=[...dueRank,...ranked.filter(w=>!dueRank.some(d=>d.id===w.id))];return flashShuffle(combined.slice(0,Math.min(size,pool.length)));}
 function startFlashSession(topic='ALL',includeIds=[]){const reviewIds=includeIds.slice(0,10);const words=reviewIds.map(flashRecord).filter(Boolean);const selected=words.length?words:flashPickBatch(topic,10);if(!selected.length){toast('Chủ đề này chưa có từ vựng.','error');return;}state.flashSession={topic,size:selected.length,words:selected,index:0,flipped:false,reviewIds};$('#flashQuiz').hidden=true;$('#flashResult').hidden=true;$('#flashSession').hidden=false;const topicLabel=FLASH_TOPIC_META[topic]?.label||FLASH_TOPIC_GROUPS.find(x=>x.id===topic)?.label||'Học tổng hợp';$('#flashSessionTitle').textContent=`${topicLabel} · ${selected.length} từ`;$('#flashSessionEyebrow').textContent=reviewIds.length?'REVIEW · ÔN TỪ CHƯA NHỚ':'VOCABULARY QUEST';renderFlashCard();openLearningFocus({kind:'flashcards',title:topicLabel,subtitle:'Chạm vào thẻ để lật xem nghĩa; chạm lần nữa để chuyển sang từ tiếp theo.',eyebrow:'FLASHCARD · Phiên học tập trung',elements:['#flashSession','#flashQuiz','#flashResult']});}
 function advanceFlashCard(){const ss=state.flashSession;if(!ss)return;if(!ss.flipped){ss.flipped=true;renderFlashCard();return;}ss.index++;ss.flipped=false;if(ss.index>=ss.words.length)finishFlashLearning();else renderFlashCard();}
 function renderFlashCard(){
