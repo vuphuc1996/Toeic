@@ -163,17 +163,23 @@ try {
       hasCounts:tiles.every(x=>!!x.querySelector('.letter-count')),columns:cols,rows:Math.ceil(tiles.length/(cols||1)),display:grid?getComputedStyle(grid).display:'',
       maxTileWidth:Math.max(0,...tiles.map(x=>x.getBoundingClientRect().width)),
       panelWidth:document.querySelector('.dictionary-letter-panel')?.getBoundingClientRect().width||0,
-      sidebarWidth:document.querySelector('.dictionary-side-panels')?.getBoundingClientRect().width||0};
+      topicPanelWidth:document.querySelector('.dictionary-topics-panel')?.getBoundingClientRect().width||0,
+      sidebarWidth:document.querySelector('.dictionary-side-panels')?.getBoundingClientRect().width||0,
+      topicCountIconsClear:[...(document.querySelectorAll('#topicShowcase [data-topic]'))].every(card=>{
+        const count=card.querySelector('.topic-disc-count'),icon=card.querySelector('.topic-disc-indicator');
+        return !count||!icon||count.getBoundingClientRect().right<=icon.getBoundingClientRect().left+1;
+      })};
   });
   assert.equal(alphabetState.count,27,'A-Z has All + 26 letters');
   assert.equal(alphabetState.selected,1,'one A-Z cell selected');
   assert.equal(alphabetState.hasAll,true,'All cell shows count');
   assert.equal(alphabetState.hasCounts,true,'all letters show count');
-  assert.equal(alphabetState.columns,3,'A-Z grid has three equal columns');
-  assert.equal(alphabetState.rows,9,'27 cells make nine rows');
+  assert.equal(alphabetState.columns,9,'desktop A-Z uses a wide nine-column grid');
+  assert.equal(alphabetState.rows,3,'27 cells fit into three horizontal rows');
   assert.equal(alphabetState.display,'grid','A-Z uses CSS grid');
-  assert.ok(alphabetState.maxTileWidth<=44,'desktop alphabet cells remain compact and do not span the full sidebar');
-  assert.ok(alphabetState.panelWidth<alphabetState.sidebarWidth*.65,'A-Z panel is narrower than the topic-card showcase');
+  assert.ok(alphabetState.maxTileWidth>=35&&alphabetState.maxTileWidth<=65,'A-Z cells use the available panel width without becoming oversized');
+  assert.ok(Math.abs(alphabetState.panelWidth-alphabetState.topicPanelWidth)<=2,'A-Z panel spans the same width as the topic panel');
+  assert.equal(alphabetState.topicCountIconsClear,true,'topic counts stay clear of the action icon in every card');
 
   for(const item of [[1366,2,1],[1280,2,1],[1024,1,0],[768,1,0],[390,1,0],[360,1,0],[320,1,0]]){
     const width=item[0],expectedWorkspace=item[1],expectedTopics=item[2];
@@ -227,6 +233,10 @@ try {
   await page.waitForFunction(()=>document.querySelector('#topicFilter')?.value==='BUSINESS');
   await page.locator('#dictionaryAlphabetRail [data-letter="A"]').click();
   assert.equal(await page.locator('#dictionaryAlphabetRail [data-letter="A"]').getAttribute('aria-pressed'),'true','mobile alphabet rail updates active letter');
+  const largeCount=page.locator('#dictionaryAlphabetRail [data-letter="A"] small');
+  await largeCount.evaluate(el=>{el.textContent='10.000';});
+  assert.equal(await largeCount.evaluate(el=>getComputedStyle(el).whiteSpace),'nowrap','five-digit alphabet counts stay on a single line on mobile/tablet');
+  assert.ok(await largeCount.evaluate(el=>el.scrollWidth<=el.clientWidth+1),'10.000 fits inside its mobile/tablet alphabet cell');
   await page.locator('#resetFilters').click();
   await page.setViewportSize({width:1366,height:900});
   await page.locator('#topicShowcase [data-topic=""]').click();
@@ -253,6 +263,20 @@ try {
   assert.equal(await page.locator('.data-info-disclosure').evaluate(el=>el.open),false,'data protection notes must be collapsed by default');
   assert.equal(await page.locator('.data-backup-disclosure').evaluate(el=>el.open),false,'full backup panel must be collapsed by default');
   assert.equal(await page.locator('.data-filter-disclosure').evaluate(el=>el.open),false,'data filters must be collapsed by default');
+  for(const width of [1366,390]){
+    await page.setViewportSize({width,height:900});
+    const alignment=await page.evaluate(()=>[...document.querySelectorAll('.data-info-disclosure>summary,.data-backup-disclosure>summary,.data-filter-disclosure>summary')].map(summary=>{
+      const arrow=summary.querySelector('.data-disclosure-chevron');
+      if(!arrow)return {valid:false};
+      const s=summary.getBoundingClientRect(),a=arrow.getBoundingClientRect();
+      const descriptor=summary.querySelector('.data-info-summary,.data-backup-summary-copy,small');
+      const d=descriptor?.getBoundingClientRect();
+      return {valid:Math.abs((s.top+s.height/2)-(a.top+a.height/2))<=1.5,noOverlap:!d||d.right<=a.left+1};
+    }));
+    assert.equal(alignment.length,3,width+'px all data disclosure rows expose aligned chevrons');
+    assert.equal(alignment.every(x=>x.valid&&x.noOverlap),true,width+'px disclosure chevrons stay centered and clear of text');
+  }
+  await page.setViewportSize({width:1366,height:900});
   assert.equal(await page.locator('#dataSearch').isVisible(),true,'data search must remain visible');
   assert.equal(await page.locator('#importButton').isVisible(),true,'Import must remain visible');
   assert.equal(await page.locator('#exportJsonButton').isVisible(),true,'Export JSON must remain visible');
@@ -271,6 +295,13 @@ try {
   await page.waitForFunction(()=>document.querySelector('#modalLayer')&&!document.querySelector('#modalLayer').hidden);
   assert.equal(await page.evaluate(()=>document.querySelector('#modalLayer').contains(document.activeElement)),true,'focus must enter the modal');
   assert.equal(await page.locator('.app-frame').evaluate(el=>el.inert),true,'application behind modal must be inert');
+  const modalShape=await page.locator('#modalDialog').evaluate(el=>{
+    const style=getComputedStyle(el);
+    return {radii:[style.borderTopLeftRadius,style.borderTopRightRadius,style.borderBottomRightRadius,style.borderBottomLeftRadius],overflow:style.overflow,contentOverflow:getComputedStyle(el.querySelector('.modal-content')).overflowY};
+  });
+  assert.equal(new Set(modalShape.radii).size,1,'detail modal uses symmetrical rounded corners on all sides');
+  assert.equal(modalShape.overflow,'hidden','modal clips content to its rounded outer shape');
+  assert.equal(modalShape.contentOverflow,'auto','modal content scrolls inside the rounded surface');
   for(let i=0;i<12;i++){
     await page.keyboard.press('Tab');
     assert.equal(await page.evaluate(()=>document.querySelector('#modalLayer').contains(document.activeElement)),true,'Tab must remain inside the modal');

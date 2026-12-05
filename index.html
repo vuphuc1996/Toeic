@@ -519,14 +519,14 @@
       <section class="page" id="page-data">
         <div class="page-heading compact-heading"><div><p class="eyebrow">Quản lý dữ liệu cá nhân</p><h1>Quản lý dữ liệu</h1><p class="muted">Quản lý từ vựng cá nhân trên thiết bị. Kho gốc trên GitHub luôn được bảo vệ, chỉ đọc.</p></div><button class="primary-button" id="addWordButton"><svg class="ui-icon button-icon"><use href="#icon-plus"></use></svg> Thêm từ mới</button></div>
         <details class="data-info-disclosure">
-          <summary><span class="data-info-icon"><svg class="ui-icon"><use href="#icon-shield-check"></use></svg></span><span class="data-info-summary"><strong>Kho từ vựng gốc luôn được bảo vệ</strong><small>Mở để xem cách lưu trữ và bảo vệ dữ liệu cá nhân</small></span><span class="data-disclosure-chevron" aria-hidden="true">⌄</span></summary>
-          <div class="data-info-copy"><p>Kho gốc được đọc từ GitHub và không thể sửa/xóa trực tiếp. Mọi từ bạn thêm, sửa hoặc ẩn chỉ tác động đến <strong>Từ vựng cá nhân</strong> trên thiết bị này. F5 không làm mất dữ liệu; hãy Export để sao lưu hoặc chuyển sang thiết bị khác.</p><ul><li>Tiến độ và từ vựng cá nhân lưu trong IndexedDB trên thiết bị.</li><li>Không gửi lịch sử học lên máy chủ.</li><li>Export JSON/CSV để sao lưu từ vựng; dùng sao lưu toàn bộ để chuyển cả tiến độ và lịch sử học.</li></ul></div>
+          <summary><span class="data-info-icon"><svg class="ui-icon"><use href="#icon-shield-check"></use></svg></span><span class="data-info-summary"><strong>Kho từ vựng gốc</strong><small>Nguồn dữ liệu chuẩn · Chỉ đọc</small></span><span class="data-disclosure-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="data-info-copy"><p>Thư viện gốc là nguồn dữ liệu chuẩn và không thể chỉnh sửa trực tiếp. Từ bạn thêm, cập nhật hoặc ẩn được lưu riêng trong không gian cá nhân trên thiết bị.</p><ul><li>Từ vựng cá nhân và tiến độ học được lưu trên thiết bị.</li><li>Lịch sử học không được gửi lên máy chủ.</li><li>Sử dụng chức năng xuất hoặc sao lưu toàn bộ để khôi phục dữ liệu trên thiết bị khác.</li></ul></div>
         </details>
         <details class="panel data-backup-panel data-backup-disclosure" aria-labelledby="learnerBackupTitle">
-          <summary class="data-backup-summary"><span class="data-backup-summary-copy"><strong id="learnerBackupTitle">Sao lưu toàn bộ dữ liệu học tập</strong><small>Tiến độ, lịch sử, bài thi thử, cấu hình và từ vựng cá nhân</small></span><span class="data-disclosure-chevron" aria-hidden="true">⌄</span></summary>
-          <div class="data-backup-content"><p class="muted">Tạo tệp sao lưu để chuyển dữ liệu học tập sang thiết bị khác hoặc khôi phục sau này.</p>
+          <summary class="data-backup-summary"><span class="data-backup-summary-copy"><strong id="learnerBackupTitle">Sao lưu toàn bộ</strong><small>Tiến độ, lịch sử học và từ vựng cá nhân</small></span><span class="data-disclosure-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="data-backup-content"><p class="muted">Tạo bản sao lưu để khôi phục hoặc chuyển dữ liệu sang thiết bị khác.</p>
             <div class="toolbar-actions"><button class="secondary-button" id="restoreLearnerBackupButton" type="button">Khôi phục bản sao lưu</button><button class="primary-button" id="exportLearnerBackupButton" type="button">Sao lưu toàn bộ</button><input id="learnerBackupFile" type="file" accept=".json,application/json" hidden></div>
-            <p class="muted" id="learnerBackupStatus" role="status">Bản sao lưu toàn bộ khác với Export từ vựng JSON/CSV ở bên dưới.</p>
+            <p class="muted" id="learnerBackupStatus" role="status">Bản sao lưu bao gồm tiến độ, lịch sử và từ vựng cá nhân.</p>
           </div>
         </details>
         <div class="stale-override-note" id="staleOverrideNote" hidden></div>

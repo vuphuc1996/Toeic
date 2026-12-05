@@ -71,7 +71,7 @@ assert.ok(app.includes('function renderDictionaryAlphabet()'), 'dictionary A–Z
 assert.ok(dictionarySource.includes("$('#dictionaryAlphabetRail')") && dictionarySource.includes("querySelectorAll('[data-letter]')"), 'desktop and swipeable A–Z pressed states must stay synchronized');
 assert.ok(app.includes('class="letter-tile'), 'A–Z controls must use the shared tile pattern');
 assert.ok(friendly.includes('.dictionary-word-row:focus-visible') && friendly.includes('.dictionary-word-card:focus-visible'), 'row-level detail targets have visible keyboard focus');
-assert.ok(friendly.includes('grid-template-columns:repeat(3,minmax(0,1fr))'), 'A-Z grid uses three columns and nine rows');
+assert.ok(friendly.includes('grid-template-columns:repeat(9,minmax(0,1fr))'), 'desktop A-Z grid uses nine columns and three rows');
 assert.ok(html.includes('id="dictionaryFilterRails"') && html.includes('id="dictionaryTopicRail"') && html.includes('id="dictionaryAlphabetRail"'), 'tablet/mobile topic and A-Z filters are available as swipeable rails');
 assert.ok(html.includes('class="dictionary-filter-disclosure"') && !html.includes('27 ô · 9 hàng'), 'tablet/mobile filters can collapse and grid dimensions are not displayed');
 assert.ok(!html.slice(html.indexOf('id="page-dictionary"'),html.indexOf('id="page-flashcards"')).includes('Quản lý dữ liệu</button>'), 'Dictionary heading does not duplicate Data Management');
@@ -119,3 +119,8 @@ assert.match(friendly, /\.reminder-toggle input:focus-visible \+ i/);
 assert.match(friendly, /scroll-padding-bottom:calc\(82px \+ env\(safe-area-inset-bottom\)\)/);
 
 console.log('UI/UX accessibility source regression PASS: modal/focus wiring, Learning Focus trap, safe navigation guard, CSS scale tokens, focus contrast hooks, forced-colors/non-color states, and skip-link target.');
+
+assert.ok(friendly.includes('.topic-disc-count') && friendly.includes('text-overflow:ellipsis') && friendly.includes('.topic-disc-indicator'), 'topic counts are clipped within their own column before the icon');
+assert.ok(friendly.includes('.dictionary-letter-chip small') && friendly.includes('white-space:nowrap'), 'five-digit A-Z rail counts cannot wrap across lines');
+assert.ok(friendly.includes('.modal-layer .modal') && friendly.includes('border-radius:18px!important') && friendly.includes('overflow:hidden'), 'detail dialogs keep equal rounded corners and clip content');
+assert.ok(friendly.includes('.data-disclosure-chevron') && friendly.includes('align-self:center'), 'data management chevrons share a centered alignment rule');
