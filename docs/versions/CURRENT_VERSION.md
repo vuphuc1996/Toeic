@@ -1,13 +1,14 @@
-# Current Version — TOEIC Dictionary v2.96.0
+# Current Version — TOEIC Dictionary v2.96.5
 
-- Current candidate release: **v2.96.0 — UI/UX Hardening + IPA-015 + Batches 037–040 (+82 words) + Editorial Remediation + Glossary Batch 049** on branch `candidate`.
-- Current source: **v2.96.0**.
-- Release package: `TOEIC_Dictionary_v2.96.0_FullSource.zip`. **NOT GENERATED**; this is the registered package name only.
-- Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.96.0.md`.
-- Runtime version markers: data/manifest.json, package.json, index.html, assets/js/app.js, assets/js/mock-engine.js and sw.js are synchronized to v2.96.0.
-- Service Worker cache revision: `friendly-study-v24`; cache-busted app-shell, CSS and JS resources use `__release=2.96.0`.
-- Candidate branch baseline HEAD: `52426d8856d5a525cdafcf9d6cecce17c1b0eef9` (pre-commit v2.95.99 UI/UX base; predecessor v2.95.99 validated SHA `7907c65d5ebb7d90138c65f420aade6a5c7bb70a`, Validate run 47090996162 / Pages run 47090994647; historical v2.95.98 SHA `c8e4fba09881ae6a0be48ccd6979fe541ae21880`, Validate run 47057554605 / Pages run 47057552308).
-- Validated application/data source SHA: `PENDING` (pending v2.96.0 exact-SHA remote push & workflow execution; historical v2.95.87 validated SHA `9a469e8b35fe50aac8c23a41640fb7d2741cd095` ran Validate 46348913430 / Pages 46348913087).
+- Current candidate release: **v2.96.5 — Professional Vocabulary & Flashcard Topic Cards + Inline SVG Artwork + PWA Precache Reduction** on branch `candidate`.
+- Current source: **v2.96.5**. The vocabulary and learning-data baseline is carried forward unchanged from v2.96.0.
+- Release package: `TOEIC_Dictionary_v2.96.5_FullSource.zip`. **NOT GENERATED**; this is the registered package name only.
+- Data quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.96.0.md` remains the historical data-quality baseline, not a v2.96.5 UI audit.
+- Runtime version markers: data/manifest.json, package.json, index.html, assets/js/app.js, assets/js/mock-engine.js and sw.js are synchronized to v2.96.5.
+- Service Worker cache revision: `friendly-study-v29`; cache-busted app-shell, CSS and JS resources use `__release=2.96.5`.
+- Topic artwork: Vocabulary (33 cards) and Flashcards (45 cards) use the local inline SVG sprite; the former 24 topic image assets remain in the repository but are no longer referenced by the UI or precached by Service Worker. Listening Part 1 assets remain unchanged.
+- Candidate branch baseline for this UI pass: `1c8a61ced30c5f08994588941f7fdcd57d20e4df`. The current candidate includes this release's topic UI, accessibility/browser regression coverage, PWA precache adjustment and release-governance test maintenance.
+- Validated application/data source SHA: **PENDING** exact-SHA validation for the final candidate commit.
 - Source Release Accepted: **PENDING** independent source review and exact-SHA release acceptance.
 - Candidate CI Verified: **PENDING** remote push and GitHub Actions Validate run for v2.96.0; local validation suite & Playwright headless Chromium UI/UX regression **PASS**.
 - Pages Deployment Verified: **PENDING** remote push and GitHub Pages workflow run for v2.96.0.
@@ -15,7 +16,9 @@
 - FullSource Package Accepted: **PENDING**; the registered zip has not been generated or independently checked.
 - Production Deployment Accepted on `main`: **NOT ACCEPTED**. Protected main baseline remains 256ca21461e78a7685bed773ddd622a64050e33a; no promotion is authorized.
 
-## Vocabulary inventory
+## Vocabulary inventory — carried forward unchanged from v2.96.0
+
+The following counts describe the v2.96.0 data snapshot carried by this UI-only release. This pass did not add, remove, or rewrite canonical vocabulary records.
 
 - Canonical headwords: **1,573**, increased from **1,491** in v2.95.99, **1,441** in v2.95.98, and 1,434 in v2.95.97.
 - Batches 037–040 promote **82** source-verified TOEIC/finance/accounting/taxation entries (61 nouns, 15 adjectives, 4 verbs, 2 adverbs), append-only, with 82/82 exact Cambridge US IPA populated (`insurer-n` `FD001` collocation corrected to `commercial insurer`).
@@ -26,14 +29,19 @@
 - Current US IPA populated: **1,443 / 1,573 (91.74%)**; blank review backlog: **130 (8.26%)**.
 - Exclusive blank-IPA classification re-verified in IPA-015: 107 multi-word compounds + 5 multi-POS + 4 competing US variants + 14 policy-locked/specialized = 130 (historical milestone before IPA-008/009 was 182).
 
-## Learning and assessment inventory
+## Learning and assessment inventory — carried forward unchanged from v2.96.0
 
 - Foundation and guided pathway stage presence: **6/6**.
 - Listening inventory: 311 raw questions; 102 mock-approved; 196 reserve-pending independent review; 298 potentially available after all reserve approvals; 13 practice-only Part 4 items remain excluded from Mock.
 - Reading: 200 mock-approved questions; 87 Part 7 reserve questions; separate Part 5 review-only pool: 80 questions.
-- These counts retain existing eligibility rules. No Listening/Reading/Grammar question, choice ID, answer key, scoring formula, Mock eligibility flag or reserve status was changed in v2.96.0.
+- These counts retain existing eligibility rules. No Listening/Reading/Grammar question, choice ID, answer key, scoring formula, Mock eligibility flag or reserve status was changed in v2.96.5.
 
 ## Candidate change and verification record
+
+- v2.96.5 topic UI update: replaces the Vocabulary horizontal image rail with a responsive 4/3/2/1-column grid and adds live per-topic counts; unifies the Flashcard topic thumbnails with the same 45-card SVG system.
+- v2.96.5 PWA update: removes 24 legacy topic-image URLs from both Service Worker `OPTIONAL` and `APP_SHELL` precache lists. Original topic image files are retained; listening assets are unchanged.
+- v2.96.5 regression coverage: responsive breakpoints/no-overflow, topic card counts, SVG-symbol resolution, selection state, no topic-image requests, PWA precache policy, and release marker coherence.
+- v2.96.5 does not change IndexedDB v1 schema, learner records, vocabulary canonical IDs/headwords, practice content IDs/answer keys, Mock eligibility/reserve logic, or backend architecture.
 
 - IPA-015 re-audit report: docs/reports/US_IPA_REVIEW_BATCH_015_v2.96.0.md.
 - Missing US IPA report: docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.96.0.md.
@@ -46,6 +54,6 @@
 
 ## Branch governance
 
-- Development branch: candidate. All v2.96.0 changes are candidate-only.
+- Development branch: candidate. The v2.96.0 data snapshot and v2.96.5 UI/PWA changes remain candidate-only.
 - Protected production comparison: main at 256ca21461e78a7685bed773ddd622a64050e33a.
 - Candidate is not promoted. Production Deployment Accepted on main remains NOT ACCEPTED.
