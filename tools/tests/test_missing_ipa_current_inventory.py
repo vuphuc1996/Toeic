@@ -49,7 +49,20 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         self.assertEqual(len(actual), len(expected))
 
     def test_current_release_ipa_balance_reconciles_to_manifest(self):
-        self.assertEqual(self.manifest["version"], "2.96.0")
+        package = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
+        app_source = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+        html_source = (ROOT / "index.html").read_text(encoding="utf-8")
+        worker_source = (ROOT / "sw.js").read_text(encoding="utf-8")
+        app_version = re.search(r"const APP_RELEASE_VERSION = ['\"]([^'\"]+)['\"]", app_source)
+        html_version = re.search(r"<meta name=\"app-release\" content=\"([^\"]+)\"", html_source)
+        worker_version = re.search(r"const VERSION = ['\"]([^'\"]+)['\"]", worker_source)
+        self.assertIsNotNone(app_version, "APP_RELEASE_VERSION marker must exist")
+        self.assertIsNotNone(html_version, "HTML app-release marker must exist")
+        self.assertIsNotNone(worker_version, "Service Worker VERSION marker must exist")
+        self.assertEqual(self.manifest["version"], package["version"])
+        self.assertEqual(self.manifest["version"], app_version.group(1))
+        self.assertEqual(self.manifest["version"], html_version.group(1))
+        self.assertEqual(self.manifest["version"], worker_version.group(1))
         self.assertEqual(self.manifest["totalWords"], 1573)
         populated = sum(
             bool((row.get("phonetic") or {}).get("us", "").strip())
