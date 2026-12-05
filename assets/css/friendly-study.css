@@ -1464,3 +1464,13 @@ body[data-theme="friendly-study"] {
   .practice-more-modes > summary,
   .foundation-portfolio-toggle { transition:none; }
 }
+
+
+/* Keep compact Learning Focus controls above the 44px touch-target floor. */
+#learningFocusContent .primary-button,
+#learningFocusContent .secondary-button,
+#learningFocusContent .text-button,
+.learning-focus-dialog .primary-button,
+.learning-focus-dialog .secondary-button {
+  min-height:44px;
+}
