@@ -735,4 +735,3 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
   .topic-disc-indicator { display:grid; }
 }
 @media (prefers-reduced-motion:reduce) { .topic-disc { transition:none; } .topic-disc:hover { transform:none; } }
-
