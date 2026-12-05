@@ -864,6 +864,23 @@ function syncTopicShowcaseSelection(topicId=$('#topicFilter')?.value||''){
   button.setAttribute('aria-pressed',String(selected));
  });
 }
+function renderDictionaryAlphabet(){
+ const host=$('#alphabetFilter');if(!host)return;
+ const counts=new Map(ALPHABET.map(letter=>[letter,0]));
+ for(const word of state.words||[]){
+  const first=String(word.word||'').trim().charAt(0).toUpperCase();
+  if(counts.has(first))counts.set(first,counts.get(first)+1);
+ }
+ const allCount=(state.words||[]).length;
+ const buttons=[{letter:'',label:'ALL',count:allCount,all:true},...ALPHABET.map(letter=>({letter,label:letter,count:counts.get(letter)||0}))];
+ host.innerHTML=buttons.map(item=>{
+  const selected=(state.activeLetter||'')===item.letter;
+  const label=item.all?'Tất cả từ vựng':'Lọc từ bắt đầu bằng '+item.letter;
+  return '<button type="button" class="letter-tile'+(item.all?' letter-tile-all':'')+(selected?' selected':'')+'" data-letter="'+item.letter+'" aria-label="'+label+', '+item.count.toLocaleString('vi-VN')+' từ" aria-pressed="'+String(selected)+'"'+(!item.all&&item.count===0?' disabled':'')+'>'+
+   '<span class="letter-mark">'+item.label+'</span><span class="letter-count">'+item.count.toLocaleString('vi-VN')+'</span></button>';
+ }).join('');
+ host.dataset.ready='true';
+}
 function populateFilters(){
   const options=state.categories.map(c=>`<option value="${escapeHtml(c.id)}">${escapeHtml(c.label)}</option>`).join('');
   $('#topicFilter').innerHTML='<option value="">Tất cả chủ đề</option>'+options;
