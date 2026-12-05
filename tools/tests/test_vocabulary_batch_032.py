@@ -142,15 +142,13 @@ class VocabularyBatch032Tests(unittest.TestCase):
         self.assertEqual(self.batch["cefrDelta"], delta)
         self.assertEqual(self.manifest["cefrLevels"], canonical_cefr_distribution(self.canonical))
 
-    def test_canonical_baseline_matches_the_v29599_inventory_before_later_additions(self):
-        later_release_ids = set(current_release_addition_ids())
-        historical_ids = sorted(set(self.canonical) - later_release_ids)
-        self.assertEqual(self.baseline["count"], 1491)
-        self.assertEqual(len(historical_ids), 1491)
-        self.assertEqual(self.baseline["ids"], historical_ids)
+    def test_canonical_baseline_matches_the_full_current_release_inventory(self):
+        canonical_ids = sorted(self.canonical)
+        self.assertEqual(self.baseline["count"], len(canonical_ids))
+        self.assertEqual(self.baseline["ids"], canonical_ids)
         self.assertEqual(
             self.baseline["idSetSha256"],
-            hashlib.sha256("\n".join(historical_ids).encode("utf-8")).hexdigest(),
+            hashlib.sha256("\n".join(canonical_ids).encode("utf-8")).hexdigest(),
         )
 
     def test_source_and_ipa_policy_is_explicit(self):
@@ -172,8 +170,16 @@ class VocabularyBatch032Tests(unittest.TestCase):
             with self.subTest(letter=letter):
                 entry = next(item for item in self.manifest["letters"] if item["letter"] == letter)
                 document = read_json(entry["file"].removeprefix("./"))
-                prefix = copy.deepcopy(document["words"][:previous_count])
-                suffix = document["words"][previous_count:]
+                historical_words = [
+                    row for row in document["words"]
+                    if row["id"] not in current_release_ids
+                ]
+                prefix = copy.deepcopy(historical_words[:previous_count])
+                suffix = historical_words[previous_count:]
+                current_suffix = [
+                    row for row in document["words"]
+                    if row["id"] in current_release_ids
+                ]
                 for row in prefix:
                     expected_ipa = self.ipa_operations.get(row["id"])
                     if expected_ipa:
@@ -214,17 +220,17 @@ class VocabularyBatch032Tests(unittest.TestCase):
                     row["id"] for row in self.batch36["words"]
                     if row["word"][0].upper() == letter
                 ]
-                historical_suffix = [row for row in suffix if row["id"] not in current_release_ids]
-                current_suffix = [row for row in suffix if row["id"] in current_release_ids]
                 self.assertEqual(
-                    [row["id"] for row in historical_suffix],
+                    [row["id"] for row in suffix],
                     expected_suffix + batch33_suffix + batch34_suffix + batch35_suffix + batch36_suffix,
                 )
                 expected_current_suffix = [
-                    row["id"] for row in read_json("data/vocabulary/batch-037.json")["words"]
-                    + read_json("data/vocabulary/batch-038.json")["words"]
-                    + read_json("data/vocabulary/batch-039.json")["words"]
-                    + read_json("data/vocabulary/batch-040.json")["words"]
+                    row["id"] for row in (
+                        read_json("data/vocabulary/batch-037.json")["words"]
+                        + read_json("data/vocabulary/batch-038.json")["words"]
+                        + read_json("data/vocabulary/batch-039.json")["words"]
+                        + read_json("data/vocabulary/batch-040.json")["words"]
+                    )
                     if row["word"][0].upper() == letter
                 ]
                 self.assertEqual([row["id"] for row in current_suffix], expected_current_suffix)
