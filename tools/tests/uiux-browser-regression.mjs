@@ -223,7 +223,7 @@ try {
   }
 
   // The compact tablet rail must scroll to all 12 navigation destinations in landscape/short viewports.
-  for(const vp of [{width:844,height:390},{width:800,height:600}]){
+  for(const vp of [{width:844,height:390},{width:821,height:600}]){
     await page.setViewportSize(vp);
     await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
     const rail=await page.evaluate(()=>{
