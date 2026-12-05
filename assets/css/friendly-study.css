@@ -417,7 +417,7 @@ body[data-theme="friendly-study"] :where(a[href],button:not(:disabled),input:not
   max-width:100%;
 }
 #learningFocusContent .listening-speed-row select {
-  min-height:44px; padding:8px 10px; font-size:14px; line-height:1.4;
+  min-height:46px; padding:8px 10px; font-size:14px; line-height:1.4;
 }
 
 /* Responsive topbar and active mock header fixes across narrow and short-landscape viewports. */
