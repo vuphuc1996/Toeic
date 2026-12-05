@@ -1164,3 +1164,40 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
  .data-filter-disclosure>summary small{max-width:120px;font-size:10px}
 }
 @media(max-width:360px){.data-filter-disclosure>summary small{max-width:88px;font-size:9px}}
+
+
+/* v2.96.8 candidate UI polish — product hierarchy, filter clarity and answer states. */
+@media (min-width:1121px){
+ #page-dictionary .dictionary-filter-summary,
+ #page-dictionary .dictionary-filter-rails{display:none!important}
+ #page-dictionary .dictionary-filter-disclosure{border:0;background:transparent}
+ #page-dictionary .dictionary-filter-body{display:grid!important;gap:8px}
+}
+#page-dictionary .topic-disc-copy{align-items:flex-start}
+#page-dictionary .topic-disc-copy strong{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 5px;max-width:100%;min-width:0;overflow:visible;line-height:1.32}
+#page-dictionary .topic-disc-title{min-width:0;overflow-wrap:anywhere}
+#page-dictionary .topic-disc-count{display:inline;color:var(--topic-icon-color,var(--ds-color-brand));width:auto;max-width:100%;margin:0;padding:0;border:0;border-radius:0;background:transparent;font-size:var(--ds-font-caption);font-weight:760;line-height:1.25;white-space:nowrap;overflow:visible;text-overflow:clip}
+#page-dictionary .topic-disc-copy small{max-width:100%}
+.dictionary-filter-chevron,.data-disclosure-chevron{display:grid;place-items:center;align-self:center;justify-self:end;flex:0 0 30px;width:30px;height:30px;margin-left:auto;border:1px solid var(--ds-color-border);border-radius:9px;background:var(--ds-color-surface-subtle);color:var(--ds-color-muted);transition:transform 160ms ease,background-color 160ms ease,color 160ms ease}
+.dictionary-filter-chevron .disclosure-chevron,.data-disclosure-chevron .disclosure-chevron{width:16px;height:16px}
+.dictionary-filter-disclosure[open] .dictionary-filter-chevron,.data-info-disclosure[open] .data-disclosure-chevron,.data-backup-disclosure[open] .data-disclosure-chevron,.data-filter-disclosure[open] .data-disclosure-chevron{transform:rotate(180deg);background:var(--ds-color-brand-soft);color:var(--ds-color-brand)}
+@media(min-width:1121px){#page-dictionary .dictionary-filter-summary{display:none!important}}
+#page-progress > .level-meter-panel{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(180px,.8fr);align-items:center;column-gap:20px;row-gap:8px;margin:0 0 var(--ds-space-4)}
+#page-progress > .level-meter-panel .level-meter-track,#page-progress > .level-meter-panel .level-meter-scale{grid-column:1/-1}
+#page-progress > .level-meter-panel .level-meter-copy .muted{max-width:64ch}
+@media(max-width:640px){#page-progress > .level-meter-panel{grid-template-columns:minmax(0,1fr);gap:10px}#page-progress > .level-meter-panel .level-meter-track,#page-progress > .level-meter-panel .level-meter-scale{grid-column:auto}}
+.practice-dashboard-grid{grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);align-items:stretch}
+.practice-dashboard-grid .practice-side{height:100%;align-content:stretch}
+.practice-dashboard-grid .practice-side .weak-panel{height:100%;min-height:100%}
+@media(max-width:760px){.practice-dashboard-grid{grid-template-columns:minmax(0,1fr)}.practice-dashboard-grid .practice-side .weak-panel{height:auto;min-height:0}}
+#page-flashcards .compact-heading .muted,#page-grammar .compact-heading .muted,#page-reading .compact-heading .muted,#page-listening .compact-heading .muted{display:block;max-width:100%;margin-top:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:var(--ds-line-body)}
+#page-dictionary .topic-disc-copy strong,#page-data .data-info-summary strong,#page-data .data-backup-summary-copy strong{font-size:var(--ds-font-label)}
+#page-dictionary .topic-disc-copy small,#page-data .data-info-copy,#page-data .data-backup-content,#page-data .data-filter-disclosure>summary small{font-size:var(--ds-font-support);line-height:var(--ds-line-body)}
+#page-data .data-info-summary small,#page-data .data-backup-summary-copy small{font-size:var(--ds-font-caption)}
+#flashResult.is-all-correct{border-color:var(--ds-color-success)!important;background:var(--ds-color-success-soft)!important}
+#flashResult.is-mixed{border-color:var(--ds-color-warning)!important;background:var(--ds-color-warning-soft)!important}
+#flashResult.is-all-wrong{border-color:var(--ds-color-danger)!important;background:var(--ds-color-danger-soft)!important}
+.mock-part-result.is-all-correct{border-color:var(--ds-color-success);background:var(--ds-color-success-soft)}
+.mock-part-result.is-mixed{border-color:var(--ds-color-warning);background:var(--ds-color-warning-soft)}
+.mock-part-result.is-all-wrong{border-color:var(--ds-color-danger);background:var(--ds-color-danger-soft)}
+#mockPoolStats[hidden],#mockPoolReadiness[hidden],#toeicScoreReadiness[hidden]{display:none!important}

@@ -124,3 +124,21 @@ assert.ok(friendly.includes('.topic-disc-count') && friendly.includes('text-over
 assert.ok(friendly.includes('.dictionary-letter-chip small') && friendly.includes('white-space:nowrap'), 'five-digit A-Z rail counts cannot wrap across lines');
 assert.ok(friendly.includes('.modal-layer .modal') && friendly.includes('border-radius:18px!important') && friendly.includes('overflow:hidden'), 'detail dialogs keep equal rounded corners and clip content');
 assert.ok(friendly.includes('.data-disclosure-chevron') && friendly.includes('align-self:center'), 'data management chevrons share a centered alignment rule');
+
+assert.ok(!html.includes('class="ds-buddy-bubble"'), 'Home page omits redundant Buddy banner');
+assert.ok(html.includes('<symbol id="icon-chevron-down"'), 'Disclosure chevron uses the shared SVG symbol');
+assert.doesNotMatch(html, /⌄/, 'Text-glyph disclosure arrows are replaced by the shared icon');
+assert.match(html, /data-page="flashcards"[^>]*>[\\s\\S]*?#icon-book-open/, 'Flashcards navigation shares the Vocabulary book icon');
+assert.ok(html.indexOf('id="learningLevelLabel"') < html.indexOf('id="toeicProgressPanel"'), 'Personal learning index appears before Progress detail');
+assert.ok(!html.includes('class="progress-page-intro"'), 'Redundant Progress paragraph is removed');
+assert.ok(!html.includes('class="settings-shortcut-panel"'), 'Practice page no longer duplicates Settings entry');
+assert.match(html, /id="mockPoolStats" hidden/);
+assert.match(html, /id="mockPoolReadiness" hidden/);
+assert.match(html, /id="toeicScoreReadiness" hidden/);
+assert.doesNotMatch(html, /class="panel listening-intro"/, 'Listening no longer repeats its TTS disclaimer');
+assert.ok(html.includes('Part 1–4 · Câu hỏi–đáp, hội thoại và thông báo · Giọng tiếng Anh Mỹ/Anh'));
+assert.ok(app.includes("$('#flashResult').classList.add(good.length===pending.answers.length?'is-all-correct':good.length===0?'is-all-wrong':'is-mixed')"), 'Flashcard result receives aggregate outcome state');
+assert.ok(app.includes('mock-part-result ${item.correct===item.questions?'), 'Mock Part cards receive per-Part outcome state');
+assert.ok(friendly.includes('#page-data .data-info-summary strong') && friendly.includes('#page-dictionary .topic-disc-copy strong'), 'Vocabulary and Data Management share typography tokens');
+assert.ok(friendly.includes('#flashResult.is-mixed') && friendly.includes('#flashResult.is-all-correct') && friendly.includes('#flashResult.is-all-wrong'), 'Flashcard results distinguish perfect, mixed and incorrect outcomes');
+assert.ok(friendly.includes('#page-dictionary .dictionary-filter-rails{display:none!important}') && friendly.includes('@media (min-width:1121px)'), 'Desktop hides tablet/mobile rails but retains detailed filters');

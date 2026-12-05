@@ -152,6 +152,7 @@ try {
   assert.equal(topicShowcase.selectedCount,1,'one topic filter is selected');
   assert.notEqual(topicShowcase.countColor,'rgb(255, 255, 255)','topic counts must not use white text');
   assert.equal(topicShowcase.gridDisplay,'grid','topic cards use CSS grid');
+  assert.equal(await page.locator('#topicShowcase .topic-disc-count').first().evaluate(el=>el.parentElement===el.closest('.topic-disc-copy strong')),true,'topic count follows title on title line');
   assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),true,'desktop advanced filters stay visible by default');
   assert.equal(await page.locator('#dictionaryFilterSummary').isVisible(),false,'desktop hides the compact filter summary');
 
@@ -271,10 +272,10 @@ try {
       const s=summary.getBoundingClientRect(),a=arrow.getBoundingClientRect();
       const descriptor=summary.querySelector('.data-info-summary,.data-backup-summary-copy,small');
       const d=descriptor?.getBoundingClientRect();
-      return {valid:Math.abs((s.top+s.height/2)-(a.top+a.height/2))<=1.5,noOverlap:!d||d.right<=a.left+1};
+      return {valid:Math.abs((s.top+s.height/2)-(a.top+a.height/2))<=1.5,noOverlap:!d||d.right<=a.left+1,icon:arrow.querySelector('svg use')?.getAttribute('href')==='#icon-chevron-down'};
     }));
     assert.equal(alignment.length,3,width+'px all data disclosure rows expose aligned chevrons');
-    assert.equal(alignment.every(x=>x.valid&&x.noOverlap),true,width+'px disclosure chevrons stay centered and clear of text');
+    assert.equal(alignment.every(x=>x.valid&&x.noOverlap&&x.icon),true,width+'px disclosure SVG chevrons stay centered and clear of text');
   }
   await page.setViewportSize({width:1366,height:900});
   assert.equal(await page.locator('#dataSearch').isVisible(),true,'data search must remain visible');

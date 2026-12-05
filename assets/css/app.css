@@ -1596,3 +1596,16 @@ body.google-search-open{overflow:hidden}
 .outcome-explanation-rubric{margin-top:9px;padding:10px 12px;border:1px solid var(--ds-color-border);border-radius:var(--ds-radius-control);background:var(--ds-color-surface-subtle)}
 .outcome-explanation-rubric>summary{cursor:pointer;font-size:var(--ds-font-label)}
 .outcome-explanation-rubric>p{font-size:var(--ds-font-caption)}
+
+/* Candidate UI polish: balanced practice panels and clear answer outcome cards. */
+.practice-dashboard-grid{grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);align-items:stretch}
+.practice-dashboard-grid>.practice-side{height:100%;align-content:stretch}
+.practice-dashboard-grid>.practice-side>.weak-panel{height:100%;min-height:100%}
+.flash-result{border:1px solid transparent}
+.flash-result.is-all-correct{border-color:#a8d9bd;background:#edf8f1}
+.flash-result.is-mixed{border-color:#efd18a;background:#fff8e8}
+.flash-result.is-all-wrong{border-color:#e8b0b0;background:#fff0f0}
+.mock-part-result.is-all-correct{border-color:#a8d9bd;background:#edf8f1}
+.mock-part-result.is-mixed{border-color:#efd18a;background:#fff8e8}
+.mock-part-result.is-all-wrong{border-color:#e8b0b0;background:#fff0f0}
+@media(max-width:760px){.practice-dashboard-grid{grid-template-columns:minmax(0,1fr)}.practice-dashboard-grid>.practice-side>.weak-panel{height:auto;min-height:0}}
