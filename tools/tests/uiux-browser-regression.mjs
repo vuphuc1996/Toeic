@@ -100,6 +100,50 @@ try {
     return !!root&&document.activeElement===heading;
   });
 
+  // Vocabulary topics must be a local-SVG grid, not a network-backed horizontal image rail.
+  const topicShowcase=await page.evaluate(()=>{
+    const host=document.querySelector('#topicShowcase');
+    const grid=host?.querySelector('.topic-showcase-grid');
+    const cards=[...(grid?.querySelectorAll('[data-topic]')||[])];
+    const refs=cards.map(card=>card.querySelector('svg use')?.getAttribute('href')||'');
+    return {
+      heading:host?.querySelector('.topic-showcase-heading h2')?.textContent.trim()||'',
+      cardCount:cards.length,
+      imageCount:host?.querySelectorAll('img').length||0,
+      buttonCount:cards.filter(card=>card.tagName==='BUTTON').length,
+      pressedStateCount:cards.filter(card=>card.getAttribute('aria-pressed')===String(card.classList.contains('active'))).length,
+      validSymbolCount:refs.filter(ref=>ref.startsWith('#icon-topic-')&&!!document.getElementById(ref.slice(1))).length,
+      selectedCount:cards.filter(card=>card.classList.contains('active')).length,
+      firstCount:host?.querySelector('.topic-disc-count')?.textContent.trim()||'',
+      gridDisplay:grid?getComputedStyle(grid).display:''
+    };
+  });
+  assert.equal(topicShowcase.heading,'Khám phá theo chủ đề','Vocabulary topic section needs a clear heading');
+  assert.equal(topicShowcase.cardCount,33,'Topic grid must contain All + all 32 categories');
+  assert.equal(topicShowcase.imageCount,0,'Topic cards must not load legacy image files');
+  assert.equal(topicShowcase.buttonCount,33,'Every topic must remain a native button');
+  assert.equal(topicShowcase.pressedStateCount,33,'Every topic button must keep aria-pressed synchronized');
+  assert.equal(topicShowcase.validSymbolCount,33,'Every topic card must resolve to an inline SVG sprite symbol');
+  assert.equal(topicShowcase.selectedCount,1,'Exactly one topic filter must be selected initially');
+  assert.match(topicShowcase.firstCount,/\d[\d.,]* từ$/,'All-vocabulary card must display a word count');
+  assert.equal(topicShowcase.gridDisplay,'grid','Topic cards must use a responsive grid');
+  for(const item of [[1366,4],[1024,3],[768,2],[390,2],[360,1],[320,1]]){
+    const width=item[0],expectedColumns=item[1];
+    await page.setViewportSize({width,height:900});
+    const layout=await page.evaluate(()=>{
+      const grid=document.querySelector('.topic-showcase-grid');
+      return {columns:grid?getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length:0,overflow:grid?grid.scrollWidth>grid.clientWidth+1:true};
+    });
+    assert.equal(layout.columns,expectedColumns,width+'px: unexpected topic grid columns');
+    assert.equal(layout.overflow,false,width+'px: topic grid must not overflow horizontally');
+  }
+  await page.setViewportSize({width:1366,height:900});
+  await page.locator('#topicShowcase [data-topic="BUSINESS"]').click();
+  await page.waitForFunction(()=>document.querySelector('#topicFilter')?.value==='BUSINESS');
+  assert.equal(await page.locator('#topicShowcase [data-topic="BUSINESS"]').getAttribute('aria-pressed'),'true','Selecting a topic must set its pressed state');
+  await page.locator('#topicShowcase [data-topic=""]').click();
+  await page.waitForFunction(()=>document.querySelector('#topicFilter')?.value==='');
+  assert.equal(await page.locator('#topicShowcase [data-topic=""]').getAttribute('aria-pressed'),'true','All card must restore the unfiltered view');
   // Verify the real browser modal focus trap, background inert state, Escape, and opener restoration.
   await page.locator('#dictionarySearch').fill('account');
   await page.waitForFunction(()=>document.querySelectorAll('#wordTableBody .word-name').length>0);

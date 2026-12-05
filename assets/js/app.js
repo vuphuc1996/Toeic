@@ -1,23 +1,23 @@
-import { LocalNotificationProvider } from './notification-provider.js?__release=2.96.0';
-import { buildRobotLearningInsights } from './robot-learning-insights.js?__release=2.96.0';
-import { MOCK_MODES, createMockExam, getExamQuestions, getMockSectionForTime, scoreMockExam, countMockPool, isQuestionMockEligible } from './mock-engine.js?__release=2.96.0';
-import { buildMockScoreReadiness } from './mock-score-readiness.js?__release=2.96.0';
-import { archiveAllPracticeAnswersForRetry, archivePracticeAnswerForRetry, countAttemptedPracticeQuestions, ensurePracticeProgress, getPracticeAttemptCount, getPracticeAttemptHistory, recordPracticeAnswer, summarizePracticeProgress, stagePracticeChoice, getPracticeDraftChoice, getPracticeDraftEntries, isPracticeDraftSetComplete, summarizePracticeDraftSet, commitPracticeDraftSet } from './practice-progress.js?__release=2.96.0';
-import { chooseSentenceCompletionQuestion, validateSentenceCompletionBank } from './sentence-completion.js?__release=2.96.0';
-import { buildObjectiveResourceIndex, buildObjectiveCriterionIndex, ensureObjectiveProgress, recordObjectiveAttempt, recordExplanationRubric, summarizeAllObjectives, summarizeOutcomeCriteria, summarizeCriterionWeaknesses, listDueRecallItems } from './learning-outcome-progress.js?__release=2.96.0';
-import { recordFoundationAttempt, summarizeFoundationLesson, recordFoundationApplicationAttempt, summarizeFoundationApplication, recordFoundationRecallAttempt, listDueFoundationRecallItems, recordFoundationProductionAttempt, recordFoundationProductionRevision, summarizeFoundationOutcomeProgress, summarizeFoundationProductionPortfolio, buildFoundationProductionPortfolioMarkdown } from './foundation-evidence.js?__release=2.96.0';
-import { recordFoundationReadingAttempt, summarizeFoundationReading } from './foundation-reading-evidence.js?__release=2.96.0';
-import { recordFoundationListeningAttempt, summarizeFoundationListening } from './foundation-listening-evidence.js?__release=2.96.0';
-import { recordAlphabetSoundPractice, summarizeAlphabetSoundProgress } from './alphabet-sound-progress.js?__release=2.96.0';
-import { buildMockQuestionSchedule, getMockScheduledQuestion, getMockTransitionLeadIn, getMockQuestionTimeRemaining } from './mock-flow.js?__release=2.96.0';
-import { detectLegacyReleaseAdditionRepair } from './vocabulary-release-integrity.js?__release=2.96.0';
-import { createRobotBuddy } from './robot-buddy.js?__release=2.96.0';
-import { renderAdditionalFlashSenses } from './flashcard-senses.js?__release=2.96.0';
-import { getLearnerFacingRelatedGlossaryDefinition } from './related-glossary-quality.js?__release=2.96.0';
-import { createLearnerBackup, validateLearnerBackup } from './learner-data-backup.js?__release=2.96.0';
+import { LocalNotificationProvider } from './notification-provider.js?__release=2.96.1';
+import { buildRobotLearningInsights } from './robot-learning-insights.js?__release=2.96.1';
+import { MOCK_MODES, createMockExam, getExamQuestions, getMockSectionForTime, scoreMockExam, countMockPool, isQuestionMockEligible } from './mock-engine.js?__release=2.96.1';
+import { buildMockScoreReadiness } from './mock-score-readiness.js?__release=2.96.1';
+import { archiveAllPracticeAnswersForRetry, archivePracticeAnswerForRetry, countAttemptedPracticeQuestions, ensurePracticeProgress, getPracticeAttemptCount, getPracticeAttemptHistory, recordPracticeAnswer, summarizePracticeProgress, stagePracticeChoice, getPracticeDraftChoice, getPracticeDraftEntries, isPracticeDraftSetComplete, summarizePracticeDraftSet, commitPracticeDraftSet } from './practice-progress.js?__release=2.96.1';
+import { chooseSentenceCompletionQuestion, validateSentenceCompletionBank } from './sentence-completion.js?__release=2.96.1';
+import { buildObjectiveResourceIndex, buildObjectiveCriterionIndex, ensureObjectiveProgress, recordObjectiveAttempt, recordExplanationRubric, summarizeAllObjectives, summarizeOutcomeCriteria, summarizeCriterionWeaknesses, listDueRecallItems } from './learning-outcome-progress.js?__release=2.96.1';
+import { recordFoundationAttempt, summarizeFoundationLesson, recordFoundationApplicationAttempt, summarizeFoundationApplication, recordFoundationRecallAttempt, listDueFoundationRecallItems, recordFoundationProductionAttempt, recordFoundationProductionRevision, summarizeFoundationOutcomeProgress, summarizeFoundationProductionPortfolio, buildFoundationProductionPortfolioMarkdown } from './foundation-evidence.js?__release=2.96.1';
+import { recordFoundationReadingAttempt, summarizeFoundationReading } from './foundation-reading-evidence.js?__release=2.96.1';
+import { recordFoundationListeningAttempt, summarizeFoundationListening } from './foundation-listening-evidence.js?__release=2.96.1';
+import { recordAlphabetSoundPractice, summarizeAlphabetSoundProgress } from './alphabet-sound-progress.js?__release=2.96.1';
+import { buildMockQuestionSchedule, getMockScheduledQuestion, getMockTransitionLeadIn, getMockQuestionTimeRemaining } from './mock-flow.js?__release=2.96.1';
+import { detectLegacyReleaseAdditionRepair } from './vocabulary-release-integrity.js?__release=2.96.1';
+import { createRobotBuddy } from './robot-buddy.js?__release=2.96.1';
+import { renderAdditionalFlashSenses } from './flashcard-senses.js?__release=2.96.1';
+import { getLearnerFacingRelatedGlossaryDefinition } from './related-glossary-quality.js?__release=2.96.1';
+import { createLearnerBackup, validateLearnerBackup } from './learner-data-backup.js?__release=2.96.1';
 
 // Keep this release marker synchronized with data/manifest.json and sw.js.
-const APP_RELEASE_VERSION = '2.96.0';
+const APP_RELEASE_VERSION = '2.96.1';
 function releaseDataUrl(path, version = APP_RELEASE_VERSION) {
   const url = new URL(path, document.baseURI);
   url.searchParams.set('__release', version);
@@ -556,7 +556,6 @@ async function loadData() {
   state.dataManifest=manifest;
   state.baseWords=sortWords(loaded);
   state.categories=categoryData.categories||[];
-  renderTopicShowcase();
   state.grammarLessons=Array.isArray(grammarData.lessons)?grammarData.lessons:[];
   state.readings=Array.isArray(readingData.readings)?readingData.readings:[];
   state.listening=Array.isArray(listeningData.listening)?listeningData.listening:[];
@@ -747,6 +746,7 @@ function rebuildEffectiveWords(){
     merged.push(item); used.add(item.id); state.wordSources.set(item.id,'personal-add');
   }
   state.words=sortWords(merged);
+  renderTopicShowcase();
   state.localWorkspace=Object.keys(personal.overrides||{}).length>0||(personal.additions||[]).length>0||(personal.deletedBaseIds||[]).length>0;
   const staleNote=$('#staleOverrideNote');
   if(staleNote){staleNote.hidden=!state.staleOverrideIds.length;staleNote.textContent=state.staleOverrideIds.length?`${state.staleOverrideIds.length} bản ghi cá nhân đang dựa trên phiên bản từ điển gốc cũ. Nội dung cá nhân vẫn được giữ nguyên; hãy mở từng từ để đối chiếu trước khi khôi phục bản gốc.`:'';}
@@ -812,10 +812,33 @@ function updateOverview(){
   renderToeicPartInsights();
   renderLearningObjectiveProgress();
 }
+const TOPIC_ICON_BY_ID=Object.freeze({TIME:'time',OFFICE:'office',BUSINESS:'business',MEETING:'meeting',TRAVEL:'travel',TRANSPORT:'transport',HR:'hr',FINANCE:'finance',PURCHASING:'purchasing',CUSTOMER:'customer',SHIPPING:'shipping',TECHNOLOGY:'technology',MARKETING:'marketing',FACILITY:'facility',QUALITY:'quality',DAILY:'daily',LEGAL:'legal',HEALTH:'health',ENVIRONMENT:'environment',EDUCATION:'education',FOOD:'food',HOTEL:'hotel',EVENT:'event',COMMUNICATION:'communication',CONSTRUCTION:'construction',SHOPPING:'shopping',BANKING:'banking',CAREER:'career',WEATHER:'weather',HEALTHCARE:'healthcare',AIRPORT:'airport',REAL_ESTATE:'real-estate'});
 function renderTopicShowcase(){
  const host=$('#topicShowcase');if(!host)return;
- const meta={ALL:{label:'Tất cả',sub:'Toàn bộ từ vựng',file:'office.webp'},...Object.fromEntries(state.categories.map(c=>[c.id,{label:c.id.replaceAll('_',' ').toLowerCase().replace(/\b\w/g,x=>x.toUpperCase()),sub:c.label,file:FLASH_TOPIC_META[c.id]?.file||'office.webp'}]))};
- host.innerHTML=Object.entries(meta).map(([id,m])=>`<button class="topic-disc${id==='ALL'?' active':''}" data-topic="${id==='ALL'?'':escapeHtml(id)}"><img loading="lazy" src="./assets/topics/${escapeHtml(m.file)}" alt="${escapeHtml(m.sub)}"><span><strong>${escapeHtml(m.label)}</strong><small>${escapeHtml(m.sub)}</small></span></button>`).join('');
+ const topicCounts=new Map();
+ for(const word of state.words||[]){
+  const topics=new Set(Array.isArray(word.topics)?word.topics:[]);
+  for(const topicId of topics)topicCounts.set(topicId,(topicCounts.get(topicId)||0)+1);
+ }
+ const cards=[{id:'',label:'Tất cả từ vựng',description:'Hiển thị toàn bộ thư viện từ vựng.',icon:'all',count:(state.words||[]).length},...state.categories.map(category=>({id:category.id,label:category.label,description:category.description||'Khám phá từ vựng theo ngữ cảnh.',icon:TOPIC_ICON_BY_ID[category.id]||'office',count:topicCounts.get(category.id)||0}))];
+ const selectedTopic=$('#topicFilter')?.value||'';
+ const cardMarkup=cards.map(topic=>{
+  const active=topic.id===selectedTopic;
+  return '<button type="button" class="topic-disc'+(active?' active':'')+'" data-topic="'+escapeHtml(topic.id)+'" aria-pressed="'+String(active)+'">'+
+   '<span class="topic-disc-icon">'+icon('topic-'+topic.icon)+'</span>'+
+   '<span class="topic-disc-copy"><strong>'+escapeHtml(topic.label)+'</strong><small>'+escapeHtml(topic.description)+'</small><span class="topic-disc-count">'+topic.count.toLocaleString('vi-VN')+' từ</span></span>'+
+   '<span class="topic-disc-indicator" aria-hidden="true">'+icon('arrow-right')+'</span>'+
+  '</button>';
+ }).join('');
+ host.innerHTML='<header class="topic-showcase-header"><div class="topic-showcase-heading"><p class="eyebrow">KHO TỪ VỰNG</p><h2>Khám phá theo chủ đề</h2><p>Chọn một ngữ cảnh để lọc và học từ vựng liên quan.</p></div><span class="topic-showcase-total">'+state.categories.length.toLocaleString('vi-VN')+' chủ đề</span></header><div class="topic-showcase-grid">'+cardMarkup+'</div>';
+}
+function syncTopicShowcaseSelection(topicId=$('#topicFilter')?.value||''){
+ const host=$('#topicShowcase');if(!host)return;
+ host.querySelectorAll('[data-topic]').forEach(button=>{
+  const selected=button.dataset.topic===topicId;
+  button.classList.toggle('active',selected);
+  button.setAttribute('aria-pressed',String(selected));
+ });
 }
 function populateFilters(){
   const options=state.categories.map(c=>`<option value="${escapeHtml(c.id)}">${escapeHtml(c.label)}</option>`).join('');
@@ -1175,7 +1198,7 @@ async function importFile(file){
   await persistPersonalVocabulary(); updateOverview(); renderDictionary(); renderDataTable(); toast('Import dữ liệu cá nhân hoàn tất. Dữ liệu gốc GitHub không bị thay đổi.');
 }
 async function resetWorkspace(){if(!confirm('Xóa toàn bộ từ vựng cá nhân trên thiết bị này và hiển thị lại kho gốc GitHub? Dữ liệu học tập không bị xóa.'))return;state.personalVocabulary=emptyPersonalVocabulary();await dbSet('personalVocabulary',state.personalVocabulary);await dbDelete('workspace');rebuildEffectiveWords();updateStorageLabel();updateOverview();renderDictionary();renderDataTable();toast('Đã xóa dữ liệu từ vựng cá nhân; kho gốc được khôi phục.');}
-function goToLetter(letter){state.activeLetter=letter||'';$('#dictionarySearch').value='';$('#topicFilter').value='';$('#posFilter').value='';navigate('dictionary');}
+function goToLetter(letter){state.activeLetter=letter||'';$('#dictionarySearch').value='';$('#topicFilter').value='';$('#posFilter').value='';syncTopicShowcaseSelection();navigate('dictionary');}
 // Phase 2 – adaptive practice, per-character feedback and study reminders.
 const REVIEW_INTERVALS = [10 * 60 * 1000, 1 * 86400000, 3 * 86400000, 7 * 86400000, 14 * 86400000, 30 * 86400000];
 const PRACTICE_DEFAULT_REMINDER = { enabled: false, intervalMinutes: 60, nextAt: null, pendingAnswered: true, lastTriggeredAt: null, pendingWordId: null };
@@ -2481,10 +2504,10 @@ function bindEvents(){
   $('#toeicProgressPanel')?.addEventListener('click',e=>{const btn=e.target.closest('[data-toeic-part]');if(!btn)return;const area=btn.dataset.toeicArea,part=btn.dataset.toeicPart;navigate(area);const filter=area==='listening'?$('#listeningPartFilter'):$('#readingPartFilter');if(filter){filter.value=part;if(area==='listening')renderListeningLibrary();else renderReadingLibrary();}});
   $('#dashboardAlphabet').addEventListener('click',e=>{const b=e.target.closest('[data-letter]');if(b)goToLetter(b.dataset.letter);});
   $('#alphabetFilter').addEventListener('click',e=>{const b=e.target.closest('[data-letter]');if(b){state.activeLetter=b.dataset.letter;renderDictionary();}});
-  $('#topicShowcase')?.addEventListener('click',e=>{const b=e.target.closest('[data-topic]');if(!b)return;$('#topicFilter').value=b.dataset.topic;$$('[data-topic]', $('#topicShowcase')).forEach(x=>x.classList.toggle('active',x===b));state.activeLetter='';renderDictionary();});
-  ['dictionarySearch','topicFilter','posFilter','cefrFilter','dictionarySourceFilter'].forEach(id=>$('#'+id).addEventListener('input',()=>{if(id==='topicFilter')$$('[data-topic]', $('#topicShowcase')).forEach(x=>x.classList.toggle('active',x.dataset.topic===$('#topicFilter').value));renderDictionary();}));
+  $('#topicShowcase')?.addEventListener('click',e=>{const b=e.target.closest('[data-topic]');if(!b||!e.currentTarget.contains(b))return;$('#topicFilter').value=b.dataset.topic||'';state.activeLetter='';syncTopicShowcaseSelection();renderDictionary();});
+  ['dictionarySearch','topicFilter','posFilter','cefrFilter','dictionarySourceFilter'].forEach(id=>$('#'+id).addEventListener('input',()=>{if(id==='topicFilter')syncTopicShowcaseSelection();renderDictionary();}));
   $('#dictionarySourceFilter').addEventListener('change',renderDictionary);
-  $('#resetFilters').addEventListener('click',()=>{state.activeLetter='';$('#dictionarySearch').value='';$('#topicFilter').value='';$('#posFilter').value='';$('#cefrFilter').value='';$('#dictionarySourceFilter').value='all';$$('[data-topic]', $('#topicShowcase')).forEach(x=>x.classList.toggle('active',x.dataset.topic===''));renderDictionary();});
+  $('#resetFilters').addEventListener('click',()=>{state.activeLetter='';$('#dictionarySearch').value='';$('#topicFilter').value='';$('#posFilter').value='';$('#cefrFilter').value='';$('#dictionarySourceFilter').value='all';syncTopicShowcaseSelection();renderDictionary();});
   $('#wordTableBody').addEventListener('click',e=>{const b=e.target.closest('[data-detail]');if(b)showDetail(b.dataset.detail);});
   $('#wordCardList').addEventListener('click',e=>{const b=e.target.closest('[data-detail]');if(b)showDetail(b.dataset.detail);});
   $('#dataTableBody').addEventListener('click',e=>{const detail=e.target.closest('[data-detail]');if(detail){showDetail(detail.dataset.detail);return;}const edit=e.target.closest('[data-edit]'),del=e.target.closest('[data-delete]');if(edit){openEditor(edit.dataset.edit);return;}if(del)deleteWord(del.dataset.delete);});
