@@ -938,7 +938,7 @@ function navigate(page){
 }
 function filteredWords(){
   const query=normalizeText($('#dictionarySearch').value); const topic=$('#topicFilter').value; const pos=$('#posFilter').value; const level=$('#cefrFilter')?.value||''; const source=$('#dictionarySourceFilter')?.value||'all';
-  return sortWords(state.words.filter(w=>{
+  return state.words.filter(w=>{
     const origin=getWordSource(w.id);
     if(source==='base'&&origin!=='base')return false;
     if(source==='personal'&&!['personal-add','personal-edit'].includes(origin))return false;
@@ -948,19 +948,35 @@ function filteredWords(){
     if(level && w.cefr_level!==level && !(w.senses||[]).some(s=>s.cefr_level===level)) return false;
     if(query){const search=[w.word,w.phonetic?.us,...w.senses.flatMap(s=>[s.meaning_vi,s.definition_en,...s.synonyms,...s.antonyms]),...w.topics].join(' ');if(!normalizeText(search).includes(query))return false;}
     return true;
-  }));
+  });
 }
 function renderDictionary(){
   const alphabetRail=$('#alphabetFilter');
-  const alphabetScroll=alphabetRail?.scrollLeft||0;
-  alphabetRail.innerHTML=`<button class="alphabet-chip ${!state.activeLetter?'active':''}" data-letter="">ALL</button>`+ALPHABET.map(l=>`<button class="alphabet-chip ${state.activeLetter===l?'active':''}" data-letter="${l}">${l}</button>`).join('');
-  alphabetRail.scrollLeft=alphabetScroll;
+  if(!alphabetRail.dataset.ready){
+    const alphabetScroll=alphabetRail.scrollLeft||0;
+    alphabetRail.innerHTML=`<button class="alphabet-chip" data-letter="">ALL</button>`+ALPHABET.map(l=>`<button class="alphabet-chip" data-letter="${l}">${l}</button>`).join('');
+    alphabetRail.scrollLeft=alphabetScroll;
+    alphabetRail.dataset.ready='true';
+  }
+  const selectedLetter=state.activeLetter||'';
+  alphabetRail.querySelectorAll('[data-letter]').forEach(button=>button.classList.toggle('active',button.dataset.letter===selectedLetter));
   const list=filteredWords(); $('#resultCount').textContent=`${list.length} từ vựng`;
   const topic=$('#topicFilter').value, pos=$('#posFilter').value, level=$('#cefrFilter')?.value||'', source=$('#dictionarySourceFilter')?.value||'all';
-  const sourceCounts={base:state.words.filter(w=>getWordSource(w.id)==='base').length,personal:state.words.filter(w=>getWordSource(w.id)!=='base').length};
-  $('#activeFilters').textContent=[state.activeLetter||'',topic||'',pos||'',level||'',source==='base'?'Từ điển gốc':source==='personal'?'Từ cá nhân':''].filter(Boolean).join(' · ')||`Gốc ${sourceCounts.base} · Cá nhân ${sourceCounts.personal}`;
-  $('#wordTableBody').innerHTML=list.map(w=>{const s=getPrimarySense(w);return `<tr><td><button class="word-name" data-detail="${escapeHtml(w.id)}">${escapeHtml(displayWord(w.word))}</button><span class="word-ipa">${escapeHtml(w.phonetic?.us||'')}</span>${sourceBadgeMarkup(w.id)}${w.cefr_level?`<span class="cefr-badge cefr-${escapeHtml(w.cefr_level.toLowerCase())}">${escapeHtml(w.cefr_level)}</span>`:''}</td><td>${posMarkup(w)}</td><td>${escapeHtml(s.meaning_vi||'—')}</td><td>${topicsMarkup(w.topics)}</td><td><button class="row-action" data-detail="${escapeHtml(w.id)}">Chi tiết →</button></td></tr>`}).join('');
-  $('#wordCardList').innerHTML=list.map(w=>{const s=getPrimarySense(w);return `<article class="word-card"><div class="word-card-head"><div><button class="word-name" data-detail="${escapeHtml(w.id)}">${escapeHtml(displayWord(w.word))}</button><span class="word-ipa">${escapeHtml(w.phonetic?.us||'')}</span>${sourceBadgeMarkup(w.id)}${w.cefr_level?`<span class="cefr-badge cefr-${escapeHtml(w.cefr_level.toLowerCase())}">${escapeHtml(w.cefr_level)}</span>`:''}</div>${posMarkup(w)}</div><div class="word-meaning">${escapeHtml(s.meaning_vi||'—')}</div>${topicsMarkup(w.topics)}</article>`}).join('');
+  const activeFilters=[state.activeLetter||'',topic||'',pos||'',level||'',source==='base'?'Từ điển gốc':source==='personal'?'Từ cá nhân':''].filter(Boolean);
+  if(!activeFilters.length){
+    let baseCount=0,personalCount=0;
+    for(const word of state.words){if(getWordSource(word.id)==='base')baseCount++;else personalCount++;}
+    activeFilters.push(`Gốc ${baseCount} · Cá nhân ${personalCount}`);
+  }
+  $('#activeFilters').textContent=activeFilters.join(' · ');
+  const compactLayout=window.matchMedia('(max-width:640px)').matches;
+  if(compactLayout){
+    $('#wordTableBody').replaceChildren();
+    $('#wordCardList').innerHTML=list.map(w=>{const s=getPrimarySense(w);return `<article class="word-card"><div class="word-card-head"><div><button class="word-name" data-detail="${escapeHtml(w.id)}">${escapeHtml(displayWord(w.word))}</button><span class="word-ipa">${escapeHtml(w.phonetic?.us||'')}</span>${sourceBadgeMarkup(w.id)}${w.cefr_level?`<span class="cefr-badge cefr-${escapeHtml(w.cefr_level.toLowerCase())}">${escapeHtml(w.cefr_level)}</span>`:''}</div>${posMarkup(w)}</div><div class="word-meaning">${escapeHtml(s.meaning_vi||'—')}</div>${topicsMarkup(w.topics)}</article>`}).join('');
+  }else{
+    $('#wordCardList').replaceChildren();
+    $('#wordTableBody').innerHTML=list.map(w=>{const s=getPrimarySense(w);return `<tr><td><button class="word-name" data-detail="${escapeHtml(w.id)}">${escapeHtml(displayWord(w.word))}</button><span class="word-ipa">${escapeHtml(w.phonetic?.us||'')}</span>${sourceBadgeMarkup(w.id)}${w.cefr_level?`<span class="cefr-badge cefr-${escapeHtml(w.cefr_level.toLowerCase())}">${escapeHtml(w.cefr_level)}</span>`:''}</td><td>${posMarkup(w)}</td><td>${escapeHtml(s.meaning_vi||'—')}</td><td>${topicsMarkup(w.topics)}</td><td><button class="row-action" data-detail="${escapeHtml(w.id)}">Chi tiết →</button></td></tr>`}).join('');
+  }
   $('#dictionaryEmpty').hidden=list.length>0;
 }
 function renderDataTable(){
@@ -2481,6 +2497,8 @@ async function handleAssessmentResultSurfaceAction(e){
 
 function bindEvents(){
   bindPracticeEvents();
+  const dictionaryCompactLayout=window.matchMedia('(max-width:640px)');
+  dictionaryCompactLayout.addEventListener?.('change',()=>{if(state.activePage==='dictionary')renderDictionary();});
   $('#quickHelpLauncher')?.addEventListener('click',toggleQuickHelp);
   $('#quickHelpClose')?.addEventListener('click',()=>setQuickHelpOpen(false));
   $('#robotChatForm')?.addEventListener('submit',handleRobotInput);

@@ -31,6 +31,21 @@ assert.ok(quickHelpHandler.includes('launcher.focus?.({preventScroll:true})'), '
 
 const singularCollectionCall = /(?<!\$)\$\(['"][^'"]*['"]\)\s*\.(?:forEach|map|filter|some|every)\b/;
 assert.doesNotMatch(app, singularCollectionCall, 'single-element $() must not be used as a collection');
+const filterStart = app.indexOf('function filteredWords(){');
+const dictionaryStart = app.indexOf('function renderDictionary(){');
+const dataTableStart = app.indexOf('function renderDataTable(){', dictionaryStart);
+assert.ok(filterStart>=0 && dictionaryStart>filterStart && dataTableStart>dictionaryStart, 'dictionary filter/render functions must exist');
+const filterSource = app.slice(filterStart,dictionaryStart);
+const dictionarySource = app.slice(dictionaryStart,dataTableStart);
+assert.ok(filterSource.includes('return state.words.filter(w=>{'));
+assert.ok(!filterSource.includes('sortWords('), 'filtering must preserve the already-sorted canonical word order instead of sorting on every click');
+assert.ok(dictionarySource.includes('alphabetRail.dataset.ready'), 'alphabet controls must be created once and reused');
+assert.ok(dictionarySource.includes("window.matchMedia('(max-width:640px)').matches"), 'dictionary must detect the visible responsive renderer');
+assert.ok(dictionarySource.includes("$('#wordTableBody').replaceChildren()") && dictionarySource.includes("$('#wordCardList').replaceChildren()"), 'only the active desktop/mobile word renderer should be populated');
+const bindStart = app.indexOf('function bindEvents(){');
+const bindEnd = app.indexOf("document.addEventListener('visibilitychange'",bindStart);
+assert.ok(bindStart>=0 && bindEnd>bindStart, 'dictionary responsive listener must be wired from bindEvents');
+assert.ok(app.slice(bindStart,bindEnd).includes("dictionaryCompactLayout.addEventListener?.('change'"), 'crossing the compact breakpoint must refresh the visible dictionary renderer');
 for (const selector of ['.toeic-part-card:focus-visible','.alphabet-chip:focus-visible','.flash-topic-card:focus-visible']) {
   const index = appCss.indexOf(selector);
   assert.notEqual(index, -1, `missing local focus rule: ${selector}`);

@@ -136,14 +136,39 @@ try {
     });
     assert.equal(layout.columns,expectedColumns,width+'px: unexpected topic grid columns');
     assert.equal(layout.overflow,false,width+'px: topic grid must not overflow horizontally');
+    await page.waitForFunction(w=>{
+      const compact=window.matchMedia('(max-width:640px)').matches;
+      const tableRows=document.querySelectorAll('#wordTableBody > tr').length;
+      const mobileCards=document.querySelectorAll('#wordCardList > .word-card').length;
+      return w<=640?(compact&&tableRows===0&&mobileCards>0):(!compact&&tableRows>0&&mobileCards===0);
+    },width);
+    const wordRender=await page.evaluate(()=>({
+      compact:window.matchMedia('(max-width:640px)').matches,
+      tableRows:document.querySelectorAll('#wordTableBody > tr').length,
+      mobileCards:document.querySelectorAll('#wordCardList > .word-card').length
+    }));
+    if(width<=640){
+      assert.equal(wordRender.compact,true,width+'px: compact layout media query must be active');
+      assert.equal(wordRender.tableRows,0,width+'px: hidden desktop table must not be mounted');
+      assert.ok(wordRender.mobileCards>0,width+'px: visible mobile word cards must be mounted');
+    }else{
+      assert.equal(wordRender.compact,false,width+'px: desktop layout media query must be active');
+      assert.ok(wordRender.tableRows>0,width+'px: visible desktop table rows must be mounted');
+      assert.equal(wordRender.mobileCards,0,width+'px: hidden mobile cards must not be mounted');
+    }
   }
   await page.setViewportSize({width:1366,height:900});
+  await page.waitForFunction(()=>document.querySelector('#wordTableBody')?.children.length>0&&document.querySelector('#wordCardList')?.children.length===0);
+  const allWordsCount=await page.locator('#resultCount').textContent();
   await page.locator('#topicShowcase [data-topic="BUSINESS"]').click();
   await page.waitForFunction(()=>document.querySelector('#topicFilter')?.value==='BUSINESS');
   assert.equal(await page.locator('#topicShowcase [data-topic="BUSINESS"]').getAttribute('aria-pressed'),'true','Selecting a topic must set its pressed state');
+  const businessWordsCount=Number((await page.locator('#resultCount').textContent()).replace(/[^0-9]/g,''));
+  assert.ok(businessWordsCount>0,'Selecting BUSINESS must render its matching vocabulary without an empty result');
   await page.locator('#topicShowcase [data-topic=""]').click();
   await page.waitForFunction(()=>document.querySelector('#topicFilter')?.value==='');
   assert.equal(await page.locator('#topicShowcase [data-topic=""]').getAttribute('aria-pressed'),'true','All card must restore the unfiltered view');
+  assert.equal(await page.locator('#resultCount').textContent(),allWordsCount,'returning to All must restore the original result count');
   // Verify the real browser modal focus trap, background inert state, Escape, and opener restoration.
   await page.locator('#dictionarySearch').fill('account');
   await page.waitForFunction(()=>document.querySelectorAll('#wordTableBody .word-name').length>0);
