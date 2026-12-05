@@ -289,6 +289,30 @@ img, svg, video, canvas { max-width: 100%; }
   .filter-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+/* Tablet landscape: keep the compact rail usable when the viewport is shorter than its navigation. */
+@media (min-width: 641px) and (max-width: 850px) {
+  .sidebar {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+  }
+  .side-nav {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #dce5ef transparent;
+    padding-right: 2px;
+  }
+  .sidebar-bottom {
+    flex: 0 0 auto;
+    margin-top: auto;
+    padding-top: 8px;
+  }
+}
+
 /* Large tablets and small laptops. */
 @media (min-width: 851px) and (max-width: 1199px) {
   .sidebar { width: 216px; }

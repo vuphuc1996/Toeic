@@ -79,6 +79,19 @@ try {
     if(route==='data')assert.equal(await page.locator('#quickHelpPanel').evaluate(el=>el.hidden),true,'navigating away from Robot Buddy must close its panel');
   }
 
+  // Dashboard hero keyboard focus must remain clearly visible against the dark hero surface.
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(()=>document.activeElement?.classList.contains('ds-progress-link')),true,'first Dashboard hero action must be the progress link');
+  await page.keyboard.press('Tab');
+  const heroFocus=await page.evaluate(()=>({
+    isPrimaryAction:document.activeElement?.matches('.ds-hero [data-go="practice"].primary-button')||false,
+    focusVisible:document.activeElement?.matches(':focus-visible')||false,
+    outlineColor:getComputedStyle(document.activeElement).outlineColor
+  }));
+  assert.equal(heroFocus.isPrimaryAction,true,'keyboard focus must reach the Dashboard primary action');
+  assert.equal(heroFocus.focusVisible,true,'Dashboard primary action must expose a keyboard focus indicator');
+  assert.equal(heroFocus.outlineColor,'rgb(255, 255, 255)','Dashboard hero focus ring must contrast with its dark background');
+
   // Return to the dictionary after the route sweep ends on Dashboard.
   await page.locator('.side-nav [data-page="dictionary"]').click();
   await page.waitForFunction(()=>{
@@ -154,8 +167,23 @@ try {
     }));
     const measurement=await page.evaluate(()=>{
       const grid=document.querySelector('#page-progress .toeic-part-grid');
+      const readingGroup=document.querySelector('#page-progress .toeic-progress-group[data-progress-skill="reading"]');
+      const readingGrid=readingGroup?.querySelector('.toeic-part-grid');
+      const readingLast=readingGrid?.lastElementChild;
+      const readingGridRect=readingGrid?.getBoundingClientRect();
+      const readingLastRect=readingLast?.getBoundingClientRect();
+      const priority=document.querySelector('#page-progress .toeic-priority-row');
+      const priorityIcon=priority?.querySelector('.ui-icon');
+      const priorityText=priority?.querySelector('p');
+      const iconRect=priorityIcon?.getBoundingClientRect();
+      const textRect=priorityText?.getBoundingClientRect();
       return {
         columns:getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length,
+        readingColumns:getComputedStyle(readingGrid).gridTemplateColumns.trim().split(/\s+/).length,
+        readingLastCenterDelta:readingLastRect&&readingGridRect?Math.abs((readingLastRect.left+readingLastRect.width/2)-(readingGridRect.left+readingGridRect.width/2)):null,
+        priorityIconTopDelta:iconRect&&textRect?Math.abs(iconRect.top-textRect.top):null,
+        priorityIconColor:priorityIcon?getComputedStyle(priorityIcon).color:null,
+        priorityBorderColor:priority?getComputedStyle(priority).borderLeftColor:null,
         clientWidth:grid.clientWidth,
         scrollWidth:grid.scrollWidth,
         documentWidth:document.documentElement.scrollWidth,
@@ -180,12 +208,45 @@ try {
       };
     });
     const expected=width<=380?1:width<=900?2:4;
-    assert.equal(measurement.columns,expected,`${width}px: unexpected Part grid column count`);
+    const expectedReading=width<=380?1:width<=900?2:3;
+    assert.equal(measurement.columns,expected,`${width}px: unexpected Listening Part grid column count`);
+    assert.equal(measurement.readingColumns,expectedReading,`${width}px: unexpected Reading Part grid column count`);
+    assert.ok(measurement.priorityIconTopDelta<=5,`${width}px: priority icon is not aligned with the first text line; delta=${measurement.priorityIconTopDelta}`);
+    assert.equal(measurement.priorityIconColor,'rgb(107, 78, 0)',`${width}px: priority icon must share the warning text color`);
+    assert.equal(measurement.priorityBorderColor,'rgb(107, 78, 0)',`${width}px: priority accent must share the warning icon color`);
+    if(width>380&&width<=640)assert.ok(measurement.readingLastCenterDelta<=1.5,`${width}px: Reading Part 7 must be centered in the final mobile row; delta=${measurement.readingLastCenterDelta}`);
     assert.ok(measurement.scrollWidth<=measurement.clientWidth+1,`${width}px: Part grid has horizontal overflow; metrics=${JSON.stringify(measurement.cardMetrics)}`);
     assert.ok(measurement.documentWidth<=width+1,`${width}px: document has horizontal overflow`);
     assert.ok(Math.abs(measurement.topbarHeight-measurement.topbarToken)<=1,`${width}px: topbar height token does not match the rendered topbar`);
     assert.ok(Math.abs(measurement.mockHeaderTop-measurement.topbarHeight)<=1,`${width}px: Mock sticky header offset is not aligned with the topbar`);
     assert.ok(Math.abs(measurement.mockSidebarTop-(measurement.topbarHeight+88))<=1,`${width}px: Mock question sidebar offset is not aligned with the header stack`);
+  }
+
+  // The compact tablet rail must scroll to all 12 navigation destinations in landscape/short viewports.
+  for(const vp of [{width:844,height:390},{width:800,height:600}]){
+    await page.setViewportSize(vp);
+    await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+    const rail=await page.evaluate(()=>{
+      const nav=document.querySelector('.side-nav');
+      const last=nav?.querySelector('[data-page="data"]');
+      if(!nav||!last)return null;
+      nav.scrollTop=nav.scrollHeight;
+      return new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>{
+        const navRect=nav.getBoundingClientRect(),lastRect=last.getBoundingClientRect();
+        resolve({
+          itemCount:nav.querySelectorAll('.nav-item').length,
+          clientHeight:nav.clientHeight,
+          scrollHeight:nav.scrollHeight,
+          overflowY:getComputedStyle(nav).overflowY,
+          lastItemVisible:lastRect.top>=navRect.top-1&&lastRect.bottom<=navRect.bottom+1
+        });
+      })));
+    });
+    assert.ok(rail,`${vp.width}x${vp.height}: tablet navigation rail must exist`);
+    assert.equal(rail.itemCount,12,`${vp.width}x${vp.height}: all twelve navigation routes must remain present`);
+    assert.ok(rail.scrollHeight>rail.clientHeight,`${vp.width}x${vp.height}: short tablet rail should have a scrollable content area`);
+    assert.ok(['auto','scroll'].includes(rail.overflowY),`${vp.width}x${vp.height}: tablet navigation rail must allow vertical scrolling`);
+    assert.equal(rail.lastItemVisible,true,`${vp.width}x${vp.height}: final navigation destination must be reachable by scrolling the rail`);
   }
 
   // Live font-scale wrapping & zero horizontal overflow on Dictionary, Reading, and Practice at 320x700.
@@ -242,6 +303,7 @@ try {
     await page.waitForFunction(()=>!document.querySelector('#learningFocusBackdrop').hidden);
     const modalMetrics=await page.evaluate(()=>{
       const host=document.querySelector('#learningFocusContent');
+      const passage=host.querySelector('.reading-passage, .reading-passage-text');
       const small=[...host.querySelectorAll('button, summary, input, select')].filter(el=>{
         const r=el.getBoundingClientRect();
         const cs=getComputedStyle(el);
@@ -250,11 +312,13 @@ try {
       return {
         docOverflow:document.documentElement.scrollWidth>window.innerWidth+1,
         dialogOverflow:host.scrollWidth>host.clientWidth+1,
+        readingPassageFontSize:passage?parseFloat(getComputedStyle(passage).fontSize):null,
         small
       };
     });
     assert.equal(modalMetrics.docOverflow,false,`${route} 320px xlarge detail caused document overflow`);
     assert.equal(modalMetrics.dialogOverflow,false,`${route} 320px xlarge detail caused dialog overflow`);
+    if(route==='reading')assert.equal(modalMetrics.readingPassageFontSize,20,'real Reading Library passage inside Learning Focus must use the 20px xlarge font token');
     assert.deepEqual(modalMetrics.small,[],`${route} 320px detail has sub-44px controls`);
     await page.locator('#learningFocusClose').click();
     await page.waitForFunction(()=>document.querySelector('#learningFocusBackdrop').hidden);

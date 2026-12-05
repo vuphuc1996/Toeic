@@ -42,8 +42,14 @@ assert.ok(friendly.includes('html { background:var(--ds-color-canvas); --ds-font
 assert.ok(friendly.includes('html[data-font-scale="large"] { --ds-scale:1.125; --ds-font-passage-ui:18px; }'), 'large Reading passage token must be 18px');
 assert.ok(friendly.includes('html[data-font-scale="xlarge"] { --ds-scale:1.25; --ds-font-passage-ui:20px; }'), 'extra-large Reading passage token must be 20px');
 assert.ok(friendly.includes('#page-content .mock-reading-passage pre,') && friendly.includes('font-size:var(--ds-font-passage-ui,16px) !important;'), 'Reading passage must use the page-scoped responsive scale token');
+assert.match(friendly, /#learningFocusContent \.reading-passage,[\s\S]*?font-size:var\(--ds-font-passage-ui,16px\) !important/);
+assert.match(friendly, /\.ds-hero[\s\S]*?outline:3px solid var\(--ds-color-surface\)/, 'Dashboard hero keyboard focus must use a contrasting outer ring');
+assert.match(friendly, /#page-progress \.toeic-priority-row > \.ui-icon[\s\S]*?color:var\(--ds-color-warning-ink\)/);
+assert.match(friendly, /#page-progress \.toeic-part-card \.toeic-part-meta[\s\S]*?font-size:var\(--ds-font-caption\)/);
 assert.match(friendly, /\.practice-mode-tile strong[\s\S]*?font-size:var\(--ds-font-card-title\) !important/);
 assert.match(friendly, /@media \(max-width:380px\)[\s\S]*?#page-progress \.toeic-part-grid \{ grid-template-columns:minmax\(0,1fr\); \}/);
+assert.match(friendly, /#page-progress \.toeic-progress-group\[data-progress-skill="reading"\] \.toeic-part-grid \{[\s\S]*?repeat\(3,minmax\(0,1fr\)\)/);
+assert.match(design, /@media \(min-width: 641px\) and \(max-width: 850px\)[\s\S]*?\.side-nav \{[\s\S]*?overflow-y: auto/);
 assert.match(html, /class="skip-link" href="#page-content"/);
 assert.match(html, /id="page-content" tabindex="-1"/);
 assert.match(html, /id="learningFocusDialog"[^>]*tabindex="-1"/);

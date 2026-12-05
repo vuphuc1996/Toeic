@@ -565,3 +565,86 @@ body[data-theme="friendly-study"] :where(a[href],button:not(:disabled),input:not
     forced-color-adjust:none;
   }
 }
+
+
+/* UI/UX alignment follow-up — real Reading detail, Part balance, and visible hero focus. */
+#learningFocusContent .reading-passage,
+#learningFocusContent .reading-passage pre,
+#learningFocusContent .reading-passage-text {
+  font-size:var(--ds-font-passage-ui,16px) !important;
+  line-height:1.72;
+}
+
+/* A bright outer ring remains visible on the dark Dashboard hero. */
+body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),input:not(:disabled),select:not(:disabled),textarea:not(:disabled),summary,[tabindex]:not([tabindex="-1"])):focus-visible {
+  outline:3px solid var(--ds-color-surface);
+  outline-offset:4px;
+  box-shadow:none;
+}
+
+/* The seven Part cards use independent, balanced column counts. */
+#page-progress .toeic-progress-group[data-progress-skill="reading"] .toeic-part-grid {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+
+/* Bring Part labels and evidence text into the same scalable type system. */
+#page-progress .toeic-part-card .toeic-part-name {
+  font-size:var(--ds-font-label);
+  line-height:1.35;
+}
+#page-progress .toeic-part-card > strong {
+  font-size:calc(19px * var(--ds-scale,1));
+}
+#page-progress .toeic-part-card > strong small {
+  font-size:calc(10px * var(--ds-scale,1));
+}
+#page-progress .toeic-part-card .toeic-part-meta {
+  font-size:var(--ds-font-caption);
+  line-height:1.45;
+}
+
+/* Make the priority marker, accent and text one coherent warning component. */
+#page-progress .toeic-priority-row {
+  align-items:flex-start;
+  gap:10px;
+  margin-top:14px;
+  padding:10px 14px;
+  border:1px solid color-mix(in srgb,var(--ds-color-warning-ink) 22%,transparent);
+  border-left:4px solid var(--ds-color-warning-ink);
+  border-radius:var(--ds-radius-control);
+  font-size:var(--ds-font-support);
+  line-height:var(--ds-line-body);
+}
+#page-progress .toeic-priority-row > .ui-icon {
+  width:18px;
+  height:18px;
+  flex:0 0 18px;
+  margin-top:.15em;
+  color:var(--ds-color-warning-ink);
+}
+#page-progress .toeic-priority-row strong {
+  color:var(--ds-color-warning-ink);
+  font-weight:800;
+}
+
+/* On two-column mobile Reading grids, center the third card rather than orphaning it left. */
+@media (max-width:640px) {
+  #page-progress .toeic-progress-group[data-progress-skill="reading"] .toeic-part-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  #page-progress .toeic-progress-group[data-progress-skill="reading"] .toeic-part-grid > .toeic-part-card:last-child {
+    grid-column:1 / -1;
+    width:calc((100% - 8px) / 2);
+    justify-self:center;
+  }
+}
+@media (max-width:380px) {
+  #page-progress .toeic-progress-group[data-progress-skill="reading"] .toeic-part-grid {
+    grid-template-columns:minmax(0,1fr);
+  }
+  #page-progress .toeic-progress-group[data-progress-skill="reading"] .toeic-part-grid > .toeic-part-card:last-child {
+    grid-column:auto;
+    width:100%;
+    justify-self:stretch;
+  }
+}
