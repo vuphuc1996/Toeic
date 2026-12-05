@@ -128,7 +128,7 @@ assert.ok(friendly.includes('.data-disclosure-chevron') && friendly.includes('al
 assert.ok(!html.includes('class="ds-buddy-bubble"'), 'Home page omits redundant Buddy banner');
 assert.ok(html.includes('<symbol id="icon-chevron-down"'), 'Disclosure chevron uses the shared SVG symbol');
 assert.doesNotMatch(html, /⌄/, 'Text-glyph disclosure arrows are replaced by the shared icon');
-assert.match(html, /data-page="flashcards"[^>]*>[\\s\\S]*?#icon-book-open/, 'Flashcards navigation shares the Vocabulary book icon');
+assert.ok(html.includes('<button class="nav-item nav-subitem" data-page="flashcards" title="Flashcard từ vựng" aria-label="Flashcard từ vựng"><span class="nav-icon"><svg class="ui-icon"><use href="#icon-book-open"></use></svg></span>Flashcard từ vựng</button>'), 'Flashcards navigation shares the Vocabulary book icon');
 assert.ok(html.indexOf('id="learningLevelLabel"') < html.indexOf('id="toeicProgressPanel"'), 'Personal learning index appears before Progress detail');
 assert.ok(!html.includes('class="progress-page-intro"'), 'Redundant Progress paragraph is removed');
 assert.ok(!html.includes('class="settings-shortcut-panel"'), 'Practice page no longer duplicates Settings entry');
