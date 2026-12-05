@@ -1118,3 +1118,16 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
  .dictionary-alphabet-grid{grid-template-columns:repeat(3,38px);grid-auto-rows:25px;width:max-content;justify-content:center}
  .dictionary-alphabet-grid .letter-tile{width:38px;min-width:38px;max-width:38px}
 }
+
+
+/* Final display-state overrides after component base styles. */
+@media(min-width:1121px){
+ .dictionary-filter-summary{display:none}
+ .dictionary-filter-rails{display:none}
+ .dictionary-filter-disclosure:not([open])>.dictionary-filter-body{display:grid}
+}
+@media(max-width:1120px){
+ .dictionary-filter-summary{display:flex}
+ .dictionary-filter-rails{display:grid}
+ .dictionary-filter-disclosure:not([open])>.dictionary-filter-body{display:none}
+}
