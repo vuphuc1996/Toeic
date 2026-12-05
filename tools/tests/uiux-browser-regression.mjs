@@ -39,6 +39,29 @@ try {
     await page.locator('#quickHelpClose').click();
     await page.waitForFunction(()=>document.querySelector('#quickHelpPanel')?.hidden===true);
   }
+
+  await page.waitForFunction(()=>document.querySelectorAll('#metricCefrBreakdown .metric-cefr-chip').length===5,{timeout:15000});
+  const dashboardSummary=await page.evaluate(()=>{
+    const words=Number((document.querySelector('#metricWords')?.textContent||'').replace(/[^0-9]/g,''))||0;
+    const topics=Number((document.querySelector('#metricTopics')?.textContent||'').replace(/[^0-9]/g,''))||0;
+    return {
+      words,topics,
+      levels:[...document.querySelectorAll('#metricCefrBreakdown .metric-cefr-chip')].map(node=>({
+        level:node.dataset.cefr,
+        words:node.querySelector('span')?.textContent.trim()||'',
+        topics:node.querySelector('small')?.textContent.trim()||''
+      })),
+      legacyStatus:!!document.querySelector('#metricWordsStatus'),
+      legacyLetters:!!document.querySelector('#metricLetters'),
+      redundantIndexNote:!!document.querySelector('#page-dashboard .phase-note')
+    };
+  });
+  assert.ok(dashboardSummary.words>0&&dashboardSummary.topics>0,'Dashboard displays effective vocabulary and topic totals');
+  assert.deepEqual(dashboardSummary.levels.map(item=>item.level),['A1','A2','B1','B2','C1'],'Dashboard summarizes all CEFR levels');
+  assert.ok(dashboardSummary.levels.every(item=>item.words.includes(' từ')&&item.topics.includes(' chủ đề')),'Each CEFR level reports word and topic totals');
+  assert.equal(dashboardSummary.legacyStatus,false,'Dashboard hides GitHub counts, hidden-word totals and duplicate version status');
+  assert.equal(dashboardSummary.legacyLetters,false,'Dashboard replaces the old alphabet-only metric');
+  assert.equal(dashboardSummary.redundantIndexNote,false,'Dashboard removes the redundant personal-index explanation');
   await page.evaluate(()=>document.activeElement?.blur?.());
 
   // All twelve routes must update the visible page, current navigation state, and keyboard focus.
@@ -206,10 +229,14 @@ try {
       const root=document.querySelector('.dictionary-workspace'),topics=document.querySelector('.topic-showcase-grid'),side=document.querySelector('.dictionary-side-panels');
       const cols=el=>el?getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length:0;
       const summary=document.querySelector('.dictionary-filter-summary'),topicRail=document.querySelector('#dictionaryTopicRail'),letterRail=document.querySelector('#dictionaryAlphabetRail');
+      const search=document.querySelector('.global-search'),device=document.querySelector('#deviceGreeting');
       return {workspace:cols(root),topics:cols(topics),sideDisplay:getComputedStyle(side).display,
         summaryVisible:!!summary&&getComputedStyle(summary).display!=='none',
         topicRailVisible:!!topicRail&&getComputedStyle(topicRail).display!=='none',
         letterRailVisible:!!letterRail&&getComputedStyle(letterRail).display!=='none',
+        headerSearchWidth:search?.getBoundingClientRect().width||0,
+        headerDeviceWidth:device?.getBoundingClientRect().width||0,
+        headerDeviceDisplay:device?getComputedStyle(device).display:'none',
         overflow:root?root.scrollWidth>root.clientWidth+1:true,
         pageOverflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1};
     });
@@ -227,6 +254,9 @@ try {
     }
     assert.equal(layout.overflow,false,width+'px workspace has no horizontal overflow');
     assert.equal(layout.pageOverflow,false,width+'px page has no horizontal overflow');
+    assert.ok(layout.headerDeviceDisplay!=='none',width+'px device greeting remains visible');
+    if(width>1120)assert.ok(Math.abs(layout.headerSearchWidth-layout.headerDeviceWidth)<=12,width+'px desktop header panels remain balanced');
+    else assert.ok(layout.headerDeviceWidth>layout.headerSearchWidth,width+'px tablet/mobile allocates more width to the device card');
     await page.waitForFunction(w=>{const compact=window.matchMedia('(max-width:900px)').matches,rows=document.querySelectorAll('#wordTableBody > tr').length,cards=document.querySelectorAll('#wordCardList > .word-card').length;return w<=900?(compact&&rows===0&&cards>0):(!compact&&rows>0&&cards===0);},width);
   }
 
@@ -584,7 +614,8 @@ try {
       buttonCount:cards.filter(card=>card.tagName==='BUTTON').length,
       symbolCount:refs.filter(ref=>ref.startsWith('#icon-topic-')&&!!document.getElementById(ref.slice(1))).length,
       gridDisplay:getComputedStyle(document.querySelector('#flashTopicGrid')).display,
-      horizontalOverflow:document.querySelector('#flashTopicGrid').scrollWidth>document.querySelector('#flashTopicGrid').clientWidth+1
+      horizontalOverflow:document.querySelector('#flashTopicGrid').scrollWidth>document.querySelector('#flashTopicGrid').clientWidth+1,
+      allTopicIcon:document.querySelector('#flashTopicGrid [data-flash-topic="ALL"] .flash-topic-image use')?.getAttribute('href')||''
     };
   });
   assert.equal(flashTopicMetrics.cardCount,45,'Flashcards must contain All + 32 topics + 12 macro groups');
@@ -593,18 +624,19 @@ try {
   assert.equal(flashTopicMetrics.symbolCount,45,'Every Flashcard topic must resolve to a local SVG symbol');
   assert.equal(flashTopicMetrics.gridDisplay,'grid','Flashcard topic selection must remain a grid');
   assert.equal(flashTopicMetrics.horizontalOverflow,false,'Flashcard topic grid must not overflow horizontally');
+  assert.equal(flashTopicMetrics.allTopicIcon,'#icon-topic-all','Flashcard All icon matches the Vocabulary All topic icon');
 
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="settings"]').click());
   await page.waitForSelector('#reminderEnabled');
   const settingsMetrics=await page.evaluate(()=>{
-    const infoSummary=document.querySelector('.settings-info-panel > summary')?.getBoundingClientRect().height||0;
     const ttsSummary=document.querySelector('.tts-advanced > summary')?.getBoundingClientRect().height||0;
+    const appInfoPresent=!!document.querySelector('.settings-info-panel');
     const toggleInput=document.querySelector('#reminderEnabled');
     toggleInput.focus();
     const focusedTrackOutline=getComputedStyle(toggleInput.nextElementSibling).outlineWidth;
-    return {infoSummary,ttsSummary,focusedTrackOutline};
+    return {ttsSummary,appInfoPresent,focusedTrackOutline};
   });
-  assert.ok(settingsMetrics.infoSummary>=44,`settings-info-panel summary height must be >= 44px, got ${settingsMetrics.infoSummary}`);
+  assert.equal(settingsMetrics.appInfoPresent,false,'Settings omits the repeated app/version/storage block');
   assert.ok(settingsMetrics.ttsSummary>=44,`tts-advanced summary height must be >= 44px, got ${settingsMetrics.ttsSummary}`);
   assert.ok(parseFloat(settingsMetrics.focusedTrackOutline)>=0,'reminder-toggle switch track exposes styleable outline');
   await page.evaluate(()=>{delete document.documentElement.dataset.fontScale;});

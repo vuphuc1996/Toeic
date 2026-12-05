@@ -144,10 +144,10 @@
           <div class="heading-date" id="todayLabel"></div>
         </div>
 
-        <div class="metric-grid">
-          <article class="metric-card"><div class="metric-icon blue"><svg class="ui-icon"><use href="#icon-book-open"></use></svg></div><div><span>Từ vựng trong thư viện</span><strong id="metricWords">—</strong><small id="metricWordsStatus">Số từ đang có trong từ điển</small></div></article>
-          <article class="metric-card"><div class="metric-icon purple"><svg class="ui-icon"><use href="#icon-grid"></use></svg></div><div><span>Chủ đề</span><strong id="metricTopics">—</strong><small>Khám phá từ vựng theo ngữ cảnh</small></div></article>
-          <article class="metric-card"><div class="metric-icon green"><svg class="ui-icon"><use href="#icon-check-circle"></use></svg></div><div><span>Chữ cái có dữ liệu</span><strong id="metricLetters">—</strong><small>Khám phá từ vựng từ A đến Z</small></div></article>
+        <div class="metric-grid dashboard-library-summary" aria-label="Tổng quan thư viện từ vựng">
+          <article class="metric-card"><div class="metric-icon blue"><svg class="ui-icon"><use href="#icon-book-open"></use></svg></div><div><span>Tổng từ vựng</span><strong id="metricWords">—</strong><small>Từ đang hiển thị trong thư viện</small></div></article>
+          <article class="metric-card"><div class="metric-icon purple"><svg class="ui-icon"><use href="#icon-grid"></use></svg></div><div><span>Tổng chủ đề</span><strong id="metricTopics">—</strong><small>Chủ đề của thư viện học tập</small></div></article>
+          <article class="metric-card metric-cefr-card"><div class="metric-icon green"><svg class="ui-icon"><use href="#icon-target"></use></svg></div><div class="metric-cefr-content"><span>Phân bố theo CEFR</span><div class="metric-cefr-grid" id="metricCefrBreakdown" aria-live="polite"><span class="metric-cefr-loading">Đang tổng hợp…</span></div></div></article>
         </div>
         <section class="panel practice-home-panel ds-hero">
           <div class="practice-home-copy"><p class="eyebrow">Gợi ý cho hôm nay</p><h3>Tiếp tục hành trình chinh phục TOEIC</h3><p>Hoàn thành một phiên luyện tập ngắn và ôn lại những nội dung bạn đang cần củng cố.</p><button type="button" class="text-button ds-progress-link" data-go="progress">Xem phân tích tiến độ →</button></div>
@@ -167,17 +167,16 @@
           <div class="panel-header"><div><h3>Khám phá theo chữ cái</h3><p class="muted">Chọn một chữ cái để xem danh sách từ.</p></div><button class="text-button" data-go="dictionary">Xem tất cả <svg class="ui-icon inline-icon"><use href="#icon-arrow-right"></use></svg></button></div>
           <div class="alphabet-grid" id="dashboardAlphabet"></div>
         </section>
-        <div class="phase-note"><span><svg class="ui-icon"><use href="#icon-info"></use></svg></span><p><strong>Chỉ số học tập cá nhân:</strong> Các chỉ số học tập được tổng hợp từ lịch sử luyện tập đã lưu trên thiết bị. Mở mục Tiến độ học để xem kết quả từng Part, mục tiêu và nội dung nên cải thiện.</p></div>
       </section>
 
 
             <section class="page" id="page-progress">
         <div class="page-heading">
-          <div><p class="eyebrow">Tiến độ học tập</p><h1>Kết quả và hướng cải thiện</h1><p class="muted">Theo dõi 7 Part TOEIC, mục tiêu kỹ năng, lịch ôn và mức độ ghi nhớ của bạn.</p></div>
+          <div><p class="eyebrow">Tiến độ học tập</p><h1>Kết quả và hướng cải thiện</h1><p class="muted">Theo dõi 7 Part TOEIC, mục tiêu kỹ năng và lịch ôn.</p></div>
           <button type="button" class="primary-button" data-go="practice">Luyện tập tiếp</button>
         </div>
         <section class="panel level-meter-panel" aria-label="Chỉ số năng lực học tập">
-                  <div class="level-meter-copy"><p class="eyebrow">Chỉ số học tập cá nhân</p><h3>Thước đo tiến độ từ vựng</h3><p class="muted">Chỉ số tham khảo từ số từ đã ghi nhớ và độ chính xác khi ôn tập; không phải chứng chỉ CEFR hoặc điểm TOEIC.</p></div>
+                  <div class="level-meter-copy"><p class="eyebrow">Chỉ số học tập cá nhân</p><h3>Thước đo tiến độ từ vựng</h3><p class="muted">Dựa trên số từ đã nhớ và kết quả ôn tập; không phải điểm TOEIC/CEFR.</p></div>
                   <div class="level-meter-value"><strong id="learningLevelLabel">Chưa đủ dữ liệu</strong><span id="learningLevelDetail">Hãy bắt đầu ôn tập để hệ thống đánh giá.</span></div>
                   <div class="level-meter-track"><span id="learningLevelProgress"></span></div>
                   <div class="level-meter-scale"><span>A1</span><span>A2</span><span>B1</span><span>B2</span></div>
@@ -187,9 +186,10 @@
                     <div class="toeic-progress-intro">
                       <p class="eyebrow">Đánh giá TOEIC</p>
                       <div class="toeic-progress-title-line"><h2>Tiến độ theo kỹ năng &amp; Part</h2><span class="learning-category">TOEIC · L+R</span></div>
-                      <p class="toeic-progress-description">Theo dõi kết quả Listening và Reading theo từng Part để nhận biết điểm mạnh, phần cần cải thiện và bước luyện tập tiếp theo.</p>
+                      <p class="toeic-progress-description">Theo dõi kết quả Listening/Reading theo từng Part và phần cần ưu tiên.</p>
                     </div>
                   </header>
+                  <div class="toeic-priority-row"><svg class="ui-icon" aria-hidden="true"><use href="#icon-target"></use></svg><p id="toeicPriorityText" role="status" aria-live="polite">Hoàn thành một số câu luyện tập để hệ thống xác định Part cần ưu tiên.</p></div>
                   <div class="toeic-progress-columns" id="assessmentProgressTracks">
                     <section class="toeic-progress-group" data-progress-exam="toeic" data-progress-skill="listening" aria-label="TOEIC Listening Part 1 đến 4">
                       <div class="toeic-progress-heading"><strong>Listening · Part 1–4</strong><small>100 câu trong đề chuẩn</small></div>
@@ -200,10 +200,9 @@
                       <div class="toeic-part-grid" id="toeicReadingParts"></div>
                     </section>
                   </div>
-                  <div class="toeic-priority-row"><svg class="ui-icon" aria-hidden="true"><use href="#icon-target"></use></svg><p id="toeicPriorityText" role="status" aria-live="polite">Hoàn thành một số câu luyện tập để hệ thống xác định Part cần ưu tiên.</p></div>
-                </section>
+                                  </section>
                 <section class="panel objective-progress-panel" aria-label="Tiến độ theo mục tiêu học tập">
-                  <header class="objective-progress-header"><div><p class="eyebrow">Mục tiêu kỹ năng</p><h2>Theo dõi mục tiêu học tập</h2><p class="muted">Đánh giá theo câu hỏi độc lập đã làm: tối thiểu 10 câu và từ 80% đúng. Đây là ngưỡng luyện tập nội bộ, chưa thay thế đánh giá từng kỹ năng chuyên sâu.</p></div></header>
+                  <header class="objective-progress-header"><div><p class="eyebrow">Mục tiêu kỹ năng</p><h2>Theo dõi mục tiêu học tập</h2><p class="muted">Ngưỡng nội bộ: tối thiểu 10 câu độc lập và 80% đúng.</p></div></header>
                   <div class="objective-progress-grid" id="learningObjectiveProgress"><span class="ds-skeleton ds-skeleton-line" aria-hidden="true"></span><span class="ds-skeleton ds-skeleton-line ds-skeleton-medium" aria-hidden="true"></span><span class="ds-skeleton ds-skeleton-line ds-skeleton-short" aria-hidden="true"></span><span class="sr-only">Đang tải…</span></div>
                   <details class="objective-criteria-details">
                     <summary><span><strong>Tiến độ theo 27 tiêu chí TOEIC</strong><small>Số câu đã luyện, độ chính xác và mức độ hoàn thành từng tiêu chí.</small></span><span class="objective-criteria-count" id="learningOutcomeCriterionCount" aria-label="Đang tải"><span class="ds-skeleton ds-skeleton-inline" aria-hidden="true"></span></span></summary>
@@ -225,13 +224,13 @@
       </section>
 
       <section class="page" id="page-foundation">
-        <div class="page-heading compact-heading"><div><p class="eyebrow">Lộ trình học cá nhân</p><h1>Lộ trình học theo trình độ</h1><p class="muted">Chọn điểm bắt đầu phù hợp. Bạn không cần học lại những cấp độ đã nắm vững.</p></div></div>
+        <div class="page-heading compact-heading"><div><p class="eyebrow">Lộ trình học cá nhân</p><h1>Lộ trình học theo trình độ</h1><p class="muted">Chọn điểm bắt đầu phù hợp; không cần học lại cấp độ đã vững.</p></div></div>
         <section class="panel foundation-intro" aria-label="Thiết lập lộ trình học">
           <header class="panel-header foundation-intro-header">
             <div>
               <p class="eyebrow">Trình độ do bạn chọn</p>
               <h2>Học đúng phần bạn cần</h2>
-              <p class="muted">Chọn cấp độ bắt đầu hoặc xem toàn bộ lộ trình. Bạn có thể đổi lựa chọn bất cứ lúc nào; từ điển và thư viện luyện tập vẫn dùng được ở mọi cấp độ.</p>
+              <p class="muted">Chọn cấp độ bắt đầu hoặc xem toàn bộ lộ trình. Có thể đổi lựa chọn bất cứ lúc nào.</p>
             </div>
           </header>
           <div class="foundation-intro-body">
@@ -503,20 +502,13 @@
             <div class="panel-header"><div><h3><svg class="ui-icon"><use href="#icon-database"></use></svg> Lưu trữ và quyền riêng tư</h3><p class="muted">Ứng dụng không cần backend cho chức năng học cá nhân.</p></div></div>
             <ul class="settings-bullet-list"><li>Từ vựng và kiến thức đọc từ tệp JSON trên GitHub Pages.</li><li>Tiến độ, lịch sử và cấu hình lưu trong IndexedDB trên thiết bị.</li><li>Không gửi lịch sử học lên máy chủ.</li><li>Google AI Mode chỉ mở khi bạn chủ động chọn chức năng phân tích; nội dung được gửi qua truy vấn Google bên ngoài, không có API key hoặc gửi dữ liệu ngầm.</li><li>Có thể Export JSON để sao lưu và chuyển thiết bị.</li></ul>
           </section>
-        <details class="panel settings-info-panel">
-          <summary><strong>Thông tin ứng dụng</strong><span>Giới thiệu về cách lưu trữ và vận hành</span></summary>
-          <div class="settings-info-copy">
-            <p><strong>TOEIC Dictionary · Phiên bản 2.96.5</strong></p>
-            <p>Nội dung học được tải từ các tệp phát hành; tiến độ, lịch sử, cài đặt và từ vựng cá nhân được lưu trên thiết bị bằng IndexedDB. Service Worker lưu tài nguyên cốt lõi để hỗ trợ học ngoại tuyến sau lần tải đầu.</p>
-          </div>
-        </details>
         </div>
       </section>
 
       <section class="page" id="page-data">
         <div class="page-heading compact-heading"><div><p class="eyebrow">Quản lý dữ liệu cá nhân</p><h1>Quản lý dữ liệu</h1><p class="muted">Quản lý từ vựng cá nhân, tiến độ học và bản sao lưu của bạn.</p></div><button class="primary-button" id="addWordButton"><svg class="ui-icon button-icon"><use href="#icon-plus"></use></svg> Thêm từ mới</button></div>
         <details class="data-info-disclosure">
-          <summary><span class="data-info-icon"><svg class="ui-icon"><use href="#icon-shield-check"></use></svg></span><span class="data-info-summary"><strong>Kho từ vựng gốc</strong><small>Nguồn dữ liệu chuẩn · Chỉ đọc</small></span><span class="data-disclosure-chevron" aria-hidden="true"><svg class="ui-icon disclosure-chevron"><use href="#icon-chevron-down"></use></svg></span></summary>
+          <summary><span class="data-info-icon"><svg class="ui-icon"><use href="#icon-shield-check"></use></svg></span><span class="data-info-summary"><strong>Kho từ vựng gốc</strong><small>GỐC · CHỈ ĐỌC</small></span><span class="data-disclosure-chevron" aria-hidden="true"><svg class="ui-icon disclosure-chevron"><use href="#icon-chevron-down"></use></svg></span></summary>
           <div class="data-info-copy"><p>Thư viện gốc là nguồn dữ liệu chuẩn và không thể chỉnh sửa trực tiếp. Từ bạn thêm, cập nhật hoặc ẩn được lưu riêng trong không gian cá nhân trên thiết bị.</p><ul><li>Từ vựng cá nhân và tiến độ học được lưu trên thiết bị.</li><li>Lịch sử học không được gửi lên máy chủ.</li><li>Sử dụng chức năng xuất hoặc sao lưu toàn bộ để khôi phục dữ liệu trên thiết bị khác.</li></ul></div>
         </details>
         <details class="panel data-backup-panel data-backup-disclosure" aria-labelledby="learnerBackupTitle">

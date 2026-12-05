@@ -787,29 +787,40 @@ function renderToeicPartInsights(){
   const priority=$('#toeicPriorityText');
   if(priority){
     if(!attempted.length)priority.textContent='Hoàn thành một số câu luyện tập để hệ thống xác định Part cần ưu tiên.';
-    else {const weakest=attempted[0];priority.innerHTML=`<strong>Part nên ưu tiên:</strong> ${weakest.part} · ${weakest.accuracy}% đúng sau ${weakest.answered} câu đã làm. Nhấn vào thẻ Part để luyện tập tiếp.`;}
+    else {const weakest=attempted[0];priority.innerHTML='<strong>Part nên ưu tiên:</strong> '+weakest.part+' · '+weakest.accuracy+'% đúng sau '+weakest.answered+' câu. Chọn thẻ Part để luyện tiếp.';}
   }
 }
 function updateOverview(){
-  $('#metricWords').textContent=state.baseWords.length.toLocaleString('vi-VN');
-  const vocabularyStatus=$('#metricWordsStatus');
-  if(vocabularyStatus){
-    const baseCount=state.baseWords.length;
-    const expected=Number(state.dataManifest?.totalWords||baseCount);
-    const personalAdds=(state.personalVocabulary.additions||[]).length;
-    const personalEdits=Object.keys(state.personalVocabulary.overrides||{}).length;
-    const baseIds=new Set(state.baseWords.map(word=>word.id));
-    const hiddenCount=new Set((state.personalVocabulary.deletedBaseIds||[]).filter(id=>baseIds.has(id))).size;
-    const repairNote=state.vocabularyMigrationRestoredCount?` · đã khôi phục ${state.vocabularyMigrationRestoredCount} từ mới`:'';
-    vocabularyStatus.textContent=`GitHub ${baseCount.toLocaleString('vi-VN')}/${expected.toLocaleString('vi-VN')} · hiện ${state.words.length.toLocaleString('vi-VN')} · ẩn ${hiddenCount}${personalAdds?` · +${personalAdds}`:''}${personalEdits?` · sửa ${personalEdits}`:''} · v${state.dataManifest?.version||APP_RELEASE_VERSION}${repairNote}`;
-    vocabularyStatus.dataset.integrity=baseCount===expected?'verified':'mismatch';
+  const words=state.words||[];
+  const categories=state.categories||[];
+  $('#metricWords').textContent=words.length.toLocaleString('vi-VN');
+  $('#metricTopics').textContent=categories.length.toLocaleString('vi-VN');
+  const levels=['A1','A2','B1','B2','C1'];
+  const categoryIds=new Set(categories.map(category=>category.id));
+  const cefrStats=new Map(levels.map(level=>[level,{words:0,topics:new Set()}]));
+  for(const word of words){
+    const directLevel=levels.includes(word.cefr_level)?word.cefr_level:'';
+    const level=directLevel||((word.senses||[]).find(sense=>levels.includes(sense.cefr_level))?.cefr_level||'');
+    if(!level)continue;
+    const stat=cefrStats.get(level);
+    stat.words++;
+    for(const topicId of new Set(Array.isArray(word.topics)?word.topics:[])){
+      if(categoryIds.has(topicId))stat.topics.add(topicId);
+    }
   }
-  $('#metricTopics').textContent=state.categories.length.toLocaleString('vi-VN');
-  const letters=new Set(state.words.map(w=>w.word[0].toUpperCase()));
-  $('#metricLetters').textContent=`${letters.size}/26`;
-  $('#totalDataFooter').textContent=state.words.length.toLocaleString('vi-VN');
+  const cefrHost=$('#metricCefrBreakdown');
+  if(cefrHost){
+    cefrHost.innerHTML=levels.map(level=>{
+      const stat=cefrStats.get(level);
+      return '<span class="metric-cefr-chip" data-cefr="'+level+'"><strong>'+level+'</strong><span>'+stat.words.toLocaleString('vi-VN')+' từ</span><small>'+stat.topics.size.toLocaleString('vi-VN')+' chủ đề</small></span>';
+    }).join('');
+  }
+  $('#totalDataFooter').textContent=words.length.toLocaleString('vi-VN');
   const dash=$('#dashboardAlphabet');
-  dash.innerHTML=ALPHABET.map(l=>{const n=state.words.filter(w=>w.word[0].toUpperCase()===l).length;return `<button class="letter-tile ${n?'has-words':''}" data-letter="${l}"><strong>${l}</strong><small>${n}</small></button>`}).join('');
+  dash.innerHTML=ALPHABET.map(letter=>{
+    const count=words.filter(word=>String(word.word||'').trim().charAt(0).toUpperCase()===letter).length;
+    return '<button class="letter-tile '+(count?'has-words':'')+'" data-letter="'+letter+'"><strong>'+letter+'</strong><small>'+count+'</small></button>';
+  }).join('');
   if(state.progress) updatePracticeStats();
   renderToeicPartInsights();
   renderLearningObjectiveProgress();
@@ -1048,7 +1059,7 @@ function renderDataTable(){
   $('#dataTableBody').innerHTML=list.map(w=>{
     const s=getPrimarySense(w),origin=getWordSource(w.id);
     const sourceLabel=origin==='base'?'GỐC · CHỈ ĐỌC':origin==='personal-edit'?'CÁ NHÂN · BẢN RIÊNG':'CÁ NHÂN · TỰ THÊM';
-    const actions=origin==='base'?`<span class="read-only-label">Chỉ đọc</span><button class="row-action" data-edit="${escapeHtml(w.id)}">Tạo bản cá nhân</button>`:`<div class="row-actions"><button class="row-action icon-action" data-edit="${escapeHtml(w.id)}" title="Sửa dữ liệu cá nhân" aria-label="Sửa ${escapeHtml(displayWord(w.word))}">${icon('edit')}</button><button class="row-action icon-action danger-text" data-delete="${escapeHtml(w.id)}" title="Xóa khỏi thiết bị này" aria-label="Xóa ${escapeHtml(displayWord(w.word))}">${icon('trash')}</button></div>`;
+    const actions=origin==='base'?`<button class="row-action row-action-create" data-edit="${escapeHtml(w.id)}">Tạo bản cá nhân</button>`:`<div class="row-actions"><button class="row-action icon-action" data-edit="${escapeHtml(w.id)}" title="Sửa dữ liệu cá nhân" aria-label="Sửa ${escapeHtml(displayWord(w.word))}">${icon('edit')}</button><button class="row-action icon-action danger-text" data-delete="${escapeHtml(w.id)}" title="Xóa khỏi thiết bị này" aria-label="Xóa ${escapeHtml(displayWord(w.word))}">${icon('trash')}</button></div>`;
     return `<tr><td><button class="word-name" data-detail="${escapeHtml(w.id)}">${escapeHtml(displayWord(w.word))}</button><span class="word-ipa">${escapeHtml(w.phonetic?.us||'')}</span><span class="source-badge ${origin}">${sourceLabel}</span></td><td>${posMarkup(w)}</td><td>${escapeHtml(s.meaning_vi||'—')}</td><td>${topicsMarkup(w.topics)}</td><td>${actions}</td></tr>`;
   }).join('');
   $('#dataEmpty').hidden=list.length>0;
@@ -2476,7 +2487,7 @@ function renderFlashHome(){
  const query=normalizeText($('#flashTopicSearch')?.value||'');
  $('#flashTopicGrid').innerHTML=cats.filter(c=>!query||normalizeText(c.label+' '+(c.description||'')+' '+c.id).includes(query)).map(c=>{
   const count=flashTopicCandidates(c.id).length;
-  const symbol=TOPIC_ICON_BY_ID[c.id]||groupIcons[c.id]||'office';
+  const symbol=c.id==='ALL'?'all':(TOPIC_ICON_BY_ID[c.id]||groupIcons[c.id]||'office');
   const description=c.description||'Học từ vựng theo ngữ cảnh.';
   return '<button type="button" class="flash-topic-card" data-flash-topic="'+escapeHtml(c.id)+'"'+(count<1?' disabled':'')+'>'+
    '<span class="flash-topic-image" aria-hidden="true">'+icon('topic-'+symbol)+'</span>'+
@@ -3451,7 +3462,7 @@ function renderRecallQueue() {
   host.innerHTML = due.map(item => {
     const status = item.latestCorrect ? 'Lần gần nhất: đúng' : 'Lần gần nhất: cần củng cố';
     const date = new Date(item.dueAt).toLocaleString('vi-VN', { day:'2-digit', month:'2-digit', year:'numeric', hour:'2-digit', minute:'2-digit' });
-    const partLabel = [item.part || item.kind || 'Luyện tập', item.isOutcomeCriterion ? 'Tiêu chí kỹ năng' : ''].filter(Boolean).join(' · ');
+    const partLabel = item.isOutcomeCriterion ? 'Tiêu chí kỹ năng' : (item.part || ({listening:'Listening',reading:'Reading',grammar:'Ngữ pháp',practice:'Ôn tập'}[item.kind] || 'Luyện tập'));
     const actionLabel = item.isOutcomeCriterion ? 'Mở đúng câu →' : 'Mở ôn tập →';
     return `<article class="learning-card recall-queue-item"><div class="learning-card-top"><span class="learning-category">${escapeHtml(partLabel)}</span><span class="learning-level">${item.latestCorrect?'Lần gần nhất: đúng':'Cần củng cố'}</span></div><h3>${escapeHtml(item.objectiveTitle)}</h3><p>Đến hạn ${escapeHtml(date)} · ${item.attempts} lượt làm</p><div class="learning-card-footer"><small>${escapeHtml(status)} · Câu hỏi đã đến lịch ôn</small><button type="button" class="secondary-button" data-recall-open="${escapeHtml(item.objectiveId)}" data-recall-item="${escapeHtml(item.itemId)}">${actionLabel}</button></div></article>`;
   }).join('');
@@ -4607,8 +4618,8 @@ async function init(){
     console.error('TOEIC startup aborted:',startupError,err);
     const metric=$('#metricWords');
     if(metric)metric.textContent='!';
-    const status=$('#metricWordsStatus');
-    if(status){status.textContent=`KHỞI TẠO CHƯA HOÀN TẤT · ${startupError}`;status.dataset.integrity='mismatch';}
+    const dashboardMetric=$('#metricWords');
+    if(dashboardMetric)dashboardMetric.textContent='!';
     const resultCount=$('#resultCount');
     if(resultCount)resultCount.textContent='Không thể khởi tạo ứng dụng';
     const updateBanner=$('#appUpdateBanner');

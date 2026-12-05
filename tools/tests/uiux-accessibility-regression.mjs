@@ -118,6 +118,20 @@ assert.match(friendly, /\.choice-option\.wrong-choice::after/);
 assert.match(friendly, /\.reminder-toggle input:focus-visible \+ i/);
 assert.match(friendly, /scroll-padding-bottom:calc\(82px \+ env\(safe-area-inset-bottom\)\)/);
 
+
+assert.ok(html.includes('id="metricCefrBreakdown"') && !html.includes('id="metricWordsStatus"') && !html.includes('id="metricLetters"'), 'Dashboard uses CEFR totals instead of GitHub status/letter-only cards');
+assert.ok(!html.slice(html.indexOf('id="page-dashboard"'),html.indexOf('id="page-progress"')).includes('Chỉ số học tập cá nhân'), 'Dashboard removes the duplicated personal-index note');
+assert.ok(app.includes("const levels=['A1','A2','B1','B2','C1']") && app.includes('stat.topics.add(topicId)'), 'Dashboard CEFR distribution calculates word and distinct-topic counts');
+assert.ok(app.includes("c.id==='ALL'?'all'"), 'Flashcard ALL icon matches Vocabulary ALL topic icon');
+assert.ok(app.includes("item.isOutcomeCriterion ? 'Tiêu chí kỹ năng'"), 'Recall queue localizes outcome criterion type without exposing its enum');
+assert.ok(!html.includes('class="panel settings-info-panel"'), 'Settings omits redundant app/version/storage details');
+assert.ok(html.includes('<small>GỐC · CHỈ ĐỌC</small>'), 'Data source label is concise and clear');
+assert.ok(app.includes('row-action row-action-create'), 'Creating a personal copy is displayed as a compact button');
+assert.ok(friendly.includes('.foundation-portfolio-toggle') && friendly.includes('foundation-production-portfolio[open] > summary .foundation-portfolio-toggle'), 'Foundation summary control has a distinct click affordance');
+assert.ok(friendly.includes('.practice-more-modes > summary:hover') && friendly.includes('.practice-more-modes[open] > summary'), 'Practice More disclosure has a subtle interactive surface');
+assert.ok(friendly.includes('#page-dictionary .topic-disc-copy strong { color:var(--ds-color-brand-deep)!important; }'), 'Vocabulary topic titles use the blue brand hierarchy');
+assert.ok(friendly.includes('.dashboard-library-summary') && friendly.includes('.topbar-actions .device-greeting'), 'Dashboard and responsive topbar have dedicated balanced layouts');
+
 console.log('UI/UX accessibility source regression PASS: modal/focus wiring, Learning Focus trap, safe navigation guard, CSS scale tokens, focus contrast hooks, forced-colors/non-color states, and skip-link target.');
 
 assert.ok(friendly.includes('.topic-disc-count') && friendly.includes('text-overflow:ellipsis') && friendly.includes('.topic-disc-indicator'), 'topic counts are clipped within their own column before the icon');
