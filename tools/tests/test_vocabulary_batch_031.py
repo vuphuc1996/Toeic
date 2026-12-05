@@ -67,7 +67,7 @@ class VocabularyBatch031Tests(unittest.TestCase):
         self.assertEqual(self.manifest["previousReleaseTotalWords"], self.manifest["totalWords"] - len(self.manifest["releaseAdditionIds"]))
         self.assertEqual(self.manifest["releaseAdditionIds"], current_release_addition_ids())
         profile_1281 = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1281)
-        expected_lineage = (
+        historical_lineage = (
             ids
             + [row["id"] for row in self.batch_032["words"]]
             + [row["id"] for row in self.batch_033["words"]]
@@ -75,9 +75,12 @@ class VocabularyBatch031Tests(unittest.TestCase):
             + [row["id"] for row in self.batch_035["words"]]
             + [row["id"] for row in self.batch_036["words"]]
         )
+        self.assertEqual(len(historical_lineage), 210)
+        self.assertEqual(1281 + len(historical_lineage), 1491)
+        expected_lineage = historical_lineage + current_release_addition_ids()
         self.assertEqual(profile_1281["releaseAdditionIds"], expected_lineage)
-        self.assertEqual(len(profile_1281["releaseAdditionIds"]), 210)
-        self.assertEqual(1281 + len(expected_lineage), 1491)
+        self.assertEqual(len(profile_1281["releaseAdditionIds"]), 292)
+        self.assertEqual(1281 + len(expected_lineage), self.manifest["totalWords"])
         self.assertEqual(set(self.batch["ipaSummary"]["blankWords"]), {row["word"] for row in self.batch["words"]})
         self.assertEqual(self.batch["ipaSummary"]["populated"], 0)
         self.assertEqual(self.batch["ipaSummary"]["leftBlank"], 33)
