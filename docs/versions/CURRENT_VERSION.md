@@ -6,7 +6,7 @@
 - Release package: `TOEIC_Dictionary_v2.96.5_FullSource.zip`. **NOT GENERATED**; this is the registered package name only.
 - Data quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.96.0.md` remains the historical data-quality baseline, not a v2.96.5 UI audit.
 - Runtime version markers: data/manifest.json, package.json, index.html, assets/js/app.js, assets/js/mock-engine.js and sw.js are synchronized to v2.96.5.
-- Service Worker cache revision: `friendly-study-v37`; cache-busted app-shell, CSS and JS resources use `__release=2.96.5`.
+- Service Worker cache revision: `friendly-study-v38`; cache-busted app-shell, CSS and JS resources use `__release=2.96.5`.
 - Topic artwork: Vocabulary (33 cards) and Flashcards (45 cards) use the local inline SVG sprite; the former 24 topic image assets remain in the repository but are no longer referenced by the UI or precached by Service Worker. Listening Part 1 assets remain unchanged.
 - Topic-filter performance follow-up: the merged, alphabetically sorted vocabulary now builds one topic-to-word index shared by Dictionary and Flashcards. Dictionary topic clicks, all 45 Flashcard card counts, and Flashcard session selection now use indexed topic/group subsets instead of repeating full-library scans. Vocabulary IDs, topic assignments, result ordering, and the responsive grid are unchanged.
 - Mobile Listening regression: the Learning Focus playback-speed selector has a 46px minimum height so Chromium's measured touch target remains above 44px at 125% text scale; its width and surrounding layout are unchanged.

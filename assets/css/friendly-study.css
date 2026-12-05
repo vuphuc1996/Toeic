@@ -1110,3 +1110,11 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 }
 @media(max-width:380px){.dictionary-word-pos{flex-basis:28%}.dictionary-filter-summary>span:nth-child(2){font-size:9px}}
 @media(prefers-reduced-motion:reduce){.dictionary-filter-chevron,.dictionary-filter-chip{transition:none}}
+
+
+/* Keep the desktop A–Z panel narrower than the topic showcase; labels and counts remain stacked. */
+@media(min-width:1121px){
+ .dictionary-letter-panel{width:fit-content;max-width:100%;justify-self:center;padding-inline:10px}
+ .dictionary-alphabet-grid{grid-template-columns:repeat(3,38px);grid-auto-rows:25px;width:max-content;justify-content:center}
+ .dictionary-alphabet-grid .letter-tile{width:38px;min-width:38px;max-width:38px}
+}

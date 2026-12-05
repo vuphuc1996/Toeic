@@ -160,7 +160,10 @@ try {
     const cols=grid?getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length:0;
     return {count:tiles.length,selected:tiles.filter(x=>x.getAttribute('aria-pressed')==='true').length,
       hasAll:tiles.some(x=>x.dataset.letter===''&&x.querySelector('.letter-count')?.textContent.trim()),
-      hasCounts:tiles.every(x=>!!x.querySelector('.letter-count')),columns:cols,rows:Math.ceil(tiles.length/(cols||1)),display:grid?getComputedStyle(grid).display:''};
+      hasCounts:tiles.every(x=>!!x.querySelector('.letter-count')),columns:cols,rows:Math.ceil(tiles.length/(cols||1)),display:grid?getComputedStyle(grid).display:'',
+      maxTileWidth:Math.max(0,...tiles.map(x=>x.getBoundingClientRect().width)),
+      panelWidth:document.querySelector('.dictionary-letter-panel')?.getBoundingClientRect().width||0,
+      sidebarWidth:document.querySelector('.dictionary-side-panels')?.getBoundingClientRect().width||0};
   });
   assert.equal(alphabetState.count,27,'A-Z has All + 26 letters');
   assert.equal(alphabetState.selected,1,'one A-Z cell selected');
@@ -169,6 +172,8 @@ try {
   assert.equal(alphabetState.columns,3,'A-Z grid has three equal columns');
   assert.equal(alphabetState.rows,9,'27 cells make nine rows');
   assert.equal(alphabetState.display,'grid','A-Z uses CSS grid');
+  assert.ok(alphabetState.maxTileWidth<=44,'desktop alphabet cells remain compact and do not span the full sidebar');
+  assert.ok(alphabetState.panelWidth<alphabetState.sidebarWidth*.65,'A-Z panel is narrower than the topic-card showcase');
 
   for(const item of [[1366,2,1],[1280,2,1],[1024,1,0],[768,1,0],[390,1,0],[360,1,0],[320,1,0]]){
     const width=item[0],expectedWorkspace=item[1],expectedTopics=item[2];
