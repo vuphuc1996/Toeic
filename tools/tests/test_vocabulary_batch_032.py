@@ -142,11 +142,16 @@ class VocabularyBatch032Tests(unittest.TestCase):
         self.assertEqual(self.batch["cefrDelta"], delta)
         self.assertEqual(self.manifest["cefrLevels"], canonical_cefr_distribution(self.canonical))
 
-    def test_canonical_baseline_matches_the_full_release_inventory(self):
-        canonical_ids = sorted(self.canonical)
+    def test_canonical_baseline_matches_the_v29599_inventory_before_later_additions(self):
+        later_release_ids = set(current_release_addition_ids())
+        historical_ids = sorted(set(self.canonical) - later_release_ids)
         self.assertEqual(self.baseline["count"], 1491)
-        self.assertEqual(self.baseline["ids"], canonical_ids)
-        self.assertEqual(self.baseline["idSetSha256"], hashlib.sha256("\n".join(canonical_ids).encode("utf-8")).hexdigest())
+        self.assertEqual(len(historical_ids), 1491)
+        self.assertEqual(self.baseline["ids"], historical_ids)
+        self.assertEqual(
+            self.baseline["idSetSha256"],
+            hashlib.sha256("\n".join(historical_ids).encode("utf-8")).hexdigest(),
+        )
 
     def test_source_and_ipa_policy_is_explicit(self):
         self.assertGreaterEqual(len(self.batch["sources"]), 5)
@@ -161,6 +166,7 @@ class VocabularyBatch032Tests(unittest.TestCase):
         self.assertEqual(set(previous_counts), set(previous_blob_shas))
         self.assertEqual(len(previous_counts), 16)
         batch_ids = {row["id"] for row in self.batch["words"]}
+        current_release_ids = set(current_release_addition_ids())
 
         for letter, previous_count in previous_counts.items():
             with self.subTest(letter=letter):
@@ -208,7 +214,20 @@ class VocabularyBatch032Tests(unittest.TestCase):
                     row["id"] for row in self.batch36["words"]
                     if row["word"][0].upper() == letter
                 ]
-                self.assertEqual([row["id"] for row in suffix], expected_suffix + batch33_suffix + batch34_suffix + batch35_suffix + batch36_suffix)
+                historical_suffix = [row for row in suffix if row["id"] not in current_release_ids]
+                current_suffix = [row for row in suffix if row["id"] in current_release_ids]
+                self.assertEqual(
+                    [row["id"] for row in historical_suffix],
+                    expected_suffix + batch33_suffix + batch34_suffix + batch35_suffix + batch36_suffix,
+                )
+                expected_current_suffix = [
+                    row["id"] for row in read_json("data/vocabulary/batch-037.json")["words"]
+                    + read_json("data/vocabulary/batch-038.json")["words"]
+                    + read_json("data/vocabulary/batch-039.json")["words"]
+                    + read_json("data/vocabulary/batch-040.json")["words"]
+                    if row["word"][0].upper() == letter
+                ]
+                self.assertEqual([row["id"] for row in current_suffix], expected_current_suffix)
                 self.assertTrue(all(row["id"] not in batch_ids for row in prefix))
 
     def test_notice_period_and_import_quota_pass_headword_specific_content_guards(self):
