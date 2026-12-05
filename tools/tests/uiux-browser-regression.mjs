@@ -127,6 +127,23 @@ try {
   assert.ok(desktopLayout.left<desktopLayout.right,'word list must be the left column');
   assert.equal(await page.locator('#dictionarySearch').isVisible(),true,'search must stay above results');
   for(const id of ['cefrFilter','posFilter','dictionarySourceFilter','resetFilters'])assert.equal(await page.locator('#'+id).isVisible(),true,id+' must remain visible');
+
+  // Short-height laptop viewports must honor the available vertical space.
+  for (const height of [768,700]) {
+    await page.setViewportSize({width:1366,height});
+    const sizing=await page.evaluate(()=>{
+      const panels=[...document.querySelectorAll('.dictionary-results-panel,.dictionary-side-panels')];
+      return panels.map(panel=>{
+        const style=getComputedStyle(panel);
+        return {minHeight:parseFloat(style.minHeight),maxHeight:parseFloat(style.maxHeight),height:panel.getBoundingClientRect().height};
+      });
+    });
+    for(const panel of sizing){
+      assert.ok(panel.minHeight<=panel.maxHeight+1, widthSafe(height)+' min-height must not exceed max-height: '+JSON.stringify(panel));
+      assert.ok(panel.height<=panel.maxHeight+1, widthSafe(height)+' panel must fit its viewport height limit: '+JSON.stringify(panel));
+    }
+  }
+  await page.setViewportSize({width:1366,height:900});
   assert.equal(await page.locator('#topicFilter').evaluate(el=>el.hidden),true,'hidden topic select is retained for existing filter wiring');
 
   const topicShowcase=await page.evaluate(()=>{
