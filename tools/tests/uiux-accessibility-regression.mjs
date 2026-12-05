@@ -72,6 +72,11 @@ assert.ok(dictionarySource.includes("alphabetGrid?.querySelectorAll('[data-lette
 assert.ok(app.includes('class="letter-tile'), 'A–Z controls must use the shared tile pattern');
 assert.ok(friendly.includes('.dictionary-word-row:focus-visible') && friendly.includes('.dictionary-word-card:focus-visible'), 'row-level detail targets have visible keyboard focus');
 assert.ok(friendly.includes('grid-template-columns:repeat(3,minmax(0,1fr))'), 'A-Z grid uses three columns and nine rows');
+assert.ok(html.includes('id="dictionaryFilterRails"') && html.includes('id="dictionaryTopicRail"') && html.includes('id="dictionaryAlphabetRail"'), 'tablet/mobile topic and A-Z filters are available as swipeable rails');
+assert.ok(html.includes('class="dictionary-filter-disclosure"') && !html.includes('27 ô · 9 hàng'), 'tablet/mobile filters can collapse and grid dimensions are not displayed');
+assert.ok(!html.slice(html.indexOf('id="page-dictionary"'),html.indexOf('id="page-flashcards"')).includes('Quản lý dữ liệu</button>'), 'Dictionary heading does not duplicate Data Management');
+assert.ok(dictionarySource.includes("window.matchMedia('(max-width:900px)').matches"), 'tablet/mobile use compact word cards');
+assert.ok(dictionarySource.includes('dictionary-word-badges') && dictionarySource.includes('dictionary-word-pos-cell'), 'source and CEFR badges share aligned wrappers');
 assert.ok(html.includes('class="dictionary-workspace"') && html.includes('class="dictionary-side-panels"'), 'dictionary exposes the two-panel workspace');
 assert.ok(app.includes('topic-showcase-heading') && app.includes('topic-showcase-grid'), 'topic picker restores the full visual card grid');
 assert.ok(dictionarySource.includes('data-word-row') && dictionarySource.includes('dictionary-word-card'), 'desktop rows and mobile cards open the word detail modal');

@@ -152,6 +152,8 @@ try {
   assert.equal(topicShowcase.selectedCount,1,'one topic filter is selected');
   assert.notEqual(topicShowcase.countColor,'rgb(255, 255, 255)','topic counts must not use white text');
   assert.equal(topicShowcase.gridDisplay,'grid','topic cards use CSS grid');
+  assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),false,'filter disclosure is collapsed by default');
+  assert.equal(await page.locator('#dictionaryFilterSummary').isVisible(),false,'desktop hides the compact filter summary');
 
   const alphabetState=await page.evaluate(()=>{
     const grid=document.querySelector('#alphabetFilter'),tiles=[...(grid?.querySelectorAll('[data-letter]')||[])];
@@ -168,22 +170,35 @@ try {
   assert.equal(alphabetState.rows,9,'27 cells make nine rows');
   assert.equal(alphabetState.display,'grid','A-Z uses CSS grid');
 
-  for(const item of [[1366,2,1],[1280,2,1],[1024,1,2],[768,1,2],[390,1,2],[360,1,1],[320,1,1]]){
+  for(const item of [[1366,2,1],[1280,2,1],[1024,1,0],[768,1,0],[390,1,0],[360,1,0],[320,1,0]]){
     const width=item[0],expectedWorkspace=item[1],expectedTopics=item[2];
     await page.setViewportSize({width,height:900});
     const layout=await page.evaluate(()=>{
-      const root=document.querySelector('.dictionary-workspace'),topics=document.querySelector('.topic-showcase-grid'),letters=document.querySelector('#alphabetFilter');
-      const cols=el=>el?getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length:0;
-      return {workspace:cols(root),topics:cols(topics),letters:cols(letters),
+      const root=document.querySelector('.dictionary-workspace'),topics=document.querySelector('.topic-showcase-grid'),side=document.querySelector('.dictionary-side-panels');
+      const cols=el=>el?getComputedStyle(el).gridTemplateColumns.trim().split(/\\s+/).length:0;
+      const summary=document.querySelector('.dictionary-filter-summary'),topicRail=document.querySelector('#dictionaryTopicRail'),letterRail=document.querySelector('#dictionaryAlphabetRail');
+      return {workspace:cols(root),topics:cols(topics),sideDisplay:getComputedStyle(side).display,
+        summaryVisible:!!summary&&getComputedStyle(summary).display!=='none',
+        topicRailVisible:!!topicRail&&getComputedStyle(topicRail).display!=='none',
+        letterRailVisible:!!letterRail&&getComputedStyle(letterRail).display!=='none',
         overflow:root?root.scrollWidth>root.clientWidth+1:true,
         pageOverflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1};
     });
     assert.equal(layout.workspace,expectedWorkspace,width+'px workspace columns');
-    assert.equal(layout.topics,expectedTopics,width+'px topic columns');
-    assert.equal(layout.letters,3,width+'px A-Z columns');
-    assert.equal(layout.overflow,false,width+'px workspace no horizontal overflow');
-    assert.equal(layout.pageOverflow,false,width+'px page no horizontal overflow');
-    await page.waitForFunction(w=>{const compact=window.matchMedia('(max-width:640px)').matches,rows=document.querySelectorAll('#wordTableBody > tr').length,cards=document.querySelectorAll('#wordCardList > .word-card').length;return w<=640?(compact&&rows===0&&cards>0):(!compact&&rows>0&&cards===0);},width);
+    if(width>1120){
+      assert.equal(layout.topics,expectedTopics,width+'px topic cards in desktop sidebar');
+      assert.equal(layout.sideDisplay,'grid',width+'px desktop sidebar remains visible');
+      assert.equal(layout.summaryVisible,false,width+'px desktop hides compact filters');
+      assert.equal(layout.topicRailVisible,false,width+'px desktop hides swipe rail');
+    }else{
+      assert.equal(layout.sideDisplay,'none',width+'px tablet/mobile replaces desktop sidebar');
+      assert.equal(layout.summaryVisible,true,width+'px tablet/mobile filter disclosure visible');
+      assert.equal(layout.topicRailVisible,true,width+'px topic rail visible');
+      assert.equal(layout.letterRailVisible,true,width+'px alphabet rail visible');
+    }
+    assert.equal(layout.overflow,false,width+'px workspace has no horizontal overflow');
+    assert.equal(layout.pageOverflow,false,width+'px page has no horizontal overflow');
+    await page.waitForFunction(w=>{const compact=window.matchMedia('(max-width:900px)').matches,rows=document.querySelectorAll('#wordTableBody > tr').length,cards=document.querySelectorAll('#wordCardList > .word-card').length;return w<=900?(compact&&rows===0&&cards>0):(!compact&&rows>0&&cards===0);},width);
   }
 
   await page.setViewportSize({width:1366,height:900});
@@ -196,6 +211,17 @@ try {
   const topicCount=Number((await page.locator('#topicShowcase [data-topic="BUSINESS"] .topic-disc-count').textContent()).replace(/[^0-9]/g,''));
   assert.ok(businessCount>0,'BUSINESS returns matching words');
   assert.equal(businessCount,topicCount,'indexed topic count equals filtered results');
+  await page.locator('#topicShowcase [data-topic=""]').click();
+  await page.waitForFunction(()=>document.querySelector('#topicFilter')?.value==='');
+  await page.setViewportSize({width:390,height:844});
+  await page.locator('#dictionaryFilterDisclosure summary').click();
+  await page.waitForFunction(()=>document.querySelector('#dictionaryFilterDisclosure')?.open===true);
+  await page.locator('#dictionaryTopicRail [data-topic="BUSINESS"]').click();
+  await page.waitForFunction(()=>document.querySelector('#topicFilter')?.value==='BUSINESS');
+  await page.locator('#dictionaryAlphabetRail [data-letter="A"]').click();
+  assert.equal(await page.locator('#dictionaryAlphabetRail [data-letter="A"]').getAttribute('aria-pressed'),'true','mobile alphabet rail updates active letter');
+  await page.locator('#resetFilters').click();
+  await page.setViewportSize({width:1366,height:900});
   await page.locator('#topicShowcase [data-topic=""]').click();
   await page.waitForFunction(()=>document.querySelector('#topicFilter')?.value==='');
   assert.equal(await page.locator('#resultCount').textContent(),allCount,'All topic restores all rows');

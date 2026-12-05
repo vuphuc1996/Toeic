@@ -296,18 +296,27 @@
       </section>
 
       <section class="page" id="page-dictionary">
-        <div class="page-heading compact-heading"><div><p class="eyebrow">Thư viện từ vựng</p><h1>Kho từ vựng</h1><p class="muted">Tìm kiếm, lọc và khám phá từ vựng theo chủ đề hoặc chữ cái.</p></div><button class="primary-button" data-go="data"><svg class="ui-icon button-icon"><use href="#icon-database"></use></svg> Quản lý dữ liệu</button></div>
+        <div class="page-heading compact-heading"><div><p class="eyebrow">Thư viện từ vựng</p><h1>Kho từ vựng</h1><p class="muted">Tìm kiếm, lọc và khám phá từ vựng theo chủ đề hoặc chữ cái.</p></div></div>
         <div class="dictionary-workspace">
           <section class="panel dictionary-panel dictionary-results-panel" aria-label="Danh sách từ vựng">
             <div class="dictionary-controls">
               <label class="field search-field dictionary-search-control"><span aria-hidden="true"><svg class="ui-icon"><use href="#icon-search"></use></svg></span><input id="dictionarySearch" type="search" aria-label="Tìm từ vựng hoặc nghĩa tiếng Việt" placeholder="Tìm từ, nghĩa tiếng Việt..." autocomplete="off"></label>
-              <div class="filter-row dictionary-filter-row">
-                <select id="topicFilter" aria-hidden="true" tabindex="-1" hidden><option value="">Tất cả chủ đề</option></select>
-                <label class="field"><span class="field-label">Cấp độ CEFR</span><select id="cefrFilter"><option value="">Tất cả cấp độ</option><option value="A1">A1 · Cơ bản</option><option value="A2">A2 · Sơ cấp</option><option value="B1">B1 · Trung cấp</option><option value="B2">B2 · Trên trung cấp</option></select></label>
-                <label class="field"><span class="field-label">Loại từ</span><select id="posFilter"><option value="">Tất cả loại từ</option><option value="n">Danh từ (n)</option><option value="v">Động từ (v)</option><option value="adj">Tính từ (adj)</option><option value="adv">Trạng từ (adv)</option><option value="prep">Giới từ (prep)</option><option value="conj">Liên từ (conj)</option><option value="pron">Đại từ (pron)</option></select></label>
-                <label class="field"><span class="field-label">Nguồn dữ liệu</span><select id="dictionarySourceFilter"><option value="all">Tất cả nguồn</option><option value="base">Từ điển gốc</option><option value="personal">Từ cá nhân</option></select></label>
-                <button class="secondary-button reset-button" id="resetFilters">Đặt lại</button>
-              </div>
+              <details class="dictionary-filter-disclosure" id="dictionaryFilterDisclosure">
+                <summary class="dictionary-filter-summary"><strong>Bộ lọc</strong><span id="dictionaryFilterSummary">Chủ đề · Chữ cái · CEFR · Loại từ · Nguồn</span><span class="dictionary-filter-chevron" aria-hidden="true">⌄</span></summary>
+                <div class="dictionary-filter-body">
+                  <div class="dictionary-filter-rails" id="dictionaryFilterRails">
+                    <section class="dictionary-filter-group" aria-label="Lọc theo chủ đề"><span class="dictionary-filter-label">Chủ đề</span><div class="dictionary-filter-rail" id="dictionaryTopicRail"></div></section>
+                    <section class="dictionary-filter-group" aria-label="Lọc theo chữ cái"><span class="dictionary-filter-label">Chữ cái</span><div class="dictionary-filter-rail dictionary-letter-rail" id="dictionaryAlphabetRail"></div></section>
+                  </div>
+                  <div class="filter-row dictionary-filter-row">
+                    <select id="topicFilter" aria-hidden="true" tabindex="-1" hidden><option value="">Tất cả chủ đề</option></select>
+                    <label class="field"><span class="field-label">Cấp độ CEFR</span><select id="cefrFilter"><option value="">Tất cả cấp độ</option><option value="A1">A1 · Cơ bản</option><option value="A2">A2 · Sơ cấp</option><option value="B1">B1 · Trung cấp</option><option value="B2">B2 · Trên trung cấp</option></select></label>
+                    <label class="field"><span class="field-label">Loại từ</span><select id="posFilter"><option value="">Tất cả loại từ</option><option value="n">Danh từ (n)</option><option value="v">Động từ (v)</option><option value="adj">Tính từ (adj)</option><option value="adv">Trạng từ (adv)</option><option value="prep">Giới từ (prep)</option><option value="conj">Liên từ (conj)</option><option value="pron">Đại từ (pron)</option></select></label>
+                    <label class="field"><span class="field-label">Nguồn dữ liệu</span><select id="dictionarySourceFilter"><option value="all">Tất cả nguồn</option><option value="base">Từ điển gốc</option><option value="personal">Từ cá nhân</option></select></label>
+                    <button class="secondary-button reset-button" id="resetFilters">Đặt lại</button>
+                  </div>
+                </div>
+              </details>
             </div>
             <div class="results-bar"><span id="resultCount" aria-label="Đang tải dữ liệu"><span class="ds-skeleton ds-skeleton-inline" aria-hidden="true"></span></span><span id="activeFilters"></span></div>
             <div class="word-table-wrap dictionary-result-scroll"><table class="word-table"><thead><tr><th>Từ vựng</th><th>Loại từ</th><th>Nghĩa tiếng Việt</th><th>Chủ đề</th></tr></thead><tbody id="wordTableBody"></tbody></table></div>
@@ -317,7 +326,7 @@
           <aside class="dictionary-side-panels" aria-label="Điều hướng thư viện từ vựng">
             <section class="panel dictionary-topics-panel" aria-label="Chủ đề từ vựng"><div class="topic-showcase" id="topicShowcase" aria-label="Chọn chủ đề từ vựng"></div></section>
             <section class="panel dictionary-alphabet-panel dictionary-letter-panel" aria-labelledby="dictionaryAlphabetTitle">
-              <div class="dictionary-section-heading"><div><p class="eyebrow">A–Z</p><h2 id="dictionaryAlphabetTitle">Chữ cái</h2></div><span class="dictionary-section-note">27 ô · 9 hàng</span></div>
+              <div class="dictionary-section-heading"><div><p class="eyebrow">A–Z</p><h2 id="dictionaryAlphabetTitle">Chữ cái</h2></div></div>
               <div class="alphabet-grid dictionary-alphabet-grid" id="alphabetFilter" aria-label="Lọc từ vựng theo chữ cái"></div>
             </section>
           </aside>
