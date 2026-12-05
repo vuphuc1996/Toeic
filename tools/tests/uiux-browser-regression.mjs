@@ -66,7 +66,10 @@ try {
         expectedPageExists:!!document.querySelector(`#page-${name}.page`),
         expectedHeading:(document.querySelector(`#page-${name} .page-heading h1`)||document.querySelector(`#page-${name} h1`))?.textContent.trim()||null,
         activeElement:document.activeElement?{tag:document.activeElement.tagName,id:document.activeElement.id,className:typeof document.activeElement.className==='string'?document.activeElement.className:''}:null,
-        quickHelpOpen:document.querySelector('#quickHelpPanel')?.hidden===false
+        quickHelpOpen:document.querySelector('#quickHelpPanel')?.hidden===false,
+        metricStatus:document.querySelector('#metricWordsStatus')?.textContent.trim()||null,
+        resultCount:document.querySelector('#resultCount')?.textContent.trim()||null,
+        pageErrors
       }),route);
       throw new Error(`Navigation/focus failed for route ${route}: ${JSON.stringify(diagnostic)}; ${error.message}`);
     });
