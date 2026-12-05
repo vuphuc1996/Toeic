@@ -1169,7 +1169,9 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 /* Candidate UI polish — product hierarchy, filter clarity and answer states. */
 @media (min-width:1121px){
  #page-dictionary .dictionary-filter-summary,
- #page-dictionary .dictionary-filter-rails{display:none!important}
+ #page-dictionary .dictionary-filter-rails,
+ #page-dictionary #dictionaryTopicRail,
+ #page-dictionary #dictionaryAlphabetRail{display:none!important}
  #page-dictionary .dictionary-filter-disclosure{border:0;background:transparent}
  #page-dictionary .dictionary-filter-body{display:grid!important;gap:8px}
 }
