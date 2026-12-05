@@ -26,8 +26,12 @@ try {
     ()=>document.querySelector('#metricWords')?.textContent.trim() && document.querySelector('#dictionarySearch'),
     {timeout:60000}
   );
-  // Robot Buddy onboarding may already have been completed in the test context.
-  // Its optional auto-open must not gate Dictionary UI regression; the data-route case opens it explicitly when needed.
+  // Wait until Robot Buddy has finished its asynchronous initialization, without requiring its panel to auto-open.
+  // This prevents a late first-run onboarding panel from stealing focus midway through the navigation matrix.
+  await page.waitForFunction(
+    ()=>document.querySelector('#robotChatLog')?.children.length>0,
+    {timeout:60000}
+  );
 
   // A fresh profile may auto-open Robot Buddy onboarding; close it before the route matrix.
   // A separate route case below deliberately reopens the panel and tests its focus hand-off.
