@@ -41,8 +41,14 @@ try {
   for (const route of routes) {
     if(route==='data'){
       const buddyPanel=page.locator('#quickHelpPanel');
-      if(!await buddyPanel.isVisible())await page.locator('#quickHelpLauncher').click();
-      await page.locator('#robotChatInput').focus();
+      if(!await buddyPanel.isVisible()){
+        await page.locator('#quickHelpLauncher').click();
+        await page.waitForFunction(()=>document.querySelector('#quickHelpPanel')?.hidden===false,{timeout:10000});
+      }
+      const robotInput=page.locator('#robotChatInput');
+      await robotInput.waitFor({state:'visible',timeout:10000});
+      await robotInput.focus();
+      await page.waitForFunction(()=>document.activeElement?.id==='robotChatInput',{timeout:5000});
       assert.equal(await page.evaluate(()=>document.activeElement?.id),'robotChatInput','precondition: Robot Buddy input should own focus before programmatic navigation');
     }
     await page.evaluate(name=>{
