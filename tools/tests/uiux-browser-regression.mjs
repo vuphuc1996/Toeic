@@ -180,7 +180,7 @@ try {
     await page.setViewportSize({width,height:900});
     const layout=await page.evaluate(()=>{
       const root=document.querySelector('.dictionary-workspace'),topics=document.querySelector('.topic-showcase-grid'),side=document.querySelector('.dictionary-side-panels');
-      const cols=el=>el?getComputedStyle(el).gridTemplateColumns.trim().split(/\\s+/).length:0;
+      const cols=el=>el?getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length:0;
       const summary=document.querySelector('.dictionary-filter-summary'),topicRail=document.querySelector('#dictionaryTopicRail'),letterRail=document.querySelector('#dictionaryAlphabetRail');
       return {workspace:cols(root),topics:cols(topics),sideDisplay:getComputedStyle(side).display,
         summaryVisible:!!summary&&getComputedStyle(summary).display!=='none',
