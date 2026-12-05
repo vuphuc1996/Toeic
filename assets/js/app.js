@@ -4618,8 +4618,8 @@ async function init(){
     console.error('TOEIC startup aborted:',startupError,err);
     const metric=$('#metricWords');
     if(metric)metric.textContent='!';
-    const dashboardMetric=$('#metricWords');
-    if(dashboardMetric)dashboardMetric.textContent='!';
+    const status=$('#metricWordsStatus');
+    if(status){status.textContent=`KHỞI TẠO CHƯA HOÀN TẤT · ${startupError}`;status.dataset.integrity='mismatch';}
     const resultCount=$('#resultCount');
     if(resultCount)resultCount.textContent='Không thể khởi tạo ứng dụng';
     const updateBanner=$('#appUpdateBanner');
