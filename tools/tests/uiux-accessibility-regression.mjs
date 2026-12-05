@@ -68,7 +68,7 @@ assert.ok(flashPickSource.includes('flashTopicCandidates(topic).filter('), 'star
 assert.ok(!flashPickSource.includes('state.words.filter('), 'Flashcard session start must not rescan the complete vocabulary');
 assert.ok(!filterSource.includes('sortWords('), 'filtering must preserve the already-sorted canonical word order instead of sorting on every click');
 assert.ok(app.includes('function renderDictionaryAlphabet()'), 'dictionary A–Z controls must be rendered as counted tiles');
-assert.ok(dictionarySource.includes("alphabetGrid?.querySelectorAll('[data-letter]')"), 'dictionary A–Z pressed state must be synchronized');
+assert.ok(dictionarySource.includes("$('#dictionaryAlphabetRail')") && dictionarySource.includes("querySelectorAll('[data-letter]')"), 'desktop and swipeable A–Z pressed states must stay synchronized');
 assert.ok(app.includes('class="letter-tile'), 'A–Z controls must use the shared tile pattern');
 assert.ok(friendly.includes('.dictionary-word-row:focus-visible') && friendly.includes('.dictionary-word-card:focus-visible'), 'row-level detail targets have visible keyboard focus');
 assert.ok(friendly.includes('grid-template-columns:repeat(3,minmax(0,1fr))'), 'A-Z grid uses three columns and nine rows');
@@ -80,7 +80,7 @@ assert.ok(dictionarySource.includes('dictionary-word-badges') && dictionarySourc
 assert.ok(html.includes('class="dictionary-workspace"') && html.includes('class="dictionary-side-panels"'), 'dictionary exposes the two-panel workspace');
 assert.ok(app.includes('topic-showcase-heading') && app.includes('topic-showcase-grid'), 'topic picker restores the full visual card grid');
 assert.ok(dictionarySource.includes('data-word-row') && dictionarySource.includes('dictionary-word-card'), 'desktop rows and mobile cards open the word detail modal');
-assert.ok(dictionarySource.includes("window.matchMedia('(max-width:640px)').matches"), 'dictionary must detect the visible responsive renderer');
+assert.ok(dictionarySource.includes("window.matchMedia('(max-width:900px)').matches"), 'dictionary must detect the compact tablet/mobile renderer');
 assert.ok(dictionarySource.includes("$('#wordTableBody').replaceChildren()") && dictionarySource.includes("$('#wordCardList').replaceChildren()"), 'only the active desktop/mobile word renderer should be populated');
 const bindStart = app.indexOf('function bindEvents(){');
 const bindEnd = app.indexOf("document.addEventListener('visibilitychange'",bindStart);
