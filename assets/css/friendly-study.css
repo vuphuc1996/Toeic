@@ -1201,3 +1201,9 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 .mock-part-result.is-mixed{border-color:var(--ds-color-warning);background:var(--ds-color-warning-soft)}
 .mock-part-result.is-all-wrong{border-color:var(--ds-color-danger);background:var(--ds-color-danger-soft)}
 #mockPoolStats[hidden],#mockPoolReadiness[hidden],#toeicScoreReadiness[hidden]{display:none!important}
+
+/* Data Management and Vocabulary tables share identical text metrics. */
+#page-dictionary .dictionary-result-scroll .word-table th,
+#page-data .data-table th{font-size:var(--ds-font-label)!important;line-height:1.45}
+#page-dictionary .dictionary-result-scroll .word-table td,
+#page-data .data-table td{font-size:var(--ds-font-support)!important;line-height:1.5}
