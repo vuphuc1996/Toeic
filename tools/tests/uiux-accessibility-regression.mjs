@@ -67,14 +67,18 @@ const flashPickSource = app.slice(flashPickStart,flashPickEnd);
 assert.ok(flashPickSource.includes('flashTopicCandidates(topic).filter('), 'starting a Flashcard session must filter the selected indexed pool');
 assert.ok(!flashPickSource.includes('state.words.filter('), 'Flashcard session start must not rescan the complete vocabulary');
 assert.ok(!filterSource.includes('sortWords('), 'filtering must preserve the already-sorted canonical word order instead of sorting on every click');
-assert.ok(dictionarySource.includes('alphabetRail.dataset.ready'), 'alphabet controls must be created once and reused');
+assert.ok(app.includes('function renderDictionaryAlphabet()'), 'dictionary A–Z controls must be rendered as counted tiles');
+assert.ok(dictionarySource.includes("alphabetGrid?.querySelectorAll('[data-letter]')"), 'dictionary A–Z pressed state must be synchronized');
+assert.ok(app.includes('class="letter-tile'), 'A–Z controls must use the shared tile pattern');
+assert.ok(app.includes('class="topic-filter-disclosure"'), 'topic picker must use a compact disclosure');
+assert.ok(app.includes('dictionary-advanced-filters') && app.includes('topic-showcase-current'), 'topic summary and advanced filters must stay independently accessible');
 assert.ok(dictionarySource.includes("window.matchMedia('(max-width:640px)').matches"), 'dictionary must detect the visible responsive renderer');
 assert.ok(dictionarySource.includes("$('#wordTableBody').replaceChildren()") && dictionarySource.includes("$('#wordCardList').replaceChildren()"), 'only the active desktop/mobile word renderer should be populated');
 const bindStart = app.indexOf('function bindEvents(){');
 const bindEnd = app.indexOf("document.addEventListener('visibilitychange'",bindStart);
 assert.ok(bindStart>=0 && bindEnd>bindStart, 'dictionary responsive listener must be wired from bindEvents');
 assert.ok(app.slice(bindStart,bindEnd).includes("dictionaryCompactLayout.addEventListener?.('change'"), 'crossing the compact breakpoint must refresh the visible dictionary renderer');
-for (const selector of ['.toeic-part-card:focus-visible','.alphabet-chip:focus-visible','.flash-topic-card:focus-visible']) {
+for (const selector of ['.toeic-part-card:focus-visible','.letter-tile:focus-visible','.flash-topic-card:focus-visible']) {
   const index = appCss.indexOf(selector);
   assert.notEqual(index, -1, `missing local focus rule: ${selector}`);
   const rule = appCss.slice(index, appCss.indexOf('}', index));

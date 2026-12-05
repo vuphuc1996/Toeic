@@ -299,15 +299,23 @@
         <div class="page-heading compact-heading"><div><p class="eyebrow">Thư viện từ vựng</p><h1>Kho từ vựng</h1><p class="muted">Tìm kiếm và phân loại từ vựng theo A–Z, chủ đề và loại từ.</p></div><button class="primary-button" data-go="data"><svg class="ui-icon button-icon"><use href="#icon-database"></use></svg> Quản lý dữ liệu</button></div>
         <section class="panel dictionary-panel">
           <div class="topic-showcase" id="topicShowcase" aria-label="Chọn chủ đề từ vựng"></div>
-          <div class="alphabet-row" id="alphabetFilter" aria-label="Lọc chữ cái"></div>
-          <div class="filter-row">
-            <label class="field search-field"><span aria-hidden="true"><svg class="ui-icon"><use href="#icon-search"></use></svg></span><input id="dictionarySearch" type="search" aria-label="Tìm từ vựng hoặc nghĩa tiếng Việt" placeholder="Tìm từ, nghĩa tiếng Việt..." autocomplete="off"></label>
-            <label class="field"><span class="field-label">Chủ đề</span><select id="topicFilter"><option value="">Tất cả chủ đề</option></select></label>
-            <label class="field"><span class="field-label">Cấp độ CEFR</span><select id="cefrFilter"><option value="">Tất cả cấp độ</option><option value="A1">A1 · Cơ bản</option><option value="A2">A2 · Sơ cấp</option><option value="B1">B1 · Trung cấp</option><option value="B2">B2 · Trên trung cấp</option></select></label>
-            <label class="field"><span class="field-label">Loại từ</span><select id="posFilter"><option value="">Tất cả loại từ</option><option value="n">Danh từ (n)</option><option value="v">Động từ (v)</option><option value="adj">Tính từ (adj)</option><option value="adv">Trạng từ (adv)</option><option value="prep">Giới từ (prep)</option><option value="conj">Liên từ (conj)</option><option value="pron">Đại từ (pron)</option></select></label>
-            <label class="field"><span class="field-label">Nguồn</span><select id="dictionarySourceFilter"><option value="all">Tất cả nguồn</option><option value="base">Từ điển gốc</option><option value="personal">Từ cá nhân</option></select></label>
-            <button class="secondary-button reset-button" id="resetFilters">Đặt lại</button>
+          <select id="topicFilter" aria-hidden="true" tabindex="-1" hidden><option value="">Tất cả chủ đề</option></select>
+          <section class="dictionary-alphabet-panel" aria-labelledby="dictionaryAlphabetTitle">
+            <div class="dictionary-section-heading"><div><p class="eyebrow">A–Z</p><h2 id="dictionaryAlphabetTitle">Khám phá theo chữ cái</h2></div><span class="dictionary-section-note">Số từ trong thư viện</span></div>
+            <div class="alphabet-grid dictionary-alphabet-grid" id="alphabetFilter" aria-label="Lọc từ vựng theo chữ cái"></div>
+          </section>
+          <div class="dictionary-search-row">
+            <label class="field search-field dictionary-search-control"><span aria-hidden="true"><svg class="ui-icon"><use href="#icon-search"></use></svg></span><input id="dictionarySearch" type="search" aria-label="Tìm từ vựng hoặc nghĩa tiếng Việt" placeholder="Tìm từ, nghĩa tiếng Việt..." autocomplete="off"></label>
           </div>
+          <details class="dictionary-advanced-filters">
+            <summary><strong>Lọc nâng cao</strong><span>CEFR · Loại từ · Nguồn</span></summary>
+            <div class="filter-row">
+              <label class="field"><span class="field-label">Cấp độ CEFR</span><select id="cefrFilter"><option value="">Tất cả cấp độ</option><option value="A1">A1 · Cơ bản</option><option value="A2">A2 · Sơ cấp</option><option value="B1">B1 · Trung cấp</option><option value="B2">B2 · Trên trung cấp</option></select></label>
+              <label class="field"><span class="field-label">Loại từ</span><select id="posFilter"><option value="">Tất cả loại từ</option><option value="n">Danh từ (n)</option><option value="v">Động từ (v)</option><option value="adj">Tính từ (adj)</option><option value="adv">Trạng từ (adv)</option><option value="prep">Giới từ (prep)</option><option value="conj">Liên từ (conj)</option><option value="pron">Đại từ (pron)</option></select></label>
+              <label class="field"><span class="field-label">Nguồn</span><select id="dictionarySourceFilter"><option value="all">Tất cả nguồn</option><option value="base">Từ điển gốc</option><option value="personal">Từ cá nhân</option></select></label>
+              <button class="secondary-button reset-button" id="resetFilters">Đặt lại</button>
+            </div>
+          </details>
           <div class="results-bar"><span id="resultCount" aria-label="Đang tải dữ liệu"><span class="ds-skeleton ds-skeleton-inline" aria-hidden="true"></span></span><span id="activeFilters"></span></div>
           <div class="word-table-wrap"><table class="word-table"><thead><tr><th>Từ vựng</th><th>Loại từ</th><th>Nghĩa tiếng Việt</th><th>Chủ đề</th><th></th></tr></thead><tbody id="wordTableBody"></tbody></table></div>
           <div class="word-card-list" id="wordCardList"></div>
@@ -500,14 +508,24 @@
 
       <section class="page" id="page-data">
         <div class="page-heading compact-heading"><div><p class="eyebrow">Quản lý dữ liệu cá nhân</p><h1>Quản lý dữ liệu</h1><p class="muted">Quản lý từ vựng cá nhân trên thiết bị. Kho gốc trên GitHub luôn được bảo vệ, chỉ đọc.</p></div><button class="primary-button" id="addWordButton"><svg class="ui-icon button-icon"><use href="#icon-plus"></use></svg> Thêm từ mới</button></div>
-        <div class="data-warning"><span><svg class="ui-icon"><use href="#icon-info"></use></svg></span><p><strong>Kho từ vựng gốc</strong> được đọc từ GitHub và không thể sửa/xóa. Mọi từ bạn thêm, sửa hoặc ẩn chỉ tác động đến <strong>Từ vựng cá nhân</strong> trên thiết bị này. F5 không làm mất dữ liệu; hãy Export để sao lưu hoặc chuyển sang thiết bị khác.</p></div>
-        <section class="panel data-backup-panel" aria-labelledby="learnerBackupTitle"><div class="panel-heading"><div><h2 id="learnerBackupTitle">Sao lưu toàn bộ dữ liệu học tập</h2><p class="muted">Bao gồm tiến độ, lịch sử, bài thi thử, cấu hình và từ vựng cá nhân đang lưu trên thiết bị.</p></div><div class="toolbar-actions"><button class="secondary-button" id="restoreLearnerBackupButton" type="button">Khôi phục bản sao lưu</button><button class="primary-button" id="exportLearnerBackupButton" type="button">Sao lưu toàn bộ</button><input id="learnerBackupFile" type="file" accept=".json,application/json" hidden></div></div><p class="muted" id="learnerBackupStatus" role="status">Bản sao lưu toàn bộ khác với Export từ vựng JSON/CSV ở bên dưới.</p></section>
+        <details class="data-info-disclosure">
+          <summary><span class="data-info-icon"><svg class="ui-icon"><use href="#icon-shield-check"></use></svg></span><span class="data-info-summary"><strong>Kho từ vựng gốc luôn được bảo vệ</strong><small>Mở để xem cách lưu trữ và bảo vệ dữ liệu cá nhân</small></span><span class="data-disclosure-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="data-info-copy"><p>Kho gốc được đọc từ GitHub và không thể sửa/xóa trực tiếp. Mọi từ bạn thêm, sửa hoặc ẩn chỉ tác động đến <strong>Từ vựng cá nhân</strong> trên thiết bị này. F5 không làm mất dữ liệu; hãy Export để sao lưu hoặc chuyển sang thiết bị khác.</p><ul><li>Tiến độ và từ vựng cá nhân lưu trong IndexedDB trên thiết bị.</li><li>Không gửi lịch sử học lên máy chủ.</li><li>Export JSON/CSV để sao lưu từ vựng; dùng sao lưu toàn bộ để chuyển cả tiến độ và lịch sử học.</li></ul></div>
+        </details>
+        <details class="panel data-backup-panel data-backup-disclosure" aria-labelledby="learnerBackupTitle">
+          <summary class="data-backup-summary"><span class="data-backup-summary-copy"><strong id="learnerBackupTitle">Sao lưu toàn bộ dữ liệu học tập</strong><small>Tiến độ, lịch sử, bài thi thử, cấu hình và từ vựng cá nhân</small></span><span class="data-disclosure-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="data-backup-content"><p class="muted">Tạo tệp sao lưu để chuyển dữ liệu học tập sang thiết bị khác hoặc khôi phục sau này.</p>
+            <div class="toolbar-actions"><button class="secondary-button" id="restoreLearnerBackupButton" type="button">Khôi phục bản sao lưu</button><button class="primary-button" id="exportLearnerBackupButton" type="button">Sao lưu toàn bộ</button><input id="learnerBackupFile" type="file" accept=".json,application/json" hidden></div>
+            <p class="muted" id="learnerBackupStatus" role="status">Bản sao lưu toàn bộ khác với Export từ vựng JSON/CSV ở bên dưới.</p>
+          </div>
+        </details>
         <div class="stale-override-note" id="staleOverrideNote" hidden></div>
         <section class="panel data-panel">
           <div class="data-toolbar">
             <label class="field search-field"><span aria-hidden="true"><svg class="ui-icon"><use href="#icon-search"></use></svg></span><input id="dataSearch" type="search" aria-label="Tìm trong dữ liệu cá nhân" placeholder="Tìm trong dữ liệu..." autocomplete="off"></label>
             <div class="toolbar-actions"><button class="secondary-button" id="importButton"><svg class="ui-icon button-icon"><use href="#icon-upload"></use></svg> Import JSON / CSV</button><button class="secondary-button" id="exportCsvButton"><svg class="ui-icon button-icon"><use href="#icon-download"></use></svg> CSV</button><button class="primary-button" id="exportJsonButton"><svg class="ui-icon button-icon"><use href="#icon-download"></use></svg> Export JSON</button><input type="file" id="importFile" accept=".json,.csv,application/json,text/csv" hidden></div>
           </div>
+          <details class="data-filter-disclosure"><summary><strong>Bộ lọc nâng cao</strong><small>Nguồn dữ liệu · Chữ cái · Chủ đề · Loại từ</small><span class="data-disclosure-chevron" aria-hidden="true">⌄</span></summary>
           <div class="data-filter-row">
             <label class="field"><span class="field-label">Nguồn dữ liệu</span><select id="dataSourceFilter"><option value="all">Tất cả dữ liệu</option><option value="base">Từ vựng gốc (chỉ đọc)</option><option value="personal">Từ vựng cá nhân</option><option value="overrides">Bản cá nhân chỉnh từ gốc</option></select></label>
             <label class="field"><span class="field-label">Lọc chữ cái</span><select id="dataLetterFilter"><option value="">Tất cả A–Z</option></select></label>
@@ -515,6 +533,7 @@
             <label class="field"><span class="field-label">Lọc loại từ</span><select id="dataPosFilter"><option value="">Tất cả loại từ</option><option value="n">Danh từ (n)</option><option value="v">Động từ (v)</option><option value="adj">Tính từ (adj)</option><option value="adv">Trạng từ (adv)</option><option value="prep">Giới từ (prep)</option><option value="conj">Liên từ (conj)</option><option value="pron">Đại từ (pron)</option></select></label>
             <button class="secondary-button data-reset-button" id="resetDataFilters">Đặt lại bộ lọc</button>
           </div>
+          </details>
           <div class="results-bar"><span id="dataCount">—</span><span id="storageLabel">Từ vựng cá nhân được lưu riêng trên thiết bị</span></div>
           <div class="word-table-wrap"><table class="word-table data-table"><thead><tr><th>Từ vựng</th><th>Loại từ</th><th>Nghĩa chính</th><th>Chủ đề</th><th>Thao tác</th></tr></thead><tbody id="dataTableBody"></tbody></table></div>
           <div class="empty-state" id="dataEmpty" hidden><div aria-hidden="true">▤</div><strong>Chưa có dữ liệu phù hợp</strong><p>Thử từ khóa khác hoặc thêm từ mới.</p></div>

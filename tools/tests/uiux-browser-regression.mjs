@@ -100,62 +100,60 @@ try {
     return !!root&&document.activeElement===heading;
   });
 
-  // Vocabulary topics must be a local-SVG grid, not a network-backed horizontal image rail.
+  // The topic picker is compact by default and expands only when explicitly requested.
+  const topicDisclosure=page.locator('#topicShowcase .topic-filter-disclosure');
+  assert.equal(await topicDisclosure.evaluate(el=>el.open),false,'topic cards must be collapsed on first view');
+  await page.locator('#topicShowcase .topic-filter-summary').click();
   const topicShowcase=await page.evaluate(()=>{
-    const host=document.querySelector('#topicShowcase');
-    const grid=host?.querySelector('.topic-showcase-grid');
-    const cards=[...(grid?.querySelectorAll('[data-topic]')||[])];
-    const refs=cards.map(card=>card.querySelector('svg use')?.getAttribute('href')||'');
-    return {
-      heading:host?.querySelector('.topic-showcase-heading h2')?.textContent.trim()||'',
-      cardCount:cards.length,
-      imageCount:host?.querySelectorAll('img').length||0,
-      buttonCount:cards.filter(card=>card.tagName==='BUTTON').length,
+    const host=document.querySelector('#topicShowcase'),grid=host?.querySelector('.topic-showcase-grid');
+    const cards=[...(grid?.querySelectorAll('[data-topic]')||[])],refs=cards.map(card=>card.querySelector('svg use')?.getAttribute('href')||''),count=host?.querySelector('.topic-disc-count');
+    return {selectedLabel:host?.querySelector('.topic-showcase-current')?.textContent.trim()||'',cardCount:cards.length,
+      imageCount:host?.querySelectorAll('img').length||0,buttonCount:cards.filter(card=>card.tagName==='BUTTON').length,
       pressedStateCount:cards.filter(card=>card.getAttribute('aria-pressed')===String(card.classList.contains('active'))).length,
       validSymbolCount:refs.filter(ref=>ref.startsWith('#icon-topic-')&&!!document.getElementById(ref.slice(1))).length,
-      selectedCount:cards.filter(card=>card.classList.contains('active')).length,
-      firstCount:host?.querySelector('.topic-disc-count')?.textContent.trim()||'',
-      gridDisplay:grid?getComputedStyle(grid).display:''
-    };
+      selectedCount:cards.filter(card=>card.classList.contains('active')).length,countColor:count?getComputedStyle(count).color:'',
+      gridDisplay:grid?getComputedStyle(grid).display:''};
   });
-  assert.equal(topicShowcase.heading,'Khám phá theo chủ đề','Vocabulary topic section needs a clear heading');
+  assert.equal(topicShowcase.selectedLabel,'Tất cả từ vựng','topic summary must name the current selection');
   assert.equal(topicShowcase.cardCount,33,'Topic grid must contain All + all 32 categories');
   assert.equal(topicShowcase.imageCount,0,'Topic cards must not load legacy image files');
   assert.equal(topicShowcase.buttonCount,33,'Every topic must remain a native button');
   assert.equal(topicShowcase.pressedStateCount,33,'Every topic button must keep aria-pressed synchronized');
   assert.equal(topicShowcase.validSymbolCount,33,'Every topic card must resolve to an inline SVG sprite symbol');
   assert.equal(topicShowcase.selectedCount,1,'Exactly one topic filter must be selected initially');
-  assert.match(topicShowcase.firstCount,/\d[\d.,]* từ$/,'All-vocabulary card must display a word count');
+  assert.notEqual(topicShowcase.countColor,'rgb(255, 255, 255)','topic counts must not use white text');
   assert.equal(topicShowcase.gridDisplay,'grid','Topic cards must use a responsive grid');
-  for(const item of [[1366,4],[1024,3],[768,2],[390,2],[360,1],[320,1]]){
-    const width=item[0],expectedColumns=item[1];
+
+  const alphabetState=await page.evaluate(()=>{
+    const grid=document.querySelector('#alphabetFilter'),tiles=[...(grid?.querySelectorAll('[data-letter]')||[])];
+    return {count:tiles.length,selected:tiles.filter(x=>x.getAttribute('aria-pressed')==='true').length,
+      hasAll:tiles.some(x=>x.dataset.letter===''&&x.querySelector('.letter-count')?.textContent.trim()),
+      hasCounts:tiles.every(x=>!!x.querySelector('.letter-count')),display:grid?getComputedStyle(grid).display:''};
+  });
+  assert.equal(alphabetState.count,27,'A–Z selector must contain All + 26 letters');
+  assert.equal(alphabetState.selected,1,'exactly one A–Z tile must be selected');
+  assert.equal(alphabetState.hasAll,true,'All tile must show the complete vocabulary count');
+  assert.equal(alphabetState.hasCounts,true,'every letter tile must show a count');
+  assert.equal(alphabetState.display,'grid','A–Z selector must use CSS grid');
+
+  for(const item of [[1366,4,13],[1024,3,9],[768,2,7],[390,2,6],[360,1,5],[320,1,5]]){
+    const width=item[0],expectedTopics=item[1],expectedLetters=item[2];
     await page.setViewportSize({width,height:900});
     const layout=await page.evaluate(()=>{
-      const grid=document.querySelector('.topic-showcase-grid');
-      return {columns:grid?getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length:0,overflow:grid?grid.scrollWidth>grid.clientWidth+1:true};
+      const topics=document.querySelector('.topic-showcase-grid'),letters=document.querySelector('#alphabetFilter');
+      const cols=el=>el?getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length:0;
+      return {topicColumns:cols(topics),letterColumns:cols(letters),
+        topicOverflow:topics?topics.scrollWidth>topics.clientWidth+1:true,
+        letterOverflow:letters?letters.scrollWidth>letters.clientWidth+1:true};
     });
-    assert.equal(layout.columns,expectedColumns,width+'px: unexpected topic grid columns');
-    assert.equal(layout.overflow,false,width+'px: topic grid must not overflow horizontally');
+    assert.equal(layout.topicColumns,expectedTopics,width+'px: unexpected topic grid columns');
+    assert.equal(layout.letterColumns,expectedLetters,width+'px: unexpected A–Z grid columns');
+    assert.equal(layout.topicOverflow,false,width+'px: topic grid must not overflow');
+    assert.equal(layout.letterOverflow,false,width+'px: A–Z grid must not overflow');
     await page.waitForFunction(w=>{
-      const compact=window.matchMedia('(max-width:640px)').matches;
-      const tableRows=document.querySelectorAll('#wordTableBody > tr').length;
-      const mobileCards=document.querySelectorAll('#wordCardList > .word-card').length;
-      return w<=640?(compact&&tableRows===0&&mobileCards>0):(!compact&&tableRows>0&&mobileCards===0);
+      const compact=window.matchMedia('(max-width:640px)').matches,rows=document.querySelectorAll('#wordTableBody > tr').length,cards=document.querySelectorAll('#wordCardList > .word-card').length;
+      return w<=640?(compact&&rows===0&&cards>0):(!compact&&rows>0&&cards===0);
     },width);
-    const wordRender=await page.evaluate(()=>({
-      compact:window.matchMedia('(max-width:640px)').matches,
-      tableRows:document.querySelectorAll('#wordTableBody > tr').length,
-      mobileCards:document.querySelectorAll('#wordCardList > .word-card').length
-    }));
-    if(width<=640){
-      assert.equal(wordRender.compact,true,width+'px: compact layout media query must be active');
-      assert.equal(wordRender.tableRows,0,width+'px: hidden desktop table must not be mounted');
-      assert.ok(wordRender.mobileCards>0,width+'px: visible mobile word cards must be mounted');
-    }else{
-      assert.equal(wordRender.compact,false,width+'px: desktop layout media query must be active');
-      assert.ok(wordRender.tableRows>0,width+'px: visible desktop table rows must be mounted');
-      assert.equal(wordRender.mobileCards,0,width+'px: hidden mobile cards must not be mounted');
-    }
   }
   await page.setViewportSize({width:1366,height:900});
   await page.waitForFunction(()=>document.querySelector('#wordTableBody')?.children.length>0&&document.querySelector('#wordCardList')?.children.length===0);
@@ -163,14 +161,38 @@ try {
   await page.locator('#topicShowcase [data-topic="BUSINESS"]').click();
   await page.waitForFunction(()=>document.querySelector('#topicFilter')?.value==='BUSINESS');
   assert.equal(await page.locator('#topicShowcase [data-topic="BUSINESS"]').getAttribute('aria-pressed'),'true','Selecting a topic must set its pressed state');
+  assert.equal(await topicDisclosure.evaluate(el=>el.open),false,'selecting a topic must close the expanded topic picker');
+  assert.match(await page.locator('.topic-showcase-current').textContent(),/Kinh doanh/i,'topic summary must update to the selected category');
   const businessWordsCount=Number((await page.locator('#resultCount').textContent()).replace(/[^0-9]/g,''));
-  assert.ok(businessWordsCount>0,'Selecting BUSINESS must render its matching vocabulary without an empty result');
+  assert.ok(businessWordsCount>0,'Selecting BUSINESS must render matching vocabulary');
   const businessTopicCount=Number((await page.locator('#topicShowcase [data-topic="BUSINESS"] .topic-disc-count').textContent()).replace(/[^0-9]/g,''));
-  assert.equal(businessWordsCount,businessTopicCount,'the indexed BUSINESS card count must match the actual filtered result count');
+  assert.equal(businessWordsCount,businessTopicCount,'indexed BUSINESS card count must match the filtered result count');
+  await page.locator('#topicShowcase .topic-filter-summary').click();
   await page.locator('#topicShowcase [data-topic=""]').click();
   await page.waitForFunction(()=>document.querySelector('#topicFilter')?.value==='');
   assert.equal(await page.locator('#topicShowcase [data-topic=""]').getAttribute('aria-pressed'),'true','All card must restore the unfiltered view');
   assert.equal(await page.locator('#resultCount').textContent(),allWordsCount,'returning to All must restore the original result count');
+
+  const advancedFilters=page.locator('.dictionary-advanced-filters');
+  assert.equal(await advancedFilters.evaluate(el=>el.open),false,'advanced dictionary filters must be collapsed by default');
+  await advancedFilters.locator('summary').click();
+  assert.equal(await page.locator('#cefrFilter').isVisible(),true,'CEFR filter must remain available when expanded');
+
+  await page.evaluate(()=>document.querySelector('.side-nav [data-page="data"]')?.click());
+  await page.waitForFunction(()=>document.querySelector('#page-data.page.active'));
+  assert.equal(await page.locator('.data-info-disclosure').evaluate(el=>el.open),false,'data protection notes must be collapsed by default');
+  assert.equal(await page.locator('.data-backup-disclosure').evaluate(el=>el.open),false,'full backup panel must be collapsed by default');
+  assert.equal(await page.locator('.data-filter-disclosure').evaluate(el=>el.open),false,'data filters must be collapsed by default');
+  assert.equal(await page.locator('#dataSearch').isVisible(),true,'data search must remain visible');
+  assert.equal(await page.locator('#importButton').isVisible(),true,'Import must remain visible');
+  assert.equal(await page.locator('#exportJsonButton').isVisible(),true,'Export JSON must remain visible');
+  await page.locator('.data-filter-disclosure summary').click();
+  assert.equal(await page.locator('#dataSourceFilter').isVisible(),true,'data source filter must remain available when expanded');
+  await page.locator('.data-backup-disclosure summary').click();
+  assert.equal(await page.locator('#exportLearnerBackupButton').isVisible(),true,'full backup action must remain available when expanded');
+  await page.locator('.side-nav [data-page="dictionary"]').click();
+  await page.waitForFunction(()=>document.querySelector('#page-dictionary.page.active'));
+
   // Verify the real browser modal focus trap, background inert state, Escape, and opener restoration.
   await page.locator('#dictionarySearch').fill('account');
   await page.waitForFunction(()=>document.querySelectorAll('#wordTableBody .word-name').length>0);

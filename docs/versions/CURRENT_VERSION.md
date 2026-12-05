@@ -1,7 +1,8 @@
 # Current Version — TOEIC Dictionary v2.96.5
 
 - Current candidate release: **v2.96.5 — Professional Vocabulary & Flashcard Topic Cards + Inline SVG Artwork + PWA Precache Reduction** on branch `candidate`.
-- Current source: **v2.96.5**. The vocabulary and learning-data baseline is carried forward unchanged from v2.96.0.
+- Current source: **v2.96.5**.
+- Dictionary workspace refinement (candidate UI pass): compact topic disclosure; separate Home-style A–Z tiles with live counts; search remains visible while secondary filters, backup and data filters are collapsed by default. No canonical vocabulary, learner records, IndexedDB schema, practice content or Mock rules were changed. The vocabulary and learning-data baseline is carried forward unchanged from v2.96.0.
 - Release package: `TOEIC_Dictionary_v2.96.5_FullSource.zip`. **NOT GENERATED**; this is the registered package name only.
 - Data quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.96.0.md` remains the historical data-quality baseline, not a v2.96.5 UI audit.
 - Runtime version markers: data/manifest.json, package.json, index.html, assets/js/app.js, assets/js/mock-engine.js and sw.js are synchronized to v2.96.5.
