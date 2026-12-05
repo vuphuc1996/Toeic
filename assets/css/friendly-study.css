@@ -1261,7 +1261,8 @@ body[data-theme="friendly-study"] {
   .breadcrumb { min-width:0; flex:0 1 29%; gap:4px; }
   .breadcrumb strong { max-width:100%; font-size:9px; }
   .topbar-actions { width:auto; min-width:0; flex:1 1 71%; grid-template-columns:minmax(100px,.9fr) minmax(0,1.1fr) auto; gap:5px; }
-  .topbar-actions .global-search { min-width:70px; height:35px; padding-inline:7px; gap:5px; }
+  .topbar-actions .global-search { min-width:100px; height:35px; padding-inline:5px; gap:4px; }
+  .topbar-actions .global-search>span { font-size:15px; }
   .topbar-actions .global-search input { font-size:9px; }
   .topbar-actions .device-greeting { display:flex; min-width:0; min-height:35px; padding:3px 6px; gap:5px; border-radius:9px; }
   .topbar-actions .device-greeting-icon { flex:0 0 25px; width:25px; height:25px; border-radius:7px; }
