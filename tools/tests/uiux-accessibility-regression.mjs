@@ -141,7 +141,7 @@ assert.ok(app.includes("$('#flashResult').classList.add(good.length===pending.an
 assert.ok(app.includes('mock-part-result ${item.correct===item.questions?'), 'Mock Part cards receive per-Part outcome state');
 assert.ok(friendly.includes('#page-data .data-info-summary strong') && friendly.includes('#page-dictionary .topic-disc-copy strong'), 'Vocabulary and Data Management share typography tokens');
 assert.ok(friendly.includes('#flashResult.is-mixed') && friendly.includes('#flashResult.is-all-correct') && friendly.includes('#flashResult.is-all-wrong'), 'Flashcard results distinguish perfect, mixed and incorrect outcomes');
-assert.ok(friendly.includes('#page-dictionary .dictionary-filter-rails{display:none!important}') && friendly.includes('@media (min-width:1121px)'), 'Desktop hides tablet/mobile rails but retains detailed filters');
+assert.ok(friendly.includes('#page-dictionary .dictionary-filter-rails,') && friendly.includes('#page-dictionary #dictionaryTopicRail,') && friendly.includes('#page-dictionary #dictionaryAlphabetRail{display:none!important}') && friendly.includes('@media (min-width:1121px)'), 'Desktop hides both tablet/mobile rails but retains detailed filters');
 
 assert.ok(friendly.includes('#page-dictionary .dictionary-result-scroll .word-table th') && friendly.includes('#page-data .data-table th') && friendly.includes('#page-dictionary .dictionary-result-scroll .word-table td') && friendly.includes('#page-data .data-table td'), 'Vocabulary and Data Management table text uses shared font-size tokens');
 
