@@ -68,9 +68,9 @@ try {
         activeElement:document.activeElement?{tag:document.activeElement.tagName,id:document.activeElement.id,className:typeof document.activeElement.className==='string'?document.activeElement.className:''}:null,
         quickHelpOpen:document.querySelector('#quickHelpPanel')?.hidden===false,
         metricStatus:document.querySelector('#metricWordsStatus')?.textContent.trim()||null,
-        resultCount:document.querySelector('#resultCount')?.textContent.trim()||null,
-        pageErrors
+        resultCount:document.querySelector('#resultCount')?.textContent.trim()||null
       }),route);
+      diagnostic.pageErrors=[...pageErrors];
       throw new Error(`Navigation/focus failed for route ${route}: ${JSON.stringify(diagnostic)}; ${error.message}`);
     });
     const state=await page.evaluate(name=>{
