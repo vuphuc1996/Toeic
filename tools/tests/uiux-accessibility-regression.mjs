@@ -78,12 +78,15 @@ const bindStart = app.indexOf('function bindEvents(){');
 const bindEnd = app.indexOf("document.addEventListener('visibilitychange'",bindStart);
 assert.ok(bindStart>=0 && bindEnd>bindStart, 'dictionary responsive listener must be wired from bindEvents');
 assert.ok(app.slice(bindStart,bindEnd).includes("dictionaryCompactLayout.addEventListener?.('change'"), 'crossing the compact breakpoint must refresh the visible dictionary renderer');
-for (const selector of ['.toeic-part-card:focus-visible','.letter-tile:focus-visible','.flash-topic-card:focus-visible']) {
+for (const selector of ['.toeic-part-card:focus-visible','.flash-topic-card:focus-visible']) {
   const index = appCss.indexOf(selector);
   assert.notEqual(index, -1, `missing local focus rule: ${selector}`);
   const rule = appCss.slice(index, appCss.indexOf('}', index));
   assert.match(rule, /var\(--ds-color-focus\)/, `focus rule must use the shared focus token: ${selector}`);
 }
+const letterTileFocus = friendly.indexOf('.letter-tile:focus-visible');
+assert.notEqual(letterTileFocus, -1, 'counted A–Z tiles must expose a keyboard focus rule in the UI stylesheet');
+assert.match(friendly.slice(letterTileFocus, friendly.indexOf('}', letterTileFocus)), /var\(--ds-color-focus\)/, 'A–Z focus rule must use the shared focus token');
 assert.match(friendly, /\.mock-question-line h4,[\s\S]*?font-size:calc\(18px \* var\(--ds-scale,1\)\) !important/);
 assert.ok(friendly.includes('html { background:var(--ds-color-canvas); --ds-font-passage-ui:16px; }'), 'default Reading passage token must be 16px');
 assert.ok(friendly.includes('html[data-font-scale="large"] { --ds-scale:1.125; --ds-font-passage-ui:18px; }'), 'large Reading passage token must be 18px');
