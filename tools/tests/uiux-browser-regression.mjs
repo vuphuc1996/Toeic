@@ -165,6 +165,8 @@ try {
   assert.equal(await page.locator('#topicShowcase [data-topic="BUSINESS"]').getAttribute('aria-pressed'),'true','Selecting a topic must set its pressed state');
   const businessWordsCount=Number((await page.locator('#resultCount').textContent()).replace(/[^0-9]/g,''));
   assert.ok(businessWordsCount>0,'Selecting BUSINESS must render its matching vocabulary without an empty result');
+  const businessTopicCount=Number((await page.locator('#topicShowcase [data-topic="BUSINESS"] .topic-disc-count').textContent()).replace(/[^0-9]/g,''));
+  assert.equal(businessWordsCount,businessTopicCount,'the indexed BUSINESS card count must match the actual filtered result count');
   await page.locator('#topicShowcase [data-topic=""]').click();
   await page.waitForFunction(()=>document.querySelector('#topicFilter')?.value==='');
   assert.equal(await page.locator('#topicShowcase [data-topic=""]').getAttribute('aria-pressed'),'true','All card must restore the unfiltered view');

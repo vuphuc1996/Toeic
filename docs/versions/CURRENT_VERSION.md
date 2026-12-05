@@ -5,8 +5,9 @@
 - Release package: `TOEIC_Dictionary_v2.96.5_FullSource.zip`. **NOT GENERATED**; this is the registered package name only.
 - Data quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.96.0.md` remains the historical data-quality baseline, not a v2.96.5 UI audit.
 - Runtime version markers: data/manifest.json, package.json, index.html, assets/js/app.js, assets/js/mock-engine.js and sw.js are synchronized to v2.96.5.
-- Service Worker cache revision: `friendly-study-v29`; cache-busted app-shell, CSS and JS resources use `__release=2.96.5`.
+- Service Worker cache revision: `friendly-study-v32`; cache-busted app-shell, CSS and JS resources use `__release=2.96.5`.
 - Topic artwork: Vocabulary (33 cards) and Flashcards (45 cards) use the local inline SVG sprite; the former 24 topic image assets remain in the repository but are no longer referenced by the UI or precached by Service Worker. Listening Part 1 assets remain unchanged.
+- Topic-filter performance follow-up: the merged, alphabetically sorted vocabulary now builds one topic-to-word index; selecting a topic filters only its indexed subset, and the visible card count reuses the same index. Vocabulary IDs, topic assignments, result ordering, and the responsive grid are unchanged.
 - Candidate branch baseline for this UI pass: `1c8a61ced30c5f08994588941f7fdcd57d20e4df`. The current candidate includes this release's topic UI, accessibility/browser regression coverage, PWA precache adjustment and release-governance test maintenance.
 - Validated application/data source SHA: **PENDING** exact-SHA validation for the final candidate commit.
 - Source Release Accepted: **PENDING** independent source review and exact-SHA release acceptance.

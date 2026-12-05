@@ -359,7 +359,7 @@ const PART_SEQUENCE_PAUSE_MS = 1000;
 const PART_OPTION_LABEL_PAUSE_MS = 1000;
 const PART_OPTION_GAP_MS = 1000;
 const PART1_LEAD_IN_TEXT = 'Now, listen to the four statements.';
-const state = { words: [], baseWords: [], dataManifest: null, vocabularyMigrationRestoredCount: 0, categories: [], sentenceCompletionItems: [], sentenceCompletionSeenIds: [], relatedTerms: new Map(), personalVocabulary: { schemaVersion: 3, additions: [], overrides: {}, overrideBaseSigs: {}, deletedBaseIds: [] }, staleOverrideIds: [], wordSources: new Map(), grammarLessons: [], foundationLessons: [], foundationReadingPassages: [], foundationReadingExtendedPassages: [], foundationReadingProgress: {}, foundationListeningClips: [], foundationListeningProgress: {}, foundationOutcomeRegistry: null, alphabetSoundItems: [], alphabetSoundProgress: {}, placementQuestions: [], placementObjectiveMap: null, objectiveResourceMap: null, objectiveResourceIndex: {}, objectiveCriterionMap: null, objectiveCriterionIndex: {}, objectiveProgress: {}, placementState: null, foundationProgress: {}, foundationStartLevel: 'ALL', readings: [], listening: [], grammarProgress: {}, readingProgress: {}, listeningProgress: {}, activeListening: null, speechRate: 1, activeGrammarLesson: null, activeReading: null, activeWordId: null, activeFoundationLesson: null, activePage: 'dashboard', activeLetter: '', deferredInstall: null, localWorkspace: false, progress: {}, reminder: null, settings: { autoNextEnabled: true, autoNextDelaySeconds: 3, fontScale: 1, tts: { ...DEFAULT_TTS_SETTINGS } }, notificationProvider: null, swRegistration: null, currentQuestion: null, questionStartedAt: null, questionAnswered: false, practiceReviewPending: false, sessionSeenIds: [], lastFeedback: null, autoAdvanceTimer: null, autoAdvanceTransitionTimer: null, autoAdvanceAt: null, autoAdvanceRemaining: null, autoAdvanceDuration: 3000, autoAdvanceCancelled: false, autoAdvanceWaiting: false, lastAIPrompt: '', lastGoogleQuery: '', flashProgress: {}, flashSession: null, flashQuizIndex: 0, flashQuizAnswers: [], pendingPracticeBatch: null, pendingFoundationAssessment: null, pendingSinglePractice: null, pendingFlashQuizResult: null, pendingPlacementResult: false, pendingMockResult: null, modalActionInProgress: false, foundationAssessmentDrafts: {}, mockExam: null, mockHistory: [], mockUsageCounts: {}, mockTickTimer: null, lastMockResult: null };
+const state = { words: [], topicWordIndex:new Map(), baseWords: [], dataManifest: null, vocabularyMigrationRestoredCount: 0, categories: [], sentenceCompletionItems: [], sentenceCompletionSeenIds: [], relatedTerms: new Map(), personalVocabulary: { schemaVersion: 3, additions: [], overrides: {}, overrideBaseSigs: {}, deletedBaseIds: [] }, staleOverrideIds: [], wordSources: new Map(), grammarLessons: [], foundationLessons: [], foundationReadingPassages: [], foundationReadingExtendedPassages: [], foundationReadingProgress: {}, foundationListeningClips: [], foundationListeningProgress: {}, foundationOutcomeRegistry: null, alphabetSoundItems: [], alphabetSoundProgress: {}, placementQuestions: [], placementObjectiveMap: null, objectiveResourceMap: null, objectiveResourceIndex: {}, objectiveCriterionMap: null, objectiveCriterionIndex: {}, objectiveProgress: {}, placementState: null, foundationProgress: {}, foundationStartLevel: 'ALL', readings: [], listening: [], grammarProgress: {}, readingProgress: {}, listeningProgress: {}, activeListening: null, speechRate: 1, activeGrammarLesson: null, activeReading: null, activeWordId: null, activeFoundationLesson: null, activePage: 'dashboard', activeLetter: '', deferredInstall: null, localWorkspace: false, progress: {}, reminder: null, settings: { autoNextEnabled: true, autoNextDelaySeconds: 3, fontScale: 1, tts: { ...DEFAULT_TTS_SETTINGS } }, notificationProvider: null, swRegistration: null, currentQuestion: null, questionStartedAt: null, questionAnswered: false, practiceReviewPending: false, sessionSeenIds: [], lastFeedback: null, autoAdvanceTimer: null, autoAdvanceTransitionTimer: null, autoAdvanceAt: null, autoAdvanceRemaining: null, autoAdvanceDuration: 3000, autoAdvanceCancelled: false, autoAdvanceWaiting: false, lastAIPrompt: '', lastGoogleQuery: '', flashProgress: {}, flashSession: null, flashQuizIndex: 0, flashQuizAnswers: [], pendingPracticeBatch: null, pendingFoundationAssessment: null, pendingSinglePractice: null, pendingFlashQuizResult: null, pendingPlacementResult: false, pendingMockResult: null, modalActionInProgress: false, foundationAssessmentDrafts: {}, mockExam: null, mockHistory: [], mockUsageCounts: {}, mockTickTimer: null, lastMockResult: null };
 
 let robotBuddyEngine = null;
 let robotIdleTimer = null;
@@ -746,6 +746,7 @@ function rebuildEffectiveWords(){
     merged.push(item); used.add(item.id); state.wordSources.set(item.id,'personal-add');
   }
   state.words=sortWords(merged);
+  rebuildTopicWordIndex();
   renderTopicShowcase();
   state.localWorkspace=Object.keys(personal.overrides||{}).length>0||(personal.additions||[]).length>0||(personal.deletedBaseIds||[]).length>0;
   const staleNote=$('#staleOverrideNote');
@@ -813,14 +814,21 @@ function updateOverview(){
   renderLearningObjectiveProgress();
 }
 const TOPIC_ICON_BY_ID=Object.freeze({TIME:'time',OFFICE:'office',BUSINESS:'business',MEETING:'meeting',TRAVEL:'travel',TRANSPORT:'transport',HR:'hr',FINANCE:'finance',PURCHASING:'purchasing',CUSTOMER:'customer',SHIPPING:'shipping',TECHNOLOGY:'technology',MARKETING:'marketing',FACILITY:'facility',QUALITY:'quality',DAILY:'daily',LEGAL:'legal',HEALTH:'health',ENVIRONMENT:'environment',EDUCATION:'education',FOOD:'food',HOTEL:'hotel',EVENT:'event',COMMUNICATION:'communication',CONSTRUCTION:'construction',SHOPPING:'shopping',BANKING:'banking',CAREER:'career',WEATHER:'weather',HEALTHCARE:'healthcare',AIRPORT:'airport',REAL_ESTATE:'real-estate'});
-function renderTopicShowcase(){
- const host=$('#topicShowcase');if(!host)return;
- const topicCounts=new Map();
+function rebuildTopicWordIndex(){
+ const index=new Map();
  for(const word of state.words||[]){
   const topics=new Set(Array.isArray(word.topics)?word.topics:[]);
-  for(const topicId of topics)topicCounts.set(topicId,(topicCounts.get(topicId)||0)+1);
+  for(const topicId of topics){
+   let words=index.get(topicId);
+   if(!words){words=[];index.set(topicId,words);}
+   words.push(word);
+  }
  }
- const cards=[{id:'',label:'Tất cả từ vựng',description:'Hiển thị toàn bộ thư viện từ vựng.',icon:'all',count:(state.words||[]).length},...state.categories.map(category=>({id:category.id,label:category.label,description:category.description||'Khám phá từ vựng theo ngữ cảnh.',icon:TOPIC_ICON_BY_ID[category.id]||'office',count:topicCounts.get(category.id)||0}))];
+ state.topicWordIndex=index;
+}
+function renderTopicShowcase(){
+ const host=$('#topicShowcase');if(!host)return;
+ const cards=[{id:'',label:'Tất cả từ vựng',description:'Hiển thị toàn bộ thư viện từ vựng.',icon:'all',count:(state.words||[]).length},...state.categories.map(category=>({id:category.id,label:category.label,description:category.description||'Khám phá từ vựng theo ngữ cảnh.',icon:TOPIC_ICON_BY_ID[category.id]||'office',count:state.topicWordIndex.get(category.id)?.length||0}))];
  const selectedTopic=$('#topicFilter')?.value||'';
  const cardMarkup=cards.map(topic=>{
   const active=topic.id===selectedTopic;
@@ -938,12 +946,12 @@ function navigate(page){
 }
 function filteredWords(){
   const query=normalizeText($('#dictionarySearch').value); const topic=$('#topicFilter').value; const pos=$('#posFilter').value; const level=$('#cefrFilter')?.value||''; const source=$('#dictionarySourceFilter')?.value||'all';
-  return state.words.filter(w=>{
+  const candidates=topic?(state.topicWordIndex.get(topic)||[]):state.words;
+  return candidates.filter(w=>{
     const origin=getWordSource(w.id);
     if(source==='base'&&origin!=='base')return false;
     if(source==='personal'&&!['personal-add','personal-edit'].includes(origin))return false;
     if(state.activeLetter && w.word[0].toUpperCase()!==state.activeLetter) return false;
-    if(topic && !w.topics.includes(topic)) return false;
     if(pos && !w.senses.some(s=>s.pos.split('/').includes(pos))) return false;
     if(level && w.cefr_level!==level && !(w.senses||[]).some(s=>s.cefr_level===level)) return false;
     if(query){const search=[w.word,w.phonetic?.us,...w.senses.flatMap(s=>[s.meaning_vi,s.definition_en,...s.synonyms,...s.antonyms]),...w.topics].join(' ');if(!normalizeText(search).includes(query))return false;}
