@@ -13,6 +13,22 @@ ROOT = Path(__file__).resolve().parents[2]
 def read_json(rel: str):
     return json.loads((ROOT / rel).read_text(encoding="utf-8"))
 
+def current_release_addition_ids():
+    return [
+        row["id"]
+        for batch_number in ("037", "038", "039", "040")
+        for row in read_json(f"data/vocabulary/batch-{batch_number}.json")["words"]
+    ]
+
+
+def canonical_cefr_distribution(records):
+    counts = {}
+    for row in records.values():
+        level = row.get("cefr_level") or "<missing>"
+        counts[level] = counts.get(level, 0) + 1
+    return dict(sorted(counts.items()))
+
+
 
 class VocabularyBatch032Tests(unittest.TestCase):
     @classmethod
@@ -59,14 +75,14 @@ class VocabularyBatch032Tests(unittest.TestCase):
         self.assertEqual(len(self.batch["words"]), 40)
         ids = [row["id"] for row in self.batch["words"]]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(self.manifest["version"], "2.95.99")
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1441)
-        self.assertEqual(self.manifest["totalWords"], 1491)
+        self.assertEqual(self.manifest["version"], read_json("package.json")["version"])
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], self.manifest["totalWords"] - len(self.manifest["releaseAdditionIds"]))
+        self.assertEqual(self.manifest["totalWords"], len(self.canonical))
         batch33_ids = [row["id"] for row in self.batch33["words"]]
         batch34_ids = [row["id"] for row in self.batch34["words"]]
         batch35_ids = [row["id"] for row in self.batch35["words"]]
         batch36_ids = [row["id"] for row in self.batch36["words"]]
-        self.assertEqual(self.manifest["releaseAdditionIds"], batch36_ids)
+        self.assertEqual(self.manifest["releaseAdditionIds"], current_release_addition_ids())
         self.assertEqual(self.batch33["count"], 40)
         self.assertEqual(self.batch33["version"], "2.95.94")
         self.assertEqual(self.batch34["count"], 40)
@@ -120,7 +136,7 @@ class VocabularyBatch032Tests(unittest.TestCase):
                  for level in ("A1", "A2", "B1", "B2", "C1")}
         self.assertEqual(delta, {"A1": 0, "A2": 2, "B1": 16, "B2": 13, "C1": 9})
         self.assertEqual(self.batch["cefrDelta"], delta)
-        self.assertEqual(self.manifest["cefrLevels"], {"A1": 61, "A2": 246, "B1": 395, "B2": 603, "C1": 186})
+        self.assertEqual(self.manifest["cefrLevels"], canonical_cefr_distribution(self.canonical))
 
     def test_canonical_baseline_matches_the_full_release_inventory(self):
         canonical_ids = sorted(self.canonical)

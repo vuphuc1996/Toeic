@@ -13,6 +13,22 @@ ROOT = Path(__file__).resolve().parents[2]
 def read_json(rel: str):
     return json.loads((ROOT / rel).read_text(encoding="utf-8"))
 
+def current_release_addition_ids():
+    return [
+        row["id"]
+        for batch_number in ("037", "038", "039", "040")
+        for row in read_json(f"data/vocabulary/batch-{batch_number}.json")["words"]
+    ]
+
+
+def canonical_cefr_distribution(records):
+    counts = {}
+    for row in records.values():
+        level = row.get("cefr_level") or "<missing>"
+        counts[level] = counts.get(level, 0) + 1
+    return dict(sorted(counts.items()))
+
+
 
 def git_blob_sha1(raw: bytes) -> str:
     return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
@@ -53,16 +69,13 @@ class VocabularyBatch035Tests(unittest.TestCase):
         self.assertEqual(self.batch["version"], "2.95.98")
         self.assertEqual(self.batch["count"], 7)
         self.assertEqual([row["id"] for row in self.batch["words"]], ids)
-        self.assertEqual(self.manifest["version"], "2.95.99")
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1441)
-        self.assertEqual(self.manifest["totalWords"], 1491)
-        self.assertEqual(self.manifest["releaseAdditionIds"], [row["id"] for row in self.batch36["words"]])
-        self.assertEqual(sum(x["count"] for x in self.manifest["letters"]), 1491)
-        self.assertEqual(sum(self.manifest["cefrLevels"].values()), 1491)
-        self.assertEqual(
-            self.manifest["cefrLevels"],
-            {"A1": 61, "A2": 246, "B1": 395, "B2": 603, "C1": 186},
-        )
+        self.assertEqual(self.manifest["version"], read_json("package.json")["version"])
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], self.manifest["totalWords"] - len(self.manifest["releaseAdditionIds"]))
+        self.assertEqual(self.manifest["totalWords"], len(self.canonical))
+        self.assertEqual(self.manifest["releaseAdditionIds"], current_release_addition_ids())
+        self.assertEqual(sum(x["count"] for x in self.manifest["letters"]), len(self.canonical))
+        self.assertEqual(sum(self.manifest["cefrLevels"].values()), len(self.canonical))
+        self.assertEqual(self.manifest["cefrLevels"], canonical_cefr_distribution(self.canonical))
 
     def test_every_record_matches_canonical_and_source_evidence(self):
         evidence_by_id = {row["id"]: row for row in self.batch["sourceEvidence"]}

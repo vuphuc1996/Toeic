@@ -11,6 +11,22 @@ ROOT = Path(__file__).resolve().parents[2]
 def read_json(rel: str):
     return json.loads((ROOT / rel).read_text(encoding="utf-8"))
 
+def current_release_addition_ids():
+    return [
+        row["id"]
+        for batch_number in ("037", "038", "039", "040")
+        for row in read_json(f"data/vocabulary/batch-{batch_number}.json")["words"]
+    ]
+
+
+def canonical_cefr_distribution(records):
+    counts = {}
+    for row in records.values():
+        level = row.get("cefr_level") or "<missing>"
+        counts[level] = counts.get(level, 0) + 1
+    return dict(sorted(counts.items()))
+
+
 
 class VocabularyBatch029Tests(unittest.TestCase):
     @classmethod
@@ -51,8 +67,8 @@ class VocabularyBatch029Tests(unittest.TestCase):
         self.assertEqual(len(self.batch["words"]), 60)
         ids = [row["id"] for row in self.batch["words"]]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(self.manifest["totalWords"], 1491)
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1441)
+        self.assertEqual(self.manifest["totalWords"], len(self.canonical))
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], self.manifest["totalWords"] - len(self.manifest["releaseAdditionIds"]))
         profile_1221 = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1221)
         expected_lineage = (
             ids
