@@ -1166,7 +1166,7 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 @media(max-width:360px){.data-filter-disclosure>summary small{max-width:88px;font-size:9px}}
 
 
-/* v2.96.8 candidate UI polish — product hierarchy, filter clarity and answer states. */
+/* Candidate UI polish — product hierarchy, filter clarity and answer states. */
 @media (min-width:1121px){
  #page-dictionary .dictionary-filter-summary,
  #page-dictionary .dictionary-filter-rails{display:none!important}

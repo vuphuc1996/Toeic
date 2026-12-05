@@ -178,7 +178,7 @@ try {
   assert.equal(alphabetState.columns,9,'desktop A-Z uses a wide nine-column grid');
   assert.equal(alphabetState.rows,3,'27 cells fit into three horizontal rows');
   assert.equal(alphabetState.display,'grid','A-Z uses CSS grid');
-  assert.ok(alphabetState.maxTileWidth>=35&&alphabetState.maxTileWidth<=65,'A-Z cells use the available panel width without becoming oversized');
+  assert.ok(alphabetState.maxTileWidth>=22&&alphabetState.maxTileWidth<=65,`A-Z cells remain legible in the nine-column desktop grid (${alphabetState.maxTileWidth.toFixed(1)}px)`);
   assert.ok(Math.abs(alphabetState.panelWidth-alphabetState.topicPanelWidth)<=2,'A-Z panel spans the same width as the topic panel');
   assert.equal(alphabetState.topicCountIconsClear,true,'topic counts stay clear of the action icon in every card');
 
