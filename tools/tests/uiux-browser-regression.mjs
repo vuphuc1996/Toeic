@@ -139,8 +139,8 @@ try {
       });
     });
     for(const panel of sizing){
-      assert.ok(panel.minHeight<=panel.maxHeight+1, widthSafe(height)+' min-height must not exceed max-height: '+JSON.stringify(panel));
-      assert.ok(panel.height<=panel.maxHeight+1, widthSafe(height)+' panel must fit its viewport height limit: '+JSON.stringify(panel));
+      assert.ok(panel.minHeight<=panel.maxHeight+1, height+'px desktop dictionary'+' min-height must not exceed max-height: '+JSON.stringify(panel));
+      assert.ok(panel.height<=panel.maxHeight+1, height+'px desktop dictionary'+' panel must fit its viewport height limit: '+JSON.stringify(panel));
     }
   }
   await page.setViewportSize({width:1366,height:900});
