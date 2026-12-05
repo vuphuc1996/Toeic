@@ -144,3 +144,5 @@ assert.ok(friendly.includes('#flashResult.is-mixed') && friendly.includes('#flas
 assert.ok(friendly.includes('#page-dictionary .dictionary-filter-rails{display:none!important}') && friendly.includes('@media (min-width:1121px)'), 'Desktop hides tablet/mobile rails but retains detailed filters');
 
 assert.ok(friendly.includes('#page-dictionary .dictionary-result-scroll .word-table th') && friendly.includes('#page-data .data-table th') && friendly.includes('#page-dictionary .dictionary-result-scroll .word-table td') && friendly.includes('#page-data .data-table td'), 'Vocabulary and Data Management table text uses shared font-size tokens');
+
+assert.doesNotMatch(html, /GitHub Pages product|Phase 5|GitHub-only/, 'Learner-facing interface hides internal build/hosting labels');
