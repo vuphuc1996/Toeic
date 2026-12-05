@@ -1001,6 +1001,11 @@ function dictionaryWordBadgesMarkup(w){
  return '<span class="dictionary-word-badges">'+sourceBadgeMarkup(w.id)+cefr+'</span>';
 }
 function renderDictionary(){
+ const filterDisclosure=$('#dictionaryFilterDisclosure');
+ if(filterDisclosure&&filterDisclosure.dataset.initialized!=='true'){
+  filterDisclosure.open=!window.matchMedia('(max-width:1120px)').matches;
+  filterDisclosure.dataset.initialized='true';
+ }
  const alphabetGrid=$('#alphabetFilter');
  if(!alphabetGrid?.dataset.ready)renderDictionaryAlphabet();
  const selectedLetter=state.activeLetter||'';

@@ -152,7 +152,7 @@ try {
   assert.equal(topicShowcase.selectedCount,1,'one topic filter is selected');
   assert.notEqual(topicShowcase.countColor,'rgb(255, 255, 255)','topic counts must not use white text');
   assert.equal(topicShowcase.gridDisplay,'grid','topic cards use CSS grid');
-  assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),false,'filter disclosure is collapsed by default');
+  assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),true,'desktop advanced filters stay visible by default');
   assert.equal(await page.locator('#dictionaryFilterSummary').isVisible(),false,'desktop hides the compact filter summary');
 
   const alphabetState=await page.evaluate(()=>{
@@ -219,6 +219,8 @@ try {
   await page.locator('#topicShowcase [data-topic=""]').click();
   await page.waitForFunction(()=>document.querySelector('#topicFilter')?.value==='');
   await page.setViewportSize({width:390,height:844});
+  await page.locator('#dictionaryFilterDisclosure').evaluate(el=>{el.open=false;});
+  assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),false,'tablet/mobile filters can start collapsed');
   await page.locator('#dictionaryFilterDisclosure summary').click();
   await page.waitForFunction(()=>document.querySelector('#dictionaryFilterDisclosure')?.open===true);
   await page.locator('#dictionaryTopicRail [data-topic="BUSINESS"]').click();
