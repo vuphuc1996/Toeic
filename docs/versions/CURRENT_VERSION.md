@@ -60,3 +60,5 @@ The following counts describe the v2.96.0 data snapshot carried by this UI-only 
 - Development branch: candidate. The v2.96.0 data snapshot and v2.96.5 UI/PWA changes remain candidate-only.
 - Protected production comparison: main at 256ca21461e78a7685bed773ddd622a64050e33a.
 - Candidate is not promoted. Production Deployment Accepted on main remains NOT ACCEPTED.
+
+- Dictionary desktop workspace revision: search, filters and vocabulary rows are grouped in the left panel; the right panel restores the earlier full topic-card design above a compact 27-cell A–Z matrix (3 columns × 9 rows). Clicking a desktop row or mobile card opens the existing word-detail modal. Tablet/iPad and mobile layouts adapt into stacked or adjacent support panels. No vocabulary records or learning data were changed.

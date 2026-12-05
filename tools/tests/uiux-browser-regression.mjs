@@ -100,84 +100,101 @@ try {
     return !!root&&document.activeElement===heading;
   });
 
-  // The topic picker is compact by default and expands only when explicitly requested.
-  const topicDisclosure=page.locator('#topicShowcase .topic-filter-disclosure');
-  assert.equal(await topicDisclosure.evaluate(el=>el.open),false,'topic cards must be collapsed on first view');
-  await page.locator('#topicShowcase .topic-filter-summary').click();
+  // Desktop Dictionary workspace: results and filters left, restored topic cards + A-Z right.
+  const workspace=page.locator('.dictionary-workspace');
+  const desktopLayout=await workspace.evaluate(el=>({columns:getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length,left:el.querySelector('.dictionary-results-panel')?.getBoundingClientRect().left||0,right:el.querySelector('.dictionary-side-panels')?.getBoundingClientRect().left||0}));
+  assert.equal(desktopLayout.columns,2,'desktop must use two columns');
+  assert.ok(desktopLayout.left<desktopLayout.right,'word list must be the left column');
+  assert.equal(await page.locator('#dictionarySearch').isVisible(),true,'search must stay above results');
+  for(const id of ['cefrFilter','posFilter','dictionarySourceFilter','resetFilters'])assert.equal(await page.locator('#'+id).isVisible(),true,id+' must remain visible');
+  assert.equal(await page.locator('#topicFilter').evaluate(el=>el.hidden),true,'hidden topic select is retained for existing filter wiring');
+
   const topicShowcase=await page.evaluate(()=>{
     const host=document.querySelector('#topicShowcase'),grid=host?.querySelector('.topic-showcase-grid');
-    const cards=[...(grid?.querySelectorAll('[data-topic]')||[])],refs=cards.map(card=>card.querySelector('svg use')?.getAttribute('href')||''),count=host?.querySelector('.topic-disc-count');
-    return {selectedLabel:host?.querySelector('.topic-showcase-current')?.textContent.trim()||'',cardCount:cards.length,
-      imageCount:host?.querySelectorAll('img').length||0,buttonCount:cards.filter(card=>card.tagName==='BUTTON').length,
+    const cards=[...(grid?.querySelectorAll('[data-topic]')||[])],refs=cards.map(card=>card.querySelector('svg use')?.getAttribute('href')||'');
+    const count=host?.querySelector('.topic-disc-count');
+    return {heading:host?.querySelector('.topic-showcase-heading h2')?.textContent.trim()||'',
+      description:host?.querySelector('.topic-showcase-heading>p:last-child')?.textContent.trim()||'',
+      cardCount:cards.length,imageCount:host?.querySelectorAll('img').length||0,
+      buttonCount:cards.filter(card=>card.tagName==='BUTTON').length,
       pressedStateCount:cards.filter(card=>card.getAttribute('aria-pressed')===String(card.classList.contains('active'))).length,
       validSymbolCount:refs.filter(ref=>ref.startsWith('#icon-topic-')&&!!document.getElementById(ref.slice(1))).length,
-      selectedCount:cards.filter(card=>card.classList.contains('active')).length,countColor:count?getComputedStyle(count).color:'',
-      gridDisplay:grid?getComputedStyle(grid).display:''};
+      selectedCount:cards.filter(card=>card.classList.contains('active')).length,
+      countColor:count?getComputedStyle(count).color:'',gridDisplay:grid?getComputedStyle(grid).display:''};
   });
-  assert.equal(topicShowcase.selectedLabel,'Tất cả từ vựng','topic summary must name the current selection');
-  assert.equal(topicShowcase.cardCount,33,'Topic grid must contain All + all 32 categories');
-  assert.equal(topicShowcase.imageCount,0,'Topic cards must not load legacy image files');
-  assert.equal(topicShowcase.buttonCount,33,'Every topic must remain a native button');
-  assert.equal(topicShowcase.pressedStateCount,33,'Every topic button must keep aria-pressed synchronized');
-  assert.equal(topicShowcase.validSymbolCount,33,'Every topic card must resolve to an inline SVG sprite symbol');
-  assert.equal(topicShowcase.selectedCount,1,'Exactly one topic filter must be selected initially');
+  assert.equal(topicShowcase.heading,'Khám phá theo chủ đề','restore previous full topic showcase');
+  assert.ok(topicShowcase.description.length>0,'topic section retains its description');
+  assert.equal(topicShowcase.cardCount,33,'33 topic cards including All');
+  assert.equal(topicShowcase.imageCount,0,'topic cards continue to use local SVG');
+  assert.equal(topicShowcase.buttonCount,33,'every topic remains a button');
+  assert.equal(topicShowcase.pressedStateCount,33,'aria-pressed matches active state');
+  assert.equal(topicShowcase.validSymbolCount,33,'all topic SVG symbols resolve');
+  assert.equal(topicShowcase.selectedCount,1,'one topic filter is selected');
   assert.notEqual(topicShowcase.countColor,'rgb(255, 255, 255)','topic counts must not use white text');
-  assert.equal(topicShowcase.gridDisplay,'grid','Topic cards must use a responsive grid');
+  assert.equal(topicShowcase.gridDisplay,'grid','topic cards use CSS grid');
 
   const alphabetState=await page.evaluate(()=>{
     const grid=document.querySelector('#alphabetFilter'),tiles=[...(grid?.querySelectorAll('[data-letter]')||[])];
+    const cols=grid?getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length:0;
     return {count:tiles.length,selected:tiles.filter(x=>x.getAttribute('aria-pressed')==='true').length,
       hasAll:tiles.some(x=>x.dataset.letter===''&&x.querySelector('.letter-count')?.textContent.trim()),
-      hasCounts:tiles.every(x=>!!x.querySelector('.letter-count')),display:grid?getComputedStyle(grid).display:''};
+      hasCounts:tiles.every(x=>!!x.querySelector('.letter-count')),columns:cols,rows:Math.ceil(tiles.length/(cols||1)),display:grid?getComputedStyle(grid).display:''};
   });
-  assert.equal(alphabetState.count,27,'A–Z selector must contain All + 26 letters');
-  assert.equal(alphabetState.selected,1,'exactly one A–Z tile must be selected');
-  assert.equal(alphabetState.hasAll,true,'All tile must show the complete vocabulary count');
-  assert.equal(alphabetState.hasCounts,true,'every letter tile must show a count');
-  assert.equal(alphabetState.display,'grid','A–Z selector must use CSS grid');
+  assert.equal(alphabetState.count,27,'A-Z has All + 26 letters');
+  assert.equal(alphabetState.selected,1,'one A-Z cell selected');
+  assert.equal(alphabetState.hasAll,true,'All cell shows count');
+  assert.equal(alphabetState.hasCounts,true,'all letters show count');
+  assert.equal(alphabetState.columns,3,'A-Z grid has three equal columns');
+  assert.equal(alphabetState.rows,9,'27 cells make nine rows');
+  assert.equal(alphabetState.display,'grid','A-Z uses CSS grid');
 
-  for(const item of [[1366,4,13],[1024,3,9],[768,2,7],[390,2,6],[360,1,5],[320,1,5]]){
-    const width=item[0],expectedTopics=item[1],expectedLetters=item[2];
+  for(const item of [[1366,2,1],[1280,2,1],[1024,1,2],[768,1,2],[390,1,2],[360,1,1],[320,1,1]]){
+    const width=item[0],expectedWorkspace=item[1],expectedTopics=item[2];
     await page.setViewportSize({width,height:900});
     const layout=await page.evaluate(()=>{
-      const topics=document.querySelector('.topic-showcase-grid'),letters=document.querySelector('#alphabetFilter');
+      const root=document.querySelector('.dictionary-workspace'),topics=document.querySelector('.topic-showcase-grid'),letters=document.querySelector('#alphabetFilter');
       const cols=el=>el?getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length:0;
-      return {topicColumns:cols(topics),letterColumns:cols(letters),
-        topicOverflow:topics?topics.scrollWidth>topics.clientWidth+1:true,
-        letterOverflow:letters?letters.scrollWidth>letters.clientWidth+1:true};
+      return {workspace:cols(root),topics:cols(topics),letters:cols(letters),
+        overflow:root?root.scrollWidth>root.clientWidth+1:true,
+        pageOverflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1};
     });
-    assert.equal(layout.topicColumns,expectedTopics,width+'px: unexpected topic grid columns');
-    assert.equal(layout.letterColumns,expectedLetters,width+'px: unexpected A–Z grid columns');
-    assert.equal(layout.topicOverflow,false,width+'px: topic grid must not overflow');
-    assert.equal(layout.letterOverflow,false,width+'px: A–Z grid must not overflow');
-    await page.waitForFunction(w=>{
-      const compact=window.matchMedia('(max-width:640px)').matches,rows=document.querySelectorAll('#wordTableBody > tr').length,cards=document.querySelectorAll('#wordCardList > .word-card').length;
-      return w<=640?(compact&&rows===0&&cards>0):(!compact&&rows>0&&cards===0);
-    },width);
+    assert.equal(layout.workspace,expectedWorkspace,width+'px workspace columns');
+    assert.equal(layout.topics,expectedTopics,width+'px topic columns');
+    assert.equal(layout.letters,3,width+'px A-Z columns');
+    assert.equal(layout.overflow,false,width+'px workspace no horizontal overflow');
+    assert.equal(layout.pageOverflow,false,width+'px page no horizontal overflow');
+    await page.waitForFunction(w=>{const compact=window.matchMedia('(max-width:640px)').matches,rows=document.querySelectorAll('#wordTableBody > tr').length,cards=document.querySelectorAll('#wordCardList > .word-card').length;return w<=640?(compact&&rows===0&&cards>0):(!compact&&rows>0&&cards===0);},width);
   }
+
   await page.setViewportSize({width:1366,height:900});
-  await page.waitForFunction(()=>document.querySelector('#wordTableBody')?.children.length>0&&document.querySelector('#wordCardList')?.children.length===0);
-  const allWordsCount=await page.locator('#resultCount').textContent();
+  await page.waitForFunction(()=>document.querySelector('#wordTableBody')?.children.length>0);
+  const allCount=await page.locator('#resultCount').textContent();
   await page.locator('#topicShowcase [data-topic="BUSINESS"]').click();
   await page.waitForFunction(()=>document.querySelector('#topicFilter')?.value==='BUSINESS');
-  assert.equal(await page.locator('#topicShowcase [data-topic="BUSINESS"]').getAttribute('aria-pressed'),'true','Selecting a topic must set its pressed state');
-  assert.equal(await topicDisclosure.evaluate(el=>el.open),false,'selecting a topic must close the expanded topic picker');
-  assert.match(await page.locator('.topic-showcase-current').textContent(),/Kinh doanh/i,'topic summary must update to the selected category');
-  const businessWordsCount=Number((await page.locator('#resultCount').textContent()).replace(/[^0-9]/g,''));
-  assert.ok(businessWordsCount>0,'Selecting BUSINESS must render matching vocabulary');
-  const businessTopicCount=Number((await page.locator('#topicShowcase [data-topic="BUSINESS"] .topic-disc-count').textContent()).replace(/[^0-9]/g,''));
-  assert.equal(businessWordsCount,businessTopicCount,'indexed BUSINESS card count must match the filtered result count');
-  await page.locator('#topicShowcase .topic-filter-summary').click();
+  assert.equal(await page.locator('#topicShowcase [data-topic="BUSINESS"]').getAttribute('aria-pressed'),'true','topic selected state syncs');
+  const businessCount=Number((await page.locator('#resultCount').textContent()).replace(/[^0-9]/g,''));
+  const topicCount=Number((await page.locator('#topicShowcase [data-topic="BUSINESS"] .topic-disc-count').textContent()).replace(/[^0-9]/g,''));
+  assert.ok(businessCount>0,'BUSINESS returns matching words');
+  assert.equal(businessCount,topicCount,'indexed topic count equals filtered results');
   await page.locator('#topicShowcase [data-topic=""]').click();
   await page.waitForFunction(()=>document.querySelector('#topicFilter')?.value==='');
-  assert.equal(await page.locator('#topicShowcase [data-topic=""]').getAttribute('aria-pressed'),'true','All card must restore the unfiltered view');
-  assert.equal(await page.locator('#resultCount').textContent(),allWordsCount,'returning to All must restore the original result count');
+  assert.equal(await page.locator('#resultCount').textContent(),allCount,'All topic restores all rows');
 
-  const advancedFilters=page.locator('.dictionary-advanced-filters');
-  assert.equal(await advancedFilters.evaluate(el=>el.open),false,'advanced dictionary filters must be collapsed by default');
-  await advancedFilters.locator('summary').click();
-  assert.equal(await page.locator('#cefrFilter').isVisible(),true,'CEFR filter must remain available when expanded');
+  const row=page.locator('#wordTableBody tr[data-word-row]').first();
+  assert.ok(await row.count()>0,'desktop word rows are detail targets');
+  await row.locator('td').nth(1).click();
+  await page.waitForFunction(()=>document.querySelector('#modalLayer')&&!document.querySelector('#modalLayer').hidden);
+  await page.locator('#closeModal').click();
+  await page.waitForFunction(()=>document.querySelector('#modalLayer').hidden);
 
+  await page.setViewportSize({width:390,height:844});
+  await page.waitForFunction(()=>document.querySelector('#wordCardList .dictionary-word-card'));
+  await page.locator('#wordCardList .dictionary-word-card .word-meaning').first().click();
+  await page.waitForFunction(()=>document.querySelector('#modalLayer')&&!document.querySelector('#modalLayer').hidden);
+  await page.locator('#closeModal').click();
+  await page.waitForFunction(()=>document.querySelector('#modalLayer').hidden);
+  await page.setViewportSize({width:1366,height:900});
+  await page.waitForFunction(()=>document.querySelector('#wordTableBody tr[data-word-row]'));
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="data"]')?.click());
   await page.waitForFunction(()=>document.querySelector('#page-data.page.active'));
   assert.equal(await page.locator('.data-info-disclosure').evaluate(el=>el.open),false,'data protection notes must be collapsed by default');

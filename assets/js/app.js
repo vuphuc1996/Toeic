@@ -844,49 +844,25 @@ function rebuildTopicWordIndex(){
 }
 function renderTopicShowcase(){
  const host=$('#topicShowcase');if(!host)return;
- const wasOpen=host.querySelector('details')?.open||false;
+ const cards=[{id:'',label:'Tất cả từ vựng',description:'Hiển thị toàn bộ thư viện từ vựng.',icon:'all',count:(state.words||[]).length},...state.categories.map(category=>({id:category.id,label:category.label,description:category.description||'Khám phá từ vựng theo ngữ cảnh.',icon:TOPIC_ICON_BY_ID[category.id]||'office',count:state.topicWordIndex.get(category.id)?.length||0}))];
  const selectedTopic=$('#topicFilter')?.value||'';
- const cards=[{id:'',label:'Tất cả từ vựng',icon:'all',count:(state.words||[]).length},...state.categories.map(category=>({id:category.id,label:category.label,icon:TOPIC_ICON_BY_ID[category.id]||'office',count:state.topicWordIndex.get(category.id)?.length||0}))];
- const selected=cards.find(topic=>topic.id===selectedTopic)||cards[0];
  const cardMarkup=cards.map(topic=>{
-  const active=topic.id===selectedTopic,count=topic.count.toLocaleString('vi-VN');
-  return '<button type="button" class="topic-disc'+(active?' active':'')+'" data-topic="'+escapeHtml(topic.id)+'" aria-label="Chọn '+escapeHtml(topic.label)+', '+count+' từ" aria-pressed="'+String(active)+'">'+
+  const active=topic.id===selectedTopic;
+  return '<button type="button" class="topic-disc'+(active?' active':'')+'" data-topic="'+escapeHtml(topic.id)+'" aria-pressed="'+String(active)+'">'+
    '<span class="topic-disc-icon">'+icon('topic-'+topic.icon)+'</span>'+
-   '<span class="topic-disc-copy"><strong>'+escapeHtml(topic.label)+'</strong><span class="topic-disc-count">'+count+' từ</span></span>'+
-   '<span class="topic-disc-indicator" aria-hidden="true">'+icon('arrow-right')+'</span></button>';
+   '<span class="topic-disc-copy"><strong>'+escapeHtml(topic.label)+'</strong><small>'+escapeHtml(topic.description)+'</small><span class="topic-disc-count">'+topic.count.toLocaleString('vi-VN')+' từ</span></span>'+
+   '<span class="topic-disc-indicator" aria-hidden="true">'+icon('arrow-right')+'</span>'+
+  '</button>';
  }).join('');
- host.innerHTML='<details class="topic-filter-disclosure"'+(wasOpen?' open':'')+'>'+
-  '<summary class="topic-filter-summary"><span class="topic-filter-summary-copy"><span class="eyebrow">CHỦ ĐỀ</span><strong class="topic-showcase-current">'+escapeHtml(selected.label)+'</strong></span>'+
-  '<span class="topic-showcase-total">'+state.categories.length.toLocaleString('vi-VN')+' chủ đề</span><span class="topic-filter-chevron" aria-hidden="true">⌄</span></summary>'+
-  '<div class="topic-showcase-grid">'+cardMarkup+'</div></details>';
+ host.innerHTML='<header class="topic-showcase-header"><div class="topic-showcase-heading"><p class="eyebrow">KHO TỪ VỰNG</p><h2>Khám phá theo chủ đề</h2><p>Chọn một ngữ cảnh để lọc và học từ vựng liên quan.</p></div><span class="topic-showcase-total">'+state.categories.length.toLocaleString('vi-VN')+' chủ đề</span></header><div class="topic-showcase-grid">'+cardMarkup+'</div>';
 }
 function syncTopicShowcaseSelection(topicId=$('#topicFilter')?.value||''){
  const host=$('#topicShowcase');if(!host)return;
- const selected=state.categories.find(category=>category.id===topicId);
- const current=host.querySelector('.topic-showcase-current');
- if(current)current.textContent=selected?.label||'Tất cả từ vựng';
  host.querySelectorAll('[data-topic]').forEach(button=>{
-  const active=button.dataset.topic===topicId;
-  button.classList.toggle('active',active);
-  button.setAttribute('aria-pressed',String(active));
+  const selected=button.dataset.topic===topicId;
+  button.classList.toggle('active',selected);
+  button.setAttribute('aria-pressed',String(selected));
  });
-}
-function renderDictionaryAlphabet(){
- const host=$('#alphabetFilter');if(!host)return;
- const counts=new Map(ALPHABET.map(letter=>[letter,0]));
- for(const word of state.words||[]){
-  const first=String(word.word||'').trim().charAt(0).toUpperCase();
-  if(counts.has(first))counts.set(first,counts.get(first)+1);
- }
- const allCount=(state.words||[]).length;
- const buttons=[{letter:'',label:'ALL',count:allCount,all:true},...ALPHABET.map(letter=>({letter,label:letter,count:counts.get(letter)||0}))];
- host.innerHTML=buttons.map(item=>{
-  const selected=(state.activeLetter||'')===item.letter;
-  const label=item.all?'Tất cả từ vựng':'Lọc từ bắt đầu bằng '+item.letter;
-  return '<button type="button" class="letter-tile'+(item.all?' letter-tile-all':'')+(selected?' selected':'')+'" data-letter="'+item.letter+'" aria-label="'+label+', '+item.count.toLocaleString('vi-VN')+' từ" aria-pressed="'+String(selected)+'"'+(!item.all&&item.count===0?' disabled':'')+'>'+
-   '<span class="letter-mark">'+item.label+'</span><span class="letter-count">'+item.count.toLocaleString('vi-VN')+'</span></button>';
- }).join('');
- host.dataset.ready='true';
 }
 function populateFilters(){
   const options=state.categories.map(c=>`<option value="${escapeHtml(c.id)}">${escapeHtml(c.label)}</option>`).join('');
@@ -1019,10 +995,10 @@ function renderDictionary(){
   const compactLayout=window.matchMedia('(max-width:640px)').matches;
   if(compactLayout){
     $('#wordTableBody').replaceChildren();
-    $('#wordCardList').innerHTML=list.map(w=>{const s=getPrimarySense(w);return `<article class="word-card"><div class="word-card-head"><div><button class="word-name" data-detail="${escapeHtml(w.id)}">${escapeHtml(displayWord(w.word))}</button><span class="word-ipa">${escapeHtml(w.phonetic?.us||'')}</span>${sourceBadgeMarkup(w.id)}${w.cefr_level?`<span class="cefr-badge cefr-${escapeHtml(w.cefr_level.toLowerCase())}">${escapeHtml(w.cefr_level)}</span>`:''}</div>${posMarkup(w)}</div><div class="word-meaning">${escapeHtml(s.meaning_vi||'—')}</div>${topicsMarkup(w.topics)}</article>`}).join('');
+    $('#wordCardList').innerHTML=list.map(w=>{const s=getPrimarySense(w);return `<article class="word-card dictionary-word-card" data-word-row="${escapeHtml(w.id)}" tabindex="0" aria-label="Mở chi tiết ${escapeHtml(displayWord(w.word))}"><div class="word-card-head"><div><button class="word-name" data-detail="${escapeHtml(w.id)}">${escapeHtml(displayWord(w.word))}</button><span class="word-ipa">${escapeHtml(w.phonetic?.us||'')}</span>${sourceBadgeMarkup(w.id)}${w.cefr_level?`<span class="cefr-badge cefr-${escapeHtml(w.cefr_level.toLowerCase())}">${escapeHtml(w.cefr_level)}</span>`:''}</div>${posMarkup(w)}</div><div class="word-meaning">${escapeHtml(s.meaning_vi||'—')}</div>${topicsMarkup(w.topics)}</article>`}).join('');
   }else{
     $('#wordCardList').replaceChildren();
-    $('#wordTableBody').innerHTML=list.map(w=>{const s=getPrimarySense(w);return `<tr><td><button class="word-name" data-detail="${escapeHtml(w.id)}">${escapeHtml(displayWord(w.word))}</button><span class="word-ipa">${escapeHtml(w.phonetic?.us||'')}</span>${sourceBadgeMarkup(w.id)}${w.cefr_level?`<span class="cefr-badge cefr-${escapeHtml(w.cefr_level.toLowerCase())}">${escapeHtml(w.cefr_level)}</span>`:''}</td><td>${posMarkup(w)}</td><td>${escapeHtml(s.meaning_vi||'—')}</td><td>${topicsMarkup(w.topics)}</td><td><button class="row-action" data-detail="${escapeHtml(w.id)}">Chi tiết →</button></td></tr>`}).join('');
+    $('#wordTableBody').innerHTML=list.map(w=>{const s=getPrimarySense(w);return `<tr class="dictionary-word-row" data-word-row="${escapeHtml(w.id)}" tabindex="0" aria-label="Mở chi tiết ${escapeHtml(displayWord(w.word))}"><td><button class="word-name" data-detail="${escapeHtml(w.id)}">${escapeHtml(displayWord(w.word))}</button><span class="word-ipa">${escapeHtml(w.phonetic?.us||'')}</span>${sourceBadgeMarkup(w.id)}${w.cefr_level?`<span class="cefr-badge cefr-${escapeHtml(w.cefr_level.toLowerCase())}">${escapeHtml(w.cefr_level)}</span>`:''}</td><td>${posMarkup(w)}</td><td>${escapeHtml(s.meaning_vi||'—')}</td><td>${topicsMarkup(w.topics)}</td></tr>`}).join('');
   }
   $('#dictionaryEmpty').hidden=list.length>0;
 }
@@ -2580,8 +2556,23 @@ function bindEvents(){
   ['dictionarySearch','topicFilter','posFilter','cefrFilter','dictionarySourceFilter'].forEach(id=>$('#'+id).addEventListener('input',()=>{if(id==='topicFilter')syncTopicShowcaseSelection();renderDictionary();}));
   $('#dictionarySourceFilter').addEventListener('change',renderDictionary);
   $('#resetFilters').addEventListener('click',()=>{state.activeLetter='';$('#dictionarySearch').value='';$('#topicFilter').value='';$('#posFilter').value='';$('#cefrFilter').value='';$('#dictionarySourceFilter').value='all';syncTopicShowcaseSelection();renderDictionary();});
-  $('#wordTableBody').addEventListener('click',e=>{const b=e.target.closest('[data-detail]');if(b)showDetail(b.dataset.detail);});
-  $('#wordCardList').addEventListener('click',e=>{const b=e.target.closest('[data-detail]');if(b)showDetail(b.dataset.detail);});
+  const openDictionaryRow=(event)=>{
+    const explicit=event.target.closest('[data-detail]');
+    const row=event.target.closest('[data-word-row]');
+    const id=explicit?.dataset.detail||(row&&!event.target.closest('a,input,select,textarea,button')?row.dataset.wordRow:'');
+    if(id)showDetail(id);
+  };
+  const activateDictionaryRow=(event)=>{
+    if(event.key!=='Enter'&&event.key!==' ')return;
+    const row=event.target.closest('[data-word-row]');
+    if(!row||event.target!==row)return;
+    event.preventDefault();
+    showDetail(row.dataset.wordRow);
+  };
+  $('#wordTableBody').addEventListener('click',openDictionaryRow);
+  $('#wordCardList').addEventListener('click',openDictionaryRow);
+  $('#wordTableBody').addEventListener('keydown',activateDictionaryRow);
+  $('#wordCardList').addEventListener('keydown',activateDictionaryRow);
   $('#dataTableBody').addEventListener('click',e=>{const detail=e.target.closest('[data-detail]');if(detail){showDetail(detail.dataset.detail);return;}const edit=e.target.closest('[data-edit]'),del=e.target.closest('[data-delete]');if(edit){openEditor(edit.dataset.edit);return;}if(del)deleteWord(del.dataset.delete);});
   $('#dataSearch').addEventListener('input',renderDataTable);
   $('#grammarSearch').addEventListener('input',renderGrammarLibrary); $('#grammarCategoryFilter').addEventListener('change',renderGrammarLibrary); $('#grammarLevelFilter').addEventListener('change',renderGrammarLibrary); $('#grammarPartFilter')?.addEventListener('change',renderGrammarLibrary);
