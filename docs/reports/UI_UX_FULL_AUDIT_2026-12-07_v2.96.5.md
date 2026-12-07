@@ -12,6 +12,25 @@ The product already has a coherent visual direction and an owner-approved design
 
 This audit is a source and test-coverage review. It does not claim physical iPad/iPhone/Android testing. The latest exact-SHA GitHub Actions run at the audit snapshot failed before the browser suite because Markdown files contained trailing whitespace; the Pages build and deployment completed successfully. The whitespace is corrected in the follow-up documentation commit. Browser regression must be rerun on that new commit before source acceptance.
 
+
+## Follow-up refinement — Friendly Study 3.1.0 / cache v59 (2026-12-07)
+
+This follow-up addresses the concrete visual issues found after the full-route review:
+
+- Dictionary topic cards now place each word count beside its title in one compact heading row; the description remains a subordinate line on larger screens and is hidden on phones, where it would compete with the title/count.
+- Data Management uses dedicated shared roles for compact metadata (`--ds-font-meta`, 11.5px) and compact row actions (`--ds-font-action-compact`, 12.5px). “GỐC · CHỈ ĐỌC” is a secondary status, not a section title; “Tạo bản cá nhân” is a quiet light-tint action, not a primary button. Coarse-pointer hit areas remain at least 44px high.
+- The duplicate appended Dictionary mobile overrides have been consolidated into one responsive owner. Tablet and phone continue to use two topic columns down to 320px; desktop retains its roomier topic grid.
+- JS viewport state now reads the same portrait media query that CSS uses, avoiding divergent orientation definitions.
+- Browser regression now checks the topic title/count DOM relationship, font tokens, source badges, personal-copy action styles on desktop and phone, and orientation state.
+
+### Whole-system assessment and remaining migration
+
+The application should continue to use the existing Friendly Study visual language rather than adding a second independent theme: one local font family, the navy/blue base, semantic skill tints, shared card/panel radii, shared controls, and consistent focus/reduced-motion behavior. Learner-facing content should keep the readable 16px body / 14px supporting / 13px label hierarchy; smaller 11.5–12.5px roles are reserved for metadata and compact table actions, not explanations, instructions, answer options or reading passages.
+
+The current CSS still has legacy styling debt. `app.css` is a large legacy module stylesheet, `design-system.css` owns the generated tokens and shared components, and `friendly-study.css` owns product/responsive refinements. This follow-up centralizes the styles touched here, but it does not claim every historical fixed font-size or color literal has been migrated. The token-ratchet scanner still excludes `friendly-study.css`; inventory and a reviewed baseline are needed before extending CI enforcement. Continue the remaining audit in safe module batches: first Home/Progress/Foundation shared cards and metrics, then Practice/Mock question-option states, then Flashcard/Grammar/Reading/Listening toolbars and learning cards, then Settings/Data disclosures and destructive actions. Validate each group at 320px, 390px, 768–834px portrait/landscape, 1024px, 1366px and 1920px, including 200% zoom and keyboard/screen-reader checks.
+
+**Release safety:** app/data release remains v2.96.5 and cache generation is v59. No vocabulary/learning data, learner IndexedDB schema/records, question or choice identifiers, answer keys, scoring, Mock eligibility, reserve flags or study flow were changed.
+
 ## 1. Product navigation and user journeys
 
 The current interface has twelve reachable routes:
