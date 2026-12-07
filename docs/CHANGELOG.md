@@ -1,3 +1,9 @@
+## Responsive heading correction — cache generation v53 (2026-12-07)
+
+- Long Reading page summary now wraps naturally instead of being clipped to one line.
+- Service Worker UI cache advanced from `friendly-study-v52` to `friendly-study-v53` to deliver the updated CSS.
+- Application/data release remains `v2.96.5`; no vocabulary, questions, learner data, answer keys or Mock rules changed.
+
 ## UI responsive maintenance — cache generation v52 (2026-12-07)
 
 - Increased the Service Worker UI cache revision from `friendly-study-v51` to `friendly-study-v52` so installed clients request the latest tablet portrait CSS and UI preview generation.

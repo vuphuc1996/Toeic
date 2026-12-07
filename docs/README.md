@@ -3,7 +3,7 @@
 - **Application release:** v2.96.5
 - **Development/QA branch:** `candidate`
 - **Design authority:** Friendly Study 3.0.0, owner-approved
-- **Service Worker UI cache:** `friendly-study-v52`
+- **Service Worker UI cache:** `friendly-study-v53`
 - **Runtime inventory:** 1,573 headwords · 32 topics · 26 A–Z shards · 44 runtime JSON fingerprints
 
 This folder indexes the current GitHub Pages PWA documentation. Source validation, Pages deployment, installed-PWA/offline behavior and physical-device/accessibility acceptance are separate gates.

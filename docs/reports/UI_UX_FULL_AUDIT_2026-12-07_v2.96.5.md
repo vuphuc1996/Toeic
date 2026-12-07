@@ -3,7 +3,7 @@
 **Audit source:** `candidate` at `a61dc7447eaff9790610bed46736495a3d7ef643`
 **Application release:** v2.96.5
 **Design authority:** Friendly Study 3.0.0 (`design/design-profile.json`, owner-approved)
-**Service Worker cache:** friendly-study-v52
+**Service Worker cache:** friendly-study-v53
 **Audit date:** 2026-12-07
 
 ## Executive conclusion
@@ -231,7 +231,7 @@ Compared with the previous audited UI snapshot `965ea9df50e2c8cc255a5bfa0d9a9578
 - Changed tablet navigation to use the viewport/orientation-specific rail or bottom navigation.
 - Refined the mobile Mock map, touch targets and regression diagnostics.
 - Updated the design profile, design-system documentation, current README/index, changelog, status and cache record.
-- Preserved release v2.96.5 and advanced the Service Worker UI cache to friendly-study-v52; the UI cleanup did not require a content release bump.
+- Preserved release v2.96.5 and advanced the Service Worker UI cache to friendly-study-v53; the UI cleanup did not require a content release bump.
 
 Files that remain central:
 `index.html`, `assets/js/app.js`, `assets/css/app.css`, `assets/css/design-system.css`, `assets/css/friendly-study.css`, `design/design-profile.json`, `data/`, `sw.js`, `tools/tests/`, `tools/sync-design-profile.py`, `tools/sync-version.py`, `docs/DESIGN_SYSTEM.md` and the current documentation indexes.
@@ -253,8 +253,12 @@ No source, data, learner state, assessment or production acceptance is granted b
 The browser suite at the audit snapshot reached tablet orientation and exposed a race: at 700×900, the sidebar had been hidden but the main area could still retain the 76px landscape offset until JavaScript's resize/orientation listener ran. The correction adds a CSS-only portrait contract at 641–850px with explicit sidebar hiding, zero main offset and bottom navigation visibility. It is independent of the resize handler, so the first layout and live rotation use the same result. Exact-SHA Chromium regression is pending.
 
 ### Tablet portrait cascade reinforcement — 2026-12-07
-The cache-generation bump to `friendly-study-v52` did not change the 700×900 Chromium result: sidebar and bottom navigation were in portrait mode, while the content margin still measured 76px. The portrait and landscape body-orientation selectors now set the main offset explicitly with `!important` so their live orientation state wins over legacy 76px rules. The browser assertion also reports the body orientation attribute, CSS media query state and any inline margin should the issue recur. Exact-SHA verification is pending.
+The cache-generation bump to `friendly-study-v53` did not change the 700×900 Chromium result: sidebar and bottom navigation were in portrait mode, while the content margin still measured 76px. The portrait and landscape body-orientation selectors now set the main offset explicitly with `!important` so their live orientation state wins over legacy 76px rules. The browser assertion also reports the body orientation attribute, CSS media query state and any inline margin should the issue recur. Exact-SHA verification is pending.
 
 
 ### Browser cascade diagnostic — pending exact-SHA verification
 The tablet portrait assertion now captures the matching CSS rules that declare `margin-left`, along with media conditions, priority, computed logical margin and whether the explicit portrait selector matches. This diagnostic is intended to identify the actual cascade winner before changing layout ownership.
+
+
+### Reading heading text-wrap correction — 2026-12-07
+The Chromium run for candidate `4a6cbded` passed the tablet portrait navigation assertion, then failed the Reading heading assertion because `#page-reading .compact-heading .muted` inherited `white-space:nowrap`, `overflow:hidden` and ellipsis. The correction lets this long instructional description wrap inside its min-width-safe heading column. The Service Worker UI cache is now `friendly-study-v53`. Exact-SHA browser regression is pending.

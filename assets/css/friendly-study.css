@@ -1575,3 +1575,14 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
   .main-area{margin-left:0!important;padding-bottom:calc(78px + env(safe-area-inset-bottom));min-width:0}
   .mobile-bottom-nav{display:grid!important}
 }
+
+
+/* Long Reading page summary is essential instructional context: wrap it rather than ellipsize. */
+#page-reading .compact-heading .muted{
+  min-width:0;
+  max-width:100%;
+  overflow:visible;
+  overflow-wrap:anywhere;
+  text-overflow:clip;
+  white-space:normal;
+}

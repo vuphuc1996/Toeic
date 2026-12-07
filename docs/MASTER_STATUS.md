@@ -3,7 +3,7 @@
 - Active development/QA branch: candidate only. Protected main remains 256ca21461e78a7685bed773ddd622a64050e33a.
 - Runtime inventory: 1,573 canonical headwords, 32 topics, 26 A–Z shards and 44 JSON integrity fingerprints. US IPA: 1,443/1,573 populated (91.74%); 130 reviewed blanks remain under strict evidence policy.
 - Design authority: design/design-profile.json, Friendly Study 3.0.0, owner-approved. This JSON profile is the source of truth.
-- Current Service Worker UI cache: friendly-study-v52; app/data release remains v2.96.5.
+- Current Service Worker UI cache: friendly-study-v53; app/data release remains v2.96.5.
 - Responsive navigation: tablet landscape 641–850px uses a 76px icon rail; tablet portrait uses full-width content and the five-item bottom bar. CSS owns geometry; JS exposes live viewport orientation only.
 - Browser regression covers all twelve routes, focus handling, dictionary breakpoints, font scale, mobile Mock and tablet orientation. See docs/reports/UI_UX_FULL_AUDIT_2026-12-07_v2.96.5.md.
 - Exact-SHA Validate/Pages state for this maintenance commit is tracked by GitHub Actions. Physical-device, screen-reader and installed-PWA/offline acceptance remain separate manual gates.
