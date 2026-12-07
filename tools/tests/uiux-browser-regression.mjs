@@ -644,7 +644,7 @@ try {
     if(vp.width<=640){
       assert.equal(mockMetrics.mapAfterQuestions,true,'mobile Mock puts the question map after the questions');
       assert.ok(mockMetrics.mapMaxHeight<=220,'mobile Mock map is internally scrollable and compact');
-      assert.equal(mockMetrics.mapColumns,8,'mobile Mock map uses compact eight-column layout');
+      assert.equal(mockMetrics.mapColumns,5,'mobile Mock map uses five touch-friendly columns');
     }
   }
 

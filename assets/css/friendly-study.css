@@ -1511,7 +1511,7 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 .practice-dashboard-grid .practice-side{height:auto;align-content:start}
 .practice-dashboard-grid .practice-side .weak-panel{height:auto;min-height:0}
 /* Put the mobile Mock question map after the live question area, not before Question 1. */
-@media(max-width:640px){.mock-exam-layout{grid-template-columns:minmax(0,1fr)}.mock-exam-main{grid-column:1;grid-row:1;min-width:0}.mock-question-sidebar{grid-column:1;grid-row:2;position:static!important;top:auto!important;width:100%;max-height:none}.mock-question-map{grid-template-columns:repeat(8,minmax(0,1fr));max-height:220px;overflow:auto}}
+@media(max-width:640px){.mock-exam-layout{grid-template-columns:minmax(0,1fr)}.mock-exam-main{grid-column:1;grid-row:1;min-width:0}.mock-question-sidebar{grid-column:1;grid-row:2;position:static!important;top:auto!important;width:100%;max-height:none}.mock-question-map{grid-template-columns:repeat(5,minmax(0,1fr));max-height:220px;overflow:auto}}
 @media(prefers-reduced-motion:reduce){.inline-disclosure-chevron{transition:none}}
 
 /* Shared typography closure — learner-facing captions use the canonical caption token. */
