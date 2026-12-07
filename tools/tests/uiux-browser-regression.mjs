@@ -262,7 +262,7 @@ try {
     assert.equal(layout.pageOverflow,false,width+'px page has no horizontal overflow');
     assert.ok(layout.headerDeviceDisplay!=='none',width+'px device greeting remains visible');
     if(width>1120)assert.ok(Math.abs(layout.headerSearchWidth-layout.headerDeviceWidth)<=12,width+'px desktop header panels remain balanced');
-    else assert.ok(layout.headerDeviceWidth>layout.headerSearchWidth,width+'px tablet/mobile allocates more width to the device card');
+    else assert.ok(layout.headerDeviceWidth>layout.headerSearchWidth,width+'px tablet/mobile allocates more width to device: search='+layout.headerSearchWidth.toFixed(1)+'px device='+layout.headerDeviceWidth.toFixed(1)+'px display='+layout.headerDeviceDisplay);
     await page.waitForFunction(w=>{const compact=window.matchMedia('(max-width:900px)').matches,rows=document.querySelectorAll('#wordTableBody > tr').length,cards=document.querySelectorAll('#wordCardList > .word-card').length;return w<=900?(compact&&rows===0&&cards>0):(!compact&&rows>0&&cards===0);},width);
   }
 
