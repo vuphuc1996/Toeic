@@ -2,16 +2,16 @@
 
 - Active development/QA branch: candidate only. Protected main remains 256ca21461e78a7685bed773ddd622a64050e33a.
 - Runtime inventory: 1,573 canonical headwords, 32 topics, 26 A–Z shards and 44 JSON integrity fingerprints. US IPA: 1,443/1,573 populated (91.74%); 130 reviewed blanks remain under strict evidence policy.
-- Latest UI refinement: Friendly Study 3.1.0 centralizes topic heading/count rows and Data Management metadata/actions; local overrides now retain geometry while the shared stylesheet owns font, radius, border and quiet surface styles.
-- Duplicate Dictionary mobile overrides were reduced to a single responsive owner; app/data release is unchanged at v2.96.5 and UI cache is v61.
+- Latest UI refinement: Dictionary topic title/count rows and Data Management source/read-only/actions use shared design tokens; local typography drift in the vocabulary/data CSS paths has been removed from the changed components.
+- Duplicate Dictionary mobile overrides were reduced to a single responsive owner; app/data release is unchanged at v2.96.5 and UI cache is v62.
 
 - Design authority: design/design-profile.json, Friendly Study 3.1.0, owner-approved. This JSON profile is the source of truth.
-- Current Service Worker UI cache: friendly-study-v61; app/data release remains v2.96.5.
-- Dictionary topic-card titles use the shared label role; every topic count is aligned beside the title in a compact, scaled metadata chip.
-- Browser regression asserts full-width title/count rows, true 2D non-overlap at 320px, shared metadata/action roles, the light action surface, mobile grid geometry and tablet portrait/landscape navigation offsets.
+- Current Service Worker UI cache: friendly-study-v62; app/data release remains v2.96.5.
+- Dictionary topic-card titles use the shared label role; every topic count is aligned beside the title in a compact, scaled metadata chip. The 1,573-word total no longer collides with the explanatory copy.
+- Browser regression asserts full-width title/count rows, true 2D non-overlap at 320px, shared metadata/action roles, the light action surface, learner-scale reset through Settings, mobile grid geometry and tablet portrait/landscape navigation offsets.
 - Dictionary responsive topic rules now have one owner: two columns through 1120px; compact fixed icon cards and hidden description/decoration on phones.
 - Mobile Dictionary topic grid explicitly overrides legacy cascade: two columns down to 320px, fixed square icons, no decorative trailing indicator.
-- Data Management source/read-only badges and “Tạo bản cá nhân” now use shared scaled metadata/action roles and a quiet light tint; the local stylesheet no longer overrides component typography or surfaces.
+- Data Management source/read-only badges and “Tạo bản cá nhân” now use shared scaled metadata/action roles and a quiet light tint. Dictionary source/CEFR/POS/topic chips also use centrally owned text roles; local feature CSS retains geometry only.
 - Mobile header: hides redundant device/OS greeting and preserves a flexible global search; tablet prioritizes device identity width; desktop remains balanced.
 - Mobile header: hides redundant device/OS greeting, preserves a flexible global search and optional install action; tablet prioritizes device identity width; desktop remains balanced.
 - Responsive navigation: tablet landscape 641–850px uses a 76px icon rail; tablet portrait uses full-width content and the five-item bottom bar. CSS owns geometry; JS reads the same `matchMedia` orientation state as the stylesheet.
