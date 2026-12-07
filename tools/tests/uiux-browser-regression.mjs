@@ -545,7 +545,28 @@ try {
         mainMargin:getComputedStyle(document.querySelector('.main-area')).marginLeft,
         mainInlineStyle:document.querySelector('.main-area')?.getAttribute('style') ?? '',
         sidebarDisplay:getComputedStyle(document.querySelector('.sidebar')).display,
-        phoneMedia:window.matchMedia('(max-width:640px)').matches
+        phoneMedia:window.matchMedia('(max-width:640px)').matches,
+        stylesheetRules:(()=>{
+          const found=[];
+          const walk=(rules,parent)=>{
+            for(const rule of rules){
+              if(rule.cssRules)walk(rule.cssRules,rule.conditionText||parent);
+              if(rule.selectorText&&rule.selectorText.includes('main-area')&&rule.style&&rule.style.marginLeft){
+                found.push({
+                  selector:rule.selectorText,
+                  marginLeft:rule.style.marginLeft,
+                  important:rule.style.getPropertyPriority('margin-left'),
+                  media:parent,
+                  href:rule.parentStyleSheet?.href||''
+                });
+              }
+            }
+          };
+          for(const sheet of document.styleSheets){
+            try{walk(sheet.cssRules,'');}catch{}
+          }
+          return found;
+        })()
       };
     });
     assert.ok(flashLayout.pillLeft>=0&&flashLayout.pillRight<=width+1,width+'px: fixed-session badge must stay within the viewport: '+JSON.stringify(flashLayout));
