@@ -1377,7 +1377,7 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 
 /* Topic cards share a clear icon-left / title-and-count / description hierarchy. */
 #page-dictionary .topic-disc-copy strong { color:var(--ds-color-brand-deep)!important; }
-#page-dictionary .topic-disc-copy small { display:-webkit-box!important; color:var(--ds-color-muted); }
+#page-dictionary .topic-disc-copy small { display:-webkit-box; color:var(--ds-color-muted); }
 #page-dictionary .topic-disc-title { color:var(--ds-color-brand-deep); }
 #page-dictionary .topic-disc-count { color:var(--ds-color-brand)!important; }
 
