@@ -1,9 +1,10 @@
 # Friendly Study — Design System & UI Governance
 
 **Canonical profile:** design/design-profile.json
-**Profile revision:** 3.0.0
+**Profile revision:** 3.1.0
 **Profile state:** owner-approved
 **Current app:** v2.96.5
+**Current Service Worker UI cache:** friendly-study-v59
 
 One visual language is shared by all twelve modules. A module may have a different information architecture, but it must not invent another font family, palette, card shape, button system, shadow or spacing scale.
 
@@ -66,7 +67,9 @@ No module-specific font and no downloaded font are allowed. Scalable values mult
 | Main body / passage | --ds-font-body / --ds-font-passage | 16px × scale | 1.62 |
 | Supporting copy | --ds-font-support | 14px × scale | 1.62 |
 | Labels | --ds-font-label | 13px × scale | 1.45 |
-| Captions / metadata | --ds-font-caption | 13px × scale | 1.45 |
+| Captions / supporting metadata | --ds-font-caption | 13px × scale | 1.45 |
+| Compact metadata badges / topic counts | --ds-font-meta | 11.5px × scale | 1.30 |
+| Compact table row actions | --ds-font-action-compact | 12.5px × scale | 1.25 |
 | Inputs | --ds-font-control | 16px × scale | 1.45 |
 | Buttons | --ds-font-button | 15.5px × scale | 1.30 |
 | Navigation caption | --ds-font-nav-caption | 13px | 1.20 |
