@@ -2605,26 +2605,25 @@ function flashPickBatch(topic='ALL',size=FLASH_SESSION_SIZE,exclude=[]){
  }
  return picked;
 }
-function startFlashSession(topic='ALL',includeIds=[],excludeIds=[]){
+function startFlashSession(topic='ALL',includeIds=[],excludeIds=[],options={}){
+ const reviewOnly=options===true||options?.reviewOnly===true;
  const requestedIds=[...new Set((Array.isArray(includeIds)?includeIds:[]).map(String))].slice(0,FLASH_SESSION_SIZE);
  const selected=requestedIds.map(flashRecord).filter(Boolean);
  const reviewIds=selected.map(word=>word.id);
- const blocked=new Set([
-  ...reviewIds,
-  ...(Array.isArray(excludeIds)?excludeIds.map(String):[])
- ]);
- if(selected.length<FLASH_SESSION_SIZE){
+ const blocked=new Set([...reviewIds,...(Array.isArray(excludeIds)?excludeIds.map(String):[])]);
+ if(selected.length<FLASH_SESSION_SIZE&&!reviewOnly){
   selected.push(...flashPickBatch(topic,FLASH_SESSION_SIZE-selected.length,[...blocked]));
  }
- if(selected.length!==FLASH_SESSION_SIZE){
-  toast('Chủ đề và thư viện hiện tại chưa đủ 10 từ cho một phiên học.','error');
+ const sessionSize=reviewOnly?selected.length:FLASH_SESSION_SIZE;
+ if(!sessionSize||selected.length!==sessionSize){
+  toast(reviewOnly?'Không tìm thấy từ cần ôn.':'Chủ đề và thư viện hiện tại chưa đủ 10 từ cho một phiên học.','error');
   return;
  }
  const topicIds=new Set(flashTopicCandidates(topic).map(word=>word.id));
  const reviewSet=new Set(reviewIds);
  const supplementedCount=selected.filter(word=>!topicIds.has(word.id)&&!reviewSet.has(word.id)).length;
  state.flashSession={
-  topic,size:FLASH_SESSION_SIZE,words:selected.slice(0,FLASH_SESSION_SIZE),
+  topic,size:sessionSize,isTargetedReview:reviewOnly,words:selected.slice(0,sessionSize),
   index:0,flipped:false,reviewIds,supplementedCount,
   learningFinished:false,isFinishingLearning:false
  };
@@ -2632,13 +2631,13 @@ function startFlashSession(topic='ALL',includeIds=[],excludeIds=[]){
  $('#flashResult').hidden=true;
  $('#flashSession').hidden=false;
  const topicLabel=FLASH_TOPIC_META[topic]?.label||FLASH_TOPIC_GROUPS.find(item=>item.id===topic)?.label||'Học tổng hợp';
- $('#flashSessionTitle').textContent=`${topicLabel} · ${FLASH_SESSION_SIZE} từ`;
- $('#flashSessionEyebrow').textContent=reviewIds.length?'REVIEW · ÔN TỪ CHƯA NHỚ':'VOCABULARY QUEST';
+ $('#flashSessionTitle').textContent=reviewOnly?`${topicLabel} · Ôn ${sessionSize} từ`:`${topicLabel} · ${FLASH_SESSION_SIZE} từ`;
+ $('#flashSessionEyebrow').textContent=reviewOnly?`REVIEW · ÔN ${sessionSize} TỪ SAI`:reviewIds.length?'REVIEW · ÔN TỪ CHƯA NHỚ':'VOCABULARY QUEST';
  renderFlashCard();
  openLearningFocus({
-  kind:'flashcards',title:topicLabel,
-  subtitle:'Mỗi phiên gồm đúng 10 từ. Lật thẻ để xem nghĩa, ví dụ và cách dùng.',
-  eyebrow:'FLASHCARD · PHIÊN 10 TỪ',
+  kind:'flashcards',title:reviewOnly?`${topicLabel} · Ôn tập`:topicLabel,
+  subtitle:reviewOnly?`Chỉ ôn lại ${sessionSize} từ bạn vừa trả lời sai. Nếu vẫn sai, các từ này tiếp tục nằm trong hàng đợi ôn.`:'Mỗi phiên học mới gồm đúng 10 từ. Lật thẻ để xem nghĩa, ví dụ và cách dùng.',
+  eyebrow:reviewOnly?`FLASHCARD · ÔN LẠI ${sessionSize} TỪ`:'FLASHCARD · PHIÊN 10 TỪ',
   elements:['#flashSession','#flashQuiz','#flashResult']
  });
 }
@@ -2652,7 +2651,7 @@ async function advanceFlashCard(){
  }
  ss.index++;
  ss.flipped=false;
- if(ss.index>=FLASH_SESSION_SIZE)await finishFlashLearning();
+ if(ss.index>=ss.words.length)await finishFlashLearning();
  else renderFlashCard();
 }
 function flashShuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}function renderFlashCard(){
@@ -2661,17 +2660,17 @@ function flashShuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Ma
  const imagePath=typeof w.image==='string'&&w.image.startsWith('./assets/vocabulary/')&&!w.image.includes('..')&&/\.(webp|avif|jpe?g|png)$/i.test(w.image)&&w.imageAlt&&w.imageStatus==='approved'?w.image:'';
  const imageMarkup=imagePath?`<div class="flashcard-art"><img loading="lazy" decoding="async" src="${escapeHtml(imagePath)}" alt="${escapeHtml(w.imageAlt)}"></div>`:'';
  const additionalSensesMarkup=renderAdditionalFlashSenses(w,posDisplayLabel);
- $('#flashProgressText').textContent=`${ss.index+1} / ${FLASH_SESSION_SIZE}`;$('#flashProgressBar').style.width=`${(ss.index+1)/FLASH_SESSION_SIZE*100}%`;
+ const sessionSize=ss.words.length;$('#flashProgressText').textContent=`${ss.index+1} / ${sessionSize}`;$('#flashProgressBar').style.width=`${(ss.index+1)/sessionSize*100}%`;
  const detailsMarkup=ss.flipped?`<section class="flashcard-details-panel" aria-live="polite"><div class="flashcard-detail-heading"><span class="flash-kicker">MEANING & USAGE</span><span class="flash-detail-status">Mặt sau · ${ss.index+1}/${ss.words.length}</span></div><h3>${escapeHtml(sense.meaning_vi||'Chưa có nghĩa')}</h3><p class="flash-definition">${escapeHtml(sense.definition_en||'')}</p>${additionalSensesMarkup}<div class="flash-example"><small>IN CONTEXT</small><p>${escapeHtml(example.en||'Chưa có ví dụ.')}</p><span>${escapeHtml(example.vi||'')}</span></div>${(w.collocations||[]).length?`<div class="flash-detail-section"><small>Cụm từ thường đi cùng</small><div class="flash-collocations">${w.collocations.slice(0,4).map(x=>`<span>${escapeHtml(x)}</span>`).join('')}</div></div>`:''}<div class="flash-related-grid"><div><small>ĐỒNG NGHĨA</small><p>${(sense.synonyms||[]).slice(0,3).map(escapeHtml).join(' · ')||'Đang cập nhật'}</p></div><div><small>TRÁI NGHĨA</small><p>${(sense.antonyms||[]).slice(0,3).map(escapeHtml).join(' · ')||'Đang cập nhật'}</p></div></div>${w.verb_forms?`<div class="flash-verb-forms"><span>V1 <b>${escapeHtml(w.verb_forms.v1||w.word)}</b></span><span>V2 <b>${escapeHtml(w.verb_forms.v2||'—')}</b></span><span>V3 <b>${escapeHtml(w.verb_forms.v3||'—')}</b></span><span>V-ing <b>${escapeHtml(w.verb_forms.ving||'—')}</b></span></div>`:''}</section>`:'';
  $('#flashcardStage').innerHTML=`<article class="flashcard-stack ${imageMarkup?'has-approved-art':''} ${ss.flipped?'is-revealed':''}"><section class="flashcard-front-panel" data-flash-card tabindex="0" role="button" aria-label="${ss.flipped?'Chuyển sang từ tiếp theo':'Lật thẻ để xem nghĩa'}"><div class="flashcard-front-meta"><span class="flash-topic-pill">${escapeHtml(meta.label||topic)}</span><span class="flash-card-count">${ss.index+1}/${ss.words.length}</span></div><div class="flashcard-front-layout">${imageMarkup}<div class="flashcard-front-copy"><span class="flash-kicker">${ss.flipped?'WORD REVIEW':'GUESS THE WORD'}</span><h2><span class="hl-word">${escapeHtml(displayWord(w.word))}</span></h2><p class="flash-ipa">${escapeHtml(w.phonetic?.us||'Chưa có IPA')} · ${escapeHtml(getAllPos(w).join(' / ')||'Vocabulary')}</p><p class="flash-tap-hint">${ss.flipped?'Từ đã được lật · xem phần giải nghĩa bên dưới':'Hãy thử đoán nghĩa và cách dùng trước khi lật thẻ.'}</p></div></div></section>${detailsMarkup}<div class="flashcard-buttons"><button class="secondary-button" data-flash-speak="${escapeHtml(w.word)}">🔊 Nghe phát âm</button><button class="primary-button" data-flash-flip>${ss.flipped?'Từ tiếp theo':'Lật thẻ xem nghĩa'} ${ss.flipped?'→':'↻'}</button></div></article>`;
- const sessionHint=ss.supplementedCount?(`Chủ đề chưa đủ 10 từ · đã bổ sung ${ss.supplementedCount} từ từ thư viện tổng hợp.`):ss.reviewIds.length?'Ưu tiên từ bạn chưa nhớ · phiên vẫn đủ 10 từ.':'10 từ cố định · ưu tiên từ đến hạn, từ yếu và từ mới.';
+ const sessionHint=ss.isTargetedReview?`Đang ôn riêng ${ss.words.length} từ trả lời sai · không thêm từ mới.`:ss.supplementedCount?(`Chủ đề chưa đủ 10 từ · đã bổ sung ${ss.supplementedCount} từ từ thư viện tổng hợp.`):ss.reviewIds.length?'Ưu tiên từ bạn chưa nhớ · phiên vẫn đủ 10 từ.':'10 từ cố định · ưu tiên từ đến hạn, từ yếu và từ mới.';
  $('#flashSessionActions').innerHTML=`<button class="text-button" data-flash-exit>Thoát lượt học</button><span class="muted" role="status">${ss.flipped?'Đọc ví dụ và nghe phát âm trước khi tiếp tục.':sessionHint}</span>`;
 }
 
 async function finishFlashLearning(){
  const ss=state.flashSession;
  if(!ss||ss.learningFinished||ss.isFinishingLearning)return;
- if(ss.words.length!==FLASH_SESSION_SIZE){toast('Phiên học chưa đủ 10 từ. Hãy chọn lại chủ đề.','error');return;}
+ const expectedSize=ss.size||ss.words.length;if(!expectedSize||ss.words.length!==expectedSize||(!ss.isTargetedReview&&expectedSize!==FLASH_SESSION_SIZE)){toast('Số từ trong phiên không hợp lệ. Hãy chọn lại chủ đề.','error');return;}
  ss.isFinishingLearning=true;
  const completedAt=Date.now();
  ss.words.forEach(word=>{
@@ -2736,7 +2735,7 @@ async function confirmFlashQuizResult(){
 
  const good=pending.answers.filter(item=>item.correct);
  const wrong=pending.answers.filter(item=>!item.correct);
- const pct=Math.round(good.length/FLASH_SESSION_SIZE*100);
+ const pct=Math.round(good.length/Math.max(1,pending.answers.length)*100);
  const wrongIds=wrong.map(item=>item.id);
  $('#flashResult').classList.remove('is-all-correct','is-mixed','is-all-wrong');
  $('#flashResult').classList.add(good.length===FLASH_SESSION_SIZE?'is-all-correct':good.length===0?'is-all-wrong':'is-mixed');
@@ -2747,7 +2746,7 @@ async function confirmFlashQuizResult(){
  $('#flashResult').hidden=false;
  setLearningFocusHeader('Hoàn thành lượt học','Xem kết quả và đối chiếu từng câu trước khi chọn lượt tiếp theo.','FLASHCARD · SESSION REVIEW');
 
- const reviewLabel=`Ôn ${wrong.length} từ chưa nhớ + bổ sung đủ 10 từ`;
+ const reviewLabel=`Ôn lại ${wrong.length} từ sai`;
  const reviewRows=pending.answers.map((answer,index)=>{
   const word=ss.quiz.find(item=>item.id===answer.id);
   const correctMeaning=getPrimarySense(word||{}).meaning_vi||'Chưa có nghĩa';
@@ -2758,9 +2757,9 @@ async function confirmFlashQuizResult(){
   :'<button class="primary-button" data-flash-next-batch>Học tiếp 10 từ</button>';
  $('#flashResult').innerHTML=`
   <div class="flash-result-emoji">${pct>=80?'🏆':pct>=60?'✨':'💪'}</div>
-  <span class="flash-kicker">SESSION COMPLETE · 10 WORDS</span>
+  <span class="flash-kicker">SESSION COMPLETE · ${pending.answers.length} WORDS</span>
   <h2>${pct>=80?'Quá tốt! Bạn đang tiến bộ.':pct>=60?'Làm tốt! Hãy củng cố thêm.':'Đừng lo, sai là một phần của việc ghi nhớ.'}</h2>
-  <div class="flash-score"><strong>${good.length}/${FLASH_SESSION_SIZE}</strong><span>${pct}% chính xác · ${wrong.length} câu cần củng cố</span></div>
+  <div class="flash-score"><strong>${good.length}/${pending.answers.length}</strong><span>${pct}% chính xác · ${wrong.length} câu cần củng cố</span></div>
   <div class="flash-result-bar" role="progressbar" aria-label="Độ chính xác phiên học" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><span style="width:${pct}%"></span></div>
   <section class="flash-quiz-review"><h3>Đối chiếu câu trả lời</h3>${reviewRows}</section>
   <p>${wrong.length?`Có ${wrong.length} từ cần ôn lại. Những từ này sẽ được ưu tiên ở lượt tiếp theo.`:'Bạn đã hoàn thành cả 10 từ rất tốt. Lượt tiếp theo sẽ tiếp tục theo lịch ưu tiên.'}</p>
@@ -2937,7 +2936,7 @@ function bindEvents(){
       const wrongIds=[...new Set((ss?.pendingWrongIds||state.flashQuizAnswers.filter(item=>!item.correct).map(item=>item.id)).slice(0,FLASH_SESSION_SIZE))];
       const wrongSet=new Set(wrongIds);
       const previousCorrectIds=(ss?.words||[]).filter(word=>!wrongSet.has(word.id)).map(word=>word.id);
-      startFlashSession(topic,wrongIds,previousCorrectIds);
+      startFlashSession(topic,wrongIds,previousCorrectIds,{reviewOnly:true});
       return;
     }
     if(e.target.closest('[data-flash-home]'))closeLearningFocus();
