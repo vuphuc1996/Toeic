@@ -1,3 +1,9 @@
+## Responsive header grid consolidation — cache generation v60 (2026-12-07)
+
+- Tablet header columns now have one owner keyed to the live `data-responsive-header-layout="tablet"` state. Older duplicated tablet grid-track declarations were removed; search remains usable and the device context receives the wider track.
+- Browser diagnostics now include the resolved tablet grid template and action-container width so future failures identify the actual CSS layout instead of reporting only equal child widths.
+- Service Worker UI cache advanced to `friendly-study-v60`; app/data release remains `v2.96.5`. Learning data and runtime contracts remain unchanged.
+
 ## Dictionary card count alignment and unified data-action typography — cache generation v59 (2026-12-07)
 
 - Every Dictionary topic card now aligns its word count on the same heading row as its title; the explanatory description stays below on larger screens and is intentionally hidden in compact phone cards to protect readable density.
