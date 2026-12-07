@@ -1993,7 +1993,7 @@ body .source-badge {
 body .row-action:not(.icon-action) {
   font-size:var(--ds-font-action-compact);
   line-height:1.25;
-  font-weight:650;
+  font-weight:600;
 }
 body .row-action-create {
   display:inline-flex;
@@ -2036,7 +2036,7 @@ body #page-dictionary .topic-disc-heading-line > .topic-disc-count {
   background:var(--ds-color-surface-tint);
   color:var(--ds-color-brand);
   font-size:var(--ds-font-meta);
-  font-weight:750;
+  font-weight:700;
   line-height:1.25;
   white-space:nowrap;
 }
