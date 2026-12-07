@@ -2029,7 +2029,7 @@ body .topbar .topbar-actions[data-responsive-header-layout="tablet"] .device-gre
 .flash-topic-copy strong {
   color:var(--ds-color-ink);
   font-size:var(--ds-font-label);
-  line-height:var(--ds-line-label);
+  line-height:1.35;
 }
 .flash-topic-copy small {
   color:var(--ds-color-muted);
