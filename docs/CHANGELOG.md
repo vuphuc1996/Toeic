@@ -1,3 +1,12 @@
+## Dictionary card count alignment and unified data-action typography — cache generation v59 (2026-12-07)
+
+- Every Dictionary topic card now aligns its word count on the same heading row as its title; the explanatory description stays below on larger screens and is intentionally hidden in compact phone cards to protect readable density.
+- Added canonical `--ds-font-meta` (11.5px) and `--ds-font-action-compact` (12.5px) roles to Friendly Study 3.1.0. Topic counts, source/read-only badges and compact row actions consume these shared roles and continue to scale with the learner's text preference.
+- `Tạo bản cá nhân` now uses a quiet light-tint secondary surface; touch devices retain a 44px minimum action height.
+- Consolidated the repeated Dictionary mobile topic-card override blocks into one responsive owner. Tablet/mobile keep two columns down to 320px; feature-specific differences are limited to geometry and icon treatment.
+- Responsive orientation state now comes from the same `matchMedia('(orientation:portrait)')` source as CSS. Browser tests cover title/count layout, compact data typography and viewport orientation.
+- Service Worker UI cache advanced to `friendly-study-v59`; app/data release remains `v2.96.5`. Vocabulary records/IDs, learner IndexedDB schema/data, question/choice IDs, answer keys, scoring, Mock eligibility and learning flows were not changed.
+
 ## Dictionary topic typography correction — cache generation v58 (2026-12-07)
 
 - Reduced per-topic card titles from the general 17–19px `card-title` token to the 13px `label` token at the default scale, retaining learner-controlled font scaling. The section heading and typography in other modules are unchanged.
