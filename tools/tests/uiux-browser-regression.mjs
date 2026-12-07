@@ -623,15 +623,20 @@ try {
   await page.waitForFunction(()=>document.body.dataset.viewportOrientation==='portrait');
   const tabletPortraitNav=await page.evaluate(()=>{
     const sidebar=document.querySelector('.sidebar'),bottom=document.querySelector('.mobile-bottom-nav'),main=document.querySelector('.main-area');
-    const allMarginRules=[];
     const matchedMarginRules=[];
     const sheetInfo=[];
     const inspectRules=(rules,conditions=[])=>{
       for(const rule of rules){
-        if(rule.selectorText&&rule.style&&rule.style.getPropertyValue('margin-left')){
+        if(rule.selectorText&&rule.style){
           let matches=false;try{matches=main.matches(rule.selectorText);}catch{}
-          allMarginRules.push({selector:rule.selectorText,value:rule.style.getPropertyValue('margin-left'),priority:rule.style.getPropertyPriority('margin-left'),conditions,cssText:rule.cssText,matches});
-          if(matches)matchedMarginRules.push({selector:rule.selectorText,value:rule.style.getPropertyValue('margin-left'),priority:rule.style.getPropertyPriority('margin-left'),conditions,cssText:rule.cssText});
+          if(matches){
+            const declarations={};
+            for(const prop of ['margin','margin-left','margin-right','margin-inline','margin-inline-start','margin-inline-end','inset-inline','left','translate']){
+              const value=rule.style.getPropertyValue(prop);
+              if(value)declarations[prop]={value,priority:rule.style.getPropertyPriority(prop)};
+            }
+            if(Object.keys(declarations).length)matchedMarginRules.push({selector:rule.selectorText,declarations,conditions,cssText:rule.cssText});
+          }
         }
         if(rule.cssRules&&rule.cssRules.length){
           const nextConditions=rule.conditionText?[...conditions,rule.conditionText]:conditions;
@@ -652,7 +657,7 @@ try {
       quickItems:bottom?.querySelectorAll('button').length||0,mainMargin:parseFloat(getComputedStyle(main).marginLeft),
       computedMarginInlineStart:getComputedStyle(main).marginInlineStart,
       inlineMargin:main.style.marginLeft,inlinePriority:main.style.getPropertyPriority('margin-left'),
-      stylesheetCount:document.styleSheets.length,sheetInfo,allMarginRules,matchedMarginRules};
+      stylesheetCount:document.styleSheets.length,sheetInfo,matchedMarginRules};
   });
   assert.equal(tabletPortraitNav.orientation,'portrait','700x900 viewport is classified as portrait');
   assert.equal(tabletPortraitNav.sidebarDisplay,'none','tablet portrait uses the touch bottom bar');
