@@ -2120,8 +2120,10 @@ body .topbar .topbar-actions[data-responsive-header-layout="tablet"] .device-gre
     width:100%;
     max-width:100%;
     min-width:0;
-    margin-left:0!important;
+    margin:0!important;
     margin-inline-start:0!important;
     flex:0 0 auto;
+    transition:none!important;
+    animation:none!important;
   }
 }
