@@ -343,11 +343,11 @@ body.install-invite-open{overflow:hidden}
 .reading-vocab-chip:hover{border-color:#b5cbe2;background:#f9fbff}
 .word-origin-note,.personal-editor-note{margin:0 0 13px;padding:10px 12px;border:1px solid #dce9f6;border-radius:9px;background:#f5f9fe;color:#476c90;font-size:10px;line-height:1.6}
 .personal-editor-note p{margin:4px 0 0;color:#73859b}
-.source-badge{display:inline-flex;margin:4px 0 0;padding:3px 6px;border-radius:5px;font-size:var(--ds-font-meta);font-weight:700;letter-spacing:.035em;white-space:nowrap}
+.source-badge{margin:4px 0 0;padding:3px 6px}
 .source-badge.base{background:#edf3f9;color:#69819a}
 .source-badge.personal-add{background:#eaf8f0;color:#218257}
 .source-badge.personal-edit{background:#fff4e8;color:#a56a28}
-.read-only-label{display:inline-block;margin-right:5px;color:#8996a7;font-size:9px}
+.read-only-label{margin-right:5px}
 .advance-indicator{display:flex;align-items:center;gap:10px;min-width:0}
 .advance-indicator>strong{display:grid;place-items:center;width:32px;height:32px;flex:0 0 32px;border-radius:50%;background:#dceafb;color:#1f5a94;font-size:16px;font-variant-numeric:tabular-nums;animation:count-pop .6s ease infinite alternate}
 .advance-indicator>span{display:grid;gap:2px;min-width:0}
