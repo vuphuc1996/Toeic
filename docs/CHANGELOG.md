@@ -1,3 +1,11 @@
+## Dictionary and data badges on shared typography — cache generation v62 (2026-12-07)
+
+- “Tất cả từ vựng” and its total word count sit on one full-width heading row, with the description on the next line. The same title/count alignment is applied consistently across all 33 topic cards, and the title can wrap without overlapping the numeric chip.
+- “GỐC · CHỈ ĐỌC”, source badges and “Tạo bản cá nhân” inherit shared design-system roles rather than module-specific microtype. The create action uses the shared 12.5px compact-action token at 1x and retains learner-controlled 1.125x/1.25x text scaling, with a quiet #EDF4FC secondary surface.
+- Removed legacy typography from app.css source/read-only labels and fixed-size font declarations from dense Dictionary source/CEFR/POS/topic chips. design-system.css owns their semantic text scale; feature CSS retains only layout, wrapping, padding and other card-specific geometry.
+- Regression now resets font scale through the actual learner Settings control before testing baseline Data Management typography. Existing responsive/header tests wait for a completed browser paint before measuring, and 320px topic-count overlap remains covered.
+- Service Worker UI cache advanced to friendly-study-v62; app/data release remains v2.96.5. No vocabulary records/IDs, IndexedDB schema/data, question/choice IDs, answer keys, scoring, Mock eligibility or study flow were modified.
+
 ## Dictionary/data-management component consolidation — cache generation v61 (2026-12-07)
 
 - Vocabulary topic cards now use a full-width title/count heading row with a separate description line. At narrow widths, titles can wrap naturally while counts remain in their own column; regression checks use actual 2D rectangle overlap and verify the heading row stretches across the card text area.
