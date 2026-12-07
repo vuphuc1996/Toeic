@@ -126,6 +126,12 @@
     .route-screen.active{display:block}
     .bottom-nav{display:none}
     .mobile-more{display:none}
+    #moreMenu{position:fixed;right:12px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:60;width:min(360px,calc(100vw - 24px));padding:12px;border:1px solid var(--border);border-radius:20px;background:#fff;box-shadow:var(--shadow-float);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+    #moreMenu[hidden]{display:none!important}
+    #moreMenu button{display:flex;align-items:center;gap:9px;min-width:0;min-height:48px;padding:9px 10px;border:1px solid transparent;border-radius:12px;background:var(--subtle);color:var(--ink);font-size:13px;font-weight:700;text-align:left}
+    #moreMenu button:hover{border-color:var(--border-strong);background:var(--brand-soft);color:var(--brand)}
+    #moreMenu button i{width:18px;height:18px;flex:0 0 18px}
+    @media(min-width:641px){#moreMenu{right:18px;bottom:18px}}
     .spec-note{border-left:4px solid var(--highlight);background:#FFF9DB}
     @media(min-width:1200px){.app-shell{display:flex}.desktop-nav{display:block}.sidebar{position:sticky;top:0;height:100vh;overflow:auto}.app-main{min-width:0;flex:1}.dictionary-layout{display:grid;grid-template-columns:minmax(0,2.08fr) minmax(285px,.92fr);gap:16px}.dictionary-side{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:14px;min-height:650px}.dictionary-results{min-height:650px}.topic-panel{min-height:0;overflow:hidden}.dictionary-topic-list{max-height:520px}.topbar-row{display:grid;grid-template-columns:minmax(220px,1fr) minmax(180px,auto);gap:18px;align-items:center}}
     @media(min-width:851px) and (max-width:1199px){.sidebar{width:84px;flex-basis:84px;padding-inline:10px}.sidebar .brand-label,.sidebar .nav-label,.sidebar .nav-group{display:none}.sidebar .nav-item{justify-content:center;padding:10px}.sidebar .nav-ico{width:22px;height:22px}.app-shell{display:flex}.app-main{min-width:0;flex:1}.dictionary-layout{display:grid;grid-template-columns:1fr;gap:14px}.dictionary-side{display:grid;grid-template-columns:1.1fr .9fr;gap:12px}.dictionary-results{min-height:420px}}
@@ -286,6 +292,16 @@
     </div>
   </div>
 
+  <div id="moreMenu" class="mobile-more" role="menu" aria-label="Các module khác" hidden>
+    <button type="button" data-route="progress" role="menuitem"><i data-lucide="chart-no-axes-combined"></i>Tiến độ học</button>
+    <button type="button" data-route="foundation" role="menuitem"><i data-lucide="route"></i>Lộ trình học</button>
+    <button type="button" data-route="flashcards" role="menuitem"><i data-lucide="layers"></i>Flashcard</button>
+    <button type="button" data-route="grammar" role="menuitem"><i data-lucide="spell-check"></i>Ngữ pháp</button>
+    <button type="button" data-route="reading" role="menuitem"><i data-lucide="file-text"></i>Đọc hiểu</button>
+    <button type="button" data-route="listening" role="menuitem"><i data-lucide="headphones"></i>Nghe</button>
+    <button type="button" data-route="settings" role="menuitem"><i data-lucide="settings-2"></i>Cấu hình</button>
+    <button type="button" data-route="data" role="menuitem"><i data-lucide="database"></i>Quản lý dữ liệu</button>
+  </div>
   <nav class="bottom-nav" aria-label="Điều hướng di động">
     <button data-route="dashboard" class="active"><i data-lucide="home"></i><span>Home</span></button>
     <button data-route="dictionary"><i data-lucide="book-open"></i><span>Từ vựng</span></button>
@@ -315,15 +331,20 @@
     const title=document.querySelector('#pageTitle'),libraryTitle=document.querySelector('#libraryTitle');
     const moduleContent=document.querySelector('#moduleContent');
     function go(route){
+      const moreMenu=document.querySelector('#moreMenu');
       if(route==='more'){
-        const current=desktopNav.find(x=>x.classList.contains('active'))?.dataset.route||'dashboard';
-        route=current==='settings'?'data':'settings';
+        if(moreMenu)moreMenu.hidden=!moreMenu.hidden;
+        return;
       }
-      const page=routes[route]||routes.dashboard;
+      if(moreMenu)moreMenu.hidden=true;
+      if(!routes[route])return;
+      const page=routes[route];
       Object.values(screens).forEach(x=>x.classList.remove('active'));
       screens[page.kind==='dictionary'?'dictionary':page.kind==='dashboard'?'dashboard':'library'].classList.add('active');
       desktopNav.forEach(x=>x.classList.toggle('active',x.dataset.route===route));
-      document.querySelectorAll('.bottom-nav [data-route]').forEach(x=>x.classList.toggle('active',x.dataset.route===route||(x.dataset.route==='more'&&['foundation','flashcards','grammar','reading','listening','settings','data','progress'].includes(route))));
+      const moreRoutes=['foundation','flashcards','grammar','reading','listening','settings','data','progress'];
+      document.querySelectorAll('.bottom-nav [data-route]').forEach(x=>x.classList.toggle('active',x.dataset.route===route||(x.dataset.route==='more'&&moreRoutes.includes(route))));
+      document.querySelectorAll('#moreMenu [data-route]').forEach(x=>x.setAttribute('aria-current',String(x.dataset.route===route)));
       if(page.kind==='library'){
         libraryTitle.textContent=page.title;
         moduleContent.innerHTML=(page.items||[]).map(item=>'<article class="panel p-5"><div class="flex items-center gap-3 mb-3"><span class="topic-icon"><i data-lucide="'+item[2]+'"></i></span><h3>'+item[0]+'</h3></div><p class="support-copy">'+item[1]+'</p><button class="btn btn-secondary mt-4" type="button">Xem khu vực minh họa <i data-lucide="arrow-right" class="w-4 h-4"></i></button></article>').join('');
