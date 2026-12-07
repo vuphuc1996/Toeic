@@ -3,7 +3,7 @@
 **Audit source:** `candidate` at `a61dc7447eaff9790610bed46736495a3d7ef643`
 **Application release:** v2.96.5
 **Design authority:** Friendly Study 3.0.0 (`design/design-profile.json`, owner-approved)
-**Service Worker cache:** friendly-study-v51
+**Service Worker cache:** friendly-study-v52
 **Audit date:** 2026-12-07
 
 ## Executive conclusion
@@ -231,7 +231,7 @@ Compared with the previous audited UI snapshot `965ea9df50e2c8cc255a5bfa0d9a9578
 - Changed tablet navigation to use the viewport/orientation-specific rail or bottom navigation.
 - Refined the mobile Mock map, touch targets and regression diagnostics.
 - Updated the design profile, design-system documentation, current README/index, changelog, status and cache record.
-- Preserved release v2.96.5 and advanced the Service Worker UI cache to friendly-study-v51; the UI cleanup did not require a content release bump.
+- Preserved release v2.96.5 and advanced the Service Worker UI cache to friendly-study-v52; the UI cleanup did not require a content release bump.
 
 Files that remain central:
 `index.html`, `assets/js/app.js`, `assets/css/app.css`, `assets/css/design-system.css`, `assets/css/friendly-study.css`, `design/design-profile.json`, `data/`, `sw.js`, `tools/tests/`, `tools/sync-design-profile.py`, `tools/sync-version.py`, `docs/DESIGN_SYSTEM.md` and the current documentation indexes.

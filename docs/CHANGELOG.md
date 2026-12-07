@@ -1,3 +1,8 @@
+## UI responsive maintenance — cache generation v52 (2026-12-07)
+
+- Increased the Service Worker UI cache revision from `friendly-study-v51` to `friendly-study-v52` so installed clients request the latest tablet portrait CSS and UI preview generation.
+- Application/data release remains `v2.96.5`; canonical vocabulary, questions, learner IndexedDB, answer keys, Mock eligibility and source evidence remain unchanged.
+
 ## v2.96.5 — UI/UX consolidation and documentation accuracy follow-up (2026-12-07)
 
 - Corrected tablet orientation navigation: 641–850px landscape retains the 76px icon rail; portrait uses full-width content and the five-item bottom bar.
