@@ -251,7 +251,7 @@ try {
         friendlyCss:document.querySelector('link[href*="friendly-study.css"]')?.href||'missing',
         headerInlineStyle:document.querySelector('.topbar-actions')?.getAttribute('style')||'none',
         headerActionsDisplay:getComputedStyle(document.querySelector('.topbar-actions')).display,
-        headerGridTrackCount:getComputedStyle(document.querySelector('.topbar-actions')).gridTemplateColumns.trim().split(/\\s+/).length,
+        headerGridTrackCount:getComputedStyle(document.querySelector('.topbar-actions')).gridTemplateColumns.trim().split(' ').length,
         headerSearchFlex:getComputedStyle(search).flex,
         headerDeviceFlex:getComputedStyle(device).flex,
         headerDeviceFlexGrow:getComputedStyle(device).flexGrow,
