@@ -513,7 +513,7 @@ try {
   assert.equal(await page.locator('#flashSessionPlanner').count(),0,'Flashcard must not expose a session-size planner');
   assert.equal(await page.locator('[data-flash-size]').count(),0,'Flashcard must not expose 5/10/15-word selectors');
   assert.equal(await page.locator('.flash-topic-section').count(),1,'Flashcard topic discovery must render once');
-  assert.match(await page.locator('.flash-session-fixed-pill').textContent(),/10\\s*từ\\s*\\/\\s*phiên/i,'the fixed 10-word session contract must be visible');
+  assert.match(await page.locator('.flash-session-fixed-pill').textContent(),/10\s*từ\s*\/\s*phiên/i,'the fixed 10-word session contract must be visible');
   for(const width of [320,390,768,1024,1366]){
     await page.setViewportSize({width,height:900});
     const flashLayout=await page.evaluate(()=>{
