@@ -184,15 +184,33 @@ class VocabularyBatch033Tests(unittest.TestCase):
                     row["id"] for row in self.batch36["words"]
                     if row["word"][0].upper() == letter
                 ]
-                self.assertEqual([row["id"] for row in suffix], expected_suffix + batch34_suffix + batch35_suffix + batch36_suffix)
+                later_suffixes = [
+                    row["id"]
+                    for batch_number in ("037", "038", "039", "040")
+                    for row in read_json(f"data/vocabulary/batch-{batch_number}.json")["words"]
+                    if row["word"][0].upper() == letter
+                ]
+                self.assertEqual(
+                    [row["id"] for row in suffix],
+                    expected_suffix + batch34_suffix + batch35_suffix + batch36_suffix + later_suffixes,
+                )
 
     def test_current_canonical_baseline_matches_all_vocabulary_ids(self):
         canonical_ids = sorted(self.canonical)
-        self.assertEqual(len(canonical_ids), 1491)
-        self.assertEqual(self.baseline["count"], 1491)
-        self.assertEqual(self.baseline["ids"], canonical_ids)
-        self.assertEqual(self.baseline["idSetSha256"],
-                         hashlib.sha256("\n".join(canonical_ids).encode("utf-8")).hexdigest())
+        baseline_ids = set(self.baseline["ids"])
+        release_addition_ids = set(self.manifest["releaseAdditionIds"])
+
+        # Keep the protected historical baseline immutable while recognizing the
+        # four later, explicitly registered append-only candidate batches.
+        self.assertEqual(len(baseline_ids), self.baseline["count"])
+        self.assertEqual(
+            self.baseline["idSetSha256"],
+            hashlib.sha256("\n".join(sorted(baseline_ids)).encode("utf-8")).hexdigest(),
+        )
+        self.assertTrue(release_addition_ids.isdisjoint(baseline_ids))
+        self.assertEqual(set(canonical_ids), baseline_ids | release_addition_ids)
+        self.assertEqual(len(canonical_ids), self.manifest["totalWords"])
+        self.assertEqual(len(release_addition_ids), self.manifest["totalWords"] - self.baseline["count"])
 
     def test_batch_033_test_is_registered_in_candidate_ci(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
