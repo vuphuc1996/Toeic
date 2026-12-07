@@ -1,0 +1,249 @@
+# TOEIC Dictionary — Full UI/UX Audit & Unified Design Specification
+
+**Audit source:** `candidate` at `a61dc7447eaff9790610bed46736495a3d7ef643`
+**Application release:** v2.96.5
+**Design authority:** Friendly Study 3.0.0 (`design/design-profile.json`, owner-approved)
+**Service Worker cache:** friendly-study-v51
+**Audit date:** 2026-12-07
+
+## Executive conclusion
+
+The product already has a coherent visual direction and an owner-approved design source. The remaining issue is not a missing design system: it is **implementation drift between three CSS layers, legacy rules and the latest responsive overrides**. The correct next step is to enforce the existing Friendly Study specification across every route, not introduce a new font, a new palette or module-by-module styling.
+
+This audit is a source and test-coverage review. It does not claim physical iPad/iPhone/Android testing. The latest exact-SHA GitHub Actions run at the audit snapshot failed before the browser suite because Markdown files contained trailing whitespace; the Pages build and deployment completed successfully. The whitespace is corrected in the follow-up documentation commit. Browser regression must be rerun on that new commit before source acceptance.
+
+## 1. Product navigation and user journeys
+
+The current interface has twelve reachable routes:
+
+| Route | Main user task | Review focus |
+|---|---|---|
+| Trang chủ | Get an overview and start the next activity | Clear first action, learning summaries, no duplicate status cards or redundant assistant banners |
+| Tiến độ học | Understand progress and decide what to improve | Personal index first, seven-part progress, objectives and recall queue |
+| Lộ trình học | Choose the appropriate starting level and follow a pathway | Start-level selection, pathway continuity, outcome evidence and readable lesson content |
+| Từ vựng | Search, filter, browse topics/A–Z and open a word detail | Two-panel desktop workspace, compact table/card switch, 32 topic cards, 27 A–Z cells, modal focus and keyboard activation |
+| Ôn tập | Start a question session and review answers | Mode selection, question controls, explanation, retry flow, reminder and weak-word panel |
+| Thi thử TOEIC | Select a test, take Listening/Reading and review results | Timing, answer state, question map, guided flow and score explanation |
+| Flashcard | Choose a topic, study a batch and check recall | 45 topic/group cards, fixed content area, card flip and correct/incorrect feedback |
+| Ngữ pháp | Find and study a grammar lesson | Search, Part/category/level filters, lesson density and examples |
+| Đọc hiểu | Find and complete a Reading task | Passage line length, scale control, question layout and explanation |
+| Nghe | Find an audio task and configure speech | Player controls, transcript, voice/accent/rate and Listening Focus |
+| Cấu hình | Personalize reading, reminders and speech | Font scale, accessible labels, disclosure controls and default settings |
+| Quản lý dữ liệu | Maintain personal vocabulary and protect learner records | Import/export, backup, table filters, destructive actions and IndexedDB safety |
+
+### User journey that should remain coherent
+
+1. Open Trang chủ and see a single primary learning action.
+2. Open Từ vựng; use search and filters without scrolling past unrelated content.
+3. Select a topic or letter; open a word by activating the row/card, then use the existing detail modal.
+4. Start Flashcard or Ôn tập from that word/topic without losing study context.
+5. Open Thi thử TOEIC; answer questions, move via the question map, submit and review.
+6. Open Tiến độ học to understand which skill or Part needs attention.
+7. Use Cấu hình to adjust text scale and speech; use Quản lý dữ liệu to export a backup.
+
+The browser regression source already defines a twelve-route navigation/focus sweep and responsive checks. Its presence is not the same as a passing run; the latest workflow was stopped at Git readiness before Chromium ran.
+
+## 2. Responsive contract
+
+| Viewport / orientation | Navigation model | Layout contract |
+|---|---|---|
+| ≥1200px | Full sidebar | Full desktop workspace; page content is centered and capped |
+| 851–1199px | Compact desktop sidebar | Reflow columns before text is compressed |
+| 641–850px, landscape | 76px icon rail | All twelve destinations remain reachable by vertical scrolling the rail |
+| 641–850px, portrait | Five-item bottom navigation | Content becomes full width; respect safe-area insets |
+| ≤640px | Five-item bottom navigation | Single-column fallback; inner scroll for wide tables |
+| Dictionary >1120px | Two-column workspace | Results/search left, topic and A–Z panels right |
+| Dictionary ≤1120px | Stacked workspace and swipeable filters | Do not leave filters hidden after device rotation |
+| Dictionary >900px | Table rows | Compact desktop results |
+| Dictionary ≤900px | Word cards | Card renderer must switch live after resizing; no blank inactive renderer |
+| Mock ≤640px | Question content first | Question map follows the question area and scrolls internally |
+
+Viewport sizes listed by the current browser suite include 320×700, 375×812, 390×844, 700×320, 700×900, 821×600, 834×900, 834×1194, 844×390, 899×900, 901×900, 1024×900, 1194×834 and 1366×900. These cover common desktop, phone, tablet portrait/landscape and breakpoint-edge cases in Chromium. They do not replace physical Safari, Android WebView, safe-area, keyboard-only or screen-reader acceptance.
+
+## 3. Exact visual specification
+
+The preview file in `docs/previews/friendly-study-unified-design.html` is authored from the following values. Production uses local tokens and inline SVG; the requested Tailwind/Lucide CDN is isolated to the preview and is not added to the offline app shell.
+
+### 3.1 Color palette
+
+| Role | HEX | Use |
+|---|---|---|
+| Canvas | `#F4F6FA` | Main app background |
+| Surface | `#FFFFFF` | Cards, panels, modals |
+| Surface subtle | `#F8FAFD` | Secondary cards and quiet controls |
+| Surface tint | `#EDF4FC` | Soft info areas |
+| Primary text / deep navy | `#14305A` | H1–H3, main text |
+| Supporting text | `#4A5F7A` | Supporting copy |
+| Strong supporting text | `#3A4E68` | Labels and emphasized metadata |
+| Border | `#DCE4EF` | Default border |
+| Strong border | `#BFCCDD` | Hover/selected outline |
+| Brand / primary button | `#1B4F85` | Primary actions, active navigation |
+| Brand soft | `#D6E9FB` | Selected filters and focus-adjacent surfaces |
+| Accent teal | `#16876C` | Secondary positive accent |
+| Success | `#16865C` | Correct state/progress |
+| Success ink / soft | `#0F5C41` / `#CFF1E2` | Correct text/background |
+| Warning | `#A96A19` | Warning indicator |
+| Warning ink / soft | `#6B4E00` / `#FFF0B8` | Vocabulary highlight and warning |
+| Danger | `#C64D4D` | Incorrect/destructive state |
+| Danger ink / soft | `#8F2F1B` / `#FFD9CF` | Incorrect text/background |
+| Highlight | `#FFD84D` | Restrained vocabulary marker |
+| Highlight edge | `#C9A21B` | Pressed highlighter edge |
+| Brand edge | `#0A1A33` | Pressed primary action |
+
+Skill tints are semantic rather than decorative:
+- Vocabulary: `#FFF0B8` background, `#6B4E00` ink, `#FFD84D` bar.
+- Grammar: `#D6E9FB` background, `#1B4F85` ink, `#7DB3E8` bar.
+- Reading: `#FFD9CF` background, `#8F2F1B` ink, `#F28B72` bar.
+- Listening: `#CFF1E2` background, `#0F5C41` ink, `#5CCB9B` bar.
+
+### 3.2 Typography
+
+Font family (local system stack; no downloaded font):
+
+`system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif`
+
+| Level | Token / exact value | Weight | Line height |
+|---|---|---:|---:|
+| Page title H1 | `clamp(26px, 2.1vw, 34px) × --ds-scale` | 800 | 1.30 |
+| Section title H2 | `clamp(20px, calc(19px + .24vw), 23px) × --ds-scale` | 750 | 1.30 |
+| Card title H3 | `clamp(17px, calc(16.5px + .16vw), 19px) × --ds-scale` | 750 | 1.30 |
+| Body / passage | `16px × --ds-scale` | 400 | 1.62 |
+| Supporting | `14px × --ds-scale` | 400 | 1.62 |
+| Labels | `13px × --ds-scale` | 650 | 1.45 |
+| Captions | `13px × --ds-scale` | 500 | 1.45 |
+| Inputs/selects | `16px × --ds-scale` | 400 | 1.45 |
+| Buttons | `15.5px × --ds-scale` | 700 | 1.30 |
+| Navigation caption | `13px` | 650 | 1.20 |
+| Large metrics | `clamp(22px, 3vw, 30px)` | 800 | 1.20 |
+
+Learner text scale choices: 1, 1.125 and 1.25. Body copy should generally stay within 62ch; Reading copy within 68ch. Essential content wraps rather than being truncated.
+
+### 3.3 Spacing, grid and corners
+
+| Element | Specification |
+|---|---|
+| Base spacing scale | 4, 8, 12, 16, 20, 24, 32, 40px |
+| Main content max width | 1440px |
+| Page gutter | `clamp(16px, 2.4vw, 36px)` |
+| Control radius | 14px |
+| Button radius | 16px |
+| Card radius | 20px |
+| Panel radius | 22px |
+| Hero radius | 28px |
+| Pill radius | 999px |
+| Border | 1px |
+| Icon sizes | 24px normal; 26px large |
+| Standard touch target | 48px |
+| Important action target | 56px |
+| Answer option minimum | 52px |
+
+Primary workspace grids use `minmax(0, 1fr)` tracks and content-led reflow. The page must not compress body copy merely to retain a decorative number of columns.
+
+### 3.4 Elevation, buttons and motion
+
+| State | Rule |
+|---|---|
+| Panel shadow | `0 2px 10px rgba(22,48,78,.035)` |
+| Card shadow | `0 4px 16px rgba(22,48,78,.055)` |
+| Floating/modal shadow | `0 16px 44px rgba(22,48,78,.16)` |
+| Primary button | `#1B4F85` fill, white text, 16px radius |
+| Secondary button | White/subtle fill, `#DCE4EF` border, `#14305A` text |
+| Hover | Subtle tint/border shift; interactive card lift ≤2px |
+| Active | `.985` scale or shared pressed shadow |
+| Motion | 140ms fast, 200ms base, 280ms slow |
+| Focus | 3px shared visible outline, offset 2–3px |
+| Reduced motion | Disable nonessential transitions/transform effects |
+
+Correct/incorrect outcomes must combine semantic colour with an icon and readable text. Colour alone is not sufficient.
+
+### 3.5 Icon contract
+
+Production uses the local inline SVG sprite in `index.html` for offline reliability. Its shared vocabulary includes home, trending/progress, target, book-open, brain, clipboard-check, text, file-text, headphones, settings, database, search, add, edit, delete, upload, download, copy, play, close, chevrons, clock, trophy, bookmark, sparkles, device icons and topic-specific SVGs.
+
+The preview uses the requested Lucide icons over a version-pinned CDN. No icon CDN is added to `index.html`, `sw.js` or the production app shell.
+
+## 4. Per-module assessment
+
+| Module | Current direction to preserve | Details to standardize / verify |
+|---|---|---|
+| Trang chủ | CEFR summary, a clear progress/learning entry point, compact device greeting | One visual priority; avoid duplicate metrics and oversized greeting; same card header/metric hierarchy as Progress |
+| Tiến độ học | Personal learning index before seven-part/skill detail, objective progress and recall queue | Standardize metric labels and explanatory text; use success/warning semantics consistently |
+| Lộ trình học | Starting-level selection and guided foundation path | Keep lesson panels, objective tags and question feedback on shared typography, card and answer-choice tokens |
+| Từ vựng | Two-panel desktop design, search/filter first, topic selector and A–Z grid | The 32 topic cards must use distinct title/count/description rows; no overlap with icon; no sub-13px learner copy; preserve modal and vocabulary IDs |
+| Ôn tập | Mode selection, question/answer surface, reminder and weak-word panel | Do not stretch empty panels; keep question controls and result states consistent with Mock |
+| Mock | Exam setup, timer, Listening/Reading navigation, question map and result | Keep question-first mobile order; map remains bounded/scrollable; map targets remain touch-usable |
+| Flashcard | Indexed topic counts and local SVG artwork | Same topic-card and result-state language as Dictionary/Mock; no legacy image downloads |
+| Ngữ pháp | Search plus Part/category/level filters | Same toolbar, filter, card, badge and detail-dialog patterns as Reading |
+| Đọc hiểu | Part 5–7 library and reading passage | Passage is 16/18/20px at the three learner scales; keep line length readable and avoid clipping heading/record count |
+| Nghe | Listening library, player, transcript and TTS | Consolidate all voice controls under the same input/select/disclosure components; no duplicate disclaimer |
+| Cấu hình | Font scale, reminders, auto-next and speech settings | Standard control heights and disclosure chevrons; keep learner-facing settings separate from developer metadata |
+| Quản lý dữ liệu | Backup/import/export and personal vocabulary table | Destructive actions need clear label/state; table remains internally scrollable; source badges are compact but readable |
+
+## 5. Source architecture and CSS drift
+
+Current file metrics (static scan, not computed browser styles):
+
+| File | Size / lines | Direct colour literals | Direct font-size declarations | Fixed font sizes below 12px | Media queries |
+|---|---:|---:|---:|---:|---:|
+| `assets/css/app.css` | 221,223 bytes / 1,607 | 1,447 | 797 | 378 | 122 |
+| `assets/css/design-system.css` | 73,676 bytes / 2,042 | 68 | 134 | 5 | 28 |
+| `assets/css/friendly-study.css` | 101,577 bytes / 1,565 | 32 | 202 | 50 | 71 |
+
+These values are declaration counts from a static regex inventory. They are not unique computed styles: selectors, duplicate declarations, icon sizes, decorative micro-labels and overridden rules can cause multiple hits. The exact effective value must be checked in Chromium after cascade.
+
+### High-priority maintainability findings
+
+1. `design/design-profile.json` is the correct single source for canonical tokens; generated token declarations live in `design-system.css`. Keep this ownership.
+2. Runtime CSS currently has three layers: legacy module styling (`app.css`), shared tokens/components (`design-system.css`) and product/responsive refinements (`friendly-study.css`). Preserve this separation while removing duplicated overrides module by module.
+3. `tools/design-token-rules.json` scans only `app.css` and `design-system.css`; `friendly-study.css` is not covered by the current token ratchet. This is a real governance gap. Inventory it and add it to the ratchet with a reviewed baseline rather than silently accepting every old violation.
+4. The large number of fixed font declarations below 12px means a broad, blind font replacement could break compact layouts. Migrate learner-visible labels, badges, counts and helper text to shared tokens; allow only explicitly documented decorative microtext.
+5. The UI regression source covers the 12-route navigation/focus sweep, dictionary 1121px/900px transitions, topic/A–Z states, short laptop heights, mobile Mock and tablet orientation. The suite must pass on the exact latest SHA before release acceptance.
+
+## 6. Cleanup and file-retention decision
+
+Current repository structure contains 2,010 tracked paths: 1,409 under `docs/`, 1,337 in `docs/reports/`, 144 in versioned data-patch ledgers, 293 under `tools/` and 43 under `assets/`.
+
+| Area | Decision | Reason |
+|---|---|---|
+| `data/` | KEEP | Runtime vocabulary/content, release manifests, identities and integrity hashes |
+| `design/design-profile.json` | KEEP | Owner-approved source of design truth |
+| `assets/icons/`, CSS and JS runtime | KEEP | Production interface and offline app shell |
+| `patches/`, `patches-related-terms/` | KEEP / historical evidence | Reproducible provenance for canonical data changes |
+| `staging/vocabulary/` | KEEP until promotion/rejection is documented | Staged candidate records and their validation evidence |
+| `tools/tests/`, baselines and policies | KEEP | CI protection for IDs, answer keys, PWA, source and UI |
+| `docs/reports/`, `docs/batches/` | ARCHIVE / INDEX, do not blindly delete | Historical review, evidence and release traceability |
+| `docs/MASTER_STATUS.md` | KEEP as current status/history index | Version and maintenance references are consumed by governance checks |
+| `docs/MASTER_DEVELOPMENT_PROMPT.md` | ARCHIVE candidate after reference check | Prompt/history document, not runtime content |
+| `assets/topics/` legacy raster art | ALREADY REMOVED from current tree | Topic art is now local inline SVG; no need to precache raster topic files |
+| Tracked `__pycache__/*.pyc` | ALREADY REMOVED from current tree | Generated local test cache; `.gitignore` now excludes it |
+| `docs/reports/UI_UX_FULL_AUDIT_2026-12-07_v2.96.5.md` | CREATE in this audit | Was referenced by README/docs index but absent from the tree |
+
+Do not delete old patch ledgers or test files simply because the associated release number is old. They may be the only source proving why a canonical record, IPA correction, question identity or answer key changed. The safer cleanup is to move obsolete narrative documents under `docs/archive/`, keep current indexes short, and preserve audit evidence.
+
+## 7. Difference between the earlier snapshot and current HEAD
+
+Compared with the previous audited UI snapshot `965ea9df50e2c8cc255a5bfa0d9a95781e2c18ec`, the latest candidate accumulated 18 commits through `a61dc744`. The main themes are:
+
+- Unified typography and removed obsolete visual artifacts.
+- Removed legacy topic SVG/WEBP raster files; inline SVG is the current topic visual source.
+- Removed tracked Python bytecode and relies on `.gitignore` for generated caches.
+- Reworked search/device-greeting proportions across desktop, tablet portrait and landscape.
+- Changed tablet navigation to use the viewport/orientation-specific rail or bottom navigation.
+- Refined the mobile Mock map, touch targets and regression diagnostics.
+- Updated the design profile, design-system documentation, current README/index, changelog, status and cache record.
+- Preserved release v2.96.5 and advanced the Service Worker UI cache to friendly-study-v51; the UI cleanup did not require a content release bump.
+
+Files that remain central:
+`index.html`, `assets/js/app.js`, `assets/css/app.css`, `assets/css/design-system.css`, `assets/css/friendly-study.css`, `design/design-profile.json`, `data/`, `sw.js`, `tools/tests/`, `tools/sync-design-profile.py`, `tools/sync-version.py`, `docs/DESIGN_SYSTEM.md` and the current documentation indexes.
+
+## 8. Safe implementation sequence
+
+1. Fix repository hygiene and keep the canonical design profile unchanged.
+2. Publish the standalone Tailwind/Lucide preview as a separate design reference.
+3. Run the full UI/UX browser workflow at the latest candidate SHA; fix only reproducible failures.
+4. Extend the design-token audit to `friendly-study.css` with an explicitly reviewed baseline.
+5. Inventory duplicate/unused selectors across all three CSS layers; remove them in small, test-backed groups.
+6. Replace hardcoded fonts/colours/radii in learner-visible elements with profile tokens, preserving justified semantic skill/result colors.
+7. Verify the 14 viewport dimensions in Chromium; then perform manual iOS Safari, Android WebView, keyboard-only, screen-reader and installed-PWA/offline checks.
+
+No source, data, learner state, assessment or production acceptance is granted by this report alone.

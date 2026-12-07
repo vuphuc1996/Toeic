@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14305A">
+  <title>Friendly Study 3.0 — Unified UI Preview</title>
+  <script>
+    tailwind = {
+      config: {
+        theme: {
+          extend: {
+            colors: {
+              canvas: '#F4F6FA', surface: '#FFFFFF', subtle: '#F8FAFD', tint: '#EDF4FC',
+              ink: '#14305A', muted: '#4A5F7A', mutedStrong: '#3A4E68',
+              border: '#DCE4EF', borderStrong: '#BFCCDD', brand: '#1B4F85',
+              brandDeep: '#14305A', brandSoft: '#D6E9FB', accent: '#16876C',
+              success: '#16865C', successInk: '#0F5C41', successSoft: '#CFF1E2',
+              warning: '#A96A19', warningInk: '#6B4E00', warningSoft: '#FFF0B8',
+              danger: '#C64D4D', dangerInk: '#8F2F1B', dangerSoft: '#FFD9CF',
+              highlight: '#FFD84D'
+            },
+            fontFamily: {
+              sans: ['system-ui','-apple-system','BlinkMacSystemFont','Segoe UI','Roboto','Noto Sans','Arial','sans-serif']
+            },
+            boxShadow: {
+              panel: '0 2px 10px rgba(22,48,78,.035)',
+              card: '0 4px 16px rgba(22,48,78,.055)',
+              float: '0 16px 44px rgba(22,48,78,.16)'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root{
+      --canvas:#F4F6FA;--surface:#FFFFFF;--subtle:#F8FAFD;--tint:#EDF4FC;
+      --ink:#14305A;--muted:#4A5F7A;--muted-strong:#3A4E68;
+      --border:#DCE4EF;--border-strong:#BFCCDD;--brand:#1B4F85;--brand-deep:#14305A;
+      --brand-soft:#D6E9FB;--accent:#16876C;--success:#16865C;--success-ink:#0F5C41;
+      --success-soft:#CFF1E2;--warning:#A96A19;--warning-ink:#6B4E00;--warning-soft:#FFF0B8;
+      --danger:#C64D4D;--danger-ink:#8F2F1B;--danger-soft:#FFD9CF;
+      --highlight:#FFD84D;--highlight-edge:#C9A21B;
+      --font-ui:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;
+      --body:calc(16px * var(--scale,1));--support:calc(14px * var(--scale,1));
+      --caption:calc(13px * var(--scale,1));--button:calc(15.5px * var(--scale,1));
+      --h1:calc(clamp(26px,2.1vw,34px) * var(--scale,1));
+      --h2:calc(clamp(20px,calc(19px + .24vw),23px) * var(--scale,1));
+      --h3:calc(clamp(17px,calc(16.5px + .16vw),19px) * var(--scale,1));
+      --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:20px;
+      --space-6:24px;--space-8:32px;--space-10:40px;
+      --radius-control:14px;--radius-button:16px;--radius-card:20px;
+      --radius-panel:22px;--radius-hero:28px;--radius-pill:999px;
+      --shadow-panel:0 2px 10px rgba(22,48,78,.035);
+      --shadow-card:0 4px 16px rgba(22,48,78,.055);
+      --shadow-float:0 16px 44px rgba(22,48,78,.16);
+      --touch:48px;--content-max:1440px;--gutter:clamp(16px,2.4vw,36px);
+      --motion-fast:140ms;--motion-base:200ms;--motion-slow:280ms;
+    }
+    *{box-sizing:border-box}
+    html{background:var(--canvas);scroll-behavior:smooth}
+    body{margin:0;background:var(--canvas);color:var(--ink);font-family:var(--font-ui);font-size:var(--body);line-height:1.62}
+    button,input,select{font:inherit}
+    button{cursor:pointer}
+    .app-shell{min-height:100vh}
+    .sidebar{width:264px;flex:0 0 264px;background:#fff;border-right:1px solid var(--border)}
+    .sidebar-brand{height:76px;border-bottom:1px solid var(--border)}
+    .brand-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:var(--brand);color:#fff}
+    .nav-item{display:flex;align-items:center;gap:12px;width:100%;min-height:46px;padding:9px 12px;border-radius:14px;color:var(--muted);font-size:14px;font-weight:650;text-align:left;transition:background var(--motion-fast),color var(--motion-fast),transform var(--motion-fast)}
+    .nav-item:hover{background:var(--subtle);color:var(--brand);transform:translateX(2px)}
+    .nav-item.active{background:var(--brand-soft);color:var(--brand);font-weight:800}
+    .nav-item .nav-ico{width:20px;height:20px;flex:0 0 20px}
+    .nav-group{padding:18px 10px 6px;color:#7E8FA4;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    .topbar{height:76px;background:#ffffffed;border-bottom:1px solid var(--border);backdrop-filter:blur(14px)}
+    .search-box{height:46px;border:1px solid var(--border);border-radius:14px;background:var(--subtle);display:flex;align-items:center;gap:10px;padding:0 13px}
+    .search-box input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font-size:16px}
+    .device-card{display:flex;align-items:center;gap:10px;min-width:180px;padding:8px 12px;border:1px solid var(--border);border-radius:14px;background:#fff}
+    .device-icon{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--brand-soft);color:var(--brand)}
+    .device-card strong{display:block;font-size:13px;line-height:1.25}
+    .device-card small{display:block;color:var(--muted);font-size:13px;line-height:1.25}
+    .main-wrap{width:100%;max-width:calc(var(--content-max) + 2 * var(--gutter));margin-inline:auto;padding:24px var(--gutter) 48px}
+    h1{margin:0;font-size:var(--h1);font-weight:800;line-height:1.3;letter-spacing:-.025em}
+    h2{margin:0;font-size:var(--h2);font-weight:800;line-height:1.3;letter-spacing:-.018em}
+    h3{margin:0;font-size:var(--h3);font-weight:750;line-height:1.3}
+    .body-copy{font-size:var(--body);line-height:1.62}
+    .support-copy{font-size:var(--support);line-height:1.62;color:var(--muted)}
+    .caption-copy{font-size:var(--caption);line-height:1.45;color:var(--muted)}
+    .eyebrow{margin:0 0 6px;color:var(--brand);font-size:13px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+    .panel{border:1px solid var(--border);border-radius:var(--radius-panel);background:#fff;box-shadow:var(--shadow-panel)}
+    .card{border:1px solid var(--border);border-radius:var(--radius-card);background:#fff;box-shadow:var(--shadow-card)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:10px 16px;border:1px solid transparent;border-radius:var(--radius-button);font-size:var(--button);font-weight:750;line-height:1.3;transition:transform var(--motion-fast),background var(--motion-fast),border-color var(--motion-fast),box-shadow var(--motion-fast)}
+    .btn-primary{background:var(--brand);color:#fff;box-shadow:0 3px 0 var(--brand-deep)}
+    .btn-primary:hover{background:var(--brand-deep);transform:translateY(-1px)}
+    .btn-secondary{background:#fff;border-color:var(--border);color:var(--ink)}
+    .btn-secondary:hover{background:var(--subtle);border-color:var(--border-strong);color:var(--brand)}
+    .btn:active{transform:scale(.985)}
+    .icon-btn{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--border);border-radius:14px;background:#fff;color:var(--muted);transition:background var(--motion-fast),color var(--motion-fast)}
+    .icon-btn:hover{background:var(--brand-soft);color:var(--brand)}
+    :where(button,a,input,select,[tabindex]):focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+    .metric-card{min-height:104px;padding:18px}
+    .metric-value{font-size:clamp(22px,3vw,30px);font-weight:850;line-height:1.2;font-variant-numeric:tabular-nums}
+    .progress-track{height:9px;overflow:hidden;border-radius:999px;background:#EDF1F6}
+    .progress-track span{display:block;height:100%;border-radius:inherit;background:var(--brand)}
+    .skill-tint-vocab{background:#FFF0B8;color:#6B4E00}
+    .skill-tint-grammar{background:#D6E9FB;color:#1B4F85}
+    .skill-tint-reading{background:#FFD9CF;color:#8F2F1B}
+    .skill-tint-listening{background:#CFF1E2;color:#0F5C41}
+    .topic-grid{display:grid;grid-template-columns:1fr;gap:8px;max-height:410px;overflow:auto;padding-right:4px}
+    .topic-card{display:grid;grid-template-columns:38px minmax(0,1fr) 28px;align-items:center;gap:12px;min-height:76px;padding:10px 12px;border:1px solid var(--border);border-radius:16px;background:#fff;text-align:left;transition:border-color var(--motion-fast),background var(--motion-fast),box-shadow var(--motion-fast)}
+    .topic-card:hover{border-color:var(--border-strong);background:var(--subtle);box-shadow:var(--shadow-card)}
+    .topic-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--brand-soft);color:var(--brand)}
+    .topic-title{display:block;font-size:14px;font-weight:800;line-height:1.3}
+    .topic-count{display:inline-flex;margin-top:3px;padding:2px 8px;border:1px solid var(--border);border-radius:999px;background:var(--brand-soft);color:var(--brand);font-size:13px;font-weight:800;line-height:1.25}
+    .topic-desc{display:block;margin-top:2px;color:var(--muted);font-size:13px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .alphabet-grid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:5px}
+    .letter-tile{display:grid;place-items:center;min-width:0;min-height:36px;border:1px solid var(--border);border-radius:10px;background:var(--subtle);color:var(--ink);font-size:13px;font-weight:800}
+    .letter-tile.active{border-color:var(--brand);background:var(--brand-soft);color:var(--brand)}
+    .field{height:46px;width:100%;padding:0 12px;border:1px solid var(--border-strong);border-radius:14px;background:#fff;color:var(--ink);font-size:16px}
+    .result-row{display:grid;grid-template-columns:1.15fr .72fr 1.25fr .88fr;gap:12px;padding:12px;border-bottom:1px solid var(--border);align-items:center}
+    .result-row:hover{background:var(--subtle)}
+    .result-head{color:var(--muted);font-size:13px;font-weight:800;letter-spacing:.03em}
+    .route-screen{display:none}
+    .route-screen.active{display:block}
+    .bottom-nav{display:none}
+    .mobile-more{display:none}
+    .spec-note{border-left:4px solid var(--highlight);background:#FFF9DB}
+    @media(min-width:1200px){.app-shell{display:flex}.desktop-nav{display:block}.sidebar{position:sticky;top:0;height:100vh;overflow:auto}.app-main{min-width:0;flex:1}.dictionary-layout{display:grid;grid-template-columns:minmax(0,2.08fr) minmax(285px,.92fr);gap:16px}.dictionary-side{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:14px;min-height:650px}.dictionary-results{min-height:650px}.topic-panel{min-height:0;overflow:hidden}.dictionary-topic-list{max-height:520px}.topbar-row{display:grid;grid-template-columns:minmax(220px,1fr) minmax(180px,auto);gap:18px;align-items:center}}
+    @media(min-width:851px) and (max-width:1199px){.sidebar{width:84px;flex-basis:84px;padding-inline:10px}.sidebar .brand-label,.sidebar .nav-label,.sidebar .nav-group{display:none}.sidebar .nav-item{justify-content:center;padding:10px}.sidebar .nav-ico{width:22px;height:22px}.app-shell{display:flex}.app-main{min-width:0;flex:1}.dictionary-layout{display:grid;grid-template-columns:1fr;gap:14px}.dictionary-side{display:grid;grid-template-columns:1.1fr .9fr;gap:12px}.dictionary-results{min-height:420px}}
+    @media(min-width:641px) and (max-width:850px) and (orientation:landscape){.sidebar{position:fixed;inset:0 auto 0 0;width:76px;display:block;overflow-y:auto;padding:10px 8px}.sidebar .brand-label,.sidebar .nav-label,.sidebar .nav-group{display:none}.sidebar .nav-item{justify-content:center;padding:9px}.app-shell{display:block}.app-main{margin-left:76px;min-width:0}.bottom-nav{display:none}}
+    @media(min-width:641px) and (max-width:850px) and (orientation:portrait){.sidebar{display:none}.app-shell{display:block}.app-main{min-width:0;margin:0;padding-bottom:88px}.bottom-nav{display:grid;position:fixed;inset:auto 0 0;z-index:40;grid-template-columns:repeat(5,minmax(0,1fr));padding:7px 6px calc(7px + env(safe-area-inset-bottom));border-top:1px solid var(--border);background:#ffffffed;backdrop-filter:blur(16px)}.bottom-nav button{min-width:0;display:grid;justify-items:center;gap:4px;padding:4px 2px;border-radius:12px;color:var(--muted);font-size:13px}.bottom-nav button.active{background:var(--brand-soft);color:var(--brand)}}
+    @media(max-width:640px){.sidebar{display:none}.app-shell{display:block}.app-main{min-width:0;margin:0;padding-bottom:calc(84px + env(safe-area-inset-bottom))}.topbar{height:auto;min-height:58px}.topbar-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(125px,.82fr);gap:10px;padding:10px 12px}.device-card{min-width:0;padding:6px 8px}.device-card .device-icon{width:32px;height:32px}.main-wrap{padding-top:18px}.desktop-nav{display:none}.bottom-nav{display:grid;position:fixed;inset:auto 0 0;z-index:40;grid-template-columns:repeat(5,minmax(0,1fr));padding:6px 5px calc(6px + env(safe-area-inset-bottom));border-top:1px solid var(--border);background:#ffffffed;backdrop-filter:blur(16px)}.bottom-nav button{min-width:0;display:grid;justify-items:center;gap:3px;padding:4px 1px;border-radius:11px;color:var(--muted);font-size:13px}.bottom-nav button.active{background:var(--brand-soft);color:var(--brand)}.dictionary-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}.dictionary-side{grid-template-columns:minmax(0,1fr)}.dictionary-results{min-height:0}.result-row{grid-template-columns:minmax(0,1fr);gap:5px}.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-height:420px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:0.01ms!important;scroll-behavior:auto!important}}
+  </style>
+</head>
+<body class="font-sans">
+  <div class="bg-[#FFF9DB] border-b border-[#E9D98F] px-4 py-2 text-center text-[13px] text-[#6B4E00]">Bản xem mẫu độc lập theo Friendly Study 3.0.0 · Tailwind/Lucide chỉ dùng trong preview, không thuộc app PWA production.</div>
+  <div class="app-shell">
+    <aside class="sidebar desktop-nav">
+      <div class="sidebar-brand flex items-center gap-3 px-5">
+        <div class="brand-mark"><i data-lucide="book-open-check"></i></div>
+        <div class="brand-label min-w-0"><strong class="block text-[16px] leading-tight">Friendly Study</strong><span class="text-[13px] text-muted">TOEIC Learning</span></div>
+      </div>
+      <nav class="px-3 py-4 space-y-1" aria-label="Điều hướng chính">
+        <p class="nav-group">Tổng quan</p>
+        <button class="nav-item active" data-route="dashboard"><i class="nav-ico" data-lucide="layout-dashboard"></i><span class="nav-label">Trang chủ</span></button>
+        <button class="nav-item" data-route="progress"><i class="nav-ico" data-lucide="chart-no-axes-combined"></i><span class="nav-label">Tiến độ học</span></button>
+        <button class="nav-item" data-route="foundation"><i class="nav-ico" data-lucide="route"></i><span class="nav-label">Lộ trình học</span></button>
+        <button class="nav-item" data-route="dictionary"><i class="nav-ico" data-lucide="book-open"></i><span class="nav-label">Từ vựng</span></button>
+        <button class="nav-item" data-route="practice"><i class="nav-ico" data-lucide="brain"></i><span class="nav-label">Ôn tập</span></button>
+        <p class="nav-group">Học tập</p>
+        <button class="nav-item" data-route="mock"><i class="nav-ico" data-lucide="clipboard-check"></i><span class="nav-label">Thi thử TOEIC</span></button>
+        <button class="nav-item" data-route="flashcards"><i class="nav-ico" data-lucide="layers"></i><span class="nav-label">Flashcard</span></button>
+        <button class="nav-item" data-route="grammar"><i class="nav-ico" data-lucide="spell-check"></i><span class="nav-label">Ngữ pháp</span></button>
+        <button class="nav-item" data-route="reading"><i class="nav-ico" data-lucide="file-text"></i><span class="nav-label">Đọc hiểu</span></button>
+        <button class="nav-item" data-route="listening"><i class="nav-ico" data-lucide="headphones"></i><span class="nav-label">Nghe</span></button>
+        <p class="nav-group">Cá nhân</p>
+        <button class="nav-item" data-route="settings"><i class="nav-ico" data-lucide="settings-2"></i><span class="nav-label">Cấu hình</span></button>
+        <button class="nav-item" data-route="data"><i class="nav-ico" data-lucide="database"></i><span class="nav-label">Quản lý dữ liệu</span></button>
+      </nav>
+    </aside>
+    <div class="app-main">
+      <header class="topbar sticky top-0 z-30">
+        <div class="topbar-row w-full max-w-[1500px] mx-auto px-6">
+          <label class="search-box">
+            <i class="w-5 h-5 text-muted" data-lucide="search"></i>
+            <input id="globalSearch" type="search" placeholder="Tìm từ vựng, bài học, chủ đề..." aria-label="Tìm kiếm toàn hệ thống">
+            <kbd class="hidden sm:inline-flex rounded-lg border border-border bg-white px-2 py-1 text-[13px] text-muted">Ctrl K</kbd>
+          </label>
+          <div class="flex justify-end gap-3 min-w-0">
+            <div class="device-card">
+              <span class="device-icon"><i data-lucide="laptop"></i></span>
+              <span class="min-w-0"><strong>Xin chào! Laptop / PC</strong><small>Windows · Màn hình rộng</small></span>
+            </div>
+            <button class="icon-btn hidden sm:grid" aria-label="Thông báo"><i data-lucide="bell"></i></button>
+          </div>
+        </div>
+      </header>
+
+      <main class="main-wrap">
+        <section id="screen-dashboard" class="route-screen active" aria-labelledby="pageTitle">
+          <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+            <div><p class="eyebrow">Không gian học tập cá nhân</p><h1 id="pageTitle">Chào mừng bạn quay lại!</h1><p class="support-copy mt-2">Tiếp tục hành trình TOEIC của bạn với mục tiêu rõ ràng mỗi ngày.</p></div>
+            <span class="rounded-full border border-border bg-white px-4 py-2 text-[13px] font-bold text-muted">Thứ Hai, 07 tháng 12</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 mb-6">
+            <article class="panel metric-card"><div class="flex items-center justify-between"><span class="caption-copy font-bold">Từ vựng cốt lõi</span><i data-lucide="book-open" class="text-brand"></i></div><div class="metric-value mt-2">1.573</div><div class="caption-copy">26 nhóm chữ cái A–Z</div></article>
+            <article class="panel metric-card"><div class="flex items-center justify-between"><span class="caption-copy font-bold">Chủ đề từ vựng</span><i data-lucide="layers" class="text-brand"></i></div><div class="metric-value mt-2">32</div><div class="caption-copy">Chọn theo ngữ cảnh TOEIC</div></article>
+            <article class="panel metric-card"><div class="flex items-center justify-between"><span class="caption-copy font-bold">Mục tiêu hôm nay</span><i data-lucide="target" class="text-brand"></i></div><div class="metric-value mt-2">20 từ</div><div class="caption-copy">Mục tiêu minh họa trong preview</div></article>
+            <article class="panel metric-card"><div class="flex items-center justify-between"><span class="caption-copy font-bold">Thời gian học</span><i data-lucide="clock-3" class="text-brand"></i></div><div class="metric-value mt-2">25 phút</div><div class="caption-copy">Dữ liệu minh họa</div></article>
+          </div>
+
+          <div class="grid grid-cols-1 xl:grid-cols-[minmax(0,1.55fr)_minmax(300px,.85fr)] gap-5 mb-6">
+            <section class="rounded-[22px] bg-[#14305A] p-6 sm:p-8 text-white shadow-panel relative overflow-hidden">
+              <div class="absolute -right-12 -top-16 w-64 h-64 rounded-full bg-white/5"></div>
+              <div class="relative max-w-2xl"><span class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-[13px] font-bold"><i data-lucide="sparkles" class="w-4 h-4"></i> Đề xuất học tiếp</span><h2 class="mt-4 text-white">Củng cố từ vựng theo chủ đề công việc</h2><p class="mt-2 text-white/75 text-[14px] leading-relaxed">Ôn lại nhóm từ đang cần ghi nhớ, sau đó chuyển sang một lượt kiểm tra ngắn.</p><div class="flex flex-wrap gap-3 mt-6"><button class="btn btn-primary !bg-[#FFD84D] !text-[#14305A] !shadow-[0_3px_0_#C9A21B]" data-route="dictionary"><i data-lucide="book-open" class="w-4 h-4"></i>Mở kho từ vựng</button><button class="btn btn-secondary !bg-white/10 !text-white !border-white/25" data-route="practice"><i data-lucide="brain" class="w-4 h-4"></i>Bắt đầu ôn tập</button></div></div>
+            </section>
+            <section class="panel p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-3 mb-4"><div><p class="eyebrow">Tổng quan trình độ</p><h3>Phân bổ CEFR</h3></div><span class="rounded-full bg-brandSoft px-3 py-1 text-[13px] font-bold text-brand">Minh họa</span></div>
+              <div class="space-y-4">
+                <div><div class="flex justify-between text-[14px] mb-1"><strong>A1</strong><span class="text-muted">61 từ</span></div><div class="progress-track"><span style="width:16%"></span></div></div>
+                <div><div class="flex justify-between text-[14px] mb-1"><strong>A2</strong><span class="text-muted">246 từ</span></div><div class="progress-track"><span style="width:36%"></span></div></div>
+                <div><div class="flex justify-between text-[14px] mb-1"><strong>B1</strong><span class="text-muted">408 từ</span></div><div class="progress-track"><span style="width:55%"></span></div></div>
+                <div><div class="flex justify-between text-[14px] mb-1"><strong>B2</strong><span class="text-muted">646 từ</span></div><div class="progress-track"><span style="width:78%"></span></div></div>
+                <div><div class="flex justify-between text-[14px] mb-1"><strong>C1</strong><span class="text-muted">212 từ</span></div><div class="progress-track"><span style="width:28%"></span></div></div>
+              </div>
+            </section>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+            <section class="panel p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-3 mb-4"><div><p class="eyebrow">Lối tắt</p><h3>Chọn module học</h3></div><i data-lucide="grid-2x2" class="text-brand"></i></div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button class="card p-4 text-left hover:border-borderStrong" data-route="flashcards"><span class="inline-flex p-2 rounded-xl bg-[#FFF0B8] text-[#6B4E00]"><i data-lucide="layers"></i></span><strong class="block mt-3 text-[16px]">Flashcard</strong><small class="caption-copy">Ghi nhớ chủ động</small></button>
+                <button class="card p-4 text-left hover:border-borderStrong" data-route="mock"><span class="inline-flex p-2 rounded-xl bg-[#D6E9FB] text-[#1B4F85]"><i data-lucide="clipboard-check"></i></span><strong class="block mt-3 text-[16px]">Thi thử TOEIC</strong><small class="caption-copy">Làm bài theo thời gian</small></button>
+                <button class="card p-4 text-left hover:border-borderStrong" data-route="grammar"><span class="inline-flex p-2 rounded-xl bg-[#D6E9FB] text-[#1B4F85]"><i data-lucide="spell-check"></i></span><strong class="block mt-3 text-[16px]">Ngữ pháp</strong><small class="caption-copy">Part 5–6</small></button>
+                <button class="card p-4 text-left hover:border-borderStrong" data-route="listening"><span class="inline-flex p-2 rounded-xl bg-[#CFF1E2] text-[#0F5C41]"><i data-lucide="headphones"></i></span><strong class="block mt-3 text-[16px]">Luyện nghe</strong><small class="caption-copy">Nghe theo tình huống</small></button>
+              </div>
+            </section>
+            <section class="panel p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-3 mb-4"><div><p class="eyebrow">Kế hoạch hôm nay</p><h3>Hoạt động tiếp theo</h3></div><span class="rounded-full bg-successSoft px-3 py-1 text-[13px] font-bold text-successInk">Gợi ý</span></div>
+              <div class="space-y-3">
+                <div class="flex gap-3 items-center rounded-[14px] bg-subtle p-3"><span class="topic-icon"><i data-lucide="book-open"></i></span><span class="min-w-0 flex-1"><strong class="block text-[14px]">Ôn 10 từ dễ quên</strong><small class="caption-copy">Từ vựng · 8 phút</small></span><i data-lucide="chevron-right" class="text-muted"></i></div>
+                <div class="flex gap-3 items-center rounded-[14px] bg-subtle p-3"><span class="topic-icon"><i data-lucide="headphones"></i></span><span class="min-w-0 flex-1"><strong class="block text-[14px]">Nghe Part 2</strong><small class="caption-copy">Listening · 10 phút</small></span><i data-lucide="chevron-right" class="text-muted"></i></div>
+                <div class="flex gap-3 items-center rounded-[14px] bg-subtle p-3"><span class="topic-icon"><i data-lucide="target"></i></span><span class="min-w-0 flex-1"><strong class="block text-[14px]">Kiểm tra nhanh</strong><small class="caption-copy">Ôn tập · 7 phút</small></span><i data-lucide="chevron-right" class="text-muted"></i></div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section id="screen-dictionary" class="route-screen" aria-labelledby="dictionaryTitle">
+          <div class="flex flex-wrap items-end justify-between gap-4 mb-5"><div><p class="eyebrow">Thư viện từ vựng</p><h1 id="dictionaryTitle">Kho từ vựng</h1><p class="support-copy mt-2">Tìm kiếm, lọc và khám phá từ vựng theo chủ đề hoặc chữ cái.</p></div><span class="rounded-full border border-border bg-white px-4 py-2 text-[13px] font-bold text-muted">1.573 từ · 32 chủ đề</span></div>
+          <div class="dictionary-layout">
+            <section class="panel dictionary-results p-4">
+              <div class="grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_170px] gap-3 mb-4">
+                <label class="search-box"><i data-lucide="search" class="w-5 h-5 text-muted"></i><input id="wordSearch" placeholder="Tìm từ, nghĩa hoặc ví dụ..." aria-label="Tìm từ vựng"></label>
+                <select class="field"><option>Tất cả cấp độ CEFR</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select>
+              </div>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <button class="rounded-full bg-brandSoft text-brand px-3 py-2 text-[13px] font-bold border border-brand">Tất cả nguồn</button>
+                <button class="rounded-full bg-white text-muted px-3 py-2 text-[13px] border border-border">Danh từ</button>
+                <button class="rounded-full bg-white text-muted px-3 py-2 text-[13px] border border-border">Động từ</button>
+                <button class="rounded-full bg-white text-muted px-3 py-2 text-[13px] border border-border">Tính từ</button>
+                <button class="rounded-full bg-white text-muted px-3 py-2 text-[13px] border border-border">Đặt lại</button>
+              </div>
+              <div class="flex items-center justify-between gap-2 mb-3"><h3>Danh sách từ vựng</h3><span class="caption-copy">1.573 kết quả</span></div>
+              <div class="overflow-hidden rounded-[14px] border border-border">
+                <div class="result-row result-head bg-subtle"><span>Từ vựng</span><span>Loại từ</span><span>Nghĩa tiếng Việt</span><span>Chủ đề</span></div>
+                <div class="result-row"><div><strong class="block text-[15px]">accommodate</strong><small class="caption-copy">/əˈkɑːmədeɪt/</small></div><span class="caption-copy">Verb</span><span class="text-[14px]">đáp ứng, cung cấp chỗ ở</span><span class="caption-copy">Travel</span></div>
+                <div class="result-row"><div><strong class="block text-[15px]">agenda</strong><small class="caption-copy">/əˈdʒendə/</small></div><span class="caption-copy">Noun</span><span class="text-[14px]">chương trình nghị sự</span><span class="caption-copy">Meeting</span></div>
+                <div class="result-row"><div><strong class="block text-[15px]">allocate</strong><small class="caption-copy">/ˈæləkeɪt/</small></div><span class="caption-copy">Verb</span><span class="text-[14px]">phân bổ</span><span class="caption-copy">Finance</span></div>
+                <div class="result-row"><div><strong class="block text-[15px]">applicant</strong><small class="caption-copy">/ˈæplɪkənt/</small></div><span class="caption-copy">Noun</span><span class="text-[14px]">người ứng tuyển</span><span class="caption-copy">HR</span></div>
+              </div>
+              <p class="caption-copy mt-3">Chọn bất kỳ vị trí nào trong một hàng để mở chi tiết từ.</p>
+            </section>
+
+            <aside class="dictionary-side">
+              <section class="panel topic-panel p-3">
+                <div class="flex items-start justify-between gap-3 px-1 mb-3"><div><p class="eyebrow">Khám phá</p><h3>Chủ đề từ vựng</h3></div><span class="caption-copy whitespace-nowrap">32 chủ đề</span></div>
+                <div class="topic-grid dictionary-topic-list">
+                  <button class="topic-card"><span class="topic-icon"><i data-lucide="briefcase-business"></i></span><span class="min-w-0"><strong class="topic-title">Kinh doanh</strong><span class="topic-count">214 từ</span><small class="topic-desc">Vận hành và giao dịch</small></span><i data-lucide="chevron-right" class="w-4 h-4 text-muted"></i></button>
+                  <button class="topic-card"><span class="topic-icon"><i data-lucide="users"></i></span><span class="min-w-0"><strong class="topic-title">Nhân sự và tuyển dụng</strong><span class="topic-count">96 từ</span><small class="topic-desc">Hồ sơ, tuyển chọn và nhân viên</small></span><i data-lucide="chevron-right" class="w-4 h-4 text-muted"></i></button>
+                  <button class="topic-card"><span class="topic-icon"><i data-lucide="calendar-days"></i></span><span class="min-w-0"><strong class="topic-title">Họp và lịch trình</strong><span class="topic-count">82 từ</span><small class="topic-desc">Cuộc họp và thời gian</small></span><i data-lucide="chevron-right" class="w-4 h-4 text-muted"></i></button>
+                  <button class="topic-card"><span class="topic-icon"><i data-lucide="plane"></i></span><span class="min-w-0"><strong class="topic-title">Du lịch và lưu trú</strong><span class="topic-count">121 từ</span><small class="topic-desc">Di chuyển và khách sạn</small></span><i data-lucide="chevron-right" class="w-4 h-4 text-muted"></i></button>
+                  <button class="topic-card"><span class="topic-icon"><i data-lucide="truck"></i></span><span class="min-w-0"><strong class="topic-title">Vận chuyển</strong><span class="topic-count">75 từ</span><small class="topic-desc">Giao nhận và logistics</small></span><i data-lucide="chevron-right" class="w-4 h-4 text-muted"></i></button>
+                  <button class="topic-card"><span class="topic-icon"><i data-lucide="wallet"></i></span><span class="min-w-0"><strong class="topic-title">Tài chính</strong><span class="topic-count">68 từ</span><small class="topic-desc">Chi phí và thanh toán</small></span><i data-lucide="chevron-right" class="w-4 h-4 text-muted"></i></button>
+                </div>
+              </section>
+              <section class="panel p-3">
+                <div class="flex items-center justify-between gap-2 mb-3"><h3>Chữ cái A–Z</h3><span class="caption-copy">27 ô · 3 hàng</span></div>
+                <div class="alphabet-grid" id="letters"></div>
+              </section>
+            </aside>
+          </div>
+        </section>
+
+        <section id="screen-library" class="route-screen" aria-labelledby="libraryTitle">
+          <div class="mb-5"><p class="eyebrow">Module học tập</p><h1 id="libraryTitle">Không gian học tập</h1><p class="support-copy mt-2">Các module dùng chung lưới, tiêu đề, thẻ, bộ lọc, nút và khoảng cách của Friendly Study.</p></div>
+          <div id="moduleContent" class="grid grid-cols-1 lg:grid-cols-2 gap-5"></div>
+        </section>
+        <footer class="mt-8 border-t border-border pt-5 flex flex-wrap justify-between gap-2"><span class="caption-copy">Friendly Study · Design System 3.0.0</span><span class="caption-copy">Preview độc lập · Không thay đổi dữ liệu học</span></footer>
+      </main>
+    </div>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Điều hướng di động">
+    <button data-route="dashboard" class="active"><i data-lucide="home"></i><span>Home</span></button>
+    <button data-route="dictionary"><i data-lucide="book-open"></i><span>Từ vựng</span></button>
+    <button data-route="practice"><i data-lucide="brain"></i><span>Ôn tập</span></button>
+    <button data-route="mock"><i data-lucide="clipboard-check"></i><span>Mock</span></button>
+    <button data-route="more"><i data-lucide="menu"></i><span>Thêm</span></button>
+  </nav>
+
+  <script>
+    const routes = {
+      dashboard:{title:'Trang chủ',kind:'dashboard'},
+      progress:{title:'Tiến độ học',kind:'library',items:[['Tiến độ theo kỹ năng & Part','Bảng tiến độ 7 Part, chỉ số cá nhân, kỹ năng và mục tiêu.','chart-no-axes-combined'],['Hàng đợi ôn nhớ lại','Ưu tiên nội dung tới hạn và giải thích lý do cần ôn.','calendar-clock']]},
+      foundation:{title:'Lộ trình học',kind:'library',items:[['Chọn trình độ bắt đầu','Bài học theo mức đã vững, không bắt buộc học lại.','route'],['Bằng chứng đầu ra','Theo dõi bài đọc, nghe và sản phẩm học tập.','graduation-cap']]},
+      dictionary:{title:'Từ vựng',kind:'dictionary'},
+      practice:{title:'Ôn tập',kind:'library',items:[['Chọn chế độ luyện','Từ mới, từ yếu, nhận diện loại từ và câu hỏi.','brain'],['Phản hồi câu trả lời','Đúng/sai có màu, biểu tượng và giải thích.','message-circle-check']]},
+      mock:{title:'Thi thử TOEIC',kind:'library',items:[['Thi thử Listening & Reading','Luồng thi, đồng hồ, đánh dấu và nộp bài.','clipboard-check'],['Bản đồ câu hỏi','Điều hướng nhanh, trạng thái đã chọn và đánh dấu.','grid-3x3']]},
+      flashcards:{title:'Flashcard',kind:'library',items:[['Chọn chủ đề','45 thẻ chủ đề/nhóm, dùng cùng hệ icon SVG.','layers'],['Lượt học','Lật thẻ, nghe phát âm và kiểm tra ghi nhớ.','repeat']]},
+      grammar:{title:'Ngữ pháp',kind:'library',items:[['Thư viện ngữ pháp','Tìm theo Part, nhóm chủ điểm và cấp độ.','spell-check'],['Bài học và ví dụ','Nội dung, ví dụ và câu hỏi dùng chung kiểu thẻ.','book-open-text']]},
+      reading:{title:'Đọc hiểu',kind:'library',items:[['Thư viện Reading','Part 5–7, lọc theo loại bài và chủ đề.','file-text'],['Vùng đọc','Độ rộng dòng giới hạn, cỡ chữ 16/18/20px.','scan-text']]},
+      listening:{title:'Nghe',kind:'library',items:[['Thư viện Listening','Lọc Part, tình huống và cấp độ.','headphones'],['Cấu hình giọng đọc','Mỹ/Anh, tốc độ, cao độ và khoảng nghỉ.','audio-lines']]},
+      settings:{title:'Cấu hình',kind:'library',items:[['Khả năng đọc','Cỡ chữ chuẩn, lớn và rất lớn.','type'],['Nhắc học và âm thanh','Lịch nhắc, tự chuyển câu và TTS.','settings-2']]},
+      data:{title:'Quản lý dữ liệu',kind:'library',items:[['Sao lưu học tập','Xuất/nhập bản sao và kiểm tra trước khi áp dụng.','shield-check'],['Từ vựng cá nhân','Thêm, sửa, lọc và xuất danh sách cá nhân.','database']]}
+    };
+    const desktopNav=[...document.querySelectorAll('.nav-item')];
+    const allRouteButtons=[...document.querySelectorAll('[data-route]')];
+    const screens={dashboard:document.querySelector('#screen-dashboard'),dictionary:document.querySelector('#screen-dictionary'),library:document.querySelector('#screen-library')};
+    const title=document.querySelector('#pageTitle'),libraryTitle=document.querySelector('#libraryTitle');
+    const moduleContent=document.querySelector('#moduleContent');
+    function go(route){
+      if(route==='more'){
+        const current=desktopNav.find(x=>x.classList.contains('active'))?.dataset.route||'dashboard';
+        route=current==='settings'?'data':'settings';
+      }
+      const page=routes[route]||routes.dashboard;
+      Object.values(screens).forEach(x=>x.classList.remove('active'));
+      screens[page.kind==='dictionary'?'dictionary':page.kind==='dashboard'?'dashboard':'library'].classList.add('active');
+      desktopNav.forEach(x=>x.classList.toggle('active',x.dataset.route===route));
+      document.querySelectorAll('.bottom-nav [data-route]').forEach(x=>x.classList.toggle('active',x.dataset.route===route||(x.dataset.route==='more'&&['foundation','flashcards','grammar','reading','listening','settings','data','progress'].includes(route))));
+      if(page.kind==='library'){
+        libraryTitle.textContent=page.title;
+        moduleContent.innerHTML=(page.items||[]).map(item=>'<article class="panel p-5"><div class="flex items-center gap-3 mb-3"><span class="topic-icon"><i data-lucide="'+item[2]+'"></i></span><h3>'+item[0]+'</h3></div><p class="support-copy">'+item[1]+'</p><button class="btn btn-secondary mt-4" type="button">Xem khu vực minh họa <i data-lucide="arrow-right" class="w-4 h-4"></i></button></article>').join('');
+        lucide.createIcons();
+      }
+      if(page.kind==='dashboard')title.textContent=page.title;
+      document.querySelector('.main-wrap').scrollTo?.({top:0,behavior:'smooth'});
+    }
+    allRouteButtons.forEach(button=>button.addEventListener('click',()=>go(button.dataset.route)));
+    const letters=document.querySelector('#letters');
+    letters.innerHTML=['ALL',...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map((l,i)=>'<button class="letter-tile '+(i===0?'active':'')+'" type="button">'+(i===0?'Tất cả':l)+'</button>').join('');
+    letters.querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>{letters.querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===btn));}));
+    const moduleRoutes=['progress','foundation','practice','mock','flashcards','grammar','reading','listening','settings','data'];
+    document.querySelector('#screen-library').addEventListener('click',e=>{if(e.target.closest('button'))e.target.closest('button').classList.toggle('border-brand');});
+    document.querySelector('#screen-dashboard').addEventListener('click',e=>{const btn=e.target.closest('[data-route]');if(btn)go(btn.dataset.route);});
+    if(window.lucide)lucide.createIcons();
+    document.querySelector('#fontScale')?.addEventListener('change',e=>document.documentElement.style.setProperty('--scale',e.target.value));
+  </script>
+</body>
+</html>

@@ -1,10 +1,10 @@
 # TOEIC Dictionary — Current Documentation
 
-**Application release:** v2.96.5  
-**Development/QA branch:** candidate  
-**Design authority:** Friendly Study 3.0.0, owner-approved  
-**Service Worker UI cache:** friendly-study-v51  
-**Runtime inventory:** 1,573 headwords · 32 topics · 26 A–Z shards · 44 runtime JSON fingerprints
+- **Application release:** v2.96.5
+- **Development/QA branch:** `candidate`
+- **Design authority:** Friendly Study 3.0.0, owner-approved
+- **Service Worker UI cache:** `friendly-study-v51`
+- **Runtime inventory:** 1,573 headwords · 32 topics · 26 A–Z shards · 44 runtime JSON fingerprints
 
 This folder indexes the current GitHub Pages PWA documentation. Source validation, Pages deployment, installed-PWA/offline behavior and physical-device/accessibility acceptance are separate gates.
 
@@ -13,9 +13,10 @@ This folder indexes the current GitHub Pages PWA documentation. Source validatio
 - README.md — product and architecture overview
 - MASTER_STATUS.md — current maintenance state and chronological candidate history
 - DESIGN_SYSTEM.md — exact tokens, typography, responsive rules and component ownership
+- previews/friendly-study-unified-design.html — visual proof of the canonical design tokens and responsive component patterns
 - CHANGELOG.md — append-only release and maintenance history
 - versions/CURRENT_VERSION.md — runtime version, cache and acceptance state
-- reports/UI_UX_FULL_AUDIT_2026-12-07_v2.96.5.md — module audit, visual specification, file-retention decisions and verification limits
+- reports/UI_UX_FULL_AUDIT_2026-12-07_v2.96.5.md — module audit, exact visual specification, file-retention decisions and verification limits
 
 ## Runtime and data references
 
