@@ -518,25 +518,33 @@ try {
     await page.setViewportSize({width,height:900});
     const flashLayout=await page.evaluate(()=>{
       const section=document.querySelector('#page-flashcards .flash-topic-section');
-      const pill=section?.querySelector('.flash-session-fixed-pill')?.getBoundingClientRect();
-      const grid=section?.querySelector('.flash-topic-grid');
-      const sectionRect=section?.getBoundingClientRect();
-      const pageRect=document.querySelector('#page-flashcards')?.getBoundingClientRect();
+      const pill=section ? section.querySelector('.flash-session-fixed-pill') : null;
+      const grid=section ? section.querySelector('.flash-topic-grid') : null;
+      const pillRect=pill ? pill.getBoundingClientRect() : null;
+      const sectionRect=section ? section.getBoundingClientRect() : null;
+      const pageRoot=document.querySelector('#page-flashcards');
+      const pageRect=pageRoot ? pageRoot.getBoundingClientRect() : null;
+      const first=grid ? grid.firstElementChild : null;
+      const firstRect=first ? first.getBoundingClientRect() : null;
+      const firstStyle=first ? getComputedStyle(first) : null;
       return {
-        pillLeft:pill?.left??0,
-        pillRight:pill?.right??0,
-        sectionLeft:sectionRect?.left??0,
-        sectionRight:sectionRect?.right??0,
-        pageRight:pageRect?.right??0,
+        pillLeft:pillRect ? pillRect.left : 0,
+        pillRight:pillRect ? pillRect.right : 0,
+        sectionLeft:sectionRect ? sectionRect.left : 0,
+        sectionRight:sectionRect ? sectionRect.right : 0,
+        pageRight:pageRect ? pageRect.right : 0,
         viewportWidth:document.documentElement.clientWidth,
         documentWidth:document.documentElement.scrollWidth,
-        gridWidth:grid?.clientWidth??0,
-        gridScrollWidth:grid?.scrollWidth??0,
-        cardCount:grid?.querySelectorAll('.flash-topic-card').length??0
+        gridWidth:grid ? grid.clientWidth : 0,
+        gridScrollWidth:grid ? grid.scrollWidth : 0,
+        gridColumns:grid ? getComputedStyle(grid).gridTemplateColumns : '',
+        firstCard:firstRect ? {left:firstRect.left,right:firstRect.right,width:firstRect.width,minWidth:firstStyle.minWidth} : null,
+        cardCount:grid ? grid.querySelectorAll('.flash-topic-card').length : 0,
+        mainWidth:document.querySelector('.main-area')?.getBoundingClientRect().width ?? 0
       };
     });
     assert.ok(flashLayout.pillLeft>=0&&flashLayout.pillRight<=width+1,width+'px: fixed-session badge must stay within the viewport: '+JSON.stringify(flashLayout));
-    assert.ok(flashLayout.gridWidth>0&&flashLayout.gridScrollWidth<=flashLayout.gridWidth+1,width+'px: topic grid must not overflow horizontally');
+    assert.ok(flashLayout.gridWidth>0&&flashLayout.gridScrollWidth<=flashLayout.gridWidth+1,width+'px: topic grid must not overflow horizontally: '+JSON.stringify(flashLayout));
     assert.ok(flashLayout.cardCount>0,width+'px: topic cards must remain available');
   }
   await page.setViewportSize({width:1366,height:900});
