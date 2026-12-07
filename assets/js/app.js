@@ -2654,11 +2654,7 @@ async function advanceFlashCard(){
  if(ss.index>=FLASH_SESSION_SIZE)await finishFlashLearning();
  else renderFlashCard();
 }
-function flashShuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
-function flashPickBatch(topic,size,exclude=[]){const now=Date.now(),pool=flashTopicCandidates(topic).filter(w=>!exclude.includes(w.id));const due=pool.filter(w=>(state.flashProgress[w.id]?.dueAt||0)<=now);const ranked=flashShuffle(pool).sort((a,b)=>{const pa=state.flashProgress[a.id]||{},pb=state.flashProgress[b.id]||{};const score=x=>{const p=state.flashProgress[x.id]||{};return (p.lapses||0)*4+(p.dueAt&&p.dueAt<=now?8:0)-(p.interval||0)*.25;};return score(b)-score(a);});const dueRank=flashShuffle(due);const combined=[...dueRank,...ranked.filter(w=>!dueRank.some(d=>d.id===w.id))];return flashShuffle(combined.slice(0,Math.min(size,pool.length)));}
-function startFlashSession(topic='ALL',includeIds=[],sessionSize=flashSessionTarget){const safeSize=[5,10,15].includes(Number(sessionSize))?Number(sessionSize):10;const reviewIds=includeIds.slice(0,10);const words=reviewIds.map(flashRecord).filter(Boolean);const selected=words.length?words:flashPickBatch(topic,safeSize);if(!selected.length){toast('Chủ đề này chưa có từ vựng.','error');return;}state.flashSession={topic,size:selected.length,words:selected,index:0,flipped:false,reviewIds,sessionTarget:safeSize};$('#flashQuiz').hidden=true;$('#flashResult').hidden=true;$('#flashSession').hidden=false;const topicLabel=FLASH_TOPIC_META[topic]?.label||FLASH_TOPIC_GROUPS.find(x=>x.id===topic)?.label||'Học tổng hợp';$('#flashSessionTitle').textContent=`${topicLabel} · ${selected.length} từ`;$('#flashSessionEyebrow').textContent=reviewIds.length?'REVIEW · ÔN TỪ CHƯA NHỚ':'VOCABULARY QUEST';renderFlashCard();openLearningFocus({kind:'flashcards',title:topicLabel,subtitle:'Chạm vào thẻ để lật xem nghĩa; chạm lần nữa để chuyển sang từ tiếp theo.',eyebrow:'FLASHCARD · Phiên học tập trung',elements:['#flashSession','#flashQuiz','#flashResult']});}
-function advanceFlashCard(){const ss=state.flashSession;if(!ss)return;if(!ss.flipped){ss.flipped=true;renderFlashCard();return;}ss.index++;ss.flipped=false;if(ss.index>=ss.words.length)finishFlashLearning();else renderFlashCard();}
-function renderFlashCard(){
+remove legacy duplicate flash enginefunction renderFlashCard(){
  const ss=state.flashSession;if(!ss)return;const w=ss.words[ss.index];if(!w)return;
  const sense=getPrimarySense(w),example=w.examples?.[0]||{},topic=w.topics?.[0]||'OFFICE',meta=FLASH_TOPIC_META[topic]||FLASH_TOPIC_META.ALL;
  const imagePath=typeof w.image==='string'&&w.image.startsWith('./assets/vocabulary/')&&!w.image.includes('..')&&/\.(webp|avif|jpe?g|png)$/i.test(w.image)&&w.imageAlt&&w.imageStatus==='approved'?w.image:'';
@@ -2945,16 +2941,7 @@ function bindEvents(){
     }
     if(e.target.closest('[data-flash-home]'))closeLearningFocus();
   });
-  $('#flashTopicGrid')?.addEventListener('click',e=>{const b=e.target.closest('[data-flash-topic]');if(b)startFlashSession(b.dataset.flashTopic);});
-  $('#flashTopicSearch')?.addEventListener('input',renderFlashHome);
-  $('#flashcardStage')?.addEventListener('click',e=>{const speak=e.target.closest('[data-flash-speak]');if(speak){e.stopPropagation();speakText(speak.dataset.flashSpeak,null,'',state.settings.tts?.defaultGender||'female');return;}if(e.target.closest('[data-flash-flip]')||e.target.closest('[data-flash-card]'))advanceFlashCard();});
-  $('#flashcardStage')?.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-flash-card]')){e.preventDefault();advanceFlashCard();}});
-  $('#flashSessionActions')?.addEventListener('click',e=>{if(e.target.closest('[data-flash-exit]'))closeLearningFocus();});
-  $('#flashQuizStage')?.addEventListener('click',e=>{const b=e.target.closest('[data-flash-answer]');if(b)answerFlashQuiz(b.dataset.flashAnswer);});
-  $('#flashQuizActions')?.addEventListener('click',e=>{const b=e.target.closest('[data-flash-quiz-speak]');if(b)speakText(b.dataset.flashQuizSpeak,null,'',state.settings.tts?.defaultGender||'female');});
-  $('#flashQuizActions')?.addEventListener('click',e=>{if(e.target.closest('[data-flash-quiz-next]')){state.flashQuizIndex++;renderFlashQuiz();}});
-  $('#flashResult')?.addEventListener('click',e=>{if(e.target.closest('[data-flash-next-batch]'))startFlashSession(state.flashSession?.topic||'ALL');if(e.target.closest('[data-flash-review-wrong]')){const topic=state.flashSession?.topic||'ALL';const allWrong=state.flashSession?.pendingWrongIds||state.flashQuizAnswers.filter(x=>!x.correct).map(x=>x.id);const ids=allWrong.slice(0,10);const fresh=flashPickBatch(topic,Math.max(0,10-ids.length),ids).map(x=>x.id);startFlashSession(topic,[...ids,...fresh]);}if(e.target.closest('[data-flash-home]'))closeLearningFocus();});
-  $('#grammarCardList').addEventListener('click',e=>{const b=e.target.closest('[data-grammar-open]');if(b)openGrammarLesson(b.dataset.grammarOpen);});
+    $('#grammarCardList').addEventListener('click',e=>{const b=e.target.closest('[data-grammar-open]');if(b)openGrammarLesson(b.dataset.grammarOpen);});
   $('#readingCardList').addEventListener('click',e=>{const b=e.target.closest('[data-reading-open]');if(b)openReadingDetail(b.dataset.readingOpen);});
   $('#listeningCardList').addEventListener('click',e=>{const b=e.target.closest('[data-listening-open]');if(b)openListeningDetail(b.dataset.listeningOpen);});
   $('#dataLetterFilter').addEventListener('change',renderDataTable); $('#dataTopicFilter').addEventListener('change',renderDataTable); $('#dataPosFilter').addEventListener('change',renderDataTable); $('#dataSourceFilter').addEventListener('change',renderDataTable);
