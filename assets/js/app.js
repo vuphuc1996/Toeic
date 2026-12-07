@@ -2525,8 +2525,23 @@ const FLASH_TOPIC_GROUPS=[
 function flashTopicCandidates(topic='ALL'){return topic==='ALL'?state.words:(state.topicWordIndex.get(topic)||[]);}
 function flashRecord(id){return state.words.find(w=>w.id===id)||null;}
 function flashStats(){const vals=Object.values(state.flashProgress);return {known:vals.filter(x=>(x.interval||0)>=3).length,due:vals.filter(x=>(x.dueAt||0)<=Date.now()&&(x.reps||0)>0).length,today:vals.filter(x=>x.lastSeen&&new Date(x.lastSeen).toDateString()===new Date().toDateString()).length};}
+let flashSessionTarget=10;
 function renderFlashHome(){
- const stats=flashStats();$('#flashKnownCount').textContent=stats.known;$('#flashDueCount').textContent=stats.due;$('#flashStreakCount').textContent=stats.today;$('#flashcardMasteryLabel').textContent=stats.known+' từ đã ghi nhớ';
+ const stats=flashStats();
+ $('#flashKnownCount').textContent=stats.known;$('#flashDueCount').textContent=stats.due;$('#flashStreakCount').textContent=stats.today;$('#flashcardMasteryLabel').textContent=stats.known+' từ đã ghi nhớ';
+ const dailyTarget=10,dailyProgress=Math.min(dailyTarget,stats.today),dailyPercent=Math.round(dailyProgress/dailyTarget*100);
+ const dailyCount=$('#flashDailyGoalCount'),dailyBar=$('#flashDailyGoalBar'),dailyTrack=dailyBar?.parentElement,dailyHint=$('#flashDailyGoalHint');
+ if(dailyCount)dailyCount.textContent=`${dailyProgress} / ${dailyTarget} từ`;
+ if(dailyBar)dailyBar.style.width=`${dailyPercent}%`;
+ if(dailyTrack)dailyTrack.setAttribute('aria-valuenow',String(dailyProgress));
+ if(dailyHint)dailyHint.textContent=stats.today>=dailyTarget?'Bạn đã hoàn thành mục tiêu 10 từ hôm nay. Hãy duy trì nhịp học vừa sức nhé.':`Còn ${dailyTarget-stats.today} từ để hoàn thành mục tiêu hôm nay.`;
+ $$('#flashSessionPlanner [data-flash-size]').forEach(button=>{
+  const selected=Number(button.dataset.flashSize)===flashSessionTarget;
+  button.classList.toggle('is-selected',selected);
+  button.setAttribute('aria-pressed',String(selected));
+ });
+ const selectionHint=$('#flashSessionSelectionHint');
+ if(selectionHint)selectionHint.textContent=`Đang chọn ${flashSessionTarget} từ`;
  const cats=[{id:'ALL',label:'Học tổng hợp',description:'Trộn từ theo mức độ ghi nhớ'},...state.categories.map(c=>({id:c.id,label:c.label,description:c.description})),...FLASH_TOPIC_GROUPS];
  const groupIcons={SALES:'marketing',SUPPLY_CHAIN:'shipping',INSURANCE:'finance',MANUFACTURING:'facility',COMPLAINTS:'customer',PUBLIC_RELATIONS:'communication',RESEARCH:'technology',ENERGY:'environment',SAFETY:'health',PUBLIC_SERVICE:'legal',MEDIA:'event',PROJECT:'business'};
  const query=normalizeText($('#flashTopicSearch')?.value||'');
@@ -2543,7 +2558,7 @@ function renderFlashHome(){
 }
 function flashShuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
 function flashPickBatch(topic,size,exclude=[]){const now=Date.now(),pool=flashTopicCandidates(topic).filter(w=>!exclude.includes(w.id));const due=pool.filter(w=>(state.flashProgress[w.id]?.dueAt||0)<=now);const ranked=flashShuffle(pool).sort((a,b)=>{const pa=state.flashProgress[a.id]||{},pb=state.flashProgress[b.id]||{};const score=x=>{const p=state.flashProgress[x.id]||{};return (p.lapses||0)*4+(p.dueAt&&p.dueAt<=now?8:0)-(p.interval||0)*.25;};return score(b)-score(a);});const dueRank=flashShuffle(due);const combined=[...dueRank,...ranked.filter(w=>!dueRank.some(d=>d.id===w.id))];return flashShuffle(combined.slice(0,Math.min(size,pool.length)));}
-function startFlashSession(topic='ALL',includeIds=[]){const reviewIds=includeIds.slice(0,10);const words=reviewIds.map(flashRecord).filter(Boolean);const selected=words.length?words:flashPickBatch(topic,10);if(!selected.length){toast('Chủ đề này chưa có từ vựng.','error');return;}state.flashSession={topic,size:selected.length,words:selected,index:0,flipped:false,reviewIds};$('#flashQuiz').hidden=true;$('#flashResult').hidden=true;$('#flashSession').hidden=false;const topicLabel=FLASH_TOPIC_META[topic]?.label||FLASH_TOPIC_GROUPS.find(x=>x.id===topic)?.label||'Học tổng hợp';$('#flashSessionTitle').textContent=`${topicLabel} · ${selected.length} từ`;$('#flashSessionEyebrow').textContent=reviewIds.length?'REVIEW · ÔN TỪ CHƯA NHỚ':'VOCABULARY QUEST';renderFlashCard();openLearningFocus({kind:'flashcards',title:topicLabel,subtitle:'Chạm vào thẻ để lật xem nghĩa; chạm lần nữa để chuyển sang từ tiếp theo.',eyebrow:'FLASHCARD · Phiên học tập trung',elements:['#flashSession','#flashQuiz','#flashResult']});}
+function startFlashSession(topic='ALL',includeIds=[],sessionSize=flashSessionTarget){const safeSize=[5,10,15].includes(Number(sessionSize))?Number(sessionSize):10;const reviewIds=includeIds.slice(0,10);const words=reviewIds.map(flashRecord).filter(Boolean);const selected=words.length?words:flashPickBatch(topic,safeSize);if(!selected.length){toast('Chủ đề này chưa có từ vựng.','error');return;}state.flashSession={topic,size:selected.length,words:selected,index:0,flipped:false,reviewIds,sessionTarget:safeSize};$('#flashQuiz').hidden=true;$('#flashResult').hidden=true;$('#flashSession').hidden=false;const topicLabel=FLASH_TOPIC_META[topic]?.label||FLASH_TOPIC_GROUPS.find(x=>x.id===topic)?.label||'Học tổng hợp';$('#flashSessionTitle').textContent=`${topicLabel} · ${selected.length} từ`;$('#flashSessionEyebrow').textContent=reviewIds.length?'REVIEW · ÔN TỪ CHƯA NHỚ':'VOCABULARY QUEST';renderFlashCard();openLearningFocus({kind:'flashcards',title:topicLabel,subtitle:'Chạm vào thẻ để lật xem nghĩa; chạm lần nữa để chuyển sang từ tiếp theo.',eyebrow:'FLASHCARD · Phiên học tập trung',elements:['#flashSession','#flashQuiz','#flashResult']});}
 function advanceFlashCard(){const ss=state.flashSession;if(!ss)return;if(!ss.flipped){ss.flipped=true;renderFlashCard();return;}ss.index++;ss.flipped=false;if(ss.index>=ss.words.length)finishFlashLearning();else renderFlashCard();}
 function renderFlashCard(){
  const ss=state.flashSession;if(!ss)return;const w=ss.words[ss.index];if(!w)return;
@@ -2727,6 +2742,19 @@ function bindEvents(){
     const image=event.target;if(!(image instanceof HTMLImageElement))return;
     if(image.matches('.mock-part1-image')&&!image.dataset.fallbackApplied){const fallback=image.dataset.fallbackSrc;if(fallback&&image.src!==new URL(fallback,document.baseURI).href){image.dataset.fallbackApplied='1';image.src=fallback;return;}image.closest('.mock-part1-frame')?.classList.add('image-missing');}
   },true);
+  $('#flashSessionPlanner')?.addEventListener('click',e=>{
+    const button=e.target.closest('[data-flash-size]');
+    if(!button)return;
+    const next=Number(button.dataset.flashSize);
+    if(![5,10,15].includes(next))return;
+    flashSessionTarget=next;
+    $$('#flashSessionPlanner [data-flash-size]').forEach(option=>{
+      const selected=option===button;
+      option.classList.toggle('is-selected',selected);
+      option.setAttribute('aria-pressed',String(selected));
+    });
+    const hint=$('#flashSessionSelectionHint');if(hint)hint.textContent=`Đang chọn ${next} từ`;
+  });
   $('#flashTopicGrid')?.addEventListener('click',e=>{const b=e.target.closest('[data-flash-topic]');if(b)startFlashSession(b.dataset.flashTopic);});
   $('#flashTopicSearch')?.addEventListener('input',renderFlashHome);
   $('#flashcardStage')?.addEventListener('click',e=>{const speak=e.target.closest('[data-flash-speak]');if(speak){e.stopPropagation();speakText(speak.dataset.flashSpeak,null,'',state.settings.tts?.defaultGender||'female');return;}if(e.target.closest('[data-flash-flip]')||e.target.closest('[data-flash-card]'))advanceFlashCard();});
