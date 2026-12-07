@@ -1539,16 +1539,42 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 }
 
 
-/* Exact responsive header contract: tablet/device identity gets the larger column. */
+/* Explicit flex proportions are resilient when the optional Install control is hidden. */
 @media (min-width:641px) and (max-width:1120px){
   header.topbar .topbar-actions{
-    display:grid!important;
-    grid-template-columns:minmax(90px,38%) 34px minmax(170px,1fr)!important;
-    column-gap:7px;
+    display:flex!important;
+    align-items:center;
+    justify-content:stretch;
+    gap:7px;
+    width:auto;
+    min-width:0;
+    flex:1 1 62%;
   }
-  header.topbar .topbar-actions .global-search{grid-column:1;width:100%;min-width:0}
-  header.topbar .topbar-actions .install-guide-trigger{grid-column:2;width:34px;min-width:34px;justify-self:center}
-  header.topbar .topbar-actions .device-greeting{grid-column:3;width:100%;min-width:0;justify-self:stretch}
+  header.topbar .topbar-actions .global-search{
+    flex:0 1 38%;
+    width:auto;
+    min-width:90px;
+    max-width:none;
+  }
+  header.topbar .topbar-actions .install-guide-trigger{
+    flex:0 0 34px;
+    width:34px;
+    min-width:34px;
+    height:34px;
+  }
+  header.topbar .topbar-actions #installButton[hidden]{
+    display:none!important;
+    flex:0 0 0;
+    width:0;
+    min-width:0;
+  }
+  header.topbar .topbar-actions .device-greeting{
+    display:flex;
+    flex:1 1 0;
+    width:auto;
+    min-width:170px;
+    justify-self:auto;
+  }
 }
 @media (max-width:640px){
   header.topbar .topbar-actions{
