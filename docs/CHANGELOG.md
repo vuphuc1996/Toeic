@@ -1,3 +1,10 @@
+## Single responsive topic-grid owner — cache generation v57 (2026-12-07)
+
+- Consolidated Dictionary topic-grid column ownership into one final `≤1120px` rule: tablet/mobile use two columns, while desktop keeps its existing layout.
+- Phone-only card rules fix square SVG icon wells, hide the decorative arrow and secondary description, and preserve the topic name and word count.
+- Browser regression records the computed template and checks the mobile two-column grid, icon geometry and indicator visibility.
+- Service Worker UI cache advanced to `friendly-study-v57`; application/data release remains `v2.96.5` and learner/data/assessment contracts remain unchanged.
+
 ## Final mobile topic-grid cascade correction — cache generation v56 (2026-12-07)
 
 - A legacy narrow-screen Dictionary rule was overriding the earlier compact topic-card grid. The final mobile override now explicitly enforces two columns after the legacy cascade, with fixed square SVG icon wells and no decorative trailing indicator.
