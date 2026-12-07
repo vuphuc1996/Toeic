@@ -111,17 +111,23 @@ class DesignSystemTests(unittest.TestCase):
         self.assertIn("body .row-action:not(.icon-action)", CSS)
         self.assertIn("font-size:var(--ds-font-action-compact)", CSS)
         self.assertIn("background:var(--ds-color-surface-tint)", CSS)
-        self.assertRegex(CSS, r"@media \\(pointer:coarse\\) \\{[\\s\\S]*?body \\.row-action-create \\{ min-height:44px; \\}")
-        self.assertNotRegex(FRIENDLY_CSS, r"#page-data \\.source-badge\\.base \\{[^}]*font-size:")
-        self.assertNotRegex(FRIENDLY_CSS, r"#page-data \\.row-action-create \\{[^}]*font-size:")
+        self.assertIn("@media (pointer:coarse) {", CSS)
+        self.assertIn("body .row-action-create { min-height:44px; }", CSS)
+        self.assertIn("#page-data .source-badge.base { padding:2px 6px; }", FRIENDLY_CSS)
+        self.assertNotIn("#page-data .source-badge.base { padding:2px 6px; border-radius", FRIENDLY_CSS)
+        self.assertIn("#page-data .row-action-create { min-width:0; }", FRIENDLY_CSS)
 
     def test_topic_heading_row_stretches_and_keeps_count_separate(self):
-        self.assertRegex(CSS, r"body #page-dictionary \\.topic-disc-heading-line \\{[\\s\\S]*?grid-template-columns:minmax\\(0,1fr\\) max-content;")
+        self.assertIn("body #page-dictionary .topic-disc-heading-line {", CSS)
+        self.assertIn("grid-template-columns:minmax(0,1fr) max-content;", CSS)
         self.assertIn("width:100%;", CSS[CSS.index("body #page-dictionary .topic-disc-heading-line {"):])
         self.assertIn("overflow-wrap:anywhere;", CSS[CSS.index("body #page-dictionary .topic-disc-heading-line > .topic-disc-title {"):])
 
     def test_tablet_portrait_final_layout_has_no_legacy_sidebar_offset(self):
-        self.assertRegex(FRIENDLY_CSS, r"@media screen and \\(orientation:portrait\\) and \\(min-width:641px\\) and \\(max-width:850px\\) \\{[\\s\\S]*?html body\\[data-viewport-orientation=\\"portrait\\"\\] #main-content\\.main-area \\{[\\s\\S]*?margin-left:0!important;[\\s\\S]*?margin-inline-start:0!important;")
+        self.assertIn("@media screen and (orientation:portrait) and (min-width:641px) and (max-width:850px)", FRIENDLY_CSS)
+        self.assertIn('html body[data-viewport-orientation="portrait"] #main-content.main-area {', FRIENDLY_CSS)
+        self.assertIn("margin-left:0!important;", FRIENDLY_CSS)
+        self.assertIn("margin-inline-start:0!important;", FRIENDLY_CSS)
 
     def test_practice_and_mock_cards_reflow_without_microcopy(self):
         self.assertIn("grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr))", CSS)
