@@ -1423,26 +1423,9 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 }
 .foundation-production-portfolio > summary:focus-visible .foundation-portfolio-toggle { outline:2px solid var(--ds-color-focus); outline-offset:2px; }
 
-/* Source badge is compact; creating a personal copy is a real, visible row action. */
-#page-data .source-badge.base { padding:2px 6px; border-radius:6px; font-size:9px; line-height:1.2; }
-#page-data .row-action-create {
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  min-width:0;
-  min-height:44px;
-  padding:7px 10px;
-  border:1px solid var(--ds-color-brand);
-  border-radius:9px;
-  background:var(--ds-color-brand-soft);
-  color:var(--ds-color-brand-deep);
-  font-size:10px;
-  font-weight:800;
-  line-height:1.2;
-  white-space:nowrap;
-}
-#page-data .row-action-create:hover { background:var(--ds-color-brand); color:var(--ds-color-surface); }
-.read-only-label { display:inline-flex; align-items:center; width:max-content; padding:2px 6px; border-radius:6px; background:var(--ds-color-surface-subtle); color:var(--ds-color-muted); font-size:9px; }
+/* Data Management may tune row spacing; typography and surfaces stay shared. */
+#page-data .source-badge.base { padding:2px 6px; }
+#page-data .row-action-create { min-width:0; }
 
 /* Settings no longer repeats version/storage details already covered by the Footer. */
 @media (min-width:821px) {
@@ -1786,4 +1769,14 @@ body .topbar .topbar-actions[data-responsive-header-layout="tablet"] .device-gre
   grid-column:3;
   width:100%;
   min-width:190px;
+}
+
+
+/* iPad portrait: reinforce the zero-offset content shell after legacy layout rules. */
+@media screen and (orientation:portrait) and (min-width:641px) and (max-width:850px) {
+  html body[data-viewport-orientation="portrait"] #main-content.main-area {
+    margin-left:0!important;
+    margin-inline-start:0!important;
+    padding-bottom:calc(78px + env(safe-area-inset-bottom));
+  }
 }
