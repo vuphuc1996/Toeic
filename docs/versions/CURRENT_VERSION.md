@@ -1,3 +1,13 @@
+## v2.96.5 UI/UX follow-up — topic count alignment, compact data controls and design roles, cache v59 (2026-12-07)
+
+- Dictionary topic cards place the word count in the same heading row as the title; descriptive copy remains below on larger screens and is hidden on narrow phones to avoid crowding.
+- Friendly Study design profile revision 3.1.0 adds `--ds-font-meta` (11.5px) and `--ds-font-action-compact` (12.5px), both honoring learner font scale.
+- Data Management source/read-only badges use compact metadata typography. “Tạo bản cá nhân” uses a lighter secondary surface while retaining a 44px touch target on coarse pointers.
+- Duplicate topic-card responsive overrides in `friendly-study.css` are consolidated into one breakpoint owner. Orientation state uses the same portrait media query as CSS.
+- Browser regression covers the aligned count/title relationship, desktop/mobile data-action typography and portrait orientation.
+- Service Worker UI cache: `friendly-study-v59`; app/data release remains `v2.96.5`.
+- Vocabulary records/IDs, learner IndexedDB schema/data, question/choice IDs, answer keys, scoring, Mock eligibility and study flows were not changed.
+
 ## v2.96.5 UI/UX follow-up — Dictionary topic title typography, cache v58 (2026-12-07)
 
 - Dictionary topic-card titles use `--ds-font-label` (13px at the default scale) rather than the shared 17–19px `--ds-font-card-title` token. The showcase section heading and other modules are unchanged; learner text scaling is preserved.
