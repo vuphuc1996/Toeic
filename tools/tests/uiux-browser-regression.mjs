@@ -300,7 +300,34 @@ try {
         headerActionsWidth:document.querySelector('.topbar-actions')?.getBoundingClientRect().width||0,
         headerStateSelectorMatches:document.querySelector('.topbar-actions')?.matches('body .topbar .topbar-actions[data-responsive-header-layout="tablet"]')||false,
         headerStateAttribute:document.querySelector('.topbar-actions')?.getAttribute('data-responsive-header-layout')||'none',
-        tabletHeaderRules:(()=>{const found=[];const host=document.querySelector('.topbar-actions');const walk=(rules,media=[])=>{for(const rule of rules){const nextMedia=rule.media?media.concat(rule.conditionText||rule.media.mediaText):media;if(rule.cssRules)walk(rule.cssRules,nextMedia);if(rule.selectorText&&host?.matches(rule.selectorText)){const value=rule.style?.getPropertyValue('grid-template-columns')||rule.style?.getPropertyValue('grid-template')||'';if(value)found.push({selector:rule.selectorText,value,priority:rule.style?.getPropertyPriority('grid-template-columns')||rule.style?.getPropertyPriority('grid-template')||'',media:nextMedia.join(' && '),href:rule.parentStyleSheet?.href||''});}}};for(const sheet of document.styleSheets){try{walk(sheet.cssRules);}catch{}}return found;})(),
+        tabletHeaderRules:(()=>{
+          const found=[],host=document.querySelector('.topbar-actions'),device=document.querySelector('.device-greeting');
+          const walk=(rules)=>{
+            for(const rule of rules){
+              if(rule.cssRules)walk(rule.cssRules);
+              if(rule.selectorText&&rule.style){
+                const parentConditions=[];let parent=rule.parentRule;
+                while(parent){if(parent.conditionText)parentConditions.unshift(parent.conditionText);parent=parent.parentRule;}
+                const elements=[['host',host],['device',device]];
+                const matches=elements.filter(([,el])=>{try{return !!el&&el.matches(rule.selectorText);}catch{return false;}}).map(([name])=>name);
+                if(matches.length){
+                  const declarations={};
+                  for(const prop of ['grid-template-columns','grid-template','grid-column','min-width','width','display','flex']){
+                    const value=rule.style.getPropertyValue(prop);
+                    if(value)declarations[prop]={value,priority:rule.style.getPropertyPriority(prop)};
+                  }
+                  if(Object.keys(declarations).length)found.push({selector:rule.selectorText,matches,declarations,conditions:parentConditions.map(query=>({query,active:window.matchMedia(query).matches})),href:rule.parentStyleSheet?.href||''});
+                }
+              }
+            }
+          };
+          for(const sheet of document.styleSheets){try{walk(sheet.cssRules);}catch{}}
+          return found;
+        })(),
+        headerComputed:{gridTemplateColumns:getComputedStyle(document.querySelector('.topbar-actions')).gridTemplateColumns,
+          transitionProperty:getComputedStyle(document.querySelector('.topbar-actions')).transitionProperty,
+          deviceMinWidth:getComputedStyle(document.querySelector('.device-greeting')).minWidth,
+          supportsDesiredGrid:CSS.supports('grid-template-columns','minmax(0, 0.9fr) 34px minmax(0, 1.1fr)')},
         headerInstallDisplay:getComputedStyle(document.querySelector('#installButton')).display,
         headerTabletMedia:window.matchMedia('(min-width:641px) and (max-width:1120px)').matches,
         headerViewport:{innerWidth:window.innerWidth,clientWidth:document.documentElement.clientWidth},
