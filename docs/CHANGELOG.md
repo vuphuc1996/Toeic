@@ -1,3 +1,13 @@
+## Product UX reform — adaptive home, removable filters and mobile reachability — cache generation v64 (2026-12-07)
+
+- Dashboard now leads with one state-aware action derived from existing local learning state: pending Mock result, active Mock session, unfinished practice feedback, due vocabulary review, then new vocabulary discovery. The action is refreshed after restoring IndexedDB/Mock state and after local practice statistics update.
+- Library inventory and CEFR distribution moved into a native disclosure so learning actions have visual priority while all existing metric IDs and source calculations remain intact.
+- Dictionary active filters now render as removable chips (topic, letter, POS, CEFR and source) with a live condition count and one-tap clear-all. Search, filtering predicates, topic index and vocabulary records are unchanged.
+- Mobile navigation preserves the existing five-item Bottom Navigation and menu sheets; the UI pass strengthens thumb-sized hit areas and safe-area spacing. Existing Desktop two-column dictionary and Mobile card list remain in place.
+- Reminder settings now state clearly that the local scheduler is checked while the app is active and does not promise exact-time delivery after the browser/app is closed. No Push service, backend, IndexedDB schema or new permission flow was introduced.
+- Source mapping: `index.html` owns dashboard/disclosure and filter-chip hosts; `assets/js/app.js` derives recommendations from existing `state` and renders removable filters; `assets/css/friendly-study.css` owns responsive composition and touch affordances; `sw.js` advances only `UI_CACHE_REVISION`.
+- Guardrails: app/data release stays v2.96.5; no vocabulary JSON, canonical IDs, IndexedDB stores/schema, spaced-repetition intervals, answer keys, scoring, Mock eligibility or learner records changed. Physical iOS/Android device validation remains a manual acceptance gate.
+
 ## Dictionary + Data Management typography cascade correction — cache generation v63 (2026-12-07)
 
 - The 1,573-word total remains aligned beside “Tất cả từ vựng”; its explanatory copy stays on the following line. All 33 topic cards keep the same dedicated title/count row and subordinate description.
