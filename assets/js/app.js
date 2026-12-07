@@ -861,7 +861,7 @@ function renderTopicShowcase(){
   const active=topic.id===selectedTopic;
   return '<button type="button" class="topic-disc'+(active?' active':'')+'" data-topic="'+escapeHtml(topic.id)+'" aria-pressed="'+String(active)+'">'+
    '<span class="topic-disc-icon">'+icon('topic-'+topic.icon)+'</span>'+
-   '<span class="topic-disc-copy"><strong class="topic-disc-title">'+escapeHtml(topic.label)+'</strong><span class="topic-disc-count">'+topic.count.toLocaleString('vi-VN')+' từ</span><small>'+escapeHtml(topic.description)+'</small></span>'+
+   '<span class="topic-disc-copy"><span class="topic-disc-heading-line"><strong class="topic-disc-title">'+escapeHtml(topic.label)+'</strong><span class="topic-disc-count">'+topic.count.toLocaleString('vi-VN')+' từ</span></span><small>'+escapeHtml(topic.description)+'</small></span>'+
    '<span class="topic-disc-indicator" aria-hidden="true">'+icon('arrow-right')+'</span></button>';
  }).join('');
  host.innerHTML='<header class="topic-showcase-header"><div class="topic-showcase-heading"><p class="eyebrow">KHO TỪ VỰNG</p><h2>Khám phá theo chủ đề</h2><p>Chọn một ngữ cảnh để lọc và học từ vựng liên quan.</p></div><span class="topic-showcase-total">'+state.categories.length.toLocaleString('vi-VN')+' chủ đề</span></header><div class="topic-showcase-grid">'+cardMarkup+'</div>';
@@ -2576,7 +2576,7 @@ function bindResponsiveHeaderLayout(){
     clearProperties(host.querySelector('.global-search'),childProperties);
     clearProperties(host.querySelector('.device-greeting'),childProperties);
     clearProperties(host.querySelector('.install-guide-trigger'),childProperties);
-    const isPortrait=window.innerHeight>=window.innerWidth;
+    const isPortrait=portrait.matches;
     document.body.dataset.viewportOrientation=isPortrait?'portrait':'landscape';
     host.dataset.responsiveHeaderLayout=mobile.matches?'mobile':tablet.matches?'tablet':'desktop';
   };
