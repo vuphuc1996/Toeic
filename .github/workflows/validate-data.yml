@@ -86,6 +86,8 @@ jobs:
           done
           curl --fail --silent http://127.0.0.1:4173/ >/dev/null
           TOEIC_BASE_URL=http://127.0.0.1:4173 node tools/tests/uiux-browser-regression.mjs
+      - name: Flashcard fixed-10 contract
+        run: node tools/tests/flashcard-fixed-batch.mjs
       - name: Unit tests — baseline_ids
         run: python -m unittest discover -s tools/tests -p 'test_baseline_ids.py' -v
       - name: Unit tests — patch_data
@@ -475,7 +477,6 @@ jobs:
           node tools/tests/learning-assistant.mjs
           node tools/tests/robot-buddy.mjs
           node tools/tests/robot-buddy-streaming.mjs
-          node tools/tests/flashcard-fixed-batch.mjs
           node tools/tests/flashcard-senses.mjs
           node tools/tests/service-worker-update.mjs
           node tools/tests/robot-buddy-layout.mjs
