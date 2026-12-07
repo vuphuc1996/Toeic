@@ -181,6 +181,8 @@ try {
       pressedStateCount:cards.filter(card=>card.getAttribute('aria-pressed')===String(card.classList.contains('active'))).length,
       validSymbolCount:refs.filter(ref=>ref.startsWith('#icon-topic-')&&!!document.getElementById(ref.slice(1))).length,
       selectedCount:cards.filter(card=>card.classList.contains('active')).length,
+      titleFontSize:cards[0]?.querySelector('.topic-disc-title')?parseFloat(getComputedStyle(cards[0].querySelector('.topic-disc-title')).fontSize):0,
+      titleFontSizeToken:cards[0]?.querySelector('.topic-disc-title')?getComputedStyle(cards[0].querySelector('.topic-disc-title')).fontSize:'',
       countColor:count?getComputedStyle(count).color:'',gridDisplay:grid?getComputedStyle(grid).display:'',
       splitCopyRows:cards.every(card=>{
         const copy=card.querySelector('.topic-disc-copy'),title=card.querySelector('.topic-disc-title'),wordCount=card.querySelector('.topic-disc-count'),description=copy?.querySelector('small');
@@ -199,6 +201,7 @@ try {
   assert.notEqual(topicShowcase.countColor,'rgb(255, 255, 255)','topic counts must not use white text');
   assert.equal(topicShowcase.gridDisplay,'grid','topic cards use CSS grid');
   assert.equal(topicShowcase.splitCopyRows,true,'topic title, word count and description use separate rows');
+  assert.ok(topicShowcase.titleFontSize>=12.5&&topicShowcase.titleFontSize<=14.5,`topic card title should use the compact label scale (13px default), got ${topicShowcase.titleFontSize}px / ${topicShowcase.titleFontSizeToken}`, 'topic title sizing');
 
   assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),true,'desktop advanced filters stay visible by default');
   assert.equal(await page.locator('#dictionaryFilterSummary').isVisible(),false,'desktop hides the compact filter summary');
@@ -239,8 +242,10 @@ try {
       const search=document.querySelector('.global-search'),device=document.querySelector('#deviceGreeting');
       const topicCards=[...document.querySelectorAll('#topicShowcase .topic-disc')];
       const topicIcons=topicCards.map(card=>card.querySelector('.topic-disc-icon'));
+      const firstTopicRowTop=topicCards.length?Math.min(...topicCards.map(card=>card.getBoundingClientRect().top)):0;
+      const measuredTopicGridColumns=topicCards.filter(card=>Math.abs(card.getBoundingClientRect().top-firstTopicRowTop)<1).length;
       return {workspace:cols(root),topics:cols(topics),sideDisplay:getComputedStyle(side).display,
-        topicGridColumns:cols(document.querySelector('#topicShowcase .topic-showcase-grid')),
+        topicGridColumns:measuredTopicGridColumns,
         topicGridTemplate:getComputedStyle(document.querySelector('#topicShowcase .topic-showcase-grid')).gridTemplateColumns,
         topicGridExists:!!document.querySelector('#topicShowcase .topic-showcase-grid'),
         topicGridDisplay:getComputedStyle(document.querySelector('#topicShowcase .topic-showcase-grid')).display,
