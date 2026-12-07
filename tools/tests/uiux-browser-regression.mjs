@@ -483,7 +483,8 @@ try {
         topbarHeight:document.querySelector('.topbar').getBoundingClientRect().height,
         topbarToken:parseFloat(getComputedStyle(document.body).getPropertyValue('--ds-topbar-height')),
         mockHeaderTop:parseFloat(getComputedStyle(document.querySelector('.mock-exam-header')).top),
-        mockSidebarTop:parseFloat(getComputedStyle(document.querySelector('.mock-question-sidebar')).top)
+        mockSidebarTop:parseFloat(getComputedStyle(document.querySelector('.mock-question-sidebar')).top),
+        mockSidebarPosition:getComputedStyle(document.querySelector('.mock-question-sidebar')).position
       };
     });
     const expected=width<=380?1:width<=900?2:4;
@@ -498,7 +499,11 @@ try {
     assert.ok(measurement.documentWidth<=width+1,`${width}px: document has horizontal overflow`);
     assert.ok(Math.abs(measurement.topbarHeight-measurement.topbarToken)<=1,`${width}px: topbar height token does not match the rendered topbar`);
     assert.ok(Math.abs(measurement.mockHeaderTop-measurement.topbarHeight)<=1,`${width}px: Mock sticky header offset is not aligned with the topbar`);
-    assert.ok(Math.abs(measurement.mockSidebarTop-(measurement.topbarHeight+88))<=1,`${width}px: Mock question sidebar offset is not aligned with the header stack`);
+    if(width<=640){
+      assert.equal(measurement.mockSidebarPosition,'static',`${width}px: mobile question map must follow the question content rather than remain sticky`);
+    }else{
+      assert.ok(Math.abs(measurement.mockSidebarTop-(measurement.topbarHeight+88))<=1,`${width}px: Mock question sidebar offset is not aligned with the header stack`);
+    }
   }
 
   // The compact tablet rail must scroll to all 12 navigation destinations in landscape/short viewports.
