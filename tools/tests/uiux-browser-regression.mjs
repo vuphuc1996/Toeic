@@ -208,9 +208,11 @@ try {
   await page.setViewportSize({width:320,height:700});
   await page.waitForFunction(()=>window.innerWidth===320);
   const narrowTopicLayout=await page.evaluate(()=>{
-    const cards=[...(document.querySelectorAll('#topicShowcase .topic-showcase-grid [data-topic]')||[])];
-    const firstTop=cards[0]?.getBoundingClientRect().top||0;
-    const firstRowColumns=cards.filter(card=>Math.abs(card.getBoundingClientRect().top-firstTop)<1).length;
+    const grid=document.querySelector('#topicShowcase .topic-showcase-grid');
+    const cards=[...(grid?.querySelectorAll('[data-topic]')||[])];
+    const topicGridTemplate=grid?getComputedStyle(grid).gridTemplateColumns.trim():'';
+    const repeatMatch=topicGridTemplate.match(/^repeat\(\s*(\d+)\s*,/);
+    const columns=repeatMatch?Number(repeatMatch[1]):topicGridTemplate.split(/\s+/).filter(Boolean).length;
     const titleCountNoOverlap=cards.filter(card=>{
       const title=card.querySelector('.topic-disc-title'),count=card.querySelector('.topic-disc-count'),heading=card.querySelector('.topic-disc-heading-line');
       if(!title||!count||!heading)return false;
@@ -218,10 +220,10 @@ try {
       return titleRect.right<=countRect.left+1&&countRect.right<=headingRect.right+1&&count.scrollWidth<=count.clientWidth+1;
     }).length;
     const descriptionsHidden=cards.every(card=>{const small=card.querySelector('.topic-disc-copy > small');return !small||getComputedStyle(small).display==='none';});
-    return {cardCount:cards.length,firstRowColumns,titleCountNoOverlap,descriptionsHidden};
+    return {cardCount:cards.length,columns,topicGridTemplate,titleCountNoOverlap,descriptionsHidden};
   });
-  assert.equal(narrowTopicLayout.firstRowColumns,2,'320px phone keeps the topic showcase in two columns');
-  assert.equal(narrowTopicLayout.titleCountNoOverlap,33,'all 33 topic titles and word counts fit without overlap at 320px');
+  assert.equal(narrowTopicLayout.columns,2,'320px phone keeps the topic showcase in two columns: '+JSON.stringify(narrowTopicLayout));
+  assert.equal(narrowTopicLayout.titleCountNoOverlap,33,'all 33 topic titles and word counts fit without overlap at 320px: '+JSON.stringify(narrowTopicLayout));
   assert.equal(narrowTopicLayout.descriptionsHidden,true,'secondary descriptions are hidden on compact phone cards');
   await page.setViewportSize({width:1366,height:900});
   assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),true,'desktop advanced filters stay visible by default');
