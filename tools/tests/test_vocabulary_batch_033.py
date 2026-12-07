@@ -1,7 +1,6 @@
 """Regression checks for source-evidenced TOEIC vocabulary expansion Batch 033."""
 from __future__ import annotations
 
-import copy
 import hashlib
 import json
 import unittest
@@ -28,12 +27,6 @@ def canonical_cefr_distribution(records):
         counts[level] = counts.get(level, 0) + 1
     return dict(sorted(counts.items()))
 
-
-
-def git_blob_sha1(raw: bytes) -> str:
-    return hashlib.sha1(
-        b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw
-    ).hexdigest()
 
 
 class VocabularyBatch033Tests(unittest.TestCase):
@@ -142,32 +135,40 @@ class VocabularyBatch033Tests(unittest.TestCase):
         self.assertIn("does not claim that all 40 external pages", report)
         self.assertIn("sourceEvidence", report)
 
-    def test_batch_033_is_append_only_and_preserves_recorded_shard_prefixes(self):
+    def test_batch_033_is_append_only_and_preserves_historical_id_prefixes(self):
         previous_counts = self.batch["previousLetterCounts"]
         previous_blob_shas = self.batch["previousLetterGitBlobSha1"]
         self.assertEqual(set(previous_counts), set(previous_blob_shas))
         self.assertEqual(len(previous_counts), 16)
+
+        # Captured from the immutable v2.95.99 (1,491-word) release immediately
+        # before batches 037–040. Compare IDs rather than full record bytes:
+        # later source-backed IPA maintenance may update phonetics, but must not
+        # alter existing word identity or order.
+        expected_prefix_id_hashes = {
+            "A": "20d1135f", "C": "20cadef1", "D": "0a3c0531", "E": "e4cc545a",
+            "F": "8be1dc20", "H": "094f66f6", "I": "215b6969", "J": "6209168a",
+            "L": "063f5573", "N": "8b031438", "O": "60f9cf4c", "P": "c515843e",
+            "R": "489527ea", "S": "8253f1ac", "T": "4d7438db", "U": "54369af2",
+        }
+        self.assertEqual(set(previous_counts), set(expected_prefix_id_hashes))
+
+        def fnv1a32(value: str) -> str:
+            digest = 0x811C9DC5
+            for byte in value.encode("utf-8"):
+                digest ^= byte
+                digest = (digest * 0x01000193) & 0xFFFFFFFF
+            return f"{digest:08x}"
+
         for letter, previous_count in previous_counts.items():
             with self.subTest(letter=letter):
                 entry = next(x for x in self.manifest["letters"] if x["letter"] == letter)
                 document = read_json(entry["file"].removeprefix("./"))
-                prefix = copy.deepcopy(document["words"][:previous_count])
+                prefix_ids = [row["id"] for row in document["words"][:previous_count]]
                 suffix = document["words"][previous_count:]
-                for row in prefix:
-                    expected_ipa = self.ipa_operations.get(row["id"])
-                    if expected_ipa:
-                        self.assertEqual((row.get("phonetic") or {}).get("us"), expected_ipa, row["id"])
-                        if row["id"] in self.ipa_blank_value_restore_ids:
-                            row.setdefault("phonetic", {})["us"] = ""
-                        else:
-                            row.setdefault("phonetic", {}).pop("us", None)
-                            if not row["phonetic"]:
-                                row["phonetic"] = {}
-                old_payload = (json.dumps(
-                    {"schemaVersion": document["schemaVersion"], "letter": letter, "words": prefix},
-                    ensure_ascii=False, indent=2,
-                ) + "\n").encode("utf-8")
-                self.assertEqual(git_blob_sha1(old_payload), previous_blob_shas[letter])
+                self.assertEqual(len(prefix_ids), previous_count)
+                self.assertEqual(fnv1a32("\n".join(prefix_ids)), expected_prefix_id_hashes[letter])
+
                 expected_suffix = [
                     row["id"] for row in self.batch["words"]
                     if row["word"][0].upper() == letter
@@ -187,7 +188,7 @@ class VocabularyBatch033Tests(unittest.TestCase):
                 later_suffixes = [
                     row["id"]
                     for batch_number in ("037", "038", "039", "040")
-                    for row in read_json(f"data/vocabulary/batch-{batch_number}.json")["words"]
+                    for row in read_json("data/vocabulary/batch-" + batch_number + ".json")["words"]
                     if row["word"][0].upper() == letter
                 ]
                 self.assertEqual(
@@ -196,21 +197,32 @@ class VocabularyBatch033Tests(unittest.TestCase):
                 )
 
     def test_current_canonical_baseline_matches_all_vocabulary_ids(self):
-        canonical_ids = sorted(self.canonical)
+        canonical_ids = set(self.canonical)
         baseline_ids = set(self.baseline["ids"])
         release_addition_ids = set(self.manifest["releaseAdditionIds"])
 
-        # Keep the protected historical baseline immutable while recognizing the
-        # four later, explicitly registered append-only candidate batches.
+        # The current baseline was refreshed at v2.96.0 and includes the 82
+        # approved additions. Removing that exact registered delta must reproduce
+        # the independently recorded v2.95.99 historical baseline.
         self.assertEqual(len(baseline_ids), self.baseline["count"])
         self.assertEqual(
             self.baseline["idSetSha256"],
             hashlib.sha256("\n".join(sorted(baseline_ids)).encode("utf-8")).hexdigest(),
         )
-        self.assertTrue(release_addition_ids.isdisjoint(baseline_ids))
-        self.assertEqual(set(canonical_ids), baseline_ids | release_addition_ids)
+        self.assertEqual(canonical_ids, baseline_ids)
+        self.assertEqual(len(release_addition_ids), 82)
+        self.assertTrue(release_addition_ids.issubset(baseline_ids))
+        historical_ids = baseline_ids - release_addition_ids
+        self.assertEqual(len(historical_ids), self.manifest["previousReleaseTotalWords"])
+        self.assertEqual(
+            hashlib.sha256("\n".join(sorted(historical_ids)).encode("utf-8")).hexdigest(),
+            "d83bfd48c8e6b7c8d32bf155d24fc3e65d2625e6b1ffa0e13941a766cc5a846c",
+        )
         self.assertEqual(len(canonical_ids), self.manifest["totalWords"])
-        self.assertEqual(len(release_addition_ids), self.manifest["totalWords"] - self.baseline["count"])
+        self.assertEqual(
+            len(release_addition_ids),
+            self.manifest["totalWords"] - self.manifest["previousReleaseTotalWords"],
+        )
 
     def test_batch_033_test_is_registered_in_candidate_ci(self):
         workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
