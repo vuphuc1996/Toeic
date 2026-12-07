@@ -2,11 +2,12 @@
 
 - Active development/QA branch: candidate only. Protected main remains 256ca21461e78a7685bed773ddd622a64050e33a.
 - Runtime inventory: 1,573 canonical headwords, 32 topics, 26 A–Z shards and 44 JSON integrity fingerprints. US IPA: 1,443/1,573 populated (91.74%); 130 reviewed blanks remain under strict evidence policy.
-- Latest UI refinement (v64): state-aware Primary Hero Action leads the home screen; library inventory/CEFR metrics are progressively disclosed; Dictionary active filters are removable chips with live count; mobile bottom navigation has strengthened touch/safe-area treatment; Flashcards add 5/10/15-word sessions, preserve the chosen size for the next batch, and show a local 10-word daily goal using existing progress timestamps. Existing Dictionary split layout and mobile cards are retained.
-- App/data release remains v2.96.5; Service Worker UI cache is friendly-study-v64. v64 changes are limited to presentation and local-state rendering; no data or learning engine contract changed.
+- Latest UI refinement (v65): Flashcard / Micro-Learning is now fixed at exactly 10 unique words per session; no 5/10/15 selector or size override remains. Short topics are transparently topped up from the indexed whole-library pool; wrong-answer review includes the missed words and fills to 10; the next batch excludes the just-completed set. Priority ordering is overdue → weak/lapsed → never seen → remaining. Daily progress continues to count unique local-day flashProgress.lastSeen records after all ten cards have been viewed. The Flashcard surface, daily meter and topic discovery were refined with existing design tokens.
+- The fixed-10 and responsive-browser regressions run before historical data suites. The legacy Batch 033 regression now reconciles the protected 1,491-ID baseline with the four manifest-registered append-only batches 037–040. No canonical vocabulary, IndexedDB learner data/schema, question/choice IDs, answers, scoring or Mock eligibility changed.
+- App/data release remains v2.96.5; Service Worker UI cache is friendly-study-v65. Physical-device, installed-PWA propagation and screen-reader acceptance remain unverified until tested on target devices.
 
 - Design authority: design/design-profile.json, Friendly Study 3.1.0, owner-approved. This JSON profile is the source of truth.
-- Current Service Worker UI cache: friendly-study-v64; app/data release remains v2.96.5.
+- Current Service Worker UI cache: friendly-study-v65; app/data release remains v2.96.5.
 - Dictionary topic-card titles use the shared label role; every topic count is aligned beside the title in a compact, scaled metadata chip. The 1,573-word total no longer collides with the explanatory copy.
 - Browser regression asserts full-width title/count rows, true 2D non-overlap at 320px, shared metadata/action roles, the light action surface, learner-scale reset through Settings, mobile grid geometry and tablet portrait/landscape navigation offsets.
 - Dictionary responsive topic rules now have one owner: two columns through 1120px; compact fixed icon cards and hidden description/decoration on phones.
