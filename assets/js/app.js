@@ -2575,6 +2575,7 @@ function bindResponsiveHeaderLayout(){
   const clearProperties=(node,properties)=>properties.forEach(property=>node.style.removeProperty(property));
   const apply=()=>{
     if(!tablet.matches&&!mobile.matches){
+      host.dataset.responsiveHeaderLayout='desktop';
       clearProperties(host,hostProperties);
       clearProperties(search,childProperties);
       clearProperties(device,childProperties);
@@ -2582,6 +2583,7 @@ function bindResponsiveHeaderLayout(){
       return;
     }
     const isMobile=mobile.matches;
+    host.dataset.responsiveHeaderLayout=isMobile?'mobile':'tablet';
     host.style.setProperty('display','flex','important');
     host.style.justifyContent='stretch';
     host.style.alignItems='center';
@@ -2595,6 +2597,9 @@ function bindResponsiveHeaderLayout(){
     search.style.setProperty('max-width','none','important');
     device.style.setProperty('display','flex','important');
     device.style.setProperty('flex','1 1 0px','important');
+    device.style.setProperty('flex-grow','1','important');
+    device.style.setProperty('flex-shrink','1','important');
+    device.style.setProperty('flex-basis','0px','important');
     device.style.setProperty('width','auto','important');
     device.style.setProperty('min-width',isMobile?'76px':'170px','important');
     if(install){

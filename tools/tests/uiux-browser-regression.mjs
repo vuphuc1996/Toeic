@@ -252,6 +252,11 @@ try {
         headerActionsDisplay:getComputedStyle(document.querySelector('.topbar-actions')).display,
         headerSearchFlex:getComputedStyle(search).flex,
         headerDeviceFlex:getComputedStyle(device).flex,
+        headerDeviceFlexGrow:getComputedStyle(device).flexGrow,
+        headerDeviceMinWidth:getComputedStyle(device).minWidth,
+        headerDeviceInlineStyle:device?.getAttribute('style')||'none',
+        headerResponsiveState:document.querySelector('.topbar-actions')?.dataset.responsiveHeaderLayout||'none',
+        headerHostInlineStyle:document.querySelector('.topbar-actions')?.getAttribute('style')||'none',
         overflow:root?root.scrollWidth>root.clientWidth+1:true,
         pageOverflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1};
     });
@@ -271,7 +276,7 @@ try {
     assert.equal(layout.pageOverflow,false,width+'px page has no horizontal overflow');
     assert.ok(layout.headerDeviceDisplay!=='none',width+'px device greeting remains visible');
     if(width>1120)assert.ok(Math.abs(layout.headerSearchWidth-layout.headerDeviceWidth)<=12,width+'px desktop header panels remain balanced');
-    else assert.ok(layout.headerDeviceWidth>layout.headerSearchWidth,width+'px tablet/mobile allocates more width to device: search='+layout.headerSearchWidth.toFixed(1)+'px device='+layout.headerDeviceWidth.toFixed(1)+'px display='+layout.headerActionsDisplay+' flex='+layout.headerSearchFlex+'/'+layout.headerDeviceFlex+' mq='+layout.headerTabletMedia+' viewport='+JSON.stringify(layout.headerViewport));
+    else assert.ok(layout.headerDeviceWidth>layout.headerSearchWidth,width+'px tablet/mobile allocates more width to device: search='+layout.headerSearchWidth.toFixed(1)+'px device='+layout.headerDeviceWidth.toFixed(1)+'px display='+layout.headerActionsDisplay+' flex='+layout.headerSearchFlex+'/'+layout.headerDeviceFlex+' grow='+layout.headerDeviceFlexGrow+' min='+layout.headerDeviceMinWidth+' state='+layout.headerResponsiveState+' style='+layout.headerDeviceInlineStyle+' host='+layout.headerHostInlineStyle+' mq='+layout.headerTabletMedia+' viewport='+JSON.stringify(layout.headerViewport));
     await page.waitForFunction(w=>{const compact=window.matchMedia('(max-width:900px)').matches,rows=document.querySelectorAll('#wordTableBody > tr').length,cards=document.querySelectorAll('#wordCardList > .word-card').length;return w<=900?(compact&&rows===0&&cards>0):(!compact&&rows>0&&cards===0);},width);
   }
 
