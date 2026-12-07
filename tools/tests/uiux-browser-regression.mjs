@@ -242,6 +242,11 @@ try {
       return {workspace:cols(root),topics:cols(topics),sideDisplay:getComputedStyle(side).display,
         topicGridColumns:cols(document.querySelector('#topicShowcase .topic-showcase-grid')),
         topicGridTemplate:getComputedStyle(document.querySelector('#topicShowcase .topic-showcase-grid')).gridTemplateColumns,
+        topicGridExists:!!document.querySelector('#topicShowcase .topic-showcase-grid'),
+        topicGridDisplay:getComputedStyle(document.querySelector('#topicShowcase .topic-showcase-grid')).display,
+        topicGridInlineStyle:document.querySelector('#topicShowcase .topic-showcase-grid')?.getAttribute('style')||'none',
+        topicGridMediaMatch:window.matchMedia('(max-width:640px)').matches,
+        dictionaryPageActive:document.querySelector('#page-dictionary')?.classList.contains('active')||false,
         topicIndicatorVisibleCount:[...document.querySelectorAll('#topicShowcase .topic-disc-indicator')].filter(el=>getComputedStyle(el).display!=='none').length,
         topicIconsSquare:topicIcons.length>0&&topicIcons.every(el=>{const r=el.getBoundingClientRect();return Math.abs(r.width-r.height)<=1&&r.width<=32;}),
 
@@ -278,7 +283,7 @@ try {
       assert.equal(layout.topicRailVisible,false,width+'px desktop hides swipe rail');
     }else{
       if(width<=640){
-        assert.equal(layout.topicGridColumns,2,width+'px Dictionary topic cards remain in a compact two-column grid');
+        assert.equal(layout.topicGridColumns,2,width+'px Dictionary topic cards need two columns; columns='+layout.topicGridColumns+' template='+layout.topicGridTemplate+' display='+layout.topicGridDisplay+' media='+layout.topicGridMediaMatch+' active='+layout.dictionaryPageActive+' inline='+layout.topicGridInlineStyle);
         assert.equal(layout.topicIndicatorVisibleCount,0,width+'px topic cards hide the redundant trailing action arrow');
         assert.equal(layout.topicIconsSquare,true,width+'px topic icon containers remain compact squares');
       }
