@@ -205,6 +205,25 @@ try {
   assert.ok(topicShowcase.countFontSize>=10.5&&topicShowcase.countFontSize<=12.5,'topic count uses the shared compact metadata scale, got '+topicShowcase.countFontSize+'px');
   assert.ok(topicShowcase.titleFontSize>=12.5&&topicShowcase.titleFontSize<=14.5,`topic card title should use the compact label scale (13px default), got ${topicShowcase.titleFontSize}px / ${topicShowcase.titleFontSizeToken}`, 'topic title sizing');
 
+  await page.setViewportSize({width:320,height:700});
+  await page.waitForFunction(()=>window.innerWidth===320);
+  const narrowTopicLayout=await page.evaluate(()=>{
+    const cards=[...(document.querySelectorAll('#topicShowcase .topic-showcase-grid [data-topic]')||[])];
+    const firstTop=cards[0]?.getBoundingClientRect().top||0;
+    const firstRowColumns=cards.filter(card=>Math.abs(card.getBoundingClientRect().top-firstTop)<1).length;
+    const titleCountNoOverlap=cards.filter(card=>{
+      const title=card.querySelector('.topic-disc-title'),count=card.querySelector('.topic-disc-count'),heading=card.querySelector('.topic-disc-heading-line');
+      if(!title||!count||!heading)return false;
+      const titleRect=title.getBoundingClientRect(),countRect=count.getBoundingClientRect(),headingRect=heading.getBoundingClientRect();
+      return titleRect.right<=countRect.left+1&&countRect.right<=headingRect.right+1&&count.scrollWidth<=count.clientWidth+1;
+    }).length;
+    const descriptionsHidden=cards.every(card=>{const small=card.querySelector('.topic-disc-copy > small');return !small||getComputedStyle(small).display==='none';});
+    return {cardCount:cards.length,firstRowColumns,titleCountNoOverlap,descriptionsHidden};
+  });
+  assert.equal(narrowTopicLayout.firstRowColumns,2,'320px phone keeps the topic showcase in two columns');
+  assert.equal(narrowTopicLayout.titleCountNoOverlap,33,'all 33 topic titles and word counts fit without overlap at 320px');
+  assert.equal(narrowTopicLayout.descriptionsHidden,true,'secondary descriptions are hidden on compact phone cards');
+  await page.setViewportSize({width:1366,height:900});
   assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),true,'desktop advanced filters stay visible by default');
   assert.equal(await page.locator('#dictionaryFilterSummary').isVisible(),false,'desktop hides the compact filter summary');
 
