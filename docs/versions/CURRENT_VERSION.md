@@ -1,3 +1,10 @@
+## v2.96.5 UI/UX follow-up — tablet header grid owner, cache v60 (2026-12-07)
+
+- Tablet header tracks are centralized on the live responsive state; duplicate grid-track declarations were removed.
+- Browser diagnostics include the actual tablet grid template and header action-container width.
+- Service Worker UI cache: `friendly-study-v60`; app/data release remains `v2.96.5`.
+- No vocabulary data, learner IndexedDB records/schema, question identifiers, answers, scoring, Mock eligibility or study flow changed.
+
 ## v2.96.5 UI/UX follow-up — topic count alignment, compact data controls and design roles, cache v59 (2026-12-07)
 
 - Dictionary topic cards place the word count in the same heading row as the title; descriptive copy remains below on larger screens and is hidden on narrow phones to avoid crowding.
