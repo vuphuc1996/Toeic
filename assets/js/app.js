@@ -795,6 +795,8 @@ function updateOverview(){
   const categories=state.categories||[];
   $('#metricWords').textContent=words.length.toLocaleString('vi-VN');
   $('#metricTopics').textContent=categories.length.toLocaleString('vi-VN');
+  const libraryMeta=$('#dashboardLibraryMeta');
+  if(libraryMeta)libraryMeta.textContent=`${words.length.toLocaleString('vi-VN')} từ vựng · ${categories.length.toLocaleString('vi-VN')} chủ đề · Phân bố CEFR`;
   const levels=['A1','A2','B1','B2','C1'];
   const categoryIds=new Set(categories.map(category=>category.id));
   const cefrStats=new Map(levels.map(level=>[level,{words:0,topics:new Set()}]));
@@ -1029,11 +1031,20 @@ function renderDictionary(){
  }));
  const list=filteredWords();$('#resultCount').textContent=`${list.length.toLocaleString('vi-VN')} từ vựng`;
  const topic=$('#topicFilter').value,pos=$('#posFilter').value,level=$('#cefrFilter')?.value||'',source=$('#dictionarySourceFilter')?.value||'all';
- const activeFilters=[state.activeLetter||'',topic||'',pos||'',level||'',source==='base'?'Từ điển gốc':source==='personal'?'Từ cá nhân':''].filter(Boolean);
-
- const activeFilterLabel=activeFilters.join(' · ');
- $('#activeFilters').textContent=activeFilterLabel;
- const summary=$('#dictionaryFilterSummary');if(summary)summary.textContent=activeFilterLabel||'Chủ đề · chữ cái · CEFR · loại từ · nguồn';
+ const posLabels={n:'Danh từ',v:'Động từ',adj:'Tính từ',adv:'Trạng từ',prep:'Giới từ',conj:'Liên từ',pron:'Đại từ'};
+ const activeFilters=[
+  state.activeLetter?{key:'letter',label:`Chữ cái: ${state.activeLetter}`}:null,
+  topic?{key:'topic',label:`Chủ đề: ${state.categories.find(item=>item.id===topic)?.label||topic}`}:null,
+  pos?{key:'pos',label:`Loại từ: ${posLabels[pos]||pos}`}:null,
+  level?{key:'level',label:`CEFR: ${level}`}:null,
+  source!=='all'?{key:'source',label:`Nguồn: ${source==='base'?'Từ điển gốc':'Từ cá nhân'}`}:null
+ ].filter(Boolean);
+ const activeFilterHost=$('#activeFilters');
+ if(activeFilterHost)activeFilterHost.innerHTML=activeFilters.map(filter=>`<button type="button" class="dictionary-active-filter-chip" data-filter-remove="${filter.key}" aria-label="Bỏ bộ lọc ${escapeHtml(filter.label)}"><span>${escapeHtml(filter.label)}</span><span class="dictionary-active-filter-close" aria-hidden="true">×</span></button>`).join('')+(activeFilters.length?'<button type="button" class="dictionary-active-filter-clear" data-filter-remove="all">Xóa tất cả</button>':'');
+ const filterCount=$('#dictionaryFilterCount');
+ if(filterCount){filterCount.textContent=String(activeFilters.length);filterCount.hidden=activeFilters.length===0;}
+ const summary=$('#dictionaryFilterSummary');
+ if(summary)summary.textContent=activeFilters.length?`${activeFilters.length} điều kiện đang bật`:'Chủ đề · Chữ cái · CEFR · Loại từ · Nguồn';
  const compactLayout=window.matchMedia('(max-width:900px)').matches;
  if(compactLayout){
   $('#wordTableBody').replaceChildren();
@@ -1706,6 +1717,34 @@ async function updatePracticeProgress(wordId, correct, input) {
   await dbSet('studyProgress',state.progress);
   updatePracticeStats();
 }
+function renderDashboardPrimaryAction(dueCount=state.dashboardDueCount||0) {
+  const eyebrow=$('#homeHeroEyebrow'),title=$('#homeHeroTitle'),description=$('#homeHeroDescription');
+  const primary=$('#homePrimaryAction'),secondary=$('#homeHeroSecondary');
+  state.dashboardDueCount=Math.max(0,Number(dueCount)||0);
+  if(!eyebrow||!title||!description||!primary)return;
+  let recommendation;
+  if(state.pendingMockResult){
+    recommendation={eyebrow:'BÀI THI ĐANG CHỜ XEM KẾT QUẢ',title:'Hoàn tất phần đánh giá của bạn',description:'Bài thi đã có kết quả đang chờ được xem lại. Mở lại để kiểm tra Listening, Reading và các câu trả lời.',action:'Xem kết quả',page:'mock'};
+  }else if(state.mockExam?.status==='active'){
+    recommendation={eyebrow:'BẠN ĐANG CÓ BÀI THI DỞ',title:'Tiếp tục bài thi đang thực hiện',description:'Quay lại phòng thi để tiếp tục từ trạng thái đã lưu trên thiết bị.',action:'Tiếp tục bài thi',page:'mock'};
+  }else if(state.practiceReviewPending||state.pendingSinglePractice||state.autoAdvanceWaiting){
+    recommendation={eyebrow:'PHIÊN HỌC CHƯA HOÀN TẤT',title:'Tiếp tục phần giải thích đang mở',description:'Hoàn tất bước xem lại câu trả lời trước khi chuyển sang nội dung tiếp theo.',action:'Tiếp tục học',page:'practice'};
+  }else if(state.dashboardDueCount>0){
+    recommendation={eyebrow:'ƯU TIÊN HÔM NAY',title:'Bạn có nội dung cần ôn tập',description:`Có ${state.dashboardDueCount.toLocaleString('vi-VN')} từ cần học hoặc ôn lại theo tiến độ đang lưu. Hoàn thành một lượt ngắn trước khi học nội dung mới.`,action:'Ôn tập ngay',page:'practice'};
+  }else{
+    recommendation={eyebrow:'GỢI Ý CHO HÔM NAY',title:'Khám phá thêm từ vựng TOEIC',description:'Chưa có nội dung đến hạn theo dữ liệu hiện tại. Bạn có thể học từ mới hoặc tiếp tục một kỹ năng mình muốn cải thiện.',action:'Khám phá từ vựng',page:'dictionary'};
+  }
+  eyebrow.textContent=recommendation.eyebrow;
+  title.textContent=recommendation.title;
+  description.textContent=recommendation.description;
+  primary.dataset.go=recommendation.page;
+  primary.setAttribute('aria-label',recommendation.action);
+  primary.innerHTML=escapeHtml(recommendation.action)+' '+icon('arrow-right','ui-icon button-icon');
+  if(secondary){
+    secondary.dataset.go='progress';
+    secondary.textContent='Xem phân tích tiến độ →';
+  }
+}
 function updatePracticeStats() {
   const validIds=new Set(state.words.map(w=>w.id));
   const entries=Object.entries(state.progress).filter(([id])=>validIds.has(id)).map(([,p])=>p);
@@ -1717,6 +1756,7 @@ function updatePracticeStats() {
   $('#homeReviewed').textContent=reviewed.toLocaleString('vi-VN');
   $('#homeAccuracy').textContent=`${reviewed?Math.round(correct/reviewed*100):0}%`;
   $('#homeDue').textContent=due.toLocaleString('vi-VN');
+  renderDashboardPrimaryAction(due);
   $('#practiceAccuracy').textContent=`${reviewed?Math.round(correct/reviewed*100):0}%`;
   $('#practiceDue').textContent=due.toLocaleString('vi-VN');
   $('#practiceMastered').textContent=mastered.toLocaleString('vi-VN');
@@ -2002,8 +2042,8 @@ function renderReminderStatus() {
     if(!enabled)info.textContent='Nhắc nhở đang tắt. Bật để bắt đầu chu kỳ.';
     else if(permission==='unsupported')info.textContent='Thiết bị/trình duyệt không hỗ trợ thông báo hệ thống. Popup trong website vẫn hoạt động khi trang đang mở.';
     else if(permission==='denied')info.textContent='Bạn đã chặn thông báo. Hãy cho phép Notifications trong cài đặt của trình duyệt hoặc thiết bị.';
-    else if(permission!=='granted')info.textContent='Bộ đếm cục bộ đã bật. Cấp quyền Notifications để hiển thị thông báo hệ thống khi ứng dụng còn hoạt động.';
-    else info.textContent=`Đã cấp quyền thông báo hệ thống. ${state.reminder.nextAt?`Lượt nhắc tiếp theo: ${formatRemaining(state.reminder.nextAt-Date.now())}.`:'Đang chuẩn bị chu kỳ nhắc.'}`;
+    else if(permission!=='granted')info.textContent='Lịch nhắc được lưu cục bộ và chỉ được kiểm tra khi ứng dụng đang hoạt động. Cấp quyền Notifications để có thể hiển thị thông báo hệ thống trong lúc đó.';
+    else info.textContent=`Đã cấp quyền thông báo. Bộ hẹn giờ chỉ được kiểm tra khi ứng dụng đang hoạt động; không đảm bảo gửi đúng giờ khi đã đóng ứng dụng. ${state.reminder.nextAt?`Lần kiểm tra tiếp theo: ${formatRemaining(state.reminder.nextAt-Date.now())}.`:'Đang chuẩn bị chu kỳ nhắc.'}`;
   }
   const help=$('#notificationPlatformHelp');
   if(help){
@@ -2635,6 +2675,19 @@ function bindEvents(){
   ['dictionarySearch','topicFilter','posFilter','cefrFilter','dictionarySourceFilter'].forEach(id=>$('#'+id).addEventListener('input',()=>{if(id==='topicFilter')syncTopicShowcaseSelection();renderDictionary();}));
   $('#dictionarySourceFilter').addEventListener('change',renderDictionary);
   $('#resetFilters').addEventListener('click',()=>{state.activeLetter='';$('#dictionarySearch').value='';$('#topicFilter').value='';$('#posFilter').value='';$('#cefrFilter').value='';$('#dictionarySourceFilter').value='all';syncTopicShowcaseSelection();renderDictionary();});
+  $('#activeFilters')?.addEventListener('click',event=>{
+    const button=event.target.closest('[data-filter-remove]');
+    if(!button)return;
+    const key=button.dataset.filterRemove;
+    if(key==='all'){ $('#resetFilters')?.click(); return; }
+    if(key==='letter')state.activeLetter='';
+    else if(key==='topic')$('#topicFilter').value='';
+    else if(key==='pos')$('#posFilter').value='';
+    else if(key==='level')$('#cefrFilter').value='';
+    else if(key==='source')$('#dictionarySourceFilter').value='all';
+    syncTopicShowcaseSelection();
+    renderDictionary();
+  });
   const openDictionaryRow=(event)=>{
     const explicit=event.target.closest('[data-detail]');
     const row=event.target.closest('[data-word-row]');
@@ -4642,6 +4695,7 @@ async function init(){
     await initializePractice();
     startupStage='khôi phục trạng thái bài thi';
     loadMockState();
+    updatePracticeStats();
     if(state.pendingMockResult&&!state.pendingSinglePractice)showPendingMockResult();
     startupStage='khởi tạo Robot Buddy';
     await initializeRobotCompanion();
