@@ -5,7 +5,7 @@
 - Design authority: design/design-profile.json, Friendly Study 3.0.0, owner-approved. This JSON profile is the source of truth.
 - Current Service Worker UI cache: friendly-study-v58; app/data release remains v2.96.5.
 - Dictionary topic-card titles now use the 13px default label token instead of the oversized 17–19px general card-title token; learner font scaling remains supported.
-- Browser regression asserts compact topic-title typography and measures grid columns from actual card positions.
+- Browser regression asserts compact topic-title typography and reads mobile grid columns from the CSS `repeat()` count, with geometry as a fallback.
 - Dictionary topic-grid breakpoint ownership is consolidated: two columns through 1120px; compact fixed icon cards and hidden decoration on phones.
 - Mobile Dictionary topic grid explicitly overrides legacy cascade: two columns down to 320px, fixed square icons, no decorative trailing indicator.
 - Mobile Dictionary topics: compact two-column cards, fixed square icons, no redundant trailing arrow, secondary descriptions hidden at phone widths.
