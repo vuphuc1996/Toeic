@@ -1281,12 +1281,13 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 
 /* Compact page descriptions consistently across the learning workspace. */
 .page-heading>div>.muted {
-  max-width:none;
+  max-width:68ch;
   font-size:var(--ds-font-caption);
-  line-height:1.4;
-  white-space:nowrap;
-  overflow:hidden;
-  text-overflow:ellipsis;
+  line-height:var(--ds-line-caption);
+  white-space:normal;
+  overflow:visible;
+  text-overflow:clip;
+  overflow-wrap:anywhere;
 }
 @media(max-width:820px) {
   .page-heading>div>.muted {
