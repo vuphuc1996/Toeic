@@ -254,3 +254,7 @@ The browser suite at the audit snapshot reached tablet orientation and exposed a
 
 ### Tablet portrait cascade reinforcement — 2026-12-07
 The cache-generation bump to `friendly-study-v52` did not change the 700×900 Chromium result: sidebar and bottom navigation were in portrait mode, while the content margin still measured 76px. The portrait and landscape body-orientation selectors now set the main offset explicitly with `!important` so their live orientation state wins over legacy 76px rules. The browser assertion also reports the body orientation attribute, CSS media query state and any inline margin should the issue recur. Exact-SHA verification is pending.
+
+
+### Browser cascade diagnostic — pending exact-SHA verification
+The tablet portrait assertion now captures the matching CSS rules that declare `margin-left`, along with media conditions, priority, computed logical margin and whether the explicit portrait selector matches. This diagnostic is intended to identify the actual cascade winner before changing layout ownership.
