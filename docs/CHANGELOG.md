@@ -1,7 +1,7 @@
 ## Dictionary topic typography correction — cache generation v58 (2026-12-07)
 
 - Reduced per-topic card titles from the general 17–19px `card-title` token to the 13px `label` token at the default scale, retaining learner-controlled font scaling. The section heading and typography in other modules are unchanged.
-- Browser regression now asserts the measured topic title size and counts actual topic cards in the first grid row rather than splitting the CSS `repeat()` expression on whitespace.
+- Browser regression asserts the measured topic title size and reads the explicit column count from CSS `repeat()` (with visible first-row geometry as a fallback), avoiding whitespace-based parsing of the CSS expression.
 - Service Worker UI cache advanced to `friendly-study-v58`; app/data release remains `v2.96.5`. Vocabulary, learner IndexedDB and assessment data contracts are unchanged.
 
 ## Single responsive topic-grid owner — cache generation v57 (2026-12-07)
