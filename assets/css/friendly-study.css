@@ -1245,7 +1245,7 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 @media (min-width:641px) and (max-width:1120px) {
   .topbar { gap:8px; padding-inline:clamp(12px,2vw,22px); }
   .breadcrumb { min-width:0; flex:0 1 38%; gap:6px; font-size:var(--ds-font-caption); white-space:nowrap; }
-  .topbar-actions { width:auto; flex:1 1 62%; grid-template-columns:minmax(90px,.7fr) 34px minmax(170px,1.3fr); gap:7px; }
+  .topbar-actions { width:auto; flex:1 1 62%; grid-template-columns:minmax(90px,38%) 34px minmax(170px,1fr); gap:7px; }
   .topbar-actions .global-search{grid-column:1;min-width:0}
   .topbar-actions .install-guide-trigger{grid-column:2;width:34px;min-width:34px;height:34px;justify-self:center}
   .topbar-actions .device-greeting{grid-column:3;min-width:0;width:100%}
@@ -1528,7 +1528,7 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 .data-filter-disclosure>summary strong,.dictionary-advanced-filters>summary strong{font-size:var(--ds-font-label)}
 .dictionary-advanced-filters>summary span{font-size:var(--ds-font-caption)}
 @media(max-width:1120px){
- .topbar-actions{grid-template-columns:minmax(90px,.7fr) 34px minmax(170px,1.3fr)}
+ .topbar-actions{grid-template-columns:minmax(90px,38%) 34px minmax(170px,1fr)}
  .topbar-actions .global-search{grid-column:1}
  .topbar-actions .install-guide-trigger{grid-column:2;width:34px;min-width:34px;height:34px}
  .topbar-actions .device-greeting{grid-column:3;width:100%}
