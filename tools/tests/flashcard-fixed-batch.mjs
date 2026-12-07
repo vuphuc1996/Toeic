@@ -66,7 +66,7 @@ assert.ok(resultEvents, 'Flashcard result actions must be delegated once');
 assert.match(resultEvents[0], /previousIds/);
 assert.match(resultEvents[0], /previousCorrectIds/);
 assert.match(resultEvents[0], /startFlashSession\(topic,wrongIds,previousCorrectIds,\{reviewOnly:true\}\)/);
-assert.match(resultEvents[0], /\.\.\.\(ss\?\.batchExcludeIds\?\.\?\[\]\)/);
+assert.match(resultEvents[0], /\.\.\.\(ss\?\.batchExcludeIds\|\|\[\]\)/);
 assert.equal((app.match(/\$\('#flashTopicGrid'\)\?\.addEventListener\('click'/g) || []).length, 1,
   'topic activation must have exactly one delegated listener');
 
