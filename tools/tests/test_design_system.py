@@ -108,6 +108,9 @@ class DesignSystemTests(unittest.TestCase):
         self.assertIn("body #page-data .data-info-summary > .data-meta-label", CSS)
         self.assertIn("body .read-only-label", CSS)
         self.assertIn("font-size:var(--ds-font-meta)", CSS)
+        self.assertIn("body #page-dictionary .dictionary-word-badges .source-badge", CSS)
+        self.assertIn("body #page-dictionary .dictionary-word-badges .cefr-badge", CSS)
+
         self.assertIn("body .row-action:not(.icon-action)", CSS)
         self.assertIn("font-size:var(--ds-font-action-compact)", CSS)
         self.assertIn("background:var(--ds-color-surface-tint)", CSS)
@@ -116,10 +119,10 @@ class DesignSystemTests(unittest.TestCase):
         self.assertIn("#page-data .source-badge.base { padding:2px 6px; }", FRIENDLY_CSS)
         self.assertNotIn("#page-data .source-badge.base { padding:2px 6px; border-radius", FRIENDLY_CSS)
         self.assertIn("#page-data .row-action-create { min-width:0; }", FRIENDLY_CSS)
-        self.assertNotRegex(APP_CSS, r"\\.source-badge\\{[^}]*font-size:")
-        self.assertNotRegex(APP_CSS, r"\\.read-only-label\\{[^}]*font-size:")
-        self.assertNotRegex(FRIENDLY_CSS, r"\\.dictionary-word-badges \\.source-badge,[^{]+\\{[^}]*font-size:")
-        self.assertNotRegex(FRIENDLY_CSS, r"\\.dictionary-word-pos-cell \\.pos-tag,[^{]+\\{[^}]*font-size:")
+        self.assertNotRegex(APP_CSS, r"\.source-badge\{[^}]*font-size:")
+        self.assertNotRegex(APP_CSS, r"\.read-only-label\{[^}]*font-size:")
+        self.assertNotRegex(FRIENDLY_CSS, r"\.dictionary-word-badges \.source-badge,[^{]+\{[^}]*font-size:")
+        self.assertNotRegex(FRIENDLY_CSS, r"\.dictionary-word-pos-cell \.pos-tag,[^{]+\{[^}]*font-size:")
 
 
     def test_topic_heading_row_stretches_and_keeps_count_separate(self):
