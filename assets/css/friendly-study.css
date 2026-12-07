@@ -1537,3 +1537,26 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
  .topbar-actions{grid-template-columns:minmax(66px,.72fr) 30px minmax(76px,1.28fr)}
  .topbar-actions .install-guide-trigger{width:30px;min-width:30px;height:30px}
 }
+
+
+/* Exact responsive header contract: tablet/device identity gets the larger column. */
+@media (min-width:641px) and (max-width:1120px){
+  header.topbar .topbar-actions{
+    display:grid!important;
+    grid-template-columns:minmax(90px,38%) 34px minmax(170px,1fr)!important;
+    column-gap:7px;
+  }
+  header.topbar .topbar-actions .global-search{grid-column:1;width:100%;min-width:0}
+  header.topbar .topbar-actions .install-guide-trigger{grid-column:2;width:34px;min-width:34px;justify-self:center}
+  header.topbar .topbar-actions .device-greeting{grid-column:3;width:100%;min-width:0;justify-self:stretch}
+}
+@media (max-width:640px){
+  header.topbar .topbar-actions{
+    display:grid!important;
+    grid-template-columns:minmax(66px,36%) 30px minmax(76px,1fr)!important;
+    column-gap:5px;
+  }
+  header.topbar .topbar-actions .global-search{grid-column:1;width:100%;min-width:66px}
+  header.topbar .topbar-actions .install-guide-trigger{grid-column:2;width:30px;min-width:30px}
+  header.topbar .topbar-actions .device-greeting{grid-column:3;width:100%;min-width:0}
+}
