@@ -1,4 +1,9 @@
-## Responsive heading correction — cache generation v53 (2026-12-07)
+## Mobile header simplification — cache generation v54 (2026-12-07)
+
+- Mobile (≤640px) now removes the redundant device/OS greeting card, gives the global search a usable flexible width, and keeps only the optional install action beside it.
+- Tablet (641–1120px) gives the device identity panel more room than search; desktop keeps balanced search and device panels.
+- Browser regression now checks mobile header track count, greeting visibility, and a minimum usable search/input width.
+- Service Worker UI cache advanced to `friendly-study-v54`; application/data release remains `v2.96.5`. Vocabulary, IndexedDB learner data/schema, question/choice IDs, answer keys, scoring and Mock eligibility are unchanged.
 
 - Long Reading page summary now wraps naturally instead of being clipped to one line.
 - Service Worker UI cache advanced from `friendly-study-v52` to `friendly-study-v53` to deliver the updated CSS.
