@@ -13,6 +13,15 @@ The product already has a coherent visual direction and an owner-approved design
 This audit is a source and test-coverage review. It does not claim physical iPad/iPhone/Android testing. The latest exact-SHA GitHub Actions run at the audit snapshot failed before the browser suite because Markdown files contained trailing whitespace; the Pages build and deployment completed successfully. The whitespace is corrected in the follow-up documentation commit. Browser regression must be rerun on that new commit before source acceptance.
 
 
+## Follow-up refinement — Friendly Study 3.1.0 / cache v62 (2026-12-07)
+
+- The all-vocabulary card now has a dedicated full-width heading row so “Tất cả từ vựng” and the live total appear together. The supporting sentence moves below the heading. This same card anatomy is used by every topic, allowing longer labels to wrap while keeping the count in its own column.
+- Centralized the remaining small text paths touched by this review: source/read-only status, create-copy action, Dictionary source/CEFR badges and dense POS/topic tags now use shared design-system typography roles. Feature CSS retains layout, spacing, wrapping and semantic color differences; it no longer owns fixed 8–10px typography for these components.
+- The create-copy action is a secondary surface (#EDF4FC), not a filled primary call-to-action. Its shared 12.5px base token scales with the learner's 1x/1.125x/1.25x preference. Regression resets the scale through the actual Settings control before measuring the base role.
+- This improves scan order and legibility for both foundational learners and TOEIC practice: title and action are distinct, metadata remains subordinate, and no essential explanatory copy is overlaid by a count.
+- The broader three-layer CSS migration is still not complete. app.css remains the legacy component layer, design-system.css owns reusable visual roles, and friendly-study.css owns feature composition/responsive geometry. Extend token-ratchet coverage only after a reviewed baseline; keep semantic skill/feedback color exceptions and preserve learner text scaling.
+- Service Worker cache is v62; application/data release remains v2.96.5. No vocabulary/data model, learner IndexedDB, assessment, scoring, Mock or study-flow logic changed. Exact-SHA CI remains the acceptance gate; physical-device and assistive-technology checks remain manual gates.
+
 ## Follow-up refinement — Friendly Study 3.1.0 / cache v61 (2026-12-07)
 
 ### Concrete user-facing corrections
