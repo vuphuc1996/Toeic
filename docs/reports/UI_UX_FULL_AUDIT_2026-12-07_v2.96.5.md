@@ -13,6 +13,33 @@ The product already has a coherent visual direction and an owner-approved design
 This audit is a source and test-coverage review. It does not claim physical iPad/iPhone/Android testing. The latest exact-SHA GitHub Actions run at the audit snapshot failed before the browser suite because Markdown files contained trailing whitespace; the Pages build and deployment completed successfully. The whitespace is corrected in the follow-up documentation commit. Browser regression must be rerun on that new commit before source acceptance.
 
 
+## Follow-up refinement — Friendly Study 3.1.0 / cache v61 (2026-12-07)
+
+### Concrete user-facing corrections
+
+- The 33 Dictionary topic cards share one full-width heading row: title takes the flexible column, word count takes its own intrinsic-width column, and the description remains underneath. Titles can wrap; the test uses two-dimensional rectangle intersection rather than assuming title and count must always stay on one baseline at extreme widths.
+- The Data Management status “GỐC · CHỈ ĐỌC” and source badges use the shared 11.5px scaled metadata role. “Tạo bản cá nhân” uses the 12.5px compact-action role and a quieter #EDF4FC secondary surface; coarse pointers retain touch target sizing. Removed the later page-specific rules that were reintroducing 9px/10px type and a stronger blue fill.
+- Reasserted the tablet portrait content shell at the final responsive cascade: portrait content starts at the viewport edge with the five-item bottom navigation, while landscape retains the 76px icon rail.
+- The source review confirms that design-system.css is the owner for reusable typography and component treatments; friendly-study.css should own feature-level composition and responsive geometry. The legacy app.css migration remains incremental and needs its own selector inventory and baseline.
+
+### System-wide design judgment
+
+Friendly Study already has the right design foundation for a broad learner audience: a local system font, three readable learner text scales, a 16px body / 14px supporting / 13px label hierarchy, restrained navy/blue navigation, semantic skill tints, consistent surfaces/radii, visible focus and reduced-motion support. Preserve that system rather than creating a second visual theme.
+
+Beginner-friendly and exam-ready UI should follow these priorities:
+1. Learning copy, instructions, examples, answer options and Reading/Listening passages stay readable at the selected learner scale; compact metadata tokens are only for counts, source/status labels and dense table actions.
+2. Each card has one clear hierarchy: title first, count/status second, explanation third, action last. Avoid placing numeric badges on top of copy or making every control compete as a primary button.
+3. Interaction states are consistent across modules: hover, keyboard focus, selected/pressed, disabled, correct/incorrect and destructive confirmation. Color is paired with wording or an icon where meaning matters.
+4. Mobile/tablet layouts reflow at viewport breakpoints and respect safe areas; they do not scale down desktop typography until controls become unreadable.
+
+### Remaining migration — not claimed complete
+
+The active issue is cascade/legacy-style drift across three CSS layers. The v61 changes centralize the specific controls above; they do not claim all legacy font-size/color literals have been migrated. Continue the wider sweep in safe test-backed batches: Home/Progress/Foundation cards and metrics; Practice/Mock question/options and timer states; Flashcard/Grammar/Reading/Listening learning cards and toolbars; then Settings/Data panels, backup and destructive actions. Expand token-ratchet coverage to friendly-study.css only after an audited baseline, and retain semantic color exceptions for skill tints and right/wrong states.
+
+Exact-SHA Chromium and unit-test acceptance remains pending for this cache generation. Physical iPad/iPhone/Android behavior, screen readers, 200% zoom and installed-PWA/offline behavior remain manual gates.
+
+**Release safety:** app/data release remains v2.96.5; cache generation is v61. No vocabulary records/IDs, learner IndexedDB schema/data, question/choice IDs, answer keys, scoring, Mock eligibility, reserve flags or study-flow logic were changed.
+
 ## Follow-up refinement — Friendly Study 3.1.0 / cache v60 (2026-12-07)
 
 This follow-up addresses the concrete visual issues found after the full-route review:
