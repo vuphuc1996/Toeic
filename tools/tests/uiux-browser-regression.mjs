@@ -541,10 +541,11 @@ try {
   await page.setViewportSize({width:700,height:320});
   const tabletLandscapeNav=await page.evaluate(()=>{
     const sidebar=document.querySelector('.sidebar'),bottom=document.querySelector('.mobile-bottom-nav');
-    return {sidebarDisplay:getComputedStyle(sidebar).display,sidebarWidth:sidebar.getBoundingClientRect().width,
+    return {orientation:document.body.dataset.viewportOrientation,sidebarDisplay:getComputedStyle(sidebar).display,sidebarWidth:sidebar.getBoundingClientRect().width,
       navItems:sidebar?.querySelectorAll('.side-nav .nav-item').length||0,bottomDisplay:getComputedStyle(bottom).display,
       mainMargin:parseFloat(getComputedStyle(document.querySelector('.main-area')).marginLeft)};
   });
+  assert.equal(tabletLandscapeNav.orientation,'landscape','700x320 viewport is classified as landscape');
   assert.notEqual(tabletLandscapeNav.sidebarDisplay,'none','700x320 tablet landscape keeps the compact side rail');
   assert.equal(tabletLandscapeNav.sidebarWidth,76,'tablet landscape uses the 76px icon rail');
   assert.equal(tabletLandscapeNav.navItems,12,'tablet icon rail retains all twelve destinations');
@@ -554,9 +555,10 @@ try {
   await page.setViewportSize({width:700,height:900});
   const tabletPortraitNav=await page.evaluate(()=>{
     const sidebar=document.querySelector('.sidebar'),bottom=document.querySelector('.mobile-bottom-nav');
-    return {sidebarDisplay:getComputedStyle(sidebar).display,bottomDisplay:getComputedStyle(bottom).display,
+    return {orientation:document.body.dataset.viewportOrientation,sidebarDisplay:getComputedStyle(sidebar).display,bottomDisplay:getComputedStyle(bottom).display,
       quickItems:bottom?.querySelectorAll('button').length||0,mainMargin:parseFloat(getComputedStyle(document.querySelector('.main-area')).marginLeft)};
   });
+  assert.equal(tabletPortraitNav.orientation,'portrait','700x900 viewport is classified as portrait');
   assert.equal(tabletPortraitNav.sidebarDisplay,'none','tablet portrait uses the touch bottom bar');
   assert.equal(tabletPortraitNav.bottomDisplay,'grid','tablet portrait bottom navigation is visible');
   assert.equal(tabletPortraitNav.quickItems,5,'tablet portrait exposes five quick routes and learning/configuration menus');

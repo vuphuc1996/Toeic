@@ -1545,3 +1545,20 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 
 /* Topbar search remains a first-class input; do not shrink it to legacy microtype. */
 .topbar-actions .global-search input{font-size:var(--ds-font-control);line-height:1.25}
+
+
+/* Tablet navigation contract: CSS owns geometry; JS only exposes viewport orientation. */
+@media (min-width:641px) and (max-width:850px) {
+  body[data-viewport-orientation="portrait"] .sidebar { display:none; }
+  body[data-viewport-orientation="portrait"] .main-area {
+    margin-left:0;
+    padding-bottom:calc(78px + env(safe-area-inset-bottom));
+  }
+  body[data-viewport-orientation="portrait"] .mobile-bottom-nav { display:grid; }
+  body[data-viewport-orientation="landscape"] .sidebar { display:flex; width:76px; }
+  body[data-viewport-orientation="landscape"] .main-area {
+    margin-left:76px;
+    padding-bottom:0;
+  }
+  body[data-viewport-orientation="landscape"] .mobile-bottom-nav { display:none; }
+}

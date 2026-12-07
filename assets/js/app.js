@@ -2566,22 +2566,26 @@ function bindResponsiveHeaderLayout(){
   if(!host)return;
   const tablet=window.matchMedia('(min-width:641px) and (max-width:1120px)');
   const mobile=window.matchMedia('(max-width:640px)');
+  const portrait=window.matchMedia('(orientation:portrait)');
   const hostProperties=['display','grid-template-columns','justify-content','align-items','width','min-width','max-width','flex','gap'];
   const childProperties=['display','grid-column','flex','flex-grow','flex-shrink','flex-basis','width','min-width','max-width','height'];
   const clearProperties=(node,properties)=>node&&properties.forEach(property=>node.style.removeProperty(property));
   const apply=()=>{
-    // CSS owns the three-column responsive grid; JavaScript only records the active viewport range.
+    // CSS owns every size and display decision. JavaScript exposes only live viewport state.
     clearProperties(host,hostProperties);
     clearProperties(host.querySelector('.global-search'),childProperties);
     clearProperties(host.querySelector('.device-greeting'),childProperties);
     clearProperties(host.querySelector('.install-guide-trigger'),childProperties);
+    const isPortrait=window.innerHeight>=window.innerWidth;
+    document.body.dataset.viewportOrientation=isPortrait?'portrait':'landscape';
     host.dataset.responsiveHeaderLayout=mobile.matches?'mobile':tablet.matches?'tablet':'desktop';
   };
   apply();
-  [tablet,mobile].forEach(query=>{
+  [tablet,mobile,portrait].forEach(query=>{
     if(typeof query.addEventListener==='function')query.addEventListener('change',apply);
     else query.addListener?.(apply);
   });
+  window.addEventListener('resize',apply,{passive:true});
 }
 function bindEvents(){
   bindPracticeEvents();
