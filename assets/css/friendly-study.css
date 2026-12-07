@@ -1063,11 +1063,11 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 .dictionary-word-primary .word-name{display:inline-block;width:max-content;max-width:100%;padding:0;font-size:calc(1em - .5pt);line-height:1.25;text-align:left;white-space:normal;overflow-wrap:anywhere}
 .dictionary-word-primary .word-ipa{display:block;max-width:100%;margin:0;font-size:calc(1em - 1pt);line-height:1.2;overflow-wrap:anywhere}
 .dictionary-word-badges{display:flex;flex-wrap:wrap;align-items:center;gap:4px;min-width:0;margin-top:2px}
-.dictionary-word-badges .source-badge,.dictionary-word-badges .cefr-badge{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:17px;margin:0;padding:2px 5px;border-radius:5px;font-size:calc(9px - .5pt);font-weight:750;line-height:1.05;vertical-align:middle;white-space:normal;overflow-wrap:anywhere}
+.dictionary-word-badges .source-badge,.dictionary-word-badges .cefr-badge{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:19px;margin:0;padding:2px 5px;border-radius:5px;vertical-align:middle;white-space:normal;overflow-wrap:anywhere}
 .dictionary-word-pos-cell,.dictionary-word-pos{min-width:0;vertical-align:top}
-.dictionary-word-pos-cell .pos-tag,.dictionary-word-pos .pos-tag{display:inline-flex;align-items:center;justify-content:center;max-width:100%;margin:0 3px 4px 0;padding:3px 5px;font-size:calc(10px - .5pt);line-height:1.1;white-space:normal;overflow-wrap:anywhere}
+.dictionary-word-pos-cell .pos-tag,.dictionary-word-pos .pos-tag{display:inline-flex;align-items:center;justify-content:center;max-width:100%;margin:0 3px 4px 0;padding:3px 5px;white-space:normal;overflow-wrap:anywhere}
 .dictionary-result-scroll .topic-list{display:flex;flex-wrap:wrap;align-items:flex-start;gap:4px;min-width:0}
-.dictionary-result-scroll .topic-tag{max-width:100%;margin:0;padding:3px 5px;font-size:calc(9px - .5pt);line-height:1.2;white-space:normal;overflow-wrap:anywhere;word-break:normal}
+.dictionary-result-scroll .topic-tag{max-width:100%;margin:0;padding:3px 5px;white-space:normal;overflow-wrap:anywhere;word-break:normal}
 .dictionary-word-row,.dictionary-word-card{cursor:pointer}
 .dictionary-word-row>td{vertical-align:top}
 .dictionary-word-row:hover{background:var(--ds-color-surface-subtle)}
