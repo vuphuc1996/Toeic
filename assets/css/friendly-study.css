@@ -1902,3 +1902,12 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
     width:14px!important;height:14px!important;
   }
 }
+
+
+/* Dense Dictionary topic labels are navigation labels, not general card headings. */
+#page-dictionary #topicShowcase .topic-disc-copy > .topic-disc-title {
+  font-size:var(--ds-font-label)!important;
+  line-height:1.28;
+  font-weight:760;
+  letter-spacing:-.005em;
+}
