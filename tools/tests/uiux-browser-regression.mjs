@@ -540,7 +540,12 @@ try {
         gridColumns:grid ? getComputedStyle(grid).gridTemplateColumns : '',
         firstCard:firstRect ? {left:firstRect.left,right:firstRect.right,width:firstRect.width,minWidth:firstStyle.minWidth} : null,
         cardCount:grid ? grid.querySelectorAll('.flash-topic-card').length : 0,
-        mainWidth:document.querySelector('.main-area')?.getBoundingClientRect().width ?? 0
+        mainWidth:document.querySelector('.main-area')?.getBoundingClientRect().width ?? 0,
+        mainLeft:document.querySelector('.main-area')?.getBoundingClientRect().left ?? 0,
+        mainMargin:getComputedStyle(document.querySelector('.main-area')).marginLeft,
+        mainInlineStyle:document.querySelector('.main-area')?.getAttribute('style') ?? '',
+        sidebarDisplay:getComputedStyle(document.querySelector('.sidebar')).display,
+        phoneMedia:window.matchMedia('(max-width:640px)').matches
       };
     });
     assert.ok(flashLayout.pillLeft>=0&&flashLayout.pillRight<=width+1,width+'px: fixed-session badge must stay within the viewport: '+JSON.stringify(flashLayout));
