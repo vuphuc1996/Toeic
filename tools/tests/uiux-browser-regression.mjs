@@ -549,6 +549,8 @@ try {
         mainPosition:getComputedStyle(document.querySelector('.main-area')).position,
         mainLeft:getComputedStyle(document.querySelector('.main-area')).left,
         mainTransform:getComputedStyle(document.querySelector('.main-area')).transform,
+        mainAnimationName:getComputedStyle(document.querySelector('.main-area')).animationName,
+        mainAnimationDuration:getComputedStyle(document.querySelector('.main-area')).animationDuration,
         mainTransitionProperty:getComputedStyle(document.querySelector('.main-area')).transitionProperty,
         mainTransitionDuration:getComputedStyle(document.querySelector('.main-area')).transitionDuration,
         mainMatchesIdSelector:document.querySelector('.main-area')?.matches('html body #main-content.main-area') ?? false,
@@ -558,28 +560,36 @@ try {
         phoneMedia:window.matchMedia('(max-width:640px)').matches,
         stylesheetRules:(()=>{
           const found=[];
-          const walk=(rules,parent)=>{
+          const target=document.querySelector('.main-area');
+          const walk=(rules,parent,active)=>{
             for(const rule of rules){
-              if(rule.cssRules)walk(rule.cssRules,rule.conditionText||parent);
-              if(rule.selectorText&&rule.style&&['margin','margin-left','margin-inline','margin-inline-start','left','transform'].some(property=>rule.style.getPropertyValue(property))){
-                found.push({
-                  selector:rule.selectorText,
-                  margin:rule.style.getPropertyValue('margin'),
-                  marginLeft:rule.style.getPropertyValue('margin-left'),
-                  marginInline:rule.style.getPropertyValue('margin-inline'),
-                  marginInlineStart:rule.style.getPropertyValue('margin-inline-start'),
-                  left:rule.style.getPropertyValue('left'),
-                  transform:rule.style.getPropertyValue('transform'),
-                  important:rule.style.getPropertyPriority('margin-left'),
-                  marginImportant:rule.style.getPropertyPriority('margin'),
-                  media:parent,
-                  href:rule.parentStyleSheet?.href||''
-                });
+              if(rule.cssRules){
+                const condition=rule.conditionText||'';
+                const matches=!condition||window.matchMedia(condition).matches;
+                walk(rule.cssRules,condition||parent,active&&matches);
+              }
+              if(active&&rule.selectorText&&rule.style){
+                let matches=false;
+                try{matches=target.matches(rule.selectorText);}catch{}
+                const props=['margin','margin-left','margin-right','margin-inline','margin-inline-start','margin-inline-end'];
+                const has=props.some(property=>rule.style.getPropertyValue(property));
+                if(matches&&has){
+                  found.push({
+                    selector:rule.selectorText,
+                    margin:rule.style.getPropertyValue('margin'),
+                    ml:rule.style.getPropertyValue('margin-left'),
+                    mls:rule.style.getPropertyValue('margin-inline-start'),
+                    mr:rule.style.getPropertyValue('margin-right'),
+                    important:props.filter(property=>rule.style.getPropertyPriority(property)).map(property=>[property,rule.style.getPropertyPriority(property)]),
+                    media:parent,
+                    href:rule.parentStyleSheet?.href||''
+                  });
+                }
               }
             }
           };
           for(const sheet of document.styleSheets){
-            try{walk(sheet.cssRules,'');}catch{}
+            try{walk(sheet.cssRules,'',true);}catch{}
           }
           return found;
         })()
