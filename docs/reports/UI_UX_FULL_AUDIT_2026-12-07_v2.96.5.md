@@ -13,6 +13,37 @@ The product already has a coherent visual direction and an owner-approved design
 This audit is a source and test-coverage review. It does not claim physical iPad/iPhone/Android testing. The latest exact-SHA GitHub Actions run at the audit snapshot failed before the browser suite because Markdown files contained trailing whitespace; the Pages build and deployment completed successfully. The whitespace is corrected in the follow-up documentation commit. Browser regression must be rerun on that new commit before source acceptance.
 
 
+## Follow-up refinement — Friendly Study 3.1.0 / cache v63 (2026-12-07)
+
+### Verification finding and correction
+
+The v62 browser run exposed a real CSS cascade defect. A generic `body :where(...)` rule grouped `.row-action` with ordinary controls and applied `--ds-font-button !important` (15.5px), overriding the intended `body .row-action:not(.icon-action)` compact-action token. The visible background and metadata chips were already correct, but the actual action label remained too large. The selector was corrected by removing `.row-action` from that generic group; the dedicated reusable component rule remains the single font owner. Browser regression now expects 12.5px ±0.2px at 1x and continues to check mobile parity. Exact-SHA CI is pending for this correction.
+
+The count/title presentation itself is already correct in source: the all-library total shares a full-width row with “Tất cả từ vựng”, the descriptive sentence is on its own line, and every topic card uses the same two-column heading row. The 320px regression checks two-dimensional overlap rather than relying on DOM order alone.
+
+### Whole-system design judgment
+
+The current Friendly Study visual direction is suitable for both foundational English learners and TOEIC candidates when the hierarchy is applied consistently: one system font stack; readable body/supporting/instructional text; compact metadata only for counts and statuses; a consistent primary/secondary/quiet action hierarchy; restrained navy/blue brand colors with semantic skill and feedback tints; shared surfaces, radii, shadows, focus states and motion rules. Learners retain the 1x, 1.125x and 1.25x text choices. Essential explanations, examples, answer options and Reading/Listening passages must never be reduced to fit a card.
+
+The CSS consolidation is **not complete** and must not be described as a finished blanket rewrite. The current ownership contract is:
+- `design/design-profile.json`: canonical editable tokens and design parameters.
+- `assets/css/design-system.css`: shared tokens, typography roles and reusable primitives/components.
+- `assets/css/friendly-study.css`: feature composition, responsive geometry and justified per-module color/spacing adaptations; avoid duplicating shared typography or base component styling.
+- `assets/css/app.css`: legacy/base rules being migrated module by module; preserve functional selectors and visual states until replacements are covered by regression.
+
+### Prioritized migration plan
+
+1. **P0 — Shared primitives:** finish a single owner for primary/secondary/quiet buttons, compact row actions, inputs, badges, status chips, cards, panels, focus rings and disabled/selected/feedback states. Prevent generic `!important` groups from swallowing semantic sub-roles.
+2. **P1 — Home, Progress and Foundation:** align metric typography, card title hierarchy, supporting copy, progress bars and skill tint usage without shrinking learner-facing text.
+3. **P1 — Practice and Mock:** align question stems, answer choices, timers, question map, review states and responsive controls; preserve assessment contrast and target sizes.
+4. **P1 — Flashcard, Grammar, Reading and Listening:** unify learning-card, example, passage, audio-toolbar and topic metadata roles; passages and examples remain on readable learner tokens.
+5. **P2 — Settings and Data Management:** align disclosures, source/readonly labels, import/export, backup and destructive confirmations.
+6. **P2 — Enforcement:** inventory existing selector use-sites, establish a reviewed legacy baseline, then expand `tools/design-token-rules.json` to scan `friendly-study.css`; do not enable a broad ratchet before legitimate semantic exceptions are documented.
+
+For each batch, verify widths 320/360/390/430, tablet portrait and landscape (including 768–834), 1024, 1366 and 1920px; run 200% zoom, keyboard focus and screen-reader checks. CI Chromium is not a substitute for physical iOS Safari, Android WebView, installed-PWA/offline propagation or human usability review. Those gates remain manual and unverified until performed.
+
+**Release safety:** cache v63; application/data release v2.96.5. This CSS/test/doc batch does not change vocabulary, learner records, IndexedDB schema, question/choice IDs, answers, scoring, Mock eligibility, business rules or study flow.
+
 ## Follow-up refinement — Friendly Study 3.1.0 / cache v62 (2026-12-07)
 
 - The all-vocabulary card now has a dedicated full-width heading row so “Tất cả từ vựng” and the live total appear together. The supporting sentence moves below the heading. This same card anatomy is used by every topic, allowing longer labels to wrap while keeping the count in its own column.

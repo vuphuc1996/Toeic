@@ -4,7 +4,7 @@
 **Profile revision:** 3.1.0
 **Profile state:** owner-approved
 **Current app:** v2.96.5
-**Current Service Worker UI cache:** friendly-study-v62
+**Current Service Worker UI cache:** friendly-study-v63
 
 One visual language is shared by all twelve modules. A module may have a different information architecture, but it must not invent another font family, palette, card shape, button system, shadow or spacing scale.
 
@@ -143,6 +143,7 @@ Production uses the local inline SVG sprite in index.html, not an external icon 
 The standalone HTML preview uses a version-pinned Lucide CDN only because the requested prototype format specifies Lucide. This does not change production’s offline-safe SVG icon source.
 
 ## 8. Shared component ownership
+- Ordinary primary/secondary buttons use `--ds-font-button`; compact row/table actions use `--ds-font-action-compact`. Do not include `.row-action` in generic button typography groups, especially groups using `!important`. Reusable role precedence belongs in this file, not in page-level CSS.
 
 - Use `--ds-font-label` for compact card titles, `--ds-font-meta` for counts/status/source badges, `--ds-font-action-compact` for compact table actions, and the body/support tokens for learner-facing instructions and explanations.
 - Source/read-only status chips, compact row actions, Dictionary source/CEFR/POS/topic metadata and Dictionary title/count rows are owned by `design-system.css`. Feature CSS may change layout, color accent or spacing only when the role remains semantically justified; it must not re-declare component font-size, font weight, line height, radius, border or fill.

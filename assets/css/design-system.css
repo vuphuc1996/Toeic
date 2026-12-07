@@ -1217,7 +1217,7 @@ body :where(.mock-mode-label, .mock-mode-tag, .mock-map-head strong,
   font-size: max(var(--ds-font-caption), 1em) !important;
   line-height: var(--ds-line-caption);
 }
-body :where(.row-action, .reminder-popup-open, .mock-map-button,
+body :where(.reminder-popup-open, .mock-map-button,
   .mock-map-actions button, .mock-audio-button, .mock-flag-button,
   .mock-exam-bottom button, .mock-submit-button, .global-search input) {
   font-size: var(--ds-font-button) !important;

@@ -997,7 +997,7 @@ try {
   assert.ok(dataActionMetrics.badge&&dataActionMetrics.badge.fontSize>=10.5&&dataActionMetrics.badge.fontSize<=12.5,'source badge should use shared compact metadata scale: '+JSON.stringify(dataActionMetrics));
   assert.ok(dataActionMetrics.summary&&dataActionMetrics.summary.fontSize>=10.5&&dataActionMetrics.summary.fontSize<=12.5,'read-only summary label should use shared compact metadata scale: '+JSON.stringify(dataActionMetrics));
   assert.equal(dataActionMetrics.actionLabel,'Tạo bản cá nhân');
-  assert.ok(dataActionMetrics.action&&dataActionMetrics.action.fontSize>=11.5&&dataActionMetrics.action.fontSize<=13.5,'row action should use shared compact action scale: '+JSON.stringify(dataActionMetrics));
+  assert.ok(dataActionMetrics.action&&Math.abs(dataActionMetrics.action.fontSize-12.5)<0.2,'row action must resolve to the shared 12.5px compact-action token at 1x: '+JSON.stringify(dataActionMetrics));
   assert.equal(dataActionMetrics.action.background,'rgb(237, 244, 252)','personal-copy action uses the shared light surface tint rather than a strong filled primary color');
   assert.ok(dataActionMetrics.action.minHeight>=36,'desktop personal-copy control keeps a compact but usable target');
   assert.ok(dataActionMetrics.summary.background!=='rgba(0, 0, 0, 0)'&&dataActionMetrics.summary.borderRadius.endsWith('px'),'read-only status is rendered as a calm metadata chip');
