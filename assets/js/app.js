@@ -2561,8 +2561,59 @@ async function handleAssessmentResultSurfaceAction(e){
   return false;
 }
 
+function bindResponsiveHeaderLayout(){
+  const host=$('.topbar-actions');
+  if(!host)return;
+  const search=host.querySelector('.global-search');
+  const install=host.querySelector('.install-guide-trigger');
+  const device=host.querySelector('.device-greeting');
+  if(!search||!device)return;
+  const tablet=window.matchMedia('(min-width:641px) and (max-width:1120px)');
+  const mobile=window.matchMedia('(max-width:640px)');
+  const hostProperties=['display','justify-content','align-items','width','min-width','flex','gap'];
+  const childProperties=['flex','width','min-width','max-width','height'];
+  const clearProperties=(node,properties)=>properties.forEach(property=>node.style.removeProperty(property));
+  const apply=()=>{
+    if(!tablet.matches&&!mobile.matches){
+      clearProperties(host,hostProperties);
+      clearProperties(search,childProperties);
+      clearProperties(device,childProperties);
+      if(install)clearProperties(install,childProperties);
+      return;
+    }
+    const isMobile=mobile.matches;
+    host.style.setProperty('display','flex','important');
+    host.style.justifyContent='stretch';
+    host.style.alignItems='center';
+    host.style.width='auto';
+    host.style.minWidth='0';
+    host.style.flex=isMobile?'1 1 71%':'1 1 62%';
+    host.style.gap=isMobile?'5px':'7px';
+    search.style.flex=isMobile?'0 1 36%':'0 1 38%';
+    search.style.width='auto';
+    search.style.minWidth=isMobile?'66px':'90px';
+    search.style.maxWidth='none';
+    device.style.flex='1 1 0';
+    device.style.width='auto';
+    device.style.minWidth=isMobile?'76px':'170px';
+    if(install){
+      install.style.flex=isMobile?'0 0 30px':'0 0 34px';
+      install.style.width=isMobile?'30px':'34px';
+      install.style.minWidth=isMobile?'30px':'34px';
+      install.style.height=isMobile?'30px':'34px';
+    }
+  };
+  apply();
+  [tablet,mobile].forEach(query=>{
+    if(typeof query.addEventListener==='function')query.addEventListener('change',apply);
+    else query.addListener?.(apply);
+  });
+  window.addEventListener('resize',apply,{passive:true});
+}
+
 function bindEvents(){
   bindPracticeEvents();
+  bindResponsiveHeaderLayout();
   const dictionaryCompactLayout=window.matchMedia('(max-width:900px)');
   dictionaryCompactLayout.addEventListener?.('change',()=>{if(state.activePage==='dictionary')renderDictionary();});
   $('#quickHelpLauncher')?.addEventListener('click',toggleQuickHelp);
