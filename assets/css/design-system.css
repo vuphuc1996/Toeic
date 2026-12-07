@@ -2083,3 +2083,9 @@ body #page-dictionary .topic-disc-heading-line > .topic-disc-count {
 @media (pointer:coarse) {
   body .row-action-create { min-height:44px; }
 }
+body #page-dictionary .dictionary-word-badges .source-badge,
+body #page-dictionary .dictionary-word-badges .cefr-badge {
+  font-size:var(--ds-font-meta)!important;
+  line-height:1.25;
+  font-weight:700;
+}
