@@ -1975,18 +1975,34 @@ body :where(.mock-exam-brand strong, .mock-exam-timer span,
 }
 
 
-/* Shared compact roles — defined by design/design-profile.json. */
+/* Shared compact roles — defined by design/design-profile.json.
+   Feature styles may adjust geometry, never re-declare these component type roles. */
 body .source-badge,
+body .read-only-label,
 body #page-data .data-info-summary > .data-meta-label {
   font-size:var(--ds-font-meta);
   line-height:1.3;
-  letter-spacing:.035em;
+  letter-spacing:.025em;
 }
 body .source-badge {
   display:inline-flex;
   align-items:center;
   padding:3px 7px;
-  border-radius:999px;
+  border-radius:var(--ds-radius-pill);
+  font-weight:700;
+  white-space:nowrap;
+}
+body .read-only-label,
+body #page-data .data-info-summary > .data-meta-label {
+  display:inline-flex;
+  align-items:center;
+  width:max-content;
+  max-width:100%;
+  padding:2px 7px;
+  border:1px solid var(--ds-color-border);
+  border-radius:var(--ds-radius-pill);
+  background:var(--ds-color-surface-subtle);
+  color:var(--ds-color-muted-strong);
   font-weight:700;
   white-space:nowrap;
 }
@@ -2014,24 +2030,48 @@ body .row-action-create:hover {
   background:var(--ds-color-brand-soft);
   color:var(--ds-color-brand-deep);
 }
+/* Topic count and heading share a full-width row; the description always starts below it. */
+body #page-dictionary .topic-disc-copy {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  justify-items:stretch;
+  width:100%;
+  max-width:100%;
+  min-width:0;
+}
 body #page-dictionary .topic-disc-heading-line {
   display:grid;
-  grid-template-columns:minmax(0,1fr) auto;
+  grid-template-columns:minmax(0,1fr) max-content;
   align-items:start;
+  align-self:stretch;
+  justify-self:stretch;
   gap:6px;
+  width:100%;
+  max-width:100%;
   min-width:0;
+  box-sizing:border-box;
 }
 body #page-dictionary .topic-disc-heading-line > .topic-disc-title {
+  display:block;
   min-width:0;
+  max-width:100%;
   margin:0;
+  color:var(--ds-color-brand-deep);
   font-size:var(--ds-font-label);
   line-height:1.28;
+  overflow-wrap:anywhere;
+  word-break:normal;
 }
 body #page-dictionary .topic-disc-heading-line > .topic-disc-count {
+  display:inline-flex;
+  align-items:center;
   align-self:start;
+  justify-self:end;
   min-width:0;
+  max-width:100%;
   margin:0;
   padding:2px 6px;
+  border:1px solid var(--ds-color-border);
   border-radius:var(--ds-radius-pill);
   background:var(--ds-color-surface-tint);
   color:var(--ds-color-brand);
