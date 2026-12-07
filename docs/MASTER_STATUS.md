@@ -3,10 +3,10 @@
 - Active development/QA branch: candidate only. Protected main remains 256ca21461e78a7685bed773ddd622a64050e33a.
 - Runtime inventory: 1,573 canonical headwords, 32 topics, 26 A–Z shards and 44 JSON integrity fingerprints. US IPA: 1,443/1,573 populated (91.74%); 130 reviewed blanks remain under strict evidence policy.
 - Latest UI refinement: Friendly Study 3.1.0 adds `--ds-font-meta` (11.5px) and `--ds-font-action-compact` (12.5px), both scaled by the learner preference; Dictionary topic title/count rows and Data Management metadata/actions now share those roles.
-- Duplicate Dictionary mobile overrides were reduced to a single responsive owner; app/data release is unchanged at v2.96.5 and UI cache is v59.
+- Duplicate Dictionary mobile overrides were reduced to a single responsive owner; app/data release is unchanged at v2.96.5 and UI cache is v60.
 
 - Design authority: design/design-profile.json, Friendly Study 3.1.0, owner-approved. This JSON profile is the source of truth.
-- Current Service Worker UI cache: friendly-study-v59; app/data release remains v2.96.5.
+- Current Service Worker UI cache: friendly-study-v60; app/data release remains v2.96.5.
 - Dictionary topic-card titles use the shared label role; every topic count is aligned beside the title in a compact, scaled metadata chip.
 - Browser regression asserts the title/count row, compact metadata scale, mobile grid geometry, data source badges, compact row action and viewport orientation.
 - Dictionary responsive topic rules now have one owner: two columns through 1120px; compact fixed icon cards and hidden description/decoration on phones.
