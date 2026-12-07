@@ -3,7 +3,8 @@
 - Active development/QA branch: candidate only. Protected main remains 256ca21461e78a7685bed773ddd622a64050e33a.
 - Runtime inventory: 1,573 canonical headwords, 32 topics, 26 A–Z shards and 44 JSON integrity fingerprints. US IPA: 1,443/1,573 populated (91.74%); 130 reviewed blanks remain under strict evidence policy.
 - Design authority: design/design-profile.json, Friendly Study 3.0.0, owner-approved. This JSON profile is the source of truth.
-- Current Service Worker UI cache: friendly-study-v56; app/data release remains v2.96.5.
+- Current Service Worker UI cache: friendly-study-v57; app/data release remains v2.96.5.
+- Dictionary topic-grid breakpoint ownership is consolidated: two columns through 1120px; compact fixed icon cards and hidden decoration on phones.
 - Mobile Dictionary topic grid explicitly overrides legacy cascade: two columns down to 320px, fixed square icons, no decorative trailing indicator.
 - Mobile Dictionary topics: compact two-column cards, fixed square icons, no redundant trailing arrow, secondary descriptions hidden at phone widths.
 - Mobile header: hides redundant device/OS greeting and preserves a flexible global search; tablet prioritizes device identity width; desktop remains balanced.
