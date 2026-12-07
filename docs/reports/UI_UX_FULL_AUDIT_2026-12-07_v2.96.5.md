@@ -251,3 +251,6 @@ No source, data, learner state, assessment or production acceptance is granted b
 
 ### Latest viewport regression follow-up
 The browser suite at the audit snapshot reached tablet orientation and exposed a race: at 700×900, the sidebar had been hidden but the main area could still retain the 76px landscape offset until JavaScript's resize/orientation listener ran. The correction adds a CSS-only portrait contract at 641–850px with explicit sidebar hiding, zero main offset and bottom navigation visibility. It is independent of the resize handler, so the first layout and live rotation use the same result. Exact-SHA Chromium regression is pending.
+
+### Tablet portrait cascade reinforcement — 2026-12-07
+The cache-generation bump to `friendly-study-v52` did not change the 700×900 Chromium result: sidebar and bottom navigation were in portrait mode, while the content margin still measured 76px. The portrait and landscape body-orientation selectors now set the main offset explicitly with `!important` so their live orientation state wins over legacy 76px rules. The browser assertion also reports the body orientation attribute, CSS media query state and any inline margin should the issue recur. Exact-SHA verification is pending.

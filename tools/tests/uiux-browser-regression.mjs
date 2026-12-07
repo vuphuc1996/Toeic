@@ -554,15 +554,17 @@ try {
 
   await page.setViewportSize({width:700,height:900});
   const tabletPortraitNav=await page.evaluate(()=>{
-    const sidebar=document.querySelector('.sidebar'),bottom=document.querySelector('.mobile-bottom-nav');
-    return {orientation:document.body.dataset.viewportOrientation,sidebarDisplay:getComputedStyle(sidebar).display,bottomDisplay:getComputedStyle(bottom).display,
-      quickItems:bottom?.querySelectorAll('button').length||0,mainMargin:parseFloat(getComputedStyle(document.querySelector('.main-area')).marginLeft)};
+    const sidebar=document.querySelector('.sidebar'),bottom=document.querySelector('.mobile-bottom-nav'),main=document.querySelector('.main-area');
+    return {orientation:document.body.dataset.viewportOrientation,orientationAttribute:document.body.getAttribute('data-viewport-orientation'),
+      mediaPortrait:window.matchMedia('(orientation: portrait)').matches,sidebarDisplay:getComputedStyle(sidebar).display,bottomDisplay:getComputedStyle(bottom).display,
+      quickItems:bottom?.querySelectorAll('button').length||0,mainMargin:parseFloat(getComputedStyle(main).marginLeft),
+      inlineMargin:main.style.marginLeft,inlinePriority:main.style.getPropertyPriority('margin-left')};
   });
   assert.equal(tabletPortraitNav.orientation,'portrait','700x900 viewport is classified as portrait');
   assert.equal(tabletPortraitNav.sidebarDisplay,'none','tablet portrait uses the touch bottom bar');
   assert.equal(tabletPortraitNav.bottomDisplay,'grid','tablet portrait bottom navigation is visible');
   assert.equal(tabletPortraitNav.quickItems,5,'tablet portrait exposes five quick routes and learning/configuration menus');
-  assert.equal(tabletPortraitNav.mainMargin,0,'tablet portrait main content uses the full viewport width');
+  assert.equal(tabletPortraitNav.mainMargin,0,'tablet portrait main content uses the full viewport width: '+JSON.stringify(tabletPortraitNav));
 
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="reading"]').click());
   await page.setViewportSize({width:1024,height:900});

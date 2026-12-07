@@ -1551,8 +1551,12 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 @media (min-width:641px) and (max-width:850px) {
   body[data-viewport-orientation="portrait"] .sidebar { display:none; }
   body[data-viewport-orientation="portrait"] .main-area {
-    margin-left:0;
+    margin-left:0!important;
     padding-bottom:calc(78px + env(safe-area-inset-bottom));
+  }
+  body[data-viewport-orientation="landscape"] .main-area {
+    margin-left:76px!important;
+    padding-bottom:0;
   }
   body[data-viewport-orientation="portrait"] .mobile-bottom-nav { display:grid; }
   body[data-viewport-orientation="landscape"] .sidebar { display:flex; width:76px; }
