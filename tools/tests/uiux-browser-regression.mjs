@@ -291,6 +291,9 @@ try {
         headerDeviceDisplay:device?getComputedStyle(device).display:'none',
         headerGridColumns:getComputedStyle(document.querySelector('.topbar-actions')).gridTemplateColumns,
         headerActionsWidth:document.querySelector('.topbar-actions')?.getBoundingClientRect().width||0,
+        headerStateSelectorMatches:document.querySelector('.topbar-actions')?.matches('body .topbar .topbar-actions[data-responsive-header-layout="tablet"]')||false,
+        headerStateAttribute:document.querySelector('.topbar-actions')?.getAttribute('data-responsive-header-layout')||'none',
+        tabletHeaderRules:(()=>{const found=[];const walk=rules=>{for(const rule of rules){if(rule.cssRules)walk(rule.cssRules);if(rule.selectorText?.includes('data-responsive-header-layout="tablet"'))found.push({selector:rule.selectorText,value:rule.style?.gridTemplateColumns||''});}};for(const sheet of document.styleSheets){try{walk(sheet.cssRules);}catch{}}return found;})(),
         headerInstallDisplay:getComputedStyle(document.querySelector('#installButton')).display,
         headerTabletMedia:window.matchMedia('(min-width:641px) and (max-width:1120px)').matches,
         headerViewport:{innerWidth:window.innerWidth,clientWidth:document.documentElement.clientWidth},
@@ -337,7 +340,7 @@ try {
     }else{
       assert.ok(layout.headerDeviceDisplay!=='none',width+'px tablet/desktop device greeting remains visible');
       if(width>1120)assert.ok(Math.abs(layout.headerSearchWidth-layout.headerDeviceWidth)<=12,width+'px desktop header panels remain balanced');
-      else if(!(layout.headerDeviceWidth>layout.headerSearchWidth))responsiveHeaderFailures.push({width,search:layout.headerSearchWidth,device:layout.headerDeviceWidth,display:layout.headerActionsDisplay,searchFlex:layout.headerSearchFlex,deviceFlex:layout.headerDeviceFlex,deviceGrow:layout.headerDeviceFlexGrow,deviceMinWidth:layout.headerDeviceMinWidth,responsiveState:layout.headerResponsiveState,gridTemplate:layout.headerGridColumns,headerActionsWidth:layout.headerActionsWidth,deviceInlineStyle:layout.headerDeviceInlineStyle,hostInlineStyle:layout.headerHostInlineStyle,mediaMatches:layout.headerTabletMedia,viewport:layout.headerViewport});
+      else if(!(layout.headerDeviceWidth>layout.headerSearchWidth))responsiveHeaderFailures.push({width,search:layout.headerSearchWidth,device:layout.headerDeviceWidth,display:layout.headerActionsDisplay,searchFlex:layout.headerSearchFlex,deviceFlex:layout.headerDeviceFlex,deviceGrow:layout.headerDeviceFlexGrow,deviceMinWidth:layout.headerDeviceMinWidth,responsiveState:layout.headerResponsiveState,gridTemplate:layout.headerGridColumns,headerActionsWidth:layout.headerActionsWidth,headerStateSelectorMatches:layout.headerStateSelectorMatches,headerStateAttribute:layout.headerStateAttribute,tabletHeaderRules:layout.tabletHeaderRules,deviceInlineStyle:layout.headerDeviceInlineStyle,hostInlineStyle:layout.headerHostInlineStyle,mediaMatches:layout.headerTabletMedia,viewport:layout.headerViewport});
     }
     await page.waitForFunction(w=>{const compact=window.matchMedia('(max-width:900px)').matches,rows=document.querySelectorAll('#wordTableBody > tr').length,cards=document.querySelectorAll('#wordCardList > .word-card').length;return w<=900?(compact&&rows===0&&cards>0):(!compact&&rows>0&&cards===0);},width);
   }
