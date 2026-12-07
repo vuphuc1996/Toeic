@@ -1780,3 +1780,114 @@ body .topbar .topbar-actions[data-responsive-header-layout="tablet"] .device-gre
     padding-bottom:calc(78px + env(safe-area-inset-bottom));
   }
 }
+
+
+/* v64 Product UX pilot — state-led home, visible filter state and mobile reachability. */
+.dashboard-library-disclosure {
+  margin-top:var(--ds-space-4);
+  border:1px solid var(--ds-color-border);
+  border-radius:var(--ds-radius-card);
+  background:var(--ds-color-surface);
+  box-shadow:var(--ds-shadow-panel);
+  overflow:hidden;
+}
+.dashboard-library-disclosure > summary {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:var(--ds-space-3);
+  min-height:56px;
+  padding:var(--ds-space-3) var(--ds-space-4);
+  cursor:pointer;
+  list-style:none;
+}
+.dashboard-library-disclosure > summary::-webkit-details-marker { display:none; }
+.dashboard-library-disclosure-copy { display:grid; gap:2px; min-width:0; }
+.dashboard-library-disclosure-copy strong { color:var(--ds-color-ink); font-size:var(--ds-font-support); }
+.dashboard-library-disclosure-copy small { color:var(--ds-color-muted); font-size:var(--ds-font-caption); overflow-wrap:anywhere; }
+.dashboard-library-disclosure-action {
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  flex:0 0 auto;
+  color:var(--ds-color-brand);
+  font-size:var(--ds-font-caption);
+  font-weight:700;
+}
+.dashboard-library-disclosure-action .ui-icon { width:16px; height:16px; transition:transform var(--ds-motion-fast) ease; }
+.dashboard-library-disclosure[open] .dashboard-library-disclosure-action .ui-icon { transform:rotate(180deg); }
+.dashboard-library-summary { margin:0; padding:0 var(--ds-space-3) var(--ds-space-3); }
+.dashboard-library-summary .metric-card { box-shadow:none; }
+.practice-home-copy h3,.practice-home-copy p { overflow-wrap:anywhere; }
+.practice-home-copy #homeHeroDescription { max-width:var(--ds-copy-max); }
+.dictionary-active-filters {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:flex-end;
+  align-items:center;
+  gap:6px;
+  min-width:0;
+  max-width:100%;
+}
+.dictionary-active-filter-chip,.dictionary-active-filter-clear {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  min-height:34px;
+  max-width:100%;
+  padding:5px 9px;
+  border:1px solid var(--ds-color-border);
+  border-radius:var(--ds-radius-pill);
+  background:var(--ds-color-surface-tint);
+  color:var(--ds-color-brand);
+  font:inherit;
+  font-size:var(--ds-font-caption);
+  line-height:1.25;
+  cursor:pointer;
+}
+.dictionary-active-filter-chip > span:first-child { min-width:0; overflow-wrap:anywhere; }
+.dictionary-active-filter-close { font-size:17px; line-height:1; font-weight:600; }
+.dictionary-active-filter-chip:hover,.dictionary-active-filter-clear:hover { border-color:var(--ds-color-brand); background:var(--ds-color-brand-soft); }
+.dictionary-active-filter-clear { background:var(--ds-color-surface); color:var(--ds-color-muted); }
+.dictionary-filter-summary { min-height:48px; }
+.dictionary-filter-count {
+  display:inline-grid;
+  place-items:center;
+  flex:0 0 24px;
+  width:24px;
+  height:24px;
+  border-radius:var(--ds-radius-pill);
+  background:var(--ds-color-brand-soft);
+  color:var(--ds-color-brand);
+  font-size:var(--ds-font-caption);
+  font-weight:800;
+  font-variant-numeric:tabular-nums;
+}
+.dictionary-filter-count[hidden] { display:none; }
+@media(max-width:640px) {
+  .dictionary-active-filters { justify-content:flex-start; }
+  .dictionary-active-filter-chip,.dictionary-active-filter-clear { min-height:36px; }
+  .dashboard-library-disclosure > summary { min-height:56px; padding-inline:var(--ds-space-3); }
+  .dashboard-library-summary { grid-template-columns:minmax(0,1fr); padding-inline:var(--ds-space-2); }
+  .dashboard-library-summary .metric-card { min-height:84px; }
+  .dashboard-library-summary .metric-card:last-child { grid-column:auto; }
+  .mobile-bottom-nav {
+    height:calc(64px + env(safe-area-inset-bottom));
+    padding-bottom:env(safe-area-inset-bottom);
+  }
+  .mobile-bottom-nav button {
+    min-width:0;
+    min-height:48px;
+    padding:4px 2px;
+    touch-action:manipulation;
+  }
+  .mobile-bottom-nav button span { display:grid; place-items:center; min-height:24px; }
+  .mobile-bottom-nav button:focus-visible { outline:2px solid var(--ds-color-focus); outline-offset:-2px; border-radius:10px; }
+  .main-area { padding-bottom:calc(72px + env(safe-area-inset-bottom)); }
+  .app-footer { bottom:calc(64px + env(safe-area-inset-bottom)); }
+}
+@media(max-width:380px) {
+  .dictionary-active-filter-chip,.dictionary-active-filter-clear { min-height:36px; padding-inline:8px; }
+  .practice-home-panel.ds-hero { gap:var(--ds-space-3); }
+}
