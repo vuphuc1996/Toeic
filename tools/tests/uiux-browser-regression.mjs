@@ -237,7 +237,13 @@ try {
       const cols=el=>el?getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length:0;
       const summary=document.querySelector('.dictionary-filter-summary'),topicRail=document.querySelector('#dictionaryTopicRail'),letterRail=document.querySelector('#dictionaryAlphabetRail');
       const search=document.querySelector('.global-search'),device=document.querySelector('#deviceGreeting');
+      const topicCards=[...document.querySelectorAll('#topicShowcase .topic-disc')];
+      const topicIcons=topicCards.map(card=>card.querySelector('.topic-disc-icon'));
       return {workspace:cols(root),topics:cols(topics),sideDisplay:getComputedStyle(side).display,
+        topicGridColumns:cols(document.querySelector('#topicShowcase .topic-showcase-grid')),
+        topicIndicatorVisibleCount:[...document.querySelectorAll('#topicShowcase .topic-disc-indicator')].filter(el=>getComputedStyle(el).display!=='none').length,
+        topicIconsSquare:topicIcons.length>0&&topicIcons.every(el=>{const r=el.getBoundingClientRect();return Math.abs(r.width-r.height)<=1&&r.width<=32;}),
+
         summaryVisible:!!summary&&getComputedStyle(summary).display!=='none',
         topicRailVisible:!!topicRail&&getComputedStyle(topicRail).display!=='none',
         letterRailVisible:!!letterRail&&getComputedStyle(letterRail).display!=='none',
@@ -270,6 +276,11 @@ try {
       assert.equal(layout.summaryVisible,false,width+'px desktop hides compact filters');
       assert.equal(layout.topicRailVisible,false,width+'px desktop hides swipe rail');
     }else{
+      if(width<=640){
+        assert.equal(layout.topicGridColumns,2,width+'px Dictionary topic cards remain in a compact two-column grid');
+        assert.equal(layout.topicIndicatorVisibleCount,0,width+'px topic cards hide the redundant trailing action arrow');
+        assert.equal(layout.topicIconsSquare,true,width+'px topic icon containers remain compact squares');
+      }
       assert.equal(layout.sideDisplay,'none',width+'px tablet/mobile replaces desktop sidebar');
       assert.equal(layout.summaryVisible,true,width+'px tablet/mobile filter disclosure visible');
       assert.equal(layout.topicRailVisible,true,width+'px topic rail visible');
