@@ -1,3 +1,11 @@
+## v2.96.5 UI/UX follow-up — shared topic/data components and tablet portrait, cache v61 (2026-12-07)
+
+- Dictionary topic heading rows stretch across the card text column; word counts stay in a separate column and cannot overlap wrapped titles. The description remains below on desktop and is suppressed on narrow phones.
+- Data Management source/read-only labels use the shared 11.5px metadata token; “Tạo bản cá nhân” uses the shared 12.5px compact-action token and a light #EDF4FC surface. Typography, radius and semantic fills now come from design-system.css.
+- Tablet portrait has a final zero-offset CSS rule for the content shell; tablet landscape retains the 76px icon rail.
+- Browser regression checks the true title/count intersection, full-width heading row, shared label/button styles, and the 320px and 700×900 responsive contracts.
+- Service Worker UI cache: friendly-study-v61; app/data release remains v2.96.5. No vocabulary, learner data, IndexedDB schema, assessment identifiers, answer keys, scoring or study logic changed.
+
 ## v2.96.5 UI/UX follow-up — tablet header grid owner, cache v60 (2026-12-07)
 
 - Tablet header tracks are centralized on the live responsive state; duplicate grid-track declarations were removed.
