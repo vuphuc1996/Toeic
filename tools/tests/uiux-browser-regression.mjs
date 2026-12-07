@@ -510,12 +510,36 @@ try {
 
   // Learning Focus has its own keyboard trap and restores its launch control.
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="flashcards"]').click());
+  assert.equal(await page.locator('#flashSessionPlanner').count(),0,'Flashcard must not expose a session-size planner');
+  assert.equal(await page.locator('[data-flash-size]').count(),0,'Flashcard must not expose 5/10/15-word selectors');
+  assert.equal(await page.locator('.flash-topic-section').count(),1,'Flashcard topic discovery must render once');
+  assert.match(await page.locator('.flash-session-fixed-pill').textContent(),/10\\s*từ\\s*\\/\\s*phiên/i,'the fixed 10-word session contract must be visible');
+  for(const width of [320,390,768,1024,1366]){
+    await page.setViewportSize({width,height:900});
+    const flashLayout=await page.evaluate(()=>{
+      const section=document.querySelector('#page-flashcards .flash-topic-section');
+      const pill=section?.querySelector('.flash-session-fixed-pill')?.getBoundingClientRect();
+      const grid=section?.querySelector('.flash-topic-grid');
+      return {
+        pillRight:pill?.right??0,
+        gridWidth:grid?.clientWidth??0,
+        gridScrollWidth:grid?.scrollWidth??0,
+        cardCount:grid?.querySelectorAll('.flash-topic-card').length??0
+      };
+    });
+    assert.ok(flashLayout.pillRight<=width+1,width+'px: fixed-session badge must stay within the viewport');
+    assert.ok(flashLayout.gridWidth>0&&flashLayout.gridScrollWidth<=flashLayout.gridWidth+1,width+'px: topic grid must not overflow horizontally');
+    assert.ok(flashLayout.cardCount>0,width+'px: topic cards must remain available');
+  }
+  await page.setViewportSize({width:1366,height:900});
   await page.waitForSelector('.flash-topic-card:not([disabled])');
   const flashOpener=page.locator('.flash-topic-card:not([disabled])').first();
   const flashTopic=await flashOpener.getAttribute('data-flash-topic');
   assert.ok(flashTopic,'Flashcard launch control must expose a stable topic identity for focus restoration');
   await flashOpener.click();
   await page.waitForFunction(()=>document.querySelector('#learningFocusDialog')&&!document.querySelector('#learningFocusBackdrop').hidden);
+  assert.equal((await page.locator('#flashSessionTitle').textContent()).trim().endsWith('10 từ'),true,'every new topic session must contain exactly 10 words');
+  assert.equal((await page.locator('#flashProgressText').textContent()).trim(),'1 / 10','new Flashcard progress must start at 1 / 10');
   assert.equal(await page.evaluate(()=>document.querySelector('#learningFocusDialog').contains(document.activeElement)),true,'focus must enter Learning Focus');
   assert.equal(await page.locator('.app-frame').evaluate(el=>el.inert),true,'application behind Learning Focus must be inert');
   for(let i=0;i<10;i++){
