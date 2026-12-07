@@ -1,3 +1,9 @@
+## Final mobile topic-grid cascade correction — cache generation v56 (2026-12-07)
+
+- A legacy narrow-screen Dictionary rule was overriding the earlier compact topic-card grid. The final mobile override now explicitly enforces two columns after the legacy cascade, with fixed square SVG icon wells and no decorative trailing indicator.
+- Browser regression captures the computed mobile grid template for diagnosis and asserts two columns, square icons and hidden indicators at 390px, 360px and 320px.
+- Service Worker UI cache advanced to `friendly-study-v56`; application/data release remains `v2.96.5`. Vocabulary and learner/assessment data contracts remain unchanged.
+
 ## Mobile topic-card compaction — cache generation v55 (2026-12-07)
 
 - Dictionary topic cards now remain a compact two-column grid down to 320px; icon containers are fixed square, redundant trailing arrows are hidden, and secondary descriptions are removed from small-screen cards while topic names and counts remain.
