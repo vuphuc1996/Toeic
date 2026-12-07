@@ -549,6 +549,10 @@ try {
         mainPosition:getComputedStyle(document.querySelector('.main-area')).position,
         mainLeft:getComputedStyle(document.querySelector('.main-area')).left,
         mainTransform:getComputedStyle(document.querySelector('.main-area')).transform,
+        mainTransitionProperty:getComputedStyle(document.querySelector('.main-area')).transitionProperty,
+        mainTransitionDuration:getComputedStyle(document.querySelector('.main-area')).transitionDuration,
+        mainMatchesIdSelector:document.querySelector('.main-area')?.matches('html body #main-content.main-area') ?? false,
+        mainId:document.querySelector('.main-area')?.id ?? '',
         mainInlineStyle:document.querySelector('.main-area')?.getAttribute('style') ?? '',
         sidebarDisplay:getComputedStyle(document.querySelector('.sidebar')).display,
         phoneMedia:window.matchMedia('(max-width:640px)').matches,
@@ -557,7 +561,7 @@ try {
           const walk=(rules,parent)=>{
             for(const rule of rules){
               if(rule.cssRules)walk(rule.cssRules,rule.conditionText||parent);
-              if(rule.selectorText&&rule.selectorText.includes('main-area')&&rule.style&&['margin','margin-left','margin-inline','margin-inline-start','left','transform'].some(property=>rule.style.getPropertyValue(property))){
+              if(rule.selectorText&&rule.style&&['margin','margin-left','margin-inline','margin-inline-start','left','transform'].some(property=>rule.style.getPropertyValue(property))){
                 found.push({
                   selector:rule.selectorText,
                   margin:rule.style.getPropertyValue('margin'),
