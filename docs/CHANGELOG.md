@@ -1,3 +1,12 @@
+## Dictionary/data-management component consolidation — cache generation v61 (2026-12-07)
+
+- Vocabulary topic cards now use a full-width title/count heading row with a separate description line. At narrow widths, titles can wrap naturally while counts remain in their own column; regression checks use actual 2D rectangle overlap and verify the heading row stretches across the card text area.
+- Data Management no longer overrides shared metadata/action typography with local 9–10px declarations. “GỐC · CHỈ ĐỌC” and source badges use the 11.5px scaled metadata role; “Tạo bản cá nhân” uses the 12.5px scaled compact-action role, a subtle #EDF4FC surface and pointer-aware target sizing.
+- Shared badge, quiet-status, compact row-action and topic-heading styles are now owned by design-system.css. friendly-study.css keeps page-specific spacing/geometry and responsive behavior instead of re-defining component typography, borders and fills.
+- Reinforced iPad/tablet portrait content offset at the final responsive cascade so the main area is flush with the viewport when the bottom navigation is active; tablet landscape retains its 76px icon rail.
+- Added browser and Python regression coverage for heading width/overlap, metadata/action tokens, the quiet action surface and the final tablet portrait rule.
+- Service Worker UI cache advanced to friendly-study-v61; app/data release remains v2.96.5. Vocabulary, learner IndexedDB, assessment IDs/answers/scoring, Mock eligibility and study flows were not modified.
+
 ## Responsive header grid consolidation — cache generation v60 (2026-12-07)
 
 - Tablet header columns now have one owner keyed to the live `data-responsive-header-layout="tablet"` state. Older duplicated tablet grid-track declarations were removed; search remains usable and the device context receives the wider track.
