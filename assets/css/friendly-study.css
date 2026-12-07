@@ -1540,3 +1540,7 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 
 
 /* Responsive header proportions are synchronized by bindResponsiveHeaderLayout(). */
+
+
+/* Topbar search remains a first-class input; do not shrink it to legacy microtype. */
+.topbar-actions .global-search input{font-size:var(--ds-font-control);line-height:1.25}

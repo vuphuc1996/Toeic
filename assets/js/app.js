@@ -2564,59 +2564,25 @@ async function handleAssessmentResultSurfaceAction(e){
 function bindResponsiveHeaderLayout(){
   const host=$('.topbar-actions');
   if(!host)return;
-  const search=host.querySelector('.global-search');
-  const install=host.querySelector('.install-guide-trigger');
-  const device=host.querySelector('.device-greeting');
-  if(!search||!device)return;
   const tablet=window.matchMedia('(min-width:641px) and (max-width:1120px)');
   const mobile=window.matchMedia('(max-width:640px)');
-  const hostProperties=['display','justify-content','align-items','width','min-width','flex','gap'];
-  const childProperties=['flex','width','min-width','max-width','height'];
-  const clearProperties=(node,properties)=>properties.forEach(property=>node.style.removeProperty(property));
+  const hostProperties=['display','grid-template-columns','justify-content','align-items','width','min-width','max-width','flex','gap'];
+  const childProperties=['display','grid-column','flex','flex-grow','flex-shrink','flex-basis','width','min-width','max-width','height'];
+  const clearProperties=(node,properties)=>node&&properties.forEach(property=>node.style.removeProperty(property));
   const apply=()=>{
-    if(!tablet.matches&&!mobile.matches){
-      host.dataset.responsiveHeaderLayout='desktop';
-      clearProperties(host,hostProperties);
-      clearProperties(search,childProperties);
-      clearProperties(device,childProperties);
-      if(install)clearProperties(install,childProperties);
-      return;
-    }
-    const isMobile=mobile.matches;
-    host.dataset.responsiveHeaderLayout=isMobile?'mobile':'tablet';
-    host.style.setProperty('display','flex','important');
-    host.style.justifyContent='stretch';
-    host.style.alignItems='center';
-    host.style.width='auto';
-    host.style.minWidth='0';
-    host.style.flex=isMobile?'1 1 71%':'1 1 62%';
-    host.style.gap=isMobile?'5px':'7px';
-    search.style.setProperty('flex',isMobile?'0 1 55%':'0 1 38%','important');
-    search.style.setProperty('width','auto','important');
-    search.style.setProperty('min-width',isMobile?'106px':'90px','important');
-    search.style.setProperty('max-width','none','important');
-    device.style.setProperty('display','flex','important');
-    device.style.setProperty('flex','1 1 0px','important');
-    device.style.setProperty('flex-grow','1','important');
-    device.style.setProperty('flex-shrink','1','important');
-    device.style.setProperty('flex-basis','0px','important');
-    device.style.setProperty('width','auto','important');
-    device.style.setProperty('min-width',isMobile?'76px':'170px','important');
-    if(install){
-      install.style.flex=isMobile?'0 0 30px':'0 0 34px';
-      install.style.width=isMobile?'30px':'34px';
-      install.style.minWidth=isMobile?'30px':'34px';
-      install.style.height=isMobile?'30px':'34px';
-    }
+    // CSS owns the three-column responsive grid; JavaScript only records the active viewport range.
+    clearProperties(host,hostProperties);
+    clearProperties(host.querySelector('.global-search'),childProperties);
+    clearProperties(host.querySelector('.device-greeting'),childProperties);
+    clearProperties(host.querySelector('.install-guide-trigger'),childProperties);
+    host.dataset.responsiveHeaderLayout=mobile.matches?'mobile':tablet.matches?'tablet':'desktop';
   };
   apply();
   [tablet,mobile].forEach(query=>{
     if(typeof query.addEventListener==='function')query.addEventListener('change',apply);
     else query.addListener?.(apply);
   });
-  window.addEventListener('resize',apply,{passive:true});
 }
-
 function bindEvents(){
   bindPracticeEvents();
   bindResponsiveHeaderLayout();

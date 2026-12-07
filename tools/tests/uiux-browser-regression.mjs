@@ -251,6 +251,7 @@ try {
         friendlyCss:document.querySelector('link[href*="friendly-study.css"]')?.href||'missing',
         headerInlineStyle:document.querySelector('.topbar-actions')?.getAttribute('style')||'none',
         headerActionsDisplay:getComputedStyle(document.querySelector('.topbar-actions')).display,
+        headerGridTrackCount:getComputedStyle(document.querySelector('.topbar-actions')).gridTemplateColumns.trim().split(/\\s+/).length,
         headerSearchFlex:getComputedStyle(search).flex,
         headerDeviceFlex:getComputedStyle(device).flex,
         headerDeviceFlexGrow:getComputedStyle(device).flexGrow,
@@ -276,6 +277,9 @@ try {
     assert.equal(layout.overflow,false,width+'px workspace has no horizontal overflow');
     assert.equal(layout.pageOverflow,false,width+'px page has no horizontal overflow');
     assert.ok(layout.headerDeviceDisplay!=='none',width+'px device greeting remains visible');
+    assert.equal(layout.headerActionsDisplay,'grid',width+'px header must keep the shared CSS Grid rather than a JS flex override');
+    assert.equal(layout.headerGridTrackCount,3,width+'px header must retain search/install/device grid tracks');
+    assert.equal(layout.headerInlineStyle,'none',width+'px header must not carry inline layout overrides');
     if(width>1120)assert.ok(Math.abs(layout.headerSearchWidth-layout.headerDeviceWidth)<=12,width+'px desktop header panels remain balanced');
     else if(!(layout.headerDeviceWidth>layout.headerSearchWidth))responsiveHeaderFailures.push({width,search:layout.headerSearchWidth,device:layout.headerDeviceWidth,display:layout.headerActionsDisplay,searchFlex:layout.headerSearchFlex,deviceFlex:layout.headerDeviceFlex,deviceGrow:layout.headerDeviceFlexGrow,deviceMinWidth:layout.headerDeviceMinWidth,responsiveState:layout.headerResponsiveState,deviceInlineStyle:layout.headerDeviceInlineStyle,hostInlineStyle:layout.headerHostInlineStyle,mediaMatches:layout.headerTabletMedia,viewport:layout.headerViewport});
     await page.waitForFunction(w=>{const compact=window.matchMedia('(max-width:900px)').matches,rows=document.querySelectorAll('#wordTableBody > tr').length,cards=document.querySelectorAll('#wordCardList > .word-card').length;return w<=900?(compact&&rows===0&&cards>0):(!compact&&rows>0&&cards===0);},width);
