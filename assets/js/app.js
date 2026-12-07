@@ -2526,8 +2526,7 @@ function flashTopicCandidates(topic='ALL'){return topic==='ALL'?state.words:(sta
 function flashRecord(id){return state.words.find(w=>w.id===id)||null;}
 function flashStats(){const vals=Object.values(state.flashProgress);return {known:vals.filter(x=>(x.interval||0)>=3).length,due:vals.filter(x=>(x.dueAt||0)<=Date.now()&&(x.reps||0)>0).length,today:vals.filter(x=>x.lastSeen&&new Date(x.lastSeen).toDateString()===new Date().toDateString()).length};}
 const FLASH_SESSION_SIZE=10;
-function renderFlashHome(){
- const stats=flashStats();
+function renderFlashDailyGoal(stats=flashStats()){
  const dailyTarget=FLASH_SESSION_SIZE;
  const dailyProgress=Math.min(dailyTarget,stats.today);
  const dailyPercent=Math.round(dailyProgress/dailyTarget*100);
@@ -2535,12 +2534,6 @@ function renderFlashHome(){
  const dailyBar=$('#flashDailyGoalBar');
  const dailyTrack=dailyBar?.parentElement;
  const dailyHint=$('#flashDailyGoalHint');
-
- $('#flashKnownCount').textContent=stats.known.toLocaleString('vi-VN');
- $('#flashDueCount').textContent=stats.due.toLocaleString('vi-VN');
- $('#flashStreakCount').textContent=stats.today.toLocaleString('vi-VN');
- $('#flashcardMasteryLabel').textContent=stats.known.toLocaleString('vi-VN')+' từ đã ghi nhớ';
-
  if(dailyCount)dailyCount.textContent=`${dailyProgress} / ${dailyTarget} từ`;
  if(dailyBar)dailyBar.style.width=`${dailyPercent}%`;
  if(dailyTrack){
@@ -2550,6 +2543,14 @@ function renderFlashHome(){
  if(dailyHint)dailyHint.textContent=stats.today>=dailyTarget
   ?'Bạn đã hoàn thành mục tiêu 10 từ hôm nay. Hãy duy trì nhịp học vừa sức nhé.'
   :`Còn ${dailyTarget-stats.today} từ để hoàn thành mục tiêu hôm nay.`;
+}
+function renderFlashHome(){
+ const stats=flashStats();
+ $('#flashKnownCount').textContent=stats.known.toLocaleString('vi-VN');
+ $('#flashDueCount').textContent=stats.due.toLocaleString('vi-VN');
+ $('#flashStreakCount').textContent=stats.today.toLocaleString('vi-VN');
+ $('#flashcardMasteryLabel').textContent=stats.known.toLocaleString('vi-VN')+' từ đã ghi nhớ';
+ renderFlashDailyGoal(stats);
 
  const cats=[{id:'ALL',label:'Học tổng hợp',description:'Trộn từ theo mức độ ghi nhớ'},...state.categories.map(c=>({id:c.id,label:c.label,description:c.description})),...FLASH_TOPIC_GROUPS];
  const groupIcons={SALES:'marketing',SUPPLY_CHAIN:'shipping',INSURANCE:'finance',MANUFACTURING:'facility',COMPLAINTS:'customer',PUBLIC_RELATIONS:'communication',RESEARCH:'technology',ENERGY:'environment',SAFETY:'health',PUBLIC_SERVICE:'legal',MEDIA:'event',PROJECT:'business'};
@@ -2654,7 +2655,7 @@ async function advanceFlashCard(){
  if(ss.index>=FLASH_SESSION_SIZE)await finishFlashLearning();
  else renderFlashCard();
 }
-remove legacy duplicate flash enginefunction renderFlashCard(){
+function flashShuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}function renderFlashCard(){
  const ss=state.flashSession;if(!ss)return;const w=ss.words[ss.index];if(!w)return;
  const sense=getPrimarySense(w),example=w.examples?.[0]||{},topic=w.topics?.[0]||'OFFICE',meta=FLASH_TOPIC_META[topic]||FLASH_TOPIC_META.ALL;
  const imagePath=typeof w.image==='string'&&w.image.startsWith('./assets/vocabulary/')&&!w.image.includes('..')&&/\.(webp|avif|jpe?g|png)$/i.test(w.image)&&w.imageAlt&&w.imageStatus==='approved'?w.image:'';
@@ -2683,7 +2684,7 @@ async function finishFlashLearning(){
  await dbSet('flashProgress',state.flashProgress);
  ss.learningFinished=true;
  ss.isFinishingLearning=false;
- renderFlashHome();
+ renderFlashDailyGoal();
  ss.quiz=flashShuffle(ss.words);
  state.flashQuizIndex=0;
  state.flashQuizAnswers=[];
