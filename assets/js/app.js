@@ -2591,9 +2591,9 @@ function bindResponsiveHeaderLayout(){
     host.style.minWidth='0';
     host.style.flex=isMobile?'1 1 71%':'1 1 62%';
     host.style.gap=isMobile?'5px':'7px';
-    search.style.setProperty('flex',isMobile?'0 1 36%':'0 1 38%','important');
+    search.style.setProperty('flex',isMobile?'0 1 55%':'0 1 38%','important');
     search.style.setProperty('width','auto','important');
-    search.style.setProperty('min-width',isMobile?'66px':'90px','important');
+    search.style.setProperty('min-width',isMobile?'106px':'90px','important');
     search.style.setProperty('max-width','none','important');
     device.style.setProperty('display','flex','important');
     device.style.setProperty('flex','1 1 0px','important');
