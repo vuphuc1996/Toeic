@@ -186,7 +186,7 @@ try {
       countColor:count?getComputedStyle(count).color:'',gridDisplay:grid?getComputedStyle(grid).display:'',
       titleCountInline:cards.every(card=>{
         const copy=card.querySelector('.topic-disc-copy'),title=card.querySelector('.topic-disc-title'),wordCount=card.querySelector('.topic-disc-count'),description=copy?.querySelector('small'),headingLine=card.querySelector('.topic-disc-heading-line');
-        return !!copy&&!!title&&!!wordCount&&!!description&&!!headingLine&&title.parentElement===headingLine&&wordCount.parentElement===headingLine&&description.parentElement===copy&&headingLine.parentElement===copy&&getComputedStyle(headingLine).display==='grid';
+        return !!copy&&!!title&&!!wordCount&&!!description&&!!headingLine&&title.parentElement===headingLine&&wordCount.parentElement===headingLine&&description.parentElement===copy&&headingLine.parentElement===copy&&getComputedStyle(headingLine).display==='grid'&&headingLine.getBoundingClientRect().width>=copy.getBoundingClientRect().width-1;
       }),
       countFontSize:count?parseFloat(getComputedStyle(count).fontSize):0,
     };
@@ -217,13 +217,20 @@ try {
       const title=card.querySelector('.topic-disc-title'),count=card.querySelector('.topic-disc-count'),heading=card.querySelector('.topic-disc-heading-line');
       if(!title||!count||!heading)return false;
       const titleRect=title.getBoundingClientRect(),countRect=count.getBoundingClientRect(),headingRect=heading.getBoundingClientRect();
-      return titleRect.right<=countRect.left+1&&countRect.right<=headingRect.right+1&&count.scrollWidth<=count.clientWidth+1;
+      const intersects=titleRect.left<countRect.right-1&&countRect.left<titleRect.right-1&&titleRect.top<countRect.bottom-1&&countRect.top<titleRect.bottom-1;
+      const countOverflows=count.scrollWidth>count.clientWidth+1;
+      return !intersects&&countRect.left>=headingRect.left-1&&countRect.right<=headingRect.right+1&&!countOverflows;
+    }).length;
+    const fullWidthHeadingRows=cards.filter(card=>{
+      const copy=card.querySelector('.topic-disc-copy'),heading=card.querySelector('.topic-disc-heading-line');
+      return !!copy&&!!heading&&heading.getBoundingClientRect().width>=copy.getBoundingClientRect().width-1;
     }).length;
     const descriptionsHidden=cards.every(card=>{const small=card.querySelector('.topic-disc-copy > small');return !small||getComputedStyle(small).display==='none';});
-    return {cardCount:cards.length,columns,topicGridTemplate,titleCountNoOverlap,descriptionsHidden};
+    return {cardCount:cards.length,columns,topicGridTemplate,titleCountNoOverlap,fullWidthHeadingRows,descriptionsHidden};
   });
   assert.equal(narrowTopicLayout.columns,2,'320px phone keeps the topic showcase in two columns: '+JSON.stringify(narrowTopicLayout));
   assert.equal(narrowTopicLayout.titleCountNoOverlap,33,'all 33 topic titles and word counts fit without overlap at 320px: '+JSON.stringify(narrowTopicLayout));
+  assert.equal(narrowTopicLayout.fullWidthHeadingRows,33,'topic heading rows stretch across the text column rather than shrink-wrapping: '+JSON.stringify(narrowTopicLayout));
   assert.equal(narrowTopicLayout.descriptionsHidden,true,'secondary descriptions are hidden on compact phone cards');
   await page.setViewportSize({width:1366,height:900});
   assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),true,'desktop advanced filters stay visible by default');
@@ -945,14 +952,16 @@ try {
     const badge=document.querySelector('#dataTableBody .source-badge');
     const compactAction=document.querySelector('#dataTableBody .row-action-create');
     const summaryMeta=document.querySelector('#page-data .data-info-summary > .data-meta-label');
-    const style=node=>node?{fontSize:parseFloat(getComputedStyle(node).fontSize),background:getComputedStyle(node).backgroundColor,color:getComputedStyle(node).color}:null;
+    const style=node=>node?{fontSize:parseFloat(getComputedStyle(node).fontSize),background:getComputedStyle(node).backgroundColor,color:getComputedStyle(node).color,minHeight:parseFloat(getComputedStyle(node).minHeight),borderRadius:getComputedStyle(node).borderRadius}:null;
     return {badge:style(badge),action:style(compactAction),summary:style(summaryMeta),actionLabel:compactAction?.textContent.trim()||''};
   });
   assert.ok(dataActionMetrics.badge&&dataActionMetrics.badge.fontSize>=10.5&&dataActionMetrics.badge.fontSize<=12.5,'source badge should use shared compact metadata scale: '+JSON.stringify(dataActionMetrics));
   assert.ok(dataActionMetrics.summary&&dataActionMetrics.summary.fontSize>=10.5&&dataActionMetrics.summary.fontSize<=12.5,'read-only summary label should use shared compact metadata scale: '+JSON.stringify(dataActionMetrics));
   assert.equal(dataActionMetrics.actionLabel,'Tạo bản cá nhân');
   assert.ok(dataActionMetrics.action&&dataActionMetrics.action.fontSize>=11.5&&dataActionMetrics.action.fontSize<=13.5,'row action should use shared compact action scale: '+JSON.stringify(dataActionMetrics));
-  assert.notEqual(dataActionMetrics.action.background,'rgba(0, 0, 0, 0)','row action has a quiet light surface rather than a bare oversized text button');
+  assert.equal(dataActionMetrics.action.background,'rgb(237, 244, 252)','personal-copy action uses the shared light surface tint rather than a strong filled primary color');
+  assert.ok(dataActionMetrics.action.minHeight>=36,'desktop personal-copy control keeps a compact but usable target');
+  assert.ok(dataActionMetrics.summary.background!=='rgba(0, 0, 0, 0)'&&dataActionMetrics.summary.borderRadius.endsWith('px'),'read-only status is rendered as a calm metadata chip');
   await page.setViewportSize({width:390,height:844});
   const mobileDataActions=await page.evaluate(()=>({
     badge:parseFloat(getComputedStyle(document.querySelector('#dataTableBody .source-badge')).fontSize),
