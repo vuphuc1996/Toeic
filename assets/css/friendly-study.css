@@ -2113,3 +2113,15 @@ body .topbar .topbar-actions[data-responsive-header-layout="tablet"] .device-gre
     white-space:normal;
   }
 }
+
+/* v65 responsive shell guard — phones must use the full viewport, never the desktop sidebar offset. */
+@media(max-width:640px) {
+  html body #main-content.main-area {
+    width:100%;
+    max-width:100%;
+    min-width:0;
+    margin-left:0!important;
+    margin-inline-start:0!important;
+    flex:0 0 auto;
+  }
+}
