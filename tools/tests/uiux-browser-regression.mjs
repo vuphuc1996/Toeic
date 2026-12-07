@@ -180,7 +180,17 @@ try {
       pressedStateCount:cards.filter(card=>card.getAttribute('aria-pressed')===String(card.classList.contains('active'))).length,
       validSymbolCount:refs.filter(ref=>ref.startsWith('#icon-topic-')&&!!document.getElementById(ref.slice(1))).length,
       selectedCount:cards.filter(card=>card.classList.contains('active')).length,
-      countColor:count?getComputedStyle(count).color:'',gridDisplay:grid?getComputedStyle(grid).display:''};
+      countColor:count?getComputedStyle(count).color:'',gridDisplay:grid?getComputedStyle(grid).display:'',
+      splitCopyRows:cards.every(card=>{
+        const copy=card.querySelector('.topic-disc-copy'),title=card.querySelector('.topic-disc-title'),wordCount=card.querySelector('.topic-disc-count'),description=copy?.querySelector('small');
+        return !!copy&&!!title&&!!wordCount&&!!description&&title.parentElement===copy&&wordCount.parentElement===copy&&title!==wordCount&&!title.contains(wordCount);
+      }),
+      countAvoidsIcon:cards.every(card=>{
+        const countNode=card.querySelector('.topic-disc-count'),copy=card.querySelector('.topic-disc-copy'),indicator=card.querySelector('.topic-disc-indicator');
+        if(!countNode||!copy||!indicator)return false;
+        const countRect=countNode.getBoundingClientRect(),copyRect=copy.getBoundingClientRect(),iconRect=indicator.getBoundingClientRect();
+        return countRect.left>=copyRect.left-1&&countRect.right<=copyRect.right+1&&countRect.right<=iconRect.left+1;
+      })};
   });
   assert.equal(topicShowcase.heading,'Khám phá theo chủ đề','restore previous full topic showcase');
   assert.ok(topicShowcase.description.length>0,'topic section retains its description');
@@ -192,7 +202,8 @@ try {
   assert.equal(topicShowcase.selectedCount,1,'one topic filter is selected');
   assert.notEqual(topicShowcase.countColor,'rgb(255, 255, 255)','topic counts must not use white text');
   assert.equal(topicShowcase.gridDisplay,'grid','topic cards use CSS grid');
-  assert.equal(await page.locator('#topicShowcase .topic-disc-count').first().evaluate(el=>el.parentElement===el.closest('.topic-disc-copy strong')),true,'topic count follows title on title line');
+  assert.equal(topicShowcase.splitCopyRows,true,'topic title, word count and description use separate rows');
+  assert.equal(topicShowcase.countAvoidsIcon,true,'topic word counts stay inside the text column and never overlap icons');
   assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),true,'desktop advanced filters stay visible by default');
   assert.equal(await page.locator('#dictionaryFilterSummary').isVisible(),false,'desktop hides the compact filter summary');
 
@@ -260,6 +271,22 @@ try {
     await page.waitForFunction(w=>{const compact=window.matchMedia('(max-width:900px)').matches,rows=document.querySelectorAll('#wordTableBody > tr').length,cards=document.querySelectorAll('#wordCardList > .word-card').length;return w<=900?(compact&&rows===0&&cards>0):(!compact&&rows>0&&cards===0);},width);
   }
 
+  // Live iPad/window rotation across the 1121px disclosure breakpoint.
+  await page.setViewportSize({width:834,height:900});
+  await page.waitForFunction(()=>window.matchMedia('(max-width:1120px)').matches&&document.querySelector('#dictionaryFilterDisclosure')?.open===false);
+  assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),false,'tablet layout starts with compact filters closed');
+  await page.setViewportSize({width:1194,height:834});
+  await page.waitForFunction(()=>window.matchMedia('(min-width:1121px)').matches&&document.querySelector('#dictionaryFilterDisclosure')?.open===true);
+  assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),true,'rotating/resizing to desktop reopens the filter body');
+  await page.setViewportSize({width:834,height:1194});
+  await page.waitForFunction(()=>window.matchMedia('(max-width:1120px)').matches&&document.querySelector('#dictionaryFilterDisclosure')?.open===false);
+  assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),false,'rotating back to tablet restores compact disclosure state');
+
+  // Live word renderer change around 900px, both directions, with no reload.
+  await page.setViewportSize({width:901,height:900});
+  await page.waitForFunction(()=>document.querySelectorAll('#wordTableBody > tr').length>0&&document.querySelectorAll('#wordCardList > .word-card').length===0);
+  await page.setViewportSize({width:899,height:900});
+  await page.waitForFunction(()=>document.querySelectorAll('#wordTableBody > tr').length===0&&document.querySelectorAll('#wordCardList > .word-card').length>0);
   await page.setViewportSize({width:1366,height:900});
   await page.waitForFunction(()=>document.querySelector('#wordTableBody')?.children.length>0);
   const allCount=await page.locator('#resultCount').textContent();
@@ -589,13 +616,21 @@ try {
         topbarH:document.querySelector('.topbar').getBoundingClientRect().height,
         topbarToken:parseFloat(getComputedStyle(document.body).getPropertyValue('--ds-topbar-height')),
         smallCount:small.length,
-        smallSample:small.slice(0,5)
+        smallSample:small.slice(0,5),
+        mapAfterQuestions:(document.querySelector('.mock-question-sidebar')?.getBoundingClientRect().top||0)>=(document.querySelector('.mock-exam-main')?.getBoundingClientRect().bottom||0)-1,
+        mapMaxHeight:parseFloat(getComputedStyle(document.querySelector('#mockQuestionMap')).maxHeight)||0,
+        mapColumns:getComputedStyle(document.querySelector('#mockQuestionMap')).gridTemplateColumns.trim().split(/\\s+/).length
       };
     });
     assert.equal(mockMetrics.docOverflow,false,`Mock active ${vp.width}x${vp.height} caused horizontal overflow`);
     assert.ok(mockMetrics.submitW>=80&&mockMetrics.submitH<=72,`Mock submit button crushed at ${vp.width}x${vp.height}: ${mockMetrics.submitW}x${mockMetrics.submitH}px`);
     assert.ok(Math.abs(mockMetrics.topbarH-mockMetrics.topbarToken)<=1,`Mock ${vp.width}x${vp.height} topbar ${mockMetrics.topbarH} != token ${mockMetrics.topbarToken}`);
     assert.equal(mockMetrics.smallCount,0,`Mock ${vp.width}x${vp.height} small controls: ${JSON.stringify(mockMetrics.smallSample)}`);
+    if(vp.width<=640){
+      assert.equal(mockMetrics.mapAfterQuestions,true,'mobile Mock puts the question map after the questions');
+      assert.ok(mockMetrics.mapMaxHeight<=220,'mobile Mock map is internally scrollable and compact');
+      assert.equal(mockMetrics.mapColumns,8,'mobile Mock map uses compact eight-column layout');
+    }
   }
 
   // Flashcards, Settings, and Foundation touch-target & focus verification.

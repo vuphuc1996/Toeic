@@ -130,12 +130,20 @@ assert.ok(html.includes('<small>GỐC · CHỈ ĐỌC</small>'), 'Data source la
 assert.ok(app.includes('row-action row-action-create'), 'Creating a personal copy is displayed as a compact button');
 assert.ok(friendly.includes('.foundation-portfolio-toggle') && friendly.includes('foundation-production-portfolio[open] > summary .foundation-portfolio-toggle'), 'Foundation summary control has a distinct click affordance');
 assert.ok(friendly.includes('.practice-more-modes > summary:hover') && friendly.includes('.practice-more-modes[open] > summary'), 'Practice More disclosure has a subtle interactive surface');
-assert.ok(friendly.includes('#page-dictionary .topic-disc-copy strong { color:var(--ds-color-brand-deep)!important; }'), 'Vocabulary topic titles use the blue brand hierarchy');
+assert.ok(friendly.includes('#page-dictionary .topic-disc-copy strong { color:var(--ds-color-brand-deep)!important; }')||friendly.includes('#page-dictionary .topic-disc-copy > .topic-disc-title'), 'Vocabulary topic titles use the blue brand hierarchy and a dedicated title row');
 assert.ok(friendly.includes('.dashboard-library-summary') && friendly.includes('.topbar-actions .device-greeting'), 'Dashboard and responsive topbar have dedicated balanced layouts');
 
 console.log('UI/UX accessibility source regression PASS: modal/focus wiring, Learning Focus trap, safe navigation guard, CSS scale tokens, focus contrast hooks, forced-colors/non-color states, and skip-link target.');
 
 assert.ok(friendly.includes('.topic-disc-count') && friendly.includes('text-overflow:ellipsis') && friendly.includes('.topic-disc-indicator'), 'topic counts are clipped within their own column before the icon');
+assert.match(app,/matchMedia\\('\\(min-width:1121px\\)'\\)/,'dictionary filter disclosure tracks the desktop breakpoint');
+assert.ok(app.includes("desktopFilterLayout.addEventListener('change'"),'dictionary filters respond to live viewport changes');
+assert.ok(app.includes("list.length.toLocaleString('vi-VN')"),'dictionary result counts use Vietnamese thousands separators');
+assert.doesNotMatch(app,/Gốc \\$\\{baseCount\\} · Cá nhân/,'internal source totals are not exposed in the learner filter summary');
+assert.ok(friendly.includes('pointer:coarse')&&friendly.includes('pointer:fine'),'dictionary word controls distinguish desktop and touch pointer targets');
+assert.ok(friendly.includes('touch-action:pan-x pan-y'),'horizontal filter rails preserve vertical page panning');
+assert.ok(friendly.includes('.inline-disclosure-chevron'),'secondary disclosure controls expose a consistent chevron affordance');
+assert.ok(friendly.includes('var(--ds-color-success-soft)')&&friendly.includes('var(--ds-color-danger-soft)'),'Flashcard answer review uses shared semantic result colors');
 assert.ok(friendly.includes('.dictionary-letter-chip small') && friendly.includes('white-space:nowrap'), 'five-digit A-Z rail counts cannot wrap across lines');
 assert.ok(friendly.includes('.modal-layer .modal') && friendly.includes('border-radius:18px!important') && friendly.includes('overflow:hidden'), 'detail dialogs keep equal rounded corners and clip content');
 assert.ok(friendly.includes('.data-disclosure-chevron') && friendly.includes('align-self:center'), 'data management chevrons share a centered alignment rule');

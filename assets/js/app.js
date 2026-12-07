@@ -861,7 +861,7 @@ function renderTopicShowcase(){
   const active=topic.id===selectedTopic;
   return '<button type="button" class="topic-disc'+(active?' active':'')+'" data-topic="'+escapeHtml(topic.id)+'" aria-pressed="'+String(active)+'">'+
    '<span class="topic-disc-icon">'+icon('topic-'+topic.icon)+'</span>'+
-   '<span class="topic-disc-copy"><strong><span class="topic-disc-title">'+escapeHtml(topic.label)+'</span><span class="topic-disc-count">· '+topic.count.toLocaleString('vi-VN')+' từ</span></strong><small>'+escapeHtml(topic.description)+'</small></span>'+
+   '<span class="topic-disc-copy"><strong class="topic-disc-title">'+escapeHtml(topic.label)+'</strong><span class="topic-disc-count">'+topic.count.toLocaleString('vi-VN')+' từ</span><small>'+escapeHtml(topic.description)+'</small></span>'+
    '<span class="topic-disc-indicator" aria-hidden="true">'+icon('arrow-right')+'</span></button>';
  }).join('');
  host.innerHTML='<header class="topic-showcase-header"><div class="topic-showcase-heading"><p class="eyebrow">KHO TỪ VỰNG</p><h2>Khám phá theo chủ đề</h2><p>Chọn một ngữ cảnh để lọc và học từ vựng liên quan.</p></div><span class="topic-showcase-total">'+state.categories.length.toLocaleString('vi-VN')+' chủ đề</span></header><div class="topic-showcase-grid">'+cardMarkup+'</div>';
@@ -1014,8 +1014,12 @@ function dictionaryWordBadgesMarkup(w){
 function renderDictionary(){
  const filterDisclosure=$('#dictionaryFilterDisclosure');
  if(filterDisclosure&&filterDisclosure.dataset.initialized!=='true'){
-  filterDisclosure.open=!window.matchMedia('(max-width:1120px)').matches;
+  const desktopFilterLayout=window.matchMedia('(min-width:1121px)');
+  filterDisclosure.open=desktopFilterLayout.matches;
   filterDisclosure.dataset.initialized='true';
+  const syncFilterDisclosure=event=>{filterDisclosure.open=event.matches;};
+  if(typeof desktopFilterLayout.addEventListener==='function')desktopFilterLayout.addEventListener('change',syncFilterDisclosure);
+  else desktopFilterLayout.addListener?.(syncFilterDisclosure);
  }
  const alphabetGrid=$('#alphabetFilter');
  if(!alphabetGrid?.dataset.ready)renderDictionaryAlphabet();
@@ -1023,12 +1027,13 @@ function renderDictionary(){
  [alphabetGrid,$('#dictionaryAlphabetRail')].filter(Boolean).forEach(grid=>grid.querySelectorAll('[data-letter]').forEach(button=>{
   const selected=button.dataset.letter===selectedLetter;button.classList.toggle('selected',selected);button.setAttribute('aria-pressed',String(selected));
  }));
- const list=filteredWords();$('#resultCount').textContent=`${list.length} từ vựng`;
+ const list=filteredWords();$('#resultCount').textContent=`${list.length.toLocaleString('vi-VN')} từ vựng`;
  const topic=$('#topicFilter').value,pos=$('#posFilter').value,level=$('#cefrFilter')?.value||'',source=$('#dictionarySourceFilter')?.value||'all';
  const activeFilters=[state.activeLetter||'',topic||'',pos||'',level||'',source==='base'?'Từ điển gốc':source==='personal'?'Từ cá nhân':''].filter(Boolean);
- if(!activeFilters.length){let baseCount=0,personalCount=0;for(const word of state.words){if(getWordSource(word.id)==='base')baseCount++;else personalCount++;}activeFilters.push(`Gốc ${baseCount} · Cá nhân ${personalCount}`);}
- $('#activeFilters').textContent=activeFilters.join(' · ');
- const summary=$('#dictionaryFilterSummary');if(summary)summary.textContent=activeFilters.join(' · ')||'Chủ đề · chữ cái · CEFR · loại từ · nguồn';
+
+ const activeFilterLabel=activeFilters.join(' · ');
+ $('#activeFilters').textContent=activeFilterLabel;
+ const summary=$('#dictionaryFilterSummary');if(summary)summary.textContent=activeFilterLabel||'Chủ đề · chữ cái · CEFR · loại từ · nguồn';
  const compactLayout=window.matchMedia('(max-width:900px)').matches;
  if(compactLayout){
   $('#wordTableBody').replaceChildren();
