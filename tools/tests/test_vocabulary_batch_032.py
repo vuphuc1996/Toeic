@@ -57,6 +57,14 @@ class VocabularyBatch032Tests(unittest.TestCase):
             cls.ipa_operations.update({item["id"]: item["new"] for item in ledger["operations"]})
             if ledger.get("batch") in {"IPA-006", "IPA-007", "IPA-008", "IPA-009"}:
                 cls.ipa_blank_value_restore_ids.update(item["id"] for item in ledger["operations"])
+        cls.editorial_remediations = {}
+        for editorial_ledger_path in (
+            "patches/v2.95.97/batch-002-vocabulary-editorial-corrections.json",
+            "patches/v2.96.0/batch-001-editorial-quality-remediation.json",
+        ):
+            ledger = read_json(editorial_ledger_path)
+            for op in ledger["operations"]:
+                cls.editorial_remediations.setdefault(op["id"], []).append(op)
 
         cls.baseline = read_json("tools/baseline-ids.json")
         cls.canonical = {}
@@ -190,6 +198,16 @@ class VocabularyBatch032Tests(unittest.TestCase):
                             row.setdefault("phonetic", {}).pop("us", None)
                             if not row["phonetic"]:
                                 row["phonetic"] = {}
+                    if row["id"] in self.editorial_remediations:
+                        for op in self.editorial_remediations[row["id"]]:
+                            if op["path"] == "/word_family/1/pos":
+                                row["word_family"][1]["pos"] = op["expect"]["old"]
+                            elif op["path"] == "/senses/0/definition_en":
+                                row["senses"][0]["definition_en"] = op["expect"]["old"]
+                            elif op["path"] == "/collocations":
+                                row["collocations"] = op["old"]
+                            elif op["path"] == "/examples":
+                                row["examples"] = [op["old"]]
                 old_payload = (json.dumps(
                     {"schemaVersion": document["schemaVersion"], "letter": letter, "words": prefix},
                     ensure_ascii=False,

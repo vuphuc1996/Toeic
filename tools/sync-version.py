@@ -34,6 +34,7 @@ class Marker:
     file: str
     patterns: tuple[str, ...]  # alternatives: exactly ONE must match, exactly once; group 1 = version
     apply: bool = True
+    required: bool = True
 
 
 MARKERS: tuple[Marker, ...] = (
@@ -50,9 +51,12 @@ MARKERS: tuple[Marker, ...] = (
     Marker("index.html friendly-study CSS cache key", "index.html", (rf'href="\./assets/css/friendly-study\.css\?__release=({SEMVER})"',)),
     Marker("index.html app module cache key", "index.html", (rf'src="\./assets/js/app\.js\?__release=({SEMVER})"',)),
     Marker("index.html manifest cache key", "index.html", (rf'href="\./manifest\.webmanifest\?__release=({SEMVER})"',)),
-    Marker("index.html app information", "index.html", (rf"<strong>TOEIC Dictionary · Phase 5 · ({SEMVER}) · GitHub-only</strong>",)),
-    Marker("index.html phase-note", "index.html", (rf"<strong>TOEIC Dictionary · GitHub Pages product v({SEMVER}):</strong>",)),
-    Marker("index.html footer", "index.html", (rf"<span>GitHub Pages product · v({SEMVER})</span>",)),
+    Marker("index.html app information", "index.html", (rf"<strong>TOEIC Dictionary · Phase 5 · ({SEMVER}) · GitHub-only</strong>",), required=False),
+    Marker("index.html phase-note", "index.html", (rf"<strong>TOEIC Dictionary · GitHub Pages product v({SEMVER}):</strong>",), required=False),
+    Marker("index.html footer", "index.html", (
+        rf"<span>GitHub Pages product · v({SEMVER})</span>",
+        rf"<span>Phiên bản ({SEMVER})</span>",
+    )),
     Marker("docs/README.md title", "docs/README.md", (rf"\A# TOEIC Dictionary v({SEMVER})",)),
     Marker("docs/README.md current release quality audit", "docs/README.md",
            (rf"- Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v({SEMVER})\.md`\.",)),
@@ -89,9 +93,11 @@ def read_manifest_version(root: Path) -> str:
     return version
 
 
-def locate(root: Path, marker: Marker, texts: dict[str, str]) -> tuple[str, re.Match]:
+def locate(root: Path, marker: Marker, texts: dict[str, str]) -> tuple[str, re.Match] | None:
     path = root / marker.file
     if not path.exists():
+        if not marker.required:
+            return None
         raise StructureError(f"{marker.name}: không có file {marker.file}")
     if marker.file not in texts:
         texts[marker.file] = read_raw(path)
@@ -103,6 +109,8 @@ def locate(root: Path, marker: Marker, texts: dict[str, str]) -> tuple[str, re.M
             raise StructureError(f"{marker.name}: marker xuất hiện {len(matches)} lần (cần đúng 1): {pattern}")
         found.extend((pattern, m) for m in matches)
     if not found:
+        if not marker.required:
+            return None
         raise StructureError(f"{marker.name}: không tìm thấy marker trong {marker.file}")
     if len(found) > 1:
         raise StructureError(f"{marker.name}: nhiều kiểu marker cùng khớp trong {marker.file}")
@@ -113,7 +121,10 @@ def survey(root: Path, expected: str) -> tuple[list[dict], dict[str, str]]:
     texts: dict[str, str] = {}
     rows = []
     for marker in MARKERS:
-        _, m = locate(root, marker, texts)
+        loc = locate(root, marker, texts)
+        if loc is None:
+            continue
+        _, m = loc
         rows.append({"marker": marker, "found": m.group(1), "span": m.span(1), "ok": m.group(1) == expected})
 
     # Cache-busted module imports and Service Worker precache URLs are

@@ -1,3 +1,9 @@
+## v2.96.5 — Comprehensive UI/UX Refinement, Responsive Workspace, Topic SVG Artwork & PWA Sync (2026-12-06)
+
+- **UI/UX & Responsive Workspace:** Refined dictionary workspace layout across viewports (9-col desktop A–Z grid, swipeable mobile/tablet filter rails), synchronized topic artwork with inline SVG sprite, balanced device greeting header, condensed progress/learning descriptions, and preserved >=44px touch targets under font scaling.
+- **PWA & Cache Synchronization:** Synchronized release markers to v2.96.5 with Service Worker cache revision `friendly-study-v48`, pruned unreferenced legacy topic images from precache, and preserved offline resilience.
+- **Regression Hardening:** Updated test suites, verified Batch 032 prefix SHA reconstruction with editorial remediation reversal, and preserved canonical learning invariants.
+
 ## v2.96.0 — UI/UX Hardening, Batches 037–040 (+82 words), Editorial Remediation & Glossary Batch 049 (2026-12-04)
 
 - **UI/UX Hardening:** Enforced >=44px touch targets, clear focus-visible rings on visually hidden toggles, color-independent markers, Learning Focus & Mock header wrapping, `scroll-padding-bottom`, and `@media (forced-colors: active)` in `assets/css/friendly-study.css`; strengthened `uiux-browser-regression.mjs` and `uiux-accessibility-regression.mjs` with live font-scale card wrapping checks and resize wait stabilization.

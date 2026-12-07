@@ -1,4 +1,4 @@
-# TOEIC Dictionary v2.96.0 — Project Documentation
+# TOEIC Dictionary v2.96.5 — Project Documentation
 
 This documentation describes the current TOEIC-first GitHub Pages candidate. Source release acceptance, remote GitHub Actions CI, Pages deployment, installed-PWA behavior and physical-device/screen-reader acceptance are tracked as separate gates.
 
@@ -12,7 +12,7 @@ This documentation describes the current TOEIC-first GitHub Pages candidate. Sou
 - Vocabulary Batch 037–040 source reviews: [Batch 037](reports/VOCABULARY_BATCH_037_CANDIDATE_REVIEW.md), [Batch 038](reports/VOCABULARY_BATCH_038_CANDIDATE_REVIEW.md), [Batch 039](reports/VOCABULARY_BATCH_039_CANDIDATE_REVIEW.md), and [Batch 040](reports/VOCABULARY_BATCH_040_CANDIDATE_REVIEW.md); all 82/82 promoted into canonical A–Z shards (`data/vocabulary/batch-037.json` through `batch-040.json`).
 - Vocabulary editorial quality remediation: 4 `P2` fixes recorded in `../patches/v2.96.0/batch-001-editorial-quality-remediation.json` (`DEF_POS_NONVERB_INFINITIVE: 3 → 0`, `WF_INVALID_POS: 1 → 0`).
 - Related Glossary Batch 049: [30 Cambridge-verified relation additions & 2 short-definition fixes](reports/RELATED_GLOSSARY_BATCH_049_v2.96.0.md); glossary now has **601** rows, **590/804 (73.38%)** exact joins, and **601/601 (0 flagged)** clean automated quality checks.
-- Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.96.0.md`.
+- Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.96.5.md`.
 - Current change manifest: [change manifest v2.96.0](reports/CHANGE_MANIFEST_v2.96.0.md).
 - Current project progress: [v2.96.0 snapshot](reports/PROJECT_PROGRESS_v2.96.0.md) and [weighted index](reports/PROJECT_PROGRESS_INDEX_v2.96.0.md) (**87.07% provisional**, selected build indicator only; not total-system completion). Current headword inventory is **1,573 / 5,000 (31.46%)**.
 - Predecessor v2.95.99 QA SHA `7907c65d5ebb7d90138c65f420aade6a5c7bb70a` passed Validate [47090996162](https://github.com/vuphuc1996/Toeic/actions/runs/47090996162) (190/190 steps, 0 skipped) and Pages [47090994647](https://github.com/vuphuc1996/Toeic/actions/runs/47090994647) (build 7/7, report status 3/3, deploy 3/3); initial v2.95.99 SHA `a5f933d2f6a70754e4bcbc23e65bd9435bb9426c` passed Validate [47079014135](https://github.com/vuphuc1996/Toeic/actions/runs/47079014135) and Pages [47079011872](https://github.com/vuphuc1996/Toeic/actions/runs/47079011872).
