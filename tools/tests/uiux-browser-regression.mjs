@@ -516,6 +516,7 @@ try {
   assert.match(await page.locator('.flash-session-fixed-pill').textContent(),/10\s*từ\s*\/\s*phiên/i,'the fixed 10-word session contract must be visible');
   for(const width of [320,390,768,1024,1366]){
     await page.setViewportSize({width,height:900});
+    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
     const flashLayout=await page.evaluate(()=>{
       const section=document.querySelector('#page-flashcards .flash-topic-section');
       const pill=section ? section.querySelector('.flash-session-fixed-pill') : null;
@@ -595,6 +596,7 @@ try {
         })()
       };
     });
+    assert.ok(flashLayout.mainLeft<=1&&flashLayout.mainWidth>=width-1,width+'px: mobile/tablet main shell must occupy the available viewport after paint: '+JSON.stringify(flashLayout));
     assert.ok(flashLayout.pillLeft>=0&&flashLayout.pillRight<=width+1,width+'px: fixed-session badge must stay within the viewport: '+JSON.stringify(flashLayout));
     assert.ok(flashLayout.gridWidth>0&&flashLayout.gridScrollWidth<=flashLayout.gridWidth+1,width+'px: topic grid must not overflow horizontally: '+JSON.stringify(flashLayout));
     assert.ok(flashLayout.cardCount>0,width+'px: topic cards must remain available');
