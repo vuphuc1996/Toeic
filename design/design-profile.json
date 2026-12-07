@@ -114,7 +114,9 @@
     "--ds-color-skill-listening-ink": "#0F5C41",
     "--ds-color-skill-listening-bar": "#5CCB9B",
     "--ds-color-focus": "#1B4F85",
-    "--ds-shadow-current-group": "0 0 0 2px color-mix(in srgb, var(--ds-color-brand) 12%, transparent)"
+    "--ds-shadow-current-group": "0 0 0 2px color-mix(in srgb, var(--ds-color-brand) 12%, transparent)",
+    "--ds-font-meta": "calc(11.5px * var(--ds-scale, 1))",
+    "--ds-font-action-compact": "calc(12.5px * var(--ds-scale, 1))"
   },
   "breakpoints": {
     "phoneMaxPx": 640,
@@ -150,7 +152,9 @@
     "minimumTouchTarget": "--ds-touch-target",
     "cardRadius": "--ds-radius-card",
     "panelRadius": "--ds-radius-panel",
-    "navCaption": "--ds-font-nav-caption"
+    "navCaption": "--ds-font-nav-caption",
+    "metadataBadge": "--ds-font-meta",
+    "compactRowAction": "--ds-font-action-compact"
   },
-  "profileRevision": "3.0.0"
+  "profileRevision": "3.1.0"
 }
