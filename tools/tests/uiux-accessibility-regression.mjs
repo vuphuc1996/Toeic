@@ -142,6 +142,7 @@ assert.ok(app.includes("list.length.toLocaleString('vi-VN')"),'dictionary result
 assert.ok(!app.includes('Gốc ${baseCount} · Cá nhân ${personalCount}'),'internal source totals are not exposed in the learner filter summary');
 assert.ok(friendly.includes('pointer:coarse')&&friendly.includes('pointer:fine'),'dictionary word controls distinguish desktop and touch pointer targets');
 assert.ok(friendly.includes('touch-action:pan-x pan-y'),'horizontal filter rails preserve vertical page panning');
+assert.ok(friendly.includes('@media screen and (orientation:portrait) and (min-width:641px) and (max-width:850px)') && friendly.includes('.main-area{margin-left:0!important'), 'tablet portrait layout is enforced by CSS even before JS resize state updates');
 assert.ok(friendly.includes('.inline-disclosure-chevron'),'secondary disclosure controls expose a consistent chevron affordance');
 assert.ok(friendly.includes('var(--ds-color-success-soft)')&&friendly.includes('var(--ds-color-danger-soft)'),'Flashcard answer review uses shared semantic result colors');
 assert.ok(friendly.includes('.dictionary-letter-chip small') && friendly.includes('white-space:nowrap'), 'five-digit A-Z rail counts cannot wrap across lines');

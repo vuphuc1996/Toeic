@@ -1562,3 +1562,12 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
   }
   body[data-viewport-orientation="landscape"] .mobile-bottom-nav { display:none; }
 }
+
+
+/* Tablet portrait must be correct from CSS viewport/orientation alone.
+   Do not depend on the resize listener having run before the first paint. */
+@media screen and (orientation:portrait) and (min-width:641px) and (max-width:850px){
+  .sidebar{display:none!important}
+  .main-area{margin-left:0!important;padding-bottom:calc(78px + env(safe-area-inset-bottom));min-width:0}
+  .mobile-bottom-nav{display:grid!important}
+}

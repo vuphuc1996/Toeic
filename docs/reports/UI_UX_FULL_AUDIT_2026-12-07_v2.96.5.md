@@ -247,3 +247,7 @@ Files that remain central:
 7. Verify the 14 viewport dimensions in Chromium; then perform manual iOS Safari, Android WebView, keyboard-only, screen-reader and installed-PWA/offline checks.
 
 No source, data, learner state, assessment or production acceptance is granted by this report alone.
+
+
+### Latest viewport regression follow-up
+The browser suite at the audit snapshot reached tablet orientation and exposed a race: at 700×900, the sidebar had been hidden but the main area could still retain the 76px landscape offset until JavaScript's resize/orientation listener ran. The correction adds a CSS-only portrait contract at 641–850px with explicit sidebar hiding, zero main offset and bottom navigation visibility. It is independent of the resize handler, so the first layout and live rotation use the same result. Exact-SHA Chromium regression is pending.
