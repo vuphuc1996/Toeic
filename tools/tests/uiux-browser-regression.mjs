@@ -184,10 +184,11 @@ try {
       titleFontSize:cards[0]?.querySelector('.topic-disc-title')?parseFloat(getComputedStyle(cards[0].querySelector('.topic-disc-title')).fontSize):0,
       titleFontSizeToken:cards[0]?.querySelector('.topic-disc-title')?getComputedStyle(cards[0].querySelector('.topic-disc-title')).fontSize:'',
       countColor:count?getComputedStyle(count).color:'',gridDisplay:grid?getComputedStyle(grid).display:'',
-      splitCopyRows:cards.every(card=>{
-        const copy=card.querySelector('.topic-disc-copy'),title=card.querySelector('.topic-disc-title'),wordCount=card.querySelector('.topic-disc-count'),description=copy?.querySelector('small');
-        return !!copy&&!!title&&!!wordCount&&!!description&&title.parentElement===copy&&wordCount.parentElement===copy&&title!==wordCount&&!title.contains(wordCount);
+      titleCountInline:cards.every(card=>{
+        const copy=card.querySelector('.topic-disc-copy'),title=card.querySelector('.topic-disc-title'),wordCount=card.querySelector('.topic-disc-count'),description=copy?.querySelector('small'),headingLine=card.querySelector('.topic-disc-heading-line');
+        return !!copy&&!!title&&!!wordCount&&!!description&&!!headingLine&&title.parentElement===headingLine&&wordCount.parentElement===headingLine&&description.parentElement===copy&&headingLine.parentElement===copy&&getComputedStyle(headingLine).display==='grid';
       }),
+      countFontSize:count?parseFloat(getComputedStyle(count).fontSize):0,
     };
   });
   assert.equal(topicShowcase.heading,'Khám phá theo chủ đề','restore previous full topic showcase');
@@ -200,7 +201,8 @@ try {
   assert.equal(topicShowcase.selectedCount,1,'one topic filter is selected');
   assert.notEqual(topicShowcase.countColor,'rgb(255, 255, 255)','topic counts must not use white text');
   assert.equal(topicShowcase.gridDisplay,'grid','topic cards use CSS grid');
-  assert.equal(topicShowcase.splitCopyRows,true,'topic title, word count and description use separate rows');
+  assert.equal(topicShowcase.titleCountInline,true,'topic title and word count share one aligned heading row; description remains below');
+  assert.ok(topicShowcase.countFontSize>=10.5&&topicShowcase.countFontSize<=12.5,'topic count uses the shared compact metadata scale, got '+topicShowcase.countFontSize+'px');
   assert.ok(topicShowcase.titleFontSize>=12.5&&topicShowcase.titleFontSize<=14.5,`topic card title should use the compact label scale (13px default), got ${topicShowcase.titleFontSize}px / ${topicShowcase.titleFontSizeToken}`, 'topic title sizing');
 
   assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),true,'desktop advanced filters stay visible by default');
@@ -586,6 +588,7 @@ try {
   assert.equal(tabletLandscapeNav.mainMargin,76,'tablet landscape main content respects the icon rail');
 
   await page.setViewportSize({width:700,height:900});
+  await page.waitForFunction(()=>document.body.dataset.viewportOrientation==='portrait');
   const tabletPortraitNav=await page.evaluate(()=>{
     const sidebar=document.querySelector('.sidebar'),bottom=document.querySelector('.mobile-bottom-nav'),main=document.querySelector('.main-area');
     const allMarginRules=[];
@@ -910,6 +913,28 @@ try {
   assert.deepEqual(responsiveHeaderFailures,[],`responsive header device panels must be wider than search: ${JSON.stringify(responsiveHeaderFailures)}`);
   assert.ok(pageErrors.length===0,`browser page errors: ${pageErrors.join(' | ')}`);
 
+  await page.setViewportSize({width:1366,height:900});
+  await page.evaluate(()=>document.querySelector('.side-nav [data-page="data"]')?.click());
+  await page.waitForFunction(()=>!!document.querySelector('#dataTableBody .row-action-create'));
+  const dataActionMetrics=await page.evaluate(()=>{
+    const badge=document.querySelector('#dataTableBody .source-badge');
+    const compactAction=document.querySelector('#dataTableBody .row-action-create');
+    const summaryMeta=document.querySelector('#page-data .data-info-summary > small');
+    const style=node=>node?{fontSize:parseFloat(getComputedStyle(node).fontSize),background:getComputedStyle(node).backgroundColor,color:getComputedStyle(node).color}:null;
+    return {badge:style(badge),action:style(compactAction),summary:style(summaryMeta),actionLabel:compactAction?.textContent.trim()||''};
+  });
+  assert.ok(dataActionMetrics.badge&&dataActionMetrics.badge.fontSize>=10.5&&dataActionMetrics.badge.fontSize<=12.5,'source badge should use shared compact metadata scale: '+JSON.stringify(dataActionMetrics));
+  assert.ok(dataActionMetrics.summary&&dataActionMetrics.summary.fontSize>=10.5&&dataActionMetrics.summary.fontSize<=12.5,'read-only summary label should use shared compact metadata scale: '+JSON.stringify(dataActionMetrics));
+  assert.equal(dataActionMetrics.actionLabel,'Tạo bản cá nhân');
+  assert.ok(dataActionMetrics.action&&dataActionMetrics.action.fontSize>=11.5&&dataActionMetrics.action.fontSize<=13.5,'row action should use shared compact action scale: '+JSON.stringify(dataActionMetrics));
+  assert.notEqual(dataActionMetrics.action.background,'rgba(0, 0, 0, 0)','row action has a quiet light surface rather than a bare oversized text button');
+  await page.setViewportSize({width:390,height:844});
+  const mobileDataActions=await page.evaluate(()=>({
+    badge:parseFloat(getComputedStyle(document.querySelector('#dataTableBody .source-badge')).fontSize),
+    action:parseFloat(getComputedStyle(document.querySelector('#dataTableBody .row-action-create')).fontSize),
+    summary:parseFloat(getComputedStyle(document.querySelector('#page-data .data-info-summary > small')).fontSize)
+  }));
+  assert.ok(Math.abs(mobileDataActions.badge-dataActionMetrics.badge.fontSize)<0.1&&Math.abs(mobileDataActions.action-dataActionMetrics.action.fontSize)<0.1&&Math.abs(mobileDataActions.summary-dataActionMetrics.summary.fontSize)<0.1,'metadata and compact row actions retain the shared type scale on mobile');
   console.log(JSON.stringify({
     status:'PASS',
     routes:routes.length,
