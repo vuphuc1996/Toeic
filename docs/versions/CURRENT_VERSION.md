@@ -1,3 +1,11 @@
+## v2.96.5 UI/UX follow-up — mobile header simplification, cache v54 (2026-12-07)
+
+- Mobile (≤640px) hides the redundant device/OS greeting card and gives the global search a flexible, usable width; the install action remains visible only when available.
+- Tablet (641–1120px) gives the device panel a wider share than search; desktop retains balanced panels.
+- Responsive browser regression covers mobile visibility, header grid tracks and minimum search/input width.
+- Service Worker UI cache: `friendly-study-v54`; application/data release remains `v2.96.5`.
+- No vocabulary data, learner IndexedDB schema/records, question/choice IDs, answer keys, scoring, Mock eligibility or reserve flags changed.
+
 ## v2.96.5 UI/UX consolidation follow-up — 2026-12-07
 
 - Tablet navigation follows live viewport orientation. CSS owns sidebar/bottom-bar visibility and content offset: landscape 641–850px uses the 76px icon rail; portrait uses full-width content and the five-item bottom bar.
