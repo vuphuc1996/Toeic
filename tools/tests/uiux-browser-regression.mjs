@@ -3,6 +3,7 @@ import { chromium } from 'playwright';
 
 const baseUrl = process.env.TOEIC_BASE_URL || 'http://127.0.0.1:4173';
 const pageErrors = [];
+const responsiveHeaderFailures = [];
 const browser = await chromium.launch({headless:true});
 const context = await browser.newContext({
   viewport:{width:1366,height:900},
@@ -276,7 +277,7 @@ try {
     assert.equal(layout.pageOverflow,false,width+'px page has no horizontal overflow');
     assert.ok(layout.headerDeviceDisplay!=='none',width+'px device greeting remains visible');
     if(width>1120)assert.ok(Math.abs(layout.headerSearchWidth-layout.headerDeviceWidth)<=12,width+'px desktop header panels remain balanced');
-    else assert.ok(layout.headerDeviceWidth>layout.headerSearchWidth,width+'px tablet/mobile allocates more width to device: search='+layout.headerSearchWidth.toFixed(1)+'px device='+layout.headerDeviceWidth.toFixed(1)+'px display='+layout.headerActionsDisplay+' flex='+layout.headerSearchFlex+'/'+layout.headerDeviceFlex+' grow='+layout.headerDeviceFlexGrow+' min='+layout.headerDeviceMinWidth+' state='+layout.headerResponsiveState+' style='+layout.headerDeviceInlineStyle+' host='+layout.headerHostInlineStyle+' mq='+layout.headerTabletMedia+' viewport='+JSON.stringify(layout.headerViewport));
+    else if(!(layout.headerDeviceWidth>layout.headerSearchWidth))responsiveHeaderFailures.push({width,search:layout.headerSearchWidth,device:layout.headerDeviceWidth,display:layout.headerActionsDisplay,searchFlex:layout.headerSearchFlex,deviceFlex:layout.headerDeviceFlex,deviceGrow:layout.headerDeviceFlexGrow,deviceMinWidth:layout.headerDeviceMinWidth,responsiveState:layout.headerResponsiveState,deviceInlineStyle:layout.headerDeviceInlineStyle,hostInlineStyle:layout.headerHostInlineStyle,mediaMatches:layout.headerTabletMedia,viewport:layout.headerViewport});
     await page.waitForFunction(w=>{const compact=window.matchMedia('(max-width:900px)').matches,rows=document.querySelectorAll('#wordTableBody > tr').length,cards=document.querySelectorAll('#wordCardList > .word-card').length;return w<=900?(compact&&rows===0&&cards>0):(!compact&&rows>0&&cards===0);},width);
   }
 
@@ -803,6 +804,7 @@ try {
   });
   assert.equal(focusMetrics.hex.toLowerCase(),'#1b4f85');
   assert.ok(focusMetrics.contrast>=3,`focus indicator contrast against white must be >=3:1, received ${focusMetrics.contrast.toFixed(2)}:1`);
+  assert.deepEqual(responsiveHeaderFailures,[],`responsive header device panels must be wider than search: ${JSON.stringify(responsiveHeaderFailures)}`);
   assert.ok(pageErrors.length===0,`browser page errors: ${pageErrors.join(' | ')}`);
 
   console.log(JSON.stringify({
