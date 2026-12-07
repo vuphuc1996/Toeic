@@ -1,6 +1,7 @@
 ## Product UX reform — adaptive home, removable filters and mobile reachability — cache generation v64 (2026-12-07)
 
 - Dashboard now leads with one state-aware action derived from existing local learning state: pending Mock result, active Mock session, unfinished practice feedback, due vocabulary review, then new vocabulary discovery. The action is refreshed after restoring IndexedDB/Mock state and after local practice statistics update.
+- Flashcard micro-learning pilot adds 5/10/15-word session lengths and a 10-word daily-goal bar derived from the existing per-word `lastSeen` timestamps. The existing priority ranking and flashcard recall update algorithm remain unchanged; no false consecutive-day streak is inferred.
 - Library inventory and CEFR distribution moved into a native disclosure so learning actions have visual priority while all existing metric IDs and source calculations remain intact.
 - Dictionary active filters now render as removable chips (topic, letter, POS, CEFR and source) with a live condition count and one-tap clear-all. Search, filtering predicates, topic index and vocabulary records are unchanged.
 - Mobile navigation preserves the existing five-item Bottom Navigation and menu sheets; the UI pass strengthens thumb-sized hit areas and safe-area spacing. Existing Desktop two-column dictionary and Mobile card list remain in place.
