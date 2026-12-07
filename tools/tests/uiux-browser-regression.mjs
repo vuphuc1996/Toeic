@@ -619,7 +619,7 @@ try {
         smallSample:small.slice(0,5),
         mapAfterQuestions:(document.querySelector('.mock-question-sidebar')?.getBoundingClientRect().top||0)>=(document.querySelector('.mock-exam-main')?.getBoundingClientRect().bottom||0)-1,
         mapMaxHeight:parseFloat(getComputedStyle(document.querySelector('#mockQuestionMap')).maxHeight)||0,
-        mapColumns:getComputedStyle(document.querySelector('#mockQuestionMap')).gridTemplateColumns.trim().split(/\\s+/).length
+        mapColumns:getComputedStyle(document.querySelector('#mockQuestionMap')).gridTemplateColumns.trim().split(' ').length
       };
     });
     assert.equal(mockMetrics.docOverflow,false,`Mock active ${vp.width}x${vp.height} caused horizontal overflow`);

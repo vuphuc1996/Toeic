@@ -136,10 +136,10 @@ assert.ok(friendly.includes('.dashboard-library-summary') && friendly.includes('
 console.log('UI/UX accessibility source regression PASS: modal/focus wiring, Learning Focus trap, safe navigation guard, CSS scale tokens, focus contrast hooks, forced-colors/non-color states, and skip-link target.');
 
 assert.ok(friendly.includes('.topic-disc-count') && friendly.includes('text-overflow:ellipsis') && friendly.includes('.topic-disc-indicator'), 'topic counts are clipped within their own column before the icon');
-assert.match(app,/matchMedia\\('\\(min-width:1121px\\)'\\)/,'dictionary filter disclosure tracks the desktop breakpoint');
+assert.ok(app.includes("window.matchMedia('(min-width:1121px)')"),'dictionary filter disclosure tracks the desktop breakpoint');
 assert.ok(app.includes("desktopFilterLayout.addEventListener('change'"),'dictionary filters respond to live viewport changes');
 assert.ok(app.includes("list.length.toLocaleString('vi-VN')"),'dictionary result counts use Vietnamese thousands separators');
-assert.doesNotMatch(app,/Gốc \\$\\{baseCount\\} · Cá nhân/,'internal source totals are not exposed in the learner filter summary');
+assert.ok(!app.includes('Gốc ${baseCount} · Cá nhân ${personalCount}'),'internal source totals are not exposed in the learner filter summary');
 assert.ok(friendly.includes('pointer:coarse')&&friendly.includes('pointer:fine'),'dictionary word controls distinguish desktop and touch pointer targets');
 assert.ok(friendly.includes('touch-action:pan-x pan-y'),'horizontal filter rails preserve vertical page panning');
 assert.ok(friendly.includes('.inline-disclosure-chevron'),'secondary disclosure controls expose a consistent chevron affordance');
