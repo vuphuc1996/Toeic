@@ -242,11 +242,15 @@ try {
       const search=document.querySelector('.global-search'),device=document.querySelector('#deviceGreeting');
       const topicCards=[...document.querySelectorAll('#topicShowcase .topic-disc')];
       const topicIcons=topicCards.map(card=>card.querySelector('.topic-disc-icon'));
-      const firstTopicRowTop=topicCards.length?Math.min(...topicCards.map(card=>card.getBoundingClientRect().top)):0;
-      const measuredTopicGridColumns=topicCards.filter(card=>Math.abs(card.getBoundingClientRect().top-firstTopicRowTop)<1).length;
+      const topicGrid=document.querySelector('#topicShowcase .topic-showcase-grid');
+      const topicGridTemplate=getComputedStyle(topicGrid).gridTemplateColumns.trim();
+      const explicitRepeat=topicGridTemplate.match(/^repeat\\(\\s*(\\d+)\\s*,/);
+      const firstRowTop=topicCards.length?Math.min(...topicCards.map(card=>card.getBoundingClientRect().top)):0;
+      const visibleFirstRowColumns=new Set(topicCards.filter(card=>Math.abs(card.getBoundingClientRect().top-firstRowTop)<1).map(card=>Math.round(card.getBoundingClientRect().left))).size;
+      const measuredTopicGridColumns=explicitRepeat?Number(explicitRepeat[1]):visibleFirstRowColumns;
       return {workspace:cols(root),topics:cols(topics),sideDisplay:getComputedStyle(side).display,
         topicGridColumns:measuredTopicGridColumns,
-        topicGridTemplate:getComputedStyle(document.querySelector('#topicShowcase .topic-showcase-grid')).gridTemplateColumns,
+        topicGridTemplate,
         topicGridExists:!!document.querySelector('#topicShowcase .topic-showcase-grid'),
         topicGridDisplay:getComputedStyle(document.querySelector('#topicShowcase .topic-showcase-grid')).display,
         topicGridInlineStyle:document.querySelector('#topicShowcase .topic-showcase-grid')?.getAttribute('style')||'none',
