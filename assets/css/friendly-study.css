@@ -2090,3 +2090,26 @@ body .topbar .topbar-actions[data-responsive-header-layout="tablet"] .device-gre
 @media(prefers-reduced-motion:reduce) {
   .flash-daily-goal-track > span,.flash-topic-card,.flash-progress span { transition:none!important; }
 }
+
+/* v65 responsive guard — keep the fixed-session badge inside the narrow-phone content rail. */
+@media(max-width:640px) {
+  #page-flashcards .flash-topic-section .section-heading {
+    display:flex;
+    width:100%;
+    min-width:0;
+    flex-direction:column;
+    align-items:flex-start;
+    justify-content:flex-start;
+  }
+  #page-flashcards .flash-topic-section .flash-session-fixed-pill {
+    align-self:flex-start;
+    width:max-content;
+    max-width:100%;
+    min-width:0;
+    margin:2px 0 0;
+    box-sizing:border-box;
+  }
+  #page-flashcards .flash-topic-section .flash-session-fixed-pill span {
+    white-space:normal;
+  }
+}
