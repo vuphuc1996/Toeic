@@ -45,7 +45,8 @@ assert.ok(finish, 'completion must persist progress before opening the quiz');
 assert.match(finish[0], /ss\.words\.length!==FLASH_SESSION_SIZE/);
 assert.match(finish[0], /progress\.lastSeen=completedAt/);
 assert.match(finish[0], /await dbSet\('flashProgress',state\.flashProgress\)/);
-assert.match(finish[0], /renderFlashHome\(\)/);
+assert.match(finish[0], /renderFlashDailyGoal\(\)/);
+assert.match(app, /function renderFlashDailyGoal\(stats=flashStats\(\)\)/);
 assert.match(app, /aria-valuetext/);
 
 const result = app.match(/async function confirmFlashQuizResult\([\s\S]*?\n}\n\nfunction handleAssessmentResultSurfaceAction/);
