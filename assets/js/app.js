@@ -2600,7 +2600,7 @@ async function confirmFlashQuizResult(){
  for(const answer of pending.answers){const p=state.flashProgress[answer.id]||{};if(answer.correct){p.correct=(p.correct||0)+1;p.interval=Math.min(30,Math.max(1,(p.interval||0)*2||2));p.lapses=Math.max(0,(p.lapses||0)-1);}else{p.lapses=(p.lapses||0)+1;p.interval=0;p.dueAt=Date.now()+60000;}p.lastQuiz=answer.answeredAt||Date.now();state.flashProgress[answer.id]=p;}
  await dbSet('flashProgress',state.flashProgress);
  const good=pending.answers.filter(x=>x.correct),wrong=pending.answers.filter(x=>!x.correct),pct=Math.round(good.length/ss.quiz.length*100),wrongIds=wrong.map(x=>x.id);$('#flashResult').classList.remove('is-all-correct','is-mixed','is-all-wrong');$('#flashResult').classList.add(good.length===pending.answers.length?'is-all-correct':good.length===0?'is-all-wrong':'is-mixed');
- const nextSize=10;
+ const nextSize=ss.sessionTarget||ss.words.length||10;
  ss.pendingWrongIds=wrongIds;ss.recommendedNextSize=nextSize;state.pendingFlashQuizResult=null;closeAssessmentResultModal();
  $('#flashQuiz').hidden=true;$('#flashResult').hidden=false;setLearningFocusHeader('Hoàn thành lượt học','Xem kết quả và đối chiếu từng câu trước khi chọn lượt tiếp theo.','FLASHCARD · SESSION REVIEW');
  const nextLabel=`Học tiếp ${nextSize} từ mới`;
