@@ -597,7 +597,11 @@ try {
         })()
       };
     });
-    assert.ok(flashLayout.mainLeft<=1&&flashLayout.mainWidth>=width-1,width+'px: mobile/tablet main shell must occupy the available viewport after paint: '+JSON.stringify(flashLayout));
+    if(width<=850){
+      assert.ok(flashLayout.mainLeft<=1&&flashLayout.mainWidth>=width-1,width+'px: phone/tablet-portrait main shell must occupy the available viewport after paint: '+JSON.stringify(flashLayout));
+    }else{
+      assert.ok(flashLayout.mainWidth>0&&flashLayout.mainLeft>0,width+'px: desktop/tablet-landscape main shell must retain its navigation rail: '+JSON.stringify(flashLayout));
+    }
     assert.ok(flashLayout.pillLeft>=0&&flashLayout.pillRight<=width+1,width+'px: fixed-session badge must stay within the viewport: '+JSON.stringify(flashLayout));
     assert.ok(flashLayout.gridWidth>0&&flashLayout.gridScrollWidth<=flashLayout.gridWidth+1,width+'px: topic grid must not overflow horizontally: '+JSON.stringify(flashLayout));
     assert.ok(flashLayout.cardCount>0,width+'px: topic cards must remain available');
