@@ -555,24 +555,36 @@ try {
   await page.setViewportSize({width:700,height:900});
   const tabletPortraitNav=await page.evaluate(()=>{
     const sidebar=document.querySelector('.sidebar'),bottom=document.querySelector('.mobile-bottom-nav'),main=document.querySelector('.main-area');
+    const allMarginRules=[];
     const matchedMarginRules=[];
+    const sheetInfo=[];
     const inspectRules=(rules,conditions=[])=>{
       for(const rule of rules){
-        if(rule.cssRules){const next=rule.conditionText?[...conditions,rule.conditionText]:conditions;inspectRules(rule.cssRules,next);continue;}
-        if(!rule.selectorText||!rule.style||!rule.style.getPropertyValue('margin-left'))continue;
-        let matches=false;try{matches=main.matches(rule.selectorText);}catch{}
-        const mediaApplies=conditions.every(condition=>{try{return !condition||!condition.startsWith('(')||window.matchMedia(condition).matches;}catch{return true;}});
-        if(matches&&mediaApplies)matchedMarginRules.push({selector:rule.selectorText,value:rule.style.getPropertyValue('margin-left'),priority:rule.style.getPropertyPriority('margin-left'),conditions,cssText:rule.cssText});
+        if(rule.selectorText&&rule.style&&rule.style.getPropertyValue('margin-left')){
+          let matches=false;try{matches=main.matches(rule.selectorText);}catch{}
+          allMarginRules.push({selector:rule.selectorText,value:rule.style.getPropertyValue('margin-left'),priority:rule.style.getPropertyPriority('margin-left'),conditions,cssText:rule.cssText,matches});
+          if(matches)matchedMarginRules.push({selector:rule.selectorText,value:rule.style.getPropertyValue('margin-left'),priority:rule.style.getPropertyPriority('margin-left'),conditions,cssText:rule.cssText});
+        }
+        if(rule.cssRules&&rule.cssRules.length){
+          const nextConditions=rule.conditionText?[...conditions,rule.conditionText]:conditions;
+          inspectRules(rule.cssRules,nextConditions);
+        }
       }
     };
-    for(const sheet of document.styleSheets){try{inspectRules(sheet.cssRules,[]);}catch(error){matchedMarginRules.push({stylesheet:sheet.href,error:String(error)});}}
+    for(const sheet of document.styleSheets){
+      const info={href:sheet.href,media:sheet.media?.mediaText||'',disabled:sheet.disabled,ruleCount:null,error:null};
+      try{const rules=sheet.cssRules;info.ruleCount=rules.length;inspectRules(rules,[]);}
+      catch(error){info.error=String(error);}
+      sheetInfo.push(info);
+    }
     return {orientation:document.body.dataset.viewportOrientation,orientationAttribute:document.body.getAttribute('data-viewport-orientation'),
       mediaPortrait:window.matchMedia('(orientation: portrait)').matches,
       expectedPortraitSelector:main.matches('body[data-viewport-orientation="portrait"] #main-content.main-area'),
       sidebarDisplay:getComputedStyle(sidebar).display,bottomDisplay:getComputedStyle(bottom).display,
       quickItems:bottom?.querySelectorAll('button').length||0,mainMargin:parseFloat(getComputedStyle(main).marginLeft),
       computedMarginInlineStart:getComputedStyle(main).marginInlineStart,
-      inlineMargin:main.style.marginLeft,inlinePriority:main.style.getPropertyPriority('margin-left'),matchedMarginRules};
+      inlineMargin:main.style.marginLeft,inlinePriority:main.style.getPropertyPriority('margin-left'),
+      stylesheetCount:document.styleSheets.length,sheetInfo,allMarginRules,matchedMarginRules};
   });
   assert.equal(tabletPortraitNav.orientation,'portrait','700x900 viewport is classified as portrait');
   assert.equal(tabletPortraitNav.sidebarDisplay,'none','tablet portrait uses the touch bottom bar');
