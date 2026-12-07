@@ -543,6 +543,12 @@ try {
         mainWidth:document.querySelector('.main-area')?.getBoundingClientRect().width ?? 0,
         mainLeft:document.querySelector('.main-area')?.getBoundingClientRect().left ?? 0,
         mainMargin:getComputedStyle(document.querySelector('.main-area')).marginLeft,
+        mainMarginInlineStart:getComputedStyle(document.querySelector('.main-area')).marginInlineStart,
+        mainMarginInlineEnd:getComputedStyle(document.querySelector('.main-area')).marginInlineEnd,
+        mainDirection:getComputedStyle(document.querySelector('.main-area')).direction,
+        mainPosition:getComputedStyle(document.querySelector('.main-area')).position,
+        mainLeft:getComputedStyle(document.querySelector('.main-area')).left,
+        mainTransform:getComputedStyle(document.querySelector('.main-area')).transform,
         mainInlineStyle:document.querySelector('.main-area')?.getAttribute('style') ?? '',
         sidebarDisplay:getComputedStyle(document.querySelector('.sidebar')).display,
         phoneMedia:window.matchMedia('(max-width:640px)').matches,
@@ -551,11 +557,17 @@ try {
           const walk=(rules,parent)=>{
             for(const rule of rules){
               if(rule.cssRules)walk(rule.cssRules,rule.conditionText||parent);
-              if(rule.selectorText&&rule.selectorText.includes('main-area')&&rule.style&&rule.style.marginLeft){
+              if(rule.selectorText&&rule.selectorText.includes('main-area')&&rule.style&&['margin','margin-left','margin-inline','margin-inline-start','left','transform'].some(property=>rule.style.getPropertyValue(property))){
                 found.push({
                   selector:rule.selectorText,
-                  marginLeft:rule.style.marginLeft,
+                  margin:rule.style.getPropertyValue('margin'),
+                  marginLeft:rule.style.getPropertyValue('margin-left'),
+                  marginInline:rule.style.getPropertyValue('margin-inline'),
+                  marginInlineStart:rule.style.getPropertyValue('margin-inline-start'),
+                  left:rule.style.getPropertyValue('left'),
+                  transform:rule.style.getPropertyValue('transform'),
                   important:rule.style.getPropertyPriority('margin-left'),
+                  marginImportant:rule.style.getPropertyPriority('margin'),
                   media:parent,
                   href:rule.parentStyleSheet?.href||''
                 });
