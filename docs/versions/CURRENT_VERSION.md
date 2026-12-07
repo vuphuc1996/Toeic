@@ -1,3 +1,10 @@
+## v2.96.5 UI/UX follow-up — compact mobile topic cards, cache v55 (2026-12-07)
+
+- Dictionary topic cards remain in a two-column mobile grid down to 320px; SVG icon wells are fixed squares (24–28px), trailing decorative arrows are hidden, and long secondary descriptions are hidden on phones.
+- Browser regression checks topic grid columns, icon dimensions and indicator visibility at 390px, 360px and 320px.
+- Service Worker UI cache: `friendly-study-v55`; app/data release remains `v2.96.5`.
+- No vocabulary data/IDs, learner IndexedDB schema/records, question/choice IDs, answer keys, scoring, Mock eligibility or reserve flags changed.
+
 ## v2.96.5 UI/UX follow-up — mobile header simplification, cache v54 (2026-12-07)
 
 - Mobile (≤640px) hides the redundant device/OS greeting card and gives the global search a flexible, usable width; the install action remains visible only when available.
