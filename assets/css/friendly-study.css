@@ -1713,19 +1713,20 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 }
 
 
-/* Mobile topic cards: compact two-column grid, square icons, no decorative trailing arrow. */
-@media (max-width:640px) {
+/* Dictionary topic navigation — one responsive owner for every compact viewport. */
+@media (max-width:1120px) {
   #page-dictionary #topicShowcase .topic-showcase-grid {
+    display:grid;
     grid-template-columns:repeat(2,minmax(0,1fr));
     align-items:stretch;
-    gap:8px;
   }
+}
+@media (max-width:640px) {
+  #page-dictionary #topicShowcase .topic-showcase-grid { gap:8px; }
   #page-dictionary #topicShowcase .topic-disc {
     grid-template-columns:28px minmax(0,1fr);
-    align-items:center;
     gap:7px;
     min-height:66px;
-    height:auto;
     padding:8px;
     border-radius:11px;
   }
@@ -1739,53 +1740,18 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
     aspect-ratio:1;
     border-radius:9px;
   }
-  #page-dictionary #topicShowcase .topic-disc-icon .ui-icon {
-    width:16px;
-    height:16px;
-    flex:0 0 16px;
-  }
-  #page-dictionary #topicShowcase .topic-disc-indicator {
-    display:none!important;
-  }
+  #page-dictionary #topicShowcase .topic-disc-icon .ui-icon { width:16px; height:16px; }
   #page-dictionary #topicShowcase .topic-disc-copy {
-    display:flex;
-    flex-direction:column;
-    align-items:flex-start;
-    justify-content:center;
-    gap:3px;
-    width:100%;
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    align-content:center;
+    gap:4px;
     min-width:0;
-    max-width:100%;
   }
-  #page-dictionary #topicShowcase .topic-disc-copy>.topic-disc-title {
-    display:-webkit-box;
-    width:100%;
-    max-width:100%;
-    min-width:0;
-    margin:0;
-    overflow:hidden;
-    font-size:var(--ds-font-label);
-    line-height:1.22;
-    -webkit-line-clamp:2;
-    -webkit-box-orient:vertical;
-  }
-  #page-dictionary #topicShowcase .topic-disc-copy>.topic-disc-count {
-    display:inline-flex;
-    width:max-content;
-    max-width:100%;
-    margin:0;
-    padding:1px 5px;
-    font-size:var(--ds-font-caption);
-    line-height:1.2;
-  }
-  #page-dictionary #topicShowcase .topic-disc-copy>small {
-    display:none!important;
-  }
+  #page-dictionary #topicShowcase .topic-disc-copy > small { display:none; }
+  #page-dictionary #topicShowcase .topic-disc-indicator { display:none; }
 }
 @media (max-width:380px) {
-  #page-dictionary #topicShowcase .topic-showcase-grid {
-    grid-template-columns:repeat(2,minmax(0,1fr));
-  }
   #page-dictionary #topicShowcase .topic-disc {
     grid-template-columns:24px minmax(0,1fr);
     gap:6px;
@@ -1799,115 +1765,5 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
     height:24px;
     border-radius:8px;
   }
-  #page-dictionary #topicShowcase .topic-disc-icon .ui-icon {
-    width:14px;
-    height:14px;
-    flex-basis:14px;
-  }
-  #page-dictionary #topicShowcase .topic-disc-copy>.topic-disc-title {
-    font-size:var(--ds-font-caption);
-    line-height:1.2;
-  }
-  #page-dictionary #topicShowcase .topic-disc-copy>.topic-disc-count {
-    font-size:10px;
-  }
-}
-
-
-/* Final mobile Dictionary topic overrides: enforce compact geometry after legacy breakpoint rules. */
-@media (max-width:640px) {
-  .topic-showcase-grid {
-    grid-template-columns:repeat(2,minmax(0,1fr))!important;
-    align-items:stretch;
-    gap:8px;
-  }
-  .topic-showcase-grid .topic-disc {
-    grid-template-columns:28px minmax(0,1fr)!important;
-    min-height:66px!important;
-    padding:8px!important;
-    gap:7px!important;
-  }
-  .topic-showcase-grid .topic-disc-icon {
-    flex:0 0 28px!important;
-    width:28px!important;
-    min-width:28px!important;
-    height:28px!important;
-    aspect-ratio:1;
-  }
-  .topic-showcase-grid .topic-disc-icon .ui-icon {
-    width:16px!important;
-    height:16px!important;
-  }
-  .topic-showcase-grid .topic-disc-indicator { display:none!important; }
-  .topic-showcase-grid .topic-disc-copy>small { display:none!important; }
-}
-@media (max-width:380px) {
-  .topic-showcase-grid {
-    grid-template-columns:repeat(2,minmax(0,1fr))!important;
-  }
-  .topic-showcase-grid .topic-disc {
-    grid-template-columns:24px minmax(0,1fr)!important;
-    min-height:62px!important;
-    padding:7px!important;
-    gap:6px!important;
-  }
-  .topic-showcase-grid .topic-disc-icon {
-    flex-basis:24px!important;
-    width:24px!important;
-    min-width:24px!important;
-    height:24px!important;
-  }
-  .topic-showcase-grid .topic-disc-icon .ui-icon {
-    width:14px!important;
-    height:14px!important;
-  }
-  .topic-showcase-grid .topic-disc-copy>.topic-disc-title { font-size:var(--ds-font-caption); }
-  .topic-showcase-grid .topic-disc-copy>.topic-disc-count { font-size:10px; }
-}
-
-
-/* Single final owner for Dictionary topic grid columns across every tablet/mobile breakpoint. */
-@media (max-width:1120px) {
-  html body[data-theme="friendly-study"] #page-dictionary #topicShowcase .topic-showcase-grid {
-    display:grid!important;
-    grid-template-columns:repeat(2,minmax(0,1fr))!important;
-  }
-}
-@media (max-width:640px) {
-  html body[data-theme="friendly-study"] #page-dictionary #topicShowcase .topic-disc {
-    grid-template-columns:28px minmax(0,1fr)!important;
-    min-height:66px!important;
-    padding:8px!important;
-    gap:7px!important;
-  }
-  html body[data-theme="friendly-study"] #page-dictionary #topicShowcase .topic-disc-icon {
-    flex:0 0 28px!important;width:28px!important;min-width:28px!important;
-    height:28px!important;aspect-ratio:1;
-  }
-  html body[data-theme="friendly-study"] #page-dictionary #topicShowcase .topic-disc-icon .ui-icon {
-    width:16px!important;height:16px!important;
-  }
-  html body[data-theme="friendly-study"] #page-dictionary #topicShowcase .topic-disc-indicator { display:none!important; }
-  html body[data-theme="friendly-study"] #page-dictionary #topicShowcase .topic-disc-copy>small { display:none!important; }
-}
-@media (max-width:380px) {
-  html body[data-theme="friendly-study"] #page-dictionary #topicShowcase .topic-disc {
-    grid-template-columns:24px minmax(0,1fr)!important;
-    min-height:62px!important;padding:7px!important;gap:6px!important;
-  }
-  html body[data-theme="friendly-study"] #page-dictionary #topicShowcase .topic-disc-icon {
-    flex-basis:24px!important;width:24px!important;min-width:24px!important;height:24px!important;
-  }
-  html body[data-theme="friendly-study"] #page-dictionary #topicShowcase .topic-disc-icon .ui-icon {
-    width:14px!important;height:14px!important;
-  }
-}
-
-
-/* Dense Dictionary topic labels are navigation labels, not general card headings. */
-#page-dictionary #topicShowcase .topic-disc-copy > .topic-disc-title {
-  font-size:var(--ds-font-label)!important;
-  line-height:1.28;
-  font-weight:760;
-  letter-spacing:-.005em;
+  #page-dictionary #topicShowcase .topic-disc-icon .ui-icon { width:14px; height:14px; }
 }
