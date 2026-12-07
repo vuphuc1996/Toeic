@@ -2764,7 +2764,7 @@ async function confirmFlashQuizResult(){
   <div class="flash-score"><strong>${good.length}/${pending.answers.length}</strong><span>${pct}% chính xác · ${wrong.length} câu cần củng cố</span></div>
   <div class="flash-result-bar" role="progressbar" aria-label="Độ chính xác phiên học" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><span style="width:${pct}%"></span></div>
   <section class="flash-quiz-review"><h3>Đối chiếu câu trả lời</h3>${reviewRows}</section>
-  <p>${wrong.length?`Có ${wrong.length} từ cần ôn lại. Những từ này sẽ được ưu tiên ở lượt tiếp theo.`:'Bạn đã hoàn thành cả 10 từ rất tốt. Lượt tiếp theo sẽ tiếp tục theo lịch ưu tiên.'}</p>
+  <p>${wrong.length?`Có ${wrong.length} từ cần ôn lại. Những từ này sẽ được ưu tiên ở lượt tiếp theo.`:ss.isTargetedReview?`Bạn đã ôn đúng cả ${pending.answers.length} từ. Các từ này đã được cập nhật lịch ôn tiếp theo.`:'Bạn đã hoàn thành cả 10 từ rất tốt. Lượt tiếp theo sẽ tiếp tục theo lịch ưu tiên.'}</p>
   <div class="flash-result-actions">${nextActions}<button class="text-button" data-flash-home>Về chọn chủ đề</button></div>`;
  renderFlashHome();
 }
