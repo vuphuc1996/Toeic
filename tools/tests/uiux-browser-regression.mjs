@@ -919,7 +919,7 @@ try {
   const dataActionMetrics=await page.evaluate(()=>{
     const badge=document.querySelector('#dataTableBody .source-badge');
     const compactAction=document.querySelector('#dataTableBody .row-action-create');
-    const summaryMeta=document.querySelector('#page-data .data-info-summary > small');
+    const summaryMeta=document.querySelector('#page-data .data-info-summary > .data-meta-label');
     const style=node=>node?{fontSize:parseFloat(getComputedStyle(node).fontSize),background:getComputedStyle(node).backgroundColor,color:getComputedStyle(node).color}:null;
     return {badge:style(badge),action:style(compactAction),summary:style(summaryMeta),actionLabel:compactAction?.textContent.trim()||''};
   });
@@ -932,7 +932,7 @@ try {
   const mobileDataActions=await page.evaluate(()=>({
     badge:parseFloat(getComputedStyle(document.querySelector('#dataTableBody .source-badge')).fontSize),
     action:parseFloat(getComputedStyle(document.querySelector('#dataTableBody .row-action-create')).fontSize),
-    summary:parseFloat(getComputedStyle(document.querySelector('#page-data .data-info-summary > small')).fontSize)
+    summary:parseFloat(getComputedStyle(document.querySelector('#page-data .data-info-summary > .data-meta-label')).fontSize)
   }));
   assert.ok(Math.abs(mobileDataActions.badge-dataActionMetrics.badge.fontSize)<0.1&&Math.abs(mobileDataActions.action-dataActionMetrics.action.fontSize)<0.1&&Math.abs(mobileDataActions.summary-dataActionMetrics.summary.fontSize)<0.1,'metadata and compact row actions retain the shared type scale on mobile');
   console.log(JSON.stringify({
