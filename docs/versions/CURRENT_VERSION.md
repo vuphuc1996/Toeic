@@ -1,3 +1,10 @@
+## v2.96.5 UI/UX follow-up — Dictionary topic title typography, cache v58 (2026-12-07)
+
+- Dictionary topic-card titles use `--ds-font-label` (13px at the default scale) rather than the shared 17–19px `--ds-font-card-title` token. The showcase section heading and other modules are unchanged; learner text scaling is preserved.
+- Browser regression checks the measured topic-card title size and determines mobile grid columns from actual first-row card positions, not CSS `repeat()` text.
+- Service Worker UI cache: `friendly-study-v58`; app/data release remains `v2.96.5`.
+- Vocabulary records/IDs, learner IndexedDB schema/data, question/choice IDs, answer keys, scoring, Mock eligibility and reserve flags were not changed.
+
 ## v2.96.5 UI/UX follow-up — single responsive topic-grid owner, cache v57 (2026-12-07)
 
 - Consolidated Dictionary topic-grid column ownership into a final `≤1120px` rule: tablet/mobile use two columns and desktop keeps its established layout.
