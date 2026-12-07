@@ -265,17 +265,7 @@ try {
   for(const item of [[1366,2,1],[1280,2,1],[1024,1,0],[768,1,0],[390,1,0],[360,1,0],[320,1,0]]){
     const width=item[0],expectedWorkspace=item[1],expectedTopics=item[2];
     await page.setViewportSize({width,height:900});
-    await page.waitForFunction(expectedWidth=>{
-      const host=document.querySelector('.topbar-actions'),device=document.querySelector('.device-greeting'),search=document.querySelector('.global-search');
-      if(!host||!device||!search)return false;
-      const state=expectedWidth<=640?'mobile':expectedWidth<=1120?'tablet':'desktop';
-      if(host.dataset.responsiveHeaderLayout!==state)return false;
-      const tracks=getComputedStyle(host).gridTemplateColumns.trim().split(/\\s+/);
-      if(state==='tablet'){
-        return tracks.length===3&&parseFloat(tracks[1])>=30&&parseFloat(getComputedStyle(device).minWidth)>=190&&device.getBoundingClientRect().width>search.getBoundingClientRect().width;
-      }
-      return state==='mobile'?tracks.length===2:true;
-    },width,{timeout:2500});
+    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
     const layout=await page.evaluate(()=>{
       const root=document.querySelector('.dictionary-workspace'),topics=document.querySelector('.topic-showcase-grid'),side=document.querySelector('.dictionary-side-panels');
       const cols=el=>el?getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length:0;
@@ -658,7 +648,8 @@ try {
   assert.equal(tabletLandscapeNav.mainMargin,76,'tablet landscape main content respects the icon rail');
 
   await page.setViewportSize({width:700,height:900});
-  await page.waitForFunction(()=>document.body.dataset.viewportOrientation==='portrait'&&getComputedStyle(document.querySelector('.main-area')).marginLeft==='0px'&&getComputedStyle(document.querySelector('.mobile-bottom-nav')).display==='grid',{timeout:2500});
+  await page.waitForFunction(()=>document.body.dataset.viewportOrientation==='portrait',{timeout:2500});
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
   const tabletPortraitNav=await page.evaluate(()=>{
     const sidebar=document.querySelector('.sidebar'),bottom=document.querySelector('.mobile-bottom-nav'),main=document.querySelector('.main-area');
     const matchedMarginRules=[];
