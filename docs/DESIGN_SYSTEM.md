@@ -4,7 +4,7 @@
 **Profile revision:** 3.1.0
 **Profile state:** owner-approved
 **Current app:** v2.96.5
-**Current Service Worker UI cache:** friendly-study-v61
+**Current Service Worker UI cache:** friendly-study-v62
 
 One visual language is shared by all twelve modules. A module may have a different information architecture, but it must not invent another font family, palette, card shape, button system, shadow or spacing scale.
 
@@ -145,7 +145,7 @@ The standalone HTML preview uses a version-pinned Lucide CDN only because the re
 ## 8. Shared component ownership
 
 - Use `--ds-font-label` for compact card titles, `--ds-font-meta` for counts/status/source badges, `--ds-font-action-compact` for compact table actions, and the body/support tokens for learner-facing instructions and explanations.
-- Source/read-only status chips, compact row actions and Dictionary title/count rows are owned by `design-system.css`. Feature CSS may change layout, color accent or spacing only when the role remains semantically justified; it must not re-declare component font-size, radius, border or fill.
+- Source/read-only status chips, compact row actions, Dictionary source/CEFR/POS/topic metadata and Dictionary title/count rows are owned by `design-system.css`. Feature CSS may change layout, color accent or spacing only when the role remains semantically justified; it must not re-declare component font-size, font weight, line height, radius, border or fill.
 - “Tạo bản cá nhân” is a secondary action on a light surface, not a filled primary action. Desktop uses compact density; coarse pointers retain at least 44px target height.
 - Topic card title and count occupy a full-width, non-overlapping heading row. Descriptive copy remains a separate subordinate line; compact phone cards may hide that secondary line to preserve legibility.
 - Text scale remains learner-controlled (1x, 1.125x, 1.25x). Never shrink instructional copy, passage text or answer options to compensate for a layout problem.
@@ -157,4 +157,4 @@ Current CSS snapshot:
 - design-system.css: ~73.7KB / 2,042 lines — canonical tokens/shared components.
 - friendly-study.css: ~100.9KB / 1,548 lines — product refinement and responsive presentation.
 
-This represents CSS consolidation debt, not permission to delete old selectors based on age. The v61 refinement removes duplicate typography/surface declarations for Data Management actions and badges; the remaining route-level CSS migration is still incremental. The current token-rules scanner covers app.css and design-system.css; friendly-study.css is a migration/audit gap. Inventory and baseline that file before expanding the CI ratchet. Remove an override only after checking HTML/JS use-sites, generated-token dependencies, Service Worker cache references and browser regressions.
+This represents CSS consolidation debt, not permission to delete old selectors based on age. The v62 refinement removes duplicate typography declarations for Data Management actions, source/read-only labels and Dictionary metadata chips; the remaining route-level CSS migration is still incremental. The current token-rules scanner covers app.css and design-system.css; friendly-study.css is a migration/audit gap. Inventory and baseline that file before expanding the CI ratchet. Remove an override only after checking HTML/JS use-sites, generated-token dependencies, Service Worker cache references and browser regressions.
