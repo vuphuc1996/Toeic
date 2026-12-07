@@ -2,7 +2,7 @@
 
 - Active development/QA branch: candidate only. Protected main remains 256ca21461e78a7685bed773ddd622a64050e33a.
 - Runtime inventory: 1,573 canonical headwords, 32 topics, 26 A–Z shards and 44 JSON integrity fingerprints. US IPA: 1,443/1,573 populated (91.74%); 130 reviewed blanks remain under strict evidence policy.
-- Latest UI refinement (v64): state-aware Primary Hero Action leads the home screen; library inventory/CEFR metrics are progressively disclosed; Dictionary active filters are removable chips with live count; mobile bottom navigation has strengthened touch/safe-area treatment. Existing Dictionary split layout and mobile cards are retained.
+- Latest UI refinement (v64): state-aware Primary Hero Action leads the home screen; library inventory/CEFR metrics are progressively disclosed; Dictionary active filters are removable chips with live count; mobile bottom navigation has strengthened touch/safe-area treatment; Flashcards add 5/10/15-word sessions and a local 10-word daily goal using existing progress timestamps. Existing Dictionary split layout and mobile cards are retained.
 - App/data release remains v2.96.5; Service Worker UI cache is friendly-study-v64. v64 changes are limited to presentation and local-state rendering; no data or learning engine contract changed.
 
 - Design authority: design/design-profile.json, Friendly Study 3.1.0, owner-approved. This JSON profile is the source of truth.
@@ -18,7 +18,7 @@
 - Browser regression covers all twelve routes, focus handling, dictionary breakpoints, font scale, mobile Mock and tablet orientation. See docs/reports/UI_UX_FULL_AUDIT_2026-12-07_v2.96.5.md.
 - Exact-SHA workflow #47778832518: Chromium UI/UX browser regression **PASS** (navigation, focus, responsive and typography); data tests through `patch_related_terms` also passed. The overall job then **FAILED** at legacy `test_vocabulary_batch_033.py`: it still expects 1,491 canonical words and shard suffixes only through batch 036, while the current manifest records 1,573 words (82 later additions in batches 037–040); the old shard-prefix hashes also no longer match after subsequent data/IPA maintenance. No vocabulary/data files were changed by v63. Remaining later test steps were skipped. Physical-device, screen-reader and installed-PWA/offline acceptance remain separate manual gates.
 - No canonical data, IndexedDB v1 learner records, question/choice IDs, answer keys, scoring, Mock eligibility, reserve flags or guarded patch ledgers were deleted or migrated by v64.
-- v64 source mapping and UX guardrails are recorded at the top of docs/CHANGELOG.md. Desktop/tablet/mobile browser regression and physical-device acceptance should be rerun against this exact SHA.
+- v64 source mapping and UX guardrails are recorded at the top of docs/CHANGELOG.md. Flashcard session target is transient UI state; daily-goal progress reads existing `lastSeen` values only. Desktop/tablet/mobile browser regression and physical-device acceptance should be rerun against this exact SHA.
 - CSS token-ratchet gap remains explicit: `tools/design-token-rules.json` scans `app.css` and `design-system.css`, not all historical declarations in `friendly-study.css`. Continue module-by-module migration with a reviewed baseline; do not treat this focused consolidation as full legacy CSS retirement.
 
 ## Historical candidate and release record
