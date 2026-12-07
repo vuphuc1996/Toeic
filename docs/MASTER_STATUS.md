@@ -2,20 +2,23 @@
 
 - Active development/QA branch: candidate only. Protected main remains 256ca21461e78a7685bed773ddd622a64050e33a.
 - Runtime inventory: 1,573 canonical headwords, 32 topics, 26 A–Z shards and 44 JSON integrity fingerprints. US IPA: 1,443/1,573 populated (91.74%); 130 reviewed blanks remain under strict evidence policy.
-- Design authority: design/design-profile.json, Friendly Study 3.0.0, owner-approved. This JSON profile is the source of truth.
-- Current Service Worker UI cache: friendly-study-v58; app/data release remains v2.96.5.
-- Dictionary topic-card titles now use the 13px default label token instead of the oversized 17–19px general card-title token; learner font scaling remains supported.
-- Browser regression asserts compact topic-title typography and reads mobile grid columns from the CSS `repeat()` count, with geometry as a fallback.
-- Dictionary topic-grid breakpoint ownership is consolidated: two columns through 1120px; compact fixed icon cards and hidden decoration on phones.
+- Latest UI refinement: Friendly Study 3.1.0 adds `--ds-font-meta` (11.5px) and `--ds-font-action-compact` (12.5px), both scaled by the learner preference; Dictionary topic title/count rows and Data Management metadata/actions now share those roles.
+- Duplicate Dictionary mobile overrides were reduced to a single responsive owner; app/data release is unchanged at v2.96.5 and UI cache is v59.
+
+- Design authority: design/design-profile.json, Friendly Study 3.1.0, owner-approved. This JSON profile is the source of truth.
+- Current Service Worker UI cache: friendly-study-v59; app/data release remains v2.96.5.
+- Dictionary topic-card titles use the shared label role; every topic count is aligned beside the title in a compact, scaled metadata chip.
+- Browser regression asserts the title/count row, compact metadata scale, mobile grid geometry, data source badges, compact row action and viewport orientation.
+- Dictionary responsive topic rules now have one owner: two columns through 1120px; compact fixed icon cards and hidden description/decoration on phones.
 - Mobile Dictionary topic grid explicitly overrides legacy cascade: two columns down to 320px, fixed square icons, no decorative trailing indicator.
-- Mobile Dictionary topics: compact two-column cards, fixed square icons, no redundant trailing arrow, secondary descriptions hidden at phone widths.
+- Data Management badges and row actions use shared compact typography tokens; “Tạo bản cá nhân” uses a light secondary surface and preserves a touch-friendly hit area.
 - Mobile header: hides redundant device/OS greeting and preserves a flexible global search; tablet prioritizes device identity width; desktop remains balanced.
 - Mobile header: hides redundant device/OS greeting, preserves a flexible global search and optional install action; tablet prioritizes device identity width; desktop remains balanced.
-- Responsive navigation: tablet landscape 641–850px uses a 76px icon rail; tablet portrait uses full-width content and the five-item bottom bar. CSS owns geometry; JS exposes live viewport orientation only.
+- Responsive navigation: tablet landscape 641–850px uses a 76px icon rail; tablet portrait uses full-width content and the five-item bottom bar. CSS owns geometry; JS reads the same `matchMedia` orientation state as the stylesheet.
 - Browser regression covers all twelve routes, focus handling, dictionary breakpoints, font scale, mobile Mock and tablet orientation. See docs/reports/UI_UX_FULL_AUDIT_2026-12-07_v2.96.5.md.
 - Exact-SHA Validate/Pages state for this maintenance commit is tracked by GitHub Actions. Physical-device, screen-reader and installed-PWA/offline acceptance remain separate manual gates.
 - No canonical data, IndexedDB v1 learner records, question/choice IDs, answer keys, scoring, Mock eligibility, reserve flags or guarded patch ledgers were deleted.
-- CSS token-ratchet gap: tools/design-token-rules.json scans app.css and design-system.css, not friendly-study.css. Baseline/migrate before expanding the scanner.
+- CSS token-ratchet gap remains explicit: `tools/design-token-rules.json` scans `app.css` and `design-system.css`, not all historical declarations in `friendly-study.css`. Continue module-by-module migration with a reviewed baseline; do not treat this focused consolidation as full legacy CSS retirement.
 
 ## Historical candidate and release record
 
