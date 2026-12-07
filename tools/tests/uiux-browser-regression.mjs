@@ -242,6 +242,7 @@ try {
         topicRailVisible:!!topicRail&&getComputedStyle(topicRail).display!=='none',
         letterRailVisible:!!letterRail&&getComputedStyle(letterRail).display!=='none',
         headerSearchWidth:search?.getBoundingClientRect().width||0,
+        headerInputWidth:document.querySelector('#globalSearch')?.getBoundingClientRect().width||0,
         headerDeviceWidth:device?.getBoundingClientRect().width||0,
         headerDeviceDisplay:device?getComputedStyle(device).display:'none',
         headerGridColumns:getComputedStyle(document.querySelector('.topbar-actions')).gridTemplateColumns,
@@ -276,12 +277,18 @@ try {
     }
     assert.equal(layout.overflow,false,width+'px workspace has no horizontal overflow');
     assert.equal(layout.pageOverflow,false,width+'px page has no horizontal overflow');
-    assert.ok(layout.headerDeviceDisplay!=='none',width+'px device greeting remains visible');
     assert.equal(layout.headerActionsDisplay,'grid',width+'px header must keep the shared CSS Grid rather than a JS flex override');
-    assert.equal(layout.headerGridTrackCount,3,width+'px header must retain search/install/device grid tracks');
+    assert.equal(layout.headerGridTrackCount,width<=640?2:3,width+'px header uses compact mobile tracks or the shared tablet/desktop tracks');
     assert.equal(layout.headerInlineStyle,'none',width+'px header must not carry inline layout overrides');
-    if(width>1120)assert.ok(Math.abs(layout.headerSearchWidth-layout.headerDeviceWidth)<=12,width+'px desktop header panels remain balanced');
-    else if(!(layout.headerDeviceWidth>layout.headerSearchWidth))responsiveHeaderFailures.push({width,search:layout.headerSearchWidth,device:layout.headerDeviceWidth,display:layout.headerActionsDisplay,searchFlex:layout.headerSearchFlex,deviceFlex:layout.headerDeviceFlex,deviceGrow:layout.headerDeviceFlexGrow,deviceMinWidth:layout.headerDeviceMinWidth,responsiveState:layout.headerResponsiveState,deviceInlineStyle:layout.headerDeviceInlineStyle,hostInlineStyle:layout.headerHostInlineStyle,mediaMatches:layout.headerTabletMedia,viewport:layout.headerViewport});
+    if(width<=640){
+      assert.equal(layout.headerDeviceDisplay,'none',width+'px mobile hides the redundant device/OS greeting card');
+      assert.ok(layout.headerSearchWidth>=110,width+'px mobile search surface must retain a usable width; got '+layout.headerSearchWidth);
+      assert.ok(layout.headerInputWidth>=64,width+'px mobile search input must retain a usable width; got '+layout.headerInputWidth);
+    }else{
+      assert.ok(layout.headerDeviceDisplay!=='none',width+'px tablet/desktop device greeting remains visible');
+      if(width>1120)assert.ok(Math.abs(layout.headerSearchWidth-layout.headerDeviceWidth)<=12,width+'px desktop header panels remain balanced');
+      else if(!(layout.headerDeviceWidth>layout.headerSearchWidth))responsiveHeaderFailures.push({width,search:layout.headerSearchWidth,device:layout.headerDeviceWidth,display:layout.headerActionsDisplay,searchFlex:layout.headerSearchFlex,deviceFlex:layout.headerDeviceFlex,deviceGrow:layout.headerDeviceFlexGrow,deviceMinWidth:layout.headerDeviceMinWidth,responsiveState:layout.headerResponsiveState,deviceInlineStyle:layout.headerDeviceInlineStyle,hostInlineStyle:layout.headerHostInlineStyle,mediaMatches:layout.headerTabletMedia,viewport:layout.headerViewport});
+    }
     await page.waitForFunction(w=>{const compact=window.matchMedia('(max-width:900px)').matches,rows=document.querySelectorAll('#wordTableBody > tr').length,cards=document.querySelectorAll('#wordCardList > .word-card').length;return w<=900?(compact&&rows===0&&cards>0):(!compact&&rows>0&&cards===0);},width);
   }
 
