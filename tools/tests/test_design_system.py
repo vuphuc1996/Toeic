@@ -7,6 +7,7 @@ ROOT = Path(__file__).resolve().parents[2]
 HTML = (ROOT / "index.html").read_text(encoding="utf-8")
 CSS = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
 APP_CSS = (ROOT / "assets/css/app.css").read_text(encoding="utf-8")
+FRIENDLY_CSS = (ROOT / "assets/css/friendly-study.css").read_text(encoding="utf-8")
 SW = (ROOT / "sw.js").read_text(encoding="utf-8")
 
 class DesignSystemTests(unittest.TestCase):
@@ -102,6 +103,25 @@ class DesignSystemTests(unittest.TestCase):
 
     def test_foundation_intro_resets_legacy_two_column_template(self):
         self.assertRegex(CSS, r"\.foundation-intro\.panel\s*\{[^}]*grid-template-columns:\s*minmax\(0,\s*1fr\)")
+
+    def test_data_management_metadata_and_actions_use_shared_component_roles(self):
+        self.assertIn("body #page-data .data-info-summary > .data-meta-label", CSS)
+        self.assertIn("body .read-only-label", CSS)
+        self.assertIn("font-size:var(--ds-font-meta)", CSS)
+        self.assertIn("body .row-action:not(.icon-action)", CSS)
+        self.assertIn("font-size:var(--ds-font-action-compact)", CSS)
+        self.assertIn("background:var(--ds-color-surface-tint)", CSS)
+        self.assertRegex(CSS, r"@media \\(pointer:coarse\\) \\{[\\s\\S]*?body \\.row-action-create \\{ min-height:44px; \\}")
+        self.assertNotRegex(FRIENDLY_CSS, r"#page-data \\.source-badge\\.base \\{[^}]*font-size:")
+        self.assertNotRegex(FRIENDLY_CSS, r"#page-data \\.row-action-create \\{[^}]*font-size:")
+
+    def test_topic_heading_row_stretches_and_keeps_count_separate(self):
+        self.assertRegex(CSS, r"body #page-dictionary \\.topic-disc-heading-line \\{[\\s\\S]*?grid-template-columns:minmax\\(0,1fr\\) max-content;")
+        self.assertIn("width:100%;", CSS[CSS.index("body #page-dictionary .topic-disc-heading-line {"):])
+        self.assertIn("overflow-wrap:anywhere;", CSS[CSS.index("body #page-dictionary .topic-disc-heading-line > .topic-disc-title {"):])
+
+    def test_tablet_portrait_final_layout_has_no_legacy_sidebar_offset(self):
+        self.assertRegex(FRIENDLY_CSS, r"@media screen and \\(orientation:portrait\\) and \\(min-width:641px\\) and \\(max-width:850px\\) \\{[\\s\\S]*?html body\\[data-viewport-orientation=\\"portrait\\"\\] #main-content\\.main-area \\{[\\s\\S]*?margin-left:0!important;[\\s\\S]*?margin-inline-start:0!important;")
 
     def test_practice_and_mock_cards_reflow_without_microcopy(self):
         self.assertIn("grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr))", CSS)
