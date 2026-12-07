@@ -2,11 +2,11 @@
 
 - Active development/QA branch: candidate only. Protected main remains 256ca21461e78a7685bed773ddd622a64050e33a.
 - Runtime inventory: 1,573 canonical headwords, 32 topics, 26 A–Z shards and 44 JSON integrity fingerprints. US IPA: 1,443/1,573 populated (91.74%); 130 reviewed blanks remain under strict evidence policy.
-- Latest UI refinement: Dictionary topic title/count rows and Data Management source/read-only/actions use shared design tokens; local typography drift in the vocabulary/data CSS paths has been removed from the changed components.
-- Duplicate Dictionary mobile overrides were reduced to a single responsive owner; app/data release is unchanged at v2.96.5 and UI cache is v63.
+- Latest UI refinement (v64): state-aware Primary Hero Action leads the home screen; library inventory/CEFR metrics are progressively disclosed; Dictionary active filters are removable chips with live count; mobile bottom navigation has strengthened touch/safe-area treatment. Existing Dictionary split layout and mobile cards are retained.
+- App/data release remains v2.96.5; Service Worker UI cache is friendly-study-v64. v64 changes are limited to presentation and local-state rendering; no data or learning engine contract changed.
 
 - Design authority: design/design-profile.json, Friendly Study 3.1.0, owner-approved. This JSON profile is the source of truth.
-- Current Service Worker UI cache: friendly-study-v63; app/data release remains v2.96.5.
+- Current Service Worker UI cache: friendly-study-v64; app/data release remains v2.96.5.
 - Dictionary topic-card titles use the shared label role; every topic count is aligned beside the title in a compact, scaled metadata chip. The 1,573-word total no longer collides with the explanatory copy.
 - Browser regression asserts full-width title/count rows, true 2D non-overlap at 320px, shared metadata/action roles, the light action surface, learner-scale reset through Settings, mobile grid geometry and tablet portrait/landscape navigation offsets.
 - Dictionary responsive topic rules now have one owner: two columns through 1120px; compact fixed icon cards and hidden description/decoration on phones.
@@ -17,7 +17,8 @@
 - Responsive navigation: tablet landscape 641–850px uses a 76px icon rail; tablet portrait uses full-width content and the five-item bottom bar. CSS owns geometry; JS reads the same `matchMedia` orientation state as the stylesheet.
 - Browser regression covers all twelve routes, focus handling, dictionary breakpoints, font scale, mobile Mock and tablet orientation. See docs/reports/UI_UX_FULL_AUDIT_2026-12-07_v2.96.5.md.
 - Exact-SHA workflow #47778832518: Chromium UI/UX browser regression **PASS** (navigation, focus, responsive and typography); data tests through `patch_related_terms` also passed. The overall job then **FAILED** at legacy `test_vocabulary_batch_033.py`: it still expects 1,491 canonical words and shard suffixes only through batch 036, while the current manifest records 1,573 words (82 later additions in batches 037–040); the old shard-prefix hashes also no longer match after subsequent data/IPA maintenance. No vocabulary/data files were changed by v63. Remaining later test steps were skipped. Physical-device, screen-reader and installed-PWA/offline acceptance remain separate manual gates.
-- No canonical data, IndexedDB v1 learner records, question/choice IDs, answer keys, scoring, Mock eligibility, reserve flags or guarded patch ledgers were deleted.
+- No canonical data, IndexedDB v1 learner records, question/choice IDs, answer keys, scoring, Mock eligibility, reserve flags or guarded patch ledgers were deleted or migrated by v64.
+- v64 source mapping and UX guardrails are recorded at the top of docs/CHANGELOG.md. Desktop/tablet/mobile browser regression and physical-device acceptance should be rerun against this exact SHA.
 - CSS token-ratchet gap remains explicit: `tools/design-token-rules.json` scans `app.css` and `design-system.css`, not all historical declarations in `friendly-study.css`. Continue module-by-module migration with a reviewed baseline; do not treat this focused consolidation as full legacy CSS retirement.
 
 ## Historical candidate and release record
