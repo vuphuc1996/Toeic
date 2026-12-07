@@ -980,10 +980,11 @@ try {
   assert.ok(pageErrors.length===0,`browser page errors: ${pageErrors.join(' | ')}`);
 
   await page.setViewportSize({width:1366,height:900});
-  await page.evaluate(()=>{
-    delete document.documentElement.dataset.fontScale;
-    return new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
-  });
+  await page.evaluate(()=>document.querySelector('.side-nav [data-page="settings"]')?.click());
+  await page.waitForFunction(()=>document.querySelector('#fontScaleOptions [data-font-scale="1"]'));
+  await page.locator('#fontScaleOptions [data-font-scale="1"]').click();
+  await page.waitForFunction(()=>document.querySelector('#fontScaleOptions [data-font-scale="1"]')?.getAttribute('aria-pressed')==='true'&&!document.documentElement.dataset.fontScale);
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="data"]')?.click());
   await page.waitForFunction(()=>!!document.querySelector('#dataTableBody .row-action-create'));
   const dataActionMetrics=await page.evaluate(()=>{
