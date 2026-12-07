@@ -2624,6 +2624,7 @@ function startFlashSession(topic='ALL',includeIds=[],excludeIds=[],options={}){
  const supplementedCount=selected.filter(word=>!topicIds.has(word.id)&&!reviewSet.has(word.id)).length;
  state.flashSession={
   topic,size:sessionSize,isTargetedReview:reviewOnly,words:selected.slice(0,sessionSize),
+  batchExcludeIds:[...new Set([...blocked])],
   index:0,flipped:false,reviewIds,supplementedCount,
   learningFinished:false,isFinishingLearning:false
  };
@@ -2723,6 +2724,7 @@ async function confirmFlashQuizResult(){
    progress.correct=(progress.correct||0)+1;
    progress.interval=Math.min(30,Math.max(1,(progress.interval||0)*2||2));
    progress.lapses=Math.max(0,(progress.lapses||0)-1);
+   progress.dueAt=Date.now()+progress.interval*86400000;
   }else{
    progress.lapses=(progress.lapses||0)+1;
    progress.interval=0;
@@ -2738,7 +2740,7 @@ async function confirmFlashQuizResult(){
  const pct=Math.round(good.length/Math.max(1,pending.answers.length)*100);
  const wrongIds=wrong.map(item=>item.id);
  $('#flashResult').classList.remove('is-all-correct','is-mixed','is-all-wrong');
- $('#flashResult').classList.add(good.length===FLASH_SESSION_SIZE?'is-all-correct':good.length===0?'is-all-wrong':'is-mixed');
+ $('#flashResult').classList.add(good.length===pending.answers.length?'is-all-correct':good.length===0?'is-all-wrong':'is-mixed');
  ss.pendingWrongIds=wrongIds;
  state.pendingFlashQuizResult=null;
  closeAssessmentResultModal();
@@ -2928,14 +2930,14 @@ function bindEvents(){
     const ss=state.flashSession;
     const topic=ss?.topic||'ALL';
     if(e.target.closest('[data-flash-next-batch]')){
-      const previousIds=(ss?.words||[]).map(word=>word.id);
+      const previousIds=[...new Set([...(ss?.batchExcludeIds||[]),...(ss?.words||[]).map(word=>word.id)])];
       startFlashSession(topic,[],previousIds);
       return;
     }
     if(e.target.closest('[data-flash-review-wrong]')){
       const wrongIds=[...new Set((ss?.pendingWrongIds||state.flashQuizAnswers.filter(item=>!item.correct).map(item=>item.id)).slice(0,FLASH_SESSION_SIZE))];
       const wrongSet=new Set(wrongIds);
-      const previousCorrectIds=(ss?.words||[]).filter(word=>!wrongSet.has(word.id)).map(word=>word.id);
+      const previousCorrectIds=[...new Set([...(ss?.batchExcludeIds||[]),...(ss?.words||[]).filter(word=>!wrongSet.has(word.id)).map(word=>word.id)])];
       startFlashSession(topic,wrongIds,previousCorrectIds,{reviewOnly:true});
       return;
     }
