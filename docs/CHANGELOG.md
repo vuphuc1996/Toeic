@@ -1,3 +1,14 @@
+## Fixed 10-word Micro-Learning contract and Flashcard refinement — cache generation v65 (2026-12-07)
+
+- Flashcard sessions are now fixed at exactly 10 unique words. The learner-facing 5/10/15 selector, its state variable, event handler, optional session-size parameter and stale result labels have been removed; the topic view shows one clear “10 từ / phiên” contract.
+- Every entry path uses one session initializer. Review-wrong sessions retain the wrong words and fill the remainder to 10; a topic with fewer than 10 terms is transparently supplemented from the indexed whole-library pool. The next batch excludes the just-completed words so the same items are not immediately repeated.
+- Selection now preserves meaningful priority: overdue words first, then weak/lapsed words, then never-seen words, then the remaining inventory. Randomization is limited to tie-breaking within equal priority rather than shuffling away the ranking.
+- The daily goal remains based on unique flashProgress.lastSeen records for the local day. Those timestamps are committed only after the full 10-card review has been viewed; the quiz remains a reinforcement step. Progress is persisted before the quiz is shown and the accessible progressbar value text is refreshed.
+- Refined the Flashcard welcome panel, daily goal meter, topic-card hierarchy, fixed-session indicator, session header and responsive wrapping using the existing Friendly Study tokens. The topic discovery section is rendered once; no new imagery or external font/CDN dependency is introduced.
+- Added fixed-10 contract and browser regression checks for absent size controls, exact session header/progress, responsive topic layout, short-topic fallback, review completion, next-batch exclusions and priority ordering. The fixed-10 test now runs immediately after Chromium UI regression, before the historical data suites.
+- Reconciled the historical Batch 033 regression with the four approved append-only batches 037–040 while preserving its original 1,491-ID baseline and shard-prefix checks. The test now verifies that current records are precisely the protected baseline plus manifest-registered release additions.
+- App/data release remains v2.96.5; Service Worker UI cache advances to friendly-study-v65. No vocabulary content, canonical IDs, IndexedDB schema/records, question/choice IDs, answer keys, scoring or Mock eligibility are changed. Physical iOS/iPadOS/Android and screen-reader acceptance remain separate checks.
+
 ## Product UX reform — adaptive home, removable filters and mobile reachability — cache generation v64 (2026-12-07)
 
 - Dashboard now leads with one state-aware action derived from existing local learning state: pending Mock result, active Mock session, unfinished practice feedback, due vocabulary review, then new vocabulary discovery. The action is refreshed after restoring IndexedDB/Mock state and after local practice statistics update.
