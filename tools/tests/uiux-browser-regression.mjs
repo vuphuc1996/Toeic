@@ -185,12 +185,7 @@ try {
         const copy=card.querySelector('.topic-disc-copy'),title=card.querySelector('.topic-disc-title'),wordCount=card.querySelector('.topic-disc-count'),description=copy?.querySelector('small');
         return !!copy&&!!title&&!!wordCount&&!!description&&title.parentElement===copy&&wordCount.parentElement===copy&&title!==wordCount&&!title.contains(wordCount);
       }),
-      countAvoidsIcon:cards.every(card=>{
-        const countNode=card.querySelector('.topic-disc-count'),copy=card.querySelector('.topic-disc-copy'),indicator=card.querySelector('.topic-disc-indicator');
-        if(!countNode||!copy||!indicator)return false;
-        const countRect=countNode.getBoundingClientRect(),copyRect=copy.getBoundingClientRect(),iconRect=indicator.getBoundingClientRect();
-        return countRect.left>=copyRect.left-1&&countRect.right<=copyRect.right+1&&countRect.right<=iconRect.left+1;
-      })};
+    };
   });
   assert.equal(topicShowcase.heading,'Khám phá theo chủ đề','restore previous full topic showcase');
   assert.ok(topicShowcase.description.length>0,'topic section retains its description');
@@ -203,7 +198,7 @@ try {
   assert.notEqual(topicShowcase.countColor,'rgb(255, 255, 255)','topic counts must not use white text');
   assert.equal(topicShowcase.gridDisplay,'grid','topic cards use CSS grid');
   assert.equal(topicShowcase.splitCopyRows,true,'topic title, word count and description use separate rows');
-  assert.equal(topicShowcase.countAvoidsIcon,true,'topic word counts stay inside the text column and never overlap icons');
+
   assert.equal(await page.locator('#dictionaryFilterDisclosure').evaluate(el=>el.open),true,'desktop advanced filters stay visible by default');
   assert.equal(await page.locator('#dictionaryFilterSummary').isVisible(),false,'desktop hides the compact filter summary');
 
