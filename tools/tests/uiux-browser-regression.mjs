@@ -241,6 +241,7 @@ try {
       const topicIcons=topicCards.map(card=>card.querySelector('.topic-disc-icon'));
       return {workspace:cols(root),topics:cols(topics),sideDisplay:getComputedStyle(side).display,
         topicGridColumns:cols(document.querySelector('#topicShowcase .topic-showcase-grid')),
+        topicGridTemplate:getComputedStyle(document.querySelector('#topicShowcase .topic-showcase-grid')).gridTemplateColumns,
         topicIndicatorVisibleCount:[...document.querySelectorAll('#topicShowcase .topic-disc-indicator')].filter(el=>getComputedStyle(el).display!=='none').length,
         topicIconsSquare:topicIcons.length>0&&topicIcons.every(el=>{const r=el.getBoundingClientRect();return Math.abs(r.width-r.height)<=1&&r.width<=32;}),
 
