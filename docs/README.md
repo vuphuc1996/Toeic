@@ -3,14 +3,14 @@
 - **Application release:** v2.96.5
 - **Development/QA branch:** `candidate`
 - **Design authority:** Friendly Study 3.1.0, owner-approved
-- **Service Worker UI cache:** `friendly-study-v60`
+- **Service Worker UI cache:** `friendly-study-v61`
 - **Runtime inventory:** 1,573 headwords · 32 topics · 26 A–Z shards · 44 runtime JSON fingerprints
 
 This folder indexes the current GitHub Pages PWA documentation. Source validation, Pages deployment, installed-PWA/offline behavior and physical-device/accessibility acceptance are separate gates.
 
 ## Current documents
 
-- Latest UI refinement: Dictionary topic counts align beside titles; Data Management badges/actions use shared compact typography roles. See `CHANGELOG.md` and `MASTER_STATUS.md`.
+- Latest UI refinement: Dictionary topic headings use a full-width title/count row; Data Management labels/actions use shared compact roles and a quiet secondary surface. See `CHANGELOG.md` and `MASTER_STATUS.md`.
 
 - README.md — product and architecture overview
 - MASTER_STATUS.md — current maintenance state and chronological candidate history
