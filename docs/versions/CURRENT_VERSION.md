@@ -1,3 +1,12 @@
+## v2.96.5 UI/UX consolidation follow-up — 2026-12-07
+
+- Tablet navigation follows live viewport orientation. CSS owns sidebar/bottom-bar visibility and content offset: landscape 641–850px uses the 76px icon rail; portrait uses full-width content and the five-item bottom bar.
+- Responsive topbar remains CSS-grid-owned; JavaScript exposes breakpoint/orientation state and clears stale inline geometry only.
+- Current docs/design specification are synchronized to Friendly Study 3.0.0. Current UI cache generation is friendly-study-v51; application/data release remains v2.96.5.
+- Full route/module audit, exact design tokens, file-retention decisions and verification limits are in docs/reports/UI_UX_FULL_AUDIT_2026-12-07_v2.96.5.md.
+- Canonical data, learner IndexedDB v1, assessment IDs/keys/scoring, reserve/Mock eligibility and guarded patch ledgers were not changed.
+
+
 # Current Version — TOEIC Dictionary v2.96.5
 
 - Current candidate release: **v2.96.5 — Professional Vocabulary & Flashcard Topic Cards + Inline SVG Artwork + PWA Precache Reduction** on branch `candidate`.
@@ -7,8 +16,8 @@
 - Release package: `TOEIC_Dictionary_v2.96.5_FullSource.zip`. **NOT GENERATED**; this is the registered package name only.
 - Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.96.5.md`.
 - Runtime version markers: data/manifest.json, package.json, index.html, assets/js/app.js, assets/js/mock-engine.js and sw.js are synchronized to v2.96.5.
-- Service Worker cache revision: `friendly-study-v50`; cache-busted app-shell, CSS and JS resources use `__release=2.96.5`.
-- Topic artwork: Vocabulary (33 cards) and Flashcards (45 cards) use the local inline SVG sprite; the former 24 topic image assets remain in the repository but are no longer referenced by the UI or precached by Service Worker. Listening Part 1 assets remain unchanged.
+- Service Worker cache revision: `friendly-study-v51`; cache-busted app-shell, CSS and JS resources use `__release=2.96.5`.
+- Topic artwork: Vocabulary (33 cards) and Flashcards (45 cards) use the local inline SVG sprite. The former topic raster-artwork directory is absent from the current tree and is not requested or precached; Listening Part 1 images and attribution remain unchanged.
 - Topic-filter performance follow-up: the merged, alphabetically sorted vocabulary now builds one topic-to-word index shared by Dictionary and Flashcards. Dictionary topic clicks, all 45 Flashcard card counts, and Flashcard session selection now use indexed topic/group subsets instead of repeating full-library scans. Vocabulary IDs, topic assignments, result ordering, and the responsive grid are unchanged.
 - Mobile Listening regression: the Learning Focus playback-speed selector has a 46px minimum height so Chromium's measured touch target remains above 44px at 125% text scale; its width and surrounding layout are unchanged.
 - Candidate UI closure follow-up: Dictionary topic cards now render title, count and description as separate rows; responsive filter disclosure follows live 1121px changes; desktop/tablet word renderers are regression-checked across 900px; alphabet/chip typography uses shared caption tokens; desktop word-name targets are compact while coarse-pointer targets retain 48px; learner-facing source diagnostics are removed and counts use Vietnamese grouping. Mobile Mock places the question map after the questions and keeps it internally scrollable.

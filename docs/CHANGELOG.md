@@ -1,3 +1,13 @@
+## v2.96.5 — UI/UX consolidation and documentation accuracy follow-up (2026-12-07)
+
+- Corrected tablet orientation navigation: 641–850px landscape retains the 76px icon rail; portrait uses full-width content and the five-item bottom bar.
+- CSS owns responsive layout geometry. JavaScript exposes live viewport orientation and clears stale inline header layout properties.
+- Added exact browser regression checks for 700×320 landscape and 700×900 portrait, including navigation visibility and main-content offset.
+- Advanced Service Worker UI cache generation to friendly-study-v51; application/data version remains v2.96.5.
+- Updated project/design documentation to Friendly Study 3.0.0 and recorded a full module/viewport audit and file-retention assessment.
+- No canonical vocabulary, IndexedDB v1, question/choice IDs, answer keys, scoring, Mock eligibility or reserve flags were changed. Historical reports, patches and active test sources remain retained.
+
+
 ## v2.96.5 — Comprehensive UI/UX Refinement, Responsive Workspace, Topic SVG Artwork & PWA Sync (2026-12-06)
 
 - **UI/UX & Responsive Workspace:** Refined dictionary workspace layout across viewports (9-col desktop A–Z grid, swipeable mobile/tablet filter rails), synchronized topic artwork with inline SVG sprite, balanced device greeting header, condensed progress/learning descriptions, and preserved >=44px touch targets under font scaling.

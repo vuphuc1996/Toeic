@@ -1,4 +1,18 @@
-## Candidate release v2.96.0 — UI/UX Hardening, IPA-015, Batches 037–040 (+82), Editorial Remediation & Glossary Batch 049 (2026-12-04)
+# Current maintenance snapshot — 2026-12-07 (application v2.96.5)
+
+- Active development/QA branch: candidate only. Protected main remains 256ca21461e78a7685bed773ddd622a64050e33a.
+- Runtime inventory: 1,573 canonical headwords, 32 topics, 26 A–Z shards and 44 JSON integrity fingerprints. US IPA: 1,443/1,573 populated (91.74%); 130 reviewed blanks remain under strict evidence policy.
+- Design authority: design/design-profile.json, Friendly Study 3.0.0, owner-approved. This JSON profile is the source of truth.
+- Current Service Worker UI cache: friendly-study-v51; app/data release remains v2.96.5.
+- Responsive navigation: tablet landscape 641–850px uses a 76px icon rail; tablet portrait uses full-width content and the five-item bottom bar. CSS owns geometry; JS exposes live viewport orientation only.
+- Browser regression covers all twelve routes, focus handling, dictionary breakpoints, font scale, mobile Mock and tablet orientation. See docs/reports/UI_UX_FULL_AUDIT_2026-12-07_v2.96.5.md.
+- Exact-SHA Validate/Pages state for this maintenance commit is tracked by GitHub Actions. Physical-device, screen-reader and installed-PWA/offline acceptance remain separate manual gates.
+- No canonical data, IndexedDB v1 learner records, question/choice IDs, answer keys, scoring, Mock eligibility, reserve flags or guarded patch ledgers were deleted.
+- CSS token-ratchet gap: tools/design-token-rules.json scans app.css and design-system.css, not friendly-study.css. Baseline/migrate before expanding the scanner.
+
+## Historical candidate and release record
+
+## Historical candidate release v2.96.0 — UI/UX Hardening, IPA-015, Batches 037–040 (+82), Editorial Remediation & Glossary Batch 049 (2026-12-04)
 - **Local verification status:** `validate-data.py`, `validate-learning-content.py`, `sync-version.py --check`, `audit_ipa_backlog_classification.py`, `audit-repository-integrity.py`, `audit-design-tokens.py`, `sync-design-profile.py --check`, full Python unit suite, Node regressions, and headless Chromium Playwright UI/UX regression **PASS** locally on `candidate`. Remote exact-SHA GitHub Actions Validate & Pages deployment for v2.96.0 are **PENDING** remote push and workflow completion.
 - **UI/UX Hardening:** Enforced >=44px touch targets, focus-visible indicators on hidden toggles, color-independent state markers, Learning Focus & Mock header wrapping, `scroll-padding-bottom`, and `@media (forced-colors: active)` in `assets/css/friendly-study.css`; updated `tools/tests/uiux-browser-regression.mjs` and `tools/tests/uiux-accessibility-regression.mjs` with live font-scale card wrapping checks and stabilized resize wait timing. Real physical-device & screen-reader QA (iOS Safari, Android WebView, VoiceOver, TalkBack, NVDA) remain **UNVERIFIED**.
 - **US IPA Re-Audit (IPA-015):** Live-audited all 130 blank `phonetic.us` entries on Cambridge Dictionary (`docs/reports/US_IPA_REVIEW_BATCH_015_v2.96.0.md`); applied `0` changes, keeping all 130 blank across 107 compounds, 5 multi-POS, 4 competing variants, and 14 policy-locked/specialized.
