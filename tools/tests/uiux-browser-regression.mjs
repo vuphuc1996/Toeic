@@ -520,14 +520,22 @@ try {
       const section=document.querySelector('#page-flashcards .flash-topic-section');
       const pill=section?.querySelector('.flash-session-fixed-pill')?.getBoundingClientRect();
       const grid=section?.querySelector('.flash-topic-grid');
+      const sectionRect=section?.getBoundingClientRect();
+      const pageRect=document.querySelector('#page-flashcards')?.getBoundingClientRect();
       return {
+        pillLeft:pill?.left??0,
         pillRight:pill?.right??0,
+        sectionLeft:sectionRect?.left??0,
+        sectionRight:sectionRect?.right??0,
+        pageRight:pageRect?.right??0,
+        viewportWidth:document.documentElement.clientWidth,
+        documentWidth:document.documentElement.scrollWidth,
         gridWidth:grid?.clientWidth??0,
         gridScrollWidth:grid?.scrollWidth??0,
         cardCount:grid?.querySelectorAll('.flash-topic-card').length??0
       };
     });
-    assert.ok(flashLayout.pillRight<=width+1,width+'px: fixed-session badge must stay within the viewport');
+    assert.ok(flashLayout.pillLeft>=0&&flashLayout.pillRight<=width+1,width+'px: fixed-session badge must stay within the viewport: '+JSON.stringify(flashLayout));
     assert.ok(flashLayout.gridWidth>0&&flashLayout.gridScrollWidth<=flashLayout.gridWidth+1,width+'px: topic grid must not overflow horizontally');
     assert.ok(flashLayout.cardCount>0,width+'px: topic cards must remain available');
   }
