@@ -1,3 +1,9 @@
+## Mobile topic-card compaction — cache generation v55 (2026-12-07)
+
+- Dictionary topic cards now remain a compact two-column grid down to 320px; icon containers are fixed square, redundant trailing arrows are hidden, and secondary descriptions are removed from small-screen cards while topic names and counts remain.
+- Responsive browser regression checks the two-column topic grid, icon sizing and hidden decorative arrows at 390px, 360px and 320px.
+- Service Worker UI cache advanced to `friendly-study-v55`; application/data release remains `v2.96.5`. Vocabulary records, IDs, learner IndexedDB, questions, answer keys, scoring and Mock eligibility are unchanged.
+
 ## Mobile header simplification — cache generation v54 (2026-12-07)
 
 - Mobile (≤640px) now removes the redundant device/OS greeting card, gives the global search a usable flexible width, and keeps only the optional install action beside it.
