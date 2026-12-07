@@ -635,7 +635,7 @@ try {
               const value=rule.style.getPropertyValue(prop);
               if(value)declarations[prop]={value,priority:rule.style.getPropertyPriority(prop)};
             }
-            if(Object.keys(declarations).length)matchedMarginRules.push({selector:rule.selectorText,declarations,conditions,cssText:rule.cssText});
+            if(Object.keys(declarations).length)matchedMarginRules.push({selector:rule.selectorText,declarations,conditions:conditions.map(query=>({query,active:window.matchMedia(query).matches})),cssText:rule.cssText});
           }
         }
         if(rule.cssRules&&rule.cssRules.length){
@@ -657,7 +657,7 @@ try {
       quickItems:bottom?.querySelectorAll('button').length||0,mainMargin:parseFloat(getComputedStyle(main).marginLeft),
       computedMarginInlineStart:getComputedStyle(main).marginInlineStart,
       inlineMargin:main.style.marginLeft,inlinePriority:main.style.getPropertyPriority('margin-left'),
-      stylesheetCount:document.styleSheets.length,sheetInfo,matchedMarginRules};
+      stylesheetCount:document.styleSheets.length,sheetInfo,matchedMarginRules,mediaProbe:['screen and (orientation: portrait) and (min-width: 641px) and (max-width: 850px)','(min-width: 641px) and (max-width: 850px)','(max-width:850px)','(orientation:portrait)'].map(query=>({query,active:window.matchMedia(query).matches})),computedMain:{margin:getComputedStyle(main).margin,marginLeft:getComputedStyle(main).marginLeft,marginInlineStart:getComputedStyle(main).marginInlineStart,writingMode:getComputedStyle(main).writingMode,direction:getComputedStyle(main).direction}};
   });
   assert.equal(tabletPortraitNav.orientation,'portrait','700x900 viewport is classified as portrait');
   assert.equal(tabletPortraitNav.sidebarDisplay,'none','tablet portrait uses the touch bottom bar');
