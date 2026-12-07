@@ -49,7 +49,7 @@ assert.match(finish[0], /renderFlashDailyGoal\(\)/);
 assert.match(app, /function renderFlashDailyGoal\(stats=flashStats\(\)\)/);
 assert.match(app, /aria-valuetext/);
 
-const result = app.match(/async function confirmFlashQuizResult\([\s\S]*?\n}\n\nfunction handleAssessmentResultSurfaceAction/);
+const result = app.match(/async function confirmFlashQuizResult\([\s\S]*?\n}\n\nasync function handleAssessmentResultSurfaceAction/);
 assert.ok(result, 'the fixed-10 quiz result path must exist');
 assert.match(result[0], /good\.length===FLASH_SESSION_SIZE/);
 assert.match(result[0], /Học tiếp 10 từ/);
