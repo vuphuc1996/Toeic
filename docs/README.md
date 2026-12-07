@@ -10,7 +10,7 @@ This folder indexes the current GitHub Pages PWA documentation. Source validatio
 
 ## Current documents
 
-- Latest UI refinement: the 1,573-word topic total sits beside its title; Data Management and Dictionary metadata/action text now use shared roles and the light secondary action surface; the compact action now wins against the generic button typography cascade. See `CHANGELOG.md` and `MASTER_STATUS.md`.
+- Latest UI refinement: the 1,573-word topic total sits beside its title; Data Management and Dictionary metadata/action text now use shared roles and the light secondary action surface; the compact action now wins against the generic button typography cascade. Chromium UI regression passed; the full workflow is separately blocked by an outdated historical Batch 033 inventory test. See `CHANGELOG.md` and `MASTER_STATUS.md`.
 
 - README.md — product and architecture overview
 - MASTER_STATUS.md — current maintenance state and chronological candidate history

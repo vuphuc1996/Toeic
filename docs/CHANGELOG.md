@@ -5,6 +5,7 @@
 - “GỐC · CHỈ ĐỌC” and source badges remain on the 11.5px shared metadata role. “Tạo bản cá nhân” retains the light #EDF4FC secondary surface, compact label and pointer-aware hit target.
 - Tightened the Chromium regression to require 12.5px (±0.2px) after resetting the real Settings scale to 1x; its existing phone/tablet checks verify that the same token is retained on mobile.
 - CSS ownership: design-profile.json defines values; design-system.css owns shared typography and reusable component treatment; friendly-study.css owns feature composition/responsive geometry; legacy app.css migration remains phased and audited, not blanket-replaced.
+- Exact-SHA workflow #47778832518 passed Chromium UI/UX regression and data tests through `patch_related_terms`; it later stopped at the stale historical `test_vocabulary_batch_033.py` baseline (1,491 expected versus 1,573 current manifest). No vocabulary records or data files were changed by this UI batch.
 - Service Worker UI cache advanced to friendly-study-v63; app/data release stays v2.96.5. No vocabulary records, IDs, learner data, IndexedDB schema, question/choice identifiers, answer keys, scoring, Mock eligibility or study flow changed.
 
 ## Dictionary and data badges on shared typography — cache generation v62 (2026-12-07)
