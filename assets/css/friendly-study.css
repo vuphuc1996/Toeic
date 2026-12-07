@@ -1594,7 +1594,7 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
    Device/OS identity is useful on desktop, but redundant and space-consuming on phones. */
 @media (min-width:641px) and (max-width:1120px) {
   .topbar-actions {
-    grid-template-columns:minmax(90px,.76fr) 34px minmax(170px,1.24fr);
+    grid-template-columns:minmax(100px,30%) 34px minmax(190px,1fr);
   }
 }
 @media (max-width:640px) {
