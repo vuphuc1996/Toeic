@@ -245,6 +245,10 @@ try {
         headerDeviceDisplay:device?getComputedStyle(device).display:'none',
         headerGridColumns:getComputedStyle(document.querySelector('.topbar-actions')).gridTemplateColumns,
         headerInstallDisplay:getComputedStyle(document.querySelector('#installButton')).display,
+        headerTabletMedia:window.matchMedia('(min-width:641px) and (max-width:1120px)').matches,
+        headerViewport:{innerWidth:window.innerWidth,clientWidth:document.documentElement.clientWidth},
+        friendlyCss:document.querySelector('link[href*="friendly-study.css"]')?.href||'missing',
+        headerInlineStyle:document.querySelector('.topbar-actions')?.getAttribute('style')||'none',
         overflow:root?root.scrollWidth>root.clientWidth+1:true,
         pageOverflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1};
     });
