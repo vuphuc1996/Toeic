@@ -244,10 +244,10 @@ try {
       const topicIcons=topicCards.map(card=>card.querySelector('.topic-disc-icon'));
       const topicGrid=document.querySelector('#topicShowcase .topic-showcase-grid');
       const topicGridTemplate=getComputedStyle(topicGrid).gridTemplateColumns.trim();
-      const explicitRepeat=topicGridTemplate.match(/^repeat\\(\\s*(\\d+)\\s*,/);
+      const explicitRepeatCount=topicGridTemplate.startsWith('repeat(')?Number(topicGridTemplate.slice(7).split(',')[0]):0;
       const firstRowTop=topicCards.length?Math.min(...topicCards.map(card=>card.getBoundingClientRect().top)):0;
       const visibleFirstRowColumns=new Set(topicCards.filter(card=>Math.abs(card.getBoundingClientRect().top-firstRowTop)<1).map(card=>Math.round(card.getBoundingClientRect().left))).size;
-      const measuredTopicGridColumns=explicitRepeat?Number(explicitRepeat[1]):visibleFirstRowColumns;
+      const measuredTopicGridColumns=explicitRepeatCount||visibleFirstRowColumns;
       return {workspace:cols(root),topics:cols(topics),sideDisplay:getComputedStyle(side).display,
         topicGridColumns:measuredTopicGridColumns,
         topicGridTemplate,
