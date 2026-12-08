@@ -167,16 +167,18 @@ assert.ok(robotCommandStart >= 0 && robotCommandEnd > robotCommandStart, 'Robot 
 const robotCommandSource = app.slice(robotCommandStart, robotCommandEnd);
 let robotPanelClosed = false;
 let robotNavigatedPage = null;
+let robotPromptDrawerClosed = false;
 const testedRobotCommand = new Function('setQuickHelpOpen', 'navigate',
   `${robotCommandSource}; return handleRobotCommand;`)(
   isOpen => { assert.equal(isOpen, false, 'Page actions must close the Buddy panel before navigation.'); robotPanelClosed = true; },
   page => { robotNavigatedPage = page; }
 );
-const delegatedRobotClick = new Function('handleRobotChoice', 'sendRobotMessage', 'handleRobotCommand',
+const delegatedRobotClick = new Function('handleRobotChoice', 'sendRobotMessage', 'handleRobotCommand', 'closeRobotPrompts',
   `return event=>{${delegatedListenerBody}\n};`)(
   () => assert.fail('A page-only shortcut must not be treated as an onboarding choice.'),
   () => assert.fail('A page-only shortcut must not be treated as a chat prompt.'),
-  testedRobotCommand
+  testedRobotCommand,
+  () => { robotPromptDrawerClosed = true; }
 );
 const pageOnlyShortcut = { dataset: { robotCommand: '', robotPage: 'dictionary' } };
 const delegatedSelectors = [];
@@ -185,6 +187,7 @@ delegatedRobotClick({ target: { closest(selector) {
   return selector === '[data-robot-command],[data-robot-page]' ? pageOnlyShortcut : null;
 } } });
 assert.deepEqual(delegatedSelectors, ['[data-robot-choice]', '[data-robot-prompt]', '[data-robot-command],[data-robot-page]']);
+assert.equal(robotPromptDrawerClosed, true, 'Page-only shortcut closes the expanded prompt drawer before navigation.');
 assert.equal(robotPanelClosed, true, 'Clicking a page-only Buddy shortcut must close its panel.');
 assert.equal(robotNavigatedPage, 'dictionary', 'Clicking a page-only Buddy shortcut must navigate to its exact destination.');
 
