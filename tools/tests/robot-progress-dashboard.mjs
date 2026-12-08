@@ -42,37 +42,7 @@ const fakeDocument = { createElement: tag => new Element(tag) };
 const fakeDollar = selector => selector === '#robotChatLog' ? log : selector === '#robotChatInput' ? input : null;
 const classifyEngine = { classify: () => ({ intent: 'insights' }), reply: () => ({ text: 'legacy prose should not be rendered', actions: [], emotion: 'happy' }) };
 
-const functions = new Function('document', '
-
-// Explicit analysis must append one dashboard, with no duplicate bot prose summary.
-functions.runRobotProgressAnalysis();
-assert.equal(messages.length, 1);
-assert.deepEqual(messages[0], { role: 'user', text: 'Phân tích tiến độ học tập của tôi.' });
-assert.equal(log.children.filter(node => node.className === 'robot-progress-dashboard').length, 1);
-let dashboard = log.children.find(node => node.className === 'robot-progress-dashboard');
-assert.equal(dashboard.children.filter(node => node.className === 'robot-progress-totals').length, 1);
-assert.equal(dashboard.children.find(node => node.className === 'robot-progress-totals').children.length, 3);
-assert.ok(!dashboard.textContent.includes('legacy prose should not be rendered'));
-
-// Natural-language insight intent must use the same single-dashboard output path.
-log.children = [];
-messages.length = 0;
-functions.sendRobotMessage('Phân tích tiến độ học tập của tôi.');
-assert.equal(messages.length, 1, 'insight response must not append a second prose bot message');
-assert.equal(messages[0].role, 'user');
-assert.equal(log.children.filter(node => node.className === 'robot-progress-dashboard').length, 1);
-dashboard = log.children.find(node => node.className === 'robot-progress-dashboard');
-assert.equal(dashboard.children.filter(node => node.className === 'robot-progress-totals').length, 1);
-assert.equal(dashboard.children.find(node => node.className === 'robot-progress-totals').children.length, 3);
-assert.ok(!dashboard.textContent.includes('legacy prose should not be rendered'));
-
-// The output is one visual summary, not repeated prose copies of the same totals.
-for (const label of ['Cần học', 'Cần luyện', 'Cần ôn']) {
-  const totalCards = dashboard.children.find(node => node.className === 'robot-progress-totals');
-  assert.equal(totalCards.children.filter(card => card.textContent.includes(label)).length, 1, `${label} total appears once`);
-}
-console.log('PASS: Robot Buddy explicit and natural-language progress analysis each render one dashboard and suppress duplicate prose/totals.');
-, 'robotReadSettings', 'getRobotLearningInsightsNow', 'appendRobotMessage', 'getRobotInsightActions', 'setRobotEmotion', 'setRobotTyping', 'robotBuddyEngine', 'state', 'displayWord', 'getPrimarySense', 'setTimeout', 'clearTimeout', 'finishRobotStream', 'streamRobotMessage', 'wakeRobotBuddy',
+const functions = new Function('document', '$', 'robotReadSettings', 'getRobotLearningInsightsNow', 'appendRobotMessage', 'getRobotInsightActions', 'setRobotEmotion', 'setRobotTyping', 'robotBuddyEngine', 'state', 'displayWord', 'getPrimarySense', 'setTimeout', 'clearTimeout', 'finishRobotStream', 'streamRobotMessage', 'wakeRobotBuddy',
   `${app.slice(dashboardStart, dashboardEnd)}\n${app.slice(analysisStart, analysisEnd)}\nlet robotTypingTimer=null; let robotSpeakingTimer=null;\n${app.slice(sendStart, sendEnd)}\nreturn { appendRobotProgressDashboard, runRobotProgressAnalysis, sendRobotMessage };`)(
   fakeDocument, fakeDollar, () => settings, () => insights,
   (role, text) => messages.push({ role, text }), () => actions,
