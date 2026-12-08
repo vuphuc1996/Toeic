@@ -4607,12 +4607,11 @@ function toggleRobotPrompts(){
   button.setAttribute('aria-expanded',String(open));
   if(open)closeRobotSettings();
 }
-function scheduleRobotSleep(delay=300000){
+function scheduleRobotSleep(delay=ROBOT_BEHAVIOR_POLICY.sleepAfterMs){
   if(robotSleepTimer)clearTimeout(robotSleepTimer);
   if(!robotBuddyEngine)return;
   robotSleepTimer=setTimeout(()=>{
-    const panel=$('#quickHelpPanel');
-    if(document.hidden||!document.hasFocus()||(panel&&!panel.hidden)){
+    if(document.hidden||!document.hasFocus()){
       scheduleRobotSleep(120000);
       return;
     }
@@ -4627,7 +4626,7 @@ function wakeRobotBuddy(){
       if(launcher.dataset.emotion==='greeting')setRobotLauncherEmotion('happy');
     },850);
   }
-  scheduleRobotSleep(300000);
+  scheduleRobotSleep(ROBOT_BEHAVIOR_POLICY.sleepAfterMs);
 }
 function getRobotInteractionScope(event){
   const rawTarget=event?.target;
@@ -5016,6 +5015,7 @@ function getRobotContextualNudge(category){
 }
 function sendRobotMessage(rawText){
   const text=String(rawText||'').trim();if(!text||!robotBuddyEngine)return;
+  wakeRobotBuddy();
   finishRobotStream();
   if(robotSpeakingTimer){clearTimeout(robotSpeakingTimer);robotSpeakingTimer=null;}
   if(robotTypingTimer){clearTimeout(robotTypingTimer);robotTypingTimer=null;}
@@ -5071,7 +5071,7 @@ function setQuickHelpOpen(open){
   closeRobotSettings();closeRobotPrompts();
   panel.hidden=!open;launcher.setAttribute('aria-expanded',String(Boolean(open)));launcher.classList.toggle('is-open',Boolean(open));
   launcher.title=open?'Ẩn Robot Buddy':'Mở Robot Buddy';
-  if(open){hideRobotIdleNudge();robotShowWelcome();launcher.classList.remove('has-update');setRobotEmotion('greeting');$('#robotChatInput')?.focus({preventScroll:true});}
+  if(open){hideRobotIdleNudge();wakeRobotBuddy();robotShowWelcome();launcher.classList.remove('has-update');setRobotEmotion('greeting');$('#robotChatInput')?.focus({preventScroll:true});}
   else{
     if(robotLastMeaningfulActivityAt)scheduleRobotIdle(getRobotIdleDelayForPage(state.activePage));
     scheduleRobotSleep(ROBOT_BEHAVIOR_POLICY.sleepAfterMs);
@@ -5177,7 +5177,7 @@ function initializeRobotIdleWatchers(){
       robotFocusTimer=null;robotStudySampleAt=Date.now();
     }
   });
-  window.addEventListener('focus',()=>{scheduleRobotSleep(ROBOT_BEHAVIOR_POLICY.sleepAfterMs);});
+  window.addEventListener('focus',()=>{wakeRobotBuddy();});
   window.addEventListener('blur',()=>{
     if(robotIdleTimer)clearTimeout(robotIdleTimer);
     if(robotSleepTimer)clearTimeout(robotSleepTimer);
