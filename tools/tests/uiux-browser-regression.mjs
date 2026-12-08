@@ -1129,8 +1129,7 @@ try {
   assert.equal(searchFocusState.dictValue, 'negotiate', 'dictionarySearch was synchronized with globalSearch');
   assert.equal(searchFocusState.caretPosition, 9, 'caret is preserved at the end of the typed string');
 
-  console.log(JSON.stringify({
-    status:'PASS',  // Robot Buddy: compact settings and mini-prompt drawer must be reachable and dismiss independently.
+  // Robot Buddy: compact settings and mini-prompt drawer must be reachable and dismiss independently.
   await page.locator('#quickHelpLauncher').click();
   await page.waitForFunction(()=>document.querySelector('#quickHelpPanel')?.hidden===false);
   const onboardingSkip=page.locator('#quickHelp [data-robot-choice="skip"]');
@@ -1159,7 +1158,8 @@ try {
   // The level counter is present; with no saved evidence it remains in the honest empty state.
   assert.equal(await page.locator('#learningLevelScore').count(),1,'Progress exposes a separate numeric level counter');
 
-
+  console.log(JSON.stringify({
+    status:'PASS',
     routes:routes.length,
     modalFocus:'PASS',
     modalEditorTransition:'PASS',
