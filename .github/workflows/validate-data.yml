@@ -69,6 +69,14 @@ jobs:
         run: python tools/audit-repository-integrity.py
       - name: Python syntax check (all tools and tests)
         run: python -m compileall -q tools
+      - name: Fast JavaScript syntax check before browser startup
+        run: |
+          node --check assets/js/app.js
+          node --check assets/js/sentence-completion.js
+          node --check assets/js/vocabulary-cefr.js
+          node --check assets/js/flashcard-session-plan.js
+          node --check assets/js/mock-engine.js
+          node --check sw.js
 
       - name: Install Playwright Chromium for UI/UX browser regression
         run: |

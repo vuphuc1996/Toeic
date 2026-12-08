@@ -1,6 +1,9 @@
 ## v2.96.6 — focused data-integrity, CEFR and regression release (2026-12-08)
 
 - Application/data release: **2.96.6**; Service Worker UI cache: **friendly-study-v78**.
+- Current source: **v2.96.6**
+- Release package: `TOEIC_Dictionary_v2.96.6_FullSource.zip`.
+- Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.96.6.md`.
 - Part 5 assignment rejects empty or invalid question banks before runtime assignment and follows the existing module ERROR/retry path.
 - Canonical word and sense CEFR are preserved independently and validated against A1–C1. The Dictionary filter supports C1 and matches word-level or sense-level classifications.
 - Legacy personal overrides inherit missing CEFR from their matching base record. Their stored comparison signature excludes sense-level CEFR metadata, preventing a false stale-override warning. Learner content and local progress are not migrated or reset.
