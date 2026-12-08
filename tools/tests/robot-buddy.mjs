@@ -173,12 +173,13 @@ const testedRobotCommand = new Function('setQuickHelpOpen', 'navigate',
   isOpen => { assert.equal(isOpen, false, 'Page actions must close the Buddy panel before navigation.'); robotPanelClosed = true; },
   page => { robotNavigatedPage = page; }
 );
-const delegatedRobotClick = new Function('handleRobotChoice', 'sendRobotMessage', 'handleRobotCommand', 'closeRobotPrompts',
+const delegatedRobotClick = new Function('handleRobotChoice', 'sendRobotMessage', 'handleRobotCommand', 'closeRobotPrompts', 'wakeRobotBuddy',
   `return event=>{${delegatedListenerBody}\n};`)(
   () => assert.fail('A page-only shortcut must not be treated as an onboarding choice.'),
   () => assert.fail('A page-only shortcut must not be treated as a chat prompt.'),
   testedRobotCommand,
-  () => { robotPromptDrawerClosed = true; }
+  () => { robotPromptDrawerClosed = true; },
+  () => {}
 );
 const pageOnlyShortcut = { dataset: { robotCommand: '', robotPage: 'dictionary' } };
 const delegatedSelectors = [];
