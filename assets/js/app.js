@@ -1760,7 +1760,6 @@ function renderDashboardPrimaryAction(dueCount=state.dashboardDueCount||0) {
     secondary.textContent='Xem phân tích tiến độ →';
   }
 }
-function updatePracticeStats() {
 function animateLearningLevelMeter(){
   const panel=$('.level-meter-panel'),bar=$('#learningLevelProgress'),score=$('#learningLevelScore');
   if(!panel||!bar||panel.dataset.levelMeterVisible!=='true')return;
@@ -1788,7 +1787,7 @@ function animateLearningLevelMeter(){
   };
   learningLevelAnimationFrame=requestAnimationFrame(step);
 }
-
+function updatePracticeStats() {
   const validIds=new Set(state.words.map(w=>w.id));
   const entries=Object.entries(state.progress).filter(([id])=>validIds.has(id)).map(([,p])=>p);
   const reviewed=entries.reduce((sum,p)=>sum+(p.reviewCount||0),0);
@@ -2855,7 +2854,6 @@ function bindResponsiveHeaderLayout(){
   });
   window.addEventListener('resize',apply,{passive:true});
 }
-function bindEvents(){
 const SCROLL_REVEAL_SELECTOR='.page > .panel,.page > .toeic-progress-panel,.page > .dictionary-workspace,.page .metric-card,.page .topic-disc,.page .toeic-part-card';
 function observeScrollReveal(root){
   if(!root||!scrollRevealObserver)return;
@@ -2912,6 +2910,7 @@ function initializeScrollReveal(){
   }
 }
 
+function bindEvents(){
   bindPracticeEvents();
   bindResponsiveHeaderLayout();
   initializeScrollReveal();
