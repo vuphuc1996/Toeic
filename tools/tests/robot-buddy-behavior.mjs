@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import {
   ROBOT_BEHAVIOR_POLICY,
   getRobotIdleDelayForPage,
@@ -95,7 +96,12 @@ const background=accrueRobotStudyFocus({
 assert.equal(background.active,false,'Hidden tabs do not count as attentive study.');
 assert.equal(background.focusedMs,90000);
 
+const appSource=readFileSync(new URL('../../assets/js/app.js',import.meta.url),'utf8');
+const activityStart=appSource.indexOf('function robotActivity(event){');
+const activityEnd=appSource.indexOf('\nfunction initializeRobotIdleWatchers',activityStart);
+assert.ok(activityStart>=0&&activityEnd>activityStart,'Robot activity handler is available for focused behavior verification.');
+const activityBlock=appSource.slice(activityStart,activityEnd);
 assert.ok(activityBlock.includes('if(reactToRapidClicks(event,scope))return;'), 'A detected rapid-tap burst must not be recorded as meaningful study activity.');
-assert.ok(appText.includes('robotRapidTapCooldownUntil=now+ROBOT_BEHAVIOR_POLICY.rapidTapCooldownMs'), 'The app runtime enforces the low-purpose interaction cooldown.');
+assert.ok(appSource.includes('robotRapidTapCooldownUntil=now+ROBOT_BEHAVIOR_POLICY.rapidTapCooldownMs'), 'The app runtime enforces the low-purpose interaction cooldown.');
 
 console.log('PASS: Robot Buddy behavior policy distinguishes navigation, useful study, rapid-tap bursts/cooldown, confirmed answer streaks, active study focus, idle sleep and gentle check-ins.');
