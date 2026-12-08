@@ -28,10 +28,25 @@ const routes = [...Object.keys(expectedTitles).filter(route=>route!=='dashboard'
 try {
   await page.goto(baseUrl,{waitUntil:'domcontentloaded'});
   await page.waitForFunction(
-    ()=>document.querySelector('#homeReviewed')?.textContent.trim() && document.querySelector('#totalDataFooter')?.textContent.trim() && document.querySelector('#dictionarySearch'),
+    ()=>{
+      const total=document.querySelector('#totalDataFooter')?.textContent.trim()||'';
+      const count=document.querySelector('#resultCount')?.textContent.trim()||'';
+      const canonicalTotal=total.includes('1.573')||total.includes('1,573');
+      return canonicalTotal&&count.length>0&&Boolean(document.querySelector('#dictionarySearch'));
+    },
     null,
     {timeout:60000}
-  );
+  ).catch(async error=>{
+    const snapshot=await page.evaluate(()=>({
+      title:document.title,
+      appRelease:document.querySelector('meta[name="app-release"]')?.content||'',
+      totalWords:document.querySelector('#totalDataFooter')?.textContent||'',
+      resultCount:document.querySelector('#resultCount')?.textContent||'',
+      homeReviewed:document.querySelector('#homeReviewed')?.textContent||'',
+      pageContent:document.querySelector('#page-content')?.textContent?.slice(0,240)||''
+    }));
+    throw new Error(`Application data never reached the ready state: ${error.message} · DOM=${JSON.stringify(snapshot)} · pageErrors=${pageErrors.join(' | ')} · diagnostics=${browserDiagnostics.slice(-30).join(' | ')}`);
+  });
   // Wait until Robot Buddy has finished its asynchronous initialization, without requiring its panel to auto-open.
   // This prevents a late first-run onboarding panel from stealing focus midway through the navigation matrix.
   await page.waitForFunction(
@@ -53,13 +68,13 @@ try {
       totalWords:document.querySelector('#totalDataFooter')?.textContent||'',
       modules:[...document.querySelectorAll('[data-module-key]')].map(node=>({key:node.dataset.moduleKey,status:node.dataset.moduleStatus}))
     }));
-    throw new Error(`Robot Buddy did not initialize: ${error.message} · DOM=${JSON.stringify(snapshot)} · diagnostics=${browserDiagnostics.slice(-30).join(' | ')}`);
+    throw new Error(`Robot Buddy did not initialize: ${error.message} · DOM=${JSON.stringify(snapshot)} · pageErrors=${pageErrors.join(' | ')} · diagnostics=${browserDiagnostics.slice(-30).join(' | ')}`);
   });
   const robotInitialization=await page.evaluate(()=>({
     messageCount:document.querySelector('#robotChatLog')?.children.length||0,
     startupStatus:document.querySelector('#metricWordsStatus')?.textContent||''
   }));
-  assert.ok(robotInitialization.messageCount>0,'Robot Buddy must render its initial welcome message: '+JSON.stringify(robotInitialization)+' · '+browserDiagnostics.slice(-30).join(' | '));
+  assert.ok(robotInitialization.messageCount>0,'Robot Buddy must render its initial welcome message: '+JSON.stringify(robotInitialization)+' · pageErrors='+pageErrors.join(' | ')+' · '+browserDiagnostics.slice(-30).join(' | '));
 
   // A fresh profile may auto-open Robot Buddy onboarding; close it before the route matrix.
   // A separate route case below deliberately reopens the panel and tests its focus hand-off.
