@@ -71,14 +71,14 @@ try{
   assert.ok(dictionaryState.cards>0,'Mobile dictionary cards are rendered, not just the selected menu marker');
   assert.equal(dictionaryState.active,true,'Mobile navigation reflects the active Vocabulary page');
 
-  const topic=page.locator('#page-dictionary #topicShowcase .topic-disc').nth(1);
+  const topic=page.locator('#page-dictionary #dictionaryTopicRail .dictionary-filter-chip[data-topic]').nth(1);
   await topic.click();
-  await page.waitForFunction(()=>document.querySelector('#topicShowcase .topic-disc.active[aria-pressed="true"]'));
+  await page.waitForFunction(()=>document.querySelector('#dictionaryTopicRail .dictionary-filter-chip.selected[aria-pressed="true"]'));
   const topicState=await page.evaluate(()=>{
-    const active=document.querySelector('#topicShowcase .topic-disc.active');
-    const idle=document.querySelector('#topicShowcase .topic-disc:not(.active)');
-    const title=active?.querySelector('.topic-disc-title');
-    const count=active?.querySelector('.topic-disc-count');
+    const active=document.querySelector('#dictionaryTopicRail .dictionary-filter-chip.selected');
+    const idle=document.querySelector('#dictionaryTopicRail .dictionary-filter-chip:not(.selected)');
+    const title=active?.querySelector('span');
+    const count=active?.querySelector('small');
     return {
       activeBackground:active?getComputedStyle(active).backgroundColor:'',
       idleBackground:idle?getComputedStyle(idle).backgroundColor:'',
@@ -87,13 +87,13 @@ try{
       titleColor:title?getComputedStyle(title).color:'',
       titleWeight:title?Number(getComputedStyle(title).fontWeight):0,
       countColor:count?getComputedStyle(count).color:'',
-      countBackground:count?getComputedStyle(count).backgroundColor:''
+      countWeight:count?Number(getComputedStyle(count).fontWeight):0
     };
   });
-  assert.equal(topicState.activeBackground,topicState.idleBackground,'Selected topic must not get a blue filled background');
+  assert.equal(topicState.activeBackground,topicState.idleBackground,'Selected topic must not get a blue or filled background');
   assert.notEqual(topicState.activeBorder,topicState.idleBorder,'Selected topic remains identifiable by its border');
-  assert.equal(topicState.titleWeight,600,'Selected topic title must not become heavier than its normal text');
-  assert.ok(topicState.countBackground==='rgba(0, 0, 0, 0)'||topicState.countBackground==='transparent','Selected topic count remains visually neutral');
+  assert.ok(topicState.titleWeight<=500,'Selected topic title must keep normal text weight');
+  assert.ok(topicState.countWeight<=400,'Selected topic count must stay neutral');
   assert.ok(pageErrors.length===0,'Mobile navigation must not raise runtime exceptions: '+pageErrors.join(' | '));
 
   console.log(JSON.stringify({
