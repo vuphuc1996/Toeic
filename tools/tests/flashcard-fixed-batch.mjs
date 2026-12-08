@@ -40,7 +40,7 @@ assert.match(start[0], /selected\.length!==activeCount/);
 assert.match(start[0], /const reviewOnly=options===true\|\|options\?\.reviewOnly===true/);
 assert.match(start[0], /if\(selected.length<FLASH_SESSION_SIZE&&!reviewOnly\)/);
 assert.match(start[0], /size:activeCount,isTargetedReview:reviewOnly/);
-assert.match(start[0], /size:activeCount,words:selected\.slice\(0,activeCount\)/);
+assert.match(start[0], /size:activeCount,isTargetedReview:reviewOnly,words:selected\.slice\(0,activeCount\)/);
 assert.match(start[0], /supplementedCount/);
 
 const finish = app.match(/async function finishFlashLearning\([\s\S]*?\n}\nfunction renderFlashQuiz/);

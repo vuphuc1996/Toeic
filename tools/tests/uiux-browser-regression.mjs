@@ -1130,7 +1130,36 @@ try {
   assert.equal(searchFocusState.caretPosition, 9, 'caret is preserved at the end of the typed string');
 
   console.log(JSON.stringify({
-    status:'PASS',
+    status:'PASS',  // Robot Buddy: compact settings and mini-prompt drawer must be reachable and dismiss independently.
+  await page.locator('#quickHelpLauncher').click();
+  await page.waitForFunction(()=>document.querySelector('#quickHelpPanel')?.hidden===false);
+  const onboardingSkip=page.locator('#quickHelp [data-robot-choice="skip"]');
+  if(await onboardingSkip.isVisible())await onboardingSkip.click();
+  await page.waitForFunction(()=>!!document.querySelector('#robotPromptsToggle'));
+  const robotGear=page.locator('#robotGearButton');
+  await robotGear.click();
+  assert.equal(await page.locator('#robotSettingsPopover').isVisible(),true,'Robot settings popover opens');
+  assert.equal(await robotGear.getAttribute('aria-expanded'),'true','Robot gear exposes expanded state');
+  const muteToggle=page.locator('#robotMuteToggle');
+  const muteBefore=await muteToggle.getAttribute('aria-pressed');
+  await muteToggle.click();
+  assert.notEqual(await muteToggle.getAttribute('aria-pressed'),muteBefore,'Robot reminder toggle remains functional inside the popover');
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('#robotSettingsPopover').evaluate(el=>el.hidden),true,'Escape closes settings before the Buddy panel');
+  assert.equal(await page.locator('#quickHelpPanel').evaluate(el=>el.hidden),false,'Escape leaves Robot Buddy open after dismissing settings');
+  const promptToggle=page.locator('#robotPromptsToggle');
+  await promptToggle.click();
+  assert.equal(await page.locator('#robotPromptsDrawer').isVisible(),true,'Additional quick prompts open in a mini drawer');
+  assert.ok(await page.locator('#robotPromptsDrawer [data-robot-prompt]').count()>=6,'Mini drawer contains additional existing prompts');
+  await promptToggle.click();
+  assert.equal(await page.locator('#robotPromptsDrawer').evaluate(el=>el.hidden),true,'Mini drawer can be collapsed');
+  await page.locator('#quickHelpClose').click();
+  await page.waitForFunction(()=>document.querySelector('#quickHelpPanel')?.hidden===true);
+
+  // The level counter is present; with no saved evidence it remains in the honest empty state.
+  assert.equal(await page.locator('#learningLevelScore').count(),1,'Progress exposes a separate numeric level counter');
+
+
     routes:routes.length,
     modalFocus:'PASS',
     modalEditorTransition:'PASS',

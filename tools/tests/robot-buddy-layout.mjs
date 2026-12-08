@@ -72,3 +72,24 @@ const resultDispatch = app.slice(app.indexOf('function showAssessmentResultModal
 assert.match(resultDispatch, /if\(showAssessmentResultInLearningFocus\(\{eyebrow,title,bodyMarkup\}\)\)return/);
 assert.match(resultDispatch, /dataset\.modalType='assessment-result'/, 'Modal fallback must remain available outside active Learning Focus.');
 console.log('PASS: Robot Buddy page actions navigate; progress analysis renders one dashboard with routes; assessment results reuse Learning Focus without a duplicate modal.');
+
+
+// The settings and quick-prompt placeholders introduced in the shell must be fully functional.
+assert.match(css, /\.robot-gear-button/);
+assert.match(css, /\.robot-settings-popover\[hidden\]/);
+assert.match(css, /\.robot-prompts-drawer\[hidden\]/);
+assert.match(app, /function toggleRobotSettings\(\)/);
+assert.match(app, /function toggleRobotPrompts\(\)/);
+assert.match(app, /function closeRobotPrompts\(\)/);
+assert.ok(index.includes('id="robotGearButton"') && index.includes('id="robotPromptsDrawer"'));
+console.log('PASS: Robot Buddy settings popover and additional prompt drawer have explicit styles and delegated controls.');
+
+// Scroll reveals are subtle and the level meter counts to the existing computed index.
+assert.match(app, /function initializeScrollReveal\(\)/);
+assert.match(app, /new IntersectionObserver/);
+assert.match(app, /function animateLearningLevelMeter\(\)/);
+assert.match(app, /levelBar\.dataset\.target=String\(index\)/);
+assert.ok(index.includes('id="learningLevelScore"'));
+assert.match(css, /\.scroll-reveal-pending/);
+assert.match(css, /#learningLevelProgress\{transition:width \.92s/);
+console.log('PASS: progress counter and scroll reveals are viewport-triggered and motion-aware.');

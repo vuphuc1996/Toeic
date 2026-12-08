@@ -122,6 +122,11 @@ assert.ok(index.includes('id="robotChatLog"') && index.includes('id="robotQuickP
 assert.ok(index.includes('id="robotInsightsToggle"'));
 assert.match(index, /chỉ đọc tiến độ cục bộ khi bật phân tích/);
 assert.ok(index.includes('class="robot-header-main"') && index.includes('class="robot-header-controls"'), 'Robot header must keep the title/close row separate from the two preference controls.');
+assert.ok(index.includes('id="robotGearButton"') && index.includes('id="robotSettingsPopover"'), 'Robot settings must remain reachable through the compact gear popover.');
+assert.ok(index.includes('id="robotPromptsDrawer"'), 'Additional learning prompts must have a dedicated mini drawer.');
+assert.ok(app.includes('function toggleRobotSettings()') && app.includes('function toggleRobotPrompts()'), 'Robot settings and prompt menus must have working toggles.');
+assert.ok(app.includes('function scheduleRobotSleep(') && app.includes('function wakeRobotBuddy('), 'The launcher must support idle sleep and wake states.');
+assert.ok(app.includes('function reactToRapidClicks(') && app.includes("setRobotLauncherEmotion('confused')"), 'Rapid navigation bursts may trigger a short, non-judgmental confused reaction.');
 assert.match(index, /Lời nhắc: Bật/);
 assert.match(css, /\.robot-quick-prompts\{[^}]*max-height:118px/);
 assert.match(css, /\.robot-prompt-chip\{[^}]*font:700 10px/);

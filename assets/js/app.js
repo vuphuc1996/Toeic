@@ -372,6 +372,16 @@ let robotTypingTimer = null;
 let robotSpeakingTimer = null;
 let robotStreamState = null;
 let robotBuddyMuted = false;
+let robotSleepTimer = null;
+let robotConfusionTimer = null;
+let robotRapidClickTimes = [];
+let robotStudyStartedAt = 0;
+let robotLastStudyActivityAt = 0;
+let robotTiredReactionAt = 0;
+let learningLevelAnimationFrame = 0;
+let scrollRevealObserver = null;
+let scrollRevealMutationObserver = null;
+let scrollRevealInitialized = false;
 const ROBOT_BUDDY_SETTINGS_KEY = 'toeic:robot-buddy-settings:v1';
 
 function openDB() {
@@ -983,6 +993,7 @@ function navigate(page, options = {}){
   if(page==='progress'){renderToeicPartInsights();renderLearningObjectiveProgress();renderRecallQueue();}
   const quickHelpRoot=$('#quickHelp');if(quickHelpRoot)quickHelpRoot.hidden=page==='mock'&&state.mockExam?.status==='active';
   if(page==='settings') renderReminderStatus();
+  if(pageChanged)observeActivePageScrollReveal(page);
   if(pageChanged){
     resetMainNavigationScroll(page);
     const skipFocus=Boolean(options?.skipFocus||document.activeElement===$('#globalSearch')||document.activeElement?.id==='globalSearch');
@@ -1750,6 +1761,34 @@ function renderDashboardPrimaryAction(dueCount=state.dashboardDueCount||0) {
   }
 }
 function updatePracticeStats() {
+function animateLearningLevelMeter(){
+  const panel=$('.level-meter-panel'),bar=$('#learningLevelProgress'),score=$('#learningLevelScore');
+  if(!panel||!bar||panel.dataset.levelMeterVisible!=='true')return;
+  const target=Math.max(0,Math.min(100,Number(bar.dataset.target)||0));
+  const current=Math.max(0,Math.min(100,Number(bar.dataset.current)||0));
+  if(learningLevelAnimationFrame)cancelAnimationFrame(learningLevelAnimationFrame);
+  const reduced=window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches===true;
+  if(reduced||Math.abs(target-current)<1){
+    bar.style.width=`${target}%`;bar.dataset.current=String(target);
+    if(score)score.textContent=`${target}/100`;
+    return;
+  }
+  const startedAt=performance.now(),duration=920,delta=target-current;
+  const step=now=>{
+    const progress=Math.min(1,(now-startedAt)/duration),eased=1-Math.pow(1-progress,3);
+    const value=Math.round(current+delta*eased);
+    bar.style.width=`${value}%`;bar.dataset.current=String(value);
+    if(score)score.textContent=`${value}/100`;
+    if(progress<1)learningLevelAnimationFrame=requestAnimationFrame(step);
+    else{
+      bar.style.width=`${target}%`;bar.dataset.current=String(target);
+      if(score)score.textContent=`${target}/100`;
+      learningLevelAnimationFrame=0;
+    }
+  };
+  learningLevelAnimationFrame=requestAnimationFrame(step);
+}
+
   const validIds=new Set(state.words.map(w=>w.id));
   const entries=Object.entries(state.progress).filter(([id])=>validIds.has(id)).map(([,p])=>p);
   const reviewed=entries.reduce((sum,p)=>sum+(p.reviewCount||0),0);
@@ -1764,8 +1803,19 @@ function updatePracticeStats() {
   $('#practiceAccuracy').textContent=`${reviewed?Math.round(correct/reviewed*100):0}%`;
   $('#practiceDue').textContent=due.toLocaleString('vi-VN');
   $('#practiceMastered').textContent=mastered.toLocaleString('vi-VN');
-  const levelLabel=$('#learningLevelLabel'),levelDetail=$('#learningLevelDetail'),levelBar=$('#learningLevelProgress');
-  if(levelLabel&&levelDetail&&levelBar){const coverage=state.words.length?mastered/state.words.length:0;const accuracyRate=reviewed?correct/reviewed:0;const index=Math.min(100,Math.round(coverage*75+accuracyRate*25));const band=index>=72?'B2':index>=48?'B1':index>=24?'A2':'A1';levelLabel.textContent=reviewed?`Mức tham chiếu ${band}`:'Chưa đủ dữ liệu';levelDetail.textContent=reviewed?`${mastered} từ đã ghi nhớ · độ chính xác ${Math.round(accuracyRate*100)}% · chỉ số ${index}/100`:'Hãy trả lời ít nhất một số câu hỏi để bắt đầu đo tiến độ.';levelBar.style.width=`${index}%`;}
+  const levelLabel=$('#learningLevelLabel'),levelDetail=$('#learningLevelDetail'),levelBar=$('#learningLevelProgress'),levelScore=$('#learningLevelScore');
+  if(levelLabel&&levelDetail&&levelBar){
+    const coverage=state.words.length?mastered/state.words.length:0;
+    const accuracyRate=reviewed?correct/reviewed:0;
+    const index=Math.min(100,Math.round(coverage*75+accuracyRate*25));
+    const band=index>=72?'B2':index>=48?'B1':index>=24?'A2':'A1';
+    levelLabel.textContent=reviewed?`Mức tham chiếu ${band}`:'Chưa đủ dữ liệu';
+    levelDetail.textContent=reviewed?`${mastered} từ đã ghi nhớ · độ chính xác ${Math.round(accuracyRate*100)}%`:'Hãy trả lời ít nhất một số câu hỏi để bắt đầu đo tiến độ.';
+    levelBar.dataset.target=String(index);
+    if(levelScore){levelScore.hidden=!reviewed;if(!reviewed)levelScore.textContent='0/100';}
+    if(levelLabel.closest('.level-meter-panel')?.dataset.levelMeterVisible==='true')animateLearningLevelMeter();
+    else{levelBar.style.width='0%';if(levelBar.dataset.current===undefined)levelBar.dataset.current='0';if(levelScore&&reviewed)levelScore.textContent='0/100';}
+  }
   const weak=state.words.filter(w=>{const p=getWordProgress(w.id);return p.reviewCount && (p.wrongCount>0 || (p.dueAt&&p.dueAt<=Date.now()));})
     .sort((a,b)=>{const pa=getWordProgress(a.id),pb=getWordProgress(b.id);const sa=(pb.wrongCount*3)-(pa.wrongCount*3)+(pa.dueAt||0)-(pb.dueAt||0);return sa;}).slice(0,6);
   $('#weakWordList').innerHTML=weak.length?weak.map(w=>{const p=getWordProgress(w.id);return `<button class="weak-word-item" data-weak-word="${escapeHtml(w.id)}"><span><strong>${escapeHtml(displayWord(w.word))}</strong><small>${escapeHtml(getPrimarySense(w).meaning_vi||'')}</small></span><em>${p.wrongCount} lỗi</em></button>`;}).join(''):'<p class="muted">Bạn chưa có từ sai. Hãy bắt đầu luyện tập để tạo dữ liệu ưu tiên.</p>';
@@ -2806,25 +2856,98 @@ function bindResponsiveHeaderLayout(){
   window.addEventListener('resize',apply,{passive:true});
 }
 function bindEvents(){
+const SCROLL_REVEAL_SELECTOR='.page > .panel,.page > .toeic-progress-panel,.page > .dictionary-workspace,.page .metric-card,.page .topic-disc,.page .toeic-part-card';
+function observeScrollReveal(root){
+  if(!root||!scrollRevealObserver)return;
+  const nodes=[];
+  if(root.matches?.(SCROLL_REVEAL_SELECTOR))nodes.push(root);
+  root.querySelectorAll?.(SCROLL_REVEAL_SELECTOR).forEach(node=>nodes.push(node));
+  nodes.forEach(node=>{
+    if(node.dataset.scrollRevealBound==='true')return;
+    node.dataset.scrollRevealBound='true';
+    node.classList.add('scroll-reveal-pending');
+    scrollRevealObserver.observe(node);
+  });
+}
+function observeActivePageScrollReveal(page){
+  const root=$(`#page-${page}`);
+  if(root)observeScrollReveal(root);
+}
+function initializeScrollReveal(){
+  if(scrollRevealInitialized)return;
+  scrollRevealInitialized=true;
+  const pageContent=$('#page-content');
+  if(!pageContent)return;
+  const reduced=window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches===true;
+  if(reduced||typeof IntersectionObserver==='undefined'){
+    pageContent.querySelectorAll('.level-meter-panel').forEach(panel=>{panel.dataset.levelMeterVisible='true';});
+    animateLearningLevelMeter();
+    return;
+  }
+  scrollRevealObserver=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(!entry.isIntersecting)return;
+      const node=entry.target;
+      node.classList.remove('scroll-reveal-pending');
+      node.classList.add('scroll-revealed');
+      scrollRevealObserver.unobserve(node);
+      if(node.matches('.level-meter-panel')){
+        node.dataset.levelMeterVisible='true';
+        animateLearningLevelMeter();
+      }
+    });
+  },{threshold:0.08,rootMargin:'0px 0px -36px 0px'});
+  observeScrollReveal(pageContent);
+  if(typeof MutationObserver!=='undefined'){
+    scrollRevealMutationObserver=new MutationObserver(records=>{
+      const changedPages=new Set();
+      records.forEach(record=>{
+        if(!record.addedNodes?.length)return;
+        const page=record.target.closest?.('.page');
+        if(page)changedPages.add(page);
+      });
+      changedPages.forEach(page=>observeScrollReveal(page));
+    });
+    scrollRevealMutationObserver.observe(pageContent,{childList:true,subtree:true});
+  }
+}
+
   bindPracticeEvents();
   bindResponsiveHeaderLayout();
+  initializeScrollReveal();
   const dictionaryCompactLayout=window.matchMedia('(max-width:900px)');
   dictionaryCompactLayout.addEventListener?.('change',()=>{if(state.activePage==='dictionary')renderDictionary();});
   $('#quickHelpLauncher')?.addEventListener('click',toggleQuickHelp);
   $('#quickHelpClose')?.addEventListener('click',()=>setQuickHelpOpen(false));
+  $('#robotGearButton')?.addEventListener('click',event=>{event.stopPropagation();toggleRobotSettings();});
   $('#robotChatForm')?.addEventListener('submit',handleRobotInput);
   $('#robotMuteToggle')?.addEventListener('click',toggleRobotMute);
   $('#robotInsightsToggle')?.addEventListener('click',toggleRobotInsights);
   $('#robotIdleNeedHelp')?.addEventListener('click',()=>{hideRobotIdleNudge();setQuickHelpOpen(true);});
   $('#robotIdleDismiss')?.addEventListener('click',()=>{hideRobotIdleNudge();robotIdleSnoozeUntil=Date.now()+600000;scheduleRobotIdle(600000);});
   $('#quickHelp')?.addEventListener('click',event=>{
+    const more=event.target.closest('[data-robot-prompts-toggle]');
+    if(more){toggleRobotPrompts();return;}
     const choice=event.target.closest('[data-robot-choice]');
     if(choice){handleRobotChoice(choice.dataset.robotChoice);return;}
     const prompt=event.target.closest('[data-robot-prompt]');
-    if(prompt){sendRobotMessage(prompt.dataset.robotPrompt);return;}
+    if(prompt){closeRobotPrompts();sendRobotMessage(prompt.dataset.robotPrompt);return;}
     const command=event.target.closest('[data-robot-command],[data-robot-page]');
-    if(command){handleRobotCommand(command.dataset.robotCommand||'',command.dataset.robotPage||'');return;}
+    if(command){closeRobotPrompts();handleRobotCommand(command.dataset.robotCommand||'',command.dataset.robotPage||'');return;}
   });
+  document.addEventListener('pointerdown',event=>{
+    const target=event.target;
+    const settings=$('#robotSettingsPopover'),gear=$('#robotGearButton');
+    if(settings&&!settings.hidden&&!settings.contains(target)&&!gear?.contains(target))closeRobotSettings();
+    const drawer=$('#robotPromptsDrawer'),prompts=$('#robotQuickPrompts');
+    if(drawer&&!drawer.hidden&&!drawer.contains(target)&&!prompts?.contains(target))closeRobotPrompts();
+  });
+  document.addEventListener('keydown',event=>{
+    if(event.key!=='Escape')return;
+    const settings=$('#robotSettingsPopover'),drawer=$('#robotPromptsDrawer');
+    if(settings&&!settings.hidden){closeRobotSettings();event.preventDefault();event.stopImmediatePropagation();return;}
+    if(drawer&&!drawer.hidden){closeRobotPrompts();event.preventDefault();event.stopImmediatePropagation();}
+  },true);
 
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)renderRecallQueue();});
   window.addEventListener('focus',renderRecallQueue);
@@ -4419,10 +4542,93 @@ function robotHeadMarkup(extraClass=''){
   </svg>`;
 }
 function setRobotEmotion(emotion='happy'){
-  const allowed=['happy','thinking','celebrate','caring','sleepy','greeting','surprised','motivation','concerned','playful','listening','speaking','analyzing'];
+  const allowed=['happy','thinking','celebrate','caring','sleepy','greeting','surprised','motivation','concerned','playful','listening','speaking','analyzing','look-left','look-right','confused','tired'];
   const selected=allowed.includes(emotion)?emotion:'happy';
   $$('#quickHelp .robot-head-svg').forEach(node=>{node.dataset.emotion=selected;});
   const launcher=$('#quickHelpLauncher');if(launcher)launcher.dataset.emotion=selected;
+}
+function setRobotLauncherEmotion(emotion='happy'){
+  const allowed=['happy','sleepy','greeting','look-left','look-right','confused','tired','motivation','caring'];
+  const launcher=$('#quickHelpLauncher');
+  if(launcher)launcher.dataset.emotion=allowed.includes(emotion)?emotion:'happy';
+}
+function closeRobotSettings(){
+  const popover=$('#robotSettingsPopover'),button=$('#robotGearButton');
+  if(popover)popover.hidden=true;
+  if(button)button.setAttribute('aria-expanded','false');
+}
+function toggleRobotSettings(){
+  const popover=$('#robotSettingsPopover'),button=$('#robotGearButton');
+  if(!popover||!button)return;
+  const open=popover.hidden;
+  popover.hidden=!open;
+  button.setAttribute('aria-expanded',String(open));
+  if(open)closeRobotPrompts();
+}
+function closeRobotPrompts(){
+  const drawer=$('#robotPromptsDrawer'),button=$('#robotPromptsToggle');
+  if(drawer)drawer.hidden=true;
+  if(button)button.setAttribute('aria-expanded','false');
+}
+function toggleRobotPrompts(){
+  const drawer=$('#robotPromptsDrawer'),button=$('#robotPromptsToggle');
+  if(!drawer||!button)return;
+  const open=drawer.hidden;
+  drawer.hidden=!open;
+  button.setAttribute('aria-expanded',String(open));
+  if(open)closeRobotSettings();
+}
+function scheduleRobotSleep(delay=300000){
+  if(robotSleepTimer)clearTimeout(robotSleepTimer);
+  if(!robotBuddyEngine)return;
+  robotSleepTimer=setTimeout(()=>{
+    const panel=$('#quickHelpPanel');
+    if(document.hidden||!document.hasFocus()||(panel&&!panel.hidden)){
+      scheduleRobotSleep(120000);
+      return;
+    }
+    setRobotLauncherEmotion('sleepy');
+  },Math.max(60000,delay));
+}
+function wakeRobotBuddy(){
+  const launcher=$('#quickHelpLauncher');
+  if(launcher?.dataset.emotion==='sleepy'){
+    setRobotLauncherEmotion('greeting');
+    window.setTimeout(()=>{
+      if(launcher.dataset.emotion==='greeting')setRobotLauncherEmotion('happy');
+    },850);
+  }
+  scheduleRobotSleep(300000);
+}
+function reactToRapidClicks(event){
+  if(event?.type!=='pointerdown')return;
+  const control=event.target?.closest?.('button,a,[role="button"]');
+  if(!control||control.closest('#quickHelp'))return;
+  const now=Date.now();
+  robotRapidClickTimes=robotRapidClickTimes.filter(time=>now-time<1800);
+  robotRapidClickTimes.push(now);
+  if(robotRapidClickTimes.length<7)return;
+  robotRapidClickTimes=[];
+  setRobotLauncherEmotion('confused');
+  if(robotConfusionTimer)clearTimeout(robotConfusionTimer);
+  robotConfusionTimer=setTimeout(()=>{
+    const launcher=$('#quickHelpLauncher');
+    if(launcher?.dataset.emotion==='confused')setRobotLauncherEmotion('happy');
+  },1500);
+}
+function trackRobotStudyFatigue(){
+  const learningPages=new Set(['dictionary','flashcards','practice','grammar','reading','listening','foundation']);
+  if(!learningPages.has(state.activePage))return;
+  const now=Date.now();
+  if(now-robotLastStudyActivityAt>180000)robotStudyStartedAt=now;
+  robotLastStudyActivityAt=now;
+  if(!robotStudyStartedAt||now-robotStudyStartedAt<25*60*1000||now-robotTiredReactionAt<15*60*1000)return;
+  robotTiredReactionAt=now;
+  setRobotLauncherEmotion('tired');
+  window.setTimeout(()=>{
+    const launcher=$('#quickHelpLauncher');
+    if(launcher?.dataset.emotion==='tired')setRobotLauncherEmotion('happy');
+  },1800);
 }
 function robotReadSettings(){
   try{
@@ -4557,11 +4763,42 @@ function appendRobotChoiceButtons(choices){
   log.append(row);log.scrollTop=log.scrollHeight;
 }
 function renderRobotQuickPrompts(){
-  const root=$('#robotQuickPrompts');if(!root||!robotBuddyEngine)return;
-  root.innerHTML='';
-  robotBuddyEngine.quickPrompts.slice(0,12).forEach(prompt=>{
-    const button=document.createElement('button');button.type='button';button.className='robot-prompt-chip';button.textContent=prompt.label;button.dataset.robotPrompt=prompt.text;root.append(button);
+  const root=$('#robotQuickPrompts'),drawer=$('#robotPromptsDrawer');
+  if(!root||!drawer||!robotBuddyEngine)return;
+  root.innerHTML='';drawer.innerHTML='';
+  const prompts=Array.isArray(robotBuddyEngine.quickPrompts)?robotBuddyEngine.quickPrompts:[];
+  const preferred=[
+    {label:'Từ vựng',text:'Tôi muốn tìm từ vựng'},
+    {label:'Flashcard',text:'Tôi muốn học Flashcard'},
+    {label:'Nghe hiểu',text:'Tôi muốn luyện Listening'},
+    {label:'Tiến độ',text:'Phân tích tiến độ học của tôi'}
+  ];
+  const primary=preferred.map(item=>prompts.find(prompt=>prompt.text===item.text)||item);
+  const primaryTexts=new Set(primary.map(item=>item.text));
+  primary.forEach(prompt=>{
+    const button=document.createElement('button');
+    button.type='button';button.className='robot-prompt-chip robot-prompt-chip-primary';
+    button.textContent=prompt.label;button.dataset.robotPrompt=prompt.text;
+    root.append(button);
   });
+  const more=prompts.filter(prompt=>!primaryTexts.has(prompt.text));
+  if(more.length){
+    const toggle=document.createElement('button');
+    toggle.type='button';toggle.className='robot-prompts-toggle';
+    toggle.id='robotPromptsToggle';toggle.dataset.robotPromptsToggle='true';
+    toggle.setAttribute('aria-controls','robotPromptsDrawer');toggle.setAttribute('aria-expanded','false');
+    toggle.textContent='Thêm menu +';root.append(toggle);
+    const heading=document.createElement('strong');
+    heading.className='robot-prompts-drawer-heading';heading.textContent='Khám phá thêm';
+    drawer.append(heading);
+    more.forEach(prompt=>{
+      const button=document.createElement('button');
+      button.type='button';button.className='robot-prompt-chip robot-prompt-chip-secondary';
+      button.textContent=prompt.label;button.dataset.robotPrompt=prompt.text;
+      drawer.append(button);
+    });
+  }
+  drawer.hidden=true;
 }
 function setRobotTyping(show){
   const node=$('#robotTyping');if(node)node.hidden=!show;
@@ -4744,11 +4981,12 @@ function robotShowWelcome(){
 function setQuickHelpOpen(open){
   const panel=$('#quickHelpPanel'),launcher=$('#quickHelpLauncher');if(!panel||!launcher)return;
   const returnFocusToLauncher=!open&&panel.contains(document.activeElement);
+  closeRobotSettings();closeRobotPrompts();
   panel.hidden=!open;launcher.setAttribute('aria-expanded',String(Boolean(open)));launcher.classList.toggle('is-open',Boolean(open));
   launcher.title=open?'Ẩn Robot Buddy':'Mở Robot Buddy';
   if(open){hideRobotIdleNudge();robotShowWelcome();launcher.classList.remove('has-update');setRobotEmotion('greeting');$('#robotChatInput')?.focus({preventScroll:true});}
   else{
-    scheduleRobotIdle(90000);
+    scheduleRobotIdle(90000);scheduleRobotSleep(300000);
     if(returnFocusToLauncher)launcher.focus?.({preventScroll:true});
   }
 }
@@ -4794,22 +5032,30 @@ function showRobotIdleNudge(){
     }else{message.textContent=robotBuddyEngine.pick(category);}
   }
   root.hidden=false;setRobotEmotion(robotIdleStage===1?'motivation':'caring');
+  const glance=robotIdleStage===1?'look-right':'look-left';
+  setRobotLauncherEmotion(glance);
+  window.setTimeout(()=>{const launcher=$('#quickHelpLauncher');if(launcher?.dataset.emotion===glance)setRobotLauncherEmotion(robotIdleStage===1?'motivation':'caring');},700);
   robotIdleNoticeTimes.push(Date.now());robotIdleStage=Math.min(2,robotIdleStage+1);
   if(robotNudgeTimer)clearTimeout(robotNudgeTimer);
   robotNudgeTimer=setTimeout(()=>{hideRobotIdleNudge();scheduleRobotIdle(robotIdleStage===1?300000:600000);},14000);
 }
 function robotActivity(event){
   if(event?.target?.closest?.('#quickHelp'))return;
+  reactToRapidClicks(event);trackRobotStudyFatigue();wakeRobotBuddy();
   hideRobotIdleNudge();
   scheduleRobotIdle(90000);
 }
 function initializeRobotIdleWatchers(){
   const onActivity=event=>robotActivity(event);
   ['pointerdown','keydown','touchstart','wheel','scroll'].forEach(type=>document.addEventListener(type,onActivity,{passive:true,capture:true}));
-  document.addEventListener('visibilitychange',()=>{hideRobotIdleNudge();if(!document.hidden)scheduleRobotIdle(90000);else if(robotIdleTimer)clearTimeout(robotIdleTimer);});
-  window.addEventListener('focus',()=>scheduleRobotIdle(90000));
-  window.addEventListener('blur',()=>{if(robotIdleTimer)clearTimeout(robotIdleTimer);hideRobotIdleNudge();});
-  scheduleRobotIdle(90000);
+  document.addEventListener('visibilitychange',()=>{
+    hideRobotIdleNudge();
+    if(!document.hidden){scheduleRobotIdle(90000);scheduleRobotSleep(300000);}
+    else{if(robotIdleTimer)clearTimeout(robotIdleTimer);if(robotSleepTimer)clearTimeout(robotSleepTimer);}
+  });
+  window.addEventListener('focus',()=>{scheduleRobotIdle(90000);wakeRobotBuddy();});
+  window.addEventListener('blur',()=>{if(robotIdleTimer)clearTimeout(robotIdleTimer);if(robotSleepTimer)clearTimeout(robotSleepTimer);hideRobotIdleNudge();});
+  scheduleRobotIdle(90000);scheduleRobotSleep(300000);
 }
 function handleRobotChoice(choice){
   if(choice!=='start'&&choice!=='skip')return;
