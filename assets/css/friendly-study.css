@@ -2737,3 +2737,28 @@ body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected .letter-co
 }
 .topbar-actions[data-device-greeting-mode="full"] .device-greeting{display:flex!important}
 .topbar-actions[data-device-greeting-mode="full"] .device-greeting-copy{display:grid!important}
+
+
+/* Compact portrait greeting: defeat the older tablet rule that reserved a text-width column. */
+body .topbar .topbar-actions[data-responsive-header-layout="tablet"][data-device-greeting-mode="icon"] {
+  grid-template-columns:minmax(0,1fr) 34px 38px!important;
+}
+body .topbar .topbar-actions[data-device-greeting-mode="icon"] .device-greeting {
+  display:grid!important;
+  grid-column:3!important;
+  justify-self:end;
+  flex:0 0 38px!important;
+  width:38px!important;
+  min-width:38px!important;
+  max-width:38px!important;
+  height:38px;
+  min-height:38px;
+  padding:0!important;
+  overflow:hidden;
+}
+body .topbar .topbar-actions[data-device-greeting-mode="icon"] .device-greeting-copy {
+  display:none!important;
+}
+body .topbar .topbar-actions[data-device-greeting-mode="icon"] .device-greeting-icon {
+  display:grid!important;
+}
