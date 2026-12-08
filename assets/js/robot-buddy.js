@@ -278,6 +278,7 @@ export const ROBOT_BEHAVIOR_POLICY = Object.freeze({
   nudgeDurationMs: 9 * 1000,
   maxNudgesPerHour: 2,
   rapidTapWindowMs: 2200,
+  rapidTapCooldownMs: 12 * 1000,
   rapidTapRepeatedTargetCount: 5,
   rapidTapBurstCount: 8,
   wrongAnswerConcernedCount: 2,
