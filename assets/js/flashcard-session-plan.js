@@ -1,7 +1,5 @@
-export function buildFlashSessionPlan(topicWords, allWords, sessionSize = 10) {
-  if (!Number.isInteger(sessionSize) || sessionSize < 1) {
-    throw new RangeError('Flashcard session size must be a positive integer.');
-  }
+export function buildFlashSessionPlan(topicWords, allWords) {
+  const sessionSize = 10;
   const uniqueById = words => {
     const seen = new Set();
     return (Array.isArray(words) ? words : []).filter(word => {
@@ -24,7 +22,6 @@ export function buildFlashSessionPlan(topicWords, allWords, sessionSize = 10) {
     supplementalPoolSize,
     supplementalCount,
     availableSessionCount,
-    sessionSize,
     canStart: availableSessionCount === sessionSize
   };
 }

@@ -382,7 +382,7 @@
 
 # TOEIC Dictionary — Master Status
 
-**Phiên bản mã nguồn đang kiểm kê:** v2.96.5
+**Phiên bản mã nguồn tại snapshot 2026-12-07:** v2.96.5
 
 ## Previous release detail — v2.95.89
 

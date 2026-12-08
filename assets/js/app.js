@@ -584,7 +584,7 @@ function openFlashTopicPreview(topicId = 'ALL') {
     lead: cat.description || 'Ôn tập 10 từ mỗi phiên theo lịch ưu tiên từ đến hạn, từ yếu và từ mới.',
     stats: [
       {label:'Từ trong chủ đề',value:`${candidates.length.toLocaleString('vi-VN')} từ`},
-      {label:'Số từ mỗi lượt',value:plan.canStart?`${plan.sessionSize} từ`:`${plan.availableSessionCount}/${plan.sessionSize} từ`},
+      {label:'Số từ mỗi lượt',value:plan.canStart?`${FLASH_SESSION_SIZE} từ`:`${plan.availableSessionCount}/${FLASH_SESSION_SIZE} từ`},
       {label:'Nguồn từ trong phiên',value:sourceSummary},
       {label:'Đã nhớ / Đến hạn',value:`${knownCount} nhớ · ${dueCount} đến hạn`}
     ],

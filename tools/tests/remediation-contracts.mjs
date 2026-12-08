@@ -56,20 +56,20 @@ assert.equal(assertValidSentenceCompletionBank(part5Bank, canonicalWords).length
 // Fixed-10 preview is a pure calculation and explains short-topic top-ups.
 const topicSix = Array.from({ length: 6 }, (_, index) => ({ id: 'topic-' + index }));
 const libraryTwelve = [...topicSix, ...Array.from({ length: 6 }, (_, index) => ({ id: 'other-' + index }))];
-const sixWordPlan = buildFlashSessionPlan(topicSix, libraryTwelve, 10);
+const sixWordPlan = buildFlashSessionPlan(topicSix, libraryTwelve);
 assert.deepEqual({ topicCount: sixWordPlan.topicCount, selectedTopicCount: sixWordPlan.selectedTopicCount, supplementalCount: sixWordPlan.supplementalCount, available: sixWordPlan.availableSessionCount, canStart: sixWordPlan.canStart }, { topicCount: 6, selectedTopicCount: 6, supplementalCount: 4, available: 10, canStart: true });
-const insufficientPlan = buildFlashSessionPlan(topicSix.slice(0, 3), topicSix.slice(0, 3), 10);
+const insufficientPlan = buildFlashSessionPlan(topicSix.slice(0, 3), topicSix.slice(0, 3));
 assert.equal(insufficientPlan.canStart, false);
 assert.equal(insufficientPlan.availableSessionCount, 3);
-const tenWordPlan = buildFlashSessionPlan(libraryTwelve.slice(0, 10), libraryTwelve.slice(0, 10), 10);
+const tenWordPlan = buildFlashSessionPlan(libraryTwelve.slice(0, 10), libraryTwelve.slice(0, 10));
 assert.equal(tenWordPlan.supplementalCount, 0);
 assert.equal(tenWordPlan.canStart, true);
 const thirteenWords = Array.from({ length: 13 }, (_, index) => ({ id: 'w-' + index }));
-const largeTopicPlan = buildFlashSessionPlan(thirteenWords, thirteenWords, 10);
+const largeTopicPlan = buildFlashSessionPlan(thirteenWords, thirteenWords);
 assert.equal(largeTopicPlan.selectedTopicCount, 10);
 assert.equal(largeTopicPlan.supplementalCount, 0);
 assert.equal(largeTopicPlan.canStart, true);
-assert.throws(() => buildFlashSessionPlan([], [], 0), RangeError);
+assert.equal(buildFlashSessionPlan([], []).canStart, false);
 
 // Part 5 rejects empty and malformed banks before application state can be assigned.
 const validQuestion = {
