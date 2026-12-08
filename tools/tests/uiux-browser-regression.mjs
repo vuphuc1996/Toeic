@@ -153,6 +153,16 @@ try {
   assert.ok(desktopLayout.left<desktopLayout.right,'word list must be the left column');
   assert.equal(await page.locator('#dictionarySearch').isVisible(),true,'search must stay above results');
   for(const id of ['cefrFilter','posFilter','dictionarySourceFilter','resetFilters'])assert.equal(await page.locator('#'+id).isVisible(),true,id+' must remain visible');
+  assert.equal(await page.locator('#cefrFilter option[value="C1"]').count(),1,'Vocabulary CEFR filter exposes C1');
+  await page.locator('#dictionarySearch').fill('bill');
+  await page.locator('#cefrFilter').selectOption('A1');
+  await page.waitForFunction(()=>!!document.querySelector('#wordTableBody tr[data-word-row="bill-v"]'),{timeout:10000});
+  assert.ok(await page.locator('#wordTableBody tr[data-word-row="bill-v"]').count()>0,'A1 filter retains a word whose A1 classification belongs to a sense while the word record is A2');
+  await page.locator('#dictionarySearch').fill('negligence');
+  await page.locator('#cefrFilter').selectOption('C1');
+  await page.waitForFunction(()=>document.querySelectorAll('#wordTableBody tr[data-word-row]').length>0,{timeout:10000});
+  assert.ok(await page.locator('#wordTableBody tr[data-word-row]').count()>0,'C1 filter returns the C1 vocabulary record');
+  await page.locator('#resetFilters').click();
 
   // Short-height laptop viewports must honor the available vertical space.
   for (const height of [768,700]) {
@@ -432,8 +442,20 @@ try {
   assert.equal(await page.locator('#dictionaryAlphabetRail [data-letter="A"]').getAttribute('aria-pressed'),'true','mobile alphabet rail updates active letter');
   const largeCount=page.locator('#dictionaryAlphabetRail [data-letter="A"] small');
   await largeCount.evaluate(el=>{el.textContent='10.000';});
-  assert.equal(await largeCount.evaluate(el=>getComputedStyle(el).whiteSpace),'nowrap','five-digit alphabet counts stay on a single line on mobile/tablet');
-  assert.ok(await largeCount.evaluate(el=>el.scrollWidth<=el.clientWidth+1),'10.000 fits inside its mobile/tablet alphabet cell');
+  const largeCountLayout=await largeCount.evaluate(el=>{
+    const cell=el.closest('button')||el.parentElement;
+    const range=document.createRange();
+    range.selectNodeContents(el);
+    const textRect=range.getBoundingClientRect();
+    const cellRect=cell.getBoundingClientRect();
+    return {whiteSpace:getComputedStyle(el).whiteSpace,cellWidth:cell.clientWidth,cellScrollWidth:cell.scrollWidth,
+      textWidth:textRect.width,textLeft:textRect.left,textRight:textRect.right,cellLeft:cellRect.left,cellRight:cellRect.right};
+  });
+  assert.equal(largeCountLayout.whiteSpace,'nowrap','five-digit alphabet counts stay on a single line on mobile/tablet');
+  assert.ok(largeCountLayout.textWidth>0&&largeCountLayout.textLeft>=largeCountLayout.cellLeft-1&&largeCountLayout.textRight<=largeCountLayout.cellRight+1,
+    '10.000 text bounds stay inside the actual alphabet button: '+JSON.stringify(largeCountLayout));
+  assert.ok(largeCountLayout.cellScrollWidth<=largeCountLayout.cellWidth+1,
+    'alphabet button has no horizontal overflow with 10.000: '+JSON.stringify(largeCountLayout));
   await page.locator('#resetFilters').click();
   await page.setViewportSize({width:1366,height:900});
   await page.locator('#topicShowcase [data-topic=""]').click();
@@ -1284,6 +1306,22 @@ try {
       pageContentOverflow:getComputedStyle(document.querySelector('#page-content')).overflowY,
       topbarTracks:getComputedStyle(document.querySelector('.topbar-actions')).gridTemplateColumns.trim().split(/\s+/).length
     }));
+    const header=await page.evaluate(()=>{
+      const actions=document.querySelector('.topbar-actions');
+      const search=document.querySelector('#globalSearch');
+      const greeting=document.querySelector('.device-greeting');
+      const copy=greeting?.querySelector('.device-greeting-copy');
+      const icon=greeting?.querySelector('.device-greeting-icon');
+      return {mode:actions?.dataset.deviceGreetingMode||'',actionsWidth:actions?.getBoundingClientRect().width||0,
+        searchWidth:search?.getBoundingClientRect().width||0,greetingWidth:greeting?.getBoundingClientRect().width||0,
+        copyDisplay:copy?getComputedStyle(copy).display:'none',iconDisplay:icon?getComputedStyle(icon).display:'none'};
+    });
+    const headerFailures=[];
+    if(!(header.actionsWidth>0&&header.searchWidth>0&&header.greetingWidth>0))headerFailures.push('header/search/device greeting must have non-zero visible geometry');
+    if(header.mode==='icon'&&(header.greetingWidth>44||header.copyDisplay!=='none'||header.iconDisplay==='none'))headerFailures.push('icon mode must hide copy and keep a compact visible icon');
+    else if(header.mode==='full'&&header.copyDisplay==='none')headerFailures.push('full mode must show greeting copy');
+    else if(!['icon','full'].includes(header.mode))headerFailures.push('device greeting mode must be icon or full');
+    if(headerFailures.length)responsiveHeaderFailures.push({viewport:`${vp.width}x${vp.height}`,failures:headerFailures,metrics:header});
     assert.ok(shell.docW<=shell.winW+1,`${vp.width}x${vp.height}: horizontal overflow ${shell.docW}>${shell.winW}`);
     assert.equal(shell.bodyOverflow,'hidden',`${vp.width}x${vp.height}: body keeps viewport-locked scroll shell`);
     assert.equal(shell.pageContentOverflow,'auto',`${vp.width}x${vp.height}: #page-content owns main vertical scrolling`);

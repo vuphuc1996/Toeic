@@ -2701,7 +2701,7 @@ body #page-dictionary .topic-disc-copy > small {
 .topbar-actions[data-device-greeting-mode="full"] .device-greeting-copy{display:grid!important}
 .topbar-actions[data-device-greeting-mode="full"] .device-greeting{min-width:0}
 
-/* Vocabulary selection uses a slightly darker neutral fill, crisp border, and bold label without layout shift. */
+/* Vocabulary selection uses a slightly darker neutral fill and crisp border without changing typography. */
 body #page-dictionary .topic-disc.active {
   border:1.5px solid var(--ds-color-brand)!important;
   background:#e8edf5!important;
@@ -2709,13 +2709,13 @@ body #page-dictionary .topic-disc.active {
 }
 body #page-dictionary .topic-disc.active .topic-disc-title {
   color:var(--ds-color-brand-deep)!important;
-  font-weight:700!important;
+
 }
 body #page-dictionary .topic-disc.active .topic-disc-count {
   color:var(--ds-color-brand-deep)!important;
   background:rgba(255,255,255,.7)!important;
   border-color:color-mix(in srgb,var(--ds-color-brand) 25%,var(--ds-color-border))!important;
-  font-weight:700!important;
+
 }
 body #page-dictionary .topic-disc.active .topic-disc-indicator {
   border-color:var(--ds-color-brand)!important;
@@ -2732,12 +2732,12 @@ body #page-dictionary .dictionary-filter-chip.active {
 body #page-dictionary .dictionary-filter-chip.selected>span,
 body #page-dictionary .dictionary-filter-chip.active>span {
   color:var(--ds-color-brand-deep)!important;
-  font-weight:700!important;
+
 }
 body #page-dictionary .dictionary-filter-chip.selected small,
 body #page-dictionary .dictionary-filter-chip.active small {
   color:var(--ds-color-ink)!important;
-  font-weight:600!important;
+
 }
 body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected {
   border-color:var(--ds-color-brand)!important;
@@ -2747,11 +2747,11 @@ body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected {
 }
 body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected .letter-mark {
   color:var(--ds-color-brand-deep)!important;
-  font-weight:700!important;
+
 }
 body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected .letter-count {
   color:var(--ds-color-ink)!important;
-  font-weight:600!important;
+
 }
 
 /* Keep the greeting rail compact without reserving an empty middle track when installButton is hidden. */

@@ -1,3 +1,13 @@
+## v2.96.6 focused data-integrity, CEFR and responsive regression — cache v78 (2026-12-08)
+
+- Part 5 learning-module assignment now fails closed: an empty or invalid question bank throws before it can be assigned or marked READY; the existing per-module ERROR/retry path remains in place.
+- Vocabulary normalization preserves sense-level CEFR independently from word-level classification. Canonical A–Z records require valid A1–C1 values at both levels; optional personal records can omit CEFR. Legacy personal override signatures exclude sense-level CEFR so adding the metadata does not make existing learner edits stale.
+- The Dictionary CEFR filter exposes C1 and matches either word-level or sense-level classification. Aggregate inventory totals remain record-level and are not inflated by sense counts.
+- Flashcard preview explains topic words and whole-library top-ups. New sessions remain fixed at ten; the action is disabled only if the full distinct inventory cannot provide ten words. Preview planning is read-only.
+- Selected topic/filter/alphabet states change surface and border without forcing heavier font weights. Mobile regression compares selected typography with idle state; header regression collects actual geometry failures.
+- The 10.000 alphabet regression measures the text range and its containing button. CI adds focused full-data/CEFR/Part 5/Flashcard contracts and a separate Service Worker precache/offline smoke test. Playwright remains CI-only.
+- Application/data release: v2.96.6. Service Worker UI cache: friendly-study-v78. Vocabulary shards, releaseRepairProfiles, question/answer IDs, scoring, Mock eligibility, IndexedDB schema and learner progress remain unchanged.
+
 ## Fixed 10-word Micro-Learning contract and Flashcard refinement — cache generation v65 (2026-12-07)
 
 - Flashcard sessions are now fixed at exactly 10 unique words. The learner-facing 5/10/15 selector, its state variable, event handler, optional session-size parameter and stale result labels have been removed; the topic view shows one clear “10 từ / phiên” contract.

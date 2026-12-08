@@ -18,6 +18,11 @@ assert.match(html, /flash-session-fixed-pill/);
 assert.match(html, /Mỗi phiên luôn có đúng 10 từ/);
 assert.match(html, /aria-valuemax="10"/);
 
+assert.match(app, /buildFlashSessionPlan\(candidates, state\.words, FLASH_SESSION_SIZE\)/);
+assert.match(app, /startDisabled: !plan\.canStart/);
+assert.match(app, /plan\.supplementalCount/);
+assert.match(read('assets/js/flashcard-session-plan.js'), /export function buildFlashSessionPlan/);
+
 const ranking = app.match(/function flashRankedPool\([\s\S]*?\n}\nfunction flashPickBatch/);
 assert.ok(ranking, 'the shared Flashcard priority-ranking function must exist');
 assert.match(ranking[0], /overdue\?0:weak\?1:fresh\?2:3/);

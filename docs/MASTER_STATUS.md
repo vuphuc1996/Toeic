@@ -1,4 +1,14 @@
-# Current maintenance snapshot — 2026-12-07 (application v2.96.5)
+# Current maintenance snapshot — 2026-12-08 (application v2.96.6)
+
+- Active development/QA branch: `candidate` only. `main` and `candidate-uiux` were not modified.
+- Current application/data release: **v2.96.6**. Current Service Worker UI cache: **friendly-study-v78**.
+- Focused remediation: Part 5 invalid/empty banks fail closed before state assignment; word-level and sense-level CEFR remain separate and canonical A–Z levels are validated; C1 is available in the Dictionary filter; legacy overrides inherit missing CEFR from base records without altering their content signatures; Flashcard preview reports fixed-10 top-up; selected Dictionary states do not increase font weight/size.
+- CI coverage adds full A–Z/Part 5/CEFR contract tests and a dedicated Service Worker precache/offline smoke test. Browser assertions now collect responsive header geometry failures and measure the actual 10.000 alphabet cell.
+- Canonical vocabulary shards, vocabulary IDs/headwords, 15 historical releaseRepairProfiles, question/choice IDs, answer keys, scoring, Mock eligibility, IndexedDB schema and learner progress are preserved.
+- No lazy-loading redesign, manifest cleanup, repository cleanup or deployment is included in this batch. Physical-device, screen-reader and production installed-PWA acceptance remain separate gates.
+
+## Previous maintenance snapshot and release history
+
 
 - Active development/QA branch: candidate only. Protected main remains 256ca21461e78a7685bed773ddd622a64050e33a.
 - Runtime inventory: 1,573 canonical headwords, 32 topics, 26 A–Z shards and 44 JSON integrity fingerprints. US IPA: 1,443/1,573 populated (91.74%); 130 reviewed blanks remain under strict evidence policy.

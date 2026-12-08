@@ -87,6 +87,9 @@ jobs:
           curl --fail --silent http://127.0.0.1:4173/ >/dev/null
           TOEIC_BASE_URL=http://127.0.0.1:4173 node tools/tests/uiux-browser-regression.mjs
           TOEIC_BASE_URL=http://127.0.0.1:4173 node tools/tests/uiux-mobile-regression.mjs
+          TOEIC_BASE_URL=http://127.0.0.1:4173 node tools/tests/service-worker-offline.mjs
+      - name: Focused remediation contracts
+        run: node tools/tests/remediation-contracts.mjs
       - name: Flashcard fixed-10 contract
         run: node tools/tests/flashcard-fixed-batch.mjs
       - name: UI/UX focused contracts — Robot Buddy, privacy and motion

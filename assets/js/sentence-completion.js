@@ -59,6 +59,19 @@ export function validateSentenceCompletionBank(questions, words) {
   return errors;
 }
 
+export function assertValidSentenceCompletionBank(questions, words) {
+  if (!Array.isArray(questions) || questions.length === 0) {
+    throw new Error('Ngân hàng TOEIC Part 5 phải có ít nhất một câu hỏi.');
+  }
+  const errors = validateSentenceCompletionBank(questions, words);
+  if (errors.length) {
+    const sample = errors.slice(0, 5).join(' · ');
+    const remainder = errors.length > 5 ? ` · và ${errors.length - 5} lỗi khác` : '';
+    throw new Error(`Ngân hàng TOEIC Part 5 không hợp lệ (${errors.length} lỗi): ${sample}${remainder}`);
+  }
+  return questions;
+}
+
 function reviewWeight(progress = {}) {
   if (!progress.reviewCount) return 3.5;
   if (progress.dueAt && progress.dueAt <= Date.now()) return 7 + Math.min(progress.wrongCount || 0, 4);

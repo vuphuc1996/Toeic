@@ -108,9 +108,15 @@ try{
       titleColor:title?getComputedStyle(title).color:'',
       idleTitleColor:idle?.querySelector('span')?getComputedStyle(idle.querySelector('span')).color:'',
       titleWeight:title?Number(getComputedStyle(title).fontWeight):0,
+      idleTitleWeight:idle?.querySelector('span')?Number(getComputedStyle(idle.querySelector('span')).fontWeight):0,
+      titleSize:title?getComputedStyle(title).fontSize:'',
+      idleTitleSize:idle?.querySelector('span')?getComputedStyle(idle.querySelector('span')).fontSize:'',
       countColor:count?getComputedStyle(count).color:'',
       idleCountColor:idle?.querySelector('small')?getComputedStyle(idle.querySelector('small')).color:'',
-      countWeight:count?Number(getComputedStyle(count).fontWeight):0
+      countWeight:count?Number(getComputedStyle(count).fontWeight):0,
+      idleCountWeight:idle?.querySelector('small')?Number(getComputedStyle(idle.querySelector('small')).fontWeight):0,
+      countSize:count?getComputedStyle(count).fontSize:'',
+      idleCountSize:idle?.querySelector('small')?getComputedStyle(idle.querySelector('small')).fontSize:''
     };
   });
   assert.equal(topicState.activeBackground,'rgb(232, 237, 245)','Selected topic uses neutral #e8edf5 fill');
@@ -118,8 +124,10 @@ try{
   assert.notEqual(topicState.activeBorder,topicState.idleBorder,'Selected topic remains identifiable by its border');
   assert.equal(topicState.titleColor,'rgb(20, 48, 90)','Selected topic title keeps high-contrast navy text');
   assert.equal(topicState.countColor,'rgb(20, 48, 90)','Selected topic count uses high-contrast ink on #e8edf5');
-  assert.equal(topicState.titleWeight,700,'Selected topic title must use bold 700 weight with border and neutral fill.');
-  assert.equal(topicState.countWeight,600,'Selected topic count uses semibold 600 weight on #e8edf5.');
+  assert.equal(topicState.titleWeight,topicState.idleTitleWeight,'Selecting a topic must not increase title font weight.');
+  assert.equal(topicState.countWeight,topicState.idleCountWeight,'Selecting a topic must not increase count font weight.');
+  assert.equal(topicState.titleSize,topicState.idleTitleSize,'Selecting a topic must not change title font size.');
+  assert.equal(topicState.countSize,topicState.idleCountSize,'Selecting a topic must not change count font size.');
   await page.setViewportSize({width:1366,height:900});
   await page.waitForFunction(()=>document.querySelector('.topbar-actions')?.dataset.deviceGreetingMode==='full');
   await page.waitForFunction(()=>{
@@ -145,15 +153,23 @@ try{
       activeCountColor:count?getComputedStyle(count).color:'',
       idleCountColor:idle?.querySelector('.letter-count')?getComputedStyle(idle.querySelector('.letter-count')).color:'',
       weight:mark?Number(getComputedStyle(mark).fontWeight):0,
-      countWeight:count?Number(getComputedStyle(count).fontWeight):0
+      idleMarkWeight:idle?.querySelector('.letter-mark')?Number(getComputedStyle(idle.querySelector('.letter-mark')).fontWeight):0,
+      markSize:mark?getComputedStyle(mark).fontSize:'',
+      idleMarkSize:idle?.querySelector('.letter-mark')?getComputedStyle(idle.querySelector('.letter-mark')).fontSize:'',
+      countWeight:count?Number(getComputedStyle(count).fontWeight):0,
+      idleCountWeight:idle?.querySelector('.letter-count')?Number(getComputedStyle(idle.querySelector('.letter-count')).fontWeight):0,
+      countSize:count?getComputedStyle(count).fontSize:'',
+      idleCountSize:idle?.querySelector('.letter-count')?getComputedStyle(idle.querySelector('.letter-count')).fontSize:''
     };
   });
   assert.equal(alphabetState.activeBackground,'rgb(232, 237, 245)','Selected alphabet tile uses neutral #e8edf5 fill');
   assert.notEqual(alphabetState.activeBackground,alphabetState.idleBackground,'Selected alphabet tile gets only the subtle neutral inner fill');
   assert.equal(alphabetState.activeMarkColor,'rgb(20, 48, 90)','Selected alphabet letter keeps high-contrast navy text');
   assert.equal(alphabetState.activeCountColor,'rgb(20, 48, 90)','Selected alphabet count uses high-contrast ink on #e8edf5');
-  assert.equal(alphabetState.weight,700,'Selected alphabet letter must use bold 700 weight.');
-  assert.equal(alphabetState.countWeight,600,'Selected alphabet count uses semibold 600 weight.');
+  assert.equal(alphabetState.weight,alphabetState.idleMarkWeight,'Selecting an alphabet tile must not increase letter font weight.');
+  assert.equal(alphabetState.countWeight,alphabetState.idleCountWeight,'Selecting an alphabet tile must not increase count font weight.');
+  assert.equal(alphabetState.markSize,alphabetState.idleMarkSize,'Selecting an alphabet tile must not change letter font size.');
+  assert.equal(alphabetState.countSize,alphabetState.idleCountSize,'Selecting an alphabet tile must not change count font size.');
   const desktopTopic=page.locator('#page-dictionary #topicShowcase .topic-disc[data-topic]').nth(1);
   await desktopTopic.click();
   await page.waitForFunction(()=>document.querySelector('#topicShowcase .topic-disc.active[aria-pressed="true"]'));
@@ -166,13 +182,17 @@ try{
       idleBackground:idle?getComputedStyle(idle).backgroundColor:'',
       titleColor:title?getComputedStyle(title).color:'',
       idleTitleColor:idleTitle?getComputedStyle(idleTitle).color:'',
-      titleWeight:title?Number(getComputedStyle(title).fontWeight):0
+      titleWeight:title?Number(getComputedStyle(title).fontWeight):0,
+      idleTitleWeight:idleTitle?Number(getComputedStyle(idleTitle).fontWeight):0,
+      titleSize:title?getComputedStyle(title).fontSize:'',
+      idleTitleSize:idleTitle?getComputedStyle(idleTitle).fontSize:''
     };
   });
   assert.equal(desktopTopicState.activeBackground,'rgb(232, 237, 245)','Desktop topic card uses neutral #e8edf5 fill');
   assert.notEqual(desktopTopicState.activeBackground,desktopTopicState.idleBackground,'Desktop topic card uses the subtle neutral selection fill');
   assert.equal(desktopTopicState.titleColor,'rgb(20, 48, 90)','Desktop topic title uses high-contrast navy text');
-  assert.equal(desktopTopicState.titleWeight,700,'Selected desktop topic card must use bold 700 weight.');
+  assert.equal(desktopTopicState.titleWeight,desktopTopicState.idleTitleWeight,'Selecting a desktop topic must not increase title font weight.');
+  assert.equal(desktopTopicState.titleSize,desktopTopicState.idleTitleSize,'Selecting a desktop topic must not change title font size.');
 
   assert.ok(pageErrors.length===0,'Mobile navigation must not raise runtime exceptions: '+pageErrors.join(' | '));
 

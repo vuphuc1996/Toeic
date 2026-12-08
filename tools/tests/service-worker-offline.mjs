@@ -1,0 +1,86 @@
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright';
+
+const baseUrl = process.env.TOEIC_BASE_URL || 'http://127.0.0.1:4173';
+const cacheName = 'toeic-vocab-github-only-v2.96.6-friendly-study-v78';
+const requiredCacheEntries = [
+  './index.html',
+  './assets/js/app.js?__release=2.96.6',
+  './assets/js/vocabulary-cefr.js?__release=2.96.6',
+  './assets/js/flashcard-session-plan.js?__release=2.96.6',
+  './data/vocabulary/A.json'
+];
+const browser = await chromium.launch({ headless: true });
+const context = await browser.newContext({ viewport: { width: 1366, height: 900 } });
+const page = await context.newPage();
+const pageErrors = [];
+page.on('pageerror', error => pageErrors.push(error.message));
+
+try {
+  await page.goto(baseUrl, { waitUntil: 'domcontentloaded' });
+  await page.waitForFunction(
+    () => document.querySelector('#totalDataFooter')?.textContent.trim() && document.querySelector('#dictionarySearch'),
+    { timeout: 60000 }
+  );
+  await page.waitForFunction(async () => {
+    if (!('serviceWorker' in navigator)) return false;
+    const registrations = await navigator.serviceWorker.getRegistrations();
+    return registrations.some(registration => registration.active);
+  }, { timeout: 60000 });
+
+  // Reload after first activation so the page is definitely controlled by the new worker.
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await page.waitForFunction(() => Boolean(navigator.serviceWorker?.controller), { timeout: 30000 });
+  await page.waitForFunction(
+    () => document.querySelector('#totalDataFooter')?.textContent.trim(),
+    { timeout: 60000 }
+  );
+
+  const cacheSnapshot = await page.evaluate(async ({ name, entries }) => {
+    const names = await caches.keys();
+    const cache = await caches.open(name);
+    const matches = await Promise.all(entries.map(async entry => {
+      const url = new URL(entry, location.href);
+      return { entry, cached: Boolean(await cache.match(url)) };
+    }));
+    return {
+      controller: Boolean(navigator.serviceWorker.controller),
+      cachePresent: names.includes(name),
+      matches,
+      total: document.querySelector('#totalDataFooter')?.textContent.trim() || ''
+    };
+  }, { name: cacheName, entries: requiredCacheEntries });
+
+  assert.equal(cacheSnapshot.controller, true, 'the page is controlled by the active TOEIC Service Worker');
+  assert.equal(cacheSnapshot.cachePresent, true, 'the versioned TOEIC cache exists');
+  assert.ok(cacheSnapshot.matches.every(item => item.cached), 'the index, runtime modules and vocabulary shard are precached: ' + JSON.stringify(cacheSnapshot.matches));
+
+  await context.setOffline(true);
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await page.waitForFunction(
+    () => document.querySelector('#totalDataFooter')?.textContent.trim() && document.querySelector('#dictionarySearch'),
+    { timeout: 60000 }
+  );
+  const offlineState = await page.evaluate(() => ({
+    controller: Boolean(navigator.serviceWorker.controller),
+    total: document.querySelector('#totalDataFooter')?.textContent.trim() || '',
+    dictionaryReady: Boolean(document.querySelector('#dictionarySearch')),
+    resultCount: document.querySelector('#resultCount')?.textContent.trim() || ''
+  }));
+  assert.equal(offlineState.controller, true, 'the active Service Worker continues to control the offline page');
+  assert.ok(offlineState.total.includes('1.573') || offlineState.total.includes('1,573'), 'the cached vocabulary total is rendered offline: ' + JSON.stringify(offlineState));
+  assert.equal(offlineState.dictionaryReady, true, 'the dictionary search remains available offline');
+  assert.ok(pageErrors.length === 0, 'offline reload has no uncaught browser errors: ' + pageErrors.join(' | '));
+
+  console.log(JSON.stringify({
+    status: 'PASS',
+    cacheName,
+    controlled: cacheSnapshot.controller,
+    cacheEntries: cacheSnapshot.matches,
+    offlineState,
+    pageErrors
+  }, null, 2));
+} finally {
+  await context.close();
+  await browser.close();
+}

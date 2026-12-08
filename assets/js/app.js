@@ -1,23 +1,25 @@
-import { LocalNotificationProvider } from './notification-provider.js?__release=2.96.5';
-import { buildRobotLearningInsights } from './robot-learning-insights.js?__release=2.96.5';
-import { MOCK_MODES, createMockExam, getExamQuestions, getMockSectionForTime, scoreMockExam, countMockPool, isQuestionMockEligible } from './mock-engine.js?__release=2.96.5';
-import { buildMockScoreReadiness } from './mock-score-readiness.js?__release=2.96.5';
-import { archiveAllPracticeAnswersForRetry, archivePracticeAnswerForRetry, countAttemptedPracticeQuestions, ensurePracticeProgress, getPracticeAttemptCount, getPracticeAttemptHistory, recordPracticeAnswer, summarizePracticeProgress, stagePracticeChoice, getPracticeDraftChoice, getPracticeDraftEntries, isPracticeDraftSetComplete, summarizePracticeDraftSet, commitPracticeDraftSet } from './practice-progress.js?__release=2.96.5';
-import { chooseSentenceCompletionQuestion, validateSentenceCompletionBank } from './sentence-completion.js?__release=2.96.5';
-import { buildObjectiveResourceIndex, buildObjectiveCriterionIndex, ensureObjectiveProgress, recordObjectiveAttempt, recordExplanationRubric, summarizeAllObjectives, summarizeOutcomeCriteria, summarizeCriterionWeaknesses, listDueRecallItems } from './learning-outcome-progress.js?__release=2.96.5';
-import { recordFoundationAttempt, summarizeFoundationLesson, recordFoundationApplicationAttempt, summarizeFoundationApplication, recordFoundationRecallAttempt, listDueFoundationRecallItems, recordFoundationProductionAttempt, recordFoundationProductionRevision, summarizeFoundationOutcomeProgress, summarizeFoundationProductionPortfolio, buildFoundationProductionPortfolioMarkdown } from './foundation-evidence.js?__release=2.96.5';
-import { recordFoundationReadingAttempt, summarizeFoundationReading } from './foundation-reading-evidence.js?__release=2.96.5';
-import { recordFoundationListeningAttempt, summarizeFoundationListening } from './foundation-listening-evidence.js?__release=2.96.5';
-import { recordAlphabetSoundPractice, summarizeAlphabetSoundProgress } from './alphabet-sound-progress.js?__release=2.96.5';
-import { buildMockQuestionSchedule, getMockScheduledQuestion, getMockTransitionLeadIn, getMockQuestionTimeRemaining } from './mock-flow.js?__release=2.96.5';
-import { detectLegacyReleaseAdditionRepair } from './vocabulary-release-integrity.js?__release=2.96.5';
-import { createRobotBuddy, ROBOT_BEHAVIOR_POLICY, getRobotIdleDelayForPage, isRobotLearningPage, classifyRobotInteraction, detectRobotRapidTapPattern, advanceRobotAnswerStreak, accrueRobotStudyFocus } from './robot-buddy.js?__release=2.96.5';
-import { renderAdditionalFlashSenses } from './flashcard-senses.js?__release=2.96.5';
-import { getLearnerFacingRelatedGlossaryDefinition } from './related-glossary-quality.js?__release=2.96.5';
-import { createLearnerBackup, validateLearnerBackup } from './learner-data-backup.js?__release=2.96.5';
+import { LocalNotificationProvider } from './notification-provider.js?__release=2.96.6';
+import { buildRobotLearningInsights } from './robot-learning-insights.js?__release=2.96.6';
+import { MOCK_MODES, createMockExam, getExamQuestions, getMockSectionForTime, scoreMockExam, countMockPool, isQuestionMockEligible } from './mock-engine.js?__release=2.96.6';
+import { buildMockScoreReadiness } from './mock-score-readiness.js?__release=2.96.6';
+import { archiveAllPracticeAnswersForRetry, archivePracticeAnswerForRetry, countAttemptedPracticeQuestions, ensurePracticeProgress, getPracticeAttemptCount, getPracticeAttemptHistory, recordPracticeAnswer, summarizePracticeProgress, stagePracticeChoice, getPracticeDraftChoice, getPracticeDraftEntries, isPracticeDraftSetComplete, summarizePracticeDraftSet, commitPracticeDraftSet } from './practice-progress.js?__release=2.96.6';
+import { chooseSentenceCompletionQuestion, assertValidSentenceCompletionBank } from './sentence-completion.js?__release=2.96.6';
+import { normalizeCefrLevel, normalizeSenseCefr, matchesCefrFilter } from './vocabulary-cefr.js?__release=2.96.6';
+import { buildFlashSessionPlan } from './flashcard-session-plan.js?__release=2.96.6';
+import { buildObjectiveResourceIndex, buildObjectiveCriterionIndex, ensureObjectiveProgress, recordObjectiveAttempt, recordExplanationRubric, summarizeAllObjectives, summarizeOutcomeCriteria, summarizeCriterionWeaknesses, listDueRecallItems } from './learning-outcome-progress.js?__release=2.96.6';
+import { recordFoundationAttempt, summarizeFoundationLesson, recordFoundationApplicationAttempt, summarizeFoundationApplication, recordFoundationRecallAttempt, listDueFoundationRecallItems, recordFoundationProductionAttempt, recordFoundationProductionRevision, summarizeFoundationOutcomeProgress, summarizeFoundationProductionPortfolio, buildFoundationProductionPortfolioMarkdown } from './foundation-evidence.js?__release=2.96.6';
+import { recordFoundationReadingAttempt, summarizeFoundationReading } from './foundation-reading-evidence.js?__release=2.96.6';
+import { recordFoundationListeningAttempt, summarizeFoundationListening } from './foundation-listening-evidence.js?__release=2.96.6';
+import { recordAlphabetSoundPractice, summarizeAlphabetSoundProgress } from './alphabet-sound-progress.js?__release=2.96.6';
+import { buildMockQuestionSchedule, getMockScheduledQuestion, getMockTransitionLeadIn, getMockQuestionTimeRemaining } from './mock-flow.js?__release=2.96.6';
+import { detectLegacyReleaseAdditionRepair } from './vocabulary-release-integrity.js?__release=2.96.6';
+import { createRobotBuddy, ROBOT_BEHAVIOR_POLICY, getRobotIdleDelayForPage, isRobotLearningPage, classifyRobotInteraction, detectRobotRapidTapPattern, advanceRobotAnswerStreak, accrueRobotStudyFocus } from './robot-buddy.js?__release=2.96.6';
+import { renderAdditionalFlashSenses } from './flashcard-senses.js?__release=2.96.6';
+import { getLearnerFacingRelatedGlossaryDefinition } from './related-glossary-quality.js?__release=2.96.6';
+import { createLearnerBackup, validateLearnerBackup } from './learner-data-backup.js?__release=2.96.6';
 
 // Keep this release marker synchronized with data/manifest.json and sw.js.
-const APP_RELEASE_VERSION = '2.96.5';
+const APP_RELEASE_VERSION = '2.96.6';
 function releaseDataUrl(path, version = APP_RELEASE_VERSION) {
   const url = new URL(path, document.baseURI);
   url.searchParams.set('__release', version);
@@ -429,12 +431,8 @@ const LEARNING_MODULE_DEFS = Object.freeze({
     label: 'Luyện tập TOEIC Part 5',
     paths: ['./data/practice/part5-sentence-completion.json'],
     assign([data]) {
-      const items = Array.isArray(data?.questions) ? data.questions : [];
-      if (items.length && state.words.length) {
-        const sentenceErrors = validateSentenceCompletionBank(items, state.words);
-        if (sentenceErrors.length) console.warn(`Ngân hàng TOEIC Part 5: ${sentenceErrors.slice(0, 3).join(' · ')}`);
-      }
-      state.sentenceCompletionItems = items;
+      if (!Array.isArray(data?.questions) || !data.questions.length) throw new Error('Ngân hàng TOEIC Part 5 không có câu hỏi hợp lệ.');
+      state.sentenceCompletionItems = assertValidSentenceCompletionBank(data.questions, state.baseWords);
     },
     refresh() { refreshPracticeModeAvailability(); }
   }
@@ -552,7 +550,7 @@ function syncPageModuleStateBanner(page = state.activePage) {
   banner.innerHTML = `<div class="module-state-card is-error" role="alert"><div><strong>Không thể tải ${escapeHtml(label)}</strong><span>${escapeHtml(info.error || 'Kết nối hoặc dữ liệu học phần tạm thời gián đoạn.')}</span></div><button type="button" class="secondary-button" data-retry-module="${escapeHtml(moduleKey)}">Thử tải lại</button></div>`;
 }
 
-function renderPreviewModal({ eyebrow = 'PREVIEW', title = '', badges = [], lead = '', stats = [], highlights = [], startLabel = 'Bắt đầu học →', onStart = null } = {}) {
+function renderPreviewModal({ eyebrow = 'PREVIEW', title = '', badges = [], lead = '', stats = [], highlights = [], startLabel = 'Bắt đầu học →', startDisabled = false, onStart = null } = {}) {
   const layer = $('#modalLayer'), content = $('#modalContent');
   if (!layer || !content) return;
   pendingPreviewAction = typeof onStart === 'function' ? onStart : null;
@@ -569,40 +567,37 @@ function renderPreviewModal({ eyebrow = 'PREVIEW', title = '', badges = [], lead
   const listHtml = highlights.length
     ? `<ul class="preview-modal-list">${highlights.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>`
     : '';
-  content.innerHTML = `<div class="preview-modal-body">${badgeHtml ? `<div class="preview-modal-meta">${badgeHtml}</div>` : ''}${lead ? `<p class="preview-modal-lead">${escapeHtml(lead)}</p>` : ''}${statsHtml}${listHtml}<div class="preview-modal-actions"><button type="button" class="secondary-button" data-preview-close>Đóng</button><button type="button" class="primary-button" data-preview-start>${escapeHtml(startLabel)}</button></div></div>`;
+  content.innerHTML = `<div class="preview-modal-body">${badgeHtml ? `<div class="preview-modal-meta">${badgeHtml}</div>` : ''}${lead ? `<p class="preview-modal-lead">${escapeHtml(lead)}</p>` : ''}${statsHtml}${listHtml}<div class="preview-modal-actions"><button type="button" class="secondary-button" data-preview-close>Đóng</button><button type="button" class="primary-button" data-preview-start${startDisabled ? " disabled" : ""}>${escapeHtml(startLabel)}</button></div></div>`;
   showModalLayer();
 }
 
 function openFlashTopicPreview(topicId = 'ALL') {
-  const cat = topicId === 'ALL'
-    ? { id: 'ALL', label: 'Học tổng hợp', description: 'Trộn 10 từ ưu tiên từ các chủ đề theo mức độ ghi nhớ.' }
-    : (state.categories.find(c => c.id === topicId) || FLASH_TOPIC_GROUPS.find(g => g.id === topicId) || { id: topicId, label: topicId, description: 'Chủ đề từ vựng TOEIC.' });
+  const cat = topicId === 'ALL' ? { id: 'ALL', label: 'Học tổng hợp', description: 'Trộn 10 từ ưu tiên từ các chủ đề theo mức độ ghi nhớ.' } : (state.categories.find(c => c.id === topicId) || FLASH_TOPIC_GROUPS.find(g => g.id === topicId) || { id: topicId, label: topicId, description: 'Chủ đề từ vựng TOEIC.' });
   const candidates = flashTopicCandidates(topicId);
-  const dueCount = candidates.filter(word => {
-    const p = state.flashProgress?.[word.id];
-    return p && Number(p.reps) > 0 && Number(p.dueAt) <= Date.now();
-  }).length;
-  const knownCount = candidates.filter(word => (state.flashProgress?.[word.id]?.correct || 0) >= 2).length;
+  const plan = buildFlashSessionPlan(candidates, state.words, FLASH_SESSION_SIZE);
+  const dueCount = candidates.filter(word => { const p=state.flashProgress?.[word.id]; return p&&Number(p.reps)>0&&Number(p.dueAt)<=Date.now(); }).length;
+  const knownCount = candidates.filter(word => (state.flashProgress?.[word.id]?.correct||0)>=2).length;
+  const sourceSummary = `${plan.selectedTopicCount} từ từ chủ đề · ${plan.supplementalCount} từ bổ sung`;
   renderPreviewModal({
-    eyebrow: 'FLASHCARD · XEM TRƯỚC PHIÊN HỌC',
-    title: cat.label,
+    eyebrow: 'FLASHCARD · XEM TRƯỚC PHIÊN HỌC', title: cat.label,
     badges: [topicId === 'ALL' ? 'Tổng hợp' : topicId, `${candidates.length} từ khả dụng`],
     lead: cat.description || 'Ôn tập 10 từ mỗi phiên theo lịch ưu tiên từ đến hạn, từ yếu và từ mới.',
     stats: [
-      { label: 'Từ trong chủ đề', value: `${candidates.length.toLocaleString('vi-VN')} từ` },
-      { label: 'Số từ mỗi lượt', value: `${Math.min(FLASH_SESSION_SIZE, Math.max(10, candidates.length))} từ` },
-      { label: 'Đã nhớ / Đến hạn', value: `${knownCount} nhớ · ${dueCount} đến hạn` }
+      {label:'Từ trong chủ đề',value:`${candidates.length.toLocaleString('vi-VN')} từ`},
+      {label:'Số từ mỗi lượt',value:plan.canStart?`${plan.sessionSize} từ`:`${plan.availableSessionCount}/${plan.sessionSize} từ`},
+      {label:'Nguồn từ trong phiên',value:sourceSummary},
+      {label:'Đã nhớ / Đến hạn',value:`${knownCount} nhớ · ${dueCount} đến hạn`}
     ],
     highlights: [
+      plan.canStart ? (plan.supplementalCount ? `Chủ đề có ${plan.topicCount} từ; phiên học lấy ${plan.selectedTopicCount} từ trong chủ đề và bổ sung ${plan.supplementalCount} từ từ thư viện tổng hợp để đủ 10.` : 'Phiên học lấy đủ 10 từ trong chủ đề đã chọn.') : `Toàn bộ thư viện hiện chỉ đủ ${plan.availableSessionCount}/10 từ khác nhau cho phiên này. Hãy bổ sung từ vựng trước khi bắt đầu.`,
       'Xem trước không làm thay đổi tiến độ hoặc lịch ôn của bạn.',
       'Lật từng thẻ để xem IPA, nghĩa tiếng Việt, ví dụ và collocations.',
       'Cuối phiên có bài kiểm tra nhanh 10 câu để cập nhật lịch ôn.'
     ],
-    startLabel: 'Bắt đầu 10 từ →',
-    onStart: () => startFlashSession(topicId)
+    startLabel:plan.canStart?'Bắt đầu 10 từ →':'Chưa đủ 10 từ', startDisabled:!plan.canStart,
+    onStart:()=>startFlashSession(topicId)
   });
 }
-
 function openFoundationPreview(id) {
   const lesson = (state.foundationLessons || []).find(item => item.id === id);
   if (!lesson) return;
@@ -826,18 +821,23 @@ function getAllPos(item) { return [...new Set((item.senses||[]).map(s=>s.pos).fi
 function topicsMarkup(topics=[]) { return `<div class="topic-list">${topics.slice(0,3).map(t=>`<span class="topic-tag">${escapeHtml(t)}</span>`).join('')}${topics.length>3?`<span class="topic-tag">+${topics.length-3}</span>`:''}</div>`; }
 function posMarkup(item) { return getAllPos(item).map(p=>`<span class="pos-tag">${escapeHtml(p)}</span>`).join(' ') || '<span class="pos-tag">—</span>'; }
 function sortWords(words) { return [...words].sort((a,b)=>a.word.localeCompare(b.word,'en',{sensitivity:'base'})); }
-function normalizeRecord(raw) {
+function normalizeRecord(raw,{requireCefr=false,baseRecord=null}={}) {
   if (!raw || typeof raw !== 'object') throw new Error('Bản ghi không hợp lệ.');
   const word = String(raw.word || '').trim();
   if (!word) throw new Error('Thiếu trường word.');
   const id = String(raw.id || `${normalizeText(word).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}-${Date.now().toString(36)}`).trim();
   let senses = Array.isArray(raw.senses) ? raw.senses : [];
   if (!senses.length && (raw.meaning_vi || raw.pos)) senses=[{pos:String(raw.pos||''),meaning_vi:String(raw.meaning_vi||''),definition_en:String(raw.definition_en||''),synonyms:raw.synonyms||[],antonyms:raw.antonyms||[]}];
-  senses=senses.map(s=>({pos:String(s.pos||''),meaning_vi:String(s.meaning_vi||''),definition_en:String(s.definition_en||''),synonyms:Array.isArray(s.synonyms)?s.synonyms:String(s.synonyms||'').split(',').map(x=>x.trim()).filter(Boolean),antonyms:Array.isArray(s.antonyms)?s.antonyms:String(s.antonyms||'').split(',').map(x=>x.trim()).filter(Boolean)}));
+  senses=senses.map((sense,index)=>{
+    const ownSenseCefr=normalizeSenseCefr(sense,{required:requireCefr,context:`Từ "${word}", nghĩa ${index+1}`});
+    const inheritedSenseCefr=ownSenseCefr||normalizeSenseCefr(baseRecord?.senses?.[index]);
+    return {pos:String(sense.pos||''),cefr_level:inheritedSenseCefr,meaning_vi:String(sense.meaning_vi||''),definition_en:String(sense.definition_en||''),synonyms:Array.isArray(sense.synonyms)?sense.synonyms:String(sense.synonyms||'').split(',').map(x=>x.trim()).filter(Boolean),antonyms:Array.isArray(sense.antonyms)?sense.antonyms:String(sense.antonyms||'').split(',').map(x=>x.trim()).filter(Boolean)};
+  });
   if (!senses.length) throw new Error(`Từ "${word}" cần có ít nhất một nghĩa hoặc loại từ.`);
+  const cefr_level=normalizeCefrLevel(raw.cefr_level||raw.level||baseRecord?.cefr_level||'',{required:requireCefr,context:`Từ "${word}"`});
   const topics=Array.isArray(raw.topics)?raw.topics:String(raw.topics||'').split(',').map(x=>x.trim().toUpperCase()).filter(Boolean);
   const examples=Array.isArray(raw.examples)?raw.examples:[];
-  return {id,word,cefr_level:String(raw.cefr_level||raw.level||''),level_basis:String(raw.level_basis||'editorial-estimate'),phonetic:raw.phonetic&&typeof raw.phonetic==='object'?raw.phonetic:{us:String(raw.ipa||'')},senses,topics:[...new Set(topics)],word_family:Array.isArray(raw.word_family)?raw.word_family:[],verb_forms:raw.verb_forms&&typeof raw.verb_forms==='object'?raw.verb_forms:null,examples:examples.map(e=>({en:String(e.en||''),vi:String(e.vi||''),sense_index:Number.isInteger(e.sense_index)&&e.sense_index>=0&&e.sense_index<senses.length?e.sense_index:0})).sort((a,b)=>a.sense_index-b.sense_index),collocations:Array.isArray(raw.collocations)?raw.collocations:String(raw.collocations||'').split(',').map(x=>x.trim()).filter(Boolean)};
+  return {id,word,cefr_level,level_basis:String(raw.level_basis||'editorial-estimate'),phonetic:raw.phonetic&&typeof raw.phonetic==='object'?raw.phonetic:{us:String(raw.ipa||'')},senses,topics:[...new Set(topics)],word_family:Array.isArray(raw.word_family)?raw.word_family:[],verb_forms:raw.verb_forms&&typeof raw.verb_forms==='object'?raw.verb_forms:null,examples:examples.map(e=>({en:String(e.en||''),vi:String(e.vi||''),sense_index:Number.isInteger(e.sense_index)&&e.sense_index>=0&&e.sense_index<senses.length?e.sense_index:0})).sort((a,b)=>a.sense_index-b.sense_index),collocations:Array.isArray(raw.collocations)?raw.collocations:String(raw.collocations||'').split(',').map(x=>x.trim()).filter(Boolean)};
 }
 async function loadData() {
   // A release query is intentional: an older active Service Worker may still be
@@ -880,7 +880,7 @@ async function loadData() {
     if(!Array.isArray(payload.words)) throw new Error(`Tệp ${entry.letter}.json không có mảng words sau khi đồng bộ lại.`);
     if(payload.letter!==entry.letter) throw new Error(`Sai dữ liệu chữ ${entry.letter} sau khi đồng bộ lại: payload tự khai báo chữ ${payload.letter||'trống'}.`);
     if(payload.words.length!==entry.count) throw new Error(`Dữ liệu từ vựng chữ ${entry.letter} vẫn chưa đồng bộ sau khi tải mới: manifest yêu cầu ${entry.count}, tải được ${payload.words.length}. Ứng dụng đã dừng để bảo vệ dữ liệu.`);
-    loaded.push(...payload.words.map(normalizeRecord));
+    loaded.push(...payload.words.map(raw=>normalizeRecord(raw,{requireCefr:true})));
   }
   const uniqueIds=new Set(loaded.map(item=>item.id));
   const uniqueWords=new Set(loaded.map(item=>normalizedAnswer(item.word)));
@@ -992,11 +992,11 @@ async function migrateChoiceIdentity(){
 }
 
 function emptyPersonalVocabulary(){return {schemaVersion:3,additions:[],overrides:{},overrideBaseSigs:{},deletedBaseIds:[]};}
-function recordSignature(record){return JSON.stringify(normalizeRecord(record));}
+function recordSignature(record){const normalized=normalizeRecord(record);return JSON.stringify({...normalized,senses:normalized.senses.map(({cefr_level,...sense})=>sense)});}
 async function loadPersonalVocabulary(){
   const saved=await dbGet('personalVocabulary');
   if(saved&&typeof saved==='object'&&Array.isArray(saved.additions)&&saved.overrides&&Array.isArray(saved.deletedBaseIds)){
-    const overrides=Object.fromEntries(Object.entries(saved.overrides).map(([id,record])=>[id,normalizeRecord(record)]));
+    const overrides=Object.fromEntries(Object.entries(saved.overrides).map(([id,record])=>[id,normalizeRecord(record,{baseRecord:state.baseWords.find(base=>base.id===id)||null})]));
     const overrideBaseSigs={...(saved.overrideBaseSigs||{})};
     let baseSignatureMigrationNeeded=Number(saved.schemaVersion||2)<3||!saved.overrideBaseSigs;
     // v2.10.0 migration: attach a base signature to every existing override without changing its content.
@@ -1036,6 +1036,7 @@ async function loadPersonalVocabulary(){
       for(const raw of legacy){
         let record; try{record=normalizeRecord(raw);}catch{continue;}
         const base=baseById.get(record.id)||baseByWord.get(normalizedAnswer(record.word));
+        if(base)record=normalizeRecord(raw,{baseRecord:base});
         if(base){
           record.id=base.id;
           if(recordSignature(record)!==recordSignature(base)){personal.overrides[base.id]=record;personal.overrideBaseSigs[base.id]=recordSignature(base);}
@@ -1062,7 +1063,7 @@ function rebuildEffectiveWords(){
   for(const base of state.baseWords){
     if(deleted.has(base.id))continue;
     const override=overrides[base.id];
-    const item=override?normalizeRecord(override):base;
+    const item=override?normalizeRecord(override,{baseRecord:base}):base;
     if(override){
       const savedSig=personal.overrideBaseSigs?.[base.id];
       if(savedSig&&savedSig!==recordSignature(base))state.staleOverrideIds.push(base.id);
@@ -1349,7 +1350,7 @@ function filteredWords(){
     if(source==='personal'&&!['personal-add','personal-edit'].includes(origin))return false;
     if(state.activeLetter && w.word[0].toUpperCase()!==state.activeLetter) return false;
     if(pos && !w.senses.some(s=>s.pos.split('/').includes(pos))) return false;
-    if(level && w.cefr_level!==level && !(w.senses||[]).some(s=>s.cefr_level===level)) return false;
+    if(level && !matchesCefrFilter(w,level)) return false;
     if(query){const search=[w.word,w.phonetic?.us,...w.senses.flatMap(s=>[s.meaning_vi,s.definition_en,...s.synonyms,...s.antonyms]),...w.topics].join(' ');if(!normalizeText(search).includes(query))return false;}
     return true;
   });
@@ -1495,7 +1496,8 @@ function openEditor(id=null){
   showModalLayer();
   form.addEventListener('submit',async e=>{
     e.preventDefault(); const fd=new FormData(form); const w=String(fd.get('word')).trim(); const pos=String(fd.get('pos'));
-    const record=normalizeRecord({id:old?.id||undefined,word:w,phonetic:{us:String(fd.get('ipa')||'')},senses:[{pos,meaning_vi:String(fd.get('meaning')||''),definition_en:String(fd.get('definition')||''),synonyms:String(fd.get('synonyms')||'').split(',').map(x=>x.trim()).filter(Boolean),antonyms:String(fd.get('antonyms')||'').split(',').map(x=>x.trim()).filter(Boolean)},...(old?.senses?.slice(1)||[])],topics:[...form.elements.topics.selectedOptions].map(o=>o.value),examples:[{en:String(fd.get('exampleEn')||''),vi:String(fd.get('exampleVi')||''),sense_index:0},...(old?.examples?.slice(1)||[])].filter(x=>x.en||x.vi),collocations:String(fd.get('collocations')||'').split(',').map(x=>x.trim()).filter(Boolean),word_family:old?.word_family||[],verb_forms:old?.verb_forms||null});
+    const baseRecord=old?state.baseWords.find(base=>base.id===old.id)||null:null;
+    const record=normalizeRecord({id:old?.id||undefined,word:w,phonetic:{us:String(fd.get('ipa')||'')},senses:[{pos,meaning_vi:String(fd.get('meaning')||''),definition_en:String(fd.get('definition')||''),synonyms:String(fd.get('synonyms')||'').split(',').map(x=>x.trim()).filter(Boolean),antonyms:String(fd.get('antonyms')||'').split(',').map(x=>x.trim()).filter(Boolean)},...(old?.senses?.slice(1)||[])],topics:[...form.elements.topics.selectedOptions].map(o=>o.value),examples:[{en:String(fd.get('exampleEn')||''),vi:String(fd.get('exampleVi')||''),sense_index:0},...(old?.examples?.slice(1)||[])].filter(x=>x.en||x.vi),collocations:String(fd.get('collocations')||'').split(',').map(x=>x.trim()).filter(Boolean),word_family:old?.word_family||[],verb_forms:old?.verb_forms||null},{baseRecord});
     const duplicate=state.words.find(x=>x.id!==old?.id&&normalizeText(x.word)===normalizeText(record.word));
     if(duplicate){toast(`Từ này đã tồn tại: ${displayWord(duplicate.word)}. Hãy mở bản ghi đó để tạo bản cá nhân.`, 'error');return;}
     if(old&&state.baseWords.some(x=>x.id===old.id)){state.personalVocabulary.overrides[old.id]=record;const base=state.baseWords.find(x=>x.id===old.id);if(base)state.personalVocabulary.overrideBaseSigs[old.id]=recordSignature(base);}
@@ -1636,13 +1638,13 @@ async function importFile(file){
   if(personalPayload&&Array.isArray(personalPayload.additions)&&personalPayload.overrides){
     const merged=emptyPersonalVocabulary();
     const importedBaseSigs=personalPayload.overrideBaseSigs||{};
-    for(const raw of personalPayload.additions){const rec=normalizeRecord(raw);const base=state.baseWords.find(b=>b.id===rec.id||normalizedAnswer(b.word)===normalizedAnswer(rec.word));if(base){merged.overrides[base.id]={...rec,id:base.id};merged.overrideBaseSigs[base.id]=importedBaseSigs[rec.id]||recordSignature(base);}else merged.additions.push(rec);}
-    for(const [id,raw] of Object.entries(personalPayload.overrides)){const base=state.baseWords.find(b=>b.id===id);if(base){merged.overrides[id]=normalizeRecord({...raw,id});merged.overrideBaseSigs[id]=importedBaseSigs[id]||recordSignature(base);}}
+    for(const raw of personalPayload.additions){const base=state.baseWords.find(b=>b.id===raw?.id||normalizedAnswer(b.word)===normalizedAnswer(raw?.word));const rec=normalizeRecord(raw,{baseRecord:base||null});if(base){merged.overrides[base.id]={...rec,id:base.id};merged.overrideBaseSigs[base.id]=importedBaseSigs[rec.id]||recordSignature(base);}else merged.additions.push(rec);}
+    for(const [id,raw] of Object.entries(personalPayload.overrides)){const base=state.baseWords.find(b=>b.id===id);if(base){merged.overrides[id]=normalizeRecord({...raw,id},{baseRecord:base});merged.overrideBaseSigs[id]=importedBaseSigs[id]||recordSignature(base);}}
     merged.deletedBaseIds=(personalPayload.deletedBaseIds||[]).filter(id=>state.baseWords.some(b=>b.id===id));
     state.personalVocabulary=merged;
   } else {
     if(!Array.isArray(imported)||!imported.length)throw new Error('Không tìm thấy danh sách từ vựng trong tệp.');
-    for(const raw of imported){const rec=normalizeRecord(raw);const base=state.baseWords.find(b=>b.id===rec.id||normalizedAnswer(b.word)===normalizedAnswer(rec.word));if(base){rec.id=base.id;state.personalVocabulary.overrides[base.id]=rec;state.personalVocabulary.overrideBaseSigs[base.id]=recordSignature(base);}else{const old=state.personalVocabulary.additions.findIndex(w=>w.id===rec.id||normalizedAnswer(w.word)===normalizedAnswer(rec.word));if(old>=0)state.personalVocabulary.additions[old]=rec;else state.personalVocabulary.additions.push(rec);}}
+    for(const raw of imported){const base=state.baseWords.find(b=>b.id===raw?.id||normalizedAnswer(b.word)===normalizedAnswer(raw?.word));const rec=normalizeRecord(raw,{baseRecord:base||null});if(base){rec.id=base.id;state.personalVocabulary.overrides[base.id]=rec;state.personalVocabulary.overrideBaseSigs[base.id]=recordSignature(base);}else{const old=state.personalVocabulary.additions.findIndex(w=>w.id===rec.id||normalizedAnswer(w.word)===normalizedAnswer(rec.word));if(old>=0)state.personalVocabulary.additions[old]=rec;else state.personalVocabulary.additions.push(rec);}}
   }
   await persistPersonalVocabulary(); updateOverview(); renderDictionary(); renderDataTable(); toast('Import dữ liệu cá nhân hoàn tất. Dữ liệu gốc GitHub không bị thay đổi.');
 }

@@ -1,14 +1,15 @@
 {
   "name": "toeic-dictionary",
-  "version": "2.96.5",
+  "version": "2.96.6",
   "private": true,
   "type": "module",
   "description": "Offline-first TOEIC vocabulary dictionary, flashcards, grammar, reading, listening, and mock exam workspace.",
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "build": "node --check server.js && node --check sw.js",
-    "lint": "node --check server.js && node --check sw.js"
+    "build": "node --check server.js && node --check sw.js && node --check assets/js/app.js && node --check assets/js/sentence-completion.js && node --check assets/js/vocabulary-cefr.js && node --check assets/js/flashcard-session-plan.js",
+    "lint": "node --check server.js && node --check sw.js && node --check assets/js/app.js && node --check assets/js/sentence-completion.js && node --check assets/js/vocabulary-cefr.js && node --check assets/js/flashcard-session-plan.js",
+    "test:contracts": "node tools/tests/remediation-contracts.mjs"
   },
   "dependencies": {
     "express": "^4.21.2"
