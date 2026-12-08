@@ -186,7 +186,7 @@ delegatedRobotClick({ target: { closest(selector) {
   delegatedSelectors.push(selector);
   return selector === '[data-robot-command],[data-robot-page]' ? pageOnlyShortcut : null;
 } } });
-assert.deepEqual(delegatedSelectors, ['[data-robot-choice]', '[data-robot-prompt]', '[data-robot-command],[data-robot-page]']);
+assert.deepEqual(delegatedSelectors, ['[data-robot-prompts-toggle]', '[data-robot-choice]', '[data-robot-prompt]', '[data-robot-command],[data-robot-page]']);
 assert.equal(robotPromptDrawerClosed, true, 'Page-only shortcut closes the expanded prompt drawer before navigation.');
 assert.equal(robotPanelClosed, true, 'Clicking a page-only Buddy shortcut must close its panel.');
 assert.equal(robotNavigatedPage, 'dictionary', 'Clicking a page-only Buddy shortcut must navigate to its exact destination.');
