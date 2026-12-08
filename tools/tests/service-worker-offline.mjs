@@ -19,9 +19,21 @@ page.on('pageerror', error => pageErrors.push(error.message));
 try {
   await page.goto(baseUrl, { waitUntil: 'domcontentloaded' });
   await page.waitForFunction(
-    () => document.querySelector('#totalDataFooter')?.textContent.trim() && document.querySelector('#dictionarySearch'),
+    () => {
+      const total = document.querySelector('#totalDataFooter')?.textContent.trim() || '';
+      const resultCount = document.querySelector('#resultCount')?.textContent.trim() || '';
+      return (total.includes('1.573') || total.includes('1,573')) && resultCount.length > 0 && Boolean(document.querySelector('#dictionarySearch'));
+    },
+    null,
     { timeout: 60000 }
-  );
+  ).catch(async error => {
+    const state = await page.evaluate(() => ({
+      total: document.querySelector('#totalDataFooter')?.textContent.trim() || '',
+      resultCount: document.querySelector('#resultCount')?.textContent.trim() || '',
+      bodyText: document.body.innerText.slice(0, 500)
+    }));
+    throw new Error('Application did not render the full vocabulary inventory: ' + error.message + ' · ' + JSON.stringify(state) + ' · pageErrors=' + pageErrors.join(' | '));
+  });
   await page.waitForFunction(async () => {
     if (!('serviceWorker' in navigator)) return false;
     const registrations = await navigator.serviceWorker.getRegistrations();
@@ -32,7 +44,12 @@ try {
   await page.reload({ waitUntil: 'domcontentloaded' });
   await page.waitForFunction(() => Boolean(navigator.serviceWorker?.controller), { timeout: 30000 });
   await page.waitForFunction(
-    () => document.querySelector('#totalDataFooter')?.textContent.trim(),
+    () => {
+      const total = document.querySelector('#totalDataFooter')?.textContent.trim() || '';
+      const resultCount = document.querySelector('#resultCount')?.textContent.trim() || '';
+      return (total.includes('1.573') || total.includes('1,573')) && resultCount.length > 0;
+    },
+    null,
     { timeout: 60000 }
   );
 
@@ -58,9 +75,21 @@ try {
   await context.setOffline(true);
   await page.reload({ waitUntil: 'domcontentloaded' });
   await page.waitForFunction(
-    () => document.querySelector('#totalDataFooter')?.textContent.trim() && document.querySelector('#dictionarySearch'),
+    () => {
+      const total = document.querySelector('#totalDataFooter')?.textContent.trim() || '';
+      const resultCount = document.querySelector('#resultCount')?.textContent.trim() || '';
+      return (total.includes('1.573') || total.includes('1,573')) && resultCount.length > 0 && Boolean(document.querySelector('#dictionarySearch'));
+    },
+    null,
     { timeout: 60000 }
-  );
+  ).catch(async error => {
+    const state = await page.evaluate(() => ({
+      total: document.querySelector('#totalDataFooter')?.textContent.trim() || '',
+      resultCount: document.querySelector('#resultCount')?.textContent.trim() || '',
+      bodyText: document.body.innerText.slice(0, 500)
+    }));
+    throw new Error('Application did not render the full vocabulary inventory: ' + error.message + ' · ' + JSON.stringify(state) + ' · pageErrors=' + pageErrors.join(' | '));
+  });
   const offlineState = await page.evaluate(() => ({
     controller: Boolean(navigator.serviceWorker.controller),
     total: document.querySelector('#totalDataFooter')?.textContent.trim() || '',
