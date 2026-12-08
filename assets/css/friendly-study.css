@@ -2762,3 +2762,8 @@ body .topbar .topbar-actions[data-device-greeting-mode="icon"] .device-greeting-
 body .topbar .topbar-actions[data-device-greeting-mode="icon"] .device-greeting-icon {
   display:grid!important;
 }
+
+/* Keep the alphabet active fill explicit against legacy compact-grid backgrounds. */
+body #page-dictionary #alphabetFilter .letter-tile.selected{
+  background-color:var(--ds-color-canvas)!important;
+}
