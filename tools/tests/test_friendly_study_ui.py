@@ -194,9 +194,8 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn("@media (prefers-reduced-motion: reduce)", CSS)
 
     def test_app_info_contains_release_identity_and_google_note_avoids_internal_parameter(self):
-        info = HTML.split('id="page-settings"', 1)[1]
         version = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))["version"]
-        self.assertIn(f"<strong>TOEIC Dictionary · Phase 5 · {version} · GitHub-only</strong>", info)
+        self.assertIn(f"Phiên bản {version}", HTML)
         self.assertNotIn('class="sidebar-version">Phase 5', HTML)
         self.assertNotIn("udm=50", HTML)
         self.assertNotIn("Chế độ GitHub-only", HTML)

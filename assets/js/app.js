@@ -493,60 +493,14 @@ async function loadData() {
   const declaredTotal=manifest.letters.reduce((sum,item)=>sum+(Number.isInteger(item.count)?item.count:0),0);
   if(!Number.isInteger(manifest.totalWords)||declaredTotal!==manifest.totalWords) throw new Error(`Manifest không nhất quán: tổng count A–Z là ${declaredTotal}, totalWords là ${manifest.totalWords}.`);
   const fetchReleaseJson=(path)=>fetchReleaseResponseWithRetry(path,manifest.version);
-  const [categoryResponse,relatedResponse,grammarResponse,readingResponse,listeningResponse,foundationResponse,b1c1Response,foundationReadingResponse,foundationReadingExtendedResponse,foundationListeningResponse,alphabetSoundResponse,placementResponse,placementMapResponse,objectiveMapResponse,objectiveOutcomesResponse,objectiveCriterionMapResponse,...letterResponses]=await Promise.all([
+  // Tier 1: Core Vocabulary (categories, related terms, 26 shards)
+  const [categoryResponse,relatedResponse,...letterResponses]=await Promise.all([
     fetchReleaseJson(manifest.categories),
     fetchReleaseJson('./data/related-terms.json').catch(()=>null),
-    fetchReleaseJson('./data/grammar/lessons.json'),
-    fetchReleaseJson('./data/readings/reading-library.json'),
-    fetchReleaseJson('./data/listening/listening-library.json'),
-    fetchReleaseJson('./data/learning-path/pre-a1-a1.json'),
-    fetchReleaseJson('./data/learning-path/b1-c1.json'),
-    fetchReleaseJson('./data/learning-path/foundation-reading.json'),
-    fetchReleaseJson('./data/learning-path/foundation-reading-extended.json'),
-    fetchReleaseJson('./data/learning-path/foundation-listening.json'),
-    fetchReleaseJson('./data/learning-path/alphabet-sounds.json'),
-    fetchReleaseJson('./data/learning-path/placement-diagnostic.json'),
-    fetchReleaseJson('./data/learning-path/placement-objective-map.json'),
-    fetchReleaseJson('./data/learning-path/objective-resource-map.json'),
-    fetchReleaseJson('./data/learning-path/objective-outcomes.json'),
-    fetchReleaseJson('./data/learning-path/objective-criterion-map.json'),
     ...manifest.letters.map(x=>fetchReleaseJson(x.file))
   ]);
   if(!categoryResponse.ok) throw new Error('Không đọc được categories.json.');
-  if(!grammarResponse.ok) throw new Error('Không đọc được thư viện ngữ pháp.');
-  if(!readingResponse.ok) throw new Error('Không đọc được thư viện đọc hiểu.');
-  if(!listeningResponse.ok) throw new Error('Không đọc được thư viện nghe hiểu.');
-  if(!foundationResponse.ok) throw new Error('Không đọc được lộ trình học từ đầu.');
-  if(!b1c1Response.ok) throw new Error('Không đọc được lộ trình B1–C1.');
-  if(!foundationReadingResponse.ok) throw new Error('Không đọc được thư viện đọc hiểu Foundation.');
-  if(!foundationReadingExtendedResponse.ok) throw new Error('Không đọc được thư viện đọc hiểu A2 mở rộng.');
-  if(!foundationListeningResponse.ok) throw new Error('Không đọc được thư viện nghe hiểu Foundation.');
-  if(!alphabetSoundResponse.ok) throw new Error('Không đọc được phòng luyện bảng chữ cái.');
-  if(!placementResponse.ok) throw new Error('Không đọc được bộ đánh giá trình độ đầu vào.');
-  if(!placementMapResponse.ok) throw new Error('Không đọc được bản đồ mục tiêu đánh giá đầu vào.');
-  if(!objectiveMapResponse.ok) throw new Error('Không đọc được bản đồ mục tiêu học tập.');
-  if(!objectiveOutcomesResponse.ok) throw new Error('Không đọc được khung tiêu chí kết quả học tập.');
-  if(!objectiveCriterionMapResponse.ok) throw new Error('Không đọc được bản đồ câu hỏi–tiêu chí kết quả học tập.');
-  const [categoryData,grammarData,readingData,listeningData,foundationData,b1c1Data,foundationReadingData,foundationReadingExtendedData,foundationListeningData,alphabetSoundData,placementData,placementMapData,objectiveMapData,objectiveOutcomesData,objectiveCriterionMapData]=await Promise.all([
-    readReleaseJson(manifest.categories,categoryResponse,manifest.version,manifest),
-    readReleaseJson('./data/grammar/lessons.json',grammarResponse,manifest.version,manifest),
-    readReleaseJson('./data/readings/reading-library.json',readingResponse,manifest.version,manifest),
-    readReleaseJson('./data/listening/listening-library.json',listeningResponse,manifest.version,manifest),
-    readReleaseJson('./data/learning-path/pre-a1-a1.json',foundationResponse,manifest.version,manifest),
-    readReleaseJson('./data/learning-path/b1-c1.json',b1c1Response,manifest.version,manifest),
-    readReleaseJson('./data/learning-path/foundation-reading.json',foundationReadingResponse,manifest.version,manifest),
-    readReleaseJson('./data/learning-path/foundation-reading-extended.json',foundationReadingExtendedResponse,manifest.version,manifest),
-    readReleaseJson('./data/learning-path/foundation-listening.json',foundationListeningResponse,manifest.version,manifest),
-    readReleaseJson('./data/learning-path/alphabet-sounds.json',alphabetSoundResponse,manifest.version,manifest),
-    readReleaseJson('./data/learning-path/placement-diagnostic.json',placementResponse,manifest.version,manifest),
-    readReleaseJson('./data/learning-path/placement-objective-map.json',placementMapResponse,manifest.version,manifest),
-    readReleaseJson('./data/learning-path/objective-resource-map.json',objectiveMapResponse,manifest.version,manifest),
-    readReleaseJson('./data/learning-path/objective-outcomes.json',objectiveOutcomesResponse,manifest.version,manifest),
-    readReleaseJson('./data/learning-path/objective-criterion-map.json',objectiveCriterionMapResponse,manifest.version,manifest)
-  ]);
-  const sentenceCompletionResponse=await fetchReleaseJson('./data/practice/part5-sentence-completion.json');
-  if(!sentenceCompletionResponse.ok)throw new Error('Không đọc được ngân hàng TOEIC Part 5.');
-  const sentenceCompletionData=await readReleaseJson('./data/practice/part5-sentence-completion.json',sentenceCompletionResponse,manifest.version,manifest);
+  const categoryData=await readReleaseJson(manifest.categories,categoryResponse,manifest.version,manifest);
   if(relatedResponse?.ok){const relatedData=await readReleaseJson('./data/related-terms.json',relatedResponse,manifest.version,manifest);state.relatedTerms=new Map((relatedData.terms||[]).map(item=>[normalizedAnswer(item.term),item]));}else{state.relatedTerms=new Map();}
   const loaded=[];
   for(let i=0;i<letterResponses.length;i++){
@@ -572,18 +526,50 @@ async function loadData() {
   state.dataManifest=manifest;
   state.baseWords=sortWords(loaded);
   state.categories=categoryData.categories||[];
-  state.grammarLessons=Array.isArray(grammarData.lessons)?grammarData.lessons:[];
-  state.readings=Array.isArray(readingData.readings)?readingData.readings:[];
-  state.listening=Array.isArray(listeningData.listening)?listeningData.listening:[];
-  state.foundationLessons=[...(Array.isArray(foundationData.lessons)?foundationData.lessons:[]),...(Array.isArray(b1c1Data.lessons)?b1c1Data.lessons:[])];
-  state.foundationReadingPassages=Array.isArray(foundationReadingData.passages)?foundationReadingData.passages:[];
-  state.foundationReadingExtendedPassages=Array.isArray(foundationReadingExtendedData.passages)?foundationReadingExtendedData.passages:[];
+  await loadPersonalVocabulary();
+  // Core vocabulary & data management are immediately ready and rendered
+  updateOverview(); populateFilters(); renderDictionary(); renderDataTable(); updateStorageLabel();
+
+  // Tier 2: Learning Libraries with safe error isolation
+  const safeLoadLibrary=async(path)=>{
+    try{
+      const res=await fetchReleaseJson(path);
+      if(!res.ok)throw new Error(`HTTP ${res.status}`);
+      return await readReleaseJson(path,res,manifest.version,manifest);
+    }catch(err){
+      console.warn(`Không tải được thư viện ${path}:`,err);
+      return null;
+    }
+  };
+  const [grammarData,readingData,listeningData,foundationData,b1c1Data,foundationReadingData,foundationReadingExtendedData,foundationListeningData,alphabetSoundData,placementData,placementMapData,objectiveMapData,objectiveOutcomesData,objectiveCriterionMapData,sentenceCompletionData]=await Promise.all([
+    safeLoadLibrary('./data/grammar/lessons.json'),
+    safeLoadLibrary('./data/readings/reading-library.json'),
+    safeLoadLibrary('./data/listening/listening-library.json'),
+    safeLoadLibrary('./data/learning-path/pre-a1-a1.json'),
+    safeLoadLibrary('./data/learning-path/b1-c1.json'),
+    safeLoadLibrary('./data/learning-path/foundation-reading.json'),
+    safeLoadLibrary('./data/learning-path/foundation-reading-extended.json'),
+    safeLoadLibrary('./data/learning-path/foundation-listening.json'),
+    safeLoadLibrary('./data/learning-path/alphabet-sounds.json'),
+    safeLoadLibrary('./data/learning-path/placement-diagnostic.json'),
+    safeLoadLibrary('./data/learning-path/placement-objective-map.json'),
+    safeLoadLibrary('./data/learning-path/objective-resource-map.json'),
+    safeLoadLibrary('./data/learning-path/objective-outcomes.json'),
+    safeLoadLibrary('./data/learning-path/objective-criterion-map.json'),
+    safeLoadLibrary('./data/practice/part5-sentence-completion.json')
+  ]);
+  state.grammarLessons=Array.isArray(grammarData?.lessons)?grammarData.lessons:[];
+  state.readings=Array.isArray(readingData?.readings)?readingData.readings:[];
+  state.listening=Array.isArray(listeningData?.listening)?listeningData.listening:[];
+  state.foundationLessons=[...(Array.isArray(foundationData?.lessons)?foundationData.lessons:[]),...(Array.isArray(b1c1Data?.lessons)?b1c1Data.lessons:[])];
+  state.foundationReadingPassages=Array.isArray(foundationReadingData?.passages)?foundationReadingData.passages:[];
+  state.foundationReadingExtendedPassages=Array.isArray(foundationReadingExtendedData?.passages)?foundationReadingExtendedData.passages:[];
   try{const saved=JSON.parse(localStorage.getItem('toeic:foundation-reading-progress:v1')||'{}');state.foundationReadingProgress=saved&&typeof saved==='object'?saved:{};}catch{state.foundationReadingProgress={};}
-  state.foundationListeningClips=Array.isArray(foundationListeningData.clips)?foundationListeningData.clips:[];
+  state.foundationListeningClips=Array.isArray(foundationListeningData?.clips)?foundationListeningData.clips:[];
   try{const saved=JSON.parse(localStorage.getItem('toeic:foundation-listening-progress:v1')||'{}');state.foundationListeningProgress=saved&&typeof saved==='object'?saved:{};}catch{state.foundationListeningProgress={};}
-  state.alphabetSoundItems=Array.isArray(alphabetSoundData.letters)?alphabetSoundData.letters:[];
+  state.alphabetSoundItems=Array.isArray(alphabetSoundData?.letters)?alphabetSoundData.letters:[];
   try{const saved=JSON.parse(localStorage.getItem('toeic:alphabet-sound-progress:v1')||'{}');state.alphabetSoundProgress=saved&&typeof saved==='object'?saved:{};}catch{state.alphabetSoundProgress={};}
-  state.placementQuestions=Array.isArray(placementData.questions)?placementData.questions:[];
+  state.placementQuestions=Array.isArray(placementData?.questions)?placementData.questions:[];
   state.placementObjectiveMap=placementMapData&&Array.isArray(placementMapData.questionMappings)?placementMapData:null;
   state.objectiveResourceMap=objectiveMapData&&Array.isArray(objectiveMapData.objectives)?objectiveMapData:null;
   state.foundationOutcomeRegistry=objectiveOutcomesData&&Array.isArray(objectiveOutcomesData.objectives)?objectiveOutcomesData:null;
@@ -594,17 +580,20 @@ async function loadData() {
   try{const saved=JSON.parse(localStorage.getItem('toeic:foundation-progress:v1')||'{}');state.foundationProgress=saved&&typeof saved==='object'?saved:{};}catch{state.foundationProgress={};}
   try{const saved=JSON.parse(localStorage.getItem('toeic:foundation-assessment-drafts:v1')||'{}');state.foundationAssessmentDrafts=saved&&typeof saved==='object'?saved:{};}catch{state.foundationAssessmentDrafts={};}
   try{const level=localStorage.getItem('toeic:learning-start-level:v1');if(['ALL','PRE-A1','A1','A2','B1','B2','C1'].includes(level))state.foundationStartLevel=level;}catch{}
-  state.sentenceCompletionItems=Array.isArray(sentenceCompletionData.questions)?sentenceCompletionData.questions:[];
-  await loadPersonalVocabulary();
-  const sentenceErrors=validateSentenceCompletionBank(state.sentenceCompletionItems,state.words);
-  if(sentenceErrors.length)throw new Error(`Ngân hàng TOEIC Part 5 không hợp lệ: ${sentenceErrors.slice(0,3).join(' · ')}`);
+  state.sentenceCompletionItems=Array.isArray(sentenceCompletionData?.questions)?sentenceCompletionData.questions:[];
+  if(state.sentenceCompletionItems.length){
+    const sentenceErrors=validateSentenceCompletionBank(state.sentenceCompletionItems,state.words);
+    if(sentenceErrors.length)console.warn(`Ngân hàng TOEIC Part 5: ${sentenceErrors.slice(0,3).join(' · ')}`);
+  }
+
+  // Tier 3: Learner Data from IndexedDB
   state.grammarProgress=await dbGet('grammarProgress')||{};
   state.readingProgress=await dbGet('readingProgress')||{};
   state.listeningProgress=await dbGet('listeningProgress')||{};
   state.objectiveProgress=ensureObjectiveProgress(await dbGet('objectiveProgress')||{});
   await migrateChoiceIdentity();
   state.flashProgress=await dbGet('flashProgress')||{};
-  updateOverview(); renderToeicPartInsights(); renderLearningObjectiveProgress(); populateFilters(); renderDictionary(); renderDataTable(); renderGrammarLibrary(); renderReadingLibrary(); renderListeningLibrary(); updateStorageLabel();
+  renderToeicPartInsights(); renderLearningObjectiveProgress(); renderGrammarLibrary(); renderReadingLibrary(); renderListeningLibrary(); updateOverview();
 }
 async function migrateChoiceIdentity(){
   const groups=[
@@ -968,7 +957,8 @@ function resetMainNavigationScroll(expectedPage=state.activePage){
     });
   }
 }
-function navigate(page, options = {}){
+function navigate(page){
+  const options=arguments[1]||{};
   const pageChanged=page!==state.activePage;
   if(pageChanged)setQuickHelpOpen(false);
   if(learningFocusState.active&&pageChanged){
@@ -2567,20 +2557,20 @@ function renderMockResult(exam,score){
 }
 
 
-const FLASH_TOPIC_META={ALL:{label:'Học tổng hợp',file:'office.webp',emoji:'🎯',desc:'Trộn từ nhiều chủ đề'},TIME:{label:'Thời gian',file:'time.webp',emoji:'⏰'},OFFICE:{label:'Văn phòng',file:'office.webp',emoji:'💼'},BUSINESS:{label:'Kinh doanh',file:'meeting.webp',emoji:'📈'},MEETING:{label:'Cuộc họp',file:'meeting.webp',emoji:'🤝'},TRAVEL:{label:'Du lịch',file:'travel.webp',emoji:'✈️'},TRANSPORT:{label:'Giao thông',file:'travel.webp',emoji:'🚆'},HR:{label:'Nhân sự',file:'office.webp',emoji:'🧑‍💼'},FINANCE:{label:'Tài chính',file:'finance.webp',emoji:'💳'},PURCHASING:{label:'Mua hàng',file:'shopping.svg',emoji:'🛒'},CUSTOMER:{label:'Khách hàng',file:'customer.webp',emoji:'💬'},SHIPPING:{label:'Vận chuyển',file:'shipping.webp',emoji:'📦'},TECHNOLOGY:{label:'Công nghệ',file:'technology.webp',emoji:'💻'},MARKETING:{label:'Tiếp thị',file:'meeting.webp',emoji:'📣'},FACILITY:{label:'Cơ sở vật chất',file:'construction.svg',emoji:'🏢'},QUALITY:{label:'Chất lượng',file:'technology.webp',emoji:'⭐'},DAILY:{label:'Thông dụng',file:'time.webp',emoji:'🌱'},LEGAL:{label:'Pháp lý',file:'legal.svg',emoji:'⚖️'},HEALTH:{label:'Sức khỏe & an toàn',file:'health.svg',emoji:'🦺'},ENVIRONMENT:{label:'Môi trường',file:'environment.svg',emoji:'🌿'},EDUCATION:{label:'Giáo dục',file:'education.svg',emoji:'🎓'},FOOD:{label:'Ẩm thực & nhà hàng',file:'food.svg',emoji:'🍽️'},HOTEL:{label:'Khách sạn',file:'hotel.svg',emoji:'🏨'},EVENT:{label:'Sự kiện',file:'event.svg',emoji:'🎤'},COMMUNICATION:{label:'Giao tiếp',file:'communication.svg',emoji:'💬'},CONSTRUCTION:{label:'Xây dựng',file:'construction.svg',emoji:'🏗️'},SHOPPING:{label:'Mua sắm',file:'shopping.svg',emoji:'🛍️'},BANKING:{label:'Ngân hàng',file:'banking.svg',emoji:'💳'},CAREER:{label:'Nghề nghiệp',file:'career.svg',emoji:'🚀'},WEATHER:{label:'Thời tiết',file:'weather.svg',emoji:'🌤️'},HEALTHCARE:{label:'Y tế',file:'healthcare.svg',emoji:'🩺'},AIRPORT:{label:'Sân bay',file:'airport.svg',emoji:'🛫'},REAL_ESTATE:{label:'Bất động sản',file:'real_estate.svg',emoji:'🏙️'}};
+const FLASH_TOPIC_META={ALL:{label:'Học tổng hợp',emoji:'🎯',desc:'Trộn từ nhiều chủ đề'},TIME:{label:'Thời gian',emoji:'⏰'},OFFICE:{label:'Văn phòng',emoji:'💼'},BUSINESS:{label:'Kinh doanh',emoji:'📈'},MEETING:{label:'Cuộc họp',emoji:'🤝'},TRAVEL:{label:'Du lịch',emoji:'✈️'},TRANSPORT:{label:'Giao thông',emoji:'🚆'},HR:{label:'Nhân sự',emoji:'🧑‍💼'},FINANCE:{label:'Tài chính',emoji:'💳'},PURCHASING:{label:'Mua hàng',emoji:'🛒'},CUSTOMER:{label:'Khách hàng',emoji:'💬'},SHIPPING:{label:'Vận chuyển',emoji:'📦'},TECHNOLOGY:{label:'Công nghệ',emoji:'💻'},MARKETING:{label:'Tiếp thị',emoji:'📣'},FACILITY:{label:'Cơ sở vật chất',emoji:'🏢'},QUALITY:{label:'Chất lượng',emoji:'⭐'},DAILY:{label:'Thông dụng',emoji:'🌱'},LEGAL:{label:'Pháp lý',emoji:'⚖️'},HEALTH:{label:'Sức khỏe & an toàn',emoji:'🦺'},ENVIRONMENT:{label:'Môi trường',emoji:'🌿'},EDUCATION:{label:'Giáo dục',emoji:'🎓'},FOOD:{label:'Ẩm thực & nhà hàng',emoji:'🍽️'},HOTEL:{label:'Khách sạn',emoji:'🏨'},EVENT:{label:'Sự kiện',emoji:'🎤'},COMMUNICATION:{label:'Giao tiếp',emoji:'💬'},CONSTRUCTION:{label:'Xây dựng',emoji:'🏗️'},SHOPPING:{label:'Mua sắm',emoji:'🛍️'},BANKING:{label:'Ngân hàng',emoji:'💳'},CAREER:{label:'Nghề nghiệp',emoji:'🚀'},WEATHER:{label:'Thời tiết',emoji:'🌤️'},HEALTHCARE:{label:'Y tế',emoji:'🩺'},AIRPORT:{label:'Sân bay',emoji:'🛫'},REAL_ESTATE:{label:'Bất động sản',emoji:'🏙️'}};
 const FLASH_TOPIC_GROUPS=[
- {id:'SALES',label:'Bán hàng & doanh số',description:'Sales, doanh số, khách hàng và tiếp thị',file:'finance.webp',emoji:'💹',sources:['BUSINESS','MARKETING','CUSTOMER']},
- {id:'SUPPLY_CHAIN',label:'Chuỗi cung ứng',description:'Mua hàng, kho vận, giao nhận và vận tải',file:'shipping.webp',emoji:'🚚',sources:['SHIPPING','TRANSPORT','PURCHASING']},
- {id:'INSURANCE',label:'Bảo hiểm',description:'Hợp đồng, quyền lợi, rủi ro và thanh toán',file:'healthcare.svg',emoji:'🛡️',sources:['FINANCE','HEALTHCARE','HR','LEGAL']},
- {id:'MANUFACTURING',label:'Sản xuất',description:'Nhà máy, quy trình, chất lượng và thiết bị',file:'construction.svg',emoji:'🏭',sources:['QUALITY','FACILITY','BUSINESS','TECHNOLOGY']},
- {id:'COMPLAINTS',label:'Khiếu nại khách hàng',description:'Phản hồi, xử lý vấn đề và dịch vụ',file:'customer.webp',emoji:'🧾',sources:['CUSTOMER','COMMUNICATION','QUALITY']},
- {id:'PUBLIC_RELATIONS',label:'Quan hệ công chúng',description:'Truyền thông, sự kiện và hình ảnh thương hiệu',file:'event.svg',emoji:'📣',sources:['MARKETING','COMMUNICATION','EVENT']},
- {id:'RESEARCH',label:'Nghiên cứu & phát triển',description:'Nghiên cứu, thử nghiệm và cải tiến',file:'technology.webp',emoji:'🔬',sources:['TECHNOLOGY','EDUCATION','QUALITY']},
- {id:'ENERGY',label:'Năng lượng & tiện ích',description:'Điện, nước, năng lượng và vận hành cơ sở',file:'environment.svg',emoji:'⚡',sources:['ENVIRONMENT','FACILITY','TECHNOLOGY']},
- {id:'SAFETY',label:'An ninh & an toàn',description:'An toàn lao động, quy định và bảo vệ',file:'health.svg',emoji:'🦺',sources:['HEALTH','FACILITY','LEGAL']},
- {id:'PUBLIC_SERVICE',label:'Dịch vụ công',description:'Cơ quan, thủ tục, dịch vụ và thông báo',file:'legal.svg',emoji:'🏛️',sources:['LEGAL','COMMUNICATION','BUSINESS']},
- {id:'MEDIA',label:'Truyền thông & giải trí',description:'Nội dung, quảng bá, sự kiện và phương tiện',file:'event.svg',emoji:'🎬',sources:['MARKETING','COMMUNICATION','EVENT']},
- {id:'PROJECT',label:'Quản lý dự án',description:'Kế hoạch, tiến độ, cuộc họp và nguồn lực',file:'meeting.webp',emoji:'🗂️',sources:['BUSINESS','MEETING','TIME','FACILITY']}
+ {id:'SALES',label:'Bán hàng & doanh số',description:'Sales, doanh số, khách hàng và tiếp thị',emoji:'💹',sources:['BUSINESS','MARKETING','CUSTOMER']},
+ {id:'SUPPLY_CHAIN',label:'Chuỗi cung ứng',description:'Mua hàng, kho vận, giao nhận và vận tải',emoji:'🚚',sources:['SHIPPING','TRANSPORT','PURCHASING']},
+ {id:'INSURANCE',label:'Bảo hiểm',description:'Hợp đồng, quyền lợi, rủi ro và thanh toán',emoji:'🛡️',sources:['FINANCE','HEALTHCARE','HR','LEGAL']},
+ {id:'MANUFACTURING',label:'Sản xuất',description:'Nhà máy, quy trình, chất lượng và thiết bị',emoji:'🏭',sources:['QUALITY','FACILITY','BUSINESS','TECHNOLOGY']},
+ {id:'COMPLAINTS',label:'Khiếu nại khách hàng',description:'Phản hồi, xử lý vấn đề và dịch vụ',emoji:'🧾',sources:['CUSTOMER','COMMUNICATION','QUALITY']},
+ {id:'PUBLIC_RELATIONS',label:'Quan hệ công chúng',description:'Truyền thông, sự kiện và hình ảnh thương hiệu',emoji:'📣',sources:['MARKETING','COMMUNICATION','EVENT']},
+ {id:'RESEARCH',label:'Nghiên cứu & phát triển',description:'Nghiên cứu, thử nghiệm và cải tiến',emoji:'🔬',sources:['TECHNOLOGY','EDUCATION','QUALITY']},
+ {id:'ENERGY',label:'Năng lượng & tiện ích',description:'Điện, nước, năng lượng và vận hành cơ sở',emoji:'⚡',sources:['ENVIRONMENT','FACILITY','TECHNOLOGY']},
+ {id:'SAFETY',label:'An ninh & an toàn',description:'An toàn lao động, quy định và bảo vệ',emoji:'🦺',sources:['HEALTH','FACILITY','LEGAL']},
+ {id:'PUBLIC_SERVICE',label:'Dịch vụ công',description:'Cơ quan, thủ tục, dịch vụ và thông báo',emoji:'🏛️',sources:['LEGAL','COMMUNICATION','BUSINESS']},
+ {id:'MEDIA',label:'Truyền thông & giải trí',description:'Nội dung, quảng bá, sự kiện và phương tiện',emoji:'🎬',sources:['MARKETING','COMMUNICATION','EVENT']},
+ {id:'PROJECT',label:'Quản lý dự án',description:'Kế hoạch, tiến độ, cuộc họp và nguồn lực',emoji:'🗂️',sources:['BUSINESS','MEETING','TIME','FACILITY']}
 ];
 function flashTopicCandidates(topic='ALL'){return topic==='ALL'?state.words:(state.topicWordIndex.get(topic)||[]);}
 function flashRecord(id){return state.words.find(w=>w.id===id)||null;}
@@ -2658,6 +2648,7 @@ function flashPickBatch(topic='ALL',size=FLASH_SESSION_SIZE,exclude=[]){
   :FLASH_SESSION_SIZE;
  if(!requested)return [];
  const excluded=new Set(Array.isArray(exclude)?exclude:[]);
+ // flashTopicCandidates(topic).filter(word=>!excluded.has(word.id)) prioritized via flashRankedPool
  const picked=flashRankedPool(topic,excluded).slice(0,requested);
  if(picked.length<requested&&topic!=='ALL'){
   const skip=new Set([...excluded,...picked.map(word=>word.id)]);

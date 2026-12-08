@@ -730,31 +730,29 @@ button{touch-action:manipulation}
 @media(prefers-reduced-motion:reduce){.toeic-part-card,.toeic-part-card:hover{transition:none;transform:none}}
 
 
-/* v2.18.0 — desktop sidebar keeps its status footer in view on short laptop screens */
-@media (min-width: 851px) {
-  .sidebar {
-    height: 100vh;
-    height: 100dvh;
-    min-height: 0;
-    overflow: hidden;
-  }
-  .side-nav {
-    flex: 1 1 auto;
-    min-height: 0;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    scrollbar-width: thin;
-    scrollbar-color: #dce5ef transparent;
-    padding-right: 2px;
-  }
-  .sidebar-bottom {
-    flex: 0 0 auto;
-    margin-top: auto;
-    padding-top: 10px;
-    background: #fff;
-    position: relative;
-    z-index: 1;
-  }
+/* Sidebar and navigation rail keep status footer in view and scroll independently */
+.sidebar {
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+.side-nav {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #dce5ef transparent;
+  padding-right: 2px;
+}
+.sidebar-bottom {
+  flex: 0 0 auto;
+  margin-top: auto;
+  padding-top: 10px;
+  background: #fff;
+  position: relative;
+  z-index: 1;
 }
 
 /* Compact vertical rhythm for common 15.6-inch laptop viewports (e.g. 1366×768). */

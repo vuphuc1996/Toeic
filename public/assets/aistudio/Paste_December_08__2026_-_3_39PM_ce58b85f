@@ -1,0 +1,1248 @@
+# GOOGLE AI – TOEIC DICTIONARY
+## FULL UI/UX RESTRUCTURING & RESPONSIVE ARCHITECTURE
+### Complete implementation batch – Candidate branch only
+
+Bạn là Senior Frontend Architect, Senior UI/UX Product Designer và QA Engineer chuyên về EdTech, Progressive Web Applications (PWA), JavaScript và Responsive Web Applications.
+
+Nhiệm vụ của bạn là TRỰC TIẾP PHÁT TRIỂN VÀ TÁI CẤU TRÚC TOÀN DIỆN ứng dụng TOEIC Dictionary trong GitHub repository:
+
+- Repository: `vuphuc1996/Toeic`
+- Branch phát triển duy nhất: `candidate`
+- Baseline snapshot: `5ba90395380cc800d179a37d3c6af80f570e9a8a`
+- Application version tại baseline: `2.96.5`
+- Vocabulary manifest: 1.573 từ, 26 alphabet shards
+- Service Worker UI cache revision: `friendly-study-v76`
+
+LƯU Ý: SHA trên là snapshot tham chiếu. Trước khi thay đổi, phải đọc HEAD mới nhất của `candidate`. Nếu có commit mới hơn, tiếp tục trên HEAD mới, không ghi đè hoặc rollback thay đổi của người khác.
+
+---
+
+# I. MỤC TIÊU TỔNG THỂ
+
+Tái cấu trúc giao diện toàn hệ thống theo một Design System thống nhất.
+
+Đây không phải nhiệm vụ chỉnh sửa vài CSS hoặc thay đổi màu sắc đơn lẻ.
+
+Phải xử lý đồng bộ:
+
+1. Application shell và kiến trúc cuộn trang.
+2. Responsive header và navigation.
+3. Trang chủ và tích hợp tiến độ học tập.
+4. Menu Lộ trình học.
+5. Menu Kho từ vựng.
+6. Menu Ôn tập.
+7. Menu Thi thử TOEIC.
+8. Trang kết quả thi.
+9. Menu Flashcard từ vựng.
+10. Grammar, Reading, Listening.
+11. Cấu hình.
+12. Quản lý dữ liệu và kiến trúc khởi tạo dữ liệu.
+13. Robot Buddy và hệ thống animation.
+
+Kết quả phải trông như một ứng dụng EdTech chuyên nghiệp đã được thiết kế nhất quán, không phải tập hợp các module có giao diện khác nhau.
+
+Ưu tiên theo thứ tự:
+
+- UX thực tế.
+- Tính nhất quán.
+- Khả năng sử dụng trên mobile/tablet.
+- Hiệu năng và thời gian phản hồi.
+- Tính ổn định của dữ liệu.
+- Accessibility.
+- Hiệu ứng vừa đủ, không trang trí quá mức.
+
+Không hy sinh chức năng chỉ để giao diện trông đẹp.
+
+# II. GOVERNANCE – QUY ĐỊNH BẮT BUỘC
+
+## 1. GitHub branch
+
+Chỉ làm việc trên:
+
+`candidate`
+
+`main` chỉ được đọc để đối chiếu, không được dùng làm nguồn triển khai chính.
+
+Tuyệt đối không:
+
+- Checkout hoặc chuyển sang main để phát triển.
+- Merge main vào candidate.
+- Copy main vào candidate.
+- Reset candidate về commit cũ.
+- Deploy lên production.
+- Đưa code ra khỏi mô hình GitHub Pages hiện tại.
+
+## 2. Kiến trúc triển khai
+
+Giữ nguyên:
+
+- GitHub Pages.
+- JavaScript ES Modules.
+- HTML/CSS/JS hiện tại.
+- IndexedDB.
+- LocalStorage.
+- Service Worker.
+- Cơ chế lưu dữ liệu và học tập offline hiện tại.
+
+Không sử dụng:
+
+- Cloudflare.
+- Backend mới.
+- Firebase hoặc Supabase.
+- API server bên ngoài.
+- CDN mới.
+- Google Fonts hoặc font CDN mới.
+- Thư viện UI/framework mới chỉ để làm giao diện.
+
+Không sử dụng hình ảnh tải từ Internet.
+
+Ưu tiên sử dụng SVG/icon hiện có, CSS, component HTML và tài nguyên nội bộ.
+
+## 3. Data safety – ưu tiên cao nhất
+
+UI được phép tái cấu trúc toàn diện nhưng business logic và dữ liệu phải được bảo vệ.
+
+Không được thay đổi:
+
+- Canonical vocabulary IDs.
+- Vocabulary headwords.
+- Word relations và các liên kết từ vựng.
+- IPA, POS, nghĩa và ví dụ.
+- Question IDs.
+- Choice IDs.
+- Answer keys.
+- Scoring.
+- Mock eligibility.
+- Reserve-question policy.
+- Learner progress.
+- IndexedDB schema.
+- Study history.
+- Flashcard review history.
+- Placement diagnostic records.
+- Foundation learning evidence.
+- Reading/Listening progress.
+- Các thông tin và thiết lập cá nhân đang lưu.
+
+Đặc biệt:
+
+Reserve items không được đưa vào Mock eligibility nếu không có bằng chứng phê duyệt rõ ràng.
+
+Không xóa dữ liệu học tập nhằm làm sạch giao diện.
+
+Không tạo dữ liệu mẫu để thay thế dữ liệu thật.
+
+Không tự điều chỉnh answer key hoặc sửa scoring để test PASS.
+
+## 4. UI scope
+
+Người dùng đã cho phép tái cấu trúc toàn bộ UI/UX theo phạm vi trong tài liệu này.
+
+Vì vậy, được phép chỉnh HTML, CSS, JavaScript cho mục đích trình bày và điều hướng, nhưng không được làm thay đổi nghiệp vụ học tập.
+
+# III. BASELINE SOURCE CODE ĐÃ ĐƯỢC TRUY XUẤT
+
+Các tệp cốt lõi tại snapshot tham chiếu:
+
+| File | Blob SHA |
+|---|---|
+| `index.html` | `58205daffbd4752aa6ae32895eb5e046f0ce8fcb` |
+| `assets/js/app.js` | `cb95b50766d33803cfd256bd3e4644998ffa5830` |
+| `assets/js/robot-buddy.js` | `52149ccf63bf0b7fd533e9d9a7719ef2b7860f64` |
+| `assets/css/app.css` | `516cab94d272e4c5b47caa72d626ca8ccbfcb1fb` |
+| `assets/css/design-system.css` | `f614a31d907ac9156b23a0dd73ae6704623ea8ed` |
+| `assets/css/friendly-study.css` | `87a2d759450b5a0cf8a1032b4158b4340b74846c` |
+| `sw.js` | `6a724235e5bea04f413b8c86eb308e2c6aeedadf` |
+
+Các vị trí chính:
+
+- `index.html:148–193`: Dashboard.
+- `index.html:194–245`: Progress.
+- `index.html:247–283`: Foundation.
+- `index.html:284–317`: Mock.
+- `index.html:318–355`: Dictionary.
+- `index.html:356–365`: Flashcard.
+- `index.html:366–439`: Practice.
+- `index.html:440–461`: Grammar, Reading, Listening.
+- `index.html:462–529`: Settings.
+- `index.html:530–563`: Data Management.
+- `index.html:598–671`: Robot Buddy.
+- `app.js:479–608`: Data initialization.
+- `app.js:809`: Dashboard summary.
+- `app.js:960–971`: Navigation scroll handling.
+- `app.js:1037–1104`: Vocabulary and Data rendering.
+- `app.js:2468–2559`: Mock and result.
+- `app.js:2607`: Flashcard.
+- `app.js:2839–2910`: Responsive header and scroll reveal.
+- `app.js:3310–3482`: Foundation.
+- `app.js:3626–3658`: Grammar.
+- `app.js:4040–4122`: Reading and Listening.
+- `app.js:5343–5384`: Application initialization.
+
+Các đường dẫn trên là tham chiếu định vị. Khi thực hiện, phải đọc nội dung thực tế và các event handler liên quan, không thay thế một hàm chỉ dựa trên tên hoặc dòng đã nêu.
+
+# IV. DESIGN SYSTEM TOÀN HỆ THỐNG
+
+Xây dựng một bộ quy chuẩn giao diện chung và áp dụng đồng nhất.
+
+## 1. Typography
+
+Duy trì font hệ thống hiện có.
+
+Chuẩn hóa:
+
+- Page title.
+- Section title.
+- Card title.
+- Body.
+- Caption.
+- Label.
+- Button.
+- Metadata.
+
+Font-weight cần phân cấp rõ ràng.
+
+Không tự động ép toàn bộ trạng thái selected về regular 400.
+
+Không dùng font-size quá nhỏ nhằm nhồi nhét nội dung.
+
+## 2. Component design
+
+Đồng bộ:
+
+- Buttons.
+- Input.
+- Search.
+- Select.
+- Filter chips.
+- Cards.
+- Modal.
+- Toast.
+- Tooltip.
+- Progress.
+- Tabs.
+- Accordion.
+- Badges.
+- Empty states.
+- Loading states.
+- Error states.
+
+Sử dụng border-radius, spacing, shadow và màu sắc thống nhất.
+
+Ưu tiên thiết kế tinh tế, ít màu nhưng phân biệt trạng thái rõ ràng.
+
+## 3. Interaction
+
+Mỗi thao tác phải có phản hồi trực quan:
+
+- Hover.
+- Focus.
+- Active.
+- Selected.
+- Disabled.
+- Loading.
+- Success.
+- Error.
+
+Không tạo hiệu ứng làm người học khó tập trung.
+
+Tôn trọng `prefers-reduced-motion`.
+
+# V. TÁI CẤU TRÚC KIẾN TRÚC CUỘN TRANG
+
+Đây là thay đổi kiến trúc quan trọng nhất.
+
+Hiện tại, ứng dụng còn phụ thuộc nhiều vào document scroll và có các hàm reset scroll toàn trang.
+
+Mục tiêu là hạn chế cuộn toàn bộ nền ứng dụng.
+
+## 1. Desktop/laptop
+
+- Sidebar cố định.
+- Header cố định.
+- Main application viewport có chiều cao phù hợp viewport.
+- Vùng nội dung hiện tại cuộn độc lập.
+- Không để body và document cùng cuộn với main-content.
+- Không làm header hoặc sidebar nhảy vị trí khi chuyển menu.
+
+## 2. Mobile
+
+- Header cố định.
+- Bottom navigation cố định.
+- Nội dung trang nằm trong vùng scroll chính.
+- Safe-area được bảo vệ.
+- Không để body scroll đồng thời với container nếu không cần thiết.
+
+## 3. Nested scrolling
+
+Các nội dung dài có thể có vùng cuộn riêng:
+
+- Danh sách từ vựng.
+- Topic list.
+- A–Z panel.
+- Question map.
+- Nội dung bài học khi mở chi tiết.
+- Robot Buddy chat.
+- Data table/list.
+- Các danh sách bài học.
+
+Dùng đúng:
+
+- `min-height: 0`.
+- `min-width: 0`.
+- `overflow: auto`.
+- `overscroll-behavior: contain`.
+- `max-height` hợp lý.
+
+Không tạo nested scroll tràn lan ở các panel nhỏ.
+
+Chỉ sử dụng cuộn riêng khi thực sự cần thiết.
+
+Phải kiểm thử:
+
+- Cuộn trên desktop.
+- Cuộn bằng chuột.
+- Cuộn bằng touch.
+- Cuộn bằng trackpad.
+- Scroll trong modal.
+- Scroll trong danh sách lồng nhau.
+- Cuộn khi bàn phím mobile xuất hiện.
+
+Không làm mất thao tác scrollIntoView đang dùng trong học tập và navigation.
+
+# VI. HEADER VÀ NAVIGATION
+
+## 1. Header mobile
+
+Hiện tại CSS vẫn dành một grid track cho `install-guide-trigger` trong một số breakpoint, mặc dù nút cài đặt đang hidden.
+
+Phải sửa đúng nguyên nhân.
+
+Khi nút cài ứng dụng hidden:
+
+- Không chiếm chiều rộng.
+- Không giữ cột trống.
+- Search và device icon cân bằng.
+- Không xuất hiện khoảng trắng khó chịu.
+
+Khi nút được hiển thị:
+
+- Tự động cân bằng grid.
+- Không gây tràn.
+
+Lời chào:
+
+- Mobile portrait nhỏ: icon thiết bị, không có chữ.
+- Tablet portrait hẹp: ưu tiên icon.
+- Landscape đủ rộng: có thể hiển thị lời chào.
+- Desktop: giữ đầy đủ nội dung nếu không ảnh hưởng bố cục.
+
+## 2. Navigation
+
+Bỏ menu Tiến độ học vì nội dung tiến độ sẽ được tích hợp vào Dashboard.
+
+Điều chỉnh sidebar và bottom navigation theo nhóm:
+
+- Trang chủ.
+- Lộ trình học.
+- Kho từ vựng.
+- Ôn tập.
+- Thi thử.
+- Flashcard.
+- Ngữ pháp.
+- Đọc hiểu.
+- Nghe.
+- Cấu hình.
+- Quản lý dữ liệu.
+
+Sắp xếp thứ tự hợp lý, dễ tìm.
+
+Không để các nav item trùng nhiệm vụ.
+
+Không để route hoặc `data-go` trỏ đến trang đã loại bỏ.
+
+# VII. TRANG CHỦ – DASHBOARD LEARNING CENTER
+
+Tái cấu trúc Dashboard.
+
+Mục tiêu: Trang chủ trở thành trung tâm học tập và thống kê, không phải trang giới thiệu tất cả dữ liệu ứng dụng.
+
+## 1. Loại bỏ khỏi Dashboard
+
+Không tiếp tục hiển thị các phần:
+
+- Alphabet A–Z.
+- Khám phá từ vựng theo chữ cái.
+- Thống kê thư viện từ vựng chi tiết.
+- Các thông tin không liên quan trực tiếp đến hoạt động học.
+
+Không xóa dữ liệu hoặc chức năng quản lý từ vựng. Chỉ thay đổi vị trí hiển thị.
+
+## 2. Dashboard mới
+
+Bố trí theo thứ tự:
+
+A. Learning overview:
+
+- Tổng hoạt động học tập.
+- Độ chính xác.
+- Nội dung đến hạn.
+- Mục tiêu hôm nay.
+
+B. Continue learning:
+
+- Nội dung đang học.
+- Bài học gần nhất.
+- Những nội dung cần ôn.
+- Nút Tiếp tục học.
+
+C. TOEIC progress:
+
+- Listening.
+- Reading.
+- 7 Parts.
+- Các kỹ năng cần củng cố.
+
+D. Learning activity:
+
+- Tiến độ học.
+- Lịch ôn tập.
+- Mục tiêu kỹ năng.
+- Phân tích kết quả.
+
+E. Quick actions:
+
+- Vocabulary.
+- Practice.
+- Flashcard.
+- Mock Test.
+
+## 3. Tiến độ học tập
+
+Không giữ menu Progress độc lập.
+
+Tích hợp những phần hữu ích của trang Progress vào Dashboard.
+
+Không được tạo ID HTML trùng lặp.
+
+Nếu chuyển nội dung từ `page-progress`, phải kiểm tra toàn bộ hàm render và event handler đang sử dụng ID đó.
+
+Những phân tích dài có thể được thu gọn hoặc mở rộng trong một khu vực riêng.
+
+Không loại bỏ bất kỳ dữ liệu, phép tính hoặc chỉ số đang được theo dõi.
+
+# VIII. MENU LỘ TRÌNH HỌC
+
+Tái cấu trúc `page-foundation`.
+
+## 1. Danh sách chính
+
+Mỗi bài học chỉ hiển thị:
+
+- Level.
+- Tiêu đề.
+- Mục tiêu.
+- Tiến độ.
+- Trạng thái.
+
+Không trình bày toàn bộ giải thích, examples và exercises ngay trên danh sách.
+
+## 2. Modal xem trước
+
+Khi click bài học:
+
+Mở modal chứa:
+
+- Tên bài.
+- Mục tiêu học tập.
+- Kiến thức trọng tâm.
+- Examples.
+- Những phần học sẽ thực hiện.
+- Số câu hỏi.
+- Tiến độ hiện tại.
+
+Có nút:
+
+- Bắt đầu học.
+- Tiếp tục học.
+- Đóng.
+
+Chỉ khi click Bắt đầu học hoặc Tiếp tục học mới mở nội dung thực hành.
+
+## 3. Data source
+
+Sử dụng dữ liệu gốc hiện có:
+
+- `data/learning-path/pre-a1-a1.json`
+- `data/learning-path/b1-c1.json`
+- Các Foundation Reading/Listening.
+- Các objective maps.
+
+Không tự sáng tác lại chương trình học.
+
+Không đổi lesson ID, thứ tự và evidence rules.
+
+# IX. KHO TỪ VỰNG
+
+Giữ định hướng hai khu vực đã được thống nhất.
+
+## 1. Desktop
+
+Bên trái:
+
+- Search.
+- Filter.
+- Vocabulary cards.
+- Result count.
+
+Bên phải:
+
+- Topic cards.
+- A–Z.
+
+Các khu vực danh sách có scroll riêng.
+
+Không để A–Z đẩy khu vực tìm từ vựng xuống quá thấp.
+
+## 2. Mobile/tablet
+
+- Search dễ sử dụng.
+- Topic list gọn.
+- Vocabulary list là nội dung ưu tiên.
+- A–Z không chiếm quá nhiều chiều cao.
+- Không xuất hiện horizontal overflow ngoài khu vực bảng cần thiết.
+
+## 3. Selected state – yêu cầu mới nhất
+
+Đặc biệt chú ý:
+
+Hiện có CSS ép `.topic-disc-title` và một số thành phần selected về `font-weight:400`.
+
+Phải khôi phục trạng thái Bold vốn có của thiết kế.
+
+Yêu cầu:
+
+- Giữ nguyên kiểu chữ.
+- Giữ nguyên font-size.
+- Giữ nguyên kích thước.
+- Giữ nguyên vị trí icon.
+- Giữ nguyên padding.
+- Giữ nguyên border-radius.
+- Giữ nguyên cấu trúc DOM.
+- Không dịch chuyển thẻ khi click.
+- Chỉ làm nền bên trong đậm hơn nhẹ để biểu thị đang chọn.
+
+Áp dụng tương tự cho desktop và mobile.
+
+Không tạo cấu trúc card khác khi active.
+
+Không tự thay kiểu chữ đang Bold thành Regular.
+
+# X. MENU ÔN TẬP
+
+Giữ nguyên toàn bộ logic học hiện có.
+
+Tối ưu:
+
+- Question presentation.
+- Answer choices.
+- Feedback.
+- Explanation.
+- Review history.
+- Learning progress.
+- Practice navigation.
+
+Các nội dung giải thích dài có thể mở rộng trong vùng riêng.
+
+Không làm toàn bộ trang dài chỉ vì một câu hỏi có nhiều phần giải thích.
+
+Không thay đổi:
+
+- Question identity.
+- Choice identity.
+- Scoring.
+- Answer key.
+- Retry logic.
+- Attempt history.
+- Progress persistence.
+
+# XI. THI THỬ TOEIC VÀ KẾT QUẢ
+
+## 1. Question Map
+
+Hiện tại:
+
+- Desktop sidebar khoảng 208px.
+- Grid đang có các cấu hình ghi đè không đồng nhất.
+- Mobile có CSS ghi đè lẫn nhau giữa 5, 8 và 10 cột.
+
+Phải thống nhất lại.
+
+Desktop:
+
+- Sidebar bản đồ khoảng 240–260px, tùy chiều rộng thật.
+- Nút câu hỏi 36–40px.
+- Khoảng cách 6–8px.
+- Grid tự thích nghi.
+- Scroll độc lập.
+- Không làm câu hỏi chính bị thu hẹp quá mức.
+
+Tablet/mobile:
+
+- Map nằm ở vị trí hợp lý, không bó hẹp.
+- Tự tính số cột theo chiều rộng.
+- Mục tiêu 8–10 cột trên mobile nếu không gây nhỏ nút.
+- Kích thước nút dễ chạm.
+- Có vùng cuộn riêng nếu map dài.
+- Không ảnh hưởng scroll của câu hỏi chính.
+
+## 2. Submission
+
+Hiện tại hàm `submitMockExam()` sử dụng `window.confirm()`.
+
+Loại bỏ hộp thoại xác nhận trình duyệt.
+
+Khi nhấn Nộp bài:
+
+- Xác định số câu đã trả lời.
+- Xác định số câu bỏ trống.
+- Câu bỏ trống tính là chưa đúng như logic hiện tại.
+- Hiển thị Toast.
+
+Ví dụ:
+
+`Đã nộp bài · 12/25 câu đã trả lời · 13 câu bỏ trống được tính là chưa đúng.`
+
+Sau đó hiển thị kết quả.
+
+Không thay đổi scoring hoặc `scoreMockExam()`.
+
+Toast phải xuất hiện tốt trên desktop và mobile.
+
+## 3. Result score circle
+
+Điều chỉnh vòng tròn độ chính xác:
+
+- Thu nhỏ nhãn CHÍNH XÁC.
+- Giảm letter-spacing khi cần.
+- Căn giữa.
+- Không để chữ tràn vào vòng tròn.
+- Giữ nguyên hình dạng, gradient và màu sắc.
+- Không làm biến dạng card.
+
+Kiểm thử tại kích thước nhỏ nhất 320px.
+
+# XII. FLASHCARD
+
+Tái cấu trúc màn hình chọn chủ đề.
+
+## 1. Mặc định
+
+Khi mở menu Flashcard:
+
+- Không tự động vào phiên học ngay.
+- Mặc định là chế độ Học tổng hợp.
+- Hiển thị thống kê và CTA bắt đầu phiên học tổng hợp.
+
+## 2. Topic navigation
+
+Danh sách chủ đề được trình bày thành các card/menu rõ ràng.
+
+Khi click chủ đề:
+
+Mở modal cho phép lựa chọn.
+
+Modal hiển thị:
+
+- Tên chủ đề.
+- Mô tả.
+- Số từ.
+- Tiến độ học hoặc mức độ ghi nhớ nếu có.
+
+Nút:
+
+`Bắt đầu học 10 từ`
+
+Chỉ bắt đầu khi người học xác nhận.
+
+## 3. Data safety
+
+Giữ nguyên:
+
+- Fixed 10 words.
+- SRS.
+- Due scheduling.
+- Flashcard mastery.
+- Wrong-answer handling.
+- Progress.
+- History.
+- Review algorithm.
+
+Không làm thay đổi dữ liệu học khi chỉ mở modal xem trước.
+
+# XIII. GRAMMAR – READING – LISTENING
+
+Ba menu này phải dùng chung một hệ thống giao diện.
+
+## 1. Library view
+
+Mỗi bài chỉ hiển thị những thông tin cần thiết:
+
+- Part.
+- Topic.
+- Level.
+- Title.
+- Learning objective.
+- Số câu.
+- Progress.
+
+Không hiển thị toàn bộ passage, transcript, exercises trên card.
+
+## 2. Preview modal
+
+Grammar:
+
+- Chủ điểm.
+- Formula.
+- Explanation.
+- Examples.
+- Tips.
+- Số câu.
+
+Reading:
+
+- Part.
+- Document type.
+- Topic.
+- Word count.
+- Vocabulary.
+- Số câu hỏi.
+
+Listening:
+
+- Part.
+- Dạng nghe.
+- Topic.
+- Segments.
+- Vocabulary.
+- Số câu hỏi.
+
+## 3. Start learning
+
+Chỉ khi click nút Học bài/Bắt đầu học mới gọi các hàm:
+
+- `openGrammarLesson()`.
+- `openReadingDetail()`.
+- `openListeningDetail()`.
+
+Điều chỉnh sao cho phần preview không tự mở bài tập, không ghi nhận attempt và không tự thay đổi tiến độ.
+
+Khi bắt đầu học, giữ nguyên UI luyện tập và thuật toán hiện tại.
+
+# XIV. SETTINGS
+
+Tái cấu trúc thành các nhóm:
+
+1. Giao diện.
+2. Cỡ chữ.
+3. Nhắc học.
+4. Hành vi học tập.
+5. Âm thanh và giọng đọc.
+6. Robot Buddy.
+7. Lưu trữ và riêng tư.
+
+Dùng accordion hoặc card có thể thu gọn.
+
+Giữ toàn bộ giá trị hiện tại.
+
+Không tự reset thiết lập khi thay đổi UI.
+
+# XV. DATA MANAGEMENT – SỬA LỖI TRẮNG DỮ LIỆU
+
+Đây là hạng mục P0.
+
+## 1. Nguyên nhân kiến trúc đã xác định
+
+Trong `app.js`, `loadData()` đang tải đồng thời nhiều nguồn:
+
+- Manifest.
+- 26 vocabulary shards.
+- Categories.
+- Grammar.
+- Reading.
+- Listening.
+- Foundation.
+- Foundation Reading.
+- Foundation Listening.
+- Placement.
+- Objective maps.
+- Các nguồn dữ liệu liên quan.
+
+Nhiều tài nguyên được tải trong cùng một nhóm `Promise.all()`.
+
+Cuối quá trình mới thực hiện:
+
+`renderDictionary(); renderDataTable(); renderGrammarLibrary(); renderReadingLibrary(); renderListeningLibrary();`
+
+Như vậy, nếu một tài nguyên bắt buộc bị lỗi, một số module có thể không render được, kể cả khi dữ liệu từ vựng cốt lõi đã tải thành công.
+
+Không được coi đây đơn thuần là lỗi CSS responsive.
+
+## 2. Refactor data initialization
+
+Phân chia thành các tầng độc lập:
+
+### Core Vocabulary
+
+- Load manifest.
+- Validate version.
+- Load 26 shards.
+- Validate fingerprint.
+- Validate IDs.
+- Validate headwords.
+- Validate count.
+- Load personal vocabulary.
+- Restore relevant local data.
+
+Khi core vocabulary hoàn thành:
+
+- Render Kho từ vựng.
+- Render Quản lý dữ liệu.
+- Hiển thị số lượng thật.
+
+### Learning Libraries
+
+Tách:
+
+- Grammar.
+- Reading.
+- Listening.
+- Foundation.
+- Placement.
+- Objective maps.
+
+Dùng cơ chế error isolation phù hợp.
+
+Nếu Reading lỗi, không được làm trắng Vocabulary và Data Management.
+
+Nếu Grammar lỗi, không làm trắng các module khác.
+
+### Learner Data
+
+Khôi phục tiến độ và history độc lập.
+
+Không làm mất dữ liệu khi một module gặp lỗi.
+
+Không thực hiện migration thiếu điều kiện.
+
+## 3. Error handling
+
+Phải phân biệt:
+
+- Core vocabulary failed.
+- Learning library failed.
+- IndexedDB failed.
+- Personal vocabulary failed.
+- Release mismatch.
+- Service Worker cache mismatch.
+
+Có trạng thái loading, success và error rõ ràng.
+
+Không render một thư viện rỗng giả như đang có dữ liệu.
+
+Nếu core vocabulary không hợp lệ, báo lỗi chính xác.
+
+Không được tự bỏ qua dữ liệu lỗi chỉ để trang hiển thị.
+
+## 4. Data management UI
+
+Desktop:
+
+- Toolbar gọn.
+- Search.
+- Bộ lọc nâng cao.
+- Table có scroll riêng.
+
+Mobile:
+
+- List/card view.
+- Không ép bảng rộng gây vỡ màn hình.
+- Search và filter dễ thao tác.
+- Các thao tác sửa/xóa có vùng bấm phù hợp.
+
+Không thay đổi quyền sửa dữ liệu gốc và bản cá nhân.
+
+# XVI. ROBOT BUDDY
+
+Không tạo robot mới.
+
+Không tải ảnh Internet.
+
+Giữ SVG hiện tại.
+
+## 1. Loại bỏ nội dung dưới trạng thái Offline
+
+Xóa khối `.robot-local-note.robot-privacy-details` nằm dưới khu vực chat.
+
+Giữ phần trạng thái hoạt động ở header nếu cần.
+
+## 2. Animation
+
+Cần làm biểu cảm thấy rõ hơn ngay trên launcher và trong cửa sổ chat.
+
+Tái sử dụng:
+
+- `data-emotion`.
+- robot eye.
+- pupil.
+- eyebrows.
+- mouth.
+- cheeks.
+- antenna.
+
+Các trạng thái cần thể hiện:
+
+- Happy.
+- Thinking.
+- Analyzing.
+- Listening.
+- Speaking.
+- Celebrate.
+- Caring.
+- Concerned.
+- Surprised.
+- Sleepy.
+- Idle.
+
+## 3. Trigger
+
+Biểu cảm phải tương ứng với thao tác người học:
+
+- Mở Robot Buddy.
+- Đang nghe người học.
+- Đang trả lời.
+- Trả lời đúng.
+- Sai liên tiếp.
+- Hoàn thành mục tiêu.
+- Không hoạt động.
+- Ngủ.
+- Thức dậy.
+
+Không trigger quá thường xuyên.
+
+Không chạy animation liên tục gây hao pin.
+
+Giữ hệ thống behavior policy, cooldown và privacy hiện tại.
+
+# XVII. RESPONSIVE ACCEPTANCE
+
+Bắt buộc kiểm tra các kích thước:
+
+| Environment | Viewport |
+|---|---|
+| Small mobile | 320×700 |
+| Mobile | 360×800 |
+| Mobile | 390×844 |
+| Large mobile | 430×932 |
+| iPad portrait | 768×1024 |
+| Tablet portrait | 834×1112 |
+| Tablet landscape | 1024×768 |
+| Laptop | 1366×768 |
+| Desktop | 1440×900 |
+| Large desktop | 1920×1080 |
+
+Không chỉ kiểm tra trang chủ.
+
+Phải kiểm thử từng menu và các modal.
+
+Kiểm tra:
+
+- No horizontal page overflow.
+- No hidden primary controls.
+- No clipped modal.
+- No overlapping navigation.
+- No empty grid tracks.
+- No broken scrolling.
+- No inaccessible buttons.
+- No duplicate IDs.
+- No JS errors.
+- No layout shifts khi dữ liệu tải.
+
+# XVIII. REGRESSION TESTING
+
+Sử dụng các test hiện có:
+
+- `tools/tests/uiux-browser-regression.mjs`
+- `tools/tests/uiux-mobile-regression.mjs`
+- `tools/tests/robot-buddy-behavior.mjs`
+- `tools/tests/flashcard-fixed-batch.mjs`
+- Các data regression suites.
+- Các test initialization/navigation/PWA.
+
+Có thể bổ sung test mới.
+
+Bắt buộc kiểm tra:
+
+1. Navigation tất cả menu.
+2. Dashboard progress.
+3. Lộ trình preview và start.
+4. Vocabulary card/modal.
+5. Selected state typography.
+6. Mobile dictionary render.
+7. Flashcard exactly 10.
+8. Flashcard topic preview.
+9. Grammar preview.
+10. Reading preview.
+11. Listening preview.
+12. Mock question map.
+13. Mock unanswered scoring.
+14. Mock toast.
+15. Score circle responsive.
+16. Settings persistence.
+17. Data management rendering.
+18. Data load failure isolation.
+19. IndexedDB preservation.
+20. Robot emotion states.
+21. SW cache revision.
+22. Manifest/version synchronization.
+
+## Startup / DOM guard
+
+Một helper `$()` chỉ lấy một node.
+
+Không bao giờ:
+
+- Iterate `$()` như collection.
+- Gọi `.map()`, `.some()`, `.filter()` trên kết quả của `$()`.
+- Dùng single-node helper thay cho `querySelectorAll()`.
+
+Collection operation phải dùng `$$()` hoặc helper tương đương trả về array.
+
+Phải kiểm tra các lỗi:
+
+`tiles is not iterable`
+
+Và các lỗi DOM collection liên quan.
+
+## Data test
+
+Không sửa baseline để né thất bại.
+
+Đặc biệt, nếu Batch 034 hiện đang fail do baseline 1.491 từ không khớp candidate 1.573 từ, phải giữ nguyên bằng chứng lỗi và tách thành blocker data riêng.
+
+Không được tùy tiện thay đổi baseline, fingerprints hoặc releaseAdditionIds.
+
+# XIX. CACHE VÀ RELEASE SYNCHRONIZATION
+
+Đây là UI-only restructuring.
+
+Giữ:
+
+- `APP_RELEASE_VERSION`.
+- HTML `app-release`.
+- Manifest version.
+- Module release query.
+- Service Worker VERSION.
+
+Chỉ cập nhật UI cache revision theo quy trình hiện có khi CSS/JS/HTML thay đổi.
+
+Sử dụng script hiện có nếu phù hợp, đặc biệt kiểm tra:
+
+- `tools/sync-version.py`.
+- Quy tắc đồng bộ release.
+- `UI_CACHE_REVISION` trong `sw.js`.
+
+Không để thiết bị giữ CSS/JS cũ sau cập nhật.
+
+Không tự tăng data version nếu không có thay đổi data release được phê duyệt.
+
+Không claim offline acceptance chỉ dựa trên CI.
+
+# XX. IMPLEMENTATION PLAN – MỘT BATCH DUY NHẤT
+
+Thực hiện theo trình tự:
+
+### Phase 1 – Audit
+
+- Đọc latest candidate HEAD.
+- Xác nhận file inventory.
+- Tìm các duplicate CSS overrides.
+- Tìm các handler phụ thuộc ID.
+- Kiểm tra source startup và IndexedDB.
+- Lập dependency map.
+
+Không quét lại các nội dung không cần thiết nhiều lần.
+
+### Phase 2 – Application Architecture
+
+- Tái cấu trúc scroll.
+- Tái cấu trúc header.
+- Tái cấu trúc navigation.
+- Sắp xếp lại Dashboard.
+- Tích hợp Progress.
+
+### Phase 3 – Learning Modules
+
+- Foundation.
+- Dictionary.
+- Practice.
+- Mock.
+- Flashcard.
+- Grammar.
+- Reading.
+- Listening.
+
+Dùng chung các component và preview modal phù hợp.
+
+### Phase 4 – System Modules
+
+- Settings.
+- Data Management.
+- Startup/load isolation.
+- Robot Buddy.
+
+### Phase 5 – Responsive and Design System
+
+- Laptop.
+- Desktop.
+- Mobile.
+- Tablet.
+- iPad.
+- Portrait.
+- Landscape.
+
+### Phase 6 – Regression
+
+Chạy đầy đủ các kiểm thử.
+
+Sửa những lỗi do batch tạo ra.
+
+Không dừng sau một lần sửa CSS nếu còn test fail.
+
+### Phase 7 – Final Review
+
+Rà soát toàn bộ diff.
+
+Xác nhận:
+
+- Không có thay đổi data ngoài phạm vi.
+- Không có schema migration ngoài phạm vi.
+- Không có answer key changes.
+- Không có Mock eligibility changes.
+- Không có duplicate DOM IDs.
+- Không còn route dead.
+- Không còn CSS rules mâu thuẫn.
+- Không có module bị mất chức năng.
+
+# XXI. EXPECTED FILE SCOPE
+
+Ưu tiên chỉnh sửa những file sau khi cần thiết:
+
+- `index.html`
+- `assets/js/app.js`
+- `assets/js/robot-buddy.js` nếu cần điều chỉnh state/behavior
+- `assets/css/app.css`
+- `assets/css/design-system.css`
+- `assets/css/friendly-study.css`
+- `sw.js`
+- Các file test liên quan.
+- Có thể tạo module JavaScript dùng chung nếu thực sự cần thiết.
+
+Không thay đổi JSON data, question bank, answer keys, manifest data hoặc IndexedDB schema chỉ để phục vụ giao diện.
+
+Nếu cần tạo module mới, phải đưa vào đúng dependency, cache và regression tests.
+
+# XXII. DELIVERABLES
+
+Sau khi hoàn thành, phải báo cáo đầy đủ:
+
+## 1. Git
+
+- Candidate starting SHA.
+- Candidate final SHA.
+- Các commit được tạo.
+- Changed-file inventory.
+- Không có thay đổi main.
+
+## 2. UI implementation
+
+Liệt kê từng module đã hoàn thành.
+
+Phân biệt:
+
+- Implemented.
+- Partially implemented.
+- Blocked.
+
+Không báo PASS cho chức năng chưa kiểm thử.
+
+## 3. QA
+
+Cung cấp:
+
+- Test command.
+- Pass/fail.
+- Browser viewport.
+- Các lỗi còn lại.
+- Những test bị skipped.
+
+## 4. Data safety
+
+Xác nhận cụ thể:
+
+- Vocabulary IDs unchanged.
+- Headwords unchanged.
+- Question IDs unchanged.
+- Choice IDs unchanged.
+- Answer keys unchanged.
+- Scoring unchanged.
+- Mock eligibility unchanged.
+- IndexedDB schema unchanged.
+
+Chỉ xác nhận khi có bằng chứng.
+
+## 5. PWA
+
+Báo cáo:
+
+- Release version.
+- UI_CACHE_REVISION.
+- Cache synchronization.
+- SW registration/install status.
+- Những gì đã test thực tế.
+- Những gì chưa được xác nhận trên thiết bị.
+
+## 6. Commit and deployment
+
+Commit các thay đổi hoàn chỉnh trên `candidate` theo quy trình GitHub hiện có.
+
+Nếu GitHub cần người dùng cấp quyền hoặc xác nhận thao tác, hãy dừng ở bước đó và yêu cầu xác nhận.
+
+Không merge main.
+
+Không deploy production.
+
+Không tạo FullSource/Patch nếu không được yêu cầu.
+
+Không tuyên bố production acceptance.
+
+---
+
+# FINAL INSTRUCTION
+
+Đây là nhiệm vụ triển khai thực tế, không phải yêu cầu viết báo cáo tư vấn.
+
+Không chỉ trả lời bằng thiết kế đề xuất.
+
+Không chỉ tạo một file CSS mới rồi kết luận hoàn thành.
+
+Không bỏ qua những module ít phổ biến như Data Management, Settings hoặc Robot Buddy.
+
+Không yêu cầu người dùng xác nhận lại từng module.
+
+Hãy thực hiện toàn bộ batch trong phạm vi được cho phép, ưu tiên tái sử dụng source và giữ nguyên logic đang chạy.
+
+Mục tiêu cuối cùng:
+
+**Một TOEIC Dictionary có giao diện thống nhất, hiện đại, mượt mà, chuyên nghiệp trên mọi thiết bị; nội dung học tập được bố trí khoa học; thao tác đơn giản; cuộn trang hợp lý; không mất dữ liệu; không phát sinh regression.**
+
+Chỉ kết thúc khi đã hoàn thành implementation, regression testing và báo cáo đầy đủ các bằng chứng kiểm chứng.
