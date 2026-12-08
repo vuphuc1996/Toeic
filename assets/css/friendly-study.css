@@ -2707,7 +2707,7 @@ body #page-dictionary .topic-disc.active{
   background:var(--ds-color-surface)!important;
   box-shadow:0 0 0 1px var(--ds-color-brand),0 4px 12px rgba(20,48,90,.055)!important;
 }
-body #page-dictionary .topic-disc.active .topic-disc-title{color:var(--ds-color-ink)!important;font-weight:500!important}
+body #page-dictionary .topic-disc.active .topic-disc-title{color:var(--ds-color-ink)!important;font-weight:400!important}
 body #page-dictionary .topic-disc.active .topic-disc-count{
   color:var(--ds-color-muted)!important;background:transparent!important;border-color:transparent!important;font-weight:400!important;
 }
@@ -2720,14 +2720,14 @@ body #page-dictionary .dictionary-filter-chip.active{
   color:var(--ds-color-ink)!important;box-shadow:0 0 0 1px var(--ds-color-brand)!important;
 }
 body #page-dictionary .dictionary-filter-chip.selected>span,
-body #page-dictionary .dictionary-filter-chip.active>span{color:var(--ds-color-ink)!important;font-weight:500!important}
+body #page-dictionary .dictionary-filter-chip.active>span{color:var(--ds-color-ink)!important;font-weight:400!important}
 body #page-dictionary .dictionary-filter-chip.selected small,
 body #page-dictionary .dictionary-filter-chip.active small{color:var(--ds-color-muted)!important;font-weight:400!important}
 body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected{
   border-color:var(--ds-color-brand)!important;background:var(--ds-color-surface-subtle)!important;
   color:var(--ds-color-ink)!important;box-shadow:0 0 0 1px var(--ds-color-brand)!important;
 }
-body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected .letter-mark{color:var(--ds-color-ink)!important;font-weight:500!important}
+body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected .letter-mark{color:var(--ds-color-ink)!important;font-weight:400!important}
 body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected .letter-count{color:var(--ds-color-muted)!important;font-weight:400!important}
 
 /* Keep the greeting rail compact without reserving a text-sized grid track. */

@@ -97,8 +97,22 @@ try{
   });
   assert.equal(topicState.activeBackground,topicState.idleBackground,'Selected topic must not get a blue or filled background');
   assert.notEqual(topicState.activeBorder,topicState.idleBorder,'Selected topic remains identifiable by its border');
-  assert.ok(topicState.titleWeight<=500,'Selected topic title must keep normal text weight');
-  assert.ok(topicState.countWeight<=400,'Selected topic count must stay neutral');
+  assert.equal(topicState.titleWeight,400,'Selected topic title must use regular weight; the colored border alone indicates selection.');
+  assert.equal(topicState.countWeight,400,'Selected topic count must remain regular weight.');
+  const alphabetTile=page.locator('#page-dictionary .dictionary-alphabet-grid .letter-tile:not([disabled])').first();
+  await alphabetTile.click();
+  await page.waitForFunction(()=>document.querySelector('#page-dictionary .dictionary-alphabet-grid .letter-tile.selected'));
+  const alphabetWeight=await page.locator('#page-dictionary .dictionary-alphabet-grid .letter-tile.selected .letter-mark').evaluate(node=>Number(getComputedStyle(node).fontWeight));
+  assert.equal(alphabetWeight,400,'Selected alphabet letter must remain regular weight; the border carries the active state.');
+
+  await page.setViewportSize({width:1366,height:900});
+  await page.waitForFunction(()=>document.querySelector('.topbar-actions')?.dataset.deviceGreetingMode==='full');
+  const desktopTopic=page.locator('#page-dictionary #topicShowcase .topic-disc[data-topic]').nth(1);
+  await desktopTopic.click();
+  await page.waitForFunction(()=>document.querySelector('#topicShowcase .topic-disc.active[aria-pressed="true"]'));
+  const desktopTopicWeight=await page.locator('#topicShowcase .topic-disc.active .topic-disc-title').evaluate(node=>Number(getComputedStyle(node).fontWeight));
+  assert.equal(desktopTopicWeight,400,'Selected desktop topic card must use regular text weight as well.');
+
   assert.ok(pageErrors.length===0,'Mobile navigation must not raise runtime exceptions: '+pageErrors.join(' | '));
 
   console.log(JSON.stringify({
