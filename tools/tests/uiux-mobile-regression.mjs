@@ -71,6 +71,11 @@ try{
   assert.ok(dictionaryState.cards>0,'Mobile dictionary cards are rendered, not just the selected menu marker');
   assert.equal(dictionaryState.active,true,'Mobile navigation reflects the active Vocabulary page');
 
+  await page.locator('#dictionaryFilterDisclosure > summary').click();
+  await page.waitForFunction(()=>{
+    const rail=document.querySelector('#dictionaryTopicRail');
+    return !!rail&&rail.getClientRects().length>0&&getComputedStyle(rail).display!=='none';
+  },{timeout:10000});
   const topic=page.locator('#page-dictionary #dictionaryTopicRail .dictionary-filter-chip[data-topic]').nth(1);
   await topic.click();
   await page.waitForFunction(()=>document.querySelector('#dictionaryTopicRail .dictionary-filter-chip.selected[aria-pressed="true"]'));
