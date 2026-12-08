@@ -88,6 +88,14 @@ jobs:
           TOEIC_BASE_URL=http://127.0.0.1:4173 node tools/tests/uiux-browser-regression.mjs
       - name: Flashcard fixed-10 contract
         run: node tools/tests/flashcard-fixed-batch.mjs
+      - name: UI/UX focused contracts — Robot Buddy, privacy and motion
+        run: |
+          node tools/tests/robot-buddy.mjs
+          node tools/tests/robot-buddy-streaming.mjs
+          node tools/tests/robot-buddy-layout.mjs
+          node tools/tests/robot-learning-insights.mjs
+          node tools/tests/robot-buddy-data-boundary.mjs
+          node tools/tests/robot-progress-dashboard.mjs
       - name: Unit tests — baseline_ids
         run: python -m unittest discover -s tools/tests -p 'test_baseline_ids.py' -v
       - name: Unit tests — patch_data
