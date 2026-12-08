@@ -11,7 +11,7 @@ import { recordFoundationListeningAttempt, summarizeFoundationListening } from '
 import { recordAlphabetSoundPractice, summarizeAlphabetSoundProgress } from './alphabet-sound-progress.js?__release=2.96.5';
 import { buildMockQuestionSchedule, getMockScheduledQuestion, getMockTransitionLeadIn, getMockQuestionTimeRemaining } from './mock-flow.js?__release=2.96.5';
 import { detectLegacyReleaseAdditionRepair } from './vocabulary-release-integrity.js?__release=2.96.5';
-import { createRobotBuddy } from './robot-buddy.js?__release=2.96.5';
+import { createRobotBuddy, ROBOT_BEHAVIOR_POLICY, getRobotIdleDelayForPage, isRobotLearningPage, classifyRobotInteraction, detectRobotRapidTapPattern, advanceRobotAnswerStreak, accrueRobotStudyFocus } from './robot-buddy.js?__release=2.96.5';
 import { renderAdditionalFlashSenses } from './flashcard-senses.js?__release=2.96.5';
 import { getLearnerFacingRelatedGlossaryDefinition } from './related-glossary-quality.js?__release=2.96.5';
 import { createLearnerBackup, validateLearnerBackup } from './learner-data-backup.js?__release=2.96.5';
@@ -373,11 +373,16 @@ let robotSpeakingTimer = null;
 let robotStreamState = null;
 let robotBuddyMuted = false;
 let robotSleepTimer = null;
-let robotConfusionTimer = null;
-let robotRapidClickTimes = [];
-let robotStudyStartedAt = 0;
-let robotLastStudyActivityAt = 0;
-let robotTiredReactionAt = 0;
+let robotTransientEmotionTimer = null;
+let robotFocusTimer = null;
+let robotRapidTapSamples = [];
+let robotStudyFocusMs = 0;
+let robotStudySampleAt = 0;
+let robotLastMeaningfulActivityAt = 0;
+let robotRestCooldownUntil = 0;
+let robotWrongAnswerStreak = 0;
+let robotCorrectAnswerStreak = 0;
+let robotPendingNudgeReason = 'check-in';
 let learningLevelAnimationFrame = 0;
 let scrollRevealObserver = null;
 let scrollRevealMutationObserver = null;
@@ -1849,6 +1854,7 @@ async function confirmSinglePracticeResult({openReview=true}={}){
     state.pendingSinglePractice=null;
     if(!openReview){state.practiceReviewPending=false;state.autoAdvanceWaiting=false;state.autoAdvanceCancelled=true;clearAutoAdvance();}
     await savePracticeSession();closeAssessmentResultModal();renderReminderStatus();
+    recordRobotAnswerOutcome(pending.correct);
     if(openReview)openPracticeReviewModal(state.lastFeedback);
     else{renderQuestion();$('#nextQuestionButton').disabled=!state.questionAnswered;updateAutoAdvanceUI();}
     const savedWordProgress=state.progress[pending.wordId];if(pending.correct&&savedWordProgress?.streak===3)
@@ -2787,6 +2793,7 @@ async function confirmFlashQuizResult(){
   state.flashProgress[answer.id]=progress;
  }
  await dbSet('flashProgress',state.flashProgress);
+ recordRobotAnswerBatch(pending.answers);
 
  const good=pending.answers.filter(item=>item.correct);
  const wrong=pending.answers.filter(item=>!item.correct);
@@ -2834,11 +2841,11 @@ function bindResponsiveHeaderLayout(){
   const tablet=window.matchMedia('(min-width:641px) and (max-width:1120px)');
   const mobile=window.matchMedia('(max-width:640px)');
   const portrait=window.matchMedia('(orientation:portrait)');
+  const compactPortrait=window.matchMedia('(orientation:portrait) and (max-width:900px)');
   const hostProperties=['display','grid-template-columns','justify-content','align-items','width','min-width','max-width','flex','gap'];
   const childProperties=['display','grid-column','flex','flex-grow','flex-shrink','flex-basis','width','min-width','max-width','height'];
   const clearProperties=(node,properties)=>node&&properties.forEach(property=>node.style.removeProperty(property));
   const apply=()=>{
-    // CSS owns every size and display decision. JavaScript exposes only live viewport state.
     clearProperties(host,hostProperties);
     clearProperties(host.querySelector('.global-search'),childProperties);
     clearProperties(host.querySelector('.device-greeting'),childProperties);
@@ -2846,12 +2853,18 @@ function bindResponsiveHeaderLayout(){
     const isPortrait=portrait.matches;
     document.body.dataset.viewportOrientation=isPortrait?'portrait':'landscape';
     host.dataset.responsiveHeaderLayout=mobile.matches?'mobile':tablet.matches?'tablet':'desktop';
+    const railWidth=Math.round(host.getBoundingClientRect().width);
+    host.dataset.deviceGreetingMode=compactPortrait.matches||railWidth<340?'icon':'full';
   };
   apply();
-  [tablet,mobile,portrait].forEach(query=>{
+  [tablet,mobile,portrait,compactPortrait].forEach(query=>{
     if(typeof query.addEventListener==='function')query.addEventListener('change',apply);
     else query.addListener?.(apply);
   });
+  if(typeof ResizeObserver!=='undefined'){
+    const observer=new ResizeObserver(apply);
+    observer.observe(host);
+  }
   window.addEventListener('resize',apply,{passive:true});
 }
 const SCROLL_REVEAL_SELECTOR='.page > .panel,.page > .toeic-progress-panel,.page > .dictionary-workspace,.page .metric-card,.page .topic-disc,.page .toeic-part-card';
@@ -2862,6 +2875,9 @@ function observeScrollReveal(root){
   root.querySelectorAll?.(SCROLL_REVEAL_SELECTOR).forEach(node=>nodes.push(node));
   nodes.forEach(node=>{
     if(node.dataset.scrollRevealBound==='true')return;
+    const ownerPage=node.closest('.page');
+    if(ownerPage&&!ownerPage.classList.contains('active'))return;
+    if(!node.getClientRects().length||getComputedStyle(node).display==='none')return;
     node.dataset.scrollRevealBound='true';
     node.classList.add('scroll-reveal-pending');
     scrollRevealObserver.observe(node);
@@ -2895,14 +2911,15 @@ function initializeScrollReveal(){
       }
     });
   },{threshold:0.08,rootMargin:'0px 0px -36px 0px'});
-  observeScrollReveal(pageContent);
+  const activePage=pageContent.querySelector('.page.active');
+  if(activePage)observeScrollReveal(activePage);
   if(typeof MutationObserver!=='undefined'){
     scrollRevealMutationObserver=new MutationObserver(records=>{
       const changedPages=new Set();
       records.forEach(record=>{
         if(!record.addedNodes?.length)return;
         const page=record.target.closest?.('.page');
-        if(page)changedPages.add(page);
+        if(page?.classList.contains('active'))changedPages.add(page);
       });
       changedPages.forEach(page=>observeScrollReveal(page));
     });
@@ -3803,6 +3820,7 @@ async function confirmPracticeBatchResult(){
     return;
   }
   state.pendingPracticeBatch=null;closeAssessmentResultModal();batch.render(batch.id);renderToeicPartInsights();
+  if(!(batch.kind==='listening'&&batch.item.editorialStatus==='reserve-pending-independent-review'))recordRobotAnswerBatch(result.records);
   const correct=result.records.filter(row=>row.correct).length,accuracy=Math.round(correct/Math.max(1,result.records.length)*100);
   toast(`Đã chấm ${result.committed} câu. Đáp án và giải thích đã mở.`);
 }
@@ -3851,6 +3869,7 @@ function confirmFoundationAssessmentResult(){
     throw new Error('Không thể lưu kết quả Foundation trên thiết bị. Lựa chọn tạm vẫn được giữ; hãy thử xác nhận lại.');
   }
   state[progressKey]=nextProgress;
+  recordRobotAnswerBatch(questions.map(q=>({correct:draft[q.id]===Number(q.answerIndex)})));
   delete state.foundationAssessmentDrafts[key];saveFoundationAssessmentDrafts();state.pendingFoundationAssessment=null;closeAssessmentResultModal();openFoundationLesson(lessonId);renderFoundationPath();
   toast('Đã lưu kết quả Foundation và mở phần xem lại.');
 }
@@ -4550,7 +4569,18 @@ function setRobotLauncherEmotion(emotion='happy'){
   const allowed=['happy','sleepy','greeting','look-left','look-right','confused','tired','motivation','caring'];
   const launcher=$('#quickHelpLauncher');
   if(launcher)launcher.dataset.emotion=allowed.includes(emotion)?emotion:'happy';
+}function setRobotTransientEmotion(emotion='happy',duration=1800){
+  if(robotTransientEmotionTimer)clearTimeout(robotTransientEmotionTimer);
+  setRobotEmotion(emotion);
+  setRobotLauncherEmotion(emotion);
+  robotTransientEmotionTimer=setTimeout(()=>{
+    robotTransientEmotionTimer=null;
+    const fallback=$('#quickHelpPanel')&&!$('#quickHelpPanel').hidden?'listening':'happy';
+    setRobotEmotion(fallback);
+    setRobotLauncherEmotion(fallback);
+  },Math.max(250,Number(duration)||1800));
 }
+
 function closeRobotSettings(){
   const popover=$('#robotSettingsPopover'),button=$('#robotGearButton');
   if(popover)popover.hidden=true;
@@ -4599,35 +4629,89 @@ function wakeRobotBuddy(){
   }
   scheduleRobotSleep(300000);
 }
-function reactToRapidClicks(event){
-  if(event?.type!=='pointerdown')return;
-  const control=event.target?.closest?.('button,a,[role="button"]');
-  if(!control||control.closest('#quickHelp'))return;
-  const now=Date.now();
-  robotRapidClickTimes=robotRapidClickTimes.filter(time=>now-time<1800);
-  robotRapidClickTimes.push(now);
-  if(robotRapidClickTimes.length<7)return;
-  robotRapidClickTimes=[];
-  setRobotLauncherEmotion('confused');
-  if(robotConfusionTimer)clearTimeout(robotConfusionTimer);
-  robotConfusionTimer=setTimeout(()=>{
-    const launcher=$('#quickHelpLauncher');
-    if(launcher?.dataset.emotion==='confused')setRobotLauncherEmotion('happy');
-  },1500);
+function getRobotInteractionScope(event){
+  const target=event?.target?.nodeType===1?event.target:event?.target?.parentElement;
+  if(!target||target.closest('#quickHelp'))return 'companion';
+  if(target.closest('.mobile-bottom-nav,[data-page],[data-go],[data-menu-toggle],[data-group-page]'))return 'navigation';
+  const ownerPage=target.closest('.page')||(['scroll','wheel'].includes(event?.type)?document.querySelector('.page.active'):null);
+  const page=ownerPage?.id?.replace(/^page-/,'')||state.activePage;
+  const isAnswerAction=Boolean(target.closest('[data-flash-answer],[data-reading-choice],[data-listening-choice],[data-grammar-choice],[data-placement-answer],[data-foundation-answer],[data-foundation-application-answer],[data-foundation-reading-answer],[data-foundation-listening-answer]'));
+  const isControl=Boolean(target.closest('button,a,input,select,textarea,[contenteditable="true"],[role="button"]'));
+  const isReadingContent=Boolean(target.closest('.reading-passage,.reading-document-card,.flashcard-front-panel,.flashcard-details-panel,.mock-question-card'));
+  return classifyRobotInteraction({
+    page,eventType:event?.type,insideLearningPage:Boolean(ownerPage?.classList.contains('active')),
+    isAnswerAction,isControl,isReadingContent
+  });
 }
-function trackRobotStudyFatigue(){
-  const learningPages=new Set(['dictionary','flashcards','practice','grammar','reading','listening','foundation']);
-  if(!learningPages.has(state.activePage))return;
+function robotControlSignature(target){
+  const control=target?.closest?.('button,a,[role="button"]');
+  if(!control)return String(state.activePage)+':surface';
+  const keys=['topic','letter','filterRemove','flashTopic','go','page','menuToggle'];
+  for(const key of keys)if(control.dataset?.[key])return String(state.activePage)+':'+key+':'+control.dataset[key];
+  const label=String(control.getAttribute('aria-label')||control.title||control.textContent||'').replace(/\s+/g,' ').trim().toLowerCase().slice(0,44);
+  return String(state.activePage)+':'+String(control.id||control.className?.toString().split(' ')[0]||'control')+':'+label;
+}
+function reactToRapidClicks(event,scope='study'){
+  if(event?.type!=='pointerdown'||(scope!=='study'&&scope!=='ambient'))return;
+  const target=event.target?.nodeType===1?event.target:event.target?.parentElement;
+  const page=target?.closest?.('.page');
+  if(!target||!page?.classList.contains('active')||target.closest('#quickHelp,input,textarea,select,[contenteditable="true"]'))return;
+  if(target.closest('[data-flash-answer],[data-reading-choice],[data-listening-choice],[data-grammar-choice],[data-foundation-answer],[data-foundation-reading-answer],[data-foundation-listening-answer],[data-foundation-application-answer],[data-placement-answer]'))return;
+  const now=Date.now(),signature=robotControlSignature(target);
+  const result=detectRobotRapidTapPattern(robotRapidTapSamples,{at:now,page:state.activePage,signature},now);
+  robotRapidTapSamples=result.samples;
+  if(result.triggered)setRobotTransientEmotion('confused',1800);
+}
+function trackRobotStudyFatigue(now=Date.now()){
+  const snapshot=accrueRobotStudyFocus({
+    focusedMs:robotStudyFocusMs,sampleAt:robotStudySampleAt,lastActivityAt:robotLastMeaningfulActivityAt,
+    now,page:state.activePage,visible:!document.hidden,focused:document.hasFocus()
+  });
+  robotStudyFocusMs=snapshot.focusedMs;
+  robotStudySampleAt=snapshot.sampleAt;
+  if(!snapshot.active||now<robotRestCooldownUntil)return false;
+  if(robotStudyFocusMs<ROBOT_BEHAVIOR_POLICY.focusedStudyFatigueMs)return false;
+  robotStudyFocusMs=0;
+  robotRestCooldownUntil=now+ROBOT_BEHAVIOR_POLICY.tiredCooldownMs;
+  setRobotTransientEmotion('tired',4800);
+  robotPendingNudgeReason='rest';
+  if(robotCanNudge())showRobotIdleNudge('rest');
+  else scheduleRobotIdle(60000);
+  return true;
+}
+function scheduleRobotFocusSample(){
+  if(robotFocusTimer||!robotLastMeaningfulActivityAt)return;
+  robotFocusTimer=setTimeout(()=>{
+    robotFocusTimer=null;
+    trackRobotStudyFatigue(Date.now());
+    if(!document.hidden&&document.hasFocus()&&Date.now()-robotLastMeaningfulActivityAt<=ROBOT_BEHAVIOR_POLICY.attentionWindowMs)scheduleRobotFocusSample();
+  },ROBOT_BEHAVIOR_POLICY.focusSampleIntervalMs);
+}
+function recordRobotStudyActivity(){
   const now=Date.now();
-  if(now-robotLastStudyActivityAt>180000)robotStudyStartedAt=now;
-  robotLastStudyActivityAt=now;
-  if(!robotStudyStartedAt||now-robotStudyStartedAt<25*60*1000||now-robotTiredReactionAt<15*60*1000)return;
-  robotTiredReactionAt=now;
-  setRobotLauncherEmotion('tired');
-  window.setTimeout(()=>{
-    const launcher=$('#quickHelpLauncher');
-    if(launcher?.dataset.emotion==='tired')setRobotLauncherEmotion('happy');
-  },1800);
+  trackRobotStudyFatigue(now);
+  robotLastMeaningfulActivityAt=now;
+  robotStudySampleAt=now;
+  wakeRobotBuddy();
+  hideRobotIdleNudge();
+  scheduleRobotFocusSample();
+  scheduleRobotSleep(ROBOT_BEHAVIOR_POLICY.sleepAfterMs);
+  scheduleRobotIdle(getRobotIdleDelayForPage(state.activePage));
+}
+function recordRobotAnswerOutcome(correct){
+  const result=advanceRobotAnswerStreak({correct:robotCorrectAnswerStreak,wrong:robotWrongAnswerStreak},Boolean(correct));
+  robotCorrectAnswerStreak=result.streak.correct;
+  robotWrongAnswerStreak=result.streak.wrong;
+  if(result.reaction==='celebrate')setRobotTransientEmotion('celebrate',1500);
+  else if(result.reaction==='concerned')setRobotTransientEmotion('concerned',1900);
+  else if(result.reaction==='encouragement'){
+    setRobotTransientEmotion('caring',2600);
+    robotPendingNudgeReason='encouragement';
+    scheduleRobotIdle(90000);
+  }
+}
+function recordRobotAnswerBatch(records=[]){
+  for(const record of records||[])recordRobotAnswerOutcome(Boolean(record?.correct));
 }
 function robotReadSettings(){
   try{
@@ -4985,7 +5069,8 @@ function setQuickHelpOpen(open){
   launcher.title=open?'Ẩn Robot Buddy':'Mở Robot Buddy';
   if(open){hideRobotIdleNudge();robotShowWelcome();launcher.classList.remove('has-update');setRobotEmotion('greeting');$('#robotChatInput')?.focus({preventScroll:true});}
   else{
-    scheduleRobotIdle(90000);scheduleRobotSleep(300000);
+    if(robotLastMeaningfulActivityAt)scheduleRobotIdle(getRobotIdleDelayForPage(state.activePage));
+    scheduleRobotSleep(ROBOT_BEHAVIOR_POLICY.sleepAfterMs);
     if(returnFocusToLauncher)launcher.focus?.({preventScroll:true});
   }
 }
@@ -4994,6 +5079,7 @@ function hideRobotIdleNudge(){const node=$('#robotIdleNudge');if(node)node.hidde
 function robotCanNudge(){
   if(document.hidden||!document.hasFocus())return false;
   if(robotBuddyMuted||Date.now()<robotIdleSnoozeUntil)return false;
+  if(!isRobotLearningPage(state.activePage)||!robotLastMeaningfulActivityAt)return false;
   if($('#quickHelp')?.hidden||$('#quickHelpPanel')&&!$('#quickHelpPanel').hidden)return false;
   if(learningFocusState.active)return false;
   if(state.activePage==='mock'&&state.mockExam?.status==='active')return false;
@@ -5004,57 +5090,97 @@ function robotCanNudge(){
   if(active&&active.matches('input,textarea,select,[contenteditable="true"]'))return false;
   if(window.speechSynthesis?.speaking||window.speechSynthesis?.pending)return false;
   const now=Date.now();robotIdleNoticeTimes=robotIdleNoticeTimes.filter(time=>now-time<3600000);
-  return robotIdleNoticeTimes.length<3;
+  return robotIdleNoticeTimes.length<ROBOT_BEHAVIOR_POLICY.maxNudgesPerHour;
 }
-function scheduleRobotIdle(delay=90000){
+function scheduleRobotIdle(delay=getRobotIdleDelayForPage(state.activePage)){
   if(robotIdleTimer)clearTimeout(robotIdleTimer);
-  if(robotBuddyMuted)return;
+  if(robotBuddyMuted||!robotLastMeaningfulActivityAt||!isRobotLearningPage(state.activePage))return;
   const now=Date.now();robotIdleNoticeTimes=robotIdleNoticeTimes.filter(time=>now-time<3600000);
-  if(robotIdleNoticeTimes.length>=3){const wait=Math.max(1000,robotIdleNoticeTimes[0]+3600000-now+1000);robotIdleTimer=setTimeout(()=>scheduleRobotIdle(90000),wait);return;}
+  if(robotIdleNoticeTimes.length>=ROBOT_BEHAVIOR_POLICY.maxNudgesPerHour){
+    const wait=Math.max(60000,robotIdleNoticeTimes[0]+3600000-now+1000);
+    robotIdleTimer=setTimeout(()=>scheduleRobotIdle(getRobotIdleDelayForPage(state.activePage)),wait);return;
+  }
   robotIdleTimer=setTimeout(()=>{
-    if(!robotCanNudge()){scheduleRobotIdle(30000);return;}
-    showRobotIdleNudge();
+    if(!robotCanNudge()){scheduleRobotIdle(60000);return;}
+    showRobotIdleNudge(robotPendingNudgeReason);
   },Math.max(1000,delay));
 }
-function showRobotIdleNudge(){
+function showRobotIdleNudge(reason='check-in'){
   const root=$('#robotIdleNudge'),message=$('#robotIdleMessage');if(!root||!message||!robotBuddyEngine)return;
-  const category=robotIdleStage===0?'caring':robotIdleStage===1?'encouragement':'caring';
   const context=getRobotAppContext();
-  if(context.currentItem){
-    message.textContent=getRobotContextualNudge(category);
+  if(reason==='rest'){
+    message.textContent='Mình thấy bạn đã tập trung khoảng 25 phút. Nghỉ mắt, thư giãn một chút rồi mình học tiếp nhé!';
+    setRobotEmotion('caring');
+  }else if(reason==='encouragement'){
+    message.textContent='Một vài câu vừa rồi khá thử thách. Mình thử chậm lại, tìm từ khóa và loại trừ từng lựa chọn nhé!';
+    setRobotEmotion('concerned');
   }else{
-    const insights=getRobotLearningInsightsNow();
-    if(insights?.hasEvidence&&insights.totals.review>0&&robotIdleStage===0){
-      message.textContent=`Bạn đang có ${insights.totals.review} mục đến hạn ôn trên thiết bị. Khi thuận tiện, hãy mở mình và hỏi “Tiến độ học của tôi” nhé!`;
-    }else if(insights?.hasEvidence&&insights.totals.practice>0&&robotIdleStage===1){
-      message.textContent=`Mình thấy có ${insights.totals.practice} mục nên luyện thêm theo kết quả đã lưu. Bạn cứ học từng phần nhỏ nhé!`;
-    }else{message.textContent=robotBuddyEngine.pick(category);}
+    const category=robotIdleStage===0?'caring':'encouragement';
+    if(context.currentItem){
+      message.textContent=getRobotContextualNudge(category);
+    }else{
+      const insights=getRobotLearningInsightsNow();
+      if(insights?.hasEvidence&&insights.totals.review>0&&robotIdleStage===0){
+        message.textContent='Bạn đang có '+insights.totals.review+' mục đến hạn ôn trên thiết bị. Khi thuận tiện, hãy mở mình và hỏi “Tiến độ học của tôi” nhé!';
+      }else if(insights?.hasEvidence&&insights.totals.practice>0&&robotIdleStage===1){
+        message.textContent='Mình thấy có '+insights.totals.practice+' mục nên luyện thêm theo kết quả đã lưu. Bạn cứ học từng phần nhỏ nhé!';
+      }else{message.textContent=robotBuddyEngine.pick(category);}
+    }
+    setRobotEmotion(robotIdleStage===0?'caring':'motivation');
   }
-  root.hidden=false;setRobotEmotion(robotIdleStage===1?'motivation':'caring');
+  robotPendingNudgeReason='check-in';
+  root.hidden=false;
   const glance=robotIdleStage===1?'look-right':'look-left';
   setRobotLauncherEmotion(glance);
-  window.setTimeout(()=>{const launcher=$('#quickHelpLauncher');if(launcher?.dataset.emotion===glance)setRobotLauncherEmotion(robotIdleStage===1?'motivation':'caring');},700);
+  window.setTimeout(()=>{const launcher=$('#quickHelpLauncher');if(launcher?.dataset.emotion===glance)setRobotLauncherEmotion(reason==='rest'?'tired':'happy');},700);
   robotIdleNoticeTimes.push(Date.now());robotIdleStage=Math.min(2,robotIdleStage+1);
   if(robotNudgeTimer)clearTimeout(robotNudgeTimer);
-  robotNudgeTimer=setTimeout(()=>{hideRobotIdleNudge();scheduleRobotIdle(robotIdleStage===1?300000:600000);},14000);
+  robotNudgeTimer=setTimeout(()=>{
+    hideRobotIdleNudge();
+    scheduleRobotIdle(getRobotIdleDelayForPage(state.activePage));
+  },ROBOT_BEHAVIOR_POLICY.nudgeDurationMs);
 }
 function robotActivity(event){
-  if(event?.target?.closest?.('#quickHelp'))return;
-  reactToRapidClicks(event);trackRobotStudyFatigue();wakeRobotBuddy();
-  hideRobotIdleNudge();
-  scheduleRobotIdle(90000);
+  const scope=getRobotInteractionScope(event);
+  if(scope==='companion')return;
+  if(scope==='navigation'){
+    hideRobotIdleNudge();wakeRobotBuddy();scheduleRobotSleep(ROBOT_BEHAVIOR_POLICY.sleepAfterMs);
+    return;
+  }
+  if(scope==='ambient'){
+    reactToRapidClicks(event,scope);
+    return;
+  }
+  if(scope!=='study'&&scope!=='answer')return;
+  reactToRapidClicks(event,scope);
+  recordRobotStudyActivity();
 }
 function initializeRobotIdleWatchers(){
   const onActivity=event=>robotActivity(event);
   ['pointerdown','keydown','touchstart','wheel','scroll'].forEach(type=>document.addEventListener(type,onActivity,{passive:true,capture:true}));
   document.addEventListener('visibilitychange',()=>{
     hideRobotIdleNudge();
-    if(!document.hidden){scheduleRobotIdle(90000);scheduleRobotSleep(300000);}
-    else{if(robotIdleTimer)clearTimeout(robotIdleTimer);if(robotSleepTimer)clearTimeout(robotSleepTimer);}
+    if(!document.hidden){
+      scheduleRobotSleep(ROBOT_BEHAVIOR_POLICY.sleepAfterMs);
+      if(robotLastMeaningfulActivityAt&&Date.now()-robotLastMeaningfulActivityAt<=ROBOT_BEHAVIOR_POLICY.attentionWindowMs){
+        robotStudySampleAt=Date.now();scheduleRobotFocusSample();
+        scheduleRobotIdle(getRobotIdleDelayForPage(state.activePage));
+      }
+    }else{
+      if(robotIdleTimer)clearTimeout(robotIdleTimer);
+      if(robotSleepTimer)clearTimeout(robotSleepTimer);
+      if(robotFocusTimer)clearTimeout(robotFocusTimer);
+      robotFocusTimer=null;robotStudySampleAt=Date.now();
+    }
   });
-  window.addEventListener('focus',()=>{scheduleRobotIdle(90000);wakeRobotBuddy();});
-  window.addEventListener('blur',()=>{if(robotIdleTimer)clearTimeout(robotIdleTimer);if(robotSleepTimer)clearTimeout(robotSleepTimer);hideRobotIdleNudge();});
-  scheduleRobotIdle(90000);scheduleRobotSleep(300000);
+  window.addEventListener('focus',()=>{scheduleRobotSleep(ROBOT_BEHAVIOR_POLICY.sleepAfterMs);});
+  window.addEventListener('blur',()=>{
+    if(robotIdleTimer)clearTimeout(robotIdleTimer);
+    if(robotSleepTimer)clearTimeout(robotSleepTimer);
+    if(robotFocusTimer)clearTimeout(robotFocusTimer);
+    robotFocusTimer=null;robotStudySampleAt=Date.now();hideRobotIdleNudge();
+  });
+  scheduleRobotSleep(ROBOT_BEHAVIOR_POLICY.sleepAfterMs);
 }
 function handleRobotChoice(choice){
   if(choice!=='start'&&choice!=='skip')return;
@@ -5096,7 +5222,7 @@ function toggleRobotMute(){
   updateRobotMuteToggle();
   hideRobotIdleNudge();
   if(robotBuddyMuted&&robotIdleTimer){clearTimeout(robotIdleTimer);robotIdleTimer=null;}
-  if(!robotBuddyMuted)scheduleRobotIdle(90000);
+  if(!robotBuddyMuted&&robotLastMeaningfulActivityAt)scheduleRobotIdle(getRobotIdleDelayForPage(state.activePage));
 }
 function detectDeviceProfile(){
   const ua=String(navigator.userAgent||'');

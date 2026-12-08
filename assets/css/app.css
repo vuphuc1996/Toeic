@@ -1652,3 +1652,20 @@ body.google-search-open{overflow:hidden}
   #learningLevelProgress{transition:none}
   .robot-gear-button{transition:none}
 }
+
+/* Robot Buddy: distinct, brief reactions for attentive listening and response milestones. */
+.robot-head-svg .robot-pupil{transition:transform .24s cubic-bezier(.2,.75,.25,1),opacity .2s ease}
+.robot-head-svg .robot-eye{transition:transform .22s ease}
+.robot-head-svg[data-emotion="listening"] .robot-antenna-light{animation:robot-attentive-pulse .9s ease-in-out infinite}
+.robot-head-svg[data-emotion="speaking"] .robot-mouth-smile{transform-origin:50% 50%;animation:robot-mouth-talk .2s ease-in-out infinite alternate}
+.robot-head-svg[data-emotion="motivation"]{animation:robot-encourage-bob .72s ease-in-out 2}
+.robot-head-svg[data-emotion="concerned"] .robot-brow-left{transform:translateY(2px) rotate(10deg);transform-origin:39px 40px}
+.robot-head-svg[data-emotion="resting"] .robot-eye{transform:scaleY(.18) translateY(4px)}
+.robot-head-svg[data-emotion="resting"] .robot-pupil{opacity:0}
+@keyframes robot-attentive-pulse{0%,100%{opacity:.65;transform:scale(.9)}50%{opacity:1;transform:scale(1.22)}}
+@keyframes robot-encourage-bob{0%,100%{transform:translateY(0) rotate(0)}35%{transform:translateY(-3px) rotate(-3deg)}70%{transform:translateY(-1px) rotate(2deg)}}
+@media(prefers-reduced-motion:reduce){
+  .robot-head-svg[data-emotion="listening"] .robot-antenna-light,
+  .robot-head-svg[data-emotion="speaking"] .robot-mouth-smile,
+  .robot-head-svg[data-emotion="motivation"]{animation:none!important}
+}

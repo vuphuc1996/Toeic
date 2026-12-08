@@ -2689,3 +2689,43 @@ body #page-dictionary .topic-disc-copy > small {
     padding-right:clamp(108px,9vw,132px);
   }
 }
+
+/* Responsive header: keep the device identity only when the available rail can carry it. */
+.topbar-actions[data-device-greeting-mode="icon"] .device-greeting{
+  display:grid!important;place-items:center;justify-self:end;width:38px!important;
+  min-width:38px!important;max-width:38px;height:38px;min-height:38px;
+  padding:0!important;gap:0!important;overflow:hidden;border-radius:11px;
+}
+.topbar-actions[data-device-greeting-mode="icon"] .device-greeting-copy{display:none!important}
+.topbar-actions[data-device-greeting-mode="icon"] .device-greeting-icon{display:grid;flex:0 0 25px;width:25px;height:25px;margin:0}
+.topbar-actions[data-device-greeting-mode="full"] .device-greeting-copy{display:grid!important}
+.topbar-actions[data-device-greeting-mode="full"] .device-greeting{min-width:0}
+
+/* Vocabulary selection is communicated by the card outline, not blue/bold copy. */
+body #page-dictionary .topic-disc.active{
+  border:1.5px solid var(--ds-color-brand)!important;
+  background:var(--ds-color-surface)!important;
+  box-shadow:0 0 0 1px var(--ds-color-brand),0 4px 12px rgba(20,48,90,.055)!important;
+}
+body #page-dictionary .topic-disc.active .topic-disc-title{color:var(--ds-color-ink)!important;font-weight:600!important}
+body #page-dictionary .topic-disc.active .topic-disc-count{
+  color:var(--ds-color-muted)!important;background:transparent!important;border-color:transparent!important;font-weight:600!important;
+}
+body #page-dictionary .topic-disc.active .topic-disc-indicator{
+  border-color:var(--ds-color-brand)!important;background:var(--ds-color-surface-subtle)!important;color:var(--ds-color-muted)!important;
+}
+body #page-dictionary .dictionary-filter-chip.selected,
+body #page-dictionary .dictionary-filter-chip.active{
+  border-color:var(--ds-color-brand)!important;background:var(--ds-color-surface)!important;
+  color:var(--ds-color-ink)!important;box-shadow:0 0 0 1px var(--ds-color-brand)!important;
+}
+body #page-dictionary .dictionary-filter-chip.selected>span,
+body #page-dictionary .dictionary-filter-chip.active>span{color:var(--ds-color-ink)!important;font-weight:600!important}
+body #page-dictionary .dictionary-filter-chip.selected small,
+body #page-dictionary .dictionary-filter-chip.active small{color:var(--ds-color-muted)!important;font-weight:500!important}
+body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected{
+  border-color:var(--ds-color-brand)!important;background:var(--ds-color-surface)!important;
+  color:var(--ds-color-ink)!important;box-shadow:0 0 0 1px var(--ds-color-brand)!important;
+}
+body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected .letter-mark{color:var(--ds-color-ink)!important}
+body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected .letter-count{color:var(--ds-color-muted)!important}

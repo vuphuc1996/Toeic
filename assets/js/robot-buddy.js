@@ -266,3 +266,97 @@ export class RobotBuddyEngine {
 export function createRobotBuddy(library, random = Math.random) {
   return new RobotBuddyEngine(library, random);
 }
+
+
+// Companion behavior policy. Pure helpers only; no storage, network or learner-data access.
+export const ROBOT_BEHAVIOR_POLICY = Object.freeze({
+  sleepAfterMs: 5 * 60 * 1000,
+  focusSampleIntervalMs: 30 * 1000,
+  attentionWindowMs: 4 * 60 * 1000,
+  focusedStudyFatigueMs: 25 * 60 * 1000,
+  tiredCooldownMs: 18 * 60 * 1000,
+  nudgeDurationMs: 9 * 1000,
+  maxNudgesPerHour: 2,
+  rapidTapWindowMs: 2200,
+  rapidTapRepeatedTargetCount: 5,
+  rapidTapBurstCount: 8,
+  wrongAnswerConcernedCount: 2,
+  wrongAnswerEncouragementCount: 3,
+  correctAnswerCelebrateCount: 3
+});
+
+const ROBOT_LEARNING_PAGES = new Set([
+  'dictionary','flashcards','practice','grammar','reading','listening','foundation'
+]);
+
+export function isRobotLearningPage(page) {
+  return ROBOT_LEARNING_PAGES.has(String(page || ''));
+}
+
+export function getRobotIdleDelayForPage(page) {
+  return ({
+    dictionary: 8 * 60 * 1000,
+    flashcards: 7 * 60 * 1000,
+    practice: 7 * 60 * 1000,
+    grammar: 8 * 60 * 1000,
+    foundation: 8 * 60 * 1000,
+    reading: 9 * 60 * 1000,
+    listening: 9 * 60 * 1000
+  })[String(page || '')] || 9 * 60 * 1000;
+}
+
+export function classifyRobotInteraction(options = {}) {
+  const page = options.page || '';
+  if (options.isNavigation) return 'navigation';
+  if (!options.insideLearningPage || !isRobotLearningPage(page)) return 'ambient';
+  if (options.isAnswerAction) return 'answer';
+  if (options.eventType === 'scroll' || options.eventType === 'wheel' || options.isControl || options.isReadingContent) return 'study';
+  return 'ambient';
+}
+
+export function detectRobotRapidTapPattern(samples = [], sample = {}, now = Date.now()) {
+  const windowMs = ROBOT_BEHAVIOR_POLICY.rapidTapWindowMs;
+  const page = String(sample.page || '');
+  const signature = String(sample.signature || '');
+  if (!signature) return { samples: [], triggered: false };
+  const recent = (Array.isArray(samples) ? samples : []).filter(item =>
+    item && item.page === page && now >= Number(item.at) && now - Number(item.at) <= windowMs
+  );
+  const next = [...recent, { at: now, page, signature }];
+  const repeated = next.filter(item => item.signature === signature).length;
+  const distinct = new Set(next.map(item => item.signature)).size;
+  const triggered = repeated >= ROBOT_BEHAVIOR_POLICY.rapidTapRepeatedTargetCount ||
+    (next.length >= ROBOT_BEHAVIOR_POLICY.rapidTapBurstCount && distinct <= 2);
+  return { samples: triggered ? [] : next, triggered };
+}
+
+export function advanceRobotAnswerStreak(streak = {}, correct = false) {
+  const previousCorrect = Math.max(0, Number(streak.correct) || 0);
+  const previousWrong = Math.max(0, Number(streak.wrong) || 0);
+  const next = { correct: correct ? previousCorrect + 1 : 0, wrong: correct ? 0 : previousWrong + 1 };
+  let reaction = null;
+  if (next.wrong === ROBOT_BEHAVIOR_POLICY.wrongAnswerConcernedCount) reaction = 'concerned';
+  if (next.wrong >= ROBOT_BEHAVIOR_POLICY.wrongAnswerEncouragementCount) {
+    reaction = 'encouragement';
+    next.wrong = 0;
+  }
+  if (next.correct >= ROBOT_BEHAVIOR_POLICY.correctAnswerCelebrateCount) {
+    reaction = 'celebrate';
+    next.correct = 0;
+  }
+  return { streak: next, reaction };
+}
+
+export function accrueRobotStudyFocus(options = {}) {
+  const focusedMs = Math.max(0, Number(options.focusedMs) || 0);
+  const sampleAt = Math.max(0, Number(options.sampleAt) || 0);
+  const lastActivityAt = Math.max(0, Number(options.lastActivityAt) || 0);
+  const now = Number(options.now) || Date.now();
+  const active = options.visible !== false && options.focused !== false &&
+    isRobotLearningPage(options.page) && lastActivityAt > 0 &&
+    now >= lastActivityAt && now - lastActivityAt <= ROBOT_BEHAVIOR_POLICY.attentionWindowMs;
+  const elapsed = active && sampleAt > 0 && now >= sampleAt
+    ? Math.min(now - sampleAt, ROBOT_BEHAVIOR_POLICY.focusSampleIntervalMs * 1.5)
+    : 0;
+  return { focusedMs: focusedMs + elapsed, sampleAt: now, active };
+}
