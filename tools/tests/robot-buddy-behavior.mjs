@@ -14,6 +14,7 @@ assert.ok(getRobotIdleDelayForPage('practice')<ROBOT_BEHAVIOR_POLICY.sleepAfterM
 assert.ok(getRobotIdleDelayForPage('listening')<ROBOT_BEHAVIOR_POLICY.sleepAfterMs,'Longer listening check-in still occurs before sleep.');
 assert.equal(ROBOT_BEHAVIOR_POLICY.focusedStudyFatigueMs,25*60*1000,'Fatigue is based on 25 minutes of attended study, not page-open time.');
 assert.equal(ROBOT_BEHAVIOR_POLICY.maxNudgesPerHour,2,'Proactive check-ins are capped at two per hour.');
+assert.equal(ROBOT_BEHAVIOR_POLICY.rapidTapCooldownMs,12*1000,'Detected low-purpose tap bursts enter a short cooldown instead of counting as continued study.');
 assert.equal(getRobotIdleDelayForPage('practice'),4*60*1000);
 assert.equal(getRobotIdleDelayForPage('reading'),4.5*60*1000);
 assert.equal(isRobotLearningPage('dictionary'),true);
@@ -39,6 +40,17 @@ const switchedPage=detectRobotRapidTapPattern(
   {at:1300,page:'practice',signature:'same-filter'},1300
 );
 assert.equal(switchedPage.triggered,false,'Taps on different pages are never merged into one burst.');
+
+let burst=[];
+for(let i=0;i<7;i++){
+  const result=detectRobotRapidTapPattern(burst,{at:5000+i*180,page:'dictionary',signature:i%2?'topic-filter':'letter-filter'},5000+i*180);
+  burst=result.samples;
+  assert.equal(result.triggered,false,'Seven quick taps across two controls remain below the burst threshold.');
+}
+const eighth=detectRobotRapidTapPattern(burst,{at:6260,page:'dictionary',signature:'topic-filter'},6260);
+assert.equal(eighth.triggered,true,'Eight rapid taps across no more than two controls are recognized as a low-purpose burst.');
+const broadBrowse=detectRobotRapidTapPattern([],Array.from({length:8},(_,i)=>({at:7000+i*150,page:'dictionary',signature:'control-'+i})).at(-1),8050);
+assert.equal(broadBrowse.triggered,false,'Broad navigation across many distinct controls is not mislabeled as aimless tapping.');
 
 let streak={correct:0,wrong:0};
 let answer=advanceRobotAnswerStreak(streak,false);
@@ -73,4 +85,4 @@ const background=accrueRobotStudyFocus({
 assert.equal(background.active,false,'Hidden tabs do not count as attentive study.');
 assert.equal(background.focusedMs,90000);
 
-console.log('PASS: Robot Buddy behavior policy distinguishes navigation, useful study, unproductive taps, confirmed answer streaks, active study focus, idle sleep and gentle check-ins.');
+console.log('PASS: Robot Buddy behavior policy distinguishes navigation, useful study, rapid-tap bursts/cooldown, confirmed answer streaks, active study focus, idle sleep and gentle check-ins.');
