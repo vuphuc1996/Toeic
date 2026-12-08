@@ -966,7 +966,19 @@ body.has-learning-focus{overflow:hidden}
 @keyframes flash-details-open{from{opacity:.25;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media(max-width:760px){.flashcard-stack.has-approved-art .flashcard-front-layout{grid-template-columns:minmax(0,1fr);}.flashcard-stack .flashcard-art{max-width:100%;max-height:clamp(140px,42vw,230px);}.flashcard-front-panel{min-height:180px;padding:18px;}.flashcard-details-panel{padding:16px;}.learning-focus-content>.modal-content>.learning-detail-surface{padding:14px;gap:13px;}}
 @media(max-width:390px){.flashcard-front-panel{padding:15px;gap:13px;}.flashcard-front-copy h2{font-size:29px;}.flashcard-details-panel{padding:13px;}.learning-focus-content>.modal-content>.learning-detail-surface{padding:11px;}}
-@media(prefers-reduced-motion:reduce){.flashcard-details-panel{animation:none!important;}}
+.flashcard-stack.is-revealed .flashcard-front-panel {
+  animation:flashcard-reveal-cue .38s cubic-bezier(.2,.75,.25,1) both;
+  transform-origin:center center;
+}
+@keyframes flashcard-reveal-cue {
+  0% { transform:perspective(900px) rotateY(0deg) translateY(0); }
+  36% { transform:perspective(900px) rotateY(-5deg) translateY(-1px); }
+  100% { transform:perspective(900px) rotateY(0deg) translateY(0); }
+}
+@media(prefers-reduced-motion:reduce){
+  .flashcard-details-panel,
+  .flashcard-stack.is-revealed .flashcard-front-panel { animation:none!important; }
+}
 
 
 /* v2.34.0 — Listening reserve visibility and two-form readiness */
