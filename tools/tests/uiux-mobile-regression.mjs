@@ -99,14 +99,17 @@ try{
   assert.notEqual(topicState.activeBorder,topicState.idleBorder,'Selected topic remains identifiable by its border');
   assert.equal(topicState.titleWeight,400,'Selected topic title must use regular weight; the colored border alone indicates selection.');
   assert.equal(topicState.countWeight,400,'Selected topic count must remain regular weight.');
-  const alphabetTile=page.locator('#page-dictionary .dictionary-alphabet-grid .letter-tile:not([disabled])').first();
-  await alphabetTile.click();
-  await page.waitForFunction(()=>document.querySelector('#page-dictionary .dictionary-alphabet-grid .letter-tile.selected'));
-  const alphabetWeight=await page.locator('#page-dictionary .dictionary-alphabet-grid .letter-tile.selected .letter-mark').evaluate(node=>Number(getComputedStyle(node).fontWeight));
-  assert.equal(alphabetWeight,400,'Selected alphabet letter must remain regular weight; the border carries the active state.');
-
   await page.setViewportSize({width:1366,height:900});
   await page.waitForFunction(()=>document.querySelector('.topbar-actions')?.dataset.deviceGreetingMode==='full');
+  await page.waitForFunction(()=>{
+    const panel=document.querySelector('#page-dictionary .dictionary-alphabet-grid');
+    return !!panel&&panel.getClientRects().length>0&&getComputedStyle(panel).display!=='none';
+  },{timeout:10000});
+  const alphabetTile=page.locator('#page-dictionary .dictionary-alphabet-grid .letter-tile:not(.letter-tile-all):not([disabled])').first();
+  await alphabetTile.click();
+  await page.waitForFunction(()=>document.querySelector('#page-dictionary .dictionary-alphabet-grid .letter-tile.selected:not(.letter-tile-all)'));
+  const alphabetWeight=await page.locator('#page-dictionary .dictionary-alphabet-grid .letter-tile.selected:not(.letter-tile-all) .letter-mark').evaluate(node=>Number(getComputedStyle(node).fontWeight));
+  assert.equal(alphabetWeight,400,'Selected alphabet letter must remain regular weight; the border carries the active state.');
   const desktopTopic=page.locator('#page-dictionary #topicShowcase .topic-disc[data-topic]').nth(1);
   await desktopTopic.click();
   await page.waitForFunction(()=>document.querySelector('#topicShowcase .topic-disc.active[aria-pressed="true"]'));
