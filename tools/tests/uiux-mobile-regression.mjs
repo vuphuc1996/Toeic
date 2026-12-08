@@ -28,18 +28,21 @@ try{
       mode:document.querySelector('.topbar-actions')?.dataset.deviceGreetingMode,
       copy:getComputedStyle(document.querySelector('.device-greeting-copy')).display,
       icon:getComputedStyle(document.querySelector('.device-greeting-icon')).display,
-      railWidth:Math.round(document.querySelector('.topbar-actions')?.getBoundingClientRect().width||0)
+      railWidth:Math.round(document.querySelector('.topbar-actions')?.getBoundingClientRect().width||0),
+      deviceWidth:Math.round(document.querySelector('.device-greeting')?.getBoundingClientRect().width||0)
     }));
     assert.equal(state.mode,expected,JSON.stringify({width,height,...state}));
     if(expected==='icon'){
       assert.equal(state.copy,'none','Portrait/small header must hide the greeting text and OS label');
       assert.notEqual(state.icon,'none','Icon-only mode keeps the device identity icon visible');
+      assert.ok(state.deviceWidth<=44,'Icon-only mode must not reserve a text-width greeting column: '+JSON.stringify({width,height,...state}));
     }else{
       assert.notEqual(state.copy,'none','Landscape or roomy header must retain greeting and OS text');
     }
     return state;
   };
 
+  await checkGreeting(320,700,'icon');
   await checkGreeting(390,844,'icon');
   await checkGreeting(768,1024,'icon');
   await checkGreeting(834,390,'full');
@@ -70,6 +73,19 @@ try{
   assert.ok(dictionaryState.count.length>0,'Dictionary result count is rendered');
   assert.ok(dictionaryState.cards>0,'Mobile dictionary cards are rendered, not just the selected menu marker');
   assert.equal(dictionaryState.active,true,'Mobile navigation reflects the active Vocabulary page');
+
+  // Re-enter Vocabulary through the actual touch navigation; it must repaint after repeated route changes.
+  await page.locator('.mobile-bottom-nav [data-page="dashboard"]').click();
+  await page.waitForFunction(()=>document.querySelector('#page-dashboard')?.classList.contains('active'),{timeout:10000});
+  await page.locator('.mobile-bottom-nav [data-page="dictionary"]').click();
+  await page.waitForFunction(()=>{
+    const root=document.querySelector('#page-dictionary');
+    const workspace=root?.querySelector('.dictionary-workspace');
+    const firstCard=root?.querySelector('.dictionary-word-card');
+    return root?.classList.contains('active')&&workspace&&firstCard&&
+      workspace.getBoundingClientRect().width>0&&getComputedStyle(workspace).display!=='none'&&
+      Number(getComputedStyle(workspace).opacity)>.95;
+  },{timeout:15000});
 
   await page.locator('#dictionaryFilterDisclosure > summary').click();
   await page.waitForFunction(()=>{
