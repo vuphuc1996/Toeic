@@ -953,6 +953,23 @@ try {
   assert.equal(flashTopicMetrics.horizontalOverflow,false,'Flashcard topic grid must not overflow horizontally');
   assert.equal(flashTopicMetrics.allTopicIcon,'#icon-topic-all','Flashcard All icon matches the Vocabulary All topic icon');
 
+  // The reveal is a small 3D cue on the existing front card plus the existing meaning panel; no layout flip or data changes.
+  await page.emulateMedia({reducedMotion:'no-preference'});
+  await page.locator('#flashTopicGrid [data-flash-topic="ALL"]').click();
+  await page.waitForSelector('#flashcardStage .flashcard-stack:not(.is-revealed)',{timeout:10000});
+  await page.locator('#flashcardStage [data-flash-flip]').click();
+  await page.waitForSelector('#flashcardStage .flashcard-stack.is-revealed .flashcard-details-panel',{timeout:10000});
+  const revealMotion=await page.evaluate(()=>{
+    const front=document.querySelector('#flashcardStage .flashcard-stack.is-revealed .flashcard-front-panel');
+    const details=document.querySelector('#flashcardStage .flashcard-details-panel');
+    return {front:front?getComputedStyle(front).animationName:'',details:details?getComputedStyle(details).animationName:''};
+  });
+  assert.match(revealMotion.front,/flashcard-reveal-cue/,'Revealing a word adds a subtle 3D transition to the existing card');
+  assert.match(revealMotion.details,/flash-details-open/,'The meaning panel keeps its soft entrance animation');
+  await page.locator('#flashSessionActions [data-flash-exit]').click();
+  await page.waitForFunction(()=>document.querySelector('#learningFocusBackdrop')?.hidden===true,{timeout:10000});
+  await page.emulateMedia({reducedMotion:'reduce'});
+
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="settings"]').click());
   await page.waitForSelector('#reminderEnabled');
   const settingsMetrics=await page.evaluate(()=>{
