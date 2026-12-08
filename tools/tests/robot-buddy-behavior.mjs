@@ -49,8 +49,18 @@ for(let i=0;i<7;i++){
 }
 const eighth=detectRobotRapidTapPattern(burst,{at:6260,page:'dictionary',signature:'topic-filter'},6260);
 assert.equal(eighth.triggered,true,'Eight rapid taps across no more than two controls are recognized as a low-purpose burst.');
-const broadBrowse=detectRobotRapidTapPattern([],Array.from({length:8},(_,i)=>({at:7000+i*150,page:'dictionary',signature:'control-'+i})).at(-1),8050);
-assert.equal(broadBrowse.triggered,false,'Broad navigation across many distinct controls is not mislabeled as aimless tapping.');
+let broadBrowseSamples=[];
+let broadBrowse={samples:broadBrowseSamples,triggered:false};
+for(let i=0;i<8;i++){
+  broadBrowse=detectRobotRapidTapPattern(
+    broadBrowseSamples,
+    {at:7000+i*150,page:'dictionary',signature:'control-'+i},
+    7000+i*150
+  );
+  broadBrowseSamples=broadBrowse.samples;
+  assert.equal(broadBrowse.triggered,false,'Broad navigation across many distinct controls is not mislabeled as aimless tapping.');
+}
+assert.equal(broadBrowseSamples.length,8,'Distinct purposeful controls remain in the rolling sample without triggering a confused reaction.');
 
 let streak={correct:0,wrong:0};
 let answer=advanceRobotAnswerStreak(streak,false);
@@ -84,5 +94,8 @@ const background=accrueRobotStudyFocus({
 });
 assert.equal(background.active,false,'Hidden tabs do not count as attentive study.');
 assert.equal(background.focusedMs,90000);
+
+assert.ok(activityBlock.includes('if(reactToRapidClicks(event,scope))return;'), 'A detected rapid-tap burst must not be recorded as meaningful study activity.');
+assert.ok(appText.includes('robotRapidTapCooldownUntil=now+ROBOT_BEHAVIOR_POLICY.rapidTapCooldownMs'), 'The app runtime enforces the low-purpose interaction cooldown.');
 
 console.log('PASS: Robot Buddy behavior policy distinguishes navigation, useful study, rapid-tap bursts/cooldown, confirmed answer streaks, active study focus, idle sleep and gentle check-ins.');
