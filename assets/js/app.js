@@ -376,6 +376,7 @@ let robotSleepTimer = null;
 let robotTransientEmotionTimer = null;
 let robotFocusTimer = null;
 let robotRapidTapSamples = [];
+let robotRapidTapCooldownUntil = 0;
 let robotStudyFocusMs = 0;
 let robotStudySampleAt = 0;
 let robotLastMeaningfulActivityAt = 0;
@@ -4663,15 +4664,28 @@ function robotControlSignature(target){
   return String(state.activePage)+':'+String(control.id||control.className?.toString().split(' ')[0]||'control')+':'+label;
 }
 function reactToRapidClicks(event,scope='study'){
-  if(event?.type!=='pointerdown'||(scope!=='study'&&scope!=='ambient'))return;
+  if(event?.type!=='pointerdown'||(scope!=='study'&&scope!=='ambient'))return false;
   const target=event.target?.nodeType===1?event.target:event.target?.parentElement;
   const page=target?.closest?.('.page');
-  if(!target||!page?.classList.contains('active')||target.closest('#quickHelp,input,textarea,select,[contenteditable="true"]'))return;
-  if(target.closest('[data-flash-answer],[data-reading-choice],[data-listening-choice],[data-grammar-choice],[data-foundation-answer],[data-foundation-reading-answer],[data-foundation-listening-answer],[data-foundation-application-answer],[data-placement-answer]'))return;
-  const now=Date.now(),signature=robotControlSignature(target);
+  if(!target||!page?.classList.contains('active')||target.closest('#quickHelp,input,textarea,select,[contenteditable="true"]'))return false;
+  if(target.closest('[data-flash-answer],[data-reading-choice],[data-listening-choice],[data-grammar-choice],[data-foundation-answer],[data-foundation-reading-answer],[data-foundation-listening-answer],[data-foundation-application-answer],[data-placement-answer]'))return false;
+  const now=Date.now();
+  if(now<robotRapidTapCooldownUntil){
+    robotRapidTapCooldownUntil=now+ROBOT_BEHAVIOR_POLICY.rapidTapCooldownMs;
+    return true;
+  }
+  const signature=robotControlSignature(target);
   const result=detectRobotRapidTapPattern(robotRapidTapSamples,{at:now,page:state.activePage,signature},now);
   robotRapidTapSamples=result.samples;
-  if(result.triggered)setRobotTransientEmotion('confused',1800);
+  if(result.triggered){
+    robotRapidTapCooldownUntil=now+ROBOT_BEHAVIOR_POLICY.rapidTapCooldownMs;
+    robotLastMeaningfulActivityAt=0;
+    robotStudySampleAt=now;
+    if(robotFocusTimer){clearTimeout(robotFocusTimer);robotFocusTimer=null;}
+    setRobotTransientEmotion('confused',1800);
+    return true;
+  }
+  return false;
 }
 function trackRobotStudyFatigue(now=Date.now()){
   const snapshot=accrueRobotStudyFocus({
@@ -5165,7 +5179,7 @@ function robotActivity(event){
     return;
   }
   if(scope!=='study'&&scope!=='answer')return;
-  reactToRapidClicks(event,scope);
+  if(reactToRapidClicks(event,scope))return;
   recordRobotStudyActivity();
 }
 function initializeRobotIdleWatchers(){
