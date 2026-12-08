@@ -2867,7 +2867,7 @@ function bindResponsiveHeaderLayout(){
   }
   window.addEventListener('resize',apply,{passive:true});
 }
-const SCROLL_REVEAL_SELECTOR='.page > .panel,.page > .toeic-progress-panel,.page > .dictionary-workspace,.page .metric-card,.page .topic-disc,.page .toeic-part-card';
+const SCROLL_REVEAL_SELECTOR='.page > .panel,.page > .toeic-progress-panel,.page .metric-card,.page .topic-disc,.page .toeic-part-card';
 function observeScrollReveal(root){
   if(!root||!scrollRevealObserver)return;
   const nodes=[];
