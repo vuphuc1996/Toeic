@@ -4,11 +4,11 @@ const CEFR_SET = new Set(CEFR_LEVELS);
 export function normalizeCefrLevel(value, { required = false, context = 'CEFR' } = {}) {
   const normalized = String(value ?? '').trim().toUpperCase();
   if (!normalized) {
-    if (required) throw new Error(\`\${context}: thiếu CEFR.\`);
+    if (required) throw new Error(`${context}: thiếu CEFR.`);
     return '';
   }
   if (!CEFR_SET.has(normalized)) {
-    throw new Error(\`\${context}: CEFR không hợp lệ "\${normalized}". Chỉ chấp nhận A1, A2, B1, B2 hoặc C1.\`);
+    throw new Error(`${context}: CEFR không hợp lệ "${normalized}". Chỉ chấp nhận A1, A2, B1, B2 hoặc C1.`);
   }
   return normalized;
 }
