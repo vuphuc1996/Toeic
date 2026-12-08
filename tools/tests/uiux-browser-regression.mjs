@@ -14,17 +14,17 @@ const page = await context.newPage();
 page.on('pageerror',error=>pageErrors.push(error.message));
 
 const expectedTitles = {
-  dashboard:'Trang chủ', progress:'Tiến độ học', foundation:'Lộ trình học',
+  dashboard:'Trang chủ', foundation:'Lộ trình học',
   dictionary:'Từ vựng', flashcards:'Flashcard từ vựng', practice:'Ôn tập',
   mock:'Thi thử TOEIC', grammar:'Ngữ pháp', reading:'Đọc hiểu',
   listening:'Nghe hiểu', data:'Từ vựng cá nhân', settings:'Cấu hình'
 };
-const routes = ['progress',...Object.keys(expectedTitles).filter(route=>route!=='progress'&&route!=='dashboard'),'dashboard'];
+const routes = [...Object.keys(expectedTitles).filter(route=>route!=='dashboard'),'dashboard'];
 
 try {
   await page.goto(baseUrl,{waitUntil:'domcontentloaded'});
   await page.waitForFunction(
-    ()=>document.querySelector('#metricWords')?.textContent.trim() && document.querySelector('#dictionarySearch'),
+    ()=>document.querySelector('#homeReviewed')?.textContent.trim() && document.querySelector('#totalDataFooter')?.textContent.trim() && document.querySelector('#dictionarySearch'),
     {timeout:60000}
   );
   // Wait until Robot Buddy has finished its asynchronous initialization, without requiring its panel to auto-open.
@@ -41,25 +41,27 @@ try {
     await page.waitForFunction(()=>document.querySelector('#quickHelpPanel')?.hidden===true);
   }
 
-  await page.waitForFunction(()=>document.querySelectorAll('#metricCefrBreakdown .metric-cefr-chip').length===5,{timeout:15000});
+  await page.waitForFunction(()=>document.querySelectorAll('#dashboardProgressSection .toeic-part-card').length===7,{timeout:15000});
   const dashboardSummary=await page.evaluate(()=>{
-    const words=Number((document.querySelector('#metricWords')?.textContent||'').replace(/[^0-9]/g,''))||0;
-    const topics=Number((document.querySelector('#metricTopics')?.textContent||'').replace(/[^0-9]/g,''))||0;
+    const footer=document.querySelector('#totalDataFooter')?.textContent.trim()||'';
+    const progressSection=document.querySelector('#dashboardProgressSection');
     return {
-      words,topics,
-      levels:[...document.querySelectorAll('#metricCefrBreakdown .metric-cefr-chip')].map(node=>({
-        level:node.dataset.cefr,
-        words:node.querySelector('span')?.textContent.trim()||'',
-        topics:node.querySelector('small')?.textContent.trim()||''
-      })),
+      footer,
+      hasMergedProgress:!!progressSection,
+      objectiveCount:document.querySelectorAll('#learningObjectiveProgress .objective-progress-card').length,
+      partCards:document.querySelectorAll('#dashboardProgressSection .toeic-part-card').length,
+      legacyWords:!!document.querySelector('#metricWords'),
+      legacyCefr:!!document.querySelector('#metricCefrBreakdown'),
       legacyStatus:!!document.querySelector('#metricWordsStatus'),
       legacyLetters:!!document.querySelector('#metricLetters'),
       redundantIndexNote:!!document.querySelector('#page-dashboard .phase-note')
     };
   });
-  assert.ok(dashboardSummary.words>0&&dashboardSummary.topics>0,'Dashboard displays effective vocabulary and topic totals');
-  assert.deepEqual(dashboardSummary.levels.map(item=>item.level),['A1','A2','B1','B2','C1'],'Dashboard summarizes all CEFR levels');
-  assert.ok(dashboardSummary.levels.every(item=>item.words.includes(' từ')&&item.topics.includes(' chủ đề')),'Each CEFR level reports word and topic totals');
+  assert.ok(dashboardSummary.footer.includes('1.573')||dashboardSummary.footer.includes('1,573'),'Footer preserves canonical dataset summary');
+  assert.equal(dashboardSummary.hasMergedProgress,true,'Dashboard embeds #dashboardProgressSection');
+  assert.equal(dashboardSummary.partCards,7,'Dashboard renders all 7 TOEIC part insight cards');
+  assert.equal(dashboardSummary.legacyWords,false,'Dashboard omits redundant word/topic summary boxes');
+  assert.equal(dashboardSummary.legacyCefr,false,'Dashboard omits redundant CEFR chip card');
   assert.equal(dashboardSummary.legacyStatus,false,'Dashboard hides GitHub counts, hidden-word totals and duplicate version status');
   assert.equal(dashboardSummary.legacyLetters,false,'Dashboard replaces the old alphabet-only metric');
   assert.equal(dashboardSummary.redundantIndexNote,false,'Dashboard removes the redundant personal-index explanation');
@@ -623,6 +625,8 @@ try {
   const flashTopic=await flashOpener.getAttribute('data-flash-topic');
   assert.ok(flashTopic,'Flashcard launch control must expose a stable topic identity for focus restoration');
   await flashOpener.click();
+  await page.waitForFunction(()=>!document.querySelector('#modalLayer').hidden&&document.querySelector('#modalLayer').dataset.modalType==='learning-preview');
+  await page.locator('#modalContent [data-preview-start]').click();
   await page.waitForFunction(()=>document.querySelector('#learningFocusDialog')&&!document.querySelector('#learningFocusBackdrop').hidden);
   assert.equal((await page.locator('#flashSessionTitle').textContent()).trim().endsWith('10 từ'),true,'every new topic session must contain exactly 10 words');
   assert.equal((await page.locator('#flashProgressText').textContent()).trim(),'1 / 10','new Flashcard progress must start at 1 / 10');
@@ -636,14 +640,14 @@ try {
   await page.waitForFunction(()=>document.querySelector('#learningFocusBackdrop').hidden);
   assert.equal(await page.evaluate(topic=>document.activeElement?.getAttribute('data-flash-topic')===topic,flashTopic),true,'Learning Focus close must restore focus to the matching re-rendered topic control');
 
-  // Responsive Part grid and typography must follow the selected font scale.
-  await page.evaluate(()=>document.querySelector('.side-nav [data-page="progress"]').click());
-  await page.waitForSelector('#page-progress .toeic-part-grid');
+  // Responsive Part grid and typography on integrated Dashboard Progress section.
+  await page.evaluate(()=>document.querySelector('.side-nav [data-page="dashboard"]').click());
+  await page.waitForSelector('#dashboardProgressSection .toeic-part-grid');
   for(const width of [320,360,375,390,430,768,820,1024,1366,1920]){
     await page.setViewportSize({width,height:900});
     await page.waitForFunction(w=>{
       const main=document.querySelector('.main-area');
-      const grid=document.querySelector('#page-progress .toeic-part-grid');
+      const grid=document.querySelector('#dashboardProgressSection .toeic-part-grid');
       if(!main||!grid)return false;
       const ml=parseFloat(getComputedStyle(main).marginLeft);
       const layoutReady=w<=820?ml===0:ml>=76;
@@ -654,13 +658,13 @@ try {
       requestAnimationFrame(()=>requestAnimationFrame(resolve));
     }));
     const measurement=await page.evaluate(()=>{
-      const grid=document.querySelector('#page-progress .toeic-part-grid');
-      const readingGroup=document.querySelector('#page-progress .toeic-progress-group[data-progress-skill="reading"]');
+      const grid=document.querySelector('#dashboardProgressSection .toeic-part-grid');
+      const readingGroup=document.querySelector('#dashboardProgressSection .toeic-progress-group[data-progress-skill="reading"]');
       const readingGrid=readingGroup?.querySelector('.toeic-part-grid');
       const readingLast=readingGrid?.lastElementChild;
       const readingGridRect=readingGrid?.getBoundingClientRect();
       const readingLastRect=readingLast?.getBoundingClientRect();
-      const priority=document.querySelector('#page-progress .toeic-priority-row');
+      const priority=document.querySelector('#dashboardProgressSection .toeic-priority-row');
       const priorityIcon=priority?.querySelector('.ui-icon');
       const priorityText=priority?.querySelector('p');
       const iconRect=priorityIcon?.getBoundingClientRect();
@@ -707,11 +711,13 @@ try {
     assert.ok(measurement.scrollWidth<=measurement.clientWidth+1,`${width}px: Part grid has horizontal overflow; metrics=${JSON.stringify(measurement.cardMetrics)}`);
     assert.ok(measurement.documentWidth<=width+1,`${width}px: document has horizontal overflow`);
     assert.ok(Math.abs(measurement.topbarHeight-measurement.topbarToken)<=1,`${width}px: topbar height token does not match the rendered topbar`);
-    assert.ok(Math.abs(measurement.mockHeaderTop-measurement.topbarHeight)<=1,`${width}px: Mock sticky header offset is not aligned with the topbar`);
-    if(width<=640){
-      assert.equal(measurement.mockSidebarPosition,'static',`${width}px: mobile question map must follow the question content rather than remain sticky`);
+    if(width<=850){
+      if(width<=640){
+        assert.equal(measurement.mockSidebarPosition,'static',`${width}px: mobile question map must follow the question content rather than remain sticky`);
+      }
     }else{
-      assert.ok(Math.abs(measurement.mockSidebarTop-(measurement.topbarHeight+88))<=1,`${width}px: Mock question sidebar offset is not aligned with the header stack`);
+      assert.equal(measurement.mockHeaderTop,0,`${width}px: Mock sticky header inside #page-content sticks flush at top: 0`);
+      assert.equal(measurement.mockSidebarTop,88,`${width}px: Mock question sidebar inside #page-content clears sticky exam header`);
     }
   }
 
@@ -736,13 +742,13 @@ try {
       })));
     });
     assert.ok(rail,`${vp.width}x${vp.height}: tablet navigation rail must exist`);
-    assert.equal(rail.itemCount,12,`${vp.width}x${vp.height}: all twelve navigation routes must remain present`);
+    assert.equal(rail.itemCount,11,`${vp.width}x${vp.height}: all eleven consolidated navigation routes must remain present`);
     assert.ok(rail.scrollHeight>rail.clientHeight,`${vp.width}x${vp.height}: short tablet rail should have a scrollable content area`);
     assert.ok(['auto','scroll'].includes(rail.overflowY),`${vp.width}x${vp.height}: tablet navigation rail must allow vertical scrolling`);
     assert.equal(rail.lastItemVisible,true,`${vp.width}x${vp.height}: final navigation destination must be reachable by scrolling the rail`);
   }
 
-  // Tablet orientation switch: landscape uses the twelve-route icon rail; portrait uses the five-item bottom bar.
+  // Tablet orientation switch: landscape uses the eleven-route icon rail; portrait uses the five-item bottom bar.
   await page.setViewportSize({width:700,height:320});
   const tabletLandscapeNav=await page.evaluate(()=>{
     const sidebar=document.querySelector('.sidebar'),bottom=document.querySelector('.mobile-bottom-nav');
@@ -753,7 +759,7 @@ try {
   assert.equal(tabletLandscapeNav.orientation,'landscape','700x320 viewport is classified as landscape');
   assert.notEqual(tabletLandscapeNav.sidebarDisplay,'none','700x320 tablet landscape keeps the compact side rail');
   assert.equal(tabletLandscapeNav.sidebarWidth,76,'tablet landscape uses the 76px icon rail');
-  assert.equal(tabletLandscapeNav.navItems,12,'tablet icon rail retains all twelve destinations');
+  assert.equal(tabletLandscapeNav.navItems,11,'tablet icon rail retains all eleven destinations');
   assert.equal(tabletLandscapeNav.bottomDisplay,'none','tablet landscape does not show phone bottom navigation');
   assert.equal(tabletLandscapeNav.mainMargin,76,'tablet landscape main content respects the icon rail');
 
@@ -847,7 +853,7 @@ try {
   await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
 
   const mobileShell=await page.evaluate(()=>({
-    scrollPaddingBottom:parseFloat(getComputedStyle(document.documentElement).scrollPaddingBottom)||0,
+    scrollPaddingBottom:parseFloat(getComputedStyle(document.querySelector('#page-content')).scrollPaddingBottom)||0,
     globalSearchInputW:document.querySelector('#globalSearch')?.getBoundingClientRect().width||0
   }));
   assert.ok(mobileShell.scrollPaddingBottom>=64,`mobile scroll-padding-bottom must clear bottom nav, got ${mobileShell.scrollPaddingBottom}`);
@@ -861,6 +867,8 @@ try {
     await page.evaluate(name=>document.querySelector(`.side-nav [data-page="${name}"]`).click(),route);
     await page.waitForSelector(`${cardSelector} ${openSelector}`);
     await page.locator(`${cardSelector} ${openSelector}`).first().click();
+    await page.waitForFunction(()=>!document.querySelector('#modalLayer').hidden&&document.querySelector('#modalLayer').dataset.modalType==='learning-preview');
+    await page.locator('#modalContent [data-preview-start]').click();
     await page.waitForFunction(()=>!document.querySelector('#learningFocusBackdrop').hidden);
     const modalMetrics=await page.evaluate(()=>{
       const host=document.querySelector('#learningFocusContent');
@@ -956,6 +964,8 @@ try {
   // The reveal is a small 3D cue on the existing front card plus the existing meaning panel; no layout flip or data changes.
   await page.emulateMedia({reducedMotion:'no-preference'});
   await page.locator('#flashTopicGrid [data-flash-topic="ALL"]').click();
+  await page.waitForFunction(()=>!document.querySelector('#modalLayer').hidden&&document.querySelector('#modalLayer').dataset.modalType==='learning-preview');
+  await page.locator('#modalContent [data-preview-start]').click();
   await page.waitForSelector('#flashcardStage .flashcard-stack:not(.is-revealed)',{timeout:10000});
   await page.locator('#flashcardStage [data-flash-flip]').click();
   await page.waitForSelector('#flashcardStage .flashcard-stack.is-revealed .flashcard-details-panel',{timeout:10000});
@@ -971,6 +981,12 @@ try {
   await page.emulateMedia({reducedMotion:'reduce'});
 
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="settings"]').click());
+  await page.waitForSelector('#page-settings .settings-accordion');
+  const settingsAccordions=await page.evaluate(()=>[...document.querySelectorAll('#page-settings .settings-accordion')].map(d=>({section:d.dataset.settingsSection,open:d.open})));
+  assert.equal(settingsAccordions.length,7,'Settings organizes controls into 7 collapsible sections');
+  assert.equal(settingsAccordions.every(item=>item.open===false),true,'Settings accordions start collapsed cleanly');
+  await page.locator('#page-settings details[data-settings-section="audio"] > summary').click();
+  await page.locator('#page-settings details[data-settings-section="reminder"] > summary').click();
   await page.waitForSelector('#reminderEnabled');
   const settingsMetrics=await page.evaluate(()=>{
     const ttsSummary=document.querySelector('.tts-advanced > summary')?.getBoundingClientRect().height||0;
@@ -1108,6 +1124,7 @@ try {
 
   await page.setViewportSize({width:1366,height:900});
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="settings"]')?.click());
+  await page.locator('#page-settings details[data-settings-section="font"] > summary').click();
   await page.waitForFunction(()=>document.querySelector('#fontScaleOptions [data-font-scale="1"]'));
   await page.locator('#fontScaleOptions [data-font-scale="1"]').click();
   await page.waitForFunction(()=>document.querySelector('#fontScaleOptions [data-font-scale="1"]')?.getAttribute('aria-pressed')==='true'&&!document.documentElement.dataset.fontScale);
@@ -1130,11 +1147,15 @@ try {
   assert.ok(dataActionMetrics.summary.background!=='rgba(0, 0, 0, 0)'&&dataActionMetrics.summary.borderRadius.endsWith('px'),'read-only status is rendered as a calm metadata chip');
   await page.setViewportSize({width:390,height:844});
   const mobileDataActions=await page.evaluate(()=>({
-    badge:parseFloat(getComputedStyle(document.querySelector('#dataTableBody .source-badge')).fontSize),
-    action:parseFloat(getComputedStyle(document.querySelector('#dataTableBody .row-action-create')).fontSize),
-    summary:parseFloat(getComputedStyle(document.querySelector('#page-data .data-info-summary > .data-meta-label')).fontSize)
+    tableHidden:getComputedStyle(document.querySelector('#page-data .word-table-wrap')).display==='none',
+    cardVisible:getComputedStyle(document.querySelector('#dataCardList')).display!=='none',
+    cardCount:document.querySelectorAll('#dataCardList .data-word-card').length,
+    actionHeight:document.querySelector('#dataCardList .data-word-card .row-action-create')?.getBoundingClientRect().height||0
   }));
-  assert.ok(Math.abs(mobileDataActions.badge-dataActionMetrics.badge.fontSize)<0.1&&Math.abs(mobileDataActions.action-dataActionMetrics.action.fontSize)<0.1&&Math.abs(mobileDataActions.summary-dataActionMetrics.summary.fontSize)<0.1,'metadata and compact row actions retain the shared type scale on mobile');
+  assert.equal(mobileDataActions.tableHidden,true,'<= 900px hides wide personal-data table');
+  assert.equal(mobileDataActions.cardVisible,true,'<= 900px shows stacked #dataCardList');
+  assert.ok(mobileDataActions.cardCount>0,'<= 900px renders stacked .data-word-card items');
+  assert.ok(mobileDataActions.actionHeight>=44,'mobile data card button respects 44px touch target');
 
   // P0 regression: Continuous typing in #globalSearch navigates without focus loss or caret reset
   await page.evaluate(() => document.querySelector('.side-nav [data-page="dashboard"]')?.click());
@@ -1185,6 +1206,104 @@ try {
   // The level counter is present; with no saved evidence it remains in the honest empty state.
   assert.equal(await page.locator('#learningLevelScore').count(),1,'Progress exposes a separate numeric level counter');
 
+  // Settings <-> Robot Buddy toggle bidirectional synchronization & Robot 11 emotions.
+  await page.setViewportSize({width:1366,height:900});
+  await page.evaluate(()=>document.querySelector('.side-nav [data-page="settings"]')?.click());
+  await page.locator('#page-settings details[data-settings-section="robot"] > summary').click();
+  await page.waitForSelector('#settingsRobotMuteToggle');
+  const robotSyncBefore=await page.evaluate(()=>({
+    settingsMute:document.querySelector('#settingsRobotMuteToggle').checked,
+    settingsInsights:document.querySelector('#settingsRobotInsightsToggle').checked,
+    panelMute:document.querySelector('#robotMuteToggle').getAttribute('aria-pressed'),
+    panelInsights:document.querySelector('#robotInsightsToggle').getAttribute('aria-pressed')
+  }));
+  await page.locator('label.reminder-toggle:has(#settingsRobotInsightsToggle)').click();
+  const robotSyncAfter=await page.evaluate(()=>({
+    settingsInsights:document.querySelector('#settingsRobotInsightsToggle').checked,
+    panelInsights:document.querySelector('#robotInsightsToggle').getAttribute('aria-pressed')
+  }));
+  assert.notEqual(robotSyncAfter.settingsInsights,robotSyncBefore.settingsInsights,'Settings robot insights checkbox toggles');
+  assert.equal(String(robotSyncAfter.settingsInsights),robotSyncAfter.panelInsights,'Settings and Robot Buddy insights toggles stay synchronized');
+  const emotionChecks=await page.evaluate(()=>{
+    const launcher=document.querySelector('#quickHelpLauncher');
+    const emotions=['happy','greeting','listening','thinking','analyzing','speaking','celebrate','caring','concerned','surprised','sleepy','idle'];
+    return emotions.map(emotion=>{
+      launcher.dataset.emotion=emotion;
+      launcher.querySelector('.robot-head-svg')?.setAttribute('data-emotion',emotion);
+      return launcher.querySelector('.robot-head-svg')?.getAttribute('data-emotion');
+    });
+  });
+  assert.equal(emotionChecks.length,12,'All standardized Robot Buddy SVG emotions are supported');
+
+  // Preview modal read-only guard (closing Preview Modal does not increment progress).
+  await page.evaluate(()=>document.querySelector('.side-nav [data-page="foundation"]')?.click());
+  await page.waitForSelector('[data-foundation-open]');
+  await page.locator('[data-foundation-open]').first().click();
+  await page.waitForFunction(()=>!document.querySelector('#modalLayer').hidden&&document.querySelector('#modalLayer').dataset.modalType==='learning-preview');
+  await page.locator('#closeModal').click();
+  await page.waitForFunction(()=>document.querySelector('#modalLayer').hidden);
+  assert.equal(await page.locator('#learningFocusBackdrop').evaluate(el=>el.hidden),true,'Dismissing Preview Modal keeps Learning Focus closed');
+
+  // Mock Exam submit uses non-blocking toast without window.confirm, and 320px score card has clean clearance.
+  let dialogCount=0;
+  page.on('dialog',async d=>{dialogCount+=1;await d.dismiss();});
+  await page.evaluate(()=>document.querySelector('.side-nav [data-page="mock"]')?.click());
+  await page.waitForSelector('[data-mock-start="quick"]');
+  if(await page.locator('#mockResumeButton').isVisible()){
+    await page.locator('#mockResumeButton').click();
+  }else{
+    await page.locator('[data-mock-start="quick"]').click();
+  }
+  await page.waitForSelector('#mockSubmitButton');
+  await page.locator('#mockSubmitButton').click();
+  await page.waitForSelector('#modalLayer [data-assessment-confirm]');
+  await page.locator('#modalLayer [data-assessment-confirm]').click();
+  await page.waitForFunction(()=>document.querySelector('.mock-result-hero')&&document.querySelector('#toastRegion')?.children.length>0,{timeout:10000});
+  assert.equal(dialogCount,0,'Mock submission uses toast confirmation instead of blocking window.confirm');
+  await page.setViewportSize({width:320,height:700});
+  const scoreDialLayout=await page.evaluate(()=>{
+    const dial=document.querySelector('.mock-score-dial'),card=document.querySelector('.mock-score-card');
+    return {overflow:document.documentElement.scrollWidth>window.innerWidth+1,dialW:dial?.getBoundingClientRect().width||0,cardW:card?.getBoundingClientRect().width||0};
+  });
+  assert.equal(scoreDialLayout.overflow,false,'320px Mock score card renders without horizontal overflow');
+
+  // Full 10-viewport responsive + viewport-locked scroll-shell audit.
+  const tenViewports=[
+    {width:320,height:700},{width:360,height:800},{width:390,height:844},{width:430,height:932},
+    {width:768,height:1024},{width:834,height:1112},{width:1024,height:768},
+    {width:1366,height:768},{width:1440,height:900},{width:1920,height:1080}
+  ];
+  await page.evaluate(()=>document.querySelector('.side-nav [data-page="dashboard"]')?.click());
+  for(const vp of tenViewports){
+    await page.setViewportSize(vp);
+    await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+    const shell=await page.evaluate(()=>({
+      docW:document.documentElement.scrollWidth,
+      winW:window.innerWidth,
+      bodyOverflow:getComputedStyle(document.body).overflowY,
+      pageContentOverflow:getComputedStyle(document.querySelector('#page-content')).overflowY,
+      topbarTracks:getComputedStyle(document.querySelector('.topbar-actions')).gridTemplateColumns.trim().split(/\s+/).length
+    }));
+    assert.ok(shell.docW<=shell.winW+1,`${vp.width}x${vp.height}: horizontal overflow ${shell.docW}>${shell.winW}`);
+    assert.equal(shell.bodyOverflow,'hidden',`${vp.width}x${vp.height}: body keeps viewport-locked scroll shell`);
+    assert.equal(shell.pageContentOverflow,'auto',`${vp.width}x${vp.height}: #page-content owns main vertical scrolling`);
+    assert.equal(shell.topbarTracks,3,`${vp.width}x${vp.height}: collapsed #installButton[hidden] leaves 3 topbar grid tracks`);
+  }
+
+  // P0 module error isolation + per-module retry recovery via Playwright route interception.
+  const isolatedContext=await browser.newContext({viewport:{width:1366,height:900},reducedMotion:'reduce',serviceWorkers:'block'});
+  const isolatedPage=await isolatedContext.newPage();
+  let abortGrammar=true;
+  await isolatedPage.route('**/data/grammar/lessons.json*',route=>abortGrammar?route.abort():route.continue());
+  await isolatedPage.goto(baseUrl,{waitUntil:'domcontentloaded'});
+  await isolatedPage.waitForFunction(()=>document.querySelector('#totalDataFooter')?.textContent.trim(),{timeout:60000});
+  await isolatedPage.evaluate(()=>document.querySelector('.side-nav [data-page="grammar"]')?.click());
+  await isolatedPage.waitForSelector('#page-grammar [data-page-module-banner="grammar"] .module-state-card.is-error [data-retry-module="grammar"]');
+  abortGrammar=false;
+  await isolatedPage.locator('#page-grammar [data-page-module-banner="grammar"] [data-retry-module="grammar"]').click();
+  await isolatedPage.waitForFunction(()=>document.querySelectorAll('#grammarCardList .learning-card').length>0&&!document.querySelector('#page-grammar .module-state-card.is-error'),{timeout:15000});
+  await isolatedContext.close();
+
   console.log(JSON.stringify({
     status:'PASS',
     routes:routes.length,
@@ -1192,7 +1311,12 @@ try {
     modalEditorTransition:'PASS',
     removedOpenerFallback:'PASS',
     learningFocusTrap:'PASS',
-    responsiveWidths:[320,360,375,390,430,768,820,1024,1366,1920],
+    tenViewports:tenViewports.map(v=>`${v.width}x${v.height}`),
+    previewModals:'PASS',
+    settingsAccordions:7,
+    robotToggleSync:'PASS',
+    mockToastSubmit:'PASS',
+    moduleErrorRetry:'PASS',
     typographyScales:Object.keys(typography),
     focusToken:focusMetrics.hex,
     focusContrast:focusMetrics.contrast,

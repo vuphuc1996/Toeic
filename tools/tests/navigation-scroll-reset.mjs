@@ -102,7 +102,7 @@ class MockNode {
 }
 
 const PAGES = [
-  'dashboard', 'progress', 'foundation', 'dictionary', 'flashcards',
+  'dashboard', 'foundation', 'dictionary', 'flashcards',
   'practice', 'mock', 'grammar', 'reading', 'listening', 'data', 'settings'
 ];
 
@@ -130,6 +130,7 @@ function createHarness() {
   const allDataPageButtons = [...sidebarNavButtons, ...mobileBottomButtons];
 
   const mainContent = new MockNode({ id: 'main-content', classes: ['main-area'] });
+  const pageContent = new MockNode({ id: 'page-content', classes: ['page-stack'] });
   const documentElement = new MockNode({ classes: ['html-root'] });
   const body = new MockNode({ classes: [] });
   const pageTitle = new MockNode({ id: 'pageTitle' });
@@ -172,6 +173,7 @@ function createHarness() {
 
   const selectorMap = new Map([
     ['#main-content', mainContent],
+    ['#page-content', pageContent],
     ['#pageTitle', pageTitle],
     ['#quickHelp', quickHelp],
     ['#mobileGroupMenu', mobileGroupMenu],
@@ -360,6 +362,7 @@ function createHarness() {
     sidebarNavButtons,
     mobileBottomButtons,
     mainContent,
+    pageContent,
     documentElement,
     body,
     pageTitle,
@@ -385,6 +388,7 @@ function createHarness() {
       documentElement.scrollLeft = 18;
       body.scrollTop = Math.round(offset / 2);
       mainContent.scrollTop = 320;
+      pageContent.scrollTop = offset;
       win.scrollY = offset;
       win.scrollX = 18;
     },
@@ -393,6 +397,7 @@ function createHarness() {
       assert.equal(documentElement.scrollLeft, 0, `${label}: documentElement.scrollLeft must be 0`);
       assert.equal(body.scrollTop, 0, `${label}: document.body.scrollTop must be 0`);
       assert.equal(mainContent.scrollTop, 0, `${label}: #main-content.scrollTop must be 0`);
+      assert.equal(pageContent.scrollTop, 0, `${label}: #page-content.scrollTop must be 0`);
       assert.equal(win.scrollY, 0, `${label}: window.scrollY must be 0`);
       assert.equal(win.scrollX, 0, `${label}: window.scrollX must be 0`);
     },
@@ -499,15 +504,16 @@ function createHarness() {
   h.assertPageAtTop('foundation -> mobile bottom nav dictionary');
   h.flushAnimationFrames();
 
-  // Mobile group menu item -> navigate('progress')
+  // Mobile group menu item -> foundation + legacy progress alias -> dashboard
   h.context.openMobileGroupMenu('learning');
   assert.equal(h.mobileGroupMenu.hidden, false);
-  assert.match(h.mobileGroupOptions.innerHTML, /data-group-page="progress"/);
+  assert.match(h.mobileGroupOptions.innerHTML, /data-group-page="foundation"/);
+  assert.doesNotMatch(h.mobileGroupOptions.innerHTML, /data-group-page="progress"/);
   h.simulateScrollDown(1450);
   h.mobileGroupMenu.hidden = true;
   h.context.navigate('progress');
-  assert.equal(h.context.state.activePage, 'progress');
-  h.assertPageAtTop('mobileGroupMenu -> progress');
+  assert.equal(h.context.state.activePage, 'dashboard');
+  h.assertPageAtTop('mobileGroupMenu -> progress alias -> dashboard');
   h.flushAnimationFrames();
 
   // goToLetter -> dictionary

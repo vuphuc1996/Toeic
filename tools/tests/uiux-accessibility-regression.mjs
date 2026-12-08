@@ -103,11 +103,11 @@ assert.ok(friendly.includes('html[data-font-scale="xlarge"] { --ds-scale:1.25; -
 assert.ok(friendly.includes('#page-content .mock-reading-passage pre,') && friendly.includes('font-size:var(--ds-font-passage-ui,16px) !important;'), 'Reading passage must use the page-scoped responsive scale token');
 assert.match(friendly, /#learningFocusContent \.reading-passage,[\s\S]*?font-size:var\(--ds-font-passage-ui,16px\) !important/);
 assert.match(friendly, /\.ds-hero[\s\S]*?outline:3px solid var\(--ds-color-surface\)/, 'Dashboard hero keyboard focus must use a contrasting outer ring');
-assert.match(friendly, /#page-progress \.toeic-priority-row > \.ui-icon[\s\S]*?color:var\(--ds-color-warning-ink\)/);
-assert.match(friendly, /#page-progress \.toeic-part-card \.toeic-part-meta[\s\S]*?font-size:var\(--ds-font-caption\)/);
+assert.match(friendly, /#dashboardProgressSection \.toeic-priority-row > \.ui-icon[\s\S]*?color:var\(--ds-color-warning-ink\)/);
+assert.match(friendly, /#dashboardProgressSection \.toeic-part-card \.toeic-part-meta[\s\S]*?font-size:var\(--ds-font-caption\)/);
 assert.match(friendly, /\.practice-mode-tile strong[\s\S]*?font-size:var\(--ds-font-card-title\) !important/);
-assert.match(friendly, /@media \(max-width:380px\)[\s\S]*?#page-progress \.toeic-part-grid \{ grid-template-columns:minmax\(0,1fr\); \}/);
-assert.match(friendly, /#page-progress \.toeic-progress-group\[data-progress-skill="reading"\] \.toeic-part-grid \{[\s\S]*?repeat\(3,minmax\(0,1fr\)\)/);
+assert.match(friendly, /@media \(max-width:380px\)[\s\S]*?#dashboardProgressSection \.toeic-part-grid \{ grid-template-columns:minmax\(0,1fr\); \}/);
+assert.match(friendly, /#dashboardProgressSection \.toeic-progress-group\[data-progress-skill="reading"\] \.toeic-part-grid \{[\s\S]*?repeat\(3,minmax\(0,1fr\)\)/);
 assert.match(design, /@media \(min-width: 641px\) and \(max-width: 850px\)[\s\S]*?\.side-nav \{[\s\S]*?overflow-y: auto/);
 assert.match(html, /class="skip-link" href="#page-content"/);
 assert.match(html, /id="page-content" tabindex="-1"/);
@@ -120,9 +120,9 @@ assert.match(friendly, /\.reminder-toggle input:focus-visible \+ i/);
 assert.match(friendly, /scroll-padding-bottom:calc\(82px \+ env\(safe-area-inset-bottom\)\)/);
 
 
-assert.ok(html.includes('id="metricCefrBreakdown"') && !html.includes('id="metricWordsStatus"') && !html.includes('id="metricLetters"'), 'Dashboard uses CEFR totals instead of GitHub status/letter-only cards');
-assert.ok(!html.slice(html.indexOf('id="page-dashboard"'),html.indexOf('id="page-progress"')).includes('Chỉ số học tập cá nhân'), 'Dashboard removes the duplicated personal-index note');
-assert.ok(app.includes("const levels=['A1','A2','B1','B2','C1']") && app.includes('stat.topics.add(topicId)'), 'Dashboard CEFR distribution calculates word and distinct-topic counts');
+assert.ok(html.includes('id="dashboardProgressSection"') && !html.includes('id="metricWordsStatus"') && !html.includes('id="metricLetters"') && !html.includes('id="metricWords"') && !html.includes('id="metricCefrBreakdown"'), 'Dashboard merges progress analytics cleanly without redundant telemetry/summary cards');
+assert.ok(!html.slice(html.indexOf('id="page-dashboard"'),html.indexOf('id="dashboardProgressSection"')).includes('Chỉ số học tập cá nhân'), 'Dashboard removes the duplicated personal-index note');
+assert.ok(app.includes("const levels=['A1','A2','B1','B2','C1']") && app.includes('stat.topics.add(topicId)'), 'CEFR calculation helper remains intact and guarded');
 assert.ok(app.includes("c.id==='ALL'?'all'"), 'Flashcard ALL icon matches Vocabulary ALL topic icon');
 assert.ok(app.includes("item.isOutcomeCriterion ? 'Tiêu chí kỹ năng'"), 'Recall queue localizes outcome criterion type without exposing its enum');
 assert.ok(!html.includes('class="panel settings-info-panel"'), 'Settings omits redundant app/version/storage details');

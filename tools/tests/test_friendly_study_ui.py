@@ -21,7 +21,7 @@ class FriendlyStudyUiTests(unittest.TestCase):
     def test_home_keeps_summary_and_progress_page_retains_all_analytics(self):
         for marker in ('id="homeReviewed"', 'id="homeAccuracy"', 'id="homeDue"'):
             self.assertIn(marker, HTML)
-        progress = HTML.split('<section class="page" id="page-progress">', 1)[1].split(
+        progress = HTML.split('<section class="dashboard-progress-section" id="dashboardProgressSection"', 1)[1].split(
             '<section class="page" id="page-foundation">', 1
         )[0]
         for marker in ('id="toeicListeningParts"', 'id="toeicReadingParts"',
@@ -31,9 +31,9 @@ class FriendlyStudyUiTests(unittest.TestCase):
             self.assertEqual(HTML.count(marker), 1)
 
     def test_progress_is_reachable_from_desktop_and_mobile_menus(self):
-        self.assertIn('data-page="progress"', HTML)
-        self.assertIn("progress:'Tiến độ học'", APP)
-        self.assertIn("['progress','Tiến độ học'", APP)
+        self.assertIn('data-scroll-target="#dashboardProgressSection"', HTML)
+        self.assertIn("if(page==='progress')page='dashboard';", APP)
+        self.assertIn("dashboard:'Trang chủ'", APP)
 
     def test_skill_cards_reuse_existing_icons_and_routes(self):
         for route in ("dictionary","grammar","reading","listening"):

@@ -105,7 +105,6 @@
       <div class="sidebar-caption">Không gian học tập</div>
       <nav class="side-nav">
         <button class="nav-item active" data-page="dashboard" aria-current="page" title="Trang chủ" aria-label="Trang chủ"><span class="nav-icon"><svg class="ui-icon"><use href="#icon-home"></use></svg></span>Trang chủ</button>
-        <button class="nav-item" data-page="progress" title="Tiến độ học" aria-label="Tiến độ học"><span class="nav-icon"><svg class="ui-icon"><use href="#icon-trending"></use></svg></span>Tiến độ học</button>
         <button class="nav-item" data-page="foundation" title="Lộ trình học" aria-label="Lộ trình học"><span class="nav-icon"><svg class="ui-icon"><use href="#icon-target"></use></svg></span>Lộ trình học</button>
         <button class="nav-item" data-page="dictionary" title="Từ vựng" aria-label="Từ vựng"><span class="nav-icon"><svg class="ui-icon"><use href="#icon-book-open"></use></svg></span>Từ vựng</button>
         <button class="nav-item" data-page="practice" title="Ôn tập" aria-label="Ôn tập"><span class="nav-icon"><svg class="ui-icon"><use href="#icon-brain"></use></svg></span>Ôn tập</button>
@@ -155,7 +154,7 @@
             <p class="eyebrow" id="homeHeroEyebrow">Gợi ý cho hôm nay</p>
             <h3 id="homeHeroTitle">Bắt đầu bằng một phiên học ngắn</h3>
             <p id="homeHeroDescription">Ứng dụng sẽ ưu tiên nội dung phù hợp với tiến độ đang lưu trên thiết bị này.</p>
-            <button type="button" class="text-button ds-progress-link" id="homeHeroSecondary" data-go="progress">Xem phân tích tiến độ →</button>
+            <button type="button" class="text-button ds-progress-link" id="homeHeroSecondary" data-scroll-target="#dashboardProgressSection">Xem phân tích tiến độ →</button>
           </div>
           <div class="practice-home-metrics">
             <span>Đã luyện tập<strong id="homeReviewed">0</strong></span>
@@ -164,84 +163,67 @@
           </div>
           <button type="button" class="primary-button primary-button--highlight primary-button--lg" id="homePrimaryAction" data-go="practice">Bắt đầu học <svg class="ui-icon button-icon"><use href="#icon-arrow-right"></use></svg></button>
         </section>
-        <section class="panel skill-panel" aria-label="Chọn kỹ năng muốn học">
-          <header class="panel-header"><div><h3>Chọn kỹ năng muốn học</h3><p class="muted">Bắt đầu từ phần bạn muốn cải thiện.</p></div></header>
+
+        <section class="dashboard-progress-section" id="dashboardProgressSection" aria-label="Tiến độ học tập và phân tích TOEIC">
+          <section class="panel level-meter-panel" aria-label="Chỉ số năng lực học tập">
+            <div class="level-meter-copy"><p class="eyebrow">Chỉ số học tập cá nhân</p><h3>Thước đo tiến độ từ vựng</h3><p class="muted">Dựa trên số từ đã nhớ và kết quả ôn tập; không phải điểm TOEIC/CEFR.</p></div>
+            <div class="level-meter-value"><strong id="learningLevelLabel">Chưa đủ dữ liệu</strong><span id="learningLevelScore" class="level-meter-score" hidden>0/100</span><span id="learningLevelDetail">Hãy bắt đầu ôn tập để hệ thống đánh giá.</span></div>
+            <div class="level-meter-track"><span id="learningLevelProgress"></span></div>
+            <div class="level-meter-scale"><span>A1</span><span>A2</span><span>B1</span><span>B2</span></div>
+          </section>
+          <section class="toeic-progress-panel" id="toeicProgressPanel" aria-label="Tiến độ TOEIC theo từng Part">
+            <header class="toeic-progress-header">
+              <div class="toeic-progress-intro">
+                <p class="eyebrow">Đánh giá TOEIC</p>
+                <div class="toeic-progress-title-line"><h2>Tiến độ theo kỹ năng &amp; Part</h2><span class="learning-category">TOEIC · L+R</span></div>
+                <p class="toeic-progress-description">Theo dõi kết quả Listening/Reading theo từng Part và phần cần ưu tiên.</p>
+              </div>
+            </header>
+            <div class="toeic-priority-row"><svg class="ui-icon" aria-hidden="true"><use href="#icon-target"></use></svg><p id="toeicPriorityText" role="status" aria-live="polite">Hoàn thành một số câu luyện tập để hệ thống xác định Part cần ưu tiên.</p></div>
+            <div class="toeic-progress-columns" id="assessmentProgressTracks">
+              <section class="toeic-progress-group" data-progress-exam="toeic" data-progress-skill="listening" aria-label="TOEIC Listening Part 1 đến 4">
+                <div class="toeic-progress-heading"><strong>Listening · Part 1–4</strong><small>100 câu trong đề chuẩn</small></div>
+                <div class="toeic-part-grid" id="toeicListeningParts"></div>
+              </section>
+              <section class="toeic-progress-group" data-progress-exam="toeic" data-progress-skill="reading" aria-label="TOEIC Reading Part 5 đến 7">
+                <div class="toeic-progress-heading"><strong>Reading · Part 5–7</strong><small>100 câu trong đề chuẩn</small></div>
+                <div class="toeic-part-grid" id="toeicReadingParts"></div>
+              </section>
+            </div>
+          </section>
+          <section class="panel objective-progress-panel" aria-label="Tiến độ theo mục tiêu học tập">
+            <header class="objective-progress-header"><div><p class="eyebrow">Mục tiêu kỹ năng</p><h2>Theo dõi mục tiêu học tập</h2><p class="muted">Ngưỡng nội bộ: tối thiểu 10 câu độc lập và 80% đúng.</p></div></header>
+            <div class="objective-progress-grid" id="learningObjectiveProgress"><span class="ds-skeleton ds-skeleton-line" aria-hidden="true"></span><span class="ds-skeleton ds-skeleton-line ds-skeleton-medium" aria-hidden="true"></span><span class="ds-skeleton ds-skeleton-line ds-skeleton-short" aria-hidden="true"></span><span class="sr-only">Đang tải…</span></div>
+            <details class="objective-criteria-details">
+              <summary><span><strong>Tiến độ theo 27 tiêu chí TOEIC</strong><small>Số câu đã luyện, độ chính xác và mức độ hoàn thành từng tiêu chí.</small></span><span class="objective-criteria-count" id="learningOutcomeCriterionCount" aria-label="Đang tải"><span class="ds-skeleton ds-skeleton-inline" aria-hidden="true"></span></span></summary>
+              <div class="objective-criteria-groups" id="learningOutcomeCriteria"><span class="ds-skeleton ds-skeleton-line" aria-hidden="true"></span><span class="ds-skeleton ds-skeleton-line ds-skeleton-medium" aria-hidden="true"></span><span class="sr-only">Đang tải…</span></div>
+            </details>
+          </section>
+          <section class="panel recall-queue-panel" aria-label="Hàng đợi ôn nhớ lại">
+            <header class="panel-header recall-queue-header">
+              <div class="recall-queue-heading">
+                <p class="eyebrow">Ôn tập cách quãng</p>
+                <h2>Hàng đợi ôn nhớ lại</h2>
+                <p class="muted">Các nội dung đến hạn được ưu tiên để bạn ôn lại.</p>
+              </div>
+              <span class="library-count recall-queue-count" id="learningRecallQueueCount" aria-label="Số mục đến hạn">0 mục đến hạn</span>
+            </header>
+            <div class="recall-queue-list" id="learningRecallQueue"><span class="ds-skeleton ds-skeleton-line" aria-hidden="true"></span><span class="ds-skeleton ds-skeleton-line ds-skeleton-short" aria-hidden="true"></span><span class="sr-only">Đang tải…</span></div>
+          </section>
+        </section>
+
+        <section class="panel skill-panel" aria-label="Truy cập nhanh kỹ năng">
+          <header class="panel-header"><div><h3>Truy cập nhanh kỹ năng</h3><p class="muted">Chọn khu vực luyện tập hoặc mở nhanh bài học phù hợp.</p></div></header>
           <div class="skill-tile-grid">
             <button type="button" class="skill-tile" data-skill="vocab" data-go="dictionary"><svg class="ui-icon"><use href="#icon-book-open"></use></svg><span><strong>Từ vựng</strong><small>Tra cứu và ghi nhớ</small></span></button>
-            <button type="button" class="skill-tile" data-skill="grammar" data-go="grammar"><svg class="ui-icon"><use href="#icon-bookmark"></use></svg><span><strong>Ngữ pháp</strong><small>Học cấu trúc câu</small></span></button>
-            <button type="button" class="skill-tile" data-skill="reading" data-go="reading"><svg class="ui-icon"><use href="#icon-grid"></use></svg><span><strong>Reading</strong><small>Luyện đọc hiểu TOEIC</small></span></button>
-            <button type="button" class="skill-tile" data-skill="listening" data-go="listening"><svg class="ui-icon"><use href="#icon-bell"></use></svg><span><strong>Listening</strong><small>Luyện nghe hiểu TOEIC</small></span></button>
+            <button type="button" class="skill-tile" data-skill="practice" data-go="practice"><svg class="ui-icon"><use href="#icon-brain"></use></svg><span><strong>Ôn tập</strong><small>Luyện nhớ từ thông minh</small></span></button>
+            <button type="button" class="skill-tile" data-skill="flashcards" data-go="flashcards"><svg class="ui-icon"><use href="#icon-layers"></use></svg><span><strong>Flashcard</strong><small>10 từ mỗi phiên</small></span></button>
+            <button type="button" class="skill-tile" data-skill="mock" data-go="mock"><svg class="ui-icon"><use href="#icon-clipboard-check"></use></svg><span><strong>Thi thử TOEIC</strong><small>25 / 100 / 200 câu</small></span></button>
+            <button type="button" class="skill-tile" data-skill="grammar" data-go="grammar"><svg class="ui-icon"><use href="#icon-text"></use></svg><span><strong>Ngữ pháp</strong><small>Học cấu trúc câu</small></span></button>
+            <button type="button" class="skill-tile" data-skill="reading" data-go="reading"><svg class="ui-icon"><use href="#icon-file-text"></use></svg><span><strong>Đọc hiểu</strong><small>Luyện đọc Part 5–7</small></span></button>
+            <button type="button" class="skill-tile" data-skill="listening" data-go="listening"><svg class="ui-icon"><use href="#icon-headphones"></use></svg><span><strong>Nghe</strong><small>Luyện nghe Part 1–4</small></span></button>
           </div>
         </section>
-        <section class="panel alphabet-panel">
-          <div class="panel-header"><div><h3>Khám phá theo chữ cái</h3><p class="muted">Chọn một chữ cái để xem danh sách từ.</p></div><button class="text-button" data-go="dictionary">Xem tất cả <svg class="ui-icon inline-icon"><use href="#icon-arrow-right"></use></svg></button></div>
-          <div class="alphabet-grid" id="dashboardAlphabet"></div>
-        </section>
-        <details class="dashboard-library-disclosure">
-          <summary>
-            <span class="dashboard-library-disclosure-copy"><strong>Thư viện & dữ liệu</strong><small id="dashboardLibraryMeta">Đang tổng hợp nội dung thư viện…</small></span>
-            <span class="dashboard-library-disclosure-action">Xem thống kê <svg class="ui-icon"><use href="#icon-chevron-down"></use></svg></span>
-          </summary>
-          <div class="metric-grid dashboard-library-summary" aria-label="Tổng quan thư viện từ vựng">
-            <article class="metric-card"><div class="metric-icon blue"><svg class="ui-icon"><use href="#icon-book-open"></use></svg></div><div><span>Tổng từ vựng</span><strong id="metricWords">—</strong><small>Từ đang có trong thư viện trên thiết bị</small></div></article>
-            <article class="metric-card"><div class="metric-icon purple"><svg class="ui-icon"><use href="#icon-grid"></use></svg></div><div><span>Tổng chủ đề</span><strong id="metricTopics">—</strong><small>Chủ đề của thư viện học tập</small></div></article>
-            <article class="metric-card metric-cefr-card"><div class="metric-icon green"><svg class="ui-icon"><use href="#icon-target"></use></svg></div><div class="metric-cefr-content"><span>Phân bố theo CEFR</span><div class="metric-cefr-grid" id="metricCefrBreakdown" aria-live="polite"><span class="metric-cefr-loading">Đang tổng hợp…</span></div></div></article>
-          </div>
-        </details>
-      </section>
-
-
-            <section class="page" id="page-progress">
-        <div class="page-heading">
-          <div><p class="eyebrow">Tiến độ học tập</p><h1>Kết quả và hướng cải thiện</h1><p class="muted">Theo dõi 7 Part TOEIC, mục tiêu kỹ năng và lịch ôn.</p></div>
-          <button type="button" class="primary-button" data-go="practice">Luyện tập tiếp</button>
-        </div>
-        <section class="panel level-meter-panel" aria-label="Chỉ số năng lực học tập">
-                  <div class="level-meter-copy"><p class="eyebrow">Chỉ số học tập cá nhân</p><h3>Thước đo tiến độ từ vựng</h3><p class="muted">Dựa trên số từ đã nhớ và kết quả ôn tập; không phải điểm TOEIC/CEFR.</p></div>
-                  <div class="level-meter-value"><strong id="learningLevelLabel">Chưa đủ dữ liệu</strong><span id="learningLevelScore" class="level-meter-score" hidden>0/100</span><span id="learningLevelDetail">Hãy bắt đầu ôn tập để hệ thống đánh giá.</span></div>
-                  <div class="level-meter-track"><span id="learningLevelProgress"></span></div>
-                  <div class="level-meter-scale"><span>A1</span><span>A2</span><span>B1</span><span>B2</span></div>
-                </section>
-        <section class="toeic-progress-panel" id="toeicProgressPanel" aria-label="Tiến độ TOEIC theo từng Part">
-                  <header class="toeic-progress-header">
-                    <div class="toeic-progress-intro">
-                      <p class="eyebrow">Đánh giá TOEIC</p>
-                      <div class="toeic-progress-title-line"><h2>Tiến độ theo kỹ năng &amp; Part</h2><span class="learning-category">TOEIC · L+R</span></div>
-                      <p class="toeic-progress-description">Theo dõi kết quả Listening/Reading theo từng Part và phần cần ưu tiên.</p>
-                    </div>
-                  </header>
-                  <div class="toeic-priority-row"><svg class="ui-icon" aria-hidden="true"><use href="#icon-target"></use></svg><p id="toeicPriorityText" role="status" aria-live="polite">Hoàn thành một số câu luyện tập để hệ thống xác định Part cần ưu tiên.</p></div>
-                  <div class="toeic-progress-columns" id="assessmentProgressTracks">
-                    <section class="toeic-progress-group" data-progress-exam="toeic" data-progress-skill="listening" aria-label="TOEIC Listening Part 1 đến 4">
-                      <div class="toeic-progress-heading"><strong>Listening · Part 1–4</strong><small>100 câu trong đề chuẩn</small></div>
-                      <div class="toeic-part-grid" id="toeicListeningParts"></div>
-                    </section>
-                    <section class="toeic-progress-group" data-progress-exam="toeic" data-progress-skill="reading" aria-label="TOEIC Reading Part 5 đến 7">
-                      <div class="toeic-progress-heading"><strong>Reading · Part 5–7</strong><small>100 câu trong đề chuẩn</small></div>
-                      <div class="toeic-part-grid" id="toeicReadingParts"></div>
-                    </section>
-                  </div>
-                                  </section>
-                <section class="panel objective-progress-panel" aria-label="Tiến độ theo mục tiêu học tập">
-                  <header class="objective-progress-header"><div><p class="eyebrow">Mục tiêu kỹ năng</p><h2>Theo dõi mục tiêu học tập</h2><p class="muted">Ngưỡng nội bộ: tối thiểu 10 câu độc lập và 80% đúng.</p></div></header>
-                  <div class="objective-progress-grid" id="learningObjectiveProgress"><span class="ds-skeleton ds-skeleton-line" aria-hidden="true"></span><span class="ds-skeleton ds-skeleton-line ds-skeleton-medium" aria-hidden="true"></span><span class="ds-skeleton ds-skeleton-line ds-skeleton-short" aria-hidden="true"></span><span class="sr-only">Đang tải…</span></div>
-                  <details class="objective-criteria-details">
-                    <summary><span><strong>Tiến độ theo 27 tiêu chí TOEIC</strong><small>Số câu đã luyện, độ chính xác và mức độ hoàn thành từng tiêu chí.</small></span><span class="objective-criteria-count" id="learningOutcomeCriterionCount" aria-label="Đang tải"><span class="ds-skeleton ds-skeleton-inline" aria-hidden="true"></span></span></summary>
-                    <div class="objective-criteria-groups" id="learningOutcomeCriteria"><span class="ds-skeleton ds-skeleton-line" aria-hidden="true"></span><span class="ds-skeleton ds-skeleton-line ds-skeleton-medium" aria-hidden="true"></span><span class="sr-only">Đang tải…</span></div>
-                  </details>
-                </section>
-                <section class="panel recall-queue-panel" aria-label="Hàng đợi ôn nhớ lại">
-                  <header class="panel-header recall-queue-header">
-                    <div class="recall-queue-heading">
-                      <p class="eyebrow">Ôn tập cách quãng</p>
-                      <h2>Hàng đợi ôn nhớ lại</h2>
-                      <p class="muted">Các nội dung đến hạn được ưu tiên để bạn ôn lại.</p>
-                    </div>
-                    <span class="library-count recall-queue-count" id="learningRecallQueueCount" aria-label="Số mục đến hạn">0 mục đến hạn</span>
-                  </header>
-                  <div class="recall-queue-list" id="learningRecallQueue"><span class="ds-skeleton ds-skeleton-line" aria-hidden="true"></span><span class="ds-skeleton ds-skeleton-line ds-skeleton-short" aria-hidden="true"></span><span class="sr-only">Đang tải…</span></div>
-                </section>
-
       </section>
 
       <section class="page" id="page-foundation">
@@ -460,70 +442,146 @@
       </section>
 
       <section class="page" id="page-settings">
-        <div class="page-heading compact-heading"><div><p class="eyebrow">Cài đặt cá nhân</p><h1>Cấu hình</h1><p class="muted">Thiết lập thông báo, nhịp ôn tập và hành vi sau khi trả lời.</p></div></div>
-        <div class="settings-layout">
-          <section class="panel settings-panel settings-font-panel" aria-labelledby="fontScaleTitle">
-            <div class="panel-header"><div><h3 id="fontScaleTitle"><svg class="ui-icon"><use href="#icon-settings"></use></svg> Cỡ chữ</h3><p class="muted">Chọn kích thước dễ đọc trên thiết bị của bạn.</p></div></div>
-            <div class="font-scale-options" id="fontScaleOptions" role="group" aria-label="Chọn cỡ chữ">
-              <button type="button" class="font-scale-option" data-font-scale="1" aria-pressed="true"><strong>Vừa</strong><small>100%</small></button>
-              <button type="button" class="font-scale-option" data-font-scale="1.125" aria-pressed="false"><strong>Lớn</strong><small>112,5%</small></button>
-              <button type="button" class="font-scale-option" data-font-scale="1.25" aria-pressed="false"><strong>Rất lớn</strong><small>125%</small></button>
+        <div class="page-heading compact-heading"><div><p class="eyebrow">Cài đặt cá nhân</p><h1>Cấu hình</h1><p class="muted">Mở từng nhóm bên dưới để tùy chỉnh giao diện, cỡ chữ, nhắc học, giọng đọc và Robot Buddy.</p></div></div>
+        <div class="settings-layout settings-accordion-list">
+          <details class="panel settings-accordion" data-settings-section="display">
+            <summary class="settings-accordion-summary">
+              <span class="settings-accordion-icon"><svg class="ui-icon"><use href="#icon-grid"></use></svg></span>
+              <span class="settings-accordion-copy"><strong>1. Giao diện</strong><small>Chủ đề Friendly Study, thích ứng thiết bị và chuyển động</small></span>
+              <span class="data-disclosure-chevron" aria-hidden="true"><svg class="ui-icon disclosure-chevron"><use href="#icon-chevron-down"></use></svg></span>
+            </summary>
+            <div class="settings-accordion-body">
+              <section class="settings-panel settings-display-panel">
+                <ul class="settings-bullet-list">
+                  <li>Giao diện sáng Friendly Study ưu tiên độ tương phản và dễ đọc dài lâu.</li>
+                  <li>Bố cục tự điều chỉnh theo desktop, tablet và điện thoại.</li>
+                  <li>Tôn trọng thiết lập giảm chuyển động của hệ điều hành khi được bật.</li>
+                </ul>
+              </section>
             </div>
-          </section>
-          <section class="panel settings-panel">
-            <div class="panel-header"><div><h3><svg class="ui-icon"><use href="#icon-bell"></use></svg> Thông báo và nhắc học</h3><p class="muted">Chạy cục bộ trên thiết bị, không cần dịch vụ bên ngoài.</p></div><span class="reminder-status-dot" id="reminderStatusDot"></span></div>
-            <label class="reminder-toggle"><span><strong>Bật nhắc nhở học tập</strong><small>Kiểm tra lịch nhắc khi ứng dụng đang hoạt động; cài đặt được lưu trên thiết bị.</small></span><input type="checkbox" id="reminderEnabled"><i></i></label>
-            <label class="field"><span class="field-label">Chu kỳ nhắc</span><select id="reminderInterval"><option value="60">60 phút</option><option value="90">90 phút</option><option value="120">120 phút</option><option value="180">180 phút</option></select></label>
-            <div class="notification-actions"><button class="secondary-button permission-button" id="notificationPermissionButton"><svg class="ui-icon button-icon"><use href="#icon-bell"></use></svg> Cho phép thông báo</button></div>
-            <div class="reminder-info" id="reminderInfo">Nhắc nhở đang tắt. Bạn có thể bật khi sẵn sàng.</div>
-            <div class="notification-platform-help" id="notificationPlatformHelp">PC/Android: cấp quyền Notifications trong trình duyệt. iPhone/iPad: thêm website vào Màn hình chính trước khi cấp quyền.</div>
-            <div class="github-local-note"><strong>Thông báo trên thiết bị</strong><p>Nhắc học được xử lý trên thiết bị khi ứng dụng đang hoạt động. Nếu đóng trình duyệt, lịch sẽ được kiểm tra lại khi bạn mở ứng dụng.</p></div>
-          </section>
-          <section class="panel settings-panel">
-            <div class="panel-header"><div><h3><svg class="ui-icon"><use href="#icon-refresh-cw"></use></svg> Tự động chuyển câu hỏi</h3><p class="muted">Điều chỉnh cách hiển thị sau khi trả lời đúng hoặc sai.</p></div></div>
-            <label class="reminder-toggle"><span><strong>Tự động sang câu tiếp theo</strong><small>Sau khi hiện đáp án và giải thích, tự chuyển câu mới.</small></span><input type="checkbox" id="autoNextEnabled" checked><i></i></label>
-            <label class="field"><span class="field-label">Thời gian chờ</span><select id="autoNextDelay"><option value="3">3 giây (mặc định)</option><option value="5">5 giây</option><option value="10">10 giây</option></select></label>
-            <p class="settings-help">Bạn có thể nhấn “Giữ câu này để xem kỹ” sau khi trả lời. Bộ đếm tự dừng khi bạn mở phần xem lại để đọc đầy đủ các lựa chọn.</p>
-          </section>
-          <section class="panel settings-panel tts-settings-panel">
-            <div class="panel-header"><div><h3><svg class="ui-icon"><use href="#icon-volume-2"></use></svg> Giọng đọc và nhịp nghe</h3><p class="muted">Chọn giọng nam hoặc nữ, biến thể tiếng Anh và tốc độ đọc.</p></div></div>
-            <div class="tts-primary-grid">
-              <label class="field"><span class="field-label">Giọng đọc</span><select id="ttsDefaultGender"><option value="female">Giọng nữ</option><option value="male">Giọng nam</option></select></label>
-              <label class="field"><span class="field-label">Biến thể tiếng Anh</span><select id="ttsAccent"><option value="en-US">Tiếng Anh Mỹ</option><option value="en-GB">Tiếng Anh Anh</option></select></label>
-              <label class="field"><span class="field-label">Tốc độ</span><select id="ttsRate"><option value="0.78">0.78 · Chậm</option><option value="0.85">0.85 · Rõ ràng</option><option value="0.92">0.92 · Tự nhiên (mặc định)</option><option value="1">1.00 · Bình thường</option><option value="1.08">1.08 · Nhanh</option></select></label>
+          </details>
+
+          <details class="panel settings-accordion" data-settings-section="font">
+            <summary class="settings-accordion-summary">
+              <span class="settings-accordion-icon"><svg class="ui-icon"><use href="#icon-text"></use></svg></span>
+              <span class="settings-accordion-copy"><strong>2. Cỡ chữ</strong><small>Chọn kích thước dễ đọc trên thiết bị của bạn</small></span>
+              <span class="data-disclosure-chevron" aria-hidden="true"><svg class="ui-icon disclosure-chevron"><use href="#icon-chevron-down"></use></svg></span>
+            </summary>
+            <div class="settings-accordion-body">
+              <section class="settings-panel settings-font-panel" aria-labelledby="fontScaleTitle">
+                <div class="panel-header"><div><h3 id="fontScaleTitle"><svg class="ui-icon"><use href="#icon-settings"></use></svg> Cỡ chữ</h3><p class="muted">Chọn kích thước dễ đọc trên thiết bị của bạn.</p></div></div>
+                <div class="font-scale-options" id="fontScaleOptions" role="group" aria-label="Chọn cỡ chữ">
+                  <button type="button" class="font-scale-option" data-font-scale="1" aria-pressed="true"><strong>Vừa</strong><small>100%</small></button>
+                  <button type="button" class="font-scale-option" data-font-scale="1.125" aria-pressed="false"><strong>Lớn</strong><small>112,5%</small></button>
+                  <button type="button" class="font-scale-option" data-font-scale="1.25" aria-pressed="false"><strong>Rất lớn</strong><small>125%</small></button>
+                </div>
+              </section>
             </div>
-            <details class="tts-advanced">
-              <summary><strong>Nâng cao</strong><span>Chọn giọng cụ thể và điều chỉnh âm thanh</span><span class="inline-disclosure-chevron" aria-hidden="true"><svg class="ui-icon disclosure-chevron"><use href="#icon-chevron-down"></use></svg></span></summary>
-              <div class="tts-advanced-content">
-                <div class="tts-voice-status" id="ttsVoiceStatus" aria-live="polite"><span class="ds-skeleton ds-skeleton-line ds-skeleton-medium" aria-hidden="true"></span><span class="sr-only">Đang tải…</span></div>
-                <div class="tts-voice-grid">
-                  <div class="tts-voice-card">
-                    <label class="field"><span class="field-label">Giọng nam trên thiết bị</span><select id="ttsMaleVoice"><option value="">Tự chọn giọng phù hợp</option></select></label>
-                    <button type="button" class="secondary-button" id="previewMaleVoice">▶ Nghe thử giọng nam</button>
+          </details>
+
+          <details class="panel settings-accordion" data-settings-section="reminder">
+            <summary class="settings-accordion-summary">
+              <span class="settings-accordion-icon"><svg class="ui-icon"><use href="#icon-bell"></use></svg></span>
+              <span class="settings-accordion-copy"><strong>3. Nhắc học</strong><small>Lịch nhắc cục bộ và quyền thông báo trình duyệt</small></span>
+              <span class="reminder-status-dot" id="reminderStatusDot"></span>
+              <span class="data-disclosure-chevron" aria-hidden="true"><svg class="ui-icon disclosure-chevron"><use href="#icon-chevron-down"></use></svg></span>
+            </summary>
+            <div class="settings-accordion-body">
+              <section class="settings-panel">
+                <label class="reminder-toggle"><span><strong>Bật nhắc nhở học tập</strong><small>Kiểm tra lịch nhắc khi ứng dụng đang hoạt động; cài đặt được lưu trên thiết bị.</small></span><input type="checkbox" id="reminderEnabled"><i></i></label>
+                <label class="field"><span class="field-label">Chu kỳ nhắc</span><select id="reminderInterval"><option value="60">60 phút</option><option value="90">90 phút</option><option value="120">120 phút</option><option value="180">180 phút</option></select></label>
+                <div class="notification-actions"><button class="secondary-button permission-button" id="notificationPermissionButton"><svg class="ui-icon button-icon"><use href="#icon-bell"></use></svg> Cho phép thông báo</button></div>
+                <div class="reminder-info" id="reminderInfo">Nhắc nhở đang tắt. Bạn có thể bật khi sẵn sàng.</div>
+                <div class="notification-platform-help" id="notificationPlatformHelp">PC/Android: cấp quyền Notifications trong trình duyệt. iPhone/iPad: thêm website vào Màn hình chính trước khi cấp quyền.</div>
+              </section>
+            </div>
+          </details>
+
+          <details class="panel settings-accordion" data-settings-section="behavior">
+            <summary class="settings-accordion-summary">
+              <span class="settings-accordion-icon"><svg class="ui-icon"><use href="#icon-refresh-cw"></use></svg></span>
+              <span class="settings-accordion-copy"><strong>4. Hành vi học tập</strong><small>Tự động chuyển câu và thời gian xem giải thích</small></span>
+              <span class="data-disclosure-chevron" aria-hidden="true"><svg class="ui-icon disclosure-chevron"><use href="#icon-chevron-down"></use></svg></span>
+            </summary>
+            <div class="settings-accordion-body">
+              <section class="settings-panel">
+                <label class="reminder-toggle"><span><strong>Tự động sang câu tiếp theo</strong><small>Sau khi hiện đáp án và giải thích, tự chuyển câu mới.</small></span><input type="checkbox" id="autoNextEnabled" checked><i></i></label>
+                <label class="field"><span class="field-label">Thời gian chờ</span><select id="autoNextDelay"><option value="3">3 giây (mặc định)</option><option value="5">5 giây</option><option value="10">10 giây</option></select></label>
+                <p class="settings-help">Bạn có thể nhấn “Giữ câu này để xem kỹ” sau khi trả lời. Bộ đếm tự dừng khi bạn mở phần xem lại để đọc đầy đủ các lựa chọn.</p>
+              </section>
+            </div>
+          </details>
+
+          <details class="panel settings-accordion" data-settings-section="audio">
+            <summary class="settings-accordion-summary">
+              <span class="settings-accordion-icon"><svg class="ui-icon"><use href="#icon-volume-2"></use></svg></span>
+              <span class="settings-accordion-copy"><strong>5. Âm thanh và giọng đọc</strong><small>Giọng nam/nữ, biến thể US/UK và tốc độ đọc</small></span>
+              <span class="data-disclosure-chevron" aria-hidden="true"><svg class="ui-icon disclosure-chevron"><use href="#icon-chevron-down"></use></svg></span>
+            </summary>
+            <div class="settings-accordion-body">
+              <section class="panel settings-panel tts-settings-panel">
+                <div class="tts-primary-grid">
+                  <label class="field"><span class="field-label">Giọng đọc</span><select id="ttsDefaultGender"><option value="female">Giọng nữ</option><option value="male">Giọng nam</option></select></label>
+                  <label class="field"><span class="field-label">Biến thể tiếng Anh</span><select id="ttsAccent"><option value="en-US">Tiếng Anh Mỹ</option><option value="en-GB">Tiếng Anh Anh</option></select></label>
+                  <label class="field"><span class="field-label">Tốc độ</span><select id="ttsRate"><option value="0.78">0.78 · Chậm</option><option value="0.85">0.85 · Rõ ràng</option><option value="0.92">0.92 · Tự nhiên (mặc định)</option><option value="1">1.00 · Bình thường</option><option value="1.08">1.08 · Nhanh</option></select></label>
+                </div>
+                <details class="tts-advanced">
+                  <summary><strong>Nâng cao</strong><span>Chọn giọng cụ thể và điều chỉnh âm thanh</span><span class="inline-disclosure-chevron" aria-hidden="true"><svg class="ui-icon disclosure-chevron"><use href="#icon-chevron-down"></use></svg></span></summary>
+                  <div class="tts-advanced-content">
+                    <div class="tts-voice-status" id="ttsVoiceStatus" aria-live="polite"><span class="ds-skeleton ds-skeleton-line ds-skeleton-medium" aria-hidden="true"></span><span class="sr-only">Đang tải…</span></div>
+                    <div class="tts-voice-grid">
+                      <div class="tts-voice-card">
+                        <label class="field"><span class="field-label">Giọng nam trên thiết bị</span><select id="ttsMaleVoice"><option value="">Tự chọn giọng phù hợp</option></select></label>
+                        <button type="button" class="secondary-button" id="previewMaleVoice">▶ Nghe thử giọng nam</button>
+                      </div>
+                      <div class="tts-voice-card">
+                        <label class="field"><span class="field-label">Giọng nữ trên thiết bị</span><select id="ttsFemaleVoice"><option value="">Tự chọn giọng phù hợp</option></select></label>
+                        <button type="button" class="secondary-button" id="previewFemaleVoice">▶ Nghe thử giọng nữ</button>
+                      </div>
+                    </div>
+                    <div class="tts-settings-grid">
+                      <label class="field"><span class="field-label">Độ cao giọng</span><select id="ttsPitch"><option value="0.85">Thấp hơn · 0.85</option><option value="0.95">Hơi thấp · 0.95</option><option value="1">Chuẩn · 1.00</option><option value="1.05">Hơi cao · 1.05</option><option value="1.1">Cao hơn · 1.10</option><option value="1.15">Cao · 1.15</option></select></label>
+                      <label class="field"><span class="field-label">Âm lượng</span><select id="ttsVolume"><option value="0.7">70%</option><option value="0.8">80%</option><option value="0.9">90%</option><option value="1">100% · Mặc định</option></select></label>
+                      <label class="field"><span class="field-label">Khoảng nghỉ giữa từ</span><select id="ttsWordPause"><option value="600">0.6 giây</option><option value="800">0.8 giây</option><option value="900">0.9 giây · Mặc định</option><option value="1100">1.1 giây</option><option value="1300">1.3 giây</option></select></label>
+                      <label class="field"><span class="field-label">Khoảng nghỉ giữa lượt lời</span><select id="ttsSentencePause"><option value="600">0.6 giây</option><option value="750">0.75 giây</option><option value="850">0.85 giây · Mặc định</option><option value="1000">1 giây</option><option value="1200">1.2 giây</option></select></label>
+                    </div>
+                    <div class="tts-advanced-actions">
+                      <button type="button" class="secondary-button" id="refreshSpeechVoices">Làm mới giọng đọc</button>
+                      <button type="button" class="secondary-button" id="previewDefaultVoice">▶ Nghe thử giọng mặc định</button>
+                    </div>
+                    <div class="tts-settings-note"><strong>Nhịp đọc:</strong> Nhấn Nghe để đưa nội dung vào bộ phát ngay. Listening Part 1: nghỉ 1,5 giây rồi mới đọc mô tả sau nhãn A–D; luyện tập và thi thử dùng chung kịch bản.</div>
                   </div>
-                  <div class="tts-voice-card">
-                    <label class="field"><span class="field-label">Giọng nữ trên thiết bị</span><select id="ttsFemaleVoice"><option value="">Tự chọn giọng phù hợp</option></select></label>
-                    <button type="button" class="secondary-button" id="previewFemaleVoice">▶ Nghe thử giọng nữ</button>
-                  </div>
-                </div>
-                <div class="tts-settings-grid">
-                  <label class="field"><span class="field-label">Độ cao giọng</span><select id="ttsPitch"><option value="0.85">Thấp hơn · 0.85</option><option value="0.95">Hơi thấp · 0.95</option><option value="1">Chuẩn · 1.00</option><option value="1.05">Hơi cao · 1.05</option><option value="1.1">Cao hơn · 1.10</option><option value="1.15">Cao · 1.15</option></select></label>
-                  <label class="field"><span class="field-label">Âm lượng</span><select id="ttsVolume"><option value="0.7">70%</option><option value="0.8">80%</option><option value="0.9">90%</option><option value="1">100% · Mặc định</option></select></label>
-                  <label class="field"><span class="field-label">Khoảng nghỉ giữa từ</span><select id="ttsWordPause"><option value="600">0.6 giây</option><option value="800">0.8 giây</option><option value="900">0.9 giây · Mặc định</option><option value="1100">1.1 giây</option><option value="1300">1.3 giây</option></select></label>
-                  <label class="field"><span class="field-label">Khoảng nghỉ giữa lượt lời</span><select id="ttsSentencePause"><option value="600">0.6 giây</option><option value="750">0.75 giây</option><option value="850">0.85 giây · Mặc định</option><option value="1000">1 giây</option><option value="1200">1.2 giây</option></select></label>
-                </div>
-                <div class="tts-advanced-actions">
-                  <button type="button" class="secondary-button" id="refreshSpeechVoices">Làm mới giọng đọc</button>
-                  <button type="button" class="secondary-button" id="previewDefaultVoice">▶ Nghe thử giọng mặc định</button>
-                </div>
-                <div class="tts-settings-note"><strong>Nhịp đọc:</strong> Nhấn Nghe để đưa nội dung vào bộ phát ngay. Listening Part 1: nghỉ 1,5 giây rồi mới đọc mô tả sau nhãn A–D; luyện tập và thi thử dùng chung kịch bản.</div>
-              </div>
-            </details>
-          </section>
-          <section class="panel settings-panel settings-data-panel">
-            <div class="panel-header"><div><h3><svg class="ui-icon"><use href="#icon-database"></use></svg> Lưu trữ và quyền riêng tư</h3><p class="muted">Ứng dụng không cần backend cho chức năng học cá nhân.</p></div></div>
-            <ul class="settings-bullet-list"><li>Từ vựng và kiến thức đọc từ tệp JSON trên GitHub Pages.</li><li>Tiến độ, lịch sử và cấu hình lưu trong IndexedDB trên thiết bị.</li><li>Không gửi lịch sử học lên máy chủ.</li><li>Google AI Mode chỉ mở khi bạn chủ động chọn chức năng phân tích; nội dung được gửi qua truy vấn Google bên ngoài, không có API key hoặc gửi dữ liệu ngầm.</li><li>Có thể Export JSON để sao lưu và chuyển thiết bị.</li></ul>
-          </section>
+                </details>
+              </section>
+            </div>
+          </details>
+
+          <details class="panel settings-accordion" data-settings-section="robot">
+            <summary class="settings-accordion-summary">
+              <span class="settings-accordion-icon"><svg class="ui-icon"><use href="#icon-robot"></use></svg></span>
+              <span class="settings-accordion-copy"><strong>6. Robot Buddy</strong><small>Lời nhắc đồng hành và phân tích tiến độ cục bộ</small></span>
+              <span class="data-disclosure-chevron" aria-hidden="true"><svg class="ui-icon disclosure-chevron"><use href="#icon-chevron-down"></use></svg></span>
+            </summary>
+            <div class="settings-accordion-body">
+              <section class="settings-panel settings-robot-panel">
+                <label class="reminder-toggle"><span><strong>Lời nhắc tự động của Robot Buddy</strong><small>Cho phép Robot Buddy gợi ý nhẹ khi bạn dừng lâu hoặc đạt cột mốc học tập.</small></span><input type="checkbox" id="settingsRobotMuteToggle" checked><i></i></label>
+                <label class="reminder-toggle"><span><strong>Phân tích tiến độ học cục bộ</strong><small>Cho phép Robot Buddy đọc tóm tắt tiến độ ngay trên thiết bị khi bạn hỏi.</small></span><input type="checkbox" id="settingsRobotInsightsToggle" checked><i></i></label>
+              </section>
+            </div>
+          </details>
+
+          <details class="panel settings-accordion" data-settings-section="privacy">
+            <summary class="settings-accordion-summary">
+              <span class="settings-accordion-icon"><svg class="ui-icon"><use href="#icon-database"></use></svg></span>
+              <span class="settings-accordion-copy"><strong>7. Lưu trữ và riêng tư</strong><small>Dữ liệu cục bộ trên thiết bị, không gửi lên máy chủ</small></span>
+              <span class="data-disclosure-chevron" aria-hidden="true"><svg class="ui-icon disclosure-chevron"><use href="#icon-chevron-down"></use></svg></span>
+            </summary>
+            <div class="settings-accordion-body">
+              <section class="settings-panel settings-data-panel">
+                <ul class="settings-bullet-list"><li>Từ vựng và kiến thức đọc từ tệp JSON trên GitHub Pages.</li><li>Tiến độ, lịch sử và cấu hình lưu trong IndexedDB trên thiết bị.</li><li>Không gửi lịch sử học lên máy chủ.</li><li>Google AI Mode chỉ mở khi bạn chủ động chọn chức năng phân tích; nội dung được gửi qua truy vấn Google bên ngoài, không có API key hoặc gửi dữ liệu ngầm.</li><li>Có thể Export JSON để sao lưu và chuyển thiết bị.</li></ul>
+              </section>
+            </div>
+          </details>
         </div>
       </section>
 
@@ -541,6 +599,7 @@
           </div>
         </details>
         <div class="stale-override-note" id="staleOverrideNote" hidden></div>
+        <section class="panel data-module-health" id="dataModuleHealth" hidden aria-live="polite"></section>
         <section class="panel data-panel">
           <div class="data-toolbar">
             <label class="field search-field"><span aria-hidden="true"><svg class="ui-icon"><use href="#icon-search"></use></svg></span><input id="dataSearch" type="search" aria-label="Tìm trong dữ liệu cá nhân" placeholder="Tìm trong dữ liệu..." autocomplete="off"></label>
@@ -557,14 +616,14 @@
           </details>
           <div class="results-bar"><span id="dataCount">—</span><span id="storageLabel">Từ vựng cá nhân được lưu riêng trên thiết bị</span></div>
           <div class="word-table-wrap"><table class="word-table data-table"><thead><tr><th>Từ vựng</th><th>Loại từ</th><th>Nghĩa chính</th><th>Chủ đề</th><th>Thao tác</th></tr></thead><tbody id="dataTableBody"></tbody></table></div>
+          <div class="word-card-list data-card-list" id="dataCardList"></div>
           <div class="empty-state" id="dataEmpty" hidden><div aria-hidden="true">▤</div><strong>Chưa có dữ liệu phù hợp</strong><p>Thử từ khóa khác hoặc thêm từ mới.</p></div>
         </section>
         <div class="data-footer-actions"><button class="text-button danger-text" id="resetLocalButton">Xóa dữ liệu từ vựng cá nhân</button><span class="muted">Tổng dữ liệu hiển thị: <strong id="totalDataFooter">—</strong></span></div>
       </section>
 
-      </div>
-
       <footer class="app-footer"><span>TOEIC Dictionary · Personal Learning Workspace<br><strong>Phát triển bởi Vũ Nguyễn Hoàng Phúc</strong></span><span>Phiên bản 2.96.5</span></footer>
+      </div>
     </main>
   </div>
 
@@ -665,10 +724,6 @@
           <input id="robotChatInput" name="message" type="text" maxlength="240" autocomplete="off" placeholder="Nhắn điều bạn muốn hỏi...">
           <button type="submit" aria-label="Gửi tin nhắn"><span aria-hidden="true">➤</span></button>
         </form>
-        <details class="robot-local-note robot-privacy-details">
-          <summary>Offline · Dữ liệu lưu an toàn trên thiết bị ▾</summary>
-          <p>Phản hồi được kết hợp theo ngữ cảnh và hiển thị từng phần; chỉ đọc tiến độ cục bộ khi bật phân tích. Không gọi AI/API trực tuyến, không gửi dữ liệu học tập ra ngoài.</p>
-        </details>
       </div>
     </section>
   </aside>

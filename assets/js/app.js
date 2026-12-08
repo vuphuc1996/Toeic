@@ -345,6 +345,369 @@ function startPracticeFocus(forcedItemId=null){
     openLearningFocus({kind:'practice',title:actualMode==='sentence-completion'?'Ôn tập TOEIC Part 5':'Ôn tập từ vựng',subtitle:actualMode==='sentence-completion'?'Đọc câu, xét ngữ pháp và ngữ cảnh, rồi chọn một phương án A–D.':'Một câu hỏi mỗi lần. Hoàn thành đáp án để xem giải thích và tiến độ.',eyebrow:actualMode==='sentence-completion'?'TOEIC PART 5 · INCOMPLETE SENTENCES':'SMART REVIEW · FOCUSED SESSION',elements:[panel]});
   });
 }
+let pendingPreviewAction = null;
+const moduleInflightPromises = new Map();
+const LEARNING_MODULE_DEFS = Object.freeze({
+  grammar: {
+    label: 'Ngữ pháp TOEIC',
+    paths: ['./data/grammar/lessons.json'],
+    assign([data]) { state.grammarLessons = Array.isArray(data?.lessons) ? data.lessons : []; },
+    refresh() { populateFilters(); renderGrammarLibrary(); }
+  },
+  reading: {
+    label: 'Đọc hiểu TOEIC',
+    paths: ['./data/readings/reading-library.json'],
+    assign([data]) { state.readings = Array.isArray(data?.readings) ? data.readings : []; },
+    refresh() { populateFilters(); renderReadingLibrary(); renderToeicPartInsights(); }
+  },
+  listening: {
+    label: 'Nghe hiểu TOEIC',
+    paths: ['./data/listening/listening-library.json'],
+    assign([data]) { state.listening = Array.isArray(data?.listening) ? data.listening : []; },
+    refresh() { populateFilters(); renderListeningLibrary(); renderToeicPartInsights(); }
+  },
+  foundation: {
+    label: 'Lộ trình Foundation',
+    paths: ['./data/learning-path/pre-a1-a1.json', './data/learning-path/b1-c1.json'],
+    assign([preData, b1Data]) {
+      state.foundationLessons = [
+        ...(Array.isArray(preData?.lessons) ? preData.lessons : []),
+        ...(Array.isArray(b1Data?.lessons) ? b1Data.lessons : [])
+      ];
+    },
+    refresh() { renderFoundationPath(); }
+  },
+  foundationReading: {
+    label: 'Đọc hiểu Foundation',
+    paths: ['./data/learning-path/foundation-reading.json'],
+    assign([data]) { state.foundationReadingPassages = Array.isArray(data?.passages) ? data.passages : []; },
+    refresh() { renderFoundationPath(); }
+  },
+  foundationReadingExtended: {
+    label: 'Đọc hiểu mở rộng',
+    paths: ['./data/learning-path/foundation-reading-extended.json'],
+    assign([data]) { state.foundationReadingExtendedPassages = Array.isArray(data?.passages) ? data.passages : []; },
+    refresh() { renderFoundationPath(); }
+  },
+  foundationListening: {
+    label: 'Nghe hiểu Foundation',
+    paths: ['./data/learning-path/foundation-listening.json'],
+    assign([data]) { state.foundationListeningClips = Array.isArray(data?.clips) ? data.clips : []; },
+    refresh() { renderFoundationPath(); }
+  },
+  alphabetSounds: {
+    label: 'Bảng chữ cái & Âm đầu',
+    paths: ['./data/learning-path/alphabet-sounds.json'],
+    assign([data]) { state.alphabetSoundItems = Array.isArray(data?.letters) ? data.letters : []; },
+    refresh() { renderFoundationPath(); }
+  },
+  placement: {
+    label: 'Đánh giá đầu vào',
+    paths: ['./data/learning-path/placement-diagnostic.json'],
+    assign([data]) { state.placementQuestions = Array.isArray(data?.questions) ? data.questions : []; },
+    refresh() {}
+  },
+  objectives: {
+    label: 'Ánh xạ mục tiêu học tập',
+    paths: [
+      './data/learning-path/placement-objective-map.json',
+      './data/learning-path/objective-resource-map.json',
+      './data/learning-path/objective-outcomes.json',
+      './data/learning-path/objective-criterion-map.json'
+    ],
+    assign([placementMapData, objectiveMapData, objectiveOutcomesData, objectiveCriterionMapData]) {
+      state.placementObjectiveMap = placementMapData && Array.isArray(placementMapData.questionMappings) ? placementMapData : null;
+      state.objectiveResourceMap = objectiveMapData && Array.isArray(objectiveMapData.objectives) ? objectiveMapData : null;
+      state.foundationOutcomeRegistry = objectiveOutcomesData && Array.isArray(objectiveOutcomesData.objectives) ? objectiveOutcomesData : null;
+      state.objectiveCriterionMap = objectiveCriterionMapData && Array.isArray(objectiveCriterionMapData.mappings) ? objectiveCriterionMapData : null;
+      state.objectiveResourceIndex = buildObjectiveResourceIndex(state.objectiveResourceMap || {});
+      state.objectiveCriterionIndex = buildObjectiveCriterionIndex(state.objectiveCriterionMap || {});
+    },
+    refresh() { renderLearningObjectiveProgress(); renderRecallQueue(); }
+  },
+  sentenceCompletion: {
+    label: 'Luyện tập TOEIC Part 5',
+    paths: ['./data/practice/part5-sentence-completion.json'],
+    assign([data]) {
+      const items = Array.isArray(data?.questions) ? data.questions : [];
+      if (items.length && state.words.length) {
+        const sentenceErrors = validateSentenceCompletionBank(items, state.words);
+        if (sentenceErrors.length) console.warn(`Ngân hàng TOEIC Part 5: ${sentenceErrors.slice(0, 3).join(' · ')}`);
+      }
+      state.sentenceCompletionItems = items;
+    },
+    refresh() { refreshPracticeModeAvailability(); }
+  }
+});
+
+function setModuleStatus(key, status, error = null) {
+  state.moduleStatus = state.moduleStatus || {};
+  state.moduleStatus[key] = {
+    status,
+    error: error ? (error?.message || String(error)) : null,
+    updatedAt: Date.now()
+  };
+}
+
+async function fetchModuleJsonPayload(path, manifest) {
+  const version = manifest?.version || APP_RELEASE_VERSION;
+  const response = await fetchReleaseResponseWithRetry(path, version);
+  if (!response.ok) throw new Error(`HTTP ${response.status} khi tải ${path}`);
+  return readReleaseJson(path, response, version, manifest || null);
+}
+
+async function ensureLearningModule(key, { retry = false } = {}) {
+  const def = LEARNING_MODULE_DEFS[key];
+  if (!def) return null;
+  const current = state.moduleStatus?.[key]?.status || 'NOT_LOADED';
+  if (!retry && current === 'READY') return true;
+  if (moduleInflightPromises.has(key)) return moduleInflightPromises.get(key);
+  setModuleStatus(key, 'LOADING', null);
+  renderModuleHealthDashboard();
+  const promise = (async () => {
+    try {
+      const manifest = state.dataManifest;
+      const payloads = await Promise.all(def.paths.map(path => fetchModuleJsonPayload(path, manifest)));
+      def.assign(payloads);
+      setModuleStatus(key, 'READY', null);
+      def.refresh?.();
+      return true;
+    } catch (error) {
+      console.warn(`Lỗi cô lập ở học phần ${key}:`, error);
+      setModuleStatus(key, 'ERROR', error);
+      return false;
+    } finally {
+      moduleInflightPromises.delete(key);
+      renderModuleHealthDashboard();
+      if (state.activePage) syncPageModuleStateBanner(state.activePage);
+    }
+  })();
+  moduleInflightPromises.set(key, promise);
+  return promise;
+}
+
+async function loadAllLearningModules(manifest) {
+  const keys = Object.keys(LEARNING_MODULE_DEFS);
+  for (const key of keys) {
+    if (!state.moduleStatus?.[key]) setModuleStatus(key, 'NOT_LOADED', null);
+  }
+  await Promise.allSettled(keys.map(key => ensureLearningModule(key, { retry: false })));
+}
+
+function renderModuleHealthDashboard() {
+  const host = $('#dataModuleHealth');
+  if (!host) return;
+  const entries = Object.entries(LEARNING_MODULE_DEFS);
+  const errors = entries.filter(([key]) => state.moduleStatus?.[key]?.status === 'ERROR');
+  const loading = entries.filter(([key]) => state.moduleStatus?.[key]?.status === 'LOADING');
+  const ready = entries.filter(([key]) => state.moduleStatus?.[key]?.status === 'READY');
+  const hasStorageIssue = Boolean(state.learnerStorageStatus?.error);
+  const shouldShow = state.activePage === 'data' || errors.length > 0 || hasStorageIssue;
+  host.hidden = !shouldShow;
+  if (!shouldShow) return;
+  const summaryClass = errors.length || hasStorageIssue ? 'has-errors' : loading.length ? 'is-loading' : 'is-ready';
+  const summaryTitle = errors.length
+    ? `${errors.length} học phần gặp lỗi tải (các phần khác vẫn hoạt động bình thường)`
+    : hasStorageIssue
+      ? 'Bộ nhớ cục bộ cần kiểm tra lại'
+      : loading.length
+        ? `Đang đồng bộ ${loading.length} học phần…`
+        : `Tất cả ${ready.length}/${entries.length} học phần đã sẵn sàng`;
+  const chips = entries.map(([key, def]) => {
+    const info = state.moduleStatus?.[key] || { status: 'NOT_LOADED', error: null };
+    const stateLabel = info.status === 'READY' ? 'Sẵn sàng' : info.status === 'LOADING' ? 'Đang tải…' : info.status === 'ERROR' ? 'Lỗi tải' : 'Chưa tải';
+    const retryBtn = info.status === 'ERROR' ? `<button type="button" class="text-button" data-retry-module="${escapeHtml(key)}">Thử lại</button>` : '';
+    return `<div class="data-module-chip is-${info.status.toLowerCase().replace(/[^a-z-]/g, '')}" data-module-status="${escapeHtml(info.status)}" data-module-key="${escapeHtml(key)}"><div><strong>${escapeHtml(def.label)}</strong><small>${escapeHtml(info.error || stateLabel)}</small></div>${retryBtn}</div>`;
+  }).join('');
+  const retryAllBtn = errors.length ? '<button type="button" class="secondary-button" data-retry-module="all">Tải lại các học phần lỗi</button>' : '';
+  const storageAlert = hasStorageIssue ? `<p class="module-storage-warning">Cảnh báo dữ liệu học tập cục bộ: ${escapeHtml(state.learnerStorageStatus.error)}</p>` : '';
+  host.className = `panel data-module-health ${summaryClass}`;
+  host.innerHTML = `<div class="data-module-health-head"><div><p class="eyebrow">TÌNH TRẠNG HỌC PHẦN</p><strong>${escapeHtml(summaryTitle)}</strong></div>${retryAllBtn}</div>${storageAlert}<div class="data-module-grid">${chips}</div>`;
+}
+
+function syncPageModuleStateBanner(page = state.activePage) {
+  const pageKeyMap = { foundation: 'foundation', grammar: 'grammar', reading: 'reading', listening: 'listening' };
+  const moduleKey = pageKeyMap[page];
+  if (!moduleKey) return;
+  const pageEl = $(`#page-${page}`);
+  if (!pageEl) return;
+  let banner = pageEl.querySelector('[data-page-module-banner]');
+  const info = state.moduleStatus?.[moduleKey];
+  if (!info || info.status === 'READY' || info.status === 'NOT_LOADED') {
+    if (banner) banner.remove();
+    return;
+  }
+  if (!banner) {
+    banner = document.createElement('div');
+    banner.dataset.pageModuleBanner = moduleKey;
+    const heading = pageEl.querySelector('.page-heading');
+    if (heading) heading.after(banner);
+    else pageEl.prepend(banner);
+  }
+  const label = LEARNING_MODULE_DEFS[moduleKey]?.label || moduleKey;
+  if (info.status === 'LOADING') {
+    banner.innerHTML = `<div class="module-state-card is-loading" role="status"><div><strong>Đang tải ${escapeHtml(label)}…</strong><span>Các phần khác của ứng dụng vẫn hoạt động bình thường.</span></div></div>`;
+    return;
+  }
+  banner.innerHTML = `<div class="module-state-card is-error" role="alert"><div><strong>Không thể tải ${escapeHtml(label)}</strong><span>${escapeHtml(info.error || 'Kết nối hoặc dữ liệu học phần tạm thời gián đoạn.')}</span></div><button type="button" class="secondary-button" data-retry-module="${escapeHtml(moduleKey)}">Thử tải lại</button></div>`;
+}
+
+function renderPreviewModal({ eyebrow = 'PREVIEW', title = '', badges = [], lead = '', stats = [], highlights = [], startLabel = 'Bắt đầu học →', onStart = null } = {}) {
+  const layer = $('#modalLayer'), content = $('#modalContent');
+  if (!layer || !content) return;
+  pendingPreviewAction = typeof onStart === 'function' ? onStart : null;
+  $('#modalEyebrow').textContent = eyebrow;
+  $('#modalTitle').textContent = title;
+  layer.classList.remove('is-practice-review', 'is-auto-advance-wait', 'is-learning-detail');
+  layer.dataset.modalType = 'learning-preview';
+  $('#closeModal').hidden = false;
+  $('#closeModal').setAttribute('aria-label', 'Đóng xem trước');
+  const badgeHtml = badges.filter(Boolean).map(b => `<span class="learning-level">${escapeHtml(b)}</span>`).join('');
+  const statsHtml = stats.length
+    ? `<div class="preview-modal-stats">${stats.map(s => `<div class="preview-modal-stat"><small>${escapeHtml(s.label)}</small><strong>${escapeHtml(s.value)}</strong></div>`).join('')}</div>`
+    : '';
+  const listHtml = highlights.length
+    ? `<ul class="preview-modal-list">${highlights.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>`
+    : '';
+  content.innerHTML = `<div class="preview-modal-body">${badgeHtml ? `<div class="preview-modal-meta">${badgeHtml}</div>` : ''}${lead ? `<p class="preview-modal-lead">${escapeHtml(lead)}</p>` : ''}${statsHtml}${listHtml}<div class="preview-modal-actions"><button type="button" class="secondary-button" data-preview-close>Đóng</button><button type="button" class="primary-button" data-preview-start>${escapeHtml(startLabel)}</button></div></div>`;
+  showModalLayer();
+}
+
+function openFlashTopicPreview(topicId = 'ALL') {
+  const cat = topicId === 'ALL'
+    ? { id: 'ALL', label: 'Học tổng hợp', description: 'Trộn 10 từ ưu tiên từ các chủ đề theo mức độ ghi nhớ.' }
+    : (state.categories.find(c => c.id === topicId) || FLASH_TOPIC_GROUPS.find(g => g.id === topicId) || { id: topicId, label: topicId, description: 'Chủ đề từ vựng TOEIC.' });
+  const candidates = flashTopicCandidates(topicId);
+  const dueCount = candidates.filter(word => {
+    const p = state.flashProgress?.[word.id];
+    return p && Number(p.reps) > 0 && Number(p.dueAt) <= Date.now();
+  }).length;
+  const knownCount = candidates.filter(word => (state.flashProgress?.[word.id]?.correct || 0) >= 2).length;
+  renderPreviewModal({
+    eyebrow: 'FLASHCARD · XEM TRƯỚC PHIÊN HỌC',
+    title: cat.label,
+    badges: [topicId === 'ALL' ? 'Tổng hợp' : topicId, `${candidates.length} từ khả dụng`],
+    lead: cat.description || 'Ôn tập 10 từ mỗi phiên theo lịch ưu tiên từ đến hạn, từ yếu và từ mới.',
+    stats: [
+      { label: 'Từ trong chủ đề', value: `${candidates.length.toLocaleString('vi-VN')} từ` },
+      { label: 'Số từ mỗi lượt', value: `${Math.min(FLASH_SESSION_SIZE, Math.max(10, candidates.length))} từ` },
+      { label: 'Đã nhớ / Đến hạn', value: `${knownCount} nhớ · ${dueCount} đến hạn` }
+    ],
+    highlights: [
+      'Xem trước không làm thay đổi tiến độ hoặc lịch ôn của bạn.',
+      'Lật từng thẻ để xem IPA, nghĩa tiếng Việt, ví dụ và collocations.',
+      'Cuối phiên có bài kiểm tra nhanh 10 câu để cập nhật lịch ôn.'
+    ],
+    startLabel: 'Bắt đầu 10 từ →',
+    onStart: () => startFlashSession(topicId)
+  });
+}
+
+function openFoundationPreview(id) {
+  const lesson = (state.foundationLessons || []).find(item => item.id === id);
+  if (!lesson) return;
+  const evidence = summarizeFoundationLesson(state.foundationProgress, id);
+  const bankLen = Array.isArray(lesson.questionBank) && lesson.questionBank.length ? lesson.questionBank.length : 1;
+  renderPreviewModal({
+    eyebrow: `FOUNDATION · ${lesson.level || 'A1'}`,
+    title: lesson.title,
+    badges: [lesson.level || 'Foundation', `Mục tiêu #${lesson.order || 1}`],
+    lead: lesson.objective || lesson.explanation || 'Bài học nền tảng theo lộ trình từng bước.',
+    stats: [
+      { label: 'Câu nhận biết', value: `${evidence.uniqueQuestions}/${bankLen} câu` },
+      { label: 'Độ chính xác', value: evidence.accuracyPercent === null ? 'Chưa làm' : `${evidence.accuracyPercent}%` },
+      { label: 'Ngưỡng luyện tập', value: '3 câu · 80%' }
+    ],
+    highlights: [
+      lesson.focus ? `Trọng tâm: ${lesson.focus}` : 'Bao gồm giải thích, ví dụ song ngữ và bài tập ứng dụng.',
+      'Mở xem trước chưa ghi nhận lượt làm hoặc thay đổi trạng thái tiến độ.'
+    ],
+    startLabel: evidence.uniqueQuestions ? 'Tiếp tục bài học →' : 'Mở bài học →',
+    onStart: () => openFoundationLesson(id)
+  });
+}
+
+function openGrammarPreview(id) {
+  const lesson = (state.grammarLessons || []).find(item => item.id === id);
+  if (!lesson) return;
+  const progress = ensurePracticeProgress(state.grammarProgress[id] || {});
+  const total = (lesson.exercises || []).length;
+  const done = countAttemptedPracticeQuestions(progress, total);
+  const parts = Array.isArray(lesson.parts) ? lesson.parts : (lesson.partFocus ? [lesson.partFocus] : []);
+  renderPreviewModal({
+    eyebrow: `GRAMMAR · ${lesson.category || 'NGỮ PHÁP'}`,
+    title: lesson.title,
+    badges: [lesson.level || 'A2–B1', ...parts],
+    lead: lesson.summary || lesson.explanation || 'Tổng hợp công thức, ví dụ phân tích và bài tập trắc nghiệm.',
+    stats: [
+      { label: 'Công thức trọng tâm', value: lesson.formula || '—' },
+      { label: 'Số câu luyện tập', value: `${done}/${total} câu` },
+      { label: 'Ví dụ minh họa', value: `${(lesson.examples || []).length} ví dụ` }
+    ],
+    highlights: (lesson.tips || []).slice(0, 2).length ? lesson.tips.slice(0, 2) : ['Xem công thức, phân tích câu và làm bài tập để mở giải thích chi tiết.'],
+    startLabel: done > 0 ? 'Tiếp tục học bài →' : 'Bắt đầu học →',
+    onStart: () => openGrammarLesson(id)
+  });
+}
+
+function openReadingPreview(id) {
+  const reading = (state.readings || []).find(item => item.id === id);
+  if (!reading) return;
+  const prog = ensurePracticeProgress(state.readingProgress[id] || {});
+  const total = (reading.questions || []).length;
+  const done = countAttemptedPracticeQuestions(prog, total);
+  const wordCount = Number(reading.wordCount) > 0 ? Number(reading.wordCount) : String(reading.passage || '').split(/\s+/).filter(Boolean).length;
+  renderPreviewModal({
+    eyebrow: `READING · ${reading.part || 'PART 7'}`,
+    title: reading.title,
+    badges: [reading.part || 'Reading', reading.level || 'B1', reading.documentType || reading.topic].filter(Boolean),
+    lead: `Bài luyện đọc chủ đề ${reading.topic || 'TOEIC'}${reading.documentType ? ` (${reading.documentType})` : ''}. Đáp án và bản dịch được giữ riêng đến khi bạn hoàn tất lựa chọn.`,
+    stats: [
+      { label: 'Số câu hỏi', value: `${done}/${total} câu` },
+      { label: 'Độ dài văn bản', value: reading.part === 'Part 5' ? `${total} câu độc lập` : `${wordCount} từ` },
+      { label: 'Từ vựng ghi chú', value: `${(reading.vocabulary || []).length} từ` }
+    ],
+    highlights: [
+      'Hỗ trợ nghe đọc TTS từng phần bài đọc và câu hỏi.',
+      'Chạm vào từ vựng trọng tâm để tra nghĩa nhanh trong từ điển.'
+    ],
+    startLabel: done > 0 ? 'Tiếp tục bài đọc →' : 'Mở bài đọc →',
+    onStart: () => openReadingDetail(id)
+  });
+}
+
+function openListeningPreview(id) {
+  const item = (state.listening || []).find(x => x.id === id);
+  if (!item) return;
+  const prog = ensurePracticeProgress(state.listeningProgress[id] || {});
+  const total = (item.questions || []).length;
+  const done = countAttemptedPracticeQuestions(prog, total);
+  renderPreviewModal({
+    eyebrow: `LISTENING · ${item.part || 'PART 1'}`,
+    title: item.title,
+    badges: [item.part || 'Listening', item.level || 'B1', item.topic].filter(Boolean),
+    lead: `Bài nghe TOEIC ${item.part || ''} chủ đề ${item.topic || 'Công sở'}. Bạn nên nghe toàn bộ trước khi mở transcript.`,
+    stats: [
+      { label: 'Số câu hỏi', value: `${done}/${total} câu` },
+      { label: 'Số lượt thoại', value: `${(item.segments || []).length} lượt` },
+      { label: 'Transcript', value: 'Ẩn mặc định' }
+    ],
+    highlights: [
+      'Sử dụng giọng đọc tiếng Anh trên trình duyệt với tốc độ tùy chỉnh.',
+      'Mở xem trước không phát audio và không tính lượt trả lời.'
+    ],
+    startLabel: done > 0 ? 'Tiếp tục bài nghe →' : 'Mở phòng nghe →',
+    onStart: () => openListeningDetail(id)
+  });
+}
+
+function syncRobotSettingsCheckboxes() {
+  const muteToggle = $('#settingsRobotMuteToggle');
+  if (muteToggle) muteToggle.checked = !robotBuddyMuted;
+  const insightsToggle = $('#settingsRobotInsightsToggle');
+  if (insightsToggle) insightsToggle.checked = robotReadSettings().learningInsightsEnabled === true;
+}
+
 const ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 const DB_NAME = 'toeic-vocabulary-phase1';
 const DB_STORE = 'workspace';
@@ -359,7 +722,7 @@ const PART_SEQUENCE_PAUSE_MS = 1000;
 const PART_OPTION_LABEL_PAUSE_MS = 1000;
 const PART_OPTION_GAP_MS = 1000;
 const PART1_LEAD_IN_TEXT = 'Now, listen to the four statements.';
-const state = { words: [], topicWordIndex:new Map(), baseWords: [], dataManifest: null, vocabularyMigrationRestoredCount: 0, categories: [], sentenceCompletionItems: [], sentenceCompletionSeenIds: [], relatedTerms: new Map(), personalVocabulary: { schemaVersion: 3, additions: [], overrides: {}, overrideBaseSigs: {}, deletedBaseIds: [] }, staleOverrideIds: [], wordSources: new Map(), grammarLessons: [], foundationLessons: [], foundationReadingPassages: [], foundationReadingExtendedPassages: [], foundationReadingProgress: {}, foundationListeningClips: [], foundationListeningProgress: {}, foundationOutcomeRegistry: null, alphabetSoundItems: [], alphabetSoundProgress: {}, placementQuestions: [], placementObjectiveMap: null, objectiveResourceMap: null, objectiveResourceIndex: {}, objectiveCriterionMap: null, objectiveCriterionIndex: {}, objectiveProgress: {}, placementState: null, foundationProgress: {}, foundationStartLevel: 'ALL', readings: [], listening: [], grammarProgress: {}, readingProgress: {}, listeningProgress: {}, activeListening: null, speechRate: 1, activeGrammarLesson: null, activeReading: null, activeWordId: null, activeFoundationLesson: null, activePage: 'dashboard', activeLetter: '', deferredInstall: null, localWorkspace: false, progress: {}, reminder: null, settings: { autoNextEnabled: true, autoNextDelaySeconds: 3, fontScale: 1, tts: { ...DEFAULT_TTS_SETTINGS } }, notificationProvider: null, swRegistration: null, currentQuestion: null, questionStartedAt: null, questionAnswered: false, practiceReviewPending: false, sessionSeenIds: [], lastFeedback: null, autoAdvanceTimer: null, autoAdvanceTransitionTimer: null, autoAdvanceAt: null, autoAdvanceRemaining: null, autoAdvanceDuration: 3000, autoAdvanceCancelled: false, autoAdvanceWaiting: false, lastAIPrompt: '', lastGoogleQuery: '', flashProgress: {}, flashSession: null, flashQuizIndex: 0, flashQuizAnswers: [], pendingPracticeBatch: null, pendingFoundationAssessment: null, pendingSinglePractice: null, pendingFlashQuizResult: null, pendingPlacementResult: false, pendingMockResult: null, modalActionInProgress: false, foundationAssessmentDrafts: {}, mockExam: null, mockHistory: [], mockUsageCounts: {}, mockTickTimer: null, lastMockResult: null };
+const state = { words: [], topicWordIndex:new Map(), baseWords: [], dataManifest: null, vocabularyMigrationRestoredCount: 0, categories: [], sentenceCompletionItems: [], sentenceCompletionSeenIds: [], relatedTerms: new Map(), personalVocabulary: { schemaVersion: 3, additions: [], overrides: {}, overrideBaseSigs: {}, deletedBaseIds: [] }, staleOverrideIds: [], wordSources: new Map(), grammarLessons: [], foundationLessons: [], foundationReadingPassages: [], foundationReadingExtendedPassages: [], foundationReadingProgress: {}, foundationListeningClips: [], foundationListeningProgress: {}, foundationOutcomeRegistry: null, alphabetSoundItems: [], alphabetSoundProgress: {}, placementQuestions: [], placementObjectiveMap: null, objectiveResourceMap: null, objectiveResourceIndex: {}, objectiveCriterionMap: null, objectiveCriterionIndex: {}, objectiveProgress: {}, placementState: null, foundationProgress: {}, foundationStartLevel: 'ALL', readings: [], listening: [], grammarProgress: {}, readingProgress: {}, listeningProgress: {}, activeListening: null, speechRate: 1, activeGrammarLesson: null, activeReading: null, activeWordId: null, activeFoundationLesson: null, activePage: 'dashboard', activeLetter: '', deferredInstall: null, localWorkspace: false, progress: {}, reminder: null, settings: { autoNextEnabled: true, autoNextDelaySeconds: 3, fontScale: 1, tts: { ...DEFAULT_TTS_SETTINGS } }, notificationProvider: null, swRegistration: null, currentQuestion: null, questionStartedAt: null, questionAnswered: false, practiceReviewPending: false, sessionSeenIds: [], lastFeedback: null, autoAdvanceTimer: null, autoAdvanceTransitionTimer: null, autoAdvanceAt: null, autoAdvanceRemaining: null, autoAdvanceDuration: 3000, autoAdvanceCancelled: false, autoAdvanceWaiting: false, lastAIPrompt: '', lastGoogleQuery: '', flashProgress: {}, flashSession: null, flashQuizIndex: 0, flashQuizAnswers: [], pendingPracticeBatch: null, pendingFoundationAssessment: null, pendingSinglePractice: null, pendingFlashQuizResult: null, pendingPlacementResult: false, pendingMockResult: null, modalActionInProgress: false, foundationAssessmentDrafts: {}, mockExam: null, mockHistory: [], mockUsageCounts: {}, mockTickTimer: null, lastMockResult: null, moduleStatus: {}, learnerStorageStatus: {} };
 
 let robotBuddyEngine = null;
 let robotIdleTimer = null;
@@ -530,69 +893,32 @@ async function loadData() {
   // Core vocabulary & data management are immediately ready and rendered
   updateOverview(); populateFilters(); renderDictionary(); renderDataTable(); updateStorageLabel();
 
-  // Tier 2: Learning Libraries with safe error isolation
-  const safeLoadLibrary=async(path)=>{
-    try{
-      const res=await fetchReleaseJson(path);
-      if(!res.ok)throw new Error(`HTTP ${res.status}`);
-      return await readReleaseJson(path,res,manifest.version,manifest);
-    }catch(err){
-      console.warn(`Không tải được thư viện ${path}:`,err);
-      return null;
-    }
-  };
-  const [grammarData,readingData,listeningData,foundationData,b1c1Data,foundationReadingData,foundationReadingExtendedData,foundationListeningData,alphabetSoundData,placementData,placementMapData,objectiveMapData,objectiveOutcomesData,objectiveCriterionMapData,sentenceCompletionData]=await Promise.all([
-    safeLoadLibrary('./data/grammar/lessons.json'),
-    safeLoadLibrary('./data/readings/reading-library.json'),
-    safeLoadLibrary('./data/listening/listening-library.json'),
-    safeLoadLibrary('./data/learning-path/pre-a1-a1.json'),
-    safeLoadLibrary('./data/learning-path/b1-c1.json'),
-    safeLoadLibrary('./data/learning-path/foundation-reading.json'),
-    safeLoadLibrary('./data/learning-path/foundation-reading-extended.json'),
-    safeLoadLibrary('./data/learning-path/foundation-listening.json'),
-    safeLoadLibrary('./data/learning-path/alphabet-sounds.json'),
-    safeLoadLibrary('./data/learning-path/placement-diagnostic.json'),
-    safeLoadLibrary('./data/learning-path/placement-objective-map.json'),
-    safeLoadLibrary('./data/learning-path/objective-resource-map.json'),
-    safeLoadLibrary('./data/learning-path/objective-outcomes.json'),
-    safeLoadLibrary('./data/learning-path/objective-criterion-map.json'),
-    safeLoadLibrary('./data/practice/part5-sentence-completion.json')
-  ]);
-  state.grammarLessons=Array.isArray(grammarData?.lessons)?grammarData.lessons:[];
-  state.readings=Array.isArray(readingData?.readings)?readingData.readings:[];
-  state.listening=Array.isArray(listeningData?.listening)?listeningData.listening:[];
-  state.foundationLessons=[...(Array.isArray(foundationData?.lessons)?foundationData.lessons:[]),...(Array.isArray(b1c1Data?.lessons)?b1c1Data.lessons:[])];
-  state.foundationReadingPassages=Array.isArray(foundationReadingData?.passages)?foundationReadingData.passages:[];
-  state.foundationReadingExtendedPassages=Array.isArray(foundationReadingExtendedData?.passages)?foundationReadingExtendedData.passages:[];
+  // Tier 2: Learning Libraries with per-module state isolation & retry
   try{const saved=JSON.parse(localStorage.getItem('toeic:foundation-reading-progress:v1')||'{}');state.foundationReadingProgress=saved&&typeof saved==='object'?saved:{};}catch{state.foundationReadingProgress={};}
-  state.foundationListeningClips=Array.isArray(foundationListeningData?.clips)?foundationListeningData.clips:[];
   try{const saved=JSON.parse(localStorage.getItem('toeic:foundation-listening-progress:v1')||'{}');state.foundationListeningProgress=saved&&typeof saved==='object'?saved:{};}catch{state.foundationListeningProgress={};}
-  state.alphabetSoundItems=Array.isArray(alphabetSoundData?.letters)?alphabetSoundData.letters:[];
   try{const saved=JSON.parse(localStorage.getItem('toeic:alphabet-sound-progress:v1')||'{}');state.alphabetSoundProgress=saved&&typeof saved==='object'?saved:{};}catch{state.alphabetSoundProgress={};}
-  state.placementQuestions=Array.isArray(placementData?.questions)?placementData.questions:[];
-  state.placementObjectiveMap=placementMapData&&Array.isArray(placementMapData.questionMappings)?placementMapData:null;
-  state.objectiveResourceMap=objectiveMapData&&Array.isArray(objectiveMapData.objectives)?objectiveMapData:null;
-  state.foundationOutcomeRegistry=objectiveOutcomesData&&Array.isArray(objectiveOutcomesData.objectives)?objectiveOutcomesData:null;
-  state.objectiveCriterionMap=objectiveCriterionMapData&&Array.isArray(objectiveCriterionMapData.mappings)?objectiveCriterionMapData:null;
-  state.objectiveResourceIndex=buildObjectiveResourceIndex(state.objectiveResourceMap||{});
-  state.objectiveCriterionIndex=buildObjectiveCriterionIndex(state.objectiveCriterionMap||{});
   try{state.placementState=JSON.parse(localStorage.getItem('toeic:placement-diagnostic:v1')||'null');}catch{state.placementState=null;}
   try{const saved=JSON.parse(localStorage.getItem('toeic:foundation-progress:v1')||'{}');state.foundationProgress=saved&&typeof saved==='object'?saved:{};}catch{state.foundationProgress={};}
   try{const saved=JSON.parse(localStorage.getItem('toeic:foundation-assessment-drafts:v1')||'{}');state.foundationAssessmentDrafts=saved&&typeof saved==='object'?saved:{};}catch{state.foundationAssessmentDrafts={};}
   try{const level=localStorage.getItem('toeic:learning-start-level:v1');if(['ALL','PRE-A1','A1','A2','B1','B2','C1'].includes(level))state.foundationStartLevel=level;}catch{}
-  state.sentenceCompletionItems=Array.isArray(sentenceCompletionData?.questions)?sentenceCompletionData.questions:[];
-  if(state.sentenceCompletionItems.length){
-    const sentenceErrors=validateSentenceCompletionBank(state.sentenceCompletionItems,state.words);
-    if(sentenceErrors.length)console.warn(`Ngân hàng TOEIC Part 5: ${sentenceErrors.slice(0,3).join(' · ')}`);
-  }
 
-  // Tier 3: Learner Data from IndexedDB
-  state.grammarProgress=await dbGet('grammarProgress')||{};
-  state.readingProgress=await dbGet('readingProgress')||{};
-  state.listeningProgress=await dbGet('listeningProgress')||{};
-  state.objectiveProgress=ensureObjectiveProgress(await dbGet('objectiveProgress')||{});
-  await migrateChoiceIdentity();
-  state.flashProgress=await dbGet('flashProgress')||{};
+  await loadAllLearningModules(manifest);
+
+  // Tier 3: Learner Data from IndexedDB (safely guarded)
+  try{
+    state.grammarProgress=await dbGet('grammarProgress')||{};
+    state.readingProgress=await dbGet('readingProgress')||{};
+    state.listeningProgress=await dbGet('listeningProgress')||{};
+    state.objectiveProgress=ensureObjectiveProgress(await dbGet('objectiveProgress')||{});
+    await migrateChoiceIdentity();
+    state.flashProgress=await dbGet('flashProgress')||{};
+    state.learnerStorageStatus={status:'READY',error:null};
+  }catch(storageErr){
+    console.warn('Lỗi đọc dữ liệu học tập cục bộ:',storageErr);
+    state.learnerStorageStatus={status:'ERROR',error:storageErr?.message||'Không đọc được IndexedDB trên thiết bị'};
+  }
+  renderModuleHealthDashboard();
+  syncPageModuleStateBanner(state.activePage);
   renderToeicPartInsights(); renderLearningObjectiveProgress(); renderGrammarLibrary(); renderReadingLibrary(); renderListeningLibrary(); updateOverview();
 }
 async function migrateChoiceIdentity(){
@@ -798,8 +1124,10 @@ function renderToeicPartInsights(){
 function updateOverview(){
   const words=state.words||[];
   const categories=state.categories||[];
-  $('#metricWords').textContent=words.length.toLocaleString('vi-VN');
-  $('#metricTopics').textContent=categories.length.toLocaleString('vi-VN');
+  const metricWords=$('#metricWords');
+  if(metricWords)metricWords.textContent=words.length.toLocaleString('vi-VN');
+  const metricTopics=$('#metricTopics');
+  if(metricTopics)metricTopics.textContent=categories.length.toLocaleString('vi-VN');
   const libraryMeta=$('#dashboardLibraryMeta');
   if(libraryMeta)libraryMeta.textContent=`${words.length.toLocaleString('vi-VN')} từ vựng · ${categories.length.toLocaleString('vi-VN')} chủ đề · Phân bố CEFR`;
   const levels=['A1','A2','B1','B2','C1'];
@@ -822,12 +1150,15 @@ function updateOverview(){
       return '<span class="metric-cefr-chip" data-cefr="'+level+'"><strong>'+level+'</strong><span>'+stat.words.toLocaleString('vi-VN')+' từ</span><small>'+stat.topics.size.toLocaleString('vi-VN')+' chủ đề</small></span>';
     }).join('');
   }
-  $('#totalDataFooter').textContent=words.length.toLocaleString('vi-VN');
+  const totalDataFooter=$('#totalDataFooter');
+  if(totalDataFooter)totalDataFooter.textContent=words.length.toLocaleString('vi-VN');
   const dash=$('#dashboardAlphabet');
-  dash.innerHTML=ALPHABET.map(letter=>{
-    const count=words.filter(word=>String(word.word||'').trim().charAt(0).toUpperCase()===letter).length;
-    return '<button class="letter-tile '+(count?'has-words':'')+'" data-letter="'+letter+'"><strong>'+letter+'</strong><small>'+count+'</small></button>';
-  }).join('');
+  if(dash){
+    dash.innerHTML=ALPHABET.map(letter=>{
+      const count=words.filter(word=>String(word.word||'').trim().charAt(0).toUpperCase()===letter).length;
+      return '<button class="letter-tile '+(count?'has-words':'')+'" data-letter="'+letter+'"><strong>'+letter+'</strong><small>'+count+'</small></button>';
+    }).join('');
+  }
   if(state.progress) updatePracticeStats();
   renderToeicPartInsights();
   renderLearningObjectiveProgress();
@@ -930,6 +1261,7 @@ function applyMainNavigationScrollReset(){
     typeof document!=='undefined'?document.scrollingElement:null,
     typeof document!=='undefined'?document.documentElement:null,
     typeof document!=='undefined'?document.body:null,
+    $('#page-content'),
     $('#main-content')
   ];
   for(const node of candidates){
@@ -959,6 +1291,7 @@ function resetMainNavigationScroll(expectedPage=state.activePage){
 }
 function navigate(page){
   const options=arguments[1]||{};
+  if(page==='progress')page='dashboard';
   const pageChanged=page!==state.activePage;
   if(pageChanged)setQuickHelpOpen(false);
   if(learningFocusState.active&&pageChanged){
@@ -975,8 +1308,9 @@ function navigate(page){
     b.classList.toggle('active',selected);
     if(selected)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');
   });
-  const titles={dashboard:'Trang chủ',progress:'Tiến độ học',foundation:'Lộ trình học',dictionary:'Từ vựng',flashcards:'Flashcard từ vựng',practice:'Ôn tập',mock:'Thi thử TOEIC',grammar:'Ngữ pháp',reading:'Đọc hiểu',listening:'Nghe hiểu',data:'Từ vựng cá nhân',settings:'Cấu hình'};
+  const titles={dashboard:'Trang chủ',foundation:'Lộ trình học',dictionary:'Từ vựng',flashcards:'Flashcard từ vựng',practice:'Ôn tập',mock:'Thi thử TOEIC',grammar:'Ngữ pháp',reading:'Đọc hiểu',listening:'Nghe hiểu',data:'Từ vựng cá nhân',settings:'Cấu hình'};
   $('#pageTitle').textContent=titles[page]||'Tổng quan';
+  if(page==='dashboard'){renderToeicPartInsights();renderLearningObjectiveProgress();renderRecallQueue();}
   if(page==='dictionary') renderDictionary();
   if(page==='flashcards') renderFlashHome();
   if(page==='data') renderDataTable();
@@ -986,10 +1320,10 @@ function navigate(page){
   if(page==='reading') renderReadingLibrary();
   if(page==='listening') renderListeningLibrary();
   if(page==='mock') openMockWorkspace();
-  if(page==='progress'){renderToeicPartInsights();renderLearningObjectiveProgress();renderRecallQueue();}
+  if(typeof syncPageModuleStateBanner==='function') syncPageModuleStateBanner(page);
   const quickHelpRoot=$('#quickHelp');if(quickHelpRoot)quickHelpRoot.hidden=page==='mock'&&state.mockExam?.status==='active';
   if(page==='settings') renderReminderStatus();
-  if(pageChanged)observeActivePageScrollReveal(page);
+  if(pageChanged&&typeof observeActivePageScrollReveal==='function')observeActivePageScrollReveal(page);
   if(pageChanged){
     resetMainNavigationScroll(page);
     const skipFocus=Boolean(options?.skipFocus||document.activeElement===$('#globalSearch')||document.activeElement?.id==='globalSearch');
@@ -1089,8 +1423,18 @@ function renderDataTable(){
     const actions=origin==='base'?`<button class="row-action row-action-create" data-edit="${escapeHtml(w.id)}">Tạo bản cá nhân</button>`:`<div class="row-actions"><button class="row-action icon-action" data-edit="${escapeHtml(w.id)}" title="Sửa dữ liệu cá nhân" aria-label="Sửa ${escapeHtml(displayWord(w.word))}">${icon('edit')}</button><button class="row-action icon-action danger-text" data-delete="${escapeHtml(w.id)}" title="Xóa khỏi thiết bị này" aria-label="Xóa ${escapeHtml(displayWord(w.word))}">${icon('trash')}</button></div>`;
     return `<tr><td><button class="word-name" data-detail="${escapeHtml(w.id)}">${escapeHtml(displayWord(w.word))}</button><span class="word-ipa">${escapeHtml(w.phonetic?.us||'')}</span><span class="source-badge ${origin}">${sourceLabel}</span></td><td>${posMarkup(w)}</td><td>${escapeHtml(s.meaning_vi||'—')}</td><td>${topicsMarkup(w.topics)}</td><td>${actions}</td></tr>`;
   }).join('');
+  const cardList=$('#dataCardList');
+  if(cardList){
+    cardList.innerHTML=list.map(w=>{
+      const s=getPrimarySense(w),origin=getWordSource(w.id);
+      const sourceLabel=origin==='base'?'GỐC · CHỈ ĐỌC':origin==='personal-edit'?'CÁ NHÂN · BẢN RIÊNG':'CÁ NHÂN · TỰ THÊM';
+      const actions=origin==='base'?`<button type="button" class="row-action row-action-create" data-edit="${escapeHtml(w.id)}">Tạo bản cá nhân</button>`:`<div class="row-actions"><button type="button" class="row-action icon-action" data-edit="${escapeHtml(w.id)}" title="Sửa dữ liệu cá nhân" aria-label="Sửa ${escapeHtml(displayWord(w.word))}">${icon('edit')}</button><button type="button" class="row-action icon-action danger-text" data-delete="${escapeHtml(w.id)}" title="Xóa khỏi thiết bị này" aria-label="Xóa ${escapeHtml(displayWord(w.word))}">${icon('trash')}</button></div>`;
+      return `<article class="word-card data-word-card"><div class="data-word-card-head"><div><button type="button" class="word-name" data-detail="${escapeHtml(w.id)}">${escapeHtml(displayWord(w.word))}</button><span class="word-ipa">${escapeHtml(w.phonetic?.us||'')}</span></div><span class="source-badge ${origin}">${sourceLabel}</span></div><div class="word-meaning">${escapeHtml(s.meaning_vi||'—')}</div><div class="data-word-card-meta">${posMarkup(w)}${topicsMarkup(w.topics)}</div><div class="data-word-card-actions">${actions}</div></article>`;
+    }).join('');
+  }
   $('#dataEmpty').hidden=list.length>0;
   updateStorageLabel();
+  if(typeof renderModuleHealthDashboard==='function')renderModuleHealthDashboard();
 }
 
 function posDisplayLabel(pos=''){
@@ -1181,6 +1525,7 @@ async function deleteWord(id){
 function resetModalLayer(){
   const layer=$('#modalLayer');if(!layer)return;
   stopSpeech();
+  pendingPreviewAction=null;
   layer.classList.remove('is-practice-review','is-auto-advance-wait','is-learning-detail');
   delete layer.dataset.modalType;
   $('#closeModal').hidden=false;
@@ -1302,7 +1647,7 @@ async function importFile(file){
   await persistPersonalVocabulary(); updateOverview(); renderDictionary(); renderDataTable(); toast('Import dữ liệu cá nhân hoàn tất. Dữ liệu gốc GitHub không bị thay đổi.');
 }
 async function resetWorkspace(){if(!confirm('Xóa toàn bộ từ vựng cá nhân trên thiết bị này và hiển thị lại kho gốc GitHub? Dữ liệu học tập không bị xóa.'))return;state.personalVocabulary=emptyPersonalVocabulary();await dbSet('personalVocabulary',state.personalVocabulary);await dbDelete('workspace');rebuildEffectiveWords();updateStorageLabel();updateOverview();renderDictionary();renderDataTable();toast('Đã xóa dữ liệu từ vựng cá nhân; kho gốc được khôi phục.');}
-function goToLetter(letter){state.activeLetter=letter||'';$('#dictionarySearch').value='';const gs=$('#globalSearch');if(gs)gs.value='';$('#topicFilter').value='';$('#posFilter').value='';syncTopicShowcaseSelection();navigate('dictionary');}
+function goToLetter(letter){state.activeLetter=letter||'';$('#dictionarySearch').value='';const gs=$('#globalSearch');if(gs)gs.value='';$('#topicFilter').value='';$('#posFilter').value='';if(typeof syncTopicShowcaseSelection==='function')syncTopicShowcaseSelection();navigate('dictionary');}
 // Phase 2 – adaptive practice, per-character feedback and study reminders.
 const REVIEW_INTERVALS = [10 * 60 * 1000, 1 * 86400000, 3 * 86400000, 7 * 86400000, 14 * 86400000, 30 * 86400000];
 const PRACTICE_DEFAULT_REMINDER = { enabled: false, intervalMinutes: 60, nextAt: null, pendingAnswered: true, lastTriggeredAt: null, pendingWordId: null };
@@ -1752,8 +2097,9 @@ function renderDashboardPrimaryAction(dueCount=state.dashboardDueCount||0) {
   primary.setAttribute('aria-label',recommendation.action);
   primary.innerHTML=escapeHtml(recommendation.action)+' '+icon('arrow-right','ui-icon button-icon');
   if(secondary){
-    secondary.dataset.go='progress';
-    secondary.textContent='Xem phân tích tiến độ →';
+    secondary.dataset.scrollTarget='#dashboardProgressSection';
+    delete secondary.dataset.go;
+    secondary.textContent='Xem phân tích tiến độ ↓';
   }
 }
 function animateLearningLevelMeter(){
@@ -1845,7 +2191,7 @@ async function confirmSinglePracticeResult({openReview=true}={}){
     state.pendingSinglePractice=null;
     if(!openReview){state.practiceReviewPending=false;state.autoAdvanceWaiting=false;state.autoAdvanceCancelled=true;clearAutoAdvance();}
     await savePracticeSession();closeAssessmentResultModal();renderReminderStatus();
-    recordRobotAnswerOutcome(pending.correct);
+    if(typeof recordRobotAnswerOutcome==='function')recordRobotAnswerOutcome(pending.correct);
     if(openReview)openPracticeReviewModal(state.lastFeedback);
     else{renderQuestion();$('#nextQuestionButton').disabled=!state.questionAnswered;updateAutoAdvanceUI();}
     const savedWordProgress=state.progress[pending.wordId];if(pending.correct&&savedWordProgress?.streak===3)
@@ -2233,6 +2579,7 @@ function syncSettingsUI(){
     button.setAttribute('aria-pressed', String(selected));
   });
   refreshSpeechVoiceSelectors();
+  if(typeof syncRobotSettingsCheckboxes==='function')syncRobotSettingsCheckboxes();
 }
 function bindPracticeEvents() {
   bindTtsSettings();
@@ -2259,7 +2606,7 @@ function bindPracticeEvents() {
 
 function openMobileGroupMenu(group){
   const menu=$('#mobileGroupMenu'),title=$('#mobileGroupTitle'),options=$('#mobileGroupOptions');if(!menu||!title||!options)return;
-  const groups={learning:{title:'Học tập',items:[['progress','Tiến độ học','Xem kết quả 7 Part và mục tiêu luyện tập'],['foundation','Lộ trình học','Chọn cấp độ bắt đầu phù hợp'],['mock','Thi thử TOEIC','15 phút, 60 phút hoặc Full Test 200 câu'],['flashcards','Flashcard từ vựng','Học theo lượt 10 từ và kiểm tra nhanh'],['grammar','Ngữ pháp','Cấu trúc câu và điểm ngữ pháp'],['reading','Đọc hiểu','Email, thông báo và bài đọc'],['listening','Nghe','Hội thoại và bài nói TOEIC']]},config:{title:'Cấu hình',items:[['settings','Cấu hình','Nhắc học và tùy chỉnh'],['data','Quản lý dữ liệu','Từ vựng cá nhân và sao lưu']]}};
+  const groups={learning:{title:'Học tập',items:[['foundation','Lộ trình học','Chọn cấp độ bắt đầu phù hợp'],['mock','Thi thử TOEIC','15 phút, 60 phút hoặc Full Test 200 câu'],['flashcards','Flashcard từ vựng','Học theo lượt 10 từ và kiểm tra nhanh'],['grammar','Ngữ pháp','Cấu trúc câu và điểm ngữ pháp'],['reading','Đọc hiểu','Email, thông báo và bài đọc'],['listening','Nghe','Hội thoại và bài nói TOEIC']]},config:{title:'Cấu hình',items:[['settings','Cấu hình','Nhắc học và tùy chỉnh'],['data','Quản lý dữ liệu','Từ vựng cá nhân và sao lưu']]}};
   const data=groups[group];if(!data)return;title.textContent=data.title;options.innerHTML=data.items.map(([page,label,desc])=>`<button type="button" class="mobile-group-option" data-group-page="${page}"><strong>${label}</strong><small>${desc}</small><span>→</span></button>`).join('');menu.hidden=false;
 }
 
@@ -2499,7 +2846,7 @@ function setMockAnswer(questionId,choiceIndex){
   document.getElementById(`mock-question-${questionId}`)?.scrollIntoView({block:'nearest',behavior:'smooth'});
 }
 function toggleMockFlag(questionId){const exam=state.mockExam;if(!exam||exam.status!=='active')return;const flags=new Set(exam.flags||[]);flags.has(questionId)?flags.delete(questionId):flags.add(questionId);exam.flags=[...flags];saveMockStorage();renderMockExam();}
-function submitMockExam(){if(!state.mockExam||state.mockExam.status!=='active')return;const livePhase=getMockSectionForTime(state.mockExam,Date.now());if(livePhase==='expired'){finishMockExam(true);return;}if(livePhase!==state.mockExam.currentSection){updateMockTimer();return;}const score=scoreMockExam(state.mockExam);const left=score.total.questions-score.total.answered;if(!window.confirm(`Bạn đã trả lời ${score.total.answered}/${score.total.questions} câu. ${left?`${left} câu đang bỏ trống và sẽ tính là chưa đúng. `:''}Nộp bài và xem kết quả?`))return;finishMockExam(false);}
+function submitMockExam(){if(!state.mockExam||state.mockExam.status!=='active')return;const livePhase=getMockSectionForTime(state.mockExam,Date.now());if(livePhase==='expired'){finishMockExam(true);return;}if(livePhase!==state.mockExam.currentSection){updateMockTimer();return;}const score=scoreMockExam(state.mockExam);const left=score.total.questions-score.total.answered;finishMockExam(false);toast(left?`Đã nộp bài (${score.total.answered}/${score.total.questions} câu đã trả lời, ${left} câu bỏ trống). Hãy xác nhận để xem kết quả.`:`Đã nộp đủ ${score.total.questions} câu. Hãy xác nhận để xem kết quả.`);}
 function finishMockExam(timedOut=false){
   const exam=state.mockExam;if(!exam||exam.status!=='active')return;
   stopSpeech();if(state.mockTickTimer){clearInterval(state.mockTickTimer);state.mockTickTimer=null;}
@@ -2696,13 +3043,8 @@ function startFlashSession(topic='ALL',includeIds=[],excludeIds=[],options={}){
 async function advanceFlashCard(){
  const ss=state.flashSession;
  if(!ss||ss.isFinishingLearning||ss.learningFinished)return;
- if(!ss.flipped){
-  ss.flipped=true;
-  renderFlashCard();
-  return;
- }
- ss.index++;
- ss.flipped=false;
+ if(!ss.flipped){ss.flipped=true;renderFlashCard();return;}
+ ss.index++;ss.flipped=false;
  if(ss.index>=ss.words.length)await finishFlashLearning();
  else renderFlashCard();
 }
@@ -2785,7 +3127,7 @@ async function confirmFlashQuizResult(){
   state.flashProgress[answer.id]=progress;
  }
  await dbSet('flashProgress',state.flashProgress);
- recordRobotAnswerBatch(pending.answers);
+ if(typeof recordRobotAnswerBatch==='function')recordRobotAnswerBatch(pending.answers);
 
  const good=pending.answers.filter(item=>item.correct);
  const wrong=pending.answers.filter(item=>!item.correct);
@@ -2971,9 +3313,25 @@ function bindEvents(){
   $$('[data-menu-toggle]').forEach(b=>b.addEventListener('click',()=>openMobileGroupMenu(b.dataset.menuToggle)));
   $('#mobileGroupMenu')?.addEventListener('click',e=>{if(e.target.closest('[data-group-close]'))$('#mobileGroupMenu').hidden=true;const item=e.target.closest('[data-group-page]');if(item){$('#mobileGroupMenu').hidden=true;navigate(item.dataset.groupPage);}});
   $$('[data-go]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.go)));
+  document.addEventListener('click',e=>{
+    const scrollBtn=e.target.closest('[data-scroll-target]');
+    if(scrollBtn){
+      const target=$(scrollBtn.dataset.scrollTarget);
+      if(target)target.scrollIntoView({behavior:'smooth',block:'start'});
+      return;
+    }
+    const retryBtn=e.target.closest('[data-retry-module]');
+    if(retryBtn){
+      const key=retryBtn.dataset.retryModule;
+      if(key==='all'){
+        Object.keys(LEARNING_MODULE_DEFS).filter(k=>state.moduleStatus?.[k]?.status==='ERROR').forEach(k=>void ensureLearningModule(k,{retry:true}));
+      }else if(key){
+        void ensureLearningModule(key,{retry:true});
+      }
+    }
+  });
   $('#learningRecallQueue')?.addEventListener('click',e=>{const button=e.target.closest('[data-recall-open]');if(button)openRecallItem(button.dataset.recallOpen,button.dataset.recallItem);});
   $('#toeicProgressPanel')?.addEventListener('click',e=>{const btn=e.target.closest('[data-toeic-part]');if(!btn)return;const area=btn.dataset.toeicArea,part=btn.dataset.toeicPart;navigate(area);const filter=area==='listening'?$('#listeningPartFilter'):$('#readingPartFilter');if(filter){filter.value=part;if(area==='listening')renderListeningLibrary();else renderReadingLibrary();}});
-  $('#dashboardAlphabet').addEventListener('click',e=>{const b=e.target.closest('[data-letter]');if(b)goToLetter(b.dataset.letter);});
   $('#alphabetFilter').addEventListener('click',e=>{const b=e.target.closest('[data-letter]');if(b&&!b.disabled){state.activeLetter=b.dataset.letter;renderDictionary();}});
   $('#topicShowcase')?.addEventListener('click',e=>{const b=e.target.closest('[data-topic]');if(!b||!e.currentTarget.contains(b))return;$('#topicFilter').value=b.dataset.topic||'';state.activeLetter='';syncTopicShowcaseSelection();renderDictionary();});
   $('#dictionaryFilterRails')?.addEventListener('click',e=>{
@@ -3022,6 +3380,9 @@ function bindEvents(){
   $('#wordTableBody').addEventListener('keydown',activateDictionaryRow);
   $('#wordCardList').addEventListener('keydown',activateDictionaryRow);
   $('#dataTableBody').addEventListener('click',e=>{const detail=e.target.closest('[data-detail]');if(detail){showDetail(detail.dataset.detail);return;}const edit=e.target.closest('[data-edit]'),del=e.target.closest('[data-delete]');if(edit){openEditor(edit.dataset.edit);return;}if(del)deleteWord(del.dataset.delete);});
+  $('#dataCardList')?.addEventListener('click',e=>{const detail=e.target.closest('[data-detail]');if(detail){showDetail(detail.dataset.detail);return;}const edit=e.target.closest('[data-edit]'),del=e.target.closest('[data-delete]');if(edit){openEditor(edit.dataset.edit);return;}if(del)deleteWord(del.dataset.delete);});
+  $('#settingsRobotMuteToggle')?.addEventListener('change',e=>{const shouldMute=!e.target.checked;if(shouldMute!==robotBuddyMuted)toggleRobotMute();else syncRobotSettingsCheckboxes();});
+  $('#settingsRobotInsightsToggle')?.addEventListener('change',e=>{const desired=Boolean(e.target.checked);const current=robotReadSettings().learningInsightsEnabled===true;if(desired!==current)toggleRobotInsights();else syncRobotSettingsCheckboxes();});
   $('#dataSearch').addEventListener('input',renderDataTable);
   $('#grammarSearch').addEventListener('input',renderGrammarLibrary); $('#grammarCategoryFilter').addEventListener('change',renderGrammarLibrary); $('#grammarLevelFilter').addEventListener('change',renderGrammarLibrary); $('#grammarPartFilter')?.addEventListener('change',renderGrammarLibrary);
   $('#readingSearch').addEventListener('input',renderReadingLibrary); $('#readingPartFilter')?.addEventListener('change',renderReadingLibrary); $('#readingTopicFilter').addEventListener('change',renderReadingLibrary); $('#readingLevelFilter').addEventListener('change',renderReadingLibrary);
@@ -3045,7 +3406,7 @@ function bindEvents(){
   },true);
   $('#flashTopicGrid')?.addEventListener('click',e=>{
     const button=e.target.closest('[data-flash-topic]');
-    if(button)startFlashSession(button.dataset.flashTopic);
+    if(button)openFlashTopicPreview(button.dataset.flashTopic);
   });
   $('#flashTopicSearch')?.addEventListener('input',renderFlashHome);
   $('#flashcardStage')?.addEventListener('click',e=>{
@@ -3085,9 +3446,9 @@ function bindEvents(){
     }
     if(e.target.closest('[data-flash-home]'))closeLearningFocus();
   });
-    $('#grammarCardList').addEventListener('click',e=>{const b=e.target.closest('[data-grammar-open]');if(b)openGrammarLesson(b.dataset.grammarOpen);});
-  $('#readingCardList').addEventListener('click',e=>{const b=e.target.closest('[data-reading-open]');if(b)openReadingDetail(b.dataset.readingOpen);});
-  $('#listeningCardList').addEventListener('click',e=>{const b=e.target.closest('[data-listening-open]');if(b)openListeningDetail(b.dataset.listeningOpen);});
+    $('#grammarCardList').addEventListener('click',e=>{const b=e.target.closest('[data-grammar-open]');if(b)openGrammarPreview(b.dataset.grammarOpen);});
+  $('#readingCardList').addEventListener('click',e=>{const b=e.target.closest('[data-reading-open]');if(b)openReadingPreview(b.dataset.readingOpen);});
+  $('#listeningCardList').addEventListener('click',e=>{const b=e.target.closest('[data-listening-open]');if(b)openListeningPreview(b.dataset.listeningOpen);});
   $('#dataLetterFilter').addEventListener('change',renderDataTable); $('#dataTopicFilter').addEventListener('change',renderDataTable); $('#dataPosFilter').addEventListener('change',renderDataTable); $('#dataSourceFilter').addEventListener('change',renderDataTable);
   $('#resetDataFilters').addEventListener('click',()=>{$('#dataSearch').value='';$('#dataLetterFilter').value='';$('#dataTopicFilter').value='';$('#dataPosFilter').value='';$('#dataSourceFilter').value='all';renderDataTable();});
   $('#addWordButton').addEventListener('click',()=>openEditor());
@@ -3098,7 +3459,7 @@ function bindEvents(){
   $('#closeModal').addEventListener('click',closeModal);
   $('#learningFocusClose')?.addEventListener('click',closeLearningFocus);
   $('#learningFocusContent')?.addEventListener('click',handleAssessmentResultSurfaceAction);
-  $('#foundationLessonList')?.addEventListener('click',e=>{const b=e.target.closest('[data-foundation-open]');if(b)openFoundationLesson(b.dataset.foundationOpen);});
+  $('#foundationLessonList')?.addEventListener('click',e=>{const b=e.target.closest('[data-foundation-open]');if(b)openFoundationPreview(b.dataset.foundationOpen);});
   $('#startPlacementDiagnostic')?.addEventListener('click',startPlacementDiagnostic);
   document.addEventListener('click',e=>{const answer=e.target.closest('[data-placement-answer]');if(answer){answerPlacementQuestion(answer);return;}if(e.target.closest('[data-placement-next]')){if(state.placementState){state.placementState.index++;renderPlacementQuestion();}return;}const apply=e.target.closest('[data-placement-apply]');if(apply){applyPlacementLevel(apply.dataset.placementApply);return;}if(e.target.closest('[data-placement-retry]')){startPlacementDiagnostic();}});
   $('#foundationStartLevel')?.addEventListener('change',e=>{const level=e.target.value;state.foundationStartLevel=['ALL','PRE-A1','A1','A2','B1','B2','C1'].includes(level)?level:'ALL';try{localStorage.setItem('toeic:learning-start-level:v1',state.foundationStartLevel);}catch{}renderFoundationPath();});
@@ -3113,7 +3474,7 @@ function bindEvents(){
   $('#googleSearchBackdrop').addEventListener('click',e=>{if(e.target.id==='googleSearchBackdrop')closeGoogleSearchPanel();});
   $('#runGoogleAIButton').addEventListener('click',openGoogleSearch);
   $('#modalContent').addEventListener('click',e=>{if(e.target.closest('[data-foundation-production-export]'))exportFoundationProductionPortfolio();});
-  $('#modalContent').addEventListener('click',async e=>{if(await handleAssessmentResultSurfaceAction(e))return;const practiceBatchResult=e.target.closest('[data-practice-batch-result]');if(practiceBatchResult){maybeShowPracticeBatchResult(practiceBatchResult.dataset.practiceBatchResult,practiceBatchResult.dataset.resourceId);return;}const foundationBatchResult=e.target.closest('[data-foundation-batch-result]');if(foundationBatchResult){const kind=foundationBatchResult.dataset.foundationBatchResult,lessonId=foundationBatchResult.dataset.lessonId,scopeId=foundationBatchResult.dataset.foundationScope||'';const questions=kind==='foundation-recognition'?(state.foundationLessons.find(x=>x.id===lessonId)?.questionBank||[]):kind==='foundation-application'?[{...state.foundationLessons.find(x=>x.id===lessonId)?.applicationTask,id:state.foundationLessons.find(x=>x.id===lessonId)?.applicationTask?.id}]:kind==='foundation-reading'?(scopeId==='reading2'?state.foundationReadingExtendedPassages:state.foundationReadingPassages).find(x=>x.lessonId===lessonId)?.questions||[]:(state.foundationListeningClips.find(x=>x.lessonId===lessonId&&(scopeId==='listening2'?x.evidenceScope==='listening2':!x.supplementary))?.questions||[]);showFoundationAssessmentResult(kind,lessonId,questions,scopeId);return;}const alphabetPlay=e.target.closest('[data-alphabet-play]');if(alphabetPlay){playAlphabetSound(alphabetPlay);return;}const foundationListening=e.target.closest('[data-foundation-listening-answer]');if(foundationListening){answerFoundationListening(foundationListening);return;}const foundationListenPlay=e.target.closest('[data-foundation-listening-play]');if(foundationListenPlay){playFoundationListening(foundationListenPlay.dataset.foundationListeningPlay);return;}const foundationListenStop=e.target.closest('[data-foundation-listening-stop]');if(foundationListenStop){stopSpeech();return;}const foundationTranscriptToggle=e.target.closest('[data-foundation-listening-transcript-toggle]');if(foundationTranscriptToggle){const transcript=foundationTranscriptToggle.closest('[data-foundation-listening]')?.querySelector('[data-foundation-listening-transcript]');if(transcript){transcript.hidden=!transcript.hidden;foundationTranscriptToggle.textContent=transcript.hidden?'Hiện transcript':'Ẩn transcript';}return;}const foundationReading=e.target.closest('[data-foundation-reading-answer]');if(foundationReading){answerFoundationReading(foundationReading);return;}const foundationApplication=e.target.closest('[data-foundation-application-answer]');if(foundationApplication){answerFoundationApplication(foundationApplication);return;}const foundationRecall=e.target.closest('[data-foundation-recall-answer]');if(foundationRecall){answerFoundationRecall(foundationRecall);return;}const foundationProduction=e.target.closest('[data-foundation-production-save]');if(foundationProduction){saveFoundationProduction(foundationProduction);return;}const foundationProductionRevision=e.target.closest('[data-foundation-production-revision-save]');if(foundationProductionRevision){saveFoundationProductionRevision(foundationProductionRevision);return;}const foundationAnswer=e.target.closest('[data-foundation-answer]');if(foundationAnswer){answerFoundationQuestion(foundationAnswer);return;}const edit=e.target.closest('[data-edit]');const ai=e.target.closest('[data-ai-word]');const grammarAI=e.target.closest('[data-ai-lesson]');const readingAI=e.target.closest('[data-ai-reading]');const listeningAI=e.target.closest('[data-ai-listening]');const reviewAI=e.target.closest('[data-practice-review-ai]');const grammarChoice=e.target.closest('[data-grammar-choice]');const readingChoice=e.target.closest('[data-reading-choice]');const readingSpeak=e.target.closest('[data-reading-speak]');const lookup=e.target.closest('[data-lookup-term]');const listeningChoice=e.target.closest('[data-listening-choice]');const speak=e.target.closest('[data-speak-word]');const stop=e.target.closest('[data-stop-speech]');const play=e.target.closest('[data-listening-play]');const stopListening=e.target.closest('[data-listening-stop]');const vocabPlay=e.target.closest('[data-listening-vocab-play]');const reviewOk=e.target.closest('[data-practice-review-ok]');const saveRubric=e.target.closest('[data-save-explanation-rubric]');const retry=e.target.closest('[data-practice-retry]');const retryAll=e.target.closest('[data-practice-retry-all]');const waitCancel=e.target.closest('[data-auto-advance-cancel]');if(retry){retryPracticeQuestion(retry);return;}if(retryAll){retryAllPracticeQuestions(retryAll);return;}if(waitCancel){cancelAutoAdvanceWait();return;}if(reviewOk){acknowledgePracticeReview();return;}if(saveRubric){const keys=['clue','fit','distractor'];const ratings=keys.map(key=>{const selected=$(`#modalContent [data-explanation-rubric="${key}"]:checked`);return selected?selected.value==='yes':null;});if(ratings.some(value=>value===null)){toast('Hãy tự đánh giá đủ cả 3 tiêu chí trước khi lưu.','error');return;}const q=state.currentQuestion;const objectiveIds=state.objectiveResourceIndex?.[q?.id]||[];state.objectiveProgress=recordExplanationRubric(state.objectiveProgress,objectiveIds,q?.id,ratings,Date.now());try{await saveObjectivePractice();}catch(error){console.warn('Không lưu được tự đánh giá:',error);toast('Không thể lưu tự đánh giá trên thiết bị này (bộ nhớ trình duyệt có thể đã đầy).','error');return;}const score=ratings.filter(Boolean).length;const status=$('#modalContent [data-explanation-rubric-status]');if(status)status.textContent=`Đã lưu tự đánh giá ${score}/3. Đây là tự báo cáo, không phải điểm mastery.`;saveRubric.disabled=true;saveRubric.textContent=`Đã lưu · ${score}/3`;return;}if(reviewAI){showAIPromptModal(buildPracticeAIPrompt(),'Phân tích câu trả lời ôn tập hiện tại');return;}if(edit)openEditor(edit.dataset.edit);if(ai){const w=state.words.find(x=>x.id===ai.dataset.aiWord);if(w)showAIPromptModal(buildWordAIPrompt(w),`Giải thích từ ${displayWord(w.word)} theo ngữ cảnh TOEIC`);}if(grammarChoice)answerGrammarExercise(grammarChoice);if(readingChoice)answerReadingQuestion(readingChoice);if(readingSpeak){playReadingText(readingSpeak.dataset.readingSpeak);return;}if(lookup)openLookupTerm(lookup.dataset.lookupTerm);if(grammarAI){const lesson=state.grammarLessons.find(x=>x.id===grammarAI.dataset.aiLesson);if(lesson)showAIPromptModal(buildGrammarAIPrompt(lesson),`Phân tích ngữ pháp ${lesson.title}`);}if(readingAI){const reading=state.readings.find(x=>x.id===readingAI.dataset.aiReading);if(reading)showAIPromptModal(buildReadingAIPrompt(reading),`Phân tích bài đọc TOEIC ${reading.title}`);}if(listeningChoice)answerListeningQuestion(listeningChoice);if(listeningAI){const item=state.listening.find(x=>x.id===listeningAI.dataset.aiListening);if(item)showAIPromptModal(buildListeningAIPrompt(item),`Phân tích bài nghe TOEIC ${item.title}`);}if(speak)speakText(speak.dataset.speakWord,speak.dataset.accent||null,'',state.settings.tts?.defaultGender||'female');if(stop)stopSpeech();if(play)playListeningAudio(play.dataset.listeningPlay);if(vocabPlay)playListeningVocabulary(vocabPlay.dataset.listeningVocabPlay);if(stopListening)stopSpeech();});
+  $('#modalContent').addEventListener('click',async e=>{const previewStart=e.target.closest('[data-preview-start]');if(previewStart){const action=pendingPreviewAction;pendingPreviewAction=null;resetModalLayer();if(typeof action==='function')action();return;}if(e.target.closest('[data-preview-close]')){closeModal();return;}if(await handleAssessmentResultSurfaceAction(e))return;const practiceBatchResult=e.target.closest('[data-practice-batch-result]');if(practiceBatchResult){maybeShowPracticeBatchResult(practiceBatchResult.dataset.practiceBatchResult,practiceBatchResult.dataset.resourceId);return;}const foundationBatchResult=e.target.closest('[data-foundation-batch-result]');if(foundationBatchResult){const kind=foundationBatchResult.dataset.foundationBatchResult,lessonId=foundationBatchResult.dataset.lessonId,scopeId=foundationBatchResult.dataset.foundationScope||'';const questions=kind==='foundation-recognition'?(state.foundationLessons.find(x=>x.id===lessonId)?.questionBank||[]):kind==='foundation-application'?[{...state.foundationLessons.find(x=>x.id===lessonId)?.applicationTask,id:state.foundationLessons.find(x=>x.id===lessonId)?.applicationTask?.id}]:kind==='foundation-reading'?(scopeId==='reading2'?state.foundationReadingExtendedPassages:state.foundationReadingPassages).find(x=>x.lessonId===lessonId)?.questions||[]:(state.foundationListeningClips.find(x=>x.lessonId===lessonId&&(scopeId==='listening2'?x.evidenceScope==='listening2':!x.supplementary))?.questions||[]);showFoundationAssessmentResult(kind,lessonId,questions,scopeId);return;}const alphabetPlay=e.target.closest('[data-alphabet-play]');if(alphabetPlay){playAlphabetSound(alphabetPlay);return;}const foundationListening=e.target.closest('[data-foundation-listening-answer]');if(foundationListening){answerFoundationListening(foundationListening);return;}const foundationListenPlay=e.target.closest('[data-foundation-listening-play]');if(foundationListenPlay){playFoundationListening(foundationListenPlay.dataset.foundationListeningPlay);return;}const foundationListenStop=e.target.closest('[data-foundation-listening-stop]');if(foundationListenStop){stopSpeech();return;}const foundationTranscriptToggle=e.target.closest('[data-foundation-listening-transcript-toggle]');if(foundationTranscriptToggle){const transcript=foundationTranscriptToggle.closest('[data-foundation-listening]')?.querySelector('[data-foundation-listening-transcript]');if(transcript){transcript.hidden=!transcript.hidden;foundationTranscriptToggle.textContent=transcript.hidden?'Hiện transcript':'Ẩn transcript';}return;}const foundationReading=e.target.closest('[data-foundation-reading-answer]');if(foundationReading){answerFoundationReading(foundationReading);return;}const foundationApplication=e.target.closest('[data-foundation-application-answer]');if(foundationApplication){answerFoundationApplication(foundationApplication);return;}const foundationRecall=e.target.closest('[data-foundation-recall-answer]');if(foundationRecall){answerFoundationRecall(foundationRecall);return;}const foundationProduction=e.target.closest('[data-foundation-production-save]');if(foundationProduction){saveFoundationProduction(foundationProduction);return;}const foundationProductionRevision=e.target.closest('[data-foundation-production-revision-save]');if(foundationProductionRevision){saveFoundationProductionRevision(foundationProductionRevision);return;}const foundationAnswer=e.target.closest('[data-foundation-answer]');if(foundationAnswer){answerFoundationQuestion(foundationAnswer);return;}const edit=e.target.closest('[data-edit]');const ai=e.target.closest('[data-ai-word]');const grammarAI=e.target.closest('[data-ai-lesson]');const readingAI=e.target.closest('[data-ai-reading]');const listeningAI=e.target.closest('[data-ai-listening]');const reviewAI=e.target.closest('[data-practice-review-ai]');const grammarChoice=e.target.closest('[data-grammar-choice]');const readingChoice=e.target.closest('[data-reading-choice]');const readingSpeak=e.target.closest('[data-reading-speak]');const lookup=e.target.closest('[data-lookup-term]');const listeningChoice=e.target.closest('[data-listening-choice]');const speak=e.target.closest('[data-speak-word]');const stop=e.target.closest('[data-stop-speech]');const play=e.target.closest('[data-listening-play]');const stopListening=e.target.closest('[data-listening-stop]');const vocabPlay=e.target.closest('[data-listening-vocab-play]');const reviewOk=e.target.closest('[data-practice-review-ok]');const saveRubric=e.target.closest('[data-save-explanation-rubric]');const retry=e.target.closest('[data-practice-retry]');const retryAll=e.target.closest('[data-practice-retry-all]');const waitCancel=e.target.closest('[data-auto-advance-cancel]');if(retry){retryPracticeQuestion(retry);return;}if(retryAll){retryAllPracticeQuestions(retryAll);return;}if(waitCancel){cancelAutoAdvanceWait();return;}if(reviewOk){acknowledgePracticeReview();return;}if(saveRubric){const keys=['clue','fit','distractor'];const ratings=keys.map(key=>{const selected=$(`#modalContent [data-explanation-rubric="${key}"]:checked`);return selected?selected.value==='yes':null;});if(ratings.some(value=>value===null)){toast('Hãy tự đánh giá đủ cả 3 tiêu chí trước khi lưu.','error');return;}const q=state.currentQuestion;const objectiveIds=state.objectiveResourceIndex?.[q?.id]||[];state.objectiveProgress=recordExplanationRubric(state.objectiveProgress,objectiveIds,q?.id,ratings,Date.now());try{await saveObjectivePractice();}catch(error){console.warn('Không lưu được tự đánh giá:',error);toast('Không thể lưu tự đánh giá trên thiết bị này (bộ nhớ trình duyệt có thể đã đầy).','error');return;}const score=ratings.filter(Boolean).length;const status=$('#modalContent [data-explanation-rubric-status]');if(status)status.textContent=`Đã lưu tự đánh giá ${score}/3. Đây là tự báo cáo, không phải điểm mastery.`;saveRubric.disabled=true;saveRubric.textContent=`Đã lưu · ${score}/3`;return;}if(reviewAI){showAIPromptModal(buildPracticeAIPrompt(),'Phân tích câu trả lời ôn tập hiện tại');return;}if(edit)openEditor(edit.dataset.edit);if(ai){const w=state.words.find(x=>x.id===ai.dataset.aiWord);if(w)showAIPromptModal(buildWordAIPrompt(w),`Giải thích từ ${displayWord(w.word)} theo ngữ cảnh TOEIC`);}if(grammarChoice)answerGrammarExercise(grammarChoice);if(readingChoice)answerReadingQuestion(readingChoice);if(readingSpeak){playReadingText(readingSpeak.dataset.readingSpeak);return;}if(lookup)openLookupTerm(lookup.dataset.lookupTerm);if(grammarAI){const lesson=state.grammarLessons.find(x=>x.id===grammarAI.dataset.aiLesson);if(lesson)showAIPromptModal(buildGrammarAIPrompt(lesson),`Phân tích ngữ pháp ${lesson.title}`);}if(readingAI){const reading=state.readings.find(x=>x.id===readingAI.dataset.aiReading);if(reading)showAIPromptModal(buildReadingAIPrompt(reading),`Phân tích bài đọc TOEIC ${reading.title}`);}if(listeningChoice)answerListeningQuestion(listeningChoice);if(listeningAI){const item=state.listening.find(x=>x.id===listeningAI.dataset.aiListening);if(item)showAIPromptModal(buildListeningAIPrompt(item),`Phân tích bài nghe TOEIC ${item.title}`);}if(speak)speakText(speak.dataset.speakWord,speak.dataset.accent||null,'',state.settings.tts?.defaultGender||'female');if(stop)stopSpeech();if(play)playListeningAudio(play.dataset.listeningPlay);if(vocabPlay)playListeningVocabulary(vocabPlay.dataset.listeningVocabPlay);if(stopListening)stopSpeech();});
   document.addEventListener('click',async e=>{
     const save=e.target.closest('[data-save-outcome-rubric]');
     if(!save)return;
@@ -3813,7 +4174,7 @@ async function confirmPracticeBatchResult(){
     return;
   }
   state.pendingPracticeBatch=null;closeAssessmentResultModal();batch.render(batch.id);renderToeicPartInsights();
-  if(!(batch.kind==='listening'&&batch.item.editorialStatus==='reserve-pending-independent-review'))recordRobotAnswerBatch(result.records);
+  if(!(batch.kind==='listening'&&batch.item.editorialStatus==='reserve-pending-independent-review')&&typeof recordRobotAnswerBatch==='function')recordRobotAnswerBatch(result.records);
   const correct=result.records.filter(row=>row.correct).length,accuracy=Math.round(correct/Math.max(1,result.records.length)*100);
   toast(`Đã chấm ${result.committed} câu. Đáp án và giải thích đã mở.`);
 }
@@ -3862,7 +4223,7 @@ function confirmFoundationAssessmentResult(){
     throw new Error('Không thể lưu kết quả Foundation trên thiết bị. Lựa chọn tạm vẫn được giữ; hãy thử xác nhận lại.');
   }
   state[progressKey]=nextProgress;
-  recordRobotAnswerBatch(questions.map(q=>({correct:draft[q.id]===Number(q.answerIndex)})));
+  if(typeof recordRobotAnswerBatch==='function')recordRobotAnswerBatch(questions.map(q=>({correct:draft[q.id]===Number(q.answerIndex)})));
   delete state.foundationAssessmentDrafts[key];saveFoundationAssessmentDrafts();state.pendingFoundationAssessment=null;closeAssessmentResultModal();openFoundationLesson(lessonId);renderFoundationPath();
   toast('Đã lưu kết quả Foundation và mở phần xem lại.');
 }
@@ -4535,11 +4896,11 @@ function openGoogleSearch(){
 }
 function openGoogleAIFromPanel(){openGoogleSearch();}
 
-function robotHeadMarkup(extraClass=''){
-  return `<svg class="robot-head-svg ${extraClass}" viewBox="0 0 100 100" role="img" aria-label="Robot Buddy" focusable="false">
+function robotHeadMarkup(extraClass='', emotion='happy'){
+  return `<svg class="robot-head-svg ${extraClass}" data-emotion="${escapeHtml(emotion)}" viewBox="0 0 100 100" role="img" aria-label="Robot Buddy" focusable="false">
     <path class="robot-antenna-stem" d="M50 12V6"/><circle class="robot-antenna-light" cx="50" cy="5" r="4"/>
     <path class="robot-shell" d="M17 47C17 26 31 16 50 16s33 10 33 31v18c0 15-13 25-33 25S17 80 17 65V47Z"/>
-    <path class="robot-ear" d="M17 48h-5v17h5M83 48h5v17h-5"/>
+    <path class="robot-ear" d="M17 48h-5v17h5M83 48h5v17h5"/>
     <path class="robot-face-panel" d="M25 48c0-13 10-22 25-22s25 9 25 22v16c0 12-10 19-25 19S25 76 25 64V48Z"/>
     <ellipse class="robot-eye" cx="39" cy="52" rx="7" ry="9"/><ellipse class="robot-eye" cx="61" cy="52" rx="7" ry="9"/>
     <circle class="robot-pupil" cx="40" cy="53" r="3.2"/><circle class="robot-pupil" cx="62" cy="53" r="3.2"/>
@@ -4553,15 +4914,19 @@ function robotHeadMarkup(extraClass=''){
   </svg>`;
 }
 function setRobotEmotion(emotion='happy'){
-  const allowed=['happy','thinking','celebrate','caring','sleepy','greeting','surprised','motivation','concerned','playful','listening','speaking','analyzing','look-left','look-right','confused','tired'];
+  const allowed=['happy','thinking','celebrate','caring','sleepy','idle','greeting','surprised','motivation','concerned','playful','listening','speaking','analyzing','look-left','look-right','confused','tired'];
   const selected=allowed.includes(emotion)?emotion:'happy';
-  $$('#quickHelp .robot-head-svg').forEach(node=>{node.dataset.emotion=selected;});
+  $$('#quickHelp .robot-head-svg, #quickHelpLauncher .robot-head-svg, #robotChatLog .robot-head-svg').forEach(node=>{node.dataset.emotion=selected;});
   const launcher=$('#quickHelpLauncher');if(launcher)launcher.dataset.emotion=selected;
 }
 function setRobotLauncherEmotion(emotion='happy'){
-  const allowed=['happy','sleepy','greeting','look-left','look-right','confused','tired','motivation','caring'];
+  const allowed=['happy','thinking','analyzing','celebrate','caring','concerned','surprised','sleepy','idle','greeting','motivation','playful','listening','speaking','look-left','look-right','confused','tired'];
+  const selected=allowed.includes(emotion)?emotion:'happy';
   const launcher=$('#quickHelpLauncher');
-  if(launcher)launcher.dataset.emotion=allowed.includes(emotion)?emotion:'happy';
+  if(launcher){
+    launcher.dataset.emotion=selected;
+    $$('#quickHelpLauncher .robot-head-svg').forEach(node=>{node.dataset.emotion=selected;});
+  }
 }function setRobotTransientEmotion(emotion='happy',duration=1800){
   if(robotTransientEmotionTimer)clearTimeout(robotTransientEmotionTimer);
   setRobotEmotion(emotion);
@@ -4753,17 +5118,23 @@ function robotSaveSettings(patch){
   return next;
 }
 function updateRobotInsightsToggle(){
-  const button=$('#robotInsightsToggle');if(!button)return;
+  const button=$('#robotInsightsToggle');
   const enabled=robotReadSettings().learningInsightsEnabled===true;
-  button.textContent=enabled?'Phân tích tiến độ: Bật':'Phân tích tiến độ: Tắt';
-  button.setAttribute('aria-pressed',String(enabled));
+  if(button){
+    button.textContent=enabled?'Phân tích tiến độ: Bật':'Phân tích tiến độ: Tắt';
+    button.setAttribute('aria-pressed',String(enabled));
+  }
+  syncRobotSettingsCheckboxes();
 }
 function updateRobotMuteToggle(){
-  const button=$('#robotMuteToggle');if(!button)return;
+  const button=$('#robotMuteToggle');
   const enabled=!robotBuddyMuted;
-  button.textContent=enabled?'Lời nhắc: Bật':'Lời nhắc: Tắt';
-  button.setAttribute('aria-pressed',String(enabled));
-  button.title=enabled?'Tắt lời nhắc tự động':'Bật lời nhắc tự động';
+  if(button){
+    button.textContent=enabled?'Lời nhắc: Bật':'Lời nhắc: Tắt';
+    button.setAttribute('aria-pressed',String(enabled));
+    button.title=enabled?'Tắt lời nhắc tự động':'Bật lời nhắc tự động';
+  }
+  syncRobotSettingsCheckboxes();
 }
 function clearRobotProgressDashboards(){
   document.querySelectorAll('#robotChatLog .robot-progress-dashboard').forEach(node=>node.remove());

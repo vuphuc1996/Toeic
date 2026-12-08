@@ -119,8 +119,9 @@ assert.ok(app.includes('now-time<3600000') && app.includes('robotIdleNoticeTimes
 assert.ok(app.includes('robotNudgeTimer=setTimeout(()=>{') && app.includes('},ROBOT_BEHAVIOR_POLICY.nudgeDurationMs);'));
 assert.ok(index.includes('id="robotIdleNudge"') && index.includes('id="robotChatForm"') && index.includes('id="robotMuteToggle"'));
 assert.ok(index.includes('id="robotChatLog"') && index.includes('id="robotQuickPrompts"'));
-assert.ok(index.includes('id="robotInsightsToggle"'));
-assert.match(index, /chỉ đọc tiến độ cục bộ khi bật phân tích/);
+assert.ok(index.includes('id="robotInsightsToggle"') && index.includes('id="settingsRobotInsightsToggle"'));
+assert.match(index, /id="robotCompanionStatus">Bạn đồng hành TOEIC · Offline</);
+assert.doesNotMatch(index, /class="robot-privacy-note"/);
 assert.ok(index.includes('class="robot-header-main"') && index.includes('class="robot-header-controls"'), 'Robot header must keep the title/close row separate from the two preference controls.');
 assert.ok(index.includes('id="robotGearButton"') && index.includes('id="robotSettingsPopover"'), 'Robot settings must remain reachable through the compact gear popover.');
 assert.ok(index.includes('id="robotPromptsDrawer"'), 'Additional learning prompts must have a dedicated mini drawer.');
