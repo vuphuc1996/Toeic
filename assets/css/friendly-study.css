@@ -2229,3 +2229,420 @@ body .topbar .topbar-actions[data-responsive-header-layout="tablet"] .device-gre
 @media (max-width:420px) {
   #page-flashcards .flash-topic-grid { grid-template-columns:minmax(0,1fr); }
 }
+
+
+/* v71 — Full UI/UX audit closure: topic card flow, legible A–Z 9x3, proportional chrome, and cross-page alignment. */
+
+/* 1. Sticky chrome stays <=15% viewport height with deterministic height = --ds-topbar-height. */
+body[data-theme="friendly-study"] { --ds-topbar-height:70px; }
+body[data-theme="friendly-study"] .topbar {
+  height:var(--ds-topbar-height);
+  min-height:var(--ds-topbar-height);
+  max-height:var(--ds-topbar-height);
+  padding-block:0;
+  transition:none;
+}
+body[data-theme="friendly-study"] .topbar-actions .global-search {
+  height:42px;
+  min-height:42px;
+  align-items:center;
+}
+body[data-theme="friendly-study"] .topbar-actions .global-search input {
+  height:100%;
+  min-height:0;
+}
+body[data-theme="friendly-study"] .global-search kbd {
+  font-size:var(--ds-font-meta);
+  line-height:1.2;
+  padding:2px 6px;
+}
+
+@media (max-width:850px) {
+  body[data-theme="friendly-study"] { --ds-topbar-height:58px; }
+  body[data-theme="friendly-study"] .topbar-actions .global-search {
+    height:40px;
+    min-height:40px;
+  }
+}
+@media screen and (orientation:portrait) and (min-width:641px) and (max-width:850px) {
+  body[data-theme="friendly-study"] .mobile-bottom-nav {
+    height:calc(58px + env(safe-area-inset-bottom));
+    padding:4px 8px calc(4px + env(safe-area-inset-bottom));
+  }
+}
+@media (max-width:640px) {
+  body[data-theme="friendly-study"] { --ds-topbar-height:54px; }
+  body[data-theme="friendly-study"] .topbar {
+    gap:6px;
+    padding-inline:10px;
+  }
+  body[data-theme="friendly-study"] .breadcrumb {
+    flex:0 1 auto;
+    max-width:44%;
+    min-width:0;
+  }
+  body[data-theme="friendly-study"] .breadcrumb strong {
+    max-width:100%;
+    font-size:var(--ds-font-caption);
+  }
+  body[data-theme="friendly-study"] .topbar-actions {
+    flex:1 1 0;
+    min-width:0;
+    grid-template-columns:minmax(0,1fr) auto;
+  }
+  body[data-theme="friendly-study"] .topbar-actions .global-search {
+    height:38px;
+    min-height:38px;
+    padding-inline:9px;
+  }
+  body[data-theme="friendly-study"] .mobile-bottom-nav {
+    height:calc(56px + env(safe-area-inset-bottom));
+    padding:4px 4px calc(4px + env(safe-area-inset-bottom));
+  }
+  body[data-theme="friendly-study"] .main-area {
+    padding-bottom:calc(70px + env(safe-area-inset-bottom));
+  }
+  body[data-theme="friendly-study"] .app-footer {
+    bottom:calc(56px + env(safe-area-inset-bottom));
+  }
+}
+@media (max-width:380px), (max-width:640px) and (max-height:740px) {
+  body[data-theme="friendly-study"] { --ds-topbar-height:50px; }
+  body[data-theme="friendly-study"] .topbar {
+    padding-inline:8px;
+  }
+  body[data-theme="friendly-study"] .breadcrumb {
+    max-width:46%;
+  }
+  body[data-theme="friendly-study"] .breadcrumb strong {
+    max-width:100%;
+  }
+  body[data-theme="friendly-study"] .topbar-actions .global-search {
+    height:36px;
+    min-height:36px;
+    padding-inline:8px;
+  }
+  body[data-theme="friendly-study"] .mobile-bottom-nav {
+    height:calc(52px + env(safe-area-inset-bottom));
+    padding:3px 2px calc(3px + env(safe-area-inset-bottom));
+  }
+}
+@media (orientation:landscape) and (max-height:520px) {
+  body[data-theme="friendly-study"] { --ds-topbar-height:44px; }
+  body[data-theme="friendly-study"] .topbar-actions .global-search {
+    height:34px;
+    min-height:34px;
+  }
+}
+
+/* 2. Dictionary Topic Cards: reset legacy descendant absolute positioning cleanly without breaking heading grid. */
+body #page-dictionary .topic-disc span {
+  position:static;
+  z-index:auto;
+  inset:auto;
+  left:auto;
+  bottom:auto;
+  color:inherit;
+  text-align:left;
+}
+body #page-dictionary .topic-disc-copy {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  align-content:center;
+  justify-items:stretch;
+  gap:4px;
+  width:100%;
+  min-width:0;
+  max-width:100%;
+  overflow:visible;
+}
+body #page-dictionary .topic-disc-heading-line {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:start;
+  gap:6px;
+  width:100%;
+  min-width:0;
+  max-width:100%;
+}
+body #page-dictionary .topic-disc-heading-line > .topic-disc-title {
+  display:block;
+  min-width:0;
+  max-width:100%;
+  margin:0;
+  color:var(--ds-color-brand-deep);
+  font-size:var(--ds-font-label);
+  font-weight:780;
+  line-height:1.28;
+  overflow-wrap:anywhere;
+}
+body #page-dictionary .topic-disc-heading-line > .topic-disc-count {
+  display:inline-flex;
+  align-items:center;
+  align-self:start;
+  justify-self:end;
+  flex:0 0 auto;
+  width:max-content;
+  max-width:100%;
+  min-width:0;
+  margin:0;
+  padding:2px 7px;
+  border:1px solid color-mix(in srgb,var(--topic-icon-color,var(--ds-color-brand)) 22%,var(--ds-color-border));
+  border-radius:var(--ds-radius-pill);
+  background:var(--ds-color-surface-tint);
+  color:var(--topic-icon-color,var(--ds-color-brand))!important;
+  font-size:var(--ds-font-meta);
+  font-weight:760;
+  line-height:1.25;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  font-variant-numeric:tabular-nums;
+}
+body #page-dictionary .topic-disc-copy > small {
+  margin:0;
+  color:var(--ds-color-muted);
+  font-size:var(--ds-font-caption);
+  line-height:1.38;
+  overflow-wrap:anywhere;
+}
+
+/* 3. Desktop Dictionary Split: widen sidebar slightly so topic cards and 9x3 A–Z never clip. */
+@media (min-width:1121px) {
+  #page-dictionary .dictionary-workspace {
+    grid-template-columns:minmax(0,1.58fr) minmax(372px,416px);
+    gap:14px;
+    align-items:stretch;
+  }
+  #page-dictionary .dictionary-results-panel,
+  #page-dictionary .dictionary-side-panels {
+    min-height:min(660px,calc(100vh - 218px));
+    max-height:calc(100vh - 190px);
+  }
+  #page-dictionary .dictionary-side-panels {
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:minmax(0,1fr) auto;
+    gap:10px;
+  }
+  #page-dictionary .dictionary-topics-panel {
+    min-height:0;
+    padding:12px;
+  }
+  #page-dictionary .topic-disc {
+    grid-template-columns:36px minmax(0,1fr) 22px;
+    align-items:center;
+    gap:10px;
+    min-height:70px;
+    padding:10px 11px;
+    border-radius:13px;
+  }
+  #page-dictionary .topic-disc-icon {
+    width:36px;
+    height:36px;
+    border-radius:10px;
+  }
+  #page-dictionary .topic-disc-copy > small {
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+  }
+  #page-dictionary .dictionary-letter-panel {
+    padding:12px;
+    gap:8px;
+  }
+  #page-dictionary .dictionary-alphabet-grid {
+    display:grid;
+    grid-template-columns:repeat(9,minmax(0,1fr));
+    grid-auto-rows:minmax(44px,auto);
+    gap:6px;
+    width:100%;
+    min-width:0;
+  }
+  #page-dictionary .dictionary-alphabet-grid .letter-tile {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:2px;
+    width:100%;
+    min-width:0;
+    min-height:44px;
+    height:auto;
+    padding:4px 2px;
+    border-radius:9px;
+  }
+  #page-dictionary .dictionary-alphabet-grid .letter-mark {
+    font-size:13px;
+    font-weight:800;
+    line-height:1.1;
+    white-space:nowrap;
+  }
+  #page-dictionary .dictionary-alphabet-grid .letter-tile-all .letter-mark {
+    font-size:11.5px;
+    white-space:nowrap;
+  }
+  #page-dictionary .dictionary-alphabet-grid .letter-count,
+  #page-dictionary .dictionary-alphabet-grid .letter-tile-all .letter-count {
+    font-size:11px;
+    line-height:1.1;
+    white-space:nowrap;
+    font-variant-numeric:tabular-nums;
+  }
+}
+
+/* Compact phone 2-column topic cards: stack title & count cleanly when column width is tight (<380px). */
+@media (max-width:640px) {
+  body #page-dictionary #topicShowcase .topic-disc {
+    align-items:start;
+    min-height:68px;
+    padding:9px;
+  }
+  body #page-dictionary #topicShowcase .topic-disc-heading-line {
+    grid-template-columns:minmax(0,1fr);
+    gap:4px;
+  }
+  body #page-dictionary #topicShowcase .topic-disc-heading-line > .topic-disc-count {
+    justify-self:start;
+  }
+  body #page-dictionary #topicShowcase .topic-disc-copy > small {
+    display:none;
+  }
+}
+
+/* 4. Flashcards: daily goal spacing & unified 1440px max-width rail on desktop. */
+.flash-daily-goal {
+  display:grid;
+  gap:8px;
+}
+.flash-daily-goal-copy {
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:6px 14px;
+  min-width:0;
+}
+#page-flashcards {
+  width:min(100%,var(--ds-content-max));
+  max-width:var(--ds-content-max);
+  margin-inline:auto;
+}
+
+/* 5. Dashboard heading date pill sizing & typography. */
+#page-dashboard .page-heading .heading-date {
+  width:max-content;
+  max-width:100%;
+  flex:0 0 auto;
+  padding:8px 14px;
+  font-size:var(--ds-font-caption);
+  line-height:1.25;
+  white-space:nowrap;
+}
+
+/* 6. Reading / Listening / Grammar 4-field toolbar & card footer button alignment. */
+@media (min-width:981px) {
+  .library-toolbar:has(> label:nth-child(4)) {
+    grid-template-columns:minmax(220px,1.45fr) repeat(3,minmax(0,1fr));
+  }
+}
+@media (min-width:641px) and (max-width:980px) {
+  .library-toolbar:has(> label:nth-child(4)) {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .library-toolbar:has(> label:nth-child(4)) .search-field {
+    grid-column:1 / -1;
+  }
+}
+.learning-card-footer {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  min-width:0;
+}
+.learning-card-footer small {
+  flex:1 1 auto;
+  min-width:0;
+  font-size:var(--ds-font-caption);
+  line-height:1.35;
+}
+.learning-card-footer .secondary-button {
+  flex:0 0 auto;
+  width:auto;
+  min-width:max-content;
+  min-height:var(--ds-touch,44px);
+  padding:8px 14px;
+  font-size:var(--ds-font-caption);
+  white-space:nowrap;
+}
+@media (max-width:480px) {
+  .learning-card-footer {
+    flex-direction:column;
+    align-items:stretch;
+    gap:9px;
+  }
+  .learning-card-footer .secondary-button {
+    width:100%;
+    justify-content:center;
+  }
+}
+
+/* 7. Settings full-width font scale panel & consistent card micro-fonts. */
+@media (min-width:921px) {
+  .settings-font-panel {
+    grid-column:1 / -1;
+  }
+}
+
+/* 8. Active Mock Exam readability, option badge legibility (>=12px), and mobile question row order. */
+.mock-choice-button > strong {
+  width:24px;
+  height:24px;
+  min-width:24px;
+  min-height:24px;
+  flex:0 0 24px;
+  font-size:var(--ds-font-meta);
+}
+@media (max-width:640px) {
+  .mock-question-line {
+    align-items:center;
+    gap:8px;
+  }
+  .mock-question-number { order:1; }
+  .mock-flag-button {
+    order:2;
+    margin-left:auto;
+    min-height:var(--ds-touch,44px);
+  }
+  .mock-question-line h4 {
+    order:3;
+    flex:1 1 100%;
+    margin-top:2px;
+  }
+}
+
+/* 9. Touch target parity (>=44px) on tablet/mobile and coarse pointers. */
+@media (max-width:850px), (pointer:coarse) {
+  .word-table .word-name,
+  .word-card .word-name,
+  #startPlacementDiagnostic,
+  .row-action-create,
+  .secondary-button,
+  .dictionary-active-filter-chip,
+  .dictionary-active-filter-clear,
+  #previewMaleVoice,
+  #previewFemaleVoice,
+  .mock-flag-button,
+  .mock-choice-button {
+    min-height:var(--ds-touch,44px);
+  }
+}
+
+/* 10. Desktop footer clearance for the bottom-right Robot Buddy launcher. */
+@media (min-width:851px) {
+  .app-footer {
+    padding-right:clamp(108px,9vw,132px);
+  }
+}
+
