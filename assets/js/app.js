@@ -2942,6 +2942,7 @@ function bindEvents(){
   $('#robotIdleNeedHelp')?.addEventListener('click',()=>{hideRobotIdleNudge();setQuickHelpOpen(true);});
   $('#robotIdleDismiss')?.addEventListener('click',()=>{hideRobotIdleNudge();robotIdleSnoozeUntil=Date.now()+600000;scheduleRobotIdle(600000);});
   $('#quickHelp')?.addEventListener('click',event=>{
+    wakeRobotBuddy();
     const more=event.target.closest('[data-robot-prompts-toggle]');
     if(more){toggleRobotPrompts();return;}
     const choice=event.target.closest('[data-robot-choice]');
@@ -4615,15 +4616,20 @@ function scheduleRobotSleep(delay=ROBOT_BEHAVIOR_POLICY.sleepAfterMs){
       scheduleRobotSleep(120000);
       return;
     }
+    setRobotEmotion('sleepy');
     setRobotLauncherEmotion('sleepy');
   },Math.max(60000,delay));
 }
 function wakeRobotBuddy(){
   const launcher=$('#quickHelpLauncher');
   if(launcher?.dataset.emotion==='sleepy'){
+    setRobotEmotion('greeting');
     setRobotLauncherEmotion('greeting');
     window.setTimeout(()=>{
-      if(launcher.dataset.emotion==='greeting')setRobotLauncherEmotion('happy');
+      if(launcher.dataset.emotion==='greeting'){
+        setRobotEmotion($('#quickHelpPanel')&&!$('#quickHelpPanel').hidden?'listening':'happy');
+        setRobotLauncherEmotion('happy');
+      }
     },850);
   }
   scheduleRobotSleep(ROBOT_BEHAVIOR_POLICY.sleepAfterMs);
