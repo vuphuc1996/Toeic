@@ -270,7 +270,7 @@ export function createRobotBuddy(library, random = Math.random) {
 
 // Companion behavior policy. Pure helpers only; no storage, network or learner-data access.
 export const ROBOT_BEHAVIOR_POLICY = Object.freeze({
-  sleepAfterMs: 5 * 60 * 1000,
+  sleepAfterMs: 6 * 60 * 1000,
   focusSampleIntervalMs: 30 * 1000,
   attentionWindowMs: 4 * 60 * 1000,
   focusedStudyFatigueMs: 25 * 60 * 1000,
@@ -295,13 +295,13 @@ export function isRobotLearningPage(page) {
 
 export function getRobotIdleDelayForPage(page) {
   return ({
-    dictionary: 8 * 60 * 1000,
-    flashcards: 7 * 60 * 1000,
-    practice: 7 * 60 * 1000,
-    grammar: 8 * 60 * 1000,
-    foundation: 8 * 60 * 1000,
-    reading: 9 * 60 * 1000,
-    listening: 9 * 60 * 1000
+    dictionary: 4 * 60 * 1000,
+    flashcards: 4 * 60 * 1000,
+    practice: 4 * 60 * 1000,
+    grammar: 4.25 * 60 * 1000,
+    foundation: 4.25 * 60 * 1000,
+    reading: 4.5 * 60 * 1000,
+    listening: 4.5 * 60 * 1000
   })[String(page || '')] || 9 * 60 * 1000;
 }
 

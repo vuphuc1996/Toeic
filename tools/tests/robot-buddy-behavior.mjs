@@ -9,11 +9,13 @@ import {
   accrueRobotStudyFocus
 } from '../../assets/js/robot-buddy.js';
 
-assert.equal(ROBOT_BEHAVIOR_POLICY.sleepAfterMs,5*60*1000,'The mascot sleeps quietly after five minutes without meaningful interaction.');
+assert.equal(ROBOT_BEHAVIOR_POLICY.sleepAfterMs,6*60*1000,'The mascot sleeps after a quiet window that leaves room for one prior check-in.');
+assert.ok(getRobotIdleDelayForPage('practice')<ROBOT_BEHAVIOR_POLICY.sleepAfterMs,'Practice check-in occurs before the mascot sleeps.');
+assert.ok(getRobotIdleDelayForPage('listening')<ROBOT_BEHAVIOR_POLICY.sleepAfterMs,'Longer listening check-in still occurs before sleep.');
 assert.equal(ROBOT_BEHAVIOR_POLICY.focusedStudyFatigueMs,25*60*1000,'Fatigue is based on 25 minutes of attended study, not page-open time.');
 assert.equal(ROBOT_BEHAVIOR_POLICY.maxNudgesPerHour,2,'Proactive check-ins are capped at two per hour.');
-assert.equal(getRobotIdleDelayForPage('practice'),7*60*1000);
-assert.equal(getRobotIdleDelayForPage('reading'),9*60*1000);
+assert.equal(getRobotIdleDelayForPage('practice'),4*60*1000);
+assert.equal(getRobotIdleDelayForPage('reading'),4.5*60*1000);
 assert.equal(isRobotLearningPage('dictionary'),true);
 assert.equal(isRobotLearningPage('dashboard'),false);
 

@@ -4616,6 +4616,8 @@ function scheduleRobotSleep(delay=ROBOT_BEHAVIOR_POLICY.sleepAfterMs){
       scheduleRobotSleep(120000);
       return;
     }
+    if(robotIdleTimer){clearTimeout(robotIdleTimer);robotIdleTimer=null;}
+    hideRobotIdleNudge();
     setRobotEmotion('sleepy');
     setRobotLauncherEmotion('sleepy');
   },Math.max(60000,delay));
@@ -5088,6 +5090,7 @@ function toggleQuickHelp(){setQuickHelpOpen($('#quickHelpPanel')?.hidden!==false
 function hideRobotIdleNudge(){const node=$('#robotIdleNudge');if(node)node.hidden=true;if(robotNudgeTimer){clearTimeout(robotNudgeTimer);robotNudgeTimer=null;}}
 function robotCanNudge(){
   if(document.hidden||!document.hasFocus())return false;
+  if($('#quickHelpLauncher')?.dataset.emotion==='sleepy')return false;
   if(robotBuddyMuted||Date.now()<robotIdleSnoozeUntil)return false;
   if(!isRobotLearningPage(state.activePage)||!robotLastMeaningfulActivityAt)return false;
   if($('#quickHelp')?.hidden||$('#quickHelpPanel')&&!$('#quickHelpPanel').hidden)return false;
