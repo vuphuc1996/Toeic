@@ -106,14 +106,18 @@ try{
       activeBorder:active?getComputedStyle(active).borderTopColor:'',
       idleBorder:idle?getComputedStyle(idle).borderTopColor:'',
       titleColor:title?getComputedStyle(title).color:'',
+      idleTitleColor:idle?.querySelector('span')?getComputedStyle(idle.querySelector('span')).color:'',
       titleWeight:title?Number(getComputedStyle(title).fontWeight):0,
       countColor:count?getComputedStyle(count).color:'',
+      idleCountColor:idle?.querySelector('small')?getComputedStyle(idle.querySelector('small')).color:'',
       countWeight:count?Number(getComputedStyle(count).fontWeight):0
     };
   });
-  assert.equal(topicState.activeBackground,topicState.idleBackground,'Selected topic must not get a blue or filled background');
+  assert.notEqual(topicState.activeBackground,topicState.idleBackground,'Selected topic gets a subtle neutral inner fill, not a blue fill');
   assert.notEqual(topicState.activeBorder,topicState.idleBorder,'Selected topic remains identifiable by its border');
-  assert.equal(topicState.titleWeight,400,'Selected topic title must use regular weight; the colored border alone indicates selection.');
+  assert.equal(topicState.titleColor,topicState.idleTitleColor,'Selection does not recolor the topic title');
+  assert.equal(topicState.countColor,topicState.idleCountColor,'Selection does not recolor the topic count');
+  assert.equal(topicState.titleWeight,400,'Selected topic title must use regular weight; the colored border and subtle fill indicate selection.');
   assert.equal(topicState.countWeight,400,'Selected topic count must remain regular weight.');
   await page.setViewportSize({width:1366,height:900});
   await page.waitForFunction(()=>document.querySelector('.topbar-actions')?.dataset.deviceGreetingMode==='full');
@@ -124,13 +128,42 @@ try{
   const alphabetTile=page.locator('#page-dictionary .dictionary-alphabet-grid .letter-tile:not(.letter-tile-all):not([disabled])').first();
   await alphabetTile.click();
   await page.waitForFunction(()=>document.querySelector('#page-dictionary .dictionary-alphabet-grid .letter-tile.selected:not(.letter-tile-all)'));
-  const alphabetWeight=await page.locator('#page-dictionary .dictionary-alphabet-grid .letter-tile.selected:not(.letter-tile-all) .letter-mark').evaluate(node=>Number(getComputedStyle(node).fontWeight));
-  assert.equal(alphabetWeight,400,'Selected alphabet letter must remain regular weight; the border carries the active state.');
+  const alphabetState=await page.evaluate(()=>{
+    const active=document.querySelector('#page-dictionary .dictionary-alphabet-grid .letter-tile.selected:not(.letter-tile-all)');
+    const idle=document.querySelector('#page-dictionary .dictionary-alphabet-grid .letter-tile:not(.selected):not(.letter-tile-all):not([disabled])');
+    const mark=active?.querySelector('.letter-mark'),count=active?.querySelector('.letter-count');
+    return {
+      activeBackground:active?getComputedStyle(active).backgroundColor:'',
+      idleBackground:idle?getComputedStyle(idle).backgroundColor:'',
+      activeMarkColor:mark?getComputedStyle(mark).color:'',
+      idleMarkColor:idle?.querySelector('.letter-mark')?getComputedStyle(idle.querySelector('.letter-mark')).color:'',
+      activeCountColor:count?getComputedStyle(count).color:'',
+      idleCountColor:idle?.querySelector('.letter-count')?getComputedStyle(idle.querySelector('.letter-count')).color:'',
+      weight:mark?Number(getComputedStyle(mark).fontWeight):0
+    };
+  });
+  assert.notEqual(alphabetState.activeBackground,alphabetState.idleBackground,'Selected alphabet tile gets only the subtle neutral inner fill');
+  assert.equal(alphabetState.activeMarkColor,alphabetState.idleMarkColor,'Alphabet selection keeps the letter color unchanged');
+  assert.equal(alphabetState.activeCountColor,alphabetState.idleCountColor,'Alphabet selection keeps the count color unchanged');
+  assert.equal(alphabetState.weight,400,'Selected alphabet letter must remain regular weight; the border and neutral fill indicate selection.');
   const desktopTopic=page.locator('#page-dictionary #topicShowcase .topic-disc[data-topic]').nth(1);
   await desktopTopic.click();
   await page.waitForFunction(()=>document.querySelector('#topicShowcase .topic-disc.active[aria-pressed="true"]'));
-  const desktopTopicWeight=await page.locator('#topicShowcase .topic-disc.active .topic-disc-title').evaluate(node=>Number(getComputedStyle(node).fontWeight));
-  assert.equal(desktopTopicWeight,400,'Selected desktop topic card must use regular text weight as well.');
+  const desktopTopicState=await page.evaluate(()=>{
+    const active=document.querySelector('#topicShowcase .topic-disc.active');
+    const idle=document.querySelector('#topicShowcase .topic-disc:not(.active)');
+    const title=active?.querySelector('.topic-disc-title'),idleTitle=idle?.querySelector('.topic-disc-title');
+    return {
+      activeBackground:active?getComputedStyle(active).backgroundColor:'',
+      idleBackground:idle?getComputedStyle(idle).backgroundColor:'',
+      titleColor:title?getComputedStyle(title).color:'',
+      idleTitleColor:idleTitle?getComputedStyle(idleTitle).color:'',
+      titleWeight:title?Number(getComputedStyle(title).fontWeight):0
+    };
+  });
+  assert.notEqual(desktopTopicState.activeBackground,desktopTopicState.idleBackground,'Desktop topic card uses the subtle neutral selection fill');
+  assert.equal(desktopTopicState.titleColor,desktopTopicState.idleTitleColor,'Desktop topic title color remains unchanged');
+  assert.equal(desktopTopicState.titleWeight,400,'Selected desktop topic card must use regular text weight as well.');
 
   assert.ok(pageErrors.length===0,'Mobile navigation must not raise runtime exceptions: '+pageErrors.join(' | '));
 
