@@ -297,6 +297,8 @@ try {
         headerInputWidth:document.querySelector('#globalSearch')?.getBoundingClientRect().width||0,
         headerDeviceWidth:device?.getBoundingClientRect().width||0,
         headerDeviceDisplay:device?getComputedStyle(device).display:'none',
+        headerGreetingMode:document.querySelector('.topbar-actions')?.dataset.deviceGreetingMode||'none',
+        headerGreetingCopyDisplay:document.querySelector('.device-greeting-copy')?getComputedStyle(document.querySelector('.device-greeting-copy')).display:'none',
         deviceOsBadgePresent:!!document.querySelector('#deviceGreetingPlatform.device-os-badge'),
         headerGridColumns:getComputedStyle(document.querySelector('.topbar-actions')).gridTemplateColumns,
         headerActionsWidth:document.querySelector('.topbar-actions')?.getBoundingClientRect().width||0,
@@ -369,8 +371,16 @@ try {
     assert.equal(layout.headerActionsDisplay,'grid',width+'px header must keep the shared CSS Grid rather than a JS flex override');
     assert.equal(layout.headerGridTrackCount,3,width+'px header uses 3 grid tracks');
     assert.equal(layout.headerInlineStyle,'none',width+'px header must not carry inline layout overrides');
-    assert.ok(layout.headerDeviceDisplay!=='none',width+'px device greeting remains visible across all viewports');
-    assert.ok(layout.headerDeviceWidth>=50,width+'px device greeting retains usable width; got '+layout.headerDeviceWidth);
+    assert.ok(layout.headerDeviceDisplay!=='none',width+'px device identity remains visible across all viewports');
+    if(width<=768){
+      assert.equal(layout.headerGreetingMode,'icon',width+'px narrow portrait uses icon-only greeting');
+      assert.equal(layout.headerGreetingCopyDisplay,'none',width+'px narrow portrait hides greeting and OS text');
+      assert.ok(layout.headerDeviceWidth>=36&&layout.headerDeviceWidth<=42,width+'px icon-only device marker stays compact; got '+layout.headerDeviceWidth);
+    }else{
+      assert.equal(layout.headerGreetingMode,'full',width+'px roomy/landscape header retains the full greeting');
+      assert.notEqual(layout.headerGreetingCopyDisplay,'none',width+'px roomy/landscape header retains device text');
+      assert.ok(layout.headerDeviceWidth>=50,width+'px device greeting retains usable width; got '+layout.headerDeviceWidth);
+    }
     assert.ok(layout.headerSearchWidth>=100,width+'px search surface retains usable width; got '+layout.headerSearchWidth);
     assert.ok(layout.headerInputWidth>=55,width+'px search input retains usable width; got '+layout.headerInputWidth);
     assert.equal(layout.deviceOsBadgePresent,true,width+'px device OS badge is present');

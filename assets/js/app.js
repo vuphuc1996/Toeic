@@ -4630,14 +4630,18 @@ function wakeRobotBuddy(){
   scheduleRobotSleep(300000);
 }
 function getRobotInteractionScope(event){
-  const target=event?.target?.nodeType===1?event.target:event?.target?.parentElement;
-  if(!target||target.closest('#quickHelp'))return 'companion';
+  const rawTarget=event?.target;
+  const target=rawTarget?.nodeType===1?rawTarget:rawTarget?.parentElement||
+    (['scroll','wheel'].includes(event?.type)?document.querySelector('.page.active'):null);
+  if(!target)return 'ambient';
+  if(target.closest('#quickHelp'))return 'companion';
+  if(target.closest('#globalSearch')&&isRobotLearningPage(state.activePage))return 'study';
   if(target.closest('.mobile-bottom-nav,[data-page],[data-go],[data-menu-toggle],[data-group-page]'))return 'navigation';
   const ownerPage=target.closest('.page')||(['scroll','wheel'].includes(event?.type)?document.querySelector('.page.active'):null);
   const page=ownerPage?.id?.replace(/^page-/,'')||state.activePage;
   const isAnswerAction=Boolean(target.closest('[data-flash-answer],[data-reading-choice],[data-listening-choice],[data-grammar-choice],[data-placement-answer],[data-foundation-answer],[data-foundation-application-answer],[data-foundation-reading-answer],[data-foundation-listening-answer]'));
   const isControl=Boolean(target.closest('button,a,input,select,textarea,[contenteditable="true"],[role="button"]'));
-  const isReadingContent=Boolean(target.closest('.reading-passage,.reading-document-card,.flashcard-front-panel,.flashcard-details-panel,.mock-question-card'));
+  const isReadingContent=Boolean(target.closest('.reading-passage,.reading-document-card,.dictionary-word-card,.word-card,.word-table .dictionary-word-row,.flashcard-front-panel,.flashcard-details-panel,.mock-question-card'));
   return classifyRobotInteraction({
     page,eventType:event?.type,insideLearningPage:Boolean(ownerPage?.classList.contains('active')),
     isAnswerAction,isControl,isReadingContent
