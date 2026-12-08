@@ -1,0 +1,112 @@
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright';
+
+const baseUrl=process.env.TOEIC_BASE_URL||'http://127.0.0.1:4173';
+const browser=await chromium.launch({headless:true});
+const context=await browser.newContext({
+  viewport:{width:390,height:844},
+  reducedMotion:'no-preference',
+  serviceWorkers:'block'
+});
+const page=await context.newPage();
+const pageErrors=[];
+page.on('pageerror',error=>pageErrors.push(error.message));
+
+try{
+  await page.goto(baseUrl,{waitUntil:'domcontentloaded'});
+  await page.waitForFunction(
+    ()=>document.querySelector('#metricWords')?.textContent.trim()&&document.querySelector('#dictionarySearch'),
+    {timeout:60000}
+  );
+  await page.waitForFunction(()=>document.querySelector('#robotChatLog')?.children.length>0,{timeout:60000});
+  if(await page.locator('#quickHelpPanel').isVisible())await page.locator('#quickHelpClose').click();
+
+  const checkGreeting=async(width,height,expected)=>{
+    await page.setViewportSize({width,height});
+    await page.waitForFunction(value=>document.querySelector('.topbar-actions')?.dataset.deviceGreetingMode===value,expected,{timeout:10000});
+    const state=await page.evaluate(()=>({
+      mode:document.querySelector('.topbar-actions')?.dataset.deviceGreetingMode,
+      copy:getComputedStyle(document.querySelector('.device-greeting-copy')).display,
+      icon:getComputedStyle(document.querySelector('.device-greeting-icon')).display,
+      railWidth:Math.round(document.querySelector('.topbar-actions')?.getBoundingClientRect().width||0)
+    }));
+    assert.equal(state.mode,expected,JSON.stringify({width,height,...state}));
+    if(expected==='icon'){
+      assert.equal(state.copy,'none','Portrait/small header must hide the greeting text and OS label');
+      assert.notEqual(state.icon,'none','Icon-only mode keeps the device identity icon visible');
+    }else{
+      assert.notEqual(state.copy,'none','Landscape or roomy header must retain greeting and OS text');
+    }
+    return state;
+  };
+
+  await checkGreeting(390,844,'icon');
+  await checkGreeting(768,1024,'icon');
+  await checkGreeting(834,390,'full');
+  await checkGreeting(1366,900,'full');
+
+  await page.setViewportSize({width:390,height:844});
+  await page.waitForFunction(()=>document.querySelector('.topbar-actions')?.dataset.deviceGreetingMode==='icon');
+  const hiddenPageReveal=await page.evaluate(()=>[...document.querySelectorAll('.page:not(.active) .scroll-reveal-pending')].length);
+  assert.equal(hiddenPageReveal,0,'Inactive pages must not be marked as observed/transparent before they are opened');
+
+  await page.locator('.mobile-bottom-nav [data-page="dictionary"]').click();
+  await page.waitForFunction(()=>document.querySelector('#page-dictionary')?.classList.contains('active'),{timeout:12000});
+  await page.waitForFunction(()=>{
+    const root=document.querySelector('#page-dictionary');
+    const workspace=root?.querySelector('.dictionary-workspace');
+    if(!root||!workspace||!root.classList.contains('active'))return false;
+    const box=workspace.getBoundingClientRect();
+    return box.width>0&&box.height>0&&getComputedStyle(workspace).display!=='none'&&
+      Number(getComputedStyle(workspace).opacity)>.95&&!workspace.classList.contains('scroll-reveal-pending');
+  },{timeout:15000});
+  await page.waitForFunction(()=>document.querySelectorAll('#page-dictionary .dictionary-word-card').length>0,{timeout:15000});
+  const dictionaryState=await page.evaluate(()=>({
+    count:document.querySelector('#resultCount')?.textContent.trim()||'',
+    cards:document.querySelectorAll('#page-dictionary .dictionary-word-card').length,
+    workspaceOpacity:getComputedStyle(document.querySelector('#page-dictionary .dictionary-workspace')).opacity,
+    active:document.querySelector('.mobile-bottom-nav [data-page="dictionary"]')?.classList.contains('active')
+  }));
+  assert.ok(dictionaryState.count.length>0,'Dictionary result count is rendered');
+  assert.ok(dictionaryState.cards>0,'Mobile dictionary cards are rendered, not just the selected menu marker');
+  assert.equal(dictionaryState.active,true,'Mobile navigation reflects the active Vocabulary page');
+
+  const topic=page.locator('#page-dictionary #topicShowcase .topic-disc').nth(1);
+  await topic.click();
+  await page.waitForFunction(()=>document.querySelector('#topicShowcase .topic-disc.active[aria-pressed="true"]'));
+  const topicState=await page.evaluate(()=>{
+    const active=document.querySelector('#topicShowcase .topic-disc.active');
+    const idle=document.querySelector('#topicShowcase .topic-disc:not(.active)');
+    const title=active?.querySelector('.topic-disc-title');
+    const count=active?.querySelector('.topic-disc-count');
+    return {
+      activeBackground:active?getComputedStyle(active).backgroundColor:'',
+      idleBackground:idle?getComputedStyle(idle).backgroundColor:'',
+      activeBorder:active?getComputedStyle(active).borderTopColor:'',
+      idleBorder:idle?getComputedStyle(idle).borderTopColor:'',
+      titleColor:title?getComputedStyle(title).color:'',
+      titleWeight:title?Number(getComputedStyle(title).fontWeight):0,
+      countColor:count?getComputedStyle(count).color:'',
+      countBackground:count?getComputedStyle(count).backgroundColor:''
+    };
+  });
+  assert.equal(topicState.activeBackground,topicState.idleBackground,'Selected topic must not get a blue filled background');
+  assert.notEqual(topicState.activeBorder,topicState.idleBorder,'Selected topic remains identifiable by its border');
+  assert.equal(topicState.titleWeight,600,'Selected topic title must not become heavier than its normal text');
+  assert.ok(topicState.countBackground==='rgba(0, 0, 0, 0)'||topicState.countBackground==='transparent','Selected topic count remains visually neutral');
+  assert.ok(pageErrors.length===0,'Mobile navigation must not raise runtime exceptions: '+pageErrors.join(' | '));
+
+  console.log(JSON.stringify({
+    status:'PASS',
+    greetingModes:['390x844 icon','768x1024 icon','834x390 full','1366x900 full'],
+    mobileDictionary:'visible after first navigation',
+    hiddenPageReveal:'not pre-marked',
+    topicSelection:'border only; neutral copy',
+    dictionaryState,
+    topicState,
+    pageErrors
+  },null,2));
+}finally{
+  await context.close();
+  await browser.close();
+}

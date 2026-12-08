@@ -1,0 +1,74 @@
+import assert from 'node:assert/strict';
+import {
+  ROBOT_BEHAVIOR_POLICY,
+  getRobotIdleDelayForPage,
+  isRobotLearningPage,
+  classifyRobotInteraction,
+  detectRobotRapidTapPattern,
+  advanceRobotAnswerStreak,
+  accrueRobotStudyFocus
+} from '../../assets/js/robot-buddy.js';
+
+assert.equal(ROBOT_BEHAVIOR_POLICY.sleepAfterMs,5*60*1000,'The mascot sleeps quietly after five minutes without meaningful interaction.');
+assert.equal(ROBOT_BEHAVIOR_POLICY.focusedStudyFatigueMs,25*60*1000,'Fatigue is based on 25 minutes of attended study, not page-open time.');
+assert.equal(ROBOT_BEHAVIOR_POLICY.maxNudgesPerHour,2,'Proactive check-ins are capped at two per hour.');
+assert.equal(getRobotIdleDelayForPage('practice'),7*60*1000);
+assert.equal(getRobotIdleDelayForPage('reading'),9*60*1000);
+assert.equal(isRobotLearningPage('dictionary'),true);
+assert.equal(isRobotLearningPage('dashboard'),false);
+
+assert.equal(classifyRobotInteraction({page:'dictionary',insideLearningPage:true,isNavigation:true}),'navigation');
+assert.equal(classifyRobotInteraction({page:'dictionary',insideLearningPage:true,eventType:'scroll'}),'study');
+assert.equal(classifyRobotInteraction({page:'practice',insideLearningPage:true,isAnswerAction:true}),'answer');
+assert.equal(classifyRobotInteraction({page:'dashboard',insideLearningPage:true,isControl:true}),'ambient');
+assert.equal(classifyRobotInteraction({page:'dictionary',insideLearningPage:false,eventType:'scroll'}),'ambient');
+
+let samples=[];
+for(let i=0;i<4;i++){
+  const result=detectRobotRapidTapPattern(samples,{at:1000+i*250,page:'dictionary',signature:'same-filter'},1000+i*250);
+  samples=result.samples;
+  assert.equal(result.triggered,false,'Four taps are not enough to label behavior as unintentional.');
+}
+const fifth=detectRobotRapidTapPattern(samples,{at:2000,page:'dictionary',signature:'same-filter'},2000);
+assert.equal(fifth.triggered,true,'Five repeat taps on one control within the short window trigger a brief confused expression.');
+assert.equal(fifth.samples.length,0,'A triggered burst resets its sample window.');
+const switchedPage=detectRobotRapidTapPattern(
+  [{at:1000,page:'dictionary',signature:'same-filter'},{at:1200,page:'dictionary',signature:'same-filter'}],
+  {at:1300,page:'practice',signature:'same-filter'},1300
+);
+assert.equal(switchedPage.triggered,false,'Taps on different pages are never merged into one burst.');
+
+let streak={correct:0,wrong:0};
+let answer=advanceRobotAnswerStreak(streak,false);
+assert.equal(answer.reaction,null);streak=answer.streak;
+answer=advanceRobotAnswerStreak(streak,false);
+assert.equal(answer.reaction,'concerned');streak=answer.streak;
+answer=advanceRobotAnswerStreak(streak,false);
+assert.equal(answer.reaction,'encouragement');assert.equal(answer.streak.wrong,0);
+streak={correct:0,wrong:0};
+answer=advanceRobotAnswerStreak(streak,true);streak=answer.streak;
+answer=advanceRobotAnswerStreak(streak,true);streak=answer.streak;
+answer=advanceRobotAnswerStreak(streak,true);
+assert.equal(answer.reaction,'celebrate','Three confirmed correct answers trigger a short positive reaction.');
+assert.equal(answer.streak.correct,0,'Celebration milestone resets so it does not fire on every next answer.');
+
+const focus=accrueRobotStudyFocus({
+  focusedMs:60000,sampleAt:100000,lastActivityAt:90000,now:130000,
+  page:'practice',visible:true,focused:true
+});
+assert.equal(focus.active,true);
+assert.equal(focus.focusedMs,90000,'Focused time accrues only in a recent, visible learning session.');
+const paused=accrueRobotStudyFocus({
+  focusedMs:90000,sampleAt:130000,lastActivityAt:90000,now:360001,
+  page:'practice',visible:true,focused:true
+});
+assert.equal(paused.active,false,'Long pauses stop accumulating study focus.');
+assert.equal(paused.focusedMs,90000);
+const background=accrueRobotStudyFocus({
+  focusedMs:90000,sampleAt:130000,lastActivityAt:300000,now:330000,
+  page:'practice',visible:false,focused:true
+});
+assert.equal(background.active,false,'Hidden tabs do not count as attentive study.');
+assert.equal(background.focusedMs,90000);
+
+console.log('PASS: Robot Buddy behavior policy distinguishes navigation, useful study, unproductive taps, confirmed answer streaks, active study focus, idle sleep and gentle check-ins.');

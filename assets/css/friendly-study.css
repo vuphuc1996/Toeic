@@ -2729,3 +2729,11 @@ body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected{
 }
 body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected .letter-mark{color:var(--ds-color-ink)!important}
 body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected .letter-count{color:var(--ds-color-muted)!important}
+
+/* Keep the greeting rail compact without reserving a text-sized grid track. */
+.topbar-actions[data-device-greeting-mode="icon"]{
+  grid-template-columns:minmax(0,1fr) 30px 38px!important;
+  gap:6px;
+}
+.topbar-actions[data-device-greeting-mode="full"] .device-greeting{display:flex!important}
+.topbar-actions[data-device-greeting-mode="full"] .device-greeting-copy{display:grid!important}
