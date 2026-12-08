@@ -952,7 +952,7 @@ function resetMainNavigationScroll(expectedPage=state.activePage){
     });
   }
 }
-function navigate(page){
+function navigate(page, options = {}){
   const pageChanged=page!==state.activePage;
   if(pageChanged)setQuickHelpOpen(false);
   if(learningFocusState.active&&pageChanged){
@@ -985,14 +985,18 @@ function navigate(page){
   if(page==='settings') renderReminderStatus();
   if(pageChanged){
     resetMainNavigationScroll(page);
-    requestAnimationFrame(()=>{
-      if(state.activePage!==page)return;
-      const target=$(`#page-${page} .page-heading h1`)||$(`#page-${page} h1`)||$('#pageTitle');
-      if(target){
-        if(!target.hasAttribute?.('tabindex'))target.setAttribute?.('tabindex','-1');
-        target.focus?.({preventScroll:true});
-      }
-    });
+    const skipFocus=Boolean(options?.skipFocus||document.activeElement===$('#globalSearch')||document.activeElement?.id==='globalSearch');
+    if(!skipFocus){
+      requestAnimationFrame(()=>{
+        if(state.activePage!==page)return;
+        if(document.activeElement===$('#globalSearch')||document.activeElement?.id==='globalSearch')return;
+        const target=$(`#page-${page} .page-heading h1`)||$(`#page-${page} h1`)||$('#pageTitle');
+        if(target){
+          if(!target.hasAttribute?.('tabindex'))target.setAttribute?.('tabindex','-1');
+          target.focus?.({preventScroll:true});
+        }
+      });
+    }
   }
 }
 function filteredWords(){
@@ -1291,7 +1295,7 @@ async function importFile(file){
   await persistPersonalVocabulary(); updateOverview(); renderDictionary(); renderDataTable(); toast('Import dữ liệu cá nhân hoàn tất. Dữ liệu gốc GitHub không bị thay đổi.');
 }
 async function resetWorkspace(){if(!confirm('Xóa toàn bộ từ vựng cá nhân trên thiết bị này và hiển thị lại kho gốc GitHub? Dữ liệu học tập không bị xóa.'))return;state.personalVocabulary=emptyPersonalVocabulary();await dbSet('personalVocabulary',state.personalVocabulary);await dbDelete('workspace');rebuildEffectiveWords();updateStorageLabel();updateOverview();renderDictionary();renderDataTable();toast('Đã xóa dữ liệu từ vựng cá nhân; kho gốc được khôi phục.');}
-function goToLetter(letter){state.activeLetter=letter||'';$('#dictionarySearch').value='';$('#topicFilter').value='';$('#posFilter').value='';syncTopicShowcaseSelection();navigate('dictionary');}
+function goToLetter(letter){state.activeLetter=letter||'';$('#dictionarySearch').value='';const gs=$('#globalSearch');if(gs)gs.value='';$('#topicFilter').value='';$('#posFilter').value='';syncTopicShowcaseSelection();navigate('dictionary');}
 // Phase 2 – adaptive practice, per-character feedback and study reminders.
 const REVIEW_INTERVALS = [10 * 60 * 1000, 1 * 86400000, 3 * 86400000, 7 * 86400000, 14 * 86400000, 30 * 86400000];
 const PRACTICE_DEFAULT_REMINDER = { enabled: false, intervalMinutes: 60, nextAt: null, pendingAnswered: true, lastTriggeredAt: null, pendingWordId: null };
@@ -2846,9 +2850,15 @@ function bindEvents(){
     const letter=e.target.closest('[data-letter]');
     if(letter&&!letter.disabled){state.activeLetter=letter.dataset.letter||'';renderDictionary();}
   });
-  ['dictionarySearch','topicFilter','posFilter','cefrFilter','dictionarySourceFilter'].forEach(id=>$('#'+id).addEventListener('input',()=>{if(id==='topicFilter')syncTopicShowcaseSelection();renderDictionary();}));
+  ['dictionarySearch','topicFilter','posFilter','cefrFilter','dictionarySourceFilter'].forEach(id=>$('#'+id).addEventListener('input',()=>{
+    if(id==='dictionarySearch'&&document.activeElement!==$('#globalSearch')){
+      const gs=$('#globalSearch');if(gs&&gs.value!==$('#dictionarySearch').value)gs.value=$('#dictionarySearch').value;
+    }
+    if(id==='topicFilter')syncTopicShowcaseSelection();
+    renderDictionary();
+  }));
   $('#dictionarySourceFilter').addEventListener('change',renderDictionary);
-  $('#resetFilters').addEventListener('click',()=>{state.activeLetter='';$('#dictionarySearch').value='';$('#topicFilter').value='';$('#posFilter').value='';$('#cefrFilter').value='';$('#dictionarySourceFilter').value='all';syncTopicShowcaseSelection();renderDictionary();});
+  $('#resetFilters').addEventListener('click',()=>{state.activeLetter='';$('#dictionarySearch').value='';const gs=$('#globalSearch');if(gs)gs.value='';$('#topicFilter').value='';$('#posFilter').value='';$('#cefrFilter').value='';$('#dictionarySourceFilter').value='all';syncTopicShowcaseSelection();renderDictionary();});
   $('#activeFilters')?.addEventListener('click',event=>{
     const button=event.target.closest('[data-filter-remove]');
     if(!button)return;
@@ -2992,9 +3002,53 @@ function bindEvents(){
     if(status)status.textContent=`Đã lưu tự đánh giá ${score}/3. Đây là tự báo cáo, không phải điểm mastery.`;
     save.disabled=true;save.textContent=`Đã lưu · ${score}/3`;
   });
-  $('#globalSearch').addEventListener('keydown',e=>{if(e.key==='Enter'){navigate('dictionary');$('#dictionarySearch').value=e.target.value;renderDictionary();}});
+  let isGlobalSearchComposing = false;
+  const globalSearchInput = $('#globalSearch');
+  function syncGlobalSearchToDictionary(target) {
+    const val = target.value;
+    const start = target.selectionStart;
+    const end = target.selectionEnd;
+    const dictSearch = $('#dictionarySearch');
+    if (dictSearch && dictSearch.value !== val) {
+      dictSearch.value = val;
+    }
+    if (val.length >= 2) {
+      if (state.activePage !== 'dictionary') {
+        navigate('dictionary', { skipFocus: true });
+      } else {
+        renderDictionary();
+      }
+    } else if (state.activePage === 'dictionary' && val.length === 0) {
+      renderDictionary();
+    }
+    if (document.activeElement === target && typeof start === 'number') {
+      try { target.setSelectionRange(start, end); } catch (_) {}
+    }
+  }
+  if (globalSearchInput) {
+    globalSearchInput.addEventListener('compositionstart', () => { isGlobalSearchComposing = true; });
+    globalSearchInput.addEventListener('compositionend', e => {
+      isGlobalSearchComposing = false;
+      syncGlobalSearchToDictionary(e.target);
+    });
+    globalSearchInput.addEventListener('input', e => {
+      if (isGlobalSearchComposing || e.isComposing) return;
+      syncGlobalSearchToDictionary(e.target);
+    });
+    globalSearchInput.addEventListener('keydown', e => {
+      if (e.key === 'Enter') {
+        const val = e.target.value;
+        const dictSearch = $('#dictionarySearch');
+        if (dictSearch && dictSearch.value !== val) dictSearch.value = val;
+        if (state.activePage !== 'dictionary') {
+          navigate('dictionary', { skipFocus: true });
+        } else {
+          renderDictionary();
+        }
+      }
+    });
+  }
   $('#modalContent').addEventListener('input',e=>{const field=e.target.closest('[data-foundation-production-text],[data-foundation-revision-text]');if(!field)return;const panel=field.closest('[data-foundation-production]'),revision=field.hasAttribute('data-foundation-revision-text'),counter=panel?.querySelector(revision?'[data-foundation-revision-count]':'[data-foundation-production-count]');if(!counter)return;const count=field.value.trim().split(/\s+/).filter(Boolean).length,minimum=Number(panel.dataset.minimumWords)||3;counter.textContent=`${count}/${minimum} từ tối thiểu${count>=minimum?' · Đủ độ dài':''}`;counter.classList.toggle('is-ready',count>=minimum);});
-  $('#globalSearch').addEventListener('input',e=>{if(e.target.value.length>=2){navigate('dictionary');$('#dictionarySearch').value=e.target.value;renderDictionary();}});
   document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();$('#globalSearch').focus();}if(e.key==='Escape'){if($('#googleSearchBackdrop')&&!$('#googleSearchBackdrop').hidden)closeGoogleSearchPanel();else if($('#modalLayer')&&!$('#modalLayer').hidden){e.preventDefault();closeModal();}else if($('#quickHelpPanel')&&!$('#quickHelpPanel').hidden)setQuickHelpOpen(false);else if($('#installInviteBackdrop').hidden)closeModal();}});
   window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();state.deferredInstall=e;syncInstallButton();if(state.installGuideOpen)openInstallInvite('guide');});
   window.addEventListener('appinstalled',()=>{markInstallInviteDismissed();closeInstallInvite(false);syncInstallButton();toast('TOEIC Dictionary đã được thêm vào thiết bị.');});

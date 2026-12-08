@@ -133,7 +133,13 @@
           <button class="icon-button install-guide-trigger" id="installButton" hidden title="Hướng dẫn thêm vào màn hình chính" aria-label="Hướng dẫn thêm vào màn hình chính"><svg class="ui-icon"><use href="#icon-download"></use></svg></button>
           <div class="device-greeting" id="deviceGreeting" role="status" aria-label="Xin chào! Thiết bị hiện tại">
             <span class="device-greeting-icon"><svg class="ui-icon" id="deviceGreetingIcon"><use href="#icon-device-laptop"></use></svg></span>
-            <span class="device-greeting-copy"><small>Xin chào!</small><strong id="deviceGreetingName">Thiết bị của bạn</strong><em id="deviceGreetingPlatform">Đang nhận diện</em></span>
+            <span class="device-greeting-copy">
+              <small class="device-greeting-hello">Xin chào!</small>
+              <span class="device-greeting-meta">
+                <strong id="deviceGreetingName">Thiết bị của bạn</strong>
+                <span class="device-os-badge" id="deviceGreetingPlatform">Đang nhận diện</span>
+              </span>
+            </span>
           </div>
         </div>
       </header>
@@ -637,23 +643,32 @@
           <path class="robot-cheek robot-cheek-left" d="M27 64q5 4 10 0"/><path class="robot-cheek robot-cheek-right" d="M63 64q5 4 10 0"/><path class="robot-shine" d="M31 30q5-7 12-8"/>
         </svg></div>
           <div class="robot-header-title"><strong id="quickHelpTitle">Robot Buddy</strong><small id="robotCompanionStatus">Bạn đồng hành TOEIC · Offline</small></div>
-          <button type="button" class="quick-help-close" id="quickHelpClose" aria-label="Ẩn Robot Buddy">×</button>
+          <div class="robot-header-actions">
+            <button type="button" class="robot-gear-button" id="robotGearButton" aria-expanded="false" aria-controls="robotSettingsPopover" aria-label="Cài đặt Robot Buddy" title="Cài đặt Robot Buddy"><svg class="ui-icon"><use href="#icon-settings"></use></svg></button>
+            <button type="button" class="quick-help-close" id="quickHelpClose" aria-label="Ẩn Robot Buddy">×</button>
+          </div>
         </div>
-        <div class="robot-header-controls" aria-label="Tùy chọn Robot Buddy">
-          <button type="button" class="robot-mute-toggle" id="robotInsightsToggle" aria-pressed="true" title="Bật hoặc tắt phân tích tiến độ trên thiết bị">Phân tích tiến độ: Bật</button>
-          <button type="button" class="robot-mute-toggle" id="robotMuteToggle" aria-pressed="true" title="Bật hoặc tắt lời nhắc tự động">Lời nhắc: Bật</button>
+        <div class="robot-settings-popover" id="robotSettingsPopover" hidden>
+          <div class="robot-header-controls" aria-label="Tùy chọn Robot Buddy">
+            <button type="button" class="robot-mute-toggle" id="robotInsightsToggle" aria-pressed="true" title="Bật hoặc tắt phân tích tiến độ trên thiết bị">Phân tích tiến độ: Bật</button>
+            <button type="button" class="robot-mute-toggle" id="robotMuteToggle" aria-pressed="true" title="Bật hoặc tắt lời nhắc tự động">Lời nhắc: Bật</button>
+          </div>
         </div>
       </header>
       <div class="robot-chat-shell">
         <div class="robot-chat-log" id="robotChatLog" role="log" aria-live="polite" aria-relevant="additions" aria-label="Cuộc trò chuyện với Robot Buddy"></div>
         <div class="robot-typing" id="robotTyping" hidden><span></span><span></span><span></span><small>Robot Buddy đang chuẩn bị câu trả lời...</small></div>
         <div class="robot-quick-prompts" id="robotQuickPrompts" aria-label="Gợi ý trò chuyện"></div>
+        <div class="robot-prompts-drawer" id="robotPromptsDrawer" hidden aria-label="Danh mục câu hỏi nhanh"></div>
         <form class="robot-chat-form" id="robotChatForm">
           <label class="sr-only" for="robotChatInput">Nhập nội dung trò chuyện với Robot Buddy</label>
           <input id="robotChatInput" name="message" type="text" maxlength="240" autocomplete="off" placeholder="Nhắn điều bạn muốn hỏi...">
           <button type="submit" aria-label="Gửi tin nhắn"><span aria-hidden="true">➤</span></button>
         </form>
-        <p class="robot-local-note">Offline · Phản hồi được kết hợp theo ngữ cảnh và hiển thị từng phần; chỉ đọc tiến độ cục bộ khi bật phân tích. Không gọi AI/API trực tuyến, không gửi dữ liệu học tập ra ngoài.</p>
+        <details class="robot-local-note robot-privacy-details">
+          <summary>Offline · Dữ liệu lưu an toàn trên thiết bị ▾</summary>
+          <p>Phản hồi được kết hợp theo ngữ cảnh và hiển thị từng phần; chỉ đọc tiến độ cục bộ khi bật phân tích. Không gọi AI/API trực tuyến, không gửi dữ liệu học tập ra ngoài.</p>
+        </details>
       </div>
     </section>
   </aside>

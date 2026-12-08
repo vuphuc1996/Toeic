@@ -16,6 +16,7 @@ node_modules/
 # Runtime/test outputs
 logs/
 *.log
+.tmp-after-shots/
 
 # Local editor / operating-system files
 .DS_Store

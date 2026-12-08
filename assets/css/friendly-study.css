@@ -1222,12 +1222,12 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 /* Typography is owned by design/design-profile.json; no late per-page type shrink. */
 .topbar-actions {
   display:grid;
-  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+  grid-template-columns:minmax(0,1.4fr) auto minmax(0,1fr);
   align-items:center;
   gap:10px;
-  width:min(100%,520px);
+  width:min(100%,560px);
   min-width:0;
-  flex:0 1 520px;
+  flex:0 1 560px;
 }
 .topbar-actions .global-search{grid-column:1;min-width:0}
 .topbar-actions .install-guide-trigger{grid-column:2;justify-self:center}
@@ -1237,46 +1237,53 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 .topbar-actions .device-greeting { width:100%; min-width:0; }
 .topbar-actions .global-search { height:42px; padding-inline:11px; gap:7px; }
 .topbar-actions .global-search input { min-width:0; font-size:11px; }
-.topbar-actions .device-greeting { min-height:42px; padding:4px 9px; gap:8px; border-radius:11px; }
-.topbar-actions .device-greeting-icon { flex:0 0 32px; width:32px; height:32px; }
-.topbar-actions .device-greeting-copy small { font-size:8px; }
-.topbar-actions .device-greeting-copy strong { font-size:10px; }
-.topbar-actions .device-greeting-copy em { font-size:9px; }
+.topbar-actions .device-greeting { min-height:42px; padding:3px 9px; gap:8px; border-radius:11px; display:flex; align-items:center; }
+.topbar-actions .device-greeting-icon { flex:0 0 30px; width:30px; height:30px; }
+.topbar-actions .device-greeting-copy { display:grid; gap:2px; min-width:0; line-height:1.15; }
+.topbar-actions .device-greeting-hello { font-size:8.5px; color:var(--ds-color-muted,#72849a); font-weight:600; line-height:1.1; }
+.topbar-actions .device-greeting-meta { display:flex; align-items:center; gap:6px; min-width:0; line-height:1.2; }
+.topbar-actions .device-greeting-meta strong { font-size:11px; font-weight:700; color:var(--ds-color-ink,#1f3653); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.topbar-actions .device-os-badge { display:inline-flex; align-items:center; padding:1.5px 7px; font-size:9px; font-style:normal; font-weight:700; line-height:1.2; background:#eaf2fc; color:#1b4f85; border-radius:999px; white-space:nowrap; border:1px solid #d4e3f5; }
 @media (min-width:641px) and (max-width:1120px) {
   .topbar { gap:8px; padding-inline:clamp(12px,2vw,22px); }
-  .breadcrumb { min-width:0; flex:0 1 38%; gap:6px; font-size:var(--ds-font-caption); white-space:nowrap; }
-  .topbar-actions { width:auto; flex:1 1 62%; /* tablet grid tracks are centrally owned by responsive state */ gap:7px; }
+  .breadcrumb { min-width:0; flex:0 1 34%; gap:6px; font-size:var(--ds-font-caption); white-space:nowrap; }
+  .topbar-actions { width:auto; flex:1 1 66%; grid-template-columns:minmax(0,1.3fr) auto minmax(0,1fr); gap:8px; }
   .topbar-actions .global-search{grid-column:1;min-width:0}
   .topbar-actions .install-guide-trigger{grid-column:2;width:34px;min-width:34px;height:34px;justify-self:center}
   .topbar-actions .device-greeting{grid-column:3;min-width:0;width:100%}
   .topbar-actions .global-search { height:40px; padding-inline:8px; }
-  .topbar-actions .device-greeting { padding-inline:7px; }
-  .topbar-actions .device-greeting-copy strong { font-size:var(--ds-font-label); }
+  .topbar-actions .device-greeting { padding:3px 8px; gap:7px; }
+  .topbar-actions .device-greeting-meta strong { font-size:var(--ds-font-label); }
+  .topbar-actions .device-os-badge { font-size:8.5px; padding:1px 6px; }
 }
 @media (max-width:640px) {
-  .topbar { height:58px; gap:5px; padding-inline:8px; }
-  .breadcrumb { min-width:0; flex:0 1 29%; gap:4px; }
-  .breadcrumb strong { max-width:100%; font-size:var(--ds-font-caption); }
-  .topbar-actions { width:auto; min-width:0; flex:1 1 71%; grid-template-columns:minmax(66px,.86fr) auto minmax(0,1.14fr); gap:5px; }
-  .topbar-actions .global-search{grid-column:1}
-  .topbar-actions .install-guide-trigger{grid-column:2}
-  .topbar-actions .device-greeting{grid-column:3}
-  .topbar-actions .global-search { min-width:66px; height:38px; padding-inline:6px; gap:5px; }
-  .topbar-actions .global-search>span { font-size:15px; }
-  .topbar-actions .global-search input { font-size:var(--ds-font-caption); }
-  .topbar-actions .device-greeting { display:flex; min-width:0; min-height:35px; padding:3px 6px; gap:5px; border-radius:9px; }
-  .topbar-actions .device-greeting-icon { flex:0 0 25px; width:25px; height:25px; border-radius:7px; }
-  .topbar-actions .device-greeting-icon .ui-icon { width:15px; height:15px; }
-  .topbar-actions .device-greeting-copy { min-width:0; gap:1px; }
-  .topbar-actions .device-greeting-copy small { font-size:var(--ds-font-caption); }
-  .topbar-actions .device-greeting-copy strong { max-width:100%; overflow:hidden; text-overflow:ellipsis; font-size:var(--ds-font-label); }
-  .topbar-actions .device-greeting-copy em { display:block; font-size:var(--ds-font-caption); }
+  .topbar { height:58px; gap:6px; padding-inline:8px; }
+  .breadcrumb { min-width:0; flex:0 1 auto; max-width:32%; gap:4px; }
+  .breadcrumb strong { max-width:100%; font-size:var(--ds-font-caption); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .topbar-actions { width:auto; min-width:0; flex:1 1 auto; grid-template-columns:minmax(105px,1.3fr) auto minmax(80px,1fr); gap:5px; }
+  .topbar-actions .global-search{grid-column:1;min-width:105px;}
+  .topbar-actions .install-guide-trigger{grid-column:2;width:30px;min-width:30px;height:30px;}
+  .topbar-actions .device-greeting{grid-column:3;min-width:76px;display:flex!important;}
+  .topbar-actions .global-search { height:36px; padding-inline:6px; gap:5px; }
+  .topbar-actions .global-search input { font-size:var(--ds-font-caption); min-width:64px; }
+  .topbar-actions .device-greeting { min-height:34px; padding:2px 5px; gap:5px; border-radius:8px; }
+  .topbar-actions .device-greeting-icon { flex:0 0 22px; width:22px; height:22px; border-radius:6px; }
+  .topbar-actions .device-greeting-icon .ui-icon { width:13px; height:13px; }
+  .topbar-actions .device-greeting-hello { font-size:7px; line-height:1; }
+  .topbar-actions .device-greeting-meta { gap:3px; }
+  .topbar-actions .device-greeting-meta strong { font-size:8px; line-height:1.1; max-width:52px; }
+  .topbar-actions .device-os-badge { font-size:7.5px; padding:1px 4px; line-height:1.1; }
 }
 @media (max-width:380px) {
-  .topbar-actions .device-greeting { display:flex!important; }
-  .topbar-actions .global-search { min-width:66px; }
-  .topbar-actions .device-greeting-copy strong { font-size:var(--ds-font-label); }
-  .breadcrumb strong { max-width:42px; }
+  .topbar { gap:4px; padding-inline:6px; }
+  .breadcrumb { max-width:55px; }
+  .breadcrumb strong { max-width:44px; font-size:10px; }
+  .topbar-actions { gap:4px; grid-template-columns:minmax(100px,1.25fr) auto minmax(72px,1fr); }
+  .topbar-actions .global-search { min-width:100px; padding-inline:5px; }
+  .topbar-actions .global-search input { font-size:10px; min-width:60px; }
+  .topbar-actions .device-greeting { min-width:72px; padding:2px 4px; gap:4px; display:flex!important; }
+  .topbar-actions .device-greeting-meta strong { max-width:42px; font-size:7.5px; }
+  .topbar-actions .device-os-badge { font-size:7px; padding:0 3px; }
 }
 
 /* Compact page descriptions consistently across the learning workspace. */
@@ -1609,7 +1616,7 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
   }
   .topbar-actions {
     display:grid;
-    grid-template-columns:minmax(0,1fr) auto;
+    grid-template-columns:minmax(105px,1.3fr) auto minmax(80px,1fr);
     align-items:center;
     flex:1 1 0;
     width:auto;
@@ -1619,7 +1626,9 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
     justify-content:stretch;
   }
   .topbar-actions .device-greeting {
-    display:none!important;
+    display:flex!important;
+    grid-column:3;
+    min-width:76px;
   }
   .topbar-actions .global-search {
     grid-column:1;
@@ -2645,4 +2654,3 @@ body #page-dictionary .topic-disc-copy > small {
     padding-right:clamp(108px,9vw,132px);
   }
 }
-

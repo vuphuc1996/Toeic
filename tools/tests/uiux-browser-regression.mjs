@@ -297,6 +297,7 @@ try {
         headerInputWidth:document.querySelector('#globalSearch')?.getBoundingClientRect().width||0,
         headerDeviceWidth:device?.getBoundingClientRect().width||0,
         headerDeviceDisplay:device?getComputedStyle(device).display:'none',
+        deviceOsBadgePresent:!!document.querySelector('#deviceGreetingPlatform.device-os-badge'),
         headerGridColumns:getComputedStyle(document.querySelector('.topbar-actions')).gridTemplateColumns,
         headerActionsWidth:document.querySelector('.topbar-actions')?.getBoundingClientRect().width||0,
         headerStateSelectorMatches:document.querySelector('.topbar-actions')?.matches('body .topbar .topbar-actions[data-responsive-header-layout="tablet"]')||false,
@@ -366,16 +367,16 @@ try {
     assert.equal(layout.overflow,false,width+'px workspace has no horizontal overflow');
     assert.equal(layout.pageOverflow,false,width+'px page has no horizontal overflow');
     assert.equal(layout.headerActionsDisplay,'grid',width+'px header must keep the shared CSS Grid rather than a JS flex override');
-    assert.equal(layout.headerGridTrackCount,width<=640?2:3,width+'px header uses compact mobile tracks or the shared tablet/desktop tracks');
+    assert.equal(layout.headerGridTrackCount,3,width+'px header uses 3 grid tracks');
     assert.equal(layout.headerInlineStyle,'none',width+'px header must not carry inline layout overrides');
-    if(width<=640){
-      assert.equal(layout.headerDeviceDisplay,'none',width+'px mobile hides the redundant device/OS greeting card');
-      assert.ok(layout.headerSearchWidth>=110,width+'px mobile search surface must retain a usable width; got '+layout.headerSearchWidth);
-      assert.ok(layout.headerInputWidth>=64,width+'px mobile search input must retain a usable width; got '+layout.headerInputWidth);
-    }else{
-      assert.ok(layout.headerDeviceDisplay!=='none',width+'px tablet/desktop device greeting remains visible');
-      if(width>1120)assert.ok(Math.abs(layout.headerSearchWidth-layout.headerDeviceWidth)<=12,width+'px desktop header panels remain balanced');
-      else if(!(layout.headerDeviceWidth>layout.headerSearchWidth))responsiveHeaderFailures.push({width,search:layout.headerSearchWidth,device:layout.headerDeviceWidth,display:layout.headerActionsDisplay,searchFlex:layout.headerSearchFlex,deviceFlex:layout.headerDeviceFlex,deviceGrow:layout.headerDeviceFlexGrow,deviceMinWidth:layout.headerDeviceMinWidth,responsiveState:layout.headerResponsiveState,gridTemplate:layout.headerGridColumns,headerActionsWidth:layout.headerActionsWidth,headerStateSelectorMatches:layout.headerStateSelectorMatches,headerStateAttribute:layout.headerStateAttribute,tabletHeaderRules:layout.tabletHeaderRules,headerComputed:layout.headerComputed,deviceInlineStyle:layout.headerDeviceInlineStyle,hostInlineStyle:layout.headerHostInlineStyle,mediaMatches:layout.headerTabletMedia,viewport:layout.headerViewport});
+    assert.ok(layout.headerDeviceDisplay!=='none',width+'px device greeting remains visible across all viewports');
+    assert.ok(layout.headerDeviceWidth>=50,width+'px device greeting retains usable width; got '+layout.headerDeviceWidth);
+    assert.ok(layout.headerSearchWidth>=100,width+'px search surface retains usable width; got '+layout.headerSearchWidth);
+    assert.ok(layout.headerInputWidth>=55,width+'px search input retains usable width; got '+layout.headerInputWidth);
+    assert.equal(layout.deviceOsBadgePresent,true,width+'px device OS badge is present');
+    if(width>1120){
+      const ratio=layout.headerSearchWidth/layout.headerDeviceWidth;
+      assert.ok(ratio>=1.2&&ratio<=1.6,width+'px desktop search bar is wider (~1.3-1.5x) than device card; ratio='+ratio.toFixed(2));
     }
     await page.waitForFunction(w=>{const compact=window.matchMedia('(max-width:900px)').matches,rows=document.querySelectorAll('#wordTableBody > tr').length,cards=document.querySelectorAll('#wordCardList > .word-card').length;return w<=900?(compact&&rows===0&&cards>0):(!compact&&rows>0&&cards===0);},width);
   }
@@ -1107,6 +1108,27 @@ try {
     summary:parseFloat(getComputedStyle(document.querySelector('#page-data .data-info-summary > .data-meta-label')).fontSize)
   }));
   assert.ok(Math.abs(mobileDataActions.badge-dataActionMetrics.badge.fontSize)<0.1&&Math.abs(mobileDataActions.action-dataActionMetrics.action.fontSize)<0.1&&Math.abs(mobileDataActions.summary-dataActionMetrics.summary.fontSize)<0.1,'metadata and compact row actions retain the shared type scale on mobile');
+
+  // P0 regression: Continuous typing in #globalSearch navigates without focus loss or caret reset
+  await page.evaluate(() => document.querySelector('.side-nav [data-page="dashboard"]')?.click());
+  await page.waitForFunction(() => document.querySelector('#page-dashboard.page.active'));
+  const globalSearchLocator = page.locator('#globalSearch');
+  await globalSearchLocator.fill('');
+  await globalSearchLocator.focus();
+  await globalSearchLocator.pressSequentially('negotiate', { delay: 20 });
+  const searchFocusState = await page.evaluate(() => ({
+    activeId: document.activeElement?.id,
+    activePage: document.querySelector('.page.active')?.id,
+    searchValue: document.querySelector('#globalSearch')?.value,
+    dictValue: document.querySelector('#dictionarySearch')?.value,
+    caretPosition: document.querySelector('#globalSearch')?.selectionStart
+  }));
+  assert.equal(searchFocusState.activeId, 'globalSearch', 'globalSearch retains focus after navigating to dictionary');
+  assert.equal(searchFocusState.activePage, 'page-dictionary', 'navigated to dictionary page after typing');
+  assert.equal(searchFocusState.searchValue, 'negotiate', 'full query was typed into globalSearch without truncation');
+  assert.equal(searchFocusState.dictValue, 'negotiate', 'dictionarySearch was synchronized with globalSearch');
+  assert.equal(searchFocusState.caretPosition, 9, 'caret is preserved at the end of the typed string');
+
   console.log(JSON.stringify({
     status:'PASS',
     routes:routes.length,
