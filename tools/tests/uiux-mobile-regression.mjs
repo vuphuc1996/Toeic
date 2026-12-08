@@ -128,6 +128,11 @@ try{
   const alphabetTile=page.locator('#page-dictionary .dictionary-alphabet-grid .letter-tile:not(.letter-tile-all):not([disabled])').first();
   await alphabetTile.click();
   await page.waitForFunction(()=>document.querySelector('#page-dictionary .dictionary-alphabet-grid .letter-tile.selected:not(.letter-tile-all)'));
+  await page.waitForFunction(()=>{
+    const active=document.querySelector('#page-dictionary #alphabetFilter .letter-tile.selected:not(.letter-tile-all)');
+    const idle=document.querySelector('#page-dictionary #alphabetFilter .letter-tile:not(.selected):not(.letter-tile-all):not([disabled])');
+    return !!active&&!!idle&&getComputedStyle(active).backgroundColor!==getComputedStyle(idle).backgroundColor;
+  },{timeout:5000});
   const alphabetState=await page.evaluate(()=>{
     const active=document.querySelector('#page-dictionary .dictionary-alphabet-grid .letter-tile.selected:not(.letter-tile-all)');
     const idle=document.querySelector('#page-dictionary .dictionary-alphabet-grid .letter-tile:not(.selected):not(.letter-tile-all):not([disabled])');
