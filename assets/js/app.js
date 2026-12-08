@@ -594,7 +594,7 @@ function openFlashTopicPreview(topicId = 'ALL') {
       'Lật từng thẻ để xem IPA, nghĩa tiếng Việt, ví dụ và collocations.',
       'Cuối phiên có bài kiểm tra nhanh 10 câu để cập nhật lịch ôn.'
     ],
-    startLabel:plan.canStart?'Bắt đầu 10 từ →':'Chưa đủ 10 từ', startDisabled:!plan.canStart,
+    startLabel:plan.canStart?'Bắt đầu 10 từ →':'Chưa đủ 10 từ', startDisabled: !plan.canStart,
     onStart:()=>startFlashSession(topicId)
   });
 }
