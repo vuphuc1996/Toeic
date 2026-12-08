@@ -1527,7 +1527,7 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
  .topbar-actions .device-greeting{grid-column:3;width:100%}
 }
 @media(max-width:640px){
- .topbar-actions{grid-template-columns:minmax(66px,.72fr) 30px minmax(76px,1.28fr)}
+ .topbar-actions{grid-template-columns:minmax(100px,1.25fr) 30px minmax(90px,1fr)}
  .topbar-actions .install-guide-trigger{width:30px;min-width:30px;height:30px}
 }
 
@@ -2287,7 +2287,7 @@ body[data-theme="friendly-study"] .global-search kbd {
   }
   body[data-theme="friendly-study"] .breadcrumb {
     flex:0 1 auto;
-    max-width:44%;
+    max-width:clamp(52px,16vw,90px);
     min-width:0;
   }
   body[data-theme="friendly-study"] .breadcrumb strong {
@@ -2297,8 +2297,16 @@ body[data-theme="friendly-study"] .global-search kbd {
   body[data-theme="friendly-study"] .topbar-actions {
     flex:1 1 0;
     min-width:0;
-    grid-template-columns:minmax(0,1fr) auto;
+    grid-template-columns:minmax(100px,1.25fr) 30px minmax(90px,1fr);
+    gap:5px;
   }
+  body[data-theme="friendly-study"] .topbar-actions .device-greeting {
+    grid-column:3;
+    min-width:90px;
+    display:flex!important;
+  }
+  body[data-theme="friendly-study"] .topbar-actions .global-search { grid-column:1; min-width:0; width:100%; }
+  body[data-theme="friendly-study"] .topbar-actions .install-guide-trigger { grid-column:2; width:30px; min-width:30px; height:30px; }
   body[data-theme="friendly-study"] .topbar-actions .global-search {
     height:38px;
     min-height:38px;
@@ -2321,7 +2329,34 @@ body[data-theme="friendly-study"] .global-search kbd {
     padding-inline:8px;
   }
   body[data-theme="friendly-study"] .breadcrumb {
-    max-width:46%;
+    max-width:52px;
+  }
+  body[data-theme="friendly-study"] .topbar-actions {
+    grid-template-columns:minmax(100px,1.2fr) 28px minmax(88px,1fr);
+    gap:4px;
+  }
+  body[data-theme="friendly-study"] .topbar-actions .install-guide-trigger {
+    width:28px;
+    min-width:28px;
+    height:28px;
+  }
+  body[data-theme="friendly-study"] .topbar-actions .device-greeting {
+    min-width:88px;
+    padding-inline:4px;
+    gap:4px;
+  }
+  body[data-theme="friendly-study"] .topbar-actions .device-greeting-icon {
+    flex-basis:20px;
+    width:20px;
+    height:20px;
+  }
+  body[data-theme="friendly-study"] .topbar-actions .device-greeting-meta strong {
+    max-width:34px;
+    font-size:7.5px;
+  }
+  body[data-theme="friendly-study"] .topbar-actions .device-os-badge {
+    font-size:7px;
+    padding-inline:3px;
   }
   body[data-theme="friendly-study"] .breadcrumb strong {
     max-width:100%;
