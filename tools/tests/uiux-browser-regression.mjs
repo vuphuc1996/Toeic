@@ -3,6 +3,7 @@ import { chromium } from 'playwright';
 
 const baseUrl = process.env.TOEIC_BASE_URL || 'http://127.0.0.1:4173';
 const pageErrors = [];
+const browserDiagnostics = [];
 const responsiveHeaderFailures = [];
 const browser = await chromium.launch({headless:true});
 const context = await browser.newContext({
@@ -12,6 +13,9 @@ const context = await browser.newContext({
 });
 const page = await context.newPage();
 page.on('pageerror',error=>pageErrors.push(error.message));
+page.on('console',message=>{if(['error','warning'].includes(message.type()))browserDiagnostics.push(`console:${message.type()}: ${message.text()}`);});
+page.on('requestfailed',request=>browserDiagnostics.push(`requestfailed: ${request.url()} · ${request.failure()?.errorText||'unknown'}`));
+page.on('response',response=>{if(response.status()>=400)browserDiagnostics.push(`http:${response.status()} ${response.url()}`);});
 
 const expectedTitles = {
   dashboard:'Trang chủ', foundation:'Lộ trình học',
@@ -25,14 +29,37 @@ try {
   await page.goto(baseUrl,{waitUntil:'domcontentloaded'});
   await page.waitForFunction(
     ()=>document.querySelector('#homeReviewed')?.textContent.trim() && document.querySelector('#totalDataFooter')?.textContent.trim() && document.querySelector('#dictionarySearch'),
+    null,
     {timeout:60000}
   );
   // Wait until Robot Buddy has finished its asynchronous initialization, without requiring its panel to auto-open.
   // This prevents a late first-run onboarding panel from stealing focus midway through the navigation matrix.
   await page.waitForFunction(
-    ()=>document.querySelector('#robotChatLog')?.children.length>0,
+    ()=>{
+      const messages=document.querySelector('#robotChatLog')?.children.length||0;
+      const startupFailed=document.querySelector('#metricWordsStatus')?.dataset.integrity==='mismatch';
+      return messages>0||startupFailed;
+    },
+    null,
     {timeout:60000}
-  );
+  ).catch(async error=>{
+    const snapshot=await page.evaluate(()=>({
+      messageCount:document.querySelector('#robotChatLog')?.children.length||0,
+      robotPanel:!!document.querySelector('#quickHelpPanel'),
+      robotLauncher:!!document.querySelector('#quickHelpLauncher'),
+      panelHidden:document.querySelector('#quickHelpPanel')?.hidden??null,
+      startupStatus:document.querySelector('#metricWordsStatus')?.textContent||'',
+      resultCount:document.querySelector('#resultCount')?.textContent||'',
+      totalWords:document.querySelector('#totalDataFooter')?.textContent||'',
+      modules:[...document.querySelectorAll('[data-module-key]')].map(node=>({key:node.dataset.moduleKey,status:node.dataset.moduleStatus}))
+    }));
+    throw new Error(`Robot Buddy did not initialize: ${error.message} · DOM=${JSON.stringify(snapshot)} · diagnostics=${browserDiagnostics.slice(-30).join(' | ')}`);
+  });
+  const robotInitialization=await page.evaluate(()=>({
+    messageCount:document.querySelector('#robotChatLog')?.children.length||0,
+    startupStatus:document.querySelector('#metricWordsStatus')?.textContent||''
+  }));
+  assert.ok(robotInitialization.messageCount>0,'Robot Buddy must render its initial welcome message: '+JSON.stringify(robotInitialization)+' · '+browserDiagnostics.slice(-30).join(' | '));
 
   // A fresh profile may auto-open Robot Buddy onboarding; close it before the route matrix.
   // A separate route case below deliberately reopens the panel and tests its focus hand-off.
