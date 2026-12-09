@@ -182,6 +182,11 @@ for(const trigger of mobileMenuTriggers){
   assert.match(trigger,/aria-controls="mobileGroupMenu"/,'Mobile sheet trigger references its controlled dialog');
 }
 assert.match(html,/<section class="mobile-group-sheet" role="dialog" aria-modal="true" aria-labelledby="mobileGroupTitle"/,'Mobile sheet dialog has a programmatic label');
+
+assert.doesNotMatch(friendly, /#page-dictionary\\s+\\.topic-disc-copy\\s*>\\s*\\.topic-disc-(?:title|count)/, 'Dictionary topic cards do not retain obsolete direct-child selector contracts');
+assert.ok(app.includes('topic-disc-heading-line'), 'Dictionary topic renderer owns the current title/count wrapper');
+assert.ok(html.includes('<label class="flash-topic-search"><span aria-hidden="true"><svg class="ui-icon"><use href="#icon-search"></use></svg></span><input'), 'Flashcard search uses the shared SVG search icon, not a platform-dependent glyph');
+assert.doesNotMatch(html, /44 hành trình chủ đề/, 'Flashcard topic journey count is not hard-coded into learner-facing copy');
 assert.ok(app.includes('function closeMobileGroupMenu(restoreFocus=false)'), 'Mobile sheet has one stateful close helper');
 assert.ok(app.includes('function handleMobileGroupMenuKeydown(event)'), 'Mobile sheet traps keyboard focus and supports Escape');
 assert.ok(app.includes("setAttribute('aria-expanded',String(button===mobileGroupMenuOpener))"), 'Mobile sheet synchronizes expanded state with its active trigger');
