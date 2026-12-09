@@ -193,9 +193,9 @@ class DesignSystemTests(unittest.TestCase):
             self.assertIn("z-index:var(" + token + ")", combined, token)
 
     def test_legacy_css_roots_are_removed_and_profile_owns_all_compatibility_aliases(self):
-        self.assertEqual(len(re.findall(r":root\\s*\\{", APP_CSS)), 0)
-        self.assertEqual(len(re.findall(r":root\\s*\\{", FRIENDLY_CSS)), 0)
-        self.assertEqual(len(re.findall(r":root\\s*\\{", CSS)), 1)
+        self.assertEqual(len(re.findall(r":root\s*\{", APP_CSS)), 0)
+        self.assertEqual(len(re.findall(r":root\s*\{", FRIENDLY_CSS)), 0)
+        self.assertEqual(len(re.findall(r":root\s*\{", CSS)), 1)
         profile = json.loads((ROOT / "design" / "design-profile.json").read_text(encoding="utf-8"))
         for token in ("--font", "--canvas", "--surface", "--ink", "--muted", "--line", "--navy",
                       "--navy-2", "--blue-soft", "--green", "--red", "--shadow", "--radius",
