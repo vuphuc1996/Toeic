@@ -3242,7 +3242,7 @@ html, body {
 .toast-action-button.is-danger { border-color:var(--ds-color-danger); background:var(--ds-color-danger-soft); color:var(--ds-color-danger-ink); }
 .toast-action-button:disabled { opacity:.6; cursor:wait; }
 .toast.warning { border-color:var(--ds-color-warning); background:var(--ds-color-warning-soft); color:var(--ds-color-warning-ink); }
-.toast.info { border-color:var(--ds-color-brand); background:var(--ds-color-brand-soft); }
+.toast.info { border-color:var(--ds-color-brand); background:var(--ds-color-brand-soft); color:var(--ds-color-ink); }
 .data-module-chip > div { display:grid; min-width:0; gap:3px; }
 .data-module-chip strong { display:block; line-height:1.35; }
 .data-module-chip small { display:block; line-height:1.4; overflow-wrap:anywhere; }
