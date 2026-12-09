@@ -4628,9 +4628,11 @@ let listeningPlaybackToken=0;
 let listeningGapTimer=null;
 let listeningGapResolve=null;
 let activeSpeechCancel=null;
+let activeSpeechResumeRecovery=null;
 let speechVoicesCache=[];
 let listeningPlaybackPaused=false;
 let listeningPlaybackActive=false;
+let listeningPlaybackResumeGeneration=0;
 const listeningPlaybackTimers=new Set();
 function createListeningPlaybackTimer(callback,delay){
   const timer={remaining:Math.max(0,Number(delay)||0),startedAt:0,timeoutId:null,done:false};
@@ -4678,7 +4680,9 @@ function setListeningPlaybackPaused(paused){
     toast('Không thể thay đổi trạng thái phát audio trên thiết bị này.','error');return false;
   }
   listeningPlaybackPaused=next;
+  if(!next)listeningPlaybackResumeGeneration++;
   for(const timer of [...listeningPlaybackTimers]){if(next)timer.pause();else timer.resume();}
+  if(!next)activeSpeechResumeRecovery?.();
   const status=$('#listeningPlayerStatus');
   if(status)status.textContent=next
     ?'Đã tạm dừng tại vị trí hiện tại. Nhấn “Tiếp tục” để nghe từ đúng đoạn đang dừng.'
@@ -4793,6 +4797,7 @@ function stopSpeech(){
   if(listeningGapTimer){listeningGapTimer.clear();listeningGapTimer=null;}
   if(listeningGapResolve){const resolve=listeningGapResolve;listeningGapResolve=null;resolve(false);}
   const cancelActive=activeSpeechCancel;activeSpeechCancel=null;if(cancelActive)cancelActive();
+  activeSpeechResumeRecovery=null;
   if('speechSynthesis'in window){try{window.speechSynthesis.cancel();}catch(error){console.warn('Không thể dừng speech synthesis:',error);}}
   const status=$('#listeningPlayerStatus');if(status)status.textContent='Đã dừng audio.';document.querySelectorAll('[id^="foundationListeningStatus-"]').forEach(foundationStatus=>{foundationStatus.textContent='Đã dừng audio.';});
   if(typeof document!=='undefined')document.querySelectorAll('[data-reading-audio-status]').forEach(node=>{node.textContent='Đã dừng đọc.';});
@@ -4850,39 +4855,81 @@ function speakUtterance(text,{accent='en-US',voice=null,gender='female',rate=nul
   return new Promise(resolve=>{
     const clean=String(text||'').trim();
     if(token!==listeningPlaybackToken||!clean)return resolve(false);
-    let settled=false,startTimer=null,endTimer=null,fallbackAttempted=false,activeAttempt=0;
-    const clearWatchdogs=()=>{startTimer?.clear();endTimer?.clear();startTimer=null;endTimer=null;};
+    let settled=false,startTimer=null,endTimer=null,resumeTimer=null,fallbackAttempted=false,resumeRecoveryAttempted=false,activeAttempt=0,lastBoundaryIndex=0;
+    const clearWatchdogs=()=>{
+      startTimer?.clear();endTimer?.clear();resumeTimer?.clear();
+      startTimer=null;endTimer=null;resumeTimer=null;
+    };
     const finish=(ok,error='')=>{
       if(settled)return;settled=true;activeAttempt++;clearWatchdogs();
       if(error)lastSpeechError=error;
       if(activeSpeechCancel===cancelActive)activeSpeechCancel=null;
+      if(activeSpeechResumeRecovery===resumeRecoverySignal)activeSpeechResumeRecovery=null;
       resolve(ok&&token===listeningPlaybackToken);
     };
     const cancelActive=()=>finish(false,'canceled');activeSpeechCancel=cancelActive;
-    const enqueue=(selectedVoice,usingFallback=false)=>{
+    let resumeRecoverySignal=null;
+    const enqueue=(selectedVoice,usingFallback=false,textToSpeak=clean,baseOffset=0)=>{
       if(settled||token!==listeningPlaybackToken)return finish(false,'canceled');
       const attempt=++activeAttempt;
-      let utterance;
+      const resumeGenerationAtQueue=listeningPlaybackResumeGeneration;
+      let utterance,utteranceStarted=false;
+      const recoverAfterResume=()=>{
+        if(settled||attempt!==activeAttempt||resumeRecoveryAttempted)return;
+        resumeRecoveryAttempted=true;
+        const resumeOffset=lastBoundaryIndex>0?Math.min(lastBoundaryIndex,clean.length):0;
+        const resumeText=resumeOffset>0?clean.slice(resumeOffset):clean;
+        clearWatchdogs();
+        // Invalidate the paused utterance before cancel(): some engines emit a
+        // delayed "canceled" event for the old utterance after the fallback is queued.
+        activeAttempt++;
+        if(activeSpeechResumeRecovery===resumeRecoverySignal)activeSpeechResumeRecovery=null;
+        try{window.speechSynthesis.cancel();}catch(error){console.warn('Không thể làm mới utterance sau Resume:',error);}
+        enqueue(null,true,resumeText,resumeOffset);
+      };
+      resumeRecoverySignal=()=>{
+        if(settled||attempt!==activeAttempt||resumeRecoveryAttempted||!utteranceStarted)return;
+        if(resumeTimer){resumeTimer.clear();resumeTimer=null;}
+        resumeTimer=createListeningPlaybackTimer(()=>{
+          resumeTimer=null;
+          if(attempt===activeAttempt)recoverAfterResume();
+        },SPEECH_START_TIMEOUT_MS);
+      };
+      activeSpeechResumeRecovery=resumeRecoverySignal;
       try{
-        utterance=configureUtterance(new SpeechSynthesisUtterance(clean),{accent,gender,voice:selectedVoice,rate,systemDefault:usingFallback});
+        utterance=configureUtterance(new SpeechSynthesisUtterance(textToSpeak),{accent,gender,voice:selectedVoice,rate,systemDefault:usingFallback});
       }catch(error){finish(false,'synthesis-failed');return;}
-      const estimatedDuration=Math.min(180000,Math.max(SPEECH_END_TIMEOUT_MIN_MS,Math.ceil(clean.length*260/Math.max(.75,utterance.rate||1))+12000));
-      startTimer=createListeningPlaybackTimer(()=>{if(attempt===activeAttempt)finish(false,'start-timeout');},SPEECH_START_TIMEOUT_MS);
+      const estimatedDuration=Math.min(180000,Math.max(SPEECH_END_TIMEOUT_MIN_MS,Math.ceil(textToSpeak.length*260/Math.max(.75,utterance.rate||1))+12000));
+      startTimer=createListeningPlaybackTimer(()=>{
+        if(attempt!==activeAttempt)return;
+        if(listeningPlaybackResumeGeneration>resumeGenerationAtQueue)recoverAfterResume();
+        else finish(false,'start-timeout');
+      },SPEECH_START_TIMEOUT_MS);
       endTimer=createListeningPlaybackTimer(()=>{if(attempt===activeAttempt)finish(false,'end-timeout');},estimatedDuration);
       utterance.onstart=()=>{
         if(settled||attempt!==activeAttempt||token!==listeningPlaybackToken)return;
+        utteranceStarted=true;
         if(startTimer){startTimer.clear();startTimer=null;}
+        if(resumeTimer){resumeTimer.clear();resumeTimer=null;}
         onStart?.();
+      };
+      utterance.onboundary=event=>{
+        if(settled||attempt!==activeAttempt||token!==listeningPlaybackToken)return;
+        const boundary=Number(event?.charIndex);
+        if(Number.isFinite(boundary)&&boundary>=0){
+          lastBoundaryIndex=Math.max(lastBoundaryIndex,Math.min(clean.length,baseOffset+Math.floor(boundary)));
+        }
       };
       utterance.onend=()=>{if(!settled&&attempt===activeAttempt)finish(true);};
       utterance.onerror=event=>{
         if(settled||attempt!==activeAttempt)return;
         const error=String(event?.error||'synthesis-failed');
         // Retry a failed named voice once with the system default. Do not cancel
-        // the synthesis queue here: cancel() can emit a stale error for this
-        // utterance on some engines and accidentally cancel the fallback too.
+        // here: cancellation can emit a stale error for a newer utterance.
         if(!usingFallback&&!fallbackAttempted&&selectedVoice&&token===listeningPlaybackToken&&!['canceled','interrupted'].includes(error)){
-          fallbackAttempted=true;clearWatchdogs();enqueue(null,true);return;
+          fallbackAttempted=true;clearWatchdogs();
+          if(activeSpeechResumeRecovery===resumeRecoverySignal)activeSpeechResumeRecovery=null;
+          enqueue(null,true,textToSpeak,baseOffset);return;
         }
         finish(false,error);
       };
@@ -4893,7 +4940,7 @@ function speakUtterance(text,{accent='en-US',voice=null,gender='female',rate=nul
       }catch(error){if(attempt===activeAttempt)finish(false,'synthesis-failed');}
     };
     lastSpeechError='';
-    enqueue(voice,false);
+    enqueue(voice,false,clean,0);
   });
 }
 

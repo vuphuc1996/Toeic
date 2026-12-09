@@ -3253,19 +3253,20 @@ html, body {
 }
 
 
-/* v81 — Safe-area header, viewport-locked app shell and reliable in-pane observation. */
+/* v82 — Opaque safe-area header without a redundant sticky compositing layer. */
 html, body { width:100%; height:100%; overflow:hidden; }
 body[data-theme="friendly-study"] .app-frame { width:100%; height:100vh; height:100dvh; min-height:0; overflow:hidden; }
 body[data-theme="friendly-study"] #main-content.main-area { height:100vh; height:100dvh; min-height:0; overflow:hidden; }
 body[data-theme="friendly-study"] #page-content.page-stack { flex:1 1 auto; min-height:0; overflow-x:clip; overflow-y:auto; overscroll-behavior-y:contain; -webkit-overflow-scrolling:touch; }
 body[data-theme="friendly-study"] .topbar {
-  position:sticky; inset-block-start:0; z-index:50; flex:0 0 auto; box-sizing:border-box;
+  position:relative; inset-block-start:auto; z-index:50; flex:0 0 auto; box-sizing:border-box;
   height:calc(var(--ds-topbar-height,70px) + env(safe-area-inset-top,0px));
   min-height:calc(var(--ds-topbar-height,70px) + env(safe-area-inset-top,0px));
   max-height:calc(var(--ds-topbar-height,70px) + env(safe-area-inset-top,0px));
   padding-top:env(safe-area-inset-top,0px); padding-bottom:0;
   background:#fff!important; background-color:#fff!important; color:var(--ds-color-ink);
-  opacity:1!important; filter:none!important; backdrop-filter:none!important; -webkit-backdrop-filter:none!important; isolation:isolate;
+  opacity:1!important; filter:none!important; backdrop-filter:none!important; -webkit-backdrop-filter:none!important;
+  transform:none!important; -webkit-transform:none!important; will-change:auto!important; background-image:none!important; isolation:isolate;
 }
 body[data-theme="friendly-study"] .topbar::before,
 body[data-theme="friendly-study"] .topbar::after { content:none!important; display:none!important; }

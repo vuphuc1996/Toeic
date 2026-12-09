@@ -971,9 +971,12 @@ try {
 
   // Active Mock exam must wrap cleanly at 320x700 and 700x320 without crushing #mockSubmitButton.
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="mock"]').click());
-  await page.waitForSelector('[data-mock-start="quick"]');
-  await page.locator('[data-mock-start="quick"]').click();
-  await page.waitForSelector('.mock-exam-stage');
+  // The earlier navigation matrix already started a Mock attempt. Re-entering
+  // Mock must restore that in-progress exam instead of waiting for the hidden
+  // landing/start card or creating a duplicate attempt.
+  await page.waitForSelector('#mockSubmitButton',{state:'visible',timeout:10000});
+  assert.equal(await page.locator('[data-mock-start="quick"]').isVisible(),false,
+    'Re-entering Mock restores the active attempt and keeps the start cards hidden');
   for(const vp of [{width:320,height:700},{width:700,height:320}]){
     await page.setViewportSize(vp);
     await page.waitForFunction(w=>window.innerWidth===w&&document.documentElement.clientWidth===w,vp.width);
@@ -1207,6 +1210,28 @@ try {
   await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="data"]')?.click());
   await page.waitForFunction(()=>!!document.querySelector('#dataTableBody .row-action-create'));
+  const desktopDataVisibility=await page.evaluate(()=>{
+    const wrap=document.querySelector('#page-data .word-table-wrap');
+    const firstRow=document.querySelector('#dataTableBody tr');
+    const word=firstRow?.querySelector('.word-name');
+    const meaning=firstRow?.children?.[2];
+    return {
+      count:document.querySelector('#dataCount')?.textContent.trim()||'',
+      rows:document.querySelectorAll('#dataTableBody tr').length,
+      tableDisplay:wrap?getComputedStyle(wrap).display:'none',
+      tableOpacity:wrap?Number(getComputedStyle(wrap).opacity):0,
+      panelOpacity:Number(getComputedStyle(document.querySelector('#page-data .data-panel')).opacity),
+      wordColor:word?getComputedStyle(word).color:'',
+      meaningColor:meaning?getComputedStyle(meaning).color:'',
+      revealPending:wrap?.classList.contains('scroll-reveal-pending')||false
+    };
+  });
+  assert.ok(desktopDataVisibility.count.includes('1.573')||desktopDataVisibility.count.includes('1,573'),'Desktop Data Management reports the loaded word total');
+  assert.ok(desktopDataVisibility.rows>0,'Desktop Data Management renders actual vocabulary rows');
+  assert.equal(desktopDataVisibility.tableDisplay,'block','Desktop vocabulary table is visible');
+  assert.ok(desktopDataVisibility.tableOpacity>.95&&desktopDataVisibility.panelOpacity>.95&&!desktopDataVisibility.revealPending,'Desktop vocabulary table is not hidden by scroll reveal');
+  assert.notEqual(desktopDataVisibility.wordColor,'rgba(0, 0, 0, 0)','Desktop vocabulary headwords have visible text color');
+  assert.notEqual(desktopDataVisibility.meaningColor,'rgba(0, 0, 0, 0)','Desktop vocabulary meanings have visible text color');
   const dataActionMetrics=await page.evaluate(()=>{
     const badge=document.querySelector('#dataTableBody .source-badge');
     const compactAction=document.querySelector('#dataTableBody .row-action-create');
@@ -1226,11 +1251,18 @@ try {
     tableHidden:getComputedStyle(document.querySelector('#page-data .word-table-wrap')).display==='none',
     cardVisible:getComputedStyle(document.querySelector('#dataCardList')).display!=='none',
     cardCount:document.querySelectorAll('#dataCardList .data-word-card').length,
-    actionHeight:document.querySelector('#dataCardList .data-word-card .row-action-create')?.getBoundingClientRect().height||0
+    actionHeight:document.querySelector('#dataCardList .data-word-card .row-action-create')?.getBoundingClientRect().height||0,
+    cardOpacity:Number(getComputedStyle(document.querySelector('#dataCardList .data-word-card')).opacity),
+    wordColor:getComputedStyle(document.querySelector('#dataCardList .data-word-card .word-name')).color,
+    meaningColor:getComputedStyle(document.querySelector('#dataCardList .data-word-card .word-meaning')).color,
+    revealPending:document.querySelector('#dataCardList .data-word-card')?.classList.contains('scroll-reveal-pending')||false
   }));
   assert.equal(mobileDataActions.tableHidden,true,'<= 900px hides wide personal-data table');
   assert.equal(mobileDataActions.cardVisible,true,'<= 900px shows stacked #dataCardList');
   assert.ok(mobileDataActions.cardCount>0,'<= 900px renders stacked .data-word-card items');
+  assert.ok(mobileDataActions.cardOpacity>.95&&!mobileDataActions.revealPending,'mobile vocabulary cards are fully visible, not transparent');
+  assert.notEqual(mobileDataActions.wordColor,'rgba(0, 0, 0, 0)','mobile vocabulary headwords have visible text color');
+  assert.notEqual(mobileDataActions.meaningColor,'rgba(0, 0, 0, 0)','mobile vocabulary meanings have visible text color');
   assert.ok(mobileDataActions.actionHeight>=44,'mobile data card button respects 44px touch target');
 
   // P0 regression: Continuous typing in #globalSearch navigates without focus loss or caret reset

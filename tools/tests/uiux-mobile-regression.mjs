@@ -33,12 +33,20 @@ try{
       installDisplay:getComputedStyle(document.querySelector('#installButton')).display,
       topbarBackground:getComputedStyle(document.querySelector('.topbar')).backgroundColor,
       topbarFilter:getComputedStyle(document.querySelector('.topbar')).backdropFilter,
+      topbarPosition:getComputedStyle(document.querySelector('.topbar')).position,
+      topbarOpacity:getComputedStyle(document.querySelector('.topbar')).opacity,
+      topbarTransform:getComputedStyle(document.querySelector('.topbar')).transform,
+      topbarTop:Math.round(document.querySelector('.topbar').getBoundingClientRect().top),
       shellOverflow:getComputedStyle(document.querySelector('#page-content')).overflowY,
       documentOverflowY:getComputedStyle(document.documentElement).overflowY
     }));
     assert.equal(state.mode,expected,JSON.stringify({width,height,...state}));
     assert.equal(state.topbarBackground,'rgb(255, 255, 255)','Header remains opaque white at the safe-area edge');
     assert.equal(state.topbarFilter,'none','Header is not blurred by a backdrop filter');
+    assert.equal(state.topbarPosition,'relative','Header is outside the scrolling pane and must not create a sticky compositing layer');
+    assert.equal(state.topbarOpacity,'1','Header must remain fully opaque');
+    assert.equal(state.topbarTransform,'none','Header must not be transformed into a blurry compositor layer');
+    assert.equal(state.topbarTop,0,'Header remains flush with the app viewport top');
     assert.equal(state.installDisplay,'none','Mobile header hides install action without a blank column');
     assert.equal(state.shellOverflow,'auto','Page content scrolls inside the app shell');
     assert.equal(state.documentOverflowY,'hidden','Outer document does not compete with app scrolling');

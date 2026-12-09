@@ -108,6 +108,12 @@ globalThis.__playListeningVocabulary = playListeningVocabulary;
 globalThis.__stopSpeech = stopSpeech;
 globalThis.__toggleListeningPlayback = toggleListeningPlayback;
 globalThis.__speakText = speakText;
+globalThis.__speakUtteranceForResumeTest = (text, options = {}) => {
+  listeningPlaybackActive = true;
+  listeningPlaybackPaused = false;
+  const token = ++listeningPlaybackToken;
+  return speakUtterance(text, options, token);
+};
 globalThis.__prepareSpeechEngine = prepareSpeechEngine;`, context, { timeout: 1000 });
 
 const readingStart = appSource.indexOf('async function playReadingText(id){');
@@ -431,6 +437,36 @@ assert.ok(context.toasts.length>constructorToastStart,'constructor failure must 
 
 // Missing onstart/onend callbacks are surfaced through a bounded watchdog instead of a silent hang.
 const timeoutToastStart=context.toasts.length;
+// A stalled native Resume must recover at the most recent word boundary, not replay the whole clip.
+const resumeToastCount=context.toasts.length;
+const resumeRecoveryText='Continue at the saved word boundary.';
+const resumeRecoveryPromise=context.__speakUtteranceForResumeTest(resumeRecoveryText,{accent:'en-US',voice:femaleUS,gender:'female'});
+const originalResumeUtterance=spoken.at(-1);
+assert.equal(originalResumeUtterance.text,resumeRecoveryText);
+originalResumeUtterance.onstart();
+originalResumeUtterance.onboundary({charIndex:9});
+const timersBeforeResume=new Set(timerDurations.keys());
+context.__toggleListeningPlayback();
+assert.equal(speechSynthesis.paused,true,'Resume recovery scenario pauses the active native utterance');
+context.__toggleListeningPlayback();
+assert.equal(speechSynthesis.paused,false,'Resume recovery scenario resumes the same native utterance');
+const resumeStartWatchdog=[...timerDurations.entries()].find(([id,duration])=>duration===10000&&!timersBeforeResume.has(id));
+assert.ok(resumeStartWatchdog,'a fresh ten-second recovery watchdog is armed after native Resume');
+const resumeWatchdogCallback=pendingGapTimers.get(resumeStartWatchdog[0]);
+assert.equal(typeof resumeWatchdogCallback,'function');
+pendingGapTimers.delete(resumeStartWatchdog[0]);timerDurations.delete(resumeStartWatchdog[0]);
+resumeWatchdogCallback();
+const recoveredUtterance=spoken.at(-1);
+assert.notEqual(recoveredUtterance,originalResumeUtterance,'a stalled native utterance is replaced once after Resume');
+assert.equal(recoveredUtterance.text,'at the saved word boundary.','recovery continues from the latest reported word boundary');
+assert.equal(recoveredUtterance.voice,null,'recovery retries with the device default voice');
+recoveredUtterance.onstart();
+recoveredUtterance.onend();
+assert.equal(await resumeRecoveryPromise,true,'recovered playback resolves successfully');
+assert.equal(context.toasts.length,resumeToastCount,'a recoverable Resume does not show the ten-second startup error Toast');
+context.__stopSpeech();
+
+// A fresh start that never emits onstart remains a real error rather than retrying forever.
 const timeoutSpeechPromise=context.__speakText('The browser will not emit a speech event.');
 const timeoutSpeechIndex=spoken.length-1;
 assert.equal(spoken[timeoutSpeechIndex].text,'The browser will not emit a speech event.');
