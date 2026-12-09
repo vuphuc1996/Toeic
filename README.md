@@ -4,7 +4,7 @@ Offline-first TOEIC vocabulary and learning PWA hosted on GitHub Pages.
 
 - **Candidate app:** https://vuphuc1996.github.io/Toeic/
 - **Development/QA branch:** `candidate`
-- **Application release:** v2.96.5
+- **Application release:** v2.96.6
 
 ## Modules
 
