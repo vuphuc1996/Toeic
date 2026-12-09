@@ -971,12 +971,9 @@ try {
 
   // Active Mock exam must wrap cleanly at 320x700 and 700x320 without crushing #mockSubmitButton.
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="mock"]').click());
-  // The earlier navigation matrix already started a Mock attempt. Re-entering
-  // Mock must restore that in-progress exam instead of waiting for the hidden
-  // landing/start card or creating a duplicate attempt.
-  await page.waitForSelector('#mockSubmitButton',{state:'visible',timeout:10000});
-  assert.equal(await page.locator('[data-mock-start="quick"]').isVisible(),false,
-    'Re-entering Mock restores the active attempt and keeps the start cards hidden');
+  await page.waitForSelector('[data-mock-start="quick"]',{state:'visible'});
+  await page.locator('[data-mock-start="quick"]').click();
+  await page.waitForSelector('#mockSubmitButton',{state:'visible'});
   for(const vp of [{width:320,height:700},{width:700,height:320}]){
     await page.setViewportSize(vp);
     await page.waitForFunction(w=>window.innerWidth===w&&document.documentElement.clientWidth===w,vp.width);
@@ -1356,15 +1353,14 @@ try {
   let dialogCount=0;
   page.on('dialog',async d=>{dialogCount+=1;await d.dismiss();});
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="mock"]')?.click());
-  await page.waitForSelector('[data-mock-start="quick"]');
+  // This is the second visit to Mock in this browser test. The quick exam
+  // started in the responsive audit must be restored; the Landing cards are
+  // intentionally hidden while that saved attempt is active.
+  await page.waitForSelector('#mockSubmitButton',{state:'visible',timeout:10000});
   const continueMockToast=page.locator('#toastRegion .toast.has-actions').getByRole('button',{name:'Tiếp tục bài thi'});
-  if(await continueMockToast.count()){
-    await continueMockToast.click();
-  }else if(await page.locator('[data-mock-start="quick"]').isVisible()){
-    await page.locator('[data-mock-start="quick"]').click();
-  }
-  await page.waitForSelector('#mockSubmitButton');
-  await page.waitForSelector('#mockSubmitButton');
+  if(await continueMockToast.count())await continueMockToast.click();
+  assert.equal(await page.locator('[data-mock-start="quick"]').isVisible(),false,
+    'An active Mock attempt resumes instead of displaying a new-test card');
   await page.locator('#mockSubmitButton').click();
   const submitToast=page.locator('#toastRegion .toast.has-actions').filter({hasText:'Nộp bài và xem kết quả?'});
   await submitToast.waitFor({state:'visible',timeout:10000});
