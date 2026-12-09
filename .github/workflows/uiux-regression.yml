@@ -1,0 +1,108 @@
+name: Validate UI and Unified Design
+
+on:
+  pull_request:
+    branches: [candidate]
+    paths:
+      - "assets/css/**"
+      - "assets/js/**"
+      - "design/**"
+      - "index.html"
+      - "sw.js"
+      - "manifest.webmanifest"
+      - "tools/sync-design-profile.py"
+      - "tools/tests/test_design_profile.py"
+      - "tools/tests/test_design_system.py"
+      - "tools/tests/uiux-*.mjs"
+      - "tools/tests/remediation-contracts.mjs"
+      - "tools/tests/flashcard-fixed-batch.mjs"
+      - ".github/workflows/uiux-regression.yml"
+  push:
+    branches: [candidate]
+    paths:
+      - "assets/css/**"
+      - "assets/js/**"
+      - "design/**"
+      - "index.html"
+      - "sw.js"
+      - "manifest.webmanifest"
+      - "tools/sync-design-profile.py"
+      - "tools/tests/test_design_profile.py"
+      - "tools/tests/test_design_system.py"
+      - "tools/tests/uiux-*.mjs"
+      - "tools/tests/remediation-contracts.mjs"
+      - "tools/tests/flashcard-fixed-batch.mjs"
+      - ".github/workflows/uiux-regression.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  uiux:
+    name: UI and Unified Design regression
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # actions/checkout v7.0.1
+        with:
+          fetch-depth: 2
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # actions/setup-python v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # actions/setup-node v7.1.0
+        with:
+          node-version: "24"
+
+      - name: Commit readiness and syntax preflight
+        run: |
+          python tools/audit-git-commit-readiness.py --require-clean
+          python tools/audit-repository-integrity.py
+          python -m compileall -q tools
+          node --check assets/js/app.js
+          node --check assets/js/sentence-completion.js
+          node --check assets/js/vocabulary-cefr.js
+          node --check assets/js/flashcard-session-plan.js
+          node --check assets/js/mock-engine.js
+          node --check sw.js
+
+      - name: Canonical profile and generated CSS must be synchronized
+        run: python tools/sync-design-profile.py --check
+
+      - name: Design profile unit tests
+        run: python -m unittest discover -s tools/tests -p 'test_design_profile.py' -v
+
+      - name: Design system unit tests
+        run: python -m unittest discover -s tools/tests -p 'test_design_system.py' -v
+
+      - name: UI accessibility and markup contracts
+        run: node tools/tests/uiux-accessibility-regression.mjs
+
+      - name: Shared remediation contracts
+        run: node tools/tests/remediation-contracts.mjs
+
+      - name: Flashcard fixed ten-word contract
+        run: node tools/tests/flashcard-fixed-batch.mjs
+
+      - name: Install Playwright Chromium
+        run: |
+          npm install --no-save --package-lock=false playwright@1.65.2
+          npx playwright install --with-deps chromium
+
+      - name: Browser regression — routes, focus, responsive and typography
+        run: |
+          PORT=4173 node server.js > /tmp/toeic-uiux-server.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 45); do
+            if curl --fail --silent http://127.0.0.1:4173/ >/dev/null; then break; fi
+            sleep 1
+          done
+          curl --fail --silent http://127.0.0.1:4173/ >/dev/null
+          TOEIC_BASE_URL=http://127.0.0.1:4173 node tools/tests/uiux-browser-regression.mjs
+          TOEIC_BASE_URL=http://127.0.0.1:4173 node tools/tests/uiux-mobile-regression.mjs
+          TOEIC_BASE_URL=http://127.0.0.1:4173 node tools/tests/service-worker-offline.mjs
