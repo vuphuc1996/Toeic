@@ -1,6 +1,7 @@
 ## v2.96.6 — focused data-integrity, CEFR and regression release (2026-12-08)
 
 - Application/data release: **2.96.6**; Service Worker UI cache: **friendly-study-v78**.
+- Current candidate source snapshot (2026-12-09): application/data **2.96.6**; Service Worker UI cache **friendly-study-v84**. The v78 entry above records the original 2026-12-08 release baseline.
 - Current source: **v2.96.6**
 - Release package: `TOEIC_Dictionary_v2.96.6_FullSource.zip`.
 - Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.96.6.md`.
