@@ -153,9 +153,11 @@ The standalone HTML preview uses a version-pinned Lucide CDN only because the re
 
 ## 9. CSS ownership and maintainability
 
-Current CSS snapshot:
-- app.css: ~221KB / 1,607 lines — legacy app rules and interaction layout.
-- design-system.css: ~73.7KB / 2,042 lines — canonical tokens/shared components.
-- friendly-study.css: ~100.9KB / 1,548 lines — product refinement and responsive presentation.
+Current CSS snapshot (candidate source measured 2026-12-09):
+- app.css: 1,684 lines — legacy app rules and interaction layout.
+- design-system.css: 2,092 lines — canonical tokens and shared components.
+- friendly-study.css: 3,717 lines — product refinement and responsive presentation.
 
-This represents CSS consolidation debt, not permission to delete old selectors based on age. The v62 refinement removes duplicate typography declarations for Data Management actions, source/read-only labels and Dictionary metadata chips; the remaining route-level CSS migration is still incremental. The current token-rules scanner covers app.css and design-system.css; friendly-study.css is a migration/audit gap. Inventory and baseline that file before expanding the CI ratchet. Remove an override only after checking HTML/JS use-sites, generated-token dependencies, Service Worker cache references and browser regressions.
+This represents CSS consolidation debt, not permission to delete old selectors based on age. The current token-rules scanner covers app.css and the legacy prefix of design-system.css; friendly-study.css remains a migration/audit gap. A static inventory of the current friendly-study.css snapshot found 47 authored fixed numeric font-size declarations below 13px. This is a declaration count, not a count of confirmed computed-style defects: later shared rules, specificity and !important may override individual declarations. Before migrating or raising them, inspect computed styles at their actual breakpoints and classify each as learner copy, label, metadata or decorative geometry. Map legitimate compact metadata to --ds-font-meta and learner-facing labels/copy to the appropriate shared role; do not blanket-force every declaration to the caption floor.
+
+Continue consolidation by assigning one owner per component and responsive behavior. Remove an override only after checking HTML/JS use-sites, generated-token dependencies, Service Worker cache references, CSS cascade and browser regressions. Keep a reviewed baseline for intentional compact roles so CI detects new unreviewed microtype without producing false positives.
