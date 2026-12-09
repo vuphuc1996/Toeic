@@ -2783,9 +2783,10 @@ function renderMockHistory(){
 function startMockExam(modeId){
   const quickHelpRoot=$('#quickHelp');if(quickHelpRoot)quickHelpRoot.hidden=true;
   if(state.mockExam?.status==='active'){
-    confirmToast('Bạn đang có bài thi chưa hoàn tất. Hủy bài hiện tại để tạo đề mới?',async()=>{
-      markMockAttemptAbandoned();startMockExam(modeId);
-    },{confirmLabel:'Hủy bài cũ và tạo đề mới',variant:'danger',cancelLabel:'Tiếp tục bài thi'});
+    toast('Bạn đang có bài thi chưa hoàn tất. Tiếp tục để quay lại bài hiện tại hoặc hủy bài cũ để tạo đề mới.','warning',{persistent:true,actions:[
+      {label:'Tiếp tục bài thi',variant:'primary',onClick:()=>resumeMockExam()},
+      {label:'Hủy bài cũ và tạo đề mới',variant:'danger',onClick:()=>{markMockAttemptAbandoned();startMockExam(modeId);}}
+    ]});
     return;
   }
   try{
@@ -2806,9 +2807,8 @@ function markMockAttemptAbandoned(){
 function resumeMockExam(){if(!state.mockExam)return;if(getMockSectionForTime(state.mockExam,Date.now())==='expired'){finishMockExam(true);return;}renderMockExam();}
 function discardMockExam(){
   if(!state.mockExam)return;
-  confirmToast('Hủy bài thi đang làm? Bài thi sẽ được ghi nhận là bỏ dở và không xóa các bài thi đã hoàn thành.',()=>{
-    markMockAttemptAbandoned();renderMockHome();toast('Đã hủy bài thi đang làm. Lịch sử được giữ lại với trạng thái đã bỏ dở.');
-  },{confirmLabel:'Hủy bài thi',variant:'danger',cancelLabel:'Tiếp tục bài thi'});
+  markMockAttemptAbandoned();renderMockHome();
+  toast('Đã hủy bài thi đang làm. Lịch sử được giữ lại với trạng thái đã bỏ dở.');
 }
 function getMockVisibleQuestions(){
   const exam=state.mockExam;if(!exam)return[];
