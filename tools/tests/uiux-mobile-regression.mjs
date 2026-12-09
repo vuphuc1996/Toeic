@@ -29,9 +29,19 @@ try{
       copy:getComputedStyle(document.querySelector('.device-greeting-copy')).display,
       icon:getComputedStyle(document.querySelector('.device-greeting-icon')).display,
       railWidth:Math.round(document.querySelector('.topbar-actions')?.getBoundingClientRect().width||0),
-      deviceWidth:Math.round(document.querySelector('.device-greeting')?.getBoundingClientRect().width||0)
+      deviceWidth:Math.round(document.querySelector('.device-greeting')?.getBoundingClientRect().width||0),
+      installDisplay:getComputedStyle(document.querySelector('#installButton')).display,
+      topbarBackground:getComputedStyle(document.querySelector('.topbar')).backgroundColor,
+      topbarFilter:getComputedStyle(document.querySelector('.topbar')).backdropFilter,
+      shellOverflow:getComputedStyle(document.querySelector('#page-content')).overflowY,
+      documentOverflowY:getComputedStyle(document.documentElement).overflowY
     }));
     assert.equal(state.mode,expected,JSON.stringify({width,height,...state}));
+    assert.equal(state.topbarBackground,'rgb(255, 255, 255)','Header remains opaque white at the safe-area edge');
+    assert.equal(state.topbarFilter,'none','Header is not blurred by a backdrop filter');
+    assert.equal(state.installDisplay,'none','Mobile header hides install action without a blank column');
+    assert.equal(state.shellOverflow,'auto','Page content scrolls inside the app shell');
+    assert.equal(state.documentOverflowY,'hidden','Outer document does not compete with app scrolling');
     if(expected==='icon'){
       assert.equal(state.copy,'none','Portrait/small header must hide the greeting text and OS label');
       assert.notEqual(state.icon,'none','Icon-only mode keeps the device identity icon visible');

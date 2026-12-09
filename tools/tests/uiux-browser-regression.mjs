@@ -524,6 +524,17 @@ try {
   assert.equal(await page.locator('.data-info-disclosure').evaluate(el=>el.open),false,'data protection notes must be collapsed by default');
   assert.equal(await page.locator('.data-backup-disclosure').evaluate(el=>el.open),false,'full backup panel must be collapsed by default');
   assert.equal(await page.locator('.data-filter-disclosure').evaluate(el=>el.open),false,'data filters must be collapsed by default');
+  await page.waitForFunction(()=>document.querySelectorAll('#dataTableBody tr').length>0&&document.querySelector('#dataCount')?.textContent.trim(),{timeout:15000});
+  const visibleData=await page.evaluate(()=>{
+    const panel=document.querySelector('#page-data .data-panel');
+    const first=document.querySelector('#dataTableBody tr');
+    const style=panel?getComputedStyle(panel):null;
+    return {rows:document.querySelectorAll('#dataTableBody tr').length,opacity:style?.opacity||'',display:style?.display||'',pending:panel?.classList.contains('scroll-reveal-pending')||false,word:first?.querySelector('.word-name')?.textContent.trim()||''};
+  });
+  assert.ok(visibleData.rows>0&&visibleData.word,'Data page renders actual vocabulary rows');
+  assert.equal(visibleData.opacity,'1','Data panel stays visible before inner scrolling');
+  assert.notEqual(visibleData.display,'none');
+  assert.equal(visibleData.pending,false,'Core Data content is not hidden by scroll reveal');
   for(const width of [1366,390]){
     await page.setViewportSize({width,height:900});
     const alignment=await page.evaluate(()=>[...document.querySelectorAll('.data-info-disclosure>summary,.data-backup-disclosure>summary,.data-filter-disclosure>summary')].map(summary=>{
@@ -1313,13 +1324,19 @@ try {
   page.on('dialog',async d=>{dialogCount+=1;await d.dismiss();});
   await page.evaluate(()=>document.querySelector('.side-nav [data-page="mock"]')?.click());
   await page.waitForSelector('[data-mock-start="quick"]');
-  if(await page.locator('#mockResumeButton').isVisible()){
-    await page.locator('#mockResumeButton').click();
-  }else{
+  const continueMockToast=page.locator('#toastRegion .toast.has-actions').getByRole('button',{name:'Tiếp tục bài thi'});
+  if(await continueMockToast.count()){
+    await continueMockToast.click();
+  }else if(await page.locator('[data-mock-start="quick"]').isVisible()){
     await page.locator('[data-mock-start="quick"]').click();
   }
   await page.waitForSelector('#mockSubmitButton');
+  await page.waitForSelector('#mockSubmitButton');
   await page.locator('#mockSubmitButton').click();
+  const submitToast=page.locator('#toastRegion .toast.has-actions').filter({hasText:'Nộp bài và xem kết quả?'});
+  await submitToast.waitFor({state:'visible',timeout:10000});
+  assert.equal(await page.locator('#mockSubmitButton').isVisible(),true,'Mock remains active until Toast acceptance');
+  await submitToast.getByRole('button',{name:'Nộp bài'}).click();
   await page.waitForSelector('#modalLayer [data-assessment-confirm]');
   await page.locator('#modalLayer [data-assessment-confirm]').click();
   await page.waitForFunction(()=>document.querySelector('.mock-result-hero')&&document.querySelector('#toastRegion')?.children.length>0,{timeout:10000});
@@ -1367,7 +1384,7 @@ try {
     assert.ok(shell.docW<=shell.winW+1,`${vp.width}x${vp.height}: horizontal overflow ${shell.docW}>${shell.winW}`);
     assert.equal(shell.bodyOverflow,'hidden',`${vp.width}x${vp.height}: body keeps viewport-locked scroll shell`);
     assert.equal(shell.pageContentOverflow,'auto',`${vp.width}x${vp.height}: #page-content owns main vertical scrolling`);
-    assert.equal(shell.topbarTracks,3,`${vp.width}x${vp.height}: collapsed #installButton[hidden] leaves 3 topbar grid tracks`);
+    assert.equal(shell.topbarTracks,vp.width<=640?2:3,`${vp.width}x${vp.height}: hidden install control does not leave an empty mobile grid track`);
   }
 
   // P0 module error isolation + per-module retry recovery via Playwright route interception.

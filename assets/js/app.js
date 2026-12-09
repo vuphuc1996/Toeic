@@ -338,6 +338,7 @@ function updatePracticeFocusHeader(mode){
 function startPracticeFocus(forcedItemId=null){
   if(state.practiceReviewPending||state.autoAdvanceWaiting){toast('Hãy hoàn tất phần giải thích của câu hiện tại trước.','error');return;}
   const panel=$('.quiz-panel');if(!panel)return;
+  state.practiceSessionId=null;state.practiceResumeNoticeDismissed=false;
   const mode=$('#practiceMode')?.value||'random';
   panel.hidden=false;
   nextQuestion(mode,forcedItemId).then(started=>{
@@ -717,7 +718,7 @@ const PART_SEQUENCE_PAUSE_MS = 1000;
 const PART_OPTION_LABEL_PAUSE_MS = 1000;
 const PART_OPTION_GAP_MS = 1000;
 const PART1_LEAD_IN_TEXT = 'Now, listen to the four statements.';
-const state = { words: [], topicWordIndex:new Map(), baseWords: [], dataManifest: null, vocabularyMigrationRestoredCount: 0, categories: [], sentenceCompletionItems: [], sentenceCompletionSeenIds: [], relatedTerms: new Map(), personalVocabulary: { schemaVersion: 3, additions: [], overrides: {}, overrideBaseSigs: {}, deletedBaseIds: [] }, staleOverrideIds: [], wordSources: new Map(), grammarLessons: [], foundationLessons: [], foundationReadingPassages: [], foundationReadingExtendedPassages: [], foundationReadingProgress: {}, foundationListeningClips: [], foundationListeningProgress: {}, foundationOutcomeRegistry: null, alphabetSoundItems: [], alphabetSoundProgress: {}, placementQuestions: [], placementObjectiveMap: null, objectiveResourceMap: null, objectiveResourceIndex: {}, objectiveCriterionMap: null, objectiveCriterionIndex: {}, objectiveProgress: {}, placementState: null, foundationProgress: {}, foundationStartLevel: 'ALL', readings: [], listening: [], grammarProgress: {}, readingProgress: {}, listeningProgress: {}, activeListening: null, speechRate: 1, activeGrammarLesson: null, activeReading: null, activeWordId: null, activeFoundationLesson: null, activePage: 'dashboard', activeLetter: '', deferredInstall: null, localWorkspace: false, progress: {}, reminder: null, settings: { autoNextEnabled: true, autoNextDelaySeconds: 3, fontScale: 1, tts: { ...DEFAULT_TTS_SETTINGS } }, notificationProvider: null, swRegistration: null, currentQuestion: null, questionStartedAt: null, questionAnswered: false, practiceReviewPending: false, sessionSeenIds: [], lastFeedback: null, autoAdvanceTimer: null, autoAdvanceTransitionTimer: null, autoAdvanceAt: null, autoAdvanceRemaining: null, autoAdvanceDuration: 3000, autoAdvanceCancelled: false, autoAdvanceWaiting: false, lastAIPrompt: '', lastGoogleQuery: '', flashProgress: {}, flashSession: null, flashQuizIndex: 0, flashQuizAnswers: [], pendingPracticeBatch: null, pendingFoundationAssessment: null, pendingSinglePractice: null, pendingFlashQuizResult: null, pendingPlacementResult: false, pendingMockResult: null, modalActionInProgress: false, foundationAssessmentDrafts: {}, mockExam: null, mockHistory: [], mockUsageCounts: {}, mockTickTimer: null, lastMockResult: null, moduleStatus: {}, learnerStorageStatus: {} };
+const state = { words: [], topicWordIndex:new Map(), baseWords: [], dataManifest: null, vocabularyMigrationRestoredCount: 0, categories: [], sentenceCompletionItems: [], sentenceCompletionSeenIds: [], relatedTerms: new Map(), personalVocabulary: { schemaVersion: 3, additions: [], overrides: {}, overrideBaseSigs: {}, deletedBaseIds: [] }, staleOverrideIds: [], wordSources: new Map(), grammarLessons: [], foundationLessons: [], foundationReadingPassages: [], foundationReadingExtendedPassages: [], foundationReadingProgress: {}, foundationListeningClips: [], foundationListeningProgress: {}, foundationOutcomeRegistry: null, alphabetSoundItems: [], alphabetSoundProgress: {}, placementQuestions: [], placementObjectiveMap: null, objectiveResourceMap: null, objectiveResourceIndex: {}, objectiveCriterionMap: null, objectiveCriterionIndex: {}, objectiveProgress: {}, placementState: null, foundationProgress: {}, foundationStartLevel: 'ALL', readings: [], listening: [], grammarProgress: {}, readingProgress: {}, listeningProgress: {}, activeListening: null, speechRate: 1, activeGrammarLesson: null, activeReading: null, activeWordId: null, activeFoundationLesson: null, activePage: 'dashboard', activeLetter: '', deferredInstall: null, localWorkspace: false, progress: {}, reminder: null, settings: { autoNextEnabled: true, autoNextDelaySeconds: 3, fontScale: 1, tts: { ...DEFAULT_TTS_SETTINGS } }, notificationProvider: null, swRegistration: null, currentQuestion: null, questionStartedAt: null, questionAnswered: false, practiceReviewPending: false, sessionSeenIds: [], lastFeedback: null, autoAdvanceTimer: null, autoAdvanceTransitionTimer: null, autoAdvanceAt: null, autoAdvanceRemaining: null, autoAdvanceDuration: 3000, autoAdvanceCancelled: false, autoAdvanceWaiting: false, lastAIPrompt: '', lastGoogleQuery: '', flashProgress: {}, flashSession: null, flashQuizIndex: 0, flashQuizAnswers: [], pendingPracticeBatch: null, pendingFoundationAssessment: null, pendingSinglePractice: null, pendingFlashQuizResult: null, pendingPlacementResult: false, pendingMockResult: null, practiceSessionId: null, practiceResumeNoticeDismissed: false, modalActionInProgress: false, foundationAssessmentDrafts: {}, mockExam: null, mockHistory: [], mockUsageCounts: {}, mockTickTimer: null, lastMockResult: null, moduleStatus: {}, learnerStorageStatus: {} };
 
 let robotBuddyEngine = null;
 let robotIdleTimer = null;
@@ -790,8 +791,15 @@ function toast(message, type='success', options={}) {
   const content=document.createElement('div');content.className='toast-content';
   const text=document.createElement('span');text.className='toast-message';text.textContent=String(message||'');
   content.append(text);
-  let timer=null;
-  const dismiss=()=>{if(timer!==null){clearTimeout(timer);timer=null;}el.remove();};
+  let timer=null,dismissed=false;
+  const dismiss=()=>{
+    if(dismissed)return;dismissed=true;
+    if(timer!==null){clearTimeout(timer);timer=null;}
+    el.remove();
+    if(typeof options.onDismiss==='function'){
+      try{options.onDismiss();}catch(error){console.warn('Toast dismiss callback failed:',error);}
+    }
+  };
   if(actions.length){
     const group=document.createElement('div');group.className='toast-actions';
     actions.forEach(action=>{
@@ -1333,9 +1341,12 @@ function navigate(page){
   const options=arguments[1]||{};
   if(page==='progress')page='dashboard';
   const pageChanged=page!==state.activePage;
-  const shouldOfferResumableToast=pageChanged&&(
-    (state.activePage==='practice'&&hasResumablePracticeSession())||
-    (state.activePage==='mock'&&state.mockExam?.status==='active')
+  const shouldOfferResumableToast=pageChanged&&!options?.skipResumableToast&&(
+    (page==='practice'&&hasResumablePracticeSession()&&!state.practiceResumeNoticeDismissed)||
+    (page==='mock'&&(
+      (state.mockExam?.status==='active'&&!state.mockExam.resumeNoticeDismissed)||
+      (state.pendingMockResult&&!state.pendingMockResult.resumeNoticeDismissed)
+    ))
   );
   if(pageChanged)setQuickHelpOpen(false);
   if(learningFocusState.active&&pageChanged){
@@ -1874,7 +1885,7 @@ function makeQuestion(mode='random', forcedWordId=null) {
   return q;
 }
 async function savePracticeSession() {
-  await dbSet('practiceSession', { currentQuestion: state.currentQuestion, questionAnswered: state.questionAnswered, practiceReviewPending: state.practiceReviewPending, pendingSinglePractice: state.pendingSinglePractice, sessionSeenIds: state.sessionSeenIds, sentenceCompletionSeenIds: state.sentenceCompletionSeenIds, lastFeedback: state.lastFeedback, autoAdvanceCancelled: state.autoAdvanceCancelled, autoAdvanceWaiting: state.autoAdvanceWaiting });
+  await dbSet('practiceSession', { practiceSessionId: state.practiceSessionId, resumeNoticeDismissed: state.practiceResumeNoticeDismissed, currentQuestion: state.currentQuestion, questionAnswered: state.questionAnswered, practiceReviewPending: state.practiceReviewPending, pendingSinglePractice: state.pendingSinglePractice, sessionSeenIds: state.sessionSeenIds, sentenceCompletionSeenIds: state.sentenceCompletionSeenIds, lastFeedback: state.lastFeedback, autoAdvanceCancelled: state.autoAdvanceCancelled, autoAdvanceWaiting: state.autoAdvanceWaiting });
 }
 function progressPriorityLabel(wordId) {
   const p = getWordProgress(wordId);
@@ -2273,6 +2284,7 @@ async function nextQuestion(modeOverride=null, forcedItemId=null) {
     const fallbackLabel=actualMode==='word-to-meaning'?'Từ → Nghĩa':actualMode==='meaning-to-word'?'Nghĩa → Từ':actualMode==='missing'?'Điền chữ thiếu':'Ôn tập thông minh';
     toast(`Dạng ${requestedLabel} chưa có câu phù hợp. Đã chuyển sang ${fallbackLabel} để bạn tiếp tục học.`);
   }
+  if(!state.practiceSessionId){state.practiceSessionId=`practice-${Date.now().toString(36)}-${Math.random().toString(36).slice(2,8)}`;state.practiceResumeNoticeDismissed=false;}
   state.currentQuestion=q; state.questionStartedAt=null; state.questionAnswered=false; state.practiceReviewPending=false; state.lastFeedback=null;
   await savePracticeSession(); state.questionStartedAt=Date.now(); renderQuestion();return true;
 }
@@ -2568,6 +2580,8 @@ async function initializePractice() {
   applyLearnerFontScale(state.settings.fontScale);
   const session=await dbGet('practiceSession');
   if(session){
+    state.practiceSessionId=session.practiceSessionId||(session.currentQuestion?`practice-legacy-${String(session.currentQuestion.id||session.currentQuestion.wordId||'saved')}`:null);
+    state.practiceResumeNoticeDismissed=Boolean(session.resumeNoticeDismissed);
     state.currentQuestion=session.currentQuestion||null; state.questionAnswered=!!session.questionAnswered; state.practiceReviewPending=!!session.practiceReviewPending; state.pendingSinglePractice=session.pendingSinglePractice||null;
     state.sessionSeenIds=Array.isArray(session.sessionSeenIds)?session.sessionSeenIds:[];
     state.sentenceCompletionSeenIds=Array.isArray(session.sentenceCompletionSeenIds)?session.sentenceCompletionSeenIds:[];
@@ -2588,8 +2602,10 @@ async function initializePractice() {
 function hasResumablePracticeSession(){
   return Boolean(state.currentQuestion&&(!state.questionAnswered||state.pendingSinglePractice||state.practiceReviewPending||state.autoAdvanceWaiting||state.autoAdvanceCancelled));
 }
-function resumePracticeSession(){
-  navigate('practice');
+async function resumePracticeSession(){
+  state.practiceResumeNoticeDismissed=false;
+  await savePracticeSession();
+  navigate('practice',{skipResumableToast:true});
   if(state.pendingSinglePractice&&state.lastFeedback){showSinglePracticeResult();return;}
   if(state.questionAnswered&&state.practiceReviewPending&&state.lastFeedback){openPracticeReviewModal(state.lastFeedback);return;}
   if(state.questionAnswered&&!state.autoAdvanceCancelled&&state.settings.autoNextEnabled){
@@ -2603,30 +2619,39 @@ async function cancelPracticeSession(){
   state.currentQuestion=null;state.questionAnswered=false;state.practiceReviewPending=false;state.pendingSinglePractice=null;
   state.sessionSeenIds=[];state.sentenceCompletionSeenIds=[];state.lastFeedback=null;
   state.autoAdvanceCancelled=false;state.autoAdvanceWaiting=false;state.autoAdvanceRemaining=0;state.autoAdvanceDuration=0;
+  state.practiceSessionId=null;state.practiceResumeNoticeDismissed=false;
   await dbDelete('practiceSession');
   renderQuestion();updatePracticeStats();
   toast('Đã hủy phiên học đang dở. Tiến độ và lịch sử học đã lưu vẫn được giữ nguyên.');
 }
 function showResumableActivityToast(){
   if(state.pendingMockResult){
-    toast('Bài thi TOEIC đã có kết quả đang chờ bạn xem lại. Bạn có thể mở kết quả ngay hoặc để sau.','info',{persistent:true,actions:[
-      {label:'Xem kết quả',variant:'primary',onClick:()=>navigate('mock')},
-      {label:'Để sau',variant:'secondary',onClick:()=>{}}
-    ]});
+    if(state.pendingMockResult.resumeNoticeDismissed)return;
+    toast('Bài thi TOEIC đã có kết quả đang chờ bạn xem lại. Bạn có thể mở kết quả ngay hoặc để sau.','info',{persistent:true,
+      onDismiss:()=>{if(state.pendingMockResult){state.pendingMockResult.resumeNoticeDismissed=true;saveMockStorage();}},
+      actions:[
+        {label:'Xem kết quả',variant:'primary',onClick:()=>{navigate('mock',{skipResumableToast:true});showPendingMockResult();}},
+        {label:'Để sau',variant:'secondary',onClick:()=>{}}
+      ]});
     return;
   }
   if(state.mockExam?.status==='active'){
-    toast('Bạn đang có bài thi TOEIC dở dang. Tiếp tục sẽ mở đúng phần thi và câu trả lời đã lưu; hủy sẽ đánh dấu bài thi là bỏ dở.','warning',{persistent:true,actions:[
-      {label:'Tiếp tục bài thi',variant:'primary',onClick:()=>navigate('mock')},
-      {label:'Hủy bài thi',variant:'danger',onClick:()=>discardMockExam()}
-    ]});
+    if(state.mockExam.resumeNoticeDismissed)return;
+    toast('Bạn đang có bài thi TOEIC dở dang. Tiếp tục sẽ mở đúng phần thi và câu trả lời đã lưu; hủy sẽ đánh dấu bài thi là bỏ dở.','warning',{persistent:true,
+      onDismiss:()=>{if(state.mockExam?.status==='active'){state.mockExam.resumeNoticeDismissed=true;saveMockStorage();}},
+      actions:[
+        {label:'Tiếp tục bài thi',variant:'primary',onClick:()=>resumeMockExam()},
+        {label:'Hủy bài thi',variant:'danger',onClick:()=>discardMockExam()}
+      ]});
     return;
   }
-  if(hasResumablePracticeSession()){
-    toast('Bạn có phiên học chưa hoàn tất. Tiếp tục để trở lại câu hỏi đã lưu hoặc hủy phiên hiện tại mà không xóa tiến độ học.','info',{persistent:true,actions:[
-      {label:'Tiếp tục học',variant:'primary',onClick:()=>resumePracticeSession()},
-      {label:'Hủy phiên học',variant:'danger',onClick:()=>cancelPracticeSession()}
-    ]});
+  if(hasResumablePracticeSession()&&!state.practiceResumeNoticeDismissed){
+    toast('Bạn có phiên học chưa hoàn tất. Tiếp tục để trở lại câu hỏi đã lưu hoặc hủy phiên hiện tại mà không xóa tiến độ học.','info',{persistent:true,
+      onDismiss:()=>{state.practiceResumeNoticeDismissed=true;void savePracticeSession();},
+      actions:[
+        {label:'Tiếp tục học',variant:'primary',onClick:()=>resumePracticeSession()},
+        {label:'Hủy phiên học',variant:'danger',onClick:()=>cancelPracticeSession()}
+      ]});
   }
 }
 function applyLearnerFontScale(value = state.settings.fontScale) {
@@ -2783,7 +2808,9 @@ function renderMockHistory(){
 function startMockExam(modeId){
   const quickHelpRoot=$('#quickHelp');if(quickHelpRoot)quickHelpRoot.hidden=true;
   if(state.mockExam?.status==='active'){
-    toast('Bạn đang có bài thi chưa hoàn tất. Tiếp tục để quay lại bài hiện tại hoặc hủy bài cũ để tạo đề mới.','warning',{persistent:true,actions:[
+    if(state.mockExam.resumeNoticeDismissed){resumeMockExam();return;}
+    toast('Bạn đang có bài thi chưa hoàn tất. Tiếp tục để quay lại bài hiện tại hoặc hủy bài cũ để tạo đề mới.','warning',{persistent:true,
+      onDismiss:()=>{if(state.mockExam?.status==='active'){state.mockExam.resumeNoticeDismissed=true;saveMockStorage();}},actions:[
       {label:'Tiếp tục bài thi',variant:'primary',onClick:()=>resumeMockExam()},
       {label:'Hủy bài cũ và tạo đề mới',variant:'danger',onClick:()=>{markMockAttemptAbandoned();startMockExam(modeId);}}
     ]});
@@ -2804,7 +2831,7 @@ function markMockAttemptAbandoned(){
   const record=state.mockHistory.find(item=>item.attemptId===exam.id);if(record){record.status='abandoned';record.abandonedAt=Date.now();}
   state.mockExam=null;saveMockStorage();
 }
-function resumeMockExam(){if(!state.mockExam)return;if(getMockSectionForTime(state.mockExam,Date.now())==='expired'){finishMockExam(true);return;}renderMockExam();}
+function resumeMockExam(){if(!state.mockExam)return;state.mockExam.resumeNoticeDismissed=false;saveMockStorage();if(getMockSectionForTime(state.mockExam,Date.now())==='expired'){finishMockExam(true);return;}renderMockExam();}
 function discardMockExam(){
   if(!state.mockExam)return;
   markMockAttemptAbandoned();renderMockHome();
@@ -2938,7 +2965,20 @@ function setMockAnswer(questionId,choiceIndex){
   document.getElementById(`mock-question-${questionId}`)?.scrollIntoView({block:'nearest',behavior:'smooth'});
 }
 function toggleMockFlag(questionId){const exam=state.mockExam;if(!exam||exam.status!=='active')return;const flags=new Set(exam.flags||[]);flags.has(questionId)?flags.delete(questionId):flags.add(questionId);exam.flags=[...flags];saveMockStorage();renderMockExam();}
-function submitMockExam(){if(!state.mockExam||state.mockExam.status!=='active')return;const livePhase=getMockSectionForTime(state.mockExam,Date.now());if(livePhase==='expired'){finishMockExam(true);return;}if(livePhase!==state.mockExam.currentSection){updateMockTimer();return;}const score=scoreMockExam(state.mockExam);const left=score.total.questions-score.total.answered;finishMockExam(false);toast(left?`Đã nộp bài (${score.total.answered}/${score.total.questions} câu đã trả lời, ${left} câu bỏ trống). Hãy xác nhận để xem kết quả.`:`Đã nộp đủ ${score.total.questions} câu. Hãy xác nhận để xem kết quả.`);}
+function submitMockExam(){
+  const exam=state.mockExam;if(!exam||exam.status!=='active')return;
+  const livePhase=getMockSectionForTime(exam,Date.now());
+  if(livePhase==='expired'){finishMockExam(true);return;}
+  if(livePhase!==exam.currentSection){updateMockTimer();return;}
+  const score=scoreMockExam(exam),left=score.total.questions-score.total.answered;
+  const message=left
+    ?`Bạn đã trả lời ${score.total.answered}/${score.total.questions} câu. ${left} câu đang bỏ trống và sẽ tính là chưa đúng. Nộp bài và xem kết quả?`
+    :`Bạn đã trả lời đủ ${score.total.questions} câu. Nộp bài và xem kết quả?`;
+  toast(message,'warning',{persistent:true,actions:[
+    {label:'Nộp bài',variant:'primary',onClick:()=>finishMockExam(false)},
+    {label:'Tiếp tục làm bài',variant:'secondary',onClick:()=>{}}
+  ]});
+}
 function finishMockExam(timedOut=false){
   const exam=state.mockExam;if(!exam||exam.status!=='active')return;
   stopSpeech();if(state.mockTickTimer){clearInterval(state.mockTickTimer);state.mockTickTimer=null;}
@@ -3293,7 +3333,7 @@ function bindResponsiveHeaderLayout(){
   }
   window.addEventListener('resize',apply,{passive:true});
 }
-const SCROLL_REVEAL_SELECTOR='.page > .panel,.page > .toeic-progress-panel,.page .level-meter-panel,.page .metric-card,.page .topic-disc,.page .toeic-part-card';
+const SCROLL_REVEAL_SELECTOR='.page > .panel:not(.data-panel),.page > .toeic-progress-panel,.page .level-meter-panel,.page .metric-card,.page .topic-disc,.page .toeic-part-card';
 function observeScrollReveal(root){
   if(!root||!scrollRevealObserver)return;
   const nodes=[];
@@ -3336,7 +3376,7 @@ function initializeScrollReveal(){
         animateLearningLevelMeter();
       }
     });
-  },{threshold:0.08,rootMargin:'0px 0px -36px 0px'});
+  },{root:pageContent,threshold:0.08,rootMargin:'0px 0px -36px 0px'});
   const activePage=pageContent.querySelector('.page.active');
   if(activePage)observeScrollReveal(activePage);
   if(typeof MutationObserver!=='undefined'){

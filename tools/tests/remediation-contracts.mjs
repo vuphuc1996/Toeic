@@ -91,6 +91,7 @@ assert.throws(() => assertValidSentenceCompletionBank([{ ...validQuestion, id: '
 const app = read('assets/js/app.js');
 const html = read('index.html');
 const sw = read('sw.js');
+const friendlyCss = read('assets/css/friendly-study.css');
 assert.match(app, /assertValidSentenceCompletionBank\(data\.questions, state\.baseWords\)/);
 assert.match(app, /payload\.words\.map\(raw=>normalizeRecord\(raw,\{requireCefr:true\}\)\)/);
 assert.match(app, /senses:normalized\.senses\.map\(\(\{cefr_level,\.\.\.sense\}\)=>sense\)/);
@@ -101,4 +102,18 @@ assert.match(html, /<option value="C1">C1 · Cao cấp<\/option>/);
 assert.match(sw, /vocabulary-cefr\.js\?__release=2\.96\.6/);
 assert.match(sw, /flashcard-session-plan\.js\?__release=2\.96\.6/);
 
+
+assert.match(app,/practiceSessionId/,'Practice saves a stable session identity');
+assert.match(app,/resumeNoticeDismissed/,'Dismissed Resume notices persist per Practice/Mock session');
+assert.match(app,/root:pageContent/,'Scroll reveal observes the nested page scroller');
+assert.match(app,/function submitMockExam\(\)[\s\S]*?Nộp bài và xem kết quả\?[\s\S]*?label:'Nộp bài'[\s\S]*?finishMockExam\(false\)/,'Mock submit waits for Toast acceptance');
+assert.match(app,/function showResumableActivityToast\(\)[\s\S]*?onDismiss/,'Resume Toast remembers dismissal');
+assert.match(html,/theme-color" content="#FFFFFF"/,'browser chrome matches the white header');
+assert.match(html,/apple-mobile-web-app-status-bar-style" content="default"/);
+assert.match(html,/robot-head-svg" data-emotion="happy"/,'static Robot Buddy has a visible default emotion');
+assert.doesNotMatch(html,/Bạn đồng hành TOEIC · Offline/,'obsolete Offline label is removed');
+assert.match(friendlyCss,/safe-area-inset-top/,'header fills the mobile safe area');
+assert.match(friendlyCss,/grid-template-columns:minmax\(0,1fr\) auto/,'mobile header removes the hidden install column');
+assert.match(friendlyCss,/pointer-events:none/,'Toast region does not intercept clicks outside Toast cards');
+assert.match(sw,/friendly-study-v81/,'Service Worker UI cache revision is bumped without changing data version');
 console.log('PASS: full A–Z CEFR, Part 5 fail-closed validation, legacy CEFR preservation and fixed-10 preview planning contracts.');
