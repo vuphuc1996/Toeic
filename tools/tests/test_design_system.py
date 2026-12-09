@@ -205,5 +205,27 @@ class DesignSystemTests(unittest.TestCase):
                       "--panel-gap", "--panel-radius", "--control-height"):
             self.assertIn(token, profile["cssVariables"], token)
 
+    def test_remaining_legacy_color_names_are_profile_aliases_not_unowned_variables(self):
+        profile = json.loads((ROOT / "design" / "design-profile.json").read_text(encoding="utf-8"))
+        expected = {
+            "--border": "var(--ds-color-border)",
+            "--surface-soft": "var(--ds-color-surface-subtle)",
+            "--primary": "var(--ds-color-brand)",
+            "--ink-soft": "var(--ds-color-muted)",
+            "--line-soft": "var(--ds-color-border)",
+            "--surface-muted": "var(--ds-color-surface-subtle)",
+            "--text-secondary": "var(--ds-color-muted)",
+            "--text": "var(--ds-color-ink)",
+            "--accent": "var(--ds-color-brand)",
+            "--success": "var(--ds-color-success)",
+            "--border-color": "var(--ds-color-border)",
+            "--panel-bg": "var(--ds-color-surface)",
+            "--text-primary": "var(--ds-color-ink)",
+        }
+        for token, value in expected.items():
+            self.assertEqual(profile["cssVariables"].get(token), value, token)
+        for token in expected:
+            self.assertIn("var(" + token + ",", APP_CSS + CSS + FRIENDLY_CSS)
+
 if __name__ == "__main__":
     unittest.main()

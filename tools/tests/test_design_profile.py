@@ -154,6 +154,19 @@ class DesignProfileTests(unittest.TestCase):
             "--ds-radius-panel-compact": "clamp(11px, 1.1vw, 16px)",
             "--panel-radius": "var(--ds-radius-panel-compact)",
             "--control-height": "var(--ds-touch-target)",
+            "--border": "var(--ds-color-border)",
+            "--surface-soft": "var(--ds-color-surface-subtle)",
+            "--primary": "var(--ds-color-brand)",
+            "--ink-soft": "var(--ds-color-muted)",
+            "--line-soft": "var(--ds-color-border)",
+            "--surface-muted": "var(--ds-color-surface-subtle)",
+            "--text-secondary": "var(--ds-color-muted)",
+            "--text": "var(--ds-color-ink)",
+            "--accent": "var(--ds-color-brand)",
+            "--success": "var(--ds-color-success)",
+            "--border-color": "var(--ds-color-border)",
+            "--panel-bg": "var(--ds-color-surface)",
+            "--text-primary": "var(--ds-color-ink)",
             "--ds-z-modal": "4",
             "--ds-z-footer": "5",
             "--ds-z-mock-header": "8",
@@ -172,7 +185,7 @@ class DesignProfileTests(unittest.TestCase):
         }
         for token, value in expected.items():
             self.assertEqual(variables.get(token), value, token)
-        self.assertEqual(self.profile["profileRevision"], "3.4.0")
+        self.assertEqual(self.profile["profileRevision"], "3.5.0")
 
 if __name__ == "__main__":
     unittest.main()

@@ -172,7 +172,20 @@
     "--panel-gap": "clamp(var(--ds-space-3), 1.35vw, var(--ds-space-5))",
     "--ds-radius-panel-compact": "clamp(11px, 1.1vw, 16px)",
     "--panel-radius": "var(--ds-radius-panel-compact)",
-    "--control-height": "var(--ds-touch-target)"
+    "--control-height": "var(--ds-touch-target)",
+    "--border": "var(--ds-color-border)",
+    "--surface-soft": "var(--ds-color-surface-subtle)",
+    "--primary": "var(--ds-color-brand)",
+    "--ink-soft": "var(--ds-color-muted)",
+    "--line-soft": "var(--ds-color-border)",
+    "--surface-muted": "var(--ds-color-surface-subtle)",
+    "--text-secondary": "var(--ds-color-muted)",
+    "--text": "var(--ds-color-ink)",
+    "--accent": "var(--ds-color-brand)",
+    "--success": "var(--ds-color-success)",
+    "--border-color": "var(--ds-color-border)",
+    "--panel-bg": "var(--ds-color-surface)",
+    "--text-primary": "var(--ds-color-ink)"
   },
   "breakpoints": {
     "phoneMaxPx": 640,
@@ -212,5 +225,5 @@
     "metadataBadge": "--ds-font-meta",
     "compactRowAction": "--ds-font-action-compact"
   },
-  "profileRevision": "3.4.0"
+  "profileRevision": "3.5.0"
 }
