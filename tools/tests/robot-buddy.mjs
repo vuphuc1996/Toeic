@@ -120,7 +120,8 @@ assert.ok(app.includes('robotNudgeTimer=setTimeout(()=>{') && app.includes('},RO
 assert.ok(index.includes('id="robotIdleNudge"') && index.includes('id="robotChatForm"') && index.includes('id="robotMuteToggle"'));
 assert.ok(index.includes('id="robotChatLog"') && index.includes('id="robotQuickPrompts"'));
 assert.ok(index.includes('id="robotInsightsToggle"') && index.includes('id="settingsRobotInsightsToggle"'));
-assert.match(index, /id="robotCompanionStatus">Bạn đồng hành TOEIC · Offline</);
+assert.match(index, /id="robotCompanionStatus">[^<]+</, 'Robot Buddy keeps a non-empty learner-facing status line.');
+assert.doesNotMatch(index, /id="robotCompanionStatus">[^<]*Offline/, 'Robot status does not expose the retired Offline label.');
 assert.doesNotMatch(index, /class="robot-privacy-note"/);
 assert.ok(index.includes('class="robot-header-main"') && index.includes('class="robot-header-controls"'), 'Robot header must keep the title/close row separate from the two preference controls.');
 assert.ok(index.includes('id="robotGearButton"') && index.includes('id="robotSettingsPopover"'), 'Robot settings must remain reachable through the compact gear popover.');
