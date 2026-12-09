@@ -1468,8 +1468,8 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 @media(max-width:640px){#page-dictionary .topic-disc{min-height:78px;grid-template-columns:28px minmax(0,1fr);gap:6px;padding:7px}#page-dictionary .topic-disc-icon{width:28px;height:28px}
 #page-dictionary .topic-disc-copy > small{font-size:var(--ds-font-caption)}}
 @media(max-width:380px){#page-dictionary .topic-disc{grid-template-columns:30px minmax(0,1fr) 20px;min-height:76px;padding:9px}#page-dictionary .topic-disc-indicator{display:grid;width:20px;height:20px}}
-/* Keep the 9 × 3 dictionary grid, but raise the old sub-10px labels. */
-@media(min-width:1121px){.dictionary-alphabet-grid .letter-tile{min-height:33px;height:33px;gap:2px}.dictionary-alphabet-grid .letter-mark{font-size:11px;line-height:1.05}.dictionary-alphabet-grid .letter-count{font-size:10px;line-height:1.05;white-space:nowrap;letter-spacing:-.035em}.dictionary-alphabet-grid .letter-tile-all .letter-mark{font-size:9.5px}.dictionary-alphabet-grid .letter-tile-all .letter-count{font-size:10px}}
+/* Desktop A–Z uses seven columns so five-digit counts fit without shrinking readable type. */
+@media(min-width:1121px){.dictionary-alphabet-grid{grid-template-columns:repeat(7,minmax(0,1fr))}.dictionary-alphabet-grid .letter-tile{min-height:33px;height:33px;gap:2px}.dictionary-alphabet-grid .letter-mark{font-size:11px;line-height:1.05}.dictionary-alphabet-grid .letter-count{font-size:10px;line-height:1.05;white-space:nowrap;letter-spacing:-.035em}.dictionary-alphabet-grid .letter-tile-all .letter-mark{font-size:9.5px}.dictionary-alphabet-grid .letter-tile-all .letter-count{font-size:10px}}
 .dictionary-filter-rail{touch-action:pan-x pan-y}
 .dictionary-filter-chip>span{font-size:var(--ds-font-caption)}
 .dictionary-filter-chip small{font-size:calc(var(--ds-font-caption) - 1px);line-height:1.2}
