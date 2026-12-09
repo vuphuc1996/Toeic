@@ -1047,9 +1047,8 @@ input,select,textarea{min-width:0}
 @media(max-width:1100px){.page{padding-block:clamp(18px,2.4vw,28px)}.topbar{padding-inline:clamp(12px,2.2vw,24px)}.filter-row{grid-template-columns:repeat(2,minmax(0,1fr))}.filter-row>*{min-width:0}}
 /* 7–10 inch tablets and compact laptop windows: use compact navigation before content gets cramped. */
 @media(max-width:820px){
- .sidebar{display:none}
- .mobile-bottom-nav{display:grid}
- .topbar{height:clamp(54px,7vw,62px);padding-inline:clamp(10px,2vw,18px)}
+  /* Navigation visibility is owned by responsive rules in design-system.css and friendly-study.css. */
+.topbar{height:clamp(54px,7vw,62px);padding-inline:clamp(10px,2vw,18px)}
  .page{padding:clamp(14px,2.5vw,22px) clamp(12px,2.4vw,20px) 24px}
  .app-footer{position:static;display:flex;padding:12px 16px 16px}
  .dashboard-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
@@ -1626,7 +1625,7 @@ body.google-search-open{overflow:hidden}
 .robot-gear-button:hover,.robot-gear-button[aria-expanded="true"]{background:var(--ds-color-surface-tint);border-color:var(--ds-color-border-strong);color:var(--ds-color-brand)}
 .robot-gear-button .ui-icon{width:16px;height:16px}
 .robot-settings-popover[hidden],.robot-prompts-drawer[hidden]{display:none}
-.robot-settings-popover{position:absolute;z-index:8;top:calc(100% + 5px);right:48px;width:min(248px,calc(100vw - 52px));padding:10px;border:1px solid var(--ds-color-border);border-radius:var(--ds-radius-control);background:var(--ds-color-surface);box-shadow:var(--ds-shadow-floating)}
+.robot-settings-popover{position:absolute;z-index:8;top:calc(100% + 5px);right:48px;width:min(248px,calc(100vw - 52px));padding:10px;border:1px solid var(--ds-color-border);border-radius:var(--ds-radius-control);background:var(--ds-color-surface);box-shadow:var(--ds-shadow-float)}
 .robot-settings-popover .robot-header-controls{display:grid;grid-template-columns:1fr;gap:7px;margin:0}
 .robot-settings-popover .robot-mute-toggle{justify-content:flex-start;min-height:38px;padding:8px 10px;font-size:var(--ds-font-label,12px);white-space:normal;text-align:left}
 .robot-quick-prompts{max-height:84px;min-height:0;gap:6px;align-items:flex-start}
