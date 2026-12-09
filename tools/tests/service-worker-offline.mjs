@@ -1,8 +1,17 @@
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const baseUrl = process.env.TOEIC_BASE_URL || 'http://127.0.0.1:4173';
-const cacheName = 'toeic-vocab-github-only-v2.96.6-friendly-study-v78';
+const repositoryRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const serviceWorkerSource = await readFile(path.join(repositoryRoot, 'sw.js'), 'utf8');
+const versionMatch = serviceWorkerSource.match(/^const VERSION = '([^']+)';$/m);
+const cacheRevisionMatch = serviceWorkerSource.match(/^const UI_CACHE_REVISION = '([^']+)';$/m);
+assert.ok(versionMatch, 'Service Worker declares one application version');
+assert.ok(cacheRevisionMatch, 'Service Worker declares one UI cache revision');
+const cacheName = `toeic-vocab-github-only-v${versionMatch[1]}-${cacheRevisionMatch[1]}`;
 const requiredCacheEntries = [
   './index.html',
   './assets/js/app.js?__release=2.96.6',
