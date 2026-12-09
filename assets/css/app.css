@@ -1273,7 +1273,7 @@ input,select,textarea{min-width:0}
 /* v2.80.0 · shared, collapsible quick help */
 .mock-mode-icon .ui-icon{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.mock-hero-meta>span{display:inline-flex;align-items:center;gap:6px}.mock-hero-meta .ui-icon{width:13px;height:13px}
 .mock-mode-quick .mock-mode-icon{background:#fff4e8;color:#bb741c}.mock-mode-half .mock-mode-icon{background:#eef3ff;color:#526eb8}.mock-mode-full .mock-mode-icon{background:#f7f1df;color:#a27a28}
-.quick-help{position:fixed;right:22px;bottom:22px;z-index:35;font-family:var(--font)}
+.quick-help{position:fixed;right:22px;bottom:22px;z-index:var(--ds-z-robot-buddy);font-family:var(--font)}
 .quick-help[hidden],.quick-help-panel[hidden]{display:none!important}
 .quick-help-launcher{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;min-width:50px;height:50px;padding:0 15px;border:1px solid #ffffff70;border-radius:999px;background:linear-gradient(135deg,#174b7d,#2877a5);color:#fff;box-shadow:0 9px 28px #12365b42;font-weight:800;font-size:12px;transition:transform .2s,box-shadow .2s,background .2s;animation:robot-launcher-float 3.8s ease-in-out infinite}
 .quick-help-launcher:hover{transform:translateY(-3px);box-shadow:0 13px 34px #12365b52}.quick-help-launcher .ui-icon{width:22px;height:22px}.quick-help-launcher.is-open{background:#315f8b;animation:none}.quick-help-launcher.has-update .robot-update-dot{opacity:1;transform:scale(1)}.robot-update-dot{position:absolute;right:2px;top:2px;width:10px;height:10px;border:2px solid #fff;border-radius:50%;background:#ffb33d;opacity:0;transform:scale(.4);transition:opacity .18s,transform .18s}
