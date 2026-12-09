@@ -350,7 +350,7 @@ try {
   for(const width of [320,360,390,430,641,744,768,820,834,1024]){
     await page.setViewportSize({width,height:900});
     await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
-    const compactCount=page.locator('#dictionaryAlphabetRail .dictionary-letter-chip[data-letter="A"] small').first();
+    const compactCount=page.locator('#alphabetFilter .letter-tile[data-letter="A"] .letter-count').first();
     const originalCount=await compactCount.textContent();
     await compactCount.evaluate(el=>{el.textContent='10.000';});
     const measurement=await compactCount.evaluate(el=>{
