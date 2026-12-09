@@ -14,6 +14,24 @@ page.on('pageerror',error=>pageErrors.push(error.message));
 
 try{
   await page.goto(baseUrl,{waitUntil:'domcontentloaded'});
+  await page.waitForFunction(()=>document.querySelector('#mobileGroupMenu')&&document.querySelector('[data-menu-toggle="learning"]'));
+  const learningMenuTrigger=page.locator('.mobile-bottom-nav [data-menu-toggle="learning"]');
+  await learningMenuTrigger.click();
+  await page.waitForFunction(()=>document.querySelector('#mobileGroupMenu')?.hidden===false);
+  assert.equal(await learningMenuTrigger.getAttribute('aria-expanded'),'true','Learning sheet trigger exposes its expanded state');
+  assert.equal(await page.evaluate(()=>document.querySelector('#mobileGroupMenu')?.contains(document.activeElement)),true,'Opening Learning sheet moves focus into the dialog');
+  await page.keyboard.press('Escape');
+  await page.waitForFunction(()=>document.querySelector('#mobileGroupMenu')?.hidden===true);
+  assert.equal(await learningMenuTrigger.getAttribute('aria-expanded'),'false','Escape restores collapsed state');
+  assert.equal(await page.evaluate(()=>document.activeElement===document.querySelector('.mobile-bottom-nav [data-menu-toggle="learning"]')),true,'Escape restores focus to the Learning trigger');
+  const configMenuTrigger=page.locator('.mobile-bottom-nav [data-menu-toggle="config"]');
+  await configMenuTrigger.click();
+  await page.waitForFunction(()=>document.querySelector('#mobileGroupMenu')?.hidden===false);
+  assert.equal(await configMenuTrigger.getAttribute('aria-expanded'),'true','Config sheet trigger exposes its expanded state');
+  await page.locator('#mobileGroupMenu [data-group-close]').first().click();
+  await page.waitForFunction(()=>document.querySelector('#mobileGroupMenu')?.hidden===true);
+  assert.equal(await configMenuTrigger.getAttribute('aria-expanded'),'false','Scrim close restores collapsed state');
+  assert.equal(await page.evaluate(()=>document.activeElement===document.querySelector('.mobile-bottom-nav [data-menu-toggle="config"]')),true,'Scrim close restores focus to Config trigger');
   await page.waitForFunction(
     ()=>document.querySelector('#homeReviewed')?.textContent.trim()&&document.querySelector('#totalDataFooter')?.textContent.trim()&&document.querySelector('#dictionarySearch'),
     {timeout:60000}

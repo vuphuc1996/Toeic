@@ -2606,10 +2606,47 @@ function bindPracticeEvents() {
   $('#analyzeAnswerAIButton').addEventListener('click',()=>showAIPromptModal(buildPracticeAIPrompt()));
 }
 
-function openMobileGroupMenu(group){
-  const menu=$('#mobileGroupMenu'),title=$('#mobileGroupTitle'),options=$('#mobileGroupOptions');if(!menu||!title||!options)return;
+let mobileGroupMenuOpener=null;
+
+function closeMobileGroupMenu(restoreFocus=false){
+  const menu=$('#mobileGroupMenu');
+  if(menu)menu.hidden=true;
+  const opener=mobileGroupMenuOpener;
+  if(opener)opener.setAttribute('aria-expanded','false');
+  mobileGroupMenuOpener=null;
+  if(restoreFocus&&opener?.isConnected)opener.focus({preventScroll:true});
+}
+
+function openMobileGroupMenu(group,opener=null){
+  const menu=$('#mobileGroupMenu'),title=$('#mobileGroupTitle'),options=$('#mobileGroupOptions');
+  if(!menu||!title||!options)return;
   const groups={learning:{title:'Học tập',items:[['foundation','Lộ trình học','Chọn cấp độ bắt đầu phù hợp'],['mock','Thi thử TOEIC','15 phút, 60 phút hoặc Full Test 200 câu'],['flashcards','Flashcard từ vựng','Học theo lượt 10 từ và kiểm tra nhanh'],['grammar','Ngữ pháp','Cấu trúc câu và điểm ngữ pháp'],['reading','Đọc hiểu','Email, thông báo và bài đọc'],['listening','Nghe','Hội thoại và bài nói TOEIC']]},config:{title:'Cấu hình',items:[['settings','Cấu hình','Nhắc học và tùy chỉnh'],['data','Quản lý dữ liệu','Từ vựng cá nhân và sao lưu']]}};
-  const data=groups[group];if(!data)return;title.textContent=data.title;options.innerHTML=data.items.map(([page,label,desc])=>`<button type="button" class="mobile-group-option" data-group-page="${page}"><strong>${label}</strong><small>${desc}</small><span>→</span></button>`).join('');menu.hidden=false;
+  const data=groups[group];
+  if(!data)return;
+  if(mobileGroupMenuOpener&&mobileGroupMenuOpener!==opener)mobileGroupMenuOpener.setAttribute('aria-expanded','false');
+  mobileGroupMenuOpener=opener||document.querySelector(`[data-menu-toggle="${group}"]`);
+  $('[data-menu-toggle]').forEach(button=>button.setAttribute('aria-expanded',String(button===mobileGroupMenuOpener)));
+  title.textContent=data.title;
+  options.innerHTML=data.items.map(([page,label,desc])=>`<button type="button" class="mobile-group-option" data-group-page="${page}"><strong>${label}</strong><small>${desc}</small><span aria-hidden="true">→</span></button>`).join('');
+  menu.hidden=false;
+  options.querySelector('[data-group-page]')?.focus({preventScroll:true});
+}
+
+function handleMobileGroupMenuKeydown(event){
+  const menu=$('#mobileGroupMenu');
+  if(!menu||menu.hidden)return;
+  if(event.key==='Escape'){
+    event.preventDefault();
+    closeMobileGroupMenu(true);
+    return;
+  }
+  if(event.key!=='Tab')return;
+  const focusable=[...menu.querySelectorAll('button:not([disabled]):not([tabindex="-1"]),a[href],input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])')]
+    .filter(element=>element.getClientRects().length);
+  if(!focusable.length){event.preventDefault();menu.querySelector('.mobile-group-sheet')?.focus();return;}
+  const first=focusable[0],last=focusable[focusable.length-1];
+  if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus();}
+  else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}
 }
 
 
@@ -3312,8 +3349,13 @@ function bindEvents(){
     }
   },true);
   $$('[data-page]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.page)));
-  $$('[data-menu-toggle]').forEach(b=>b.addEventListener('click',()=>openMobileGroupMenu(b.dataset.menuToggle)));
-  $('#mobileGroupMenu')?.addEventListener('click',e=>{if(e.target.closest('[data-group-close]'))$('#mobileGroupMenu').hidden=true;const item=e.target.closest('[data-group-page]');if(item){$('#mobileGroupMenu').hidden=true;navigate(item.dataset.groupPage);}});
+  $('[data-menu-toggle]').forEach(b=>b.addEventListener('click',()=>openMobileGroupMenu(b.dataset.menuToggle,b)));
+  $('#mobileGroupMenu')?.addEventListener('click',e=>{
+    if(e.target.closest('[data-group-close]')){closeMobileGroupMenu(true);return;}
+    const item=e.target.closest('[data-group-page]');
+    if(item){const page=item.dataset.groupPage;closeMobileGroupMenu(false);navigate(page);}
+  });
+  $('#mobileGroupMenu')?.addEventListener('keydown',handleMobileGroupMenuKeydown);
   $$('[data-go]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.go)));
   document.addEventListener('click',e=>{
     const scrollBtn=e.target.closest('[data-scroll-target]');

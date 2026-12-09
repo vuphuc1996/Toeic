@@ -172,3 +172,16 @@ assert.ok(friendly.includes('#page-dictionary .dictionary-result-scroll .word-ta
 assert.doesNotMatch(html, /GitHub Pages product|Phase 5|GitHub-only/, 'Learner-facing interface hides internal build/hosting labels');
 
 assert.ok(friendly.includes('.flash-quiz-review-row.is-correct') && friendly.includes('.flash-quiz-review-row.is-wrong'), 'Flashcard answer review rows have clear correct/incorrect backgrounds');
+
+
+const mobileMenuTriggers = [...html.matchAll(/<button[^>]*data-menu-toggle="(learning|config)"[^>]*>/g)].map(match=>match[0]);
+assert.equal(mobileMenuTriggers.length,2,'Mobile Learning and Config sheets both expose dedicated triggers');
+for(const trigger of mobileMenuTriggers){
+  assert.match(trigger,/aria-haspopup="dialog"/,'Mobile sheet trigger declares its popup type');
+  assert.match(trigger,/aria-expanded="false"/,'Mobile sheet trigger declares its initial collapsed state');
+  assert.match(trigger,/aria-controls="mobileGroupMenu"/,'Mobile sheet trigger references its controlled dialog');
+}
+assert.match(html,/<section class="mobile-group-sheet" role="dialog" aria-modal="true" aria-labelledby="mobileGroupTitle"/,'Mobile sheet dialog has a programmatic label');
+assert.match(app,/function closeMobileGroupMenu\\(restoreFocus=false\\)/,'Mobile sheet has one stateful close helper');
+assert.match(app,/function handleMobileGroupMenuKeydown\\(event\\)/,'Mobile sheet traps keyboard focus and supports Escape');
+assert.match(app,/setAttribute\\('aria-expanded',String\\(button===mobileGroupMenuOpener\\)\\)/,'Mobile sheet synchronizes expanded state with its active trigger');
