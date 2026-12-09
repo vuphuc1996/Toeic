@@ -1,4 +1,5 @@
 """Cross-device design-system regression tests."""
+import json
 import re
 import unittest
 from pathlib import Path
@@ -11,9 +12,10 @@ FRIENDLY_CSS = (ROOT / "assets/css/friendly-study.css").read_text(encoding="utf-
 SW = (ROOT / "sw.js").read_text(encoding="utf-8")
 
 class DesignSystemTests(unittest.TestCase):
-    def test_desktop_sidebar_footer_stays_visible_and_navigation_scrolls(self):
-        self.assertRegex(APP_CSS, r"@media \(min-width: 851px\)[\s\S]*?\.side-nav \{[\s\S]*?overflow-y: auto;[\s\S]*?\.sidebar-bottom \{[\s\S]*?flex: 0 0 auto;")
-        self.assertRegex(APP_CSS, r"\.sidebar-bottom \{[\s\S]*?margin-top: auto;")
+    def test_tablet_landscape_sidebar_navigation_scrolls_and_footer_stays_visible(self):
+        combined = CSS + APP_CSS + FRIENDLY_CSS
+        self.assertRegex(combined, r"@media \(min-width: 641px\) and \(max-width: 850px\)[\s\S]*?\.side-nav \{[\s\S]*?overflow-y: auto;[\s\S]*?\.sidebar-bottom \{[\s\S]*?flex: 0 0 auto;")
+        self.assertRegex(combined, r"\.sidebar-bottom\s*\{[^}]*margin-top: auto;")
 
     def test_short_laptop_viewports_use_compact_sidebar_without_hiding_status(self):
         compact = re.search(r"@media \(min-width: 851px\) and \(max-height: 820px\) \{([\s\S]*?)\n\}", APP_CSS)
@@ -183,7 +185,7 @@ class DesignSystemTests(unittest.TestCase):
         self.assertNotIn("font-weight", current.group(1))
 
     def test_overlay_stack_uses_profile_owned_semantic_z_index_tokens(self):
-        combined = APP_CSS + DESIGN_CSS + FRIENDLY_CSS
+        combined = APP_CSS + CSS + FRIENDLY_CSS
         for token in (
             "--ds-z-modal", "--ds-z-header", "--ds-z-sidebar", "--ds-z-mobile-navigation",
             "--ds-z-robot-buddy", "--ds-z-learning-focus", "--ds-z-mobile-sheet",
