@@ -3340,3 +3340,10 @@ body[data-theme="friendly-study"] .toast-content { pointer-events:none; }
 body[data-theme="friendly-study"] .toast-actions,
 body[data-theme="friendly-study"] .toast-action-button,
 body[data-theme="friendly-study"] .toast-close { pointer-events:auto; }
+
+/* Override the older interactive Toast card rule: message surfaces allow click-through. */
+body[data-theme="friendly-study"] .toast-region .toast { pointer-events:none!important; }
+body[data-theme="friendly-study"] .toast-region .toast-content { pointer-events:none!important; }
+body[data-theme="friendly-study"] .toast-region .toast-actions,
+body[data-theme="friendly-study"] .toast-region .toast-action-button,
+body[data-theme="friendly-study"] .toast-region .toast-close { pointer-events:auto!important; }
