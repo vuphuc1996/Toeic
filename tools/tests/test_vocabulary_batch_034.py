@@ -207,7 +207,7 @@ class VocabularyBatch034Tests(unittest.TestCase):
                 self.assertEqual([row["id"] for row in current_batch_slice], batch_ids)
                 self.assertEqual(len({row["id"] for row in current_batch_slice}), len(batch_ids))
 
-    def test_current_canonical_baseline_matches_all_vocabulary_ids(self):    def test_current_canonical_baseline_matches_all_vocabulary_ids(self):
+    def test_current_canonical_baseline_matches_all_vocabulary_ids(self):
         canonical_ids = sorted(self.canonical)
         self.assertEqual(len(canonical_ids), self.manifest["totalWords"])
         self.assertEqual(self.baseline["schemaVersion"], 1)
