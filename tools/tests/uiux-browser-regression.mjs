@@ -1377,6 +1377,68 @@ try {
   });
   assert.equal(scoreDialLayout.overflow,false,'320px Mock score card renders without horizontal overflow');
 
+  // Phone-classified devices keep the bottom navigation in both orientations,
+  // including landscape widths that exceed the generic 640px phone breakpoint.
+  await page.evaluate(()=>{document.body.dataset.deviceType='phone';});
+  await page.setViewportSize({width:390,height:844});
+  await page.waitForFunction(()=>document.querySelector('.topbar')?.getBoundingClientRect().height>0);
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+  const phonePortrait=await page.evaluate(()=>{
+    const header=document.querySelector('.topbar'),bottom=document.querySelector('.mobile-bottom-nav');
+    const toast=document.querySelector('.toast-region');
+    return {headerVisible:header.getBoundingClientRect().height>0&&getComputedStyle(header).visibility!=='hidden',
+      bottomDisplay:getComputedStyle(bottom).display,sidebarDisplay:getComputedStyle(document.querySelector('.sidebar')).display,
+      searchWidth:document.querySelector('#globalSearch').getBoundingClientRect().width,
+      toastTop:getComputedStyle(toast).top,toastLeft:getComputedStyle(toast).left,toastRight:getComputedStyle(toast).right};
+  });
+  assert.equal(phonePortrait.headerVisible,true,'phone portrait keeps the search header visible');
+  assert.equal(phonePortrait.bottomDisplay,'grid','phone portrait keeps the bottom navigation visible');
+  assert.equal(phonePortrait.sidebarDisplay,'none','phone portrait hides the desktop side rail');
+  assert.ok(phonePortrait.searchWidth>=90,'phone portrait search remains usable');
+
+  await page.setViewportSize({width:844,height:390});
+  await page.waitForFunction(()=>window.matchMedia('(orientation:landscape)').matches);
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+  const phoneLandscape=await page.evaluate(()=>{
+    const header=document.querySelector('.topbar'),bottom=document.querySelector('.mobile-bottom-nav');
+    const toast=document.querySelector('.toast-region');
+    return {headerVisible:header.getBoundingClientRect().height>0&&getComputedStyle(header).visibility!=='hidden',
+      bottomDisplay:getComputedStyle(bottom).display,sidebarDisplay:getComputedStyle(document.querySelector('.sidebar')).display,
+      mainMargin:getComputedStyle(document.querySelector('.main-area')).marginLeft,
+      toastTop:getComputedStyle(toast).top,toastLeft:getComputedStyle(toast).left,toastRight:getComputedStyle(toast).right};
+  });
+  assert.equal(phoneLandscape.headerVisible,true,'phone landscape keeps the search header visible');
+  assert.equal(phoneLandscape.bottomDisplay,'grid','phone landscape keeps bottom navigation after rotation');
+  assert.equal(phoneLandscape.sidebarDisplay,'none','phone landscape must not be mistaken for tablet side-rail navigation');
+  assert.equal(phoneLandscape.mainMargin,'0px','phone landscape content uses the full width');
+
+  await page.setViewportSize({width:390,height:844});
+  await page.waitForFunction(()=>window.matchMedia('(orientation:portrait)').matches);
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+  const phoneReturnedPortrait=await page.evaluate(()=>({
+    headerHeight:document.querySelector('.topbar').getBoundingClientRect().height,
+    bottomDisplay:getComputedStyle(document.querySelector('.mobile-bottom-nav')).display,
+    sidebarDisplay:getComputedStyle(document.querySelector('.sidebar')).display,
+    mainMargin:getComputedStyle(document.querySelector('.main-area')).marginLeft
+  }));
+  assert.ok(phoneReturnedPortrait.headerHeight>0,'returning phone to portrait restores the header without another tap');
+  assert.equal(phoneReturnedPortrait.bottomDisplay,'grid','returning phone to portrait preserves the bottom navigation');
+  assert.equal(phoneReturnedPortrait.sidebarDisplay,'none','returning phone to portrait keeps the side rail hidden');
+
+  const sessionToastProbe=await page.evaluate(()=>{
+    const host=document.querySelector('.toast-region'),toast=document.createElement('div');
+    toast.className='toast has-actions';toast.textContent='Phiên học đang dở';
+    host.replaceChildren(toast);
+    const hostRect=host.getBoundingClientRect(),rect=toast.getBoundingClientRect();
+    const style=getComputedStyle(host);
+    host.replaceChildren();
+    return {hostRight:hostRect.right,viewportWidth:innerWidth,hostLeft:hostRect.left,position:style.position,top:style.top,left:style.left,right:style.right,bottom:style.bottom};
+  });
+  assert.equal(sessionToastProbe.position,'fixed','session Toast uses a fixed viewport layer');
+  assert.ok(sessionToastProbe.hostRight<=sessionToastProbe.viewportWidth+1,'session Toast stays within the right viewport edge');
+  assert.notEqual(sessionToastProbe.left,'268px','session Toast does not reuse the old desktop left offset');
+  assert.equal(sessionToastProbe.bottom,'0px','session Toast container is top-aligned, not bottom-aligned');
+
   // Full 10-viewport responsive + viewport-locked scroll-shell audit.
   const tenViewports=[
     {width:320,height:700},{width:360,height:800},{width:390,height:844},{width:430,height:932},
