@@ -578,6 +578,19 @@ img, svg, video, canvas { max-width: 100%; }
   --ds-radius-panel-compact: clamp(11px, 1.1vw, 16px);
   --panel-radius: var(--ds-radius-panel-compact);
   --control-height: var(--ds-touch-target);
+  --border: var(--ds-color-border);
+  --surface-soft: var(--ds-color-surface-subtle);
+  --primary: var(--ds-color-brand);
+  --ink-soft: var(--ds-color-muted);
+  --line-soft: var(--ds-color-border);
+  --surface-muted: var(--ds-color-surface-subtle);
+  --text-secondary: var(--ds-color-muted);
+  --text: var(--ds-color-ink);
+  --accent: var(--ds-color-brand);
+  --success: var(--ds-color-success);
+  --border-color: var(--ds-color-border);
+  --panel-bg: var(--ds-color-surface);
+  --text-primary: var(--ds-color-ink);
 }
 /* DESIGN_PROFILE_TOKENS:END */
 
