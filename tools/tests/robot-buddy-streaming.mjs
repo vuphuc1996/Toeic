@@ -45,7 +45,8 @@ assert.match(app, /streamRobotMessage\(reply\.text,reply\.actions\|\|\[\],onComp
 assert.doesNotMatch(app.slice(app.indexOf('function streamRobotMessage'), app.indexOf('\nfunction appendRobotChoiceButtons')), /innerHTML\s*=/, 'Streamed content must be rendered with textContent, never injected HTML.');
 assert.match(css, /\.robot-chat-bubble p\.is-streaming::after/);
 assert.match(css, /@keyframes robot-stream-caret/);
-assert.match(index, /id="robotCompanionStatus">Bạn đồng hành TOEIC · Offline</);
+assert.match(index, /id="robotCompanionStatus">[^<]+</, 'Streaming UI keeps a non-empty learner-facing status line.');
+assert.doesNotMatch(index, /id="robotCompanionStatus">[^<]*Offline/, 'Streaming UI does not restore the retired Offline label.');
 
 // The Buddy stays offline and does not turn a visual typing effect into a false AI/API claim.
 assert.equal(library.privacy.usesExternalApi, false);
