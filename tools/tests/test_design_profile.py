@@ -1,5 +1,6 @@
 """Tests the canonical design profile and its generated CSS token block."""
 import json
+import inspect
 import re
 import importlib.util
 import subprocess
@@ -39,6 +40,21 @@ class DesignProfileTests(unittest.TestCase):
     def test_caption_floor_parser_accepts_fixed_and_scaled_semantic_tokens(self):
         self.assertEqual(SYNC_MODULE.caption_floor_px("13px"), 13.0)
         self.assertEqual(SYNC_MODULE.caption_floor_px("calc(13px * var(--ds-scale, 1))"), 13.0)
+
+    def test_sync_profile_scans_all_three_stylesheets_for_legacy_font_floor(self):
+        self.assertEqual(SYNC_MODULE.FRIENDLY_CSS, ROOT / "assets" / "css" / "friendly-study.css")
+        self.assertIn("FRIENDLY_CSS.read_text(encoding=\"utf-8\")", inspect.getsource(SYNC_MODULE.expected_legacy_floor))
+
+    def test_friendly_study_compact_text_uses_semantic_metadata_tokens(self):
+        fixed_small = []
+        for declaration in re.finditer(r"font-size\\s*:\\s*([^;{}]+);", FRIENDLY_CSS.read_text(encoding="utf-8"), re.I):
+            value = declaration.group(1).strip()
+            if "var(--ds-font-" in value or "var(--ds-text" in value:
+                continue
+            numbers = re.findall(r"([0-9.]+)\\s*(px|rem)\\b", value, re.I)
+            if any(float(number) * (16 if unit.lower() == "rem" else 1) < 13 for number, unit in numbers):
+                fixed_small.append(value)
+        self.assertEqual(fixed_small, [], "fixed sub-caption text must use a named profile role")
 
     def test_profile_has_content_first_responsive_widths(self):
         self.assertEqual(self.profile["breakpoints"]["phoneMaxPx"], 640)

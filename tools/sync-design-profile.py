@@ -19,6 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PROFILE = ROOT / "design" / "design-profile.json"
 APP_CSS = ROOT / "assets" / "css" / "app.css"
+FRIENDLY_CSS = ROOT / "assets" / "css" / "friendly-study.css"
 CSS = ROOT / "assets" / "css" / "design-system.css"
 START = "/* DESIGN_PROFILE_TOKENS:BEGIN */"
 END = "/* DESIGN_PROFILE_TOKENS:END */"
@@ -57,11 +58,11 @@ def expected_legacy_floor(profile: dict) -> tuple[str, int]:
     caption = profile.get("cssVariables", {}).get("--ds-font-caption", "12.5px")
     floor_px = caption_floor_px(caption)
 
-    # Include feature styles and the legacy pre-profile section of design-system.css.
-    # Only scan the prefix before generated/shared rules to avoid self-reference.
+    # Scan all three application stylesheets. The generated floor only consumes fixed-size source declarations;
+    # token-based metadata roles in friendly-study.css remain intact and are not forced to caption size.
     css_text = CSS.read_text(encoding="utf-8")
     legacy_prefix = css_text.split(START, 1)[0]
-    sources = [APP_CSS.read_text(encoding="utf-8"), legacy_prefix]
+    sources = [APP_CSS.read_text(encoding="utf-8"), FRIENDLY_CSS.read_text(encoding="utf-8"), legacy_prefix]
     rule_pattern = re.compile(r"(?P<selector>[^{}]+)\{(?P<body>[^{}]*)\}", re.S)
     font_pattern = re.compile(r"font-size\s*:\s*([0-9.]+)\s*(px|rem)\b", re.I)
     selectors: set[str] = set()
