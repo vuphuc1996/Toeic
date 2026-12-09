@@ -14,6 +14,13 @@ page.on('pageerror',error=>pageErrors.push(error.message));
 
 try{
   await page.goto(baseUrl,{waitUntil:'domcontentloaded'});
+  await page.waitForFunction(
+    ()=>document.querySelector('#homeReviewed')?.textContent.trim()&&document.querySelector('#totalDataFooter')?.textContent.trim()&&document.querySelector('#dictionarySearch'),
+    {timeout:60000}
+  );
+  await page.waitForFunction(()=>document.querySelector('#robotChatLog')?.children.length>0,{timeout:60000});
+  if(await page.locator('#quickHelpPanel').isVisible())await page.locator('#quickHelpClose').click();
+
   await page.waitForFunction(()=>document.querySelector('#mobileGroupMenu')&&document.querySelector('[data-menu-toggle="learning"]'));
   const learningMenuTrigger=page.locator('.mobile-bottom-nav [data-menu-toggle="learning"]');
   await learningMenuTrigger.click();
@@ -32,12 +39,6 @@ try{
   await page.waitForFunction(()=>document.querySelector('#mobileGroupMenu')?.hidden===true);
   assert.equal(await configMenuTrigger.getAttribute('aria-expanded'),'false','Scrim close restores collapsed state');
   assert.equal(await page.evaluate(()=>document.activeElement===document.querySelector('.mobile-bottom-nav [data-menu-toggle="config"]')),true,'Scrim close restores focus to Config trigger');
-  await page.waitForFunction(
-    ()=>document.querySelector('#homeReviewed')?.textContent.trim()&&document.querySelector('#totalDataFooter')?.textContent.trim()&&document.querySelector('#dictionarySearch'),
-    {timeout:60000}
-  );
-  await page.waitForFunction(()=>document.querySelector('#robotChatLog')?.children.length>0,{timeout:60000});
-  if(await page.locator('#quickHelpPanel').isVisible())await page.locator('#quickHelpClose').click();
 
   const checkGreeting=async(width,height,expected)=>{
     await page.setViewportSize({width,height});
