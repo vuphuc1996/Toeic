@@ -227,5 +227,17 @@ class DesignSystemTests(unittest.TestCase):
         for token in expected:
             self.assertIn("var(" + token + ",", APP_CSS + CSS + FRIENDLY_CSS)
 
+    def test_every_css_custom_property_reference_has_profile_or_runtime_ownership(self):
+        combined = APP_CSS + CSS + FRIENDLY_CSS
+        declared = set(re.findall(r"(--[a-z0-9_-]+)\\s*:", combined))
+        referenced = set(re.findall(r"var\\(\\s*(--[a-z0-9_-]+)", combined))
+        profile = json.loads((ROOT / "design" / "design-profile.json").read_text(encoding="utf-8"))
+        runtime = {"--score-value", "--confetti-x", "--confetti-rotation", "--confetti-delay"}
+        missing = referenced - declared - set(profile["cssVariables"]) - runtime
+        self.assertEqual(missing, set(), "every CSS variable must have a profile, local or runtime owner")
+        app_js = (ROOT / "assets" / "js" / "app.js").read_text(encoding="utf-8")
+        for token in runtime:
+            self.assertIn(token, app_js, token)
+
 if __name__ == "__main__":
     unittest.main()
