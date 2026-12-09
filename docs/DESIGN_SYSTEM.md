@@ -101,6 +101,7 @@ Keep ordinary supporting text within 62ch and reading copy within 68ch. Long ess
 | Content max | 1440px |
 | Page gutter | clamp(16px, 2.4vw, 36px) |
 | Touch target | 48px |
+| Topbar — desktop / tablet / phone / compact phone / short landscape | 70 / 58 / 54 / 50 / 44px (profile tokens) |
 | Important action | 56px |
 | Minimum answer option | 52px |
 | Icons | 24px / large 26px |

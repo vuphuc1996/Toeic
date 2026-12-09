@@ -202,8 +202,7 @@ body[data-theme="friendly-study"] .mobile-bottom-nav button small { font-size:va
 
 
 /* UI/UX accessibility batch — focused overrides shared by the current Friendly Study release. */
-body[data-theme="friendly-study"] { --ds-topbar-height:76px; }
-#page-content { min-width:0; scroll-margin-top:var(--ds-topbar-height,76px); }
+#page-content { min-width:0; scroll-margin-top:var(--ds-topbar-height,var(--ds-topbar-height-desktop)); }
 #page-content:focus-visible,
 .page-heading h1:focus-visible { outline:3px solid var(--ds-color-focus); outline-offset:4px; border-radius:4px; }
 
@@ -255,12 +254,6 @@ body[data-theme="friendly-study"] :where(a[href],button:not(:disabled),input:not
   box-shadow:none;
 }
 
-@media (max-width:850px) {
-  body[data-theme="friendly-study"] { --ds-topbar-height:62px; }
-}
-@media (max-width:640px) {
-  body[data-theme="friendly-study"] { --ds-topbar-height:62px; }
-}
 @media (max-width:380px) {
   .page { padding-inline:12px; }
   #dashboardProgressSection .toeic-part-grid { grid-template-columns:minmax(0,1fr); }
@@ -2243,7 +2236,7 @@ body .topbar .topbar-actions[data-responsive-header-layout="tablet"] .device-gre
 /* v71 — Full UI/UX audit closure: topic card flow, legible A–Z 9x3, proportional chrome, and cross-page alignment. */
 
 /* 1. Sticky chrome stays <=15% viewport height with deterministic height = --ds-topbar-height. */
-body[data-theme="friendly-study"] { --ds-topbar-height:70px; }
+body[data-theme="friendly-study"] { --ds-topbar-height:var(--ds-topbar-height-desktop); }
 body[data-theme="friendly-study"] .topbar {
   height:var(--ds-topbar-height);
   min-height:var(--ds-topbar-height);
@@ -2267,7 +2260,7 @@ body[data-theme="friendly-study"] .global-search kbd {
 }
 
 @media (max-width:850px) {
-  body[data-theme="friendly-study"] { --ds-topbar-height:58px; }
+  body[data-theme="friendly-study"] { --ds-topbar-height:var(--ds-topbar-height-tablet); }
   body[data-theme="friendly-study"] .topbar-actions .global-search {
     height:40px;
     min-height:40px;
@@ -2280,7 +2273,7 @@ body[data-theme="friendly-study"] .global-search kbd {
   }
 }
 @media (max-width:640px) {
-  body[data-theme="friendly-study"] { --ds-topbar-height:54px; }
+  body[data-theme="friendly-study"] { --ds-topbar-height:var(--ds-topbar-height-phone); }
   body[data-theme="friendly-study"] .topbar {
     gap:6px;
     padding-inline:10px;
@@ -2324,7 +2317,7 @@ body[data-theme="friendly-study"] .global-search kbd {
   }
 }
 @media (max-width:380px), (max-width:640px) and (max-height:740px) {
-  body[data-theme="friendly-study"] { --ds-topbar-height:50px; }
+  body[data-theme="friendly-study"] { --ds-topbar-height:var(--ds-topbar-height-phone-compact); }
   body[data-theme="friendly-study"] .topbar {
     padding-inline:8px;
   }
@@ -2372,7 +2365,7 @@ body[data-theme="friendly-study"] .global-search kbd {
   }
 }
 @media (orientation:landscape) and (max-height:520px) {
-  body[data-theme="friendly-study"] { --ds-topbar-height:44px; }
+  body[data-theme="friendly-study"] { --ds-topbar-height:var(--ds-topbar-height-landscape-short); }
   body[data-theme="friendly-study"] .topbar-actions .global-search {
     height:34px;
     min-height:34px;

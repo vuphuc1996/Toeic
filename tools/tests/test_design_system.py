@@ -153,5 +153,34 @@ class DesignSystemTests(unittest.TestCase):
         self.assertIn("--ds-border: var(--ds-color-border)", CSS)
         self.assertIn("--ds-focus: var(--ds-focus-ring)", CSS)
 
+    def test_topbar_heights_are_profile_tokens_and_only_five_responsive_modes_remain(self):
+        for token in (
+            "--ds-topbar-height-desktop", "--ds-topbar-height-tablet",
+            "--ds-topbar-height-phone", "--ds-topbar-height-phone-compact",
+            "--ds-topbar-height-landscape-short",
+        ):
+            self.assertIn(token, FRIENDLY_CSS)
+        self.assertNotRegex(FRIENDLY_CSS, r"--ds-topbar-height:\\s*(?:76|70|62|58|54|50|44)px")
+        self.assertIn("--ds-topbar-height:var(--ds-topbar-height-desktop)", FRIENDLY_CSS)
+        self.assertIn("--ds-topbar-height:var(--ds-topbar-height-tablet)", FRIENDLY_CSS)
+        self.assertIn("--ds-topbar-height:var(--ds-topbar-height-phone)", FRIENDLY_CSS)
+
+    def test_shared_assessment_components_do_not_use_a_third_color_namespace(self):
+        self.assertNotRegex(CSS, r"var\\(--color-[a-z-]+")
+        self.assertIn("var(--ds-color-brand-soft)", CSS)
+        self.assertIn("var(--ds-color-surface-subtle)", CSS)
+
+    def test_low_contrast_legacy_ipa_and_row_action_colors_use_muted_token(self):
+        self.assertRegex(APP_CSS, r"\\.word-ipa\\{[^}]*color:var\\(--ds-color-muted\\)")
+        self.assertRegex(APP_CSS, r"\\.detail-ipa\\{[^}]*color:var\\(--ds-color-muted\\)")
+        self.assertRegex(APP_CSS, r"\\.row-action\\{[^}]*color:var\\(--ds-color-muted\\)")
+
+    def test_selected_dictionary_topic_keeps_one_pixel_border(self):
+        self.assertIn("border:1px solid var(--ds-color-brand)!important;", FRIENDLY_CSS)
+        self.assertNotIn("border:1.5px solid var(--ds-color-brand)!important;", FRIENDLY_CSS)
+        current = re.search(r"\\.mock-map-button\\.is-current\\s*\\{([^}]*)\\}", CSS)
+        self.assertIsNotNone(current)
+        self.assertNotIn("font-weight", current.group(1))
+
 if __name__ == "__main__":
     unittest.main()

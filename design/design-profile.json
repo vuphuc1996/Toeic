@@ -130,7 +130,12 @@
     "--ds-radius-md": "var(--ds-radius-card)",
     "--ds-radius-lg": "var(--ds-radius-panel)",
     "--ds-border": "var(--ds-color-border)",
-    "--ds-focus": "var(--ds-focus-ring)"
+    "--ds-focus": "var(--ds-focus-ring)",
+    "--ds-topbar-height-desktop": "70px",
+    "--ds-topbar-height-tablet": "58px",
+    "--ds-topbar-height-phone": "54px",
+    "--ds-topbar-height-phone-compact": "50px",
+    "--ds-topbar-height-landscape-short": "44px"
   },
   "breakpoints": {
     "phoneMaxPx": 640,

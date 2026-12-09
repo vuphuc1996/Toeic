@@ -96,6 +96,11 @@ class DesignProfileTests(unittest.TestCase):
             "--ds-radius-sm": "var(--ds-radius-control)",
             "--ds-radius-md": "var(--ds-radius-card)",
             "--ds-radius-lg": "var(--ds-radius-panel)",
+            "--ds-topbar-height-desktop": "70px",
+            "--ds-topbar-height-tablet": "58px",
+            "--ds-topbar-height-phone": "54px",
+            "--ds-topbar-height-phone-compact": "50px",
+            "--ds-topbar-height-landscape-short": "44px",
         }
         for token, value in expected.items():
             self.assertEqual(variables.get(token), value, token)
