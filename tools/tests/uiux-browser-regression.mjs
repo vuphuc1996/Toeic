@@ -346,11 +346,13 @@ try {
       width+'px desktop A–Z tile must not horizontally overflow: '+JSON.stringify(tileMeasurement));
     await largeTileCount.evaluate((el,value)=>{el.textContent=value;},originalCount);
   }
-  // Compact alphabet chips also have to contain five-digit counts on narrow phones and tablets.
-  for(const width of [320,360,390,430,641,744,768,820,834,1024]){
+  // The compact A–Z chip rail lives inside the filter disclosure on phones/tablets.
+  for(const width of [320,360,390,430,641,744,768,820,834,900,1024,1050,1100,1120]){
     await page.setViewportSize({width,height:900});
     await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
-    const compactCount=page.locator('#alphabetFilter .letter-tile[data-letter="A"] .letter-count').first();
+    const filterDisclosure=page.locator('#dictionaryFilterDisclosure');
+    if(!await filterDisclosure.evaluate(el=>el.open))await filterDisclosure.locator('summary').click();
+    const compactCount=page.locator('#dictionaryAlphabetRail .dictionary-letter-chip[data-letter="A"] small').first();
     const originalCount=await compactCount.textContent();
     await compactCount.evaluate(el=>{el.textContent='10.000';});
     const measurement=await compactCount.evaluate(el=>{
