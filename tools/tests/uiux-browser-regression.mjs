@@ -1437,7 +1437,8 @@ try {
   assert.equal(sessionToastProbe.position,'fixed','session Toast uses a fixed viewport layer');
   assert.ok(sessionToastProbe.hostRight<=sessionToastProbe.viewportWidth+1,'session Toast stays within the right viewport edge');
   assert.notEqual(sessionToastProbe.left,'268px','session Toast does not reuse the old desktop left offset');
-  assert.equal(sessionToastProbe.bottom,'0px','session Toast container is top-aligned, not bottom-aligned');
+  assert.equal(sessionToastProbe.bottom,'auto','session Toast container is top-aligned, not bottom-aligned');
+  assert.notEqual(sessionToastProbe.top,'auto','session Toast container has a defined top offset');
 
   // Full 10-viewport responsive + viewport-locked scroll-shell audit.
   const tenViewports=[
