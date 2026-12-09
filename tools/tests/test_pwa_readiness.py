@@ -10,11 +10,18 @@ class PWAReadinessTests(unittest.TestCase):
     def setUpClass(cls):
         cls.sw = (ROOT / "sw.js").read_text(encoding="utf-8")
         cls.manifest = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))
+        cls.web_manifest = json.loads((ROOT / "manifest.webmanifest").read_text(encoding="utf-8"))
 
     def array(self, name):
         match = re.search(rf"const {name} = (\[.*?\]);", self.sw, re.S)
         self.assertIsNotNone(match, f"{name} array missing")
         return json.loads(match.group(1))
+
+    def test_installed_pwa_allows_portrait_and_landscape(self):
+        self.assertEqual(
+            self.web_manifest.get("orientation"), "any",
+            "installed PWA must allow both portrait and landscape responsive layouts",
+        )
 
     def test_required_and_app_shell_resources_exist(self):
         required = self.array("REQUIRED")
