@@ -3368,11 +3368,11 @@ body[data-theme="friendly-study"] .toast-region .toast-close { pointer-events:au
 
 /* v83 — orientation-safe mobile shell, opaque header and top-right action toasts. */
 body[data-theme="friendly-study"] .app-frame,
-body[data-theme="friendly-study"] #main-content.main-area,
-body[data-theme="friendly-study"] .sidebar {
+body[data-theme="friendly-study"] #main-content.main-area {
   height:var(--app-viewport-height,100dvh)!important;
   min-height:0;
 }
+/* Keep the sidebar's established 100dvh scroll container independent from visualViewport changes. */
 body[data-theme="friendly-study"] .topbar {
   display:flex!important;
   visibility:visible!important;
