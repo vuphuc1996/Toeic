@@ -3,10 +3,10 @@
 **Canonical profile:** design/design-profile.json
 **Profile revision:** 3.1.0
 **Profile state:** owner-approved
-**Current app:** v2.96.5
-**Current Service Worker UI cache:** friendly-study-v63
+**Current app:** v2.96.6
+**Current Service Worker UI cache:** friendly-study-v84
 
-One visual language is shared by all twelve modules. A module may have a different information architecture, but it must not invent another font family, palette, card shape, button system, shadow or spacing scale.
+Visual governance — do not create design islands. One visual language is shared by all twelve modules. A module may have a different information architecture, but it must not invent another font family, palette, card shape, button system, shadow or spacing scale.
 
 ## 1. Source of truth
 
@@ -75,7 +75,7 @@ No module-specific font and no downloaded font are allowed. Scalable values mult
 | Navigation caption | --ds-font-nav-caption | 13px | 1.20 |
 | Statistics | --ds-font-stat | clamp(22px, 3vw, 30px) | 1.20 |
 
-Keep ordinary supporting text within 62ch and reading copy within 68ch. Long essential copy wraps; it is not ellipsized to preserve card geometry.
+Keep ordinary supporting text within 62ch and reading copy within 68ch. 13 px is the enforced lower limit for learner-facing captions and labels (`DESIGN_LEGACY_FONT_FLOOR`). Long essential copy wraps; it is not ellipsized to preserve card geometry.
 
 ## 4. Spacing, grid, radius and elevation
 

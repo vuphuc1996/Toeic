@@ -95,7 +95,7 @@ p, li { text-wrap: pretty; }
 .field-label,
 .reading-passage-label,
 .cefr-badge {
-  font-size: 11px;
+  font-size: var(--ds-font-meta);
   line-height: 1.4;
   letter-spacing: .09em;
 }
@@ -302,7 +302,7 @@ img, svg, video, canvas { max-width: 100%; }
     overflow-y: auto;
     overscroll-behavior: contain;
     scrollbar-width: thin;
-    scrollbar-color: #dce5ef transparent;
+    scrollbar-color: var(--ds-color-border) transparent;
     padding-right: 2px;
   }
   .sidebar-bottom {

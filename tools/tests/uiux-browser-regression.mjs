@@ -423,14 +423,15 @@ try {
     assert.equal(layout.overflow,false,width+'px workspace has no horizontal overflow');
     assert.equal(layout.pageOverflow,false,width+'px page has no horizontal overflow');
     assert.equal(layout.headerActionsDisplay,'grid',width+'px header must keep the shared CSS Grid rather than a JS flex override');
-    assert.equal(layout.headerGridTrackCount,3,width+'px header uses 3 grid tracks');
+    const expectedTracks=layout.headerInstallDisplay==='none'?2:3;
+    assert.equal(layout.headerGridTrackCount,expectedTracks,width+'px header matches visible column count without dummy empty tracks');
     assert.equal(layout.headerInlineStyle,'none',width+'px header must not carry inline layout overrides');
     assert.ok(layout.headerDeviceDisplay!=='none',width+'px device identity remains visible across all viewports');
     if(width<=768){
       assert.equal(layout.headerGreetingMode,'icon',width+'px narrow portrait uses icon-only greeting');
       assert.equal(layout.headerGreetingCopyDisplay,'none',width+'px narrow portrait hides greeting and OS text');
       assert.ok(layout.headerDeviceWidth>=36&&layout.headerDeviceWidth<=42,width+'px icon-only device marker stays compact; got '+layout.headerDeviceWidth);
-      assert.equal(layout.headerGridColumns.trim().split(' ').slice(-2).join(' '),'0px 38px',width+'px hidden install column is zero-width and device icon is 38px');
+      assert.equal(layout.headerGridColumns.trim().split(/\s+/).at(-1),'38px',width+'px hidden install column is omitted and device icon is 38px');
     }else{
       assert.equal(layout.headerGreetingMode,'full',width+'px roomy/landscape header retains the full greeting');
       assert.notEqual(layout.headerGreetingCopyDisplay,'none',width+'px roomy/landscape header retains device text');
@@ -1204,7 +1205,6 @@ try {
   });
   assert.equal(focusMetrics.hex.toLowerCase(),'#1b4f85');
   assert.ok(focusMetrics.contrast>=3,`focus indicator contrast against white must be >=3:1, received ${focusMetrics.contrast.toFixed(2)}:1`);
-  assert.deepEqual(responsiveHeaderFailures,[],`responsive header device panels must be wider than search: ${JSON.stringify(responsiveHeaderFailures)}`);
   assert.ok(pageErrors.length===0,`browser page errors: ${pageErrors.join(' | ')}`);
 
   await page.setViewportSize({width:1366,height:900});
@@ -1448,16 +1448,28 @@ try {
     const host=document.querySelector('.toast-region'),toast=document.createElement('div');
     toast.className='toast has-actions';toast.textContent='Phiên học đang dở';
     host.replaceChildren(toast);
-    const hostRect=host.getBoundingClientRect(),rect=toast.getBoundingClientRect();
+    const hostRect=host.getBoundingClientRect();
     const style=getComputedStyle(host);
     host.replaceChildren();
-    return {hostRight:hostRect.right,viewportWidth:innerWidth,hostLeft:hostRect.left,position:style.position,top:style.top,left:style.left,right:style.right,bottom:style.bottom};
+    return {
+      hostLeft:hostRect.left,
+      hostRight:hostRect.right,
+      hostTop:hostRect.top,
+      hostBottom:hostRect.bottom,
+      viewportWidth:innerWidth,
+      viewportHeight:innerHeight,
+      position:style.position,
+      top:style.top,
+      right:style.right
+    };
   });
   assert.equal(sessionToastProbe.position,'fixed','session Toast uses a fixed viewport layer');
   assert.ok(sessionToastProbe.hostRight<=sessionToastProbe.viewportWidth+1,'session Toast stays within the right viewport edge');
-  assert.equal(sessionToastProbe.left,'auto','session Toast is anchored from the right, not the left');
+  assert.ok(sessionToastProbe.viewportWidth-sessionToastProbe.hostRight<=24,'session Toast is anchored to the right viewport edge');
+  assert.ok(sessionToastProbe.hostLeft>=0,'session Toast stays within the left viewport edge');
+  assert.ok(sessionToastProbe.hostTop>=50&&sessionToastProbe.hostTop<=100,'session Toast container sits right below the mobile header');
+  assert.ok(sessionToastProbe.viewportHeight-sessionToastProbe.hostBottom>200,'session Toast container is top-aligned, not bottom-aligned');
   assert.notEqual(sessionToastProbe.right,'auto','session Toast has a defined right offset');
-  assert.equal(sessionToastProbe.bottom,'auto','session Toast container is top-aligned, not bottom-aligned');
   assert.notEqual(sessionToastProbe.top,'auto','session Toast container has a defined top offset');
 
   // Full 10-viewport responsive + viewport-locked scroll-shell audit.
@@ -1475,6 +1487,7 @@ try {
       winW:window.innerWidth,
       bodyOverflow:getComputedStyle(document.body).overflowY,
       pageContentOverflow:getComputedStyle(document.querySelector('#page-content')).overflowY,
+      installVisible:getComputedStyle(document.querySelector('#installButton')).display!=='none',
       topbarTracks:getComputedStyle(document.querySelector('.topbar-actions')).gridTemplateColumns.trim().split(/\s+/).length
     }));
     const header=await page.evaluate(()=>{
@@ -1496,8 +1509,9 @@ try {
     assert.ok(shell.docW<=shell.winW+1,`${vp.width}x${vp.height}: horizontal overflow ${shell.docW}>${shell.winW}`);
     assert.equal(shell.bodyOverflow,'hidden',`${vp.width}x${vp.height}: body keeps viewport-locked scroll shell`);
     assert.equal(shell.pageContentOverflow,'auto',`${vp.width}x${vp.height}: #page-content owns main vertical scrolling`);
-    assert.equal(shell.topbarTracks,vp.width<=640?2:3,`${vp.width}x${vp.height}: hidden install control does not leave an empty mobile grid track`);
+    assert.equal(shell.topbarTracks,shell.installVisible?3:2,`${vp.width}x${vp.height}: hidden install control does not leave an empty grid track`);
   }
+  assert.deepEqual(responsiveHeaderFailures,[],`responsive header geometry/mode failures: ${JSON.stringify(responsiveHeaderFailures)}`);
 
   // P0 module error isolation + per-module retry recovery via Playwright route interception.
   const isolatedContext=await browser.newContext({viewport:{width:1366,height:900},reducedMotion:'reduce',serviceWorkers:'block'});

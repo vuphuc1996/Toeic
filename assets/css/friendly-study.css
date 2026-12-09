@@ -2760,18 +2760,25 @@ body #page-dictionary .dictionary-alphabet-grid .letter-tile.selected .letter-co
   gap:6px;
 }
 .topbar-actions:has(#installButton[hidden]) {
-  grid-template-columns:minmax(0,1.4fr) 0px minmax(0,1fr);
+  grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);
+}
+.topbar-actions:has(#installButton[hidden]) .device-greeting {
+  grid-column:2;
 }
 body .topbar .topbar-actions[data-responsive-header-layout="tablet"]:has(#installButton[hidden]) {
-  grid-template-columns:minmax(0,0.9fr) 0px minmax(0,1.1fr);
+  grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);
+}
+body .topbar .topbar-actions[data-responsive-header-layout="tablet"]:has(#installButton[hidden]) .device-greeting {
+  grid-column:2;
 }
 body .topbar .topbar-actions[data-device-greeting-mode="icon"]:has(#installButton[hidden]),
 body .topbar .topbar-actions[data-responsive-header-layout="tablet"][data-device-greeting-mode="icon"]:has(#installButton[hidden]) {
-  grid-template-columns:minmax(0,1fr) 0px 38px!important;
+  grid-template-columns:minmax(0,1fr) 38px!important;
 }
 @media (max-width:640px) {
+  body[data-theme="friendly-study"] .topbar-actions,
   body[data-theme="friendly-study"] .topbar-actions:has(#installButton[hidden]) {
-    grid-template-columns:minmax(0,1fr) 0px 38px!important;
+    grid-template-columns:minmax(0,1fr) auto!important;
   }
 }
 .topbar-actions[data-device-greeting-mode="full"] .device-greeting { display:flex!important; }
@@ -2791,6 +2798,10 @@ body .topbar .topbar-actions[data-device-greeting-mode="icon"] .device-greeting 
   min-height:38px;
   padding:0!important;
   overflow:hidden;
+}
+body .topbar .topbar-actions[data-device-greeting-mode="icon"]:has(#installButton[hidden]) .device-greeting,
+body .topbar .topbar-actions[data-responsive-header-layout="tablet"][data-device-greeting-mode="icon"]:has(#installButton[hidden]) .device-greeting {
+  grid-column:2!important;
 }
 body .topbar .topbar-actions[data-device-greeting-mode="icon"] .device-greeting-copy { display:none!important; }
 body .topbar .topbar-actions[data-device-greeting-mode="icon"] .device-greeting-icon { display:grid!important; }
@@ -3427,7 +3438,7 @@ body[data-theme="friendly-study"] .topbar > * {
   }
   body[data-theme="friendly-study"] .topbar-actions {
     display:grid!important;
-    grid-template-columns:minmax(0,1fr) 0px 38px!important;
+    grid-template-columns:minmax(0,1fr) auto!important;
     align-items:center;
     justify-content:stretch;
     flex:1 1 0;
@@ -3467,7 +3478,7 @@ body[data-theme="friendly-study"] .topbar > * {
   }
   body[data-theme="friendly-study"] .topbar-actions .device-greeting {
     display:grid!important;
-    grid-column:3!important;
+    grid-column:2!important;
     place-items:center;
     justify-self:end;
     flex:0 0 38px!important;
@@ -3511,7 +3522,7 @@ body[data-theme="friendly-study"] .topbar > * {
 @media (max-width:380px) {
   body[data-theme="friendly-study"] .topbar { padding-inline:6px!important; gap:4px; }
   body[data-theme="friendly-study"] .breadcrumb { max-width:46px; }
-  body[data-theme="friendly-study"] .topbar-actions { gap:4px; grid-template-columns:minmax(0,1fr) 0px 38px!important; }
+  body[data-theme="friendly-study"] .topbar-actions { gap:4px; grid-template-columns:minmax(0,1fr) auto!important; }
   body[data-theme="friendly-study"] .topbar-actions .device-greeting {
     flex-basis:38px!important; width:38px!important; min-width:38px!important;
     max-width:38px!important; height:38px!important; min-height:38px!important;
@@ -3541,13 +3552,13 @@ body[data-theme="friendly-study"] .topbar > * {
   }
   body[data-theme="friendly-study"] .topbar-actions {
     display:grid!important;
-    grid-template-columns:minmax(0,1fr) 0px 38px!important;
+    grid-template-columns:minmax(0,1fr) auto!important;
   }
   body[data-theme="friendly-study"] .topbar-actions .install-guide-trigger,
   body[data-theme="friendly-study"] .topbar-actions #installButton { display:none!important; }
   body[data-theme="friendly-study"] .topbar-actions .global-search { grid-column:1!important; min-width:0!important; }
   body[data-theme="friendly-study"] .topbar-actions .device-greeting {
-    display:grid!important; grid-column:3!important; place-items:center;
+    display:grid!important; grid-column:2!important; place-items:center;
     width:38px!important; min-width:38px!important; max-width:38px!important;
     height:38px!important; min-height:38px!important; padding:0!important;
   }
@@ -3631,7 +3642,7 @@ body[data-theme="friendly-study"] .toast-region .toast-close { pointer-events:au
   }
   body[data-theme="friendly-study"][data-device-type="phone"] .topbar-actions {
     display:grid!important;
-    grid-template-columns:minmax(0,1fr) 0px 38px!important;
+    grid-template-columns:minmax(0,1fr) auto!important;
     flex:1 1 0;
     min-width:0;
     width:auto;
@@ -3653,7 +3664,7 @@ body[data-theme="friendly-study"] .toast-region .toast-close { pointer-events:au
   body[data-theme="friendly-study"][data-device-type="phone"] .topbar-actions #installButton { display:none!important; }
   body[data-theme="friendly-study"][data-device-type="phone"] .topbar-actions .device-greeting {
     display:grid!important;
-    grid-column:3!important;
+    grid-column:2!important;
     place-items:center;
     width:38px!important;
     min-width:38px!important;
@@ -3682,5 +3693,24 @@ body[data-theme="friendly-study"] .toast-region .toast-close { pointer-events:au
     bottom:auto!important;
     width:min(420px,calc(100vw - 16px))!important;
     max-width:calc(100vw - 16px)!important;
+  }
+  body[data-theme="friendly-study"][data-device-type="phone"] .quick-help {
+    right:10px;
+    bottom:calc(62px + env(safe-area-inset-bottom,0px));
+  }
+  body[data-theme="friendly-study"][data-device-type="phone"] .quick-help-launcher,
+  body[data-theme="friendly-study"][data-device-type="phone"] .quick-help-launcher .robot-head-svg {
+    width:50px;
+    height:50px;
+    min-width:50px;
+  }
+  body[data-theme="friendly-study"][data-device-type="phone"] .quick-help-panel {
+    bottom:56px;
+    width:min(400px,calc(100vw - 20px));
+    max-height:calc(var(--app-viewport-height,100dvh) - 124px);
+  }
+  body[data-theme="friendly-study"][data-device-type="phone"] .robot-idle-nudge {
+    bottom:56px;
+    right:0;
   }
 }

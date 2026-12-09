@@ -242,6 +242,7 @@ function setLearningFocusHeader(title,subtitle='',eyebrow='Phiên học tập tr
 function showModalLayer(){
   const root=$('#learningFocusBackdrop'),layer=$('#modalLayer'),focusDialog=$('#learningFocusDialog');
   if(!root||!layer)return;
+  if(typeof clearBackgroundToasts==='function')clearBackgroundToasts({includeEphemeral:true});
   const opening=layer.hidden;
   if(opening)modalReturnFocusTarget=document.activeElement||null;
   setModalBackgroundInert(true);
@@ -268,6 +269,7 @@ function hideModalLayer(){
 }
 function openLearningFocus({kind='study',title,subtitle,eyebrow,elements=[]}={}){
   const backdrop=$('#learningFocusBackdrop'),host=$('#learningFocusContent');if(!backdrop||!host)return;
+  if(typeof clearBackgroundToasts==='function')clearBackgroundToasts({includeEphemeral:true});
   if(!learningFocusState.active){
     learningFocusState={active:true,kind,nodes:[],returnFocusTarget:document.activeElement||null};
   }else if(kind)learningFocusState.kind=kind;
@@ -784,22 +786,34 @@ async function dbDelete(key) {
 function toast(message, type='success', options={}) {
   const region=$('#toastRegion');
   if(!region){console.warn('Toast region is unavailable:',message);return null;}
+  const toastKey=options.key?String(options.key):'';
+  if(toastKey&&region.children?.length){
+    [...region.children].forEach(node=>{
+      if(node?.dataset?.toastKey===toastKey){
+        if(typeof node._toastDismiss==='function')node._toastDismiss({silent:true});
+        else node.remove();
+      }
+    });
+  }
   const actions=Array.isArray(options.actions)?options.actions.filter(action=>action&&typeof action.label==='string'&&typeof action.onClick==='function'):[];
   const el=document.createElement('div');
   el.className=`toast ${type==='error'?'error':type==='warning'?'warning':type==='info'?'info':''}${actions.length?' has-actions':''}`;
+  if(toastKey)el.dataset.toastKey=toastKey;
+  if(options.persistent!==true&&!actions.length&&type!=='error')el.dataset.toastEphemeral='true';
   el.setAttribute('role',type==='error'?'alert':'status');
   const content=document.createElement('div');content.className='toast-content';
   const text=document.createElement('span');text.className='toast-message';text.textContent=String(message||'');
   content.append(text);
   let timer=null,dismissed=false;
-  const dismiss=()=>{
+  const dismiss=({silent=false}={})=>{
     if(dismissed)return;dismissed=true;
     if(timer!==null){clearTimeout(timer);timer=null;}
     el.remove();
-    if(typeof options.onDismiss==='function'){
+    if(!silent&&typeof options.onDismiss==='function'){
       try{options.onDismiss();}catch(error){console.warn('Toast dismiss callback failed:',error);}
     }
   };
+  el._toastDismiss=dismiss;
   if(actions.length){
     const group=document.createElement('div');group.className='toast-actions';
     actions.forEach(action=>{
@@ -819,13 +833,22 @@ function toast(message, type='success', options={}) {
   }
   const close=document.createElement('button');close.className='toast-close';close.type='button';
   close.setAttribute('aria-label','Đóng thông báo');close.title='Đóng thông báo';close.textContent='×';
-  close.addEventListener('click',dismiss);
+  close.addEventListener('click',()=>dismiss());
   el.append(content,close);region.append(el);
   const duration=Number.isFinite(Number(options.duration))
     ?Math.max(0,Number(options.duration))
     :(options.persistent===true?0:5000);
-  if(duration>0)timer=setTimeout(dismiss,duration);
+  if(duration>0)timer=setTimeout(()=>dismiss(),duration);
   return {element:el,dismiss};
+}
+function clearBackgroundToasts({includeEphemeral=false}={}){
+  const region=$('#toastRegion');if(!region||!region.children?.length)return;
+  [...region.children].forEach(node=>{
+    if(node?.dataset?.toastKey==='resumable-activity'||(includeEphemeral&&node?.dataset?.toastEphemeral==='true')){
+      if(typeof node._toastDismiss==='function')node._toastDismiss({silent:true});
+      else node.remove();
+    }
+  });
 }
 function confirmToast(message,onConfirm,options={}){
   return toast(message,'warning',{persistent:true,actions:[
@@ -2625,9 +2648,10 @@ async function cancelPracticeSession(){
   toast('Đã hủy phiên học đang dở. Tiến độ và lịch sử học đã lưu vẫn được giữ nguyên.');
 }
 function showResumableActivityToast(){
+  if(($('#modalLayer')&&!$('#modalLayer').hidden)||learningFocusState.active||($('#quickHelpPanel')&&!$('#quickHelpPanel').hidden)||($('#googleSearchBackdrop')&&!$('#googleSearchBackdrop').hidden)||($('#installInviteBackdrop')&&!$('#installInviteBackdrop').hidden))return;
   if(state.pendingMockResult){
     if(state.pendingMockResult.resumeNoticeDismissed)return;
-    toast('Bài thi TOEIC đã có kết quả đang chờ bạn xem lại. Bạn có thể mở kết quả ngay hoặc để sau.','info',{persistent:true,
+    toast('Bài thi TOEIC đã có kết quả đang chờ bạn xem lại. Bạn có thể mở kết quả ngay hoặc để sau.','info',{key:'resumable-activity',persistent:true,
       onDismiss:()=>{if(state.pendingMockResult){state.pendingMockResult.resumeNoticeDismissed=true;saveMockStorage();}},
       actions:[
         {label:'Xem kết quả',variant:'primary',onClick:()=>{navigate('mock',{skipResumableToast:true});showPendingMockResult();}},
@@ -2637,7 +2661,7 @@ function showResumableActivityToast(){
   }
   if(state.mockExam?.status==='active'){
     if(state.mockExam.resumeNoticeDismissed)return;
-    toast('Bạn đang có bài thi TOEIC dở dang. Tiếp tục sẽ mở đúng phần thi và câu trả lời đã lưu; hủy sẽ đánh dấu bài thi là bỏ dở.','warning',{persistent:true,
+    toast('Bạn đang có bài thi TOEIC dở dang. Tiếp tục sẽ mở đúng phần thi và câu trả lời đã lưu; hủy sẽ đánh dấu bài thi là bỏ dở.','warning',{key:'resumable-activity',persistent:true,
       onDismiss:()=>{if(state.mockExam?.status==='active'){state.mockExam.resumeNoticeDismissed=true;saveMockStorage();}},
       actions:[
         {label:'Tiếp tục bài thi',variant:'primary',onClick:()=>resumeMockExam()},
@@ -2646,7 +2670,7 @@ function showResumableActivityToast(){
     return;
   }
   if(hasResumablePracticeSession()&&!state.practiceResumeNoticeDismissed){
-    toast('Bạn có phiên học chưa hoàn tất. Tiếp tục để trở lại câu hỏi đã lưu hoặc hủy phiên hiện tại mà không xóa tiến độ học.','info',{persistent:true,
+    toast('Bạn có phiên học chưa hoàn tất. Tiếp tục để trở lại câu hỏi đã lưu hoặc hủy phiên hiện tại mà không xóa tiến độ học.','info',{key:'resumable-activity',persistent:true,
       onDismiss:()=>{state.practiceResumeNoticeDismissed=true;void savePracticeSession();},
       actions:[
         {label:'Tiếp tục học',variant:'primary',onClick:()=>resumePracticeSession()},
@@ -2809,7 +2833,7 @@ function startMockExam(modeId){
   const quickHelpRoot=$('#quickHelp');if(quickHelpRoot)quickHelpRoot.hidden=true;
   if(state.mockExam?.status==='active'){
     if(state.mockExam.resumeNoticeDismissed){resumeMockExam();return;}
-    toast('Bạn đang có bài thi chưa hoàn tất. Tiếp tục để quay lại bài hiện tại hoặc hủy bài cũ để tạo đề mới.','warning',{persistent:true,
+    toast('Bạn đang có bài thi chưa hoàn tất. Tiếp tục để quay lại bài hiện tại hoặc hủy bài cũ để tạo đề mới.','warning',{key:'resumable-activity',persistent:true,
       onDismiss:()=>{if(state.mockExam?.status==='active'){state.mockExam.resumeNoticeDismissed=true;saveMockStorage();}},actions:[
       {label:'Tiếp tục bài thi',variant:'primary',onClick:()=>resumeMockExam()},
       {label:'Hủy bài cũ và tạo đề mới',variant:'danger',onClick:()=>{markMockAttemptAbandoned();startMockExam(modeId);}}
@@ -2997,6 +3021,7 @@ function confirmMockExamResult(){
  const {exam,score}=pending,record=state.mockHistory.find(item=>item.attemptId===exam.id);
  if(record)Object.assign(record,{status:'completed',completedAt:exam.completedAt,correct:score.total.correct,questions:score.total.questions,accuracy:score.total.accuracy,listeningAccuracy:score.listening.accuracy,readingAccuracy:score.reading.accuracy});
  state.lastMockResult={exam,score};state.pendingMockResult=null;saveMockStorage();closeAssessmentResultModal();renderMockResult(exam,score);
+ toast(`Đã lưu kết quả ${exam.modeLabel||'thi thử'}: ${score.total.correct}/${score.total.questions} câu đúng (${score.total.accuracy}%).`,'success');
 }
 function mockSectionScoreMarkup(label,data,detail){
   const title=label==='LISTENING'?'LISTENING · PART 1–4':'READING · PART 5–7';
@@ -3308,6 +3333,7 @@ function bindResponsiveHeaderLayout(){
   const mobile=window.matchMedia('(max-width:640px)');
   const portrait=window.matchMedia('(orientation:portrait)');
   const compactPortrait=window.matchMedia('(orientation:portrait) and (max-width:900px)');
+  const compactPhoneLandscape=window.matchMedia('(orientation:landscape) and (max-height:600px) and (max-width:1100px)');
   const hostProperties=['display','grid-template-columns','justify-content','align-items','width','min-width','max-width','flex','gap'];
   const childProperties=['display','grid-column','flex','flex-grow','flex-shrink','flex-basis','width','min-width','max-width','height'];
   const clearProperties=(node,properties)=>node&&properties.forEach(property=>node.style.removeProperty(property));
@@ -3325,12 +3351,14 @@ function bindResponsiveHeaderLayout(){
     clearProperties(host.querySelector('.device-greeting'),childProperties);
     clearProperties(host.querySelector('.install-guide-trigger'),childProperties);
     const isPortrait=portrait.matches;
+    const isPhoneDevice=document.body.dataset.deviceType==='phone';
     document.body.dataset.viewportOrientation=isPortrait?'portrait':'landscape';
     host.dataset.responsiveHeaderLayout=mobile.matches?'mobile':tablet.matches?'tablet':'desktop';
     const railWidth=Math.round(host.getBoundingClientRect().width);
-    host.dataset.deviceGreetingMode=compactPortrait.matches||railWidth<340?'icon':'full';
+    host.dataset.deviceGreetingMode=compactPortrait.matches||(isPhoneDevice&&compactPhoneLandscape.matches)||railWidth<340?'icon':'full';
   };
   const scheduleApply=()=>{
+    syncViewportHeight();
     if(refreshFrame)window.cancelAnimationFrame(refreshFrame);
     refreshFrame=window.requestAnimationFrame(()=>{
       refreshFrame=0;
@@ -3338,7 +3366,7 @@ function bindResponsiveHeaderLayout(){
     });
   };
   apply();
-  [tablet,mobile,portrait,compactPortrait].forEach(query=>{
+  [tablet,mobile,portrait,compactPortrait,compactPhoneLandscape].forEach(query=>{
     if(typeof query.addEventListener==='function')query.addEventListener('change',scheduleApply);
     else query.addListener?.(scheduleApply);
   });
@@ -5713,7 +5741,7 @@ function setQuickHelpOpen(open){
   closeRobotSettings();closeRobotPrompts();
   panel.hidden=!open;launcher.setAttribute('aria-expanded',String(Boolean(open)));launcher.classList.toggle('is-open',Boolean(open));
   launcher.title=open?'Ẩn Robot Buddy':'Mở Robot Buddy';
-  if(open){hideRobotIdleNudge();wakeRobotBuddy();robotShowWelcome();launcher.classList.remove('has-update');setRobotEmotion('greeting');$('#robotChatInput')?.focus({preventScroll:true});}
+  if(open){if(typeof clearBackgroundToasts==='function')clearBackgroundToasts({includeEphemeral:false});hideRobotIdleNudge();wakeRobotBuddy();robotShowWelcome();launcher.classList.remove('has-update');setRobotEmotion('greeting');$('#robotChatInput')?.focus({preventScroll:true});}
   else{
     if(robotLastMeaningfulActivityAt)scheduleRobotIdle(getRobotIdleDelayForPage(state.activePage));
     scheduleRobotSleep(ROBOT_BEHAVIOR_POLICY.sleepAfterMs);
