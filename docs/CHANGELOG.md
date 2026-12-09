@@ -1,3 +1,11 @@
+## v2.96.6 UI/UX follow-up — responsive shell, Toast lifecycle and cache v84 (2026-12-09)
+
+- Responsive header grid no longer reserves an empty install-action track; phone/tablet navigation ownership remains in the dedicated responsive stylesheets.
+- Toast actions are deduplicated by key, and background resumable/ephemeral notices are cleared safely when an overlay or Robot Buddy is opened.
+- Browser regression now evaluates responsive header failures after the viewport sweep; browser and mobile suites passed on the 2026-12-09 candidate run.
+- Service Worker UI cache advances to friendly-study-v84 so the updated UI assets are not served from the prior cache. The offline smoke test derives its expected cache name from sw.js to prevent stale hardcoded revisions.
+- Application/data release remains v2.96.6. No vocabulary/question IDs, answer keys, scoring, Mock eligibility, IndexedDB schema or learner progress were changed.
+
 ## v2.96.6 focused data-integrity, CEFR and responsive regression — cache v78 (2026-12-08)
 
 - Part 5 learning-module assignment now fails closed: an empty or invalid question bank throws before it can be assigned or marked READY; the existing per-module ERROR/retry path remains in place.
