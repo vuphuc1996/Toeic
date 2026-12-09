@@ -3610,3 +3610,74 @@ body[data-theme="friendly-study"] .toast-region .toast-close { pointer-events:au
     flex:1 1 120px;
   }
 }
+
+
+/* A phone in landscape may have a CSS width above 640px. Keep phone navigation
+   touch-first instead of accidentally showing the tablet/desktop side rail. */
+@media screen and (orientation:landscape) and (max-height:600px) and (max-width:1100px) {
+  body[data-theme="friendly-study"][data-device-type="phone"] { --ds-topbar-height:50px; }
+  body[data-theme="friendly-study"][data-device-type="phone"] .sidebar { display:none!important; }
+  body[data-theme="friendly-study"][data-device-type="phone"] #main-content.main-area {
+    margin-left:0!important;
+    padding-bottom:0!important;
+  }
+  body[data-theme="friendly-study"][data-device-type="phone"] .topbar {
+    height:calc(50px + env(safe-area-inset-top,0px))!important;
+    min-height:calc(50px + env(safe-area-inset-top,0px))!important;
+    max-height:calc(50px + env(safe-area-inset-top,0px))!important;
+  }
+  body[data-theme="friendly-study"][data-device-type="phone"] .topbar-actions {
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr) 36px!important;
+    flex:1 1 0;
+    min-width:0;
+    width:auto;
+    gap:5px;
+  }
+  body[data-theme="friendly-study"][data-device-type="phone"] .topbar-actions .global-search {
+    grid-column:1!important;
+    width:100%!important;
+    min-width:0!important;
+    max-width:100%!important;
+    height:36px!important;
+    min-height:36px!important;
+  }
+  body[data-theme="friendly-study"][data-device-type="phone"] .topbar-actions .global-search input {
+    min-width:0!important;
+    font-size:var(--ds-font-caption);
+  }
+  body[data-theme="friendly-study"][data-device-type="phone"] .topbar-actions .install-guide-trigger,
+  body[data-theme="friendly-study"][data-device-type="phone"] .topbar-actions #installButton { display:none!important; }
+  body[data-theme="friendly-study"][data-device-type="phone"] .topbar-actions .device-greeting {
+    display:grid!important;
+    grid-column:2!important;
+    place-items:center;
+    width:36px!important;
+    min-width:36px!important;
+    max-width:36px!important;
+    height:36px!important;
+    min-height:36px!important;
+    padding:0!important;
+  }
+  body[data-theme="friendly-study"][data-device-type="phone"] .topbar-actions .device-greeting-copy { display:none!important; }
+  body[data-theme="friendly-study"][data-device-type="phone"] .mobile-bottom-nav {
+    display:grid!important;
+    position:fixed!important;
+    inset:auto 0 0 0!important;
+    z-index:60!important;
+    height:calc(54px + env(safe-area-inset-bottom,0px))!important;
+    padding:3px 4px calc(3px + env(safe-area-inset-bottom,0px))!important;
+  }
+  body[data-theme="friendly-study"][data-device-type="phone"] #page-content.page-stack {
+    padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))!important;
+    scroll-padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))!important;
+  }
+  body[data-theme="friendly-study"][data-device-type="phone"] .toast-region {
+    top:calc(50px + env(safe-area-inset-top,0px) + 8px)!important;
+    right:8px!important;
+    left:auto!important;
+    bottom:auto!important;
+    width:min(420px,calc(100vw - 16px))!important;
+    max-width:calc(100vw - 16px)!important;
+  }
+}
