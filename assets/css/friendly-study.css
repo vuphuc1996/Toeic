@@ -3582,6 +3582,9 @@ body[data-theme="friendly-study"] .toast-region {
   z-index:120!important;
 }
 body[data-theme="friendly-study"] .toast-region .toast {
+  width:100%!important;
+  max-width:100%!important;
+  box-sizing:border-box;
   pointer-events:none!important;
   text-align:left!important;
 }
