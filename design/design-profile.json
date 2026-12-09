@@ -17,7 +17,10 @@
     "Correct/incorrect is always shown with colour plus icon plus text",
     "Text size can be scaled by the learner (1x, 1.125x, 1.25x) via --ds-scale",
     "No developer/internal wording in learner-facing screens",
-    "Learning analytics and TOEIC seven-part progress remain visible and accessible"
+    "Learning analytics and TOEIC seven-part progress remain visible and accessible",
+    "Legacy CSS variable names are generated aliases of canonical semantic tokens, never independent values",
+    "Selected and active states preserve component geometry and typography",
+    "Responsive validation uses a declared viewport matrix, including narrow phones and tablet orientations"
   ],
   "cssVariables": {
     "--ds-font-family": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Noto Sans\", Arial, sans-serif",
@@ -116,7 +119,18 @@
     "--ds-color-skill-listening-ink": "#0F5C41",
     "--ds-color-skill-listening-bar": "#5CCB9B",
     "--ds-color-focus": "#1B4F85",
-    "--ds-shadow-current-group": "0 0 0 2px color-mix(in srgb, var(--ds-color-brand) 12%, transparent)"
+    "--ds-shadow-current-group": "0 0 0 2px color-mix(in srgb, var(--ds-color-brand) 12%, transparent)",
+    "--ds-focus-ring": "0 0 0 3px color-mix(in srgb, var(--ds-color-focus) 24%, transparent)",
+    "--ds-text": "var(--ds-font-body)",
+    "--ds-text-sm": "var(--ds-font-support)",
+    "--ds-text-xs": "var(--ds-font-meta)",
+    "--ds-line": "var(--ds-line-body)",
+    "--ds-touch": "var(--ds-touch-target)",
+    "--ds-radius-sm": "var(--ds-radius-control)",
+    "--ds-radius-md": "var(--ds-radius-card)",
+    "--ds-radius-lg": "var(--ds-radius-panel)",
+    "--ds-border": "var(--ds-color-border)",
+    "--ds-focus": "var(--ds-focus-ring)"
   },
   "breakpoints": {
     "phoneMaxPx": 640,
@@ -156,5 +170,5 @@
     "metadataBadge": "--ds-font-meta",
     "compactRowAction": "--ds-font-action-compact"
   },
-  "profileRevision": "3.1.0"
+  "profileRevision": "3.2.0"
 }

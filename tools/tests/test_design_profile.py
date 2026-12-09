@@ -83,5 +83,23 @@ class DesignProfileTests(unittest.TestCase):
         self.assertIn("DESIGN_LEGACY_FONT_FLOOR", self.css)
 
 
+    def test_legacy_aliases_are_profile_generated_and_point_to_semantic_tokens(self):
+        variables = self.profile["cssVariables"]
+        expected = {
+            "--ds-text": "var(--ds-font-body)",
+            "--ds-text-sm": "var(--ds-font-support)",
+            "--ds-text-xs": "var(--ds-font-meta)",
+            "--ds-line": "var(--ds-line-body)",
+            "--ds-touch": "var(--ds-touch-target)",
+            "--ds-border": "var(--ds-color-border)",
+            "--ds-focus": "var(--ds-focus-ring)",
+            "--ds-radius-sm": "var(--ds-radius-control)",
+            "--ds-radius-md": "var(--ds-radius-card)",
+            "--ds-radius-lg": "var(--ds-radius-panel)",
+        }
+        for token, value in expected.items():
+            self.assertEqual(variables.get(token), value, token)
+        self.assertEqual(self.profile["profileRevision"], "3.2.0")
+
 if __name__ == "__main__":
     unittest.main()

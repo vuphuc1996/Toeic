@@ -56,7 +56,8 @@ class DesignSystemTests(unittest.TestCase):
     def test_touch_controls_and_reduced_motion_are_supported(self):
         self.assertIn("@media (pointer: coarse)", CSS)
         self.assertIn("@media (prefers-reduced-motion: reduce)", CSS)
-        self.assertIn("--ds-touch: 44px", CSS)
+        self.assertIn("--ds-touch: var(--ds-touch-target)", CSS)
+        self.assertIn("--ds-touch-target: 48px", CSS)
 
     def test_page_and_modal_effects_are_short_and_reduced_motion_safe(self):
         self.assertIn(".page.active { animation: ds-page-in", CSS)
@@ -141,6 +142,16 @@ class DesignSystemTests(unittest.TestCase):
         self.assertIn("grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr))", CSS)
         self.assertRegex(CSS, r"@media \(max-width: 1100px\)[\s\S]*?\.mock-mode-grid \{ grid-template-columns: repeat\(2, minmax\(0, 1fr\)\); ")
         self.assertRegex(CSS, r"\.practice-mode-tile small \{ font-size: var\(--ds-font-support\) !important")
+
+    def test_generated_profile_is_the_only_owner_of_legacy_design_aliases(self):
+        roots = re.findall(r":root\\s*\\{([^{}]*)\\}", CSS)
+        self.assertEqual(len(roots), 2, "only the generated profile block and compatibility alias block may define :root tokens")
+        self.assertNotIn("--ds-content-max: 1600px", CSS)
+        self.assertNotIn("--ds-touch: 44px", CSS)
+        self.assertNotIn("--ds-border: #bcc9d8", CSS)
+        self.assertIn("--ds-content-max: 1440px", CSS)
+        self.assertIn("--ds-border: var(--ds-color-border)", CSS)
+        self.assertIn("--ds-focus: var(--ds-focus-ring)", CSS)
 
 if __name__ == "__main__":
     unittest.main()

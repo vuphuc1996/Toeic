@@ -2703,7 +2703,7 @@ body #page-dictionary .topic-disc-copy > small {
 
 /* Vocabulary selection uses a slightly darker neutral fill and crisp border without changing typography. */
 body #page-dictionary .topic-disc.active {
-  border:1.5px solid var(--ds-color-brand)!important;
+  border:1px solid var(--ds-color-brand)!important;
   background:#e8edf5!important;
   box-shadow:0 0 0 1px var(--ds-color-brand),0 4px 12px rgba(20,48,90,.065)!important;
 }
