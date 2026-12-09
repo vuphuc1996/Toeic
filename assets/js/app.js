@@ -5899,6 +5899,7 @@ function renderDeviceGreeting(){
   const greeting=$('#deviceGreeting');
   if(!greeting)return;
   const profile=detectDeviceProfile();
+  document.body.dataset.deviceType=profile.device==='Điện thoại'?'phone':profile.device==='Máy tính bảng'?'tablet':'desktop';
   const name=$('#deviceGreetingName');
   const platform=$('#deviceGreetingPlatform');
   const use=$('#deviceGreetingIcon use');
