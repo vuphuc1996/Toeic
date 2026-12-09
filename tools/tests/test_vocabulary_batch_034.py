@@ -179,7 +179,9 @@ class VocabularyBatch034Tests(unittest.TestCase):
         report = report_path.read_text(encoding="utf-8")
         self.assertIn("40/40", report)
         self.assertIn("B1 +3 · B2 +30 · C1 +7", report)
-        self.assertIn("1,434 total canonical",    def test_batch_034_records_remain_in_their_original_append_positions(self):
+        self.assertIn("1,434 total canonical", report)
+
+    def test_batch_034_records_remain_in_their_original_append_positions(self):
         # The historical per-letter counts describe the shard immediately after
         # Batch 034 was appended. Later IPA/editorial releases may legitimately
         # change earlier row content, so their old Git blob hashes are audit
@@ -205,9 +207,7 @@ class VocabularyBatch034Tests(unittest.TestCase):
                 self.assertEqual([row["id"] for row in current_batch_slice], batch_ids)
                 self.assertEqual(len({row["id"] for row in current_batch_slice}), len(batch_ids))
 
-_suffix)
-
-    def test_current_canonical_baseline_matches_all_vocabulary_ids(self):
+    def test_current_canonical_baseline_matches_all_vocabulary_ids(self):    def test_current_canonical_baseline_matches_all_vocabulary_ids(self):
         canonical_ids = sorted(self.canonical)
         self.assertEqual(len(canonical_ids), self.manifest["totalWords"])
         self.assertEqual(self.baseline["schemaVersion"], 1)
