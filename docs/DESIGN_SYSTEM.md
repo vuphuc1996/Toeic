@@ -4,7 +4,7 @@
 **Profile revision:** 3.1.0
 **Profile state:** owner-approved
 **Current app:** v2.96.6
-**Current Service Worker UI cache:** friendly-study-v84
+**Current Service Worker UI cache:** friendly-study-v85
 
 Visual governance — do not create design islands. One visual language is shared by all twelve modules. A module may have a different information architecture, but it must not invent another font family, palette, card shape, button system, shadow or spacing scale.
 
