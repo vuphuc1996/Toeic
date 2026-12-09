@@ -121,7 +121,12 @@ assert.match(friendlyCss,/top:calc\(54px \+ env\(safe-area-inset-top,0px\) \+ 10
 assert.match(friendlyCss,/right:max\(10px,env\(safe-area-inset-right,0px\)\)!important/,'Mobile action Toasts use the top-right safe area');
 assert.doesNotMatch(friendlyCss,/left:268px!important|right:82px!important|bottom:calc\(78px \+ env\(safe-area-inset-bottom,0px\)\)!important/,'Obsolete left/bottom Toast offsets are removed');
 assert.match(friendlyCss,/right:clamp\(10px,2vw,24px\)!important/,'Desktop action Toasts stay in the top-right corner');
-assert.match(sw,/friendly-study-v83/,'Service Worker UI cache revision is bumped without changing data version');
+const swRelease = sw.match(/^const VERSION = '([^']+)';$/m);
+const swUiCache = sw.match(/^const UI_CACHE_REVISION = 'friendly-study-v(\\d+)';$/m);
+assert.ok(swRelease, 'Service Worker application version is declared');
+assert.equal(swRelease[1], manifest.version, 'UI-only updates preserve the application/data release');
+assert.ok(swUiCache, 'Service Worker UI cache revision is declared');
+assert.ok(Number(swUiCache[1]) >= 84, 'Service Worker UI cache revision is advanced beyond the v83 baseline without changing data version');
 assert.match(friendlyCss,/body\[data-theme="friendly-study"\] \.topbar \{\s*position:relative;/,'Header is static within the fixed app shell, not an unnecessary sticky layer');
 assert.match(friendlyCss,/transform:none!important; -webkit-transform:none!important; will-change:auto!important/,'Header avoids transformed/backdrop compositor blur at the safe-area edge');
 assert.match(friendlyCss,/\.toast \{ pointer-events:none; \}/,'Toast message surfaces do not block the page behind them');
