@@ -116,4 +116,6 @@ assert.match(friendlyCss,/safe-area-inset-top/,'header fills the mobile safe are
 assert.match(friendlyCss,/grid-template-columns:minmax\(0,1fr\) auto/,'mobile header removes the hidden install column');
 assert.match(friendlyCss,/pointer-events:none/,'Toast region does not intercept clicks outside Toast cards');
 assert.match(sw,/friendly-study-v81/,'Service Worker UI cache revision is bumped without changing data version');
+assert.match(friendlyCss,/\.toast \{ pointer-events:none; \}/,'Toast message surfaces do not block the page behind them');
+assert.match(friendlyCss,/\.toast-actions,[\s\S]*?\.toast-close \{ pointer-events:auto; \}/,'Toast action buttons and close control remain interactive');
 console.log('PASS: full A–Z CEFR, Part 5 fail-closed validation, legacy CEFR preservation and fixed-10 preview planning contracts.');

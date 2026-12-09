@@ -3333,3 +3333,10 @@ body[data-theme="friendly-study"] .mock-score-dial small { font-size:7px; line-h
   body[data-theme="friendly-study"] .mock-score-dial small { font-size:6.5px; }
 }
 body[data-theme="friendly-study"] #page-data .data-panel { opacity:1!important; transform:none!important; }
+
+/* Toast messages are non-blocking; only their actual controls consume pointer input. */
+body[data-theme="friendly-study"] .toast { pointer-events:none; }
+body[data-theme="friendly-study"] .toast-content { pointer-events:none; }
+body[data-theme="friendly-study"] .toast-actions,
+body[data-theme="friendly-study"] .toast-action-button,
+body[data-theme="friendly-study"] .toast-close { pointer-events:auto; }
