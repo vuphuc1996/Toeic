@@ -205,3 +205,9 @@ assert.match(html, /<h2>Chọn dạng ôn tập<\/h2>/, "Practice mode panel use
 assert.match(html, /<h2><svg class="ui-icon"><use href="#icon-trending"><\/use><\/svg> Từ cần củng cố<\/h2>/, "Weak-word panel uses a section heading");
 assert.match(html, /<strong id="fontScaleTitle">2\. Cỡ chữ<\/strong>/, "Settings accordion summary owns the font-size section label");
 assert.doesNotMatch(html, /<h[1-6][^>]*id="fontScaleTitle"/, "Settings does not repeat its accordion summary as a nested heading");
+
+
+assert.doesNotMatch(html, /<b aria-hidden="true">(?:🎯|🔤|✍️|🧩|🏷️|🔗|↔️|📝)<\/b>/, "Practice mode cards use the shared SVG icon sprite");
+assert.match(html, /class="flash-welcome-art"[^>]*>\s*<svg class="ui-icon"><use href="#icon-brain"><\/use><\/svg>/, "Flashcard welcome uses a stable SVG brain icon");
+assert.match(html, /class="mock-hero-meta"><span><svg class="ui-icon"><use href="#icon-headphones"><\/use><\/svg> 100 Listening<\/span><span><svg class="ui-icon"><use href="#icon-file-text"><\/use><\/svg> 100 Reading<\/span>/, "Mock Listening/Reading labels use consistent SVG icons");
+assert.doesNotMatch(html, /<span>♫ 100 Listening<\/span>|<span>▤ 100 Reading<\/span>/, "Mock metadata no longer uses platform-specific glyph icons");

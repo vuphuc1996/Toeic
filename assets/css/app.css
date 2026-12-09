@@ -910,6 +910,14 @@ button{touch-action:manipulation}
 .practice-mode-panel{padding:18px;min-width:0}.practice-mode-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#edf5ff;color:#3877b5;font-weight:900}
 .practice-mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:15px}
 .practice-mode-tile{display:flex;align-items:center;gap:10px;min-width:0;min-height:66px;padding:10px;border:1px solid #e5ebf2;border-radius:12px;background:#fff;text-align:left;color:#3e5875;transition:border-color .18s,background .18s,box-shadow .18s}
+
+.practice-mode-tile>b .ui-icon{width:18px;height:18px}
+.flash-welcome-art>.ui-icon{width:82px;height:82px}
+.flash-welcome-art span .ui-icon{width:28px;height:28px}
+.flash-welcome-art b .ui-icon{width:32px;height:32px}
+.mock-hero-meta span .ui-icon{width:13px;height:13px;vertical-align:middle;margin-right:5px}
+.empty-state>div .ui-icon{width:28px;height:28px}
+
 .practice-mode-tile>b{display:grid;place-items:center;flex:0 0 36px;width:36px;height:36px;border-radius:10px;background:#f1f5fa;font-size:17px}
 .practice-mode-tile>span{display:grid;gap:3px;min-width:0}.practice-mode-tile strong{font-size:11px;color:#294b70}.practice-mode-tile small{font-size:9px;line-height:1.35;color:#8191a4;overflow-wrap:anywhere}
 .practice-mode-tile:hover,.practice-mode-tile.is-selected{border-color:#9dbfe2;background:#f4f8fd;box-shadow:0 0 0 2px #dceafb}.practice-mode-tile.is-selected>b{background:#dcecff;color:#245b91}
