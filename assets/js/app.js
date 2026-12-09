@@ -3349,7 +3349,7 @@ function bindEvents(){
     }
   },true);
   $$('[data-page]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.page)));
-  $('[data-menu-toggle]').forEach(b=>b.addEventListener('click',()=>openMobileGroupMenu(b.dataset.menuToggle,b)));
+  $$('[data-menu-toggle]').forEach(b=>b.addEventListener('click',()=>openMobileGroupMenu(b.dataset.menuToggle,b)));
   $('#mobileGroupMenu')?.addEventListener('click',e=>{
     if(e.target.closest('[data-group-close]')){closeMobileGroupMenu(true);return;}
     const item=e.target.closest('[data-group-page]');
