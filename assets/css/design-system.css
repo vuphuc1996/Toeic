@@ -3,7 +3,7 @@
  * Shared visual rules for phone, tablet, laptop and desktop.
  * Keep feature-specific behavior in app.css; this file owns common scale and responsive guardrails.
  */
-:root {
+html {
   color-scheme: light;
 }
 

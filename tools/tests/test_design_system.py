@@ -144,7 +144,7 @@ class DesignSystemTests(unittest.TestCase):
         self.assertRegex(CSS, r"\.practice-mode-tile small \{ font-size: var\(--ds-font-support\) !important")
 
     def test_generated_profile_is_the_only_owner_of_legacy_design_aliases(self):
-        roots = re.findall(r":root\\s*\\{([^{}]*)\\}", CSS)
+        roots = re.findall(r":root\s*\{([^{}]*)\}", CSS)
         self.assertEqual(len(roots), 2, "only the generated profile block and compatibility alias block may define :root tokens")
         self.assertNotIn("--ds-content-max: 1600px", CSS)
         self.assertNotIn("--ds-touch: 44px", CSS)
