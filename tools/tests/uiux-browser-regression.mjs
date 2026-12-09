@@ -806,7 +806,9 @@ try {
       const nav=document.querySelector('.side-nav');
       const last=nav?.querySelector('[data-page="data"]');
       if(!nav||!last)return null;
-      nav.scrollTop=nav.scrollHeight;
+      // The shared shell enables smooth scrolling globally. Make this geometry probe
+      // deterministic so it measures the final rail position, not an animation frame.
+      nav.scrollTo({top:nav.scrollHeight,behavior:'instant'});
       return new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>{
         const navRect=nav.getBoundingClientRect(),lastRect=last.getBoundingClientRect();
         resolve({
