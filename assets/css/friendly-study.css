@@ -3280,7 +3280,7 @@ body[data-theme="friendly-study"] .topbar::after { content:none!important; displ
   body[data-theme="friendly-study"] .topbar .topbar-actions[data-responsive-header-layout="mobile"] .install-guide-trigger,
   body[data-theme="friendly-study"] .topbar .topbar-actions[data-responsive-header-layout="mobile"] #installButton { display:none!important; grid-column:auto!important; width:0!important; min-width:0!important; height:0!important; padding:0!important; border:0!important; }
   body[data-theme="friendly-study"] .topbar .topbar-actions[data-responsive-header-layout="mobile"] .device-greeting { grid-column:2!important; flex:0 0 auto!important; width:auto; min-width:34px; min-height:34px; padding:2px 5px; justify-content:center; }
-  body[data-theme="friendly-study"] .topbar .topbar-actions[data-responsive-header-layout="mobile"][data-device-greeting-mode="icon"] .device-greeting { width:34px!important; min-width:34px!important; max-width:34px!important; padding:2px!important; }
+  body[data-theme="friendly-study"] .topbar .topbar-actions[data-responsive-header-layout="mobile"][data-device-greeting-mode="icon"] .device-greeting { width:38px!important; min-width:38px!important; max-width:38px!important; height:38px; min-height:38px; padding:0!important; }
   body[data-theme="friendly-study"] .topbar .topbar-actions[data-responsive-header-layout="mobile"][data-device-greeting-mode="icon"] .device-greeting-copy { display:none!important; }
 }
 @media(max-width:380px) {

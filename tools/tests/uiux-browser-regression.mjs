@@ -430,6 +430,7 @@ try {
       assert.equal(layout.headerGreetingMode,'icon',width+'px narrow portrait uses icon-only greeting');
       assert.equal(layout.headerGreetingCopyDisplay,'none',width+'px narrow portrait hides greeting and OS text');
       assert.ok(layout.headerDeviceWidth>=36&&layout.headerDeviceWidth<=42,width+'px icon-only device marker stays compact; got '+layout.headerDeviceWidth);
+      assert.equal(layout.headerGridColumns.trim().split(/\\s+/).slice(-2).join(' '),'0px 38px',width+'px hidden install column is zero-width and device icon is 38px');
     }else{
       assert.equal(layout.headerGreetingMode,'full',width+'px roomy/landscape header retains the full greeting');
       assert.notEqual(layout.headerGreetingCopyDisplay,'none',width+'px roomy/landscape header retains device text');
