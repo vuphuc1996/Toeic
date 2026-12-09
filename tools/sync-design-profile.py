@@ -83,7 +83,7 @@ def expected_legacy_floor(profile: dict) -> tuple[str, int]:
     ordered = sorted(selectors)
     lines = [
         FLOOR_START,
-        "/* Generated from fixed sub-caption font rules in app.css. Do not hand-edit. */",
+        "/* Generated from fixed sub-caption font rules in application stylesheets. Do not hand-edit. */",
         "body :where(",
     ]
     for index, selector in enumerate(ordered):

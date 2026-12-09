@@ -1028,7 +1028,7 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 }
 .dictionary-filter-summary{display:flex;align-items:center;justify-content:space-between;gap:9px;min-width:0;min-height:40px;padding:8px 11px;border:1px solid var(--ds-color-border);border-radius:11px;background:var(--ds-color-surface);color:var(--ds-color-ink);cursor:pointer;list-style:none}
 .dictionary-filter-summary::-webkit-details-marker{display:none}
-.dictionary-filter-summary strong{flex:0 0 auto;font-size:calc(12px - .5pt)}
+.dictionary-filter-summary strong{flex:0 0 auto;font-size:var(--ds-font-meta)}
 .dictionary-filter-summary>span:nth-child(2){min-width:0;overflow:hidden;color:var(--ds-color-muted);font-size:var(--ds-font-meta);text-align:right;text-overflow:ellipsis;white-space:nowrap}
 .dictionary-filter-chevron{display:grid;place-items:center;flex:0 0 22px;width:22px;height:22px;border:1px solid var(--ds-color-border);border-radius:7px;color:var(--ds-color-muted);font-size:15px;line-height:1;transition:transform 150ms ease}
 .dictionary-filter-disclosure[open] .dictionary-filter-chevron{transform:rotate(180deg)}

@@ -820,7 +820,7 @@ body :where(
 }
 
 /* DESIGN_LEGACY_FONT_FLOOR:BEGIN */
-/* Generated from fixed sub-caption font rules in app.css. Do not hand-edit. */
+/* Generated from fixed sub-caption font rules in application stylesheets. Do not hand-edit. */
 body :where(
   .advance-count-label,
   .advance-countdown,.advance-count-label,
