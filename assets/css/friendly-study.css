@@ -2815,7 +2815,7 @@ html, body {
   flex:0 0 var(--ds-topbar-height,70px);
   position:relative;
   top:auto;
-  z-index:16;
+  z-index:var(--ds-z-header);
 }
 #page-content.page-stack {
   flex:1 1 auto;

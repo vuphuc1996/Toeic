@@ -182,5 +182,15 @@ class DesignSystemTests(unittest.TestCase):
         self.assertIsNotNone(current)
         self.assertNotIn("font-weight", current.group(1))
 
+    def test_overlay_stack_uses_profile_owned_semantic_z_index_tokens(self):
+        combined = APP_CSS + DESIGN_CSS + FRIENDLY_CSS
+        for token in (
+            "--ds-z-modal", "--ds-z-header", "--ds-z-sidebar", "--ds-z-mobile-navigation",
+            "--ds-z-robot-buddy", "--ds-z-learning-focus", "--ds-z-mobile-sheet",
+            "--ds-z-toast", "--ds-z-assessment-result", "--ds-z-skip-link",
+            "--ds-z-install-prompt", "--ds-z-update-notice", "--ds-z-global-search",
+        ):
+            self.assertIn("z-index:var(" + token + ")", combined, token)
+
 if __name__ == "__main__":
     unittest.main()

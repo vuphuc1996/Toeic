@@ -161,7 +161,7 @@ button:disabled,
   position: absolute;
   left: var(--ds-space-3);
   top: -100px;
-  z-index: 100;
+  z-index:var(--ds-z-skip-link);
   padding: var(--ds-space-3) var(--ds-space-4);
   border-radius: var(--ds-radius-control);
   background: var(--ds-color-brand-deep);
@@ -352,7 +352,7 @@ img, svg, video, canvas { max-width: 100%; }
     box-shadow: 0 -5px 20px rgba(24,47,79,.055);
     backdrop-filter: blur(14px) saturate(1.2);
     -webkit-backdrop-filter: blur(14px) saturate(1.2);
-    z-index: 40;
+    z-index:var(--ds-z-mobile-navigation);
   }
   .mobile-bottom-nav button { min-width: 0; min-height: 48px; gap: 3px; padding: 3px 1px; }
   .mobile-bottom-nav button span { display: grid; place-items: center; height: 22px; font-size: 17px; }
@@ -1957,7 +1957,7 @@ body :where(.mock-exam-brand strong, .mock-exam-timer span,
   .topbar {
     position: sticky;
     top: 0;
-    z-index: 12;
+    z-index:var(--ds-z-header);
     min-height: 62px;
     height: 62px;
     gap: 10px;
@@ -1992,7 +1992,7 @@ body :where(.mock-exam-brand strong, .mock-exam-timer span,
     box-shadow: var(--ds-shadow-card);
     backdrop-filter: blur(14px) saturate(1.2);
     -webkit-backdrop-filter: blur(14px) saturate(1.2);
-    z-index: 40;
+    z-index:var(--ds-z-mobile-navigation);
   }
   .mobile-bottom-nav button {
     min-width: 0;

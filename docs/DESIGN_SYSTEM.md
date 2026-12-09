@@ -1,7 +1,7 @@
 # Friendly Study — Design System & UI Governance
 
 **Canonical profile:** design/design-profile.json
-**Profile revision:** 3.2.0
+**Profile revision:** 3.3.0
 **Profile state:** owner-approved
 **Current app:** v2.96.6
 **Current Service Worker UI cache:** friendly-study-v78
@@ -85,6 +85,10 @@ No module-specific font and no downloaded font are allowed. Scalable values mult
 | Statistics | --ds-font-stat | clamp(22px, 3vw, 30px) | 1.20 |
 
 Keep ordinary supporting text within 62ch and reading copy within 68ch. Long essential copy wraps; it is not ellipsized to preserve card geometry.
+
+## 3.1 Overlay and stacking order
+
+Overlay depth is defined by semantic profile tokens, not scattered numeric `z-index` literals. Header/sidebar/navigation, Robot Buddy, focus surface, mobile sheet, toast, result, update and global-search layers have declared positions in `design/design-profile.json`. Local decorative stacking inside a component may still use small local values when it does not compete with a page-level surface.
 
 ## 4. Spacing, grid, radius and elevation
 
