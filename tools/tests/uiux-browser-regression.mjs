@@ -826,6 +826,8 @@ try {
 
   // Tablet orientation switch: landscape uses the eleven-route icon rail; portrait uses the five-item bottom bar.
   await page.setViewportSize({width:700,height:320});
+  await page.waitForFunction(()=>document.body.dataset.viewportOrientation==='landscape',{timeout:2500});
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
   const tabletLandscapeNav=await page.evaluate(()=>{
     const sidebar=document.querySelector('.sidebar'),bottom=document.querySelector('.mobile-bottom-nav');
     return {orientation:document.body.dataset.viewportOrientation,sidebarDisplay:getComputedStyle(sidebar).display,sidebarWidth:sidebar.getBoundingClientRect().width,
