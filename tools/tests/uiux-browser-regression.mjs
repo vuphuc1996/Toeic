@@ -1427,6 +1427,16 @@ try {
   assert.equal(phoneReturnedPortrait.bottomDisplay,'grid','returning phone to portrait preserves the bottom navigation');
   assert.equal(phoneReturnedPortrait.sidebarDisplay,'none','returning phone to portrait keeps the side rail hidden');
 
+  const dictionaryNavButton=page.locator('.mobile-bottom-nav [data-page="dictionary"]');
+  const dictionaryNavBounds=await dictionaryNavButton.boundingBox();
+  assert.ok(dictionaryNavBounds&&dictionaryNavBounds.x>=0&&dictionaryNavBounds.y>=0&&
+    dictionaryNavBounds.x+dictionaryNavBounds.width<=390&&dictionaryNavBounds.y+dictionaryNavBounds.height<=844,
+    'returning phone navigation hit-area remains aligned inside the viewport');
+  await dictionaryNavButton.click();
+  await page.waitForFunction(()=>document.querySelector('#page-dictionary')?.classList.contains('active'),{timeout:5000});
+  assert.equal(await page.locator('#page-dictionary').isVisible(),true,
+    'bottom navigation responds immediately after portrait-landscape-portrait rotation without a refresh tap');
+
   const sessionToastProbe=await page.evaluate(()=>{
     const host=document.querySelector('.toast-region'),toast=document.createElement('div');
     toast.className='toast has-actions';toast.textContent='Phiên học đang dở';
