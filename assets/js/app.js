@@ -3333,10 +3333,8 @@ function bindResponsiveHeaderLayout(){
   const scheduleApply=()=>{
     if(refreshFrame)window.cancelAnimationFrame(refreshFrame);
     refreshFrame=window.requestAnimationFrame(()=>{
-      refreshFrame=window.requestAnimationFrame(()=>{
-        refreshFrame=0;
-        apply();
-      });
+      refreshFrame=0;
+      apply();
     });
   };
   apply();
