@@ -117,6 +117,8 @@ assert.match(friendlyCss,/grid-template-columns:minmax\(0,1fr\) auto/,'mobile he
 assert.match(friendlyCss,/pointer-events:none/,'Toast region does not intercept clicks outside Toast cards');
 assert.match(friendlyCss,/body\[data-theme="friendly-study"\] \.toast-region \.toast \{ pointer-events:none!important; \}/,'Toast card message surface allows clicks through to the page');
 assert.match(friendlyCss,/\.toast-region \.toast-close \{ pointer-events:auto!important; \}/,'Toast close control stays clickable');
+assert.match(friendlyCss,/bottom:calc\(78px \+ env\(safe-area-inset-bottom,0px\)\)/,'Mobile Toasts stay above the bottom navigation and away from Robot Buddy');
+assert.match(friendlyCss,/left:268px!important/,'Desktop Toasts are offset from the fixed sidebar and Robot Buddy area');
 assert.match(sw,/friendly-study-v81/,'Service Worker UI cache revision is bumped without changing data version');
 assert.match(friendlyCss,/\.toast \{ pointer-events:none; \}/,'Toast message surfaces do not block the page behind them');
 assert.match(friendlyCss,/\.toast-actions,[\s\S]*?\.toast-close \{ pointer-events:auto; \}/,'Toast action buttons and close control remain interactive');

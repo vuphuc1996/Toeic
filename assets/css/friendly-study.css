@@ -3347,3 +3347,21 @@ body[data-theme="friendly-study"] .toast-region .toast-content { pointer-events:
 body[data-theme="friendly-study"] .toast-region .toast-actions,
 body[data-theme="friendly-study"] .toast-region .toast-action-button,
 body[data-theme="friendly-study"] .toast-region .toast-close { pointer-events:auto!important; }
+
+/* Toasts sit opposite the Robot Buddy panel so neither close control is obscured. */
+body[data-theme="friendly-study"] .toast-region {
+  top:auto!important; bottom:20px!important; left:268px!important; right:auto!important;
+  width:min(460px,calc(100vw - 292px))!important;
+}
+@media(min-width:641px) and (max-width:850px) {
+  body[data-theme="friendly-study"] .toast-region {
+    left:92px!important; right:auto!important; width:min(440px,calc(100vw - 116px))!important;
+  }
+}
+@media(max-width:640px) {
+  body[data-theme="friendly-study"] .toast-region {
+    top:auto!important; left:10px!important; right:82px!important;
+    bottom:calc(78px + env(safe-area-inset-bottom,0px))!important;
+    width:auto!important; max-width:none!important;
+  }
+}
