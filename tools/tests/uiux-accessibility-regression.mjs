@@ -213,6 +213,6 @@ assert.doesNotMatch(html, /<span>♫ 100 Listening<\/span>|<span>▤ 100 Reading
 
 
 assert.match(html, /mock-hero-meta"><span><svg class="ui-icon" aria-hidden="true"><use href="#icon-headphones"><\/use><\/svg> 100 Listening/,'Mock hero icons are decorative and accessible');
-assert.match(html, /<span><svg class="ui-icon" aria-hidden="true"><use href="#icon-file-text"><\\/use><\\/svg> 100 Reading<\\/span>/,'Mock Reading icon uses the shared SVG sprite');
+assert.ok(html.includes('<span><svg class="ui-icon" aria-hidden="true"><use href="#icon-file-text"></use></svg> 100 Reading</span>'), "Mock Reading icon uses the shared SVG sprite");
 assert.match(app, /class="listening-wave" aria-hidden="true"><svg class="ui-icon"><use href="#icon-volume-2"><\/use><\/svg><\/span>/,'Listening player waveform uses the shared SVG icon sprite');
 assert.doesNotMatch(app, /class="listening-wave">♫<\/span>/,'Listening player does not use a platform-dependent music glyph');
