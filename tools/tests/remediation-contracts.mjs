@@ -122,7 +122,7 @@ assert.match(friendlyCss,/right:max\(10px,env\(safe-area-inset-right,0px\)\)!imp
 assert.doesNotMatch(friendlyCss,/left:268px!important|right:82px!important|bottom:calc\(78px \+ env\(safe-area-inset-bottom,0px\)\)!important/,'Obsolete left/bottom Toast offsets are removed');
 assert.match(friendlyCss,/right:clamp\(10px,2vw,24px\)!important/,'Desktop action Toasts stay in the top-right corner');
 const swRelease = sw.match(/^const VERSION = '([^']+)';$/m);
-const swUiCache = sw.match(/^const UI_CACHE_REVISION = 'friendly-study-v(\\d+)';$/m);
+const swUiCache = sw.match(/^const UI_CACHE_REVISION = 'friendly-study-v(\d+)';$/m);
 assert.ok(swRelease, 'Service Worker application version is declared');
 assert.equal(swRelease[1], manifest.version, 'UI-only updates preserve the application/data release');
 assert.ok(swUiCache, 'Service Worker UI cache revision is declared');
