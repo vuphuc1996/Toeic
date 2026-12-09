@@ -209,10 +209,10 @@ assert.doesNotMatch(html, /<h[1-6][^>]*id="fontScaleTitle"/, "Settings does not 
 
 assert.doesNotMatch(html, /<b aria-hidden="true">(?:🎯|🔤|✍️|🧩|🏷️|🔗|↔️|📝)<\/b>/, "Practice mode cards use the shared SVG icon sprite");
 assert.match(html, /class="flash-welcome-art"[^>]*>\s*<svg class="ui-icon"><use href="#icon-brain"><\/use><\/svg>/, "Flashcard welcome uses a stable SVG brain icon");
-assert.match(html, /class="mock-hero-meta"><span><svg class="ui-icon"><use href="#icon-headphones"><\/use><\/svg> 100 Listening<\/span><span><svg class="ui-icon"><use href="#icon-file-text"><\/use><\/svg> 100 Reading<\/span>/, "Mock Listening/Reading labels use consistent SVG icons");
 assert.doesNotMatch(html, /<span>♫ 100 Listening<\/span>|<span>▤ 100 Reading<\/span>/, "Mock metadata no longer uses platform-specific glyph icons");
 
 
 assert.match(html, /mock-hero-meta"><span><svg class="ui-icon" aria-hidden="true"><use href="#icon-headphones"><\/use><\/svg> 100 Listening/,'Mock hero icons are decorative and accessible');
+assert.match(html, /<span><svg class="ui-icon" aria-hidden="true"><use href="#icon-file-text"><\\/use><\\/svg> 100 Reading<\\/span>/,'Mock Reading icon uses the shared SVG sprite');
 assert.match(app, /class="listening-wave" aria-hidden="true"><svg class="ui-icon"><use href="#icon-volume-2"><\/use><\/svg><\/span>/,'Listening player waveform uses the shared SVG icon sprite');
 assert.doesNotMatch(app, /class="listening-wave">♫<\/span>/,'Listening player does not use a platform-dependent music glyph');
