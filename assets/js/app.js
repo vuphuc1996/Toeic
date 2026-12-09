@@ -3311,7 +3311,15 @@ function bindResponsiveHeaderLayout(){
   const hostProperties=['display','grid-template-columns','justify-content','align-items','width','min-width','max-width','flex','gap'];
   const childProperties=['display','grid-column','flex','flex-grow','flex-shrink','flex-basis','width','min-width','max-width','height'];
   const clearProperties=(node,properties)=>node&&properties.forEach(property=>node.style.removeProperty(property));
+  let refreshFrame=0;
+  const syncViewportHeight=()=>{
+    const height=Number(window.visualViewport?.height||window.innerHeight);
+    if(Number.isFinite(height)&&height>0){
+      document.documentElement.style.setProperty('--app-viewport-height',`${Math.round(height)}px`);
+    }
+  };
   const apply=()=>{
+    syncViewportHeight();
     clearProperties(host,hostProperties);
     clearProperties(host.querySelector('.global-search'),childProperties);
     clearProperties(host.querySelector('.device-greeting'),childProperties);
@@ -3322,16 +3330,28 @@ function bindResponsiveHeaderLayout(){
     const railWidth=Math.round(host.getBoundingClientRect().width);
     host.dataset.deviceGreetingMode=compactPortrait.matches||railWidth<340?'icon':'full';
   };
+  const scheduleApply=()=>{
+    if(refreshFrame)window.cancelAnimationFrame(refreshFrame);
+    refreshFrame=window.requestAnimationFrame(()=>{
+      refreshFrame=window.requestAnimationFrame(()=>{
+        refreshFrame=0;
+        apply();
+      });
+    });
+  };
   apply();
   [tablet,mobile,portrait,compactPortrait].forEach(query=>{
-    if(typeof query.addEventListener==='function')query.addEventListener('change',apply);
-    else query.addListener?.(apply);
+    if(typeof query.addEventListener==='function')query.addEventListener('change',scheduleApply);
+    else query.addListener?.(scheduleApply);
   });
   if(typeof ResizeObserver!=='undefined'){
-    const observer=new ResizeObserver(apply);
+    const observer=new ResizeObserver(scheduleApply);
     observer.observe(host);
   }
-  window.addEventListener('resize',apply,{passive:true});
+  window.addEventListener('resize',scheduleApply,{passive:true});
+  window.addEventListener('orientationchange',scheduleApply,{passive:true});
+  window.addEventListener('pageshow',scheduleApply);
+  window.visualViewport?.addEventListener('resize',scheduleApply,{passive:true});
 }
 const SCROLL_REVEAL_SELECTOR='.page > .panel:not(.data-panel),.page > .toeic-progress-panel,.page .level-meter-panel,.page .metric-card,.page .topic-disc,.page .toeic-part-card';
 function observeScrollReveal(root){
