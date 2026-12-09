@@ -182,6 +182,6 @@ for(const trigger of mobileMenuTriggers){
   assert.match(trigger,/aria-controls="mobileGroupMenu"/,'Mobile sheet trigger references its controlled dialog');
 }
 assert.match(html,/<section class="mobile-group-sheet" role="dialog" aria-modal="true" aria-labelledby="mobileGroupTitle"/,'Mobile sheet dialog has a programmatic label');
-assert.match(app,/function closeMobileGroupMenu\\(restoreFocus=false\\)/,'Mobile sheet has one stateful close helper');
-assert.match(app,/function handleMobileGroupMenuKeydown\\(event\\)/,'Mobile sheet traps keyboard focus and supports Escape');
-assert.match(app,/setAttribute\\('aria-expanded',String\\(button===mobileGroupMenuOpener\\)\\)/,'Mobile sheet synchronizes expanded state with its active trigger');
+assert.ok(app.includes('function closeMobileGroupMenu(restoreFocus=false)'), 'Mobile sheet has one stateful close helper');
+assert.ok(app.includes('function handleMobileGroupMenuKeydown(event)'), 'Mobile sheet traps keyboard focus and supports Escape');
+assert.ok(app.includes("setAttribute('aria-expanded',String(button===mobileGroupMenuOpener))"), 'Mobile sheet synchronizes expanded state with its active trigger');

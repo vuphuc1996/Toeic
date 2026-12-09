@@ -2625,7 +2625,7 @@ function openMobileGroupMenu(group,opener=null){
   if(!data)return;
   if(mobileGroupMenuOpener&&mobileGroupMenuOpener!==opener)mobileGroupMenuOpener.setAttribute('aria-expanded','false');
   mobileGroupMenuOpener=opener||document.querySelector(`[data-menu-toggle="${group}"]`);
-  $('[data-menu-toggle]').forEach(button=>button.setAttribute('aria-expanded',String(button===mobileGroupMenuOpener)));
+  $$('[data-menu-toggle]').forEach(button=>button.setAttribute('aria-expanded',String(button===mobileGroupMenuOpener)));
   title.textContent=data.title;
   options.innerHTML=data.items.map(([page,label,desc])=>`<button type="button" class="mobile-group-option" data-group-page="${page}"><strong>${label}</strong><small>${desc}</small><span aria-hidden="true">→</span></button>`).join('');
   menu.hidden=false;
