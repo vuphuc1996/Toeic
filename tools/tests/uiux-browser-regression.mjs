@@ -813,6 +813,13 @@ try {
           clientHeight:nav.clientHeight,
           scrollHeight:nav.scrollHeight,
           overflowY:getComputedStyle(nav).overflowY,
+          scrollTop:nav.scrollTop,
+          maxScrollTop:nav.scrollHeight-nav.clientHeight,
+          navTop:navRect.top,navBottom:navRect.bottom,
+          lastTop:lastRect.top,lastBottom:lastRect.bottom,
+          sidebarHeight:document.querySelector('.sidebar')?.getBoundingClientRect().height||0,
+          cssViewportHeight:parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--app-viewport-height'))||0,
+          visualViewportHeight:window.visualViewport?.height||0,innerHeight:window.innerHeight,
           lastItemVisible:lastRect.top>=navRect.top-1&&lastRect.bottom<=navRect.bottom+1
         });
       })));
@@ -821,7 +828,7 @@ try {
     assert.equal(rail.itemCount,11,`${vp.width}x${vp.height}: all eleven consolidated navigation routes must remain present`);
     assert.ok(rail.scrollHeight>rail.clientHeight,`${vp.width}x${vp.height}: short tablet rail should have a scrollable content area`);
     assert.ok(['auto','scroll'].includes(rail.overflowY),`${vp.width}x${vp.height}: tablet navigation rail must allow vertical scrolling`);
-    assert.equal(rail.lastItemVisible,true,`${vp.width}x${vp.height}: final navigation destination must be reachable by scrolling the rail`);
+    assert.equal(rail.lastItemVisible,true,vp.width+'x'+vp.height+': final navigation destination must be reachable by scrolling the rail: '+JSON.stringify(rail));
   }
 
   // Tablet orientation switch: landscape uses the eleven-route icon rail; portrait uses the five-item bottom bar.
