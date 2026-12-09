@@ -11,6 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PROFILE_PATH = ROOT / "design" / "design-profile.json"
 CSS_PATH = ROOT / "assets" / "css" / "design-system.css"
+FRIENDLY_CSS = ROOT / "assets" / "css" / "friendly-study.css"
 SYNC_SPEC = importlib.util.spec_from_file_location("sync_design_profile", ROOT / "tools" / "sync-design-profile.py")
 SYNC_MODULE = importlib.util.module_from_spec(SYNC_SPEC)
 SYNC_SPEC.loader.exec_module(SYNC_MODULE)

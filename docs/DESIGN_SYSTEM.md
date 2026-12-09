@@ -8,6 +8,10 @@
 
 One visual language is shared by all twelve modules. A module may have a different information architecture, but it must not invent another font family, palette, card shape, button system, shadow or spacing scale.
 
+## Visual governance — do not create design islands
+
+All twelve modules share one visual language. New modules must use the canonical profile and shared components; a feature-specific stylesheet may own layout, but it may not introduce a second palette, typography scale, shadow, radius, or interaction-state system.
+
 ## 1. Source of truth
 
 design/design-profile.json is the canonical editable parameter file. assets/css/design-system.css receives synchronized profile tokens. Do not hand-edit the generated profile token block.
@@ -18,6 +22,10 @@ Run:
 
 New UI must use semantic design tokens. CSS owns layout geometry. JavaScript may expose state such as viewport orientation, but it must not force grid tracks, widths, display modes or inline layout dimensions.
 
+
+## 2. Typography and readability guardrails
+
+13 px is the enforced lower limit for fixed legacy typography declarations. Intentional compact metadata is expressed with named profile roles such as `--ds-font-meta`; do not encode small type as new fixed pixel values in feature CSS. The synchronization check scans `app.css`, `design-system.css` and `friendly-study.css` and verifies the generated legacy floor.
 
 ## 2.1 Compatibility aliases and ownership
 
