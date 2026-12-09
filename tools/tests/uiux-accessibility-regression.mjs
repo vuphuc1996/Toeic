@@ -188,6 +188,7 @@ assert.ok(app.includes('topic-disc-heading-line'), 'Dictionary topic renderer ow
 assert.ok(html.includes('<label class="flash-topic-search"><span aria-hidden="true"><svg class="ui-icon"><use href="#icon-search"></use></svg></span><input'), 'Flashcard search uses the shared SVG search icon, not a platform-dependent glyph');
 assert.doesNotMatch(html, /44 hành trình chủ đề/, 'Flashcard topic journey count is not hard-coded into learner-facing copy');
 assert.ok(app.includes('function closeMobileGroupMenu(restoreFocus=false)'), 'Mobile sheet has one stateful close helper');
+assert.ok(app.includes("$('[data-menu-toggle]').forEach"), 'Both mobile sheet triggers are bound through the collection helper');
 assert.ok(app.includes('function handleMobileGroupMenuKeydown(event)'), 'Mobile sheet traps keyboard focus and supports Escape');
 assert.ok(app.includes("setAttribute('aria-expanded',String(button===mobileGroupMenuOpener))"), 'Mobile sheet synchronizes expanded state with its active trigger');
 
