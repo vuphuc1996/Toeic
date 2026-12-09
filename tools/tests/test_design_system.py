@@ -229,8 +229,8 @@ class DesignSystemTests(unittest.TestCase):
 
     def test_every_css_custom_property_reference_has_profile_or_runtime_ownership(self):
         combined = APP_CSS + CSS + FRIENDLY_CSS
-        declared = set(re.findall(r"(--[a-z0-9_-]+)\\s*:", combined))
-        referenced = set(re.findall(r"var\\(\\s*(--[a-z0-9_-]+)", combined))
+        declared = set(re.findall(r"(--[a-z0-9_-]+)\s*:", combined))
+        referenced = set(re.findall(r"var\(\s*(--[a-z0-9_-]+)", combined))
         profile = json.loads((ROOT / "design" / "design-profile.json").read_text(encoding="utf-8"))
         runtime = {"--score-value", "--confetti-x", "--confetti-rotation", "--confetti-delay"}
         missing = referenced - declared - set(profile["cssVariables"]) - runtime
