@@ -16,7 +16,7 @@ h1,h2,h3,.page-heading h1,.panel-header h2,.panel-header h3,.metric-card strong,
 .sidebar { background:var(--ds-color-surface); border-color:var(--ds-color-border); }
 .sidebar-caption,.nav-group-label { color:var(--ds-color-muted); font-size:var(--ds-font-caption); }
 .nav-item { min-height:var(--ds-touch-target); border-radius:var(--ds-radius-control); color:var(--ds-color-muted); }
-.nav-item.active { background:var(--ds-color-brand-soft); color:var(--ds-color-brand); font-weight:700; }
+.nav-item.active { background:var(--ds-color-brand-soft); color:var(--ds-color-brand); }
 .topbar { background:var(--ds-color-surface); border-color:var(--ds-color-border); }
 .breadcrumb,.device-greeting-copy em { color:var(--ds-color-muted); }
 .panel,.metric-card,.toeic-progress-panel { background:var(--ds-color-surface); border:var(--ds-border-width) solid var(--ds-color-border); border-radius:var(--ds-radius-card); box-shadow:var(--ds-shadow-card); }

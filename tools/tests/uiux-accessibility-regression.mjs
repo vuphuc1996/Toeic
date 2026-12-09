@@ -190,3 +190,9 @@ assert.doesNotMatch(html, /44 hành trình chủ đề/, 'Flashcard topic journe
 assert.ok(app.includes('function closeMobileGroupMenu(restoreFocus=false)'), 'Mobile sheet has one stateful close helper');
 assert.ok(app.includes('function handleMobileGroupMenuKeydown(event)'), 'Mobile sheet traps keyboard focus and supports Escape');
 assert.ok(app.includes("setAttribute('aria-expanded',String(button===mobileGroupMenuOpener))"), 'Mobile sheet synchronizes expanded state with its active trigger');
+
+
+assert.doesNotMatch(appCss, /\.nav-item\.active\{[^}]*font-weight/, "Sidebar selection preserves base typography");
+assert.doesNotMatch(design, /\.mobile-bottom-nav button\.active\s*\{[^}]*font-weight/, "Bottom navigation selection preserves base typography");
+assert.doesNotMatch(friendly, /\.nav-item\.active\s*\{[^}]*font-weight/, "Friendly Study nav selection does not add weight");
+assert.doesNotMatch(design, /\.mobile-bottom-nav button\.active span\s*\{[^}]*transform/, "Bottom navigation selection does not shift its icon");

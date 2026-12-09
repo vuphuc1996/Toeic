@@ -358,8 +358,7 @@ img, svg, video, canvas { max-width: 100%; }
   .mobile-bottom-nav button span { display: grid; place-items: center; height: 22px; font-size: 17px; }
   .mobile-bottom-nav .ui-icon { width: 20px; height: 20px; }
   .mobile-bottom-nav button small { font-size: var(--ds-font-nav-caption); line-height: 1.2; white-space: nowrap; }
-  .mobile-bottom-nav button.active { color: var(--navy); font-weight: 750; }
-  .mobile-bottom-nav button.active span { transform: translateY(-1px); }
+  .mobile-bottom-nav button.active { color: var(--navy); }
   .modal-layer { padding: 8px 8px calc(8px + env(safe-area-inset-bottom)); }
   .modal { max-height: calc(92dvh - env(safe-area-inset-top)); overflow: auto; }
 }
@@ -1944,7 +1943,7 @@ body :where(.mock-exam-brand strong, .mock-exam-timer span,
   .mobile-bottom-nav button span { display: grid; place-items: center; height: 22px; font-size: var(--ds-font-support); }
   .mobile-bottom-nav .ui-icon { width: 21px; height: 21px; }
   .mobile-bottom-nav button small { font-size: var(--ds-font-nav-caption); line-height: 1.2; white-space: nowrap; }
-  .mobile-bottom-nav button.active { color: var(--ds-color-brand); font-weight: 700; }
+  .mobile-bottom-nav button.active { color: var(--ds-color-brand); }
   .app-footer { position: static; display: flex; gap: 10px; padding: 12px 18px calc(16px + env(safe-area-inset-bottom)); }
   .quick-help { right: 12px; bottom: calc(78px + env(safe-area-inset-bottom)); }
   .quick-help-panel { width: min(400px, calc(100vw - 24px)); max-height: min(68dvh, 620px); }
