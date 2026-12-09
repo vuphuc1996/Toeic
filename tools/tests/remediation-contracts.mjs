@@ -130,6 +130,8 @@ assert.match(friendlyCss,/\.toast-actions,[\s\S]*?\.toast-close \{ pointer-event
 assert.match(app,/window\.addEventListener\('orientationchange',scheduleApply/,'Orientation changes schedule responsive header updates');
 assert.match(app,/window\.visualViewport\?\.addEventListener\('resize',scheduleApply/,'Visual viewport resize schedules responsive header updates');
 assert.match(app,/--app-viewport-height/,'Application shell height follows the current visual viewport');
+assert.match(app,/document\.body\.dataset\.deviceType=profile\.device==='Điện thoại'\?'phone'/,'Phone identity is retained for landscape layouts wider than 640px');
+assert.match(friendlyCss,/@media screen and \(orientation:landscape\) and \(max-height:600px\) and \(max-width:1100px\)/,'Wide phone landscape keeps touch navigation instead of a desktop side rail');
 assert.match(friendlyCss,/@media screen and \(orientation:portrait\) and \(min-width:641px\) and \(max-width:850px\)/,'Tablet portrait navigation works from CSS orientation before JS');
 assert.match(friendlyCss,/@media screen and \(orientation:landscape\) and \(min-width:641px\) and \(max-width:850px\)/,'Tablet landscape navigation works from CSS orientation before JS');
 assert.match(friendlyCss,/\.topbar::before[\s\S]*?background:#fff!important[\s\S]*?backdrop-filter:none!important/,'Header safe-area backing is fully opaque without blur');
