@@ -346,6 +346,28 @@ try {
       width+'px desktop A–Z tile must not horizontally overflow: '+JSON.stringify(tileMeasurement));
     await largeTileCount.evaluate((el,value)=>{el.textContent=value;},originalCount);
   }
+  // Compact alphabet chips also have to contain five-digit counts on narrow phones and tablets.
+  for(const width of [320,360,390,430,641,744,768,820,834,1024]){
+    await page.setViewportSize({width,height:900});
+    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+    const compactCount=page.locator('#dictionaryAlphabetRail .dictionary-letter-chip[data-letter="A"] small').first();
+    const originalCount=await compactCount.textContent();
+    await compactCount.evaluate(el=>{el.textContent='10.000';});
+    const measurement=await compactCount.evaluate(el=>{
+      const chip=el.closest('button');
+      const textRange=document.createRange();
+      textRange.selectNodeContents(el);
+      const textRect=textRange.getBoundingClientRect();
+      const rect=chip.getBoundingClientRect();
+      return {visible:rect.width>0,textLeft:textRect.left,textRight:textRect.right,left:rect.left,right:rect.right,width:chip.clientWidth,scrollWidth:chip.scrollWidth,font:getComputedStyle(el).fontSize};
+    });
+    assert.ok(measurement.visible,width+'px compact alphabet chip must be visible for count measurement');
+    assert.ok(measurement.textLeft>=measurement.left-1&&measurement.textRight<=measurement.right+1,
+      width+'px mobile/tablet five-digit count must stay inside its chip: '+JSON.stringify(measurement));
+    assert.ok(measurement.scrollWidth<=measurement.width+1,
+      width+'px mobile/tablet chip must not horizontally overflow: '+JSON.stringify(measurement));
+    await compactCount.evaluate((el,value)=>{el.textContent=value;},originalCount);
+  }
   await page.setViewportSize({width:1366,height:900});
 
   // Selecting a topic changes surface/border colour, not typography or border geometry.
