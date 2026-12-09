@@ -116,10 +116,25 @@ class DesignProfileTests(unittest.TestCase):
             "--ds-z-install-prompt": "110",
             "--ds-z-update-notice": "140",
             "--ds-z-global-search": "150",
+            "--ds-z-modal": "4",
+            "--ds-z-footer": "5",
+            "--ds-z-mock-header": "8",
+            "--ds-z-header": "16",
+            "--ds-z-sidebar": "20",
+            "--ds-z-mobile-navigation": "40",
+            "--ds-z-robot-buddy": "45",
+            "--ds-z-learning-focus": "62",
+            "--ds-z-mobile-sheet": "70",
+            "--ds-z-toast": "80",
+            "--ds-z-assessment-result": "92",
+            "--ds-z-skip-link": "100",
+            "--ds-z-install-prompt": "110",
+            "--ds-z-update-notice": "140",
+            "--ds-z-global-search": "150",
         }
         for token, value in expected.items():
             self.assertEqual(variables.get(token), value, token)
-        self.assertEqual(self.profile["profileRevision"], "3.2.0")
+        self.assertEqual(self.profile["profileRevision"], "3.3.0")
 
 if __name__ == "__main__":
     unittest.main()
