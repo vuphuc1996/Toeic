@@ -1462,12 +1462,10 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 /* UI/UX closure — candidate responsive Dictionary, topic hierarchy and touch ergonomics. */
 #page-dictionary .topic-disc{grid-template-columns:31px minmax(0,1fr) 21px;align-items:center;min-width:0;min-height:72px;gap:8px;overflow:hidden}
 #page-dictionary .topic-disc-copy{display:grid;grid-template-columns:minmax(0,1fr);align-content:center;justify-self:stretch;justify-items:start;gap:3px;width:100%;min-width:0;max-width:100%;overflow:hidden}
-#page-dictionary .topic-disc-copy > .topic-disc-title{display:block;width:100%;min-width:0;max-width:100%;margin:0;overflow:hidden;color:var(--ds-color-brand-deep);font-size:var(--ds-font-label);font-weight:800;line-height:1.28;white-space:normal;overflow-wrap:anywhere;text-overflow:ellipsis}
-#page-dictionary .topic-disc-copy > .topic-disc-count{display:inline-flex;align-items:center;justify-self:start;width:max-content;min-width:0;max-width:100%;margin:0;padding:2px 7px;overflow:hidden;border:1px solid var(--ds-color-border);border-radius:999px;background:var(--ds-color-brand-soft);color:var(--ds-color-brand)!important;font-size:var(--ds-font-meta);font-weight:800;line-height:1.25;white-space:nowrap;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
 #page-dictionary .topic-disc-copy > small{display:block;width:100%;min-width:0;max-width:100%;margin:0;overflow:hidden;color:var(--ds-color-muted);font-size:var(--ds-font-support);line-height:1.3;white-space:nowrap;text-overflow:ellipsis;-webkit-line-clamp:unset}
 #page-dictionary .topic-disc-indicator{position:relative;z-index:2;justify-self:end;align-self:center;flex:0 0 21px;width:21px;height:21px}
-@media(max-width:1120px){#page-dictionary .topic-disc{grid-template-columns:30px minmax(0,1fr);min-height:76px;gap:7px;padding:8px}#page-dictionary .topic-disc-indicator{display:none}#page-dictionary .topic-disc-copy > .topic-disc-title{font-size:var(--ds-font-label)}#page-dictionary .topic-disc-copy > small{font-size:var(--ds-font-caption)}}
-@media(max-width:640px){#page-dictionary .topic-disc{min-height:78px;grid-template-columns:28px minmax(0,1fr);gap:6px;padding:7px}#page-dictionary .topic-disc-icon{width:28px;height:28px}#page-dictionary .topic-disc-copy > .topic-disc-title{font-size:var(--ds-font-label);line-height:1.25}#page-dictionary .topic-disc-copy > .topic-disc-count{font-size:var(--ds-font-meta)}
+@media(max-width:1120px){#page-dictionary .topic-disc{grid-template-columns:30px minmax(0,1fr);min-height:76px;gap:7px;padding:8px}#page-dictionary .topic-disc-indicator{display:none}#page-dictionary .topic-disc-copy > small{font-size:var(--ds-font-caption)}}
+@media(max-width:640px){#page-dictionary .topic-disc{min-height:78px;grid-template-columns:28px minmax(0,1fr);gap:6px;padding:7px}#page-dictionary .topic-disc-icon{width:28px;height:28px}
 #page-dictionary .topic-disc-copy > small{font-size:var(--ds-font-caption)}}
 @media(max-width:380px){#page-dictionary .topic-disc{grid-template-columns:30px minmax(0,1fr) 20px;min-height:76px;padding:9px}#page-dictionary .topic-disc-indicator{display:grid;width:20px;height:20px}}
 /* Keep the 9 × 3 dictionary grid, but raise the old sub-10px labels. */
@@ -1498,10 +1496,6 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 /* Put the mobile Mock question map after the live question area, not before Question 1. */
 @media(max-width:640px){.mock-exam-layout{grid-template-columns:minmax(0,1fr)}.mock-exam-main{grid-column:1;grid-row:1;min-width:0}.mock-question-sidebar{grid-column:1;grid-row:2;position:static!important;top:auto!important;width:100%;max-height:none}.mock-question-map{grid-template-columns:repeat(5,minmax(0,1fr));max-height:220px;overflow:auto}}
 @media(prefers-reduced-motion:reduce){.inline-disclosure-chevron{transition:none}}
-
-/* Shared typography closure — learner-facing captions use the canonical caption token. */
-#page-dictionary .topic-disc-copy>.topic-disc-title{font-size:var(--ds-font-label)}
-#page-dictionary .topic-disc-copy>.topic-disc-count{font-size:var(--ds-font-meta)}
 #page-dictionary .topic-disc-copy>small{font-size:var(--ds-font-caption)}
 .dictionary-alphabet-grid .letter-mark,.dictionary-alphabet-grid .letter-count,.dictionary-alphabet-grid .letter-tile-all .letter-mark,.dictionary-alphabet-grid .letter-tile-all .letter-count{font-size:var(--ds-font-caption)}
 .dictionary-filter-summary strong,.dictionary-filter-label{font-size:var(--ds-font-label)}
