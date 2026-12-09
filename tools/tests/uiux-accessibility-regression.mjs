@@ -197,3 +197,11 @@ assert.doesNotMatch(appCss, /\.nav-item\.active\{[^}]*font-weight/, "Sidebar sel
 assert.doesNotMatch(design, /\.mobile-bottom-nav button\.active\s*\{[^}]*font-weight/, "Bottom navigation selection preserves base typography");
 assert.doesNotMatch(friendly, /\.nav-item\.active\s*\{[^}]*font-weight/, "Friendly Study nav selection does not add weight");
 assert.doesNotMatch(design, /\.mobile-bottom-nav button\.active span\s*\{[^}]*transform/, "Bottom navigation selection does not shift its icon");
+
+
+assert.match(html, /<h2 id="homeHeroTitle">/, "Home hero title uses the correct section heading level");
+assert.match(html, /<h2>Thước đo tiến độ từ vựng<\/h2>/, "Dashboard level meter is a section heading");
+assert.match(html, /<h2>Chọn dạng ôn tập<\/h2>/, "Practice mode panel uses a section heading");
+assert.match(html, /<h2><svg class="ui-icon"><use href="#icon-trending"><\/use><\/svg> Từ cần củng cố<\/h2>/, "Weak-word panel uses a section heading");
+assert.match(html, /<strong id="fontScaleTitle">2\. Cỡ chữ<\/strong>/, "Settings accordion summary owns the font-size section label");
+assert.doesNotMatch(html, /<h[1-6][^>]*id="fontScaleTitle"/, "Settings does not repeat its accordion summary as a nested heading");
