@@ -27,6 +27,16 @@ try{
   await page.waitForFunction(()=>document.querySelector('#mobileGroupMenu')?.hidden===false);
   assert.equal(await learningMenuTrigger.getAttribute('aria-expanded'),'true','Learning sheet trigger exposes its expanded state');
   assert.equal(await page.evaluate(()=>document.querySelector('#mobileGroupMenu')?.contains(document.activeElement)),true,'Opening Learning sheet moves focus into the dialog');
+  const groupDialog=page.locator('#mobileGroupMenu [role="dialog"]');
+  const closeMenuButton=groupDialog.locator('[data-group-close]').last();
+  const lastLearningOption=groupDialog.locator('[data-group-page]').last();
+  await page.keyboard.press('Shift+Tab');
+  assert.equal(await page.evaluate(()=>document.activeElement?.textContent?.includes('Cấu hình')),false,'Shift+Tab remains within the Learning dialog');
+  await page.keyboard.press('Shift+Tab');
+  assert.equal(await page.evaluate(()=>document.activeElement===document.querySelector('#mobileGroupMenu [data-group-page]:last-child')),true,'Shift+Tab wraps from the close button to the last Learning option');
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(()=>document.activeElement===document.querySelector('#mobileGroupMenu .mobile-group-sheet-head [data-group-close]')),true,'Tab wraps from the last Learning option to the dialog close button');
+
   await page.keyboard.press('Escape');
   await page.waitForFunction(()=>document.querySelector('#mobileGroupMenu')?.hidden===true);
   assert.equal(await learningMenuTrigger.getAttribute('aria-expanded'),'false','Escape restores collapsed state');
