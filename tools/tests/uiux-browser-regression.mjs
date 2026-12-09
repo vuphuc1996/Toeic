@@ -316,8 +316,63 @@ try {
   assert.ok(Math.abs(alphabetState.panelWidth-alphabetState.topicPanelWidth)<=2,'A-Z panel spans the same width as the topic panel');
   assert.equal(alphabetState.topicCountIconsClear,true,'topic counts stay clear of the action icon in every card');
 
-  for(const item of [[1366,2,1],[1280,2,1],[1024,1,0],[768,1,0],[390,1,0],[360,1,0],[320,1,0]]){
-    const width=item[0],expectedWorkspace=item[1],expectedTopics=item[2];
+  // Large desktop A–Z counts must stay inside each tile at every desktop/sidebar breakpoint.
+  for(const width of [1121,1180,1280,1440,1920]){
+    await page.setViewportSize({width,height:900});
+    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+    const largeTileCount=page.locator('#alphabetFilter [data-letter="A"] .letter-count').first();
+    const originalCount=await largeTileCount.textContent();
+    await largeTileCount.evaluate(el=>{el.textContent='10.000';});
+    const tileMeasurement=await largeTileCount.evaluate(el=>{
+      const tile=el.closest('button')||el.parentElement;
+      const range=document.createRange();
+      range.selectNodeContents(el);
+      const textRect=range.getBoundingClientRect();
+      const tileRect=tile.getBoundingClientRect();
+      return {
+        fontSize:getComputedStyle(el).fontSize,
+        textWidth:textRect.width,
+        textLeft:textRect.left,
+        textRight:textRect.right,
+        tileLeft:tileRect.left,
+        tileRight:tileRect.right,
+        tileWidth:tile.clientWidth,
+        tileScrollWidth:tile.scrollWidth
+      };
+    });
+    assert.ok(tileMeasurement.textWidth>0&&tileMeasurement.textLeft>=tileMeasurement.tileLeft-1&&tileMeasurement.textRight<=tileMeasurement.tileRight+1,
+      width+'px desktop five-digit A–Z count must fit inside its tile: '+JSON.stringify(tileMeasurement));
+    assert.ok(tileMeasurement.tileScrollWidth<=tileMeasurement.tileWidth+1,
+      width+'px desktop A–Z tile must not horizontally overflow: '+JSON.stringify(tileMeasurement));
+    await largeTileCount.evaluate((el,value)=>{el.textContent=value;},originalCount);
+  }
+  await page.setViewportSize({width:1366,height:900});
+
+  // Selecting a topic changes surface/border colour, not typography or border geometry.
+  const topicSelectionInvariant=await page.evaluate(()=>{
+    const selected=document.querySelector('#topicShowcase .topic-disc.active');
+    const normal=document.querySelector('#topicShowcase .topic-disc:not(.active)');
+    const read=card=>{
+      const title=card?.querySelector('.topic-disc-title');
+      const count=card?.querySelector('.topic-disc-count');
+      return {
+        titleSize:title?getComputedStyle(title).fontSize:'',
+        titleWeight:title?getComputedStyle(title).fontWeight:'',
+        countSize:count?getComputedStyle(count).fontSize:'',
+        countWeight:count?getComputedStyle(count).fontWeight:'',
+        borderWidth:parseFloat(getComputedStyle(card).borderTopWidth)
+      };
+    };
+    return {selected:read(selected),normal:read(normal)};
+  });
+  assert.equal(topicSelectionInvariant.selected.titleSize,topicSelectionInvariant.normal.titleSize,'topic selected state preserves title font size');
+  assert.equal(topicSelectionInvariant.selected.titleWeight,topicSelectionInvariant.normal.titleWeight,'topic selected state preserves title font weight');
+  assert.equal(topicSelectionInvariant.selected.countSize,topicSelectionInvariant.normal.countSize,'topic selected state preserves count font size');
+  assert.equal(topicSelectionInvariant.selected.countWeight,topicSelectionInvariant.normal.countWeight,'topic selected state preserves count font weight');
+  assert.equal(topicSelectionInvariant.selected.borderWidth,topicSelectionInvariant.normal.borderWidth,'topic selected state preserves border thickness');
+
+  for(const width of [320,360,390,430,641,744,768,820,834,1024,1180,1280,1366,1440,1920]){
+    const expectedWorkspace=width>=1121?2:1,expectedTopics=width>=1121?1:0;
     await page.setViewportSize({width,height:900});
     await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
     const layout=await page.evaluate(()=>{
@@ -426,8 +481,8 @@ try {
     assert.equal(layout.headerGridTrackCount,3,width+'px header uses 3 grid tracks');
     assert.equal(layout.headerInlineStyle,'none',width+'px header must not carry inline layout overrides');
     assert.ok(layout.headerDeviceDisplay!=='none',width+'px device identity remains visible across all viewports');
-    if(width<=768){
-      assert.equal(layout.headerGreetingMode,'icon',width+'px narrow portrait uses icon-only greeting');
+    if(width<=900){
+      assert.equal(layout.headerGreetingMode,'icon',width+'px compact portrait uses icon-only greeting');
       assert.equal(layout.headerGreetingCopyDisplay,'none',width+'px narrow portrait hides greeting and OS text');
       assert.ok(layout.headerDeviceWidth>=36&&layout.headerDeviceWidth<=42,width+'px icon-only device marker stays compact; got '+layout.headerDeviceWidth);
     }else{
