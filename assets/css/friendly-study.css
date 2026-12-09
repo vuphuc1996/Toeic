@@ -3226,3 +3226,28 @@ html, body {
     transition:none!important;
   }
 }
+
+
+/* Persistent Toast actions and module-health label hierarchy. */
+.toast.has-actions { width:min(560px,calc(100vw - 32px)); max-width:min(560px,calc(100vw - 32px)); align-items:flex-start; padding:14px 15px; }
+.toast-content { display:grid; flex:1; min-width:0; gap:10px; }
+.toast-message { line-height:1.55; }
+.toast-actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.toast-action-button {
+  min-height:34px; padding:7px 11px; border:1px solid var(--ds-color-border);
+  border-radius:var(--ds-radius-control); background:var(--ds-color-surface); color:var(--ds-color-ink);
+  font-family:inherit; font-size:var(--ds-font-caption); font-weight:600; line-height:1.25; cursor:pointer;
+}
+.toast-action-button.is-primary { border-color:var(--ds-color-brand); background:var(--ds-color-brand); color:#fff; }
+.toast-action-button.is-danger { border-color:var(--ds-color-danger); background:var(--ds-color-danger-soft); color:var(--ds-color-danger-ink); }
+.toast-action-button:disabled { opacity:.6; cursor:wait; }
+.toast.warning { border-color:var(--ds-color-warning); background:var(--ds-color-warning-soft); color:var(--ds-color-warning-ink); }
+.toast.info { border-color:var(--ds-color-brand); background:var(--ds-color-brand-soft); }
+.data-module-chip > div { display:grid; min-width:0; gap:3px; }
+.data-module-chip strong { display:block; line-height:1.35; }
+.data-module-chip small { display:block; line-height:1.4; overflow-wrap:anywhere; }
+@media(max-width:640px) {
+  .toast.has-actions { width:100%; max-width:100%; }
+  .toast-actions { gap:6px; }
+  .toast-action-button { flex:1 1 auto; }
+}

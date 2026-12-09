@@ -3,6 +3,15 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 
 const appSource = fs.readFileSync(new URL('../../assets/js/app.js', import.meta.url), 'utf8');
+assert.match(appSource,/class="data-module-health-list"/,'Data Management uses the stylesheet-backed grid class');
+assert.match(appSource,/SCROLL_REVEAL_SELECTOR=.*?level-meter-panel/,'learning meter is observed');
+assert.match(appSource,/function confirmToast\(/,'in-app confirmations use actionable Toasts');
+assert.equal(appSource.includes('window.confirm('),false,'no browser confirm dialogs remain');
+assert.equal(appSource.includes('if(!confirm('),false,'no bare browser confirm dialogs remain');
+assert.equal(appSource.includes('window.msg('),false,'no legacy window.msg calls remain');
+assert.equal(appSource.includes('windows.msg('),false,'no legacy windows.msg calls remain');
+assert.match(appSource,/function showResumableActivityToast\(/,'interrupted sessions use Toasts');
+assert.equal(appSource.includes('data-listening-stop'),false,'the old Listening Stop control is gone');
 const start = appSource.indexOf('let listeningPlaybackToken=0;');
 const end = appSource.indexOf('async function answerListeningQuestion(', start);
 assert.notEqual(start, -1, 'Listening/TTS implementation must exist');
@@ -40,6 +49,8 @@ let voices = [];
 let voicesLoading = false;
 let voiceCatalogReads = 0;
 let resumeCalls = 0;
+let pauseCalls = 0;
+const pauseToggleNode = { textContent: '', disabled: true, setAttribute() {} };
 const timerDurations = new Map();
 let currentUtterance = null;
 let holdGapTimers = false;
@@ -50,6 +61,7 @@ const speechSynthesis = {
   speaking: false,
   pending: false,
   paused: false,
+  pause() { pauseCalls++; this.paused = true; },
   resume() { resumeCalls++; this.paused = false; },
   speak(utterance) { spoken.push(utterance); currentUtterance = utterance; },
   cancel() {
@@ -77,7 +89,7 @@ const context = {
   state: { settings: { tts: { ...DEFAULT_TTS_SETTINGS } }, listening: [], listeningProgress: {}, readings: [], foundationListeningClips: [] },
   window: { speechSynthesis },
   SpeechSynthesisUtterance: MockUtterance,
-  $: selector => selector === '#listeningSpeed' ? speedNode : selector === '#ttsMaleVoice' ? maleVoiceSelect : selector === '#ttsFemaleVoice' ? femaleVoiceSelect : selector === '#ttsVoiceStatus' ? voiceStatusNode : selector.includes('data-reading-audio-status') ? readingAudioStatus : statusNode,
+  $: selector => selector === '#listeningSpeed' ? speedNode : selector === '#listeningPauseToggle' ? pauseToggleNode : selector === '#ttsMaleVoice' ? maleVoiceSelect : selector === '#ttsFemaleVoice' ? femaleVoiceSelect : selector === '#ttsVoiceStatus' ? voiceStatusNode : selector.includes('data-reading-audio-status') ? readingAudioStatus : statusNode,
   document: { createElement: () => ({ value: '', textContent: '' }), querySelectorAll: () => [] },
   escapeHtml: value => String(value ?? '').replaceAll('&', '&amp;').replaceAll('\"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;'),
   toast: message => { context.toasts.push(message); },
@@ -94,6 +106,7 @@ globalThis.__refreshSpeechVoiceSelectors = refreshSpeechVoiceSelectors;
 globalThis.__playListeningAudio = playListeningAudio;
 globalThis.__playListeningVocabulary = playListeningVocabulary;
 globalThis.__stopSpeech = stopSpeech;
+globalThis.__toggleListeningPlayback = toggleListeningPlayback;
 globalThis.__speakText = speakText;
 globalThis.__prepareSpeechEngine = prepareSpeechEngine;`, context, { timeout: 1000 });
 
@@ -158,6 +171,18 @@ assert.equal(spoken.length, noVoiceStart + 1, 'Part title must be queued synchro
 assert.equal(spoken[noVoiceStart].voice, null, 'system default voice is used when no English voice catalogue is published yet');
 assert.equal(spoken[noVoiceStart].lang, 'en-US', 'fallback retains the configured English locale');
 assert.ok(resumeCalls > 0, 'paused speech synthesis is resumed directly from the user action');
+const cancelCountBeforePause=cancelCalls;
+const pauseCountBefore=pauseCalls;
+const resumeCountBefore=resumeCalls;
+const queuedCountBeforePause=spoken.length;
+context.__toggleListeningPlayback();
+assert.equal(pauseCalls,pauseCountBefore+1,'Pause uses speechSynthesis.pause on the active utterance');
+assert.equal(speechSynthesis.paused,true,'the current utterance remains paused instead of being cancelled');
+assert.equal(cancelCalls,cancelCountBeforePause,'Pause must not call speechSynthesis.cancel');
+context.__toggleListeningPlayback();
+assert.equal(speechSynthesis.paused,false,'Play resumes the same active utterance');
+assert.equal(resumeCalls,resumeCountBefore+1,'Play uses speechSynthesis.resume');
+assert.equal(spoken.length,queuedCountBeforePause,'Resume does not enqueue the Part title again or restart from the beginning');
 await consumeSpeechSequence(noVoiceStart, ['Part 2: Question–Response','Now, listen to the question and choose the best response.','The default device voice should read this sentence.'], 'No-voice fallback');
 await noVoicePromise;
 assert.match(statusNode.textContent, /Đã phát xong/);
