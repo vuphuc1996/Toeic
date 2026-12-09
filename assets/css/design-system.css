@@ -559,20 +559,7 @@ img, svg, video, canvas { max-width: 100%; }
 }
 /* DESIGN_PROFILE_TOKENS:END */
 
-:root {
-  /* Legacy aliases are intentionally mapped to the canonical profile. */
-  --font: var(--ds-font-family);
-  --canvas: var(--ds-color-canvas);
-  --surface: var(--ds-color-surface);
-  --ink: var(--ds-color-ink);
-  --muted: var(--ds-color-muted);
-  --line: var(--ds-color-border);
-  --navy: var(--ds-color-brand-deep);
-  --navy-2: var(--ds-color-brand);
-  --blue-soft: var(--ds-color-brand-soft);
-  --radius: var(--ds-radius-card);
-  --panel-radius: var(--ds-radius-panel);
-}
+
 
 /* Global type hierarchy — every screen consumes the same semantic roles. */
 html { background: var(--ds-color-canvas); }

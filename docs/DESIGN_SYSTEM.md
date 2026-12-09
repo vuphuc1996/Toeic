@@ -1,7 +1,7 @@
 # Friendly Study — Design System & UI Governance
 
 **Canonical profile:** design/design-profile.json
-**Profile revision:** 3.3.0
+**Profile revision:** 3.4.0
 **Profile state:** owner-approved
 **Current app:** v2.96.6
 **Current Service Worker UI cache:** friendly-study-v78
@@ -21,7 +21,7 @@ New UI must use semantic design tokens. CSS owns layout geometry. JavaScript may
 
 ## 2.1 Compatibility aliases and ownership
 
-The canonical profile also generates the compatibility aliases used by older feature CSS. Names such as `--ds-touch`, `--ds-border`, `--ds-radius-sm/md/lg`, `--ds-focus`, and `--ds-text*` are aliases only; they must point to canonical `--ds-*` roles and must not carry a second hard-coded value in a separate `:root` block. The only permitted root blocks in `design-system.css` are the generated profile token block and the legacy non-token alias block.
+The canonical profile also generates the compatibility aliases used by older feature CSS. Names such as `--ds-touch`, `--ds-border`, `--ds-radius-sm/md/lg`, `--ds-focus`, and `--ds-text*` are aliases only; they must point to canonical `--ds-*` roles and must not carry a second hard-coded value in a separate `:root` block. The only permitted `:root` block in the three application stylesheets is the generated profile token block; compatibility aliases are part of that generated block, not a second root.
 
 The stylesheet order remains explicit while legacy CSS is being migrated: `app.css` supplies the compatibility baseline, `design-system.css` supplies shared primitives and profile tokens, and `friendly-study.css` supplies the current feature refinements. Do not wrap only one of these files in a cascade layer: normal and important declarations have different layer precedence. A layer migration must move all three sheets together and pass the browser matrix before it can replace this ordering.
 

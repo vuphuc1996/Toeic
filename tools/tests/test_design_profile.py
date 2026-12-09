@@ -116,6 +116,27 @@ class DesignProfileTests(unittest.TestCase):
             "--ds-z-install-prompt": "110",
             "--ds-z-update-notice": "140",
             "--ds-z-global-search": "150",
+            "--font": "var(--ds-font-family)",
+            "--canvas": "var(--ds-color-canvas)",
+            "--surface": "var(--ds-color-surface)",
+            "--ink": "var(--ds-color-ink)",
+            "--muted": "var(--ds-color-muted)",
+            "--line": "var(--ds-color-border)",
+            "--navy": "var(--ds-color-brand-deep)",
+            "--navy-2": "var(--ds-color-brand)",
+            "--blue-soft": "var(--ds-color-brand-soft)",
+            "--green": "var(--ds-color-success)",
+            "--red": "var(--ds-color-danger)",
+            "--shadow": "var(--ds-shadow-app-legacy)",
+            "--radius": "var(--ds-radius-card)",
+            "--toeic-body-size": "var(--ds-font-body)",
+            "--toeic-copy": "var(--ds-color-muted-strong)",
+            "--toeic-muted": "var(--ds-color-muted)",
+            "--page-gutter": "var(--ds-page-gutter)",
+            "--panel-gap": "clamp(var(--ds-space-3), 1.35vw, var(--ds-space-5))",
+            "--ds-radius-panel-compact": "clamp(11px, 1.1vw, 16px)",
+            "--panel-radius": "var(--ds-radius-panel-compact)",
+            "--control-height": "var(--ds-touch-target)",
             "--ds-z-modal": "4",
             "--ds-z-footer": "5",
             "--ds-z-mock-header": "8",
@@ -134,7 +155,7 @@ class DesignProfileTests(unittest.TestCase):
         }
         for token, value in expected.items():
             self.assertEqual(variables.get(token), value, token)
-        self.assertEqual(self.profile["profileRevision"], "3.3.0")
+        self.assertEqual(self.profile["profileRevision"], "3.4.0")
 
 if __name__ == "__main__":
     unittest.main()

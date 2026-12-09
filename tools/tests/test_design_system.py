@@ -145,7 +145,7 @@ class DesignSystemTests(unittest.TestCase):
 
     def test_generated_profile_is_the_only_owner_of_legacy_design_aliases(self):
         roots = re.findall(r":root\s*\{([^{}]*)\}", CSS)
-        self.assertEqual(len(roots), 2, "only the generated profile block and compatibility alias block may define :root tokens")
+        self.assertEqual(len(roots), 1, "only the generated profile block may define :root tokens")
         self.assertNotIn("--ds-content-max: 1600px", CSS)
         self.assertNotIn("--ds-touch: 44px", CSS)
         self.assertNotIn("--ds-border: #bcc9d8", CSS)
@@ -191,6 +191,17 @@ class DesignSystemTests(unittest.TestCase):
             "--ds-z-install-prompt", "--ds-z-update-notice", "--ds-z-global-search",
         ):
             self.assertIn("z-index:var(" + token + ")", combined, token)
+
+    def test_legacy_css_roots_are_removed_and_profile_owns_all_compatibility_aliases(self):
+        self.assertEqual(len(re.findall(r":root\\s*\\{", APP_CSS)), 0)
+        self.assertEqual(len(re.findall(r":root\\s*\\{", FRIENDLY_CSS)), 0)
+        self.assertEqual(len(re.findall(r":root\\s*\\{", CSS)), 1)
+        profile = json.loads((ROOT / "design" / "design-profile.json").read_text(encoding="utf-8"))
+        for token in ("--font", "--canvas", "--surface", "--ink", "--muted", "--line", "--navy",
+                      "--navy-2", "--blue-soft", "--green", "--red", "--shadow", "--radius",
+                      "--toeic-body-size", "--toeic-copy", "--toeic-muted", "--page-gutter",
+                      "--panel-gap", "--panel-radius", "--control-height"):
+            self.assertIn(token, profile["cssVariables"], token)
 
 if __name__ == "__main__":
     unittest.main()
