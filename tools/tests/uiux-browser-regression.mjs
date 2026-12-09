@@ -363,7 +363,24 @@ try {
       const rect=chip.getBoundingClientRect();
       return {visible:rect.width>0,textLeft:textRect.left,textRight:textRect.right,left:rect.left,right:rect.right,width:chip.clientWidth,scrollWidth:chip.scrollWidth,font:getComputedStyle(el).fontSize};
     });
-    assert.ok(measurement.visible,width+'px compact alphabet chip must be visible for count measurement');
+    const railDebug=await page.evaluate(()=>{
+      const disclosure=document.querySelector('#dictionaryFilterDisclosure');
+      const body=disclosure?.querySelector('.dictionary-filter-body');
+      const rails=document.querySelector('#page-dictionary .dictionary-filter-rails');
+      const rail=document.querySelector('#dictionaryAlphabetRail');
+      const chip=rail?.querySelector('.dictionary-letter-chip[data-letter="A"]');
+      return {
+        disclosureExists:!!disclosure,disclosureOpen:!!disclosure?.open,
+        bodyDisplay:body?getComputedStyle(body).display:'',
+        bodyRects:body?.getClientRects().length||0,
+        railsDisplay:rails?getComputedStyle(rails).display:'',
+        railDisplay:rail?getComputedStyle(rail).display:'',
+        railChildren:rail?.children.length||0,
+        chipExists:!!chip,chipDisplay:chip?getComputedStyle(chip).display:'',
+        chipRect:chip?chip.getBoundingClientRect().toJSON():null
+      };
+    });
+    assert.ok(measurement.visible,width+'px compact alphabet chip must be visible for count measurement: '+JSON.stringify(railDebug));
     assert.ok(measurement.textLeft>=measurement.left-1&&measurement.textRight<=measurement.right+1,
       width+'px mobile/tablet five-digit count must stay inside its chip: '+JSON.stringify(measurement));
     assert.ok(measurement.scrollWidth<=measurement.width+1,
