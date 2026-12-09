@@ -824,8 +824,8 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 .dictionary-search-control{width:100%;min-width:0}
 .dictionary-advanced-filters{margin-top:10px}
 .dictionary-advanced-filters>summary{justify-content:space-between;min-height:46px}
-.dictionary-advanced-filters>summary strong{color:var(--ds-color-ink);font-size:12px}
-.dictionary-advanced-filters>summary span{color:var(--ds-color-muted);font-size:11px}
+.dictionary-advanced-filters>summary strong{color:var(--ds-color-ink);font-size:var(--ds-font-meta)}
+.dictionary-advanced-filters>summary span{color:var(--ds-color-muted);font-size:var(--ds-font-meta)}
 .dictionary-advanced-filters[open]{padding-bottom:12px}
 .dictionary-advanced-filters .filter-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:0 12px}
 .dictionary-advanced-filters .field{min-width:0}
@@ -840,13 +840,13 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 .data-backup-disclosure{margin-bottom:10px}
 .data-backup-summary{justify-content:space-between}
 .data-backup-content{display:grid;gap:10px;padding:0 15px 14px}
-.data-backup-content>p{margin:0;font-size:12px}
+.data-backup-content>p{margin:0;font-size:var(--ds-font-meta)}
 .data-backup-content .toolbar-actions{display:flex;flex-wrap:wrap;gap:8px}
 .data-backup-content #learnerBackupStatus{min-height:1.4em}
 .data-filter-disclosure{margin:10px 0}
 .data-filter-disclosure>summary{justify-content:flex-start;min-height:46px}
-.data-filter-disclosure>summary strong{color:var(--ds-color-ink);font-size:12px}
-.data-filter-disclosure>summary small{flex:1 1 auto;color:var(--ds-color-muted);font-size:11px}
+.data-filter-disclosure>summary strong{color:var(--ds-color-ink);font-size:var(--ds-font-meta)}
+.data-filter-disclosure>summary small{flex:1 1 auto;color:var(--ds-color-muted);font-size:var(--ds-font-meta)}
 .data-filter-disclosure[open]{padding-bottom:12px}
 .data-filter-disclosure .data-filter-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:0 12px}
 .data-filter-disclosure .field{min-width:0}
@@ -863,7 +863,7 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 .dictionary-alphabet-panel{gap:8px;padding:9px;margin:9px 0}
 .dictionary-alphabet-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
 .letter-tile{min-height:43px}
-.dictionary-section-note{font-size:10px}
+.dictionary-section-note{font-size:var(--ds-font-meta)}
 .dictionary-advanced-filters .filter-row,.data-filter-disclosure .data-filter-row{grid-template-columns:repeat(2,minmax(0,1fr))}
 .data-info-copy{padding-left:15px}
 .data-backup-content .toolbar-actions{display:grid;grid-template-columns:1fr}
@@ -1023,8 +1023,8 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
  .dictionary-alphabet-grid .letter-tile{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;width:100%;min-width:0;min-height:30px;height:30px;padding:2px;border-radius:7px}
  .dictionary-alphabet-grid .letter-mark{font-size:var(--ds-font-meta);line-height:1}
  .dictionary-alphabet-grid .letter-count{font-size:var(--ds-font-meta);line-height:1}
- .dictionary-alphabet-grid .letter-tile-all .letter-mark{font-size:8px}
- .dictionary-alphabet-grid .letter-tile-all .letter-count{font-size:7.5px}
+ .dictionary-alphabet-grid .letter-tile-all .letter-mark{font-size:var(--ds-font-meta)}
+ .dictionary-alphabet-grid .letter-tile-all .letter-count{font-size:var(--ds-font-meta)}
 }
 .dictionary-filter-summary{display:flex;align-items:center;justify-content:space-between;gap:9px;min-width:0;min-height:40px;padding:8px 11px;border:1px solid var(--ds-color-border);border-radius:11px;background:var(--ds-color-surface);color:var(--ds-color-ink);cursor:pointer;list-style:none}
 .dictionary-filter-summary::-webkit-details-marker{display:none}
@@ -1043,8 +1043,8 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
 .dictionary-filter-chip.selected,.dictionary-filter-chip.active{border-color:var(--ds-color-brand);background:var(--ds-color-brand-soft);color:var(--ds-color-brand);box-shadow:inset 0 0 0 1px var(--ds-color-brand)}
 .dictionary-filter-chip.selected small,.dictionary-filter-chip.active small{color:var(--ds-color-brand)}
 .dictionary-letter-rail .dictionary-filter-chip{justify-items:center;min-width:40px;max-width:48px;padding-inline:5px;text-align:center}
-.dictionary-letter-rail .dictionary-filter-chip>span{font-size:11px}
-.dictionary-letter-rail .dictionary-filter-chip small{font-size:8px}
+.dictionary-letter-rail .dictionary-filter-chip>span{font-size:var(--ds-font-meta)}
+.dictionary-letter-rail .dictionary-filter-chip small{font-size:var(--ds-font-meta)}
 .dictionary-result-scroll{overflow-x:hidden}
 .dictionary-result-scroll .word-table{width:100%;min-width:0;table-layout:fixed;border-collapse:separate;border-spacing:0}
 .dictionary-result-scroll .word-table th,.dictionary-result-scroll .word-table td{min-width:0;padding:8px 6px;font-size:calc(1em - 1pt);line-height:1.35;overflow-wrap:anywhere;word-break:normal;vertical-align:top}
@@ -1101,7 +1101,7 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
  .dictionary-filter-chip{min-height:34px}
  .dictionary-word-card{padding:9px}
 }
-@media(max-width:380px){.dictionary-word-pos{flex-basis:28%}.dictionary-filter-summary>span:nth-child(2){font-size:9px}}
+@media(max-width:380px){.dictionary-word-pos{flex-basis:28%}.dictionary-filter-summary>span:nth-child(2){font-size:var(--ds-font-meta)}}
 @media(prefers-reduced-motion:reduce){.dictionary-filter-chevron,.dictionary-filter-chip{transition:none}}
 
 
@@ -1115,8 +1115,8 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
  .dictionary-alphabet-grid .letter-tile{width:100%;min-width:0;max-width:none;min-height:30px;height:30px;padding:2px;gap:2px}
  .dictionary-alphabet-grid .letter-mark{font-size:var(--ds-font-meta);line-height:1.05}
  .dictionary-alphabet-grid .letter-count{font-size:var(--ds-font-meta);line-height:1.05;white-space:nowrap;font-variant-numeric:tabular-nums}
- .dictionary-alphabet-grid .letter-tile-all .letter-mark{font-size:8px}
- .dictionary-alphabet-grid .letter-tile-all .letter-count{font-size:7.5px}
+ .dictionary-alphabet-grid .letter-tile-all .letter-mark{font-size:var(--ds-font-meta)}
+ .dictionary-alphabet-grid .letter-tile-all .letter-count{font-size:var(--ds-font-meta)}
 }
 
 /* Topic counts stay inside the text column and never overlap the action icon. */
@@ -1154,9 +1154,9 @@ body[data-theme="friendly-study"] .ds-hero :where(a[href],button:not(:disabled),
  .data-info-disclosure>summary,.data-backup-disclosure>summary,.data-filter-disclosure>summary{min-height:54px;padding:10px 12px;gap:8px}
  .data-info-icon{flex:0 0 32px;width:32px;height:32px}
  .data-disclosure-chevron{flex-basis:30px;width:30px;height:30px}
- .data-filter-disclosure>summary small{max-width:120px;font-size:10px}
+ .data-filter-disclosure>summary small{max-width:120px;font-size:var(--ds-font-meta)}
 }
-@media(max-width:360px){.data-filter-disclosure>summary small{max-width:88px;font-size:9px}}
+@media(max-width:360px){.data-filter-disclosure>summary small{max-width:88px;font-size:var(--ds-font-meta)}}
 
 
 /* Candidate UI polish — product hierarchy, filter clarity and answer states. */

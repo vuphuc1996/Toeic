@@ -47,7 +47,7 @@ class DesignProfileTests(unittest.TestCase):
 
     def test_friendly_study_compact_text_uses_semantic_metadata_tokens(self):
         fixed_small = []
-        for declaration in re.finditer(r"font-size\s*:\s*([^;{}]+);", FRIENDLY_CSS.read_text(encoding="utf-8"), re.I):
+        for declaration in re.finditer(r"font-size\s*:\s*([^;{}]+)", FRIENDLY_CSS.read_text(encoding="utf-8"), re.I):
             value = declaration.group(1).strip()
             if "var(--ds-font-" in value or "var(--ds-text" in value:
                 continue
