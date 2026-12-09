@@ -806,12 +806,13 @@ try {
       const nav=document.querySelector('.side-nav');
       const last=nav?.querySelector('[data-page="data"]');
       if(!nav||!last)return null;
-      // The shared shell enables smooth scrolling globally. Make this geometry probe
-      // deterministic so it measures the final rail position, not an animation frame.
-      nav.scrollTo({top:nav.scrollHeight,behavior:'instant'});
+      // Make the geometry probe deterministic even when the global shell enables smooth scrolling.
+      const previousScrollBehavior=nav.style.scrollBehavior;
+      nav.style.scrollBehavior='auto';
+      nav.scrollTop=nav.scrollHeight;
       return new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>{
         const navRect=nav.getBoundingClientRect(),lastRect=last.getBoundingClientRect();
-        resolve({
+        const metrics={
           itemCount:nav.querySelectorAll('.nav-item').length,
           clientHeight:nav.clientHeight,
           scrollHeight:nav.scrollHeight,
@@ -824,7 +825,9 @@ try {
           cssViewportHeight:parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--app-viewport-height'))||0,
           visualViewportHeight:window.visualViewport?.height||0,innerHeight:window.innerHeight,
           lastItemVisible:lastRect.top>=navRect.top-1&&lastRect.bottom<=navRect.bottom+1
-        });
+        };
+        nav.style.scrollBehavior=previousScrollBehavior;
+        resolve(metrics);
       })));
     });
     assert.ok(rail,`${vp.width}x${vp.height}: tablet navigation rail must exist`);
