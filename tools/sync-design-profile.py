@@ -33,7 +33,7 @@ def expected_block(profile: dict) -> str:
         raise ValueError("cssVariables must be a non-empty object")
     lines = [START, ":root {"]
     for name, value in variables.items():
-        if not re.fullmatch(r"--ds-[a-z0-9-]+", name):
+        if not re.fullmatch(r"--[a-z][a-z0-9-]*", name):
             raise ValueError(f"invalid design token name: {name}")
         if not isinstance(value, str) or any(char in value for char in "{};") or "\n" in value:
             raise ValueError(f"invalid CSS token value for {name}")
