@@ -117,11 +117,20 @@ assert.match(friendlyCss,/grid-template-columns:minmax\(0,1fr\) auto/,'mobile he
 assert.match(friendlyCss,/pointer-events:none/,'Toast region does not intercept clicks outside Toast cards');
 assert.match(friendlyCss,/body\[data-theme="friendly-study"\] \.toast-region \.toast \{ pointer-events:none!important; \}/,'Toast card message surface allows clicks through to the page');
 assert.match(friendlyCss,/\.toast-region \.toast-close \{ pointer-events:auto!important; \}/,'Toast close control stays clickable');
-assert.match(friendlyCss,/bottom:calc\(78px \+ env\(safe-area-inset-bottom,0px\)\)/,'Mobile Toasts stay above the bottom navigation and away from Robot Buddy');
-assert.match(friendlyCss,/left:268px!important/,'Desktop Toasts are offset from the fixed sidebar and Robot Buddy area');
-assert.match(sw,/friendly-study-v82/,'Service Worker UI cache revision is bumped without changing data version');
+assert.match(friendlyCss,/top:calc\(54px \+ env\(safe-area-inset-top,0px\) \+ 10px\)!important/,'Mobile action Toasts appear below the opaque header');
+assert.match(friendlyCss,/right:max\(10px,env\(safe-area-inset-right,0px\)\)!important/,'Mobile action Toasts use the top-right safe area');
+assert.doesNotMatch(friendlyCss,/left:268px!important|right:82px!important|bottom:calc\(78px \+ env\(safe-area-inset-bottom,0px\)\)!important/,'Obsolete left/bottom Toast offsets are removed');
+assert.match(friendlyCss,/right:clamp\(10px,2vw,24px\)!important/,'Desktop action Toasts stay in the top-right corner');
+assert.match(sw,/friendly-study-v83/,'Service Worker UI cache revision is bumped without changing data version');
 assert.match(friendlyCss,/body\[data-theme="friendly-study"\] \.topbar \{\s*position:relative;/,'Header is static within the fixed app shell, not an unnecessary sticky layer');
 assert.match(friendlyCss,/transform:none!important; -webkit-transform:none!important; will-change:auto!important/,'Header avoids transformed/backdrop compositor blur at the safe-area edge');
 assert.match(friendlyCss,/\.toast \{ pointer-events:none; \}/,'Toast message surfaces do not block the page behind them');
 assert.match(friendlyCss,/\.toast-actions,[\s\S]*?\.toast-close \{ pointer-events:auto; \}/,'Toast action buttons and close control remain interactive');
+
+assert.match(app,/window\.addEventListener\('orientationchange',scheduleApply/,'Orientation changes schedule responsive header updates');
+assert.match(app,/window\.visualViewport\?\.addEventListener\('resize',scheduleApply/,'Visual viewport resize schedules responsive header updates');
+assert.match(app,/--app-viewport-height/,'Application shell height follows the current visual viewport');
+assert.match(friendlyCss,/@media screen and \(orientation:portrait\) and \(min-width:641px\) and \(max-width:850px\)/,'Tablet portrait navigation works from CSS orientation before JS');
+assert.match(friendlyCss,/@media screen and \(orientation:landscape\) and \(min-width:641px\) and \(max-width:850px\)/,'Tablet landscape navigation works from CSS orientation before JS');
+assert.match(friendlyCss,/\.topbar::before[\s\S]*?background:#fff!important[\s\S]*?backdrop-filter:none!important/,'Header safe-area backing is fully opaque without blur');
 console.log('PASS: full A–Z CEFR, Part 5 fail-closed validation, legacy CEFR preservation and fixed-10 preview planning contracts.');
