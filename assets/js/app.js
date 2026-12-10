@@ -1891,8 +1891,32 @@ function makeQuestion(mode='random', forcedWordId=null) {
   q.prompt = q.prompt || `Hãy ôn từ “${displayWord(chosen.word)}”.`;
   return q;
 }
+let practiceSessionWriteQueue = Promise.resolve();
+function enqueuePracticeSessionWrite(operation) {
+  const pending = practiceSessionWriteQueue.then(operation, operation);
+  practiceSessionWriteQueue = pending.catch(() => {});
+  return pending;
+}
+function practiceSessionSnapshot() {
+  return {
+    practiceSessionId: state.practiceSessionId,
+    resumeNoticeDismissed: state.practiceResumeNoticeDismissed,
+    currentQuestion: state.currentQuestion,
+    questionAnswered: state.questionAnswered,
+    practiceReviewPending: state.practiceReviewPending,
+    pendingSinglePractice: state.pendingSinglePractice,
+    sessionSeenIds: state.sessionSeenIds,
+    sentenceCompletionSeenIds: state.sentenceCompletionSeenIds,
+    lastFeedback: state.lastFeedback,
+    autoAdvanceCancelled: state.autoAdvanceCancelled,
+    autoAdvanceWaiting: state.autoAdvanceWaiting
+  };
+}
 async function savePracticeSession() {
-  await dbSet('practiceSession', { practiceSessionId: state.practiceSessionId, resumeNoticeDismissed: state.practiceResumeNoticeDismissed, currentQuestion: state.currentQuestion, questionAnswered: state.questionAnswered, practiceReviewPending: state.practiceReviewPending, pendingSinglePractice: state.pendingSinglePractice, sessionSeenIds: state.sessionSeenIds, sentenceCompletionSeenIds: state.sentenceCompletionSeenIds, lastFeedback: state.lastFeedback, autoAdvanceCancelled: state.autoAdvanceCancelled, autoAdvanceWaiting: state.autoAdvanceWaiting });
+  const snapshot = practiceSessionSnapshot();
+  return enqueuePracticeSessionWrite(() => snapshot.currentQuestion
+    ? dbSet('practiceSession', snapshot)
+    : dbDelete('practiceSession'));
 }
 function progressPriorityLabel(wordId) {
   const p = getWordProgress(wordId);
@@ -2627,7 +2651,7 @@ async function cancelPracticeSession(){
   state.sessionSeenIds=[];state.sentenceCompletionSeenIds=[];state.lastFeedback=null;
   state.autoAdvanceCancelled=false;state.autoAdvanceWaiting=false;state.autoAdvanceRemaining=0;state.autoAdvanceDuration=0;
   state.practiceSessionId=null;state.practiceResumeNoticeDismissed=false;
-  await dbDelete('practiceSession');
+  await enqueuePracticeSessionWrite(()=>dbDelete('practiceSession'));
   renderQuestion();updatePracticeStats();
   toast('Đã hủy phiên học đang dở. Tiến độ và lịch sử học đã lưu vẫn được giữ nguyên.');
 }
@@ -2658,7 +2682,7 @@ function showResumableActivityToast(){
       onDismiss:()=>{state.practiceResumeNoticeDismissed=true;void savePracticeSession();},
       actions:[
         {label:'Tiếp tục học',variant:'primary',onClick:()=>resumePracticeSession()},
-        {label:'Hủy phiên học',variant:'danger',onClick:()=>cancelPracticeSession()}
+        {label:'Hủy phiên học',variant:'danger',closeOnClick:false,onClick:async()=>{await cancelPracticeSession();const notice=$('#toastRegion')?.querySelector('[data-toast-key="resumable-activity"]');if(typeof notice?._toastDismiss==='function')notice._toastDismiss({silent:true});}}
       ]});
   }
 }
@@ -3447,7 +3471,35 @@ function initializeScrollReveal(){
   }
 }
 
+function lockViewportZoom() {
+  const root = document.documentElement;
+  if (root.dataset.zoomLockBound === 'true') return;
+  root.dataset.zoomLockBound = 'true';
+  const prevent = event => {
+    if (event?.cancelable) event.preventDefault();
+  };
+  ['gesturestart', 'gesturechange', 'gestureend'].forEach(type => {
+    document.addEventListener(type, prevent, { passive: false });
+  });
+  document.addEventListener('touchmove', event => {
+    if (event.touches?.length > 1) prevent(event);
+  }, { passive: false });
+  document.addEventListener('wheel', event => {
+    if (event.ctrlKey || event.metaKey) prevent(event);
+  }, { passive: false });
+  document.addEventListener('keydown', event => {
+    if (!event.ctrlKey && !event.metaKey) return;
+    const key = String(event.key || '').toLowerCase();
+    const code = String(event.code || '').toLowerCase();
+    if (['+', '=', '-', '_', '0'].includes(key) ||
+        ['equal', 'minus', 'numpadadd', 'numpadsubtract', 'numpad0'].includes(code)) {
+      prevent(event);
+    }
+  }, true);
+}
+
 function bindEvents(){
+  lockViewportZoom();
   bindPracticeEvents();
   bindResponsiveHeaderLayout();
   initializeScrollReveal();
