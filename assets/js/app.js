@@ -3371,7 +3371,9 @@ function bindResponsiveHeaderLayout(){
   const clearProperties=(node,properties)=>node&&properties.forEach(property=>node.style.removeProperty(property));
   let refreshFrame=0;
   const syncViewportHeight=()=>{
-    const height=Number(window.visualViewport?.height||window.innerHeight);
+    const visualHeight=Number(window.visualViewport?.height||0);
+    const layoutHeight=Number(window.innerHeight||document.documentElement.clientHeight||0);
+    const height=visualHeight>0?visualHeight:layoutHeight;
     if(Number.isFinite(height)&&height>0){
       document.documentElement.style.setProperty('--app-viewport-height',`${Math.round(height)}px`);
     }
@@ -3406,9 +3408,13 @@ function bindResponsiveHeaderLayout(){
     const observer=new ResizeObserver(scheduleApply);
     observer.observe(host);
   }
+  const settleAfterRotation=()=>{
+    [0,80,180,360].forEach(delay=>window.setTimeout(scheduleApply,delay));
+  };
   window.addEventListener('resize',scheduleApply,{passive:true});
-  window.addEventListener('orientationchange',scheduleApply,{passive:true});
-  window.addEventListener('pageshow',scheduleApply);
+  window.addEventListener('orientationchange',settleAfterRotation,{passive:true});
+  window.screen?.orientation?.addEventListener?.('change',settleAfterRotation);
+  window.addEventListener('pageshow',settleAfterRotation);
   window.visualViewport?.addEventListener('resize',scheduleApply,{passive:true});
 }
 const SCROLL_REVEAL_SELECTOR='.page > .panel:not(.data-panel),.page > .toeic-progress-panel,.page .level-meter-panel,.page .metric-card,.page .topic-disc,.page .toeic-part-card';
@@ -5491,10 +5497,13 @@ function updateRobotMuteToggle(){
 function clearRobotProgressDashboards(){
   document.querySelectorAll('#robotChatLog .robot-progress-dashboard').forEach(node=>node.remove());
 }
-function toggleRobotInsights(){
-  const enabled=robotReadSettings().learningInsightsEnabled===true;
-  const nextEnabled=!enabled;
-  robotSaveSettings({learningInsightsEnabled:nextEnabled});updateRobotInsightsToggle();
+function toggleRobotInsights(event){
+  event?.preventDefault?.();
+  event?.stopPropagation?.();
+  const button=$('#robotInsightsToggle');
+  const nextEnabled=button?button.getAttribute('aria-pressed')!=='true':robotReadSettings().learningInsightsEnabled!==true;
+  robotSaveSettings({learningInsightsEnabled:nextEnabled});
+  updateRobotInsightsToggle();
   if(!nextEnabled)clearRobotProgressDashboards();
   appendRobotMessage('bot',nextEnabled?'Mình đã bật phân tích tiến độ. Khi bạn hỏi “Tiến độ học của tôi”, mình sẽ đọc các bản ghi trên thiết bị để tổng hợp.':'Mình đã tắt phân tích tiến độ. Mình sẽ không đọc dữ liệu học tập để phân tích nữa. Bảng phân tích đã hiển thị được gỡ khỏi cuộc trò chuyện, nhưng các tin nhắn khác vẫn được giữ nguyên. Mình vẫn trò chuyện và hướng dẫn chức năng bình thường.');
 }
@@ -5834,8 +5843,9 @@ function robotCanNudge(){
   return robotIdleNoticeTimes.length<ROBOT_BEHAVIOR_POLICY.maxNudgesPerHour;
 }
 function scheduleRobotIdle(delay=getRobotIdleDelayForPage(state.activePage)){
-  if(robotIdleTimer)clearTimeout(robotIdleTimer);
-  if(robotBuddyMuted||!robotLastMeaningfulActivityAt||!isRobotLearningPage(state.activePage))return;
+  if(robotIdleTimer){clearTimeout(robotIdleTimer);robotIdleTimer=null;}
+  if(robotBuddyMuted){hideRobotIdleNudge();return;}
+  if(!robotLastMeaningfulActivityAt||!isRobotLearningPage(state.activePage))return;
   const now=Date.now();robotIdleNoticeTimes=robotIdleNoticeTimes.filter(time=>now-time<3600000);
   if(robotIdleNoticeTimes.length>=ROBOT_BEHAVIOR_POLICY.maxNudgesPerHour){
     const wait=Math.max(60000,robotIdleNoticeTimes[0]+3600000-now+1000);
@@ -5847,7 +5857,9 @@ function scheduleRobotIdle(delay=getRobotIdleDelayForPage(state.activePage)){
   },Math.max(1000,delay));
 }
 function showRobotIdleNudge(reason='check-in'){
-  const root=$('#robotIdleNudge'),message=$('#robotIdleMessage');if(!root||!message||!robotBuddyEngine)return;
+  const root=$('#robotIdleNudge'),message=$('#robotIdleMessage');
+  if(robotBuddyMuted){if(root)root.hidden=true;return;}
+  if(!root||!message||!robotBuddyEngine)return;
   const context=getRobotAppContext();
   if(reason==='rest'){
     message.textContent='Mình thấy bạn đã tập trung khoảng 25 phút. Nghỉ mắt, thư giãn một chút rồi mình học tiếp nhé!';
@@ -5958,12 +5970,22 @@ function initializeRobotCompanion(){
     initializeRobotIdleWatchers();
   });
 }
-function toggleRobotMute(){
-  robotBuddyMuted=!robotBuddyMuted;robotSaveSettings({muted:robotBuddyMuted});
+function toggleRobotMute(event){
+  event?.preventDefault?.();
+  event?.stopPropagation?.();
+  const button=$('#robotMuteToggle');
+  robotBuddyMuted=button?button.getAttribute('aria-pressed')!=='true':!robotBuddyMuted;
+  robotSaveSettings({muted:robotBuddyMuted});
   updateRobotMuteToggle();
   hideRobotIdleNudge();
-  if(robotBuddyMuted&&robotIdleTimer){clearTimeout(robotIdleTimer);robotIdleTimer=null;}
-  if(!robotBuddyMuted&&robotLastMeaningfulActivityAt)scheduleRobotIdle(getRobotIdleDelayForPage(state.activePage));
+  if(robotBuddyMuted){
+    robotIdleSnoozeUntil=Number.MAX_SAFE_INTEGER;
+    if(robotIdleTimer){clearTimeout(robotIdleTimer);robotIdleTimer=null;}
+    if(robotNudgeTimer){clearTimeout(robotNudgeTimer);robotNudgeTimer=null;}
+  }else{
+    robotIdleSnoozeUntil=0;
+    if(robotLastMeaningfulActivityAt)scheduleRobotIdle(getRobotIdleDelayForPage(state.activePage));
+  }
 }
 function detectDeviceProfile(){
   const ua=String(navigator.userAgent||'');
