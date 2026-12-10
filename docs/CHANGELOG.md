@@ -1,3 +1,11 @@
+## v2.96.6 iOS Safari touch and Robot Buddy settings follow-up (2026-12-10)
+
+- iOS Safari app-shell height now uses the layout viewport rather than visualViewport height, preventing browser-chrome animation from changing the app's fixed-shell geometry and touch coordinates.
+- Header remains a non-shrinking flex item; the page stack owns vertical scrolling; bottom navigation is fixed to the visual screen edge with safe-area padding on iOS.
+- Robot Buddy setting clicks run in capture phase and stop bubbling into panel wake handlers. Both toggles derive their next value from persisted settings, then update localStorage and aria state; muting also clears pending reminder timers.
+- Robot settings popover has an explicit positioned hit area and 48px touch targets.
+- Service Worker UI cache: friendly-study-v89. Application/data release remains v2.96.6; learner data and fixed 10-word Flashcard contract are unchanged.
+
 ## v2.96.6 UI/UX follow-up — session cancellation, responsive cards and input focus (2026-12-10)
 
 - Practice-session writes and cancellation deletes are serialized; cancelling removes the resumable session without saving a dismissal marker or allowing an earlier write to recreate it.
