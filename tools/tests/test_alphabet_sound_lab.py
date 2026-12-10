@@ -1,13 +1,14 @@
 """Foundation alphabet sound lab schema, UI and offline-shell contract."""
 import json
-import re
 import unittest
 from pathlib import Path
 
+from helpers import read_all_css, read_all_js
+
 ROOT = Path(__file__).resolve().parents[2]
 DATA = json.loads((ROOT / "data/learning-path/alphabet-sounds.json").read_text(encoding="utf-8"))
-APP = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
-CSS = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
+ALL_JS = read_all_js(ROOT)
+ALL_CSS = read_all_css(ROOT)
 SW = (ROOT / "sw.js").read_text(encoding="utf-8")
 
 
@@ -29,28 +30,23 @@ class AlphabetSoundLabTests(unittest.TestCase):
         self.assertEqual(policy["progressStorageKey"], "toeic:alphabet-sound-progress:v1")
 
     def test_app_loads_lab_and_keeps_progress_in_separate_local_storage_key(self):
-        self.assertIn("alphabet-sounds.json", APP)
-        self.assertIn("toeic:alphabet-sound-progress:v1", APP)
-        self.assertIn("recordAlphabetSoundPractice", APP)
-        self.assertIn("summarizeAlphabetSoundProgress", APP)
+        self.assertIn("alphabet-sounds.json", ALL_JS)
+        self.assertIn("toeic:alphabet-sound-progress:v1", ALL_JS)
+        self.assertIn("recordAlphabetSoundPractice", ALL_JS)
+        self.assertIn("summarizeAlphabetSoundProgress", ALL_JS)
 
     def test_lab_is_attached_only_to_alphabet_foundation_lesson(self):
-        self.assertIn("id==='pa1-alphabet'?renderAlphabetSoundLab():''", APP)
-        self.assertIn("data-alphabet-play", APP)
+        self.assertIn("id === 'pa1-alphabet' ? renderAlphabetSoundLab() : ''", ALL_JS)
+        self.assertIn("data-alphabet-play", ALL_JS)
 
     def test_sw_precaches_module_and_data(self):
         self.assertIn("./assets/js/alphabet-sound-progress.js", SW)
         self.assertIn("./data/learning-path/alphabet-sounds.json", SW)
 
     def test_letter_cards_share_responsive_grid_and_content_roles(self):
-        self.assertIn(".alphabet-sound-grid", CSS)
-        self.assertIn(".alphabet-sound-card", CSS)
-        self.assertIn("grid-template-columns: repeat(4, minmax(0, 1fr));", CSS)
-        self.assertIn("@media (min-width: 641px) and (max-width: 1100px)", CSS)
-        self.assertIn("@media (min-width: 641px) and (max-width: 850px)", CSS)
-        self.assertIn("grid-template-columns: repeat(3, minmax(0, 1fr));", CSS)
-        self.assertIn("grid-template-columns: repeat(2, minmax(0, 1fr));", CSS)
-        self.assertIn("@media (max-width: 360px)", CSS)
+        self.assertIn(".alphabet-lab-grid", ALL_CSS)
+        self.assertIn(".alphabet-sound-card", ALL_CSS)
+        self.assertIn("repeat(auto-fill, minmax(120px, 1fr))", ALL_CSS)
 
 
 if __name__ == "__main__":

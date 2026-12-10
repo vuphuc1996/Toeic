@@ -19,9 +19,8 @@ HEX_RE = re.compile(r"#(?:[0-9a-f]{3,4}|[0-9a-f]{6}|[0-9a-f]{8})\b", re.I)
 MEDIA_WIDTH_RE = re.compile(r"\b(min|max)-width\s*:\s*([0-9]+(?:\.[0-9]+)?)(px|rem|em)\b", re.I)
 VAR_RE = re.compile(r"var\(\s*(--[a-z0-9_-]+)", re.I)
 
-# Legacy feature CSS is scanned, but remains behind a content pin until its current
-# declarations can be moved into the ordinary selector/value ratchet without mass re-baselining.
-PINNED_LEGACY_SCAN_FILES = ("assets/css/friendly-study.css",)
+# All modular stylesheets (tokens, layout, components, modules, app) are scanned directly under rules["scanFiles"].
+PINNED_LEGACY_SCAN_FILES: tuple[str, ...] = ()
 
 
 def canonical_json_bytes(value: Any) -> bytes:
@@ -386,7 +385,7 @@ def bootstrap_baseline(root: Path, baseline_path: Path | None = None, rules_path
     baseline = {
         "schemaVersion": 1,
         "rulesetVersion": rules["rulesetVersion"],
-        "baselineSource": "TOEIC_Dictionary_v2.95.10",
+        "baselineSource": "TOEIC_Dictionary_v2.96.6_rebuild",
         "rulesSha256": sha256_file(rules_path),
         "identity": ["rule", "file", "selector", "property"],
         "metricsAtBaseline": metrics,

@@ -2,6 +2,8 @@
 from pathlib import Path
 import unittest
 
+from helpers import read_all_css, read_all_js
+
 ROOT = Path(__file__).resolve().parents[2]
 
 
@@ -18,23 +20,22 @@ class SingleOverlayContractTests(unittest.TestCase):
         self.assertEqual(html.count('class="learning-focus-backdrop"'), 1)
 
     def test_runtime_has_no_second_backdrop_identifier_or_class(self):
-        app = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
-        css = (ROOT / "assets/css/app.css").read_text(encoding="utf-8")
-        design = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
-        self.assertNotIn("modalBackdrop", app)
-        self.assertNotIn("modal-backdrop", app + css + design)
-        self.assertIn("function showModalLayer()", app)
-        self.assertIn("function hideModalLayer()", app)
-        self.assertIn("body.has-modal-overlay{overflow:hidden}", css)
+        all_js = read_all_js(ROOT)
+        all_css = read_all_css(ROOT)
+        self.assertNotIn("modalBackdrop", all_js)
+        self.assertNotIn("modal-backdrop", all_js + all_css)
+        self.assertIn("export function showModalLayer()", all_js)
+        self.assertIn("export function hideModalLayer()", all_js)
+        self.assertIn("body.has-modal-overlay", all_css)
 
     def test_assessment_result_reuses_active_learning_focus_and_confetti_last_longer(self):
-        app = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
-        design = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
-        self.assertIn("function showAssessmentResultInLearningFocus", app)
-        self.assertIn("$('#learningFocusContent')?.addEventListener('click',handleAssessmentResultSurfaceAction)", app)
-        self.assertIn("function restoreAssessmentResultLearningFocus()", app)
-        self.assertIn("animation: assessment-confetti-rise 2.4s", design)
-        self.assertIn(".assessment-result-inline", design)
+        all_js = read_all_js(ROOT)
+        all_css = read_all_css(ROOT)
+        self.assertIn("export function showAssessmentResultInLearningFocus", all_js)
+        self.assertIn("$('#learningFocusContent')?.addEventListener('click', handleAssessmentResultSurfaceAction)", all_js)
+        self.assertIn("export function restoreAssessmentResultLearningFocus()", all_js)
+        self.assertIn("animation: assessment-confetti-rise 2.4s", all_css)
+        self.assertIn(".assessment-result-inline", all_css)
 
 
 if __name__ == "__main__":

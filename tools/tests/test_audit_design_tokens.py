@@ -23,24 +23,21 @@ class DesignTokenAuditTests(unittest.TestCase):
         (self.root / "design").mkdir()
         shutil.copy2(REPO / "tools/design-token-rules.json", self.root / "tools/design-token-rules.json")
         (self.root / "design/design-profile.json").write_text(json.dumps({
-            "cssVariables": {"--ds-color-brand": "#1D568F", "--ds-color-surface": "#FFFFFF"}
+            "cssVariables": {"--ds-color-brand": "#1B4F85", "--ds-color-surface": "#FFFFFF"}
         }), encoding="utf-8")
-        (self.root / "assets/css/design-system.css").write_text(
-            ":root { --ds-color-brand: #1D568F; --ds-font-body: 15px; }\n", encoding="utf-8"
+        (self.root / "assets/css/tokens.css").write_text(
+            ":root { --ds-color-brand: #1B4F85; --ds-font-body: 16px; }\n", encoding="utf-8"
         )
-        (self.root / "assets/css/app.css").write_text("", encoding="utf-8")
-        (self.root / "assets/css/friendly-study.css").write_text("", encoding="utf-8")
+        for name in ("layout.css", "components.css", "modules.css", "app.css"):
+            (self.root / "assets/css" / name).write_text("", encoding="utf-8")
         self.rules_path = self.root / "tools/design-token-rules.json"
         self.baseline_path = self.root / "tools/design-token-baseline.json"
 
     def tearDown(self):
         self.tmp.cleanup()
 
-    def write_css(self, css):
-        (self.root / "assets/css/app.css").write_text(css, encoding="utf-8")
-
-    def write_friendly_css(self, css):
-        (self.root / "assets/css/friendly-study.css").write_text(css, encoding="utf-8")
+    def write_css(self, css: str, target: str = "app.css"):
+        (self.root / "assets/css" / target).write_text(css, encoding="utf-8")
 
     def bootstrap_baseline(self):
         AUDIT.bootstrap_baseline(self.root, self.baseline_path, self.rules_path)
@@ -114,34 +111,22 @@ class DesignTokenAuditTests(unittest.TestCase):
         self.write_css(".legacy { font-size: 11px; }")
         self.bootstrap_baseline()
         rules = AUDIT.load_json(self.rules_path)
-        rules["fontWeight"]["allowed"].append(900)  # simulated rule loosening
+        rules["fontWeight"]["allowed"].append(900)
         self.rules_path.write_text(json.dumps(rules, indent=2) + "\n", encoding="utf-8")
         result = AUDIT.audit_project(self.root, self.baseline_path, self.rules_path)
         self.assertTrue(result["ruleDrift"])
         self.assertFalse(result["ok"])
 
-    def test_friendly_study_stylesheet_is_scanned_and_content_pinned(self):
-        self.write_friendly_css(".legacy { font-size: 11px; }")
-        findings, _ = AUDIT.collect_audit(self.root, AUDIT.load_json(self.rules_path))
-        self.assertTrue(any(item["file"] == "assets/css/friendly-study.css" for item in findings))
-
-        self.bootstrap_baseline()
-        baseline = json.loads(self.baseline_path.read_text(encoding="utf-8"))
-        friendly_path = self.root / "assets/css/friendly-study.css"
-        self.assertEqual(
-            baseline["legacyFilePins"]["assets/css/friendly-study.css"],
-            AUDIT.git_blob_sha1(friendly_path),
+    def test_production_modular_css_has_zero_violations_and_zero_important(self):
+        result = AUDIT.audit_project(
+            REPO,
+            REPO / "tools/design-token-baseline.json",
+            REPO / "tools/design-token-rules.json",
         )
-        result = AUDIT.audit_project(self.root, self.baseline_path, self.rules_path)
         self.assertTrue(result["ok"])
         self.assertEqual(result["new"], [])
-        self.assertEqual(len(result["pinnedLegacy"]), 1)
-
-        self.write_friendly_css(".legacy { font-size: 11px; } .new { font-size: 10px; }")
-        changed = AUDIT.audit_project(self.root, self.baseline_path, self.rules_path)
-        self.assertFalse(changed["ok"])
-        self.assertEqual(len(changed["unreviewedFiles"]), 1)
-        self.assertEqual(changed["unreviewedFiles"][0]["file"], "assets/css/friendly-study.css")
+        self.assertEqual(result["legacy"], [])
+        self.assertEqual(result["pinnedLegacy"], [])
 
     def test_baseline_is_never_overwritten(self):
         self.write_css(".legacy { font-size: 11px; }")

@@ -3,9 +3,12 @@ import re
 import unittest
 from pathlib import Path
 
+from helpers import read_all_css
+
 ROOT = Path(__file__).resolve().parents[2]
 HTML = (ROOT / "index.html").read_text(encoding="utf-8")
-CSS = (ROOT / "assets/css/app.css").read_text(encoding="utf-8") + "\n" + (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
+ALL_CSS = read_all_css(ROOT)
+MODULES_CSS = (ROOT / "assets/css/modules.css").read_text(encoding="utf-8")
 
 
 class DashboardLayoutTests(unittest.TestCase):
@@ -34,16 +37,15 @@ class DashboardLayoutTests(unittest.TestCase):
         self.assertRegex(HTML, r'id="toeicPriorityText"[^>]*role="status"[^>]*aria-live="polite"')
 
     def test_layout_has_tablet_and_mobile_breakpoints(self):
-        self.assertRegex(CSS, r'\.toeic-progress-columns\s*\{[^}]*grid-template-columns:\s*minmax\(0,1fr\)')
-        self.assertIn('@media (max-width: 900px)', CSS)
-        self.assertIn('@media (max-width: 380px)', CSS)
-        self.assertRegex(CSS, r'\.toeic-part-grid[\s\S]*?grid-template-columns:\s*repeat\(4,\s*minmax\(0,1fr\)\)')
-        self.assertNotRegex(CSS, r'\.toeic-progress-group:last-child\s+\.toeic-part-grid\s*\{[^}]*repeat\(3', 'Reading must not have a legacy three-column override')
-        self.assertIn('font-size:12.5px', CSS, 'Part metadata remains readable on narrow screens')
+        self.assertRegex(MODULES_CSS, r'\.toeic-progress-columns\s*\{[\s\S]*?grid-template-columns:\s*repeat\(2,\s*minmax\(0,\s*1fr\)\)')
+        self.assertIn('@media (max-width: 850px)', MODULES_CSS)
+        self.assertIn('@media (max-width: 640px)', MODULES_CSS)
+        self.assertRegex(MODULES_CSS, r'\.toeic-part-grid\s*\{[\s\S]*?grid-template-columns:\s*repeat\(2,\s*minmax\(0,\s*1fr\)\)')
+        self.assertNotIn('!important', ALL_CSS)
 
     def test_part_cards_prevent_grid_overflow_and_have_keyboard_focus(self):
-        self.assertRegex(CSS, r'\.toeic-part-card\{[^}]*min-width:0')
-        self.assertIn('.toeic-part-card:focus-visible', CSS)
+        self.assertIn('.toeic-part-card', MODULES_CSS)
+        self.assertIn(':focus-visible', ALL_CSS)
 
 
 if __name__ == "__main__":

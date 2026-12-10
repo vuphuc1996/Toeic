@@ -9,14 +9,16 @@ from helpers import SYNC, run_tool
 INDEX = (
     "<meta name=\"app-release\" content=\"{v}\">\n"
     "<link rel=\"manifest\" href=\"./manifest.webmanifest?__release={v}\">\n"
+    "<link rel=\"stylesheet\" href=\"./assets/css/tokens.css?__release={v}\">\n"
+    "<link rel=\"stylesheet\" href=\"./assets/css/layout.css?__release={v}\">\n"
+    "<link rel=\"stylesheet\" href=\"./assets/css/components.css?__release={v}\">\n"
+    "<link rel=\"stylesheet\" href=\"./assets/css/modules.css?__release={v}\">\n"
     "<link rel=\"stylesheet\" href=\"./assets/css/app.css?__release={v}\">\n"
-    "<link rel=\"stylesheet\" href=\"./assets/css/design-system.css?__release={v}\">\n"
-    "<link rel=\"stylesheet\" href=\"./assets/css/friendly-study.css?__release={v}\">\n"
     "<script type=\"module\" src=\"./assets/js/app.js?__release={v}\"></script>\n"
     "<title>TOEIC Dictionary v{v} – Flashcard Learning</title>\n"
     '<p><strong>TOEIC Dictionary · Phase 5 · {v} · GitHub-only</strong> chạy trên GitHub Pages.</p>\\n'
     "<p><strong>TOEIC Dictionary · GitHub Pages product v{v}:</strong> note</p>\n"
-    "<span>GitHub Pages product · v{v}</span>\n"
+    "<span>Phiên bản {v}</span>\n"
 )
 
 
@@ -38,8 +40,13 @@ class SyncVersionTests(unittest.TestCase):
         (self.root / "data" / "manifest.json").write_text(json.dumps({"version": v, "x": 1}, indent=2) + "\n", encoding="utf-8")
         package_text = package_json or (json.dumps({"name": "toeic-dictionary", "version": v, "private": True}, indent=2) + "\n")
         (self.root / "package.json").write_text(package_text, encoding="utf-8")
-        (self.root / "assets" / "js").mkdir(parents=True, exist_ok=True)
-        (self.root / "assets" / "js" / "app.js").write_text(f"const APP_RELEASE_VERSION = '{v}';\n", encoding="utf-8")
+        (self.root / "assets" / "js" / "core").mkdir(parents=True, exist_ok=True)
+        (self.root / "assets" / "js" / "core" / "state.js").write_text(
+            f"export const APP_RELEASE_VERSION = '{v}';\n", encoding="utf-8"
+        )
+        (self.root / "assets" / "js" / "app.js").write_text(
+            f"import {{ APP_RELEASE_VERSION }} from './core/state.js?__release={v}';\n", encoding="utf-8"
+        )
         (self.root / "sw.js").write_text(sw or f"const VERSION = '{v}'; // @version\n", encoding="utf-8")
         (self.root / "index.html").write_text(index or INDEX.format(v=v), encoding="utf-8")
         readme_text = readme or f"# TOEIC Dictionary v{v}\n\ntext v0.0.1 stays\n"
@@ -163,7 +170,7 @@ class SyncVersionTests(unittest.TestCase):
         self.build("1.2.3", sw=sw)
         app_path = self.root / "assets" / "js" / "app.js"
         app_path.write_text(
-            "const APP_RELEASE_VERSION = '1.2.3';\n"
+            "import { APP_RELEASE_VERSION } from './core/state.js?__release=1.2.3';\n"
             "import { A } from './a.js?__release=1.0.0';\n"
             "import { B } from './b.js?__release=1.0.0';\n",
             encoding="utf-8",
@@ -180,7 +187,7 @@ class SyncVersionTests(unittest.TestCase):
         self.assertEqual(updated.count("?__release=1.2.3"), 3)
         self.assertNotIn("?__release=1.0.0", updated)
         app_updated = app_path.read_text(encoding="utf-8")
-        self.assertEqual(app_updated.count("?__release=1.2.3"), 2)
+        self.assertEqual(app_updated.count("?__release=1.2.3"), 3)
         self.assertNotIn("?__release=1.0.0", app_updated)
         self.assertEqual(self.tool("--check")[0], 0)
 

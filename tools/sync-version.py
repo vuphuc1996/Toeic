@@ -39,16 +39,19 @@ class Marker:
 
 MARKERS: tuple[Marker, ...] = (
     Marker("package.json version", "package.json", (rf'^[ \t]{{2}}"version"\s*:\s*"({SEMVER})",?\r?$',)),
-    Marker("app.js release version", "assets/js/app.js", (rf"const APP_RELEASE_VERSION = '({SEMVER})';",)),
+    Marker("core/state.js release version", "assets/js/core/state.js", (rf"export const APP_RELEASE_VERSION = '({SEMVER})';",)),
     Marker("sw.js version", "sw.js", (
         rf"const VERSION = '({SEMVER})';",                              # v2.9.8+ layout
         rf"CACHE_NAME = 'toeic-vocab-github-only-v({SEMVER})';",         # v2.9.7 layout
     )),
     Marker("index.html <title>", "index.html", (rf"<title>TOEIC Dictionary v({SEMVER}) ",)),
+    Marker("index.html og:title", "index.html", (rf'<meta property="og:title" content="TOEIC Dictionary v({SEMVER}) ',), required=False),
     Marker("index.html application release meta", "index.html", (rf'<meta name="app-release" content="({SEMVER})">',)),
+    Marker("index.html tokens CSS cache key", "index.html", (rf'href="\./assets/css/tokens\.css\?__release=({SEMVER})"',)),
+    Marker("index.html layout CSS cache key", "index.html", (rf'href="\./assets/css/layout\.css\?__release=({SEMVER})"',)),
+    Marker("index.html components CSS cache key", "index.html", (rf'href="\./assets/css/components\.css\?__release=({SEMVER})"',)),
+    Marker("index.html modules CSS cache key", "index.html", (rf'href="\./assets/css/modules\.css\?__release=({SEMVER})"',)),
     Marker("index.html app CSS cache key", "index.html", (rf'href="\./assets/css/app\.css\?__release=({SEMVER})"',)),
-    Marker("index.html design-system CSS cache key", "index.html", (rf'href="\./assets/css/design-system\.css\?__release=({SEMVER})"',)),
-    Marker("index.html friendly-study CSS cache key", "index.html", (rf'href="\./assets/css/friendly-study\.css\?__release=({SEMVER})"',)),
     Marker("index.html app module cache key", "index.html", (rf'src="\./assets/js/app\.js\?__release=({SEMVER})"',)),
     Marker("index.html manifest cache key", "index.html", (rf'href="\./manifest\.webmanifest\?__release=({SEMVER})"',)),
     Marker("index.html app information", "index.html", (rf"<strong>TOEIC Dictionary · Phase 5 · ({SEMVER}) · GitHub-only</strong>",), required=False),
@@ -134,6 +137,12 @@ def survey(root: Path, expected: str) -> tuple[list[dict], dict[str, str]]:
         ("sw.js", "sw.js release-keyed precache URLs", True),
         ("assets/js/mock-engine.js", "mock-engine.js local module import cache keys", False),
     ]
+    for subdir in ("core", "ui"):
+        dir_path = root / "assets" / "js" / subdir
+        if dir_path.is_dir():
+            for js_file in sorted(dir_path.glob("*.js")):
+                rel = f"assets/js/{subdir}/{js_file.name}"
+                cache_targets.append((rel, f"{rel} local module import cache keys", False))
     for cache_file, marker_name, required in cache_targets:
         cache_path = root / cache_file
         if not cache_path.exists():

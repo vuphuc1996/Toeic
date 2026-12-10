@@ -1,15 +1,16 @@
 """Tests the canonical design profile and its generated CSS token block."""
 import json
-import re
 import importlib.util
 import subprocess
 import sys
 import unittest
 from pathlib import Path
 
+from helpers import read_all_css
+
 ROOT = Path(__file__).resolve().parents[2]
 PROFILE_PATH = ROOT / "design" / "design-profile.json"
-CSS_PATH = ROOT / "assets" / "css" / "design-system.css"
+TOKENS_PATH = ROOT / "assets" / "css" / "tokens.css"
 SYNC_SPEC = importlib.util.spec_from_file_location("sync_design_profile", ROOT / "tools" / "sync-design-profile.py")
 SYNC_MODULE = importlib.util.module_from_spec(SYNC_SPEC)
 SYNC_SPEC.loader.exec_module(SYNC_MODULE)
@@ -19,7 +20,8 @@ class DesignProfileTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.profile = json.loads(PROFILE_PATH.read_text(encoding="utf-8"))
-        cls.css = CSS_PATH.read_text(encoding="utf-8")
+        cls.tokens_css = TOKENS_PATH.read_text(encoding="utf-8")
+        cls.all_css = read_all_css(ROOT)
 
     def test_profile_defines_all_semantic_design_roles(self):
         self.assertEqual(self.profile["profileId"], "friendly-study")
@@ -35,7 +37,6 @@ class DesignProfileTests(unittest.TestCase):
         ):
             self.assertIn(token, variables)
 
-
     def test_caption_floor_parser_accepts_fixed_and_scaled_semantic_tokens(self):
         self.assertEqual(SYNC_MODULE.caption_floor_px("13px"), 13.0)
         self.assertEqual(SYNC_MODULE.caption_floor_px("calc(13px * var(--ds-scale, 1))"), 13.0)
@@ -50,15 +51,6 @@ class DesignProfileTests(unittest.TestCase):
         )
         self.assertEqual(len(set(parsed)), 4)
 
-    def test_generated_font_floor_has_unique_leaf_selectors(self):
-        floor = self.css.split("/* DESIGN_LEGACY_FONT_FLOOR:BEGIN */", 1)[1].split(
-            "/* DESIGN_LEGACY_FONT_FLOOR:END */", 1
-        )[0]
-        selector_list = floor.split("body :where(", 1)[1].split(") {", 1)[0]
-        selectors = SYNC_MODULE.split_selector_list(selector_list)
-        self.assertEqual(len(selectors), len(set(selectors)))
-        self.assertIn("pre-profile design-system.css compatibility layer", floor)
-
     def test_profile_has_content_first_responsive_widths(self):
         self.assertEqual(self.profile["breakpoints"]["phoneMaxPx"], 640)
         self.assertEqual(self.profile["breakpoints"]["compactTabletMaxPx"], 850)
@@ -67,39 +59,43 @@ class DesignProfileTests(unittest.TestCase):
         self.assertIn(320, widths)
         self.assertIn(1920, widths)
 
-    def test_profile_and_generated_typography_floor_match_the_source_of_truth(self):
+    def test_profile_and_generated_tokens_match_the_source_of_truth(self):
         result = subprocess.run(
             [sys.executable, str(ROOT / "tools" / "sync-design-profile.py"), "--check"],
             cwd=ROOT, capture_output=True, text=True, check=False,
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
-    def test_new_modules_are_forced_to_shared_semantic_type_roles(self):
-        for token in ("--ds-font-body", "--ds-font-support", "--ds-font-caption",
-                      "--ds-font-label", "--ds-font-control", "--ds-font-button",
-                      "--ds-font-card-title", "--ds-font-section-title", "--ds-font-page-title"):
-            self.assertIn(token, self.css)
-        for selector in (".objective-progress-card", ".foundation-card",
-                         ".recall-queue-item", ".practice-mode-tile", ".mock-mode-card",
-                         ".mock-question-line h4", ".mock-choice-button"):
-            self.assertIn(selector, self.css)
+    def test_new_modules_use_shared_semantic_type_roles(self):
+        for token in (
+            "--ds-font-body", "--ds-font-support", "--ds-font-caption",
+            "--ds-font-label", "--ds-font-control", "--ds-font-button",
+            "--ds-font-card-title", "--ds-font-section-title", "--ds-font-page-title",
+        ):
+            self.assertIn(token, self.all_css)
+        for selector in (
+            ".objective-progress-card", ".foundation-card",
+            ".recall-queue-item", ".practice-mode-tile", ".mock-mode-card",
+            ".mock-question-line h4", ".mock-choice-button",
+        ):
+            self.assertIn(selector, self.all_css)
 
     def test_legacy_aliases_use_canonical_profile_tokens(self):
         for declaration in (
-            "--font: var(--ds-font-family)",
-            "--canvas: var(--ds-color-canvas)",
-            "--ink: var(--ds-color-ink)",
-            "--muted: var(--ds-color-muted)",
-            "--line: var(--ds-color-border)",
+            "--font: var(--ds-font-family);",
+            "--canvas: var(--ds-color-canvas);",
+            "--ink: var(--ds-color-ink);",
+            "--muted: var(--ds-color-muted);",
+            "--line: var(--ds-color-border);",
         ):
-            self.assertIn(declaration, self.css)
+            self.assertIn(declaration, self.tokens_css)
 
     def test_design_document_has_explicit_no_design_islands_governance(self):
         guide = (ROOT / "docs" / "DESIGN_SYSTEM.md").read_text(encoding="utf-8")
         self.assertIn("Visual governance — do not create design islands", guide)
         self.assertIn("design/design-profile.json", guide)
-        self.assertIn("13 px is the enforced lower limit", guide)
-        self.assertIn("DESIGN_LEGACY_FONT_FLOOR", self.css)
+        self.assertIn("assets/css/tokens.css", guide)
+        self.assertNotIn("!important", self.all_css)
 
 
 if __name__ == "__main__":

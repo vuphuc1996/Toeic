@@ -1,16 +1,16 @@
 # Friendly Study — Design System & UI Governance
 
 **Canonical profile:** design/design-profile.json
-**Profile revision:** 3.1.0
+**Profile revision:** 4.0.0
 **Profile state:** owner-approved
 **Current app:** v2.96.6
-**Current Service Worker UI cache:** friendly-study-v85
+**Current Service Worker UI cache:** rebuild-v1
 
-Visual governance — do not create design islands. One visual language is shared by all twelve modules. A module may have a different information architecture, but it must not invent another font family, palette, card shape, button system, shadow or spacing scale.
+Visual governance — do not create design islands. One visual language is shared by all eleven active routes (`home`, `learn`, `dictionary`, `flashcards`, `practice`, `mock`, `grammar`, `reading`, `listening`, `data`, `settings`). A module may have a different information architecture, but it must not invent another font family, palette, card shape, button system, shadow or spacing scale.
 
 ## 1. Source of truth
 
-design/design-profile.json is the canonical editable parameter file. assets/css/design-system.css receives synchronized profile tokens. Do not hand-edit the generated profile token block.
+design/design-profile.json is the canonical editable parameter file. assets/css/tokens.css receives synchronized profile tokens. Do not hand-edit the generated profile token block.
 
 Run:
 - python tools/sync-design-profile.py --check
@@ -117,12 +117,12 @@ Use minmax(0,1fr) in grid tracks. Preserve card readability instead of squeezing
 | <=640px | Five-item bottom bar; other routes grouped | Single-column fallbacks and inner table scrolling |
 
 Module breakpoints:
-- Dictionary workspace: two columns above 1120px; stacked/filter-rail presentation at 1120px and below.
-- Dictionary row presentation: table above 900px; word cards at 900px and below, including live resize without reload.
-- Mobile Mock: question content first; question map follows and scrolls inside its own bounded region.
-- Data tables keep all columns inside an internal horizontal scroll container.
+- Dictionary workspace: two columns above 1199px; narrowed filter rail at 851–1199px; single column stacked presentation at compact viewports (`<=850px` or phone landscape `max-height: 600px` and `max-width: 1199px`).
+- Dictionary & Data Management row presentation: semantic table on wide viewports; responsive word cards at compact viewports (`<=850px` or phone landscape), synchronized via shared `COMPACT_LAYOUT_MEDIA_QUERY`.
+- Mobile Mock: question content first; question map follows cleanly without overlap.
+- Native browser pinch-zoom remains unlocked (`width=device-width, initial-scale=1, viewport-fit=cover`).
 
-Profile validation widths: 320, 360, 390, 430, 641, 744, 768, 820, 834, 1024, 1180, 1280, 1440, 1920px. Physical-device QA is separate.
+Profile validation widths: 320, 360, 390, 430, 641, 744, 768, 820, 834, 844 (landscape), 1024, 1180, 1280, 1440, 1920px. Physical-device QA is separate (`NEEDS_DEVICE_VERIFICATION`).
 
 ## 6. Buttons, controls and motion
 
@@ -138,26 +138,22 @@ Profile validation widths: 320, 360, 390, 430, 641, 744, 768, 820, 834, 1024, 11
 
 ## 7. Icons
 
-Production uses the local inline SVG sprite in index.html, not an external icon font/CDN. The sprite contains the 12-route navigation, shared actions (search, copy, upload, download, edit, delete, clock, play, close, chevrons, etc.), device glyphs and 33 topic symbols from topic-all through topic-real-estate.
-
-The standalone HTML preview uses a version-pinned Lucide CDN only because the requested prototype format specifies Lucide. This does not change production’s offline-safe SVG icon source.
+Production uses the local inline SVG sprite in index.html, not an external icon font/CDN. The sprite contains navigation icons, shared actions (search, copy, upload, download, edit, delete, clock, play, close, chevrons, etc.), device glyphs and 33 topic symbols from topic-all through topic-real-estate.
 
 ## 8. Shared component ownership
-- Ordinary primary/secondary buttons use `--ds-font-button`; compact row/table actions use `--ds-font-action-compact`. Do not include `.row-action` in generic button typography groups, especially groups using `!important`. Reusable role precedence belongs in this file, not in page-level CSS.
-
-- Use `--ds-font-label` for compact card titles, `--ds-font-meta` for counts/status/source badges, `--ds-font-action-compact` for compact table actions, and the body/support tokens for learner-facing instructions and explanations.
-- Source/read-only status chips, compact row actions, Dictionary source/CEFR/POS/topic metadata and Dictionary title/count rows are owned by `design-system.css`. Feature CSS may change layout, color accent or spacing only when the role remains semantically justified; it must not re-declare component font-size, font weight, line height, radius, border or fill.
+- Ordinary primary/secondary buttons use `--ds-font-button`; compact row/table actions use `--ds-font-action-compact`. Zero `!important` overrides are permitted anywhere in the stylesheet stack.
+- Use `--ds-font-label` for compact card titles, `--ds-font-meta` for counts/status/source badges, `--ds-font-action-compact` for compact table actions, and body/support tokens for learner-facing instructions and explanations.
+- Source/read-only status chips, compact row actions, and shared cards/buttons/modals are owned by `assets/css/components.css`. Feature composition lives in `assets/css/modules.css`.
 - “Tạo bản cá nhân” is a secondary action on a light surface, not a filled primary action. Desktop uses compact density; coarse pointers retain at least 44px target height.
-- Topic card title and count occupy a full-width, non-overlapping heading row. Descriptive copy remains a separate subordinate line; compact phone cards may hide that secondary line to preserve legibility.
 - Text scale remains learner-controlled (1x, 1.125x, 1.25x). Never shrink instructional copy, passage text or answer options to compensate for a layout problem.
 
-## 9. CSS ownership and maintainability
+## 9. Modular CSS architecture
 
-Current CSS snapshot (candidate source measured 2026-12-09):
-- app.css: 1,684 lines — legacy app rules and interaction layout.
-- design-system.css: 2,092 lines — canonical tokens and shared components.
-- friendly-study.css: 3,717 lines — product refinement and responsive presentation.
+The rebuilt frontend eliminates the legacy monolithic stylesheets (`design-system.css`, `friendly-study.css`) in favor of a five-layer token-first architecture:
+- `assets/css/tokens.css` — canonical `:root` design tokens, semantic colors, shadows, radii, font scales, and spacing scale (synced with `design/design-profile.json`).
+- `assets/css/layout.css` — application shell, desktop sidebar, topbar, responsive bottom nav, landscape compact rail, and safe-area geometry.
+- `assets/css/components.css` — reusable buttons, inputs, badges, modals, Learning Focus overlay, Robot Buddy floating shell, and toasts.
+- `assets/css/modules.css` — workspace composition for Dashboard, Dictionary, Flashcards, Practice, Mock Exam, Foundation, Libraries, Data Manager, and Settings.
+- `assets/css/app.css` — clean cascade orchestrator importing the modular layers.
 
-This represents CSS consolidation debt, not permission to delete old selectors based on age. The current token-rules scanner covers app.css and the legacy prefix of design-system.css; friendly-study.css remains a migration/audit gap. A static inventory of the current friendly-study.css snapshot found 47 authored fixed numeric font-size declarations below 13px. This is a declaration count, not a count of confirmed computed-style defects: later shared rules, specificity and !important may override individual declarations. Before migrating or raising them, inspect computed styles at their actual breakpoints and classify each as learner copy, label, metadata or decorative geometry. Map legitimate compact metadata to --ds-font-meta and learner-facing labels/copy to the appropriate shared role; do not blanket-force every declaration to the caption floor.
-
-Continue consolidation by assigning one owner per component and responsive behavior. Remove an override only after checking HTML/JS use-sites, generated-token dependencies, Service Worker cache references, CSS cascade and browser regressions. Keep a reviewed baseline for intentional compact roles so CI detects new unreviewed microtype without producing false positives.
+No `!important` rules, no hex literals outside `:root` in `tokens.css`, and no external CDN stylesheets or fonts are allowed (`python tools/audit-design-tokens.py`).

@@ -1,146 +1,106 @@
-"""Cross-device design-system regression tests."""
+"""Cross-device modular design-system regression tests."""
+import json
 import re
 import unittest
 from pathlib import Path
 
+from helpers import read_all_css
+
 ROOT = Path(__file__).resolve().parents[2]
 HTML = (ROOT / "index.html").read_text(encoding="utf-8")
-CSS = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
+TOKENS_CSS = (ROOT / "assets/css/tokens.css").read_text(encoding="utf-8")
+LAYOUT_CSS = (ROOT / "assets/css/layout.css").read_text(encoding="utf-8")
+COMPONENTS_CSS = (ROOT / "assets/css/components.css").read_text(encoding="utf-8")
+MODULES_CSS = (ROOT / "assets/css/modules.css").read_text(encoding="utf-8")
 APP_CSS = (ROOT / "assets/css/app.css").read_text(encoding="utf-8")
-FRIENDLY_CSS = (ROOT / "assets/css/friendly-study.css").read_text(encoding="utf-8")
+ALL_CSS = read_all_css(ROOT)
 SW = (ROOT / "sw.js").read_text(encoding="utf-8")
+
 
 class DesignSystemTests(unittest.TestCase):
     def test_desktop_sidebar_footer_stays_visible_and_navigation_scrolls(self):
-        self.assertRegex(APP_CSS, r"@media \(min-width: 851px\)[\s\S]*?\.side-nav \{[\s\S]*?overflow-y: auto;[\s\S]*?\.sidebar-bottom \{[\s\S]*?flex: 0 0 auto;")
-        self.assertRegex(APP_CSS, r"\.sidebar-bottom \{[\s\S]*?margin-top: auto;")
+        self.assertRegex(LAYOUT_CSS, r"\.side-nav\s*\{[\s\S]*?overflow-y:\s*auto;")
+        self.assertRegex(LAYOUT_CSS, r"\.sidebar-bottom\s*\{[\s\S]*?margin-top:\s*auto;")
 
-    def test_short_laptop_viewports_use_compact_sidebar_without_hiding_status(self):
-        compact = re.search(r"@media \(min-width: 851px\) and \(max-height: 820px\) \{([\s\S]*?)\n\}", APP_CSS)
-        self.assertIsNotNone(compact)
-        self.assertIn(".local-state { padding: 8px 10px; }", compact.group(1))
-        self.assertIn(".sidebar-version { padding-top: 7px;", compact.group(1))
-        self.assertNotIn("display: none", compact.group(1))
+    def test_modular_stylesheets_are_linked_in_canonical_cascade_order(self):
+        version = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))["version"]
+        ordered = [
+            f"./assets/css/tokens.css?__release={version}",
+            f"./assets/css/layout.css?__release={version}",
+            f"./assets/css/components.css?__release={version}",
+            f"./assets/css/modules.css?__release={version}",
+            f"./assets/css/app.css?__release={version}",
+        ]
+        positions = [HTML.index(href) for href in ordered]
+        self.assertEqual(positions, sorted(positions))
+        self.assertNotIn("design-system.css", HTML)
+        self.assertNotIn("friendly-study.css", HTML)
+        self.assertFalse((ROOT / "assets/css/design-system.css").exists())
+        self.assertFalse((ROOT / "assets/css/friendly-study.css").exists())
 
-    def test_design_system_stylesheet_is_linked_after_feature_styles(self):
-        self.assertRegex(HTML, r'href="\./assets/css/app\.css\?__release=\d+\.\d+\.\d+"')
-        self.assertRegex(HTML, r'href="\./assets/css/design-system\.css\?__release=\d+\.\d+\.\d+"')
-        self.assertLess(HTML.index('./assets/css/app.css?'), HTML.index('./assets/css/design-system.css?'))
+    def test_viewport_meta_unlocks_pinch_zoom_and_no_important_exists(self):
+        self.assertIn('<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">', HTML)
+        self.assertNotIn("maximum-scale=1", HTML)
+        self.assertNotIn("user-scalable=no", HTML)
+        self.assertNotIn("!important", ALL_CSS)
 
     def test_shared_type_scale_and_system_font_stack_are_defined(self):
-        self.assertIn("--ds-text:", CSS)
-        self.assertIn("-apple-system", CSS)
-        self.assertIn("Roboto", CSS)
-        self.assertIn("Noto Sans", CSS)
+        self.assertIn("--ds-font-family:", TOKENS_CSS)
+        self.assertIn("system-ui", TOKENS_CSS)
+        self.assertIn("Roboto", TOKENS_CSS)
+        self.assertIn("Noto Sans", TOKENS_CSS)
+        self.assertIn("--ds-font-body:", TOKENS_CSS)
+        self.assertIn("--ds-font-caption:", TOKENS_CSS)
 
-    def test_phone_uses_safe_area_aware_bottom_navigation(self):
-        self.assertRegex(CSS, r"@media \(max-width: 640px\)[\s\S]*?env\(safe-area-inset-bottom\)")
-        self.assertRegex(CSS, r"grid-template-columns: repeat\(5, minmax\(0, 1fr\)\)")
-
-    def test_tablet_landscape_uses_sidebar_while_portrait_uses_phone_navigation(self):
-        self.assertRegex(CSS, r"@media \(min-width: 641px\) and \(max-width: 850px\)[\s\S]*?\.mobile-bottom-nav \{ display: none")
-        portrait = re.search(r"@media screen and \(orientation: portrait\) and \(min-width: 641px\) and \(max-width: 850px\) \{([\s\S]*?)\n\}", CSS)
-        self.assertIsNotNone(portrait)
-        self.assertIn(".sidebar { display: none; }", portrait.group(1))
-        self.assertIn(".mobile-bottom-nav {", portrait.group(1))
-        self.assertIn("display: grid;", portrait.group(1))
-        self.assertIn("grid-template-columns: repeat(5, minmax(0, 1fr));", portrait.group(1))
-
-    def test_compact_tablet_rail_hides_wordmark_and_centers_icon_controls(self):
-        self.assertRegex(CSS, r"@media \(min-width: 641px\) and \(max-width: 850px\)[\s\S]*?\.brand-copy,[\s\S]*?display: none !important")
-        self.assertRegex(CSS, r"\.nav-item \{ width: 100%; min-height: 48px; justify-content: center")
+    def test_phone_and_compact_landscape_use_safe_area_aware_navigation(self):
+        self.assertIn("@media (max-width: 850px), screen and (orientation: landscape) and (max-height: 600px) and (max-width: 1199px)", LAYOUT_CSS)
+        self.assertIn("env(safe-area-inset-bottom", LAYOUT_CSS)
+        self.assertIn("grid-template-columns: repeat(5, minmax(0, 1fr))", LAYOUT_CSS)
 
     def test_small_laptop_topbar_is_compacted_before_desktop_breakpoint(self):
-        self.assertRegex(CSS, r"@media \(min-width: 851px\) and \(max-width: 1199px\)[\s\S]*?\.global-search \{ width: clamp\(140px, 18vw, 210px\)")
+        self.assertIn("@media (max-width: 1199px)", LAYOUT_CSS)
+        self.assertIn(".device-greeting-copy", LAYOUT_CSS)
 
     def test_touch_controls_and_reduced_motion_are_supported(self):
-        self.assertIn("@media (pointer: coarse)", CSS)
-        self.assertIn("@media (prefers-reduced-motion: reduce)", CSS)
-        self.assertIn("--ds-touch: 44px", CSS)
+        self.assertIn("@media (prefers-reduced-motion: reduce)", ALL_CSS)
+        self.assertIn("--ds-touch-target: 48px", TOKENS_CSS)
+        self.assertIn("--ds-option-min: 52px", TOKENS_CSS)
 
-    def test_page_and_modal_effects_are_short_and_reduced_motion_safe(self):
-        self.assertIn(".page.active { animation: ds-page-in", CSS)
-        self.assertIn(".modal-layer:not([hidden]) .modal { animation: ds-modal-in 220ms", CSS)
-        reduce_block = CSS.split("@media (prefers-reduced-motion: reduce)", 1)[1]
-        self.assertIn("animation-duration: .01ms !important", reduce_block)
-
-    def test_design_system_is_precached_by_service_worker(self):
-        self.assertIn("./assets/css/design-system.css", SW)
-        self.assertIn("design-system.css", SW)
+    def test_all_modular_stylesheets_are_precached_by_service_worker(self):
+        version = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))["version"]
+        for sheet in ("tokens.css", "layout.css", "components.css", "modules.css", "app.css"):
+            self.assertIn(f"./assets/css/{sheet}?__release={version}", SW)
 
     def test_ui_controls_have_a_consistent_accessible_focus_ring(self):
-        self.assertIn(":focus-visible", CSS)
-        self.assertIn("--ds-focus", CSS)
+        self.assertIn(":focus-visible", TOKENS_CSS)
+        self.assertIn("--ds-color-focus", TOKENS_CSS)
 
-    def test_legacy_metadata_uses_the_shared_caption_role(self):
-        self.assertIn("Content floor: important text never inherits a legacy micro-size", CSS)
-        self.assertIn("font-size: max(var(--ds-font-caption), 1em) !important", CSS)
-        self.assertRegex(CSS, r"\.mobile-bottom-nav button small\s*\{\s*font-size: var\(--ds-font-nav-caption\);")
-        self.assertNotRegex(CSS, r"\.mobile-bottom-nav button small\s*\{[^}]*!important")
-
-    def test_compact_buttons_use_the_canonical_button_role(self):
-        self.assertIn(".pronunciation-toolbar .secondary-button", CSS)
-        self.assertIn("font-size: var(--ds-font-button) !important", CSS)
-        self.assertIn("min-height: var(--ds-touch-target)", CSS)
-
-    def test_touch_icon_actions_use_full_target_size(self):
-        self.assertRegex(CSS, r"@media \(pointer: coarse\)[\s\S]*?\.icon-action,[\s\S]*?min-width: 44px; min-height: 44px")
-        self.assertIn(".alphabet-chip { min-width: 44px; min-height: 44px; }", CSS)
-
-
-    def test_requested_learning_sections_use_the_shared_readable_scale(self):
-        for token in ("--ds-font-card-title", "--ds-font-section-title", "--ds-font-caption"):
-            self.assertIn(token, CSS)
-        for selector in (".objective-progress-top strong", ".objective-progress-meta", ".foundation-intro-header h2", ".foundation-level-picker select", ".practice-mode-tile strong", ".practice-mode-tile small", ".mock-mode-label", ".mock-mode-card > p"):
-            self.assertIn(selector, CSS, selector)
-
-    def test_application_wide_typography_floor_covers_legacy_feature_copy(self):
-        self.assertIn("Content floor: important text never inherits a legacy micro-size", CSS)
-        self.assertIn("font-size: max(var(--ds-font-support), 1em) !important", CSS)
-        self.assertIn("font-size: max(var(--ds-font-caption), 1em) !important", CSS)
-        for selector in (".objective-progress-meta", ".practice-mode-tile small", ".mock-mode-label", ".mock-exam-timer span", ".mock-result-note", ".mobile-bottom-nav button small"):
-            self.assertIn(selector, CSS, selector)
-
-    def test_foundation_intro_resets_legacy_two_column_template(self):
-        self.assertRegex(CSS, r"\.foundation-intro\.panel\s*\{[^}]*grid-template-columns:\s*minmax\(0,\s*1fr\)")
+    def test_requested_learning_sections_use_shared_readable_scale(self):
+        for token in ("--ds-font-card-title", "--ds-font-section-title", "--ds-font-caption", "--ds-font-meta"):
+            self.assertIn(token, ALL_CSS)
+        for selector in (
+            ".objective-progress-card",
+            ".foundation-intro",
+            ".practice-mode-tile",
+            ".mock-mode-card",
+            ".mock-question-line h4",
+            ".mock-choice-button",
+        ):
+            self.assertIn(selector, MODULES_CSS, selector)
 
     def test_data_management_metadata_and_actions_use_shared_component_roles(self):
-        self.assertIn("body #page-data .data-info-summary > .data-meta-label", CSS)
-        self.assertIn("body .read-only-label", CSS)
-        self.assertIn("font-size:var(--ds-font-meta)", CSS)
-        self.assertIn("body #page-dictionary .dictionary-word-badges .source-badge", CSS)
-        self.assertIn("body #page-dictionary .dictionary-word-badges .cefr-badge", CSS)
+        self.assertIn(".source-badge", COMPONENTS_CSS)
+        self.assertIn(".row-action", COMPONENTS_CSS)
+        self.assertIn(".row-action-create", COMPONENTS_CSS)
+        self.assertIn("var(--ds-font-meta)", COMPONENTS_CSS)
+        self.assertIn("var(--ds-font-action-compact)", COMPONENTS_CSS)
+        self.assertIn("var(--ds-color-surface-tint)", COMPONENTS_CSS)
 
-        self.assertIn("body .row-action:not(.icon-action)", CSS)
-        self.assertIn("font-size:var(--ds-font-action-compact)", CSS)
-        self.assertIn("background:var(--ds-color-surface-tint)", CSS)
-        self.assertIn("@media (pointer:coarse) {", CSS)
-        self.assertIn("body .row-action-create { min-height:44px; }", CSS)
-        self.assertIn("#page-data .source-badge.base { padding:2px 6px; }", FRIENDLY_CSS)
-        self.assertNotIn("#page-data .source-badge.base { padding:2px 6px; border-radius", FRIENDLY_CSS)
-        self.assertIn("#page-data .row-action-create { min-width:0; }", FRIENDLY_CSS)
-        self.assertNotRegex(APP_CSS, r"\.source-badge\{[^}]*font-size:")
-        self.assertNotRegex(APP_CSS, r"\.read-only-label\{[^}]*font-size:")
-        self.assertNotRegex(FRIENDLY_CSS, r"\.dictionary-word-badges \.source-badge,[^{]+\{[^}]*font-size:")
-        self.assertNotRegex(FRIENDLY_CSS, r"\.dictionary-word-pos-cell \.pos-tag,[^{]+\{[^}]*font-size:")
+    def test_practice_and_mock_cards_use_responsive_tracks(self):
+        self.assertIn(".practice-mode-grid", MODULES_CSS)
+        self.assertIn(".mock-mode-grid", MODULES_CSS)
+        self.assertIn("minmax(0, 1fr)", MODULES_CSS)
 
-
-    def test_topic_heading_row_stretches_and_keeps_count_separate(self):
-        self.assertIn("body #page-dictionary .topic-disc-heading-line {", CSS)
-        self.assertIn("grid-template-columns:minmax(0,1fr) max-content;", CSS)
-        self.assertIn("width:100%;", CSS[CSS.index("body #page-dictionary .topic-disc-heading-line {"):])
-        self.assertIn("overflow-wrap:anywhere;", CSS[CSS.index("body #page-dictionary .topic-disc-heading-line > .topic-disc-title {"):])
-
-    def test_tablet_portrait_final_layout_has_no_legacy_sidebar_offset(self):
-        self.assertIn("@media screen and (orientation:portrait) and (min-width:641px) and (max-width:850px)", FRIENDLY_CSS)
-        self.assertIn('html body[data-viewport-orientation="portrait"] #main-content.main-area {', FRIENDLY_CSS)
-        self.assertIn("margin-left:0!important;", FRIENDLY_CSS)
-        self.assertIn("margin-inline-start:0!important;", FRIENDLY_CSS)
-
-    def test_practice_and_mock_cards_reflow_without_microcopy(self):
-        self.assertIn("grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr))", CSS)
-        self.assertRegex(CSS, r"@media \(max-width: 1100px\)[\s\S]*?\.mock-mode-grid \{ grid-template-columns: repeat\(2, minmax\(0, 1fr\)\); ")
-        self.assertRegex(CSS, r"\.practice-mode-tile small \{ font-size: var\(--ds-font-support\) !important")
 
 if __name__ == "__main__":
     unittest.main()

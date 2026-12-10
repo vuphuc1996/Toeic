@@ -1,16 +1,14 @@
-## v2.96.6 — focused data-integrity, CEFR and regression release (2026-12-08)
+## v2.96.6 — 100% UI/UX modular rebuild & focused data-integrity release (2026-12-10)
 
-- Application/data release: **2.96.6**; Service Worker UI cache: **friendly-study-v78**.
-- Current candidate source snapshot (2026-12-10): application/data **2.96.6**; Service Worker UI cache **friendly-study-v89**. The v78 entry above records the original 2026-12-08 release baseline.
+- Application/data release: **2.96.6**; Service Worker UI cache: **rebuild-v1** (design profile **4.0.0**).
 - Current source: **v2.96.6**
 - Release package: `TOEIC_Dictionary_v2.96.6_FullSource.zip`.
 - Release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.96.6.md`.
+- Complete modular frontend rebuild: semantic `index.html`, 5-layer token-first CSS (`tokens.css`, `layout.css`, `components.css`, `modules.css`, `app.css`) with zero `!important` and zero external CDNs, native pinch-zoom unlocked, modular ES modules (`assets/js/core/*.js`, `assets/js/ui/*.js`, `assets/js/app.js`), and retired legacy UI files removed cleanly.
 - Part 5 assignment rejects empty or invalid question banks before runtime assignment and follows the existing module ERROR/retry path.
 - Canonical word and sense CEFR are preserved independently and validated against A1–C1. The Dictionary filter supports C1 and matches word-level or sense-level classifications.
 - Legacy personal overrides inherit missing CEFR from their matching base record. Their stored comparison signature excludes sense-level CEFR metadata, preventing a false stale-override warning. Learner content and local progress are not migrated or reset.
-- Flashcard preview explains topic words and whole-library top-ups while new sessions remain exactly 10 words.
-- Selected Dictionary filters retain existing font size and weight. Responsive regression now measures actual header geometry and the full alphabet cell for the 10.000 stress case.
-- CI adds focused CEFR/Part 5/Flashcard contracts and a separate Service Worker precache/offline smoke test. Playwright remains CI-only.
+- Flashcard preview explains topic words and whole-library top-ups while new sessions remain fixed at 10 words.
 - Vocabulary shards, releaseRepairProfiles, vocabulary/question/choice IDs, answer keys, scoring, Mock eligibility, IndexedDB schema and learner progress are unchanged.
 
 ## v2.96.5 UI/UX follow-up — shared compact-action cascade correction, cache v63 (2026-12-07)

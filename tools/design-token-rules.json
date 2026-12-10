@@ -1,9 +1,12 @@
 {
   "schemaVersion": 1,
-  "rulesetVersion": "1.0.0",
+  "rulesetVersion": "2.0.0",
   "scanFiles": [
-    "assets/css/app.css",
-    "assets/css/design-system.css"
+    "assets/css/tokens.css",
+    "assets/css/layout.css",
+    "assets/css/components.css",
+    "assets/css/modules.css",
+    "assets/css/app.css"
   ],
   "fontSize": {
     "tokenPrefixes": ["--ds-font-", "--ds-text"],

@@ -2,24 +2,21 @@
 
 - **Application release:** v2.96.6
 - **Development/QA branch:** `candidate`
-- **Design authority:** Friendly Study 3.1.0, owner-approved
-- **Service Worker UI cache:** `friendly-study-v78`
+- **Design authority:** Friendly Study 4.0.0, owner-approved
+- **Service Worker UI cache:** `rebuild-v1`
 - **Runtime inventory:** 1,573 headwords · 32 topics · 26 A–Z shards · 44 runtime JSON fingerprints
 - Current release quality audit: `reports/MAJOR_RELEASE_QUALITY_AUDIT_v2.96.6.md`.
 
-This folder indexes the current GitHub Pages PWA documentation. The current focused remediation preserves record/sense CEFR, rejects invalid Part 5 banks before assignment, explains fixed-10 Flashcard supplementation and adds responsive/PWA regression coverage. Source validation, Pages deployment, installed-PWA/offline behavior and physical-device/accessibility acceptance are separate gates.
+This folder indexes the current GitHub Pages PWA documentation. The rebuilt UI uses a modular five-stylesheet CSS system (`tokens.css`, `layout.css`, `components.css`, `modules.css`, `app.css`) and ES module JS architecture (`core/*.js`, `ui/*.js`, `app.js`), while keeping all canonical data, IndexedDB v1 schemas, and assessment contracts untouched. Source validation, Pages deployment, installed-PWA/offline behavior and physical-device/accessibility acceptance are separate gates.
 
 ## Current documents
 
-- Latest UI refinement: the 1,573-word topic total sits beside its title; Data Management and Dictionary metadata/action text now use shared roles and the light secondary action surface; the compact action now wins against the generic button typography cascade. Chromium UI regression passed; the full workflow is separately blocked by an outdated historical Batch 033 inventory test. See `CHANGELOG.md` and `MASTER_STATUS.md`.
-
-- README.md — product and architecture overview
-- MASTER_STATUS.md — current maintenance state and chronological candidate history
-- DESIGN_SYSTEM.md — exact tokens, typography, responsive rules and component ownership
-- previews/friendly-study-unified-design.html — visual proof of the canonical design tokens and responsive component patterns
-- CHANGELOG.md — append-only release and maintenance history
-- versions/CURRENT_VERSION.md — runtime version, cache and acceptance state
-- reports/UI_UX_FULL_AUDIT_2026-12-07_v2.96.5.md — module audit, exact visual specification, file-retention decisions and verification limits
+- `README.md` — product and architecture overview
+- `MASTER_STATUS.md` — current maintenance state and chronological candidate history
+- `DESIGN_SYSTEM.md` — exact tokens, typography, responsive rules and modular CSS ownership
+- `CHANGELOG.md` — append-only release and maintenance history
+- `versions/CURRENT_VERSION.md` — runtime version, cache and acceptance state
+- `reports/UI_REDESIGN_FINAL_REPORT.md` — 100% UI/UX rebuild verification, Exam Workspace Matrix, and retired file inventory
 
 ## Runtime and data references
 
@@ -27,8 +24,8 @@ This folder indexes the current GitHub Pages PWA documentation. The current focu
 - Runtime vocabulary: data/vocabulary/A.json through Z.json
 - Topic definitions: data/categories.json
 - Release counts and runtime fingerprints: data/manifest.json
-- Shared design tokens/components: assets/css/design-system.css
-- Product refinement: assets/css/friendly-study.css
+- Modular CSS layers: assets/css/tokens.css, layout.css, components.css, modules.css, app.css
+- Modular JS application: assets/js/app.js, assets/js/core/*.js, assets/js/ui/*.js
 - UI/browser regression: tools/tests/uiux-browser-regression.mjs
 - Accessibility/source regression: tools/tests/uiux-accessibility-regression.mjs
 

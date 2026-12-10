@@ -659,7 +659,7 @@ def check_debt_and_info(ctx: Context) -> None:
 
 def check_asset_references(ctx: Context) -> None:
     """TP002: asset files the code points at must exist (literal paths and topic `file:` names)."""
-    scan = sorted((ctx.root / "assets" / "js").glob("*.js")) + sorted((ctx.root / "assets" / "css").glob("*.css"))
+    scan = sorted((ctx.root / "assets" / "js").rglob("*.js")) + sorted((ctx.root / "assets" / "css").glob("*.css"))
     index = ctx.root / "index.html"
     if index.exists():
         scan.append(index)

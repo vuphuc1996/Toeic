@@ -113,6 +113,29 @@ def run_tool(script: Path, *args: str) -> tuple[int, str]:
 def clone(obj):
     return copy.deepcopy(obj)
 
+
+def read_all_css(root: Path) -> str:
+    css_dir = Path(root) / "assets" / "css"
+    order = ["tokens.css", "layout.css", "components.css", "modules.css", "app.css"]
+    seen: list[Path] = []
+    for name in order:
+        candidate = css_dir / name
+        if candidate.is_file():
+            seen.append(candidate)
+    for path in sorted(css_dir.glob("*.css")):
+        if path not in seen:
+            seen.append(path)
+    return "\n".join(path.read_text(encoding="utf-8") for path in seen)
+
+
+def read_all_js(root: Path, include_sw: bool = False) -> str:
+    js_dir = Path(root) / "assets" / "js"
+    files = sorted(p for p in js_dir.rglob("*.js") if p.is_file())
+    parts = [p.read_text(encoding="utf-8") for p in files]
+    if include_sw and (Path(root) / "sw.js").is_file():
+        parts.append((Path(root) / "sw.js").read_text(encoding="utf-8"))
+    return "\n".join(parts)
+
 # Reading Part 7 source blocks that existed before v2.33.0. This snapshot keeps
 # the historical v2.17 answer-position certificate scoped to its original 63 items
 # while allowing later batches to append new questions to those same passages.

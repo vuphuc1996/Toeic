@@ -82,8 +82,9 @@ def build_report(
     }
 
 
-def write_report(report: dict[str, Any], path: Path = REPORT_PATH) -> None:
-    path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+def write_report(report: dict[str, Any], path: Path | None = None) -> None:
+    target = REPORT_PATH if path is None else path
+    target.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary_path:
         with Path(summary_path).open("a", encoding="utf-8") as stream:

@@ -102,7 +102,7 @@ def main() -> int:
             record_path(value[1], path.parent, f"{path.relative_to(ROOT)} url()")
 
     # Static ES-module imports and literal runtime data URL references.
-    for path in (ROOT / "assets/js").glob("*.js"):
+    for path in (ROOT / "assets/js").rglob("*.js"):
         source = path.read_text(encoding="utf-8")
         for value in re.findall(r"\bfrom\s*['\"](\.{1,2}/[^'\"]+)['\"]|\bimport\s*['\"](\.{1,2}/[^'\"]+)['\"]", source):
             relative = value[0] or value[1]

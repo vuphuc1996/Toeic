@@ -2,11 +2,11 @@
 
 - Active development/QA branch: `candidate` only. `main` and `candidate-uiux` were not modified.
 - **Phiên bản mã nguồn đang kiểm kê:** v2.96.6
-- Current application/data release: **v2.96.6**. Current Service Worker UI cache: **friendly-study-v85**.
-- Focused remediation: Part 5 invalid/empty banks fail closed before state assignment; word-level and sense-level CEFR remain separate and canonical A–Z levels are validated; C1 is available in the Dictionary filter; legacy overrides inherit missing CEFR from base records without altering their content signatures; Flashcard preview reports fixed-10 top-up; selected Dictionary states do not increase font weight/size.
-- CI coverage adds full A–Z/Part 5/CEFR contract tests and a dedicated Service Worker precache/offline smoke test. Browser assertions now collect responsive header geometry failures and measure the actual 10.000 alphabet cell.
-- Canonical vocabulary shards, vocabulary IDs/headwords, 15 historical releaseRepairProfiles, question/choice IDs, answer keys, scoring, Mock eligibility, IndexedDB schema and learner progress are preserved.
-- No lazy-loading redesign, manifest cleanup, repository cleanup or deployment is included in this batch. Physical-device, screen-reader and production installed-PWA acceptance remain separate gates.
+- Current application/data release: **v2.96.6**. Current Service Worker UI cache: **rebuild-v1**. Design profile: **4.0.0**.
+- 100% UI/UX rebuild: semantic `index.html`, 5-layer token-first CSS (`tokens.css`, `layout.css`, `components.css`, `modules.css`, `app.css`) with zero `!important`, native viewport pinch-zoom unlocked, ES module architecture (`assets/js/core/*.js`, `assets/js/ui/*.js`, `assets/js/app.js`), and retired legacy CSS/JS/preview artifacts removed cleanly.
+- Focused remediation preserved: Part 5 invalid/empty banks fail closed before state assignment; word-level and sense-level CEFR remain separate and canonical A–Z levels are validated; C1 is available in the Dictionary filter; legacy overrides inherit missing CEFR from base records without altering their content signatures; Flashcard preview reports fixed-10 top-up; Exam Workspace Matrix (`TOEIC L+R` `READY`, `Speaking`/`Writing`/`IELTS` `NOT_READY`) active.
+- Canonical vocabulary shards, vocabulary IDs/headwords, 15 historical releaseRepairProfiles, question/choice IDs, answer keys, scoring, Mock eligibility, IndexedDB schema and learner progress are preserved untouched.
+- Physical-device, screen-reader and installed-PWA production acceptance remain separate `NEEDS_DEVICE_VERIFICATION` gates.
 
 ## Previous maintenance snapshot and release history
 

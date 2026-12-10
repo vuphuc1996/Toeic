@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Synchronize the design profile and legacy typography floor into design-system.css.
+"""Synchronize the canonical design profile tokens into assets/css/tokens.css.
 
 Usage:
   python tools/sync-design-profile.py --check
   python tools/sync-design-profile.py --apply
 
-The JSON profile owns design tokens. A generated selector block catches legacy
-app.css rules with fixed text sizes below the profile's caption floor. If a new
-feature adds microtext, CI detects drift until the shared floor is regenerated.
+design/design-profile.json owns design tokens. The rebuilt CSS architecture
+uses semantic tokens directly across tokens/layout/components/modules/app CSS
+with zero !important rules and zero legacy font-floor overrides.
 """
 from __future__ import annotations
 
@@ -18,12 +18,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PROFILE = ROOT / "design" / "design-profile.json"
-APP_CSS = ROOT / "assets" / "css" / "app.css"
-CSS = ROOT / "assets" / "css" / "design-system.css"
+CSS = ROOT / "assets" / "css" / "tokens.css"
 START = "/* DESIGN_PROFILE_TOKENS:BEGIN */"
 END = "/* DESIGN_PROFILE_TOKENS:END */"
-FLOOR_START = "/* DESIGN_LEGACY_FONT_FLOOR:BEGIN */"
-FLOOR_END = "/* DESIGN_LEGACY_FONT_FLOOR:END */"
 
 
 def expected_block(profile: dict) -> str:
@@ -53,49 +50,50 @@ def caption_floor_px(caption: str) -> float:
     return float(match.group(1))
 
 
-def expected_legacy_floor(profile: dict) -> tuple[str, int]:
-    caption = profile.get("cssVariables", {}).get("--ds-font-caption", "12.5px")
-    floor_px = caption_floor_px(caption)
-
-    # Include feature styles and the legacy pre-profile section of design-system.css.
-    # Only scan the prefix before generated/shared rules to avoid self-reference.
-    css_text = CSS.read_text(encoding="utf-8")
-    legacy_prefix = css_text.split(START, 1)[0]
-    sources = [APP_CSS.read_text(encoding="utf-8"), legacy_prefix]
-    rule_pattern = re.compile(r"(?P<selector>[^{}]+)\{(?P<body>[^{}]*)\}", re.S)
-    font_pattern = re.compile(r"font-size\s*:\s*([0-9.]+)\s*(px|rem)\b", re.I)
-    selectors: set[str] = set()
-    for source in sources:
-        source = re.sub(r"/\*[\s\S]*?\*/", "", source)
-        for rule in rule_pattern.finditer(source):
-            selector = rule.group("selector").strip()
-            if not selector or selector.startswith("@"):
-                continue
-            for declaration in font_pattern.finditer(rule.group("body")):
-                value = float(declaration.group(1))
-                unit = declaration.group(2).lower()
-                value_px = value * (16 if unit == "rem" else 1)
-                if value_px < floor_px:
-                    selectors.add(selector)
-                    break
-
-    ordered = sorted(selectors)
-    lines = [
-        FLOOR_START,
-        "/* Generated from fixed sub-caption font rules in app.css. Do not hand-edit. */",
-        "body :where(",
-    ]
-    for index, selector in enumerate(ordered):
-        suffix = "," if index < len(ordered) - 1 else ""
-        lines.append(f"  {selector}{suffix}")
-    lines.extend([
-        ") {",
-        "  font-size: var(--ds-font-caption) !important;",
-        "  line-height: var(--ds-line-caption);",
-        "}",
-        FLOOR_END,
-    ])
-    return "\n".join(lines), len(ordered)
+def split_selector_list(selector_list: str) -> list[str]:
+    parts: list[str] = []
+    current: list[str] = []
+    paren_depth = 0
+    bracket_depth = 0
+    quote: str | None = None
+    escaped = False
+    for ch in selector_list:
+        if escaped:
+            current.append(ch)
+            escaped = False
+            continue
+        if ch == "\\":
+            current.append(ch)
+            escaped = True
+            continue
+        if quote:
+            current.append(ch)
+            if ch == quote:
+                quote = None
+            continue
+        if ch in ("'", '"'):
+            quote = ch
+            current.append(ch)
+            continue
+        if ch == "(":
+            paren_depth += 1
+        elif ch == ")":
+            paren_depth = max(0, paren_depth - 1)
+        elif ch == "[":
+            bracket_depth += 1
+        elif ch == "]":
+            bracket_depth = max(0, bracket_depth - 1)
+        elif ch == "," and paren_depth == 0 and bracket_depth == 0:
+            item = "".join(current).strip()
+            if item:
+                parts.append(item)
+            current = []
+            continue
+        current.append(ch)
+    tail = "".join(current).strip()
+    if tail:
+        parts.append(tail)
+    return parts
 
 
 def replace_region(css: str, start: str, end: str, expected: str) -> str:
@@ -116,35 +114,28 @@ def main() -> int:
     args = parser.parse_args()
 
     profile = json.loads(PROFILE.read_text(encoding="utf-8"))
+    caption_floor_px(profile.get("cssVariables", {}).get("--ds-font-caption", "13px"))
     expected_tokens = expected_block(profile)
-    expected_floor, selector_count = expected_legacy_floor(profile)
     css = CSS.read_text(encoding="utf-8")
 
     token_pattern = re.compile(re.escape(START) + r"[\s\S]*?" + re.escape(END))
-    floor_pattern = re.compile(re.escape(FLOOR_START) + r"[\s\S]*?" + re.escape(FLOOR_END))
     token_match = token_pattern.search(css)
-    floor_match = floor_pattern.search(css)
-    if not token_match or not floor_match:
-        raise SystemExit("ERROR: generated design profile/floor region is missing")
+    if not token_match:
+        raise SystemExit("ERROR: generated design profile token region is missing in assets/css/tokens.css")
 
     if args.check:
-        failures = []
         if token_match.group(0) != expected_tokens:
-            failures.append("design tokens")
-        if floor_match.group(0) != expected_floor:
-            failures.append("legacy font-floor selectors")
-        if failures:
-            print("DESIGN PROFILE OUT OF SYNC (" + ", ".join(failures) + "): run python tools/sync-design-profile.py --apply")
+            print("DESIGN PROFILE OUT OF SYNC (design tokens): run python tools/sync-design-profile.py --apply")
             return 1
-        print(f"DESIGN PROFILE PASS — {len(profile['cssVariables'])} tokens and {selector_count} legacy font-floor selector groups synchronized")
+        print(f"DESIGN PROFILE PASS — {len(profile['cssVariables'])} tokens synchronized in assets/css/tokens.css")
         return 0
 
     updated = replace_region(css, START, END, expected_tokens)
-    updated = replace_region(updated, FLOOR_START, FLOOR_END, expected_floor)
     CSS.write_text(updated, encoding="utf-8")
-    print(f"Updated {CSS.relative_to(ROOT)}: {len(profile['cssVariables'])} tokens, {selector_count} legacy font-floor selector groups")
+    print(f"Updated {CSS.relative_to(ROOT)}: {len(profile['cssVariables'])} tokens")
     return 0
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

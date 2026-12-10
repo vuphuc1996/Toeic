@@ -90,12 +90,9 @@ jobs:
         run: |
           set -e -o pipefail
           {
-            node --check assets/js/app.js
-            node --check assets/js/sentence-completion.js
-            node --check assets/js/vocabulary-cefr.js
-            node --check assets/js/flashcard-session-plan.js
-            node --check assets/js/mock-engine.js
-            node --check sw.js
+            for f in assets/js/*.js assets/js/core/*.js assets/js/ui/*.js server.js sw.js; do
+              node --check "$f"
+            done
 
           } > >(tee "$RUNNER_TEMP/ci_step_007.log") 2>&1
       - name: Install Playwright Chromium for UI/UX browser regression
@@ -778,7 +775,10 @@ jobs:
         continue-on-error: true
         run: |
           set -e -o pipefail
-          { python -m unittest discover -s tools/tests -p 'test_ci_coverage.py' -v; } > >(tee "$RUNNER_TEMP/ci_step_111.log") 2>&1
+          {
+            python -m unittest discover -s tools/tests -p 'test_ci_coverage.py' -v
+            python -m unittest discover -s tools/tests -p 'test_ci_step_outcomes.py' -v
+          } > >(tee "$RUNNER_TEMP/ci_step_111.log") 2>&1
       - name: Unit tests — Python test shard runner
         id: ci_step_112
         continue-on-error: true
@@ -1152,7 +1152,7 @@ jobs:
           set -e -o pipefail
           {
             node --check sw.js
-            for f in assets/js/*.js; do cp "$f" "/tmp/$(basename "$f" .js).mjs"; node --check "/tmp/$(basename "$f" .js).mjs"; done
+            for f in assets/js/*.js assets/js/core/*.js assets/js/ui/*.js; do node --check "$f"; done
             node tools/tests/runtime-render-smoke.mjs
             node tools/tests/listening-tts-regression.mjs
             node tools/tests/mock-exam-engine.mjs
