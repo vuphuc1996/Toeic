@@ -144,7 +144,7 @@ let modalBackgroundSnapshots=null;
 function setModalBackgroundInert(enabled){
   if(enabled){
     if(modalBackgroundSnapshots)return;
-    const targets=[$('.app-frame'),$('#quickHelp')].filter(Boolean);
+    const targets=[$('.app-frame'),$('#quickHelp'),$('.mobile-bottom-nav')].filter(Boolean);
     modalBackgroundSnapshots=targets.map(node=>({
       node,
       inert:!!node.inert,
@@ -844,10 +844,11 @@ function toast(message, type='success', options={}) {
 function clearBackgroundToasts({includeEphemeral=false}={}){
   const region=$('#toastRegion');if(!region||!region.children?.length)return;
   [...region.children].forEach(node=>{
-    if(node?.dataset?.toastKey==='resumable-activity'||(includeEphemeral&&node?.dataset?.toastEphemeral==='true')){
-      if(typeof node._toastDismiss==='function')node._toastDismiss({silent:true});
-      else node.remove();
-    }
+    const resumable=node?.dataset?.toastKey==='resumable-activity';
+    const ephemeral=includeEphemeral&&node?.dataset?.toastEphemeral==='true';
+    if(!resumable&&!ephemeral)return;
+    if(typeof node._toastDismiss==='function')node._toastDismiss({silent:!resumable});
+    else node.remove();
   });
 }
 function confirmToast(message,onConfirm,options={}){
@@ -1191,46 +1192,21 @@ function renderToeicPartInsights(){
     if(!attempted.length)priority.textContent='Hoàn thành một số câu luyện tập để hệ thống xác định Part cần ưu tiên.';
     else {const weakest=attempted[0];priority.innerHTML='<strong>Part nên ưu tiên:</strong> '+weakest.part+' · '+weakest.accuracy+'% đúng sau '+weakest.answered+' câu. Chọn thẻ Part để luyện tiếp.';}
   }
+  const chart=$('#toeicAccuracyChart');
+  if(chart){
+    chart.innerHTML=[...listen,...read].map(stat=>{
+      const value=stat.accuracy===null?null:Math.max(0,Math.min(100,stat.accuracy));
+      const meter=value===null
+        ?'<span class="toeic-chart-empty">Chưa có dữ liệu</span>'
+        :'<span class="toeic-chart-track" role="progressbar" aria-label="'+stat.part+' chính xác" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+value+'" aria-valuetext="'+value+'% đúng"><i style="width:'+value+'%"></i></span>';
+      return '<div class="toeic-chart-row" role="listitem"><strong>'+stat.part+'</strong>'+meter+'<span class="toeic-chart-value">'+(value===null?'—':value+'%')+'</span></div>';
+    }).join('');
+  }
 }
 function updateOverview(){
-  const words=state.words||[];
-  const categories=state.categories||[];
-  const metricWords=$('#metricWords');
-  if(metricWords)metricWords.textContent=words.length.toLocaleString('vi-VN');
-  const metricTopics=$('#metricTopics');
-  if(metricTopics)metricTopics.textContent=categories.length.toLocaleString('vi-VN');
-  const libraryMeta=$('#dashboardLibraryMeta');
-  if(libraryMeta)libraryMeta.textContent=`${words.length.toLocaleString('vi-VN')} từ vựng · ${categories.length.toLocaleString('vi-VN')} chủ đề · Phân bố CEFR`;
-  const levels=['A1','A2','B1','B2','C1'];
-  const categoryIds=new Set(categories.map(category=>category.id));
-  const cefrStats=new Map(levels.map(level=>[level,{words:0,topics:new Set()}]));
-  for(const word of words){
-    const directLevel=levels.includes(word.cefr_level)?word.cefr_level:'';
-    const level=directLevel||((word.senses||[]).find(sense=>levels.includes(sense.cefr_level))?.cefr_level||'');
-    if(!level)continue;
-    const stat=cefrStats.get(level);
-    stat.words++;
-    for(const topicId of new Set(Array.isArray(word.topics)?word.topics:[])){
-      if(categoryIds.has(topicId))stat.topics.add(topicId);
-    }
-  }
-  const cefrHost=$('#metricCefrBreakdown');
-  if(cefrHost){
-    cefrHost.innerHTML=levels.map(level=>{
-      const stat=cefrStats.get(level);
-      return '<span class="metric-cefr-chip" data-cefr="'+level+'"><strong>'+level+'</strong><span>'+stat.words.toLocaleString('vi-VN')+' từ</span><small>'+stat.topics.size.toLocaleString('vi-VN')+' chủ đề</small></span>';
-    }).join('');
-  }
   const totalDataFooter=$('#totalDataFooter');
-  if(totalDataFooter)totalDataFooter.textContent=words.length.toLocaleString('vi-VN');
-  const dash=$('#dashboardAlphabet');
-  if(dash){
-    dash.innerHTML=ALPHABET.map(letter=>{
-      const count=words.filter(word=>String(word.word||'').trim().charAt(0).toUpperCase()===letter).length;
-      return '<button class="letter-tile '+(count?'has-words':'')+'" data-letter="'+letter+'"><strong>'+letter+'</strong><small>'+count+'</small></button>';
-    }).join('');
-  }
-  if(state.progress) updatePracticeStats();
+  if(totalDataFooter)totalDataFooter.textContent=(state.words||[]).length.toLocaleString('vi-VN');
+  if(state.progress)updatePracticeStats();
   renderToeicPartInsights();
   renderLearningObjectiveProgress();
 }
@@ -1386,7 +1362,7 @@ function navigate(page){
     b.classList.toggle('active',selected);
     if(selected)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');
   });
-  const titles={dashboard:'Trang chủ',foundation:'Lộ trình học',dictionary:'Từ vựng',flashcards:'Flashcard từ vựng',practice:'Ôn tập',mock:'Thi thử TOEIC',grammar:'Ngữ pháp',reading:'Đọc hiểu',listening:'Nghe hiểu',data:'Từ vựng cá nhân',settings:'Cấu hình'};
+  const titles={dashboard:'Trang chủ',foundation:'Lộ trình học',dictionary:'Từ vựng',flashcards:'Flashcard từ vựng',practice:'Ôn tập',mock:'Thi thử TOEIC',grammar:'Ngữ pháp',reading:'Đọc hiểu',listening:'Nghe hiểu',data:'Quản lý dữ liệu',settings:'Cấu hình'};
   $('#pageTitle').textContent=titles[page]||'Tổng quan';
   if(page==='dashboard'){renderToeicPartInsights();renderLearningObjectiveProgress();renderRecallQueue();}
   if(page==='dictionary') renderDictionary();
@@ -1496,20 +1472,28 @@ function renderDataTable(){
     return !q || normalizeText([w.word,...w.senses.flatMap(s=>[s.meaning_vi,s.definition_en,...s.synonyms,...s.antonyms]),...w.topics].join(' ')).includes(q);
   }));
   $('#dataCount').textContent=list.length.toLocaleString('vi-VN')+' / '+state.words.length.toLocaleString('vi-VN')+' từ';
-  $('#dataTableBody').innerHTML=list.map(w=>{
+  const compactLayout=window.matchMedia('(max-width:900px)').matches;
+  const tableBody=$('#dataTableBody');
+  tableBody.replaceChildren();
+  if(!compactLayout){
+  tableBody.innerHTML=list.map(w=>{
     const s=getPrimarySense(w),origin=getWordSource(w.id);
     const sourceLabel=origin==='base'?'GỐC · CHỈ ĐỌC':origin==='personal-edit'?'CÁ NHÂN · BẢN RIÊNG':'CÁ NHÂN · TỰ THÊM';
     const actions=origin==='base'?`<button class="row-action row-action-create" data-edit="${escapeHtml(w.id)}">Tạo bản cá nhân</button>`:`<div class="row-actions"><button class="row-action icon-action" data-edit="${escapeHtml(w.id)}" title="Sửa dữ liệu cá nhân" aria-label="Sửa ${escapeHtml(displayWord(w.word))}">${icon('edit')}</button><button class="row-action icon-action danger-text" data-delete="${escapeHtml(w.id)}" title="Xóa khỏi thiết bị này" aria-label="Xóa ${escapeHtml(displayWord(w.word))}">${icon('trash')}</button></div>`;
     return `<tr><td><button class="word-name" data-detail="${escapeHtml(w.id)}">${escapeHtml(displayWord(w.word))}</button><span class="word-ipa">${escapeHtml(w.phonetic?.us||'')}</span><span class="source-badge ${origin}">${sourceLabel}</span></td><td>${posMarkup(w)}</td><td>${escapeHtml(s.meaning_vi||'—')}</td><td>${topicsMarkup(w.topics)}</td><td>${actions}</td></tr>`;
   }).join('');
+  }
   const cardList=$('#dataCardList');
   if(cardList){
+    cardList.replaceChildren();
+    if(compactLayout){
     cardList.innerHTML=list.map(w=>{
       const s=getPrimarySense(w),origin=getWordSource(w.id);
       const sourceLabel=origin==='base'?'GỐC · CHỈ ĐỌC':origin==='personal-edit'?'CÁ NHÂN · BẢN RIÊNG':'CÁ NHÂN · TỰ THÊM';
       const actions=origin==='base'?`<button type="button" class="row-action row-action-create" data-edit="${escapeHtml(w.id)}">Tạo bản cá nhân</button>`:`<div class="row-actions"><button type="button" class="row-action icon-action" data-edit="${escapeHtml(w.id)}" title="Sửa dữ liệu cá nhân" aria-label="Sửa ${escapeHtml(displayWord(w.word))}">${icon('edit')}</button><button type="button" class="row-action icon-action danger-text" data-delete="${escapeHtml(w.id)}" title="Xóa khỏi thiết bị này" aria-label="Xóa ${escapeHtml(displayWord(w.word))}">${icon('trash')}</button></div>`;
       return `<article class="word-card data-word-card"><div class="data-word-card-head"><div><button type="button" class="word-name" data-detail="${escapeHtml(w.id)}">${escapeHtml(displayWord(w.word))}</button><span class="word-ipa">${escapeHtml(w.phonetic?.us||'')}</span></div><span class="source-badge ${origin}">${sourceLabel}</span></div><div class="word-meaning">${escapeHtml(s.meaning_vi||'—')}</div><div class="data-word-card-meta">${posMarkup(w)}${topicsMarkup(w.topics)}</div><div class="data-word-card-actions">${actions}</div></article>`;
     }).join('');
+    }
   }
   $('#dataEmpty').hidden=list.length>0;
   updateStorageLabel();
@@ -3098,6 +3082,44 @@ function renderFlashDailyGoal(stats=flashStats()){
   ?'Bạn đã hoàn thành mục tiêu 10 từ hôm nay. Hãy duy trì nhịp học vừa sức nhé.'
   :`Còn ${dailyTarget-stats.today} từ để hoàn thành mục tiêu hôm nay.`;
 }
+function renderFlashTopicPicker(){
+ const categories=[
+  {id:'ALL',label:'Học tổng hợp',description:'Kết hợp từ mới, từ yếu và từ đến hạn theo lịch ghi nhớ.'},
+  ...state.categories.map(category=>({id:category.id,label:category.label,description:category.description||''})),
+  ...FLASH_TOPIC_GROUPS
+ ];
+ const groupIcons={SALES:'marketing',SUPPLY_CHAIN:'shipping',INSURANCE:'finance',MANUFACTURING:'facility',COMPLAINTS:'customer',PUBLIC_RELATIONS:'communication',RESEARCH:'technology',ENERGY:'environment',SAFETY:'health',PUBLIC_SERVICE:'legal',MEDIA:'event',PROJECT:'business'};
+ const cards=categories.map(category=>{
+  const count=flashTopicCandidates(category.id).length;
+  const symbol=category.id==='ALL'?'all':(TOPIC_ICON_BY_ID[category.id]||groupIcons[category.id]||'office');
+  return '<button type="button" class="flash-topic-card" data-flash-picker-topic="'+escapeHtml(category.id)+'" data-flash-topic="'+escapeHtml(category.id)+'"'+(count<1?' disabled':'')+'>'+
+   '<span class="flash-topic-image" aria-hidden="true">'+icon('topic-'+symbol)+'</span>'+
+   '<span class="flash-topic-copy"><strong>'+escapeHtml(category.label)+'</strong><small>'+count.toLocaleString('vi-VN')+' từ · '+escapeHtml(category.description||'Học từ vựng theo ngữ cảnh TOEIC.')+'</small></span>'+
+   '<span class="flash-topic-arrow" aria-hidden="true">'+icon('arrow-right')+'</span></button>';
+ }).join('');
+ const layer=$('#modalLayer');
+ $('#modalEyebrow').textContent='FLASHCARD · CHỌN CHỦ ĐỀ';
+ $('#modalTitle').textContent='Chọn hành trình học';
+ layer.dataset.modalType='flash-topic-picker';
+ layer.classList.remove('is-practice-review','is-auto-advance-wait','is-learning-detail');
+ $('#closeModal').hidden=false;
+ $('#modalContent').innerHTML='<div class="flash-topic-picker"><p class="flash-topic-picker-intro">Mỗi phiên luôn có đúng 10 từ. Chọn một chủ đề hoặc dùng Học tổng hợp để kết hợp từ theo lịch ghi nhớ.</p><label class="field search-field flash-topic-search"><span aria-hidden="true">'+icon('search','ui-icon')+'</span><input id="flashTopicSearch" type="search" aria-label="Tìm chủ đề Flashcard" placeholder="Tìm Office, Banking, Travel..." autocomplete="off"></label><div class="flash-topic-grid" id="flashTopicGrid">'+cards+'</div><p class="flash-topic-picker-empty" id="flashTopicPickerEmpty" hidden>Không tìm thấy chủ đề phù hợp. Hãy thử từ khóa khác.</p></div>';
+ showModalLayer();
+ requestAnimationFrame(()=>$('#flashTopicSearch')?.focus({preventScroll:true}));
+}
+function filterFlashTopicPicker(){
+ const input=$('#flashTopicSearch'),grid=$('#flashTopicGrid'),empty=$('#flashTopicPickerEmpty');
+ if(!input||!grid)return;
+ const query=normalizeText(input.value);
+ let visible=0;
+ grid.querySelectorAll('[data-flash-picker-topic]').forEach(button=>{
+  const match=!query||normalizeText(button.textContent+' '+button.dataset.flashPickerTopic).includes(query);
+  button.hidden=!match;
+  if(match)visible++;
+ });
+ if(empty)empty.hidden=visible>0;
+}
+
 function renderFlashHome(){
  const stats=flashStats();
  $('#flashKnownCount').textContent=stats.known.toLocaleString('vi-VN');
@@ -3105,20 +3127,6 @@ function renderFlashHome(){
  $('#flashStreakCount').textContent=stats.today.toLocaleString('vi-VN');
  $('#flashcardMasteryLabel').textContent=stats.known.toLocaleString('vi-VN')+' từ đã ghi nhớ';
  renderFlashDailyGoal(stats);
-
- const cats=[{id:'ALL',label:'Học tổng hợp',description:'Trộn từ theo mức độ ghi nhớ'},...state.categories.map(c=>({id:c.id,label:c.label,description:c.description})),...FLASH_TOPIC_GROUPS];
- const groupIcons={SALES:'marketing',SUPPLY_CHAIN:'shipping',INSURANCE:'finance',MANUFACTURING:'facility',COMPLAINTS:'customer',PUBLIC_RELATIONS:'communication',RESEARCH:'technology',ENERGY:'environment',SAFETY:'health',PUBLIC_SERVICE:'legal',MEDIA:'event',PROJECT:'business'};
- const query=normalizeText($('#flashTopicSearch')?.value||'');
- $('#flashTopicGrid').innerHTML=cats.filter(c=>!query||normalizeText(c.label+' '+(c.description||'')+' '+c.id).includes(query)).map(c=>{
-  const count=flashTopicCandidates(c.id).length;
-  const symbol=c.id==='ALL'?'all':(TOPIC_ICON_BY_ID[c.id]||groupIcons[c.id]||'office');
-  const description=c.description||'Học từ vựng theo ngữ cảnh.';
-  return '<button type="button" class="flash-topic-card" data-flash-topic="'+escapeHtml(c.id)+'"'+(count<1?' disabled':'')+'>'+
-   '<span class="flash-topic-image" aria-hidden="true">'+icon('topic-'+symbol)+'</span>'+
-   '<span class="flash-topic-copy"><strong>'+escapeHtml(c.label)+'</strong><small>'+count.toLocaleString('vi-VN')+' từ · '+escapeHtml(description)+'</small></span>'+
-   '<span class="flash-topic-arrow" aria-hidden="true">'+icon('arrow-right')+'</span>'+
-  '</button>';
- }).join('');
 }
 function flashRankedPool(topic='ALL',excludeIds=[]){
  const now=Date.now();
@@ -3445,6 +3453,10 @@ function bindEvents(){
   initializeScrollReveal();
   const dictionaryCompactLayout=window.matchMedia('(max-width:900px)');
   dictionaryCompactLayout.addEventListener?.('change',()=>{if(state.activePage==='dictionary')renderDictionary();});
+  const dataCompactLayout=window.matchMedia('(max-width:900px)');
+  const refreshDataRepresentation=()=>{if(state.activePage==='data')renderDataTable();};
+  if(typeof dataCompactLayout.addEventListener==='function')dataCompactLayout.addEventListener('change',refreshDataRepresentation);
+  else dataCompactLayout.addListener?.(refreshDataRepresentation);
   $('#quickHelpLauncher')?.addEventListener('click',toggleQuickHelp);
   $('#quickHelpClose')?.addEventListener('click',()=>setQuickHelpOpen(false));
   $('#robotGearButton')?.addEventListener('click',event=>{event.stopPropagation();toggleRobotSettings();});
@@ -3580,11 +3592,13 @@ function bindEvents(){
     const image=event.target;if(!(image instanceof HTMLImageElement))return;
     if(image.matches('.mock-part1-image')&&!image.dataset.fallbackApplied){const fallback=image.dataset.fallbackSrc;if(fallback&&image.src!==new URL(fallback,document.baseURI).href){image.dataset.fallbackApplied='1';image.src=fallback;return;}image.closest('.mock-part1-frame')?.classList.add('image-missing');}
   },true);
-  $('#flashTopicGrid')?.addEventListener('click',e=>{
-    const button=e.target.closest('[data-flash-topic]');
-    if(button)openFlashTopicPreview(button.dataset.flashTopic);
+  $('#flashStudyAllButton')?.addEventListener('click',()=>openFlashTopicPreview('ALL'));
+  $('#flashChooseTopicButton')?.addEventListener('click',renderFlashTopicPicker);
+  $('#modalContent')?.addEventListener('input',e=>{if(e.target?.id==='flashTopicSearch')filterFlashTopicPicker();});
+  $('#modalContent')?.addEventListener('click',e=>{
+    const topic=e.target.closest('[data-flash-picker-topic]');
+    if(topic&&!topic.disabled)openFlashTopicPreview(topic.dataset.flashPickerTopic);
   });
-  $('#flashTopicSearch')?.addEventListener('input',renderFlashHome);
   $('#flashcardStage')?.addEventListener('click',e=>{
     const speak=e.target.closest('[data-flash-speak]');
     if(speak){e.stopPropagation();speakText(speak.dataset.flashSpeak,null,'',state.settings.tts?.defaultGender||'female');return;}
@@ -4166,7 +4180,7 @@ function renderGrammarLibrary(){
     const progress=ensurePracticeProgress(state.grammarProgress[item.id]||{});
     const done=countAttemptedPracticeQuestions(progress,(item.exercises||[]).length);
     const partLabel=(item.parts|| (item.partFocus?[item.partFocus]:[])).join(' · ');
-    return `<article class="learning-card"><div class="learning-card-top"><span class="learning-category">${escapeHtml(item.category)}${partLabel?` · ${escapeHtml(partLabel)}`:''}</span><span class="learning-level">${escapeHtml(item.level)}</span></div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.summary)}</p><div class="learning-formula">${escapeHtml(item.formula)}</div><div class="learning-card-footer"><small>${done}/${(item.exercises||[]).length} câu đã làm</small><button class="secondary-button" data-grammar-open="${escapeHtml(item.id)}">Học bài <span>→</span></button></div></article>`;
+    return `<article class="learning-card"><div class="learning-card-top"><span class="learning-category">${escapeHtml(item.category)}${partLabel?` · ${escapeHtml(partLabel)}`:''}</span><span class="learning-level">${escapeHtml(item.level)}</span></div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.summary)}</p><div class="learning-formula">${escapeHtml(item.formula)}</div><div class="learning-card-footer"><small>${done}/${(item.exercises||[]).length} câu đã làm</small><button class="secondary-button" data-grammar-open="${escapeHtml(item.id)}">Xem chi tiết <span>→</span></button></div></article>`;
   }).join('');
   $('#grammarEmpty').hidden=list.length>0;
 }
@@ -4570,7 +4584,7 @@ function renderReadingLibrary(){
   const q=normalizeText($('#readingSearch').value),topic=$('#readingTopicFilter').value,level=$('#readingLevelFilter').value,part=$('#readingPartFilter')?.value||'';
   const list=state.readings.filter(item=>{if(part&&item.part!==part)return false;if(topic&&item.topic!==topic)return false;if(level&&!itemMatchesCefrLevel(item.level,level))return false;return !q||normalizeText([item.title,item.topic,item.level,item.passage,...(item.vocabulary||[]).map(x=>x.word)].join(' ')).includes(q);});
   $('#readingCount').textContent=`${list.length} / ${state.readings.length} bài đọc`;
-  $('#readingCardList').innerHTML=list.map(item=>{const progress=ensurePracticeProgress(state.readingProgress[item.id]||{});const done=countAttemptedPracticeQuestions(progress,(item.questions||[]).length);const sourceText=item.passage||(item.documents||[]).map(doc=>doc.content||'').join(' ')||'';const preview=(sourceText||item.questions?.[0]?.question||'Bộ câu hỏi luyện TOEIC theo Part.').replace(/\s+/g,' ').slice(0,190);const wordCount=Number(item.wordCount)>0?Number(item.wordCount):sourceText.split(/\s+/).filter(Boolean).length;const wordMeta=item.part==='Part 5'?`${(item.questions||[]).length} câu luyện`:`${wordCount} từ`;return `<article class="learning-card reading-card"><div class="learning-card-top"><span class="learning-category">${escapeHtml(item.part||'Reading')} · ${escapeHtml(item.documentType||item.topic)}</span><span class="learning-level">${escapeHtml(item.level)}</span></div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(preview)}${preview.length>=190?'…':''}</p><div class="reading-card-meta"><span>${wordMeta}</span><span>${done}/${(item.questions||[]).length} câu đã làm</span></div><div class="learning-card-footer"><small>${escapeHtml(item.part||'Reading')} · TOEIC Practice</small><button class="secondary-button" data-reading-open="${escapeHtml(item.id)}">Đọc bài <span>→</span></button></div></article>`;}).join('');
+  $('#readingCardList').innerHTML=list.map(item=>{const progress=ensurePracticeProgress(state.readingProgress[item.id]||{});const done=countAttemptedPracticeQuestions(progress,(item.questions||[]).length);const sourceText=item.passage||(item.documents||[]).map(doc=>doc.content||'').join(' ')||'';const preview=(sourceText||item.questions?.[0]?.question||'Bộ câu hỏi luyện TOEIC theo Part.').replace(/\s+/g,' ').slice(0,190);const wordCount=Number(item.wordCount)>0?Number(item.wordCount):sourceText.split(/\s+/).filter(Boolean).length;const wordMeta=item.part==='Part 5'?`${(item.questions||[]).length} câu luyện`:`${wordCount} từ`;return `<article class="learning-card reading-card"><div class="learning-card-top"><span class="learning-category">${escapeHtml(item.part||'Reading')} · ${escapeHtml(item.documentType||item.topic)}</span><span class="learning-level">${escapeHtml(item.level)}</span></div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(preview)}${preview.length>=190?'…':''}</p><div class="reading-card-meta"><span>${wordMeta}</span><span>${done}/${(item.questions||[]).length} câu đã làm</span></div><div class="learning-card-footer"><small>${escapeHtml(item.part||'Reading')} · TOEIC Practice</small><button class="secondary-button" data-reading-open="${escapeHtml(item.id)}">Xem chi tiết <span>→</span></button></div></article>`;}).join('');
   $('#readingEmpty').hidden=list.length>0;
 }
 function openReadingDetail(id){
@@ -4645,7 +4659,7 @@ function renderListeningLibrary(){
   const q=normalizeText($('#listeningSearch')?.value||''),part=$('#listeningPartFilter')?.value||'',level=$('#listeningLevelFilter')?.value||'';
   const list=state.listening.filter(item=>{if(part&&item.part!==part)return false;if(level&&item.level!==level)return false;return !q||normalizeText([item.title,item.topic,item.part,item.level,(item.segments||[]).map(x=>x.text).join(' '),(item.vocabulary||[]).map(x=>x.word).join(' ')].join(' ')).includes(q);});
   $('#listeningCount').textContent=`${list.length} / ${state.listening.length} bài nghe`;
-  $('#listeningCardList').innerHTML=list.map(item=>{const prog=ensurePracticeProgress(state.listeningProgress[item.id]||{});const done=countAttemptedPracticeQuestions(prog,(item.questions||[]).length);const count=(item.questions||[]).length;const kind=item.part==='Part 1'?'Image Description':item.part==='Part 2'?'Question–Response':item.part==='Part 3'?'Conversation':'Short Talk';return `<article class="learning-card listening-card"><div class="learning-card-top"><span class="learning-category">${escapeHtml(item.part)} · ${escapeHtml(kind)}</span><span class="learning-level">${escapeHtml(item.level)}</span></div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.topic)} · ${(item.segments||[]).length} lượt lời · ${count} câu hỏi</p><div class="reading-card-meta"><span>${done}/${count} câu đã làm</span><span>Audio tổng hợp</span></div><div class="learning-card-footer"><small>Listening Practice · ${escapeHtml(item.topic)}</small><button class="secondary-button" data-listening-open="${escapeHtml(item.id)}">Bắt đầu nghe <span>→</span></button></div></article>`;}).join('');
+  $('#listeningCardList').innerHTML=list.map(item=>{const prog=ensurePracticeProgress(state.listeningProgress[item.id]||{});const done=countAttemptedPracticeQuestions(prog,(item.questions||[]).length);const count=(item.questions||[]).length;const kind=item.part==='Part 1'?'Image Description':item.part==='Part 2'?'Question–Response':item.part==='Part 3'?'Conversation':'Short Talk';return `<article class="learning-card listening-card"><div class="learning-card-top"><span class="learning-category">${escapeHtml(item.part)} · ${escapeHtml(kind)}</span><span class="learning-level">${escapeHtml(item.level)}</span></div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.topic)} · ${(item.segments||[]).length} lượt lời · ${count} câu hỏi</p><div class="reading-card-meta"><span>${done}/${count} câu đã làm</span><span>Audio tổng hợp</span></div><div class="learning-card-footer"><small>Listening Practice · ${escapeHtml(item.topic)}</small><button class="secondary-button" data-listening-open="${escapeHtml(item.id)}">Xem chi tiết <span>→</span></button></div></article>`;}).join('');
   $('#listeningEmpty').hidden=list.length>0;
 }
 function openListeningDetail(id){
@@ -6011,10 +6025,6 @@ async function init(){
   }catch(err){
     const startupError=`${startupStage}: ${err?.message||String(err)}`;
     console.error('TOEIC startup aborted:',startupError,err);
-    const metric=$('#metricWords');
-    if(metric)metric.textContent='!';
-    const status=$('#metricWordsStatus');
-    if(status){status.textContent=`KHỞI TẠO CHƯA HOÀN TẤT · ${startupError}`;status.dataset.integrity='mismatch';}
     const resultCount=$('#resultCount');
     if(resultCount)resultCount.textContent='Không thể khởi tạo ứng dụng';
     const updateBanner=$('#appUpdateBanner');

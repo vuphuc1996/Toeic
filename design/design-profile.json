@@ -115,6 +115,12 @@
     "--ds-color-skill-listening-bg": "#CFF1E2",
     "--ds-color-skill-listening-ink": "#0F5C41",
     "--ds-color-skill-listening-bar": "#5CCB9B",
+    "--ds-color-action-review-bg": "#EDF4FC",
+    "--ds-color-action-review-ink": "#14305A",
+    "--ds-color-action-flashcard-bg": "#EADFFB",
+    "--ds-color-action-flashcard-ink": "#4B2E83",
+    "--ds-color-action-mock-bg": "#E1E7F0",
+    "--ds-color-action-mock-ink": "#14305A",
     "--ds-color-focus": "#1B4F85",
     "--ds-shadow-current-group": "0 0 0 2px color-mix(in srgb, var(--ds-color-brand) 12%, transparent)"
   },
@@ -156,5 +162,5 @@
     "metadataBadge": "--ds-font-meta",
     "compactRowAction": "--ds-font-action-compact"
   },
-  "profileRevision": "3.1.0"
+  "profileRevision": "3.1.1"
 }

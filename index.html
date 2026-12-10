@@ -181,6 +181,10 @@
               </div>
             </header>
             <div class="toeic-priority-row"><svg class="ui-icon" aria-hidden="true"><use href="#icon-target"></use></svg><p id="toeicPriorityText" role="status" aria-live="polite">Hoàn thành một số câu luyện tập để hệ thống xác định Part cần ưu tiên.</p></div>
+            <section class="toeic-accuracy-panel" aria-label="Biểu đồ độ chính xác theo bảy Part TOEIC">
+              <div class="toeic-accuracy-heading"><strong>Độ chính xác theo Part</strong><span>Kết quả từ các lượt luyện đã lưu</span></div>
+              <div class="toeic-accuracy-chart" id="toeicAccuracyChart" role="list" aria-live="polite"><span class="sr-only">Đang tổng hợp dữ liệu từng Part…</span></div>
+            </section>
             <div class="toeic-progress-columns" id="assessmentProgressTracks">
               <section class="toeic-progress-group" data-progress-exam="toeic" data-progress-skill="listening" aria-label="TOEIC Listening Part 1 đến 4">
                 <div class="toeic-progress-heading"><strong>Listening · Part 1–4</strong><small>100 câu trong đề chuẩn</small></div>
@@ -338,7 +342,14 @@
       <section class="page" id="page-flashcards">
         <div class="page-heading compact-heading"><div><p class="eyebrow">Flashcard từ vựng</p><h1>Học từ vựng bằng Flashcard</h1><p class="muted">Lật thẻ để xem nghĩa và ví dụ · Kiểm tra ghi nhớ.</p></div><span class="library-count" id="flashcardMasteryLabel">Bắt đầu hành trình</span></div>
         <section class="flash-welcome panel"><div class="flash-welcome-copy"><span class="flash-kicker">Nhiệm vụ từ vựng hôm nay</span><h2>Mỗi ngày tốt hơn 10 từ ✨</h2><p>Hệ thống ưu tiên từ mới, từ bạn hay quên và từ đã đến lịch ôn. Tiến độ chỉ lưu trên thiết bị này.</p><div class="flash-welcome-stats"><span><strong id="flashKnownCount">0</strong><small>Đã ghi nhớ</small></span><span><strong id="flashDueCount">0</strong><small>Cần ôn lại</small></span><span><strong id="flashStreakCount">0</strong><small>Đã học hôm nay</small></span></div><div class="flash-daily-goal" aria-label="Mục tiêu 10 từ mỗi ngày"><div class="flash-daily-goal-copy"><strong>Mục tiêu hôm nay</strong><span id="flashDailyGoalCount">0 / 10 từ</span></div><div class="flash-daily-goal-track" role="progressbar" aria-label="Tiến độ mục tiêu từ vựng hôm nay" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" aria-valuetext="0 trên 10 từ"><span id="flashDailyGoalBar"></span></div><small id="flashDailyGoalHint">Hoàn thành 10 từ để đạt mục tiêu hằng ngày.</small></div></div><div class="flash-welcome-art" aria-hidden="true">🧠<span>✦</span><b>📚</b></div></section>
-        <section class="flash-topic-section"><div class="section-heading"><div><h2>Chọn hành trình</h2><p>44 hành trình chủ đề · Mỗi phiên luôn có đúng 10 từ, ưu tiên từ đến hạn và từ bạn hay quên.</p></div><span class="flash-session-fixed-pill" aria-label="Mỗi phiên học cố định 10 từ"><strong>10</strong><span>từ / phiên</span></span></div><label class="flash-topic-search"><span aria-hidden="true">⌕</span><input id="flashTopicSearch" type="search" aria-label="Tìm chủ đề flashcard" placeholder="Tìm chủ đề: Office, Banking, Travel..."></label><div class="flash-topic-grid" id="flashTopicGrid"></div></section>
+        <section class="flash-study-launch panel" aria-label="Bắt đầu học Flashcard">
+          <div class="flash-study-launch-copy"><p class="flash-kicker">BẮT ĐẦU PHIÊN HỌC</p><h2>Học tổng hợp 10 từ</h2><p>Kết hợp từ mới, từ thường nhầm và từ đến hạn theo lịch ghi nhớ hiện có.</p></div>
+          <div class="flash-study-actions">
+            <button type="button" class="flash-study-action is-primary" id="flashStudyAllButton"><span class="flash-study-action-icon"><svg class="ui-icon"><use href="#icon-layers"></use></svg></span><span><strong>Học tổng hợp</strong><small>10 từ · Ưu tiên theo tiến độ</small></span><svg class="ui-icon flash-study-action-arrow"><use href="#icon-arrow-right"></use></svg></button>
+            <button type="button" class="flash-study-action" id="flashChooseTopicButton"><span class="flash-study-action-icon"><svg class="ui-icon"><use href="#icon-grid"></use></svg></span><span><strong>Chọn chủ đề</strong><small>Tìm trong các chủ đề TOEIC</small></span><svg class="ui-icon flash-study-action-arrow"><use href="#icon-arrow-right"></use></svg></button>
+          </div>
+          <span class="flash-session-fixed-pill" aria-label="Mỗi phiên học cố định 10 từ"><strong>10</strong><span>từ mỗi phiên</span></span>
+        </section>
         
         <section class="flash-session panel" id="flashSession" hidden><div class="flash-session-head"><div><span class="flash-kicker" id="flashSessionEyebrow">Lượt học từ vựng</span><h2 id="flashSessionTitle">Lượt học của bạn</h2></div><div class="flash-progress-wrap"><strong id="flashProgressText">0 / 10</strong><div class="flash-progress"><span id="flashProgressBar"></span></div></div></div><div id="flashcardStage"></div><div class="flash-session-actions" id="flashSessionActions"></div></section>
         <section class="flash-session panel" id="flashQuiz" hidden><div class="flash-session-head"><div><span class="flash-kicker">Kiểm tra nhanh</span><h2>Kiểm tra nhanh</h2><p class="muted">Chọn nghĩa đúng nhất cho từng từ vừa học.</p></div><strong id="flashQuizProgress">1 / 10</strong></div><div id="flashQuizStage"></div><div class="flash-session-actions" id="flashQuizActions"></div></section>
@@ -422,14 +433,14 @@
       <section class="page" id="page-grammar">
         <div class="page-heading compact-heading"><div><p class="eyebrow">Học ngữ pháp</p><h1>Thư viện ngữ pháp</h1><p class="muted">TOEIC Part 5–6 · Nhận diện cấu trúc và liên kết văn bản.</p></div><span class="library-count" id="grammarCount">— bài học</span></div>
         <section class="panel library-toolbar grammar-library-toolbar"><label class="field search-field"><span aria-hidden="true"><svg class="ui-icon"><use href="#icon-search"></use></svg></span><input id="grammarSearch" type="search" aria-label="Tìm bài ngữ pháp" placeholder="Tìm cấu trúc, chủ điểm ngữ pháp..." autocomplete="off"></label><label class="field"><span class="field-label">Phần thi TOEIC</span><select id="grammarPartFilter"><option value="">Tất cả Part</option><option value="Part 5">Part 5 · Incomplete Sentences</option><option value="Part 6">Part 6 · Text Completion</option></select></label><label class="field"><span class="field-label">Nhóm kiến thức</span><select id="grammarCategoryFilter"><option value="">Tất cả nhóm</option></select></label><label class="field"><span class="field-label">Cấp độ</span><select id="grammarLevelFilter"><option value="">Tất cả cấp độ</option><option>A1–A2</option><option>A2–B1</option><option>B1</option><option>B1–B2</option></select></label></section>
-        <div class="learning-card-grid" id="grammarCardList"></div>
+        <div class="learning-card-grid learning-module-list grammar-module-list" id="grammarCardList"></div>
         <div class="empty-state" id="grammarEmpty" hidden><div aria-hidden="true">∑</div><strong>Không tìm thấy bài học</strong><p>Thử từ khóa hoặc bộ lọc khác.</p></div>
       </section>
 
       <section class="page" id="page-reading">
         <div class="page-heading compact-heading"><div><p class="eyebrow">Luyện đọc TOEIC</p><h1>Đọc hiểu theo Part 5–7</h1><p class="muted">Part 5 · Hoàn thành câu · Part 6 · Hoàn thành văn bản · Part 7 · Bài đọc đơn/đôi/ba.</p></div><span class="library-count" id="readingCount">— bài đọc</span></div>
         <section class="panel library-toolbar"><label class="field search-field"><span aria-hidden="true"><svg class="ui-icon"><use href="#icon-search"></use></svg></span><input id="readingSearch" type="search" aria-label="Tìm bài đọc" placeholder="Tìm chủ đề hoặc từ khóa..." autocomplete="off"></label><label class="field"><span class="field-label">Phần thi</span><select id="readingPartFilter"><option value="">Tất cả Part</option><option value="Part 5">Part 5 · Incomplete Sentences</option><option value="Part 6">Part 6 · Text Completion</option><option value="Part 7">Part 7 · Reading Comprehension</option></select></label><label class="field"><span class="field-label">Chủ đề</span><select id="readingTopicFilter"><option value="">Tất cả chủ đề</option></select></label><label class="field"><span class="field-label">Cấp độ</span><select id="readingLevelFilter"><option value="">Tất cả cấp độ</option><option>A2–B1</option><option>B1</option><option>B1–B2</option></select></label></section>
-        <div class="learning-card-grid" id="readingCardList"></div>
+        <div class="learning-card-grid learning-module-list reading-module-list" id="readingCardList"></div>
         <div class="empty-state" id="readingEmpty" hidden><div aria-hidden="true">▤</div><strong>Không tìm thấy đoạn đọc</strong><p>Thử từ khóa hoặc bộ lọc khác.</p></div>
       </section>
 
@@ -437,7 +448,7 @@
         <div class="page-heading compact-heading"><div><p class="eyebrow">Luyện nghe TOEIC</p><h1>Luyện nghe theo tình huống</h1><p class="muted">Part 1–4 · Câu hỏi–đáp, hội thoại và thông báo · Giọng tiếng Anh Mỹ/Anh.</p></div><span class="library-count" id="listeningCount">— bài nghe</span></div>
 
         <section class="panel library-toolbar"><label class="field search-field"><span aria-hidden="true"><svg class="ui-icon"><use href="#icon-search"></use></svg></span><input id="listeningSearch" type="search" aria-label="Tìm bài nghe" placeholder="Tìm bài nghe, chủ đề hoặc từ khóa..." autocomplete="off"></label><label class="field"><span class="field-label">Phần thi</span><select id="listeningPartFilter"><option value="">Tất cả Part</option><option value="Part 1">Part 1 · Photographs</option><option value="Part 2">Part 2 · Question–Response</option><option value="Part 3">Part 3 · Conversations</option><option value="Part 4">Part 4 · Talks</option></select></label><label class="field"><span class="field-label">Cấp độ</span><select id="listeningLevelFilter"><option value="">Tất cả cấp độ</option></select></label></section>
-        <div class="learning-card-grid" id="listeningCardList"></div>
+        <div class="learning-card-grid learning-module-list listening-module-list" id="listeningCardList"></div>
         <div class="empty-state" id="listeningEmpty" hidden><div aria-hidden="true">♫</div><strong>Không tìm thấy bài nghe</strong><p>Thử chủ đề hoặc cấp độ khác.</p></div>
       </section>
 
