@@ -99,5 +99,26 @@ class ContinuousIntegrationCoverageTests(unittest.TestCase):
         self.assertIn("app.use((req, res) => res.status(404).end())", server)
 
 
+    def test_validation_steps_continue_and_final_aggregate_preserves_failure(self):
+        step_lines = self.workflow.splitlines()
+        name_indexes = [i for i, line in enumerate(step_lines) if line.startswith("      - name:")]
+        self.assertGreater(len(name_indexes), 100)
+        for index in name_indexes[3:-1]:
+            block = step_lines[index:index + 8]
+            if any(line.startswith("      - name:") for line in block[1:]):
+                block = block[:next(i for i, line in enumerate(block[1:], 1) if line.startswith("      - name:"))]
+            self.assertTrue(any(line.strip() == "continue-on-error: true" for line in block),
+                            f"Validation step must continue after failure: {step_lines[index].strip()}")
+            self.assertTrue(any(re.fullmatch(r"\s*id:\s*[a-z][a-z0-9_]*", line) for line in block),
+                            f"Validation step needs a stable id: {step_lines[index].strip()}")
+        self.assertIn("if: always()", self.workflow)
+        self.assertIn("toJSON(steps)", self.workflow)
+        self.assertIn("python tools/check-ci-step-outcomes.py", self.workflow)
+
+    def test_ci_registers_failure_aggregator_contract(self):
+        self.assertTrue((ROOT / "tools/check-ci-step-outcomes.py").is_file())
+        self.assertIn("failed_step_ids", (ROOT / "tools/check-ci-step-outcomes.py").read_text(encoding="utf-8"))
+        self.assertIn("test_ci_step_outcomes.py", self.workflow)
+
 if __name__ == "__main__":
     unittest.main()

@@ -117,6 +117,37 @@ class ValidatorTests(unittest.TestCase):
         self.assertEqual(code, 1, out)
         self.assertIn("VF001", out)
 
+    def test_verb_sense_detection_handles_comma_and_whitespace_separators(self):
+        for pos in ("n, v", "n v"):
+            with self.subTest(pos=pos):
+                self.repo.words["A"][0]["senses"][0]["pos"] = pos
+                self.repo.words["A"][0]["verb_forms"] = None
+                self.repo.words["A"][0]["collocations"] = []
+                self.repo.save()
+                code, out = self.repo.run()
+                self.assertEqual(code, 1, out)
+                self.assertIn("VF001", out)
+                self.assertIn("FD003", out)
+
+    def test_adverb_pos_does_not_trigger_verb_only_rules(self):
+        self.clean_with_baseline()
+        self.repo.words["A"][0]["senses"][0]["pos"] = "adv"
+        self.repo.words["A"][0]["verb_forms"] = None
+        self.repo.words["A"][0]["collocations"] = []
+        self.repo.save()
+        code, out = self.repo.run()
+        self.assertEqual(code, 0, out)
+        self.assertNotIn("VF001", out)
+        self.assertNotIn("FD003", out)
+
+    def test_example_translation_rejects_non_vietnamese_accents(self):
+        self.clean_with_baseline()
+        self.repo.words["A"][0]["examples"][0]["vi"] = "La société a adopté une méthode efficace."
+        self.repo.save()
+        code, out = self.repo.run()
+        self.assertEqual(code, 1, out)
+        self.assertIn("EX009", out)
+
     def test_verb_forms_v1_must_match_headword(self):
         self.clean_with_baseline()
         self.repo.words["A"][0]["senses"][0]["pos"] = "n/v"

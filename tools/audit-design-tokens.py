@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import hashlib
 import json
 import re
 import sys
@@ -18,6 +19,10 @@ HEX_RE = re.compile(r"#(?:[0-9a-f]{3,4}|[0-9a-f]{6}|[0-9a-f]{8})\b", re.I)
 MEDIA_WIDTH_RE = re.compile(r"\b(min|max)-width\s*:\s*([0-9]+(?:\.[0-9]+)?)(px|rem|em)\b", re.I)
 VAR_RE = re.compile(r"var\(\s*(--[a-z0-9_-]+)", re.I)
 
+# Legacy feature CSS is scanned, but remains behind a content pin until its current
+# declarations can be moved into the ordinary selector/value ratchet without mass re-baselining.
+PINNED_LEGACY_SCAN_FILES = ("assets/css/friendly-study.css",)
+
 
 def canonical_json_bytes(value: Any) -> bytes:
     return (json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n").encode("utf-8")
@@ -25,6 +30,13 @@ def canonical_json_bytes(value: Any) -> bytes:
 
 def sha256_file(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def git_blob_sha1(path: Path) -> str:
+    """Return Git's content-addressed blob SHA-1 for a pinned legacy stylesheet."""
+    data = path.read_bytes()
+    payload = b"blob " + str(len(data)).encode("ascii") + bytes([0]) + data
+    return hashlib.sha1(payload).hexdigest()
 
 
 def strip_comments(css: str) -> str:
@@ -207,7 +219,8 @@ def collect_audit(root: Path, rules: dict[str, Any]) -> tuple[list[dict[str, str
     all_hex_raw: list[str] = []
     unique_values: dict[str, set[str]] = defaultdict(set)
 
-    for rel in rules["scanFiles"]:
+    scan_files = list(dict.fromkeys([*rules["scanFiles"], *PINNED_LEGACY_SCAN_FILES]))
+    for rel in scan_files:
         path = root / rel
         if not path.exists():
             raise FileNotFoundError(f"Thiếu CSS audit target: {rel}")
@@ -313,7 +326,12 @@ def audit_project(root: Path, baseline_path: Path | None = None, rules_path: Pat
     new: list[dict[str, Any]] = []
     legacy: list[dict[str, Any]] = []
     resolved: list[dict[str, Any]] = []
+    pinned_legacy = [item for item in current_groups if item["file"] in PINNED_LEGACY_SCAN_FILES]
     for key, item in current_map.items():
+        # Existing findings in the legacy feature stylesheet are warnings, while its
+        # exact content pin makes every unreviewed edit fail closed.
+        if item["file"] in PINNED_LEGACY_SCAN_FILES:
+            continue
         known = baseline_map.get(key)
         if known is None:
             new.append(item)
@@ -327,18 +345,33 @@ def audit_project(root: Path, baseline_path: Path | None = None, rules_path: Pat
     for key, item in baseline_map.items():
         if key not in current_map:
             resolved.append(item)
+
+    pins = baseline.get("legacyFilePins", {})
+    unreviewed_files: list[dict[str, str | None]] = []
+    for relative in PINNED_LEGACY_SCAN_FILES:
+        path = root / relative
+        expected = pins.get(relative) if isinstance(pins, dict) else None
+        actual = git_blob_sha1(path) if path.is_file() else None
+        if not expected or actual != expected:
+            unreviewed_files.append({
+                "file": relative,
+                "expectedGitBlobSha1": expected,
+                "actualGitBlobSha1": actual,
+            })
+
     return {
-        "ok": not drift and not new,
+        "ok": not drift and not new and not unreviewed_files,
         "ruleDrift": drift,
         "rulesSha256": rules_hash,
         "metrics": metrics,
         "legacy": legacy,
+        "pinnedLegacy": pinned_legacy,
+        "unreviewedFiles": unreviewed_files,
         "new": new,
         "resolved": resolved,
         "current": current_groups,
         "baselineCount": len(baseline_groups),
     }
-
 
 def bootstrap_baseline(root: Path, baseline_path: Path | None = None, rules_path: Path | None = None) -> None:
     baseline_path = baseline_path or root / BASELINE_REL
@@ -347,6 +380,9 @@ def bootstrap_baseline(root: Path, baseline_path: Path | None = None, rules_path
         raise FileExistsError(f"Không ghi đè baseline đã tồn tại: {baseline_path}")
     rules = load_json(rules_path)
     findings, metrics = collect_audit(root, rules)
+    # Pinned legacy files are scanned and reported, but their existing findings are not
+    # copied into the selector ratchet. Their exact Git blob hashes are the review gate.
+    findings = [item for item in findings if item["file"] not in PINNED_LEGACY_SCAN_FILES]
     baseline = {
         "schemaVersion": 1,
         "rulesetVersion": rules["rulesetVersion"],
@@ -354,11 +390,15 @@ def bootstrap_baseline(root: Path, baseline_path: Path | None = None, rules_path
         "rulesSha256": sha256_file(rules_path),
         "identity": ["rule", "file", "selector", "property"],
         "metricsAtBaseline": metrics,
+        "legacyFilePins": {
+            relative: git_blob_sha1(root / relative)
+            for relative in PINNED_LEGACY_SCAN_FILES
+            if (root / relative).is_file()
+        },
         "violations": grouped_findings(findings),
     }
     baseline_path.parent.mkdir(parents=True, exist_ok=True)
     baseline_path.write_text(json.dumps(baseline, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
@@ -378,6 +418,11 @@ def main() -> int:
         print("DESIGN TOKEN AUDIT — v1.0.0")
         print(f"CSS metrics: hex {m['hexUnique']} unique/{m['hexOccurrences']} occurrences; font-size {m['fontSizeUnique']} unique/{m['fontSizeDeclarations']} declarations; font-weight {m['fontWeightUnique']} unique/{m['fontWeightDeclarations']} declarations; border-radius {m['borderRadiusUnique']} unique/{m['borderRadiusDeclarations']} declarations; box-shadow {m['boxShadowUnique']} unique/{m['boxShadowDeclarations']} declarations; breakpoints {m['breakpointUniqueValues']} unique/{m['breakpointOccurrences']} occurrences; !important {m['importantOccurrences']}; @keyframes {m['keyframes']}")
         print(f"Baseline findings: {result['baselineCount']} identities; current legacy: {len(result['legacy'])}; resolved since baseline: {len(result['resolved'])}")
+        print(f"Pinned legacy stylesheet findings (warning-only): {len(result['pinnedLegacy'])}")
+        for item in result["unreviewedFiles"]:
+            print(f"ERROR LEGACY-CSS-UNREVIEWED {item['file']} expected={item['expectedGitBlobSha1']} actual={item['actualGitBlobSha1']}")
+        for item in result["pinnedLegacy"][:20]:
+            print(f"WARNING PINNED-LEGACY {item['rule']} {item['file']} :: {item['selector']} :: {item['property']} = {', '.join(item['values'])}")
         print(f"New violations: {len(result['new'])}")
         if result["ruleDrift"]:
             print("ERROR RULE-DRIFT: design-token-rules.json changed after baseline creation; do not loosen policy or rewrite baseline automatically.")

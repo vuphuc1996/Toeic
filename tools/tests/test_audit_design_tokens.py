@@ -29,6 +29,7 @@ class DesignTokenAuditTests(unittest.TestCase):
             ":root { --ds-color-brand: #1D568F; --ds-font-body: 15px; }\n", encoding="utf-8"
         )
         (self.root / "assets/css/app.css").write_text("", encoding="utf-8")
+        (self.root / "assets/css/friendly-study.css").write_text("", encoding="utf-8")
         self.rules_path = self.root / "tools/design-token-rules.json"
         self.baseline_path = self.root / "tools/design-token-baseline.json"
 
@@ -37,6 +38,9 @@ class DesignTokenAuditTests(unittest.TestCase):
 
     def write_css(self, css):
         (self.root / "assets/css/app.css").write_text(css, encoding="utf-8")
+
+    def write_friendly_css(self, css):
+        (self.root / "assets/css/friendly-study.css").write_text(css, encoding="utf-8")
 
     def bootstrap_baseline(self):
         AUDIT.bootstrap_baseline(self.root, self.baseline_path, self.rules_path)
@@ -115,6 +119,29 @@ class DesignTokenAuditTests(unittest.TestCase):
         result = AUDIT.audit_project(self.root, self.baseline_path, self.rules_path)
         self.assertTrue(result["ruleDrift"])
         self.assertFalse(result["ok"])
+
+    def test_friendly_study_stylesheet_is_scanned_and_content_pinned(self):
+        self.write_friendly_css(".legacy { font-size: 11px; }")
+        findings, _ = AUDIT.collect_audit(self.root, AUDIT.load_json(self.rules_path))
+        self.assertTrue(any(item["file"] == "assets/css/friendly-study.css" for item in findings))
+
+        self.bootstrap_baseline()
+        baseline = json.loads(self.baseline_path.read_text(encoding="utf-8"))
+        friendly_path = self.root / "assets/css/friendly-study.css"
+        self.assertEqual(
+            baseline["legacyFilePins"]["assets/css/friendly-study.css"],
+            AUDIT.git_blob_sha1(friendly_path),
+        )
+        result = AUDIT.audit_project(self.root, self.baseline_path, self.rules_path)
+        self.assertTrue(result["ok"])
+        self.assertEqual(result["new"], [])
+        self.assertEqual(len(result["pinnedLegacy"]), 1)
+
+        self.write_friendly_css(".legacy { font-size: 11px; } .new { font-size: 10px; }")
+        changed = AUDIT.audit_project(self.root, self.baseline_path, self.rules_path)
+        self.assertFalse(changed["ok"])
+        self.assertEqual(len(changed["unreviewedFiles"]), 1)
+        self.assertEqual(changed["unreviewedFiles"][0]["file"], "assets/css/friendly-study.css")
 
     def test_baseline_is_never_overwritten(self):
         self.write_css(".legacy { font-size: 11px; }")

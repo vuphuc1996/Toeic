@@ -40,7 +40,7 @@ CEFR classifications are editorial estimates, not official certifications. Vocab
 
 ## Design and QA
 
-- [Friendly Study 3.0.0 design system](docs/DESIGN_SYSTEM.md)
+- [Friendly Study 3.1.0 design system](docs/DESIGN_SYSTEM.md)
 - [Full UI/UX audit, exact design specification and file-retention review](docs/reports/UI_UX_FULL_AUDIT_2026-12-07_v2.96.5.md)
 - [Unified responsive HTML preview (Tailwind CDN + Lucide)](docs/previews/friendly-study-unified-design.html)
 - [Current version and cache record](docs/versions/CURRENT_VERSION.md)

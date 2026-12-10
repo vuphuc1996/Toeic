@@ -172,10 +172,6 @@ def has_vietnamese_strong(text: str) -> bool:
     return False
 
 
-def has_any_diacritic_letter(text: str) -> bool:
-    return any(ord(ch) > 127 and unicodedata.category(ch).startswith("L") for ch in text)
-
-
 def mask_en(rec: dict, text: str) -> str:
     s = re.sub(r"\b" + re.escape(rec["word"].lower()) + r"\w*\b", "◊", text.lower())
     return re.sub(r"\s+", " ", s).strip()
@@ -201,7 +197,7 @@ def has_verb_sense(record: dict) -> bool:
     if not isinstance(senses, list):
         return False
     return any(
-        isinstance(sense, dict) and "v" in re.split(r"[/,\\s]+", str(sense.get("pos", "")).lower())
+        isinstance(sense, dict) and "v" in re.split(r"[/,\s]+", str(sense.get("pos", "")).lower())
         for sense in senses
     )
 
@@ -612,7 +608,7 @@ def check_debt_and_info(ctx: Context) -> None:
                 k = mask_vi(r, vi)
                 vi_counts[k] += 1
                 vi_keys[(rid, i)] = k
-                if not has_any_diacritic_letter(vi) or (isinstance(en, str) and vi.strip() == en.strip()):
+                if not has_vietnamese_strong(vi) or (isinstance(en, str) and vi.strip() == en.strip()):
                     ctx.add("EX009", rid, f"/examples/{i}/vi", "bản dịch không có tiếng Việt hoặc trùng câu EN")
         # IPA
         ph = r.get("phonetic")

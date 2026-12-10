@@ -52,24 +52,35 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - name: Checkout
+        id: ci_step_001
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # actions/checkout v7.0.1
         with:
           fetch-depth: 2
       - name: Set up Python
+        id: ci_step_002
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # actions/setup-python v7.1.0
         with:
           python-version: "3.12"
       - name: Set up Node
+        id: ci_step_003
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # actions/setup-node v7.1.0
         with:
           node-version: "24"
       - name: Git commit readiness preflight
+        id: ci_step_004
+        continue-on-error: true
         run: python tools/audit-git-commit-readiness.py --require-clean
       - name: Repository integrity preflight
+        id: ci_step_005
+        continue-on-error: true
         run: python tools/audit-repository-integrity.py
       - name: Python syntax check (all tools and tests)
+        id: ci_step_006
+        continue-on-error: true
         run: python -m compileall -q tools
       - name: Fast JavaScript syntax check before browser startup
+        id: ci_step_007
+        continue-on-error: true
         run: |
           node --check assets/js/app.js
           node --check assets/js/sentence-completion.js
@@ -79,11 +90,15 @@ jobs:
           node --check sw.js
 
       - name: Install Playwright Chromium for UI/UX browser regression
+        id: ci_step_008
+        continue-on-error: true
         run: |
           npm install --no-save --package-lock=false playwright@1.65.2
           npx playwright install --with-deps chromium
 
       - name: UI/UX browser regression — navigation, focus, responsive, typography
+        id: ci_step_009
+        continue-on-error: true
         run: |
           PORT=4173 node server.js > /tmp/toeic-uiux-server.log 2>&1 &
           SERVER_PID=$!
@@ -97,10 +112,16 @@ jobs:
           TOEIC_BASE_URL=http://127.0.0.1:4173 node tools/tests/uiux-mobile-regression.mjs
           TOEIC_BASE_URL=http://127.0.0.1:4173 node tools/tests/service-worker-offline.mjs
       - name: Focused remediation contracts
+        id: ci_step_010
+        continue-on-error: true
         run: node tools/tests/remediation-contracts.mjs
       - name: Flashcard fixed-10 contract
+        id: ci_step_011
+        continue-on-error: true
         run: node tools/tests/flashcard-fixed-batch.mjs
       - name: UI/UX focused contracts — Robot Buddy, privacy and motion
+        id: ci_step_012
+        continue-on-error: true
         run: |
           node tools/tests/robot-buddy.mjs
           node tools/tests/robot-buddy-streaming.mjs
@@ -110,76 +131,148 @@ jobs:
           node tools/tests/robot-progress-dashboard.mjs
           node tools/tests/robot-buddy-behavior.mjs
       - name: Unit tests — baseline_ids
+        id: ci_step_013
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_baseline_ids.py' -v
       - name: Unit tests — patch_data
+        id: ci_step_014
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_patch_data.py' -v
       - name: Unit tests — patch_related_terms
+        id: ci_step_015
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_patch_related_terms.py' -v
       - name: Unit tests — source package contract
+        id: ci_step_016
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_package_source.py' -v
       - name: Unit tests — related glossary batch 021
+        id: ci_step_017
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_021.py' -v
       - name: Unit tests — US IPA backfill batch 024
+        id: ci_step_018
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ipa_backfill_batch_024.py' -v
       - name: Unit tests — related glossary batch 022
+        id: ci_step_019
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_022.py' -v
       - name: Unit tests — related glossary batch 023
+        id: ci_step_020
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_023.py' -v
       - name: Unit tests — related glossary batch 026
+        id: ci_step_021
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_026.py' -v
       - name: Unit tests — related glossary batch 027
+        id: ci_step_022
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_027.py' -v
       - name: Unit tests — related glossary batch 028
+        id: ci_step_023
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_028.py' -v
       - name: Unit tests — canonical related-glossary enrichment v2.95.29
+        id: ci_step_024
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_canonical_enrichment_029.py' -v
       - name: Related glossary canonical batch 030
+        id: ci_step_025
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_030.py' -v
       - name: Related glossary batch 032
+        id: ci_step_026
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_032.py' -v
       - name: Related glossary batch 033
+        id: ci_step_027
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_033.py' -v
       - name: Related glossary batch 034 — guarded canonical correction
+        id: ci_step_028
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_034.py' -v
       - name: Related glossary batch 035 — Cambridge relation-target coverage
+        id: ci_step_029
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_035*.py' -v
       - name: Related glossary batch 036 — Cambridge relation-target coverage
+        id: ci_step_030
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_036.py' -v
       - name: Unit tests — related glossary batch 037
+        id: ci_step_031
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_037.py' -v
       - name: Unit tests — related glossary batch 041 (Cambridge-sourced guarded enrichment)
+        id: ci_step_032
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_041.py' -v
       - name: Unit tests — related glossary batch 042 (20 sourced existing targets)
+        id: ci_step_033
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_042.py' -v
       - name: Unit tests — related glossary batch 043 (21 sourced relation targets)
+        id: ci_step_034
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_043.py' -v
       - name: Unit tests — related glossary batch 044 (15 Cambridge-sourced existing targets)
+        id: ci_step_035
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_044.py' -v
       - name: Unit tests — related glossary batch 045 (23 Cambridge-sourced existing targets)
+        id: ci_step_036
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_045.py' -v
       - name: Unit tests — related glossary batch 046 (65 remediated glossary entries)
+        id: ci_step_037
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_046.py' -v
       - name: Unit tests — related glossary batch 047 (52 remediated glossary entries)
+        id: ci_step_038
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_047.py' -v
       - name: Unit tests — related glossary batch 048 (exact canonical sense additions)
+        id: ci_step_039
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_048.py' -v
       - name: Unit tests — transparent project progress index
+        id: ci_step_040
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_project_progress_index.py' -v
       - name: Unit tests — exact canonical glossary enrichment v2.95.35
+        id: ci_step_041
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_exact_match_enrichment_035.py' -v
       - name: Audit canonical related-glossary enrichment candidates
+        id: ci_step_042
+        continue-on-error: true
         run: python tools/enrich-related-glossary-from-canonical.py
       - name: Unit tests — related glossary candidate audit (read-only)
+        id: ci_step_043
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_candidate_audit.py' -v
       - name: Unit tests — related glossary quality flags and enrichment queue (read-only)
+        id: ci_step_044
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_quality_audit.py' -v
       - name: Build relation-frequency glossary enrichment queue (read-only)
+        id: ci_step_045
+        continue-on-error: true
         run: python tools/build-related-glossary-enrichment-queue.py --json-output docs/reports/RELATED_GLOSSARY_ENRICHMENT_QUEUE_CI.json --output docs/reports/RELATED_GLOSSARY_ENRICHMENT_QUEUE_CI.md
       - name: Unit tests — vocabulary relationship graph audit (read-only)
+        id: ci_step_046
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_relationship_graph_audit.py' -v
       - name: Audit vocabulary relationship graph
+        id: ci_step_047
+        continue-on-error: true
         run: python tools/audit-vocabulary-relationship-graph.py
       - name: Audit Word Family graph (read-only, release-keyed report)
+        id: ci_step_048
+        continue-on-error: true
         run: |
           python - <<'PY'
           import json
@@ -195,89 +288,169 @@ jobs:
           ], check=True)
           PY
       - name: Unit tests — word family reconciliation batch 027
+        id: ci_step_049
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_word_family_batch_027.py' -v
       - name: Unit tests — related glossary backlog report
+        id: ci_step_050
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_backlog.py' -v
       - name: Unit tests — glossary canonical-sense backfill v2.95.25
+        id: ci_step_051
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_backfill_025.py' -v
       - name: Unit tests — major release quality audit / glossary metrics
+        id: ci_step_052
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_major_release_quality_audit_025.py' -v
       - name: Install pinned CMUdict source for IPA review inventory
+        id: ci_step_053
+        continue-on-error: true
         run: python -m pip install --disable-pip-version-check cmudict==1.1.3
       - name: Unit tests — missing US IPA review queue
+        id: ci_step_054
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_missing_ipa_review_queue.py' -v
       - name: Unit tests — current-release canonical missing IPA inventory
+        id: ci_step_055
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_missing_ipa_current_inventory.py' -v
       - name: Unit tests — exclusive missing US IPA backlog classification
+        id: ci_step_056
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ipa_backlog_classification.py' -v
       - name: Audit current missing US IPA classification
+        id: ci_step_057
+        continue-on-error: true
         run: python tools/audit_ipa_backlog_classification.py
       - name: Generate release-keyed missing US IPA review inventory (read-only)
+        id: ci_step_058
+        continue-on-error: true
         run: |
           VERSION=$(python -c "import json; print(json.load(open('data/manifest.json', encoding='utf-8'))['version'])")
           python tools/build_missing_ipa_review_queue.py --output "docs/reports/MISSING_US_IPA_CMUdict_REVIEW_QUEUE_v${VERSION}.json"
           python tools/render_missing_ipa_review_queue.py --input "docs/reports/MISSING_US_IPA_CMUdict_REVIEW_QUEUE_v${VERSION}.json" --output "docs/reports/MISSING_US_IPA_CMUdict_REVIEW_QUEUE_v${VERSION}.md"
       - name: Unit tests — missing US IPA Markdown review report
+        id: ci_step_059
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_missing_ipa_markdown_report.py' -v
       - name: Unit tests — sync_version
+        id: ci_step_060
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_sync_version.py' -v
         timeout-minutes: 15
       - name: Unit tests — validator
+        id: ci_step_061
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_validator.py' -v
         timeout-minutes: 15
       - name: Unit tests — learning_content
+        id: ci_step_062
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_learning_content.py' -v
       - name: Unit tests — reading_expansion
+        id: ci_step_063
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_reading_expansion.py' -v
       - name: Unit tests — listening_expansion
+        id: ci_step_064
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_listening_expansion.py' -v
       - name: Unit tests — TTS readiness and reading aloud
+        id: ci_step_065
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_tts_readiness.py' -v
       - name: Unit tests — pwa_readiness
+        id: ci_step_066
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_pwa_readiness.py' -v
       - name: Unit tests — release shell coherence
+        id: ci_step_067
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_release_shell_coherence.py' -v
       - name: Unit tests — bindEvents DOM contract
+        id: ci_step_068
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_bind_events_dom_contract.py' -v
       - name: Unit tests — grammar_expansion
+        id: ci_step_069
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_grammar_expansion.py' -v
       - name: Unit tests — content batch 024
+        id: ci_step_070
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_content_batch_024.py' -v
       - name: Unit tests — content batch 025
+        id: ci_step_071
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_content_batch_025.py' -v
       - name: Unit tests — content batch 026
+        id: ci_step_072
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_content_batch_026.py' -v
       - name: Unit tests — Listening content batch 027
+        id: ci_step_073
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_content_batch_027.py' -v
       - name: Unit tests — vocabulary Batch 027 historical reconstruction
+        id: ci_step_074
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_027.py' -v
       - name: Unit tests — vocabulary Batch 028
+        id: ci_step_075
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_028.py' -v
       - name: Unit tests — vocabulary Batch 029
+        id: ci_step_076
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_029.py' -v
       - name: Unit tests — vocabulary Batch 031
+        id: ci_step_077
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_031.py' -v
       - name: Unit tests — vocabulary Batch 032
+        id: ci_step_078
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_032.py' -v
       - name: Unit tests — vocabulary Batch 033
+        id: ci_step_079
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_033.py' -v
       - name: Unit tests — vocabulary Batch 034
+        id: ci_step_080
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_034.py' -v
       - name: Unit tests — vocabulary Batch 035 (Cambridge-source-backed data)
+        id: ci_step_081
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_035.py' -v
       - name: Unit tests — vocabulary Batch 036 (50 Cambridge-source-backed TOEIC entries)
+        id: ci_step_082
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_036.py' -v
       - name: Unit tests — staged vocabulary Batch 037 candidate
+        id: ci_step_083
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_037_candidate.py' -v
       - name: Unit tests — staged vocabulary Batch 038 candidate
+        id: ci_step_084
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_038_candidate.py' -v
       - name: Unit tests — staged vocabulary Batch 039 candidate
+        id: ci_step_085
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_039_candidate.py' -v
       - name: Unit tests — staged vocabulary Batch 040 candidate
+        id: ci_step_086
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_040_candidate.py' -v
       - name: Unit tests — guided learning pathway B1-C1
+        id: ci_step_087
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_learning_pathway_b1_c1.py' -v
       - name: Unit tests — TOEIC score readiness
+        id: ci_step_088
+        continue-on-error: true
         run: |
           node --check assets/js/mock-score-readiness.js
           node --check assets/js/app.js
@@ -285,181 +458,349 @@ jobs:
           node --check server.js
           node tools/tests/mock-score-readiness.mjs
       - name: Unit tests — dashboard_layout
+        id: ci_step_089
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_dashboard_layout.py' -v
       - name: Unit tests — design_system
+        id: ci_step_090
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_design_system.py' -v
       - name: Unit tests and ratchet audit — CSS design tokens
+        id: ci_step_091
+        continue-on-error: true
         run: |
           python -m unittest discover -s tools/tests -p 'test_audit_design_tokens.py' -v
           python tools/audit-design-tokens.py
       - name: Validate canonical design profile
+        id: ci_step_092
+        continue-on-error: true
         run: |
           python tools/sync-design-profile.py --check
           python tools/check_design_profile.py design/design-profile.json
           python -m unittest discover -s tools/tests -p 'test_design_profile.py' -v
       - name: Unit tests — question_evidence
+        id: ci_step_093
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_question_evidence.py' -v
       - name: Unit tests — item complexity review queue
+        id: ci_step_094
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_item_complexity_review.py' -v
       - name: Audit item complexity review queue (non-calibrated)
+        id: ci_step_095
+        continue-on-error: true
         run: python tools/audit-item-complexity.py
       - name: Unit tests — repository integrity
+        id: ci_step_096
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_repository_integrity.py' -v
       - name: Unit tests — grammar examples quality
+        id: ci_step_097
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_grammar_examples_quality.py' -v
       - name: Unit tests — distractor_quality
+        id: ci_step_098
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_distractor_quality.py' -v
       - name: Audit distractor structural integrity
+        id: ci_step_099
+        continue-on-error: true
         run: python tools/audit-distractors.py
       - name: Unit tests — answer leakage diagnostic
+        id: ci_step_100
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_answer_leakage_audit.py' -v
       - name: Audit answer leakage and distractor overlap (read-only)
+        id: ci_step_101
+        continue-on-error: true
         run: python tools/audit-answer-leakage.py
       - name: Unit tests — choice_history
+        id: ci_step_102
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_choice_history.py' -v
       - name: Unit tests — learning_detail_scope
+        id: ci_step_103
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_learning_detail_scope.py' -v
       - name: Unit tests — choice_identity
+        id: ci_step_104
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_choice_identity.py' -v
       - name: Unit tests — answer_position_balance
+        id: ci_step_105
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_answer_position_balance.py' -v
       - name: Unit tests — remaining_content_review
+        id: ci_step_106
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_remaining_content_review.py' -v
       - name: Unit tests — editorial_review
+        id: ci_step_107
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_editorial_review.py' -v
       - name: Unit tests — editorial review queue
+        id: ci_step_108
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_editorial_review_queue.py' -v
       - name: Unit tests — practice mode fallback and flashcard result layering
+        id: ci_step_109
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_practice_mode_fallback.py' -v
       - name: Unit tests — single shared modal overlay contract
+        id: ci_step_110
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_single_overlay_contract.py' -v
       - name: Unit tests — CI coverage
+        id: ci_step_111
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ci_coverage.py' -v
       - name: Unit tests — Python test shard runner
+        id: ci_step_112
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_python_test_shard_runner.py' -v
       - name: Unit tests — deterministic test fingerprints
+        id: ci_step_113
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_test_fingerprints.py' -v
       - name: Unit tests — release acceptance runner
+        id: ci_step_114
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_release_acceptance_runner.py' -v
       - name: Unit tests — related glossary merge batch 038
+        id: ci_step_115
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_merge_038.py' -v
       - name: Unit tests — Cambridge related glossary batch 039
+        id: ci_step_116
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_glossary_batch_039.py' -v
       - name: Unit tests — release_rotation
+        id: ci_step_117
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_release_rotation.py' -v
       - name: Unit tests — foundation outcome evidence
+        id: ci_step_118
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_foundation_outcome_evidence.py' -v
       - name: Unit tests — foundation_pathway
+        id: ci_step_119
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_foundation_pathway.py' -v
       - name: Unit tests — foundation_reading
+        id: ci_step_120
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_foundation_reading.py' -v
       - name: Unit tests — foundation extended Reading
+        id: ci_step_121
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_foundation_reading_extended.py' -v
       - name: Unit tests — foundation_listening
+        id: ci_step_122
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_foundation_listening.py' -v
       - name: Unit tests — foundation extended Listening
+        id: ci_step_123
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_foundation_listening_extended.py' -v
       - name: Unit tests — foundation A2 assessment quality
+        id: ci_step_124
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_foundation_a2_assessment_quality.py' -v
       - name: Unit tests — foundation A2 contextual production
+        id: ci_step_125
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_foundation_a2_production.py' -v
       - name: Unit tests — foundation guided production revision
+        id: ci_step_126
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_foundation_production_revision.py' -v
       - name: Audit Foundation A2 assessment integrity and source evidence
+        id: ci_step_127
+        continue-on-error: true
         run: python tools/audit-foundation-a2-assessment.py
       - name: Unit tests — alphabet sound lab
+        id: ci_step_128
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_alphabet_sound_lab.py' -v
       - name: Unit tests — visual composition
+        id: ci_step_129
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_visual_composition.py' -v
       - name: Unit tests — learning_start_level
+        id: ci_step_130
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_learning_start_level.py' -v
       - name: Unit tests — objective resource map
+        id: ci_step_131
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_objective_resource_map.py' -v
       - name: Unit tests — project progress
+        id: ci_step_132
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_project_progress.py' -v
       - name: Validate learning outcome criteria
+        id: ci_step_133
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_learning_outcomes.py' -v
       - name: Unit tests — learning outcome progress
+        id: ci_step_134
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_learning_outcome_progress.py' -v
       - name: Node regression — learning outcome criterion progress
+        id: ci_step_135
+        continue-on-error: true
         run: node tools/tests/learning-outcome-criterion-progress.mjs
       - name: Audit objective resource links
+        id: ci_step_136
+        continue-on-error: true
         run: python tools/audit-objective-resources.py
       - name: Audit learning outcome criteria
+        id: ci_step_137
+        continue-on-error: true
         run: python tools/audit-learning-outcomes.py
       - name: Unit tests — stable question-to-outcome criteria
+        id: ci_step_138
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_objective_criterion_map.py' -v
       - name: Audit stable question-to-outcome map
+        id: ci_step_139
+        continue-on-error: true
         run: python tools/audit-objective-criterion-map.py
       - name: Validate placement diagnostic
+        id: ci_step_140
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_placement_diagnostic.py' -v
       - name: Unit tests — responsive layout
+        id: ci_step_141
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_responsive_layout.py' -v
       - name: Unit tests — learning surface consistency
+        id: ci_step_142
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_learning_surface_consistency.py' -v
       - name: Unit tests — part1_photo_assets
+        id: ci_step_143
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_part1_photo_assets.py' -v
       - name: Unit tests — vocabulary_detail_examples
+        id: ci_step_144
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_detail_examples.py' -v
       - name: Unit tests — legacy_collocation_cleanup
+        id: ci_step_145
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_legacy_collocation_cleanup.py' -v
       - name: Unit tests — vocabulary_family_links
+        id: ci_step_146
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_family_links.py' -v
       - name: Unit tests — vocabulary_family_batch_025
+        id: ci_step_147
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_family_batch_025.py' -v
       - name: Unit tests — vocabulary_batch_012
+        id: ci_step_148
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_012.py' -v
       - name: Unit tests — vocabulary batch 026 (40 canonical Word Family headwords)
+        id: ci_step_149
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_batch_026.py' -v
       - name: Validate CMUdict US IPA backfill
+        id: ci_step_150
+        continue-on-error: true
         run: |
           python tools/cmudict_ipa.py --check
           python -m unittest discover -s tools/tests -p 'test_cmudict_ipa_backfill.py' -v
       - name: Safe missing IPA backfill syntax and regression
+        id: ci_step_151
+        continue-on-error: true
         run: |
           python -m py_compile tools/backfill_missing_ipa_from_cmudict.py tools/tests/test_missing_ipa_safe_backfill.py
           python -m unittest discover -s tools/tests -p 'test_missing_ipa_safe_backfill.py' -v
       - name: Unit tests — sentence_completion
+        id: ci_step_152
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_sentence_completion.py' -v
       - name: Validate vocabulary data (structure, ID integrity, APP_SHELL, ratchet baseline)
+        id: ci_step_153
+        continue-on-error: true
         run: python tools/validate-data.py
       - name: Unit tests — vocabulary record completeness inventory
+        id: ci_step_154
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_record_completeness.py' -v
       - name: Audit canonical vocabulary completeness (read-only)
+        id: ci_step_155
+        continue-on-error: true
         run: python tools/audit-vocabulary-record-completeness.py --summary-json
       - name: Validate TOEIC learning content (Listening/Reading/Grammar)
+        id: ci_step_156
+        continue-on-error: true
         run: python tools/validate-learning-content.py
       - name: Validate Part 1 photo binaries and mixed-source attribution
+        id: ci_step_157
+        continue-on-error: true
         run: python tools/validate-part1-photo-assets.py
       - name: Generate non-calibrated TOEIC item complexity review queue
+        id: ci_step_158
+        continue-on-error: true
         run: python tools/audit-item-complexity.py
       - name: Generate target-based project progress report
+        id: ci_step_159
+        continue-on-error: true
         run: python tools/report-project-progress.py
       - name: Generate TOEIC coverage report
+        id: ci_step_160
+        continue-on-error: true
         run: python tools/audit-toeic-coverage.py
       - name: Generate Listening readiness report
+        id: ci_step_161
+        continue-on-error: true
         run: python tools/audit-listening-readiness.py
       - name: Generate answer-to-source evidence audit
+        id: ci_step_162
+        continue-on-error: true
         run: python tools/audit-question-evidence.py
       - name: Unit tests — 7-part TOEIC content & evidence audit
+        id: ci_step_163
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_seven_part_content_audit.py' -v
       - name: Audit 7-part TOEIC content & evidence quality
+        id: ci_step_164
+        continue-on-error: true
         run: python tools/audit-seven-part-content.py
       - name: Unit tests — cross-bank assessment identity and answer-key contracts
+        id: ci_step_165
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_assessment_bank_contracts.py' -v
       - name: Audit Listening/Reading/Practice/Grammar bank contracts (read-only)
+        id: ci_step_166
+        continue-on-error: true
         run: python tools/audit-assessment-bank-contracts.py --summary-json
       - name: Generate 33-criterion learning-outcome evidence mapping
+        id: ci_step_167
+        continue-on-error: true
         run: python tools/audit-learning-outcome-evidence.py
       - name: Unit tests — Full-Mock readiness consolidation
+        id: ci_step_168
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_mock_readiness_audit.py' -v
       - name: Audit Full-Mock readiness & Listening overlap bottleneck
+        id: ci_step_169
+        continue-on-error: true
         run: python tools/audit-mock-readiness.py
       - name: Audit distractor plausibility and answer-index safety
+        id: ci_step_170
+        continue-on-error: true
         run: python tools/audit-distractors.py
       - name: Version sync check
+        id: ci_step_171
+        continue-on-error: true
         run: python tools/sync-version.py --check
       - name: JavaScript syntax check
+        id: ci_step_172
+        continue-on-error: true
         run: |
           node --check sw.js
           for f in assets/js/*.js; do cp "$f" "/tmp/$(basename "$f" .js).mjs"; node --check "/tmp/$(basename "$f" .js).mjs"; done
@@ -511,46 +852,97 @@ jobs:
           node tools/tests/uiux-accessibility-regression.mjs
 
       - name: Unit tests — related term explanation context
+        id: ci_step_173
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_related_term_explanation_context.py' -v
       - name: Unit tests — consolidated Vocabulary & Glossary Quality Dashboard
+        id: ci_step_174
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_quality_dashboard.py' -v
       - name: Vocabulary & Glossary Quality Dashboard CI summary (read-only)
+        id: ci_step_175
+        continue-on-error: true
         run: python tools/build-vocabulary-quality-dashboard.py --summary-json
       - name: Unit tests — US IPA backfill batch 030 (v2.95.87)
+        id: ci_step_176
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ipa_backfill_v29587.py' -v
       - name: Unit tests — Batch 031 source-checked US IPA review (review-only)
+        id: ci_step_177
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29590.py' -v
       - name: Unit tests — Batch 031 source-rechecked US IPA patch (not applied)
+        id: ci_step_178
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ipa_verified_patch_v29590.py' -v
       - name: Unit tests — IPA-004 source-verified US IPA application
+        id: ci_step_179
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29596.py' -v
       - name: Unit tests — IPA-005 source-verified US IPA application
+        id: ci_step_180
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29597.py' -v
       - name: Unit tests — IPA-008 source-verified alternate-spelling US IPA
+        id: ci_step_181
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29597_ipa008.py' -v
       - name: Unit tests — IPA-009 exact year-end US pronunciation
+        id: ci_step_182
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29597_ipa009.py' -v
       - name: Unit tests — US IPA source triage v2.95.97 (read-only)
+        id: ci_step_183
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ipa_source_triage_v29597.py' -v
       - name: Unit tests — IPA-010 exact compound-headword US pronunciation
+        id: ci_step_184
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29598_ipa010.py' -v
       - name: Unit tests — IPA-011 exact compound-headword US pronunciation
+        id: ci_step_185
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29598_ipa011.py' -v
       - name: Unit tests — IPA-012 exact compound-headword US pronunciation
+        id: ci_step_186
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29598_ipa012.py' -v
       - name: Unit tests — IPA-013 reconciliation and IPA-014 exact compound-headword US pronunciation
+        id: ci_step_187
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_ipa_review_batch_v29598_ipa013.py' -v
       - name: Unit tests — v2.95.97 startup, navigation, IndexedDB and PWA hardening
+        id: ci_step_188
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_regression_hardening_v29597.py' -v
       - name: Unit tests — startup, DOM collection contracts, and restore hardening
+        id: ci_step_189
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_startup_dom_hardening.py' -v
       - name: Unit tests — read-only vocabulary editorial quality audit
+        id: ci_step_190
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_vocabulary_editorial_quality.py' -v
       - name: Vocabulary editorial quality audit summary (read-only)
+        id: ci_step_191
+        continue-on-error: true
         run: python tools/audit-vocabulary-editorial-quality.py --summary-json
       - name: Unit tests — release governance documentation synchronization
+        id: ci_step_192
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_release_doc_sync.py' -v
       - name: Unit tests — deterministic cross-report inventory reconciliation
+        id: ci_step_193
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -p 'test_cross_report_inventory_reconciliation.py' -v
       - name: Full Python test discovery (all test modules)
+        id: ci_step_194
+        continue-on-error: true
         run: python -m unittest discover -s tools/tests -v
+
+      - name: Aggregate all validation outcomes (fail closed)
+        id: ci_aggregate
+        if: always()
+        env:
+          CI_STEP_OUTCOMES: ${{ toJSON(steps) }}
+        run: python tools/check-ci-step-outcomes.py

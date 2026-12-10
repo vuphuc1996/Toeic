@@ -21,21 +21,17 @@ class ReleaseDocSyncTests(unittest.TestCase):
         cls.index_html = (ROOT / "index.html").read_text(encoding="utf-8")
 
     def test_index_html_release_markers_match_manifest(self):
-        # Every 2.95.x release marker in the user-facing HTML must match the
-        # canonical manifest version, including the collapsed App Info panel.
-        versions = re.findall(r"(?<![0-9.])v?(2\.95\.\d+)(?![0-9.])", self.index_html)
-        self.assertTrue(versions, "index.html must expose at least one 2.95.x release marker")
-        mismatches = sorted({version for version in versions if version != self.version})
-        self.assertEqual(
-            mismatches,
-            [],
-            f"index.html contains stale release markers; manifest={self.version}, found={mismatches}",
-        )
-        self.assertIn(
-            f"TOEIC Dictionary · Phase 5 · {self.version}",
+        versions = re.findall(
+            r"(?<![0-9.])v?(\d+\.\d+\.\d+)(?![0-9.])",
             self.index_html,
-            "App Info must display the canonical release version",
         )
+        self.assertIn(self.version, versions, "HTML title/footer must show the canonical release")
+        release_values = re.findall(r'__release=(\d+\.\d+\.\d+)', self.index_html)
+        self.assertTrue(release_values, "runtime asset URLs must carry a release cache key")
+        self.assertEqual(set(release_values), {self.version})
+        self.assertIn(f'<meta name="app-release" content="{self.version}">', self.index_html)
+        self.assertIn(f"TOEIC Dictionary v{self.version}", self.index_html)
+        self.assertIn(f"Phiên bản {self.version}", self.index_html)
 
     def test_docs_readme_relative_report_and_doc_links_resolve(self):
         self.assertIn(f"- Current release: `{self.version}`.", self.docs_readme)
@@ -92,14 +88,18 @@ class ReleaseDocSyncTests(unittest.TestCase):
         self.assertNotIn("Candidate CI Verified (`v2.95.87`) | **PENDING**", self.readme)
 
     def test_inventory_totals_consistency_across_docs(self):
-        # Current canonical vocabulary and US IPA coverage
-        self.assertIn("1,491", self.current_version)
-        self.assertIn("1,361", self.current_version)
-        self.assertIn("130", self.current_version)
-        self.assertTrue((ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.99.md").is_file())
+        manifest = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["totalWords"], 1573)
+        self.assertEqual(manifest["totalTopics"], 32)
+        self.assertIn("1,573", self.readme)
+        self.assertIn("1,443 / 1,573 (91.74%)", self.readme)
+        self.assertIn("130", self.readme)
+        # Release-specific v2.95.99 reports remain historical evidence, not current totals.
+        backlog = ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.99.md"
+        self.assertTrue(backlog.is_file())
         self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.99.md", self.docs_readme)
-        self.assertIn("1,441", self.current_version)  # immediately preceding release inventory
-        self.assertIn("6/6", self.current_version)
+        self.assertIn("1,491", self.current_version)
+        self.assertIn("1,441", self.current_version)
 
     def test_progress_index_doc_sync(self):
         progress_json_path = ROOT / "docs/reports/PROJECT_PROGRESS_INDEX_v2.95.99.json"
@@ -164,9 +164,9 @@ class ReleaseDocSyncTests(unittest.TestCase):
 
         populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in records)
         missing = len(records) - populated
-        self.assertEqual((len(records), populated, missing), (1491, 1361, 130))
-        self.assertIn("1,361 / 1,491 (91.28%)", self.current_version)
-        self.assertIn("182", self.current_version)
+        self.assertEqual((len(records), populated, missing), (1573, 1443, 130))
+        self.assertIn("1,443 / 1,573 (91.74%)", self.readme)
+        self.assertIn("130", self.readme)
 
         report = (ROOT / "docs/reports/MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.99.md").read_text(encoding="utf-8")
         self.assertIn("MISSING_US_IPA_BACKLOG_SUMMARY_v2.95.99.md", self.docs_readme)

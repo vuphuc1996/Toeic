@@ -182,15 +182,15 @@ class VocabularyBatch034Tests(unittest.TestCase):
         self.assertIn("1,434 total canonical", report)
 
     def test_batch_034_records_remain_in_their_original_append_positions(self):
-        # The historical per-letter counts describe the shard immediately after
-        # Batch 034 was appended. Later IPA/editorial releases may legitimately
-        # change earlier row content, so their old Git blob hashes are audit
-        # metadata rather than a hash of today's mutable shard prefix.
-        post_append_counts = self.batch["previousLetterCounts"]
+        # previousLetterCounts is the shard length immediately BEFORE Batch 034.
+        # The batch therefore occupies the append-only slice [count, count + batch size).
+        # Historical blob SHAs remain provenance; later IPA/editorial changes mean they
+        # are not hashes of today's mutable canonical prefix.
+        pre_append_counts = self.batch["previousLetterCounts"]
         historical_blob_shas = self.batch["previousLetterGitBlobSha1"]
-        self.assertEqual(set(post_append_counts), set(historical_blob_shas))
-        self.assertEqual(set(post_append_counts), set("ABCDEIMOPRSTU"))
-        for letter, post_append_count in post_append_counts.items():
+        self.assertEqual(set(pre_append_counts), set(historical_blob_shas))
+        self.assertEqual(set(pre_append_counts), set("ABCDEIMOPRSTU"))
+        for letter, pre_append_count in pre_append_counts.items():
             with self.subTest(letter=letter):
                 entry = next(x for x in self.manifest["letters"] if x["letter"] == letter)
                 document = read_json(entry["file"].removeprefix("./"))
@@ -199,9 +199,8 @@ class VocabularyBatch034Tests(unittest.TestCase):
                     if row["word"][0].upper() == letter
                 ]
                 self.assertTrue(re.fullmatch(r"[0-9a-f]{40}", historical_blob_shas[letter]))
-                self.assertGreaterEqual(post_append_count, len(batch_ids))
-                batch_start = post_append_count - len(batch_ids)
-                batch_end = post_append_count
+                batch_start = pre_append_count
+                batch_end = pre_append_count + len(batch_ids)
                 self.assertLessEqual(batch_end, len(document["words"]))
                 current_batch_slice = document["words"][batch_start:batch_end]
                 self.assertEqual([row["id"] for row in current_batch_slice], batch_ids)

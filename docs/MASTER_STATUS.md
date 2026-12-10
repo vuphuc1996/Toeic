@@ -1,8 +1,8 @@
-# Current maintenance snapshot — 2026-12-08 (application v2.96.6)
+# Current maintenance snapshot — 2026-12-10 (application v2.96.6)
 
 - Active development/QA branch: `candidate` only. `main` and `candidate-uiux` were not modified.
 - **Phiên bản mã nguồn đang kiểm kê:** v2.96.6
-- Current application/data release: **v2.96.6**. Current Service Worker UI cache: **friendly-study-v78**.
+- Current application/data release: **v2.96.6**. Current Service Worker UI cache: **friendly-study-v85**.
 - Focused remediation: Part 5 invalid/empty banks fail closed before state assignment; word-level and sense-level CEFR remain separate and canonical A–Z levels are validated; C1 is available in the Dictionary filter; legacy overrides inherit missing CEFR from base records without altering their content signatures; Flashcard preview reports fixed-10 top-up; selected Dictionary states do not increase font weight/size.
 - CI coverage adds full A–Z/Part 5/CEFR contract tests and a dedicated Service Worker precache/offline smoke test. Browser assertions now collect responsive header geometry failures and measure the actual 10.000 alphabet cell.
 - Canonical vocabulary shards, vocabulary IDs/headwords, 15 historical releaseRepairProfiles, question/choice IDs, answer keys, scoring, Mock eligibility, IndexedDB schema and learner progress are preserved.
