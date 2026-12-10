@@ -1,3 +1,11 @@
+## v2.96.6 UI/UX follow-up — session cancellation, responsive cards and input focus (2026-12-10)
+
+- Practice-session writes and cancellation deletes are serialized; cancelling removes the resumable session without saving a dismissal marker or allowing an earlier write to recreate it.
+- Flashcard journey cards use a responsive two-column/one-column layout with wrapped, clamped copy; dictionary topic cards have safe scroll insets and a smaller, consistent type scale.
+- Form controls no longer receive the heavy 3px focus ring; shared design tokens remain the source for text sizes, while buttons and links retain keyboard focus indicators.
+- Browser zoom is locked through viewport metadata, touch gestures, Ctrl/Cmd shortcuts and Ctrl/Cmd-wheel. Mobile top chrome is forced to a solid white surface without backdrop blur or gradients.
+- Service Worker UI cache: friendly-study-v87. Application/data release remains v2.96.6; vocabulary, learner progress, IndexedDB schema and the fixed 10-word Flashcard rule are unchanged.
+
 ## v2.96.6 UI/UX follow-up — responsive shell, Toast lifecycle and cache v85 (2026-12-09)
 
 - Responsive header grid no longer reserves an empty install-action track; phone/tablet navigation ownership remains in the dedicated responsive stylesheets.
