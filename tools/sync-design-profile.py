@@ -53,46 +53,6 @@ def caption_floor_px(caption: str) -> float:
     return float(match.group(1))
 
 
-def split_selector_list(selector_list: str) -> list[str]:
-    """Split only top-level commas; commas inside functions, attributes or escapes are literal."""
-    selectors: list[str] = []
-    start = 0
-    parentheses = 0
-    brackets = 0
-    quote = ""
-    escaped = False
-    for index, char in enumerate(selector_list):
-        if escaped:
-            escaped = False
-            continue
-        if char == "\\":
-            escaped = True
-            continue
-        if quote:
-            if char == quote:
-                quote = ""
-            continue
-        if char in {"'", '"'}:
-            quote = char
-        elif char == "(":
-            parentheses += 1
-        elif char == ")":
-            parentheses = max(0, parentheses - 1)
-        elif char == "[":
-            brackets += 1
-        elif char == "]":
-            brackets = max(0, brackets - 1)
-        elif char == "," and parentheses == 0 and brackets == 0:
-            candidate = selector_list[start:index].strip()
-            if candidate:
-                selectors.append(candidate)
-            start = index + 1
-    candidate = selector_list[start:].strip()
-    if candidate:
-        selectors.append(candidate)
-    return selectors
-
-
 def expected_legacy_floor(profile: dict) -> tuple[str, int]:
     caption = profile.get("cssVariables", {}).get("--ds-font-caption", "12.5px")
     floor_px = caption_floor_px(caption)
@@ -116,13 +76,13 @@ def expected_legacy_floor(profile: dict) -> tuple[str, int]:
                 unit = declaration.group(2).lower()
                 value_px = value * (16 if unit == "rem" else 1)
                 if value_px < floor_px:
-                    selectors.update(split_selector_list(selector))
+                    selectors.add(selector)
                     break
 
     ordered = sorted(selectors)
     lines = [
         FLOOR_START,
-        "/* Generated from fixed sub-caption font rules in app.css and the pre-profile design-system.css compatibility layer. Do not hand-edit. */",
+        "/* Generated from fixed sub-caption font rules in app.css. Do not hand-edit. */",
         "body :where(",
     ]
     for index, selector in enumerate(ordered):

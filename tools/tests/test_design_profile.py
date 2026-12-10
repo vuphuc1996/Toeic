@@ -42,7 +42,7 @@ class DesignProfileTests(unittest.TestCase):
 
     def test_selector_list_parser_deduplicates_groups_without_splitting_nested_commas(self):
         parsed = SYNC_MODULE.split_selector_list(
-            r" .alpha, :is(.beta, .gamma), [data-label='one,two'], .literal\\,comma, .alpha "
+            r" .alpha, :is(.beta, .gamma), [data-label='one,two'], .literal\,comma, .alpha "
         )
         self.assertEqual(
             parsed,
