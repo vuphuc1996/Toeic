@@ -58,6 +58,14 @@ class CiStepOutcomeTests(unittest.TestCase):
         self.assertEqual(report["failedSteps"][0]["name"], "Vocabulary Batch 034")
         self.assertEqual(report["run"]["sha"], "abc")
 
+    def test_read_step_log_returns_bounded_tail(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "ci_step_081.log"
+            path.write_text("start\\n" + ("x" * 15000) + "\\nend", encoding="utf-8")
+            result = CHECK.read_step_log("ci_step_081", Path(directory))
+            self.assertTrue(result.endswith("end"))
+            self.assertLessEqual(len(result), 12000)
+
     def test_main_returns_failure_when_any_step_failed_and_writes_json(self):
         payload = {
             "ci_step_034": {"outcome": "failure", "conclusion": "success"},

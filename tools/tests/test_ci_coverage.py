@@ -116,6 +116,14 @@ class ContinuousIntegrationCoverageTests(unittest.TestCase):
         self.assertIn("python tools/check-ci-step-outcomes.py", self.workflow)
         self.assertIn("actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9", self.workflow)
         self.assertIn("ci-step-outcomes.json", self.workflow)
+        ids = re.findall(r"^        id: (ci_step_[0-9]+)$", self.workflow, re.MULTILINE)
+        self.assertEqual(len(ids), 194)
+        for step_id in ids:
+            position = self.workflow.index("id: " + step_id)
+            next_step = self.workflow.find("      - name:", position)
+            block = self.workflow[position:next_step if next_step >= 0 else None]
+            if "uses:" not in block:
+                self.assertIn(f'$RUNNER_TEMP/{step_id}.log', block, f"Missing per-step diagnostic log for {step_id}")
 
     def test_ci_registers_failure_aggregator_contract(self):
         self.assertTrue((ROOT / "tools/check-ci-step-outcomes.py").is_file())
