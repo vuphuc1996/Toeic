@@ -3917,11 +3917,6 @@ body #page-dictionary .topic-disc.active .topic-disc-count {
     width:max-content;
   }
 }
-@media(max-width:360px) {
-  #page-dictionary #topicShowcase .topic-showcase-grid {
-    grid-template-columns:minmax(0,1fr);
-  }
-}
 
 /* iOS Safari and embedded WebViews must paint the fixed top chrome as an opaque layer. */
 body[data-theme="friendly-study"] .topbar {
