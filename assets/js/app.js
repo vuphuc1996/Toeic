@@ -3358,6 +3358,65 @@ async function handleAssessmentResultSurfaceAction(e){
   return false;
 }
 
+function bindResponsiveHeaderLayout(){
+  const host=$('.topbar-actions');
+  if(!host)return;
+  const tablet=window.matchMedia('(min-width:641px) and (max-width:1120px)');
+  const mobile=window.matchMedia('(max-width:640px)');
+  const portrait=window.matchMedia('(orientation:portrait)');
+  const compactPortrait=window.matchMedia('(orientation:portrait) and (max-width:900px)');
+  const compactPhoneLandscape=window.matchMedia('(orientation:landscape) and (max-height:600px) and (max-width:1100px)');
+  const hostProperties=['display','grid-template-columns','justify-content','align-items','width','min-width','max-width','flex','gap'];
+  const childProperties=['display','grid-column','flex','flex-grow','flex-shrink','flex-basis','width','min-width','max-width','height'];
+  const clearProperties=(node,properties)=>node&&properties.forEach(property=>node.style.removeProperty(property));
+  let refreshFrame=0;
+  const syncViewportHeight=()=>{
+    // Use the layout viewport, not visualViewport: iOS Safari changes the latter
+    // while its browser chrome animates, which can desync fixed controls and hit targets.
+    const height=Number(window.innerHeight||document.documentElement.clientHeight||0);
+    if(Number.isFinite(height)&&height>0){
+      document.documentElement.style.setProperty('--app-viewport-height',`${Math.round(height)}px`);
+    }
+  };
+  const apply=()=>{
+    syncViewportHeight();
+    clearProperties(host,hostProperties);
+    clearProperties(host.querySelector('.global-search'),childProperties);
+    clearProperties(host.querySelector('.device-greeting'),childProperties);
+    clearProperties(host.querySelector('.install-guide-trigger'),childProperties);
+    const isPortrait=portrait.matches;
+    const isPhoneDevice=document.body.dataset.deviceType==='phone';
+    document.body.dataset.viewportOrientation=isPortrait?'portrait':'landscape';
+    host.dataset.responsiveHeaderLayout=mobile.matches?'mobile':tablet.matches?'tablet':'desktop';
+    const railWidth=Math.round(host.getBoundingClientRect().width);
+    host.dataset.deviceGreetingMode=compactPortrait.matches||(isPhoneDevice&&compactPhoneLandscape.matches)||railWidth<340?'icon':'full';
+  };
+  const scheduleApply=()=>{
+    syncViewportHeight();
+    if(refreshFrame)window.cancelAnimationFrame(refreshFrame);
+    refreshFrame=window.requestAnimationFrame(()=>{
+      refreshFrame=0;
+      apply();
+    });
+  };
+  apply();
+  [tablet,mobile,portrait,compactPortrait,compactPhoneLandscape].forEach(query=>{
+    if(typeof query.addEventListener==='function')query.addEventListener('change',scheduleApply);
+    else query.addListener?.(scheduleApply);
+  });
+  if(typeof ResizeObserver!=='undefined'){
+    const observer=new ResizeObserver(scheduleApply);
+    observer.observe(host);
+  }
+  const settleAfterRotation=()=>{
+    [0,80,180,360].forEach(delay=>window.setTimeout(scheduleApply,delay));
+  };
+  window.addEventListener('resize',scheduleApply,{passive:true});
+  window.addEventListener('orientationchange',settleAfterRotation,{passive:true});
+  window.screen?.orientation?.addEventListener?.('change',settleAfterRotation);
+  window.addEventListener('pageshow',settleAfterRotation);
+  window.visualViewport?.addEventListener('resize',scheduleApply,{passive:true});
+}
 const SCROLL_REVEAL_SELECTOR='.page > .panel:not(.data-panel),.page > .toeic-progress-panel,.page .level-meter-panel,.page .metric-card,.page .topic-disc,.page .toeic-part-card';
 function observeScrollReveal(root){
   if(!root||!scrollRevealObserver)return;
@@ -3448,6 +3507,7 @@ function lockViewportZoom() {
 function bindEvents(){
   lockViewportZoom();
   bindPracticeEvents();
+  bindResponsiveHeaderLayout();
   initializeScrollReveal();
   const dictionaryCompactLayout=window.matchMedia('(max-width:900px)');
   dictionaryCompactLayout.addEventListener?.('change',()=>{if(state.activePage==='dictionary')renderDictionary();});
