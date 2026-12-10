@@ -195,12 +195,15 @@ button:disabled,
 
 button:focus-visible,
 a:focus-visible,
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible,
 summary:focus-visible {
   outline: 3px solid var(--ds-color-focus);
   outline-offset: 2px;
+  box-shadow: none;
+}
+body[data-theme="friendly-study"] :where(input:not(:disabled), select:not(:disabled), textarea:not(:disabled)):focus,
+body[data-theme="friendly-study"] :where(input:not(:disabled), select:not(:disabled), textarea:not(:disabled)):focus-visible {
+  outline: none;
+  border-color: var(--ds-color-border-strong);
   box-shadow: none;
 }
 .ds-hero :focus-visible { outline-color: var(--ds-color-highlight); }
