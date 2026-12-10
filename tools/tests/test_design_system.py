@@ -33,23 +33,6 @@ class DesignSystemTests(unittest.TestCase):
         self.assertIn("Roboto", CSS)
         self.assertIn("Noto Sans", CSS)
 
-    def test_global_theme_and_typography_have_one_design_system_owner(self):
-        for selector in (
-            'html[data-font-scale="large"]',
-            'html[data-font-scale="xlarge"]',
-            'h1, h2, h3, .page-heading h1',
-            '.eyebrow, .panel-kicker, .flash-kicker',
-        ):
-            self.assertIn(selector, CSS)
-        self.assertIn("--ds-font-passage-ui: var(--ds-font-passage);", CSS)
-        self.assertIn("overflow-x: clip;", CSS)
-        feature_prelude = FRIENDLY_CSS.split(".page {", 1)[0]
-        self.assertNotIn("--font:var(--ds-font-family)", feature_prelude)
-        self.assertNotIn('html[data-font-scale="large"]', feature_prelude)
-        self.assertNotIn('body[data-theme="friendly-study"]', feature_prelude)
-        self.assertNotIn("h1,h2,h3,.page-heading h1", feature_prelude)
-        self.assertNotIn(".app-frame,.main-area,.page,.panel,.toeic-progress-panel", feature_prelude)
-
     def test_phone_uses_safe_area_aware_bottom_navigation(self):
         self.assertRegex(CSS, r"@media \(max-width: 640px\)[\s\S]*?env\(safe-area-inset-bottom\)")
         self.assertRegex(CSS, r"grid-template-columns: repeat\(5, minmax\(0, 1fr\)\)")

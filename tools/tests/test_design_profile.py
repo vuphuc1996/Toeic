@@ -42,13 +42,13 @@ class DesignProfileTests(unittest.TestCase):
 
     def test_selector_list_parser_deduplicates_groups_without_splitting_nested_commas(self):
         parsed = SYNC_MODULE.split_selector_list(
-            " .alpha, :is(.beta, .gamma), [data-label='one,two'], .alpha "
+            r" .alpha, :is(.beta, .gamma), [data-label='one,two'], .literal\\,comma, .alpha "
         )
         self.assertEqual(
             parsed,
-            [".alpha", ":is(.beta, .gamma)", "[data-label='one,two']", ".alpha"],
+            [".alpha", ":is(.beta, .gamma)", "[data-label='one,two']", ".literal\\,comma", ".alpha"],
         )
-        self.assertEqual(len(set(parsed)), 3)
+        self.assertEqual(len(set(parsed)), 4)
 
     def test_generated_font_floor_has_unique_leaf_selectors(self):
         floor = self.css.split("/* DESIGN_LEGACY_FONT_FLOOR:BEGIN */", 1)[1].split(

@@ -54,7 +54,7 @@ def caption_floor_px(caption: str) -> float:
 
 
 def split_selector_list(selector_list: str) -> list[str]:
-    """Split only top-level commas; commas inside :is(), :not() or attributes are literal."""
+    """Split only top-level commas; commas inside functions, attributes or escapes are literal."""
     selectors: list[str] = []
     start = 0
     parentheses = 0
@@ -62,13 +62,13 @@ def split_selector_list(selector_list: str) -> list[str]:
     quote = ""
     escaped = False
     for index, char in enumerate(selector_list):
+        if escaped:
+            escaped = False
+            continue
+        if char == "\\":
+            escaped = True
+            continue
         if quote:
-            if escaped:
-                escaped = False
-                continue
-            if char == "\\\\":
-                escaped = True
-                continue
             if char == quote:
                 quote = ""
             continue
