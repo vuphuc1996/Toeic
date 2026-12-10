@@ -3948,3 +3948,41 @@ body[data-theme="friendly-study"] .topbar::after {
   content:none!important;
   display:none!important;
 }
+
+
+/* iOS rotation stability: keep app chrome out of transformed/sticky compositing layers. */
+html,body { min-height:100%; background-color:#f4f6fa; }
+body[data-theme="friendly-study"] .app-frame { min-height:100vh; min-height:100dvh; }
+body[data-theme="friendly-study"] #main-content.main-area {
+  min-height:100vh; min-height:100dvh; min-width:0; display:flex; flex-direction:column;
+}
+body[data-theme="friendly-study"] .topbar {
+  position:relative!important; inset:auto!important; flex:0 0 var(--ds-topbar-height,70px);
+  width:100%; max-width:100%; min-width:0; box-sizing:border-box; overflow:visible;
+  z-index:30; transform:none!important; -webkit-backface-visibility:hidden; backface-visibility:hidden;
+}
+body[data-theme="friendly-study"] #page-content.page-stack {
+  flex:1 1 auto; min-height:0; overscroll-behavior-y:contain; -webkit-overflow-scrolling:touch;
+}
+body[data-theme="friendly-study"] .mobile-bottom-nav {
+  position:fixed!important; inset:auto 0 0 0!important; z-index:70!important; transform:none!important;
+}
+body[data-theme="friendly-study"] .robot-settings-popover { z-index:100!important; pointer-events:auto; }
+body[data-theme="friendly-study"] .robot-settings-popover .robot-mute-toggle {
+  position:relative; z-index:1; pointer-events:auto; touch-action:manipulation;
+}
+@media(max-width:640px) {
+  body[data-theme="friendly-study"] .topbar { flex-basis:var(--ds-topbar-height,54px); }
+  body[data-theme="friendly-study"] .mobile-bottom-nav { min-height:calc(56px + env(safe-area-inset-bottom,0px)); }
+  body[data-theme="friendly-study"] #page-content.page-stack {
+    padding-bottom:calc(74px + env(safe-area-inset-bottom,0px))!important;
+    scroll-padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))!important;
+  }
+}
+@media(orientation:landscape) and (max-height:600px) {
+  body[data-theme="friendly-study"][data-device-type="phone"] .topbar {
+    flex-basis:calc(50px + env(safe-area-inset-top,0px));
+    min-height:calc(50px + env(safe-area-inset-top,0px));
+  }
+  body[data-theme="friendly-study"][data-device-type="phone"] .mobile-bottom-nav { display:grid!important; }
+}
