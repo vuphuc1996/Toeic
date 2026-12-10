@@ -103,7 +103,7 @@ class ContinuousIntegrationCoverageTests(unittest.TestCase):
         step_lines = self.workflow.splitlines()
         name_indexes = [i for i, line in enumerate(step_lines) if line.startswith("      - name:")]
         self.assertGreater(len(name_indexes), 100)
-        for index in name_indexes[3:-1]:
+        for index in name_indexes[3:-2]:
             block = step_lines[index:index + 8]
             if any(line.startswith("      - name:") for line in block[1:]):
                 block = block[:next(i for i, line in enumerate(block[1:], 1) if line.startswith("      - name:"))]
@@ -114,6 +114,8 @@ class ContinuousIntegrationCoverageTests(unittest.TestCase):
         self.assertIn("if: always()", self.workflow)
         self.assertIn("toJSON(steps)", self.workflow)
         self.assertIn("python tools/check-ci-step-outcomes.py", self.workflow)
+        self.assertIn("actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9", self.workflow)
+        self.assertIn("ci-step-outcomes.json", self.workflow)
 
     def test_ci_registers_failure_aggregator_contract(self):
         self.assertTrue((ROOT / "tools/check-ci-step-outcomes.py").is_file())
