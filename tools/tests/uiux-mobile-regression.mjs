@@ -65,6 +65,44 @@ try{
   await checkGreeting(768,1024,'icon');
   await checkGreeting(834,390,'full');
   await checkGreeting(1366,900,'full');
+  await checkGreeting(390,844,'icon');
+  await checkGreeting(844,390,'full');
+  await checkGreeting(390,844,'icon');
+  const chromeState=await page.evaluate(()=>({
+    header:getComputedStyle(document.querySelector('.topbar')).position,
+    headerHeight:document.querySelector('.topbar').getBoundingClientRect().height,
+    footer:getComputedStyle(document.querySelector('.mobile-bottom-nav')).position,
+    footerBottom:Math.round(document.querySelector('.mobile-bottom-nav').getBoundingClientRect().bottom),
+    viewportHeight:window.innerHeight
+  }));
+  assert.equal(chromeState.header,'relative');
+  assert.ok(chromeState.headerHeight>=48);
+  assert.equal(chromeState.footer,'fixed');
+  assert.ok(Math.abs(chromeState.footerBottom-chromeState.viewportHeight)<=2);
+
+  await page.locator('#quickHelpLauncher').click();
+  await page.locator('#robotGearButton').click();
+  await page.waitForFunction(()=>!document.querySelector('#robotSettingsPopover')?.hidden);
+  await page.locator('#robotMuteToggle').click();
+  await page.waitForFunction(()=>document.querySelector('#robotMuteToggle')?.getAttribute('aria-pressed')==='false');
+  const muteState=await page.evaluate(()=>({
+    label:document.querySelector('#robotMuteToggle')?.textContent.trim(),
+    stored:JSON.parse(localStorage.getItem('toeic:robot-buddy-settings:v1')||'{}').muted
+  }));
+  assert.equal(muteState.label,'Lời nhắc: Tắt');
+  assert.equal(muteState.stored,true);
+  await page.waitForTimeout(1200);
+  assert.equal(await page.locator('#robotIdleNudge').isVisible(),false);
+  await page.locator('#robotInsightsToggle').click();
+  await page.waitForFunction(()=>document.querySelector('#robotInsightsToggle')?.getAttribute('aria-pressed')==='false');
+  const insightsState=await page.evaluate(()=>({
+    label:document.querySelector('#robotInsightsToggle')?.textContent.trim(),
+    stored:JSON.parse(localStorage.getItem('toeic:robot-buddy-settings:v1')||'{}').learningInsightsEnabled
+  }));
+  assert.equal(insightsState.label,'Phân tích tiến độ: Tắt');
+  assert.equal(insightsState.stored,false);
+  await page.locator('#quickHelpClose').click();
+
 
   await page.setViewportSize({width:390,height:844});
   await page.waitForFunction(()=>document.querySelector('.topbar-actions')?.dataset.deviceGreetingMode==='icon');
