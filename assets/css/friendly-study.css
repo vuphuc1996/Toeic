@@ -1,14 +1,3 @@
-/* Friendly Study — owner-approved, learner-first and mobile-first.
-   Design decisions use the canonical --ds-* profile tokens; local system fonts only. */
-:root { --font:var(--ds-font-family); --canvas:var(--ds-color-canvas); --ink:var(--ds-color-ink); --muted:var(--ds-color-muted); --line:var(--ds-color-border); --radius:var(--ds-radius-card); }
-html { background:var(--ds-color-canvas); --ds-font-passage-ui:16px; }
-html[data-font-scale="large"] { --ds-scale:1.125; --ds-font-passage-ui:18px; }
-html[data-font-scale="xlarge"] { --ds-scale:1.25; --ds-font-passage-ui:20px; }
-body[data-theme="friendly-study"] { background:var(--ds-color-canvas); color:var(--ds-color-ink); font-family:var(--ds-font-family); font-size:var(--ds-font-body); line-height:var(--ds-line-body); overflow-x:clip; }
-h1,h2,h3,.page-heading h1,.panel-header h2,.panel-header h3,.metric-card strong,.primary-button,.secondary-button { font-family:var(--ds-font-heading); }
-.eyebrow,.panel-kicker,.flash-kicker,.sidebar-caption,.nav-group-label { text-transform:none; letter-spacing:0; font-weight:700; }
-.app-frame,.main-area,.page,.panel,.toeic-progress-panel { min-width:0; }
-.main-area { background:var(--ds-color-canvas); }
 .page { width:min(100%,var(--ds-content-max)); max-width:var(--ds-content-max); padding:var(--ds-space-6) var(--ds-page-gutter); }
 .page-heading { align-items:flex-start; gap:var(--ds-space-3); margin-bottom:var(--ds-space-4); }
 .page-heading h1 { color:var(--ds-color-ink); font-size:var(--ds-font-page-title); line-height:var(--ds-line-heading); }

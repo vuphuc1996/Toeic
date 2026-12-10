@@ -27949,6 +27949,6 @@
   "baselineRevision": 4,
   "tighteningNote": "Removed exactly three fixed update-banner identities; no new identity or value was added. Modal overlay identity migration in v2.95.65: selectors renamed from .modal-backdrop to .modal-layer; the duplicate legacy backdrop background finding was removed because the existing .learning-focus-backdrop now owns the single shared dimming surface. No new visual token was introduced. Mobile navigation caption tightened in v2.95.88: source font sizes now use --ds-font-caption, the navigation label is excluded from the generated legacy !important floor and broad text inheritance floors, and three existing IMPORTANT selector identities were narrowed without adding a property, value, occurrence, or baseline exception.",
   "legacyFilePins": {
-    "assets/css/friendly-study.css": "7f1e47bc0ca8f67b650aa2046c18fc574a8ae4e2"
+    "assets/css/friendly-study.css": "d25a974a9aa7ac5f062ed4c70420b5af99402632"
   }
 }

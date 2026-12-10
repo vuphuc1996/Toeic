@@ -574,7 +574,9 @@ img, svg, video, canvas { max-width: 100%; }
 }
 
 /* Global type hierarchy — every screen consumes the same semantic roles. */
-html { background: var(--ds-color-canvas); }
+html { background: var(--ds-color-canvas); --ds-font-passage-ui: var(--ds-font-passage); }
+html[data-font-scale="large"] { --ds-scale: 1.125; }
+html[data-font-scale="xlarge"] { --ds-scale: 1.25; }
 body {
   color: var(--ds-color-ink);
   background: var(--ds-color-canvas);
@@ -582,6 +584,16 @@ body {
   font-size: var(--ds-font-body);
   line-height: var(--ds-line-body);
   letter-spacing: 0;
+  overflow-x: clip;
+}
+h1, h2, h3, .page-heading h1, .panel-header h2, .panel-header h3,
+.metric-card strong, .primary-button, .secondary-button {
+  font-family: var(--ds-font-heading);
+}
+.eyebrow, .panel-kicker, .flash-kicker, .sidebar-caption, .nav-group-label {
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 700;
 }
 .page {
   max-width: var(--ds-content-max);
@@ -810,10 +822,10 @@ body :where(
 }
 
 /* DESIGN_LEGACY_FONT_FLOOR:BEGIN */
-/* Generated from fixed sub-caption font rules in app.css. Do not hand-edit. */
+/* Generated from fixed sub-caption font rules in app.css and the pre-profile design-system.css compatibility layer. Do not hand-edit. */
 body :where(
   .advance-count-label,
-  .advance-countdown,.advance-count-label,
+  .advance-countdown,
   .advance-indicator>span b,
   .advance-indicator>span small,
   .advance-prep-copy>small,
@@ -832,6 +844,7 @@ body :where(
   .answer-feedback>p,
   .answer-reference,
   .answer-reference small,
+  .answer-reference>p,
   .answer-reference>span,
   .app-footer,
   .auto-advance-row .text-button,
@@ -853,6 +866,7 @@ body :where(
   .choice-review-title,
   .choice-review-title span,
   .data-footer-actions .muted,
+  .data-warning p,
   .detail-cefr,
   .detail-ipa,
   .detail-pill,
@@ -871,16 +885,17 @@ body :where(
   .exercise-choice>span,
   .exercise-feedback,
   .exercise-kicker,
-  .exercise-retry-row>span,.practice-retry-hint,
+  .exercise-retry-row>span,
   .explanation-rubric-item label,
   .explanation-rubric-status,
   .explanation-rubric>p,
   .eyebrow,
-  .eyebrow, .panel-kicker, .flash-kicker,
   .feedback-ai-row .secondary-button,
-  .field input,.field select,
+  .field input,
+  .field select,
   .field-label,
   .flash-batch-select,
+  .flash-card-count,
   .flash-collocations span,
   .flash-detail-section>small,
   .flash-detail-status,
@@ -895,10 +910,11 @@ body :where(
   .flash-session-actions .muted,
   .flash-topic-copy small,
   .flash-topic-copy strong,
-  .flash-topic-image.image-missing::after,.flashcard-art.image-missing::after,
-  .flash-topic-pill,.flash-card-count,
+  .flash-topic-image.image-missing::after,
+  .flash-topic-pill,
   .flash-verb-forms span,
   .flash-welcome-stats small,
+  .flashcard-art.image-missing::after,
   .flashcard-front-copy .flash-tap-hint,
   .foundation-card-bottom small,
   .foundation-card-footer small,
@@ -915,17 +931,21 @@ body :where(
   .foundation-outcome-due,
   .foundation-outcome-metric small,
   .foundation-path-note,
+  .foundation-portfolio-criteria h4,
+  .foundation-portfolio-disclaimer,
+  .foundation-portfolio-empty,
   .foundation-portfolio-export .secondary-button,
   .foundation-portfolio-export small,
   .foundation-portfolio-export strong,
   .foundation-portfolio-metrics small,
+  .foundation-portfolio-records h4,
   .foundation-portfolio-row small,
   .foundation-portfolio-row strong,
   .foundation-portfolio-row-detail li,
   .foundation-portfolio-row-detail li strong,
   .foundation-portfolio-toggle,
-  .foundation-portfolio-trend h4,.foundation-portfolio-criteria h4,.foundation-portfolio-records h4,
-  .foundation-portfolio-trend p,.foundation-portfolio-disclaimer,.foundation-portfolio-empty,
+  .foundation-portfolio-trend h4,
+  .foundation-portfolio-trend p,
   .foundation-portfolio-trend-counts span,
   .foundation-production-extension>summary small,
   .foundation-production-portfolio>summary small,
@@ -951,7 +971,8 @@ body :where(
   .heading-date,
   .historical-choice-note,
   .install-benefits span,
-  .install-invite-actions .primary-button,.install-invite-actions .secondary-button,
+  .install-invite-actions .primary-button,
+  .install-invite-actions .secondary-button,
   .install-invite-card #installInviteDescription,
   .install-invite-footnote,
   .install-steps,
@@ -960,9 +981,10 @@ body :where(
   .learning-card-footer .secondary-button,
   .learning-card-footer small,
   .learning-card>p,
-  .learning-category,.learning-level,
+  .learning-category,
   .learning-focus-content .flashcard-tap-hint,
   .learning-formula,
+  .learning-level,
   .lesson-example>span,
   .lesson-example>strong,
   .lesson-exercise h4,
@@ -987,9 +1009,7 @@ body :where(
   .meaning-line .meaning-pos,
   .meaning-line small,
   .metric-card small,
-  .metric-card small, .quick-link small, .phase-note p, .data-warning p, .toeic-part-meta, .reading-part-intro p,
   .metric-card span,
-  .metric-card span,.metric-card small,
   .metric-icon,
   .mobile-group-option small,
   .mock-audio-button,
@@ -1001,7 +1021,8 @@ body :where(
   .mock-exam-brand strong,
   .mock-exam-sectionbar p,
   .mock-exam-sectionbar>div:first-child span,
-  .mock-exam-timer span,.mock-exam-timer small,
+  .mock-exam-timer small,
+  .mock-exam-timer span,
   .mock-flag-button,
   .mock-group-audio small,
   .mock-group-header p,
@@ -1012,7 +1033,8 @@ body :where(
   .mock-hero-score>small,
   .mock-hero-score>span,
   .mock-history-row b,
-  .mock-history-row span,.mock-history-row small,
+  .mock-history-row small,
+  .mock-history-row span,
   .mock-history-row strong,
   .mock-integrity-note,
   .mock-map-actions button,
@@ -1088,7 +1110,8 @@ body :where(
   .panel-header .muted,
   .panel-kicker,
   .part1-illustration-frame figcaption,
-  .phase-note p,.data-warning p,
+  .personal-editor-note,
+  .phase-note p,
   .placement-disclaimer,
   .placement-progress small,
   .placement-result-row,
@@ -1107,11 +1130,12 @@ body :where(
   .practice-mode-tile small,
   .practice-mode-tile strong,
   .practice-retry-button,
+  .practice-retry-hint,
   .practice-review-answer-grid small,
   .practice-review-status,
   .practice-stat small,
-  .practice-stat span,.practice-stat small,
-  .primary-button,.secondary-button,
+  .practice-stat span,
+  .primary-button,
   .priority-pill,
   .pronunciation-note,
   .pronunciation-toolbar .secondary-button,
@@ -1123,7 +1147,7 @@ body :where(
   .quick-link strong,
   .quick-symbol,
   .quiz-actions button,
-  .quiz-controls .field-label,.field-label,
+  .quiz-controls .field-label,
   .quiz-counter,
   .quiz-kicker,
   .reading-card-meta,
@@ -1136,7 +1160,7 @@ body :where(
   .recall-queue-count,
   .recall-queue-item .learning-card-footer small,
   .reference-example,
-  .reference-sense p,.answer-reference>p,
+  .reference-sense p,
   .reference-sense small,
   .reference-sense>strong,
   .reference-title-row span,
@@ -1149,7 +1173,9 @@ body :where(
   .reminder-toggle small,
   .reminder-toggle strong,
   .results-bar,
-  .review-detail-section .reference-sense small,.review-detail-section .reference-sense p,.review-detail-section .reference-example,
+  .review-detail-section .reference-example,
+  .review-detail-section .reference-sense p,
+  .review-detail-section .reference-sense small,
   .robot-action-card small,
   .robot-action-card strong,
   .robot-chat-bubble p,
@@ -1161,12 +1187,16 @@ body :where(
   .robot-mute-toggle,
   .robot-nudge-copy p,
   .robot-nudge-copy>strong,
-  .robot-primary-action,.robot-secondary-action,
-  .robot-progress-dashboard-heading small,.robot-progress-dashboard-foot,
+  .robot-primary-action,
+  .robot-progress-dashboard-foot,
+  .robot-progress-dashboard-heading small,
   .robot-progress-section-chips span,
-  .robot-progress-section-top span,.robot-progress-section-foot small,.robot-progress-section-foot-note,
+  .robot-progress-section-foot small,
+  .robot-progress-section-foot-note,
+  .robot-progress-section-top span,
   .robot-progress-section-top strong,
   .robot-progress-total small,
+  .robot-secondary-action,
   .robot-snapshot-heading small,
   .robot-snapshot-heading strong,
   .robot-speech-card>p,
@@ -1175,8 +1205,10 @@ body :where(
   .robot-weak-area small,
   .robot-weak-area span,
   .robot-weak-area strong,
-  .score-readiness-metrics small,.score-readiness-metrics span,
+  .score-readiness-metrics small,
+  .score-readiness-metrics span,
   .score-readiness-status,
+  .secondary-button,
   .sense-example-label,
   .sense-relation-label,
   .sentence-breakdown b,
@@ -1202,7 +1234,6 @@ body :where(
   .toolbar-actions button,
   .topic-disc small,
   .topic-tag,
-  .topic-tag,.pos-tag,
   .transcript-details summary,
   .transcript-line p,
   .transcript-line small,
@@ -1220,7 +1251,7 @@ body :where(
   .word-card .word-meaning,
   .word-ipa,
   .word-name,
-  .word-origin-note,.personal-editor-note,
+  .word-origin-note,
   .word-table td,
   .word-table th
 ) {
