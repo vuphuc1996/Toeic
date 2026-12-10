@@ -1678,3 +1678,11 @@
 - Updates use exact old-value guards and a base-file SHA-256. The regression reconstructs the original glossary byte representation and verifies the patch base hash.
 - No vocabulary headwords, sense identities, synonym/antonym edges, questions, answer keys, Mock eligibility, learner records, IndexedDB schema, UI layout or hosting architecture changed.
 - Independent editorial review remains pending; source lookup is not a substitute for final human approval.
+
+
+## iOS viewport and Robot Buddy settings follow-up (2026-12-10)
+
+- Re-measure viewport/header geometry several times after orientation changes and pageshow to avoid transient iOS Safari dimensions.
+- Keep the top header as a non-sticky flex item and the phone bottom navigation fixed to the viewport; reserve safe-area space in the internal page scroller.
+- Robot Buddy mute and progress-analysis actions derive the next state from their visible pressed state, persist the OFF state, stop event bubbling, and cancel pending idle/nudge timers when muted.
+- Service Worker UI cache: friendly-study-v88. Vocabulary data, learner progress and the fixed 10-word Flashcard rule are unchanged.
