@@ -3371,9 +3371,9 @@ function bindResponsiveHeaderLayout(){
   const clearProperties=(node,properties)=>node&&properties.forEach(property=>node.style.removeProperty(property));
   let refreshFrame=0;
   const syncViewportHeight=()=>{
-    const visualHeight=Number(window.visualViewport?.height||0);
-    const layoutHeight=Number(window.innerHeight||document.documentElement.clientHeight||0);
-    const height=visualHeight>0?visualHeight:layoutHeight;
+    // Use the layout viewport, not visualViewport: iOS Safari changes the latter
+    // while its browser chrome animates, which can desync fixed controls and hit targets.
+    const height=Number(window.innerHeight||document.documentElement.clientHeight||0);
     if(Number.isFinite(height)&&height>0){
       document.documentElement.style.setProperty('--app-viewport-height',`${Math.round(height)}px`);
     }
@@ -3519,8 +3519,10 @@ function bindEvents(){
   $('#quickHelpClose')?.addEventListener('click',()=>setQuickHelpOpen(false));
   $('#robotGearButton')?.addEventListener('click',event=>{event.stopPropagation();toggleRobotSettings();});
   $('#robotChatForm')?.addEventListener('submit',handleRobotInput);
-  $('#robotMuteToggle')?.addEventListener('click',toggleRobotMute);
-  $('#robotInsightsToggle')?.addEventListener('click',toggleRobotInsights);
+  // Capture the setting actions before the panel's delegated click/wake handlers.
+  // Stop propagation so a touch on a toggle cannot be reinterpreted as a panel action.
+  $('#robotMuteToggle')?.addEventListener('click',toggleRobotMute,true);
+  $('#robotInsightsToggle')?.addEventListener('click',toggleRobotInsights,true);
   $('#robotIdleNeedHelp')?.addEventListener('click',()=>{hideRobotIdleNudge();setQuickHelpOpen(true);});
   $('#robotIdleDismiss')?.addEventListener('click',()=>{hideRobotIdleNudge();robotIdleSnoozeUntil=Date.now()+600000;scheduleRobotIdle(600000);});
   $('#quickHelp')?.addEventListener('click',event=>{
@@ -5500,8 +5502,7 @@ function clearRobotProgressDashboards(){
 function toggleRobotInsights(event){
   event?.preventDefault?.();
   event?.stopPropagation?.();
-  const button=$('#robotInsightsToggle');
-  const nextEnabled=button?button.getAttribute('aria-pressed')!=='true':robotReadSettings().learningInsightsEnabled!==true;
+  const nextEnabled=robotReadSettings().learningInsightsEnabled!==true;
   robotSaveSettings({learningInsightsEnabled:nextEnabled});
   updateRobotInsightsToggle();
   if(!nextEnabled)clearRobotProgressDashboards();
@@ -5973,8 +5974,9 @@ function initializeRobotCompanion(){
 function toggleRobotMute(event){
   event?.preventDefault?.();
   event?.stopPropagation?.();
-  const button=$('#robotMuteToggle');
-  robotBuddyMuted=button?button.getAttribute('aria-pressed')!=='true':!robotBuddyMuted;
+  // Read persisted state so a late library initialization or stale DOM attribute
+  // cannot invert the user's requested action.
+  robotBuddyMuted=robotReadSettings().muted!==true;
   robotSaveSettings({muted:robotBuddyMuted});
   updateRobotMuteToggle();
   hideRobotIdleNudge();
