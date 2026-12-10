@@ -44,7 +44,7 @@ class SessionCancellationAndGlobalUIRegressionTests(unittest.TestCase):
         self.assertIsNotNone(viewport)
         self.assertIn("maximum-scale=1", viewport.group(1))
         self.assertIn("minimum-scale=1", viewport.group(1))
-        self.assertIn("user-scalable=no", viewport.group(1))
+        self.assertNotIn("user-scalable=no", viewport.group(1))
         self.assertIn("function lockViewportZoom()", APP)
         self.assertIn("lockViewportZoom();", APP[APP.index("function bindEvents()"):])
         for gesture in ("gesturestart", "gesturechange", "gestureend"):

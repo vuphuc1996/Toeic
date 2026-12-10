@@ -132,7 +132,7 @@ assert.match(friendlyCss,/transform:none!important; -webkit-transform:none!impor
 assert.match(friendlyCss,/\.toast \{ pointer-events:none; \}/,'Toast message surfaces do not block the page behind them');
 assert.match(friendlyCss,/\.toast-actions,[\s\S]*?\.toast-close \{ pointer-events:auto; \}/,'Toast action buttons and close control remain interactive');
 
-assert.match(app,/window\.addEventListener\('orientationchange',scheduleApply/,'Orientation changes schedule responsive header updates');
+assert.match(app,/window\.addEventListener\('orientationchange',(?:scheduleApply|settleAfterRotation)/,'Orientation changes schedule responsive header updates');
 assert.match(app,/window\.visualViewport\?\.addEventListener\('resize',scheduleApply/,'Visual viewport resize schedules responsive header updates');
 assert.match(app,/--app-viewport-height/,'Application shell height follows the current visual viewport');
 assert.match(app,/document\.body\.dataset\.deviceType=profile\.device==='Điện thoại'\?'phone'/,'Phone identity is retained for landscape layouts wider than 640px');

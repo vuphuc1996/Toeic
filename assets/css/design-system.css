@@ -648,12 +648,12 @@ body :where(.metric-card span, .metric-card small, .learning-card-footer small,
   line-height: var(--ds-line-caption);
 }
 body :where(.eyebrow, .panel-kicker, .field-label, .mock-mode-label,
-  .mock-result-section-heading .eyebrow, .detail-pill) {
+  .mock-result-section-heading .eyebrow, .source-badge, .detail-pill) {
   font-size: var(--ds-font-label) !important;
   line-height: 1.4;
   letter-spacing: .055em;
 }
-body :where(button:not(.row-action), input, select, textarea) {
+body :where(button, input, select, textarea) {
   font-family: inherit;
   font-size: max(var(--ds-font-control), 1em) !important;
 }
@@ -672,7 +672,7 @@ body :where(p, li, dd, dt, td, th, figcaption, summary, blockquote) {
   line-height: 1.58;
 }
 body :where(small, .muted, .eyebrow, .panel-kicker, .field-label,
-  .topic-tag, .pos-tag, .priority-pill,
+  .source-badge, .topic-tag, .pos-tag, .priority-pill,
   .reading-passage-label, .question-type, .quiz-kicker,
   .exercise-kicker, .toeic-part-meta, .sidebar-caption):not(.mobile-bottom-nav button small) {
   font-size: max(var(--ds-font-caption), 1em) !important;
@@ -1129,6 +1129,7 @@ body :where(
   .quiz-controls .field-label,.field-label,
   .quiz-counter,
   .quiz-kicker,
+  .read-only-label,
   .reading-card-meta,
   .reading-part-intro p,
   .reading-passage,
@@ -1178,6 +1179,7 @@ body :where(
   .robot-weak-area small,
   .robot-weak-area span,
   .robot-weak-area strong,
+  .row-action,
   .score-readiness-metrics small,.score-readiness-metrics span,
   .score-readiness-status,
   .sense-example-label,
@@ -1193,6 +1195,7 @@ body :where(
   .settings-shortcut-panel p,
   .sidebar-caption,
   .sidebar-version,
+  .source-badge,
   .text-button,
   .toast,
   .toeic-part-card>strong small,
@@ -1276,7 +1279,7 @@ body :where(.mock-mode-label, .mock-mode-tag, .mock-map-head strong,
   font-size: max(var(--ds-font-caption), 1em) !important;
   line-height: var(--ds-line-caption);
 }
-body :where(.reminder-popup-open, .mock-map-button,
+body :where(.row-action, .reminder-popup-open, .mock-map-button,
   .mock-map-actions button, .mock-audio-button, .mock-flag-button,
   .mock-exam-bottom button, .mock-submit-button, .global-search input) {
   font-size: var(--ds-font-button) !important;
@@ -1515,10 +1518,10 @@ body :where(.page-heading .muted, .panel-header .muted, .learning-card > p,
   line-height: 1.62;
 }
 body :where(.eyebrow, .panel-kicker, .field-label, .nav-group-label,
-  .cefr-badge, .detail-pill) {
+  .source-badge, .cefr-badge, .detail-pill) {
   font-size: var(--ds-font-label) !important;
 }
-body :where(button:not(.row-action), input, select, textarea) {
+body :where(button, input, select, textarea) {
   font-size: max(var(--ds-font-control), 1em) !important;
   font-family: inherit;
 }
@@ -2144,7 +2147,7 @@ body #page-dictionary .topic-disc-heading-line > .topic-disc-count {
 }
 body #page-dictionary .dictionary-word-badges .source-badge,
 body #page-dictionary .dictionary-word-badges .cefr-badge {
-  font-size:var(--ds-font-meta)!important;
+  font-size:var(--ds-font-meta);
   line-height:1.25;
   font-weight:700;
 }

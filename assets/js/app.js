@@ -3106,6 +3106,14 @@ function renderFlashDailyGoal(stats=flashStats()){
   ?'Bạn đã hoàn thành mục tiêu 10 từ hôm nay. Hãy duy trì nhịp học vừa sức nhé.'
   :`Còn ${dailyTarget-stats.today} từ để hoàn thành mục tiêu hôm nay.`;
 }
+function renderFlashHome(){
+ const stats=flashStats();
+ $('#flashKnownCount').textContent=stats.known.toLocaleString('vi-VN');
+ $('#flashDueCount').textContent=stats.due.toLocaleString('vi-VN');
+ $('#flashStreakCount').textContent=stats.today.toLocaleString('vi-VN');
+ $('#flashcardMasteryLabel').textContent=stats.known.toLocaleString('vi-VN')+' từ đã ghi nhớ';
+ renderFlashDailyGoal(stats);
+}
 function renderFlashTopicPicker(){
  const categories=[
   {id:'ALL',label:'Học tổng hợp',description:'Kết hợp từ mới, từ yếu và từ đến hạn theo lịch ghi nhớ.'},
@@ -3113,12 +3121,12 @@ function renderFlashTopicPicker(){
   ...FLASH_TOPIC_GROUPS
  ];
  const groupIcons={SALES:'marketing',SUPPLY_CHAIN:'shipping',INSURANCE:'finance',MANUFACTURING:'facility',COMPLAINTS:'customer',PUBLIC_RELATIONS:'communication',RESEARCH:'technology',ENERGY:'environment',SAFETY:'health',PUBLIC_SERVICE:'legal',MEDIA:'event',PROJECT:'business'};
- const cards=categories.map(category=>{
-  const count=flashTopicCandidates(category.id).length;
-  const symbol=category.id==='ALL'?'all':(TOPIC_ICON_BY_ID[category.id]||groupIcons[category.id]||'office');
-  return '<button type="button" class="flash-topic-card" data-flash-picker-topic="'+escapeHtml(category.id)+'" data-flash-topic="'+escapeHtml(category.id)+'"'+(count<1?' disabled':'')+'>'+
+ const cards=categories.map(c=>{
+  const count=flashTopicCandidates(c.id).length;
+  const symbol=c.id==='ALL'?'all':(TOPIC_ICON_BY_ID[c.id]||groupIcons[c.id]||'office');
+  return '<button type="button" class="flash-topic-card" data-flash-picker-topic="'+escapeHtml(c.id)+'" data-flash-topic="'+escapeHtml(c.id)+'"'+(count<1?' disabled':'')+'>'+
    '<span class="flash-topic-image" aria-hidden="true">'+icon('topic-'+symbol)+'</span>'+
-   '<span class="flash-topic-copy"><strong>'+escapeHtml(category.label)+'</strong><small>'+count.toLocaleString('vi-VN')+' từ · '+escapeHtml(category.description||'Học từ vựng theo ngữ cảnh TOEIC.')+'</small></span>'+
+   '<span class="flash-topic-copy"><strong>'+escapeHtml(c.label)+'</strong><small>'+count.toLocaleString('vi-VN')+' từ · '+escapeHtml(c.description||'Học từ vựng theo ngữ cảnh TOEIC.')+'</small></span>'+
    '<span class="flash-topic-arrow" aria-hidden="true">'+icon('arrow-right')+'</span></button>';
  }).join('');
  const layer=$('#modalLayer');
@@ -3129,6 +3137,10 @@ function renderFlashTopicPicker(){
  $('#closeModal').hidden=false;
  $('#modalContent').innerHTML='<div class="flash-topic-picker"><p class="flash-topic-picker-intro">Mỗi phiên luôn có đúng 10 từ. Chọn một chủ đề hoặc dùng Học tổng hợp để kết hợp từ theo lịch ghi nhớ.</p><label class="field search-field flash-topic-search"><span aria-hidden="true">'+icon('search','ui-icon')+'</span><input id="flashTopicSearch" type="search" aria-label="Tìm chủ đề Flashcard" placeholder="Tìm Office, Banking, Travel..." autocomplete="off"></label><div class="flash-topic-grid" id="flashTopicGrid">'+cards+'</div><p class="flash-topic-picker-empty" id="flashTopicPickerEmpty" hidden>Không tìm thấy chủ đề phù hợp. Hãy thử từ khóa khác.</p></div>';
  showModalLayer();
+ $('#flashTopicGrid')?.addEventListener('click',e=>{
+   const topic=e.target.closest('[data-flash-picker-topic]');
+   if(topic&&!topic.disabled)openFlashTopicPreview(topic.dataset.flashPickerTopic);
+ });
  requestAnimationFrame(()=>$('#flashTopicSearch')?.focus({preventScroll:true}));
 }
 function filterFlashTopicPicker(){
@@ -3142,15 +3154,6 @@ function filterFlashTopicPicker(){
   if(match)visible++;
  });
  if(empty)empty.hidden=visible>0;
-}
-
-function renderFlashHome(){
- const stats=flashStats();
- $('#flashKnownCount').textContent=stats.known.toLocaleString('vi-VN');
- $('#flashDueCount').textContent=stats.due.toLocaleString('vi-VN');
- $('#flashStreakCount').textContent=stats.today.toLocaleString('vi-VN');
- $('#flashcardMasteryLabel').textContent=stats.known.toLocaleString('vi-VN')+' từ đã ghi nhớ';
- renderFlashDailyGoal(stats);
 }
 function flashRankedPool(topic='ALL',excludeIds=[]){
  const now=Date.now();
@@ -3655,10 +3658,6 @@ function bindEvents(){
   $('#flashStudyAllButton')?.addEventListener('click',()=>openFlashTopicPreview('ALL'));
   $('#flashChooseTopicButton')?.addEventListener('click',renderFlashTopicPicker);
   $('#modalContent')?.addEventListener('input',e=>{if(e.target?.id==='flashTopicSearch')filterFlashTopicPicker();});
-  $('#modalContent')?.addEventListener('click',e=>{
-    const topic=e.target.closest('[data-flash-picker-topic]');
-    if(topic&&!topic.disabled)openFlashTopicPreview(topic.dataset.flashPickerTopic);
-  });
   $('#flashcardStage')?.addEventListener('click',e=>{
     const speak=e.target.closest('[data-flash-speak]');
     if(speak){e.stopPropagation();speakText(speak.dataset.flashSpeak,null,'',state.settings.tts?.defaultGender||'female');return;}
