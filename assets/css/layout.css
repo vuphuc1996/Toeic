@@ -143,6 +143,7 @@ body.install-invite-open {
 }
 
 .sidebar-bottom {
+  margin-top: auto;
   padding-top: var(--ds-space-3);
   border-top: 1px solid var(--ds-color-border);
 }
@@ -348,6 +349,14 @@ body.install-invite-open {
   margin: 0 auto;
   padding: var(--ds-space-6) var(--ds-page-gutter) var(--ds-space-10);
   flex: 1 1 auto;
+}
+
+.word-canvas,
+.reading-passage,
+.sentence-completion-display,
+.field textarea,
+.robot-chat-bubble p {
+  overflow-wrap: anywhere;
 }
 
 .page {
