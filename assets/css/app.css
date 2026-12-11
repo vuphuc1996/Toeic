@@ -762,17 +762,17 @@
   #page-dashboard.page.active{display:flex;flex-direction:column;gap:0;min-width:0}
   .page-stack{max-width:none;padding:22px 32px 24px}
   .figma-dashboard-heading{height:63px;min-height:63px;display:flex;align-items:center;justify-content:space-between;gap:16px;min-width:0}
-  .figma-dashboard-heading h1{margin:0;color:var(--ds-color-desktop-ink);font:700 32px/39px var(--ds-font-family-desktop);letter-spacing:-1.15px}
-  .figma-dashboard-heading p{margin:4px 0 0;color:var(--ds-color-desktop-muted);font:400 14px/20px var(--ds-font-family-desktop)}
-  .figma-dashboard-date{display:inline-flex;flex:0 0 auto;align-items:center;gap:7px;min-height:31px;padding:0 10px;border:1px solid var(--ds-color-desktop-border);border-radius:var(--ds-radius-desktop-button);background:var(--ds-color-surface);color:var(--ds-color-desktop-muted);font:400 12px/17px var(--ds-font-family-desktop);white-space:nowrap}
+  .figma-dashboard-heading h1{margin:0;color:var(--ds-color-desktop-ink);font:700 var(--ds-font-desktop-hero)/39px var(--ds-font-family-desktop);letter-spacing:-1.15px}
+  .figma-dashboard-heading p{margin:4px 0 0;color:var(--ds-color-desktop-muted);font:400 var(--ds-font-desktop-base)/20px var(--ds-font-family-desktop)}
+  .figma-dashboard-date{display:inline-flex;flex:0 0 auto;align-items:center;gap:7px;min-height:31px;padding:0 10px;border:1px solid var(--ds-color-desktop-border);border-radius:var(--ds-radius-desktop-button);background:var(--ds-color-surface);color:var(--ds-color-desktop-muted);font:400 var(--ds-font-desktop-sm)/17px var(--ds-font-family-desktop);white-space:nowrap}
   .figma-dashboard-date time{padding-left:5px;border-left:1px solid var(--ds-color-desktop-border)}
-  .figma-info-icon{display:inline-flex;width:15px;height:15px;align-items:center;justify-content:center;border:1px solid var(--ds-color-desktop-info-border);border-radius:50%;color:var(--ds-color-desktop-muted);font:600 10px/1 var(--ds-font-family-desktop)}
+  .figma-info-icon{display:inline-flex;width:15px;height:15px;align-items:center;justify-content:center;border:1px solid var(--ds-color-desktop-info-border);border-radius:50%;color:var(--ds-color-desktop-muted);font:600 var(--ds-font-desktop-micro)/1 var(--ds-font-family-desktop)}
   .figma-dashboard-row{display:grid;grid-template-columns:minmax(0,1.518fr) minmax(0,1fr);gap:16px;width:100%;min-width:0}
   .figma-dashboard-row-primary,.figma-dashboard-row-secondary{height:226px;min-height:226px}
   .figma-card{min-width:0;overflow:hidden;padding:17px 20px;border:1px solid var(--ds-color-desktop-border);border-radius:var(--ds-radius-desktop-panel);background:var(--ds-color-surface);box-shadow:var(--ds-shadow-desktop-card)}
   .figma-card-title-row{display:flex;min-width:0;align-items:center;justify-content:space-between;gap:10px}
-  .figma-card-title-row>strong{color:var(--ds-color-desktop-ink);font:600 16px/22px var(--ds-font-family-desktop);letter-spacing:-.16px}
-  .figma-chip{display:inline-flex;height:26px;flex:0 0 auto;align-items:center;justify-content:center;gap:6px;padding:0 8px;border-radius:var(--ds-radius-desktop-xs);background:var(--ds-color-desktop-chip);color:var(--ds-color-desktop-muted);font:500 11px/15px var(--ds-font-family-desktop);white-space:nowrap}
+  .figma-card-title-row>strong{color:var(--ds-color-desktop-ink);font:600 var(--ds-font-desktop-card)/22px var(--ds-font-family-desktop);letter-spacing:-.16px}
+  .figma-chip{display:inline-flex;height:26px;flex:0 0 auto;align-items:center;justify-content:center;gap:6px;padding:0 8px;border-radius:var(--ds-radius-desktop-xs);background:var(--ds-color-desktop-chip);color:var(--ds-color-desktop-muted);font:500 var(--ds-font-desktop-xs)/15px var(--ds-font-family-desktop);white-space:nowrap}
   .figma-inline-icon{display:inline-block;width:15px;height:15px;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
   .figma-toeic-card{height:226px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ds-color-surface);background:var(--ds-color-desktop-brand-deep);border-color:var(--ds-color-desktop-hero-border);box-shadow:none}
   .figma-toeic-card .figma-card-title-row>strong{color:var(--ds-color-surface)}
@@ -781,20 +781,20 @@
   .figma-toeic-score-row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
   .figma-toeic-score-copy{display:flex;min-width:0;flex-direction:column;gap:1px}
   .figma-toeic-score-line{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px}
-  .figma-toeic-score-line strong{color:var(--ds-color-surface);font:700 42px/48px var(--ds-font-family-desktop);letter-spacing:-1.9px;font-variant-numeric:tabular-nums}
-  .figma-toeic-score-line span{color:var(--ds-color-desktop-hero-eyebrow);font:400 12px/17px var(--ds-font-family-desktop)}
-  .figma-toeic-score-copy>small{color:var(--ds-color-desktop-hero-copy);font:400 11px/15px var(--ds-font-family-desktop)}
-  .figma-toeic-last-test{display:inline-flex;flex:0 0 auto;align-items:center;gap:6px;color:var(--ds-color-desktop-hero-eyebrow);font:400 12px/17px var(--ds-font-family-desktop);white-space:nowrap}
+  .figma-toeic-score-line strong{color:var(--ds-color-surface);font:700 var(--ds-font-desktop-score-display)/48px var(--ds-font-family-desktop);letter-spacing:-1.9px;font-variant-numeric:tabular-nums}
+  .figma-toeic-score-line span{color:var(--ds-color-desktop-hero-eyebrow);font:400 var(--ds-font-desktop-sm)/17px var(--ds-font-family-desktop)}
+  .figma-toeic-score-copy>small{color:var(--ds-color-desktop-hero-copy);font:400 var(--ds-font-desktop-xs)/15px var(--ds-font-family-desktop)}
+  .figma-toeic-last-test{display:inline-flex;flex:0 0 auto;align-items:center;gap:6px;color:var(--ds-color-desktop-hero-eyebrow);font:400 var(--ds-font-desktop-sm)/17px var(--ds-font-family-desktop);white-space:nowrap}
   .figma-toeic-progress{width:100%;height:7px;overflow:hidden;border-radius:var(--ds-radius-desktop-track);background:var(--ds-color-desktop-hero-track)}
   .figma-toeic-progress>span{display:block;width:0;height:100%;border-radius:var(--ds-radius-desktop-track);background:var(--ds-color-desktop-hero-progress);transition:width 180ms ease}
   .figma-toeic-cefr{display:flex;flex-direction:column;gap:7px}
-  .figma-cefr-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;color:var(--ds-color-desktop-hero-eyebrow);font:400 12px/17px var(--ds-font-family-desktop)}
+  .figma-cefr-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;color:var(--ds-color-desktop-hero-eyebrow);font:400 var(--ds-font-desktop-sm)/17px var(--ds-font-family-desktop)}
   .figma-cefr-heading strong{color:var(--ds-color-surface);font-size:var(--ds-font-desktop-md);font-weight:600}
   .figma-cefr-levels{display:flex;align-items:center;gap:6px}
-  .figma-cefr-level{display:flex;height:27px;min-width:0;flex:1 1 0;align-items:center;justify-content:center;border-radius:var(--ds-radius-desktop-xs);background:var(--ds-color-desktop-hero-chip);color:var(--ds-color-desktop-hero-eyebrow);font:500 12px/16px var(--ds-font-family-desktop)}
+  .figma-cefr-level{display:flex;height:27px;min-width:0;flex:1 1 0;align-items:center;justify-content:center;border-radius:var(--ds-radius-desktop-xs);background:var(--ds-color-desktop-hero-chip);color:var(--ds-color-desktop-hero-eyebrow);font:500 var(--ds-font-desktop-sm)/16px var(--ds-font-family-desktop)}
   .figma-cefr-level.is-past{background:var(--ds-color-desktop-cefr-past);color:var(--ds-color-desktop-cefr-past-text)}
   .figma-cefr-level.is-current{background:var(--ds-color-desktop-cefr-current);color:var(--ds-color-desktop-brand-deep);font-weight:700}
-  .figma-cefr-note{color:var(--ds-color-desktop-hero-eyebrow);font:400 10px/13px var(--ds-font-family-desktop)}
+  .figma-cefr-note{color:var(--ds-color-desktop-hero-eyebrow);font:400 var(--ds-font-desktop-micro)/13px var(--ds-font-family-desktop)}
   .figma-goal-card{height:226px;display:flex;flex-direction:column;justify-content:space-between}
   .figma-goal-content{display:flex;min-height:133px;align-items:center;gap:18px}
   .figma-goal-ring{position:relative;display:flex;width:112px;height:112px;flex:0 0 112px;align-items:center;justify-content:center}
@@ -803,53 +803,53 @@
   .figma-goal-ring-base{stroke:var(--ds-color-desktop-ring-track)}
   .figma-goal-ring-progress{stroke:var(--ds-color-desktop-brand);stroke-linecap:round;stroke-dasharray:301.593;stroke-dashoffset:301.593;transform:rotate(-90deg);transform-origin:56px 56px;transition:stroke-dashoffset 180ms ease}
   .figma-goal-ring-copy{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center}
-  .figma-goal-ring-copy strong{color:var(--ds-color-desktop-ink);font:700 29px/33px var(--ds-font-family-desktop);letter-spacing:-.9px;font-variant-numeric:tabular-nums}
-  .figma-goal-ring-copy span{color:var(--ds-color-desktop-muted);font:400 11px/15px var(--ds-font-family-desktop)}
+  .figma-goal-ring-copy strong{color:var(--ds-color-desktop-ink);font:700 var(--ds-font-desktop-ring-display)/33px var(--ds-font-family-desktop);letter-spacing:-.9px;font-variant-numeric:tabular-nums}
+  .figma-goal-ring-copy span{color:var(--ds-color-desktop-muted);font:400 var(--ds-font-desktop-xs)/15px var(--ds-font-family-desktop)}
   .figma-goal-copy{display:flex;min-width:0;flex:1 1 auto;flex-direction:column;align-items:flex-start;gap:8px;white-space:normal}
-  .figma-goal-copy>strong{color:var(--ds-color-desktop-ink);font:600 15px/20px var(--ds-font-family-desktop);letter-spacing:-.2px}
-  .figma-goal-copy>p{margin:0;color:var(--ds-color-desktop-muted);font:400 12px/17px var(--ds-font-family-desktop)}
-  .figma-primary-action{display:inline-flex;min-height:35px;align-items:center;justify-content:center;gap:8px;padding:0 11px;border:1px solid var(--ds-color-desktop-brand);border-radius:var(--ds-radius-desktop-button);background:var(--ds-color-desktop-brand);color:var(--ds-color-surface);font:600 12px/16px var(--ds-font-family-desktop);cursor:pointer}
+  .figma-goal-copy>strong{color:var(--ds-color-desktop-ink);font:600 var(--ds-font-desktop-lead)/20px var(--ds-font-family-desktop);letter-spacing:-.2px}
+  .figma-goal-copy>p{margin:0;color:var(--ds-color-desktop-muted);font:400 var(--ds-font-desktop-sm)/17px var(--ds-font-family-desktop)}
+  .figma-primary-action{display:inline-flex;min-height:35px;align-items:center;justify-content:center;gap:8px;padding:0 11px;border:1px solid var(--ds-color-desktop-brand);border-radius:var(--ds-radius-desktop-button);background:var(--ds-color-desktop-brand);color:var(--ds-color-surface);font:600 var(--ds-font-desktop-sm)/16px var(--ds-font-family-desktop);cursor:pointer}
   .figma-primary-action:hover{background:var(--ds-color-desktop-brand-hover)}
-  .figma-goal-footnote{color:var(--ds-color-desktop-muted);font:400 10px/14px var(--ds-font-family-desktop)}
+  .figma-goal-footnote{color:var(--ds-color-desktop-muted);font:400 var(--ds-font-desktop-micro)/14px var(--ds-font-family-desktop)}
   .figma-weekly-card{height:226px;display:flex;flex-direction:column;gap:8px;padding:15px 20px 12px}
   .figma-weekly-heading{min-height:34px}
   .figma-weekly-heading>div{display:flex;min-width:0;flex-direction:column;gap:3px}
-  .figma-weekly-heading>div>strong{color:var(--ds-color-desktop-ink);font:600 16px/22px var(--ds-font-family-desktop)}
-  .figma-weekly-heading>div>span{color:var(--ds-color-desktop-muted);font:400 12px/16px var(--ds-font-family-desktop)}
+  .figma-weekly-heading>div>strong{color:var(--ds-color-desktop-ink);font:600 var(--ds-font-desktop-card)/22px var(--ds-font-family-desktop)}
+  .figma-weekly-heading>div>span{color:var(--ds-color-desktop-muted);font:400 var(--ds-font-desktop-sm)/16px var(--ds-font-family-desktop)}
   .figma-week-range{height:28px;gap:7px;border:1px solid var(--ds-color-desktop-border);background:var(--ds-color-desktop-canvas)}
-  .figma-weekly-plot{position:relative;height:142px;min-height:142px;flex:0 0 142px;color:var(--ds-color-desktop-muted);font:400 10px/14px var(--ds-font-family-desktop)}
+  .figma-weekly-plot{position:relative;height:142px;min-height:142px;flex:0 0 142px;color:var(--ds-color-desktop-muted);font:400 var(--ds-font-desktop-micro)/14px var(--ds-font-family-desktop)}
   .figma-weekly-grid{position:absolute;inset:2px 0 21px;display:flex;flex-direction:column;justify-content:space-between}
   .figma-weekly-gridline{display:flex;height:1px;align-items:center;gap:9px}
   .figma-weekly-gridline>span{width:16px;flex:0 0 16px;text-align:right}
   .figma-weekly-gridline>i{height:1px;flex:1;background:var(--ds-color-desktop-chart-grid)}
   .figma-weekly-bars{position:absolute;inset:0 0 0 27px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}
   .figma-weekly-column{display:flex;min-width:0;flex-direction:column;align-items:center;justify-content:flex-end}
-  .figma-weekly-value{height:15px;color:var(--ds-color-desktop-brand);font:600 10px/15px var(--ds-font-family-desktop)}
+  .figma-weekly-value{height:15px;color:var(--ds-color-desktop-brand);font:600 var(--ds-font-desktop-micro)/15px var(--ds-font-family-desktop)}
   .figma-weekly-bar-area{display:flex;width:100%;height:101px;align-items:flex-end;justify-content:center}
   .figma-weekly-bar-area>i{display:block;width:min(30px,76%);min-height:0;border-radius:var(--ds-radius-desktop-track) 4px 0 0;background:var(--ds-color-desktop-weekly-bar)}
   .figma-weekly-bar-area>i.is-today{background:var(--ds-color-desktop-brand)}
-  .figma-weekly-day{display:flex;height:20px;align-items:flex-end;color:var(--ds-color-desktop-muted);font:400 10px/14px var(--ds-font-family-desktop)}
+  .figma-weekly-day{display:flex;height:20px;align-items:flex-end;color:var(--ds-color-desktop-muted);font:400 var(--ds-font-desktop-micro)/14px var(--ds-font-family-desktop)}
   .figma-weekly-day.is-today{color:var(--ds-color-desktop-brand);font-weight:700}
-  .figma-weekly-note{margin:-2px 0 0;color:var(--ds-color-desktop-hint);font:400 9px/12px var(--ds-font-family-desktop)}
+  .figma-weekly-note{margin:-2px 0 0;color:var(--ds-color-desktop-hint);font:400 var(--ds-font-desktop-xxs)/12px var(--ds-font-family-desktop)}
   .figma-dashboard-side-stack{display:flex;min-width:0;flex-direction:column;gap:12px}
   .figma-mini-card{height:107px;min-height:107px;display:flex;flex-direction:column;gap:7px;padding:13px 20px}
   .figma-mini-card .figma-card-title-row>strong{font-size:var(--ds-font-desktop-lead);line-height:21px}
-  .figma-text-action{display:inline-flex;align-items:center;gap:4px;padding:0;border:0;background:transparent;color:var(--ds-color-desktop-brand);font:600 12px/17px var(--ds-font-family-desktop);cursor:pointer}
-  .figma-mini-progress-copy{display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--ds-color-desktop-ink);font:400 12px/17px var(--ds-font-family-desktop)}
-  .figma-mini-progress-copy strong{color:var(--ds-color-desktop-muted);font:600 11px/15px var(--ds-font-family-desktop)}
+  .figma-text-action{display:inline-flex;align-items:center;gap:4px;padding:0;border:0;background:transparent;color:var(--ds-color-desktop-brand);font:600 var(--ds-font-desktop-sm)/17px var(--ds-font-family-desktop);cursor:pointer}
+  .figma-mini-progress-copy{display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--ds-color-desktop-ink);font:400 var(--ds-font-desktop-sm)/17px var(--ds-font-family-desktop)}
+  .figma-mini-progress-copy strong{color:var(--ds-color-desktop-muted);font:600 var(--ds-font-desktop-xs)/15px var(--ds-font-family-desktop)}
   .figma-mini-track,.figma-skill-track{display:block;width:100%;height:5px;overflow:hidden;border-radius:var(--ds-radius-desktop-track);background:var(--ds-color-desktop-skill-track)}
   .figma-mini-track>i,.figma-skill-track>i{display:block;width:0;height:100%;border-radius:var(--ds-radius-desktop-track);background:var(--ds-color-desktop-brand);transition:width 180ms ease}
-  .figma-mini-card>small{overflow:hidden;color:var(--ds-color-desktop-hint);font:400 10px/13px var(--ds-font-family-desktop);text-overflow:ellipsis;white-space:nowrap}
+  .figma-mini-card>small{overflow:hidden;color:var(--ds-color-desktop-hint);font:400 var(--ds-font-desktop-micro)/13px var(--ds-font-family-desktop);text-overflow:ellipsis;white-space:nowrap}
   .figma-review-row{display:flex;align-items:center;gap:9px}
   .figma-review-icon{display:flex;width:33px;height:33px;flex:0 0 33px;align-items:center;justify-content:center;border-radius:var(--ds-radius-desktop-button);background:var(--ds-color-desktop-surface-tint);color:var(--ds-color-desktop-brand)}
   .figma-review-icon .figma-inline-icon{width:16px;height:16px}
   .figma-review-row>span:last-child{display:flex;flex-direction:column;gap:1px}
-  .figma-review-row strong{color:var(--ds-color-desktop-ink);font:600 13px/17px var(--ds-font-family-desktop)}
-  .figma-review-row small{color:var(--ds-color-desktop-muted);font:400 11px/15px var(--ds-font-family-desktop)}
+  .figma-review-row strong{color:var(--ds-color-desktop-ink);font:600 var(--ds-font-desktop-md)/17px var(--ds-font-family-desktop)}
+  .figma-review-row small{color:var(--ds-color-desktop-muted);font:400 var(--ds-font-desktop-xs)/15px var(--ds-font-family-desktop)}
   .figma-skills-section{height:126px;min-height:126px;display:flex;flex-direction:column;gap:9px}
   .figma-skills-heading{display:flex;height:23px;min-height:23px;align-items:center;justify-content:space-between;gap:10px}
-  .figma-skills-heading>strong{color:var(--ds-color-desktop-ink);font:600 17px/23px var(--ds-font-family-desktop);letter-spacing:-.22px}
-  .figma-skills-heading>span{color:var(--ds-color-desktop-muted);font:400 12px/17px var(--ds-font-family-desktop)}
+  .figma-skills-heading>strong{color:var(--ds-color-desktop-ink);font:600 var(--ds-font-desktop-title)/23px var(--ds-font-family-desktop);letter-spacing:-.22px}
+  .figma-skills-heading>span{color:var(--ds-color-desktop-muted);font:400 var(--ds-font-desktop-sm)/17px var(--ds-font-family-desktop)}
   .figma-skill-grid{display:grid;height:94px;min-height:94px;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
   .figma-skill-card{display:flex;height:94px;min-width:0;flex-direction:column;justify-content:space-between;gap:8px;padding:12px 15px;border:1px solid var(--ds-color-desktop-border);border-radius:var(--ds-radius-desktop-skill);background:var(--ds-color-surface);text-align:left;box-shadow:var(--ds-shadow-desktop-card)}
   button.figma-skill-card{cursor:pointer}
@@ -858,12 +858,12 @@
   .figma-skill-title{display:flex;min-width:0;align-items:center;gap:9px}
   .figma-skill-icon{display:inline-flex;width:33px;height:33px;flex:0 0 33px;align-items:center;justify-content:center;border-radius:var(--ds-radius-desktop-button);background:var(--ds-color-desktop-surface-tint);color:var(--ds-color-desktop-brand)}
   .figma-skill-title>span:last-child{display:flex;min-width:0;flex-direction:column;gap:1px}
-  .figma-skill-title strong{color:var(--ds-color-desktop-ink);font:600 13px/17px var(--ds-font-family-desktop)}
-  .figma-skill-title small{color:var(--ds-color-desktop-muted);font:400 11px/15px var(--ds-font-family-desktop)}
-  .figma-skill-card-top>b{color:var(--ds-color-desktop-ink);font:600 19px/25px var(--ds-font-family-desktop);letter-spacing:-.43px;font-variant-numeric:tabular-nums}
+  .figma-skill-title strong{color:var(--ds-color-desktop-ink);font:600 var(--ds-font-desktop-md)/17px var(--ds-font-family-desktop)}
+  .figma-skill-title small{color:var(--ds-color-desktop-muted);font:400 var(--ds-font-desktop-xs)/15px var(--ds-font-family-desktop)}
+  .figma-skill-card-top>b{color:var(--ds-color-desktop-ink);font:600 var(--ds-font-desktop-skill-display)/25px var(--ds-font-family-desktop);letter-spacing:-.43px;font-variant-numeric:tabular-nums}
   .figma-skill-track{height:5px;background:var(--ds-color-desktop-skill-track)}
   .figma-skill-track>i{background:var(--ds-color-desktop-skill-bar)}
-  .figma-skill-card>small{min-height:12px;overflow:hidden;color:var(--ds-color-desktop-hint);font:400 9px/12px var(--ds-font-family-desktop);text-overflow:ellipsis;white-space:nowrap}
+  .figma-skill-card>small{min-height:12px;overflow:hidden;color:var(--ds-color-desktop-hint);font:400 var(--ds-font-desktop-xxs)/12px var(--ds-font-family-desktop);text-overflow:ellipsis;white-space:nowrap}
   .figma-skill-card.is-unavailable{background:var(--ds-color-desktop-disabled-surface)}
   .figma-skill-card.is-unavailable .figma-skill-icon{background:var(--ds-color-desktop-disabled-icon);color:var(--ds-color-desktop-disabled-muted)}
   .figma-skill-card.is-unavailable .figma-skill-title strong,.figma-skill-card.is-unavailable .figma-skill-card-top>b{color:var(--ds-color-desktop-disabled-ink)}
@@ -872,14 +872,14 @@
   .robot-launcher-figma-art{position:absolute;top:4px;left:4px;display:block;width:92px;height:66px;border-radius:var(--ds-radius-desktop-card);background:var(--ds-color-desktop-robot-canvas)}
   .robot-launcher-figma-art-bg{position:absolute;inset:0}
   .robot-launcher-figma-art-bg>svg{position:absolute;top:-5px;left:5px;width:83px;height:76px}
-  .quick-help-launcher::after{content:"Robot Buddy";position:absolute;top:73px;left:0;display:block;width:100%;color:var(--ds-color-desktop-brand);text-align:center;font:700 11px/15px var(--ds-font-family-desktop)}
+  .quick-help-launcher::after{content:"Robot Buddy";position:absolute;top:73px;left:0;display:block;width:100%;color:var(--ds-color-desktop-brand);text-align:center;font:700 var(--ds-font-desktop-xs)/15px var(--ds-font-family-desktop)}
   .quick-help-launcher .robot-update-dot{display:none}
   .robot-buddy-panel{right:0;bottom:104px;width:388px;height:550px;max-width:min(388px,calc(100vw - 32px));max-height:min(550px,calc(100dvh - 132px));border:1px solid var(--ds-color-desktop-panel-border);border-radius:var(--ds-radius-desktop-lg);background:var(--ds-color-surface);box-shadow:var(--ds-shadow-desktop-panel-float)}
   .robot-buddy-header{padding:12px 14px;border-bottom:1px solid var(--ds-color-desktop-border);background:var(--ds-color-surface)}
   .robot-chat-shell{min-height:0;flex:1 1 auto}
   .robot-chat-log{min-height:0;background:var(--ds-color-surface)}
   .robot-quick-prompts{min-height:52px;align-items:center;padding:8px 12px;border-top:1px solid var(--ds-color-desktop-border);background:var(--ds-color-surface)}
-  .robot-prompt-chip{min-height:32px;border-color:var(--ds-color-desktop-launcher-border);border-radius:var(--ds-radius-desktop-panel);background:var(--ds-color-desktop-robot-prompt);color:var(--ds-color-desktop-brand);font:600 11px/15px var(--ds-font-family-desktop)}
+  .robot-prompt-chip{min-height:32px;border-color:var(--ds-color-desktop-launcher-border);border-radius:var(--ds-radius-desktop-panel);background:var(--ds-color-desktop-robot-prompt);color:var(--ds-color-desktop-brand);font:600 var(--ds-font-desktop-xs)/15px var(--ds-font-family-desktop)}
   .robot-prompt-chip-back{border-color:transparent;background:transparent;color:var(--ds-color-desktop-brand)}
 }
 @media screen and (min-width:1200px) and (prefers-reduced-motion:reduce){
