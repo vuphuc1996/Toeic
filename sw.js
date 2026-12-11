@@ -1,5 +1,5 @@
 const VERSION = '2.96.6';
-const UI_CACHE_REVISION = 'figma-dashboard-sample-v2';
+const UI_CACHE_REVISION = 'figma-desktop-v2';
 const CACHE_NAME = `toeic-vocab-github-only-v${VERSION}-${UI_CACHE_REVISION}`;
 const OLD_CACHE_PREFIX = 'toeic-vocab-github-only-v';
 
