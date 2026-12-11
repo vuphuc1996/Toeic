@@ -931,6 +931,7 @@ export function setQuickHelpOpen(open) {
   launcher.classList.toggle('is-open', Boolean(open));
   launcher.title = open ? 'Ẩn Robot Buddy' : 'Mở Robot Buddy';
   if (open) {
+    restoreRobotTopicMenu();
     clearBackgroundToasts({ includeEphemeral: false });
     hideRobotIdleNudge();
     wakeRobotBuddy();
