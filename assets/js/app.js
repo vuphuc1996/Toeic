@@ -73,7 +73,7 @@ import {
   renderDeviceGreeting,
   updateDate
 } from './ui/shell.js?__release=2.96.6';
-import { updateOverview, renderToeicPartInsights, renderLearningObjectiveProgress, renderRecallQueue, openRecallItem, saveObjectivePractice } from './ui/dashboard.js?__release=2.96.6';
+import { updateOverview, renderToeicPartInsights, renderLearningObjectiveProgress, renderRecallQueue, renderDashboardFigmaOverview, openRecallItem, saveObjectivePractice } from './ui/dashboard.js?__release=2.96.6';
 import { populateFilters, syncTopicShowcaseSelection, renderTopicShowcase, renderDictionaryAlphabet, renderDictionary, goToLetter } from './ui/dictionary.js?__release=2.96.6';
 import {
   renderFlashHome,
@@ -177,6 +177,8 @@ import {
   handleRobotChoice,
   handleRobotCommand,
   handleRobotInput,
+  showRobotChatBackButton,
+  restoreRobotTopicMenu,
   initializeRobotCompanion,
   toggleRobotMute,
   toggleRobotInsights,
@@ -199,6 +201,7 @@ registerUiHandlers({
   renderToeicPartInsights,
   renderLearningObjectiveProgress,
   renderRecallQueue,
+  renderDashboardFigmaOverview,
   updateOverview,
   navigate,
   saveMockStorage,
@@ -471,6 +474,11 @@ function bindEvents(){
       toggleRobotPrompts();
       return;
     }
+    const back = event.target.closest('[data-robot-back]');
+    if (back) {
+      restoreRobotTopicMenu();
+      return;
+    }
     const choice = event.target.closest('[data-robot-choice]');
     if (choice) {
       handleRobotChoice(choice.dataset.robotChoice);
@@ -479,6 +487,7 @@ function bindEvents(){
     const prompt = event.target.closest('[data-robot-prompt]');
     if (prompt) {
       closeRobotPrompts();
+      if (prompt.dataset.robotTopic === 'true') showRobotChatBackButton();
       sendRobotMessage(prompt.dataset.robotPrompt);
       return;
     }
