@@ -7,6 +7,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="application-name" content="TOEIC Dictionary">
   <meta name="app-release" content="2.96.6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <meta name="description" content="Từ điển TOEIC A–Z, Smart Practice, Grammar, Reading, Listening và phát âm – không gian học tập ngoại tuyến.">
   <meta property="og:title" content="TOEIC Dictionary v2.96.6 – Friendly Study">
   <meta property="og:description" content="Từ điển TOEIC A–Z, Flashcard 10 từ, Luyện tập Part 5, Ngữ pháp, Đọc hiểu, Nghe hiểu và Thi thử TOEIC.">
@@ -156,6 +159,72 @@
 
       <div class="page-stack" id="page-content" tabindex="-1">
         <section class="page active" id="page-dashboard">
+<div class="figma-dashboard-desktop" aria-label="Tổng quan học tập">
+  <header class="figma-dashboard-heading">
+    <div><h1>Chào bạn!</h1><p>Hôm nay, bạn muốn luyện kỹ năng nào?</p></div>
+    <div class="figma-dashboard-date"><span class="figma-info-icon" aria-hidden="true">i</span><span>Dữ liệu học tập trên thiết bị</span><time id="dashboardTodayLabel"></time></div>
+  </header>
+  <div class="figma-dashboard-row figma-dashboard-row-primary">
+    <section class="figma-card figma-toeic-card" aria-label="Tiến độ luyện TOEIC">
+      <div class="figma-toeic-intro">
+        <div class="figma-card-title-row"><strong>Tiến độ luyện TOEIC</strong><span class="figma-chip figma-chip-dark">TOEIC Listening &amp; Reading</span></div>
+        <div class="figma-toeic-score-row">
+          <div class="figma-toeic-score-copy"><div class="figma-toeic-score-line"><strong id="dashboardMockAccuracy">—</strong><span id="dashboardMockAccuracyDetail">Chưa có bài thi thử hoàn thành</span></div><small id="dashboardMockAccuracyNote">Tỷ lệ đúng bài thi thử gần nhất · không phải điểm TOEIC quy đổi</small></div>
+          <span class="figma-toeic-last-test"><svg class="figma-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7l4 4v13H7zM14 3.5v4h4M9.5 12h6M9.5 16h6"/></svg>Bài thi thử gần nhất</span>
+        </div>
+        <div class="figma-toeic-progress" id="dashboardMockAccuracyTrack" role="progressbar" aria-label="Tỷ lệ đúng bài thi thử gần nhất" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="dashboardMockAccuracyBar"></span></div>
+      </div>
+      <div class="figma-toeic-cefr">
+        <div class="figma-cefr-heading"><strong>Mức tham chiếu từ vựng</strong><span id="dashboardLearningBand">Chưa đủ dữ liệu</span></div>
+        <div class="figma-cefr-levels" id="dashboardCefrLevels" aria-label="Mức tham chiếu từ vựng A1 đến C2">
+          <span class="figma-cefr-level" data-level="A1">A1</span><span class="figma-cefr-level" data-level="A2">A2</span><span class="figma-cefr-level" data-level="B1">B1</span><span class="figma-cefr-level" data-level="B2">B2</span><span class="figma-cefr-level" data-level="C1">C1</span><span class="figma-cefr-level" data-level="C2">C2</span>
+        </div>
+        <small class="figma-cefr-note" id="dashboardLearningBandNote">Chỉ số tham chiếu nội bộ từ dữ liệu ôn từ vựng, không phải chứng nhận CEFR.</small>
+      </div>
+    </section>
+    <section class="figma-card figma-goal-card" aria-label="Mục tiêu học tập hôm nay">
+      <div class="figma-card-title-row"><strong>Mục tiêu hôm nay</strong><span class="figma-chip"><svg class="figma-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 10h17"/></svg>Hôm nay</span></div>
+      <div class="figma-goal-content">
+        <div class="figma-goal-ring" id="dashboardDailyGoalTrack" role="progressbar" aria-label="Mục tiêu Flashcard 10 từ mỗi ngày" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0">
+          <svg viewBox="0 0 112 112" aria-hidden="true"><circle class="figma-goal-ring-base" cx="56" cy="56" r="48"></circle><circle class="figma-goal-ring-progress" id="dashboardDailyGoalRing" cx="56" cy="56" r="48"></circle></svg>
+          <div class="figma-goal-ring-copy"><strong id="dashboardDailyCount">0</strong><span id="dashboardDailyCountLabel">/ 10 từ</span></div>
+        </div>
+        <div class="figma-goal-copy"><strong id="dashboardDailyHeadline">Mục tiêu 10 từ mỗi ngày</strong><p id="dashboardDailyDescription">Tiến độ lấy từ lần xem Flashcard được lưu trên thiết bị.</p><button type="button" class="figma-primary-action" id="dashboardDailyAction" data-go="flashcards">Tiếp tục học <svg class="figma-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div>
+      </div>
+      <div class="figma-goal-footnote" id="dashboardDailyDueNote">Mỗi phiên Flashcard luôn có đúng 10 từ.</div>
+    </section>
+  </div>
+  <div class="figma-dashboard-row figma-dashboard-row-secondary">
+    <section class="figma-card figma-weekly-card" aria-label="Hoạt động học trong tuần">
+      <div class="figma-card-title-row figma-weekly-heading"><div><strong>Hoạt động học trong tuần</strong><span id="dashboardWeeklySummary">Đang tổng hợp dữ liệu Flashcard…</span></div><span class="figma-chip figma-week-range"><svg class="figma-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 10h17"/></svg><time id="dashboardWeeklyDate"></time></span></div>
+      <div class="figma-weekly-plot" id="dashboardWeeklyPlot" role="img" aria-label="Số từ Flashcard có lần xem gần nhất trong bảy ngày gần đây"></div>
+      <p class="figma-weekly-note">Đếm số từ có lần xem Flashcard gần nhất trong từng ngày; không phải thời lượng học.</p>
+    </section>
+    <div class="figma-dashboard-side-stack">
+      <section class="figma-card figma-mini-card" aria-label="Lộ trình học">
+        <div class="figma-card-title-row"><strong>Lộ trình học</strong><button type="button" class="figma-text-action" data-go="foundation">Xem lộ trình <svg class="figma-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div>
+        <div class="figma-mini-progress-copy"><span id="dashboardRoadmapLabel">Lộ trình hiện tại</span><strong id="dashboardRoadmapCount">Chưa có dữ liệu</strong></div>
+        <div class="figma-mini-track" id="dashboardRoadmapTrack" role="progressbar" aria-label="Tiến độ lộ trình học" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="dashboardRoadmapBar"></i></div>
+        <small id="dashboardRoadmapHint">Tiến độ sẽ cập nhật khi có bài học được ghi nhận.</small>
+      </section>
+      <section class="figma-card figma-mini-card figma-review-card" aria-label="Ôn tập từ vựng">
+        <div class="figma-card-title-row"><strong>Ôn tập từ vựng</strong><button type="button" class="figma-text-action" data-go="flashcards">Ôn ngay <svg class="figma-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div>
+        <div class="figma-review-row"><span class="figma-review-icon"><svg class="figma-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v7l4 2M20.5 12a8.5 8.5 0 1 1-2.5-6M20.5 4.5v5h-5"/></svg></span><span><strong id="dashboardReviewCount">0 từ đến hạn</strong><small id="dashboardReviewHint">Số từ theo lịch Flashcard.</small></span></div>
+      </section>
+    </div>
+  </div>
+  <section class="figma-skills-section" aria-label="Tiến độ theo kỹ năng">
+    <div class="figma-skills-heading"><strong>Tiến độ theo kỹ năng</strong><span>Tỷ lệ hoàn thành bài luyện có dữ liệu</span></div>
+    <div class="figma-skill-grid">
+      <button type="button" class="figma-skill-card" data-go="listening" aria-label="Mở Nghe hiểu"><span class="figma-skill-card-top"><span class="figma-skill-title"><span class="figma-skill-icon"><svg class="figma-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1M4 13h2a2 2 0 0 1 2 2v3H6a2 2 0 0 1-2-2zM20 13h-2a2 2 0 0 0-2 2v3h2a2 2 0 0 0 2-2z"/></svg></span><span><strong>Nghe</strong><small>Listening</small></span></span><b id="dashboardListeningPercent">—</b></span><span class="figma-skill-track"><i id="dashboardListeningBar"></i></span><small id="dashboardListeningMeta">Chưa có dữ liệu</small></button>
+      <button type="button" class="figma-skill-card" data-go="reading" aria-label="Mở Đọc hiểu"><span class="figma-skill-card-top"><span class="figma-skill-title"><span class="figma-skill-icon"><svg class="figma-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h8l4 4V20H6zM14 3.5v4h4M9 12h6M9 16h6"/></svg></span><span><strong>Đọc</strong><small>Reading</small></span></span><b id="dashboardReadingPercent">—</b></span><span class="figma-skill-track"><i id="dashboardReadingBar"></i></span><small id="dashboardReadingMeta">Chưa có dữ liệu</small></button>
+      <div class="figma-skill-card is-unavailable" aria-label="Nói, chưa có dữ liệu"><span class="figma-skill-card-top"><span class="figma-skill-title"><span class="figma-skill-icon"><svg class="figma-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7a4 4 0 1 1 8 0v4a4 4 0 0 1-8 0M6 13a6 6 0 0 0 12 0M12 19v3M8 22h8"/></svg></span><span><strong>Nói</strong><small>Speaking</small></span></span><b id="dashboardSpeakingPercent">—</b></span><span class="figma-skill-track"><i id="dashboardSpeakingBar"></i></span><small id="dashboardSpeakingMeta">Chưa có dữ liệu trong ứng dụng</small></div>
+      <div class="figma-skill-card is-unavailable" aria-label="Viết, chưa có dữ liệu"><span class="figma-skill-card-top"><span class="figma-skill-title"><span class="figma-skill-icon"><svg class="figma-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16.5-.8 4.3 4.3-.8L19 8.5a2.6 2.6 0 0 0-3.7-3.7zM13.8 6.3l3.7 3.7"/></svg></span><span><strong>Viết</strong><small>Writing</small></span></span><b id="dashboardWritingPercent">—</b></span><span class="figma-skill-track"><i id="dashboardWritingBar"></i></span><small id="dashboardWritingMeta">Chưa có dữ liệu trong ứng dụng</small></div>
+    </div>
+  </section>
+</div>
+<div class="dashboard-existing-responsive">
+
           <div class="page-heading">
             <div><p class="eyebrow">Không gian học của bạn</p><h1>Chào bạn!</h1><p class="muted">Hôm nay, bạn muốn luyện kỹ năng nào?</p></div>
             <div class="heading-date" id="todayLabel"></div>
@@ -269,9 +338,9 @@
               </article>
             </div>
           </section>
-        </section>
-
-        <section class="page" id="page-foundation">
+        
+</div>
+</section><section class="page" id="page-foundation">
           <div class="page-heading compact-heading"><div><p class="eyebrow">Lộ trình học cá nhân</p><h1>Lộ trình học theo trình độ</h1><p class="muted">Chọn điểm bắt đầu phù hợp; không cần học lại cấp độ đã vững.</p></div></div>
           <section class="panel foundation-intro" aria-label="Thiết lập lộ trình học">
             <header class="panel-header foundation-intro-header">
@@ -734,7 +803,7 @@
         <path class="robot-mouth robot-mouth-smile" d="M39 68q11 12 22 0"/><path class="robot-mouth robot-mouth-flat" d="M41 70h18"/>
         <path class="robot-mouth robot-mouth-o" d="M44 68q6-7 12 0q0 9-6 9t-6-9Z"/><path class="robot-mouth robot-mouth-worried" d="M40 74q10-10 20 0"/>
         <path class="robot-cheek robot-cheek-left" d="M27 64q5 4 10 0"/><path class="robot-cheek robot-cheek-right" d="M63 64q5 4 10 0"/><path class="robot-shine" d="M31 30q5-7 12-8"/>
-      </svg><i class="robot-update-dot" aria-hidden="true"></i>
+      </svg><span class="robot-launcher-figma-art" aria-hidden="true"><span class="robot-launcher-figma-art-bg"><svg viewBox="0 0 83 76" width="83" height="76" fill="none" stroke="#2653cb" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="3.95" d="M28.4 56.1C22.6 59.8 17.9 59 14.2 53.7M53.7 58.5C61.6 57.9 67.7 52.1 71.9 41.1"/><g fill="#dfe8ff" stroke-width="1.42"><circle cx="14.2" cy="53.7" r="3.64"/><circle cx="71.9" cy="41.1" r="3.64"/></g><path stroke-width="2.37" d="M41.1 14.2V7.9"/><circle cx="41.1" cy="7.5" r="2.77" fill="#2653cb" stroke="none"/><rect x="26.3" y="48.8" width="29.6" height="15.8" rx="6.5" fill="#dfe8ff" stroke-width="1.97"/><path stroke="none" fill="#fff" d="M27.6 54.5c0-2.6 1.6-3.9 4.8-3.9h17.4c3.2 0 4.7 1.3 4.7 3.9v2.4c0 2.9-1.5 4.3-4.7 4.3H32.4c-3.2 0-4.8-1.4-4.8-4.3z"/><circle cx="41.1" cy="57.3" r="2.17" fill="#2653cb" stroke="none"/><g fill="#2653cb" stroke="none"><rect x="9.5" y="26.1" width="7.9" height="11.8" rx="3.55"/><rect x="64.8" y="26.1" width="7.9" height="11.8" rx="3.55"/></g><path stroke="#dfe8ff" stroke-width="1.18" d="M11.85 29.6v2.8M70.3 29.6v2.8"/><rect x="15.2" y="14.4" width="51.75" height="34.4" rx="9.5" fill="#dfe8ff" stroke-width="1.97"/><g stroke="none"><path fill="#fff" d="M24.9 15.4h32.4c5.8 0 8.7 2.9 8.7 8.7V34c0 7.1-3.6 11.4-11.5 11.4H27.6c-7.9 0-11.4-4.3-11.4-11.4v-9.9c0-5.8 2.9-8.7 8.7-8.7z"/><rect x="20.5" y="19.75" width="41.1" height="23.7" rx="6.7" fill="#17294e"/><g fill="#c3d7ff"><ellipse cx="32.4" cy="28.4" rx="2.7" ry="3.95"/><ellipse cx="49.8" cy="28.4" rx="2.7" ry="3.95"/></g><g fill="#fff"><circle cx="31.6" cy="26.9" r=".8"/><circle cx="49" cy="26.9" r=".8"/></g></g><path stroke="#c3d7ff" stroke-width="2.05" d="M34.75 35.55c4.2 4.74 8.4 4.74 12.64 0"/><path stroke="#83a4f4" stroke-width="1.18" d="M75 34l2.4-3.2M77.4 38.7l3.2-1.6"/></svg></span></span><i class="robot-update-dot" aria-hidden="true"></i>
     </button>
     <section class="quick-help-panel robot-buddy-panel" id="quickHelpPanel" role="dialog" aria-modal="false" aria-labelledby="quickHelpTitle" hidden>
       <header class="quick-help-header robot-buddy-header">
