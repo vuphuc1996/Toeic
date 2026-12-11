@@ -157,7 +157,9 @@ import {
   toggleMockFlag,
   submitMockExam,
   showPendingMockResult,
-  confirmMockExamResult
+  confirmMockExamResult,
+  renderMockExam,
+  renderMockHome
 } from './ui/mock.js?__release=2.96.6';
 import { renderReminderStatus, setReminderEnabled, requestNotificationPermission, initializePractice, setAutoNextSettings, syncSettingsUI } from './ui/settings.js?__release=2.96.6';
 import { renderDataTable, deleteWord, exportJSON, exportCSV, importFile, resetWorkspace } from './ui/data-manager.js?__release=2.96.6';
@@ -185,7 +187,7 @@ import {
   isRobotBuddyMuted,
   setRobotIdleSnoozeUntil
 } from './ui/robot-panel.js?__release=2.96.6';
-import { dbSet } from './core/storage.js?__release=2.96.6';
+import { dbGet, dbSet } from './core/storage.js?__release=2.96.6';
 
 registerUiHandlers({
   populateFilters,

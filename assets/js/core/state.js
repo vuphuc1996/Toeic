@@ -437,4 +437,3 @@ export function renderExamWorkspaceMatrix() {
     </article>`;
   }).join('');
 }
-

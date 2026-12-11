@@ -14,7 +14,7 @@ import {
 import { buildRobotLearningInsights } from '../robot-learning-insights.js?__release=2.96.6';
 import { navigate } from './shell.js?__release=2.96.6';
 import { startPlacementDiagnostic } from './foundation.js?__release=2.96.6';
-import { clearBackgroundToasts } from './toast.js?__release=2.96.6';
+import { clearBackgroundToasts, toast } from './toast.js?__release=2.96.6';
 
 const ROBOT_BUDDY_SETTINGS_KEY = 'toeic:robot-buddy-settings:v1';
 
@@ -312,7 +312,14 @@ export function recordRobotAnswerBatch(records = []) {
   for (const record of records || []) recordRobotAnswerOutcome(Boolean(record?.correct));
 }
 
+let robotSessionOverrides = {};
+let robotLastSavePersisted = true;
+
 export function robotReadSettings() {
+  return { ...readStoredRobotSettings(), ...robotSessionOverrides };
+}
+
+function readStoredRobotSettings() {
   try {
     const value = JSON.parse(localStorage.getItem(ROBOT_BUDDY_SETTINGS_KEY) || 'null');
     if (value && typeof value === 'object') return value;
@@ -330,11 +337,14 @@ export function robotReadSettings() {
 }
 
 export function robotSaveSettings(patch) {
-  const current = robotReadSettings();
-  const next = { ...current, ...patch, updatedAt: Date.now() };
+  const next = { ...robotReadSettings(), ...patch, updatedAt: Date.now() };
   try {
     localStorage.setItem(ROBOT_BUDDY_SETTINGS_KEY, JSON.stringify(next));
+    robotSessionOverrides = {};
+    robotLastSavePersisted = true;
   } catch (error) {
+    robotSessionOverrides = { ...robotSessionOverrides, ...patch };
+    robotLastSavePersisted = false;
     console.warn('Không thể lưu tùy chọn Robot Buddy:', error);
   }
   return next;
@@ -377,6 +387,9 @@ export function toggleRobotInsights(event) {
   event?.stopPropagation?.();
   const nextEnabled = robotReadSettings().learningInsightsEnabled !== true;
   robotSaveSettings({ learningInsightsEnabled: nextEnabled });
+  if (!robotLastSavePersisted) {
+    toast('Không lưu được tùy chọn trên thiết bị. Thay đổi chỉ áp dụng cho phiên này và có thể trở lại như cũ sau khi tải lại.', 'error');
+  }
   updateRobotInsightsToggle();
   if (!nextEnabled) clearRobotProgressDashboards();
   appendRobotMessage(
@@ -631,6 +644,7 @@ function getRobotInsightActions(insights) {
 function appendRobotProgressDashboard(insights, anchor = null, actions = []) {
   const log = $('#robotChatLog');
   if (!log || !insights) return null;
+  if (robotReadSettings().learningInsightsEnabled !== true) return null;
   const dashboard = document.createElement('section');
   dashboard.className = 'robot-progress-dashboard';
   dashboard.setAttribute('aria-label', 'Bảng tiến độ học tập cục bộ');
