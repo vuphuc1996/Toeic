@@ -10,9 +10,10 @@ ROOT = Path(__file__).resolve().parents[2]
 class B1C1LearningPathwayTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        from helpers import read_all_js
         cls.data = json.loads((ROOT / "data/learning-path/b1-c1.json").read_text(encoding="utf-8"))
         cls.foundation = json.loads((ROOT / "data/learning-path/pre-a1-a1.json").read_text(encoding="utf-8"))
-        cls.app = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+        cls.app = read_all_js(ROOT)
         cls.sw = (ROOT / "sw.js").read_text(encoding="utf-8")
         cls.workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
 
@@ -82,8 +83,8 @@ class B1C1LearningPathwayTests(unittest.TestCase):
 
     def test_runtime_wiring_sw_and_workflow_registration(self):
         self.assertIn("./data/learning-path/b1-c1.json", self.app)
-        self.assertIn("const stageOrder={'PRE-A1':0,'A1':1,'A2':2,'B1':3,'B2':4,'C1':5};", self.app)
-        self.assertIn("['PRE-A1','A1','A2','B1','B2','C1'].includes(level)", self.app)
+        self.assertIn("const stageOrder = { 'PRE-A1': 0, A1: 1, A2: 2, B1: 3, B2: 4, C1: 5 };", self.app)
+        self.assertIn("['PRE-A1', 'A1', 'A2', 'B1', 'B2', 'C1'].includes(level)", self.app)
         self.assertIn('"./data/learning-path/b1-c1.json"', self.sw)
         self.assertIn("test_learning_pathway_b1_c1.py", self.workflow)
 

@@ -30,12 +30,17 @@ class VocabularyBatch037CandidateTests(unittest.TestCase):
     def test_candidate_only_metadata_and_inventory_baseline(self):
         self.assertEqual(self.batch["batch"], "037-candidate")
         self.assertEqual(self.batch["version"], "2.96.0-candidate")
-        self.assertEqual(self.batch["status"], "candidate-staging-not-runtime")
+        self.assertEqual(self.batch["status"], "promoted-to-canonical-v2.96.0")
+        self.assertEqual(self.batch["promotedInVersion"], "2.96.0")
+        self.assertEqual(self.batch["canonicalBatchFile"], "data/vocabulary/batch-037.json")
         self.assertTrue(self.batch["editorialStatus"].startswith("candidate-only"))
-        self.assertEqual(self.batch["previousCanonicalTotal"], self.manifest["totalWords"])
-        self.assertEqual(self.manifest["version"], "2.95.99")
+        self.assertEqual(self.batch["previousCanonicalTotal"], self.manifest["previousReleaseTotalWords"])
+        self.assertGreaterEqual(tuple(int(x) for x in self.manifest["version"].split(".")), (2, 96, 0))
+        self.assertEqual(self.manifest["totalWords"], 1573)
         self.assertEqual(self.batch["count"], 10)
         self.assertEqual(len(self.batch["words"]), 10)
+        promoted = json.loads((ROOT / "data/vocabulary/batch-037.json").read_text(encoding="utf-8"))
+        self.assertEqual(promoted["words"], self.batch["words"])
 
     def test_no_exact_headword_or_canonical_id_duplicates(self):
         words = self.batch["words"]
@@ -43,10 +48,15 @@ class VocabularyBatch037CandidateTests(unittest.TestCase):
         ids = [row["id"] for row in words]
         self.assertEqual(len(normalized), len(set(normalized)))
         self.assertEqual(len(ids), len(set(ids)))
+        promoted_ids = set(self.manifest["releaseAdditionIds"])
+        pre_037_canonical = {k: v for k, v in self.canonical.items() if v["id"] not in promoted_ids}
+        pre_037_ids = self.canonical_ids - promoted_ids
         for row in words:
             with self.subTest(word=row["word"]):
-                self.assertNotIn(norm(row["word"]), self.canonical)
-                self.assertNotIn(row["id"], self.canonical_ids)
+                self.assertNotIn(norm(row["word"]), pre_037_canonical)
+                self.assertNotIn(row["id"], pre_037_ids)
+                self.assertIn(row["id"], self.canonical_ids)
+                self.assertEqual(self.canonical[norm(row["word"])], row)
 
     def test_pos_cefr_ipa_examples_collocations_and_topics(self):
         self.assertEqual(self.batch["posSummary"], {"n": 9, "adj": 1})

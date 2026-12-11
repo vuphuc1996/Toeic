@@ -47,4 +47,13 @@ CEFR classifications are editorial estimates, not official certifications. Vocab
 
 ## Release acceptance
 
-Candidate source checks, GitHub Actions Validate, Pages deployment, installed-PWA/offline tests, physical-device behavior, screen-reader access, FullSource packaging and production promotion are separate acceptance gates. Pages success alone is not proof of offline or physical-device behavior. The main branch remains protected and is not a development target.
+| Gate | Status | Reference |
+|---|---|---|
+| Candidate CI Verified (`v2.95.87` predecessor) | **PASS** | `9a469e8b35fe50aac8c23a41640fb7d2741cd095` · Validate `46348913430` |
+| Pages Deployment Verified (`v2.95.87` predecessor) | **PASS** | `9a469e8b35fe50aac8c23a41640fb7d2741cd095` · Pages `46348913087` |
+| Candidate CI & Pages (`v2.95.98` historical) | **PASS** | `c8e4fba09881ae6a0be48ccd6979fe541ae21880` · `47057554605` / `47057552308` |
+| Candidate CI & Pages (`v2.95.99` historical) | **PASS** | `7907c65d5ebb7d90138c65f420aade6a5c7bb70a` · `47090996162` / `47090994647` |
+| Installed-PWA / Offline / Device QA (`v2.96.6`) | **PENDING** | Physical device, safe-area & screen-reader verification separate |
+| Production Deployment Accepted on `main` | **NOT ACCEPTED** | Protected `main`: `256ca21461e78a7685bed773ddd622a64050e33a` |
+
+Candidate source checks, GitHub Actions Validate, Pages deployment, installed-PWA/offline tests, physical-device behavior, screen-reader access, FullSource packaging and production promotion are separate acceptance gates. Pages success alone is not proof of offline or physical-device behavior. The main branch remains protected (`256ca21461e78a7685bed773ddd622a64050e33a`) and is not a development target.

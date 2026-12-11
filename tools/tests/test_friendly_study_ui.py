@@ -44,7 +44,7 @@ class FriendlyStudyUiTests(unittest.TestCase):
     def test_progress_is_reachable_from_desktop_and_mobile_menus(self):
         self.assertIn('data-scroll-target="#dashboardProgressSection"', HTML)
         self.assertIn("if (page === 'progress') page = 'dashboard';", SHELL_JS)
-        self.assertIn("dashboard: 'Trang chủ'", SHELL_JS)
+        self.assertIn("dashboard: 'Tổng quan học tập'", SHELL_JS)
 
     def test_skill_cards_reuse_existing_icons_and_routes(self):
         for route in ("dictionary", "grammar", "reading", "listening"):
@@ -56,14 +56,15 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn("fontScale: 1", ALL_JS)
         self.assertIn("dbSet('appSettings', state.settings)", ALL_JS)
         self.assertIn("indexedDB.open(DB_NAME, 1)", STORAGE_JS)
-        self.assertIn("data-font-scale", SHELL_JS)
+        self.assertIn("data-font-scale", HTML)
+        self.assertIn("dataset.fontScale", SHELL_JS)
 
     def test_modular_stylesheets_are_precached_and_cache_revision_is_current(self):
         version = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf-8"))["version"]
         for sheet in ("tokens.css", "layout.css", "components.css", "modules.css", "app.css"):
             self.assertIn(f"{sheet}?__release={version}", HTML)
             self.assertIn(f"./assets/css/{sheet}?__release={version}", SW)
-        self.assertRegex(SW, r"const UI_CACHE_REVISION = '(?:rebuild-v\d+|friendly-study-v\d+)'")
+        self.assertRegex(SW, r"const UI_CACHE_REVISION = '(?:figma-desktop-v\d+|rebuild-v\d+|friendly-study-v\d+)'")
 
     def test_practice_mode_collection_selectors_are_iterable(self):
         start = PRACTICE_JS.index("export function refreshPracticeModeAvailability()")
@@ -93,11 +94,10 @@ class FriendlyStudyUiTests(unittest.TestCase):
 
     def test_learner_backup_restore_validates_and_exports_safety_copy_before_writes(self):
         start = STORAGE_JS.index("export async function restoreLearnerBackupFile(file)")
-        end = STORAGE_JS.index("\nexport ", start)
-        restore = STORAGE_JS[start:end]
+        restore = STORAGE_JS[start:]
         steps = [
             "await validateLearnerBackup(parsed)",
-            "confirm(summary)",
+            "confirmToast(",
             "await buildFullLearnerBackup()",
             "await openDB()",
             "store.put(entry.value, entry.key)",
@@ -152,7 +152,7 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertIn('<p class="eyebrow">${escapeHtml(exam.modeLabel)} · Kết quả luyện tập</p>', ALL_JS)
 
     def test_primary_navigation_and_table_labels_use_sentence_case_vietnamese(self):
-        self.assertIn('<div class="nav-group-label">Học tập</div>', HTML)
+        self.assertIn('<div class="nav-group-label">Luyện TOEIC</div>', HTML)
         self.assertIn('<div class="nav-group-label">Cài đặt</div>', HTML)
         self.assertIn("<th>Từ vựng</th>", HTML)
         self.assertIn("<th>Loại từ</th>", HTML)
@@ -160,7 +160,7 @@ class FriendlyStudyUiTests(unittest.TestCase):
         self.assertNotIn(">CẤU HÌNH</div>", HTML)
 
     def test_tts_settings_keep_simple_controls_visible_and_advanced_controls_collapsed(self):
-        panel = HTML.split('<section class="panel settings-panel tts-settings-panel">', 1)[1].split("</section>", 1)[0]
+        panel = HTML.split('<section class="settings-panel tts-settings-panel">', 1)[1].split("</section>", 1)[0]
         advanced = panel.split('<details class="tts-advanced">', 1)[1].split("</details>", 1)[0]
         for control in ("ttsDefaultGender", "ttsAccent", "ttsRate"):
             self.assertIn(f'id="{control}"', panel)
@@ -200,7 +200,7 @@ class FriendlyStudyUiTests(unittest.TestCase):
         for element_id, label in labels.items():
             self.assertRegex(HTML, rf'id="{element_id}"[^>]*aria-label="{label}"')
         self.assertIn("id=\"flashTopicSearch\"", ALL_JS)
-        self.assertIn("aria-label=\"Tìm chủ đề flashcard\"", ALL_JS)
+        self.assertIn("aria-label=\"Tìm chủ đề Flashcard\"", ALL_JS)
         self.assertIn('<kbd aria-hidden="true">Ctrl K</kbd>', HTML)
 
     def test_p1_skip_link_and_current_navigation_state_are_accessible(self):

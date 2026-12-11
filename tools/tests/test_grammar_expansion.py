@@ -73,14 +73,16 @@ class GrammarExpansionTests(unittest.TestCase):
         self.assertEqual([], duplicates)
 
     def test_data_and_ui_expose_part_filter(self):
+        from helpers import read_all_css, read_all_js
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
-        app = (ROOT / 'assets/js/app.js').read_text(encoding='utf-8')
-        css = (ROOT / 'assets/css/app.css').read_text(encoding='utf-8')
+        app = read_all_js(ROOT)
+        css = read_all_css(ROOT)
         self.assertIn('id="grammarPartFilter"', html)
-        self.assertIn('.grammar-library-toolbar{grid-template-columns:minmax(220px,1.5fr)', css)
-        self.assertIn('@media(max-width:980px){.grammar-library-toolbar{grid-template-columns:1fr 1fr}', css)
-        self.assertIn("item.parts", app)
-        self.assertIn("parts.includes(part)", app)
+        self.assertIn('.library-toolbar {', css)
+        self.assertIn('grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr));', css)
+        self.assertIn('grid-template-columns: repeat(2, minmax(0, 1fr));', css)
+        self.assertIn('item.parts', app)
+        self.assertIn('parts.includes(part)', app)
 
 
 if __name__ == '__main__':

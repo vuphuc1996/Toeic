@@ -5,9 +5,14 @@ import string
 import unittest
 from pathlib import Path
 
+from helpers import read_all_css, read_all_js
+
 ROOT = Path(__file__).resolve().parents[2]
-APP = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
-CSS = (ROOT / "assets/css/app.css").read_text(encoding="utf-8")
+APP = read_all_js(ROOT)
+PRACTICE_JS = (ROOT / "assets/js/ui/practice.js").read_text(encoding="utf-8")
+MODAL_JS = (ROOT / "assets/js/ui/modal.js").read_text(encoding="utf-8")
+FLASHCARDS_JS = (ROOT / "assets/js/ui/flashcards.js").read_text(encoding="utf-8")
+CSS = read_all_css(ROOT)
 
 
 def load_json(relative_path):
@@ -33,61 +38,68 @@ class PracticeModeFallbackTests(unittest.TestCase):
         self.assertEqual(missing, [], f"Part 5 targets missing from immutable release vocabulary: {missing}")
 
     def test_part5_question_pool_restores_hidden_local_targets_from_base_release(self):
-        start = self.app.index("function getSentenceCompletionWordPool()")
-        end = self.app.index("function practiceModeFallbacks(", start)
-        helper = self.app[start:end]
+        start = PRACTICE_JS.index("export function getSentenceCompletionWordPool()")
+        end = PRACTICE_JS.index("export function isPracticeModeAvailable(", start)
+        helper = PRACTICE_JS[start:end]
         self.assertIn("getPracticeVocabulary()", helper)
         self.assertIn("state.baseWords", helper)
         self.assertIn("state.sentenceCompletionItems", helper)
-        self.assertIn("if(id&&!byId.has(id)&&baseById.has(id))byId.set(id,baseById.get(id))", helper)
-        self.assertIn("chooseSentenceCompletionQuestion(state.sentenceCompletionItems,getSentenceCompletionWordPool()", self.app)
+        self.assertIn("if (id && !byId.has(id) && baseById.has(id)) byId.set(id, baseById.get(id))", helper)
+        self.assertRegex(
+            " ".join(PRACTICE_JS.split()),
+            r"chooseSentenceCompletionQuestion\(\s*state\.sentenceCompletionItems,\s*getSentenceCompletionWordPool\(\)",
+        )
 
     def test_vocabulary_review_uses_base_data_when_local_effective_pool_is_empty(self):
-        start = self.app.index("function getPracticeVocabulary()")
-        end = self.app.index("function getSentenceCompletionWordPool(", start)
-        helper = self.app[start:end]
+        start = PRACTICE_JS.index("export function getPracticeVocabulary()")
+        end = PRACTICE_JS.index("export function getSentenceCompletionWordPool(", start)
+        helper = PRACTICE_JS[start:end]
         self.assertIn("state.words", helper)
         self.assertIn("state.baseWords", helper)
-        self.assertRegex(helper, r"state\.words\)\s*&&state\.words\.length\?state\.words:\(Array\.isArray\(state\.baseWords\)")
-        self.assertIn("const vocabulary=getPracticeVocabulary()", self.app[self.app.index("function choosePracticeWord("):self.app.index("function shuffle(")])
+        self.assertRegex(helper, r"state\.words\)\s*&&\s*state\.words\.length\s*\?\s*state\.words\s*:\s*Array\.isArray\(state\.baseWords\)")
+        self.assertIn(
+            "const vocabulary = getPracticeVocabulary()",
+            PRACTICE_JS[PRACTICE_JS.index("export function choosePracticeWord("):PRACTICE_JS.index("export function shuffle(")],
+        )
 
     def test_unavailable_selected_mode_retries_smart_and_common_modes(self):
-        start = self.app.index("function practiceModeFallbacks(")
-        end = self.app.index("function choosePracticeWord(", start)
-        helper = self.app[start:end]
+        start = PRACTICE_JS.index("export function practiceModeFallbacks(")
+        end = PRACTICE_JS.index("export function choosePracticeWord(", start)
+        helper = PRACTICE_JS[start:end]
         for mode in ("random", "word-to-meaning", "meaning-to-word", "missing", "pos", "verb", "synonym", "antonym"):
             self.assertIn(f"'{mode}'", helper)
-        next_question = self.app[self.app.index("async function nextQuestion("):self.app.index("async function skipQuestion(")]
-        self.assertIn("for(const candidate of practiceModeFallbacks(requestedMode))", next_question)
-        self.assertIn("if(q){actualMode=candidate;break;}", next_question)
+        next_question = PRACTICE_JS[PRACTICE_JS.index("export async function nextQuestion("):PRACTICE_JS.index("export async function skipQuestion(")]
+        self.assertIn("for (const candidate of practiceModeFallbacks(requestedMode))", next_question)
+        self.assertIn("if (q) {", next_question)
+        self.assertIn("actualMode = candidate;", next_question)
         self.assertIn("syncPracticeModeSelection(actualMode)", next_question)
         self.assertIn("Dạng ${requestedLabel} chưa có câu phù hợp. Đã chuyển sang ${fallbackLabel}", next_question)
 
     def test_practice_focus_header_uses_the_actual_fallback_question_mode(self):
-        start = self.app.index("function startPracticeFocus(")
-        end = self.app.index("const ALPHABET", start)
-        block = self.app[start:end]
-        self.assertIn("nextQuestion(mode,forcedItemId).then(started=>", block)
-        self.assertIn("const actualMode=state.currentQuestion?.mode||mode", block)
+        start = PRACTICE_JS.index("export function startPracticeFocus(")
+        end = PRACTICE_JS.index("export function getWordProgress(", start)
+        block = PRACTICE_JS[start:end]
+        self.assertIn("nextQuestion(mode, forcedItemId).then(started =>", block)
+        self.assertIn("const actualMode = state.currentQuestion?.mode || mode", block)
         self.assertIn("updatePracticeFocusHeader(actualMode)", block)
 
     def test_flashcard_confirmation_reuses_learning_focus_without_duplicate_modal(self):
-        body = self.app[self.app.index("function assessmentResultBodyMarkup("):self.app.index("function showAssessmentResultInLearningFocus(")]
+        body = MODAL_JS[MODAL_JS.index("export function assessmentResultBodyMarkup("):MODAL_JS.index("export function showAssessmentResultInLearningFocus(")]
         self.assertIn("data-assessment-confirm", body)
-        focus_surface = self.app[self.app.index("function showAssessmentResultInLearningFocus("):self.app.index("function restoreAssessmentResultLearningFocus(")]
-        self.assertIn("if(!learningFocusState.active", focus_surface)
+        focus_surface = MODAL_JS[MODAL_JS.index("export function showAssessmentResultInLearningFocus("):MODAL_JS.index("export function restoreAssessmentResultLearningFocus(")]
+        self.assertIn("if (!uiRefs.learningFocusState.active", focus_surface)
         self.assertIn("hideModalLayer()", focus_surface)
         self.assertIn("assessment-result-inline", focus_surface)
         self.assertIn("host.append(panel)", focus_surface)
         self.assertIn("panel.querySelector('[data-assessment-confirm]')?.focus()", focus_surface)
-        result_dispatch = self.app[self.app.index("function showAssessmentResultModal("):self.app.index("function closeAssessmentResultModal(")]
-        self.assertIn("if(showAssessmentResultInLearningFocus({eyebrow,title,bodyMarkup}))return", result_dispatch)
-        self.assertIn("dataset.modalType='assessment-result'", result_dispatch, "Non-Learning-Focus flows retain the modal fallback")
-        finish = self.app[self.app.index("async function finishFlashQuiz("):self.app.index("async function confirmFlashQuizResult(")]
+        result_dispatch = MODAL_JS[MODAL_JS.index("export function showAssessmentResultModal("):MODAL_JS.index("export function closeAssessmentResultModal(")]
+        self.assertIn("if (showAssessmentResultInLearningFocus({ eyebrow, title, bodyMarkup })) return", result_dispatch)
+        self.assertIn("dataset.modalType = 'assessment-result'", result_dispatch, "Non-Learning-Focus flows retain the modal fallback")
+        finish = FLASHCARDS_JS[FLASHCARDS_JS.index("export async function finishFlashQuiz("):FLASHCARDS_JS.index("export async function confirmFlashQuizResult(")]
         self.assertIn("showAssessmentResultModal", finish)
-        self.assertIn("state.flashQuizAnswers.length!==ss.quiz.length", finish)
-        confirm = self.app[self.app.index("async function confirmFlashQuizResult("):self.app.index("async function handleAssessmentResultSurfaceAction(")]
-        self.assertIn("await dbSet('flashProgress',state.flashProgress)", confirm)
+        self.assertIn("state.flashQuizAnswers.length !== ss.quiz.length", finish)
+        confirm = FLASHCARDS_JS[FLASHCARDS_JS.index("export async function confirmFlashQuizResult("):]
+        self.assertIn("await dbSet('flashProgress', state.flashProgress)", confirm)
         self.assertIn("closeAssessmentResultModal()", confirm)
         self.assertLess(confirm.index("await dbSet('flashProgress'"), confirm.index("closeAssessmentResultModal()"))
 

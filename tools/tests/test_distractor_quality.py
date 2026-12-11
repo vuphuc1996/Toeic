@@ -5,7 +5,7 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
-from helpers import PART7_BASELINE_QUESTION_COUNTS_V232
+from helpers import PART7_BASELINE_QUESTION_COUNTS_V232, read_all_js
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -118,13 +118,13 @@ class DistractorQualityTests(unittest.TestCase):
                 self.assertIn(q['answerIndex'], range(expected_choice_count), item['id'])
 
     def test_learning_progress_stages_choice_and_commits_after_complete_set(self):
-        app = (ROOT / 'assets/js/app.js').read_text(encoding='utf-8')
+        app = read_all_js(ROOT)
         progress = (ROOT / 'assets/js/practice-progress.js').read_text(encoding='utf-8')
-        stage = app[app.index('async function stagePracticeBatchAnswer('):app.index('async function confirmPracticeBatchResult(', app.index('async function stagePracticeBatchAnswer('))]
-        confirm = app[app.index('async function confirmPracticeBatchResult('):app.index('function saveFoundationAssessmentDrafts(', app.index('async function confirmPracticeBatchResult('))]
-        self.assertIn('stagePracticeChoice(batch.progress,index,choiceIndex,now,startedAt)', stage)
+        stage = app[app.index('export async function stagePracticeBatchAnswer('):app.index('export async function confirmPracticeBatchResult(', app.index('export async function stagePracticeBatchAnswer('))]
+        confirm = app[app.index('export async function confirmPracticeBatchResult('):app.index('export function renderGrammarLibrary(', app.index('export async function confirmPracticeBatchResult('))]
+        self.assertIn('stagePracticeChoice(batch.progress, index, choiceIndex, now, startedAt)', stage)
         self.assertNotIn('recordPracticeAnswer(', stage, 'answer selection must stay a draft until the complete set is confirmed')
-        self.assertIn('commitPracticeDraftSet(batch.progress,batch.questions', confirm)
+        self.assertIn('commitPracticeDraftSet(batch.progress, batch.questions', confirm)
         self.assertIn('recordPracticeAnswer(p, index, record)', progress)
         self.assertIn('draftAnswers', progress)
         self.assertIn('attemptHistory', app)

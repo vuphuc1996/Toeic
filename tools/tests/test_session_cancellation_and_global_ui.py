@@ -9,6 +9,7 @@ from helpers import read_all_css, read_all_js
 ROOT = Path(__file__).resolve().parents[2]
 ALL_JS = read_all_js(ROOT)
 STORAGE_JS = (ROOT / "assets/js/core/storage.js").read_text(encoding="utf-8")
+PRACTICE_JS = (ROOT / "assets/js/ui/practice.js").read_text(encoding="utf-8")
 TOAST_JS = (ROOT / "assets/js/ui/toast.js").read_text(encoding="utf-8")
 ALL_CSS = read_all_css(ROOT)
 TOKENS_CSS = (ROOT / "assets/css/tokens.css").read_text(encoding="utf-8")
@@ -25,24 +26,23 @@ class SessionCancellationAndGlobalUIRegressionTests(unittest.TestCase):
         self.assertIn("export function practiceSessionSnapshot()", STORAGE_JS)
         self.assertRegex(
             STORAGE_JS,
-            r"export async function savePracticeSession\(\)[\s\S]*?enqueuePracticeSessionWrite\(\(\) => snapshot\.currentQuestion",
+            r"export async function savePracticeSession\(\)[\s\S]*?enqueuePracticeSessionWrite\(\(\) => \(?snapshot\.currentQuestion",
         )
 
     def test_cancel_is_a_serialized_terminal_delete(self):
-        self.assertIn("await enqueuePracticeSessionWrite(() => dbDelete('practiceSession'));", STORAGE_JS)
-        start = STORAGE_JS.index("export async function cancelPracticeSession()")
-        end = STORAGE_JS.index("export function showResumableActivityToast", start)
-        cancel = STORAGE_JS[start:end]
+        self.assertIn("await enqueuePracticeSessionWrite(() => dbDelete('practiceSession'));", PRACTICE_JS)
+        start = PRACTICE_JS.index("export async function cancelPracticeSession()")
+        end = PRACTICE_JS.index("export function buildPracticeAIPrompt()", start)
+        cancel = PRACTICE_JS[start:end]
         self.assertIn("state.currentQuestion = null", cancel)
         self.assertIn("state.practiceSessionId = null", cancel)
         self.assertNotIn("savePracticeSession()", cancel)
 
     def test_cancel_toast_does_not_save_a_dismissed_marker_first(self):
-        start = TOAST_JS.index("if (hasResumablePracticeSession()")
-        end = TOAST_JS.index("export function confirmToast(", start)
-        toast = TOAST_JS[start:end]
+        start = TOAST_JS.index("if (uiRefs.handlers.hasResumablePracticeSession?.()")
+        toast = TOAST_JS[start:]
         self.assertIn("closeOnClick: false", toast)
-        self.assertIn("await cancelPracticeSession()", toast)
+        self.assertIn("await uiRefs.handlers.cancelPracticeSession?.()", toast)
         self.assertIn("_toastDismiss({ silent: true })", toast)
 
     def test_all_viewports_allow_native_browser_zoom(self):
@@ -63,7 +63,7 @@ class SessionCancellationAndGlobalUIRegressionTests(unittest.TestCase):
         self.assertIn("overflow-wrap: anywhere;", ALL_CSS)
 
     def test_dictionary_topic_cards_keep_neutral_selection(self):
-        self.assertIn(".topic-disc-card.selected", MODULES_CSS)
+        self.assertIn(".topic-disc.selected", MODULES_CSS)
         self.assertIn("background: var(--ds-color-surface-tint);", ALL_CSS)
 
     def test_mobile_header_is_solid_without_backdrop_blur(self):
@@ -74,7 +74,7 @@ class SessionCancellationAndGlobalUIRegressionTests(unittest.TestCase):
         self.assertNotIn("!important", compact_css)
 
     def test_service_worker_ui_cache_matches_candidate_snapshot(self):
-        self.assertIn("const UI_CACHE_REVISION = 'rebuild-v1';", SW)
+        self.assertRegex(SW, r"const UI_CACHE_REVISION = '(?:figma-desktop-v\d+|rebuild-v\d+|friendly-study-v\d+)';")
 
 
 if __name__ == "__main__":

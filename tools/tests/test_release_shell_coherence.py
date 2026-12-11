@@ -142,7 +142,7 @@ class ReleaseShellCoherenceTests(unittest.TestCase):
             SW,
             r"if\s*\(!forceReleaseSync\)\s*\{\s*const cached\s*=\s*await cache\.match\(cacheKey\)",
         )
-        self.assertRegex(SW, r"const UI_CACHE_REVISION = '(?:rebuild-v\d+|friendly-study-v\d+)'")
+        self.assertRegex(SW, r"const UI_CACHE_REVISION = '(?:figma-desktop-v\d+|rebuild-v\d+|friendly-study-v\d+)'")
 
     def test_practice_mode_availability_uses_iterable_dom_collections(self):
         start = PRACTICE_JS.index("export function refreshPracticeModeAvailability()")

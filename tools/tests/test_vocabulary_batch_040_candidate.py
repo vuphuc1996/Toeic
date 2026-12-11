@@ -62,13 +62,17 @@ class VocabularyBatch040CandidateTests(unittest.TestCase):
     def test_candidate_only_metadata_and_runtime_baseline(self):
         self.assertEqual(self.batch["batch"], "040-candidate")
         self.assertEqual(self.batch["version"], "2.96.0-candidate")
-        self.assertEqual(self.batch["status"], "candidate-staging-not-runtime")
+        self.assertEqual(self.batch["status"], "promoted-to-canonical-v2.96.0")
+        self.assertEqual(self.batch["promotedInVersion"], "2.96.0")
+        self.assertEqual(self.batch["canonicalBatchFile"], "data/vocabulary/batch-040.json")
         self.assertTrue(self.batch["editorialStatus"].startswith("candidate-only"))
-        self.assertEqual(self.batch["previousCanonicalTotal"], self.manifest["totalWords"])
-        self.assertEqual(self.manifest["version"], "2.95.99")
-        self.assertEqual(self.manifest["totalWords"], 1491)
+        self.assertEqual(self.batch["previousCanonicalTotal"], self.manifest["previousReleaseTotalWords"])
+        self.assertGreaterEqual(tuple(int(x) for x in self.manifest["version"].split(".")), (2, 96, 0))
+        self.assertEqual(self.manifest["totalWords"], 1573)
         self.assertEqual(self.batch["count"], 30)
         self.assertEqual(len(self.batch["words"]), 30)
+        promoted = json.loads((ROOT / "data/vocabulary/batch-040.json").read_text(encoding="utf-8"))
+        self.assertEqual(promoted["words"], self.batch["words"])
 
     def test_headwords_unique_and_absent_from_canonical_and_prior_staging(self):
         rows = self.batch["words"]
@@ -82,11 +86,16 @@ class VocabularyBatch040CandidateTests(unittest.TestCase):
             path = ROOT / f"staging/vocabulary/batch-{batch_number:03d}-candidate.json"
             prior = json.loads(path.read_text(encoding="utf-8"))
             prior_staged.update(norm(row["word"]) for row in prior["words"])
+        promoted_ids = set(self.manifest["releaseAdditionIds"])
+        pre_037_canonical = {k: v for k, v in self.canonical.items() if v["id"] not in promoted_ids}
+        pre_037_ids = self.canonical_ids - promoted_ids
         for row in rows:
             with self.subTest(word=row["word"]):
-                self.assertNotIn(norm(row["word"]), self.canonical)
-                self.assertNotIn(row["id"], self.canonical_ids)
+                self.assertNotIn(norm(row["word"]), pre_037_canonical)
+                self.assertNotIn(row["id"], pre_037_ids)
                 self.assertNotIn(norm(row["word"]), prior_staged)
+                self.assertIn(row["id"], self.canonical_ids)
+                self.assertEqual(self.canonical[norm(row["word"])], row)
 
     def test_pos_cefr_ipa_examples_collocations_topics_and_verb_forms(self):
         self.assertEqual(self.batch["posSummary"], EXPECTED_POS)

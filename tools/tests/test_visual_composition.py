@@ -38,7 +38,7 @@ class VisualCompositionTests(unittest.TestCase):
     def test_learning_cards_share_equal_row_height_and_footer_baseline(self):
         for selector in (".learning-card-grid", ".practice-mode-grid", ".mock-mode-grid", ".objective-progress-grid"):
             self.assertIn(selector, ALL_CSS)
-        self.assertIn(".learning-card-footer", MODULES_CSS)
+        self.assertIn(".learning-card-footer", ALL_CSS)
         self.assertIn("margin-top: auto;", ALL_CSS)
 
     def test_long_content_wraps_and_buttons_do_not_force_single_line(self):
@@ -55,8 +55,9 @@ class VisualCompositionTests(unittest.TestCase):
         self.assertIn("toast-close", ALL_JS)
         self.assertIn("setAttribute('aria-label', 'Đóng thông báo')", ALL_JS)
         self.assertIn("setAttribute('role', type === 'error' ? 'alert' : 'status')", ALL_JS)
-        self.assertIn("addEventListener('click', () => el.remove())", ALL_JS)
-        self.assertIn("setTimeout(() => el.remove(), 5000)", ALL_JS)
+        self.assertIn("close.addEventListener('click', () => dismiss())", ALL_JS)
+        self.assertIn("timer = setTimeout(() => dismiss(), duration)", ALL_JS)
+        self.assertIn("el.remove()", ALL_JS)
         self.assertIn(".toast-close", COMPONENTS_CSS)
         self.assertIn(".toast-message", COMPONENTS_CSS)
         self.assertIn("border-radius: var(--ds-radius-control);", COMPONENTS_CSS)

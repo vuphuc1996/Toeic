@@ -3,12 +3,14 @@ import json
 import re
 import unittest
 from pathlib import Path
+from helpers import read_all_js
+
 ROOT = Path(__file__).resolve().parents[2]
 class FoundationReadingTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.data=json.loads((ROOT/'data/learning-path/foundation-reading.json').read_text(encoding='utf-8'))
-        cls.app=(ROOT/'assets/js/app.js').read_text(encoding='utf-8')
+        cls.app=read_all_js(ROOT)
         cls.sw=(ROOT/'sw.js').read_text(encoding='utf-8')
     def test_all_passages_map_one_to_each_stable_lesson(self):
         lessons=json.loads((ROOT/'data/learning-path/pre-a1-a1.json').read_text(encoding='utf-8'))['lessons']
@@ -66,10 +68,10 @@ class FoundationReadingTests(unittest.TestCase):
             self.assertEqual(len(set(q3['choices'])), 4)
 
     def test_path_cards_use_per_resource_question_count_and_practice_threshold(self):
-        self.assertIn("const readingResource=(state.foundationReadingPassages||[]).find(item=>item.lessonId===lesson.id);", self.app)
-        self.assertIn("readingResource?.questions?.length||2", self.app)
-        self.assertIn("readingResource?.minimumUniqueQuestions||2", self.app)
-        self.assertIn("readingResource?.practiceAccuracyThreshold||0.8", self.app)
+        self.assertIn("const readingResource = (state.foundationReadingPassages || []).find(item => item.lessonId === lesson.id);", self.app)
+        self.assertIn("readingResource?.questions?.length || 2", self.app)
+        self.assertIn("readingResource?.minimumUniqueQuestions || 2", self.app)
+        self.assertIn("readingResource?.practiceAccuracyThreshold || 0.8", self.app)
         self.assertIn("${reading.uniqueQuestions}/${readingTarget} câu", self.app)
 
     def test_evidence_is_separate_and_integrated(self):

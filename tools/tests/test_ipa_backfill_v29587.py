@@ -77,7 +77,22 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
         batch_034_ids = {row["id"] for row in read_json("data/vocabulary/batch-034.json")["words"]}
         batch_035_ids = {row["id"] for row in read_json("data/vocabulary/batch-035.json")["words"]}
         batch_036_ids = {row["id"] for row in read_json("data/vocabulary/batch-036.json")["words"]}
-        base_ids = set(self.records) - batch_031_ids - batch_032_ids - batch_033_ids - batch_034_ids - batch_035_ids - batch_036_ids
+        later_037_to_040_ids = {
+            row["id"]
+            for rel in (
+                "data/vocabulary/batch-037.json",
+                "data/vocabulary/batch-038.json",
+                "data/vocabulary/batch-039.json",
+                "data/vocabulary/batch-040.json",
+            )
+            for row in read_json(rel)["words"]
+        }
+        base_ids = (
+            set(self.records)
+            - batch_031_ids - batch_032_ids - batch_033_ids
+            - batch_034_ids - batch_035_ids - batch_036_ids
+            - later_037_to_040_ids
+        )
         self.assertEqual(len(base_ids), 1281)
         actual_sha = hashlib.sha256("\n".join(sorted(base_ids)).encode("utf-8")).hexdigest()
         self.assertEqual(self.patch["idSetSha256"], actual_sha)
@@ -196,11 +211,25 @@ class UsIpaBackfillV29587Tests(unittest.TestCase):
     def test_us_ipa_coverage_and_remaining_blank_balance(self):
         populated = sum(1 for row in self.records.values() if (row.get("phonetic") or {}).get("us", "").strip())
         missing = len(self.records) - populated
-        self.assertEqual(len(self.records), 1491)
-        self.assertEqual(populated, 1361)
+        self.assertEqual(len(self.records), 1573)
+        self.assertEqual(populated, 1443)
         self.assertEqual(missing, 130)
-        ratio = populated / len(self.records)
-        self.assertAlmostEqual(ratio, 1361 / 1491, places=5)
+        later_ids = {
+            row["id"]
+            for rel in (
+                "data/vocabulary/batch-037.json",
+                "data/vocabulary/batch-038.json",
+                "data/vocabulary/batch-039.json",
+                "data/vocabulary/batch-040.json",
+            )
+            for row in read_json(rel)["words"]
+        }
+        pre_037 = {rid: row for rid, row in self.records.items() if rid not in later_ids}
+        pre_037_populated = sum(1 for row in pre_037.values() if (row.get("phonetic") or {}).get("us", "").strip())
+        self.assertEqual(len(pre_037), 1491)
+        self.assertEqual(pre_037_populated, 1361)
+        self.assertEqual(len(pre_037) - pre_037_populated, 130)
+        self.assertAlmostEqual(pre_037_populated / len(pre_037), 1361 / 1491, places=5)
 
     def test_pos_formatting_regression_and_table_escaping(self):
         from tools.report_us_ipa_backfill import format_pos  # type: ignore

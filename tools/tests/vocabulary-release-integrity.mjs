@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { detectLegacyReleaseAdditionRepair } from '../../assets/js/vocabulary-release-integrity.js';
+import { readAllJs } from './_modular_sources.mjs';
 
 const manifest = JSON.parse(await readFile(new URL('../../data/manifest.json', import.meta.url), 'utf8'));
-const app = await readFile(new URL('../../assets/js/app.js', import.meta.url), 'utf8');
+const allJs = readAllJs({ includeSw: false });
 const sw = await readFile(new URL('../../sw.js', import.meta.url), 'utf8');
 const html = await readFile(new URL('../../index.html', import.meta.url), 'utf8');
 const batch008 = JSON.parse(await readFile(new URL('../../data/vocabulary/batch-008.json', import.meta.url), 'utf8'));
@@ -31,6 +32,11 @@ const batch033 = JSON.parse(await readFile(new URL('../../data/vocabulary/batch-
 const batch034 = JSON.parse(await readFile(new URL('../../data/vocabulary/batch-034.json', import.meta.url), 'utf8'));
 const batch035 = JSON.parse(await readFile(new URL('../../data/vocabulary/batch-035.json', import.meta.url), 'utf8'));
 const batch036 = JSON.parse(await readFile(new URL('../../data/vocabulary/batch-036.json', import.meta.url), 'utf8'));
+const batch037 = JSON.parse(await readFile(new URL('../../data/vocabulary/batch-037.json', import.meta.url), 'utf8'));
+const batch038 = JSON.parse(await readFile(new URL('../../data/vocabulary/batch-038.json', import.meta.url), 'utf8'));
+const batch039 = JSON.parse(await readFile(new URL('../../data/vocabulary/batch-039.json', import.meta.url), 'utf8'));
+const batch040 = JSON.parse(await readFile(new URL('../../data/vocabulary/batch-040.json', import.meta.url), 'utf8'));
+const releaseBatches037To040 = [...batch037.words, ...batch038.words, ...batch039.words, ...batch040.words];
 const ipaApplication = JSON.parse(await readFile(new URL('../../patches/v2.95.95/batch-001-us-ipa-application.json', import.meta.url), 'utf8'));
 const ipaApplication005 = JSON.parse(await readFile(new URL('../../patches/v2.95.97/batch-001-us-ipa-application.json', import.meta.url), 'utf8'));
 const ipaVerifiedPatch = JSON.parse(await readFile(new URL('../../patches/v2.95.90/batch-003-us-ipa-verified.json', import.meta.url), 'utf8'));
@@ -49,10 +55,10 @@ assert.deepEqual(glossaryBatch027.records.map(entry => entry.term).sort(), ['act
 
 assert.match(manifest.version, /^\d+\.\d+\.\d+$/);
 assert.equal(manifest.version, JSON.parse(await readFile(new URL('../../data/manifest.json', import.meta.url), 'utf8')).version, 'release manifest matches current candidate');
-assert.equal(manifest.totalWords, 1491);
-assert.equal(manifest.previousReleaseTotalWords, 1441);
-assert.equal(manifest.releaseAdditionIds.length, 50);
-assert.deepEqual(manifest.releaseAdditionIds, batch036.words.map(word => word.id), 'release delta IDs match Batch 036');
+assert.equal(manifest.totalWords, 1573);
+assert.equal(manifest.previousReleaseTotalWords, 1491);
+assert.equal(manifest.releaseAdditionIds.length, 82);
+assert.deepEqual(manifest.releaseAdditionIds, releaseBatches037To040.map(word => word.id), 'release delta IDs match Batches 037–040');
 assert.equal(manifest.letters.length, 26);
 let total = 0;
 const ids = new Set();
@@ -106,6 +112,12 @@ assert.ok(batch035.words.every(word => word.phonetic?.us && word.examples?.lengt
 assert.equal(batch036.words.length, 50);
 assert.ok(batch036.words.every(word => ids.has(word.id)));
 assert.ok(batch036.words.every(word => word.phonetic?.us && word.examples?.length && word.collocations?.length >= 3));
+assert.equal(batch037.words.length, 10);
+assert.equal(batch038.words.length, 10);
+assert.equal(batch039.words.length, 32);
+assert.equal(batch040.words.length, 30);
+assert.ok(releaseBatches037To040.every(word => ids.has(word.id)));
+assert.ok(releaseBatches037To040.every(word => word.phonetic?.us && word.examples?.length && word.collocations?.length >= 3));
 assert.equal(ipaApplication005.applicationStatus, 'applied_guarded');
 assert.equal(ipaApplication005.baseDataVersion, '2.95.96');
 assert.equal(ipaApplication005.targetDataVersion, '2.95.97');
@@ -116,7 +128,7 @@ for (const op of ipaApplication005.operations) {
   assert.equal(canonical.phonetic?.us, op.new, `guarded IPA-005 value did not reach canonical shard: ${op.id}`);
 }
 
-assert.equal(ids.size, 1491);
+assert.equal(ids.size, 1573);
 assert.equal(batch009.words.length, 34);
 assert.ok(batch009.words.every(word => ids.has(word.id)));
 assert.equal(batch010.words.length, 37);
@@ -204,6 +216,10 @@ assert.deepEqual(orderEntry.senses[0].synonyms, ['purchase order']);
 const claimantEntry = baseWords.find(row => row.id === 'claimant-n');
 assert.equal(claimantEntry.word_family.find(row => row.word === 'claim').pos, 'n');
 
+const repair1491 = manifest.releaseRepairProfiles.find(profile => profile.previousTotalWords === 1491);
+assert.ok(repair1491);
+assert.equal(repair1491.releaseAdditionIds.length, manifest.totalWords - 1491);
+
 const repair1441 = manifest.releaseRepairProfiles.find(profile => profile.previousTotalWords === 1441);
 assert.ok(repair1441);
 assert.equal(repair1441.releaseAdditionIds.length, manifest.totalWords - 1441);
@@ -212,7 +228,7 @@ const repair1394 = manifest.releaseRepairProfiles.find(profile => profile.previo
 assert.ok(repair1394);
 assert.equal(repair1394.releaseAdditionIds.length, manifest.totalWords - 1394);
 for (const profile of manifest.releaseRepairProfiles) {
-  assert.deepEqual(profile.releaseAdditionIds.slice(-50), batch036.words.map(word => word.id));
+  assert.deepEqual(profile.releaseAdditionIds.slice(-82), releaseBatches037To040.map(word => word.id));
   assert.equal(profile.releaseAdditionIds.length, manifest.totalWords - profile.previousTotalWords);
   assert.equal(new Set(profile.releaseAdditionIds).size, profile.releaseAdditionIds.length);
 }
@@ -340,15 +356,15 @@ assert.deepEqual(detectLegacyReleaseAdditionRepair({
   releaseRepairProfiles: manifest.releaseRepairProfiles,
   currentTotalWords: manifest.totalWords
 }), [], 'missing or incomplete legacy snapshot must not trigger automatic repair');
-assert.ok(app.includes(`const APP_RELEASE_VERSION = '${manifest.version}'`));
-assert.match(app, /detectLegacyReleaseAdditionRepair/);
-assert.match(app, /personal\.deletedBaseIds=\[\]/);
-assert.match(app, /searchParams\.set\('__release', version\)/);
-assert.match(app, /payload\.words\.length!==entry\.count/);
-assert.match(app, /loaded\.length!==manifest\.totalWords/);
-assert.match(app, /navigator\.serviceWorker\.addEventListener\('controllerchange'/);
-assert.match(app, /registration\.update\(\)/);
+assert.ok(allJs.includes(`APP_RELEASE_VERSION = '${manifest.version}'`));
+assert.match(allJs, /detectLegacyReleaseAdditionRepair/);
+assert.match(allJs, /personal\.deletedBaseIds\s*=\s*\[\]/);
+assert.match(allJs, /searchParams\.set\('__release',\s*version\)/);
+assert.match(allJs, /payload\.words\.length\s*!==\s*entry\.count/);
+assert.match(allJs, /loaded\.length\s*!==\s*manifest\.totalWords/);
+assert.match(allJs, /navigator\.serviceWorker\.addEventListener\('controllerchange'/);
+assert.match(allJs, /registration\.update\(\)/);
 assert.ok(sw.includes(`const VERSION = '${manifest.version}'`));
 assert.match(sw, /cacheUrl\.searchParams\.delete\('__release'\)/);
-assert.match(html, /id="metricWordsStatus"/);
-console.log('Vocabulary release integrity: PASS (26 files, 1,491 records, 979/992/1026/1063/1100/1137/1141/1181/1221/1281/1314/1354/1394/1434/1441 legacy migration repair profiles, Batch 036 release additions, unique IDs/headwords, cache-bust and PWA update guards).');
+assert.match(html, /id="dashboardProgressSection"/);
+console.log('Vocabulary release integrity: PASS (26 files, 1,573 records, 979/992/1026/1063/1100/1137/1141/1181/1221/1281/1314/1354/1394/1441/1491 legacy migration repair profiles, Batches 037–040 release additions, unique IDs/headwords, cache-bust and PWA update guards).');

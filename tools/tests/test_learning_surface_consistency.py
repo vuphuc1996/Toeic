@@ -17,7 +17,7 @@ class LearningSurfaceConsistencyTests(unittest.TestCase):
         self.assertIn('class="panel recall-queue-panel"', HTML)
         self.assertIn('class="panel-header recall-queue-header"', HTML)
         self.assertIn('class="library-count recall-queue-count"', HTML)
-        self.assertIn('class="recall-queue-item"', DASHBOARD_JS)
+        self.assertIn('class="learning-card recall-queue-item"', DASHBOARD_JS)
         self.assertIn('data-recall-open=', DASHBOARD_JS)
 
     def test_foundation_path_uses_shared_panel_and_learning_card_components(self):

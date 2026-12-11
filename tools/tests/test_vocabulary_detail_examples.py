@@ -4,6 +4,8 @@ import re
 import unittest
 from pathlib import Path
 
+from helpers import read_all_css, read_all_js
+
 ROOT = Path(__file__).resolve().parents[2]
 
 
@@ -18,8 +20,8 @@ class VocabularyDetailAndExampleTests(unittest.TestCase):
         cls.records = []
         for item in cls.manifest["letters"]:
             cls.records.extend(load_json(item["file"].replace("./", "", 1))["words"])
-        cls.app_js = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
-        cls.app_css = (ROOT / "assets/css/app.css").read_text(encoding="utf-8")
+        cls.app_js = read_all_js(ROOT)
+        cls.app_css = read_all_css(ROOT)
 
     def test_batch009_records_match_canonical_a_to_z_and_have_editorial_fields(self):
         batch = json.loads((ROOT / 'data/vocabulary/batch-009.json').read_text(encoding='utf-8'))
@@ -281,24 +283,23 @@ class VocabularyDetailAndExampleTests(unittest.TestCase):
         self.assertNotIn('<div class="detail-pos">${posMarkup(w)}</div>', self.app_js)
 
     def test_data_workspace_word_name_opens_detail_modal(self):
-        handler = re.search(r"\$\('#dataTableBody'\)\.addEventListener\('click',e=>\{([^;]+(?:;[^;]+)*)\}\);", self.app_js)
+        handler = re.search(r"\$\('#dataTableBody'\)\.addEventListener\('click',\s*e\s*=>\s*\{([\s\S]*?)\n\s*\}\);", self.app_js)
         self.assertIsNotNone(handler)
         self.assertIn("closest('[data-detail]')", handler.group(1))
         self.assertIn("showDetail(detail.dataset.detail)", handler.group(1))
 
     def test_personal_copy_retains_sense_linked_examples(self):
         self.assertIn("old?.examples?.slice(1)", self.app_js)
-        self.assertIn("sense_index:0", self.app_js)
+        self.assertRegex(self.app_js, r"sense_index:\s*0")
 
     def test_vocabulary_example_typography_is_readable(self):
-        self.assertRegex(self.app_css, r"\.pos-detail-card \.example-card strong\{[^}]*font-size:13(?:\.25)?px")
-        self.assertRegex(self.app_css, r"\.pos-detail-card \.example-card span\{[^}]*font-size:12px")
-        self.assertRegex(self.app_css, r"\.pos-detail-grid\{[^}]*grid-template-columns")
+        self.assertRegex(self.app_css, r"\.pos-detail-card \.example-card strong\s*\{[^}]*font-size:\s*(?:13(?:\.25)?px|var\(--ds-font-desktop-md\))")
+        self.assertRegex(self.app_css, r"\.pos-detail-card \.example-card span\s*\{[^}]*font-size:\s*(?:12px|var\(--ds-font-desktop-sm\))")
+        self.assertRegex(self.app_css, r"\.pos-detail-grid\s*\{[^}]*grid-template-columns")
 
     def test_browser_normalizer_preserves_and_sorts_sense_index(self):
         self.assertIn("Number.isInteger(e.sense_index)", self.app_js)
-        self.assertIn("Number.isInteger(e.sense_index)", self.app_js)
-        self.assertIn("sort((a,b)=>a.sense_index-b.sense_index)", self.app_js)
+        self.assertRegex(self.app_js, r"sort\(\(a,\s*b\)\s*=>\s*a\.sense_index\s*-\s*b\.sense_index\)")
 
 
 if __name__ == "__main__":

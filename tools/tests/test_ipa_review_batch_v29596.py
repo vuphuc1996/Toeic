@@ -33,10 +33,25 @@ class UsIpaReviewBatchV29596Tests(unittest.TestCase):
                 cls.canonical[record["id"]] = record
 
     def test_manifest_lineage_and_inventory(self):
-        self.assertEqual(self.manifest["version"], "2.95.99")
-        self.assertEqual(self.manifest["totalWords"], 1491)
+        package = read_json("package.json")
+        self.assertEqual(self.manifest["version"], package["version"])
+        self.assertGreaterEqual(tuple(int(part) for part in self.manifest["version"].split(".")), (2, 96, 0))
+        self.assertEqual(self.manifest["totalWords"], 1573)
         populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in self.canonical.values())
-        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1491, 1361, 130))
+        self.assertEqual((len(self.canonical), populated, len(self.canonical) - populated), (1573, 1443, 130))
+        later_ids = {
+            row["id"]
+            for rel in (
+                "data/vocabulary/batch-037.json",
+                "data/vocabulary/batch-038.json",
+                "data/vocabulary/batch-039.json",
+                "data/vocabulary/batch-040.json",
+            )
+            for row in read_json(rel)["words"]
+        }
+        pre_037 = {rid: row for rid, row in self.canonical.items() if rid not in later_ids}
+        pre_037_populated = sum(bool((row.get("phonetic") or {}).get("us", "").strip()) for row in pre_037.values())
+        self.assertEqual((len(pre_037), pre_037_populated, len(pre_037) - pre_037_populated), (1491, 1361, 130))
         self.assertEqual(self.ledger["baseDataVersion"], "2.95.95")
         self.assertEqual(self.ledger["targetDataVersion"], "2.95.96")
         self.assertEqual(self.ledger["applicationStatus"], "applied_guarded")

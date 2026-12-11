@@ -26,10 +26,10 @@ class IpaBacklogClassificationTests(unittest.TestCase):
 
     def test_canonical_ipa_balance_reconciles(self):
         package = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
-        app_source = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+        app_source = (ROOT / "assets/js/core/state.js").read_text(encoding="utf-8")
         html_source = (ROOT / "index.html").read_text(encoding="utf-8")
         worker_source = (ROOT / "sw.js").read_text(encoding="utf-8")
-        app_version = re.search(r"const APP_RELEASE_VERSION = ['\"]([^'\"]+)['\"]", app_source)
+        app_version = re.search(r"APP_RELEASE_VERSION = ['\"]([^'\"]+)['\"]", app_source)
         html_version = re.search(r"<meta name=\"app-release\" content=\"([^\"]+)\"", html_source)
         worker_version = re.search(r"const VERSION = ['\"]([^'\"]+)['\"]", worker_source)
         self.assertIsNotNone(app_version, "APP_RELEASE_VERSION marker must exist")

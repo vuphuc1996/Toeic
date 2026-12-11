@@ -4,6 +4,8 @@ import re
 import unittest
 from pathlib import Path
 
+from helpers import read_all_css, read_all_js
+
 ROOT = Path(__file__).resolve().parents[2]
 
 
@@ -12,9 +14,9 @@ class FoundationListeningTests(unittest.TestCase):
     def setUpClass(cls):
         cls.data = json.loads((ROOT / "data/learning-path/foundation-listening.json").read_text(encoding="utf-8"))
         cls.lessons = json.loads((ROOT / "data/learning-path/pre-a1-a1.json").read_text(encoding="utf-8"))["lessons"]
-        cls.app = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+        cls.app = read_all_js(ROOT)
         cls.sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-        cls.css = (ROOT / "assets/css/design-system.css").read_text(encoding="utf-8")
+        cls.css = read_all_css(ROOT)
 
     def test_all_clips_map_one_to_each_stable_lesson(self):
         self.assertEqual(len(self.data["clips"]), 36)
@@ -131,13 +133,14 @@ class FoundationListeningTests(unittest.TestCase):
         self.assertTrue(self.data["playback"]["usesCurrentAppVoiceSettings"])
 
     def test_path_cards_use_per_resource_question_count_and_practice_threshold(self):
-        self.assertIn("const listeningResource=(state.foundationListeningClips||[]).find(item=>item.lessonId===lesson.id&&!item.supplementary);", self.app)
-        self.assertIn("renderFoundationListeningPanel(extendedListeningClip,id,'listening2')", self.app)
-        self.assertIn("scopeId?`${lessonId}::${scopeId}`:lessonId", self.app)
-        self.assertIn("listeningResource?.questions?.length||2", self.app)
-        self.assertIn("listeningResource?.minimumUniqueQuestions||2", self.app)
-        self.assertIn("listeningResource?.practiceAccuracyThreshold||0.8", self.app)
-        self.assertIn("${listening.uniqueQuestions}/${listeningTarget} câu", self.app)
+        compact_app = " ".join(self.app.split())
+        self.assertIn("const listeningResource = (state.foundationListeningClips || []).find(item => item.lessonId === lesson.id && !item.supplementary);", compact_app)
+        self.assertRegex(compact_app, r"renderFoundationListeningPanel\(\s*extendedListeningClip,\s*id,\s*'listening2'\s*\)")
+        self.assertIn("scopeId ? `${lessonId}::${scopeId}` : lessonId", compact_app)
+        self.assertIn("listeningResource?.questions?.length || 2", compact_app)
+        self.assertIn("listeningResource?.minimumUniqueQuestions || 2", compact_app)
+        self.assertIn("listeningResource?.practiceAccuracyThreshold || 0.8", compact_app)
+        self.assertIn("${listening.uniqueQuestions}/${listeningTarget} câu", compact_app)
 
     def test_runtime_keeps_listening_evidence_separate_and_integrated(self):
         self.assertIn("./data/learning-path/foundation-listening.json", self.app)

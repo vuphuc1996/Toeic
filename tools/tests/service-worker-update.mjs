@@ -1,22 +1,23 @@
 import assert from 'node:assert/strict';
-import fs from 'node:fs';
-import path from 'node:path';
 import vm from 'node:vm';
-import { fileURLToPath } from 'node:url';
+import { readRepo } from './_modular_sources.mjs';
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const read = relative => fs.readFileSync(path.join(root, relative), 'utf8');
-const swSource = read('sw.js');
-const appSource = read('assets/js/app.js');
-const html = read('index.html');
-const css = read('assets/css/app.css');
+const swSource = readRepo('sw.js');
+const releaseLoader = readRepo('assets/js/core/release-loader.js');
+const html = readRepo('index.html');
+const componentsCss = readRepo('assets/css/components.css');
 
 const requiredAssets = JSON.parse(swSource.match(/const REQUIRED = (\[.*?\]);/s)[1]);
 const appShellAssets = JSON.parse(swSource.match(/const APP_SHELL = (\[.*?\]);/s)[1]);
 const releaseVersion = swSource.match(/const VERSION = '([^']+)'/)[1];
 const uiCacheRevision = swSource.match(/const UI_CACHE_REVISION = '([^']+)'/)[1];
-const revisionNumberMatch = uiCacheRevision.match(/^friendly-study-v(\d+)$/);
-assert.ok(revisionNumberMatch && Number(revisionNumberMatch[1]) >= 22, `UI_CACHE_REVISION must be >= friendly-study-v22, got ${uiCacheRevision}`);
+const legacyRevisionMatch = uiCacheRevision.match(/^friendly-study-v(\d+)$/);
+const figmaRevisionMatch = uiCacheRevision.match(/^figma-desktop-v(\d+)$/);
+assert.ok(
+  (figmaRevisionMatch && Number(figmaRevisionMatch[1]) >= 1) ||
+    (legacyRevisionMatch && Number(legacyRevisionMatch[1]) >= 22),
+  `UI_CACHE_REVISION must be >= friendly-study-v22 or figma-desktop-v1, got ${uiCacheRevision}`
+);
 for (const assets of [requiredAssets, appShellAssets]) {
   assert.ok(assets.includes(`./assets/js/flashcard-senses.js?__release=${releaseVersion}`), 'release-keyed module URL must be precached');
   assert.ok(!assets.includes('./assets/js/flashcard-senses.js'), 'unversioned duplicate module URL must not be precached');
@@ -200,10 +201,10 @@ function createWorker({ active = false, failRequired = false, failOptional = fal
   assert.equal(worker.cacheStore.size, 1, 'incomplete new cache must be deleted while old cache is preserved');
 }
 
-// Same-version UI cache revision bump invalidates stale v21 app-shell and forces __sync refresh.
+// Same-version UI cache revision bump invalidates stale v84 app-shell and forces __sync refresh.
 {
   const worker = createWorker({ active: true });
-  const priorSameVersionCache = `toeic-vocab-github-only-v${releaseVersion}-friendly-study-v22`;
+  const priorSameVersionCache = `toeic-vocab-github-only-v${releaseVersion}-friendly-study-v84`;
   const expectedNewCache = `toeic-vocab-github-only-v${releaseVersion}-${uiCacheRevision}`;
   worker.cacheStore.set(priorSameVersionCache, new Map([
     ['https://example.test/Toeic/assets/js/app.js?__release=' + releaseVersion, new Response('stale app.js')]
@@ -215,8 +216,8 @@ function createWorker({ active = false, failRequired = false, failOptional = fal
 
   await worker.dispatchMessage({ type: 'SKIP_WAITING' });
   await worker.dispatchExtendable('activate');
-  assert.equal(worker.cacheStore.has(priorSameVersionCache), false, 'stale v21 same-version cache must be deleted on activate');
-  assert.ok(worker.cacheStore.has(expectedNewCache), 'active v22+ cache must be preserved on activate');
+  assert.equal(worker.cacheStore.has(priorSameVersionCache), false, 'stale same-version cache must be deleted on activate');
+  assert.ok(worker.cacheStore.has(expectedNewCache), 'active UI revision cache must be preserved on activate');
 
   // Verify forced __sync replaces canonical data entry instead of returning stale entry.
   const dataKey = 'https://example.test/Toeic/data/manifest.json';
@@ -230,10 +231,10 @@ function createWorker({ active = false, failRequired = false, failOptional = fal
 // App UI: the user explicitly accepts the waiting worker; controllerchange reloads once.
 assert.match(html, /id="appUpdateBanner"[^>]*hidden/);
 assert.match(html, /id="appUpdateApply"[^>]*>Tải lại</);
-assert.match(appSource, /function showServiceWorkerUpdateBanner\(registration\)/);
-assert.match(appSource, /function watchServiceWorkerUpdates\(registration\)/);
-assert.match(appSource, /pending\.postMessage\(\{type:'SKIP_WAITING'\}\)/);
-assert.match(appSource, /addEventListener\('controllerchange',reloadAfterWorkerSwap/);
-assert.match(css, /\.app-update-banner/);
+assert.match(releaseLoader, /function showServiceWorkerUpdateBanner\(registration\)/);
+assert.match(releaseLoader, /function watchServiceWorkerUpdates\(registration\)/);
+assert.match(releaseLoader, /pending\.postMessage\(\{\s*type:\s*'SKIP_WAITING'\s*\}\)/);
+assert.match(releaseLoader, /addEventListener\('controllerchange',\s*reloadAfterWorkerSwap/);
+assert.match(componentsCss, /\.app-update-banner/);
 
 console.log('PASS: Service Worker release lifecycle — release-keyed data hits the canonical precache; first install activates; updates wait for consent; failures preserve the active cache; optional assets do not block; root shell stays coherent; 404 does not replace index; update banner is wired.');

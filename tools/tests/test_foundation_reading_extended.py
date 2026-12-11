@@ -4,6 +4,8 @@ import json
 import unittest
 from pathlib import Path
 
+from helpers import read_all_css, read_all_js
+
 ROOT = Path(__file__).resolve().parents[2]
 
 
@@ -18,9 +20,9 @@ class FoundationExtendedReadingTests(unittest.TestCase):
         cls.resource = json.loads((ROOT / "data/learning-path/foundation-reading-extended.json").read_text(encoding="utf-8"))
         cls.registry = json.loads((ROOT / "tools/foundation-a2-reading-extended-v2.89.0.json").read_text(encoding="utf-8"))
         cls.curriculum = json.loads((ROOT / "data/learning-path/pre-a1-a1.json").read_text(encoding="utf-8"))
-        cls.app = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+        cls.app = read_all_js(ROOT)
         cls.sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-        cls.css = (ROOT / "assets/css/app.css").read_text(encoding="utf-8")
+        cls.css = read_all_css(ROOT)
 
     def test_thirteen_a2_lessons_have_one_extended_passage_each(self):
         a2_ids = {row["id"] for row in self.curriculum["lessons"] if row.get("level") == "A2"}
@@ -73,18 +75,19 @@ class FoundationExtendedReadingTests(unittest.TestCase):
                 self.assertEqual(row["contentSha256"], canonical_hash(passage))
 
     def test_loader_rendering_scope_and_resume_hooks_are_integrated(self):
-        self.assertIn("foundationReadingExtendedPassages: []", self.app)
-        self.assertIn("fetchReleaseJson('./data/learning-path/foundation-reading-extended.json')", self.app)
-        self.assertIn("state.foundationReadingExtendedPassages=Array.isArray(foundationReadingExtendedData.passages)", self.app)
-        self.assertIn("renderFoundationReadingPanel(extendedReadingPassage,id,'reading2')", self.app)
-        self.assertIn("scopeId==='reading2'?state.foundationReadingExtendedPassages:state.foundationReadingPassages", self.app)
-        self.assertIn("scopeId?`${lessonId}::${scopeId}`:lessonId", self.app)
-        self.assertIn("data-foundation-reading-scope", self.app)
-        self.assertIn("data-foundation-scope", self.app)
-        self.assertIn("openExtensionIds", self.app)
-        self.assertIn("data-foundation-extension", self.app)
-        self.assertIn("chờ kiểm duyệt độc lập", self.app)
-        self.assertIn("chờ duyệt ${extendedReading.uniqueQuestions}", self.app)
+        compact_app = " ".join(self.app.split())
+        self.assertIn("foundationReadingExtendedPassages: []", compact_app)
+        self.assertIn("foundation-reading-extended.json", compact_app)
+        self.assertIn("state.foundationReadingExtendedPassages = Array.isArray(", compact_app)
+        self.assertRegex(self.app, r"renderFoundationReadingPanel\(\s*extendedReadingPassage,\s*id,\s*'reading2'\s*\)")
+        self.assertIn("scopeId === 'reading2' ? state.foundationReadingExtendedPassages : state.foundationReadingPassages", compact_app)
+        self.assertIn("scopeId ? `${lessonId}::${scopeId}` : lessonId", compact_app)
+        self.assertIn("data-foundation-reading-scope", compact_app)
+        self.assertIn("data-foundation-scope", compact_app)
+        self.assertIn("openExtensionIds", compact_app)
+        self.assertIn("data-foundation-extension", compact_app)
+        self.assertIn("chờ kiểm duyệt độc lập", compact_app)
+        self.assertIn("chờ duyệt ${extendedReading.uniqueQuestions}", compact_app)
 
     def test_extended_reading_is_required_in_both_service_worker_lists(self):
         path = '"./data/learning-path/foundation-reading-extended.json"'
@@ -92,8 +95,8 @@ class FoundationExtendedReadingTests(unittest.TestCase):
 
     def test_extension_layout_is_responsive_and_uses_readable_type(self):
         self.assertIn(".foundation-reading-extension", self.css)
-        self.assertIn("@media(max-width:560px){.foundation-reading-extension>summary", self.css)
-        self.assertIn("font-size:12.5px", self.css)
+        self.assertRegex(self.css, r"@media\s*\(\s*max-width:\s*(?:560|640)px\s*\)\s*\{[^}]*\.foundation-reading-extension\s*>\s*summary")
+        self.assertIn("var(--ds-font-meta)", self.css)
 
     def test_existing_base_reading_resource_is_not_replaced(self):
         base = json.loads((ROOT / "data/learning-path/foundation-reading.json").read_text(encoding="utf-8"))

@@ -49,11 +49,12 @@ class MissingIpaCurrentInventoryTests(unittest.TestCase):
         self.assertEqual(len(actual), len(expected))
 
     def test_current_release_ipa_balance_reconciles_to_manifest(self):
+        from helpers import read_all_js
         package = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
-        app_source = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+        app_source = read_all_js(ROOT)
         html_source = (ROOT / "index.html").read_text(encoding="utf-8")
         worker_source = (ROOT / "sw.js").read_text(encoding="utf-8")
-        app_version = re.search(r"const APP_RELEASE_VERSION = ['\"]([^'\"]+)['\"]", app_source)
+        app_version = re.search(r"(?:export\s+)?const APP_RELEASE_VERSION = ['\"]([^'\"]+)['\"]", app_source)
         html_version = re.search(r"<meta name=\"app-release\" content=\"([^\"]+)\"", html_source)
         worker_version = re.search(r"const VERSION = ['\"]([^'\"]+)['\"]", worker_source)
         self.assertIsNotNone(app_version, "APP_RELEASE_VERSION marker must exist")

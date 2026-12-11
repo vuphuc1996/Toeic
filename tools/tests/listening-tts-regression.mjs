@@ -1,21 +1,19 @@
 import assert from 'node:assert/strict';
-import fs from 'node:fs';
 import vm from 'node:vm';
+import { readAllJs, readRepo, stripModuleSyntax } from './_modular_sources.mjs';
 
-const appSource = fs.readFileSync(new URL('../../assets/js/app.js', import.meta.url), 'utf8');
-assert.match(appSource,/class="data-module-health-list"/,'Data Management uses the stylesheet-backed grid class');
-assert.match(appSource,/SCROLL_REVEAL_SELECTOR=.*?level-meter-panel/,'learning meter is observed');
-assert.match(appSource,/function confirmToast\(/,'in-app confirmations use actionable Toasts');
-assert.equal(appSource.includes('window.confirm('),false,'no browser confirm dialogs remain');
-assert.equal(appSource.includes('if(!confirm('),false,'no bare browser confirm dialogs remain');
-assert.equal(appSource.includes('window.msg('),false,'no legacy window.msg calls remain');
-assert.equal(appSource.includes('windows.msg('),false,'no legacy windows.msg calls remain');
-assert.match(appSource,/function showResumableActivityToast\(/,'interrupted sessions use Toasts');
-assert.equal(appSource.includes('data-listening-stop'),false,'the old Listening Stop control is gone');
-const start = appSource.indexOf('let listeningPlaybackToken=0;');
-const end = appSource.indexOf('async function answerListeningQuestion(', start);
-assert.notEqual(start, -1, 'Listening/TTS implementation must exist');
-assert.notEqual(end, -1, 'TTS implementation boundary must exist');
+const allJs = readAllJs({ includeSw: false });
+const ttsJs = readRepo('assets/js/core/tts.js');
+const stateJs = readRepo('assets/js/core/state.js');
+assert.match(allJs, /class="data-module-health-list"/, 'Data Management uses the stylesheet-backed grid class');
+assert.match(allJs, /SCROLL_REVEAL_SELECTOR\s*=\s*.*?level-meter-panel/, 'learning meter is observed');
+assert.match(allJs, /function confirmToast\(/, 'in-app confirmations use actionable Toasts');
+assert.equal(allJs.includes('window.confirm('), false, 'no browser confirm dialogs remain');
+assert.equal(allJs.includes('if(!confirm(') || allJs.includes('if (!confirm('), false, 'no bare browser confirm dialogs remain');
+assert.equal(allJs.includes('window.msg('), false, 'no legacy window.msg calls remain');
+assert.equal(allJs.includes('windows.msg('), false, 'no legacy windows.msg calls remain');
+assert.match(allJs, /function showResumableActivityToast\(/, 'interrupted sessions use Toasts');
+assert.equal(allJs.includes('data-listening-stop'), false, 'the old Listening Stop control is gone');
 
 const DEFAULT_TTS_SETTINGS = {
   accent: 'en-US', defaultGender: 'female', maleVoiceURI: '', femaleVoiceURI: '',
@@ -93,13 +91,14 @@ const context = {
   document: { createElement: () => ({ value: '', textContent: '' }), querySelectorAll: () => [] },
   escapeHtml: value => String(value ?? '').replaceAll('&', '&amp;').replaceAll('\"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;'),
   toast: message => { context.toasts.push(message); },
+  dbSet: async () => {},
   toasts: [],
   setTimeout(callback, ms) { if(ms<=2500)gapDurations.push(ms); const id = ++nextTimerId; timerDurations.set(id, ms); if (ms > 2500 || holdGapTimers) pendingGapTimers.set(id, callback); else queueMicrotask(callback); return id; },
   clearTimeout(id) { pendingGapTimers.delete(id); timerDurations.delete(id); },
   queueMicrotask,
 };
 vm.createContext(context);
-vm.runInContext(`${appSource.slice(start, end)}
+vm.runInContext(`${stripModuleSyntax(ttsJs)}
 globalThis.__chooseEnglishVoice = chooseEnglishVoice;
 globalThis.__recommendedMaleVoice = recommendedMaleVoice;
 globalThis.__refreshSpeechVoiceSelectors = refreshSpeechVoiceSelectors;
@@ -114,19 +113,9 @@ globalThis.__speakUtteranceForResumeTest = (text, options = {}) => {
   const token = ++listeningPlaybackToken;
   return speakUtterance(text, options, token);
 };
-globalThis.__prepareSpeechEngine = prepareSpeechEngine;`, context, { timeout: 1000 });
-
-const readingStart = appSource.indexOf('async function playReadingText(id){');
-const readingEnd = appSource.indexOf('async function answerReadingQuestion(', readingStart);
-assert.notEqual(readingStart, -1, 'Reading aloud action must exist');
-assert.notEqual(readingEnd, -1, 'Reading aloud action boundary must exist');
-vm.runInContext(`${appSource.slice(readingStart, readingEnd)}\nglobalThis.__playReadingText = playReadingText;`, context, { timeout: 1000 });
-
-const foundationStart = appSource.indexOf('async function playFoundationListening(clipId){');
-const foundationEnd = appSource.indexOf('function answerFoundationListening(', foundationStart);
-assert.notEqual(foundationStart, -1, 'Foundation dialogue playback must exist');
-assert.notEqual(foundationEnd, -1, 'Foundation playback function boundary must exist');
-vm.runInContext(`${appSource.slice(foundationStart, foundationEnd)}\nglobalThis.__playFoundationListening = playFoundationListening;`, context, { timeout: 1000 });
+globalThis.__prepareSpeechEngine = prepareSpeechEngine;
+globalThis.__playReadingText = playReadingText;
+globalThis.__playFoundationListening = playFoundationListening;`, context, { timeout: 1000 });
 
 // The settings UI helper must exist and safely handle an empty, delayed or populated device voice list.
 context.__refreshSpeechVoiceSelectors();
@@ -619,23 +608,23 @@ assert.doesNotMatch(spoken.slice(mockSkipStart).map(item => item.text).join(' | 
   'Mock does not repeat the Part title or lead-in after its own transition');
 
 // Reading and listening controls are present in source, and every speech route goes through the guarded queue.
-assert.match(appSource, /data-reading-speak=/);
-assert.equal((appSource.match(/\bsynth\.speak\(utterance\)/g) || []).length, 1, 'all TTS playback must use the shared guarded utterance function');
-assert.match(appSource, /const SPEECH_START_TIMEOUT_MS = 10000/);
-assert.match(appSource, /const SPEECH_END_TIMEOUT_MIN_MS = 20000/);
-assert.doesNotMatch(appSource, /TTS_PREPARATION_DELAY_MS/);
-assert.equal((appSource.match(/function\s+speakText\s*\(/g)||[]).length,1,'only one single-utterance route implementation may exist');
-assert.equal((appSource.match(/function\s+speakUtterance\s*\(/g)||[]).length,1,'only one shared utterance guard may exist');
-assert.match(appSource, /const PART1_TITLE_PAUSE_MS = 1000/);
-assert.match(appSource, /const PART1_LEAD_IN_PAUSE_MS = 1000/);
-assert.match(appSource, /const PART1_OPTION_LABEL_PAUSE_MS = 1500/);
-assert.match(appSource, /const PART_OPTION_LABEL_PAUSE_MS = 1000/);
-assert.match(appSource, /const PART_OPTION_GAP_MS = 1000/);
-assert.match(appSource, /prepareSpeechEngine\(playbackToken\)/);
-assert.match(appSource, /say\(isPart1\?/);
-assert.match(appSource, /speakUtterance\(value,\{accent:segment\?\.accent\|\|cfg\.accent/);
-assert.match(appSource, /'Part 2':\{name:'Question–Response'/);
-assert.match(appSource, /PART_OPTION_LABEL_PAUSE_MS,playbackToken/);
+assert.match(allJs, /data-reading-speak=/);
+assert.equal((allJs.match(/\bsynth\.speak\(utterance\)/g) || []).length, 1, 'all TTS playback must use the shared guarded utterance function');
+assert.match(stateJs, /const SPEECH_START_TIMEOUT_MS = 10000/);
+assert.match(stateJs, /const SPEECH_END_TIMEOUT_MIN_MS = 20000/);
+assert.doesNotMatch(allJs, /TTS_PREPARATION_DELAY_MS/);
+assert.equal((allJs.match(/function\s+speakText\s*\(/g) || []).length, 1, 'only one single-utterance route implementation may exist');
+assert.equal((allJs.match(/function\s+speakUtterance\s*\(/g) || []).length, 1, 'only one shared utterance guard may exist');
+assert.match(stateJs, /const PART1_TITLE_PAUSE_MS = 1000/);
+assert.match(stateJs, /const PART1_LEAD_IN_PAUSE_MS = 1000/);
+assert.match(stateJs, /const PART1_OPTION_LABEL_PAUSE_MS = 1500/);
+assert.match(stateJs, /const PART_OPTION_LABEL_PAUSE_MS = 1000/);
+assert.match(stateJs, /const PART_OPTION_GAP_MS = 1000/);
+assert.match(ttsJs, /prepareSpeechEngine\(playbackToken\)/);
+assert.match(ttsJs, /say\(isPart1 \?/);
+assert.match(ttsJs, /speakUtterance\(value,\s*\{\s*accent:\s*segment\?\.accent \|\| cfg\.accent/);
+assert.match(ttsJs, /'Part 2':\s*\{\s*name:\s*'Question–Response'/);
+assert.match(ttsJs, /PART_OPTION_LABEL_PAUSE_MS,\s*playbackToken/);
 
 console.log('Listening/TTS regression PASS: Parts 1–4 title/lead-in/content/question/lettered-choice sequence, Reading Parts 5–7, immediate gesture-stack playback, voice fallbacks, stale-event guard, speech watchdog, speaker pacing and safe cancellation.');
 

@@ -4,6 +4,8 @@ import re
 import unittest
 from pathlib import Path
 
+from helpers import read_all_js
+
 ROOT = Path(__file__).resolve().parents[2]
 
 
@@ -11,7 +13,7 @@ class FoundationPathwayTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.data = json.loads((ROOT / "data/learning-path/pre-a1-a1.json").read_text(encoding="utf-8"))
-        cls.app = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+        cls.app = read_all_js(ROOT)
         cls.html = (ROOT / "index.html").read_text(encoding="utf-8")
         cls.sw = (ROOT / "sw.js").read_text(encoding="utf-8")
 
@@ -72,7 +74,7 @@ class FoundationPathwayTests(unittest.TestCase):
         self.assertIn("động từ nguyên mẫu", suggestion["rationale"])
 
     def test_lesson_position_uses_the_correct_level_denominator(self):
-        self.assertIn("const lessonDenominator=x.level==='A2'?13:10;", self.app)
+        self.assertIn("const lessonDenominator = x.level === 'A2' ? 13 : 10;", self.app)
         self.assertIn('MỤC TIÊU ${x.order}/${lessonDenominator}', self.app)
         a2=[row for row in self.data["lessons"] if row["level"]=="A2"]
         self.assertEqual((a2[-1]["order"], len(a2)), (13, 13))

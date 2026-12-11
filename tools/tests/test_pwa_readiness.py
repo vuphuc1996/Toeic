@@ -3,6 +3,8 @@ import re
 import unittest
 from pathlib import Path
 
+from helpers import read_all_js
+
 ROOT = Path(__file__).resolve().parents[2]
 
 class PWAReadinessTests(unittest.TestCase):
@@ -50,7 +52,7 @@ class PWAReadinessTests(unittest.TestCase):
         for name in ("REQUIRED", "APP_SHELL"):
             canonical = {path.split("?", 1)[0].removeprefix("./") for path in self.array(name)}
             self.assertNotIn("data/vocabulary/batch-031.json", canonical)
-        app = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+        app = read_all_js(ROOT)
         self.assertNotIn("batch-031.json", app)
         required = {path.split("?", 1)[0].removeprefix("./") for path in self.array("REQUIRED")}
         for letter in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
@@ -65,12 +67,12 @@ class PWAReadinessTests(unittest.TestCase):
             self.assertIn(path, required)
             self.assertIn(path, shell)
             self.assertIn(path, integrity)
-        self.assertRegex(self.sw, r"const UI_CACHE_REVISION = '(?:rebuild-v\d+|friendly-study-v\d+)'")
+        self.assertRegex(self.sw, r"const UI_CACHE_REVISION = '(?:figma-desktop-v\d+|rebuild-v\d+|friendly-study-v\d+)'")
     def test_topic_illustrations_are_not_precached_after_inline_svg_migration(self):
         for name in ("OPTIONAL", "APP_SHELL"):
             topic_assets = [path for path in self.array(name) if path.startswith("./assets/topics/")]
             self.assertEqual(topic_assets, [], f"{name} must not precache legacy topic illustrations")
-        app = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+        app = read_all_js(ROOT)
         self.assertNotIn("./assets/topics/", app)
     def test_part1_uses_jpg_only_and_has_no_svg_fallback_assets(self):
         required = self.array("REQUIRED")

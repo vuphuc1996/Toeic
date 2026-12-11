@@ -65,17 +65,18 @@ class FoundationProductionRevisionTests(unittest.TestCase):
         self.assertIn('basedOnResponse: previousResponse', source)
 
     def test_revision_ui_requires_review_and_self_assessment(self):
-        app = (ROOT / 'assets/js/app.js').read_text(encoding='utf-8')
+        from helpers import read_all_js
+        app = " ".join(read_all_js(ROOT).split())
         self.assertIn('data-foundation-production-revision-save', app)
         self.assertIn('data-foundation-revision-check', app)
         self.assertIn('data-foundation-revision-text', app)
-        self.assertIn('reviewChecks.some(value=>!value)', app)
-        self.assertIn('ratings.some(value=>value===null)', app)
+        self.assertIn('reviewChecks.some(value => !value)', app)
+        self.assertIn('ratings.some(value => value === null)', app)
         self.assertIn('Bản trước để đối chiếu', app)
-        self.assertIn("const initialResponse=String(saved?.initialResponse||saved?.attempts?.[0]?.response||saved?.latestResponse||'')", app)
-        self.assertIn('const initialRatings=Array.isArray(initialAttempt?.ratings)', app)
-        self.assertIn('escapeHtml(initialResponse)', app)
-        self.assertIn('escapeHtml(latestResponse)', app)
+        self.assertIn("const initialResponse = String(saved?.initialResponse || saved?.attempts?.[0]?.response || saved?.latestResponse || '')", app)
+        self.assertIn('const initialRatings = Array.isArray(initialAttempt?.ratings)', app)
+        self.assertRegex(app, r"escapeHtml\(\s*initialResponse\s*\)")
+        self.assertRegex(app, r"escapeHtml\(\s*latestResponse\s*\)")
 
     def test_javascript_revision_engine_passes(self):
         result = subprocess.run(

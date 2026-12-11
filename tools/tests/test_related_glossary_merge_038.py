@@ -175,7 +175,7 @@ class RelatedGlossaryMerge038Tests(unittest.TestCase):
     def test_glossary_identity_is_unique(self):
         keys = [row["term"].strip().casefold() for row in self.glossary["terms"]]
         self.assertEqual(len(keys), len(set(keys)))
-        self.assertEqual(len(keys), 571)
+        self.assertEqual(len(keys), 601)
 
 if __name__ == "__main__":
     unittest.main()

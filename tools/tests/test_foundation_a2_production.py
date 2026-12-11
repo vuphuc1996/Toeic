@@ -121,7 +121,8 @@ class FoundationA2ProductionTests(unittest.TestCase):
                     self.assertEqual(rows[lesson['id']]['sha256'], digest)
 
     def test_legacy_production_records_are_not_reused_as_new_a2_evidence(self):
-        app = (ROOT / 'assets/js/app.js').read_text(encoding='utf-8')
+        from helpers import read_all_js
+        app = read_all_js(ROOT)
         evidence = (ROOT / 'assets/js/foundation-evidence.js').read_text(encoding='utf-8')
         self.assertIn('legacyProductionSaved', app)
         self.assertIn('Bài tự tạo từ phiên bản trước vẫn được giữ', app)

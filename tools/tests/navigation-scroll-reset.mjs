@@ -1,8 +1,11 @@
 import assert from 'node:assert/strict';
-import fs from 'node:fs';
 import vm from 'node:vm';
+import { readRepo, stripModuleSyntax } from './_modular_sources.mjs';
 
-const appSource = fs.readFileSync(new URL('../../assets/js/app.js', import.meta.url), 'utf8');
+const modalSource = readRepo('assets/js/ui/modal.js');
+const shellSource = readRepo('assets/js/ui/shell.js');
+const dictionarySource = readRepo('assets/js/ui/dictionary.js');
+const robotSource = readRepo('assets/js/ui/robot-panel.js');
 
 class MockClassList {
   constructor(initial = []) {
@@ -312,40 +315,71 @@ function createHarness() {
     robotSaveSettings() {},
     updateRobotInsightsToggle() {},
     startPlacementDiagnostic() {},
+    syncTopicShowcaseSelection() {},
+    syncPageModuleStateBanner() {},
+    observeActivePageScrollReveal() {},
+    showResumableActivityToast() {},
+    clearBackgroundToasts() {},
+    icon: name => `<span data-icon="${name}"></span>`,
   };
+  context.uiRefs = {
+    get learningFocusState() { return context.learningFocusState; },
+    set learningFocusState(v) { context.learningFocusState = v; },
+    assessmentResultFocusState: null,
+    modalReturnFocusTarget: null,
+    modalBackgroundSnapshots: null,
+    pendingPreviewAction: null,
+    handlers: {
+      renderDictionary: () => context.renderDictionary(),
+      renderFlashHome: () => context.renderFlashHome(),
+      renderDataTable: () => context.renderDataTable(),
+      renderQuestion: () => context.renderQuestion(),
+      updatePracticeStats: () => context.updatePracticeStats(),
+      renderFoundationPath: () => context.renderFoundationPath(),
+      renderGrammarLibrary: () => context.renderGrammarLibrary(),
+      renderReadingLibrary: () => context.renderReadingLibrary(),
+      renderListeningLibrary: () => context.renderListeningLibrary(),
+      openMockWorkspace: () => context.openMockWorkspace(),
+      renderToeicPartInsights: () => context.renderToeicPartInsights(),
+      renderLearningObjectiveProgress: () => context.renderLearningObjectiveProgress(),
+      renderRecallQueue: () => context.renderRecallQueue(),
+      renderReminderStatus: () => context.renderReminderStatus(),
+      setQuickHelpOpen: open => context.setQuickHelpOpen(open),
+      pauseAutoAdvance: () => context.pauseAutoAdvance(),
+      resumeAutoAdvance: () => context.resumeAutoAdvance(),
+      nextQuestion: () => context.nextQuestion(),
+      hasResumablePracticeSession: () => false,
+    },
+  };
+  context.learningFocusState = { active: false, kind: '', nodes: [] };
 
   vm.createContext(context);
 
-  const focusStart = appSource.indexOf('let learningFocusState =');
-  const focusEnd = appSource.indexOf('function syncPracticeModeSelection(', focusStart);
-  assert.notEqual(focusStart, -1, 'missing learningFocusState block');
+  const focusStart = modalSource.indexOf('export function isUsableFocusTarget(');
+  const focusEnd = modalSource.indexOf('export function assessmentConfettiMarkup(', focusStart);
+  assert.notEqual(focusStart, -1, 'missing focus/modal block in ui/modal.js');
   assert.notEqual(focusEnd, -1, 'missing boundary after closeLearningFocus');
 
-  const navStart = appSource.indexOf('let navigationScrollResetToken =');
-  const navEnd = appSource.indexOf('function filteredWords(', navStart);
+  const navStart = shellSource.indexOf('let navigationScrollResetToken =');
+  const navEnd = shellSource.indexOf('export function bindResponsiveHeaderLayout(', navStart);
   assert.notEqual(navStart, -1, 'missing navigationScrollResetToken / resetMainNavigationScroll block');
-  assert.notEqual(navEnd, -1, 'missing boundary after navigate');
+  assert.notEqual(navEnd, -1, 'missing boundary after openMobileGroupMenu');
 
-  const goToLetterLine = appSource.match(/^function goToLetter\([^\n]+$/m)?.[0];
-  assert.ok(goToLetterLine, 'missing goToLetter');
+  const goToLetterStart = dictionarySource.indexOf('export function goToLetter(');
+  assert.notEqual(goToLetterStart, -1, 'missing goToLetter in ui/dictionary.js');
+  const goToLetterBlock = dictionarySource.slice(goToLetterStart);
 
-  const mobileGroupStart = appSource.indexOf('function openMobileGroupMenu(');
-  const mobileGroupEnd = appSource.indexOf('const MOCK_HISTORY_KEY', mobileGroupStart);
-  assert.notEqual(mobileGroupStart, -1, 'missing openMobileGroupMenu');
-  assert.notEqual(mobileGroupEnd, -1, 'missing boundary after openMobileGroupMenu');
-
-  const robotCmdStart = appSource.indexOf('function handleRobotCommand(');
-  const robotCmdEnd = appSource.indexOf('function handleRobotInput(', robotCmdStart);
-  assert.notEqual(robotCmdStart, -1, 'missing handleRobotCommand');
+  const robotCmdStart = robotSource.indexOf('export function handleRobotCommand(');
+  const robotCmdEnd = robotSource.indexOf('export function handleRobotInput(', robotCmdStart);
+  assert.notEqual(robotCmdStart, -1, 'missing handleRobotCommand in ui/robot-panel.js');
   assert.notEqual(robotCmdEnd, -1, 'missing boundary after handleRobotCommand');
 
   vm.runInContext(
     [
-      appSource.slice(focusStart, focusEnd),
-      appSource.slice(navStart, navEnd),
-      goToLetterLine,
-      appSource.slice(mobileGroupStart, mobileGroupEnd),
-      appSource.slice(robotCmdStart, robotCmdEnd),
+      stripModuleSyntax(modalSource.slice(focusStart, focusEnd)),
+      stripModuleSyntax(shellSource.slice(navStart, navEnd)),
+      stripModuleSyntax(goToLetterBlock),
+      stripModuleSyntax(robotSource.slice(robotCmdStart, robotCmdEnd)),
     ].join('\n'),
     context,
     { timeout: 1000 }
@@ -406,17 +440,17 @@ function createHarness() {
 
 // 1. Source-level invariants: no smooth scroll in navigate() and $$('[data-page]') is fixed.
 {
-  const navBlock = appSource.slice(
-    appSource.indexOf('function navigate(page){'),
-    appSource.indexOf('function filteredWords(', appSource.indexOf('function navigate(page){'))
+  const navBlock = shellSource.slice(
+    shellSource.indexOf('export function navigate('),
+    shellSource.indexOf('export function openMobileGroupMenu(')
   );
   assert.match(navBlock, /\$\$\('\[data-page\]'\)\.forEach/, 'navigate() must query all [data-page] buttons using $$');
   assert.doesNotMatch(navBlock, /behavior:\s*['"]smooth['"]/, 'navigate() must never use smooth scroll for page reset');
-  assert.match(navBlock, /const pageChanged=page!==state\.activePage;/, 'navigate() must compute pageChanged');
-  assert.match(navBlock, /if\(pageChanged\)\s*\{[\s\S]*?resetMainNavigationScroll\(page\);[\s\S]*?target\.focus\?\.\(\{preventScroll:true\}\)/, 'navigate() must reset scroll and move focus into the new page only after a page change');
+  assert.match(navBlock, /const pageChanged = page !== state\.activePage;/, 'navigate() must compute pageChanged');
+  assert.match(navBlock, /if \(pageChanged\) \{\s*resetMainNavigationScroll\(page\);[\s\S]*?target\.focus\?\.\(\{ preventScroll: true \}\)/, 'navigate() must reset scroll and move focus into the new page only after a page change');
 }
 
-// 2. Main reported flow: foundation (Lộ trình học) scrolled to bottom -> Từ vựng (dictionary)
+// 2. Main reported flow: foundation (Lộ trình học) scrolled to bottom -> Từ điển (dictionary)
 {
   const h = createHarness();
   h.context.navigate('foundation');
@@ -436,7 +470,7 @@ function createHarness() {
   dictBtn.dispatchClick();
 
   assert.equal(h.context.state.activePage, 'dictionary');
-  assert.equal(h.pageTitle.textContent, 'Từ vựng');
+  assert.equal(h.pageTitle.textContent, 'Từ điển');
   h.assertPageAtTop('foundation -> dictionary (sync)');
 
   // Even if browser reflow temporarily nudges scrollTop before rAF, post-layout rAF re-clamps to 0.

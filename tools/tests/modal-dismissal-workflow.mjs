@@ -1,8 +1,12 @@
 import assert from 'node:assert/strict';
-import fs from 'node:fs';
 import vm from 'node:vm';
+import { readAllJs, readRepo, stripModuleSyntax } from './_modular_sources.mjs';
 
-const source = fs.readFileSync(new URL('../../assets/js/app.js', import.meta.url), 'utf8');
+const allJs = readAllJs({ includeSw: false });
+const modalJs = readRepo('assets/js/ui/modal.js');
+const librariesJs = readRepo('assets/js/ui/libraries.js');
+const practiceJs = readRepo('assets/js/ui/practice.js');
+const html = readRepo('index.html');
 const nodes = new Map();
 let activeElement = null;
 function makeNode() {
@@ -78,43 +82,67 @@ const context = {
   finalizePlacementDiagnostic() { context.finalizedPlacement = true; },
   escapeHtml: value => String(value ?? ''),
   assessmentConfettiMarkup: () => '<div class="confetti"></div>',
-  console: { error() {} },
+  dbSet: async () => {},
+  trackObjectivePractice() {},
+  saveObjectivePractice: async () => {},
+  clearBackgroundToasts() {},
+  compactInlinePracticeFeedback() {},
+  scheduleAutoAdvance() {},
+  console: { error() {}, warn() {} },
+};
+context.uiRefs = {
+  get learningFocusState() { return context.learningFocusState; },
+  set learningFocusState(v) { context.learningFocusState = v; },
+  get assessmentResultFocusState() { return context.assessmentResultFocusState; },
+  set assessmentResultFocusState(v) { context.assessmentResultFocusState = v; },
+  get modalReturnFocusTarget() { return context.modalReturnFocusTarget; },
+  set modalReturnFocusTarget(v) { context.modalReturnFocusTarget = v; },
+  modalBackgroundSnapshots: null,
+  pendingPreviewAction: null,
+  handlers: {
+    confirmPracticeBatchResult: () => context.confirmPracticeBatchResult(),
+    confirmFoundationAssessmentResult: () => context.confirmFoundationAssessmentResult(),
+    confirmSinglePracticeResult: opts => context.confirmSinglePracticeResult(opts),
+    confirmFlashQuizResult: () => context.confirmFlashQuizResult(),
+    finalizePlacementDiagnostic: () => context.finalizePlacementDiagnostic(),
+    confirmMockExamResult: () => context.confirmMockExamResult(),
+    dismissPracticeReviewModal: () => context.dismissPracticeReviewModal(),
+    cancelAutoAdvanceWait: () => context.cancelAutoAdvanceWait(),
+    renderReminderStatus: () => context.renderReminderStatus(),
+    renderQuestion: () => context.renderQuestion(),
+    updateAutoAdvanceUI: () => context.updateAutoAdvanceUI(),
+    clearAutoAdvance: () => context.clearAutoAdvance(),
+    recordRobotAnswerOutcome() {},
+  },
 };
 vm.createContext(context);
 
-function expose(name, endMarker) {
-  const start = source.indexOf(`function ${name}(`);
-  const asyncStart = source.indexOf(`async function ${name}(`);
-  const actualStart = asyncStart >= 0 && (start < 0 || asyncStart < start) ? asyncStart : start;
-  assert.ok(actualStart >= 0, `missing ${name}`);
-  const end = source.indexOf(endMarker, actualStart);
-  assert.ok(end > actualStart, `missing end marker for ${name}`);
-  vm.runInContext(`${source.slice(actualStart, end)}\nglobalThis.__exposed = ${name};`, context, { timeout: 1000 });
-  return context.__exposed;
-}
+const modalStart = modalJs.indexOf('export function isUsableFocusTarget(');
+const modalEnd = modalJs.indexOf('export function renderPreviewModal(', modalStart);
+assert.ok(modalStart >= 0 && modalEnd > modalStart, 'missing ui/modal.js workflow block');
 
-expose('isUsableFocusTarget', 'function focusActivePageFallback');
-expose('focusActivePageFallback', 'function findFocusTargetReplacement');
-expose('findFocusTargetReplacement', 'function focusTargetOrFallback');
-expose('focusTargetOrFallback', 'function modalFocusableElements');
-expose('modalFocusableElements', 'function focusModalLayer');
-expose('focusModalLayer', 'function handleModalLayerKeydown');
-expose('handleModalLayerKeydown', 'function restoreModalFocus');
-expose('restoreModalFocus', 'function showModalLayer');
-expose('showModalLayer', 'function hideModalLayer');
-expose('hideModalLayer', 'function openLearningFocus');
-expose('resetModalLayer', 'async function confirmPendingAssessmentResult');
-expose('confirmPendingAssessmentResult', 'async function dismissPracticeReviewModal');
-expose('dismissPracticeReviewModal', 'function closeModal');
-expose('closeModal', 'function downloadFile');
-expose('closeAutoAdvanceWaitModal', 'function showAutoAdvanceWaitModal');
-expose('cancelAutoAdvanceWait', 'async function acknowledgePracticeReview');
-expose('assessmentResultBodyMarkup', 'function showAssessmentResultInLearningFocus');
-expose('showAssessmentResultInLearningFocus', 'function restoreAssessmentResultLearningFocus');
-expose('showAssessmentResultModal', 'function closeAssessmentResultModal');
-expose('maybeShowPracticeBatchResult', 'async function stagePracticeBatchAnswer');
-expose('confirmSinglePracticeResult', 'async function nextQuestion');
-expose('showSinglePracticeResult', 'async function confirmSinglePracticeResult');
+const batchStart = librariesJs.indexOf('export function maybeShowPracticeBatchResult(');
+const batchEnd = librariesJs.indexOf('export async function stagePracticeBatchAnswer(', batchStart);
+assert.ok(batchStart >= 0 && batchEnd > batchStart, 'missing maybeShowPracticeBatchResult');
+
+const waitStart = practiceJs.indexOf('export function closeAutoAdvanceWaitModal(');
+const waitEnd = practiceJs.indexOf('export async function updatePracticeProgress(', waitStart);
+assert.ok(waitStart >= 0 && waitEnd > waitStart, 'missing practice wait/review dismissal block');
+
+const singleStart = practiceJs.indexOf('export function showSinglePracticeResult(');
+const singleEnd = practiceJs.indexOf('export async function nextQuestion(', singleStart);
+assert.ok(singleStart >= 0 && singleEnd > singleStart, 'missing single practice result block');
+
+vm.runInContext(
+  [
+    stripModuleSyntax(modalJs.slice(modalStart, modalEnd)),
+    stripModuleSyntax(librariesJs.slice(batchStart, batchEnd)),
+    stripModuleSyntax(practiceJs.slice(waitStart, waitEnd)),
+    stripModuleSyntax(practiceJs.slice(singleStart, singleEnd)),
+  ].join('\n'),
+  context,
+  { timeout: 1000 }
+);
 
 // Ordinary modals take initial focus, contain Tab navigation, and return focus to their opener.
 const modalOpener = makeNode();
@@ -243,10 +271,9 @@ assert.equal($('#modalLayer').dataset.modalType, undefined);
 for (const cls of ['is-practice-review', 'is-auto-advance-wait', 'is-learning-detail']) {
   assert.equal($('#modalLayer').classList.contains(cls), false, `stale modal class must be removed: ${cls}`);
 }
-assert.match(source, /#closeModal'\)\.addEventListener\('click',closeModal\)/, 'the close control must be wired to the state-aware dispatcher');
-assert.match(source, /else if\(\$\('#modalLayer'\)&&!\$\('#modalLayer'\)\.hidden\)\{e\.preventDefault\(\);closeModal\(\);\}/, 'Escape must close the visible modal through the same safe dispatcher');
-assert.doesNotMatch(source, /modalBackdrop|modal-backdrop/, 'the duplicate modal backdrop must be removed from source');
-const html = fs.readFileSync(new URL('../../index.html', import.meta.url), 'utf8');
+assert.match(allJs, /#closeModal'\)\.addEventListener\('click',\s*closeModal\)/, 'the close control must be wired to the state-aware dispatcher');
+assert.match(allJs, /else if \(\$\('#modalLayer'\) && !\$\('#modalLayer'\)\.hidden\)\s*\{\s*e\.preventDefault\(\);\s*closeModal\(\);\s*\}/, 'Escape must close the visible modal through the same safe dispatcher');
+assert.doesNotMatch(allJs, /modalBackdrop|modal-backdrop/, 'the duplicate modal backdrop must be removed from source');
 assert.match(html, /id="modalLayer"[^>]*hidden/, 'modal panel layer must live in the shared learning focus overlay');
 assert.doesNotMatch(html, /id="modalBackdrop"|class="modal-backdrop"/, 'there must not be a second full-screen backdrop');
 assert.equal((html.match(/class="learning-focus-backdrop"/g) || []).length, 1, 'the application must use exactly one full-screen learning backdrop');

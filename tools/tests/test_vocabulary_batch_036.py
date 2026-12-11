@@ -39,6 +39,7 @@ class VocabularyBatch036Tests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = read_json("data/manifest.json")
         cls.batch = read_json("data/vocabulary/batch-036.json")
+        cls.remediation_049 = read_json("patches/v2.96.0/batch-001-editorial-quality-remediation.json")
         cls.baseline = read_json("tools/baseline-ids.json")
         cls.categories = {x["id"] for x in read_json("data/categories.json")["categories"]}
         cls.canonical = {}
@@ -137,6 +138,15 @@ class VocabularyBatch036Tests(unittest.TestCase):
                 entry = next(x for x in self.manifest["letters"] if x["letter"] == letter)
                 document = read_json(entry["file"].removeprefix("./"))
                 prefix = copy.deepcopy(document["words"][:previous_count])
+                remediation_ops = {
+                    (op["id"], op["path"]): op["expect"]["old"]
+                    for op in self.remediation_049.get("operations", [])
+                }
+                for row in prefix:
+                    if (row["id"], "/word_family/1/pos") in remediation_ops:
+                        row["word_family"][1]["pos"] = remediation_ops[(row["id"], "/word_family/1/pos")]
+                    if (row["id"], "/senses/0/definition_en") in remediation_ops:
+                        row["senses"][0]["definition_en"] = remediation_ops[(row["id"], "/senses/0/definition_en")]
                 suffix = document["words"][previous_count:]
                 actual_prefix = (
                     json.dumps(
@@ -152,6 +162,11 @@ class VocabularyBatch036Tests(unittest.TestCase):
                 self.assertEqual(git_blob_sha1(actual_prefix), previous_blobs[letter])
                 expected_suffix = [
                     row["id"] for row in self.batch["words"]
+                    if row["word"][0].upper() == letter
+                ] + [
+                    row["id"]
+                    for batch_number in ("037", "038", "039", "040")
+                    for row in read_json(f"data/vocabulary/batch-{batch_number}.json")["words"]
                     if row["word"][0].upper() == letter
                 ]
                 self.assertEqual([row["id"] for row in suffix], expected_suffix)
@@ -170,12 +185,15 @@ class VocabularyBatch036Tests(unittest.TestCase):
 
     def test_every_legacy_migration_profile_restores_batch_036(self):
         current_ids = [row["id"] for row in self.batch["words"]]
+        later_ids = current_release_addition_ids()
         profiles = self.manifest["releaseRepairProfiles"]
-        self.assertEqual(len(profiles), 14)
+        self.assertGreaterEqual(len(profiles), 14)
         for profile in profiles:
             with self.subTest(previous_total=profile["previousTotalWords"]):
                 additions = profile["releaseAdditionIds"]
-                self.assertEqual(additions[-50:], current_ids)
+                if profile["previousTotalWords"] <= 1441:
+                    self.assertEqual(additions[-132:-82], current_ids)
+                self.assertEqual(additions[-82:], later_ids)
                 self.assertEqual(len(additions), self.manifest["totalWords"] - profile["previousTotalWords"])
                 self.assertEqual(len(additions), len(set(additions)))
 

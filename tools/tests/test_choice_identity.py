@@ -3,6 +3,8 @@ import re
 import unittest
 from pathlib import Path
 
+from helpers import read_all_js
+
 ROOT = Path(__file__).resolve().parents[2]
 
 class ChoiceIdentityTests(unittest.TestCase):
@@ -16,18 +18,18 @@ class ChoiceIdentityTests(unittest.TestCase):
         data=json.loads((ROOT/'data/grammar/lessons.json').read_text(encoding='utf-8'))
         self.assertTrue(all(len(q.get('choiceIds',[]))==len(q['choices']) and len(set(q['choiceIds']))==len(q['choiceIds']) for item in data['lessons'] for q in item['exercises']))
     def test_progress_migration_maps_stable_choice_id_to_current_index(self):
-        app=(ROOT/'assets/js/app.js').read_text(encoding='utf-8')
+        app=read_all_js(ROOT)
         self.assertIn('await migrateChoiceIdentity();',app)
-        self.assertIn('saved.choiceId=choiceId;',app)
-        self.assertIn('const currentIndex=currentIds.indexOf(storedId);',app)
-        self.assertIn('const currentIndex=currentIds.indexOf(choiceId);',app)
-        self.assertIn('saved.previousChoiceIndex=oldIndex;',app)
-        self.assertIn('choiceId:choiceIdAt(question,choiceIndex)',app)
+        self.assertIn('saved.choiceId = choiceId;',app)
+        self.assertIn('const currentIndex = currentIds.indexOf(storedId);',app)
+        self.assertIn('const currentIndex = currentIds.indexOf(choiceId);',app)
+        self.assertIn('saved.previousChoiceIndex = oldIndex;',app)
+        self.assertIn('choiceId: choiceIdAt(question, choiceIndex)',app)
         self.assertIn('function stagePracticeBatchAnswer(',app)
-        self.assertIn('commitPracticeDraftSet(batch.progress,batch.questions',app)
-        self.assertNotIn('choiceId:choiceIdAt(exercise,choiceIndex)',app, 'Grammar/Reading/Listening choice identity is committed through the shared confirmation path')
+        self.assertIn('commitPracticeDraftSet(batch.progress, batch.questions',app)
+        self.assertNotIn('choiceId: choiceIdAt(exercise, choiceIndex)',app, 'Grammar/Reading/Listening choice identity is committed through the shared confirmation path')
     def test_choice_ids_are_rendered_on_all_learning_controls(self):
-        app=(ROOT/'assets/js/app.js').read_text(encoding='utf-8')
+        app=read_all_js(ROOT)
         self.assertGreaterEqual(app.count('data-choice-id="${escapeHtml(choiceIdAt('),3)
     def test_archived_legacy_choices_keep_separate_historical_ids(self):
         for file,key in [('data/readings/reading-library.json','readings'),('data/listening/listening-library.json','listening')]:

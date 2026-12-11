@@ -10,8 +10,12 @@ class VocabularyBatch012Tests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.batch = json.loads((ROOT / 'data/vocabulary/batch-012.json').read_text(encoding='utf-8'))
-        cls.current_batch = json.loads((ROOT / 'data/vocabulary/batch-036.json').read_text(encoding='utf-8'))
-        cls.predecessor_batch = json.loads((ROOT / 'data/vocabulary/batch-035.json').read_text(encoding='utf-8'))
+        cls.batch_035 = json.loads((ROOT / 'data/vocabulary/batch-035.json').read_text(encoding='utf-8'))
+        cls.batch_036 = json.loads((ROOT / 'data/vocabulary/batch-036.json').read_text(encoding='utf-8'))
+        cls.current_batches = [
+            json.loads((ROOT / f'data/vocabulary/batch-{num}.json').read_text(encoding='utf-8'))
+            for num in ('037', '038', '039', '040')
+        ]
         cls.manifest = json.loads((ROOT / 'data/manifest.json').read_text(encoding='utf-8'))
         cls.records = {}
         for entry in cls.manifest['letters']:
@@ -53,17 +57,23 @@ class VocabularyBatch012Tests(unittest.TestCase):
                 self.assertIn(row['id'], self.ledger_ids, row['word'])
 
     def test_release_delta_and_migration_profile_are_exact(self):
-        self.assertEqual(self.manifest['totalWords'], 1491)
-        self.assertEqual(self.manifest['previousReleaseTotalWords'], 1441)
-        self.assertEqual(self.manifest['releaseAdditionIds'], [row['id'] for row in self.current_batch['words']])
-        self.assertEqual(self.current_batch['batch'], '036')
-        self.assertEqual(self.predecessor_batch['batch'], '035')
-        self.assertEqual(len(self.current_batch['words']), 50)
+        current_addition_ids = [
+            row['id'] for batch in self.current_batches for row in batch['words']
+        ]
+        self.assertEqual(self.manifest['totalWords'], 1573)
+        self.assertEqual(self.manifest['previousReleaseTotalWords'], 1491)
+        self.assertEqual(self.manifest['releaseAdditionIds'], current_addition_ids)
+        self.assertEqual([b['batch'] for b in self.current_batches], ['037', '038', '039', '040'])
+        self.assertEqual(len(current_addition_ids), 82)
+        self.assertEqual(self.batch_035['batch'], '035')
+        self.assertEqual(self.batch_036['batch'], '036')
+        self.assertEqual(len(self.batch_036['words']), 50)
         profile = next(x for x in self.manifest['releaseRepairProfiles'] if x['previousTotalWords'] == 1100)
         self.assertEqual(profile['releaseAdditionIds'][:37], [row['id'] for row in self.batch['words']])
-        self.assertEqual(profile['releaseAdditionIds'][-57:-50], [row['id'] for row in self.predecessor_batch['words']])
-        self.assertEqual(profile['releaseAdditionIds'][-50:], [row['id'] for row in self.current_batch['words']])
-        self.assertEqual(len(profile['releaseAdditionIds']), 391, 'legacy 1100-word snapshots restore all additions through Batch 036')
+        self.assertEqual(profile['releaseAdditionIds'][-139:-132], [row['id'] for row in self.batch_035['words']])
+        self.assertEqual(profile['releaseAdditionIds'][-132:-82], [row['id'] for row in self.batch_036['words']])
+        self.assertEqual(profile['releaseAdditionIds'][-82:], current_addition_ids)
+        self.assertEqual(len(profile['releaseAdditionIds']), 473, 'legacy 1100-word snapshots restore all additions through Batch 040')
 
 
 if __name__ == '__main__':

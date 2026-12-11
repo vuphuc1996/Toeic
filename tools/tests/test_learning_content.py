@@ -178,10 +178,11 @@ class LearningContentTests(unittest.TestCase):
                     self.assertNotIn("illustration", question.get("question", "").lower())
 
     def test_part1_rendering_uses_only_declared_jpg_photos(self):
-        app_js = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
-        css = (ROOT / "assets/css/app.css").read_text(encoding="utf-8")
-        self.assertIn("const photoSrc=item.part==='Part 1'?item.photo:''", app_js)
-        self.assertIn('src=\"${escapeHtml(photoSrc)}\"', app_js)
+        from helpers import read_all_css, read_all_js
+        app_js = read_all_js(ROOT)
+        css = read_all_css(ROOT)
+        self.assertIn("const photoSrc = item.part === 'Part 1' ? item.photo : '';", app_js)
+        self.assertRegex(" ".join(app_js.split()), r'src="\$\{escapeHtml\(\s*photoSrc\s*\)\}"')
         self.assertNotIn("data-fallback-src", app_js)
         self.assertNotIn("SVG dự phòng", app_js)
         self.assertIn("src=\"${escapeHtml(group.photo)}\"", app_js)
@@ -229,8 +230,9 @@ class LearningContentTests(unittest.TestCase):
                 self.fail(f"Unsupported attribution source type: {row['source_type']}")
 
     def test_part1_has_no_svg_fallbacks_in_records_service_worker_or_assets(self):
+        from helpers import read_all_js
         sw = (ROOT / 'sw.js').read_text(encoding='utf-8')
-        app_js = (ROOT / 'assets/js/app.js').read_text(encoding='utf-8')
+        app_js = read_all_js(ROOT)
         p1 = [item for item in self.listening if item.get('part') == 'Part 1']
         self.assertTrue(all('image' not in item for item in p1))
         self.assertNotIn('part1-', sw.split('const REQUIRED = ', 1)[1].split(';', 1)[0])

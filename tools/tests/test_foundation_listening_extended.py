@@ -4,6 +4,8 @@ import json
 import unittest
 from pathlib import Path
 
+from helpers import read_all_css, read_all_js
+
 ROOT = Path(__file__).resolve().parents[2]
 
 
@@ -18,9 +20,9 @@ class FoundationExtendedListeningTests(unittest.TestCase):
         cls.data = json.loads((ROOT / "data/learning-path/foundation-listening.json").read_text(encoding="utf-8"))
         cls.registry = json.loads((ROOT / "tools/foundation-a2-listening-extended-v2.91.0.json").read_text(encoding="utf-8"))
         cls.curriculum = json.loads((ROOT / "data/learning-path/pre-a1-a1.json").read_text(encoding="utf-8"))
-        cls.app = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+        cls.app = read_all_js(ROOT)
         cls.sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-        cls.css = (ROOT / "assets/css/app.css").read_text(encoding="utf-8")
+        cls.css = read_all_css(ROOT)
 
     def test_thirteen_new_clips_map_one_to_each_a2_lesson(self):
         a2_ids = {row["id"] for row in self.curriculum["lessons"] if row.get("level") == "A2"}
@@ -68,10 +70,10 @@ class FoundationExtendedListeningTests(unittest.TestCase):
             self.assertEqual(record["reviewState"], "pending-independent-review")
 
     def test_runtime_renders_supplementary_panel_and_scopes_progress(self):
-        self.assertIn("renderFoundationListeningPanel(extendedListeningClip,id,'listening2')", self.app)
+        self.assertRegex(self.app, r"renderFoundationListeningPanel\(\s*extendedListeningClip,\s*id,\s*'listening2'\s*\)")
         self.assertIn("data-foundation-listening-scope", self.app)
-        self.assertIn("scopeId?`${lessonId}::${scopeId}`:lessonId", self.app)
-        self.assertIn("item.evidenceScope==='listening2'", self.app)
+        self.assertIn("scopeId ? `${lessonId}::${scopeId}` : lessonId", self.app)
+        self.assertIn("item.evidenceScope === 'listening2'", self.app)
         self.assertIn("foundation-listening-extension", self.css)
         self.assertIn("./data/learning-path/foundation-listening.json", self.sw)
 

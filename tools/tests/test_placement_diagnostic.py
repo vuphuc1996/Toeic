@@ -11,13 +11,15 @@ class PlacementDiagnosticTests(unittest.TestCase):
   for q in qs:
    self.assertEqual(len(q["choices"]),4); self.assertIn(q["answerIndex"],range(4)); self.assertTrue(q["rationale"])
  def test_diagnostic_is_not_claimed_as_cefr_or_four_skill_test(self):
+  from helpers import read_all_js
   data=json.loads((ROOT/"data/learning-path/placement-diagnostic.json").read_text(encoding="utf-8"))
   self.assertIn("không phải chứng chỉ",data["description"])
-  js=(ROOT/"assets/js/app.js").read_text(encoding="utf-8")
+  js=read_all_js(ROOT)
   self.assertIn("chưa đánh giá nghe, nói, viết",js)
   self.assertIn("toeic:placement-diagnostic:v1",js)
  def test_user_must_apply_recommendation_and_can_retry(self):
-  js=(ROOT/"assets/js/app.js").read_text(encoding="utf-8")
+  from helpers import read_all_js
+  js=read_all_js(ROOT)
   self.assertIn("data-placement-apply",js); self.assertIn("data-placement-retry",js)
   self.assertIn("toeic:learning-start-level:v1",js)
  def test_service_worker_precaches_diagnostic(self):
@@ -25,13 +27,14 @@ class PlacementDiagnosticTests(unittest.TestCase):
   self.assertEqual(sw.count("./data/learning-path/placement-diagnostic.json"),2)
 
  def test_objective_map_covers_every_question_and_reports_domains(self):
+  from helpers import read_all_js
   diagnostic=json.loads((ROOT/"data/learning-path/placement-diagnostic.json").read_text(encoding="utf-8"))
   mapping=json.loads((ROOT/"data/learning-path/placement-objective-map.json").read_text(encoding="utf-8"))
   mapped=mapping["questionMappings"]
   self.assertEqual({x["questionId"] for x in mapped},{q["id"] for q in diagnostic["questions"]})
   self.assertTrue({x["domain"] for x in mapped}>={"vocabulary","grammar","reading"})
   self.assertTrue(all(x.get("objectiveId") and x.get("domainLabel") for x in mapped))
-  js=(ROOT/"assets/js/app.js").read_text(encoding="utf-8")
+  js=read_all_js(ROOT)
   self.assertIn("Kết quả theo nhóm nội dung",js)
   self.assertIn("placementObjectiveMap",js)
  def test_service_worker_precaches_objective_map(self):

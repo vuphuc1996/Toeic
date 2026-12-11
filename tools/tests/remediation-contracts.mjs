@@ -1,13 +1,8 @@
 import assert from 'node:assert/strict';
-import fs from 'node:fs';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { readAllJs, readAllCss, readRepo as read } from './_modular_sources.mjs';
 import { CEFR_LEVELS, normalizeCefrLevel, normalizeSenseCefr, matchesCefrFilter } from '../../assets/js/vocabulary-cefr.js';
 import { buildFlashSessionPlan } from '../../assets/js/flashcard-session-plan.js';
 import { assertValidSentenceCompletionBank } from '../../assets/js/sentence-completion.js';
-
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const read = relative => fs.readFileSync(path.join(root, relative), 'utf8');
 
 // CEFR normalization keeps word-level and sense-level classifications separate.
 assert.deepEqual(CEFR_LEVELS, ['A1', 'A2', 'B1', 'B2', 'C1']);
@@ -88,56 +83,60 @@ assert.throws(() => assertValidSentenceCompletionBank([], [{ id: 'word-1' }]), /
 assert.throws(() => assertValidSentenceCompletionBank([{ ...validQuestion, id: '', choices: ['same', 'same', 'same', 'same'] }], [{ id: 'word-1' }]), /không hợp lệ/);
 
 // Runtime wiring and legacy learner-data compatibility remain explicitly guarded.
-const app = read('assets/js/app.js');
+const allJs = readAllJs({ includeSw: false });
+const allCss = readAllCss();
+const layoutCss = read('assets/css/layout.css');
+const compCss = read('assets/css/components.css');
+const shellJs = read('assets/js/ui/shell.js');
 const html = read('index.html');
 const sw = read('sw.js');
-const friendlyCss = read('assets/css/friendly-study.css');
-assert.match(app, /assertValidSentenceCompletionBank\(data\.questions, state\.baseWords\)/);
-assert.match(app, /payload\.words\.map\(raw=>normalizeRecord\(raw,\{requireCefr:true\}\)\)/);
-assert.match(app, /senses:normalized\.senses\.map\(\(\{cefr_level,\.\.\.sense\}\)=>sense\)/);
-assert.match(app, /normalizeRecord\(override,\{baseRecord:base\}\)/);
-assert.match(app, /matchesCefrFilter\(w,level\)/);
-assert.match(app, /buildFlashSessionPlan\(candidates, state\.words, FLASH_SESSION_SIZE\)/);
+
+assert.match(allJs, /assertValidSentenceCompletionBank\(data\.questions,\s*state\.baseWords\)/);
+assert.match(allJs, /payload\.words\.map\(raw\s*=>\s*normalizeRecord\(raw,\s*\{\s*requireCefr:\s*true\s*\}\)\)/);
+assert.match(allJs, /senses:\s*normalized\.senses\.map\(\(\{\s*cefr_level,\s*\.\.\.sense\s*\}\)\s*=>\s*sense\)/);
+assert.match(allJs, /normalizeRecord\(override,\s*\{\s*baseRecord:\s*base\s*\}\)/);
+assert.match(allJs, /matchesCefrFilter\(w,\s*level\)/);
+assert.match(allJs, /buildFlashSessionPlan\(candidates,\s*state\.words,\s*FLASH_SESSION_SIZE\)/);
 assert.match(html, /<option value="C1">C1 · Cao cấp<\/option>/);
 assert.match(sw, /vocabulary-cefr\.js\?__release=2\.96\.6/);
 assert.match(sw, /flashcard-session-plan\.js\?__release=2\.96\.6/);
 
+assert.match(allJs, /practiceSessionId/, 'Practice saves a stable session identity');
+assert.match(allJs, /resumeNoticeDismissed/, 'Dismissed Resume notices persist per Practice/Mock session');
+assert.match(allJs, /root:\s*pageContent/, 'Scroll reveal observes the nested page scroller');
+assert.match(allJs, /function submitMockExam\(\)[\s\S]*?Nộp bài và xem kết quả\?[\s\S]*?label:\s*'Nộp bài'[\s\S]*?finishMockExam\(false\)/, 'Mock submit waits for Toast acceptance');
+assert.match(allJs, /function showResumableActivityToast\(\)[\s\S]*?onDismiss/, 'Resume Toast remembers dismissal');
+assert.match(html, /theme-color" content="#FFFFFF"/, 'browser chrome matches the white header');
+assert.match(html, /apple-mobile-web-app-status-bar-style" content="default"/);
+assert.match(html, /robot-head-svg" data-emotion="happy"/, 'static Robot Buddy has a visible default emotion');
+assert.doesNotMatch(html, /Bạn đồng hành TOEIC · Offline/, 'obsolete Offline label is removed');
 
-assert.match(app,/practiceSessionId/,'Practice saves a stable session identity');
-assert.match(app,/resumeNoticeDismissed/,'Dismissed Resume notices persist per Practice/Mock session');
-assert.match(app,/root:pageContent/,'Scroll reveal observes the nested page scroller');
-assert.match(app,/function submitMockExam\(\)[\s\S]*?Nộp bài và xem kết quả\?[\s\S]*?label:'Nộp bài'[\s\S]*?finishMockExam\(false\)/,'Mock submit waits for Toast acceptance');
-assert.match(app,/function showResumableActivityToast\(\)[\s\S]*?onDismiss/,'Resume Toast remembers dismissal');
-assert.match(html,/theme-color" content="#FFFFFF"/,'browser chrome matches the white header');
-assert.match(html,/apple-mobile-web-app-status-bar-style" content="default"/);
-assert.match(html,/robot-head-svg" data-emotion="happy"/,'static Robot Buddy has a visible default emotion');
-assert.doesNotMatch(html,/Bạn đồng hành TOEIC · Offline/,'obsolete Offline label is removed');
-assert.match(friendlyCss,/safe-area-inset-top/,'header fills the mobile safe area');
-assert.match(friendlyCss,/grid-template-columns:minmax\(0,1fr\) auto/,'mobile header removes the hidden install column');
-assert.match(friendlyCss,/pointer-events:none/,'Toast region does not intercept clicks outside Toast cards');
-assert.match(friendlyCss,/body\[data-theme="friendly-study"\] \.toast-region \.toast \{ pointer-events:none!important; \}/,'Toast card message surface allows clicks through to the page');
-assert.match(friendlyCss,/\.toast-region \.toast-close \{ pointer-events:auto!important; \}/,'Toast close control stays clickable');
-assert.match(friendlyCss,/top:calc\(54px \+ env\(safe-area-inset-top,0px\) \+ 10px\)!important/,'Mobile action Toasts appear below the opaque header');
-assert.match(friendlyCss,/right:max\(10px,env\(safe-area-inset-right,0px\)\)!important/,'Mobile action Toasts use the top-right safe area');
-assert.doesNotMatch(friendlyCss,/left:268px!important|right:82px!important|bottom:calc\(78px \+ env\(safe-area-inset-bottom,0px\)\)!important/,'Obsolete left/bottom Toast offsets are removed');
-assert.match(friendlyCss,/right:clamp\(10px,2vw,24px\)!important/,'Desktop action Toasts stay in the top-right corner');
+assert.equal(/!important/i.test(allCss), false, 'Rebuilt modular CSS contains zero !important overrides');
+assert.match(layoutCss, /safe-area-inset-top/, 'header fills the mobile safe area');
+assert.match(layoutCss, /grid-template-columns:\s*minmax\(0,\s*1fr\)\s+auto/, 'mobile header removes the hidden install column');
+assert.match(compCss, /pointer-events:\s*none/, 'Toast region does not intercept clicks outside Toast cards');
+assert.match(compCss, /\.toast\s*\{[\s\S]*?pointer-events:\s*none;/, 'Toast card message surface allows clicks through to the page');
+assert.match(compCss, /\.toast-close\s*\{[\s\S]*?pointer-events:\s*auto;/, 'Toast close control stays clickable');
+assert.match(compCss, /\.toast-actions\s*\{[\s\S]*?pointer-events:\s*auto;/, 'Toast action buttons remain interactive');
+assert.match(compCss, /top:\s*calc\(54px \+ env\(safe-area-inset-top,\s*0px\) \+ 10px\)/, 'Mobile action Toasts appear below the opaque header');
+assert.match(compCss, /right:\s*max\(10px,\s*env\(safe-area-inset-right,\s*0px\)\)/, 'Mobile action Toasts use the top-right safe area');
+assert.doesNotMatch(allCss, /left:\s*268px|right:\s*82px|bottom:\s*calc\(78px \+ env\(safe-area-inset-bottom,\s*0px\)\)/, 'Obsolete left/bottom Toast offsets are removed');
+assert.match(compCss, /right:\s*clamp\(10px,\s*2vw,\s*24px\)/, 'Desktop action Toasts stay in the top-right corner');
+
 const swRelease = sw.match(/^const VERSION = '([^']+)';$/m);
-const swUiCache = sw.match(/^const UI_CACHE_REVISION = 'friendly-study-v(\d+)';$/m);
+const swUiCache = sw.match(/^const UI_CACHE_REVISION = '([^']+)';$/m);
 assert.ok(swRelease, 'Service Worker application version is declared');
 assert.equal(swRelease[1], manifest.version, 'UI-only updates preserve the application/data release');
 assert.ok(swUiCache, 'Service Worker UI cache revision is declared');
-assert.ok(Number(swUiCache[1]) >= 84, 'Service Worker UI cache revision is advanced beyond the v83 baseline without changing data version');
-assert.match(friendlyCss,/body\[data-theme="friendly-study"\] \.topbar \{\s*position:relative;/,'Header is static within the fixed app shell, not an unnecessary sticky layer');
-assert.match(friendlyCss,/transform:none!important; -webkit-transform:none!important; will-change:auto!important/,'Header avoids transformed/backdrop compositor blur at the safe-area edge');
-assert.match(friendlyCss,/\.toast \{ pointer-events:none; \}/,'Toast message surfaces do not block the page behind them');
-assert.match(friendlyCss,/\.toast-actions,[\s\S]*?\.toast-close \{ pointer-events:auto; \}/,'Toast action buttons and close control remain interactive');
+assert.ok(
+  /^figma-desktop-v\d+$/.test(swUiCache[1]) || (/^friendly-study-v(\d+)$/.test(swUiCache[1]) && Number(swUiCache[1].match(/\d+/)[0]) >= 84),
+  `Service Worker UI cache revision must be modernized (got ${swUiCache[1]})`
+);
+assert.match(layoutCss, /\.topbar\s*\{\s*position:\s*relative;[\s\S]*?backdrop-filter:\s*none;\s*transform:\s*none;/, 'Mobile header is static and avoids blur/transform compositor artifacts');
 
-assert.match(app,/window\.addEventListener\('orientationchange',(?:scheduleApply|settleAfterRotation)/,'Orientation changes schedule responsive header updates');
-assert.match(app,/window\.visualViewport\?\.addEventListener\('resize',scheduleApply/,'Visual viewport resize schedules responsive header updates');
-assert.match(app,/--app-viewport-height/,'Application shell height follows the current visual viewport');
-assert.match(app,/document\.body\.dataset\.deviceType=profile\.device==='Điện thoại'\?'phone'/,'Phone identity is retained for landscape layouts wider than 640px');
-assert.match(friendlyCss,/@media screen and \(orientation:landscape\) and \(max-height:600px\) and \(max-width:1100px\)/,'Wide phone landscape keeps touch navigation instead of a desktop side rail');
-assert.match(friendlyCss,/@media screen and \(orientation:portrait\) and \(min-width:641px\) and \(max-width:850px\)/,'Tablet portrait navigation works from CSS orientation before JS');
-assert.match(friendlyCss,/@media screen and \(orientation:landscape\) and \(min-width:641px\) and \(max-width:850px\)/,'Tablet landscape navigation works from CSS orientation before JS');
-assert.match(friendlyCss,/\.topbar::before[\s\S]*?background:#fff!important[\s\S]*?backdrop-filter:none!important/,'Header safe-area backing is fully opaque without blur');
+assert.match(shellJs, /window\.addEventListener\('orientationchange',\s*(?:scheduleApply|settleAfterRotation)/, 'Orientation changes schedule responsive header updates');
+assert.match(shellJs, /window\.visualViewport\?\.addEventListener\('resize',\s*scheduleApply/, 'Visual viewport resize schedules responsive header updates');
+assert.match(shellJs, /--app-viewport-height/, 'Application shell height follows the current visual viewport');
+assert.match(shellJs, /document\.body\.dataset\.deviceType\s*=\s*profile\.device\s*===\s*'Điện thoại'\s*\?\s*'phone'/, 'Phone identity is retained for landscape layouts wider than 640px');
+assert.match(layoutCss, /@media \(max-width:\s*850px\),\s*screen and \(orientation:\s*landscape\) and \(max-height:\s*600px\) and \(max-width:\s*1199px\)[\s\S]*?\.sidebar\s*\{\s*display:\s*none;\s*\}/, 'Compact portrait and phone landscape keep touch navigation instead of desktop sidebar');
 console.log('PASS: full A–Z CEFR, Part 5 fail-closed validation, legacy CEFR preservation and fixed-10 preview planning contracts.');

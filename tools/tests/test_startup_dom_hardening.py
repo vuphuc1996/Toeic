@@ -6,8 +6,13 @@ import subprocess
 import unittest
 from pathlib import Path
 
+from helpers import read_all_js
+
 ROOT = Path(__file__).resolve().parents[2]
 APP_JS = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+STATE_JS = (ROOT / "assets/js/core/state.js").read_text(encoding="utf-8")
+PRACTICE_JS = (ROOT / "assets/js/ui/practice.js").read_text(encoding="utf-8")
+ALL_JS = read_all_js(ROOT)
 INDEX_HTML = (ROOT / "index.html").read_text(encoding="utf-8")
 
 
@@ -15,36 +20,36 @@ class StartupDomHardeningTests(unittest.TestCase):
     def test_single_and_multi_node_helper_contracts(self):
         # $ contract: queries single element with root null guard
         self.assertRegex(
-            APP_JS,
-            r"const\s+\$\s*=\s*\(selector,\s*root\s*=\s*document\)\s*=>\s*root\s*\?\s*root\.querySelector\(selector\)\s*:\s*null;",
+            STATE_JS,
+            r"const\s+\$\s*=\s*\(selector,\s*root\s*=\s*document\)\s*=>\s*\(?root\s*\?\s*root\.querySelector\(selector\)\s*:\s*null\)?;",
             "The $ helper must return null if root is falsy and never crash on missing root"
         )
         # $$ contract: queries all matching elements and returns an Array, with root null guard
         self.assertRegex(
-            APP_JS,
-            r"const\s+\$\$\s*=\s*\(selector,\s*root\s*=\s*document\)\s*=>\s*root\s*\?\s*\[\.\.\.root\.querySelectorAll\(selector\)\]\s*:\s*\[\];",
+            STATE_JS,
+            r"const\s+\$\$\s*=\s*\(selector,\s*root\s*=\s*document\)\s*=>\s*\(?root\s*\?\s*\[\.\.\.root\.querySelectorAll\(selector\)\]\s*:\s*\[\]\)?;",
             "The $$ helper must return an array (empty if root is falsy) to be safely iterable"
         )
 
     def test_tiles_is_not_iterable_prevention(self):
         # Ensure refreshPracticeModeAvailability uses $$ for practice tiles collection
-        match = re.search(r"function\s+refreshPracticeModeAvailability\s*\(\)\s*\{([^}]+)\}", APP_JS)
-        self.assertIsNotNone(match, "refreshPracticeModeAvailability function must exist")
-        body = match.group(1)
-        self.assertIn("const tiles=$$('#practiceModeGrid [data-practice-mode]');", body)
-        self.assertNotIn("const tiles=$('#practiceModeGrid", body, "tiles must never be queried with single-node $ helper")
-        self.assertIn("for(const tile of tiles)", body)
+        start = PRACTICE_JS.index("export function refreshPracticeModeAvailability()")
+        end = PRACTICE_JS.index("export function wordWeight(", start)
+        body = PRACTICE_JS[start:end]
+        self.assertRegex(body, r"const\s+tiles\s*=\s*\$\$\('#practiceModeGrid \[data-practice-mode\]'\);")
+        self.assertNotRegex(body, r"const\s+tiles\s*=\s*\$\('#practiceModeGrid", "tiles must never be queried with single-node $ helper")
+        self.assertRegex(body, r"for\s*\(\s*const\s+tile\s+of\s+tiles\s*\)")
 
     def test_no_for_of_loops_directly_on_single_node_query(self):
         # Detect patterns like 'for (... of $(...))' which cause TypeError: ... is not iterable
-        improper_loops = re.findall(r"for\s*\(\s*(?:const|let|var)\s+\w+\s+of\s+\$[^$]\([^)]+\)\)", APP_JS)
+        improper_loops = re.findall(r"for\s*\(\s*(?:const|let|var)\s+\w+\s+of\s+\$[^$]\([^)]+\)\)", ALL_JS)
         self.assertEqual(improper_loops, [], f"Found improper for...of loops on single-element $ query: {improper_loops}")
 
     def test_no_array_methods_called_directly_on_single_node_query(self):
         # Ensure array methods are not called directly on single-node $(...) helper
         improper_methods = re.findall(
             r"(?<!\$)\$\([^)]+\)\.(?:forEach|map|filter|some|every|reduce|flatMap)\s*\(",
-            APP_JS
+            ALL_JS
         )
         self.assertEqual(improper_methods, [], f"Found array methods invoked on single-element $ query: {improper_methods}")
 
@@ -57,8 +62,8 @@ class StartupDomHardeningTests(unittest.TestCase):
 
     def test_startup_release_mismatch_and_fresh_retry(self):
         # Verify loadData checks release and retries fresh manifest
-        self.assertIn("manifest.version!==APP_RELEASE_VERSION", APP_JS)
-        self.assertIn("fetchFreshReleaseResponse('./data/manifest.json',APP_RELEASE_VERSION)", APP_JS)
+        self.assertRegex(APP_JS, r"manifest\.version\s*!==\s*APP_RELEASE_VERSION")
+        self.assertRegex(APP_JS, r"fetchFreshReleaseResponse\('\./data/manifest\.json',\s*APP_RELEASE_VERSION\)")
         self.assertIn("Lệch phiên bản dữ liệu sau khi đồng bộ lại: giao diện", APP_JS)
 
     def test_dom_helpers_runtime_execution_in_node(self):

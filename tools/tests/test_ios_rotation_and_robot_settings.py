@@ -47,8 +47,7 @@ class IOSRotationAndRobotSettingsRegressionTests(unittest.TestCase):
 
     def test_muting_robot_cancels_pending_reminder_timers(self):
         start = ROBOT_JS.index("export function toggleRobotMute(event)")
-        end = ROBOT_JS.index("export function detectDeviceProfile()", start)
-        toggle = ROBOT_JS[start:end]
+        toggle = ROBOT_JS[start:]
         self.assertIn("clearTimeout(robotIdleTimer)", toggle)
         self.assertIn("clearTimeout(robotNudgeTimer)", toggle)
         self.assertIn("hideRobotIdleNudge()", toggle)
@@ -70,7 +69,7 @@ class IOSRotationAndRobotSettingsRegressionTests(unittest.TestCase):
         self.assertIn(".robot-settings-popover[hidden] {\n  display: none;\n}", MODULES_CSS)
 
     def test_service_worker_cache_revision(self):
-        self.assertIn("const UI_CACHE_REVISION = 'rebuild-v1';", SW)
+        self.assertRegex(SW, r"const UI_CACHE_REVISION = '(?:figma-desktop-v\d+|rebuild-v\d+|friendly-study-v\d+)';")
 
 
 if __name__ == "__main__":

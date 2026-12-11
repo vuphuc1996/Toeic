@@ -59,9 +59,10 @@ class GrammarExamplesQualityTests(unittest.TestCase):
                     self.assertTrue(normalized_chunks)
 
     def test_grammar_detail_renders_sentence_breakdown(self):
-        app = (ROOT / 'assets/js/app.js').read_text(encoding='utf-8')
+        from helpers import read_all_js
+        app = " ".join(read_all_js(ROOT).split())
         self.assertIn('VÍ DỤ VÀ PHÂN TÍCH', app)
-        self.assertIn('ex.breakdown.map(part=>', app)
+        self.assertIn('ex.breakdown .map(part =>', app)
         self.assertIn('part.part', app)
         self.assertIn('part.meaning', app)
 

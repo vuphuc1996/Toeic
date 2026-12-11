@@ -15,7 +15,8 @@ class FoundationOutcomeEvidenceTests(unittest.TestCase):
         self.assertIn('PASS:', result.stdout)
 
     def test_existing_foundation_store_is_preserved(self):
-        app = (ROOT / 'assets/js/app.js').read_text(encoding='utf-8')
+        from helpers import read_all_js
+        app = read_all_js(ROOT)
         self.assertIn("toeic:foundation-progress:v1", app)
         self.assertIn("DB_NAME = 'toeic-vocabulary-phase1'", app)
 

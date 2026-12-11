@@ -34,6 +34,11 @@ class VocabularyBatch026Tests(unittest.TestCase):
         cls.batch_034 = read_json("data/vocabulary/batch-034.json")
         cls.batch_035 = read_json("data/vocabulary/batch-035.json")
         cls.batch_036 = read_json("data/vocabulary/batch-036.json")
+        cls.batch_037 = read_json("data/vocabulary/batch-037.json")
+        cls.batch_038 = read_json("data/vocabulary/batch-038.json")
+        cls.batch_039 = read_json("data/vocabulary/batch-039.json")
+        cls.batch_040 = read_json("data/vocabulary/batch-040.json")
+        cls.remediation_049 = read_json("patches/v2.96.0/batch-001-editorial-quality-remediation.json")
         cls.cmu_ledger = read_json("tools/vocabulary-batch-026-cmudict-v2.95.72.json")
         cls.patch = read_json("patches/v2.95.72/batch-001-word-family-expansion.json")
         cls.patch_027 = read_json("patches/v2.95.73/batch-001-word-family-reciprocity.json")
@@ -56,24 +61,51 @@ class VocabularyBatch026Tests(unittest.TestCase):
         self.assertEqual(self.patch["targetDataVersion"], "2.95.72")
         self.assertEqual(self.manifest["version"], self.pkg["version"])
         version = self.manifest["version"]
-        for marker_rel in ("index.html", "assets/js/app.js", "sw.js", "docs/versions/CURRENT_VERSION.md"):
+        for marker_rel in ("index.html", "assets/js/core/state.js", "sw.js", "docs/versions/CURRENT_VERSION.md"):
             self.assertIn(version, (ROOT / marker_rel).read_text(encoding="utf-8"), marker_rel)
-        self.assertEqual(self.manifest["totalWords"], 1491)
-        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1441)
+        self.assertEqual(self.manifest["totalWords"], 1573)
+        self.assertEqual(self.manifest["previousReleaseTotalWords"], 1491)
         batch_ids = [w["id"] for w in self.batch["words"]]
-        self.assertEqual(self.manifest["releaseAdditionIds"], [w["id"] for w in self.batch_036["words"]])
+        current_addition_ids = (
+            [w["id"] for w in self.batch_037["words"]]
+            + [w["id"] for w in self.batch_038["words"]]
+            + [w["id"] for w in self.batch_039["words"]]
+            + [w["id"] for w in self.batch_040["words"]]
+        )
+        self.assertEqual(self.manifest["releaseAdditionIds"], current_addition_ids)
         self.assertEqual(self.patch["count"], 40)
         self.assertEqual([r["id"] for r in self.patch["records"]], batch_ids)
         profile_1141 = next(p for p in self.manifest["releaseRepairProfiles"] if p["previousTotalWords"] == 1141)
-        expected_profile_ids = (batch_ids + [w["id"] for w in self.batch_028["words"]] + [w["id"] for w in self.batch_029["words"]] + [w["id"] for w in self.batch_031["words"]] + [w["id"] for w in self.batch_032["words"]] + [w["id"] for w in self.batch_033["words"]] + [w["id"] for w in self.batch_034["words"]] + [w["id"] for w in self.batch_035["words"]] + [w["id"] for w in self.batch_036["words"]])
+        expected_profile_ids = (
+            batch_ids
+            + [w["id"] for w in self.batch_028["words"]]
+            + [w["id"] for w in self.batch_029["words"]]
+            + [w["id"] for w in self.batch_031["words"]]
+            + [w["id"] for w in self.batch_032["words"]]
+            + [w["id"] for w in self.batch_033["words"]]
+            + [w["id"] for w in self.batch_034["words"]]
+            + [w["id"] for w in self.batch_035["words"]]
+            + [w["id"] for w in self.batch_036["words"]]
+            + current_addition_ids
+        )
         self.assertEqual(profile_1141["releaseAdditionIds"], expected_profile_ids)
 
     def test_every_batch_record_matches_canonical_inventory_and_schema(self):
+        remediated_defs = {
+            op["id"]: op["new"]
+            for op in self.remediation_049.get("operations", [])
+            if op.get("path") == "/senses/0/definition_en"
+        }
         for entry in self.batch["words"]:
             rid = entry["id"]
             self.assertIn(rid, self.records)
             canonical = self.records[rid]
-            self.assertEqual(canonical, entry)
+            if rid in remediated_defs:
+                expected = json.loads(json.dumps(entry))
+                expected["senses"][0]["definition_en"] = remediated_defs[rid]
+                self.assertEqual(canonical, expected)
+            else:
+                self.assertEqual(canonical, entry)
             self.assertEqual(canonical["cefr_level"], canonical["senses"][0]["cefr_level"])
             self.assertFalse(canonical["senses"][0]["definition_en"].casefold().startswith(canonical["word"].casefold()))
             self.assertGreaterEqual(len(canonical["collocations"]), 3, rid)
@@ -106,8 +138,21 @@ class VocabularyBatch026Tests(unittest.TestCase):
         later_ids.update(row["id"] for row in self.batch_034["words"])
         later_ids.update(row["id"] for row in self.batch_035["words"])
         later_ids.update(row["id"] for row in self.batch_036["words"])
+        later_ids.update(row["id"] for row in self.batch_037["words"])
+        later_ids.update(row["id"] for row in self.batch_038["words"])
+        later_ids.update(row["id"] for row in self.batch_039["words"])
+        later_ids.update(row["id"] for row in self.batch_040["words"])
+        remediation_ops = {
+            (op["id"], op["path"]): op["expect"]["old"]
+            for op in self.remediation_049.get("operations", [])
+        }
         for document in documents.values():
             document["words"] = [row for row in document["words"] if row["id"] not in later_ids]
+            for row in document["words"]:
+                if (row["id"], "/word_family/1/pos") in remediation_ops:
+                    row["word_family"][1]["pos"] = remediation_ops[(row["id"], "/word_family/1/pos")]
+                if (row["id"], "/senses/0/definition_en") in remediation_ops:
+                    row["senses"][0]["definition_en"] = remediation_ops[(row["id"], "/senses/0/definition_en")]
         restored = reverse_batch_027_word_family(documents, ROOT)
         self.assertEqual(len(restored), 12)
         return wf_mod.audit_data([(path.name, doc) for path, doc in documents.items()])

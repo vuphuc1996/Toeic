@@ -7,6 +7,8 @@ import re
 import unittest
 from pathlib import Path
 
+from helpers import read_all_js
+
 ROOT = Path(__file__).resolve().parents[2]
 
 
@@ -30,51 +32,56 @@ class RegressionHardeningV29597Tests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = read_json("data/manifest.json")
         cls.app = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+        cls.all_js = read_all_js(ROOT)
+        cls.state_js = (ROOT / "assets/js/core/state.js").read_text(encoding="utf-8")
+        cls.loader_js = (ROOT / "assets/js/core/release-loader.js").read_text(encoding="utf-8")
+        cls.storage_js = (ROOT / "assets/js/core/storage.js").read_text(encoding="utf-8")
+        cls.shell_js = (ROOT / "assets/js/ui/shell.js").read_text(encoding="utf-8")
         cls.sw = (ROOT / "sw.js").read_text(encoding="utf-8")
         cls.workflow = (ROOT / ".github/workflows/validate-data.yml").read_text(encoding="utf-8")
 
     def test_startup_load_data_guards_version_mismatch_and_integrity(self):
         version = self.manifest["version"]
-        self.assertEqual(version, "2.95.99")
-        self.assertIn(f"const APP_RELEASE_VERSION = '{version}';", self.app)
+        self.assertRegex(version, r"^\d+\.\d+\.\d+$")
+        self.assertIn(f"export const APP_RELEASE_VERSION = '{version}';", self.state_js)
         load_start = self.app.index("async function loadData() {")
-        load_end = self.app.index("\nfunction ", load_start)
+        load_end = self.app.index("\nfunction bindEvents(", load_start)
         load_body = self.app[load_start:load_end]
-        self.assertIn("fetchReleaseResponseWithRetry('./data/manifest.json',APP_RELEASE_VERSION)", load_body)
-        self.assertIn("if(manifest.version!==APP_RELEASE_VERSION)", load_body)
-        self.assertIn("fetchFreshReleaseResponse('./data/manifest.json',APP_RELEASE_VERSION)", load_body)
+        self.assertIn("fetchReleaseResponseWithRetry('./data/manifest.json', APP_RELEASE_VERSION)", load_body)
+        self.assertIn("if (manifest.version !== APP_RELEASE_VERSION)", load_body)
+        self.assertIn("fetchFreshReleaseResponse('./data/manifest.json', APP_RELEASE_VERSION)", load_body)
         self.assertIn(
-            "Lệch phiên bản dữ liệu sau khi đồng bộ lại: giao diện ${APP_RELEASE_VERSION}, manifest ${manifest.version||'không xác định'}. Hãy tải lại toàn bộ bản phát hành.",
+            "Lệch phiên bản dữ liệu sau khi đồng bộ lại: giao diện ${APP_RELEASE_VERSION}, manifest ${manifest.version || 'không xác định'}. Hãy tải lại toàn bộ bản phát hành.",
             load_body,
         )
-        self.assertIn("readReleaseJson(manifest.categories,categoryResponse,manifest.version,manifest)", load_body)
-        self.assertIn("readReleaseJson(entry.file,response,manifest.version,manifest)", load_body)
-        self.assertIn("async function gitBlobSha1", self.app)
-        self.assertIn("manifest?.integrity?.[path]", self.app)
+        self.assertIn("readReleaseJson(manifest.categories, categoryResponse, manifest.version, manifest)", load_body)
+        self.assertIn("readReleaseJson(entry.file, response, manifest.version, manifest)", load_body)
+        self.assertIn("export async function gitBlobSha1", self.loader_js)
+        self.assertIn("manifest?.integrity?.[path]", self.loader_js)
 
     def test_indexeddb_v1_schema_remains_unchanged(self):
-        self.assertIn("const DB_NAME = 'toeic-vocabulary-phase1';", self.app)
-        self.assertIn("indexedDB.open(DB_NAME, 1);", self.app)
-        open_versions = re.findall(r"indexedDB\.open\([^,]+,\s*(\d+)\)", self.app)
+        self.assertIn("export const DB_NAME = 'toeic-vocabulary-phase1';", self.state_js)
+        self.assertIn("indexedDB.open(DB_NAME, 1);", self.storage_js)
+        open_versions = re.findall(r"indexedDB\.open\([^,]+,\s*(\d+)\)", self.all_js)
         self.assertEqual(open_versions, ["1"])
 
     def test_navigation_scroll_reset_and_aria_sync_contracts(self):
-        nav_start = self.app.index("function navigate(page){")
-        nav_end = self.app.index("function filteredWords(", nav_start)
-        nav_body = self.app[nav_start:nav_end]
+        nav_start = self.shell_js.index("export function navigate(page")
+        nav_end = self.shell_js.index("export function openMobileGroupMenu(", nav_start)
+        nav_body = self.shell_js[nav_start:nav_end]
         self.assertIn("$$('[data-page]').forEach", nav_body)
-        self.assertIn("setAttribute('aria-current','page')", nav_body)
+        self.assertIn("setAttribute('aria-current', 'page')", nav_body)
         self.assertIn("removeAttribute('aria-current')", nav_body)
-        self.assertRegex(nav_body, r"if\(pageChanged\)\s*\{[\s\S]*?resetMainNavigationScroll\(page\);[\s\S]*?requestAnimationFrame\(")
-        self.assertIn("navigationScrollResetToken", self.app)
-        self.assertIn("applyMainNavigationScrollReset", self.app)
-        self.assertIn("behavior:'instant'", self.app)
-        self.assertNotIn("behavior:'smooth'", nav_body)
+        self.assertRegex(nav_body, r"if\s*\(pageChanged\)\s*\{[\s\S]*?resetMainNavigationScroll\(page\);[\s\S]*?requestAnimationFrame\(")
+        self.assertIn("navigationScrollResetToken", self.shell_js)
+        self.assertIn("applyMainNavigationScrollReset", self.shell_js)
+        self.assertIn("behavior: 'instant'", self.shell_js)
+        self.assertNotIn("behavior: 'smooth'", nav_body)
 
     def test_service_worker_precache_and_cache_lifecycle_invariants(self):
         version = self.manifest["version"]
         self.assertIn(f"const VERSION = '{version}';", self.sw)
-        self.assertIn("const UI_CACHE_REVISION = 'friendly-study-v23';", self.sw)
+        self.assertRegex(self.sw, r"const UI_CACHE_REVISION = '(?:figma-desktop-v\d+|rebuild-v\d+|friendly-study-v\d+)';")
         self.assertIn("const OLD_CACHE_PREFIX = 'toeic-vocab-github-only-v';", self.sw)
         self.assertIn("key.startsWith(OLD_CACHE_PREFIX) && key !== CACHE_NAME", self.sw)
 
