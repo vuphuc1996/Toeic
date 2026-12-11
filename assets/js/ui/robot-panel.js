@@ -19,6 +19,7 @@ import { clearBackgroundToasts, toast } from './toast.js?__release=2.96.6';
 const ROBOT_BUDDY_SETTINGS_KEY = 'toeic:robot-buddy-settings:v1';
 
 let robotBuddyEngine = null;
+let robotPromptView = 'topics';
 let robotIdleTimer = null;
 let robotNudgeTimer = null;
 let robotIdleStage = 0;
@@ -532,48 +533,45 @@ function renderRobotQuickPrompts() {
   if (!root || !drawer || !robotBuddyEngine) return;
   root.innerHTML = '';
   drawer.innerHTML = '';
+  drawer.hidden = true;
+
+  if (robotPromptView === 'chat') {
+    const back = document.createElement('button');
+    back.type = 'button';
+    back.className = 'robot-prompt-chip robot-prompt-chip-back';
+    back.dataset.robotBack = 'true';
+    back.setAttribute('aria-label', 'Quay lại ba chủ đề Robot Buddy');
+    back.innerHTML = '<span aria-hidden="true">←</span> Quay lại';
+    root.append(back);
+    return;
+  }
+
   const prompts = Array.isArray(robotBuddyEngine.quickPrompts) ? robotBuddyEngine.quickPrompts : [];
-  const preferred = [
+  const topics = [
     { label: 'Từ vựng', text: 'Tôi muốn tìm từ vựng' },
     { label: 'Flashcard', text: 'Tôi muốn học Flashcard' },
-    { label: 'Nghe hiểu', text: 'Tôi muốn luyện Listening' },
-    { label: 'Tiến độ', text: 'Phân tích tiến độ học của tôi' }
+    { label: 'Nghe hiểu', text: 'Tôi muốn luyện Listening' }
   ];
-  const primary = preferred.map(item => prompts.find(prompt => prompt.text === item.text) || item);
-  const primaryTexts = new Set(primary.map(item => item.text));
-  primary.forEach(prompt => {
+  topics.forEach(item => {
+    const prompt = prompts.find(row => row.text === item.text) || item;
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'robot-prompt-chip robot-prompt-chip-primary';
-    button.textContent = prompt.label;
+    button.textContent = prompt.label || item.label;
     button.dataset.robotPrompt = prompt.text;
+    button.dataset.robotTopic = 'true';
     root.append(button);
   });
-  const more = prompts.filter(prompt => !primaryTexts.has(prompt.text));
-  if (more.length) {
-    const toggle = document.createElement('button');
-    toggle.type = 'button';
-    toggle.className = 'robot-prompts-toggle';
-    toggle.id = 'robotPromptsToggle';
-    toggle.dataset.robotPromptsToggle = 'true';
-    toggle.setAttribute('aria-controls', 'robotPromptsDrawer');
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.textContent = 'Thêm menu +';
-    root.append(toggle);
-    const heading = document.createElement('strong');
-    heading.className = 'robot-prompts-drawer-heading';
-    heading.textContent = 'Khám phá thêm';
-    drawer.append(heading);
-    more.forEach(prompt => {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'robot-prompt-chip robot-prompt-chip-secondary';
-      button.textContent = prompt.label;
-      button.dataset.robotPrompt = prompt.text;
-      drawer.append(button);
-    });
-  }
-  drawer.hidden = true;
+}
+
+export function showRobotChatBackButton() {
+  robotPromptView = 'chat';
+  renderRobotQuickPrompts();
+}
+
+export function restoreRobotTopicMenu() {
+  robotPromptView = 'topics';
+  renderRobotQuickPrompts();
 }
 
 function setRobotTyping(show) {
