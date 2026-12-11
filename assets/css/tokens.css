@@ -182,6 +182,7 @@
   --ds-color-desktop-robot-accent: #83A4F4;
   --ds-color-desktop-brand-hover: #1E47B4;
   --ds-color-desktop-robot-prompt: #F6F8FD;
+  --ds-font-desktop-xxs: calc(9px * var(--ds-scale, 1));
 }
 /* DESIGN_PROFILE_TOKENS:END */
 
