@@ -76,6 +76,7 @@ export function renderFlashHome() {
   if (streak) streak.textContent = stats.today.toLocaleString('vi-VN');
   if (mastery) mastery.textContent = `${stats.known.toLocaleString('vi-VN')} từ đã ghi nhớ`;
   renderFlashDailyGoal(stats);
+  uiRefs.handlers.renderDashboardFigmaOverview?.();
 }
 
 export function openFlashTopicPreview(topicId = 'ALL') {
