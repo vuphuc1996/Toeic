@@ -82,12 +82,12 @@ export function navigate(page, options = {}) {
     else b.removeAttribute('aria-current');
   });
   const titles = {
-    dashboard: 'Trang chủ',
+    dashboard: 'Tổng quan học tập',
     foundation: 'Lộ trình học',
-    dictionary: 'Từ vựng',
-    flashcards: 'Flashcard từ vựng',
-    practice: 'Ôn tập',
-    mock: 'Thi thử TOEIC',
+    dictionary: 'Từ điển',
+    flashcards: 'Flashcards',
+    practice: 'Ôn tập ngắt quãng',
+    mock: 'Thi thử',
     grammar: 'Ngữ pháp',
     reading: 'Đọc hiểu',
     listening: 'Nghe hiểu',
