@@ -11,6 +11,7 @@ import {
 } from '../learning-outcome-progress.js?__release=2.96.6';
 import { navigate } from './shell.js?__release=2.96.6';
 import { toast } from './toast.js?__release=2.96.6';
+import { summarizeFoundationLesson } from '../foundation-evidence.js?__release=2.96.6';
 
 export function collectToeicPartStats(items, progressMap, parts) {
   return parts.map(part => {
@@ -521,6 +522,241 @@ export function openRecallItem(objectiveId, itemId) {
   navigate('practice');
 }
 
+
+function dashboardTimestamp(value) {
+  if (value === null || value === undefined || value === '') return null;
+  let timestamp;
+  if (typeof value === 'number') timestamp = value;
+  else if (typeof value === 'string' && /^[0-9]+(?:\.[0-9]+)?$/.test(value.trim())) timestamp = Number(value);
+  else timestamp = Date.parse(value);
+  if (!Number.isFinite(timestamp)) return null;
+  if (timestamp > 0 && timestamp < 1e12) timestamp *= 1000;
+  return timestamp;
+}
+
+function dashboardSkillCoverage(items, progressMap, parts) {
+  const rows = collectToeicPartStats(items || [], progressMap || {}, parts);
+  const total = rows.reduce((sum, row) => sum + row.total, 0);
+  const answered = rows.reduce((sum, row) => sum + row.answered, 0);
+  return total ? Math.max(0, Math.min(100, Math.round((answered / total) * 100))) : null;
+}
+
+function dashboardSetSkill(prefix, value, meta) {
+  const percent = $('#dashboard' + prefix + 'Percent');
+  const bar = $('#dashboard' + prefix + 'Bar');
+  const caption = $('#dashboard' + prefix + 'Meta');
+  if (percent) percent.textContent = value === null ? '—' : value + '%';
+  if (bar) bar.style.width = value === null ? '0%' : value + '%';
+  if (caption) caption.textContent = meta || (value === null ? 'Chưa có dữ liệu' : 'Câu hỏi đã hoàn thành');
+}
+
+function dashboardRenderWeeklyActivity(now = new Date()) {
+  const plot = $('#dashboardWeeklyPlot');
+  if (!plot) return;
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const days = [];
+  for (let offset = 6; offset >= 0; offset--) {
+    const date = new Date(today);
+    date.setDate(today.getDate() - offset);
+    days.push({ date, count: 0 });
+  }
+  const dayIndex = new Map(days.map((day, index) => [day.date.toDateString(), index]));
+  for (const progress of Object.values(state.flashProgress || {})) {
+    const timestamp = dashboardTimestamp(progress && progress.lastSeen);
+    if (timestamp === null) continue;
+    const viewedAt = new Date(timestamp);
+    const key = new Date(viewedAt.getFullYear(), viewedAt.getMonth(), viewedAt.getDate()).toDateString();
+    const index = dayIndex.get(key);
+    if (index !== undefined) days[index].count += 1;
+  }
+  const total = days.reduce((sum, day) => sum + day.count, 0);
+  const max = Math.max(1, ...days.map(day => day.count));
+  const maxScale = Math.max(4, Math.ceil(max / 4) * 4);
+  const yLabels = [maxScale, Math.round(maxScale * 0.75), Math.round(maxScale * 0.5), Math.round(maxScale * 0.25), 0];
+  const grid = '<div class="figma-weekly-grid" aria-hidden="true">' +
+    yLabels.map((label, index) => '<div class="figma-weekly-gridline figma-weekly-gridline-' + index + '"><span>' + label + '</span><i></i></div>').join('') +
+    '</div>';
+  const bars = '<div class="figma-weekly-bars">' + days.map(day => {
+    const height = day.count ? Math.max(4, Math.round((day.count / maxScale) * 100)) : 0;
+    const label = new Intl.DateTimeFormat('vi-VN', { weekday: 'short' }).format(day.date).replace('.', '');
+    const isToday = day.date.toDateString() === today.toDateString();
+    return '<div class="figma-weekly-column" title="' + day.count + ' từ có lần xem gần nhất">' +
+      '<span class="figma-weekly-value">' + (day.count || '') + '</span>' +
+      '<span class="figma-weekly-bar-area"><i class="' + (isToday ? 'is-today' : '') + '" style="height:' + height + '%"></i></span>' +
+      '<span class="figma-weekly-day' + (isToday ? ' is-today' : '') + '">' + escapeHtml(label) + '</span>' +
+      '</div>';
+  }).join('') + '</div>';
+  plot.innerHTML = grid + bars;
+  const summary = $('#dashboardWeeklySummary');
+  if (summary) {
+    summary.textContent = total
+      ? total.toLocaleString('vi-VN') + ' từ có lần xem gần nhất trong 7 ngày'
+      : 'Chưa có dữ liệu xem Flashcard trong 7 ngày gần nhất';
+  }
+  const range = $('#dashboardWeeklyDate');
+  if (range) {
+    const format = date => new Intl.DateTimeFormat('vi-VN', { day: '2-digit', month: '2-digit' }).format(date);
+    range.textContent = format(days[0].date) + ' – ' + format(days[6].date);
+  }
+}
+
+export function renderDashboardFigmaOverview() {
+  const root = $('.figma-dashboard-desktop');
+  if (!root) return;
+  const now = new Date();
+  const date = $('#dashboardTodayLabel');
+  if (date) {
+    date.textContent = new Intl.DateTimeFormat('vi-VN', { weekday: 'long', day: '2-digit', month: 'long' }).format(now);
+  }
+
+  const flashValues = Object.values(state.flashProgress || {});
+  const isToday = value => {
+    const parsed = dashboardTimestamp(value);
+    return parsed !== null && new Date(parsed).toDateString() === now.toDateString();
+  };
+  const todayViewed = flashValues.filter(item => isToday(item && item.lastSeen)).length;
+  const dailyTarget = 10;
+  const dailyProgress = Math.min(dailyTarget, todayViewed);
+  const dueCount = flashValues.filter(item => {
+    const dueAt = dashboardTimestamp(item && item.dueAt);
+    return Number(item && item.reps) > 0 && dueAt !== null && dueAt <= now.getTime();
+  }).length;
+  const dailyRing = $('#dashboardDailyGoalRing');
+  const ringTrack = $('#dashboardDailyGoalTrack');
+  const ringCircumference = 2 * Math.PI * 48;
+  if (dailyRing) {
+    dailyRing.style.strokeDasharray = String(ringCircumference);
+    dailyRing.style.strokeDashoffset = String(ringCircumference * (1 - dailyProgress / dailyTarget));
+  }
+  if (ringTrack) {
+    ringTrack.setAttribute('aria-valuenow', String(dailyProgress));
+    ringTrack.setAttribute('aria-valuetext', dailyProgress + ' trên ' + dailyTarget + ' từ');
+  }
+  const dailyCount = $('#dashboardDailyCount');
+  if (dailyCount) dailyCount.textContent = String(dailyProgress);
+  const dailyCountLabel = $('#dashboardDailyCountLabel');
+  if (dailyCountLabel) dailyCountLabel.textContent = '/ ' + dailyTarget + ' từ';
+  const dailyHeadline = $('#dashboardDailyHeadline');
+  if (dailyHeadline) {
+    dailyHeadline.textContent = dailyProgress >= dailyTarget
+      ? 'Bạn đã hoàn thành mục tiêu hôm nay'
+      : 'Còn ' + (dailyTarget - dailyProgress) + ' từ để đạt mục tiêu';
+  }
+  const dailyDescription = $('#dashboardDailyDescription');
+  if (dailyDescription) {
+    dailyDescription.textContent = dueCount
+      ? 'Có ' + dueCount.toLocaleString('vi-VN') + ' từ đã đến lịch ôn theo Flashcard.'
+      : 'Duy trì nhịp học với một phiên Flashcard gồm đúng 10 từ.';
+  }
+  const dailyDue = $('#dashboardDailyDueNote');
+  if (dailyDue) dailyDue.textContent = dueCount.toLocaleString('vi-VN') + ' từ Flashcard đến hạn ôn · Mục tiêu hôm nay: 10 từ.';
+  const dailyAction = $('#dashboardDailyAction');
+  if (dailyAction) {
+    dailyAction.dataset.go = 'flashcards';
+    dailyAction.setAttribute('aria-label', dailyProgress >= dailyTarget ? 'Tiếp tục học Flashcard' : 'Bắt đầu phiên Flashcard 10 từ');
+    const label = dailyAction.childNodes[0];
+    if (label && label.nodeType === Node.TEXT_NODE) {
+      label.textContent = dailyProgress >= dailyTarget ? 'Tiếp tục học ' : 'Học 10 từ ';
+    }
+  }
+  const reviewCount = $('#dashboardReviewCount');
+  if (reviewCount) reviewCount.textContent = dueCount.toLocaleString('vi-VN') + ' từ đến hạn';
+  const reviewHint = $('#dashboardReviewHint');
+  if (reviewHint) reviewHint.textContent = dueCount ? 'Theo lịch ôn Flashcard đã lưu.' : 'Không có từ Flashcard đến hạn.';
+
+  const completedMocks = (state.mockHistory || [])
+    .filter(row => row && row.status === 'completed' && Number.isFinite(Number(row.completedAt)))
+    .sort((a, b) => Number(b.completedAt) - Number(a.completedAt));
+  const latestMock = completedMocks[0] || null;
+  const mockAccuracy = latestMock && Number.isFinite(Number(latestMock.accuracy))
+    ? Math.max(0, Math.min(100, Number(latestMock.accuracy)))
+    : null;
+  const score = $('#dashboardMockAccuracy');
+  const scoreDetail = $('#dashboardMockAccuracyDetail');
+  const scoreNote = $('#dashboardMockAccuracyNote');
+  const scoreBar = $('#dashboardMockAccuracyBar');
+  const scoreTrack = $('#dashboardMockAccuracyTrack');
+  if (score) score.textContent = mockAccuracy === null ? '—' : Math.round(mockAccuracy) + '%';
+  if (scoreDetail) {
+    scoreDetail.textContent = latestMock
+      ? Number(latestMock.correct || 0).toLocaleString('vi-VN') + '/' + Number(latestMock.questions || 0).toLocaleString('vi-VN') + ' câu đúng'
+      : 'Chưa có bài thi thử hoàn thành';
+  }
+  if (scoreNote) {
+    scoreNote.textContent = latestMock
+      ? 'Tỷ lệ đúng bài thi thử gần nhất · không phải điểm TOEIC quy đổi'
+      : 'Chưa có kết quả thi thử để hiển thị';
+  }
+  if (scoreBar) scoreBar.style.width = mockAccuracy === null ? '0%' : mockAccuracy + '%';
+  if (scoreTrack) {
+    scoreTrack.setAttribute('aria-valuenow', String(Math.round(mockAccuracy || 0)));
+    scoreTrack.setAttribute('aria-valuetext', mockAccuracy === null ? 'Chưa có dữ liệu' : Math.round(mockAccuracy) + '% câu đúng');
+  }
+
+  const validIds = new Set((state.words || []).map(word => word.id));
+  const progressEntries = Object.entries(state.progress || {}).filter(([id]) => validIds.has(id)).map(([, value]) => value || {});
+  const reviewed = progressEntries.reduce((sum, item) => sum + (Number(item.reviewCount) || 0), 0);
+  const correct = progressEntries.reduce((sum, item) => sum + (Number(item.correctCount) || 0), 0);
+  const mastered = progressEntries.filter(item => (Number(item.streak) || 0) >= 3).length;
+  const coverage = state.words && state.words.length ? mastered / state.words.length : 0;
+  const accuracyRate = reviewed ? correct / reviewed : 0;
+  const referenceIndex = Math.min(100, Math.round(coverage * 75 + accuracyRate * 25));
+  const referenceBand = !reviewed ? null : referenceIndex >= 72 ? 'B2' : referenceIndex >= 48 ? 'B1' : referenceIndex >= 24 ? 'A2' : 'A1';
+  const bandLabel = $('#dashboardLearningBand');
+  if (bandLabel) bandLabel.textContent = referenceBand ? referenceBand + ' hiện tại' : 'Chưa đủ dữ liệu';
+  const bandNote = $('#dashboardLearningBandNote');
+  if (bandNote) {
+    bandNote.textContent = referenceBand
+      ? 'Chỉ số tham chiếu nội bộ · ' + mastered.toLocaleString('vi-VN') + ' từ đạt chuỗi ghi nhớ'
+      : 'Cần có lượt ôn tập trước khi xác định mức tham chiếu.';
+  }
+  const levelRank = { A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 6 };
+  $$('.figma-cefr-level').forEach(node => {
+    node.classList.toggle('is-current', Boolean(referenceBand) && node.dataset.level === referenceBand);
+    node.classList.toggle('is-past', Boolean(referenceBand) && levelRank[node.dataset.level] < levelRank[referenceBand]);
+  });
+
+  const rank = { 'PRE-A1': 0, A1: 1, A2: 2, B1: 3, B2: 4, C1: 5 };
+  const selected = state.foundationStartLevel || 'ALL';
+  const allLessons = Array.isArray(state.foundationLessons) ? state.foundationLessons : [];
+  const roadmapLessons = selected === 'ALL'
+    ? allLessons
+    : allLessons.filter(lesson => (rank[lesson.level] === undefined ? 99 : rank[lesson.level]) >= (rank[selected] || 0));
+  const completedLessons = roadmapLessons.filter(lesson =>
+    summarizeFoundationLesson(state.foundationProgress || {}, lesson.id).status === 'practice_threshold_met'
+  ).length;
+  const roadmapPercent = roadmapLessons.length ? Math.round((completedLessons / roadmapLessons.length) * 100) : null;
+  const roadmapLabel = $('#dashboardRoadmapLabel');
+  if (roadmapLabel) roadmapLabel.textContent = selected === 'ALL' ? 'Tất cả cấp độ' : 'Từ ' + selected + ' trở lên';
+  const roadmapCount = $('#dashboardRoadmapCount');
+  if (roadmapCount) roadmapCount.textContent = roadmapPercent === null ? 'Chưa có dữ liệu' : completedLessons + ' / ' + roadmapLessons.length + ' bài';
+  const roadmapBar = $('#dashboardRoadmapBar');
+  if (roadmapBar) roadmapBar.style.width = roadmapPercent === null ? '0%' : roadmapPercent + '%';
+  const roadmapTrack = $('#dashboardRoadmapTrack');
+  if (roadmapTrack) {
+    roadmapTrack.setAttribute('aria-valuenow', String(roadmapPercent || 0));
+    roadmapTrack.setAttribute('aria-valuetext', roadmapPercent === null ? 'Chưa có dữ liệu' : roadmapPercent + '% hoàn thành');
+  }
+  const nextLesson = roadmapLessons.find(lesson =>
+    summarizeFoundationLesson(state.foundationProgress || {}, lesson.id).status !== 'practice_threshold_met'
+  );
+  const roadmapHint = $('#dashboardRoadmapHint');
+  if (roadmapHint) {
+    roadmapHint.textContent = roadmapPercent === null
+      ? 'Chưa có bài học trong lộ trình để tính tiến độ.'
+      : nextLesson ? 'Bài tiếp theo: ' + nextLesson.title : 'Bạn đã đạt ngưỡng cho tất cả bài trong phạm vi này.';
+  }
+
+  const listeningPercent = dashboardSkillCoverage(state.listening, state.listeningProgress, ['Part 1', 'Part 2', 'Part 3', 'Part 4']);
+  const readingPercent = dashboardSkillCoverage(state.readings, state.readingProgress, ['Part 5', 'Part 6', 'Part 7']);
+  dashboardSetSkill('Listening', listeningPercent, listeningPercent === null ? 'Chưa có câu hỏi Listening khả dụng' : 'Tỷ lệ câu hỏi đã hoàn thành');
+  dashboardSetSkill('Reading', readingPercent, readingPercent === null ? 'Chưa có câu hỏi Reading khả dụng' : 'Tỷ lệ câu hỏi đã hoàn thành');
+  dashboardSetSkill('Speaking', null, 'Chưa có dữ liệu trong ứng dụng');
+  dashboardSetSkill('Writing', null, 'Chưa có dữ liệu trong ứng dụng');
+
+  dashboardRenderWeeklyActivity(now);
+}
+
 export function updateOverview() {
   const totalDataFooter = $('#totalDataFooter');
   if (totalDataFooter) totalDataFooter.textContent = (state.words || []).length.toLocaleString('vi-VN');
@@ -528,4 +764,5 @@ export function updateOverview() {
   renderToeicPartInsights();
   renderLearningObjectiveProgress();
   renderExamWorkspaceMatrix();
+  renderDashboardFigmaOverview();
 }
