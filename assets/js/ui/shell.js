@@ -126,13 +126,15 @@ export function navigate(page, options = {}) {
     const skipFocus = Boolean(options?.skipFocus || document.activeElement === $('#globalSearch') || document.activeElement?.id === 'globalSearch');
     if (!skipFocus) {
       requestAnimationFrame(() => {
-        if (state.activePage !== page) return;
-        if (document.activeElement === $('#globalSearch') || document.activeElement?.id === 'globalSearch') return;
-        const target = $(`#page-${page} .page-heading h1`) || $(`#page-${page} h1`) || $('#pageTitle');
-        if (target) {
-          if (!target.hasAttribute?.('tabindex')) target.setAttribute?.('tabindex', '-1');
-          target.focus?.({ preventScroll: true });
-        }
+        requestAnimationFrame(() => {
+          if (state.activePage !== page) return;
+          if (document.activeElement === $('#globalSearch') || document.activeElement?.id === 'globalSearch') return;
+          const activePageHeading = $(`#page-${page} .page-heading h1`) || $(`#page-${page} h1`) || $('#pageTitle');
+          if (activePageHeading?.isConnected) {
+            if (!activePageHeading.hasAttribute?.('tabindex')) activePageHeading.setAttribute?.('tabindex', '-1');
+            activePageHeading.focus?.({ preventScroll: true });
+          }
+        });
       });
     }
   }
@@ -227,6 +229,7 @@ export function bindResponsiveHeaderLayout() {
   };
   window.addEventListener('resize', scheduleApply, { passive: true });
   window.addEventListener('orientationchange', settleAfterRotation, { passive: true });
+  window.visualViewport?.addEventListener('resize', settleAfterRotation, { passive: true });
   window.screen?.orientation?.addEventListener?.('change', settleAfterRotation);
   window.addEventListener('pageshow', settleAfterRotation);
 }
