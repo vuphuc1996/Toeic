@@ -97,6 +97,7 @@ export function navigate(page, options = {}) {
   const pageTitleEl = $('#pageTitle');
   if (pageTitleEl) pageTitleEl.textContent = titles[page] || 'Tổng quan';
   if (page === 'dashboard') {
+    uiRefs.handlers.renderDashboardFigmaOverview?.();
     uiRefs.handlers.renderToeicPartInsights?.();
     uiRefs.handlers.renderLearningObjectiveProgress?.();
     uiRefs.handlers.renderRecallQueue?.();
