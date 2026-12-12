@@ -35,7 +35,7 @@
 .set{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}.set:first-of-type{border-top:0}
 .prose{max-width:70ch}.prose p+p{margin-top:12px}.scroll{max-height:min(60vh,520px);overflow:auto;overscroll-behavior:contain}
 .tbl{overflow-x:auto}
-.arm{transform-origin:53px 57px}.fab[data-state=greeting] .arm,.fab[data-state=done] .arm{animation:wave 2s ease-in-out 2}
+.arm{transform-origin:53px 57px}.arm{transform-origin:53px 57px}
 /* toasts */
 #toasts{position:fixed;z-index:60;top:calc(var(--hdr) + var(--safe-t) + 8px);right:calc(16px + var(--safe-r));display:flex;flex-direction:column;gap:8px;width:min(380px,calc(100vw - 32px));pointer-events:none}
 .toast{pointer-events:auto;display:flex;gap:10px;align-items:flex-start;padding:12px;border-radius:14px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--blue);box-shadow:0 10px 28px -6px #14264d44;animation:rise var(--t-std) var(--ease);transition:opacity var(--t-fast),transform var(--t-fast)}
@@ -65,7 +65,7 @@ dialog.drawer{margin:0 auto 0 0;height:100dvh;max-height:100dvh;width:min(300px,
  filter:drop-shadow(0 2px 2px #14264d22);
  transition:transform var(--t-std) var(--ease),filter var(--t-std) var(--ease)}
 @media(hover:hover){.fab:hover{transform:translateY(-3px)}}
-.fab[data-state=greeting] .arm,.fab[data-state=done] .arm{animation:wave 2s ease-in-out 2}
+.fab .arm{animation:wave 2.4s ease-in-out infinite}
 .fab.mini svg{width:56px}
 .fab:focus-visible{outline:0}
 .fab:focus-visible svg{filter:drop-shadow(0 0 2px #2653cb) drop-shadow(0 0 5px #7aa2ff)}
