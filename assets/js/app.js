@@ -9,7 +9,7 @@ applyPrefs();
 const cur=()=>parent(ctx.cur);
 const link=n=>`<a class="nv" href="#/${n[0]}" data-r="${n[0]}" data-close title="${n[1]}">${icon(n[2],18)}<span class="lb">${n[1]}</span></a>`;
 const grp=(g,t)=>`<div class="gt lb">${t}</div>`+NAV.filter(n=>n[3]===g).map(link).join('');
-const side=()=>`<div class="brand"><i>${icon('book',20,'#fff')}</i><span class="lb"><b>TOEIC Dictionary</b><small>& Workspace</small></span></div>${grp('m','KHÔNG GIAN HỌC')}${grp('p','LUYỆN TOEIC')}<div class="push"></div>${grp('c','TRỢ LÝ & CÀI ĐẶT')}`;
+const side=()=>`<div class="brand"><i class="brand-logo"><img src="./assets/icons/icon.svg" alt="" width="38" height="38"></i><span class="lb"><b>TOEIC Dictionary</b><small>& Workspace</small></span></div>${grp('m','KHÔNG GIAN HỌC')}${grp('p','LUYỆN TOEIC')}<div class="push"></div>${grp('c','TRỢ LÝ & CÀI ĐẶT')}`;
 const L=['flashcards','roadmap','grammar','listening','reading','speaking','writing','mocktest'],C=['buddy','settings','data'];
 document.getElementById('app').innerHTML=`<div class="shell${prefs.col?' col':''}" id="shell"><aside class="sb" aria-label="Điều hướng chính">${side()}</aside><div class="main"><header class="hdr">
 <button class="btn ic btn-rail" id="menu" aria-label="Mở menu" aria-haspopup="dialog">☰</button><button class="btn ic btn-col" id="col" aria-label="Thu gọn thanh bên" aria-expanded="${!prefs.col}">«</button>

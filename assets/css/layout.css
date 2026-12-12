@@ -22,3 +22,7 @@ body{background:var(--bg);min-height:100dvh;overflow-x:hidden}img,svg{max-width:
 .grid{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}.stack{display:flex;flex-direction:column;gap:16px;min-width:0}
 .bn{display:none}
 [hidden]{display:none!important}
+
+/* Reused original TOEIC Dictionary app logo */
+.brand i.brand-logo{width:38px;height:38px;border-radius:10px;background:transparent;overflow:hidden;flex:none;display:grid;place-items:center}
+.brand-logo img{display:block;width:100%;height:100%;max-width:none;object-fit:contain}
