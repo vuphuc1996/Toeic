@@ -1,3 +1,7 @@
+> **RETIRED AS ACTIVE UI AUTHORITY — 2026-12-12.** This Friendly Study design system is retained only as historical reference. Do not use its old screen layouts, CSS architecture, component styling, or design profile as the source for the new Stitch redesign. The candidate frontend has been reset; the new approved design handoff must establish a replacement design system before implementation.
+
+---
+
 # Friendly Study — Design System & UI Governance
 
 **Canonical profile:** design/design-profile.json

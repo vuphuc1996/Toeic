@@ -1,3 +1,5 @@
+> **TEMPORARY FRONTEND RESET — 2026-12-12:** The `candidate` branch currently serves a minimal maintenance shell while the TOEIC UI is rebuilt. The previous HTML shell and presentation styles are no longer active. Learning data, canonical JSON, IndexedDB v1 contracts, storage utilities, learning algorithms, and module logic source files are retained. The learning UI is temporarily unavailable on this branch. Do not restore the old shell or styles as part of the new design handoff. 
+
 # TOEIC Dictionary — Friendly Study
 
 Offline-first TOEIC vocabulary and learning PWA hosted on GitHub Pages.
