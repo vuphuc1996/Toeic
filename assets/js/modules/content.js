@@ -216,3 +216,10 @@ export async function writingClear(){
 }
 export const writingDirty=()=>WR.ph==='edit'&&!!WR.txt.trim();
 export const writingSaveGuard=()=>{if(writingDirty())writingSave()};
+
+export function grammarSelect(id){G.sel=id;redraw()}
+export function grammarCategory(v){G.cat=v;redraw()}
+export function grammarQuery(v){G.q=v;const el=ctx.view?.querySelector('#gres');if(el&&G.ready){const q=G.q.trim().toLowerCase(),ls=G.lessons.filter(x=>(G.cat==='Tất cả'||x.category===G.cat)&&(!q||x.title.toLowerCase().includes(q)||(x.summary||'').toLowerCase().includes(q)));el.innerHTML=`<ul class="list">${ls.map(x=>`<li><button class="item" data-act="gsel" data-arg="${esc(x.id)}"><span class="grow wrap"><b>${esc(x.title)}</b><small>${esc(GCAT[x.category]||x.category||'')} · ${esc(x.level||'')}</small></span></button></li>`).join('')}</ul>`}}
+export function grammarDone(){const id=G.sel;if(id){ctx.progress.grammar=ctx.progress.grammar||{};ctx.progress.grammar[id]=Date.now();return id}return null}
+export function roadmapLevel(v){R.level=v;redraw()}
+
