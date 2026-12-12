@@ -3,6 +3,142 @@
   "letter": "M",
   "words": [
     {
+      "id": "machinery-n",
+      "word": "machinery",
+      "phonetic": {
+        "us": "/məˈʃiː.nər.i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "máy móc; thiết bị cơ giới",
+          "definition_en": "machines collectively",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Technicians inspect heavy machinery before each morning shift.",
+          "vi": "Kỹ thuật viên kiểm tra máy móc hạng nặng trước mỗi ca sáng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “máy móc; thiết bị cơ giới” gắn với ví dụ công sở."
+    },
+    {
+      "id": "magnitude-n",
+      "word": "magnitude",
+      "phonetic": {
+        "us": "/ˈmæɡ.nɪ.tuːd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tầm cỡ; mức độ lớn",
+          "definition_en": "the great size or extent of something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Few analysts predicted the magnitude of the supply disruption.",
+          "vi": "Ít nhà phân tích dự đoán được mức độ lớn của sự gián đoạn nguồn cung.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “tầm cỡ; mức độ lớn” gắn với ví dụ công sở."
+    },
+    {
+      "id": "mail-n",
+      "word": "mail",
+      "phonetic": {
+        "us": "/meɪl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thư tín; bưu phẩm",
+          "definition_en": "letters and packages conveyed by the postal system",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Incoming mail is sorted at the reception desk at 9:00 a.m.",
+          "vi": "Thư đến được phân loại tại quầy lễ tân lúc 9 giờ sáng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, A1): Ghi nhớ nghĩa “thư tín; bưu phẩm” gắn với ví dụ công sở."
+    },
+    {
+      "id": "main-adj",
+      "word": "main",
+      "phonetic": {
+        "us": "/meɪn/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "chính; chủ yếu",
+          "definition_en": "chief in size or importance",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The main entrance will be repainted this weekend.",
+          "vi": "Lối vào chính sẽ được sơn lại vào cuối tuần này.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “chính; chủ yếu” gắn với ví dụ công sở."
+    },
+    {
       "id": "maintain-v",
       "word": "maintain",
       "phonetic": {
@@ -98,6 +234,148 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "maintenance-log-n",
+      "word": "maintenance log",
+      "phonetic": {
+        "us": "/ˈmeɪn.tən.əns lɔːɡ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhật ký bảo trì",
+          "definition_en": "a record used to document inspections, repairs, service dates, and other maintenance work",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Technicians must enter each repair in the maintenance log.",
+          "vi": "Kỹ thuật viên phải ghi lại từng lần sửa chữa vào nhật ký bảo trì.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "update the maintenance log",
+        "maintenance log entry",
+        "equipment maintenance log"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "maintenance-schedule-n",
+      "word": "maintenance schedule",
+      "phonetic": {
+        "us": "/ˈmeɪn.tən.əns ˈskedʒ.uːl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lịch bảo trì; kế hoạch bảo dưỡng",
+          "definition_en": "a planned timetable for routine inspections, servicing, and repairs",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The maintenance schedule includes monthly checks of the fire alarm system.",
+          "vi": "Lịch bảo trì bao gồm việc kiểm tra hệ thống báo cháy hằng tháng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "follow the maintenance schedule",
+        "maintenance schedule update",
+        "preventive maintenance schedule"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "major-adj",
+      "word": "major",
+      "phonetic": {
+        "us": "/ˈmeɪ.dʒər/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "chính; lớn; trọng yếu",
+          "definition_en": "important, serious, or significant",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A major upgrade to the billing portal starts tonight.",
+          "vi": "Đợt nâng cấp lớn cho cổng thanh toán bắt đầu vào tối nay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “chính; lớn; trọng yếu” gắn với ví dụ công sở."
+    },
+    {
+      "id": "majority-n",
+      "word": "majority",
+      "phonetic": {
+        "us": "/məˈdʒɔːr.ə.ti/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đa số; phần lớn",
+          "definition_en": "the greater number",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A majority of staff voted for flexible hybrid schedules.",
+          "vi": "Đa số nhân viên đã bỏ phiếu ủng hộ lịch làm việc kết hợp linh hoạt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “đa số; phần lớn” gắn với ví dụ công sở."
     },
     {
       "id": "malfunction-nv",
@@ -264,7 +542,15 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "n",
+          "meaning_vi": "ủy quyền; chỉ thị; nhiệm vụ được giao",
+          "definition_en": "an official order or authority; to officially require",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "ủy quyền; chỉ thị; nhiệm vụ được giao",
           "definition_en": "an official order or authority; to officially require",
           "synonyms": [],
@@ -330,6 +616,44 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "manifest-n",
+      "word": "manifest",
+      "phonetic": {
+        "us": "/ˈmæn.ə.fest/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bản kê khai chi tiết hàng hóa hoặc hành khách trên tàu, máy bay",
+          "definition_en": "an official written list of all cargo or passengers carried by a ship or aircraft",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Warehouse clerks matched each pallet barcode against the carrier's shipping manifest.",
+          "vi": "Nhân viên kho đối chiếu từng mã vạch pallet với bản kê khai vận chuyển của hãng tàu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "shipping manifest",
+        "cargo manifest",
+        "passenger manifest"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "manpower-n",
       "word": "manpower",
       "phonetic": {
@@ -363,6 +687,40 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "manual-n",
+      "word": "manual",
+      "phonetic": {
+        "us": "/ˈmæn.ju.əl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sổ tay hướng dẫn",
+          "definition_en": "a book of instructions, especially for operating a machine",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Refer to page twelve of the user manual for reset steps.",
+          "vi": "Tham khảo trang mười hai của sổ tay hướng dẫn để xem các bước đặt lại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sổ tay hướng dẫn” gắn với ví dụ công sở."
     },
     {
       "id": "manufacture-v",
@@ -494,6 +852,148 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "market-n",
+      "word": "market",
+      "phonetic": {
+        "us": "/ˈmɑːr.kɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thị trường; chợ",
+          "definition_en": "an area or arena in which commercial dealings are conducted",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A1"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The firm plans to enter the European market next spring.",
+          "vi": "Công ty dự kiến gia nhập thị trường châu Âu vào mùa xuân tới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, A1): Ghi nhớ nghĩa “thị trường; chợ” gắn với ví dụ công sở."
+    },
+    {
+      "id": "market-share-n",
+      "word": "market share",
+      "phonetic": {
+        "us": "/ˈmɑːr.kɪt ˌʃer/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thị phần",
+          "definition_en": "the percentage of total industry sales or revenue captured by a particular company or brand",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Strong online distribution helped the beverage maker expand its domestic market share.",
+          "vi": "Hệ thống phân phối trực tuyến mạnh đã giúp hãng đồ uống mở rộng thị phần trong nước.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "gain market share",
+        "domestic market share",
+        "market share growth"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "masonry-n",
+      "word": "masonry",
+      "phonetic": {
+        "us": "/ˈmeɪ.sən.ri/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "công việc xây gạch/đá; nghề xây nề",
+          "definition_en": "the craft or work of building with materials such as brick, stone, or concrete blocks",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The contractor specializes in masonry repairs on historic office buildings.",
+          "vi": "Nhà thầu chuyên sửa chữa phần xây gạch đá tại các tòa nhà văn phòng lịch sử.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "masonry work",
+        "masonry contractor",
+        "masonry repair"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "massive-adj",
+      "word": "massive",
+      "phonetic": {
+        "us": "/ˈmæs.ɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "khổng lồ; quy mô rất lớn",
+          "definition_en": "exceptionally large",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A massive database migration was completed overnight.",
+          "vi": "Một đợt di chuyển cơ sở dữ liệu quy mô lớn đã hoàn tất qua đêm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “khổng lồ; quy mô rất lớn” gắn với ví dụ công sở."
+    },
+    {
       "id": "material-n",
       "word": "material",
       "cefr_level": "A2",
@@ -503,7 +1003,18 @@
       },
       "senses": [
         {
-          "pos": "n/adj",
+          "pos": "n",
+          "cefr_level": "A2",
+          "meaning_vi": "vật liệu; tài liệu",
+          "definition_en": "a substance used to make things or information for study",
+          "synonyms": [
+            "substance",
+            "supply"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "adj",
           "cefr_level": "A2",
           "meaning_vi": "vật liệu; tài liệu",
           "definition_en": "a substance used to make things or information for study",
@@ -533,6 +1044,124 @@
       ]
     },
     {
+      "id": "maternity-leave-n",
+      "word": "maternity leave",
+      "phonetic": {
+        "us": "/məˈtɝː.nə.t̬i ˌliːv/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghỉ thai sản",
+          "definition_en": "a period of authorized absence from work granted to a woman before and after giving birth, subject to employer policy or local law",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The employee arranged her maternity leave with the human resources department.",
+          "vi": "Nhân viên đã sắp xếp thời gian nghỉ thai sản với phòng nhân sự.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "maternity leave benefits",
+        "take maternity leave",
+        "maternity leave policy"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "maturity-n",
+      "word": "maturity",
+      "phonetic": {
+        "us": "/məˈtʃʊr.ə.t̬i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ngày đáo hạn của khoản đầu tư hoặc sự chín chắn, trưởng thành",
+          "definition_en": "the date when a bond or loan must be repaid, or the state of being fully developed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Corporate bonds reach maturity after five years and pay back the full principal.",
+          "vi": "Trái phiếu doanh nghiệp đến hạn thanh toán sau năm năm và hoàn trả toàn bộ tiền gốc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "maturity date",
+        "reach maturity",
+        "market maturity"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "maximize-v",
+      "word": "maximize",
+      "phonetic": {
+        "us": "/ˈmæk.sə.maɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tối đa hóa",
+          "definition_en": "to make something as great in amount, size, or importance as possible",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "maximize",
+        "vs_es": "maximizes",
+        "v2": "maximized",
+        "v3": "maximized",
+        "ving": "maximizing"
+      },
+      "examples": [
+        {
+          "en": "Our financial advisors help corporate clients maximize returns while keeping investment risk low.",
+          "vi": "Các cố vấn tài chính của chúng tôi giúp khách hàng doanh nghiệp tối đa hóa lợi nhuận trong khi vẫn giữ rủi ro đầu tư ở mức thấp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "maximize efficiency",
+        "maximize profits",
+        "maximize productivity"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "measure-v",
       "word": "measure",
       "cefr_level": "A2",
@@ -542,7 +1171,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "biện pháp; đo lường",
+          "definition_en": "an action taken to achieve a result or to find size",
+          "synonyms": [
+            "action",
+            "assess"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "biện pháp; đo lường",
           "definition_en": "an action taken to achieve a result or to find size",
@@ -613,6 +1253,33 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "mediocre-adj",
+      "word": "mediocre",
+      "phonetic": {
+        "us": "/ˌmiː.diˈoʊ.kər/",
+        "uk": "/ˌmiː.diˈoʊ.kər/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "tầm thường, trung bình yếu",
+          "definition_en": "tầm thường, trung bình yếu"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Sales were mediocre despite heavy advertising.",
+          "vi": "Doanh số tầm thường dù quảng cáo rầm rộ."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Đánh giá chất lượng không đạt kỳ vọng."
     },
     {
       "id": "mentor-n",
@@ -739,6 +1406,44 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "merchandising-n",
+      "word": "merchandising",
+      "phonetic": {
+        "us": "/ˈmɝː.tʃən.daɪ.zɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghệ thuật trưng bày và xúc tiến bán hàng tại điểm bán lẻ",
+          "definition_en": "the planning and presentation of retail products in stores or online to increase sales",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "SHOPPING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Seasonal window merchandising boosted weekend foot traffic across all twelve outlets.",
+          "vi": "Việc trưng bày tủ kính theo mùa đã tăng lượng khách ghé thăm cuối tuần tại cả mười hai cửa hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "visual merchandising",
+        "merchandising display",
+        "retail merchandising"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "merge-v",
@@ -894,6 +1599,33 @@
       ]
     },
     {
+      "id": "meticulous-adj",
+      "word": "meticulous",
+      "phonetic": {
+        "us": "/məˈtɪk.jə.ləs/",
+        "uk": "/məˈtɪk.jə.ləs/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "tỉ mỉ, kỹ lưỡng",
+          "definition_en": "tỉ mỉ, kỹ lưỡng"
+        }
+      ],
+      "examples": [
+        {
+          "en": "She keeps meticulous financial records.",
+          "vi": "Cô ấy lưu giữ hồ sơ tài chính rất tỉ mỉ."
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "OFFICE"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Hay khen nhân viên cẩn thận trong thư giới thiệu (recommendation)."
+    },
+    {
       "id": "milestone-n",
       "word": "milestone",
       "phonetic": {
@@ -929,6 +1661,50 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "minimize-v",
+      "word": "minimize",
+      "phonetic": {
+        "us": "/ˈmɪn.ə.maɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "giảm thiểu; hạn chế tối đa",
+          "definition_en": "to reduce something undesirable to the smallest possible amount or degree",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "minimize",
+        "vs_es": "minimizes",
+        "v2": "minimized",
+        "v3": "minimized",
+        "ving": "minimizing"
+      },
+      "examples": [
+        {
+          "en": "Using protective packaging materials helped the exporter minimize transit damage on international shipments.",
+          "vi": "Sử dụng vật liệu đóng gói bảo vệ đã giúp nhà xuất khẩu giảm thiểu hư hỏng trong quá trình vận chuyển các lô hàng quốc tế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "minimize risks",
+        "minimize costs",
+        "minimize downtime"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "minimum-n",
       "word": "minimum",
       "cefr_level": "A2",
@@ -938,7 +1714,20 @@
       },
       "senses": [
         {
-          "pos": "n/adj",
+          "pos": "n",
+          "cefr_level": "A2",
+          "meaning_vi": "mức tối thiểu; tối thiểu",
+          "definition_en": "the smallest amount or number allowed",
+          "synonyms": [
+            "least",
+            "lowest"
+          ],
+          "antonyms": [
+            "maximum"
+          ]
+        },
+        {
+          "pos": "adj",
           "cefr_level": "A2",
           "meaning_vi": "mức tối thiểu; tối thiểu",
           "definition_en": "the smallest amount or number allowed",
@@ -968,6 +1757,42 @@
         "minimum wage",
         "minimum requirement"
       ]
+    },
+    {
+      "id": "minimum-order-quantity-n",
+      "word": "minimum order quantity",
+      "phonetic": {
+        "us": "/ˈmɪn.ə.məm ˈɔːr.dər ˈkwɑːn.tə.ti/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "số lượng đặt hàng tối thiểu",
+          "definition_en": "the smallest number of units that a supplier is willing to accept in a single order",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The supplier's minimum order quantity is 500 units per shipment.",
+          "vi": "Số lượng đặt hàng tối thiểu của nhà cung cấp là 500 đơn vị mỗi lô.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "minimum order quantity requirement",
+        "meet the minimum order quantity",
+        "set a minimum order quantity"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "minute-n",
@@ -1022,6 +1847,44 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "misstatement-n",
+      "word": "misstatement",
+      "phonetic": {
+        "us": "/ˌmɪsˈsteɪt.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự trình bày sai; thông tin sai lệch trong báo cáo hoặc hồ sơ",
+          "definition_en": "a statement of facts that is false or not accurate",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The auditor identified a material misstatement in the annual financial statements.",
+          "vi": "Kiểm toán viên phát hiện một sai sót trọng yếu trong báo cáo tài chính năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "material misstatement",
+        "correct a misstatement",
+        "misstatement of financial results"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     },
     {
       "id": "mitigate-v",
@@ -1155,6 +2018,80 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "moisture-n",
+      "word": "moisture",
+      "phonetic": {
+        "us": "/ˈmɔɪs.tʃɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "độ ẩm; hơi ẩm",
+          "definition_en": "the amount of water present in a material, surface, or surrounding environment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The sensor measures moisture behind the wall panels.",
+          "vi": "Cảm biến đo độ ẩm phía sau các tấm ốp tường.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "moisture level",
+        "measure moisture",
+        "moisture sensor"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "mold-n",
+      "word": "mold",
+      "phonetic": {
+        "us": "/moʊld/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nấm mốc",
+          "definition_en": "a type of fungus that can grow on damp building materials, surfaces, and stored products",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The property team hired a specialist to remove mold from the basement.",
+          "vi": "Đội quản lý bất động sản thuê chuyên gia loại bỏ nấm mốc khỏi tầng hầm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "remove mold",
+        "mold inspection",
+        "mold damage"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "monday-n",
       "word": "Monday",
       "phonetic": {
@@ -1201,7 +2138,20 @@
       },
       "senses": [
         {
-          "pos": "v/n",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "theo dõi; màn hình",
+          "definition_en": "to watch and check a process over time",
+          "synonyms": [
+            "track",
+            "observe"
+          ],
+          "antonyms": [
+            "ignore"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "theo dõi; màn hình",
           "definition_en": "to watch and check a process over time",
@@ -1415,6 +2365,44 @@
       "collocations": []
     },
     {
+      "id": "mortgagor-n",
+      "word": "mortgagor",
+      "phonetic": {
+        "us": "/ˈmɔːr.ɡɪ.dʒɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bên thế chấp; người vay thế chấp tài sản để bảo đảm khoản vay",
+          "definition_en": "a person who borrows money and gives property as security for the loan",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The mortgagor must keep the property insured throughout the loan term.",
+          "vi": "Bên thế chấp phải duy trì bảo hiểm cho tài sản trong suốt thời hạn vay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "mortgagor's obligations",
+        "mortgagor's property",
+        "mortgagor's equity"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
       "id": "motivate-v",
       "word": "motivate",
       "cefr_level": "B1",
@@ -1462,570 +2450,143 @@
       ]
     },
     {
-      "id": "maintenance-log-n",
-      "word": "maintenance log",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nhật ký bảo trì",
-          "definition_en": "a record used to document inspections, repairs, service dates, and other maintenance work",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Technicians must enter each repair in the maintenance log.",
-          "vi": "Kỹ thuật viên phải ghi lại từng lần sửa chữa vào nhật ký bảo trì.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "update the maintenance log",
-        "maintenance log entry",
-        "equipment maintenance log"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "maintenance-schedule-n",
-      "word": "maintenance schedule",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "lịch bảo trì; kế hoạch bảo dưỡng",
-          "definition_en": "a planned timetable for routine inspections, servicing, and repairs",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The maintenance schedule includes monthly checks of the fire alarm system.",
-          "vi": "Lịch bảo trì bao gồm việc kiểm tra hệ thống báo cháy hằng tháng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "follow the maintenance schedule",
-        "maintenance schedule update",
-        "preventive maintenance schedule"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "masonry-n",
-      "word": "masonry",
+      "id": "mundane-adj",
+      "word": "mundane",
       "phonetic": {
-        "us": "/ˈmeɪ.sən.ri/"
+        "us": "/mʌnˈdeɪn/",
+        "uk": "/mʌnˈdeɪn/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "công việc xây gạch/đá; nghề xây nề",
-          "definition_en": "the craft or work of building with materials such as brick, stone, or concrete blocks",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "adjective",
+          "meaning_vi": "lặp đi lặp lại, nhàm chán",
+          "definition_en": "lặp đi lặp lại, nhàm chán"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Automation handles mundane data entry tasks.",
+          "vi": "Tự động hóa xử lý các tác vụ nhập liệu nhàm chán."
         }
       ],
       "topics": [
-        "CONSTRUCTION",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The contractor specializes in masonry repairs on historic office buildings.",
-          "vi": "Nhà thầu chuyên sửa chữa phần xây gạch đá tại các tòa nhà văn phòng lịch sử.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "masonry work",
-        "masonry contractor",
-        "masonry repair"
+        "TECHNOLOGY",
+        "OFFICE"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tip": "Mẹo: 'mundane tasks / routine'."
     },
     {
-      "id": "mold-n",
-      "word": "mold",
+      "id": "myriad-n",
+      "word": "myriad",
       "phonetic": {
-        "us": "/moʊld/"
+        "us": "/ˈmɪr.i.əd/",
+        "uk": "/ˈmɪr.i.əd/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "nấm mốc",
-          "definition_en": "a type of fungus that can grow on damp building materials, surfaces, and stored products",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "noun",
+          "meaning_vi": "vô số, rất nhiều",
+          "definition_en": "vô số, rất nhiều"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The resort offers a myriad of outdoor activities.",
+          "vi": "Khu nghỉ dưỡng có vô số hoạt động ngoài trời."
         }
       ],
       "topics": [
-        "CONSTRUCTION",
-        "HEALTH"
+        "HOTEL",
+        "TRAVEL"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The property team hired a specialist to remove mold from the basement.",
-          "vi": "Đội quản lý bất động sản thuê chuyên gia loại bỏ nấm mốc khỏi tầng hầm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "remove mold",
-        "mold inspection",
-        "mold damage"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'a myriad of + N số nhiều' = rất nhiều."
     },
     {
-      "id": "moisture-n",
-      "word": "moisture",
+      "id": "mediate-v",
+      "word": "mediate",
       "phonetic": {
-        "us": "/ˈmɔɪs.tʃɚ/"
+        "us": "/ˈmiːdieɪt/",
+        "uk": "/ˈmiːdieɪt/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "độ ẩm; hơi ẩm",
-          "definition_en": "the amount of water present in a material, surface, or surrounding environment",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "hòa giải, làm trung gian",
+          "definition_en": "Intervene in a dispute to bring about agreement."
         }
       ],
-      "topics": [
-        "CONSTRUCTION",
-        "ENVIRONMENT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "The sensor measures moisture behind the wall panels.",
-          "vi": "Cảm biến đo độ ẩm phía sau các tấm ốp tường.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "moisture level",
-        "measure moisture",
-        "moisture sensor"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "market-share-n",
-      "word": "market share",
-      "phonetic": {
-        "us": "/ˈmɑːr.kɪt ˌʃer/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thị phần",
-          "definition_en": "the percentage of total industry sales or revenue captured by a particular company or brand",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "MARKETING",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Strong online distribution helped the beverage maker expand its domestic market share.",
-          "vi": "Hệ thống phân phối trực tuyến mạnh đã giúp hãng đồ uống mở rộng thị phần trong nước.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "gain market share",
-        "domestic market share",
-        "market share growth"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "maternity-leave-n",
-      "word": "maternity leave",
-      "phonetic": {
-        "us": "/məˈtɝː.nə.t̬i ˌliːv/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nghỉ thai sản",
-          "definition_en": "a period of authorized absence from work granted to a woman before and after giving birth, subject to employer policy or local law",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "en": "HR mediated the scheduling dispute.",
+          "vi": "Phòng nhân sự hòa giải tranh chấp lịch trực."
         }
       ],
       "topics": [
         "HR"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The employee arranged her maternity leave with the human resources department.",
-          "vi": "Nhân viên đã sắp xếp thời gian nghỉ thai sản với phòng nhân sự.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "maternity leave benefits",
-        "take maternity leave",
-        "maternity leave policy"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "C1",
+      "tips": "Mẹo: Mediate a dispute.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "minimum-order-quantity-n",
-      "word": "minimum order quantity",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "số lượng đặt hàng tối thiểu",
-          "definition_en": "the smallest number of units that a supplier is willing to accept in a single order",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "PURCHASING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The supplier's minimum order quantity is 500 units per shipment.",
-          "vi": "Số lượng đặt hàng tối thiểu của nhà cung cấp là 500 đơn vị mỗi lô.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "minimum order quantity requirement",
-        "meet the minimum order quantity",
-        "set a minimum order quantity"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "maximize-v",
-      "word": "maximize",
+      "id": "monopolize-v",
+      "word": "monopolize",
       "phonetic": {
-        "us": "/ˈmæk.sə.maɪz/"
+        "us": "/məˈnɒpəlaɪz/",
+        "uk": "/məˈnɒpəlaɪz/"
       },
       "senses": [
         {
-          "pos": "v",
-          "meaning_vi": "tối đa hóa",
-          "definition_en": "to make something as great in amount, size, or importance as possible",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "độc quyền, chiếm trọn",
+          "definition_en": "Obtain exclusive possession or control of."
         }
       ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS",
-        "QUALITY"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "maximize",
-        "vs_es": "maximizes",
-        "v2": "maximized",
-        "v3": "maximized",
-        "ving": "maximizing"
-      },
       "examples": [
         {
-          "en": "Our financial advisors help corporate clients maximize returns while keeping investment risk low.",
-          "vi": "Các cố vấn tài chính của chúng tôi giúp khách hàng doanh nghiệp tối đa hóa lợi nhuận trong khi vẫn giữ rủi ro đầu tư ở mức thấp.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "maximize efficiency",
-        "maximize profits",
-        "maximize productivity"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "minimize-v",
-      "word": "minimize",
-      "phonetic": {
-        "us": "/ˈmɪn.ə.maɪz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "giảm thiểu; hạn chế tối đa",
-          "definition_en": "to reduce something undesirable to the smallest possible amount or degree",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "en": "One firm monopolized regional rail.",
+          "vi": "Một công ty độc quyền đường sắt khu vực."
         }
       ],
       "topics": [
-        "BUSINESS",
-        "FINANCE",
-        "QUALITY"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "minimize",
-        "vs_es": "minimizes",
-        "v2": "minimized",
-        "v3": "minimized",
-        "ving": "minimizing"
-      },
-      "examples": [
-        {
-          "en": "Using protective packaging materials helped the exporter minimize transit damage on international shipments.",
-          "vi": "Sử dụng vật liệu đóng gói bảo vệ đã giúp nhà xuất khẩu giảm thiểu hư hỏng trong quá trình vận chuyển các lô hàng quốc tế.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "minimize risks",
-        "minimize costs",
-        "minimize downtime"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "manifest-n",
-      "word": "manifest",
-      "phonetic": {
-        "us": "/ˈmæn.ə.fest/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "bản kê khai chi tiết hàng hóa hoặc hành khách trên tàu, máy bay",
-          "definition_en": "an official written list of all cargo or passengers carried by a ship or aircraft",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "TRANSPORT",
-        "AIRPORT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Warehouse clerks matched each pallet barcode against the carrier's shipping manifest.",
-          "vi": "Nhân viên kho đối chiếu từng mã vạch pallet với bản kê khai vận chuyển của hãng tàu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "shipping manifest",
-        "cargo manifest",
-        "passenger manifest"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "maturity-n",
-      "word": "maturity",
-      "phonetic": {
-        "us": "/məˈtʃʊr.ə.t̬i/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "ngày đáo hạn của khoản đầu tư hoặc sự chín chắn, trưởng thành",
-          "definition_en": "the date when a bond or loan must be repaid, or the state of being fully developed",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BANKING",
-        "CAREER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Corporate bonds reach maturity after five years and pay back the full principal.",
-          "vi": "Trái phiếu doanh nghiệp đến hạn thanh toán sau năm năm và hoàn trả toàn bộ tiền gốc.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "maturity date",
-        "reach maturity",
-        "market maturity"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "merchandising-n",
-      "word": "merchandising",
-      "phonetic": {
-        "us": "/ˈmɝː.tʃən.daɪ.zɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nghệ thuật trưng bày và xúc tiến bán hàng tại điểm bán lẻ",
-          "definition_en": "the planning and presentation of retail products in stores or online to increase sales",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "MARKETING",
-        "SHOPPING",
         "BUSINESS"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Seasonal window merchandising boosted weekend foot traffic across all twelve outlets.",
-          "vi": "Việc trưng bày tủ kính theo mùa đã tăng lượng khách ghé thăm cuối tuần tại cả mười hai cửa hàng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "visual merchandising",
-        "merchandising display",
-        "retail merchandising"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "mortgagor-n",
-      "word": "mortgagor",
-      "phonetic": {
-        "us": "/ˈmɔːr.ɡɪ.dʒɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "bên thế chấp; người vay thế chấp tài sản để bảo đảm khoản vay",
-          "definition_en": "a person who borrows money and gives property as security for the loan",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "BANKING",
-        "FINANCE",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The mortgagor must keep the property insured throughout the loan term.",
-          "vi": "Bên thế chấp phải duy trì bảo hiểm cho tài sản trong suốt thời hạn vay.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "mortgagor's obligations",
-        "mortgagor's property",
-        "mortgagor's equity"
-      ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "tips": "Mẹo: Monopolize the market.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "misstatement-n",
-      "word": "misstatement",
+      "id": "morale-n",
+      "word": "morale",
       "phonetic": {
-        "us": "/ˌmɪsˈsteɪt.mənt/"
+        "us": "/məˈrɑːl/",
+        "uk": "/məˈrɑːl/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "sự trình bày sai; thông tin sai lệch trong báo cáo hoặc hồ sơ",
-          "definition_en": "a statement of facts that is false or not accurate",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "noun",
+          "meaning_vi": "tinh thần làm việc",
+          "definition_en": "The confidence and enthusiasm of a group."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Flexible hours boosted team morale.",
+          "vi": "Giờ làm linh hoạt nâng cao tinh thần đội ngũ."
         }
       ],
       "topics": [
-        "FINANCE",
-        "BUSINESS",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The auditor identified a material misstatement in the annual financial statements.",
-          "vi": "Kiểm toán viên phát hiện một sai sót trọng yếu trong báo cáo tài chính năm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "material misstatement",
-        "correct a misstatement",
-        "misstatement of financial results"
+        "HR"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "tips": "Mẹo: Boost/Improve staff morale.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 65
 }

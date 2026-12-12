@@ -3,6 +3,43 @@
   "letter": "B",
   "words": [
     {
+      "id": "background-check-n",
+      "word": "background check",
+      "phonetic": {
+        "us": "/ˈbæk.ɡraʊnd ˌtʃek/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "xác minh lý lịch và quá trình công tác",
+          "definition_en": "the formal verification of a job candidate's employment history, credentials, and references prior to hiring",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All final job offers are conditional upon completing a standard background check.",
+          "vi": "Mọi thư mời nhận việc chính thức đều phụ thuộc vào việc hoàn tất kiểm tra lý lịch tiêu chuẩn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "complete a background check",
+        "employment background check",
+        "consent to a background check"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "backlog-n",
       "word": "backlog",
       "phonetic": {
@@ -80,7 +117,15 @@
       },
       "senses": [
         {
-          "pos": "n/adj",
+          "pos": "n",
+          "meaning_vi": "bản sao lưu; dự phòng",
+          "definition_en": "a copy of data kept in case the original is lost, or a person or resource ready to provide support",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        },
+        {
+          "pos": "adj",
           "meaning_vi": "bản sao lưu; dự phòng",
           "definition_en": "a copy of data kept in case the original is lost, or a person or resource ready to provide support",
           "synonyms": [],
@@ -103,6 +148,45 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "baffle-v",
+      "word": "baffle",
+      "phonetic": {
+        "us": "/ˈbæf.əl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm bối rối; khó hiểu",
+          "definition_en": "to totally bewilder or perplex",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "baffle",
+        "vs_es": "baffles",
+        "v2": "baffled",
+        "v3": "baffled",
+        "ving": "baffling"
+      },
+      "examples": [
+        {
+          "en": "The sudden drop in server speed baffled the network engineers.",
+          "vi": "Sự sụt giảm tốc độ máy chủ đột ngột khiến các kỹ sư mạng bối rối.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion"
     },
     {
       "id": "baggage-n",
@@ -146,7 +230,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "số dư; cân bằng",
+          "definition_en": "the amount of money in an account or a stable state",
+          "synonyms": [
+            "remainder",
+            "equilibrium"
+          ],
+          "antonyms": [
+            "imbalance"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "số dư; cân bằng",
           "definition_en": "the amount of money in an account or a stable state",
@@ -182,6 +279,169 @@
         "account balance",
         "work-life balance"
       ]
+    },
+    {
+      "id": "balance-sheet-n",
+      "word": "balance sheet",
+      "phonetic": {
+        "us": "/ˈbæl.ə ns ˌʃiːt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bảng cân đối kế toán",
+          "definition_en": "a financial statement summarizing a company's assets, liabilities, and shareholders' equity at a specific date",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The controller reviewed the year-end balance sheet before the board meeting.",
+          "vi": "Kiểm soát viên tài chính đã rà soát bảng cân đối kế toán cuối năm trước cuộc họp hội đồng quản trị.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "consolidated balance sheet",
+        "prepare a balance sheet",
+        "balance sheet summary"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "ballast-n",
+      "word": "ballast",
+      "phonetic": {
+        "us": "/ˈbæl.əst/",
+        "uk": "/ˈbæl.əst/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "vật dằn ổn định (tàu/hệ thống)",
+          "definition_en": "vật dằn ổn định (tàu/hệ thống)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Reserve cash serves as ballast during downturns.",
+          "vi": "Tiền dự trữ đóng vai trò điểm tựa ổn định khi suy thoái."
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "SHIPPING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Dùng cả trong hàng hải và tài chính."
+    },
+    {
+      "id": "ballot-n",
+      "word": "ballot",
+      "phonetic": {
+        "us": "/ˈbæl.ət/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lá phiếu; cuộc bỏ phiếu",
+          "definition_en": "a process of voting, in writing and typically in secret",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Shareholders cast their ballots to elect two new board members.",
+          "vi": "Cổ đông đã bỏ phiếu bầu hai thành viên hội đồng quản trị mới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
+      "id": "banal-adj",
+      "word": "banal",
+      "phonetic": {
+        "us": "/bəˈnɑːl/",
+        "uk": "/bəˈnɑːl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "nhàm chán, sáo rỗng",
+          "definition_en": "nhàm chán, sáo rỗng"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Avoid banal slogans in the new ad campaign.",
+          "vi": "Tránh các khẩu hiệu sáo rỗng trong chiến dịch mới."
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Trái nghĩa với 'original / innovative'."
+    },
+    {
+      "id": "banish-v",
+      "word": "banish",
+      "phonetic": {
+        "us": "/ˈbæn.ɪʃ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "loại bỏ; trục xuất",
+          "definition_en": "to send someone away or get rid of something unwanted",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "banish",
+        "vs_es": "banishes",
+        "v2": "banished",
+        "v3": "banished",
+        "ving": "banishing"
+      },
+      "examples": [
+        {
+          "en": "Automation helped banish repetitive manual data entry.",
+          "vi": "Tự động hóa đã giúp loại bỏ việc nhập liệu thủ công lặp đi lặp lại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion"
     },
     {
       "id": "bank-n",
@@ -254,6 +514,153 @@
       "collocations": []
     },
     {
+      "id": "bank-statement-n",
+      "word": "bank statement",
+      "phonetic": {
+        "us": "/ˈbæŋk ˌsteɪt.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sao kê ngân hàng; bản ghi các khoản tiền vào và ra khỏi tài khoản ngân hàng",
+          "definition_en": "a record showing money deposited into and withdrawn from a bank account",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please attach the latest bank statement to your loan application.",
+          "vi": "Vui lòng đính kèm sao kê ngân hàng mới nhất vào hồ sơ vay vốn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "monthly bank statement",
+        "bank statement balance",
+        "request a bank statement"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this entry"
+    },
+    {
+      "id": "banker-n",
+      "word": "banker",
+      "phonetic": {
+        "us": "/ˈbæŋ.kər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhân viên ngân hàng; chủ ngân hàng",
+          "definition_en": "a person who manages or owns a bank or group of banks",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "We met with an investment banker to discuss expansion financing.",
+          "vi": "Chúng tôi đã gặp chuyên viên ngân hàng đầu tư để bàn về tài trợ mở rộng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
+      "id": "bankrupt-adj",
+      "word": "bankrupt",
+      "phonetic": {
+        "us": "/ˈbæŋ.krʌpt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "phá sản; không còn khả năng thanh toán các khoản nợ",
+          "definition_en": "unable to pay what you owe because you do not have enough money",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company went bankrupt after failing to repay its creditors.",
+          "vi": "Công ty phá sản sau khi không thể hoàn trả các khoản nợ cho chủ nợ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "go bankrupt",
+        "declared bankrupt",
+        "bankrupt company"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "bankruptcy-n",
+      "word": "bankruptcy",
+      "phonetic": {
+        "us": "/ˈbæŋ.krəpt.si/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tình trạng phá sản; sự mất khả năng thanh toán nợ",
+          "definition_en": "a legal or financial state in which a person or business is unable to pay debts",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The retailer filed for bankruptcy after sales fell for three consecutive quarters.",
+          "vi": "Nhà bán lẻ đã nộp đơn phá sản sau khi doanh số giảm trong ba quý liên tiếp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "file for bankruptcy",
+        "declare bankruptcy",
+        "bankruptcy proceedings"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
       "id": "barcode-n",
       "word": "barcode",
       "cefr_level": "A2",
@@ -293,7 +700,15 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "n",
+          "meaning_vi": "món hời; mặc cả",
+          "definition_en": "an agreement reached after discussion, or something bought at a price lower than usual",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "món hời; mặc cả",
           "definition_en": "an agreement reached after discussion, or something bought at a price lower than usual",
           "synonyms": [],
@@ -327,6 +742,226 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "barring-prep",
+      "word": "barring",
+      "phonetic": {
+        "us": "/ˈbɑːr.ɪŋ/",
+        "uk": "/ˈbɑːr.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "preposition",
+          "meaning_vi": "trừ khi có, ngoại trừ",
+          "definition_en": "trừ khi có, ngoại trừ"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Barring any delays, the shipment arrives Friday.",
+          "vi": "Trừ khi có chậm trễ, lô hàng sẽ đến vào thứ Sáu."
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Giới từ đứng đầu câu nghĩa là 'nếu không có (sự cố)'."
+    },
+    {
+      "id": "barter-v",
+      "word": "barter",
+      "phonetic": {
+        "us": "/ˈbɑːr.tər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trao đổi hàng hóa",
+          "definition_en": "to exchange goods or services for other goods or services without using money",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "barter",
+        "vs_es": "barters",
+        "v2": "bartered",
+        "v3": "bartered",
+        "ving": "bartering"
+      },
+      "examples": [
+        {
+          "en": "Local vendors occasionally barter surplus supplies during trade fairs.",
+          "vi": "Các nhà bán lẻ địa phương thỉnh thoảng trao đổi hàng tồn dư tại hội chợ thương mại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
+      "id": "baseline-n",
+      "word": "baseline",
+      "phonetic": {
+        "us": "/ˈbeɪs.laɪn/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "mức cơ sở; chuẩn đối chiếu",
+          "definition_en": "a minimum or starting point used for comparisons",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Last year's energy usage serves as the baseline for our reduction target.",
+          "vi": "Mức tiêu thụ năng lượng năm ngoái là cơ sở đối chiếu cho mục tiêu cắt giảm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
+      "id": "beacon-n",
+      "word": "beacon",
+      "phonetic": {
+        "us": "/ˈbiː.kən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ngọn hải đăng; tín hiệu dẫn đường",
+          "definition_en": "a light or visible object serving as a signal or guide",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The flagship plant stands as a beacon of sustainable manufacturing.",
+          "vi": "Nhà máy chủ lực đóng vai trò hình mẫu về sản xuất bền vững.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
+      "id": "bedrock-n",
+      "word": "bedrock",
+      "phonetic": {
+        "us": "/ˈbed.rɑːk/",
+        "uk": "/ˈbed.rɑːk/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "nền tảng vững chắc",
+          "definition_en": "nền tảng vững chắc"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Trust is the bedrock of long-term client ties.",
+          "vi": "Niềm tin là nền tảng của quan hệ khách hàng dài hạn."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'bedrock of + N'."
+    },
+    {
+      "id": "behalf-n",
+      "word": "behalf",
+      "phonetic": {
+        "us": "/bɪˈhæf/",
+        "uk": "/bɪˈhæf/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự đại diện",
+          "definition_en": "sự đại diện"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I am writing on behalf of the sales director.",
+          "vi": "Tôi viết thư thay mặt cho giám đốc bán hàng."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "COMMUNICATION"
+      ],
+      "cefr_level": "B2",
+      "tip": "Mẹo: Cụm cố định: 'on behalf of + người/tổ chức'."
+    },
+    {
+      "id": "belabor-v",
+      "word": "belabor",
+      "phonetic": {
+        "us": "/bɪˈleɪ.bər/",
+        "uk": "/bɪˈleɪ.bər/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "nhắc đi nhắc lại quá mức",
+          "definition_en": "nhắc đi nhắc lại quá mức"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Let's not belabor minor formatting details.",
+          "vi": "Đừng sa đà quá mức vào chi tiết định dạng nhỏ."
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "OFFICE"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'belabor a point' = nói mãi một ý.",
+      "verb_forms": {
+        "v1": "belabor",
+        "v2": "belabored",
+        "v3": "belabored",
+        "ving": "belaboring",
+        "vs": "belabors"
+      }
+    },
+    {
       "id": "benchmark-n",
       "word": "benchmark",
       "phonetic": {
@@ -334,7 +969,15 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "n",
+          "meaning_vi": "mốc chuẩn; đối chuẩn",
+          "definition_en": "a standard used to compare performance; to compare against a standard",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "mốc chuẩn; đối chuẩn",
           "definition_en": "a standard used to compare performance; to compare against a standard",
           "synonyms": [],
@@ -366,6 +1009,39 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "benchmarking-n",
+      "word": "benchmarking",
+      "phonetic": {
+        "us": "/ˈbentʃ.mɑːrk.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đối chuẩn; so sánh chuẩn mực",
+          "definition_en": "the practice of comparing business processes and metrics to industry bests",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Annual benchmarking revealed gaps in our order-fulfillment speed.",
+          "vi": "Hoạt động đối chuẩn hằng năm cho thấy những khoảng trống về tốc độ hoàn tất đơn hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion"
     },
     {
       "id": "beneficial-adj",
@@ -532,6 +1208,139 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "benevolent-adj",
+      "word": "benevolent",
+      "phonetic": {
+        "us": "/bəˈnev.ə.lənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nhân ái; thiện chí",
+          "definition_en": "well meaning and kindly",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The firm's benevolent leave policy supports employees caring for family.",
+          "vi": "Chính sách nghỉ phép nhân văn của công ty hỗ trợ nhân viên chăm sóc gia đình.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
+      "id": "bequeath-v",
+      "word": "bequeath",
+      "phonetic": {
+        "us": "/bɪˈkwiːð/",
+        "uk": "/bɪˈkwiːð/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "truyền lại, để lại",
+          "definition_en": "truyền lại, để lại"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The founder bequeathed shares to the trust.",
+          "vi": "Người sáng lập để lại cổ phần cho quỹ ủy thác."
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Thuật ngữ pháp lý/thừa kế.",
+      "verb_forms": {
+        "v1": "bequeath",
+        "v2": "bequeathed",
+        "v3": "bequeathed",
+        "ving": "bequeathing",
+        "vs": "bequeaths"
+      }
+    },
+    {
+      "id": "bequest-n",
+      "word": "bequest",
+      "phonetic": {
+        "us": "/bɪˈkwest/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tài sản để lại; di sản",
+          "definition_en": "the action of bequeathing something; a legacy",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The university received a generous bequest for its research laboratory.",
+          "vi": "Trường đại học đã nhận được một khoản tài trợ lớn cho phòng thí nghiệm nghiên cứu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
+      "id": "bespoke-adj",
+      "word": "bespoke",
+      "phonetic": {
+        "us": "/bɪˈspoʊk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thiết kế riêng; đặt làm riêng",
+          "definition_en": "made for a particular customer or user",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "SHOPPING",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The agency delivers bespoke software solutions for enterprise clients.",
+          "vi": "Công ty cung cấp các giải pháp phần mềm thiết kế riêng cho khách hàng doanh nghiệp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
       "id": "beverage-n",
       "word": "beverage",
       "cefr_level": "B1",
@@ -571,7 +1380,15 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "n",
+          "meaning_vi": "thiên kiến; sự thiên vị; làm thiên lệch",
+          "definition_en": "an unfair preference for or against someone or something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "thiên kiến; sự thiên vị; làm thiên lệch",
           "definition_en": "an unfair preference for or against someone or something",
           "synonyms": [],
@@ -615,6 +1432,49 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "biased-adj",
+      "word": "biased",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˈbaɪ.əst/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "B2",
+          "meaning_vi": "thiên vị; thiên lệch",
+          "definition_en": "unfairly favoring or opposing one person, group, or option instead of judging neutrally",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "HR",
+        "EDUCATION"
+      ],
+      "word_family": [
+        {
+          "word": "bias",
+          "pos": "n/v",
+          "meaning_vi": "thiên kiến; sự thiên vị; làm thiên lệch"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Evaluation panels must reject biased scoring sheets during candidate interviews.",
+          "vi": "Hội đồng đánh giá phải loại bỏ các bảng điểm thiên lệch trong quá trình phỏng vấn ứng viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "biased evaluation",
+        "biased sample",
+        "politically biased"
+      ]
     },
     {
       "id": "bid-n",
@@ -687,6 +1547,44 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "bidding-n",
+      "word": "bidding",
+      "phonetic": {
+        "us": "/ˈbɪd.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hoạt động đấu thầu hoặc trả giá để giành hợp đồng",
+          "definition_en": "the act of offering a price to buy something or win a contract in competition with others",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "BUSINESS",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Competitive bidding for the warehouse renovation closes at noon on Friday.",
+          "vi": "Đợt đấu thầu cạnh tranh cho dự án cải tạo nhà kho sẽ đóng vào trưa thứ Sáu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "competitive bidding",
+        "bidding process",
+        "open for bidding"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "biennial-adj",
       "word": "biennial",
       "phonetic": {
@@ -720,6 +1618,39 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "bilateral-adj",
+      "word": "bilateral",
+      "phonetic": {
+        "us": "/ˌbaɪˈlæt.ər.əl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "song phương",
+          "definition_en": "having or relating to two sides; affecting both sides",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The two firms signed a bilateral logistics partnership in Singapore.",
+          "vi": "Hai công ty đã ký kết hợp tác hậu cần song phương tại Singapore.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion"
     },
     {
       "id": "bill-v",
@@ -779,6 +1710,43 @@
         "pay a bill",
         "electricity bill"
       ]
+    },
+    {
+      "id": "bill-of-lading-n",
+      "word": "bill of lading",
+      "phonetic": {
+        "us": "/ˌbɪl əv ˈleɪ.dɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vận đơn",
+          "definition_en": "an official carrier receipt listing the goods accepted for transport and specifying delivery terms",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Verify the container weight on the bill of lading before signing for release.",
+          "vi": "Hãy kiểm tra trọng lượng container trên vận đơn trước khi ký nhận giải phóng hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "signed bill of lading",
+        "original bill of lading",
+        "issue a bill of lading"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "billable-adj",
@@ -848,6 +1816,44 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "binding-adj",
+      "word": "binding",
+      "phonetic": {
+        "us": "/ˈbaɪn.dɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ràng buộc pháp lý; có hiệu lực thi hành",
+          "definition_en": "legally or officially requiring that a promise, contract, or decision be obeyed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Once signed by authorized representatives of both corporations, the agreement becomes legally binding.",
+          "vi": "Một khi được đại diện ủy quyền của cả hai tập đoàn ký kết, thỏa thuận sẽ có tính ràng buộc pháp lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "legally binding",
+        "a binding agreement",
+        "a binding arbitration decision"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "biodegradable-n",
       "word": "biodegradable",
       "cefr_level": "B2",
@@ -878,6 +1884,33 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "blatant-adj",
+      "word": "blatant",
+      "phonetic": {
+        "us": "/ˈbleɪ.tənt/",
+        "uk": "/ˈbleɪ.tənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "rõ ràng, trắng trợn (vi phạm)",
+          "definition_en": "rõ ràng, trắng trợn (vi phạm)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Sharing passwords is a blatant policy breach.",
+          "vi": "Chia sẻ mật khẩu là vi phạm chính sách rõ ràng."
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'blatant violation / error'."
     },
     {
       "id": "blue-collar-adj",
@@ -976,6 +2009,190 @@
       "collocations": []
     },
     {
+      "id": "boardroom-n",
+      "word": "boardroom",
+      "phonetic": {
+        "us": "/ˈbɔːrd.ruːm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phòng họp ban lãnh đạo",
+          "definition_en": "a formal meeting room equipped for executive leadership or a board of directors",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Video equipment in the executive boardroom was tested thirty minutes before the briefing.",
+          "vi": "Thiết bị trình chiếu trong phòng họp ban lãnh đạo đã được kiểm tra trước buổi họp ba mươi phút.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "executive boardroom",
+        "main boardroom",
+        "boardroom reservation"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "bode-v",
+      "word": "bode",
+      "phonetic": {
+        "us": "/boʊd/",
+        "uk": "/boʊd/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "báo trước điềm (tốt/xấu)",
+          "definition_en": "báo trước điềm (tốt/xấu)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Rising retention rates bode well for growth.",
+          "vi": "Tỷ lệ giữ chân khách tăng báo hiệu tốt cho tăng trưởng."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'bode well for' = báo hiệu điều tốt.",
+      "verb_forms": {
+        "v1": "bode",
+        "v2": "boded",
+        "v3": "boded",
+        "ving": "boding",
+        "vs": "bodes"
+      }
+    },
+    {
+      "id": "boiler-n",
+      "word": "boiler",
+      "phonetic": {
+        "us": "/ˈbɔɪ.lɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nồi hơi; lò đun nước",
+          "definition_en": "a closed vessel or unit that heats water or produces steam for a heating system or industrial process",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The boiler will be inspected before the heating system is switched on.",
+          "vi": "Nồi hơi sẽ được kiểm tra trước khi hệ thống sưởi được bật.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "boiler inspection",
+        "boiler maintenance",
+        "central heating boiler"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "boiler-room-n",
+      "word": "boiler room",
+      "phonetic": {
+        "us": "/ˈbɔɪ.lɚ ˌruːm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phòng đặt nồi hơi",
+          "definition_en": "a dedicated room in a building where a boiler and related heating equipment are installed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Only authorized technicians may enter the boiler room.",
+          "vi": "Chỉ kỹ thuật viên được ủy quyền mới được vào phòng đặt nồi hơi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "enter the boiler room",
+        "boiler room access",
+        "boiler room ventilation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "bolster-v",
+      "word": "bolster",
+      "phonetic": {
+        "us": "/ˈboʊl.stər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "củng cố; hỗ trợ tăng cường",
+          "definition_en": "to support or strengthen; prop up",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "bolster",
+        "vs_es": "bolsters",
+        "v2": "bolstered",
+        "v3": "bolstered",
+        "ving": "bolstering"
+      },
+      "examples": [
+        {
+          "en": "Strong quarterly earnings helped bolster investor confidence.",
+          "vi": "Lợi nhuận quý tăng mạnh đã giúp củng cố niềm tin của nhà đầu tư.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
       "id": "bond-n",
       "word": "bond",
       "phonetic": {
@@ -1011,6 +2228,81 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "bondholder-n",
+      "word": "bondholder",
+      "phonetic": {
+        "us": "/ˈbɑːnd.hoʊl.dɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người hoặc tổ chức sở hữu trái phiếu",
+          "definition_en": "a person or organization that owns a bond issued by a company or government",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Each bondholder will receive an interest payment at the end of the quarter.",
+          "vi": "Mỗi chủ sở hữu trái phiếu sẽ nhận khoản thanh toán lãi vào cuối quý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "senior bondholder",
+        "bondholder rights",
+        "bondholder meeting"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "book-value-n",
+      "word": "book value",
+      "phonetic": {
+        "us": "/ˈbʊk ˌvæl.juː/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giá trị ghi sổ của tài sản hoặc doanh nghiệp",
+          "definition_en": "the value assigned to an asset or company in accounting records, which may differ from its market value",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The accountant compared the asset's book value with its current market price.",
+          "vi": "Kế toán viên so sánh giá trị ghi sổ của tài sản với giá thị trường hiện tại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "net book value",
+        "book value per share",
+        "below book value"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this specialized finance entry"
+    },
+    {
       "id": "booking-n",
       "word": "booking",
       "phonetic": {
@@ -1043,6 +2335,81 @@
         "booking confirmation"
       ],
       "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "bookkeeper-n",
+      "word": "bookkeeper",
+      "phonetic": {
+        "us": "/ˈbʊkˌkiː.pɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhân viên ghi chép và theo dõi sổ sách kế toán",
+          "definition_en": "a person whose job is to keep records of the money received and spent by a business",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The bookkeeper reconciles the daily cash receipts with the sales records.",
+          "vi": "Nhân viên kế toán đối chiếu các khoản thu tiền mặt hằng ngày với hồ sơ bán hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "experienced bookkeeper",
+        "hire a bookkeeper",
+        "bookkeeper's records"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "bookkeeping-n",
+      "word": "bookkeeping",
+      "phonetic": {
+        "us": "/ˈbʊkˌkiː.pɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghiệp vụ ghi chép sổ sách kế toán",
+          "definition_en": "the systematic activity of recording the financial transactions and accounts of a business",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Accurate bookkeeping is essential for preparing transparent financial statements at year-end.",
+          "vi": "Việc ghi chép sổ sách kế toán chính xác là điều cần thiết để lập báo cáo tài chính minh bạch vào cuối năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "double-entry bookkeeping",
+        "bookkeeping system",
+        "accurate bookkeeping"
+      ],
+      "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -1092,6 +2459,44 @@
       ]
     },
     {
+      "id": "borrower-n",
+      "word": "borrower",
+      "phonetic": {
+        "us": "/ˈbɑːr.oʊ.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người vay; cá nhân hoặc tổ chức vay tiền",
+          "definition_en": "a person or organization that borrows something, especially money from a bank",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The borrower must repay the loan in monthly installments.",
+          "vi": "Người vay phải hoàn trả khoản vay theo các kỳ trả góp hằng tháng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prospective borrower",
+        "corporate borrower",
+        "borrower profile"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this entry"
+    },
+    {
       "id": "bottleneck-n",
       "word": "bottleneck",
       "phonetic": {
@@ -1125,6 +2530,122 @@
         "production bottleneck",
         "process bottleneck",
         "remove a bottleneck"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "bounty-n",
+      "word": "bounty",
+      "phonetic": {
+        "us": "/ˈbaʊn.ti/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tiền thưởng; sự phong phú",
+          "definition_en": "a sum paid for capturing or finding something; generosity",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The security team offers a bug bounty to external researchers.",
+          "vi": "Đội ngũ bảo mật treo thưởng phát hiện lỗ hổng cho các nhà nghiên cứu bên ngoài.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
+      "id": "boycott-v",
+      "word": "boycott",
+      "phonetic": {
+        "us": "/ˈbɔɪ.kɑːt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tẩy chay",
+          "definition_en": "to withdraw from commercial or social relations as a punishment or protest",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "boycott",
+        "vs_es": "boycotts",
+        "v2": "boycotted",
+        "v3": "boycotted",
+        "ving": "boycotting"
+      },
+      "examples": [
+        {
+          "en": "Consumers threatened to boycott brands that failed labor audits.",
+          "vi": "Người tiêu dùng dọa tẩy chay các thương hiệu không vượt qua kiểm toán lao động.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
+      "id": "brainstorm-v",
+      "word": "brainstorm",
+      "phonetic": {
+        "us": "/ˈbreɪn.stɔːrm/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cùng thảo luận nhanh để đưa ra nhiều ý tưởng giải quyết vấn đề",
+          "definition_en": "to discuss ideas rapidly as a group in order to solve a problem or plan a project",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "brainstorm",
+        "vs_es": "brainstorms",
+        "v2": "brainstormed",
+        "v3": "brainstormed",
+        "ving": "brainstorming"
+      },
+      "examples": [
+        {
+          "en": "Product designers gathered in Room B to brainstorm packaging improvements for export orders.",
+          "vi": "Nhóm thiết kế sản phẩm họp tại phòng B để cùng đề xuất ý tưởng cải tiến bao bì xuất khẩu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "brainstorm ideas",
+        "brainstorm solutions",
+        "brainstorming session"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
@@ -1171,6 +2692,76 @@
       ]
     },
     {
+      "id": "brand-n",
+      "word": "brand",
+      "phonetic": {
+        "us": "/brænd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thương hiệu; nhãn hiệu",
+          "definition_en": "a type of product manufactured by a particular company under a particular name",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Consistent customer service strengthens our global brand.",
+          "vi": "Dịch vụ khách hàng nhất quán giúp củng cố thương hiệu toàn cầu của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
+      "id": "brand-awareness-n",
+      "word": "brand awareness",
+      "phonetic": {
+        "us": "/ˌbrænd əˈwer.nəs/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "mức độ nhận diện thương hiệu",
+          "definition_en": "the extent to which target customers recognize and recall a company's name or products",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Sponsoring the regional trade expo boosted brand awareness among hospitality buyers.",
+          "vi": "Việc tài trợ hội chợ thương mại khu vực đã nâng cao mức độ nhận diện thương hiệu với khách hàng ngành khách sạn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "increase brand awareness",
+        "build brand awareness",
+        "brand awareness campaign"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "breach-nv",
       "word": "breach",
       "phonetic": {
@@ -1178,7 +2769,15 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "n",
+          "meaning_vi": "sự vi phạm; vi phạm",
+          "definition_en": "an act of breaking a law, agreement, or duty; to fail to observe one",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "sự vi phạm; vi phạm",
           "definition_en": "an act of breaking a law, agreement, or duty; to fail to observe one",
           "synonyms": [],
@@ -1286,6 +2885,109 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "breakout-session-n",
+      "word": "breakout session",
+      "phonetic": {
+        "us": "/ˈbreɪk.aʊt ˈseʃ.ən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phiên thảo luận nhóm chuyên đề",
+          "definition_en": "a smaller workshop or focused discussion held separately from the main conference gathering",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Attendees may sign up for one afternoon breakout session on data security.",
+          "vi": "Người tham dự có thể đăng ký một phiên thảo luận nhóm chuyên đề buổi chiều về bảo mật dữ liệu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "afternoon breakout session",
+        "lead a breakout session",
+        "breakout session room"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "brevity-n",
+      "word": "brevity",
+      "phonetic": {
+        "us": "/ˈbrev.ə.ti/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự ngắn gọn; súc tích",
+          "definition_en": "concise and exact use of words in writing or speech",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Executive summaries are valued for their clarity and brevity.",
+          "vi": "Các bản tóm tắt điều hành được đánh giá cao nhờ sự rõ ràng và súc tích.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
+      "id": "bribery-n",
+      "word": "bribery",
+      "phonetic": {
+        "us": "/ˈbraɪ.bər.i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành vi hối lộ",
+          "definition_en": "the giving or offering of a bribe",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Our ethics code strictly prohibits bribery in any jurisdiction.",
+          "vi": "Quy tắc đạo đức của chúng tôi nghiêm cấm hành vi hối lộ tại mọi khu vực pháp lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
       "id": "briefing-n",
       "word": "briefing",
       "phonetic": {
@@ -1316,6 +3018,74 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "broach-v",
+      "word": "broach",
+      "phonetic": {
+        "us": "/broʊtʃ/",
+        "uk": "/broʊtʃ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "khơi gợi, mở lời (vấn đề nhạy cảm)",
+          "definition_en": "khơi gợi, mở lời (vấn đề nhạy cảm)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "She broached the topic of raises during the review.",
+          "vi": "Cô ấy mở lời về việc tăng lương trong buổi đánh giá."
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'broach a subject/topic'.",
+      "verb_forms": {
+        "v1": "broach",
+        "v2": "broached",
+        "v3": "broached",
+        "ving": "broaching",
+        "vs": "broaches"
+      }
+    },
+    {
+      "id": "broaden-v",
+      "word": "broaden",
+      "phonetic": {
+        "us": "/ˈbrɔː.dən/",
+        "uk": "/ˈbrɔː.dən/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "mở rộng",
+          "definition_en": "mở rộng"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The firm aims to broaden its customer base.",
+          "vi": "Công ty đặt mục tiêu mở rộng tệp khách hàng."
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tip": "Mẹo: Broad (rộng) + -en (làm cho) -> mở rộng.",
+      "verb_forms": {
+        "v1": "broaden",
+        "v2": "broadened",
+        "v3": "broadened",
+        "ving": "broadening",
+        "vs": "broadens"
+      }
     },
     {
       "id": "brochure-n",
@@ -1496,125 +3266,6 @@
       "level_basis": "editorial-estimate"
     },
     {
-      "id": "bulk-n",
-      "word": "bulk",
-      "phonetic": {
-        "us": "/bʌlk/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "số lượng lớn; khối lượng lớn",
-          "definition_en": "a large quantity of something",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "PURCHASING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The supplier offers a discount on bulk orders.",
-          "vi": "Nhà cung cấp giảm giá cho đơn hàng số lượng lớn.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "bulk order",
-        "buy in bulk"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "buyer-n",
-      "word": "buyer",
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate",
-      "phonetic": {
-        "us": "/ˈbaɪ.ɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "A2",
-          "meaning_vi": "người mua; bên mua",
-          "definition_en": "a person or company that purchases something",
-          "synonyms": [
-            "purchaser",
-            "customer"
-          ],
-          "antonyms": [
-            "seller"
-          ]
-        }
-      ],
-      "topics": [
-        "PURCHASING",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The buyer requested a delivery date.",
-          "vi": "Người mua yêu cầu ngày giao hàng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "potential buyer",
-        "buyer information"
-      ]
-    },
-    {
-      "id": "biased-adj",
-      "word": "biased",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ˈbaɪ.əst/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "cefr_level": "B2",
-          "meaning_vi": "thiên vị; thiên lệch",
-          "definition_en": "unfairly favoring or opposing one person, group, or option instead of judging neutrally",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "HR",
-        "EDUCATION"
-      ],
-      "word_family": [
-        {
-          "word": "bias",
-          "pos": "n/v",
-          "meaning_vi": "thiên kiến; sự thiên vị; làm thiên lệch"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Evaluation panels must reject biased scoring sheets during candidate interviews.",
-          "vi": "Hội đồng đánh giá phải loại bỏ các bảng điểm thiên lệch trong quá trình phỏng vấn ứng viên.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "biased evaluation",
-        "biased sample",
-        "politically biased"
-      ]
-    },
-    {
       "id": "budgetary-adj",
       "word": "budgetary",
       "cefr_level": "B2",
@@ -1658,83 +3309,44 @@
       ]
     },
     {
-      "id": "boiler-n",
-      "word": "boiler",
+      "id": "buffer-n",
+      "word": "buffer",
       "phonetic": {
-        "us": "/ˈbɔɪ.lɚ/"
+        "us": "/ˈbʌf.ər/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "nồi hơi; lò đun nước",
-          "definition_en": "a closed vessel or unit that heats water or produces steam for a heating system or industrial process",
+          "meaning_vi": "vùng đệm; khoản dự phòng",
+          "definition_en": "a person or thing that reduces a shock or protects against fluctuation",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         }
       ],
       "topics": [
-        "FACILITY",
-        "CONSTRUCTION"
+        "FINANCE",
+        "SHIPPING"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "The boiler will be inspected before the heating system is switched on.",
-          "vi": "Nồi hơi sẽ được kiểm tra trước khi hệ thống sưởi được bật.",
+          "en": "Keep a two-week inventory buffer to absorb supplier delays.",
+          "vi": "Hãy duy trì lượng hàng tồn kho dự phòng hai tuần để bù đắp việc giao hàng trễ.",
           "sense_index": 0
         }
       ],
-      "collocations": [
-        "boiler inspection",
-        "boiler maintenance",
-        "central heating boiler"
-      ],
+      "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "boiler-room-n",
-      "word": "boiler room",
-      "phonetic": {
-        "us": "/ˈbɔɪ.lɚ ˌruːm/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "phòng đặt nồi hơi",
-          "definition_en": "a dedicated room in a building where a boiler and related heating equipment are installed",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "CONSTRUCTION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Only authorized technicians may enter the boiler room.",
-          "vi": "Chỉ kỹ thuật viên được ủy quyền mới được vào phòng đặt nồi hơi.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "enter the boiler room",
-        "boiler room access",
-        "boiler room ventilation"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verified batch expansion"
     },
     {
       "id": "building-code-n",
       "word": "building code",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈbɪl.dɪŋ koʊd/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -1767,44 +3379,11 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "building-permit-n",
-      "word": "building permit",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "giấy phép xây dựng",
-          "definition_en": "official authorization from a local authority to carry out specified construction or alteration work",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The contractor submitted a building permit application before construction began.",
-          "vi": "Nhà thầu đã nộp đơn xin giấy phép xây dựng trước khi công trình khởi công.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "obtain a building permit",
-        "building permit application",
-        "building permit approval"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "building-inspection-n",
       "word": "building inspection",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈbɪl.dɪŋ ɪnˈspek.ʃən/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -1839,7 +3418,9 @@
     {
       "id": "building-maintenance-n",
       "word": "building maintenance",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈbɪl.dɪŋ ˈmeɪn.tən.əns/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -1874,7 +3455,9 @@
     {
       "id": "building-manager-n",
       "word": "building manager",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈbɪl.dɪŋ ˈmæn.ɪ.dʒər/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -1907,81 +3490,83 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "balance-sheet-n",
-      "word": "balance sheet",
+      "id": "building-permit-n",
+      "word": "building permit",
       "phonetic": {
-        "us": "/ˈbæl.ə ns ˌʃiːt/"
+        "us": "/ˈbɪl.dɪŋ ˈpɜːr.mɪt/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "bảng cân đối kế toán",
-          "definition_en": "a financial statement summarizing a company's assets, liabilities, and shareholders' equity at a specific date",
+          "meaning_vi": "giấy phép xây dựng",
+          "definition_en": "official authorization from a local authority to carry out specified construction or alteration work",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         }
       ],
       "topics": [
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The controller reviewed the year-end balance sheet before the board meeting.",
-          "vi": "Kiểm soát viên tài chính đã rà soát bảng cân đối kế toán cuối năm trước cuộc họp hội đồng quản trị.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "consolidated balance sheet",
-        "prepare a balance sheet",
-        "balance sheet summary"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "bill-of-lading-n",
-      "word": "bill of lading",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "vận đơn",
-          "definition_en": "an official carrier receipt listing the goods accepted for transport and specifying delivery terms",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
+        "CONSTRUCTION",
         "LEGAL"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "Verify the container weight on the bill of lading before signing for release.",
-          "vi": "Hãy kiểm tra trọng lượng container trên vận đơn trước khi ký nhận giải phóng hàng.",
+          "en": "The contractor submitted a building permit application before construction began.",
+          "vi": "Nhà thầu đã nộp đơn xin giấy phép xây dựng trước khi công trình khởi công.",
           "sense_index": 0
         }
       ],
       "collocations": [
-        "signed bill of lading",
-        "original bill of lading",
-        "issue a bill of lading"
+        "obtain a building permit",
+        "building permit application",
+        "building permit approval"
       ],
-      "cefr_level": "C1",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "bulk-n",
+      "word": "bulk",
+      "phonetic": {
+        "us": "/bʌlk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "số lượng lớn; khối lượng lớn",
+          "definition_en": "a large quantity of something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The supplier offers a discount on bulk orders.",
+          "vi": "Nhà cung cấp giảm giá cho đơn hàng số lượng lớn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "bulk order",
+        "buy in bulk"
+      ],
+      "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "bulk-discount-n",
       "word": "bulk discount",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/bʌlk ˈdɪs.kaʊnt/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -2014,319 +3599,49 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "background-check-n",
-      "word": "background check",
+      "id": "bullish-adj",
+      "word": "bullish",
       "phonetic": {
-        "us": "/ˈbæk.ɡraʊnd ˌtʃek/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "xác minh lý lịch và quá trình công tác",
-          "definition_en": "the formal verification of a job candidate's employment history, credentials, and references prior to hiring",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "All final job offers are conditional upon completing a standard background check.",
-          "vi": "Mọi thư mời nhận việc chính thức đều phụ thuộc vào việc hoàn tất kiểm tra lý lịch tiêu chuẩn.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "complete a background check",
-        "employment background check",
-        "consent to a background check"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "brand-awareness-n",
-      "word": "brand awareness",
-      "phonetic": {
-        "us": "/ˌbrænd əˈwer.nəs/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "mức độ nhận diện thương hiệu",
-          "definition_en": "the extent to which target customers recognize and recall a company's name or products",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "MARKETING",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Sponsoring the regional trade expo boosted brand awareness among hospitality buyers.",
-          "vi": "Việc tài trợ hội chợ thương mại khu vực đã nâng cao mức độ nhận diện thương hiệu với khách hàng ngành khách sạn.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "increase brand awareness",
-        "build brand awareness",
-        "brand awareness campaign"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "boardroom-n",
-      "word": "boardroom",
-      "phonetic": {
-        "us": "/ˈbɔːrd.ruːm/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "phòng họp ban lãnh đạo",
-          "definition_en": "a formal meeting room equipped for executive leadership or a board of directors",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "MEETING",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Video equipment in the executive boardroom was tested thirty minutes before the briefing.",
-          "vi": "Thiết bị trình chiếu trong phòng họp ban lãnh đạo đã được kiểm tra trước buổi họp ba mươi phút.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "executive boardroom",
-        "main boardroom",
-        "boardroom reservation"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "breakout-session-n",
-      "word": "breakout session",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "phiên thảo luận nhóm chuyên đề",
-          "definition_en": "a smaller workshop or focused discussion held separately from the main conference gathering",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "EVENT",
-        "MEETING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Attendees may sign up for one afternoon breakout session on data security.",
-          "vi": "Người tham dự có thể đăng ký một phiên thảo luận nhóm chuyên đề buổi chiều về bảo mật dữ liệu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "afternoon breakout session",
-        "lead a breakout session",
-        "breakout session room"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "bookkeeping-n",
-      "word": "bookkeeping",
-      "phonetic": {
-        "us": "/ˈbʊkˌkiː.pɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nghiệp vụ ghi chép sổ sách kế toán",
-          "definition_en": "the systematic activity of recording the financial transactions and accounts of a business",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Accurate bookkeeping is essential for preparing transparent financial statements at year-end.",
-          "vi": "Việc ghi chép sổ sách kế toán chính xác là điều cần thiết để lập báo cáo tài chính minh bạch vào cuối năm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "double-entry bookkeeping",
-        "bookkeeping system",
-        "accurate bookkeeping"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "binding-adj",
-      "word": "binding",
-      "phonetic": {
-        "us": "/ˈbaɪn.dɪŋ/"
+        "us": "/ˈbʊl.ɪʃ/"
       },
       "senses": [
         {
           "pos": "adj",
-          "meaning_vi": "ràng buộc pháp lý; có hiệu lực thi hành",
-          "definition_en": "legally or officially requiring that a promise, contract, or decision be obeyed",
+          "meaning_vi": "lạc quan (thị trường tăng giá)",
+          "definition_en": "characterized by rising share prices or optimistic expectations",
           "synonyms": [],
           "antonyms": [],
-          "cefr_level": "B2"
+          "cefr_level": "C1"
         }
       ],
       "topics": [
-        "LEGAL",
-        "BUSINESS",
-        "PURCHASING"
+        "FINANCE",
+        "BANKING"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "Once signed by authorized representatives of both corporations, the agreement becomes legally binding.",
-          "vi": "Một khi được đại diện ủy quyền của cả hai tập đoàn ký kết, thỏa thuận sẽ có tính ràng buộc pháp lý.",
+          "en": "Analysts remain bullish on renewable energy stocks this year.",
+          "vi": "Các nhà phân tích vẫn lạc quan về cổ phiếu năng lượng tái tạo trong năm nay.",
           "sense_index": 0
         }
       ],
-      "collocations": [
-        "legally binding",
-        "a binding agreement",
-        "a binding arbitration decision"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion"
     },
     {
-      "id": "bidding-n",
-      "word": "bidding",
+      "id": "burgeon-v",
+      "word": "burgeon",
       "phonetic": {
-        "us": "/ˈbɪd.ɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hoạt động đấu thầu hoặc trả giá để giành hợp đồng",
-          "definition_en": "the act of offering a price to buy something or win a contract in competition with others",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "PURCHASING",
-        "BUSINESS",
-        "CONSTRUCTION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Competitive bidding for the warehouse renovation closes at noon on Friday.",
-          "vi": "Đợt đấu thầu cạnh tranh cho dự án cải tạo nhà kho sẽ đóng vào trưa thứ Sáu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "competitive bidding",
-        "bidding process",
-        "open for bidding"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "brainstorm-v",
-      "word": "brainstorm",
-      "phonetic": {
-        "us": "/ˈbreɪn.stɔːrm/"
+        "us": "/ˈbɜːr.dʒən/"
       },
       "senses": [
         {
           "pos": "v",
-          "meaning_vi": "cùng thảo luận nhanh để đưa ra nhiều ý tưởng giải quyết vấn đề",
-          "definition_en": "to discuss ideas rapidly as a group in order to solve a problem or plan a project",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "MEETING",
-        "OFFICE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "brainstorm",
-        "vs_es": "brainstorms",
-        "v2": "brainstormed",
-        "v3": "brainstormed",
-        "ving": "brainstorming"
-      },
-      "examples": [
-        {
-          "en": "Product designers gathered in Room B to brainstorm packaging improvements for export orders.",
-          "vi": "Nhóm thiết kế sản phẩm họp tại phòng B để cùng đề xuất ý tưởng cải tiến bao bì xuất khẩu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "brainstorm ideas",
-        "brainstorm solutions",
-        "brainstorming session"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "buyout-n",
-      "word": "buyout",
-      "phonetic": {
-        "us": "/ˈbaɪ.aʊt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thương vụ mua lại phần lớn cổ phần để nắm quyền kiểm soát doanh nghiệp",
-          "definition_en": "the purchase of enough shares in a company to gain full control over it",
+          "meaning_vi": "phát triển nhanh chóng; nở rộ",
+          "definition_en": "to begin to grow or increase rapidly; flourish",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -2334,100 +3649,26 @@
       ],
       "topics": [
         "BUSINESS",
-        "FINANCE"
+        "TECHNOLOGY"
       ],
       "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Management announced a buyout of the regional distributor late yesterday afternoon.",
-          "vi": "Ban giám đốc thông báo thương vụ mua lại đơn vị phân phối khu vực vào cuối chiều qua.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "management buyout",
-        "corporate buyout",
-        "buyout offer"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "bankruptcy-n",
-      "word": "bankruptcy",
-      "phonetic": {
-        "us": "/ˈbæŋ.krəpt.si/"
+      "verb_forms": {
+        "v1": "burgeon",
+        "vs_es": "burgeons",
+        "v2": "burgeoned",
+        "v3": "burgeoned",
+        "ving": "burgeoning"
       },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "tình trạng phá sản; sự mất khả năng thanh toán nợ",
-          "definition_en": "a legal or financial state in which a person or business is unable to pay debts",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "LEGAL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "The retailer filed for bankruptcy after sales fell for three consecutive quarters.",
-          "vi": "Nhà bán lẻ đã nộp đơn phá sản sau khi doanh số giảm trong ba quý liên tiếp.",
+          "en": "E-commerce logistics continues to burgeon across Southeast Asia.",
+          "vi": "Ngành hậu cần thương mại điện tử tiếp tục phát triển bùng nổ khắp Đông Nam Á.",
           "sense_index": 0
         }
       ],
-      "collocations": [
-        "file for bankruptcy",
-        "declare bankruptcy",
-        "bankruptcy proceedings"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "bondholder-n",
-      "word": "bondholder",
-      "phonetic": {
-        "us": "/ˈbɑːnd.hoʊl.dɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "người hoặc tổ chức sở hữu trái phiếu",
-          "definition_en": "a person or organization that owns a bond issued by a company or government",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BANKING",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Each bondholder will receive an interest payment at the end of the quarter.",
-          "vi": "Mỗi chủ sở hữu trái phiếu sẽ nhận khoản thanh toán lãi vào cuối quý.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "senior bondholder",
-        "bondholder rights",
-        "bondholder meeting"
-      ],
+      "collocations": [],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; verified batch expansion"
     },
     {
       "id": "business-plan-n",
@@ -2468,193 +3709,631 @@
       "level_basis": "editorial-estimate; not published by Cambridge"
     },
     {
-      "id": "bank-statement-n",
-      "word": "bank statement",
+      "id": "buttress-v",
+      "word": "buttress",
       "phonetic": {
-        "us": "/ˈbæŋk ˌsteɪt.mənt/"
+        "us": "/ˈbʌt.rəs/",
+        "uk": "/ˈbʌt.rəs/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "củng cố, chống đỡ thêm",
+          "definition_en": "củng cố, chống đỡ thêm"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Data charts buttress our budget request.",
+          "vi": "Biểu đồ số liệu củng cố đề xuất ngân sách của chúng tôi."
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "MEETING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Đồng nghĩa với 'reinforce / support'.",
+      "verb_forms": {
+        "v1": "buttress",
+        "v2": "buttressed",
+        "v3": "buttressed",
+        "ving": "buttressing",
+        "vs": "buttresses"
+      }
+    },
+    {
+      "id": "buyer-n",
+      "word": "buyer",
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate",
+      "phonetic": {
+        "us": "/ˈbaɪ.ɚ/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "sao kê ngân hàng; bản ghi các khoản tiền vào và ra khỏi tài khoản ngân hàng",
-          "definition_en": "a record showing money deposited into and withdrawn from a bank account",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "cefr_level": "A2",
+          "meaning_vi": "người mua; bên mua",
+          "definition_en": "a person or company that purchases something",
+          "synonyms": [
+            "purchaser",
+            "customer"
+          ],
+          "antonyms": [
+            "seller"
+          ]
         }
       ],
       "topics": [
-        "BANKING",
-        "FINANCE",
-        "OFFICE"
+        "PURCHASING",
+        "BUSINESS"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "Please attach the latest bank statement to your loan application.",
-          "vi": "Vui lòng đính kèm sao kê ngân hàng mới nhất vào hồ sơ vay vốn.",
+          "en": "The buyer requested a delivery date.",
+          "vi": "Người mua yêu cầu ngày giao hàng.",
           "sense_index": 0
         }
       ],
       "collocations": [
-        "monthly bank statement",
-        "bank statement balance",
-        "request a bank statement"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this entry"
+        "potential buyer",
+        "buyer information"
+      ]
     },
     {
-      "id": "book-value-n",
-      "word": "book value",
+      "id": "buyout-n",
+      "word": "buyout",
       "phonetic": {
-        "us": "/ˈbʊk ˌvæl.juː/"
+        "us": "/ˈbaɪ.aʊt/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "giá trị ghi sổ của tài sản hoặc doanh nghiệp",
-          "definition_en": "the value assigned to an asset or company in accounting records, which may differ from its market value",
+          "meaning_vi": "thương vụ mua lại phần lớn cổ phần để nắm quyền kiểm soát doanh nghiệp",
+          "definition_en": "the purchase of enough shares in a company to gain full control over it",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
         }
       ],
       "topics": [
-        "FINANCE",
-        "BUSINESS"
+        "BUSINESS",
+        "FINANCE"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "The accountant compared the asset's book value with its current market price.",
-          "vi": "Kế toán viên so sánh giá trị ghi sổ của tài sản với giá thị trường hiện tại.",
+          "en": "Management announced a buyout of the regional distributor late yesterday afternoon.",
+          "vi": "Ban giám đốc thông báo thương vụ mua lại đơn vị phân phối khu vực vào cuối chiều qua.",
           "sense_index": 0
         }
       ],
       "collocations": [
-        "net book value",
-        "book value per share",
-        "below book value"
+        "management buyout",
+        "corporate buyout",
+        "buyout offer"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this specialized finance entry"
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "borrower-n",
-      "word": "borrower",
+      "id": "bylaw-n",
+      "word": "bylaw",
       "phonetic": {
-        "us": "/ˈbɑːr.oʊ.ɚ/"
+        "us": "/ˈbaɪ.lɔː/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "người vay; cá nhân hoặc tổ chức vay tiền",
-          "definition_en": "a person or organization that borrows something, especially money from a bank",
+          "meaning_vi": "quy chế nội bộ; điều lệ",
+          "definition_en": "a rule made by a company or society to control the actions of its members",
           "synonyms": [],
           "antonyms": [],
-          "cefr_level": "B2"
+          "cefr_level": "C1"
         }
       ],
       "topics": [
-        "BANKING",
-        "FINANCE",
+        "LEGAL",
         "BUSINESS"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "The borrower must repay the loan in monthly installments.",
-          "vi": "Người vay phải hoàn trả khoản vay theo các kỳ trả góp hằng tháng.",
+          "en": "Corporate bylaws require two weeks' notice before a special meeting.",
+          "vi": "Điều lệ công ty yêu cầu thông báo trước hai tuần cho cuộc họp bất thường.",
           "sense_index": 0
         }
       ],
-      "collocations": [
-        "prospective borrower",
-        "corporate borrower",
-        "borrower profile"
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion"
+    },
+    {
+      "id": "bypass-v",
+      "word": "bypass",
+      "phonetic": {
+        "us": "/ˈbaɪ.pæs/",
+        "uk": "/ˈbaɪ.pæs/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "đi vòng qua, bỏ qua bước trung gian",
+          "definition_en": "đi vòng qua, bỏ qua bước trung gian"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Direct shipping lets us bypass regional depots.",
+          "vi": "Giao thẳng giúp chúng tôi bỏ qua kho trung chuyển vùng."
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "OFFICE"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for this entry"
+      "tip": "Mẹo: 'bypass + step / traffic / middleman'.",
+      "verb_forms": {
+        "v1": "bypass",
+        "v2": "bypassed",
+        "v3": "bypassed",
+        "ving": "bypassing",
+        "vs": "bypasses"
+      }
     },
     {
-      "id": "bookkeeper-n",
-      "word": "bookkeeper",
+      "id": "boast-v",
+      "word": "boast",
       "phonetic": {
-        "us": "/ˈbʊkˌkiː.pɚ/"
+        "us": "/bəʊst/",
+        "uk": "/bəʊst/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "nhân viên ghi chép và theo dõi sổ sách kế toán",
-          "definition_en": "a person whose job is to keep records of the money received and spent by a business",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "pos": "verb",
+          "meaning_vi": "tự hào sở hữu (tính năng/thành tích)",
+          "definition_en": "Possess a feature that is a source of pride."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The hotel boasts a rooftop pool.",
+          "vi": "Khách sạn tự hào có hồ bơi tầng thượng."
         }
       ],
       "topics": [
-        "FINANCE",
-        "OFFICE",
-        "BUSINESS"
+        "HOTEL"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
+      "cefr_level": "B2",
+      "tips": "Mẹo: Hotel/City boasts + tiện ích.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "browse-v",
+      "word": "browse",
+      "phonetic": {
+        "us": "/braʊz/",
+        "uk": "/braʊz/"
+      },
+      "senses": [
         {
-          "en": "The bookkeeper reconciles the daily cash receipts with the sales records.",
-          "vi": "Nhân viên kế toán đối chiếu các khoản thu tiền mặt hằng ngày với hồ sơ bán hàng.",
-          "sense_index": 0
+          "pos": "verb",
+          "meaning_vi": "xem lướt, dạo xem hàng",
+          "definition_en": "Survey goods or web pages casually."
         }
       ],
-      "collocations": [
-        "experienced bookkeeper",
-        "hire a bookkeeper",
-        "bookkeeper's records"
+      "examples": [
+        {
+          "en": "Feel free to browse our new catalog.",
+          "vi": "Cứ thoải mái xem qua danh mục mới của chúng tôi."
+        }
+      ],
+      "topics": [
+        "SHOPPING"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "tips": "Mẹo: Browse + catalog/website.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "bankrupt-adj",
-      "word": "bankrupt",
+      "id": "bureaucracy-n",
+      "word": "bureaucracy",
       "phonetic": {
-        "us": "/ˈbæŋ.krʌpt/"
+        "us": "/bjʊəˈrɒkrəsi/",
+        "uk": "/bjʊəˈrɒkrəsi/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "meaning_vi": "phá sản; không còn khả năng thanh toán các khoản nợ",
-          "definition_en": "unable to pay what you owe because you do not have enough money",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "noun",
+          "meaning_vi": "thủ tục hành chính rườm rà",
+          "definition_en": "Excessively complicated administrative procedure."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Digital forms reduced office bureaucracy.",
+          "vi": "Biểu mẫu số giúp giảm thủ tục rườm rà."
         }
       ],
       "topics": [
-        "FINANCE",
-        "BUSINESS",
-        "LEGAL"
+        "OFFICE"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
+      "cefr_level": "C1",
+      "tips": "Mẹo: Cut bureaucracy = giảm thủ tục.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "bustling-a",
+      "word": "bustling",
+      "phonetic": {
+        "us": "/ˈbʌslɪŋ/",
+        "uk": "/ˈbʌslɪŋ/"
+      },
+      "senses": [
         {
-          "en": "The company went bankrupt after failing to repay its creditors.",
-          "vi": "Công ty phá sản sau khi không thể hoàn trả các khoản nợ cho chủ nợ.",
-          "sense_index": 0
+          "pos": "adjective",
+          "meaning_vi": "nhộn nhịp, tấp nập",
+          "definition_en": "Full of energetic and noisy activity."
         }
       ],
-      "collocations": [
-        "go bankrupt",
-        "declared bankrupt",
-        "bankrupt company"
+      "examples": [
+        {
+          "en": "The terminal is bustling during holidays.",
+          "vi": "Nhà ga tấp nập suốt kỳ nghỉ lễ."
+        }
+      ],
+      "topics": [
+        "AIRPORT"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "tips": "Mẹo: Bustling market/district/hub.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "baffling-a",
+      "word": "baffling",
+      "phonetic": {
+        "us": "/ˈbæflɪŋ/",
+        "uk": "/ˈbæflɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "gây bối rối, khó hiểu",
+          "definition_en": "Impossible to understand; perplexing."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The sudden server error was baffling.",
+          "vi": "Lỗi máy chủ đột ngột thật khó hiểu."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Baffling issue.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "barren-a",
+      "word": "barren",
+      "phonetic": {
+        "us": "/ˈbærən/",
+        "uk": "/ˈbærən/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "cằn cỗi, trống rỗng",
+          "definition_en": "Too poor to produce; bleak and lifeless."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The barren lobby needs potted plants.",
+          "vi": "Sảnh trống trải cần thêm cây cảnh."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Barren land/space.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "belated-a",
+      "word": "belated",
+      "phonetic": {
+        "us": "/bɪˈleɪtɪd/",
+        "uk": "/bɪˈleɪtɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "muộn màng",
+          "definition_en": "Coming or happening later than should have been."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Please accept our belated apology.",
+          "vi": "Xin hãy nhận lời xin lỗi muộn màng của chúng tôi."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Belated reply/thanks.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "benign-a",
+      "word": "benign",
+      "phonetic": {
+        "us": "/bɪˈnaɪn/",
+        "uk": "/bɪˈnaɪn/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "lành tính, vô hại",
+          "definition_en": "Gentle and kindly; not harmful."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The software warning proved benign.",
+          "vi": "Cảnh báo phần mềm hóa ra vô hại."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Benign error/effect.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "bleak-a",
+      "word": "bleak",
+      "phonetic": {
+        "us": "/bliːk/",
+        "uk": "/bliːk/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "ảm đạm, không khả quan",
+          "definition_en": "Charmless and inhospitable; not hopeful."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Retail forecasts looked bleak in winter.",
+          "vi": "Dự báo bán lẻ trông ảm đạm vào mùa đông."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Bleak outlook.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "blunt-a",
+      "word": "blunt",
+      "phonetic": {
+        "us": "/blʌnt/",
+        "uk": "/blʌnt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "thẳng thừng; cùn",
+          "definition_en": "Uncompromisingly forthright; not sharp."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She gave a blunt assessment of delays.",
+          "vi": "Cô ấy đưa ra đánh giá thẳng thừng về sự chậm trễ."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Blunt feedback/tool.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "boisterous-a",
+      "word": "boisterous",
+      "phonetic": {
+        "us": "/ˈbɔɪstərəs/",
+        "uk": "/ˈbɔɪstərəs/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "ồn ào, náo nhiệt",
+          "definition_en": "Noisy, energetic, and cheerful."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The trade show floor was boisterous.",
+          "vi": "Sàn hội chợ thương mại rất náo nhiệt."
+        }
+      ],
+      "topics": [
+        "EVENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Boisterous crowd.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "boon-n",
+      "word": "boon",
+      "phonetic": {
+        "us": "/buːn/",
+        "uk": "/buːn/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "lợi ích lớn, điều may mắn",
+          "definition_en": "A thing that is helpful or beneficial."
+        }
+      ],
+      "examples": [
+        {
+          "en": "High-speed rail is a boon for tourism.",
+          "vi": "Đường sắt cao tốc là cú hích lớn cho du lịch."
+        }
+      ],
+      "topics": [
+        "TRANSPORT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: A boon to/for + ngành.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "brisk-a",
+      "word": "brisk",
+      "phonetic": {
+        "us": "/brɪsk/",
+        "uk": "/brɪsk/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "nhanh nhẹn, sôi động (buôn bán)",
+          "definition_en": "Active, fast, and energetic."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Holiday sales were brisk this morning.",
+          "vi": "Doanh số dịp lễ sáng nay rất sôi động."
+        }
+      ],
+      "topics": [
+        "SHOPPING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Brisk business/pace.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "brittle-a",
+      "word": "brittle",
+      "phonetic": {
+        "us": "/ˈbrɪtəl/",
+        "uk": "/ˈbrɪtəl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "giòn, dễ gãy/vỡ",
+          "definition_en": "Hard but liable to break or shatter easily."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Cold weather makes plastic brittle.",
+          "vi": "Thời tiết lạnh làm nhựa dễ giòn gãy."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Brittle material.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "buoyant-a",
+      "word": "buoyant",
+      "phonetic": {
+        "us": "/ˈbɔɪənt/",
+        "uk": "/ˈbɔɪənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "lạc quan, tăng trưởng sôi nổi",
+          "definition_en": "Cheerful and optimistic; thriving."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Tech stocks remained buoyant in Q2.",
+          "vi": "Cổ phiếu công nghệ duy trì đà tăng tốt Q2."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Buoyant market/mood.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "brief-adj",
+      "word": "brief",
+      "phonetic": {
+        "us": "/briːf/",
+        "uk": "/briːf/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "ngắn gọn, vắn tắt",
+          "definition_en": "lasting a short time or using few words"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The director gave a brief overview of Q3 earnings.",
+          "vi": "Giám đốc đã trình bày tổng quan ngắn gọn về doanh thu quý 3."
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "COMMUNICATION"
+      ],
+      "cefr_level": "B1",
+      "tips": "Mẹo: Danh từ briefing là cuộc họp giao ban ngắn."
     }
-  ]
+  ],
+  "total": 120
 }

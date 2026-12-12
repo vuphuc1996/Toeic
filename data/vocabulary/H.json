@@ -3,6 +3,80 @@
   "letter": "H",
   "words": [
     {
+      "id": "habit-n",
+      "word": "habit",
+      "phonetic": {
+        "us": "/ˈhæb.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thói quen",
+          "definition_en": "a settled or regular tendency or practice",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "DAILY",
+        "EDUCATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Reviewing flashcards daily builds a strong vocabulary habit.",
+          "vi": "Ôn thẻ từ vựng hằng ngày giúp hình thành thói quen học từ vững chắc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “thói quen” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "halt-v",
+      "word": "halt",
+      "phonetic": {
+        "us": "/hɔːlt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "dừng lại; tạm ngừng",
+          "definition_en": "to bring or come to an abrupt stop",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "halt",
+        "vs_es": "halts",
+        "v2": "halted",
+        "v3": "halted",
+        "ving": "halting"
+      },
+      "examples": [
+        {
+          "en": "Technicians halted the conveyor belt to replace a worn belt.",
+          "vi": "Kỹ thuật viên đã tạm dừng băng chuyền để thay dây đai bị mòn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “dừng lại; tạm ngừng” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "hamper-v",
       "word": "hamper",
       "phonetic": {
@@ -47,6 +121,40 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "handbook-n",
+      "word": "handbook",
+      "phonetic": {
+        "us": "/ˈhænd.bʊk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sổ tay hướng dẫn",
+          "definition_en": "a book giving useful information or instructions",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Leave policies are explained clearly in the employee handbook.",
+          "vi": "Chính sách nghỉ phép được giải thích rõ trong sổ tay nhân viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sổ tay hướng dẫn” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "handle-v",
       "word": "handle",
       "cefr_level": "A2",
@@ -56,7 +164,20 @@
       },
       "senses": [
         {
-          "pos": "v/n",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "xử lý; tay cầm",
+          "definition_en": "to deal with a situation or control something",
+          "synonyms": [
+            "manage",
+            "deal with"
+          ],
+          "antonyms": [
+            "neglect"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "xử lý; tay cầm",
           "definition_en": "to deal with a situation or control something",
@@ -141,6 +262,281 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "handrail-n",
+      "word": "handrail",
+      "phonetic": {
+        "us": "/ˈhænd.reɪl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tay vịn; lan can vịn",
+          "definition_en": "a rail fixed beside stairs or a ramp to provide support for people moving along it",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A handrail will be installed along the steps leading to the reception area.",
+          "vi": "Tay vịn sẽ được lắp dọc theo các bậc thang dẫn đến khu vực lễ tân.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "install a handrail",
+        "handrail inspection",
+        "stair handrail"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "handy-adj",
+      "word": "handy",
+      "phonetic": {
+        "us": "/ˈhæn.di/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tiện lợi; hữu ích",
+          "definition_en": "convenient to handle or use; useful",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "DAILY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Keep this quick-reference sheet handy near the reception phone.",
+          "vi": "Hãy để tờ hướng dẫn nhanh này ở nơi tiện tay gần điện thoại lễ tân.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “tiện lợi; hữu ích” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "harbor-n",
+      "word": "harbor",
+      "phonetic": {
+        "us": "/ˈhɑːr.bər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bến cảng",
+          "definition_en": "a place on the coast where vessels may find shelter and unload",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Container ships unload raw materials at the deep-water harbor.",
+          "vi": "Tàu container dỡ nguyên liệu thô tại cảng nước sâu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “bến cảng” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "hardware-n",
+      "word": "hardware",
+      "phonetic": {
+        "us": "/ˈhɑːrd.wer/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phần cứng; đồ kim khí",
+          "definition_en": "the machines, wiring, and other physical components of a computer or system",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "IT upgraded all server hardware over the holiday weekend.",
+          "vi": "Phòng CNTT đã nâng cấp toàn bộ phần cứng máy chủ vào cuối tuần nghỉ lễ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phần cứng; đồ kim khí” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "harm-n",
+      "word": "harm",
+      "phonetic": {
+        "us": "/hɑːrm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tổn hại; thiệt hại",
+          "definition_en": "physical injury or material damage",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Proper ventilation prevents harm to warehouse staff.",
+          "vi": "Thông gió đúng chuẩn giúp ngăn ngừa tổn hại sức khỏe cho nhân viên kho.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “tổn hại; thiệt hại” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "harness-v",
+      "word": "harness",
+      "phonetic": {
+        "us": "/ˈhɑːr.nəs/",
+        "uk": "/ˈhɑːr.nəs/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "khai thác, tận dụng nguồn lực",
+          "definition_en": "khai thác, tận dụng nguồn lực"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The plant harnesses solar energy for heating.",
+          "vi": "Nhà máy khai thác năng lượng mặt trời để sưởi ấm."
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT",
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'harness + solar/wind power / data'.",
+      "verb_forms": {
+        "v1": "harness",
+        "v2": "harnessed",
+        "v3": "harnessed",
+        "ving": "harnessing",
+        "vs": "harnesses"
+      }
+    },
+    {
+      "id": "harsh-adj",
+      "word": "harsh",
+      "phonetic": {
+        "us": "/hɑːrʃ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "khắc nghiệt; gay gắt",
+          "definition_en": "unpleasantly rough or jarring to the senses; severe",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "WEATHER",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Insulated crates protect electronics during harsh winter transit.",
+          "vi": "Thùng cách nhiệt bảo vệ thiết bị điện tử trong điều kiện vận chuyển mùa đông khắc nghiệt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “khắc nghiệt; gay gắt” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "haste-n",
+      "word": "haste",
+      "phonetic": {
+        "us": "/heɪst/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự vội vàng; hấp tấp",
+          "definition_en": "excessive speed or urgency of movement or action",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Submitting invoices in haste often leads to billing errors.",
+          "vi": "Nộp hóa đơn vội vàng thường dẫn đến sai sót thanh toán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự vội vàng; hấp tấp” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "hazard-n",
       "word": "hazard",
       "cefr_level": "B2",
@@ -173,6 +569,44 @@
       "collocations": []
     },
     {
+      "id": "hazardous-adj",
+      "word": "hazardous",
+      "phonetic": {
+        "us": "/ˈhæz.ɚ.dəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nguy hiểm; độc hại",
+          "definition_en": "dangerous to human health, safety, or the surrounding environment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "ENVIRONMENT",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Workers transporting hazardous chemicals must wear protective gloves and follow containment checklists.",
+          "vi": "Nhân công vận chuyển hóa chất nguy hiểm phải đeo găng tay bảo hộ và tuân theo bảng kiểm soát an toàn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "hazardous materials",
+        "hazardous waste disposal",
+        "hazardous conditions"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "headcount-n",
       "word": "headcount",
       "phonetic": {
@@ -203,6 +637,43 @@
       "collocations": [
         "employee headcount",
         "reduce headcount"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "headhunter-n",
+      "word": "headhunter",
+      "phonetic": {
+        "us": "/ˈhedˌhʌn.t̬ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chuyên gia tuyển dụng nhân sự cấp cao",
+          "definition_en": "an executive search specialist or recruitment agency hired to find and attract qualified senior candidates for specialized positions",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The board retained a reputable headhunter to identify qualified candidates for the vacant chief executive officer role.",
+          "vi": "Hội đồng quản trị đã thuê một chuyên gia săn đầu người uy tín để tìm kiếm các ứng viên đạt chuẩn cho vị trí tổng giám đốc còn trống.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "executive headhunter",
+        "hire a headhunter",
+        "retain a headhunter"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
@@ -247,6 +718,46 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "heal-v",
+      "word": "heal",
+      "phonetic": {
+        "us": "/hiːl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "hồi phục; chữa lành",
+          "definition_en": "to cause a wound, injury, or person to become sound or healthy again",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "HEALTHCARE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "heal",
+        "vs_es": "heals",
+        "v2": "healed",
+        "v3": "healed",
+        "ving": "healing"
+      },
+      "examples": [
+        {
+          "en": "Ergonomic chairs help prevent back strain and let posture heal.",
+          "vi": "Ghế công thái học giúp phòng ngừa căng cơ lưng và phục hồi tư thế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “hồi phục; chữa lành” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "heating-n",
       "word": "heating",
       "phonetic": {
@@ -281,6 +792,268 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "heed-v",
+      "word": "heed",
+      "phonetic": {
+        "us": "/hiːd/",
+        "uk": "/hiːd/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "chú ý, nghe theo (cảnh báo)",
+          "definition_en": "chú ý, nghe theo (cảnh báo)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Drivers should heed all detour signs.",
+          "vi": "Tài xế nên chú ý mọi biển báo đường vòng."
+        }
+      ],
+      "topics": [
+        "TRANSPORT",
+        "CONSTRUCTION"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'heed + warning / advice'.",
+      "verb_forms": {
+        "v1": "heed",
+        "v2": "heeded",
+        "v3": "heeded",
+        "ving": "heeding",
+        "vs": "heeds"
+      }
+    },
+    {
+      "id": "heighten-v",
+      "word": "heighten",
+      "phonetic": {
+        "us": "/ˈhaɪ.tən/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tăng cường; làm gia tăng",
+          "definition_en": "to make or become more intense",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "heighten",
+        "vs_es": "heightens",
+        "v2": "heightened",
+        "v3": "heightened",
+        "ving": "heightening"
+      },
+      "examples": [
+        {
+          "en": "Airports heighten baggage screening ahead of holiday travel.",
+          "vi": "Các sân bay tăng cường kiểm tra hành lý trước mùa cao điểm du lịch.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “tăng cường; làm gia tăng” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "heir-n",
+      "word": "heir",
+      "phonetic": {
+        "us": "/er/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người kế thừa; người thừa kế",
+          "definition_en": "a person legally entitled to the property or rank of another",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The founder named a long-time executive as his strategic heir.",
+          "vi": "Nhà sáng lập đã chỉ định một giám đốc lâu năm làm người kế nhiệm chiến lược.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “người kế thừa; người thừa kế” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "hesitate-v",
+      "word": "hesitate",
+      "phonetic": {
+        "us": "/ˈhez.ɪ.teɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "do dự; ngần ngại",
+          "definition_en": "to pause before saying or doing something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "hesitate",
+        "vs_es": "hesitates",
+        "v2": "hesitated",
+        "v3": "hesitated",
+        "ving": "hesitating"
+      },
+      "examples": [
+        {
+          "en": "Do not hesitate to email us if you need an updated quote.",
+          "vi": "Đừng ngần ngại gửi email cho chúng tôi nếu bạn cần báo giá cập nhật.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “do dự; ngần ngại” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "highlight-v",
+      "word": "highlight",
+      "phonetic": {
+        "us": "/ˈhaɪ.laɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm nổi bật; nhấn mạnh",
+          "definition_en": "to pick out and emphasize",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "highlight",
+        "vs_es": "highlights",
+        "v2": "highlighted",
+        "v3": "highlighted",
+        "ving": "highlighting"
+      },
+      "examples": [
+        {
+          "en": "The annual report highlights our twenty-percent drop in packaging waste.",
+          "vi": "Báo cáo thường niên làm nổi bật mức giảm hai mươi phần trăm rác thải bao bì.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “làm nổi bật; nhấn mạnh” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "hinder-v",
+      "word": "hinder",
+      "phonetic": {
+        "us": "/ˈhɪn.dər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cản trở; gây khó khăn",
+          "definition_en": "to create difficulties for someone or something, resulting in delay",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "hinder",
+        "vs_es": "hinders",
+        "v2": "hindered",
+        "v3": "hindered",
+        "ving": "hindering"
+      },
+      "examples": [
+        {
+          "en": "Port congestion can hinder timely delivery of seasonal stock.",
+          "vi": "Ùn tắc cảng có thể cản trở việc giao hàng theo mùa đúng hạn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cản trở; gây khó khăn” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "hint-n",
+      "word": "hint",
+      "phonetic": {
+        "us": "/hɪnt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "gợi ý; dấu hiệu nhẹ",
+          "definition_en": "a slight or indirect indication or suggestion",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "EDUCATION",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Each grammar question includes a quick tip as a helpful hint.",
+          "vi": "Mỗi câu hỏi ngữ pháp đều có mẹo ngắn làm gợi ý hữu ích.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “gợi ý; dấu hiệu nhẹ” gắn với ngữ cảnh công việc."
     },
     {
       "id": "hire-v",
@@ -335,6 +1108,117 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "hiring-n",
+      "word": "hiring",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˈhaɪ.rɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "việc tuyển dụng",
+          "definition_en": "the process or activity of recruiting and employing new workers for an organization",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [
+        {
+          "word": "hire",
+          "pos": "v",
+          "meaning_vi": "thuê; tuyển dụng"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Seasonal hiring begins in September across all downtown retail stores.",
+          "vi": "Hoạt động tuyển dụng theo mùa bắt đầu vào tháng Chín tại tất cả cửa hàng trung tâm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "seasonal hiring",
+        "hiring freeze",
+        "hiring manager"
+      ]
+    },
+    {
+      "id": "honest-adj",
+      "word": "honest",
+      "phonetic": {
+        "us": "/ˈɑː.nɪst/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "trung thực; thẳng thắn",
+          "definition_en": "free of deceit and untruthfulness; sincere",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Honest product reviews build long-term buyer trust.",
+          "vi": "Đánh giá sản phẩm trung thực giúp xây dựng niềm tin lâu dài nơi người mua.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “trung thực; thẳng thắn” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "horizon-n",
+      "word": "horizon",
+      "phonetic": {
+        "us": "/həˈraɪ.zən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chân trời; tầm nhìn (kế hoạch)",
+          "definition_en": "the limit of a person's mental perception, experience, or interest",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Our five-year planning horizon covers automation and clean energy.",
+          "vi": "Tầm nhìn kế hoạch năm năm của chúng tôi bao gồm tự động hóa và năng lượng sạch.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chân trời; tầm nhìn (kế hoạch)” gắn với ngữ cảnh công việc."
     },
     {
       "id": "hospitality-n",
@@ -513,225 +1397,6 @@
       "level_basis": "editorial-estimate"
     },
     {
-      "id": "housekeeping-n",
-      "word": "housekeeping",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate",
-      "phonetic": {
-        "us": "/ˈhaʊsˌkiː.pɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "bộ phận buồng phòng; công việc dọn phòng",
-          "definition_en": "the department responsible for cleaning guest rooms",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HOTEL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Housekeeping will deliver extra towels shortly.",
-          "vi": "Bộ phận buồng phòng sẽ giao thêm khăn ngay.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": []
-    },
-    {
-      "id": "humid-adj",
-      "word": "humid",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate",
-      "phonetic": {
-        "us": "/ˈhjuː.mɪd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "ẩm; ẩm ướt",
-          "definition_en": "containing a high amount of water in the air",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "WEATHER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The warehouse becomes humid during the rainy season.",
-          "vi": "Nhà kho trở nên ẩm vào mùa mưa.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": []
-    },
-    {
-      "id": "hiring-n",
-      "word": "hiring",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ˈhaɪ.rɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B1",
-          "meaning_vi": "việc tuyển dụng",
-          "definition_en": "the process or activity of recruiting and employing new workers for an organization",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "HR",
-        "CAREER"
-      ],
-      "word_family": [
-        {
-          "word": "hire",
-          "pos": "v",
-          "meaning_vi": "thuê; tuyển dụng"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Seasonal hiring begins in September across all downtown retail stores.",
-          "vi": "Hoạt động tuyển dụng theo mùa bắt đầu vào tháng Chín tại tất cả cửa hàng trung tâm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "seasonal hiring",
-        "hiring freeze",
-        "hiring manager"
-      ]
-    },
-    {
-      "id": "handrail-n",
-      "word": "handrail",
-      "phonetic": {
-        "us": "/ˈhænd.reɪl/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "tay vịn; lan can vịn",
-          "definition_en": "a rail fixed beside stairs or a ramp to provide support for people moving along it",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "CONSTRUCTION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "A handrail will be installed along the steps leading to the reception area.",
-          "vi": "Tay vịn sẽ được lắp dọc theo các bậc thang dẫn đến khu vực lễ tân.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "install a handrail",
-        "handrail inspection",
-        "stair handrail"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "headhunter-n",
-      "word": "headhunter",
-      "phonetic": {
-        "us": "/ˈhedˌhʌn.t̬ɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chuyên gia tuyển dụng nhân sự cấp cao",
-          "definition_en": "an executive search specialist or recruitment agency hired to find and attract qualified senior candidates for specialized positions",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "CAREER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The board retained a reputable headhunter to identify qualified candidates for the vacant chief executive officer role.",
-          "vi": "Hội đồng quản trị đã thuê một chuyên gia săn đầu người uy tín để tìm kiếm các ứng viên đạt chuẩn cho vị trí tổng giám đốc còn trống.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "executive headhunter",
-        "hire a headhunter",
-        "retain a headhunter"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "hazardous-adj",
-      "word": "hazardous",
-      "phonetic": {
-        "us": "/ˈhæz.ɚ.dəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nguy hiểm; độc hại",
-          "definition_en": "dangerous to human health, safety, or the surrounding environment",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "ENVIRONMENT",
-        "SHIPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Workers transporting hazardous chemicals must wear protective gloves and follow containment checklists.",
-          "vi": "Nhân công vận chuyển hóa chất nguy hiểm phải đeo găng tay bảo hộ và tuân theo bảng kiểm soát an toàn.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "hazardous materials",
-        "hazardous waste disposal",
-        "hazardous conditions"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "hourly-adj",
       "word": "hourly",
       "phonetic": {
@@ -768,6 +1433,161 @@
       ],
       "cefr_level": "B2",
       "level_basis": "Cambridge Dictionary level B2; adjective sense selected"
+    },
+    {
+      "id": "housekeeping-n",
+      "word": "housekeeping",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate",
+      "phonetic": {
+        "us": "/ˈhaʊsˌkiː.pɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bộ phận buồng phòng; công việc dọn phòng",
+          "definition_en": "the department responsible for cleaning guest rooms",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HOTEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Housekeeping will deliver extra towels shortly.",
+          "vi": "Bộ phận buồng phòng sẽ giao thêm khăn ngay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": []
+    },
+    {
+      "id": "huge-adj",
+      "word": "huge",
+      "phonetic": {
+        "us": "/hjuːdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "to lớn; khổng lồ",
+          "definition_en": "extremely large; enormous",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The flash sale generated huge traffic on our mobile app.",
+          "vi": "Đợt giảm giá chớp nhoáng đã tạo ra lượng truy cập khổng lồ trên ứng dụng di động.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “to lớn; khổng lồ” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "humid-adj",
+      "word": "humid",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate",
+      "phonetic": {
+        "us": "/ˈhjuː.mɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ẩm; ẩm ướt",
+          "definition_en": "containing a high amount of water in the air",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "WEATHER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The warehouse becomes humid during the rainy season.",
+          "vi": "Nhà kho trở nên ẩm vào mùa mưa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": []
+    },
+    {
+      "id": "haphazard-a",
+      "word": "haphazard",
+      "phonetic": {
+        "us": "/hæpˈhæzərd/",
+        "uk": "/hæpˈhæzərd/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "bừa bãi, thiếu tổ chức",
+          "definition_en": "Lacking any obvious principle of organization."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Haphazard filing slows down audits.",
+          "vi": "Lưu trữ bừa bãi làm chậm kiểm toán."
+        }
+      ],
+      "topics": [
+        "OFFICE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Haphazard manner/system.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "hasten-v",
+      "word": "hasten",
+      "phonetic": {
+        "us": "/ˈheɪsən/",
+        "uk": "/ˈheɪsən/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "đẩy nhanh, xúc tiến",
+          "definition_en": "Be quick to do something; speed up."
+        }
+      ],
+      "examples": [
+        {
+          "en": "E-signatures hasten contract closure.",
+          "vi": "Chữ ký điện tử đẩy nhanh việc chốt hợp đồng."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Hasten + process/decision.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 42
 }

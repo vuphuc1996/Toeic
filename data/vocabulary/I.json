@@ -3,6 +3,40 @@
   "letter": "I",
   "words": [
     {
+      "id": "identical-adj",
+      "word": "identical",
+      "phonetic": {
+        "us": "/aɪˈden.tɪ.kəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "giống hệt nhau",
+          "definition_en": "similar in every detail; exactly alike",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Both shipments contained identical model numbers and accessories.",
+          "vi": "Cả hai lô hàng đều chứa mã sản phẩm và phụ kiện giống hệt nhau.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “giống hệt nhau” gắn với ví dụ công sở."
+    },
+    {
       "id": "identify-v",
       "word": "identify",
       "cefr_level": "A2",
@@ -50,6 +84,379 @@
       ]
     },
     {
+      "id": "idle-adj",
+      "word": "idle",
+      "phonetic": {
+        "us": "/ˈaɪ.dəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nhàn rỗi; không hoạt động",
+          "definition_en": "not active or in use",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Idle machinery during power cuts reduces daily factory output.",
+          "vi": "Máy móc ngừng hoạt động khi mất điện làm giảm sản lượng hằng ngày.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhàn rỗi; không hoạt động” gắn với ví dụ công sở."
+    },
+    {
+      "id": "ignore-v",
+      "word": "ignore",
+      "phonetic": {
+        "us": "/ɪɡˈnɔːr/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phớt lờ; bỏ qua",
+          "definition_en": "to refuse to take notice of or acknowledge",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "ignore",
+        "vs_es": "ignores",
+        "v2": "ignored",
+        "v3": "ignored",
+        "ving": "ignoring"
+      },
+      "examples": [
+        {
+          "en": "Never ignore warning lights on the warehouse forklift.",
+          "vi": "Không bao giờ được phớt lờ đèn cảnh báo trên xe nâng trong kho.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “phớt lờ; bỏ qua” gắn với ví dụ công sở."
+    },
+    {
+      "id": "illegal-adj",
+      "word": "illegal",
+      "phonetic": {
+        "us": "/ɪˈliː.ɡəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "bất hợp pháp",
+          "definition_en": "contrary to or forbidden by law",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Sharing copyrighted training videos externally is illegal.",
+          "vi": "Chia sẻ video đào tạo có bản quyền ra bên ngoài là hành vi bất hợp pháp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “bất hợp pháp” gắn với ví dụ công sở."
+    },
+    {
+      "id": "illuminate-v",
+      "word": "illuminate",
+      "phonetic": {
+        "us": "/ɪˈluː.mɪ.neɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chiếu sáng; làm sáng tỏ",
+          "definition_en": "to light up; to help clarify or explain",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "illuminate",
+        "vs_es": "illuminates",
+        "v2": "illuminated",
+        "v3": "illuminated",
+        "ving": "illuminating"
+      },
+      "examples": [
+        {
+          "en": "Bright LED fixtures illuminate the entire assembly floor.",
+          "vi": "Đèn LED sáng rực chiếu sáng toàn bộ khu vực lắp ráp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “chiếu sáng; làm sáng tỏ” gắn với ví dụ công sở."
+    },
+    {
+      "id": "illustrate-v",
+      "word": "illustrate",
+      "phonetic": {
+        "us": "/ˈɪl.ə.streɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "minh họa; giải thích rõ",
+          "definition_en": "to explain or make something clear by using examples or charts",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "EDUCATION"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "illustrate",
+        "vs_es": "illustrates",
+        "v2": "illustrated",
+        "v3": "illustrated",
+        "ving": "illustrating"
+      },
+      "examples": [
+        {
+          "en": "Three case studies illustrate how the new policy cuts waste.",
+          "vi": "Ba tình huống thực tế minh họa cách chính sách mới cắt giảm lãng phí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “minh họa; giải thích rõ” gắn với ví dụ công sở."
+    },
+    {
+      "id": "imagine-v",
+      "word": "imagine",
+      "phonetic": {
+        "us": "/ɪˈmædʒ.ɪn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "hình dung; tưởng tượng",
+          "definition_en": "to form a mental image or concept of",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "imagine",
+        "vs_es": "imagines",
+        "v2": "imagined",
+        "v3": "imagined",
+        "ving": "imagining"
+      },
+      "examples": [
+        {
+          "en": "Imagine reducing invoice processing time by half with automation.",
+          "vi": "Hãy hình dung việc giảm một nửa thời gian xử lý hóa đơn nhờ tự động hóa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “hình dung; tưởng tượng” gắn với ví dụ công sở."
+    },
+    {
+      "id": "imitate-v",
+      "word": "imitate",
+      "phonetic": {
+        "us": "/ˈɪm.ɪ.teɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bắt chước; mô phỏng",
+          "definition_en": "to take or follow as a model",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "imitate",
+        "vs_es": "imitates",
+        "v2": "imitated",
+        "v3": "imitated",
+        "ving": "imitating"
+      },
+      "examples": [
+        {
+          "en": "Competitors tried to imitate our subscription pricing model.",
+          "vi": "Đối thủ đã cố gắng bắt chước mô hình định giá thuê bao của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “bắt chước; mô phỏng” gắn với ví dụ công sở."
+    },
+    {
+      "id": "immediate-adj",
+      "word": "immediate",
+      "phonetic": {
+        "us": "/ɪˈmiː.di.ət/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ngay lập tức; trực tiếp",
+          "definition_en": "occurring or done at once; instant",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please report safety hazards to your immediate supervisor.",
+          "vi": "Vui lòng báo cáo nguy cơ mất an toàn cho quản lý trực tiếp của bạn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “ngay lập tức; trực tiếp” gắn với ví dụ công sở."
+    },
+    {
+      "id": "immediately-adv",
+      "word": "immediately",
+      "phonetic": {
+        "us": "/ɪˈmiː.di.ət.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "ngay lập tức",
+          "definition_en": "right away without any delay or waiting",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "CUSTOMER",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Visitors should notify reception immediately if a security badge is lost or damaged.",
+          "vi": "Khách đến thăm cần thông báo ngay lập tức cho quầy lễ tân nếu thẻ an ninh bị mất hoặc hư hỏng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "respond immediately",
+        "effective immediately",
+        "notify immediately"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "immense-adj",
+      "word": "immense",
+      "phonetic": {
+        "us": "/ɪˈmens/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "to lớn; khổng lồ",
+          "definition_en": "extremely large or great, especially in scale or degree",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Cloud migration brought immense savings in server maintenance.",
+          "vi": "Chuyển đổi lên đám mây mang lại khoản tiết kiệm khổng lồ về bảo trì máy chủ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “to lớn; khổng lồ” gắn với ví dụ công sở."
+    },
+    {
       "id": "immigration-n",
       "word": "immigration",
       "phonetic": {
@@ -83,6 +490,291 @@
         "immigration control",
         "immigration officer",
         "immigration procedures"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "imminent-adj",
+      "word": "imminent",
+      "phonetic": {
+        "us": "/ˈɪm.ɪ.nənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "sắp xảy ra; cận kề",
+          "definition_en": "about to happen",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "An official announcement on the merger is imminent.",
+          "vi": "Thông báo chính thức về thương vụ sáp nhập sắp được đưa ra.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “sắp xảy ra; cận kề” gắn với ví dụ công sở."
+    },
+    {
+      "id": "immune-adj",
+      "word": "immune",
+      "phonetic": {
+        "us": "/ɪˈmjuːn/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "miễn nhiễm; không bị ảnh hưởng",
+          "definition_en": "protected or exempt, especially from an obligation or effect",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "No retail sector is completely immune to inflation.",
+          "vi": "Không ngành bán lẻ nào hoàn toàn miễn nhiễm với lạm phát.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “miễn nhiễm; không bị ảnh hưởng” gắn với ví dụ công sở."
+    },
+    {
+      "id": "impact-n",
+      "word": "impact",
+      "phonetic": {
+        "us": "/ˈɪm.pækt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tác động; ảnh hưởng",
+          "definition_en": "a marked effect or influence",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The new packaging cut environmental impact by thirty percent.",
+          "vi": "Bao bì mới giúp giảm ba mươi phần trăm tác động môi trường.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tác động; ảnh hưởng” gắn với ví dụ công sở."
+    },
+    {
+      "id": "impair-v",
+      "word": "impair",
+      "phonetic": {
+        "us": "/ɪmˈper/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm suy yếu; làm hư hại",
+          "definition_en": "to weaken or damage something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "impair",
+        "vs_es": "impairs",
+        "v2": "impaired",
+        "v3": "impaired",
+        "ving": "impairing"
+      },
+      "examples": [
+        {
+          "en": "Moisture can impair the accuracy of electronic scales.",
+          "vi": "Độ ẩm có thể làm giảm độ chính xác của cân điện tử.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “làm suy yếu; làm hư hại” gắn với ví dụ công sở."
+    },
+    {
+      "id": "impairment-n",
+      "word": "impairment",
+      "phonetic": {
+        "us": "/ɪmˈper.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự suy giảm giá trị tài sản; tổn thất do giá trị ghi sổ cao hơn giá trị có thể thu hồi",
+          "definition_en": "an accounting situation in which an asset is recorded at more than the amount it could be sold for",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company recognized an impairment loss on equipment that had become obsolete.",
+          "vi": "Công ty ghi nhận khoản lỗ suy giảm giá trị đối với thiết bị đã lỗi thời.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "asset impairment",
+        "impairment loss",
+        "impairment test"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "impartial-adj",
+      "word": "impartial",
+      "phonetic": {
+        "us": "/ɪmˈpɑːr.ʃəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "công tâm; không thiên vị",
+          "definition_en": "treating all rivals or disputants equally; fair and just",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "An impartial committee reviewed every grievance fairly.",
+          "vi": "Một ủy ban công tâm đã xem xét mọi khiếu nại một cách công bằng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “công tâm; không thiên vị” gắn với ví dụ công sở."
+    },
+    {
+      "id": "impede-v",
+      "word": "impede",
+      "phonetic": {
+        "us": "/ɪmˈpiːd/",
+        "uk": "/ɪmˈpiːd/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "cản trở, làm chậm",
+          "definition_en": "cản trở, làm chậm"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Do not place boxes where they impede exits.",
+          "vi": "Không đặt thùng hàng ở nơi cản trở lối thoát hiểm."
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Danh từ là 'impediment' (vật cản).",
+      "verb_forms": {
+        "v1": "impede",
+        "v2": "impeded",
+        "v3": "impeded",
+        "ving": "impeding",
+        "vs": "impedes"
+      }
+    },
+    {
+      "id": "imperative-adj",
+      "word": "imperative",
+      "phonetic": {
+        "us": "/ɪmˈper.ə.t̬ɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "cấp bách; mang tính bắt buộc",
+          "definition_en": "extremely important, urgent, and necessary to address without delay",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "It is imperative that all flight safety protocols are verified prior to takeoff.",
+          "vi": "Điều cấp bách và bắt buộc là tất cả các quy trình an toàn bay phải được kiểm tra xác minh trước khi cất cánh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "it is imperative that",
+        "imperative to comply",
+        "an imperative need"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
@@ -182,6 +874,118 @@
       ]
     },
     {
+      "id": "import-license-n",
+      "word": "import license",
+      "phonetic": {
+        "us": "/ˈɪm.pɔːrt ˈlaɪ.səns/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giấy phép nhập khẩu",
+          "definition_en": "an official government document authorizing a person or business to bring specified regulated goods into a country",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The distributor applied for an import license before ordering the regulated devices.",
+          "vi": "Nhà phân phối đã xin giấy phép nhập khẩu trước khi đặt mua các thiết bị thuộc diện quản lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "apply for an import license",
+        "import license requirement",
+        "valid import license"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "import-quota-n",
+      "word": "import quota",
+      "phonetic": {
+        "us": "/ˈɪm.pɔːrt ˈkwoʊ.tə/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hạn ngạch nhập khẩu",
+          "definition_en": "a government limit on the quantity or value of a product that may be imported during a specified period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The new import quota limits the amount of steel that can enter the country.",
+          "vi": "Hạn ngạch nhập khẩu mới giới hạn lượng thép được phép đưa vào quốc gia.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "import quota limit",
+        "impose an import quota",
+        "import quota allocation"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "importer-n",
+      "word": "importer",
+      "phonetic": {
+        "us": "/ɪmˈpɔːr.t̬ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "doanh nghiệp hoặc cá nhân nhập khẩu hàng hóa từ nước ngoài",
+          "definition_en": "a company or person that brings goods into a country from abroad for sale",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Every licensed importer must file customs declarations before containers leave the port.",
+          "vi": "Mỗi nhà nhập khẩu có giấy phép phải nộp tờ khai hải quan trước khi container rời cảng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "licensed importer",
+        "major importer",
+        "importer of record"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "impose-v",
       "word": "impose",
       "phonetic": {
@@ -224,6 +1028,33 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "impromptu-adj",
+      "word": "impromptu",
+      "phonetic": {
+        "us": "/ɪmˈprɑːmp.tuː/",
+        "uk": "/ɪmˈprɑːmp.tuː/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "ngẫu hứng, không báo trước",
+          "definition_en": "ngẫu hứng, không báo trước"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The CEO held an impromptu Q&A in the lobby.",
+          "vi": "Tổng giám đốc tổ chức hỏi đáp ngẫu hứng tại sảnh."
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "EVENT"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Trái nghĩa với 'scheduled / rehearsed'."
     },
     {
       "id": "improve-v",
@@ -280,7 +1111,15 @@
       },
       "senses": [
         {
-          "pos": "adj/adv",
+          "pos": "adj",
+          "meaning_vi": "nội bộ; tại công ty",
+          "definition_en": "done within an organization rather than by an outside provider",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "adv",
           "meaning_vi": "nội bộ; tại công ty",
           "definition_en": "done within an organization rather than by an outside provider",
           "synonyms": [],
@@ -306,6 +1145,33 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "inadvertent-adj",
+      "word": "inadvertent",
+      "phonetic": {
+        "us": "/ˌɪn.ədˈvɜːr.tənt/",
+        "uk": "/ˌɪn.ədˈvɜːr.tənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "vô ý, không chủ đích",
+          "definition_en": "vô ý, không chủ đích"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We apologize for the inadvertent billing error.",
+          "vi": "Chúng tôi xin lỗi vì sai sót hóa đơn ngoài ý muốn."
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Trạng từ 'inadvertently' = vô tình."
     },
     {
       "id": "incentive-n",
@@ -379,6 +1245,33 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "inception-n",
+      "word": "inception",
+      "phonetic": {
+        "us": "/ɪnˈsep.ʃən/",
+        "uk": "/ɪnˈsep.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự khởi đầu, lúc thành lập",
+          "definition_en": "sự khởi đầu, lúc thành lập"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Since its inception, the firm has doubled in size.",
+          "vi": "Từ khi thành lập, công ty đã tăng gấp đôi quy mô."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "TIME"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Cụm cố định: 'since its inception'."
     },
     {
       "id": "include-v",
@@ -467,6 +1360,44 @@
         "annual income",
         "income tax"
       ]
+    },
+    {
+      "id": "income-tax-n",
+      "word": "income tax",
+      "phonetic": {
+        "us": "/ˈɪn.kʌm ˌtæks/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thuế thu nhập; khoản thuế đánh trên thu nhập của cá nhân hoặc tổ chức",
+          "definition_en": "a tax that a person or business has to pay on income",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The employer withheld income tax from each employee's monthly salary.",
+          "vi": "Người sử dụng lao động khấu trừ thuế thu nhập từ tiền lương hằng tháng của mỗi nhân viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "income tax return",
+        "income tax rate",
+        "pay income tax"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     },
     {
       "id": "inconvenience-n",
@@ -592,7 +1523,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "sự gia tăng; tăng lên",
+          "definition_en": "a rise in number, amount, or level",
+          "synonyms": [
+            "rise",
+            "growth"
+          ],
+          "antonyms": [
+            "decrease"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "sự gia tăng; tăng lên",
           "definition_en": "a rise in number, amount, or level",
@@ -628,6 +1572,33 @@
         "increase revenue",
         "price increase"
       ]
+    },
+    {
+      "id": "incumbent-adj",
+      "word": "incumbent",
+      "phonetic": {
+        "us": "/ɪnˈkʌm.bənt/",
+        "uk": "/ɪnˈkʌm.bənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "đương nhiệm; có trách nhiệm",
+          "definition_en": "đương nhiệm; có trách nhiệm"
+        }
+      ],
+      "examples": [
+        {
+          "en": "It is incumbent upon managers to verify safety.",
+          "vi": "Quản lý có trách nhiệm phải kiểm tra an toàn."
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'incumbent upon someone to V' = ai đó có bổn phận phải làm."
     },
     {
       "id": "incur-v",
@@ -674,7 +1645,7 @@
       "id": "incurrence-n",
       "word": "incurrence",
       "phonetic": {
-        "us": ""
+        "us": "/ɪnˈkɜːr.əns/"
       },
       "senses": [
         {
@@ -827,6 +1798,33 @@
         "indicate a trend",
         "indicate interest"
       ]
+    },
+    {
+      "id": "indicative-adj",
+      "word": "indicative",
+      "phonetic": {
+        "us": "/ɪnˈdɪk.ə.tɪv/",
+        "uk": "/ɪnˈdɪk.ə.tɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "cho thấy, biểu thị",
+          "definition_en": "cho thấy, biểu thị"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Rising orders are indicative of market growth.",
+          "vi": "Đơn hàng tăng cho thấy sự tăng trưởng thị trường."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Luôn đi với giới từ OF: 'be indicative of'."
     },
     {
       "id": "indispensable-adj",
@@ -1134,6 +2132,44 @@
       ]
     },
     {
+      "id": "infringement-n",
+      "word": "infringement",
+      "phonetic": {
+        "us": "/ɪnˈfrɪndʒ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành vi xâm phạm bản quyền, thương hiệu hoặc quyền lợi hợp pháp",
+          "definition_en": "an illegal act that violates a copyright, patent, trademark, or legal rule",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "TECHNOLOGY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Our brand team monitors online marketplaces to prevent trademark infringement.",
+          "vi": "Đội ngũ thương hiệu theo dõi các sàn trực tuyến để ngăn chặn hành vi xâm phạm nhãn hiệu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "copyright infringement",
+        "patent infringement",
+        "trademark infringement"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "ingredient-n",
       "word": "ingredient",
       "cefr_level": "B1",
@@ -1239,6 +2275,44 @@
       "collocations": []
     },
     {
+      "id": "innovative-adj",
+      "word": "innovative",
+      "phonetic": {
+        "us": "/ˈɪn.ə.veɪ.tɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đổi mới; có tính sáng tạo tiên tiến",
+          "definition_en": "introducing or using new methods, original ideas, or advanced designs",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The engineering team received an industry award for developing an innovative packaging material for solar panels.",
+          "vi": "Đội ngũ kỹ sư đã nhận được giải thưởng trong ngành nhờ phát triển một loại vật liệu đóng gói tiên tiến dành cho các tấm pin mặt trời.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "innovative solutions",
+        "an innovative approach",
+        "innovative technology"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "inquire-v",
       "word": "inquire",
       "phonetic": {
@@ -1283,7 +2357,7 @@
       "id": "inquiry-n",
       "word": "inquiry",
       "phonetic": {
-        "us": ""
+        "us": "/ɪnˈkwaɪ.ri/"
       },
       "senses": [
         {
@@ -1488,6 +2562,43 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "inspection-report-n",
+      "word": "inspection report",
+      "phonetic": {
+        "us": "/ɪnˈspek.ʃən rɪˈpɔːrt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "báo cáo kiểm tra; biên bản kiểm định",
+          "definition_en": "a written record of findings from a formal examination of a building, system, or process",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The inspection report lists the repairs required before the facility reopens.",
+          "vi": "Báo cáo kiểm tra liệt kê những hạng mục sửa chữa cần hoàn tất trước khi cơ sở mở cửa trở lại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "issue an inspection report",
+        "inspection report findings",
+        "review an inspection report"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "inspector-n",
       "word": "inspector",
       "phonetic": {
@@ -1581,6 +2692,43 @@
       ]
     },
     {
+      "id": "installation-n",
+      "word": "installation",
+      "phonetic": {
+        "us": "/ˌɪn.stəˈleɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc lắp đặt; thiết bị được lắp đặt",
+          "definition_en": "the process of putting equipment, systems, or components in place and making them ready for use",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The installation of new security cameras will begin after business hours.",
+          "vi": "Việc lắp đặt camera an ninh mới sẽ bắt đầu sau giờ làm việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "complete an installation",
+        "installation work",
+        "equipment installation"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "installment-n",
       "word": "installment",
       "phonetic": {
@@ -1614,6 +2762,40 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "instate-v",
+      "word": "instate",
+      "phonetic": {
+        "us": "/ɪnˈsteɪt/",
+        "uk": "/ɪnˈsteɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "ban hành, thiết lập",
+          "definition_en": "ban hành, thiết lập"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The office instated a new visitor check-in rule.",
+          "vi": "Văn phòng ban hành quy định đăng ký khách mới."
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Tương tự 'institute / establish'.",
+      "verb_forms": {
+        "v1": "instate",
+        "v2": "instated",
+        "v3": "instated",
+        "ving": "instating",
+        "vs": "instates"
+      }
     },
     {
       "id": "instruction-n",
@@ -1687,6 +2869,43 @@
       "collocations": []
     },
     {
+      "id": "insulation-n",
+      "word": "insulation",
+      "phonetic": {
+        "us": "/ˌɪn.səˈleɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vật liệu/cách nhiệt; sự cách âm",
+          "definition_en": "material installed in a building or piece of equipment to reduce heat transfer or sound transmission",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Additional insulation will reduce heat loss from the storage building.",
+          "vi": "Lớp cách nhiệt bổ sung sẽ giảm thất thoát nhiệt từ tòa nhà kho.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "install insulation",
+        "thermal insulation",
+        "insulation material"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "insurance-n",
       "word": "insurance",
       "cefr_level": "B1",
@@ -1724,6 +2943,163 @@
         "health insurance",
         "insurance policy"
       ]
+    },
+    {
+      "id": "insurance-policy-n",
+      "word": "insurance policy",
+      "phonetic": {
+        "us": "/ɪnˈʃɔːr.əns ˌpɑː.lə.si/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hợp đồng hoặc đơn bảo hiểm quy định phạm vi bảo vệ và các điều khoản bảo hiểm",
+          "definition_en": "a document that gives details of an agreement between an insurance company and a person or organization",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The insurance policy lists the situations covered by the plan.",
+          "vi": "Hợp đồng bảo hiểm liệt kê những trường hợp được chương trình bảo hiểm bảo vệ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "take out an insurance policy",
+        "renew an insurance policy",
+        "insurance policy coverage"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "insured-adj",
+      "word": "insured",
+      "phonetic": {
+        "us": "/ɪnˈʃʊrd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "được bảo hiểm; được bảo vệ theo hợp đồng bảo hiểm",
+          "definition_en": "having insurance that provides financial protection against loss or damage",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The insured vehicle must be inspected before the claim is settled.",
+          "vi": "Phương tiện được bảo hiểm phải được kiểm tra trước khi yêu cầu bồi thường được giải quyết.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "insured person",
+        "insured property",
+        "insured vehicle"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "insurer-n",
+      "word": "insurer",
+      "phonetic": {
+        "us": "/ɪnˈʃʊr.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "công ty bảo hiểm; bên bảo hiểm",
+          "definition_en": "a person or company that provides insurance for someone or something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "HEALTHCARE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The insurer requested additional documents before processing the claim.",
+          "vi": "Công ty bảo hiểm yêu cầu bổ sung giấy tờ trước khi xử lý hồ sơ yêu cầu bồi thường.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "health insurer",
+        "commercial insurer",
+        "insurer settlement"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "integrate-v",
+      "word": "integrate",
+      "phonetic": {
+        "us": "/ˈɪn.t̬ə.ɡreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tích hợp; kết hợp đồng bộ",
+          "definition_en": "to combine two or more things so that they become more effective or work together smoothly",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "integrate",
+        "vs_es": "integrates",
+        "v2": "integrated",
+        "v3": "integrated",
+        "ving": "integrating"
+      },
+      "examples": [
+        {
+          "en": "The newly acquired accounting platform integrates smoothly with our existing enterprise software.",
+          "vi": "Nền tảng kế toán mới mua tích hợp mượt mà với phần mềm doanh nghiệp hiện có của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "integrate smoothly",
+        "integrate systems",
+        "integrate data into the platform"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "integration-n",
@@ -1795,6 +3171,43 @@
       "collocations": []
     },
     {
+      "id": "interest-bearing-adj",
+      "word": "interest-bearing",
+      "phonetic": {
+        "us": "/ˈɪn.trɪstˌber.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "có sinh lãi; được trả lãi",
+          "definition_en": "earning or paying interest",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The bank offers an interest-bearing account for customers' long-term savings.",
+          "vi": "Ngân hàng cung cấp tài khoản có sinh lãi dành cho khoản tiết kiệm dài hạn của khách hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "interest-bearing account",
+        "interest-bearing deposit",
+        "interest-bearing savings"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
       "id": "interim-adj",
       "word": "interim",
       "phonetic": {
@@ -1802,7 +3215,15 @@
       },
       "senses": [
         {
-          "pos": "adj/n",
+          "pos": "adj",
+          "meaning_vi": "tạm thời; trong thời gian chuyển tiếp",
+          "definition_en": "temporary and intended to last until something permanent is arranged",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "n",
           "meaning_vi": "tạm thời; trong thời gian chuyển tiếp",
           "definition_en": "temporary and intended to last until something permanent is arranged",
           "synonyms": [],
@@ -1914,7 +3335,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "phỏng vấn; cuộc phỏng vấn",
+          "definition_en": "a formal meeting in which questions are asked",
+          "synonyms": [
+            "meeting",
+            "questioning"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "phỏng vấn; cuộc phỏng vấn",
           "definition_en": "a formal meeting in which questions are asked",
@@ -2039,7 +3471,7 @@
       "id": "inventory-control-n",
       "word": "inventory control",
       "phonetic": {
-        "us": ""
+        "us": "/ˈɪn.vən.tɔːr.i kənˈtroʊl/"
       },
       "senses": [
         {
@@ -2221,7 +3653,7 @@
       "id": "invoiceable-adj",
       "word": "invoiceable",
       "phonetic": {
-        "us": ""
+        "us": "/ˈɪn.vɔɪ.sə.bəl/"
       },
       "senses": [
         {
@@ -2394,259 +3826,6 @@
       ]
     },
     {
-      "id": "itinerary-n",
-      "word": "itinerary",
-      "phonetic": {
-        "us": "/aɪˈtɪn.ə.rer.i/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "lịch trình chuyến đi",
-          "definition_en": "a plan of a journey, including the route and places visited",
-          "synonyms": [
-            "schedule",
-            "travel plan"
-          ],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "TRAVEL",
-        "TIME"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The travel agent emailed the updated itinerary.",
-          "vi": "Đại lý du lịch đã gửi lịch trình cập nhật qua email.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "travel itinerary",
-        "detailed itinerary"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate"
-    },
-    {
-      "id": "insulation-n",
-      "word": "insulation",
-      "phonetic": {
-        "us": "/ˌɪn.səˈleɪ.ʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "vật liệu/cách nhiệt; sự cách âm",
-          "definition_en": "material installed in a building or piece of equipment to reduce heat transfer or sound transmission",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "ENVIRONMENT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Additional insulation will reduce heat loss from the storage building.",
-          "vi": "Lớp cách nhiệt bổ sung sẽ giảm thất thoát nhiệt từ tòa nhà kho.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "install insulation",
-        "thermal insulation",
-        "insulation material"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "installation-n",
-      "word": "installation",
-      "phonetic": {
-        "us": "/ˌɪn.stəˈleɪ.ʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "việc lắp đặt; thiết bị được lắp đặt",
-          "definition_en": "the process of putting equipment, systems, or components in place and making them ready for use",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "TECHNOLOGY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The installation of new security cameras will begin after business hours.",
-          "vi": "Việc lắp đặt camera an ninh mới sẽ bắt đầu sau giờ làm việc.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "complete an installation",
-        "installation work",
-        "equipment installation"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "inspection-report-n",
-      "word": "inspection report",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "báo cáo kiểm tra; biên bản kiểm định",
-          "definition_en": "a written record of findings from a formal examination of a building, system, or process",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "QUALITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The inspection report lists the repairs required before the facility reopens.",
-          "vi": "Báo cáo kiểm tra liệt kê những hạng mục sửa chữa cần hoàn tất trước khi cơ sở mở cửa trở lại.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "issue an inspection report",
-        "inspection report findings",
-        "review an inspection report"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "itinerary-change-n",
-      "word": "itinerary change",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thay đổi lịch trình chuyến đi",
-          "definition_en": "a modification to previously booked flights, hotel nights, or business travel times",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "TRAVEL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Notify the corporate travel desk immediately regarding any last-minute itinerary change.",
-          "vi": "Hãy thông báo ngay cho bộ phận công tác của công ty về bất kỳ thay đổi lịch trình phút chót nào.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "report an itinerary change",
-        "travel itinerary change",
-        "approve an itinerary change"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "import-license-n",
-      "word": "import license",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "giấy phép nhập khẩu",
-          "definition_en": "an official government document authorizing a person or business to bring specified regulated goods into a country",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "SHIPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The distributor applied for an import license before ordering the regulated devices.",
-          "vi": "Nhà phân phối đã xin giấy phép nhập khẩu trước khi đặt mua các thiết bị thuộc diện quản lý.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "apply for an import license",
-        "import license requirement",
-        "valid import license"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "import-quota-n",
-      "word": "import quota",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hạn ngạch nhập khẩu",
-          "definition_en": "a government limit on the quantity or value of a product that may be imported during a specified period",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The new import quota limits the amount of steel that can enter the country.",
-          "vi": "Hạn ngạch nhập khẩu mới giới hạn lượng thép được phép đưa vào quốc gia.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "import quota limit",
-        "impose an import quota",
-        "import quota allocation"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "itemize-v",
       "word": "itemize",
       "phonetic": {
@@ -2691,463 +3870,696 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "immediately-adv",
-      "word": "immediately",
+      "id": "itemized-adj",
+      "word": "itemized",
       "phonetic": {
-        "us": "/ɪˈmiː.di.ət.li/"
+        "us": "/ˈaɪ.tə.maɪzd/",
+        "uk": "/ˈaɪ.tə.maɪzd/"
       },
       "senses": [
         {
-          "pos": "adv",
-          "meaning_vi": "ngay lập tức",
-          "definition_en": "right away without any delay or waiting",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "A2"
+          "pos": "adjective",
+          "meaning_vi": "được liệt kê chi tiết từng khoản",
+          "definition_en": "được liệt kê chi tiết từng khoản"
         }
       ],
-      "topics": [
-        "TIME",
-        "CUSTOMER",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "Visitors should notify reception immediately if a security badge is lost or damaged.",
-          "vi": "Khách đến thăm cần thông báo ngay lập tức cho quầy lễ tân nếu thẻ an ninh bị mất hoặc hư hỏng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "respond immediately",
-        "effective immediately",
-        "notify immediately"
-      ],
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "integrate-v",
-      "word": "integrate",
-      "phonetic": {
-        "us": "/ˈɪn.t̬ə.ɡreɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tích hợp; kết hợp đồng bộ",
-          "definition_en": "to combine two or more things so that they become more effective or work together smoothly",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY",
-        "OFFICE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "integrate",
-        "vs_es": "integrates",
-        "v2": "integrated",
-        "v3": "integrated",
-        "ving": "integrating"
-      },
-      "examples": [
-        {
-          "en": "The newly acquired accounting platform integrates smoothly with our existing enterprise software.",
-          "vi": "Nền tảng kế toán mới mua tích hợp mượt mà với phần mềm doanh nghiệp hiện có của chúng tôi.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "integrate smoothly",
-        "integrate systems",
-        "integrate data into the platform"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "imperative-adj",
-      "word": "imperative",
-      "phonetic": {
-        "us": "/ɪmˈper.ə.t̬ɪv/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "cấp bách; mang tính bắt buộc",
-          "definition_en": "extremely important, urgent, and necessary to address without delay",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "QUALITY",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "It is imperative that all flight safety protocols are verified prior to takeoff.",
-          "vi": "Điều cấp bách và bắt buộc là tất cả các quy trình an toàn bay phải được kiểm tra xác minh trước khi cất cánh.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "it is imperative that",
-        "imperative to comply",
-        "an imperative need"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "innovative-adj",
-      "word": "innovative",
-      "phonetic": {
-        "us": "/ˈɪn.ə.veɪ.tɪv/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "đổi mới; có tính sáng tạo tiên tiến",
-          "definition_en": "introducing or using new methods, original ideas, or advanced designs",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY",
-        "MARKETING",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The engineering team received an industry award for developing an innovative packaging material for solar panels.",
-          "vi": "Đội ngũ kỹ sư đã nhận được giải thưởng trong ngành nhờ phát triển một loại vật liệu đóng gói tiên tiến dành cho các tấm pin mặt trời.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "innovative solutions",
-        "an innovative approach",
-        "innovative technology"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "importer-n",
-      "word": "importer",
-      "phonetic": {
-        "us": "/ɪmˈpɔːr.t̬ɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "doanh nghiệp hoặc cá nhân nhập khẩu hàng hóa từ nước ngoài",
-          "definition_en": "a company or person that brings goods into a country from abroad for sale",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "PURCHASING",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Every licensed importer must file customs declarations before containers leave the port.",
-          "vi": "Mỗi nhà nhập khẩu có giấy phép phải nộp tờ khai hải quan trước khi container rời cảng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "licensed importer",
-        "major importer",
-        "importer of record"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "infringement-n",
-      "word": "infringement",
-      "phonetic": {
-        "us": "/ɪnˈfrɪndʒ.mənt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hành vi xâm phạm bản quyền, thương hiệu hoặc quyền lợi hợp pháp",
-          "definition_en": "an illegal act that violates a copyright, patent, trademark, or legal rule",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "TECHNOLOGY",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Our brand team monitors online marketplaces to prevent trademark infringement.",
-          "vi": "Đội ngũ thương hiệu theo dõi các sàn trực tuyến để ngăn chặn hành vi xâm phạm nhãn hiệu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "copyright infringement",
-        "patent infringement",
-        "trademark infringement"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "insurer-n",
-      "word": "insurer",
-      "phonetic": {
-        "us": "/ɪnˈʃʊr.ɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "công ty bảo hiểm; bên bảo hiểm",
-          "definition_en": "a person or company that provides insurance for someone or something",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "en": "Please attach an itemized receipt for your meal.",
+          "vi": "Vui lòng đính kèm hóa đơn kê chi tiết cho bữa ăn."
         }
       ],
       "topics": [
         "FINANCE",
-        "BUSINESS",
-        "HEALTHCARE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The insurer requested additional documents before processing the claim.",
-          "vi": "Công ty bảo hiểm yêu cầu bổ sung giấy tờ trước khi xử lý hồ sơ yêu cầu bồi thường.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "health insurer",
-        "commercial insurer",
-        "insurer settlement"
+        "TRAVEL"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "tip": "Mẹo: Cụm kinh điển TOEIC: 'itemized receipt / bill'."
     },
     {
-      "id": "insured-adj",
-      "word": "insured",
+      "id": "itinerary-n",
+      "word": "itinerary",
       "phonetic": {
-        "us": "/ɪnˈʃʊrd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "được bảo hiểm; được bảo vệ theo hợp đồng bảo hiểm",
-          "definition_en": "having insurance that provides financial protection against loss or damage",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The insured vehicle must be inspected before the claim is settled.",
-          "vi": "Phương tiện được bảo hiểm phải được kiểm tra trước khi yêu cầu bồi thường được giải quyết.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "insured person",
-        "insured property",
-        "insured vehicle"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "insurance-policy-n",
-      "word": "insurance policy",
-      "phonetic": {
-        "us": "/ɪnˈʃɔːr.əns ˌpɑː.lə.si/"
+        "us": "/aɪˈtɪn.ə.rer.i/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "hợp đồng hoặc đơn bảo hiểm quy định phạm vi bảo vệ và các điều khoản bảo hiểm",
-          "definition_en": "a document that gives details of an agreement between an insurance company and a person or organization",
-          "synonyms": [],
+          "meaning_vi": "lịch trình chuyến đi",
+          "definition_en": "a plan of a journey, including the route and places visited",
+          "synonyms": [
+            "schedule",
+            "travel plan"
+          ],
           "antonyms": [],
-          "cefr_level": "B2"
+          "cefr_level": "B1"
         }
       ],
       "topics": [
-        "FINANCE",
-        "LEGAL",
-        "BUSINESS"
+        "TRAVEL",
+        "TIME"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "The insurance policy lists the situations covered by the plan.",
-          "vi": "Hợp đồng bảo hiểm liệt kê những trường hợp được chương trình bảo hiểm bảo vệ.",
+          "en": "The travel agent emailed the updated itinerary.",
+          "vi": "Đại lý du lịch đã gửi lịch trình cập nhật qua email.",
           "sense_index": 0
         }
       ],
       "collocations": [
-        "take out an insurance policy",
-        "renew an insurance policy",
-        "insurance policy coverage"
+        "travel itinerary",
+        "detailed itinerary"
       ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate"
     },
     {
-      "id": "interest-bearing-adj",
-      "word": "interest-bearing",
+      "id": "itinerary-change-n",
+      "word": "itinerary change",
       "phonetic": {
-        "us": "/ˈɪn.trɪstˌber.ɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "có sinh lãi; được trả lãi",
-          "definition_en": "earning or paying interest",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "BANKING",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The bank offers an interest-bearing account for customers' long-term savings.",
-          "vi": "Ngân hàng cung cấp tài khoản có sinh lãi dành cho khoản tiết kiệm dài hạn của khách hàng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "interest-bearing account",
-        "interest-bearing deposit",
-        "interest-bearing savings"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "impairment-n",
-      "word": "impairment",
-      "phonetic": {
-        "us": "/ɪmˈper.mənt/"
+        "us": "/aɪˈtɪn.ə.rer.i tʃeɪndʒ/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "sự suy giảm giá trị tài sản; tổn thất do giá trị ghi sổ cao hơn giá trị có thể thu hồi",
-          "definition_en": "an accounting situation in which an asset is recorded at more than the amount it could be sold for",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The company recognized an impairment loss on equipment that had become obsolete.",
-          "vi": "Công ty ghi nhận khoản lỗ suy giảm giá trị đối với thiết bị đã lỗi thời.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "asset impairment",
-        "impairment loss",
-        "impairment test"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
-    },
-    {
-      "id": "income-tax-n",
-      "word": "income tax",
-      "phonetic": {
-        "us": "/ˈɪn.kʌm ˌtæks/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thuế thu nhập; khoản thuế đánh trên thu nhập của cá nhân hoặc tổ chức",
-          "definition_en": "a tax that a person or business has to pay on income",
+          "meaning_vi": "thay đổi lịch trình chuyến đi",
+          "definition_en": "a modification to previously booked flights, hotel nights, or business travel times",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
         }
       ],
       "topics": [
-        "FINANCE",
-        "HR",
-        "LEGAL"
+        "TRAVEL",
+        "BUSINESS"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "The employer withheld income tax from each employee's monthly salary.",
-          "vi": "Người sử dụng lao động khấu trừ thuế thu nhập từ tiền lương hằng tháng của mỗi nhân viên.",
+          "en": "Notify the corporate travel desk immediately regarding any last-minute itinerary change.",
+          "vi": "Hãy thông báo ngay cho bộ phận công tác của công ty về bất kỳ thay đổi lịch trình phút chót nào.",
           "sense_index": 0
         }
       ],
       "collocations": [
-        "income tax return",
-        "income tax rate",
-        "pay income tax"
+        "report an itinerary change",
+        "travel itinerary change",
+        "approve an itinerary change"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "implicate-v",
+      "word": "implicate",
+      "phonetic": {
+        "us": "/ˈɪmplɪkeɪt/",
+        "uk": "/ˈɪmplɪkeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "liên đới, dính líu",
+          "definition_en": "Show someone to be involved in a crime or error."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The audit implicated two suppliers.",
+          "vi": "Kiểm toán chỉ ra hai nhà cung cấp liên đới."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Implicate + in.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "implicit-a",
+      "word": "implicit",
+      "phonetic": {
+        "us": "/ɪmˈplɪsɪt/",
+        "uk": "/ɪmˈplɪsɪt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "ngầm hiểu, hàm ý",
+          "definition_en": "Implied though not plainly expressed."
+        }
+      ],
+      "examples": [
+        {
+          "en": "There was implicit agreement on goals.",
+          "vi": "Có sự đồng thuận ngầm về các mục tiêu."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Đối nghĩa explicit.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "impoverish-v",
+      "word": "impoverish",
+      "phonetic": {
+        "us": "/ɪmˈpɒvərɪʃ/",
+        "uk": "/ɪmˈpɒvərɪʃ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "làm suy kiệt, nghèo đi",
+          "definition_en": "Make poor or exhaust strength."
+        }
+      ],
+      "examples": [
+        {
+          "en": "High debt can impoverish small firms.",
+          "vi": "Nợ cao có thể làm kiệt quệ doanh nghiệp nhỏ."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Impoverish = weaken/deplete.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "inaugurate-v",
+      "word": "inaugurate",
+      "phonetic": {
+        "us": "/ɪˈnɔːɡjəreɪt/",
+        "uk": "/ɪˈnɔːɡjəreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "khánh thành, khai trương",
+          "definition_en": "Mark the beginning of an institution or period."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The mayor inaugurated the new rail line.",
+          "vi": "Thị trưởng khánh thành tuyến đường sắt mới."
+        }
+      ],
+      "topics": [
+        "EVENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Inaugurate + facility/service.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "incessant-a",
+      "word": "incessant",
+      "phonetic": {
+        "us": "/ɪnˈsesənt/",
+        "uk": "/ɪnˈsesənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "không ngớt, liên miên",
+          "definition_en": "Continuing without pause or interruption."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Incessant rain flooded the parking lot.",
+          "vi": "Mưa không ngớt làm ngập bãi đỗ xe."
+        }
+      ],
+      "topics": [
+        "WEATHER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Incessant noise/rain.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "incidental-a",
+      "word": "incidental",
+      "phonetic": {
+        "us": "/ˌɪnsɪˈdentəl/",
+        "uk": "/ˌɪnsɪˈdentəl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "phát sinh phụ, ngoài lề",
+          "definition_en": "Accompanying as a minor consequence."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Incidental hotel fees are not covered.",
+          "vi": "Phí phát sinh nhỏ ở khách sạn không được chi trả."
+        }
+      ],
+      "topics": [
+        "TRAVEL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Incidental expenses.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "induce-v",
+      "word": "induce",
+      "phonetic": {
+        "us": "/ɪnˈdjuːs/",
+        "uk": "/ɪnˈdjuːs/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "thuyết phục, gây ra",
+          "definition_en": "Succeed in persuading or bringing about."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Discounts induce customers to buy early.",
+          "vi": "Giảm giá thúc đẩy khách mua sớm."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Induce + O + to V.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "inflexible-a",
+      "word": "inflexible",
+      "phonetic": {
+        "us": "/ɪnˈfleksəbəl/",
+        "uk": "/ɪnˈfleksəbəl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "cứng nhắc, không linh hoạt",
+          "definition_en": "Unwilling to change or compromise."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Inflexible schedules hurt morale.",
+          "vi": "Lịch trình cứng nhắc ảnh hưởng tinh thần."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Inflexible policy/terms.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "infringe-v",
+      "word": "infringe",
+      "phonetic": {
+        "us": "/ɪnˈfrɪndʒ/",
+        "uk": "/ɪnˈfrɪndʒ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "vi phạm (bản quyền/quyền lợi)",
+          "definition_en": "Actively break the terms of a law or agreement."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Copying logos infringes trademark rights.",
+          "vi": "Sao chép logo vi phạm quyền thương hiệu."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Infringe + ON/UPON.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "ingenious-a",
+      "word": "ingenious",
+      "phonetic": {
+        "us": "/ɪnˈdʒiːniəs/",
+        "uk": "/ɪnˈdʒiːniəs/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "khéo léo, sáng tạo tài tình",
+          "definition_en": "Clever, original, and inventive."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An ingenious hinge saves desk space.",
+          "vi": "Bản lề sáng tạo giúp tiết kiệm diện tích bàn."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Ingenious solution/design.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "inherent-a",
+      "word": "inherent",
+      "phonetic": {
+        "us": "/ɪnˈhɪərənt/",
+        "uk": "/ɪnˈhɪərənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "vốn có, cố hữu",
+          "definition_en": "Existing as a permanent, essential attribute."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Risk is inherent in new ventures.",
+          "vi": "Rủi ro là điều vốn có trong các dự án mới."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Inherent + IN.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "inhibit-v",
+      "word": "inhibit",
+      "phonetic": {
+        "us": "/ɪnˈhɪbɪt/",
+        "uk": "/ɪnˈhɪbɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "kìm hãm, ngăn cản",
+          "definition_en": "Hinder, restrain, or prevent an action."
+        }
+      ],
+      "examples": [
+        {
+          "en": "High fees inhibit small orders.",
+          "vi": "Phí cao kìm hãm các đơn hàng nhỏ."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Inhibit + growth/investment.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "inquisitive-a",
+      "word": "inquisitive",
+      "phonetic": {
+        "us": "/ɪnˈkwɪzətɪv/",
+        "uk": "/ɪnˈkwɪzətɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "ham học hỏi, tò mò",
+          "definition_en": "Curious or inquiring."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Inquisitive interns learn processes fast.",
+          "vi": "Thực tập sinh ham học hỏi nắm quy trình nhanh."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Inquisitive mind.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "instigate-v",
+      "word": "instigate",
+      "phonetic": {
+        "us": "/ˈɪnstɪɡeɪt/",
+        "uk": "/ˈɪnstɪɡeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "khởi xướng, thúc đẩy",
+          "definition_en": "Bring about or initiate an action."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Management instigated a cost review.",
+          "vi": "Ban quản lý khởi xướng đợt rà soát chi phí."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Instigate + reform/inquiry.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "intact-a",
+      "word": "intact",
+      "phonetic": {
+        "us": "/ɪnˈtækt/",
+        "uk": "/ɪnˈtækt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "nguyên vẹn",
+          "definition_en": "Not damaged or impaired in any way."
+        }
+      ],
+      "examples": [
+        {
+          "en": "All glass panels arrived intact.",
+          "vi": "Mọi tấm kính đến nơi nguyên vẹn."
+        }
+      ],
+      "topics": [
+        "SHIPPING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Arrive/Remain intact.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "integral-a",
+      "word": "integral",
+      "phonetic": {
+        "us": "/ˈɪntɪɡrəl/",
+        "uk": "/ˈɪntɪɡrəl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "thiết yếu, không thể thiếu",
+          "definition_en": "Necessary to make a whole complete."
+        }
+      ],
+      "examples": [
+        {
+          "en": "QA testing is integral to every release.",
+          "vi": "Kiểm thử QA là phần thiết yếu của mọi bản phát hành."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Integral + TO.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "intercept-v",
+      "word": "intercept",
+      "phonetic": {
+        "us": "/ˌɪntərˈsept/",
+        "uk": "/ˌɪntərˈsept/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "chặn đứng, đón đầu",
+          "definition_en": "Obstruct someone or something to prevent arrival."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Filters intercept spam before inbox.",
+          "vi": "Bộ lọc chặn thư rác trước khi vào hộp thư."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Intercept + package/signal.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "intermittent-a",
+      "word": "intermittent",
+      "phonetic": {
+        "us": "/ˌɪntərˈmɪtənt/",
+        "uk": "/ˌɪntərˈmɪtənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "gián đoạn, lúc có lúc không",
+          "definition_en": "Occurring at irregular intervals; not continuous."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Intermittent power flickers halted lines.",
+          "vi": "Điện chập chờn làm dừng dây chuyền."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Intermittent outage/rain.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "intricate-a",
+      "word": "intricate",
+      "phonetic": {
+        "us": "/ˈɪntrɪkət/",
+        "uk": "/ˈɪntrɪkət/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "phức tạp, tinh xảo",
+          "definition_en": "Very complicated or detailed."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Intricate tax rules require experts.",
+          "vi": "Quy định thuế phức tạp cần chuyên gia."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Intricate design/process.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "inundate-v",
+      "word": "inundate",
+      "phonetic": {
+        "us": "/ˈɪnʌndeɪt/",
+        "uk": "/ˈɪnʌndeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "tràn ngập (đơn hàng/email)",
+          "definition_en": "Overwhelm someone with things or people."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Support was inundated with refund calls.",
+          "vi": "Bộ phận hỗ trợ ngập trong cuộc gọi hoàn tiền."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Be inundated WITH.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "invaluable-a",
+      "word": "invaluable",
+      "phonetic": {
+        "us": "/ɪnˈvæljuəbəl/",
+        "uk": "/ɪnˈvæljuəbəl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "vô giá, cực kỳ hữu ích",
+          "definition_en": "Extremely useful; indispensable."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Her bilingual skills proved invaluable.",
+          "vi": "Kỹ năng song ngữ của cô ấy cực kỳ quý giá."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Invaluable = cực kỳ giá trị (KHÔNG phải vô giá trị!).",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 123
 }

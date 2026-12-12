@@ -3,6 +3,50 @@
   "letter": "F",
   "words": [
     {
+      "id": "fabricate-v",
+      "word": "fabricate",
+      "phonetic": {
+        "us": "/ˈfæb.rɪ.keɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chế tạo linh kiện từ vật liệu thô hoặc bịa đặt thông tin sai sự thật",
+          "definition_en": "to manufacture parts or structures from raw materials, or to invent false details",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "QUALITY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "fabricate",
+        "vs_es": "fabricates",
+        "v2": "fabricated",
+        "v3": "fabricated",
+        "ving": "fabricating"
+      },
+      "examples": [
+        {
+          "en": "The local workshop can fabricate custom steel brackets within four business days.",
+          "vi": "Xưởng cơ khí địa phương có thể gia công giá đỡ thép theo yêu cầu trong vòng bốn ngày làm việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "fabricate steel frames",
+        "custom fabricate",
+        "fabricate components"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "facilitate-v",
       "word": "facilitate",
       "phonetic": {
@@ -131,6 +175,40 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "factor-n",
+      "word": "factor",
+      "phonetic": {
+        "us": "/ˈfæk.tər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "yếu tố; nhân tố",
+          "definition_en": "a circumstance, fact, or influence that contributes to a result",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Shipping speed is a decisive factor for online shoppers.",
+          "vi": "Tốc độ giao hàng là yếu tố quyết định đối với người mua sắm trực tuyến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “yếu tố; nhân tố” gắn với ví dụ công sở."
+    },
+    {
       "id": "factory-n",
       "word": "factory",
       "cefr_level": "A2",
@@ -168,6 +246,39 @@
         "factory worker",
         "factory floor"
       ]
+    },
+    {
+      "id": "faculty-n",
+      "word": "faculty",
+      "phonetic": {
+        "us": "/ˈfæk.əl.ti/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoa; đội ngũ giảng viên; năng lực",
+          "definition_en": "the teaching staff of a university or college",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "EDUCATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The business faculty hosted a career fair for graduating seniors.",
+          "vi": "Khoa quản trị kinh doanh đã tổ chức ngày hội việc làm cho sinh viên năm cuối.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “khoa; đội ngũ giảng viên; năng lực” gắn với ví dụ công sở."
     },
     {
       "id": "failure-n",
@@ -209,6 +320,80 @@
         "system failure",
         "failure to deliver"
       ]
+    },
+    {
+      "id": "falter-v",
+      "word": "falter",
+      "phonetic": {
+        "us": "/ˈfɔːl.tər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chững lại; suy yếu",
+          "definition_en": "to start to lose strength or momentum",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "falter",
+        "vs_es": "falters",
+        "v2": "faltered",
+        "v3": "faltered",
+        "ving": "faltering"
+      },
+      "examples": [
+        {
+          "en": "Retail spending began to falter after fuel prices climbed.",
+          "vi": "Chi tiêu bán lẻ bắt đầu chững lại sau khi giá nhiên liệu tăng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “chững lại; suy yếu” gắn với ví dụ công sở."
+    },
+    {
+      "id": "familiar-adj",
+      "word": "familiar",
+      "phonetic": {
+        "us": "/fəˈmɪl.i.ər/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "quen thuộc; thông thạo",
+          "definition_en": "well known from long or close association",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All technicians are familiar with the updated safety checklist.",
+          "vi": "Mọi kỹ thuật viên đều quen thuộc với danh sách kiểm tra an toàn mới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “quen thuộc; thông thạo” gắn với ví dụ công sở."
     },
     {
       "id": "fare-n",
@@ -314,6 +499,40 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "favorable-adj",
+      "word": "favorable",
+      "phonetic": {
+        "us": "/ˈfeɪ.vər.ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thuận lợi; có lợi",
+          "definition_en": "expressing approval; giving an advantage",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "We negotiated favorable credit terms with our steel supplier.",
+          "vi": "Chúng tôi đã đàm phán được điều khoản tín dụng thuận lợi với nhà cung cấp thép.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “thuận lợi; có lợi” gắn với ví dụ công sở."
     },
     {
       "id": "feasibility-n",
@@ -422,6 +641,74 @@
       ]
     },
     {
+      "id": "federal-adj",
+      "word": "federal",
+      "phonetic": {
+        "us": "/ˈfed.ər.əl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "liên bang",
+          "definition_en": "having or relating to a system of government with central authority",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Companies must file federal tax returns by mid-April.",
+          "vi": "Các công ty phải nộp hồ sơ thuế liên bang trước giữa tháng Tư.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “liên bang” gắn với ví dụ công sở."
+    },
+    {
+      "id": "fee-n",
+      "word": "fee",
+      "phonetic": {
+        "us": "/fiː/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phí; lệ phí",
+          "definition_en": "a payment made to a professional person or public body in exchange for advice or services",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "There is no cancellation fee if you modify your booking 48 hours early.",
+          "vi": "Không mất phí hủy nếu bạn thay đổi đặt chỗ trước 48 giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phí; lệ phí” gắn với ví dụ công sở."
+    },
+    {
       "id": "feedback-n",
       "word": "feedback",
       "cefr_level": "B1",
@@ -461,6 +748,40 @@
       ]
     },
     {
+      "id": "feign-v",
+      "word": "feign",
+      "phonetic": {
+        "us": "/feɪn/",
+        "uk": "/feɪn/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "giả vờ",
+          "definition_en": "giả vờ"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Never feign knowledge when you can verify facts.",
+          "vi": "Đừng giả vờ biết khi bạn có thể kiểm chứng thông tin."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "CAREER"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Đồng nghĩa với 'pretend'.",
+      "verb_forms": {
+        "v1": "feign",
+        "v2": "feigned",
+        "v3": "feigned",
+        "ving": "feigning",
+        "vs": "feigns"
+      }
+    },
+    {
       "id": "ferry-n",
       "word": "ferry",
       "phonetic": {
@@ -498,6 +819,326 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "fetch-v",
+      "word": "fetch",
+      "phonetic": {
+        "us": "/fetʃ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "lấy về; bán được giá",
+          "definition_en": "to go for and then bring back someone or something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "fetch",
+        "vs_es": "fetches",
+        "v2": "fetched",
+        "v3": "fetched",
+        "ving": "fetching"
+      },
+      "examples": [
+        {
+          "en": "Could you fetch the signed contract from the reception desk?",
+          "vi": "Bạn có thể lấy bản hợp đồng đã ký từ quầy lễ tân giúp tôi không?",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “lấy về; bán được giá” gắn với ví dụ công sở."
+    },
+    {
+      "id": "fiasco-n",
+      "word": "fiasco",
+      "phonetic": {
+        "us": "/fiˈæs.koʊ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thất bại thảm hại",
+          "definition_en": "a thing that is a complete failure, especially in a ludicrous way",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "EVENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Poor audio turned the product demo into a public fiasco.",
+          "vi": "Âm thanh kém đã biến buổi giới thiệu sản phẩm thành một thất bại đáng tiếc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “thất bại thảm hại” gắn với ví dụ công sở."
+    },
+    {
+      "id": "fidelity-n",
+      "word": "fidelity",
+      "phonetic": {
+        "us": "/fɪˈdel.ə.ti/",
+        "uk": "/fɪˈdel.ə.ti/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "độ trung thực, chính xác (âm thanh/hình ảnh)",
+          "definition_en": "độ trung thực, chính xác (âm thanh/hình ảnh)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The studio speakers deliver high-fidelity audio.",
+          "vi": "Loa phòng thu mang lại âm thanh độ trung thực cao."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Viết tắt quen thuộc là 'Hi-Fi' (High Fidelity)."
+    },
+    {
+      "id": "fiduciary-adj",
+      "word": "fiduciary",
+      "phonetic": {
+        "us": "/fɪˈduː.ʃer.i/",
+        "uk": "/fɪˈduː.ʃer.i/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "thuộc ủy thác tài chính",
+          "definition_en": "thuộc ủy thác tài chính"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Advisors have a fiduciary duty to clients.",
+          "vi": "Cố vấn có nghĩa vụ ủy thác với khách hàng."
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Từ chuyên ngành tài chính-ngân hàng."
+    },
+    {
+      "id": "figure-n",
+      "word": "figure",
+      "phonetic": {
+        "us": "/ˈfɪɡ.jər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "số liệu; nhân vật",
+          "definition_en": "a number, especially one which forms part of official statistics",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Preliminary sales figures show a twelve-percent increase in May.",
+          "vi": "Số liệu bán hàng sơ bộ cho thấy mức tăng mười hai phần trăm trong tháng Năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “số liệu; nhân vật” gắn với ví dụ công sở."
+    },
+    {
+      "id": "file-v",
+      "word": "file",
+      "phonetic": {
+        "us": "/faɪl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nộp (hồ sơ); lưu trữ",
+          "definition_en": "to submit a legal document or place a record in a file",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "file",
+        "vs_es": "files",
+        "v2": "filed",
+        "v3": "filed",
+        "ving": "filing"
+      },
+      "examples": [
+        {
+          "en": "Please file all signed travel vouchers in the blue cabinet.",
+          "vi": "Vui lòng lưu toàn bộ chứng từ công tác đã ký vào tủ màu xanh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “nộp (hồ sơ); lưu trữ” gắn với ví dụ công sở."
+    },
+    {
+      "id": "filter-v",
+      "word": "filter",
+      "phonetic": {
+        "us": "/ˈfɪl.tər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "lọc; sàng lọc",
+          "definition_en": "to pass through a device to remove unwanted material or data",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "filter",
+        "vs_es": "filters",
+        "v2": "filtered",
+        "v3": "filtered",
+        "ving": "filtering"
+      },
+      "examples": [
+        {
+          "en": "Users can filter inventory reports by warehouse and date.",
+          "vi": "Người dùng có thể lọc báo cáo tồn kho theo kho hàng và ngày.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “lọc; sàng lọc” gắn với ví dụ công sở."
+    },
+    {
+      "id": "final-adj",
+      "word": "final",
+      "phonetic": {
+        "us": "/ˈfaɪ.nəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "cuối cùng; chung cuộc",
+          "definition_en": "coming at the end of a series",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The board will give its final approval tomorrow morning.",
+          "vi": "Hội đồng sẽ đưa ra phê duyệt cuối cùng vào sáng mai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “cuối cùng; chung cuộc” gắn với ví dụ công sở."
+    },
+    {
+      "id": "finalize-v",
+      "word": "finalize",
+      "phonetic": {
+        "us": "/ˈfaɪ.nəl.aɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "hoàn tất; chốt lại",
+          "definition_en": "to complete and agree on the final version or details of a plan or document",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "EVENT",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "finalize",
+        "vs_es": "finalizes",
+        "v2": "finalized",
+        "v3": "finalized",
+        "ving": "finalizing"
+      },
+      "examples": [
+        {
+          "en": "Organizers hope to finalize the conference speaker lineup before printing the brochures.",
+          "vi": "Ban tổ chức hy vọng sẽ chốt danh sách diễn giả hội nghị trước khi in ấn tài liệu giới thiệu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "finalize the schedule",
+        "finalize a contract",
+        "finalize travel arrangements"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "finance-v",
       "word": "finance",
       "cefr_level": "B1",
@@ -507,7 +1148,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "tài chính; tài trợ",
+          "definition_en": "the management of money or to provide money",
+          "synonyms": [
+            "funding",
+            "money management"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "tài chính; tài trợ",
           "definition_en": "the management of money or to provide money",
@@ -549,10 +1201,121 @@
       ]
     },
     {
+      "id": "financial-adj",
+      "word": "financial",
+      "phonetic": {
+        "us": "/faɪˈnæn.ʃəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thuộc về tài chính; liên quan đến tiền bạc hoặc quản lý vốn",
+          "definition_en": "relating to money or how money is managed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The finance team prepared the financial report for the board.",
+          "vi": "Nhóm tài chính đã chuẩn bị báo cáo tài chính để trình lên hội đồng quản trị.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "financial report",
+        "financial performance",
+        "financial position"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "financially-adv",
+      "word": "financially",
+      "phonetic": {
+        "us": "/faɪˈnæn.ʃə.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "về mặt tài chính; xét theo tình hình tiền bạc",
+          "definition_en": "in a way that relates to money or financial matters",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The project is not financially viable without additional funding.",
+          "vi": "Dự án không khả thi về mặt tài chính nếu không có thêm nguồn vốn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "financially viable",
+        "financially stable",
+        "financially independent"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "financier-n",
+      "word": "financier",
+      "phonetic": {
+        "us": "/fɪˈnæn.si.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhà tài chính; người chuyên cung cấp hoặc quản lý nguồn vốn",
+          "definition_en": "a person or organization that provides or manages large amounts of money for businesses or projects",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The financier agreed to fund the expansion in exchange for a minority stake.",
+          "vi": "Nhà tài chính đồng ý cấp vốn cho kế hoạch mở rộng để đổi lấy một phần cổ phần thiểu số.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "private financier",
+        "project financier",
+        "financier's backing"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
       "id": "financing-n",
       "word": "financing",
       "phonetic": {
-        "us": ""
+        "us": "/ˈfaɪ.næn.sɪŋ/"
       },
       "senses": [
         {
@@ -592,6 +1355,77 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "fine-n",
+      "word": "fine",
+      "phonetic": {
+        "us": "/faɪn/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tiền phạt",
+          "definition_en": "a sum of money exacted as a penalty by a court or authority",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Late tax filings may result in a substantial financial fine.",
+          "vi": "Nộp thuế muộn có thể dẫn đến khoản tiền phạt đáng kể.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “tiền phạt” gắn với ví dụ công sở."
+    },
+    {
+      "id": "fire-drill-n",
+      "word": "fire drill",
+      "phonetic": {
+        "us": "/ˈfaɪr ˌdrɪl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "diễn tập phòng cháy và thoát hiểm",
+          "definition_en": "a scheduled practice evacuation to test emergency exits and staff readiness in case of fire",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All office personnel evacuated smoothly during Tuesday's morning fire drill.",
+          "vi": "Toàn thể nhân viên văn phòng đã sơ tán trật tự trong buổi diễn tập thoát hiểm sáng thứ Ba.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "scheduled fire drill",
+        "conduct a fire drill",
+        "participate in a fire drill"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "fireproof-adj",
       "word": "fireproof",
       "phonetic": {
@@ -627,6 +1461,40 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "firm-n",
+      "word": "firm",
+      "phonetic": {
+        "us": "/fɜːrm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "công ty; hãng",
+          "definition_en": "a business concern, especially one involving a partnership",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "An external accounting firm audited our annual balance sheet.",
+          "vi": "Một công ty kế toán bên ngoài đã kiểm toán bảng cân đối kế toán năm của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “công ty; hãng” gắn với ví dụ công sở."
     },
     {
       "id": "first-aid-n",
@@ -763,6 +1631,43 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "fiscally-adv",
+      "word": "fiscally",
+      "phonetic": {
+        "us": "/ˈfɪs.kə.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "xét về tài chính hoặc ngân sách, đặc biệt là tài chính công",
+          "definition_en": "in a way that relates to government or business finances",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The board wants a fiscally responsible plan for the next financial year.",
+          "vi": "Hội đồng quản trị muốn có một kế hoạch có trách nhiệm về tài chính cho năm tài chính tiếp theo.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "fiscally responsible",
+        "fiscally sustainable",
+        "fiscally sound"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
       "id": "fixture-n",
       "word": "fixture",
       "phonetic": {
@@ -799,6 +1704,33 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "flawless-adj",
+      "word": "flawless",
+      "phonetic": {
+        "us": "/ˈflɔː.ləs/",
+        "uk": "/ˈflɔː.ləs/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "hoàn hảo, không tì vết",
+          "definition_en": "hoàn hảo, không tì vết"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The event team executed a flawless launch.",
+          "vi": "Đội sự kiện đã thực hiện buổi ra mắt hoàn hảo."
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "QUALITY"
+      ],
+      "cefr_level": "B2",
+      "tip": "Mẹo: Flaw (lỗi) + -less (không) -> không lỗi."
     },
     {
       "id": "fleet-n",
@@ -929,6 +1861,49 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "flexibly-adv",
+      "word": "flexibly",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˈflek.sə.bli/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "cefr_level": "B2",
+          "meaning_vi": "một cách linh hoạt",
+          "definition_en": "in an adaptable way that adjusts easily to changing circumstances or schedules",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [
+        {
+          "word": "flexible",
+          "pos": "adj",
+          "meaning_vi": "linh hoạt; mềm dẻo"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Support agents work flexibly across evening shifts during seasonal sales.",
+          "vi": "Nhân viên hỗ trợ làm việc linh hoạt theo các ca tối trong mùa khuyến mãi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "respond flexibly",
+        "schedule flexibly",
+        "operate flexibly"
+      ]
     },
     {
       "id": "flight-attendant-n",
@@ -1079,6 +2054,81 @@
       ]
     },
     {
+      "id": "focus-group-n",
+      "word": "focus group",
+      "phonetic": {
+        "us": "/ˈfoʊ.kəs ˌɡruːp/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhóm thảo luận khảo sát thị trường",
+          "definition_en": "a small, demographically diverse panel gathered to give guided feedback on a product or campaign",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Feedback from a consumer focus group led designers to simplify the bottle cap.",
+          "vi": "Phản hồi từ nhóm thảo luận khảo sát người tiêu dùng đã giúp đội thiết kế đơn giản hóa nắp chai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "conduct a focus group",
+        "focus group study",
+        "focus group participant"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "follow-up-n",
+      "word": "follow-up",
+      "phonetic": {
+        "us": "/ˈfɑː.loʊ.ʌp/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành động hoặc liên hệ tiếp theo để kiểm tra tiến độ hay tiếp tục xử lý một việc đã diễn ra",
+          "definition_en": "an action or contact made after an earlier event to check progress, obtain information, or continue a process",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "COMMUNICATION",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please schedule a follow-up call with the supplier to confirm the revised delivery date.",
+          "vi": "Vui lòng lên lịch cuộc gọi tiếp theo với nhà cung cấp để xác nhận ngày giao hàng đã điều chỉnh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "follow-up call",
+        "follow-up letter",
+        "follow-up interview"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "forecast-v",
       "word": "forecast",
       "cefr_level": "B1",
@@ -1088,7 +2138,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "dự báo",
+          "definition_en": "a statement about what is likely to happen",
+          "synonyms": [
+            "projection",
+            "prediction"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "dự báo",
           "definition_en": "a statement about what is likely to happen",
@@ -1122,6 +2183,50 @@
         "sales forecast",
         "forecast demand"
       ]
+    },
+    {
+      "id": "foreclose-v",
+      "word": "foreclose",
+      "phonetic": {
+        "us": "/fɔːrˈkloʊz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tịch thu hoặc thu hồi tài sản thế chấp theo thủ tục pháp lý khi người vay không trả nợ",
+          "definition_en": "to take possession of property from someone who has failed to repay a mortgage",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "foreclose",
+        "vs_es": "forecloses",
+        "v2": "foreclosed",
+        "v3": "foreclosed",
+        "ving": "foreclosing"
+      },
+      "examples": [
+        {
+          "en": "The lender may foreclose on the property if the borrower defaults.",
+          "vi": "Bên cho vay có thể tiến hành tịch thu tài sản thế chấp nếu người vay vỡ nợ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "foreclose on a property",
+        "foreclose a mortgage",
+        "lender forecloses on a home"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
     },
     {
       "id": "foreclosure-n",
@@ -1160,6 +2265,33 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "forerunner-n",
+      "word": "forerunner",
+      "phonetic": {
+        "us": "/ˈfɔːr.rʌn.ər/",
+        "uk": "/ˈfɔːr.rʌn.ər/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "tiền thân, người đi đầu",
+          "definition_en": "tiền thân, người đi đầu"
+        }
+      ],
+      "examples": [
+        {
+          "en": "That tablet was the forerunner of our pro line.",
+          "vi": "Máy tính bảng đó là tiền thân của dòng chuyên nghiệp."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Fore- (trước) + runner -> mẫu đi trước."
     },
     {
       "id": "foresee-v",
@@ -1238,6 +2370,264 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "forfeit-v",
+      "word": "forfeit",
+      "phonetic": {
+        "us": "/ˈfɔːr.fɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bị mất quyền; mất tiền cọc",
+          "definition_en": "to lose the right to keep a deposit, privilege, or opportunity as a penalty for breaking a rule",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HOTEL",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "forfeit",
+        "vs_es": "forfeits",
+        "v2": "forfeited",
+        "v3": "forfeited",
+        "ving": "forfeiting"
+      },
+      "examples": [
+        {
+          "en": "Guests who cancel within twenty-four hours of check-in will forfeit their room deposit.",
+          "vi": "Khách hủy phòng trong vòng hai mươi bốn giờ trước khi nhận phòng sẽ bị mất khoản tiền đặt cọc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "forfeit a deposit",
+        "forfeit the right",
+        "forfeit a discount"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "forfeiture-n",
+      "word": "forfeiture",
+      "phonetic": {
+        "us": "/ˈfɔːr.fə.tʃɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc bị mất quyền lợi hoặc tiền đặt cọc do vi phạm điều khoản",
+          "definition_en": "the loss of property, money, or a legal right as a penalty for breaking terms",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Canceling the booth reservation inside seven days results in forfeiture of the deposit.",
+          "vi": "Hủy đặt gian hàng trong vòng bảy ngày sẽ dẫn đến việc mất khoản tiền đặt cọc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "deposit forfeiture",
+        "forfeiture clause",
+        "risk forfeiture"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "forgo-v",
+      "word": "forgo",
+      "phonetic": {
+        "us": "/fɔːrˈɡoʊ/",
+        "uk": "/fɔːrˈɡoʊ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "từ bỏ, không nhận (quyền lợi)",
+          "definition_en": "từ bỏ, không nhận (quyền lợi)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Some staff chose to forgo bonuses for extra leave.",
+          "vi": "Vài nhân viên chọn đổi thưởng lấy thêm ngày nghỉ."
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Khác 'forego' (đi trước); forgo = bỏ qua/không lấy.",
+      "verb_forms": {
+        "v1": "forgo",
+        "v2": "forgoed",
+        "v3": "forgoed",
+        "ving": "forgoing",
+        "vs": "forgoes"
+      }
+    },
+    {
+      "id": "forklift-n",
+      "word": "forklift",
+      "phonetic": {
+        "us": "/ˈfɔːrk.lɪft/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "xe nâng hàng",
+          "definition_en": "a powered industrial vehicle with two metal arms used to lift and move heavy loads",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A trained operator used a forklift to move the pallets into storage.",
+          "vi": "Một người vận hành đã qua đào tạo sử dụng xe nâng để chuyển các pa-lét vào kho.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "operate a forklift",
+        "forklift operator",
+        "forklift truck"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "formerly-adv",
+      "word": "formerly",
+      "phonetic": {
+        "us": "/ˈfɔːr.mɚ.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "trước đây; từng là",
+          "definition_en": "in the past, before a later change of role, name, or ownership",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "CAREER",
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Ms. Ortiz, who formerly directed European marketing, now oversees global partner relations.",
+          "vi": "Bà Ortiz, người trước đây từng điều hành tiếp thị tại châu Âu, hiện phụ trách quan hệ đối tác toàn cầu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "formerly known as",
+        "formerly employed at",
+        "formerly served as"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "formulate-v",
+      "word": "formulate",
+      "phonetic": {
+        "us": "/ˈfɔːr.mjə.leɪt/",
+        "uk": "/ˈfɔːr.mjə.leɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "xây dựng, đề ra (kế hoạch/chiến lược)",
+          "definition_en": "xây dựng, đề ra (kế hoạch/chiến lược)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Management formulated a new pricing strategy.",
+          "vi": "Ban giám đốc đã xây dựng chiến lược giá mới."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Hay đi với 'plan', 'policy', 'strategy'.",
+      "verb_forms": {
+        "v1": "formulate",
+        "v2": "formulated",
+        "v3": "formulated",
+        "ving": "formulating",
+        "vs": "formulates"
+      }
+    },
+    {
+      "id": "fortify-v",
+      "word": "fortify",
+      "phonetic": {
+        "us": "/ˈfɔːr.tɪ.faɪ/",
+        "uk": "/ˈfɔːr.tɪ.faɪ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "tăng cường, củng cố",
+          "definition_en": "tăng cường, củng cố"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Two-factor login fortifies account security.",
+          "vi": "Đăng nhập hai lớp tăng cường bảo mật tài khoản."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Đuôi -fy là động từ.",
+      "verb_forms": {
+        "v1": "fortify",
+        "v2": "fortifyed",
+        "v3": "fortifyed",
+        "ving": "fortifying",
+        "vs": "fortifys"
+      }
+    },
+    {
       "id": "forward-v",
       "word": "forward",
       "cefr_level": "A2",
@@ -1279,6 +2669,78 @@
       ]
     },
     {
+      "id": "foster-v",
+      "word": "foster",
+      "phonetic": {
+        "us": "/ˈfɑː.stər/",
+        "uk": "/ˈfɑː.stər/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "thúc đẩy, nuôi dưỡng",
+          "definition_en": "thúc đẩy, nuôi dưỡng"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Team events foster stronger collaboration.",
+          "vi": "Sự kiện nhóm thúc đẩy sự hợp tác bền chặt hơn."
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Nghĩa TOEIC: khuyến khích phát triển (innovation, teamwork).",
+      "verb_forms": {
+        "v1": "foster",
+        "v2": "fostered",
+        "v3": "fostered",
+        "ving": "fostering",
+        "vs": "fosters"
+      }
+    },
+    {
+      "id": "fragile-adj",
+      "word": "fragile",
+      "phonetic": {
+        "us": "/ˈfrædʒ.əl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dễ vỡ; dễ hư hỏng",
+          "definition_en": "easily broken or damaged if dropped or handled carelessly",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "SHOPPING",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Packers wrapped each fragile ceramic vase in foam cushioning before sealing the export carton.",
+          "vi": "Nhân viên đóng gói đã bọc từng chiếc bình gốm dễ vỡ bằng lớp xốp đệm trước khi niêm phong thùng xuất khẩu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "fragile items",
+        "handle fragile goods",
+        "fragile label"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "franchise-n",
       "word": "franchise",
       "phonetic": {
@@ -1286,7 +2748,15 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "n",
+          "meaning_vi": "quyền kinh doanh nhượng quyền; nhượng quyền",
+          "definition_en": "a right to operate using a company’s brand; to grant that right",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "quyền kinh doanh nhượng quyền; nhượng quyền",
           "definition_en": "a right to operate using a company’s brand; to grant that right",
           "synonyms": [],
@@ -1390,6 +2860,33 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "fraudulent-adj",
+      "word": "fraudulent",
+      "phonetic": {
+        "us": "/ˈfrɔː.dʒə.lənt/",
+        "uk": "/ˈfrɔː.dʒə.lənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "gian lận, lừa đảo",
+          "definition_en": "gian lận, lừa đảo"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Report any fraudulent charges immediately.",
+          "vi": "Báo cáo ngay mọi khoản phí gian lận."
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Danh từ gốc là 'fraud' (sự gian lận)."
+    },
+    {
       "id": "freight-n",
       "word": "freight",
       "phonetic": {
@@ -1428,6 +2925,43 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "freight-charge-n",
+      "word": "freight charge",
+      "phonetic": {
+        "us": "/freɪt tʃɑːrdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "cước phí vận chuyển hàng hóa",
+          "definition_en": "the fee billed by a carrier for transporting commercial goods from an origin to a destination",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The supplier agreed to waive the freight charge on expedited replacement shipments.",
+          "vi": "Nhà cung cấp đồng ý miễn cước phí vận chuyển đối với các lô hàng thay thế chuyển nhanh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prepaid freight charge",
+        "standard freight charge",
+        "waive the freight charge"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "frequent-adj",
@@ -1506,6 +3040,60 @@
       ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "fringe-n",
+      "word": "fringe",
+      "phonetic": {
+        "us": "/frɪndʒ/",
+        "uk": "/frɪndʒ/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "phúc lợi phụ; rìa ngoài",
+          "definition_en": "phúc lợi phụ; rìa ngoài"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Fringe benefits include gym passes and meals.",
+          "vi": "Phúc lợi phụ gồm thẻ tập gym và bữa ăn."
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Cụm cố định HR: 'fringe benefits'."
+    },
+    {
+      "id": "fruition-n",
+      "word": "fruition",
+      "phonetic": {
+        "us": "/fruˈɪʃ.ən/",
+        "uk": "/fruˈɪʃ.ən/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự đơm hoa kết trái, thành hiện thực",
+          "definition_en": "sự đơm hoa kết trái, thành hiện thực"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Years of R&D finally came to fruition.",
+          "vi": "Nhiều năm nghiên cứu cuối cùng đã thành hiện thực."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "CAREER"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Cụm cố định: 'come to fruition'."
     },
     {
       "id": "fulfill-v",
@@ -1596,6 +3184,43 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "fulfillment-center-n",
+      "word": "fulfillment center",
+      "phonetic": {
+        "us": "/fʊlˈfɪl.mənt ˌsen.t̬ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "trung tâm xử lý và hoàn tất đơn hàng",
+          "definition_en": "a warehouse where customer orders are stored, picked, packed, and prepared for dispatch",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Online orders are packed at the fulfillment center before being dispatched.",
+          "vi": "Các đơn đặt hàng trực tuyến được đóng gói tại trung tâm xử lý đơn hàng trước khi gửi đi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "automated fulfillment center",
+        "fulfillment center operations",
+        "fulfillment center staff"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "function-v",
       "word": "function",
       "cefr_level": "A2",
@@ -1653,703 +3278,89 @@
       ]
     },
     {
-      "id": "flexibly-adv",
-      "word": "flexibly",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
+      "id": "formidable-a",
+      "word": "formidable",
       "phonetic": {
-        "us": "/ˈflek.sə.bli/"
+        "us": "/ˈfɔːrmɪdəbəl/",
+        "uk": "/ˈfɔːrmɪdəbəl/"
       },
       "senses": [
         {
-          "pos": "adv",
-          "cefr_level": "B2",
-          "meaning_vi": "một cách linh hoạt",
-          "definition_en": "in an adaptable way that adjusts easily to changing circumstances or schedules",
-          "synonyms": [],
-          "antonyms": []
+          "pos": "adjective",
+          "meaning_vi": "đáng gờm, rất lớn",
+          "definition_en": "Inspiring fear or respect through size or capability."
         }
       ],
-      "topics": [
-        "HR",
-        "BUSINESS"
-      ],
-      "word_family": [
-        {
-          "word": "flexible",
-          "pos": "adj",
-          "meaning_vi": "linh hoạt; mềm dẻo"
-        }
-      ],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "Support agents work flexibly across evening shifts during seasonal sales.",
-          "vi": "Nhân viên hỗ trợ làm việc linh hoạt theo các ca tối trong mùa khuyến mãi.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "respond flexibly",
-        "schedule flexibly",
-        "operate flexibly"
-      ]
-    },
-    {
-      "id": "freight-charge-n",
-      "word": "freight charge",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "cước phí vận chuyển hàng hóa",
-          "definition_en": "the fee billed by a carrier for transporting commercial goods from an origin to a destination",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "en": "They face formidable competition.",
+          "vi": "Họ đối mặt với sự cạnh tranh đáng gờm."
         }
       ],
       "topics": [
-        "SHIPPING",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Formidable competitor/challenge.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "frivolous-a",
+      "word": "frivolous",
+      "phonetic": {
+        "us": "/ˈfrɪvələs/",
+        "uk": "/ˈfrɪvələs/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "phù phiếm, không cần thiết",
+          "definition_en": "Not having any serious purpose or value."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Cut frivolous travel expenses.",
+          "vi": "Cắt giảm chi phí công tác không cần thiết."
+        }
+      ],
+      "topics": [
         "FINANCE"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The supplier agreed to waive the freight charge on expedited replacement shipments.",
-          "vi": "Nhà cung cấp đồng ý miễn cước phí vận chuyển đối với các lô hàng thay thế chuyển nhanh.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "prepaid freight charge",
-        "standard freight charge",
-        "waive the freight charge"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "C1",
+      "tips": "Mẹo: Frivolous spending/claim.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "focus-group-n",
-      "word": "focus group",
+      "id": "frugal-a",
+      "word": "frugal",
       "phonetic": {
-        "us": "/ˈfoʊ.kəs ˌɡruːp/"
+        "us": "/ˈfruːɡəl/",
+        "uk": "/ˈfruːɡəl/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "nhóm thảo luận khảo sát thị trường",
-          "definition_en": "a small, demographically diverse panel gathered to give guided feedback on a product or campaign",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "adjective",
+          "meaning_vi": "tiết kiệm, đạm bạc",
+          "definition_en": "Sparing or economical with money."
         }
       ],
-      "topics": [
-        "MARKETING",
-        "MEETING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "Feedback from a consumer focus group led designers to simplify the bottle cap.",
-          "vi": "Phản hồi từ nhóm thảo luận khảo sát người tiêu dùng đã giúp đội thiết kế đơn giản hóa nắp chai.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "conduct a focus group",
-        "focus group study",
-        "focus group participant"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "fire-drill-n",
-      "word": "fire drill",
-      "phonetic": {
-        "us": "/ˈfaɪr ˌdrɪl/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "diễn tập phòng cháy và thoát hiểm",
-          "definition_en": "a scheduled practice evacuation to test emergency exits and staff readiness in case of fire",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "en": "Frugal budgeting kept the startup alive.",
+          "vi": "Ngân sách tiết kiệm giúp công ty khởi nghiệp trụ vững."
         }
       ],
       "topics": [
-        "FACILITY",
-        "HEALTH"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "All office personnel evacuated smoothly during Tuesday's morning fire drill.",
-          "vi": "Toàn thể nhân viên văn phòng đã sơ tán trật tự trong buổi diễn tập thoát hiểm sáng thứ Ba.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "scheduled fire drill",
-        "conduct a fire drill",
-        "participate in a fire drill"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "forklift-n",
-      "word": "forklift",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "xe nâng hàng",
-          "definition_en": "a powered industrial vehicle with two metal arms used to lift and move heavy loads",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "A2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "SHIPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "A trained operator used a forklift to move the pallets into storage.",
-          "vi": "Một người vận hành đã qua đào tạo sử dụng xe nâng để chuyển các pa-lét vào kho.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "operate a forklift",
-        "forklift operator",
-        "forklift truck"
-      ],
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "fulfillment-center-n",
-      "word": "fulfillment center",
-      "phonetic": {
-        "us": "/fʊlˈfɪl.mənt ˌsen.t̬ɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "trung tâm xử lý và hoàn tất đơn hàng",
-          "definition_en": "a warehouse where customer orders are stored, picked, packed, and prepared for dispatch",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "SHOPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Online orders are packed at the fulfillment center before being dispatched.",
-          "vi": "Các đơn đặt hàng trực tuyến được đóng gói tại trung tâm xử lý đơn hàng trước khi gửi đi.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "automated fulfillment center",
-        "fulfillment center operations",
-        "fulfillment center staff"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "finalize-v",
-      "word": "finalize",
-      "phonetic": {
-        "us": "/ˈfaɪ.nəl.aɪz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "hoàn tất; chốt lại",
-          "definition_en": "to complete and agree on the final version or details of a plan or document",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "MEETING",
-        "EVENT",
-        "PURCHASING"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "finalize",
-        "vs_es": "finalizes",
-        "v2": "finalized",
-        "v3": "finalized",
-        "ving": "finalizing"
-      },
-      "examples": [
-        {
-          "en": "Organizers hope to finalize the conference speaker lineup before printing the brochures.",
-          "vi": "Ban tổ chức hy vọng sẽ chốt danh sách diễn giả hội nghị trước khi in ấn tài liệu giới thiệu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "finalize the schedule",
-        "finalize a contract",
-        "finalize travel arrangements"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "forfeit-v",
-      "word": "forfeit",
-      "phonetic": {
-        "us": "/ˈfɔːr.fɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "bị mất quyền; mất tiền cọc",
-          "definition_en": "to lose the right to keep a deposit, privilege, or opportunity as a penalty for breaking a rule",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "HOTEL",
         "FINANCE"
       ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "forfeit",
-        "vs_es": "forfeits",
-        "v2": "forfeited",
-        "v3": "forfeited",
-        "ving": "forfeiting"
-      },
-      "examples": [
-        {
-          "en": "Guests who cancel within twenty-four hours of check-in will forfeit their room deposit.",
-          "vi": "Khách hủy phòng trong vòng hai mươi bốn giờ trước khi nhận phòng sẽ bị mất khoản tiền đặt cọc.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "forfeit a deposit",
-        "forfeit the right",
-        "forfeit a discount"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "fragile-adj",
-      "word": "fragile",
-      "phonetic": {
-        "us": "/ˈfrædʒ.əl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "dễ vỡ; dễ hư hỏng",
-          "definition_en": "easily broken or damaged if dropped or handled carelessly",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "SHOPPING",
-        "QUALITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Packers wrapped each fragile ceramic vase in foam cushioning before sealing the export carton.",
-          "vi": "Nhân viên đóng gói đã bọc từng chiếc bình gốm dễ vỡ bằng lớp xốp đệm trước khi niêm phong thùng xuất khẩu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "fragile items",
-        "handle fragile goods",
-        "fragile label"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "formerly-adv",
-      "word": "formerly",
-      "phonetic": {
-        "us": "/ˈfɔːr.mɚ.li/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "meaning_vi": "trước đây; từng là",
-          "definition_en": "in the past, before a later change of role, name, or ownership",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "CAREER",
-        "HR",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Ms. Ortiz, who formerly directed European marketing, now oversees global partner relations.",
-          "vi": "Bà Ortiz, người trước đây từng điều hành tiếp thị tại châu Âu, hiện phụ trách quan hệ đối tác toàn cầu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "formerly known as",
-        "formerly employed at",
-        "formerly served as"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "follow-up-n",
-      "word": "follow-up",
-      "phonetic": {
-        "us": "/ˈfɑː.loʊ.ʌp/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hành động hoặc liên hệ tiếp theo để kiểm tra tiến độ hay tiếp tục xử lý một việc đã diễn ra",
-          "definition_en": "an action or contact made after an earlier event to check progress, obtain information, or continue a process",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "COMMUNICATION",
-        "CUSTOMER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Please schedule a follow-up call with the supplier to confirm the revised delivery date.",
-          "vi": "Vui lòng lên lịch cuộc gọi tiếp theo với nhà cung cấp để xác nhận ngày giao hàng đã điều chỉnh.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "follow-up call",
-        "follow-up letter",
-        "follow-up interview"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "fabricate-v",
-      "word": "fabricate",
-      "phonetic": {
-        "us": "/ˈfæb.rɪ.keɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "chế tạo linh kiện từ vật liệu thô hoặc bịa đặt thông tin sai sự thật",
-          "definition_en": "to manufacture parts or structures from raw materials, or to invent false details",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "QUALITY",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "fabricate",
-        "vs_es": "fabricates",
-        "v2": "fabricated",
-        "v3": "fabricated",
-        "ving": "fabricating"
-      },
-      "examples": [
-        {
-          "en": "The local workshop can fabricate custom steel brackets within four business days.",
-          "vi": "Xưởng cơ khí địa phương có thể gia công giá đỡ thép theo yêu cầu trong vòng bốn ngày làm việc.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "fabricate steel frames",
-        "custom fabricate",
-        "fabricate components"
-      ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "forfeiture-n",
-      "word": "forfeiture",
-      "phonetic": {
-        "us": "/ˈfɔːr.fə.tʃɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "việc bị mất quyền lợi hoặc tiền đặt cọc do vi phạm điều khoản",
-          "definition_en": "the loss of property, money, or a legal right as a penalty for breaking terms",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Canceling the booth reservation inside seven days results in forfeiture of the deposit.",
-          "vi": "Hủy đặt gian hàng trong vòng bảy ngày sẽ dẫn đến việc mất khoản tiền đặt cọc.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "deposit forfeiture",
-        "forfeiture clause",
-        "risk forfeiture"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "financially-adv",
-      "word": "financially",
-      "phonetic": {
-        "us": "/faɪˈnæn.ʃə.li/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "meaning_vi": "về mặt tài chính; xét theo tình hình tiền bạc",
-          "definition_en": "in a way that relates to money or financial matters",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The project is not financially viable without additional funding.",
-          "vi": "Dự án không khả thi về mặt tài chính nếu không có thêm nguồn vốn.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "financially viable",
-        "financially stable",
-        "financially independent"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "financial-adj",
-      "word": "financial",
-      "phonetic": {
-        "us": "/faɪˈnæn.ʃəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thuộc về tài chính; liên quan đến tiền bạc hoặc quản lý vốn",
-          "definition_en": "relating to money or how money is managed",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The finance team prepared the financial report for the board.",
-          "vi": "Nhóm tài chính đã chuẩn bị báo cáo tài chính để trình lên hội đồng quản trị.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "financial report",
-        "financial performance",
-        "financial position"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "fiscally-adv",
-      "word": "fiscally",
-      "phonetic": {
-        "us": "/ˈfɪs.kə.li/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "meaning_vi": "xét về tài chính hoặc ngân sách, đặc biệt là tài chính công",
-          "definition_en": "in a way that relates to government or business finances",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The board wants a fiscally responsible plan for the next financial year.",
-          "vi": "Hội đồng quản trị muốn có một kế hoạch có trách nhiệm về tài chính cho năm tài chính tiếp theo.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "fiscally responsible",
-        "fiscally sustainable",
-        "fiscally sound"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "financier-n",
-      "word": "financier",
-      "phonetic": {
-        "us": "/fɪˈnæn.si.ɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nhà tài chính; người chuyên cung cấp hoặc quản lý nguồn vốn",
-          "definition_en": "a person or organization that provides or manages large amounts of money for businesses or projects",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The financier agreed to fund the expansion in exchange for a minority stake.",
-          "vi": "Nhà tài chính đồng ý cấp vốn cho kế hoạch mở rộng để đổi lấy một phần cổ phần thiểu số.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "private financier",
-        "project financier",
-        "financier's backing"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "foreclose-v",
-      "word": "foreclose",
-      "phonetic": {
-        "us": "/fɔːrˈkloʊz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tịch thu hoặc thu hồi tài sản thế chấp theo thủ tục pháp lý khi người vay không trả nợ",
-          "definition_en": "to take possession of property from someone who has failed to repay a mortgage",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "BANKING",
-        "FINANCE",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "foreclose",
-        "vs_es": "forecloses",
-        "v2": "foreclosed",
-        "v3": "foreclosed",
-        "ving": "foreclosing"
-      },
-      "examples": [
-        {
-          "en": "The lender may foreclose on the property if the borrower defaults.",
-          "vi": "Bên cho vay có thể tiến hành tịch thu tài sản thế chấp nếu người vay vỡ nợ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "foreclose on a property",
-        "foreclose a mortgage",
-        "lender forecloses on a home"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "tips": "Mẹo: Frugal = economical.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 90
 }

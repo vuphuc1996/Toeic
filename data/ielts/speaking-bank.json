@@ -1,0 +1,385 @@
+{
+  "schemaVersion": "1.0.0",
+  "total": 12,
+  "sets": [
+    {
+      "id": "ielts-sp-p1-01",
+      "part": "Part 1",
+      "topic": "Work & Daily Routine",
+      "bandTarget": "7.0+",
+      "questions": [
+        {
+          "question": "Do you prefer working in a team or working independently?",
+          "sampleAnswer": "I actually enjoy a mix of both, though I lean toward teamwork for big projects. Collaborating lets us bounce ideas off each other and spot blind spots early, whereas solo time is great for deep focus when I need to draft a report.",
+          "usefulPhrases": [
+            "lean toward",
+            "bounce ideas off each other",
+            "spot blind spots"
+          ],
+          "translationVi": "Tôi thích kết hợp cả hai, nhưng nghiêng về làm nhóm cho dự án lớn vì dễ trao đổi ý tưởng và phát hiện thiếu sót sớm."
+        },
+        {
+          "question": "What part of your daily routine do you enjoy most?",
+          "sampleAnswer": "Definitely my first 30 minutes in the morning before emails start pouring in. I usually brew a cup of coffee and map out my top three priorities for the day, which keeps me calm and organized.",
+          "usefulPhrases": [
+            "pouring in",
+            "map out priorities",
+            "keep me calm"
+          ],
+          "translationVi": "Chắc chắn là 30 phút đầu buổi sáng trước khi email dồn dập tới, lúc tôi pha cà phê và lên 3 việc ưu tiên trong ngày."
+        }
+      ],
+      "tips": [
+        "Công thức A-R-E cho Part 1 (trả lời 3–4 câu): Answer (Trả lời thẳng) → Reason (Vì sao) → Example/Contrast (Ví dụ hoặc mặt đối lập).",
+        "Không trả lời cụt lủn 1 câu ('Yes, I do'), nhưng cũng không nói dài lê thê quá 30 giây."
+      ]
+    },
+    {
+      "id": "ielts-sp-p1-02",
+      "part": "Part 1",
+      "topic": "Technology & Habits",
+      "bandTarget": "7.0+",
+      "questions": [
+        {
+          "question": "How often do you use your smartphone for learning?",
+          "sampleAnswer": "Pretty much every day, especially during my commute. I listen to English podcasts and review flashcards on my phone, which turns dead travel time into something productive.",
+          "usefulPhrases": [
+            "pretty much every day",
+            "during my commute",
+            "turn dead time into"
+          ],
+          "translationVi": "Gần như mỗi ngày, nhất là lúc đi làm. Tôi nghe podcast tiếng Anh và ôn flashcard trên điện thoại."
+        },
+        {
+          "question": "Could you live without the internet for a week?",
+          "sampleAnswer": "To be honest, it would be quite tough because my job relies heavily on cloud files and video calls. That said, if I were on vacation, a week offline would actually feel refreshing.",
+          "usefulPhrases": [
+            "rely heavily on",
+            "that said",
+            "feel refreshing"
+          ],
+          "translationVi": "Thú thật là khá khó vì công việc phụ thuộc vào đám mây và họp video, nhưng nếu đang đi nghỉ thì một tuần không mạng lại rất sảng khoái."
+        }
+      ],
+      "tips": [
+        "Mẹo mở đầu tự nhiên: Dùng cụm 'To be honest', 'Actually', 'Pretty much...' để tạo nhịp nói tự nhiên như giao tiếp thật."
+      ]
+    },
+    {
+      "id": "ielts-sp-p2-01",
+      "part": "Part 2",
+      "topic": "A Useful Skill You Learned",
+      "bandTarget": "7.5+",
+      "cueCard": {
+        "prompt": "Describe a practical skill you learned that has been useful in your work or studies.",
+        "bullets": [
+          "What the skill is",
+          "When and how you learned it",
+          "Why you decided to learn it",
+          "And explain how it has helped you"
+        ]
+      },
+      "prepNotes": [
+        "Skill: Excel pivot tables & shortcuts",
+        "When: 2 years ago, online + practice",
+        "Why: drowning in messy sales sheets",
+        "Result: cut weekly reporting from 3 hours to 20 mins"
+      ],
+      "sampleAnswer": "One practical skill that completely transformed my daily workflow is analyzing data using spreadsheet pivot tables. I picked it up about two years ago when I started handling monthly sales reports at work. At first, I was spending nearly three hours every Friday manually sorting rows and checking formulas, which was exhausting and prone to human error. Seeing how stressed I was, a senior colleague recommended a short interactive course, and I practiced on real company datasets every evening for two weeks. Once it clicked, everything changed. Now I can summarize thousands of records in under twenty minutes with zero calculation mistakes. Not only did it save me time, but my manager also noticed the cleaner visual reports and trusted me with bigger analytics tasks.",
+      "usefulPhrases": [
+        "transformed my workflow",
+        "picked it up",
+        "prone to human error",
+        "once it clicked"
+      ],
+      "translationVi": "Một kỹ năng thực tế đã thay đổi hoàn toàn quy trình làm việc của tôi là phân tích dữ liệu bằng bảng tổng hợp Pivot Table trên bảng tính...",
+      "tips": [
+        "Mẹo 1 phút chuẩn bị Part 2: Chỉ viết 4 cụm từ khóa ngắn tương ứng 4 gạch đầu dòng — tuyệt đối không viết cả câu dài.",
+        "Mẹo chia thì: Quá khứ đơn khi kể lúc học (picked it up, practiced), Hiện tại đơn khi nói lợi ích hiện nay (Now I can...)."
+      ]
+    },
+    {
+      "id": "ielts-sp-p2-02",
+      "part": "Part 2",
+      "topic": "A Positive Change in Your City",
+      "bandTarget": "7.5+",
+      "cueCard": {
+        "prompt": "Describe a recent positive change in your neighborhood or city.",
+        "bullets": [
+          "What the change is",
+          "When it happened",
+          "How people reacted to it",
+          "And explain why you think it is positive"
+        ]
+      },
+      "prepNotes": [
+        "Change: new metro line / pedestrian park",
+        "When: opened last year",
+        "Reaction: commuters relieved, shops busier",
+        "Why positive: less traffic, cleaner air"
+      ],
+      "sampleAnswer": "A really welcome change in my city recently has been the opening of a new elevated metro line connecting the eastern suburbs to the downtown business district. It launched late last year after several years of construction. Before that, driving along that corridor during rush hour was a nightmare, easily taking over an hour for just ten kilometers. Initially, some residents were skeptical about whether the stations would be convenient, but within a month, trains were packed with office workers and university students. I see this as hugely positive for two reasons: it cut my own commute in half, and it noticeably reduced exhaust fumes along the main boulevard, making the neighborhood much more pleasant to walk around.",
+      "usefulPhrases": [
+        "a welcome change",
+        "rush hour nightmare",
+        "cut my commute in half",
+        "exhaust fumes"
+      ],
+      "translationVi": "Một thay đổi rất đáng hoan nghênh gần đây ở thành phố tôi là tuyến metro trên cao mới kết nối khu ngoại ô phía đông với trung tâm...",
+      "tips": [
+        "Mẹo kéo dài đủ 2 phút: So sánh 'Before vs After' (trước đây tắc đường thế nào vs bây giờ tiện ra sao) luôn giúp câu chuyện tự nhiên và đủ ý."
+      ]
+    },
+    {
+      "id": "ielts-sp-p3-01",
+      "part": "Part 3",
+      "topic": "Technology, Skills & Future of Work",
+      "bandTarget": "7.5+",
+      "questions": [
+        {
+          "question": "What skills will be most valuable for workers in the next ten years?",
+          "sampleAnswer": "I'd argue that adaptability and critical thinking will matter even more than specific technical tools. Software evolves every couple of years, so workers who can quickly learn new systems and judge AI outputs critically will stay ahead.",
+          "usefulPhrases": [
+            "I'd argue that",
+            "adaptability",
+            "stay ahead"
+          ],
+          "translationVi": "Tôi cho rằng khả năng thích nghi và tư duy phản biện sẽ quan trọng hơn cả công cụ kỹ thuật cụ thể vì phần mềm thay đổi liên tục."
+        },
+        {
+          "question": "Should companies be responsible for retraining employees replaced by automation?",
+          "sampleAnswer": "Yes, to a large extent. While individuals should keep learning, companies benefit directly from higher efficiency, so reinvesting part of those savings into reskilling staff is both ethical and practical for retaining loyal workers.",
+          "usefulPhrases": [
+            "to a large extent",
+            "reskilling staff",
+            "retaining loyal workers"
+          ],
+          "translationVi": "Có, ở mức độ lớn. Doanh nghiệp hưởng lợi trực tiếp từ tự động hóa nên việc tái đầu tư đào tạo lại nhân viên vừa nhân văn vừa giữ chân được người giỏi."
+        }
+      ],
+      "tips": [
+        "Công thức Part 3 (trả lời mang tính xã hội, không chỉ nói về bản thân): Point (Quan điểm chung) → Justification (Lý giải) → Nuance/Example (Mặt còn lại hoặc ví dụ thực tế)."
+      ]
+    },
+    {
+      "id": "ielts-sp-p1-03",
+      "part": "Part 1",
+      "topic": "Hometown & Neighborhood",
+      "bandTarget": "7.0+",
+      "questions": [
+        {
+          "question": "What do you like most about your neighborhood?",
+          "sampleAnswer": "What I love most is how walkable everything is. Within ten minutes on foot, I can reach a leafy park, two local markets, and a cozy coffee shop, which makes daily errands effortless.",
+          "usefulPhrases": [
+            "walkable",
+            "within ten minutes on foot",
+            "daily errands"
+          ],
+          "translationVi": "Điều tôi thích nhất là mọi thứ đều đi bộ được; trong 10 phút đi bộ có công viên, chợ và quán cà phê."
+        },
+        {
+          "question": "Has your hometown changed much in recent years?",
+          "sampleAnswer": "Yes, dramatically. A lot of quiet residential streets have given way to modern apartment complexes and cafés, so it feels much livelier now, though traffic can get a bit hectic at rush hour.",
+          "usefulPhrases": [
+            "given way to",
+            "livelier",
+            "hectic at rush hour"
+          ],
+          "translationVi": "Có, thay đổi rất mạnh. Nhiều con phố yên tĩnh đã nhường chỗ cho chung cư hiện đại và quán xá, nhộn nhịp hơn nhưng giờ cao điểm hơi đông."
+        }
+      ],
+      "tips": [
+        "Mẹo Part 1 Hometown: Kết hợp tính từ miêu tả không khí ('leafy, walkable, lively, hectic') để ghi điểm Lexical Resource."
+      ]
+    },
+    {
+      "id": "ielts-sp-p1-04",
+      "part": "Part 1",
+      "topic": "Food & Cooking",
+      "bandTarget": "7.0+",
+      "questions": [
+        {
+          "question": "Do you prefer home-cooked meals or eating out?",
+          "sampleAnswer": "During the week, I definitely prefer home-cooked meals because they're healthier and easier on my budget. On weekends, though, I enjoy trying new restaurants with friends to unwind.",
+          "usefulPhrases": [
+            "easier on my budget",
+            "unwind",
+            "home-cooked"
+          ],
+          "translationVi": "Trong tuần tôi thích tự nấu vì lành mạnh và tiết kiệm hơn; cuối tuần tôi thích đi ăn ngoài cùng bạn để thư giãn."
+        },
+        {
+          "question": "Is there a dish you are particularly good at making?",
+          "sampleAnswer": "I'm quite proud of my stir-fried noodles with vegetables. It only takes fifteen minutes from start to finish, and the secret is adding a dash of sesame oil right at the end.",
+          "usefulPhrases": [
+            "from start to finish",
+            "a dash of",
+            "quite proud of"
+          ],
+          "translationVi": "Tôi khá tự hào về món mì xào rau củ, chỉ mất 15 phút và bí quyết là thêm chút dầu mè ở bước cuối."
+        }
+      ],
+      "tips": [
+        "Mẹo chia ngữ cảnh: Dùng 'During the week... / On weekends...' giúp câu trả lời tự nhiên dài ra 3-4 câu."
+      ]
+    },
+    {
+      "id": "ielts-sp-p2-03",
+      "part": "Part 2",
+      "topic": "A Memorable Journey",
+      "bandTarget": "7.5+",
+      "cueCard": {
+        "prompt": "Describe a memorable journey you took.",
+        "bullets": [
+          "Where you went",
+          "Who you traveled with",
+          "What happened during the trip",
+          "And explain why it was memorable"
+        ]
+      },
+      "prepNotes": [
+        "Where: Da Lat by night bus",
+        "Who: 2 close university friends",
+        "What: sudden rain, rented motorbikes, misty pine hills",
+        "Why: unplanned laughter & unplugging from work"
+      ],
+      "sampleAnswer": "One trip that stands out vividly in my memory is a weekend getaway to the mountain town of Da Lat about two years ago with two close college friends. We took an overnight sleeper bus to save time and arrived at dawn in crisp, misty weather. Right after checking into a small wooden homestay, we rented scooters to explore pine-lined hills and local flower farms. Halfway up a winding road, we got caught in a sudden downpour and had to shelter at a tiny roadside stall drinking hot soy milk and eating grilled corn. Even though our itinerary went completely out the window, that spontaneous afternoon of laughing in the rain made the trip unforgettable because we finally unplugged from our phones and work stress.",
+      "usefulPhrases": [
+        "stands out vividly",
+        "crisp, misty weather",
+        "went out the window",
+        "unplugged from"
+      ],
+      "translationVi": "Chuyến đi in đậm trong ký ức tôi là chuyến cuối tuần lên Đà Lạt hai năm trước cùng hai người bạn đại học...",
+      "tips": [
+        "Mẹo kể chuyện Part 2: Kể một sự cố nhỏ bất ngờ (mưa bất chợt, lạc đường) sẽ làm bài nói có cảm xúc và tự nhiên hơn nhiều so với liệt kê lịch trình."
+      ]
+    },
+    {
+      "id": "ielts-sp-p2-04",
+      "part": "Part 2",
+      "topic": "A Piece of Technology You Rely On",
+      "bandTarget": "7.5+",
+      "cueCard": {
+        "prompt": "Describe a piece of technology you find indispensable in daily life.",
+        "bullets": [
+          "What it is",
+          "How long you have had it",
+          "What you use it for",
+          "And explain why it is important to you"
+        ]
+      },
+      "prepNotes": [
+        "Device: Noise-canceling wireless headphones",
+        "When: bought 18 months ago",
+        "Uses: focus at noisy cafes, podcasts on commute, calls",
+        "Why: boosts productivity & protects calm"
+      ],
+      "sampleAnswer": "A gadget I genuinely couldn't do without is my pair of noise-canceling wireless headphones, which I bought about a year and a half ago. At first, I hesitated because they were a bit pricey, but they turned out to be worth every penny. I use them almost continuously—blocking out café chatter when I'm writing reports, listening to English audiobooks on the bus, and taking clear client calls without background traffic noise. What makes them indispensable is how effortlessly they create a quiet bubble anywhere I go, helping me stay focused and less drained at the end of a busy workday.",
+      "usefulPhrases": [
+        "couldn't do without",
+        "worth every penny",
+        "create a quiet bubble",
+        "less drained"
+      ],
+      "translationVi": "Một thiết bị tôi thực sự không thể thiếu là chiếc tai nghe chống ồn không dây mua cách đây một năm rưỡi...",
+      "tips": [
+        "Mẹo chọn vật để miêu tả: Không nhất thiết phải nói về điện thoại/laptop — chọn tai nghe chống ồn hay đồng hồ thông minh dễ có ý độc đáo hơn."
+      ]
+    },
+    {
+      "id": "ielts-sp-p2-05",
+      "part": "Part 2",
+      "topic": "A Difficult Problem You Solved",
+      "bandTarget": "7.5+",
+      "cueCard": {
+        "prompt": "Describe a time when you successfully solved a difficult problem at work or school.",
+        "bullets": [
+          "What the problem was",
+          "When it happened",
+          "How you solved it",
+          "And explain how you felt afterward"
+        ]
+      },
+      "prepNotes": [
+        "Problem: broken projector 20 mins before client pitch",
+        "When: last quarter",
+        "Action: switched to PDF backup + screen-shared on laptops",
+        "Feeling: relieved & learned to always carry backups"
+      ],
+      "sampleAnswer": "A stressful situation I managed to turn around happened last quarter right before an important client presentation. About twenty minutes before the meeting, the conference room projector stopped displaying any signal, and IT couldn't fix the cable in time. Instead of panicking, I quickly exported our slide deck to a clean PDF, sent it to the clients' tablets, and set up two laptops facing the table so everyone could follow along clearly. The pitch went smoothly, and the client even praised how prepared we were. Afterward, I felt a huge wave of relief, and it taught me never to walk into a meeting without a backup plan.",
+      "usefulPhrases": [
+        "turn around",
+        "instead of panicking",
+        "follow along",
+        "a huge wave of relief"
+      ],
+      "translationVi": "Một tình huống căng thẳng tôi xử lý thành công là vào quý trước ngay trước buổi thuyết trình quan trọng với khách hàng...",
+      "tips": [
+        "Mẹo Part 2 tình huống: Dùng cấu trúc STAR ngắn gọn (Situation → Problem → Action → Result/Lesson)."
+      ]
+    },
+    {
+      "id": "ielts-sp-p3-02",
+      "part": "Part 3",
+      "topic": "Education & Online Learning",
+      "bandTarget": "7.5+",
+      "questions": [
+        {
+          "question": "Can online courses ever fully replace traditional classroom teachers?",
+          "sampleAnswer": "I don't think they can completely replace human teachers. Recorded videos are fantastic for delivering information at your own pace, but a good teacher notices when a student is confused, adapts on the spot, and keeps learners motivated.",
+          "usefulPhrases": [
+            "at your own pace",
+            "adapts on the spot",
+            "keeps learners motivated"
+          ],
+          "translationVi": "Tôi không nghĩ khóa học online thay thế hoàn toàn được giáo viên, vì giáo viên giỏi nhận ra lúc học sinh bối rối và truyền cảm hứng trực tiếp."
+        },
+        {
+          "question": "Why is lifelong learning becoming more important today?",
+          "sampleAnswer": "Mainly because industries are evolving faster than school curricula. A degree earned at twenty-two no longer guarantees a forty-year career, so continuously updating your skills is essential to stay employable.",
+          "usefulPhrases": [
+            "evolving faster than",
+            "stay employable",
+            "continuously updating"
+          ],
+          "translationVi": "Chủ yếu vì các ngành nghề thay đổi nhanh hơn chương trình học; một tấm bằng năm 22 tuổi không còn đảm bảo sự nghiệp 40 năm."
+        }
+      ],
+      "tips": [
+        "Mẹo Part 3 Education: Luôn đối chiếu 'truyền tải kiến thức' (AI/video làm tốt) vs 'truyền cảm hứng & tương tác' (con người làm tốt)."
+      ]
+    },
+    {
+      "id": "ielts-sp-p3-03",
+      "part": "Part 3",
+      "topic": "Urban Life vs. Countryside",
+      "bandTarget": "7.5+",
+      "questions": [
+        {
+          "question": "Why do so many young people move to big cities despite the high cost of living?",
+          "sampleAnswer": "It mostly comes down to career opportunities and social life. Major cities concentrate multinational companies, specialized hospitals, and networking events, so young graduates often view high rent as a short-term trade-off for faster career growth.",
+          "usefulPhrases": [
+            "comes down to",
+            "short-term trade-off",
+            "faster career growth"
+          ],
+          "translationVi": "Chủ yếu do cơ hội nghề nghiệp và đời sống xã hội; người trẻ coi tiền thuê nhà cao là sự đánh đổi ngắn hạn để phát triển sự nghiệp nhanh."
+        },
+        {
+          "question": "How can governments encourage people to live in smaller towns?",
+          "sampleAnswer": "Improving high-speed internet and commuter rail is key. Now that remote work is more common, people are happy to leave crowded cities if smaller towns offer reliable transit, good schools, and healthcare.",
+          "usefulPhrases": [
+            "commuter rail",
+            "reliable transit",
+            "is key"
+          ],
+          "translationVi": "Cải thiện internet tốc độ cao và đường sắt kết nối là chìa khóa; khi làm từ xa phổ biến, mọi người sẵn sàng về thị trấn nhỏ nếu có trường học và y tế tốt."
+        }
+      ],
+      "tips": [
+        "Mẹo Part 3 Urbanization: Dùng cụm 'It mostly comes down to...' để mở đầu câu trả lời rõ ý ngay lập tức."
+      ]
+    }
+  ]
+}

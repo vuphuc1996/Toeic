@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "1.0.0",
+  "purpose": "Lightweight IELTS & C1-C2 extension layer reusing existing TOEIC core datasets without duplicating data.",
+  "sharedCore": {
+    "vocabularyFiles": "data/vocabulary/[A-Z].json",
+    "reusableCefrLevels": [
+      "B2",
+      "C1"
+    ],
+    "grammarLessonsFile": "data/grammar/lessons.json",
+    "reusableGrammarIds": [
+      "toeic-subjunctive-mood",
+      "toeic-negative-inversion",
+      "toeic-causative-verbs",
+      "toeic-reduced-relative-clauses",
+      "toeic-participial-clauses",
+      "toeic-cleft-emphasis",
+      "toeic-noun-clauses-that-whether",
+      "toeic-cause-concession-prep-conj",
+      "toeic-future-perfect-continuous",
+      "toeic-quantity-expressions"
+    ],
+    "irregularVerbsFile": "data/verbs/irregular-verbs.json"
+  },
+  "bandToCefrMap": [
+    {
+      "band": "5.0-5.5",
+      "cefr": "B1-B2",
+      "focus": "Core grammar accuracy & foundational vocabulary"
+    },
+    {
+      "band": "6.0-6.5",
+      "cefr": "B2",
+      "focus": "Complex sentences, clear paragraphing, topic collocations"
+    },
+    {
+      "band": "7.0-8.0",
+      "cefr": "C1",
+      "focus": "Inversion, cleft sentences, C1 academic lexis, natural hedging"
+    },
+    {
+      "band": "8.5-9.0",
+      "cefr": "C2",
+      "focus": "Idiomatic precision, nuanced argumentation, zero systematic errors"
+    }
+  ],
+  "aiGradingRubrics": {
+    "writing": [
+      {
+        "criterion": "Task Achievement / Task Response",
+        "weight": 0.25,
+        "tip": "Trả lời đủ mọi vế của đề bài; Task 1 phải có Overview rõ xu hướng chính."
+      },
+      {
+        "criterion": "Coherence & Cohesion",
+        "weight": 0.25,
+        "tip": "Mỗi đoạn 1 ý chính; dùng từ nối tự nhiên (Consequently, In contrast) thay vì lạm dụng."
+      },
+      {
+        "criterion": "Lexical Resource",
+        "weight": 0.25,
+        "tip": "Dùng đúng collocation C1-C2 và paraphrase từ khóa đề bài."
+      },
+      {
+        "criterion": "Grammatical Range & Accuracy",
+        "weight": 0.25,
+        "tip": "Kết hợp câu đơn, câu ghép, mệnh đề quan hệ rút gọn và đảo ngữ."
+      }
+    ],
+    "speaking": [
+      {
+        "criterion": "Fluency & Coherence",
+        "weight": 0.25,
+        "tip": "Nói liên tục theo công thức A-R-E (Answer - Reason - Example), tránh ngập ngừng lâu."
+      },
+      {
+        "criterion": "Lexical Resource",
+        "weight": 0.25,
+        "tip": "Ưu tiên cụm từ tự nhiên (collocations) hơn là nhồi từ vựng lạ."
+      },
+      {
+        "criterion": "Grammatical Range & Accuracy",
+        "weight": 0.25,
+        "tip": "Chú ý chia đúng thì quá khứ/hiện tại hoàn thành khi kể chuyện ở Part 2."
+      },
+      {
+        "criterion": "Pronunciation",
+        "weight": 0.25,
+        "tip": "Nhấn đúng trọng âm từ, nối âm tự nhiên và giữ ngữ điệu lên xuống rõ ý."
+      }
+    ]
+  }
+}

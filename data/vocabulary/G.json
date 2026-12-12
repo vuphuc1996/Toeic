@@ -3,6 +3,216 @@
   "letter": "G",
   "words": [
     {
+      "id": "gadget-n",
+      "word": "gadget",
+      "phonetic": {
+        "us": "/ˈɡædʒ.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thiết bị nhỏ; tiện ích",
+          "definition_en": "a small mechanical or electronic device",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The compact scanning gadget fits in any technician's pocket.",
+          "vi": "Thiết bị quét nhỏ gọn này vừa vặn trong túi áo của mọi kỹ thuật viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “thiết bị nhỏ; tiện ích” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "gain-v",
+      "word": "gain",
+      "phonetic": {
+        "us": "/ɡeɪn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đạt được; thu được; tăng thêm",
+          "definition_en": "to obtain or secure something wanted or desirable",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "gain",
+        "vs_es": "gains",
+        "v2": "gained",
+        "v3": "gained",
+        "ving": "gaining"
+      },
+      "examples": [
+        {
+          "en": "Our brand gained significant market share in northern Vietnam.",
+          "vi": "Thương hiệu của chúng tôi đã giành được thị phần đáng kể tại miền Bắc Việt Nam.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đạt được; thu được; tăng thêm” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "gala-n",
+      "word": "gala",
+      "phonetic": {
+        "us": "/ˈɡeɪ.lə/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tiệc lớn; lễ kỷ niệm",
+          "definition_en": "a social occasion with special entertainments or performances",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Over three hundred partners attended the anniversary gala.",
+          "vi": "Hơn ba trăm đối tác đã tham dự đêm tiệc kỷ niệm thành lập.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tiệc lớn; lễ kỷ niệm” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "galvanize-v",
+      "word": "galvanize",
+      "phonetic": {
+        "us": "/ˈɡæl.və.naɪz/",
+        "uk": "/ˈɡæl.və.naɪz/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "thúc đẩy mạnh mẽ, kích thích hành động",
+          "definition_en": "thúc đẩy mạnh mẽ, kích thích hành động"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The award galvanized staff to aim even higher.",
+          "vi": "Giải thưởng thúc đẩy nhân viên đặt mục tiêu cao hơn."
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Đuôi -ize là động từ.",
+      "verb_forms": {
+        "v1": "galvanize",
+        "v2": "galvanized",
+        "v3": "galvanized",
+        "ving": "galvanizing",
+        "vs": "galvanizes"
+      }
+    },
+    {
+      "id": "gap-n",
+      "word": "gap",
+      "phonetic": {
+        "us": "/ɡæp/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoảng cách; khoảng trống",
+          "definition_en": "a break or hole in an object or between two things",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Training workshops help close the digital skills gap.",
+          "vi": "Các buổi hội thảo đào tạo giúp thu hẹp khoảng cách kỹ năng số.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “khoảng cách; khoảng trống” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "garner-v",
+      "word": "garner",
+      "phonetic": {
+        "us": "/ˈɡɑːr.nər/",
+        "uk": "/ˈɡɑːr.nər/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "thu hút, giành được (sự ủng hộ)",
+          "definition_en": "thu hút, giành được (sự ủng hộ)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The eco-line garnered positive customer reviews.",
+          "vi": "Dòng sản phẩm xanh thu hút nhiều đánh giá tích cực."
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Hay đi với 'support / praise / attention / reviews'.",
+      "verb_forms": {
+        "v1": "garner",
+        "v2": "garnered",
+        "v3": "garnered",
+        "ving": "garnering",
+        "vs": "garners"
+      }
+    },
+    {
       "id": "gather-v",
       "word": "gather",
       "phonetic": {
@@ -50,6 +260,114 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "gauge-v",
+      "word": "gauge",
+      "phonetic": {
+        "us": "/ɡeɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đo lường; đánh giá",
+          "definition_en": "to estimate or determine the magnitude, amount, or volume of",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "gauge",
+        "vs_es": "gauges",
+        "v2": "gauged",
+        "v3": "gauged",
+        "ving": "gauging"
+      },
+      "examples": [
+        {
+          "en": "Post-event surveys gauge attendee satisfaction accurately.",
+          "vi": "Khảo sát sau sự kiện giúp đánh giá chính xác mức độ hài lòng của người tham dự.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “đo lường; đánh giá” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "gear-n",
+      "word": "gear",
+      "phonetic": {
+        "us": "/ɡɪr/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thiết bị; dụng cụ; bánh răng",
+          "definition_en": "equipment or apparatus used for a particular purpose",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Workers must wear protective gear inside the assembly bay.",
+          "vi": "Công nhân phải mang thiết bị bảo hộ bên trong khu vực lắp ráp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “thiết bị; dụng cụ; bánh răng” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "general-adj",
+      "word": "general",
+      "phonetic": {
+        "us": "/ˈdʒen.ər.əl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "chung; tổng quát",
+          "definition_en": "affecting or concerning all or most people, places, or things",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The general manager will open the quarterly town hall.",
+          "vi": "Tổng giám đốc sẽ khai mạc buổi họp toàn thể quý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “chung; tổng quát” gắn với ngữ cảnh công việc."
     },
     {
       "id": "generate-v",
@@ -128,6 +446,277 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "generous-adj",
+      "word": "generous",
+      "phonetic": {
+        "us": "/ˈdʒen.ər.əs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "hào phóng; rộng rãi",
+          "definition_en": "showing a readiness to give more of something than is necessary",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The firm offers a generous annual training allowance.",
+          "vi": "Công ty cung cấp khoản trợ cấp đào tạo hằng năm rất hào phóng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “hào phóng; rộng rãi” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "genuine-adj",
+      "word": "genuine",
+      "phonetic": {
+        "us": "/ˈdʒen.ju.ɪn/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "chính hãng; chân thật",
+          "definition_en": "truly what something is said to be; authentic",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHOPPING",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Scan the QR code to verify that the spare part is genuine.",
+          "vi": "Quét mã QR để xác minh phụ tùng là hàng chính hãng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “chính hãng; chân thật” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "gesture-n",
+      "word": "gesture",
+      "phonetic": {
+        "us": "/ˈdʒes.tʃər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "cử chỉ; động thái thiện chí",
+          "definition_en": "a movement or action performed to express an intention",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Waiving the late fee was a goodwill gesture toward the client.",
+          "vi": "Miễn phí trễ hạn là một động thái thiện chí dành cho khách hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “cử chỉ; động thái thiện chí” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "giant-adj",
+      "word": "giant",
+      "phonetic": {
+        "us": "/ˈdʒaɪ.ənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "khổng lồ; rất lớn",
+          "definition_en": "of very great size or force; huge",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A giant digital billboard overlooks the main highway.",
+          "vi": "Một bảng quảng cáo kỹ thuật số khổng lồ hướng ra tuyến cao tốc chính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “khổng lồ; rất lớn” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "gist-n",
+      "word": "gist",
+      "phonetic": {
+        "us": "/dʒɪst/",
+        "uk": "/dʒɪst/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "ý chính, nội dung cốt lõi",
+          "definition_en": "ý chính, nội dung cốt lõi"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Read the abstract to get the gist of the study.",
+          "vi": "Đọc tóm tắt để nắm ý chính của nghiên cứu."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "EDUCATION"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Cụm cố định: 'get the gist of'."
+    },
+    {
+      "id": "glance-v",
+      "word": "glance",
+      "phonetic": {
+        "us": "/ɡlæns/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "liếc nhìn; xem qua nhanh",
+          "definition_en": "to take a brief or hurried look",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "glance",
+        "vs_es": "glances",
+        "v2": "glanced",
+        "v3": "glanced",
+        "ving": "glancing"
+      },
+      "examples": [
+        {
+          "en": "Executives glance at the dashboard summary each morning.",
+          "vi": "Ban điều hành xem lướt qua bản tóm tắt số liệu mỗi sáng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “liếc nhìn; xem qua nhanh” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "global-adj",
+      "word": "global",
+      "phonetic": {
+        "us": "/ˈɡloʊ.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "toàn cầu",
+          "definition_en": "relating to the whole world; worldwide",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Global supply chains require resilient backup suppliers.",
+          "vi": "Chuỗi cung ứng toàn cầu đòi hỏi các nhà cung cấp dự phòng linh hoạt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “toàn cầu” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "gloss-v",
+      "word": "gloss",
+      "phonetic": {
+        "us": "/ɡlɑːs/",
+        "uk": "/ɡlɑːs/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "lướt qua, che đậy sơ sài",
+          "definition_en": "lướt qua, che đậy sơ sài"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Do not gloss over budget risks in the report.",
+          "vi": "Đừng lướt qua các rủi ro ngân sách trong báo cáo."
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "MEETING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Cụm động từ: 'gloss over + vấn đề'.",
+      "verb_forms": {
+        "v1": "gloss",
+        "v2": "glossed",
+        "v3": "glossed",
+        "ving": "glossing",
+        "vs": "glosses"
+      }
     },
     {
       "id": "goal-n",
@@ -210,6 +799,333 @@
       ]
     },
     {
+      "id": "goodwill-n",
+      "word": "goodwill",
+      "phonetic": {
+        "us": "/ɡʊdˈwɪl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lợi thế thương mại; giá trị vô hình gắn với uy tín, khách hàng hoặc khả năng sinh lợi của doanh nghiệp",
+          "definition_en": "the value of a business's reputation and other intangible advantages, especially in accounting",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The acquisition price included goodwill arising from the target company's strong customer relationships.",
+          "vi": "Giá mua lại bao gồm lợi thế thương mại phát sinh từ mối quan hệ khách hàng vững chắc của công ty mục tiêu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "recognize goodwill",
+        "goodwill impairment",
+        "goodwill valuation"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "govern-v",
+      "word": "govern",
+      "phonetic": {
+        "us": "/ˈɡʌv.ərn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "quản lý; chi phối; điều chỉnh",
+          "definition_en": "to conduct the policy, actions, and affairs of an organization",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "govern",
+        "vs_es": "governs",
+        "v2": "governed",
+        "v3": "governed",
+        "ving": "governing"
+      },
+      "examples": [
+        {
+          "en": "Strict privacy rules govern how we store customer records.",
+          "vi": "Các quy định bảo mật nghiêm ngặt chi phối cách chúng tôi lưu trữ hồ sơ khách hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “quản lý; chi phối; điều chỉnh” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "grade-n",
+      "word": "grade",
+      "phonetic": {
+        "us": "/ɡreɪd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "cấp bậc; hạng chất lượng",
+          "definition_en": "a particular level of rank, quality, proficiency, or value",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Only food-grade packaging is approved for cold-chain shipping.",
+          "vi": "Chỉ bao bì đạt chuẩn thực phẩm mới được phê duyệt cho vận chuyển chuỗi lạnh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “cấp bậc; hạng chất lượng” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "gradual-adj",
+      "word": "gradual",
+      "phonetic": {
+        "us": "/ˈɡrædʒ.u.əl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dần dần; từng bước",
+          "definition_en": "taking place or progressing slowly or by degrees",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "We expect a gradual recovery in freight rates next quarter.",
+          "vi": "Chúng tôi kỳ vọng giá cước vận tải sẽ phục hồi dần vào quý tới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “dần dần; từng bước” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "grant-v",
+      "word": "grant",
+      "phonetic": {
+        "us": "/ɡrænt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cấp; trao; đồng ý cho",
+          "definition_en": "to agree to give or allow something requested",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "grant",
+        "vs_es": "grants",
+        "v2": "granted",
+        "v3": "granted",
+        "ving": "granting"
+      },
+      "examples": [
+        {
+          "en": "IT administrators grant folder access based on job role.",
+          "vi": "Quản trị viên CNTT cấp quyền truy cập thư mục dựa theo vai trò công việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cấp; trao; đồng ý cho” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "grasp-v",
+      "word": "grasp",
+      "phonetic": {
+        "us": "/ɡræsp/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nắm bắt; hiểu rõ",
+          "definition_en": "to seize and hold firmly; to comprehend fully",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "EDUCATION",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "grasp",
+        "vs_es": "grasps",
+        "v2": "grasped",
+        "v3": "grasped",
+        "ving": "grasping"
+      },
+      "examples": [
+        {
+          "en": "New hires quickly grasp the barcode-scanning workflow.",
+          "vi": "Nhân viên mới nhanh chóng nắm bắt quy trình quét mã vạch.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “nắm bắt; hiểu rõ” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "grateful-adj",
+      "word": "grateful",
+      "phonetic": {
+        "us": "/ˈɡreɪt.fəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "biết ơn; trân trọng",
+          "definition_en": "feeling or showing an appreciation of kindness",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "We are grateful for your prompt feedback on the prototype.",
+          "vi": "Chúng tôi trân trọng phản hồi kịp thời của bạn về bản mẫu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “biết ơn; trân trọng” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "gravity-n",
+      "word": "gravity",
+      "phonetic": {
+        "us": "/ˈɡræv.ə.ti/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tính nghiêm trọng; tầm quan trọng",
+          "definition_en": "extreme or alarming importance; seriousness",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The safety audit highlighted the gravity of blocked fire exits.",
+          "vi": "Đợt kiểm toán an toàn nhấn mạnh mức độ nghiêm trọng của việc chắn lối thoát hiểm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “tính nghiêm trọng; tầm quan trọng” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "grid-n",
+      "word": "grid",
+      "phonetic": {
+        "us": "/ɡrɪd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "mạng lưới; lưới điện; bảng lưới",
+          "definition_en": "a network of lines or power supply cables",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Backup generators keep the data center independent of the city grid.",
+          "vi": "Máy phát dự phòng giúp trung tâm dữ liệu độc lập với lưới điện thành phố.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “mạng lưới; lưới điện; bảng lưới” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "grievance-n",
       "word": "grievance",
       "phonetic": {
@@ -248,7 +1164,7 @@
       "id": "grievance-procedure-n",
       "word": "grievance procedure",
       "phonetic": {
-        "us": ""
+        "us": "/ˈɡriː.vəns prəˈsiː.dʒər/"
       },
       "senses": [
         {
@@ -277,6 +1193,148 @@
         "formal grievance procedure"
       ],
       "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "gross-adj",
+      "word": "gross",
+      "phonetic": {
+        "us": "/ɡroʊs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tổng (chưa trừ khấu trừ)",
+          "definition_en": "without deduction of tax or other contributions; total",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Gross quarterly revenue rose fourteen percent year over year.",
+          "vi": "Tổng doanh thu quý tăng mười bốn phần trăm so với cùng kỳ năm ngoái.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “tổng (chưa trừ khấu trừ)” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "gross-margin-n",
+      "word": "gross margin",
+      "phonetic": {
+        "us": "/ɡroʊs ˈmɑːr.dʒɪn/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "biên lợi nhuận gộp",
+          "definition_en": "the difference between net sales revenue and direct production costs, often expressed as a percentage",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Lower packaging material prices lifted the division's gross margin by two percent.",
+          "vi": "Giá vật liệu đóng gói giảm đã nâng biên lợi nhuận gộp của bộ phận lên hai phần trăm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "gross margin percentage",
+        "improve gross margin",
+        "quarterly gross margin"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "ground-n",
+      "word": "ground",
+      "phonetic": {
+        "us": "/ɡraʊnd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "mặt đất; cơ sở; lý do",
+          "definition_en": "the solid surface of the earth; valid reason or basis",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Safety violations are grounds for immediate contract suspension.",
+          "vi": "Vi phạm an toàn là cơ sở để đình chỉ hợp đồng ngay lập tức.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “mặt đất; cơ sở; lý do” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "groundskeeping-n",
+      "word": "groundskeeping",
+      "phonetic": {
+        "us": "/ˈɡraʊndzˌkiː.pɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "công tác chăm sóc khuôn viên",
+          "definition_en": "the work of maintaining lawns, trees, shrubs, paths, and other outdoor areas around a property",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The groundskeeping team will trim the hedges before the site visit.",
+          "vi": "Đội chăm sóc khuôn viên sẽ cắt tỉa hàng rào cây trước chuyến kiểm tra địa điểm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "groundskeeping services",
+        "groundskeeping team",
+        "groundskeeping contract"
+      ],
+      "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -339,6 +1397,44 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "guarantor-n",
+      "word": "guarantor",
+      "phonetic": {
+        "us": "/ˌɡer.ə nˈtɔːr/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người hoặc tổ chức bảo lãnh khoản vay",
+          "definition_en": "a person or organization that promises to repay a loan if the original borrower cannot pay it back",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The bank requires a guarantor before approving the applicant's loan.",
+          "vi": "Ngân hàng yêu cầu người bảo lãnh trước khi phê duyệt khoản vay của người nộp đơn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "act as a guarantor",
+        "guarantor for a loan",
+        "require a guarantor"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for the finance sense"
     },
     {
       "id": "guest-n",
@@ -433,7 +1529,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A1",
+          "meaning_vi": "hướng dẫn; hướng dẫn viên",
+          "definition_en": "information that helps someone or a person who leads",
+          "synonyms": [
+            "manual",
+            "direct"
+          ],
+          "antonyms": [
+            "mislead"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A1",
           "meaning_vi": "hướng dẫn; hướng dẫn viên",
           "definition_en": "information that helps someone or a person who leads",
@@ -515,41 +1624,6 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "groundskeeping-n",
-      "word": "groundskeeping",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "công tác chăm sóc khuôn viên",
-          "definition_en": "the work of maintaining lawns, trees, shrubs, paths, and other outdoor areas around a property",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "CONSTRUCTION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The groundskeeping team will trim the hedges before the site visit.",
-          "vi": "Đội chăm sóc khuôn viên sẽ cắt tỉa hàng rào cây trước chuyến kiểm tra địa điểm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "groundskeeping services",
-        "groundskeeping team",
-        "groundskeeping contract"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "gutter-n",
       "word": "gutter",
       "phonetic": {
@@ -587,114 +1661,61 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "gross-margin-n",
-      "word": "gross margin",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "biên lợi nhuận gộp",
-          "definition_en": "the difference between net sales revenue and direct production costs, often expressed as a percentage",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "MARKETING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Lower packaging material prices lifted the division's gross margin by two percent.",
-          "vi": "Giá vật liệu đóng gói giảm đã nâng biên lợi nhuận gộp của bộ phận lên hai phần trăm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "gross margin percentage",
-        "improve gross margin",
-        "quarterly gross margin"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "guarantor-n",
-      "word": "guarantor",
+      "id": "glean-v",
+      "word": "glean",
       "phonetic": {
-        "us": "/ˌɡer.ə nˈtɔːr/"
+        "us": "/ɡliːn/",
+        "uk": "/ɡliːn/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "người hoặc tổ chức bảo lãnh khoản vay",
-          "definition_en": "a person or organization that promises to repay a loan if the original borrower cannot pay it back",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "verb",
+          "meaning_vi": "thu thập từng chút thông tin",
+          "definition_en": "Extract information from various sources."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We gleaned insights from exit interviews.",
+          "vi": "Chúng tôi thu thập thông tin từ phỏng vấn nghỉ việc."
         }
       ],
       "topics": [
-        "FINANCE",
-        "BANKING",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The bank requires a guarantor before approving the applicant's loan.",
-          "vi": "Ngân hàng yêu cầu người bảo lãnh trước khi phê duyệt khoản vay của người nộp đơn.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "act as a guarantor",
-        "guarantor for a loan",
-        "require a guarantor"
+        "HR"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for the finance sense"
+      "tips": "Mẹo: Glean + insights/data.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "goodwill-n",
-      "word": "goodwill",
+      "id": "gratuitous-a",
+      "word": "gratuitous",
       "phonetic": {
-        "us": "/ɡʊdˈwɪl/"
+        "us": "/ɡrəˈtjuːɪtəs/",
+        "uk": "/ɡrəˈtjuːɪtəs/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "lợi thế thương mại; giá trị vô hình gắn với uy tín, khách hàng hoặc khả năng sinh lợi của doanh nghiệp",
-          "definition_en": "the value of a business's reputation and other intangible advantages, especially in accounting",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "adjective",
+          "meaning_vi": "vô cớ, không cần thiết",
+          "definition_en": "Uncalled for; lacking good reason."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Avoid gratuitous jargon in memos.",
+          "vi": "Tránh thuật ngữ thừa thãi trong thông báo."
         }
       ],
       "topics": [
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The acquisition price included goodwill arising from the target company's strong customer relationships.",
-          "vi": "Giá mua lại bao gồm lợi thế thương mại phát sinh từ mối quan hệ khách hàng vững chắc của công ty mục tiêu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "recognize goodwill",
-        "goodwill impairment",
-        "goodwill valuation"
+        "COMMUNICATION"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "tips": "Mẹo: Gratuitous = unnecessary.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 46
 }

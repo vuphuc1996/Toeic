@@ -89,6 +89,232 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "jargon-n",
+      "word": "jargon",
+      "phonetic": {
+        "us": "/ˈdʒɑːr.ɡən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thuật ngữ chuyên ngành",
+          "definition_en": "special words or expressions used by a profession that are difficult for others to understand",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Avoid technical jargon when writing guides for new customers.",
+          "vi": "Hãy tránh dùng thuật ngữ chuyên ngành khó hiểu khi viết hướng dẫn cho khách mới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “thuật ngữ chuyên ngành” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "jeopardize-v",
+      "word": "jeopardize",
+      "phonetic": {
+        "us": "/ˈdʒep.ɚ.daɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "gây nguy hại; đe dọa đến",
+          "definition_en": "to put an agreement, project, or reputation at risk of harm or failure",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "LEGAL",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "jeopardize",
+        "vs_es": "jeopardizes",
+        "v2": "jeopardized",
+        "v3": "jeopardized",
+        "ving": "jeopardizing"
+      },
+      "examples": [
+        {
+          "en": "Repeated shipping delays could jeopardize our long-term partnership with the overseas retailer.",
+          "vi": "Việc giao hàng chậm trễ nhiều lần có thể gây nguy hại cho mối quan hệ đối tác dài hạn của chúng ta với nhà bán lẻ nước ngoài.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "jeopardize a deal",
+        "jeopardize safety",
+        "jeopardize a timeline"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "job-description-n",
+      "word": "job description",
+      "phonetic": {
+        "us": "/ˈdʒɑːb dɪˌskrɪp.ʃ ə n/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bản mô tả công việc",
+          "definition_en": "a written summary of the duties, responsibilities, and qualifications required for a job",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The job description lists the required qualifications and daily responsibilities.",
+          "vi": "Bản mô tả công việc liệt kê các tiêu chuẩn cần có và trách nhiệm hằng ngày.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "write a job description",
+        "job description template",
+        "detailed job description"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "job-fair-n",
+      "word": "job fair",
+      "phonetic": {
+        "us": "/dʒɑːb fer/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ngày hội việc làm, hội chợ nghề nghiệp",
+          "definition_en": "an organized event where job seekers meet corporate recruiters and submit resumes to various employers",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Human resources representatives attended the university job fair to recruit graduating engineering students.",
+          "vi": "Đại diện phòng nhân sự đã tham dự ngày hội việc làm của trường đại học để tuyển dụng sinh viên tốt nghiệp ngành kỹ thuật.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "annual job fair",
+        "attend a job fair",
+        "university job fair"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "job-rotation-n",
+      "word": "job rotation",
+      "phonetic": {
+        "us": "/dʒɑːb roʊˈteɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "luân chuyển công việc định kỳ",
+          "definition_en": "the structured lateral transfer of staff members among different departments or roles to broaden professional competence",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The management trainee curriculum incorporates job rotation across finance, sales, and supply chain operations.",
+          "vi": "Chương trình đào tạo quản trị viên tập sự kết hợp luân chuyển công việc qua các bộ phận tài chính, bán hàng và chuỗi cung ứng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "job rotation program",
+        "implement job rotation",
+        "department job rotation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "job-shadowing-n",
+      "word": "job shadowing",
+      "phonetic": {
+        "us": "/dʒɑːb ˈʃæd.oʊ.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quan sát công việc thực tế cùng nhân viên giàu kinh nghiệm",
+          "definition_en": "a workplace training method in which a trainee observes an experienced staff member during daily tasks",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "EDUCATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "New support agents spend two mornings in job shadowing before handling live calls.",
+          "vi": "Nhân viên hỗ trợ mới dành hai buổi sáng quan sát công việc thực tế trước khi tự tiếp nhận cuộc gọi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "job shadowing program",
+        "arrange job shadowing",
+        "job shadowing session"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "join-v",
       "word": "join",
       "phonetic": {
@@ -136,6 +362,78 @@
       ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "joint-adj",
+      "word": "joint",
+      "phonetic": {
+        "us": "/dʒɔɪnt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "chung; liên kết",
+          "definition_en": "shared, held, or made by two or more people or organizations",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Both firms issued a joint statement announcing the partnership.",
+          "vi": "Hai công ty đã ra tuyên bố chung công bố quan hệ đối tác.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “chung; liên kết” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "jointly-adv",
+      "word": "jointly",
+      "phonetic": {
+        "us": "/ˈdʒɔɪnt.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "cùng nhau; liên kết",
+          "definition_en": "together by two or more people, teams, or organizations sharing effort or responsibility",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MEETING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Both engineering firms jointly designed the solar roof installed at our logistics hub.",
+          "vi": "Cả hai công ty kỹ thuật đã cùng nhau thiết kế hệ thống mái năng lượng mặt trời lắp đặt tại trung tâm hậu cần của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "jointly develop",
+        "jointly manage",
+        "jointly hosted by"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "journal-n",
@@ -216,6 +514,140 @@
       ]
     },
     {
+      "id": "judge-v",
+      "word": "judge",
+      "phonetic": {
+        "us": "/dʒʌdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đánh giá; xét xử",
+          "definition_en": "to form an opinion or conclusion about",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "judge",
+        "vs_es": "judges",
+        "v2": "judged",
+        "v3": "judged",
+        "ving": "judging"
+      },
+      "examples": [
+        {
+          "en": "Panelists judge startup pitches on feasibility and market fit.",
+          "vi": "Ban giám khảo đánh giá các bài thuyết trình khởi nghiệp dựa trên tính khả thi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đánh giá; xét xử” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "judicial-adj",
+      "word": "judicial",
+      "phonetic": {
+        "us": "/dʒuːˈdɪʃ.əl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thuộc tư pháp; tòa án",
+          "definition_en": "of, by, or appropriate to a court or judge",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Arbitration often resolves disputes faster than judicial proceedings.",
+          "vi": "Trọng tài thương mại thường giải quyết tranh chấp nhanh hơn thủ tục tòa án.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “thuộc tư pháp; tòa án” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "junction-n",
+      "word": "junction",
+      "phonetic": {
+        "us": "/ˈdʒʌŋk.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giao lộ; điểm nối",
+          "definition_en": "a point where two or more things are joined",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TRANSPORT",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The distribution center sits near a major highway junction.",
+          "vi": "Trung tâm phân phối nằm gần một nút giao cao tốc lớn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “giao lộ; điểm nối” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "juncture-n",
+      "word": "juncture",
+      "phonetic": {
+        "us": "/ˈdʒʌŋk.tʃər/",
+        "uk": "/ˈdʒʌŋk.tʃər/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "thời điểm then chốt",
+          "definition_en": "thời điểm then chốt"
+        }
+      ],
+      "examples": [
+        {
+          "en": "At this juncture, cutting costs is essential.",
+          "vi": "Tại thời điểm then chốt này, cắt giảm chi phí là thiết yếu."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "TIME"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Cụm cố định: 'at this juncture' = vào lúc này."
+    },
+    {
       "id": "junior-adj",
       "word": "junior",
       "cefr_level": "A2",
@@ -225,7 +657,20 @@
       },
       "senses": [
         {
-          "pos": "adj/n",
+          "pos": "adj",
+          "cefr_level": "A2",
+          "meaning_vi": "cấp dưới; ít thâm niên",
+          "definition_en": "having a lower rank or less experience",
+          "synonyms": [
+            "entry-level",
+            "lower-ranking"
+          ],
+          "antonyms": [
+            "senior"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "cấp dưới; ít thâm niên",
           "definition_en": "having a lower rank or less experience",
@@ -333,228 +778,39 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "job-shadowing-n",
-      "word": "job shadowing",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quan sát công việc thực tế cùng nhân viên giàu kinh nghiệm",
-          "definition_en": "a workplace training method in which a trainee observes an experienced staff member during daily tasks",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "EDUCATION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "New support agents spend two mornings in job shadowing before handling live calls.",
-          "vi": "Nhân viên hỗ trợ mới dành hai buổi sáng quan sát công việc thực tế trước khi tự tiếp nhận cuộc gọi.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "job shadowing program",
-        "arrange job shadowing",
-        "job shadowing session"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "job-fair-n",
-      "word": "job fair",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "ngày hội việc làm, hội chợ nghề nghiệp",
-          "definition_en": "an organized event where job seekers meet corporate recruiters and submit resumes to various employers",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "A2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "CAREER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Human resources representatives attended the university job fair to recruit graduating engineering students.",
-          "vi": "Đại diện phòng nhân sự đã tham dự ngày hội việc làm của trường đại học để tuyển dụng sinh viên tốt nghiệp ngành kỹ thuật.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "annual job fair",
-        "attend a job fair",
-        "university job fair"
-      ],
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "job-rotation-n",
-      "word": "job rotation",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "luân chuyển công việc định kỳ",
-          "definition_en": "the structured lateral transfer of staff members among different departments or roles to broaden professional competence",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "CAREER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The management trainee curriculum incorporates job rotation across finance, sales, and supply chain operations.",
-          "vi": "Chương trình đào tạo quản trị viên tập sự kết hợp luân chuyển công việc qua các bộ phận tài chính, bán hàng và chuỗi cung ứng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "job rotation program",
-        "implement job rotation",
-        "department job rotation"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "job-description-n",
-      "word": "job description",
+      "id": "juvenile-adj",
+      "word": "juvenile",
       "phonetic": {
-        "us": "/ˈdʒɑːb dɪˌskrɪp.ʃ ə n/"
+        "us": "/ˈdʒuː.və.nəl/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "bản mô tả công việc",
-          "definition_en": "a written summary of the duties, responsibilities, and qualifications required for a job",
+          "pos": "adj",
+          "meaning_vi": "non nớt; thuộc thanh thiếu niên",
+          "definition_en": "for or relating to young people; immature",
           "synonyms": [],
           "antonyms": [],
-          "cefr_level": "B1"
+          "cefr_level": "C1"
         }
       ],
       "topics": [
-        "HR",
-        "CAREER"
+        "EDUCATION",
+        "COMMUNICATION"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "The job description lists the required qualifications and daily responsibilities.",
-          "vi": "Bản mô tả công việc liệt kê các tiêu chuẩn cần có và trách nhiệm hằng ngày.",
+          "en": "Keep tone professional and avoid juvenile jokes in client emails.",
+          "vi": "Hãy giữ giọng văn chuyên nghiệp và tránh đùa cợt thiếu chín chắn trong email khách hàng.",
           "sense_index": 0
         }
       ],
-      "collocations": [
-        "write a job description",
-        "job description template",
-        "detailed job description"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "jeopardize-v",
-      "word": "jeopardize",
-      "phonetic": {
-        "us": "/ˈdʒep.ɚ.daɪz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "gây nguy hại; đe dọa đến",
-          "definition_en": "to put an agreement, project, or reputation at risk of harm or failure",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "LEGAL",
-        "QUALITY"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "jeopardize",
-        "vs_es": "jeopardizes",
-        "v2": "jeopardized",
-        "v3": "jeopardized",
-        "ving": "jeopardizing"
-      },
-      "examples": [
-        {
-          "en": "Repeated shipping delays could jeopardize our long-term partnership with the overseas retailer.",
-          "vi": "Việc giao hàng chậm trễ nhiều lần có thể gây nguy hại cho mối quan hệ đối tác dài hạn của chúng ta với nhà bán lẻ nước ngoài.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "jeopardize a deal",
-        "jeopardize safety",
-        "jeopardize a timeline"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "jointly-adv",
-      "word": "jointly",
-      "phonetic": {
-        "us": "/ˈdʒɔɪnt.li/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "meaning_vi": "cùng nhau; liên kết",
-          "definition_en": "together by two or more people, teams, or organizations sharing effort or responsibility",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "MEETING",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Both engineering firms jointly designed the solar roof installed at our logistics hub.",
-          "vi": "Cả hai công ty kỹ thuật đã cùng nhau thiết kế hệ thống mái năng lượng mặt trời lắp đặt tại trung tâm hậu cần của chúng tôi.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "jointly develop",
-        "jointly manage",
-        "jointly hosted by"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “non nớt; thuộc thanh thiếu niên” gắn với ngữ cảnh công việc."
     }
-  ]
+  ],
+  "total": 21
 }

@@ -3,6 +3,40 @@
   "letter": "U",
   "words": [
     {
+      "id": "ultimate-adj",
+      "word": "ultimate",
+      "phonetic": {
+        "us": "/ˈʌl.tɪ.mət/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "cuối cùng; tối hậu",
+          "definition_en": "being or happening at the end of a process; final",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Our ultimate aim is zero defects across all assembly lines.",
+          "vi": "Mục tiêu cuối cùng của chúng tôi là không còn lỗi trên mọi dây chuyền lắp ráp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “cuối cùng; tối hậu” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "unable-adj",
       "word": "unable",
       "cefr_level": "A2",
@@ -81,6 +115,165 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "unanimously-adv",
+      "word": "unanimously",
+      "phonetic": {
+        "us": "/juːˈnæn.ə.məs.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "nhất trí; đồng thuận hoàn toàn 100%",
+          "definition_en": "in a way that is agreed upon or supported by everyone involved without opposition",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The board of directors voted unanimously to approve the expansion budget for Southeast Asian operations.",
+          "vi": "Hội đồng quản trị đã bỏ phiếu nhất trí thông qua ngân sách mở rộng cho các hoạt động tại khu vực Đông Nam Á.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "voted unanimously",
+        "unanimously agreed",
+        "unanimously approved"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "unbiased-adj",
+      "word": "unbiased",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˌʌn.ˈbaɪ.əst/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "B2",
+          "meaning_vi": "khách quan; không thiên lệch",
+          "definition_en": "fair, neutral, and free from personal prejudice when evaluating facts or people",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "HR",
+        "QUALITY"
+      ],
+      "word_family": [
+        {
+          "word": "bias",
+          "pos": "n/v",
+          "meaning_vi": "thiên kiến; sự thiên vị; làm thiên lệch"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "External consultants provided an unbiased review of our safety procedures.",
+          "vi": "Các chuyên gia tư vấn độc lập đã đưa ra đánh giá khách quan về quy trình an toàn của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "unbiased review",
+        "unbiased feedback",
+        "remain unbiased"
+      ]
+    },
+    {
+      "id": "uncover-v",
+      "word": "uncover",
+      "phonetic": {
+        "us": "/ʌnˈkʌv.ər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phát hiện ra; phanh phui",
+          "definition_en": "to discover something previously secret or unknown",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "uncover",
+        "vs_es": "uncovers",
+        "v2": "uncovered",
+        "v3": "uncovered",
+        "ving": "uncovering"
+      },
+      "examples": [
+        {
+          "en": "Internal audits help uncover duplicate vendor invoices early.",
+          "vi": "Kiểm toán nội bộ giúp phát hiện sớm các hóa đơn nhà cung cấp bị trùng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “phát hiện ra; phanh phui” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "underfunded-adj",
+      "word": "underfunded",
+      "phonetic": {
+        "us": "/ˌʌn.dɚˈfʌn.dɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thiếu vốn; không được cấp đủ nguồn tài chính để hoạt động hiệu quả",
+          "definition_en": "receiving less money than is needed to continue or work effectively",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The review found that the pension scheme was seriously underfunded.",
+          "vi": "Cuộc rà soát phát hiện quỹ hưu trí bị thiếu hụt nguồn tài trợ nghiêm trọng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "underfunded pension plan",
+        "underfunded program",
+        "remain underfunded"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
       "id": "undergo-v",
       "word": "undergo",
       "phonetic": {
@@ -120,6 +313,124 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "underline-v",
+      "word": "underline",
+      "phonetic": {
+        "us": "/ˌʌn.dərˈlaɪn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "gạch chân; nhấn mạnh",
+          "definition_en": "to draw a line under a word; emphasize",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "underline",
+        "vs_es": "underlines",
+        "v2": "underlined",
+        "v3": "underlined",
+        "ving": "underlining"
+      },
+      "examples": [
+        {
+          "en": "Recent delays underline the need for dual-source suppliers.",
+          "vi": "Những chậm trễ gần đây nhấn mạnh nhu cầu có nhà cung cấp song song.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “gạch chân; nhấn mạnh” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "undermine-v",
+      "word": "undermine",
+      "phonetic": {
+        "us": "/ˌʌn.dərˈmaɪn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm suy yếu; phá ngầm",
+          "definition_en": "to lessen the effectiveness, power, or ability of",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "undermine",
+        "vs_es": "undermines",
+        "v2": "undermined",
+        "v3": "undermined",
+        "ving": "undermining"
+      },
+      "examples": [
+        {
+          "en": "Inconsistent pricing can undermine customer loyalty.",
+          "vi": "Định giá thiếu nhất quán có thể làm suy yếu lòng trung thành của khách hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “làm suy yếu; phá ngầm” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "underpayment-n",
+      "word": "underpayment",
+      "phonetic": {
+        "us": "/ˌʌn.dɚˈpeɪ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc thanh toán thiếu; khoản tiền đã trả thấp hơn số tiền phải trả",
+          "definition_en": "the act of paying less than is required or less than was originally agreed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The payroll audit uncovered an underpayment affecting several employees.",
+          "vi": "Cuộc kiểm toán tiền lương phát hiện khoản thanh toán thiếu ảnh hưởng đến một số nhân viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "underpayment of wages",
+        "tax underpayment",
+        "underpayment penalty"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     },
     {
       "id": "understaffed-adj",
@@ -354,7 +665,7 @@
       "id": "underwriting-n",
       "word": "underwriting",
       "phonetic": {
-        "us": ""
+        "us": "/ˈʌn.dər.raɪ.tɪŋ/"
       },
       "senses": [
         {
@@ -397,6 +708,46 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "unfold-v",
+      "word": "unfold",
+      "phonetic": {
+        "us": "/ʌnˈfoʊld/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "diễn ra; mở ra",
+          "definition_en": "to open or spread out from a folded state; gradually develop",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "EVENT"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "unfold",
+        "vs_es": "unfolds",
+        "v2": "unfolded",
+        "v3": "unfolded",
+        "ving": "unfolding"
+      },
+      "examples": [
+        {
+          "en": "The product roadmap will unfold in three quarterly phases.",
+          "vi": "Lộ trình sản phẩm sẽ diễn ra theo ba giai đoạn hằng quý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “diễn ra; mở ra” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "uniform-n",
       "word": "uniform",
       "cefr_level": "A2",
@@ -406,7 +757,18 @@
       },
       "senses": [
         {
-          "pos": "n/adj",
+          "pos": "n",
+          "cefr_level": "A2",
+          "meaning_vi": "đồng phục; đồng nhất",
+          "definition_en": "special clothing worn by members of a group",
+          "synonyms": [
+            "work clothes",
+            "standardized"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "adj",
           "cefr_level": "A2",
           "meaning_vi": "đồng phục; đồng nhất",
           "definition_en": "special clothing worn by members of a group",
@@ -434,6 +796,43 @@
         "staff uniform",
         "uniform policy"
       ]
+    },
+    {
+      "id": "uninsured-adj",
+      "word": "uninsured",
+      "phonetic": {
+        "us": "/ˌʌn.ɪnˈʃʊrd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "không được bảo hiểm; không có hợp đồng bảo hiểm bảo vệ",
+          "definition_en": "not protected by an insurance policy",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The uninsured equipment was not covered after the incident.",
+          "vi": "Thiết bị không được bảo hiểm không được bồi thường sau sự cố.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "uninsured motorist",
+        "uninsured loss",
+        "uninsured property"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
     },
     {
       "id": "unique-adj",
@@ -475,6 +874,155 @@
         "unique feature",
         "unique opportunity"
       ]
+    },
+    {
+      "id": "unit-cost-n",
+      "word": "unit cost",
+      "phonetic": {
+        "us": "/ˈjuː.nɪt kɔːst/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đơn giá; chi phí trên một đơn vị sản phẩm",
+          "definition_en": "the total expenditure incurred to produce, store, or buy a single unit of a product or service",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Higher production volume reduced the unit cost of each aluminum casing.",
+          "vi": "Sản lượng sản xuất cao hơn đã làm giảm chi phí trên một đơn vị vỏ nhôm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "lower the unit cost",
+        "unit cost breakdown",
+        "average unit cost"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "unite-v",
+      "word": "unite",
+      "phonetic": {
+        "us": "/juːˈnaɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "hợp nhất; đoàn kết",
+          "definition_en": "to come or bring together for a common purpose",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "unite",
+        "vs_es": "unites",
+        "v2": "united",
+        "v3": "united",
+        "ving": "uniting"
+      },
+      "examples": [
+        {
+          "en": "The new platform unites dictionary, grammar, and mock tests.",
+          "vi": "Nền tảng mới hợp nhất từ điển, ngữ pháp và bài thi thử.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “hợp nhất; đoàn kết” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "universal-adj",
+      "word": "universal",
+      "phonetic": {
+        "us": "/ˌjuː.nəˈvɜːr.səl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "phổ quát; chung cho mọi nơi",
+          "definition_en": "applicable to all cases",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "USB-C has become the universal charging standard for laptops.",
+          "vi": "USB-C đã trở thành chuẩn sạc phổ quát cho máy tính xách tay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “phổ quát; chung cho mọi nơi” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "upcoming-adj",
+      "word": "upcoming",
+      "phonetic": {
+        "us": "/ˈʌpˌkʌm.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "sắp tới; sắp diễn ra",
+          "definition_en": "happening soon in the near future",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "MEETING",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Marketing staff prepared product samples to distribute at next week's upcoming trade exposition.",
+          "vi": "Nhân viên tiếp thị đã chuẩn bị các mẫu sản phẩm để phát tại triển lãm thương mại sắp tới vào tuần sau.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "upcoming event",
+        "upcoming trade show",
+        "upcoming deadline"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "update-nv",
@@ -559,7 +1107,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "nâng cấp",
+          "definition_en": "to improve equipment or a system",
+          "synonyms": [
+            "improve",
+            "enhance"
+          ],
+          "antonyms": [
+            "downgrade"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "nâng cấp",
           "definition_en": "to improve equipment or a system",
@@ -594,6 +1155,83 @@
       "collocations": [
         "system upgrade",
         "upgrade a service"
+      ]
+    },
+    {
+      "id": "uphold-v",
+      "word": "uphold",
+      "phonetic": {
+        "us": "/ʌpˈhoʊld/",
+        "uk": "/ʌpˈhoʊld/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "duy trì, giữ vững (tiêu chuẩn/quyết định)",
+          "definition_en": "duy trì, giữ vững (tiêu chuẩn/quyết định)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Auditors uphold strict independence standards.",
+          "vi": "Kiểm toán viên giữ vững tiêu chuẩn độc lập nghiêm ngặt."
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'uphold standards / law / decision'.",
+      "verb_forms": {
+        "v1": "uphold",
+        "v2": "upholded",
+        "v3": "upholded",
+        "ving": "upholding",
+        "vs": "upholds"
+      }
+    },
+    {
+      "id": "urgency-n",
+      "word": "urgency",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˈɝ.dʒən.si/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "tính cấp bách",
+          "definition_en": "the quality of needing immediate action or prompt attention",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TIME"
+      ],
+      "word_family": [
+        {
+          "word": "urgent",
+          "pos": "adj",
+          "meaning_vi": "khẩn cấp; cấp bách"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Customer complaints flagged for high urgency go straight to senior supervisors.",
+          "vi": "Khiếu nại của khách hàng được gắn mức độ cấp bách cao sẽ chuyển thẳng tới giám sát viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sense of urgency",
+        "matter of urgency",
+        "high urgency"
       ]
     },
     {
@@ -648,6 +1286,49 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "urgently-adv",
+      "word": "urgently",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˈɝ.dʒənt.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "cefr_level": "B1",
+          "meaning_vi": "một cách khẩn cấp",
+          "definition_en": "quickly and with immediate attention because a delay could cause serious problems",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TIME"
+      ],
+      "word_family": [
+        {
+          "word": "urgent",
+          "pos": "adj",
+          "meaning_vi": "khẩn cấp; cấp bách"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Warehouse teams urgently need replacement scanners before inventory counts begin.",
+          "vi": "Đội ngũ kho đang cần gấp máy quét thay thế trước khi đợt kiểm kê bắt đầu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "urgently needed",
+        "act urgently",
+        "urgently requested"
+      ]
     },
     {
       "id": "utility-n",
@@ -781,357 +1462,117 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "unbiased-adj",
-      "word": "unbiased",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
+      "id": "ubiquitous-a",
+      "word": "ubiquitous",
       "phonetic": {
-        "us": "/ˌʌn.ˈbaɪ.əst/"
+        "us": "/juːˈbɪkwɪtəs/",
+        "uk": "/juːˈbɪkwɪtəs/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "cefr_level": "B2",
-          "meaning_vi": "khách quan; không thiên lệch",
-          "definition_en": "fair, neutral, and free from personal prejudice when evaluating facts or people",
-          "synonyms": [],
-          "antonyms": []
+          "pos": "adjective",
+          "meaning_vi": "phổ biến khắp nơi",
+          "definition_en": "Present, appearing, or found everywhere."
+        }
+      ],
+      "examples": [
+        {
+          "en": "QR menus are now ubiquitous in cafés.",
+          "vi": "Thực đơn mã QR nay phổ biến khắp quán cà phê."
         }
       ],
       "topics": [
-        "HR",
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Ubiquitous = everywhere.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "underscore-v",
+      "word": "underscore",
+      "phonetic": {
+        "us": "/ˌʌndərˈskɔːr/",
+        "uk": "/ˌʌndərˈskɔːr/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "nhấn mạnh tầm quan trọng",
+          "definition_en": "Emphasize or show the importance of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The recall underscores quality checks.",
+          "vi": "Đợt thu hồi nhấn mạnh tầm quan trọng kiểm tra chất lượng."
+        }
+      ],
+      "topics": [
         "QUALITY"
       ],
-      "word_family": [
-        {
-          "word": "bias",
-          "pos": "n/v",
-          "meaning_vi": "thiên kiến; sự thiên vị; làm thiên lệch"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "External consultants provided an unbiased review of our safety procedures.",
-          "vi": "Các chuyên gia tư vấn độc lập đã đưa ra đánh giá khách quan về quy trình an toàn của chúng tôi.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "unbiased review",
-        "unbiased feedback",
-        "remain unbiased"
-      ]
+      "cefr_level": "C1",
+      "tips": "Mẹo: Underscore = highlight/emphasize.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "urgency-n",
-      "word": "urgency",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
+      "id": "unprecedented-a",
+      "word": "unprecedented",
       "phonetic": {
-        "us": "/ˈɝ.dʒən.si/"
+        "us": "/ʌnˈpresɪdentɪd/",
+        "uk": "/ʌnˈpresɪdentɪd/"
       },
       "senses": [
         {
-          "pos": "n",
-          "cefr_level": "B2",
-          "meaning_vi": "tính cấp bách",
-          "definition_en": "the quality of needing immediate action or prompt attention",
-          "synonyms": [],
-          "antonyms": []
+          "pos": "adjective",
+          "meaning_vi": "chưa từng có tiền lệ",
+          "definition_en": "Never done or known before."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Holiday orders hit unprecedented highs.",
+          "vi": "Đơn hàng dịp lễ đạt mức cao chưa từng có."
         }
       ],
       "topics": [
-        "OFFICE",
-        "TIME"
+        "BUSINESS"
       ],
-      "word_family": [
-        {
-          "word": "urgent",
-          "pos": "adj",
-          "meaning_vi": "khẩn cấp; cấp bách"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Customer complaints flagged for high urgency go straight to senior supervisors.",
-          "vi": "Khiếu nại của khách hàng được gắn mức độ cấp bách cao sẽ chuyển thẳng tới giám sát viên.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "sense of urgency",
-        "matter of urgency",
-        "high urgency"
-      ]
+      "cefr_level": "C1",
+      "tips": "Mẹo: Unprecedented demand/scale.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "urgently-adv",
-      "word": "urgently",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
+      "id": "unveil-v",
+      "word": "unveil",
       "phonetic": {
-        "us": "/ˈɝ.dʒənt.li/"
+        "us": "/ˌʌnˈveɪl/",
+        "uk": "/ˌʌnˈveɪl/"
       },
       "senses": [
         {
-          "pos": "adv",
-          "cefr_level": "B1",
-          "meaning_vi": "một cách khẩn cấp",
-          "definition_en": "quickly and with immediate attention because a delay could cause serious problems",
-          "synonyms": [],
-          "antonyms": []
+          "pos": "verb",
+          "meaning_vi": "công bố, ra mắt chính thức",
+          "definition_en": "Remove a veil from; announce publicly for the first time."
         }
       ],
-      "topics": [
-        "OFFICE",
-        "TIME"
-      ],
-      "word_family": [
-        {
-          "word": "urgent",
-          "pos": "adj",
-          "meaning_vi": "khẩn cấp; cấp bách"
-        }
-      ],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "Warehouse teams urgently need replacement scanners before inventory counts begin.",
-          "vi": "Đội ngũ kho đang cần gấp máy quét thay thế trước khi đợt kiểm kê bắt đầu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "urgently needed",
-        "act urgently",
-        "urgently requested"
-      ]
-    },
-    {
-      "id": "unit-cost-n",
-      "word": "unit cost",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "đơn giá; chi phí trên một đơn vị sản phẩm",
-          "definition_en": "the total expenditure incurred to produce, store, or buy a single unit of a product or service",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "en": "TechCorp will unveil its tablet Tuesday.",
+          "vi": "TechCorp sẽ ra mắt máy tính bảng vào thứ Ba."
         }
       ],
       "topics": [
-        "PURCHASING",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Higher production volume reduced the unit cost of each aluminum casing.",
-          "vi": "Sản lượng sản xuất cao hơn đã làm giảm chi phí trên một đơn vị vỏ nhôm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "lower the unit cost",
-        "unit cost breakdown",
-        "average unit cost"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "upcoming-adj",
-      "word": "upcoming",
-      "phonetic": {
-        "us": "/ˈʌpˌkʌm.ɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "sắp tới; sắp diễn ra",
-          "definition_en": "happening soon in the near future",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "EVENT",
-        "MEETING",
         "MARKETING"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Marketing staff prepared product samples to distribute at next week's upcoming trade exposition.",
-          "vi": "Nhân viên tiếp thị đã chuẩn bị các mẫu sản phẩm để phát tại triển lãm thương mại sắp tới vào tuần sau.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "upcoming event",
-        "upcoming trade show",
-        "upcoming deadline"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "unanimously-adv",
-      "word": "unanimously",
-      "phonetic": {
-        "us": "/juːˈnæn.ə.məs.li/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "meaning_vi": "nhất trí; đồng thuận hoàn toàn 100%",
-          "definition_en": "in a way that is agreed upon or supported by everyone involved without opposition",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "MEETING",
-        "BUSINESS",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The board of directors voted unanimously to approve the expansion budget for Southeast Asian operations.",
-          "vi": "Hội đồng quản trị đã bỏ phiếu nhất trí thông qua ngân sách mở rộng cho các hoạt động tại khu vực Đông Nam Á.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "voted unanimously",
-        "unanimously agreed",
-        "unanimously approved"
-      ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "uninsured-adj",
-      "word": "uninsured",
-      "phonetic": {
-        "us": "/ˌʌn.ɪnˈʃʊrd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "không được bảo hiểm; không có hợp đồng bảo hiểm bảo vệ",
-          "definition_en": "not protected by an insurance policy",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The uninsured equipment was not covered after the incident.",
-          "vi": "Thiết bị không được bảo hiểm không được bồi thường sau sự cố.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "uninsured motorist",
-        "uninsured loss",
-        "uninsured property"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "underpayment-n",
-      "word": "underpayment",
-      "phonetic": {
-        "us": "/ˌʌn.dɚˈpeɪ.mənt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "việc thanh toán thiếu; khoản tiền đã trả thấp hơn số tiền phải trả",
-          "definition_en": "the act of paying less than is required or less than was originally agreed",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "HR",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The payroll audit uncovered an underpayment affecting several employees.",
-          "vi": "Cuộc kiểm toán tiền lương phát hiện khoản thanh toán thiếu ảnh hưởng đến một số nhân viên.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "underpayment of wages",
-        "tax underpayment",
-        "underpayment penalty"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
-    },
-    {
-      "id": "underfunded-adj",
-      "word": "underfunded",
-      "phonetic": {
-        "us": "/ˌʌn.dɚˈfʌn.dɪd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thiếu vốn; không được cấp đủ nguồn tài chính để hoạt động hiệu quả",
-          "definition_en": "receiving less money than is needed to continue or work effectively",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS",
-        "HR"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The review found that the pension scheme was seriously underfunded.",
-          "vi": "Cuộc rà soát phát hiện quỹ hưu trí bị thiếu hụt nguồn tài trợ nghiêm trọng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "underfunded pension plan",
-        "underfunded program",
-        "remain underfunded"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "tips": "Mẹo: Unveil + product/plan.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 38
 }

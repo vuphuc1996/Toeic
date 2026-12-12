@@ -12,7 +12,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "nhãn; dán nhãn",
+          "definition_en": "a piece of information attached to a product",
+          "synonyms": [
+            "tag",
+            "mark"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "nhãn; dán nhãn",
           "definition_en": "a piece of information attached to a product",
@@ -154,6 +165,107 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "labyrinth-n",
+      "word": "labyrinth",
+      "phonetic": {
+        "us": "/ˈlæb.ə.rɪnθ/",
+        "uk": "/ˈlæb.ə.rɪnθ/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "mê cung, hệ thống phức tạp",
+          "definition_en": "mê cung, hệ thống phức tạp"
+        }
+      ],
+      "examples": [
+        {
+          "en": "New hires found the billing forms a labyrinth.",
+          "vi": "Nhân viên mới thấy các biểu mẫu thanh toán rối như mê cung."
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "DAILY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Dùng ẩn dụ cho quy trình phức tạp."
+    },
+    {
+      "id": "lack-n",
+      "word": "lack",
+      "phonetic": {
+        "us": "/læk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự thiếu hụt",
+          "definition_en": "the state of being without or not having enough of something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A lack of spare parts delayed the elevator repair.",
+          "vi": "Sự thiếu hụt linh kiện thay thế đã làm chậm việc sửa thang máy.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sự thiếu hụt” gắn với ví dụ công sở."
+    },
+    {
+      "id": "lag-v",
+      "word": "lag",
+      "phonetic": {
+        "us": "/læɡ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tụt lại phía sau; chậm trễ",
+          "definition_en": "to fail to keep up with another or others in movement or development",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "lag",
+        "vs_es": "lags",
+        "v2": "laged",
+        "v3": "laged",
+        "ving": "laging"
+      },
+      "examples": [
+        {
+          "en": "Q2 sales lagged behind last year's record figures.",
+          "vi": "Doanh số quý 2 tụt lại phía sau con số kỷ lục năm ngoái.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “tụt lại phía sau; chậm trễ” gắn với ví dụ công sở."
+    },
+    {
       "id": "landfill-n",
       "word": "landfill",
       "cefr_level": "B2",
@@ -218,6 +330,203 @@
       "collocations": []
     },
     {
+      "id": "landmark-n",
+      "word": "landmark",
+      "phonetic": {
+        "us": "/ˈlænd.mɑːrk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "cột mốc; địa danh nổi bật",
+          "definition_en": "an event or discovery marking an important stage or turning point",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The green-energy contract marks a landmark deal for the firm.",
+          "vi": "Hợp đồng năng lượng xanh đánh dấu thương vụ mang tính cột mốc của công ty.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “cột mốc; địa danh nổi bật” gắn với ví dụ công sở."
+    },
+    {
+      "id": "lane-n",
+      "word": "lane",
+      "phonetic": {
+        "us": "/leɪn/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "làn đường; lối đi",
+          "definition_en": "a division of a road marked off with painted lines",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TRANSPORT",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Express shuttles use the dedicated bus lane during rush hour.",
+          "vi": "Xe trung chuyển nhanh sử dụng làn xe buýt riêng vào giờ cao điểm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “làn đường; lối đi” gắn với ví dụ công sở."
+    },
+    {
+      "id": "lapse-n",
+      "word": "lapse",
+      "phonetic": {
+        "us": "/læps/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự sơ suất; sự hết hạn",
+          "definition_en": "a temporary failure of concentration, memory, or judgment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Renew your membership early to avoid a lapse in coverage.",
+          "vi": "Gia hạn thành viên sớm để tránh bị gián đoạn quyền lợi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự sơ suất; sự hết hạn” gắn với ví dụ công sở."
+    },
+    {
+      "id": "large-adj",
+      "word": "large",
+      "phonetic": {
+        "us": "/lɑːrdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "lớn; quy mô lớn",
+          "definition_en": "of considerable or relatively great size, extent, or capacity",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "We received a large wholesale order from a chain in Osaka.",
+          "vi": "Chúng tôi nhận được một đơn hàng bán buôn lớn từ một chuỗi ở Osaka.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, A1): Ghi nhớ nghĩa “lớn; quy mô lớn” gắn với ví dụ công sở."
+    },
+    {
+      "id": "latent-adj",
+      "word": "latent",
+      "phonetic": {
+        "us": "/ˈleɪ.tənt/",
+        "uk": "/ˈleɪ.tənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "tiềm ẩn, chưa bộc lộ",
+          "definition_en": "tiềm ẩn, chưa bộc lộ"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The region holds strong latent demand for EVs.",
+          "vi": "Khu vực này có nhu cầu tiềm ẩn lớn đối với xe điện."
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'latent demand / defect' = nhu cầu/lỗi tiềm ẩn."
+    },
+    {
+      "id": "latest-adj",
+      "word": "latest",
+      "phonetic": {
+        "us": "/ˈleɪ.tɪst/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "mới nhất; gần đây nhất",
+          "definition_en": "of most recent date",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Install the latest security update before Friday afternoon.",
+          "vi": "Hãy cài đặt bản cập nhật bảo mật mới nhất trước chiều thứ Sáu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “mới nhất; gần đây nhất” gắn với ví dụ công sở."
+    },
+    {
       "id": "launch-nv",
       "word": "launch",
       "phonetic": {
@@ -280,6 +589,141 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "lawsuit-n",
+      "word": "lawsuit",
+      "phonetic": {
+        "us": "/ˈlɔː.suːt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vụ kiện tụng",
+          "definition_en": "a claim or dispute brought to a court of law for adjudication",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Clear warranty terms help prevent costly consumer lawsuits.",
+          "vi": "Điều khoản bảo hành rõ ràng giúp phòng tránh các vụ kiện tốn kém.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “vụ kiện tụng” gắn với ví dụ công sở."
+    },
+    {
+      "id": "lawyer-n",
+      "word": "lawyer",
+      "phonetic": {
+        "us": "/ˈlɔː.jər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "luật sư",
+          "definition_en": "a person who practices or studies law",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Our corporate lawyer drafted the non-disclosure agreement.",
+          "vi": "Luật sư doanh nghiệp của chúng tôi đã soạn thỏa thuận bảo mật thông tin.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “luật sư” gắn với ví dụ công sở."
+    },
+    {
+      "id": "layoff-n",
+      "word": "layoff",
+      "phonetic": {
+        "us": "/ˈleɪ.ɔːf/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự cắt giảm nhân sự",
+          "definition_en": "a temporary or permanent discharge of a worker or workers",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Retraining programs helped the plant avoid major layoffs.",
+          "vi": "Các chương trình đào tạo lại đã giúp nhà máy tránh cắt giảm nhân sự lớn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “sự cắt giảm nhân sự” gắn với ví dụ công sở."
+    },
+    {
+      "id": "layout-n",
+      "word": "layout",
+      "phonetic": {
+        "us": "/ˈleɪ.aʊt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bố cục; mặt bằng",
+          "definition_en": "the way in which the parts of something are arranged or laid out",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The redesigned store layout improved customer traffic flow.",
+          "vi": "Bố cục cửa hàng thiết kế lại đã cải thiện luồng di chuyển của khách.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “bố cục; mặt bằng” gắn với ví dụ công sở."
+    },
+    {
       "id": "layover-n",
       "word": "layover",
       "cefr_level": "B2",
@@ -321,7 +765,20 @@
       },
       "senses": [
         {
-          "pos": "v/n",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "dẫn dắt; người dẫn đầu",
+          "definition_en": "to guide a group or be in the first position",
+          "synonyms": [
+            "guide",
+            "manage"
+          ],
+          "antonyms": [
+            "follow"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "dẫn dắt; người dẫn đầu",
           "definition_en": "to guide a group or be in the first position",
@@ -661,6 +1118,70 @@
       ]
     },
     {
+      "id": "lender-n",
+      "word": "lender",
+      "phonetic": {
+        "us": "/ˈlen.dɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bên cho vay; cá nhân hoặc tổ chức cho vay tiền",
+          "definition_en": "a person or organization that lends money, especially a financial institution",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The lender reviewed the borrower's income before approving the loan.",
+          "vi": "Bên cho vay đã xem xét thu nhập của người vay trước khi phê duyệt khoản vay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "commercial lender",
+        "mortgage lender",
+        "major lender"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; Cambridge's Intermediate descriptor is not an explicit CEFR assignment"
+    },
+    {
+      "id": "lenient-adj",
+      "word": "lenient",
+      "phonetic": {
+        "us": "/ˈliː.ni.ənt/",
+        "uk": "/ˈliː.ni.ənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "nới lỏng, khoan dung (quy định)",
+          "definition_en": "nới lỏng, khoan dung (quy định)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The airline has a lenient baggage policy.",
+          "vi": "Hãng bay có chính sách hành lý khá thoáng."
+        }
+      ],
+      "topics": [
+        "AIRPORT",
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Trái nghĩa với 'strict / stringent'."
+    },
+    {
       "id": "lessee-n",
       "word": "lessee",
       "phonetic": {
@@ -729,6 +1250,40 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "leverage-v",
+      "word": "leverage",
+      "phonetic": {
+        "us": "/ˈlev.ər.ɪdʒ/",
+        "uk": "/ˈlev.ər.ɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "tận dụng tối đa",
+          "definition_en": "tận dụng tối đa"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We should leverage local partnerships.",
+          "vi": "Chúng ta nên tận dụng các đối tác địa phương."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Nghĩa TOEIC: tận dụng lợi thế/nguồn lực sẵn có.",
+      "verb_forms": {
+        "v1": "leverage",
+        "v2": "leveraged",
+        "v3": "leveraged",
+        "ving": "leveraging",
+        "vs": "leverages"
+      }
     },
     {
       "id": "levy-n",
@@ -800,6 +1355,33 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "liaison-n",
+      "word": "liaison",
+      "phonetic": {
+        "us": "/ˈliː.eɪ.zɑːn/",
+        "uk": "/ˈliː.eɪ.zɑːn/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "người đầu mối liên lạc",
+          "definition_en": "người đầu mối liên lạc"
+        }
+      ],
+      "examples": [
+        {
+          "en": "She serves as the liaison between IT and sales.",
+          "vi": "Cô ấy là đầu mối liên lạc giữa CNTT và bán hàng."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'act/serve as a liaison between A and B'."
+    },
+    {
       "id": "license-v",
       "word": "license",
       "cefr_level": "B1",
@@ -809,7 +1391,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "giấy phép; cấp phép",
+          "definition_en": "official permission to do or use something",
+          "synonyms": [
+            "permit",
+            "authorization"
+          ],
+          "antonyms": [
+            "prohibition"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "giấy phép; cấp phép",
           "definition_en": "official permission to do or use something",
@@ -891,7 +1486,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "giới hạn; hạn mức",
+          "definition_en": "the greatest amount or point allowed",
+          "synonyms": [
+            "maximum",
+            "restriction"
+          ],
+          "antonyms": [
+            "unlimited amount"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "giới hạn; hạn mức",
           "definition_en": "the greatest amount or point allowed",
@@ -927,6 +1535,33 @@
         "spending limit",
         "time limit"
       ]
+    },
+    {
+      "id": "lineup-n",
+      "word": "lineup",
+      "phonetic": {
+        "us": "/ˈlaɪn.ʌp/",
+        "uk": "/ˈlaɪn.ʌp/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "danh sách (diễn giả/sản phẩm)",
+          "definition_en": "danh sách (diễn giả/sản phẩm)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The expo features an impressive speaker lineup.",
+          "vi": "Triển lãm có dàn diễn giả ấn tượng."
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "MARKETING"
+      ],
+      "cefr_level": "B2",
+      "tip": "Mẹo: 'speaker lineup / product lineup'."
     },
     {
       "id": "liquidate-v",
@@ -970,6 +1605,43 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "liquidated-damages-n",
+      "word": "liquidated damages",
+      "phonetic": {
+        "us": "/ˈlɪk.wə.deɪ.tɪd ˈdæm.ɪ.dʒɪz/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tiền bồi thường thiệt hại được định trước",
+          "definition_en": "a predetermined amount of compensation agreed upon by the parties to a contract to be paid if one party breaches the agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The construction contract included a liquidated damages clause of two thousand dollars per day of delay.",
+          "vi": "Hợp đồng xây dựng bao gồm điều khoản bồi thường thiệt hại ước tính hai nghìn đô la cho mỗi ngày chậm trễ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "liquidated damages clause",
+        "pay liquidated damages",
+        "assess liquidated damages"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "liquidation-n",
       "word": "liquidation",
       "phonetic": {
@@ -1002,6 +1674,43 @@
         "liquidation sale"
       ],
       "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "liquidity-n",
+      "word": "liquidity",
+      "phonetic": {
+        "us": "/lɪˈkwɪd.ə.t̬i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tính thanh khoản tài chính",
+          "definition_en": "the degree to which an enterprise has readily available cash or assets that can quickly be converted into cash without loss of value",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The chief financial officer maintained adequate liquidity to cover short-term operating liabilities.",
+          "vi": "Giám đốc tài chính đã duy trì tính thanh khoản đầy đủ để chi trả cho các khoản nợ ngắn hạn trong hoạt động.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "maintain liquidity",
+        "liquidity ratio",
+        "cash liquidity"
+      ],
+      "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -1070,6 +1779,43 @@
         "litigation costs"
       ],
       "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "loading-bay-n",
+      "word": "loading bay",
+      "phonetic": {
+        "us": "/ˈloʊdɪŋ ˌbeɪ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khu vực bốc dỡ hàng",
+          "definition_en": "a designated area at a building where vehicles are loaded or unloaded",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Drivers must wait at the loading bay until a dock supervisor directs them.",
+          "vi": "Tài xế phải chờ tại khu vực bốc dỡ cho đến khi người giám sát bến hướng dẫn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "loading bay door",
+        "loading bay schedule",
+        "loading bay area"
+      ],
+      "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -1221,6 +1967,43 @@
       ]
     },
     {
+      "id": "lockout-n",
+      "word": "lockout",
+      "phonetic": {
+        "us": "/ˈlɑːk.aʊt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình khóa cách ly nguồn năng lượng nguy hiểm",
+          "definition_en": "an industrial safety protocol that physically locks energy isolation devices to ensure machinery cannot be energized during maintenance",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Maintenance technicians strictly followed the lockout tagout procedure before servicing the high-voltage electrical panel.",
+          "vi": "Các kỹ thuật viên bảo trì đã tuân thủ nghiêm ngặt quy trình khóa cách ly nguồn điện trước khi sửa chữa bảng điện cao thế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "lockout tagout procedure",
+        "lockout device",
+        "safety lockout"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "logistical-adj",
       "word": "logistical",
       "phonetic": {
@@ -1295,6 +2078,43 @@
       ]
     },
     {
+      "id": "lost-and-found-n",
+      "word": "lost and found",
+      "phonetic": {
+        "us": "/ˌlɑːst.ənˈfaʊnd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bộ phận hoặc quầy quản lý đồ thất lạc",
+          "definition_en": "a designated administrative counter or repository where misplaced personal items are held for owner retrieval",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The passenger contacted the airline lost and found department to report an umbrella left in the seating lounge.",
+          "vi": "Hành khách đã liên hệ với bộ phận quản lý đồ thất lạc của hãng hàng không để báo cáo một chiếc ô để quên tại phòng chờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "lost and found counter",
+        "turn in to lost and found",
+        "airline lost and found"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "loyalty-n",
       "word": "loyalty",
       "phonetic": {
@@ -1330,6 +2150,108 @@
         "brand loyalty"
       ],
       "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "loyalty-program-n",
+      "word": "loyalty program",
+      "phonetic": {
+        "us": "/ˈlɔɪ.əl.ti ˈproʊ.ɡræm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chương trình khách hàng thân thiết",
+          "definition_en": "a rewards system offering points, discounts, or perks to repeat buyers or frequent travelers",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Members of the hotel loyalty program receive complimentary breakfast and late checkout.",
+          "vi": "Thành viên chương trình khách hàng thân thiết của khách sạn được miễn phí bữa sáng và trả phòng muộn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "join a loyalty program",
+        "customer loyalty program",
+        "loyalty program rewards"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "lucid-adj",
+      "word": "lucid",
+      "phonetic": {
+        "us": "/ˈluː.sɪd/",
+        "uk": "/ˈluː.sɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "rõ ràng, dễ hiểu",
+          "definition_en": "rõ ràng, dễ hiểu"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The manual gives a lucid explanation of setup.",
+          "vi": "Sổ tay giải thích cách cài đặt rất rõ ràng."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "EDUCATION"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Đồng nghĩa với 'clear / concise'."
+    },
+    {
+      "id": "lucrative-adj",
+      "word": "lucrative",
+      "phonetic": {
+        "us": "/ˈluː.krə.t̬ɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "sinh lời cao; béo bở",
+          "definition_en": "producing a large amount of profit or financial return",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Securing a lucrative government maintenance contract stabilized the firm's earnings for three years.",
+          "vi": "Việc giành được hợp đồng bảo trì sinh lời cao của chính phủ đã giúp công ty ổn định thu nhập trong ba năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "lucrative contract",
+        "lucrative market",
+        "lucrative opportunity"
+      ],
+      "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -1371,297 +2293,145 @@
       "level_basis": "editorial-estimate"
     },
     {
-      "id": "loyalty-program-n",
-      "word": "loyalty program",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chương trình khách hàng thân thiết",
-          "definition_en": "a rewards system offering points, discounts, or perks to repeat buyers or frequent travelers",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "CUSTOMER",
-        "MARKETING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Members of the hotel loyalty program receive complimentary breakfast and late checkout.",
-          "vi": "Thành viên chương trình khách hàng thân thiết của khách sạn được miễn phí bữa sáng và trả phòng muộn.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "join a loyalty program",
-        "customer loyalty program",
-        "loyalty program rewards"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "liquidated-damages-n",
-      "word": "liquidated damages",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "tiền bồi thường thiệt hại được định trước",
-          "definition_en": "a predetermined amount of compensation agreed upon by the parties to a contract to be paid if one party breaches the agreement",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "PURCHASING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The construction contract included a liquidated damages clause of two thousand dollars per day of delay.",
-          "vi": "Hợp đồng xây dựng bao gồm điều khoản bồi thường thiệt hại ước tính hai nghìn đô la cho mỗi ngày chậm trễ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "liquidated damages clause",
-        "pay liquidated damages",
-        "assess liquidated damages"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "liquidity-n",
-      "word": "liquidity",
+      "id": "languish-v",
+      "word": "languish",
       "phonetic": {
-        "us": "/lɪˈkwɪd.ə.t̬i/"
+        "us": "/ˈlæŋɡwɪʃ/",
+        "uk": "/ˈlæŋɡwɪʃ/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "tính thanh khoản tài chính",
-          "definition_en": "the degree to which an enterprise has readily available cash or assets that can quickly be converted into cash without loss of value",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "suy yếu, trì trệ",
+          "definition_en": "Fail to make progress or be successful."
         }
       ],
-      "topics": [
-        "FINANCE",
-        "BANKING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "The chief financial officer maintained adequate liquidity to cover short-term operating liabilities.",
-          "vi": "Giám đốc tài chính đã duy trì tính thanh khoản đầy đủ để chi trả cho các khoản nợ ngắn hạn trong hoạt động.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "maintain liquidity",
-        "liquidity ratio",
-        "cash liquidity"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "lockout-n",
-      "word": "lockout",
-      "phonetic": {
-        "us": "/ˈlɑːk.aʊt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quy trình khóa cách ly nguồn năng lượng nguy hiểm",
-          "definition_en": "an industrial safety protocol that physically locks energy isolation devices to ensure machinery cannot be energized during maintenance",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "en": "Sales languished during the remodel.",
+          "vi": "Doanh số trì trệ trong lúc cải tạo."
         }
       ],
       "topics": [
-        "HEALTH",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Maintenance technicians strictly followed the lockout tagout procedure before servicing the high-voltage electrical panel.",
-          "vi": "Các kỹ thuật viên bảo trì đã tuân thủ nghiêm ngặt quy trình khóa cách ly nguồn điện trước khi sửa chữa bảng điện cao thế.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "lockout tagout procedure",
-        "lockout device",
-        "safety lockout"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "lost-and-found-n",
-      "word": "lost and found",
-      "phonetic": {
-        "us": "/ˌlɑːst.ənˈfaʊnd/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "bộ phận hoặc quầy quản lý đồ thất lạc",
-          "definition_en": "a designated administrative counter or repository where misplaced personal items are held for owner retrieval",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "A2"
-        }
-      ],
-      "topics": [
-        "CUSTOMER",
-        "AIRPORT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The passenger contacted the airline lost and found department to report an umbrella left in the seating lounge.",
-          "vi": "Hành khách đã liên hệ với bộ phận quản lý đồ thất lạc của hãng hàng không để báo cáo một chiếc ô để quên tại phòng chờ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "lost and found counter",
-        "turn in to lost and found",
-        "airline lost and found"
-      ],
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "loading-bay-n",
-      "word": "loading bay",
-      "phonetic": {
-        "us": "/ˈloʊdɪŋ ˌbeɪ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "khu vực bốc dỡ hàng",
-          "definition_en": "a designated area at a building where vehicles are loaded or unloaded",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Drivers must wait at the loading bay until a dock supervisor directs them.",
-          "vi": "Tài xế phải chờ tại khu vực bốc dỡ cho đến khi người giám sát bến hướng dẫn.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "loading bay door",
-        "loading bay schedule",
-        "loading bay area"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "lucrative-adj",
-      "word": "lucrative",
-      "phonetic": {
-        "us": "/ˈluː.krə.t̬ɪv/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "sinh lời cao; béo bở",
-          "definition_en": "producing a large amount of profit or financial return",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "MARKETING",
         "BUSINESS"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Securing a lucrative government maintenance contract stabilized the firm's earnings for three years.",
-          "vi": "Việc giành được hợp đồng bảo trì sinh lời cao của chính phủ đã giúp công ty ổn định thu nhập trong ba năm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "lucrative contract",
-        "lucrative market",
-        "lucrative opportunity"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "C1",
+      "tips": "Mẹo: Languish in + stagnation.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "lender-n",
-      "word": "lender",
+      "id": "laudable-a",
+      "word": "laudable",
       "phonetic": {
-        "us": "/ˈlen.dɚ/"
+        "us": "/ˈlɔːdəbəl/",
+        "uk": "/ˈlɔːdəbəl/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "bên cho vay; cá nhân hoặc tổ chức cho vay tiền",
-          "definition_en": "a person or organization that lends money, especially a financial institution",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "pos": "adjective",
+          "meaning_vi": "đáng khen ngợi",
+          "definition_en": "Deserving praise and commendation."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Their zero-waste goal is laudable.",
+          "vi": "Mục tiêu không rác thải của họ đáng khen."
         }
       ],
       "topics": [
-        "BANKING",
-        "FINANCE"
+        "ENVIRONMENT"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
+      "cefr_level": "C1",
+      "tips": "Mẹo: Laudable effort/goal.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "lax-a",
+      "word": "lax",
+      "phonetic": {
+        "us": "/læks/",
+        "uk": "/læks/"
+      },
+      "senses": [
         {
-          "en": "The lender reviewed the borrower's income before approving the loan.",
-          "vi": "Bên cho vay đã xem xét thu nhập của người vay trước khi phê duyệt khoản vay.",
-          "sense_index": 0
+          "pos": "adjective",
+          "meaning_vi": "lỏng lẻo, thiếu chặt chẽ",
+          "definition_en": "Not sufficiently strict, severe, or careful."
         }
       ],
-      "collocations": [
-        "commercial lender",
-        "mortgage lender",
-        "major lender"
+      "examples": [
+        {
+          "en": "Lax password rules invite breaches.",
+          "vi": "Quy định mật khẩu lỏng lẻo dễ gây rò rỉ."
+        }
       ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; Cambridge's Intermediate descriptor is not an explicit CEFR assignment"
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Lax security/enforcement.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "legitimate-a",
+      "word": "legitimate",
+      "phonetic": {
+        "us": "/lɪˈdʒɪtɪmət/",
+        "uk": "/lɪˈdʒɪtɪmət/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "hợp pháp, chính đáng",
+          "definition_en": "Conforming to the law or to rules."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Only legitimate expenses are reimbursed.",
+          "vi": "Chỉ các chi phí hợp lệ mới được hoàn."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Legitimate claim/concern.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "liable-a",
+      "word": "liable",
+      "phonetic": {
+        "us": "/ˈlaɪəbəl/",
+        "uk": "/ˈlaɪəbəl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "chịu trách nhiệm pháp lý; dễ bị",
+          "definition_en": "Responsible by law; likely to do something."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Carriers are liable for transit damage.",
+          "vi": "Đơn vị vận chuyển chịu trách nhiệm hư hại khi chở."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Liable FOR + thiệt hại; Liable TO + sự cố.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 66
 }

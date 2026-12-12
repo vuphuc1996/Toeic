@@ -3,6 +3,80 @@
   "letter": "K",
   "words": [
     {
+      "id": "keen-adj",
+      "word": "keen",
+      "phonetic": {
+        "us": "/kiːn/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "sắc bén; nhiệt tình; muốn",
+          "definition_en": "having or showing eagerness or enthusiasm",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "CAREER",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Several investors are keen to fund our clean-tech spin-off.",
+          "vi": "Một số nhà đầu tư rất hào hứng tài trợ cho dự án công nghệ sạch của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “sắc bén; nhiệt tình; muốn” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "keep-v",
+      "word": "keep",
+      "phonetic": {
+        "us": "/kiːp/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "giữ; duy trì",
+          "definition_en": "to have or retain possession of; continue in a specified condition",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "keep",
+        "vs_es": "keeps",
+        "v2": "keeped",
+        "v3": "keeped",
+        "ving": "keeping"
+      },
+      "examples": [
+        {
+          "en": "Keep all original receipts for at least five fiscal years.",
+          "vi": "Hãy lưu giữ toàn bộ hóa đơn gốc ít nhất năm năm tài chính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, A1): Ghi nhớ nghĩa “giữ; duy trì” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "key-adj",
       "word": "key",
       "cefr_level": "A1",
@@ -12,7 +86,20 @@
       },
       "senses": [
         {
-          "pos": "adj/n",
+          "pos": "adj",
+          "cefr_level": "A1",
+          "meaning_vi": "chủ chốt; chìa khóa",
+          "definition_en": "very important or a tool for opening a lock",
+          "synonyms": [
+            "main",
+            "essential"
+          ],
+          "antonyms": [
+            "minor"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A1",
           "meaning_vi": "chủ chốt; chìa khóa",
           "definition_en": "very important or a tool for opening a lock",
@@ -42,6 +129,43 @@
         "key factor",
         "key information"
       ]
+    },
+    {
+      "id": "key-performance-indicator-n",
+      "word": "key performance indicator",
+      "phonetic": {
+        "us": "/ˌkiː pɚˈfɔːr.məns ˌɪn.də.keɪ.t̬ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chỉ số đánh giá hiệu quả chính",
+          "definition_en": "a key metric or indicator used to evaluate how effectively an organization, project, or employee is achieving important objectives",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Customer retention is a key performance indicator for the service team.",
+          "vi": "Tỷ lệ giữ chân khách hàng là một chỉ số đánh giá hiệu quả chính của đội ngũ dịch vụ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "set a key performance indicator",
+        "define a key performance indicator",
+        "track key performance indicators"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "keynote-n",
@@ -83,6 +207,172 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "keynote-speaker-n",
+      "word": "keynote speaker",
+      "phonetic": {
+        "us": "/ˈkiː.noʊt ˈspiː.kər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "diễn giả chính của hội nghị",
+          "definition_en": "the featured presenter who delivers the main opening or thematic address at an event",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Our keynote speaker will open the annual logistics summit at nine o'clock.",
+          "vi": "Diễn giả chính của chúng ta sẽ khai mạc hội nghị thượng đỉnh hậu cần thường niên lúc chín giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "introduce the keynote speaker",
+        "featured keynote speaker",
+        "conference keynote speaker"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "kickoff-n",
+      "word": "kickoff",
+      "phonetic": {
+        "us": "/ˈkɪk.ɔːf/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "buổi khởi động (dự án)",
+          "definition_en": "the start or resumption of an activity or project",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The project kickoff meeting is scheduled for Monday at ten.",
+          "vi": "Cuộc họp khởi động dự án được lên lịch vào thứ Hai lúc mười giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “buổi khởi động (dự án)” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "kindred-adj",
+      "word": "kindred",
+      "phonetic": {
+        "us": "/ˈkɪn.drəd/",
+        "uk": "/ˈkɪn.drəd/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "tương đồng, cùng chí hướng",
+          "definition_en": "tương đồng, cùng chí hướng"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We partnered with kindred eco-friendly brands.",
+          "vi": "Chúng tôi hợp tác với các thương hiệu xanh cùng chí hướng."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "ENVIRONMENT"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Dùng trước danh từ chỉ đối tác/tổ chức."
+    },
+    {
+      "id": "kiosk-n",
+      "word": "kiosk",
+      "phonetic": {
+        "us": "/ˈkiː.ɑːsk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quầy tự phục vụ; ki-ốt",
+          "definition_en": "a small open-fronted hut or cubicle where tickets or info are provided",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "AIRPORT",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Passengers can print boarding passes at any self-service kiosk.",
+          "vi": "Hành khách có thể in thẻ lên máy bay tại bất kỳ ki-ốt tự phục vụ nào.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “quầy tự phục vụ; ki-ốt” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "kit-n",
+      "word": "kit",
+      "phonetic": {
+        "us": "/kɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bộ dụng cụ; bộ tài liệu",
+          "definition_en": "a set of articles or equipment needed for a specific purpose",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Every new hire receives a welcome kit on their first morning.",
+          "vi": "Mỗi nhân viên mới đều nhận được bộ tài liệu chào mừng vào sáng đầu tiên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “bộ dụng cụ; bộ tài liệu” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "kitchen-n",
       "word": "kitchen",
       "cefr_level": "A1",
@@ -113,6 +403,74 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "knob-n",
+      "word": "knob",
+      "phonetic": {
+        "us": "/nɑːb/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "núm vặn; tay nắm tròn",
+          "definition_en": "a rounded lump or ball, especially at the end or on the surface of something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Turn the thermostat knob clockwise to adjust room cooling.",
+          "vi": "Xoay núm điều nhiệt theo chiều kim đồng hồ để điều chỉnh độ lạnh phòng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “núm vặn; tay nắm tròn” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "knot-n",
+      "word": "knot",
+      "phonetic": {
+        "us": "/nɑːt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nút thắt; hải lý (tốc độ tàu)",
+          "definition_en": "a fastening made by tying a piece of string or rope",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Cargo vessels averaged twenty knots across the Pacific route.",
+          "vi": "Tàu chở hàng đạt tốc độ trung bình hai mươi hải lý trên tuyến Thái Bình Dương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “nút thắt; hải lý (tốc độ tàu)” gắn với ngữ cảnh công việc."
     },
     {
       "id": "knowledge-n",
@@ -209,78 +567,7 @@
         "knowledgeable advisor",
         "highly knowledgeable"
       ]
-    },
-    {
-      "id": "keynote-speaker-n",
-      "word": "keynote speaker",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "diễn giả chính của hội nghị",
-          "definition_en": "the featured presenter who delivers the main opening or thematic address at an event",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "EVENT",
-        "MEETING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Our keynote speaker will open the annual logistics summit at nine o'clock.",
-          "vi": "Diễn giả chính của chúng ta sẽ khai mạc hội nghị thượng đỉnh hậu cần thường niên lúc chín giờ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "introduce the keynote speaker",
-        "featured keynote speaker",
-        "conference keynote speaker"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "key-performance-indicator-n",
-      "word": "key performance indicator",
-      "phonetic": {
-        "us": "/ˌkiː pɚˈfɔːr.məns ˌɪn.də.keɪ.t̬ɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chỉ số đánh giá hiệu quả chính",
-          "definition_en": "a key metric or indicator used to evaluate how effectively an organization, project, or employee is achieving important objectives",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Customer retention is a key performance indicator for the service team.",
-          "vi": "Tỷ lệ giữ chân khách hàng là một chỉ số đánh giá hiệu quả chính của đội ngũ dịch vụ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "set a key performance indicator",
-        "define a key performance indicator",
-        "track key performance indicators"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
     }
-  ]
+  ],
+  "total": 15
 }

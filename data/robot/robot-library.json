@@ -2103,7 +2103,7 @@
     },
     "practice": {
       "label": "Ôn tập",
-      "action": "practice",
+      "action": "mocktest",
       "messages": [
         "Mục Ôn tập có các lượt luyện từ vựng và dạng bài thực hành. Mình mở khu vực này nhé?",
         "Bạn có thể vào Ôn tập để bắt đầu một lượt câu hỏi ngắn.",
@@ -2147,7 +2147,7 @@
     },
     "mock": {
       "label": "Thi thử",
-      "action": "mock",
+      "action": "mocktest",
       "messages": [
         "Khu vực Thi thử có các chế độ luyện đề đang được hỗ trợ. Mình mở trang nhé?",
         "Bạn có thể xem các chế độ thi thử và chọn phiên phù hợp.",
@@ -2158,7 +2158,7 @@
     },
     "foundation": {
       "label": "Lộ trình học",
-      "action": "foundation",
+      "action": "roadmap",
       "messages": [
         "Lộ trình học giúp bạn bắt đầu từ các bài Foundation, Reading và Listening nền tảng theo cấp độ. Mình mở trang nhé?",
         "Bạn có thể khám phá các chặng học nền tảng trong ứng dụng.",
@@ -2169,7 +2169,7 @@
     },
     "placement": {
       "label": "Đánh giá đầu vào",
-      "action": "placement",
+      "action": "roadmap",
       "messages": [
         "Placement là bài đánh giá ngắn để gợi ý điểm bắt đầu. Bạn muốn mở bài đánh giá hiện có không?",
         "Bạn có thể làm bài đánh giá điểm bắt đầu trước khi chọn lộ trình.",

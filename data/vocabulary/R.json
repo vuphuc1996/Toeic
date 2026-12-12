@@ -3,6 +3,74 @@
   "letter": "R",
   "words": [
     {
+      "id": "radical-adj",
+      "word": "radical",
+      "phonetic": {
+        "us": "/ˈræd.ɪ.kəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "triệt để; căn bản",
+          "definition_en": "relating to or affecting the fundamental nature of something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The board approved a radical overhaul of the supply network.",
+          "vi": "Hội đồng đã phê duyệt cuộc cải tổ triệt để mạng lưới cung ứng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “triệt để; căn bản” gắn với ví dụ công sở."
+    },
+    {
+      "id": "rail-n",
+      "word": "rail",
+      "phonetic": {
+        "us": "/reɪl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đường sắt",
+          "definition_en": "a bar or series of bars fixed on upright supports; railway transport",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TRANSPORT",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Moving freight by rail lowered fuel expenses by eighteen percent.",
+          "vi": "Vận chuyển hàng bằng đường sắt giúp giảm 18% chi phí nhiên liệu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “đường sắt” gắn với ví dụ công sở."
+    },
+    {
       "id": "rainfall-n",
       "word": "rainfall",
       "cefr_level": "B1",
@@ -35,6 +103,80 @@
       "collocations": []
     },
     {
+      "id": "raise-v",
+      "word": "raise",
+      "phonetic": {
+        "us": "/reɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nâng lên; tăng; huy động",
+          "definition_en": "to lift or move to a higher position or level",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "raise",
+        "vs_es": "raises",
+        "v2": "raised",
+        "v3": "raised",
+        "ving": "raising"
+      },
+      "examples": [
+        {
+          "en": "The startup aims to raise five million dollars in Series A funding.",
+          "vi": "Công ty khởi nghiệp đặt mục tiêu huy động năm triệu đô la vòng gọi vốn Series A.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “nâng lên; tăng; huy động” gắn với ví dụ công sở."
+    },
+    {
+      "id": "random-adj",
+      "word": "random",
+      "phonetic": {
+        "us": "/ˈræn.dəm/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ngẫu nhiên",
+          "definition_en": "made, done, happening, or chosen without method or conscious decision",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Inspectors perform random quality checks on outgoing pallets.",
+          "vi": "Thanh tra thực hiện kiểm tra chất lượng ngẫu nhiên trên các pallet xuất kho.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “ngẫu nhiên” gắn với ví dụ công sở."
+    },
+    {
       "id": "range-v",
       "word": "range",
       "cefr_level": "B1",
@@ -44,7 +186,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "phạm vi; dãy; dao động",
+          "definition_en": "a set of different things or the limits of something",
+          "synonyms": [
+            "variety",
+            "scope"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "phạm vi; dãy; dao động",
           "definition_en": "a set of different things or the limits of something",
@@ -80,6 +233,74 @@
       ]
     },
     {
+      "id": "rank-n",
+      "word": "rank",
+      "phonetic": {
+        "us": "/ræŋk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thứ hạng; cấp bậc",
+          "definition_en": "a position in the hierarchy of an organization",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Our logistics hub earned top rank for on-time dispatch.",
+          "vi": "Trung tâm hậu cần của chúng tôi đạt thứ hạng cao nhất về xuất hàng đúng giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “thứ hạng; cấp bậc” gắn với ví dụ công sở."
+    },
+    {
+      "id": "rapid-adj",
+      "word": "rapid",
+      "phonetic": {
+        "us": "/ˈræp.ɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nhanh chóng; thần tốc",
+          "definition_en": "happening in a short time or at a fast pace",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Rapid prototyping shortened our product development cycle.",
+          "vi": "Tạo mẫu nhanh đã rút ngắn chu kỳ phát triển sản phẩm của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “nhanh chóng; thần tốc” gắn với ví dụ công sở."
+    },
+    {
       "id": "rate-v",
       "word": "rate",
       "cefr_level": "A2",
@@ -89,7 +310,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "tỷ lệ; mức giá; đánh giá",
+          "definition_en": "a measurement or price for a service",
+          "synonyms": [
+            "ratio",
+            "charge"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "tỷ lệ; mức giá; đánh giá",
           "definition_en": "a measurement or price for a service",
@@ -125,6 +357,307 @@
       ]
     },
     {
+      "id": "ratify-v",
+      "word": "ratify",
+      "phonetic": {
+        "us": "/ˈræt̬.ə.faɪ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phê chuẩn chính thức để thỏa thuận hoặc hợp đồng có hiệu lực",
+          "definition_en": "to sign or vote formally to make an agreement, contract, or policy legally valid",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "ratify",
+        "vs_es": "ratifies",
+        "v2": "ratified",
+        "v3": "ratified",
+        "ving": "ratifying"
+      },
+      "examples": [
+        {
+          "en": "Board directors will vote next week to ratify the bilateral distribution agreement.",
+          "vi": "Hội đồng quản trị sẽ bỏ phiếu vào tuần tới để phê chuẩn thỏa thuận phân phối song phương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "ratify an agreement",
+        "ratify a contract",
+        "formally ratify"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "ratio-n",
+      "word": "ratio",
+      "phonetic": {
+        "us": "/ˈreɪ.ʃoʊ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tỷ lệ; tỷ số",
+          "definition_en": "the quantitative relation between two amounts",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Our student-to-instructor ratio stays below ten to one.",
+          "vi": "Tỷ lệ học viên trên giảng viên của chúng tôi duy trì dưới mười trên một.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tỷ lệ; tỷ số” gắn với ví dụ công sở."
+    },
+    {
+      "id": "rational-adj",
+      "word": "rational",
+      "phonetic": {
+        "us": "/ˈræʃ.ən.əl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "hợp lý; có lý trí",
+          "definition_en": "based on or in accordance with reason or logic",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Data analytics supports rational inventory purchasing decisions.",
+          "vi": "Phân tích dữ liệu hỗ trợ các quyết định mua hàng tồn kho hợp lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “hợp lý; có lý trí” gắn với ví dụ công sở."
+    },
+    {
+      "id": "raw-adj",
+      "word": "raw",
+      "phonetic": {
+        "us": "/rɔː/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thô; chưa qua chế biến",
+          "definition_en": "in its natural state; not yet processed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Rising raw material prices affected fourth-quarter margins.",
+          "vi": "Giá nguyên liệu thô tăng đã ảnh hưởng đến biên lợi nhuận quý bốn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “thô; chưa qua chế biến” gắn với ví dụ công sở."
+    },
+    {
+      "id": "reach-v",
+      "word": "reach",
+      "phonetic": {
+        "us": "/riːtʃ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đạt tới; liên hệ được",
+          "definition_en": "to arrive at; get as far as; make contact with",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "reach",
+        "vs_es": "reaches",
+        "v2": "reached",
+        "v3": "reached",
+        "ving": "reaching"
+      },
+      "examples": [
+        {
+          "en": "You can reach the support desk at extension 205.",
+          "vi": "Bạn có thể liên hệ bàn hỗ trợ qua số máy lẻ 205.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “đạt tới; liên hệ được” gắn với ví dụ công sở."
+    },
+    {
+      "id": "react-v",
+      "word": "react",
+      "phonetic": {
+        "us": "/riˈækt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phản ứng; phản hồi",
+          "definition_en": "to respond or behave in a particular way in response to something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "react",
+        "vs_es": "reacts",
+        "v2": "reacted",
+        "v3": "reacted",
+        "ving": "reacting"
+      },
+      "examples": [
+        {
+          "en": "Customers reacted positively to the simplified return policy.",
+          "vi": "Khách hàng phản ứng tích cực với chính sách đổi trả đơn giản hóa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “phản ứng; phản hồi” gắn với ví dụ công sở."
+    },
+    {
+      "id": "readership-n",
+      "word": "readership",
+      "phonetic": {
+        "us": "/ˈriː.dɚ.ʃɪp/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lượng độc giả hoặc nhóm người đọc thường xuyên một ấn phẩm",
+          "definition_en": "the total number or group of people who regularly read a publication or newsletter",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Adding bilingual summaries doubled the trade journal's monthly digital readership.",
+          "vi": "Việc bổ sung bản tóm tắt song ngữ đã giúp lượng độc giả trực tuyến hằng tháng của tạp chí chuyên ngành tăng gấp đôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "expand readership",
+        "digital readership",
+        "target readership"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "readily-adv",
+      "word": "readily",
+      "phonetic": {
+        "us": "/ˈred.əl.i/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "dễ dàng; sẵn sàng",
+          "definition_en": "quickly and easily without difficulty, or willingly and without hesitation",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "SHOPPING",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Essential replacement components for our industrial assembly lines are readily available in local distribution centers.",
+          "vi": "Các linh kiện thay thế thiết yếu cho các dây chuyền lắp ráp công nghiệp của chúng tôi luôn có sẵn dễ dàng tại các trung tâm phân phối địa phương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "readily available",
+        "readily accessible",
+        "readily accept"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "real-estate-agent-n",
       "word": "real estate agent",
       "cefr_level": "B1",
@@ -155,6 +688,88 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "reallocate-v",
+      "word": "reallocate",
+      "phonetic": {
+        "us": "/ˌriːˈæl.ə.keɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phân bổ lại",
+          "definition_en": "to designate or assign funds, resources, or personnel to a different purpose or department",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "reallocate",
+        "vs_es": "reallocates",
+        "v2": "reallocated",
+        "v3": "reallocated",
+        "ving": "reallocating"
+      },
+      "examples": [
+        {
+          "en": "The board decided to reallocate surplus marketing funds toward expanding cloud infrastructure.",
+          "vi": "Hội đồng quản trị đã quyết định phân bổ lại ngân sách tiếp thị thặng dư vào việc mở rộng cơ sở hạ tầng đám mây.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "reallocate resources",
+        "reallocate budget",
+        "reallocate staffing"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "reasonable-adj",
+      "word": "reasonable",
+      "phonetic": {
+        "us": "/ˈriː.zən.ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "hợp lý; phải chăng (giá cả, yêu cầu)",
+          "definition_en": "fair, practical, and sensible, or not too expensive in price",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHOPPING",
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The local printing vendor offered a reasonable quotation for two thousand promotional brochures.",
+          "vi": "Nhà cung cấp dịch vụ in ấn địa phương đã đưa ra mức báo giá hợp lý cho hai nghìn tờ rơi quảng bá.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "at a reasonable price",
+        "a reasonable request",
+        "within a reasonable time"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "rebate-n",
@@ -432,6 +1047,77 @@
       "collocations": []
     },
     {
+      "id": "reciprocal-adj",
+      "word": "reciprocal",
+      "phonetic": {
+        "us": "/rɪˈsɪp.rə.kəl/",
+        "uk": "/rɪˈsɪp.rə.kəl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "có đi có lại, song phương",
+          "definition_en": "có đi có lại, song phương"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The two airlines signed a reciprocal lounge deal.",
+          "vi": "Hai hãng bay ký thỏa thuận sử dụng phòng chờ song phương."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "AIRPORT"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'reciprocal agreement/arrangement'."
+    },
+    {
+      "id": "reclaim-v",
+      "word": "reclaim",
+      "phonetic": {
+        "us": "/rɪˈkleɪm/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "lấy lại tài sản, khoản thuế hoặc tái chế thu hồi vật liệu hữu ích",
+          "definition_en": "to get back money, property, or space that was lost, paid, or previously used",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "ENVIRONMENT",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "reclaim",
+        "vs_es": "reclaims",
+        "v2": "reclaimed",
+        "v3": "reclaimed",
+        "ving": "reclaiming"
+      },
+      "examples": [
+        {
+          "en": "Business travelers may reclaim value-added tax by presenting stamped hotel receipts.",
+          "vi": "Người đi công tác có thể yêu cầu hoàn thuế giá trị gia tăng bằng cách xuất trình hóa đơn khách sạn có đóng dấu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "reclaim tax",
+        "reclaim storage space",
+        "reclaimed materials"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "recommend-v",
       "word": "recommend",
       "cefr_level": "B1",
@@ -624,6 +1310,78 @@
       ]
     },
     {
+      "id": "recoup-v",
+      "word": "recoup",
+      "phonetic": {
+        "us": "/rɪˈkuːp/",
+        "uk": "/rɪˈkuːp/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "thu hồi lại (vốn/chi phí)",
+          "definition_en": "thu hồi lại (vốn/chi phí)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "It took two years to recoup our startup costs.",
+          "vi": "Mất hai năm để thu hồi chi phí khởi nghiệp."
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'recoup losses / costs / investment'.",
+      "verb_forms": {
+        "v1": "recoup",
+        "v2": "recouped",
+        "v3": "recouped",
+        "ving": "recouping",
+        "vs": "recoups"
+      }
+    },
+    {
+      "id": "recourse-n",
+      "word": "recourse",
+      "phonetic": {
+        "us": "/ˈriː.kɔːrs/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "biện pháp pháp lý hoặc nguồn hỗ trợ có thể nhờ cậy khi gặp sự cố",
+          "definition_en": "a source of help or legal action available when solving a difficult problem",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "CUSTOMER",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Without written warranty proof, buyers have limited legal recourse for damaged parts.",
+          "vi": "Nếu không có chứng từ bảo hành bằng văn bản, người mua có rất ít cơ sở pháp lý để khiếu nại linh kiện hư hỏng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "legal recourse",
+        "without recourse",
+        "recourse to arbitration"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "recovery-n",
       "word": "recovery",
       "cefr_level": "B1",
@@ -712,6 +1470,49 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "recruiter-n",
+      "word": "recruiter",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/rɪ.ˈkru.tɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "nhà tuyển dụng",
+          "definition_en": "a human resources specialist responsible for finding and screening qualified job applicants",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [
+        {
+          "word": "recruit",
+          "pos": "v",
+          "meaning_vi": "tuyển dụng; chiêu mộ"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A senior recruiter called three shortlisted engineers after the career fair.",
+          "vi": "Một nhà tuyển dụng cấp cao đã gọi cho ba kỹ sư vào vòng trong sau ngày hội việc làm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "corporate recruiter",
+        "lead recruiter",
+        "technical recruiter"
+      ]
+    },
+    {
       "id": "recruitment-n",
       "word": "recruitment",
       "phonetic": {
@@ -750,6 +1551,50 @@
         "recruitment agency"
       ],
       "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "rectify-v",
+      "word": "rectify",
+      "phonetic": {
+        "us": "/ˈrek.tə.faɪ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "khắc phục; sửa chữa sai sót",
+          "definition_en": "to correct a mistake, billing error, or unsatisfactory situation",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "QUALITY",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "rectify",
+        "vs_es": "rectifies",
+        "v2": "rectified",
+        "v3": "rectified",
+        "ving": "rectifying"
+      },
+      "examples": [
+        {
+          "en": "Customer support acted swiftly to rectify the duplicate charge on the client's monthly invoice.",
+          "vi": "Bộ phận hỗ trợ khách hàng đã nhanh chóng xử lý để khắc phục khoản thu trùng trên hóa đơn hằng tháng của khách.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "rectify an error",
+        "rectify a billing issue",
+        "rectify the problem"
+      ],
+      "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -827,6 +1672,44 @@
         "recycle paper",
         "recycle used materials"
       ]
+    },
+    {
+      "id": "redemption-n",
+      "word": "redemption",
+      "phonetic": {
+        "us": "/rɪˈdemp.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc quy đổi phiếu quà tặng lấy hàng hóa hoặc tất toán trái phiếu đúng hạn",
+          "definition_en": "the act of exchanging a voucher for goods, or paying back a bond or debt",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "SHOPPING",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Loyalty voucher redemption rises sharply during the last two weeks of December.",
+          "vi": "Tỷ lệ quy đổi phiếu ưu đãi thành viên tăng mạnh trong hai tuần cuối tháng Mười Hai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "voucher redemption",
+        "early redemption",
+        "redemption rate"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "reduce-v",
@@ -946,6 +1829,44 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "referral-n",
+      "word": "referral",
+      "phonetic": {
+        "us": "/rɪˈfɝː.əl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự giới thiệu ứng viên, khách hàng hoặc chuyển tuyến chuyên môn",
+          "definition_en": "the act of directing a candidate, customer, or patient to a suitable person or service",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CUSTOMER",
+        "HEALTHCARE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Staff members receive a bonus when an employee referral completes six months of service.",
+          "vi": "Nhân viên sẽ nhận thưởng khi ứng viên được giới thiệu hoàn thành sáu tháng làm việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "employee referral",
+        "referral bonus",
+        "customer referral"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "refund-v",
       "word": "refund",
       "cefr_level": "B1",
@@ -955,7 +1876,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "hoàn tiền; khoản hoàn tiền",
+          "definition_en": "money returned to a customer or to return it",
+          "synonyms": [
+            "reimbursement",
+            "repayment"
+          ],
+          "antonyms": [
+            "charge"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "hoàn tiền; khoản hoàn tiền",
           "definition_en": "money returned to a customer or to return it",
@@ -1046,7 +1980,20 @@
       },
       "senses": [
         {
-          "pos": "v/n",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "đăng ký; sổ đăng ký",
+          "definition_en": "to officially record a name or details",
+          "synonyms": [
+            "enroll",
+            "record"
+          ],
+          "antonyms": [
+            "withdraw"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "đăng ký; sổ đăng ký",
           "definition_en": "to officially record a name or details",
@@ -1296,6 +2243,43 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "reimbursement-form-n",
+      "word": "reimbursement form",
+      "phonetic": {
+        "us": "/ˌriː.ɪmˈbɜːrs.mənt fɔːrm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "biểu mẫu đề nghị hoàn tiền chi phí",
+          "definition_en": "a standardized claim sheet used by staff to request repayment for authorized out-of-pocket expenses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please upload the completed reimbursement form along with scanned toll receipts.",
+          "vi": "Vui lòng tải lên biểu mẫu hoàn tiền đã điền đầy đủ cùng bản quét biên lai phí cầu đường.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "complete a reimbursement form",
+        "mileage reimbursement form",
+        "submit a reimbursement form"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "reject-v",
       "word": "reject",
       "cefr_level": "B1",
@@ -1352,7 +2336,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "phát hành; thả; công bố",
+          "definition_en": "to make something available to the public",
+          "synonyms": [
+            "launch",
+            "publish"
+          ],
+          "antonyms": [
+            "withhold"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "phát hành; thả; công bố",
           "definition_en": "to make something available to the public",
@@ -1599,6 +2596,44 @@
         "remain unchanged",
         "remain available"
       ]
+    },
+    {
+      "id": "remediation-n",
+      "word": "remediation",
+      "phonetic": {
+        "us": "/rɪˌmiː.diˈeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hoạt động khắc phục sự cố, sai sót kỹ thuật hoặc ô nhiễm môi trường",
+          "definition_en": "the process of fixing a defect, security flaw, or environmental contamination",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT",
+        "QUALITY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Environmental engineers completed soil remediation around the former fuel depot ahead of schedule.",
+          "vi": "Các kỹ sư môi trường đã hoàn tất việc xử lý khắc phục đất quanh kho nhiên liệu cũ sớm hơn kế hoạch.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "environmental remediation",
+        "remediation plan",
+        "security remediation"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "remind-v",
@@ -2013,7 +3048,15 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "n",
+          "meaning_vi": "tiền thuê; thuê",
+          "definition_en": "money paid regularly to use a property",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A1"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "tiền thuê; thuê",
           "definition_en": "money paid regularly to use a property",
           "synonyms": [],
@@ -2052,7 +3095,15 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "n",
+          "meaning_vi": "sự sửa chữa; sửa chữa",
+          "definition_en": "work done to restore something damaged; to fix something that is broken or not working properly",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "sự sửa chữa; sửa chữa",
           "definition_en": "work done to restore something damaged; to fix something that is broken or not working properly",
           "synonyms": [],
@@ -2085,6 +3136,43 @@
         "cost of repairs"
       ],
       "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "repair-estimate-n",
+      "word": "repair estimate",
+      "phonetic": {
+        "us": "/rɪˈper ˈes.tə.mət/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "báo giá sửa chữa; dự toán chi phí sửa chữa",
+          "definition_en": "a document estimating the expected cost of repairing damaged equipment or property",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The supplier sent a repair estimate before ordering replacement parts.",
+          "vi": "Nhà cung cấp gửi báo giá sửa chữa trước khi đặt mua linh kiện thay thế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "provide a repair estimate",
+        "approve a repair estimate",
+        "repair estimate request"
+      ],
+      "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -2123,6 +3211,33 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "repercussion-n",
+      "word": "repercussion",
+      "phonetic": {
+        "us": "/ˌriː.pərˈkʌʃ.ən/",
+        "uk": "/ˌriː.pərˈkʌʃ.ən/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "hệ lụy, hậu quả",
+          "definition_en": "hệ lụy, hậu quả"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Delayed shipments can have serious repercussions.",
+          "vi": "Giao hàng trễ có thể gây ra hệ lụy nghiêm trọng."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "SHIPPING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'serious / financial repercussions'."
     },
     {
       "id": "replace-v",
@@ -2219,6 +3334,49 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "replenish-v",
+      "word": "replenish",
+      "phonetic": {
+        "us": "/rɪˈplen.ɪʃ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bổ sung, làm đầy lại lượng tồn kho",
+          "definition_en": "to refill or restock inventory or materials to a required level",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "replenish",
+        "vs_es": "replenishes",
+        "v2": "replenished",
+        "v3": "replenished",
+        "ving": "replenishing"
+      },
+      "examples": [
+        {
+          "en": "The store manager called the regional warehouse to replenish shelves before the holiday weekend.",
+          "vi": "Quản lý cửa hàng đã gọi điện tới kho khu vực để bổ sung hàng lên kệ trước dịp cuối tuần nghỉ lễ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "replenish stock",
+        "replenish inventory",
+        "replenish supplies"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "replenishment-n",
       "word": "replenishment",
       "phonetic": {
@@ -2256,6 +3414,44 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "repossession-n",
+      "word": "repossession",
+      "phonetic": {
+        "us": "/ˌriː.pəˈzeʃ.ən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc thu hồi tài sản do người vay không thực hiện nghĩa vụ thanh toán",
+          "definition_en": "the act of taking back property because the buyer has failed to make required payments",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The lender issued a warning before beginning repossession proceedings.",
+          "vi": "Bên cho vay đã gửi cảnh báo trước khi bắt đầu thủ tục thu hồi tài sản.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "repossession proceedings",
+        "repossession notice",
+        "repossession order"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
       "id": "request-v",
       "word": "request",
       "cefr_level": "A2",
@@ -2265,7 +3461,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "yêu cầu; đề nghị",
+          "definition_en": "an act of asking for something",
+          "synonyms": [
+            "ask for",
+            "application"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "yêu cầu; đề nghị",
           "definition_en": "an act of asking for something",
@@ -2299,6 +3506,43 @@
         "make a request",
         "request assistance"
       ]
+    },
+    {
+      "id": "request-for-proposal-n",
+      "word": "request for proposal",
+      "phonetic": {
+        "us": "/rɪˈkwest fɔːr prəˈpoʊ.zəl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "yêu cầu báo giá và giải pháp (RFP)",
+          "definition_en": "a formal document that outlines a project's requirements and invites contractors to bid on supplying the required solution",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The logistics firm issued a request for proposal to several enterprise software developers.",
+          "vi": "Công ty vận chuyển đã phát hành hồ sơ yêu cầu báo giá tới một số đơn vị phát triển phần mềm doanh nghiệp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "issue a request for proposal",
+        "draft a request for proposal",
+        "evaluate a request for proposal"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "require-v",
@@ -2518,7 +3762,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "nghiên cứu; khảo sát",
+          "definition_en": "the careful study of a subject to discover facts",
+          "synonyms": [
+            "study",
+            "investigation"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "nghiên cứu; khảo sát",
           "definition_en": "the careful study of a subject to discover facts",
@@ -2614,7 +3869,20 @@
       },
       "senses": [
         {
-          "pos": "v/n",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "đặt trước; dự trữ",
+          "definition_en": "to arrange to have something kept for future use",
+          "synonyms": [
+            "book",
+            "save"
+          ],
+          "antonyms": [
+            "cancel"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "đặt trước; dự trữ",
           "definition_en": "to arrange to have something kept for future use",
@@ -3117,6 +4385,87 @@
       "collocations": []
     },
     {
+      "id": "restocking-fee-n",
+      "word": "restocking fee",
+      "phonetic": {
+        "us": "/ˌriːˈstɑː.kɪŋ fiː/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phí nhập lại kho khi trả hàng",
+          "definition_en": "a handling charge deducted by a seller when non-defective merchandise is returned for a refund",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Customers are not charged a restocking fee when an item arrives damaged in transit.",
+          "vi": "Khách hàng không bị tính phí nhập lại kho khi sản phẩm bị hư hỏng trong quá trình vận chuyển.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "waive the restocking fee",
+        "restocking fee policy",
+        "charge a restocking fee"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "restructure-v",
+      "word": "restructure",
+      "phonetic": {
+        "us": "/ˌriːˈstrʌk.tʃɚ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tái cơ cấu; sắp xếp lại tổ chức",
+          "definition_en": "to organize a business, system, or plan in a new way to make it operate more effectively",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "restructure",
+        "vs_es": "restructures",
+        "v2": "restructured",
+        "v3": "restructured",
+        "ving": "restructuring"
+      },
+      "examples": [
+        {
+          "en": "Following the merger, the company will restructure its overseas branches into regional hubs.",
+          "vi": "Sau cuộc sáp nhập, công ty sẽ tái cơ cấu các chi nhánh ở nước ngoài thành các trung tâm khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "restructure debt",
+        "restructure operations",
+        "restructure an organization"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "restructuring-n",
       "word": "restructuring",
       "phonetic": {
@@ -3164,7 +4513,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A1",
+          "meaning_vi": "kết quả; dẫn đến",
+          "definition_en": "something that happens because of an action",
+          "synonyms": [
+            "outcome",
+            "effect"
+          ],
+          "antonyms": [
+            "cause"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A1",
           "meaning_vi": "kết quả; dẫn đến",
           "definition_en": "something that happens because of an action",
@@ -3211,7 +4573,19 @@
       },
       "senses": [
         {
-          "pos": "n/adj",
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "bán lẻ",
+          "definition_en": "the sale of goods directly to customers",
+          "synonyms": [
+            "shop trade"
+          ],
+          "antonyms": [
+            "wholesale"
+          ]
+        },
+        {
+          "pos": "adj",
           "cefr_level": "B1",
           "meaning_vi": "bán lẻ",
           "definition_en": "the sale of goods directly to customers",
@@ -3445,7 +4819,7 @@
       "id": "retiree-n",
       "word": "retiree",
       "phonetic": {
-        "us": ""
+        "us": "/rɪˌtaɪəˈriː/"
       },
       "senses": [
         {
@@ -3518,6 +4892,77 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "retrieve-v",
+      "word": "retrieve",
+      "phonetic": {
+        "us": "/rɪˈtriːv/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "lấy lại; truy xuất",
+          "definition_en": "to find and bring back stored files, baggage, or items from a place or system",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "AIRPORT",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "retrieve",
+        "vs_es": "retrieves",
+        "v2": "retrieved",
+        "v3": "retrieved",
+        "ving": "retrieving"
+      },
+      "examples": [
+        {
+          "en": "Technicians were able to retrieve all archived client records from the backup server overnight.",
+          "vi": "Các kỹ thuật viên đã có thể truy xuất toàn bộ hồ sơ khách hàng lưu trữ từ máy chủ dự phòng qua đêm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "retrieve stored data",
+        "retrieve checked luggage",
+        "retrieve archived files"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "retroactive-adj",
+      "word": "retroactive",
+      "phonetic": {
+        "us": "/ˌret.roʊˈæk.tɪv/",
+        "uk": "/ˌret.roʊˈæk.tɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "có hiệu lực hồi tố",
+          "definition_en": "có hiệu lực hồi tố"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The pay raise is retroactive to January 1.",
+          "vi": "Mức tăng lương có hiệu lực hồi tố từ ngày 1 tháng 1."
+        }
+      ],
+      "topics": [
+        "HR",
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Luôn đi với TO: 'retroactive to + ngày cũ'."
+    },
+    {
       "id": "retrofit-nv",
       "word": "retrofit",
       "phonetic": {
@@ -3525,7 +4970,15 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "n",
+          "meaning_vi": "việc nâng cấp bổ sung; nâng cấp thiết bị hoặc công trình hiện có",
+          "definition_en": "a modification that adds new features to existing equipment or a building; to make such a change",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "việc nâng cấp bổ sung; nâng cấp thiết bị hoặc công trình hiện có",
           "definition_en": "a modification that adds new features to existing equipment or a building; to make such a change",
           "synonyms": [],
@@ -3560,6 +5013,162 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "retrofitting-n",
+      "word": "retrofitting",
+      "phonetic": {
+        "us": "/ˈret.roʊˌfɪt.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự cải tạo, trang bị bổ sung thiết bị hiện đại",
+          "definition_en": "the addition of modern equipment, energy-efficient fixtures, or safety mechanisms to an older building or industrial system",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The commercial building reduced electricity consumption through the retrofitting of automated LED lighting controls.",
+          "vi": "Tòa nhà thương mại đã giảm tiêu thụ điện năng thông qua việc cải tạo bổ sung hệ thống điều khiển chiếu sáng LED tự động.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "building retrofitting",
+        "retrofitting project",
+        "energy retrofitting"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "return-policy-n",
+      "word": "return policy",
+      "phonetic": {
+        "us": "/rɪˈtɜːrn ˈpɑː.lə.si/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chính sách đổi trả hàng",
+          "definition_en": "the published rules specifying when and how customers may send back purchases for exchange or refund",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Under our store return policy, unopened electronics may be exchanged within thirty days.",
+          "vi": "Theo chính sách đổi trả của cửa hàng, đồ điện tử chưa mở hộp có thể được đổi trong vòng ba mươi ngày.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "thirty-day return policy",
+        "store return policy",
+        "review the return policy"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "revaluation-n",
+      "word": "revaluation",
+      "phonetic": {
+        "us": "/riːˌvæljuːˈeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự định giá lại; việc tính lại giá trị tài sản hoặc nâng giá trị đồng tiền",
+          "definition_en": "the act of calculating the value of something again, especially to give it a higher value",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The property revaluation increased the reported value of the company's assets.",
+          "vi": "Việc định giá lại bất động sản làm tăng giá trị tài sản được báo cáo của công ty.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "asset revaluation",
+        "revaluation reserve",
+        "revaluation of property"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "revalue-v",
+      "word": "revalue",
+      "phonetic": {
+        "us": "/ˌriːˈvæl.ju/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "định giá lại; xác định lại giá trị của tài sản hoặc tiền tệ",
+          "definition_en": "to calculate the value of something again, especially to give it a higher value",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "revalue",
+        "vs_es": "revalues",
+        "v2": "revalued",
+        "v3": "revalued",
+        "ving": "revaluing"
+      },
+      "examples": [
+        {
+          "en": "The auditors asked the company to revalue its property portfolio.",
+          "vi": "Kiểm toán viên yêu cầu công ty định giá lại danh mục bất động sản.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "revalue assets",
+        "revalue a property",
+        "revalue a currency"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     },
     {
       "id": "revenue-n",
@@ -3607,7 +5216,7 @@
       "id": "revenue-stream-n",
       "word": "revenue stream",
       "phonetic": {
-        "us": ""
+        "us": "/ˈrev.ə.nuː striːm/"
       },
       "senses": [
         {
@@ -3648,7 +5257,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "đánh giá; xem xét lại",
+          "definition_en": "a careful examination or to examine something again",
+          "synonyms": [
+            "assessment",
+            "examine"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "đánh giá; xem xét lại",
           "definition_en": "a careful examination or to examine something again",
@@ -3778,6 +5398,87 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "revocation-n",
+      "word": "revocation",
+      "phonetic": {
+        "us": "/re.vəˈkeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quyết định thu hồi hoặc hủy bỏ hiệu lực giấy phép hay quyền truy cập",
+          "definition_en": "the official cancellation of a license, permit, contract, or access right",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Failure to renew safety certifications triggers automatic revocation of site badges.",
+          "vi": "Không gia hạn chứng chỉ an toàn sẽ dẫn đến việc thu hồi tự động thẻ ra vào công trường.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "license revocation",
+        "access revocation",
+        "notice of revocation"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "revoke-v",
+      "word": "revoke",
+      "phonetic": {
+        "us": "/rɪˈvoʊk/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thu hồi; hủy bỏ hiệu lực",
+          "definition_en": "to officially cancel a license, permit, privilege, or access right",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "revoke",
+        "vs_es": "revokes",
+        "v2": "revoked",
+        "v3": "revoked",
+        "ving": "revoking"
+      },
+      "examples": [
+        {
+          "en": "Security staff revoke building keycards as soon as a temporary badge expires.",
+          "vi": "Nhân viên an ninh thu hồi thẻ ra vào tòa nhà ngay khi thẻ tạm hết hiệu lực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "revoke access",
+        "revoke a license",
+        "revoke a permit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "rework-nv",
       "word": "rework",
       "phonetic": {
@@ -3844,7 +5545,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "rủi ro; mạo hiểm",
+          "definition_en": "the possibility of loss or danger",
+          "synonyms": [
+            "hazard",
+            "danger"
+          ],
+          "antonyms": [
+            "safety"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "rủi ro; mạo hiểm",
           "definition_en": "the possibility of loss or danger",
@@ -3921,6 +5635,80 @@
       ]
     },
     {
+      "id": "roof-inspection-n",
+      "word": "roof inspection",
+      "phonetic": {
+        "us": "/ruːf ɪnˈspek.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc kiểm tra mái nhà",
+          "definition_en": "an examination of a roof's condition, covering, drainage, and associated components",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The roof inspection will take place after the storm has passed.",
+          "vi": "Việc kiểm tra mái nhà sẽ được tiến hành sau khi cơn bão đi qua.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "schedule a roof inspection",
+        "roof inspection report",
+        "roof inspection service"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "roof-leak-n",
+      "word": "roof leak",
+      "phonetic": {
+        "us": "/ruːf liːk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chỗ dột mái; hiện tượng mái nhà bị rò nước",
+          "definition_en": "a place on a roof where water enters through a damaged or poorly sealed area",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The maintenance team sealed a roof leak above the shipping office.",
+          "vi": "Đội bảo trì đã trám kín chỗ dột mái phía trên văn phòng vận chuyển.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "repair a roof leak",
+        "report a roof leak",
+        "roof leak inspection"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "roofing-n",
       "word": "roofing",
       "phonetic": {
@@ -3990,6 +5778,107 @@
       "collocations": []
     },
     {
+      "id": "room-upgrade-n",
+      "word": "room upgrade",
+      "phonetic": {
+        "us": "/ruːm ˈʌp.ɡreɪd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nâng hạng phòng",
+          "definition_en": "a move to a larger or higher-category hotel room than originally reserved",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HOTEL",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The front desk offered a complimentary room upgrade because the standard floor was under maintenance.",
+          "vi": "Quầy lễ tân đã tặng nâng hạng phòng miễn phí vì tầng phòng tiêu chuẩn đang được bảo trì.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "complimentary room upgrade",
+        "request a room upgrade",
+        "hotel room upgrade"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "roster-n",
+      "word": "roster",
+      "phonetic": {
+        "us": "/ˈrɑː.stər/",
+        "uk": "/ˈrɑː.stər/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "bảng phân công ca làm / danh sách",
+          "definition_en": "bảng phân công ca làm / danh sách"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Check the weekly shift roster on the board.",
+          "vi": "Xem bảng phân ca hàng tuần trên bảng thông báo."
+        }
+      ],
+      "topics": [
+        "HR",
+        "OFFICE"
+      ],
+      "cefr_level": "B2",
+      "tip": "Mẹo: 'duty roster / shift roster'."
+    },
+    {
+      "id": "round-trip-adj",
+      "word": "round-trip",
+      "phonetic": {
+        "us": "/ˌraʊnd ˈtrɪp/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "khứ hồi",
+          "definition_en": "covering travel from a point of departure to a destination and back to the original starting point",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "TRAVEL",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The agency booked a discounted round-trip ticket for the two-day client visit.",
+          "vi": "Đại lý đã đặt vé khứ hồi giảm giá cho chuyến thăm khách hàng kéo dài hai ngày.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "round-trip ticket",
+        "round-trip airfare",
+        "round-trip shuttle"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "route-n",
       "word": "route",
       "cefr_level": "A2",
@@ -4027,772 +5916,6 @@
         "delivery route",
         "alternative route"
       ]
-    },
-    {
-      "id": "r-sum-n",
-      "word": "résumé",
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate",
-      "phonetic": {
-        "us": "/ˈrez.ə.meɪ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sơ yếu lý lịch; CV",
-          "definition_en": "a document describing education and work experience",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "A2"
-        }
-      ],
-      "topics": [
-        "CAREER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Please attach your résumé to the application.",
-          "vi": "Vui lòng đính kèm CV vào đơn ứng tuyển.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": []
-    },
-    {
-      "id": "recruiter-n",
-      "word": "recruiter",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/rɪ.ˈkru.tɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B1",
-          "meaning_vi": "nhà tuyển dụng",
-          "definition_en": "a human resources specialist responsible for finding and screening qualified job applicants",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "HR",
-        "CAREER"
-      ],
-      "word_family": [
-        {
-          "word": "recruit",
-          "pos": "v",
-          "meaning_vi": "tuyển dụng; chiêu mộ"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "A senior recruiter called three shortlisted engineers after the career fair.",
-          "vi": "Một nhà tuyển dụng cấp cao đã gọi cho ba kỹ sư vào vòng trong sau ngày hội việc làm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "corporate recruiter",
-        "lead recruiter",
-        "technical recruiter"
-      ]
-    },
-    {
-      "id": "roof-leak-n",
-      "word": "roof leak",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chỗ dột mái; hiện tượng mái nhà bị rò nước",
-          "definition_en": "a place on a roof where water enters through a damaged or poorly sealed area",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The maintenance team sealed a roof leak above the shipping office.",
-          "vi": "Đội bảo trì đã trám kín chỗ dột mái phía trên văn phòng vận chuyển.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "repair a roof leak",
-        "report a roof leak",
-        "roof leak inspection"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "roof-inspection-n",
-      "word": "roof inspection",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "việc kiểm tra mái nhà",
-          "definition_en": "an examination of a roof's condition, covering, drainage, and associated components",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "CONSTRUCTION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The roof inspection will take place after the storm has passed.",
-          "vi": "Việc kiểm tra mái nhà sẽ được tiến hành sau khi cơn bão đi qua.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "schedule a roof inspection",
-        "roof inspection report",
-        "roof inspection service"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "repair-estimate-n",
-      "word": "repair estimate",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "báo giá sửa chữa; dự toán chi phí sửa chữa",
-          "definition_en": "a document estimating the expected cost of repairing damaged equipment or property",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The supplier sent a repair estimate before ordering replacement parts.",
-          "vi": "Nhà cung cấp gửi báo giá sửa chữa trước khi đặt mua linh kiện thay thế.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "provide a repair estimate",
-        "approve a repair estimate",
-        "repair estimate request"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "restocking-fee-n",
-      "word": "restocking fee",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "phí nhập lại kho khi trả hàng",
-          "definition_en": "a handling charge deducted by a seller when non-defective merchandise is returned for a refund",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "CUSTOMER",
-        "SHOPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Customers are not charged a restocking fee when an item arrives damaged in transit.",
-          "vi": "Khách hàng không bị tính phí nhập lại kho khi sản phẩm bị hư hỏng trong quá trình vận chuyển.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "waive the restocking fee",
-        "restocking fee policy",
-        "charge a restocking fee"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "return-policy-n",
-      "word": "return policy",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chính sách đổi trả hàng",
-          "definition_en": "the published rules specifying when and how customers may send back purchases for exchange or refund",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "CUSTOMER",
-        "SHOPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Under our store return policy, unopened electronics may be exchanged within thirty days.",
-          "vi": "Theo chính sách đổi trả của cửa hàng, đồ điện tử chưa mở hộp có thể được đổi trong vòng ba mươi ngày.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "thirty-day return policy",
-        "store return policy",
-        "review the return policy"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "reimbursement-form-n",
-      "word": "reimbursement form",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "biểu mẫu đề nghị hoàn tiền chi phí",
-          "definition_en": "a standardized claim sheet used by staff to request repayment for authorized out-of-pocket expenses",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Please upload the completed reimbursement form along with scanned toll receipts.",
-          "vi": "Vui lòng tải lên biểu mẫu hoàn tiền đã điền đầy đủ cùng bản quét biên lai phí cầu đường.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "complete a reimbursement form",
-        "mileage reimbursement form",
-        "submit a reimbursement form"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "room-upgrade-n",
-      "word": "room upgrade",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nâng hạng phòng",
-          "definition_en": "a move to a larger or higher-category hotel room than originally reserved",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "HOTEL",
-        "TRAVEL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The front desk offered a complimentary room upgrade because the standard floor was under maintenance.",
-          "vi": "Quầy lễ tân đã tặng nâng hạng phòng miễn phí vì tầng phòng tiêu chuẩn đang được bảo trì.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "complimentary room upgrade",
-        "request a room upgrade",
-        "hotel room upgrade"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "round-trip-adj",
-      "word": "round-trip",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "khứ hồi",
-          "definition_en": "covering travel from a point of departure to a destination and back to the original starting point",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "A2"
-        }
-      ],
-      "topics": [
-        "TRAVEL",
-        "AIRPORT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The agency booked a discounted round-trip ticket for the two-day client visit.",
-          "vi": "Đại lý đã đặt vé khứ hồi giảm giá cho chuyến thăm khách hàng kéo dài hai ngày.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "round-trip ticket",
-        "round-trip airfare",
-        "round-trip shuttle"
-      ],
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "request-for-proposal-n",
-      "word": "request for proposal",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "yêu cầu báo giá và giải pháp (RFP)",
-          "definition_en": "a formal document that outlines a project's requirements and invites contractors to bid on supplying the required solution",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "PURCHASING",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The logistics firm issued a request for proposal to several enterprise software developers.",
-          "vi": "Công ty vận chuyển đã phát hành hồ sơ yêu cầu báo giá tới một số đơn vị phát triển phần mềm doanh nghiệp.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "issue a request for proposal",
-        "draft a request for proposal",
-        "evaluate a request for proposal"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "replenish-v",
-      "word": "replenish",
-      "phonetic": {
-        "us": "/rɪˈplen.ɪʃ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "bổ sung, làm đầy lại lượng tồn kho",
-          "definition_en": "to refill or restock inventory or materials to a required level",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "SHOPPING"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "replenish",
-        "vs_es": "replenishes",
-        "v2": "replenished",
-        "v3": "replenished",
-        "ving": "replenishing"
-      },
-      "examples": [
-        {
-          "en": "The store manager called the regional warehouse to replenish shelves before the holiday weekend.",
-          "vi": "Quản lý cửa hàng đã gọi điện tới kho khu vực để bổ sung hàng lên kệ trước dịp cuối tuần nghỉ lễ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "replenish stock",
-        "replenish inventory",
-        "replenish supplies"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "retrofitting-n",
-      "word": "retrofitting",
-      "phonetic": {
-        "us": "/ˈret.roʊˌfɪt.ɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sự cải tạo, trang bị bổ sung thiết bị hiện đại",
-          "definition_en": "the addition of modern equipment, energy-efficient fixtures, or safety mechanisms to an older building or industrial system",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "CONSTRUCTION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The commercial building reduced electricity consumption through the retrofitting of automated LED lighting controls.",
-          "vi": "Tòa nhà thương mại đã giảm tiêu thụ điện năng thông qua việc cải tạo bổ sung hệ thống điều khiển chiếu sáng LED tự động.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "building retrofitting",
-        "retrofitting project",
-        "energy retrofitting"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "rectify-v",
-      "word": "rectify",
-      "phonetic": {
-        "us": "/ˈrek.tə.faɪ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "khắc phục; sửa chữa sai sót",
-          "definition_en": "to correct a mistake, billing error, or unsatisfactory situation",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "CUSTOMER",
-        "QUALITY",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "rectify",
-        "vs_es": "rectifies",
-        "v2": "rectified",
-        "v3": "rectified",
-        "ving": "rectifying"
-      },
-      "examples": [
-        {
-          "en": "Customer support acted swiftly to rectify the duplicate charge on the client's monthly invoice.",
-          "vi": "Bộ phận hỗ trợ khách hàng đã nhanh chóng xử lý để khắc phục khoản thu trùng trên hóa đơn hằng tháng của khách.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "rectify an error",
-        "rectify a billing issue",
-        "rectify the problem"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "retrieve-v",
-      "word": "retrieve",
-      "phonetic": {
-        "us": "/rɪˈtriːv/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "lấy lại; truy xuất",
-          "definition_en": "to find and bring back stored files, baggage, or items from a place or system",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY",
-        "AIRPORT",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "retrieve",
-        "vs_es": "retrieves",
-        "v2": "retrieved",
-        "v3": "retrieved",
-        "ving": "retrieving"
-      },
-      "examples": [
-        {
-          "en": "Technicians were able to retrieve all archived client records from the backup server overnight.",
-          "vi": "Các kỹ thuật viên đã có thể truy xuất toàn bộ hồ sơ khách hàng lưu trữ từ máy chủ dự phòng qua đêm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "retrieve stored data",
-        "retrieve checked luggage",
-        "retrieve archived files"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "revoke-v",
-      "word": "revoke",
-      "phonetic": {
-        "us": "/rɪˈvoʊk/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "thu hồi; hủy bỏ hiệu lực",
-          "definition_en": "to officially cancel a license, permit, privilege, or access right",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "HR",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "revoke",
-        "vs_es": "revokes",
-        "v2": "revoked",
-        "v3": "revoked",
-        "ving": "revoking"
-      },
-      "examples": [
-        {
-          "en": "Security staff revoke building keycards as soon as a temporary badge expires.",
-          "vi": "Nhân viên an ninh thu hồi thẻ ra vào tòa nhà ngay khi thẻ tạm hết hiệu lực.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "revoke access",
-        "revoke a license",
-        "revoke a permit"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "reallocate-v",
-      "word": "reallocate",
-      "phonetic": {
-        "us": "/ˌriːˈæl.ə.keɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "phân bổ lại",
-          "definition_en": "to designate or assign funds, resources, or personnel to a different purpose or department",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS",
-        "HR"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "reallocate",
-        "vs_es": "reallocates",
-        "v2": "reallocated",
-        "v3": "reallocated",
-        "ving": "reallocating"
-      },
-      "examples": [
-        {
-          "en": "The board decided to reallocate surplus marketing funds toward expanding cloud infrastructure.",
-          "vi": "Hội đồng quản trị đã quyết định phân bổ lại ngân sách tiếp thị thặng dư vào việc mở rộng cơ sở hạ tầng đám mây.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "reallocate resources",
-        "reallocate budget",
-        "reallocate staffing"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "restructure-v",
-      "word": "restructure",
-      "phonetic": {
-        "us": "/ˌriːˈstrʌk.tʃɚ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tái cơ cấu; sắp xếp lại tổ chức",
-          "definition_en": "to organize a business, system, or plan in a new way to make it operate more effectively",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "FINANCE",
-        "HR"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "restructure",
-        "vs_es": "restructures",
-        "v2": "restructured",
-        "v3": "restructured",
-        "ving": "restructuring"
-      },
-      "examples": [
-        {
-          "en": "Following the merger, the company will restructure its overseas branches into regional hubs.",
-          "vi": "Sau cuộc sáp nhập, công ty sẽ tái cơ cấu các chi nhánh ở nước ngoài thành các trung tâm khu vực.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "restructure debt",
-        "restructure operations",
-        "restructure an organization"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "reasonable-adj",
-      "word": "reasonable",
-      "phonetic": {
-        "us": "/ˈriː.zən.ə.bəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "hợp lý; phải chăng (giá cả, yêu cầu)",
-          "definition_en": "fair, practical, and sensible, or not too expensive in price",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "SHOPPING",
-        "BUSINESS",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The local printing vendor offered a reasonable quotation for two thousand promotional brochures.",
-          "vi": "Nhà cung cấp dịch vụ in ấn địa phương đã đưa ra mức báo giá hợp lý cho hai nghìn tờ rơi quảng bá.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "at a reasonable price",
-        "a reasonable request",
-        "within a reasonable time"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "readily-adv",
-      "word": "readily",
-      "phonetic": {
-        "us": "/ˈred.əl.i/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "meaning_vi": "dễ dàng; sẵn sàng",
-          "definition_en": "quickly and easily without difficulty, or willingly and without hesitation",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "CUSTOMER",
-        "SHOPPING",
-        "SHIPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Essential replacement components for our industrial assembly lines are readily available in local distribution centers.",
-          "vi": "Các linh kiện thay thế thiết yếu cho các dây chuyền lắp ráp công nghiệp của chúng tôi luôn có sẵn dễ dàng tại các trung tâm phân phối địa phương.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "readily available",
-        "readily accessible",
-        "readily accept"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "routinely-adv",
@@ -4833,438 +5956,597 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "ratify-v",
-      "word": "ratify",
+      "id": "r-sum-n",
+      "word": "résumé",
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈræt̬.ə.faɪ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "phê chuẩn chính thức để thỏa thuận hoặc hợp đồng có hiệu lực",
-          "definition_en": "to sign or vote formally to make an agreement, contract, or policy legally valid",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "BUSINESS",
-        "MEETING"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "ratify",
-        "vs_es": "ratifies",
-        "v2": "ratified",
-        "v3": "ratified",
-        "ving": "ratifying"
-      },
-      "examples": [
-        {
-          "en": "Board directors will vote next week to ratify the bilateral distribution agreement.",
-          "vi": "Hội đồng quản trị sẽ bỏ phiếu vào tuần tới để phê chuẩn thỏa thuận phân phối song phương.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "ratify an agreement",
-        "ratify a contract",
-        "formally ratify"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "readership-n",
-      "word": "readership",
-      "phonetic": {
-        "us": "/ˈriː.dɚ.ʃɪp/"
+        "us": "/ˈrez.ə.meɪ/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "lượng độc giả hoặc nhóm người đọc thường xuyên một ấn phẩm",
-          "definition_en": "the total number or group of people who regularly read a publication or newsletter",
+          "meaning_vi": "sơ yếu lý lịch; CV",
+          "definition_en": "a document describing education and work experience",
           "synonyms": [],
           "antonyms": [],
-          "cefr_level": "B2"
+          "cefr_level": "A2"
         }
       ],
       "topics": [
-        "MARKETING",
-        "COMMUNICATION"
+        "CAREER"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "Adding bilingual summaries doubled the trade journal's monthly digital readership.",
-          "vi": "Việc bổ sung bản tóm tắt song ngữ đã giúp lượng độc giả trực tuyến hằng tháng của tạp chí chuyên ngành tăng gấp đôi.",
+          "en": "Please attach your résumé to the application.",
+          "vi": "Vui lòng đính kèm CV vào đơn ứng tuyển.",
           "sense_index": 0
         }
       ],
-      "collocations": [
-        "expand readership",
-        "digital readership",
-        "target readership"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "collocations": []
     },
     {
-      "id": "reclaim-v",
-      "word": "reclaim",
+      "id": "rebut-v",
+      "word": "rebut",
       "phonetic": {
-        "us": "/rɪˈkleɪm/"
+        "us": "/rɪˈbʌt/",
+        "uk": "/rɪˈbʌt/"
       },
       "senses": [
         {
-          "pos": "v",
-          "meaning_vi": "lấy lại tài sản, khoản thuế hoặc tái chế thu hồi vật liệu hữu ích",
-          "definition_en": "to get back money, property, or space that was lost, paid, or previously used",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "bác bỏ, phản biện",
+          "definition_en": "Claim or prove that evidence or an accusation is false."
         }
       ],
-      "topics": [
-        "FINANCE",
-        "ENVIRONMENT",
-        "SHOPPING"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "reclaim",
-        "vs_es": "reclaims",
-        "v2": "reclaimed",
-        "v3": "reclaimed",
-        "ving": "reclaiming"
-      },
       "examples": [
         {
-          "en": "Business travelers may reclaim value-added tax by presenting stamped hotel receipts.",
-          "vi": "Người đi công tác có thể yêu cầu hoàn thuế giá trị gia tăng bằng cách xuất trình hóa đơn khách sạn có đóng dấu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "reclaim tax",
-        "reclaim storage space",
-        "reclaimed materials"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "recourse-n",
-      "word": "recourse",
-      "phonetic": {
-        "us": "/ˈriː.kɔːrs/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "biện pháp pháp lý hoặc nguồn hỗ trợ có thể nhờ cậy khi gặp sự cố",
-          "definition_en": "a source of help or legal action available when solving a difficult problem",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "en": "The firm rebutted the safety claim.",
+          "vi": "Công ty bác bỏ cáo buộc an toàn."
         }
       ],
       "topics": [
-        "LEGAL",
-        "CUSTOMER",
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Rebut + claim/argument.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "recede-v",
+      "word": "recede",
+      "phonetic": {
+        "us": "/rɪˈsiːd/",
+        "uk": "/rɪˈsiːd/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "lùi lại, giảm dần",
+          "definition_en": "Go or move back or further away."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Inflation fears began to recede.",
+          "vi": "Lo ngại lạm phát bắt đầu giảm dần."
+        }
+      ],
+      "topics": [
         "FINANCE"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Without written warranty proof, buyers have limited legal recourse for damaged parts.",
-          "vi": "Nếu không có chứng từ bảo hành bằng văn bản, người mua có rất ít cơ sở pháp lý để khiếu nại linh kiện hư hỏng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "legal recourse",
-        "without recourse",
-        "recourse to arbitration"
-      ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Recede = subside/pull back.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "redemption-n",
-      "word": "redemption",
+      "id": "refute-v",
+      "word": "refute",
       "phonetic": {
-        "us": "/rɪˈdemp.ʃən/"
+        "us": "/rɪˈfjuːt/",
+        "uk": "/rɪˈfjuːt/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "việc quy đổi phiếu quà tặng lấy hàng hóa hoặc tất toán trái phiếu đúng hạn",
-          "definition_en": "the act of exchanging a voucher for goods, or paying back a bond or debt",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "verb",
+          "meaning_vi": "bác bỏ bằng chứng cứ",
+          "definition_en": "Prove a statement or theory to be wrong."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Lab tests refuted the defect rumor.",
+          "vi": "Thử nghiệm phòng lab bác bỏ tin đồn lỗi."
         }
       ],
       "topics": [
-        "FINANCE",
-        "SHOPPING",
-        "BANKING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Loyalty voucher redemption rises sharply during the last two weeks of December.",
-          "vi": "Tỷ lệ quy đổi phiếu ưu đãi thành viên tăng mạnh trong hai tuần cuối tháng Mười Hai.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "voucher redemption",
-        "early redemption",
-        "redemption rate"
+        "QUALITY"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Refute + allegation/claim.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "referral-n",
-      "word": "referral",
+      "id": "reinforce-v",
+      "word": "reinforce",
       "phonetic": {
-        "us": "/rɪˈfɝː.əl/"
+        "us": "/ˌriːɪnˈfɔːrs/",
+        "uk": "/ˌriːɪnˈfɔːrs/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "sự giới thiệu ứng viên, khách hàng hoặc chuyển tuyến chuyên môn",
-          "definition_en": "the act of directing a candidate, customer, or patient to a suitable person or service",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "gia cố, tăng cường",
+          "definition_en": "Strengthen or support an object or idea."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Steel beams reinforce the warehouse roof.",
+          "vi": "Dầm thép gia cố mái kho hàng."
         }
       ],
       "topics": [
-        "HR",
-        "CUSTOMER",
-        "HEALTHCARE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Staff members receive a bonus when an employee referral completes six months of service.",
-          "vi": "Nhân viên sẽ nhận thưởng khi ứng viên được giới thiệu hoàn thành sáu tháng làm việc.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "employee referral",
-        "referral bonus",
-        "customer referral"
+        "CONSTRUCTION"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Reinforce + structure/message.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "remediation-n",
-      "word": "remediation",
+      "id": "reiterate-v",
+      "word": "reiterate",
       "phonetic": {
-        "us": "/rɪˌmiː.diˈeɪ.ʃən/"
+        "us": "/riˈɪtəreɪt/",
+        "uk": "/riˈɪtəreɪt/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "hoạt động khắc phục sự cố, sai sót kỹ thuật hoặc ô nhiễm môi trường",
-          "definition_en": "the process of fixing a defect, security flaw, or environmental contamination",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "verb",
+          "meaning_vi": "nhắc lại, nhấn mạnh lại",
+          "definition_en": "Say something again or a number of times for emphasis."
         }
       ],
-      "topics": [
-        "ENVIRONMENT",
-        "QUALITY",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "Environmental engineers completed soil remediation around the former fuel depot ahead of schedule.",
-          "vi": "Các kỹ sư môi trường đã hoàn tất việc xử lý khắc phục đất quanh kho nhiên liệu cũ sớm hơn kế hoạch.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "environmental remediation",
-        "remediation plan",
-        "security remediation"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "revocation-n",
-      "word": "revocation",
-      "phonetic": {
-        "us": "/re.vəˈkeɪ.ʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quyết định thu hồi hoặc hủy bỏ hiệu lực giấy phép hay quyền truy cập",
-          "definition_en": "the official cancellation of a license, permit, contract, or access right",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "en": "Let me reiterate our refund deadline.",
+          "vi": "Xin nhắc lại hạn chót hoàn tiền của chúng tôi."
         }
       ],
       "topics": [
-        "LEGAL",
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Reiterate = repeat for emphasis.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "relinquish-v",
+      "word": "relinquish",
+      "phonetic": {
+        "us": "/rɪˈlɪŋkwɪʃ/",
+        "uk": "/rɪˈlɪŋkwɪʃ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "từ bỏ, chuyển giao (quyền/vị trí)",
+          "definition_en": "Voluntarily cease to keep or claim; give up."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He will relinquish his role in June.",
+          "vi": "Ông ấy sẽ bàn giao vai trò vào tháng Sáu."
+        }
+      ],
+      "topics": [
+        "CAREER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Relinquish + control/post.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "reluctant-a",
+      "word": "reluctant",
+      "phonetic": {
+        "us": "/rɪˈlʌktənt/",
+        "uk": "/rɪˈlʌktənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "miễn cưỡng, do dự",
+          "definition_en": "Unwilling and hesitant."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Suppliers were reluctant to cut prices.",
+          "vi": "Nhà cung cấp ngần ngại giảm giá."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Reluctant + TO + V0.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "remedy-n",
+      "word": "remedy",
+      "phonetic": {
+        "us": "/ˈremədi/",
+        "uk": "/ˈremədi/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "biện pháp khắc phục",
+          "definition_en": "A means of counteracting or eliminating something undesirable."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Adding staff is the fastest remedy.",
+          "vi": "Thêm nhân sự là biện pháp khắc phục nhanh nhất."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Effective remedy.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "render-v",
+      "word": "render",
+      "phonetic": {
+        "us": "/ˈrendər/",
+        "uk": "/ˈrendər/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "cung cấp (dịch vụ); làm cho trở nên",
+          "definition_en": "Provide or give; cause to be."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Services rendered are billed monthly.",
+          "vi": "Dịch vụ đã cung cấp được xuất hóa đơn hàng tháng."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Services rendered / render obsolete.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "replicate-v",
+      "word": "replicate",
+      "phonetic": {
+        "us": "/ˈreplɪkeɪt/",
+        "uk": "/ˈreplɪkeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "tái tạo, nhân rộng mô hình",
+          "definition_en": "Make an exact copy of; reproduce."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We aim to replicate this store model.",
+          "vi": "Chúng tôi muốn nhân rộng mô hình cửa hàng này."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Replicate + success/results.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "reprimand-v",
+      "word": "reprimand",
+      "phonetic": {
+        "us": "/ˈreprɪmænd/",
+        "uk": "/ˈreprɪmænd/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "khiển trách",
+          "definition_en": "Rebuke someone officially."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Staff are reprimanded for safety breaches.",
+          "vi": "Nhân viên bị khiển trách nếu vi phạm an toàn."
+        }
+      ],
+      "topics": [
         "HR"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Failure to renew safety certifications triggers automatic revocation of site badges.",
-          "vi": "Không gia hạn chứng chỉ an toàn sẽ dẫn đến việc thu hồi tự động thẻ ra vào công trường.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "license revocation",
-        "access revocation",
-        "notice of revocation"
-      ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Reprimand + FOR.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "repossession-n",
-      "word": "repossession",
+      "id": "repudiate-v",
+      "word": "repudiate",
       "phonetic": {
-        "us": "/ˌriː.pəˈzeʃ.ən/"
+        "us": "/rɪˈpjuːdieɪt/",
+        "uk": "/rɪˈpjuːdieɪt/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "việc thu hồi tài sản do người vay không thực hiện nghĩa vụ thanh toán",
-          "definition_en": "the act of taking back property because the buyer has failed to make required payments",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "verb",
+          "meaning_vi": "bác bỏ, từ chối công nhận",
+          "definition_en": "Refuse to accept or be associated with."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The board repudiated the unauthorized memo.",
+          "vi": "Hội đồng bác bỏ thông báo chưa được phép."
         }
       ],
       "topics": [
-        "FINANCE",
-        "BANKING",
         "LEGAL"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The lender issued a warning before beginning repossession proceedings.",
-          "vi": "Bên cho vay đã gửi cảnh báo trước khi bắt đầu thủ tục thu hồi tài sản.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "repossession proceedings",
-        "repossession notice",
-        "repossession order"
-      ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "tips": "Mẹo: Repudiate + claim/contract.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "revalue-v",
-      "word": "revalue",
+      "id": "resilient-a",
+      "word": "resilient",
       "phonetic": {
-        "us": "/ˌriːˈvæl.ju/"
+        "us": "/rɪˈzɪliənt/",
+        "uk": "/rɪˈzɪliənt/"
       },
       "senses": [
         {
-          "pos": "v",
-          "meaning_vi": "định giá lại; xác định lại giá trị của tài sản hoặc tiền tệ",
-          "definition_en": "to calculate the value of something again, especially to give it a higher value",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "adjective",
+          "meaning_vi": "kiên cường, phục hồi nhanh",
+          "definition_en": "Able to withstand or recover quickly from difficult conditions."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our supply chain proved resilient.",
+          "vi": "Chuỗi cung ứng chứng tỏ khả năng phục hồi tốt."
         }
       ],
       "topics": [
-        "FINANCE",
-        "BUSINESS",
-        "REAL_ESTATE"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "revalue",
-        "vs_es": "revalues",
-        "v2": "revalued",
-        "v3": "revalued",
-        "ving": "revaluing"
-      },
-      "examples": [
-        {
-          "en": "The auditors asked the company to revalue its property portfolio.",
-          "vi": "Kiểm toán viên yêu cầu công ty định giá lại danh mục bất động sản.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "revalue assets",
-        "revalue a property",
-        "revalue a currency"
+        "BUSINESS"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "tips": "Mẹo: Resilient + economy/system.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "revaluation-n",
-      "word": "revaluation",
+      "id": "resolute-a",
+      "word": "resolute",
       "phonetic": {
-        "us": "/riːˌvæljuːˈeɪ.ʃən/"
+        "us": "/ˈrezəluːt/",
+        "uk": "/ˈrezəluːt/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "sự định giá lại; việc tính lại giá trị tài sản hoặc nâng giá trị đồng tiền",
-          "definition_en": "the act of calculating the value of something again, especially to give it a higher value",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "adjective",
+          "meaning_vi": "kiên quyết, dứt khoát",
+          "definition_en": "Admirably purposeful, determined, and unwavering."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Management stayed resolute on quality.",
+          "vi": "Ban quản lý kiên quyết giữ chuẩn chất lượng."
         }
       ],
       "topics": [
-        "FINANCE",
-        "BUSINESS",
-        "REAL_ESTATE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The property revaluation increased the reported value of the company's assets.",
-          "vi": "Việc định giá lại bất động sản làm tăng giá trị tài sản được báo cáo của công ty.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "asset revaluation",
-        "revaluation reserve",
-        "revaluation of property"
+        "BUSINESS"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "tips": "Mẹo: Resolute + stance/commitment.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "respective-a",
+      "word": "respective",
+      "phonetic": {
+        "us": "/rɪˈspektɪv/",
+        "uk": "/rɪˈspektɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "tương ứng của từng người/bên",
+          "definition_en": "Belonging or relating separately to each."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Leads returned to their respective desks.",
+          "vi": "Các trưởng nhóm quay về bàn làm việc tương ứng."
+        }
+      ],
+      "topics": [
+        "OFFICE"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Their respective + N(số nhiều).",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "retaliate-v",
+      "word": "retaliate",
+      "phonetic": {
+        "us": "/rɪˈtælieɪt/",
+        "uk": "/rɪˈtælieɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "trả đũa (thuế/thương mại)",
+          "definition_en": "Make an attack or return like for like."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Rivals may retaliate with lower prices.",
+          "vi": "Đối thủ có thể đáp trả bằng giá thấp hơn."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Retaliate + against/with.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "revamp-v",
+      "word": "revamp",
+      "phonetic": {
+        "us": "/ˌriːˈvæmp/",
+        "uk": "/ˌriːˈvæmp/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "cải tiến, làm mới diện mạo",
+          "definition_en": "Give new and improved form or appearance to."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We revamped our checkout web page.",
+          "vi": "Chúng tôi làm mới trang thanh toán web."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Revamp + website/menu.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "rigorous-a",
+      "word": "rigorous",
+      "phonetic": {
+        "us": "/ˈrɪɡərəs/",
+        "uk": "/ˈrɪɡərəs/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "nghiêm ngặt, khắt khe",
+          "definition_en": "Extremely thorough, exhaustive, or accurate."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Every batch undergoes rigorous testing.",
+          "vi": "Mỗi lô hàng đều qua kiểm tra nghiêm ngặt."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Rigorous standards/testing.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "robust-a",
+      "word": "robust",
+      "phonetic": {
+        "us": "/rəʊˈbʌst/",
+        "uk": "/rəʊˈbʌst/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "vững chắc, mạnh mẽ",
+          "definition_en": "Strong and healthy; vigorous."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Sales showed robust growth in Asia.",
+          "vi": "Doanh số tăng trưởng mạnh mẽ tại châu Á."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Robust + demand/system.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "rudimentary-a",
+      "word": "rudimentary",
+      "phonetic": {
+        "us": "/ˌruːdɪˈmentəri/",
+        "uk": "/ˌruːdɪˈmentəri/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "sơ đẳng, cơ bản nhất",
+          "definition_en": "Involving or limited to basic principles."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Interns need rudimentary Excel skills.",
+          "vi": "Thực tập sinh cần kỹ năng Excel cơ bản."
+        }
+      ],
+      "topics": [
+        "EDUCATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Rudimentary knowledge/tools.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 164
 }

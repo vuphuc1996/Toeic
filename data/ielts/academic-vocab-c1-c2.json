@@ -1,0 +1,2906 @@
+{
+  "schemaVersion": "1.0.0",
+  "total": 100,
+  "words": [
+    {
+      "id": "ielts-acad-001",
+      "word": "alleviate",
+      "phonetic": {
+        "us": "/əˈliː.vi.eɪt/",
+        "uk": "/əˈliː.vi.eɪt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Environment & Policy",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "làm giảm nhẹ (vấn đề, áp lực)",
+          "definition_en": "làm giảm nhẹ (vấn đề, áp lực)"
+        }
+      ],
+      "collocations": [
+        "alleviate poverty",
+        "alleviate traffic congestion"
+      ],
+      "examples": [
+        {
+          "en": "Public transit investments can alleviate urban congestion.",
+          "vi": "Đầu tư giao thông công cộng có thể giảm bớt ùn tắc đô thị."
+        }
+      ],
+      "tip": "Dùng thay cho 'reduce' trong bài luận Problem-Solution."
+    },
+    {
+      "id": "ielts-acad-002",
+      "word": "exacerbate",
+      "phonetic": {
+        "us": "/ɪɡˈzæs.ər.beɪt/",
+        "uk": "/ɪɡˈzæs.ər.beɪt/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Society",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "làm trầm trọng thêm",
+          "definition_en": "làm trầm trọng thêm"
+        }
+      ],
+      "collocations": [
+        "exacerbate the crisis",
+        "exacerbate inequality"
+      ],
+      "examples": [
+        {
+          "en": "Unregulated construction may exacerbate housing shortages.",
+          "vi": "Xây dựng thiếu kiểm soát có thể làm trầm trọng thêm tình trạng thiếu nhà ở."
+        }
+      ],
+      "tip": "Cặp trái nghĩa đắt giá với 'alleviate'."
+    },
+    {
+      "id": "ielts-acad-003",
+      "word": "mitigate",
+      "phonetic": {
+        "us": "/ˈmɪt.ɪ.ɡeɪt/",
+        "uk": "/ˈmɪt.ɪ.ɡeɪt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Environment",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "giảm thiểu tác hại/rủi ro",
+          "definition_en": "giảm thiểu tác hại/rủi ro"
+        }
+      ],
+      "collocations": [
+        "mitigate climate change",
+        "mitigate risks"
+      ],
+      "examples": [
+        {
+          "en": "Coastal forests help mitigate the impact of storms.",
+          "vi": "Rừng ven biển giúp giảm thiểu tác động của bão."
+        }
+      ],
+      "tip": "Rất hay đi với 'impact / effects / risks' trong Task 2."
+    },
+    {
+      "id": "ielts-acad-004",
+      "word": "ubiquitous",
+      "phonetic": {
+        "us": "/juːˈbɪk.wɪ.təs/",
+        "uk": "/juːˈbɪk.wɪ.təs/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Technology",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "có mặt ở khắp mọi nơi",
+          "definition_en": "có mặt ở khắp mọi nơi"
+        }
+      ],
+      "collocations": [
+        "ubiquitous smartphones",
+        "become ubiquitous"
+      ],
+      "examples": [
+        {
+          "en": "Smartphones have become ubiquitous in modern classrooms.",
+          "vi": "Điện thoại thông minh đã trở nên phổ biến khắp nơi trong lớp học hiện đại."
+        }
+      ],
+      "tip": "Thay thế tuyệt vời cho 'everywhere / very common'."
+    },
+    {
+      "id": "ielts-acad-005",
+      "word": "unprecedented",
+      "phonetic": {
+        "us": "/ʌnˈpres.ɪ.den.tɪd/",
+        "uk": "/ʌnˈpres.ɪ.den.tɪd/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Society",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "chưa từng có tiền lệ",
+          "definition_en": "chưa từng có tiền lệ"
+        }
+      ],
+      "collocations": [
+        "unprecedented rate",
+        "unprecedented scale"
+      ],
+      "examples": [
+        {
+          "en": "Remote work expanded at an unprecedented rate.",
+          "vi": "Làm việc từ xa đã mở rộng với tốc độ chưa từng có."
+        }
+      ],
+      "tip": "Dùng để nhấn mạnh mức độ đột biến ở cả Task 1 và Task 2."
+    },
+    {
+      "id": "ielts-acad-006",
+      "word": "detrimental",
+      "phonetic": {
+        "us": "/ˌdet.rɪˈmen.təl/",
+        "uk": "/ˌdet.rɪˈmen.təl/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Health & Society",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "có hại, bất lợi",
+          "definition_en": "có hại, bất lợi"
+        }
+      ],
+      "collocations": [
+        "detrimental to health",
+        "detrimental effect"
+      ],
+      "examples": [
+        {
+          "en": "Excessive screen time is detrimental to children's sleep.",
+          "vi": "Thời gian dùng màn hình quá mức có hại cho giấc ngủ của trẻ."
+        }
+      ],
+      "tip": "Thay cho 'bad/harmful'; luôn đi với giới từ TO."
+    },
+    {
+      "id": "ielts-acad-007",
+      "word": "indispensable",
+      "phonetic": {
+        "us": "/ˌɪn.dɪˈspen.sə.bəl/",
+        "uk": "/ˌɪn.dɪˈspen.sə.bəl/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Education & Tech",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "không thể thiếu",
+          "definition_en": "không thể thiếu"
+        }
+      ],
+      "collocations": [
+        "indispensable tool",
+        "indispensable part"
+      ],
+      "examples": [
+        {
+          "en": "Digital literacy is indispensable for modern careers.",
+          "vi": "Kỹ năng số là điều không thể thiếu cho sự nghiệp hiện đại."
+        }
+      ],
+      "tip": "Dùng thay cho 'very important/necessary'."
+    },
+    {
+      "id": "ielts-acad-008",
+      "word": "proliferate",
+      "phonetic": {
+        "us": "/prəˈlɪf.ə.reɪt/",
+        "uk": "/prəˈlɪf.ə.reɪt/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Technology",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "sinh sôi, gia tăng nhanh chóng",
+          "definition_en": "sinh sôi, gia tăng nhanh chóng"
+        }
+      ],
+      "collocations": [
+        "proliferate rapidly",
+        "proliferation of"
+      ],
+      "examples": [
+        {
+          "en": "Online courses have proliferated over the past decade.",
+          "vi": "Các khóa học trực tuyến đã tăng nhanh trong thập kỷ qua."
+        }
+      ],
+      "tip": "Danh từ 'the proliferation of...' mở bài Task 2 cực sang."
+    },
+    {
+      "id": "ielts-acad-009",
+      "word": "plummet",
+      "phonetic": {
+        "us": "/ˈplʌm.ɪt/",
+        "uk": "/ˈplʌm.ɪt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Task 1 Trends",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "lao dốc, giảm mạnh đột ngột",
+          "definition_en": "lao dốc, giảm mạnh đột ngột"
+        }
+      ],
+      "collocations": [
+        "plummet sharply",
+        "plummet to a low"
+      ],
+      "examples": [
+        {
+          "en": "Newspaper print sales plummeted between 2010 and 2020.",
+          "vi": "Doanh số báo in đã lao dốc từ năm 2010 đến 2020."
+        }
+      ],
+      "tip": "Từ ăn điểm Task 1 mô tả đường đi xuống dốc đứng."
+    },
+    {
+      "id": "ielts-acad-010",
+      "word": "soar",
+      "phonetic": {
+        "us": "/sɔːr/",
+        "uk": "/sɔːr/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Task 1 Trends",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "tăng vọt",
+          "definition_en": "tăng vọt"
+        }
+      ],
+      "collocations": [
+        "soar dramatically",
+        "soar to a peak"
+      ],
+      "examples": [
+        {
+          "en": "Renewable energy output soared after 2018.",
+          "vi": "Sản lượng năng lượng tái tạo tăng vọt sau năm 2018."
+        }
+      ],
+      "tip": "Từ ăn điểm Task 1 mô tả đường đi lên dốc đứng."
+    },
+    {
+      "id": "ielts-acad-011",
+      "word": "plateau",
+      "phonetic": {
+        "us": "/plætˈoʊ/",
+        "uk": "/plætˈoʊ/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Task 1 Trends",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "đi ngang, chững lại ở mức ổn định",
+          "definition_en": "đi ngang, chững lại ở mức ổn định"
+        }
+      ],
+      "collocations": [
+        "plateau at",
+        "reach a plateau"
+      ],
+      "examples": [
+        {
+          "en": "User growth plateaued at 4 million in 2022.",
+          "vi": "Tăng trưởng người dùng chững lại ở mức 4 triệu vào năm 2022."
+        }
+      ],
+      "tip": "Dùng khi đường biểu đồ phẳng ra sau giai đoạn tăng/giảm."
+    },
+    {
+      "id": "ielts-acad-012",
+      "word": "fluctuate",
+      "phonetic": {
+        "us": "/ˈflʌk.tʃu.eɪt/",
+        "uk": "/ˈflʌk.tʃu.eɪt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Task 1 Trends",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "dao động lên xuống",
+          "definition_en": "dao động lên xuống"
+        }
+      ],
+      "collocations": [
+        "fluctuate wildly",
+        "fluctuate around"
+      ],
+      "examples": [
+        {
+          "en": "Wheat prices fluctuated around $250 per ton.",
+          "vi": "Giá lúa mì dao động quanh mức 250 đô một tấn."
+        }
+      ],
+      "tip": "Dùng khi đường biểu đồ lên xuống liên tục."
+    },
+    {
+      "id": "ielts-acad-013",
+      "word": "disparity",
+      "phonetic": {
+        "us": "/dɪˈspær.ə.ti/",
+        "uk": "/dɪˈspær.ə.ti/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Economics & Society",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự chênh lệch, bất bình đẳng",
+          "definition_en": "sự chênh lệch, bất bình đẳng"
+        }
+      ],
+      "collocations": [
+        "income disparity",
+        "regional disparity"
+      ],
+      "examples": [
+        {
+          "en": "There is a widening disparity between urban and rural incomes.",
+          "vi": "Có sự chênh lệch ngày càng lớn giữa thu nhập thành thị và nông thôn."
+        }
+      ],
+      "tip": "Thay cho 'big difference' trong bài luận xã hội."
+    },
+    {
+      "id": "ielts-acad-014",
+      "word": "feasible",
+      "phonetic": {
+        "us": "/ˈfiː.zə.bəl/",
+        "uk": "/ˈfiː.zə.bəl/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Policy",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "khả thi",
+          "definition_en": "khả thi"
+        }
+      ],
+      "collocations": [
+        "economically feasible",
+        "feasible solution"
+      ],
+      "examples": [
+        {
+          "en": "High-speed rail is a feasible alternative to short flights.",
+          "vi": "Đường sắt cao tốc là giải pháp thay thế khả thi cho các chuyến bay ngắn."
+        }
+      ],
+      "tip": "Rất hay dùng ở phần giải pháp (Solution) trong Task 2."
+    },
+    {
+      "id": "ielts-acad-015",
+      "word": "sustainable",
+      "phonetic": {
+        "us": "/səˈsteɪ.nə.bəl/",
+        "uk": "/səˈsteɪ.nə.bəl/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Environment",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "bền vững",
+          "definition_en": "bền vững"
+        }
+      ],
+      "collocations": [
+        "sustainable development",
+        "environmentally sustainable"
+      ],
+      "examples": [
+        {
+          "en": "Cities must invest in sustainable public transport.",
+          "vi": "Các thành phố phải đầu tư vào giao thông công cộng bền vững."
+        }
+      ],
+      "tip": "Từ khóa vàng cho mọi đề về Môi trường & Đô thị."
+    },
+    {
+      "id": "ielts-acad-016",
+      "word": "incentivize",
+      "phonetic": {
+        "us": "/ɪnˈsen.tɪ.vaɪz/",
+        "uk": "/ɪnˈsen.tɪ.vaɪz/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Government & Policy",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "khuyến khích (bằng lợi ích/chính sách)",
+          "definition_en": "khuyến khích (bằng lợi ích/chính sách)"
+        }
+      ],
+      "collocations": [
+        "incentivize businesses",
+        "tax incentives"
+      ],
+      "examples": [
+        {
+          "en": "Governments can incentivize recycling through tax rebates.",
+          "vi": "Chính phủ có thể khuyến khích tái chế thông qua giảm thuế."
+        }
+      ],
+      "tip": "Dùng khi đề xuất chính sách của chính phủ."
+    },
+    {
+      "id": "ielts-acad-017",
+      "word": "curb",
+      "phonetic": {
+        "us": "/kɜːrb/",
+        "uk": "/kɜːrb/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Environment & Law",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "kiềm chế, hạn chế",
+          "definition_en": "kiềm chế, hạn chế"
+        }
+      ],
+      "collocations": [
+        "curb emissions",
+        "curb inflation"
+      ],
+      "examples": [
+        {
+          "en": "Stricter laws are needed to curb carbon emissions.",
+          "vi": "Cần luật nghiêm hơn để kiềm chế khí thải carbon."
+        }
+      ],
+      "tip": "Ngắn gọn, mạnh mẽ hơn 'control/reduce'."
+    },
+    {
+      "id": "ielts-acad-018",
+      "word": "foster",
+      "phonetic": {
+        "us": "/ˈfɑː.stər/",
+        "uk": "/ˈfɑː.stər/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Education & Society",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "nuôi dưỡng, thúc đẩy",
+          "definition_en": "nuôi dưỡng, thúc đẩy"
+        }
+      ],
+      "collocations": [
+        "foster creativity",
+        "foster innovation"
+      ],
+      "examples": [
+        {
+          "en": "Group projects foster collaboration among students.",
+          "vi": "Dự án nhóm thúc đẩy sự hợp tác giữa học sinh."
+        }
+      ],
+      "tip": "Dùng tốt cho cả Education và Workplace."
+    },
+    {
+      "id": "ielts-acad-019",
+      "word": "hamper",
+      "phonetic": {
+        "us": "/ˈhæm.pər/",
+        "uk": "/ˈhæm.pər/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Economy & Work",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "cản trở, làm chậm lại",
+          "definition_en": "cản trở, làm chậm lại"
+        }
+      ],
+      "collocations": [
+        "hamper growth",
+        "hamper progress"
+      ],
+      "examples": [
+        {
+          "en": "Outdated infrastructure can hamper economic growth.",
+          "vi": "Hạ tầng lạc hậu có thể cản trở tăng trưởng kinh tế."
+        }
+      ],
+      "tip": "Thay cho 'stop/prevent' một cách học thuật."
+    },
+    {
+      "id": "ielts-acad-020",
+      "word": "advocate",
+      "phonetic": {
+        "us": "/ˈæd.və.keɪt/",
+        "uk": "/ˈæd.və.keɪt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Opinion Essays",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "ủng hộ, tán thành công khai",
+          "definition_en": "ủng hộ, tán thành công khai"
+        }
+      ],
+      "collocations": [
+        "advocate for",
+        "strongly advocate"
+      ],
+      "examples": [
+        {
+          "en": "Many educators advocate for smaller class sizes.",
+          "vi": "Nhiều nhà giáo dục ủng hộ quy mô lớp học nhỏ hơn."
+        }
+      ],
+      "tip": "Dùng để nêu quan điểm của một phe trong Discussion essay."
+    },
+    {
+      "id": "ielts-acad-021",
+      "word": "repercussion",
+      "phonetic": {
+        "us": "/ˌriː.pərˈkʌʃ.ən/",
+        "uk": "/ˌriː.pərˈkʌʃ.ən/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Society & Policy",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "hệ lụy, hậu quả gián tiếp",
+          "definition_en": "hệ lụy, hậu quả gián tiếp"
+        }
+      ],
+      "collocations": [
+        "serious repercussions",
+        "long-term repercussions"
+      ],
+      "examples": [
+        {
+          "en": "Plastic pollution has severe repercussions for marine life.",
+          "vi": "Ô nhiễm nhựa gây ra những hệ lụy nghiêm trọng cho sinh vật biển."
+        }
+      ],
+      "tip": "Thay cho 'bad results/effects' ở Band 8.0+."
+    },
+    {
+      "id": "ielts-acad-022",
+      "word": "paramount",
+      "phonetic": {
+        "us": "/ˈpær.ə.maʊnt/",
+        "uk": "/ˈpær.ə.maʊnt/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Opinion Essays",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "tối quan trọng, hàng đầu",
+          "definition_en": "tối quan trọng, hàng đầu"
+        }
+      ],
+      "collocations": [
+        "of paramount importance",
+        "paramount concern"
+      ],
+      "examples": [
+        {
+          "en": "Data privacy is of paramount importance in healthcare.",
+          "vi": "Quyền riêng tư dữ liệu có tầm quan trọng hàng đầu trong y tế."
+        }
+      ],
+      "tip": "Cụm 'of paramount importance' thay cho 'very important'."
+    },
+    {
+      "id": "ielts-acad-023",
+      "word": "prevalent",
+      "phonetic": {
+        "us": "/ˈprev.əl.ənt/",
+        "uk": "/ˈprev.əl.ənt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Society & Health",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "phổ biến, thịnh hành",
+          "definition_en": "phổ biến, thịnh hành"
+        }
+      ],
+      "collocations": [
+        "increasingly prevalent",
+        "prevalent issue"
+      ],
+      "examples": [
+        {
+          "en": "Sedentary lifestyles are increasingly prevalent among office workers.",
+          "vi": "Lối sống ít vận động ngày càng phổ biến ở nhân viên văn phòng."
+        }
+      ],
+      "tip": "Rất hay dùng ở câu mở bài (Background statement)."
+    },
+    {
+      "id": "ielts-acad-024",
+      "word": "allocate",
+      "phonetic": {
+        "us": "/ˈæl.ə.keɪt/",
+        "uk": "/ˈæl.ə.keɪt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Government Spending",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "phân bổ (ngân sách/nguồn lực)",
+          "definition_en": "phân bổ (ngân sách/nguồn lực)"
+        }
+      ],
+      "collocations": [
+        "allocate funds to",
+        "allocate resources"
+      ],
+      "examples": [
+        {
+          "en": "More funding should be allocated to rural schools.",
+          "vi": "Nên phân bổ thêm ngân sách cho trường học nông thôn."
+        }
+      ],
+      "tip": "Từ khóa kinh điển cho đề 'Chính phủ nên chi tiền vào đâu?'."
+    },
+    {
+      "id": "ielts-acad-025",
+      "word": "plausible",
+      "phonetic": {
+        "us": "/ˈplɔː.zə.bəl/",
+        "uk": "/ˈplɔː.zə.bəl/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Argumentation",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "hợp lý, có vẻ đáng tin",
+          "definition_en": "hợp lý, có vẻ đáng tin"
+        }
+      ],
+      "collocations": [
+        "plausible explanation",
+        "plausible solution"
+      ],
+      "examples": [
+        {
+          "en": "Subsidizing electric buses is a plausible short-term measure.",
+          "vi": "Trợ giá xe buýt điện là một biện pháp ngắn hạn hợp lý."
+        }
+      ],
+      "tip": "Dùng để đánh giá giải pháp trong Task 2."
+    },
+    {
+      "id": "ielts-acad-026",
+      "word": "erosion",
+      "phonetic": {
+        "us": "/ɪˈroʊ.ʒən/",
+        "uk": "/ɪˈroʊ.ʒən/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Culture & Environment",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự xói mòn (đất đai hoặc giá trị)",
+          "definition_en": "sự xói mòn (đất đai hoặc giá trị)"
+        }
+      ],
+      "collocations": [
+        "cultural erosion",
+        "soil erosion"
+      ],
+      "examples": [
+        {
+          "en": "Globalization has sparked fears of cultural erosion.",
+          "vi": "Toàn cầu hóa làm dấy lên lo ngại về sự xói mòn văn hóa."
+        }
+      ],
+      "tip": "Dùng được cả nghĩa đen (đất) và nghĩa bóng (văn hóa/niềm tin)."
+    },
+    {
+      "id": "ielts-acad-027",
+      "word": "resilient",
+      "phonetic": {
+        "us": "/rɪˈzɪl.i.ənt/",
+        "uk": "/rɪˈzɪl.i.ənt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Society & Economy",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "kiên cường, phục hồi nhanh",
+          "definition_en": "kiên cường, phục hồi nhanh"
+        }
+      ],
+      "collocations": [
+        "resilient economy",
+        "build resilience"
+      ],
+      "examples": [
+        {
+          "en": "Diversified economies are more resilient to global shocks.",
+          "vi": "Các nền kinh tế đa dạng hóa phục hồi tốt hơn trước cú sốc toàn cầu."
+        }
+      ],
+      "tip": "Tính từ tích cực dùng cho cả người và hệ thống."
+    },
+    {
+      "id": "ielts-acad-028",
+      "word": "complement",
+      "phonetic": {
+        "us": "/ˈkɑːm.plə.ment/",
+        "uk": "/ˈkɑːm.plə.ment/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Education & Work",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "bổ trợ, hoàn thiện lẫn nhau",
+          "definition_en": "bổ trợ, hoàn thiện lẫn nhau"
+        }
+      ],
+      "collocations": [
+        "complement each other",
+        "complement traditional learning"
+      ],
+      "examples": [
+        {
+          "en": "Online tools should complement, not replace, classroom teachers.",
+          "vi": "Công cụ trực tuyến nên bổ trợ chứ không thay thế giáo viên trên lớp."
+        }
+      ],
+      "tip": "Rất hay dùng cho câu kết luận cân bằng hai mặt."
+    },
+    {
+      "id": "ielts-acad-029",
+      "word": "obsolete",
+      "phonetic": {
+        "us": "/ˌɑːb.səˈliːt/",
+        "uk": "/ˌɑːb.səˈliːt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Technology",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "lỗi thời, không còn dùng nữa",
+          "definition_en": "lỗi thời, không còn dùng nữa"
+        }
+      ],
+      "collocations": [
+        "become obsolete",
+        "render obsolete"
+      ],
+      "examples": [
+        {
+          "en": "Streaming services have made physical DVDs largely obsolete.",
+          "vi": "Dịch vụ phát trực tuyến đã khiến đĩa DVD vật lý gần như lỗi thời."
+        }
+      ],
+      "tip": "Dùng khi nói về công nghệ mới thay thế cái cũ."
+    },
+    {
+      "id": "ielts-acad-030",
+      "word": "conducive",
+      "phonetic": {
+        "us": "/kənˈduː.sɪv/",
+        "uk": "/kənˈduː.sɪv/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Education & Environment",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "có lợi cho, tạo điều kiện cho",
+          "definition_en": "có lợi cho, tạo điều kiện cho"
+        }
+      ],
+      "collocations": [
+        "conducive to learning",
+        "conducive environment"
+      ],
+      "examples": [
+        {
+          "en": "Quiet libraries are conducive to deep concentration.",
+          "vi": "Thư viện yên tĩnh tạo điều kiện thuận lợi cho sự tập trung sâu."
+        }
+      ],
+      "tip": "Luôn đi với giới từ TO: 'conducive to + N/V-ing'."
+    },
+    {
+      "id": "ielts-acad-031",
+      "word": "aggravate",
+      "phonetic": {
+        "us": "/ˈæɡ.rə.veɪt/",
+        "uk": "/ˈæɡ.rə.veɪt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Society & Policy",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "làm trầm trọng thêm",
+          "definition_en": "làm trầm trọng thêm"
+        }
+      ],
+      "collocations": [
+        "aggravate traffic",
+        "aggravate tensions"
+      ],
+      "examples": [
+        {
+          "en": "Rising fuel costs could aggravate inflation.",
+          "vi": "Chi phí nhiên liệu tăng có thể làm lạm phát trầm trọng hơn."
+        }
+      ],
+      "tip": "Đồng nghĩa với 'exacerbate', dùng cho vấn đề/tình huống xấu."
+    },
+    {
+      "id": "ielts-acad-032",
+      "word": "ambiguous",
+      "phonetic": {
+        "us": "/æmˈbɪɡ.ju.əs/",
+        "uk": "/æmˈbɪɡ.ju.əs/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Law & Media",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "mơ hồ, đa nghĩa",
+          "definition_en": "mơ hồ, đa nghĩa"
+        }
+      ],
+      "collocations": [
+        "ambiguous wording",
+        "legally ambiguous"
+      ],
+      "examples": [
+        {
+          "en": "Vague regulations leave consumers with ambiguous protections.",
+          "vi": "Quy định mơ hồ khiến người tiêu dùng được bảo vệ không rõ ràng."
+        }
+      ],
+      "tip": "Trái nghĩa: explicit / unambiguous."
+    },
+    {
+      "id": "ielts-acad-033",
+      "word": "ameliorate",
+      "phonetic": {
+        "us": "/əˈmiːl.jə.reɪt/",
+        "uk": "/əˈmiːl.jə.reɪt/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Policy & Economy",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "cải thiện (tình trạng xấu)",
+          "definition_en": "cải thiện (tình trạng xấu)"
+        }
+      ],
+      "collocations": [
+        "ameliorate living conditions",
+        "ameliorate poverty"
+      ],
+      "examples": [
+        {
+          "en": "Targeted subsidies can ameliorate rural poverty.",
+          "vi": "Trợ cấp đúng mục tiêu có thể cải thiện tình trạng nghèo ở nông thôn."
+        }
+      ],
+      "tip": "Từ C2 cực sang thay cho 'improve a bad situation'."
+    },
+    {
+      "id": "ielts-acad-034",
+      "word": "anomalous",
+      "phonetic": {
+        "us": "/əˈnɑː.mə.ləs/",
+        "uk": "/əˈnɑː.mə.ləs/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.5+",
+      "domain": "Task 1 & Science",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "bất thường, lệch chuẩn",
+          "definition_en": "bất thường, lệch chuẩn"
+        }
+      ],
+      "collocations": [
+        "anomalous spike",
+        "anomalous data"
+      ],
+      "examples": [
+        {
+          "en": "2020 showed an anomalous drop in global air travel.",
+          "vi": "Năm 2020 ghi nhận mức giảm bất thường về hàng không toàn cầu."
+        }
+      ],
+      "tip": "Dùng mô tả số liệu ngoại lệ trong Task 1."
+    },
+    {
+      "id": "ielts-acad-035",
+      "word": "augment",
+      "phonetic": {
+        "us": "/ɔːɡˈment/",
+        "uk": "/ɔːɡˈment/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Technology & Work",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "bổ sung, tăng cường thêm",
+          "definition_en": "bổ sung, tăng cường thêm"
+        }
+      ],
+      "collocations": [
+        "augment income",
+        "augment human skills"
+      ],
+      "examples": [
+        {
+          "en": "AI tools should augment human judgment rather than replace it.",
+          "vi": "Công cụ AI nên tăng cường phán đoán của con người thay vì thay thế."
+        }
+      ],
+      "tip": "Rất hay dùng trong chủ đề AI & Việc làm."
+    },
+    {
+      "id": "ielts-acad-036",
+      "word": "autonomous",
+      "phonetic": {
+        "us": "/ɔːˈtɑː.nə.məs/",
+        "uk": "/ɔːˈtɑː.nə.məs/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Technology",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "tự động, tự chủ",
+          "definition_en": "tự động, tự chủ"
+        }
+      ],
+      "collocations": [
+        "autonomous vehicles",
+        "autonomous learning"
+      ],
+      "examples": [
+        {
+          "en": "Autonomous vehicles may cut commuter accidents.",
+          "vi": "Xe tự hành có thể giảm tai nạn giao thông."
+        }
+      ],
+      "tip": "Từ khóa cho chủ đề Robot & Xe tự lái."
+    },
+    {
+      "id": "ielts-acad-037",
+      "word": "bolster",
+      "phonetic": {
+        "us": "/ˈboʊl.stər/",
+        "uk": "/ˈboʊl.stər/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Economy & Society",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "củng cố, tăng cường",
+          "definition_en": "củng cố, tăng cường"
+        }
+      ],
+      "collocations": [
+        "bolster confidence",
+        "bolster the economy"
+      ],
+      "examples": [
+        {
+          "en": "Tourism recovery helped bolster local employment.",
+          "vi": "Sự phục hồi du lịch giúp củng cố việc làm địa phương."
+        }
+      ],
+      "tip": "Thay cho 'strengthen / support'."
+    },
+    {
+      "id": "ielts-acad-038",
+      "word": "catalyst",
+      "phonetic": {
+        "us": "/ˈkæt.əl.ɪst/",
+        "uk": "/ˈkæt.əl.ɪst/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Change & Tech",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "chất xúc tác, động lực thúc đẩy",
+          "definition_en": "chất xúc tác, động lực thúc đẩy"
+        }
+      ],
+      "collocations": [
+        "catalyst for change",
+        "act as a catalyst"
+      ],
+      "examples": [
+        {
+          "en": "Remote work acted as a catalyst for digital transformation.",
+          "vi": "Làm việc từ xa đóng vai trò chất xúc tác cho chuyển đổi số."
+        }
+      ],
+      "tip": "Cụm hay: 'act as a catalyst for...'."
+    },
+    {
+      "id": "ielts-acad-039",
+      "word": "coherent",
+      "phonetic": {
+        "us": "/koʊˈhɪr.ənt/",
+        "uk": "/koʊˈhɪr.ənt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Argumentation",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "mạch lạc, nhất quán",
+          "definition_en": "mạch lạc, nhất quán"
+        }
+      ],
+      "collocations": [
+        "coherent strategy",
+        "coherent argument"
+      ],
+      "examples": [
+        {
+          "en": "Cities need a coherent long-term housing plan.",
+          "vi": "Các thành phố cần kế hoạch nhà ở dài hạn nhất quán."
+        }
+      ],
+      "tip": "Cũng là tên tiêu chí chấm điểm Coherence trong IELTS."
+    },
+    {
+      "id": "ielts-acad-040",
+      "word": "commodity",
+      "phonetic": {
+        "us": "/kəˈmɑː.də.ti/",
+        "uk": "/kəˈmɑː.də.ti/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Economics",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "hàng hóa thiết yếu / tài nguyên",
+          "definition_en": "hàng hóa thiết yếu / tài nguyên"
+        }
+      ],
+      "collocations": [
+        "basic commodities",
+        "scarce commodity"
+      ],
+      "examples": [
+        {
+          "en": "Clean water is becoming an increasingly scarce commodity.",
+          "vi": "Nước sạch đang trở thành tài nguyên ngày càng khan hiếm."
+        }
+      ],
+      "tip": "Dùng tốt cho cả Kinh tế và Môi trường."
+    },
+    {
+      "id": "ielts-acad-041",
+      "word": "compelling",
+      "phonetic": {
+        "us": "/kəmˈpel.ɪŋ/",
+        "uk": "/kəmˈpel.ɪŋ/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Argumentation",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "thuyết phục, hấp dẫn",
+          "definition_en": "thuyết phục, hấp dẫn"
+        }
+      ],
+      "collocations": [
+        "compelling evidence",
+        "compelling reason"
+      ],
+      "examples": [
+        {
+          "en": "There is compelling evidence that green spaces lower stress.",
+          "vi": "Có bằng chứng thuyết phục rằng không gian xanh giảm căng thẳng."
+        }
+      ],
+      "tip": "Thay cho 'strong / good reason'."
+    },
+    {
+      "id": "ielts-acad-042",
+      "word": "constrain",
+      "phonetic": {
+        "us": "/kənˈstreɪn/",
+        "uk": "/kənˈstreɪn/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Economy & Policy",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "hạn chế, kìm hãm",
+          "definition_en": "hạn chế, kìm hãm"
+        }
+      ],
+      "collocations": [
+        "constrain growth",
+        "budget constraints"
+      ],
+      "examples": [
+        {
+          "en": "Strict zoning laws can constrain housing supply.",
+          "vi": "Luật quy hoạch chặt chẽ có thể kìm hãm nguồn cung nhà ở."
+        }
+      ],
+      "tip": "Danh từ 'budget/time constraints' = hạn chế ngân sách/thời gian."
+    },
+    {
+      "id": "ielts-acad-043",
+      "word": "contentious",
+      "phonetic": {
+        "us": "/kənˈten.ʃəs/",
+        "uk": "/kənˈten.ʃəs/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Opinion Essays",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "gây tranh cãi",
+          "definition_en": "gây tranh cãi"
+        }
+      ],
+      "collocations": [
+        "contentious issue",
+        "remain contentious"
+      ],
+      "examples": [
+        {
+          "en": "Congestion pricing remains a contentious urban policy.",
+          "vi": "Thu phí vào nội đô vẫn là chính sách đô thị gây tranh cãi."
+        }
+      ],
+      "tip": "Mở bài Task 2 cực hay: '...is a contentious issue'."
+    },
+    {
+      "id": "ielts-acad-044",
+      "word": "converge",
+      "phonetic": {
+        "us": "/kənˈvɜːrdʒ/",
+        "uk": "/kənˈvɜːrdʒ/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Task 1 Trends",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "hội tụ, tiến lại gần nhau",
+          "definition_en": "hội tụ, tiến lại gần nhau"
+        }
+      ],
+      "collocations": [
+        "converge at",
+        "trends converge"
+      ],
+      "examples": [
+        {
+          "en": "By 2022, literacy rates in both regions converged at 95%.",
+          "vi": "Đến năm 2022, tỷ lệ biết chữ ở hai vùng hội tụ ở mức 95%."
+        }
+      ],
+      "tip": "Từ ăn điểm Task 1 khi 2 đường biểu đồ gặp nhau."
+    },
+    {
+      "id": "ielts-acad-045",
+      "word": "culminate",
+      "phonetic": {
+        "us": "/ˈkʌl.mɪ.neɪt/",
+        "uk": "/ˈkʌl.mɪ.neɪt/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Task 1 & Narratives",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "lên đến đỉnh điểm / kết thúc bằng",
+          "definition_en": "lên đến đỉnh điểm / kết thúc bằng"
+        }
+      ],
+      "collocations": [
+        "culminate in",
+        "culminate with"
+      ],
+      "examples": [
+        {
+          "en": "Months of research culminated in a breakthrough vaccine.",
+          "vi": "Nhiều tháng nghiên cứu đã kết thúc bằng vắc-xin đột phá."
+        }
+      ],
+      "tip": "Luôn đi với giới từ IN: 'culminate in'."
+    },
+    {
+      "id": "ielts-acad-046",
+      "word": "curtail",
+      "phonetic": {
+        "us": "/kɜːrˈteɪl/",
+        "uk": "/kɜːrˈteɪl/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Law & Environment",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "cắt giảm, thu hẹp",
+          "definition_en": "cắt giảm, thu hẹp"
+        }
+      ],
+      "collocations": [
+        "curtail emissions",
+        "curtail spending"
+      ],
+      "examples": [
+        {
+          "en": "Subsidies were curtailed to balance the national budget.",
+          "vi": "Trợ cấp bị cắt giảm để cân đối ngân sách quốc gia."
+        }
+      ],
+      "tip": "Trang trọng hơn 'cut down on'."
+    },
+    {
+      "id": "ielts-acad-047",
+      "word": "deplete",
+      "phonetic": {
+        "us": "/dɪˈpliːt/",
+        "uk": "/dɪˈpliːt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Environment",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "làm cạn kiệt",
+          "definition_en": "làm cạn kiệt"
+        }
+      ],
+      "collocations": [
+        "deplete resources",
+        "ozone depletion"
+      ],
+      "examples": [
+        {
+          "en": "Overfishing rapidly depletes marine ecosystems.",
+          "vi": "Đánh bắt quá mức làm cạn kiệt nhanh chóng hệ sinh thái biển."
+        }
+      ],
+      "tip": "Đi với 'natural resources / fossil fuels / reserves'."
+    },
+    {
+      "id": "ielts-acad-048",
+      "word": "deteriorate",
+      "phonetic": {
+        "us": "/dɪˈtɪr.i.ə.reɪt/",
+        "uk": "/dɪˈtɪr.i.ə.reɪt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Environment & Urban",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "xuống cấp, xấu đi",
+          "definition_en": "xuống cấp, xấu đi"
+        }
+      ],
+      "collocations": [
+        "air quality deteriorates",
+        "deteriorating infrastructure"
+      ],
+      "examples": [
+        {
+          "en": "Air quality deteriorates rapidly during dry winter months.",
+          "vi": "Chất lượng không khí xấu đi nhanh vào mùa đông khô."
+        }
+      ],
+      "tip": "Thay cho 'get worse'."
+    },
+    {
+      "id": "ielts-acad-049",
+      "word": "diminish",
+      "phonetic": {
+        "us": "/dɪˈmɪn.ɪʃ/",
+        "uk": "/dɪˈmɪn.ɪʃ/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Task 1 & Society",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "giảm sút, thu nhỏ",
+          "definition_en": "giảm sút, thu nhỏ"
+        }
+      ],
+      "collocations": [
+        "diminishing returns",
+        "diminish over time"
+      ],
+      "examples": [
+        {
+          "en": "Public trust diminishes when agencies lack transparency.",
+          "vi": "Niềm tin công chúng giảm sút khi cơ quan thiếu minh bạch."
+        }
+      ],
+      "tip": "Dùng được cả Task 1 và Task 2."
+    },
+    {
+      "id": "ielts-acad-050",
+      "word": "disseminate",
+      "phonetic": {
+        "us": "/dɪˈsem.ɪ.neɪt/",
+        "uk": "/dɪˈsem.ɪ.neɪt/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Media & Education",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "phổ biến, lan truyền rộng rãi",
+          "definition_en": "phổ biến, lan truyền rộng rãi"
+        }
+      ],
+      "collocations": [
+        "disseminate information",
+        "disseminate research"
+      ],
+      "examples": [
+        {
+          "en": "Social media platforms disseminate news within seconds.",
+          "vi": "Mạng xã hội lan truyền tin tức chỉ trong vài giây."
+        }
+      ],
+      "tip": "Thay cho 'spread information'."
+    },
+    {
+      "id": "ielts-acad-051",
+      "word": "divert",
+      "phonetic": {
+        "us": "/daɪˈvɜːrt/",
+        "uk": "/daɪˈvɜːrt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Policy & Traffic",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "chuyển hướng (ngân sách/giao thông)",
+          "definition_en": "chuyển hướng (ngân sách/giao thông)"
+        }
+      ],
+      "collocations": [
+        "divert funds",
+        "divert traffic"
+      ],
+      "examples": [
+        {
+          "en": "Ring roads divert heavy trucks away from city centers.",
+          "vi": "Đường vành đai chuyển hướng xe tải nặng khỏi trung tâm."
+        }
+      ],
+      "tip": "Cụm hay: 'divert public funds from X to Y'."
+    },
+    {
+      "id": "ielts-acad-052",
+      "word": "empirical",
+      "phonetic": {
+        "us": "/ɪmˈpɪr.ɪ.kəl/",
+        "uk": "/ɪmˈpɪr.ɪ.kəl/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Research & Education",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "dựa trên thực nghiệm/bằng chứng",
+          "definition_en": "dựa trên thực nghiệm/bằng chứng"
+        }
+      ],
+      "collocations": [
+        "empirical evidence",
+        "empirical study"
+      ],
+      "examples": [
+        {
+          "en": "Policy decisions should rely on empirical evidence.",
+          "vi": "Quyết định chính sách nên dựa trên bằng chứng thực nghiệm."
+        }
+      ],
+      "tip": "Cụm vàng Task 2: 'empirical evidence'."
+    },
+    {
+      "id": "ielts-acad-053",
+      "word": "encroach",
+      "phonetic": {
+        "us": "/ɪnˈkroʊtʃ/",
+        "uk": "/ɪnˈkroʊtʃ/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.5+",
+      "domain": "Environment & Urban",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "lấn chiếm",
+          "definition_en": "lấn chiếm"
+        }
+      ],
+      "collocations": [
+        "encroach on",
+        "urban encroachment"
+      ],
+      "examples": [
+        {
+          "en": "Expanding suburbs often encroach on farmland.",
+          "vi": "Đô thị mở rộng thường lấn chiếm đất nông nghiệp."
+        }
+      ],
+      "tip": "Luôn đi với ON: 'encroach on habitats/farmland'."
+    },
+    {
+      "id": "ielts-acad-054",
+      "word": "entail",
+      "phonetic": {
+        "us": "/ɪnˈteɪl/",
+        "uk": "/ɪnˈteɪl/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Work & Policy",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "đòi hỏi, kéo theo",
+          "definition_en": "đòi hỏi, kéo theo"
+        }
+      ],
+      "collocations": [
+        "entail significant costs",
+        "entail risks"
+      ],
+      "examples": [
+        {
+          "en": "Transitioning to solar power entails high upfront investment.",
+          "vi": "Chuyển sang điện mặt trời đòi hỏi vốn đầu tư ban đầu lớn."
+        }
+      ],
+      "tip": "Thay cho 'involve / require'."
+    },
+    {
+      "id": "ielts-acad-055",
+      "word": "equitable",
+      "phonetic": {
+        "us": "/ˈek.wɪ.tə.bəl/",
+        "uk": "/ˈek.wɪ.tə.bəl/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Society & Economics",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "công bằng, bình đẳng",
+          "definition_en": "công bằng, bình đẳng"
+        }
+      ],
+      "collocations": [
+        "equitable distribution",
+        "equitable access"
+      ],
+      "examples": [
+        {
+          "en": "Public schools promote more equitable access to education.",
+          "vi": "Trường công thúc đẩy tiếp cận giáo dục công bằng hơn."
+        }
+      ],
+      "tip": "Danh từ: 'equity' (công bằng xã hội)."
+    },
+    {
+      "id": "ielts-acad-056",
+      "word": "erratic",
+      "phonetic": {
+        "us": "/ɪˈræt.ɪk/",
+        "uk": "/ɪˈræt.ɪk/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Task 1 & Climate",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "thất thường, không đều",
+          "definition_en": "thất thường, không đều"
+        }
+      ],
+      "collocations": [
+        "erratic rainfall",
+        "erratic pattern"
+      ],
+      "examples": [
+        {
+          "en": "The chart shows an erratic trend in monthly sales.",
+          "vi": "Biểu đồ cho thấy xu hướng thất thường ở doanh số hàng tháng."
+        }
+      ],
+      "tip": "Từ hay cho Task 1 khi số liệu nhảy loạn xạ."
+    },
+    {
+      "id": "ielts-acad-057",
+      "word": "escalate",
+      "phonetic": {
+        "us": "/ˈes.kə.leɪt/",
+        "uk": "/ˈes.kə.leɪt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Society & Economy",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "leo thang, tăng vọt",
+          "definition_en": "leo thang, tăng vọt"
+        }
+      ],
+      "collocations": [
+        "escalating costs",
+        "escalate rapidly"
+      ],
+      "examples": [
+        {
+          "en": "Healthcare costs continue to escalate for aging populations.",
+          "vi": "Chi phí y tế tiếp tục leo thang đối với dân số già."
+        }
+      ],
+      "tip": "Dùng cho giá cả, xung đột, chi phí."
+    },
+    {
+      "id": "ielts-acad-058",
+      "word": "exemplify",
+      "phonetic": {
+        "us": "/ɪɡˈzem.plə.faɪ/",
+        "uk": "/ɪɡˈzem.plə.faɪ/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Argumentation",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "minh họa điển hình cho",
+          "definition_en": "minh họa điển hình cho"
+        }
+      ],
+      "collocations": [
+        "exemplify this trend",
+        "is exemplified by"
+      ],
+      "examples": [
+        {
+          "en": "Singapore exemplifies efficient urban land planning.",
+          "vi": "Singapore là ví dụ điển hình cho quy hoạch đô thị hiệu quả."
+        }
+      ],
+      "tip": "Thay cho 'is a good example of'."
+    },
+    {
+      "id": "ielts-acad-059",
+      "word": "finite",
+      "phonetic": {
+        "us": "/ˈfaɪ.naɪt/",
+        "uk": "/ˈfaɪ.naɪt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Environment & Economy",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "hữu hạn, có giới hạn",
+          "definition_en": "hữu hạn, có giới hạn"
+        }
+      ],
+      "collocations": [
+        "finite resources",
+        "finite budget"
+      ],
+      "examples": [
+        {
+          "en": "Fossil fuels are finite resources that will eventually run out.",
+          "vi": "Nhiên liệu hóa thạch là tài nguyên hữu hạn rồi sẽ cạn kiệt."
+        }
+      ],
+      "tip": "Trái nghĩa: infinite."
+    },
+    {
+      "id": "ielts-acad-060",
+      "word": "fluctuation",
+      "phonetic": {
+        "us": "/ˌflʌk.tʃuˈeɪ.ʃən/",
+        "uk": "/ˌflʌk.tʃuˈeɪ.ʃən/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Task 1 Trends",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự dao động",
+          "definition_en": "sự dao động"
+        }
+      ],
+      "collocations": [
+        "minor fluctuations",
+        "seasonal fluctuations"
+      ],
+      "examples": [
+        {
+          "en": "Despite minor fluctuations, tourism revenue rose overall.",
+          "vi": "Bất chấp dao động nhỏ, doanh thu du lịch nhìn chung vẫn tăng."
+        }
+      ],
+      "tip": "Cụm mở câu Task 1: 'Despite minor fluctuations,...'."
+    },
+    {
+      "id": "ielts-acad-061",
+      "word": "formidable",
+      "phonetic": {
+        "us": "/ˈfɔːr.mɪ.də.bəl/",
+        "uk": "/ˈfɔːr.mɪ.də.bəl/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Challenges",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "đáng gờm, rất khó khăn",
+          "definition_en": "đáng gờm, rất khó khăn"
+        }
+      ],
+      "collocations": [
+        "formidable challenge",
+        "formidable obstacle"
+      ],
+      "examples": [
+        {
+          "en": "Funding clean energy grids remains a formidable challenge.",
+          "vi": "Cấp vốn cho lưới điện sạch vẫn là thách thức lớn."
+        }
+      ],
+      "tip": "Thay cho 'very big challenge'."
+    },
+    {
+      "id": "ielts-acad-062",
+      "word": "frugal",
+      "phonetic": {
+        "us": "/ˈfruː.ɡəl/",
+        "uk": "/ˈfruː.ɡəl/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Lifestyle & Finance",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "tiết kiệm, giản dị",
+          "definition_en": "tiết kiệm, giản dị"
+        }
+      ],
+      "collocations": [
+        "frugal lifestyle",
+        "frugal spending"
+      ],
+      "examples": [
+        {
+          "en": "Frugal habits help young workers build emergency savings.",
+          "vi": "Thói quen tiết kiệm giúp người trẻ xây dựng quỹ dự phòng."
+        }
+      ],
+      "tip": "Trái nghĩa: extravagant."
+    },
+    {
+      "id": "ielts-acad-063",
+      "word": "harbinger",
+      "phonetic": {
+        "us": "/ˈhɑːr.bɪn.dʒər/",
+        "uk": "/ˈhɑːr.bɪn.dʒər/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.5+",
+      "domain": "Change & Trends",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "dấu hiệu báo trước",
+          "definition_en": "dấu hiệu báo trước"
+        }
+      ],
+      "collocations": [
+        "harbinger of change",
+        "harbinger of growth"
+      ],
+      "examples": [
+        {
+          "en": "Rising youth enrollment is a harbinger of future innovation.",
+          "vi": "Tỷ lệ nhập học tăng là dấu hiệu báo trước đổi mới tương lai."
+        }
+      ],
+      "tip": "Từ Band 8.5+ cho bài luận xu hướng."
+    },
+    {
+      "id": "ielts-acad-064",
+      "word": "heterogeneous",
+      "phonetic": {
+        "us": "/ˌhet.ər.əˈdʒiː.ni.əs/",
+        "uk": "/ˌhet.ər.əˈdʒiː.ni.əs/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.5+",
+      "domain": "Society & Culture",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "đa dạng, không đồng nhất",
+          "definition_en": "đa dạng, không đồng nhất"
+        }
+      ],
+      "collocations": [
+        "heterogeneous population",
+        "heterogeneous needs"
+      ],
+      "examples": [
+        {
+          "en": "Megacities have heterogeneous populations with varied needs.",
+          "vi": "Siêu đô thị có dân cư đa dạng với nhu cầu khác nhau."
+        }
+      ],
+      "tip": "Trái nghĩa: homogeneous."
+    },
+    {
+      "id": "ielts-acad-065",
+      "word": "imminent",
+      "phonetic": {
+        "us": "/ˈɪm.ə.nənt/",
+        "uk": "/ˈɪm.ə.nənt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Environment & Policy",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "sắp xảy ra, cận kề",
+          "definition_en": "sắp xảy ra, cận kề"
+        }
+      ],
+      "collocations": [
+        "imminent threat",
+        "imminent shortage"
+      ],
+      "examples": [
+        {
+          "en": "Coastal towns face the imminent threat of rising sea levels.",
+          "vi": "Thị trấn ven biển đối mặt mối đe dọa cận kề của nước biển dâng."
+        }
+      ],
+      "tip": "Dùng cho nguy cơ hoặc sự kiện sắp tới gần."
+    },
+    {
+      "id": "ielts-acad-066",
+      "word": "impede",
+      "phonetic": {
+        "us": "/ɪmˈpiːd/",
+        "uk": "/ɪmˈpiːd/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Work & Development",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "cản trở, làm chậm",
+          "definition_en": "cản trở, làm chậm"
+        }
+      ],
+      "collocations": [
+        "impede progress",
+        "impede learning"
+      ],
+      "examples": [
+        {
+          "en": "Excessive noise can impede children's concentration.",
+          "vi": "Tiếng ồn quá mức có thể cản trở sự tập trung của trẻ."
+        }
+      ],
+      "tip": "Đồng nghĩa với 'hamper / hinder'."
+    },
+    {
+      "id": "ielts-acad-067",
+      "word": "imperative",
+      "phonetic": {
+        "us": "/ɪmˈper.ə.tɪv/",
+        "uk": "/ɪmˈper.ə.tɪv/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Opinion Essays",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "cấp thiết, bắt buộc",
+          "definition_en": "cấp thiết, bắt buộc"
+        }
+      ],
+      "collocations": [
+        "it is imperative that",
+        "moral imperative"
+      ],
+      "examples": [
+        {
+          "en": "It is imperative that cities modernize drainage systems.",
+          "vi": "Điều cấp thiết là các thành phố phải hiện đại hóa hệ thống thoát nước."
+        }
+      ],
+      "tip": "Kết hợp với thức giả định: 'It is imperative that S + V0'."
+    },
+    {
+      "id": "ielts-acad-068",
+      "word": "implication",
+      "phonetic": {
+        "us": "/ˌɪm.plɪˈkeɪ.ʃən/",
+        "uk": "/ˌɪm.plɪˈkeɪ.ʃən/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Policy & Research",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "hệ quả, hàm ý sâu xa",
+          "definition_en": "hệ quả, hàm ý sâu xa"
+        }
+      ],
+      "collocations": [
+        "economic implications",
+        "far-reaching implications"
+      ],
+      "examples": [
+        {
+          "en": "Automation has far-reaching implications for tax policy.",
+          "vi": "Tự động hóa có những hệ quả sâu rộng đối với chính sách thuế."
+        }
+      ],
+      "tip": "Cụm hay: 'far-reaching implications'."
+    },
+    {
+      "id": "ielts-acad-069",
+      "word": "inadvertently",
+      "phonetic": {
+        "us": "/ˌɪn.ədˈvɜːr.tənt.li/",
+        "uk": "/ˌɪn.ədˈvɜːr.tənt.li/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Technology & Media",
+      "senses": [
+        {
+          "pos": "adverb",
+          "meaning_vi": "vô tình, không cố ý",
+          "definition_en": "vô tình, không cố ý"
+        }
+      ],
+      "collocations": [
+        "inadvertently expose",
+        "inadvertently widen"
+      ],
+      "examples": [
+        {
+          "en": "Algorithms may inadvertently reinforce existing biases.",
+          "vi": "Thuật toán có thể vô tình củng cố định kiến sẵn có."
+        }
+      ],
+      "tip": "Thay cho 'by accident / unintentionally'."
+    },
+    {
+      "id": "ielts-acad-070",
+      "word": "indigenous",
+      "phonetic": {
+        "us": "/ɪnˈdɪdʒ.ə.nəs/",
+        "uk": "/ɪnˈdɪdʒ.ə.nəs/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Culture & Environment",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "bản địa",
+          "definition_en": "bản địa"
+        }
+      ],
+      "collocations": [
+        "indigenous communities",
+        "indigenous species"
+      ],
+      "examples": [
+        {
+          "en": "Protecting indigenous languages preserves cultural heritage.",
+          "vi": "Bảo vệ ngôn ngữ bản địa giúp gìn giữ di sản văn hóa."
+        }
+      ],
+      "tip": "Chủ đề Culture / Biodiversity."
+    },
+    {
+      "id": "ielts-acad-071",
+      "word": "inevitable",
+      "phonetic": {
+        "us": "/ɪnˈev.ɪ.tə.bəl/",
+        "uk": "/ɪnˈev.ɪ.tə.bəl/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Future & Tech",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "không thể tránh khỏi",
+          "definition_en": "không thể tránh khỏi"
+        }
+      ],
+      "collocations": [
+        "inevitable shift",
+        "seem inevitable"
+      ],
+      "examples": [
+        {
+          "en": "A shift toward digital payments seems inevitable.",
+          "vi": "Sự dịch chuyển sang thanh toán số dường như là tất yếu."
+        }
+      ],
+      "tip": "Mở bài hoặc kết bài Task 2 rất tự nhiên."
+    },
+    {
+      "id": "ielts-acad-072",
+      "word": "infrastructure",
+      "phonetic": {
+        "us": "/ˈɪn.frə.strʌk.tʃər/",
+        "uk": "/ˈɪn.frə.strʌk.tʃər/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Urbanization",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "cơ sở hạ tầng",
+          "definition_en": "cơ sở hạ tầng"
+        }
+      ],
+      "collocations": [
+        "charging infrastructure",
+        "aging infrastructure"
+      ],
+      "examples": [
+        {
+          "en": "Electric cars require widespread charging infrastructure.",
+          "vi": "Xe điện đòi hỏi hạ tầng trạm sạc rộng khắp."
+        }
+      ],
+      "tip": "Từ khóa bắt buộc cho chủ đề Giao thông & Đô thị."
+    },
+    {
+      "id": "ielts-acad-073",
+      "word": "inherent",
+      "phonetic": {
+        "us": "/ɪnˈhɪr.ənt/",
+        "uk": "/ɪnˈhɪr.ənt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Argumentation",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "vốn có, cố hữu",
+          "definition_en": "vốn có, cố hữu"
+        }
+      ],
+      "collocations": [
+        "inherent risk",
+        "inherent advantage"
+      ],
+      "examples": [
+        {
+          "en": "Online shopping carries inherent privacy risks.",
+          "vi": "Mua sắm trực tuyến mang theo những rủi ro quyền riêng tư vốn có."
+        }
+      ],
+      "tip": "Đi với giới từ IN: 'inherent in'."
+    },
+    {
+      "id": "ielts-acad-074",
+      "word": "intricate",
+      "phonetic": {
+        "us": "/ˈɪn.trɪ.kət/",
+        "uk": "/ˈɪn.trɪ.kət/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Art & Systems",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "tinh vi, phức tạp đan xen",
+          "definition_en": "tinh vi, phức tạp đan xen"
+        }
+      ],
+      "collocations": [
+        "intricate network",
+        "intricate details"
+      ],
+      "examples": [
+        {
+          "en": "Global supply chains form an intricate network.",
+          "vi": "Chuỗi cung ứng toàn cầu tạo thành mạng lưới phức tạp đan xen."
+        }
+      ],
+      "tip": "Dùng tốt cả Speaking Part 2 (miêu tả đồ thủ công/kiến trúc)."
+    },
+    {
+      "id": "ielts-acad-075",
+      "word": "jeopardize",
+      "phonetic": {
+        "us": "/ˈdʒep.ər.daɪz/",
+        "uk": "/ˈdʒep.ər.daɪz/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Health & Environment",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "gây nguy hiểm, đe dọa",
+          "definition_en": "gây nguy hiểm, đe dọa"
+        }
+      ],
+      "collocations": [
+        "jeopardize health",
+        "jeopardize biodiversity"
+      ],
+      "examples": [
+        {
+          "en": "Industrial runoff can jeopardize local drinking water.",
+          "vi": "Nước thải công nghiệp có thể đe dọa nguồn nước uống địa phương."
+        }
+      ],
+      "tip": "Mạnh và học thuật hơn 'endanger'."
+    },
+    {
+      "id": "ielts-acad-076",
+      "word": "longevity",
+      "phonetic": {
+        "us": "/lɑːnˈdʒev.ə.ti/",
+        "uk": "/lɑːnˈdʒev.ə.ti/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Health & Society",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "tuổi thọ, độ bền lâu",
+          "definition_en": "tuổi thọ, độ bền lâu"
+        }
+      ],
+      "collocations": [
+        "increase longevity",
+        "career longevity"
+      ],
+      "examples": [
+        {
+          "en": "Preventive healthcare contributes to greater longevity.",
+          "vi": "Y tế dự phòng góp phần nâng cao tuổi thọ."
+        }
+      ],
+      "tip": "Chủ đề Aging population / Health."
+    },
+    {
+      "id": "ielts-acad-077",
+      "word": "marginalize",
+      "phonetic": {
+        "us": "/ˈmɑːr.dʒɪ.nəl.aɪz/",
+        "uk": "/ˈmɑːr.dʒɪ.nəl.aɪz/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Society",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "gạt ra bên lề xã hội",
+          "definition_en": "gạt ra bên lề xã hội"
+        }
+      ],
+      "collocations": [
+        "marginalized groups",
+        "feel marginalized"
+      ],
+      "examples": [
+        {
+          "en": "Digital-only services risk marginalizing elderly citizens.",
+          "vi": "Dịch vụ chỉ trực tuyến có nguy cơ gạt người cao tuổi ra ngoài lề."
+        }
+      ],
+      "tip": "Từ C2 cực đắt cho bài luận bất bình đẳng."
+    },
+    {
+      "id": "ielts-acad-078",
+      "word": "milestone",
+      "phonetic": {
+        "us": "/ˈmaɪl.stoʊn/",
+        "uk": "/ˈmaɪl.stoʊn/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Speaking & Progress",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "cột mốc quan trọng",
+          "definition_en": "cột mốc quan trọng"
+        }
+      ],
+      "collocations": [
+        "major milestone",
+        "reach a milestone"
+      ],
+      "examples": [
+        {
+          "en": "Graduating from university was a major milestone for me.",
+          "vi": "Tốt nghiệp đại học là một cột mốc lớn đối với tôi."
+        }
+      ],
+      "tip": "Dùng rất tự nhiên trong Speaking Part 2."
+    },
+    {
+      "id": "ielts-acad-079",
+      "word": "mundane",
+      "phonetic": {
+        "us": "/mʌnˈdeɪn/",
+        "uk": "/mʌnˈdeɪn/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Work & Daily Life",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "nhàm chán, lặp đi lặp lại",
+          "definition_en": "nhàm chán, lặp đi lặp lại"
+        }
+      ],
+      "collocations": [
+        "mundane tasks",
+        "mundane routine"
+      ],
+      "examples": [
+        {
+          "en": "Automation frees workers from mundane repetitive tasks.",
+          "vi": "Tự động hóa giải phóng người lao động khỏi việc lặp đi lặp lại nhàm chán."
+        }
+      ],
+      "tip": "Rất hợp chủ đề AI & Công việc."
+    },
+    {
+      "id": "ielts-acad-080",
+      "word": "negligible",
+      "phonetic": {
+        "us": "/ˈneɡ.lɪ.dʒə.bəl/",
+        "uk": "/ˈneɡ.lɪ.dʒə.bəl/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Task 1 Trends",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "không đáng kể",
+          "definition_en": "không đáng kể"
+        }
+      ],
+      "collocations": [
+        "negligible difference",
+        "negligible impact"
+      ],
+      "examples": [
+        {
+          "en": "There was a negligible difference between the two groups in 2015.",
+          "vi": "Có sự khác biệt không đáng kể giữa hai nhóm vào năm 2015."
+        }
+      ],
+      "tip": "Từ vàng Task 1 thay cho 'very small'."
+    },
+    {
+      "id": "ielts-acad-081",
+      "word": "nuanced",
+      "phonetic": {
+        "us": "/ˈnuː.ɑːnst/",
+        "uk": "/ˈnuː.ɑːnst/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Media & Opinion",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "tinh tế, đa chiều",
+          "definition_en": "tinh tế, đa chiều"
+        }
+      ],
+      "collocations": [
+        "nuanced view",
+        "nuanced approach"
+      ],
+      "examples": [
+        {
+          "en": "Complex social issues require a nuanced policy response.",
+          "vi": "Vấn đề xã hội phức tạp đòi hỏi phản ứng chính sách tinh tế."
+        }
+      ],
+      "tip": "Thể hiện tư duy phản biện cao trong Task 2."
+    },
+    {
+      "id": "ielts-acad-082",
+      "word": "ostensibly",
+      "phonetic": {
+        "us": "/ɑːˈsten.sə.bli/",
+        "uk": "/ɑːˈsten.sə.bli/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.5+",
+      "domain": "Policy & Media",
+      "senses": [
+        {
+          "pos": "adverb",
+          "meaning_vi": "bề ngoài có vẻ như",
+          "definition_en": "bề ngoài có vẻ như"
+        }
+      ],
+      "collocations": [
+        "ostensibly designed to",
+        "ostensibly free"
+      ],
+      "examples": [
+        {
+          "en": "Apps are ostensibly free, yet monetize user data.",
+          "vi": "Ứng dụng bề ngoài miễn phí nhưng lại kiếm tiền từ dữ liệu người dùng."
+        }
+      ],
+      "tip": "Dùng để phản biện cực sắc sảo."
+    },
+    {
+      "id": "ielts-acad-083",
+      "word": "paradigm",
+      "phonetic": {
+        "us": "/ˈpær.ə.daɪm/",
+        "uk": "/ˈpær.ə.daɪm/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Education & Tech",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "mô hình chuẩn mực, hệ tư duy",
+          "definition_en": "mô hình chuẩn mực, hệ tư duy"
+        }
+      ],
+      "collocations": [
+        "paradigm shift",
+        "new paradigm"
+      ],
+      "examples": [
+        {
+          "en": "Remote learning triggered a paradigm shift in higher education.",
+          "vi": "Học từ xa tạo ra sự thay đổi mô hình trong giáo dục đại học."
+        }
+      ],
+      "tip": "Cụm cố định: 'paradigm shift'."
+    },
+    {
+      "id": "ielts-acad-084",
+      "word": "perpetuate",
+      "phonetic": {
+        "us": "/pərˈpetʃ.u.eɪt/",
+        "uk": "/pərˈpetʃ.u.eɪt/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Society",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "duy trì mãi (điều xấu)",
+          "definition_en": "duy trì mãi (điều xấu)"
+        }
+      ],
+      "collocations": [
+        "perpetuate inequality",
+        "perpetuate myths"
+      ],
+      "examples": [
+        {
+          "en": "Unpaid internships can perpetuate socioeconomic barriers.",
+          "vi": "Thực tập không lương có thể duy trì rào cản kinh tế-xã hội."
+        }
+      ],
+      "tip": "Thường đi với danh từ tiêu cực."
+    },
+    {
+      "id": "ielts-acad-085",
+      "word": "pragmatic",
+      "phonetic": {
+        "us": "/præɡˈmæt.ɪk/",
+        "uk": "/præɡˈmæt.ɪk/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Policy & Business",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "thực tế, thực dụng",
+          "definition_en": "thực tế, thực dụng"
+        }
+      ],
+      "collocations": [
+        "pragmatic approach",
+        "pragmatic solution"
+      ],
+      "examples": [
+        {
+          "en": "A pragmatic approach balances growth with conservation.",
+          "vi": "Cách tiếp cận thực tế cân bằng tăng trưởng với bảo tồn."
+        }
+      ],
+      "tip": "Trái nghĩa: idealistic."
+    },
+    {
+      "id": "ielts-acad-086",
+      "word": "predominant",
+      "phonetic": {
+        "us": "/prɪˈdɑː.mɪ.nənt/",
+        "uk": "/prɪˈdɑː.mɪ.nənt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Task 1 & Society",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "chiếm ưu thế, chủ yếu",
+          "definition_en": "chiếm ưu thế, chủ yếu"
+        }
+      ],
+      "collocations": [
+        "predominant source",
+        "predominantly"
+      ],
+      "examples": [
+        {
+          "en": "Coal remained the predominant energy source in 2000.",
+          "vi": "Than đá vẫn là nguồn năng lượng chủ yếu vào năm 2000."
+        }
+      ],
+      "tip": "Trạng từ 'predominantly' dùng tốt cho Pie Chart."
+    },
+    {
+      "id": "ielts-acad-087",
+      "word": "prerequisite",
+      "phonetic": {
+        "us": "/ˌpriːˈrek.wə.zɪt/",
+        "uk": "/ˌpriːˈrek.wə.zɪt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Education & Success",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "điều kiện tiên quyết",
+          "definition_en": "điều kiện tiên quyết"
+        }
+      ],
+      "collocations": [
+        "prerequisite for",
+        "essential prerequisite"
+      ],
+      "examples": [
+        {
+          "en": "Basic literacy is a prerequisite for lifelong learning.",
+          "vi": "Biết đọc viết cơ bản là điều kiện tiên quyết để học tập suốt đời."
+        }
+      ],
+      "tip": "Đi với giới từ FOR."
+    },
+    {
+      "id": "ielts-acad-088",
+      "word": "reconcile",
+      "phonetic": {
+        "us": "/ˈrek.ən.saɪl/",
+        "uk": "/ˈrek.ən.saɪl/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Work & Policy",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "dung hòa, hòa giải",
+          "definition_en": "dung hòa, hòa giải"
+        }
+      ],
+      "collocations": [
+        "reconcile differences",
+        "reconcile work and family"
+      ],
+      "examples": [
+        {
+          "en": "Flexible hours help parents reconcile career and family.",
+          "vi": "Giờ làm linh hoạt giúp phụ huynh dung hòa sự nghiệp và gia đình."
+        }
+      ],
+      "tip": "Rất hay dùng trong đề Work-Life Balance."
+    },
+    {
+      "id": "ielts-acad-089",
+      "word": "redundant",
+      "phonetic": {
+        "us": "/rɪˈdʌn.dənt/",
+        "uk": "/rɪˈdʌn.dənt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Work & Tech",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "dư thừa, bị sa thải do thừa",
+          "definition_en": "dư thừa, bị sa thải do thừa"
+        }
+      ],
+      "collocations": [
+        "make workers redundant",
+        "redundant steps"
+      ],
+      "examples": [
+        {
+          "en": "Digitization eliminated redundant paperwork.",
+          "vi": "Số hóa đã loại bỏ giấy tờ dư thừa."
+        }
+      ],
+      "tip": "Nghĩa Anh-Anh: 'made redundant' = mất việc do cắt giảm."
+    },
+    {
+      "id": "ielts-acad-090",
+      "word": "reinforce",
+      "phonetic": {
+        "us": "/ˌriː.ɪnˈfɔːrs/",
+        "uk": "/ˌriː.ɪnˈfɔːrs/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.0+",
+      "domain": "Education & Society",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "củng cố thêm",
+          "definition_en": "củng cố thêm"
+        }
+      ],
+      "collocations": [
+        "reinforce learning",
+        "reinforce stereotypes"
+      ],
+      "examples": [
+        {
+          "en": "Hands-on labs reinforce theoretical concepts.",
+          "vi": "Thực hành phòng thí nghiệm củng cố kiến thức lý thuyết."
+        }
+      ],
+      "tip": "Dùng tốt cho Education."
+    },
+    {
+      "id": "ielts-acad-091",
+      "word": "remedy",
+      "phonetic": {
+        "us": "/ˈrem.ə.di/",
+        "uk": "/ˈrem.ə.di/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Problem-Solution",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "biện pháp khắc phục",
+          "definition_en": "biện pháp khắc phục"
+        }
+      ],
+      "collocations": [
+        "effective remedy",
+        "short-term remedy"
+      ],
+      "examples": [
+        {
+          "en": "Higher fines alone are not an effective remedy for littering.",
+          "vi": "Chỉ tăng tiền phạt không phải là biện pháp khắc phục hiệu quả nạn xả rác."
+        }
+      ],
+      "tip": "Thay cho 'solution' để tránh lặp từ."
+    },
+    {
+      "id": "ielts-acad-092",
+      "word": "saturate",
+      "phonetic": {
+        "us": "/ˈsætʃ.ə.reɪt/",
+        "uk": "/ˈsætʃ.ə.reɪt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Market & Media",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "bão hòa, tràn ngập",
+          "definition_en": "bão hòa, tràn ngập"
+        }
+      ],
+      "collocations": [
+        "market is saturated",
+        "saturated with ads"
+      ],
+      "examples": [
+        {
+          "en": "Consumers are saturated with targeted advertisements.",
+          "vi": "Người tiêu dùng bị bủa vây bởi quảng cáo nhắm mục tiêu."
+        }
+      ],
+      "tip": "Chủ đề Advertising & Consumerism."
+    },
+    {
+      "id": "ielts-acad-093",
+      "word": "scrutiny",
+      "phonetic": {
+        "us": "/ˈskruː.tən.i/",
+        "uk": "/ˈskruː.tən.i/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Media & Government",
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự giám sát/soi xét kỹ",
+          "definition_en": "sự giám sát/soi xét kỹ"
+        }
+      ],
+      "collocations": [
+        "public scrutiny",
+        "under scrutiny"
+      ],
+      "examples": [
+        {
+          "en": "Tech giants face intense public scrutiny over data use.",
+          "vi": "Các tập đoàn công nghệ đối mặt sự giám sát gắt gao từ công chúng."
+        }
+      ],
+      "tip": "Cụm hay: 'face intense scrutiny'."
+    },
+    {
+      "id": "ielts-acad-094",
+      "word": "spur",
+      "phonetic": {
+        "us": "/spɜːr/",
+        "uk": "/spɜːr/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Economy & Innovation",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "thúc đẩy, kích thích",
+          "definition_en": "thúc đẩy, kích thích"
+        }
+      ],
+      "collocations": [
+        "spur innovation",
+        "spur economic growth"
+      ],
+      "examples": [
+        {
+          "en": "Competition often spurs technological innovation.",
+          "vi": "Cạnh tranh thường thúc đẩy đổi mới công nghệ."
+        }
+      ],
+      "tip": "Ngắn gọn, mạnh mẽ hơn 'encourage'."
+    },
+    {
+      "id": "ielts-acad-095",
+      "word": "stagnate",
+      "phonetic": {
+        "us": "/ˈstæɡ.neɪt/",
+        "uk": "/ˈstæɡ.neɪt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Task 1 & Economy",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "trì trệ, đứng yên",
+          "definition_en": "trì trệ, đứng yên"
+        }
+      ],
+      "collocations": [
+        "wages stagnated",
+        "stagnant market"
+      ],
+      "examples": [
+        {
+          "en": "Real wages stagnated despite rising productivity.",
+          "vi": "Lương thực tế trì trệ dù năng suất tăng."
+        }
+      ],
+      "tip": "Dùng tốt cho đường đi ngang tiêu cực ở Task 1."
+    },
+    {
+      "id": "ielts-acad-096",
+      "word": "stringent",
+      "phonetic": {
+        "us": "/ˈstrɪn.dʒənt/",
+        "uk": "/ˈstrɪn.dʒənt/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Law & Environment",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "nghiêm ngặt",
+          "definition_en": "nghiêm ngặt"
+        }
+      ],
+      "collocations": [
+        "stringent regulations",
+        "stringent standards"
+      ],
+      "examples": [
+        {
+          "en": "Stringent emissions standards forced automakers to innovate.",
+          "vi": "Tiêu chuẩn khí thải nghiêm ngặt buộc hãng xe phải đổi mới."
+        }
+      ],
+      "tip": "Collocation vàng: 'stringent regulations'."
+    },
+    {
+      "id": "ielts-acad-097",
+      "word": "substantiate",
+      "phonetic": {
+        "us": "/səbˈstæn.ʃi.eɪt/",
+        "uk": "/səbˈstæn.ʃi.eɪt/"
+      },
+      "cefr_level": "C2",
+      "ielts_band": "8.0+",
+      "domain": "Argumentation",
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "chứng minh có cơ sở",
+          "definition_en": "chứng minh có cơ sở"
+        }
+      ],
+      "collocations": [
+        "substantiate claims",
+        "unsubstantiated"
+      ],
+      "examples": [
+        {
+          "en": "Studies substantiate the link between sleep and memory.",
+          "vi": "Các nghiên cứu chứng minh mối liên hệ giữa giấc ngủ và trí nhớ."
+        }
+      ],
+      "tip": "Thay cho 'prove' ở Band 8.0+."
+    },
+    {
+      "id": "ielts-acad-098",
+      "word": "tangible",
+      "phonetic": {
+        "us": "/ˈtæn.dʒə.bəl/",
+        "uk": "/ˈtæn.dʒə.bəl/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Results & Benefits",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "hữu hình, rõ rệt",
+          "definition_en": "hữu hình, rõ rệt"
+        }
+      ],
+      "collocations": [
+        "tangible benefits",
+        "tangible results"
+      ],
+      "examples": [
+        {
+          "en": "Tree planting brings tangible cooling benefits to streets.",
+          "vi": "Trồng cây mang lại lợi ích làm mát rõ rệt cho đường phố."
+        }
+      ],
+      "tip": "Cụm hay: 'tangible benefits'."
+    },
+    {
+      "id": "ielts-acad-099",
+      "word": "underlying",
+      "phonetic": {
+        "us": "/ˌʌn.dərˈlaɪ.ɪŋ/",
+        "uk": "/ˌʌn.dərˈlaɪ.ɪŋ/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Cause-Effect",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "tiềm ẩn, sâu xa bên dưới",
+          "definition_en": "tiềm ẩn, sâu xa bên dưới"
+        }
+      ],
+      "collocations": [
+        "underlying cause",
+        "underlying factor"
+      ],
+      "examples": [
+        {
+          "en": "Stress is often the underlying cause of chronic fatigue.",
+          "vi": "Căng thẳng thường là nguyên nhân sâu xa của mệt mỏi mãn tính."
+        }
+      ],
+      "tip": "Cụm vàng Problem-Solution: 'the underlying cause'."
+    },
+    {
+      "id": "ielts-acad-100",
+      "word": "viable",
+      "phonetic": {
+        "us": "/ˈvaɪ.ə.bəl/",
+        "uk": "/ˈvaɪ.ə.bəl/"
+      },
+      "cefr_level": "C1",
+      "ielts_band": "7.5+",
+      "domain": "Solutions",
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "khả thi, có thể tồn tại",
+          "definition_en": "khả thi, có thể tồn tại"
+        }
+      ],
+      "collocations": [
+        "economically viable",
+        "viable alternative"
+      ],
+      "examples": [
+        {
+          "en": "Solar battery storage is now an economically viable option.",
+          "vi": "Lưu trữ pin mặt trời nay đã là lựa chọn khả thi về kinh tế."
+        }
+      ],
+      "tip": "Thay cho 'practical / workable'."
+    }
+  ]
+}

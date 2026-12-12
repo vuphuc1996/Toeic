@@ -6343,6 +6343,1504 @@
       "source": "canonical-vocabulary-senses",
       "sourceHeadword": "yearly",
       "sourceRelease": "2.95.24"
+    },
+    {
+      "term": "abandonment",
+      "pos": "n",
+      "meaning_vi": "sự từ bỏ; sự bỏ mặc",
+      "definition_en": "the act of giving up or leaving something completely",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "careless",
+      "pos": "adj",
+      "meaning_vi": "bất cẩn; thiếu thận trọng",
+      "definition_en": "not giving enough attention or thought to avoid harm or errors",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "certainty",
+      "pos": "n",
+      "meaning_vi": "sự chắc chắn; điều chắc chắn",
+      "definition_en": "firm conviction that something is the case",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "compete",
+      "pos": "v",
+      "meaning_vi": "cạnh tranh; thi đấu",
+      "definition_en": "to strive to gain or win something by defeating others",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "compliment",
+      "pos": "n",
+      "meaning_vi": "lời khen ngợi",
+      "definition_en": "a polite expression of praise or admiration",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "conserve",
+      "pos": "v",
+      "meaning_vi": "bảo tồn; tiết kiệm",
+      "definition_en": "to protect from harm or use carefully to prevent waste",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "consideration",
+      "pos": "n",
+      "meaning_vi": "sự cân nhắc; sự xem xét",
+      "definition_en": "careful thought, typically over a period of time",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "defeat",
+      "pos": "n",
+      "meaning_vi": "sự thất bại; sự đánh bại",
+      "definition_en": "the state of being beaten in a competition or effort",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "demote",
+      "pos": "v",
+      "meaning_vi": "giáng chức; hạ cấp",
+      "definition_en": "to move someone to a lower rank or less senior position",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "description",
+      "pos": "n",
+      "meaning_vi": "sự mô tả; bản mô tả",
+      "definition_en": "a spoken or written representation of a person, object, or event",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "destroy",
+      "pos": "v",
+      "meaning_vi": "phá hủy; hủy hoại",
+      "definition_en": "to put an end to the existence of something by damaging it",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "details",
+      "pos": "n",
+      "meaning_vi": "chi tiết; thông tin cụ thể",
+      "definition_en": "individual facts or items that make up a larger plan or account",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "disagree",
+      "pos": "v",
+      "meaning_vi": "không đồng ý; bất đồng",
+      "definition_en": "to have or express a different opinion",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "disappoint",
+      "pos": "v",
+      "meaning_vi": "làm thất vọng",
+      "definition_en": "to fail to fulfill the hopes or expectations of someone",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "disorganize",
+      "pos": "v",
+      "meaning_vi": "làm rối loạn; thiếu tổ chức",
+      "definition_en": "to destroy the system or order of something",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "disservice",
+      "pos": "n",
+      "meaning_vi": "sự gây hại; việc làm bất lợi",
+      "definition_en": "a harmful action",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "distant",
+      "pos": "adj",
+      "meaning_vi": "xa xôi; cách biệt",
+      "definition_en": "far away in space or time",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "downgrade",
+      "pos": "v",
+      "meaning_vi": "hạ cấp; giảm bậc",
+      "definition_en": "to reduce to a lower grade, rank, or level of importance",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "driver",
+      "pos": "n",
+      "meaning_vi": "tài xế; động lực thúc đẩy",
+      "definition_en": "a person who drives a vehicle or a factor causing a phenomenon",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "earning capacity",
+      "pos": "n",
+      "meaning_vi": "năng lực tạo thu nhập",
+      "definition_en": "the ability or potential to earn income",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "employees",
+      "pos": "n",
+      "meaning_vi": "nhân viên; người lao động",
+      "definition_en": "people employed for wages or salary",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "example",
+      "pos": "n",
+      "meaning_vi": "ví dụ; mẫu",
+      "definition_en": "a thing characteristic of its kind or illustrating a general rule",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "exclude",
+      "pos": "v",
+      "meaning_vi": "loại trừ; không bao gồm",
+      "definition_en": "to deny someone access or leave something out",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "execution",
+      "pos": "n",
+      "meaning_vi": "sự thực thi; sự thi hành",
+      "definition_en": "the carrying out of a plan, order, or course of action",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "expected",
+      "pos": "adj",
+      "meaning_vi": "được kỳ vọng; dự kiến",
+      "definition_en": "regarded as likely to happen or arrive",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "external",
+      "pos": "adj",
+      "meaning_vi": "bên ngoài; đối ngoại",
+      "definition_en": "belonging to or forming the outer surface or outside part",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "face",
+      "pos": "v",
+      "meaning_vi": "đối mặt; đương đầu",
+      "definition_en": "to confront and deal with or accept",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "field",
+      "pos": "n",
+      "meaning_vi": "lĩnh vực; ngành; thực địa",
+      "definition_en": "a particular branch of study or sphere of activity",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "figure out",
+      "pos": "v",
+      "meaning_vi": "tìm ra; hiểu ra",
+      "definition_en": "to solve a problem or discover the answer to something",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "figures",
+      "pos": "n",
+      "meaning_vi": "số liệu; con số",
+      "definition_en": "numerical data, especially in business or finance",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "final",
+      "pos": "adj",
+      "meaning_vi": "cuối cùng; chung kết",
+      "definition_en": "coming at the end of a series",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "finance office",
+      "pos": "n",
+      "meaning_vi": "phòng tài chính",
+      "definition_en": "the department responsible for managing an organization's money",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "financial system",
+      "pos": "n",
+      "meaning_vi": "hệ thống tài chính",
+      "definition_en": "the network of institutions and markets that facilitate financial transactions",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "fit",
+      "pos": "adj",
+      "meaning_vi": "phù hợp; đủ điều kiện",
+      "definition_en": "of a suitable quality, standard, or type to meet a purpose",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "follow",
+      "pos": "v",
+      "meaning_vi": "tuân theo; theo dõi",
+      "definition_en": "to act according to an instruction or precept",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "following",
+      "pos": "adj",
+      "meaning_vi": "tiếp theo; sau đây",
+      "definition_en": "coming next in time or order",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "forget",
+      "pos": "v",
+      "meaning_vi": "quên",
+      "definition_en": "to fail to remember",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "foundation",
+      "pos": "n",
+      "meaning_vi": "nền tảng; quỹ",
+      "definition_en": "an underlying basis or principle; an institution established with an endowment",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "free",
+      "pos": "adj",
+      "meaning_vi": "miễn phí; rảnh rỗi; tự do",
+      "definition_en": "without cost or payment; not occupied or restricted",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "garbage",
+      "pos": "n",
+      "meaning_vi": "rác thải; phế liệu",
+      "definition_en": "wasted or spoiled material to be discarded",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "general",
+      "pos": "adj",
+      "meaning_vi": "chung; tổng quát",
+      "definition_en": "affecting or concerning all or most people or things",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "help",
+      "pos": "v",
+      "meaning_vi": "giúp đỡ; hỗ trợ",
+      "definition_en": "to make it easier or possible for someone to do something",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "hesitate",
+      "pos": "v",
+      "meaning_vi": "do dự; ngập ngừng",
+      "definition_en": "to pause before saying or doing something due to uncertainty",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "illegal",
+      "pos": "adj",
+      "meaning_vi": "bất hợp pháp; trái luật",
+      "definition_en": "contrary to or forbidden by law",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "important",
+      "pos": "adj",
+      "meaning_vi": "quan trọng; thiết yếu",
+      "definition_en": "of great significance or value",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "improvisation",
+      "pos": "n",
+      "meaning_vi": "sự ứng biến; sự ngẫu hứng",
+      "definition_en": "the act of creating or performing spontaneously without preparation",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "in agreement",
+      "pos": "phr",
+      "meaning_vi": "đồng thuận; nhất trí",
+      "definition_en": "having the same opinion or consenting to a proposal",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "inability",
+      "pos": "n",
+      "meaning_vi": "sự bất lực; không có khả năng",
+      "definition_en": "the state of being unable to do something",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "incomplete",
+      "pos": "adj",
+      "meaning_vi": "chưa hoàn chỉnh; thiếu sót",
+      "definition_en": "not having all the necessary or appropriate parts",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "inconvenient",
+      "pos": "adj",
+      "meaning_vi": "bất tiện; gây phiền hà",
+      "definition_en": "causing trouble, difficulties, or discomfort",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "ineffective",
+      "pos": "adj",
+      "meaning_vi": "không hiệu quả",
+      "definition_en": "not producing any significant or desired effect",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "inefficient",
+      "pos": "adj",
+      "meaning_vi": "kém hiệu quả; lãng phí",
+      "definition_en": "not achieving maximum productivity; wasting time or resources",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "inside",
+      "pos": "adj",
+      "meaning_vi": "bên trong; nội bộ",
+      "definition_en": "situated on or in the inner part",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "insignificant",
+      "pos": "adj",
+      "meaning_vi": "không đáng kể; tầm thường",
+      "definition_en": "too small or unimportant to be worth consideration",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "intellectual property right",
+      "pos": "n",
+      "meaning_vi": "quyền sở hữu trí tuệ",
+      "definition_en": "legal rights protecting creations of the mind such as patents and trademarks",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "intermediation",
+      "pos": "n",
+      "meaning_vi": "sự trung gian; môi giới",
+      "definition_en": "the action of acting as a mediator or go-between",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "interruption",
+      "pos": "n",
+      "meaning_vi": "sự gián đoạn",
+      "definition_en": "a pause or break in continuity",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "invalid",
+      "pos": "adj",
+      "meaning_vi": "không hợp lệ; vô hiệu",
+      "definition_en": "not legally or officially acceptable",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "investigation",
+      "pos": "n",
+      "meaning_vi": "cuộc điều tra; sự khảo sát",
+      "definition_en": "the action of examining something formally or systematically",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "irregular",
+      "pos": "adj",
+      "meaning_vi": "bất thường; không đều",
+      "definition_en": "not even or balanced in shape, arrangement, or frequency",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "irresponsibility",
+      "pos": "n",
+      "meaning_vi": "sự thiếu trách nhiệm",
+      "definition_en": "lack of a proper sense of responsibility",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "job",
+      "pos": "n",
+      "meaning_vi": "công việc; việc làm",
+      "definition_en": "a paid position of regular employment",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "later",
+      "pos": "adv",
+      "meaning_vi": "sau này; muộn hơn",
+      "definition_en": "at a time in the near future or after the time mentioned",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "latest",
+      "pos": "adj",
+      "meaning_vi": "mới nhất; gần đây nhất",
+      "definition_en": "of most recent date",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "lawful",
+      "pos": "adj",
+      "meaning_vi": "hợp pháp; đúng luật",
+      "definition_en": "conforming to, permitted by, or recognized by law",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "layout",
+      "pos": "n",
+      "meaning_vi": "bố cục; mặt bằng",
+      "definition_en": "the way in which the parts of something are arranged",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "leader",
+      "pos": "n",
+      "meaning_vi": "người lãnh đạo; người dẫn đầu",
+      "definition_en": "the person who leads or commands a group or organization",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "least",
+      "pos": "adj",
+      "meaning_vi": "ít nhất; tối thiểu",
+      "definition_en": "smallest in amount, extent, or significance",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "leave employment",
+      "pos": "phr",
+      "meaning_vi": "nghỉ việc; thôi việc",
+      "definition_en": "to resign or depart from a job",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "lengthen",
+      "pos": "v",
+      "meaning_vi": "kéo dài ra",
+      "definition_en": "to make or become longer",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "less than",
+      "pos": "phr",
+      "meaning_vi": "ít hơn; dưới mức",
+      "definition_en": "smaller in amount or degree than",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "local",
+      "pos": "adj",
+      "meaning_vi": "địa phương; tại chỗ",
+      "definition_en": "belonging or relating to a particular area or neighborhood",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "long-lasting",
+      "pos": "adj",
+      "meaning_vi": "lâu dài; bền bỉ",
+      "definition_en": "enduring or having existed for a long time",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "lose",
+      "pos": "v",
+      "meaning_vi": "mất; thua; đánh mất",
+      "definition_en": "to be deprived of or cease to have or retain something",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "lower",
+      "pos": "v",
+      "meaning_vi": "hạ thấp; giảm xuống",
+      "definition_en": "to move someone or something down or reduce an amount",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "lower-ranking",
+      "pos": "adj",
+      "meaning_vi": "cấp thấp hơn",
+      "definition_en": "having a subordinate position in an organization",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "lowest",
+      "pos": "adj",
+      "meaning_vi": "thấp nhất",
+      "definition_en": "below all others in amount, degree, or rank",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "main",
+      "pos": "adj",
+      "meaning_vi": "chính; chủ yếu",
+      "definition_en": "chief in size or importance",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "make ready",
+      "pos": "phr",
+      "meaning_vi": "chuẩn bị sẵn sàng",
+      "definition_en": "to prepare something or someone for use or action",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "make sure",
+      "pos": "phr",
+      "meaning_vi": "đảm bảo; kiểm tra chắc chắn",
+      "definition_en": "to establish that something is definitely so; to ensure",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "management",
+      "pos": "n",
+      "meaning_vi": "ban quản lý; sự quản trị",
+      "definition_en": "the process of dealing with or controlling things or people",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "manufacturing site",
+      "pos": "n",
+      "meaning_vi": "cơ sở sản xuất; nhà máy",
+      "definition_en": "a location where goods are produced or assembled",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "match",
+      "pos": "v",
+      "meaning_vi": "khớp với; tương xứng",
+      "definition_en": "to correspond or cause to correspond in essential respects",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "mechanical",
+      "pos": "adj",
+      "meaning_vi": "thuộc cơ khí; máy móc",
+      "definition_en": "operated by a machine or machinery",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "mechanize",
+      "pos": "v",
+      "meaning_vi": "cơ giới hóa",
+      "definition_en": "to introduce machines or automatic devices into a process",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "meet",
+      "pos": "v",
+      "meaning_vi": "đáp ứng; gặp gỡ",
+      "definition_en": "to fulfill or satisfy a requirement; to come together",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "misidentify",
+      "pos": "v",
+      "meaning_vi": "nhận diện nhầm",
+      "definition_en": "to identify someone or something incorrectly",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "mislead",
+      "pos": "v",
+      "meaning_vi": "gây hiểu lầm; đánh lừa",
+      "definition_en": "to cause someone to have a wrong idea or impression",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "mismanage",
+      "pos": "v",
+      "meaning_vi": "quản lý yếu kém; điều hành sai",
+      "definition_en": "to manage badly or incompetently",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "mistake",
+      "pos": "n",
+      "meaning_vi": "lỗi lầm; sai sót",
+      "definition_en": "an action or judgment that is misguided or wrong",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "misuse",
+      "pos": "n",
+      "meaning_vi": "sự lạm dụng; sự sử dụng sai mục đích",
+      "definition_en": "the wrong or improper use of something",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "money management",
+      "pos": "n",
+      "meaning_vi": "quản lý tài chính; quản lý tiền bạc",
+      "definition_en": "the process of budgeting, saving, investing, and overseeing cash flow",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "necessitate",
+      "pos": "v",
+      "meaning_vi": "đòi hỏi; bắt buộc phải có",
+      "definition_en": "to make something necessary as a result or consequence",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "need",
+      "pos": "v",
+      "meaning_vi": "cần; đòi hỏi",
+      "definition_en": "to require something because it is essential or very important",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "new",
+      "pos": "adj",
+      "meaning_vi": "mới",
+      "definition_en": "not existing before; made, introduced, or discovered recently",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "noncommercial",
+      "pos": "adj",
+      "meaning_vi": "phi thương mại",
+      "definition_en": "not having a commercial objective or profit motive",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "nontechnical",
+      "pos": "adj",
+      "meaning_vi": "phi kỹ thuật; phổ thông",
+      "definition_en": "not involving or requiring specialized technical knowledge",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "obstruct",
+      "pos": "v",
+      "meaning_vi": "cản trở; gây tắc nghẽn",
+      "definition_en": "to block or deliberately make it difficult for something to happen",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "office",
+      "pos": "n",
+      "meaning_vi": "văn phòng; trụ sở",
+      "definition_en": "a room, set of rooms, or building used as a place for commercial or professional work",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "one-of-a-kind",
+      "pos": "adj",
+      "meaning_vi": "độc nhất vô nhị",
+      "definition_en": "unique; the only one of its kind",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "organization",
+      "pos": "n",
+      "meaning_vi": "tổ chức; cơ cấu",
+      "definition_en": "an organized body of people with a particular purpose",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "orientation",
+      "pos": "n",
+      "meaning_vi": "sự định hướng; buổi hướng dẫn nhập môn",
+      "definition_en": "the determination of position or an introductory training session",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "outfit",
+      "pos": "n",
+      "meaning_vi": "trang phục; bộ đồ",
+      "definition_en": "a set of clothes worn together, especially for a particular occasion or work",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "outside",
+      "pos": "adj",
+      "meaning_vi": "bên ngoài",
+      "definition_en": "situated on or near the exterior",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "part",
+      "pos": "n",
+      "meaning_vi": "phần; bộ phận; linh kiện",
+      "definition_en": "a piece or segment of something such as an object or machine",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "particular",
+      "pos": "adj",
+      "meaning_vi": "cụ thể; đặc biệt",
+      "definition_en": "used to single out an individual member of a specified group",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "persevere",
+      "pos": "v",
+      "meaning_vi": "kiên trì; bền bỉ",
+      "definition_en": "to continue in a course of action even in the face of difficulty",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "personnel planning",
+      "pos": "n",
+      "meaning_vi": "hoạch định nhân sự",
+      "definition_en": "the process of forecasting and preparing for future staffing needs",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "pick",
+      "pos": "v",
+      "meaning_vi": "chọn; lựa",
+      "definition_en": "to choose from a number of alternatives",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "plant",
+      "pos": "n",
+      "meaning_vi": "nhà máy; cơ sở sản xuất",
+      "definition_en": "a place where an industrial or manufacturing process takes place",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "please",
+      "pos": "v",
+      "meaning_vi": "làm hài lòng",
+      "definition_en": "to cause to feel happy and satisfied",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "possible",
+      "pos": "adj",
+      "meaning_vi": "có thể; khả thi",
+      "definition_en": "able to be done or achieved",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "potential customer",
+      "pos": "n",
+      "meaning_vi": "khách hàng tiềm năng",
+      "definition_en": "a person or organization likely to purchase a product or service",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "practical",
+      "pos": "adj",
+      "meaning_vi": "thực tế; thiết thực",
+      "definition_en": "concerned with the actual doing or use of something rather than theory",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "precise",
+      "pos": "adj",
+      "meaning_vi": "chính xác; tỉ mỉ",
+      "definition_en": "marked by exactness and accuracy of expression or detail",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "preparatory",
+      "pos": "adj",
+      "meaning_vi": "mang tính chuẩn bị; dự bị",
+      "definition_en": "serving as or carrying out preparation for a task or event",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "preservation",
+      "pos": "n",
+      "meaning_vi": "sự bảo quản; sự gìn giữ",
+      "definition_en": "the action of maintaining something in its original or existing state",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "price",
+      "pos": "n",
+      "meaning_vi": "giá cả; đơn giá",
+      "definition_en": "the amount of money expected, required, or given in payment for something",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "price estimate",
+      "pos": "n",
+      "meaning_vi": "bảng ước tính giá; báo giá sơ bộ",
+      "definition_en": "an approximate calculation of the cost of goods or services",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "price increase",
+      "pos": "n",
+      "meaning_vi": "sự tăng giá",
+      "definition_en": "a rise in the cost of a product or service",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "prior",
+      "pos": "adj",
+      "meaning_vi": "trước đó; ưu tiên",
+      "definition_en": "existing or coming before in time, order, or importance",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "privilege",
+      "pos": "n",
+      "meaning_vi": "đặc quyền; quyền lợi đặc biệt",
+      "definition_en": "a special right, advantage, or immunity granted to a particular person or group",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "productive",
+      "pos": "adj",
+      "meaning_vi": "năng suất; hiệu quả",
+      "definition_en": "producing or able to produce large amounts of goods or results",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "program",
+      "pos": "n",
+      "meaning_vi": "chương trình; kế hoạch",
+      "definition_en": "a set of related measures or activities with a particular long-term aim",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "prohibition",
+      "pos": "n",
+      "meaning_vi": "sự cấm đoán; lệnh cấm",
+      "definition_en": "the action of forbidding something, especially by law",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "prompt",
+      "pos": "adj",
+      "meaning_vi": "nhanh chóng; kịp thời",
+      "definition_en": "done without delay; immediate",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "propose",
+      "pos": "v",
+      "meaning_vi": "đề xuất; kiến nghị",
+      "definition_en": "to put forward an idea or plan for consideration or discussion",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "prospective",
+      "pos": "adj",
+      "meaning_vi": "tiềm năng; sắp tới",
+      "definition_en": "expected or expecting to be something particular in the future",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "protect",
+      "pos": "v",
+      "meaning_vi": "bảo vệ; che chở",
+      "definition_en": "to keep safe from harm or injury",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "publish",
+      "pos": "v",
+      "meaning_vi": "xuất bản; công bố",
+      "definition_en": "to prepare and issue a book, report, or information for public sale or view",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "qualified",
+      "pos": "adj",
+      "meaning_vi": "đủ tiêu chuẩn; có trình độ",
+      "definition_en": "officially recognized as being trained to perform a particular job",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "questioning",
+      "pos": "n",
+      "meaning_vi": "sự đặt câu hỏi; sự thẩm vấn",
+      "definition_en": "the action of asking someone questions",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "raise",
+      "pos": "v",
+      "meaning_vi": "nâng lên; tăng lên; nêu ra",
+      "definition_en": "to increase the amount, level, or strength of; to bring up for consideration",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "rare",
+      "pos": "adj",
+      "meaning_vi": "hiếm gặp; ít có",
+      "definition_en": "not occurring very often",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "ready",
+      "pos": "adj",
+      "meaning_vi": "sẵn sàng",
+      "definition_en": "in a suitable state for an activity, action, or situation",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "recognition",
+      "pos": "n",
+      "meaning_vi": "sự công nhận; sự ghi nhận",
+      "definition_en": "acknowledgment of something's existence, validity, or legality",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "recognize",
+      "pos": "v",
+      "meaning_vi": "công nhận; nhận ra",
+      "definition_en": "to identify from previous encounters or acknowledge the validity of",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "rejection",
+      "pos": "n",
+      "meaning_vi": "sự từ chối; sự bác bỏ",
+      "definition_en": "the dismissing or refusing of a proposal or idea",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "remainder",
+      "pos": "n",
+      "meaning_vi": "phần còn lại; số dư",
+      "definition_en": "a part, number, or quantity that is left over",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "remedy",
+      "pos": "n",
+      "meaning_vi": "biện pháp khắc phục; cách sửa chữa",
+      "definition_en": "a means of counteracting or eliminating something undesirable",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "reply",
+      "pos": "v",
+      "meaning_vi": "trả lời; hồi đáp",
+      "definition_en": "to say something in response to something someone has said",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "report",
+      "pos": "v",
+      "meaning_vi": "báo cáo; trình bày",
+      "definition_en": "to give a spoken or written account of something observed or investigated",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "resist",
+      "pos": "v",
+      "meaning_vi": "kháng cự; chống lại",
+      "definition_en": "to withstand the action or effect of",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "rise",
+      "pos": "v",
+      "meaning_vi": "tăng lên; vươn lên",
+      "definition_en": "to move from a lower position to a higher one; to increase in number",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "sale",
+      "pos": "n",
+      "meaning_vi": "sự bán hàng; đợt giảm giá",
+      "definition_en": "the exchange of a commodity for money",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "same",
+      "pos": "adj",
+      "meaning_vi": "giống nhau; tương tự",
+      "definition_en": "identical; not different",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "save",
+      "pos": "v",
+      "meaning_vi": "tiết kiệm; lưu trữ; cứu",
+      "definition_en": "to keep and store up for future use; to avoid wasting",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "sector",
+      "pos": "n",
+      "meaning_vi": "lĩnh vực; khu vực kinh tế",
+      "definition_en": "an area or portion that is distinct from others, especially in an economy",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "separation",
+      "pos": "n",
+      "meaning_vi": "sự tách biệt; sự chia tách",
+      "definition_en": "the action or state of moving or being moved apart",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "services",
+      "pos": "n",
+      "meaning_vi": "dịch vụ",
+      "definition_en": "the action of helping or doing work for someone, offered commercially",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "set up",
+      "pos": "v",
+      "meaning_vi": "thiết lập; thành lập",
+      "definition_en": "to place or erect something in position; to establish a business or system",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "several",
+      "pos": "adj",
+      "meaning_vi": "một vài; nhiều",
+      "definition_en": "more than two but not many",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "shop trade",
+      "pos": "n",
+      "meaning_vi": "hoạt động bán lẻ; thương mại cửa hàng",
+      "definition_en": "commercial business conducted in retail shops",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "shorten",
+      "pos": "v",
+      "meaning_vi": "rút ngắn; thu gọn",
+      "definition_en": "to make or become shorter",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "show",
+      "pos": "v",
+      "meaning_vi": "cho thấy; trình bày",
+      "definition_en": "to allow or cause something to be visible; to demonstrate",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "shutdown",
+      "pos": "n",
+      "meaning_vi": "sự ngừng hoạt động; sự đóng cửa",
+      "definition_en": "a closure of a factory, system, or business, either temporary or permanent",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "signal",
+      "pos": "n",
+      "meaning_vi": "tín hiệu; dấu hiệu",
+      "definition_en": "a gesture, action, or sound used to convey information or instructions",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "similarity",
+      "pos": "n",
+      "meaning_vi": "sự tương đồng; điểm giống nhau",
+      "definition_en": "the state or fact of being similar",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "skilled",
+      "pos": "adj",
+      "meaning_vi": "lành nghề; có kỹ năng cao",
+      "definition_en": "having or showing the knowledge, ability, or training to perform a certain activity",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "specialized",
+      "pos": "adj",
+      "meaning_vi": "chuyên môn hóa; chuyên biệt",
+      "definition_en": "requiring or involving detailed and specific knowledge or training",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "specimen",
+      "pos": "n",
+      "meaning_vi": "mẫu vật; bản mẫu",
+      "definition_en": "an individual animal, plant, piece of a mineral, or document used as an example",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "spend",
+      "pos": "v",
+      "meaning_vi": "chi tiêu; dành thời gian",
+      "definition_en": "to pay out money in buying goods or services; to pass time",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "spending",
+      "pos": "n",
+      "meaning_vi": "chi tiêu; khoản chi",
+      "definition_en": "the amount of money spent",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "stabilize",
+      "pos": "v",
+      "meaning_vi": "ổn định hóa",
+      "definition_en": "to make or become unlikely to give way or fluctuate",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "station",
+      "pos": "n",
+      "meaning_vi": "nhà ga; trạm; vị trí",
+      "definition_en": "a regular stopping place on a public transportation route or a workplace post",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "stay",
+      "pos": "v",
+      "meaning_vi": "ở lại; duy trì",
+      "definition_en": "to remain in the same place or in a specified state",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "stop",
+      "pos": "v",
+      "meaning_vi": "dừng lại; chấm dứt",
+      "definition_en": "to come to an end or cease to happen",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "structure",
+      "pos": "n",
+      "meaning_vi": "cấu trúc; công trình",
+      "definition_en": "the arrangement of and relations between the parts or elements of something",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "subjective",
+      "pos": "adj",
+      "meaning_vi": "chủ quan",
+      "definition_en": "based on or influenced by personal feelings, tastes, or opinions",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "substance",
+      "pos": "n",
+      "meaning_vi": "chất; nội dung cốt lõi",
+      "definition_en": "a particular kind of matter with uniform properties; the essential meaning",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "substandard",
+      "pos": "adj",
+      "meaning_vi": "dưới tiêu chuẩn; kém chất lượng",
+      "definition_en": "below the usual or required standard",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "substitute",
+      "pos": "n",
+      "meaning_vi": "người/vật thay thế",
+      "definition_en": "a person or thing acting or serving in place of another",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "success",
+      "pos": "n",
+      "meaning_vi": "sự thành công",
+      "definition_en": "the accomplishment of an aim or purpose",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "successful",
+      "pos": "adj",
+      "meaning_vi": "thành công",
+      "definition_en": "accomplishing an aim or purpose",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "succumb",
+      "pos": "v",
+      "meaning_vi": "khuất phục; chịu thua",
+      "definition_en": "to fail to resist pressure, temptation, or some other negative force",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "suitable",
+      "pos": "adj",
+      "meaning_vi": "phù hợp; thích hợp",
+      "definition_en": "right or appropriate for a particular person, purpose, or situation",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "supply management",
+      "pos": "n",
+      "meaning_vi": "quản lý nguồn cung",
+      "definition_en": "the act of identifying, acquiring, and managing resources and suppliers",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "supporter",
+      "pos": "n",
+      "meaning_vi": "người ủng hộ",
+      "definition_en": "a person who approves of and encourages someone or something",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "susceptibility",
+      "pos": "n",
+      "meaning_vi": "tính dễ bị ảnh hưởng; sự nhạy cảm",
+      "definition_en": "the state or fact of being likely or liable to be influenced or harmed by something",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "swap",
+      "pos": "v",
+      "meaning_vi": "trao đổi; hoán đổi",
+      "definition_en": "to take part in an exchange of",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "tag",
+      "pos": "n",
+      "meaning_vi": "thẻ; nhãn dán",
+      "definition_en": "a label attached to someone or something for identification or information",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "takeover",
+      "pos": "n",
+      "meaning_vi": "sự thâu tóm; sự tiếp quản",
+      "definition_en": "an act of assuming control of something, especially a business",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "technique",
+      "pos": "n",
+      "meaning_vi": "kỹ thuật; phương pháp",
+      "definition_en": "a way of carrying out a particular task",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "three-month period",
+      "pos": "n",
+      "meaning_vi": "giai đoạn ba tháng; một quý",
+      "definition_en": "a continuous span of three months; a quarter",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "track",
+      "pos": "v",
+      "meaning_vi": "theo dõi; bám sát",
+      "definition_en": "to follow the course or progress of",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "training session",
+      "pos": "n",
+      "meaning_vi": "buổi đào tạo; buổi tập huấn",
+      "definition_en": "a scheduled meeting or class for teaching skills or knowledge",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "travel",
+      "pos": "n",
+      "meaning_vi": "sự đi lại; chuyến công tác",
+      "definition_en": "the action of traveling, especially for business or leisure",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "traveler",
+      "pos": "n",
+      "meaning_vi": "người đi du lịch; hành khách",
+      "definition_en": "a person who is traveling or who often travels",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "traveller",
+      "pos": "n",
+      "meaning_vi": "hành khách; người đi xa (Anh-Anh)",
+      "definition_en": "a person who is traveling (British English spelling)",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "trip",
+      "pos": "n",
+      "meaning_vi": "chuyến đi; chuyến công tác",
+      "definition_en": "a journey or excursion, especially for pleasure or business",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "unable to",
+      "pos": "phr",
+      "meaning_vi": "không thể",
+      "definition_en": "lacking the skill, means, or opportunity to do something",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "unavailable",
+      "pos": "adj",
+      "meaning_vi": "không có sẵn; bận",
+      "definition_en": "not able to be used or obtained; not at someone's disposal",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "unemployment",
+      "pos": "n",
+      "meaning_vi": "tình trạng thất nghiệp",
+      "definition_en": "the state of being unemployed",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "unit",
+      "pos": "n",
+      "meaning_vi": "đơn vị; bộ phận",
+      "definition_en": "an individual thing or person regarded as single and complete; a department",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "unlimited amount",
+      "pos": "n",
+      "meaning_vi": "số lượng không giới hạn",
+      "definition_en": "a quantity without any restriction or cap",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "unprofessional",
+      "pos": "adj",
+      "meaning_vi": "thiếu chuyên nghiệp",
+      "definition_en": "not following the standards expected in a profession",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "unprofitability",
+      "pos": "n",
+      "meaning_vi": "tình trạng không sinh lời",
+      "definition_en": "the state of not yielding a financial profit",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "unsustainable",
+      "pos": "adj",
+      "meaning_vi": "không bền vững",
+      "definition_en": "not able to be maintained at the current rate or level",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "unwilling",
+      "pos": "adj",
+      "meaning_vi": "không sẵn lòng; miễn cưỡng",
+      "definition_en": "not ready, eager, or prepared to do something",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "unworkable",
+      "pos": "adj",
+      "meaning_vi": "không khả thi; không vận hành được",
+      "definition_en": "not capable of being put into practice or operated successfully",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "use",
+      "pos": "v",
+      "meaning_vi": "sử dụng; dùng",
+      "definition_en": "to take, hold, or deploy something as a means of accomplishing a purpose",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "useful",
+      "pos": "adj",
+      "meaning_vi": "hữu ích; có ích",
+      "definition_en": "able to be used for a practical purpose or in several ways",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "usual",
+      "pos": "adj",
+      "meaning_vi": "thông thường; thường lệ",
+      "definition_en": "habitually or typically occurring or done",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "variety",
+      "pos": "n",
+      "meaning_vi": "sự đa dạng; nhiều loại",
+      "definition_en": "the quality or state of being different or diverse",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "vary",
+      "pos": "v",
+      "meaning_vi": "thay đổi; khác nhau",
+      "definition_en": "to differ in size, amount, degree, or nature from something else",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "violation",
+      "pos": "n",
+      "meaning_vi": "sự vi phạm",
+      "definition_en": "the action of breaking or failing to comply with a rule or agreement",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "vital",
+      "pos": "adj",
+      "meaning_vi": "thiết yếu; sống còn",
+      "definition_en": "absolutely necessary or important; essential",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "wages",
+      "pos": "n",
+      "meaning_vi": "tiền lương; tiền công",
+      "definition_en": "a fixed regular payment earned for work or services",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "waive",
+      "pos": "v",
+      "meaning_vi": "miễn trừ; từ bỏ quyền",
+      "definition_en": "to refrain from insisting on or using a right or claim",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "whole",
+      "pos": "adj",
+      "meaning_vi": "toàn bộ; nguyên vẹn",
+      "definition_en": "all of; entire",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "work clothes",
+      "pos": "n",
+      "meaning_vi": "đồng phục lao động; quần áo làm việc",
+      "definition_en": "clothing worn for performing manual or workplace tasks",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "work together",
+      "pos": "phr",
+      "meaning_vi": "hợp tác; làm việc cùng nhau",
+      "definition_en": "to collaborate toward a common goal",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "worsen",
+      "pos": "v",
+      "meaning_vi": "làm tệ hơn; trở nên xấu đi",
+      "definition_en": "to make or become worse",
+      "source": "TOEIC Workspace editorial glossary audit"
+    },
+    {
+      "term": "worthless",
+      "pos": "adj",
+      "meaning_vi": "vô giá trị",
+      "definition_en": "having no real value or use",
+      "source": "TOEIC Workspace editorial glossary audit"
     }
   ]
 }

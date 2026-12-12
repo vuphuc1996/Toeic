@@ -52,6 +52,10 @@
           "answerIndex": 1,
           "rationale": "The final sentence asks the student to bring a blue notebook."
         }
+      ],
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
       ]
     },
     {
@@ -87,6 +91,10 @@
           "answerIndex": 3,
           "rationale": "The meeting is at ten fifteen."
         }
+      ],
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
       ]
     },
     {
@@ -122,6 +130,10 @@
           "answerIndex": 1,
           "rationale": "She checks emails first after starting work."
         }
+      ],
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
       ]
     },
     {
@@ -157,6 +169,10 @@
           "answerIndex": 2,
           "rationale": "There are eight chairs in the room."
         }
+      ],
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
       ]
     },
     {
@@ -192,6 +208,10 @@
           "answerIndex": 1,
           "rationale": "Customers usually arrive at eight."
         }
+      ],
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
       ]
     },
     {
@@ -227,6 +247,10 @@
           "answerIndex": 3,
           "rationale": "The speaker clearly says to use the blue folder, not the red one."
         }
+      ],
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
       ]
     },
     {
@@ -262,6 +286,10 @@
           "answerIndex": 1,
           "rationale": "The session begins at eleven."
         }
+      ],
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
       ]
     },
     {
@@ -297,6 +325,10 @@
           "answerIndex": 3,
           "rationale": "The large box is for Human Resources."
         }
+      ],
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
       ]
     },
     {
@@ -332,6 +364,10 @@
           "answerIndex": 1,
           "rationale": "The boxes should be moved to the storage room."
         }
+      ],
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
       ]
     },
     {
@@ -367,6 +403,10 @@
           "answerIndex": 3,
           "rationale": "She will email it before three o'clock."
         }
+      ],
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
       ]
     },
     {
@@ -439,7 +479,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-quantities::listening1",
@@ -511,7 +555,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-comparisons::listening1",
@@ -584,7 +632,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-past-work-events::listening1",
@@ -656,7 +708,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-present-continuous::listening1",
@@ -728,7 +784,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-obligation-permission::listening1",
@@ -800,7 +860,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-directions::listening1",
@@ -872,7 +936,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-invitations-offers::listening1",
@@ -944,7 +1012,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-sequencing-instructions::listening1",
@@ -1017,7 +1089,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-plans-and-intentions::listening1",
@@ -1089,7 +1165,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-present-perfect-experience::listening1",
@@ -1161,7 +1241,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-basic-passive-voice::listening1",
@@ -1233,7 +1317,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-defining-relative-clauses::listening1",
@@ -1305,7 +1393,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-polite-requests::listening2",
@@ -1394,7 +1486,11 @@
       "minimumUniqueQuestions": 3,
       "practiceAccuracyThreshold": 0.67,
       "reviewState": "pending-independent-review",
-      "evidenceScope": "listening2"
+      "evidenceScope": "listening2",
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-quantities::listening2",
@@ -1483,7 +1579,11 @@
       "minimumUniqueQuestions": 3,
       "practiceAccuracyThreshold": 0.67,
       "reviewState": "pending-independent-review",
-      "evidenceScope": "listening2"
+      "evidenceScope": "listening2",
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-comparisons::listening2",
@@ -1572,7 +1672,11 @@
       "minimumUniqueQuestions": 3,
       "practiceAccuracyThreshold": 0.67,
       "reviewState": "pending-independent-review",
-      "evidenceScope": "listening2"
+      "evidenceScope": "listening2",
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-past-work-events::listening2",
@@ -1661,7 +1765,11 @@
       "minimumUniqueQuestions": 3,
       "practiceAccuracyThreshold": 0.67,
       "reviewState": "pending-independent-review",
-      "evidenceScope": "listening2"
+      "evidenceScope": "listening2",
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-present-continuous::listening2",
@@ -1750,7 +1858,11 @@
       "minimumUniqueQuestions": 3,
       "practiceAccuracyThreshold": 0.67,
       "reviewState": "pending-independent-review",
-      "evidenceScope": "listening2"
+      "evidenceScope": "listening2",
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-obligation-permission::listening2",
@@ -1839,7 +1951,11 @@
       "minimumUniqueQuestions": 3,
       "practiceAccuracyThreshold": 0.67,
       "reviewState": "pending-independent-review",
-      "evidenceScope": "listening2"
+      "evidenceScope": "listening2",
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-directions::listening2",
@@ -1928,7 +2044,11 @@
       "minimumUniqueQuestions": 3,
       "practiceAccuracyThreshold": 0.67,
       "reviewState": "pending-independent-review",
-      "evidenceScope": "listening2"
+      "evidenceScope": "listening2",
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-invitations-offers::listening2",
@@ -2017,7 +2137,11 @@
       "minimumUniqueQuestions": 3,
       "practiceAccuracyThreshold": 0.67,
       "reviewState": "pending-independent-review",
-      "evidenceScope": "listening2"
+      "evidenceScope": "listening2",
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-sequencing-instructions::listening2",
@@ -2106,7 +2230,11 @@
       "minimumUniqueQuestions": 3,
       "practiceAccuracyThreshold": 0.67,
       "reviewState": "pending-independent-review",
-      "evidenceScope": "listening2"
+      "evidenceScope": "listening2",
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-plans-and-intentions::listening2",
@@ -2195,7 +2323,11 @@
       "minimumUniqueQuestions": 3,
       "practiceAccuracyThreshold": 0.67,
       "reviewState": "pending-independent-review",
-      "evidenceScope": "listening2"
+      "evidenceScope": "listening2",
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-present-perfect-experience::listening2",
@@ -2284,7 +2416,11 @@
       "minimumUniqueQuestions": 3,
       "practiceAccuracyThreshold": 0.67,
       "reviewState": "pending-independent-review",
-      "evidenceScope": "listening2"
+      "evidenceScope": "listening2",
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-basic-passive-voice::listening2",
@@ -2373,7 +2509,11 @@
       "minimumUniqueQuestions": 3,
       "practiceAccuracyThreshold": 0.67,
       "reviewState": "pending-independent-review",
-      "evidenceScope": "listening2"
+      "evidenceScope": "listening2",
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     },
     {
       "id": "a2-defining-relative-clauses::listening2",
@@ -2462,7 +2602,11 @@
       "minimumUniqueQuestions": 3,
       "practiceAccuracyThreshold": 0.67,
       "reviewState": "pending-independent-review",
-      "evidenceScope": "listening2"
+      "evidenceScope": "listening2",
+      "tips": [
+        "Mẹo nghe nền tảng: Nghe lần 1 để nắm ý chính (ai, ở đâu, làm gì), không dừng lại ở một từ chưa nghe rõ.",
+        "Mẹo trả lời nhanh: Đọc câu hỏi trước khi bấm phát và bắt từ khóa đồng nghĩa trong đoạn hội thoại."
+      ]
     }
   ]
 }

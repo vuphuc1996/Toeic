@@ -199,6 +199,105 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "deadlock-n",
+      "word": "deadlock",
+      "phonetic": {
+        "us": "/ˈded.lɑːk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thế bế tắc khi các bên không thể đạt được thỏa thuận",
+          "definition_en": "a situation during talks in which neither side will compromise and no progress is possible",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MEETING",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A mediator stepped in to break the deadlock between union leaders and plant managers.",
+          "vi": "Một hòa giải viên đã vào cuộc để phá vỡ thế bế tắc giữa lãnh đạo công đoàn và quản lý nhà máy.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "break a deadlock",
+        "reach a deadlock",
+        "contract deadlock"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "dearth-n",
+      "word": "dearth",
+      "phonetic": {
+        "us": "/dɜːrθ/",
+        "uk": "/dɜːrθ/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự khan hiếm, thiếu hụt",
+          "definition_en": "sự khan hiếm, thiếu hụt"
+        }
+      ],
+      "examples": [
+        {
+          "en": "There is a dearth of skilled data engineers.",
+          "vi": "Đang có sự khan hiếm kỹ sư dữ liệu lành nghề."
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'a dearth of' = sự thiếu hụt (= shortage)."
+    },
+    {
+      "id": "debase-v",
+      "word": "debase",
+      "phonetic": {
+        "us": "/dɪˈbeɪs/",
+        "uk": "/dɪˈbeɪs/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "làm giảm giá trị, hạ thấp",
+          "definition_en": "làm giảm giá trị, hạ thấp"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Deep perpetual discounts can debase brand image.",
+          "vi": "Giảm giá sâu liên tục có thể làm giảm giá trị thương hiệu."
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: De- (xuống) + base -> hạ thấp giá trị.",
+      "verb_forms": {
+        "v1": "debase",
+        "v2": "debased",
+        "v3": "debased",
+        "ving": "debasing",
+        "vs": "debases"
+      }
+    },
+    {
       "id": "debate-nv",
       "word": "debate",
       "phonetic": {
@@ -206,7 +305,15 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "n",
+          "meaning_vi": "cuộc tranh luận; tranh luận",
+          "definition_en": "a formal discussion of different opinions; to discuss opposing views",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "cuộc tranh luận; tranh luận",
           "definition_en": "a formal discussion of different opinions; to discuss opposing views",
           "synonyms": [],
@@ -252,6 +359,77 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "debilitate-v",
+      "word": "debilitate",
+      "phonetic": {
+        "us": "/dɪˈbɪl.ɪ.teɪt/",
+        "uk": "/dɪˈbɪl.ɪ.teɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "làm suy yếu",
+          "definition_en": "làm suy yếu"
+        }
+      ],
+      "examples": [
+        {
+          "en": "High turnover can debilitate customer service.",
+          "vi": "Tỷ lệ nghỉ việc cao có thể làm suy yếu dịch vụ khách hàng."
+        }
+      ],
+      "topics": [
+        "HR",
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Tính từ 'debilitating' = gây suy kiệt.",
+      "verb_forms": {
+        "v1": "debilitate",
+        "v2": "debilitated",
+        "v3": "debilitated",
+        "ving": "debilitating",
+        "vs": "debilitates"
+      }
+    },
+    {
+      "id": "debit-n",
+      "word": "debit",
+      "phonetic": {
+        "us": "/ˈdeb.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản ghi nợ; khoản tiền được trừ khỏi tài khoản",
+          "definition_en": "a record of money taken out of a bank account",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Each debit appears in the left-hand column of the account statement.",
+          "vi": "Mỗi khoản ghi nợ được hiển thị ở cột bên trái của sao kê tài khoản.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "debit entry",
+        "debit balance",
+        "record a debit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "Cambridge Dictionary explicitly labels the noun sense B2"
+    },
+    {
       "id": "debit-card-n",
       "word": "debit card",
       "cefr_level": "A2",
@@ -282,6 +460,122 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "debrief-v",
+      "word": "debrief",
+      "phonetic": {
+        "us": "/ˌdiːˈbriːf/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "hỏi và trao đổi chi tiết để thu thập thông tin sau khi ai đó hoàn thành nhiệm vụ",
+          "definition_en": "to question someone in detail about work or an activity they have completed in order to gather information",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "COMMUNICATION",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "debrief",
+        "vs_es": "debriefs",
+        "v2": "debriefed",
+        "v3": "debriefed",
+        "ving": "debriefing"
+      },
+      "examples": [
+        {
+          "en": "The project manager will debrief the team after the client presentation.",
+          "vi": "Quản lý dự án sẽ trao đổi chi tiết với nhóm sau buổi thuyết trình với khách hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "debrief the team",
+        "debrief participants",
+        "post-project debrief"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "debtor-n",
+      "word": "debtor",
+      "phonetic": {
+        "us": "/ˈdet̬.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "con nợ; cá nhân hoặc tổ chức có nghĩa vụ trả tiền",
+          "definition_en": "a person, country, or organization that owes money",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The debtor agreed to a revised repayment schedule with the bank.",
+          "vi": "Con nợ đã đồng ý với lịch trả nợ được ngân hàng điều chỉnh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "principal debtor",
+        "debtor's account",
+        "debtor owes money"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "decade-n",
+      "word": "decade",
+      "phonetic": {
+        "us": "/ˈdek.eɪd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thập kỷ; mười năm",
+          "definition_en": "a period of ten years",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The firm has doubled its export volume over the past decade.",
+          "vi": "Công ty đã tăng gấp đôi sản lượng xuất khẩu trong thập kỷ qua.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “thập kỷ; mười năm” gắn với ví dụ công sở."
     },
     {
       "id": "decide-v",
@@ -329,6 +623,112 @@
         "decide on",
         "decide to do something"
       ]
+    },
+    {
+      "id": "decimate-v",
+      "word": "decimate",
+      "phonetic": {
+        "us": "/ˈdes.ɪ.meɪt/",
+        "uk": "/ˈdes.ɪ.meɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "phá hủy nặng nề, làm sụt giảm mạnh",
+          "definition_en": "phá hủy nặng nề, làm sụt giảm mạnh"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Supply delays decimated holiday inventory.",
+          "vi": "Trễ nguồn cung làm tồn kho dịp lễ sụt giảm nghiêm trọng."
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "SHOPPING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Nghĩa hiện đại: tàn phá phần lớn.",
+      "verb_forms": {
+        "v1": "decimate",
+        "v2": "decimated",
+        "v3": "decimated",
+        "ving": "decimating",
+        "vs": "decimates"
+      }
+    },
+    {
+      "id": "decisive-adj",
+      "word": "decisive",
+      "phonetic": {
+        "us": "/dɪˈsaɪ.sɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "mang tính quyết định; kiên quyết",
+          "definition_en": "having a key influence on the outcome of a situation, or showing an ability to make decisions quickly",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HR",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The chief executive took decisive action to stabilize cash reserves following the unforeseen supply chain disruption.",
+          "vi": "Tổng giám đốc đã có hành động quyết đoán để ổn định quỹ dự trữ tiền mặt sau sự cố gián đoạn chuỗi cung ứng ngoài dự kiến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "take decisive action",
+        "a decisive factor",
+        "a decisive victory"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "declaration-n",
+      "word": "declaration",
+      "phonetic": {
+        "us": "/ˌdek.ləˈreɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tờ khai; tuyên bố",
+          "definition_en": "a formal or explicit statement or announcement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Travelers must complete a customs declaration before landing.",
+          "vi": "Hành khách phải điền tờ khai hải quan trước khi hạ cánh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tờ khai; tuyên bố” gắn với ví dụ công sở."
     },
     {
       "id": "decline-vn",
@@ -385,6 +785,174 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
+    },
+    {
+      "id": "decommission-v",
+      "word": "decommission",
+      "phonetic": {
+        "us": "/ˌdiː.kəˈmɪʃ.ən/",
+        "uk": "/ˌdiː.kəˈmɪʃ.ən/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "ngừng vận hành, tháo dỡ (máy cũ)",
+          "definition_en": "ngừng vận hành, tháo dỡ (máy cũ)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The plant will decommission two old boilers.",
+          "vi": "Nhà máy sẽ ngừng vận hành hai nồi hơi cũ."
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: De- (hủy) + commission (vận hành) -> cho nghỉ hưu máy móc.",
+      "verb_forms": {
+        "v1": "decommission",
+        "v2": "decommissioned",
+        "v3": "decommissioned",
+        "ving": "decommissioning",
+        "vs": "decommissions"
+      }
+    },
+    {
+      "id": "decontamination-n",
+      "word": "decontamination",
+      "phonetic": {
+        "us": "/ˌdiː.kən.tæm.əˈneɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình khử nhiễm, làm sạch chất độc hại",
+          "definition_en": "the systematic process of neutralizing and removing chemical, biological, or radioactive contaminants from premises and equipment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The laboratory underwent thorough decontamination before researchers were permitted to re-enter the facility.",
+          "vi": "Phòng thí nghiệm đã trải qua quy trình khử nhiễm kỹ lưỡng trước khi các nhà nghiên cứu được phép quay trở lại cơ sở.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "decontamination procedure",
+        "decontamination station",
+        "thorough decontamination"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "decorum-n",
+      "word": "decorum",
+      "phonetic": {
+        "us": "/dɪˈkɔːr.əm/",
+        "uk": "/dɪˈkɔːr.əm/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "phép lịch sự, tác phong chuẩn mực",
+          "definition_en": "phép lịch sự, tác phong chuẩn mực"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Maintain professional decorum during negotiations.",
+          "vi": "Giữ tác phong chuyên nghiệp trong suốt đàm phán."
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'professional decorum'."
+    },
+    {
+      "id": "decree-n",
+      "word": "decree",
+      "phonetic": {
+        "us": "/dɪˈkriː/",
+        "uk": "/dɪˈkriː/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "nghị định, sắc lệnh",
+          "definition_en": "nghị định, sắc lệnh"
+        }
+      ],
+      "examples": [
+        {
+          "en": "A new municipal decree limits overnight noise.",
+          "vi": "Nghị định thành phố mới hạn chế tiếng ồn ban đêm."
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "CONSTRUCTION"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Thuật ngữ văn bản pháp quy."
+    },
+    {
+      "id": "dedicate-v",
+      "word": "dedicate",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˈde.də.ˌkeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "dành riêng; cống hiến",
+          "definition_en": "to give time, effort, or resources to a particular purpose",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "examples": [
+        {
+          "en": "The company dedicated a training room to new employees.",
+          "vi": "Công ty dành riêng một phòng đào tạo cho nhân viên mới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "dedicate time to",
+        "dedicated team",
+        "dedicated workspace"
+      ],
+      "verb_forms": {
+        "v1": "dedicate",
+        "vs_es": "dedicates",
+        "v2": "dedicated",
+        "v3": "dedicated",
+        "ving": "dedicateing"
+      }
     },
     {
       "id": "deduct-v",
@@ -523,6 +1091,44 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "default-n",
+      "word": "default",
+      "phonetic": {
+        "us": "/dɪˈfɑːlt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự vỡ nợ; việc không thực hiện nghĩa vụ thanh toán hoặc nghĩa vụ đã cam kết",
+          "definition_en": "a failure to pay money that is owed or to do something that has been legally agreed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The borrower went into default after missing several scheduled payments.",
+          "vi": "Người vay rơi vào tình trạng vỡ nợ sau khi bỏ lỡ nhiều kỳ thanh toán theo lịch.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "go into default",
+        "default on a loan",
+        "loan default"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
       "id": "defect-n",
       "word": "defect",
       "phonetic": {
@@ -604,6 +1210,77 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "defer-v",
+      "word": "defer",
+      "phonetic": {
+        "us": "/dɪˈfɝː/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trì hoãn; hoãn lại",
+          "definition_en": "to delay a decision, payment, or action until a later time",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "MEETING",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "defer",
+        "vs_es": "defers",
+        "v2": "deferred",
+        "v3": "deferred",
+        "ving": "deferring"
+      },
+      "examples": [
+        {
+          "en": "Board members voted to defer the expansion proposal until next month's budget review.",
+          "vi": "Các thành viên hội đồng quản trị đã bỏ phiếu hoãn đề xuất mở rộng đến buổi rà soát ngân sách tháng tới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "defer payment",
+        "defer a decision",
+        "defer the launch"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "deference-n",
+      "word": "deference",
+      "phonetic": {
+        "us": "/ˈdef.ər.əns/",
+        "uk": "/ˈdef.ər.əns/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự tôn trọng, tuân theo",
+          "definition_en": "sự tôn trọng, tuân theo"
+        }
+      ],
+      "examples": [
+        {
+          "en": "In deference to clients, we moved the call.",
+          "vi": "Để tôn trọng khách hàng, chúng tôi đã dời cuộc gọi."
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'in deference to' = để tôn trọng ai."
+    },
+    {
       "id": "deferment-n",
       "word": "deferment",
       "phonetic": {
@@ -641,6 +1318,77 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "deficiency-n",
+      "word": "deficiency",
+      "phonetic": {
+        "us": "/dɪˈfɪʃ.ən.si/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự thiếu hụt; thiếu sót; khiếm khuyết",
+          "definition_en": "a shortcoming or failure to meet a required standard, amount, or condition",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The inspection report identified a safety deficiency near the rear exit.",
+          "vi": "Báo cáo kiểm tra xác định một thiếu sót về an toàn gần lối thoát phía sau.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "identify a deficiency",
+        "safety deficiency",
+        "correct a deficiency"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "deficient-adj",
+      "word": "deficient",
+      "phonetic": {
+        "us": "/dɪˈfɪʃ.ənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thiếu hụt; không đạt chuẩn",
+          "definition_en": "not having enough of a specified quality or ingredient",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The audit found deficient safety signage in the loading bay.",
+          "vi": "Đợt kiểm toán phát hiện biển báo an toàn bị thiếu tại khu bốc dỡ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “thiếu hụt; không đạt chuẩn” gắn với ví dụ công sở."
+    },
+    {
       "id": "deficit-n",
       "word": "deficit",
       "phonetic": {
@@ -676,6 +1424,101 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "definitive-adj",
+      "word": "definitive",
+      "phonetic": {
+        "us": "/dɪˈfɪn.ə.tɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dứt khoát; cuối cùng",
+          "definition_en": "done or reached decisively and with authority",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Management issued a definitive timeline for the office relocation.",
+          "vi": "Ban quản lý đã ban hành mốc thời gian dứt khoát cho việc chuyển văn phòng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “dứt khoát; cuối cùng” gắn với ví dụ công sở."
+    },
+    {
+      "id": "defray-v",
+      "word": "defray",
+      "phonetic": {
+        "us": "/dɪˈfreɪ/",
+        "uk": "/dɪˈfreɪ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "trang trải, thanh toán đỡ chi phí",
+          "definition_en": "trang trải, thanh toán đỡ chi phí"
+        }
+      ],
+      "examples": [
+        {
+          "en": "A travel grant will defray hotel expenses.",
+          "vi": "Khoản trợ cấp đi lại sẽ trang trải bớt tiền khách sạn."
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "TRAVEL"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Cụm cố định: 'defray the cost/expenses'.",
+      "verb_forms": {
+        "v1": "defray",
+        "v2": "defrayed",
+        "v3": "defrayed",
+        "ving": "defraying",
+        "vs": "defrays"
+      }
+    },
+    {
+      "id": "defunct-adj",
+      "word": "defunct",
+      "phonetic": {
+        "us": "/dɪˈfʌŋkt/",
+        "uk": "/dɪˈfʌŋkt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "ngừng hoạt động, không còn tồn tại",
+          "definition_en": "ngừng hoạt động, không còn tồn tại"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Remove defunct links from the company wiki.",
+          "vi": "Xóa các liên kết không còn hoạt động khỏi wiki công ty."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Dùng cho website, công ty hoặc phần mềm đã ngừng chạy."
+    },
+    {
       "id": "delay-v",
       "word": "delay",
       "cefr_level": "A2",
@@ -685,7 +1528,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "sự chậm trễ; trì hoãn",
+          "definition_en": "a period of waiting or to make something late",
+          "synonyms": [
+            "postponement",
+            "hold-up"
+          ],
+          "antonyms": [
+            "advance"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "sự chậm trễ; trì hoãn",
           "definition_en": "a period of waiting or to make something late",
@@ -726,11 +1582,19 @@
       "id": "delegate-v",
       "word": "delegate",
       "phonetic": {
-        "us": ""
+        "us": "/ˈdel.ə.ɡeɪt/"
       },
       "senses": [
         {
-          "pos": "v/n",
+          "pos": "v",
+          "meaning_vi": "ủy quyền; người được ủy quyền",
+          "definition_en": "to give a task or responsibility to another person, usually with the authority to complete it",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "n",
           "meaning_vi": "ủy quyền; người được ủy quyền",
           "definition_en": "to give a task or responsibility to another person, usually with the authority to complete it",
           "synonyms": [],
@@ -799,6 +1663,40 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "deliberate-adj",
+      "word": "deliberate",
+      "phonetic": {
+        "us": "/dɪˈlɪb.ər.ət/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "có chủ ý; thận trọng",
+          "definition_en": "done consciously and intentionally",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The committee took a deliberate approach to cost restructuring.",
+          "vi": "Ủy ban đã áp dụng cách tiếp cận thận trọng trong tái cấu trúc chi phí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “có chủ ý; thận trọng” gắn với ví dụ công sở."
+    },
+    {
       "id": "deliberately-adv",
       "word": "deliberately",
       "phonetic": {
@@ -832,6 +1730,101 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "deliberation-n",
+      "word": "deliberation",
+      "phonetic": {
+        "us": "/dɪˌlɪb.əˈreɪ.ʃən/",
+        "uk": "/dɪˌlɪb.əˈreɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự cân nhắc kỹ lưỡng, thảo luận",
+          "definition_en": "sự cân nhắc kỹ lưỡng, thảo luận"
+        }
+      ],
+      "examples": [
+        {
+          "en": "After long deliberation, the panel chose Vendor B.",
+          "vi": "Sau khi cân nhắc kỹ, hội đồng chọn Nhà cung cấp B."
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "PURCHASING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'after careful deliberation'."
+    },
+    {
+      "id": "delicate-adj",
+      "word": "delicate",
+      "phonetic": {
+        "us": "/ˈdel.ɪ.kət/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nhạy cảm; dễ vỡ",
+          "definition_en": "easily broken or damaged; requiring sensitive handling",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Fragile sensors require delicate handling during air transit.",
+          "vi": "Cảm biến dễ vỡ đòi hỏi thao tác cẩn thận trong quá trình vận chuyển hàng không.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhạy cảm; dễ vỡ” gắn với ví dụ công sở."
+    },
+    {
+      "id": "delineate-v",
+      "word": "delineate",
+      "phonetic": {
+        "us": "/dɪˈlɪn.i.eɪt/",
+        "uk": "/dɪˈlɪn.i.eɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "vạch rõ, mô tả chi tiết",
+          "definition_en": "vạch rõ, mô tả chi tiết"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The memo clearly delineates each team's duties.",
+          "vi": "Bản ghi nhớ vạch rõ nhiệm vụ của từng nhóm."
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Line (đường nét) -> vạch ranh giới rõ ràng.",
+      "verb_forms": {
+        "v1": "delineate",
+        "v2": "delineated",
+        "v3": "delineated",
+        "ving": "delineating",
+        "vs": "delineates"
+      }
     },
     {
       "id": "deliver-v",
@@ -989,6 +1982,207 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "delivery-note-n",
+      "word": "delivery note",
+      "phonetic": {
+        "us": "/dɪˈlɪv.ər.i noʊt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phiếu giao hàng",
+          "definition_en": "a document sent with a shipment listing the items and quantities delivered, often signed by the recipient to confirm receipt",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please sign the delivery note after checking the number of cartons.",
+          "vi": "Vui lòng ký phiếu giao hàng sau khi kiểm tra số lượng thùng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sign a delivery note",
+        "delivery note number",
+        "attach a delivery note"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "deluge-n",
+      "word": "deluge",
+      "phonetic": {
+        "us": "/ˈdel.juːdʒ/",
+        "uk": "/ˈdel.juːdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "cơn lũ, lượng lớn dồn dập (email/đơn hàng)",
+          "definition_en": "cơn lũ, lượng lớn dồn dập (email/đơn hàng)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Support faced a deluge of calls after the outage.",
+          "vi": "Hỗ trợ đối mặt lượng cuộc gọi dồn dập sau sự cố."
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "WEATHER"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'a deluge of calls/orders/inquiries'."
+    },
+    {
+      "id": "demarcate-v",
+      "word": "demarcate",
+      "phonetic": {
+        "us": "/ˈdiː.mɑːr.keɪt/",
+        "uk": "/ˈdiː.mɑːr.keɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "phân định ranh giới rõ ràng",
+          "definition_en": "phân định ranh giới rõ ràng"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Yellow lines demarcate forklift lanes in the warehouse.",
+          "vi": "Vạch vàng phân định rõ làn xe nâng trong kho."
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "SHIPPING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Danh từ 'demarcation' = sự phân giới.",
+      "verb_forms": {
+        "v1": "demarcate",
+        "v2": "demarcated",
+        "v3": "demarcated",
+        "ving": "demarcating",
+        "vs": "demarcates"
+      }
+    },
+    {
+      "id": "demeanor-n",
+      "word": "demeanor",
+      "phonetic": {
+        "us": "/dɪˈmiː.nər/",
+        "uk": "/dɪˈmiː.nər/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "thái độ, phong thái",
+          "definition_en": "thái độ, phong thái"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Receptionists should keep a calm, polite demeanor.",
+          "vi": "Lễ tân nên giữ phong thái bình tĩnh, lịch sự."
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'calm/professional demeanor'."
+    },
+    {
+      "id": "demographics-n",
+      "word": "demographics",
+      "phonetic": {
+        "us": "/ˌdem.əˈɡræf.ɪks/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "số liệu thống kê về đặc điểm dân cư như độ tuổi, thu nhập và nghề nghiệp",
+          "definition_en": "statistical data describing groups within a population by age, income, or occupation",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Marketing analysts studied local demographics before choosing a site for the flagship store.",
+          "vi": "Các nhà phân tích tiếp thị đã nghiên cứu dữ liệu nhân khẩu học địa phương trước khi chọn địa điểm mở cửa hàng chính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "customer demographics",
+        "target demographics",
+        "changing demographics"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "demolish-v",
+      "word": "demolish",
+      "phonetic": {
+        "us": "/dɪˈmɑː.lɪʃ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phá dỡ; bác bỏ hoàn toàn",
+          "definition_en": "to pull or knock down a building",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "demolish",
+        "vs_es": "demolishes",
+        "v2": "demolished",
+        "v3": "demolished",
+        "ving": "demolishing"
+      },
+      "examples": [
+        {
+          "en": "Crews will demolish the old annex to build a parking garage.",
+          "vi": "Đội thi công sẽ phá dỡ khu nhà phụ cũ để xây bãi đỗ xe.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “phá dỡ; bác bỏ hoàn toàn” gắn với ví dụ công sở."
+    },
+    {
       "id": "demolition-n",
       "word": "demolition",
       "phonetic": {
@@ -1079,6 +2273,120 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "demonstration-n",
+      "word": "demonstration",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˌde.mən.ˈstreɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "sự trình diễn; minh chứng",
+          "definition_en": "a practical explanation or live display showing how a product, process, or idea works",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "word_family": [
+        {
+          "word": "demonstrate",
+          "pos": "v",
+          "meaning_vi": "chứng minh; trình bày; thể hiện"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Technicians ran a live product demonstration for thirty visiting distributors.",
+          "vi": "Kỹ thuật viên đã thực hiện phần trình diễn sản phẩm trực tiếp cho ba mươi nhà phân phối tham quan.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "product demonstration",
+        "live demonstration",
+        "clear demonstration"
+      ]
+    },
+    {
+      "id": "demur-v",
+      "word": "demur",
+      "phonetic": {
+        "us": "/dɪˈmɜːr/",
+        "uk": "/dɪˈmɜːr/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "phản đối nhẹ, ngần ngại",
+          "definition_en": "phản đối nhẹ, ngần ngại"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Legal counsel demurred at the rush clause.",
+          "vi": "Cố vấn pháp lý bày tỏ ngần ngại với điều khoản gấp."
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "MEETING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'demur at + N'.",
+      "verb_forms": {
+        "v1": "demur",
+        "v2": "demured",
+        "v3": "demured",
+        "ving": "demuring",
+        "vs": "demurs"
+      }
+    },
+    {
+      "id": "demurrage-n",
+      "word": "demurrage",
+      "phonetic": {
+        "us": "/dɪˈmɝː.ɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phí lưu tàu, phí lưu container quá hạn",
+          "definition_en": "a charge payable to a shipping company for detaining a freight ship or container beyond the agreed loading or unloading period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Port congestion caused significant delivery delays and resulted in unexpected demurrage fees.",
+          "vi": "Tình trạng tắc nghẽn cảng đã gây ra sự chậm trễ giao hàng đáng kể và phát sinh phí lưu tàu ngoài dự kiến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "demurrage fees",
+        "demurrage charges",
+        "incur demurrage"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "denote-v",
       "word": "denote",
       "phonetic": {
@@ -1129,6 +2437,40 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "dense-adj",
+      "word": "dense",
+      "phonetic": {
+        "us": "/dens/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dày đặc; đông đúc",
+          "definition_en": "closely compacted in substance",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TRANSPORT",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Dense morning traffic delayed several downtown courier vans.",
+          "vi": "Giao thông dày đặc buổi sáng đã làm chậm nhiều xe giao hàng nội đô.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “dày đặc; đông đúc” gắn với ví dụ công sở."
     },
     {
       "id": "depart-v",
@@ -1262,6 +2604,164 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "dependable-adj",
+      "word": "dependable",
+      "phonetic": {
+        "us": "/dɪˈpen.də.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đáng tin cậy; hoạt động ổn định",
+          "definition_en": "worthy of trust and consistently able to be relied upon for quality, delivery, or support",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "PURCHASING",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The manufacturer selected this logistics carrier because of its dependable on-time delivery record.",
+          "vi": "Nhà sản xuất đã chọn đơn vị vận tải này nhờ vào kỷ lục giao hàng đúng giờ rất đáng tin cậy của họ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "a dependable supplier",
+        "dependable performance",
+        "a dependable service"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "depict-v",
+      "word": "depict",
+      "phonetic": {
+        "us": "/dɪˈpɪkt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "mô tả; khắc họa",
+          "definition_en": "to show or represent by a drawing, painting, or other art form",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "depict",
+        "vs_es": "depicts",
+        "v2": "depicted",
+        "v3": "depicted",
+        "ving": "depicting"
+      },
+      "examples": [
+        {
+          "en": "The chart depicts quarterly revenue growth across five regions.",
+          "vi": "Biểu đồ mô tả tăng trưởng doanh thu theo quý tại năm khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “mô tả; khắc họa” gắn với ví dụ công sở."
+    },
+    {
+      "id": "deplete-v",
+      "word": "deplete",
+      "phonetic": {
+        "us": "/dɪˈpliːt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm cạn kiệt; rút cạn",
+          "definition_en": "to use up the supply or resources of",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "deplete",
+        "vs_es": "depletes",
+        "v2": "depleted",
+        "v3": "depleted",
+        "ving": "depleting"
+      },
+      "examples": [
+        {
+          "en": "Unplanned overtime can quickly deplete the department budget.",
+          "vi": "Làm thêm giờ ngoài kế hoạch có thể nhanh chóng làm cạn ngân sách phòng ban.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “làm cạn kiệt; rút cạn” gắn với ví dụ công sở."
+    },
+    {
+      "id": "deploy-v",
+      "word": "deploy",
+      "phonetic": {
+        "us": "/dɪˈplɔɪ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "triển khai; bố trí",
+          "definition_en": "to bring into effective action; utilize",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "deploy",
+        "vs_es": "deploys",
+        "v2": "deployed",
+        "v3": "deployed",
+        "ving": "deploying"
+      },
+      "examples": [
+        {
+          "en": "The IT team will deploy the updated firewall across all branches.",
+          "vi": "Đội CNTT sẽ triển khai tường lửa cập nhật trên toàn bộ chi nhánh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “triển khai; bố trí” gắn với ví dụ công sở."
+    },
+    {
       "id": "deposit-v",
       "word": "deposit",
       "cefr_level": "B1",
@@ -1271,7 +2771,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "tiền đặt cọc; gửi tiền",
+          "definition_en": "money paid in advance or put into a bank",
+          "synonyms": [
+            "down payment",
+            "installment"
+          ],
+          "antonyms": [
+            "withdrawal"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "tiền đặt cọc; gửi tiền",
           "definition_en": "money paid in advance or put into a bank",
@@ -1309,6 +2822,124 @@
       ]
     },
     {
+      "id": "depositor-n",
+      "word": "depositor",
+      "phonetic": {
+        "us": "/dɪˈpɑː.zə.t̬ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người gửi tiền vào ngân hàng hoặc tổ chức lưu ký",
+          "definition_en": "a person or organization that puts money into a bank account",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Each depositor can view monthly transactions through the bank's online portal.",
+          "vi": "Mỗi người gửi tiền có thể xem các giao dịch hằng tháng qua cổng trực tuyến của ngân hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "bank depositor",
+        "depositor protection",
+        "depositor account"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "depository-n",
+      "word": "depository",
+      "phonetic": {
+        "us": "/dɪˈpɑː.zə.tɔːr.i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nơi hoặc tổ chức lưu giữ tiền, chứng khoán hay tài sản có giá trị",
+          "definition_en": "a place or organization where something is stored for safekeeping",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The securities were held in a regulated depository.",
+          "vi": "Các chứng khoán được lưu giữ tại một tổ chức lưu ký chịu sự quản lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "securities depository",
+        "central depository",
+        "depository institution"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "depreciate-v",
+      "word": "depreciate",
+      "phonetic": {
+        "us": "/dɪˈpriː.ʃi.eɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "khấu hao; sụt giảm giá trị",
+          "definition_en": "to lose value over time, especially commercial equipment or vehicles",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "depreciate",
+        "vs_es": "depreciates",
+        "v2": "depreciated",
+        "v3": "depreciated",
+        "ving": "depreciating"
+      },
+      "examples": [
+        {
+          "en": "Company vehicles depreciate rapidly over the first three years of commercial use.",
+          "vi": "Xe công ty bị khấu hao nhanh chóng trong ba năm đầu sử dụng vào mục đích thương mại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "depreciate over time",
+        "depreciate in value",
+        "depreciate assets annually"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "depreciation-n",
       "word": "depreciation",
       "phonetic": {
@@ -1342,6 +2973,80 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "deprive-v",
+      "word": "deprive",
+      "phonetic": {
+        "us": "/dɪˈpraɪv/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tước đoạt; làm mất đi",
+          "definition_en": "to deny someone the possession or use of something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "deprive",
+        "vs_es": "deprives",
+        "v2": "deprived",
+        "v3": "deprived",
+        "ving": "depriving"
+      },
+      "examples": [
+        {
+          "en": "Power outages deprived the assembly floor of lighting for two hours.",
+          "vi": "Sự cố mất điện khiến xưởng lắp ráp mất ánh sáng trong hai giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “tước đoạt; làm mất đi” gắn với ví dụ công sở."
+    },
+    {
+      "id": "deputy-n",
+      "word": "deputy",
+      "phonetic": {
+        "us": "/ˈdep.jə.ti/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phó; người đại diện",
+          "definition_en": "a person appointed to act as a substitute for another",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The deputy director will chair Friday's budget review.",
+          "vi": "Phó giám đốc sẽ chủ trì buổi rà soát ngân sách vào thứ Sáu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “phó; người đại diện” gắn với ví dụ công sở."
     },
     {
       "id": "derive-v",
@@ -1396,7 +3101,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "thiết kế; bản thiết kế",
+          "definition_en": "a plan or drawing showing how something will look",
+          "synonyms": [
+            "plan",
+            "layout"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "thiết kế; bản thiết kế",
           "definition_en": "a plan or drawing showing how something will look",
@@ -1520,6 +3236,40 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "desirable-adj",
+      "word": "desirable",
+      "phonetic": {
+        "us": "/dɪˈzaɪr.ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đáng mong muốn; hấp dẫn",
+          "definition_en": "wished for as being attractive, useful, or necessary",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The office is in a desirable district near the central station.",
+          "vi": "Văn phòng nằm tại khu vực đắc địa gần nhà ga trung tâm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “đáng mong muốn; hấp dẫn” gắn với ví dụ công sở."
+    },
+    {
       "id": "destination-n",
       "word": "destination",
       "cefr_level": "A2",
@@ -1603,6 +3353,235 @@
       "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
     },
     {
+      "id": "deter-v",
+      "word": "deter",
+      "phonetic": {
+        "us": "/dɪˈtɜːr/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "ngăn chặn; răn đe",
+          "definition_en": "to discourage someone from doing something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "deter",
+        "vs_es": "deters",
+        "v2": "detered",
+        "v3": "detered",
+        "ving": "detering"
+      },
+      "examples": [
+        {
+          "en": "Security cameras help deter unauthorized entry after hours.",
+          "vi": "Camera an ninh giúp ngăn chặn việc xâm nhập trái phép ngoài giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “ngăn chặn; răn đe” gắn với ví dụ công sở."
+    },
+    {
+      "id": "deteriorate-v",
+      "word": "deteriorate",
+      "phonetic": {
+        "us": "/dɪˈtɪr.i.ə.reɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xuống cấp; trở nên tồi tệ hơn",
+          "definition_en": "to become progressively worse in quality, condition, or performance",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "deteriorate",
+        "vs_es": "deteriorates",
+        "v2": "deteriorated",
+        "v3": "deteriorated",
+        "ving": "deteriorating"
+      },
+      "examples": [
+        {
+          "en": "Warehouse conditions deteriorated after the cooling system malfunctioned over the weekend.",
+          "vi": "Điều kiện kho bãi đã xuống cấp sau khi hệ thống làm mát gặp sự cố trong suốt dịp cuối tuần.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "deteriorate rapidly",
+        "conditions deteriorate",
+        "performance deteriorates"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "determine-v",
+      "word": "determine",
+      "phonetic": {
+        "us": "/dɪˈtɜːr.mɪn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xác định; quyết định",
+          "definition_en": "to ascertain or establish exactly by research or calculation",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "determine",
+        "vs_es": "determines",
+        "v2": "determined",
+        "v3": "determined",
+        "ving": "determining"
+      },
+      "examples": [
+        {
+          "en": "Lab tests will determine the exact cause of the battery defect.",
+          "vi": "Thử nghiệm phòng lab sẽ xác định nguyên nhân chính xác của lỗi pin.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “xác định; quyết định” gắn với ví dụ công sở."
+    },
+    {
+      "id": "detract-v",
+      "word": "detract",
+      "phonetic": {
+        "us": "/dɪˈtrækt/",
+        "uk": "/dɪˈtrækt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "làm giảm giá trị, làm mất tập trung",
+          "definition_en": "làm giảm giá trị, làm mất tập trung"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Dim lighting can detract from product displays.",
+          "vi": "Ánh sáng mờ có thể làm giảm sức hút của quầy trưng bày."
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Luôn đi với FROM: 'detract from'.",
+      "verb_forms": {
+        "v1": "detract",
+        "v2": "detracted",
+        "v3": "detracted",
+        "ving": "detracting",
+        "vs": "detracts"
+      }
+    },
+    {
+      "id": "detrimental-adj",
+      "word": "detrimental",
+      "phonetic": {
+        "us": "/ˌdet.rɪˈmen.təl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "có hại; gây bất lợi",
+          "definition_en": "tending to cause harm",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Delayed maintenance can have a detrimental effect on machine life.",
+          "vi": "Bảo trì chậm trễ có thể gây tác động bất lợi đến tuổi thọ máy móc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “có hại; gây bất lợi” gắn với ví dụ công sở."
+    },
+    {
+      "id": "devaluation-n",
+      "word": "devaluation",
+      "phonetic": {
+        "us": "/ˌdiː.væl.juˈeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự phá giá tiền tệ; việc giảm giá trị đồng tiền so với ngoại tệ",
+          "definition_en": "a reduction in the value of a currency compared with other currencies",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The currency devaluation increased the cost of imported materials.",
+          "vi": "Việc phá giá tiền tệ làm tăng chi phí nguyên vật liệu nhập khẩu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "currency devaluation",
+        "devaluation of the currency",
+        "prevent devaluation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
       "id": "develop-v",
       "word": "develop",
       "cefr_level": "A2",
@@ -1648,6 +3627,126 @@
         "develop a strategy",
         "develop software"
       ]
+    },
+    {
+      "id": "deviate-v",
+      "word": "deviate",
+      "phonetic": {
+        "us": "/ˈdiː.vi.eɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chệch hướng; sai lệch",
+          "definition_en": "to depart from an established course or standard",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "deviate",
+        "vs_es": "deviates",
+        "v2": "deviated",
+        "v3": "deviated",
+        "ving": "deviating"
+      },
+      "examples": [
+        {
+          "en": "Drivers must not deviate from the approved delivery route.",
+          "vi": "Tài xế không được đi chệch khỏi tuyến giao hàng đã phê duyệt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “chệch hướng; sai lệch” gắn với ví dụ công sở."
+    },
+    {
+      "id": "devise-v",
+      "word": "devise",
+      "phonetic": {
+        "us": "/dɪˈvaɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "vạch ra; sáng chế",
+          "definition_en": "to plan or invent a complex procedure or system",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "devise",
+        "vs_es": "devises",
+        "v2": "devised",
+        "v3": "devised",
+        "ving": "devising"
+      },
+      "examples": [
+        {
+          "en": "The team devised a faster barcode workflow for peak season.",
+          "vi": "Nhóm đã vạch ra quy trình mã vạch nhanh hơn cho mùa cao điểm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “vạch ra; sáng chế” gắn với ví dụ công sở."
+    },
+    {
+      "id": "devote-v",
+      "word": "devote",
+      "phonetic": {
+        "us": "/dɪˈvoʊt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cống hiến; dành thời gian",
+          "definition_en": "to give all or a large part of one's time or resources to",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CAREER",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "devote",
+        "vs_es": "devotes",
+        "v2": "devoted",
+        "v3": "devoted",
+        "ving": "devoting"
+      },
+      "examples": [
+        {
+          "en": "We devote two hours every Friday to staff skills training.",
+          "vi": "Chúng tôi dành hai giờ mỗi thứ Sáu để đào tạo kỹ năng cho nhân viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cống hiến; dành thời gian” gắn với ví dụ công sở."
     },
     {
       "id": "diagnosis-n",
@@ -1726,6 +3825,82 @@
         "make a difference",
         "key difference"
       ]
+    },
+    {
+      "id": "diligent-adj",
+      "word": "diligent",
+      "phonetic": {
+        "us": "/ˈdɪl.ə.dʒənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "siêng năng; cần mẫn và chu đáo",
+          "definition_en": "showing consistent care, effort, and thorough attention to detail in one's work",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Thanks to diligent market research by the regional sales team, the new product campaign succeeded.",
+          "vi": "Nhờ vào việc nghiên cứu thị trường cần mẫn và chu đáo của đội ngũ bán hàng khu vực, chiến dịch sản phẩm mới đã thành công.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "diligent efforts",
+        "diligent research",
+        "a diligent worker"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "diligently-adv",
+      "word": "diligently",
+      "phonetic": {
+        "us": "/ˈdɪl.ə.dʒənt.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "một cách cần mẫn; chăm chỉ và chu toàn",
+          "definition_en": "in a way that shows thorough care, persistence, and continuous hard work",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CAREER",
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The legal department worked diligently to resolve outstanding patent disputes before the fiscal deadline.",
+          "vi": "Phòng pháp chế đã làm việc cần mẫn để giải quyết các tranh chấp bằng sáng chế còn tồn đọng trước thời hạn cuối năm tài chính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "work diligently",
+        "diligently investigate",
+        "diligently follow guidelines"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "diminish-v",
@@ -1811,6 +3986,80 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "direct-debit-n",
+      "word": "direct debit",
+      "phonetic": {
+        "us": "/ˌdɪ.rekt ˈdeb.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ủy nhiệm thu; hình thức cho phép đơn vị nhận tiền tự động trích tiền từ tài khoản",
+          "definition_en": "an arrangement that allows an organization to take money directly from a customer's bank account",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Customers can authorize a direct debit for their monthly utility payments.",
+          "vi": "Khách hàng có thể ủy quyền trích nợ tự động để thanh toán hóa đơn tiện ích hằng tháng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "set up a direct debit",
+        "cancel a direct debit",
+        "direct debit mandate"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "direct-deposit-n",
+      "word": "direct deposit",
+      "phonetic": {
+        "us": "/ˌdɪ.rekt dɪˈpɑː.zɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chuyển khoản lương hoặc tiền trực tiếp vào tài khoản",
+          "definition_en": "the electronic transfer of wages or reimbursements directly into a recipient's bank account",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "New employees may enroll in direct deposit through the secure payroll portal.",
+          "vi": "Nhân viên mới có thể đăng ký nhận lương chuyển khoản trực tiếp qua cổng bảng lương bảo mật.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "direct deposit authorization",
+        "enroll in direct deposit",
+        "receive payment by direct deposit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "disburse-v",
@@ -2197,6 +4446,49 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "discrimination-n",
+      "word": "discrimination",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/dɪ.ˌskrɪ.mə.ˈneɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "sự phân biệt đối xử",
+          "definition_en": "unfair treatment of individuals or groups based on personal traits rather than merit",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [
+        {
+          "word": "discriminate",
+          "pos": "v",
+          "meaning_vi": "phân biệt; đối xử phân biệt"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Company policy bans workplace discrimination in hiring, pay, and promotions.",
+          "vi": "Chính sách công ty nghiêm cấm phân biệt đối xử tại nơi làm việc trong tuyển dụng, trả lương và thăng tiến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "workplace discrimination",
+        "age discrimination",
+        "prevent discrimination"
+      ]
+    },
+    {
       "id": "disembark-v",
       "word": "disembark",
       "phonetic": {
@@ -2272,6 +4564,70 @@
       "collocations": []
     },
     {
+      "id": "dismissal-n",
+      "word": "dismissal",
+      "phonetic": {
+        "us": "/dɪˈsmɪs.əl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quyết định sa thải nhân viên hoặc bác bỏ một đề nghị",
+          "definition_en": "the act of officially removing an employee from a job or rejecting a formal claim",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Repeated violations of data privacy rules can lead to immediate dismissal.",
+          "vi": "Việc tái phạm quy định bảo mật dữ liệu có thể dẫn đến quyết định sa thải ngay lập tức.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "unfair dismissal",
+        "immediate dismissal",
+        "dismissal notice"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "disparity-n",
+      "word": "disparity",
+      "phonetic": {
+        "us": "/dɪˈspær.ə.ti/",
+        "uk": "/dɪˈspær.ə.ti/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự chênh lệch",
+          "definition_en": "sự chênh lệch"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Auditors noted a disparity in regional pricing.",
+          "vi": "Kiểm toán ghi nhận sự chênh lệch giá giữa các vùng."
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'disparity in / between'."
+    },
+    {
       "id": "dispatch-n",
       "word": "dispatch",
       "phonetic": {
@@ -2342,6 +4698,44 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "disposable-adj",
+      "word": "disposable",
+      "phonetic": {
+        "us": "/dɪˈspoʊ.zə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dùng một lần; có thể tự do chi tiêu (thu nhập)",
+          "definition_en": "intended to be thrown away after use, or available for spending after taxes and essential expenses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "SHOPPING",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Rising disposable incomes in major cities stimulated consumer spending on electronics.",
+          "vi": "Thu nhập khả dụng tăng tại các thành phố lớn đã thúc đẩy chi tiêu của người tiêu dùng cho đồ điện tử.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "disposable income",
+        "disposable cutlery",
+        "disposable packaging"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "dispute-nv",
       "word": "dispute",
       "phonetic": {
@@ -2349,7 +4743,15 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "n",
+          "meaning_vi": "tranh chấp; tranh cãi; phản đối tính đúng đắn",
+          "definition_en": "a serious disagreement; to question or challenge something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "tranh chấp; tranh cãi; phản đối tính đúng đắn",
           "definition_en": "a serious disagreement; to question or challenge something",
           "synonyms": [],
@@ -2495,6 +4897,77 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "disseminate-v",
+      "word": "disseminate",
+      "phonetic": {
+        "us": "/dɪˈsem.ə.neɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phổ biến; truyền đạt rộng rãi",
+          "definition_en": "to spread information, guidelines, or news widely to many people",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "MARKETING",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "disseminate",
+        "vs_es": "disseminates",
+        "v2": "disseminated",
+        "v3": "disseminated",
+        "ving": "disseminating"
+      },
+      "examples": [
+        {
+          "en": "Human resources will disseminate the revised handbook to regional branches via email.",
+          "vi": "Phòng nhân sự sẽ phổ biến cuốn sổ tay sửa đổi đến các chi nhánh khu vực qua thư điện tử.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "disseminate information",
+        "disseminate guidelines",
+        "disseminate findings"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "dissent-n",
+      "word": "dissent",
+      "phonetic": {
+        "us": "/dɪˈsent/",
+        "uk": "/dɪˈsent/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự bất đồng ý kiến",
+          "definition_en": "sự bất đồng ý kiến"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The policy passed with minimal dissent.",
+          "vi": "Chính sách được thông qua với rất ít ý kiến phản đối."
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Trái nghĩa với 'consensus'."
     },
     {
       "id": "distort-v",
@@ -2771,6 +5244,84 @@
       "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
     },
     {
+      "id": "diversify-v",
+      "word": "diversify",
+      "phonetic": {
+        "us": "/daɪˈvɝː.sə.faɪ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đa dạng hóa",
+          "definition_en": "to start producing new products, offering new services, or investing in different areas",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "diversify",
+        "vs_es": "diversifies",
+        "v2": "diversified",
+        "v3": "diversified",
+        "ving": "diversifying"
+      },
+      "examples": [
+        {
+          "en": "The enterprise plans to diversify its product line to reduce reliance on domestic sales.",
+          "vi": "Doanh nghiệp có kế hoạch đa dạng hóa dòng sản phẩm để giảm bớt sự phụ thuộc vào doanh số trong nước.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "diversify investments",
+        "diversify the product line",
+        "diversify revenue streams"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "divert-v",
+      "word": "divert",
+      "phonetic": {
+        "us": "/daɪˈvɜːrt/",
+        "uk": "/daɪˈvɜːrt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "chuyển hướng (chuyến bay/xe/cuộc gọi)",
+          "definition_en": "chuyển hướng (chuyến bay/xe/cuộc gọi)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Incoming calls were diverted to the main desk.",
+          "vi": "Cuộc gọi đến được chuyển hướng sang bàn chính."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "TRANSPORT"
+      ],
+      "cefr_level": "B2",
+      "tip": "Mẹo: 'divert traffic / flights / calls'.",
+      "verb_forms": {
+        "v1": "divert",
+        "v2": "diverted",
+        "v3": "diverted",
+        "ving": "diverting",
+        "vs": "diverts"
+      }
+    },
+    {
       "id": "dividend-n",
       "word": "dividend",
       "phonetic": {
@@ -2806,6 +5357,40 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "divulge-v",
+      "word": "divulge",
+      "phonetic": {
+        "us": "/daɪˈvʌldʒ/",
+        "uk": "/daɪˈvʌldʒ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "tiết lộ (bí mật)",
+          "definition_en": "tiết lộ (bí mật)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Staff must not divulge client bank details.",
+          "vi": "Nhân viên không được tiết lộ thông tin ngân hàng của khách."
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BANKING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'divulge confidential information'.",
+      "verb_forms": {
+        "v1": "divulge",
+        "v2": "divulged",
+        "v3": "divulged",
+        "ving": "divulging",
+        "vs": "divulges"
+      }
     },
     {
       "id": "document-v",
@@ -2939,6 +5524,77 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "dormant-adj",
+      "word": "dormant",
+      "phonetic": {
+        "us": "/ˈdɔːr.mənt/",
+        "uk": "/ˈdɔːr.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "tạm ngừng hoạt động, ngủ yên",
+          "definition_en": "tạm ngừng hoạt động, ngủ yên"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Dormant accounts are archived after two years.",
+          "vi": "Tài khoản không hoạt động bị lưu trữ sau hai năm."
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'dormant account' = tài khoản không giao dịch."
+    },
+    {
+      "id": "downsize-v",
+      "word": "downsize",
+      "phonetic": {
+        "us": "/ˈdaʊn.saɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thu hẹp quy mô nhân sự hoặc cơ sở hoạt động để cắt giảm chi phí",
+          "definition_en": "to reduce the number of employees or scale of operations to make a business leaner",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HR",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "downsize",
+        "vs_es": "downsizes",
+        "v2": "downsized",
+        "v3": "downsized",
+        "ving": "downsizing"
+      },
+      "examples": [
+        {
+          "en": "Rather than lay off engineers, the firm decided to downsize its rented office space.",
+          "vi": "Thay vì cắt giảm kỹ sư, công ty quyết định thu hẹp diện tích văn phòng đi thuê.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "downsize operations",
+        "downsize the workforce",
+        "downsize office space"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "downtime-n",
       "word": "downtime",
       "phonetic": {
@@ -3032,6 +5688,43 @@
       ]
     },
     {
+      "id": "drainage-n",
+      "word": "drainage",
+      "phonetic": {
+        "us": "/ˈdreɪ.nɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hệ thống thoát nước; việc tiêu thoát nước",
+          "definition_en": "the system or process used to collect and carry excess water away from an area",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The new drainage system directs rainwater away from the loading area.",
+          "vi": "Hệ thống thoát nước mới dẫn nước mưa ra khỏi khu vực bốc dỡ hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "drainage system",
+        "drainage maintenance",
+        "stormwater drainage"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "drought-n",
       "word": "drought",
       "cefr_level": "B2",
@@ -3062,6 +5755,107 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "drywall-n",
+      "word": "drywall",
+      "phonetic": {
+        "us": "/ˈdraɪ.wɑːl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tấm thạch cao; vách thạch cao",
+          "definition_en": "a building material made from gypsum board and used to form interior walls and ceilings",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The workers repaired the drywall after the electrical installation was completed.",
+          "vi": "Công nhân sửa vách thạch cao sau khi hoàn tất việc lắp đặt hệ thống điện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "repair drywall",
+        "drywall installation",
+        "drywall partition"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "dubious-adj",
+      "word": "dubious",
+      "phonetic": {
+        "us": "/ˈduː.bi.əs/",
+        "uk": "/ˈduː.bi.əs/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "đáng nghi ngờ, không chắc chắn",
+          "definition_en": "đáng nghi ngờ, không chắc chắn"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Analysts were dubious about the tight timeline.",
+          "vi": "Chuyên viên nghi ngờ về tiến độ quá gấp."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MEETING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'be dubious about' = nghi ngờ về."
+    },
+    {
+      "id": "ductwork-n",
+      "word": "ductwork",
+      "phonetic": {
+        "us": "/ˈdʌkt.wɜːrk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hệ thống ống dẫn khí",
+          "definition_en": "the network of ducts that distributes heated, cooled, or ventilated air through a building",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The engineers replaced damaged ductwork above the conference rooms.",
+          "vi": "Các kỹ sư đã thay thế hệ thống ống dẫn khí bị hư hỏng phía trên các phòng hội nghị.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "inspect the ductwork",
+        "damaged ductwork",
+        "ductwork installation"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "due-adj",
@@ -3105,10 +5899,48 @@
       ]
     },
     {
+      "id": "due-date-n",
+      "word": "due date",
+      "phonetic": {
+        "us": "/ˈduː ˌdeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ngày đến hạn; thời hạn cuối phải thanh toán hoặc hoàn thành một việc",
+          "definition_en": "the date by which something has to be done or paid",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please pay the invoice by the due date to avoid a late fee.",
+          "vi": "Vui lòng thanh toán hóa đơn trước ngày đến hạn để tránh bị tính phí trả chậm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "payment due date",
+        "miss the due date",
+        "extend the due date"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; the payment-deadline sense is selected, not the childbirth sense"
+    },
+    {
       "id": "duplicate-adj",
       "word": "duplicate",
       "phonetic": {
-        "us": ""
+        "us": "/ˈduː.plə.kət/"
       },
       "senses": [
         {
@@ -3248,1333 +6080,1213 @@
       ]
     },
     {
-      "id": "dedicate-v",
-      "word": "dedicate",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
+      "id": "dwindle-v",
+      "word": "dwindle",
       "phonetic": {
-        "us": "/ˈde.də.ˌkeɪt/"
+        "us": "/ˈdwɪn.dəl/",
+        "uk": "/ˈdwɪn.dəl/"
       },
       "senses": [
         {
-          "pos": "v",
-          "cefr_level": "B1",
-          "meaning_vi": "dành riêng; cống hiến",
-          "definition_en": "to give time, effort, or resources to a particular purpose",
-          "synonyms": [],
-          "antonyms": []
+          "pos": "verb",
+          "meaning_vi": "giảm dần, thu hẹp dần",
+          "definition_en": "giảm dần, thu hẹp dần"
         }
       ],
-      "topics": [
-        "HR",
-        "OFFICE"
-      ],
-      "word_family": [],
       "examples": [
         {
-          "en": "The company dedicated a training room to new employees.",
-          "vi": "Công ty dành riêng một phòng đào tạo cho nhân viên mới.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "dedicate time to",
-        "dedicated team",
-        "dedicated workspace"
-      ],
-      "verb_forms": {
-        "v1": "dedicate",
-        "vs_es": "dedicates",
-        "v2": "dedicated",
-        "v3": "dedicated",
-        "ving": "dedicateing"
-      }
-    },
-    {
-      "id": "demonstration-n",
-      "word": "demonstration",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ˌde.mən.ˈstreɪ.ʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B1",
-          "meaning_vi": "sự trình diễn; minh chứng",
-          "definition_en": "a practical explanation or live display showing how a product, process, or idea works",
-          "synonyms": [],
-          "antonyms": []
+          "en": "Paper catalog orders have dwindled over time.",
+          "vi": "Đơn đặt hàng qua catalog giấy đã giảm dần theo thời gian."
         }
       ],
       "topics": [
         "BUSINESS",
         "MARKETING"
       ],
-      "word_family": [
-        {
-          "word": "demonstrate",
-          "pos": "v",
-          "meaning_vi": "chứng minh; trình bày; thể hiện"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Technicians ran a live product demonstration for thirty visiting distributors.",
-          "vi": "Kỹ thuật viên đã thực hiện phần trình diễn sản phẩm trực tiếp cho ba mươi nhà phân phối tham quan.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "product demonstration",
-        "live demonstration",
-        "clear demonstration"
-      ]
+      "cefr_level": "C1",
+      "tip": "Mẹo: Nội động từ chỉ sự sụt giảm từ từ.",
+      "verb_forms": {
+        "v1": "dwindle",
+        "v2": "dwindled",
+        "v3": "dwindled",
+        "ving": "dwindling",
+        "vs": "dwindles"
+      }
     },
     {
-      "id": "discrimination-n",
-      "word": "discrimination",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
+      "id": "daunting-a",
+      "word": "daunting",
       "phonetic": {
-        "us": "/dɪ.ˌskrɪ.mə.ˈneɪ.ʃən/"
+        "us": "/ˈdɔːntɪŋ/",
+        "uk": "/ˈdɔːntɪŋ/"
       },
       "senses": [
         {
-          "pos": "n",
-          "cefr_level": "B2",
-          "meaning_vi": "sự phân biệt đối xử",
-          "definition_en": "unfair treatment of individuals or groups based on personal traits rather than merit",
-          "synonyms": [],
-          "antonyms": []
+          "pos": "adjective",
+          "meaning_vi": "nản lòng, đầy thử thách",
+          "definition_en": "Seeming difficult to deal with; intimidating."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A full ERP migration seems daunting.",
+          "vi": "Chuyển đổi ERP toàn diện nghe có vẻ đầy thử thách."
         }
       ],
       "topics": [
-        "HR",
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Daunting task/challenge.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "debacle-n",
+      "word": "debacle",
+      "phonetic": {
+        "us": "/deɪˈbɑːkəl/",
+        "uk": "/deɪˈbɑːkəl/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "thất bại thảm hại",
+          "definition_en": "A sudden and ignominious failure."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The faulty launch was a PR debacle.",
+          "vi": "Đợt ra mắt lỗi là một thất bại truyền thông."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: PR/Financial debacle.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "decelerate-v",
+      "word": "decelerate",
+      "phonetic": {
+        "us": "/diːˈseləreɪt/",
+        "uk": "/diːˈseləreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "giảm tốc độ",
+          "definition_en": "Reduce the speed of a vehicle or process."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Trucks decelerate near the loading bay.",
+          "vi": "Xe tải giảm tốc gần khu vực bốc hàng."
+        }
+      ],
+      "topics": [
+        "TRANSPORT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Đối nghĩa accelerate.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "deceptive-a",
+      "word": "deceptive",
+      "phonetic": {
+        "us": "/dɪˈseptɪv/",
+        "uk": "/dɪˈseptɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "dễ gây hiểu lầm, đánh lừa",
+          "definition_en": "Giving an appearance or impression different from the true one."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The small print had deceptive pricing.",
+          "vi": "Chữ nhỏ có mức giá dễ gây hiểu lầm."
+        }
+      ],
+      "topics": [
         "LEGAL"
       ],
-      "word_family": [
-        {
-          "word": "discriminate",
-          "pos": "v",
-          "meaning_vi": "phân biệt; đối xử phân biệt"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Company policy bans workplace discrimination in hiring, pay, and promotions.",
-          "vi": "Chính sách công ty nghiêm cấm phân biệt đối xử tại nơi làm việc trong tuyển dụng, trả lương và thăng tiến.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "workplace discrimination",
-        "age discrimination",
-        "prevent discrimination"
-      ]
+      "cefr_level": "C1",
+      "tips": "Mẹo: Deceptive advertising.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
     },
     {
-      "id": "drainage-n",
-      "word": "drainage",
+      "id": "decipher-v",
+      "word": "decipher",
       "phonetic": {
-        "us": "/ˈdreɪ.nɪdʒ/"
+        "us": "/dɪˈsaɪfər/",
+        "uk": "/dɪˈsaɪfər/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "hệ thống thoát nước; việc tiêu thoát nước",
-          "definition_en": "the system or process used to collect and carry excess water away from an area",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "giải mã, đọc hiểu (chữ/mã)",
+          "definition_en": "Convert text into normal language; succeed in understanding."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Clerks could barely decipher the fax.",
+          "vi": "Nhân viên khó khăn lắm mới đọc được bản fax."
         }
       ],
       "topics": [
-        "CONSTRUCTION",
-        "ENVIRONMENT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The new drainage system directs rainwater away from the loading area.",
-          "vi": "Hệ thống thoát nước mới dẫn nước mưa ra khỏi khu vực bốc dỡ hàng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "drainage system",
-        "drainage maintenance",
-        "stormwater drainage"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "ductwork-n",
-      "word": "ductwork",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hệ thống ống dẫn khí",
-          "definition_en": "the network of ducts that distributes heated, cooled, or ventilated air through a building",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The engineers replaced damaged ductwork above the conference rooms.",
-          "vi": "Các kỹ sư đã thay thế hệ thống ống dẫn khí bị hư hỏng phía trên các phòng hội nghị.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "inspect the ductwork",
-        "damaged ductwork",
-        "ductwork installation"
+        "OFFICE"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Decipher + code/handwriting.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
     },
     {
-      "id": "drywall-n",
-      "word": "drywall",
+      "id": "deem-v",
+      "word": "deem",
       "phonetic": {
-        "us": "/ˈdraɪ.wɑːl/"
+        "us": "/diːm/",
+        "uk": "/diːm/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "tấm thạch cao; vách thạch cao",
-          "definition_en": "a building material made from gypsum board and used to form interior walls and ceilings",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "cho là, coi là",
+          "definition_en": "Regard or consider in a specified way."
         }
       ],
-      "topics": [
-        "CONSTRUCTION",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "The workers repaired the drywall after the electrical installation was completed.",
-          "vi": "Công nhân sửa vách thạch cao sau khi hoàn tất việc lắp đặt hệ thống điện.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "repair drywall",
-        "drywall installation",
-        "drywall partition"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "deficiency-n",
-      "word": "deficiency",
-      "phonetic": {
-        "us": "/dɪˈfɪʃ.ən.si/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sự thiếu hụt; thiếu sót; khiếm khuyết",
-          "definition_en": "a shortcoming or failure to meet a required standard, amount, or condition",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "en": "Expenses deemed essential are covered.",
+          "vi": "Các chi phí được coi là thiết yếu sẽ được chi trả."
         }
       ],
       "topics": [
-        "QUALITY",
-        "CONSTRUCTION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The inspection report identified a safety deficiency near the rear exit.",
-          "vi": "Báo cáo kiểm tra xác định một thiếu sót về an toàn gần lối thoát phía sau.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "identify a deficiency",
-        "safety deficiency",
-        "correct a deficiency"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "direct-deposit-n",
-      "word": "direct deposit",
-      "phonetic": {
-        "us": "/ˌdɪ.rekt dɪˈpɑː.zɪt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chuyển khoản lương hoặc tiền trực tiếp vào tài khoản",
-          "definition_en": "the electronic transfer of wages or reimbursements directly into a recipient's bank account",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BANKING",
-        "HR"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "New employees may enroll in direct deposit through the secure payroll portal.",
-          "vi": "Nhân viên mới có thể đăng ký nhận lương chuyển khoản trực tiếp qua cổng bảng lương bảo mật.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "direct deposit authorization",
-        "enroll in direct deposit",
-        "receive payment by direct deposit"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "demurrage-n",
-      "word": "demurrage",
-      "phonetic": {
-        "us": "/dɪˈmɝː.ɪdʒ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "phí lưu tàu, phí lưu container quá hạn",
-          "definition_en": "a charge payable to a shipping company for detaining a freight ship or container beyond the agreed loading or unloading period",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
         "FINANCE"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Port congestion caused significant delivery delays and resulted in unexpected demurrage fees.",
-          "vi": "Tình trạng tắc nghẽn cảng đã gây ra sự chậm trễ giao hàng đáng kể và phát sinh phí lưu tàu ngoài dự kiến.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "demurrage fees",
-        "demurrage charges",
-        "incur demurrage"
-      ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Deem + O + Adj.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
     },
     {
-      "id": "decontamination-n",
-      "word": "decontamination",
+      "id": "deft-a",
+      "word": "deft",
       "phonetic": {
-        "us": "/ˌdiː.kən.tæm.əˈneɪ.ʃən/"
+        "us": "/deft/",
+        "uk": "/deft/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "quy trình khử nhiễm, làm sạch chất độc hại",
-          "definition_en": "the systematic process of neutralizing and removing chemical, biological, or radioactive contaminants from premises and equipment",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "adjective",
+          "meaning_vi": "khéo léo, nhanh nhẹn",
+          "definition_en": "Neatly skillful and quick in movement."
         }
       ],
-      "topics": [
-        "HEALTH",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "The laboratory underwent thorough decontamination before researchers were permitted to re-enter the facility.",
-          "vi": "Phòng thí nghiệm đã trải qua quy trình khử nhiễm kỹ lưỡng trước khi các nhà nghiên cứu được phép quay trở lại cơ sở.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "decontamination procedure",
-        "decontamination station",
-        "thorough decontamination"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "delivery-note-n",
-      "word": "delivery note",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "phiếu giao hàng",
-          "definition_en": "a document sent with a shipment listing the items and quantities delivered, often signed by the recipient to confirm receipt",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "en": "Deft handling prevented glass breakage.",
+          "vi": "Thao tác khéo léo đã ngăn vỡ kính."
         }
       ],
       "topics": [
         "SHIPPING"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Please sign the delivery note after checking the number of cartons.",
-          "vi": "Vui lòng ký phiếu giao hàng sau khi kiểm tra số lượng thùng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "sign a delivery note",
-        "delivery note number",
-        "attach a delivery note"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "defer-v",
-      "word": "defer",
-      "phonetic": {
-        "us": "/dɪˈfɝː/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "trì hoãn; hoãn lại",
-          "definition_en": "to delay a decision, payment, or action until a later time",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "MEETING",
-        "BANKING"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "defer",
-        "vs_es": "defers",
-        "v2": "deferred",
-        "v3": "deferred",
-        "ving": "deferring"
-      },
-      "examples": [
-        {
-          "en": "Board members voted to defer the expansion proposal until next month's budget review.",
-          "vi": "Các thành viên hội đồng quản trị đã bỏ phiếu hoãn đề xuất mở rộng đến buổi rà soát ngân sách tháng tới.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "defer payment",
-        "defer a decision",
-        "defer the launch"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "disseminate-v",
-      "word": "disseminate",
-      "phonetic": {
-        "us": "/dɪˈsem.ə.neɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "phổ biến; truyền đạt rộng rãi",
-          "definition_en": "to spread information, guidelines, or news widely to many people",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "COMMUNICATION",
-        "MARKETING",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "disseminate",
-        "vs_es": "disseminates",
-        "v2": "disseminated",
-        "v3": "disseminated",
-        "ving": "disseminating"
-      },
-      "examples": [
-        {
-          "en": "Human resources will disseminate the revised handbook to regional branches via email.",
-          "vi": "Phòng nhân sự sẽ phổ biến cuốn sổ tay sửa đổi đến các chi nhánh khu vực qua thư điện tử.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "disseminate information",
-        "disseminate guidelines",
-        "disseminate findings"
-      ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Deft + handling/touch.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
     },
     {
-      "id": "depreciate-v",
-      "word": "depreciate",
+      "id": "degenerate-v",
+      "word": "degenerate",
       "phonetic": {
-        "us": "/dɪˈpriː.ʃi.eɪt/"
+        "us": "/dɪˈdʒenəreɪt/",
+        "uk": "/dɪˈdʒenəreɪt/"
       },
       "senses": [
         {
-          "pos": "v",
-          "meaning_vi": "khấu hao; sụt giảm giá trị",
-          "definition_en": "to lose value over time, especially commercial equipment or vehicles",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "xuống cấp, suy thoái",
+          "definition_en": "Decline or deteriorate physically or mentally."
         }
       ],
-      "topics": [
-        "FINANCE",
-        "BANKING",
-        "REAL_ESTATE"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "depreciate",
-        "vs_es": "depreciates",
-        "v2": "depreciated",
-        "v3": "depreciated",
-        "ving": "depreciating"
-      },
       "examples": [
         {
-          "en": "Company vehicles depreciate rapidly over the first three years of commercial use.",
-          "vi": "Xe công ty bị khấu hao nhanh chóng trong ba năm đầu sử dụng vào mục đích thương mại.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "depreciate over time",
-        "depreciate in value",
-        "depreciate assets annually"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "deteriorate-v",
-      "word": "deteriorate",
-      "phonetic": {
-        "us": "/dɪˈtɪr.i.ə.reɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "xuống cấp; trở nên tồi tệ hơn",
-          "definition_en": "to become progressively worse in quality, condition, or performance",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "en": "Poor storage makes rubber degenerate.",
+          "vi": "Bảo quản kém làm cao su xuống cấp."
         }
       ],
       "topics": [
-        "FACILITY",
-        "CONSTRUCTION",
         "QUALITY"
       ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "deteriorate",
-        "vs_es": "deteriorates",
-        "v2": "deteriorated",
-        "v3": "deteriorated",
-        "ving": "deteriorating"
-      },
-      "examples": [
-        {
-          "en": "Warehouse conditions deteriorated after the cooling system malfunctioned over the weekend.",
-          "vi": "Điều kiện kho bãi đã xuống cấp sau khi hệ thống làm mát gặp sự cố trong suốt dịp cuối tuần.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "deteriorate rapidly",
-        "conditions deteriorate",
-        "performance deteriorates"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "C1",
+      "tips": "Mẹo: Degenerate into.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
     },
     {
-      "id": "diversify-v",
-      "word": "diversify",
+      "id": "deplore-v",
+      "word": "deplore",
       "phonetic": {
-        "us": "/daɪˈvɝː.sə.faɪ/"
+        "us": "/dɪˈplɔːr/",
+        "uk": "/dɪˈplɔːr/"
       },
       "senses": [
         {
-          "pos": "v",
-          "meaning_vi": "đa dạng hóa",
-          "definition_en": "to start producing new products, offering new services, or investing in different areas",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "phản đối kịch liệt, lấy làm tiếc",
+          "definition_en": "Feel or express strong disapproval of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The union deplored unsafe shift lengths.",
+          "vi": "Công đoàn phản đối độ dài ca làm thiếu an toàn."
         }
       ],
       "topics": [
-        "BUSINESS",
-        "FINANCE",
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Deplore + action/delay.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "derail-v",
+      "word": "derail",
+      "phonetic": {
+        "us": "/dɪˈreɪl/",
+        "uk": "/dɪˈreɪl/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "làm chệch hướng, phá hỏng kế hoạch",
+          "definition_en": "Obstruct a process by diverting it from its intended course."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Budget cuts derailed the office move.",
+          "vi": "Cắt giảm ngân sách làm chệch hướng kế hoạch chuyển văn phòng."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Derail + talks/project.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "deregulate-v",
+      "word": "deregulate",
+      "phonetic": {
+        "us": "/ˌdiːˈreɡjuleɪt/",
+        "uk": "/ˌdiːˈreɡjuleɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "bãi bỏ quy định kiểm soát",
+          "definition_en": "Remove regulations or restrictions from."
+        }
+      ],
+      "examples": [
+        {
+          "en": "New laws deregulate regional airfares.",
+          "vi": "Luật mới nới lỏng quy định giá vé bay khu vực."
+        }
+      ],
+      "topics": [
+        "AIRPORT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Deregulate + market/industry.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "deride-v",
+      "word": "deride",
+      "phonetic": {
+        "us": "/dɪˈraɪd/",
+        "uk": "/dɪˈraɪd/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "chế giễu, coi thường",
+          "definition_en": "Express contempt for; ridicule."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Critics derided the clumsy app layout.",
+          "vi": "Giới phê bình chê bai bố cục ứng dụng vụng về."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Deride = mock.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "desolate-a",
+      "word": "desolate",
+      "phonetic": {
+        "us": "/ˈdesələt/",
+        "uk": "/ˈdesələt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "hoang vắng, đìu hiu",
+          "definition_en": "Deserted of people and in a state of bleak emptiness."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The industrial park looks desolate at night.",
+          "vi": "Khu công nghiệp trông vắng vẻ vào ban đêm."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Desolate area.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "despondent-a",
+      "word": "despondent",
+      "phonetic": {
+        "us": "/dɪˈspɒndənt/",
+        "uk": "/dɪˈspɒndənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "nản lòng, chán nản",
+          "definition_en": "In low spirits from loss of hope or courage."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Staff felt despondent after bonus cuts.",
+          "vi": "Nhân viên nản lòng sau khi bị cắt thưởng."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Despondent = discouraged.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "destitute-a",
+      "word": "destitute",
+      "phonetic": {
+        "us": "/ˈdestɪtjuːt/",
+        "uk": "/ˈdestɪtjuːt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "thiếu thốn cùng cực",
+          "definition_en": "Without the basic necessities of life."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Charity funds aid destitute families.",
+          "vi": "Quỹ từ thiện hỗ trợ các gia đình khó khăn."
+        }
+      ],
+      "topics": [
+        "EVENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Destitute of.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "devoid-a",
+      "word": "devoid",
+      "phonetic": {
+        "us": "/dɪˈvɔɪd/",
+        "uk": "/dɪˈvɔɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "hoàn toàn thiếu vắng",
+          "definition_en": "Entirely lacking or free from."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The draft was devoid of concrete figures.",
+          "vi": "Bản nháp hoàn toàn thiếu số liệu cụ thể."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Devoid + OF.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "devolve-v",
+      "word": "devolve",
+      "phonetic": {
+        "us": "/dɪˈvɒlv/",
+        "uk": "/dɪˈvɒlv/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "chuyển giao (quyền hạn/nhiệm vụ)",
+          "definition_en": "Transfer or delegate power to a lower level."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Approval duties devolve to team leads.",
+          "vi": "Nhiệm vụ phê duyệt được chuyển xuống trưởng nhóm."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Devolve + TO/ON.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "dexterous-a",
+      "word": "dexterous",
+      "phonetic": {
+        "us": "/ˈdekstərəs/",
+        "uk": "/ˈdekstərəs/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "khéo tay, thành thạo",
+          "definition_en": "Showing or having skill, especially with the hands."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Dexterous workers assemble microchips.",
+          "vi": "Công nhân khéo tay lắp ráp vi mạch."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Dexterous = skillful.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "diatribe-n",
+      "word": "diatribe",
+      "phonetic": {
+        "us": "/ˈdaɪətraɪb/",
+        "uk": "/ˈdaɪətraɪb/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "bài chỉ trích gay gắt",
+          "definition_en": "A forceful and bitter verbal attack."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The review turned into an unfair diatribe.",
+          "vi": "Bài đánh giá biến thành lời công kích thiếu công bằng."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Bitter diatribe.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "didactic-a",
+      "word": "didactic",
+      "phonetic": {
+        "us": "/daɪˈdæktɪk/",
+        "uk": "/daɪˈdæktɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "mang tính giáo huấn, hướng dẫn",
+          "definition_en": "Intended to teach or instruct."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Training videos should be practical, not didactic.",
+          "vi": "Video đào tạo nên thực tế chứ không giáo điều."
+        }
+      ],
+      "topics": [
+        "EDUCATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Didactic tone.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "diffident-a",
+      "word": "diffident",
+      "phonetic": {
+        "us": "/ˈdɪfɪdənt/",
+        "uk": "/ˈdɪfɪdənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "rụt rè, thiếu tự tin",
+          "definition_en": "Modest or shy because of a lack of self-confidence."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A diffident speaker may struggle on stage.",
+          "vi": "Diễn giả rụt rè có thể gặp khó trên sân khấu."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Diffident manner.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "diffuse-v",
+      "word": "diffuse",
+      "phonetic": {
+        "us": "/dɪˈfjuːz/",
+        "uk": "/dɪˈfjuːz/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "khuếch tán, lan tỏa",
+          "definition_en": "Spread or cause to spread over a wide area."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Frosted glass diffuses bright sunlight.",
+          "vi": "Kính mờ làm dịu ánh nắng gắt."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Diffuse + light/tension.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "dilapidated-a",
+      "word": "dilapidated",
+      "phonetic": {
+        "us": "/dɪˈlæpɪdeɪtɪd/",
+        "uk": "/dɪˈlæpɪdeɪtɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "xiêu vẹo, xuống cấp (tòa nhà)",
+          "definition_en": "In a state of disrepair or ruin."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We demolished the dilapidated shed.",
+          "vi": "Chúng tôi phá bỏ nhà kho xuống cấp."
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Dilapidated building.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "dire-a",
+      "word": "dire",
+      "phonetic": {
+        "us": "/ˈdaɪər/",
+        "uk": "/ˈdaɪər/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "nghiêm trọng, cấp bách",
+          "definition_en": "Extremely serious or urgent."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The plant faced a dire parts shortage.",
+          "vi": "Nhà máy đối mặt tình trạng thiếu linh kiện nghiêm trọng."
+        }
+      ],
+      "topics": [
+        "SHIPPING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Dire need/shortage.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "discern-v",
+      "word": "discern",
+      "phonetic": {
+        "us": "/dɪˈsɜːrn/",
+        "uk": "/dɪˈsɜːrn/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "nhận ra, phân biệt rõ",
+          "definition_en": "Perceive or recognize something."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Analysts discerned a shift to mobile.",
+          "vi": "Chuyên viên nhận ra sự dịch chuyển sang di động."
+        }
+      ],
+      "topics": [
         "MARKETING"
       ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "diversify",
-        "vs_es": "diversifies",
-        "v2": "diversified",
-        "v3": "diversified",
-        "ving": "diversifying"
-      },
-      "examples": [
-        {
-          "en": "The enterprise plans to diversify its product line to reduce reliance on domestic sales.",
-          "vi": "Doanh nghiệp có kế hoạch đa dạng hóa dòng sản phẩm để giảm bớt sự phụ thuộc vào doanh số trong nước.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "diversify investments",
-        "diversify the product line",
-        "diversify revenue streams"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "C1",
+      "tips": "Mẹo: Discern + pattern/difference.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
     },
     {
-      "id": "decisive-adj",
-      "word": "decisive",
+      "id": "disconcerting-a",
+      "word": "disconcerting",
       "phonetic": {
-        "us": "/dɪˈsaɪ.sɪv/"
+        "us": "/ˌdɪskənˈsɜːrtɪŋ/",
+        "uk": "/ˌdɪskənˈsɜːrtɪŋ/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "meaning_vi": "mang tính quyết định; kiên quyết",
-          "definition_en": "having a key influence on the outcome of a situation, or showing an ability to make decisions quickly",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "adjective",
+          "meaning_vi": "gây lo lắng, bối rối",
+          "definition_en": "Causing one to feel unsettled."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A sudden drop in orders is disconcerting.",
+          "vi": "Đơn hàng giảm đột ngột thật đáng lo."
         }
       ],
       "topics": [
-        "BUSINESS",
-        "HR",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Disconcerting trend.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "disgruntled-a",
+      "word": "disgruntled",
+      "phonetic": {
+        "us": "/dɪsˈɡrʌntəld/",
+        "uk": "/dɪsˈɡrʌntəld/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "bất mãn, không hài lòng",
+          "definition_en": "Angry or dissatisfied."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Refunds calmed disgruntled passengers.",
+          "vi": "Hoàn tiền giúp xoa dịu hành khách bất mãn."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Disgruntled customer.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "dismantle-v",
+      "word": "dismantle",
+      "phonetic": {
+        "us": "/dɪsˈmæntəl/",
+        "uk": "/dɪsˈmæntəl/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "tháo dỡ (máy móc/gian hàng)",
+          "definition_en": "Take a machine or structure to pieces."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Crews dismantle expo booths at 6:00 p.m.",
+          "vi": "Đội thợ tháo dỡ gian hàng lúc 6:00 tối."
+        }
+      ],
+      "topics": [
+        "EVENT"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Dismantle + booth/equipment.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "disparate-a",
+      "word": "disparate",
+      "phonetic": {
+        "us": "/ˈdɪspərət/",
+        "uk": "/ˈdɪspərət/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "khác biệt hoàn toàn",
+          "definition_en": "Essentially different in kind; not able to be compared."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Unify disparate regional databases.",
+          "vi": "Hợp nhất các cơ sở dữ liệu khu vực khác biệt."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Disparate systems/sources.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "dispense-v",
+      "word": "dispense",
+      "phonetic": {
+        "us": "/dɪˈspens/",
+        "uk": "/dɪˈspens/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "phân phát; bỏ qua (dispense with)",
+          "definition_en": "Distribute or provide; manage without."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Let's dispense with formal introductions.",
+          "vi": "Hãy bỏ qua phần giới thiệu hình thức."
+        }
+      ],
+      "topics": [
         "MEETING"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The chief executive took decisive action to stabilize cash reserves following the unforeseen supply chain disruption.",
-          "vi": "Tổng giám đốc đã có hành động quyết đoán để ổn định quỹ dự trữ tiền mặt sau sự cố gián đoạn chuỗi cung ứng ngoài dự kiến.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "take decisive action",
-        "a decisive factor",
-        "a decisive victory"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "C1",
+      "tips": "Mẹo: Dispense + WITH = lược bỏ.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
     },
     {
-      "id": "dependable-adj",
-      "word": "dependable",
+      "id": "disperse-v",
+      "word": "disperse",
       "phonetic": {
-        "us": "/dɪˈpen.də.bəl/"
+        "us": "/dɪˈspɜːrs/",
+        "uk": "/dɪˈspɜːrs/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "meaning_vi": "đáng tin cậy; hoạt động ổn định",
-          "definition_en": "worthy of trust and consistently able to be relied upon for quality, delivery, or support",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "giải tán, phân tán",
+          "definition_en": "Distribute or spread over a wide area."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Crowds dispersed after the fire drill.",
+          "vi": "Đám đông giải tán sau buổi diễn tập cháy."
         }
       ],
       "topics": [
-        "QUALITY",
+        "FACILITY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Disperse + crowd/smoke.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "dissipate-v",
+      "word": "dissipate",
+      "phonetic": {
+        "us": "/ˈdɪsɪpeɪt/",
+        "uk": "/ˈdɪsɪpeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "tan biến, tiêu tán",
+          "definition_en": "Disappear or cause to disappear."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Morning fog will dissipate by 9:00 a.m.",
+          "vi": "Sương mù sáng sẽ tan trước 9:00 sáng."
+        }
+      ],
+      "topics": [
+        "WEATHER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Dissipate = vanish.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "dissuade-v",
+      "word": "dissuade",
+      "phonetic": {
+        "us": "/dɪˈsweɪd/",
+        "uk": "/dɪˈsweɪd/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "can ngăn, khuyên đừng làm",
+          "definition_en": "Persuade someone not to take a course of action."
+        }
+      ],
+      "examples": [
+        {
+          "en": "High fees dissuaded late cancellations.",
+          "vi": "Phí cao ngăn khách hủy muộn."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Dissuade + O + FROM + V-ing.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "distill-v",
+      "word": "distill",
+      "phonetic": {
+        "us": "/dɪˈstɪl/",
+        "uk": "/dɪˈstɪl/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "chắt lọc, cô đọng (ý chính)",
+          "definition_en": "Extract the essential meaning or most important aspects of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Distill the 50-page study into one slide.",
+          "vi": "Cô đọng nghiên cứu 50 trang thành một slide."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Distill + key points.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "diverge-v",
+      "word": "diverge",
+      "phonetic": {
+        "us": "/daɪˈvɜːrdʒ/",
+        "uk": "/daɪˈvɜːrdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "phân nhánh, khác biệt ý kiến",
+          "definition_en": "Separate from another route and go in a different direction."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Board opinions diverged on pricing.",
+          "vi": "Ý kiến hội đồng khác nhau về định giá."
+        }
+      ],
+      "topics": [
+        "MEETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Diverge + FROM.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "docile-a",
+      "word": "docile",
+      "phonetic": {
+        "us": "/ˈdəʊsaɪl/",
+        "uk": "/ˈdəʊsaɪl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "dễ bảo, ngoan ngoãn",
+          "definition_en": "Ready to accept control or instruction."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Docile pets are welcome in pet rooms.",
+          "vi": "Thú cưng hiền lành được chào đón tại phòng thú cưng."
+        }
+      ],
+      "topics": [
+        "HOTEL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Docile = obedient.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "doctrine-n",
+      "word": "doctrine",
+      "phonetic": {
+        "us": "/ˈdɒktrɪn/",
+        "uk": "/ˈdɒktrɪn/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "học thuyết, nguyên tắc cốt lõi",
+          "definition_en": "A belief or set of beliefs held and taught."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Lean manufacturing is our core doctrine.",
+          "vi": "Sản xuất tinh gọn là nguyên tắc cốt lõi của chúng tôi."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Company doctrine.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "dogmatic-a",
+      "word": "dogmatic",
+      "phonetic": {
+        "us": "/dɒɡˈmætɪk/",
+        "uk": "/dɒɡˈmætɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "giáo điều, bảo thủ",
+          "definition_en": "Inclined to lay down principles as undeniably true."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Avoid dogmatic rules in creative teams.",
+          "vi": "Tránh quy tắc cứng nhắc trong đội sáng tạo."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Dogmatic = inflexible.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "drastic-a",
+      "word": "drastic",
+      "phonetic": {
+        "us": "/ˈdræstɪk/",
+        "uk": "/ˈdræstɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "mạnh tay, quyết liệt",
+          "definition_en": "Likely to have a strong or far-reaching effect."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Drastic cost cuts saved the branch.",
+          "vi": "Cắt giảm chi phí mạnh tay đã cứu chi nhánh."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Drastic measures/action.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "duress-n",
+      "word": "duress",
+      "phonetic": {
+        "us": "/djʊˈres/",
+        "uk": "/djʊˈres/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự ép buộc, cưỡng bức",
+          "definition_en": "Threats or constraints used to force someone."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Contracts signed under duress are void.",
+          "vi": "Hợp đồng ký dưới sự ép buộc đều vô hiệu."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Under duress.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "discontinue-v",
+      "word": "discontinue",
+      "phonetic": {
+        "us": "/ˌdɪskənˈtɪnjuː/",
+        "uk": "/ˌdɪskənˈtɪnjuː/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "ngừng sản xuất, ngừng cung cấp",
+          "definition_en": "to stop making or offering something"
+        }
+      ],
+      "examples": [
+        {
+          "en": "This printer model has been discontinued by the manufacturer.",
+          "vi": "Mẫu máy in này đã bị nhà sản xuất ngừng sản xuất."
+        }
+      ],
+      "topics": [
         "PURCHASING",
         "CUSTOMER"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The manufacturer selected this logistics carrier because of its dependable on-time delivery record.",
-          "vi": "Nhà sản xuất đã chọn đơn vị vận tải này nhờ vào kỷ lục giao hàng đúng giờ rất đáng tin cậy của họ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "a dependable supplier",
-        "dependable performance",
-        "a dependable service"
-      ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Rất hay xuất hiện trong email xin lỗi khách hàng ở Part 7."
     },
     {
-      "id": "diligent-adj",
-      "word": "diligent",
+      "id": "domestic-adj",
+      "word": "domestic",
       "phonetic": {
-        "us": "/ˈdɪl.ə.dʒənt/"
+        "us": "/dəˈmestɪk/",
+        "uk": "/dəˈmestɪk/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "meaning_vi": "siêng năng; cần mẫn và chu đáo",
-          "definition_en": "showing consistent care, effort, and thorough attention to detail in one's work",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "adjective",
+          "meaning_vi": "nội địa, trong nước",
+          "definition_en": "within one's own country"
         }
       ],
-      "topics": [
-        "HR",
-        "CAREER",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "Thanks to diligent market research by the regional sales team, the new product campaign succeeded.",
-          "vi": "Nhờ vào việc nghiên cứu thị trường cần mẫn và chu đáo của đội ngũ bán hàng khu vực, chiến dịch sản phẩm mới đã thành công.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "diligent efforts",
-        "diligent research",
-        "a diligent worker"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "disposable-adj",
-      "word": "disposable",
-      "phonetic": {
-        "us": "/dɪˈspoʊ.zə.bəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "dùng một lần; có thể tự do chi tiêu (thu nhập)",
-          "definition_en": "intended to be thrown away after use, or available for spending after taxes and essential expenses",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "en": "Domestic flights depart from Terminal 1.",
+          "vi": "Các chuyến bay nội địa khởi hành từ Nhà ga số 1."
         }
       ],
       "topics": [
-        "FINANCE",
-        "SHOPPING",
-        "ENVIRONMENT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Rising disposable incomes in major cities stimulated consumer spending on electronics.",
-          "vi": "Thu nhập khả dụng tăng tại các thành phố lớn đã thúc đẩy chi tiêu của người tiêu dùng cho đồ điện tử.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "disposable income",
-        "disposable cutlery",
-        "disposable packaging"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "diligently-adv",
-      "word": "diligently",
-      "phonetic": {
-        "us": "/ˈdɪl.ə.dʒənt.li/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "meaning_vi": "một cách cần mẫn; chăm chỉ và chu toàn",
-          "definition_en": "in a way that shows thorough care, persistence, and continuous hard work",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "CAREER",
-        "HR",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The legal department worked diligently to resolve outstanding patent disputes before the fiscal deadline.",
-          "vi": "Phòng pháp chế đã làm việc cần mẫn để giải quyết các tranh chấp bằng sáng chế còn tồn đọng trước thời hạn cuối năm tài chính.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "work diligently",
-        "diligently investigate",
-        "diligently follow guidelines"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "debrief-v",
-      "word": "debrief",
-      "phonetic": {
-        "us": "/ˌdiːˈbriːf/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "hỏi và trao đổi chi tiết để thu thập thông tin sau khi ai đó hoàn thành nhiệm vụ",
-          "definition_en": "to question someone in detail about work or an activity they have completed in order to gather information",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "COMMUNICATION",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "debrief",
-        "vs_es": "debriefs",
-        "v2": "debriefed",
-        "v3": "debriefed",
-        "ving": "debriefing"
-      },
-      "examples": [
-        {
-          "en": "The project manager will debrief the team after the client presentation.",
-          "vi": "Quản lý dự án sẽ trao đổi chi tiết với nhóm sau buổi thuyết trình với khách hàng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "debrief the team",
-        "debrief participants",
-        "post-project debrief"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "deadlock-n",
-      "word": "deadlock",
-      "phonetic": {
-        "us": "/ˈded.lɑːk/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thế bế tắc khi các bên không thể đạt được thỏa thuận",
-          "definition_en": "a situation during talks in which neither side will compromise and no progress is possible",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "MEETING",
-        "HR"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "A mediator stepped in to break the deadlock between union leaders and plant managers.",
-          "vi": "Một hòa giải viên đã vào cuộc để phá vỡ thế bế tắc giữa lãnh đạo công đoàn và quản lý nhà máy.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "break a deadlock",
-        "reach a deadlock",
-        "contract deadlock"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "demographics-n",
-      "word": "demographics",
-      "phonetic": {
-        "us": "/ˌdem.əˈɡræf.ɪks/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "số liệu thống kê về đặc điểm dân cư như độ tuổi, thu nhập và nghề nghiệp",
-          "definition_en": "statistical data describing groups within a population by age, income, or occupation",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "MARKETING",
+        "AIRPORT",
         "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Marketing analysts studied local demographics before choosing a site for the flagship store.",
-          "vi": "Các nhà phân tích tiếp thị đã nghiên cứu dữ liệu nhân khẩu học địa phương trước khi chọn địa điểm mở cửa hàng chính.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "customer demographics",
-        "target demographics",
-        "changing demographics"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "dismissal-n",
-      "word": "dismissal",
-      "phonetic": {
-        "us": "/dɪˈsmɪs.əl/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quyết định sa thải nhân viên hoặc bác bỏ một đề nghị",
-          "definition_en": "the act of officially removing an employee from a job or rejecting a formal claim",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Repeated violations of data privacy rules can lead to immediate dismissal.",
-          "vi": "Việc tái phạm quy định bảo mật dữ liệu có thể dẫn đến quyết định sa thải ngay lập tức.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "unfair dismissal",
-        "immediate dismissal",
-        "dismissal notice"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "downsize-v",
-      "word": "downsize",
-      "phonetic": {
-        "us": "/ˈdaʊn.saɪz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "thu hẹp quy mô nhân sự hoặc cơ sở hoạt động để cắt giảm chi phí",
-          "definition_en": "to reduce the number of employees or scale of operations to make a business leaner",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "HR",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "downsize",
-        "vs_es": "downsizes",
-        "v2": "downsized",
-        "v3": "downsized",
-        "ving": "downsizing"
-      },
-      "examples": [
-        {
-          "en": "Rather than lay off engineers, the firm decided to downsize its rented office space.",
-          "vi": "Thay vì cắt giảm kỹ sư, công ty quyết định thu hẹp diện tích văn phòng đi thuê.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "downsize operations",
-        "downsize the workforce",
-        "downsize office space"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "debit-n",
-      "word": "debit",
-      "phonetic": {
-        "us": "/ˈdeb.ɪt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "khoản ghi nợ; khoản tiền được trừ khỏi tài khoản",
-          "definition_en": "a record of money taken out of a bank account",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BANKING",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Each debit appears in the left-hand column of the account statement.",
-          "vi": "Mỗi khoản ghi nợ được hiển thị ở cột bên trái của sao kê tài khoản.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "debit entry",
-        "debit balance",
-        "record a debit"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "Cambridge Dictionary explicitly labels the noun sense B2"
-    },
-    {
-      "id": "due-date-n",
-      "word": "due date",
-      "phonetic": {
-        "us": "/ˈduː ˌdeɪt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "ngày đến hạn; thời hạn cuối phải thanh toán hoặc hoàn thành một việc",
-          "definition_en": "the date by which something has to be done or paid",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "OFFICE",
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Please pay the invoice by the due date to avoid a late fee.",
-          "vi": "Vui lòng thanh toán hóa đơn trước ngày đến hạn để tránh bị tính phí trả chậm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "payment due date",
-        "miss the due date",
-        "extend the due date"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; the payment-deadline sense is selected, not the childbirth sense"
-    },
-    {
-      "id": "debtor-n",
-      "word": "debtor",
-      "phonetic": {
-        "us": "/ˈdet̬.ɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "con nợ; cá nhân hoặc tổ chức có nghĩa vụ trả tiền",
-          "definition_en": "a person, country, or organization that owes money",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BANKING",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The debtor agreed to a revised repayment schedule with the bank.",
-          "vi": "Con nợ đã đồng ý với lịch trả nợ được ngân hàng điều chỉnh.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "principal debtor",
-        "debtor's account",
-        "debtor owes money"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "depositor-n",
-      "word": "depositor",
-      "phonetic": {
-        "us": "/dɪˈpɑː.zə.t̬ɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "người gửi tiền vào ngân hàng hoặc tổ chức lưu ký",
-          "definition_en": "a person or organization that puts money into a bank account",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BANKING",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Each depositor can view monthly transactions through the bank's online portal.",
-          "vi": "Mỗi người gửi tiền có thể xem các giao dịch hằng tháng qua cổng trực tuyến của ngân hàng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "bank depositor",
-        "depositor protection",
-        "depositor account"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "default-n",
-      "word": "default",
-      "phonetic": {
-        "us": "/dɪˈfɑːlt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sự vỡ nợ; việc không thực hiện nghĩa vụ thanh toán hoặc nghĩa vụ đã cam kết",
-          "definition_en": "a failure to pay money that is owed or to do something that has been legally agreed",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BANKING",
-        "FINANCE",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The borrower went into default after missing several scheduled payments.",
-          "vi": "Người vay rơi vào tình trạng vỡ nợ sau khi bỏ lỡ nhiều kỳ thanh toán theo lịch.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "go into default",
-        "default on a loan",
-        "loan default"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "direct-debit-n",
-      "word": "direct debit",
-      "phonetic": {
-        "us": "/ˌdɪ.rekt ˈdeb.ɪt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "ủy nhiệm thu; hình thức cho phép đơn vị nhận tiền tự động trích tiền từ tài khoản",
-          "definition_en": "an arrangement that allows an organization to take money directly from a customer's bank account",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BANKING",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Customers can authorize a direct debit for their monthly utility payments.",
-          "vi": "Khách hàng có thể ủy quyền trích nợ tự động để thanh toán hóa đơn tiện ích hằng tháng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "set up a direct debit",
-        "cancel a direct debit",
-        "direct debit mandate"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "depository-n",
-      "word": "depository",
-      "phonetic": {
-        "us": "/dɪˈpɑː.zə.tɔːr.i/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nơi hoặc tổ chức lưu giữ tiền, chứng khoán hay tài sản có giá trị",
-          "definition_en": "a place or organization where something is stored for safekeeping",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "BANKING",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The securities were held in a regulated depository.",
-          "vi": "Các chứng khoán được lưu giữ tại một tổ chức lưu ký chịu sự quản lý.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "securities depository",
-        "central depository",
-        "depository institution"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "devaluation-n",
-      "word": "devaluation",
-      "phonetic": {
-        "us": "/ˌdiː.væl.juˈeɪ.ʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sự phá giá tiền tệ; việc giảm giá trị đồng tiền so với ngoại tệ",
-          "definition_en": "a reduction in the value of a currency compared with other currencies",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The currency devaluation increased the cost of imported materials.",
-          "vi": "Việc phá giá tiền tệ làm tăng chi phí nguyên vật liệu nhập khẩu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "currency devaluation",
-        "devaluation of the currency",
-        "prevent devaluation"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "tips": "Mẹo: Trái nghĩa trực tiếp là international (quốc tế)."
     }
-  ]
+  ],
+  "total": 196
 }

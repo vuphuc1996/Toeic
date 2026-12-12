@@ -3,6 +3,188 @@
   "letter": "T",
   "words": [
     {
+      "id": "tackle-v",
+      "word": "tackle",
+      "phonetic": {
+        "us": "/ˈtæk.əl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "giải quyết; xử lý",
+          "definition_en": "to make determined efforts to deal with a problem or difficult task",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "tackle",
+        "vs_es": "tackles",
+        "v2": "tackled",
+        "v3": "tackled",
+        "ving": "tackling"
+      },
+      "examples": [
+        {
+          "en": "A cross-functional team was formed to tackle shipping bottlenecks.",
+          "vi": "Một nhóm liên phòng ban được lập ra để giải quyết điểm nghẽn vận chuyển.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “giải quyết; xử lý” gắn với ví dụ công sở."
+    },
+    {
+      "id": "tactic-n",
+      "word": "tactic",
+      "phonetic": {
+        "us": "/ˈtæk.tɪk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chiến thuật; phương pháp",
+          "definition_en": "an action or strategy carefully planned to achieve a specific end",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Bundled discounts proved an effective sales tactic in Q4.",
+          "vi": "Giảm giá theo gói tỏ ra là chiến thuật bán hàng hiệu quả trong quý 4.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chiến thuật; phương pháp” gắn với ví dụ công sở."
+    },
+    {
+      "id": "tailor-v",
+      "word": "tailor",
+      "phonetic": {
+        "us": "/ˈteɪ.lər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "điều chỉnh cho phù hợp riêng",
+          "definition_en": "to make or adapt for a particular purpose or person",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "tailor",
+        "vs_es": "tailors",
+        "v2": "tailored",
+        "v3": "tailored",
+        "ving": "tailoring"
+      },
+      "examples": [
+        {
+          "en": "We tailor training modules to each client's industry.",
+          "vi": "Chúng tôi điều chỉnh các học phần đào tạo phù hợp với ngành của từng khách hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “điều chỉnh cho phù hợp riêng” gắn với ví dụ công sở."
+    },
+    {
+      "id": "talent-n",
+      "word": "talent",
+      "phonetic": {
+        "us": "/ˈtæl.ənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhân tài; tài năng",
+          "definition_en": "natural aptitude or skill",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Competitive benefits help retain top engineering talent.",
+          "vi": "Phúc lợi cạnh tranh giúp giữ chân nhân tài kỹ thuật hàng đầu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “nhân tài; tài năng” gắn với ví dụ công sở."
+    },
+    {
+      "id": "tangible-adj",
+      "word": "tangible",
+      "phonetic": {
+        "us": "/ˈtæn.dʒə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "hữu hình; rõ ràng",
+          "definition_en": "perceptible by touch; clear and definite",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Automation delivered tangible reductions in overtime hours.",
+          "vi": "Tự động hóa mang lại mức giảm giờ làm thêm rõ rệt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “hữu hình; rõ ràng” gắn với ví dụ công sở."
+    },
+    {
       "id": "target-v",
       "word": "target",
       "cefr_level": "A2",
@@ -12,7 +194,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "mục tiêu; nhắm tới",
+          "definition_en": "a result or level that someone aims to achieve",
+          "synonyms": [
+            "goal",
+            "objective"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "mục tiêu; nhắm tới",
           "definition_en": "a result or level that someone aims to achieve",
@@ -122,6 +315,494 @@
         "daily task",
         "assign a task"
       ]
+    },
+    {
+      "id": "tax-n",
+      "word": "tax",
+      "phonetic": {
+        "us": "/tæks/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thuế",
+          "definition_en": "a compulsory contribution to state revenue",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All listed prices exclude local sales tax.",
+          "vi": "Mọi mức giá niêm yết đều chưa bao gồm thuế bán hàng địa phương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “thuế” gắn với ví dụ công sở."
+    },
+    {
+      "id": "tax-avoidance-n",
+      "word": "tax avoidance",
+      "phonetic": {
+        "us": "/ˈtæks əˌvɔɪ.dəns/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc tránh thuế bằng các phương pháp hợp pháp nhằm giảm số thuế phải nộp",
+          "definition_en": "the reduction, by legal methods, of the amount of tax that a person or company pays",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The report examined how multinational firms use legal tax avoidance measures.",
+          "vi": "Báo cáo xem xét cách các tập đoàn đa quốc gia sử dụng những biện pháp tránh thuế hợp pháp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "tax avoidance scheme",
+        "legal tax avoidance",
+        "prevent tax avoidance"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "tax-base-n",
+      "word": "tax base",
+      "phonetic": {
+        "us": "/ˈtæks ˌbeɪs/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "cơ sở tính thuế; tổng giá trị thu nhập, tài sản hoặc khoản mục chịu thuế",
+          "definition_en": "the total value of income, property, and other items on which tax is charged",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The government proposed incentives to broaden the tax base.",
+          "vi": "Chính phủ đề xuất các ưu đãi nhằm mở rộng cơ sở tính thuế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "broaden the tax base",
+        "erode the tax base",
+        "property tax base"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "tax-credit-n",
+      "word": "tax credit",
+      "phonetic": {
+        "us": "/ˈtæks ˌkred.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản khấu trừ trực tiếp vào số thuế phải nộp",
+          "definition_en": "an amount of money that can be taken off the tax that a person or business has to pay",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company claimed a tax credit for eligible employee training costs.",
+          "vi": "Công ty yêu cầu hưởng khoản tín thuế cho các chi phí đào tạo nhân viên đủ điều kiện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "claim a tax credit",
+        "eligible tax credit",
+        "refundable tax credit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "tax-evasion-n",
+      "word": "tax evasion",
+      "phonetic": {
+        "us": "/ˈtæks ɪˌveɪ.ʒən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành vi trốn thuế bằng các phương pháp bất hợp pháp",
+          "definition_en": "illegal methods used by people or companies to reduce the tax they pay",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company faced an investigation after executives were accused of tax evasion.",
+          "vi": "Công ty bị điều tra sau khi các giám đốc bị cáo buộc trốn thuế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "tax evasion scheme",
+        "combat tax evasion",
+        "charges of tax evasion"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "tax-exemption-n",
+      "word": "tax exemption",
+      "phonetic": {
+        "us": "/tæks ɪɡˈzemp.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "miễn thuế",
+          "definition_en": "a legal reduction or removal of tax liability granted to qualified organizations, goods, or transactions",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Nonprofit buyers must attach a valid tax exemption certificate at checkout.",
+          "vi": "Người mua là tổ chức phi lợi nhuận phải đính kèm giấy chứng nhận miễn thuế hợp lệ khi thanh toán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "tax exemption certificate",
+        "qualify for tax exemption",
+        "claim a tax exemption"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "tax-haven-n",
+      "word": "tax haven",
+      "phonetic": {
+        "us": "/ˈtæks ˌheɪ.vən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thiên đường thuế; nơi có mức thuế thấp để thu hút cá nhân hoặc doanh nghiệp",
+          "definition_en": "a place where people live or invest money so that they pay less tax than in other countries",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The investigation traced several offshore accounts to a well-known tax haven.",
+          "vi": "Cuộc điều tra lần theo một số tài khoản ở nước ngoài đến một thiên đường thuế nổi tiếng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "offshore tax haven",
+        "tax haven jurisdiction",
+        "move funds to a tax haven"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "tax-relief-n",
+      "word": "tax relief",
+      "phonetic": {
+        "us": "/ˈtæks rɪˌliːf/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản giảm thuế; cơ chế cho phép giảm số thuế phải nộp",
+          "definition_en": "a reduction in the amount of tax that has to be paid",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Small businesses may claim tax relief on eligible research expenses.",
+          "vi": "Doanh nghiệp nhỏ có thể yêu cầu giảm thuế đối với các chi phí nghiên cứu đủ điều kiện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "claim tax relief",
+        "tax relief on donations",
+        "eligible for tax relief"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "tax-return-n",
+      "word": "tax return",
+      "phonetic": {
+        "us": "/ˈtæks rɪˌtɝːn/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tờ khai thuế; tài liệu kê khai thu nhập để xác định số thuế phải nộp",
+          "definition_en": "a document in which income is reported so that the amount of tax can be calculated",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All contractors must file a tax return by the annual deadline.",
+          "vi": "Tất cả nhà thầu phải nộp tờ khai thuế trước hạn hằng năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "file a tax return",
+        "complete a tax return",
+        "corporate tax return"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "tax-exempt-adj",
+      "word": "tax-exempt",
+      "phonetic": {
+        "us": "/ˌtæks.ɪɡˈzempt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "được miễn thuế; không phải chịu một loại thuế nhất định",
+          "definition_en": "used to describe income, a product, service, or financial arrangement on which no tax has to be paid",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Certain municipal bonds are tax-exempt under federal rules.",
+          "vi": "Một số trái phiếu đô thị được miễn thuế theo quy định liên bang.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "tax-exempt income",
+        "tax-exempt bond",
+        "tax-exempt organization"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "taxable-adj",
+      "word": "taxable",
+      "phonetic": {
+        "us": "/ˈtæk.sə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "chịu thuế; thuộc đối tượng phải tính thuế",
+          "definition_en": "subject to tax",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The accountant separated taxable income from exempt income before preparing the return.",
+          "vi": "Kế toán viên tách thu nhập chịu thuế khỏi thu nhập được miễn thuế trước khi lập tờ khai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "taxable income",
+        "taxable benefit",
+        "taxable transaction"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "taxation-n",
+      "word": "taxation",
+      "phonetic": {
+        "us": "/tækˈseɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc đánh thuế; hệ thống và chính sách thu thuế",
+          "definition_en": "the system or process of collecting money from people and businesses by the government",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The new taxation rules will affect the company's operating costs.",
+          "vi": "Các quy định thuế mới sẽ ảnh hưởng đến chi phí hoạt động của công ty.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "taxation policy",
+        "taxation system",
+        "taxation authorities"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "taxpayer-n",
+      "word": "taxpayer",
+      "phonetic": {
+        "us": "/ˈtæksˌpeɪ.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người nộp thuế",
+          "definition_en": "a person or organization that pays tax",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The taxpayer submitted the required documents before the filing deadline.",
+          "vi": "Người nộp thuế đã nộp các giấy tờ cần thiết trước hạn chót khai thuế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "individual taxpayer",
+        "taxpayer identification number",
+        "taxpayer's income"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
     },
     {
       "id": "team-n",
@@ -243,6 +924,145 @@
       ]
     },
     {
+      "id": "technique-n",
+      "word": "technique",
+      "phonetic": {
+        "us": "/tekˈniːk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "kỹ thuật; phương pháp",
+          "definition_en": "a way of carrying out a particular task",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "EDUCATION",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Staff learned time-blocking techniques during the seminar.",
+          "vi": "Nhân viên đã học kỹ thuật phân bổ thời gian trong buổi hội thảo.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “kỹ thuật; phương pháp” gắn với ví dụ công sở."
+    },
+    {
+      "id": "technology-n",
+      "word": "technology",
+      "phonetic": {
+        "us": "/tekˈnɑː.lə.dʒi/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "công nghệ",
+          "definition_en": "the application of scientific knowledge for practical purposes",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "RFID technology speeds up warehouse stocktaking.",
+          "vi": "Công nghệ RFID giúp tăng tốc độ kiểm kê hàng hóa trong kho.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “công nghệ” gắn với ví dụ công sở."
+    },
+    {
+      "id": "tedious-adj",
+      "word": "tedious",
+      "phonetic": {
+        "us": "/ˈtiː.di.əs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nhàm chán; tẻ nhạt",
+          "definition_en": "too long, slow, or dull; tiresome or monotonous",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Macros eliminate tedious manual formatting in spreadsheets.",
+          "vi": "Macro giúp loại bỏ việc định dạng thủ công nhàm chán trong bảng tính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhàm chán; tẻ nhạt” gắn với ví dụ công sở."
+    },
+    {
+      "id": "telecommuting-n",
+      "word": "telecommuting",
+      "phonetic": {
+        "us": "/ˈtel.ə.kə.mjuː.t̬ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chế độ làm việc từ xa",
+          "definition_en": "the regular practice of working from a home office or remote location using networked computers and communications tools",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company updated its employee handbook to establish clear performance metrics for hybrid telecommuting.",
+          "vi": "Công ty đã cập nhật sổ tay nhân viên để thiết lập các chỉ số đánh giá hiệu quả rõ ràng cho chế độ làm việc từ xa kết hợp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "telecommuting policy",
+        "enable telecommuting",
+        "hybrid telecommuting"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "temperature-n",
       "word": "temperature",
       "cefr_level": "A2",
@@ -273,6 +1093,49 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "temporarily-adv",
+      "word": "temporarily",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˌtem.pɚ.ˈe.rə.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "cefr_level": "B1",
+          "meaning_vi": "tạm thời",
+          "definition_en": "for a limited period only, rather than permanently",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "FACILITY"
+      ],
+      "word_family": [
+        {
+          "word": "temporary",
+          "pos": "adj",
+          "meaning_vi": "tạm thời; có thời hạn"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Bridge repairs temporarily diverted delivery trucks onto the coastal highway.",
+          "vi": "Việc sửa chữa cầu tạm thời điều hướng xe tải giao hàng sang tuyến đường ven biển.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "temporarily closed",
+        "temporarily suspended",
+        "temporarily assigned"
+      ]
     },
     {
       "id": "temporary-adj",
@@ -367,7 +1230,15 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "n",
+          "meaning_vi": "hồ sơ dự thầu; đấu thầu",
+          "definition_en": "a formal offer to supply goods or complete work at a stated price",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "hồ sơ dự thầu; đấu thầu",
           "definition_en": "a formal offer to supply goods or complete work at a stated price",
           "synonyms": [],
@@ -399,6 +1270,71 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "tentative-adj",
+      "word": "tentative",
+      "phonetic": {
+        "us": "/ˈten.t̬ə.t̬ɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tạm thời; dự kiến",
+          "definition_en": "planned or agreed provisionally and still subject to later confirmation or change",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "TRAVEL",
+        "EVENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please review the tentative itinerary and let the coordinator know if your flight times change.",
+          "vi": "Vui lòng xem qua lịch trình dự kiến và báo cho điều phối viên biết nếu giờ bay của bạn thay đổi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "tentative schedule",
+        "tentative agreement",
+        "tentative date"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "tenuous-adj",
+      "word": "tenuous",
+      "phonetic": {
+        "us": "/ˈten.ju.əs/",
+        "uk": "/ˈten.ju.əs/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "mỏng manh, yếu ớt",
+          "definition_en": "mỏng manh, yếu ớt"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The link between price and quality was tenuous.",
+          "vi": "Mối liên hệ giữa giá và chất lượng khá lỏng lẻo."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'tenuous link / grasp'."
     },
     {
       "id": "tenure-n",
@@ -516,7 +1452,18 @@
       },
       "senses": [
         {
-          "pos": "n/adj",
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "nhà ga; thiết bị đầu cuối",
+          "definition_en": "a building at an airport or a computer connection point",
+          "synonyms": [
+            "station",
+            "endpoint"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "adj",
           "cefr_level": "B1",
           "meaning_vi": "nhà ga; thiết bị đầu cuối",
           "definition_en": "a building at an airport or a computer connection point",
@@ -666,6 +1613,44 @@
         "thereafter payable"
       ],
       "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "thoroughly-adv",
+      "word": "thoroughly",
+      "phonetic": {
+        "us": "/ˈθɝː.ə.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "một cách kỹ lưỡng; triệt để",
+          "definition_en": "in a very detailed, careful, and comprehensive way with nothing omitted",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "OFFICE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Before signing the supplier agreement, our external auditors thoroughly inspected the manufacturing plant.",
+          "vi": "Trước khi ký hợp đồng với nhà cung cấp, các kiểm toán viên độc lập của chúng tôi đã thanh tra kỹ lưỡng nhà máy sản xuất.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "thoroughly inspect",
+        "thoroughly review",
+        "thoroughly understand"
+      ],
+      "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -889,6 +1874,81 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "time-zone-n",
+      "word": "time zone",
+      "phonetic": {
+        "us": "/ˈtaɪm ˌzoʊn/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "múi giờ",
+          "definition_en": "a geographic region that observes a uniform standard clock time for commercial and daily use",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Remember to specify the recipient's local time zone on international call invitations.",
+          "vi": "Hãy nhớ ghi rõ múi giờ địa phương của người nhận trên thư mời cuộc gọi quốc tế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "different time zone",
+        "local time zone",
+        "time zone conversion"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "timely-adj",
+      "word": "timely",
+      "phonetic": {
+        "us": "/ˈtaɪm.li/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "kịp thời; đúng lúc",
+          "definition_en": "happening or arriving at the most useful or appropriate moment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "CUSTOMER",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Suppliers promised timely deliveries of raw materials ahead of the peak manufacturing quarter.",
+          "vi": "Các nhà cung cấp cam kết giao nguyên vật liệu kịp thời trước quý sản xuất cao điểm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "timely delivery",
+        "in a timely manner",
+        "timely response"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "timesheet-n",
       "word": "timesheet",
       "phonetic": {
@@ -973,7 +2033,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "thương mại; trao đổi",
+          "definition_en": "the activity of buying and selling goods",
+          "synonyms": [
+            "commerce",
+            "exchange"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "thương mại; trao đổi",
           "definition_en": "the activity of buying and selling goods",
@@ -1007,6 +2078,43 @@
         "trade agreement",
         "foreign trade"
       ]
+    },
+    {
+      "id": "trade-agreement-n",
+      "word": "trade agreement",
+      "phonetic": {
+        "us": "/treɪd əˈɡriː.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hiệp định thương mại",
+          "definition_en": "a formal agreement between two or more countries or customs territories setting rules and conditions for international trade",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The trade agreement lowers tariffs on selected agricultural products.",
+          "vi": "Hiệp định thương mại giảm thuế quan đối với một số nông sản được lựa chọn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "bilateral trade agreement",
+        "negotiate a trade agreement",
+        "trade agreement terms"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "training-n",
@@ -1146,6 +2254,33 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "transcript-n",
+      "word": "transcript",
+      "phonetic": {
+        "us": "/ˈtræn.skrɪpt/",
+        "uk": "/ˈtræn.skrɪpt/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "bản chép lời; bảng điểm",
+          "definition_en": "bản chép lời; bảng điểm"
+        }
+      ],
+      "examples": [
+        {
+          "en": "A full transcript of the talk is available.",
+          "vi": "Bản chép lời đầy đủ của bài nói đã có sẵn."
+        }
+      ],
+      "topics": [
+        "EDUCATION",
+        "COMMUNICATION"
+      ],
+      "cefr_level": "B2",
+      "tip": "Mẹo: Trans- (chuyển) + script (viết) -> viết lại nguyên văn lời nói."
+    },
+    {
       "id": "transfer-nv",
       "word": "transfer",
       "phonetic": {
@@ -1213,6 +2348,49 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "transferable-adj",
+      "word": "transferable",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/træns.ˈfɝ.ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "B2",
+          "meaning_vi": "có thể chuyển nhượng",
+          "definition_en": "capable of being passed, moved, or legally assigned from one person, role, or account to another",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR"
+      ],
+      "word_family": [
+        {
+          "word": "transfer",
+          "pos": "v",
+          "meaning_vi": "chuyển; điều chuyển; chuyển khoản"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Unused training credits are not transferable to another employee's profile.",
+          "vi": "Tín chỉ đào tạo chưa sử dụng không thể chuyển nhượng sang hồ sơ của nhân viên khác.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "transferable skills",
+        "non-transferable ticket",
+        "transferable balance"
+      ]
     },
     {
       "id": "transit-n",
@@ -1334,7 +2512,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "vận chuyển; phương tiện",
+          "definition_en": "to take people or goods from one place to another",
+          "synonyms": [
+            "carry",
+            "move"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "vận chuyển; phương tiện",
           "definition_en": "to take people or goods from one place to another",
@@ -1622,6 +2811,43 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "trustee-n",
+      "word": "trustee",
+      "phonetic": {
+        "us": "/ˌtrʌsˈtiː/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người được ủy thác quản lý tài sản hoặc thực hiện trách nhiệm thay mặt người khác",
+          "definition_en": "a person or organization that is legally responsible for managing money or property for another person",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The trustee distributed the annual report to all beneficiaries.",
+          "vi": "Người được ủy thác đã gửi báo cáo thường niên cho tất cả những người thụ hưởng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "appointed trustee",
+        "trustee's duties",
+        "trustee account"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
       "id": "tuesday-n",
       "word": "Tuesday",
       "phonetic": {
@@ -1655,6 +2881,81 @@
       ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "tuition-reimbursement-n",
+      "word": "tuition reimbursement",
+      "phonetic": {
+        "us": "/tuːˈɪʃ.ən ˌriː.ɪmˈbɜːrs.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chính sách hoàn trả học phí",
+          "definition_en": "an employer benefit that repays approved course fees after an employee completes relevant training",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "EDUCATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Staff seeking tuition reimbursement must obtain supervisor approval before enrollment.",
+          "vi": "Nhân viên muốn được hoàn trả học phí phải xin phê duyệt của cấp trên trước khi đăng ký học.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "apply for tuition reimbursement",
+        "tuition reimbursement policy",
+        "eligible for tuition reimbursement"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "turnaround-n",
+      "word": "turnaround",
+      "phonetic": {
+        "us": "/ˈtɝːn.ɚ.aʊnd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thời gian cần để hoàn thành hoặc cung cấp một công việc, đơn hàng; sự chuyển biến tích cực trong hoạt động kinh doanh",
+          "definition_en": "the time needed to complete or supply work or an order, or a change that makes an unsuccessful business or process successful",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "SHIPPING",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The logistics provider reduced order turnaround time by improving its dispatch process.",
+          "vi": "Đơn vị logistics đã rút ngắn thời gian xử lý đơn hàng bằng cách cải thiện quy trình điều phối giao hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "turnaround time",
+        "speed up turnaround",
+        "turnaround plan"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "turnover-n",
@@ -1721,875 +3022,257 @@
       "collocations": []
     },
     {
-      "id": "temporarily-adv",
-      "word": "temporarily",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
+      "id": "tantamount-a",
+      "word": "tantamount",
       "phonetic": {
-        "us": "/ˌtem.pɚ.ˈe.rə.li/"
+        "us": "/ˈtæntəmaʊnt/",
+        "uk": "/ˈtæntəmaʊnt/"
       },
       "senses": [
         {
-          "pos": "adv",
-          "cefr_level": "B1",
-          "meaning_vi": "tạm thời",
-          "definition_en": "for a limited period only, rather than permanently",
-          "synonyms": [],
-          "antonyms": []
+          "pos": "adjective",
+          "meaning_vi": "tương đương với (thường nghĩa tiêu cực)",
+          "definition_en": "Equivalent in seriousness to; virtually the same as."
         }
       ],
-      "topics": [
-        "OFFICE",
-        "FACILITY"
-      ],
-      "word_family": [
-        {
-          "word": "temporary",
-          "pos": "adj",
-          "meaning_vi": "tạm thời; có thời hạn"
-        }
-      ],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "Bridge repairs temporarily diverted delivery trucks onto the coastal highway.",
-          "vi": "Việc sửa chữa cầu tạm thời điều hướng xe tải giao hàng sang tuyến đường ven biển.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "temporarily closed",
-        "temporarily suspended",
-        "temporarily assigned"
-      ]
-    },
-    {
-      "id": "transferable-adj",
-      "word": "transferable",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/træns.ˈfɝ.ə.bəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "cefr_level": "B2",
-          "meaning_vi": "có thể chuyển nhượng",
-          "definition_en": "capable of being passed, moved, or legally assigned from one person, role, or account to another",
-          "synonyms": [],
-          "antonyms": []
+          "en": "Ignoring warnings is tantamount to negligence.",
+          "vi": "Phớt lờ cảnh báo tương đương với tắc trách."
         }
       ],
       "topics": [
-        "FINANCE",
-        "HR"
-      ],
-      "word_family": [
-        {
-          "word": "transfer",
-          "pos": "v",
-          "meaning_vi": "chuyển; điều chuyển; chuyển khoản"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Unused training credits are not transferable to another employee's profile.",
-          "vi": "Tín chỉ đào tạo chưa sử dụng không thể chuyển nhượng sang hồ sơ của nhân viên khác.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "transferable skills",
-        "non-transferable ticket",
-        "transferable balance"
-      ]
-    },
-    {
-      "id": "tax-exemption-n",
-      "word": "tax exemption",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "miễn thuế",
-          "definition_en": "a legal reduction or removal of tax liability granted to qualified organizations, goods, or transactions",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
         "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Nonprofit buyers must attach a valid tax exemption certificate at checkout.",
-          "vi": "Người mua là tổ chức phi lợi nhuận phải đính kèm giấy chứng nhận miễn thuế hợp lệ khi thanh toán.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "tax exemption certificate",
-        "qualify for tax exemption",
-        "claim a tax exemption"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "tuition-reimbursement-n",
-      "word": "tuition reimbursement",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chính sách hoàn trả học phí",
-          "definition_en": "an employer benefit that repays approved course fees after an employee completes relevant training",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "EDUCATION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Staff seeking tuition reimbursement must obtain supervisor approval before enrollment.",
-          "vi": "Nhân viên muốn được hoàn trả học phí phải xin phê duyệt của cấp trên trước khi đăng ký học.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "apply for tuition reimbursement",
-        "tuition reimbursement policy",
-        "eligible for tuition reimbursement"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "time-zone-n",
-      "word": "time zone",
-      "phonetic": {
-        "us": "/ˈtaɪm ˌzoʊn/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "múi giờ",
-          "definition_en": "a geographic region that observes a uniform standard clock time for commercial and daily use",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "A2"
-        }
-      ],
-      "topics": [
-        "TIME",
-        "TRAVEL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Remember to specify the recipient's local time zone on international call invitations.",
-          "vi": "Hãy nhớ ghi rõ múi giờ địa phương của người nhận trên thư mời cuộc gọi quốc tế.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "different time zone",
-        "local time zone",
-        "time zone conversion"
-      ],
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "telecommuting-n",
-      "word": "telecommuting",
-      "phonetic": {
-        "us": "/ˈtel.ə.kə.mjuː.t̬ɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chế độ làm việc từ xa",
-          "definition_en": "the regular practice of working from a home office or remote location using networked computers and communications tools",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "HR",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The company updated its employee handbook to establish clear performance metrics for hybrid telecommuting.",
-          "vi": "Công ty đã cập nhật sổ tay nhân viên để thiết lập các chỉ số đánh giá hiệu quả rõ ràng cho chế độ làm việc từ xa kết hợp.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "telecommuting policy",
-        "enable telecommuting",
-        "hybrid telecommuting"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "trade-agreement-n",
-      "word": "trade agreement",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hiệp định thương mại",
-          "definition_en": "a formal agreement between two or more countries or customs territories setting rules and conditions for international trade",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The trade agreement lowers tariffs on selected agricultural products.",
-          "vi": "Hiệp định thương mại giảm thuế quan đối với một số nông sản được lựa chọn.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "bilateral trade agreement",
-        "negotiate a trade agreement",
-        "trade agreement terms"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Tantamount + TO.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "tentative-adj",
-      "word": "tentative",
+      "id": "thwart-v",
+      "word": "thwart",
       "phonetic": {
-        "us": "/ˈten.t̬ə.t̬ɪv/"
+        "us": "/θwɔːrt/",
+        "uk": "/θwɔːrt/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "meaning_vi": "tạm thời; dự kiến",
-          "definition_en": "planned or agreed provisionally and still subject to later confirmation or change",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "pos": "verb",
+          "meaning_vi": "ngăn chặn, làm thất bại",
+          "definition_en": "Prevent someone from accomplishing something."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Firewalls thwarted the unauthorized login.",
+          "vi": "Tường lửa ngăn chặn đăng nhập trái phép."
         }
       ],
       "topics": [
-        "MEETING",
-        "TRAVEL",
-        "EVENT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Please review the tentative itinerary and let the coordinator know if your flight times change.",
-          "vi": "Vui lòng xem qua lịch trình dự kiến và báo cho điều phối viên biết nếu giờ bay của bạn thay đổi.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "tentative schedule",
-        "tentative agreement",
-        "tentative date"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "timely-adj",
-      "word": "timely",
-      "phonetic": {
-        "us": "/ˈtaɪm.li/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "kịp thời; đúng lúc",
-          "definition_en": "happening or arriving at the most useful or appropriate moment",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "TIME",
-        "CUSTOMER",
-        "COMMUNICATION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Suppliers promised timely deliveries of raw materials ahead of the peak manufacturing quarter.",
-          "vi": "Các nhà cung cấp cam kết giao nguyên vật liệu kịp thời trước quý sản xuất cao điểm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "timely delivery",
-        "in a timely manner",
-        "timely response"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "thoroughly-adv",
-      "word": "thoroughly",
-      "phonetic": {
-        "us": "/ˈθɝː.ə.li/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "meaning_vi": "một cách kỹ lưỡng; triệt để",
-          "definition_en": "in a very detailed, careful, and comprehensive way with nothing omitted",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "QUALITY",
-        "OFFICE",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Before signing the supplier agreement, our external auditors thoroughly inspected the manufacturing plant.",
-          "vi": "Trước khi ký hợp đồng với nhà cung cấp, các kiểm toán viên độc lập của chúng tôi đã thanh tra kỹ lưỡng nhà máy sản xuất.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "thoroughly inspect",
-        "thoroughly review",
-        "thoroughly understand"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "turnaround-n",
-      "word": "turnaround",
-      "phonetic": {
-        "us": "/ˈtɝːn.ɚ.aʊnd/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thời gian cần để hoàn thành hoặc cung cấp một công việc, đơn hàng; sự chuyển biến tích cực trong hoạt động kinh doanh",
-          "definition_en": "the time needed to complete or supply work or an order, or a change that makes an unsuccessful business or process successful",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "SHIPPING",
-        "TIME"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The logistics provider reduced order turnaround time by improving its dispatch process.",
-          "vi": "Đơn vị logistics đã rút ngắn thời gian xử lý đơn hàng bằng cách cải thiện quy trình điều phối giao hàng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "turnaround time",
-        "speed up turnaround",
-        "turnaround plan"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "taxpayer-n",
-      "word": "taxpayer",
-      "phonetic": {
-        "us": "/ˈtæksˌpeɪ.ɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "người nộp thuế",
-          "definition_en": "a person or organization that pays tax",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The taxpayer submitted the required documents before the filing deadline.",
-          "vi": "Người nộp thuế đã nộp các giấy tờ cần thiết trước hạn chót khai thuế.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "individual taxpayer",
-        "taxpayer identification number",
-        "taxpayer's income"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "taxation-n",
-      "word": "taxation",
-      "phonetic": {
-        "us": "/tækˈseɪ.ʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "việc đánh thuế; hệ thống và chính sách thu thuế",
-          "definition_en": "the system or process of collecting money from people and businesses by the government",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The new taxation rules will affect the company's operating costs.",
-          "vi": "Các quy định thuế mới sẽ ảnh hưởng đến chi phí hoạt động của công ty.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "taxation policy",
-        "taxation system",
-        "taxation authorities"
+        "TECHNOLOGY"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "tips": "Mẹo: Thwart + attempt/plan.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "trustee-n",
-      "word": "trustee",
+      "id": "tolerate-v",
+      "word": "tolerate",
       "phonetic": {
-        "us": "/ˌtrʌsˈtiː/"
+        "us": "/ˈtɒləreɪt/",
+        "uk": "/ˈtɒləreɪt/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "người được ủy thác quản lý tài sản hoặc thực hiện trách nhiệm thay mặt người khác",
-          "definition_en": "a person or organization that is legally responsible for managing money or property for another person",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "verb",
+          "meaning_vi": "chịu đựng, cho phép",
+          "definition_en": "Allow the existence or occurrence of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Zero safety shortcuts will be tolerated.",
+          "vi": "Không chấp nhận bất kỳ hành vi làm tắt an toàn nào."
         }
       ],
       "topics": [
-        "FINANCE",
-        "LEGAL"
+        "QUALITY"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
+      "cefr_level": "B2",
+      "tips": "Mẹo: Tolerate + delays/errors.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "transcend-v",
+      "word": "transcend",
+      "phonetic": {
+        "us": "/trænˈsend/",
+        "uk": "/trænˈsend/"
+      },
+      "senses": [
         {
-          "en": "The trustee distributed the annual report to all beneficiaries.",
-          "vi": "Người được ủy thác đã gửi báo cáo thường niên cho tất cả những người thụ hưởng.",
-          "sense_index": 0
+          "pos": "verb",
+          "meaning_vi": "vượt ra ngoài giới hạn",
+          "definition_en": "Be or go beyond the range or limits of."
         }
       ],
-      "collocations": [
-        "appointed trustee",
-        "trustee's duties",
-        "trustee account"
+      "examples": [
+        {
+          "en": "Great service transcends language barriers.",
+          "vi": "Dịch vụ tốt vượt qua rào cản ngôn ngữ."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "tips": "Mẹo: Transcend + borders/limits.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "tax-credit-n",
-      "word": "tax credit",
+      "id": "transient-a",
+      "word": "transient",
       "phonetic": {
-        "us": "/ˈtæks ˌkred.ɪt/"
+        "us": "/ˈtrænziənt/",
+        "uk": "/ˈtrænziənt/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "khoản khấu trừ trực tiếp vào số thuế phải nộp",
-          "definition_en": "an amount of money that can be taken off the tax that a person or business has to pay",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "adjective",
+          "meaning_vi": "nhất thời, ngắn ngủi",
+          "definition_en": "Lasting only for a short time; impermanent."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The dip in traffic was transient.",
+          "vi": "Sự sụt giảm lượt truy cập chỉ là nhất thời."
         }
       ],
       "topics": [
-        "FINANCE",
-        "LEGAL",
         "BUSINESS"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
+      "cefr_level": "C1",
+      "tips": "Mẹo: Transient = temporary.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "transparent-a",
+      "word": "transparent",
+      "phonetic": {
+        "us": "/trænsˈpærənt/",
+        "uk": "/trænsˈpærənt/"
+      },
+      "senses": [
         {
-          "en": "The company claimed a tax credit for eligible employee training costs.",
-          "vi": "Công ty yêu cầu hưởng khoản tín thuế cho các chi phí đào tạo nhân viên đủ điều kiện.",
-          "sense_index": 0
+          "pos": "adjective",
+          "meaning_vi": "minh bạch, rõ ràng",
+          "definition_en": "Open to public scrutiny; easy to perceive."
         }
       ],
-      "collocations": [
-        "claim a tax credit",
-        "eligible tax credit",
-        "refundable tax credit"
+      "examples": [
+        {
+          "en": "We promise transparent shipping pricing.",
+          "vi": "Chúng tôi cam kết bảng giá vận chuyển minh bạch."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "tips": "Mẹo: Transparent pricing/process.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "tax-avoidance-n",
-      "word": "tax avoidance",
+      "id": "trigger-v",
+      "word": "trigger",
       "phonetic": {
-        "us": "/ˈtæks əˌvɔɪ.dəns/"
+        "us": "/ˈtrɪɡər/",
+        "uk": "/ˈtrɪɡər/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "việc tránh thuế bằng các phương pháp hợp pháp nhằm giảm số thuế phải nộp",
-          "definition_en": "the reduction, by legal methods, of the amount of tax that a person or company pays",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "kích hoạt, gây ra",
+          "definition_en": "Cause an event or situation to happen."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Low stock levels trigger auto-reorders.",
+          "vi": "Mức tồn kho thấp kích hoạt đặt hàng tự động."
         }
       ],
       "topics": [
-        "FINANCE",
-        "LEGAL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The report examined how multinational firms use legal tax avoidance measures.",
-          "vi": "Báo cáo xem xét cách các tập đoàn đa quốc gia sử dụng những biện pháp tránh thuế hợp pháp.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "tax avoidance scheme",
-        "legal tax avoidance",
-        "prevent tax avoidance"
+        "PURCHASING"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "tips": "Mẹo: Trigger + alert/audit.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "tax-evasion-n",
-      "word": "tax evasion",
+      "id": "trivial-a",
+      "word": "trivial",
       "phonetic": {
-        "us": "/ˈtæks ɪˌveɪ.ʒən/"
+        "us": "/ˈtrɪviəl/",
+        "uk": "/ˈtrɪviəl/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "hành vi trốn thuế bằng các phương pháp bất hợp pháp",
-          "definition_en": "illegal methods used by people or companies to reduce the tax they pay",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "adjective",
+          "meaning_vi": "vặt vãnh, không đáng kể",
+          "definition_en": "Of little value or importance."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Do not waste meeting time on trivial points.",
+          "vi": "Đừng lãng phí giờ họp vào các điểm vặt vãnh."
         }
       ],
       "topics": [
-        "FINANCE",
-        "LEGAL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The company faced an investigation after executives were accused of tax evasion.",
-          "vi": "Công ty bị điều tra sau khi các giám đốc bị cáo buộc trốn thuế.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "tax evasion scheme",
-        "combat tax evasion",
-        "charges of tax evasion"
+        "MEETING"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "tips": "Mẹo: Trivial matter/detail.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "tax-exempt-adj",
-      "word": "tax-exempt",
+      "id": "turbulent-a",
+      "word": "turbulent",
       "phonetic": {
-        "us": "/ˌtæks.ɪɡˈzempt/"
+        "us": "/ˈtɜːrbjʊlənt/",
+        "uk": "/ˈtɜːrbjʊlənt/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "meaning_vi": "được miễn thuế; không phải chịu một loại thuế nhất định",
-          "definition_en": "used to describe income, a product, service, or financial arrangement on which no tax has to be paid",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "adjective",
+          "meaning_vi": "biến động mạnh, hỗn loạn",
+          "definition_en": "Characterized by conflict, disorder, or confusion."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The firm navigated a turbulent market.",
+          "vi": "Công ty vượt qua thị trường biến động mạnh."
         }
       ],
       "topics": [
-        "FINANCE",
-        "LEGAL",
-        "BUSINESS"
+        "FINANCE"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Certain municipal bonds are tax-exempt under federal rules.",
-          "vi": "Một số trái phiếu đô thị được miễn thuế theo quy định liên bang.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "tax-exempt income",
-        "tax-exempt bond",
-        "tax-exempt organization"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
-    },
-    {
-      "id": "taxable-adj",
-      "word": "taxable",
-      "phonetic": {
-        "us": "/ˈtæk.sə.bəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "chịu thuế; thuộc đối tượng phải tính thuế",
-          "definition_en": "subject to tax",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "LEGAL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The accountant separated taxable income from exempt income before preparing the return.",
-          "vi": "Kế toán viên tách thu nhập chịu thuế khỏi thu nhập được miễn thuế trước khi lập tờ khai.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "taxable income",
-        "taxable benefit",
-        "taxable transaction"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
-    },
-    {
-      "id": "tax-haven-n",
-      "word": "tax haven",
-      "phonetic": {
-        "us": "/ˈtæks ˌheɪ.vən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thiên đường thuế; nơi có mức thuế thấp để thu hút cá nhân hoặc doanh nghiệp",
-          "definition_en": "a place where people live or invest money so that they pay less tax than in other countries",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "LEGAL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The investigation traced several offshore accounts to a well-known tax haven.",
-          "vi": "Cuộc điều tra lần theo một số tài khoản ở nước ngoài đến một thiên đường thuế nổi tiếng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "offshore tax haven",
-        "tax haven jurisdiction",
-        "move funds to a tax haven"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
-    },
-    {
-      "id": "tax-return-n",
-      "word": "tax return",
-      "phonetic": {
-        "us": "/ˈtæks rɪˌtɝːn/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "tờ khai thuế; tài liệu kê khai thu nhập để xác định số thuế phải nộp",
-          "definition_en": "a document in which income is reported so that the amount of tax can be calculated",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "LEGAL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "All contractors must file a tax return by the annual deadline.",
-          "vi": "Tất cả nhà thầu phải nộp tờ khai thuế trước hạn hằng năm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "file a tax return",
-        "complete a tax return",
-        "corporate tax return"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
-    },
-    {
-      "id": "tax-relief-n",
-      "word": "tax relief",
-      "phonetic": {
-        "us": "/ˈtæks rɪˌliːf/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "khoản giảm thuế; cơ chế cho phép giảm số thuế phải nộp",
-          "definition_en": "a reduction in the amount of tax that has to be paid",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "LEGAL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Small businesses may claim tax relief on eligible research expenses.",
-          "vi": "Doanh nghiệp nhỏ có thể yêu cầu giảm thuế đối với các chi phí nghiên cứu đủ điều kiện.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "claim tax relief",
-        "tax relief on donations",
-        "eligible for tax relief"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
-    },
-    {
-      "id": "tax-base-n",
-      "word": "tax base",
-      "phonetic": {
-        "us": "/ˈtæks ˌbeɪs/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "cơ sở tính thuế; tổng giá trị thu nhập, tài sản hoặc khoản mục chịu thuế",
-          "definition_en": "the total value of income, property, and other items on which tax is charged",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "LEGAL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The government proposed incentives to broaden the tax base.",
-          "vi": "Chính phủ đề xuất các ưu đãi nhằm mở rộng cơ sở tính thuế.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "broaden the tax base",
-        "erode the tax base",
-        "property tax base"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "cefr_level": "C1",
+      "tips": "Mẹo: Turbulent economy/flight.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 85
 }

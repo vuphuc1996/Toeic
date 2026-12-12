@@ -3,6 +3,84 @@
   "letter": "S",
   "words": [
     {
+      "id": "sabotage-v",
+      "word": "sabotage",
+      "phonetic": {
+        "us": "/ˈsæb.ə.tɑːʒ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phá hoại ngầm",
+          "definition_en": "to deliberately destroy, damage, or obstruct something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "sabotage",
+        "vs_es": "sabotages",
+        "v2": "sabotaged",
+        "v3": "sabotaged",
+        "ving": "sabotaging"
+      },
+      "examples": [
+        {
+          "en": "Strict access controls protect servers against internal sabotage.",
+          "vi": "Kiểm soát truy cập nghiêm ngặt bảo vệ máy chủ trước nguy cơ phá hoại nội bộ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “phá hoại ngầm” gắn với ví dụ công sở."
+    },
+    {
+      "id": "safeguard-n",
+      "word": "safeguard",
+      "phonetic": {
+        "us": "/ˈseɪf.ɡɑːrd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "biện pháp phòng ngừa hoặc cơ chế bảo vệ nhằm tránh rủi ro thiệt hại",
+          "definition_en": "a rule, device, or procedure designed to prevent damage, loss, or unauthorized access",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "TECHNOLOGY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Encrypted backups serve as a vital safeguard against accidental payroll data deletion.",
+          "vi": "Bản sao lưu được mã hóa đóng vai trò biện pháp bảo vệ thiết yếu trước nguy cơ xóa nhầm dữ liệu lương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "privacy safeguard",
+        "built-in safeguard",
+        "regulatory safeguard"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "safety-n",
       "word": "safety",
       "cefr_level": "A2",
@@ -33,6 +111,43 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "safety-inspection-n",
+      "word": "safety inspection",
+      "phonetic": {
+        "us": "/ˈseɪf.ti ɪnˈspek.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc kiểm tra an toàn",
+          "definition_en": "a formal check of a workplace, building, or operation to identify hazards and assess compliance with safety requirements",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A safety inspection is required before the workshop can reopen.",
+          "vi": "Cần kiểm tra an toàn trước khi xưởng có thể mở cửa trở lại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "conduct a safety inspection",
+        "safety inspection checklist",
+        "pass a safety inspection"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "safety-protocol-n",
@@ -68,6 +183,43 @@
         "follow the safety protocol",
         "safety protocol training",
         "safety protocol checklist"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "safety-stock-n",
+      "word": "safety stock",
+      "phonetic": {
+        "us": "/ˈseɪf.ti stɑːk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lượng hàng tồn kho an toàn",
+          "definition_en": "extra inventory kept to reduce the risk of running out of goods when demand rises or deliveries are delayed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The warehouse increased its safety stock to protect against supply delays.",
+          "vi": "Kho đã tăng lượng hàng tồn kho an toàn để phòng ngừa việc giao hàng bị chậm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "maintain safety stock",
+        "safety stock level",
+        "safety stock inventory"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
@@ -112,6 +264,155 @@
       ]
     },
     {
+      "id": "sales-forecast-n",
+      "word": "sales forecast",
+      "phonetic": {
+        "us": "/seɪlz ˈfɔːr.kæst/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "dự báo doanh số bán hàng",
+          "definition_en": "an analytical projection of expected revenue or unit volume over a future selling period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Strong pre-orders prompted management to raise the fourth-quarter sales forecast.",
+          "vi": "Lượng đặt trước cao đã thúc đẩy ban giám đốc nâng mức dự báo doanh số quý bốn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "quarterly sales forecast",
+        "revise the sales forecast",
+        "sales forecast accuracy"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "sales-tax-n",
+      "word": "sales tax",
+      "phonetic": {
+        "us": "/ˈseɪlz ˌtæks/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thuế bán hàng; thuế đánh trên hàng hóa hoặc dịch vụ được mua",
+          "definition_en": "a tax paid by people when they buy goods or services",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "SHOPPING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The online store calculated sales tax based on the customer's delivery address.",
+          "vi": "Cửa hàng trực tuyến tính thuế bán hàng dựa trên địa chỉ giao hàng của khách.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "collect sales tax",
+        "sales tax rate",
+        "sales tax revenue"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "salient-adj",
+      "word": "salient",
+      "phonetic": {
+        "us": "/ˈseɪ.li.ənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nổi bật; trọng tâm",
+          "definition_en": "most noticeable or important",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The memo summarized the salient points of the new tax law.",
+          "vi": "Bản ghi nhớ tóm tắt các điểm trọng tâm của luật thuế mới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “nổi bật; trọng tâm” gắn với ví dụ công sở."
+    },
+    {
+      "id": "salvage-v",
+      "word": "salvage",
+      "phonetic": {
+        "us": "/ˈsæl.vɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cứu vãn; tận dụng lại",
+          "definition_en": "to rescue from loss or potential failure",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "salvage",
+        "vs_es": "salvages",
+        "v2": "salvaged",
+        "v3": "salvaged",
+        "ving": "salvaging"
+      },
+      "examples": [
+        {
+          "en": "Quick repacking helped salvage ninety percent of the wet cartons.",
+          "vi": "Đóng gói lại nhanh chóng đã giúp cứu vãn 90% số thùng hàng bị ẩm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “cứu vãn; tận dụng lại” gắn với ví dụ công sở."
+    },
+    {
       "id": "sample-v",
       "word": "sample",
       "cefr_level": "A2",
@@ -121,7 +422,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "mẫu; lấy mẫu",
+          "definition_en": "a small part used to show or test the whole",
+          "synonyms": [
+            "specimen",
+            "example"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "mẫu; lấy mẫu",
           "definition_en": "a small part used to show or test the whole",
@@ -155,6 +467,40 @@
         "product sample",
         "free sample"
       ]
+    },
+    {
+      "id": "sanction-n",
+      "word": "sanction",
+      "phonetic": {
+        "us": "/ˈsæŋk.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chế tài; sự phê chuẩn",
+          "definition_en": "a threatened penalty for disobeying a law or rule; official permission",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Trade sanctions restricted exports to three regions.",
+          "vi": "Các biện pháp trừng phạt thương mại đã hạn chế xuất khẩu sang ba khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “chế tài; sự phê chuẩn” gắn với ví dụ công sở."
     },
     {
       "id": "sanitation-n",
@@ -376,6 +722,114 @@
       "collocations": []
     },
     {
+      "id": "scale-n",
+      "word": "scale",
+      "phonetic": {
+        "us": "/skeɪl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy mô; cái cân",
+          "definition_en": "the relative size or extent of something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Cloud infrastructure lets us adjust server scale automatically.",
+          "vi": "Hạ tầng đám mây cho phép chúng tôi tự động điều chỉnh quy mô máy chủ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “quy mô; cái cân” gắn với ví dụ công sở."
+    },
+    {
+      "id": "scan-v",
+      "word": "scan",
+      "phonetic": {
+        "us": "/skæn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "quét (mã/tài liệu)",
+          "definition_en": "to look at quickly or convert a document into digital data",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "scan",
+        "vs_es": "scans",
+        "v2": "scaned",
+        "v3": "scaned",
+        "ving": "scaning"
+      },
+      "examples": [
+        {
+          "en": "Couriers scan each barcode at pickup and final delivery.",
+          "vi": "Nhân viên giao hàng quét từng mã vạch khi nhận và khi giao hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “quét (mã/tài liệu)” gắn với ví dụ công sở."
+    },
+    {
+      "id": "scarce-adj",
+      "word": "scarce",
+      "phonetic": {
+        "us": "/skers/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "khan hiếm",
+          "definition_en": "insufficient for the demand",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Semiconductor chips remained scarce throughout the third quarter.",
+          "vi": "Chip bán dẫn vẫn khan hiếm trong suốt quý ba.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “khan hiếm” gắn với ví dụ công sở."
+    },
+    {
       "id": "schedule-nv",
       "word": "schedule",
       "phonetic": {
@@ -539,6 +993,167 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "screen-v",
+      "word": "screen",
+      "phonetic": {
+        "us": "/skriːn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "sàng lọc; kiểm tra an ninh",
+          "definition_en": "to test or examine someone or something for suitability or security",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "screen",
+        "vs_es": "screens",
+        "v2": "screened",
+        "v3": "screened",
+        "ving": "screening"
+      },
+      "examples": [
+        {
+          "en": "HR software helps screen hundreds of resumes efficiently.",
+          "vi": "Phần mềm nhân sự giúp sàng lọc hàng trăm hồ sơ hiệu quả.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “sàng lọc; kiểm tra an ninh” gắn với ví dụ công sở."
+    },
+    {
+      "id": "scrutinize-v",
+      "word": "scrutinize",
+      "phonetic": {
+        "us": "/ˈskruː.t̬ən.aɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xem xét kỹ lưỡng; thẩm tra",
+          "definition_en": "to examine a document, figure, or proposal very carefully for errors or details",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "QUALITY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "scrutinize",
+        "vs_es": "scrutinizes",
+        "v2": "scrutinized",
+        "v3": "scrutinized",
+        "ving": "scrutinizing"
+      },
+      "examples": [
+        {
+          "en": "External auditors will scrutinize every quarterly tax filing before issuing their formal report.",
+          "vi": "Kiểm toán viên độc lập sẽ thẩm tra kỹ lưỡng từng hồ sơ khai thuế quý trước khi phát hành báo cáo chính thức.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "scrutinize financial records",
+        "scrutinize contract terms",
+        "scrutinize a proposal"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "seal-v",
+      "word": "seal",
+      "phonetic": {
+        "us": "/siːl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "niêm phong; dán kín",
+          "definition_en": "to fasten or close securely",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "seal",
+        "vs_es": "seals",
+        "v2": "sealed",
+        "v3": "sealed",
+        "ving": "sealing"
+      },
+      "examples": [
+        {
+          "en": "Use reinforced tape to seal all heavy export cartons.",
+          "vi": "Hãy dùng băng keo gia cường để dán kín mọi thùng hàng xuất khẩu nặng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “niêm phong; dán kín” gắn với ví dụ công sở."
+    },
+    {
+      "id": "seat-assignment-n",
+      "word": "seat assignment",
+      "phonetic": {
+        "us": "/siːt əˈsaɪn.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "số ghế được chỉ định",
+          "definition_en": "the designated seat number allocated to a passenger on a flight, train, or conference hall",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "AIRPORT",
+        "EVENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Passengers can view or change their seat assignment twenty-four hours prior to departure.",
+          "vi": "Hành khách có thể xem hoặc đổi số ghế được chỉ định hai mươi bốn giờ trước giờ khởi hành.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "confirm seat assignment",
+        "boarding pass seat assignment",
+        "change seat assignment"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "section-n",
       "word": "section",
       "cefr_level": "A1",
@@ -580,6 +1195,40 @@
       ]
     },
     {
+      "id": "secure-adj",
+      "word": "secure",
+      "phonetic": {
+        "us": "/sɪˈkjʊr/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "an toàn; bảo mật",
+          "definition_en": "fixed or fastened so as not to give way, become loose, or be lost",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Store backup drives inside the secure server room.",
+          "vi": "Lưu trữ ổ sao lưu bên trong phòng máy chủ bảo mật.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “an toàn; bảo mật” gắn với ví dụ công sở."
+    },
+    {
       "id": "security-n",
       "word": "security",
       "phonetic": {
@@ -616,6 +1265,77 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "security-deposit-n",
+      "word": "security deposit",
+      "phonetic": {
+        "us": "/sɪˈkjʊr.ə.ti dɪˈpɑː.zɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tiền đặt cọc bảo đảm",
+          "definition_en": "money paid in advance and held to cover possible damage, unpaid rent, or other obligations, subject to the terms of the agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The landlord will return the security deposit after the office inspection.",
+          "vi": "Chủ nhà sẽ hoàn trả tiền đặt cọc sau khi kiểm tra văn phòng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "refundable security deposit",
+        "pay a security deposit",
+        "security deposit receipt"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "segment-n",
+      "word": "segment",
+      "phonetic": {
+        "us": "/ˈseɡ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phân khúc; đoạn",
+          "definition_en": "each of the parts into which something is divided",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Young professionals represent our fastest-growing customer segment.",
+          "vi": "Nhóm nhân viên trẻ là phân khúc khách hàng tăng trưởng nhanh nhất của chúng tôi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “phân khúc; đoạn” gắn với ví dụ công sở."
     },
     {
       "id": "select-v",
@@ -706,7 +1426,20 @@
       },
       "senses": [
         {
-          "pos": "adj/n",
+          "pos": "adj",
+          "cefr_level": "A2",
+          "meaning_vi": "cấp cao; thâm niên",
+          "definition_en": "having a higher position or more experience",
+          "synonyms": [
+            "experienced",
+            "high-ranking"
+          ],
+          "antonyms": [
+            "junior"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "cấp cao; thâm niên",
           "definition_en": "having a higher position or more experience",
@@ -736,6 +1469,78 @@
         "senior manager",
         "senior position"
       ]
+    },
+    {
+      "id": "sensitive-adj",
+      "word": "sensitive",
+      "phonetic": {
+        "us": "/ˈsen.sə.tɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nhạy cảm; bảo mật",
+          "definition_en": "kept secret or with restrictions on disclosure",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Encrypt sensitive payroll spreadsheets before emailing them.",
+          "vi": "Hãy mã hóa các bảng tính lương nhạy cảm trước khi gửi qua email.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhạy cảm; bảo mật” gắn với ví dụ công sở."
+    },
+    {
+      "id": "separately-adv",
+      "word": "separately",
+      "phonetic": {
+        "us": "/ˈsep.ɚ.ət.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "riêng rẽ; tách biệt",
+          "definition_en": "individually or apart from others rather than together in one group or package",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "HOTEL",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Replacement printer cables are sold separately and are not packed inside the starter box.",
+          "vi": "Dây cáp máy in thay thế được bán riêng rẽ và không đóng gói bên trong hộp bộ khởi đầu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sold separately",
+        "shipped separately",
+        "billed separately"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "service-n",
@@ -779,6 +1584,43 @@
       ]
     },
     {
+      "id": "service-charge-n",
+      "word": "service charge",
+      "phonetic": {
+        "us": "/ˈsɝː.vɪs ˌtʃɑːrdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phí dịch vụ; khoản phí phục vụ",
+          "definition_en": "an additional fee for a service or shared facility, often charged regularly or under an agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The monthly service charge covers cleaning of the shared reception area.",
+          "vi": "Phí dịch vụ hằng tháng bao gồm chi phí vệ sinh khu vực lễ tân dùng chung.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "monthly service charge",
+        "service charge notice",
+        "pay a service charge"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "service-interval-n",
       "word": "service interval",
       "phonetic": {
@@ -815,6 +1657,77 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "service-request-n",
+      "word": "service request",
+      "phonetic": {
+        "us": "/ˈsɜːr.vɪs rɪˈkwest/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "yêu cầu hỗ trợ/yêu cầu dịch vụ",
+          "definition_en": "a recorded request asking a service or maintenance team to address a problem or provide assistance",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Submit a service request if the conference room projector stops working.",
+          "vi": "Hãy gửi yêu cầu hỗ trợ nếu máy chiếu trong phòng hội nghị ngừng hoạt động.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "submit a service request",
+        "service request form",
+        "track a service request"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "session-n",
+      "word": "session",
+      "phonetic": {
+        "us": "/ˈseʃ.ən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phiên họp; buổi đào tạo",
+          "definition_en": "a period devoted to a particular activity",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "EDUCATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The afternoon Q&A session begins at two o'clock.",
+          "vi": "Phiên hỏi đáp buổi chiều bắt đầu lúc hai giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phiên họp; buổi đào tạo” gắn với ví dụ công sở."
     },
     {
       "id": "settle-v",
@@ -913,6 +1826,40 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "sever-v",
+      "word": "sever",
+      "phonetic": {
+        "us": "/ˈsev.ər/",
+        "uk": "/ˈsev.ər/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "cắt đứt (quan hệ/hợp đồng)",
+          "definition_en": "cắt đứt (quan hệ/hợp đồng)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The company severed ties with the unreliable vendor.",
+          "vi": "Công ty cắt đứt quan hệ với nhà cung cấp thiếu uy tín."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'sever ties / relations'.",
+      "verb_forms": {
+        "v1": "sever",
+        "v2": "severed",
+        "v3": "severed",
+        "ving": "severing",
+        "vs": "severs"
+      }
+    },
+    {
       "id": "severance-n",
       "word": "severance",
       "phonetic": {
@@ -951,7 +1898,7 @@
       "id": "severance-pay-n",
       "word": "severance pay",
       "phonetic": {
-        "us": ""
+        "us": "/ˈsev.ər.əns peɪ/"
       },
       "senses": [
         {
@@ -1029,7 +1976,15 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "n",
+          "meaning_vi": "nơi trú ẩn; che chở",
+          "definition_en": "a place that protects people from bad weather",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "nơi trú ẩn; che chở",
           "definition_en": "a place that protects people from bad weather",
           "synonyms": [],
@@ -1150,6 +2105,86 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "shipper-n",
+      "word": "shipper",
+      "phonetic": {
+        "us": "/ˈʃɪp.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bên gửi hàng hoặc đơn vị vận chuyển giao nhận hàng hóa",
+          "definition_en": "a person or company that sends goods or arranges commercial freight transport",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The express shipper guarantees next-morning delivery to major metropolitan hubs.",
+          "vi": "Đơn vị chuyển phát nhanh cam kết giao hàng vào sáng hôm sau tới các trung tâm đô thị lớn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "freight shipper",
+        "commercial shipper",
+        "shipper details"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "shipping-n",
+      "word": "shipping",
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˈʃɪ.pɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "A2",
+          "meaning_vi": "hoạt động vận chuyển",
+          "definition_en": "the commercial transport and delivery of goods from a seller or warehouse to a buyer",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [
+        {
+          "word": "shipment",
+          "pos": "n",
+          "meaning_vi": "lô hàng; việc vận chuyển hàng"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Orders placed before noon qualify for free ground shipping nationwide.",
+          "vi": "Các đơn đặt hàng trước buổi trưa đủ điều kiện được miễn phí vận chuyển đường bộ toàn quốc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "free shipping",
+        "shipping address",
+        "express shipping"
+      ]
+    },
+    {
       "id": "shortage-n",
       "word": "shortage",
       "phonetic": {
@@ -1182,6 +2217,44 @@
         "supply shortage"
       ],
       "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "shortfall-n",
+      "word": "shortfall",
+      "phonetic": {
+        "us": "/ˈʃɔːrt.fɑːl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản thiếu hụt so với mức cần thiết hoặc dự kiến",
+          "definition_en": "an amount by which the available level, amount, or supply is less than what is needed or expected",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The finance team identified a budget shortfall before approving the expansion plan.",
+          "vi": "Bộ phận tài chính phát hiện khoản thiếu hụt ngân sách trước khi phê duyệt kế hoạch mở rộng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "budget shortfall",
+        "funding shortfall",
+        "cover a shortfall"
+      ],
+      "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -1218,6 +2291,80 @@
         "airport shuttle",
         "shuttle bus",
         "shuttle service"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "shuttle-bus-n",
+      "word": "shuttle bus",
+      "phonetic": {
+        "us": "/ˈʃʌt.əl bʌs/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "xe buýt trung chuyển",
+          "definition_en": "a scheduled vehicle operating frequent short-distance trips between hubs such as stations, hotels, and campuses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "TRANSPORT",
+        "HOTEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "An electric shuttle bus leaves the main office entrance every fifteen minutes.",
+          "vi": "Một xe buýt trung chuyển chạy điện rời cổng văn phòng chính mỗi mười lăm phút.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "airport shuttle bus",
+        "complimentary shuttle bus",
+        "shuttle bus stop"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "sick-leave-n",
+      "word": "sick leave",
+      "phonetic": {
+        "us": "/ˈsɪk ˌliːv/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghỉ ốm",
+          "definition_en": "authorized time away from work because an employee is ill or needs medical care",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Employees should notify their supervisor before taking sick leave.",
+          "vi": "Nhân viên nên thông báo cho quản lý trước khi nghỉ ốm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "take sick leave",
+        "paid sick leave",
+        "sick leave request"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
@@ -1379,6 +2526,43 @@
       ]
     },
     {
+      "id": "site-inspection-n",
+      "word": "site inspection",
+      "phonetic": {
+        "us": "/saɪt ɪnˈspek.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc kiểm tra hiện trường/công trường",
+          "definition_en": "an examination of a particular property or construction location to check progress, quality, or compliance",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The project manager will conduct a site inspection before approving the next payment.",
+          "vi": "Quản lý dự án sẽ kiểm tra hiện trường trước khi phê duyệt khoản thanh toán tiếp theo.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "conduct a site inspection",
+        "site inspection report",
+        "schedule a site inspection"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "situation-n",
       "word": "situation",
       "cefr_level": "A2",
@@ -1457,6 +2641,124 @@
         "technical skill",
         "develop a skill"
       ]
+    },
+    {
+      "id": "smoke-detector-n",
+      "word": "smoke detector",
+      "phonetic": {
+        "us": "/ˈsmoʊk dɪˌtek.tɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thiết bị/cảm biến phát hiện khói",
+          "definition_en": "a device that detects smoke and provides an audible or visual warning of a possible fire",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A smoke detector must be tested during the quarterly safety check.",
+          "vi": "Thiết bị phát hiện khói phải được kiểm tra trong đợt kiểm tra an toàn hằng quý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "test a smoke detector",
+        "smoke detector alarm",
+        "install a smoke detector"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "sole-source-adj",
+      "word": "sole-source",
+      "phonetic": {
+        "us": "/ˌsoʊl ˈsɔːrs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thu mua từ nguồn duy nhất (chỉ định thầu)",
+          "definition_en": "characterizing a contract or procurement awarded to a single supplier without open competitive bidding",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The agency justified a sole-source contract because only one manufacturer possessed the specialized technology.",
+          "vi": "Cơ quan đã giải trình hợp đồng chỉ định thầu vì chỉ có duy nhất một nhà sản xuất sở hữu công nghệ chuyên dụng này.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sole-source contract",
+        "sole-source procurement",
+        "sole-source supplier"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "solicit-v",
+      "word": "solicit",
+      "phonetic": {
+        "us": "/səˈlɪs.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "kêu gọi; thu thập ý kiến",
+          "definition_en": "to ask people or organizations for feedback, bids, funding, or support",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "CUSTOMER",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "solicit",
+        "vs_es": "solicits",
+        "v2": "solicited",
+        "v3": "solicited",
+        "ving": "soliciting"
+      },
+      "examples": [
+        {
+          "en": "After the workshop, the training team sent a brief survey to solicit participant feedback.",
+          "vi": "Sau hội thảo, nhóm đào tạo đã gửi một khảo sát ngắn để thu thập ý kiến phản hồi của người tham dự.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "solicit feedback",
+        "solicit vendor bids",
+        "solicit customer opinions"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "solicitation-n",
@@ -1668,6 +2970,44 @@
       ]
     },
     {
+      "id": "spacious-adj",
+      "word": "spacious",
+      "phonetic": {
+        "us": "/ˈspeɪ.ʃəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "rộng rãi; thoáng đãng",
+          "definition_en": "large and having plenty of room to move around comfortably",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "HOTEL",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The renovated convention hall features spacious breakout rooms suitable for parallel workshops.",
+          "vi": "Trung tâm hội nghị mới cải tạo có các phòng thảo luận nhóm rộng rãi phù hợp cho các chuyên đề song song.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "spacious office",
+        "spacious conference room",
+        "spacious lobby"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "specific-adj",
       "word": "specific",
       "cefr_level": "B1",
@@ -1839,6 +3179,81 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "sponsorship-n",
+      "word": "sponsorship",
+      "phonetic": {
+        "us": "/ˈspɑːn.sɚ.ʃɪp/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản tài trợ tài chính hoặc sự bảo trợ cho sự kiện hay chương trình",
+          "definition_en": "financial support given by a company for an event, team, or public activity",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "EVENT",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Corporate sponsorship covered venue rental costs for the regional career exposition.",
+          "vi": "Khoản tài trợ của doanh nghiệp đã chi trả toàn bộ tiền thuê địa điểm cho hội chợ việc làm khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "corporate sponsorship",
+        "sponsorship package",
+        "secure sponsorship"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "sprinkler-n",
+      "word": "sprinkler",
+      "phonetic": {
+        "us": "/ˈsprɪŋ.kəl.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đầu phun nước; vòi phun tự động",
+          "definition_en": "a device or system that sprays water through one or more heads, commonly for landscape irrigation or automatic fire suppression",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The building's sprinkler system will be tested after the office closes.",
+          "vi": "Hệ thống phun nước chữa cháy của tòa nhà sẽ được kiểm tra sau khi văn phòng đóng cửa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sprinkler system",
+        "sprinkler inspection",
+        "sprinkler maintenance"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "square-footage-n",
       "word": "square footage",
       "cefr_level": "B2",
@@ -1880,7 +3295,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A1",
+          "meaning_vi": "nhân viên; bố trí nhân sự",
+          "definition_en": "the people who work for an organization",
+          "synonyms": [
+            "personnel",
+            "employees"
+          ],
+          "antonyms": [
+            "management"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A1",
           "meaning_vi": "nhân viên; bố trí nhân sự",
           "definition_en": "the people who work for an organization",
@@ -1955,6 +3383,33 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "stagnant-adj",
+      "word": "stagnant",
+      "phonetic": {
+        "us": "/ˈstæɡ.nənt/",
+        "uk": "/ˈstæɡ.nənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "trì trệ, không tăng trưởng",
+          "definition_en": "trì trệ, không tăng trưởng"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Retail sales remained stagnant in the first quarter.",
+          "vi": "Doanh số bán lẻ vẫn trì trệ trong quý đầu tiên."
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Hay đi với 'sales / growth / market'."
+    },
+    {
       "id": "stakeholder-n",
       "word": "stakeholder",
       "phonetic": {
@@ -1999,7 +3454,20 @@
       },
       "senses": [
         {
-          "pos": "n/adj",
+          "pos": "n",
+          "cefr_level": "A2",
+          "meaning_vi": "tiêu chuẩn; tiêu chuẩn hóa",
+          "definition_en": "a level of quality that is considered acceptable",
+          "synonyms": [
+            "criterion",
+            "benchmark"
+          ],
+          "antonyms": [
+            "substandard"
+          ]
+        },
+        {
+          "pos": "adj",
           "cefr_level": "A2",
           "meaning_vi": "tiêu chuẩn; tiêu chuẩn hóa",
           "definition_en": "a level of quality that is considered acceptable",
@@ -2029,6 +3497,50 @@
         "quality standard",
         "standard procedure"
       ]
+    },
+    {
+      "id": "standardize-v",
+      "word": "standardize",
+      "phonetic": {
+        "us": "/ˈstæn.dɚ.daɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chuẩn hóa quy trình, biểu mẫu hoặc thông số kỹ thuật theo cùng một chuẩn",
+          "definition_en": "to make processes, forms, or specifications follow one uniform standard",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "standardize",
+        "vs_es": "standardizes",
+        "v2": "standardized",
+        "v3": "standardized",
+        "ving": "standardizing"
+      },
+      "examples": [
+        {
+          "en": "Operations managers aim to standardize invoice templates across all seven subsidiaries.",
+          "vi": "Các quản lý vận hành hướng tới chuẩn hóa mẫu hóa đơn trên toàn bộ bảy công ty con.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "standardize procedures",
+        "standardize formats",
+        "standardize reporting"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "statement-n",
@@ -2070,6 +3582,43 @@
       ]
     },
     {
+      "id": "stevedore-n",
+      "word": "stevedore",
+      "phonetic": {
+        "us": "/ˈstiː.və.dɔːr/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "công nhân hoặc doanh nghiệp bốc dỡ hàng cảng",
+          "definition_en": "a person or firm employed at a dock to load and unload cargo from ships",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The terminal operator hired additional stevedores to handle the surge in container volume.",
+          "vi": "Đơn vị vận hành bến cảng đã thuê thêm công nhân bốc dỡ để xử lý lượng hàng container tăng đột biến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "stevedore company",
+        "hire stevedores",
+        "port stevedore crew"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "steward-n",
       "word": "steward",
       "phonetic": {
@@ -2108,6 +3657,114 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "stipend-n",
+      "word": "stipend",
+      "phonetic": {
+        "us": "/ˈstaɪ.pend/",
+        "uk": "/ˈstaɪ.pend/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "tiền trợ cấp cố định (thực tập/đi lại)",
+          "definition_en": "tiền trợ cấp cố định (thực tập/đi lại)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Interns receive a monthly housing stipend.",
+          "vi": "Thực tập sinh nhận khoản trợ cấp nhà ở hàng tháng."
+        }
+      ],
+      "topics": [
+        "HR",
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Khác 'salary', 'stipend' là khoản hỗ trợ cố định."
+    },
+    {
+      "id": "stipulate-v",
+      "word": "stipulate",
+      "phonetic": {
+        "us": "/ˈstɪp.jə.leɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "quy định rõ trong hợp đồng; giao kèo",
+          "definition_en": "to state clearly and firmly that something must be done as a necessary condition of an agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "stipulate",
+        "vs_es": "stipulates",
+        "v2": "stipulated",
+        "v3": "stipulated",
+        "ving": "stipulating"
+      },
+      "examples": [
+        {
+          "en": "The commercial lease stipulates that the tenant is responsible for regular air conditioning maintenance.",
+          "vi": "Hợp đồng thuê mặt bằng thương mại quy định rõ rằng bên thuê chịu trách nhiệm bảo dưỡng điều hòa định kỳ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "stipulate that",
+        "as stipulated in the contract",
+        "stipulate conditions"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "stipulation-n",
+      "word": "stipulation",
+      "phonetic": {
+        "us": "/ˌstɪp.jəˈleɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "điều kiện ràng buộc cụ thể được ghi rõ trong hợp đồng hoặc quy định",
+          "definition_en": "a specific rule or condition that must be fulfilled as part of an agreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Loan approval included a clear stipulation limiting additional borrowing until 2028.",
+          "vi": "Văn bản duyệt vay bao gồm điều khoản ràng buộc rõ ràng về việc hạn chế vay thêm đến năm 2028.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "contractual stipulation",
+        "strict stipulation",
+        "under the stipulation that"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "stock-v",
       "word": "stock",
       "cefr_level": "A2",
@@ -2117,7 +3774,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "hàng tồn kho; cổ phiếu",
+          "definition_en": "goods kept for sale or shares in a company",
+          "synonyms": [
+            "inventory",
+            "supply"
+          ],
+          "antonyms": [
+            "shortage"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "hàng tồn kho; cổ phiếu",
           "definition_en": "goods kept for sale or shares in a company",
@@ -2224,6 +3894,44 @@
         "stockout risk",
         "prevent a stockout",
         "stockout rate"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "stockpile-n",
+      "word": "stockpile",
+      "phonetic": {
+        "us": "/ˈstɑːk.paɪl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lượng hàng hóa hoặc vật tư dự trữ lớn phòng khi thiếu hụt",
+          "definition_en": "a large reserve supply of raw materials or goods stored for future use",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Factories built a three-week stockpile of aluminum sheets ahead of port maintenance.",
+          "vi": "Các nhà máy đã dự trữ lượng nhôm tấm đủ dùng trong ba tuần trước kỳ bảo trì cảng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "emergency stockpile",
+        "maintain a stockpile",
+        "inventory stockpile"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
@@ -2340,6 +4048,125 @@
       ]
     },
     {
+      "id": "streamline-v",
+      "word": "streamline",
+      "phonetic": {
+        "us": "/ˈstriːm.laɪn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tinh giản; hợp lý hóa quy trình",
+          "definition_en": "to make an organization, system, or process simpler, faster, and more efficient",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TECHNOLOGY",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "streamline",
+        "vs_es": "streamlines",
+        "v2": "streamlined",
+        "v3": "streamlined",
+        "ving": "streamlining"
+      },
+      "examples": [
+        {
+          "en": "Installing barcode scanners helped the distribution warehouse streamline its daily parcel sorting.",
+          "vi": "Việc lắp đặt máy quét mã vạch đã giúp kho phân phối tinh giản quy trình phân loại bưu kiện hằng ngày.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "streamline operations",
+        "streamline the approval process",
+        "streamline workflow"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "stringent-adj",
+      "word": "stringent",
+      "phonetic": {
+        "us": "/ˈstrɪn.dʒənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nghiêm ngặt; khắt khe",
+          "definition_en": "very strict, precise, and strictly enforced regarding standards or regulations",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "QUALITY",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Lenders enforce stringent credit checks before approving commercial loans for newly founded firms.",
+          "vi": "Các tổ chức cho vay áp dụng kiểm tra tín dụng nghiêm ngặt trước khi phê duyệt khoản vay thương mại cho doanh nghiệp mới thành lập.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "stringent regulations",
+        "stringent quality standards",
+        "stringent requirements"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "structural-damage-n",
+      "word": "structural damage",
+      "phonetic": {
+        "us": "/ˈstrʌk.tʃər.əl ˈdæm.ɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hư hại kết cấu công trình",
+          "definition_en": "physical harm or deformation affecting a building's load-bearing elements or other structural components",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Engineers found structural damage in a support beam near the loading bay.",
+          "vi": "Các kỹ sư phát hiện hư hại kết cấu tại một dầm chịu lực gần khu vực bốc dỡ hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "assess structural damage",
+        "structural damage report",
+        "repair structural damage"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "subcontract-v",
       "word": "subcontract",
       "phonetic": {
@@ -2347,7 +4174,15 @@
       },
       "senses": [
         {
-          "pos": "v/n",
+          "pos": "v",
+          "meaning_vi": "giao thầu phụ; hợp đồng thầu phụ",
+          "definition_en": "to pay another company to do part of a contract",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "n",
           "meaning_vi": "giao thầu phụ; hợp đồng thầu phụ",
           "definition_en": "to pay another company to do part of a contract",
           "synonyms": [],
@@ -2474,6 +4309,49 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "submission-n",
+      "word": "submission",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/səb.ˈmɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "sự đệ trình; bài nộp",
+          "definition_en": "the act of handing in a document, bid, or report for review, or the item handed in",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "BUSINESS"
+      ],
+      "word_family": [
+        {
+          "word": "submit",
+          "pos": "v",
+          "meaning_vi": "nộp; trình; đệ trình"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Online grant submission closes promptly at five o'clock this Friday.",
+          "vi": "Cổng nộp hồ sơ tài trợ trực tuyến sẽ đóng đúng năm giờ chiều thứ Sáu tuần này.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "proposal submission",
+        "timely submission",
+        "submission deadline"
+      ]
     },
     {
       "id": "submit-v",
@@ -2689,6 +4567,50 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "subsidize-v",
+      "word": "subsidize",
+      "phonetic": {
+        "us": "/ˈsʌb.sə.daɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trợ cấp; hỗ trợ chi phí",
+          "definition_en": "to pay part of the cost of something so that the price stays lower for users or employees",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "subsidize",
+        "vs_es": "subsidizes",
+        "v2": "subsidized",
+        "v3": "subsidized",
+        "ving": "subsidizing"
+      },
+      "examples": [
+        {
+          "en": "The employer agreed to subsidize monthly rail passes for staff commuting from neighboring towns.",
+          "vi": "Người sử dụng lao động đã đồng ý trợ cấp vé tàu tháng cho nhân viên đi làm từ các thị trấn lân cận.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "subsidize commuting costs",
+        "subsidize employee meals",
+        "subsidize training programs"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "subsidy-n",
       "word": "subsidy",
       "phonetic": {
@@ -2767,6 +4689,44 @@
       ]
     },
     {
+      "id": "substantially-adv",
+      "word": "substantially",
+      "phonetic": {
+        "us": "/səbˈstæn.ʃəl.i/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "đáng kể; về cơ bản",
+          "definition_en": "in a way that is large in degree or importance; mainly",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Operating expenses decreased substantially following the transition to solar energy across regional branch offices.",
+          "vi": "Chi phí vận hành đã giảm đáng kể sau khi chuyển đổi sang sử dụng năng lượng mặt trời tại các văn phòng chi nhánh khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "substantially higher",
+        "decrease substantially",
+        "substantially improved"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "succession-n",
       "word": "succession",
       "phonetic": {
@@ -2801,6 +4761,43 @@
         "order of succession"
       ],
       "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "succession-planning-n",
+      "word": "succession planning",
+      "phonetic": {
+        "us": "/səkˈseʃ.ən ˈplæn.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hoạch định kế nhiệm",
+          "definition_en": "the process of identifying and developing employees to fill senior management or key leadership roles when current leaders leave or retire",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Succession planning helps the company prepare employees for leadership roles.",
+          "vi": "Hoạch định kế nhiệm giúp công ty chuẩn bị nhân sự cho các vị trí lãnh đạo.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "succession planning process",
+        "succession planning strategy",
+        "executive succession planning"
+      ],
+      "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -2986,6 +4983,40 @@
       ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "supersede-v",
+      "word": "supersede",
+      "phonetic": {
+        "us": "/ˌsuː.pərˈsiːd/",
+        "uk": "/ˌsuː.pərˈsiːd/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "thay thế (phiên bản cũ)",
+          "definition_en": "thay thế (phiên bản cũ)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "This manual supersedes all earlier editions.",
+          "vi": "Sổ tay này thay thế mọi ấn bản trước đó."
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Super- (vượt lên) -> bản mới thay thế bản cũ.",
+      "verb_forms": {
+        "v1": "supersede",
+        "v2": "superseded",
+        "v3": "superseded",
+        "ving": "superseding",
+        "vs": "supersedes"
+      }
     },
     {
       "id": "supervise-v",
@@ -3299,7 +5330,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A1",
+          "meaning_vi": "hỗ trợ; sự hỗ trợ",
+          "definition_en": "help or to give help",
+          "synonyms": [
+            "assist",
+            "help"
+          ],
+          "antonyms": [
+            "oppose"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A1",
           "meaning_vi": "hỗ trợ; sự hỗ trợ",
           "definition_en": "help or to give help",
@@ -3369,6 +5413,50 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "surpass-v",
+      "word": "surpass",
+      "phonetic": {
+        "us": "/sɚˈpæs/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "vượt trội; vượt qua mục tiêu",
+          "definition_en": "to do or be better or greater than expected, targeted, or achieved previously",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "surpass",
+        "vs_es": "surpasses",
+        "v2": "surpassed",
+        "v3": "surpassed",
+        "ving": "surpassing"
+      },
+      "examples": [
+        {
+          "en": "Fourth-quarter revenues surpassed the management's ambitious financial forecasts by twelve percent.",
+          "vi": "Doanh thu quý IV đã vượt qua dự báo tài chính đầy tham vọng của ban quản lý mười hai phần trăm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "surpass expectations",
+        "surpass sales targets",
+        "surpass competitors"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "surplus-n",
       "word": "surplus",
       "phonetic": {
@@ -3413,7 +5501,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "khảo sát; cuộc khảo sát",
+          "definition_en": "a set of questions used to collect information",
+          "synonyms": [
+            "questionnaire",
+            "study"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "khảo sát; cuộc khảo sát",
           "definition_en": "a set of questions used to collect information",
@@ -3727,451 +5826,11 @@
       ]
     },
     {
-      "id": "shipping-n",
-      "word": "shipping",
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ˈʃɪ.pɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "A2",
-          "meaning_vi": "hoạt động vận chuyển",
-          "definition_en": "the commercial transport and delivery of goods from a seller or warehouse to a buyer",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "TRANSPORT"
-      ],
-      "word_family": [
-        {
-          "word": "shipment",
-          "pos": "n",
-          "meaning_vi": "lô hàng; việc vận chuyển hàng"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Orders placed before noon qualify for free ground shipping nationwide.",
-          "vi": "Các đơn đặt hàng trước buổi trưa đủ điều kiện được miễn phí vận chuyển đường bộ toàn quốc.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "free shipping",
-        "shipping address",
-        "express shipping"
-      ]
-    },
-    {
-      "id": "submission-n",
-      "word": "submission",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/səb.ˈmɪ.ʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B1",
-          "meaning_vi": "sự đệ trình; bài nộp",
-          "definition_en": "the act of handing in a document, bid, or report for review, or the item handed in",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "OFFICE",
-        "BUSINESS"
-      ],
-      "word_family": [
-        {
-          "word": "submit",
-          "pos": "v",
-          "meaning_vi": "nộp; trình; đệ trình"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Online grant submission closes promptly at five o'clock this Friday.",
-          "vi": "Cổng nộp hồ sơ tài trợ trực tuyến sẽ đóng đúng năm giờ chiều thứ Sáu tuần này.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "proposal submission",
-        "timely submission",
-        "submission deadline"
-      ]
-    },
-    {
-      "id": "safety-inspection-n",
-      "word": "safety inspection",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "việc kiểm tra an toàn",
-          "definition_en": "a formal check of a workplace, building, or operation to identify hazards and assess compliance with safety requirements",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HEALTH",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "A safety inspection is required before the workshop can reopen.",
-          "vi": "Cần kiểm tra an toàn trước khi xưởng có thể mở cửa trở lại.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "conduct a safety inspection",
-        "safety inspection checklist",
-        "pass a safety inspection"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "service-charge-n",
-      "word": "service charge",
-      "phonetic": {
-        "us": "/ˈsɝː.vɪs ˌtʃɑːrdʒ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "phí dịch vụ; khoản phí phục vụ",
-          "definition_en": "an additional fee for a service or shared facility, often charged regularly or under an agreement",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The monthly service charge covers cleaning of the shared reception area.",
-          "vi": "Phí dịch vụ hằng tháng bao gồm chi phí vệ sinh khu vực lễ tân dùng chung.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "monthly service charge",
-        "service charge notice",
-        "pay a service charge"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "service-request-n",
-      "word": "service request",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "yêu cầu hỗ trợ/yêu cầu dịch vụ",
-          "definition_en": "a recorded request asking a service or maintenance team to address a problem or provide assistance",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "OFFICE",
-        "FACILITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Submit a service request if the conference room projector stops working.",
-          "vi": "Hãy gửi yêu cầu hỗ trợ nếu máy chiếu trong phòng hội nghị ngừng hoạt động.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "submit a service request",
-        "service request form",
-        "track a service request"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "site-inspection-n",
-      "word": "site inspection",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "việc kiểm tra hiện trường/công trường",
-          "definition_en": "an examination of a particular property or construction location to check progress, quality, or compliance",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "QUALITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The project manager will conduct a site inspection before approving the next payment.",
-          "vi": "Quản lý dự án sẽ kiểm tra hiện trường trước khi phê duyệt khoản thanh toán tiếp theo.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "conduct a site inspection",
-        "site inspection report",
-        "schedule a site inspection"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "smoke-detector-n",
-      "word": "smoke detector",
-      "phonetic": {
-        "us": "/ˈsmoʊk dɪˌtek.tɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thiết bị/cảm biến phát hiện khói",
-          "definition_en": "a device that detects smoke and provides an audible or visual warning of a possible fire",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "HEALTH"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "A smoke detector must be tested during the quarterly safety check.",
-          "vi": "Thiết bị phát hiện khói phải được kiểm tra trong đợt kiểm tra an toàn hằng quý.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "test a smoke detector",
-        "smoke detector alarm",
-        "install a smoke detector"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "sprinkler-n",
-      "word": "sprinkler",
-      "phonetic": {
-        "us": "/ˈsprɪŋ.kəl.ɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "đầu phun nước; vòi phun tự động",
-          "definition_en": "a device or system that sprays water through one or more heads, commonly for landscape irrigation or automatic fire suppression",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "CONSTRUCTION"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The building's sprinkler system will be tested after the office closes.",
-          "vi": "Hệ thống phun nước chữa cháy của tòa nhà sẽ được kiểm tra sau khi văn phòng đóng cửa.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "sprinkler system",
-        "sprinkler inspection",
-        "sprinkler maintenance"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "structural-damage-n",
-      "word": "structural damage",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hư hại kết cấu công trình",
-          "definition_en": "physical harm or deformation affecting a building's load-bearing elements or other structural components",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION",
-        "REAL_ESTATE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Engineers found structural damage in a support beam near the loading bay.",
-          "vi": "Các kỹ sư phát hiện hư hại kết cấu tại một dầm chịu lực gần khu vực bốc dỡ hàng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "assess structural damage",
-        "structural damage report",
-        "repair structural damage"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "sales-forecast-n",
-      "word": "sales forecast",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "dự báo doanh số bán hàng",
-          "definition_en": "an analytical projection of expected revenue or unit volume over a future selling period",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "MARKETING",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Strong pre-orders prompted management to raise the fourth-quarter sales forecast.",
-          "vi": "Lượng đặt trước cao đã thúc đẩy ban giám đốc nâng mức dự báo doanh số quý bốn.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "quarterly sales forecast",
-        "revise the sales forecast",
-        "sales forecast accuracy"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "seat-assignment-n",
-      "word": "seat assignment",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "số ghế được chỉ định",
-          "definition_en": "the designated seat number allocated to a passenger on a flight, train, or conference hall",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "AIRPORT",
-        "EVENT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Passengers can view or change their seat assignment twenty-four hours prior to departure.",
-          "vi": "Hành khách có thể xem hoặc đổi số ghế được chỉ định hai mươi bốn giờ trước giờ khởi hành.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "confirm seat assignment",
-        "boarding pass seat assignment",
-        "change seat assignment"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "shuttle-bus-n",
-      "word": "shuttle bus",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "xe buýt trung chuyển",
-          "definition_en": "a scheduled vehicle operating frequent short-distance trips between hubs such as stations, hotels, and campuses",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "A2"
-        }
-      ],
-      "topics": [
-        "TRANSPORT",
-        "HOTEL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "An electric shuttle bus leaves the main office entrance every fifteen minutes.",
-          "vi": "Một xe buýt trung chuyển chạy điện rời cổng văn phòng chính mỗi mười lăm phút.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "airport shuttle bus",
-        "complimentary shuttle bus",
-        "shuttle bus stop"
-      ],
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "system-backup-n",
       "word": "system backup",
-      "phonetic": {},
+      "phonetic": {
+        "us": "/ˈsɪs.təm ˈbæk.ʌp/"
+      },
       "senses": [
         {
           "pos": "n",
@@ -4204,942 +5863,621 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "sole-source-adj",
-      "word": "sole-source",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thu mua từ nguồn duy nhất (chỉ định thầu)",
-          "definition_en": "characterizing a contract or procurement awarded to a single supplier without open competitive bidding",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "PURCHASING",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The agency justified a sole-source contract because only one manufacturer possessed the specialized technology.",
-          "vi": "Cơ quan đã giải trình hợp đồng chỉ định thầu vì chỉ có duy nhất một nhà sản xuất sở hữu công nghệ chuyên dụng này.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "sole-source contract",
-        "sole-source procurement",
-        "sole-source supplier"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "stevedore-n",
-      "word": "stevedore",
+      "id": "saturate-v",
+      "word": "saturate",
       "phonetic": {
-        "us": "/ˈstiː.və.dɔːr/"
+        "us": "/ˈsætʃəreɪt/",
+        "uk": "/ˈsætʃəreɪt/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "công nhân hoặc doanh nghiệp bốc dỡ hàng cảng",
-          "definition_en": "a person or firm employed at a dock to load and unload cargo from ships",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "verb",
+          "meaning_vi": "bão hòa (thị trường)",
+          "definition_en": "Cause to become thoroughly soaked or full."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Budget cafes have saturated downtown.",
+          "vi": "Quán cà phê giá rẻ đã bão hòa khu trung tâm."
         }
       ],
       "topics": [
-        "SHIPPING",
-        "TRANSPORT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The terminal operator hired additional stevedores to handle the surge in container volume.",
-          "vi": "Đơn vị vận hành bến cảng đã thuê thêm công nhân bốc dỡ để xử lý lượng hàng container tăng đột biến.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "stevedore company",
-        "hire stevedores",
-        "port stevedore crew"
+        "MARKETING"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Saturated market.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "safety-stock-n",
-      "word": "safety stock",
-      "phonetic": {},
+      "id": "scarcity-n",
+      "word": "scarcity",
+      "phonetic": {
+        "us": "/ˈskeərsəti/",
+        "uk": "/ˈskeərsəti/"
+      },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "lượng hàng tồn kho an toàn",
-          "definition_en": "extra inventory kept to reduce the risk of running out of goods when demand rises or deliveries are delayed",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "noun",
+          "meaning_vi": "sự khan hiếm",
+          "definition_en": "The state of being scarce or in short supply."
         }
       ],
-      "topics": [
-        "PURCHASING",
-        "SHIPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "The warehouse increased its safety stock to protect against supply delays.",
-          "vi": "Kho đã tăng lượng hàng tồn kho an toàn để phòng ngừa việc giao hàng bị chậm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "maintain safety stock",
-        "safety stock level",
-        "safety stock inventory"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "security-deposit-n",
-      "word": "security deposit",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "tiền đặt cọc bảo đảm",
-          "definition_en": "money paid in advance and held to cover possible damage, unpaid rent, or other obligations, subject to the terms of the agreement",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "en": "Chip scarcity slowed laptop assembly.",
+          "vi": "Khan hiếm chip làm chậm lắp ráp laptop."
         }
       ],
       "topics": [
-        "REAL_ESTATE",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Scarcity of + nguyên liệu.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "seize-v",
+      "word": "seize",
+      "phonetic": {
+        "us": "/siːz/",
+        "uk": "/siːz/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "nắm bắt (cơ hội); tịch thu",
+          "definition_en": "Take hold of suddenly and forcibly."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We must seize this export opportunity.",
+          "vi": "Chúng ta phải nắm bắt cơ hội xuất khẩu này."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Seize an opportunity.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "shrewd-a",
+      "word": "shrewd",
+      "phonetic": {
+        "us": "/ʃruːd/",
+        "uk": "/ʃruːd/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "sắc sảo, khôn ngoan (kinh doanh)",
+          "definition_en": "Having or showing sharp powers of judgment."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She made a shrewd real estate purchase.",
+          "vi": "Cô ấy thực hiện thương vụ bất động sản khôn ngoan."
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Shrewd investor/move.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "simulate-v",
+      "word": "simulate",
+      "phonetic": {
+        "us": "/ˈsɪmjuleɪt/",
+        "uk": "/ˈsɪmjuleɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "mô phỏng",
+          "definition_en": "Imitate the appearance or character of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Software simulates peak server traffic.",
+          "vi": "Phần mềm mô phỏng lưu lượng máy chủ cao điểm."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Simulate + conditions/load.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "simultaneous-a",
+      "word": "simultaneous",
+      "phonetic": {
+        "us": "/ˌsɪməlˈteɪniəs/",
+        "uk": "/ˌsɪməlˈteɪniəs/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "đồng thời, cùng lúc",
+          "definition_en": "Occurring, operating, or done at the same time."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The app launches in simultaneous markets.",
+          "vi": "Ứng dụng ra mắt đồng thời tại các thị trường."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Simultaneous translation/release.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "skeptical-a",
+      "word": "skeptical",
+      "phonetic": {
+        "us": "/ˈskeptɪkəl/",
+        "uk": "/ˈskeptɪkəl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "hoài nghi, nghi ngờ",
+          "definition_en": "Not easily convinced; having doubts."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Investors were skeptical of the forecast.",
+          "vi": "Nhà đầu tư hoài nghi về bản dự báo."
+        }
+      ],
+      "topics": [
         "FINANCE"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The landlord will return the security deposit after the office inspection.",
-          "vi": "Chủ nhà sẽ hoàn trả tiền đặt cọc sau khi kiểm tra văn phòng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "refundable security deposit",
-        "pay a security deposit",
-        "security deposit receipt"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "B2",
+      "tips": "Mẹo: Skeptical + ABOUT/OF.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "sick-leave-n",
-      "word": "sick leave",
+      "id": "slack-n",
+      "word": "slack",
       "phonetic": {
-        "us": "/ˈsɪk ˌliːv/"
+        "us": "/slæk/",
+        "uk": "/slæk/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "nghỉ ốm",
-          "definition_en": "authorized time away from work because an employee is ill or needs medical care",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "pos": "noun",
+          "meaning_vi": "sự chùng xuống, giai đoạn ế ẩm",
+          "definition_en": "A spell of inactivity or laziness."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Hiring picks up after the winter slack.",
+          "vi": "Tuyển dụng tăng lại sau giai đoạn trầm lắng mùa đông."
         }
       ],
       "topics": [
-        "HR",
-        "HEALTH"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Employees should notify their supervisor before taking sick leave.",
-          "vi": "Nhân viên nên thông báo cho quản lý trước khi nghỉ ốm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "take sick leave",
-        "paid sick leave",
-        "sick leave request"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "succession-planning-n",
-      "word": "succession planning",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hoạch định kế nhiệm",
-          "definition_en": "the process of identifying and developing employees to fill senior management or key leadership roles when current leaders leave or retire",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "HR",
-        "CAREER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Succession planning helps the company prepare employees for leadership roles.",
-          "vi": "Hoạch định kế nhiệm giúp công ty chuẩn bị nhân sự cho các vị trí lãnh đạo.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "succession planning process",
-        "succession planning strategy",
-        "executive succession planning"
+        "BUSINESS"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Pick up the slack = gánh vác phần việc tồn.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "scrutinize-v",
-      "word": "scrutinize",
+      "id": "sparse-a",
+      "word": "sparse",
       "phonetic": {
-        "us": "/ˈskruː.t̬ən.aɪz/"
+        "us": "/spɑːrs/",
+        "uk": "/spɑːrs/"
       },
       "senses": [
         {
-          "pos": "v",
-          "meaning_vi": "xem xét kỹ lưỡng; thẩm tra",
-          "definition_en": "to examine a document, figure, or proposal very carefully for errors or details",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "adjective",
+          "meaning_vi": "thưa thớt, ít ỏi",
+          "definition_en": "Thinly dispersed or scattered."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Attendance was sparse due to the storm.",
+          "vi": "Người tham dự thưa thớt do bão."
         }
       ],
       "topics": [
-        "FINANCE",
-        "QUALITY",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "scrutinize",
-        "vs_es": "scrutinizes",
-        "v2": "scrutinized",
-        "v3": "scrutinized",
-        "ving": "scrutinizing"
-      },
-      "examples": [
-        {
-          "en": "External auditors will scrutinize every quarterly tax filing before issuing their formal report.",
-          "vi": "Kiểm toán viên độc lập sẽ thẩm tra kỹ lưỡng từng hồ sơ khai thuế quý trước khi phát hành báo cáo chính thức.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "scrutinize financial records",
-        "scrutinize contract terms",
-        "scrutinize a proposal"
+        "EVENT"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Sparse attendance/data.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "solicit-v",
-      "word": "solicit",
+      "id": "spearhead-v",
+      "word": "spearhead",
       "phonetic": {
-        "us": "/səˈlɪs.ɪt/"
+        "us": "/ˈspɪərhed/",
+        "uk": "/ˈspɪərhed/"
       },
       "senses": [
         {
-          "pos": "v",
-          "meaning_vi": "kêu gọi; thu thập ý kiến",
-          "definition_en": "to ask people or organizations for feedback, bids, funding, or support",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "dẫn đầu, tiên phong (chiến dịch)",
+          "definition_en": "Lead an attack or movement."
         }
       ],
-      "topics": [
-        "MARKETING",
-        "CUSTOMER",
-        "PURCHASING"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "solicit",
-        "vs_es": "solicits",
-        "v2": "solicited",
-        "v3": "solicited",
-        "ving": "soliciting"
-      },
       "examples": [
         {
-          "en": "After the workshop, the training team sent a brief survey to solicit participant feedback.",
-          "vi": "Sau hội thảo, nhóm đào tạo đã gửi một khảo sát ngắn để thu thập ý kiến phản hồi của người tham dự.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "solicit feedback",
-        "solicit vendor bids",
-        "solicit customer opinions"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "streamline-v",
-      "word": "streamline",
-      "phonetic": {
-        "us": "/ˈstriːm.laɪn/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tinh giản; hợp lý hóa quy trình",
-          "definition_en": "to make an organization, system, or process simpler, faster, and more efficient",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "en": "Ms. Lin will spearhead our green drive.",
+          "vi": "Cô Lin sẽ dẫn đầu chiến dịch xanh của chúng ta."
         }
       ],
       "topics": [
-        "OFFICE",
-        "TECHNOLOGY",
-        "SHIPPING"
+        "ENVIRONMENT"
       ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "streamline",
-        "vs_es": "streamlines",
-        "v2": "streamlined",
-        "v3": "streamlined",
-        "ving": "streamlining"
+      "cefr_level": "C1",
+      "tips": "Mẹo: Spearhead + initiative/project.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "speculate-v",
+      "word": "speculate",
+      "phonetic": {
+        "us": "/ˈspekjuleɪt/",
+        "uk": "/ˈspekjuleɪt/"
       },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "suy đoán; đầu cơ",
+          "definition_en": "Form a theory without firm evidence."
+        }
+      ],
       "examples": [
         {
-          "en": "Installing barcode scanners helped the distribution warehouse streamline its daily parcel sorting.",
-          "vi": "Việc lắp đặt máy quét mã vạch đã giúp kho phân phối tinh giản quy trình phân loại bưu kiện hằng ngày.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "streamline operations",
-        "streamline the approval process",
-        "streamline workflow"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "subsidize-v",
-      "word": "subsidize",
-      "phonetic": {
-        "us": "/ˈsʌb.sə.daɪz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "trợ cấp; hỗ trợ chi phí",
-          "definition_en": "to pay part of the cost of something so that the price stays lower for users or employees",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "en": "Analysts speculate rates may fall soon.",
+          "vi": "Chuyên viên dự đoán lãi suất có thể sớm giảm."
         }
       ],
       "topics": [
-        "FINANCE",
-        "HR",
-        "TRANSPORT"
+        "FINANCE"
       ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "subsidize",
-        "vs_es": "subsidizes",
-        "v2": "subsidized",
-        "v3": "subsidized",
-        "ving": "subsidizing"
+      "cefr_level": "B2",
+      "tips": "Mẹo: Speculate + about/that.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "staunch-a",
+      "word": "staunch",
+      "phonetic": {
+        "us": "/stɔːntʃ/",
+        "uk": "/stɔːntʃ/"
       },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "kiên định, trung thành",
+          "definition_en": "Loyal and committed in attitude."
+        }
+      ],
       "examples": [
         {
-          "en": "The employer agreed to subsidize monthly rail passes for staff commuting from neighboring towns.",
-          "vi": "Người sử dụng lao động đã đồng ý trợ cấp vé tàu tháng cho nhân viên đi làm từ các thị trấn lân cận.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "subsidize commuting costs",
-        "subsidize employee meals",
-        "subsidize training programs"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "spacious-adj",
-      "word": "spacious",
-      "phonetic": {
-        "us": "/ˈspeɪ.ʃəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "rộng rãi; thoáng đãng",
-          "definition_en": "large and having plenty of room to move around comfortably",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "en": "He is a staunch supporter of remote work.",
+          "vi": "Anh ấy là người ủng hộ kiên định làm việc từ xa."
         }
       ],
       "topics": [
-        "REAL_ESTATE",
-        "HOTEL",
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Staunch advocate/supporter.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "stifle-v",
+      "word": "stifle",
+      "phonetic": {
+        "us": "/ˈstaɪfəl/",
+        "uk": "/ˈstaɪfəl/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "kìm hãm, bóp nghẹt (sáng tạo)",
+          "definition_en": "Restrain a reaction or stop oneself acting."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Excessive rules stifle team innovation.",
+          "vi": "Quá nhiều quy tắc kìm hãm đổi mới."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Stifle + creativity/growth.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "stimulate-v",
+      "word": "stimulate",
+      "phonetic": {
+        "us": "/ˈstɪmjuleɪt/",
+        "uk": "/ˈstɪmjuleɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "kích thích, thúc đẩy",
+          "definition_en": "Raise levels of activity or interest."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Zero-interest loans stimulate car sales.",
+          "vi": "Vay lãi suất 0% kích thích doanh số ô tô."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Stimulate + demand/economy.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "strive-v",
+      "word": "strive",
+      "phonetic": {
+        "us": "/straɪv/",
+        "uk": "/straɪv/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "phấn đấu, nỗ lực hết mình",
+          "definition_en": "Make great efforts to achieve something."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We strive to answer tickets within an hour.",
+          "vi": "Chúng tôi nỗ lực trả lời yêu cầu trong một giờ."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Strive + TO V0 / FOR.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "subordinate-n",
+      "word": "subordinate",
+      "phonetic": {
+        "us": "/səˈbɔːrdɪnət/",
+        "uk": "/səˈbɔːrdɪnət/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "nhân viên cấp dưới",
+          "definition_en": "A person under the authority or control of another."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Managers must coach their subordinates.",
+          "vi": "Quản lý phải hướng dẫn nhân viên cấp dưới."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Subordinate = junior staff.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "substantiate-v",
+      "word": "substantiate",
+      "phonetic": {
+        "us": "/səbˈstænʃieɪt/",
+        "uk": "/səbˈstænʃieɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "chứng minh bằng chứng cứ",
+          "definition_en": "Provide evidence to support or prove the truth of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Provide receipts to substantiate claims.",
+          "vi": "Cung cấp hóa đơn để chứng minh khoản chi."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Substantiate + claim/report.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "succinct-a",
+      "word": "succinct",
+      "phonetic": {
+        "us": "/səkˈsɪŋkt/",
+        "uk": "/səkˈsɪŋkt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "ngắn gọn, cô đọng",
+          "definition_en": "Briefly and clearly expressed."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Keep executive memos succinct.",
+          "vi": "Giữ thông báo điều hành thật cô đọng."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Đồng nghĩa concise.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "suffice-v",
+      "word": "suffice",
+      "phonetic": {
+        "us": "/səˈfaɪs/",
+        "uk": "/səˈfaɪs/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "đủ dùng, đáp ứng đủ",
+          "definition_en": "Be enough or adequate."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A digital receipt will suffice for returns.",
+          "vi": "Biên lai điện tử là đủ để đổi trả hàng."
+        }
+      ],
+      "topics": [
+        "SHOPPING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Will suffice = will be enough.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "superficial-a",
+      "word": "superficial",
+      "phonetic": {
+        "us": "/ˌsuːpərˈfɪʃəl/",
+        "uk": "/ˌsuːpərˈfɪʃəl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "bề mặt, nông cạn",
+          "definition_en": "Existing or occurring at or on the surface."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Only superficial scratches appeared on the crate.",
+          "vi": "Chỉ có vết xước bề mặt trên thùng hàng."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Superficial damage/review.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "suppress-v",
+      "word": "suppress",
+      "phonetic": {
+        "us": "/səˈpres/",
+        "uk": "/səˈpres/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "kìm nén, ngăn chặn",
+          "definition_en": "Forcibly put an end to or prevent dissemination."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Acoustic panels suppress office noise.",
+          "vi": "Tấm tiêu âm giảm tiếng ồn văn phòng."
+        }
+      ],
+      "topics": [
         "FACILITY"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The renovated convention hall features spacious breakout rooms suitable for parallel workshops.",
-          "vi": "Trung tâm hội nghị mới cải tạo có các phòng thảo luận nhóm rộng rãi phù hợp cho các chuyên đề song song.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "spacious office",
-        "spacious conference room",
-        "spacious lobby"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "C1",
+      "tips": "Mẹo: Suppress + noise/data.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "stringent-adj",
-      "word": "stringent",
+      "id": "susceptible-a",
+      "word": "susceptible",
       "phonetic": {
-        "us": "/ˈstrɪn.dʒənt/"
+        "us": "/səˈseptəbəl/",
+        "uk": "/səˈseptəbəl/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "meaning_vi": "nghiêm ngặt; khắt khe",
-          "definition_en": "very strict, precise, and strictly enforced regarding standards or regulations",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "adjective",
+          "meaning_vi": "dễ bị tổn thương/ảnh hưởng",
+          "definition_en": "Likely or liable to be influenced or harmed by."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Unencrypted drives are susceptible to leaks.",
+          "vi": "Ổ đĩa chưa mã hóa dễ bị rò rỉ dữ liệu."
         }
       ],
       "topics": [
-        "LEGAL",
-        "QUALITY",
-        "BANKING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Lenders enforce stringent credit checks before approving commercial loans for newly founded firms.",
-          "vi": "Các tổ chức cho vay áp dụng kiểm tra tín dụng nghiêm ngặt trước khi phê duyệt khoản vay thương mại cho doanh nghiệp mới thành lập.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "stringent regulations",
-        "stringent quality standards",
-        "stringent requirements"
+        "TECHNOLOGY"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "separately-adv",
-      "word": "separately",
-      "phonetic": {
-        "us": "/ˈsep.ɚ.ət.li/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "meaning_vi": "riêng rẽ; tách biệt",
-          "definition_en": "individually or apart from others rather than together in one group or package",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "HOTEL",
-        "PURCHASING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Replacement printer cables are sold separately and are not packed inside the starter box.",
-          "vi": "Dây cáp máy in thay thế được bán riêng rẽ và không đóng gói bên trong hộp bộ khởi đầu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "sold separately",
-        "shipped separately",
-        "billed separately"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "stipulate-v",
-      "word": "stipulate",
-      "phonetic": {
-        "us": "/ˈstɪp.jə.leɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "quy định rõ trong hợp đồng; giao kèo",
-          "definition_en": "to state clearly and firmly that something must be done as a necessary condition of an agreement",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "BUSINESS",
-        "PURCHASING"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "stipulate",
-        "vs_es": "stipulates",
-        "v2": "stipulated",
-        "v3": "stipulated",
-        "ving": "stipulating"
-      },
-      "examples": [
-        {
-          "en": "The commercial lease stipulates that the tenant is responsible for regular air conditioning maintenance.",
-          "vi": "Hợp đồng thuê mặt bằng thương mại quy định rõ rằng bên thuê chịu trách nhiệm bảo dưỡng điều hòa định kỳ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "stipulate that",
-        "as stipulated in the contract",
-        "stipulate conditions"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "surpass-v",
-      "word": "surpass",
-      "phonetic": {
-        "us": "/sɚˈpæs/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "vượt trội; vượt qua mục tiêu",
-          "definition_en": "to do or be better or greater than expected, targeted, or achieved previously",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "FINANCE",
-        "MARKETING"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "surpass",
-        "vs_es": "surpasses",
-        "v2": "surpassed",
-        "v3": "surpassed",
-        "ving": "surpassing"
-      },
-      "examples": [
-        {
-          "en": "Fourth-quarter revenues surpassed the management's ambitious financial forecasts by twelve percent.",
-          "vi": "Doanh thu quý IV đã vượt qua dự báo tài chính đầy tham vọng của ban quản lý mười hai phần trăm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "surpass expectations",
-        "surpass sales targets",
-        "surpass competitors"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "substantially-adv",
-      "word": "substantially",
-      "phonetic": {
-        "us": "/səbˈstæn.ʃəl.i/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "meaning_vi": "đáng kể; về cơ bản",
-          "definition_en": "in a way that is large in degree or importance; mainly",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS",
-        "MARKETING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Operating expenses decreased substantially following the transition to solar energy across regional branch offices.",
-          "vi": "Chi phí vận hành đã giảm đáng kể sau khi chuyển đổi sang sử dụng năng lượng mặt trời tại các văn phòng chi nhánh khu vực.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "substantially higher",
-        "decrease substantially",
-        "substantially improved"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "shortfall-n",
-      "word": "shortfall",
-      "phonetic": {
-        "us": "/ˈʃɔːrt.fɑːl/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "khoản thiếu hụt so với mức cần thiết hoặc dự kiến",
-          "definition_en": "an amount by which the available level, amount, or supply is less than what is needed or expected",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS",
-        "PURCHASING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The finance team identified a budget shortfall before approving the expansion plan.",
-          "vi": "Bộ phận tài chính phát hiện khoản thiếu hụt ngân sách trước khi phê duyệt kế hoạch mở rộng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "budget shortfall",
-        "funding shortfall",
-        "cover a shortfall"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "safeguard-n",
-      "word": "safeguard",
-      "phonetic": {
-        "us": "/ˈseɪf.ɡɑːrd/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "biện pháp phòng ngừa hoặc cơ chế bảo vệ nhằm tránh rủi ro thiệt hại",
-          "definition_en": "a rule, device, or procedure designed to prevent damage, loss, or unauthorized access",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HEALTH",
-        "TECHNOLOGY",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Encrypted backups serve as a vital safeguard against accidental payroll data deletion.",
-          "vi": "Bản sao lưu được mã hóa đóng vai trò biện pháp bảo vệ thiết yếu trước nguy cơ xóa nhầm dữ liệu lương.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "privacy safeguard",
-        "built-in safeguard",
-        "regulatory safeguard"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "shipper-n",
-      "word": "shipper",
-      "phonetic": {
-        "us": "/ˈʃɪp.ɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "bên gửi hàng hoặc đơn vị vận chuyển giao nhận hàng hóa",
-          "definition_en": "a person or company that sends goods or arranges commercial freight transport",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "TRANSPORT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The express shipper guarantees next-morning delivery to major metropolitan hubs.",
-          "vi": "Đơn vị chuyển phát nhanh cam kết giao hàng vào sáng hôm sau tới các trung tâm đô thị lớn.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "freight shipper",
-        "commercial shipper",
-        "shipper details"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "sponsorship-n",
-      "word": "sponsorship",
-      "phonetic": {
-        "us": "/ˈspɑːn.sɚ.ʃɪp/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "khoản tài trợ tài chính hoặc sự bảo trợ cho sự kiện hay chương trình",
-          "definition_en": "financial support given by a company for an event, team, or public activity",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "MARKETING",
-        "EVENT",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Corporate sponsorship covered venue rental costs for the regional career exposition.",
-          "vi": "Khoản tài trợ của doanh nghiệp đã chi trả toàn bộ tiền thuê địa điểm cho hội chợ việc làm khu vực.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "corporate sponsorship",
-        "sponsorship package",
-        "secure sponsorship"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "standardize-v",
-      "word": "standardize",
-      "phonetic": {
-        "us": "/ˈstæn.dɚ.daɪz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "chuẩn hóa quy trình, biểu mẫu hoặc thông số kỹ thuật theo cùng một chuẩn",
-          "definition_en": "to make processes, forms, or specifications follow one uniform standard",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "QUALITY",
-        "OFFICE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "standardize",
-        "vs_es": "standardizes",
-        "v2": "standardized",
-        "v3": "standardized",
-        "ving": "standardizing"
-      },
-      "examples": [
-        {
-          "en": "Operations managers aim to standardize invoice templates across all seven subsidiaries.",
-          "vi": "Các quản lý vận hành hướng tới chuẩn hóa mẫu hóa đơn trên toàn bộ bảy công ty con.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "standardize procedures",
-        "standardize formats",
-        "standardize reporting"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "stipulation-n",
-      "word": "stipulation",
-      "phonetic": {
-        "us": "/ˌstɪp.jəˈleɪ.ʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "điều kiện ràng buộc cụ thể được ghi rõ trong hợp đồng hoặc quy định",
-          "definition_en": "a specific rule or condition that must be fulfilled as part of an agreement",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Loan approval included a clear stipulation limiting additional borrowing until 2028.",
-          "vi": "Văn bản duyệt vay bao gồm điều khoản ràng buộc rõ ràng về việc hạn chế vay thêm đến năm 2028.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "contractual stipulation",
-        "strict stipulation",
-        "under the stipulation that"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "stockpile-n",
-      "word": "stockpile",
-      "phonetic": {
-        "us": "/ˈstɑːk.paɪl/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "lượng hàng hóa hoặc vật tư dự trữ lớn phòng khi thiếu hụt",
-          "definition_en": "a large reserve supply of raw materials or goods stored for future use",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "PURCHASING",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Factories built a three-week stockpile of aluminum sheets ahead of port maintenance.",
-          "vi": "Các nhà máy đã dự trữ lượng nhôm tấm đủ dùng trong ba tuần trước kỳ bảo trì cảng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "emergency stockpile",
-        "maintain a stockpile",
-        "inventory stockpile"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "sales-tax-n",
-      "word": "sales tax",
-      "phonetic": {
-        "us": "/ˈseɪlz ˌtæks/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thuế bán hàng; thuế đánh trên hàng hóa hoặc dịch vụ được mua",
-          "definition_en": "a tax paid by people when they buy goods or services",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "SHOPPING",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The online store calculated sales tax based on the customer's delivery address.",
-          "vi": "Cửa hàng trực tuyến tính thuế bán hàng dựa trên địa chỉ giao hàng của khách.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "collect sales tax",
-        "sales tax rate",
-        "sales tax revenue"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "tips": "Mẹo: Susceptible + TO.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 167
 }

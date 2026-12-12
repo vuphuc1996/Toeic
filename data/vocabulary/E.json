@@ -3,6 +3,74 @@
   "letter": "E",
   "words": [
     {
+      "id": "eager-adj",
+      "word": "eager",
+      "phonetic": {
+        "us": "/ˈiː.ɡər/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "háo hức; sẵn sàng",
+          "definition_en": "wanting to do or have something very much",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "CAREER",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "New graduates are eager to join our management trainee program.",
+          "vi": "Sinh viên mới tốt nghiệp rất háo hức tham gia chương trình thực tập sinh quản lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “háo hức; sẵn sàng” gắn với ví dụ công sở."
+    },
+    {
+      "id": "earmark-v",
+      "word": "earmark",
+      "phonetic": {
+        "us": "/ˈɪr.mɑːrk/",
+        "uk": "/ˈɪr.mɑːrk/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "dành riêng (ngân sách cho việc gì)",
+          "definition_en": "dành riêng (ngân sách cho việc gì)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Funds were earmarked for lab renovations.",
+          "vi": "Ngân sách đã được dành riêng cho việc cải tạo phòng lab."
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Cụm bị động: 'be earmarked for + N'.",
+      "verb_forms": {
+        "v1": "earmark",
+        "v2": "earmarked",
+        "v3": "earmarked",
+        "ving": "earmarking",
+        "vs": "earmarks"
+      }
+    },
+    {
       "id": "earn-v",
       "word": "earn",
       "cefr_level": "A1",
@@ -50,6 +118,116 @@
       ]
     },
     {
+      "id": "earnings-n",
+      "word": "earnings",
+      "phonetic": {
+        "us": "/ˈɝː.nɪŋz/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thu nhập; khoản tiền kiếm được; lợi nhuận",
+          "definition_en": "money received for work, or the profit made by a company during a particular period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company reported higher earnings despite rising operating costs.",
+          "vi": "Công ty báo cáo lợi nhuận cao hơn dù chi phí vận hành tăng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "annual earnings",
+        "report earnings",
+        "earnings growth"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "Cambridge Dictionary level B2"
+    },
+    {
+      "id": "economic-adj",
+      "word": "economic",
+      "phonetic": {
+        "us": "/ˌiː.kəˈnɑː.mɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thuộc về kinh tế",
+          "definition_en": "relating to economics or the economy",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Favorable economic indicators boosted regional retail sales.",
+          "vi": "Các chỉ số kinh tế thuận lợi đã thúc đẩy doanh số bán lẻ khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “thuộc về kinh tế” gắn với ví dụ công sở."
+    },
+    {
+      "id": "economical-adj",
+      "word": "economical",
+      "phonetic": {
+        "us": "/ˌiː.kəˈnɑː.mɪ.kəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tiết kiệm chi phí; có hiệu quả kinh tế",
+          "definition_en": "using only the resources, energy, or money necessary, avoiding waste or unnecessary expense",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Switching to energy-efficient lighting across all company warehouses proved to be an economical choice.",
+          "vi": "Chuyển sang sử dụng hệ thống chiếu sáng tiết kiệm năng lượng trên toàn bộ kho hàng của công ty đã chứng tỏ là một lựa chọn tiết kiệm chi phí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "an economical solution",
+        "economical to operate",
+        "an economical vehicle"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "economy-n",
       "word": "economy",
       "cefr_level": "B1",
@@ -86,6 +264,147 @@
         "global economy",
         "economy class"
       ]
+    },
+    {
+      "id": "edifice-n",
+      "word": "edifice",
+      "phonetic": {
+        "us": "/ˈed.ɪ.fɪs/",
+        "uk": "/ˈed.ɪ.fɪs/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "tòa nhà lớn, công trình",
+          "definition_en": "tòa nhà lớn, công trình"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The historic edifice now houses our flagship store.",
+          "vi": "Tòa nhà lịch sử nay là cửa hàng chủ lực của chúng tôi."
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Từ trang trọng chỉ tòa nhà lớn."
+    },
+    {
+      "id": "edit-v",
+      "word": "edit",
+      "phonetic": {
+        "us": "/ˈed.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chỉnh sửa; biên tập",
+          "definition_en": "to prepare written material for publication by correcting or modifying",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "edit",
+        "vs_es": "edits",
+        "v2": "edited",
+        "v3": "edited",
+        "ving": "editing"
+      },
+      "examples": [
+        {
+          "en": "Please edit the press release before sending it to journalists.",
+          "vi": "Vui lòng chỉnh sửa thông cáo báo chí trước khi gửi tới phóng viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “chỉnh sửa; biên tập” gắn với ví dụ công sở."
+    },
+    {
+      "id": "edition-n",
+      "word": "edition",
+      "phonetic": {
+        "us": "/ɪˈdɪʃ.ən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phiên bản; ấn bản",
+          "definition_en": "a particular form or version of a published text",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "EDUCATION",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The latest edition of the safety handbook includes new checklists.",
+          "vi": "Ấn bản mới nhất của sổ tay an toàn bao gồm các danh sách kiểm tra mới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phiên bản; ấn bản” gắn với ví dụ công sở."
+    },
+    {
+      "id": "educate-v",
+      "word": "educate",
+      "phonetic": {
+        "us": "/ˈedʒ.ə.keɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "giáo dục; đào tạo",
+          "definition_en": "to give intellectual, moral, and social instruction",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "EDUCATION",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "educate",
+        "vs_es": "educates",
+        "v2": "educated",
+        "v3": "educated",
+        "ving": "educating"
+      },
+      "examples": [
+        {
+          "en": "Workshops help educate staff on phishing and data security.",
+          "vi": "Các buổi hội thảo giúp đào tạo nhân viên về lừa đảo trực tuyến và bảo mật.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “giáo dục; đào tạo” gắn với ví dụ công sở."
     },
     {
       "id": "effective-adj",
@@ -306,6 +625,120 @@
       ]
     },
     {
+      "id": "elaborate-adj",
+      "word": "elaborate",
+      "phonetic": {
+        "us": "/ɪˈlæb.ər.ət/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tỉ mỉ; công phu",
+          "definition_en": "involving many carefully arranged parts or details",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The exhibition booth featured an elaborate interactive display.",
+          "vi": "Gian hàng triển lãm có màn hình tương tác được thiết kế công phu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “tỉ mỉ; công phu” gắn với ví dụ công sở."
+    },
+    {
+      "id": "elapse-v",
+      "word": "elapse",
+      "phonetic": {
+        "us": "/ɪˈlæps/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trôi qua (thời gian)",
+          "definition_en": "of time, to pass or go by",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "elapse",
+        "vs_es": "elapses",
+        "v2": "elapsed",
+        "v3": "elapsed",
+        "ving": "elapsing"
+      },
+      "examples": [
+        {
+          "en": "Thirty days elapsed before the vendor responded to our claim.",
+          "vi": "Ba mươi ngày đã trôi qua trước khi nhà cung cấp phản hồi khiếu nại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “trôi qua (thời gian)” gắn với ví dụ công sở."
+    },
+    {
+      "id": "elect-v",
+      "word": "elect",
+      "phonetic": {
+        "us": "/ɪˈlekt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bầu chọn; quyết định chọn",
+          "definition_en": "to choose someone to hold public office or another position by voting",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "elect",
+        "vs_es": "elects",
+        "v2": "elected",
+        "v3": "elected",
+        "ving": "electing"
+      },
+      "examples": [
+        {
+          "en": "Shareholders will elect three directors at the annual meeting.",
+          "vi": "Cổ đông sẽ bầu ba giám đốc tại cuộc họp thường niên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “bầu chọn; quyết định chọn” gắn với ví dụ công sở."
+    },
+    {
       "id": "electrical-adj",
       "word": "electrical",
       "phonetic": {
@@ -415,6 +848,46 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "elevate-v",
+      "word": "elevate",
+      "phonetic": {
+        "us": "/ˈel.ɪ.veɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nâng cao; đề bạt",
+          "definition_en": "to raise or lift something up to a higher position or level",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "elevate",
+        "vs_es": "elevates",
+        "v2": "elevated",
+        "v3": "elevated",
+        "ving": "elevating"
+      },
+      "examples": [
+        {
+          "en": "Standardized checklists help elevate service consistency.",
+          "vi": "Danh sách kiểm tra chuẩn hóa giúp nâng cao tính nhất quán của dịch vụ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “nâng cao; đề bạt” gắn với ví dụ công sở."
+    },
+    {
       "id": "elevator-n",
       "word": "elevator",
       "phonetic": {
@@ -451,6 +924,46 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "elicit-v",
+      "word": "elicit",
+      "phonetic": {
+        "us": "/ɪˈlɪs.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "khơi gợi; thu thập được",
+          "definition_en": "to evoke or draw out a response, answer, or fact",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "elicit",
+        "vs_es": "elicits",
+        "v2": "elicited",
+        "v3": "elicited",
+        "ving": "eliciting"
+      },
+      "examples": [
+        {
+          "en": "Open-ended questions elicit more honest customer feedback.",
+          "vi": "Câu hỏi mở giúp thu thập phản hồi chân thực hơn từ khách hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “khơi gợi; thu thập được” gắn với ví dụ công sở."
     },
     {
       "id": "eligibility-n",
@@ -573,6 +1086,49 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "elimination-n",
+      "word": "elimination",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ɪ.ˌlɪ.mə.ˈneɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B2",
+          "meaning_vi": "sự loại bỏ",
+          "definition_en": "the complete removal or exclusion of unnecessary steps, errors, or items",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "BUSINESS"
+      ],
+      "word_family": [
+        {
+          "word": "eliminate",
+          "pos": "v",
+          "meaning_vi": "loại bỏ; loại trừ; khử"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The elimination of duplicate paper forms cut invoice processing times in half.",
+          "vi": "Việc loại bỏ các biểu mẫu giấy trùng lặp đã giúp giảm một nửa thời gian xử lý hóa đơn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "elimination of waste",
+        "error elimination",
+        "gradual elimination"
+      ]
+    },
+    {
       "id": "embark-v",
       "word": "embark",
       "phonetic": {
@@ -615,6 +1171,158 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "embassy-n",
+      "word": "embassy",
+      "phonetic": {
+        "us": "/ˈem.bə.si/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đại sứ quán",
+          "definition_en": "the official residence or offices of an ambassador",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TRAVEL",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Applicants should contact the embassy for business visa rules.",
+          "vi": "Ứng viên nên liên hệ đại sứ quán để biết quy định thị thực công tác.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “đại sứ quán” gắn với ví dụ công sở."
+    },
+    {
+      "id": "embed-v",
+      "word": "embed",
+      "phonetic": {
+        "us": "/ɪmˈbed/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nhúng; gắn chặt vào",
+          "definition_en": "to fix an object firmly and deeply in a surrounding mass",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "embed",
+        "vs_es": "embeds",
+        "v2": "embeded",
+        "v3": "embeded",
+        "ving": "embeding"
+      },
+      "examples": [
+        {
+          "en": "You can embed the quarterly chart directly into the slide deck.",
+          "vi": "Bạn có thể nhúng trực tiếp biểu đồ quý vào bộ slide thuyết trình.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “nhúng; gắn chặt vào” gắn với ví dụ công sở."
+    },
+    {
+      "id": "embezzlement-n",
+      "word": "embezzlement",
+      "phonetic": {
+        "us": "/ɪmˈbez.əl.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành vi biển thủ công quỹ hoặc tiền được giao quản lý",
+          "definition_en": "the crime of secretly stealing money or property that has been placed in one's care",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Dual-signature payment controls help prevent embezzlement inside accounting departments.",
+          "vi": "Cơ chế kiểm soát thanh toán hai chữ ký giúp ngăn ngừa biển thủ trong phòng kế toán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prevent embezzlement",
+        "embezzlement case",
+        "charged with embezzlement"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "embrace-v",
+      "word": "embrace",
+      "phonetic": {
+        "us": "/ɪmˈbreɪs/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đón nhận; nắm bắt",
+          "definition_en": "to accept or support a belief, theory, or change willingly",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "embrace",
+        "vs_es": "embraces",
+        "v2": "embraced",
+        "v3": "embraced",
+        "ving": "embracing"
+      },
+      "examples": [
+        {
+          "en": "Employees quickly embraced the paperless approval workflow.",
+          "vi": "Nhân viên nhanh chóng đón nhận quy trình phê duyệt không giấy tờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “đón nhận; nắm bắt” gắn với ví dụ công sở."
     },
     {
       "id": "emerge-v",
@@ -669,7 +1377,15 @@
       },
       "senses": [
         {
-          "pos": "n/adj",
+          "pos": "n",
+          "meaning_vi": "trường hợp khẩn cấp; khẩn cấp",
+          "definition_en": "an unexpected serious situation needing immediate action",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        },
+        {
+          "pos": "adj",
           "meaning_vi": "trường hợp khẩn cấp; khẩn cấp",
           "definition_en": "an unexpected serious situation needing immediate action",
           "synonyms": [],
@@ -690,6 +1406,40 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "eminent-adj",
+      "word": "eminent",
+      "phonetic": {
+        "us": "/ˈem.ɪ.nənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "lỗi lạc; nổi tiếng",
+          "definition_en": "famous and respected within a particular sphere",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "EDUCATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "An eminent economist will deliver the opening keynote address.",
+          "vi": "Một nhà kinh tế học danh tiếng sẽ trình bày bài diễn văn khai mạc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “lỗi lạc; nổi tiếng” gắn với ví dụ công sở."
     },
     {
       "id": "emission-n",
@@ -722,6 +1472,86 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "emit-v",
+      "word": "emit",
+      "phonetic": {
+        "us": "/iˈmɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phát ra; thải ra",
+          "definition_en": "to produce and discharge something, especially gas or radiation",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "emit",
+        "vs_es": "emits",
+        "v2": "emited",
+        "v3": "emited",
+        "ving": "emiting"
+      },
+      "examples": [
+        {
+          "en": "Hybrid delivery vans emit far less carbon than diesel trucks.",
+          "vi": "Xe tải giao hàng hybrid thải ra ít khí carbon hơn hẳn xe tải chạy dầu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “phát ra; thải ra” gắn với ví dụ công sở."
+    },
+    {
+      "id": "emphasize-v",
+      "word": "emphasize",
+      "phonetic": {
+        "us": "/ˈem.fə.saɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nhấn mạnh; chú trọng",
+          "definition_en": "to give special importance or prominence to something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "emphasize",
+        "vs_es": "emphasizes",
+        "v2": "emphasized",
+        "v3": "emphasized",
+        "ving": "emphasizing"
+      },
+      "examples": [
+        {
+          "en": "The trainer emphasized punctuality during the onboarding session.",
+          "vi": "Giảng viên nhấn mạnh tính đúng giờ trong buổi đào tạo hội nhập.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “nhấn mạnh; chú trọng” gắn với ví dụ công sở."
     },
     {
       "id": "empirical-adj",
@@ -763,6 +1593,46 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "employ-v",
+      "word": "employ",
+      "phonetic": {
+        "us": "/ɪmˈplɔɪ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tuyển dụng; sử dụng",
+          "definition_en": "to give work to someone and pay them for it",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "employ",
+        "vs_es": "employs",
+        "v2": "employed",
+        "v3": "employed",
+        "ving": "employing"
+      },
+      "examples": [
+        {
+          "en": "Our regional logistics hub employs over four hundred workers.",
+          "vi": "Trung tâm hậu cần khu vực của chúng tôi tuyển dụng hơn bốn trăm lao động.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “tuyển dụng; sử dụng” gắn với ví dụ công sở."
     },
     {
       "id": "employee-n",
@@ -820,6 +1690,42 @@
       ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "employee-turnover-n",
+      "word": "employee turnover",
+      "phonetic": {
+        "us": "/ɪmˈplɔɪ.iː ˈtɜːrnˌoʊ.vər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tỷ lệ nhân viên nghỉ việc và được thay thế",
+          "definition_en": "the rate at which employees leave an organization and are replaced over a particular period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company introduced flexible schedules to reduce employee turnover.",
+          "vi": "Công ty áp dụng lịch làm việc linh hoạt để giảm tỷ lệ nhân viên nghỉ việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "high employee turnover",
+        "reduce employee turnover",
+        "employee turnover rate"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "employer-n",
@@ -926,6 +1832,200 @@
       ]
     },
     {
+      "id": "employment-agency-n",
+      "word": "employment agency",
+      "phonetic": {
+        "us": "/ɪmˈplɔɪ.mənt ˌeɪ.dʒ ə n.si/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "công ty môi giới việc làm",
+          "definition_en": "a business that helps people find jobs and helps employers recruit workers",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The employment agency sent three qualified candidates for the accounting position.",
+          "vi": "Công ty môi giới việc làm đã gửi ba ứng viên đủ tiêu chuẩn cho vị trí kế toán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "private employment agency",
+        "register with an employment agency",
+        "employment agency fee"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "empower-v",
+      "word": "empower",
+      "phonetic": {
+        "us": "/ɪmˈpaʊ.ɚ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trao quyền; ủy quyền",
+          "definition_en": "to give someone the authority or freedom to do something or make decisions",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "empower",
+        "vs_es": "empowers",
+        "v2": "empowered",
+        "v3": "empowered",
+        "ving": "empowering"
+      },
+      "examples": [
+        {
+          "en": "Customer service agents are empowered to issue full refunds without managerial approval.",
+          "vi": "Các nhân viên chăm sóc khách hàng được trao quyền hoàn tiền toàn bộ mà không cần sự chấp thuận của cấp quản lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "empower employees",
+        "empower staff to decide",
+        "empower local managers"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "emulate-v",
+      "word": "emulate",
+      "phonetic": {
+        "us": "/ˈem.jə.leɪt/",
+        "uk": "/ˈem.jə.leɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "noi theo, mô phỏng theo",
+          "definition_en": "noi theo, mô phỏng theo"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Other branches hope to emulate Tokyo's success.",
+          "vi": "Các chi nhánh khác hy vọng noi theo thành công của Tokyo."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Nghĩa tích cực: học hỏi mô hình tốt.",
+      "verb_forms": {
+        "v1": "emulate",
+        "v2": "emulated",
+        "v3": "emulated",
+        "ving": "emulating",
+        "vs": "emulates"
+      }
+    },
+    {
+      "id": "enable-v",
+      "word": "enable",
+      "phonetic": {
+        "us": "/ɪˈneɪ.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cho phép; tạo điều kiện",
+          "definition_en": "to give someone or something the authority or means to do something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "enable",
+        "vs_es": "enables",
+        "v2": "enabled",
+        "v3": "enabled",
+        "ving": "enabling"
+      },
+      "examples": [
+        {
+          "en": "Cloud dashboards enable managers to track stock in real time.",
+          "vi": "Bảng điều khiển đám mây cho phép quản lý theo dõi tồn kho theo thời gian thực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cho phép; tạo điều kiện” gắn với ví dụ công sở."
+    },
+    {
+      "id": "enact-v",
+      "word": "enact",
+      "phonetic": {
+        "us": "/ɪˈnækt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "ban hành (luật/quy định)",
+          "definition_en": "to make a bill or other proposal law",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "enact",
+        "vs_es": "enacts",
+        "v2": "enacted",
+        "v3": "enacted",
+        "ving": "enacting"
+      },
+      "examples": [
+        {
+          "en": "Regulators enacted stricter labeling standards for imported food.",
+          "vi": "Cơ quan quản lý đã ban hành tiêu chuẩn ghi nhãn nghiêm ngặt hơn cho thực phẩm nhập khẩu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “ban hành (luật/quy định)” gắn với ví dụ công sở."
+    },
+    {
       "id": "enclose-v",
       "word": "enclose",
       "phonetic": {
@@ -967,6 +2067,40 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "encompass-v",
+      "word": "encompass",
+      "phonetic": {
+        "us": "/ɪnˈkʌm.pəs/",
+        "uk": "/ɪnˈkʌm.pəs/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "bao gồm toàn bộ",
+          "definition_en": "bao gồm toàn bộ"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The warranty encompasses parts and labor.",
+          "vi": "Bảo hành bao gồm cả linh kiện và công sửa chữa."
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Đồng nghĩa trang trọng của 'include / cover'.",
+      "verb_forms": {
+        "v1": "encompass",
+        "v2": "encompassed",
+        "v3": "encompassed",
+        "ving": "encompassing",
+        "vs": "encompasses"
+      }
+    },
+    {
       "id": "encounter-nv",
       "word": "encounter",
       "phonetic": {
@@ -974,7 +2108,15 @@
       },
       "senses": [
         {
-          "pos": "v/n",
+          "pos": "v",
+          "meaning_vi": "gặp phải; trải qua; cuộc chạm trán",
+          "definition_en": "to experience something, especially something unexpected",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        },
+        {
+          "pos": "n",
           "meaning_vi": "gặp phải; trải qua; cuộc chạm trán",
           "definition_en": "to experience something, especially something unexpected",
           "synonyms": [],
@@ -1062,6 +2204,67 @@
       ]
     },
     {
+      "id": "encroach-v",
+      "word": "encroach",
+      "phonetic": {
+        "us": "/ɪnˈkroʊtʃ/",
+        "uk": "/ɪnˈkroʊtʃ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "lấn sang, xâm phạm",
+          "definition_en": "lấn sang, xâm phạm"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Overtime work should not encroach on rest days.",
+          "vi": "Làm thêm giờ không nên lấn vào ngày nghỉ."
+        }
+      ],
+      "topics": [
+        "HR",
+        "TIME"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Luôn đi với ON: 'encroach on'.",
+      "verb_forms": {
+        "v1": "encroach",
+        "v2": "encroached",
+        "v3": "encroached",
+        "ving": "encroaching",
+        "vs": "encroaches"
+      }
+    },
+    {
+      "id": "endeavor-n",
+      "word": "endeavor",
+      "phonetic": {
+        "us": "/enˈdev.ər/",
+        "uk": "/enˈdev.ər/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "nỗ lực, dự án mới",
+          "definition_en": "nỗ lực, dự án mới"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We wish you success in your new business endeavor.",
+          "vi": "Chúc bạn thành công trong dự án kinh doanh mới."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "CAREER"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Hay gặp trong thư chúc mừng/chia tay đồng nghiệp."
+    },
+    {
       "id": "endorse-v",
       "word": "endorse",
       "phonetic": {
@@ -1147,6 +2350,44 @@
         "written endorsement"
       ],
       "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "endowment-n",
+      "word": "endowment",
+      "phonetic": {
+        "us": "/ɪnˈdaʊ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quỹ tài trợ dài hạn dùng tiền lãi để hỗ trợ tổ chức giáo dục hoặc nghiên cứu",
+          "definition_en": "money donated to an institution whose investment income supports ongoing programs",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "EDUCATION",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Alumni donations expanded the college endowment to support more technical scholarships.",
+          "vi": "Khoản đóng góp của cựu sinh viên đã mở rộng quỹ tài trợ của trường để cấp thêm học bổng kỹ thuật.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "endowment fund",
+        "university endowment",
+        "manage an endowment"
+      ],
+      "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -1242,6 +2483,46 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "engage-v",
+      "word": "engage",
+      "phonetic": {
+        "us": "/ɪnˈɡeɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thu hút; tham gia; thuê",
+          "definition_en": "to participate or become involved in; to attract attention",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "engage",
+        "vs_es": "engages",
+        "v2": "engaged",
+        "v3": "engaged",
+        "ving": "engaging"
+      },
+      "examples": [
+        {
+          "en": "Interactive demos engage visitors at trade show booths.",
+          "vi": "Các bản demo tương tác thu hút khách tham quan tại gian hàng hội chợ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “thu hút; tham gia; thuê” gắn với ví dụ công sở."
+    },
+    {
       "id": "enhance-v",
       "word": "enhance",
       "phonetic": {
@@ -1283,6 +2564,74 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
+    },
+    {
+      "id": "enlist-v",
+      "word": "enlist",
+      "phonetic": {
+        "us": "/ɪnˈlɪst/",
+        "uk": "/ɪnˈlɪst/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "tranh thủ sự giúp đỡ, tuyển thêm",
+          "definition_en": "tranh thủ sự giúp đỡ, tuyển thêm"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We enlisted an outside firm to audit security.",
+          "vi": "Chúng tôi thuê thêm một công ty ngoài để kiểm tra bảo mật."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'enlist the help of'.",
+      "verb_forms": {
+        "v1": "enlist",
+        "v2": "enlisted",
+        "v3": "enlisted",
+        "ving": "enlisting",
+        "vs": "enlists"
+      }
+    },
+    {
+      "id": "enqueue-v",
+      "word": "enqueue",
+      "phonetic": {
+        "us": "/ɪnˈkjuː/",
+        "uk": "/ɪnˈkjuː/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "xếp vào hàng đợi xử lý",
+          "definition_en": "xếp vào hàng đợi xử lý"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Print jobs automatically enqueue on the server.",
+          "vi": "Lệnh in tự động xếp hàng chờ trên máy chủ."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "OFFICE"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: En- + queue (hàng đợi) -> đưa vào hàng chờ.",
+      "verb_forms": {
+        "v1": "enqueue",
+        "v2": "enqueued",
+        "v3": "enqueued",
+        "ving": "enqueuing",
+        "vs": "enqueues"
+      }
     },
     {
       "id": "enquiry-n",
@@ -1408,6 +2757,40 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "ensue-v",
+      "word": "ensue",
+      "phonetic": {
+        "us": "/ɪnˈsuː/",
+        "uk": "/ɪnˈsuː/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "xảy ra ngay sau đó",
+          "definition_en": "xảy ra ngay sau đó"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Brief delays ensued after the software update.",
+          "vi": "Sự chậm trễ ngắn đã xảy ra ngay sau bản cập nhật."
+        }
+      ],
+      "topics": [
+        "TIME",
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Tính từ 'ensuing' = tiếp theo sau đó.",
+      "verb_forms": {
+        "v1": "ensue",
+        "v2": "ensued",
+        "v3": "ensued",
+        "ving": "ensuing",
+        "vs": "ensues"
+      }
+    },
+    {
       "id": "ensure-v",
       "word": "ensure",
       "cefr_level": "B1",
@@ -1453,6 +2836,84 @@
         "ensure compliance",
         "ensure quality"
       ]
+    },
+    {
+      "id": "entice-v",
+      "word": "entice",
+      "phonetic": {
+        "us": "/ɪnˈtaɪs/",
+        "uk": "/ɪnˈtaɪs/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "thu hút, hấp dẫn (khách hàng)",
+          "definition_en": "thu hút, hấp dẫn (khách hàng)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Free shipping helps entice first-time buyers.",
+          "vi": "Miễn phí vận chuyển giúp thu hút người mua lần đầu."
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "SHOPPING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'entice customers with + ưu đãi'.",
+      "verb_forms": {
+        "v1": "entice",
+        "v2": "enticed",
+        "v3": "enticed",
+        "ving": "enticing",
+        "vs": "entices"
+      }
+    },
+    {
+      "id": "entitle-v",
+      "word": "entitle",
+      "phonetic": {
+        "us": "/ɪnˈtaɪ.t̬əl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trao quyền hợp pháp hoặc cho phép ai đó được hưởng một chế độ",
+          "definition_en": "to give someone the official right to receive a benefit, service, or privilege",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "entitle",
+        "vs_es": "entitles",
+        "v2": "entitled",
+        "v3": "entitled",
+        "ving": "entitling"
+      },
+      "examples": [
+        {
+          "en": "Gold membership cards entitle travelers to complimentary access in all airport lounges.",
+          "vi": "Thẻ thành viên hạng vàng cho phép hành khách sử dụng miễn phí toàn bộ phòng chờ sân bay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "entitle members to",
+        "entitle employees to leave",
+        "be entitled to compensation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "entitlement-n",
@@ -1524,6 +2985,33 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "epitome-n",
+      "word": "epitome",
+      "phonetic": {
+        "us": "/ɪˈpɪt.ə.mi/",
+        "uk": "/ɪˈpɪt.ə.mi/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "hình mẫu tiêu biểu nhất",
+          "definition_en": "hình mẫu tiêu biểu nhất"
+        }
+      ],
+      "examples": [
+        {
+          "en": "This lounge is the epitome of modern comfort.",
+          "vi": "Phòng chờ này là hình mẫu của sự tiện nghi hiện đại."
+        }
+      ],
+      "topics": [
+        "HOTEL",
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'the epitome of' = điển hình hoàn hảo của."
     },
     {
       "id": "equipment-n",
@@ -1604,6 +3092,82 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "equitable-adj",
+      "word": "equitable",
+      "phonetic": {
+        "us": "/ˈek.wə.t̬ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "công bằng; bình đẳng và vô tư",
+          "definition_en": "treating everyone fairly, impartially, and in accordance with reason and equity",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The mediator helped both corporate partners establish an equitable revenue-sharing formula.",
+          "vi": "Người hòa giải đã giúp cả hai đối tác doanh nghiệp thiết lập một công thức chia sẻ doanh thu công bằng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "equitable distribution",
+        "equitable treatment",
+        "an equitable resolution"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "equity-n",
+      "word": "equity",
+      "phonetic": {
+        "us": "/ˈek.wə.t̬i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vốn chủ sở hữu hoặc giá trị tài sản ròng sau khi trừ nợ",
+          "definition_en": "the value of ownership in a company or property after subtracting all debts",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "REAL_ESTATE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Founders retained majority equity while raising capital from two institutional investors.",
+          "vi": "Các nhà sáng lập vẫn giữ phần lớn vốn cổ phần khi huy động vốn từ hai nhà đầu tư tổ chức.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "private equity",
+        "shareholder equity",
+        "equity stake"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "equivalent-adj",
       "word": "equivalent",
       "phonetic": {
@@ -1637,6 +3201,70 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "ergonomic-adj",
+      "word": "ergonomic",
+      "phonetic": {
+        "us": "/ˌɝː.ɡəˈnɑː.mɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "công thái học, thiết kế tối ưu hóa tư thế",
+          "definition_en": "designed to maximize comfort, posture, and physical efficiency while minimizing workplace strain and fatigue",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTH",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The firm furnished the open-plan office with ergonomic chairs to help prevent employee repetitive strain injuries.",
+          "vi": "Công ty đã trang bị cho văn phòng mở các loại ghế công thái học để giúp phòng ngừa chấn thương do vận động lặp lại cho nhân viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "ergonomic chair",
+        "ergonomic keyboard",
+        "ergonomic assessment"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "erroneous-adj",
+      "word": "erroneous",
+      "phonetic": {
+        "us": "/ɪˈroʊ.ni.əs/",
+        "uk": "/ɪˈroʊ.ni.əs/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "sai sót, nhầm lẫn",
+          "definition_en": "sai sót, nhầm lẫn"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Please disregard the erroneous invoice sent earlier.",
+          "vi": "Vui lòng bỏ qua hóa đơn bị sai gửi lúc trước."
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Error (lỗi) -> erroneous (có lỗi/sai)."
     },
     {
       "id": "error-n",
@@ -1799,6 +3427,40 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "espouse-v",
+      "word": "espouse",
+      "phonetic": {
+        "us": "/ɪˈspaʊz/",
+        "uk": "/ɪˈspaʊz/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "ủng hộ, theo đuổi (nguyên tắc)",
+          "definition_en": "ủng hộ, theo đuổi (nguyên tắc)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our brand espouses eco-friendly packaging.",
+          "vi": "Thương hiệu chúng tôi ủng hộ bao bì thân thiện môi trường."
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT",
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Đồng nghĩa với 'adopt / support'.",
+      "verb_forms": {
+        "v1": "espouse",
+        "v2": "espoused",
+        "v3": "espoused",
+        "ving": "espousing",
+        "vs": "espouses"
+      }
+    },
+    {
       "id": "establish-v",
       "word": "establish",
       "phonetic": {
@@ -1902,6 +3564,84 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "evacuate-v",
+      "word": "evacuate",
+      "phonetic": {
+        "us": "/ɪˈvæk.ju.eɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "sơ tán",
+          "definition_en": "to move people out of a dangerous building or area to a safer place",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "AIRPORT",
+        "HOTEL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "evacuate",
+        "vs_es": "evacuates",
+        "v2": "evacuated",
+        "v3": "evacuated",
+        "ving": "evacuating"
+      },
+      "examples": [
+        {
+          "en": "Alarms sounded at noon, prompting hotel guests and staff to evacuate calmly through the north exit.",
+          "vi": "Chuông báo động vang lên vào buổi trưa khiến khách lưu trú và nhân viên khách sạn bình tĩnh sơ tán qua lối thoát phía bắc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "evacuate the building",
+        "evacuate passengers safely",
+        "evacuate immediately"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "evade-v",
+      "word": "evade",
+      "phonetic": {
+        "us": "/ɪˈveɪd/",
+        "uk": "/ɪˈveɪd/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "tránh né",
+          "definition_en": "tránh né"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Do not evade tough questions during the Q&A.",
+          "vi": "Đừng né tránh câu hỏi khó trong phiên hỏi đáp."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Danh từ 'tax evasion' = trốn thuế.",
+      "verb_forms": {
+        "v1": "evade",
+        "v2": "evaded",
+        "v3": "evaded",
+        "ving": "evading",
+        "vs": "evades"
+      }
     },
     {
       "id": "evaluate-v",
@@ -2105,6 +3845,70 @@
       "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
     },
     {
+      "id": "excerpt-n",
+      "word": "excerpt",
+      "phonetic": {
+        "us": "/ˈek.sɜːrpt/",
+        "uk": "/ˈek.sɜːrpt/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "đoạn trích",
+          "definition_en": "đoạn trích"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Read the excerpt from the annual report.",
+          "vi": "Đọc đoạn trích từ báo cáo thường niên."
+        }
+      ],
+      "topics": [
+        "EDUCATION",
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Ex- (ra) + cerpt -> trích lấy một đoạn từ văn bản dài."
+    },
+    {
+      "id": "excess-baggage-n",
+      "word": "excess baggage",
+      "phonetic": {
+        "us": "/ɪkˌses ˈbæɡ.ɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hành lý quá cước, vượt trọng lượng quy định",
+          "definition_en": "passenger luggage that exceeds the airline's standard weight or piece allowances and incurs supplementary freight fees",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The international passenger paid a surcharge at the check-in desk for twenty kilograms of excess baggage.",
+          "vi": "Hành khách quốc tế đã trả một khoản phụ phí tại quầy làm thủ tục cho 20 kg hành lý quá cước.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "excess baggage fee",
+        "excess baggage charges",
+        "pay for excess baggage"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "exchange-v",
       "word": "exchange",
       "cefr_level": "A2",
@@ -2114,7 +3918,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "trao đổi; đổi hàng",
+          "definition_en": "the act of giving something and receiving something else",
+          "synonyms": [
+            "swap",
+            "trade"
+          ],
+          "antonyms": [
+            "retain"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "trao đổi; đổi hàng",
           "definition_en": "the act of giving something and receiving something else",
@@ -2150,6 +3967,44 @@
         "foreign exchange",
         "exchange information"
       ]
+    },
+    {
+      "id": "exclusively-adv",
+      "word": "exclusively",
+      "phonetic": {
+        "us": "/ɪksˈkluː.sɪv.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "độc quyền; dành riêng",
+          "definition_en": "only for one person, group, or purpose and not shared with others",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "SHOPPING",
+        "HOTEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The executive lounge on the top floor is reserved exclusively for loyalty program members.",
+          "vi": "Phòng chờ hạng thương gia ở tầng cao nhất được dành riêng cho hội viên chương trình khách hàng thân thiết.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "available exclusively to",
+        "sold exclusively online",
+        "reserved exclusively for"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "excursion-n",
@@ -2195,7 +4050,15 @@
       },
       "senses": [
         {
-          "pos": "n/adj",
+          "pos": "n",
+          "meaning_vi": "lãnh đạo; thuộc ban điều hành",
+          "definition_en": "a senior manager; relating to management",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        },
+        {
+          "pos": "adj",
           "meaning_vi": "lãnh đạo; thuộc ban điều hành",
           "definition_en": "a senior manager; relating to management",
           "synonyms": [],
@@ -2230,7 +4093,15 @@
       },
       "senses": [
         {
-          "pos": "adj/v",
+          "pos": "adj",
+          "meaning_vi": "được miễn; miễn trừ",
+          "definition_en": "not required to do something or pay a particular charge because of a rule or special condition",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "được miễn; miễn trừ",
           "definition_en": "not required to do something or pay a particular charge because of a rule or special condition",
           "synonyms": [],
@@ -2299,6 +4170,50 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "exhibit-v",
+      "word": "exhibit",
+      "phonetic": {
+        "us": "/ɪɡˈzɪb.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trưng bày sản phẩm tại triển lãm hoặc thể hiện rõ một phẩm chất",
+          "definition_en": "to display products publicly at a trade show or clearly demonstrate a quality",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "exhibit",
+        "vs_es": "exhibits",
+        "v2": "exhibited",
+        "v3": "exhibited",
+        "ving": "exhibiting"
+      },
+      "examples": [
+        {
+          "en": "Over forty robotics manufacturers will exhibit their automated loaders at next month's expo.",
+          "vi": "Hơn bốn mươi hãng chế tạo robot sẽ trưng bày máy bốc xếp tự động tại triển lãm tháng tới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "exhibit at a trade fair",
+        "exhibit new products",
+        "exhibit strong growth"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "exhibition-n",
       "word": "exhibition",
       "cefr_level": "B1",
@@ -2361,6 +4276,70 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "exit-interview-n",
+      "word": "exit interview",
+      "phonetic": {
+        "us": "/ˈeɡ.zɪt ˌɪn.t̬ɚ.vjuː/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "buổi phỏng vấn nghỉ việc",
+          "definition_en": "a structured discussion held between human resources and a departing employee to gather feedback",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "MEETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Human resources schedules a confidential exit interview during an employee's final week.",
+          "vi": "Phòng nhân sự sắp xếp một buổi phỏng vấn nghỉ việc bảo mật trong tuần làm việc cuối của nhân viên.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "conduct an exit interview",
+        "exit interview feedback",
+        "schedule an exit interview"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "exorbitant-adj",
+      "word": "exorbitant",
+      "phonetic": {
+        "us": "/ɪɡˈzɔːr.bɪ.tənt/",
+        "uk": "/ɪɡˈzɔːr.bɪ.tənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "đắt cắt cổ, quá mức",
+          "definition_en": "đắt cắt cổ, quá mức"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Downtown parking fees have become exorbitant.",
+          "vi": "Phí đậu xe trung tâm đã trở nên quá đắt đỏ."
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "TRANSPORT"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Dùng cho giá cả/phí ('exorbitant prices/fees')."
     },
     {
       "id": "expedite-v",
@@ -2492,6 +4471,123 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "expense-account-n",
+      "word": "expense account",
+      "phonetic": {
+        "us": "/ɪkˈspens əˌkaʊnt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản hoặc chế độ chi phí công tác được công ty chi trả",
+          "definition_en": "an employer-approved arrangement or spending allowance under which an employee's business travel and work-related expenses are paid or reimbursed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The sales representative charged her hotel bill to her company expense account.",
+          "vi": "Đại diện kinh doanh đã ghi hóa đơn khách sạn vào khoản chi phí công tác của công ty.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "company expense account",
+        "expense account policy",
+        "charge to an expense account"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "expense-voucher-n",
+      "word": "expense voucher",
+      "phonetic": {
+        "us": "/ɪkˈspens ˈvaʊ.tʃər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chứng từ thanh toán chi phí",
+          "definition_en": "an accounting form submitted with receipts to authorize payment or reimbursement for business expenses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Attach itemized hotel receipts to your travel expense voucher before Friday.",
+          "vi": "Hãy đính kèm hóa đơn khách sạn chi tiết vào chứng từ chi phí công tác trước thứ Sáu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "submit an expense voucher",
+        "travel expense voucher",
+        "approve an expense voucher"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "expensive-adj",
+      "word": "expensive",
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ɪk.ˈspen.sɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "A2",
+          "meaning_vi": "đắt đỏ",
+          "definition_en": "costing a large amount of money relative to typical alternatives or budgets",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "SHOPPING"
+      ],
+      "word_family": [
+        {
+          "word": "expense",
+          "pos": "n",
+          "meaning_vi": "chi phí; khoản tiêu dùng"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Overnight air freight is too expensive for heavy bulk furniture.",
+          "vi": "Vận tải hàng không qua đêm quá đắt đỏ đối với đồ nội thất cồng kềnh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "expensive equipment",
+        "too expensive",
+        "prohibitively expensive"
+      ]
     },
     {
       "id": "experience-v",
@@ -2628,6 +4724,43 @@
         "date of expiration"
       ],
       "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "export-license-n",
+      "word": "export license",
+      "phonetic": {
+        "us": "/ˈek.spɔːrt ˈlaɪ.səns/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giấy phép xuất khẩu",
+          "definition_en": "an official government document or authorization required under national trade controls to export specified regulated goods",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The manufacturer obtained an export license before shipping the controlled equipment.",
+          "vi": "Nhà sản xuất đã xin giấy phép xuất khẩu trước khi vận chuyển thiết bị thuộc diện kiểm soát.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "apply for an export license",
+        "export license requirement",
+        "valid export license"
+      ],
+      "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -2796,199 +4929,38 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "elimination-n",
-      "word": "elimination",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
+      "id": "extol-v",
+      "word": "extol",
       "phonetic": {
-        "us": "/ɪ.ˌlɪ.mə.ˈneɪ.ʃən/"
+        "us": "/ɪkˈstoʊl/",
+        "uk": "/ɪkˈstoʊl/"
       },
       "senses": [
         {
-          "pos": "n",
-          "cefr_level": "B2",
-          "meaning_vi": "sự loại bỏ",
-          "definition_en": "the complete removal or exclusion of unnecessary steps, errors, or items",
-          "synonyms": [],
-          "antonyms": []
+          "pos": "verb",
+          "meaning_vi": "ca ngợi, tán dương",
+          "definition_en": "ca ngợi, tán dương"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Reviewers extolled the laptop's battery life.",
+          "vi": "Người đánh giá ca ngợi thời lượng pin của laptop."
         }
       ],
       "topics": [
-        "QUALITY",
-        "BUSINESS"
+        "MARKETING",
+        "QUALITY"
       ],
-      "word_family": [
-        {
-          "word": "eliminate",
-          "pos": "v",
-          "meaning_vi": "loại bỏ; loại trừ; khử"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The elimination of duplicate paper forms cut invoice processing times in half.",
-          "vi": "Việc loại bỏ các biểu mẫu giấy trùng lặp đã giúp giảm một nửa thời gian xử lý hóa đơn.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "elimination of waste",
-        "error elimination",
-        "gradual elimination"
-      ]
-    },
-    {
-      "id": "expensive-adj",
-      "word": "expensive",
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ɪk.ˈspen.sɪv/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "cefr_level": "A2",
-          "meaning_vi": "đắt đỏ",
-          "definition_en": "costing a large amount of money relative to typical alternatives or budgets",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "SHOPPING"
-      ],
-      "word_family": [
-        {
-          "word": "expense",
-          "pos": "n",
-          "meaning_vi": "chi phí; khoản tiêu dùng"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Overnight air freight is too expensive for heavy bulk furniture.",
-          "vi": "Vận tải hàng không qua đêm quá đắt đỏ đối với đồ nội thất cồng kềnh.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "expensive equipment",
-        "too expensive",
-        "prohibitively expensive"
-      ]
-    },
-    {
-      "id": "exit-interview-n",
-      "word": "exit interview",
-      "phonetic": {
-        "us": "/ˈeɡ.zɪt ˌɪn.t̬ɚ.vjuː/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "buổi phỏng vấn nghỉ việc",
-          "definition_en": "a structured discussion held between human resources and a departing employee to gather feedback",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "MEETING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Human resources schedules a confidential exit interview during an employee's final week.",
-          "vi": "Phòng nhân sự sắp xếp một buổi phỏng vấn nghỉ việc bảo mật trong tuần làm việc cuối của nhân viên.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "conduct an exit interview",
-        "exit interview feedback",
-        "schedule an exit interview"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "expense-voucher-n",
-      "word": "expense voucher",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "chứng từ thanh toán chi phí",
-          "definition_en": "an accounting form submitted with receipts to authorize payment or reimbursement for business expenses",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "TRAVEL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Attach itemized hotel receipts to your travel expense voucher before Friday.",
-          "vi": "Hãy đính kèm hóa đơn khách sạn chi tiết vào chứng từ chi phí công tác trước thứ Sáu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "submit an expense voucher",
-        "travel expense voucher",
-        "approve an expense voucher"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "ergonomic-adj",
-      "word": "ergonomic",
-      "phonetic": {
-        "us": "/ˌɝː.ɡəˈnɑː.mɪk/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "công thái học, thiết kế tối ưu hóa tư thế",
-          "definition_en": "designed to maximize comfort, posture, and physical efficiency while minimizing workplace strain and fatigue",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HEALTH",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The firm furnished the open-plan office with ergonomic chairs to help prevent employee repetitive strain injuries.",
-          "vi": "Công ty đã trang bị cho văn phòng mở các loại ghế công thái học để giúp phòng ngừa chấn thương do vận động lặp lại cho nhân viên.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "ergonomic chair",
-        "ergonomic keyboard",
-        "ergonomic assessment"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'extol the virtues/benefits of'.",
+      "verb_forms": {
+        "v1": "extol",
+        "v2": "extoled",
+        "v3": "extoled",
+        "ving": "extoling",
+        "vs": "extols"
+      }
     },
     {
       "id": "eyewash-n",
@@ -3028,626 +5000,1093 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "excess-baggage-n",
-      "word": "excess baggage",
+      "id": "eclectic-a",
+      "word": "eclectic",
       "phonetic": {
-        "us": "/ɪkˌses ˈbæɡ.ɪdʒ/"
+        "us": "/ɪˈklektɪk/",
+        "uk": "/ɪˈklektɪk/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "hành lý quá cước, vượt trọng lượng quy định",
-          "definition_en": "passenger luggage that exceeds the airline's standard weight or piece allowances and incurs supplementary freight fees",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "pos": "adjective",
+          "meaning_vi": "đa dạng, tổng hợp từ nhiều nguồn",
+          "definition_en": "Deriving ideas or style from a broad range of sources."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The lobby features eclectic artwork.",
+          "vi": "Sảnh có các tác phẩm nghệ thuật đa phong cách."
         }
       ],
       "topics": [
-        "AIRPORT",
-        "TRAVEL"
+        "FACILITY"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The international passenger paid a surcharge at the check-in desk for twenty kilograms of excess baggage.",
-          "vi": "Hành khách quốc tế đã trả một khoản phụ phí tại quầy làm thủ tục cho 20 kg hành lý quá cước.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "excess baggage fee",
-        "excess baggage charges",
-        "pay for excess baggage"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "C1",
+      "tips": "Mẹo: Eclectic mix/style.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "employee-turnover-n",
-      "word": "employee turnover",
-      "phonetic": {},
+      "id": "entail-v",
+      "word": "entail",
+      "phonetic": {
+        "us": "/ɪnˈteɪl/",
+        "uk": "/ɪnˈteɪl/"
+      },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "tỷ lệ nhân viên nghỉ việc và được thay thế",
-          "definition_en": "the rate at which employees leave an organization and are replaced over a particular period",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "đòi hỏi, kéo theo",
+          "definition_en": "Involve something as a necessary part."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The upgrade entails two hours of downtime.",
+          "vi": "Việc nâng cấp đòi hỏi hai giờ ngừng hệ thống."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Entail + N/V-ing.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "envisage-v",
+      "word": "envisage",
+      "phonetic": {
+        "us": "/ɪnˈvɪzɪdʒ/",
+        "uk": "/ɪnˈvɪzɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "hình dung, dự kiến",
+          "definition_en": "Contemplate or conceive of as a possibility."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We envisage steady growth next year.",
+          "vi": "Chúng tôi dự kiến tăng trưởng ổn định năm tới."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Đồng nghĩa envision.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "eradicate-v",
+      "word": "eradicate",
+      "phonetic": {
+        "us": "/ɪˈrædɪkeɪt/",
+        "uk": "/ɪˈrædɪkeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "xóa bỏ hoàn toàn, diệt trừ",
+          "definition_en": "Destroy completely; put an end to."
+        }
+      ],
+      "examples": [
+        {
+          "en": "New checks eradicate manual entry errors.",
+          "vi": "Kiểm tra mới xóa bỏ hoàn toàn lỗi nhập tay."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Eradicate + errors/waste.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "erratic-a",
+      "word": "erratic",
+      "phonetic": {
+        "us": "/ɪˈrætɪk/",
+        "uk": "/ɪˈrætɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "thất thường, không ổn định",
+          "definition_en": "Not even or regular in pattern."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Erratic Wi-Fi disrupted the video call.",
+          "vi": "Wi-Fi chập chờn làm gián đoạn cuộc gọi."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Erratic supply/behavior.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "evoke-v",
+      "word": "evoke",
+      "phonetic": {
+        "us": "/ɪˈvəʊk/",
+        "uk": "/ɪˈvəʊk/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "gợi lên",
+          "definition_en": "Bring or recall to the conscious mind."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The ad campaign evokes nostalgia.",
+          "vi": "Chiến dịch quảng cáo gợi lên sự hoài niệm."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Evoke + emotion/memory.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "exacerbate-v",
+      "word": "exacerbate",
+      "phonetic": {
+        "us": "/ɪɡˈzæsərbeɪt/",
+        "uk": "/ɪɡˈzæsərbeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "làm trầm trọng thêm",
+          "definition_en": "Make a problem or bad situation worse."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Port strikes exacerbated supply delays.",
+          "vi": "Đình công cảng làm trễ hàng nặng thêm."
+        }
+      ],
+      "topics": [
+        "SHIPPING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Exacerbate + crisis/shortage.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "exemplary-a",
+      "word": "exemplary",
+      "phonetic": {
+        "us": "/ɪɡˈzempləri/",
+        "uk": "/ɪɡˈzempləri/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "gương mẫu, xuất sắc",
+          "definition_en": "Serving as a desirable model; very good."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She received an award for exemplary service.",
+          "vi": "Cô ấy nhận giải thưởng vì dịch vụ xuất sắc."
         }
       ],
       "topics": [
         "HR"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The company introduced flexible schedules to reduce employee turnover.",
-          "vi": "Công ty áp dụng lịch làm việc linh hoạt để giảm tỷ lệ nhân viên nghỉ việc.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "high employee turnover",
-        "reduce employee turnover",
-        "employee turnover rate"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "C1",
+      "tips": "Mẹo: Exemplary performance/conduct.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "employment-agency-n",
-      "word": "employment agency",
+      "id": "exhaustive-a",
+      "word": "exhaustive",
       "phonetic": {
-        "us": "/ɪmˈplɔɪ.mənt ˌeɪ.dʒ ə n.si/"
+        "us": "/ɪɡˈzɔːstɪv/",
+        "uk": "/ɪɡˈzɔːstɪv/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "công ty môi giới việc làm",
-          "definition_en": "a business that helps people find jobs and helps employers recruit workers",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "pos": "adjective",
+          "meaning_vi": "thấu đáo, toàn diện",
+          "definition_en": "Including all elements; comprehensive."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Auditors ran an exhaustive review.",
+          "vi": "Kiểm toán viên thực hiện rà soát toàn diện."
         }
       ],
       "topics": [
-        "HR",
-        "CAREER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The employment agency sent three qualified candidates for the accounting position.",
-          "vi": "Công ty môi giới việc làm đã gửi ba ứng viên đủ tiêu chuẩn cho vị trí kế toán.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "private employment agency",
-        "register with an employment agency",
-        "employment agency fee"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "expense-account-n",
-      "word": "expense account",
-      "phonetic": {
-        "us": "/ɪkˈspens əˌkaʊnt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "khoản hoặc chế độ chi phí công tác được công ty chi trả",
-          "definition_en": "an employer-approved arrangement or spending allowance under which an employee's business travel and work-related expenses are paid or reimbursed",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The sales representative charged her hotel bill to her company expense account.",
-          "vi": "Đại diện kinh doanh đã ghi hóa đơn khách sạn vào khoản chi phí công tác của công ty.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "company expense account",
-        "expense account policy",
-        "charge to an expense account"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "export-license-n",
-      "word": "export license",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "giấy phép xuất khẩu",
-          "definition_en": "an official government document or authorization required under national trade controls to export specified regulated goods",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "SHIPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The manufacturer obtained an export license before shipping the controlled equipment.",
-          "vi": "Nhà sản xuất đã xin giấy phép xuất khẩu trước khi vận chuyển thiết bị thuộc diện kiểm soát.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "apply for an export license",
-        "export license requirement",
-        "valid export license"
+        "FINANCE"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Phân biệt exhaustive (toàn diện) vs exhausted (kiệt sức).",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "evacuate-v",
-      "word": "evacuate",
+      "id": "extrapolate-v",
+      "word": "extrapolate",
       "phonetic": {
-        "us": "/ɪˈvæk.ju.eɪt/"
+        "us": "/ɪkˈstræpəleɪt/",
+        "uk": "/ɪkˈstræpəleɪt/"
       },
       "senses": [
         {
-          "pos": "v",
-          "meaning_vi": "sơ tán",
-          "definition_en": "to move people out of a dangerous building or area to a safer place",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "ngoại suy, ước tính từ dữ liệu",
+          "definition_en": "Extend the application of data to an unknown situation."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Analysts extrapolate Q4 trends from Q3.",
+          "vi": "Chuyên viên ngoại suy xu hướng Q4 từ Q3."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Extrapolate from + data.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "earnest-a",
+      "word": "earnest",
+      "phonetic": {
+        "us": "/ˈɜːrnɪst/",
+        "uk": "/ˈɜːrnɪst/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "nghiêm túc, chân thành",
+          "definition_en": "Resulting from or showing sincere and intense conviction."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They made an earnest effort to improve.",
+          "vi": "Họ nỗ lực nghiêm túc để cải thiện."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: In earnest = một cách nghiêm túc.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "ebullient-a",
+      "word": "ebullient",
+      "phonetic": {
+        "us": "/ɪˈbʌliənt/",
+        "uk": "/ɪˈbʌliənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "hào hứng, sôi nổi",
+          "definition_en": "Cheerful and full of energy."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The host gave an ebullient welcome.",
+          "vi": "Người dẫn chương trình chào đón đầy hào hứng."
+        }
+      ],
+      "topics": [
+        "EVENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Ebullient mood.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "eclipse-v",
+      "word": "eclipse",
+      "phonetic": {
+        "us": "/ɪˈklɪps/",
+        "uk": "/ɪˈklɪps/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "làm lu mờ, vượt xa",
+          "definition_en": "Deprive something of significance; surpass."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Digital sales eclipsed print revenue.",
+          "vi": "Doanh số số vượt xa doanh thu báo in."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Eclipse = surpass.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "efficacious-a",
+      "word": "efficacious",
+      "phonetic": {
+        "us": "/ˌefɪˈkeɪʃəs/",
+        "uk": "/ˌefɪˈkeɪʃəs/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "hiệu nghiệm, đạt kết quả như ý",
+          "definition_en": "Successful in producing a desired result."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Targeted ads proved highly efficacious.",
+          "vi": "Quảng cáo nhắm mục tiêu tỏ ra rất hiệu quả."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Đồng nghĩa effective.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "egregious-a",
+      "word": "egregious",
+      "phonetic": {
+        "us": "/ɪˈɡriːdʒəs/",
+        "uk": "/ɪˈɡriːdʒəs/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "nghiêm trọng quá mức, trắng trợn",
+          "definition_en": "Outstandingly bad; shocking."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An egregious billing error upset clients.",
+          "vi": "Lỗi hóa đơn nghiêm trọng làm khách bực mình."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Egregious error/violation.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "elated-a",
+      "word": "elated",
+      "phonetic": {
+        "us": "/ɪˈleɪtɪd/",
+        "uk": "/ɪˈleɪtɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "phấn khởi, vui sướng",
+          "definition_en": "Ecstatically happy."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Staff were elated by the record bonus.",
+          "vi": "Nhân viên phấn khởi vì mức thưởng kỷ lục."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Elated = thrilled.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "eloquent-a",
+      "word": "eloquent",
+      "phonetic": {
+        "us": "/ˈeləkwənt/",
+        "uk": "/ˈeləkwənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "hùng biện, lưu loát",
+          "definition_en": "Fluent or persuasive in speaking or writing."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She gave an eloquent closing speech.",
+          "vi": "Cô ấy có bài phát biểu bế mạc đầy thuyết phục."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Eloquent speaker.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "elucidate-v",
+      "word": "elucidate",
+      "phonetic": {
+        "us": "/ɪˈluːsɪdeɪt/",
+        "uk": "/ɪˈluːsɪdeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "làm sáng tỏ, giải thích rõ",
+          "definition_en": "Make something clear; explain."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Charts elucidate quarterly revenue shifts.",
+          "vi": "Biểu đồ làm rõ biến động doanh thu quý."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Elucidate = clarify.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "elusive-a",
+      "word": "elusive",
+      "phonetic": {
+        "us": "/ɪˈluːsɪv/",
+        "uk": "/ɪˈluːsɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "khó nắm bắt, khó đạt được",
+          "definition_en": "Difficult to find, catch, or achieve."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Full consensus remained elusive.",
+          "vi": "Sự đồng thuận hoàn toàn vẫn khó đạt được."
+        }
+      ],
+      "topics": [
+        "MEETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Elusive target/solution.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "emanate-v",
+      "word": "emanate",
+      "phonetic": {
+        "us": "/ˈeməneɪt/",
+        "uk": "/ˈeməneɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "bắt nguồn từ, phát ra từ",
+          "definition_en": "Originate from; be produced by."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Complaints emanated from slow shipping.",
+          "vi": "Khiếu nại bắt nguồn từ giao hàng chậm."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Emanate + FROM.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "embellish-v",
+      "word": "embellish",
+      "phonetic": {
+        "us": "/ɪmˈbelɪʃ/",
+        "uk": "/ɪmˈbelɪʃ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "tô điểm; thêu dệt thêm",
+          "definition_en": "Make more attractive by adding decorative details."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Do not embellish sales projections.",
+          "vi": "Đừng tô hồng số liệu dự báo bán hàng."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Embellish + facts/report.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "engender-v",
+      "word": "engender",
+      "phonetic": {
+        "us": "/ɪnˈdʒendər/",
+        "uk": "/ɪnˈdʒendər/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "sinh ra, tạo ra (niềm tin/tranh cãi)",
+          "definition_en": "Cause or give rise to a feeling or situation."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Clear pricing engenders buyer trust.",
+          "vi": "Bảng giá rõ ràng tạo dựng niềm tin người mua."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Engender + trust/support.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "enigma-n",
+      "word": "enigma",
+      "phonetic": {
+        "us": "/ɪˈnɪɡmə/",
+        "uk": "/ɪˈnɪɡmə/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "điều bí ẩn, khó lý giải",
+          "definition_en": "A person or thing that is mysterious or puzzling."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The sudden drop in clicks was an enigma.",
+          "vi": "Lượt nhấp giảm đột ngột là điều khó hiểu."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Remain an enigma.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "entrench-v",
+      "word": "entrench",
+      "phonetic": {
+        "us": "/ɪnˈtrentʃ/",
+        "uk": "/ɪnˈtrentʃ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "ăn sâu, bám rễ vững chắc",
+          "definition_en": "Establish an attitude or habit so firmly that change is difficult."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Remote work is entrenched in tech firms.",
+          "vi": "Làm việc từ xa đã ăn sâu tại các công ty công nghệ."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Deeply entrenched.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "enumerate-v",
+      "word": "enumerate",
+      "phonetic": {
+        "us": "/ɪˈnjuːməreɪt/",
+        "uk": "/ɪˈnjuːməreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "liệt kê từng mục",
+          "definition_en": "Mention a number of things one by one."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The contract enumerates all deliverables.",
+          "vi": "Hợp đồng liệt kê từng hạng mục bàn giao."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Enumerate = list one by one.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "ephemeral-a",
+      "word": "ephemeral",
+      "phonetic": {
+        "us": "/ɪˈfemərəl/",
+        "uk": "/ɪˈfemərəl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "phù du, ngắn ngủi",
+          "definition_en": "Lasting for a very short time."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Flash-sale traffic spikes are ephemeral.",
+          "vi": "Lượng truy cập giảm giá chớp nhoáng chỉ ngắn ngủi."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Ephemeral = short-lived.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "equivocal-a",
+      "word": "equivocal",
+      "phonetic": {
+        "us": "/ɪˈkwɪvəkəl/",
+        "uk": "/ɪˈkwɪvəkəl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "nước đôi, mập mờ",
+          "definition_en": "Open to more than one interpretation; uncertain."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The vendor gave an equivocal answer.",
+          "vi": "Nhà cung cấp trả lời nước đôi."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Equivocal = ambiguous.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "erode-v",
+      "word": "erode",
+      "phonetic": {
+        "us": "/ɪˈrəʊd/",
+        "uk": "/ɪˈrəʊd/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "xói mòn, làm suy giảm dần",
+          "definition_en": "Gradually destroy or be gradually destroyed."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Hidden fees erode customer loyalty.",
+          "vi": "Phí ẩn làm xói mòn lòng trung thành khách hàng."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Erode + trust/margins.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "eschew-v",
+      "word": "eschew",
+      "phonetic": {
+        "us": "/ɪsˈtʃuː/",
+        "uk": "/ɪsˈtʃuː/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "tránh xa, kiêng dùng",
+          "definition_en": "Deliberately avoid using; abstain from."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our café eschews single-use plastic.",
+          "vi": "Quán cà phê chúng tôi tránh dùng nhựa một lần."
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Eschew = avoid.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "estranged-a",
+      "word": "estranged",
+      "phonetic": {
+        "us": "/ɪˈstreɪndʒd/",
+        "uk": "/ɪˈstreɪndʒd/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "xa lánh, rạn nứt quan hệ",
+          "definition_en": "No longer close or affectionate to someone."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Mediation helped estranged partners talk.",
+          "vi": "Hòa giải giúp các đối tác rạn nứt nói chuyện lại."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Estranged partner.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "euphemism-n",
+      "word": "euphemism",
+      "phonetic": {
+        "us": "/ˈjuːfəmɪzəm/",
+        "uk": "/ˈjuːfəmɪzəm/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "lối nói giảm nói tránh",
+          "definition_en": "A mild word substituted for one considered too harsh."
+        }
+      ],
+      "examples": [
+        {
+          "en": "'Right-sizing' is a euphemism for layoffs.",
+          "vi": "'Tinh gọn' là cách nói giảm của cắt giảm nhân sự."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Euphemism for...",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "evasive-a",
+      "word": "evasive",
+      "phonetic": {
+        "us": "/ɪˈveɪsɪv/",
+        "uk": "/ɪˈveɪsɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "lảng tránh, né tránh",
+          "definition_en": "Tending to avoid commitment or self-revelation."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Avoid evasive answers during audits.",
+          "vi": "Tránh trả lời lảng tránh khi kiểm toán."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Evasive reply.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "exalt-v",
+      "word": "exalt",
+      "phonetic": {
+        "us": "/ɪɡˈzɔːlt/",
+        "uk": "/ɪɡˈzɔːlt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "đề cao, tán dương",
+          "definition_en": "Think or speak very highly of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Reviews exalt the hotel's rooftop spa.",
+          "vi": "Đánh giá khen ngợi spa tầng thượng khách sạn."
+        }
+      ],
+      "topics": [
+        "HOTEL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Exalt = praise highly.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "exasperate-v",
+      "word": "exasperate",
+      "phonetic": {
+        "us": "/ɪɡˈzæspəreɪt/",
+        "uk": "/ɪɡˈzæspəreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "làm bực tức, cáu tiết",
+          "definition_en": "Irritate intensely; infuriate."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Long hold times exasperate callers.",
+          "vi": "Thời gian chờ máy lâu làm người gọi bực bội."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Exasperated = frustrated.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "excavate-v",
+      "word": "excavate",
+      "phonetic": {
+        "us": "/ˈekskəveɪt/",
+        "uk": "/ˈekskəveɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "đào móng, khai quật",
+          "definition_en": "Make a hole or channel by digging."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Crews will excavate the basement Monday.",
+          "vi": "Đội thợ sẽ đào móng tầng hầm thứ Hai."
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Excavate + site/trench.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "enterprise-n",
+      "word": "enterprise",
+      "phonetic": {
+        "us": "/ˈentərpraɪz/",
+        "uk": "/ˈentərpraɪz/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "doanh nghiệp, dự án lớn",
+          "definition_en": "a business organization or ambitious project"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The software is designed for medium and large enterprises.",
+          "vi": "Phần mềm được thiết kế cho các doanh nghiệp vừa và lớn."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Hay gặp trong cụm enterprise solutions (giải pháp doanh nghiệp)."
+    },
+    {
+      "id": "equip-v",
+      "word": "equip",
+      "phonetic": {
+        "us": "/ɪˈkwɪp/",
+        "uk": "/ɪˈkwɪp/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "trang bị",
+          "definition_en": "to supply with necessary tools or items"
+        }
+      ],
+      "examples": [
+        {
+          "en": "All meeting rooms are equipped with video conferencing tools.",
+          "vi": "Mọi phòng họp đều được trang bị thiết bị hội nghị truyền hình."
         }
       ],
       "topics": [
         "FACILITY",
-        "AIRPORT",
-        "HOTEL"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "evacuate",
-        "vs_es": "evacuates",
-        "v2": "evacuated",
-        "v3": "evacuated",
-        "ving": "evacuating"
-      },
-      "examples": [
-        {
-          "en": "Alarms sounded at noon, prompting hotel guests and staff to evacuate calmly through the north exit.",
-          "vi": "Chuông báo động vang lên vào buổi trưa khiến khách lưu trú và nhân viên khách sạn bình tĩnh sơ tán qua lối thoát phía bắc.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "evacuate the building",
-        "evacuate passengers safely",
-        "evacuate immediately"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "exclusively-adv",
-      "word": "exclusively",
-      "phonetic": {
-        "us": "/ɪksˈkluː.sɪv.li/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "meaning_vi": "độc quyền; dành riêng",
-          "definition_en": "only for one person, group, or purpose and not shared with others",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "MARKETING",
-        "SHOPPING",
-        "HOTEL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The executive lounge on the top floor is reserved exclusively for loyalty program members.",
-          "vi": "Phòng chờ hạng thương gia ở tầng cao nhất được dành riêng cho hội viên chương trình khách hàng thân thiết.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "available exclusively to",
-        "sold exclusively online",
-        "reserved exclusively for"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "empower-v",
-      "word": "empower",
-      "phonetic": {
-        "us": "/ɪmˈpaʊ.ɚ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "trao quyền; ủy quyền",
-          "definition_en": "to give someone the authority or freedom to do something or make decisions",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "BUSINESS",
-        "CAREER"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "empower",
-        "vs_es": "empowers",
-        "v2": "empowered",
-        "v3": "empowered",
-        "ving": "empowering"
-      },
-      "examples": [
-        {
-          "en": "Customer service agents are empowered to issue full refunds without managerial approval.",
-          "vi": "Các nhân viên chăm sóc khách hàng được trao quyền hoàn tiền toàn bộ mà không cần sự chấp thuận của cấp quản lý.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "empower employees",
-        "empower staff to decide",
-        "empower local managers"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "economical-adj",
-      "word": "economical",
-      "phonetic": {
-        "us": "/ˌiː.kəˈnɑː.mɪ.kəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "tiết kiệm chi phí; có hiệu quả kinh tế",
-          "definition_en": "using only the resources, energy, or money necessary, avoiding waste or unnecessary expense",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "PURCHASING",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Switching to energy-efficient lighting across all company warehouses proved to be an economical choice.",
-          "vi": "Chuyển sang sử dụng hệ thống chiếu sáng tiết kiệm năng lượng trên toàn bộ kho hàng của công ty đã chứng tỏ là một lựa chọn tiết kiệm chi phí.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "an economical solution",
-        "economical to operate",
-        "an economical vehicle"
+        "TECHNOLOGY"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Cấu trúc bị động cực quen: be equipped WITH + thiết bị."
     },
     {
-      "id": "equitable-adj",
-      "word": "equitable",
+      "id": "expand-v",
+      "word": "expand",
       "phonetic": {
-        "us": "/ˈek.wə.t̬ə.bəl/"
+        "us": "/ɪkˈspænd/",
+        "uk": "/ɪkˈspænd/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "meaning_vi": "công bằng; bình đẳng và vô tư",
-          "definition_en": "treating everyone fairly, impartially, and in accordance with reason and equity",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "verb",
+          "meaning_vi": "mở rộng",
+          "definition_en": "to increase in size, scope, or number"
         }
       ],
-      "topics": [
-        "LEGAL",
-        "HR",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "The mediator helped both corporate partners establish an equitable revenue-sharing formula.",
-          "vi": "Người hòa giải đã giúp cả hai đối tác doanh nghiệp thiết lập một công thức chia sẻ doanh thu công bằng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "equitable distribution",
-        "equitable treatment",
-        "an equitable resolution"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "embezzlement-n",
-      "word": "embezzlement",
-      "phonetic": {
-        "us": "/ɪmˈbez.əl.mənt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hành vi biển thủ công quỹ hoặc tiền được giao quản lý",
-          "definition_en": "the crime of secretly stealing money or property that has been placed in one's care",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "en": "The company plans to expand into Southeast Asian markets.",
+          "vi": "Công ty dự kiến mở rộng sang các thị trường Đông Nam Á."
         }
       ],
       "topics": [
-        "FINANCE",
-        "LEGAL",
-        "BANKING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Dual-signature payment controls help prevent embezzlement inside accounting departments.",
-          "vi": "Cơ chế kiểm soát thanh toán hai chữ ký giúp ngăn ngừa biển thủ trong phòng kế toán.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "prevent embezzlement",
-        "embezzlement case",
-        "charged with embezzlement"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "endowment-n",
-      "word": "endowment",
-      "phonetic": {
-        "us": "/ɪnˈdaʊ.mənt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quỹ tài trợ dài hạn dùng tiền lãi để hỗ trợ tổ chức giáo dục hoặc nghiên cứu",
-          "definition_en": "money donated to an institution whose investment income supports ongoing programs",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "EDUCATION",
-        "BANKING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Alumni donations expanded the college endowment to support more technical scholarships.",
-          "vi": "Khoản đóng góp của cựu sinh viên đã mở rộng quỹ tài trợ của trường để cấp thêm học bổng kỹ thuật.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "endowment fund",
-        "university endowment",
-        "manage an endowment"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "entitle-v",
-      "word": "entitle",
-      "phonetic": {
-        "us": "/ɪnˈtaɪ.t̬əl/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "trao quyền hợp pháp hoặc cho phép ai đó được hưởng một chế độ",
-          "definition_en": "to give someone the official right to receive a benefit, service, or privilege",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "LEGAL",
-        "CUSTOMER"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "entitle",
-        "vs_es": "entitles",
-        "v2": "entitled",
-        "v3": "entitled",
-        "ving": "entitling"
-      },
-      "examples": [
-        {
-          "en": "Gold membership cards entitle travelers to complimentary access in all airport lounges.",
-          "vi": "Thẻ thành viên hạng vàng cho phép hành khách sử dụng miễn phí toàn bộ phòng chờ sân bay.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "entitle members to",
-        "entitle employees to leave",
-        "be entitled to compensation"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "equity-n",
-      "word": "equity",
-      "phonetic": {
-        "us": "/ˈek.wə.t̬i/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "vốn chủ sở hữu hoặc giá trị tài sản ròng sau khi trừ nợ",
-          "definition_en": "the value of ownership in a company or property after subtracting all debts",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
         "BUSINESS",
-        "REAL_ESTATE"
+        "MARKETING"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Founders retained majority equity while raising capital from two institutional investors.",
-          "vi": "Các nhà sáng lập vẫn giữ phần lớn vốn cổ phần khi huy động vốn từ hai nhà đầu tư tổ chức.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "private equity",
-        "shareholder equity",
-        "equity stake"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "B1",
+      "tips": "Mẹo: Danh từ là expansion (sự mở rộng), không nhầm với expense (chi phí)!"
     },
     {
-      "id": "exhibit-v",
-      "word": "exhibit",
+      "id": "expire-v",
+      "word": "expire",
       "phonetic": {
-        "us": "/ɪɡˈzɪb.ɪt/"
+        "us": "/ɪkˈspaɪər/",
+        "uk": "/ɪkˈspaɪər/"
       },
       "senses": [
         {
-          "pos": "v",
-          "meaning_vi": "trưng bày sản phẩm tại triển lãm hoặc thể hiện rõ một phẩm chất",
-          "definition_en": "to display products publicly at a trade show or clearly demonstrate a quality",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "hết hạn",
+          "definition_en": "to come to an end of validity"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Your software license will expire at the end of this month.",
+          "vi": "Giấy phép phần mềm của bạn sẽ hết hạn vào cuối tháng này."
         }
       ],
       "topics": [
-        "EVENT",
-        "MARKETING",
-        "BUSINESS"
+        "TIME",
+        "LEGAL"
       ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "exhibit",
-        "vs_es": "exhibits",
-        "v2": "exhibited",
-        "v3": "exhibited",
-        "ving": "exhibiting"
-      },
-      "examples": [
-        {
-          "en": "Over forty robotics manufacturers will exhibit their automated loaders at next month's expo.",
-          "vi": "Hơn bốn mươi hãng chế tạo robot sẽ trưng bày máy bốc xếp tự động tại triển lãm tháng tới.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "exhibit at a trade fair",
-        "exhibit new products",
-        "exhibit strong growth"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "earnings-n",
-      "word": "earnings",
-      "phonetic": {
-        "us": "/ˈɝː.nɪŋz/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thu nhập; khoản tiền kiếm được; lợi nhuận",
-          "definition_en": "money received for work, or the profit made by a company during a particular period",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "HR",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The company reported higher earnings despite rising operating costs.",
-          "vi": "Công ty báo cáo lợi nhuận cao hơn dù chi phí vận hành tăng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "annual earnings",
-        "report earnings",
-        "earnings growth"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "Cambridge Dictionary level B2"
+      "cefr_level": "B1",
+      "tips": "Mẹo: Danh từ expiration date (ngày hết hạn) rất hay gặp trên thẻ, phiếu giảm giá."
     }
-  ]
+  ],
+  "total": 165
 }

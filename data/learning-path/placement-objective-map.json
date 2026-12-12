@@ -118,6 +118,30 @@
       "domain": "reading",
       "domainLabel": "Đọc hiểu thông tin",
       "objectiveId": "PL-READ-01"
+    },
+    {
+      "questionId": "place-b2-01",
+      "domainId": "grammar",
+      "objectiveId": "PL-GRM-01",
+      "level": "B2"
+    },
+    {
+      "questionId": "place-b2-02",
+      "domainId": "grammar",
+      "objectiveId": "PL-GRM-01",
+      "level": "B2"
+    },
+    {
+      "questionId": "place-b2-03",
+      "domainId": "vocabulary",
+      "objectiveId": "PL-VOC-01",
+      "level": "B2"
+    },
+    {
+      "questionId": "place-b2-04",
+      "domainId": "reading",
+      "objectiveId": "PL-RDG-01",
+      "level": "B2"
     }
   ]
 }

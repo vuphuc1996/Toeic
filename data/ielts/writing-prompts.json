@@ -1,0 +1,358 @@
+{
+  "schemaVersion": "1.0.0",
+  "total": 14,
+  "prompts": [
+    {
+      "id": "ielts-w-t1-01",
+      "task": "Task 1",
+      "type": "Line Graph",
+      "bandTarget": "7.5+",
+      "prompt": "The graph below shows the percentage of households with high-speed internet access in three countries between 2010 and 2022.",
+      "outline": [
+        "Introduction: Paraphrase đề bài (The line graph illustrates the proportion of homes having broadband access...).",
+        "Overview: Nêu 2 xu hướng lớn nhất — cả 3 nước đều tăng mạnh; Country A luôn dẫn đầu, Country C tăng nhanh nhất.",
+        "Body 1: Mô tả số liệu Country A và Country B (điểm đầu 2010, điểm cắt/chững, điểm cuối 2022).",
+        "Body 2: So sánh Country C (xuất phát thấp nhất nhưng bứt phá mạnh sau 2016)."
+      ],
+      "keyVocabulary": [
+        "proportion of households",
+        "rose steadily",
+        "overtook",
+        "remained the highest",
+        "experienced a sharp surge"
+      ],
+      "modelEssay": "The line graph illustrates the proportion of households equipped with high-speed internet across three nations from 2010 to 2022. Overall, all three countries experienced significant upward trends over the twelve-year period, with Country A consistently maintaining the highest adoption rate and Country C recording the most dramatic growth. In 2010, approximately 45% of homes in Country A had broadband access, compared with 30% in Country B and just 10% in Country C. By 2016, Country A climbed steadily to 75%, while Country B reached 58%. Thereafter, growth in Country A plateaued near 92% in 2022, whereas Country B continued rising to 84%. Meanwhile, Country C saw a modest increase to 25% by 2016 before surging sharply to 78% in 2022, narrowing the gap with the leading nations.",
+      "translationVi": "Biểu đồ đường minh họa tỷ lệ hộ gia đình có internet tốc độ cao tại ba quốc gia từ 2010 đến 2022. Nhìn chung, cả ba nước đều tăng mạnh, trong đó nước A luôn dẫn đầu và nước C tăng trưởng ấn tượng nhất...",
+      "tips": [
+        "Công thức Overview vàng: Không đưa con số cụ thể vào Overview; chỉ nêu Xu hướng chung (tăng/giảm) + Đối tượng cao nhất/thấp nhất.",
+        "Mẹo chia Body: Chia theo nhóm nước hoặc theo mốc thời gian (2010-2016 vs 2016-2022) để bài mạch lạc."
+      ]
+    },
+    {
+      "id": "ielts-w-t1-02",
+      "task": "Task 1",
+      "type": "Bar Chart",
+      "bandTarget": "7.5+",
+      "prompt": "The bar chart compares average weekly hours spent on remote work by employees across four industries in 2019 and 2024.",
+      "outline": [
+        "Introduction: Paraphrase 'compares average weekly hours spent on telecommuting'.",
+        "Overview: Giờ làm từ xa tăng ở cả 4 ngành; Công nghệ (IT) cao nhất, Sản xuất (Manufacturing) thấp nhất.",
+        "Body 1: Phân tích nhóm cao (IT & Finance) và mức tăng gấp đôi/gấp ba.",
+        "Body 2: Phân tích nhóm thấp hơn (Education & Manufacturing) kèm số liệu đối chiếu."
+      ],
+      "keyVocabulary": [
+        "telecommuting",
+        "more than doubled",
+        "by contrast",
+        "accounted for the lowest figure",
+        "widened significantly"
+      ],
+      "modelEssay": "The bar chart compares the average number of hours per week employees worked remotely in four sectors in 2019 and 2024. Overall, remote work hours increased substantially across every industry, with the technology sector recording the highest figures in both years and manufacturing remaining the lowest. In 2019, IT staff averaged 10 remote hours weekly, more than double the figure for finance (4.5 hours). By 2024, remote work in IT surged to 26 hours per week, while finance rose nearly threefold to 15 hours. By contrast, education and manufacturing started from much lower bases of 2 hours and 1 hour respectively in 2019. Although education climbed to 9 hours by 2024, manufacturing saw only a slight rise to 3 hours, reflecting the hands-on nature of factory work.",
+      "translationVi": "Biểu đồ cột so sánh số giờ làm việc từ xa trung bình mỗi tuần ở bốn ngành năm 2019 và 2024. Nhìn chung, giờ làm từ xa tăng mạnh ở mọi ngành, cao nhất là CNTT và thấp nhất là sản xuất.",
+      "tips": [
+        "Mẹo Task 1 so sánh 2 năm: Dùng cấu trúc 'more than double', 'nearly threefold', 'started from a lower base' để tránh lặp từ 'increased'."
+      ]
+    },
+    {
+      "id": "ielts-w-t1-03",
+      "task": "Task 1",
+      "type": "Process Diagram",
+      "bandTarget": "7.5+",
+      "prompt": "The diagram illustrates the stages involved in recycling plastic bottles into new packaging products.",
+      "outline": [
+        "Introduction: The diagram depicts the linear/cyclical process by which used plastic bottles are recycled.",
+        "Overview: Nêu tổng số bước (6–8 bước chính) từ thu gom/phân loại đến nấu chảy và tạo sản phẩm mới.",
+        "Body 1: Giai đoạn chuẩn bị (thu gom → phân loại màu → ép khối → nghiền mảnh → rửa sạch).",
+        "Body 2: Giai đoạn sản xuất (làm khô → nấu chảy thành hạt nhựa → đúc thành chai/bao bì mới)."
+      ],
+      "keyVocabulary": [
+        "undergoes",
+        "sorted by color",
+        "shredded into flakes",
+        "melted into pellets",
+        "molded into"
+      ],
+      "modelEssay": "The diagram illustrates the cyclical process through which discarded plastic bottles are transformed into new packaging items. Overall, the process consists of seven main stages, beginning with collection and sorting and culminating in molding plastic pellets into finished containers. Initially, used bottles are collected from recycling bins and transported to a facility, where they are manually and optically sorted by color. Next, the sorted bottles are compressed into dense bales and fed into a shredder, which cuts them into small plastic flakes. These flakes are thoroughly washed to remove labels and impurities. In the final phase, the clean flakes are dried, heated, and melted into uniform resin pellets. Finally, these pellets are molded under high pressure into brand-new bottles ready for retail distribution.",
+      "translationVi": "Sơ đồ minh họa quy trình tuần hoàn tái chế chai nhựa đã qua sử dụng thành bao bì mới, gồm bảy bước chính từ thu gom, phân loại, nghiền rửa đến nấu chảy tạo hạt và đúc thành chai mới.",
+      "tips": [
+        "Công thức vàng cho Process: Luôn dùng thể Bị động (are sorted, is melted) + từ nối trình tự (Initially, Next, Subsequently, Finally)."
+      ]
+    },
+    {
+      "id": "ielts-w-t2-01",
+      "task": "Task 2",
+      "type": "Opinion (Agree/Disagree)",
+      "bandTarget": "7.5+",
+      "prompt": "Some people believe that governments should invest more in public transportation rather than building wider roads for private cars. To what extent do you agree or disagree?",
+      "outline": [
+        "Introduction: Paraphrase đề bài + Thesis statement (I strongly agree that prioritizing public transit yields greater environmental and economic benefits).",
+        "Body 1 (Lý do 1 - Môi trường & Ùn tắc): Mở rộng đường chỉ khuyến khích thêm xe cá nhân (induced demand), trong khi tàu/xe buýt chở được nhiều người và giảm khí thải.",
+        "Body 2 (Lý do 2 - Công bằng xã hội & Chi phí): Giao thông công cộng giúp người thu nhập thấp đi lại dễ dàng và tiết kiệm chi phí hạ tầng dài hạn.",
+        "Conclusion: Khẳng định lại quan điểm + tóm tắt 2 luận điểm chính."
+      ],
+      "keyVocabulary": [
+        "alleviate traffic congestion",
+        "curb carbon emissions",
+        "economically viable",
+        "viable alternative",
+        "long-term sustainability"
+      ],
+      "modelEssay": "It is often argued that state budgets should prioritize mass transit systems over expanding roadways for private vehicles. I strongly agree with this view, as investing in public transportation is far more effective in reducing congestion and protecting the environment. First, building wider roads rarely solves traffic gridlock in the long run. When extra lanes are added, more commuters are encouraged to drive, eventually recreating the same bottlenecks. By contrast, a reliable network of trains and electric buses moves thousands of passengers simultaneously while significantly curbing carbon emissions per capita. Furthermore, public transit promotes social equity and economic efficiency. Not everyone can afford a private vehicle, so accessible buses and subways ensure that students, seniors, and low-income workers can reach jobs and schools affordably. Although road expansion offers temporary relief, prioritizing public transit delivers lasting urban sustainability. In conclusion, directing public funds toward mass transit rather than highway widening is a wiser strategy for building cleaner, less congested cities.",
+      "translationVi": "Nhiều người cho rằng ngân sách nhà nước nên ưu tiên giao thông công cộng hơn là mở rộng đường cho xe cá nhân. Tôi hoàn toàn đồng ý vì giao thông công cộng giải quyết ùn tắc bền vững, giảm khí thải và đảm bảo công bằng xã hội.",
+      "tips": [
+        "Mẹo viết Opinion Essay: Chọn 1 phía rõ ràng (Strongly agree/disagree) sẽ dễ triển khai 2 đoạn thân bài sâu sắc hơn là đứng giữa.",
+        "Công thức viết đoạn PEEL: Point (Luận điểm) → Explain (Giải thích tại sao) → Example (Ví dụ cụ thể) → Link (Chốt lại)."
+      ]
+    },
+    {
+      "id": "ielts-w-t2-02",
+      "task": "Task 2",
+      "type": "Discussion (Both Views)",
+      "bandTarget": "7.5+",
+      "prompt": "Some people think remote work improves work-life balance, while others argue it reduces team collaboration and career growth. Discuss both views and give your own opinion.",
+      "outline": [
+        "Introduction: Nêu 2 luồng quan điểm + Thesis (Dù làm từ xa giúp linh hoạt, mô hình kết hợp hybrid là tối ưu nhất).",
+        "Body 1 (Quan điểm A): Lợi ích cân bằng cuộc sống (tiết kiệm thời gian di chuyển, linh hoạt chăm sóc gia đình).",
+        "Body 2 (Quan điểm B + Ý kiến cá nhân): Hạn chế kết nối nhóm và thăng tiến (ít trao đổi trực tiếp, khó học hỏi người đi trước) → ủng hộ mô hình hybrid.",
+        "Conclusion: Tóm tắt hai mặt và khẳng định mô hình hybrid cân bằng được cả hai."
+      ],
+      "keyVocabulary": [
+        "work-life balance",
+        "commuting time",
+        "spontaneous collaboration",
+        "mentorship",
+        "hybrid arrangement"
+      ],
+      "modelEssay": "While remote work is widely praised for enhancing personal flexibility, critics contend that it weakens workplace collaboration and hinders professional advancement. Both perspectives have merit, though a hybrid model offers the most balanced solution. Proponents of telecommuting emphasize the substantial time saved by eliminating daily commutes. Employees can redirect those hours toward family responsibilities, exercise, or rest, which often reduces burnout and boosts individual focus. On the other hand, working exclusively from home can create communication silos. Spontaneous brainstorming by the whiteboard and informal mentorship—both crucial for junior staff seeking career growth—are difficult to replicate on video calls. In my view, combining two or three office days with remote days preserves team cohesion without sacrificing flexibility. In conclusion, remote work undoubtedly supports personal well-being, yet periodic in-person interaction remains indispensable for collaboration and career progression.",
+      "translationVi": "Trong khi làm việc từ xa được khen ngợi giúp cân bằng cuộc sống, nhiều người lo ngại nó làm giảm gắn kết nhóm và cơ hội thăng tiến. Cả hai góc nhìn đều có cơ sở, và mô hình kết hợp (hybrid) là giải pháp tối ưu nhất.",
+      "tips": [
+        "Mẹo Discussion Essay: Bắt buộc phải phân tích ĐỀU cả 2 vế rồi mới nêu quan điểm cá nhân (không được bỏ sót vế nào)."
+      ]
+    },
+    {
+      "id": "ielts-w-t2-03",
+      "task": "Task 2",
+      "type": "Problem & Solution",
+      "bandTarget": "7.5+",
+      "prompt": "In many major cities, housing prices have become unaffordable for young adults. What are the main causes of this problem, and what measures can governments take to address it?",
+      "outline": [
+        "Introduction: Paraphrase vấn đề giá nhà đắt đỏ + nêu cấu trúc bài (nguyên nhân và giải pháp).",
+        "Body 1 (Causes): Nguồn cung đất hạn chế + đầu cơ bất động sản + dòng người di cư vào đô thị tìm việc.",
+        "Body 2 (Solutions): Xây nhà ở xã hội giá phải chăng + đánh thuế cao nhà bỏ trống + phát triển giao thông kết nối vùng vệ tinh.",
+        "Conclusion: Tóm tắt nguyên nhân cốt lõi và nhấn mạnh cần kết hợp chính sách thuế và hạ tầng."
+      ],
+      "keyVocabulary": [
+        "unaffordable",
+        "speculative investment",
+        "urban migration",
+        "subsidized housing",
+        "alleviate the shortage"
+      ],
+      "modelEssay": "Rapidly rising property prices in major metropolitan areas have placed homeownership out of reach for many young professionals. This crisis stems primarily from urban population growth and speculative investment, though targeted government policies can help alleviate it. Two main factors drive this affordability gap. First, steady migration into cities in search of higher-paying jobs creates intense demand for limited central land. Second, wealthy investors frequently purchase multiple apartments as speculative assets, pushing prices far beyond what average salaries can support. To address these issues, authorities should combine supply-side and tax measures. Governments can incentivize developers to build affordable, high-density housing near transit hubs while imposing higher taxes on vacant investment properties. Additionally, expanding high-speed commuter rail to satellite towns would allow young workers to live further out without enduring long commutes. In conclusion, curbing speculation and expanding transit-linked housing supply are essential steps toward making urban housing attainable again.",
+      "translationVi": "Giá nhà tăng phi mã ở các đô thị lớn khiến người trẻ khó mua nhà. Nguyên nhân chính là di cư đô thị và đầu cơ, và chính phủ có thể giải quyết bằng nhà ở xã hội, thuế nhà bỏ trống và giao thông kết nối vùng vệ tinh.",
+      "tips": [
+        "Mẹo Problem-Solution: Giải pháp ở Body 2 phải khớp trực tiếp với Nguyên nhân đã nêu ở Body 1 (ví dụ: có đầu cơ → đánh thuế nhà bỏ trống)."
+      ]
+    },
+    {
+      "id": "ielts-w-t1-04",
+      "task": "Task 1",
+      "type": "Pie Chart",
+      "bandTarget": "7.5+",
+      "prompt": "The pie charts below show the sources of electricity generated in Germany in 2005 and 2023.",
+      "outline": [
+        "Introduction: Paraphrase 'sources of electricity generated in Germany in 2005 and 2023'.",
+        "Overview: Năng lượng hóa thạch (than/khí) giảm mạnh tỷ trọng; năng lượng tái tạo (gió/mặt trời) vươn lên chiếm phần lớn.",
+        "Body 1: So sánh nhóm nhiên liệu hóa thạch & hạt nhân (2005 vs 2023).",
+        "Body 2: Phân tích sự bứt phá của gió, mặt trời và thủy điện."
+      ],
+      "keyVocabulary": [
+        "accounted for",
+        "share shrank",
+        "clean energy",
+        "overtook",
+        "combined proportion"
+      ],
+      "modelEssay": "The two pie charts compare the percentage breakdown of electricity generation by source in Germany in 2005 and 2023. Overall, Germany shifted markedly away from coal and nuclear power toward renewable energy, with wind and solar together accounting for the largest share by 2023. In 2005, coal generated nearly half of all electricity (47%), followed by nuclear power at 26% and natural gas at 12%, while wind and solar combined contributed under 7%. By 2023, nuclear energy dropped to zero following phase-out policies, and coal's share shrank to 22%. Conversely, wind power surged to 31% and solar rose to 14%, making renewables the predominant electricity source.",
+      "translationVi": "Hai biểu đồ tròn so sánh cơ cấu nguồn phát điện tại Đức năm 2005 và 2023. Nhìn chung, Đức dịch chuyển mạnh từ than đá và hạt nhân sang năng lượng tái tạo.",
+      "tips": [
+        "Mẹo Pie Chart: Dùng đa dạng từ chỉ tỷ lệ: 'accounted for', 'made up', 'constituted', 'represented X% of the total'."
+      ]
+    },
+    {
+      "id": "ielts-w-t1-05",
+      "task": "Task 1",
+      "type": "Table",
+      "bandTarget": "7.5+",
+      "prompt": "The table below shows average monthly spending (in USD) on housing, food, and transport by single residents in four cities in 2024.",
+      "outline": [
+        "Introduction: Paraphrase 'average monthly expenditure across three categories in four cities'.",
+        "Overview: Nhà ở (Housing) chiếm chi phí lớn nhất ở cả 4 thành phố; City A đắt đỏ nhất, City D rẻ nhất.",
+        "Body 1: So sánh hạng mục Housing (chiếm tỷ trọng cao nhất) giữa 4 thành phố.",
+        "Body 2: So sánh Food và Transport, nêu rõ chênh lệch giữa các thành phố."
+      ],
+      "keyVocabulary": [
+        "monthly expenditure",
+        "by far the highest",
+        "marginally lower",
+        "respectively",
+        "cost of living"
+      ],
+      "modelEssay": "The table compares average monthly spending in US dollars across housing, food, and transport for single residents in four cities in 2024. Overall, housing represented the largest expense in every location, with City A recording the highest overall living costs and City D the lowest. In City A, residents spent $2,100 monthly on rent, more than double the $950 figure in City D, while City B and City C averaged $1,650 and $1,300 respectively. A similar pattern appeared in food expenses, ranging from $620 in City A down to $340 in City D. Transport costs showed smaller variation, sitting between $180 in City A and $95 in City D.",
+      "translationVi": "Bảng số liệu so sánh chi tiêu hàng tháng (USD) cho nhà ở, thực phẩm và đi lại tại bốn thành phố năm 2024. Nhà ở luôn là khoản lớn nhất ở mọi nơi.",
+      "tips": [
+        "Mẹo Table: Đừng đọc từng ô theo hàng ngang máy móc; hãy nhóm theo cột lớn nhất (Housing) và chỉ ra khoảng dao động (ranging from X to Y)."
+      ]
+    },
+    {
+      "id": "ielts-w-t1-06",
+      "task": "Task 1",
+      "type": "Map Comparison",
+      "bandTarget": "7.5+",
+      "prompt": "The two maps below show the layout of Central Park Library in 2000 and after its redevelopment in 2024.",
+      "outline": [
+        "Introduction: The maps illustrate how Central Park Library was redesigned between 2000 and 2024.",
+        "Overview: Thư viện được hiện đại hóa mạnh: giảm kệ sách in truyền thống, thêm khu máy tính, phòng học nhóm và quán cà phê.",
+        "Body 1: Thay đổi ở khu vực phía Bắc & Trung tâm (kệ sách cũ → khu học nhóm & không gian số).",
+        "Body 2: Thay đổi ở khu vực lối vào phía Nam (quầy thủ thư dời vị trí, mở thêm café và sảnh tự mượn sách)."
+      ],
+      "keyVocabulary": [
+        "underwent major redevelopment",
+        "replaced by",
+        "converted into",
+        "relocated to",
+        "remained unchanged"
+      ],
+      "modelEssay": "The two floor plans illustrate the structural changes made to Central Park Library between 2000 and 2024. Overall, the library underwent significant modernization, replacing several traditional book stacks with collaborative study rooms, digital workstations, and a café. In the northern wing, the large silent reading room from 2000 was partitioned into four glass-walled group study pods, while the adjacent reference bookshelves were converted into a computer lab. In the center, the main circulation desk remained in its original position, though self-checkout kiosks were added beside it. Finally, along the southern entrance, the former magazine corner was replaced by a seating café.",
+      "translationVi": "Hai bản đồ mặt bằng minh họa sự cải tạo của Thư viện Central Park từ năm 2000 đến 2024, chuyển đổi nhiều kệ sách truyền thống thành phòng học nhóm, khu máy tính và quán cà phê.",
+      "tips": [
+        "Mẹo Map: Luôn dùng la bàn (in the north / to the east) và động từ bị động chỉ biến đổi (was converted into, was replaced by, remained intact)."
+      ]
+    },
+    {
+      "id": "ielts-w-t2-04",
+      "task": "Task 2",
+      "type": "Advantages & Disadvantages",
+      "bandTarget": "7.5+",
+      "prompt": "More universities are offering entire degree programs online rather than on campus. Do the advantages of this trend outweigh the disadvantages?",
+      "outline": [
+        "Introduction: Nêu xu hướng học đại học trực tuyến + Thesis (Lợi ích về khả năng tiếp cận và chi phí vượt trội hơn hạn chế nếu được thiết kế tốt).",
+        "Body 1 (Disadvantages): Thiếu tương tác trực tiếp, dễ mất động lực tự học, hạn chế thực hành phòng thí nghiệm.",
+        "Body 2 (Advantages - Stronger): Phá bỏ rào cản địa lý, tiết kiệm học phí & sinh hoạt phí, linh hoạt cho người đang đi làm.",
+        "Conclusion: Khẳng định ưu điểm vượt trội hơn nhược điểm."
+      ],
+      "keyVocabulary": [
+        "outweigh",
+        "geographical barriers",
+        "self-discipline",
+        "tuition burden",
+        "democratize education"
+      ],
+      "modelEssay": "An increasing number of universities now deliver full degree programs online. While virtual degrees present challenges regarding peer interaction and self-discipline, I believe their advantages in affordability and accessibility outweigh these drawbacks. Admittedly, studying entirely online can feel isolating. Without face-to-face seminars or campus clubs, students may miss spontaneous networking and struggle to stay motivated, and science majors still require physical laboratories. Nevertheless, the benefits are far more transformative. Online degrees eliminate relocation and housing expenses, making higher education financially viable for working adults and rural students. Moreover, asynchronous lectures allow learners to balance study with family or job commitments. In conclusion, although online programs lack campus life, their power to broaden educational access makes them a net positive.",
+      "translationVi": "Ngày càng nhiều đại học đào tạo toàn bộ chương trình trực tuyến. Dù thiếu tương tác sân trường, lợi ích về chi phí và khả năng tiếp cận rộng rãi vẫn vượt trội hơn.",
+      "tips": [
+        "Mẹo 'Outweigh': Đặt phía bạn cho là YẾU hơn ở Body 1 (dùng Admittedly...), đặt phía MẠNH hơn ở Body 2 (Nevertheless...) để mạch lập luận thuận chiều."
+      ]
+    },
+    {
+      "id": "ielts-w-t2-05",
+      "task": "Task 2",
+      "type": "Two-Part Question",
+      "bandTarget": "7.5+",
+      "prompt": "In many countries, people are buying more consumer goods than ever before. Why is this happening, and is it a positive or negative development?",
+      "outline": [
+        "Introduction: Paraphrase sự gia tăng tiêu dùng + trả lời ngắn gọn cả 2 câu hỏi (do quảng cáo số & mua sắm một chạm; xu hướng này thiên về tiêu cực).",
+        "Body 1 (Why): Tiếp thị cá nhân hóa trên mạng xã hội + tín dụng/trả góp dễ dàng + vòng đời sản phẩm ngắn.",
+        "Body 2 (Positive or Negative): Dù kích thích kinh tế ngắn hạn, tác động tiêu cực lớn hơn (rác thải điện tử, cạn kiệt tài nguyên, nợ tiêu dùng cá nhân).",
+        "Conclusion: Tóm tắt nguyên nhân và khẳng định đây là xu hướng đáng lo ngại nếu thiếu tiêu dùng bền vững."
+      ],
+      "keyVocabulary": [
+        "consumerism",
+        "one-click purchasing",
+        "planned obsolescence",
+        "electronic waste",
+        "ecological footprint"
+      ],
+      "modelEssay": "Global consumption of retail goods has reached unprecedented levels in recent years. This surge is largely driven by aggressive digital marketing and effortless credit access, and overall it represents a negative development due to severe environmental and financial consequences. Two forces fuel this buying spree. Social media algorithms constantly expose users to personalized advertisements, while one-click checkout and buy-now-pay-later apps remove the friction of spending. Although brisk retail sales support jobs and tax revenues in the short term, the long-term fallout is troubling. Overproduction accelerates resource depletion and generates mountains of packaging and electronic waste, while households accumulate high-interest debt. Therefore, without a shift toward durable goods and mindful consumption, rising consumerism remains largely harmful.",
+      "translationVi": "Tiêu dùng hàng hóa tăng kỷ lục do tiếp thị số và thanh toán trả góp quá dễ dàng; nhìn chung đây là xu hướng tiêu cực vì gây rác thải và nợ cá nhân.",
+      "tips": [
+        "Mẹo Two-Part Question: Chia mỗi câu hỏi thành 1 đoạn Body riêng biệt để giám khảo thấy bạn trả lời trọn vẹn cả 2 yêu cầu."
+      ]
+    },
+    {
+      "id": "ielts-w-t2-06",
+      "task": "Task 2",
+      "type": "Opinion (AI & Employment)",
+      "bandTarget": "7.5+",
+      "prompt": "Artificial intelligence will replace many human jobs in the near future. Should governments restrict the use of AI in the workplace to protect employment?",
+      "outline": [
+        "Introduction: Thừa nhận AI thay thế một số việc lặp lại + Thesis (Không nên cấm/hạn chế cứng nhắc mà nên tái đào tạo nhân lực và đánh thuế công bằng).",
+        "Body 1 (Lý do không nên cấm): Hạn chế AI làm giảm năng suất quốc gia và khiến doanh nghiệp trong nước tụt hậu cạnh tranh toàn cầu.",
+        "Body 2 (Giải pháp thay thế): Đầu tư vào giáo dục kỹ năng số, hỗ trợ chuyển đổi nghề nghiệp và dùng AI để bổ trợ (augment) con người.",
+        "Conclusion: Khẳng định quản lý thông minh và đào tạo lại tốt hơn là cấm đoán."
+      ],
+      "keyVocabulary": [
+        "mundane tasks",
+        "stifle innovation",
+        "reskilling programs",
+        "competitive edge",
+        "human oversight"
+      ],
+      "modelEssay": "As artificial intelligence automates routine tasks across offices and factories, some argue that governments should limit its workplace adoption to safeguard jobs. I disagree with strict restrictions, as curbing AI would stifle innovation; instead, policymakers should focus on workforce reskilling. Imposing bans or heavy quotas on automation would erode a nation's economic competitiveness, since rival countries embracing AI would produce goods faster and more cheaply. Rather than resisting technological progress, governments and employers should reinvest productivity gains into subsidized retraining programs, helping displaced workers transition into roles requiring human judgment, empathy, and AI oversight. In short, adapting the labor force is far more sustainable than restricting technology.",
+      "translationVi": "Tôi không đồng ý việc hạn chế cứng nhắc AI tại nơi làm việc vì sẽ kìm hãm đổi mới và năng lực cạnh tranh; thay vào đó chính phủ nên đầu tư đào tạo lại nhân lực.",
+      "tips": [
+        "Mẹo đề công nghệ/AI: Tránh quan điểm cực đoan 'cấm hoàn toàn'; hướng 'quản lý + đào tạo lại' luôn dễ lập luận thuyết phục."
+      ]
+    },
+    {
+      "id": "ielts-w-t2-07",
+      "task": "Task 2",
+      "type": "Discussion (Health & Responsibility)",
+      "bandTarget": "7.5+",
+      "prompt": "Some people say that individuals are responsible for their own health, while others believe governments should enforce laws to promote healthy lifestyles. Discuss both views and give your opinion.",
+      "outline": [
+        "Introduction: Giới thiệu tranh luận trách nhiệm cá nhân vs vai trò chính phủ + Thesis (Cả hai đều cần thiết, nhưng chính phủ phải tạo môi trường thuận lợi).",
+        "Body 1 (Individual responsibility): Tự lựa chọn chế độ ăn, tập thể dục và ngủ nghỉ hằng ngày.",
+        "Body 2 (Government role + Opinion): Chính phủ kiểm soát thuế đường, dán nhãn dinh dưỡng rõ ràng và xây công viên/làn xe đạp.",
+        "Conclusion: Kết hợp ý thức cá nhân và chính sách công sẽ mang lại hiệu quả cao nhất."
+      ],
+      "keyVocabulary": [
+        "sedentary lifestyle",
+        "preventive healthcare",
+        "nutritional labeling",
+        "sugar tax",
+        "conducive environment"
+      ],
+      "modelEssay": "Public health debates often center on whether personal habits or state regulations play the decisive role in keeping citizens healthy. While individual discipline is foundational, government intervention is equally necessary to create an environment conducive to healthy choices. On one hand, no law can force people to cook nutritious meals or exercise regularly; personal accountability ultimately governs daily routines. On the other hand, modern food marketing and car-centric cities make healthy living difficult without policy support. By introducing clear nutritional labels, taxing sugary beverages, and funding public parks and bike lanes, governments empower citizens to make better choices. Thus, personal responsibility works best when backed by smart public health policy.",
+      "translationVi": "Kỷ luật cá nhân là nền tảng cho sức khỏe, nhưng chính phủ cũng cần can thiệp qua nhãn dinh dưỡng, thuế đồ uống có đường và hạ tầng công viên để tạo môi trường thuận lợi.",
+      "tips": [
+        "Mẹo viết kết luận Discussion: Dùng mẫu 'X works best when backed by Y' để nối mượt hai quan điểm."
+      ]
+    },
+    {
+      "id": "ielts-w-t2-08",
+      "task": "Task 2",
+      "type": "Positive or Negative (Tourism)",
+      "bandTarget": "7.5+",
+      "prompt": "International tourism has become cheaper and more accessible than ever before. Is this a positive or negative development?",
+      "outline": [
+        "Introduction: Paraphrase du lịch quốc tế giá rẻ + Thesis (Tích cực về kinh tế & giao lưu văn hóa, nhưng cần quản lý du lịch bền vững để tránh quá tải).",
+        "Body 1 (Positive): Tạo việc làm địa phương, thúc đẩy giao lưu văn hóa và xóa bỏ định kiến.",
+        "Body 2 (Negative caveats): Ô nhiễm hàng không, quá tải hạ tầng ở điểm nóng (overtourism) và thương mại hóa văn hóa.",
+        "Conclusion: Nhìn chung tích cực nếu áp dụng hạn mức và du lịch có trách nhiệm."
+      ],
+      "keyVocabulary": [
+        "overtourism",
+        "cultural exchange",
+        "local livelihoods",
+        "carbon footprint",
+        "sustainable tourism"
+      ],
+      "modelEssay": "Budget airlines and online booking platforms have made international travel affordable for millions. Overall, this trend is largely positive for economic growth and cultural understanding, provided destinations manage visitor numbers sustainably. Affordable tourism injects vital revenue into local economies, supporting hotels, guides, and family-run restaurants while allowing travelers to experience diverse cultures firsthand. Nevertheless, unchecked mass tourism poses real risks, including rising aviation emissions, strained water supplies, and overcrowding in historic neighborhoods. Fortunately, cities can mitigate these drawbacks through tourist taxes and timed entry tickets. Therefore, accessible global travel remains a welcome development when paired with responsible management.",
+      "translationVi": "Du lịch quốc tế giá rẻ mang lại nguồn thu và giao lưu văn hóa lớn; dù có rủi ro quá tải và khí thải, có thể kiểm soát bằng thuế du lịch và vé theo khung giờ.",
+      "tips": [
+        "Mẹo cấu trúc cân bằng: Nêu lợi ích chính + thừa nhận rủi ro (Nevertheless...) + đưa giải pháp quản lý (Fortunately...) giúp bài đạt điểm Task Response rất cao."
+      ]
+    }
+  ]
+}

@@ -35,6 +35,46 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "qualify-v",
+      "word": "qualify",
+      "phonetic": {
+        "us": "/ˈkwɑː.lə.faɪ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đủ điều kiện; đạt chuẩn",
+          "definition_en": "to be entitled to a particular benefit or privilege by fulfilling a condition",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "qualify",
+        "vs_es": "qualifies",
+        "v2": "qualified",
+        "v3": "qualified",
+        "ving": "qualifying"
+      },
+      "examples": [
+        {
+          "en": "Orders over one hundred dollars qualify for free express shipping.",
+          "vi": "Đơn hàng trên một trăm đô la đủ điều kiện miễn phí giao nhanh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đủ điều kiện; đạt chuẩn” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "quality-n",
       "word": "quality",
       "phonetic": {
@@ -147,6 +187,46 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "quantify-v",
+      "word": "quantify",
+      "phonetic": {
+        "us": "/ˈkwɑːn.tɪ.faɪ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "định lượng; đo bằng số liệu",
+          "definition_en": "to express or measure the quantity of",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "quantify",
+        "vs_es": "quantifies",
+        "v2": "quantified",
+        "v3": "quantified",
+        "ving": "quantifying"
+      },
+      "examples": [
+        {
+          "en": "The report quantifies time saved after switching to digital forms.",
+          "vi": "Báo cáo định lượng thời gian tiết kiệm được sau khi chuyển sang biểu mẫu số.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “định lượng; đo bằng số liệu” gắn với ngữ cảnh công việc."
     },
     {
       "id": "quantity-n",
@@ -324,6 +404,33 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "quorum-n",
+      "word": "quorum",
+      "phonetic": {
+        "us": "/ˈkwɔːr.əm/",
+        "uk": "/ˈkwɔːr.əm/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "số đại biểu tối thiểu để họp",
+          "definition_en": "số đại biểu tối thiểu để họp"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The board lacked a quorum to hold the vote.",
+          "vi": "Hội đồng thiếu số thành viên tối thiểu để bỏ phiếu."
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Thuật ngữ họp hội đồng quản trị."
+    },
+    {
       "id": "quota-n",
       "word": "quota",
       "phonetic": {
@@ -413,7 +520,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "báo giá; trích dẫn",
+          "definition_en": "a statement of a price or to repeat exact words",
+          "synonyms": [
+            "quotation",
+            "estimate"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "báo giá; trích dẫn",
           "definition_en": "a statement of a price or to repeat exact words",
@@ -453,6 +571,63 @@
         "request a quote",
         "quote a price"
       ]
+    },
+    {
+      "id": "qualitative-a",
+      "word": "qualitative",
+      "phonetic": {
+        "us": "/ˈkwɒlɪtətɪv/",
+        "uk": "/ˈkwɒlɪtətɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "định tính (chất lượng)",
+          "definition_en": "Relating to quality rather than quantity."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Focus groups yield qualitative feedback.",
+          "vi": "Nhóm thảo luận mang lại phản hồi định tính."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Đối lập quantitative (định lượng).",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "quell-v",
+      "word": "quell",
+      "phonetic": {
+        "us": "/kwel/",
+        "uk": "/kwel/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "dập tắt, làm dịu (lo ngại)",
+          "definition_en": "Put an end to or calm."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The CEO's memo quelled merger rumors.",
+          "vi": "Thông báo của CEO dập tắt tin đồn sáp nhập."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Quell + fears/rumors.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 16
 }

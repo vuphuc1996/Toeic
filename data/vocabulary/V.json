@@ -48,6 +48,83 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "vacant-adj",
+      "word": "vacant",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˈveɪ.kənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "B1",
+          "meaning_vi": "còn trống",
+          "definition_en": "empty, unoccupied, or available to be filled by a new tenant or worker",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "HR",
+        "REAL_ESTATE"
+      ],
+      "word_family": [
+        {
+          "word": "vacancy",
+          "pos": "n",
+          "meaning_vi": "vị trí tuyển dụng; chỗ trống"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Several corner offices remained vacant on the fourth floor after relocation.",
+          "vi": "Một số văn phòng góc ở tầng bốn vẫn còn trống sau đợt chuyển trụ sở.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "vacant position",
+        "vacant suite",
+        "remain vacant"
+      ]
+    },
+    {
+      "id": "vacate-v",
+      "word": "vacate",
+      "phonetic": {
+        "us": "/ˈveɪ.keɪt/",
+        "uk": "/ˈveɪ.keɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "trả phòng, rời khỏi (mặt bằng)",
+          "definition_en": "trả phòng, rời khỏi (mặt bằng)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Tenants must vacate the suite by noon.",
+          "vi": "Người thuê phải trả mặt bằng trước buổi trưa."
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "HOTEL"
+      ],
+      "cefr_level": "B2",
+      "tip": "Mẹo: Vac- (trống) -> làm trống phòng/chỗ ở.",
+      "verb_forms": {
+        "v1": "vacate",
+        "v2": "vacated",
+        "v3": "vacated",
+        "ving": "vacating",
+        "vs": "vacates"
+      }
+    },
+    {
       "id": "valid-adj",
       "word": "valid",
       "cefr_level": "B1",
@@ -304,6 +381,80 @@
       ]
     },
     {
+      "id": "vanish-v",
+      "word": "vanish",
+      "phonetic": {
+        "us": "/ˈvæn.ɪʃ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "biến mất",
+          "definition_en": "to disappear suddenly and completely",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "vanish",
+        "vs_es": "vanishes",
+        "v2": "vanished",
+        "v3": "vanished",
+        "ving": "vanishing"
+      },
+      "examples": [
+        {
+          "en": "Paper receipts will vanish once digital expense apps roll out.",
+          "vi": "Hóa đơn giấy sẽ biến mất khi ứng dụng chi phí số được triển khai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “biến mất” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "variable-adj",
+      "word": "variable",
+      "phonetic": {
+        "us": "/ˈver.i.ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thay đổi; biến động",
+          "definition_en": "not consistent or having a fixed pattern; liable to change",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "WEATHER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Fuel surcharges remain variable depending on global oil prices.",
+          "vi": "Phụ phí nhiên liệu vẫn biến động tùy theo giá dầu thế giới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “thay đổi; biến động” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "various-adj",
       "word": "various",
       "cefr_level": "A2",
@@ -343,6 +494,40 @@
         "various reasons",
         "various products"
       ]
+    },
+    {
+      "id": "vast-adj",
+      "word": "vast",
+      "phonetic": {
+        "us": "/væst/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "rộng lớn; bao la",
+          "definition_en": "of very great extent or quantity; immense",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The archive stores a vast collection of historical invoices.",
+          "vi": "Kho lưu trữ chứa một bộ sưu tập khổng lồ các hóa đơn lịch sử.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “rộng lớn; bao la” gắn với ngữ cảnh công việc."
     },
     {
       "id": "vehicle-n",
@@ -426,10 +611,47 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "vendor-list-n",
+      "word": "vendor list",
+      "phonetic": {
+        "us": "/ˈven.dər lɪst/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "danh sách nhà cung cấp được phê duyệt",
+          "definition_en": "a maintained directory of external suppliers approved to provide goods or services to an organization",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please select a catering company from the approved vendor list on the intranet.",
+          "vi": "Vui lòng chọn một công ty cung cấp tiệc từ danh sách nhà cung cấp được phê duyệt trên mạng nội bộ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "approved vendor list",
+        "update the vendor list",
+        "preferred vendor list"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "ventilation-n",
       "word": "ventilation",
       "phonetic": {
-        "us": ""
+        "us": "/ˌven.təˈleɪ.ʃən/"
       },
       "senses": [
         {
@@ -463,6 +685,77 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "ventilation-system-n",
+      "word": "ventilation system",
+      "phonetic": {
+        "us": "/ˌven.təˈleɪ.ʃən ˈsɪs.təm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hệ thống thông gió tòa nhà",
+          "definition_en": "mechanical equipment engineered to circulate fresh air and exhaust stale or contaminated air throughout an enclosed facility",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Building maintenance replaced the primary air filters in the central ventilation system to improve indoor air quality.",
+          "vi": "Bộ phận bảo trì tòa nhà đã thay thế các bộ lọc khí chính trong hệ thống thông gió trung tâm để cải thiện chất lượng không khí trong nhà.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "install a ventilation system",
+        "central ventilation system",
+        "inspect the ventilation system"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "venture-n",
+      "word": "venture",
+      "phonetic": {
+        "us": "/ˈven.tʃər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "dự án mạo hiểm; liên doanh",
+          "definition_en": "a risky or daring journey or undertaking; a business enterprise",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The joint venture aims to build two solar plants in central Vietnam.",
+          "vi": "Liên doanh đặt mục tiêu xây dựng hai nhà máy điện mặt trời tại miền Trung Việt Nam.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “dự án mạo hiểm; liên doanh” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "venue-n",
       "word": "venue",
       "cefr_level": "B2",
@@ -493,6 +786,83 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "verbal-adj",
+      "word": "verbal",
+      "phonetic": {
+        "us": "/ˈvɜːr.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "bằng lời nói",
+          "definition_en": "relating to or in the form of words; spoken rather than written",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Verbal agreements must be followed by a signed confirmation email.",
+          "vi": "Thỏa thuận bằng miệng phải được xác nhận lại bằng email có chữ ký.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “bằng lời nói” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "verifiable-adj",
+      "word": "verifiable",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˈve.rə.ˌfaɪ.ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "B2",
+          "meaning_vi": "có thể xác minh",
+          "definition_en": "able to be checked and proven true through independent records or evidence",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "QUALITY"
+      ],
+      "word_family": [
+        {
+          "word": "verify",
+          "pos": "v",
+          "meaning_vi": "xác minh; kiểm chứng"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Expense claims must include verifiable receipts dated within the travel window.",
+          "vi": "Hồ sơ đề nghị thanh toán công tác phí phải kèm hóa đơn có thể xác minh trong thời gian đi công tác.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "verifiable evidence",
+        "verifiable data",
+        "publicly verifiable"
+      ]
     },
     {
       "id": "verification-n",
@@ -1009,160 +1379,173 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "vacant-adj",
-      "word": "vacant",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
+      "id": "validate-v",
+      "word": "validate",
       "phonetic": {
-        "us": "/ˈveɪ.kənt/"
+        "us": "/ˈvælɪdeɪt/",
+        "uk": "/ˈvælɪdeɪt/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "cefr_level": "B1",
-          "meaning_vi": "còn trống",
-          "definition_en": "empty, unoccupied, or available to be filled by a new tenant or worker",
-          "synonyms": [],
-          "antonyms": []
+          "pos": "verb",
+          "meaning_vi": "xác nhận hợp lệ, đóng dấu vé xe",
+          "definition_en": "Check or prove the validity or accuracy of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ask reception to validate your parking pass.",
+          "vi": "Nhờ lễ tân xác nhận thẻ gửi xe của bạn."
         }
       ],
       "topics": [
-        "HR",
-        "REAL_ESTATE"
+        "FACILITY"
       ],
-      "word_family": [
-        {
-          "word": "vacancy",
-          "pos": "n",
-          "meaning_vi": "vị trí tuyển dụng; chỗ trống"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Several corner offices remained vacant on the fourth floor after relocation.",
-          "vi": "Một số văn phòng góc ở tầng bốn vẫn còn trống sau đợt chuyển trụ sở.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "vacant position",
-        "vacant suite",
-        "remain vacant"
-      ]
-    },
-    {
-      "id": "verifiable-adj",
-      "word": "verifiable",
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
+      "tips": "Mẹo: Validate + ticket/parking/data.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "vehement-a",
+      "word": "vehement",
       "phonetic": {
-        "us": "/ˈve.rə.ˌfaɪ.ə.bəl/"
+        "us": "/ˈviːəmənt/",
+        "uk": "/ˈviːəmənt/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "cefr_level": "B2",
-          "meaning_vi": "có thể xác minh",
-          "definition_en": "able to be checked and proven true through independent records or evidence",
-          "synonyms": [],
-          "antonyms": []
+          "pos": "adjective",
+          "meaning_vi": "mãnh liệt, gay gắt",
+          "definition_en": "Showing strong feeling; forceful."
         }
       ],
-      "topics": [
-        "FINANCE",
-        "QUALITY"
-      ],
-      "word_family": [
-        {
-          "word": "verify",
-          "pos": "v",
-          "meaning_vi": "xác minh; kiểm chứng"
-        }
-      ],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "Expense claims must include verifiable receipts dated within the travel window.",
-          "vi": "Hồ sơ đề nghị thanh toán công tác phí phải kèm hóa đơn có thể xác minh trong thời gian đi công tác.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "verifiable evidence",
-        "verifiable data",
-        "publicly verifiable"
-      ]
-    },
-    {
-      "id": "vendor-list-n",
-      "word": "vendor list",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "danh sách nhà cung cấp được phê duyệt",
-          "definition_en": "a maintained directory of external suppliers approved to provide goods or services to an organization",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "en": "Residents voiced vehement opposition.",
+          "vi": "Cư dân bày tỏ sự phản đối gay gắt."
         }
       ],
       "topics": [
-        "PURCHASING",
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Vehemently deny/oppose.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "versatile-a",
+      "word": "versatile",
+      "phonetic": {
+        "us": "/ˈvɜːrsətaɪl/",
+        "uk": "/ˈvɜːrsətaɪl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "đa năng, linh hoạt",
+          "definition_en": "Able to adapt or be adapted to many different functions."
+        }
+      ],
+      "examples": [
+        {
+          "en": "This modular desk is highly versatile.",
+          "vi": "Chiếc bàn lắp ghép này cực kỳ đa năng."
+        }
+      ],
+      "topics": [
         "OFFICE"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Please select a catering company from the approved vendor list on the intranet.",
-          "vi": "Vui lòng chọn một công ty cung cấp tiệc từ danh sách nhà cung cấp được phê duyệt trên mạng nội bộ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "approved vendor list",
-        "update the vendor list",
-        "preferred vendor list"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "B2",
+      "tips": "Mẹo: Versatile tool/employee.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "ventilation-system-n",
-      "word": "ventilation system",
-      "phonetic": {},
+      "id": "vigilant-a",
+      "word": "vigilant",
+      "phonetic": {
+        "us": "/ˈvɪdʒɪlənt/",
+        "uk": "/ˈvɪdʒɪlənt/"
+      },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "hệ thống thông gió tòa nhà",
-          "definition_en": "mechanical equipment engineered to circulate fresh air and exhaust stale or contaminated air throughout an enclosed facility",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "adjective",
+          "meaning_vi": "cảnh giác, thận trọng",
+          "definition_en": "Keeping careful watch for possible danger."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Stay vigilant against phishing emails.",
+          "vi": "Luôn cảnh giác với email lừa đảo."
         }
       ],
       "topics": [
-        "FACILITY",
-        "CONSTRUCTION"
+        "TECHNOLOGY"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
+      "cefr_level": "C1",
+      "tips": "Mẹo: Remain vigilant.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "vindicate-v",
+      "word": "vindicate",
+      "phonetic": {
+        "us": "/ˈvɪndɪkeɪt/",
+        "uk": "/ˈvɪndɪkeɪt/"
+      },
+      "senses": [
         {
-          "en": "Building maintenance replaced the primary air filters in the central ventilation system to improve indoor air quality.",
-          "vi": "Bộ phận bảo trì tòa nhà đã thay thế các bộ lọc khí chính trong hệ thống thông gió trung tâm để cải thiện chất lượng không khí trong nhà.",
-          "sense_index": 0
+          "pos": "verb",
+          "meaning_vi": "minh oan, chứng minh là đúng",
+          "definition_en": "Clear someone of blame or suspicion."
         }
       ],
-      "collocations": [
-        "install a ventilation system",
-        "central ventilation system",
-        "inspect the ventilation system"
+      "examples": [
+        {
+          "en": "Sales data vindicated her pricing strategy.",
+          "vi": "Số liệu bán hàng chứng minh chiến lược giá của cô ấy đúng."
+        }
       ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Vindicate + decision/person.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "volatile-a",
+      "word": "volatile",
+      "phonetic": {
+        "us": "/ˈvɒlətaɪl/",
+        "uk": "/ˈvɒlətaɪl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "biến động thất thường (giá/thị trường)",
+          "definition_en": "Liable to change rapidly and unpredictably."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Fuel prices remained volatile all year.",
+          "vi": "Giá nhiên liệu biến động suốt cả năm."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Volatile market/prices.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 40
 }

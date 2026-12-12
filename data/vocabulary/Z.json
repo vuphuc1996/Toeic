@@ -3,6 +3,40 @@
   "letter": "Z",
   "words": [
     {
+      "id": "zeal-n",
+      "word": "zeal",
+      "phonetic": {
+        "us": "/ziːl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự nhiệt huyết; hăng hái",
+          "definition_en": "great energy or enthusiasm in pursuit of a cause or an objective",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CAREER",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The new sales lead approached the regional launch with great zeal.",
+          "vi": "Trưởng nhóm kinh doanh mới tiếp cận đợt ra mắt khu vực với sự nhiệt huyết lớn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự nhiệt huyết; hăng hái” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "zero-nadj",
       "word": "zero",
       "phonetic": {
@@ -61,7 +95,7 @@
       "id": "zero-based-budgeting-n",
       "word": "zero-based budgeting",
       "phonetic": {
-        "us": ""
+        "us": "/ˌzɪr.oʊ beɪst ˈbʌdʒ.ɪ.tɪŋ/"
       },
       "senses": [
         {
@@ -170,6 +204,35 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "zealous-a",
+      "word": "zealous",
+      "phonetic": {
+        "us": "/ˈzeləs/",
+        "uk": "/ˈzeləs/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "nhiệt huyết, hăng hái",
+          "definition_en": "Having or showing zeal."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Zealous interns volunteered for the expo.",
+          "vi": "Thực tập sinh nhiệt huyết xung phong dự triển lãm."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Zealous = enthusiastic.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 6
 }

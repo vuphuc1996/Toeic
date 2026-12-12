@@ -148,6 +148,76 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "packing-list-n",
+      "word": "packing list",
+      "phonetic": {
+        "us": "/ˈpæk.ɪŋ lɪst/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phiếu kê đóng gói",
+          "definition_en": "a document that lists the contents, quantities, and package details of a shipment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The packing list shows the contents and weight of each package.",
+          "vi": "Phiếu kê đóng gói thể hiện thành phần và trọng lượng của từng kiện hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prepare a packing list",
+        "packing list details",
+        "packing list discrepancy"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "pact-n",
+      "word": "pact",
+      "phonetic": {
+        "us": "/pækt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hiệp ước; thỏa thuận",
+          "definition_en": "a formal agreement between individuals or parties",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The two carriers signed a cargo-sharing pact in Seoul.",
+          "vi": "Hai hãng vận tải đã ký thỏa thuận chia sẻ tải trọng tại Seoul.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “hiệp ước; thỏa thuận” gắn với ví dụ công sở."
+    },
+    {
       "id": "pallet-n",
       "word": "pallet",
       "phonetic": {
@@ -185,6 +255,207 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "palliative-adj",
+      "word": "palliative",
+      "phonetic": {
+        "us": "/ˈpæl.i.ə.tɪv/",
+        "uk": "/ˈpæl.i.ə.tɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "giảm nhẹ tạm thời",
+          "definition_en": "giảm nhẹ tạm thời"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Discounts are a palliative measure, not a fix.",
+          "vi": "Giảm giá chỉ là biện pháp tạm thời, không phải giải pháp gốc."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HEALTHCARE"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Dùng cho giải pháp xoa dịu tạm thời."
+    },
+    {
+      "id": "pamphlet-n",
+      "word": "pamphlet",
+      "phonetic": {
+        "us": "/ˈpæm.flət/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tờ rơi; tập sách mỏng",
+          "definition_en": "a small booklet or leaflet containing information",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "EVENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Pick up an event pamphlet at the main registration desk.",
+          "vi": "Hãy nhận tập thông tin sự kiện tại bàn đăng ký chính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tờ rơi; tập sách mỏng” gắn với ví dụ công sở."
+    },
+    {
+      "id": "panel-n",
+      "word": "panel",
+      "phonetic": {
+        "us": "/ˈpæn.əl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hội đồng; bảng điều khiển",
+          "definition_en": "a small group of people brought together to discuss or decide",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "An expert panel answered audience questions after the demo.",
+          "vi": "Một hội đồng chuyên gia đã trả lời câu hỏi của khán giả sau phần trình diễn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “hội đồng; bảng điều khiển” gắn với ví dụ công sở."
+    },
+    {
+      "id": "paperwork-n",
+      "word": "paperwork",
+      "phonetic": {
+        "us": "/ˈpeɪ.pər.wɜːrk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giấy tờ hành chính",
+          "definition_en": "routine work involving written documents such as forms or reports",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Digital signatures cut onboarding paperwork in half.",
+          "vi": "Chữ ký số giúp giảm một nửa giấy tờ hành chính khi nhận việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “giấy tờ hành chính” gắn với ví dụ công sở."
+    },
+    {
+      "id": "parallel-adj",
+      "word": "parallel",
+      "phonetic": {
+        "us": "/ˈper.ə.lel/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "song song; tương đồng",
+          "definition_en": "side by side and having the same distance continuously",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The warehouse runs two parallel packing lines during holidays.",
+          "vi": "Nhà kho vận hành hai dây chuyền đóng gói song song trong dịp lễ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “song song; tương đồng” gắn với ví dụ công sở."
+    },
+    {
+      "id": "paramount-adj",
+      "word": "paramount",
+      "phonetic": {
+        "us": "/ˈper.ə.maʊnt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tối quan trọng; có ý nghĩa hàng đầu",
+          "definition_en": "more important than anything else; having supreme rank or supreme importance",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HEALTH",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Maintaining consumer data privacy is of paramount importance during this digital platform overhaul.",
+          "vi": "Việc bảo mật dữ liệu của người tiêu dùng là điều tối quan trọng trong suốt đợt đại tu nền tảng kỹ thuật số này.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "of paramount importance",
+        "paramount concern",
+        "a paramount consideration"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "parcel-n",
       "word": "parcel",
       "phonetic": {
@@ -218,6 +489,103 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "parental-leave-n",
+      "word": "parental leave",
+      "phonetic": {
+        "us": "/pəˌren.təl ˈliːv/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nghỉ phép dành cho cha mẹ",
+          "definition_en": "a period of authorized time away from work allowing a parent to care for a child, such as after birth or adoption, under employer policy or local law",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Both parents may request parental leave under the company's family policy.",
+          "vi": "Cả cha và mẹ đều có thể xin nghỉ phép theo chính sách gia đình của công ty.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "paid parental leave",
+        "parental leave policy",
+        "take parental leave"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "parity-n",
+      "word": "parity",
+      "phonetic": {
+        "us": "/ˈpær.ə.ti/",
+        "uk": "/ˈpær.ə.ti/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự ngang bằng, bình đẳng",
+          "definition_en": "sự ngang bằng, bình đẳng"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The firm aims for pay parity across all regions.",
+          "vi": "Công ty hướng tới sự ngang bằng lương ở mọi khu vực."
+        }
+      ],
+      "topics": [
+        "HR",
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'pay parity / price parity'."
+    },
+    {
+      "id": "partial-adj",
+      "word": "partial",
+      "phonetic": {
+        "us": "/ˈpɑːr.ʃəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "một phần; không toàn bộ",
+          "definition_en": "existing only in part; incomplete",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The client made a partial payment of fifty percent upfront.",
+          "vi": "Khách hàng đã thanh toán trước một phần năm mươi phần trăm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “một phần; không toàn bộ” gắn với ví dụ công sở."
     },
     {
       "id": "participant-n",
@@ -320,7 +688,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "đối tác; hợp tác",
+          "definition_en": "a person or organization that works with another",
+          "synonyms": [
+            "associate",
+            "collaborator"
+          ],
+          "antonyms": [
+            "competitor"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "đối tác; hợp tác",
           "definition_en": "a person or organization that works with another",
@@ -436,6 +817,43 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "password-reset-n",
+      "word": "password reset",
+      "phonetic": {
+        "us": "/ˈpæs.wɜːrd ˈriː.set/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đặt lại mật khẩu",
+          "definition_en": "the security procedure for clearing an old access credential and setting a new login password",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Contact the IT help desk if your password reset link expires before activation.",
+          "vi": "Hãy liên hệ bộ phận hỗ trợ công nghệ thông tin nếu liên kết đặt lại mật khẩu hết hạn trước khi kích hoạt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "request a password reset",
+        "password reset link",
+        "mandatory password reset"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "patent-n",
       "word": "patent",
       "phonetic": {
@@ -468,6 +886,118 @@
       "collocations": [
         "patent application",
         "patent protection"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "patronage-n",
+      "word": "patronage",
+      "phonetic": {
+        "us": "/ˈpæt.rə.nɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự ủng hộ thường xuyên của khách hàng hoặc sự bảo trợ cho một tổ chức",
+          "definition_en": "the regular business support given by customers to a shop, restaurant, or service",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Hotel management thanked corporate guests for their continued patronage during renovations.",
+          "vi": "Ban quản lý khách sạn cảm ơn khách doanh nghiệp đã tiếp tục ủng hộ trong thời gian sửa chữa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "continued patronage",
+        "customer patronage",
+        "thank you for your patronage"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "pay-raise-n",
+      "word": "pay raise",
+      "phonetic": {
+        "us": "/ˈpeɪ ˌreɪz/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc tăng lương",
+          "definition_en": "an increase in the amount of money an employee is paid for their work",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The technician received a pay raise after completing the certification program.",
+          "vi": "Kỹ thuật viên được tăng lương sau khi hoàn thành chương trình chứng chỉ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "annual pay raise",
+        "receive a pay raise",
+        "pay raise request"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "pay-stub-n",
+      "word": "pay stub",
+      "phonetic": {
+        "us": "/peɪ stʌb/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phiếu lương chi tiết",
+          "definition_en": "a paper or digital statement showing an employee's earnings, deductions, and net pay for a pay period",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Employees can download their pay stub from the payroll portal.",
+          "vi": "Nhân viên có thể tải phiếu lương chi tiết từ cổng thông tin tiền lương.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "electronic pay stub",
+        "pay stub deduction",
+        "review a pay stub"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
@@ -657,7 +1187,7 @@
       "id": "payroll-deduction-n",
       "word": "payroll deduction",
       "phonetic": {
-        "us": ""
+        "us": "/ˈpeɪ.roʊl dɪˈdʌk.ʃən/"
       },
       "senses": [
         {
@@ -722,6 +1252,40 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "pending-adj",
+      "word": "pending",
+      "phonetic": {
+        "us": "/ˈpen.dɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đang chờ xử lý",
+          "definition_en": "awaiting decision or settlement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Three travel reimbursement claims are still pending approval.",
+          "vi": "Ba yêu cầu hoàn chi phí công tác vẫn đang chờ phê duyệt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified v5 expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “đang chờ xử lý” gắn với ví dụ công sở."
     },
     {
       "id": "penetrate-v",
@@ -805,14 +1369,59 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "per-diem-n",
-      "word": "per diem",
+      "id": "pensioner-n",
+      "word": "pensioner",
       "phonetic": {
-        "us": ""
+        "us": "/ˈpen.ʃən.ɚ/"
       },
       "senses": [
         {
-          "pos": "n/adj",
+          "pos": "n",
+          "meaning_vi": "người hưởng lương hưu hoặc trợ cấp hưu trí",
+          "definition_en": "a person who receives a pension, especially after retiring from work",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The pensioner received a statement outlining the annual benefit.",
+          "vi": "Người hưởng lương hưu nhận được bản sao kê nêu rõ quyền lợi hằng năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "retired pensioner",
+        "pensioner benefits",
+        "pensioner discount"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "per-diem-n",
+      "word": "per diem",
+      "phonetic": {
+        "us": "/ˌpɜːr ˈdiː.əm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phụ cấp theo ngày; tính theo ngày",
+          "definition_en": "a daily allowance for expenses while traveling",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        },
+        {
+          "pos": "adj",
           "meaning_vi": "phụ cấp theo ngày; tính theo ngày",
           "definition_en": "a daily allowance for expenses while traveling",
           "synonyms": [],
@@ -838,6 +1447,33 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "perdiem-n",
+      "word": "perdiem",
+      "phonetic": {
+        "us": "/pər ˈdiː.əm/",
+        "uk": "/pər ˈdiː.əm/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "công tác phí theo ngày",
+          "definition_en": "công tác phí theo ngày"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Travelers receive a daily per diem for meals.",
+          "vi": "Người đi công tác nhận khoản phụ cấp ăn uống theo ngày."
+        }
+      ],
+      "topics": [
+        "TRAVEL",
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Tiếng Latin nghĩa là 'mỗi ngày'."
     },
     {
       "id": "perform-v",
@@ -931,6 +1567,108 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "performance-appraisal-n",
+      "word": "performance appraisal",
+      "phonetic": {
+        "us": "/pərˈfɔːr.məns əˈpreɪ.zəl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đánh giá hiệu suất làm việc",
+          "definition_en": "a periodic formal review in which a manager evaluates an employee's achievements and development goals",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Annual salary adjustments are determined after each manager submits a performance appraisal.",
+          "vi": "Mức điều chỉnh lương hằng năm được xác định sau khi mỗi quản lý nộp bản đánh giá hiệu suất.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "annual performance appraisal",
+        "performance appraisal form",
+        "conduct a performance appraisal"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "periodic-adj",
+      "word": "periodic",
+      "phonetic": {
+        "us": "/ˌpɪr.iˈɑː.dɪk/",
+        "uk": "/ˌpɪr.iˈɑː.dɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "định kỳ",
+          "definition_en": "định kỳ"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Machines undergo periodic inspections.",
+          "vi": "Máy móc được kiểm tra định kỳ."
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "TIME"
+      ],
+      "cefr_level": "B2",
+      "tip": "Mẹo: Trạng từ 'periodically' = một cách định kỳ (giống regularly)."
+    },
+    {
+      "id": "periodically-adv",
+      "word": "periodically",
+      "phonetic": {
+        "us": "/ˌpɪr.iˈɑː.dɪ.kəl.i/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "meaning_vi": "định kỳ; theo từng đợt",
+          "definition_en": "happening repeatedly at regular intervals over time",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "QUALITY",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Maintenance crews periodically inspect the elevator cables to guarantee passenger safety.",
+          "vi": "Đội bảo trì kiểm tra định kỳ hệ thống cáp thang máy để bảo đảm an toàn cho hành khách.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "inspect periodically",
+        "review periodically",
+        "update periodically"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "perishable-adj",
       "word": "perishable",
       "phonetic": {
@@ -975,7 +1713,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "giấy phép; cho phép",
+          "definition_en": "an official document or to allow something",
+          "synonyms": [
+            "license",
+            "allow"
+          ],
+          "antonyms": [
+            "prohibit"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "giấy phép; cho phép",
           "definition_en": "an official document or to allow something",
@@ -1100,7 +1851,7 @@
       "id": "personnel-file-n",
       "word": "personnel file",
       "phonetic": {
-        "us": ""
+        "us": "/ˌpɜːr.səˈnel faɪl/"
       },
       "senses": [
         {
@@ -1135,7 +1886,7 @@
       "id": "personnel-manager-n",
       "word": "personnel manager",
       "phonetic": {
-        "us": ""
+        "us": "/ˌpɜːr.səˈnel ˈmæn.ɪ.dʒər/"
       },
       "senses": [
         {
@@ -1162,6 +1913,43 @@
       "collocations": [
         "senior personnel manager",
         "personnel manager position"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "petty-cash-n",
+      "word": "petty cash",
+      "phonetic": {
+        "us": "/ˌpet̬.i ˈkæʃ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quỹ tiền mặt chi tiêu vặt",
+          "definition_en": "a small fund of cash kept on office premises to pay for minor day-to-day workplace expenses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Submit a signed receipt before withdrawing postage money from petty cash.",
+          "vi": "Hãy nộp biên lai có chữ ký trước khi rút tiền bưu phí từ quỹ tiền mặt chi tiêu vặt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "petty cash box",
+        "petty cash voucher",
+        "replenish petty cash"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
@@ -1199,6 +1987,60 @@
       "collocations": []
     },
     {
+      "id": "pivotal-adj",
+      "word": "pivotal",
+      "phonetic": {
+        "us": "/ˈpɪv.ə.təl/",
+        "uk": "/ˈpɪv.ə.təl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "then chốt, mang tính bước ngoặt",
+          "definition_en": "then chốt, mang tính bước ngoặt"
+        }
+      ],
+      "examples": [
+        {
+          "en": "She played a pivotal role in the merger.",
+          "vi": "Bà ấy đóng vai trò then chốt trong vụ sáp nhập."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "CAREER"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'play a pivotal role in'."
+    },
+    {
+      "id": "placard-n",
+      "word": "placard",
+      "phonetic": {
+        "us": "/ˈplæk.ɑːrd/",
+        "uk": "/ˈplæk.ɑːrd/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "biển báo, tấm bảng",
+          "definition_en": "biển báo, tấm bảng"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Place the parking placard on your dashboard.",
+          "vi": "Đặt thẻ biển đậu xe lên bảng điều khiển trước xe."
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "TRANSPORT"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Hay gặp trong quy định bãi đậu xe công ty."
+    },
+    {
       "id": "placement-n",
       "word": "placement",
       "phonetic": {
@@ -1232,6 +2074,33 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "plausible-adj",
+      "word": "plausible",
+      "phonetic": {
+        "us": "/ˈplɔː.zə.bəl/",
+        "uk": "/ˈplɔː.zə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "hợp lý, khả dĩ",
+          "definition_en": "hợp lý, khả dĩ"
+        }
+      ],
+      "examples": [
+        {
+          "en": "That is a plausible explanation for the drop.",
+          "vi": "Đó là lời giải thích hợp lý cho sự sụt giảm."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MEETING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'plausible explanation / reason'."
     },
     {
       "id": "plumber-n",
@@ -1298,6 +2167,43 @@
       "collocations": []
     },
     {
+      "id": "point-of-sale-n",
+      "word": "point of sale",
+      "phonetic": {
+        "us": "/ˌpɔɪnt əv ˈseɪl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "điểm bán hàng; quầy thanh toán",
+          "definition_en": "the physical location or checkout terminal where a retail transaction is completed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHOPPING",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All retail branches upgraded their point of sale terminals to accept contactless cards.",
+          "vi": "Tất cả chi nhánh bán lẻ đã nâng cấp thiết bị tại điểm bán hàng để chấp nhận thẻ không tiếp xúc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "point of sale terminal",
+        "point of sale display",
+        "point of sale system"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "policy-n",
       "word": "policy",
       "phonetic": {
@@ -1337,6 +2243,43 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "policyholder-n",
+      "word": "policyholder",
+      "phonetic": {
+        "us": "/ˈpɑː.lə.siˌhoʊl.dɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "người đứng tên hoặc sở hữu hợp đồng bảo hiểm",
+          "definition_en": "a person or group that owns an insurance policy",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The policyholder must notify the insurer of any change in address.",
+          "vi": "Chủ hợp đồng bảo hiểm phải thông báo cho công ty bảo hiểm khi thay đổi địa chỉ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "policyholder information",
+        "policyholder benefits",
+        "policyholder premium"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge"
     },
     {
       "id": "pollution-n",
@@ -1637,7 +2580,20 @@
       },
       "senses": [
         {
-          "pos": "adj/n",
+          "pos": "adj",
+          "cefr_level": "B1",
+          "meaning_vi": "tiềm năng; khả năng",
+          "definition_en": "possible or capable of developing into something",
+          "synonyms": [
+            "possible",
+            "prospective"
+          ],
+          "antonyms": [
+            "actual"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "tiềm năng; khả năng",
           "definition_en": "possible or capable of developing into something",
@@ -1667,6 +2623,43 @@
         "potential customer",
         "growth potential"
       ]
+    },
+    {
+      "id": "power-outage-n",
+      "word": "power outage",
+      "phonetic": {
+        "us": "/ˈpaʊ.ɚ ˌaʊ.t̬ɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự cố mất điện",
+          "definition_en": "a temporary interruption in the supply of electricity to a building or area",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A power outage interrupted operations at the regional office for two hours.",
+          "vi": "Sự cố mất điện đã làm gián đoạn hoạt động tại văn phòng khu vực trong hai giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "unexpected power outage",
+        "power outage warning",
+        "prolonged power outage"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "precaution-n",
@@ -1699,6 +2692,67 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "preclude-v",
+      "word": "preclude",
+      "phonetic": {
+        "us": "/prɪˈkluːd/",
+        "uk": "/prɪˈkluːd/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "ngăn cản, loại trừ khả năng",
+          "definition_en": "ngăn cản, loại trừ khả năng"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Rain does not preclude holding the event indoors.",
+          "vi": "Trời mưa không ngăn cản việc tổ chức sự kiện trong nhà."
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'preclude + N/V-ing'.",
+      "verb_forms": {
+        "v1": "preclude",
+        "v2": "precluded",
+        "v3": "precluded",
+        "ving": "precluding",
+        "vs": "precludes"
+      }
+    },
+    {
+      "id": "preemptive-adj",
+      "word": "preemptive",
+      "phonetic": {
+        "us": "/priˈemp.tɪv/",
+        "uk": "/priˈemp.tɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "phòng ngừa trước",
+          "definition_en": "phòng ngừa trước"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We took preemptive steps before the storm hit.",
+          "vi": "Chúng tôi đã thực hiện các bước phòng ngừa trước khi bão đổ bộ."
+        }
+      ],
+      "topics": [
+        "WEATHER",
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Pre- (trước) -> hành động chặn rủi ro từ sớm."
     },
     {
       "id": "preliminary-adj",
@@ -1893,6 +2947,44 @@
       ]
     },
     {
+      "id": "prepayment-n",
+      "word": "prepayment",
+      "phonetic": {
+        "us": "/ˌpriːˈpeɪ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc thanh toán trước hạn; khoản tiền trả trước hoặc trả nợ trước hạn",
+          "definition_en": "the act or amount of paying a debt before it is due",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The contract allows prepayment of the loan without an additional fee.",
+          "vi": "Hợp đồng cho phép thanh toán khoản vay trước hạn mà không phải trả thêm phí.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prepayment penalty",
+        "loan prepayment",
+        "prepayment of a loan"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for the finance sense"
+    },
+    {
       "id": "prerequisite-n",
       "word": "prerequisite",
       "phonetic": {
@@ -1928,6 +3020,33 @@
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "prerogative-n",
+      "word": "prerogative",
+      "phonetic": {
+        "us": "/prɪˈrɑː.ɡə.tɪv/",
+        "uk": "/prɪˈrɑː.ɡə.tɪv/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "đặc quyền, quyền riêng",
+          "definition_en": "đặc quyền, quyền riêng"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Approving overtime is the manager's prerogative.",
+          "vi": "Duyệt tăng ca là quyền hạn riêng của quản lý."
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Hay đi với sở hữu cách (manager's prerogative)."
     },
     {
       "id": "prescribe-v",
@@ -2045,6 +3164,87 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "preside-v",
+      "word": "preside",
+      "phonetic": {
+        "us": "/prɪˈzaɪd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chủ tọa, điều hành một cuộc họp, phiên tòa hoặc buổi lễ trang trọng",
+          "definition_en": "to be in charge of and lead a formal meeting, committee, or ceremony",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "BUSINESS",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "preside",
+        "vs_es": "presides",
+        "v2": "presided",
+        "v3": "presided",
+        "ving": "presiding"
+      },
+      "examples": [
+        {
+          "en": "Vice President Takahashi will preside over tomorrow's annual shareholders meeting.",
+          "vi": "Phó chủ tịch Takahashi sẽ chủ tọa đại hội cổ đông thường niên vào ngày mai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "preside over a meeting",
+        "presiding officer",
+        "preside at the ceremony"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "pretax-adj",
+      "word": "pretax",
+      "phonetic": {
+        "us": "/ˌpriˈtæks/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "trước thuế; được tính hoặc xác định trước khi khấu trừ thuế",
+          "definition_en": "before tax is paid",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company reported pretax earnings of $8 million for the quarter.",
+          "vi": "Công ty báo cáo lợi nhuận trước thuế đạt 8 triệu đô la trong quý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "pretax income",
+        "pretax earnings",
+        "pretax profit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     },
     {
       "id": "prevent-v",
@@ -2173,6 +3373,43 @@
       ]
     },
     {
+      "id": "price-quote-n",
+      "word": "price quote",
+      "phonetic": {
+        "us": "/praɪs kwoʊt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bảng báo giá",
+          "definition_en": "a formal written statement telling a prospective buyer the exact cost for specified products or services",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Purchasing requested a revised price quote from three certified printing vendors.",
+          "vi": "Phòng mua hàng đã yêu cầu bảng báo giá cập nhật từ ba nhà cung cấp in ấn được chứng nhận.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "request a price quote",
+        "written price quote",
+        "valid price quote"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "price-tag-n",
       "word": "price tag",
       "cefr_level": "A2",
@@ -2203,6 +3440,50 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "prioritize-v",
+      "word": "prioritize",
+      "phonetic": {
+        "us": "/praɪˈɔːr.ə.taɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "ưu tiên; sắp xếp theo thứ tự quan trọng",
+          "definition_en": "to arrange items or tasks in order of importance so the most critical are dealt with first",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TIME",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "prioritize",
+        "vs_es": "prioritizes",
+        "v2": "prioritized",
+        "v3": "prioritized",
+        "ving": "prioritizing"
+      },
+      "examples": [
+        {
+          "en": "Customer service representatives are trained to prioritize safety complaints over general inquiries.",
+          "vi": "Đại diện chăm sóc khách hàng được đào tạo để ưu tiên các khiếu nại về an toàn hơn những thắc mắc chung.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prioritize tasks",
+        "prioritize urgent requests",
+        "prioritize customer safety"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "priority-n",
@@ -2307,6 +3588,43 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "probationary-period-n",
+      "word": "probationary period",
+      "phonetic": {
+        "us": "/proʊˈbeɪ.ʃə.ner.i ˈpɪr.i.əd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thời gian thử việc",
+          "definition_en": "an initial trial phase at the start of employment during which performance and suitability are evaluated",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Full medical coverage takes effect once a new hire finishes the ninety-day probationary period.",
+          "vi": "Bảo hiểm y tế đầy đủ có hiệu lực sau khi nhân viên mới hoàn thành thời gian thử việc chín mươi ngày.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "ninety-day probationary period",
+        "complete the probationary period",
+        "extend a probationary period"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "procedure-n",
       "word": "procedure",
       "cefr_level": "B1",
@@ -2390,7 +3708,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "quy trình; xử lý",
+          "definition_en": "a series of steps or to deal with information",
+          "synonyms": [
+            "procedure",
+            "method"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "quy trình; xử lý",
           "definition_en": "a series of steps or to deal with information",
@@ -2424,6 +3753,49 @@
         "application process",
         "process a request"
       ]
+    },
+    {
+      "id": "procure-v",
+      "word": "procure",
+      "phonetic": {
+        "us": "/prəˈkjʊr/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thu mua, cung ứng vật tư",
+          "definition_en": "to obtain goods, materials, or services for an organization, especially through a formal purchasing process",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "procure",
+        "vs_es": "procures",
+        "v2": "procured",
+        "v3": "procured",
+        "ving": "procuring"
+      },
+      "examples": [
+        {
+          "en": "The purchasing department aims to procure industrial machinery from certified local suppliers.",
+          "vi": "Phòng thu mua đặt mục tiêu cung ứng máy móc công nghiệp từ các nhà cung cấp địa phương đã được chứng nhận.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "procure supplies",
+        "procure equipment",
+        "procure materials"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "procurement-n",
@@ -2512,7 +3884,20 @@
       },
       "senses": [
         {
-          "pos": "v/n",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "sản xuất; nông sản",
+          "definition_en": "to make or create something",
+          "synonyms": [
+            "manufacture",
+            "create"
+          ],
+          "antonyms": [
+            "consume"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "sản xuất; nông sản",
           "definition_en": "to make or create something",
@@ -2611,6 +3996,43 @@
       ]
     },
     {
+      "id": "product-recall-n",
+      "word": "product recall",
+      "phonetic": {
+        "us": "/ˈprɑː.dʌkt rɪˈkɔːl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thu hồi sản phẩm lỗi",
+          "definition_en": "an official request to return or replace manufactured items found to contain a safety or quality defect",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The appliance firm announced a voluntary product recall for heaters built in April.",
+          "vi": "Hãng thiết bị gia dụng đã công bố thu hồi tự nguyện đối với các máy sưởi sản xuất trong tháng Tư.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "voluntary product recall",
+        "product recall notice",
+        "issue a product recall"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "production-quota-n",
       "word": "production quota",
       "phonetic": {
@@ -2704,7 +4126,20 @@
       },
       "senses": [
         {
-          "pos": "adj/n",
+          "pos": "adj",
+          "cefr_level": "B1",
+          "meaning_vi": "chuyên nghiệp; người làm nghề",
+          "definition_en": "relating to a job requiring special training",
+          "synonyms": [
+            "skilled",
+            "qualified"
+          ],
+          "antonyms": [
+            "unprofessional"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "chuyên nghiệp; người làm nghề",
           "definition_en": "relating to a job requiring special training",
@@ -2815,7 +4250,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "B1",
+          "meaning_vi": "lợi nhuận; thu lợi",
+          "definition_en": "money gained after costs are paid",
+          "synonyms": [
+            "earnings",
+            "gain"
+          ],
+          "antonyms": [
+            "loss"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "B1",
           "meaning_vi": "lợi nhuận; thu lợi",
           "definition_en": "money gained after costs are paid",
@@ -2894,6 +4342,44 @@
       ]
     },
     {
+      "id": "profitable-adj",
+      "word": "profitable",
+      "phonetic": {
+        "us": "/ˈprɑː.fɪ.t̬ə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "có lợi nhuận; sinh lời",
+          "definition_en": "making or likely to generate money or a financial gain after expenses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Expanding digital subscription services proved highly profitable for the publishing firm last year.",
+          "vi": "Việc mở rộng các dịch vụ đăng ký kỹ thuật số đã tỏ ra rất sinh lời đối với công ty xuất bản trong năm ngoái.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "a profitable business",
+        "highly profitable",
+        "a profitable venture"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "progress-v",
       "word": "progress",
       "cefr_level": "A2",
@@ -2903,7 +4389,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "tiến bộ; tiến triển",
+          "definition_en": "movement toward a goal or to develop",
+          "synonyms": [
+            "development",
+            "improvement"
+          ],
+          "antonyms": [
+            "decline"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "tiến bộ; tiến triển",
           "definition_en": "movement toward a goal or to develop",
@@ -2941,6 +4440,77 @@
       ]
     },
     {
+      "id": "prohibit-v",
+      "word": "prohibit",
+      "phonetic": {
+        "us": "/proʊˈhɪb.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nghiêm cấm; cấm",
+          "definition_en": "to officially forbid an action or item by law, policy, or rule",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "FACILITY",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "prohibit",
+        "vs_es": "prohibits",
+        "v2": "prohibited",
+        "v3": "prohibited",
+        "ving": "prohibiting"
+      },
+      "examples": [
+        {
+          "en": "Airport security rules strictly prohibit carrying liquids above one hundred milliliters in hand luggage.",
+          "vi": "Quy định an ninh sân bay nghiêm cấm mang chất lỏng vượt quá một trăm mililít trong hành lý xách tay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "prohibit smoking",
+        "prohibit unauthorized access",
+        "strictly prohibit"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "prohibitive-adj",
+      "word": "prohibitive",
+      "phonetic": {
+        "us": "/prəˈhɪb.ɪ.tɪv/",
+        "uk": "/prəˈhɪb.ɪ.tɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "quá đắt đỏ (đến mức không mua nổi)",
+          "definition_en": "quá đắt đỏ (đến mức không mua nổi)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Airfreight costs were prohibitive for heavy goods.",
+          "vi": "Chi phí hàng không quá đắt đỏ cho hàng nặng."
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 'prohibitive cost/price' = giá cao chót vót."
+    },
+    {
       "id": "project-v",
       "word": "project",
       "cefr_level": "A2",
@@ -2950,7 +4520,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "dự án; dự báo",
+          "definition_en": "a planned piece of work with a specific aim",
+          "synonyms": [
+            "plan",
+            "undertaking"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "dự án; dự báo",
           "definition_en": "a planned piece of work with a specific aim",
@@ -3111,6 +4692,33 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "prominent-adj",
+      "word": "prominent",
+      "phonetic": {
+        "us": "/ˈprɑː.mɪ.nənt/",
+        "uk": "/ˈprɑː.mɪ.nənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "nổi bật, uy tín, hàng đầu",
+          "definition_en": "nổi bật, uy tín, hàng đầu"
+        }
+      ],
+      "examples": [
+        {
+          "en": "He is a prominent figure in the tech sector.",
+          "vi": "Ông là nhân vật nổi bật trong ngành công nghệ."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "CAREER"
+      ],
+      "cefr_level": "B2",
+      "tip": "Mẹo: Đồng nghĩa với 'leading / well-known'."
+    },
+    {
       "id": "promote-v",
       "word": "promote",
       "cefr_level": "B1",
@@ -3200,6 +4808,43 @@
         }
       ],
       "collocations": []
+    },
+    {
+      "id": "promotional-offer-n",
+      "word": "promotional offer",
+      "phonetic": {
+        "us": "/prəˈmoʊ.ʃən.əl ˈɔː.fər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ưu đãi khuyến mãi",
+          "definition_en": "a temporary discount, bonus, or special package designed to attract buyers and boost sales",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "This seasonal promotional offer expires at midnight on Sunday.",
+          "vi": "Ưu đãi khuyến mãi theo mùa này sẽ hết hạn vào nửa đêm Chủ nhật.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "seasonal promotional offer",
+        "redeem a promotional offer",
+        "limited-time promotional offer"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "promptly-adv",
@@ -3452,6 +5097,44 @@
       "collocations": []
     },
     {
+      "id": "protocol-n",
+      "word": "protocol",
+      "phonetic": {
+        "us": "/ˈproʊ.t̬ə.kɑːl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình chuẩn mực, nghi thức chính thức hoặc giao thức truyền dữ liệu",
+          "definition_en": "an official system of rules or procedures governing formal work or technical exchange",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "HEALTH",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Every visitor must follow lab safety protocol before entering the testing cleanroom.",
+          "vi": "Mọi khách tham quan phải tuân thủ quy trình an toàn phòng thí nghiệm trước khi vào phòng sạch kiểm thử.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "safety protocol",
+        "security protocol",
+        "follow protocol"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "prototype-n",
       "word": "prototype",
       "phonetic": {
@@ -3639,6 +5322,44 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "punctual-adj",
+      "word": "punctual",
+      "phonetic": {
+        "us": "/ˈpʌŋk.tʃu.əl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đúng giờ",
+          "definition_en": "arriving, happening, or completed at the exact scheduled time without being late",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "HR",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Airport shuttle drivers maintained a punctual twenty-minute schedule throughout the holiday weekend.",
+          "vi": "Các tài xế xe buýt trung chuyển sân bay đã duy trì lịch trình đúng giờ mỗi hai mươi phút suốt kỳ nghỉ cuối tuần.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "punctual arrival",
+        "punctual attendance",
+        "be punctual for meetings"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "punctuality-n",
       "word": "punctuality",
       "phonetic": {
@@ -3789,43 +5510,41 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "purpose-n",
-      "word": "purpose",
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate",
+      "id": "purchase-requisition-n",
+      "word": "purchase requisition",
       "phonetic": {
-        "us": "/ˈpɝː.pəs/"
+        "us": "/ˈpɜːr.tʃəs ˌrek.wəˈzɪʃ.ən/"
       },
       "senses": [
         {
           "pos": "n",
-          "cefr_level": "A2",
-          "meaning_vi": "mục đích",
-          "definition_en": "the reason for doing or making something",
-          "synonyms": [
-            "aim",
-            "objective"
-          ],
-          "antonyms": []
+          "meaning_vi": "phiếu yêu cầu mua hàng nội bộ",
+          "definition_en": "an internal document requesting approval to purchase goods or services before a purchase order is issued",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
         }
       ],
       "topics": [
-        "BUSINESS",
-        "DAILY"
+        "PURCHASING",
+        "OFFICE"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "The purpose of the meeting is to review sales.",
-          "vi": "Mục đích cuộc họp là xem xét doanh số.",
+          "en": "The department head approved a purchase requisition for replacement monitors.",
+          "vi": "Trưởng bộ phận đã phê duyệt phiếu yêu cầu mua màn hình thay thế.",
           "sense_index": 0
         }
       ],
       "collocations": [
-        "for this purpose",
-        "main purpose"
-      ]
+        "submit a purchase requisition",
+        "approve a purchase requisition",
+        "purchase requisition form"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "purchasing-n",
@@ -3871,1054 +5590,520 @@
       ]
     },
     {
-      "id": "petty-cash-n",
-      "word": "petty cash",
+      "id": "purpose-n",
+      "word": "purpose",
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌpet̬.i ˈkæʃ/"
+        "us": "/ˈpɝː.pəs/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "quỹ tiền mặt chi tiêu vặt",
-          "definition_en": "a small fund of cash kept on office premises to pay for minor day-to-day workplace expenses",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "cefr_level": "A2",
+          "meaning_vi": "mục đích",
+          "definition_en": "the reason for doing or making something",
+          "synonyms": [
+            "aim",
+            "objective"
+          ],
+          "antonyms": []
         }
       ],
       "topics": [
-        "FINANCE",
-        "OFFICE"
+        "BUSINESS",
+        "DAILY"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "Submit a signed receipt before withdrawing postage money from petty cash.",
-          "vi": "Hãy nộp biên lai có chữ ký trước khi rút tiền bưu phí từ quỹ tiền mặt chi tiêu vặt.",
+          "en": "The purpose of the meeting is to review sales.",
+          "vi": "Mục đích cuộc họp là xem xét doanh số.",
           "sense_index": 0
         }
       ],
       "collocations": [
-        "petty cash box",
-        "petty cash voucher",
-        "replenish petty cash"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+        "for this purpose",
+        "main purpose"
+      ]
     },
     {
-      "id": "price-quote-n",
-      "word": "price quote",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "bảng báo giá",
-          "definition_en": "a formal written statement telling a prospective buyer the exact cost for specified products or services",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "PURCHASING",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Purchasing requested a revised price quote from three certified printing vendors.",
-          "vi": "Phòng mua hàng đã yêu cầu bảng báo giá cập nhật từ ba nhà cung cấp in ấn được chứng nhận.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "request a price quote",
-        "written price quote",
-        "valid price quote"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "performance-appraisal-n",
-      "word": "performance appraisal",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "đánh giá hiệu suất làm việc",
-          "definition_en": "a periodic formal review in which a manager evaluates an employee's achievements and development goals",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "CAREER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Annual salary adjustments are determined after each manager submits a performance appraisal.",
-          "vi": "Mức điều chỉnh lương hằng năm được xác định sau khi mỗi quản lý nộp bản đánh giá hiệu suất.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "annual performance appraisal",
-        "performance appraisal form",
-        "conduct a performance appraisal"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "probationary-period-n",
-      "word": "probationary period",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thời gian thử việc",
-          "definition_en": "an initial trial phase at the start of employment during which performance and suitability are evaluated",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Full medical coverage takes effect once a new hire finishes the ninety-day probationary period.",
-          "vi": "Bảo hiểm y tế đầy đủ có hiệu lực sau khi nhân viên mới hoàn thành thời gian thử việc chín mươi ngày.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "ninety-day probationary period",
-        "complete the probationary period",
-        "extend a probationary period"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "point-of-sale-n",
-      "word": "point of sale",
+      "id": "patronize-v",
+      "word": "patronize",
       "phonetic": {
-        "us": "/ˌpɔɪnt əv ˈseɪl/"
+        "us": "/ˈpætrənaɪz/",
+        "uk": "/ˈpætrənaɪz/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "điểm bán hàng; quầy thanh toán",
-          "definition_en": "the physical location or checkout terminal where a retail transaction is completed",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "lui tới ủng hộ (cửa hàng)",
+          "definition_en": "Frequent a store, theater, or restaurant as a customer."
         }
       ],
-      "topics": [
-        "SHOPPING",
-        "TECHNOLOGY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "All retail branches upgraded their point of sale terminals to accept contactless cards.",
-          "vi": "Tất cả chi nhánh bán lẻ đã nâng cấp thiết bị tại điểm bán hàng để chấp nhận thẻ không tiếp xúc.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "point of sale terminal",
-        "point of sale display",
-        "point of sale system"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "product-recall-n",
-      "word": "product recall",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thu hồi sản phẩm lỗi",
-          "definition_en": "an official request to return or replace manufactured items found to contain a safety or quality defect",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "en": "Locals patronize the café every morning.",
+          "vi": "Người dân địa phương ghé quán cà phê mỗi sáng."
         }
       ],
       "topics": [
-        "QUALITY",
-        "CUSTOMER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The appliance firm announced a voluntary product recall for heaters built in April.",
-          "vi": "Hãng thiết bị gia dụng đã công bố thu hồi tự nguyện đối với các máy sưởi sản xuất trong tháng Tư.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "voluntary product recall",
-        "product recall notice",
-        "issue a product recall"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "promotional-offer-n",
-      "word": "promotional offer",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "ưu đãi khuyến mãi",
-          "definition_en": "a temporary discount, bonus, or special package designed to attract buyers and boost sales",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "MARKETING",
         "SHOPPING"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "This seasonal promotional offer expires at midnight on Sunday.",
-          "vi": "Ưu đãi khuyến mãi theo mùa này sẽ hết hạn vào nửa đêm Chủ nhật.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "seasonal promotional offer",
-        "redeem a promotional offer",
-        "limited-time promotional offer"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "C1",
+      "tips": "Mẹo: Patronize + business/restaurant.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "password-reset-n",
-      "word": "password reset",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "đặt lại mật khẩu",
-          "definition_en": "the security procedure for clearing an old access credential and setting a new login password",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Contact the IT help desk if your password reset link expires before activation.",
-          "vi": "Hãy liên hệ bộ phận hỗ trợ công nghệ thông tin nếu liên kết đặt lại mật khẩu hết hạn trước khi kích hoạt.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "request a password reset",
-        "password reset link",
-        "mandatory password reset"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "procure-v",
-      "word": "procure",
+      "id": "perpetual-a",
+      "word": "perpetual",
       "phonetic": {
-        "us": "/prəˈkjʊr/"
+        "us": "/pərˈpetʃuəl/",
+        "uk": "/pərˈpetʃuəl/"
       },
       "senses": [
         {
-          "pos": "v",
-          "meaning_vi": "thu mua, cung ứng vật tư",
-          "definition_en": "to obtain goods, materials, or services for an organization, especially through a formal purchasing process",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "adjective",
+          "meaning_vi": "liên tục, vĩnh viễn",
+          "definition_en": "Never ending or changing."
         }
       ],
-      "topics": [
-        "PURCHASING",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "procure",
-        "vs_es": "procures",
-        "v2": "procured",
-        "v3": "procured",
-        "ving": "procuring"
-      },
       "examples": [
         {
-          "en": "The purchasing department aims to procure industrial machinery from certified local suppliers.",
-          "vi": "Phòng thu mua đặt mục tiêu cung ứng máy móc công nghiệp từ các nhà cung cấp địa phương đã được chứng nhận.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "procure supplies",
-        "procure equipment",
-        "procure materials"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "packing-list-n",
-      "word": "packing list",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "phiếu kê đóng gói",
-          "definition_en": "a document that lists the contents, quantities, and package details of a shipment",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "en": "Software licenses are perpetual or annual.",
+          "vi": "Giấy phép phần mềm có loại vĩnh viễn hoặc theo năm."
         }
       ],
       "topics": [
-        "SHIPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The packing list shows the contents and weight of each package.",
-          "vi": "Phiếu kê đóng gói thể hiện thành phần và trọng lượng của từng kiện hàng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "prepare a packing list",
-        "packing list details",
-        "packing list discrepancy"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "parental-leave-n",
-      "word": "parental leave",
-      "phonetic": {
-        "us": "/pəˌren.təl ˈliːv/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nghỉ phép dành cho cha mẹ",
-          "definition_en": "a period of authorized time away from work allowing a parent to care for a child, such as after birth or adoption, under employer policy or local law",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Both parents may request parental leave under the company's family policy.",
-          "vi": "Cả cha và mẹ đều có thể xin nghỉ phép theo chính sách gia đình của công ty.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "paid parental leave",
-        "parental leave policy",
-        "take parental leave"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "pay-raise-n",
-      "word": "pay raise",
-      "phonetic": {
-        "us": "/ˈpeɪ ˌreɪz/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "việc tăng lương",
-          "definition_en": "an increase in the amount of money an employee is paid for their work",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "HR",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The technician received a pay raise after completing the certification program.",
-          "vi": "Kỹ thuật viên được tăng lương sau khi hoàn thành chương trình chứng chỉ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "annual pay raise",
-        "receive a pay raise",
-        "pay raise request"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "pay-stub-n",
-      "word": "pay stub",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "phiếu lương chi tiết",
-          "definition_en": "a paper or digital statement showing an employee's earnings, deductions, and net pay for a pay period",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Employees can download their pay stub from the payroll portal.",
-          "vi": "Nhân viên có thể tải phiếu lương chi tiết từ cổng thông tin tiền lương.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "electronic pay stub",
-        "pay stub deduction",
-        "review a pay stub"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "power-outage-n",
-      "word": "power outage",
-      "phonetic": {
-        "us": "/ˈpaʊ.ɚ ˌaʊ.t̬ɪdʒ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sự cố mất điện",
-          "definition_en": "a temporary interruption in the supply of electricity to a building or area",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
         "TECHNOLOGY"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "A power outage interrupted operations at the regional office for two hours.",
-          "vi": "Sự cố mất điện đã làm gián đoạn hoạt động tại văn phòng khu vực trong hai giờ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "unexpected power outage",
-        "power outage warning",
-        "prolonged power outage"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "purchase-requisition-n",
-      "word": "purchase requisition",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "phiếu yêu cầu mua hàng nội bộ",
-          "definition_en": "an internal document requesting approval to purchase goods or services before a purchase order is issued",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "PURCHASING",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The department head approved a purchase requisition for replacement monitors.",
-          "vi": "Trưởng bộ phận đã phê duyệt phiếu yêu cầu mua màn hình thay thế.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "submit a purchase requisition",
-        "approve a purchase requisition",
-        "purchase requisition form"
-      ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Perpetual license/motion.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "prohibit-v",
-      "word": "prohibit",
+      "id": "persevere-v",
+      "word": "persevere",
       "phonetic": {
-        "us": "/proʊˈhɪb.ɪt/"
+        "us": "/ˌpɜːrsɪˈvɪər/",
+        "uk": "/ˌpɜːrsɪˈvɪər/"
       },
       "senses": [
         {
-          "pos": "v",
-          "meaning_vi": "nghiêm cấm; cấm",
-          "definition_en": "to officially forbid an action or item by law, policy, or rule",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "pos": "verb",
+          "meaning_vi": "kiên trì, bền bỉ",
+          "definition_en": "Continue in a course of action despite difficulty."
         }
       ],
-      "topics": [
-        "LEGAL",
-        "FACILITY",
-        "AIRPORT"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "prohibit",
-        "vs_es": "prohibits",
-        "v2": "prohibited",
-        "v3": "prohibited",
-        "ving": "prohibiting"
-      },
       "examples": [
         {
-          "en": "Airport security rules strictly prohibit carrying liquids above one hundred milliliters in hand luggage.",
-          "vi": "Quy định an ninh sân bay nghiêm cấm mang chất lỏng vượt quá một trăm mililít trong hành lý xách tay.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "prohibit smoking",
-        "prohibit unauthorized access",
-        "strictly prohibit"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "punctual-adj",
-      "word": "punctual",
-      "phonetic": {
-        "us": "/ˈpʌŋk.tʃu.əl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "đúng giờ",
-          "definition_en": "arriving, happening, or completed at the exact scheduled time without being late",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "en": "The R&D team persevered through setbacks.",
+          "vi": "Đội R&D kiên trì vượt qua trở ngại."
         }
       ],
       "topics": [
-        "TIME",
-        "HR",
-        "TRANSPORT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Airport shuttle drivers maintained a punctual twenty-minute schedule throughout the holiday weekend.",
-          "vi": "Các tài xế xe buýt trung chuyển sân bay đã duy trì lịch trình đúng giờ mỗi hai mươi phút suốt kỳ nghỉ cuối tuần.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "punctual arrival",
-        "punctual attendance",
-        "be punctual for meetings"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "periodically-adv",
-      "word": "periodically",
-      "phonetic": {
-        "us": "/ˌpɪr.iˈɑː.dɪ.kəl.i/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "meaning_vi": "định kỳ; theo từng đợt",
-          "definition_en": "happening repeatedly at regular intervals over time",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "QUALITY",
-        "TIME"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Maintenance crews periodically inspect the elevator cables to guarantee passenger safety.",
-          "vi": "Đội bảo trì kiểm tra định kỳ hệ thống cáp thang máy để bảo đảm an toàn cho hành khách.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "inspect periodically",
-        "review periodically",
-        "update periodically"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "prioritize-v",
-      "word": "prioritize",
-      "phonetic": {
-        "us": "/praɪˈɔːr.ə.taɪz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "ưu tiên; sắp xếp theo thứ tự quan trọng",
-          "definition_en": "to arrange items or tasks in order of importance so the most critical are dealt with first",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "OFFICE",
-        "TIME",
         "BUSINESS"
       ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "prioritize",
-        "vs_es": "prioritizes",
-        "v2": "prioritized",
-        "v3": "prioritized",
-        "ving": "prioritizing"
-      },
-      "examples": [
-        {
-          "en": "Customer service representatives are trained to prioritize safety complaints over general inquiries.",
-          "vi": "Đại diện chăm sóc khách hàng được đào tạo để ưu tiên các khiếu nại về an toàn hơn những thắc mắc chung.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "prioritize tasks",
-        "prioritize urgent requests",
-        "prioritize customer safety"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "C1",
+      "tips": "Mẹo: Persevere + despite/through.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "paramount-adj",
-      "word": "paramount",
+      "id": "pertinent-a",
+      "word": "pertinent",
       "phonetic": {
-        "us": "/ˈper.ə.maʊnt/"
+        "us": "/ˈpɜːrtɪnənt/",
+        "uk": "/ˈpɜːrtɪnənt/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "meaning_vi": "tối quan trọng; có ý nghĩa hàng đầu",
-          "definition_en": "more important than anything else; having supreme rank or supreme importance",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "adjective",
+          "meaning_vi": "thích đáng, liên quan trực tiếp",
+          "definition_en": "Relevant or applicable to a particular matter."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Attach only pertinent tax receipts.",
+          "vi": "Chỉ đính kèm hóa đơn thuế liên quan."
         }
       ],
       "topics": [
-        "BUSINESS",
-        "HEALTH",
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Pertinent + TO + chủ đề.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "plummet-v",
+      "word": "plummet",
+      "phonetic": {
+        "us": "/ˈplʌmɪt/",
+        "uk": "/ˈplʌmɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "lao dốc, giảm mạnh",
+          "definition_en": "Fall or drop straight down at high speed."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Print ad revenue plummeted last year.",
+          "vi": "Doanh thu quảng cáo báo in giảm mạnh năm ngoái."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Đối nghĩa surge/soar.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "pragmatic-a",
+      "word": "pragmatic",
+      "phonetic": {
+        "us": "/præɡˈmætɪk/",
+        "uk": "/præɡˈmætɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "thực tế, thực dụng",
+          "definition_en": "Dealing with things sensibly and realistically."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We took a pragmatic approach to staffing.",
+          "vi": "Chúng tôi áp dụng cách tiếp cận thực tế về nhân sự."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Pragmatic solution/approach.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "precipitate-v",
+      "word": "precipitate",
+      "phonetic": {
+        "us": "/prɪˈsɪpɪteɪt/",
+        "uk": "/prɪˈsɪpɪteɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "gây ra đột ngột, đẩy nhanh",
+          "definition_en": "Cause an event to happen suddenly."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Tariffs precipitated price hikes.",
+          "vi": "Thuế quan gây ra đợt tăng giá đột ngột."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Precipitate + crisis/change.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "predominant-a",
+      "word": "predominant",
+      "phonetic": {
+        "us": "/prɪˈdɒmɪnənt/",
+        "uk": "/prɪˈdɒmɪnənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "chiếm ưu thế, chủ yếu",
+          "definition_en": "Present as the strongest or main element."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Mobile orders are our predominant channel.",
+          "vi": "Đơn di động là kênh chủ lực của chúng tôi."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Predominant factor/role.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "prestige-n",
+      "word": "prestige",
+      "phonetic": {
+        "us": "/preˈstiːʒ/",
+        "uk": "/preˈstiːʒ/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "uy tín, danh tiếng cao",
+          "definition_en": "Widespread respect and admiration."
+        }
+      ],
+      "examples": [
+        {
+          "en": "ISO certification adds brand prestige.",
+          "vi": "Chứng nhận ISO tăng thêm uy tín thương hiệu."
+        }
+      ],
+      "topics": [
         "QUALITY"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Maintaining consumer data privacy is of paramount importance during this digital platform overhaul.",
-          "vi": "Việc bảo mật dữ liệu của người tiêu dùng là điều tối quan trọng trong suốt đợt đại tu nền tảng kỹ thuật số này.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "of paramount importance",
-        "paramount concern",
-        "a paramount consideration"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "cefr_level": "B2",
+      "tips": "Mẹo: Brand prestige.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "profitable-adj",
-      "word": "profitable",
+      "id": "prevail-v",
+      "word": "prevail",
       "phonetic": {
-        "us": "/ˈprɑː.fɪ.t̬ə.bəl/"
+        "us": "/prɪˈveɪl/",
+        "uk": "/prɪˈveɪl/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "meaning_vi": "có lợi nhuận; sinh lời",
-          "definition_en": "making or likely to generate money or a financial gain after expenses",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "thắng thế, phổ biến",
+          "definition_en": "Prove more powerful than opposing forces."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Quality standards must prevail over speed.",
+          "vi": "Tiêu chuẩn chất lượng phải được đặt trên tốc độ."
         }
       ],
       "topics": [
-        "FINANCE",
-        "BUSINESS",
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Prevail + OVER.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "proliferate-v",
+      "word": "proliferate",
+      "phonetic": {
+        "us": "/prəˈlɪfəreɪt/",
+        "uk": "/prəˈlɪfəreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "gia tăng nhanh chóng",
+          "definition_en": "Increase rapidly in numbers; multiply."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Mobile payment apps have proliferated.",
+          "vi": "Ứng dụng thanh toán di động tăng nhanh chóng."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Proliferate = multiply rapidly.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "prone-a",
+      "word": "prone",
+      "phonetic": {
+        "us": "/prəʊn/",
+        "uk": "/prəʊn/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "dễ bị, có xu hướng gặp phải",
+          "definition_en": "Likely to suffer from something unpleasant."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Old cables are prone to overheating.",
+          "vi": "Dây cáp cũ dễ bị quá nhiệt."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Prone + TO + N/V-ing.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "propel-v",
+      "word": "propel",
+      "phonetic": {
+        "us": "/prəˈpel/",
+        "uk": "/prəˈpel/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "thúc đẩy, đẩy tới trước",
+          "definition_en": "Drive, push, or cause to move forward."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Strong exports propelled Q3 earnings.",
+          "vi": "Xuất khẩu mạnh thúc đẩy lợi nhuận Q3."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Propel + growth/sales.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "prospective-a",
+      "word": "prospective",
+      "phonetic": {
+        "us": "/prəˈspektɪv/",
+        "uk": "/prəˈspektɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "tiềm năng, tương lai",
+          "definition_en": "Expected or expecting to be something in the future."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We sent brochures to prospective clients.",
+          "vi": "Chúng tôi gửi tờ giới thiệu cho khách hàng tiềm năng."
+        }
+      ],
+      "topics": [
         "MARKETING"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Expanding digital subscription services proved highly profitable for the publishing firm last year.",
-          "vi": "Việc mở rộng các dịch vụ đăng ký kỹ thuật số đã tỏ ra rất sinh lời đối với công ty xuất bản trong năm ngoái.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "a profitable business",
-        "highly profitable",
-        "a profitable venture"
-      ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Prospective client/buyer/employee.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "patronage-n",
-      "word": "patronage",
+      "id": "prosper-v",
+      "word": "prosper",
       "phonetic": {
-        "us": "/ˈpæt.rə.nɪdʒ/"
+        "us": "/ˈprɒspər/",
+        "uk": "/ˈprɒspər/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "sự ủng hộ thường xuyên của khách hàng hoặc sự bảo trợ cho một tổ chức",
-          "definition_en": "the regular business support given by customers to a shop, restaurant, or service",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "verb",
+          "meaning_vi": "phát đạt, thịnh vượng",
+          "definition_en": "Succeed in material terms; be financially successful."
         }
       ],
-      "topics": [
-        "CUSTOMER",
-        "BUSINESS",
-        "MARKETING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "Hotel management thanked corporate guests for their continued patronage during renovations.",
-          "vi": "Ban quản lý khách sạn cảm ơn khách doanh nghiệp đã tiếp tục ủng hộ trong thời gian sửa chữa.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "continued patronage",
-        "customer patronage",
-        "thank you for your patronage"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "preside-v",
-      "word": "preside",
-      "phonetic": {
-        "us": "/prɪˈzaɪd/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "chủ tọa, điều hành một cuộc họp, phiên tòa hoặc buổi lễ trang trọng",
-          "definition_en": "to be in charge of and lead a formal meeting, committee, or ceremony",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "en": "Local shops prospered near the new station.",
+          "vi": "Cửa hàng địa phương phát đạt gần ga mới."
         }
       ],
       "topics": [
-        "MEETING",
-        "BUSINESS",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "preside",
-        "vs_es": "presides",
-        "v2": "presided",
-        "v3": "presided",
-        "ving": "presiding"
-      },
-      "examples": [
-        {
-          "en": "Vice President Takahashi will preside over tomorrow's annual shareholders meeting.",
-          "vi": "Phó chủ tịch Takahashi sẽ chủ tọa đại hội cổ đông thường niên vào ngày mai.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "preside over a meeting",
-        "presiding officer",
-        "preside at the ceremony"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "protocol-n",
-      "word": "protocol",
-      "phonetic": {
-        "us": "/ˈproʊ.t̬ə.kɑːl/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quy trình chuẩn mực, nghi thức chính thức hoặc giao thức truyền dữ liệu",
-          "definition_en": "an official system of rules or procedures governing formal work or technical exchange",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY",
-        "HEALTH",
         "BUSINESS"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Every visitor must follow lab safety protocol before entering the testing cleanroom.",
-          "vi": "Mọi khách tham quan phải tuân thủ quy trình an toàn phòng thí nghiệm trước khi vào phòng sạch kiểm thử.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "safety protocol",
-        "security protocol",
-        "follow protocol"
-      ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Prosper = thrive.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "prepayment-n",
-      "word": "prepayment",
+      "id": "prudent-a",
+      "word": "prudent",
       "phonetic": {
-        "us": "/ˌpriːˈpeɪ.mənt/"
+        "us": "/ˈpruːdənt/",
+        "uk": "/ˈpruːdənt/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "việc thanh toán trước hạn; khoản tiền trả trước hoặc trả nợ trước hạn",
-          "definition_en": "the act or amount of paying a debt before it is due",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "adjective",
+          "meaning_vi": "thận trọng, khôn ngoan",
+          "definition_en": "Acting with or showing care and thought for the future."
+        }
+      ],
+      "examples": [
+        {
+          "en": "It is prudent to keep backup servers.",
+          "vi": "Thật thận trọng khi duy trì máy chủ dự phòng."
         }
       ],
       "topics": [
-        "FINANCE",
-        "BANKING",
         "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The contract allows prepayment of the loan without an additional fee.",
-          "vi": "Hợp đồng cho phép thanh toán khoản vay trước hạn mà không phải trả thêm phí.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "prepayment penalty",
-        "loan prepayment",
-        "prepayment of a loan"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; Cambridge does not publish a CEFR level for the finance sense"
+      "tips": "Mẹo: Prudent decision/policy.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     },
     {
-      "id": "pensioner-n",
-      "word": "pensioner",
+      "id": "purport-v",
+      "word": "purport",
       "phonetic": {
-        "us": "/ˈpen.ʃən.ɚ/"
+        "us": "/pərˈpɔːrt/",
+        "uk": "/pərˈpɔːrt/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "người hưởng lương hưu hoặc trợ cấp hưu trí",
-          "definition_en": "a person who receives a pension, especially after retiring from work",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
+          "pos": "verb",
+          "meaning_vi": "tự nhận là, có vẻ như",
+          "definition_en": "Appear or claim to be or do something."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The email purported to be from IT support.",
+          "vi": "Email tự nhận là từ bộ phận hỗ trợ IT."
         }
       ],
       "topics": [
-        "FINANCE",
-        "HR"
+        "TECHNOLOGY"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The pensioner received a statement outlining the annual benefit.",
-          "vi": "Người hưởng lương hưu nhận được bản sao kê nêu rõ quyền lợi hằng năm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "retired pensioner",
-        "pensioner benefits",
-        "pensioner discount"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "policyholder-n",
-      "word": "policyholder",
-      "phonetic": {
-        "us": "/ˈpɑː.lə.siˌhoʊl.dɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "người đứng tên hoặc sở hữu hợp đồng bảo hiểm",
-          "definition_en": "a person or group that owns an insurance policy",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The policyholder must notify the insurer of any change in address.",
-          "vi": "Chủ hợp đồng bảo hiểm phải thông báo cho công ty bảo hiểm khi thay đổi địa chỉ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "policyholder information",
-        "policyholder benefits",
-        "policyholder premium"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "pretax-adj",
-      "word": "pretax",
-      "phonetic": {
-        "us": "/ˌpriˈtæks/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "trước thuế; được tính hoặc xác định trước khi khấu trừ thuế",
-          "definition_en": "before tax is paid",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The company reported pretax earnings of $8 million for the quarter.",
-          "vi": "Công ty báo cáo lợi nhuận trước thuế đạt 8 triệu đô la trong quý.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "pretax income",
-        "pretax earnings",
-        "pretax profit"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "cefr_level": "C1",
+      "tips": "Mẹo: Purport + to be/to V.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 161
 }

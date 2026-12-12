@@ -89,7 +89,15 @@
       },
       "senses": [
         {
-          "pos": "n/adj",
+          "pos": "n",
+          "meaning_vi": "cuối năm; thời điểm kết thúc năm tài chính",
+          "definition_en": "the end of a calendar or financial year",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        },
+        {
+          "pos": "adj",
           "meaning_vi": "cuối năm; thời điểm kết thúc năm tài chính",
           "definition_en": "the end of a calendar or financial year",
           "synonyms": [],
@@ -269,5 +277,6 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     }
-  ]
+  ],
+  "total": 6
 }

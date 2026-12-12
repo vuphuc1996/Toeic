@@ -1,4 +1,1205 @@
 {
   "schemaVersion": 1,
-  "verbs": []
+  "verbs": [
+    {
+      "id": "be",
+      "v1": "be",
+      "v2": "was/were",
+      "v3": "been",
+      "meaning_vi": "thì, là, ở",
+      "ipa": "/biː/"
+    },
+    {
+      "id": "beat",
+      "v1": "beat",
+      "v2": "beat",
+      "v3": "beaten",
+      "meaning_vi": "đánh bại, đập",
+      "ipa": "/biːt/"
+    },
+    {
+      "id": "become",
+      "v1": "become",
+      "v2": "became",
+      "v3": "become",
+      "meaning_vi": "trở thành",
+      "ipa": "/bɪˈkʌm/"
+    },
+    {
+      "id": "begin",
+      "v1": "begin",
+      "v2": "began",
+      "v3": "begun",
+      "meaning_vi": "bắt đầu",
+      "ipa": "/bɪˈɡɪn/"
+    },
+    {
+      "id": "bend",
+      "v1": "bend",
+      "v2": "bent",
+      "v3": "bent",
+      "meaning_vi": "uốn cong",
+      "ipa": "/bend/"
+    },
+    {
+      "id": "bet",
+      "v1": "bet",
+      "v2": "bet",
+      "v3": "bet",
+      "meaning_vi": "đặt cược",
+      "ipa": "/bet/"
+    },
+    {
+      "id": "bind",
+      "v1": "bind",
+      "v2": "bound",
+      "v3": "bound",
+      "meaning_vi": "ràng buộc, đóng quyển",
+      "ipa": "/baɪnd/"
+    },
+    {
+      "id": "bite",
+      "v1": "bite",
+      "v2": "bit",
+      "v3": "bitten",
+      "meaning_vi": "cắn",
+      "ipa": "/baɪt/"
+    },
+    {
+      "id": "blow",
+      "v1": "blow",
+      "v2": "blew",
+      "v3": "blown",
+      "meaning_vi": "thổi",
+      "ipa": "/bloʊ/"
+    },
+    {
+      "id": "break",
+      "v1": "break",
+      "v2": "broke",
+      "v3": "broken",
+      "meaning_vi": "làm vỡ, phá vỡ",
+      "ipa": "/breɪk/"
+    },
+    {
+      "id": "bring",
+      "v1": "bring",
+      "v2": "brought",
+      "v3": "brought",
+      "meaning_vi": "mang lại, đem theo",
+      "ipa": "/brɪŋ/"
+    },
+    {
+      "id": "build",
+      "v1": "build",
+      "v2": "built",
+      "v3": "built",
+      "meaning_vi": "xây dựng",
+      "ipa": "/bɪld/"
+    },
+    {
+      "id": "burn",
+      "v1": "burn",
+      "v2": "burned/burnt",
+      "v3": "burned/burnt",
+      "meaning_vi": "đốt cháy",
+      "ipa": "/bɜːrn/"
+    },
+    {
+      "id": "buy",
+      "v1": "buy",
+      "v2": "bought",
+      "v3": "bought",
+      "meaning_vi": "mua",
+      "ipa": "/baɪ/"
+    },
+    {
+      "id": "catch",
+      "v1": "catch",
+      "v2": "caught",
+      "v3": "caught",
+      "meaning_vi": "bắt, nắm bắt",
+      "ipa": "/kætʃ/"
+    },
+    {
+      "id": "choose",
+      "v1": "choose",
+      "v2": "chose",
+      "v3": "chosen",
+      "meaning_vi": "chọn lựa",
+      "ipa": "/tʃuːz/"
+    },
+    {
+      "id": "come",
+      "v1": "come",
+      "v2": "came",
+      "v3": "come",
+      "meaning_vi": "đến",
+      "ipa": "/kʌm/"
+    },
+    {
+      "id": "cost",
+      "v1": "cost",
+      "v2": "cost",
+      "v3": "cost",
+      "meaning_vi": "trị giá, tốn kém",
+      "ipa": "/kɔːst/"
+    },
+    {
+      "id": "cut",
+      "v1": "cut",
+      "v2": "cut",
+      "v3": "cut",
+      "meaning_vi": "cắt, cắt giảm",
+      "ipa": "/kʌt/"
+    },
+    {
+      "id": "deal",
+      "v1": "deal",
+      "v2": "dealt",
+      "v3": "dealt",
+      "meaning_vi": "giao dịch, giải quyết",
+      "ipa": "/diːl/"
+    },
+    {
+      "id": "dig",
+      "v1": "dig",
+      "v2": "dug",
+      "v3": "dug",
+      "meaning_vi": "đào",
+      "ipa": "/dɪɡ/"
+    },
+    {
+      "id": "do",
+      "v1": "do",
+      "v2": "did",
+      "v3": "done",
+      "meaning_vi": "làm, thực hiện",
+      "ipa": "/duː/"
+    },
+    {
+      "id": "draw",
+      "v1": "draw",
+      "v2": "drew",
+      "v3": "drawn",
+      "meaning_vi": "vẽ, rút (tiền/kết luận)",
+      "ipa": "/drɔː/"
+    },
+    {
+      "id": "dream",
+      "v1": "dream",
+      "v2": "dreamed/dreamt",
+      "v3": "dreamed/dreamt",
+      "meaning_vi": "mơ",
+      "ipa": "/driːm/"
+    },
+    {
+      "id": "drink",
+      "v1": "drink",
+      "v2": "drank",
+      "v3": "drunk",
+      "meaning_vi": "uống",
+      "ipa": "/drɪŋk/"
+    },
+    {
+      "id": "drive",
+      "v1": "drive",
+      "v2": "drove",
+      "v3": "driven",
+      "meaning_vi": "lái xe, thúc đẩy",
+      "ipa": "/draɪv/"
+    },
+    {
+      "id": "eat",
+      "v1": "eat",
+      "v2": "ate",
+      "v3": "eaten",
+      "meaning_vi": "ăn",
+      "ipa": "/iːt/"
+    },
+    {
+      "id": "fall",
+      "v1": "fall",
+      "v2": "fell",
+      "v3": "fallen",
+      "meaning_vi": "rơi, giảm xuống",
+      "ipa": "/fɔːl/"
+    },
+    {
+      "id": "feed",
+      "v1": "feed",
+      "v2": "fed",
+      "v3": "fed",
+      "meaning_vi": "cho ăn, cung cấp",
+      "ipa": "/fiːd/"
+    },
+    {
+      "id": "feel",
+      "v1": "feel",
+      "v2": "felt",
+      "v3": "felt",
+      "meaning_vi": "cảm thấy",
+      "ipa": "/fiːl/"
+    },
+    {
+      "id": "fight",
+      "v1": "fight",
+      "v2": "fought",
+      "v3": "fought",
+      "meaning_vi": "chiến đấu, đấu tranh",
+      "ipa": "/faɪt/"
+    },
+    {
+      "id": "find",
+      "v1": "find",
+      "v2": "found",
+      "v3": "found",
+      "meaning_vi": "tìm thấy",
+      "ipa": "/faɪnd/"
+    },
+    {
+      "id": "fly",
+      "v1": "fly",
+      "v2": "flew",
+      "v3": "flown",
+      "meaning_vi": "bay",
+      "ipa": "/flaɪ/"
+    },
+    {
+      "id": "forbid",
+      "v1": "forbid",
+      "v2": "forbade",
+      "v3": "forbidden",
+      "meaning_vi": "cấm",
+      "ipa": "/fərˈbɪd/"
+    },
+    {
+      "id": "forget",
+      "v1": "forget",
+      "v2": "forgot",
+      "v3": "forgotten",
+      "meaning_vi": "quên",
+      "ipa": "/fərˈɡet/"
+    },
+    {
+      "id": "forgive",
+      "v1": "forgive",
+      "v2": "forgave",
+      "v3": "forgiven",
+      "meaning_vi": "tha thứ",
+      "ipa": "/fərˈɡɪv/"
+    },
+    {
+      "id": "freeze",
+      "v1": "freeze",
+      "v2": "froze",
+      "v3": "frozen",
+      "meaning_vi": "đóng băng",
+      "ipa": "/friːz/"
+    },
+    {
+      "id": "get",
+      "v1": "get",
+      "v2": "got",
+      "v3": "gotten",
+      "meaning_vi": "nhận được, đạt được",
+      "ipa": "/ɡet/"
+    },
+    {
+      "id": "give",
+      "v1": "give",
+      "v2": "gave",
+      "v3": "given",
+      "meaning_vi": "đưa, trao",
+      "ipa": "/ɡɪv/"
+    },
+    {
+      "id": "go",
+      "v1": "go",
+      "v2": "went",
+      "v3": "gone",
+      "meaning_vi": "đi",
+      "ipa": "/ɡoʊ/"
+    },
+    {
+      "id": "grow",
+      "v1": "grow",
+      "v2": "grew",
+      "v3": "grown",
+      "meaning_vi": "tăng trưởng, phát triển",
+      "ipa": "/ɡroʊ/"
+    },
+    {
+      "id": "hang",
+      "v1": "hang",
+      "v2": "hung",
+      "v3": "hung",
+      "meaning_vi": "treo",
+      "ipa": "/hæŋ/"
+    },
+    {
+      "id": "have",
+      "v1": "have",
+      "v2": "had",
+      "v3": "had",
+      "meaning_vi": "có",
+      "ipa": "/hæv/"
+    },
+    {
+      "id": "hear",
+      "v1": "hear",
+      "v2": "heard",
+      "v3": "heard",
+      "meaning_vi": "nghe",
+      "ipa": "/hɪr/"
+    },
+    {
+      "id": "hide",
+      "v1": "hide",
+      "v2": "hid",
+      "v3": "hidden",
+      "meaning_vi": "ẩn, giấu",
+      "ipa": "/haɪd/"
+    },
+    {
+      "id": "hit",
+      "v1": "hit",
+      "v2": "hit",
+      "v3": "hit",
+      "meaning_vi": "đánh, đạt mốc",
+      "ipa": "/hɪt/"
+    },
+    {
+      "id": "hold",
+      "v1": "hold",
+      "v2": "held",
+      "v3": "held",
+      "meaning_vi": "tổ chức, nắm giữ",
+      "ipa": "/hoʊld/"
+    },
+    {
+      "id": "hurt",
+      "v1": "hurt",
+      "v2": "hurt",
+      "v3": "hurt",
+      "meaning_vi": "làm đau, gây tổn hại",
+      "ipa": "/hɜːrt/"
+    },
+    {
+      "id": "keep",
+      "v1": "keep",
+      "v2": "kept",
+      "v3": "kept",
+      "meaning_vi": "giữ, duy trì",
+      "ipa": "/kiːp/"
+    },
+    {
+      "id": "know",
+      "v1": "know",
+      "v2": "knew",
+      "v3": "known",
+      "meaning_vi": "biết",
+      "ipa": "/noʊ/"
+    },
+    {
+      "id": "lay",
+      "v1": "lay",
+      "v2": "laid",
+      "v3": "laid",
+      "meaning_vi": "đặt, đề ra",
+      "ipa": "/leɪ/"
+    },
+    {
+      "id": "lead",
+      "v1": "lead",
+      "v2": "led",
+      "v3": "led",
+      "meaning_vi": "dẫn dắt, lãnh đạo",
+      "ipa": "/liːd/"
+    },
+    {
+      "id": "lean",
+      "v1": "lean",
+      "v2": "leaned/leant",
+      "v3": "leaned/leant",
+      "meaning_vi": "nghiêng, dựa vào",
+      "ipa": "/liːn/"
+    },
+    {
+      "id": "learn",
+      "v1": "learn",
+      "v2": "learned/learnt",
+      "v3": "learned/learnt",
+      "meaning_vi": "học",
+      "ipa": "/lɜːrn/"
+    },
+    {
+      "id": "leave",
+      "v1": "leave",
+      "v2": "left",
+      "v3": "left",
+      "meaning_vi": "rời đi, để lại",
+      "ipa": "/liːv/"
+    },
+    {
+      "id": "lend",
+      "v1": "lend",
+      "v2": "lent",
+      "v3": "lent",
+      "meaning_vi": "cho vay, cho mượn",
+      "ipa": "/lend/"
+    },
+    {
+      "id": "let",
+      "v1": "let",
+      "v2": "let",
+      "v3": "let",
+      "meaning_vi": "cho phép, để",
+      "ipa": "/let/"
+    },
+    {
+      "id": "lie",
+      "v1": "lie",
+      "v2": "lay",
+      "v3": "lain",
+      "meaning_vi": "nằm",
+      "ipa": "/laɪ/"
+    },
+    {
+      "id": "light",
+      "v1": "light",
+      "v2": "lit",
+      "v3": "lit",
+      "meaning_vi": "thắp sáng",
+      "ipa": "/laɪt/"
+    },
+    {
+      "id": "lose",
+      "v1": "lose",
+      "v2": "lost",
+      "v3": "lost",
+      "meaning_vi": "mất, thua",
+      "ipa": "/luːz/"
+    },
+    {
+      "id": "make",
+      "v1": "make",
+      "v2": "made",
+      "v3": "made",
+      "meaning_vi": "làm, chế tạo",
+      "ipa": "/meɪk/"
+    },
+    {
+      "id": "mean",
+      "v1": "mean",
+      "v2": "meant",
+      "v3": "meant",
+      "meaning_vi": "có nghĩa là",
+      "ipa": "/miːn/"
+    },
+    {
+      "id": "meet",
+      "v1": "meet",
+      "v2": "met",
+      "v3": "met",
+      "meaning_vi": "gặp gỡ, đáp ứng",
+      "ipa": "/miːt/"
+    },
+    {
+      "id": "mistake",
+      "v1": "mistake",
+      "v2": "mistook",
+      "v3": "mistaken",
+      "meaning_vi": "nhầm lẫn",
+      "ipa": "/mɪˈsteɪk/"
+    },
+    {
+      "id": "overcome",
+      "v1": "overcome",
+      "v2": "overcame",
+      "v3": "overcome",
+      "meaning_vi": "vượt qua",
+      "ipa": "/ˌoʊ.vərˈkʌm/"
+    },
+    {
+      "id": "pay",
+      "v1": "pay",
+      "v2": "paid",
+      "v3": "paid",
+      "meaning_vi": "thanh toán, trả tiền",
+      "ipa": "/peɪ/"
+    },
+    {
+      "id": "put",
+      "v1": "put",
+      "v2": "put",
+      "v3": "put",
+      "meaning_vi": "đặt, để",
+      "ipa": "/pʊt/"
+    },
+    {
+      "id": "quit",
+      "v1": "quit",
+      "v2": "quit",
+      "v3": "quit",
+      "meaning_vi": "nghỉ việc, từ bỏ",
+      "ipa": "/kwɪt/"
+    },
+    {
+      "id": "read",
+      "v1": "read",
+      "v2": "read",
+      "v3": "read",
+      "meaning_vi": "đọc",
+      "ipa": "/riːd/"
+    },
+    {
+      "id": "ride",
+      "v1": "ride",
+      "v2": "rode",
+      "v3": "ridden",
+      "meaning_vi": "cưỡi, đi (xe)",
+      "ipa": "/raɪd/"
+    },
+    {
+      "id": "ring",
+      "v1": "ring",
+      "v2": "rang",
+      "v3": "rung",
+      "meaning_vi": "reo, gọi điện",
+      "ipa": "/rɪŋ/"
+    },
+    {
+      "id": "rise",
+      "v1": "rise",
+      "v2": "rose",
+      "v3": "risen",
+      "meaning_vi": "tăng lên, mọc",
+      "ipa": "/raɪz/"
+    },
+    {
+      "id": "run",
+      "v1": "run",
+      "v2": "ran",
+      "v3": "run",
+      "meaning_vi": "chạy, điều hành",
+      "ipa": "/rʌn/"
+    },
+    {
+      "id": "say",
+      "v1": "say",
+      "v2": "said",
+      "v3": "said",
+      "meaning_vi": "nói",
+      "ipa": "/seɪ/"
+    },
+    {
+      "id": "see",
+      "v1": "see",
+      "v2": "saw",
+      "v3": "seen",
+      "meaning_vi": "nhìn thấy, xem",
+      "ipa": "/siː/"
+    },
+    {
+      "id": "seek",
+      "v1": "seek",
+      "v2": "sought",
+      "v3": "sought",
+      "meaning_vi": "tìm kiếm",
+      "ipa": "/siːk/"
+    },
+    {
+      "id": "sell",
+      "v1": "sell",
+      "v2": "sold",
+      "v3": "sold",
+      "meaning_vi": "bán",
+      "ipa": "/sel/"
+    },
+    {
+      "id": "send",
+      "v1": "send",
+      "v2": "sent",
+      "v3": "sent",
+      "meaning_vi": "gửi",
+      "ipa": "/send/"
+    },
+    {
+      "id": "set",
+      "v1": "set",
+      "v2": "set",
+      "v3": "set",
+      "meaning_vi": "thiết lập, đặt",
+      "ipa": "/set/"
+    },
+    {
+      "id": "shake",
+      "v1": "shake",
+      "v2": "shook",
+      "v3": "shaken",
+      "meaning_vi": "lắc, rung",
+      "ipa": "/ʃeɪk/"
+    },
+    {
+      "id": "shine",
+      "v1": "shine",
+      "v2": "shone",
+      "v3": "shone",
+      "meaning_vi": "chiếu sáng",
+      "ipa": "/ʃaɪn/"
+    },
+    {
+      "id": "shoot",
+      "v1": "shoot",
+      "v2": "shot",
+      "v3": "shot",
+      "meaning_vi": "bắn, quay phim",
+      "ipa": "/ʃuːt/"
+    },
+    {
+      "id": "show",
+      "v1": "show",
+      "v2": "showed",
+      "v3": "shown",
+      "meaning_vi": "cho thấy, trình bày",
+      "ipa": "/ʃoʊ/"
+    },
+    {
+      "id": "shut",
+      "v1": "shut",
+      "v2": "shut",
+      "v3": "shut",
+      "meaning_vi": "đóng lại",
+      "ipa": "/ʃʌt/"
+    },
+    {
+      "id": "sing",
+      "v1": "sing",
+      "v2": "sang",
+      "v3": "sung",
+      "meaning_vi": "hát",
+      "ipa": "/sɪŋ/"
+    },
+    {
+      "id": "sink",
+      "v1": "sink",
+      "v2": "sank",
+      "v3": "sunk",
+      "meaning_vi": "chìm, giảm sút",
+      "ipa": "/sɪŋk/"
+    },
+    {
+      "id": "sit",
+      "v1": "sit",
+      "v2": "sat",
+      "v3": "sat",
+      "meaning_vi": "ngồi",
+      "ipa": "/sɪt/"
+    },
+    {
+      "id": "sleep",
+      "v1": "sleep",
+      "v2": "slept",
+      "v3": "slept",
+      "meaning_vi": "ngủ",
+      "ipa": "/sliːp/"
+    },
+    {
+      "id": "slide",
+      "v1": "slide",
+      "v2": "slid",
+      "v3": "slid",
+      "meaning_vi": "trượt",
+      "ipa": "/slaɪd/"
+    },
+    {
+      "id": "speak",
+      "v1": "speak",
+      "v2": "spoke",
+      "v3": "spoken",
+      "meaning_vi": "nói, phát biểu",
+      "ipa": "/spiːk/"
+    },
+    {
+      "id": "spend",
+      "v1": "spend",
+      "v2": "spent",
+      "v3": "spent",
+      "meaning_vi": "chi tiêu, dành (thời gian)",
+      "ipa": "/spend/"
+    },
+    {
+      "id": "spread",
+      "v1": "spread",
+      "v2": "spread",
+      "v3": "spread",
+      "meaning_vi": "lan rộng, trải ra",
+      "ipa": "/spred/"
+    },
+    {
+      "id": "stand",
+      "v1": "stand",
+      "v2": "stood",
+      "v3": "stood",
+      "meaning_vi": "đứng, chịu đựng",
+      "ipa": "/stænd/"
+    },
+    {
+      "id": "steal",
+      "v1": "steal",
+      "v2": "stole",
+      "v3": "stolen",
+      "meaning_vi": "đánh cắp",
+      "ipa": "/stiːl/"
+    },
+    {
+      "id": "stick",
+      "v1": "stick",
+      "v2": "stuck",
+      "v3": "stuck",
+      "meaning_vi": "dán, mắc kẹt",
+      "ipa": "/stɪk/"
+    },
+    {
+      "id": "strike",
+      "v1": "strike",
+      "v2": "struck",
+      "v3": "struck",
+      "meaning_vi": "đình công, đánh",
+      "ipa": "/straɪk/"
+    },
+    {
+      "id": "swear",
+      "v1": "swear",
+      "v2": "swore",
+      "v3": "sworn",
+      "meaning_vi": "thề, tuyên thệ",
+      "ipa": "/swer/"
+    },
+    {
+      "id": "sweep",
+      "v1": "sweep",
+      "v2": "swept",
+      "v3": "swept",
+      "meaning_vi": "quét",
+      "ipa": "/swiːp/"
+    },
+    {
+      "id": "swim",
+      "v1": "swim",
+      "v2": "swam",
+      "v3": "swum",
+      "meaning_vi": "bơi",
+      "ipa": "/swɪm/"
+    },
+    {
+      "id": "swing",
+      "v1": "swing",
+      "v2": "swung",
+      "v3": "swung",
+      "meaning_vi": "đung đưa, xoay chuyển",
+      "ipa": "/swɪŋ/"
+    },
+    {
+      "id": "take",
+      "v1": "take",
+      "v2": "took",
+      "v3": "taken",
+      "meaning_vi": "lấy, mang, thực hiện",
+      "ipa": "/teɪk/"
+    },
+    {
+      "id": "teach",
+      "v1": "teach",
+      "v2": "taught",
+      "v3": "taught",
+      "meaning_vi": "dạy",
+      "ipa": "/tiːtʃ/"
+    },
+    {
+      "id": "tear",
+      "v1": "tear",
+      "v2": "tore",
+      "v3": "torn",
+      "meaning_vi": "xé rách",
+      "ipa": "/ter/"
+    },
+    {
+      "id": "tell",
+      "v1": "tell",
+      "v2": "told",
+      "v3": "told",
+      "meaning_vi": "kể, bảo",
+      "ipa": "/tel/"
+    },
+    {
+      "id": "think",
+      "v1": "think",
+      "v2": "thought",
+      "v3": "thought",
+      "meaning_vi": "suy nghĩ",
+      "ipa": "/θɪŋk/"
+    },
+    {
+      "id": "throw",
+      "v1": "throw",
+      "v2": "threw",
+      "v3": "thrown",
+      "meaning_vi": "ném",
+      "ipa": "/θroʊ/"
+    },
+    {
+      "id": "understand",
+      "v1": "understand",
+      "v2": "understood",
+      "v3": "understood",
+      "meaning_vi": "hiểu",
+      "ipa": "/ˌʌn.dərˈstænd/"
+    },
+    {
+      "id": "undertake",
+      "v1": "undertake",
+      "v2": "undertook",
+      "v3": "undertaken",
+      "meaning_vi": "đảm nhận, thực hiện",
+      "ipa": "/ˌʌn.dərˈteɪk/"
+    },
+    {
+      "id": "wake",
+      "v1": "wake",
+      "v2": "woke",
+      "v3": "woken",
+      "meaning_vi": "thức dậy",
+      "ipa": "/weɪk/"
+    },
+    {
+      "id": "wear",
+      "v1": "wear",
+      "v2": "wore",
+      "v3": "worn",
+      "meaning_vi": "mặc, đeo, hao mòn",
+      "ipa": "/wer/"
+    },
+    {
+      "id": "win",
+      "v1": "win",
+      "v2": "won",
+      "v3": "won",
+      "meaning_vi": "thắng, giành được",
+      "ipa": "/wɪn/"
+    },
+    {
+      "id": "withdraw",
+      "v1": "withdraw",
+      "v2": "withdrew",
+      "v3": "withdrawn",
+      "meaning_vi": "rút (tiền/lời)",
+      "ipa": "/wɪðˈdrɔː/"
+    },
+    {
+      "id": "write",
+      "v1": "write",
+      "v2": "wrote",
+      "v3": "written",
+      "meaning_vi": "viết",
+      "ipa": "/raɪt/"
+    },
+    {
+      "id": "arise",
+      "v1": "arise",
+      "v2": "arose",
+      "v3": "arisen",
+      "meaning_vi": "phát sinh, nảy sinh",
+      "ipa": "/əˈraɪz/"
+    },
+    {
+      "id": "awake",
+      "v1": "awake",
+      "v2": "awoke",
+      "v3": "awoken",
+      "meaning_vi": "thức tỉnh, đánh thức",
+      "ipa": "/əˈweɪk/"
+    },
+    {
+      "id": "bear",
+      "v1": "bear",
+      "v2": "bore",
+      "v3": "born/borne",
+      "meaning_vi": "chịu đựng, mang",
+      "ipa": "/ber/"
+    },
+    {
+      "id": "bid",
+      "v1": "bid",
+      "v2": "bid",
+      "v3": "bid",
+      "meaning_vi": "đấu thầu, trả giá",
+      "ipa": "/bɪd/"
+    },
+    {
+      "id": "bleed",
+      "v1": "bleed",
+      "v2": "bled",
+      "v3": "bled",
+      "meaning_vi": "chảy máu, rò rỉ",
+      "ipa": "/bliːd/"
+    },
+    {
+      "id": "breed",
+      "v1": "breed",
+      "v2": "bred",
+      "v3": "bred",
+      "meaning_vi": "nuôi dưỡng, gây giống",
+      "ipa": "/briːd/"
+    },
+    {
+      "id": "broadcast",
+      "v1": "broadcast",
+      "v2": "broadcast",
+      "v3": "broadcast",
+      "meaning_vi": "phát sóng, truyền bá",
+      "ipa": "/ˈbrɔːd.kæst/"
+    },
+    {
+      "id": "burst",
+      "v1": "burst",
+      "v2": "burst",
+      "v3": "burst",
+      "meaning_vi": "nổ tung, bùng phát",
+      "ipa": "/bɜːrst/"
+    },
+    {
+      "id": "cast",
+      "v1": "cast",
+      "v2": "cast",
+      "v3": "cast",
+      "meaning_vi": "ném, phân vai, đúc",
+      "ipa": "/kæst/"
+    },
+    {
+      "id": "cling",
+      "v1": "cling",
+      "v2": "clung",
+      "v3": "clung",
+      "meaning_vi": "bám chặt",
+      "ipa": "/klɪŋ/"
+    },
+    {
+      "id": "creep",
+      "v1": "creep",
+      "v2": "crept",
+      "v3": "crept",
+      "meaning_vi": "bò, lẻn, tăng dần",
+      "ipa": "/kriːp/"
+    },
+    {
+      "id": "dwell",
+      "v1": "dwell",
+      "v2": "dwelt",
+      "v3": "dwelt",
+      "meaning_vi": "cư ngụ, tập trung vào",
+      "ipa": "/dwel/"
+    },
+    {
+      "id": "flee",
+      "v1": "flee",
+      "v2": "fled",
+      "v3": "fled",
+      "meaning_vi": "bỏ chạy, trốn tránh",
+      "ipa": "/fliː/"
+    },
+    {
+      "id": "fling",
+      "v1": "fling",
+      "v2": "flung",
+      "v3": "flung",
+      "meaning_vi": "ném mạnh, quăng",
+      "ipa": "/flɪŋ/"
+    },
+    {
+      "id": "forgo",
+      "v1": "forgo",
+      "v2": "forwent",
+      "v3": "forgone",
+      "meaning_vi": "từ bỏ, nhịn",
+      "ipa": "/fɔːrˈɡoʊ/"
+    },
+    {
+      "id": "forsake",
+      "v1": "forsake",
+      "v2": "forsook",
+      "v3": "forsaken",
+      "meaning_vi": "ruồng bỏ, từ bỏ",
+      "ipa": "/fərˈseɪk/"
+    },
+    {
+      "id": "grind",
+      "v1": "grind",
+      "v2": "ground",
+      "v3": "ground",
+      "meaning_vi": "nghiền, mài",
+      "ipa": "/ɡraɪnd/"
+    },
+    {
+      "id": "kneel",
+      "v1": "kneel",
+      "v2": "knelt",
+      "v3": "knelt",
+      "meaning_vi": "quỳ xuống",
+      "ipa": "/niːl/"
+    },
+    {
+      "id": "knit",
+      "v1": "knit",
+      "v2": "knitted/knit",
+      "v3": "knitted/knit",
+      "meaning_vi": "đan, gắn kết",
+      "ipa": "/nɪt/"
+    },
+    {
+      "id": "leap",
+      "v1": "leap",
+      "v2": "leaped/leapt",
+      "v3": "leaped/leapt",
+      "meaning_vi": "nhảy vọt",
+      "ipa": "/liːp/"
+    },
+    {
+      "id": "mow",
+      "v1": "mow",
+      "v2": "mowed",
+      "v3": "mown",
+      "meaning_vi": "cắt cỏ",
+      "ipa": "/moʊ/"
+    },
+    {
+      "id": "oversee",
+      "v1": "oversee",
+      "v2": "oversaw",
+      "v3": "overseen",
+      "meaning_vi": "giám sát, trông coi",
+      "ipa": "/ˌoʊ.vərˈsiː/"
+    },
+    {
+      "id": "overtake",
+      "v1": "overtake",
+      "v2": "overtook",
+      "v3": "overtaken",
+      "meaning_vi": "vượt qua, đuổi kịp",
+      "ipa": "/ˌoʊ.vərˈteɪk/"
+    },
+    {
+      "id": "prove",
+      "v1": "prove",
+      "v2": "proved",
+      "v3": "proven/proved",
+      "meaning_vi": "chứng minh",
+      "ipa": "/pruːv/"
+    },
+    {
+      "id": "rid",
+      "v1": "rid",
+      "v2": "rid",
+      "v3": "rid",
+      "meaning_vi": "loại bỏ, giải thoát",
+      "ipa": "/rɪd/"
+    },
+    {
+      "id": "sew",
+      "v1": "sew",
+      "v2": "sewed",
+      "v3": "sewn/sewed",
+      "meaning_vi": "may, khâu",
+      "ipa": "/soʊ/"
+    },
+    {
+      "id": "shed",
+      "v1": "shed",
+      "v2": "shed",
+      "v3": "shed",
+      "meaning_vi": "rơi, loại bỏ, cắt giảm",
+      "ipa": "/ʃed/"
+    },
+    {
+      "id": "shrink",
+      "v1": "shrink",
+      "v2": "shrank",
+      "v3": "shrunk",
+      "meaning_vi": "co lại, thu hẹp",
+      "ipa": "/ʃrɪŋk/"
+    },
+    {
+      "id": "spin",
+      "v1": "spin",
+      "v2": "spun",
+      "v3": "spun",
+      "meaning_vi": "xoay, quay",
+      "ipa": "/spɪn/"
+    },
+    {
+      "id": "split",
+      "v1": "split",
+      "v2": "split",
+      "v3": "split",
+      "meaning_vi": "chia tách, phân bổ",
+      "ipa": "/splɪt/"
+    },
+    {
+      "id": "spoil",
+      "v1": "spoil",
+      "v2": "spoiled/spoilt",
+      "v3": "spoiled/spoilt",
+      "meaning_vi": "làm hỏng, hư hại",
+      "ipa": "/spɔɪl/"
+    },
+    {
+      "id": "spring",
+      "v1": "spring",
+      "v2": "sprang",
+      "v3": "sprung",
+      "meaning_vi": "nhảy, bật lên",
+      "ipa": "/sprɪŋ/"
+    },
+    {
+      "id": "strive",
+      "v1": "strive",
+      "v2": "strove",
+      "v3": "striven",
+      "meaning_vi": "phấn đấu, nỗ lực",
+      "ipa": "/straɪv/"
+    },
+    {
+      "id": "swell",
+      "v1": "swell",
+      "v2": "swelled",
+      "v3": "swollen",
+      "meaning_vi": "sưng lên, tăng mạnh",
+      "ipa": "/swel/"
+    },
+    {
+      "id": "thrust",
+      "v1": "thrust",
+      "v2": "thrust",
+      "v3": "thrust",
+      "meaning_vi": "đẩy mạnh",
+      "ipa": "/θrʌst/"
+    },
+    {
+      "id": "undergo",
+      "v1": "undergo",
+      "v2": "underwent",
+      "v3": "undergone",
+      "meaning_vi": "trải qua, chịu đựng",
+      "ipa": "/ˌʌn.dərˈɡoʊ/"
+    },
+    {
+      "id": "weave",
+      "v1": "weave",
+      "v2": "wove",
+      "v3": "woven",
+      "meaning_vi": "dệt, đan xen",
+      "ipa": "/wiːv/"
+    }
+  ]
 }

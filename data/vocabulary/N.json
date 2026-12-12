@@ -3,6 +3,231 @@
   "letter": "N",
   "words": [
     {
+      "id": "naive-adj",
+      "word": "naive",
+      "phonetic": {
+        "us": "/naɪˈiːv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ngây thơ; thiếu kinh nghiệm",
+          "definition_en": "showing a lack of experience, wisdom, or judgment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "It would be naive to launch without testing supply capacity first.",
+          "vi": "Sẽ rất thiếu kinh nghiệm nếu ra mắt mà chưa kiểm thử năng lực cung ứng trước.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “ngây thơ; thiếu kinh nghiệm” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "narrow-v",
+      "word": "narrow",
+      "phonetic": {
+        "us": "/ˈner.oʊ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thu hẹp; rút gọn",
+          "definition_en": "to become or make less wide; limit",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "narrow",
+        "vs_es": "narrows",
+        "v2": "narrowed",
+        "v3": "narrowed",
+        "ving": "narrowing"
+      },
+      "examples": [
+        {
+          "en": "HR narrowed the candidate shortlist down to four finalists.",
+          "vi": "Phòng nhân sự đã rút gọn danh sách ứng viên xuống còn bốn người vào vòng cuối.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “thu hẹp; rút gọn” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "native-adj",
+      "word": "native",
+      "phonetic": {
+        "us": "/ˈneɪ.tɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "bản địa; tự nhiên (phần mềm)",
+          "definition_en": "associated with the place or circumstances of a person's birth; built-in",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The mobile app supports offline mode with native browser storage.",
+          "vi": "Ứng dụng di động hỗ trợ chế độ ngoại tuyến nhờ bộ nhớ trình duyệt tích hợp sẵn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “bản địa; tự nhiên (phần mềm)” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "navigate-v",
+      "word": "navigate",
+      "phonetic": {
+        "us": "/ˈnæv.ɪ.ɡeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "điều hướng; vượt qua",
+          "definition_en": "to plan and direct the route or course of; manage",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "navigate",
+        "vs_es": "navigates",
+        "v2": "navigated",
+        "v3": "navigated",
+        "ving": "navigating"
+      },
+      "examples": [
+        {
+          "en": "Clear menus help users navigate the dictionary without friction.",
+          "vi": "Menu rõ ràng giúp người dùng điều hướng trong từ điển dễ dàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “điều hướng; vượt qua” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "neat-adj",
+      "word": "neat",
+      "phonetic": {
+        "us": "/niːt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "gọn gàng; ngăn nắp",
+          "definition_en": "arranged in an orderly, tidy way",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "DAILY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Keep your workstation neat and free of loose paper.",
+          "vi": "Giữ bàn làm việc gọn gàng và không để giấy tờ bừa bộn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “gọn gàng; ngăn nắp” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "necessarily-adv",
+      "word": "necessarily",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˌne.sə.ˈse.rə.li/"
+      },
+      "senses": [
+        {
+          "pos": "adv",
+          "cefr_level": "B1",
+          "meaning_vi": "tất yếu",
+          "definition_en": "as a fixed, unavoidable, or guaranteed result in every situation",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "DAILY"
+      ],
+      "word_family": [
+        {
+          "word": "necessary",
+          "pos": "adj",
+          "meaning_vi": "cần thiết; thiết yếu"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Lower unit prices do not necessarily reduce total annual maintenance spending.",
+          "vi": "Đơn giá thấp hơn không tất yếu làm giảm tổng chi phí bảo trì hằng năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "not necessarily",
+        "necessarily mean",
+        "necessarily require"
+      ]
+    },
+    {
       "id": "necessary-adj",
       "word": "necessary",
       "phonetic": {
@@ -57,6 +282,114 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "necessity-n",
+      "word": "necessity",
+      "phonetic": {
+        "us": "/nəˈses.ə.ti/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự cần thiết; nhu yếu phẩm",
+          "definition_en": "the fact of being required or indispensable",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Automated backups have become a necessity for modern firms.",
+          "vi": "Sao lưu tự động đã trở thành điều thiết yếu đối với các doanh nghiệp hiện đại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “sự cần thiết; nhu yếu phẩm” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "negate-v",
+      "word": "negate",
+      "phonetic": {
+        "us": "/nɪˈɡeɪt/",
+        "uk": "/nɪˈɡeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "triệt tiêu, làm mất tác dụng",
+          "definition_en": "triệt tiêu, làm mất tác dụng"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Rising shipping fees negated our material savings.",
+          "vi": "Phí vận chuyển tăng đã triệt tiêu khoản tiết kiệm vật liệu."
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "SHIPPING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Neg- (phủ nhận) -> làm mất hiệu quả.",
+      "verb_forms": {
+        "v1": "negate",
+        "v2": "negated",
+        "v3": "negated",
+        "ving": "negating",
+        "vs": "negates"
+      }
+    },
+    {
+      "id": "neglect-v",
+      "word": "neglect",
+      "phonetic": {
+        "us": "/nɪˈɡlekt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xao nhãng; bỏ bê",
+          "definition_en": "to fail to care for properly",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "neglect",
+        "vs_es": "neglects",
+        "v2": "neglected",
+        "v3": "neglected",
+        "ving": "neglecting"
+      },
+      "examples": [
+        {
+          "en": "Do not neglect routine oil checks on warehouse forklifts.",
+          "vi": "Đừng bỏ bê việc kiểm tra dầu định kỳ cho xe nâng trong kho.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “xao nhãng; bỏ bê” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "negligence-n",
       "word": "negligence",
       "phonetic": {
@@ -89,6 +422,44 @@
         "professional negligence",
         "gross negligence",
         "allege negligence"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "negligible-adj",
+      "word": "negligible",
+      "phonetic": {
+        "us": "/ˈneɡ.lə.dʒə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "không đáng kể; quá nhỏ",
+          "definition_en": "so small or unimportant as to have almost no noticeable effect",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "QUALITY",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Replacing old lighting fixtures created only a negligible disruption while cutting electricity bills noticeably.",
+          "vi": "Việc thay thế các bộ đèn cũ chỉ gây gián đoạn không đáng kể trong khi giảm rõ rệt hóa đơn tiền điện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "negligible impact",
+        "negligible cost",
+        "negligible difference"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
@@ -247,6 +618,80 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "net-income-n",
+      "word": "net income",
+      "phonetic": {
+        "us": "/ˌnet ˈɪn.kʌm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thu nhập ròng; lợi nhuận ròng",
+          "definition_en": "the total income of a person or organization after tax and other costs have been paid",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The firm increased its net income by reducing administrative expenses.",
+          "vi": "Doanh nghiệp đã tăng lợi nhuận ròng bằng cách cắt giảm chi phí hành chính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "report net income",
+        "net income after tax",
+        "net income growth"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
+      "id": "net-worth-n",
+      "word": "net worth",
+      "phonetic": {
+        "us": "/ˌnetˈwɝːθ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giá trị tài sản ròng",
+          "definition_en": "the value of a person's or business's assets after debts have been subtracted",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The bank asked the applicant to provide a statement of personal net worth.",
+          "vi": "Ngân hàng yêu cầu người nộp đơn cung cấp bản kê khai giá trị tài sản ròng cá nhân.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "personal net worth",
+        "high net worth individual",
+        "calculate net worth"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; not published by Cambridge"
+    },
+    {
       "id": "network-v",
       "word": "network",
       "cefr_level": "A2",
@@ -256,7 +701,18 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "mạng lưới; kết nối",
+          "definition_en": "a group of connected people or systems",
+          "synonyms": [
+            "system",
+            "connection"
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "mạng lưới; kết nối",
           "definition_en": "a group of connected people or systems",
@@ -292,6 +748,40 @@
       ]
     },
     {
+      "id": "neutral-adj",
+      "word": "neutral",
+      "phonetic": {
+        "us": "/ˈnuː.trəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "trung lập; khách quan",
+          "definition_en": "not helping or supporting either side in a conflict or disagreement",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A neutral mediator helped both teams agree on delivery terms.",
+          "vi": "Một bên trung gian khách quan đã giúp hai nhóm thống nhất điều khoản giao hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “trung lập; khách quan” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "nevertheless-adj",
       "word": "nevertheless",
       "phonetic": {
@@ -321,6 +811,190 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "no-show-n",
+      "word": "no-show",
+      "phonetic": {
+        "us": "/ˌnoʊˈʃoʊ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khách không đến theo lịch hẹn đã xác nhận",
+          "definition_en": "a client, guest, or traveler who has a confirmed appointment or reservation but fails to arrive without providing prior notice",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HOTEL",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Because the conference attendees were no-shows, the restaurant released their private dining room to walk-in patrons.",
+          "vi": "Vì những người tham dự hội nghị đã không đến theo lịch hẹn, nhà hàng đã chuyển phòng ăn riêng của họ cho khách vãng lai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "no-show penalty",
+        "no-show rate",
+        "hotel no-show"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "nominal-adj",
+      "word": "nominal",
+      "phonetic": {
+        "us": "/ˈnɑː.mɪ.nəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tượng trưng (chi phí nhỏ); danh nghĩa",
+          "definition_en": "very small; far below the real value or cost",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "EVENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Workshop attendees pay only a nominal fee for printed materials.",
+          "vi": "Người tham dự hội thảo chỉ đóng một khoản phí tượng trưng cho tài liệu in.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “tượng trưng (chi phí nhỏ); danh nghĩa” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "non-compliance-n",
+      "word": "non-compliance",
+      "phonetic": {
+        "us": "/ˌnɑːn.kəmˈplaɪ.əns/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự không tuân thủ quy định, luật hoặc tiêu chuẩn",
+          "definition_en": "the fact of not obeying a rule or law",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Repeated non-compliance with tax regulations may result in substantial penalties.",
+          "vi": "Việc liên tục không tuân thủ quy định thuế có thể dẫn đến các khoản phạt đáng kể.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "regulatory non-compliance",
+        "non-compliance risk",
+        "non-compliance with tax rules"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "non-compliant-adj",
+      "word": "non-compliant",
+      "phonetic": {
+        "us": "/ˌnɑːn.kəmˈplaɪ.ənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "không tuân thủ; không đáp ứng một quy định hoặc tiêu chuẩn",
+          "definition_en": "not obeying a particular rule or law",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The finance team rejected the non-compliant expense claims.",
+          "vi": "Bộ phận tài chính từ chối các đề nghị thanh toán chi phí không đáp ứng quy định.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "non-compliant filing",
+        "non-compliant product",
+        "remain non-compliant with regulations"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "non-disclosure-agreement-n",
+      "word": "non-disclosure agreement",
+      "phonetic": {
+        "us": "/ˌnɑːn.dɪˈskloʊ.ʒɚ əˌɡriː.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thỏa thuận bảo mật; cam kết không tiết lộ thông tin",
+          "definition_en": "a legal contract requiring one or more parties to keep specified information confidential and not disclose it to others",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All consultants must sign a non-disclosure agreement before reviewing the acquisition documents.",
+          "vi": "Tất cả chuyên gia tư vấn phải ký thỏa thuận bảo mật trước khi xem xét hồ sơ mua lại doanh nghiệp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sign a non-disclosure agreement",
+        "breach a non-disclosure agreement",
+        "non-disclosure agreement clause"
+      ],
+      "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -394,6 +1068,74 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "norm-n",
+      "word": "norm",
+      "phonetic": {
+        "us": "/nɔːrm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chuẩn mực; thông lệ",
+          "definition_en": "something that is usual, typical, or standard",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Flexible hybrid work has become the norm across tech teams.",
+          "vi": "Làm việc kết hợp linh hoạt đã trở thành thông lệ trong các nhóm công nghệ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chuẩn mực; thông lệ” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "notable-adj",
+      "word": "notable",
+      "phonetic": {
+        "us": "/ˈnoʊ.tə.bəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đáng chú ý; nổi bật",
+          "definition_en": "worthy of attention or notice; remarkable",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "One notable improvement this year is faster customs clearance.",
+          "vi": "Một cải thiện đáng chú ý năm nay là tốc độ thông quan nhanh hơn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “đáng chú ý; nổi bật” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "notarize-v",
       "word": "notarize",
       "phonetic": {
@@ -444,7 +1186,7 @@
       "id": "notarized-adj",
       "word": "notarized",
       "phonetic": {
-        "us": ""
+        "us": "/ˈnoʊ.tə.raɪzd/"
       },
       "senses": [
         {
@@ -545,6 +1287,80 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "notice-period-n",
+      "word": "notice period",
+      "phonetic": {
+        "us": "/ˈnoʊ.tɪs ˈpɪr.i.əd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thời hạn báo trước",
+          "definition_en": "the required period between giving formal notice of resignation or dismissal and the final day of work under an employment or service contract",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "An employee must work a four-week notice period after resigning, as stated in the employment contract.",
+          "vi": "Thời hạn báo trước mà nhân viên phải làm việc sau khi xin nghỉ là bốn tuần, theo quy định trong hợp đồng lao động.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "serve a notice period",
+        "contractual notice period",
+        "notice period requirement"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "notice-to-vacate-n",
+      "word": "notice to vacate",
+      "phonetic": {
+        "us": "/ˈnoʊ.tɪs tuː ˈveɪ.keɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thông báo yêu cầu rời khỏi mặt bằng/nhà thuê",
+          "definition_en": "a written communication requiring a tenant to leave rented premises by a stated date; applicable legal requirements vary by jurisdiction",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The tenant received a notice to vacate before the lease renewal date.",
+          "vi": "Người thuê nhận được thông báo yêu cầu rời khỏi mặt bằng trước ngày gia hạn hợp đồng thuê.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "issue a notice to vacate",
+        "notice to vacate period",
+        "receive a notice to vacate"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "notify-v",
       "word": "notify",
       "cefr_level": "B1",
@@ -592,379 +1408,197 @@
       ]
     },
     {
-      "id": "necessarily-adv",
-      "word": "necessarily",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
+      "id": "notion-n",
+      "word": "notion",
       "phonetic": {
-        "us": "/ˌne.sə.ˈse.rə.li/"
-      },
-      "senses": [
-        {
-          "pos": "adv",
-          "cefr_level": "B1",
-          "meaning_vi": "tất yếu",
-          "definition_en": "as a fixed, unavoidable, or guaranteed result in every situation",
-          "synonyms": [],
-          "antonyms": []
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "DAILY"
-      ],
-      "word_family": [
-        {
-          "word": "necessary",
-          "pos": "adj",
-          "meaning_vi": "cần thiết; thiết yếu"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Lower unit prices do not necessarily reduce total annual maintenance spending.",
-          "vi": "Đơn giá thấp hơn không tất yếu làm giảm tổng chi phí bảo trì hằng năm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "not necessarily",
-        "necessarily mean",
-        "necessarily require"
-      ]
-    },
-    {
-      "id": "non-disclosure-agreement-n",
-      "word": "non-disclosure agreement",
-      "phonetic": {
-        "us": "/ˌnɑːn.dɪˈskloʊ.ʒɚ əˌɡriː.mənt/"
+        "us": "/ˈnoʊ.ʃən/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "thỏa thuận bảo mật; cam kết không tiết lộ thông tin",
-          "definition_en": "a legal contract requiring one or more parties to keep specified information confidential and not disclose it to others",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "LEGAL",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "All consultants must sign a non-disclosure agreement before reviewing the acquisition documents.",
-          "vi": "Tất cả chuyên gia tư vấn phải ký thỏa thuận bảo mật trước khi xem xét hồ sơ mua lại doanh nghiệp.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "sign a non-disclosure agreement",
-        "breach a non-disclosure agreement",
-        "non-disclosure agreement clause"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "notice-to-vacate-n",
-      "word": "notice to vacate",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thông báo yêu cầu rời khỏi mặt bằng/nhà thuê",
-          "definition_en": "a written communication requiring a tenant to leave rented premises by a stated date; applicable legal requirements vary by jurisdiction",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "REAL_ESTATE",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The tenant received a notice to vacate before the lease renewal date.",
-          "vi": "Người thuê nhận được thông báo yêu cầu rời khỏi mặt bằng trước ngày gia hạn hợp đồng thuê.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "issue a notice to vacate",
-        "notice to vacate period",
-        "receive a notice to vacate"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "no-show-n",
-      "word": "no-show",
-      "phonetic": {
-        "us": "/ˌnoʊˈʃoʊ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "khách không đến theo lịch hẹn đã xác nhận",
-          "definition_en": "a client, guest, or traveler who has a confirmed appointment or reservation but fails to arrive without providing prior notice",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "HOTEL",
-        "TRAVEL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Because the conference attendees were no-shows, the restaurant released their private dining room to walk-in patrons.",
-          "vi": "Vì những người tham dự hội nghị đã không đến theo lịch hẹn, nhà hàng đã chuyển phòng ăn riêng của họ cho khách vãng lai.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "no-show penalty",
-        "no-show rate",
-        "hotel no-show"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "notice-period-n",
-      "word": "notice period",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thời hạn báo trước",
-          "definition_en": "the required period between giving formal notice of resignation or dismissal and the final day of work under an employment or service contract",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "HR",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "An employee must work a four-week notice period after resigning, as stated in the employment contract.",
-          "vi": "Thời hạn báo trước mà nhân viên phải làm việc sau khi xin nghỉ là bốn tuần, theo quy định trong hợp đồng lao động.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "serve a notice period",
-        "contractual notice period",
-        "notice period requirement"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "negligible-adj",
-      "word": "negligible",
-      "phonetic": {
-        "us": "/ˈneɡ.lə.dʒə.bəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "không đáng kể; quá nhỏ",
-          "definition_en": "so small or unimportant as to have almost no noticeable effect",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "QUALITY",
-        "ENVIRONMENT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Replacing old lighting fixtures created only a negligible disruption while cutting electricity bills noticeably.",
-          "vi": "Việc thay thế các bộ đèn cũ chỉ gây gián đoạn không đáng kể trong khi giảm rõ rệt hóa đơn tiền điện.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "negligible impact",
-        "negligible cost",
-        "negligible difference"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "net-income-n",
-      "word": "net income",
-      "phonetic": {
-        "us": "/ˌnet ˈɪn.kʌm/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thu nhập ròng; lợi nhuận ròng",
-          "definition_en": "the total income of a person or organization after tax and other costs have been paid",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The firm increased its net income by reducing administrative expenses.",
-          "vi": "Doanh nghiệp đã tăng lợi nhuận ròng bằng cách cắt giảm chi phí hành chính.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "report net income",
-        "net income after tax",
-        "net income growth"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "net-worth-n",
-      "word": "net worth",
-      "phonetic": {
-        "us": "/ˌnetˈwɝːθ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "giá trị tài sản ròng",
-          "definition_en": "the value of a person's or business's assets after debts have been subtracted",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The bank asked the applicant to provide a statement of personal net worth.",
-          "vi": "Ngân hàng yêu cầu người nộp đơn cung cấp bản kê khai giá trị tài sản ròng cá nhân.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "personal net worth",
-        "high net worth individual",
-        "calculate net worth"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
-    },
-    {
-      "id": "non-compliance-n",
-      "word": "non-compliance",
-      "phonetic": {
-        "us": "/ˌnɑːn.kəmˈplaɪ.əns/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sự không tuân thủ quy định, luật hoặc tiêu chuẩn",
-          "definition_en": "the fact of not obeying a rule or law",
+          "meaning_vi": "khái niệm; quan niệm",
+          "definition_en": "a conception of or belief about something",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         }
       ],
       "topics": [
-        "LEGAL",
         "BUSINESS",
-        "FINANCE"
+        "EDUCATION"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "Repeated non-compliance with tax regulations may result in substantial penalties.",
-          "vi": "Việc liên tục không tuân thủ quy định thuế có thể dẫn đến các khoản phạt đáng kể.",
+          "en": "Data analytics disproved the notion that discounts always hurt margins.",
+          "vi": "Phân tích dữ liệu đã bác bỏ quan niệm rằng giảm giá luôn làm giảm biên lợi nhuận.",
           "sense_index": 0
         }
       ],
-      "collocations": [
-        "regulatory non-compliance",
-        "non-compliance risk",
-        "non-compliance with tax rules"
-      ],
+      "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “khái niệm; quan niệm” gắn với ngữ cảnh công việc."
     },
     {
-      "id": "non-compliant-adj",
-      "word": "non-compliant",
+      "id": "novel-adj",
+      "word": "novel",
       "phonetic": {
-        "us": "/ˌnɑːn.kəmˈplaɪ.ənt/"
+        "us": "/ˈnɑː.vəl/"
       },
       "senses": [
         {
           "pos": "adj",
-          "meaning_vi": "không tuân thủ; không đáp ứng một quy định hoặc tiêu chuẩn",
-          "definition_en": "not obeying a particular rule or law",
+          "meaning_vi": "mới lạ; độc đáo",
+          "definition_en": "new or unusual in an interesting way",
           "synonyms": [],
           "antonyms": [],
-          "cefr_level": "B2"
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The startup proposed a novel way to recycle shipping pallets.",
+          "vi": "Công ty khởi nghiệp đề xuất một cách thức mới lạ để tái chế pallet vận chuyển.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “mới lạ; độc đáo” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "nuance-n",
+      "word": "nuance",
+      "phonetic": {
+        "us": "/ˈnuː.ɑːns/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sắc thái tinh tế",
+          "definition_en": "a subtle difference in or shade of meaning, expression, or sound",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "EDUCATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Understanding cultural nuances improves international negotiations.",
+          "vi": "Hiểu rõ sắc thái văn hóa giúp cải thiện đàm phán quốc tế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sắc thái tinh tế” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "nullify-v",
+      "word": "nullify",
+      "phonetic": {
+        "us": "/ˈnʌl.ɪ.faɪ/",
+        "uk": "/ˈnʌl.ɪ.faɪ/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "vô hiệu hóa, hủy bỏ hiệu lực",
+          "definition_en": "vô hiệu hóa, hủy bỏ hiệu lực"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Tampering with the seal will nullify the warranty.",
+          "vi": "Tự ý mở tem niêm phong sẽ làm mất hiệu lực bảo hành."
         }
       ],
       "topics": [
         "LEGAL",
-        "BUSINESS",
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Đồng nghĩa với 'void / invalidate'.",
+      "verb_forms": {
+        "v1": "nullify",
+        "v2": "nullifyed",
+        "v3": "nullifyed",
+        "ving": "nullifying",
+        "vs": "nullifys"
+      }
+    },
+    {
+      "id": "negligent-a",
+      "word": "negligent",
+      "phonetic": {
+        "us": "/ˈneɡlɪdʒənt/",
+        "uk": "/ˈneɡlɪdʒənt/"
+      },
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaning_vi": "cẩu thả, tắc trách",
+          "definition_en": "Failing to take proper care over something."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Negligent storage ruined the grain.",
+          "vi": "Bảo quản cẩu thả làm hỏng lô ngũ cốc."
+        }
+      ],
+      "topics": [
         "QUALITY"
       ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
+      "cefr_level": "C1",
+      "tips": "Mẹo: Negligent in + V-ing.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "niche-n",
+      "word": "niche",
+      "phonetic": {
+        "us": "/niːʃ/",
+        "uk": "/niːʃ/"
+      },
+      "senses": [
         {
-          "en": "The finance team rejected the non-compliant expense claims.",
-          "vi": "Bộ phận tài chính từ chối các đề nghị thanh toán chi phí không đáp ứng quy định.",
-          "sense_index": 0
+          "pos": "noun",
+          "meaning_vi": "thị trường ngách",
+          "definition_en": "A specialized segment of the market."
         }
       ],
-      "collocations": [
-        "non-compliant filing",
-        "non-compliant product",
-        "remain non-compliant with regulations"
+      "examples": [
+        {
+          "en": "The brand found a profitable niche.",
+          "vi": "Thương hiệu tìm được thị trường ngách sinh lời."
+        }
       ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Niche market/product.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 41
 }

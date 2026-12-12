@@ -43,6 +43,10 @@
           "answerIndex": 1,
           "rationale": "The passage says she gives the card to the receptionist."
         }
+      ],
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
       ]
     },
     {
@@ -78,6 +82,10 @@
           "answerIndex": 3,
           "rationale": "He greets Ms. Hoa with “Good morning”."
         }
+      ],
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
       ]
     },
     {
@@ -113,6 +121,10 @@
           "answerIndex": 2,
           "rationale": "The passage gives basic information about Mai and says she likes her friendly team."
         }
+      ],
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
       ]
     },
     {
@@ -148,6 +160,10 @@
           "answerIndex": 0,
           "rationale": "There are six chairs and one table, so a small group can use the room."
         }
+      ],
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
       ]
     },
     {
@@ -183,6 +199,10 @@
           "answerIndex": 3,
           "rationale": "The final sentence explains its purpose."
         }
+      ],
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
       ]
     },
     {
@@ -218,6 +238,10 @@
           "answerIndex": 1,
           "rationale": "The final sentence says she takes it to Room 2."
         }
+      ],
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
       ]
     },
     {
@@ -253,6 +277,10 @@
           "answerIndex": 0,
           "rationale": "The passage says many employees have breakfast there."
         }
+      ],
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
       ]
     },
     {
@@ -288,6 +316,10 @@
           "answerIndex": 2,
           "rationale": "The receptionist asks him to wait in the lobby."
         }
+      ],
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
       ]
     },
     {
@@ -323,6 +355,10 @@
           "answerIndex": 2,
           "rationale": "The last sentence states where the paper is kept."
         }
+      ],
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
       ]
     },
     {
@@ -358,6 +394,10 @@
           "answerIndex": 3,
           "rationale": "The passage tells when the previous training finished and what employees will learn in the next session."
         }
+      ],
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
       ]
     },
     {
@@ -408,7 +448,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
+      ]
     },
     {
       "id": "a2-quantities::reading1",
@@ -459,7 +503,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
+      ]
     },
     {
       "id": "a2-comparisons::reading1",
@@ -510,7 +558,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
+      ]
     },
     {
       "id": "a2-past-work-events::reading1",
@@ -560,7 +612,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
+      ]
     },
     {
       "id": "a2-present-continuous::reading1",
@@ -610,7 +666,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
+      ]
     },
     {
       "id": "a2-obligation-permission::reading1",
@@ -661,7 +721,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
+      ]
     },
     {
       "id": "a2-directions::reading1",
@@ -711,7 +775,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
+      ]
     },
     {
       "id": "a2-invitations-offers::reading1",
@@ -761,7 +829,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
+      ]
     },
     {
       "id": "a2-sequencing-instructions::reading1",
@@ -811,7 +883,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
+      ]
     },
     {
       "id": "a2-plans-and-intentions::reading1",
@@ -861,7 +937,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
+      ]
     },
     {
       "id": "a2-present-perfect-experience::reading1",
@@ -911,7 +991,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
+      ]
     },
     {
       "id": "a2-basic-passive-voice::reading1",
@@ -961,7 +1045,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
+      ]
     },
     {
       "id": "a2-defining-relative-clauses::reading1",
@@ -1011,7 +1099,11 @@
         }
       ],
       "minimumUniqueQuestions": 3,
-      "practiceAccuracyThreshold": 0.67
+      "practiceAccuracyThreshold": 0.67,
+      "tips": [
+        "Mẹo đọc nền tảng: Đọc câu hỏi trước, gạch chân từ khóa (tên, giờ, địa điểm) rồi quét nhanh đoạn văn.",
+        "Mẹo tránh sai: Kiểm tra thông tin phủ định hoặc thay đổi lịch trình ở cuối đoạn."
+      ]
     }
   ]
 }

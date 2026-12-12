@@ -3,6 +3,40 @@
   "letter": "O",
   "words": [
     {
+      "id": "obedient-adj",
+      "word": "obedient",
+      "phonetic": {
+        "us": "/oʊˈbiː.di.ənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tuân thủ; vâng lời",
+          "definition_en": "complying or willing to comply with orders or requests",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All drivers remain obedient to highway speed regulations.",
+          "vi": "Mọi tài xế đều tuân thủ quy định tốc độ trên cao tốc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “tuân thủ; vâng lời” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "objective-n",
       "word": "objective",
       "cefr_level": "B1",
@@ -12,7 +46,20 @@
       },
       "senses": [
         {
-          "pos": "n/adj",
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "mục tiêu; khách quan",
+          "definition_en": "a goal or based on facts rather than feelings",
+          "synonyms": [
+            "goal",
+            "aim"
+          ],
+          "antonyms": [
+            "subjective"
+          ]
+        },
+        {
+          "pos": "adj",
           "cefr_level": "B1",
           "meaning_vi": "mục tiêu; khách quan",
           "definition_en": "a goal or based on facts rather than feelings",
@@ -120,6 +167,192 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "oblige-v",
+      "word": "oblige",
+      "phonetic": {
+        "us": "/əˈblaɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bắt buộc; làm ơn giúp",
+          "definition_en": "to make someone legally or morally bound to do something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "oblige",
+        "vs_es": "obliges",
+        "v2": "obliged",
+        "v3": "obliged",
+        "ving": "obliging"
+      },
+      "examples": [
+        {
+          "en": "Tax laws oblige companies to keep payroll records for seven years.",
+          "vi": "Luật thuế bắt buộc doanh nghiệp lưu hồ sơ lương trong bảy năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “bắt buộc; làm ơn giúp” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "obscure-adj",
+      "word": "obscure",
+      "phonetic": {
+        "us": "/əbˈskjʊr/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "mơ hồ; ít được biết đến",
+          "definition_en": "not discovered or known about; uncertain",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Rewrite obscure contract clauses in plain, direct language.",
+          "vi": "Hãy viết lại các điều khoản hợp đồng mơ hồ bằng ngôn ngữ rõ ràng, trực tiếp.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “mơ hồ; ít được biết đến” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "observe-v",
+      "word": "observe",
+      "phonetic": {
+        "us": "/əbˈzɜːrv/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "quan sát; tuân thủ",
+          "definition_en": "to notice or perceive; to fulfill or comply with",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "observe",
+        "vs_es": "observes",
+        "v2": "observed",
+        "v3": "observed",
+        "ving": "observing"
+      },
+      "examples": [
+        {
+          "en": "Visitors must observe all posted safety rules in the plant.",
+          "vi": "Khách tham quan phải tuân thủ mọi quy tắc an toàn niêm yết trong nhà máy.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “quan sát; tuân thủ” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "obsolete-adj",
+      "word": "obsolete",
+      "phonetic": {
+        "us": "/ˌɑːb.səˈliːt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "lỗi thời; không còn sử dụng",
+          "definition_en": "no longer used or needed because newer and more effective technology has replaced it",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "FACILITY",
+        "PURCHASING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Cloud accounting tools rendered paper ledger books obsolete across all regional offices.",
+          "vi": "Các công cụ kế toán đám mây đã khiến sổ cái giấy trở nên lỗi thời tại tất cả văn phòng khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "obsolete equipment",
+        "become obsolete",
+        "replace obsolete systems"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "obstacle-n",
+      "word": "obstacle",
+      "phonetic": {
+        "us": "/ˈɑːb.stə.kəl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "trở ngại; chướng ngại",
+          "definition_en": "a thing that blocks one's way or prevents or hinders progress",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Lack of warehouse space was the main obstacle to faster growth.",
+          "vi": "Thiếu diện tích kho bãi là trở ngại chính đối với tăng trưởng nhanh hơn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “trở ngại; chướng ngại” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "obtain-v",
       "word": "obtain",
       "phonetic": {
@@ -166,6 +399,74 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "obvious-adj",
+      "word": "obvious",
+      "phonetic": {
+        "us": "/ˈɑːb.vi.əs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "rõ ràng; hiển nhiên",
+          "definition_en": "easily perceived or understood; clear, self-evident",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The missing barcode made the sorting error obvious immediately.",
+          "vi": "Mã vạch bị thiếu khiến lỗi phân loại lộ rõ ngay lập tức.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “rõ ràng; hiển nhiên” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "occasion-n",
+      "word": "occasion",
+      "phonetic": {
+        "us": "/əˈkeɪ.ʒən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "dịp; sự kiện đặc biệt",
+          "definition_en": "a particular time or instance of an event",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company awards bonuses on special milestones and occasions.",
+          "vi": "Công ty trao thưởng vào các cột mốc và dịp đặc biệt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “dịp; sự kiện đặc biệt” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "occupancy-n",
       "word": "occupancy",
       "phonetic": {
@@ -195,6 +496,43 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "occupancy-permit-n",
+      "word": "occupancy permit",
+      "phonetic": {
+        "us": "/ˈɑːk.jə.pən.si ˈpɜːr.mɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giấy phép đưa công trình vào sử dụng",
+          "definition_en": "an official document issued by a local authority confirming that a building may be occupied for an approved use",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The occupancy permit was issued after the final safety inspection.",
+          "vi": "Giấy phép đưa công trình vào sử dụng được cấp sau đợt kiểm tra an toàn cuối cùng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "obtain an occupancy permit",
+        "occupancy permit application",
+        "occupancy permit inspection"
+      ],
+      "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -279,7 +617,7 @@
       "id": "occupational-safety-n",
       "word": "occupational safety",
       "phonetic": {
-        "us": ""
+        "us": "/ˌɑːk.jəˈpeɪ.ʃən.əl ˈseɪf.ti/"
       },
       "senses": [
         {
@@ -358,6 +696,120 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "occur-v",
+      "word": "occur",
+      "phonetic": {
+        "us": "/əˈkɜːr/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xảy ra; diễn ra",
+          "definition_en": "to happen; take place",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "TIME",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "occur",
+        "vs_es": "occurs",
+        "v2": "occured",
+        "v3": "occured",
+        "ving": "occuring"
+      },
+      "examples": [
+        {
+          "en": "Scheduled server maintenance will occur Sunday between midnight and two.",
+          "vi": "Bảo trì máy chủ định kỳ sẽ diễn ra vào Chủ nhật từ nửa đêm đến hai giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “xảy ra; diễn ra” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "odd-adj",
+      "word": "odd",
+      "phonetic": {
+        "us": "/ɑːd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "lẻ; kỳ lạ; bất thường",
+          "definition_en": "different from what is usual or expected; strange",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "TIME"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Report any odd vibrations from the packaging machine right away.",
+          "vi": "Hãy báo cáo ngay mọi rung động bất thường từ máy đóng gói.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “lẻ; kỳ lạ; bất thường” gắn với ngữ cảnh công việc."
+    },
+    {
+      "id": "offend-v",
+      "word": "offend",
+      "phonetic": {
+        "us": "/əˈfend/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xúc phạm; làm phật lòng",
+          "definition_en": "to cause to feel upset, annoyed, or resentful",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "offend",
+        "vs_es": "offends",
+        "v2": "offended",
+        "v3": "offended",
+        "ving": "offending"
+      },
+      "examples": [
+        {
+          "en": "Polite phrasing ensures automated replies never offend customers.",
+          "vi": "Cách diễn đạt lịch sự đảm bảo phản hồi tự động không làm khách hàng phật lòng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “xúc phạm; làm phật lòng” gắn với ngữ cảnh công việc."
     },
     {
       "id": "offer-v",
@@ -471,6 +923,94 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "offload-v",
+      "word": "offload",
+      "phonetic": {
+        "us": "/ˈɑːf.loʊd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "dỡ hàng hóa khỏi xe tải, tàu thuyền hoặc chuyển bớt công việc sang bên khác",
+          "definition_en": "to remove cargo from a vehicle or ship, or transfer unwanted tasks or assets elsewhere",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "offload",
+        "vs_es": "offloads",
+        "v2": "offloaded",
+        "v3": "offloaded",
+        "ving": "offloading"
+      },
+      "examples": [
+        {
+          "en": "Dock crews need two forklifts to offload refrigerated crates before 7 a.m.",
+          "vi": "Đội bến bãi cần hai xe nâng để dỡ các kiện hàng lạnh trước 7 giờ sáng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "offload cargo",
+        "offload inventory",
+        "offload routine tasks"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "offset-v",
+      "word": "offset",
+      "phonetic": {
+        "us": "/ˌɑːfˈset/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bù đắp hoặc cân bằng một khoản chi phí hay tác động bất lợi",
+          "definition_en": "to balance one cost or disadvantage against an equal opposing advantage",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BUSINESS",
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "offset",
+        "vs_es": "offsets",
+        "v2": "offset",
+        "v3": "offset",
+        "ving": "offsetting"
+      },
+      "examples": [
+        {
+          "en": "Higher subscription renewals helped offset rising cloud infrastructure expenses this quarter.",
+          "vi": "Tỷ lệ gia hạn gói thuê bao cao hơn đã giúp bù đắp chi phí hạ tầng đám mây tăng trong quý này.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "offset costs",
+        "offset losses",
+        "offset carbon emissions"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "offsite-adj",
       "word": "offsite",
       "phonetic": {
@@ -508,6 +1048,46 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "omit-v",
+      "word": "omit",
+      "phonetic": {
+        "us": "/oʊˈmɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bỏ sót; lược bỏ",
+          "definition_en": "to leave out or exclude someone or something",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "omit",
+        "vs_es": "omits",
+        "v2": "omited",
+        "v3": "omited",
+        "ving": "omiting"
+      },
+      "examples": [
+        {
+          "en": "Do not omit the tax identification number on commercial invoices.",
+          "vi": "Không được bỏ sót mã số thuế trên hóa đơn thương mại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “bỏ sót; lược bỏ” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "onboarding-n",
       "word": "onboarding",
       "phonetic": {
@@ -543,6 +1123,70 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "onboarding-process-n",
+      "word": "onboarding process",
+      "phonetic": {
+        "us": "/ˈɑːn.bɔːr.dɪŋ ˈprɑː.ses/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình hội nhập nhân viên mới",
+          "definition_en": "the series of administrative, technical, and training steps used to integrate new hires into a company",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "An updated checklist streamlined the onboarding process for remote engineers.",
+          "vi": "Danh mục kiểm tra cập nhật đã tinh gọn quy trình hội nhập cho các kỹ sư làm việc từ xa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "smooth onboarding process",
+        "complete the onboarding process",
+        "employee onboarding process"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "onus-n",
+      "word": "onus",
+      "phonetic": {
+        "us": "/ˈoʊ.nəs/",
+        "uk": "/ˈoʊ.nəs/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "trách nhiệm, nghĩa vụ",
+          "definition_en": "trách nhiệm, nghĩa vụ"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The onus is on the vendor to prove delivery.",
+          "vi": "Trách nhiệm chứng minh đã giao hàng thuộc về nhà cung cấp."
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "SHIPPING"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: Cụm cố định: 'the onus is on someone to V'."
     },
     {
       "id": "operate-v",
@@ -654,6 +1298,93 @@
       ]
     },
     {
+      "id": "operational-adj",
+      "word": "operational",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˌɑ.pɚ.ˈeɪ.ʃə.nəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "cefr_level": "B2",
+          "meaning_vi": "thuộc vận hành",
+          "definition_en": "related to day-to-day business functioning or ready for active service",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FACILITY",
+        "TECHNOLOGY"
+      ],
+      "word_family": [
+        {
+          "word": "operate",
+          "pos": "v",
+          "meaning_vi": "vận hành; hoạt động; điều hành"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The modernized sorting hub becomes fully operational early Monday morning.",
+          "vi": "Trung tâm phân loại hiện đại hóa sẽ chính thức vận hành hoàn chỉnh vào sáng sớm thứ Hai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "fully operational",
+        "operational costs",
+        "operational efficiency"
+      ]
+    },
+    {
+      "id": "operator-n",
+      "word": "operator",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense",
+      "phonetic": {
+        "us": "/ˈɑ.pɚ.ˌeɪ.tɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "cefr_level": "B1",
+          "meaning_vi": "người vận hành",
+          "definition_en": "a worker or specialist who controls a machine, vehicle, telephone switchboard, or system",
+          "synonyms": [],
+          "antonyms": []
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "FACILITY"
+      ],
+      "word_family": [
+        {
+          "word": "operate",
+          "pos": "v",
+          "meaning_vi": "vận hành; hoạt động; điều hành"
+        }
+      ],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Every crane operator must hold a renewed safety license on site.",
+          "vi": "Mỗi người vận hành cần cẩu phải mang theo chứng chỉ an toàn còn hiệu lực tại công trường.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "machine operator",
+        "system operator",
+        "certified operator"
+      ]
+    },
+    {
       "id": "opportunity-n",
       "word": "opportunity",
       "phonetic": {
@@ -698,6 +1429,50 @@
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate"
+    },
+    {
+      "id": "optimize-v",
+      "word": "optimize",
+      "phonetic": {
+        "us": "/ˈɑːp.tə.maɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tối ưu hóa",
+          "definition_en": "to make something as good, effective, or functional as possible",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "QUALITY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "optimize",
+        "vs_es": "optimizes",
+        "v2": "optimized",
+        "v3": "optimized",
+        "ving": "optimizing"
+      },
+      "examples": [
+        {
+          "en": "The operations department restructured daily shipping routes to optimize delivery schedules and save fuel.",
+          "vi": "Phòng vận hành đã tái cấu trúc các tuyến đường vận chuyển hàng ngày để tối ưu hóa lịch giao hàng và tiết kiệm nhiên liệu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "optimize performance",
+        "optimize workflow",
+        "optimize resource allocation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "option-n",
@@ -815,6 +1590,80 @@
         "place an order",
         "order confirmation"
       ]
+    },
+    {
+      "id": "order-fulfillment-n",
+      "word": "order fulfillment",
+      "phonetic": {
+        "us": "/ˈɔːr.dər fʊlˈfɪl.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình xử lý và giao hoàn tất đơn hàng",
+          "definition_en": "the complete process of receiving, picking, packing, and shipping customer orders accurately",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Automating barcode scans cut average order fulfillment time to under four hours.",
+          "vi": "Tự động hóa quét mã vạch đã rút ngắn thời gian xử lý và giao hoàn tất đơn hàng xuống dưới bốn giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "order fulfillment center",
+        "order fulfillment rate",
+        "streamline order fulfillment"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "order-processing-n",
+      "word": "order processing",
+      "phonetic": {
+        "us": "/ˈɔːr.dər ˈprɑː.ses.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình xử lý đơn hàng",
+          "definition_en": "the business workflow of receiving customer orders and preparing or delivering the requested products or services",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Automated order processing reduced the time between checkout and dispatch.",
+          "vi": "Quy trình xử lý đơn hàng tự động đã rút ngắn thời gian từ lúc thanh toán đến khi gửi hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "order processing system",
+        "order processing time",
+        "automated order processing"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "organize-v",
@@ -970,6 +1819,44 @@
         "expected outcome",
         "project outcome"
       ]
+    },
+    {
+      "id": "outgoing-adj",
+      "word": "outgoing",
+      "phonetic": {
+        "us": "/ˈaʊt.ɡoʊ.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "sắp rời nhiệm sở; đi ra ngoài; cởi mở thân thiện trong giao tiếp",
+          "definition_en": "leaving an official position soon, sent outward, or friendly and sociable with people",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "COMMUNICATION",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The outgoing director spent two weeks handing over active client accounts to her successor.",
+          "vi": "Giám đốc sắp mãn nhiệm dành hai tuần bàn giao các tài khoản khách hàng đang hoạt động cho người kế nhiệm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "outgoing director",
+        "outgoing mail",
+        "outgoing shipments"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
     },
     {
       "id": "outlay-n",
@@ -1263,6 +2150,86 @@
       "collocations": []
     },
     {
+      "id": "overdraw-v",
+      "word": "overdraw",
+      "phonetic": {
+        "us": "/ˌoʊ.vɚˈdrɑː/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "rút vượt số dư; rút khỏi tài khoản nhiều tiền hơn số tiền hiện có",
+          "definition_en": "to take more money out of a bank account than the account contains",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "overdraw",
+        "vs_es": "overdraws",
+        "v2": "overdrew",
+        "v3": "overdrawn",
+        "ving": "overdrawing"
+      },
+      "examples": [
+        {
+          "en": "Customers may incur a fee if they overdraw their current accounts.",
+          "vi": "Khách hàng có thể bị tính phí nếu rút vượt số dư tài khoản thanh toán.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "overdraw an account",
+        "overdraw by $50",
+        "overdraw a current account"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
+      "id": "overdrawn-adj",
+      "word": "overdrawn",
+      "phonetic": {
+        "us": "/ˌoʊ.vɚˈdrɑːn/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "bị thấu chi; tài khoản đã bị rút vượt quá số dư hiện có",
+          "definition_en": "having taken more money out of a bank account than the account contained",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BANKING",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The account became overdrawn after several automatic payments were processed.",
+          "vi": "Tài khoản bị thấu chi sau khi một số khoản thanh toán tự động được xử lý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "overdrawn account",
+        "overdrawn by $100",
+        "become overdrawn"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "Cambridge C1 (official)"
+    },
+    {
       "id": "overdue-adj",
       "word": "overdue",
       "phonetic": {
@@ -1302,7 +2269,15 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "n",
+          "meaning_vi": "đại tu; cải tổ toàn diện",
+          "definition_en": "a thorough examination and repair or major improvement of a system or organization",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "v",
           "meaning_vi": "đại tu; cải tổ toàn diện",
           "definition_en": "a thorough examination and repair or major improvement of a system or organization",
           "synonyms": [],
@@ -1343,7 +2318,15 @@
       },
       "senses": [
         {
-          "pos": "n/adj",
+          "pos": "n",
+          "meaning_vi": "chi phí chung; chi phí vận hành",
+          "definition_en": "regular business costs not directly linked to a product",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "adj",
           "meaning_vi": "chi phí chung; chi phí vận hành",
           "definition_en": "regular business costs not directly linked to a product",
           "synonyms": [],
@@ -1374,7 +2357,7 @@
       "id": "overhead-cost-n",
       "word": "overhead cost",
       "phonetic": {
-        "us": ""
+        "us": "/ˈoʊ.vər.hed kɔːst/"
       },
       "senses": [
         {
@@ -1404,6 +2387,44 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "overpayment-n",
+      "word": "overpayment",
+      "phonetic": {
+        "us": "/ˌoʊ.vɚˈpeɪ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khoản thanh toán thừa; số tiền đã trả cao hơn mức phải trả",
+          "definition_en": "the action of paying too much or an amount that is too much",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The customer requested a refund after noticing an overpayment on the invoice.",
+          "vi": "Khách hàng yêu cầu hoàn tiền sau khi nhận thấy hóa đơn có khoản thanh toán thừa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "tax overpayment",
+        "salary overpayment",
+        "refund an overpayment"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     },
     {
       "id": "oversee-v",
@@ -1451,6 +2472,33 @@
         "oversee operations",
         "oversee a project"
       ]
+    },
+    {
+      "id": "oversight-n",
+      "word": "oversight",
+      "phonetic": {
+        "us": "/ˈoʊ.vər.saɪt/",
+        "uk": "/ˈoʊ.vər.saɪt/"
+      },
+      "senses": [
+        {
+          "pos": "noun",
+          "meaning_vi": "sự giám sát; sự sơ suất bỏ sót",
+          "definition_en": "sự giám sát; sự sơ suất bỏ sót"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Due to a clerical oversight, the date was omitted.",
+          "vi": "Do sơ suất văn thư, ngày tháng đã bị bỏ sót."
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tip": "Mẹo: 2 nghĩa TOEIC: 'supervision' (giám sát) và 'mistake' (bỏ sót)."
     },
     {
       "id": "overstock-nv",
@@ -1586,557 +2634,145 @@
       ]
     },
     {
-      "id": "operational-adj",
-      "word": "operational",
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense",
+      "id": "obstruct-v",
+      "word": "obstruct",
       "phonetic": {
-        "us": "/ˌɑ.pɚ.ˈeɪ.ʃə.nəl/"
+        "us": "/əbˈstrʌkt/",
+        "uk": "/əbˈstrʌkt/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "cefr_level": "B2",
-          "meaning_vi": "thuộc vận hành",
-          "definition_en": "related to day-to-day business functioning or ready for active service",
-          "synonyms": [],
-          "antonyms": []
+          "pos": "verb",
+          "meaning_vi": "cản trở, chắn lối",
+          "definition_en": "Block an opening or path; impede."
         }
       ],
-      "topics": [
-        "BUSINESS",
-        "FACILITY",
-        "TECHNOLOGY"
-      ],
-      "word_family": [
-        {
-          "word": "operate",
-          "pos": "v",
-          "meaning_vi": "vận hành; hoạt động; điều hành"
-        }
-      ],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "The modernized sorting hub becomes fully operational early Monday morning.",
-          "vi": "Trung tâm phân loại hiện đại hóa sẽ chính thức vận hành hoàn chỉnh vào sáng sớm thứ Hai.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "fully operational",
-        "operational costs",
-        "operational efficiency"
-      ]
-    },
-    {
-      "id": "operator-n",
-      "word": "operator",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense",
-      "phonetic": {
-        "us": "/ˈɑ.pɚ.ˌeɪ.tɚ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "cefr_level": "B1",
-          "meaning_vi": "người vận hành",
-          "definition_en": "a worker or specialist who controls a machine, vehicle, telephone switchboard, or system",
-          "synonyms": [],
-          "antonyms": []
+          "en": "Boxes must not obstruct fire exits.",
+          "vi": "Thùng hàng không được chắn lối thoát hiểm."
         }
       ],
       "topics": [
-        "TECHNOLOGY",
         "FACILITY"
       ],
-      "word_family": [
-        {
-          "word": "operate",
-          "pos": "v",
-          "meaning_vi": "vận hành; hoạt động; điều hành"
-        }
-      ],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Every crane operator must hold a renewed safety license on site.",
-          "vi": "Mỗi người vận hành cần cẩu phải mang theo chứng chỉ an toàn còn hiệu lực tại công trường.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "machine operator",
-        "system operator",
-        "certified operator"
-      ]
+      "cefr_level": "B2",
+      "tips": "Mẹo: Obstruct + exits/view/progress.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "occupancy-permit-n",
-      "word": "occupancy permit",
-      "phonetic": {},
+      "id": "ominous-a",
+      "word": "ominous",
+      "phonetic": {
+        "us": "/ˈɒmɪnəs/",
+        "uk": "/ˈɒmɪnəs/"
+      },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "giấy phép đưa công trình vào sử dụng",
-          "definition_en": "an official document issued by a local authority confirming that a building may be occupied for an approved use",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
+          "pos": "adjective",
+          "meaning_vi": "đáng ngại, điềm xấu",
+          "definition_en": "Giving the impression that something bad will happen."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ominous clouds delayed takeoff.",
+          "vi": "Mây đen đáng ngại làm trễ giờ cất cánh."
         }
       ],
       "topics": [
-        "CONSTRUCTION",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The occupancy permit was issued after the final safety inspection.",
-          "vi": "Giấy phép đưa công trình vào sử dụng được cấp sau đợt kiểm tra an toàn cuối cùng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "obtain an occupancy permit",
-        "occupancy permit application",
-        "occupancy permit inspection"
+        "WEATHER"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Ominous sign/forecast.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "order-fulfillment-n",
-      "word": "order fulfillment",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quy trình xử lý và giao hoàn tất đơn hàng",
-          "definition_en": "the complete process of receiving, picking, packing, and shipping customer orders accurately",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "CUSTOMER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Automating barcode scans cut average order fulfillment time to under four hours.",
-          "vi": "Tự động hóa quét mã vạch đã rút ngắn thời gian xử lý và giao hoàn tất đơn hàng xuống dưới bốn giờ.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "order fulfillment center",
-        "order fulfillment rate",
-        "streamline order fulfillment"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "onboarding-process-n",
-      "word": "onboarding process",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quy trình hội nhập nhân viên mới",
-          "definition_en": "the series of administrative, technical, and training steps used to integrate new hires into a company",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "HR",
-        "OFFICE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "An updated checklist streamlined the onboarding process for remote engineers.",
-          "vi": "Danh mục kiểm tra cập nhật đã tinh gọn quy trình hội nhập cho các kỹ sư làm việc từ xa.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "smooth onboarding process",
-        "complete the onboarding process",
-        "employee onboarding process"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "order-processing-n",
-      "word": "order processing",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quy trình xử lý đơn hàng",
-          "definition_en": "the business workflow of receiving customer orders and preparing or delivering the requested products or services",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "PURCHASING",
-        "SHIPPING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Automated order processing reduced the time between checkout and dispatch.",
-          "vi": "Quy trình xử lý đơn hàng tự động đã rút ngắn thời gian từ lúc thanh toán đến khi gửi hàng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "order processing system",
-        "order processing time",
-        "automated order processing"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "obsolete-adj",
-      "word": "obsolete",
+      "id": "opaque-a",
+      "word": "opaque",
       "phonetic": {
-        "us": "/ˌɑːb.səˈliːt/"
+        "us": "/əʊˈpeɪk/",
+        "uk": "/əʊˈpeɪk/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "meaning_vi": "lỗi thời; không còn sử dụng",
-          "definition_en": "no longer used or needed because newer and more effective technology has replaced it",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "adjective",
+          "meaning_vi": "mờ đục; khó hiểu, thiếu minh bạch",
+          "definition_en": "Not able to be seen through; not transparent."
         }
       ],
-      "topics": [
-        "TECHNOLOGY",
-        "FACILITY",
-        "PURCHASING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
       "examples": [
         {
-          "en": "Cloud accounting tools rendered paper ledger books obsolete across all regional offices.",
-          "vi": "Các công cụ kế toán đám mây đã khiến sổ cái giấy trở nên lỗi thời tại tất cả văn phòng khu vực.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "obsolete equipment",
-        "become obsolete",
-        "replace obsolete systems"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "optimize-v",
-      "word": "optimize",
-      "phonetic": {
-        "us": "/ˈɑːp.tə.maɪz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tối ưu hóa",
-          "definition_en": "to make something as good, effective, or functional as possible",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "en": "Clients complained about opaque pricing.",
+          "vi": "Khách phàn nàn về bảng giá thiếu minh bạch."
         }
       ],
       "topics": [
-        "TECHNOLOGY",
-        "QUALITY",
         "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "optimize",
-        "vs_es": "optimizes",
-        "v2": "optimized",
-        "v3": "optimized",
-        "ving": "optimizing"
-      },
-      "examples": [
-        {
-          "en": "The operations department restructured daily shipping routes to optimize delivery schedules and save fuel.",
-          "vi": "Phòng vận hành đã tái cấu trúc các tuyến đường vận chuyển hàng ngày để tối ưu hóa lịch giao hàng và tiết kiệm nhiên liệu.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "optimize performance",
-        "optimize workflow",
-        "optimize resource allocation"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "offload-v",
-      "word": "offload",
-      "phonetic": {
-        "us": "/ˈɑːf.loʊd/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "dỡ hàng hóa khỏi xe tải, tàu thuyền hoặc chuyển bớt công việc sang bên khác",
-          "definition_en": "to remove cargo from a vehicle or ship, or transfer unwanted tasks or assets elsewhere",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "TRANSPORT",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "offload",
-        "vs_es": "offloads",
-        "v2": "offloaded",
-        "v3": "offloaded",
-        "ving": "offloading"
-      },
-      "examples": [
-        {
-          "en": "Dock crews need two forklifts to offload refrigerated crates before 7 a.m.",
-          "vi": "Đội bến bãi cần hai xe nâng để dỡ các kiện hàng lạnh trước 7 giờ sáng.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "offload cargo",
-        "offload inventory",
-        "offload routine tasks"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "offset-v",
-      "word": "offset",
-      "phonetic": {
-        "us": "/ˌɑːfˈset/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "bù đắp hoặc cân bằng một khoản chi phí hay tác động bất lợi",
-          "definition_en": "to balance one cost or disadvantage against an equal opposing advantage",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BUSINESS",
-        "ENVIRONMENT"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "offset",
-        "vs_es": "offsets",
-        "v2": "offset",
-        "v3": "offset",
-        "ving": "offsetting"
-      },
-      "examples": [
-        {
-          "en": "Higher subscription renewals helped offset rising cloud infrastructure expenses this quarter.",
-          "vi": "Tỷ lệ gia hạn gói thuê bao cao hơn đã giúp bù đắp chi phí hạ tầng đám mây tăng trong quý này.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "offset costs",
-        "offset losses",
-        "offset carbon emissions"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "tips": "Mẹo: Opaque terms/glass.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     },
     {
-      "id": "outgoing-adj",
-      "word": "outgoing",
+      "id": "orchestrate-v",
+      "word": "orchestrate",
       "phonetic": {
-        "us": "/ˈaʊt.ɡoʊ.ɪŋ/"
+        "us": "/ˈɔːrkɪstreɪt/",
+        "uk": "/ˈɔːrkɪstreɪt/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "meaning_vi": "sắp rời nhiệm sở; đi ra ngoài; cởi mở thân thiện trong giao tiếp",
-          "definition_en": "leaving an official position soon, sent outward, or friendly and sociable with people",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "verb",
+          "meaning_vi": "dàn xếp, điều phối",
+          "definition_en": "Plan or coordinate the elements of a situation."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She orchestrated the three-city launch.",
+          "vi": "Cô ấy điều phối sự kiện ra mắt ở ba thành phố."
         }
       ],
       "topics": [
-        "OFFICE",
-        "COMMUNICATION",
-        "CAREER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The outgoing director spent two weeks handing over active client accounts to her successor.",
-          "vi": "Giám đốc sắp mãn nhiệm dành hai tuần bàn giao các tài khoản khách hàng đang hoạt động cho người kế nhiệm.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "outgoing director",
-        "outgoing mail",
-        "outgoing shipments"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "overpayment-n",
-      "word": "overpayment",
-      "phonetic": {
-        "us": "/ˌoʊ.vɚˈpeɪ.mənt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "khoản thanh toán thừa; số tiền đã trả cao hơn mức phải trả",
-          "definition_en": "the action of paying too much or an amount that is too much",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "HR",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The customer requested a refund after noticing an overpayment on the invoice.",
-          "vi": "Khách hàng yêu cầu hoàn tiền sau khi nhận thấy hóa đơn có khoản thanh toán thừa.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "tax overpayment",
-        "salary overpayment",
-        "refund an overpayment"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
-    },
-    {
-      "id": "overdraw-v",
-      "word": "overdraw",
-      "phonetic": {
-        "us": "/ˌoʊ.vɚˈdrɑː/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "rút vượt số dư; rút khỏi tài khoản nhiều tiền hơn số tiền hiện có",
-          "definition_en": "to take more money out of a bank account than the account contains",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "BANKING",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": {
-        "v1": "overdraw",
-        "vs_es": "overdraws",
-        "v2": "overdrew",
-        "v3": "overdrawn",
-        "ving": "overdrawing"
-      },
-      "examples": [
-        {
-          "en": "Customers may incur a fee if they overdraw their current accounts.",
-          "vi": "Khách hàng có thể bị tính phí nếu rút vượt số dư tài khoản thanh toán.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "overdraw an account",
-        "overdraw by $50",
-        "overdraw a current account"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
-    },
-    {
-      "id": "overdrawn-adj",
-      "word": "overdrawn",
-      "phonetic": {
-        "us": "/ˌoʊ.vɚˈdrɑːn/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "bị thấu chi; tài khoản đã bị rút vượt quá số dư hiện có",
-          "definition_en": "having taken more money out of a bank account than the account contained",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "BANKING",
-        "FINANCE"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The account became overdrawn after several automatic payments were processed.",
-          "vi": "Tài khoản bị thấu chi sau khi một số khoản thanh toán tự động được xử lý.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "overdrawn account",
-        "overdrawn by $100",
-        "become overdrawn"
+        "EVENT"
       ],
       "cefr_level": "C1",
-      "level_basis": "Cambridge C1 (official)"
+      "tips": "Mẹo: Orchestrate + launch/campaign.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
+    },
+    {
+      "id": "outpace-v",
+      "word": "outpace",
+      "phonetic": {
+        "us": "/ˌaʊtˈpeɪs/",
+        "uk": "/ˌaʊtˈpeɪs/"
+      },
+      "senses": [
+        {
+          "pos": "verb",
+          "meaning_vi": "vượt tốc độ, bỏ xa",
+          "definition_en": "Go, rise, or improve faster than."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Online sales outpaced store sales.",
+          "vi": "Doanh số trực tuyến vượt xa cửa hàng."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Outpace + competitors/demand.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved"
     }
-  ]
+  ],
+  "total": 70
 }

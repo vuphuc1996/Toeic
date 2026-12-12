@@ -74,6 +74,46 @@
       "collocations": []
     },
     {
+      "id": "waive-v",
+      "word": "waive",
+      "phonetic": {
+        "us": "/weɪv/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "miễn trừ; bỏ qua (quyền/phí)",
+          "definition_en": "to refrain from insisting on or using a right or claim",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "waive",
+        "vs_es": "waives",
+        "v2": "waived",
+        "v3": "waived",
+        "ving": "waiving"
+      },
+      "examples": [
+        {
+          "en": "The hotel agreed to waive the early check-in fee for speakers.",
+          "vi": "Khách sạn đồng ý miễn phí nhận phòng sớm cho các diễn giả.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “miễn trừ; bỏ qua (quyền/phí)” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "waiver-n",
       "word": "waiver",
       "phonetic": {
@@ -184,6 +224,84 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "warehousing-n",
+      "word": "warehousing",
+      "phonetic": {
+        "us": "/ˈwer.haʊ.zɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hoạt động lưu trữ hàng hóa trong kho trước khi bán, sử dụng hoặc phân phối",
+          "definition_en": "the activity of storing goods in a warehouse before they are sold, used, or distributed",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company outsourced warehousing and distribution to a regional logistics provider.",
+          "vi": "Công ty đã thuê ngoài dịch vụ kho bãi và phân phối cho một nhà cung cấp logistics trong khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "warehousing costs",
+        "warehousing contract",
+        "warehousing and distribution"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "warrant-v",
+      "word": "warrant",
+      "phonetic": {
+        "us": "/ˈwɔːr.ənt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đáng; đòi hỏi; bảo đảm",
+          "definition_en": "to justify or necessitate a certain course of action",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "warrant",
+        "vs_es": "warrants",
+        "v2": "warranted",
+        "v3": "warranted",
+        "ving": "warranting"
+      },
+      "examples": [
+        {
+          "en": "Minor scratches do not warrant replacing the entire machine.",
+          "vi": "Vết xước nhỏ không đòi hỏi phải thay thế toàn bộ máy.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “đáng; đòi hỏi; bảo đảm” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "warranty-n",
       "word": "warranty",
       "phonetic": {
@@ -223,6 +341,43 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "warranty-claim-n",
+      "word": "warranty claim",
+      "phonetic": {
+        "us": "/ˈwɔːr.ən.ti kleɪm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "yêu cầu bảo hành",
+          "definition_en": "a formal customer request for repair, replacement, or service covered under a product guarantee",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "QUALITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Include the product serial number and receipt when submitting an online warranty claim.",
+          "vi": "Hãy đính kèm số sê-ri sản phẩm và hóa đơn khi gửi yêu cầu bảo hành trực tuyến.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "file a warranty claim",
+        "process a warranty claim",
+        "valid warranty claim"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "waste-v",
       "word": "waste",
       "cefr_level": "A2",
@@ -232,7 +387,20 @@
       },
       "senses": [
         {
-          "pos": "n/v",
+          "pos": "v",
+          "cefr_level": "A2",
+          "meaning_vi": "lãng phí; chất thải",
+          "definition_en": "unwanted material or to use more than necessary",
+          "synonyms": [
+            "garbage",
+            "misuse"
+          ],
+          "antonyms": [
+            "conserve"
+          ]
+        },
+        {
+          "pos": "n",
           "cefr_level": "A2",
           "meaning_vi": "lãng phí; chất thải",
           "definition_en": "unwanted material or to use more than necessary",
@@ -268,6 +436,77 @@
         "reduce waste",
         "waste time"
       ]
+    },
+    {
+      "id": "waybill-n",
+      "word": "waybill",
+      "phonetic": {
+        "us": "/ˈweɪ.bɪl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vận đơn giao nhận hàng hóa",
+          "definition_en": "a formal document providing comprehensive details and shipping instructions relating to a consignment of goods",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The customs officer examined the air waybill to verify the sender and recipient addresses.",
+          "vi": "Nhân viên hải quan đã kiểm tra vận đơn hàng không để xác minh địa chỉ người gửi và người nhận.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "air waybill",
+        "sea waybill",
+        "inspect the waybill"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "wealth-n",
+      "word": "wealth",
+      "phonetic": {
+        "us": "/welθ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự giàu có; khối tài sản",
+          "definition_en": "an abundance of valuable possessions or money",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Diversified portfolios protect long-term corporate wealth.",
+          "vi": "Danh mục đầu tư đa dạng giúp bảo vệ tài sản doanh nghiệp dài hạn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sự giàu có; khối tài sản” gắn với ngữ cảnh công việc."
     },
     {
       "id": "wednesday-n",
@@ -444,6 +683,40 @@
       "level_basis": "editorial-estimate"
     },
     {
+      "id": "welfare-n",
+      "word": "welfare",
+      "phonetic": {
+        "us": "/ˈwel.fer/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phúc lợi; an sinh",
+          "definition_en": "the health, happiness, and fortunes of a person or group",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HR",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Employee welfare programs include annual dental checkups.",
+          "vi": "Chương trình phúc lợi nhân viên bao gồm khám nha khoa hằng năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “phúc lợi; an sinh” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "wellness-n",
       "word": "wellness",
       "cefr_level": "B2",
@@ -483,7 +756,15 @@
       },
       "senses": [
         {
-          "pos": "n/adj",
+          "pos": "n",
+          "meaning_vi": "bán buôn; sỉ",
+          "definition_en": "the activity of selling goods in large quantities to businesses",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        },
+        {
+          "pos": "adj",
           "meaning_vi": "bán buôn; sỉ",
           "definition_en": "the activity of selling goods in large quantities to businesses",
           "synonyms": [],
@@ -509,6 +790,78 @@
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "wholesaler-n",
+      "word": "wholesaler",
+      "phonetic": {
+        "us": "/ˈhoʊlˌseɪ.lɚ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhà bán buôn chuyên phân phối số lượng lớn hàng hóa cho cửa hàng bán lẻ",
+          "definition_en": "a business that sells goods in large quantities to retailers rather than final consumers",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "SHOPPING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Independent grocers rely on regional wholesalers for chilled produce deliveries.",
+          "vi": "Các cửa hàng tạp hóa độc lập dựa vào nhà bán buôn trong vùng để nhập rau quả bảo quản lạnh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "regional wholesaler",
+        "authorized wholesaler",
+        "wholesaler network"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "widespread-adj",
+      "word": "widespread",
+      "phonetic": {
+        "us": "/ˈwaɪd.spred/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "rộng khắp; phổ biến",
+          "definition_en": "found or distributed over a large area or number of people",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "QR payments have achieved widespread adoption across retail stores.",
+          "vi": "Thanh toán QR đã được áp dụng rộng rãi tại các cửa hàng bán lẻ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “rộng khắp; phổ biến” gắn với ngữ cảnh công việc."
     },
     {
       "id": "willing-adj",
@@ -711,7 +1064,7 @@
       "id": "withdrawal-n",
       "word": "withdrawal",
       "phonetic": {
-        "us": ""
+        "us": "/wɪðˈdrɔː.əl/"
       },
       "senses": [
         {
@@ -825,6 +1178,44 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "withholding-tax-n",
+      "word": "withholding tax",
+      "phonetic": {
+        "us": "/wɪðˈhoʊl.dɪŋ ˌtæks/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thuế khấu lưu; khoản thuế được giữ lại từ thu nhập và nộp trực tiếp cho cơ quan thuế",
+          "definition_en": "money taken from income and paid directly to the government by an employer or financial organization",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The bank deducted withholding tax from the interest paid to overseas investors.",
+          "vi": "Ngân hàng khấu trừ thuế khấu lưu từ khoản lãi trả cho các nhà đầu tư nước ngoài.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "withholding tax rate",
+        "withholding tax deduction",
+        "withholding tax certificate"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+    },
+    {
       "id": "within-adv",
       "word": "within",
       "cefr_level": "A2",
@@ -834,7 +1225,20 @@
       },
       "senses": [
         {
-          "pos": "prep/adv",
+          "pos": "adv",
+          "cefr_level": "A2",
+          "meaning_vi": "trong vòng; bên trong",
+          "definition_en": "inside a particular area or before a period ends",
+          "synonyms": [
+            "inside",
+            "less than"
+          ],
+          "antonyms": [
+            "outside"
+          ]
+        },
+        {
+          "pos": "prep",
           "cefr_level": "A2",
           "meaning_vi": "trong vòng; bên trong",
           "definition_en": "inside a particular area or before a period ends",
@@ -913,6 +1317,46 @@
       ]
     },
     {
+      "id": "witness-v",
+      "word": "witness",
+      "phonetic": {
+        "us": "/ˈwɪt.nəs/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chứng kiến; làm chứng",
+          "definition_en": "to see an event happen; to sign a document as witness",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "witness",
+        "vs_es": "witnesses",
+        "v2": "witnessed",
+        "v3": "witnessed",
+        "ving": "witnessing"
+      },
+      "examples": [
+        {
+          "en": "Two managers must witness the destruction of expired contracts.",
+          "vi": "Hai quản lý phải chứng kiến việc tiêu hủy các hợp đồng hết hạn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified mega expansion",
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “chứng kiến; làm chứng” gắn với ngữ cảnh công việc."
+    },
+    {
       "id": "work-order-n",
       "word": "work order",
       "phonetic": {
@@ -951,6 +1395,80 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
+      "id": "work-permit-n",
+      "word": "work permit",
+      "phonetic": {
+        "us": "/ˈwɝːk pɚˌmɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giấy phép lao động",
+          "definition_en": "an official government document authorizing a person, typically a foreign national, to work legally in a country under local regulations",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Foreign employees must obtain a valid work permit before starting their jobs.",
+          "vi": "Người lao động nước ngoài phải có giấy phép lao động hợp lệ trước khi bắt đầu công việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "valid work permit",
+        "apply for a work permit",
+        "work permit application"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "workflow-n",
+      "word": "workflow",
+      "phonetic": {
+        "us": "/ˈwɝːk.floʊ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quy trình làm việc",
+          "definition_en": "the structured sequence of operational steps through which a piece of work passes from initiation to completion",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Standardizing invoice templates improved approval workflow across regional offices.",
+          "vi": "Chuẩn hóa mẫu hóa đơn đã cải thiện quy trình phê duyệt giữa các văn phòng khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "approval workflow",
+        "streamline workflow",
+        "automated workflow"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
       "id": "workforce-n",
       "word": "workforce",
       "phonetic": {
@@ -983,6 +1501,80 @@
         "workforce planning"
       ],
       "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "workforce-planning-n",
+      "word": "workforce planning",
+      "phonetic": {
+        "us": "/ˈwɜːrk.fɔːrs ˈplæn.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hoạch định nguồn nhân lực",
+          "definition_en": "the systematic process of forecasting staffing needs and aligning talent supply with business goals",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Department heads met with recruitment specialists for quarterly workforce planning.",
+          "vi": "Trưởng các bộ phận đã họp với chuyên viên tuyển dụng để hoạch định nguồn nhân lực theo quý.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "strategic workforce planning",
+        "workforce planning model",
+        "quarterly workforce planning"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verify by sense"
+    },
+    {
+      "id": "working-capital-n",
+      "word": "working capital",
+      "phonetic": {
+        "us": "/ˈwɝː.kɪŋ ˌkæp.ɪ.t̬ə l/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "vốn lưu động",
+          "definition_en": "the funds available to meet a company's short-term operational obligations, calculated as current assets minus current liabilities",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FINANCE",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The manufacturer secured a short-term loan to strengthen seasonal working capital.",
+          "vi": "Nhà sản xuất đã thu xếp một khoản vay ngắn hạn để củng cố vốn lưu động theo mùa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "working capital requirement",
+        "sufficient working capital",
+        "working capital loan"
+      ],
+      "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
@@ -1056,7 +1648,7 @@
       "id": "workplace-safety-n",
       "word": "workplace safety",
       "phonetic": {
-        "us": ""
+        "us": "/ˈwɜːrk.pleɪs ˈseɪf.ti/"
       },
       "senses": [
         {
@@ -1164,303 +1756,6 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "worldwide-adj",
-      "word": "worldwide",
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate",
-      "phonetic": {
-        "us": "/ˌwɝːldˈwaɪd/"
-      },
-      "senses": [
-        {
-          "pos": "adj/adv",
-          "cefr_level": "B1",
-          "meaning_vi": "trên toàn thế giới",
-          "definition_en": "happening or existing throughout the world",
-          "synonyms": [
-            "global",
-            "international"
-          ],
-          "antonyms": [
-            "local"
-          ]
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "TRAVEL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The company has a worldwide distribution network supported by regional partners.",
-          "vi": "Công ty có mạng lưới phân phối trên toàn thế giới với sự hỗ trợ của các đối tác khu vực.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "worldwide sales",
-        "worldwide network"
-      ]
-    },
-    {
-      "id": "working-capital-n",
-      "word": "working capital",
-      "phonetic": {
-        "us": "/ˈwɝː.kɪŋ ˌkæp.ɪ.t̬ə l/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "vốn lưu động",
-          "definition_en": "the funds available to meet a company's short-term operational obligations, calculated as current assets minus current liabilities",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BANKING"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The manufacturer secured a short-term loan to strengthen seasonal working capital.",
-          "vi": "Nhà sản xuất đã thu xếp một khoản vay ngắn hạn để củng cố vốn lưu động theo mùa.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "working capital requirement",
-        "sufficient working capital",
-        "working capital loan"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "workforce-planning-n",
-      "word": "workforce planning",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hoạch định nguồn nhân lực",
-          "definition_en": "the systematic process of forecasting staffing needs and aligning talent supply with business goals",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "C1"
-        }
-      ],
-      "topics": [
-        "HR",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Department heads met with recruitment specialists for quarterly workforce planning.",
-          "vi": "Trưởng các bộ phận đã họp với chuyên viên tuyển dụng để hoạch định nguồn nhân lực theo quý.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "strategic workforce planning",
-        "workforce planning model",
-        "quarterly workforce planning"
-      ],
-      "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "warranty-claim-n",
-      "word": "warranty claim",
-      "phonetic": {},
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "yêu cầu bảo hành",
-          "definition_en": "a formal customer request for repair, replacement, or service covered under a product guarantee",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "CUSTOMER",
-        "QUALITY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Include the product serial number and receipt when submitting an online warranty claim.",
-          "vi": "Hãy đính kèm số sê-ri sản phẩm và hóa đơn khi gửi yêu cầu bảo hành trực tuyến.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "file a warranty claim",
-        "process a warranty claim",
-        "valid warranty claim"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "workflow-n",
-      "word": "workflow",
-      "phonetic": {
-        "us": "/ˈwɝːk.floʊ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "quy trình làm việc",
-          "definition_en": "the structured sequence of operational steps through which a piece of work passes from initiation to completion",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "OFFICE",
-        "TECHNOLOGY"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Standardizing invoice templates improved approval workflow across regional offices.",
-          "vi": "Chuẩn hóa mẫu hóa đơn đã cải thiện quy trình phê duyệt giữa các văn phòng khu vực.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "approval workflow",
-        "streamline workflow",
-        "automated workflow"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "waybill-n",
-      "word": "waybill",
-      "phonetic": {
-        "us": "/ˈweɪ.bɪl/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "vận đơn giao nhận hàng hóa",
-          "definition_en": "a formal document providing comprehensive details and shipping instructions relating to a consignment of goods",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "TRANSPORT"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The customs officer examined the air waybill to verify the sender and recipient addresses.",
-          "vi": "Nhân viên hải quan đã kiểm tra vận đơn hàng không để xác minh địa chỉ người gửi và người nhận.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "air waybill",
-        "sea waybill",
-        "inspect the waybill"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "work-permit-n",
-      "word": "work permit",
-      "phonetic": {
-        "us": "/ˈwɝːk pɚˌmɪt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "giấy phép lao động",
-          "definition_en": "an official government document authorizing a person, typically a foreign national, to work legally in a country under local regulations",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B1"
-        }
-      ],
-      "topics": [
-        "HR",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Foreign employees must obtain a valid work permit before starting their jobs.",
-          "vi": "Người lao động nước ngoài phải có giấy phép lao động hợp lệ trước khi bắt đầu công việc.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "valid work permit",
-        "apply for a work permit",
-        "work permit application"
-      ],
-      "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
-      "id": "warehousing-n",
-      "word": "warehousing",
-      "phonetic": {
-        "us": "/ˈwer.haʊ.zɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "hoạt động lưu trữ hàng hóa trong kho trước khi bán, sử dụng hoặc phân phối",
-          "definition_en": "the activity of storing goods in a warehouse before they are sold, used, or distributed",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "SHIPPING",
-        "TRANSPORT",
-        "BUSINESS"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The company outsourced warehousing and distribution to a regional logistics provider.",
-          "vi": "Công ty đã thuê ngoài dịch vụ kho bãi và phân phối cho một nhà cung cấp logistics trong khu vực.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "warehousing costs",
-        "warehousing contract",
-        "warehousing and distribution"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
-    },
-    {
       "id": "workstation-n",
       "word": "workstation",
       "phonetic": {
@@ -1499,42 +1794,58 @@
       "level_basis": "editorial-estimate; verify by sense"
     },
     {
-      "id": "wholesaler-n",
-      "word": "wholesaler",
+      "id": "worldwide-adj",
+      "word": "worldwide",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈhoʊlˌseɪ.lɚ/"
+        "us": "/ˌwɝːldˈwaɪd/"
       },
       "senses": [
         {
-          "pos": "n",
-          "meaning_vi": "nhà bán buôn chuyên phân phối số lượng lớn hàng hóa cho cửa hàng bán lẻ",
-          "definition_en": "a business that sells goods in large quantities to retailers rather than final consumers",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
+          "pos": "adj",
+          "cefr_level": "B1",
+          "meaning_vi": "trên toàn thế giới",
+          "definition_en": "happening or existing throughout the world",
+          "synonyms": [
+            "global",
+            "international"
+          ],
+          "antonyms": [
+            "local"
+          ]
+        },
+        {
+          "pos": "adv",
+          "cefr_level": "B1",
+          "meaning_vi": "trên toàn thế giới",
+          "definition_en": "happening or existing throughout the world",
+          "synonyms": [
+            "global",
+            "international"
+          ],
+          "antonyms": [
+            "local"
+          ]
         }
       ],
       "topics": [
-        "PURCHASING",
-        "SHOPPING",
-        "BUSINESS"
+        "BUSINESS",
+        "TRAVEL"
       ],
       "word_family": [],
       "verb_forms": null,
       "examples": [
         {
-          "en": "Independent grocers rely on regional wholesalers for chilled produce deliveries.",
-          "vi": "Các cửa hàng tạp hóa độc lập dựa vào nhà bán buôn trong vùng để nhập rau quả bảo quản lạnh.",
+          "en": "The company has a worldwide distribution network supported by regional partners.",
+          "vi": "Công ty có mạng lưới phân phối trên toàn thế giới với sự hỗ trợ của các đối tác khu vực.",
           "sense_index": 0
         }
       ],
       "collocations": [
-        "regional wholesaler",
-        "authorized wholesaler",
-        "wholesaler network"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+        "worldwide sales",
+        "worldwide network"
+      ]
     },
     {
       "id": "write-off-n",
@@ -1573,44 +1884,7 @@
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
-    },
-    {
-      "id": "withholding-tax-n",
-      "word": "withholding tax",
-      "phonetic": {
-        "us": "/wɪðˈhoʊl.dɪŋ ˌtæks/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thuế khấu lưu; khoản thuế được giữ lại từ thu nhập và nộp trực tiếp cho cơ quan thuế",
-          "definition_en": "money taken from income and paid directly to the government by an employer or financial organization",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "B2"
-        }
-      ],
-      "topics": [
-        "FINANCE",
-        "BANKING",
-        "LEGAL"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "The bank deducted withholding tax from the interest paid to overseas investors.",
-          "vi": "Ngân hàng khấu trừ thuế khấu lưu từ khoản lãi trả cho các nhà đầu tư nước ngoài.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [
-        "withholding tax rate",
-        "withholding tax deduction",
-        "withholding tax certificate"
-      ],
-      "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
     }
-  ]
+  ],
+  "total": 48
 }
