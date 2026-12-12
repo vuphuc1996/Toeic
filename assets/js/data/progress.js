@@ -1,5 +1,6 @@
 // Learner progress: per-word SRS records, daily activity, sessions. Stored in IndexedDB (workspace store).
 import {idb,loadSessions,saveSessions} from './store.js';
+import {manifest,letterWords} from './loader.js';
 const PKEY='tw.progress.v1';
 const DAY=86400000;
 // Leitner-style boxes (box 0 = new/again, 6 = mastered); intervals in days.
@@ -31,7 +32,7 @@ let letterIndex=null;
 async function ensureIndex(){
   if(letterIndex)return letterIndex;
   const m=await manifest();
-  letterIndex=m.letters.map(l=>l.letter);
+  letterIndex=Array.isArray(m.letters)?m.letters.map(l=>l.letter):Object.keys(m.letters||{});
   return letterIndex;
 }
 export async function vocabPool(){

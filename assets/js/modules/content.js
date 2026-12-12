@@ -53,7 +53,7 @@ reg('grammar',{title:'Ngữ pháp',render:()=>{
   let ls=G.lessons.filter(l=>(G.cat==='Tất cả'||l.category===G.cat)&&(!q||l.title.toLowerCase().includes(q)||(l.summary||'').toLowerCase().includes(q)));
   if(G.sel==null&&ls.length)G.sel=ls[0].id;
   const cur=G.lessons.find(l=>l.id===G.sel);
-  return `${head('Ngữ pháp','58 bài học với công thức, giải thích và ví dụ.',demo)}
+  return `${head('Ngữ pháp',`${G.lessons.length} bài học với công thức, giải thích và ví dụ.`,demo)}
   <div class="grid split"><div class="stack">
     <input class="field" type="search" data-in="gq" value="${esc(G.q)}" aria-label="Tìm bài ngữ pháp" placeholder="Tìm bài học ngữ pháp…">
     ${chips('Loại',['Tất cả',...(cats||[]).map(c=>GCAT[c]||c)],G.cat==='Tất cả'?'Tất cả':GCAT[G.cat]||G.cat,'gcat')}
@@ -108,26 +108,22 @@ function listeningQ(it){
   <div class="row">${rev?'':`<button class="btn p" data-act="lconfirm" ${L.answered[L.qi]===undefined?'disabled':''}>Kiểm tra đáp án</button>`}<button class="btn" data-act="lnqi" ${L.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
   <p class="sm mut">Đáp án và giải thích chỉ mở sau khi bạn chọn và xác nhận.</p></section>`;
 }
-let lTimer=null;
 export function listeningPlay(){
   if(!L.items)return;
   const it=L.items.filter(x=>x.part===L.part)[L.idx];
   if(L.playing){stopSpeak();L.playing=false;redraw();return}
   const text=(it.segments||[]).map(s=>s.text).join(' ');
-  speakWord(text,L.rate);
-  L.playing=true;redraw();
-  // Estimate end from word count so the button resets even without onend in some browsers.
-  const est=Math.max(4,(text.split(/\s+/).length/150/L.rate)*60)*1000;
-  clearTimeout(lTimer);lTimer=setTimeout(()=>{if(L.playing){L.playing=false;if(ctx.cur==='listening')redraw()}},est);
+  const ok=speakWord(text,L.rate,{onDone:()=>{L.playing=false;if(ctx.cur==='listening')redraw()},onErr:()=>{L.playing=false;if(ctx.cur==='listening')redraw()}});
+  L.playing=!!ok;redraw();
 }
 export function listeningReplay(){stopSpeak();L.playing=false;setTimeout(()=>listeningPlay(),150)}
-export function listeningPart(v){stopSpeak();L.playing=false;L.part=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;clearTimeout(lTimer);redraw()}
-export function listeningNav(d){stopSpeak();L.playing=false;L.idx+=d;L.qi=0;L.answered={};L.confirmed=false;clearTimeout(lTimer);redraw()}
+export function listeningPart(v){stopSpeak();L.playing=false;L.part=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;redraw()}
+export function listeningNav(d){stopSpeak();L.playing=false;L.idx+=d;L.qi=0;L.answered={};L.confirmed=false;redraw()}
 export function listeningRate(v){L.rate=parseFloat(v);redraw()}
 export function listeningAns(a){L.answered[L.qi]=+a;redraw()}
 export function listeningQi(i){L.qi=+i;redraw()}
 export function listeningConfirm(){L.confirmed=true;redraw()}
-export const listeningStop=()=>{stopSpeak();clearTimeout(lTimer);L.playing=false};
+export const listeningStop=()=>{stopSpeak();L.playing=false};
 
 /* ================= Reading — real passages (73) ================= */
 const RD={part:'Part 5',idx:0,qi:0,answered:{},confirmed:false,items:null,ready:false,err:null};
@@ -144,7 +140,7 @@ reg('reading',{title:'Đọc hiểu',render:()=>{
   <div class="stack">
     ${chips('Part đọc',['Part 5','Part 6','Part 7'],RD.part,'rpart')}
     ${it?`<div class="row sp"><button class="btn" data-act="rdprev" ${RD.idx?'':'disabled'}>← Bài trước</button><span class="sm mut">Bài ${RD.idx+1}/${items.length} · ${esc(it.topic||'')} · ${it.wordCount||'?'} từ</span><button class="btn" data-act="rdnext" ${RD.idx<items.length-1?'':'disabled'}>Bài sau →</button></div>
-    <article class="card prose wrap"><h3 class="wrap">${esc(it.title)}</h3>${(it.documents||[]).length?it.documents.map(d=>`<div style="margin-top:10px"><p class="sm mut">${esc(d.label||d.type||'')}</p><p style="white-space:pre-line" class="wrap">${esc(d.text||d.content||'')}</p></div>`:it.passage?`<p style="white-space:pre-line;margin-top:10px">${esc(it.passage)}</p>`:''}${it.translation?`<details><summary class="btn sm" style="display:inline-flex;margin-top:10px">Xem dịch tham khảo</summary><p class="mut sm" style="white-space:pre-line;margin-top:8px">${esc(it.translation)}</p></details>`:''}</article>
+    <article class="card prose wrap"><h3 class="wrap">${esc(it.title)}</h3>${(it.documents||[]).length?it.documents.map(d=>`<div style="margin-top:10px"><p class="sm mut">${esc(d.label||d.type||'')}</p><p style="white-space:pre-line" class="wrap">${esc(d.text||d.content||'')}</p></div>`).join(''):it.passage?`<p style="white-space:pre-line;margin-top:10px">${esc(it.passage)}</p>`:''}${it.translation?`<details><summary class="btn sm" style="display:inline-flex;margin-top:10px">Xem dịch tham khảo</summary><p class="mut sm" style="white-space:pre-line;margin-top:8px">${esc(it.translation)}</p></details>`:''}</article>
     ${qs.length&&q?`<section class="card stack" aria-label="Câu hỏi đọc"><div class="chips">${qs.map((_,i)=>`<button class="chip ${RD.answered[i]!==undefined?'done':''}" data-act="rdqi" data-arg="${i}" aria-pressed="${i===RD.qi}">Câu ${i+1}${RD.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
     <h3 class="wrap">${esc(q.question)}</h3>
     ${q.choices.map((o,i)=>rev?`<button class="opt ${i===q.answerIndex?'ok':i===RD.answered[RD.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===q.answerIndex?' ✓ Đáp án đúng':''}</span></button>`:`<button class="opt ${RD.answered[RD.qi]===i?'sel':''}" data-act="rdans" data-arg="${i}" aria-pressed="${RD.answered[RD.qi]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}</span></button>`).join('')}

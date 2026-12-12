@@ -1,4 +1,4 @@
-*{box-sizing:border-box;margin:0}html{-webkit-text-size-adjust:100%}html.lock{overflow:hidden}
+*{box-sizing:border-box;margin:0}html{-webkit-text-size-adjust:100%}html.lock,html.lock body{overflow:hidden}
 body{background:var(--bg);min-height:100dvh;overflow-x:hidden}img,svg{max-width:100%}
 .shell{display:grid;grid-template-columns:var(--sb) minmax(0,1fr);min-height:100dvh;transition:grid-template-columns var(--t-panel) var(--ease)}
 .shell.col{--sb:72px}

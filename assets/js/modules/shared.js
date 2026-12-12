@@ -12,13 +12,19 @@ export const loading=m=>`<div class="empty card" role="status"><span class="sk" 
 export const badData=(t,m)=>`<div class="empty card" role="alert"><span class="ico" style="background:#fde9e7;color:var(--err)">${icon('info',18)}</span><b>${esc(t)}</b><p class="mut sm wrap">${esc(m)}</p><button class="btn" data-act="retry">Thử lại</button></div>`;
 export const lnk=(r,t,c='')=>`<a class="btn ${c}" href="#/${r}">${esc(t)}</a>`;
 
-export function speakWord(text,rate=1){
-  if(!('speechSynthesis' in window))return toast({type:'error',title:'Không đọc được',msg:'Thiết bị này không hỗ trợ đọc thành tiếng.'});
-  speechSynthesis.cancel();
+let tok=0;
+export function speakWord(text,rate=1,{onDone,onErr}={}){
+  const cur=++tok;
+  if(!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance==='undefined'){
+    onErr?.();toast({type:'error',title:'Không đọc được',msg:'Thiết bị này không hỗ trợ đọc thành tiếng.'});return false;
+  }
+  try{speechSynthesis.cancel()}catch{}
   const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=rate;
-  speechSynthesis.speak(u);
+  u.onend=()=>{if(cur===tok)onDone?.()};
+  u.onerror=e=>{if(cur===tok)onErr?.(e)};
+  try{speechSynthesis.speak(u);return true}catch(e){if(cur===tok)onErr?.(e);return false}
 }
-export const stopSpeak=()=>{try{speechSynthesis?.cancel()}catch{}}; 
+export const stopSpeak=()=>{tok++;try{speechSynthesis?.cancel()}catch{}}; 
 
 export function wordListItem(w,selectedId){
   const s0=w.senses?.[0]||{};
@@ -38,5 +44,5 @@ export function detailCard(w){
 }
 import {ctx} from './screens.js';
 const inReview=id=>!!(ctx.progress?.words?.[id]);
-const POS={n:'danh từ',v:'động từ',adj:'tính từ',adv:'trạng từ',phr:'cụm từ'};
+const POS={n:'danh từ',noun:'danh từ',v:'động từ',verb:'động từ',adj:'tính từ',adjective:'tính từ',adv:'trạng từ',adverb:'trạng từ',phr:'cụm từ',prep:'giới từ',preposition:'giới từ',conj:'liên từ'};
 export const posLabel=p=>POS[p]||p||'';

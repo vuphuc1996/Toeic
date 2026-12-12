@@ -4,9 +4,9 @@ const KB=[[/từ|vựng|tra |nghĩa/i,'Bạn có thể tra nghĩa và ví dụ t
 let fab,chat,conv;
 export const setState=s=>fab&&(fab.dataset.state=s);
 const add=(h,me)=>{const m=document.createElement('div');m.className='msg'+(me?' me':'');m.innerHTML=h;conv.append(m);conv.scrollTop=conv.scrollHeight};
-export function syncBuddy(){if(!fab)return;if(!prefs.buddy){chat.hidden=true;fab.hidden=true;return}fab.hidden=!chat.hidden;fab.classList.toggle('mini',prefs.mini)}
-export function openBuddy(){if(!prefs.buddy)return;chat.hidden=false;fab.hidden=true;prefs.mini=false;save();setState('listening');chat.querySelector('[data-a=close]').focus()}
-function shut(focus=true,mini=false){chat.hidden=true;prefs.mini=mini;save();fab.hidden=!prefs.buddy;fab.classList.toggle('mini',prefs.mini);setState('idle');focus&&fab.focus()}
+export function syncBuddy(){if(!fab)return;if(!prefs.buddy){chat.hidden=true;fab.hidden=true;document.documentElement.classList.remove('chat-open');return}fab.hidden=!chat.hidden;fab.classList.toggle('mini',prefs.mini);document.documentElement.classList.toggle('chat-open',!chat.hidden)}
+export function openBuddy(){if(!prefs.buddy)return;chat.hidden=false;fab.hidden=true;prefs.mini=false;save();setState('listening');document.documentElement.classList.add('chat-open');chat.querySelector('[data-a=close]').focus()}
+function shut(focus=true,mini=false){chat.hidden=true;prefs.mini=mini;save();fab.hidden=!prefs.buddy;fab.classList.toggle('mini',prefs.mini);setState('idle');document.documentElement.classList.remove('chat-open');focus&&fab.focus()}
 export function initBuddy(){
   fab=document.createElement('button');fab.className='fab';fab.dataset.state='greeting';fab.setAttribute('aria-label','Mở Robot Buddy');fab.setAttribute('aria-haspopup','dialog');
   fab.innerHTML=mascot(68);

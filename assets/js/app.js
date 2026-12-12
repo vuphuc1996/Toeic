@@ -3,7 +3,7 @@ import {$,prefs,save,applyPrefs,esc} from './ui/util.js';
 import {toast} from './ui/toast.js';
 import {modal} from './ui/dialog.js';
 import {NAV,routes,start,parent} from './router.js';
-import {bind,draw,ctx} from './modules/screens.js';
+import {bind,draw,ctx,stopSpeak} from './modules/screens.js';
 import {initBuddy} from './ui/buddy.js';
 applyPrefs();
 const cur=()=>parent(ctx.cur);
@@ -24,9 +24,12 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-sheet]');i
 $('#menu').onclick=()=>sheet($('#menu'),'Menu',NAV.map(n=>n[0]),'drawer');
 $('#col').onclick=e=>{prefs.col=!prefs.col;save();$('#shell').classList.toggle('col',prefs.col);e.currentTarget.setAttribute('aria-expanded',!prefs.col);e.currentTarget.setAttribute('aria-label',prefs.col?'Mở rộng thanh bên':'Thu gọn thanh bên')};
 $('#bell').onclick=()=>toast({type:'info',title:'Chưa có thông báo mới',msg:'Nhắc học sẽ hiển thị tại đây (bản mẫu).'});
-const net=()=>{const off=!navigator.onLine;$('#off').hidden=!off;if(off)toast({type:'offline',id:'net',title:'Bạn đang ngoại tuyến',msg:'Từ điển, Flashcards và Ôn tập mẫu vẫn dùng được trên thiết bị.'});else toast({type:'success',id:'net',title:'Đã kết nối lại'})};
+const net=()=>{const off=!navigator.onLine;$('#off').hidden=!off;if(off)toast({type:'offline',id:'net',title:'Bạn đang ngoại tuyến',msg:'Giao diện ứng dụng và các bài học mẫu trên thiết bị vẫn dùng được.'});else toast({type:'success',id:'net',title:'Đã kết nối lại'})};
 addEventListener('offline',net);addEventListener('online',net);if(!navigator.onLine)net();
 const vv=window.visualViewport,setVV=()=>{const h=vv?vv.height:innerHeight,r=document.documentElement;r.style.setProperty('--vvh',h+'px');r.classList.toggle('kb',innerWidth<600&&innerHeight-h>150)};
 vv?.addEventListener('resize',setVV);addEventListener('resize',setVV);setVV();
-start((to,prev)=>{ctx.cur=to;$('#ttl').textContent=routes[to].title;document.title=routes[to].title+' · TOEIC Workspace';mark();draw(true);if(to!==prev)window.scrollTo(0,0);main.focus({preventScroll:true})});
+start((to,prev)=>{if(prev==='listening'&&to!=='listening')stopSpeak();ctx.cur=to;$('#ttl').textContent=routes[to].title;document.title=routes[to].title+' · TOEIC Workspace';mark();draw(true);if(to!==prev)window.scrollTo(0,0);main.focus({preventScroll:true})});
 initBuddy();
+if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){
+  navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(()=>{});
+}

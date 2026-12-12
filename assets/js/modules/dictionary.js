@@ -4,24 +4,28 @@ import {icon} from '../ui/icons.js';
 import {esc,prefs} from '../ui/util.js';
 import {toast} from '../ui/toast.js';
 import {manifest,categories,letterWords} from '../data/loader.js';
-import {head,demo,chips,bar,speakWord,empty,loading,badData,detailCard,wordListItem,marked} from './shared.js';
+import {head,demo,chips,bar,speakWord,empty,loading,badData,detailCard,wordListItem} from './shared.js';
 import {ctx,redraw} from './screens.js';
 
 const PAGE=30;
-const D={q:'',letter:'Tất cả',topic:'Tất cả',pos:'Tất cả',cefr:'Tất cả',page:0,words:[],opened:null,ready:false,err:null,defQ:'',defT:'Tất cả',defPage:0};
+const LETTERS='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+const POS_ALIAS={n:'n',noun:'n',v:'v',verb:'v',adj:'adj',adjective:'adj',adv:'adv',adverb:'adv'};
+const D={q:'',letter:'Tất cả',topic:'Tất cả',pos:'Tất cả',cefr:'Tất cả',page:0,words:[],opened:null,ready:false,err:null,defQ:'',defT:'Tất cả',defPage:0,totalWords:0};
 
 async function loadDef(){
   D.ready=false;D.err=null;D.page=0;
   try{
     const m=await manifest();
-    let letters=m.letters.map(l=>l.letter);
+    D.totalWords=m.totalWords||0;
+    const rawLetters=Array.isArray(m.letters)?m.letters.map(l=>l.letter):Object.keys(m.letters||{});
+    let letters=rawLetters;
     if(D.letter!=='Tất cả')letters=[D.letter];
     let all=[];
     for(const L of letters){
       try{const ws=await letterWords(L);all=all.concat(ws.map(w=>({...w,_letter:L})))}catch(e){console.warn('letter failed',L,e)}
     }
     if(D.topic!=='Tất cả'){const c=await categories();const map=Object.fromEntries(c.categories.map(x=>[x.id,x.label]));const ids=Object.entries(map).filter(([,v])=>v===D.topic).map(([k])=>k);all=all.filter(w=>(w.topics||[]).some(t=>ids.includes(t)))}
-    if(D.pos!=='Tất cả')all=all.filter(w=>(w.senses||[]).some(s=>s.pos===D.pos));
+    if(D.pos!=='Tất cả')all=all.filter(w=>(w.senses||[]).some(s=>(POS_ALIAS[s.pos]||s.pos)===D.pos));
     if(D.cefr!=='Tất cả')all=all.filter(w=>w.cefr_level===D.cefr);
     D.words=all;D.ready=true;
   }catch(e){D.err=String(e?.message||e);D.ready=true}
@@ -51,11 +55,11 @@ function results(){
   return nav+`<ul class="list" aria-label="Kết quả từ điển">${slice.map(w=>wordListItem(w,ctx.cur==='word'?D.opened:null)).join('')}</ul>`;
 }
 
-reg('dictionary',{title:'Từ điển TOEIC',render:()=>`${head('Từ điển TOEIC','1.573 từ với nghĩa, phát âm và ví dụ trong ngữ cảnh.',demo)}
+reg('dictionary',{title:'Từ điển TOEIC',render:()=>`${head('Từ điển TOEIC',`${D.totalWords?D.totalWords.toLocaleString('vi-VN'):'2.384'} từ với nghĩa, phát âm và ví dụ trong ngữ cảnh.`,demo)}
 <div class="grid split">
 <div class="stack">
   <input class="field" type="search" name="dq" data-in="dict" value="${esc(D.defQ)}" aria-label="Tra từ vựng" placeholder="Tra từ vựng tiếng Anh…">
-  ${chips('Chữ cái',['Tất cả',...((manifest.letters||[]))].length?['Tất cả','A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V','W','X','Y','Z']:['Tất cả'],D.letter,'dletter')}
+  ${chips('Chữ cái',['Tất cả',...LETTERS],D.letter,'dletter')}
   ${chips('Chủ đề',TOPIC_OPTS,D.topic,'dtopic')}
   ${chips('Từ loại',POS_OPTS.map(p=>p==='Tất cả'?'Tất cả':({n:'danh từ',v:'động từ',adj:'tính từ',adv:'trạng từ'}[p]||p)),D.pos==='Tất cả'?'Tất cả':({n:'danh từ',v:'động từ',adj:'tính từ',adv:'trạng từ'}[D.pos]||D.pos),'dpos')}
   ${chips('Trình độ CEFR',CEFR_OPTS,D.cefr,'dcefr')}

@@ -20,21 +20,23 @@ reg('flashcards',{title:'Flashcards',render:()=>{
   if(f.state===states.COMPLETED){
     body=`<div class="card stack"><span class="badge">PHIÊN ĐÃ HOÀN TẤT</span><h3>Bạn đã xem hết ${f.ids.length} thẻ</h3><p class="mut sm">Từ đã được ghi vào bộ ôn tập. Quay lại sau để ôn theo lịch ngắt quãng.</p><div class="row"><button class="btn p" data-act="fstart">Học 10 từ mới</button><a class="btn" href="#/review">Mở Ôn tập</a></div></div>`;
   }else if(f.state===states.IDLE){
-    const n=ctx.progress?Math.min(10,ctx.progress.totals?undefined:undefined):0;
-    body=`<div class="card stack"><span class="badge">PHIÊN 10 TỪ</span><h3>Sẵn sàng học 10 từ mới?</h3><p class="mut">Mỗi phiên có đúng 10 từ lấy từ kho ${'1.573'} từ. Khi kho còn ít từ chưa học, phiên sẽ ngắn hơn theo số từ thực tế. Bạn có thể dừng và quay lại đúng thẻ đang học.</p><div class="row"><button class="btn p" data-act="fstart">Bắt đầu phiên</button><a class="btn" href="#/dictionary">Chọn từ trong Từ điển</a></div></div>`;
+    body=`<div class="card stack"><span class="badge">PHIÊN 10 TỪ</span><h3>Sẵn sàng học 10 từ mới?</h3><p class="mut">Mỗi phiên có đúng 10 từ lấy từ kho từ vựng. Khi kho còn ít từ chưa học, phiên sẽ ngắn hơn theo số từ thực tế. Bạn có thể dừng và quay lại đúng thẻ đang học.</p><div class="row"><button class="btn p" data-act="fstart">Bắt đầu phiên</button><a class="btn" href="#/dictionary">Chọn từ trong Từ điển</a></div></div>`;
   }else{
     const w=f.words?.[f.i];
     if(!w){body=empty('Phiên không còn từ nào','Hãy bắt đầu một phiên mới.',['<div><button class="btn p" data-act="fstart">Bắt đầu phiên mới</button></div>'].join(''))}
-    else body=`<div class="stack" style="max-width:640px;margin:auto">
+    else{
+      const meaning=w.meaning||w.senses?.[0]?.meaning_vi||'',def=w.definition||w.senses?.[0]?.definition_en||'',phon=w.phonetic?.us||w.phonetic||'';
+      body=`<div class="stack" style="max-width:640px;margin:auto">
       <div class="row sp sm"><b>Thẻ ${f.i+1} / ${total}</b><span class="mut">${f.flip?'Mặt sau':'Mặt trước · chưa hiện nghĩa'}</span></div>
       ${bar((f.i+1)/total*100,'Tiến độ phiên')}
       <button class="fc ${f.flip?'back':''}" data-act="flip" aria-label="Thẻ ${esc(w.word)}. ${f.flip?'Đang hiện nghĩa':'Nhấn để lật'}">
         <div class="stack wrap" style="gap:6px;align-items:center">${f.flip
-          ?`<b class="sm">${esc(f.words[f.i].meaning)}</b><span class="mut sm wrap">${esc(f.words[f.i].definition||'')}</span>`
-          :`<b>${esc(w.word)}</b><span class="mut">${esc(w.phonetic||'')}</span>`}</div>
+          ?`<b class="sm">${esc(meaning)}</b><span class="mut sm wrap">${esc(def)}</span>`
+          :`<b>${esc(w.word)}</b><span class="mut">${esc(phon)}</span>`}</div>
       </button>
       <div class="row"><button class="btn" data-act="speak" data-arg="${esc(w.word)}">${icon('lis',17,'currentColor')} Nghe</button><button class="btn" data-act="flip">Lật thẻ</button><button class="btn p" data-act="fnext" style="margin-left:auto">${f.i<total-1?'Thẻ tiếp →':'Hoàn thành'}</button></div>
     </div>`;
+    }
   }
   return `${head('Flashcards','Học theo phiên đúng 10 từ · tách biệt với Ôn tập ngắt quãng.',demo)}${body}`;
 }});

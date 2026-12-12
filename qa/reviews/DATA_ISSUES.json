@@ -1,0 +1,134 @@
+{
+  "generatedAt": "2026-12-12T02:26:00Z",
+  "readOnlyVerified": true,
+  "manifestVersion": "2.96.6",
+  "summaryCounts": {
+    "vocabularyWords": 2384,
+    "vocabDefEnEqualsMeaningVi": 197,
+    "vocabEmptyCollocations": 981,
+    "ieltsAcademicWords": 100,
+    "ieltsDefEnEqualsMeaningVi": 100,
+    "part5Total": 1510,
+    "part5UniqueNormalizedStems": 1407,
+    "part5SyntheticPrefixClones": 100,
+    "part5ExactDuplicateStems": 3,
+    "listeningItems": 335,
+    "listeningQuestions": 708,
+    "readingItems": 162,
+    "readingQuestions": 810,
+    "grammarLessons": 154,
+    "grammarQuestions": 770,
+    "grammarLegacyExercises": 169
+  },
+  "issues": [
+    {
+      "id": "DATA-001",
+      "severity": "critical",
+      "dataset": "data/practice/part5-sentence-completion.json",
+      "count": 1,
+      "ids": ["p5-sc-1372"],
+      "description": "Wrong answerKey: sentence 'Please _____ receipt of this shipment by signing the digital form.' sets answerIndex=1 ('acknowledgment') despite explanation explicitly stating 'Sau Please là động từ nguyên mẫu -> acknowledge' (index 0)."
+    },
+    {
+      "id": "DATA-002",
+      "severity": "high",
+      "dataset": "data/practice/part5-sentence-completion.json",
+      "count": 100,
+      "idRange": "p5-sc-1251..p5-sc-1350",
+      "description": "100 synthetic prefix-cloned items marked editorialStatus='approved' repeating 20 base stems (p5-sc-1231..1250) 5x each with '[Q2]', '[Q3]', '[Q4]', '[2026]', '[2027]' prefixes."
+    },
+    {
+      "id": "DATA-003",
+      "severity": "medium",
+      "dataset": "data/practice/part5-sentence-completion.json",
+      "count": 3,
+      "pairs": [
+        ["p5-sc-314", "p5-sc-688"],
+        ["p5-sc-489", "p5-sc-1403"],
+        ["p5-sc-497", "p5-sc-706"]
+      ],
+      "description": "3 exact duplicate question stems across approved/verified batches."
+    },
+    {
+      "id": "DATA-004",
+      "severity": "high",
+      "dataset": "data/vocabulary/[A-Z].json",
+      "count": 197,
+      "sampleIds": ["abate-v", "abbreviate-v", "abound-v", "abridge-v", "abscond-v"],
+      "description": "197 vocabulary entries (inside the 582 releaseAdditionIds for v2.96.6) contain Vietnamese meaning_vi duplicated verbatim in senses[].definition_en."
+    },
+    {
+      "id": "DATA-005",
+      "severity": "high",
+      "dataset": "data/ielts/academic-vocab-c1-c2.json",
+      "count": 100,
+      "sampleIds": ["ielts-acad-001"],
+      "description": "All 100/100 entries copy Vietnamese meaning_vi into senses[].definition_en instead of English definitions."
+    },
+    {
+      "id": "DATA-006",
+      "severity": "medium",
+      "dataset": "data/vocabulary/[A-Z].json",
+      "count": 2547,
+      "posBreakdown": {
+        "n": 1198,
+        "noun": 82,
+        "v": 507,
+        "verb": 207,
+        "adj": 317,
+        "adjective": 191,
+        "adv": 41,
+        "conj": 1,
+        "prep": 1,
+        "preposition": 1
+      },
+      "description": "Mixed abbreviated vs full-word POS tags across senses[].pos require runtime POS alias normalization until corpus normalization."
+    },
+    {
+      "id": "DATA-007",
+      "severity": "low",
+      "dataset": "data/vocabulary/[A-Z].json",
+      "count": 981,
+      "description": "981/2384 vocabulary entries have empty collocations arrays."
+    },
+    {
+      "id": "DATA-008",
+      "severity": "medium",
+      "dataset": "data/manifest.json + data/vocabulary/batch-*.json",
+      "count": 229,
+      "description": "Unexplained +229 word delta between prior 1,573-word baseline (batch-001..batch-040) and previousReleaseTotalWords=1,802 without batch-041+ provenance files."
+    },
+    {
+      "id": "DATA-009",
+      "severity": "medium",
+      "dataset": "data/listening/listening-library.json",
+      "count": 335,
+      "statusBreakdown": {
+        "reserve-pending-independent-review": 92,
+        "missing": 243
+      },
+      "description": "Zero listening items marked approved/verified; 92 marked reserve-pending-independent-review; 13 questions marked mockEligible=false; 0 audio files (relies on SpeechSynthesis)."
+    },
+    {
+      "id": "DATA-010",
+      "severity": "low",
+      "dataset": "data/readings/reading-library.json",
+      "count": 57,
+      "statusBreakdown": {
+        "approved": 77,
+        "verified": 12,
+        "internal-editorial-reviewed": 16,
+        "reserve-pending-independent-review": 22,
+        "missing": 35
+      },
+      "description": "22 Part 7 items remain reserve-pending-independent-review and 35 items lack editorialStatus."
+    },
+    {
+      "id": "DATA-011",
+      "severity": "low",
+      "dataset": "data/grammar/lessons.json",
+      "count": 96,
+      "description": "Schema split: all 154 lessons contain `questions` (770 items), while only 58 lessons retain legacy `exercises` (169 items) and all 154 lack editorialStatus."
+    }
+  ]
+}

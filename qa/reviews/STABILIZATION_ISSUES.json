@@ -1,0 +1,93 @@
+{
+  "generatedAt": "2026-12-12T02:26:00Z",
+  "environment": "Headless Chromium 155.0.8059.12 via Node Playwright 1.66.0 + Node v22.23.5",
+  "baselineUntouched": [
+    "qa/run_qa.py",
+    "qa/report.json",
+    "qa/REPORT.md",
+    "qa/screenshots/*"
+  ],
+  "issues": [
+    {
+      "id": "UI-001",
+      "item": "A",
+      "severity": "high",
+      "status": "fixed-and-verified",
+      "file": "assets/js/router.js",
+      "summary": "Missing re-entry lock during async modal interruption prompt allowed overlapping hashchange prompts; Save & Exit transition now guarded via `prompting` and clears session dirty state immediately.",
+      "verification": "PASS (Chromium headless: saveAndExitNavigates, noRepeatPromptAfterSave)"
+    },
+    {
+      "id": "UI-002",
+      "item": "A",
+      "severity": "high",
+      "status": "fixed-and-verified",
+      "file": "assets/js/modules/screens.js",
+      "summary": "Ad-hoc run/done booleans lacked paused/saved lifecycle and failed to clear dirty guard on Save & Exit; Mock Test review question navigation (`goq`, `mprev`, `mnext`) also reverted `state` back to `active` via `touchMk()`. Normalized into explicit `idle/active/paused/saved/completed` state machine with schema normalization and immediate persistence.",
+      "verification": "PASS (Chromium headless: Flashcards, Review, Mock Test, Writing dirty/save/resume/completed checks)"
+    },
+    {
+      "id": "UI-003",
+      "item": "B",
+      "severity": "high",
+      "status": "fixed-and-verified",
+      "file": "assets/js/modules/screens.js",
+      "summary": "Backup import did not restore session progress (`sessions`) and mutated live state without full schema validation or localStorage rollback.",
+      "verification": "PASS (Chromium headless: exportSchemaOk, importRestoresBoth, 5 invalid JSON/schema rollback cases)"
+    },
+    {
+      "id": "UI-004",
+      "item": "C",
+      "severity": "high",
+      "status": "fixed-and-verified",
+      "file": "assets/css/components.css, assets/css/responsive.css, assets/js/ui/buddy.js, assets/js/ui/toast.js",
+      "summary": "Bottom-anchored toasts overlapped `.fab`, `.bn`, Buddy `.chat`, and learning screen controls; short landscape (`844x390`) also scrolled flashcards/options under fixed top header/toasts. Moved `#toasts` to top, added `html.chat-open`/`html.has-toasts`/`--toast-h` coordination, docked landscape top-right toasts when chat closed, and compacted `max-height: 480px` flashcard height.",
+      "verification": "PASS (Chromium headless across all 15 viewports + Flashcards/Mocktest toast non-overlap checks)"
+    },
+    {
+      "id": "UI-005",
+      "item": "D",
+      "severity": "medium",
+      "status": "fixed-and-verified",
+      "file": "assets/js/modules/screens.js, assets/js/app.js",
+      "summary": "Listening screen relied on hardcoded `setTimeout(..., 9000)` to guess playback completion and could leak playing state on error, replay, speed change, or route navigation.",
+      "verification": "PASS (Chromium headless with deterministic SpeechSynthesis mock)"
+    },
+    {
+      "id": "UI-006",
+      "item": "E",
+      "severity": "medium",
+      "status": "fixed-and-verified",
+      "file": "assets/js/ui/dialog.js, assets/css/components.css, assets/css/layout.css",
+      "summary": "Modal/sheet lacked `aria-modal`, backdrop drag-out guard, nested dialog `html.lock` check, reduced-motion exit handling, and allowed native `<dialog>.close()` to yank focus back to sheet trigger after in-drawer route navigation.",
+      "verification": "PASS (Chromium headless: openAndLocked, dragOutStaysOpen, escRestoresFocus, navCloseDoesNotYankFocus, reducedImmediateClose)"
+    },
+    {
+      "id": "UI-007",
+      "item": "G",
+      "severity": "high",
+      "status": "fixed-parse-verified",
+      "file": "assets/js/modules/content.js, assets/js/modules/dictionary.js, assets/js/modules/learn.js, assets/js/modules/shared.js, assets/js/data/progress.js",
+      "summary": "Retained unwired modules failed ES module loading due to syntax error (`content.js:147`), missing `marked` export (`dictionary.js`), array assumption on `manifest.letters` object (`dictionary.js`, `progress.js`), missing `loader.js` import (`progress.js`), and raw word property reads vs `senses[0]` schema (`learn.js`).",
+      "verification": "PASS syntax + ES module resolution in Node v22.23.5; runtime screen execution NOT TESTED (modules remain unwired from app.js)."
+    },
+    {
+      "id": "UI-008",
+      "item": "H",
+      "severity": "medium",
+      "status": "fixed-and-verified",
+      "file": "sw.js, assets/js/app.js",
+      "summary": "Added `/sw.js` app-shell cache (`toeic-workspace-shell-v2.96.6`) with `ignoreSearch: true` and strict `/data/` exclusion, plus SW registration in `app.js`.",
+      "verification": "PASS (Chromium headless: SW active, 19 shell keys cached, 0 `/data/` keys cached, offline reload renders UI)"
+    },
+    {
+      "id": "UI-009",
+      "item": "Env",
+      "severity": "low",
+      "status": "not-tested",
+      "file": "N/A",
+      "summary": "Physical iOS Safari, Android Chrome, Desktop Firefox, VoiceOver/NVDA screen readers, and native OS TTS playback were not tested in this headless Linux Chromium container.",
+      "verification": "NOT TESTED"
+    }
+  ]
+}
