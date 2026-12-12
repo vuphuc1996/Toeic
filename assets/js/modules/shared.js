@@ -35,7 +35,7 @@ export function detailCard(w){
   return `<article class="card stack" aria-label="Chi tiết từ: ${esc(w.word)}">
   <div class="row sp"><div class="grow"><h2 class="wrap">${esc(w.word)}</h2><div class="mut wrap">${esc(w.phonetic?.us||'')} ${w._letter?`· ${esc(w._letter)}`:''}</div></div><span class="badge">${esc(w.cefr_level||'')}</span></div>
   <div class="chips" aria-label="Chủ đề">${(w.topics||[]).map(t=>`<span class="chip" aria-pressed="true" style="cursor:default">${esc(t)}</span>`).join('')}</div>
-  <div><h3>Nghĩa</h3>${senses.map(s=>`<div class="stack" style="gap:4px;margin-top:8px"><b class="sm">${esc(posLabel(s.pos))}</b><p class="wrap">${esc(s.meaning_vi||'')}</p><p class="mut sm wrap">${esc(s.definition_en||'')}</p></div>`).join('')||'<p class="mut sm">Chưa có nghĩa trong dữ liệu.</p>'}</div>
+  <div><h3>Nghĩa</h3>${senses.map(s=>{const en=String(s.definition_en||'').trim(),vi=String(s.meaning_vi||'').trim();return `<div class="stack" style="gap:4px;margin-top:8px"><b class="sm">${esc(posLabel(s.pos))}</b><p class="wrap">${esc(vi)}</p>${en&&en!==vi?`<p class="mut sm wrap">${esc(en)}</p>`:''}</div>`}).join('')||'<p class="mut sm">Chưa có nghĩa trong dữ liệu.</p>'}</div>
   ${ex.length?`<div><h3>Ví dụ</h3>${ex.map(e=>`<div style="margin-top:8px"><p class="wrap">${esc(e.en)}</p><p class="mut sm wrap">${esc(e.vi)}</p></div>`).join('')}</div>`:''}
   ${(w.collocations||[]).length?`<div><h3>Cụm từ thường đi kèm</h3><p class="wrap sm">${esc(w.collocations.join(' · '))}</p></div>`:''}
   ${(w.word_family||[]).length?`<div><h3>Họ từ</h3><p class="wrap sm">${esc(w.word_family.join(' · '))}</p></div>`:''}

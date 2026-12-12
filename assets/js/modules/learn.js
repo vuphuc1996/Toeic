@@ -7,7 +7,7 @@ import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
 import {getSession,setSession,clearSession,states} from './sessions.js';
 import {flashcardsPool,reviewQueue,recordAnswer,markSeen,logMinutes,wordById} from '../data/progress.js';
-import {head,demo,bar,speakWord,stopSpeak,empty} from './shared.js';
+import {head,bar,speakWord,stopSpeak,empty} from './shared.js';
 import {ctx,redraw} from './screens.js';
 
 /* ================= Flashcards — always exactly 10 words per session ================= */
@@ -38,7 +38,7 @@ reg('flashcards',{title:'Flashcards',render:()=>{
     </div>`;
     }
   }
-  return `${head('Flashcards','Học theo phiên đúng 10 từ · tách biệt với Ôn tập ngắt quãng.',demo)}${body}`;
+  return `${head('Flashcards','Học theo phiên đúng 10 từ · tách biệt với Ôn tập ngắt quãng.',}${body}`;
 }});
 
 export async function flashStart(){
@@ -88,7 +88,7 @@ reg('review',{title:'Ôn tập ngắt quãng',render:()=>{
       :`<p class="mut">Hãy thử tự nhớ nghĩa trước khi mở đáp án.</p><div><button class="btn p" data-act="rrev">Xem đáp án</button></div>`}
     </div>`;
   }
-  return `${head('Ôn tập ngắt quãng','Ôn lại từ đến hạn theo lịch · lưu lịch sử từng lần trả lời.',demo)}${body}`;
+  return `${head('Ôn tập ngắt quãng','Ôn lại từ đến hạn theo lịch · lưu lịch sử từng lần trả lời.',}${body}`;
 }});
 
 export async function reviewStart(){
@@ -122,10 +122,10 @@ const mk=()=>getSession('mocktest')||mkDefault();
 
 reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   const m=mk(),qs=ctx.p5||[],total=m.limit||qs.length;
-  if(!qs.length)return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.',demo)}${empty('Đang nạp ngân hàng câu hỏi…','Nếu không mở được, hãy kiểm tra kết nối hoặc thử lại.','<button class="btn p" data-act="mreload">Tải lại</button>')}`;
+  if(!qs.length)return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.',}${empty('Đang nạp ngân hàng câu hỏi…','Nếu không mở được, hãy kiểm tra kết nối hoặc thử lại.','<button class="btn p" data-act="mreload">Tải lại</button>')}`;
   const rev=m.ph==='review',good=qs.filter((q,i)=>m.ans[i]===q.answerIndex).length;
   if(m.state===states.COMPLETED&&rev){
-    return `${head('Đáp án và giải thích',`Đúng ${good}/${total} · tỷ lệ đúng không phải điểm TOEIC quy đổi.`,demo)}
+    return `${head('Đáp án và giải thích',`Đúng ${good}/${total} · tỷ lệ đúng không phải điểm TOEIC quy đổi.`,}
     <div class="grid split"><section class="card q">
       <div class="sm mut">Câu ${m.cur+1} / ${total}</div><h3 class="wrap">${esc(qs[m.cur].sentence)}</h3>
       ${qs[m.cur].choices.map((o,i)=>`<button class="opt ${i===qs[m.cur].answerIndex?'ok':i===m.ans[m.cur]?'bad':''}" disabled aria-pressed="${m.ans[m.cur]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===qs[m.cur].answerIndex?' ✓ Đáp án đúng':''}</span></button>`).join('')}
@@ -135,10 +135,10 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   }
   if(m.ph==='summary'){
     const nAns=Object.keys(m.ans).length;
-    return `${head('Tóm tắt bài làm','Chưa mở đáp án và giải thích.',demo)}<div class="card stack"><h3>Đã trả lời ${nAns} / ${total} câu</h3><p class="mut">${total-nAns?`Còn ${total-nAns} câu chưa làm sẽ tính là chưa đúng.`:'Bạn đã trả lời tất cả các câu.'}</p><p class="sm mut">Sau khi xác nhận, bạn không thể sửa câu trả lời.</p><div class="row"><button class="btn" data-act="mback">← Quay lại làm bài</button><button class="btn p" data-act="mconfirm">Xác nhận &amp; xem đáp án</button></div></div>`;
+    return `${head('Tóm tắt bài làm','Chưa mở đáp án và giải thích.',}<div class="card stack"><h3>Đã trả lời ${nAns} / ${total} câu</h3><p class="mut">${total-nAns?`Còn ${total-nAns} câu chưa làm sẽ tính là chưa đúng.`:'Bạn đã trả lời tất cả các câu.'}</p><p class="sm mut">Sau khi xác nhận, bạn không thể sửa câu trả lời.</p><div class="row"><button class="btn" data-act="mback">← Quay lại làm bài</button><button class="btn p" data-act="mconfirm">Xác nhận &amp; xem đáp án</button></div></div>`;
   }
   const q=qs[m.cur],nAns=Object.keys(m.ans).length;
-  return `${head('Thi thử TOEIC · Part 5',`Đã trả lời ${nAns}/${total} · đáp án chỉ hiện sau khi bạn nộp và xác nhận.`,demo)}
+  return `${head('Thi thử TOEIC · Part 5',`Đã trả lời ${nAns}/${total} · đáp án chỉ hiện sau khi bạn nộp và xác nhận.`,}
   <div class="grid split"><section class="card q">
     <div class="sm mut">Câu ${m.cur+1} / ${total} ${m.marked[m.cur]?'· <span class="badge">Đánh dấu xem lại</span>':''}</div>
     <h3 class="wrap">${esc(q.sentence)}</h3>
@@ -150,7 +150,7 @@ const qMap=(m,qs,total,rev)=>qs.slice(0,total).map((q,i)=>`<button class="chip $
 
 export async function mockReload(){
   const m=mkDefault();
-  try{ctx.p5=await (await import('../data/loader.js')).practicePart5()}catch{ctx.p5=[]}
+  try{const {practicePart5}=await import('../data/loader.js');const bank=await practicePart5();const excluded=new Set(['p5-sc-688','p5-sc-1403','p5-sc-706',...Array.from({length:100},(_,i)=>'p5-sc-'+(1251+i))]);const seen=new Set();ctx.p5=bank.filter(q=>!excluded.has(q.id)&&['approved','verified'].includes(q.editorialStatus)&&q.mockEligible!==false&&!seen.has(q.sentence.trim().toLowerCase())&&seen.add(q.sentence.trim().toLowerCase())).map(q=>q.id==='p5-sc-1372'?{...q,answerIndex:0}:q)}catch{ctx.p5=[]}
   m.limit=Math.min(MK_SIZE,(ctx.p5||[]).length);
   setSession('mocktest',m);redraw();
 }

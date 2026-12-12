@@ -8,18 +8,10 @@ const read=()=>{const r=location.hash.replace(/^#\/?/,'').split('?')[0];return r
 export const dirty=()=>guards.find(g=>g.dirty());
 export const go=id=>{location.hash='#/'+id};
 async function change(){
-  const to=read(),g=dirty();
-  if(!bypass&&g&&parent(to)!==g.route){
-    history.replaceState(null,'','#/'+cur);
-    if(prompting)return;
-    prompting=true;
-    try{
-      const v=await modal({title:'Bạn đang học dở',html:`<p>${g.label}</p><p class="mut sm">Vị trí hiện tại sẽ không bị mất nếu bạn chọn lưu.</p>`,actions:[{t:'Tiếp tục học',v:'stay',k:'p'},{t:'Lưu và thoát',v:'save'},{t:'Hủy',v:'cancel'}]});
-      if(v==='save'){g.save?.();toast({type:'session',title:'Đã lưu vị trí',msg:g.label.split('.')[0]});bypass=true;location.hash='#/'+to;return}
-      return;
-    }finally{prompting=false}
-  }
-  bypass=false;const prev=cur;cur=to;onChange(to,prev);
+ const to=read(),g=dirty();
+ if(!bypass&&g&&parent(to)!==g.route){history.replaceState(null,'','#/'+cur);if(prompting)return;prompting=true;
+  try{const v=await modal({title:'Bạn đang học dở',html:`<p>${g.label}</p><p class="mut sm">Vị trí hiện tại sẽ được lưu nếu bạn chọn lưu và thoát.</p>`,actions:[{t:'Tiếp tục học',v:'stay',k:'p'},{t:'Lưu và thoát',v:'save'},{t:'Hủy',v:'cancel'}]});if(v==='save'){g.save?.();toast({type:'session',title:'Đã lưu vị trí'});bypass=true;location.hash='#/'+to;return}return}finally{prompting=false}}
+ bypass=false;const prev=cur;cur=to;await onChange(to,prev);
 }
 export const start=cb=>{onChange=cb;addEventListener('hashchange',change);change()};
 addEventListener('beforeunload',e=>{if(dirty()){e.preventDefault();e.returnValue=''}});
