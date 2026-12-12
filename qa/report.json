@@ -1,0 +1,498 @@
+{
+ "320x740": {
+  "profile": "mobile",
+  "issues": [],
+  "layout": {
+   "sb": 0,
+   "bn": true,
+   "menu": false,
+   "tr": "none"
+  },
+  "layout_ok": true,
+  "chat": {
+   "inVp": true,
+   "close": true,
+   "form": true,
+   "navOverlap": false,
+   "w": 304,
+   "h": 560
+  },
+  "chat_reply": true,
+  "chat_close_ok": true,
+  "chat_esc_ok": true,
+  "mini_ok": true,
+  "pad_bottom": true,
+  "toast": {
+   "n": 2,
+   "fab": false,
+   "nav": false,
+   "stack": true,
+   "vp": true
+  },
+  "error_toast_survives_3s": true,
+  "console_errors": [],
+  "sheet": {
+   "open": true,
+   "lock": true,
+   "esc_closes": true,
+   "focus_restored": true,
+   "unlock": true
+  }
+ },
+ "360x800": {
+  "profile": "mobile",
+  "issues": [],
+  "layout": {
+   "sb": 0,
+   "bn": true,
+   "menu": false,
+   "tr": "none"
+  },
+  "layout_ok": true,
+  "chat": {
+   "inVp": true,
+   "close": true,
+   "form": true,
+   "navOverlap": false,
+   "w": 344,
+   "h": 560
+  },
+  "chat_reply": true,
+  "chat_close_ok": true,
+  "chat_esc_ok": true,
+  "mini_ok": true,
+  "pad_bottom": true,
+  "toast": {
+   "n": 2,
+   "fab": false,
+   "nav": false,
+   "stack": true,
+   "vp": true
+  },
+  "error_toast_survives_3s": true,
+  "console_errors": [],
+  "sheet": {
+   "open": true,
+   "lock": true,
+   "esc_closes": true,
+   "focus_restored": true,
+   "unlock": true
+  }
+ },
+ "390x844": {
+  "profile": "mobile",
+  "issues": [],
+  "layout": {
+   "sb": 0,
+   "bn": true,
+   "menu": false,
+   "tr": "none"
+  },
+  "layout_ok": true,
+  "chat": {
+   "inVp": true,
+   "close": true,
+   "form": true,
+   "navOverlap": false,
+   "w": 374,
+   "h": 560
+  },
+  "chat_reply": true,
+  "chat_close_ok": true,
+  "chat_esc_ok": true,
+  "mini_ok": true,
+  "pad_bottom": true,
+  "toast": {
+   "n": 2,
+   "fab": false,
+   "nav": false,
+   "stack": true,
+   "vp": true
+  },
+  "error_toast_survives_3s": true,
+  "console_errors": [],
+  "sheet": {
+   "open": true,
+   "lock": true,
+   "esc_closes": true,
+   "focus_restored": true,
+   "unlock": true
+  }
+ },
+ "430x932": {
+  "profile": "mobile",
+  "issues": [],
+  "layout": {
+   "sb": 0,
+   "bn": true,
+   "menu": false,
+   "tr": "none"
+  },
+  "layout_ok": true,
+  "chat": {
+   "inVp": true,
+   "close": true,
+   "form": true,
+   "navOverlap": false,
+   "w": 388,
+   "h": 560
+  },
+  "chat_reply": true,
+  "chat_close_ok": true,
+  "chat_esc_ok": true,
+  "mini_ok": true,
+  "pad_bottom": true,
+  "toast": {
+   "n": 2,
+   "fab": false,
+   "nav": false,
+   "stack": true,
+   "vp": true
+  },
+  "error_toast_survives_3s": true,
+  "console_errors": [],
+  "sheet": {
+   "open": true,
+   "lock": true,
+   "esc_closes": true,
+   "focus_restored": true,
+   "unlock": true
+  }
+ },
+ "844x390": {
+  "profile": "tablet",
+  "issues": [],
+  "layout": {
+   "sb": 72,
+   "bn": false,
+   "menu": true,
+   "tr": "none"
+  },
+  "layout_ok": true,
+  "chat": {
+   "inVp": true,
+   "close": true,
+   "form": true,
+   "navOverlap": false,
+   "w": 388,
+   "h": 374
+  },
+  "chat_reply": true,
+  "chat_close_ok": true,
+  "chat_esc_ok": true,
+  "mini_ok": true,
+  "pad_bottom": true,
+  "toast": {
+   "n": 2,
+   "fab": false,
+   "nav": false,
+   "stack": true,
+   "vp": true
+  },
+  "error_toast_survives_3s": true,
+  "console_errors": [],
+  "drawer": {
+   "open": true,
+   "backdrop_closes": true
+  }
+ },
+ "932x430": {
+  "profile": "tablet",
+  "issues": [],
+  "layout": {
+   "sb": 72,
+   "bn": false,
+   "menu": true,
+   "tr": "none"
+  },
+  "layout_ok": true,
+  "chat": {
+   "inVp": true,
+   "close": true,
+   "form": true,
+   "navOverlap": false,
+   "w": 388,
+   "h": 414
+  },
+  "chat_reply": true,
+  "chat_close_ok": true,
+  "chat_esc_ok": true,
+  "mini_ok": true,
+  "pad_bottom": true,
+  "toast": {
+   "n": 2,
+   "fab": false,
+   "nav": false,
+   "stack": true,
+   "vp": true
+  },
+  "error_toast_survives_3s": true,
+  "console_errors": [],
+  "drawer": {
+   "open": true,
+   "backdrop_closes": true
+  }
+ },
+ "768x1024": {
+  "profile": "tablet",
+  "issues": [],
+  "layout": {
+   "sb": 72,
+   "bn": false,
+   "menu": true,
+   "tr": "none"
+  },
+  "layout_ok": true,
+  "chat": {
+   "inVp": true,
+   "close": true,
+   "form": true,
+   "navOverlap": false,
+   "w": 388,
+   "h": 560
+  },
+  "chat_reply": true,
+  "chat_close_ok": true,
+  "chat_esc_ok": true,
+  "mini_ok": true,
+  "pad_bottom": true,
+  "toast": {
+   "n": 2,
+   "fab": false,
+   "nav": false,
+   "stack": true,
+   "vp": true
+  },
+  "error_toast_survives_3s": true,
+  "console_errors": [],
+  "drawer": {
+   "open": true,
+   "backdrop_closes": true
+  }
+ },
+ "820x1180": {
+  "profile": "tablet",
+  "issues": [],
+  "layout": {
+   "sb": 72,
+   "bn": false,
+   "menu": true,
+   "tr": "none"
+  },
+  "layout_ok": true,
+  "chat": {
+   "inVp": true,
+   "close": true,
+   "form": true,
+   "navOverlap": false,
+   "w": 388,
+   "h": 560
+  },
+  "chat_reply": true,
+  "chat_close_ok": true,
+  "chat_esc_ok": true,
+  "mini_ok": true,
+  "pad_bottom": true,
+  "toast": {
+   "n": 2,
+   "fab": false,
+   "nav": false,
+   "stack": true,
+   "vp": true
+  },
+  "error_toast_survives_3s": true,
+  "console_errors": [],
+  "drawer": {
+   "open": true,
+   "backdrop_closes": true
+  }
+ },
+ "1180x820": {
+  "profile": "desktop",
+  "issues": [],
+  "layout": {
+   "sb": 232,
+   "bn": false,
+   "menu": false,
+   "tr": "none"
+  },
+  "layout_ok": true,
+  "chat": {
+   "inVp": true,
+   "close": true,
+   "form": true,
+   "navOverlap": false,
+   "w": 388,
+   "h": 560
+  },
+  "chat_reply": true,
+  "chat_close_ok": true,
+  "chat_esc_ok": true,
+  "mini_ok": true,
+  "pad_bottom": true,
+  "toast": {
+   "n": 2,
+   "fab": false,
+   "nav": false,
+   "stack": true,
+   "vp": true
+  },
+  "error_toast_survives_3s": true,
+  "console_errors": [],
+  "collapse_w": 72
+ },
+ "1024x768": {
+  "profile": "desktop",
+  "issues": [],
+  "layout": {
+   "sb": 232,
+   "bn": false,
+   "menu": false,
+   "tr": "none"
+  },
+  "layout_ok": true,
+  "chat": {
+   "inVp": true,
+   "close": true,
+   "form": true,
+   "navOverlap": false,
+   "w": 388,
+   "h": 560
+  },
+  "chat_reply": true,
+  "chat_close_ok": true,
+  "chat_esc_ok": true,
+  "mini_ok": true,
+  "pad_bottom": true,
+  "toast": {
+   "n": 2,
+   "fab": false,
+   "nav": false,
+   "stack": true,
+   "vp": true
+  },
+  "error_toast_survives_3s": true,
+  "console_errors": [],
+  "collapse_w": 72
+ },
+ "1366x768": {
+  "profile": "desktop",
+  "issues": [],
+  "layout": {
+   "sb": 232,
+   "bn": false,
+   "menu": false,
+   "tr": "none"
+  },
+  "layout_ok": true,
+  "chat": {
+   "inVp": true,
+   "close": true,
+   "form": true,
+   "navOverlap": false,
+   "w": 388,
+   "h": 560
+  },
+  "chat_reply": true,
+  "chat_close_ok": true,
+  "chat_esc_ok": true,
+  "mini_ok": true,
+  "pad_bottom": true,
+  "toast": {
+   "n": 2,
+   "fab": false,
+   "nav": false,
+   "stack": true,
+   "vp": true
+  },
+  "error_toast_survives_3s": true,
+  "console_errors": [],
+  "collapse_w": 72
+ },
+ "1440x900": {
+  "profile": "large",
+  "issues": [],
+  "layout": {
+   "sb": 248,
+   "bn": false,
+   "menu": false,
+   "tr": "none"
+  },
+  "layout_ok": true,
+  "chat": {
+   "inVp": true,
+   "close": true,
+   "form": true,
+   "navOverlap": false,
+   "w": 388,
+   "h": 560
+  },
+  "chat_reply": true,
+  "chat_close_ok": true,
+  "chat_esc_ok": true,
+  "mini_ok": true,
+  "pad_bottom": true,
+  "toast": {
+   "n": 2,
+   "fab": false,
+   "nav": false,
+   "stack": true,
+   "vp": true
+  },
+  "error_toast_survives_3s": true,
+  "console_errors": [],
+  "collapse_w": 72
+ },
+ "1920x1080": {
+  "profile": "large",
+  "issues": [],
+  "layout": {
+   "sb": 248,
+   "bn": false,
+   "menu": false,
+   "tr": "none"
+  },
+  "layout_ok": true,
+  "chat": {
+   "inVp": true,
+   "close": true,
+   "form": true,
+   "navOverlap": false,
+   "w": 388,
+   "h": 560
+  },
+  "chat_reply": true,
+  "chat_close_ok": true,
+  "chat_esc_ok": true,
+  "mini_ok": true,
+  "pad_bottom": true,
+  "toast": {
+   "n": 2,
+   "fab": false,
+   "nav": false,
+   "stack": true,
+   "vp": true
+  },
+  "error_toast_survives_3s": true,
+  "console_errors": [],
+  "collapse_w": 72
+ },
+ "behaviours": {
+  "interrupt_dialog": true,
+  "save_and_exit_navigates": true,
+  "resume_position_card2": true,
+  "flashcard_total_10": true,
+  "mock_no_answers_before_confirm": true,
+  "mock_summary_hides_answers": true,
+  "mock_confirm_dialog": true,
+  "mock_reveals_after_confirm": true,
+  "dict_empty_state": true,
+  "dict_results": true,
+  "buddy_hidden": true,
+  "buddy_disabled_persists_reload": true,
+  "reading_no_overflow_long_url": true,
+  "focus_visible_ring": true,
+  "reduced_motion_transitions_off": true,
+  "landscape_chat_fits_when_viewport_shrinks": true
+ }
+}

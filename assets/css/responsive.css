@@ -1,0 +1,21 @@
+/* Mobile 320-599 */
+@media (max-width:599.98px){
+ .shell{grid-template-columns:minmax(0,1fr)}.sb,.btn-rail,.btn-col{display:none}
+ .bn{position:fixed;z-index:30;left:0;right:0;bottom:0;display:flex;background:#fff;border-top:1px solid var(--line);padding:4px calc(4px + var(--safe-r)) var(--safe-b) calc(4px + var(--safe-l))}
+ .bn a,.bn button{flex:1;min-width:0;min-height:var(--nav-h);border:0;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:0;white-space:nowrap;font:inherit;font-size:.6875rem;color:var(--mut);text-decoration:none;cursor:pointer;border-radius:12px;position:relative;transition:color var(--t-std),background var(--t-std)}
+ .bn [aria-current=page],.bn [aria-expanded=true]{color:var(--blue);background:var(--soft)}
+ .bn [aria-current=page]::after{content:"";position:absolute;top:2px;width:20px;height:3px;border-radius:3px;background:var(--blue)}
+ #main{padding-bottom:calc(var(--nav-h) + var(--safe-b) + 96px)}
+ .hdr .who span{display:none}
+}
+/* Tablet 600-1023: compact rail + drawer */
+@media (min-width:600px) and (max-width:1023.98px){.shell,.shell.col{--sb:72px}.shell .lb{opacity:0;pointer-events:none;width:0;overflow:hidden}.shell .gt{height:0;padding:0;overflow:hidden}.btn-col{display:none}}
+@media (min-width:1024px){.btn-rail{display:none}}
+/* tablet+ two-column helpers */
+@media (min-width:768px){.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.span2{grid-column:1/-1}}
+@media (max-width:767.98px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.pane{display:none}}
+@media (max-width:479.98px){.g4{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:1024px){.dash{grid-template-columns:repeat(12,minmax(0,1fr))}.dash>.a7{grid-column:span 7}.dash>.a5{grid-column:span 5}.dash>.a12{grid-column:1/-1}.split{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+@media (min-width:1440px){:root{--sb:248px}#main{max-width:1360px}}
+@media (min-width:1900px){#main{max-width:1520px}}
+@media (max-height:480px){.hdr{min-height:calc(48px + var(--safe-t))}:root{--hdr:48px}#main{padding-bottom:72px}}

@@ -1,0 +1,11 @@
+:root{--bg:#f6f7fa;--surface:#fff;--line:#e5e9f1;--ink:#18243a;--mut:#56647a;--blue:#2653cb;--blue-d:#1f45ad;--soft:#eaf0ff;--navy:#182c54;
+--ok:#1a7f4b;--warn:#8a5300;--err:#b3261e;--sb:232px;--hdr:60px;--nav-h:64px;--vvh:100dvh;
+--safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);--safe-l:env(safe-area-inset-left,0px);--safe-r:env(safe-area-inset-right,0px);
+--t-fast:140ms;--t-std:210ms;--t-panel:280ms;--ease:cubic-bezier(.2,.7,.2,1);
+font:500 1rem/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink)}
+@media (prefers-reduced-motion:reduce){:root{--t-fast:.01ms;--t-std:.01ms;--t-panel:.01ms}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+html[data-anim=off]{--t-fast:.01ms;--t-std:.01ms;--t-panel:.01ms}
+html[data-anim=off] *,html[data-anim=off] *::before,html[data-anim=off] *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+@keyframes fade{from{opacity:0}}@keyframes rise{from{opacity:0;transform:translateY(8px)}}@keyframes pop{from{opacity:0;transform:scale(.97)}}
+@keyframes up{from{transform:translateY(100%)}}@keyframes right{from{transform:translateX(-100%)}}@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes wave{0%,44%,100%{transform:rotate(0)}11%{transform:rotate(-14deg)}21%{transform:rotate(9deg)}31%{transform:rotate(-12deg)}}
