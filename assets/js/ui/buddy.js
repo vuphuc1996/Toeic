@@ -9,7 +9,7 @@ export function openBuddy(){if(!prefs.buddy)return;chat.hidden=false;fab.hidden=
 function shut(focus=true,mini=false){chat.hidden=true;prefs.mini=mini;save();fab.hidden=!prefs.buddy;fab.classList.toggle('mini',prefs.mini);setState('idle');focus&&fab.focus()}
 export function initBuddy(){
   fab=document.createElement('button');fab.className='fab';fab.dataset.state='greeting';fab.setAttribute('aria-label','Mở Robot Buddy');fab.setAttribute('aria-haspopup','dialog');
-  fab.innerHTML=`<span>${mascot(42)}</span><em>Robot Buddy</em>`;
+  fab.innerHTML=mascot(68);
   chat=document.createElement('section');chat.className='chat';chat.hidden=true;chat.setAttribute('role','dialog');chat.setAttribute('aria-label','Robot Buddy');
   chat.innerHTML=`<header><span class="ico">${mascot(30)}</span><div class="grow"><b>Robot Buddy</b><div class="sm mut">Trả lời theo kịch bản, chạy ngoại tuyến</div></div><button class="btn ic" data-a="min" aria-label="Thu nhỏ Robot Buddy">–</button><button class="btn ic" data-a="close" aria-label="Đóng trò chuyện">✕</button></header><div class="conv" role="log" aria-live="polite"></div><form><input class="field" name="q" autocomplete="off" aria-label="Nhập tin nhắn" placeholder="Hỏi về chức năng…" enterkeyhint="send"><button class="btn p" aria-label="Gửi tin nhắn">➤</button></form>`;
   document.body.append(fab,chat);conv=chat.querySelector('.conv');

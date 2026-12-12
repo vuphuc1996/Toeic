@@ -51,14 +51,36 @@ dialog.dlg[open]{display:flex;flex-direction:column}dialog.dlg::backdrop{backgro
 dialog.sheet{margin:auto auto 0;width:100%;max-width:560px;border-radius:22px 22px 0 0;animation:up var(--t-panel) var(--ease)}
 dialog.drawer{margin:0 auto 0 0;height:100dvh;max-height:100dvh;width:min(300px,86vw);border-radius:0 18px 18px 0;animation:right var(--t-panel) var(--ease)}
 .dlg .nv{border:1px solid var(--line)}
-/* buddy */
-.fab{position:fixed;z-index:40;right:calc(16px + var(--safe-r));bottom:calc(20px + var(--safe-b));min-height:56px;padding:4px 10px 4px 4px;border:1px solid #dce5f7;border-radius:19px;background:#fff;box-shadow:0 7px 21px -3px #1a387824;display:flex;align-items:center;gap:6px;cursor:pointer;font:inherit;font-weight:700;font-size:.75rem;color:var(--blue);transition:transform var(--t-std) var(--ease),box-shadow var(--t-std)}
-.fab>span:first-child{width:50px;height:48px;border-radius:14px;background:#edf3ff;display:grid;place-items:center}.fab.mini{padding:4px}.fab.mini em{display:none}.fab em{font-style:normal}.fab[hidden],.chat[hidden]{display:none}
-.fab:active{transform:scale(.96)}
+/* buddy — standalone robot character, with no visible button/card/container */
+.fab{
+ position:fixed;z-index:40;right:calc(18px + var(--safe-r));bottom:calc(18px + var(--safe-b));
+ width:78px;height:78px;min-width:44px;min-height:44px;margin:0;padding:0;
+ display:grid;place-items:center;overflow:visible;
+ border:0;border-radius:0;background:transparent;box-shadow:none;
+ color:inherit;font:inherit;line-height:0;cursor:pointer;
+ appearance:none;-webkit-appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;
+ transition:transform var(--t-std) var(--ease)
+}
+.fab svg{display:block;width:70px;height:auto;max-width:none;overflow:visible;transform-origin:center;
+ filter:drop-shadow(0 2px 2px #14264d22);
+ transition:transform var(--t-std) var(--ease),filter var(--t-std) var(--ease)}
+@media(hover:hover){.fab:hover{transform:translateY(-3px)}}
+.fab[data-state=greeting] .arm,.fab[data-state=done] .arm{animation:wave 2s ease-in-out 2}
+.fab.mini svg{width:56px}
+.fab:focus-visible{outline:0}
+.fab:focus-visible svg{filter:drop-shadow(0 0 2px #2653cb) drop-shadow(0 0 5px #7aa2ff)}
+.fab:active{transform:scale(.95)}
+.fab[hidden],.chat[hidden]{display:none}
 .chat{position:fixed;z-index:45;right:calc(16px + var(--safe-r));bottom:calc(20px + var(--safe-b));width:min(388px,calc(100vw - 16px - var(--safe-l) - var(--safe-r)));height:min(560px,calc(var(--vvh) - 28px - var(--safe-t) - var(--safe-b)));display:flex;flex-direction:column;background:#fff;border:1px solid #e0e7f4;border-radius:22px;box-shadow:0 14px 38px -6px #14264d2e;overflow:hidden;animation:pop var(--t-std) var(--ease)}
 .chat>header{flex:none;display:flex;align-items:center;gap:10px;padding:10px 8px 10px 14px;background:#eef3ff;min-height:68px}.chat>header .grow{line-height:1.3}
 .chat .conv{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:12px 14px;display:flex;flex-direction:column;gap:10px}
 .msg{background:#edf3ff;border-radius:14px;padding:10px 12px;overflow-wrap:anywhere;max-width:92%}.msg.me{align-self:flex-end;background:var(--blue);color:#fff}
 .chat form{flex:none;display:flex;gap:8px;padding:10px 12px calc(10px + var(--safe-b) * 0);border-top:1px solid var(--line);background:#fff}
-@media (max-width:599.98px){.fab em{display:none}.fab{padding:4px}.fab,.chat{bottom:calc(var(--nav-h) + var(--safe-b) + 12px)}.chat{right:calc(8px + var(--safe-r));height:min(560px,calc(var(--vvh) - var(--nav-h) - var(--safe-b) - var(--safe-t) - 24px))}.kb .chat{bottom:8px;height:calc(var(--vvh) - 16px)}}
-@media (max-height:480px) and (min-width:600px){.chat{bottom:8px;height:calc(var(--vvh) - 16px)}.fab{bottom:8px}}
+@media(max-width:599.98px){
+ .fab{width:70px;height:70px;right:calc(8px + var(--safe-r));bottom:calc(var(--nav-h) + var(--safe-b) + 12px)}
+ .fab svg{width:62px}
+ .fab.mini svg{width:52px}
+ .chat{right:calc(8px + var(--safe-r));bottom:calc(var(--nav-h) + var(--safe-b) + 12px);height:min(560px,calc(var(--vvh) - var(--nav-h) - var(--safe-b) - var(--safe-t) - 24px))}
+ .kb .chat{bottom:8px;height:calc(var(--vvh) - 16px)}
+}
+@media(max-height:480px) and (min-width:600px){.chat{bottom:8px;height:calc(var(--vvh) - 16px)}.fab{bottom:8px}}
