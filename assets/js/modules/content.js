@@ -5,7 +5,7 @@ import {esc,prefs} from '../ui/util.js';
 import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
 import {grammarLessons,listeningLibrary,readingLibrary,loadJSON} from '../data/loader.js';
-import {head,chips,bar,speakWord,stopSpeak,empty,loading,badData,lnk} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,loading,badData,lnk} from './shared.js';
 import {getSession,setSession,states} from './sessions.js';
 import {ctx,redraw} from './screens.js';
 import {logMinutes} from '../data/progress.js';
@@ -88,9 +88,10 @@ reg('listening',{title:'Nghe hiểu',render:()=>{
   <div class="stack">
     ${chips('Part',['Part 1','Part 2','Part 3','Part 4'],L.part,'lpart')}
     <div class="row sp"><button class="btn" data-act="lprev" ${L.idx?'':'disabled'}>← Bài trước</button><span class="sm mut">Bài ${L.idx+1}/${items.length} · ${esc(it.topic||'')}</span><button class="btn" data-act="lnext" ${L.idx<items.length-1?'':'disabled'}>Bài sau →</button></div>
-    <section class="card stack" aria-label="Trình phát"><div class="row sp"><h3 class="wrap">${esc(it.title)}</h3><span class="badge">${esc(it.level||'')}</span></div>
+    <section class="card stack" aria-label="Trình phát"><div class="row sp"><div class="grow"><h3 class="wrap">${esc(it.title)}</h3><button class="btn sm" data-act="ltitle">🔊 Nghe tiêu đề</button></div><span class="badge">${esc(it.level||'')}</span></div>
     ${img}
-    <div class="row"><button class="btn p" data-act="lplay" aria-pressed="${L.playing}">${L.playing?'■ Dừng':'▶ Phát'}</button><button class="btn" data-act="lreplay">↻ Nghe lại từ đầu</button></div>
+    <div class="row"><button class="btn p" data-act="lplay" aria-pressed="${L.playing}">${L.playing?'■ Dừng':'▶ Phát toàn bài · có ngắt nghỉ'}</button><button class="btn" data-act="lreplay">↻ Nghe lại từ đầu</button></div>
+    <div class="stack sm" style="gap:7px"><b>Từng lượt thoại</b>${segs.map((s,i)=>`<div class="row sp item"><span class="grow wrap"><b>${esc(s.speaker||'')}</b><small>${esc(s.text)}</small></span><button class="btn sm" data-act="lseg" data-arg="${i}">▶ Nghe lượt này</button></div>`).join('')}</div>
     <div><div class="sm mut" style="margin-bottom:6px">Tốc độ đọc</div>${chips('Tốc độ',['0.8×','1×','1.2×'],L.rate+'×','lrate')}</div>
     <details><summary class="btn" style="display:inline-flex">Hiện transcript</summary><p class="wrap" style="margin-top:10px;white-space:pre-line">${esc(transcript)}</p>${it.transcriptTranslation?`<p class="mut sm wrap" style="white-space:pre-line">${esc(it.transcriptTranslation)}</p>`:''}</details></section>
     ${listeningQ(it)}
@@ -100,23 +101,32 @@ function listeningQ(it){
   const qs=it.questions||[];if(!qs.length)return '';
   const q=qs[Math.min(L.qi,qs.length-1)],rev=L.confirmed;
   return `<section class="card stack" aria-label="Câu hỏi">${qs.map((_,i)=>`<button class="chip ${L.answered[i]!==undefined?'done':''}" data-act="lqi" data-arg="${i}" aria-pressed="${i===L.qi}">Câu ${i+1}${L.answered[i]!==undefined?' ✓':''}</button>`).join('')}
-  <h3 class="wrap">${esc(q.question)}</h3>
+  <div class="row sp"><h3 class="wrap">${esc(q.question)}</h3><button class="btn sm" data-act="lquestion">🔊 Nghe câu hỏi</button></div>
   ${q.choices.map((o,i)=>rev
-    ?`<button class="opt ${i===q.answerIndex?'ok':i===L.answered[L.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===q.answerIndex?' ✓ Đáp án đúng':''}</span></button>`
-    :`<button class="opt ${L.answered[L.qi]===i?'sel':''}" data-act="lans" data-arg="${i}" aria-pressed="${L.answered[L.qi]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}</span></button>`).join('')}
-  ${rev?`<div class="card tint sm"><b>Giải thích</b> ${esc(q.explanation||'')}</div>`:''}
+    ?`<div class="row sp"><button class="opt grow ${i===q.answerIndex?'ok':i===L.answered[L.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===q.answerIndex?' ✓ Đáp án đúng':''}</span></button><button class="btn sm" data-act="lchoice" data-arg="${i}">🔊</button></div>`
+    :`<div class="row sp"><button class="opt grow ${L.answered[L.qi]===i?'sel':''}" data-act="lans" data-arg="${i}" aria-pressed="${L.answered[L.qi]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}</span></button><button class="btn sm" data-act="lchoice" data-arg="${i}">🔊</button></div>`).join('')}
+  ${rev?`<div class="card tint sm"><div class="row sp"><b>Giải thích</b><button class="btn sm" data-act="lexplain">🔊 Nghe giải thích</button></div> ${esc(q.explanation||'')}</div>`:''}
   <div class="row">${rev?'':`<button class="btn p" data-act="lconfirm" ${L.answered[L.qi]===undefined?'disabled':''}>Kiểm tra đáp án</button>`}<button class="btn" data-act="lnqi" ${L.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
   <p class="sm mut">Đáp án và giải thích chỉ mở sau khi bạn chọn và xác nhận.</p></section>`;
 }
-export function listeningPlay(){
-  if(!L.items)return;
-  const it=L.items.filter(x=>x.part===L.part)[L.idx];
-  if(L.playing){stopSpeak();L.playing=false;redraw();return}
-  const text=(it.segments||[]).map(s=>s.text).join(' ');
-  const ok=speakWord(text,L.rate,{onDone:()=>{L.playing=false;if(ctx.cur==='listening')redraw()},onErr:()=>{L.playing=false;if(ctx.cur==='listening')redraw()}});
-  L.playing=!!ok;redraw();
+function currentListening(){return L.items?.filter(x=>x.part===L.part)[L.idx]}
+function listeningQueue(parts){
+ L.playing=true;redraw();
+ const ok=speakSequence(parts,L.rate,{pauseMs:900,onDone:()=>{L.playing=false;if(ctx.cur==='listening')redraw()},onErr:()=>{L.playing=false;if(ctx.cur==='listening')redraw()}});
+ if(!ok){L.playing=false;redraw()}
 }
-export function listeningReplay(){stopSpeak();L.playing=false;setTimeout(()=>listeningPlay(),150)}
+function listeningReadOne(text,lang='en-US'){stopSpeak();L.playing=false;redraw();if(text)speakWord(text,L.rate,{lang})}
+export function listeningPlay(){
+ const it=currentListening();if(!it)return;
+ if(L.playing){stopSpeak();L.playing=false;redraw();return}
+ listeningQueue((it.segments||[]).flatMap(s=>String(s.text||'').split(/(?<=[.!?])\\s+/).filter(Boolean)));
+}
+export function listeningReplay(){stopSpeak();L.playing=false;listeningPlay()}
+export function listeningSpeakTitle(){listeningReadOne(currentListening()?.title)}
+export function listeningSpeakSegment(i){const t=currentListening()?.segments?.[+i]?.text;listeningQueue(String(t||'').split(/(?<=[.!?])\\s+/).filter(Boolean))}
+export function listeningSpeakQuestion(){listeningReadOne(currentListening()?.questions?.[L.qi]?.question)}
+export function listeningSpeakChoice(i){const t=currentListening()?.questions?.[L.qi]?.choices?.[+i];listeningReadOne(t?('Option '+String.fromCharCode(65+(+i))+'. '+t):'')}
+export function listeningSpeakExplanation(){listeningReadOne(currentListening()?.questions?.[L.qi]?.explanation,'vi-VN')}
 export function listeningPart(v){stopSpeak();L.playing=false;L.part=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;redraw()}
 export function listeningNav(d){stopSpeak();L.playing=false;L.idx+=d;L.qi=0;L.answered={};L.confirmed=false;redraw()}
 export function listeningRate(v){L.rate=parseFloat(v);redraw()}
@@ -140,11 +150,11 @@ reg('reading',{title:'Đọc hiểu',render:()=>{
   <div class="stack">
     ${chips('Part đọc',['Part 5','Part 6','Part 7'],RD.part,'rpart')}
     ${it?`<div class="row sp"><button class="btn" data-act="rdprev" ${RD.idx?'':'disabled'}>← Bài trước</button><span class="sm mut">Bài ${RD.idx+1}/${items.length} · ${esc(it.topic||'')} · ${it.wordCount||'?'} từ</span><button class="btn" data-act="rdnext" ${RD.idx<items.length-1?'':'disabled'}>Bài sau →</button></div>
-    <article class="card prose wrap"><h3 class="wrap">${esc(it.title)}</h3>${(it.documents||[]).length?it.documents.map(d=>`<div style="margin-top:10px"><p class="sm mut">${esc(d.label||d.type||'')}</p><p style="white-space:pre-line" class="wrap">${esc(d.text||d.content||'')}</p></div>`).join(''):it.passage?`<p style="white-space:pre-line;margin-top:10px">${esc(it.passage)}</p>`:''}${it.translation?`<details><summary class="btn sm" style="display:inline-flex;margin-top:10px">Xem dịch tham khảo</summary><p class="mut sm" style="white-space:pre-line;margin-top:8px">${esc(it.translation)}</p></details>`:''}</article>
+    <article class="card prose wrap"><div class="row sp"><h3 class="wrap">${esc(it.title)}</h3><button class="btn sm" data-act="rdtitle">🔊 Nghe tiêu đề</button></div>${(it.documents||[]).length?it.documents.map((d,i)=>`<div style="margin-top:10px"><p class="sm mut">${esc(d.label||d.type||'')}</p><div class="row sp"><p style="white-space:pre-line" class="wrap grow">${esc(d.text||d.content||'')}</p><button class="btn sm" data-act="rddoc" data-arg="${i}">🔊 Nghe đoạn này</button></div></div>`).join(''):it.passage?`<div class="row sp"><p style="white-space:pre-line;margin-top:10px" class="grow">${esc(it.passage)}</p><button class="btn sm" data-act="rdpassage">🔊 Nghe bài đọc</button></div>`:''}${it.translation?`<details><summary class="btn sm" style="display:inline-flex;margin-top:10px">Xem dịch tham khảo</summary><p class="mut sm" style="white-space:pre-line;margin-top:8px">${esc(it.translation)}</p></details>`:''}</article>
     ${qs.length&&q?`<section class="card stack" aria-label="Câu hỏi đọc"><div class="chips">${qs.map((_,i)=>`<button class="chip ${RD.answered[i]!==undefined?'done':''}" data-act="rdqi" data-arg="${i}" aria-pressed="${i===RD.qi}">Câu ${i+1}${RD.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
-    <h3 class="wrap">${esc(q.question)}</h3>
-    ${q.choices.map((o,i)=>rev?`<button class="opt ${i===q.answerIndex?'ok':i===RD.answered[RD.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===q.answerIndex?' ✓ Đáp án đúng':''}</span></button>`:`<button class="opt ${RD.answered[RD.qi]===i?'sel':''}" data-act="rdans" data-arg="${i}" aria-pressed="${RD.answered[RD.qi]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}</span></button>`).join('')}
-    ${rev?`<div class="card tint sm"><b>Giải thích</b> ${esc(q.explanation||'')}</div>`:''}
+    <div class="row sp"><h3 class="wrap">${esc(q.question)}</h3><button class="btn sm" data-act="rdquestion">🔊 Nghe câu hỏi</button></div>
+    ${q.choices.map((o,i)=>rev?`<div class="row sp"><button class="opt grow ${i===q.answerIndex?'ok':i===RD.answered[RD.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===q.answerIndex?' ✓ Đáp án đúng':''}</span></button><button class="btn sm" data-act="rdchoice" data-arg="${i}">🔊</button></div>`:`<div class="row sp"><button class="opt grow ${RD.answered[RD.qi]===i?'sel':''}" data-act="rdans" data-arg="${i}" aria-pressed="${RD.answered[RD.qi]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}</span></button><button class="btn sm" data-act="rdchoice" data-arg="${i}">🔊</button></div>`).join('')}
+    ${rev?`<div class="card tint sm"><div class="row sp"><b>Giải thích</b><button class="btn sm" data-act="rdexplain">🔊 Nghe giải thích</button></div> ${esc(q.explanation||'')}</div>`:''}
     <div class="row">${rev?'':`<button class="btn p" data-act="rdconfirm" ${RD.answered[RD.qi]===undefined?'disabled':''}>Kiểm tra đáp án</button>`}<button class="btn" data-act="rdnqi" ${RD.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
     <p class="sm mut">Đáp án và giải thích chỉ mở sau khi bạn chọn và xác nhận.</p></section>`:''}`:empty('Không có bài đọc ở Part này','Chọn Part khác.')}
   </div>`;
@@ -154,6 +164,15 @@ export const readingNav=d=>{RD.idx+=d;RD.qi=0;RD.answered={};RD.confirmed=false;
 export const readingAns=a=>{RD.answered[RD.qi]=+a;redraw()};
 export const readingQi=i=>{RD.qi=+i;redraw()};
 export const readingConfirm=()=>{RD.confirmed=true;redraw()};
+const currentReading=()=>RD.items?.filter(x=>(x.part||'Part 5')===RD.part)[RD.idx];
+function readingReadOne(text,lang='en-US'){stopSpeak();if(text)speakWord(text,1,{lang})}
+function readingReadParts(text){const parts=String(text||'').split(/(?<=[.!?])\\s+/).filter(Boolean);stopSpeak();if(parts.length)speakSequence(parts,1,{pauseMs:900})}
+export function readingSpeakTitle(){readingReadOne(currentReading()?.title)}
+export function readingSpeakDocument(i){const d=currentReading()?.documents?.[+i];readingReadParts(d?.text||d?.content)}
+export function readingSpeakPassage(){readingReadParts(currentReading()?.passage)}
+export function readingSpeakQuestion(){readingReadOne(currentReading()?.questions?.[RD.qi]?.question)}
+export function readingSpeakChoice(i){const t=currentReading()?.questions?.[RD.qi]?.choices?.[+i];readingReadOne(t?('Option '+String.fromCharCode(65+(+i))+'. '+t):'')}
+export function readingSpeakExplanation(){readingReadOne(currentReading()?.questions?.[RD.qi]?.explanation,'vi-VN')}
 
 /* ================= Speaking — real device capabilities only ================= */
 const SP={rec:null,recording:false,url:null,level:null,denied:false};

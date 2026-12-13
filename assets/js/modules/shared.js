@@ -13,18 +13,39 @@ export const badData=(t,m)=>`<div class="empty card" role="alert"><span class="i
 export const lnk=(r,t,c='')=>`<a class="btn ${c}" href="#/${r}">${esc(t)}</a>`;
 
 let tok=0;
-export function speakWord(text,rate=1,{onDone,onErr}={}){
+export function speakWord(text,rate=1,{onDone,onErr,lang='en-US'}={}){
   const cur=++tok;
   if(!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance==='undefined'){
     onErr?.();toast({type:'error',title:'Không đọc được',msg:'Thiết bị này không hỗ trợ đọc thành tiếng.'});return false;
   }
   try{speechSynthesis.cancel()}catch{}
-  const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=rate;
+  const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate;
   u.onend=()=>{if(cur===tok)onDone?.()};
   u.onerror=e=>{if(cur===tok)onErr?.(e)};
   try{speechSynthesis.speak(u);return true}catch(e){if(cur===tok)onErr?.(e);return false}
 }
-export const stopSpeak=()=>{tok++;try{speechSynthesis?.cancel()}catch{}}; 
+let speechPauseTimer=null;
+export function speakSequence(parts,rate=1,{pauseMs=800,onDone,onErr,lang='en-US'}={}){
+ const queue=(Array.isArray(parts)?parts:[parts]).map(x=>String(x??'').trim()).filter(Boolean);
+ const cur=++tok;
+ if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}
+ if(!queue.length){onDone?.();return false}
+ if(!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance==='undefined'){
+  onErr?.();toast({type:'error',title:'Không đọc được',msg:'Thiết bị này không hỗ trợ đọc thành tiếng.'});return false;
+ }
+ try{speechSynthesis.cancel()}catch{}
+ let i=0;
+ const next=()=>{
+  if(cur!==tok)return;
+  if(i>=queue.length){onDone?.();return}
+  const u=new SpeechSynthesisUtterance(queue[i++]);u.lang=lang;u.rate=rate;
+  u.onend=()=>{if(cur!==tok)return;if(i<queue.length)speechPauseTimer=setTimeout(()=>{speechPauseTimer=null;next()},pauseMs);else onDone?.()};
+  u.onerror=e=>{if(cur===tok){if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}onErr?.(e)}};
+  try{speechSynthesis.speak(u)}catch(e){if(cur===tok)onErr?.(e)}
+ };
+ next();return true;
+}
+export const stopSpeak=()=>{tok++;if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}try{speechSynthesis?.cancel()}catch{}}; 
 
 export function wordListItem(w,selectedId){
   const s0=w.senses?.[0]||{};
