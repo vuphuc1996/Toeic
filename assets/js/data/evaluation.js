@@ -1,31 +1,50 @@
-// Grounded skill progress & reference evaluation (separates activity from ungraded skills).
+// Grounded skill progress & reference evaluation (separates scored L/R from ungraded W/S self-practice).
 const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
 const round5=n=>Math.max(5,Math.min(495,Math.round(n/5)*5));
 
+function summarizeEntries(entries){
+  let correct=0,total=0;
+  for(const e of entries){
+    const t=Number(e?.total)||0;
+    const c=Math.min(t,Math.max(0,Number(e?.correct)||0));
+    correct+=c;
+    total+=t;
+  }
+  const wrong=Math.max(0,total-correct);
+  const accuracyPct=total>0?Math.round((correct/total)*100):null;
+  return {count:entries.length,correct,wrong,total,accuracyPct};
+}
+
 function gradedStatus(scorePct, count){
-  if(!count)return {key:'none',label:'Không có dữ liệu',badgeCls:'badge'};
-  if(scorePct===null)return {key:'progress',label:`Đang tiến hành (${count} bài)`,badgeCls:'badge badge-warn'};
-  return {key:'ready',label:'Có dữ liệu',badgeCls:'badge badge-ok'};
+  if(!count)return {key:'none',label:'Chưa có dữ liệu',badgeCls:'badge'};
+  if(scorePct===null)return {key:'insufficient',label:`Chưa đủ dữ liệu (${count}/2 bài)`,badgeCls:'badge badge-warn'};
+  return {key:'ready',label:'Đã chấm điểm',badgeCls:'badge badge-ok'};
+}
+
+function practiceStatus(count){
+  if(!count)return {key:'none',label:'Chưa có dữ liệu luyện tập',badgeCls:'badge'};
+  return {key:'active',label:'Đã có hoạt động tự luyện',badgeCls:'badge badge-ok'};
 }
 
 export function computeEvaluation(progress={}, sessions={}){
   const p=progress||{};
   const lEntries=Object.values(p.listeningScore||{});
+  const lSum=summarizeEntries(lEntries);
   const lAcc=lEntries.length?lEntries.reduce((s,x)=>s+(x.total?x.correct/x.total:0),0)/lEntries.length:0;
   const L=lEntries.length>=2?Math.round((lAcc*0.8+clamp(lEntries.length/12,0,1)*0.2)*100):null;
 
-  const rEntries=[...Object.values(p.readingScore||{}),...Object.values(p.grammarScore||{})];
+  // Reading (R) must use pure Reading passages only; keep Grammar & Mock counts separate.
+  const rEntries=Object.values(p.readingScore||{});
+  const rSum=summarizeEntries(rEntries);
   const rAcc=rEntries.length?rEntries.reduce((s,x)=>s+(x.total?x.correct/x.total:0),0)/rEntries.length:0;
-  const mh=p.mockHistory||[];
-  const mAcc=mh.length?mh.slice(0,5).reduce((s,x)=>s+(x.total?x.good/x.total:0),0)/Math.min(5,mh.length):0;
-  const rCount=rEntries.length+mh.length;
-  const rBase=rEntries.length&&mh.length?(rAcc*0.6+mAcc*0.4):rEntries.length?rAcc:mh.length?mAcc:0;
-  const R=rCount>=2?Math.round((rBase*0.8+clamp(rCount/16,0,1)*0.2)*100):null;
+  const R=rEntries.length>=2?Math.round((rAcc*0.8+clamp(rEntries.length/12,0,1)*0.2)*100):null;
 
+  const gEntries=Object.values(p.grammarScore||{});
+  const mh=p.mockHistory||[];
   const drafts=Object.values(sessions?.writing?.drafts||{}).filter(d=>String(d?.txt||'').trim().length>0);
   const spCount=Object.keys(p.speakingDone||{}).length;
 
-  const enoughForRef=(lEntries.length>=3)&&(rCount>=3)&&L!==null&&R!==null;
+  const enoughForRef=(lEntries.length>=3)&&(rEntries.length>=3)&&L!==null&&R!==null;
   const lrAvg=enoughForRef?Math.round((L+R)/2):null;
   const cefr=!enoughForRef?'Chưa đủ dữ liệu':lrAvg>=85?'C1':lrAvg>=70?'B2':lrAvg>=50?'B1':lrAvg>=35?'A2':lrAvg>=15?'A1':'PRE-A1';
   const toeicL=enoughForRef?round5(L/100*495):null;
@@ -35,16 +54,22 @@ export function computeEvaluation(progress={}, sessions={}){
   return {
     enoughForRef,
     skills:{L,R,W:drafts.length,S:spCount},
+    details:{
+      L:{...lSum,scorePct:L},
+      R:{...rSum,scorePct:R,grammarCount:gEntries.length,mockCount:mh.length},
+      W:{count:drafts.length,ungraded:true},
+      S:{count:spCount,ungraded:true}
+    },
     status:{
       L:gradedStatus(L,lEntries.length),
-      R:gradedStatus(R,rCount),
-      W:{key:'ungraded',label:'Chưa hỗ trợ đánh giá tự động',badgeCls:'badge'},
-      S:{key:'ungraded',label:'Chưa hỗ trợ đánh giá tự động',badgeCls:'badge'}
+      R:gradedStatus(R,rEntries.length),
+      W:practiceStatus(drafts.length),
+      S:practiceStatus(spCount)
     },
     lrAvg,
     cefr,
     toeic:{l:toeicL,r:toeicR,total:toeicTotal},
-    counts:{l:lEntries.length,r:rCount,rEntries:rEntries.length,w:drafts.length,s:spCount,mock:mh.length}
+    counts:{l:lEntries.length,r:rEntries.length,grammar:gEntries.length,w:drafts.length,s:spCount,mock:mh.length}
   };
 }
 

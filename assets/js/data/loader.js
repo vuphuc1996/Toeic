@@ -4,7 +4,15 @@ async function cached(path,small){
   if(mem[path])return mem[path];
   const sk='tw.cache:'+path;
   if(small){try{const s=sessionStorage.getItem(sk);if(s){const j=JSON.parse(s);mem[path]=j;return j}}catch{}}
-  const r=await fetch(path,{cache:'force-cache'});
+  let r;
+  try{
+    r=await fetch(path,{cache:'force-cache'});
+  }catch(e){
+    if(typeof navigator!=='undefined'&&!navigator.onLine){
+      throw new Error('Bạn đang ngoại tuyến và dữ liệu này ('+path+') chưa được tải trước trên thiết bị. Hãy kết nối mạng một lần để nạp nội dung.');
+    }
+    throw e;
+  }
   if(!r.ok)throw new Error('HTTP '+r.status+' — '+path);
   const j=await r.json();
   if(small){try{const s=JSON.stringify(j);if(s.length<CACHE_MAX)sessionStorage.setItem(sk,s)}catch{}}

@@ -423,10 +423,19 @@ async function finalizeMock(m){
   const qs=(ctx.p5||[]).slice(0,m.limit||20);
   const nextProgress=JSON.parse(JSON.stringify(ctx.progress||{}));
   nextProgress.p5Wrong=nextProgress.p5Wrong||{};
+  nextProgress.mockWrong=nextProgress.mockWrong||{};
   let good=0;
   qs.forEach((q,i)=>{
-    if(m.ans[i]===q.answerIndex){good++;if(q.id&&nextProgress.p5Wrong[q.id])delete nextProgress.p5Wrong[q.id]}
-    else if(q.id&&m.ans[i]!==undefined){nextProgress.p5Wrong[q.id]=Date.now()}
+    const isP5=q._part==='Part 5'&&!/^listening:|^reading:/i.test(String(q.id||''));
+    const wKey=String(q.id||q._key||'');
+    if(m.ans[i]===q.answerIndex){
+      good++;
+      if(isP5&&wKey&&nextProgress.p5Wrong[wKey])delete nextProgress.p5Wrong[wKey];
+      if(!isP5&&q._key&&nextProgress.mockWrong[q._key])delete nextProgress.mockWrong[q._key];
+    }else if(wKey&&m.ans[i]!==undefined){
+      if(isP5)nextProgress.p5Wrong[wKey]=Date.now();
+      else nextProgress.mockWrong[q._key||wKey]=Date.now();
+    }
   });
   const durationSec=Math.round(curElapsedMs(m)/1000);
   nextProgress.mockHistory=nextProgress.mockHistory||[];

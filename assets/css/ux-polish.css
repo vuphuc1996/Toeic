@@ -211,7 +211,7 @@ body{
   :root{--nav-h:66px;--hdr:56px}
   .hdr{padding-inline:12px;gap:7px}
   .hdr h2{font-size:.9rem}
-  #main{padding:20px 14px 24px}
+  #main{padding:20px 14px calc(var(--nav-h) + var(--safe-b) + 96px)}
   .page-h{margin-bottom:17px}
   .page-h h1{font-size:1.55rem}
   .grid{gap:13px}

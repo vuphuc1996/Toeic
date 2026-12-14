@@ -21,6 +21,17 @@
       "navOverlap": false
     }
   },
+  "375x812": {
+    "profile": "mobile",
+    "issues": [],
+    "console_errors": [],
+    "chat": {
+      "inVp": true,
+      "close": true,
+      "form": true,
+      "navOverlap": false
+    }
+  },
   "390x844": {
     "profile": "mobile",
     "issues": [],
@@ -158,21 +169,23 @@
     "root_onboarding_once": true,
     "root_pwa_ui_and_guide": true,
     "root_dashboard_eval": true,
+    "root_scroll_reset_on_nav": true,
     "root_grammar_formula_ui": true,
     "root_reading_part6_blanks": true,
-    "root_listening_directions_seq": true,
+    "root_listening_tts_and_pause_resume": true,
     "root_flashcard_10_resume": true,
-    "root_mocktest_quiet_and_flow": true,
+    "root_mocktest_buddy_lock_and_flow": true,
     "root_buddy_report_and_identity": true,
     "subpath_Toeic_viewport_zoom_enabled": true,
     "subpath_Toeic_onboarding_once": true,
     "subpath_Toeic_pwa_ui_and_guide": true,
     "subpath_Toeic_dashboard_eval": true,
+    "subpath_Toeic_scroll_reset_on_nav": true,
     "subpath_Toeic_grammar_formula_ui": true,
     "subpath_Toeic_reading_part6_blanks": true,
-    "subpath_Toeic_listening_directions_seq": true,
+    "subpath_Toeic_listening_tts_and_pause_resume": true,
     "subpath_Toeic_flashcard_10_resume": true,
-    "subpath_Toeic_mocktest_quiet_and_flow": true,
+    "subpath_Toeic_mocktest_buddy_lock_and_flow": true,
     "subpath_Toeic_buddy_report_and_identity": true,
     "subpath_Toeic_offline_no_http_cache": true,
     "ios_safari_pwa_guide_modal": true,

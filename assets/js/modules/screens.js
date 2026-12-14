@@ -13,7 +13,7 @@ import {computeEvaluation,evaluateBadges} from '../data/evaluation.js';
 import {SESSION_KEY,exportAllStore,restoreAllStore} from '../data/store.js';
 import {initSessions,getSessions,flushSessions,clearSessionMirror} from './sessions.js';
 import {dictTab,dictLoad,dictTopics,dictQuery,dictFilter,dictFilterToggle,dictPick,dictPage,dictReset,dictAddReview,dictState} from './dictionary.js';
-import {roadmapLoad,roadmapTab,roadmapLevel,roadmapToggle,roadmapSelect,roadmapAns,foundSub,foundNav,foundAns,placementAns,placementSubmit,placementReset,grammarLoad,grammarTab,grammarCategory,grammarSelect,grammarQuery,grammarClear,grammarDone,grammarAns,listeningLoad,listeningPlay,listeningReplay,listeningTodo,listeningPart,listeningJump,listeningNav,listeningRate,listeningTab,listeningDir,listeningAns,listeningQi,listeningConfirm,listeningNextQi,listeningStop,listeningSpeakTitle,listeningSpeakSegment,listeningSpeakQuestion,listeningSpeakChoice,listeningSpeakExplanation,readingLoad,readingTodo,readingPart,readingJump,readingNav,readingAns,readingQi,readingTab,readingConfirm,readingNextQi,readingSpeakTitle,readingSpeakDocument,readingSpeakPassage,readingSpeakQuestion,readingSpeakChoice,readingSpeakExplanation,speakingLoad,speakingSelect,speakingStart,speakingStop,speakingClear,writingLoad,writingDirty,writingSaveGuard,writingSelect,writingInput,writingSave,writingRestore,writingClear,contentStats,contentAiPayload} from './content.js';
+import {roadmapLoad,roadmapTab,roadmapLevel,roadmapToggle,roadmapSelect,roadmapAns,foundSub,foundNav,foundAns,placementAns,placementSubmit,placementReset,grammarLoad,grammarTab,grammarCategory,grammarSelect,grammarQuery,grammarClear,grammarDone,grammarAns,listeningLoad,listeningPlay,listeningPause,listeningReplay,listeningTodo,listeningPart,listeningJump,listeningNav,listeningRate,listeningTab,listeningDir,listeningAns,listeningQi,listeningConfirm,listeningNextQi,listeningStop,listeningSpeakTitle,listeningSpeakSegment,listeningSpeakQuestion,listeningSpeakChoice,listeningSpeakExplanation,readingLoad,readingTodo,readingPart,readingJump,readingNav,readingAns,readingQi,readingTab,readingConfirm,readingNextQi,readingSpeakTitle,readingSpeakDocument,readingSpeakPassage,readingSpeakQuestion,readingSpeakChoice,readingSpeakExplanation,speakingLoad,speakingSelect,speakingStart,speakingStop,speakingClear,writingLoad,writingDirty,writingSaveGuard,writingSelect,writingInput,writingSave,writingRestore,writingClear,contentStats,contentAiPayload} from './content.js';
 import {flashTopic,flashCefr,flashStart,flashFlip,flashNext,flashPause,flashResume,reviewStart,reviewReveal,reviewNext,reviewDone,reviewPause,mockMode,mockReload,mockStart,mockAns,mockGo,mockPrev,mockNext,mockMark,mockSubmit,mockBack,mockConfirm,mockReset,mockReviewHistory,mockPause,mockResume,mockToggleTimer,mockStopTimer,mockPlay,mockStop,mkDirty,mockAiPayload} from './learn.js';
 
 export const ctx={view:null,cur:'dashboard',progress:emptyProgress(),stats:null,p5:[]};
@@ -23,6 +23,7 @@ const OB={name:prefs.learnerName&&prefs.learnerName!=='Người học'?prefs.lea
 function detectLegacyUser(progress, sessions){
   if(hasLegacyClientData())return true;
   const p=progress||{};
+  if((p.savedAt||0)>0)return true;
   if(Object.keys(p.words||{}).length>0)return true;
   if(Object.keys(p.days||{}).length>0)return true;
   if(Object.keys(p.grammar||{}).length>0)return true;
@@ -34,6 +35,17 @@ function detectLegacyUser(progress, sessions){
   if((p.totals?.wordsSeen||0)>0||(p.totals?.reviews||0)>0)return true;
   if(Object.keys(sessions||{}).length>0)return true;
   return false;
+}
+
+function syncOnboardingBackdrop(active){
+  const root=document.documentElement;
+  root.classList.toggle('onboarding-open',!!active);
+  const bgNodes=['.sb','#col','.hdr','.app-footer','.bn'].map(s=>document.querySelector(s)).filter(Boolean);
+  const hasModal=!!document.querySelector('dialog[open]');
+  bgNodes.forEach(el=>{
+    if(active||hasModal)el.setAttribute('inert','');
+    else el.removeAttribute('inert');
+  });
 }
 
 export function redraw(){
@@ -50,13 +62,16 @@ export function redraw(){
       focusSel=`[data-act="${CSS.escape(ae.dataset.act)}"]`+(ae.dataset.arg!==undefined?`[data-arg="${CSS.escape(ae.dataset.arg)}"]`:'');
     }
   }
+  ctx.view.classList.remove('enter');
+  syncOnboardingBackdrop(ctx.cur==='welcome');
+  setBuddyFocus(ctx.cur);
   ctx.view.innerHTML=routes[ctx.cur].render();
   const nsp=ctx.view.querySelector('.scroll-pane');if(nsp&&sp)nsp.scrollTop=sp;
   const npp=ctx.view.querySelector('.pane-sticky');if(npp&&pp)npp.scrollTop=pp;
   if(wy)window.scrollTo(0,wy);
   if(focusSel){const nf=ctx.view.querySelector(focusSel);nf?.focus?.({preventScroll:true})}
 }
-export function draw(fresh=false){if(!ctx.view||!routes[ctx.cur])return;setBuddyFocus(ctx.cur);redraw();if(fresh){ctx.view.classList.remove('enter');ctx.view.classList.add('pre');void ctx.view.offsetWidth;ctx.view.classList.add('enter');requestAnimationFrame(()=>requestAnimationFrame(()=>ctx.view?.classList.remove('pre')))}}
+export function draw(fresh=false){if(!ctx.view||!routes[ctx.cur])return;redraw();if(fresh){ctx.view.classList.remove('enter');ctx.view.classList.add('pre');void ctx.view.offsetWidth;ctx.view.classList.add('enter');requestAnimationFrame(()=>requestAnimationFrame(()=>ctx.view?.classList.remove('pre')))}}
 export function stopSpeak(){listeningStop()}
 function renderBadgesHtml(){
  const ev=computeEvaluation(ctx.progress,getSessions());
@@ -118,7 +133,8 @@ function calcStreak(days){
 }
 
 function onboarding(){
-  return `<div class="onboard-wrap">
+  return `<div class="onboard-overlay" role="dialog" aria-modal="true" aria-label="Chào mừng đến với TOEIC Dictionary">
+  <div class="onboard-wrap">
     <section class="card onboard-card stack">
       <div class="onboard-hero">
         <div class="onboard-logos">
@@ -134,10 +150,10 @@ function onboarding(){
       </div>
       <div class="stack sm">
         <label class="stack sm" for="ob-name">
-          <b>Tên của bạn (1–24 ký tự)</b>
+          <b>Tên hiển thị (tùy chọn · 1–24 ký tự)</b>
           <input id="ob-name" class="in" data-in="obname" maxlength="24" value="${esc(OB.name)}" placeholder="Ví dụ: Minh Hoàng (1–24 ký tự)">
         </label>
-        <small class="mut">Có thể bỏ trống nếu muốn dùng tên mặc định “Người học”.</small>
+        <small class="mut">Tùy chọn — nếu để trống, hệ thống sẽ dùng tên mặc định “Người học”.</small>
         <p id="ob-err" class="sm" style="color:var(--err)" ${OB.err?'':'hidden'}>${esc(OB.err)}</p>
       </div>
       <div class="stack sm">
@@ -150,6 +166,7 @@ function onboarding(){
         <button type="button" class="btn p" data-act="obstart">Bắt đầu học →</button>
       </div>
     </section>
+  </div>
   </div>`;
 }
 
@@ -172,31 +189,48 @@ function dashboard(){
  <section class="card a5 stack"><h3>Tiến độ học tập</h3><div class="row sp"><span>Ngữ pháp</span><b>${cs.grammarDone} bài</b></div><div class="row sp"><span>Nghe · Đọc</span><b>${cs.listeningDone} · ${cs.readingDone}</b></div><div class="row sp"><span>Lộ trình</span><b>${cs.roadmapDone} bài</b></div>${lastMock?`<div class="row sp"><span>Thi thử gần nhất</span><b>${lastMock.good}/${lastMock.total}</b></div>`:''}</section>
  <section class="card a12 stack">
   <div class="eval-head">
-    <div class="grow"><h3>Tiến độ &amp; Đánh giá năng lực (L · R · W · S)</h3><p class="sm mut">Tách riêng bài tập có chấm điểm (L/R) với bài tự luyện chưa chấm tự động (W/S).</p></div>
-    <div class="eval-badges"><span class="badge ${ev.enoughForRef?'badge-ok':''}">CEFR: ${esc(ev.cefr)}</span><span class="badge">${ev.enoughForRef?`TOEIC ~${ev.toeic.total}/990`:'TOEIC: Chưa đủ dữ liệu'}</span></div>
+    <div class="grow"><h3>Tiến độ &amp; Đánh giá năng lực (L · R · W · S)</h3><p class="sm mut">Tách riêng bài tập có chấm điểm (L/R) với bài tự luyện (W/S). Điểm quy đổi chỉ là chỉ số tham khảo.</p></div>
+    <div class="eval-badges"><span class="badge ${ev.enoughForRef?'badge-ok':''}">CEFR (Chỉ số tham khảo): ${esc(ev.cefr)}</span><span class="badge">${ev.enoughForRef?`TOEIC tham khảo ~${ev.toeic.total}/990 (L ${ev.toeic.l} · R ${ev.toeic.r})`:'TOEIC tham khảo: Chưa đủ dữ liệu'}</span></div>
   </div>
-  <div class="eval-grid">
-    <div class="skill-row">
-      <div class="row sp sm"><b>L · Nghe hiểu</b><b>${ev.skills.L!==null?ev.skills.L+'%':'—'}</b></div>
-      <div><span class="${ev.status.L.badgeCls}">${esc(ev.status.L.label)}</span></div>
-      ${bar(ev.skills.L||0,'Nghe hiểu')}
-      <small class="mut">${ev.counts.l?`${ev.counts.l} bài nghe đã chấm`:'Cần làm tối thiểu 2 bài nghe'}</small>
+  <div class="eval-groups">
+    <div class="eval-group" data-eval-group="graded">
+      <div class="eval-group-hd">
+        <b>Nhóm 1 · Bài tập có chấm điểm (L · R)</b>
+        <span class="sm mut">Tính trực tiếp từ bài Nghe &amp; bài Đọc đã nộp (cần tối thiểu 2 bài/kỹ năng)</span>
+      </div>
+      <div class="eval-grid-2">
+        <div class="skill-row">
+          <div class="row sp sm"><b>L · Nghe hiểu</b><b>${ev.skills.L!==null?ev.skills.L+'%':'—'}</b></div>
+          <div><span class="${ev.status.L.badgeCls}">${esc(ev.status.L.label)}</span></div>
+          ${bar(ev.skills.L||0,'Nghe hiểu')}
+          <small class="mut">${ev.details.L.count?`${ev.details.L.count} bài nghe · ${ev.details.L.correct} đúng · ${ev.details.L.wrong} sai (${ev.details.L.accuracyPct??0}%)`:'Chưa làm bài nghe nào · cần ≥2 bài để chấm'}</small>
+        </div>
+        <div class="skill-row">
+          <div class="row sp sm"><b>R · Đọc hiểu</b><b>${ev.skills.R!==null?ev.skills.R+'%':'—'}</b></div>
+          <div><span class="${ev.status.R.badgeCls}">${esc(ev.status.R.label)}</span></div>
+          ${bar(ev.skills.R||0,'Đọc hiểu')}
+          <small class="mut">${ev.details.R.count?`${ev.details.R.count} bài đọc · ${ev.details.R.correct} đúng · ${ev.details.R.wrong} sai (${ev.details.R.accuracyPct??0}%)`:'Chưa làm bài đọc nào · cần ≥2 bài để chấm'}</small>
+          <small class="mut">Hoạt động bổ trợ (tính riêng): ${ev.details.R.grammarCount} bài Ngữ pháp · ${ev.details.R.mockCount} lượt Thi thử</small>
+        </div>
+      </div>
     </div>
-    <div class="skill-row">
-      <div class="row sp sm"><b>R · Đọc hiểu</b><b>${ev.skills.R!==null?ev.skills.R+'%':'—'}</b></div>
-      <div><span class="${ev.status.R.badgeCls}">${esc(ev.status.R.label)}</span></div>
-      ${bar(ev.skills.R||0,'Đọc hiểu')}
-      <small class="mut">${ev.counts.r?`${ev.counts.r} bài đọc, ngữ pháp &amp; thi thử`:'Cần làm tối thiểu 2 bài đọc/NP'}</small>
-    </div>
-    <div class="skill-row">
-      <div class="row sp sm"><b>W · Viết (Tự luyện)</b><b>${ev.skills.W} bài</b></div>
-      <div><span class="${ev.status.W.badgeCls}">${esc(ev.status.W.label)}</span></div>
-      <small class="mut">Lưu nháp trên thiết bị · không quy đổi điểm số.</small>
-    </div>
-    <div class="skill-row">
-      <div class="row sp sm"><b>S · Nói (Tự luyện)</b><b>${ev.skills.S} bản ghi</b></div>
-      <div><span class="${ev.status.S.badgeCls}">${esc(ev.status.S.label)}</span></div>
-      <small class="mut">Ghi âm tự nghe lại · không chấm điểm tự động.</small>
+    <div class="eval-group ungraded" data-eval-group="practice">
+      <div class="eval-group-hd">
+        <b>Nhóm 2 · Bài tự luyện (W · S)</b>
+        <span class="badge">Chưa hỗ trợ chấm điểm tự động</span>
+      </div>
+      <div class="eval-grid-2">
+        <div class="skill-row">
+          <div class="row sp sm"><b>W · Viết (Tự luyện)</b><b>${ev.skills.W} bài</b></div>
+          <div><span class="${ev.status.W.badgeCls}">${esc(ev.status.W.label)}</span></div>
+          <small class="mut">Lưu nháp trên thiết bị · không chấm điểm hay quy đổi điểm số.</small>
+        </div>
+        <div class="skill-row">
+          <div class="row sp sm"><b>S · Nói (Tự luyện)</b><b>${ev.skills.S} bản ghi</b></div>
+          <div><span class="${ev.status.S.badgeCls}">${esc(ev.status.S.label)}</span></div>
+          <small class="mut">Ghi âm tự nghe lại · không chấm điểm tự động hay quy đổi CEFR/TOEIC.</small>
+        </div>
+      </div>
     </div>
   </div>
   <div class="row sp sm"><span class="mut">Đã mở khóa <b>${bd.unlocked}/${bd.total}</b> huy hiệu chinh phục</span><a class="btn sm" href="#/settings">Xem huy hiệu trong Hồ sơ →</a></div>
@@ -211,14 +245,14 @@ reg('welcome',{title:'Chào mừng',render:onboarding});
 reg('dashboard',{title:'Tổng quan học tập',render:dashboard});
 reg('buddy',{title:'Robot Buddy',render:()=>`<div class="page-h"><div><h1>Robot Buddy</h1><p class="mut">Bạn đồng hành theo dõi tiến độ thật và giải thích ngữ cảnh trên thiết bị.</p></div></div><div class="stack"><section class="card stack"><p>Robot Buddy cung cấp nhắc học thông minh, giải thích bài/câu đang mở từ dữ liệu thật và tổng hợp báo cáo học tập cá nhân (không sử dụng AI giả lập).</p><div class="row"><button class="btn p" data-act="openbuddy">Mở Robot Buddy</button><button class="btn" data-act="ai" data-arg="general">✨ Mở Google AI</button></div></section>${renderBuddyReportCard(ctx.progress,ctx.stats,getSessions())}</div>`});
 reg('settings',{title:'Cài đặt',render:()=>`<div class="page-h"><div><h1>Cài đặt</h1><p class="mut">Tùy chỉnh hồ sơ, cài đặt ứng dụng, giao diện và trải nghiệm trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Hồ sơ người học</h3><label class="stack sm"><b>Tên hiển thị</b><input id="pf-name" class="in" data-in="pname" maxlength="24" value="${esc(prefs.learnerName||'Người học')}" placeholder="Nhập tên của bạn..."></label><div class="stack sm"><b>Ảnh đại diện vui nhộn</b><div class="avatar-grid">${AVATARS.map(a=>`<button type="button" class="avatar-opt" data-act="pavatar" data-arg="${a.id}" aria-pressed="${(prefs.avatar||'fox')===a.id}" title="${a.label}">${avatarSvg(a.id,40)}<span>${a.label}</span></button>`).join('')}</div></div><div class="row"><button class="btn p" data-act="psave">Lưu hồ sơ &amp; Chào Buddy</button><button type="button" class="btn" data-act="reopenOb">Xem lại màn hình giới thiệu</button></div>${renderBadgesHtml()}</section><div class="stack">${renderPwaSettingsCard()}<section class="card stack"><h3>Hiển thị</h3><div class="chips">${[100,112.5,125].map(n=>`<button class="chip" data-act="size" data-arg="${n}" aria-pressed="${prefs.size===n}">${n}%</button>`).join('')}</div><button class="btn" data-act="toggle" data-arg="buddy">Robot Buddy: ${prefs.buddy?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="anim">Hiệu ứng: ${prefs.anim?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="remind">Nhắc học: ${prefs.remind?'Bật':'Tắt'}</button></section><section class="card stack"><h3>Dữ liệu cá nhân</h3><p class="mut sm">Cài đặt lưu trong trình duyệt. Tiến độ và phiên học lưu bằng IndexedDB.</p><button class="btn" data-act="resetPrefs">Khôi phục cài đặt mặc định</button></section></div></div>`});
-reg('data',{title:'Quản lý dữ liệu',render:()=>`<div class="page-h"><div><h1>Quản lý dữ liệu</h1><p class="mut">Sao lưu và khôi phục tiến độ học trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Sao lưu</h3><p class="mut sm">Bao gồm cài đặt, tiến độ từ vựng, lịch sử thi và các phiên học trong IndexedDB.</p><button class="btn p" data-act="export">Xuất bản sao lưu JSON</button><label class="btn">Khôi phục từ tệp<input id="imp" type="file" accept=".json,application/json" hidden></label></section><section class="card stack"><h3>Trạng thái kho dữ liệu</h3><div class="row sp"><span>Từ vựng</span><b>2.384 (chính)</b></div><div class="row sp"><span>Ngữ pháp</span><b>154 bài · 150 ĐTBQT</b></div><div class="row sp"><span>Bài nghe</span><b>335 mục</b></div><div class="row sp"><span>Bài đọc</span><b>149 mục hoạt động</b></div><p class="sm mut">Số lượng theo manifest và các thư viện dữ liệu đã kiểm định.</p></section></div>`});
+reg('data',{title:'Quản lý dữ liệu',render:()=>`<div class="page-h"><div><h1>Quản lý dữ liệu</h1><p class="mut">Sao lưu và khôi phục tiến độ học trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Sao lưu</h3><p class="mut sm">Bao gồm cài đặt, tiến độ từ vựng, lịch sử thi và các phiên học trong IndexedDB.</p><button class="btn p" data-act="export">Xuất bản sao lưu JSON</button><label class="btn">Khôi phục từ tệp<input id="imp" type="file" accept=".json,application/json" hidden></label></section><section class="card stack"><h3>Trạng thái kho dữ liệu &amp; Ngoại tuyến</h3><div class="row sp"><span>Từ vựng</span><b>2.384 (chính)</b></div><div class="row sp"><span>Ngữ pháp</span><b>154 bài · 150 ĐTBQT</b></div><div class="row sp"><span>Bài nghe</span><b>335 mục</b></div><div class="row sp"><span>Bài đọc</span><b>149 mục hoạt động</b></div><p class="sm mut">App Shell và tiến độ trong IndexedDB chạy ngoại tuyến ngay. Các tệp dữ liệu bài học JSON lớn được tải theo nhu cầu và chỉ dùng ngoại tuyến sau khi đã mở ít nhất một lần khi có mạng.</p></section></div>`});
 const actions={
  dtab(v){dictTab(v)},async dletter(v){await dictFilter('letter',v)},dtopic(v){dictFilter('topic',v)},dpos(v){dictFilter('pos',v)},dcefr(v){dictFilter('cefr',v)},dpage(v){dictPage(v)},dclr(){dictReset()},pick(v){dictPick(v)},async addrev(v){await dictAddReview(v)},speak(v){import('./shared.js').then(m=>m.speakWord(v))},
  ftopic(v){flashTopic(v)},fcefr(v){flashCefr(v)},async fstart(){await flashStart()},flip(){flashFlip()},async fnext(){await flashNext();await persistProgress()},fpause(){flashPause()},fresume(){flashResume()},
  async rstart(){await reviewStart()},rrev(){reviewReveal()},async rnext(v){await reviewNext(v);await persistProgress()},rdone(){reviewDone()},
  async mmode(v){await mockMode(v)},async mreload(){await mockReload()},mstart(){mockStart()},ans(v){mockAns(v)},goq(v){mockGo(v)},mprev(){mockPrev()},mnext(){mockNext()},mmark(){mockMark()},msubmit(){mockSubmit()},mback(){mockBack()},async mconfirm(){await mockConfirm()},mreset(){mockReset()},mhist(v){mockReviewHistory(v)},mpause(){mockPause()},mresume(){mockResume()},mtimer(){mockToggleTimer()},mplay(){mockPlay()},mstop(){mockStop()},
  rdtodo(v){readingTodo(v)},rpart(v){readingPart(v)},rdtab(v){readingTab(v)},rdprev(){readingNav(-1)},rdnext(){readingNav(1)},rdtitle(){readingSpeakTitle()},rddoc(v){readingSpeakDocument(v)},rdpassage(){readingSpeakPassage()},rdquestion(){readingSpeakQuestion()},rdchoice(v){readingSpeakChoice(v)},rdexplain(){readingSpeakExplanation()},rdans(v){readingAns(v)},rdqi(v,b){readingQi(v,b)},async rdconfirm(){await readingConfirm()},rdnqi(){readingNextQi()},
- ltodo(v){listeningTodo(v)},lpart(v){listeningPart(v)},lprev(){listeningNav(-1)},lnext(){listeningNav(1)},lplay(){listeningPlay()},lreplay(){listeningReplay()},ltitle(){listeningSpeakTitle()},lseg(v){listeningSpeakSegment(v)},lquestion(){listeningSpeakQuestion()},lchoice(v){listeningSpeakChoice(v)},lexplain(){listeningSpeakExplanation()},lans(v){listeningAns(v)},lqi(v){listeningQi(v)},async lconfirm(){await listeningConfirm()},lnqi(){listeningNextQi()},lrate(v){listeningRate(parseFloat(v))},ltab(v){listeningTab(v)},ldir(){listeningDir()},
+ ltodo(v){listeningTodo(v)},lpart(v){listeningPart(v)},lprev(){listeningNav(-1)},lnext(){listeningNav(1)},lplay(){listeningPlay()},lpause(){listeningPause()},lreplay(){listeningReplay()},ltitle(){listeningSpeakTitle()},lseg(v){listeningSpeakSegment(v)},lquestion(){listeningSpeakQuestion()},lchoice(v){listeningSpeakChoice(v)},lexplain(){listeningSpeakExplanation()},lans(v){listeningAns(v)},lqi(v){listeningQi(v)},async lconfirm(){await listeningConfirm()},lnqi(){listeningNextQi()},lrate(v){listeningRate(parseFloat(v))},ltab(v){listeningTab(v)},ldir(){listeningDir()},
  gtab(v){grammarTab(v)},gcat(v){grammarCategory(v)},gsel(v){grammarSelect(v)},gclr(){grammarClear()},gans(v){grammarAns(v)},gdone(){const id=grammarDone();if(id)persistProgress().then(redraw)},gq(v){grammarQuery(v)},
  rtab(v){roadmapTab(v)},rlevel(v){roadmapLevel(v)},async rtog(v){await roadmapToggle(v)},rsel(v){roadmapSelect(v)},async rans(v){await roadmapAns(v)},fsub(v){foundSub(v)},fnav(v){foundNav(v)},fans(v){foundAns(v)},plans(v){placementAns(v)},plsub(){placementSubmit()},plreset(){placementReset()},
  wsel(v){writingSelect(v)},wrestore(){writingRestore()},wsave(){writingSave()},wclr(){writingClear()},spsel(v){speakingSelect(v)},spstart(){speakingStart()},spstop(){speakingStop()},spclear(){speakingClear()},
@@ -344,6 +378,8 @@ export async function enterRoute(route,previous){
  if(previous==='speaking'&&route!=='speaking')speakingStop();
  if(previous==='mocktest'&&route!=='mocktest')mockStopTimer();
  ctx.cur=route;
+ syncOnboardingBackdrop(route==='welcome');
+ if(route!==previous)window.scrollTo(0,0);
  const loaders={dictionary:dictLoad,roadmap:roadmapLoad,grammar:grammarLoad,listening:listeningLoad,reading:readingLoad,speaking:speakingLoad,writing:writingLoad,mocktest:mockReload};
  if(loaders[route]&&route!==previous){await loaders[route]();if(route==='dictionary')await dictTopics()}
  ctx.stats=stats(ctx.progress);draw(true);

@@ -8,12 +8,22 @@ export function modal({title,html='',cls='',actions=[]}){
     d.className='dlg '+cls;d.setAttribute('aria-labelledby',id);d.setAttribute('aria-modal','true');
     d.innerHTML=`<header><h2 id="${id}">${esc(title)}</h2><button class="btn ic" data-v="cancel" aria-label="Đóng">✕</button></header><div class="bd">${html}</div>${actions.length?`<footer>${actions.map(a=>`<button class="btn ${esc(a.k||'')}" data-v="${esc(a.v)}">${esc(a.t)}</button>`).join('')}</footer>`:''}`;
     document.body.append(d);document.documentElement.classList.add('lock');
+    const bgEls=['.sb','#col','.hdr','.app-footer','.bn','#main'].map(s=>document.querySelector(s)).filter(Boolean);
+    bgEls.forEach(el=>{el.setAttribute('inert','')});
+    const unlockBg=()=>{
+      if(!document.querySelector('dialog[open]')){
+        document.documentElement.classList.remove('lock');
+        bgEls.forEach(el=>{
+          if(!document.documentElement.classList.contains('onboarding-open')||el.id==='main')el.removeAttribute('inert');
+        });
+      }
+    };
     const finishClose=(v='cancel',fromNav=false)=>{
       if(closing||!d.open)return;
       closing=true;navigated=fromNav;
-      if(noMotion()){d.close(v);return}
+      if(noMotion()){d.close(v);unlockBg();return}
       d.classList.add('closing');
-      setTimeout(()=>{try{d.open&&d.close(v)}catch{}},75);
+      setTimeout(()=>{try{if(d.open){d.close(v);unlockBg();}}catch{}},75);
     };
     d.addEventListener('pointerdown',e=>{downOnBackdrop=e.target===d});
     d.addEventListener('click',e=>{
@@ -26,7 +36,7 @@ export function modal({title,html='',cls='',actions=[]}){
     });
     d.addEventListener('cancel',e=>{e.preventDefault();finishClose('cancel',false)});
     d.addEventListener('close',()=>{
-      if(!document.querySelector('dialog[open]'))document.documentElement.classList.remove('lock');
+      unlockBg();
       const v=d.returnValue||'cancel';
       d.remove();
       if(navigated){document.getElementById('main')?.focus({preventScroll:true})}

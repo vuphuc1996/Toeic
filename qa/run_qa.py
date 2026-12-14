@@ -139,8 +139,8 @@ def main():
                 pg.wait_for_selector('#ob-name')
                 pg.fill('#ob-name', 'Minh Hoàng')
                 pg.click('[data-act=obstart]')
-                pg.wait_for_selector('.eval-grid')
-                assert 'Chưa đủ dữ liệu' in pg.inner_text('#main'), f'{label}: dashboard honest evaluation missing'
+                pg.wait_for_selector('[data-eval-group="graded"]')
+                assert 'Chưa hỗ trợ chấm điểm tự động' in pg.inner_text('#main'), f'{label}: dashboard honest evaluation missing'
                 B[f'{label}_dashboard_eval'] = True
 
                 # Flashcards 10 cards + reload resume

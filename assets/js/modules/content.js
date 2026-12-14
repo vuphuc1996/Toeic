@@ -6,7 +6,7 @@ import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
 import {grammarLessons,listeningLibrary,readingLibraryActive,irregularVerbs,speakingBank,writingPrompts,placementDiagnostic,loadJSON} from '../data/loader.js';
 import {writeProgress,stats} from '../data/progress.js';
-import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel} from './shared.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {getSession,setSession,states} from './sessions.js';
 import {ctx,redraw} from './screens.js';
@@ -35,16 +35,21 @@ function partLabel(p){
   const k=String(p||'').trim();
   return PART_MAP[k.toLowerCase()]||posLabel(k)||k;
 }
-const FORMULA_TOK_RE=/\([^()\n]{1,42}\)|\b(?:S1|S2|Subject|Plural subject|Singular subject|Linking verb|Uncountable Noun|Modifier Noun|Main Noun|V\(bare\)|V\(s\/es\)|V-ing|V-ed|to V|V0|V1|V2|V3|Verb|Object|Noun|Adjective|Adverb|Determiner|Wh-word|Aux|Modal|Prep|Conj|Adj|Adv|S|V|O|N1|N2|N|had been|will have|will be|have\/has|do\/does|am\/is\/are|did|will|had|have|has|be|been)\b|->|[+→≠=/]/gi;
+const FORMULA_TOK_RE=/\b(?:V\s*\((?:bare|s\/es|số nhiều|số ít)\)|N\s*\((?:số nhiều(?:\s*\/\s*không đếm được)?|số ít|đếm được[^)\n]{0,20})\)|O\s*\((?:người|vật)\))|\b(?:V-ing|V-ed|V2\/ed|V3\/ed|to V|V0|V1|V2|V3|base verb|past participle|singular verb|plural verb|Linking verb|Verb|Subject pronoun|Plural subject|Singular subject|Subject|S1|S2|S|object pronoun|singular countable noun|singular count noun|countable plural|countable|uncountable noun|uncountable|plural noun|singular noun|noun phrase|Main Noun|Modifier Noun|Uncountable Noun|Object|Noun|O|N1|N2|N|Adjective|Adj|Adverb|Adv|possessive determiner|Determiner|a\/an|the|an|a|some|much|many|fewer|less|enough|another|others|other|Wh-word|Aux|Modal|Prep|Conj|preposition|had been|will have|will be|have\/has|do\/does|am\/is\/are|did|will|had|have|has|be|been|if-clause|main clause|relative clause|independent clause|clause)\b|\([^()\n]{1,56}\)|->|[+→≠=/]/g;
+const FORMULA_EXPLANATORY_PAREN=/^\((?:defining|people|things|possession|place|meaning-dependent|will \/ imperative|people\/things[^)]*|KHÔNG[^)]*|A và B[^)]*)\)$|[àáảãạăắằẳẵặâấầẩẫậđèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵ]/i;
 function gfTokenClass(tok){
-  if(/^\(/.test(tok))return 'gf-opt';
+  if(/^\((?:bare|s\/es)\)$/i.test(tok))return 'gf-tok gf-v';
+  if(/^V\s*\(/i.test(tok))return 'gf-tok gf-v';
+  if(/^(?:N|O)\s*\(/i.test(tok))return 'gf-tok gf-n';
+  if(/^\(/.test(tok))return FORMULA_EXPLANATORY_PAREN.test(tok)?'gf-note':'gf-opt';
   if(/^(?:\+|→|->|≠|=|\/)$/.test(tok))return 'gf-op';
-  const low=tok.toLowerCase();
-  if(/^(?:s|s1|s2|subject|plural subject|singular subject)$/.test(low))return 'gf-tok gf-s';
-  if(/^(?:v|v0|v1|v2|v3|v-ing|v-ed|v\(bare\)|v\(s\/es\)|to v|verb|linking verb|aux|modal|had been|will have|will be|have\/has|do\/does|am\/is\/are|did|will|had|have|has|be|been)$/.test(low))return 'gf-tok gf-v';
-  if(/^(?:o|object|n|n1|n2|noun|main noun|modifier noun|uncountable noun)$/.test(low))return 'gf-tok gf-n';
+  const low=tok.toLowerCase().replace(/\s+/g,' ');
+  if(/^(?:s|s1|s2|subject|subject pronoun|plural subject|singular subject)$/.test(low))return 'gf-tok gf-s';
+  if(/^(?:v|v0|v1|v2|v3|v2\/ed|v3\/ed|v-ing|v-ed|to v|verb|base verb|past participle|singular verb|plural verb|linking verb|aux|modal|had been|will have|will be|have\/has|do\/does|am\/is\/are|did|will|had|have|has|be|been)$/.test(low))return 'gf-tok gf-v';
+  if(/^(?:o|object|object pronoun|n|n1|n2|noun|main noun|modifier noun|uncountable noun|uncountable|singular countable noun|singular count noun|countable plural|countable|plural noun|singular noun|noun phrase)$/.test(low))return 'gf-tok gf-n';
   if(/^(?:adj|adjective)$/.test(low))return 'gf-tok gf-adj';
   if(/^(?:adv|adverb)$/.test(low))return 'gf-tok gf-adv';
+  if(tok!=='A'&&/^(?:determiner|possessive determiner|a\/an|the|an|a|some|much|many|fewer|less|enough|another|others|other)$/.test(low))return 'gf-tok gf-det';
   return 'gf-tok gf-prep';
 }
 function hlFormula(txt){
@@ -79,16 +84,15 @@ function renderGrammarFormulaBlock(formula){
       <summary>Chú giải ký hiệu &amp; từ loại</summary>
       <div class="gf-glossary">
         <span><b class="gf-tok gf-s">S</b> Chủ ngữ</span>
-        <span><b class="gf-tok gf-v">V</b> Động từ (V0/V1 nguyên mẫu · V2 quá khứ · V3 phân từ · to V / V-ing)</span>
+        <span><b class="gf-tok gf-v">V</b> Động từ (V0/V1 nguyên mẫu · V(s/es) · V2/ed · V3 · to V / V-ing)</span>
         <span><b class="gf-tok gf-n">O / N</b> Tân ngữ / Danh từ</span>
         <span><b class="gf-tok gf-adj">Adj</b> Tính từ</span>
         <span><b class="gf-tok gf-adv">Adv</b> Trạng từ</span>
-        <span><b class="gf-tok gf-prep">Prep / Conj</b> Giới từ / Liên từ</span>
-        <span><b class="gf-op">+</b> Kết hợp thành phần</span>
-        <span><b class="gf-opt">( )</b> Thành phần tùy chọn</span>
-        <span><b class="gf-op">/</b> Chọn 1 trong các dạng</span>
-        <span><b class="gf-op">→</b> Suy ra / chuyển sang</span>
-        <span><b class="gf-op">≠</b> Không dùng / phân biệt</span>
+        <span><b class="gf-tok gf-det">Det</b> Từ hạn định / Mạo từ (a/an/the)</span>
+        <span><b class="gf-tok gf-prep">Prep / Conj</b> Giới từ / Liên từ / Mệnh đề</span>
+        <span><b class="gf-opt">(tùy chọn)</b> Thành phần có thể lược bỏ</span>
+        <span><b class="gf-note">(ghi chú)</b> Chú thích ngữ nghĩa / điều kiện</span>
+        <span><b class="gf-op">+ / → ≠</b> Kết hợp · chọn 1 dạng · suy ra · phân biệt</span>
       </div>
     </details>
   </div>`;
@@ -373,7 +377,7 @@ export function grammarDone(){
 }
 
 /* ================= Listening — 335 items + TTS sequence queue ================= */
-const L={part:'Part 1',todo:'Tất cả',idx:0,qi:0,playing:false,answered:{},confirmed:false,rate:1,directions:true,viewTab:'player',items:null,ready:false,err:null};
+const L={part:'Part 1',todo:'Tất cả',idx:0,qi:0,playing:false,paused:false,answered:{},confirmed:false,rate:1,directions:true,viewTab:'player',items:null,ready:false,err:null};
 function pairTranscriptTranslations(segs, trans){
   const t=String(trans||'').trim();
   if(!segs.length)return [];
@@ -403,6 +407,9 @@ reg('listening',{title:'Nghe hiểu',render:()=>{
   const segs=it.segments||[],transList=pairTranscriptTranslations(segs,it.transcriptTranslation);
   const dir=PART_DIRECTIONS[it.part];
   const st=lessonStatus(ctx.progress?.listeningDone,ctx.progress?.listeningScore,it.id);
+  const playControls=(L.playing||L.paused)
+    ?`<button class="btn p" data-act="lpause" aria-pressed="${L.paused}">${L.paused?'▶ Tiếp tục':'⏸ Tạm dừng'}</button><button class="btn" data-act="lplay">■ Dừng</button>`
+    :`<button class="btn p" data-act="lplay" aria-pressed="false">▶ Phát</button>`;
   return `${head('Nghe hiểu',`${L.items.length} bài luyện nghe Parts 1–4 · nghe 1 lượt liền mạch chuẩn TOEIC.`)}
   <div class="stack">
     <div class="row sp">${chips('Part',['Part 1','Part 2','Part 3','Part 4'],L.part,'lpart')}${chips('Trạng thái',['Tất cả','Chưa làm'],L.todo,'ltodo')}</div>
@@ -412,7 +419,7 @@ reg('listening',{title:'Nghe hiểu',render:()=>{
       <section class="card stack wrap scroll-pane" ${st.attr} ${L.viewTab==='questions'?'data-rd-hide="mobile"':''} aria-label="Trình phát"><div class="row sp"><div class="grow"><span class="sm mut" style="display:block">Chủ đề: <b>${esc(listeningTopicLabel(it.topic))}</b></span>${(it.part!=='Part 1'||L.confirmed||!!ctx.progress?.listeningDone?.[it.id])?`<h3 class="wrap">${esc(it.title)}</h3>`:`<h3 class="wrap">${esc(listeningTopicLabel(it.topic))} · ${esc(it.part)} (#${L.idx+1})</h3>`}</div><div class="row"><span class="badge">${esc(it.level||'')}</span>${st.badge}</div></div>
       ${dir?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions &amp; Example (${esc(it.part)}) · Xem văn bản</summary><p class="wrap sm" style="margin-top:6px">${esc(dir.en)}</p>${dir.example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(dir.example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(dir.vi)}</p></details>`:''}
       ${img}
-      <div class="row"><button class="btn p" data-act="lplay" aria-pressed="${L.playing}">${L.playing?'■ Dừng':'▶ Phát'}</button><button class="btn" data-act="ldir" aria-pressed="${L.directions}">Audio Directions: ${L.directions?'Bật':'Tắt'}</button><button class="btn" data-act="ai" data-arg="listening">✨ Hỏi Google AI</button></div>
+      <div class="row">${playControls}<button class="btn" data-act="ldir" aria-pressed="${L.directions}">Audio Directions: ${L.directions?'Bật':'Tắt'}</button><button class="btn" data-act="ai" data-arg="listening">✨ Hỏi Google AI</button></div>
       <div><div class="sm mut" style="margin-bottom:6px">Tốc độ đọc</div>${chips('Tốc độ',['0.8×','1×','1.2×'],L.rate+'×','lrate')}</div>
       ${L.confirmed?`<details open><summary class="btn" style="display:inline-flex">Transcript &amp; dịch nghĩa từng câu</summary><div class="stack sm" style="gap:7px;margin-top:10px">${segs.map((s,i)=>`<div class="stack item" style="gap:4px;cursor:default"><b class="sm">${esc(s.speaker||'')}</b><span class="wrap">${esc(s.text)}</span>${transList[i]?`<small class="mut wrap">${esc(transList[i])}</small>`:''}</div>`).join('')}</div></details>`:`<p class="sm mut">Nghe 1 lượt từ đầu đến hết bài (gồm Directions &amp; các lựa chọn nếu có). Transcript và bản dịch mở sau khi nộp bài.</p>`}</section>
       <div class="pane-sticky" ${L.viewTab==='player'?'data-rd-hide="mobile"':''}>${listeningQ(it)}</div>
@@ -443,29 +450,33 @@ function listeningQ(it){
 }
 function currentListening(){return listeningFiltered()[L.idx]}
 function listeningQueue(parts){
- L.playing=true;redraw();
- const ok=speakSequence(parts,L.rate,{pauseMs:900,onDone:()=>{L.playing=false;if(ctx.cur==='listening')redraw()},onErr:()=>{L.playing=false;if(ctx.cur==='listening')redraw()}});
- if(!ok){L.playing=false;redraw()}
+ L.playing=true;L.paused=false;redraw();
+ const ok=speakSequence(parts,L.rate,{pauseMs:750,onDone:()=>{L.playing=false;L.paused=false;if(ctx.cur==='listening')redraw()},onErr:()=>{L.playing=false;L.paused=false;if(ctx.cur==='listening')redraw()}});
+ if(!ok){L.playing=false;L.paused=false;redraw()}
 }
-function listeningReadOne(text,lang='en-US'){stopSpeak();L.playing=false;redraw();if(text)speakWord(text,L.rate,{lang})}
+function listeningReadOne(text,lang='en-US'){stopSpeak();L.playing=false;L.paused=false;redraw();if(text)speakWord(text,L.rate,{lang})}
 export function listeningPlay(){
  const it=currentListening();if(!it)return;
- if(L.playing){stopSpeak();L.playing=false;redraw();return}
+ if(L.playing||L.paused){stopSpeak();L.playing=false;L.paused=false;redraw();return}
  buddyEvent('listening_play');
  listeningQueue(buildListeningAudioParts(it,{includeDirections:L.directions,includeExample:true,includeQuestions:true}));
 }
+export function listeningPause(){
+ if(L.paused){if(resumeSpeak()){L.paused=false;L.playing=true;redraw()}return}
+ if(L.playing&&pauseSpeak()){L.paused=true;L.playing=false;redraw()}
+}
 export function listeningDir(){L.directions=!L.directions;redraw()}
-export function listeningReplay(){stopSpeak();L.playing=false;listeningPlay()}
+export function listeningReplay(){stopSpeak();L.playing=false;L.paused=false;listeningPlay()}
 export function listeningSpeakTitle(){const it=currentListening();if(!it||(it.part==='Part 1'&&!L.confirmed&&!ctx.progress?.listeningDone?.[it.id]))return;listeningReadOne(it.title)}
-export function listeningSpeakSegment(i){const t=currentListening()?.segments?.[+i]?.text;listeningQueue(String(t||'').split(/(?<=[.!?])\s+/).filter(Boolean))}
+export function listeningSpeakSegment(i){const t=currentListening()?.segments?.[+i]?.text;if(t)listeningQueue([{text:t}])}
 export function listeningSpeakQuestion(){listeningReadOne(currentListening()?.questions?.[L.qi]?.question)}
 export function listeningSpeakChoice(i){const t=currentListening()?.questions?.[L.qi]?.choices?.[+i];listeningReadOne(t?('Option '+String.fromCharCode(65+(+i))+'. '+t):'')}
 export function listeningSpeakExplanation(){listeningReadOne(currentListening()?.questions?.[L.qi]?.explanation,'vi-VN')}
-export function listeningTodo(v){stopSpeak();L.playing=false;L.todo=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
-export function listeningPart(v){stopSpeak();L.playing=false;L.part=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
-export function listeningJump(i){stopSpeak();L.playing=false;L.idx=Math.max(0,+i||0);L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
-export function listeningNav(d){stopSpeak();L.playing=false;L.idx+=d;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
-export function listeningRate(v){L.rate=parseFloat(v);redraw()}
+export function listeningTodo(v){stopSpeak();L.playing=false;L.paused=false;L.todo=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
+export function listeningPart(v){stopSpeak();L.playing=false;L.paused=false;L.part=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
+export function listeningJump(i){stopSpeak();L.playing=false;L.paused=false;L.idx=Math.max(0,+i||0);L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
+export function listeningNav(d){stopSpeak();L.playing=false;L.paused=false;L.idx+=d;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
+export function listeningRate(v){const next=parseFloat(v);if(L.rate!==next){L.rate=next;if(L.playing||L.paused){stopSpeak();L.playing=false;L.paused=false}}redraw()}
 export function listeningTab(v){L.viewTab=v.includes('Câu hỏi')?'questions':'player';redraw()}
 export function listeningAns(a){L.answered[L.qi]=+a;const el=ctx.view?.querySelector('#lis-q');const it=currentListening();if(el&&it&&ctx.cur==='listening'){el.outerHTML=listeningQ(it);ctx.view?.querySelector(`[data-act="lans"][data-arg="${CSS.escape(String(a))}"]`)?.focus?.({preventScroll:true});return}redraw()}
 export function listeningQi(i){L.qi=+i;const el=ctx.view?.querySelector('#lis-q');const it=currentListening();if(el&&it&&ctx.cur==='listening'){el.outerHTML=listeningQ(it);ctx.view?.querySelector(`[data-act="lqi"][data-arg="${CSS.escape(String(i))}"]`)?.focus?.({preventScroll:true});return}redraw()}
@@ -487,7 +498,7 @@ export async function listeningConfirm(){
   buddyEvent('listening_done',sc);
   redraw();
 }
-export const listeningStop=()=>{stopSpeak();L.playing=false};
+export const listeningStop=()=>{stopSpeak();L.playing=false;L.paused=false};
 
 /* ================= Reading — 149 active passages (Parts 6-7 + active) ================= */
 const RD={part:'Part 6',todo:'Tất cả',idx:0,qi:0,answered:{},confirmed:false,viewTab:'passage',items:null,ready:false,err:null};

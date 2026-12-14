@@ -1,4 +1,11 @@
 {
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node --check server.mjs && find assets/js sw.js -name '*.js' -print0 | xargs -0 -n1 node --check",
+    "lint": "node --check server.mjs && find assets/js sw.js -name '*.js' -print0 | xargs -0 -n1 node --check",
+    "qa": "node qa/run_qa.mjs"
+  },
   "dependencies": {
     "playwright": "^1.66.0"
   }

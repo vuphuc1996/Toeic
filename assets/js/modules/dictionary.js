@@ -16,7 +16,7 @@ const POS_OPTS=['Tất cả','n','v','adj','adv','prep'];
 const POS_LABELS={n:'Danh từ',v:'Động từ',adj:'Tính từ',adv:'Trạng từ',prep:'Giới từ'};
 const POS_REV=Object.fromEntries(Object.entries(POS_LABELS).map(([k,v])=>[v,k]));
 const CEFR_OPTS=['Tất cả','A1','A2','B1','B2','C1'];
-const D={tab:'main',letter:'Tất cả',topic:'Tất cả',pos:'Tất cả',cefr:'Tất cả',words:[],acad:[],terms:[],opened:null,ready:false,err:null,query:'',page:0,totalWords:0,filterOpen:false};
+const D={tab:'main',letter:'Tất cả',topic:'Tất cả',pos:'Tất cả',cefr:'Tất cả',words:[],acad:[],terms:[],opened:null,ready:false,err:null,acadErr:null,termsErr:null,query:'',page:0,totalWords:0,filterOpen:false};
 let topicOptions=['Tất cả'],topicMap={};
 
 export async function dictTopics(){
@@ -27,7 +27,7 @@ export async function dictTopics(){
   }catch(e){console.warn('category load failed',e)}
 }
 export async function dictLoad(){
-  D.ready=false;D.err=null;
+  D.ready=false;D.err=null;D.acadErr=null;D.termsErr=null;
   try{
     const m=await manifest();D.totalWords=Number(m.totalWords)||0;
     const letters=D.letter==='Tất cả'?letterList(m):[D.letter];
@@ -36,11 +36,11 @@ export async function dictLoad(){
         try{return (await letterWords(L)).map(w=>({...w,_letter:L}))}
         catch(e){console.warn('vocabulary shard failed',L,e);return []}
       })),
-      D.acad.length?Promise.resolve(D.acad):academicVocab().catch(()=>[]),
-      D.terms.length?Promise.resolve(D.terms):relatedTerms().catch(()=>[])
+      D.acad.length?Promise.resolve(D.acad):academicVocab().catch(e=>{D.acadErr=String(e?.message||e);return []}),
+      D.terms.length?Promise.resolve(D.terms):relatedTerms().catch(e=>{D.termsErr=String(e?.message||e);return []})
     ]);
     D.words=chunks.flat();D.acad=acad;D.terms=terms;
-    if(!D.words.length&&!D.acad.length&&!D.terms.length){D.err='Không tải được kho từ vựng. Vui lòng kiểm tra kết nối và thử lại.';D.ready=false}
+    if(!D.words.length&&!D.acad.length&&!D.terms.length){D.err=D.acadErr||D.termsErr||'Không tải được kho từ vựng. Vui lòng kiểm tra kết nối và thử lại.';D.ready=false}
     else{D.ready=true}
   }catch(e){D.err=String(e?.message||e);D.ready=false}
 }
@@ -63,6 +63,8 @@ export const dictFiltered=()=>{
   });
 };
 function results(){
+  if(D.tab==='acad'&&!D.acad.length&&D.acadErr)return badData('Không tải được mục Học thuật C1-C2.',D.acadErr);
+  if(D.tab==='terms'&&!D.terms.length&&D.termsErr)return badData('Không tải được mục Thuật ngữ liên quan.',D.termsErr);
   const all=dictFiltered(),pages=Math.max(1,Math.ceil(all.length/PAGE));
   D.page=Math.min(D.page,pages-1);
   const slice=all.slice(D.page*PAGE,(D.page+1)*PAGE);

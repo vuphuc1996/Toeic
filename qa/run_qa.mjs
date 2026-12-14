@@ -18,7 +18,7 @@ const MIME = {
 };
 
 const VPS = [
-  [320, 740], [360, 800], [390, 844], [430, 932],
+  [320, 740], [360, 800], [375, 812], [390, 844], [430, 932],
   [600, 900], [768, 1024], [820, 1180], [844, 390], [932, 430],
   [1024, 768], [1180, 820], [1366, 768], [1440, 900], [1920, 1080]
 ];
@@ -72,9 +72,17 @@ async function main() {
 
       await pg.goto(baseUrls[0]);
       await pg.waitForSelector('#main h1');
-      // First run must land on onboarding
+      // First run must land on onboarding with full-screen blur overlay & background lock
       const obH1 = await pg.innerText('#main h1');
       assert(obH1.includes('Chào mừng'), `${k}: first run did not open onboarding, got ${obH1}`);
+      const obCheck = await pg.evaluate(() => ({
+        hasClass: document.documentElement.classList.contains('onboarding-open'),
+        hasOverlay: !!document.querySelector('.onboard-overlay'),
+        hdrInert: document.querySelector('.hdr')?.hasAttribute('inert') === true,
+        fabHidden: document.querySelector('.fab') ? getComputedStyle(document.querySelector('.fab')).display === 'none' : true,
+        bnHidden: document.querySelector('.bn') ? getComputedStyle(document.querySelector('.bn')).display === 'none' : true
+      }));
+      assert(obCheck.hasClass && obCheck.hasOverlay && obCheck.hdrInert && obCheck.fabHidden && obCheck.bnHidden, `${k}: onboarding overlay/lock failed: ${JSON.stringify(obCheck)}`);
       if (w === 390 || w === 1366) await pg.screenshot({ path: `qa/screenshots/${k}-onboarding.png` });
 
       for (const rt of ROUTES) {
@@ -85,7 +93,7 @@ async function main() {
           h1: !!document.querySelector('#main h1'),
           cur: !!document.querySelector('[aria-current=page]'),
           clip: [...document.querySelectorAll('.btn,.chip,.nv:not([hidden]),.badge')].filter(e => e.offsetParent && getComputedStyle(e).overflow !== 'visible' && e.scrollWidth > e.clientWidth + 1 && e.getBoundingClientRect().width > 20).length,
-          small: [...document.querySelectorAll('#main .btn,#main .chip,.bn a,.bn button,.hdr .btn')].filter(e => { const rc = e.getBoundingClientRect(); return rc.width && (rc.width < 43.5 || rc.height < 43.5); }).length
+          small: [...document.querySelectorAll('#main .btn,#main .chip,.bn a,.bn button,.hdr .btn,.rd-blank')].filter(e => { const rc = e.getBoundingClientRect(); return rc.width && (rc.width < 43.5 || rc.height < 43.5); }).length
         }));
         assert(o.h1, `${k} ${rt}: empty route`);
         if (o.ov > 0) r.issues.push(`${rt}: horizontal overflow ${o.ov}px`);
@@ -94,21 +102,29 @@ async function main() {
         if (o.small) r.issues.push(`${rt}: ${o.small} targets <44px`);
       }
 
-      // Dashboard L.R.W.S grid column check & screenshot
+      // Dashboard L.R.W.S two-group grid column check & screenshots
       await pg.evaluate(() => { location.hash = '#/dashboard'; });
       await pg.waitForTimeout(300);
-      const gridCols = await pg.evaluate(() => getComputedStyle(document.querySelector('.eval-grid')).gridTemplateColumns.trim().split(/\s+/).length);
-      if (w < 600) assert.equal(gridCols, 1, `${k}: mobile eval-grid should be 1 col, got ${gridCols}`);
-      else if (w < 1024) assert.equal(gridCols, 2, `${k}: tablet eval-grid should be 2 cols, got ${gridCols}`);
-      else assert.equal(gridCols, 4, `${k}: desktop eval-grid should be 4 cols, got ${gridCols}`);
+      const evalCols = await pg.evaluate(() => {
+        const g1 = document.querySelector('[data-eval-group="graded"] .eval-grid-2');
+        const g2 = document.querySelector('[data-eval-group="practice"] .eval-grid-2');
+        if (!g1 || !g2) return { c1: 0, c2: 0 };
+        return {
+          c1: getComputedStyle(g1).gridTemplateColumns.trim().split(/\s+/).length,
+          c2: getComputedStyle(g2).gridTemplateColumns.trim().split(/\s+/).length
+        };
+      });
+      if (w < 600) assert(evalCols.c1 === 1 && evalCols.c2 === 1, `${k}: mobile eval groups should be 1 col, got ${JSON.stringify(evalCols)}`);
+      else assert(evalCols.c1 === 2 && evalCols.c2 === 2, `${k}: >=600 eval groups should be 2 cols, got ${JSON.stringify(evalCols)}`);
+
       await pg.screenshot({ path: `qa/screenshots/${k}-dashboard.png` });
-      if (w === 320 || w === 768 || w === 1366) {
-        await pg.locator('.eval-grid').scrollIntoViewIfNeeded();
+      if (w === 320 || w === 375 || w === 768 || w === 1366) {
+        await pg.locator('.eval-groups').scrollIntoViewIfNeeded();
         await pg.waitForTimeout(100);
         await pg.screenshot({ path: `qa/screenshots/${k}-eval.png` });
       }
 
-      // Dictionary mobile centered filter toggle check
+      // Dictionary mobile centered filter toggle & Reading/Mock screenshots on 390px
       if (w < 600) {
         await pg.evaluate(() => { location.hash = '#/dictionary'; });
         await pg.waitForTimeout(220);
@@ -130,7 +146,9 @@ async function main() {
         }
       }
 
-      // Robot Buddy header (no '-' button!), geometry & Escape close
+      // Robot Buddy header, geometry, non-overlap & Escape close
+      await pg.evaluate(() => { location.hash = '#/dashboard'; });
+      await pg.waitForTimeout(120);
       await pg.click('.fab');
       await pg.waitForTimeout(180);
       const minCount = await pg.locator('.chat [data-a=min]').count();
@@ -181,14 +199,19 @@ async function main() {
       await pg.fill('#ob-name', 'Minh Hoàng');
       await pg.click('[data-act=obavatar][data-arg=panda]');
       await pg.click('[data-act=obstart]');
-      await pg.waitForSelector('.eval-grid');
+      await pg.waitForSelector('[data-eval-group="graded"]');
       assert((await pg.innerText('#who')).includes('Minh Hoàng'), `${label}: header did not sync onboarded name`);
+      const postOb = await pg.evaluate(() => ({
+        hasClass: document.documentElement.classList.contains('onboarding-open'),
+        hdrInert: document.querySelector('.hdr')?.hasAttribute('inert') === true
+      }));
+      assert(!postOb.hasClass && !postOb.hdrInert, `${label}: onboarding lock remained active after completion`);
       await pg.reload();
-      await pg.waitForSelector('.eval-grid');
+      await pg.waitForSelector('[data-eval-group="graded"]');
       assert(!(await pg.innerText('#main')).includes('Chào mừng đến với TOEIC'), `${label}: onboarding reappeared after completion`);
       B[`${label}_onboarding_once`] = true;
 
-      // PWA UI: Dashboard banner dismiss + Settings PWA card + Guide modal
+      // PWA UI: Dashboard banner dismiss + Settings PWA card + Guide modal blur/inert
       assert((await pg.locator('.pwa-banner').count()) === 1, `${label}: PWA dashboard banner missing`);
       await pg.click('[data-act=pwadismiss]');
       await pg.waitForTimeout(80);
@@ -197,34 +220,87 @@ async function main() {
       await pg.waitForSelector('.pwa-card');
       await pg.click('[data-act=pwainstall]');
       await pg.waitForSelector('dialog[open]');
-      assert((await pg.innerText('dialog[open]')).includes('Hướng dẫn'), `${label}: PWA guide modal did not open`);
+      const modalLock = await pg.evaluate(() => ({
+        locked: document.documentElement.classList.contains('lock'),
+        mainInert: document.getElementById('main')?.hasAttribute('inert') === true,
+        txt: document.querySelector('dialog[open]')?.innerText || ''
+      }));
+      assert(modalLock.locked && modalLock.mainInert && modalLock.txt.includes('Hướng dẫn'), `${label}: PWA guide modal lock/inert failed`);
       await pg.click('dialog [data-v=ok]');
+      await pg.waitForSelector('dialog[open]', { state: 'detached', timeout: 2000 });
+      assert(!(await pg.evaluate(() => document.documentElement.classList.contains('lock'))), `${label}: html.lock did not clear on modal close`);
       B[`${label}_pwa_ui_and_guide`] = true;
 
-      // Dashboard honest eval
+      // Dashboard honest L.R.W.S separation + pure Reading check
       await pg.goto(url + '#/dashboard');
-      await pg.waitForSelector('.eval-grid');
+      await pg.waitForSelector('[data-eval-group="graded"]');
       const dashTxt = await pg.innerText('#main');
-      assert(dashTxt.includes('Chưa đủ dữ liệu') && dashTxt.includes('Chưa hỗ trợ đánh giá tự động'), `${label}: dashboard honest evaluation missing`);
+      assert(dashTxt.includes('Nhóm 1') && dashTxt.includes('Nhóm 2') && dashTxt.includes('Chưa hỗ trợ chấm điểm tự động') && dashTxt.includes('Chỉ số tham khảo'), `${label}: dashboard honest evaluation grouping missing`);
+      const evalLogic = await pg.evaluate(async () => {
+        const mod = await import('./assets/js/data/evaluation.js');
+        const onlyGramAndMock = mod.computeEvaluation({
+          listeningScore: { l1: { correct: 3, total: 3 }, l2: { correct: 3, total: 3 } },
+          readingScore: {},
+          grammarScore: { g1: { correct: 3, total: 3 }, g2: { correct: 3, total: 3 } },
+          mockHistory: [{ good: 18, total: 20 }, { good: 19, total: 20 }]
+        }, {});
+        const withPureRead = mod.computeEvaluation({
+          listeningScore: { l1: { correct: 3, total: 3 }, l2: { correct: 3, total: 3 } },
+          readingScore: { r1: { correct: 3, total: 4 }, r2: { correct: 4, total: 4 } },
+          grammarScore: { g1: { correct: 3, total: 3 } },
+          mockHistory: []
+        }, {});
+        return {
+          pureRNullWhenNoReading: onlyGramAndMock.skills.R === null,
+          gramCountPreserved: onlyGramAndMock.details.R.grammarCount === 2,
+          mockCountPreserved: onlyGramAndMock.details.R.mockCount === 2,
+          pureRComputed: typeof withPureRead.skills.R === 'number' && withPureRead.details.R.correct === 7 && withPureRead.details.R.wrong === 1,
+          wStatusZero: onlyGramAndMock.status.W.label === 'Chưa có dữ liệu luyện tập',
+          sStatusZero: onlyGramAndMock.status.S.label === 'Chưa có dữ liệu luyện tập'
+        };
+      });
+      assert(Object.values(evalLogic).every(Boolean), `${label}: evaluation separation check failed: ${JSON.stringify(evalLogic)}`);
       B[`${label}_dashboard_eval`] = true;
 
-      // Grammar Formula Redesign: grouped structures + color tokens + Vietnamese glossary
-      await pg.goto(url + '#/grammar');
+      // Scroll Reset on Route Transition Check (B4)
+      await pg.evaluate(() => window.scrollTo(0, 420));
+      await pg.evaluate(() => { location.hash = '#/grammar'; });
       await pg.waitForSelector('.gf-wrap');
+      await pg.waitForTimeout(80);
+      const scrollAfterNav = await pg.evaluate(() => window.scrollY);
+      assert(scrollAfterNav <= 4, `${label}: scroll did not reset on route switch, got scrollY=${scrollAfterNav}`);
+      B[`${label}_scroll_reset_on_nav`] = true;
+
+      // Grammar Formula Redesign: V(s/es) verb token, (không to) explanatory note, (+ by + agent) optional, Determiner
       await pg.click('button.item:has-text("Thì hiện tại đơn")');
       await pg.waitForTimeout(100);
-      const gfItems = await pg.locator('.gf-item').count();
-      assert(gfItems >= 3, `${label}: present-simple should split 3 formulas, got ${gfItems}`);
+      assert((await pg.locator('.gf-item').count()) >= 3, `${label}: present-simple should split 3 formulas`);
       assert((await pg.locator('.gf-tok').count()) >= 3, `${label}: grammar color tokens missing`);
       assert((await pg.locator('.gf-legend-box').count()) === 1, `${label}: grammar glossary missing`);
+      const pSimpleV = await pg.evaluate(() => [...document.querySelectorAll('.gf-expr .gf-v')].some(el => el.textContent.includes('V(s/es)')));
+      assert(pSimpleV, `${label}: V(s/es) not classified as .gf-v`);
+      await pg.click('button.item:has-text("Động từ khuyết thiếu")');
+      await pg.waitForTimeout(100);
+      const modalNote = await pg.evaluate(() => [...document.querySelectorAll('.gf-expr .gf-note')].some(el => el.textContent.includes('(không to)')));
+      assert(modalNote, `${label}: (không to) misclassified instead of .gf-note`);
+      await pg.click('button.item:has-text("Câu bị động")');
+      await pg.waitForTimeout(100);
+      const passOpt = await pg.evaluate(() => [...document.querySelectorAll('.gf-expr .gf-opt')].some(el => el.textContent.includes('(+ by + agent)')));
+      assert(passOpt, `${label}: (+ by + agent) missing .gf-opt`);
       if (idx === 0) await pg.screenshot({ path: 'qa/screenshots/1366x768-grammar.png' });
       B[`${label}_grammar_formula_ui`] = true;
 
-      // Reading Part 6 Interactive Blank Markers [1]-[4]
+      // Reading Part 6 Interactive Blank Markers [1]-[4] with >=44px touch target
       await pg.goto(url + '#/reading');
       await pg.waitForSelector('.rd-blank');
-      const blankCnt = await pg.locator('.rd-blank').count();
-      assert(blankCnt === 4, `${label}: Part 6 should have 4 blank markers, got ${blankCnt}`);
+      const blankInfo = await pg.evaluate(() => {
+        const bs = [...document.querySelectorAll('.rd-blank')];
+        return {
+          count: bs.length,
+          allBigEnough: bs.every(b => { const r = b.getBoundingClientRect(); return r.width >= 43.5 && r.height >= 43.5; })
+        };
+      });
+      assert(blankInfo.count === 4 && blankInfo.allBigEnough, `${label}: Part 6 blanks invalid: ${JSON.stringify(blankInfo)}`);
       await pg.click('.rd-blank[data-arg="1"]');
       await pg.waitForTimeout(80);
       assert((await pg.getAttribute('.rd-blank[data-arg="1"]', 'aria-pressed')) === 'true', `${label}: blank [2] did not activate`);
@@ -233,7 +309,7 @@ async function main() {
       await pg.click('[data-act=rdconfirm]');
       await pg.waitForSelector('dialog[open]');
       await pg.click('dialog [data-v=ok]');
-      await pg.waitForTimeout(120);
+      await pg.waitForSelector('.rd-blank.ok, .rd-blank.bad', { timeout: 3000 });
       assert((await pg.locator('.rd-blank.ok, .rd-blank.bad').count()) === 4, `${label}: Part 6 markers did not update review status`);
       if (idx === 0) await pg.screenshot({ path: 'qa/screenshots/1366x768-reading-part6.png' });
       await pg.click('[data-act=rpart][data-arg="Part 7"]');
@@ -241,28 +317,59 @@ async function main() {
       assert((await pg.locator('.rd-blank').count()) === 0, `${label}: Part 7 should have zero blank markers`);
       B[`${label}_reading_part6_blanks`] = true;
 
-      // Listening Directions sequence ON/OFF via ES module check
-      const lisSeqCheck = await pg.evaluate(async () => {
+      // Listening TTS: Punctuation chunking, Multi-speaker Dialogue splitting, & Pause/Resume mock speechSynthesis test
+      const ttsCheck = await pg.evaluate(async () => {
         const mod = await import('./assets/js/modules/shared.js');
-        const sample = {
-          part: 'Part 1',
-          segments: [
-            { speaker: 'Narrator', text: 'He is reading a book.' },
-            { speaker: 'Narrator', text: 'She is typing.' }
-          ]
+        const chunks = mod.splitSpeechChunks('Hi, Mr. Smith! Our budget is $2,000 at 2:00 p.m. Please review the report, e.g. summary data, before Friday.');
+        const p3Dialogue = {
+          part: 'Part 3',
+          segments: [{
+            speaker: 'Dialogue',
+            text: 'M: Hi, my laptop battery dies after twenty minutes.\nW: That sounds like a worn battery. What is your asset tag?\nM: It is IT-4490 at 2:00 p.m., please check it.'
+          }],
+          questions: []
         };
-        const on = mod.buildListeningAudioParts(sample, { includeDirections: true, includeExample: true }).map(x => x.text);
-        const off = mod.buildListeningAudioParts(sample, { includeDirections: false, includeExample: true }).map(x => x.text);
+        const p3Parts = mod.buildListeningAudioParts(p3Dialogue, { includeDirections: false, includeQuestions: false });
         return {
-          onHasPart: on[0] === 'Part One.',
-          onHasDir: on[1] === 'Directions.',
-          onHasEx: on.includes('Example.'),
-          onHasCue: on.some(t => t.includes('Now listen to')),
-          offSkipsDir: !off.includes('Directions.') && !off.includes('Example.') && off[0] === 'A.'
+          keptAbbrAndNum: chunks.some(c => c.text.includes('Mr. Smith')) && chunks.some(c => c.text.includes('$2,000')) && chunks.some(c => c.text.includes('2:00 p.m.')),
+          splitIntoMultiple: chunks.length >= 3,
+          noStandalonePunct: chunks.every(c => !/^[.,;:!?-]+$/.test(c.text)),
+          p3Has3Turns: p3Parts.length === 3,
+          noSpeakerPrefixSpoken: p3Parts.every(p => !/^(M|W|Dialogue):/i.test(p.text)),
+          alternatingVoices: p3Parts[0].voice === 'male' && p3Parts[1].voice === 'female' && p3Parts[2].voice === 'male',
+          turnPause500: p3Parts[0].pauseAfterMs >= 500 && p3Parts[1].pauseAfterMs >= 500
         };
       });
-      assert(lisSeqCheck.onHasPart && lisSeqCheck.onHasDir && lisSeqCheck.onHasEx && lisSeqCheck.onHasCue && lisSeqCheck.offSkipsDir, `${label}: listening sequence failed: ${JSON.stringify(lisSeqCheck)}`);
-      B[`${label}_listening_directions_seq`] = true;
+      assert(Object.values(ttsCheck).every(Boolean), `${label}: TTS chunk/dialogue check failed: ${JSON.stringify(ttsCheck)}`);
+
+      // Exercise Listening Play -> Pause -> Resume -> Stop with stubbed SpeechSynthesis
+      await pg.evaluate(() => {
+        const spoken = [];
+        window.__ttsSpoken = spoken;
+        window.SpeechSynthesisUtterance = function (t) { this.text = t; this.lang = 'en-US'; this.rate = 1; this.pitch = 1; };
+        Object.defineProperty(window, 'speechSynthesis', {
+          configurable: true,
+          value: {
+            getVoices: () => [{ name: 'Mock Female', lang: 'en-US' }, { name: 'Mock Male', lang: 'en-US' }],
+            speak: (u) => { spoken.push(u.text); window.__lastU = u; },
+            cancel: () => {}
+          }
+        });
+      });
+      await pg.evaluate(() => { location.hash = '#/listening'; });
+      await pg.waitForSelector('[data-act=lplay]');
+      await pg.click('[data-act=lplay]');
+      await pg.waitForSelector('[data-act=lpause]');
+      assert((await pg.evaluate(() => window.__ttsSpoken.length)) >= 1, `${label}: speechSynthesis.speak was not called`);
+      await pg.click('[data-act=lpause]');
+      await pg.waitForTimeout(60);
+      assert((await pg.innerText('[data-act=lpause]')).includes('Tiếp tục'), `${label}: Listening pause button did not switch to Resume`);
+      await pg.click('[data-act=lpause]');
+      await pg.waitForTimeout(60);
+      assert((await pg.innerText('[data-act=lpause]')).includes('Tạm dừng'), `${label}: Listening resume button did not switch back to Pause`);
+      await pg.click('[data-act=lplay]');
+      await pg.waitForSelector('[data-act=lplay]');
+      B[`${label}_listening_tts_and_pause_resume`] = true;
 
       // Flashcards 10 cards + reload resume
       await pg.goto(url + '#/flashcards');
@@ -278,28 +385,66 @@ async function main() {
       assert(fcTxt.includes('2 / 10') && fcTxt.includes('/ 10'), `${label}: flashcard resume failed`);
       B[`${label}_flashcard_10_resume`] = true;
 
-      // Mock Test quiet Buddy mode & no pre-submit leak
+      // Mock Test strict Buddy Lock during active/paused/summary, unlocked after confirm
       await pg.goto(url + '#/mocktest');
       await pg.waitForSelector('[data-act=mstart]');
       await pg.click('[data-act=mstart]');
       await pg.waitForSelector('[data-act=ans]');
-      assert(await pg.locator('.fab.focus-dim').count() === 1, `${label}: Buddy not dimmed in Mock exam`);
-      assert(await pg.locator('.buddy-bubble').isHidden(), `${label}: Buddy bubble leaked during Mock exam`);
+      const lockDuringExam = await pg.evaluate(() => ({
+        lockedCls: document.querySelector('.fab')?.classList.contains('exam-locked') === true,
+        ariaDisabled: document.querySelector('.fab')?.getAttribute('aria-disabled') === 'true',
+        bubbleHidden: document.querySelector('.buddy-bubble')?.hidden === true
+      }));
+      assert(lockDuringExam.lockedCls && lockDuringExam.ariaDisabled && lockDuringExam.bubbleHidden, `${label}: Buddy not strictly locked during Mock exam: ${JSON.stringify(lockDuringExam)}`);
+      await pg.click('.fab', { force: true });
+      await pg.waitForTimeout(100);
+      assert(await pg.locator('.chat').isHidden(), `${label}: Clicking locked Buddy FAB opened chat during Mock exam!`);
       await pg.click('[data-act=ans][data-arg="0"]');
       assert((await pg.locator('.opt.ok').count()) === 0, `${label}: answer leaked before confirm`);
       await pg.click('[data-act=msubmit]');
+      await pg.click('.fab', { force: true });
+      await pg.waitForTimeout(80);
+      assert(await pg.locator('.chat').isHidden(), `${label}: Buddy unlocked too early on summary before confirm`);
       await pg.click('[data-act=mconfirm]');
       await pg.waitForSelector('dialog[open]');
       await pg.click('dialog [data-v=ok]');
-      await pg.waitForTimeout(150);
+      await pg.waitForSelector('.opt.ok', { timeout: 3000 });
       assert((await pg.locator('.opt.ok').count()) === 1, `${label}: answer not revealed after confirm`);
-      B[`${label}_mocktest_quiet_and_flow`] = true;
+      const unlockAfterConfirm = await pg.evaluate(() => ({
+        lockedCls: document.querySelector('.fab')?.classList.contains('exam-locked') === true,
+        ariaDisabled: document.querySelector('.fab')?.getAttribute('aria-disabled')
+      }));
+      assert(!unlockAfterConfirm.lockedCls && unlockAfterConfirm.ariaDisabled === null, `${label}: Buddy did not unlock after Mock confirm`);
+      B[`${label}_mocktest_buddy_lock_and_flow`] = true;
 
-      // Buddy Learning Report & Identity
+      // Buddy Report Data Accuracy Check (B3)
+      const reportLogic = await pg.evaluate(async () => {
+        const mod = await import('./assets/js/ui/buddy.js');
+        const rep = mod.buildBuddyReportData({
+          words: {},
+          days: {},
+          p5Wrong: { 'listening:batch025-1': 1, 'reading:batch025-1': 1, 'p5-real-1': 1 },
+          mockWrong: { 'L:item1:0': 1 },
+          grammar: {},
+          listeningDone: {},
+          readingDone: {},
+          roadmap: {},
+          mockHistory: []
+        }, null, {});
+        return {
+          p5OnlyCount: rep.wrongCount === 1,
+          otherWrongCount: rep.mockOtherWrongCount === 3,
+          noFalsePositives: rep.strengths.length === 0 && rep.warnings.length === 0
+        };
+      });
+      assert(Object.values(reportLogic).every(Boolean), `${label}: Buddy report logic check failed: ${JSON.stringify(reportLogic)}`);
+
+      // Buddy Learning Report UI & Identity
       await pg.goto(url + '#/buddy');
       await pg.waitForSelector('.buddy-report');
-      await pg.waitForTimeout(320);
-      assert((await pg.locator('.nv[data-r=buddy][aria-current=page]').count()) === 1, `${label}: buddy nav not marked current`);
+      await pg.waitForTimeout(200);
+      const budTxt = await pg.innerText('#main');
+      assert(budTxt.includes('Thời gian đã ghi nhận (7 ngày)') && budTxt.includes('Chưa ghi nhận cảnh báo trong dữ liệu hiện có'), `${label}: Buddy report labels missing`);
       if (idx === 0) await pg.screenshot({ path: `qa/screenshots/1366x768-buddy-report.png` });
       await pg.click('.fab');
       await pg.waitForTimeout(120);
@@ -310,7 +455,7 @@ async function main() {
       await pg.click('.chat [data-a=close]');
       B[`${label}_buddy_report_and_identity`] = true;
 
-      // Offline SW verification under /Toeic/
+      // Offline SW & honest uncached JSON check under /Toeic/
       if (label === 'subpath_Toeic') {
         await pg.evaluate(async () => {
           if (!('serviceWorker' in navigator)) return;
@@ -325,6 +470,11 @@ async function main() {
           await pg.waitForSelector('#main h1', { timeout: 5000 });
           assert((await pg.innerText('#main')).trim().length > 0, `offline /Toeic/ blank on attempt ${attempt + 1}`);
         }
+        // Uncached Speaking/Writing/Roadmap navigation while offline should never crash or hang
+        await pg.evaluate(() => { location.hash = '#/roadmap'; });
+        await pg.waitForTimeout(250);
+        const rmTxt = await pg.innerText('#main');
+        assert(rmTxt.includes('Không tải được') || rmTxt.includes('Lộ trình'), 'offline roadmap rendered blank or hung');
         await ctx.setOffline(false);
         B['subpath_Toeic_offline_no_http_cache'] = true;
       }
@@ -346,11 +496,13 @@ async function main() {
     await iosPg.click('[data-act=pwainstall]');
     await iosPg.waitForSelector('dialog[open] .pwa-steps');
     await iosPg.waitForTimeout(160);
+    const iosTxt = await iosPg.innerText('dialog[open]');
+    assert(iosTxt.includes('Open as Web App') && iosTxt.includes('Thêm vào Màn hình chính'), 'iOS guide missing Open as Web App step');
     await iosPg.screenshot({ path: 'qa/screenshots/390x844-pwa-ios.png' });
     B['ios_safari_pwa_guide_modal'] = true;
     await iosCtx.close();
 
-    // 4. Legacy User Non-Destructive Protection Check
+    // 4. Legacy User Non-Destructive Protection Check (both old with progress & pref-only without onboarded key)
     const legCtx = await browser.newContext({ viewport: { width: 1366, height: 768 } });
     await legCtx.addInitScript(() => {
       if (!sessionStorage.getItem('seeded')) {
@@ -360,7 +512,7 @@ async function main() {
     });
     const legPg = await legCtx.newPage();
     await legPg.goto(baseUrls[0]);
-    await legPg.waitForSelector('.eval-grid');
+    await legPg.waitForSelector('[data-eval-group="graded"]');
     assert((await legPg.innerText('#who')).includes('Anh Tuấn'), 'Legacy user name altered or sent to onboarding!');
     B['legacy_user_protected'] = true;
     await legCtx.close();

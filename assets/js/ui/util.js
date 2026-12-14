@@ -13,11 +13,12 @@ try{
 export function hasLegacyClientData(){
   if(prefs.onboarded)return true;
   if(savedSnapshot&&typeof savedSnapshot==='object'){
+    if(!('onboarded'in savedSnapshot))return true;
     if(savedSnapshot.learnerName&&savedSnapshot.learnerName!=='Người học')return true;
     if(savedSnapshot.avatar&&savedSnapshot.avatar!=='fox')return true;
     if(savedSnapshot.size&&Number(savedSnapshot.size)!==100)return true;
     if(savedSnapshot.col===true||savedSnapshot.remind===true||savedSnapshot.anim===false||savedSnapshot.buddy===false)return true;
-    if('onboarded'in savedSnapshot)return !!savedSnapshot.onboarded;
+    return !!savedSnapshot.onboarded;
   }
   try{
     if(localStorage.getItem('tw.sess.v1'))return true;
