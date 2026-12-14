@@ -98,3 +98,12 @@
   - Sửa căn giữa icon thanh bên ở tablet `600–1023px` (`.shell .lb { display: none }`, `gap: 0`).
   - Bổ sung style `.in` cho ô nhập tên hồ sơ và sửa `openProfileModal()` dùng đúng `actions` của `dialog.js`.
 
+## 11. Cập nhật Đợt 11 (`v2.96.16`) – Chuẩn hóa Nghe hiểu & Thi thử 100% theo TOEIC thật
+- **Part Directions & Answer Choices chuẩn TOEIC (`assets/js/modules/shared.js`, `content.js`, `learn.js`):**
+  - Bổ sung `PART_DIRECTIONS` cho đầy đủ Parts 1–4 (tiếng Anh chuẩn TOEIC + tóm tắt tiếng Việt) ở cả Nghe hiểu và Thi thử.
+  - Bổ sung `buildListeningAudioParts()` gộp toàn bộ âm thanh thành **1 lượt phát liền mạch từ đầu**: Part 1 đọc `Statement A..D` theo 4 câu mô tả; Part 2 đọc câu hỏi nối tiếp `(A), (B), (C)` từ `choices` (đồng bộ theo `perm` khi xáo trộn ở Thi thử); Part 3–4 đọc trọn đoạn hội thoại/bài nói.
+  - Ẩn nội dung chữ của 3 đáp án Part 2 (`Đáp án A/B/C (nghe trong audio)`) trong lúc làm bài ở cả Nghe hiểu lẫn Thi thử, chỉ mở sau khi nộp.
+- **Loại bỏ phát âm thanh rời rạc (`assets/js/modules/content.js`):** Bỏ hoàn toàn các nút nghe câu hỏi (`lquestion`), nghe từng lựa chọn (`lchoice` – sửa lỗi đọc `"Option A. Option A"`), nghe tiêu đề (`ltitle`) và nghe từng lượt thoại (`lseg`); chỉ giữ phát toàn bài từ đầu.
+- **Dịch nghĩa tiếng Việt ngay dưới từng câu tiếng Anh (`assets/js/modules/content.js`):** `pairTranscriptTranslations()` ghép bản dịch tiếng Việt nằm ngay dưới mỗi câu tiếng Anh trong transcript sau khi nộp bài.
+- **Sửa lỗi highlight chữ cái đơn `a, n, v, s...` (`assets/js/modules/content.js`):** Tách `HL_POS_SINGLE_RE` phân biệt chữ hoa (`S, V, O, N`) không khớp vào `'s` hay chữ thường, chỉ áp dụng ngoài thẻ HTML, và dùng `partLabel()` chuyển đổi các nhãn đơn (`s, o, v, n, a, an...`) sang tên tiếng Việt rõ ràng trong phân tích ví dụ ngữ pháp.
+

@@ -269,7 +269,7 @@ def main():
                 pg.wait_for_selector('[data-act=lans]')
                 lis_txt = pg.inner_text('#main')
                 assert 'Từng lượt thoại' not in lis_txt and 'Hiện transcript' not in lis_txt, f'{label}: listening leaked transcript'
-                assert pg.locator('[data-act=ltitle]').count() == 0, f'{label}: Part 1 title speak button visible before submit'
+                assert 'Part Directions' in lis_txt and pg.locator('[data-act=lquestion],[data-act=lchoice],[data-act=lseg]').count() == 0, f'{label}: Part Directions missing or per-line audio still present'
                 assert 'Bài nghe Part 1' in lis_txt, f'{label}: Part 1 placeholder title missing before submit'
                 pg.click('[data-act=lans][data-arg="0"]')
                 pg.click('[data-act=lconfirm]')
@@ -278,7 +278,7 @@ def main():
                     pg.click('dialog [data-v=ok]')
                     pg.wait_for_timeout(150)
                 assert 'Transcript' in pg.inner_text('#main'), f'{label}: listening transcript not revealed after submit'
-                assert pg.locator('[data-act=ltitle]').count() == 1, f'{label}: Part 1 title speak button not revealed after submit'
+                assert 'part1-' not in pg.inner_text('#main') or pg.locator('[data-act=lseg]').count() == 0, f'{label}: per-segment audio leaked'
                 B[f'{label}_listening_flow'] = True
 
                 # Mocktest: Ôn câu từng sai empty state & review past history item

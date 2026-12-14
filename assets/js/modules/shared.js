@@ -136,3 +136,58 @@ export function openGoogleAiHandoff(prompt, title='Mở Google AI'){
     return {url,prompt:fullPrompt,opened:false,truncated};
   });
 }
+
+export const PART_DIRECTIONS={
+  'Part 1':{
+    en:'Directions: For each question in this part, you will hear four statements about a picture in your textbook. When you hear the statements, you must select the one statement that best describes what you see in the picture. Then find the number of the question on your answer sheet and mark your answer. The statements will not be printed in your test book and will be spoken only one time.',
+    vi:'Hướng dẫn Part 1: Bạn sẽ nghe 4 câu mô tả một bức ảnh. Chọn câu mô tả đúng nhất nội dung trong ảnh. Các câu sẽ không được in trên màn hình và chỉ đọc một lượt.'
+  },
+  'Part 2':{
+    en:'Directions: You will hear a question or statement and three responses spoken in English. They will not be printed in your test book and will be spoken only one time. Select the best response to the question or statement and mark the letter (A), (B), or (C) on your answer sheet.',
+    vi:'Hướng dẫn Part 2: Bạn sẽ nghe một câu hỏi hoặc câu nói và 3 câu phản hồi (A, B, C) bằng tiếng Anh. Cả câu hỏi lẫn 3 đáp án đều không in trên màn hình. Chọn phản hồi phù hợp nhất.'
+  },
+  'Part 3':{
+    en:'Directions: You will hear some conversations between two or more people. You will be asked to answer three questions about what the speakers say in each conversation. Select the best response to each question and mark the letter (A), (B), (C), or (D) on your answer sheet. The conversations will not be printed in your test book and will be spoken only one time.',
+    vi:'Hướng dẫn Part 3: Bạn sẽ nghe các đoạn hội thoại và trả lời các câu hỏi về nội dung đã nghe. Đoạn hội thoại không in trên màn hình.'
+  },
+  'Part 4':{
+    en:'Directions: You will hear some talks given by a single speaker. You will be asked to answer three questions about what the speaker says in each talk. Select the best response to each question and mark the letter (A), (B), (C), or (D) on your answer sheet. The talks will not be printed in your test book and will be spoken only one time.',
+    vi:'Hướng dẫn Part 4: Bạn sẽ nghe các bài nói ngắn của một người nói và trả lời các câu hỏi về nội dung bài nói. Bài nói không in trên màn hình.'
+  }
+};
+
+export function buildListeningAudioParts(it, opts={}){
+  if(!it)return [];
+  const parts=[];
+  const partName=String(it.part||'').trim();
+  if(opts.includeDirections && PART_DIRECTIONS[partName]?.en){
+    parts.push(PART_DIRECTIONS[partName].en);
+  }
+  const segs=it.segments||[];
+  if(partName==='Part 1'){
+    segs.forEach((s,i)=>{
+      const txt=String(s?.text||'').trim();
+      if(txt)parts.push(`Statement ${'ABCD'[i]||i+1}. ${txt}`);
+    });
+    return parts;
+  }
+  if(partName==='Part 2'){
+    segs.forEach(s=>{
+      const sents=String(s?.text||'').split(/(?<=[.!?])\s+/).filter(Boolean);
+      parts.push(...sents);
+    });
+    const q0=(it.questions||[])[0];
+    const ch=q0?.choices||[];
+    const perm=Array.isArray(opts.perm)&&opts.perm.length===ch.length?opts.perm:ch.map((_,i)=>i);
+    perm.forEach((oi,di)=>{
+      const ctxt=String(ch[oi]||'').trim();
+      if(ctxt)parts.push(`${'ABC'[di]||di+1}. ${ctxt}`);
+    });
+    return parts;
+  }
+  segs.forEach(s=>{
+    const sents=String(s?.text||'').split(/(?<=[.!?])\s+/).filter(Boolean);
+    parts.push(...sents);
+  });
+  return parts;
+}

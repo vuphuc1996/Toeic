@@ -8,7 +8,7 @@ import {modal} from '../ui/dialog.js';
 import {getSession,setSession,states} from './sessions.js';
 import {flashcardsPool,reviewQueue,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
 import {categories,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
-import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,badData,posLabel} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts} from './shared.js';
 import {ctx,redraw} from './screens.js';
 
 /* ================= Flashcards — always 10 words per session ================= */
@@ -226,7 +226,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
       ${curQ._photo?`<img class="listening-image" src="${esc(curQ._photo)}" alt="${esc(curQ._imageAlt||curQ._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}
       ${(curQ._transcript||curQ._context)?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(curQ._transcript||curQ._context)}</p>`:''}
       <h3 class="wrap">${esc(curQ.sentence||curQ.question||'')}</h3>
-      ${permFor(curQ,m,m.cur).map((oi,di)=>`<button class="opt ${oi===curQ.answerIndex?'ok':oi===m.ans[m.cur]?'bad':''}" disabled aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(curQ.choices[oi])}${oi===curQ.answerIndex?' ✓ Đáp án đúng':oi===m.ans[m.cur]?' ✕ Bạn chọn':''}</span></button>`).join('')}
+      ${permFor(curQ,m,m.cur).map((oi,di)=>{const p1s=(curQ._sec==='L'&&curQ._part==='Part 1'&&curQ._rawSegs?.[oi]?.text)?` — ${curQ._rawSegs[oi].text}`:'';return `<button class="opt ${oi===curQ.answerIndex?'ok':oi===m.ans[m.cur]?'bad':''}" disabled aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(curQ.choices[oi]+p1s)}${oi===curQ.answerIndex?' ✓ Đáp án đúng':oi===m.ans[m.cur]?' ✕ Bạn chọn':''}</span></button>`}).join('')}
       <div class="card tint sm"><b>Giải thích</b> ${esc(curQ.explanation||'')}</div>
       <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button></div>
     </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="qmap">${qMap(m,slice,total,rev)}</div><button class="btn" data-act="mreset">Làm bài mới</button></section></div>`;
@@ -253,9 +253,9 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   <div class="row sp"><span class="badge">${esc(modeLabel)}</span><div class="row"><span id="mk-timer" class="${ts.cls}" aria-live="off">${m.timed===false?'⏱ ':'⏳ '}${fmtSec(ts.sec)}</span><button class="btn sm" data-act="mpause">⏸ Tạm dừng</button></div></div>
   <div class="mock-layout"><section class="card q">
     <div class="sm mut">Câu ${m.cur+1} / ${total} ${q._part?`· ${esc(q._part)}`:''} ${m.marked[m.cur]?'· <span class="badge">Đánh dấu xem lại</span>':''}</div>
-    ${q._sec==='L'?`${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._audioParts||[]).length?`<div class="row"><button class="btn" data-act="mplay">${icon('lis',17,'currentColor')} Nghe đoạn audio</button><button class="btn" data-act="mstop">■ Dừng</button></div>`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
+    ${q._sec==='L'?`${PART_DIRECTIONS[q._part]?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions (${esc(q._part)})</summary><p class="wrap sm" style="margin-top:6px">${esc(PART_DIRECTIONS[q._part].en)}</p><p class="mut wrap sm" style="margin-top:4px">${esc(PART_DIRECTIONS[q._part].vi)}</p></details>`:''}${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._audioParts||[]).length?`<div class="row"><button class="btn p" data-act="mplay">${icon('lis',17,'currentColor')} Phát toàn bài (từ đầu)</button><button class="btn" data-act="mstop">■ Dừng</button></div>`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
     <h3 class="wrap">${esc(q.sentence||q.question||'')}</h3>
-    ${permFor(q,m,m.cur).map((oi,di)=>`<button class="opt ${m.ans[m.cur]===oi?'sel':''}" data-act="ans" data-arg="${di}" aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(q.choices[oi])}</span></button>`).join('')}
+    ${permFor(q,m,m.cur).map((oi,di)=>{const maskP2=q._sec==='L'&&q._part==='Part 2';const lbl=maskP2?`Đáp án ${'ABC'[di]||di+1} (nghe trong audio)`:q.choices[oi];return `<button class="opt ${m.ans[m.cur]===oi?'sel':''}" data-act="ans" data-arg="${di}" aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(lbl)}</span></button>`}).join('')}
     <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button><button class="btn ${m.marked[m.cur]?'p':''}" data-act="mmark" style="margin-left:auto">${m.marked[m.cur]?'Bỏ đánh dấu':'Đánh dấu xem lại'}</button></div>
   </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="qmap">${qMap(m,slice,total,false)}</div><div class="stack" style="gap:8px"><button class="btn p" data-act="msubmit">Nộp bài</button><span class="sm mut">Câu đã trả lời ${nAns} · đánh dấu ${Object.keys(m.marked).length}</span></div></section></div></div>`;
 }});
@@ -290,12 +290,12 @@ async function buildMockPool(mode){
     for(const it of lis){
       if(!it?.id)continue;
       const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
-      const audioParts=(it.segments||[]).flatMap(s=>String(s.text||'').split(/(?<=[.!?])\s+/).filter(Boolean));
+      const audioParts=buildListeningAudioParts(it,{includeDirections:true});
       const qs=it.questions||[];
       for(let qi=0;qi<qs.length;qi++){
         const q=qs[qi];
         if(!q||q.mockEligible===false)continue;
-        lPool.push({...q,_key:`L:${it.id}:${qi}`,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_audioParts:audioParts,_transcript:ctxTxt});
+        lPool.push({...q,_key:`L:${it.id}:${qi}`,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_audioParts:audioParts,_rawSegs:it.segments||[],_transcript:ctxTxt});
       }
     }
     const rPool=[...cleanP5];
@@ -341,13 +341,13 @@ async function restoreMockPool(saved){
   for(const it of lis){
     if(!it?.id)continue;
     const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
-    const audioParts=(it.segments||[]).flatMap(s=>String(s.text||'').split(/(?<=[.!?])\s+/).filter(Boolean));
+    const audioParts=buildListeningAudioParts(it,{includeDirections:true});
     const qs=it.questions||[];
     for(let qi=0;qi<qs.length;qi++){
       const q=qs[qi];
       if(!q)continue;
       const key=`L:${it.id}:${qi}`;
-      byKey.set(key,{...q,_key:key,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_audioParts:audioParts,_transcript:ctxTxt});
+      byKey.set(key,{...q,_key:key,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_audioParts:audioParts,_rawSegs:it.segments||[],_transcript:ctxTxt});
     }
   }
   for(const it of rds){
@@ -470,7 +470,12 @@ export async function mockReviewHistory(idx){
     toast({type:'error',title:'Lỗi mở lại bài thi',msg:String(e?.message||e)});
   }
 }
-export function mockPlay(){const m=mk(),q=(ctx.p5||[])[m.cur];if(q?._audioParts?.length)speakSequence(q._audioParts,1,{pauseMs:800})}
+export function mockPlay(){
+  const m=mk(),q=(ctx.p5||[])[m.cur];
+  if(!q)return;
+  const parts=q._rawSegs?buildListeningAudioParts({part:q._part,segments:q._rawSegs,questions:[q]},{includeDirections:true,perm:permFor(q,m,m.cur)}):q._audioParts;
+  if(parts?.length)speakSequence(parts,1,{pauseMs:800});
+}
 export function mockStop(){stopSpeak()}
 export function mockPause(){const m=mk();if(m.state===states.ACTIVE&&m.ph==='answer'){m.elapsedMs=curElapsedMs(m);m.startedAt=0;m.state=states.PAUSED;mockStopTimer();setSession('mocktest',m);if(ctx.cur==='mocktest')redraw()}}
 export function mockResume(){const m=mk();if(m.state===states.PAUSED){m.startedAt=Date.now();m.state=states.ACTIVE;setSession('mocktest',m);redraw()}}
