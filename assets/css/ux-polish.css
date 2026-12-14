@@ -81,7 +81,7 @@ body{
 .hdr .who .ico{width:34px;height:34px;background:#eef3fb;color:#51698f}
 #main{
   max-width:1360px;
-  padding:clamp(22px,3vw,36px) clamp(18px,3vw,40px) 112px;
+  padding:clamp(22px,3vw,36px) clamp(18px,3vw,40px) 40px;
 }
 .page-h{margin-bottom:22px;gap:12px 20px}
 .page-h h1{
@@ -120,13 +120,7 @@ body{
   align-items:center;
   gap:12px;
 }
-.card.link::before{
-  content:"";
-  width:8px;height:8px;flex:none;
-  border-radius:50%;
-  background:#7e9ce5;
-  box-shadow:0 0 0 6px #edf3ff;
-}
+
 @media(hover:hover){
   .card:not(.dark):hover{border-color:#d4def0;box-shadow:0 10px 26px rgba(25,48,88,.075)}
   .card.link:hover{transform:translateY(-2px);border-color:#cbd9f4;background:#fbfcff}
@@ -214,7 +208,7 @@ body{
   :root{--nav-h:66px;--hdr:56px}
   .hdr{padding-inline:12px;gap:7px}
   .hdr h2{font-size:.9rem}
-  #main{padding:20px 14px calc(var(--nav-h) + var(--safe-b) + 104px)}
+  #main{padding:20px 14px 24px}
   .page-h{margin-bottom:17px}
   .page-h h1{font-size:1.55rem}
   .grid{gap:13px}
@@ -249,3 +243,8 @@ body{
 @media(prefers-reduced-motion:reduce){
   .card,.card.link,.btn,.nv,.item,.chip{transition:none!important}
 }
+
+/* Preserve status background tint on active list items */
+.item[data-status=ok][aria-current=true]{background:var(--ok-bg);border-color:var(--ok-bd)}
+.item[data-status=warn][aria-current=true]{background:var(--warn-bg);border-color:var(--warn-bd)}
+.item[data-status=err][aria-current=true]{background:var(--err-bg);border-color:var(--err-bd)}

@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'toeic-workspace-shell-v2.96.9';
+const CACHE_VERSION = 'toeic-workspace-shell-v2.96.12';
 const SHELL_ASSETS = [
   './',
   './index.html',
@@ -33,7 +33,7 @@ const SHELL_ASSETS = [
 self.addEventListener('install', event => {
   event.waitUntil(
     caches.open(CACHE_VERSION)
-      .then(cache => cache.addAll(SHELL_ASSETS))
+      .then(cache => cache.addAll(SHELL_ASSETS.map(u => new Request(u, { cache: 'reload' }))))
       .then(() => self.skipWaiting())
   );
 });
@@ -57,11 +57,33 @@ self.addEventListener('fetch', event => {
   if (url.origin !== self.location.origin) return;
 
   // Never intercept or overwrite data/** or user storage endpoints.
-  if (url.pathname.includes('/data/')) return;
+  if (url.pathname.startsWith(new URL('./data/', self.registration.scope).pathname)) return;
 
   if (req.mode === 'navigate') {
     event.respondWith(
       fetch(req).catch(() => caches.match('./index.html', { ignoreSearch: true }))
+    );
+    return;
+  }
+
+  const isCodeOrStyle = url.pathname.endsWith('.js') || url.pathname.endsWith('.css');
+  if (isCodeOrStyle) {
+    event.respondWith(
+      caches.open(CACHE_VERSION).then(cache =>
+        cache.match(req, { ignoreSearch: true }).then(cached => {
+          const networkUpdate = fetch(req).then(res => {
+            if (res && res.ok && res.type === 'basic') {
+              cache.put(req, res.clone()).catch(() => {});
+            }
+            return res;
+          }).catch(() => cached);
+          if (cached) {
+            event.waitUntil(networkUpdate);
+            return cached;
+          }
+          return networkUpdate;
+        })
+      )
     );
     return;
   }

@@ -2,18 +2,39 @@
 import {routes,guards,reg} from '../router.js';
 import {toast} from '../ui/toast.js';
 import {prefs,save,applyPrefs,esc,store} from '../ui/util.js';
-import {initBuddy,syncBuddy,openBuddy} from '../ui/buddy.js';
+import {icon} from '../ui/icons.js';
+import {buildAiPrompt,openGoogleAiHandoff} from './shared.js';
+import {initBuddy,syncBuddy,openBuddy,setBuddyFocus} from '../ui/buddy.js';
 import {PKEY,loadProgress,writeProgress,stats,emptyProgress,localDateKey} from '../data/progress.js';
 import {SESSION_KEY,exportAllStore,restoreAllStore} from '../data/store.js';
 import {initSessions,getSessions,flushSessions,clearSessionMirror} from './sessions.js';
-import {dictTab,dictLoad,dictTopics,dictQuery,dictFilter,dictPick,dictPage,dictReset,dictAddReview,dictState} from './dictionary.js';
+import {dictTab,dictLoad,dictTopics,dictQuery,dictFilter,dictFilterToggle,dictPick,dictPage,dictReset,dictAddReview,dictState} from './dictionary.js';
 import {roadmapLoad,roadmapTab,roadmapLevel,roadmapToggle,foundSub,foundNav,foundAns,placementAns,placementSubmit,placementReset,grammarLoad,grammarTab,grammarCategory,grammarSelect,grammarQuery,grammarClear,grammarDone,grammarAns,listeningLoad,listeningPlay,listeningReplay,listeningTodo,listeningPart,listeningJump,listeningNav,listeningRate,listeningAns,listeningQi,listeningConfirm,listeningStop,listeningSpeakTitle,listeningSpeakSegment,listeningSpeakQuestion,listeningSpeakChoice,listeningSpeakExplanation,readingLoad,readingTodo,readingPart,readingJump,readingNav,readingAns,readingQi,readingConfirm,readingSpeakTitle,readingSpeakDocument,readingSpeakPassage,readingSpeakQuestion,readingSpeakChoice,readingSpeakExplanation,speakingLoad,speakingSelect,speakingStart,speakingStop,speakingClear,writingLoad,writingDirty,writingSaveGuard,writingSelect,writingInput,writingSave,writingRestore,writingClear,contentStats,contentAiPayload} from './content.js';
 import {flashTopic,flashCefr,flashStart,flashFlip,flashNext,flashPause,flashResume,reviewStart,reviewReveal,reviewNext,reviewDone,reviewPause,mockMode,mockReload,mockStart,mockAns,mockGo,mockPrev,mockNext,mockMark,mockSubmit,mockBack,mockConfirm,mockReset,mockPause,mkDirty,mockAiPayload} from './learn.js';
 
 export const ctx={view:null,cur:'dashboard',progress:emptyProgress(),stats:null,p5:[]};
 let booted=false;
-export function redraw(){if(ctx.view&&routes[ctx.cur])ctx.view.innerHTML=routes[ctx.cur].render()}
-export function draw(fresh=false){if(!ctx.view||!routes[ctx.cur])return;redraw();if(fresh){ctx.view.classList.remove('enter');ctx.view.classList.add('pre');void ctx.view.offsetWidth;ctx.view.classList.add('enter');requestAnimationFrame(()=>requestAnimationFrame(()=>ctx.view?.classList.remove('pre')))}}
+export function redraw(){
+  if(!ctx.view||!routes[ctx.cur])return;
+  const sp=ctx.view.querySelector('.scroll-pane')?.scrollTop||0;
+  const pp=ctx.view.querySelector('.pane-sticky')?.scrollTop||0;
+  const wy=window.scrollY;
+  const ae=document.activeElement;
+  let focusSel=null;
+  if(ae&&ctx.view.contains(ae)){
+    if(ae.id)focusSel='#'+CSS.escape(ae.id);
+    else if(ae.dataset?.in)focusSel=`[data-in="${CSS.escape(ae.dataset.in)}"]`;
+    else if(ae.dataset?.act){
+      focusSel=`[data-act="${CSS.escape(ae.dataset.act)}"]`+(ae.dataset.arg!==undefined?`[data-arg="${CSS.escape(ae.dataset.arg)}"]`:'');
+    }
+  }
+  ctx.view.innerHTML=routes[ctx.cur].render();
+  const nsp=ctx.view.querySelector('.scroll-pane');if(nsp&&sp)nsp.scrollTop=sp;
+  const npp=ctx.view.querySelector('.pane-sticky');if(npp&&pp)npp.scrollTop=pp;
+  if(wy)window.scrollTo(0,wy);
+  if(focusSel){const nf=ctx.view.querySelector(focusSel);nf?.focus?.({preventScroll:true})}
+}
+export function draw(fresh=false){if(!ctx.view||!routes[ctx.cur])return;setBuddyFocus(ctx.cur);redraw();if(fresh){ctx.view.classList.remove('enter');ctx.view.classList.add('pre');void ctx.view.offsetWidth;ctx.view.classList.add('enter');requestAnimationFrame(()=>requestAnimationFrame(()=>ctx.view?.classList.remove('pre')))}}
 export function stopSpeak(){listeningStop()}
 export function bind(view){ctx.view=view;
  view.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const a=b.dataset.act,v=b.dataset.arg;
@@ -21,6 +42,7 @@ export function bind(view){ctx.view=view;
  });
  view.addEventListener('input',e=>{const t=e.target;if(t.dataset?.in==='dict')dictQuery(t.value);if(t.dataset?.in==='gq')grammarQuery(t.value);if(t.dataset?.in==='wr')writingInput(t.value)});
  view.addEventListener('change',e=>{const t=e.target;if(t.id==='imp'&&t.files?.[0])importBackup(t.files[0]);if(t.dataset?.ch==='ljump')listeningJump(t.value);if(t.dataset?.ch==='rdjump')readingJump(t.value)});
+ view.addEventListener('toggle',e=>{if(e.target.matches?.('.filter-box'))dictFilterToggle(e.target.open)},true);
 }
 const dayLabels=['CN','T2','T3','T4','T5','T6','T7'];
 function calcStreak(days){
@@ -37,17 +59,23 @@ function dashboard(){
  const max=Math.max(1,...week.map(x=>x.mins)),total=Object.values(ctx.progress.days).reduce((a,b)=>a+(Number(b)||0),0);
  const streak=calcStreak(ctx.progress.days||{});
  const lastMock=ctx.progress.mockHistory?.[0];
+ const goalMins=20,pct=Math.min(1,(s.todayMinutes||0)/goalMins),dashOff=(301.6*(1-pct)).toFixed(1);
+ const coreLinks=[['dictionary','Từ điển','book2','Tra cứu & lọc từ'],['flashcards','Flashcards','cards','Phiên 10 từ'],['review','Ôn tập','rep',`${s.due} từ đến hạn`]];
+ const skillLinks=[['grammar','Ngữ pháp','gram'],['listening','Nghe','lis'],['reading','Đọc','read'],['roadmap','Lộ trình','route'],['mocktest','Thi thử','test']];
  return `<div class="page-h"><div><h1>Tổng quan học tập</h1><p class="mut">Tổng hợp từ dữ liệu học tập đã lưu trên thiết bị.</p></div></div>
  <div class="grid dash">
  <section class="card dark a7 stack"><h3>Tiến độ từ vựng</h3><div class="row sp"><div><span class="big">${s.total}</span><span class="mut"> mục từ đã học</span></div><span class="sm mut">${s.mastered} từ thành thạo</span></div><div class="row sp sm"><span>Đã ghi nhận học</span><b>${s.learned}</b></div><div class="row sp sm"><span>Tổng lượt ôn · Chuỗi học</span><b>${s.totals?.reviews||0} · ${streak} ngày</b></div></section>
- <section class="card a5 stack"><h3>Mục tiêu hôm nay</h3><div class="row nw"><div class="ring"><div><b style="font-size:1.8rem">${s.todayMinutes}</b><div class="sm mut">phút học</div></div></div><div class="stack"><b>${s.due} từ đến hạn</b><span class="sm mut">Số liệu lấy từ tiến độ đã lưu.</span><a class="btn p" href="#/review">Mở ôn tập</a></div></div></section>
+ <section class="card a5 stack"><h3>Mục tiêu hôm nay</h3><div class="row nw"><div class="ring"><svg viewBox="0 0 112 112" width="112" height="112" aria-hidden="true"><circle cx="56" cy="56" r="48" fill="none" stroke="#e6ecf8" stroke-width="8"/><circle cx="56" cy="56" r="48" fill="none" stroke="var(--blue)" stroke-width="8" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="${dashOff}"/></svg><div><b style="font-size:1.8rem">${s.todayMinutes}</b><div class="sm mut">phút học</div></div></div><div class="stack"><b>${s.due} từ đến hạn</b><span class="sm mut">Mốc gợi ý ${goalMins} phút/ngày.</span><a class="btn p" href="#/review">Mở ôn tập</a></div></div></section>
  <section class="card a7"><div class="row sp"><h3>Hoạt động 7 ngày</h3><span class="sm mut">${total} phút tích lũy</span></div><div class="week">${week.map(x=>`<div><span>${x.mins||''}</span><i style="--v:${x.mins/max*100}%"></i><span>${x.label}</span></div>`).join('')}</div></section>
  <section class="card a5 stack"><h3>Tiến độ học tập</h3><div class="row sp"><span>Ngữ pháp</span><b>${cs.grammarDone} bài</b></div><div class="row sp"><span>Nghe · Đọc</span><b>${cs.listeningDone} · ${cs.readingDone}</b></div><div class="row sp"><span>Lộ trình</span><b>${cs.roadmapDone} bài</b></div>${lastMock?`<div class="row sp"><span>Thi thử gần nhất</span><b>${lastMock.good}/${lastMock.total}</b></div>`:''}</section>
- <section class="a12 stack"><div class="row sp"><h3>Bắt đầu học</h3><span class="sm mut">Dữ liệu thật · cập nhật tại chỗ</span></div><div class="grid g4">${[['dictionary','Từ điển'],['flashcards','Flashcards'],['review','Ôn tập'],['grammar','Ngữ pháp'],['listening','Nghe'],['reading','Đọc'],['roadmap','Lộ trình'],['mocktest','Thi thử']].map(x=>`<a class="card link" href="#/${x[0]}">${x[1]}</a>`).join('')}</div></section>
+ <section class="a12 stack"><div class="row sp"><h3>Bắt đầu học</h3><span class="sm mut">Ưu tiên hằng ngày &amp; Luyện kỹ năng</span></div>
+   <div class="g3">${coreLinks.map(x=>`<a class="card link" href="#/${x[0]}"><span class="ico">${icon(x[2],20,'currentColor')}</span><span class="grow"><b>${x[1]}</b><small class="mut sm" style="display:block;font-weight:400">${x[3]}</small></span></a>`).join('')}</div>
+   <div class="g5">${skillLinks.map(x=>`<a class="card link" href="#/${x[0]}"><span class="ico">${icon(x[2],18,'currentColor')}</span><b>${x[1]}</b></a>`).join('')}</div>
+ </section>
  </div>`;
 }
 reg('dashboard',{title:'Tổng quan học tập',render:dashboard});
-reg('buddy',{title:'Robot Buddy',render:()=>`<div class="page-h"><div><h1>Robot Buddy</h1><p class="mut">Trợ lý theo kịch bản có sẵn trên thiết bị.</p></div></div><section class="card stack"><p>Robot Buddy hỗ trợ điều hướng nhanh đến các chức năng học tập. Không có kết nối chatbot AI trực tuyến trong phiên bản này.</p><div class="row"><button class="btn p" data-act="openbuddy">Mở Robot Buddy</button><button class="btn" data-act="ai" data-arg="general">✨ Mở Google AI (ngoài ứng dụng)</button></div></section>`});
+reg('buddy',{title:'Robot Buddy',render:()=>`<div class="page-h"><div><h1>Robot Buddy</h1><p class="mut">Trợ lý theo kịch bản có sẵn trên thiết bị.</p></div></div><section class="card stack"><p>Robot Buddy hỗ trợ điều hướng nhanh đến các chức năng học tập. Không có kết nối chatbot AI trực tuyến trong phiên bản này.</p><div class="row"><button class="btn p" data-act="openbuddy">Mở Robot Buddy</button><button class="btn" data-act="ai" data-arg="general">✨ Mở Google AI</button></div></section>`});
 reg('settings',{title:'Cài đặt',render:()=>`<div class="page-h"><div><h1>Cài đặt</h1><p class="mut">Tùy chỉnh giao diện và trải nghiệm trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Hiển thị</h3><div class="chips">${[100,112.5,125].map(n=>`<button class="chip" data-act="size" data-arg="${n}" aria-pressed="${prefs.size===n}">${n}%</button>`).join('')}</div><button class="btn" data-act="toggle" data-arg="buddy">Robot Buddy: ${prefs.buddy?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="anim">Hiệu ứng: ${prefs.anim?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="remind">Nhắc học: ${prefs.remind?'Bật':'Tắt'}</button></section><section class="card stack"><h3>Dữ liệu cá nhân</h3><p class="mut sm">Cài đặt lưu trong trình duyệt. Tiến độ và phiên học lưu bằng IndexedDB.</p><button class="btn" data-act="resetPrefs">Khôi phục cài đặt mặc định</button></section></div>`});
 reg('data',{title:'Quản lý dữ liệu',render:()=>`<div class="page-h"><div><h1>Quản lý dữ liệu</h1><p class="mut">Sao lưu và khôi phục tiến độ học trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Sao lưu</h3><p class="mut sm">Bao gồm cài đặt, tiến độ từ vựng, lịch sử thi và các phiên học trong IndexedDB.</p><button class="btn p" data-act="export">Xuất bản sao lưu JSON</button><label class="btn">Khôi phục từ tệp<input id="imp" type="file" accept=".json,application/json" hidden></label></section><section class="card stack"><h3>Trạng thái kho dữ liệu</h3><div class="row sp"><span>Từ vựng</span><b>2.384 (chính)</b></div><div class="row sp"><span>Ngữ pháp</span><b>154 bài · 150 ĐTBQT</b></div><div class="row sp"><span>Bài nghe</span><b>335 mục</b></div><div class="row sp"><span>Bài đọc</span><b>149 mục hoạt động</b></div><p class="sm mut">Số lượng theo manifest và các thư viện dữ liệu đã kiểm định.</p></section></div>`});
 const actions={
@@ -60,7 +88,7 @@ const actions={
  gtab(v){grammarTab(v)},gcat(v){grammarCategory(v)},gsel(v){grammarSelect(v)},gclr(){grammarClear()},gans(v){grammarAns(v)},gdone(){const id=grammarDone();if(id)persistProgress().then(redraw)},gq(v){grammarQuery(v)},
  rtab(v){roadmapTab(v)},rlevel(v){roadmapLevel(v)},async rtog(v){await roadmapToggle(v)},fsub(v){foundSub(v)},fnav(v){foundNav(v)},fans(v){foundAns(v)},plans(v){placementAns(v)},plsub(){placementSubmit()},plreset(){placementReset()},
  wsel(v){writingSelect(v)},wrestore(){writingRestore()},wsave(){writingSave()},wclr(){writingClear()},spsel(v){speakingSelect(v)},spstart(){speakingStart()},spstop(){speakingStop()},spclear(){speakingClear()},
- openbuddy(){openBuddy()},size(v){prefs.size=Number(v);save();applyPrefs();redraw()},toggle(k){prefs[k]=!prefs[k];save();applyPrefs();syncBuddy();redraw()},resetPrefs(){Object.assign(prefs,{buddy:true,anim:true,remind:false,size:100,col:false,mini:false});save();applyPrefs();syncBuddy();redraw()},export(){exportBackup()},toast(v){toast({type:v,msg:v})},retry(){enterRoute(ctx.cur,null)},async ai(k){const {buildAiPrompt,openGoogleAiHandoff}=await import('./shared.js');const data=k==='word'?(dictState.opened||{}):k==='mocktest'?mockAiPayload():(['grammar','listening','reading'].includes(k)?contentAiPayload(k):{});await openGoogleAiHandoff(buildAiPrompt(k,data))}
+ openbuddy(){openBuddy()},size(v){prefs.size=Number(v);save();applyPrefs();redraw()},toggle(k){prefs[k]=!prefs[k];save();applyPrefs();syncBuddy();redraw()},resetPrefs(){Object.assign(prefs,{buddy:true,anim:true,remind:false,size:100,col:false,mini:false});save();applyPrefs();syncBuddy();redraw()},export(){exportBackup()},toast(v){toast({type:v,msg:v})},retry(){enterRoute(ctx.cur,null)},ai(k){const data=k==='word'?(dictState.opened||{}):k==='mocktest'?mockAiPayload():(['grammar','listening','reading'].includes(k)?contentAiPayload(k):{});openGoogleAiHandoff(buildAiPrompt(k,data))}
 };
 async function persistProgress(){await writeProgress(ctx.progress);ctx.stats=stats(ctx.progress)}
 async function exportBackup(){

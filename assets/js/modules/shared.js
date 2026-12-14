@@ -64,7 +64,7 @@ export function detailCard(w){
   ${tipText?`<div><h3>Mẹo ghi nhớ</h3><p class="wrap sm">${esc(tipText)}</p></div>`:''}
   ${(w.collocations||[]).length?`<div><h3>Cụm từ thường đi kèm</h3><p class="wrap sm">${esc(w.collocations.join(' · '))}</p></div>`:''}
   ${(w.word_family||[]).length?`<div><h3>Họ từ</h3><p class="wrap sm">${esc(w.word_family.join(' · '))}</p></div>`:''}
-  <div class="row"><button class="btn" data-act="speak" data-arg="${esc(w.word)}">${icon('lis',17,'currentColor')} Nghe phát âm</button>${inReview(w.id)?`<span class="badge" style="background:#e7f5ed;color:var(--ok)">✓ Đang trong bộ ôn tập</span>`:`<button class="btn p" data-act="addrev" data-arg="${esc(w.id)}">+ Thêm vào Ôn tập</button>`}<button class="btn" data-act="ai" data-arg="word">✨ Hỏi Google AI</button></div>
+  <div class="row"><button class="btn" data-act="speak" data-arg="${esc(w.word)}">${icon('lis',17,'currentColor')} Nghe phát âm</button>${inReview(w.id)?`<span class="badge" style="background:#e7f5ed;color:var(--ok)">✓ Đang trong bộ ôn tập</span>`:`<button class="btn p" data-act="addrev" data-arg="${esc(w.id)}">+ Thêm vào Ôn tập</button>`}<button class="btn" data-act="ai" data-arg="word">✨ Hỏi Google AI</button>${ctx.cur==='dictionary'?'<a class="btn" href="#/word">Mở toàn trang ↗</a>':''}</div>
   </article>`;
 }
 const inReview=id=>!!(ctx.progress?.words?.[id]);
@@ -100,20 +100,35 @@ export function buildAiPrompt(kind, data={}){
   return 'Tôi đang ôn luyện TOEIC (Từ vựng, Ngữ pháp, Nghe hiểu, Đọc hiểu). Hãy đóng vai trợ giảng TOEIC và hỏi tôi muốn luyện kỹ năng nào hôm nay.';
 }
 
-export async function openGoogleAiHandoff(prompt, title='Chuyển ngữ cảnh sang Google AI'){
-  const url='https://gemini.google.com/app?q='+encodeURIComponent(String(prompt||'').slice(0,1500));
-  const v=await modal({
-    title,
-    html:`<p class="mut sm">Prompt đã được tạo theo ngữ cảnh học tập hiện tại (không gửi dữ liệu tự động nếu bạn chưa bấm mở).</p>
-    <textarea id="ai-prompt-box" class="field" readonly style="min-height:150px;margin-top:8px">${esc(prompt)}</textarea>
-    <div class="row" style="margin-top:10px">
-      <a class="btn p" href="${esc(url)}" target="_blank" rel="noopener noreferrer" data-v="open">Mở Google AI (Gemini) ↗</a>
-    </div>`,
-    actions:[{t:'Sao chép prompt',v:'copy'},{t:'Đóng',v:'cancel'}]
-  });
-  if(v==='copy'){
-    try{await navigator.clipboard?.writeText(prompt);toast({type:'success',title:'Đã sao chép prompt'})}
-    catch{toast({type:'info',title:'Hãy sao chép thủ công',msg:'Trình duyệt chưa cấp quyền clipboard.'})}
+export function openGoogleAiHandoff(prompt, title='Mở Google AI'){
+  const fullPrompt=String(prompt||'');
+  const truncated=fullPrompt.length>1500;
+  const url='https://www.google.com/search?udm=50&q='+encodeURIComponent(fullPrompt.slice(0,1500));
+  let win=null;
+  try{
+    win=window.open(url,'_blank');
+    if(win){try{win.opener=null}catch{}}
+  }catch{}
+  if(win){
+    if(truncated){
+      toast({type:'info',title:'Prompt vượt 1500 ký tự',msg:'Đường dẫn chỉ chứa 1500 ký tự đầu của prompt.'});
+    }
+    return Promise.resolve({url,prompt:fullPrompt,opened:true,truncated});
   }
-  return {url,prompt};
+  return modal({
+    title,
+    html:`<p class="mut sm">Trình duyệt đã chặn mở tab mới tự động. Bạn có thể mở liên kết bên dưới hoặc sao chép toàn bộ prompt.</p>
+    ${truncated?`<p class="sm" style="color:var(--warn);margin-top:6px">Lưu ý: Prompt dài ${fullPrompt.length} ký tự; đường dẫn chỉ chứa 1500 ký tự đầu. Ô bên dưới và nút sao chép giữ nguyên toàn bộ nội dung gốc.</p>`:''}
+    <textarea id="ai-prompt-box" class="field" readonly style="min-height:140px;margin-top:8px">${esc(fullPrompt)}</textarea>
+    <div class="row" style="margin-top:10px">
+      <a class="btn p" href="${esc(url)}" target="_blank" rel="noopener noreferrer" data-v="open">Mở Google AI ↗</a>
+    </div>`,
+    actions:[{t:'Sao chép toàn bộ prompt',v:'copy'},{t:'Đóng',v:'cancel'}]
+  }).then(async v=>{
+    if(v==='copy'){
+      try{await navigator.clipboard?.writeText(fullPrompt);toast({type:'success',title:'Đã sao chép toàn bộ prompt'})}
+      catch{toast({type:'info',title:'Hãy sao chép thủ công',msg:'Trình duyệt chưa cấp quyền clipboard.'})}
+    }
+    return {url,prompt:fullPrompt,opened:false,truncated};
+  });
 }

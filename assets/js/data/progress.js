@@ -5,7 +5,7 @@ export const PKEY='tw.progress.v1';
 const DAY=86400000;
 // Leitner-style boxes (box 0 = new/again, 6 = mastered); intervals in days.
 const BOX_DAYS=[0,1,3,7,14,30,60];
-export const emptyProgress=()=>({words:{},days:{},totals:{sessions:0,wordsSeen:0,reviews:0},grammar:{},mockTests:[]});
+export const emptyProgress=()=>({words:{},days:{},totals:{sessions:0,wordsSeen:0,reviews:0},grammar:{},grammarScore:{},listeningDone:{},listeningScore:{},readingDone:{},readingScore:{},roadmap:{},mockTests:[]});
 function normalizeProgress(p){
   if(!p||typeof p!=='object'||Array.isArray(p))return emptyProgress();
   return {
@@ -13,9 +13,12 @@ function normalizeProgress(p){
     days:p.days&&typeof p.days==='object'?p.days:{},
     totals:{sessions:Number(p.totals?.sessions)||0,wordsSeen:Number(p.totals?.wordsSeen)||0,reviews:Number(p.totals?.reviews)||0},
     grammar:p.grammar&&typeof p.grammar==='object'?p.grammar:{},
+    grammarScore:p.grammarScore&&typeof p.grammarScore==='object'?p.grammarScore:{},
     roadmap:p.roadmap&&typeof p.roadmap==='object'?p.roadmap:{},
     listeningDone:p.listeningDone&&typeof p.listeningDone==='object'?p.listeningDone:{},
+    listeningScore:p.listeningScore&&typeof p.listeningScore==='object'?p.listeningScore:{},
     readingDone:p.readingDone&&typeof p.readingDone==='object'?p.readingDone:{},
+    readingScore:p.readingScore&&typeof p.readingScore==='object'?p.readingScore:{},
     p5Wrong:p.p5Wrong&&typeof p.p5Wrong==='object'?p.p5Wrong:{},
     mockHistory:Array.isArray(p.mockHistory)?p.mockHistory:[],
     mockTests:Array.isArray(p.mockTests)?p.mockTests:[],

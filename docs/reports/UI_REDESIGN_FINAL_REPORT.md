@@ -1,0 +1,38 @@
+# Báo cáo Hoàn thiện UX/UI & QA Vòng 2 – TOEIC Dictionary (v2.96.12)
+
+- **Repository:** `https://github.com/vuphuc1996/Toeic` (nhánh `candidate`)
+- **Phiên bản nền:** `v2.96.10` (base snapshot `b3862a8aa7f0054281bcf9a6dd06b2bf5371e988`)
+- **Phiên bản xử lý:** `v2.96.12`
+- **Ghi chú môi trường:** Workspace cục bộ không có `.git` và không cài Playwright/Chromium; các bài kiểm tra trình duyệt thực tế cần chạy trên máy có Chrome/Playwright trước khi commit.
+
+## 1. Danh sách file thay đổi (so với v2.96.10)
+- `index.html`: đồng bộ `?v=2.96.12`.
+- `sw.js`: `CACHE_VERSION = 'toeic-workspace-shell-v2.96.12'`, precache dùng `new Request(u, { cache: 'reload' })`, `stale-while-revalidate` cho `.js`/`.css`, giữ nguyên bỏ qua `/data/`.
+- `assets/css/tokens.css`, `layout.css`, `components.css`, `responsive.css`, `ux-polish.css`:
+  - Căn giữa `dialog.dlg` (`margin: auto`).
+  - Dùng `[data-status="ok|warn|err"]` (không `!important`), giữ `[aria-current="true"]` nổi bật.
+  - `.listening-image` (`aspect-ratio: 4/3`, `object-fit: contain`, `max-height: min(60vh, 420px)`).
+  - `.scroll-pane` chỉ giới hạn chiều cao & `overscroll-behavior: contain` từ `>= 768px`.
+  - Kiểu chữ & màu sắc mặt sau Flashcard (`.fc-meta`, `.fc-meaning`, `.fc-def`, `.fc-ex-box`, `.fc-tip`).
+- `assets/js/app.js`: bổ sung `<footer class="app-footer">` hiển thị tên ứng dụng và phiên bản `v2.96.12`.
+- `assets/js/data/progress.js`: bổ sung chuẩn hóa `grammarScore`, `listeningScore`, `readingScore`.
+- `assets/js/ui/buddy.js`: import tĩnh `shared.js`, trạng thái `thinking` 280ms với `role="status"` (0ms khi giảm chuyển động), chế độ thu nhỏ ở `mocktest`.
+- `assets/js/modules/shared.js`: sửa `openGoogleAiHandoff()` (L1) dùng `window.open(url, '_blank')` đồng bộ không truyền `noopener` vào `windowFeatures`, gán `win.opener = null`, URL `https://www.google.com/search?udm=50&q=...`, thông báo khi vượt 1500 ký tự và giữ nguyên toàn bộ prompt khi sao chép.
+- `assets/js/modules/screens.js`: import tĩnh `shared.js` để `actions.ai` gọi `openGoogleAiHandoff()` đồng bộ trong user gesture; bổ sung SVG progress ring & phân tầng `Bắt đầu học` ở Dashboard; giữ `scrollTop` và focus khi `redraw()`; bắt sự kiện `toggle` của `.filter-box`.
+- `assets/js/modules/dictionary.js`: đồng bộ `D.filterOpen`, `dictPage()` chỉ cập nhật `#res`.
+- `assets/js/modules/learn.js`: mặt sau Flashcard dùng `posLabel()` từ `shared.js` và phân cấp màu sắc/kiểu chữ.
+- `assets/js/modules/content.js`: `lessonStatus()` dùng `data-status` + huy hiệu trung tính `"✓ Đã làm"` khi chưa có điểm; `grammarCard` hiển thị `Đã trả lời X/3 câu`; `grammarDone()` không ghi `0/3` khi chưa trả lời câu nào; cập nhật cục bộ `#gram-quiz`, `#lis-q`, `#rd-q`; ảnh Part 1 dùng `.listening-image` (4:3, `width="1448" height="1086"`, `decoding="async"`).
+
+## 2. Kết quả kiểm tra đã chạy
+- `node --check sw.js`: **PASS**.
+- `node --input-type=module --check` trên toàn bộ `assets/js/**/*.js`: **PASS**.
+- Không sửa `data/**`, `assets/listening/**`, `manifest.webmanifest`.
+
+## 3. Những bài kiểm tra chưa chạy và lý do
+- `python3 qa/run_qa.py` (13 viewport, 15 routes, offline `/Toeic/` 6 lần): **Chưa chạy** do container không có `playwright`/Chromium.
+- Kiểm tra thủ công trên Chrome thực tế (L1 mở 1 tab Google AI không báo chặn popup giả, L2 ảnh Part 1 tại 5 viewport, SW cập nhật từ `v2.96.10`/`v2.96.11` lên `v2.96.12`, CLS/INP/FPS với CPU throttle 4x): **Chưa chạy** trong container, cần thực hiện trước khi commit/push.
+
+## 4. Cập nhật Vòng 3 (B1 + B2)
+- **B1 (`assets/css/components.css`):** Cập nhật `.listening-image` thêm `height:auto;max-width:min(100%,560px);margin-inline:auto;` để khung ảnh co khớp đúng tỷ lệ `4:3` (`~328×246` ở `390px`, `560×420` ở `1366px`) không còn dải trống.
+- **B2 (`assets/css/ux-polish.css`):** Giữ nền màu trạng thái `[data-status=ok|warn|err]` khi mục danh sách đang có `aria-current="true"` (vẫn giữ viền trái xanh).
+- **Còn cần chạy trước khi commit:** `python3 qa/run_qa.py` đầy đủ viewport + offline tại `/Toeic/` và đo CLS/INP/FPS với CPU throttle 4x trên máy có Playwright Python.

@@ -15,7 +15,7 @@ const POS_OPTS=['Tất cả','n','v','adj','adv','prep'];
 const POS_LABELS={n:'Danh từ',v:'Động từ',adj:'Tính từ',adv:'Trạng từ',prep:'Giới từ'};
 const POS_REV=Object.fromEntries(Object.entries(POS_LABELS).map(([k,v])=>[v,k]));
 const CEFR_OPTS=['Tất cả','A1','A2','B1','B2','C1'];
-const D={tab:'main',letter:'Tất cả',topic:'Tất cả',pos:'Tất cả',cefr:'Tất cả',words:[],acad:[],terms:[],opened:null,ready:false,err:null,query:'',page:0,totalWords:0};
+const D={tab:'main',letter:'Tất cả',topic:'Tất cả',pos:'Tất cả',cefr:'Tất cả',words:[],acad:[],terms:[],opened:null,ready:false,err:null,query:'',page:0,totalWords:0,filterOpen:false};
 let topicOptions=['Tất cả'],topicMap={};
 
 export async function dictTopics(){
@@ -88,12 +88,12 @@ reg('dictionary',{title:'Từ điển TOEIC',render:()=>{
 ${chips('Kho từ',['TOEIC Chính','Học thuật C1-C2','Thuật ngữ liên quan'],tabLabel,'dtab')}
 <div class="grid split"><div class="stack">
 <input class="field" type="search" name="dq" data-in="dict" value="${esc(D.query)}" aria-label="Tra từ vựng" placeholder="Nhập từ hoặc nghĩa tiếng Việt…">
-${D.tab==='main'?`${chips('Chữ cái',['Tất cả',...LETTERS],D.letter,'dletter')}
+${D.tab==='main'?`<details class="filter-box" ${D.filterOpen?'open':''}><summary><span>Bộ lọc: Chữ ${esc(D.letter)} · ${esc(D.topic)} · ${esc(D.pos==='Tất cả'?'Tất cả loại':POS_LABELS[D.pos])} · ${esc(D.cefr)}</span><span class="badge">Mở / Thu gọn</span></summary><div class="stack" style="gap:10px">${chips('Chữ cái',['Tất cả',...LETTERS],D.letter,'dletter')}
 ${chips('Chủ đề',topicOptions,D.topic,'dtopic')}
 ${chips('Từ loại',POS_OPTS.map(p=>p==='Tất cả'?'Tất cả':POS_LABELS[p]),D.pos==='Tất cả'?'Tất cả':POS_LABELS[D.pos],'dpos')}
-${chips('Trình độ CEFR',CEFR_OPTS,D.cefr,'dcefr')}`:''}
+${chips('Trình độ CEFR',CEFR_OPTS,D.cefr,'dcefr')}</div></details>`:''}
 <div id="res" aria-live="polite">${D.err?badData('Không tải được kho từ vựng.',D.err):!D.ready?loading('Đang nạp dữ liệu…'):results()}</div>
-</div><div class="pane">${D.opened?(D.tab==='acad'&&!D.opened.senses?acadDetail(D.opened):detailCard(D.opened)):`<div class="empty card"><span class="ico">${icon('book2',18)}</span><b>Chọn một từ</b><p class="mut sm wrap">Nghĩa, phát âm, ví dụ và các cụm từ liên quan sẽ hiển thị tại đây.</p></div>`}</div></div></div>`;
+</div><div class="pane pane-sticky">${D.opened?(D.tab==='acad'&&!D.opened.senses?acadDetail(D.opened):detailCard(D.opened)):`<div class="empty card"><span class="ico">${icon('book2',18)}</span><b>Chọn một từ</b><p class="mut sm wrap">Nghĩa, phát âm, ví dụ và các cụm từ liên quan sẽ hiển thị tại đây.</p></div>`}</div></div></div>`;
 }});
 reg('word',{title:'Chi tiết từ vựng',render:()=>`${head('Chi tiết từ vựng','Nghĩa, phát âm và ví dụ trong ngữ cảnh.',`<a class="btn" href="#/dictionary">← Về Từ điển</a>`)}${D.opened?(D.opened.senses?detailCard(D.opened):acadDetail(D.opened)):empty('Chưa chọn từ','Hãy mở Từ điển và chọn một mục từ.')}`});
 export function dictTab(v){D.tab=v.includes('Học thuật')?'acad':v.includes('Thuật ngữ')?'terms':'main';D.page=0;D.opened=null;redraw()}
@@ -101,7 +101,7 @@ export function dictQuery(value){D.query=value;D.page=0;const el=ctx.view?.query
 export async function dictFilter(key,value){
   if(!['letter','topic','pos','cefr'].includes(key))return;
   if(key==='pos')value=POS_REV[value]||value;
-  D[key]=value;D.page=0;
+  D[key]=value;D.page=0;D.filterOpen=true;
   if(key==='letter'){await dictLoad();if(ctx.cur==='dictionary')redraw();return}
   redraw();
 }
@@ -111,7 +111,8 @@ export function dictPick(id){
   D.opened=w;
   if(ctx.cur==='dictionary'&&matchMedia('(min-width:768px)').matches)redraw();else go('word');
 }
-export function dictPage(delta){const pages=Math.max(1,Math.ceil(dictFiltered().length/PAGE));D.page=Math.min(pages-1,Math.max(0,D.page+Number(delta||0)));redraw()}
+export function dictFilterToggle(open){D.filterOpen=!!open}
+export function dictPage(delta){const pages=Math.max(1,Math.ceil(dictFiltered().length/PAGE));D.page=Math.min(pages-1,Math.max(0,D.page+Number(delta||0)));const el=ctx.view?.querySelector('#res');if(el&&ctx.cur==='dictionary'&&D.ready){el.innerHTML=results();el.querySelector('.scroll-pane')?.scrollTo?.({top:0});return}redraw()}
 export function dictReset(){D.query='';D.page=0;redraw()}
 export async function dictAddReview(id){
   if(!id)return;

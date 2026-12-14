@@ -179,6 +179,25 @@ def main():
                 assert pg.locator('[data-act=spsel]').count() == 17, f'{label}: speaking sets != 17'
                 B[f'{label}_speaking_17_sets'] = True
 
+                if label == 'subpath_Toeic':
+                    # Wait for Service Worker registration and activation under /Toeic/
+                    pg.evaluate("""async () => {
+                        if (!('serviceWorker' in navigator)) return;
+                        const reg = await navigator.serviceWorker.ready;
+                        if (!navigator.serviceWorker.controller && reg.active) {
+                            await new Promise(r => setTimeout(r, 200));
+                        }
+                    }""")
+                    cdp = ctx.new_cdp_session(pg)
+                    ctx.set_offline(True)
+                    for attempt in range(6):
+                        cdp.send('Network.clearBrowserCache')
+                        pg.reload(wait_until='domcontentloaded')
+                        pg.wait_for_selector('#main h1', timeout=5000)
+                        assert len(pg.inner_text('#main').strip()) > 0, f'offline /Toeic/ blank on attempt {attempt+1}'
+                    ctx.set_offline(False)
+                    B['subpath_Toeic_offline_6x_no_http_cache'] = True
+
                 ctx.close()
 
             b.close()

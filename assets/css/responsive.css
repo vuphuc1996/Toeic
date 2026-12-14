@@ -20,3 +20,14 @@
 @media (min-width:1900px){#main{max-width:1520px}}
 @media (max-height:480px){.hdr{min-height:calc(48px + var(--safe-t))}:root{--hdr:48px}#main{padding-top:10px;padding-bottom:84px}.page-h{margin-bottom:8px}.fc{min-height:132px;padding:12px}}
 @media (max-height:480px) and (max-width:599.98px){#main{padding-bottom:calc(var(--nav-h) + var(--safe-b) + 84px)}}
+
+/* Dashboard 2-tier grids & mobile footer clearance */
+.g3{display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.g5{display:grid;gap:12px;grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:959.98px){.g5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:599.98px){
+ .g3{grid-template-columns:minmax(0,1fr)}
+ .g5{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .app-footer{padding-bottom:calc(var(--nav-h) + var(--safe-b) + 96px);justify-content:center;text-align:center}
+ #main{padding-bottom:24px}
+}

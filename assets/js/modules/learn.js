@@ -8,7 +8,7 @@ import {modal} from '../ui/dialog.js';
 import {getSession,setSession,states} from './sessions.js';
 import {flashcardsPool,reviewQueue,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
 import {categories,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
-import {head,chips,bar,speakWord,stopSpeak,empty,badData} from './shared.js';
+import {head,chips,bar,speakWord,stopSpeak,empty,badData,posLabel} from './shared.js';
 import {ctx,redraw} from './screens.js';
 
 /* ================= Flashcards — always 10 words per session ================= */
@@ -41,8 +41,12 @@ reg('flashcards',{title:'Flashcards',render:()=>{
       <div class="row sp sm"><b>Thẻ ${f.i+1} / ${total}</b><span class="mut">${f.flip?'Mặt sau':'Mặt trước · chưa hiện nghĩa'}</span></div>
       ${bar((f.i+1)/total*100,'Tiến độ phiên')}
       <button class="fc ${f.flip?'back':''}" data-act="flip" aria-label="Thẻ ${esc(w.word)}. ${f.flip?'Đang hiện nghĩa':'Nhấn để lật'}">
-        <div class="stack wrap" style="gap:6px;align-items:center">${f.flip
-          ?`<b class="sm">${esc(meaning)}</b>${def?`<span class="mut sm wrap">${esc(def)}</span>`:''}${ex?`<span class="sm wrap" style="margin-top:6px">“${esc(ex.en)}”</span><span class="mut sm wrap">${esc(ex.vi||'')}</span>`:''}${tip?`<span class="badge" style="margin-top:4px">${esc(tip)}</span>`:''}`
+        <div class="stack wrap" style="gap:8px;align-items:center;width:100%">${f.flip
+          ?`<div class="fc-meta"><span class="fc-word-sm">${esc(w.word)}</span>${phon?`<span class="fc-phon">${esc(phon)}</span>`:''}${w.pos||w.senses?.[0]?.pos?`<span class="fc-pos">${esc(posLabel(w.pos||w.senses?.[0]?.pos))}</span>`:''}${w.cefr_level?`<span class="badge">${esc(w.cefr_level)}</span>`:''}</div>
+            <div class="fc-meaning">${esc(meaning)}</div>
+            ${def?`<div class="fc-def">${esc(def)}</div>`:''}
+            ${ex?`<div class="fc-ex-box"><div class="fc-ex-en">“${esc(ex.en)}”</div>${ex.vi?`<div class="fc-ex-vi">${esc(ex.vi)}</div>`:''}</div>`:''}
+            ${tip?`<div class="fc-tip"><b>Mẹo ghi nhớ:</b> ${esc(tip)}</div>`:''}`
           :`<b>${esc(w.word)}</b><span class="mut">${esc(phon)}</span><span class="badge">${esc(w.cefr_level||'')}</span>`}</div>
       </button>
       <div class="row"><button class="btn" data-act="speak" data-arg="${esc(w.word)}">${icon('lis',17,'currentColor')} Nghe</button><button class="btn" data-act="flip">Lật thẻ</button><button class="btn p" data-act="fnext" style="margin-left:auto">${f.i<total-1?'Thẻ tiếp →':'Hoàn thành'}</button></div>
