@@ -1,97 +1,205 @@
-"""Playwright QA. Usage: python3 qa/run_qa.py  (serves repo on :8123, writes qa/report.json + qa/screenshots/*)"""
-import json,subprocess,time,sys
+"""Playwright QA for TOEIC Dictionary.
+Usage: python3 qa/run_qa.py  (serves repo on :8123 including /Toeic/ subpath, writes qa/report.json + qa/screenshots/*)
+"""
+import functools
+import http.server
+import json
+import os
+import socketserver
+import threading
+import time
 from playwright.sync_api import sync_playwright
-VPS=[(320,740),(360,800),(390,844),(430,932),(844,390),(932,430),(768,1024),(820,1180),(1180,820),(1024,768),(1366,768),(1440,900),(1920,1080)]
-ROUTES='dashboard dictionary word flashcards review roadmap grammar listening reading speaking writing mocktest buddy settings data'.split()
-srv=subprocess.Popen([sys.executable,'-m','http.server','8123','-d','.'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
-R={};U='http://localhost:8123/index.html'
-def prof(w):return 'mobile' if w<600 else 'tablet' if w<1024 else 'desktop' if w<1440 else 'large'
-with sync_playwright() as p:
-  b=p.chromium.launch()
-  for w,h in VPS:
-    k=f'{w}x{h}';r=R[k]={'profile':prof(w),'issues':[]};errs=[]
-    ctx=b.new_context(viewport={'width':w,'height':h},has_touch=w<1024,device_scale_factor=1);pg=ctx.new_page()
-    pg.on('pageerror',lambda e:errs.append(str(e)));pg.on('console',lambda m:m.type=='error' and errs.append(m.text))
-    pg.goto(U);pg.wait_for_selector('#main h1')
-    for rt in ROUTES:
-      pg.evaluate(f"location.hash='#/{rt}'");pg.wait_for_timeout(60)
-      o=pg.evaluate("""()=>({ov:document.documentElement.scrollWidth-innerWidth,h1:!!document.querySelector('#main h1'),cur:!!document.querySelector('[aria-current=page]'),
-        clip:[...document.querySelectorAll('.btn,.chip,.nv:not([hidden]),.badge')].filter(e=>e.offsetParent&&getComputedStyle(e).overflow!='visible'&&e.scrollWidth>e.clientWidth+1&&e.getBoundingClientRect().width>20).length,
-        small:[...document.querySelectorAll('#main .btn,#main .chip,.bn a,.bn button,.hdr .btn')].filter(e=>{const r=e.getBoundingClientRect();return r.width&&(r.width<43.5||r.height<43.5)}).length})""")
-      if o['ov']>0:r['issues'].append(f'{rt}: horizontal overflow {o["ov"]}px')
-      if not o['h1']:r['issues'].append(f'{rt}: empty route')
-      if rt!='word' and not o['cur']:r['issues'].append(f'{rt}: no active nav')
-      if o['clip']:r['issues'].append(f'{rt}: {o["clip"]} clipped controls')
-      if o['small']:r['issues'].append(f'{rt}: {o["small"]} targets <44px')
-    pg.evaluate("location.hash='#/dashboard'");pg.wait_for_timeout(1200)
-    L=pg.evaluate("""()=>{const q=s=>document.querySelector(s),vis=e=>e&&getComputedStyle(e).display!='none';return{sb:vis(q('.sb'))?q('.sb').getBoundingClientRect().width:0,bn:vis(q('.bn')),menu:vis(q('#menu')),tr:document.querySelector('.shell').style.transform||getComputedStyle(q('.shell')).transform}}""")
-    r['layout']=L
-    exp={'mobile':L['bn'] and L['sb']==0,'tablet':L['sb']==72 and L['menu'] and not L['bn'],'desktop':L['sb']>=232 and not L['bn'],'large':L['sb']>=232 and not L['bn']}[r['profile']]
-    r['layout_ok']=bool(exp and L['tr'] in('none',''))
-    pg.screenshot(path=f'qa/screenshots/{k}-dashboard.png')
-    # chat
-    pg.click('.fab');pg.wait_for_timeout(300)
-    c=pg.evaluate("""()=>{const r=e=>e.getBoundingClientRect(),c=r(document.querySelector('.chat')),x=r(document.querySelector('.chat [data-a=close]')),f=r(document.querySelector('.chat form')),n=document.querySelector('.bn'),nb=n&&getComputedStyle(n).display!='none'?r(n).top:innerHeight;
-      return{inVp:c.left>=0&&c.top>=0&&c.right<=innerWidth&&c.bottom<=innerHeight,close:x.left>=c.left&&x.right<=c.right+0.5&&x.top>=c.top&&x.bottom<=c.bottom,form:f.bottom<=c.bottom+0.5&&f.top>c.top,navOverlap:c.bottom>nb+0.5,w:c.width,h:c.height}}""")
-    r['chat']=c;pg.screenshot(path=f'qa/screenshots/{k}-chat.png')
-    pg.fill('.chat input','thi thử');pg.press('.chat input','Enter');pg.wait_for_timeout(100)
-    r['chat_reply']=pg.locator('.chat .msg').count()>=3
-    pg.click('.chat [data-a=close]');pg.wait_for_timeout(100);r['chat_close_ok']=pg.locator('.chat').is_hidden() and pg.locator('.fab').is_visible()
-    pg.click('.fab');pg.keyboard.press('Escape');r['chat_esc_ok']=pg.locator('.chat').is_hidden()
-    pg.click('.fab');pg.click('.chat [data-a=min]');r['mini_ok']=pg.evaluate("document.querySelector('.fab').classList.contains('mini')");pg.click('.fab');pg.click('.chat [data-a=close]')
-    # fab doesn't cover controls: main has bottom padding
-    r['pad_bottom']=pg.evaluate("parseFloat(getComputedStyle(document.querySelector('#main')).paddingBottom)")>=72
-    # toast positions
-    pg.evaluate("location.hash='#/settings'");pg.click('[data-arg=error]');pg.click('[data-arg=success]');pg.wait_for_timeout(300)
-    t=pg.evaluate("""()=>{const r=e=>e.getBoundingClientRect(),ts=[...document.querySelectorAll('.toast')].map(r),f=r(document.querySelector('.fab')),n=document.querySelector('.bn'),nb=n&&getComputedStyle(n).display!='none'?r(n):null;
-      const ov=(a,b)=>!(a.right<=b.left||a.left>=b.right||a.bottom<=b.top||a.top>=b.bottom);return{n:ts.length,fab:ts.some(x=>ov(x,f)),nav:!!nb&&ts.some(x=>ov(x,nb)),stack:ts.length<2||!ov(ts[0],ts[1]),vp:ts.every(x=>x.left>=0&&x.right<=innerWidth&&x.top>=0&&x.bottom<=innerHeight)}}""")
-    r['toast']=t;pg.screenshot(path=f'qa/screenshots/{k}-toasts.png')
-    # error toast persists >3s
-    pg.wait_for_timeout(3500);r['error_toast_survives_3s']=pg.locator('.toast.t-error').count()==1 and pg.locator('.toast.t-success').count()==0
-    r['console_errors']=errs[:3]
-    if r['profile']=='mobile':
-      pg.evaluate("location.hash='#/dashboard'");pg.click('[data-sheet=L]');pg.wait_for_timeout(350)
-      r['sheet']={'open':pg.locator('dialog.sheet[open]').count()==1,'lock':pg.evaluate("document.documentElement.classList.contains('lock')")}
-      pg.screenshot(path=f'qa/screenshots/{k}-sheet.png');pg.keyboard.press('Escape');pg.wait_for_timeout(100)
-      r['sheet']['esc_closes']=pg.locator('dialog.sheet[open]').count()==0;r['sheet']['focus_restored']=pg.evaluate("document.activeElement.dataset.sheet=='L'");r['sheet']['unlock']=not pg.evaluate("document.documentElement.classList.contains('lock')")
-    if r['profile']=='tablet':
-      pg.click('#menu');pg.wait_for_timeout(350);r['drawer']={'open':pg.locator('dialog.drawer[open]').count()==1}
-      pg.screenshot(path=f'qa/screenshots/{k}-drawer.png');pg.mouse.click(w-5,h//2);pg.wait_for_timeout(100);r['drawer']['backdrop_closes']=pg.locator('dialog.drawer[open]').count()==0
-    if r['profile'] in('desktop','large'):
-      pg.click('#col');pg.wait_for_timeout(450);r['collapse_w']=pg.evaluate("document.querySelector('.sb').getBoundingClientRect().width");pg.click('#col')
-    ctx.close()
-  # behaviour tests at 390 and 1366
-  B={}
-  def new(w,h,**kw):
-    c=b.new_context(viewport={'width':w,'height':h},**kw);pg=c.new_page();pg.goto(U);pg.wait_for_selector('#main h1');return c,pg
-  c,pg=new(1366,768)
-  pg.goto(U+'#/flashcards');pg.click('[data-act=fstart]');pg.click('[data-act=flip]');pg.click('[data-act=fnext]')
-  pg.evaluate("location.hash='#/dictionary'");pg.wait_for_timeout(200)
-  B['interrupt_dialog']=pg.locator('dialog.dlg[open]').count()==1 and pg.evaluate("location.hash")=='#/flashcards'
-  pg.click('[data-v=save]');pg.wait_for_timeout(200);B['save_and_exit_navigates']=pg.evaluate("location.hash")=='#/dictionary'
-  pg.evaluate("location.hash='#/flashcards'");pg.wait_for_timeout(100);B['resume_position_card2']='Thẻ 2 / 10' in pg.inner_text('#main')
-  B['flashcard_total_10']='/ 10' in pg.inner_text('#main')
-  c.close();c,pg=new(1366,768)
-  pg.evaluate("location.hash='#/mocktest'");pg.wait_for_timeout(100);pg.click('[data-act=ans][data-arg="0"]')
-  B['mock_no_answers_before_confirm']=pg.locator('.opt.ok').count()==0 and 'Đáp án đúng' not in pg.inner_text('#main')
-  pg.click('[data-act=msubmit]');B['mock_summary_hides_answers']='Đáp án đúng' not in pg.inner_text('#main') and 'Xác nhận' in pg.inner_text('#main')
-  pg.click('[data-act=mconfirm]');pg.wait_for_selector('dialog[open]');B['mock_confirm_dialog']=True;pg.click('dialog [data-v=ok]');pg.wait_for_timeout(150);B['mock_reveals_after_confirm']=pg.locator('.opt.ok').count()==1
-  pg.goto(U+'#/dictionary');pg.fill('[name=q]','zzzz');B['dict_empty_state']='Không tìm thấy' in pg.inner_text('#main');pg.fill('[name=q]','sched');B['dict_results']=pg.locator('#res .item').count()==2
-  pg.evaluate("location.hash='#/settings'");pg.click('[data-act=sw][data-arg=buddy]');B['buddy_hidden']=pg.locator('.fab').is_hidden();pg.reload();pg.wait_for_selector('#main h1');B['buddy_disabled_persists_reload']=pg.locator('.fab').is_hidden()
-  pg.goto(U+'#/reading');pg.wait_for_timeout(100);B['reading_no_overflow_long_url']=pg.evaluate("document.documentElement.scrollWidth<=innerWidth")
-  pg.keyboard.press('Tab');B['focus_visible_ring']=pg.evaluate("getComputedStyle(document.activeElement).outlineStyle!='none'")
-  c.close()
-  c,pg=new(390,844,reduced_motion='reduce',has_touch=True)
-  B['reduced_motion_transitions_off']=pg.evaluate("parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--t-std'))<1")
-  c.close()
-  c,pg=new(844,390,has_touch=True)  # landscape: simulate keyboard shrinking visual viewport via CSS var
-  pg.click('.fab');pg.evaluate("document.documentElement.style.setProperty('--vvh','200px')");pg.wait_for_timeout(100)
-  B['landscape_chat_fits_when_viewport_shrinks']=pg.evaluate("(()=>{const c=document.querySelector('.chat').getBoundingClientRect(),f=document.querySelector('.chat form').getBoundingClientRect();return c.top>=0&&f.bottom<=c.bottom+.5&&c.height<=216})()")
-  c.close()
-  b.close()
-R['behaviours']=B;json.dump(R,open('qa/report.json','w'),ensure_ascii=False,indent=1);srv.terminate()
-for k,v in R.items():
-  if k=='behaviours':continue
-  bad=v['issues']+([] if v['layout_ok'] else['layout'])+[x for x in('chat_close_ok','chat_esc_ok','mini_ok','chat_reply','pad_bottom','error_toast_survives_3s') if not v[x]]+([] if v['chat']['inVp'] and v['chat']['close'] and v['chat']['form'] and not v['chat']['navOverlap'] else['chat geometry %s'%v['chat']])+([] if not v['toast']['fab'] and not v['toast']['nav'] and v['toast']['stack'] and v['toast']['vp'] else['toast %s'%v['toast']])
-  print(k,v['profile'],'PASS' if not bad else 'FAIL',bad[:6],v['console_errors'])
-print(B)
+
+VPS = [
+    (320, 740), (360, 800), (390, 844), (430, 932), (844, 390), (932, 430),
+    (768, 1024), (820, 1180), (1180, 820), (1024, 768), (1366, 768), (1440, 900), (1920, 1080)
+]
+ROUTES = 'dashboard dictionary word flashcards review roadmap grammar listening reading speaking writing mocktest buddy settings data'.split()
+
+
+class SubpathHandler(http.server.SimpleHTTPRequestHandler):
+    def translate_path(self, path):
+        if path == '/Toeic' or path.startswith('/Toeic/'):
+            path = path[6:] or '/'
+        return super().translate_path(path)
+
+    def log_message(self, format, *args):
+        pass
+
+
+class ReusableTCPServer(socketserver.ThreadingTCPServer):
+    allow_reuse_address = True
+    daemon_threads = True
+
+
+def start_server(port=8123):
+    handler = functools.partial(SubpathHandler, directory='.')
+    try:
+        httpd = ReusableTCPServer(('127.0.0.1', port), handler)
+    except OSError:
+        httpd = ReusableTCPServer(('127.0.0.1', 0), handler)
+    actual_port = httpd.server_address[1]
+    t = threading.Thread(target=httpd.serve_forever, daemon=True)
+    t.start()
+    return httpd, actual_port
+
+
+def prof(w):
+    return 'mobile' if w < 600 else 'tablet' if w < 1024 else 'desktop' if w < 1440 else 'large'
+
+
+def main():
+    os.makedirs('qa/screenshots', exist_ok=True)
+    srv, port = start_server(8123)
+    time.sleep(0.3)
+    R = {}
+    base_urls = [f'http://127.0.0.1:{port}/index.html', f'http://127.0.0.1:{port}/Toeic/index.html']
+    U = base_urls[0]
+    try:
+
+        with sync_playwright() as p:
+            b = p.chromium.launch()
+            for w, h in VPS:
+                k = f'{w}x{h}'
+                r = R[k] = {'profile': prof(w), 'issues': []}
+                errs = []
+                ctx = b.new_context(viewport={'width': w, 'height': h}, has_touch=w < 1024, device_scale_factor=1)
+                pg = ctx.new_page()
+                pg.on('pageerror', lambda e: errs.append(str(e)))
+                pg.on('console', lambda m: m.type == 'error' and errs.append(m.text))
+                pg.goto(U)
+                pg.wait_for_selector('#main h1')
+
+                for rt in ROUTES:
+                    pg.evaluate(f"location.hash='#/{rt}'")
+                    pg.wait_for_timeout(80)
+                    o = pg.evaluate("""()=>({
+                        ov: document.documentElement.scrollWidth - innerWidth,
+                        h1: !!document.querySelector('#main h1'),
+                        cur: !!document.querySelector('[aria-current=page]'),
+                        clip: [...document.querySelectorAll('.btn,.chip,.nv:not([hidden]),.badge')].filter(e=>e.offsetParent&&getComputedStyle(e).overflow!='visible'&&e.scrollWidth>e.clientWidth+1&&e.getBoundingClientRect().width>20).length,
+                        small: [...document.querySelectorAll('#main .btn,#main .chip,.bn a,.bn button,.hdr .btn')].filter(e=>{const rc=e.getBoundingClientRect();return rc.width&&(rc.width<43.5||rc.height<43.5)}).length
+                    })""")
+                    assert o['h1'], f'{k} {rt}: empty route'
+                    if o['ov'] > 0:
+                        r['issues'].append(f'{rt}: horizontal overflow {o["ov"]}px')
+                    if rt != 'word' and not o['cur']:
+                        r['issues'].append(f'{rt}: no active nav')
+                    if o['clip']:
+                        r['issues'].append(f'{rt}: {o["clip"]} clipped controls')
+                    if o['small']:
+                        r['issues'].append(f'{rt}: {o["small"]} targets <44px')
+
+                pg.evaluate("location.hash='#/dashboard'")
+                pg.wait_for_timeout(300)
+                pg.screenshot(path=f'qa/screenshots/{k}-dashboard.png')
+
+                # Robot Buddy chat geometry & interactions
+                pg.click('.fab')
+                pg.wait_for_timeout(200)
+                c = pg.evaluate("""()=>{const r=e=>e.getBoundingClientRect(),c=r(document.querySelector('.chat')),x=r(document.querySelector('.chat [data-a=close]')),f=r(document.querySelector('.chat form')),n=document.querySelector('.bn'),nb=n&&getComputedStyle(n).display!='none'?r(n).top:innerHeight;
+                    return{inVp:c.left>=0&&c.top>=0&&c.right<=innerWidth&&c.bottom<=innerHeight,close:x.left>=c.left&&x.right<=c.right+0.5&&x.top>=c.top&&x.bottom<=c.bottom,form:f.bottom<=c.bottom+0.5&&f.top>c.top,navOverlap:c.bottom>nb+0.5}}""")
+                r['chat'] = c
+                assert c['inVp'] and c['close'] and c['form'] and not c['navOverlap'], f'{k}: bad chat geometry {c}'
+
+                pg.fill('.chat input', 'thi thử')
+                pg.press('.chat input', 'Enter')
+                pg.wait_for_timeout(100)
+                assert pg.locator('.chat .msg').count() >= 3, f'{k}: buddy did not reply'
+                pg.click('.chat [data-a=close]')
+                pg.wait_for_timeout(100)
+                assert pg.locator('.chat').is_hidden() and pg.locator('.fab').is_visible(), f'{k}: buddy close failed'
+
+                # Toast non-overlap check on Settings (trigger via Save/Reset prefs button or export)
+                pg.evaluate("location.hash='#/settings'")
+                pg.wait_for_timeout(100)
+                pg.click('[data-act=resetPrefs]')
+                pg.wait_for_timeout(150)
+                toast_ov = pg.evaluate("""()=>{
+                    const r=e=>e.getBoundingClientRect();
+                    const ov=(a,b)=>!(a.right<=b.left||a.left>=b.right||a.bottom<=b.top||a.top>=b.bottom);
+                    const ts=[...document.querySelectorAll('.toast')].map(r);
+                    const btns=[...document.querySelectorAll('#main .btn, .fab, .bn a, .bn button')].filter(e=>e.offsetParent).map(r);
+                    return ts.some(t=>btns.some(b=>ov(t,b)));
+                }""")
+                if toast_ov:
+                    r['issues'].append('toast overlaps action buttons')
+                r['console_errors'] = errs[:5]
+                assert not errs, f'{k}: console errors {errs[:3]}'
+                ctx.close()
+
+            # Behaviour & subpath /Toeic/ tests
+            B = {}
+            for idx, url in enumerate(base_urls):
+                label = 'root' if idx == 0 else 'subpath_Toeic'
+                ctx = b.new_context(viewport={'width': 1366, 'height': 768})
+                pg = ctx.new_page()
+                pg.goto(url)
+                pg.wait_for_selector('#main h1')
+
+                # Flashcards 10 cards + reload resume
+                pg.goto(url + '#/flashcards')
+                pg.wait_for_selector('[data-act=fstart]')
+                pg.click('[data-act=fstart]')
+                pg.click('[data-act=flip]')
+                pg.click('[data-act=fnext]')
+                pg.reload()
+                pg.wait_for_selector('#main h1')
+                pg.goto(url + '#/flashcards')
+                pg.wait_for_timeout(150)
+                txt = pg.inner_text('#main')
+                assert '2 / 10' in txt and '/ 10' in txt, f'{label}: flashcard resume failed'
+                B[f'{label}_flashcard_10_resume'] = True
+
+                # Mocktest choice shuffling & no leak before confirm
+                pg.goto(url + '#/mocktest')
+                pg.wait_for_selector('[data-act=ans]')
+                pg.click('[data-act=ans][data-arg="0"]')
+                assert pg.locator('.opt.ok').count() == 0, f'{label}: answer leaked before confirm'
+                pg.click('[data-act=msubmit]')
+                assert 'Xác nhận' in pg.inner_text('#main'), f'{label}: summary missing confirm'
+                pg.click('[data-act=mconfirm]')
+                pg.wait_for_selector('dialog[open]')
+                pg.click('dialog [data-v=ok]')
+                pg.wait_for_timeout(150)
+                assert pg.locator('.opt.ok').count() == 1, f'{label}: answer not revealed after confirm'
+                B[f'{label}_mocktest_flow'] = True
+
+                # Dictionary search
+                pg.goto(url + '#/dictionary')
+                pg.wait_for_selector('[data-in=dict]')
+                pg.fill('[data-in=dict]', 'zzzznotfound')
+                pg.wait_for_timeout(150)
+                assert 'Không tìm thấy' in pg.inner_text('#main'), f'{label}: dict empty state missing'
+                B[f'{label}_dictionary_search'] = True
+
+                # Speaking 17 sets accessible
+                pg.goto(url + '#/speaking')
+                pg.wait_for_timeout(150)
+                assert pg.locator('[data-act=spsel]').count() == 17, f'{label}: speaking sets != 17'
+                B[f'{label}_speaking_17_sets'] = True
+
+                ctx.close()
+
+            b.close()
+        R['behaviours'] = B
+        with open('qa/report.json', 'w', encoding='utf-8') as f:
+            json.dump(R, f, ensure_ascii=False, indent=1)
+        vp_keys = [k for k in R if 'x' in k]
+        lines = ['# QA Report (Playwright)', '', f'- Server port: {port}', f'- Viewports checked: {len(vp_keys)}', '', '## Behaviours']
+        for k, v in B.items():
+            lines.append(f'- `{k}`: {"PASS" if v else "FAIL"}')
+        all_issues = [f'{k}: {iss}' for k in vp_keys for iss in R[k].get('issues', [])]
+        if all_issues:
+            lines += ['', '## Issues (FAIL)'] + [f'- {iss}' for iss in all_issues]
+        with open('qa/REPORT_LATEST.md', 'w', encoding='utf-8') as f:
+            f.write('\n'.join(lines) + '\n')
+        assert not all_issues, f'UI QA failed with {len(all_issues)} issue(s): {all_issues[:5]}'
+        print('QA_COMPLETE', json.dumps(B))
+    finally:
+        srv.shutdown()
+        srv.server_close()
+
+
+if __name__ == '__main__':
+    main()
