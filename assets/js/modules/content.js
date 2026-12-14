@@ -6,7 +6,7 @@ import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
 import {grammarLessons,listeningLibrary,readingLibraryActive,irregularVerbs,speakingBank,writingPrompts,placementDiagnostic,loadJSON} from '../data/loader.js';
 import {writeProgress,stats} from '../data/progress.js';
-import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,loading,badData} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff} from './shared.js';
 import {getSession,setSession,states} from './sessions.js';
 import {ctx,redraw} from './screens.js';
 
@@ -169,7 +169,39 @@ function grammarCard(l){
   <div class="row"><button class="btn" data-act="speak" data-arg="${esc(l.examples?.[0]?.en||l.title)}">${icon('lis',17,'currentColor')} Nghe ví dụ</button><button class="btn p" data-act="gdone">${ctx.progress?.grammar?.[l.id]?'✓ Đã hoàn thành':'Đánh dấu đã học'}</button><button class="btn" data-act="ai" data-arg="grammar">✨ Hỏi Google AI</button></div></article>`;
 }
 export function grammarTab(v){G.tab=v.includes('Động từ')?'verbs':'lessons';redraw()}
-export function grammarSelect(id){G.sel=id;redraw()}
+function openGrammarModal(id){
+  const l=G.lessons.find(x=>x.id===id);if(!l)return;
+  modal({title:l.title,html:grammarCard(l),cls:'gram-dlg'});
+  const dlg=document.querySelector('dialog.gram-dlg[open]');
+  if(!dlg)return;
+  dlg.addEventListener('click',async e=>{
+    const b=e.target.closest('[data-act]');if(!b)return;
+    const act=b.dataset.act,arg=b.dataset.arg;
+    if(act==='gans'){
+      const [lid,qi,ci]=String(arg).split(':');
+      G.ans[lid+':'+qi]=Number(ci);
+      const box=dlg.querySelector('#gram-quiz');
+      if(box){box.outerHTML=renderGrammarQuiz(l);dlg.querySelector(`[data-act="gans"][data-arg="${CSS.escape(arg)}"]`)?.focus?.({preventScroll:true})}
+    }else if(act==='gdone'){
+      const doneId=grammarDone();
+      if(doneId){
+        await writeProgress(ctx.progress);
+        ctx.stats=stats(ctx.progress);
+        const bd=dlg.querySelector('.bd');
+        if(bd)bd.innerHTML=grammarCard(l);
+        redraw();
+      }
+    }else if(act==='speak'){
+      speakWord(arg);
+    }else if(act==='ai'){
+      openGoogleAiHandoff(buildAiPrompt('grammar',l));
+    }
+  });
+}
+export function grammarSelect(id){
+  G.sel=id;redraw();
+  if(typeof matchMedia==='function'&&matchMedia('(max-width: 767.98px)').matches)openGrammarModal(id);
+}
 export function grammarCategory(v){G.cat=v==='Tất cả'?'Tất cả':(GCAT_REV[v]||v);redraw()}
 export const grammarCat=grammarCategory;
 export function grammarQuery(v){G.q=v;const el=ctx.view?.querySelector('#gres');if(el&&ctx.cur==='grammar'&&G.ready){el.innerHTML=G.tab==='verbs'?renderVerbsList():renderLessonsList(grammarFiltered());return}redraw()}
@@ -194,7 +226,7 @@ export function grammarDone(){
 }
 
 /* ================= Listening — 335 items + TTS sequence queue ================= */
-const L={part:'Part 1',todo:'Tất cả',idx:0,qi:0,playing:false,answered:{},confirmed:false,rate:1,items:null,ready:false,err:null};
+const L={part:'Part 1',todo:'Tất cả',idx:0,qi:0,playing:false,answered:{},confirmed:false,rate:1,viewTab:'player',items:null,ready:false,err:null};
 export async function listeningLoad(){
   L.ready=false;L.err=null;
   try{L.items=await listeningLibrary();L.ready=true}catch(e){L.err=String(e?.message||e);L.ready=false}
@@ -215,12 +247,15 @@ reg('listening',{title:'Nghe hiểu',render:()=>{
   <div class="stack">
     <div class="row sp">${chips('Part',['Part 1','Part 2','Part 3','Part 4'],L.part,'lpart')}${chips('Trạng thái',['Tất cả','Chưa làm'],L.todo,'ltodo')}</div>
     <div class="row sp"><button class="btn" data-act="lprev" ${L.idx?'':'disabled'}>← Bài trước</button><select class="field" style="width:auto;max-width:260px" data-ch="ljump" aria-label="Chọn nhanh bài nghe">${items.map((x,i)=>{const xst=lessonStatus(ctx.progress?.listeningDone,ctx.progress?.listeningScore,x.id);const xDone=x.part!=='Part 1'||!!ctx.progress?.listeningDone?.[x.id]||(i===L.idx&&L.confirmed);const xLabel=xDone?(x.title||x.id):`Part 1 · Bài ${i+1}`;return `<option value="${i}" ${i===L.idx?'selected':''}>${xst.mark}${i+1}. ${esc(xLabel.slice(0,34))}</option>`}).join('')}</select><button class="btn" data-act="lnext" ${L.idx<items.length-1?'':'disabled'}>Bài sau →</button></div>
-    <section class="card stack" ${st.attr} aria-label="Trình phát"><div class="row sp"><div class="grow">${(it.part!=='Part 1'||L.confirmed||!!ctx.progress?.listeningDone?.[it.id])?`<h3 class="wrap">${esc(it.title)}</h3><button class="btn sm" data-act="ltitle">🔊 Nghe tiêu đề</button>`:`<h3 class="wrap">Bài nghe Part 1 · #${L.idx+1}</h3><span class="sm mut">Tiêu đề mở sau khi nộp bài.</span>`}</div><div class="row"><span class="badge">${esc(it.level||'')}</span>${st.badge}</div></div>
-    ${img}
-    <div class="row"><button class="btn p" data-act="lplay" aria-pressed="${L.playing}">${L.playing?'■ Dừng':'▶ Phát toàn bài · có ngắt nghỉ'}</button><button class="btn" data-act="lreplay">↻ Nghe lại từ đầu</button><button class="btn" data-act="ai" data-arg="listening">✨ Hỏi Google AI</button></div>
-    <div><div class="sm mut" style="margin-bottom:6px">Tốc độ đọc</div>${chips('Tốc độ',['0.8×','1×','1.2×'],L.rate+'×','lrate')}</div>
-    ${L.confirmed?`<details open><summary class="btn" style="display:inline-flex">Transcript &amp; từng lượt thoại</summary><div class="stack sm" style="gap:7px;margin-top:10px">${segs.map((s,i)=>`<div class="row sp item"><span class="grow wrap"><b>${esc(s.speaker||'')}</b><small>${esc(s.text)}</small></span><button class="btn sm" data-act="lseg" data-arg="${i}">▶ Nghe lượt này</button></div>`).join('')}</div>${it.transcriptTranslation?`<p class="mut sm wrap" style="margin-top:8px;white-space:pre-line">${esc(it.transcriptTranslation)}</p>`:''}</details>`:`<p class="sm mut">Lời thoại (transcript) và bản dịch sẽ mở sau khi bạn nộp bài.</p>`}</section>
-    ${listeningQ(it)}
+    <div class="rd-tabs">${chips('Chế độ xem nghe',['Bài nghe','Câu hỏi'],L.viewTab==='questions'?'Câu hỏi':'Bài nghe','ltab')}</div>
+    <div class="read-split">
+      <section class="card stack wrap scroll-pane" ${st.attr} ${L.viewTab==='questions'?'data-rd-hide="mobile"':''} aria-label="Trình phát"><div class="row sp"><div class="grow">${(it.part!=='Part 1'||L.confirmed||!!ctx.progress?.listeningDone?.[it.id])?`<h3 class="wrap">${esc(it.title)}</h3><button class="btn sm" data-act="ltitle">🔊 Nghe tiêu đề</button>`:`<h3 class="wrap">Bài nghe Part 1 · #${L.idx+1}</h3><span class="sm mut">Tiêu đề mở sau khi nộp bài.</span>`}</div><div class="row"><span class="badge">${esc(it.level||'')}</span>${st.badge}</div></div>
+      ${img}
+      <div class="row"><button class="btn p" data-act="lplay" aria-pressed="${L.playing}">${L.playing?'■ Dừng':'▶ Phát toàn bài · có ngắt nghỉ'}</button><button class="btn" data-act="lreplay">↻ Nghe lại từ đầu</button><button class="btn" data-act="ai" data-arg="listening">✨ Hỏi Google AI</button></div>
+      <div><div class="sm mut" style="margin-bottom:6px">Tốc độ đọc</div>${chips('Tốc độ',['0.8×','1×','1.2×'],L.rate+'×','lrate')}</div>
+      ${L.confirmed?`<details open><summary class="btn" style="display:inline-flex">Transcript &amp; từng lượt thoại</summary><div class="stack sm" style="gap:7px;margin-top:10px">${segs.map((s,i)=>`<div class="row sp item"><span class="grow wrap"><b>${esc(s.speaker||'')}</b><small>${esc(s.text)}</small></span><button class="btn sm" data-act="lseg" data-arg="${i}">▶ Nghe lượt này</button></div>`).join('')}</div>${it.transcriptTranslation?`<p class="mut sm wrap" style="margin-top:8px;white-space:pre-line">${esc(it.transcriptTranslation)}</p>`:''}</details>`:`<p class="sm mut">Lời thoại (transcript) và bản dịch sẽ mở sau khi bạn nộp bài.</p>`}</section>
+      <div class="pane-sticky" ${L.viewTab==='player'?'data-rd-hide="mobile"':''}>${listeningQ(it)}</div>
+    </div>
   </div>`;
 }});
 function listeningQ(it){
@@ -254,11 +289,12 @@ export function listeningSpeakSegment(i){const t=currentListening()?.segments?.[
 export function listeningSpeakQuestion(){listeningReadOne(currentListening()?.questions?.[L.qi]?.question)}
 export function listeningSpeakChoice(i){const t=currentListening()?.questions?.[L.qi]?.choices?.[+i];listeningReadOne(t?('Option '+String.fromCharCode(65+(+i))+'. '+t):'')}
 export function listeningSpeakExplanation(){listeningReadOne(currentListening()?.questions?.[L.qi]?.explanation,'vi-VN')}
-export function listeningTodo(v){stopSpeak();L.playing=false;L.todo=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;redraw()}
-export function listeningPart(v){stopSpeak();L.playing=false;L.part=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;redraw()}
-export function listeningJump(i){stopSpeak();L.playing=false;L.idx=Math.max(0,+i||0);L.qi=0;L.answered={};L.confirmed=false;redraw()}
-export function listeningNav(d){stopSpeak();L.playing=false;L.idx+=d;L.qi=0;L.answered={};L.confirmed=false;redraw()}
+export function listeningTodo(v){stopSpeak();L.playing=false;L.todo=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
+export function listeningPart(v){stopSpeak();L.playing=false;L.part=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
+export function listeningJump(i){stopSpeak();L.playing=false;L.idx=Math.max(0,+i||0);L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
+export function listeningNav(d){stopSpeak();L.playing=false;L.idx+=d;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
 export function listeningRate(v){L.rate=parseFloat(v);redraw()}
+export function listeningTab(v){L.viewTab=v.includes('Câu hỏi')?'questions':'player';redraw()}
 export function listeningAns(a){L.answered[L.qi]=+a;const el=ctx.view?.querySelector('#lis-q');const it=currentListening();if(el&&it&&ctx.cur==='listening'){el.outerHTML=listeningQ(it);ctx.view?.querySelector(`[data-act="lans"][data-arg="${CSS.escape(String(a))}"]`)?.focus?.({preventScroll:true});return}redraw()}
 export function listeningQi(i){L.qi=+i;const el=ctx.view?.querySelector('#lis-q');const it=currentListening();if(el&&it&&ctx.cur==='listening'){el.outerHTML=listeningQ(it);ctx.view?.querySelector(`[data-act="lqi"][data-arg="${CSS.escape(String(i))}"]`)?.focus?.({preventScroll:true});return}redraw()}
 export function listeningNextQi(){const qs=currentListening()?.questions||[];if(L.qi<qs.length-1)listeningQi(L.qi+1)}

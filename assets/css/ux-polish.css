@@ -200,10 +200,10 @@ body{
   .dash>.a7,.dash>.a5{min-height:190px}
 }
 @media(min-width:600px) and (max-width:1023.98px){
-  .sb{padding-inline:10px;scrollbar-width:none;gap:2px}
+  .sb{padding-inline:0;align-items:center;scrollbar-width:none;gap:2px}
   .sb::-webkit-scrollbar{display:none}
-  .brand{justify-content:center;margin-inline:0}
-  .nv{width:48px;height:48px;min-height:48px;margin-inline:auto;justify-content:center;padding:0}
+  .brand{gap:0;justify-content:center;margin-inline:0}
+  .nv{gap:0;width:48px;height:48px;min-height:48px;margin-inline:auto;justify-content:center;padding:0}
   .nv[aria-current=page]{box-shadow:none;background:var(--soft)}
   #main{padding-inline:24px}
 }

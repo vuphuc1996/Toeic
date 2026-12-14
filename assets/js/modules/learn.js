@@ -193,7 +193,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   const meta=modeMeta(m.mode),modeLabel=meta.label;
   if(mkRestoreErr)return `${head('Thi thử TOEIC','Khôi phục phiên thi thử.')}${badData('Không thể khôi phục phiên thi thử đã lưu.',mkRestoreErr)}<div class="row" style="margin-top:12px"><button class="btn" data-act="mreload">Thử khôi phục lại</button><button class="btn p" data-act="mreset">Bỏ phiên lỗi &amp; tạo đề mới</button></div>`;
   if(m.err)return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.')}${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}${badData('Không tải được ngân hàng câu hỏi.',m.err)}`;
-  if(!qs.length)return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.')}${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}${empty('Chưa có câu hỏi phù hợp','Nếu không mở được hoặc mục câu sai đang trống, hãy thử chọn chế độ khác hoặc tải lại.','<button class="btn p" data-act="mreload">Tải lại</button>')}`;
+  if(!qs.length)return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.')}${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}${m.mode==='wrong'?empty('Chưa có câu từng sai nào','Bạn chưa có câu trả lời sai nào trong Part 5 cần ôn lại, hoặc đã trả lời đúng lại các câu trước đó.','<button class="btn p" data-act="mmode" data-arg="part5">Làm Part 5 Ngẫu nhiên</button>'):empty('Chưa có câu hỏi phù hợp','Hãy thử chọn chế độ khác hoặc tải lại.','<button class="btn p" data-act="mreload">Tải lại</button>')}`;
   const rev=m.ph==='review',slice=qs.slice(0,total),good=slice.filter((q,i)=>m.ans[i]===q.answerIndex).length;
   if(m.state===states.IDLE){
     mockStopTimer();
@@ -209,7 +209,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
           <button class="btn p" data-act="mstart">Bắt đầu làm bài</button>
         </div>
       </section>
-      ${hist.length?`<section class="card stack"><h3>Lịch sử 10 lần thi gần nhất</h3><ul class="list">${hist.map(h=>`<li class="item" style="cursor:default"><span class="grow wrap"><b>${esc(modeMeta(h.mode).label)}</b><small>${new Date(h.at).toLocaleString('vi-VN')}${h.durationSec?` · ${fmtSec(h.durationSec)}`:''}${h.limitSec?` / ${Math.round(h.limitSec/60)}p`:''}</small></span><span class="badge">${h.good}/${h.total}</span></li>`).join('')}</ul></section>`:''}
+      ${hist.length?`<section class="card stack"><h3>Lịch sử 10 lần thi gần nhất</h3><ul class="list">${hist.map((h,hi)=>h.qids?.length?`<li><button class="item" data-act="mhist" data-arg="${hi}"><span class="grow wrap"><b>${esc(modeMeta(h.mode).label)}</b><small>${new Date(h.at).toLocaleString('vi-VN')}${h.durationSec?` · ${fmtSec(h.durationSec)}`:''}${h.limitSec?` / ${Math.round(h.limitSec/60)}p`:''}</small></span><span class="badge">${h.good}/${h.total}</span><span class="sm" style="color:var(--blue);font-weight:600">Xem lại →</span></button></li>`:`<li class="item" style="cursor:default"><span class="grow wrap"><b>${esc(modeMeta(h.mode).label)}</b><small>${new Date(h.at).toLocaleString('vi-VN')}${h.durationSec?` · ${fmtSec(h.durationSec)}`:''}${h.limitSec?` / ${Math.round(h.limitSec/60)}p`:''}</small></span><span class="badge">${h.good}/${h.total}</span></li>`).join('')}</ul></section>`:''}
     </div>`;
   }
   if(m.state===states.COMPLETED&&rev){
@@ -323,7 +323,7 @@ export async function mockMode(label){
   try{
     ctx.p5=await buildMockPool(mode);
     m.qids=ctx.p5.map(q=>q._key);
-    if(!hasValidKeys(m.qids))throw new Error('Khóa câu hỏi không hợp lệ hoặc bị trùng.');
+    if(ctx.p5.length&&!hasValidKeys(m.qids))throw new Error('Khóa câu hỏi không hợp lệ hoặc bị trùng.');
     m.perms=makePerms(ctx.p5);
   }catch(e){ctx.p5=[];m.err=String(e?.message||e)}
   m.limit=ctx.p5.length;
@@ -429,8 +429,8 @@ async function finalizeMock(m){
   });
   const durationSec=Math.round(curElapsedMs(m)/1000);
   nextProgress.mockHistory=nextProgress.mockHistory||[];
-  nextProgress.mockHistory.unshift({at:Date.now(),mode:m.mode,good,total:qs.length,durationSec,limitSec:m.timed!==false?(m.limitSec||0):0});
-  if(nextProgress.mockHistory.length>30)nextProgress.mockHistory.length=30;
+  nextProgress.mockHistory.unshift({at:Date.now(),mode:m.mode,good,total:qs.length,durationSec,limitSec:m.timed!==false?(m.limitSec||0):0,qids:qs.map(q=>q._key),ans:{...m.ans},perms:(m.perms||[]).slice(0,qs.length),marked:{...m.marked}});
+  if(nextProgress.mockHistory.length>15)nextProgress.mockHistory.length=15;
   logMinutes(nextProgress,Math.max(1,Math.round((durationSec||qs.length*30)/60)));
   try{
     await writeProgress(nextProgress);
@@ -452,6 +452,24 @@ export async function mockAutoSubmit(){
   await finalizeMock(mk());
 }
 export function mockReset(){mockStopTimer();mockMode(mk().mode||'part5')}
+export async function mockReviewHistory(idx){
+  const h=ctx.progress?.mockHistory?.[+idx];
+  if(!h||!h.qids?.length)return toast({type:'info',title:'Không có dữ liệu chi tiết',msg:'Bài thi cũ này chưa lưu danh sách câu hỏi chi tiết.'});
+  toast({type:'info',title:'Đang mở lại bài thi…'});
+  try{
+    const restored=await restoreMockPool({mode:h.mode,qids:h.qids});
+    if(!restored||!restored.length)return toast({type:'error',title:'Không khôi phục được câu hỏi'});
+    ctx.p5=restored;
+    const m=mkDefault(h.mode);
+    m.state=states.COMPLETED;m.ph='review';m.cur=0;
+    m.qids=h.qids;m.ans={...(h.ans||{})};m.marked={...(h.marked||{})};
+    m.perms=Array.isArray(h.perms)&&h.perms.length===restored.length?h.perms:makePerms(restored);
+    m.limit=restored.length;m.timed=!!h.limitSec;m.limitSec=h.limitSec||0;m.elapsedMs=(h.durationSec||0)*1000;
+    setSession('mocktest',m);redraw();
+  }catch(e){
+    toast({type:'error',title:'Lỗi mở lại bài thi',msg:String(e?.message||e)});
+  }
+}
 export function mockPlay(){const m=mk(),q=(ctx.p5||[])[m.cur];if(q?._audioParts?.length)speakSequence(q._audioParts,1,{pauseMs:800})}
 export function mockStop(){stopSpeak()}
 export function mockPause(){const m=mk();if(m.state===states.ACTIVE&&m.ph==='answer'){m.elapsedMs=curElapsedMs(m);m.startedAt=0;m.state=states.PAUSED;mockStopTimer();setSession('mocktest',m);if(ctx.cur==='mocktest')redraw()}}

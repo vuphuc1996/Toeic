@@ -85,3 +85,16 @@
 - **Căn giữa Menu trái thu gọn (`assets/css/layout.css`, `assets/css/ux-polish.css`):** Ẩn `.lb` (`display: none`) và đặt `gap: 0` trên `.shell.col .nv` / `.shell.col .brand` để loại bỏ khoảng trống `13px` làm lệch icon sang trái ~6.5px.
 - **Robot Buddy 2.0 (`assets/js/ui/mascot.js`, `assets/js/ui/buddy.js`, `assets/css/components.css`):** Nâng cấp 11 biểu cảm SVG (`happy`, `excited`, `laughing`, `curious`, `thinking`, `listening`, `empathetic`, `sad`, `playfully_grumpy`, `determined`, `proud`), bong bóng gợi ý chủ động theo ngữ cảnh, giao diện chat 3 lớp (`BẮT ĐẦU NHANH`: `Luyện Nói Part 2`, `Lên kế hoạch 10 phút`, `Ôn từ vựng hôm nay`, nút `← Chọn chủ đề khác`), tư vấn dựa trên dữ liệu học thật (`ctx.stats`, từ đến hạn, `speakingBank`) và giữ nguyên luật tác giả `Vũ Nguyễn Hoàng Phúc`.
 - **Service Worker & QA (`sw.js`, `index.html`, `qa/run_qa.py`):** Thêm `./assets/js/ui/avatars.js` vào `SHELL_ASSETS`, nâng `CACHE_VERSION` lên `toeic-workspace-shell-v2.96.14`, đồng bộ `?v=2.96.14`.
+
+## 10. Cập nhật Đợt 10 (`v2.96.15`) – Chặn zoom, Modal Ngữ pháp Mobile, Xem lại bài thi & Đồng nhất Nghe/Đọc
+- **Chặn zoom & tự phóng to khi nhập liệu (`index.html`, `assets/css/responsive.css`):** Thêm `maximum-scale=1,user-scalable=no` vào `<meta name="viewport">`, `touch-action: manipulation` và `font-size: 16px` cho `input, select, textarea, .field, .in, .chat input` ở `< 900px` để trình duyệt di động không tự zoom khi chạm vào ô nhập liệu.
+- **Modal chi tiết Ngữ pháp trên Mobile (`assets/js/modules/content.js`, `assets/css/components.css`):** Ở màn hình `< 768px` (nơi `.pane` bị ẩn), chọn một bài ngữ pháp sẽ mở `<dialog class="dlg gram-dlg">` hiển thị đầy đủ công thức, giải thích, ví dụ nhiều màu, bài tập nhanh 3 câu (`gans`), nút hoàn thành (`gdone`) và nghe/Hỏi Google AI ngay trong modal, đồng thời cập nhật trạng thái danh sách nền.
+- **Sửa lỗi "Ôn câu từng sai" & Xem lại chi tiết bài đã thi (`assets/js/modules/learn.js`, `assets/js/modules/screens.js`):**
+  - `mockMode()` không còn ném lỗi `Khóa câu hỏi không hợp lệ` khi danh sách `p5Wrong` trống; thay bằng trạng thái rỗng hướng dẫn làm Part 5 Ngẫu nhiên.
+  - `finalizeMock()` lưu kèm `qids`, `ans`, `perms`, `marked` vào `mockHistory` (tối đa 15 lần thi gần nhất), cho phép bấm vào từng mục lịch sử để mở lại toàn bộ màn hình **Đáp án và giải thích** (`mockReviewHistory()`).
+- **Đồng nhất giao diện Nghe hiểu với Đọc hiểu (`assets/js/modules/content.js`):** Áp dụng `.read-split` (55% trình phát + ảnh Part 1 + transcript sau nộp | 45% câu hỏi `#lis-q` sticky) trên `>= 900px` và thanh chuyển `.rd-tabs` (`Bài nghe | Câu hỏi`) trên `< 900px`.
+- **Rà soát Mobile & Web (`assets/css/responsive.css`, `assets/css/ux-polish.css`, `assets/css/components.css`, `assets/js/modules/screens.js`):**
+  - Ẩn chữ trên nút `#who` ở mobile `< 600px` (`.hdr .who-btn span { display: none }`) tránh chật thanh tiêu đề.
+  - Sửa căn giữa icon thanh bên ở tablet `600–1023px` (`.shell .lb { display: none }`, `gap: 0`).
+  - Bổ sung style `.in` cho ô nhập tên hồ sơ và sửa `openProfileModal()` dùng đúng `actions` của `dialog.js`.
+

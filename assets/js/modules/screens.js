@@ -10,8 +10,8 @@ import {PKEY,loadProgress,writeProgress,stats,emptyProgress,localDateKey} from '
 import {SESSION_KEY,exportAllStore,restoreAllStore} from '../data/store.js';
 import {initSessions,getSessions,flushSessions,clearSessionMirror} from './sessions.js';
 import {dictTab,dictLoad,dictTopics,dictQuery,dictFilter,dictFilterToggle,dictPick,dictPage,dictReset,dictAddReview,dictState} from './dictionary.js';
-import {roadmapLoad,roadmapTab,roadmapLevel,roadmapToggle,foundSub,foundNav,foundAns,placementAns,placementSubmit,placementReset,grammarLoad,grammarTab,grammarCategory,grammarSelect,grammarQuery,grammarClear,grammarDone,grammarAns,listeningLoad,listeningPlay,listeningReplay,listeningTodo,listeningPart,listeningJump,listeningNav,listeningRate,listeningAns,listeningQi,listeningConfirm,listeningNextQi,listeningStop,listeningSpeakTitle,listeningSpeakSegment,listeningSpeakQuestion,listeningSpeakChoice,listeningSpeakExplanation,readingLoad,readingTodo,readingPart,readingJump,readingNav,readingAns,readingQi,readingTab,readingConfirm,readingNextQi,readingSpeakTitle,readingSpeakDocument,readingSpeakPassage,readingSpeakQuestion,readingSpeakChoice,readingSpeakExplanation,speakingLoad,speakingSelect,speakingStart,speakingStop,speakingClear,writingLoad,writingDirty,writingSaveGuard,writingSelect,writingInput,writingSave,writingRestore,writingClear,contentStats,contentAiPayload} from './content.js';
-import {flashTopic,flashCefr,flashStart,flashFlip,flashNext,flashPause,flashResume,reviewStart,reviewReveal,reviewNext,reviewDone,reviewPause,mockMode,mockReload,mockStart,mockAns,mockGo,mockPrev,mockNext,mockMark,mockSubmit,mockBack,mockConfirm,mockReset,mockPause,mockResume,mockToggleTimer,mockStopTimer,mockPlay,mockStop,mkDirty,mockAiPayload} from './learn.js';
+import {roadmapLoad,roadmapTab,roadmapLevel,roadmapToggle,foundSub,foundNav,foundAns,placementAns,placementSubmit,placementReset,grammarLoad,grammarTab,grammarCategory,grammarSelect,grammarQuery,grammarClear,grammarDone,grammarAns,listeningLoad,listeningPlay,listeningReplay,listeningTodo,listeningPart,listeningJump,listeningNav,listeningRate,listeningTab,listeningAns,listeningQi,listeningConfirm,listeningNextQi,listeningStop,listeningSpeakTitle,listeningSpeakSegment,listeningSpeakQuestion,listeningSpeakChoice,listeningSpeakExplanation,readingLoad,readingTodo,readingPart,readingJump,readingNav,readingAns,readingQi,readingTab,readingConfirm,readingNextQi,readingSpeakTitle,readingSpeakDocument,readingSpeakPassage,readingSpeakQuestion,readingSpeakChoice,readingSpeakExplanation,speakingLoad,speakingSelect,speakingStart,speakingStop,speakingClear,writingLoad,writingDirty,writingSaveGuard,writingSelect,writingInput,writingSave,writingRestore,writingClear,contentStats,contentAiPayload} from './content.js';
+import {flashTopic,flashCefr,flashStart,flashFlip,flashNext,flashPause,flashResume,reviewStart,reviewReveal,reviewNext,reviewDone,reviewPause,mockMode,mockReload,mockStart,mockAns,mockGo,mockPrev,mockNext,mockMark,mockSubmit,mockBack,mockConfirm,mockReset,mockReviewHistory,mockPause,mockResume,mockToggleTimer,mockStopTimer,mockPlay,mockStop,mkDirty,mockAiPayload} from './learn.js';
 
 export const ctx={view:null,cur:'dashboard',progress:emptyProgress(),stats:null,p5:[]};
 let booted=false;
@@ -48,7 +48,7 @@ export async function openProfileModal(){
   <label class="stack sm"><b>Tên người học</b><input id="dlg-pname" class="in" maxlength="32" value="${esc(name)}" placeholder="Nhập tên của bạn..."></label>
   <div class="stack sm"><b>Chọn ảnh đại diện</b><div class="avatar-grid">${AVATARS.map(a=>`<button type="button" class="avatar-opt" data-av="${a.id}" aria-pressed="${a.id===av}" title="${a.label}">${avatarSvg(a.id,42)}<span>${a.label}</span></button>`).join('')}</div></div>
  </div>`;
- const prom=modal({title:'Hồ sơ người học',html,ok:'Lưu & Chào Buddy',cancel:'Hủy'});
+ const prom=modal({title:'Hồ sơ người học',html,actions:[{t:'Hủy',v:'cancel'},{t:'Lưu & Chào Buddy',v:'ok',k:'p'}]});
  const dlg=document.querySelector('dialog.dlg[open]');
  if(dlg){
   dlg.querySelector('#dlg-pname')?.addEventListener('input',e=>{name=e.target.value});
@@ -58,7 +58,7 @@ export async function openProfileModal(){
   }));
  }
  const res=await prom;
- if(res){
+ if(res==='ok'){
   prefs.learnerName=String(name||'').trim().slice(0,32)||'Người học';
   prefs.avatar=av;
   save();syncWho();buddyGreetProfile(prefs.learnerName);redraw();
@@ -111,9 +111,9 @@ const actions={
  dtab(v){dictTab(v)},async dletter(v){await dictFilter('letter',v)},dtopic(v){dictFilter('topic',v)},dpos(v){dictFilter('pos',v)},dcefr(v){dictFilter('cefr',v)},dpage(v){dictPage(v)},dclr(){dictReset()},pick(v){dictPick(v)},async addrev(v){await dictAddReview(v)},speak(v){import('./shared.js').then(m=>m.speakWord(v))},
  ftopic(v){flashTopic(v)},fcefr(v){flashCefr(v)},async fstart(){await flashStart()},flip(){flashFlip()},async fnext(){await flashNext();await persistProgress()},fpause(){flashPause()},fresume(){flashResume()},
  async rstart(){await reviewStart()},rrev(){reviewReveal()},async rnext(v){await reviewNext(v);await persistProgress()},rdone(){reviewDone()},
- async mmode(v){await mockMode(v)},async mreload(){await mockReload()},mstart(){mockStart()},ans(v){mockAns(v)},goq(v){mockGo(v)},mprev(){mockPrev()},mnext(){mockNext()},mmark(){mockMark()},msubmit(){mockSubmit()},mback(){mockBack()},async mconfirm(){await mockConfirm()},mreset(){mockReset()},mpause(){mockPause()},mresume(){mockResume()},mtimer(){mockToggleTimer()},mplay(){mockPlay()},mstop(){mockStop()},
+ async mmode(v){await mockMode(v)},async mreload(){await mockReload()},mstart(){mockStart()},ans(v){mockAns(v)},goq(v){mockGo(v)},mprev(){mockPrev()},mnext(){mockNext()},mmark(){mockMark()},msubmit(){mockSubmit()},mback(){mockBack()},async mconfirm(){await mockConfirm()},mreset(){mockReset()},mhist(v){mockReviewHistory(v)},mpause(){mockPause()},mresume(){mockResume()},mtimer(){mockToggleTimer()},mplay(){mockPlay()},mstop(){mockStop()},
  rdtodo(v){readingTodo(v)},rpart(v){readingPart(v)},rdtab(v){readingTab(v)},rdprev(){readingNav(-1)},rdnext(){readingNav(1)},rdtitle(){readingSpeakTitle()},rddoc(v){readingSpeakDocument(v)},rdpassage(){readingSpeakPassage()},rdquestion(){readingSpeakQuestion()},rdchoice(v){readingSpeakChoice(v)},rdexplain(){readingSpeakExplanation()},rdans(v){readingAns(v)},rdqi(v){readingQi(v)},async rdconfirm(){await readingConfirm()},rdnqi(){readingNextQi()},
- ltodo(v){listeningTodo(v)},lpart(v){listeningPart(v)},lprev(){listeningNav(-1)},lnext(){listeningNav(1)},lplay(){listeningPlay()},lreplay(){listeningReplay()},ltitle(){listeningSpeakTitle()},lseg(v){listeningSpeakSegment(v)},lquestion(){listeningSpeakQuestion()},lchoice(v){listeningSpeakChoice(v)},lexplain(){listeningSpeakExplanation()},lans(v){listeningAns(v)},lqi(v){listeningQi(v)},async lconfirm(){await listeningConfirm()},lnqi(){listeningNextQi()},lrate(v){listeningRate(parseFloat(v))},
+ ltodo(v){listeningTodo(v)},lpart(v){listeningPart(v)},lprev(){listeningNav(-1)},lnext(){listeningNav(1)},lplay(){listeningPlay()},lreplay(){listeningReplay()},ltitle(){listeningSpeakTitle()},lseg(v){listeningSpeakSegment(v)},lquestion(){listeningSpeakQuestion()},lchoice(v){listeningSpeakChoice(v)},lexplain(){listeningSpeakExplanation()},lans(v){listeningAns(v)},lqi(v){listeningQi(v)},async lconfirm(){await listeningConfirm()},lnqi(){listeningNextQi()},lrate(v){listeningRate(parseFloat(v))},ltab(v){listeningTab(v)},
  gtab(v){grammarTab(v)},gcat(v){grammarCategory(v)},gsel(v){grammarSelect(v)},gclr(){grammarClear()},gans(v){grammarAns(v)},gdone(){const id=grammarDone();if(id)persistProgress().then(redraw)},gq(v){grammarQuery(v)},
  rtab(v){roadmapTab(v)},rlevel(v){roadmapLevel(v)},async rtog(v){await roadmapToggle(v)},fsub(v){foundSub(v)},fnav(v){foundNav(v)},fans(v){foundAns(v)},plans(v){placementAns(v)},plsub(){placementSubmit()},plreset(){placementReset()},
  wsel(v){writingSelect(v)},wrestore(){writingRestore()},wsave(){writingSave()},wclr(){writingClear()},spsel(v){speakingSelect(v)},spstart(){speakingStart()},spstop(){speakingStop()},spclear(){speakingClear()},

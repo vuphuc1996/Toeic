@@ -281,6 +281,22 @@ def main():
                 assert pg.locator('[data-act=ltitle]').count() == 1, f'{label}: Part 1 title speak button not revealed after submit'
                 B[f'{label}_listening_flow'] = True
 
+                # Mocktest: Ôn câu từng sai empty state & review past history item
+                pg.goto(url + '#/mocktest')
+                pg.click('[data-act=mreset]')
+                pg.wait_for_selector('[data-act=mhist]')
+                pg.click('[data-act=mhist]')
+                pg.wait_for_timeout(150)
+                assert 'Đáp án và giải thích' in pg.inner_text('#main'), f'{label}: mock history review failed'
+                pg.click('[data-act=mreset]')
+                pg.click('[data-act=mmode]:has-text("Ôn câu từng sai")')
+                pg.wait_for_timeout(150)
+                assert 'Không tải được ngân hàng câu hỏi' not in pg.inner_text('#main'), f'{label}: wrong mode threw load error'
+
+                # Listening unified split layout
+                pg.goto(url + '#/listening')
+                pg.wait_for_selector('.read-split')
+
                 # Reading: split layout & whole-passage submit
                 pg.goto(url + '#/reading')
                 pg.wait_for_selector('.read-split')
