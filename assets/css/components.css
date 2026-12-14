@@ -290,6 +290,8 @@ dialog.drawer.closing{transform:translateX(-16px)}
 .pwa-steps li div{display:flex;flex-direction:column;gap:2px}
 .pwa-steps li svg{display:inline-block;vertical-align:text-bottom;color:var(--blue)}
 .pwa-num{flex:none;width:28px;height:28px;border-radius:999px;background:var(--blue);color:#fff;font-size:.82rem;font-weight:700;display:grid;place-items:center}
+.pwa-hero-row{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;background:#eef4ff;border:1px solid #d5e2fb}
+@media(max-width:599.98px){input,select,textarea,.in,.field{font-size:16px}}
 
 /* Buddy Learning Report */
 .report-kpis{display:grid;gap:10px;grid-template-columns:repeat(4,minmax(0,1fr))}

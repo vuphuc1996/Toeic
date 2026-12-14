@@ -1,5 +1,6 @@
-*{box-sizing:border-box;margin:0}html{-webkit-text-size-adjust:100%}html.lock,html.lock body,html.onboarding-open,html.onboarding-open body{overflow:hidden;height:100dvh;overscroll-behavior:none}
-body{background:var(--bg);min-height:100dvh;overflow-x:hidden}img,svg{max-width:100%}
+*{box-sizing:border-box;margin:0}html{-webkit-text-size-adjust:100%;touch-action:pan-x pan-y}html.lock,html.lock body,html.onboarding-open,html.onboarding-open body{overflow:hidden;height:100dvh;overscroll-behavior:none}
+body{background:var(--bg);min-height:100dvh;overflow-x:hidden;touch-action:pan-x pan-y}img,svg{max-width:100%}
+button,a,input,select,textarea,summary,label,[role=button]{touch-action:manipulation}
 .shell{display:grid;grid-template-columns:var(--sb) minmax(0,1fr);min-height:100dvh;transition:grid-template-columns var(--t-panel) var(--ease)}
 html.onboarding-open .sb,html.onboarding-open #col,html.onboarding-open .hdr,html.onboarding-open .app-footer{filter:blur(6px);opacity:.45;pointer-events:none;user-select:none}
 html.lock .sb,html.lock #col,html.lock .hdr,html.lock .bn,html.lock .fab,html.lock .buddy-bubble,html.lock .app-footer{pointer-events:none}

@@ -72,6 +72,10 @@ async function main() {
 
       await pg.goto(baseUrls[0]);
       await pg.waitForSelector('#main h1');
+      if (await pg.locator('dialog.pwa-mobile-notice[open]').count()) {
+        await pg.click('dialog.pwa-mobile-notice [data-v=continue]');
+        await pg.waitForSelector('dialog[open]', { state: 'detached', timeout: 2000 });
+      }
       // First run must land on onboarding with full-screen blur overlay & background lock
       const obH1 = await pg.innerText('#main h1');
       assert(obH1.includes('Chào mừng'), `${k}: first run did not open onboarding, got ${obH1}`);
@@ -185,12 +189,27 @@ async function main() {
       const ctx = await browser.newContext({ viewport: { width: 1366, height: 768 } });
       const pg = await ctx.newPage();
 
-      // Accessibility: viewport meta must allow zoom
+      // Cross-platform zoom blocking check (viewport meta + gesture/wheel/keydown guards)
       await pg.goto(url);
       await pg.waitForSelector('#main h1');
-      const vpMeta = await pg.getAttribute('meta[name=viewport]', 'content');
-      assert(!/maximum-scale=1|user-scalable=no/i.test(vpMeta || ''), `${label}: viewport blocks zoom: ${vpMeta}`);
-      B[`${label}_viewport_zoom_enabled`] = true;
+      const zoomInfo = await pg.evaluate(() => {
+        const vp = document.querySelector('meta[name=viewport]')?.getAttribute('content') || '';
+        const kEvt = new KeyboardEvent('keydown', { key: '=', code: 'Equal', ctrlKey: true, cancelable: true });
+        document.dispatchEvent(kEvt);
+        const wEvt = new WheelEvent('wheel', { deltaY: -100, ctrlKey: true, cancelable: true });
+        document.dispatchEvent(wEvt);
+        const gEvt = new Event('gesturestart', { cancelable: true });
+        document.dispatchEvent(gEvt);
+        return {
+          vpHasMax1: /maximum-scale=1/i.test(vp),
+          vpNoUserScale: /user-scalable=no/i.test(vp),
+          keyBlocked: kEvt.defaultPrevented,
+          wheelBlocked: wEvt.defaultPrevented,
+          gestureBlocked: gEvt.defaultPrevented
+        };
+      });
+      assert(Object.values(zoomInfo).every(Boolean), `${label}: zoom blocking failed: ${JSON.stringify(zoomInfo)}`);
+      B[`${label}_zoom_blocked_all_platforms`] = true;
 
       // Onboarding first-run: space validation -> valid name + avatar -> Dashboard -> reload skips onboarding
       await pg.fill('#ob-name', '   ');
@@ -211,11 +230,8 @@ async function main() {
       assert(!(await pg.innerText('#main')).includes('Chào mừng đến với TOEIC'), `${label}: onboarding reappeared after completion`);
       B[`${label}_onboarding_once`] = true;
 
-      // PWA UI: Dashboard banner dismiss + Settings PWA card + Guide modal blur/inert
-      assert((await pg.locator('.pwa-banner').count()) === 1, `${label}: PWA dashboard banner missing`);
-      await pg.click('[data-act=pwadismiss]');
-      await pg.waitForTimeout(80);
-      assert((await pg.locator('.pwa-banner').count()) === 0, `${label}: PWA banner did not dismiss`);
+      // PWA UI: Dashboard install card must be removed; Settings PWA guide modal works
+      assert((await pg.locator('.pwa-banner').count()) === 0, `${label}: PWA banner must not appear on Dashboard`);
       await pg.goto(url + '#/settings');
       await pg.waitForSelector('.pwa-card');
       await pg.click('[data-act=pwainstall]');
@@ -482,7 +498,8 @@ async function main() {
       await ctx.close();
     }
 
-    // 3. iOS Safari PWA guide modal check + screenshot
+    // 3. Mobile/Tablet/iPad startup install notice & Standalone skip decision tree
+    // 3a. iPhone Safari browser: ALWAYS shows install notice on 1st visit (before onboarding) AND 2nd visit (before dashboard), with 0 .pwa-banner on dashboard
     const iosCtx = await browser.newContext({
       viewport: { width: 390, height: 844 },
       hasTouch: true,
@@ -490,17 +507,86 @@ async function main() {
     });
     const iosPg = await iosCtx.newPage();
     await iosPg.goto(baseUrls[0]);
-    await iosPg.waitForSelector('[data-act=obstart]');
-    await iosPg.click('[data-act=obstart]');
-    await iosPg.waitForSelector('.pwa-banner');
-    await iosPg.click('[data-act=pwainstall]');
-    await iosPg.waitForSelector('dialog[open] .pwa-steps');
+    await iosPg.waitForSelector('dialog.pwa-mobile-notice[open] .pwa-steps');
     await iosPg.waitForTimeout(160);
     const iosTxt = await iosPg.innerText('dialog[open]');
-    assert(iosTxt.includes('Open as Web App') && iosTxt.includes('Thêm vào Màn hình chính'), 'iOS guide missing Open as Web App step');
+    assert(iosTxt.includes('Open as Web App') && iosTxt.includes('Thêm vào Màn hình chính'), 'iOS mobile notice missing Open as Web App step');
+    assert.equal(await iosPg.locator('dialog.pwa-mobile-notice [data-v=cancel]').count(), 0, 'Mobile install notice must not have redundant X close button');
     await iosPg.screenshot({ path: 'qa/screenshots/390x844-pwa-ios.png' });
-    B['ios_safari_pwa_guide_modal'] = true;
+    await iosPg.click('dialog.pwa-mobile-notice [data-v=continue]');
+    await iosPg.waitForSelector('dialog[open]', { state: 'detached', timeout: 2000 });
+    await iosPg.waitForSelector('#ob-name');
+    await iosPg.fill('#ob-name', 'Lan Anh');
+    await iosPg.click('[data-act=obstart]');
+    await iosPg.waitForSelector('[data-eval-group="graded"]');
+    assert((await iosPg.locator('.pwa-banner').count()) === 0, 'Dashboard must not show inline .pwa-banner on mobile');
+    // 2nd visit in Mobile Safari browser: MUST still show install notice, then continue straight to Dashboard
+    await iosPg.reload();
+    await iosPg.waitForSelector('dialog.pwa-mobile-notice[open]');
+    await iosPg.click('dialog.pwa-mobile-notice [data-v=continue]');
+    await iosPg.waitForSelector('dialog[open]', { state: 'detached', timeout: 2000 });
+    await iosPg.waitForSelector('[data-eval-group="graded"]');
+    B['ios_safari_always_install_notice_and_flow'] = true;
     await iosCtx.close();
+
+    // 3b. iPadOS Safari browser (MacIntel + maxTouchPoints > 1): shows install notice
+    const ipadCtx = await browser.newContext({
+      viewport: { width: 820, height: 1180 },
+      hasTouch: true,
+      userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15'
+    });
+    await ipadCtx.addInitScript(() => { Object.defineProperty(navigator, 'maxTouchPoints', { get: () => 5 }); });
+    const ipadPg = await ipadCtx.newPage();
+    await ipadPg.goto(baseUrls[0]);
+    await ipadPg.waitForSelector('dialog.pwa-mobile-notice[open]');
+    await ipadPg.click('dialog.pwa-mobile-notice [data-v=continue]');
+    await ipadPg.waitForSelector('#ob-name');
+    B['ipad_safari_install_notice'] = true;
+    await ipadCtx.close();
+
+    // 3c. Standalone Home Screen App: 100% skips install notice -> 1st run Onboarding, 2nd run Dashboard
+    const stCtx = await browser.newContext({
+      viewport: { width: 390, height: 844 },
+      hasTouch: true,
+      userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile/15E148 Safari/604.1'
+    });
+    await stCtx.addInitScript(() => { Object.defineProperty(navigator, 'standalone', { get: () => true }); });
+    const stPg = await stCtx.newPage();
+    await stPg.goto(baseUrls[0]);
+    await stPg.waitForSelector('#ob-name');
+    await stPg.waitForTimeout(150);
+    assert((await stPg.locator('dialog.pwa-mobile-notice[open]').count()) === 0, 'Standalone app must skip install notice on 1st run');
+    await stPg.fill('#ob-name', 'App User');
+    await stPg.click('[data-act=obstart]');
+    await stPg.waitForSelector('[data-eval-group="graded"]');
+    await stPg.reload();
+    await stPg.waitForSelector('[data-eval-group="graded"]');
+    await stPg.waitForTimeout(150);
+    assert((await stPg.locator('dialog.pwa-mobile-notice[open]').count()) === 0, 'Standalone app must skip install notice on 2nd run');
+    B['standalone_app_skips_install_straight_to_ob_and_dash'] = true;
+    await stCtx.close();
+
+    // 3d. Android Chrome browser with beforeinstallprompt: shows install button, triggers prompt, instructs user to open Home Screen app
+    const andCtx = await browser.newContext({
+      viewport: { width: 390, height: 844 },
+      hasTouch: true,
+      userAgent: 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36'
+    });
+    const andPg = await andCtx.newPage();
+    await andPg.goto(baseUrls[0]);
+    await andPg.waitForSelector('dialog.pwa-mobile-notice[open]');
+    await andPg.evaluate(() => {
+      const ev = new Event('beforeinstallprompt', { cancelable: true });
+      ev.prompt = async () => {};
+      ev.userChoice = Promise.resolve({ outcome: 'accepted' });
+      window.dispatchEvent(ev);
+    });
+    await andPg.waitForSelector('dialog.pwa-mobile-notice [data-pwa-install]');
+    await andPg.click('dialog.pwa-mobile-notice [data-pwa-install]');
+    await andPg.waitForTimeout(100);
+    assert((await andPg.innerText('dialog.pwa-mobile-notice[open]')).includes('Đã cài đặt TOEIC Dictionary'), 'Android install flow did not switch to installed prompt');
+    B['android_chrome_install_notice_and_prompt'] = true;
+    await andCtx.close();
 
     // 4. Legacy User Non-Destructive Protection Check (both old with progress & pref-only without onboarded key)
     const legCtx = await browser.newContext({ viewport: { width: 1366, height: 768 } });

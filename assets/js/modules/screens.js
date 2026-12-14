@@ -7,7 +7,7 @@ import {mascot} from '../ui/mascot.js';
 import {bar,buildAiPrompt,openGoogleAiHandoff} from './shared.js';
 import {AVATARS,avatarSvg} from '../ui/avatars.js';
 import {initBuddy,syncBuddy,openBuddy,setBuddyFocus,buddyGreetProfile,renderBuddyReportCard} from '../ui/buddy.js';
-import {initPwa,triggerPwaInstall,openPwaGuideModal,dismissPwaBanner,renderPwaSettingsCard,renderPwaDashboardBanner,renderPwaOnboardingBox} from '../ui/pwa.js';
+import {initPwa,getPwaState,openMobileInstallNotice,triggerPwaInstall,openPwaGuideModal,dismissPwaBanner,renderPwaSettingsCard} from '../ui/pwa.js';
 import {PKEY,loadProgress,writeProgress,stats,emptyProgress,localDateKey} from '../data/progress.js';
 import {computeEvaluation,evaluateBadges} from '../data/evaluation.js';
 import {SESSION_KEY,exportAllStore,restoreAllStore} from '../data/store.js';
@@ -160,7 +160,6 @@ function onboarding(){
         <b>Chọn ảnh đại diện</b>
         <div class="avatar-grid">${AVATARS.map(a=>`<button type="button" class="avatar-opt" data-act="obavatar" data-arg="${a.id}" aria-pressed="${a.id===OB.avatar}" title="${a.label}">${avatarSvg(a.id,42)}<span>${a.label}</span></button>`).join('')}</div>
       </div>
-      ${renderPwaOnboardingBox()}
       <div class="row sp" style="padding-top:4px">
         <span class="sm mut">Dữ liệu học tập luôn được lưu an toàn trên thiết bị của bạn.</span>
         <button type="button" class="btn p" data-act="obstart">Bắt đầu học →</button>
@@ -182,7 +181,6 @@ function dashboard(){
  const ev=computeEvaluation(ctx.progress,getSessions()),bd=evaluateBadges(ctx.progress,getSessions(),ev);
  return `<div class="page-h"><div><h1>Tổng quan học tập</h1><p class="mut">Tổng hợp từ dữ liệu học tập đã lưu trên thiết bị.</p></div></div>
  <div class="grid dash">
- ${renderPwaDashboardBanner()}
  <section class="card dark a7 stack"><h3>Tiến độ từ vựng</h3><div class="row sp"><div><span class="big">${s.total}</span><span class="mut"> mục từ đã học</span></div><span class="sm mut">${s.mastered} từ thành thạo</span></div><div class="row sp sm"><span>Đã ghi nhận học</span><b>${s.learned}</b></div><div class="row sp sm"><span>Tổng lượt ôn · Chuỗi học</span><b>${s.totals?.reviews||0} · ${streak} ngày</b></div></section>
  <section class="card a5 stack"><h3>Mục tiêu hôm nay</h3><div class="dash-goal"><div class="ring"><svg viewBox="0 0 112 112" aria-hidden="true"><circle cx="56" cy="56" r="48" fill="none" stroke="#e6ecf8" stroke-width="8"/><circle cx="56" cy="56" r="48" fill="none" stroke="var(--blue)" stroke-width="8" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="${dashOff}"/></svg><div><b style="font-size:1.75rem">${s.todayMinutes}</b><div class="sm mut">/ ${goalMins} phút</div></div></div><div class="stack"><b>${s.due} từ đến hạn</b><span class="sm mut">Ước tính theo phiên học đã lưu.</span><a class="btn p" href="#/review">Mở ôn tập</a></div></div></section>
  <section class="card a7"><div class="row sp"><h3>Hoạt động 7 ngày</h3><span class="sm mut">${total} phút tích lũy</span></div><div class="week">${week.map(x=>`<div><span>${x.mins||''}</span><i style="--v:${x.mins/max*100}%"></i><span>${x.label}</span></div>`).join('')}</div></section>
@@ -383,6 +381,14 @@ export async function enterRoute(route,previous){
  const loaders={dictionary:dictLoad,roadmap:roadmapLoad,grammar:grammarLoad,listening:listeningLoad,reading:readingLoad,speaking:speakingLoad,writing:writingLoad,mocktest:mockReload};
  if(loaders[route]&&route!==previous){await loaders[route]();if(route==='dictionary')await dictTopics()}
  ctx.stats=stats(ctx.progress);draw(true);
+}
+let startupNoticeShown=false;
+export async function maybeShowStartupInstallNotice(){
+  if(startupNoticeShown)return;
+  startupNoticeShown=true;
+  const st=getPwaState();
+  if(st.installed||!st.isMobileOrTablet)return;
+  await openMobileInstallNotice();
 }
 export async function initApp(view){
  bind(view);await boot();

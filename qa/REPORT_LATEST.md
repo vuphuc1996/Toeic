@@ -1,11 +1,11 @@
 # QA Report (Node Playwright)
 
-- Server port: 45000
+- Server port: 61607
 - Viewports checked: 15
 - Routes per viewport: 16
 
 ## Behaviours
-- `root_viewport_zoom_enabled`: PASS
+- `root_zoom_blocked_all_platforms`: PASS
 - `root_onboarding_once`: PASS
 - `root_pwa_ui_and_guide`: PASS
 - `root_dashboard_eval`: PASS
@@ -16,7 +16,7 @@
 - `root_flashcard_10_resume`: PASS
 - `root_mocktest_buddy_lock_and_flow`: PASS
 - `root_buddy_report_and_identity`: PASS
-- `subpath_Toeic_viewport_zoom_enabled`: PASS
+- `subpath_Toeic_zoom_blocked_all_platforms`: PASS
 - `subpath_Toeic_onboarding_once`: PASS
 - `subpath_Toeic_pwa_ui_and_guide`: PASS
 - `subpath_Toeic_dashboard_eval`: PASS
@@ -28,5 +28,8 @@
 - `subpath_Toeic_mocktest_buddy_lock_and_flow`: PASS
 - `subpath_Toeic_buddy_report_and_identity`: PASS
 - `subpath_Toeic_offline_no_http_cache`: PASS
-- `ios_safari_pwa_guide_modal`: PASS
+- `ios_safari_always_install_notice_and_flow`: PASS
+- `ipad_safari_install_notice`: PASS
+- `standalone_app_skips_install_straight_to_ob_and_dash`: PASS
+- `android_chrome_install_notice_and_prompt`: PASS
 - `legacy_user_protected`: PASS

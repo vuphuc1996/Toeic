@@ -1,4 +1,4 @@
-// PWA installability controller: beforeinstallprompt, standalone detection, iOS Safari visual guide & desktop fallback.
+// PWA installability controller: standalone check first, mobile/tablet/iPad browser install notification, iOS Safari visual guide & Android/Desktop prompt.
 import {esc,prefs,save} from './util.js';
 import {toast} from './toast.js';
 import {modal} from './dialog.js';
@@ -7,10 +7,14 @@ let deferredPrompt=null;
 let installed=false;
 let listenerBound=false;
 let changeCb=null;
+let installModalOpen=false;
 
 function detectStandalone(){
   try{
-    return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+    return matchMedia('(display-mode: standalone)').matches
+      ||matchMedia('(display-mode: fullscreen)').matches
+      ||matchMedia('(display-mode: minimal-ui)').matches
+      ||navigator.standalone===true;
   }catch{
     return false;
   }
@@ -18,13 +22,19 @@ function detectStandalone(){
 
 function detectPlatform(){
   const ua=String(navigator.userAgent||'');
-  const isIOS=/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  const isIPad=/iPad/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)||(/Macintosh/i.test(ua)&&navigator.maxTouchPoints>1);
+  const isIPhone=/iPhone|iPod/i.test(ua);
+  const isIOS=isIPhone||isIPad;
   const isAndroid=/Android/i.test(ua);
   const isSafariIOS=isIOS&&/Safari/i.test(ua)&&!/CriOS|FxiOS|EdgiOS|OPiOS/i.test(ua);
   const isEdge=/Edg/i.test(ua);
-  const isChrome=/Chrome|Chromium/i.test(ua)&&!isEdge;
-  const isFirefox=/Firefox/i.test(ua);
-  return {isIOS,isAndroid,isSafariIOS,isEdge,isChrome,isFirefox};
+  const isChrome=/Chrome|Chromium|CriOS/i.test(ua)&&!isEdge;
+  const isFirefox=/Firefox|FxiOS/i.test(ua);
+  let isTouchOnly=false;
+  try{isTouchOnly=matchMedia('(hover: none) and (pointer: coarse)').matches}catch{}
+  const minDim=Math.min(innerWidth||screen?.width||0,innerHeight||screen?.height||0);
+  const isMobileOrTablet=isIOS||isAndroid||/webOS|BlackBerry|IEMobile|Opera Mini|Tablet|PlayBook|Silk/i.test(ua)||(isTouchOnly&&minDim<=1024);
+  return {isIOS,isIPad,isIPhone,isAndroid,isSafariIOS,isEdge,isChrome,isFirefox,isMobileOrTablet};
 }
 
 export function initPwa(onChange){
@@ -36,6 +46,7 @@ export function initPwa(onChange){
   addEventListener('beforeinstallprompt',e=>{
     e.preventDefault();
     deferredPrompt=e;
+    syncOpenInstallModal();
     changeCb?.();
   });
 
@@ -44,7 +55,8 @@ export function initPwa(onChange){
     deferredPrompt=null;
     prefs.pwaDismissed=true;
     save();
-    toast({type:'success',title:'Đã cài đặt ứng dụng',msg:'TOEIC Dictionary đã được thêm vào thiết bị của bạn.'});
+    toast({type:'success',title:'Đã cài đặt ứng dụng',msg:'Hãy mở TOEIC Dictionary từ Màn hình chính để sử dụng như ứng dụng độc lập.'});
+    syncOpenInstallModal(true);
     changeCb?.();
   });
 
@@ -129,17 +141,92 @@ function safariShareSvg(){
   return `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>`;
 }
 
+function iosStepsHtml(st){
+  return `${!st.isSafariIOS&&st.isIOS?`<div class="card warn sm">Bạn đang mở bằng trình duyệt khác. Hãy sao chép địa chỉ trang và mở bằng <b>Safari</b> để thêm ứng dụng ra Màn hình chính.</div>`:''}
+    <ol class="pwa-steps">
+      <li><span class="pwa-num">1</span><div><b>Mở ứng dụng bằng Safari</b><small class="mut">Đảm bảo đang truy cập TOEIC Dictionary bằng trình duyệt Safari trên iPhone / iPad.</small></div></li>
+      <li><span class="pwa-num">2</span><div><b>Nhấn nút Chia sẻ (Share)</b><small class="mut">Chạm biểu tượng ô vuông có mũi tên hướng lên ${safariShareSvg()} trên thanh công cụ Safari (hoặc trong menu “⋯” ở một số phiên bản).</small></div></li>
+      <li><span class="pwa-num">3</span><div><b>Chọn “Thêm vào Màn hình chính” (Add to Home Screen)</b><small class="mut">Cuộn danh sách tác vụ và chạm mục <i>Add to Home Screen / Thêm vào Màn hình chính</i>.</small></div></li>
+      <li><span class="pwa-num">4</span><div><b>Kiểm tra “Open as Web App” &amp; chạm “Thêm” (Add)</b><small class="mut">Giữ bật tùy chọn <i>Open as Web App / Mở dưới dạng ứng dụng web</i> rồi chạm <b>Thêm (Add)</b> và mở từ biểu tượng ngoài Màn hình chính.</small></div></li>
+    </ol>`;
+}
+
+function androidStepsHtml(st){
+  return `<ol class="pwa-steps">
+    <li><span class="pwa-num">1</span><div><b>Mở menu trình duyệt ${st.isEdge?'Edge':'Chrome'}</b><small class="mut">Chạm nút menu <b>⋮</b> (hoặc <b>…</b>) ở góc trình duyệt.</small></div></li>
+    <li><span class="pwa-num">2</span><div><b>Chọn “Cài đặt ứng dụng” / “Thêm vào Màn hình chính”</b><small class="mut">Xác nhận cài đặt để tạo biểu tượng ứng dụng độc lập trên Màn hình chính.</small></div></li>
+    <li><span class="pwa-num">3</span><div><b>Mở lại từ biểu tượng ứng dụng</b><small class="mut">Sau khi cài xong, hãy mở TOEIC Dictionary trực tiếp từ Màn hình chính để bỏ qua trình duyệt web.</small></div></li>
+  </ol>`;
+}
+
+function buildMobileNoticeBody(st, justInstalled=false){
+  if(justInstalled||st.installed){
+    return `<div class="pwa-guide stack">
+      <div class="pwa-hero-row">
+        <img src="./assets/icons/icon.svg" alt="" width="44" height="44" style="border-radius:12px;flex:none">
+        <div><b>Đã cài đặt TOEIC Dictionary</b><div class="sm mut">Ứng dụng đã sẵn sàng trên thiết bị của bạn.</div></div>
+      </div>
+      <div class="card tint sm">Vui lòng đóng tab trình duyệt này và <b>mở ứng dụng TOEIC Dictionary trực tiếp từ Màn hình chính</b> để sử dụng toàn màn hình, không cần dùng qua trình duyệt web.</div>
+    </div>`;
+  }
+  const steps=st.isIOS
+    ?iosStepsHtml(st)
+    :st.canPrompt
+      ?`<div class="card tint sm">Thiết bị hỗ trợ cài đặt trực tiếp chỉ với 1 chạm để mở như ứng dụng độc lập ngoài Màn hình chính.</div><div class="row"><button type="button" class="btn p blk" data-pwa-install="1">Cài đặt ứng dụng ngay</button></div>`
+      :androidStepsHtml(st);
+  return `<div class="pwa-guide stack">
+    <div class="pwa-hero-row">
+      <img src="./assets/icons/icon.svg" alt="" width="44" height="44" style="border-radius:12px;flex:none">
+      <div><b>Cài ứng dụng vào Màn hình chính</b><div class="sm mut">Khuyên dùng trên Mobile / Tablet / iPad thay cho trình duyệt web.</div></div>
+    </div>
+    <p class="sm mut">Nếu bạn đã cài ứng dụng trước đó, hãy mở trực tiếp biểu tượng <b>TOEIC Dictionary</b> trên Màn hình chính. Nếu chưa cài, hãy thực hiện theo hướng dẫn bên dưới hoặc tiếp tục trên trình duyệt:</p>
+    ${steps}
+  </div>`;
+}
+
+function syncOpenInstallModal(justInstalled=false){
+  if(!installModalOpen)return;
+  const dlg=document.querySelector('dialog.pwa-mobile-notice[open]');
+  if(!dlg)return;
+  const bd=dlg.querySelector('.bd');
+  if(bd)bd.innerHTML=buildMobileNoticeBody(getPwaState(),justInstalled);
+  bindInstallActionInDialog(dlg);
+}
+
+function bindInstallActionInDialog(dlg){
+  const btn=dlg?.querySelector('[data-pwa-install]');
+  if(!btn)return;
+  btn.onclick=async()=>{
+    const ok=await triggerPwaInstall();
+    if(ok)syncOpenInstallModal(true);
+  };
+}
+
+export async function openMobileInstallNotice(){
+  const st=getPwaState();
+  if(st.installed||!st.isMobileOrTablet||installModalOpen)return 'skip';
+  installModalOpen=true;
+  try{
+    const prom=modal({
+      title:'Thông báo cài đặt ứng dụng',
+      cls:'pwa-dlg pwa-mobile-notice',
+      hideClose:true,
+      html:buildMobileNoticeBody(st,false),
+      actions:[{t:'Tiếp tục trên trình duyệt',v:'continue',k:'p'}]
+    });
+    const dlg=document.querySelector('dialog.pwa-mobile-notice[open]');
+    if(dlg)bindInstallActionInDialog(dlg);
+    return await prom;
+  }finally{
+    installModalOpen=false;
+  }
+}
+
 export function openPwaGuideModal(){
   const st=getPwaState();
   const iosHtml=`<div class="pwa-guide stack">
     <p class="sm mut">Trên iPhone / iPad, Safari chưa hỗ trợ hộp thoại cài tự động nên bạn thêm ứng dụng thủ công qua menu Chia sẻ. Giao diện nút có thể hơi khác tùy phiên bản iOS / iPadOS:</p>
-    ${!st.isSafariIOS&&st.isIOS?`<div class="card warn sm">Bạn đang mở bằng trình duyệt khác. Hãy sao chép địa chỉ trang và mở bằng <b>Safari</b> để thấy tùy chọn Thêm vào Màn hình chính.</div>`:''}
-    <ol class="pwa-steps">
-      <li><span class="pwa-num">1</span><div><b>Mở ứng dụng bằng Safari</b><small class="mut">Đảm bảo đang truy cập đúng trang TOEIC Dictionary trên trình duyệt Safari.</small></div></li>
-      <li><span class="pwa-num">2</span><div><b>Nhấn nút Chia sẻ (Share)</b><small class="mut">Chạm biểu tượng ô vuông có mũi tên hướng lên ${safariShareSvg()} trên thanh công cụ Safari (hoặc trong menu “⋯” ở một số phiên bản).</small></div></li>
-      <li><span class="pwa-num">3</span><div><b>Chọn “Thêm vào Màn hình chính” (Add to Home Screen)</b><small class="mut">Cuộn danh sách tác vụ và chạm mục <i>Add to Home Screen / Thêm vào Màn hình chính</i>.</small></div></li>
-      <li><span class="pwa-num">4</span><div><b>Kiểm tra “Open as Web App” &amp; chạm “Thêm” (Add)</b><small class="mut">Nếu phiên bản Safari hỗ trợ tùy chọn <i>Open as Web App / Mở dưới dạng ứng dụng web</i>, hãy giữ ở trạng thái bật trước khi chạm <b>Thêm (Add)</b> để mở toàn màn hình như ứng dụng độc lập.</small></div></li>
-    </ol>
+    ${iosStepsHtml(st)}
   </div>`;
 
   const desktopHtml=`<div class="pwa-guide stack">
@@ -185,34 +272,5 @@ export function renderPwaSettingsCard(){
   </section>`;
 }
 
-export function renderPwaDashboardBanner(){
-  const st=getPwaState();
-  if(st.installed||prefs.pwaDismissed)return '';
-  const cta=st.canPrompt?'Cài đặt ngay':(st.isIOS?'Hướng dẫn Safari iOS':'Cách cài đặt');
-  return `<section class="card tint a12 pwa-banner" aria-label="Cài đặt ứng dụng">
-    <div class="pwa-banner-row">
-      <div class="pwa-banner-info">
-        <img src="./assets/icons/icon.svg" alt="" width="40" height="40" style="border-radius:10px;flex:none">
-        <div class="pwa-banner-text">
-          <div class="pwa-banner-title"><b>Cài TOEIC Dictionary thành ứng dụng</b><span class="${st.badgeCls}">${esc(st.statusLabel)}</span></div>
-          <p class="sm mut">${st.isIOS?'Thêm vào Màn hình chính trên Safari để học toàn màn hình và truy cập nhanh hơn.':'Mở nhanh từ màn hình chính/desktop và duy trì bộ đệm học ngoại tuyến mượt mà.'}</p>
-        </div>
-      </div>
-      <div class="pwa-banner-actions">
-        <button type="button" class="btn p sm" data-act="pwainstall">${esc(cta)}</button>
-        <button type="button" class="btn sm" data-act="pwadismiss">Để sau</button>
-      </div>
-    </div>
-  </section>`;
-}
-
-export function renderPwaOnboardingBox(){
-  const st=getPwaState();
-  if(st.installed)return `<div class="card tint sm row sp"><span><b>Ứng dụng đã cài đặt</b> · Sẵn sàng học toàn màn hình.</span><span class="badge badge-ok">Đã cài đặt</span></div>`;
-  const btnLabel=st.canPrompt?'Cài đặt ứng dụng':(st.isIOS?'Hướng dẫn thêm vào Màn hình chính (iOS)':'Hướng dẫn cài đặt PWA');
-  return `<div class="card tint stack" style="gap:8px">
-    <div class="row sp"><b>Cài đặt ứng dụng (Tùy chọn)</b><span class="${st.badgeCls}">${esc(st.statusLabel)}</span></div>
-    <p class="sm mut">Cài lên màn hình chính giúp truy cập 1 chạm và học ổn định khi mất mạng.</p>
-    <div class="row"><button type="button" class="btn sm" data-act="pwainstall">${esc(btnLabel)}</button></div>
-  </div>`;
-}
+export function renderPwaDashboardBanner(){return ''}
+export function renderPwaOnboardingBox(){return ''}

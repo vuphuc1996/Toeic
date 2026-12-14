@@ -165,7 +165,7 @@
     }
   },
   "behaviours": {
-    "root_viewport_zoom_enabled": true,
+    "root_zoom_blocked_all_platforms": true,
     "root_onboarding_once": true,
     "root_pwa_ui_and_guide": true,
     "root_dashboard_eval": true,
@@ -176,7 +176,7 @@
     "root_flashcard_10_resume": true,
     "root_mocktest_buddy_lock_and_flow": true,
     "root_buddy_report_and_identity": true,
-    "subpath_Toeic_viewport_zoom_enabled": true,
+    "subpath_Toeic_zoom_blocked_all_platforms": true,
     "subpath_Toeic_onboarding_once": true,
     "subpath_Toeic_pwa_ui_and_guide": true,
     "subpath_Toeic_dashboard_eval": true,
@@ -188,7 +188,10 @@
     "subpath_Toeic_mocktest_buddy_lock_and_flow": true,
     "subpath_Toeic_buddy_report_and_identity": true,
     "subpath_Toeic_offline_no_http_cache": true,
-    "ios_safari_pwa_guide_modal": true,
+    "ios_safari_always_install_notice_and_flow": true,
+    "ipad_safari_install_notice": true,
+    "standalone_app_skips_install_straight_to_ob_and_dash": true,
+    "android_chrome_install_notice_and_prompt": true,
     "legacy_user_protected": true
   }
 }

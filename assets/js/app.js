@@ -3,8 +3,19 @@ import {avatarSvg} from './ui/avatars.js';
 import {$,esc,prefs,save,applyPrefs} from './ui/util.js';
 import {toast} from './ui/toast.js';
 import {NAV,routes,start,parent} from './router.js';
-import {initApp,enterRoute,ctx,draw,openProfileModal} from './modules/screens.js';
+import {initApp,enterRoute,ctx,draw,openProfileModal,maybeShowStartupInstallNotice} from './modules/screens.js';
 applyPrefs();
+(()=>{
+  const block=e=>{if(e.cancelable!==false)e.preventDefault()};
+  ['gesturestart','gesturechange','gestureend'].forEach(ev=>document.addEventListener(ev,block,{passive:false}));
+  document.addEventListener('touchstart',e=>{if(e.touches&&e.touches.length>1)block(e)},{passive:false});
+  document.addEventListener('touchmove',e=>{if(e.touches&&e.touches.length>1)block(e)},{passive:false});
+  document.addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey)block(e)},{passive:false});
+  document.addEventListener('keydown',e=>{
+    if(!(e.ctrlKey||e.metaKey))return;
+    if(['+','-','=','_','0'].includes(e.key)||['Equal','Minus','Digit0','NumpadAdd','NumpadSubtract','Numpad0'].includes(e.code))e.preventDefault();
+  });
+})();
 const link=n=>`<a class="nv" href="#/${n[0]}" data-r="${n[0]}" data-close title="${n[1]}" aria-label="${n[1]}">${icon(n[2],18)}<span class="lb">${n[1]}</span></a>`;
 const grp=(g,t)=>`<div class="gt lb">${t}</div>`+NAV.filter(n=>n[3]===g).map(link).join('');
 const side=()=>`<div class="brand"><i class="brand-logo"><img src="./assets/icons/icon.svg" alt="" width="38" height="38"></i><span class="lb"><b>TOEIC Dictionary</b><small>&amp; Workspace</small></span></div>${grp('m','KHÔNG GIAN HỌC')}${grp('p','LUYỆN TOEIC')}<div class="push"></div>${grp('c','TRỢ LÝ &amp; CÀI ĐẶT')}`;
@@ -25,5 +36,5 @@ addEventListener('offline',net);addEventListener('online',net);if(!navigator.onL
 const vv=window.visualViewport,setVV=()=>{const h=vv?vv.height:innerHeight,r=document.documentElement;r.style.setProperty('--vvh',h+'px');r.classList.toggle('kb',innerWidth<600&&innerHeight-h>150)};
 vv?.addEventListener('resize',setVV);addEventListener('resize',setVV);setVV();
 await initApp(main);
-start(async(to,prev)=>{await enterRoute(to,prev);$('#ttl').textContent=routes[to]?.title||'';document.title=(routes[to]?.title||'TOEIC Dictionary')+' · TOEIC Dictionary';setActive();main.focus({preventScroll:true})});
+start(async(to,prev)=>{await enterRoute(to,prev);$('#ttl').textContent=routes[to]?.title||'';document.title=(routes[to]?.title||'TOEIC Dictionary')+' · TOEIC Dictionary';setActive();main.focus({preventScroll:true});maybeShowStartupInstallNotice()});
 if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(()=>{});
