@@ -1,11 +1,13 @@
 // Application screen coordinator. Real content modules register their own routes.
-import {routes,guards,reg} from '../router.js';
+import {routes,guards,reg,setDefaultRoute,go} from '../router.js';
 import {toast} from '../ui/toast.js';
-import {prefs,save,applyPrefs,esc,store} from '../ui/util.js';
+import {prefs,save,applyPrefs,esc,store,hasLegacyClientData} from '../ui/util.js';
 import {icon} from '../ui/icons.js';
+import {mascot} from '../ui/mascot.js';
 import {bar,buildAiPrompt,openGoogleAiHandoff} from './shared.js';
 import {AVATARS,avatarSvg} from '../ui/avatars.js';
-import {initBuddy,syncBuddy,openBuddy,setBuddyFocus,buddyGreetProfile} from '../ui/buddy.js';
+import {initBuddy,syncBuddy,openBuddy,setBuddyFocus,buddyGreetProfile,renderBuddyReportCard} from '../ui/buddy.js';
+import {initPwa,triggerPwaInstall,openPwaGuideModal,dismissPwaBanner,renderPwaSettingsCard,renderPwaDashboardBanner,renderPwaOnboardingBox} from '../ui/pwa.js';
 import {PKEY,loadProgress,writeProgress,stats,emptyProgress,localDateKey} from '../data/progress.js';
 import {computeEvaluation,evaluateBadges} from '../data/evaluation.js';
 import {SESSION_KEY,exportAllStore,restoreAllStore} from '../data/store.js';
@@ -16,6 +18,24 @@ import {flashTopic,flashCefr,flashStart,flashFlip,flashNext,flashPause,flashResu
 
 export const ctx={view:null,cur:'dashboard',progress:emptyProgress(),stats:null,p5:[]};
 let booted=false;
+const OB={name:prefs.learnerName&&prefs.learnerName!=='Người học'?prefs.learnerName:'',avatar:prefs.avatar||'fox',err:''};
+
+function detectLegacyUser(progress, sessions){
+  if(hasLegacyClientData())return true;
+  const p=progress||{};
+  if(Object.keys(p.words||{}).length>0)return true;
+  if(Object.keys(p.days||{}).length>0)return true;
+  if(Object.keys(p.grammar||{}).length>0)return true;
+  if(Object.keys(p.listeningDone||{}).length>0)return true;
+  if(Object.keys(p.readingDone||{}).length>0)return true;
+  if(Object.keys(p.roadmap||{}).length>0)return true;
+  if(Object.keys(p.speakingDone||{}).length>0)return true;
+  if((p.mockHistory||[]).length>0||!!p.placement)return true;
+  if((p.totals?.wordsSeen||0)>0||(p.totals?.reviews||0)>0)return true;
+  if(Object.keys(sessions||{}).length>0)return true;
+  return false;
+}
+
 export function redraw(){
   if(!ctx.view||!routes[ctx.cur])return;
   const sp=ctx.view.querySelector('.scroll-pane')?.scrollTop||0;
@@ -67,6 +87,7 @@ export async function openProfileModal(){
  if(res==='ok'){
   prefs.learnerName=String(name||'').trim().slice(0,24)||'Người học';
   prefs.avatar=av;
+  prefs.onboarded=true;
   save();syncWho();buddyGreetProfile(prefs.learnerName);redraw();
   toast({type:'success',title:'Đã lưu hồ sơ',msg:`Xin chào ${prefs.learnerName}!`});
  }
@@ -75,7 +96,14 @@ export function bind(view){ctx.view=view;
  view.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const a=b.dataset.act,v=b.dataset.arg;
  const fn=actions[a];if(fn)fn(v,b);
  });
- view.addEventListener('input',e=>{const t=e.target;if(t.dataset?.in==='dict')dictQuery(t.value);if(t.dataset?.in==='gq')grammarQuery(t.value);if(t.dataset?.in==='wr')writingInput(t.value);if(t.dataset?.in==='pname')prefs.learnerName=String(t.value||'').slice(0,24)});
+ view.addEventListener('input',e=>{
+  const t=e.target;
+  if(t.dataset?.in==='dict')dictQuery(t.value);
+  if(t.dataset?.in==='gq')grammarQuery(t.value);
+  if(t.dataset?.in==='wr')writingInput(t.value);
+  if(t.dataset?.in==='pname')prefs.learnerName=String(t.value||'').slice(0,24);
+  if(t.dataset?.in==='obname'){OB.name=String(t.value||'');if(OB.err){OB.err='';const errEl=ctx.view?.querySelector('#ob-err');if(errEl)errEl.hidden=true}}
+ });
  view.addEventListener('change',e=>{const t=e.target;if(t.id==='imp'&&t.files?.[0])importBackup(t.files[0]);if(t.dataset?.ch==='ljump')listeningJump(t.value);if(t.dataset?.ch==='rdjump')readingJump(t.value);if(t.dataset?.ch==='dtopic')dictFilter('topic',t.value)});
  view.addEventListener('toggle',e=>{if(e.target.matches?.('.filter-box'))dictFilterToggle(e.target.open)},true);
 }
@@ -88,6 +116,43 @@ function calcStreak(days){
   }
   return s;
 }
+
+function onboarding(){
+  return `<div class="onboard-wrap">
+    <section class="card onboard-card stack">
+      <div class="onboard-hero">
+        <div class="onboard-logos">
+          <img src="./assets/icons/icon.svg" alt="TOEIC Dictionary" width="54" height="54" style="border-radius:14px">
+          <span class="onboard-buddy" aria-hidden="true">${mascot(58,'excited')}</span>
+        </div>
+        <div class="page-h" style="margin-bottom:0">
+          <div>
+            <h1>Chào mừng đến với TOEIC Dictionary</h1>
+            <p class="mut">Không gian học TOEIC gọn nhẹ, lưu tiến độ ngay trên thiết bị: Từ điển A–Z, Flashcards 10 thẻ, Ôn tập ngắt quãng, Nghe hiểu Parts 1–4, Đọc hiểu Parts 6–7, 154 bài Ngữ pháp &amp; Thi thử.</p>
+          </div>
+        </div>
+      </div>
+      <div class="stack sm">
+        <label class="stack sm" for="ob-name">
+          <b>Tên của bạn (1–24 ký tự)</b>
+          <input id="ob-name" class="in" data-in="obname" maxlength="24" value="${esc(OB.name)}" placeholder="Ví dụ: Minh Hoàng (1–24 ký tự)">
+        </label>
+        <small class="mut">Có thể bỏ trống nếu muốn dùng tên mặc định “Người học”.</small>
+        <p id="ob-err" class="sm" style="color:var(--err)" ${OB.err?'':'hidden'}>${esc(OB.err)}</p>
+      </div>
+      <div class="stack sm">
+        <b>Chọn ảnh đại diện</b>
+        <div class="avatar-grid">${AVATARS.map(a=>`<button type="button" class="avatar-opt" data-act="obavatar" data-arg="${a.id}" aria-pressed="${a.id===OB.avatar}" title="${a.label}">${avatarSvg(a.id,42)}<span>${a.label}</span></button>`).join('')}</div>
+      </div>
+      ${renderPwaOnboardingBox()}
+      <div class="row sp" style="padding-top:4px">
+        <span class="sm mut">Dữ liệu học tập luôn được lưu an toàn trên thiết bị của bạn.</span>
+        <button type="button" class="btn p" data-act="obstart">Bắt đầu học →</button>
+      </div>
+    </section>
+  </div>`;
+}
+
 function dashboard(){
  const s=ctx.stats||stats(ctx.progress),cs=contentStats(),d=new Date(),week=[];
  for(let i=6;i>=0;i--){const x=new Date(d);x.setDate(d.getDate()-i);week.push({key:localDateKey(x),label:dayLabels[x.getDay()],mins:ctx.progress.days[localDateKey(x)]||0})}
@@ -97,43 +162,92 @@ function dashboard(){
  const goalMins=20,pct=Math.min(1,(s.todayMinutes||0)/goalMins),dashOff=(301.6*(1-pct)).toFixed(1);
  const coreLinks=[['dictionary','Từ điển','book2','Tra cứu & lọc từ'],['flashcards','Flashcards','cards','Phiên 10 từ'],['review','Ôn tập','rep',`${s.due} từ đến hạn`]];
  const skillLinks=[['grammar','Ngữ pháp','gram'],['listening','Nghe','lis'],['reading','Đọc','read'],['roadmap','Lộ trình','route'],['mocktest','Thi thử','test']];
+ const ev=computeEvaluation(ctx.progress,getSessions()),bd=evaluateBadges(ctx.progress,getSessions(),ev);
  return `<div class="page-h"><div><h1>Tổng quan học tập</h1><p class="mut">Tổng hợp từ dữ liệu học tập đã lưu trên thiết bị.</p></div></div>
  <div class="grid dash">
+ ${renderPwaDashboardBanner()}
  <section class="card dark a7 stack"><h3>Tiến độ từ vựng</h3><div class="row sp"><div><span class="big">${s.total}</span><span class="mut"> mục từ đã học</span></div><span class="sm mut">${s.mastered} từ thành thạo</span></div><div class="row sp sm"><span>Đã ghi nhận học</span><b>${s.learned}</b></div><div class="row sp sm"><span>Tổng lượt ôn · Chuỗi học</span><b>${s.totals?.reviews||0} · ${streak} ngày</b></div></section>
  <section class="card a5 stack"><h3>Mục tiêu hôm nay</h3><div class="dash-goal"><div class="ring"><svg viewBox="0 0 112 112" aria-hidden="true"><circle cx="56" cy="56" r="48" fill="none" stroke="#e6ecf8" stroke-width="8"/><circle cx="56" cy="56" r="48" fill="none" stroke="var(--blue)" stroke-width="8" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="${dashOff}"/></svg><div><b style="font-size:1.75rem">${s.todayMinutes}</b><div class="sm mut">/ ${goalMins} phút</div></div></div><div class="stack"><b>${s.due} từ đến hạn</b><span class="sm mut">Ước tính theo phiên học đã lưu.</span><a class="btn p" href="#/review">Mở ôn tập</a></div></div></section>
  <section class="card a7"><div class="row sp"><h3>Hoạt động 7 ngày</h3><span class="sm mut">${total} phút tích lũy</span></div><div class="week">${week.map(x=>`<div><span>${x.mins||''}</span><i style="--v:${x.mins/max*100}%"></i><span>${x.label}</span></div>`).join('')}</div></section>
- ${(()=>{const ev=computeEvaluation(ctx.progress,getSessions()),bd=evaluateBadges(ctx.progress,getSessions(),ev);return `<section class="card a12 stack">
-  <div class="row sp"><div class="grow"><h3>Tiến độ &amp; Đánh giá năng lực (L · R · W · S)</h3><p class="sm mut">Tách riêng bài tập có chấm điểm (L/R) với bài tự luyện chưa chấm tự động (W/S).</p></div><div class="row"><span class="badge ${ev.enoughForRef?'badge-ok':''}" style="font-size:.88rem">CEFR: ${esc(ev.cefr)}</span><span class="badge">${ev.enoughForRef?`TOEIC ~${ev.toeic.total}/990`:'TOEIC: Chưa đủ dữ liệu'}</span></div></div>
+ <section class="card a5 stack"><h3>Tiến độ học tập</h3><div class="row sp"><span>Ngữ pháp</span><b>${cs.grammarDone} bài</b></div><div class="row sp"><span>Nghe · Đọc</span><b>${cs.listeningDone} · ${cs.readingDone}</b></div><div class="row sp"><span>Lộ trình</span><b>${cs.roadmapDone} bài</b></div>${lastMock?`<div class="row sp"><span>Thi thử gần nhất</span><b>${lastMock.good}/${lastMock.total}</b></div>`:''}</section>
+ <section class="card a12 stack">
+  <div class="eval-head">
+    <div class="grow"><h3>Tiến độ &amp; Đánh giá năng lực (L · R · W · S)</h3><p class="sm mut">Tách riêng bài tập có chấm điểm (L/R) với bài tự luyện chưa chấm tự động (W/S).</p></div>
+    <div class="eval-badges"><span class="badge ${ev.enoughForRef?'badge-ok':''}">CEFR: ${esc(ev.cefr)}</span><span class="badge">${ev.enoughForRef?`TOEIC ~${ev.toeic.total}/990`:'TOEIC: Chưa đủ dữ liệu'}</span></div>
+  </div>
   <div class="eval-grid">
-    <div class="skill-row"><div class="row sp sm"><b>L · Nghe</b><span>${ev.skills.L!==null?ev.skills.L+'%':'Chưa đủ dữ liệu'}</span></div>${bar(ev.skills.L||0,'Nghe')}</div>
-    <div class="skill-row"><div class="row sp sm"><b>R · Đọc</b><span>${ev.skills.R!==null?ev.skills.R+'%':'Chưa đủ dữ liệu'}</span></div>${bar(ev.skills.R||0,'Đọc')}</div>
-    <div class="skill-row"><div class="row sp sm"><b>W · Viết</b><span>${ev.skills.W} bài đã lưu</span></div><small class="mut">Tự luyện · chưa chấm tự động</small></div>
-    <div class="skill-row"><div class="row sp sm"><b>S · Nói</b><span>${ev.skills.S} bản ghi</span></div><small class="mut">Tự luyện · chưa chấm tự động</small></div>
+    <div class="skill-row">
+      <div class="row sp sm"><b>L · Nghe hiểu</b><b>${ev.skills.L!==null?ev.skills.L+'%':'—'}</b></div>
+      <div><span class="${ev.status.L.badgeCls}">${esc(ev.status.L.label)}</span></div>
+      ${bar(ev.skills.L||0,'Nghe hiểu')}
+      <small class="mut">${ev.counts.l?`${ev.counts.l} bài nghe đã chấm`:'Cần làm tối thiểu 2 bài nghe'}</small>
+    </div>
+    <div class="skill-row">
+      <div class="row sp sm"><b>R · Đọc hiểu</b><b>${ev.skills.R!==null?ev.skills.R+'%':'—'}</b></div>
+      <div><span class="${ev.status.R.badgeCls}">${esc(ev.status.R.label)}</span></div>
+      ${bar(ev.skills.R||0,'Đọc hiểu')}
+      <small class="mut">${ev.counts.r?`${ev.counts.r} bài đọc, ngữ pháp &amp; thi thử`:'Cần làm tối thiểu 2 bài đọc/NP'}</small>
+    </div>
+    <div class="skill-row">
+      <div class="row sp sm"><b>W · Viết (Tự luyện)</b><b>${ev.skills.W} bài</b></div>
+      <div><span class="${ev.status.W.badgeCls}">${esc(ev.status.W.label)}</span></div>
+      <small class="mut">Lưu nháp trên thiết bị · không quy đổi điểm số.</small>
+    </div>
+    <div class="skill-row">
+      <div class="row sp sm"><b>S · Nói (Tự luyện)</b><b>${ev.skills.S} bản ghi</b></div>
+      <div><span class="${ev.status.S.badgeCls}">${esc(ev.status.S.label)}</span></div>
+      <small class="mut">Ghi âm tự nghe lại · không chấm điểm tự động.</small>
+    </div>
   </div>
   <div class="row sp sm"><span class="mut">Đã mở khóa <b>${bd.unlocked}/${bd.total}</b> huy hiệu chinh phục</span><a class="btn sm" href="#/settings">Xem huy hiệu trong Hồ sơ →</a></div>
-</section>`})()}
- <section class="card a5 stack"><h3>Tiến độ học tập</h3><div class="row sp"><span>Ngữ pháp</span><b>${cs.grammarDone} bài</b></div><div class="row sp"><span>Nghe · Đọc</span><b>${cs.listeningDone} · ${cs.readingDone}</b></div><div class="row sp"><span>Lộ trình</span><b>${cs.roadmapDone} bài</b></div>${lastMock?`<div class="row sp"><span>Thi thử gần nhất</span><b>${lastMock.good}/${lastMock.total}</b></div>`:''}</section>
+ </section>
  <section class="a12 stack"><div class="row sp"><h3>Bắt đầu học</h3><span class="sm mut">Ưu tiên hằng ngày &amp; Luyện kỹ năng</span></div>
    <div class="g3">${coreLinks.map(x=>`<a class="card link" href="#/${x[0]}"><span class="ico">${icon(x[2],20,'currentColor')}</span><span class="grow"><b>${x[1]}</b><small class="mut sm" style="display:block;font-weight:400">${x[3]}</small></span></a>`).join('')}</div>
    <div class="g5">${skillLinks.map(x=>`<a class="card link" href="#/${x[0]}"><span class="ico">${icon(x[2],18,'currentColor')}</span><b>${x[1]}</b></a>`).join('')}</div>
  </section>
  </div>`;
 }
+reg('welcome',{title:'Chào mừng',render:onboarding});
 reg('dashboard',{title:'Tổng quan học tập',render:dashboard});
-reg('buddy',{title:'Robot Buddy',render:()=>`<div class="page-h"><div><h1>Robot Buddy</h1><p class="mut">Trợ lý theo kịch bản có sẵn trên thiết bị.</p></div></div><section class="card stack"><p>Robot Buddy hỗ trợ điều hướng nhanh đến các chức năng học tập. Không có kết nối chatbot AI trực tuyến trong phiên bản này.</p><div class="row"><button class="btn p" data-act="openbuddy">Mở Robot Buddy</button><button class="btn" data-act="ai" data-arg="general">✨ Mở Google AI</button></div></section>`});
-reg('settings',{title:'Cài đặt',render:()=>`<div class="page-h"><div><h1>Cài đặt</h1><p class="mut">Tùy chỉnh hồ sơ, giao diện và trải nghiệm trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Hồ sơ người học</h3><label class="stack sm"><b>Tên hiển thị</b><input id="pf-name" class="in" data-in="pname" maxlength="24" value="${esc(prefs.learnerName||'Người học')}" placeholder="Nhập tên của bạn..."></label><div class="stack sm"><b>Ảnh đại diện vui nhộn</b><div class="avatar-grid">${AVATARS.map(a=>`<button type="button" class="avatar-opt" data-act="pavatar" data-arg="${a.id}" aria-pressed="${(prefs.avatar||'fox')===a.id}" title="${a.label}">${avatarSvg(a.id,40)}<span>${a.label}</span></button>`).join('')}</div></div><div class="row"><button class="btn p" data-act="psave">Lưu hồ sơ &amp; Chào Buddy</button></div>${renderBadgesHtml()}</section><section class="card stack"><h3>Hiển thị</h3><div class="chips">${[100,112.5,125].map(n=>`<button class="chip" data-act="size" data-arg="${n}" aria-pressed="${prefs.size===n}">${n}%</button>`).join('')}</div><button class="btn" data-act="toggle" data-arg="buddy">Robot Buddy: ${prefs.buddy?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="anim">Hiệu ứng: ${prefs.anim?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="remind">Nhắc học: ${prefs.remind?'Bật':'Tắt'}</button></section><section class="card stack"><h3>Dữ liệu cá nhân</h3><p class="mut sm">Cài đặt lưu trong trình duyệt. Tiến độ và phiên học lưu bằng IndexedDB.</p><button class="btn" data-act="resetPrefs">Khôi phục cài đặt mặc định</button></section></div>`});
+reg('buddy',{title:'Robot Buddy',render:()=>`<div class="page-h"><div><h1>Robot Buddy</h1><p class="mut">Bạn đồng hành theo dõi tiến độ thật và giải thích ngữ cảnh trên thiết bị.</p></div></div><div class="stack"><section class="card stack"><p>Robot Buddy cung cấp nhắc học thông minh, giải thích bài/câu đang mở từ dữ liệu thật và tổng hợp báo cáo học tập cá nhân (không sử dụng AI giả lập).</p><div class="row"><button class="btn p" data-act="openbuddy">Mở Robot Buddy</button><button class="btn" data-act="ai" data-arg="general">✨ Mở Google AI</button></div></section>${renderBuddyReportCard(ctx.progress,ctx.stats,getSessions())}</div>`});
+reg('settings',{title:'Cài đặt',render:()=>`<div class="page-h"><div><h1>Cài đặt</h1><p class="mut">Tùy chỉnh hồ sơ, cài đặt ứng dụng, giao diện và trải nghiệm trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Hồ sơ người học</h3><label class="stack sm"><b>Tên hiển thị</b><input id="pf-name" class="in" data-in="pname" maxlength="24" value="${esc(prefs.learnerName||'Người học')}" placeholder="Nhập tên của bạn..."></label><div class="stack sm"><b>Ảnh đại diện vui nhộn</b><div class="avatar-grid">${AVATARS.map(a=>`<button type="button" class="avatar-opt" data-act="pavatar" data-arg="${a.id}" aria-pressed="${(prefs.avatar||'fox')===a.id}" title="${a.label}">${avatarSvg(a.id,40)}<span>${a.label}</span></button>`).join('')}</div></div><div class="row"><button class="btn p" data-act="psave">Lưu hồ sơ &amp; Chào Buddy</button><button type="button" class="btn" data-act="reopenOb">Xem lại màn hình giới thiệu</button></div>${renderBadgesHtml()}</section><div class="stack">${renderPwaSettingsCard()}<section class="card stack"><h3>Hiển thị</h3><div class="chips">${[100,112.5,125].map(n=>`<button class="chip" data-act="size" data-arg="${n}" aria-pressed="${prefs.size===n}">${n}%</button>`).join('')}</div><button class="btn" data-act="toggle" data-arg="buddy">Robot Buddy: ${prefs.buddy?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="anim">Hiệu ứng: ${prefs.anim?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="remind">Nhắc học: ${prefs.remind?'Bật':'Tắt'}</button></section><section class="card stack"><h3>Dữ liệu cá nhân</h3><p class="mut sm">Cài đặt lưu trong trình duyệt. Tiến độ và phiên học lưu bằng IndexedDB.</p><button class="btn" data-act="resetPrefs">Khôi phục cài đặt mặc định</button></section></div></div>`});
 reg('data',{title:'Quản lý dữ liệu',render:()=>`<div class="page-h"><div><h1>Quản lý dữ liệu</h1><p class="mut">Sao lưu và khôi phục tiến độ học trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Sao lưu</h3><p class="mut sm">Bao gồm cài đặt, tiến độ từ vựng, lịch sử thi và các phiên học trong IndexedDB.</p><button class="btn p" data-act="export">Xuất bản sao lưu JSON</button><label class="btn">Khôi phục từ tệp<input id="imp" type="file" accept=".json,application/json" hidden></label></section><section class="card stack"><h3>Trạng thái kho dữ liệu</h3><div class="row sp"><span>Từ vựng</span><b>2.384 (chính)</b></div><div class="row sp"><span>Ngữ pháp</span><b>154 bài · 150 ĐTBQT</b></div><div class="row sp"><span>Bài nghe</span><b>335 mục</b></div><div class="row sp"><span>Bài đọc</span><b>149 mục hoạt động</b></div><p class="sm mut">Số lượng theo manifest và các thư viện dữ liệu đã kiểm định.</p></section></div>`});
 const actions={
  dtab(v){dictTab(v)},async dletter(v){await dictFilter('letter',v)},dtopic(v){dictFilter('topic',v)},dpos(v){dictFilter('pos',v)},dcefr(v){dictFilter('cefr',v)},dpage(v){dictPage(v)},dclr(){dictReset()},pick(v){dictPick(v)},async addrev(v){await dictAddReview(v)},speak(v){import('./shared.js').then(m=>m.speakWord(v))},
  ftopic(v){flashTopic(v)},fcefr(v){flashCefr(v)},async fstart(){await flashStart()},flip(){flashFlip()},async fnext(){await flashNext();await persistProgress()},fpause(){flashPause()},fresume(){flashResume()},
  async rstart(){await reviewStart()},rrev(){reviewReveal()},async rnext(v){await reviewNext(v);await persistProgress()},rdone(){reviewDone()},
  async mmode(v){await mockMode(v)},async mreload(){await mockReload()},mstart(){mockStart()},ans(v){mockAns(v)},goq(v){mockGo(v)},mprev(){mockPrev()},mnext(){mockNext()},mmark(){mockMark()},msubmit(){mockSubmit()},mback(){mockBack()},async mconfirm(){await mockConfirm()},mreset(){mockReset()},mhist(v){mockReviewHistory(v)},mpause(){mockPause()},mresume(){mockResume()},mtimer(){mockToggleTimer()},mplay(){mockPlay()},mstop(){mockStop()},
- rdtodo(v){readingTodo(v)},rpart(v){readingPart(v)},rdtab(v){readingTab(v)},rdprev(){readingNav(-1)},rdnext(){readingNav(1)},rdtitle(){readingSpeakTitle()},rddoc(v){readingSpeakDocument(v)},rdpassage(){readingSpeakPassage()},rdquestion(){readingSpeakQuestion()},rdchoice(v){readingSpeakChoice(v)},rdexplain(){readingSpeakExplanation()},rdans(v){readingAns(v)},rdqi(v){readingQi(v)},async rdconfirm(){await readingConfirm()},rdnqi(){readingNextQi()},
+ rdtodo(v){readingTodo(v)},rpart(v){readingPart(v)},rdtab(v){readingTab(v)},rdprev(){readingNav(-1)},rdnext(){readingNav(1)},rdtitle(){readingSpeakTitle()},rddoc(v){readingSpeakDocument(v)},rdpassage(){readingSpeakPassage()},rdquestion(){readingSpeakQuestion()},rdchoice(v){readingSpeakChoice(v)},rdexplain(){readingSpeakExplanation()},rdans(v){readingAns(v)},rdqi(v,b){readingQi(v,b)},async rdconfirm(){await readingConfirm()},rdnqi(){readingNextQi()},
  ltodo(v){listeningTodo(v)},lpart(v){listeningPart(v)},lprev(){listeningNav(-1)},lnext(){listeningNav(1)},lplay(){listeningPlay()},lreplay(){listeningReplay()},ltitle(){listeningSpeakTitle()},lseg(v){listeningSpeakSegment(v)},lquestion(){listeningSpeakQuestion()},lchoice(v){listeningSpeakChoice(v)},lexplain(){listeningSpeakExplanation()},lans(v){listeningAns(v)},lqi(v){listeningQi(v)},async lconfirm(){await listeningConfirm()},lnqi(){listeningNextQi()},lrate(v){listeningRate(parseFloat(v))},ltab(v){listeningTab(v)},ldir(){listeningDir()},
  gtab(v){grammarTab(v)},gcat(v){grammarCategory(v)},gsel(v){grammarSelect(v)},gclr(){grammarClear()},gans(v){grammarAns(v)},gdone(){const id=grammarDone();if(id)persistProgress().then(redraw)},gq(v){grammarQuery(v)},
  rtab(v){roadmapTab(v)},rlevel(v){roadmapLevel(v)},async rtog(v){await roadmapToggle(v)},rsel(v){roadmapSelect(v)},async rans(v){await roadmapAns(v)},fsub(v){foundSub(v)},fnav(v){foundNav(v)},fans(v){foundAns(v)},plans(v){placementAns(v)},plsub(){placementSubmit()},plreset(){placementReset()},
  wsel(v){writingSelect(v)},wrestore(){writingRestore()},wsave(){writingSave()},wclr(){writingClear()},spsel(v){speakingSelect(v)},spstart(){speakingStart()},spstop(){speakingStop()},spclear(){speakingClear()},
- openbuddy(){openBuddy()},pavatar(v){prefs.avatar=v;redraw()},psave(){prefs.learnerName=String(prefs.learnerName||'').trim().slice(0,24)||'Người học';save();syncWho();buddyGreetProfile(prefs.learnerName);redraw();toast({type:'success',title:'Đã lưu hồ sơ'})},size(v){prefs.size=Number(v);save();applyPrefs();redraw()},toggle(k){prefs[k]=!prefs[k];save();applyPrefs();syncBuddy();redraw()},resetPrefs(){Object.assign(prefs,{buddy:true,anim:true,remind:false,size:100,col:false,mini:false});save();applyPrefs();syncBuddy();redraw()},export(){exportBackup()},toast(v){toast({type:v,msg:v})},retry(){enterRoute(ctx.cur,null)},ai(k){const data=k==='word'?(dictState.opened||{}):k==='mocktest'?mockAiPayload():(['grammar','listening','reading'].includes(k)?contentAiPayload(k):{});openGoogleAiHandoff(buildAiPrompt(k,data))}
+ openbuddy(){openBuddy()},
+ pavatar(v){prefs.avatar=v;redraw()},
+ psave(){prefs.learnerName=String(prefs.learnerName||'').trim().slice(0,24)||'Người học';prefs.onboarded=true;save();syncWho();buddyGreetProfile(prefs.learnerName);redraw();toast({type:'success',title:'Đã lưu hồ sơ'})},
+ obavatar(v){OB.avatar=v;redraw()},
+ obstart(){
+   const raw=String(OB.name??'');
+   const trimmed=raw.trim();
+   if(raw.length>0&&trimmed.length===0){OB.err='Tên không được chỉ chứa khoảng trắng (1–24 ký tự).';redraw();return}
+   if(trimmed.length>24){OB.err='Tên hiển thị tối đa 24 ký tự.';redraw();return}
+   OB.err='';
+   prefs.learnerName=trimmed||'Người học';
+   prefs.avatar=OB.avatar||'fox';
+   prefs.onboarded=true;
+   setDefaultRoute('dashboard');
+   save();syncWho();buddyGreetProfile(prefs.learnerName);
+   go('dashboard');
+ },
+ reopenOb(){OB.name=prefs.learnerName&&prefs.learnerName!=='Người học'?prefs.learnerName:'';OB.avatar=prefs.avatar||'fox';OB.err='';go('welcome')},
+ async pwainstall(){await triggerPwaInstall();redraw()},
+ async pwaguide(){await openPwaGuideModal()},
+ pwadismiss(){dismissPwaBanner();redraw()},
+ size(v){prefs.size=Number(v);save();applyPrefs();redraw()},
+ toggle(k){prefs[k]=!prefs[k];save();applyPrefs();syncBuddy();redraw()},
+ resetPrefs(){Object.assign(prefs,{buddy:true,anim:true,remind:false,size:100,col:false,mini:false});save();applyPrefs();syncBuddy();redraw()},
+ export(){exportBackup()},toast(v){toast({type:v,msg:v})},retry(){enterRoute(ctx.cur,null)},
+ ai(k){const data=k==='word'?(dictState.opened||{}):k==='mocktest'?mockAiPayload():(['grammar','listening','reading'].includes(k)?contentAiPayload(k):{});openGoogleAiHandoff(buildAiPrompt(k,data))}
 };
 async function persistProgress(){await writeProgress(ctx.progress);ctx.stats=stats(ctx.progress)}
 async function exportBackup(){
@@ -167,7 +281,7 @@ function validateBackupSchema(j){
  if(j.prefs!==undefined){
   if(!isPlainObj(j.prefs))throw new Error('Cấu hình giao diện không hợp lệ');
   if(j.prefs.size!==undefined&&![100,112.5,125].includes(Number(j.prefs.size)))throw new Error('Cấu hình kích thước chữ không hợp lệ');
-  for(const bk of ['buddy','anim','remind','col','mini']){if(j.prefs[bk]!==undefined&&typeof j.prefs[bk]!=='boolean')throw new Error('Sai kiểu tùy chọn '+bk)}
+  for(const bk of ['buddy','anim','remind','col','mini','onboarded','pwaDismissed']){if(j.prefs[bk]!==undefined&&typeof j.prefs[bk]!=='boolean')throw new Error('Sai kiểu tùy chọn '+bk)}
   if(j.prefs.learnerName!==undefined&&typeof j.prefs.learnerName!=='string')throw new Error('Sai kiểu tên người học');
   if(j.prefs.avatar!==undefined&&typeof j.prefs.avatar!=='string')throw new Error('Sai kiểu ảnh đại diện');
  }
@@ -193,7 +307,7 @@ async function importBackup(file){
   await initSessions();
   ctx.progress=p?p:(idbPayload?await loadProgress():ctx.progress);
   if(j.prefs){Object.assign(prefs,j.prefs);save();applyPrefs()}
-  if(j.localStorageSessions)store.set('tw.sess.v1',j.localStorageSessions);
+  if(detectLegacyUser(ctx.progress,getSessions())&&!prefs.onboarded){prefs.onboarded=true;save()}
   ctx.stats=stats(ctx.progress);syncWho();syncBuddy();redraw();toast({type:'success',title:'Đã khôi phục dữ liệu'});
  }catch(e){
   Object.assign(prefs,prevPrefs);save();applyPrefs();
@@ -206,9 +320,16 @@ async function importBackup(file){
 async function boot(){
  if(booted)return;booted=true;
  await initSessions();ctx.progress=await loadProgress();ctx.stats=stats(ctx.progress);
+ if(!prefs.onboarded&&detectLegacyUser(ctx.progress,getSessions())){
+  prefs.onboarded=true;
+  save();
+ }
  await dictTopics();initBuddy();
+ initPwa(()=>{if(['dashboard','settings','welcome'].includes(ctx.cur))redraw()});
+ reg('welcome',{title:'Chào mừng',render:onboarding});
  reg('dashboard',{title:'Tổng quan học tập',render:dashboard});
- const initial=location.hash.replace(/^#\/?/,'').split('?')[0]||'dashboard';
+ setDefaultRoute(prefs.onboarded?'dashboard':'welcome');
+ const initial=location.hash.replace(/^#\/?/,'').split('?')[0]||(prefs.onboarded?'dashboard':'welcome');
  if(initial==='dictionary'||initial==='word')await dictLoad();
  if(initial==='roadmap')await roadmapLoad();
  if(initial==='grammar')await grammarLoad();

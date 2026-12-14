@@ -2,6 +2,12 @@
 const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
 const round5=n=>Math.max(5,Math.min(495,Math.round(n/5)*5));
 
+function gradedStatus(scorePct, count){
+  if(!count)return {key:'none',label:'Không có dữ liệu',badgeCls:'badge'};
+  if(scorePct===null)return {key:'progress',label:`Đang tiến hành (${count} bài)`,badgeCls:'badge badge-warn'};
+  return {key:'ready',label:'Có dữ liệu',badgeCls:'badge badge-ok'};
+}
+
 export function computeEvaluation(progress={}, sessions={}){
   const p=progress||{};
   const lEntries=Object.values(p.listeningScore||{});
@@ -29,10 +35,16 @@ export function computeEvaluation(progress={}, sessions={}){
   return {
     enoughForRef,
     skills:{L,R,W:drafts.length,S:spCount},
+    status:{
+      L:gradedStatus(L,lEntries.length),
+      R:gradedStatus(R,rCount),
+      W:{key:'ungraded',label:'Chưa hỗ trợ đánh giá tự động',badgeCls:'badge'},
+      S:{key:'ungraded',label:'Chưa hỗ trợ đánh giá tự động',badgeCls:'badge'}
+    },
     lrAvg,
     cefr,
     toeic:{l:toeicL,r:toeicR,total:toeicTotal},
-    counts:{l:lEntries.length,r:rCount,w:drafts.length,s:spCount,mock:mh.length}
+    counts:{l:lEntries.length,r:rCount,rEntries:rEntries.length,w:drafts.length,s:spCount,mock:mh.length}
   };
 }
 

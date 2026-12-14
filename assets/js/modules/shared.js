@@ -207,14 +207,31 @@ export function listeningTopicLabel(topic){
   return t||'Tình huống công sở';
 }
 
+const PART_SPOKEN={'Part 1':'Part One','Part 2':'Part Two','Part 3':'Part Three','Part 4':'Part Four'};
+const PART_CUE={
+  'Part 1':'Now listen to the four statements.',
+  'Part 2':'Now listen to the question and three responses.',
+  'Part 3':'Now listen to the conversation.',
+  'Part 4':'Now listen to the talk.'
+};
+
 export function buildListeningAudioParts(it, opts={}){
   if(!it)return [];
   const parts=[];
   const partName=String(it.part||'').trim();
-  if(opts.includeDirections && PART_DIRECTIONS[partName]?.en){
-    parts.push({text:PART_DIRECTIONS[partName].en,speaker:'Narrator',voice:'narrator',pauseAfterMs:1400});
-    if(opts.includeExample!==false && PART_DIRECTIONS[partName].example){
-      parts.push({text:PART_DIRECTIONS[partName].example,speaker:'Narrator',voice:'narrator',pauseAfterMs:1500});
+  const dirObj=PART_DIRECTIONS[partName];
+  if(opts.includeDirections && dirObj?.en){
+    const dirBody=String(dirObj.en).replace(/^Directions:\s*/i,'').trim();
+    const exBody=String(dirObj.example||'').replace(/^Example\.\s*/i,'').trim();
+    parts.push({text:`${PART_SPOKEN[partName]||partName}.`,speaker:'Narrator',voice:'narrator',pauseAfterMs:500});
+    parts.push({text:'Directions.',speaker:'Narrator',voice:'narrator',pauseAfterMs:650});
+    if(dirBody)parts.push({text:dirBody,speaker:'Narrator',voice:'narrator',pauseAfterMs:1200});
+    if(opts.includeExample!==false && exBody){
+      parts.push({text:'Example.',speaker:'Narrator',voice:'narrator',pauseAfterMs:650});
+      parts.push({text:exBody,speaker:'Narrator',voice:'narrator',pauseAfterMs:1250});
+    }
+    if(PART_CUE[partName]){
+      parts.push({text:PART_CUE[partName],speaker:'Narrator',voice:'narrator',pauseAfterMs:1000});
     }
   }
   const segs=it.segments||[];
@@ -222,7 +239,7 @@ export function buildListeningAudioParts(it, opts={}){
     segs.forEach((s,i)=>{
       const txt=String(s?.text||'').trim(),ltr='ABCD'[i]||String(i+1);
       if(txt){
-        parts.push({text:ltr,speaker:'Narrator',voice:'narrator',pauseAfterMs:650});
+        parts.push({text:`${ltr}.`,speaker:'Narrator',voice:'narrator',pauseAfterMs:650});
         parts.push({text:txt,speaker:s?.speaker||'Narrator',voice:s?.voice||'female',pauseAfterMs:1300});
       }
     });
@@ -239,7 +256,7 @@ export function buildListeningAudioParts(it, opts={}){
     perm.forEach((oi,di)=>{
       const ctxt=String(ch[oi]||'').trim(),ltr='ABC'[di]||String(di+1);
       if(ctxt){
-        parts.push({text:ltr,speaker:'Narrator',voice:'narrator',pauseAfterMs:600});
+        parts.push({text:`${ltr}.`,speaker:'Narrator',voice:'narrator',pauseAfterMs:600});
         parts.push({text:ctxt,speaker:'Speaker',voice:di%2===0?'male':'female',pauseAfterMs:1100});
       }
     });
@@ -252,13 +269,13 @@ export function buildListeningAudioParts(it, opts={}){
   if(opts.includeQuestions!==false && (it.questions||[]).length){
     (it.questions||[]).forEach((q,qi)=>{
       if(q?.question){
-        parts.push({text:`Question ${qi+1}`,speaker:'Narrator',voice:'narrator',pauseAfterMs:600});
+        parts.push({text:`Question ${qi+1}.`,speaker:'Narrator',voice:'narrator',pauseAfterMs:600});
         parts.push({text:q.question,speaker:'Narrator',voice:'narrator',pauseAfterMs:900});
       }
       (q?.choices||[]).forEach((c,ci)=>{
         const ltr='ABCD'[ci]||String(ci+1);
         if(c){
-          parts.push({text:ltr,speaker:'Narrator',voice:'narrator',pauseAfterMs:550});
+          parts.push({text:`${ltr}.`,speaker:'Narrator',voice:'narrator',pauseAfterMs:550});
           parts.push({text:c,speaker:'Narrator',voice:'narrator',pauseAfterMs:850});
         }
       });

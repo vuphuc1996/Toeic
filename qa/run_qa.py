@@ -14,7 +14,7 @@ VPS = [
     (320, 740), (360, 800), (390, 844), (430, 932), (844, 390), (932, 430),
     (768, 1024), (820, 1180), (1180, 820), (1024, 768), (1366, 768), (1440, 900), (1920, 1080)
 ]
-ROUTES = 'dashboard dictionary word flashcards review roadmap grammar listening reading speaking writing mocktest buddy settings data'.split()
+ROUTES = 'welcome dashboard dictionary word flashcards review roadmap grammar listening reading speaking writing mocktest buddy settings data'.split()
 
 
 class SubpathHandler(http.server.SimpleHTTPRequestHandler):
@@ -83,7 +83,7 @@ def main():
                     assert o['h1'], f'{k} {rt}: empty route'
                     if o['ov'] > 0:
                         r['issues'].append(f'{rt}: horizontal overflow {o["ov"]}px')
-                    if rt != 'word' and not o['cur']:
+                    if rt not in ('word', 'welcome') and not o['cur']:
                         r['issues'].append(f'{rt}: no active nav')
                     if o['clip']:
                         r['issues'].append(f'{rt}: {o["clip"]} clipped controls')
@@ -94,9 +94,10 @@ def main():
                 pg.wait_for_timeout(300)
                 pg.screenshot(path=f'qa/screenshots/{k}-dashboard.png')
 
-                # Robot Buddy chat geometry & interactions
+                # Robot Buddy chat geometry & interactions (no '-' button in header)
                 pg.click('.fab')
                 pg.wait_for_timeout(200)
+                assert pg.locator('.chat [data-a=min]').count() == 0, f'{k}: unexpected minimize button'
                 c = pg.evaluate("""()=>{const r=e=>e.getBoundingClientRect(),c=r(document.querySelector('.chat')),x=r(document.querySelector('.chat [data-a=close]')),f=r(document.querySelector('.chat form')),n=document.querySelector('.bn'),nb=n&&getComputedStyle(n).display!='none'?r(n).top:innerHeight;
                     return{inVp:c.left>=0&&c.top>=0&&c.right<=innerWidth&&c.bottom<=innerHeight,close:x.left>=c.left&&x.right<=c.right+0.5&&x.top>=c.top&&x.bottom<=c.bottom,form:f.bottom<=c.bottom+0.5&&f.top>c.top,navOverlap:c.bottom>nb+0.5}}""")
                 r['chat'] = c
@@ -135,7 +136,9 @@ def main():
                 ctx = b.new_context(viewport={'width': 1366, 'height': 768})
                 pg = ctx.new_page()
                 pg.goto(url)
-                pg.wait_for_selector('#main h1')
+                pg.wait_for_selector('#ob-name')
+                pg.fill('#ob-name', 'Minh Hoàng')
+                pg.click('[data-act=obstart]')
                 pg.wait_for_selector('.eval-grid')
                 assert 'Chưa đủ dữ liệu' in pg.inner_text('#main'), f'{label}: dashboard honest evaluation missing'
                 B[f'{label}_dashboard_eval'] = True

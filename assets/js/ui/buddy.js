@@ -1,15 +1,20 @@
 import {mascot} from './mascot.js';
 import {esc,prefs,save} from './util.js';
 import {robotLibrary,speakingBank} from '../data/loader.js';
-import {dueList} from '../data/progress.js';
+import {dueList,localDateKey,stats as calcStats} from '../data/progress.js';
+import {computeEvaluation,evaluateBadges} from '../data/evaluation.js';
 import {buildAiPrompt,openGoogleAiHandoff,formatExplanationHtml} from '../modules/shared.js';
 import {ctx} from '../modules/screens.js';
-import {getSession} from '../modules/sessions.js';
+import {getSession,getSessions} from '../modules/sessions.js';
 import {mockAiPayload} from '../modules/learn.js';
 import {contentAiPayload} from '../modules/content.js';
 import {dictState} from '../modules/dictionary.js';
 
 let fab,chat,conv,bubble,rLib=null,mockFocus=false,lastQ='',bubbleTimer=null;
+let idleTimer=null,lastActiveAt=Date.now(),idleShownForSpell=false;
+let rightStreak=0,wrongStreak=0;
+const rotIdx={};
+
 const greetName=()=>prefs.learnerName&&prefs.learnerName!=='Người học'?prefs.learnerName:'bạn';
 const isReduced=()=>document.documentElement.dataset.anim==='off'||matchMedia('(prefers-reduced-motion:reduce)').matches;
 const isMockActiveExam=()=>{
@@ -17,6 +22,12 @@ const isMockActiveExam=()=>{
   const m=getSession('mocktest');
   return !!(m&&m.ph==='answer'&&m.state==='active');
 };
+function pickVaried(key, list){
+  if(!list.length)return '';
+  const i=rotIdx[key]||0;
+  rotIdx[key]=(i+1)%list.length;
+  return list[i];
+}
 
 export function setState(s='happy'){
   if(!fab)return;
@@ -37,7 +48,7 @@ export function syncBuddy(){
   const quiet=isMockActiveExam();
   fab.hidden=!chat.hidden;
   if(bubble&&(!chat.hidden||quiet||mockFocus))bubble.hidden=true;
-  fab.classList.toggle('mini',prefs.mini||mockFocus||quiet);
+  fab.classList.toggle('mini',mockFocus||quiet);
   fab.classList.toggle('focus-dim',mockFocus||quiet);
   document.documentElement.classList.toggle('chat-open',!chat.hidden);
 }
@@ -49,11 +60,11 @@ export function openBuddy(){
   document.documentElement.classList.add('chat-open');
   chat.querySelector('[data-a=close]').focus();
 }
-function shut(focus=true,mini=false){
-  chat.hidden=true;prefs.mini=mini;save();
+function shut(focus=true){
+  chat.hidden=true;prefs.mini=false;save();
   fab.hidden=!prefs.buddy;
   const quiet=isMockActiveExam();
-  fab.classList.toggle('mini',prefs.mini||mockFocus||quiet);
+  fab.classList.toggle('mini',mockFocus||quiet);
   fab.classList.toggle('focus-dim',mockFocus||quiet);
   setState('happy');
   document.documentElement.classList.remove('chat-open');
@@ -72,6 +83,201 @@ export function buddyGreetProfile(name){
   showBuddyTip(`Chào ${who}! Mình là Buddy.`,'Rất vui được đồng hành cùng bạn luyện TOEIC hôm nay!','Lên kế hoạch 10 phút','Lên kế hoạch 10 phút','excited');
   const first=conv?.querySelector('.msg:first-of-type b');
   if(first)first.textContent=`Chào ${who}! Mình là Buddy.`;
+}
+
+function resetIdleWatch(){
+  lastActiveAt=Date.now();
+  idleShownForSpell=false;
+}
+function startIdleMonitor(){
+  if(idleTimer)return;
+  ['pointerdown','keydown','hashchange'].forEach(ev=>addEventListener(ev,resetIdleWatch,{passive:true}));
+  idleTimer=setInterval(()=>{
+    if(!prefs.buddy||!chat?.hidden||mockFocus||isMockActiveExam()||idleShownForSpell)return;
+    const idleMs=Date.now()-lastActiveAt;
+    if(idleMs>=110000){
+      idleShownForSpell=true;
+      const due=ctx.stats?.due||0;
+      const msg=due>0
+        ?pickVaried('idleDue',[`Mình đợi hơi lâu rồi đấy! Còn ${due} từ đến hạn ôn tập kìa.`,`Nghỉ tay một chút đủ rồi nè ${greetName()}, làm nhanh 5 từ đến hạn nhé!`])
+        :pickVaried('idleStudy',['Ê, đứng hình hơi lâu rồi nha! Làm thêm 1 câu nữa cho nóng máy nào.','Bạn đang suy nghĩ kỹ hay giải lao thế? Bấm gợi ý nếu cần mình hỗ trợ nhé!']);
+      showBuddyTip('Buddy nhắc nhẹ',msg,due>0?'Ôn từ vựng hôm nay':'Lên kế hoạch 10 phút',due>0?'Ôn từ vựng hôm nay':'Lên kế hoạch 10 phút','playfully_grumpy');
+    }
+  },15000);
+}
+
+export function buddyEvent(type, payload={}){
+  resetIdleWatch();
+  if(!prefs.buddy||!fab)return;
+  if(isMockActiveExam()){syncBuddy();return}
+
+  if(type==='right'){
+    rightStreak++;wrongStreak=0;
+    if(rightStreak>=3){
+      const txt=pickVaried('r3',['Chuỗi 3 câu đúng liên tiếp! Phong độ cực đỉnh!','Tuyệt vời ông mặt trời, đúng liền mạch luôn!','Quá mượt! Tiếp tục giữ nhịp độ này nhé!']);
+      showBuddyTip('Tuyệt đỉnh!',txt,'','','laughing');
+    }else{
+      setState('happy');
+      setTimeout(()=>fab?.dataset.state==='happy'&&syncBuddy(),1500);
+    }
+    return;
+  }
+  if(type==='wrong'){
+    wrongStreak++;rightStreak=0;
+    if(wrongStreak>=3){
+      const txt=pickVaried('w3',['Mấy câu này hơi khoai nhỉ. Dừng lại 10 giây đọc kỹ ngữ cảnh nhé!','Đừng nản nha! Sai lúc luyện tập giúp tránh mất điểm khi thi thật đấy.']);
+      showBuddyTip('Bình tĩnh nhé',txt,'Giải thích câu đang xem','Giải thích câu đang xem','sad');
+    }else{
+      const txt=pickVaried('w1',['Gần đúng rồi! Đọc lại từ khóa xung quanh chỗ trống nhé.','Không sao cả, xem giải thích để rút kinh nghiệm câu này nha!']);
+      showBuddyTip('Đừng lo!',txt,'','','empathetic');
+    }
+    return;
+  }
+  if(type==='flash_start'){
+    rightStreak=0;wrongStreak=0;
+    const txt=pickVaried('fcStart',['10 thẻ từ vựng mới sẵn sàng! Cố gắng đọc to theo audio để nhớ lâu hơn nha.','Phiên 10 thẻ bắt đầu! Thử đoán nghĩa trước khi lật mặt sau nhé.']);
+    showBuddyTip('Bắt đầu phiên 10 từ',txt,'','','excited');
+    return;
+  }
+  if(type==='flash_done'){
+    const txt=pickVaried('fcDone',['Hoàn thành 10 thẻ xuất sắc! Các từ đã vào lịch ôn ngắt quãng.','Xong phiên 10 từ rồi! Bạn kiên trì lắm luôn.']);
+    showBuddyTip('Tuyệt vời!',txt,'Xem báo cáo học tập','Báo cáo học tập','proud');
+    return;
+  }
+  if(type==='review_done'){
+    const txt=pickVaried('rvDone',['Tuyệt vời! Bạn đã xử lý xong lượt ôn ngắt quãng hôm nay.','Kho từ vựng của bạn lại được củng cố thêm một nấc rồi!']);
+    showBuddyTip('Hoàn thành ôn tập',txt,'Xem báo cáo học tập','Báo cáo học tập','proud');
+    return;
+  }
+  if(type==='listening_play'){
+    setState('listening');
+    return;
+  }
+  if(type==='listening_done'||type==='reading_done'){
+    const ratio=payload.total?payload.correct/payload.total:0;
+    const mood=ratio>=0.7?'proud':ratio>=0.4?'determined':'empathetic';
+    const label=type==='listening_done'?'Nghe hiểu':'Đọc hiểu';
+    showBuddyTip(
+      `Xong bài ${label}`,
+      ratio>=0.7?`Bạn đạt ${payload.correct}/${payload.total} câu — rất chắc tay!`:`Bạn đạt ${payload.correct}/${payload.total} câu. Nhớ xem giải thích chi tiết từng đáp án bên dưới nhé.`,
+      'Giải thích bài đang xem',
+      'Giải thích bài đang xem',
+      mood
+    );
+    return;
+  }
+  if(type==='grammar_done'){
+    showBuddyTip('Đã hoàn thành bài ngữ pháp','Tiếp tục làm thêm 1 bài đọc hoặc đề Part 5 để áp dụng ngay cấu trúc vừa học nhé!','','','proud');
+    return;
+  }
+  if(type==='dict_pick'){
+    setState('curious');
+    return;
+  }
+  if(type==='mock_start'){
+    rightStreak=0;wrongStreak=0;
+    setState('determined');
+    syncBuddy();
+    return;
+  }
+  if(type==='mock_submit'){
+    const ratio=payload.total?payload.good/payload.total:0;
+    const mood=ratio>=0.75?'proud':ratio>=0.45?'determined':'sad';
+    showBuddyTip(
+      `Kết quả: ${payload.good}/${payload.total}`,
+      ratio>=0.75?'Kết quả rất ấn tượng! Hãy mở lại các câu đánh dấu để rà soát lần cuối.':ratio>=0.45?'Cố gắng tốt! Hãy bấm vào từng câu đỏ trên bản đồ để xem giải thích chi tiết.':'Đề này hơi thử thách đúng không? Hãy ôn lại các câu sai trong chế độ “Ôn câu từng sai” nhé.',
+      'Giải thích câu đang xem',
+      'Giải thích câu đang xem',
+      mood
+    );
+    return;
+  }
+}
+
+export function buildBuddyReportData(progress={}, st=null, sessions={}){
+  const p=progress||{};
+  const s=st||calcStats(p);
+  const ev=computeEvaluation(p,sessions);
+  const bd=evaluateBadges(p,sessions,ev);
+  const days=p.days||{};
+  let weekMinutes=0;
+  for(let i=0;i<7;i++){
+    const d=new Date();d.setDate(d.getDate()-i);
+    weekMinutes+=Number(days[localDateKey(d)]||0);
+  }
+  const gramDone=Object.keys(p.grammar||{}).length;
+  const lisDone=Object.keys(p.listeningDone||{}).length;
+  const readDone=Object.keys(p.readingDone||{}).length;
+  const roadDone=Object.keys(p.roadmap||{}).length;
+  const mh=p.mockHistory||[];
+  const wrongCount=Object.keys(p.p5Wrong||{}).length;
+
+  const strengths=[];
+  if(s.learned>=10)strengths.push(`Đã học vững ${s.learned} từ vựng (${s.mastered} từ thành thạo).`);
+  if(ev.skills.L!==null&&ev.skills.L>=65)strengths.push(`Kỹ năng Nghe hiểu đạt ${ev.skills.L}% qua ${ev.counts.l} bài.`);
+  if(ev.skills.R!==null&&ev.skills.R>=65)strengths.push(`Kỹ năng Đọc hiểu & Ngữ pháp đạt ${ev.skills.R}% qua ${ev.counts.r} bài.`);
+  if(s.todayMinutes>=20)strengths.push(`Đã hoàn thành mục tiêu ${s.todayMinutes}/20 phút học hôm nay.`);
+  if(gramDone>=3)strengths.push(`Đã hoàn thành ${gramDone} bài Ngữ pháp.`);
+
+  const improvements=[];
+  if(s.due>0)improvements.push(`Có ${s.due} từ vựng đã đến hạn ôn tập ngắt quãng.`);
+  if(wrongCount>0)improvements.push(`Còn ${wrongCount} câu Part 5 từng trả lời sai chưa ôn lại đúng.`);
+  if(ev.skills.L!==null&&ev.skills.L<60)improvements.push(`Điểm Nghe hiểu hiện ở mức ${ev.skills.L}% — nên tăng luyện Part 1–2 chậm (0.8×).`);
+  if(ev.skills.R!==null&&ev.skills.R<60)improvements.push(`Điểm Đọc hiểu hiện ở mức ${ev.skills.R}% — cần rà kỹ giải thích sau mỗi bài.`);
+
+  const warnings=[];
+  if(s.due>=15)warnings.push(`Số từ đến hạn đang tích lũy khá nhiều (${s.due} từ) — nên chia 2 lượt ôn ngắn để tránh dồn.`);
+  if(weekMinutes===0&&s.total>0)warnings.push('Trong 7 ngày gần nhất chưa ghi nhận thêm phút học mới nào.');
+  const activeMock=sessions?.mocktest;
+  if(activeMock&&activeMock.state&&activeMock.state!=='idle'&&activeMock.state!=='completed')warnings.push('Bạn đang có một bài Thi thử làm dở chưa nộp.');
+
+  let nextSuggestion={text:'Chưa đủ dữ liệu để đề xuất sâu — hãy bắt đầu với phiên 10 thẻ Flashcards hoặc 1 bài Nghe Part 1.',href:'#/flashcards',label:'Học 10 thẻ mới'};
+  if(s.due>0)nextSuggestion={text:`Ưu tiên ôn ${Math.min(10,s.due)}/${s.due} từ đến hạn để giữ trí nhớ dài hạn.`,href:'#/review',label:'Mở Ôn tập ngay'};
+  else if(wrongCount>0)nextSuggestion={text:`Làm lại ${wrongCount} câu Part 5 từng sai để vá lỗ hổng ngữ pháp.`,href:'#/mocktest',label:'Mở Thi thử'};
+  else if(lisDone<2)nextSuggestion={text:'Hoàn thành thêm ít nhất 2 bài Nghe hiểu để Buddy có đủ dữ liệu đánh giá kỹ năng Nghe.',href:'#/listening',label:'Luyện Nghe hiểu'};
+  else if(readDone<2)nextSuggestion={text:'Hoàn thành thêm bài Đọc hiểu Part 6–7 để tăng phản xạ đọc tìm từ khóa.',href:'#/reading',label:'Luyện Đọc hiểu'};
+  else if(gramDone<5)nextSuggestion={text:'Học thêm 1 chủ điểm Ngữ pháp trọng tâm và làm 3 câu kiểm tra cuối bài.',href:'#/grammar',label:'Mở Ngữ pháp'};
+
+  return {s,ev,bd,weekMinutes,gramDone,lisDone,readDone,roadDone,mh,wrongCount,strengths,improvements,warnings,nextSuggestion};
+}
+
+export function renderBuddyReportCard(progress={}, st=null, sessions={}){
+  const r=buildBuddyReportData(progress,st,sessions);
+  const lastMock=r.mh[0];
+  const emptyEval='Chưa đủ dữ liệu để đánh giá';
+  return `<section class="card stack buddy-report" aria-label="Buddy – Báo cáo học tập">
+    <div class="row sp">
+      <div class="grow"><h3>Buddy – Báo cáo học tập</h3><p class="sm mut">Tổng hợp trực tiếp từ dữ liệu học tập thực tế đã lưu trên thiết bị.</p></div>
+      <span class="badge">${r.bd.unlocked}/${r.bd.total} huy hiệu</span>
+    </div>
+    <div class="report-kpis">
+      <div class="rkpi"><span class="sm mut">Từ vựng đã ghi nhận</span><b>${r.s.total} từ</b><small class="mut">${r.s.learned} đã học · ${r.s.mastered} thành thạo · ${r.s.due} đến hạn</small></div>
+      <div class="rkpi"><span class="sm mut">Thời gian học 7 ngày</span><b>${r.weekMinutes} phút</b><small class="mut">Hôm nay: ${r.s.todayMinutes}/20 phút</small></div>
+      <div class="rkpi"><span class="sm mut">Bài học đã hoàn thành</span><b>${r.gramDone} NP · ${r.lisDone} Nghe · ${r.readDone} Đọc</b><small class="mut">Lộ trình: ${r.roadDone} bài</small></div>
+      <div class="rkpi"><span class="sm mut">Lịch sử Thi thử</span><b>${r.mh.length} lượt thi</b><small class="mut">${lastMock?`Gần nhất: ${lastMock.good}/${lastMock.total} câu`:'Chưa có bài thi thử'}</small></div>
+    </div>
+    <div class="grid g2">
+      <div class="card tint stack" style="gap:6px">
+        <b>Điểm làm tốt</b>
+        ${r.strengths.length?`<ul class="report-list">${r.strengths.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:`<p class="sm mut">${emptyEval}</p>`}
+      </div>
+      <div class="card tint stack" style="gap:6px">
+        <b>Cần cải thiện</b>
+        ${r.improvements.length?`<ul class="report-list">${r.improvements.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:`<p class="sm mut">${emptyEval}</p>`}
+      </div>
+    </div>
+    <div class="grid g2">
+      <div class="card stack" style="gap:6px">
+        <b>Vấn đề cần chú ý</b>
+        ${r.warnings.length?`<ul class="report-list">${r.warnings.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:`<p class="sm mut">Chưa phát hiện vấn đề tồn đọng.</p>`}
+      </div>
+      <div class="card stack" style="gap:8px;border-color:#c6d5f5">
+        <b>Gợi ý buổi học tiếp theo</b>
+        <p class="sm">${esc(r.nextSuggestion.text)}</p>
+        <div><a class="btn p sm" href="${r.nextSuggestion.href}">${esc(r.nextSuggestion.label)} →</a></div>
+      </div>
+    </div>
+  </section>`;
 }
 
 function buildContextReply(low){
@@ -119,6 +325,12 @@ async function resolveCompanionReply(t){
   if(/bạn là ai|ai (tạo|làm ra|phát triển)|tác giả|who (are you|made)/i.test(t)){
     return {mood:'proud',html:'Mình là Robot Buddy của TOEIC Dictionary &amp; Workspace, do <b>Vũ Nguyễn Hoàng Phúc</b> phát triển.'};
   }
+  if(/báo cáo|tiến độ|thống kê|tổng kết/i.test(low)){
+    const r=buildBuddyReportData(ctx.progress,ctx.stats,getSessions());
+    const strong=r.strengths[0]||'Chưa đủ dữ liệu để đánh giá';
+    const imp=r.improvements[0]||'Chưa phát hiện điểm nghẽn lớn';
+    return {mood:'proud',html:`<b>BUDDY – BÁO CÁO NHANH</b><br>• Từ vựng: <b>${r.s.total}</b> từ (${r.s.due} đến hạn)<br>• 7 ngày qua: <b>${r.weekMinutes} phút</b> · Huy hiệu: <b>${r.bd.unlocked}/${r.bd.total}</b><br>• Điểm tốt: ${esc(strong)}<br>• Cần chú ý: ${esc(imp)}<br>• Gợi ý: ${esc(r.nextSuggestion.text)}<div class="row" style="margin-top:8px"><a class="btn sm p" href="#/buddy" data-a="link">Xem báo cáo đầy đủ</a><button class="btn sm" data-a="topics">← Chủ đề khác</button></div>`};
+  }
   if(/câu này|giải thích|tại sao|đáp án|bài này|từ này|ghi nhớ|đang xem|hiện tại/i.test(low)){
     const ctxReply=buildContextReply(low);
     if(ctxReply)return ctxReply;
@@ -151,7 +363,7 @@ async function resolveCompanionReply(t){
   }
   const fallbackCtx=buildContextReply(low);
   if(fallbackCtx)return fallbackCtx;
-  return {mood:'curious',html:`Mình chưa có kịch bản sâu cho câu này, nhưng bạn có thể hỏi về <b>giải thích câu/bài đang xem</b>, <b>kế hoạch 10 phút</b>, <b>luyện nói</b>, <b>ôn từ vựng</b>, <b>thi thử</b> — hoặc mở Google AI:<div class="row" style="margin-top:8px"><button class="btn sm" data-a="ai_handoff">✨ Hỏi Google AI</button><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+  return {mood:'curious',html:`Mình chưa có kịch bản sâu cho câu này, nhưng bạn có thể hỏi về <b>giải thích câu/bài đang xem</b>, <b>báo cáo học tập</b>, <b>kế hoạch 10 phút</b>, <b>luyện nói</b>, <b>ôn từ vựng</b>, <b>thi thử</b> — hoặc mở Google AI:<div class="row" style="margin-top:8px"><button class="btn sm" data-a="ai_handoff">✨ Hỏi Google AI</button><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
 }
 
 export function initBuddy(){
@@ -159,24 +371,25 @@ export function initBuddy(){
   fab.innerHTML=mascot(68,'happy');
   bubble=document.createElement('div');bubble.className='buddy-bubble';bubble.hidden=true;bubble.setAttribute('role','status');
   chat=document.createElement('section');chat.className='chat';chat.hidden=true;chat.setAttribute('role','dialog');chat.setAttribute('aria-label','Robot Buddy');
-  chat.innerHTML=`<header><span class="ico">${mascot(30,'happy')}</span><div class="grow"><b>Robot Buddy</b><div class="sm mut">Bạn đồng hành luyện TOEIC</div></div><button class="btn ic" data-a="min" aria-label="Thu nhỏ Robot Buddy">–</button><button class="btn ic" data-a="close" aria-label="Đóng trò chuyện">✕</button></header><div class="conv" role="log" aria-live="polite"></div><form><input class="field" name="q" autocomplete="off" aria-label="Nhập tin nhắn" placeholder="Nhập tin nhắn…" enterkeyhint="send"><button class="btn p" aria-label="Gửi tin nhắn">➤</button></form>`;
+  chat.innerHTML=`<header><span class="ico">${mascot(30,'happy')}</span><div class="grow"><b>Robot Buddy</b><div class="sm mut">Bạn đồng hành luyện TOEIC</div></div><button class="btn ic" data-a="close" aria-label="Đóng trò chuyện">✕</button></header><div class="conv" role="log" aria-live="polite"></div><form><input class="field" name="q" autocomplete="off" aria-label="Nhập tin nhắn" placeholder="Nhập tin nhắn…" enterkeyhint="send"><button class="btn p" aria-label="Gửi tin nhắn">➤</button></form>`;
   document.body.append(fab,bubble,chat);conv=chat.querySelector('.conv');
 
   const quickButtons=[
     {label:'Giải thích bài/câu đang xem',q:'Giải thích bài đang xem'},
-    {label:'Luyện Nói Part 2',q:'Luyện Nói Part 2'},
+    {label:'Buddy – Báo cáo học tập',q:'Báo cáo học tập'},
     {label:'Lên kế hoạch 10 phút',q:'Lên kế hoạch 10 phút'},
     {label:'Ôn từ vựng hôm nay',q:'Ôn từ vựng hôm nay'}
   ];
   const renderHome=()=>{
     conv.innerHTML=`<div class="sm mut" style="text-align:center;font-weight:700;font-size:.7rem;letter-spacing:.06em">HÔM NAY</div>`;
-    add(`<b>Chào ${esc(greetName())}! Mình là Buddy.</b><p class="sm" style="margin-top:4px">Bạn muốn giải thích bài đang xem, luyện Nói Part 2, ôn từ vựng hay lên lịch học?</p><div class="sm mut" style="margin-top:10px;font-weight:700;font-size:.7rem;letter-spacing:.06em">BẮT ĐẦU NHANH</div><div class="buddy-quick">${quickButtons.map(x=>`<button type="button" class="buddy-qbtn" data-q="${esc(x.q)}"><span>${esc(x.label)}</span><span>→</span></button>`).join('')}</div>`);
+    add(`<b>Chào ${esc(greetName())}! Mình là Buddy.</b><p class="sm" style="margin-top:4px">Bạn muốn xem báo cáo học tập, giải thích bài đang xem, ôn từ vựng hay lên lịch học?</p><div class="sm mut" style="margin-top:10px;font-weight:700;font-size:.7rem;letter-spacing:.06em">BẮT ĐẦU NHANH</div><div class="buddy-quick">${quickButtons.map(x=>`<button type="button" class="buddy-qbtn" data-q="${esc(x.q)}"><span>${esc(x.label)}</span><span>→</span></button>`).join('')}</div>`);
   };
   renderHome();
   robotLibrary().then(lib=>{rLib=lib}).catch(()=>{});
 
   const ask=async t=>{
     lastQ=t;
+    resetIdleWatch();
     add(esc(t),true);
     setState('thinking');
     const botMsg=add(isReduced()?'...':'<span class="thinking-dots" role="status" aria-label="Đang suy nghĩ"><i></i><i></i><i></i></span>');
@@ -206,7 +419,6 @@ export function initBuddy(){
     if(b.dataset.q)return ask(b.dataset.q);
     const a=b.dataset.a;
     if(a==='close')shut();
-    else if(a==='min')shut(true,true);
     else if(a==='link')shut(false);
     else if(a==='topics')renderHome();
     else if(a==='ai_handoff')openGoogleAiHandoff(lastQ?`Tôi đang học TOEIC và muốn hỏi: ${lastQ}`:buildAiPrompt('general'));
@@ -214,8 +426,9 @@ export function initBuddy(){
   chat.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();shut()}});
   chat.querySelector('form').onsubmit=e=>{e.preventDefault();const i=e.target.q,t=i.value.trim();if(t){ask(t);i.value=''}};
   syncBuddy();
+  startIdleMonitor();
   setTimeout(()=>{
-    if(isMockActiveExam())return;
+    if(isMockActiveExam()||ctx.cur==='welcome')return;
     const due=(ctx.stats?.due)||0;
     if(due>0)showBuddyTip(`Chào ${greetName()}!`,`Bạn có ${due} từ đến hạn ôn tập hôm nay. Làm nhanh 1 lượt nhé!`,'Ôn từ vựng hôm nay','Ôn từ vựng hôm nay','happy');
     else showBuddyTip(`Chào ${greetName()}!`,`Mình là Buddy — sẵn sàng đồng hành cùng bạn trong phiên học này.`,'Lên kế hoạch 10 phút','Lên kế hoạch 10 phút','happy');

@@ -9,6 +9,7 @@ import {getSession,setSession,states} from './sessions.js';
 import {flashcardsPool,reviewQueue,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
 import {categories,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
 import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml} from './shared.js';
+import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
 
 /* ================= Flashcards — always 10 words per session ================= */
@@ -67,7 +68,7 @@ export async function flashStart(){
   if(!ids.length)return toast({type:'warning',title:'Chưa có từ nào',msg:'Kho từ vựng chưa tải được. Hãy thử lại.'});
   f.ids=ids.slice(0,10);f.state=states.ACTIVE;f.startedAt=Date.now();
   f.words=await Promise.all(f.ids.map(id=>wordById(id)));
-  setSession('flashcards',f);redraw();
+  setSession('flashcards',f);buddyEvent('flash_start');redraw();
 }
 export function flashFlip(){const f=fl();f.flip=!f.flip;setSession('flashcards',f);redraw()}
 export async function flashNext(){
@@ -77,7 +78,7 @@ export async function flashNext(){
     f.answers[f.ids[f.i]]=f.flip?1:0;
   }
   if(f.i<f.ids.length-1){f.i++;f.flip=false;setSession('flashcards',f)}
-  else{f.state=states.COMPLETED;setSession('flashcards',f);logMinutes(ctx.progress,5);toast({type:'success',title:'Hoàn thành phiên',msg:'Bạn đã xem '+f.ids.length+' thẻ.'})}
+  else{f.state=states.COMPLETED;setSession('flashcards',f);logMinutes(ctx.progress,5);toast({type:'success',title:'Hoàn thành phiên',msg:'Bạn đã xem '+f.ids.length+' thẻ.'});buddyEvent('flash_done')}
   redraw();
 }
 export function flashPause(){const f=fl();if(f.state===states.ACTIVE){f.state=states.PAUSED;setSession('flashcards',f)}}
@@ -131,8 +132,8 @@ export async function reviewNext(q){
   const id=r.queue[r.i]?.id;
   if(id){recordAnswer(ctx.progress,id,+q);r.results[id]=+q}
   r.rev=false;
-  if(r.i<r.queue.length-1){r.i++;setSession('review',r)}
-  else{r.state=states.COMPLETED;setSession('review',r);logMinutes(ctx.progress,4);toast({type:'success',title:'Hoàn thành phiên ôn',msg:'Lịch ôn đã được cập nhật.'})}
+  if(r.i<r.queue.length-1){r.i++;setSession('review',r);buddyEvent(+q===2?'right':+q===0?'wrong':'curious')}
+  else{r.state=states.COMPLETED;setSession('review',r);logMinutes(ctx.progress,4);toast({type:'success',title:'Hoàn thành phiên ôn',msg:'Lịch ôn đã được cập nhật.'});buddyEvent('review_done')}
   redraw();
 }
 export function reviewDone(){const r=rv();r.state=states.COMPLETED;setSession('review',r);redraw()}
@@ -408,7 +409,7 @@ export async function mockReload(){
   await mockMode(curMode);
 }
 export function mockToggleTimer(){const m=mk();m.timed=m.timed===false;setSession('mocktest',m);redraw()}
-export function mockStart(){const prev=mk(),m=mkDefault(prev.mode||'part5');m.timed=prev.timed!==false;m.limitSec=prev.limitSec||m.limitSec;m.qids=prev.qids?.length?prev.qids:(ctx.p5||[]).map(q=>q._key||q.id||'');m.perms=prev.perms?.length?prev.perms:makePerms(ctx.p5||[]);m.limit=(ctx.p5||[]).length;m.state=states.ACTIVE;m.startedAt=Date.now();m.elapsedMs=0;setSession('mocktest',m);redraw()}
+export function mockStart(){const prev=mk(),m=mkDefault(prev.mode||'part5');m.timed=prev.timed!==false;m.limitSec=prev.limitSec||m.limitSec;m.qids=prev.qids?.length?prev.qids:(ctx.p5||[]).map(q=>q._key||q.id||'');m.perms=prev.perms?.length?prev.perms:makePerms(ctx.p5||[]);m.limit=(ctx.p5||[]).length;m.state=states.ACTIVE;m.startedAt=Date.now();m.elapsedMs=0;setSession('mocktest',m);buddyEvent('mock_start');redraw()}
 export function mockAns(a){const m=mk(),q=(ctx.p5||[])[m.cur],perm=permFor(q,m,m.cur);m.ans[m.cur]=perm[+a];m.state=states.ACTIVE;setSession('mocktest',m);redraw()}
 export const mockGo=i=>{const m=mk();m.cur=+i;setSession('mocktest',m);redraw()};
 export const mockPrev=()=>{const m=mk();m.cur=Math.max(0,m.cur-1);setSession('mocktest',m);redraw()};
@@ -436,7 +437,7 @@ async function finalizeMock(m){
     await writeProgress(nextProgress);
     ctx.progress=nextProgress;ctx.stats=stats(ctx.progress);
     m.elapsedMs=durationSec*1000;m.startedAt=0;m.ph='review';m.cur=0;m.state=states.COMPLETED;
-    setSession('mocktest',m);redraw();
+    setSession('mocktest',m);buddyEvent('mock_submit',{good,total:qs.length});redraw();
   }catch(e){
     toast({type:'error',title:'Không thể lưu kết quả',msg:(e?.message||'Lỗi ghi dữ liệu')+' — Bạn có thể thử lại.'});
     redraw();

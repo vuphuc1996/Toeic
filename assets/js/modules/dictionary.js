@@ -6,6 +6,7 @@ import {toast} from '../ui/toast.js';
 import {manifest,letterList,categories,letterWords,relatedTerms,academicVocab} from '../data/loader.js';
 import {markSeen,writeProgress,stats} from '../data/progress.js';
 import {head,chips,empty,loading,badData,detailCard,wordListItem} from './shared.js';
+import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
 
 const PAGE=30;
@@ -91,7 +92,7 @@ ${chips('Kho từ',['TOEIC Chính','Học thuật C1-C2','Thuật ngữ liên qu
 <div class="row sp" style="gap:10px;align-items:stretch">
   <input class="field grow" type="search" name="dq" data-in="dict" value="${esc(D.query)}" aria-label="Tra từ vựng" placeholder="Nhập từ hoặc nghĩa tiếng Việt…">
 </div>
-${D.tab==='main'?`<details class="filter-box" ${D.filterOpen?'open':''}><summary><span>Bộ lọc: Chữ ${esc(D.letter)} · ${esc(D.topic)} · ${esc(D.pos==='Tất cả'?'Tất cả loại':POS_LABELS[D.pos])} · ${esc(D.cefr)}</span><span class="badge">Mở / Thu gọn</span></summary><div class="stack" style="gap:10px">${azChips}
+${D.tab==='main'?`<details class="filter-box" ${D.filterOpen?'open':''}><summary class="filter-summary"><span class="filter-summary-text">Bộ lọc: Chữ ${esc(D.letter)} · ${esc(D.topic)} · ${esc(D.pos==='Tất cả'?'Tất cả loại':POS_LABELS[D.pos])} · ${esc(D.cefr)}</span><span class="filter-toggle-pill" aria-hidden="true"><span>Mở / Thu gọn</span><svg class="filter-chev" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg></span></summary><div class="stack" style="gap:10px">${azChips}
 <label class="row" style="gap:8px"><span class="sm mut" style="flex:none">Chủ đề</span><select class="field grow" data-ch="dtopic" aria-label="Chủ đề">${topicOptions.map(t=>`<option value="${esc(t)}" ${t===D.topic?'selected':''}>${esc(t)}</option>`).join('')}</select></label>
 <div class="row sp" style="gap:12px">${chips('Từ loại',POS_OPTS.map(p=>p==='Tất cả'?'Tất cả':POS_LABELS[p]),D.pos==='Tất cả'?'Tất cả':POS_LABELS[D.pos],'dpos')}${chips('Trình độ CEFR',CEFR_OPTS,D.cefr,'dcefr')}</div></div></details>`:''}
 <div class="dict-split">
@@ -113,6 +114,7 @@ export function dictPick(id){
   const w=(D.tab==='acad'?D.acad:D.words).find(x=>x.id===id);
   if(!w)return;
   D.opened=w;
+  buddyEvent('dict_pick',w);
   if(ctx.cur==='dictionary'&&matchMedia('(min-width:768px)').matches)redraw();else go('word');
 }
 export function dictFilterToggle(open){D.filterOpen=!!open}

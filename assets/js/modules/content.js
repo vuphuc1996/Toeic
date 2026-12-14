@@ -7,6 +7,7 @@ import {modal} from '../ui/dialog.js';
 import {grammarLessons,listeningLibrary,readingLibraryActive,irregularVerbs,speakingBank,writingPrompts,placementDiagnostic,loadJSON} from '../data/loader.js';
 import {writeProgress,stats} from '../data/progress.js';
 import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel} from './shared.js';
+import {buddyEvent} from '../ui/buddy.js';
 import {getSession,setSession,states} from './sessions.js';
 import {ctx,redraw} from './screens.js';
 
@@ -34,7 +35,18 @@ function partLabel(p){
   const k=String(p||'').trim();
   return PART_MAP[k.toLowerCase()]||posLabel(k)||k;
 }
-const FORMULA_TOK_RE=/\b(?:S|V|O|N|Adj|Adv|Prep|Conj|Modal|V-ing|V-ed|V3|to V|had|have|has|will|be|been)\b|[+→=]/g;
+const FORMULA_TOK_RE=/\([^()\n]{1,42}\)|\b(?:S1|S2|Subject|Plural subject|Singular subject|Linking verb|Uncountable Noun|Modifier Noun|Main Noun|V\(bare\)|V\(s\/es\)|V-ing|V-ed|to V|V0|V1|V2|V3|Verb|Object|Noun|Adjective|Adverb|Determiner|Wh-word|Aux|Modal|Prep|Conj|Adj|Adv|S|V|O|N1|N2|N|had been|will have|will be|have\/has|do\/does|am\/is\/are|did|will|had|have|has|be|been)\b|->|[+→≠=/]/gi;
+function gfTokenClass(tok){
+  if(/^\(/.test(tok))return 'gf-opt';
+  if(/^(?:\+|→|->|≠|=|\/)$/.test(tok))return 'gf-op';
+  const low=tok.toLowerCase();
+  if(/^(?:s|s1|s2|subject|plural subject|singular subject)$/.test(low))return 'gf-tok gf-s';
+  if(/^(?:v|v0|v1|v2|v3|v-ing|v-ed|v\(bare\)|v\(s\/es\)|to v|verb|linking verb|aux|modal|had been|will have|will be|have\/has|do\/does|am\/is\/are|did|will|had|have|has|be|been)$/.test(low))return 'gf-tok gf-v';
+  if(/^(?:o|object|n|n1|n2|noun|main noun|modifier noun|uncountable noun)$/.test(low))return 'gf-tok gf-n';
+  if(/^(?:adj|adjective)$/.test(low))return 'gf-tok gf-adj';
+  if(/^(?:adv|adverb)$/.test(low))return 'gf-tok gf-adv';
+  return 'gf-tok gf-prep';
+}
 function hlFormula(txt){
   const raw=String(txt||'');
   let out='',last=0;
@@ -42,12 +54,44 @@ function hlFormula(txt){
   for(const m of raw.matchAll(FORMULA_TOK_RE)){
     const idx=m.index??0,tok=m[0];
     if(idx>last)out+=esc(raw.slice(last,idx));
-    const cls=/^[+→=]$/.test(tok)?'hl-cue':'hl-pos';
-    out+=`<span class="${cls}">${esc(tok)}</span>`;
+    const display=tok==='->'?'→':tok;
+    out+=`<span class="${gfTokenClass(tok)}">${esc(display)}</span>`;
     last=idx+tok.length;
   }
   if(last<raw.length)out+=esc(raw.slice(last));
   return out;
+}
+function renderGrammarFormulaBlock(formula){
+  const raw=String(formula||'').trim();
+  if(!raw)return '';
+  const parts=raw.split(/\s*[·|]\s*/).map(s=>s.trim()).filter(Boolean);
+  const title=parts.length>1?'Các cấu trúc trong bài':'Công thức chính';
+  const rows=parts.map((part,idx)=>{
+    const colon=part.match(/^([^:]{1,26}):\s*(.+)$/);
+    const lbl=colon?colon[1].trim():'';
+    const body=colon?colon[2].trim():part;
+    return `<div class="gf-item">${parts.length>1?`<span class="gf-idx" aria-hidden="true">${idx+1}</span>`:''}<div class="gf-body">${lbl?`<span class="gf-label">${esc(lbl)}</span>`:''}<code class="gf-expr">${hlFormula(body)}</code></div></div>`;
+  }).join('');
+  return `<div class="gf-wrap">
+    <div class="row sp" style="margin-bottom:6px"><h3>${title}</h3>${parts.length>1?`<span class="badge">${parts.length} cấu trúc</span>`:''}</div>
+    <div class="gf-list">${rows}</div>
+    <details class="gf-legend-box">
+      <summary>Chú giải ký hiệu &amp; từ loại</summary>
+      <div class="gf-glossary">
+        <span><b class="gf-tok gf-s">S</b> Chủ ngữ</span>
+        <span><b class="gf-tok gf-v">V</b> Động từ (V0/V1 nguyên mẫu · V2 quá khứ · V3 phân từ · to V / V-ing)</span>
+        <span><b class="gf-tok gf-n">O / N</b> Tân ngữ / Danh từ</span>
+        <span><b class="gf-tok gf-adj">Adj</b> Tính từ</span>
+        <span><b class="gf-tok gf-adv">Adv</b> Trạng từ</span>
+        <span><b class="gf-tok gf-prep">Prep / Conj</b> Giới từ / Liên từ</span>
+        <span><b class="gf-op">+</b> Kết hợp thành phần</span>
+        <span><b class="gf-opt">( )</b> Thành phần tùy chọn</span>
+        <span><b class="gf-op">/</b> Chọn 1 trong các dạng</span>
+        <span><b class="gf-op">→</b> Suy ra / chuyển sang</span>
+        <span><b class="gf-op">≠</b> Không dùng / phân biệt</span>
+      </div>
+    </details>
+  </div>`;
 }
 function hlPartCls(part){
   const p=String(part||'').toLowerCase();
@@ -254,7 +298,7 @@ function grammarCard(l){
   return `<article class="card stack" ${st.attr}><div class="row sp"><span class="badge">${esc(GCAT[l.category]||l.category||'')} · ${esc(l.level||'')}</span>${st.badge}</div><h2 class="wrap">${esc(l.title)}</h2>
   <p class="mut wrap">${esc(l.summary||'')}</p>
   <div class="hl-legend sm"><span class="hl-pill hl-cue">Nhận biết</span><span class="hl-pill hl-scope">Phạm vi / Tính từ</span><span class="hl-pill hl-pos">Từ loại / Cấu trúc</span><span class="hl-pill hl-ok">Động từ / Phù hợp</span></div>
-  ${l.formula?`<div><h3>Công thức</h3><div class="hl-formula">${hlFormula(l.formula)}</div></div>`:''}
+  ${l.formula?renderGrammarFormulaBlock(l.formula):''}
   ${l.explanation?`<div><h3>Giải thích</h3><p class="wrap sm" style="line-height:1.65">${hlText(l.explanation)}</p></div>`:''}
   ${(l.examples||[]).length?`<div><h3>Ví dụ &amp; Phân tích</h3>${l.examples.slice(0,5).map(e=>`<div style="margin-top:10px"><p class="wrap"><b>${esc(e.en)}</b></p><p class="mut sm wrap">${esc(e.vi)}</p>${(e.breakdown||[]).length?`<div class="hl-bd-list">${e.breakdown.map(b=>`<span class="hl-pill ${hlPartCls(b.part)}">${esc(partLabel(b.part))}: ${esc(b.text)} = ${esc(b.meaning)}</span>`).join('')}</div>`:''}</div>`).join('')}</div>`:''}
   ${renderGrammarQuiz(l)}
@@ -272,6 +316,8 @@ function openGrammarModal(id){
     if(act==='gans'){
       const [lid,qi,ci]=String(arg).split(':');
       G.ans[lid+':'+qi]=Number(ci);
+      const q=l?.questions?.[+qi]||l?.exercises?.[+qi];
+      if(q&&typeof q.answerIndex==='number')buddyEvent(Number(ci)===q.answerIndex?'right':'wrong');
       const box=dlg.querySelector('#gram-quiz');
       if(box){box.outerHTML=renderGrammarQuiz(l);dlg.querySelector(`[data-act="gans"][data-arg="${CSS.escape(arg)}"]`)?.focus?.({preventScroll:true})}
     }else if(act==='gdone'){
@@ -298,7 +344,15 @@ export function grammarCategory(v){G.cat=v==='Tất cả'?'Tất cả':(GCAT_REV
 export const grammarCat=grammarCategory;
 export function grammarQuery(v){G.q=v;const el=ctx.view?.querySelector('#gres');if(el&&ctx.cur==='grammar'&&G.ready){el.innerHTML=G.tab==='verbs'?renderVerbsList():renderLessonsList(grammarFiltered());return}redraw()}
 export function grammarClear(){G.q='';G.cat='Tất cả';redraw()}
-export function grammarAns(arg){const [id,qi,ci]=String(arg).split(':');G.ans[id+':'+qi]=Number(ci);const box=ctx.view?.querySelector('#gram-quiz');const l=G.lessons.find(x=>x.id===id);if(box&&l&&ctx.cur==='grammar'){box.outerHTML=renderGrammarQuiz(l);const btn=ctx.view?.querySelector(`[data-act="gans"][data-arg="${CSS.escape(arg)}"]`);btn?.focus?.({preventScroll:true});return}redraw()}
+export function grammarAns(arg){
+  const [id,qi,ci]=String(arg).split(':');
+  G.ans[id+':'+qi]=Number(ci);
+  const l=G.lessons.find(x=>x.id===id);
+  const q=(l?.questions||l?.exercises||[])[+qi];
+  if(q&&typeof q.answerIndex==='number')buddyEvent(Number(ci)===q.answerIndex?'right':'wrong');
+  const box=ctx.view?.querySelector('#gram-quiz');
+  if(box&&l&&ctx.cur==='grammar'){box.outerHTML=renderGrammarQuiz(l);const btn=ctx.view?.querySelector(`[data-act="gans"][data-arg="${CSS.escape(arg)}"]`);btn?.focus?.({preventScroll:true});return}redraw();
+}
 export function grammarDone(){
   const id=G.sel;
   if(!id)return null;
@@ -314,6 +368,7 @@ export function grammarDone(){
   }else{
     delete ctx.progress.grammarScore[id];
   }
+  buddyEvent('grammar_done');
   return id;
 }
 
@@ -355,9 +410,9 @@ reg('listening',{title:'Nghe hiểu',render:()=>{
     <div class="rd-tabs">${chips('Chế độ xem nghe',['Bài nghe','Câu hỏi'],L.viewTab==='questions'?'Câu hỏi':'Bài nghe','ltab')}</div>
     <div class="read-split">
       <section class="card stack wrap scroll-pane" ${st.attr} ${L.viewTab==='questions'?'data-rd-hide="mobile"':''} aria-label="Trình phát"><div class="row sp"><div class="grow"><span class="sm mut" style="display:block">Chủ đề: <b>${esc(listeningTopicLabel(it.topic))}</b></span>${(it.part!=='Part 1'||L.confirmed||!!ctx.progress?.listeningDone?.[it.id])?`<h3 class="wrap">${esc(it.title)}</h3>`:`<h3 class="wrap">${esc(listeningTopicLabel(it.topic))} · ${esc(it.part)} (#${L.idx+1})</h3>`}</div><div class="row"><span class="badge">${esc(it.level||'')}</span>${st.badge}</div></div>
-      ${dir?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions &amp; Example (${esc(it.part)})</summary><p class="wrap sm" style="margin-top:6px">${esc(dir.en)}</p>${dir.example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(dir.example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(dir.vi)}</p></details>`:''}
+      ${dir?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions &amp; Example (${esc(it.part)}) · Xem văn bản</summary><p class="wrap sm" style="margin-top:6px">${esc(dir.en)}</p>${dir.example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(dir.example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(dir.vi)}</p></details>`:''}
       ${img}
-      <div class="row"><button class="btn p" data-act="lplay" aria-pressed="${L.playing}">${L.playing?'■ Dừng':'▶ Phát'}</button><button class="btn" data-act="ldir" aria-pressed="${L.directions}">Directions: ${L.directions?'Bật':'Tắt'}</button><button class="btn" data-act="ai" data-arg="listening">✨ Hỏi Google AI</button></div>
+      <div class="row"><button class="btn p" data-act="lplay" aria-pressed="${L.playing}">${L.playing?'■ Dừng':'▶ Phát'}</button><button class="btn" data-act="ldir" aria-pressed="${L.directions}">Audio Directions: ${L.directions?'Bật':'Tắt'}</button><button class="btn" data-act="ai" data-arg="listening">✨ Hỏi Google AI</button></div>
       <div><div class="sm mut" style="margin-bottom:6px">Tốc độ đọc</div>${chips('Tốc độ',['0.8×','1×','1.2×'],L.rate+'×','lrate')}</div>
       ${L.confirmed?`<details open><summary class="btn" style="display:inline-flex">Transcript &amp; dịch nghĩa từng câu</summary><div class="stack sm" style="gap:7px;margin-top:10px">${segs.map((s,i)=>`<div class="stack item" style="gap:4px;cursor:default"><b class="sm">${esc(s.speaker||'')}</b><span class="wrap">${esc(s.text)}</span>${transList[i]?`<small class="mut wrap">${esc(transList[i])}</small>`:''}</div>`).join('')}</div></details>`:`<p class="sm mut">Nghe 1 lượt từ đầu đến hết bài (gồm Directions &amp; các lựa chọn nếu có). Transcript và bản dịch mở sau khi nộp bài.</p>`}</section>
       <div class="pane-sticky" ${L.viewTab==='player'?'data-rd-hide="mobile"':''}>${listeningQ(it)}</div>
@@ -396,6 +451,7 @@ function listeningReadOne(text,lang='en-US'){stopSpeak();L.playing=false;redraw(
 export function listeningPlay(){
  const it=currentListening();if(!it)return;
  if(L.playing){stopSpeak();L.playing=false;redraw();return}
+ buddyEvent('listening_play');
  listeningQueue(buildListeningAudioParts(it,{includeDirections:L.directions,includeExample:true,includeQuestions:true}));
 }
 export function listeningDir(){L.directions=!L.directions;redraw()}
@@ -425,8 +481,10 @@ export async function listeningConfirm(){
   ctx.progress.listeningDone=ctx.progress.listeningDone||{};
   ctx.progress.listeningDone[it.id]=Date.now();
   ctx.progress.listeningScore=ctx.progress.listeningScore||{};
-  ctx.progress.listeningScore[it.id]=qs.length?{correct:qs.filter((q,i)=>L.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
+  const sc=qs.length?{correct:qs.filter((q,i)=>L.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
+  ctx.progress.listeningScore[it.id]=sc;
   await writeProgress(ctx.progress);
+  buddyEvent('listening_done',sc);
   redraw();
 }
 export const listeningStop=()=>{stopSpeak();L.playing=false};
@@ -438,6 +496,24 @@ export async function readingLoad(){
   try{RD.items=await readingLibraryActive();RD.ready=true}catch(e){RD.err=String(e?.message||e);RD.ready=false}
 }
 const readingFiltered=()=>(RD.items||[]).filter(x=>(x.part||'Part 6')===RD.part&&(RD.todo!=='Chưa làm'||!ctx.progress?.readingDone?.[x.id]));
+function renderReadingPassageText(rawText, it){
+  const text=String(rawText||'');
+  if(it?.part!=='Part 6')return esc(text);
+  const qs=it.questions||[];
+  const chunks=text.split(/(\[\d+\])/g);
+  return chunks.map(ch=>{
+    const m=ch.match(/^\[(\d+)\]$/);
+    if(!m)return esc(ch);
+    const n=Number(m[1]),qi=n-1,q=qs[qi];
+    if(!q||qi<0||qi>=qs.length)return esc(ch);
+    const active=RD.qi===qi,ans=RD.answered[qi]!==undefined,rev=RD.confirmed;
+    const stCls=rev?(RD.answered[qi]===q.answerIndex?'ok':'bad'):(ans?'done':'');
+    return `<button type="button" class="rd-blank ${stCls} ${active?'active':''}" data-act="rdqi" data-arg="${qi}" data-from="passage" aria-pressed="${active}" aria-label="Chỗ trống ${n}${ans?' (đã chọn)':''}">[${n}]</button>`;
+  }).join('');
+}
+function renderReadingArticle(it, st){
+  return `<article id="rd-passage" class="card prose wrap scroll-pane" ${st.attr} ${RD.viewTab==='questions'?'data-rd-hide="mobile"':''}><div class="row sp"><h3 class="wrap">${esc(it.title)}</h3><div class="row">${st.badge}<button class="btn sm" data-act="ai" data-arg="reading">✨ Hỏi Google AI</button></div></div>${it.part==='Part 6'?`<p class="sm mut">Chạm vào dấu chỗ trống <b>[1]–[4]</b> trong bài để nhảy thẳng tới câu hỏi tương ứng.</p>`:''}${(it.documents||[]).length?it.documents.map((d,i)=>`<div style="margin-top:10px"><p class="sm mut">${esc(d.label||d.type||'')}</p><div class="row sp"><p style="white-space:pre-line" class="wrap grow">${renderReadingPassageText(d.text||d.content||'',it)}</p></div></div>`).join(''):it.passage?`<div class="row sp"><p style="white-space:pre-line;margin-top:10px" class="grow">${renderReadingPassageText(it.passage,it)}</p></div>`:''}${it.translation?`<details><summary class="btn sm" style="display:inline-flex;margin-top:10px">Xem dịch tham khảo</summary><p class="mut sm" style="white-space:pre-line;margin-top:8px">${esc(it.translation)}</p></details>`:''}</article>`;
+}
 reg('reading',{title:'Đọc hiểu',render:()=>{
   if(RD.err)return `${head('Đọc hiểu','Đọc bài khóa và trả lời câu hỏi.')}${badData('Không tải được thư viện đọc.',RD.err)}`;
   if(!RD.ready)return `${head('Đọc hiểu','Đọc bài khóa và trả lời câu hỏi.')}${loading('Đang nạp bài đọc…')}`;
@@ -451,7 +527,7 @@ reg('reading',{title:'Đọc hiểu',render:()=>{
     ${it?`<div class="row sp"><button class="btn" data-act="rdprev" ${RD.idx?'':'disabled'}>← Bài trước</button><select class="field" style="width:auto;max-width:260px" data-ch="rdjump" aria-label="Chọn nhanh bài đọc">${items.map((x,i)=>{const xst=lessonStatus(ctx.progress?.readingDone,ctx.progress?.readingScore,x.id);return `<option value="${i}" ${i===RD.idx?'selected':''}>${xst.mark}${i+1}. ${esc((x.title||x.id).slice(0,34))}</option>`}).join('')}</select><button class="btn" data-act="rdnext" ${RD.idx<items.length-1?'':'disabled'}>Bài sau →</button></div>
     <div class="rd-tabs">${chips('Chế độ xem đọc',['Bài đọc','Câu hỏi'],RD.viewTab==='questions'?'Câu hỏi':'Bài đọc','rdtab')}</div>
     <div class="read-split">
-      <article class="card prose wrap scroll-pane" ${st.attr} ${RD.viewTab==='questions'?'data-rd-hide="mobile"':''}><div class="row sp"><h3 class="wrap">${esc(it.title)}</h3><div class="row">${st.badge}<button class="btn sm" data-act="ai" data-arg="reading">✨ Hỏi Google AI</button></div></div>${(it.documents||[]).length?it.documents.map((d,i)=>`<div style="margin-top:10px"><p class="sm mut">${esc(d.label||d.type||'')}</p><div class="row sp"><p style="white-space:pre-line" class="wrap grow">${esc(d.text||d.content||'')}</p></div></div>`).join(''):it.passage?`<div class="row sp"><p style="white-space:pre-line;margin-top:10px" class="grow">${esc(it.passage)}</p></div>`:''}${it.translation?`<details><summary class="btn sm" style="display:inline-flex;margin-top:10px">Xem dịch tham khảo</summary><p class="mut sm" style="white-space:pre-line;margin-top:8px">${esc(it.translation)}</p></details>`:''}</article>
+      ${renderReadingArticle(it,st)}
       <div class="pane-sticky" ${RD.viewTab==='passage'?'data-rd-hide="mobile"':''}>${readingQ(it)}</div>
     </div>`:empty('Không có bài đọc ở mục này','Chọn Part hoặc trạng thái khác.')}
   </div>`;
@@ -468,13 +544,42 @@ function readingQ(it){
     <div class="row">${rev?'':`<button class="btn p" data-act="rdconfirm" ${ansCount?'':'disabled'}>Nộp bài (${ansCount}/${qs.length} câu)</button>`}<button class="btn" data-act="rdnqi" ${RD.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
     <p class="sm mut">Đáp án và giải thích chỉ mở sau khi nộp toàn bộ bài đọc.</p></section>`;
 }
+function syncPart6Blanks(it){
+  const art=ctx.view?.querySelector('#rd-passage');
+  if(!art||!it||it.part!=='Part 6')return;
+  const qs=it.questions||[];
+  art.querySelectorAll('.rd-blank').forEach(btn=>{
+    const qi=Number(btn.dataset.arg);
+    const q=qs[qi];
+    const active=RD.qi===qi,ans=RD.answered[qi]!==undefined,rev=RD.confirmed;
+    btn.classList.toggle('active',active);
+    btn.classList.toggle('done',!rev&&ans);
+    btn.classList.toggle('ok',rev&&q&&RD.answered[qi]===q.answerIndex);
+    btn.classList.toggle('bad',rev&&(!q||RD.answered[qi]!==q.answerIndex));
+    btn.setAttribute('aria-pressed',String(active));
+  });
+}
 export const readingTodo=v=>{stopSpeak();RD.todo=v;RD.idx=0;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
 export const readingPart=v=>{stopSpeak();RD.part=v;RD.idx=0;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
 export const readingJump=i=>{stopSpeak();RD.idx=Math.max(0,+i||0);RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
 export const readingNav=d=>{stopSpeak();RD.idx+=d;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
-export const readingAns=a=>{RD.answered[RD.qi]=+a;const el=ctx.view?.querySelector('#rd-q');const it=currentReading();if(el&&it&&ctx.cur==='reading'){el.outerHTML=readingQ(it);ctx.view?.querySelector(`[data-act="rdans"][data-arg="${CSS.escape(String(a))}"]`)?.focus?.({preventScroll:true});return}redraw()};
+export const readingAns=a=>{RD.answered[RD.qi]=+a;const el=ctx.view?.querySelector('#rd-q');const it=currentReading();if(el&&it&&ctx.cur==='reading'){el.outerHTML=readingQ(it);syncPart6Blanks(it);ctx.view?.querySelector(`[data-act="rdans"][data-arg="${CSS.escape(String(a))}"]`)?.focus?.({preventScroll:true});return}redraw()};
 export const readingNextQi=()=>{const qs=currentReading()?.questions||[];if(RD.qi<qs.length-1)readingQi(RD.qi+1)};
-export const readingQi=i=>{RD.qi=+i;const el=ctx.view?.querySelector('#rd-q');const it=currentReading();if(el&&it&&ctx.cur==='reading'){el.outerHTML=readingQ(it);ctx.view?.querySelector(`[data-act="rdqi"][data-arg="${CSS.escape(String(i))}"]`)?.focus?.({preventScroll:true});return}redraw()};
+export const readingQi=(i,btn)=>{
+  RD.qi=+i;
+  if(btn?.dataset?.from==='passage'&&typeof matchMedia==='function'&&matchMedia('(max-width: 899.98px)').matches){
+    RD.viewTab='questions';redraw();return;
+  }
+  const el=ctx.view?.querySelector('#rd-q');const it=currentReading();
+  if(el&&it&&ctx.cur==='reading'){
+    el.outerHTML=readingQ(it);
+    syncPart6Blanks(it);
+    if(btn?.dataset?.from==='passage')btn.focus?.({preventScroll:true});
+    else ctx.view?.querySelector(`#rd-q [data-act="rdqi"][data-arg="${CSS.escape(String(i))}"]`)?.focus?.({preventScroll:true});
+    return;
+  }
+  redraw();
+};
 export const readingTab=v=>{RD.viewTab=v.includes('Câu hỏi')?'questions':'passage';redraw()};
 export async function readingConfirm(){
   const it=currentReading();if(!it)return;
@@ -487,8 +592,10 @@ export async function readingConfirm(){
   ctx.progress.readingDone=ctx.progress.readingDone||{};
   ctx.progress.readingDone[it.id]=Date.now();
   ctx.progress.readingScore=ctx.progress.readingScore||{};
-  ctx.progress.readingScore[it.id]=qs.length?{correct:qs.filter((q,i)=>RD.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
+  const sc=qs.length?{correct:qs.filter((q,i)=>RD.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
+  ctx.progress.readingScore[it.id]=sc;
   await writeProgress(ctx.progress);
+  buddyEvent('reading_done',sc);
   redraw();
 }
 const currentReading=()=>readingFiltered()[RD.idx];
