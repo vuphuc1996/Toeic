@@ -33,6 +33,9 @@ export function initBuddy(){
     }
   }).catch(()=>{});
   const resolveReply=t=>{
+    if(/bạn là ai|ai (tạo|làm ra|phát triển)|tác giả|who (are you|made)/i.test(t)){
+      return 'Mình là Robot Buddy của TOEIC Dictionary &amp; Workspace, do Vũ Nguyễn Hoàng Phúc phát triển.';
+    }
     const low=t.toLowerCase();
     const faqHit=(rLib?.faq||[]).find(f=>(f.keywords||[]).some(kw=>low.includes(String(kw).toLowerCase())));
     const k=KB.find(r=>r[0].test(t));

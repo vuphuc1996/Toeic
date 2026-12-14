@@ -253,7 +253,7 @@ export async function listeningConfirm(){
 export const listeningStop=()=>{stopSpeak();L.playing=false};
 
 /* ================= Reading — 149 active passages (Parts 6-7 + active) ================= */
-const RD={part:'Part 6',todo:'Tất cả',idx:0,qi:0,answered:{},confirmed:false,items:null,ready:false,err:null};
+const RD={part:'Part 6',todo:'Tất cả',idx:0,qi:0,answered:{},confirmed:false,viewTab:'passage',items:null,ready:false,err:null};
 export async function readingLoad(){
   RD.ready=false;RD.err=null;
   try{RD.items=await readingLibraryActive();RD.ready=true}catch(e){RD.err=String(e?.message||e);RD.ready=false}
@@ -270,20 +270,24 @@ reg('reading',{title:'Đọc hiểu',render:()=>{
   <div class="stack">
     <div class="row sp">${chips('Part đọc',['Part 6','Part 7'],RD.part,'rpart')}${chips('Trạng thái',['Tất cả','Chưa làm'],RD.todo,'rdtodo')}</div>
     ${it?`<div class="row sp"><button class="btn" data-act="rdprev" ${RD.idx?'':'disabled'}>← Bài trước</button><select class="field" style="width:auto;max-width:260px" data-ch="rdjump" aria-label="Chọn nhanh bài đọc">${items.map((x,i)=>{const xst=lessonStatus(ctx.progress?.readingDone,ctx.progress?.readingScore,x.id);return `<option value="${i}" ${i===RD.idx?'selected':''}>${xst.mark}${i+1}. ${esc((x.title||x.id).slice(0,34))}</option>`}).join('')}</select><button class="btn" data-act="rdnext" ${RD.idx<items.length-1?'':'disabled'}>Bài sau →</button></div>
-    <article class="card prose wrap" ${st.attr}><div class="row sp"><h3 class="wrap">${esc(it.title)}</h3><div class="row">${st.badge}<button class="btn sm" data-act="rdtitle">🔊 Nghe tiêu đề</button><button class="btn sm" data-act="ai" data-arg="reading">✨ Hỏi Google AI</button></div></div>${(it.documents||[]).length?it.documents.map((d,i)=>`<div style="margin-top:10px"><p class="sm mut">${esc(d.label||d.type||'')}</p><div class="row sp"><p style="white-space:pre-line" class="wrap grow">${esc(d.text||d.content||'')}</p><button class="btn sm" data-act="rddoc" data-arg="${i}">🔊 Nghe đoạn này</button></div></div>`).join(''):it.passage?`<div class="row sp"><p style="white-space:pre-line;margin-top:10px" class="grow">${esc(it.passage)}</p><button class="btn sm" data-act="rdpassage">🔊 Nghe bài đọc</button></div>`:''}${it.translation?`<details><summary class="btn sm" style="display:inline-flex;margin-top:10px">Xem dịch tham khảo</summary><p class="mut sm" style="white-space:pre-line;margin-top:8px">${esc(it.translation)}</p></details>`:''}</article>
-${readingQ(it)}`:empty('Không có bài đọc ở mục này','Chọn Part hoặc trạng thái khác.')}
+    <div class="rd-tabs">${chips('Chế độ xem đọc',['Bài đọc','Câu hỏi'],RD.viewTab==='questions'?'Câu hỏi':'Bài đọc','rdtab')}</div>
+    <div class="read-split">
+      <article class="card prose wrap scroll-pane" ${st.attr} ${RD.viewTab==='questions'?'data-rd-hide="mobile"':''}><div class="row sp"><h3 class="wrap">${esc(it.title)}</h3><div class="row">${st.badge}<button class="btn sm" data-act="rdtitle">🔊 Nghe tiêu đề</button><button class="btn sm" data-act="ai" data-arg="reading">✨ Hỏi Google AI</button></div></div>${(it.documents||[]).length?it.documents.map((d,i)=>`<div style="margin-top:10px"><p class="sm mut">${esc(d.label||d.type||'')}</p><div class="row sp"><p style="white-space:pre-line" class="wrap grow">${esc(d.text||d.content||'')}</p><button class="btn sm" data-act="rddoc" data-arg="${i}">🔊 Nghe đoạn này</button></div></div>`).join(''):it.passage?`<div class="row sp"><p style="white-space:pre-line;margin-top:10px" class="grow">${esc(it.passage)}</p><button class="btn sm" data-act="rdpassage">🔊 Nghe bài đọc</button></div>`:''}${it.translation?`<details><summary class="btn sm" style="display:inline-flex;margin-top:10px">Xem dịch tham khảo</summary><p class="mut sm" style="white-space:pre-line;margin-top:8px">${esc(it.translation)}</p></details>`:''}</article>
+      <div class="pane-sticky" ${RD.viewTab==='passage'?'data-rd-hide="mobile"':''}>${readingQ(it)}</div>
+    </div>`:empty('Không có bài đọc ở mục này','Chọn Part hoặc trạng thái khác.')}
   </div>`;
 }});
 function readingQ(it){
   const qs=it?.questions||[];if(!qs.length)return '';
   const q=qs[Math.min(RD.qi,qs.length-1)],rev=RD.confirmed,st=lessonStatus(ctx.progress?.readingDone,ctx.progress?.readingScore,it.id);
+  const ansCount=qs.filter((_,i)=>RD.answered[i]!==undefined).length;
   if(!q)return '';
   return `<section id="rd-q" class="card stack" ${st.attr} aria-label="Câu hỏi đọc"><div class="chips">${qs.map((_,i)=>`<button class="chip ${RD.answered[i]!==undefined?'done':''}" data-act="rdqi" data-arg="${i}" aria-pressed="${i===RD.qi}">Câu ${i+1}${RD.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
     <div class="row sp"><h3 class="wrap">${esc(q.question)}</h3><button class="btn sm" data-act="rdquestion">🔊 Nghe câu hỏi</button></div>
-    ${q.choices.map((o,i)=>rev?`<div class="row sp"><button class="opt grow ${i===q.answerIndex?'ok':i===RD.answered[RD.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===q.answerIndex?' ✓ Đáp án đúng':''}</span></button><button class="btn sm" data-act="rdchoice" data-arg="${i}">🔊</button></div>`:`<div class="row sp"><button class="opt grow ${RD.answered[RD.qi]===i?'sel':''}" data-act="rdans" data-arg="${i}" aria-pressed="${RD.answered[RD.qi]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}</span></button><button class="btn sm" data-act="rdchoice" data-arg="${i}">🔊</button></div>`).join('')}
+    ${q.choices.map((o,i)=>rev?`<div class="row sp"><button class="opt grow ${i===q.answerIndex?'ok':i===RD.answered[RD.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===q.answerIndex?' ✓ Đáp án đúng':i===RD.answered[RD.qi]?' ✕ Bạn chọn':''}</span></button><button class="btn sm" data-act="rdchoice" data-arg="${i}">🔊</button></div>`:`<div class="row sp"><button class="opt grow ${RD.answered[RD.qi]===i?'sel':''}" data-act="rdans" data-arg="${i}" aria-pressed="${RD.answered[RD.qi]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}</span></button><button class="btn sm" data-act="rdchoice" data-arg="${i}">🔊</button></div>`).join('')}
     ${rev?`<div class="card tint sm"><div class="row sp"><b>Giải thích</b><button class="btn sm" data-act="rdexplain">🔊 Nghe giải thích</button></div> ${esc(q.explanation||'')}</div>`:''}
-    <div class="row">${rev?'':`<button class="btn p" data-act="rdconfirm" ${RD.answered[RD.qi]===undefined?'disabled':''}>Kiểm tra đáp án</button>`}<button class="btn" data-act="rdnqi" ${RD.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
-    <p class="sm mut">Đáp án và giải thích chỉ mở sau khi bạn chọn và xác nhận.</p></section>`;
+    <div class="row">${rev?'':`<button class="btn p" data-act="rdconfirm" ${ansCount?'':'disabled'}>Nộp bài (${ansCount}/${qs.length} câu)</button>`}<button class="btn" data-act="rdnqi" ${RD.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
+    <p class="sm mut">Đáp án và giải thích chỉ mở sau khi nộp toàn bộ bài đọc.</p></section>`;
 }
 export const readingTodo=v=>{stopSpeak();RD.todo=v;RD.idx=0;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
 export const readingPart=v=>{stopSpeak();RD.part=v;RD.idx=0;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
@@ -291,16 +295,20 @@ export const readingJump=i=>{stopSpeak();RD.idx=Math.max(0,+i||0);RD.qi=0;RD.ans
 export const readingNav=d=>{stopSpeak();RD.idx+=d;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
 export const readingAns=a=>{RD.answered[RD.qi]=+a;const el=ctx.view?.querySelector('#rd-q');const it=currentReading();if(el&&it&&ctx.cur==='reading'){el.outerHTML=readingQ(it);ctx.view?.querySelector(`[data-act="rdans"][data-arg="${CSS.escape(String(a))}"]`)?.focus?.({preventScroll:true});return}redraw()};
 export const readingQi=i=>{RD.qi=+i;const el=ctx.view?.querySelector('#rd-q');const it=currentReading();if(el&&it&&ctx.cur==='reading'){el.outerHTML=readingQ(it);ctx.view?.querySelector(`[data-act="rdqi"][data-arg="${CSS.escape(String(i))}"]`)?.focus?.({preventScroll:true});return}redraw()};
+export const readingTab=v=>{RD.viewTab=v.includes('Câu hỏi')?'questions':'passage';redraw()};
 export async function readingConfirm(){
-  RD.confirmed=true;const it=currentReading();
-  if(it){
-    ctx.progress.readingDone=ctx.progress.readingDone||{};
-    ctx.progress.readingDone[it.id]=Date.now();
-    const qs=it.questions||[];
-    ctx.progress.readingScore=ctx.progress.readingScore||{};
-    ctx.progress.readingScore[it.id]=qs.length?{correct:qs.filter((q,i)=>RD.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
-    await writeProgress(ctx.progress);
+  const it=currentReading();if(!it)return;
+  const qs=it.questions||[],ansCount=qs.filter((_,i)=>RD.answered[i]!==undefined).length;
+  if(qs.length&&ansCount<qs.length){
+    const ok=await modal({title:'Nộp bài đọc?',html:`<p>Bạn mới trả lời <b>${ansCount}/${qs.length}</b> câu. Còn ${qs.length-ansCount} câu chưa trả lời sẽ tính là chưa đúng.</p>`,actions:[{t:'Làm tiếp',v:'no'},{t:'Nộp bài',v:'ok',k:'p'}]});
+    if(ok!=='ok')return;
   }
+  RD.confirmed=true;
+  ctx.progress.readingDone=ctx.progress.readingDone||{};
+  ctx.progress.readingDone[it.id]=Date.now();
+  ctx.progress.readingScore=ctx.progress.readingScore||{};
+  ctx.progress.readingScore[it.id]=qs.length?{correct:qs.filter((q,i)=>RD.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
+  await writeProgress(ctx.progress);
   redraw();
 }
 const currentReading=()=>readingFiltered()[RD.idx];

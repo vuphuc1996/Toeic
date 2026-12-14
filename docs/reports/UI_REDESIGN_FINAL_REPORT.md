@@ -36,3 +36,11 @@
 - **B1 (`assets/css/components.css`):** Cập nhật `.listening-image` thêm `height:auto;max-width:min(100%,560px);margin-inline:auto;` để khung ảnh co khớp đúng tỷ lệ `4:3` (`~328×246` ở `390px`, `560×420` ở `1366px`) không còn dải trống.
 - **B2 (`assets/css/ux-polish.css`):** Giữ nền màu trạng thái `[data-status=ok|warn|err]` khi mục danh sách đang có `aria-current="true"` (vẫn giữ viền trái xanh).
 - **Còn cần chạy trước khi commit:** `python3 qa/run_qa.py` đầy đủ viewport + offline tại `/Toeic/` và đo CLS/INP/FPS với CPU throttle 4x trên máy có Playwright Python.
+
+## 5. Cập nhật Vòng 4 (Tổng hợp bản 1 Claude & bản 2 ChatGPT)
+- **Nghe (`content.js`):** Ẩn `Từng lượt thoại` và `Transcript` trong lúc làm bài (chống lộ đáp án Part 1); nút `Nộp bài (X/N câu)` xác nhận toàn bộ bài trước khi mở lời thoại, bản dịch, giải thích và tô xanh/đỏ kèm `✓`/`✕`.
+- **Đọc (`content.js`, `components.css`):** Chia `.read-split` (`55%` bài đọc | `45%` câu hỏi) trên `>= 900px` với cuộn độc lập; trên `< 900px` dùng thanh chuyển `Bài đọc | Câu hỏi` (`.rd-tabs`); nút `Nộp bài (X/N câu)` áp dụng cho toàn bộ bài đọc.
+- **Thi thử L&R (`learn.js`, `screens.js`, `components.css`):** Tách `.mock-layout` (`70%` câu hỏi | `30%` bản đồ câu); tách `_transcript`, `_audioParts` và `_photo` khỏi `_context` ở cả `buildMockPool()` và `restoreMockPool()` để **không lộ transcript Listening** trước khi nộp, đồng thời phát TTS (`mplay`/`mstop`) và hiển thị ảnh Part 1 (`4:3`, `.listening-image`).
+- **Dashboard `.ring` & Rail (`components.css`, `layout.css`, `ux-polish.css`, `screens.js`, `app.js`):** Sửa `.ring svg` kích thước `100%` căn tâm chuẩn trong khung `clamp(104px, 28vw, 128px)` (hiển thị `x / 20 phút`), xếp dọc trên `< 480px`; rail thu gọn ẩn scrollbar, nút `48×48` và logo căn giữa, bổ sung `aria-label` + `title`.
+- **Từ điển 50/50 (`dictionary.js`, `components.css`):** Dùng `.dict-split` hai khung `50/50` cân bằng từ `>= 1100px`, đưa ô tìm kiếm và thanh lọc gọn (kèm hàng chữ cái `A–Z` cuộn ngang `.az-row`) lên phía trên hai cột.
+- **Footer & Robot Buddy (`app.js`, `buddy.js`):** Cập nhật ghi nhận tác giả Vũ Nguyễn Hoàng Phúc ở footer và luật trả lời trước FAQ trong `buddy.js` (không sửa `data/robot/**`).

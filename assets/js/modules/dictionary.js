@@ -83,17 +83,20 @@ function acadDetail(w){
 reg('dictionary',{title:'Từ điển TOEIC',render:()=>{
   const tabLabel=D.tab==='acad'?'Học thuật C1-C2':D.tab==='terms'?'Thuật ngữ liên quan':'TOEIC Chính';
   const sub=D.err?'Không tải được kho từ vựng.':D.totalWords?`${D.totalWords.toLocaleString('vi-VN')} mục từ chính · ${D.acad.length||100} học thuật · ${D.terms.length||815} thuật ngữ.`:'Đang tải kho từ vựng…';
+  const azChips=`<div class="az-row" role="group" aria-label="Chữ cái">${['Tất cả',...LETTERS].map(x=>`<button class="chip" aria-pressed="${x===D.letter}" data-act="dletter" data-arg="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
   return `${head('Từ điển TOEIC',sub)}
 <div class="stack">
 ${chips('Kho từ',['TOEIC Chính','Học thuật C1-C2','Thuật ngữ liên quan'],tabLabel,'dtab')}
-<div class="grid split"><div class="stack">
-<input class="field" type="search" name="dq" data-in="dict" value="${esc(D.query)}" aria-label="Tra từ vựng" placeholder="Nhập từ hoặc nghĩa tiếng Việt…">
-${D.tab==='main'?`<details class="filter-box" ${D.filterOpen?'open':''}><summary><span>Bộ lọc: Chữ ${esc(D.letter)} · ${esc(D.topic)} · ${esc(D.pos==='Tất cả'?'Tất cả loại':POS_LABELS[D.pos])} · ${esc(D.cefr)}</span><span class="badge">Mở / Thu gọn</span></summary><div class="stack" style="gap:10px">${chips('Chữ cái',['Tất cả',...LETTERS],D.letter,'dletter')}
+<div class="row sp" style="gap:10px;align-items:stretch">
+  <input class="field grow" type="search" name="dq" data-in="dict" value="${esc(D.query)}" aria-label="Tra từ vựng" placeholder="Nhập từ hoặc nghĩa tiếng Việt…">
+</div>
+${D.tab==='main'?`<details class="filter-box" ${D.filterOpen?'open':''}><summary><span>Bộ lọc: Chữ ${esc(D.letter)} · ${esc(D.topic)} · ${esc(D.pos==='Tất cả'?'Tất cả loại':POS_LABELS[D.pos])} · ${esc(D.cefr)}</span><span class="badge">Mở / Thu gọn</span></summary><div class="stack" style="gap:10px">${azChips}
 ${chips('Chủ đề',topicOptions,D.topic,'dtopic')}
-${chips('Từ loại',POS_OPTS.map(p=>p==='Tất cả'?'Tất cả':POS_LABELS[p]),D.pos==='Tất cả'?'Tất cả':POS_LABELS[D.pos],'dpos')}
-${chips('Trình độ CEFR',CEFR_OPTS,D.cefr,'dcefr')}</div></details>`:''}
-<div id="res" aria-live="polite">${D.err?badData('Không tải được kho từ vựng.',D.err):!D.ready?loading('Đang nạp dữ liệu…'):results()}</div>
-</div><div class="pane pane-sticky">${D.opened?(D.tab==='acad'&&!D.opened.senses?acadDetail(D.opened):detailCard(D.opened)):`<div class="empty card"><span class="ico">${icon('book2',18)}</span><b>Chọn một từ</b><p class="mut sm wrap">Nghĩa, phát âm, ví dụ và các cụm từ liên quan sẽ hiển thị tại đây.</p></div>`}</div></div></div>`;
+<div class="row sp" style="gap:12px">${chips('Từ loại',POS_OPTS.map(p=>p==='Tất cả'?'Tất cả':POS_LABELS[p]),D.pos==='Tất cả'?'Tất cả':POS_LABELS[D.pos],'dpos')}${chips('Trình độ CEFR',CEFR_OPTS,D.cefr,'dcefr')}</div></div></details>`:''}
+<div class="dict-split">
+  <div id="res" aria-live="polite">${D.err?badData('Không tải được kho từ vựng.',D.err):!D.ready?loading('Đang nạp dữ liệu…'):results()}</div>
+  <div class="pane pane-sticky">${D.opened?(D.tab==='acad'&&!D.opened.senses?acadDetail(D.opened):detailCard(D.opened)):`<div class="empty card"><span class="ico">${icon('book2',18)}</span><b>Chọn một từ</b><p class="mut sm wrap">Nghĩa, phát âm, ví dụ và các cụm từ liên quan sẽ hiển thị tại đây.</p></div>`}</div>
+</div></div>`;
 }});
 reg('word',{title:'Chi tiết từ vựng',render:()=>`${head('Chi tiết từ vựng','Nghĩa, phát âm và ví dụ trong ngữ cảnh.',`<a class="btn" href="#/dictionary">← Về Từ điển</a>`)}${D.opened?(D.opened.senses?detailCard(D.opened):acadDetail(D.opened)):empty('Chưa chọn từ','Hãy mở Từ điển và chọn một mục từ.')}`});
 export function dictTab(v){D.tab=v.includes('Học thuật')?'acad':v.includes('Thuật ngữ')?'terms':'main';D.page=0;D.opened=null;redraw()}

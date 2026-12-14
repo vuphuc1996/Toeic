@@ -8,7 +8,7 @@ import {modal} from '../ui/dialog.js';
 import {getSession,setSession,states} from './sessions.js';
 import {flashcardsPool,reviewQueue,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
 import {categories,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
-import {head,chips,bar,speakWord,stopSpeak,empty,badData,posLabel} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,badData,posLabel} from './shared.js';
 import {ctx,redraw} from './screens.js';
 
 /* ================= Flashcards — always 10 words per session ================= */
@@ -176,7 +176,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
       <div class="sm mut">Câu ${m.cur+1} / ${total} ${curQ._part?`· ${esc(curQ._part)}`:''}</div>
       ${curQ._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(curQ._context)}</p>`:''}
       <h3 class="wrap">${esc(curQ.sentence||curQ.question||'')}</h3>
-      ${permFor(curQ,m,m.cur).map((oi,di)=>`<button class="opt ${oi===curQ.answerIndex?'ok':oi===m.ans[m.cur]?'bad':''}" disabled aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(curQ.choices[oi])}${oi===curQ.answerIndex?' ✓ Đáp án đúng':''}</span></button>`).join('')}
+      ${permFor(curQ,m,m.cur).map((oi,di)=>`<button class="opt ${oi===curQ.answerIndex?'ok':oi===m.ans[m.cur]?'bad':''}" disabled aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(curQ.choices[oi])}${oi===curQ.answerIndex?' ✓ Đáp án đúng':oi===m.ans[m.cur]?' ✕ Bạn chọn':''}</span></button>`).join('')}
       <div class="card tint sm"><b>Giải thích</b> ${esc(curQ.explanation||'')}</div>
       <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button></div>
     </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="qmap">${qMap(m,slice,total,rev)}</div><button class="btn" data-act="mreset">Làm bài mới</button></section></div>`;
@@ -189,9 +189,9 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   return `${head('Thi thử TOEIC',`Đã trả lời ${nAns}/${total} · đáp án chỉ hiện sau khi bạn nộp và xác nhận.`)}
   <div class="stack">
   ${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}
-  <div class="grid split"><section class="card q">
+  <div class="mock-layout"><section class="card q">
     <div class="sm mut">Câu ${m.cur+1} / ${total} ${q._part?`· ${esc(q._part)}`:''} ${m.marked[m.cur]?'· <span class="badge">Đánh dấu xem lại</span>':''}</div>
-    ${q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:''}
+    ${q._sec==='L'?`${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._audioParts||[]).length?`<div class="row"><button class="btn" data-act="mplay">${icon('lis',17,'currentColor')} Nghe đoạn audio</button><button class="btn" data-act="mstop">■ Dừng</button></div>`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
     <h3 class="wrap">${esc(q.sentence||q.question||'')}</h3>
     ${permFor(q,m,m.cur).map((oi,di)=>`<button class="opt ${m.ans[m.cur]===oi?'sel':''}" data-act="ans" data-arg="${di}" aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(q.choices[oi])}</span></button>`).join('')}
     <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button><button class="btn ${m.marked[m.cur]?'p':''}" data-act="mmark" style="margin-left:auto">${m.marked[m.cur]?'Bỏ đánh dấu':'Đánh dấu xem lại'}</button></div>
@@ -213,9 +213,10 @@ async function buildMockPool(mode){
     const lPool=[];
     for(const it of lis){
       const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
+      const audioParts=(it.segments||[]).flatMap(s=>String(s.text||'').split(/(?<=[.!?])\s+/).filter(Boolean));
       for(const q of (it.questions||[])){
         if(q.mockEligible===false)continue;
-        lPool.push({...q,_sec:'L',_part:it.part,_context:ctxTxt});
+        lPool.push({...q,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_audioParts:audioParts,_transcript:ctxTxt});
       }
     }
     const rPool=[];
@@ -254,7 +255,8 @@ async function restoreMockPool(saved){
   for(const q of p5)if(q.id)byId.set(q.id,{...q,_sec:'R',_part:'Part 5'});
   for(const it of lis){
     const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
-    for(const q of (it.questions||[]))if(q.id)byId.set(q.id,{...q,_sec:'L',_part:it.part,_context:ctxTxt});
+    const audioParts=(it.segments||[]).flatMap(s=>String(s.text||'').split(/(?<=[.!?])\s+/).filter(Boolean));
+    for(const q of (it.questions||[]))if(q.id)byId.set(q.id,{...q,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_audioParts:audioParts,_transcript:ctxTxt});
   }
   for(const it of rds){
     const ctxTxt=it.passage||(it.documents||[]).map(d=>d.text||d.content||'').join('\n\n');
@@ -308,6 +310,8 @@ export async function mockConfirm(){
   }
 }
 export function mockReset(){mockMode(mk().mode||'part5')}
+export function mockPlay(){const m=mk(),q=(ctx.p5||[])[m.cur];if(q?._audioParts?.length)speakSequence(q._audioParts,1,{pauseMs:800})}
+export function mockStop(){stopSpeak()}
 export function mockPause(){const m=mk();if(m.state===states.ACTIVE&&m.ph==='answer'){m.state=states.PAUSED;setSession('mocktest',m)}}
 export function mockSave(){const m=mk();if(m.state===states.ACTIVE&&m.ph==='answer'){m.state=states.SAVED;setSession('mocktest',m)}}
 export const mkDirty=()=>{const m=mk();return m.state===states.ACTIVE&&m.ph==='answer'&&Object.keys(m.ans).length>0};
