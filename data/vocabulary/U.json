@@ -34,7 +34,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “cuối cùng; tối hậu” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “cuối cùng; tối hậu” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “cuối cùng; tối hậu” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "unable-adj",
@@ -75,6 +80,10 @@
       "collocations": [
         "unable to attend",
         "unable to access"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -112,7 +121,11 @@
         "unanimous approval"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "unanimously-adv",
@@ -150,7 +163,11 @@
         "unanimously approved"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "unbiased-adj",
@@ -193,6 +210,10 @@
         "unbiased review",
         "unbiased feedback",
         "remain unbiased"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -233,7 +254,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “phát hiện ra; phanh phui” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “phát hiện ra; phanh phui” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “phát hiện ra; phanh phui” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "underfunded-adj",
@@ -271,7 +297,11 @@
         "remain underfunded"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "undergo-v",
@@ -312,7 +342,11 @@
         "undergo a safety inspection"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "underline-v",
@@ -352,7 +386,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “gạch chân; nhấn mạnh” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “gạch chân; nhấn mạnh” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “gạch chân; nhấn mạnh” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "undermine-v",
@@ -392,7 +431,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “làm suy yếu; phá ngầm” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “làm suy yếu; phá ngầm” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “làm suy yếu; phá ngầm” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "underpayment-n",
@@ -430,7 +474,11 @@
         "underpayment penalty"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "understaffed-adj",
@@ -465,7 +513,11 @@
         "severely understaffed"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "undertake-v",
@@ -518,6 +570,10 @@
       "collocations": [
         "undertake a project",
         "undertake responsibility"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -559,7 +615,11 @@
         "business undertaking"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "underwrite-v",
@@ -611,7 +671,11 @@
         "underwrite an issue"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "underwriter-n",
@@ -659,7 +723,11 @@
         "underwriter approval"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "underwriting-n",
@@ -705,7 +773,11 @@
         "underwriting process"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "unfold-v",
@@ -745,7 +817,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “diễn ra; mở ra” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “diễn ra; mở ra” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “diễn ra; mở ra” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "uniform-n",
@@ -795,6 +872,10 @@
       "collocations": [
         "staff uniform",
         "uniform policy"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -832,7 +913,11 @@
         "uninsured property"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "unique-adj",
@@ -873,6 +958,10 @@
       "collocations": [
         "unique feature",
         "unique opportunity"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -910,7 +999,11 @@
         "average unit cost"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "unite-v",
@@ -950,7 +1043,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “hợp nhất; đoàn kết” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “hợp nhất; đoàn kết” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “hợp nhất; đoàn kết” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "universal-adj",
@@ -984,7 +1082,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “phổ quát; chung cho mọi nơi” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “phổ quát; chung cho mọi nơi” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “phổ quát; chung cho mọi nơi” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "upcoming-adj",
@@ -1022,7 +1125,11 @@
         "upcoming deadline"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "update-nv",
@@ -1095,7 +1202,11 @@
         "software update"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "upgrade-v",
@@ -1155,6 +1266,10 @@
       "collocations": [
         "system upgrade",
         "upgrade a service"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1168,7 +1283,7 @@
         {
           "pos": "verb",
           "meaning_vi": "duy trì, giữ vững (tiêu chuẩn/quyết định)",
-          "definition_en": "duy trì, giữ vững (tiêu chuẩn/quyết định)"
+          "definition_en": "to confirm or support something that has been questioned, such as a law or standard"
         }
       ],
       "examples": [
@@ -1189,7 +1304,12 @@
         "v3": "upholded",
         "ving": "upholding",
         "vs": "upholds"
-      }
+      },
+      "tips": "Mẹo: 'uphold standards / law / decision'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "urgency-n",
@@ -1232,6 +1352,10 @@
         "sense of urgency",
         "matter of urgency",
         "high urgency"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1285,7 +1409,11 @@
         "urgent request"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "urgently-adv",
@@ -1328,6 +1456,10 @@
         "urgently needed",
         "act urgently",
         "urgently requested"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1368,7 +1500,11 @@
         "public utility"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "utilization-n",
@@ -1412,7 +1548,11 @@
         "capacity utilization"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "utilize-v",
@@ -1459,7 +1599,11 @@
         "utilize space"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "ubiquitous-a",
@@ -1487,7 +1631,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Ubiquitous = everywhere.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "underscore-v",
@@ -1515,7 +1660,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Underscore = highlight/emphasize.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "unprecedented-a",
@@ -1543,7 +1689,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Unprecedented demand/scale.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "unveil-v",
@@ -1571,7 +1718,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Unveil + product/plan.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
   "total": 38

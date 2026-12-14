@@ -34,7 +34,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “ngây thơ; thiếu kinh nghiệm” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “ngây thơ; thiếu kinh nghiệm” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “ngây thơ; thiếu kinh nghiệm” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "narrow-v",
@@ -74,7 +79,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “thu hẹp; rút gọn” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “thu hẹp; rút gọn” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “thu hẹp; rút gọn” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "native-adj",
@@ -108,7 +118,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “bản địa; tự nhiên (phần mềm)” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “bản địa; tự nhiên (phần mềm)” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “bản địa; tự nhiên (phần mềm)” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "navigate-v",
@@ -148,7 +163,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “điều hướng; vượt qua” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “điều hướng; vượt qua” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “điều hướng; vượt qua” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "neat-adj",
@@ -182,7 +202,12 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “gọn gàng; ngăn nắp” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “gọn gàng; ngăn nắp” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “gọn gàng; ngăn nắp” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "necessarily-adv",
@@ -225,6 +250,10 @@
         "not necessarily",
         "necessarily mean",
         "necessarily require"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -279,7 +308,11 @@
         "when necessary"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "necessity-n",
@@ -313,7 +346,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “sự cần thiết; nhu yếu phẩm” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “sự cần thiết; nhu yếu phẩm” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “sự cần thiết; nhu yếu phẩm” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "negate-v",
@@ -326,7 +364,7 @@
         {
           "pos": "verb",
           "meaning_vi": "triệt tiêu, làm mất tác dụng",
-          "definition_en": "triệt tiêu, làm mất tác dụng"
+          "definition_en": "to nullify or make ineffective"
         }
       ],
       "examples": [
@@ -347,7 +385,12 @@
         "v3": "negated",
         "ving": "negating",
         "vs": "negates"
-      }
+      },
+      "tips": "Mẹo: Neg- (phủ nhận) -> làm mất hiệu quả.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "neglect-v",
@@ -387,7 +430,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “xao nhãng; bỏ bê” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “xao nhãng; bỏ bê” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “xao nhãng; bỏ bê” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "negligence-n",
@@ -424,7 +472,11 @@
         "allege negligence"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "negligible-adj",
@@ -462,7 +514,11 @@
         "negligible difference"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "negotiate-v",
@@ -519,7 +575,11 @@
         "negotiate terms"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "negotiation-n",
@@ -569,6 +629,10 @@
       "collocations": [
         "contract negotiations",
         "salary negotiation"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -615,7 +679,11 @@
         "skilled negotiator"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "net-income-n",
@@ -652,7 +720,11 @@
         "net income growth"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "net-worth-n",
@@ -689,7 +761,11 @@
         "calculate net worth"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "network-v",
@@ -745,6 +821,10 @@
       "collocations": [
         "computer network",
         "professional network"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -779,7 +859,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “trung lập; khách quan” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “trung lập; khách quan” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “trung lập; khách quan” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "nevertheless-adj",
@@ -811,7 +896,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "no-show-n",
@@ -848,7 +937,11 @@
         "hotel no-show"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "nominal-adj",
@@ -882,7 +975,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “tượng trưng (chi phí nhỏ); danh nghĩa” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “tượng trưng (chi phí nhỏ); danh nghĩa” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “tượng trưng (chi phí nhỏ); danh nghĩa” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "non-compliance-n",
@@ -920,7 +1018,11 @@
         "non-compliance with tax rules"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "non-compliant-adj",
@@ -958,7 +1060,11 @@
         "remain non-compliant with regulations"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "non-disclosure-agreement-n",
@@ -995,7 +1101,11 @@
         "non-disclosure agreement clause"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "noncompliance-n",
@@ -1030,7 +1140,11 @@
         "report noncompliance"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "noncompliant-adj",
@@ -1065,7 +1179,11 @@
         "noncompliant supplier"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "norm-n",
@@ -1099,7 +1217,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chuẩn mực; thông lệ” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chuẩn mực; thông lệ” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chuẩn mực; thông lệ” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "notable-adj",
@@ -1133,7 +1256,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “đáng chú ý; nổi bật” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “đáng chú ý; nổi bật” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “đáng chú ý; nổi bật” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "notarize-v",
@@ -1180,7 +1308,11 @@
         "notarized copy"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "notarized-adj",
@@ -1221,7 +1353,11 @@
         "notarized translation"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "notice-nv",
@@ -1284,7 +1420,11 @@
         "notice a change"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "notice-period-n",
@@ -1321,7 +1461,11 @@
         "notice period requirement"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "notice-to-vacate-n",
@@ -1358,7 +1502,11 @@
         "receive a notice to vacate"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "notify-v",
@@ -1405,6 +1553,10 @@
       "collocations": [
         "notify customers",
         "notify in advance"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1439,7 +1591,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “khái niệm; quan niệm” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “khái niệm; quan niệm” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “khái niệm; quan niệm” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "novel-adj",
@@ -1473,7 +1630,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “mới lạ; độc đáo” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “mới lạ; độc đáo” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “mới lạ; độc đáo” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "nuance-n",
@@ -1507,7 +1669,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sắc thái tinh tế” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sắc thái tinh tế” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sắc thái tinh tế” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "nullify-v",
@@ -1520,7 +1687,7 @@
         {
           "pos": "verb",
           "meaning_vi": "vô hiệu hóa, hủy bỏ hiệu lực",
-          "definition_en": "vô hiệu hóa, hủy bỏ hiệu lực"
+          "definition_en": "to make legally null and void; to invalidate"
         }
       ],
       "examples": [
@@ -1541,7 +1708,12 @@
         "v3": "nullifyed",
         "ving": "nullifying",
         "vs": "nullifys"
-      }
+      },
+      "tips": "Mẹo: Đồng nghĩa với 'void / invalidate'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "negligent-a",
@@ -1569,7 +1741,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Negligent in + V-ing.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "niche-n",
@@ -1597,7 +1770,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Niche market/product.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
   "total": 41

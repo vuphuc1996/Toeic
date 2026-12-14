@@ -34,7 +34,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “triệt để; căn bản” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “triệt để; căn bản” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “triệt để; căn bản” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "rail-n",
@@ -68,7 +73,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “đường sắt” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “đường sắt” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “đường sắt” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "rainfall-n",
@@ -100,7 +110,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "raise-v",
@@ -140,7 +154,12 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “nâng lên; tăng; huy động” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “nâng lên; tăng; huy động” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “nâng lên; tăng; huy động” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "random-adj",
@@ -174,7 +193,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “ngẫu nhiên” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “ngẫu nhiên” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “ngẫu nhiên” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "range-v",
@@ -230,6 +254,10 @@
       "collocations": [
         "price range",
         "wide range"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -264,7 +292,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “thứ hạng; cấp bậc” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “thứ hạng; cấp bậc” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “thứ hạng; cấp bậc” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "rapid-adj",
@@ -298,7 +331,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “nhanh chóng; thần tốc” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “nhanh chóng; thần tốc” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “nhanh chóng; thần tốc” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "rate-v",
@@ -354,6 +392,10 @@
       "collocations": [
         "exchange rate",
         "hourly rate"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -398,7 +440,11 @@
         "formally ratify"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "ratio-n",
@@ -432,7 +478,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tỷ lệ; tỷ số” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tỷ lệ; tỷ số” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tỷ lệ; tỷ số” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "rational-adj",
@@ -466,7 +517,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “hợp lý; có lý trí” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “hợp lý; có lý trí” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “hợp lý; có lý trí” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "raw-adj",
@@ -500,7 +556,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “thô; chưa qua chế biến” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “thô; chưa qua chế biến” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “thô; chưa qua chế biến” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "reach-v",
@@ -540,7 +601,12 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “đạt tới; liên hệ được” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “đạt tới; liên hệ được” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “đạt tới; liên hệ được” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "react-v",
@@ -580,7 +646,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “phản ứng; phản hồi” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “phản ứng; phản hồi” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “phản ứng; phản hồi” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "readership-n",
@@ -617,7 +688,11 @@
         "target readership"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "readily-adv",
@@ -655,7 +730,11 @@
         "readily accept"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "real-estate-agent-n",
@@ -687,7 +766,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "reallocate-v",
@@ -731,7 +814,11 @@
         "reallocate staffing"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "reasonable-adj",
@@ -769,7 +856,11 @@
         "within a reasonable time"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "rebate-n",
@@ -806,7 +897,11 @@
         "receive a rebate"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "rebook-v",
@@ -849,7 +944,11 @@
         "rebook a passenger"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "receipt-n",
@@ -888,7 +987,11 @@
         "proof of receipt"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "receivable-adj",
@@ -924,7 +1027,11 @@
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
         "us": "/rɪ.ˈsi.və.bəl/"
-      }
+      },
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "receive-v",
@@ -971,6 +1078,10 @@
       "collocations": [
         "receive a package",
         "receive payment"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1012,6 +1123,10 @@
       "collocations": [
         "recent update",
         "recent experience"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1044,7 +1159,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "reciprocal-adj",
@@ -1057,7 +1176,7 @@
         {
           "pos": "adjective",
           "meaning_vi": "có đi có lại, song phương",
-          "definition_en": "có đi có lại, song phương"
+          "definition_en": "given, felt, or done in return; mutual"
         }
       ],
       "examples": [
@@ -1071,7 +1190,12 @@
         "AIRPORT"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'reciprocal agreement/arrangement'."
+      "tip": "Mẹo: 'reciprocal agreement/arrangement'.",
+      "tips": "Mẹo: 'reciprocal agreement/arrangement'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "reclaim-v",
@@ -1115,7 +1239,11 @@
         "reclaimed materials"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "recommend-v",
@@ -1162,6 +1290,10 @@
       "collocations": [
         "highly recommend",
         "recommend a solution"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1209,6 +1341,10 @@
       "collocations": [
         "reconcile accounts",
         "reconcile a statement"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1244,7 +1380,11 @@
         "account reconciliation"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "record-v",
@@ -1307,6 +1447,10 @@
       "collocations": [
         "keep a record",
         "record a transaction"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1320,7 +1464,7 @@
         {
           "pos": "verb",
           "meaning_vi": "thu hồi lại (vốn/chi phí)",
-          "definition_en": "thu hồi lại (vốn/chi phí)"
+          "definition_en": "to regain something lost or expended, especially money"
         }
       ],
       "examples": [
@@ -1341,7 +1485,12 @@
         "v3": "recouped",
         "ving": "recouping",
         "vs": "recoups"
-      }
+      },
+      "tips": "Mẹo: 'recoup losses / costs / investment'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "recourse-n",
@@ -1379,7 +1528,11 @@
         "recourse to arbitration"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "recovery-n",
@@ -1411,7 +1564,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "recruit-v",
@@ -1467,7 +1624,11 @@
         "recruitment process"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "recruiter-n",
@@ -1510,6 +1671,10 @@
         "corporate recruiter",
         "lead recruiter",
         "technical recruiter"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1551,7 +1716,11 @@
         "recruitment agency"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "rectify-v",
@@ -1595,7 +1764,11 @@
         "rectify the problem"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "recurring-adj",
@@ -1630,7 +1803,11 @@
         "recurring meeting"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "recycle-n",
@@ -1671,6 +1848,10 @@
       "collocations": [
         "recycle paper",
         "recycle used materials"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1709,7 +1890,11 @@
         "redemption rate"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "reduce-v",
@@ -1756,6 +1941,10 @@
       "collocations": [
         "reduce costs",
         "reduce waste"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1791,7 +1980,11 @@
         "redundancy payment"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "redundant-adj",
@@ -1826,7 +2019,11 @@
         "become redundant"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "referral-n",
@@ -1864,7 +2061,11 @@
         "customer referral"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "refund-v",
@@ -1924,6 +2125,10 @@
       "collocations": [
         "full refund",
         "issue a refund"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1968,7 +2173,11 @@
         "refurbish the premises"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "register-v",
@@ -2034,6 +2243,10 @@
       "collocations": [
         "register online",
         "register a complaint"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2072,7 +2285,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "regular-adj",
@@ -2113,6 +2330,10 @@
       "collocations": [
         "regular customer",
         "regular inspection"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2152,6 +2373,10 @@
       "collocations": [
         "government regulation",
         "safety regulation"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2199,7 +2424,11 @@
         "reimburse an employee"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "reimbursement-n",
@@ -2240,7 +2469,11 @@
         "reimbursement request"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "reimbursement-form-n",
@@ -2277,7 +2510,11 @@
         "submit a reimbursement form"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "reject-v",
@@ -2324,6 +2561,10 @@
       "collocations": [
         "reject an application",
         "reject an offer"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2384,6 +2625,10 @@
       "collocations": [
         "release a product",
         "press release"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2428,7 +2673,11 @@
         "reliability rating"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "reliable-adj",
@@ -2466,7 +2715,11 @@
       ],
       "collocations": [],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "relocate-v",
@@ -2510,7 +2763,11 @@
         "relocate to a new site"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "relocation-n",
@@ -2548,7 +2805,11 @@
         "office relocation"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "remain-v",
@@ -2595,6 +2856,10 @@
       "collocations": [
         "remain unchanged",
         "remain available"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2633,7 +2898,11 @@
         "security remediation"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "remind-v",
@@ -2680,6 +2949,10 @@
       "collocations": [
         "remind someone of",
         "remind staff"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2724,7 +2997,11 @@
         "remit funds"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "remittance-n",
@@ -2759,7 +3036,11 @@
         "send a remittance"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "remunerate-v",
@@ -2800,7 +3081,11 @@
         "fairly remunerated"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "remuneration-n",
@@ -2835,7 +3120,11 @@
         "remuneration package"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "renew-v",
@@ -2887,7 +3176,11 @@
         "renew a license"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "renewable-n",
@@ -2925,7 +3218,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "renewal-n",
@@ -2963,7 +3260,11 @@
       ],
       "collocations": [],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "renovate-v",
@@ -3004,6 +3305,10 @@
       "collocations": [
         "renovate an office",
         "renovate the company building"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -3036,7 +3341,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "rent-nv",
@@ -3085,6 +3394,10 @@
       "collocations": [
         "pay monthly rent",
         "rent office space"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -3136,7 +3449,11 @@
         "cost of repairs"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "repair-estimate-n",
@@ -3173,7 +3490,11 @@
         "repair estimate request"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "repayment-n",
@@ -3210,7 +3531,11 @@
         "repayment schedule"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "repercussion-n",
@@ -3223,7 +3548,7 @@
         {
           "pos": "noun",
           "meaning_vi": "hệ lụy, hậu quả",
-          "definition_en": "hệ lụy, hậu quả"
+          "definition_en": "an unintended consequence occurring some time after an event or action"
         }
       ],
       "examples": [
@@ -3237,7 +3562,12 @@
         "SHIPPING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'serious / financial repercussions'."
+      "tip": "Mẹo: 'serious / financial repercussions'.",
+      "tips": "Mẹo: 'serious / financial repercussions'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "replace-v",
@@ -3290,6 +3620,10 @@
       "collocations": [
         "replace a device",
         "replace a battery"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -3331,7 +3665,11 @@
         "replacement employee"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "replenish-v",
@@ -3374,7 +3712,11 @@
         "replenish supplies"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "replenishment-n",
@@ -3411,7 +3753,11 @@
         "replenishment schedule"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "repossession-n",
@@ -3449,7 +3795,11 @@
         "repossession order"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "request-v",
@@ -3505,6 +3855,10 @@
       "collocations": [
         "make a request",
         "request assistance"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -3542,7 +3896,11 @@
         "evaluate a request for proposal"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "require-v",
@@ -3595,6 +3953,10 @@
       "collocations": [
         "require approval",
         "require training"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -3633,7 +3995,11 @@
       ],
       "collocations": [],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "requisition-n",
@@ -3668,7 +4034,11 @@
         "requisition form"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "reschedule-v",
@@ -3709,7 +4079,11 @@
         "reschedule an appointment"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "rescind-v",
@@ -3750,7 +4124,11 @@
         "rescind a contract"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "research-v",
@@ -3806,6 +4184,10 @@
       "collocations": [
         "market research",
         "conduct research"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -3857,7 +4239,11 @@
         "hotel reservation"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "reserve-v",
@@ -3923,6 +4309,10 @@
       "collocations": [
         "reserve a room",
         "reserve a seat"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -3964,7 +4354,11 @@
         "resign as director"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "resignation-n",
@@ -3999,7 +4393,11 @@
         "accept a resignation"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "resolution-n",
@@ -4043,7 +4441,11 @@
         "resolution time"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "resolve-v",
@@ -4093,7 +4495,11 @@
         "resolve a dispute"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "resource-n",
@@ -4132,6 +4538,10 @@
       "collocations": [
         "human resources",
         "natural resources"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -4185,6 +4595,10 @@
       "collocations": [
         "respond quickly",
         "respond to a request"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -4223,7 +4637,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "responsibility-n",
@@ -4264,6 +4682,10 @@
       "collocations": [
         "take responsibility",
         "job responsibility"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -4307,7 +4729,11 @@
         "highly responsive"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "responsiveness-n",
@@ -4350,7 +4776,11 @@
         "service responsiveness"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "restaurant-n",
@@ -4382,7 +4812,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "restocking-fee-n",
@@ -4419,7 +4853,11 @@
         "charge a restocking fee"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "restructure-v",
@@ -4463,7 +4901,11 @@
         "restructure an organization"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "restructuring-n",
@@ -4501,7 +4943,11 @@
         "restructuring plan"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "result-v",
@@ -4561,6 +5007,10 @@
       "collocations": [
         "final result",
         "result in"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -4613,6 +5063,10 @@
       "collocations": [
         "retail price",
         "retail store"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -4645,7 +5099,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "retain-v",
@@ -4688,7 +5146,11 @@
         "retain control"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
+      "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "retainer-n",
@@ -4723,7 +5185,11 @@
         "retainer fee"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "retention-n",
@@ -4764,6 +5230,10 @@
       "collocations": [
         "staff retention",
         "customer retention"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -4813,7 +5283,11 @@
         "retire at age 65"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "retiree-n",
@@ -4848,7 +5322,11 @@
         "retired employee"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "retirement-n",
@@ -4889,7 +5367,11 @@
         "retirement age"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "retrieve-v",
@@ -4933,7 +5415,11 @@
         "retrieve archived files"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "retroactive-adj",
@@ -4946,7 +5432,7 @@
         {
           "pos": "adjective",
           "meaning_vi": "có hiệu lực hồi tố",
-          "definition_en": "có hiệu lực hồi tố"
+          "definition_en": "taking effect from a date in the past"
         }
       ],
       "examples": [
@@ -4960,7 +5446,12 @@
         "FINANCE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Luôn đi với TO: 'retroactive to + ngày cũ'."
+      "tip": "Mẹo: Luôn đi với TO: 'retroactive to + ngày cũ'.",
+      "tips": "Mẹo: Luôn đi với TO: 'retroactive to + ngày cũ'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "retrofit-nv",
@@ -5012,7 +5503,11 @@
         "retrofit project"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "retrofitting-n",
@@ -5049,7 +5544,11 @@
         "energy retrofitting"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "return-policy-n",
@@ -5086,7 +5585,11 @@
         "review the return policy"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "revaluation-n",
@@ -5124,7 +5627,11 @@
         "revaluation of property"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "revalue-v",
@@ -5168,7 +5675,11 @@
         "revalue a currency"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "revenue-n",
@@ -5210,7 +5721,11 @@
         "revenue growth"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "revenue-stream-n",
@@ -5245,7 +5760,11 @@
         "diversify revenue streams"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "review-v",
@@ -5301,6 +5820,10 @@
       "collocations": [
         "performance review",
         "review a contract"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -5354,6 +5877,10 @@
       "collocations": [
         "revise a plan",
         "revise a document"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -5395,7 +5922,11 @@
         "schedule revision"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "revocation-n",
@@ -5432,7 +5963,11 @@
         "notice of revocation"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "revoke-v",
@@ -5476,7 +6011,11 @@
         "revoke a permit"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "rework-nv",
@@ -5533,7 +6072,11 @@
         "rework time"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "risk-v",
@@ -5593,6 +6136,10 @@
       "collocations": [
         "reduce risk",
         "at risk"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -5632,6 +6179,10 @@
       "collocations": [
         "key role",
         "play a role"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -5669,7 +6220,11 @@
         "roof inspection service"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "roof-leak-n",
@@ -5706,7 +6261,11 @@
         "roof leak inspection"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "roofing-n",
@@ -5743,7 +6302,11 @@
         "roofing repair"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "room-service-n",
@@ -5775,7 +6338,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "room-upgrade-n",
@@ -5812,7 +6379,11 @@
         "hotel room upgrade"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "roster-n",
@@ -5825,7 +6396,7 @@
         {
           "pos": "noun",
           "meaning_vi": "bảng phân công ca làm / danh sách",
-          "definition_en": "bảng phân công ca làm / danh sách"
+          "definition_en": "a list or plan showing turns of duty or leave for individuals or groups"
         }
       ],
       "examples": [
@@ -5839,7 +6410,12 @@
         "OFFICE"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: 'duty roster / shift roster'."
+      "tip": "Mẹo: 'duty roster / shift roster'.",
+      "tips": "Mẹo: 'duty roster / shift roster'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "round-trip-adj",
@@ -5876,7 +6452,11 @@
         "round-trip shuttle"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "route-n",
@@ -5915,6 +6495,10 @@
       "collocations": [
         "delivery route",
         "alternative route"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -5953,7 +6537,11 @@
         "routinely inspected"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "r-sum-n",
@@ -5985,7 +6573,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "rebut-v",
@@ -6013,7 +6605,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Rebut + claim/argument.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "recede-v",
@@ -6041,7 +6634,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Recede = subside/pull back.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "refute-v",
@@ -6069,7 +6663,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Refute + allegation/claim.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "reinforce-v",
@@ -6097,7 +6692,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Reinforce + structure/message.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "reiterate-v",
@@ -6125,7 +6721,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Reiterate = repeat for emphasis.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "relinquish-v",
@@ -6153,7 +6750,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Relinquish + control/post.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "reluctant-a",
@@ -6181,7 +6779,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Reluctant + TO + V0.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "remedy-n",
@@ -6209,7 +6808,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Effective remedy.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "render-v",
@@ -6237,7 +6837,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Services rendered / render obsolete.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "replicate-v",
@@ -6265,7 +6866,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Replicate + success/results.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "reprimand-v",
@@ -6293,7 +6895,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Reprimand + FOR.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "repudiate-v",
@@ -6321,7 +6924,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Repudiate + claim/contract.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "resilient-a",
@@ -6349,7 +6953,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Resilient + economy/system.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "resolute-a",
@@ -6377,7 +6982,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Resolute + stance/commitment.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "respective-a",
@@ -6405,7 +7011,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Their respective + N(số nhiều).",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "retaliate-v",
@@ -6433,7 +7040,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Retaliate + against/with.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "revamp-v",
@@ -6461,7 +7069,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Revamp + website/menu.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "rigorous-a",
@@ -6489,7 +7098,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Rigorous standards/testing.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "robust-a",
@@ -6517,7 +7127,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Robust + demand/system.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "rudimentary-a",
@@ -6545,7 +7156,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Rudimentary knowledge/tools.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
   "total": 164

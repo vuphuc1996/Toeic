@@ -34,7 +34,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự nhiệt huyết; hăng hái” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự nhiệt huyết; hăng hái” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự nhiệt huyết; hăng hái” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "zero-nadj",
@@ -89,7 +94,11 @@
         "zero tolerance"
       ],
       "cefr_level": "A1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "zero-based-budgeting-n",
@@ -124,7 +133,11 @@
         "zero-based budgeting method"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "zipcode-n",
@@ -163,7 +176,11 @@
         "postal ZIP code"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "zone-n",
@@ -203,7 +220,11 @@
         "business zone"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "zealous-a",
@@ -231,7 +252,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Zealous = enthusiastic.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
   "total": 6

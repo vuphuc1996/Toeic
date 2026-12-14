@@ -34,7 +34,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “tuân thủ; vâng lời” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “tuân thủ; vâng lời” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “tuân thủ; vâng lời” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "objective-n",
@@ -88,6 +93,10 @@
       "collocations": [
         "business objective",
         "objective assessment"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -129,6 +138,10 @@
       "collocations": [
         "legal obligation",
         "contractual obligation"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -164,7 +177,11 @@
         "obligatory requirement"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "oblige-v",
@@ -204,7 +221,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “bắt buộc; làm ơn giúp” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “bắt buộc; làm ơn giúp” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “bắt buộc; làm ơn giúp” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "obscure-adj",
@@ -238,7 +260,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “mơ hồ; ít được biết đến” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “mơ hồ; ít được biết đến” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “mơ hồ; ít được biết đến” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "observe-v",
@@ -278,7 +305,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “quan sát; tuân thủ” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “quan sát; tuân thủ” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “quan sát; tuân thủ” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "obsolete-adj",
@@ -316,7 +348,11 @@
         "replace obsolete systems"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "obstacle-n",
@@ -350,7 +386,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “trở ngại; chướng ngại” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “trở ngại; chướng ngại” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “trở ngại; chướng ngại” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "obtain-v",
@@ -396,7 +437,11 @@
         "obtain information"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "obvious-adj",
@@ -430,7 +475,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “rõ ràng; hiển nhiên” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “rõ ràng; hiển nhiên” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “rõ ràng; hiển nhiên” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "occasion-n",
@@ -464,7 +514,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “dịp; sự kiện đặc biệt” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “dịp; sự kiện đặc biệt” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “dịp; sự kiện đặc biệt” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "occupancy-n",
@@ -496,7 +551,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "occupancy-permit-n",
@@ -533,7 +592,11 @@
         "occupancy permit inspection"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "occupant-n",
@@ -576,7 +639,11 @@
         "occupant safety"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "occupational-adj",
@@ -611,7 +678,11 @@
         "occupational safety"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "occupational-safety-n",
@@ -646,7 +717,11 @@
         "occupational safety training"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "occupy-v",
@@ -695,7 +770,11 @@
         "occupy the premises"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "occur-v",
@@ -735,7 +814,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “xảy ra; diễn ra” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “xảy ra; diễn ra” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “xảy ra; diễn ra” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "odd-adj",
@@ -769,7 +853,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “lẻ; kỳ lạ; bất thường” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “lẻ; kỳ lạ; bất thường” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “lẻ; kỳ lạ; bất thường” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "offend-v",
@@ -809,7 +898,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “xúc phạm; làm phật lòng” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “xúc phạm; làm phật lòng” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “xúc phạm; làm phật lòng” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "offer-v",
@@ -885,6 +979,10 @@
       "collocations": [
         "special offer",
         "offer assistance"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -920,7 +1018,11 @@
         "public officeholder"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "offload-v",
@@ -964,7 +1066,11 @@
         "offload routine tasks"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "offset-v",
@@ -1008,7 +1114,11 @@
         "offset carbon emissions"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "offsite-adj",
@@ -1045,7 +1155,11 @@
         "offsite training"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "omit-v",
@@ -1085,7 +1199,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “bỏ sót; lược bỏ” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “bỏ sót; lược bỏ” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “bỏ sót; lược bỏ” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "onboarding-n",
@@ -1122,7 +1241,11 @@
         "onboarding process"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "onboarding-process-n",
@@ -1159,7 +1282,11 @@
         "employee onboarding process"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "onus-n",
@@ -1172,7 +1299,7 @@
         {
           "pos": "noun",
           "meaning_vi": "trách nhiệm, nghĩa vụ",
-          "definition_en": "trách nhiệm, nghĩa vụ"
+          "definition_en": "used to refer to something that is one’s duty or responsibility"
         }
       ],
       "examples": [
@@ -1186,7 +1313,12 @@
         "SHIPPING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Cụm cố định: 'the onus is on someone to V'."
+      "tip": "Mẹo: Cụm cố định: 'the onus is on someone to V'.",
+      "tips": "Mẹo: Cụm cố định: 'the onus is on someone to V'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "operate-v",
@@ -1248,7 +1380,11 @@
         "operate a business"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "operation-n",
@@ -1295,6 +1431,10 @@
       "collocations": [
         "business operation",
         "daily operations"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1339,6 +1479,10 @@
         "fully operational",
         "operational costs",
         "operational efficiency"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1382,6 +1526,10 @@
         "machine operator",
         "system operator",
         "certified operator"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1428,7 +1576,11 @@
         "take an opportunity"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "optimize-v",
@@ -1472,7 +1624,11 @@
         "optimize resource allocation"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "option-n",
@@ -1511,6 +1667,10 @@
       "collocations": [
         "payment option",
         "available option"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1589,6 +1749,10 @@
       "collocations": [
         "place an order",
         "order confirmation"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1626,7 +1790,11 @@
         "streamline order fulfillment"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "order-processing-n",
@@ -1663,7 +1831,11 @@
         "automated order processing"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "organize-v",
@@ -1710,6 +1882,10 @@
       "collocations": [
         "organize a meeting",
         "organize files"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1742,7 +1918,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "outage-n",
@@ -1777,7 +1957,11 @@
         "service outage"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "outcome-n",
@@ -1818,6 +2002,10 @@
       "collocations": [
         "expected outcome",
         "project outcome"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1856,7 +2044,11 @@
         "outgoing shipments"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "outlay-n",
@@ -1893,7 +2085,11 @@
         "annual outlay"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "outlook-n",
@@ -1925,7 +2121,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "outsource-v",
@@ -1972,7 +2172,11 @@
         "outsource a service"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "outsourcing-n",
@@ -2013,7 +2217,11 @@
         "business process outsourcing"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "outstanding-adj",
@@ -2045,7 +2253,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "overbooking-n",
@@ -2083,7 +2295,11 @@
         "flight overbooking"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "overcast-adj",
@@ -2115,7 +2331,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "overdraft-n",
@@ -2147,7 +2367,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "overdraw-v",
@@ -2190,7 +2414,11 @@
         "overdraw a current account"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "overdrawn-adj",
@@ -2227,7 +2455,11 @@
         "become overdrawn"
       ],
       "cefr_level": "C1",
-      "level_basis": "Cambridge C1 (official)"
+      "level_basis": "Cambridge C1 (official)",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "overdue-adj",
@@ -2259,7 +2491,11 @@
       ],
       "collocations": [],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "overhaul-n",
@@ -2308,7 +2544,11 @@
         "overhaul the production equipment"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "overhead-n",
@@ -2351,7 +2591,11 @@
         "reduce overhead"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "overhead-cost-n",
@@ -2386,7 +2630,11 @@
         "allocate overhead costs"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "overpayment-n",
@@ -2424,7 +2672,11 @@
         "refund an overpayment"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "oversee-v",
@@ -2471,6 +2723,10 @@
       "collocations": [
         "oversee operations",
         "oversee a project"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2484,7 +2740,7 @@
         {
           "pos": "noun",
           "meaning_vi": "sự giám sát; sự sơ suất bỏ sót",
-          "definition_en": "sự giám sát; sự sơ suất bỏ sót"
+          "definition_en": "the action of overseeing something, or an unintentional failure to notice or do something"
         }
       ],
       "examples": [
@@ -2498,7 +2754,12 @@
         "QUALITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 2 nghĩa TOEIC: 'supervision' (giám sát) và 'mistake' (bỏ sót)."
+      "tip": "Mẹo: 2 nghĩa TOEIC: 'supervision' (giám sát) và 'mistake' (bỏ sót).",
+      "tips": "Mẹo: 2 nghĩa TOEIC: 'supervision' (giám sát) và 'mistake' (bỏ sót).",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "overstock-nv",
@@ -2555,7 +2816,11 @@
         "overstock levels"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "overtime-n",
@@ -2590,7 +2855,11 @@
         "overtime pay"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "owner-n",
@@ -2631,6 +2900,10 @@
       "collocations": [
         "business owner",
         "property owner"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2659,7 +2932,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Obstruct + exits/view/progress.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "ominous-a",
@@ -2687,7 +2961,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Ominous sign/forecast.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "opaque-a",
@@ -2715,7 +2990,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Opaque terms/glass.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "orchestrate-v",
@@ -2743,7 +3019,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Orchestrate + launch/campaign.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "outpace-v",
@@ -2771,7 +3048,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Outpace + competitors/demand.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
   "total": 70

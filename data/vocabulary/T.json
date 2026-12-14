@@ -40,7 +40,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “giải quyết; xử lý” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “giải quyết; xử lý” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “giải quyết; xử lý” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tactic-n",
@@ -74,7 +79,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chiến thuật; phương pháp” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chiến thuật; phương pháp” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chiến thuật; phương pháp” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tailor-v",
@@ -114,7 +124,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “điều chỉnh cho phù hợp riêng” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “điều chỉnh cho phù hợp riêng” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “điều chỉnh cho phù hợp riêng” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "talent-n",
@@ -148,7 +163,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “nhân tài; tài năng” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “nhân tài; tài năng” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “nhân tài; tài năng” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tangible-adj",
@@ -182,7 +202,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “hữu hình; rõ ràng” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “hữu hình; rõ ràng” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “hữu hình; rõ ràng” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "target-v",
@@ -238,6 +263,10 @@
       "collocations": [
         "target market",
         "meet a target"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -275,7 +304,11 @@
         "tariff rate"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "task-n",
@@ -314,6 +347,10 @@
       "collocations": [
         "daily task",
         "assign a task"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -348,7 +385,12 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “thuế” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “thuế” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “thuế” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tax-avoidance-n",
@@ -386,7 +428,11 @@
         "prevent tax avoidance"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tax-base-n",
@@ -424,7 +470,11 @@
         "property tax base"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tax-credit-n",
@@ -462,7 +512,11 @@
         "refundable tax credit"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tax-evasion-n",
@@ -500,7 +554,11 @@
         "charges of tax evasion"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tax-exemption-n",
@@ -537,7 +595,11 @@
         "claim a tax exemption"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tax-haven-n",
@@ -575,7 +637,11 @@
         "move funds to a tax haven"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tax-relief-n",
@@ -613,7 +679,11 @@
         "eligible for tax relief"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tax-return-n",
@@ -651,7 +721,11 @@
         "corporate tax return"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tax-exempt-adj",
@@ -689,7 +763,11 @@
         "tax-exempt organization"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "taxable-adj",
@@ -727,7 +805,11 @@
         "taxable transaction"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "taxation-n",
@@ -765,7 +847,11 @@
         "taxation authorities"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "taxpayer-n",
@@ -802,7 +888,11 @@
         "taxpayer's income"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "team-n",
@@ -841,6 +931,10 @@
       "collocations": [
         "project team",
         "team leader"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -882,6 +976,10 @@
       "collocations": [
         "technical support",
         "technical issue"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -921,6 +1019,10 @@
       "collocations": [
         "IT technician",
         "maintenance technician"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -955,7 +1057,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “kỹ thuật; phương pháp” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “kỹ thuật; phương pháp” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “kỹ thuật; phương pháp” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "technology-n",
@@ -989,7 +1096,12 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “công nghệ” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “công nghệ” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “công nghệ” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tedious-adj",
@@ -1023,7 +1135,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhàm chán; tẻ nhạt” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhàm chán; tẻ nhạt” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhàm chán; tẻ nhạt” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "telecommuting-n",
@@ -1060,7 +1177,11 @@
         "hybrid telecommuting"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "temperature-n",
@@ -1092,7 +1213,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "temporarily-adv",
@@ -1135,6 +1260,10 @@
         "temporarily closed",
         "temporarily suspended",
         "temporarily assigned"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1188,7 +1317,11 @@
         "temporary solution"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tenant-n",
@@ -1220,7 +1353,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tender-n",
@@ -1269,7 +1406,11 @@
         "tender process"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tentative-adj",
@@ -1307,7 +1448,11 @@
         "tentative date"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tenuous-adj",
@@ -1320,7 +1465,7 @@
         {
           "pos": "adjective",
           "meaning_vi": "mỏng manh, yếu ớt",
-          "definition_en": "mỏng manh, yếu ớt"
+          "definition_en": "very weak or slight"
         }
       ],
       "examples": [
@@ -1334,7 +1479,12 @@
         "QUALITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'tenuous link / grasp'."
+      "tip": "Mẹo: 'tenuous link / grasp'.",
+      "tips": "Mẹo: 'tenuous link / grasp'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "tenure-n",
@@ -1371,7 +1521,11 @@
         "long tenure"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "term-n",
@@ -1440,6 +1594,10 @@
       "collocations": [
         "payment terms",
         "contract term"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1490,6 +1648,10 @@
       "collocations": [
         "airport terminal",
         "payment terminal"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1537,7 +1699,11 @@
         "terminate employment"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "termination-n",
@@ -1578,7 +1744,11 @@
         "termination date"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "thereafter-adv",
@@ -1613,7 +1783,11 @@
         "thereafter payable"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "thoroughly-adv",
@@ -1651,7 +1825,11 @@
         "thoroughly understand"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "threshold-n",
@@ -1686,7 +1864,11 @@
         "income threshold"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "throughput-n",
@@ -1724,7 +1906,11 @@
         "throughput capacity"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "thunderstorm-n",
@@ -1756,7 +1942,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "thursday-n",
@@ -1791,7 +1981,11 @@
         "Thursday afternoon"
       ],
       "cefr_level": "A1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "ticketing-n",
@@ -1829,7 +2023,11 @@
         "online ticketing"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "time-n",
@@ -1871,7 +2069,11 @@
         "at the same time"
       ],
       "cefr_level": "A1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "time-zone-n",
@@ -1908,7 +2110,11 @@
         "time zone conversion"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "timely-adj",
@@ -1946,7 +2152,11 @@
         "timely response"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "timesheet-n",
@@ -1983,7 +2193,11 @@
         "weekly timesheet"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tolerance-n",
@@ -2021,7 +2235,11 @@
         "manufacturing tolerance"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "trade-v",
@@ -2077,6 +2295,10 @@
       "collocations": [
         "trade agreement",
         "foreign trade"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2114,7 +2336,11 @@
         "trade agreement terms"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "training-n",
@@ -2153,6 +2379,10 @@
       "collocations": [
         "staff training",
         "training session"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2200,7 +2430,11 @@
         "transact online"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "transaction-n",
@@ -2251,7 +2485,11 @@
         "online transaction"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "transcript-n",
@@ -2264,7 +2502,7 @@
         {
           "pos": "noun",
           "meaning_vi": "bản chép lời; bảng điểm",
-          "definition_en": "bản chép lời; bảng điểm"
+          "definition_en": "a written or printed version of material originally presented in another medium"
         }
       ],
       "examples": [
@@ -2278,7 +2516,12 @@
         "COMMUNICATION"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: Trans- (chuyển) + script (viết) -> viết lại nguyên văn lời nói."
+      "tip": "Mẹo: Trans- (chuyển) + script (viết) -> viết lại nguyên văn lời nói.",
+      "tips": "Mẹo: Trans- (chuyển) + script (viết) -> viết lại nguyên văn lời nói.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "transfer-nv",
@@ -2347,7 +2590,11 @@
         "transfer request"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "transferable-adj",
@@ -2390,6 +2637,10 @@
         "transferable skills",
         "non-transferable ticket",
         "transferable balance"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2425,7 +2676,11 @@
         "public transit"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "transition-n",
@@ -2463,7 +2718,11 @@
         "smooth transition"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "transparency-n",
@@ -2500,7 +2759,11 @@
         "improve transparency"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "transport-v",
@@ -2562,6 +2825,10 @@
       "collocations": [
         "public transport",
         "transport goods"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2606,7 +2873,11 @@
         "transportation costs"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "treasury-n",
@@ -2643,7 +2914,11 @@
         "treasury management"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "treatment-n",
@@ -2675,7 +2950,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "trend-n",
@@ -2714,6 +2993,10 @@
       "collocations": [
         "market trend",
         "upward trend"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2764,7 +3047,11 @@
         "troubleshoot remotely"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "troubleshooting-n",
@@ -2808,7 +3095,11 @@
         "technical troubleshooting"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "trustee-n",
@@ -2845,7 +3136,11 @@
         "trustee account"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tuesday-n",
@@ -2880,7 +3175,11 @@
         "Tuesday afternoon"
       ],
       "cefr_level": "A1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tuition-reimbursement-n",
@@ -2917,7 +3216,11 @@
         "eligible for tuition reimbursement"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "turnaround-n",
@@ -2955,7 +3258,11 @@
         "turnaround plan"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "turnover-n",
@@ -2987,7 +3294,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tutorial-n",
@@ -3019,7 +3330,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "tantamount-a",
@@ -3047,7 +3362,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Tantamount + TO.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "thwart-v",
@@ -3075,7 +3391,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Thwart + attempt/plan.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "tolerate-v",
@@ -3103,7 +3420,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Tolerate + delays/errors.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "transcend-v",
@@ -3131,7 +3449,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Transcend + borders/limits.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "transient-a",
@@ -3159,7 +3478,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Transient = temporary.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "transparent-a",
@@ -3187,7 +3507,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Transparent pricing/process.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "trigger-v",
@@ -3215,7 +3536,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Trigger + alert/audit.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "trivial-a",
@@ -3243,7 +3565,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Trivial matter/detail.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "turbulent-a",
@@ -3271,7 +3594,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Turbulent economy/flight.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
   "total": 85

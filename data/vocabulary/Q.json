@@ -32,7 +32,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "qualify-v",
@@ -72,7 +76,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đủ điều kiện; đạt chuẩn” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đủ điều kiện; đạt chuẩn” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đủ điều kiện; đạt chuẩn” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "quality-n",
@@ -112,7 +121,11 @@
         "high quality"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "quality-assurance-n",
@@ -149,7 +162,11 @@
         "quality assurance standards"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "quality-control-n",
@@ -186,7 +203,11 @@
         "quality control standards"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "quantify-v",
@@ -226,7 +247,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “định lượng; đo bằng số liệu” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “định lượng; đo bằng số liệu” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “định lượng; đo bằng số liệu” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "quantity-n",
@@ -267,6 +293,10 @@
       "collocations": [
         "large quantity",
         "minimum quantity"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -305,6 +335,10 @@
       "collocations": [
         "first quarter",
         "quarterly report"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -361,7 +395,11 @@
         "quarterly meeting"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "query-n",
@@ -401,7 +439,11 @@
         "respond to a query"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "quorum-n",
@@ -414,7 +456,7 @@
         {
           "pos": "noun",
           "meaning_vi": "số đại biểu tối thiểu để họp",
-          "definition_en": "số đại biểu tối thiểu để họp"
+          "definition_en": "the minimum number of members of an assembly that must be present to make proceedings valid"
         }
       ],
       "examples": [
@@ -428,7 +470,12 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Thuật ngữ họp hội đồng quản trị."
+      "tip": "Mẹo: Thuật ngữ họp hội đồng quản trị.",
+      "tips": "Mẹo: Thuật ngữ họp hội đồng quản trị.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "quota-n",
@@ -463,7 +510,11 @@
         "meet a quota"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "quotation-n",
@@ -508,6 +559,10 @@
       "collocations": [
         "price quotation",
         "written quotation"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -570,6 +625,10 @@
       "collocations": [
         "request a quote",
         "quote a price"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -598,7 +657,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Đối lập quantitative (định lượng).",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "quell-v",
@@ -626,7 +686,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Quell + fears/rumors.",
       "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
   "total": 16

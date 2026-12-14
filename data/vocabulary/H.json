@@ -34,7 +34,12 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “thói quen” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “thói quen” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “thói quen” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "halt-v",
@@ -74,7 +79,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “dừng lại; tạm ngừng” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “dừng lại; tạm ngừng” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “dừng lại; tạm ngừng” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "hamper-v",
@@ -118,7 +128,11 @@
         "hamper progress"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "handbook-n",
@@ -152,7 +166,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sổ tay hướng dẫn” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sổ tay hướng dẫn” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sổ tay hướng dẫn” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "handle-v",
@@ -218,6 +237,10 @@
       "collocations": [
         "handle a complaint",
         "handle data"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -259,7 +282,11 @@
         "baggage handling"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "handrail-n",
@@ -296,7 +323,11 @@
         "stair handrail"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "handy-adj",
@@ -330,7 +361,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “tiện lợi; hữu ích” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “tiện lợi; hữu ích” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “tiện lợi; hữu ích” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "harbor-n",
@@ -364,7 +400,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “bến cảng” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “bến cảng” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “bến cảng” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "hardware-n",
@@ -398,7 +439,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phần cứng; đồ kim khí” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phần cứng; đồ kim khí” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phần cứng; đồ kim khí” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "harm-n",
@@ -432,7 +478,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “tổn hại; thiệt hại” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “tổn hại; thiệt hại” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “tổn hại; thiệt hại” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "harness-v",
@@ -445,7 +496,7 @@
         {
           "pos": "verb",
           "meaning_vi": "khai thác, tận dụng nguồn lực",
-          "definition_en": "khai thác, tận dụng nguồn lực"
+          "definition_en": "to control and make use of resources or energy"
         }
       ],
       "examples": [
@@ -466,7 +517,12 @@
         "v3": "harnessed",
         "ving": "harnessing",
         "vs": "harnesses"
-      }
+      },
+      "tips": "Mẹo: 'harness + solar/wind power / data'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "harsh-adj",
@@ -500,7 +556,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “khắc nghiệt; gay gắt” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “khắc nghiệt; gay gắt” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “khắc nghiệt; gay gắt” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "haste-n",
@@ -534,7 +595,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự vội vàng; hấp tấp” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự vội vàng; hấp tấp” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự vội vàng; hấp tấp” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "hazard-n",
@@ -566,7 +632,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "hazardous-adj",
@@ -604,7 +674,11 @@
         "hazardous conditions"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "headcount-n",
@@ -639,7 +713,11 @@
         "reduce headcount"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "headhunter-n",
@@ -676,7 +754,11 @@
         "retain a headhunter"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "headquarters-n",
@@ -715,7 +797,11 @@
         "headquarters building"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "heal-v",
@@ -755,7 +841,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “hồi phục; chữa lành” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “hồi phục; chữa lành” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “hồi phục; chữa lành” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "heating-n",
@@ -791,7 +882,11 @@
         "heating costs"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "heed-v",
@@ -804,7 +899,7 @@
         {
           "pos": "verb",
           "meaning_vi": "chú ý, nghe theo (cảnh báo)",
-          "definition_en": "chú ý, nghe theo (cảnh báo)"
+          "definition_en": "to pay attention to or take notice of advice or a warning"
         }
       ],
       "examples": [
@@ -825,7 +920,12 @@
         "v3": "heeded",
         "ving": "heeding",
         "vs": "heeds"
-      }
+      },
+      "tips": "Mẹo: 'heed + warning / advice'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "heighten-v",
@@ -865,7 +965,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “tăng cường; làm gia tăng” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “tăng cường; làm gia tăng” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “tăng cường; làm gia tăng” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "heir-n",
@@ -899,7 +1004,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “người kế thừa; người thừa kế” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “người kế thừa; người thừa kế” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “người kế thừa; người thừa kế” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "hesitate-v",
@@ -939,7 +1049,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “do dự; ngần ngại” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “do dự; ngần ngại” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “do dự; ngần ngại” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "highlight-v",
@@ -979,7 +1094,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “làm nổi bật; nhấn mạnh” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “làm nổi bật; nhấn mạnh” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “làm nổi bật; nhấn mạnh” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "hinder-v",
@@ -1019,7 +1139,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cản trở; gây khó khăn” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cản trở; gây khó khăn” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cản trở; gây khó khăn” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "hint-n",
@@ -1053,7 +1178,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “gợi ý; dấu hiệu nhẹ” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “gợi ý; dấu hiệu nhẹ” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “gợi ý; dấu hiệu nhẹ” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "hire-v",
@@ -1107,7 +1237,11 @@
         "hire a vehicle"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "hiring-n",
@@ -1150,6 +1284,10 @@
         "seasonal hiring",
         "hiring freeze",
         "hiring manager"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1184,7 +1322,12 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “trung thực; thẳng thắn” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “trung thực; thẳng thắn” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “trung thực; thẳng thắn” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "horizon-n",
@@ -1218,7 +1361,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chân trời; tầm nhìn (kế hoạch)” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chân trời; tầm nhìn (kế hoạch)” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chân trời; tầm nhìn (kế hoạch)” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "hospitality-n",
@@ -1258,7 +1406,11 @@
         "hospitality services"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "host-v",
@@ -1317,6 +1469,10 @@
       "collocations": [
         "host a conference",
         "event host"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1354,7 +1510,11 @@
         "hotline number"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "hour-n",
@@ -1394,7 +1554,11 @@
         "per hour"
       ],
       "cefr_level": "A1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "hourly-adj",
@@ -1432,7 +1596,11 @@
         "hourly wage"
       ],
       "cefr_level": "B2",
-      "level_basis": "Cambridge Dictionary level B2; adjective sense selected"
+      "level_basis": "Cambridge Dictionary level B2; adjective sense selected",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "housekeeping-n",
@@ -1464,7 +1632,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "huge-adj",
@@ -1498,7 +1670,12 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “to lớn; khổng lồ” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “to lớn; khổng lồ” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “to lớn; khổng lồ” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "humid-adj",
@@ -1530,7 +1707,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "haphazard-a",
@@ -1558,7 +1739,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Haphazard manner/system.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "hasten-v",
@@ -1586,7 +1768,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Hasten + process/decision.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
   "total": 42

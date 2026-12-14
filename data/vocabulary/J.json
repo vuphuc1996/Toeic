@@ -43,7 +43,11 @@
         "janitorial staff"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "janitorial-adj",
@@ -86,7 +90,11 @@
         "janitorial supplies"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "jargon-n",
@@ -120,7 +128,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “thuật ngữ chuyên ngành” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “thuật ngữ chuyên ngành” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “thuật ngữ chuyên ngành” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "jeopardize-v",
@@ -164,7 +177,11 @@
         "jeopardize a timeline"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "job-description-n",
@@ -201,7 +218,11 @@
         "detailed job description"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "job-fair-n",
@@ -238,7 +259,11 @@
         "university job fair"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "job-rotation-n",
@@ -275,7 +300,11 @@
         "department job rotation"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "job-shadowing-n",
@@ -312,7 +341,11 @@
         "job shadowing session"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "join-v",
@@ -361,7 +394,11 @@
         "join the company"
       ],
       "cefr_level": "A1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "joint-adj",
@@ -395,7 +432,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “chung; liên kết” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “chung; liên kết” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “chung; liên kết” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "jointly-adv",
@@ -433,7 +475,11 @@
         "jointly hosted by"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "journal-n",
@@ -472,7 +518,11 @@
         "keep a journal"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "journey-n",
@@ -511,6 +561,10 @@
       "collocations": [
         "business journey",
         "return journey"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -551,7 +605,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đánh giá; xét xử” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đánh giá; xét xử” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đánh giá; xét xử” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "judicial-adj",
@@ -584,7 +643,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “thuộc tư pháp; tòa án” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “thuộc tư pháp; tòa án” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “thuộc tư pháp; tòa án” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "junction-n",
@@ -618,7 +682,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “giao lộ; điểm nối” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “giao lộ; điểm nối” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “giao lộ; điểm nối” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "juncture-n",
@@ -631,7 +700,7 @@
         {
           "pos": "noun",
           "meaning_vi": "thời điểm then chốt",
-          "definition_en": "thời điểm then chốt"
+          "definition_en": "a particular point in events or time"
         }
       ],
       "examples": [
@@ -645,7 +714,12 @@
         "TIME"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Cụm cố định: 'at this juncture' = vào lúc này."
+      "tip": "Mẹo: Cụm cố định: 'at this juncture' = vào lúc này.",
+      "tips": "Mẹo: Cụm cố định: 'at this juncture' = vào lúc này.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "junior-adj",
@@ -699,6 +773,10 @@
       "collocations": [
         "junior staff",
         "junior position"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -734,7 +812,11 @@
         "within the jurisdiction"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "justify-v",
@@ -775,7 +857,11 @@
         "justify a business decision"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "juvenile-adj",
@@ -809,7 +895,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “non nớt; thuộc thanh thiếu niên” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “non nớt; thuộc thanh thiếu niên” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “non nớt; thuộc thanh thiếu niên” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     }
   ],
   "total": 21

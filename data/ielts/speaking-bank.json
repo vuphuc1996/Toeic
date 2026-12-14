@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "total": 12,
+  "total": 17,
   "sets": [
     {
       "id": "ielts-sp-p1-01",
@@ -380,6 +380,113 @@
       "tips": [
         "Mẹo Part 3 Urbanization: Dùng cụm 'It mostly comes down to...' để mở đầu câu trả lời rõ ý ngay lập tức."
       ]
+    },
+    {
+      "id": "ielts-sp-p1-05",
+      "part": "Part 1",
+      "topic": "Communication & Meetings",
+      "bandTarget": "7.0+",
+      "questions": [
+        {
+          "question": "Do you prefer video calls or in-person meetings?",
+          "sampleAnswer": "For quick status updates, video calls save a lot of commuting time, but for brainstorming or resolving sensitive issues, nothing beats meeting face-to-face because it's much easier to read body language.",
+          "usefulPhrases": [
+            "status updates",
+            "save commuting time",
+            "read body language"
+          ]
+        },
+        {
+          "question": "How do you usually prepare before an important presentation?",
+          "sampleAnswer": "I start by outlining three key takeaways, then I rehearse the transitions out loud with a timer so I don't rush through the conclusion.",
+          "usefulPhrases": [
+            "key takeaways",
+            "rehearse out loud",
+            "rush through"
+          ]
+        }
+      ],
+      "tips": "Trả lời ngắn gọn 2-3 câu theo công thức Trả lời trực tiếp -> Lý do -> Ví dụ cụ thể."
+    },
+    {
+      "id": "ielts-sp-p1-06",
+      "part": "Part 1",
+      "topic": "Time Management",
+      "bandTarget": "7.0+",
+      "questions": [
+        {
+          "question": "How do you organize your daily tasks at work or school?",
+          "sampleAnswer": "Every morning I block out ninety minutes on my calendar for my highest-priority task before checking emails, which keeps my day from getting derailed by minor requests.",
+          "usefulPhrases": [
+            "block out",
+            "highest-priority task",
+            "get derailed"
+          ]
+        },
+        {
+          "question": "Do you work better under tight deadlines?",
+          "sampleAnswer": "A moderate deadline keeps me focused, though overly tight timelines usually leave less room for double-checking details.",
+          "usefulPhrases": [
+            "moderate deadline",
+            "leave less room for"
+          ]
+        }
+      ],
+      "tips": "Dùng các cụm động từ tự nhiên như block out, stay on track, wrap up."
+    },
+    {
+      "id": "ielts-sp-p2-06",
+      "part": "Part 2",
+      "topic": "Describe a time you solved a problem as part of a team",
+      "bandTarget": "7.5+",
+      "questions": [
+        {
+          "question": "Describe a time you solved a problem as part of a team. You should say: what the problem was, who you worked with, how you solved it, and how you felt afterward.",
+          "sampleAnswer": "Two months ago, our shipping schedule was disrupted by a supplier delay right before a major client launch. Four of us from logistics and customer support hopped on a quick call, divided the affected orders by urgency, and negotiated overnight air freight for the top ten accounts. Everyone stayed calm and communicated clearly, which taught me how decisive coordination turns a potential crisis into trust-building.",
+          "usefulPhrases": [
+            "disrupted by",
+            "divided by urgency",
+            "turn a crisis into"
+          ]
+        }
+      ],
+      "tips": "Nhấn mạnh động từ hành động (divided, negotiated, coordinated) để ghi điểm Lexical Resource."
+    },
+    {
+      "id": "ielts-sp-p3-04",
+      "part": "Part 3",
+      "topic": "Remote Work & Productivity",
+      "bandTarget": "7.5+",
+      "questions": [
+        {
+          "question": "How has remote work changed the way companies evaluate employee performance?",
+          "sampleAnswer": "Many forward-thinking organizations have shifted from measuring hours spent at a desk to evaluating measurable outputs and project milestones, although managers still struggle to maintain spontaneous collaboration across time zones.",
+          "usefulPhrases": [
+            "shift from ... to",
+            "measurable outputs",
+            "spontaneous collaboration"
+          ]
+        }
+      ],
+      "tips": "Đưa ra hai chiều phân tích (lợi ích và thách thức) để đạt band 7.5+."
+    },
+    {
+      "id": "ielts-sp-p3-05",
+      "part": "Part 3",
+      "topic": "Consumer Habits & Sustainability",
+      "bandTarget": "7.5+",
+      "questions": [
+        {
+          "question": "Why do some consumers hesitate to buy eco-friendly products even when they care about the environment?",
+          "sampleAnswer": "Price premiums remain the biggest barrier, especially during periods of inflation. In addition, vague marketing claims—often called greenwashing—make shoppers skeptical about whether paying extra actually creates a tangible environmental benefit.",
+          "usefulPhrases": [
+            "price premiums",
+            "greenwashing",
+            "tangible benefit"
+          ]
+        }
+      ],
+      "tips": "Kết hợp từ vựng học thuật (tangible, skeptical, price premium) một cách tự nhiên."
     }
   ]
 }

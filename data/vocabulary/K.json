@@ -34,7 +34,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “sắc bén; nhiệt tình; muốn” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “sắc bén; nhiệt tình; muốn” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “sắc bén; nhiệt tình; muốn” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "keep-v",
@@ -74,7 +79,12 @@
       "collocations": [],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, A1): Ghi nhớ nghĩa “giữ; duy trì” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (v, A1): Ghi nhớ nghĩa “giữ; duy trì” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (v, A1): Ghi nhớ nghĩa “giữ; duy trì” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "key-adj",
@@ -128,6 +138,10 @@
       "collocations": [
         "key factor",
         "key information"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -165,7 +179,11 @@
         "track key performance indicators"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "keynote-n",
@@ -204,7 +222,11 @@
         "keynote address"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "keynote-speaker-n",
@@ -241,7 +263,11 @@
         "conference keynote speaker"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "kickoff-n",
@@ -275,7 +301,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “buổi khởi động (dự án)” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “buổi khởi động (dự án)” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “buổi khởi động (dự án)” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "kindred-adj",
@@ -288,7 +319,7 @@
         {
           "pos": "adjective",
           "meaning_vi": "tương đồng, cùng chí hướng",
-          "definition_en": "tương đồng, cùng chí hướng"
+          "definition_en": "similar in kind; related"
         }
       ],
       "examples": [
@@ -302,7 +333,12 @@
         "ENVIRONMENT"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Dùng trước danh từ chỉ đối tác/tổ chức."
+      "tip": "Mẹo: Dùng trước danh từ chỉ đối tác/tổ chức.",
+      "tips": "Mẹo: Dùng trước danh từ chỉ đối tác/tổ chức.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "kiosk-n",
@@ -336,7 +372,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “quầy tự phục vụ; ki-ốt” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “quầy tự phục vụ; ki-ốt” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “quầy tự phục vụ; ki-ốt” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "kit-n",
@@ -370,7 +411,12 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “bộ dụng cụ; bộ tài liệu” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “bộ dụng cụ; bộ tài liệu” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “bộ dụng cụ; bộ tài liệu” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "kitchen-n",
@@ -402,7 +448,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "knob-n",
@@ -436,7 +486,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “núm vặn; tay nắm tròn” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “núm vặn; tay nắm tròn” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “núm vặn; tay nắm tròn” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "knot-n",
@@ -470,7 +525,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “nút thắt; hải lý (tốc độ tàu)” gắn với ngữ cảnh công việc."
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “nút thắt; hải lý (tốc độ tàu)” gắn với ngữ cảnh công việc.",
+      "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “nút thắt; hải lý (tốc độ tàu)” gắn với ngữ cảnh công việc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "knowledge-n",
@@ -523,7 +583,11 @@
         "knowledge of English"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "knowledgeable-adj",
@@ -566,6 +630,10 @@
         "knowledgeable staff",
         "knowledgeable advisor",
         "highly knowledgeable"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     }
   ],

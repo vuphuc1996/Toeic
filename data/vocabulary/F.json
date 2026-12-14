@@ -44,7 +44,11 @@
         "fabricate components"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "facilitate-v",
@@ -91,7 +95,11 @@
         "facilitate the approval process"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "facilitator-n",
@@ -132,7 +140,11 @@
         "meeting facilitator"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "facility-n",
@@ -172,7 +184,11 @@
         "production facility"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "factor-n",
@@ -206,7 +222,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “yếu tố; nhân tố” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “yếu tố; nhân tố” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “yếu tố; nhân tố” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "factory-n",
@@ -245,6 +266,10 @@
       "collocations": [
         "factory worker",
         "factory floor"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -278,7 +303,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “khoa; đội ngũ giảng viên; năng lực” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “khoa; đội ngũ giảng viên; năng lực” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “khoa; đội ngũ giảng viên; năng lực” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "failure-n",
@@ -319,6 +349,10 @@
       "collocations": [
         "system failure",
         "failure to deliver"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -359,7 +393,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “chững lại; suy yếu” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “chững lại; suy yếu” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “chững lại; suy yếu” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "familiar-adj",
@@ -393,7 +432,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “quen thuộc; thông thạo” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “quen thuộc; thông thạo” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “quen thuộc; thông thạo” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fare-n",
@@ -428,7 +472,11 @@
         "one-way fare"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fatigue-n",
@@ -460,7 +508,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "faulty-adj",
@@ -498,7 +550,11 @@
         "faulty component"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "favorable-adj",
@@ -532,7 +588,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “thuận lợi; có lợi” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “thuận lợi; có lợi” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “thuận lợi; có lợi” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "feasibility-n",
@@ -567,7 +628,11 @@
         "technical feasibility"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "feasible-adj",
@@ -599,7 +664,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "feature-n",
@@ -638,6 +707,10 @@
       "collocations": [
         "key feature",
         "product feature"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -672,7 +745,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “liên bang” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “liên bang” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “liên bang” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fee-n",
@@ -706,7 +784,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phí; lệ phí” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phí; lệ phí” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phí; lệ phí” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "feedback-n",
@@ -745,6 +828,10 @@
       "collocations": [
         "customer feedback",
         "provide feedback"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -758,7 +845,7 @@
         {
           "pos": "verb",
           "meaning_vi": "giả vờ",
-          "definition_en": "giả vờ"
+          "definition_en": "to pretend to be affected by a feeling, state, or injury"
         }
       ],
       "examples": [
@@ -779,7 +866,12 @@
         "v3": "feigned",
         "ving": "feigning",
         "vs": "feigns"
-      }
+      },
+      "tips": "Mẹo: Đồng nghĩa với 'pretend'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "ferry-n",
@@ -816,7 +908,11 @@
         "ferry crossing"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fetch-v",
@@ -856,7 +952,12 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “lấy về; bán được giá” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “lấy về; bán được giá” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “lấy về; bán được giá” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fiasco-n",
@@ -890,7 +991,12 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “thất bại thảm hại” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “thất bại thảm hại” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “thất bại thảm hại” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fidelity-n",
@@ -903,7 +1009,7 @@
         {
           "pos": "noun",
           "meaning_vi": "độ trung thực, chính xác (âm thanh/hình ảnh)",
-          "definition_en": "độ trung thực, chính xác (âm thanh/hình ảnh)"
+          "definition_en": "faithfulness to a person, cause, or standard; exactness of reproduction"
         }
       ],
       "examples": [
@@ -917,7 +1023,12 @@
         "QUALITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Viết tắt quen thuộc là 'Hi-Fi' (High Fidelity)."
+      "tip": "Mẹo: Viết tắt quen thuộc là 'Hi-Fi' (High Fidelity).",
+      "tips": "Mẹo: Viết tắt quen thuộc là 'Hi-Fi' (High Fidelity).",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "fiduciary-adj",
@@ -930,7 +1041,7 @@
         {
           "pos": "adjective",
           "meaning_vi": "thuộc ủy thác tài chính",
-          "definition_en": "thuộc ủy thác tài chính"
+          "definition_en": "involving trust, especially with regard to the relationship between a trustee and beneficiary"
         }
       ],
       "examples": [
@@ -944,7 +1055,12 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Từ chuyên ngành tài chính-ngân hàng."
+      "tip": "Mẹo: Từ chuyên ngành tài chính-ngân hàng.",
+      "tips": "Mẹo: Từ chuyên ngành tài chính-ngân hàng.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "figure-n",
@@ -978,7 +1094,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “số liệu; nhân vật” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “số liệu; nhân vật” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “số liệu; nhân vật” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "file-v",
@@ -1018,7 +1139,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “nộp (hồ sơ); lưu trữ” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “nộp (hồ sơ); lưu trữ” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “nộp (hồ sơ); lưu trữ” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "filter-v",
@@ -1058,7 +1184,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “lọc; sàng lọc” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “lọc; sàng lọc” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “lọc; sàng lọc” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "final-adj",
@@ -1092,7 +1223,12 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “cuối cùng; chung cuộc” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “cuối cùng; chung cuộc” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “cuối cùng; chung cuộc” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "finalize-v",
@@ -1136,7 +1272,11 @@
         "finalize travel arrangements"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "finance-v",
@@ -1198,6 +1338,10 @@
       "collocations": [
         "corporate finance",
         "finance a project"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1235,7 +1379,11 @@
         "financial position"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "financially-adv",
@@ -1272,7 +1420,11 @@
         "financially independent"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "financier-n",
@@ -1309,7 +1461,11 @@
         "financier's backing"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "financing-n",
@@ -1352,7 +1508,11 @@
         "financing arrangement"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fine-n",
@@ -1386,7 +1546,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “tiền phạt” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “tiền phạt” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “tiền phạt” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fire-drill-n",
@@ -1423,7 +1588,11 @@
         "participate in a fire drill"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fireproof-adj",
@@ -1460,7 +1629,11 @@
         "fireproof coating"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "firm-n",
@@ -1494,7 +1667,12 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “công ty; hãng” gắn với ví dụ công sở."
+      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “công ty; hãng” gắn với ví dụ công sở.",
+      "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “công ty; hãng” gắn với ví dụ công sở.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "first-aid-n",
@@ -1526,7 +1704,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "first-aid-kit-n",
@@ -1558,7 +1740,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fiscal-adj",
@@ -1593,7 +1779,11 @@
         "fiscal policy"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fiscal-year-n",
@@ -1628,7 +1818,11 @@
         "end of fiscal year"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fiscally-adv",
@@ -1665,7 +1859,11 @@
         "fiscally sound"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fixture-n",
@@ -1703,7 +1901,11 @@
         "ceiling fixture"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "flawless-adj",
@@ -1716,7 +1918,7 @@
         {
           "pos": "adjective",
           "meaning_vi": "hoàn hảo, không tì vết",
-          "definition_en": "hoàn hảo, không tì vết"
+          "definition_en": "without any blemishes or imperfections; perfect"
         }
       ],
       "examples": [
@@ -1730,7 +1932,12 @@
         "QUALITY"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: Flaw (lỗi) + -less (không) -> không lỗi."
+      "tip": "Mẹo: Flaw (lỗi) + -less (không) -> không lỗi.",
+      "tips": "Mẹo: Flaw (lỗi) + -less (không) -> không lỗi.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "fleet-n",
@@ -1765,7 +1972,11 @@
         "fleet management"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "flexibility-n",
@@ -1806,7 +2017,11 @@
         "scheduling flexibility"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "flexible-adj",
@@ -1860,7 +2075,11 @@
         "flexible hours"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "flexibly-adv",
@@ -1903,6 +2122,10 @@
         "respond flexibly",
         "schedule flexibly",
         "operate flexibly"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1935,7 +2158,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "floor-plan-n",
@@ -1967,7 +2194,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "flooring-n",
@@ -2004,7 +2235,11 @@
         "flooring installation"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fluctuate-v",
@@ -2051,6 +2286,10 @@
       "collocations": [
         "prices fluctuate",
         "fluctuate significantly"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2088,7 +2327,11 @@
         "focus group participant"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "follow-up-n",
@@ -2126,7 +2369,11 @@
         "follow-up interview"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "forecast-v",
@@ -2182,6 +2429,10 @@
       "collocations": [
         "sales forecast",
         "forecast demand"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2226,7 +2477,11 @@
         "lender forecloses on a home"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "foreclosure-n",
@@ -2264,7 +2519,11 @@
         "foreclosure notice"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "forerunner-n",
@@ -2277,7 +2536,7 @@
         {
           "pos": "noun",
           "meaning_vi": "tiền thân, người đi đầu",
-          "definition_en": "tiền thân, người đi đầu"
+          "definition_en": "a person or thing that precedes the coming or development of someone or something else"
         }
       ],
       "examples": [
@@ -2291,7 +2550,12 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Fore- (trước) + runner -> mẫu đi trước."
+      "tip": "Mẹo: Fore- (trước) + runner -> mẫu đi trước.",
+      "tips": "Mẹo: Fore- (trước) + runner -> mẫu đi trước.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "foresee-v",
@@ -2332,7 +2596,11 @@
         "foresee demand"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "foreseeable-adj",
@@ -2367,7 +2635,11 @@
         "foreseeable risk"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "forfeit-v",
@@ -2411,7 +2683,11 @@
         "forfeit a discount"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "forfeiture-n",
@@ -2448,7 +2724,11 @@
         "risk forfeiture"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "forgo-v",
@@ -2461,7 +2741,7 @@
         {
           "pos": "verb",
           "meaning_vi": "từ bỏ, không nhận (quyền lợi)",
-          "definition_en": "từ bỏ, không nhận (quyền lợi)"
+          "definition_en": "to omit or decline to take something pleasant or valuable; to go without"
         }
       ],
       "examples": [
@@ -2482,7 +2762,12 @@
         "v3": "forgoed",
         "ving": "forgoing",
         "vs": "forgoes"
-      }
+      },
+      "tips": "Mẹo: Khác 'forego' (đi trước); forgo = bỏ qua/không lấy.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "forklift-n",
@@ -2519,7 +2804,11 @@
         "forklift truck"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "formerly-adv",
@@ -2557,7 +2846,11 @@
         "formerly served as"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "formulate-v",
@@ -2570,7 +2863,7 @@
         {
           "pos": "verb",
           "meaning_vi": "xây dựng, đề ra (kế hoạch/chiến lược)",
-          "definition_en": "xây dựng, đề ra (kế hoạch/chiến lược)"
+          "definition_en": "to create or devise methodically a strategy or proposal"
         }
       ],
       "examples": [
@@ -2591,7 +2884,12 @@
         "v3": "formulated",
         "ving": "formulating",
         "vs": "formulates"
-      }
+      },
+      "tips": "Mẹo: Hay đi với 'plan', 'policy', 'strategy'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "fortify-v",
@@ -2604,7 +2902,7 @@
         {
           "pos": "verb",
           "meaning_vi": "tăng cường, củng cố",
-          "definition_en": "tăng cường, củng cố"
+          "definition_en": "to strengthen a place or system against attack or failure"
         }
       ],
       "examples": [
@@ -2625,7 +2923,12 @@
         "v3": "fortifyed",
         "ving": "fortifying",
         "vs": "fortifys"
-      }
+      },
+      "tips": "Mẹo: Đuôi -fy là động từ.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "forward-v",
@@ -2666,6 +2969,10 @@
       "collocations": [
         "forward an email",
         "forward a customer request"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2679,7 +2986,7 @@
         {
           "pos": "verb",
           "meaning_vi": "thúc đẩy, nuôi dưỡng",
-          "definition_en": "thúc đẩy, nuôi dưỡng"
+          "definition_en": "to encourage or promote the development of something"
         }
       ],
       "examples": [
@@ -2700,7 +3007,12 @@
         "v3": "fostered",
         "ving": "fostering",
         "vs": "fosters"
-      }
+      },
+      "tips": "Mẹo: Nghĩa TOEIC: khuyến khích phát triển (innovation, teamwork).",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "fragile-adj",
@@ -2738,7 +3050,11 @@
         "fragile label"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "franchise-n",
@@ -2787,7 +3103,11 @@
         "franchise operation"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "franchisee-n",
@@ -2822,7 +3142,11 @@
         "local franchisee"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "franchisor-n",
@@ -2857,7 +3181,11 @@
         "franchisor network"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fraudulent-adj",
@@ -2870,7 +3198,7 @@
         {
           "pos": "adjective",
           "meaning_vi": "gian lận, lừa đảo",
-          "definition_en": "gian lận, lừa đảo"
+          "definition_en": "obtained, done by, or involving deception, especially criminal deception"
         }
       ],
       "examples": [
@@ -2884,7 +3212,12 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Danh từ gốc là 'fraud' (sự gian lận)."
+      "tip": "Mẹo: Danh từ gốc là 'fraud' (sự gian lận).",
+      "tips": "Mẹo: Danh từ gốc là 'fraud' (sự gian lận).",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "freight-n",
@@ -2924,7 +3257,11 @@
         "freight forwarder"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "freight-charge-n",
@@ -2961,7 +3298,11 @@
         "waive the freight charge"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "frequent-adj",
@@ -3002,6 +3343,10 @@
       "collocations": [
         "frequent visits",
         "frequent delays"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -3039,7 +3384,11 @@
         "by Friday"
       ],
       "cefr_level": "A1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fringe-n",
@@ -3052,7 +3401,7 @@
         {
           "pos": "noun",
           "meaning_vi": "phúc lợi phụ; rìa ngoài",
-          "definition_en": "phúc lợi phụ; rìa ngoài"
+          "definition_en": "an extra benefit or the outer edge of an area or group"
         }
       ],
       "examples": [
@@ -3066,7 +3415,12 @@
         "CAREER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Cụm cố định HR: 'fringe benefits'."
+      "tip": "Mẹo: Cụm cố định HR: 'fringe benefits'.",
+      "tips": "Mẹo: Cụm cố định HR: 'fringe benefits'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "fruition-n",
@@ -3079,7 +3433,7 @@
         {
           "pos": "noun",
           "meaning_vi": "sự đơm hoa kết trái, thành hiện thực",
-          "definition_en": "sự đơm hoa kết trái, thành hiện thực"
+          "definition_en": "the point at which a plan or project is realized"
         }
       ],
       "examples": [
@@ -3093,7 +3447,12 @@
         "CAREER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Cụm cố định: 'come to fruition'."
+      "tip": "Mẹo: Cụm cố định: 'come to fruition'.",
+      "tips": "Mẹo: Cụm cố định: 'come to fruition'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "fulfill-v",
@@ -3140,7 +3499,11 @@
         "fulfill a requirement"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fulfillment-n",
@@ -3181,7 +3544,11 @@
         "fulfillment center"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "fulfillment-center-n",
@@ -3218,7 +3585,11 @@
         "fulfillment center staff"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "function-v",
@@ -3275,6 +3646,10 @@
       "collocations": [
         "main function",
         "function properly"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -3303,7 +3678,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Formidable competitor/challenge.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "frivolous-a",
@@ -3331,7 +3707,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Frivolous spending/claim.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "frugal-a",
@@ -3359,7 +3736,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Frugal = economical.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
   "total": 90

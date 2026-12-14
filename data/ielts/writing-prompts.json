@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "total": 14,
+  "total": 20,
   "prompts": [
     {
       "id": "ielts-w-t1-01",
@@ -353,6 +353,138 @@
       "tips": [
         "Mẹo cấu trúc cân bằng: Nêu lợi ích chính + thừa nhận rủi ro (Nevertheless...) + đưa giải pháp quản lý (Fortunately...) giúp bài đạt điểm Task Response rất cao."
       ]
+    },
+    {
+      "id": "ielts-w-t1-07",
+      "task": "Task 1",
+      "type": "Bar Chart",
+      "bandTarget": "7.5+",
+      "prompt": "The bar chart compares average monthly spending on housing, food, and transportation in four cities in 2023.",
+      "outline": [
+        "Introduction: Paraphrase đề bài.",
+        "Overview: Housing chiếm tỷ trọng lớn nhất ở cả 4 thành phố; chênh lệch lớn nhất nằm ở chi phí nhà ở.",
+        "Body 1: So sánh hai thành phố chi phí cao nhất.",
+        "Body 2: So sánh hai thành phố còn lại và hạng mục transportation."
+      ],
+      "keyVocabulary": [
+        "account for the largest share",
+        "outpace",
+        "comparatively modest",
+        "disparity"
+      ],
+      "modelEssay": "The bar chart illustrates average monthly household expenditure across three categories—housing, food, and transportation—in four cities in 2023.\n\nOverall, housing constituted the largest expense in every city, whereas transportation consistently represented the smallest share. Moreover, the sharpest cross-city disparity was observed in accommodation costs rather than food or transit.",
+      "translationVi": "Biểu đồ cột minh họa chi tiêu hộ gia đình trung bình hằng tháng cho ba hạng mục — nhà ở, thực phẩm và đi lại — tại bốn thành phố năm 2023. Nhìn chung, nhà ở chiếm tỷ trọng lớn nhất ở mọi thành phố, trong khi đi lại luôn chiếm phần nhỏ nhất.",
+      "tips": "Không liệt kê từng con số rời rạc; hãy nhóm theo mức cao nhất/thấp nhất và dùng từ nối so sánh."
+    },
+    {
+      "id": "ielts-w-t1-08",
+      "task": "Task 1",
+      "type": "Process Diagram",
+      "bandTarget": "7.5+",
+      "prompt": "The diagram illustrates the stages involved in recycling used aluminum beverage cans into new products.",
+      "outline": [
+        "Introduction: Mô tả quy trình tuần hoàn khép kín.",
+        "Overview: Nêu tổng số bước từ thu gom đến sản xuất lon mới (khoảng 6 tuần).",
+        "Body 1: Thu gom, phân loại, nghiền và làm sạch.",
+        "Body 2: Nung chảy, cán mỏng và dập thành lon mới."
+      ],
+      "keyVocabulary": [
+        "closed-loop process",
+        "sort and shred",
+        "molten metal",
+        "roll into sheets"
+      ],
+      "modelEssay": "The diagram outlines the closed-loop recycling process through which discarded aluminum cans are transformed back into new beverage containers.\n\nOverall, the cycle comprises six main stages, beginning with household collection and culminating in retail redistribution, demonstrating how aluminum can be reused without losing quality.",
+      "translationVi": "Sơ đồ mô tả quy trình tái chế khép kín biến lon nhôm đã qua sử dụng thành lon đồ uống mới. Nhìn chung, chu trình gồm sáu giai đoạn chính từ thu gom hộ gia đình đến phân phối lại.",
+      "tips": "Dùng thì hiện tại đơn bị động và các từ nối trình tự (initially, subsequently, ultimately)."
+    },
+    {
+      "id": "ielts-w-t1-09",
+      "task": "Task 1",
+      "type": "Table",
+      "bandTarget": "7.5+",
+      "prompt": "The table shows customer satisfaction ratings across five service metrics for an airline in 2019 and 2024.",
+      "outline": [
+        "Introduction: Paraphrase bảng số liệu.",
+        "Overview: Mức hài lòng tổng thể tăng ở 4/5 tiêu chí, mạnh nhất là đặt vé trực tuyến.",
+        "Body 1: Các tiêu chí tăng điểm rõ rệt.",
+        "Body 2: Tiêu chí giữ nguyên hoặc giảm nhẹ (không gian chỗ ngồi)."
+      ],
+      "keyVocabulary": [
+        "register an increase",
+        "online booking",
+        "lag behind",
+        "marginally"
+      ],
+      "modelEssay": "The table compares passenger satisfaction scores across five service dimensions for an airline between 2019 and 2024.\n\nOverall, customer approval improved in four out of five categories, with digital booking experiencing the most substantial gain, while cabin seating comfort remained the lowest-rated aspect.",
+      "translationVi": "Bảng so sánh điểm hài lòng của hành khách qua năm tiêu chí dịch vụ của một hãng hàng không giữa năm 2019 và 2024. Nhìn chung, sự hài lòng tăng ở 4/5 hạng mục.",
+      "tips": "Luôn nêu xu hướng nổi bật nhất trong Overview trước khi đi vào số liệu chi tiết."
+    },
+    {
+      "id": "ielts-w-t2-09",
+      "task": "Task 2",
+      "type": "Opinion",
+      "bandTarget": "7.5+",
+      "prompt": "Some companies allow employees to work a four-day week without reducing their salaries. Do the advantages outweigh the disadvantages?",
+      "outline": [
+        "Introduction: Nêu bối cảnh và khẳng định lợi ích vượt trội nếu triển khai có chọn lọc.",
+        "Body 1: Lợi ích — giảm kiệt sức, tăng tập trung và giữ chân nhân sự.",
+        "Body 2: Hạn chế — áp lực lịch trực với ngành dịch vụ khách hàng và giải pháp luân phiên.",
+        "Conclusion: Tóm tắt quan điểm cân bằng."
+      ],
+      "keyVocabulary": [
+        "burnout",
+        "retention rate",
+        "staggered shifts",
+        "net productivity"
+      ],
+      "modelEssay": "A growing number of employers have experimented with a four-day workweek at full pay. While this model poses scheduling challenges for client-facing industries, I believe its productivity and retention benefits clearly outweigh the drawbacks.\n\nPrimarily, an extra rest day curbs employee burnout and sharpens focus during working hours, reducing absenteeism and costly staff turnover.",
+      "translationVi": "Ngày càng nhiều doanh nghiệp thử nghiệm tuần làm việc bốn ngày giữ nguyên lương. Dù mô hình này đặt ra thách thức xếp lịch cho ngành dịch vụ khách hàng, lợi ích về năng suất và giữ chân nhân sự rõ ràng vượt trội hơn.",
+      "tips": "Đưa ví dụ ngành nghề cụ thể (bán lẻ/hỗ trợ khách hàng vs. công việc tri thức) để lập luận chặt chẽ."
+    },
+    {
+      "id": "ielts-w-t2-10",
+      "task": "Task 2",
+      "type": "Discussion",
+      "bandTarget": "7.5+",
+      "prompt": "Some people think businesses should focus solely on maximizing profits, while others believe they have a responsibility to address social and environmental issues. Discuss both views and give your opinion.",
+      "outline": [
+        "Introduction: Giới thiệu hai quan điểm và nêu lập trường cân bằng nghiêng về trách nhiệm xã hội dài hạn.",
+        "Body 1: Lý do ưu tiên lợi nhuận (tạo việc làm, đổi mới, trách nhiệm với cổ đông).",
+        "Body 2: Lý do cần trách nhiệm xã hội/môi trường (rủi ro pháp lý, niềm tin khách hàng, bền vững).",
+        "Conclusion: Kết luận."
+      ],
+      "keyVocabulary": [
+        "fiduciary duty",
+        "long-term viability",
+        "regulatory compliance",
+        "brand equity"
+      ],
+      "modelEssay": "Whether corporations should prioritize shareholder returns above all else or actively tackle social and environmental challenges remains widely debated. Although profitability is essential for survival, integrating sustainable practices is increasingly vital for long-term commercial success.\n\nAdvocates of profit maximization argue that financially healthy firms create jobs, fund innovation, and generate tax revenue.",
+      "translationVi": "Việc doanh nghiệp nên đặt lợi nhuận cổ đông lên hàng đầu hay chủ động giải quyết các vấn đề xã hội và môi trường vẫn còn nhiều tranh luận. Dù lợi nhuận là điều kiện sống còn, phát triển bền vững ngày càng thiết yếu cho thành công dài hạn.",
+      "tips": "Trình bày công bằng cả hai luồng quan điểm trước khi chốt quan điểm cá nhân."
+    },
+    {
+      "id": "ielts-w-t2-11",
+      "task": "Task 2",
+      "type": "Problem-Solution",
+      "bandTarget": "7.5+",
+      "prompt": "Many urban areas suffer from severe traffic congestion during peak commuting hours. What are the main causes, and what measures can governments take to address this?",
+      "outline": [
+        "Introduction: Nêu thực trạng ùn tắc giờ cao điểm.",
+        "Body 1 (Causes): Phụ thuộc xe cá nhân và quy hoạch khu dân cư tách rời khu việc làm.",
+        "Body 2 (Solutions): Đầu tư giao thông công cộng nhanh, phí vào nội đô và khuyến khích giờ làm linh hoạt.",
+        "Conclusion: Khẳng định cần kết hợp hạ tầng và chính sách."
+      ],
+      "keyVocabulary": [
+        "peak-hour gridlock",
+        "public transit",
+        "congestion pricing",
+        "flexible working hours"
+      ],
+      "modelEssay": "Traffic gridlock during rush hours has become a chronic problem in major cities worldwide. This issue stems largely from overreliance on private vehicles and inadequate public transit networks, yet targeted policy measures can substantially ease the strain.\n\nExpanding reliable metro and bus corridors alongside staggered office hours offers commuters practical alternatives to driving alone.",
+      "translationVi": "Ùn tắc giao thông giờ cao điểm đã trở thành vấn đề mãn tính tại nhiều đô thị lớn. Nguyên nhân chủ yếu do phụ thuộc xe cá nhân và hạ tầng công cộng chưa đáp ứng, nhưng các giải pháp đồng bộ có thể giảm tải đáng kể.",
+      "tips": "Mỗi nguyên nhân nêu ở Body 1 nên có giải pháp tương ứng ở Body 2."
     }
   ]
 }

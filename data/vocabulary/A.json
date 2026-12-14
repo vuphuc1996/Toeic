@@ -13,7 +13,7 @@
         {
           "pos": "verb",
           "meaning_vi": "giảm bớt, dịu đi (bão/khiếu nại)",
-          "definition_en": "giảm bớt, dịu đi (bão/khiếu nại)"
+          "definition_en": "to become less intense, severe, or widespread"
         }
       ],
       "examples": [
@@ -34,7 +34,12 @@
         "v3": "abated",
         "ving": "abating",
         "vs": "abates"
-      }
+      },
+      "tips": "Mẹo: Nội động từ chỉ mức độ giảm dần.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "abbreviate-v",
@@ -47,7 +52,7 @@
         {
           "pos": "verb",
           "meaning_vi": "viết tắt, rút gọn",
-          "definition_en": "viết tắt, rút gọn"
+          "definition_en": "to shorten a word, phrase, or text"
         }
       ],
       "examples": [
@@ -68,7 +73,12 @@
         "v3": "abbreviated",
         "ving": "abbreviating",
         "vs": "abbreviates"
-      }
+      },
+      "tips": "Mẹo: Danh từ 'abbreviation' = chữ viết tắt.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "abide-v",
@@ -107,7 +117,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "abolish-v",
@@ -146,7 +160,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "abound-v",
@@ -159,7 +177,7 @@
         {
           "pos": "verb",
           "meaning_vi": "có rất nhiều, dồi dào",
-          "definition_en": "có rất nhiều, dồi dào"
+          "definition_en": "to exist in large numbers or amounts"
         }
       ],
       "examples": [
@@ -180,7 +198,12 @@
         "v3": "abounded",
         "ving": "abounding",
         "vs": "abounds"
-      }
+      },
+      "tips": "Mẹo: 'abound in/at' = có nhiều.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "abridge-v",
@@ -193,7 +216,7 @@
         {
           "pos": "verb",
           "meaning_vi": "rút gọn (báo cáo/tài liệu)",
-          "definition_en": "rút gọn (báo cáo/tài liệu)"
+          "definition_en": "to shorten a book, report, or text without losing its main meaning"
         }
       ],
       "examples": [
@@ -214,7 +237,12 @@
         "v3": "abridged",
         "ving": "abridging",
         "vs": "abridges"
-      }
+      },
+      "tips": "Mẹo: 'abridged edition/version' = bản rút gọn.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "abrupt-adj",
@@ -247,7 +275,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "abscond-v",
@@ -260,7 +292,7 @@
         {
           "pos": "verb",
           "meaning_vi": "bỏ trốn (mang theo tiền/tài sản)",
-          "definition_en": "bỏ trốn (mang theo tiền/tài sản)"
+          "definition_en": "to leave hurriedly and secretly, especially to escape custody or with stolen money"
         }
       ],
       "examples": [
@@ -281,7 +313,12 @@
         "v3": "absconded",
         "ving": "absconding",
         "vs": "absconds"
-      }
+      },
+      "tips": "Mẹo: Từ pháp lý tài chính.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "absence-n",
@@ -313,7 +350,11 @@
       ],
       "collocations": [],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "absenteeism-n",
@@ -348,7 +389,11 @@
         "absenteeism rate"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "absorb-v",
@@ -389,7 +434,11 @@
         "absorb new employees"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "abstain-v",
@@ -402,7 +451,7 @@
         {
           "pos": "verb",
           "meaning_vi": "kiêng, bỏ phiếu trắng",
-          "definition_en": "kiêng, bỏ phiếu trắng"
+          "definition_en": "to choose not to do or have something, or not to vote"
         }
       ],
       "examples": [
@@ -423,7 +472,12 @@
         "v3": "abstained",
         "ving": "abstaining",
         "vs": "abstains"
-      }
+      },
+      "tips": "Mẹo: Luôn đi với giới từ FROM: 'abstain from + V-ing'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "abstract-adj",
@@ -464,7 +518,11 @@
         "abstract reasoning"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accelerate-v",
@@ -508,7 +566,11 @@
         "accelerate the process"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accentuate-v",
@@ -547,7 +609,11 @@
       ],
       "collocations": [],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accept-v",
@@ -606,7 +672,11 @@
         "accept payment"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "access-nv",
@@ -675,7 +745,11 @@
         "Internet access"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "access-badge-n",
@@ -712,7 +786,11 @@
         "access badge reader"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "access-panel-n",
@@ -749,7 +827,11 @@
         "electrical access panel"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accessibility-n",
@@ -792,7 +874,11 @@
         "accessibility requirements"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accessible-adj",
@@ -840,7 +926,11 @@
         "accessible entrance"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accident-n",
@@ -872,7 +962,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "acclaim-n",
@@ -905,7 +999,11 @@
       ],
       "collocations": [],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accommodate-v",
@@ -952,7 +1050,11 @@
         "accommodate guests"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accommodating-adj",
@@ -985,7 +1087,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accommodation-n",
@@ -1030,7 +1136,11 @@
         "accommodation costs"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accomplish-v",
@@ -1071,7 +1181,11 @@
         "accomplish a task"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accord-n",
@@ -1104,7 +1218,11 @@
       ],
       "collocations": [],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accordance-n",
@@ -1139,7 +1257,11 @@
         "accordance with regulations"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accordingly-adv",
@@ -1177,7 +1299,11 @@
         "act accordingly"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "account-holder-n",
@@ -1209,7 +1335,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accountability-n",
@@ -1247,7 +1377,11 @@
         "accountability for results"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accountable-adj",
@@ -1282,7 +1416,11 @@
         "hold someone accountable"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accountancy-n",
@@ -1319,7 +1457,11 @@
         "accountancy practice"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accountant-n",
@@ -1360,7 +1502,11 @@
         "staff accountant"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accounting-n",
@@ -1401,7 +1547,11 @@
         "accounting software"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accounts-payable-n",
@@ -1437,7 +1587,11 @@
         "outstanding accounts payable"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accounts-receivable-n",
@@ -1473,7 +1627,11 @@
         "overdue accounts receivable"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accredit-v",
@@ -1486,7 +1644,7 @@
         {
           "pos": "verb",
           "meaning_vi": "công nhận chính thức, cấp chứng nhận",
-          "definition_en": "công nhận chính thức, cấp chứng nhận"
+          "definition_en": "to officially recognize or certify an institution or person as meeting standards"
         }
       ],
       "examples": [
@@ -1507,7 +1665,12 @@
         "v3": "accredited",
         "ving": "accrediting",
         "vs": "accredits"
-      }
+      },
+      "tips": "Mẹo: Danh từ 'accreditation' = sự kiểm định chất lượng.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "accreditation-n",
@@ -1544,7 +1707,11 @@
         "accreditation standards"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accrual-n",
@@ -1586,7 +1753,11 @@
         "accrual accounting"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accrue-v",
@@ -1633,7 +1804,11 @@
         "accrue employee benefits"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accrued-interest-n",
@@ -1670,7 +1845,11 @@
         "record accrued interest"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accumulate-v",
@@ -1723,7 +1902,11 @@
         "accumulate experience"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "accumulation-n",
@@ -1766,6 +1949,10 @@
         "steady accumulation",
         "capital accumulation",
         "accumulation of data"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1798,7 +1985,11 @@
       ],
       "collocations": [],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "acknowledge-v",
@@ -1846,7 +2037,11 @@
         "acknowledge a contribution"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "acknowledgment-n",
@@ -1889,6 +2084,10 @@
         "written acknowledgment",
         "acknowledgment receipt",
         "formal acknowledgment"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1902,7 +2101,7 @@
         {
           "pos": "noun",
           "meaning_vi": "đỉnh cao",
-          "definition_en": "đỉnh cao"
+          "definition_en": "the highest point of achievement or excellence"
         }
       ],
       "examples": [
@@ -1916,7 +2115,12 @@
         "FINANCE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Đồng nghĩa với 'peak / pinnacle'."
+      "tip": "Mẹo: Đồng nghĩa với 'peak / pinnacle'.",
+      "tips": "Mẹo: Đồng nghĩa với 'peak / pinnacle'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "acquisition-n",
@@ -1957,6 +2161,10 @@
       "collocations": [
         "company acquisition",
         "asset acquisition"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -1998,7 +2206,11 @@
         "activate a service"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "actuarial-adj",
@@ -2035,7 +2247,11 @@
         "actuarial valuation"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "actuary-n",
@@ -2072,7 +2288,11 @@
         "actuary's report"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "acumen-n",
@@ -2085,7 +2305,7 @@
         {
           "pos": "noun",
           "meaning_vi": "sự nhạy bén (kinh doanh/tài chính)",
-          "definition_en": "sự nhạy bén (kinh doanh/tài chính)"
+          "definition_en": "the ability to make good judgments and quick decisions in business or finance"
         }
       ],
       "examples": [
@@ -2099,7 +2319,12 @@
         "CAREER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Cụm cố định: 'business acumen'."
+      "tip": "Mẹo: Cụm cố định: 'business acumen'.",
+      "tips": "Mẹo: Cụm cố định: 'business acumen'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "adapt-v",
@@ -2152,7 +2377,11 @@
         "adapt a strategy"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "adaptable-adj",
@@ -2195,6 +2424,10 @@
         "highly adaptable",
         "adaptable workflow",
         "adaptable team"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2238,6 +2471,10 @@
         "quick adaptation",
         "software adaptation",
         "adaptation process"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2276,7 +2513,11 @@
         "attach an addendum"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "additional-adj",
@@ -2311,7 +2552,11 @@
         "additional charge"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "address-v",
@@ -2371,6 +2616,10 @@
       "collocations": [
         "home address",
         "address a concern"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -2384,7 +2633,7 @@
         {
           "pos": "verb",
           "meaning_vi": "đưa ra (bằng chứng/lý lẽ)",
-          "definition_en": "đưa ra (bằng chứng/lý lẽ)"
+          "definition_en": "to cite as evidence or proof in an argument"
         }
       ],
       "examples": [
@@ -2405,7 +2654,12 @@
         "v3": "adduced",
         "ving": "adducing",
         "vs": "adduces"
-      }
+      },
+      "tips": "Mẹo: 'adduce evidence / proof'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "adept-adj",
@@ -2418,7 +2672,7 @@
         {
           "pos": "adjective",
           "meaning_vi": "thành thạo, giỏi",
-          "definition_en": "thành thạo, giỏi"
+          "definition_en": "very skilled or proficient at something"
         }
       ],
       "examples": [
@@ -2432,7 +2686,12 @@
         "CUSTOMER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Luôn đi với AT: 'adept at + V-ing'."
+      "tip": "Mẹo: Luôn đi với AT: 'adept at + V-ing'.",
+      "tips": "Mẹo: Luôn đi với AT: 'adept at + V-ing'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "adequate-adj",
@@ -2469,7 +2728,11 @@
         "adequate training"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
+      "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "adequately-adv",
@@ -2507,7 +2770,11 @@
         "adequately trained"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "adhere-v",
@@ -2551,7 +2818,11 @@
         "adhere to a schedule"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "adherence-n",
@@ -2586,7 +2857,11 @@
         "strict adherence"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "adjacent-adj",
@@ -2618,7 +2893,11 @@
       ],
       "collocations": [],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "adjoin-v",
@@ -2631,7 +2910,7 @@
         {
           "pos": "verb",
           "meaning_vi": "tiếp giáp, nằm sát bên",
-          "definition_en": "tiếp giáp, nằm sát bên"
+          "definition_en": "to be next to and joined with another building, room, or area"
         }
       ],
       "examples": [
@@ -2652,7 +2931,12 @@
         "v3": "adjoined",
         "ving": "adjoining",
         "vs": "adjoins"
-      }
+      },
+      "tips": "Mẹo: Tính từ 'adjoining rooms' = các phòng thông/liền nhau.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "adjourn-v",
@@ -2693,7 +2977,11 @@
         "adjourn until"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "adjunct-n",
@@ -2706,7 +2994,7 @@
         {
           "pos": "noun",
           "meaning_vi": "phần bổ trợ; giảng viên thỉnh giảng",
-          "definition_en": "phần bổ trợ; giảng viên thỉnh giảng"
+          "definition_en": "something added to another thing as a supplement rather than an essential part"
         }
       ],
       "examples": [
@@ -2720,7 +3008,12 @@
         "HR"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'adjunct to + N'."
+      "tip": "Mẹo: 'adjunct to + N'.",
+      "tips": "Mẹo: 'adjunct to + N'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "adjustment-n",
@@ -2755,7 +3048,11 @@
         "make an adjustment"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "administer-v",
@@ -2794,7 +3091,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "administration-n",
@@ -2840,7 +3141,11 @@
         "central administration"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "administrative-adj",
@@ -2886,7 +3191,11 @@
         "administrative assistant"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "administrative-leave-n",
@@ -2923,7 +3232,11 @@
         "administrative leave policy"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "administrator-n",
@@ -2969,7 +3282,11 @@
         "office administrator"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "admission-n",
@@ -3001,7 +3318,11 @@
       ],
       "collocations": [],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "admonish-v",
@@ -3014,7 +3335,7 @@
         {
           "pos": "verb",
           "meaning_vi": "nhắc nhở, khiển trách nhẹ",
-          "definition_en": "nhắc nhở, khiển trách nhẹ"
+          "definition_en": "to warn or reprimand someone firmly but gently"
         }
       ],
       "examples": [
@@ -3035,7 +3356,12 @@
         "v3": "admonished",
         "ving": "admonishing",
         "vs": "admonishes"
-      }
+      },
+      "tips": "Mẹo: Nhẹ hơn 'reprimand'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "adopt-v",
@@ -3076,7 +3402,11 @@
         "adopt a new strategy"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "advantageous-adj",
@@ -3114,7 +3444,11 @@
         "an advantageous position"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "advent-n",
@@ -3127,7 +3461,7 @@
         {
           "pos": "noun",
           "meaning_vi": "sự xuất hiện, ra đời (công nghệ mới)",
-          "definition_en": "sự xuất hiện, ra đời (công nghệ mới)"
+          "definition_en": "the arrival or emergence of a notable person, thing, or technology"
         }
       ],
       "examples": [
@@ -3141,7 +3475,12 @@
         "OFFICE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'the advent of + công nghệ/kỷ nguyên'."
+      "tip": "Mẹo: 'the advent of + công nghệ/kỷ nguyên'.",
+      "tips": "Mẹo: 'the advent of + công nghệ/kỷ nguyên'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "adverse-adj",
@@ -3174,7 +3513,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "adversely-adv",
@@ -3212,7 +3555,11 @@
         "be adversely affected"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "advice-n",
@@ -3251,6 +3598,10 @@
       "collocations": [
         "give advice",
         "financial advice"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -3294,7 +3645,11 @@
         "travel advisory"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "advocate-vn",
@@ -3350,7 +3705,11 @@
         "an advocate for"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
+      "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "aegis-n",
@@ -3363,7 +3722,7 @@
         {
           "pos": "noun",
           "meaning_vi": "sự bảo trợ, dưới sự điều hành của",
-          "definition_en": "sự bảo trợ, dưới sự điều hành của"
+          "definition_en": "the protection, backing, or support of a particular person or organization"
         }
       ],
       "examples": [
@@ -3377,7 +3736,12 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'under the aegis of' = dưới sự bảo trợ của."
+      "tip": "Mẹo: 'under the aegis of' = dưới sự bảo trợ của.",
+      "tips": "Mẹo: 'under the aegis of' = dưới sự bảo trợ của.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "affidavit-n",
@@ -3412,7 +3776,11 @@
         "file an affidavit"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "affiliate-n",
@@ -3461,7 +3829,11 @@
         "affiliated office"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "affirm-v",
@@ -3500,7 +3872,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "affix-v",
@@ -3513,7 +3889,7 @@
         {
           "pos": "verb",
           "meaning_vi": "dán, gắn lên",
-          "definition_en": "dán, gắn lên"
+          "definition_en": "to stick, attach, or fasten something to something else"
         }
       ],
       "examples": [
@@ -3534,7 +3910,12 @@
         "v3": "affixed",
         "ving": "affixing",
         "vs": "affixes"
-      }
+      },
+      "tips": "Mẹo: 'affix + label/stamp + to'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "affluent-adj",
@@ -3567,7 +3948,11 @@
       ],
       "collocations": [],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "affordable-adj",
@@ -3605,7 +3990,11 @@
         "affordable housing"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "agenda-n",
@@ -3644,6 +4033,10 @@
       "collocations": [
         "meeting agenda",
         "set the agenda"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -3681,7 +4074,11 @@
         "prioritize an agenda item"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "agent-n",
@@ -3719,7 +4116,11 @@
         "sales agent"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "aggregate-nv",
@@ -3769,7 +4170,11 @@
         "in the aggregate"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "agreement-n",
@@ -3806,7 +4211,11 @@
         "reach an agreement"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "air-duct-n",
@@ -3843,7 +4252,11 @@
         "air duct inspection"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "air-freight-n",
@@ -3880,7 +4293,11 @@
         "ship by air freight"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "air-quality-n",
@@ -3917,7 +4334,11 @@
         "air quality monitoring"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "airfare-n",
@@ -3954,7 +4375,11 @@
         "discounted airfare"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "aisle-n",
@@ -3986,7 +4411,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "aisle-seat-n",
@@ -4018,7 +4447,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "alacrity-n",
@@ -4031,7 +4464,7 @@
         {
           "pos": "noun",
           "meaning_vi": "sự nhanh nhẹn, sẵn sàng",
-          "definition_en": "sự nhanh nhẹn, sẵn sàng"
+          "definition_en": "brisk and cheerful readiness"
         }
       ],
       "examples": [
@@ -4045,7 +4478,12 @@
         "OFFICE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'with alacrity' = một cách sốt sắng, nhanh chóng."
+      "tip": "Mẹo: 'with alacrity' = một cách sốt sắng, nhanh chóng.",
+      "tips": "Mẹo: 'with alacrity' = một cách sốt sắng, nhanh chóng.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "albeit-conj",
@@ -4082,7 +4520,11 @@
         "albeit slowly"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
+      "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "allegation-n",
@@ -4119,7 +4561,11 @@
         "serious allegation"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "alleviate-v",
@@ -4163,7 +4609,11 @@
         "alleviate financial pressure"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "allocate-v",
@@ -4216,6 +4666,10 @@
       "collocations": [
         "allocate resources",
         "allocate a budget"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -4257,7 +4711,11 @@
         "resource allocation"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "allot-v",
@@ -4296,7 +4754,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "allotment-n",
@@ -4333,7 +4795,11 @@
         "allotment of funds"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "allowance-n",
@@ -4368,7 +4834,11 @@
         "meal allowance"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "alter-v",
@@ -4416,7 +4886,11 @@
         "alter the schedule"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "alteration-n",
@@ -4460,7 +4934,11 @@
         "proposed alteration"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "always-adv",
@@ -4501,7 +4979,11 @@
         "as always"
       ],
       "cefr_level": "A1",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "amalgamate-v",
@@ -4514,7 +4996,7 @@
         {
           "pos": "verb",
           "meaning_vi": "sáp nhập, hợp nhất",
-          "definition_en": "sáp nhập, hợp nhất"
+          "definition_en": "to combine or unite two or more organizations or things into one"
         }
       ],
       "examples": [
@@ -4535,7 +5017,12 @@
         "v3": "amalgamated",
         "ving": "amalgamating",
         "vs": "amalgamates"
-      }
+      },
+      "tips": "Mẹo: Đồng nghĩa với 'merge / consolidate'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "amass-v",
@@ -4548,7 +5035,7 @@
         {
           "pos": "verb",
           "meaning_vi": "tích lũy được nhiều",
-          "definition_en": "tích lũy được nhiều"
+          "definition_en": "to gather together or accumulate a large amount of something over time"
         }
       ],
       "examples": [
@@ -4569,7 +5056,12 @@
         "v3": "amassed",
         "ving": "amassing",
         "vs": "amasses"
-      }
+      },
+      "tips": "Mẹo: Tương tự 'accumulate'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "ambiguous-adj",
@@ -4616,7 +5108,11 @@
         "remain ambiguous"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "ambit-n",
@@ -4629,7 +5125,7 @@
         {
           "pos": "noun",
           "meaning_vi": "phạm vi quyền hạn",
-          "definition_en": "phạm vi quyền hạn"
+          "definition_en": "the scope, extent, or bounds of something such as authority or law"
         }
       ],
       "examples": [
@@ -4643,7 +5139,12 @@
         "HR"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'within/outside the ambit of'."
+      "tip": "Mẹo: 'within/outside the ambit of'.",
+      "tips": "Mẹo: 'within/outside the ambit of'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "amend-v",
@@ -4690,7 +5191,11 @@
         "amend the agreement"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "amendment-n",
@@ -4731,7 +5236,11 @@
         "proposed amendment"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "amenity-n",
@@ -4763,7 +5272,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "amicable-adj",
@@ -4796,7 +5309,11 @@
       ],
       "collocations": [],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "amortizable-adj",
@@ -4833,7 +5350,11 @@
         "amortizable intangible asset"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "amortization-n",
@@ -4869,7 +5390,11 @@
         "amortization expense"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "amortize-v",
@@ -4912,7 +5437,11 @@
         "amortize costs"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "amplify-v",
@@ -4951,7 +5480,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "analogy-n",
@@ -4986,7 +5519,11 @@
         "by analogy with"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "analyze-v",
@@ -5029,7 +5566,11 @@
         "analyze feedback"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
+      "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "anchor-v",
@@ -5068,7 +5609,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "annex-n",
@@ -5101,7 +5646,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "announcement-n",
@@ -5133,7 +5682,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "annual-adj",
@@ -5178,6 +5731,10 @@
       "collocations": [
         "annual report",
         "annual leave"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -5215,7 +5772,11 @@
         "annual leave request"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "annually-adv",
@@ -5256,7 +5817,11 @@
         "paid annually"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "annuity-n",
@@ -5293,7 +5858,11 @@
         "purchase an annuity"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; not published by Cambridge"
+      "level_basis": "editorial-estimate; not published by Cambridge",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "annul-v",
@@ -5331,7 +5900,11 @@
       ],
       "collocations": [],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "anomaly-n",
@@ -5368,7 +5941,11 @@
         "anomaly in the data"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "anticipate-v",
@@ -5410,7 +5987,11 @@
         "highly anticipated"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
+      "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "apologize-v",
@@ -5457,7 +6038,11 @@
         "apologize for the inconvenience"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "apology-n",
@@ -5500,7 +6085,11 @@
         "sincere apology"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "apparatus-n",
@@ -5533,7 +6122,11 @@
       ],
       "collocations": [],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "apparent-adj",
@@ -5570,7 +6163,11 @@
         "apparently obvious"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
+      "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "appease-v",
@@ -5609,7 +6206,11 @@
       ],
       "collocations": [],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "applaud-v",
@@ -5648,7 +6249,11 @@
       ],
       "collocations": [],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "appliance-n",
@@ -5685,7 +6290,11 @@
         "office appliance",
         "household appliance"
       ],
-      "verb_forms": null
+      "verb_forms": null,
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "applicable-adj",
@@ -5736,7 +6345,11 @@
         "applicable regulations"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "applicant-n",
@@ -5784,7 +6397,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "applicant-pool-n",
@@ -5821,7 +6438,11 @@
         "screen the applicant pool"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "application-n",
@@ -5889,7 +6510,11 @@
         "application form"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "apply-v",
@@ -5952,6 +6577,10 @@
       "collocations": [
         "apply for a job",
         "apply a rule"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -5999,7 +6628,11 @@
         "appoint someone to a post"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "appointment-n",
@@ -6045,7 +6678,11 @@
         "cancel an appointment"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate"
+      "level_basis": "editorial-estimate",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "apportion-v",
@@ -6058,7 +6695,7 @@
         {
           "pos": "verb",
           "meaning_vi": "chia phần, phân bổ",
-          "definition_en": "chia phần, phân bổ"
+          "definition_en": "to divide and allocate something among people or groups"
         }
       ],
       "examples": [
@@ -6079,7 +6716,12 @@
         "v3": "apportioned",
         "ving": "apportioning",
         "vs": "apportions"
-      }
+      },
+      "tips": "Mẹo: Portion (phần) -> chia phần.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "appraisal-n",
@@ -6117,7 +6759,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "appraise-v",
@@ -6164,7 +6810,11 @@
         "appraise property"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "apprentice-n",
@@ -6205,7 +6855,11 @@
         "apprentice mechanic"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "apprenticeship-n",
@@ -6246,7 +6900,11 @@
         "apprenticeship program"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "apprise-v",
@@ -6259,7 +6917,7 @@
         {
           "pos": "verb",
           "meaning_vi": "thông báo cho ai biết",
-          "definition_en": "thông báo cho ai biết"
+          "definition_en": "to inform or notify someone about something"
         }
       ],
       "examples": [
@@ -6280,7 +6938,12 @@
         "v3": "apprised",
         "ving": "apprising",
         "vs": "apprises"
-      }
+      },
+      "tips": "Mẹo: 'apprise someone of something'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "appropriation-n",
@@ -6318,7 +6981,11 @@
         "approve an appropriation"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense"
+      "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "approval-n",
@@ -6356,7 +7023,11 @@
       ],
       "collocations": [],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "approve-v",
@@ -6409,6 +7080,10 @@
       "collocations": [
         "approve a request",
         "approve a budget"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -6465,7 +7140,11 @@
         "approximately equal"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
+      "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "approximately-adv",
@@ -6500,7 +7179,11 @@
         "approximately two weeks"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "arbitrary-adj",
@@ -6542,7 +7225,11 @@
         "arbitrary limit"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "arbitrate-v",
@@ -6581,7 +7268,11 @@
       ],
       "collocations": [],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "arbitration-n",
@@ -6618,7 +7309,11 @@
         "arbitration process"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "arbitrator-n",
@@ -6656,7 +7351,11 @@
         "arbitrator ruling"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "architect-n",
@@ -6688,7 +7387,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "arduous-adj",
@@ -6721,7 +7424,11 @@
       ],
       "collocations": [],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "arrange-v",
@@ -6774,6 +7481,10 @@
       "collocations": [
         "arrange a meeting",
         "arrange delivery"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -6815,7 +7526,11 @@
         "travel arrangements"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "arrears-n",
@@ -6850,7 +7565,11 @@
         "payment in arrears"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "arrival-n",
@@ -6888,7 +7607,11 @@
         "arrival lounge"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "arrogate-v",
@@ -6901,7 +7624,7 @@
         {
           "pos": "verb",
           "meaning_vi": "tự nhận quyền hạn trái phép",
-          "definition_en": "tự nhận quyền hạn trái phép"
+          "definition_en": "to take or claim something, especially authority, without justification"
         }
       ],
       "examples": [
@@ -6922,7 +7645,12 @@
         "v3": "arrogated",
         "ving": "arrogating",
         "vs": "arrogates"
-      }
+      },
+      "tips": "Mẹo: Thuật ngữ quản trị/pháp lý.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "asbestos-n",
@@ -6959,7 +7687,11 @@
         "asbestos-containing material"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "ascertain-v",
@@ -7003,7 +7735,11 @@
         "ascertain the facts"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "asphyxiation-n",
@@ -7040,7 +7776,11 @@
         "asphyxiation hazard"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "assemble-v",
@@ -7083,7 +7823,11 @@
         "v2": "assembled",
         "v3": "assembled",
         "ving": "assembleing"
-      }
+      },
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "assembly-n",
@@ -7118,7 +7862,11 @@
         "assembly plant"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "assembly-line-n",
@@ -7156,7 +7904,11 @@
         "assembly line supervisor"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "assert-v",
@@ -7195,7 +7947,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "assess-v",
@@ -7242,7 +7998,11 @@
         "assess the financial risk"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "assessment-n",
@@ -7283,7 +8043,11 @@
         "skills assessment"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "asset-n",
@@ -7318,7 +8082,11 @@
         "company assets"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "assiduous-adj",
@@ -7331,7 +8099,7 @@
         {
           "pos": "adjective",
           "meaning_vi": "siêng năng, cần mẫn",
-          "definition_en": "siêng năng, cần mẫn"
+          "definition_en": "showing great care, attention, and perseverance"
         }
       ],
       "examples": [
@@ -7345,7 +8113,12 @@
         "HR"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Đồng nghĩa với 'diligent / meticulous'."
+      "tip": "Mẹo: Đồng nghĩa với 'diligent / meticulous'.",
+      "tips": "Mẹo: Đồng nghĩa với 'diligent / meticulous'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "assign-v",
@@ -7398,7 +8171,11 @@
         "assign responsibility"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "assignment-n",
@@ -7441,6 +8218,10 @@
         "work assignment",
         "project assignment",
         "complete an assignment"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -7480,7 +8261,11 @@
       ],
       "collocations": [],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "assistance-n",
@@ -7515,7 +8300,11 @@
         "require assistance"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "assistant-n",
@@ -7569,6 +8358,10 @@
       "collocations": [
         "administrative assistant",
         "sales assistant"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -7606,7 +8399,11 @@
         "reasonable assumption"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
+      "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "attachment-n",
@@ -7638,7 +8435,11 @@
           "sense_index": 0
         }
       ],
-      "collocations": []
+      "collocations": [],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "attain-v",
@@ -7681,7 +8482,11 @@
         "attain proficiency"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
+      "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "attendance-n",
@@ -7722,7 +8527,11 @@
         "take attendance"
       ],
       "cefr_level": "A2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "attendee-n",
@@ -7760,7 +8569,11 @@
       ],
       "collocations": [],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "attenuate-v",
@@ -7773,7 +8586,7 @@
         {
           "pos": "verb",
           "meaning_vi": "làm suy yếu, giảm bớt tác động",
-          "definition_en": "làm suy yếu, giảm bớt tác động"
+          "definition_en": "to reduce the force, effect, or value of something"
         }
       ],
       "examples": [
@@ -7794,7 +8607,12 @@
         "v3": "attenuated",
         "ving": "attenuating",
         "vs": "attenuates"
-      }
+      },
+      "tips": "Mẹo: Dùng trong kỹ thuật/âm thanh/rủi ro.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "attest-v",
@@ -7837,7 +8655,11 @@
         "person authorized to attest"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "attire-n",
@@ -7875,7 +8697,11 @@
         "formal attire"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "attorney-n",
@@ -7908,7 +8734,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "attribute-nv",
@@ -7964,7 +8794,11 @@
         "key attribute"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "attrition-n",
@@ -8001,7 +8835,11 @@
         "natural attrition"
       ],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "attune-v",
@@ -8040,7 +8878,11 @@
       ],
       "collocations": [],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "audit-n",
@@ -8075,7 +8917,11 @@
         "audit report"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "audit-trail-n",
@@ -8112,7 +8958,11 @@
         "maintain an audit trail"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "auditor-n",
@@ -8147,7 +8997,11 @@
         "external auditor"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "auditorium-n",
@@ -8160,7 +9014,7 @@
         {
           "pos": "noun",
           "meaning_vi": "khán phòng, thính phòng",
-          "definition_en": "khán phòng, thính phòng"
+          "definition_en": "a large room or hall used for public gatherings, lectures, or performances"
         }
       ],
       "examples": [
@@ -8174,7 +9028,12 @@
         "FACILITY"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: Audio (nghe) + -orium (nơi) -> nơi nghe thuyết trình/hòa nhạc."
+      "tip": "Mẹo: Audio (nghe) + -orium (nơi) -> nơi nghe thuyết trình/hòa nhạc.",
+      "tips": "Mẹo: Audio (nghe) + -orium (nơi) -> nơi nghe thuyết trình/hòa nhạc.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "augment-v",
@@ -8213,7 +9072,11 @@
       ],
       "collocations": [],
       "cefr_level": "C1",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "augur-v",
@@ -8226,7 +9089,7 @@
         {
           "pos": "verb",
           "meaning_vi": "báo hiệu (tốt/xấu)",
-          "definition_en": "báo hiệu (tốt/xấu)"
+          "definition_en": "to be a sign or omen of a good or bad outcome"
         }
       ],
       "examples": [
@@ -8247,7 +9110,12 @@
         "v3": "augured",
         "ving": "auguring",
         "vs": "augurs"
-      }
+      },
+      "tips": "Mẹo: Cụm cố định: 'augur well/ill for'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "auspice-n",
@@ -8260,7 +9128,7 @@
         {
           "pos": "noun",
           "meaning_vi": "sự bảo trợ (thường dùng số nhiều: auspices)",
-          "definition_en": "sự bảo trợ (thường dùng số nhiều: auspices)"
+          "definition_en": "protection, patronage, or guidance (usually plural: auspices)"
         }
       ],
       "examples": [
@@ -8274,7 +9142,12 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'under the auspices of'."
+      "tip": "Mẹo: 'under the auspices of'.",
+      "tips": "Mẹo: 'under the auspices of'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "authentic-adj",
@@ -8321,7 +9194,11 @@
         "authentic experience"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "authenticate-v",
@@ -8370,7 +9247,11 @@
         "authenticate a document"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "authentication-n",
@@ -8413,6 +9294,10 @@
         "user authentication",
         "two-factor authentication",
         "authentication check"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -8454,7 +9339,11 @@
         "payment authorization"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "authorize-v",
@@ -8501,7 +9390,11 @@
         "authorize access to the system"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "automate-v",
@@ -8550,7 +9443,11 @@
         "automate routine tasks"
       ],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "automated-adj",
@@ -8591,7 +9488,11 @@
         "automated process"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; verify by sense"
+      "level_basis": "editorial-estimate; verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "availability-n",
@@ -8628,7 +9529,11 @@
         "subject to availability"
       ],
       "cefr_level": "B1",
-      "level_basis": "editorial-estimate; batch-1 draft, verify by sense"
+      "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "available-adj",
@@ -8669,6 +9574,10 @@
       "collocations": [
         "available seats",
         "available position"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -8682,7 +9591,7 @@
         {
           "pos": "verb",
           "meaning_vi": "khẳng định chắc chắn",
-          "definition_en": "khẳng định chắc chắn"
+          "definition_en": "to state or assert something to be the case with confidence"
         }
       ],
       "examples": [
@@ -8703,7 +9612,12 @@
         "v3": "avered",
         "ving": "avering",
         "vs": "avers"
-      }
+      },
+      "tips": "Mẹo: Từ trang trọng thay cho 'state / assert'.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "avert-v",
@@ -8742,7 +9656,11 @@
       ],
       "collocations": [],
       "cefr_level": "B2",
-      "level_basis": "editorial-estimate; verified batch expansion"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ]
     },
     {
       "id": "avoid-v",
@@ -8789,6 +9707,10 @@
       "collocations": [
         "avoid delays",
         "avoid mistakes"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -8849,6 +9771,10 @@
       "collocations": [
         "win an award",
         "award a contract"
+      ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
       ]
     },
     {
@@ -8862,7 +9788,7 @@
         {
           "pos": "noun",
           "meaning_vi": "chân lý, nguyên tắc hiển nhiên",
-          "definition_en": "chân lý, nguyên tắc hiển nhiên"
+          "definition_en": "a statement or principle regarded as established, accepted, or self-evidently true"
         }
       ],
       "examples": [
@@ -8876,7 +9802,12 @@
         "MEETING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Nguyên tắc được công nhận rộng rãi."
+      "tip": "Mẹo: Nguyên tắc được công nhận rộng rãi.",
+      "tips": "Mẹo: Nguyên tắc được công nhận rộng rãi.",
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "definition_en_not_english"
+      ]
     },
     {
       "id": "acquaint-v",
@@ -8904,7 +9835,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Acquaint + oneself + with.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "affiliated-a",
@@ -8932,7 +9864,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Affiliated + WITH + tổ chức.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "aggravate-v",
@@ -8960,7 +9893,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Aggravate + problem/situation.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "agile-a",
@@ -8988,7 +9922,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Agile methodology/team.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "ample-a",
@@ -9016,7 +9951,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Ample time/space/parking.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "archive-v",
@@ -9044,7 +9980,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Archive + files/records.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "avail-v",
@@ -9072,7 +10009,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Avail oneself of + dịch vụ/cơ hội.",
       "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "adorn-v",
@@ -9100,7 +10038,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Adorn + with.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "allege-v",
@@ -9128,7 +10067,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Allegedly = được cho là.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "altruistic-a",
@@ -9156,7 +10096,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Altruistic initiative.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "ameliorate-v",
@@ -9184,7 +10125,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Ameliorate + conditions.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "amiable-a",
@@ -9212,7 +10154,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Amiable manner.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "anomalous-a",
@@ -9240,7 +10183,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Anomalous spike/data.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "appreciable-a",
@@ -9268,7 +10212,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Appreciable difference.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "apt-a",
@@ -9296,7 +10241,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Apt + to V / apt remark.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "ardent-a",
@@ -9324,7 +10270,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Ardent supporter.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "articulate-v",
@@ -9352,7 +10299,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Articulate + strategy/goals.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "aspiring-a",
@@ -9380,7 +10328,8 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Aspiring leader/entrepreneur.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "assertive-a",
@@ -9408,7 +10357,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Assertive communication.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "astute-a",
@@ -9436,7 +10386,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Astute investor/observation.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "atypical-a",
@@ -9464,7 +10415,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Atypical pattern.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "audacious-a",
@@ -9492,7 +10444,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Audacious plan/goal.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "auspicious-a",
@@ -9520,7 +10473,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Auspicious beginning.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "austere-a",
@@ -9548,7 +10502,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Austere budget/design.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "averse-a",
@@ -9576,7 +10531,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Risk-averse / averse TO.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "avid-a",
@@ -9604,7 +10560,8 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Avid reader/fan.",
       "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved"
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "accomplishment-n",
@@ -9631,7 +10588,8 @@
         "HR"
       ],
       "cefr_level": "B2",
-      "tips": "Mẹo: Đuôi -ment là danh từ; động từ gốc là accomplish (hoàn thành)."
+      "tips": "Mẹo: Đuôi -ment là danh từ; động từ gốc là accomplish (hoàn thành).",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "acquire-v",
@@ -9658,7 +10616,8 @@
         "FINANCE"
       ],
       "cefr_level": "B2",
-      "tips": "Mẹo: Trong tin tức kinh doanh TOEIC, acquire thường là mua lại/thâu tóm công ty."
+      "tips": "Mẹo: Trong tin tức kinh doanh TOEIC, acquire thường là mua lại/thâu tóm công ty.",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "adjust-v",
@@ -9685,7 +10644,8 @@
         "QUALITY"
       ],
       "cefr_level": "B1",
-      "tips": "Mẹo: Danh từ là adjustment (sự điều chỉnh) — hay gặp trong hóa đơn/bảo hành."
+      "tips": "Mẹo: Danh từ là adjustment (sự điều chỉnh) — hay gặp trong hóa đơn/bảo hành.",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "appreciate-v",
@@ -9712,7 +10672,8 @@
         "CUSTOMER"
       ],
       "cefr_level": "B1",
-      "tips": "Mẹo: Sau appreciate dùng Noun hoặc V-ing (I appreciate your helping us)."
+      "tips": "Mẹo: Sau appreciate dùng Noun hoặc V-ing (I appreciate your helping us).",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "appropriate-adj",
@@ -9739,7 +10700,8 @@
         "HR"
       ],
       "cefr_level": "B1",
-      "tips": "Mẹo: Trái nghĩa là inappropriate (không phù hợp)."
+      "tips": "Mẹo: Trái nghĩa là inappropriate (không phù hợp).",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "assist-v",
@@ -9766,7 +10728,8 @@
         "OFFICE"
       ],
       "cefr_level": "B1",
-      "tips": "Mẹo: Cấu trúc: assist someone with something / in doing something."
+      "tips": "Mẹo: Cấu trúc: assist someone with something / in doing something.",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "attach-v",
@@ -9793,7 +10756,8 @@
         "OFFICE"
       ],
       "cefr_level": "B1",
-      "tips": "Mẹo: Hay gặp ở dạng phân từ: attached file / Please see the attached..."
+      "tips": "Mẹo: Hay gặp ở dạng phân từ: attached file / Please see the attached...",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "attend-v",
@@ -9820,7 +10784,8 @@
         "EVENT"
       ],
       "cefr_level": "B1",
-      "tips": "Mẹo: Attend là ngoại động từ: attend a meeting (KHÔNG dùng 'attend to a meeting')."
+      "tips": "Mẹo: Attend là ngoại động từ: attend a meeting (KHÔNG dùng 'attend to a meeting').",
+      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
   "total": 259
