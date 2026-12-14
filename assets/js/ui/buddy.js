@@ -2,12 +2,21 @@ import {mascot} from './mascot.js';
 import {esc,prefs,save} from './util.js';
 import {robotLibrary,speakingBank} from '../data/loader.js';
 import {dueList} from '../data/progress.js';
-import {buildAiPrompt,openGoogleAiHandoff} from '../modules/shared.js';
+import {buildAiPrompt,openGoogleAiHandoff,formatExplanationHtml} from '../modules/shared.js';
 import {ctx} from '../modules/screens.js';
+import {getSession} from '../modules/sessions.js';
+import {mockAiPayload} from '../modules/learn.js';
+import {contentAiPayload} from '../modules/content.js';
+import {dictState} from '../modules/dictionary.js';
 
 let fab,chat,conv,bubble,rLib=null,mockFocus=false,lastQ='',bubbleTimer=null;
 const greetName=()=>prefs.learnerName&&prefs.learnerName!=='Người học'?prefs.learnerName:'bạn';
 const isReduced=()=>document.documentElement.dataset.anim==='off'||matchMedia('(prefers-reduced-motion:reduce)').matches;
+const isMockActiveExam=()=>{
+  if(ctx.cur!=='mocktest')return false;
+  const m=getSession('mocktest');
+  return !!(m&&m.ph==='answer'&&m.state==='active');
+};
 
 export function setState(s='happy'){
   if(!fab)return;
@@ -25,10 +34,11 @@ export function syncBuddy(){
     chat.hidden=true;fab.hidden=true;if(bubble)bubble.hidden=true;
     document.documentElement.classList.remove('chat-open');return;
   }
+  const quiet=isMockActiveExam();
   fab.hidden=!chat.hidden;
-  if(bubble&&!chat.hidden)bubble.hidden=true;
-  fab.classList.toggle('mini',prefs.mini||mockFocus);
-  fab.classList.toggle('focus-dim',mockFocus);
+  if(bubble&&(!chat.hidden||quiet||mockFocus))bubble.hidden=true;
+  fab.classList.toggle('mini',prefs.mini||mockFocus||quiet);
+  fab.classList.toggle('focus-dim',mockFocus||quiet);
   document.documentElement.classList.toggle('chat-open',!chat.hidden);
 }
 export function openBuddy(){
@@ -42,14 +52,15 @@ export function openBuddy(){
 function shut(focus=true,mini=false){
   chat.hidden=true;prefs.mini=mini;save();
   fab.hidden=!prefs.buddy;
-  fab.classList.toggle('mini',prefs.mini||mockFocus);
-  fab.classList.toggle('focus-dim',mockFocus);
+  const quiet=isMockActiveExam();
+  fab.classList.toggle('mini',prefs.mini||mockFocus||quiet);
+  fab.classList.toggle('focus-dim',mockFocus||quiet);
   setState('happy');
   document.documentElement.classList.remove('chat-open');
   focus&&fab.focus();
 }
 export function showBuddyTip(title,body,ctaLabel='',ctaQuery='',mood='curious'){
-  if(!prefs.buddy||!bubble||!chat.hidden||mockFocus)return;
+  if(!prefs.buddy||!bubble||!chat.hidden||mockFocus||isMockActiveExam())return;
   setState(mood);
   bubble.innerHTML=`<div class="buddy-bubble-h"><span class="buddy-dot"></span><b class="grow sm">${esc(title)}</b><button class="btn ic sm" style="min-width:32px;min-height:32px" data-b="dismiss" aria-label="Bỏ qua lời nhắn">✕</button></div><p class="sm mut wrap">${esc(body)}</p>${ctaLabel?`<div class="row"><button class="btn sm" data-b="cta" data-q="${esc(ctaQuery||ctaLabel)}">${esc(ctaLabel)} →</button></div>`:''}`;
   bubble.hidden=false;
@@ -63,10 +74,54 @@ export function buddyGreetProfile(name){
   if(first)first.textContent=`Chào ${who}! Mình là Buddy.`;
 }
 
+function buildContextReply(low){
+  const route=ctx.cur;
+  if(route==='mocktest'){
+    const p=mockAiPayload();
+    if(isMockActiveExam()){
+      return {mood:'listening',html:`<b>ROBOT BUDDY · CHẾ ĐỘ THI</b><br>Mình đang giữ im lặng để bạn tập trung làm bài. Mẹo nhanh: đọc lướt 4 lựa chọn để xác định loại từ/thì trước khi chốt đáp án. Sau khi nộp bài, hỏi lại mình để xem giải thích chi tiết từng câu A/B/C/D nhé!<div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+    }
+    if(p.review){
+      const ansLtr=typeof p.answerIndex==='number'?String.fromCharCode(65+p.answerIndex):'';
+      const ansTxt=ansLtr&&p.choices?.[p.answerIndex]?`<b>${ansLtr}. ${esc(p.choices[p.answerIndex])}</b>`:'';
+      const expHtml=p.explanation?formatExplanationHtml({explanation:p.explanation}):'<p class="sm mut">Câu này chưa có giải thích chi tiết.</p>';
+      return {mood:'thinking',html:`<b>GIẢI THÍCH CÂU ĐANG XEM</b>${p.sentence?`<p class="sm" style="margin-top:4px"><i>${esc(p.sentence.slice(0,180))}</i></p>`:''}${ansTxt?`<p class="sm" style="margin-top:4px">Đáp án đúng: ${ansTxt}</p>`:''}<div class="exp-detail" style="margin-top:6px">${expHtml}</div><div class="row" style="margin-top:8px"><button class="btn sm" data-a="ai_handoff">✨ Hỏi sâu hơn</button><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+    }
+  }
+  if(route==='grammar'){
+    const g=contentAiPayload('grammar');
+    if(g?.title){
+      const tip=g.summary||g.explanation||'Chú ý dấu hiệu nhận biết thì, loại từ đứng trước/sau chỗ trống.';
+      return {mood:'curious',html:`<b>NGỮ PHÁP ĐANG MỞ: ${esc(g.title)}</b>${g.formula?`<p class="sm" style="margin-top:4px"><code>${esc(g.formula)}</code></p>`:''}<p class="sm" style="margin-top:4px">${esc(String(tip).slice(0,220))}</p><p class="sm mut" style="margin-top:4px">Mẹo nhớ: làm ngay các câu trắc nghiệm bên dưới bài học để khắc sâu mẫu câu.</p><div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+    }
+  }
+  if(route==='listening'||route==='reading'){
+    const p=contentAiPayload(route);
+    if(p?.part||p?.question){
+      const isLis=route==='listening';
+      const tip=isLis?'Nghe trọn lượt từ đầu đến cuối, bắt từ khóa chính (ai, ở đâu, làm gì) và loại trừ các từ đồng âm gây nhiễu.':'Đọc câu hỏi trước để định vị từ khóa (tên riêng, ngày tháng, mục đích), sau đó mới quét đoạn văn.';
+      return {mood:'thinking',html:`<b>${isLis?'NGHE HIỂU':'ĐỌC HIỂU'} · ${esc(p.part||'Đang luyện')}</b>${p.question?`<p class="sm" style="margin-top:4px"><i>${esc(p.question.slice(0,160))}</i></p>`:''}<p class="sm" style="margin-top:4px"><b>Mẹo làm bài:</b> ${tip}</p><div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+    }
+  }
+  if((route==='dictionary'||route==='word')&&dictState?.opened){
+    const w=dictState.opened;
+    const ex=w.examples?.[0]?.en||w.example||'';
+    return {mood:'excited',html:`<b>TỪ ĐANG XEM: ${esc(w.word)}</b> ${w.pos?`<span class="sm mut">(${esc(w.pos)})</span>`:''}<p class="sm" style="margin-top:4px">Nghĩa: <b>${esc(w.meaning_vi||w.vi||'')}</b></p>${ex?`<p class="sm mut" style="margin-top:4px">Ví dụ: <i>“${esc(ex)}”</i></p>`:''}<p class="sm" style="margin-top:4px">Mẹo ghi nhớ: đặt 1 câu ngắn gắn với bối cảnh văn phòng hoặc bấm <b>+ Ôn tập</b> để SRS nhắc lại đúng hạn.</p><div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+  }
+  if(/câu này|giải thích|tại sao|đáp án|bài này|từ này|ghi nhớ/.test(low)){
+    return {mood:'curious',html:`Bạn hãy mở một <b>câu hỏi Thi thử (sau khi nộp)</b>, <b>bài Ngữ pháp</b> hoặc <b>một từ trong Từ điển</b> rồi hỏi lại “Giải thích bài/câu này”, mình sẽ phân tích đúng nội dung bạn đang xem!<div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+  }
+  return null;
+}
+
 async function resolveCompanionReply(t){
   const low=t.toLowerCase();
   if(/bạn là ai|ai (tạo|làm ra|phát triển)|tác giả|who (are you|made)/i.test(t)){
     return {mood:'proud',html:'Mình là Robot Buddy của TOEIC Dictionary &amp; Workspace, do <b>Vũ Nguyễn Hoàng Phúc</b> phát triển.'};
+  }
+  if(/câu này|giải thích|tại sao|đáp án|bài này|từ này|ghi nhớ|đang xem|hiện tại/i.test(low)){
+    const ctxReply=buildContextReply(low);
+    if(ctxReply)return ctxReply;
   }
   const s=ctx.stats||{due:0,todayMinutes:0,learned:0,mastered:0};
   const dueIds=dueList(ctx.progress||{words:{}});
@@ -94,7 +149,9 @@ async function resolveCompanionReply(t){
   if(faqHit){
     return {mood:'proud',html:`${esc(faqHit.answer)}<div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
   }
-  return {mood:'curious',html:`Mình chưa có kịch bản sâu cho câu này, nhưng bạn có thể hỏi về <b>kế hoạch 10 phút</b>, <b>luyện nói</b>, <b>ôn từ vựng</b>, <b>thi thử</b> — hoặc mở Google AI:<div class="row" style="margin-top:8px"><button class="btn sm" data-a="ai_handoff">✨ Hỏi Google AI</button><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+  const fallbackCtx=buildContextReply(low);
+  if(fallbackCtx)return fallbackCtx;
+  return {mood:'curious',html:`Mình chưa có kịch bản sâu cho câu này, nhưng bạn có thể hỏi về <b>giải thích câu/bài đang xem</b>, <b>kế hoạch 10 phút</b>, <b>luyện nói</b>, <b>ôn từ vựng</b>, <b>thi thử</b> — hoặc mở Google AI:<div class="row" style="margin-top:8px"><button class="btn sm" data-a="ai_handoff">✨ Hỏi Google AI</button><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
 }
 
 export function initBuddy(){
@@ -106,13 +163,14 @@ export function initBuddy(){
   document.body.append(fab,bubble,chat);conv=chat.querySelector('.conv');
 
   const quickButtons=[
+    {label:'Giải thích bài/câu đang xem',q:'Giải thích bài đang xem'},
     {label:'Luyện Nói Part 2',q:'Luyện Nói Part 2'},
     {label:'Lên kế hoạch 10 phút',q:'Lên kế hoạch 10 phút'},
     {label:'Ôn từ vựng hôm nay',q:'Ôn từ vựng hôm nay'}
   ];
   const renderHome=()=>{
     conv.innerHTML=`<div class="sm mut" style="text-align:center;font-weight:700;font-size:.7rem;letter-spacing:.06em">HÔM NAY</div>`;
-    add(`<b>Chào ${esc(greetName())}! Mình là Buddy.</b><p class="sm" style="margin-top:4px">Bạn muốn luyện Nói Part 2, ôn từ vựng hay lên lịch cho một buổi học ngắn?</p><div class="sm mut" style="margin-top:10px;font-weight:700;font-size:.7rem;letter-spacing:.06em">BẮT ĐẦU NHANH</div><div class="buddy-quick">${quickButtons.map(x=>`<button type="button" class="buddy-qbtn" data-q="${esc(x.q)}"><span>${esc(x.label)}</span><span>→</span></button>`).join('')}</div>`);
+    add(`<b>Chào ${esc(greetName())}! Mình là Buddy.</b><p class="sm" style="margin-top:4px">Bạn muốn giải thích bài đang xem, luyện Nói Part 2, ôn từ vựng hay lên lịch học?</p><div class="sm mut" style="margin-top:10px;font-weight:700;font-size:.7rem;letter-spacing:.06em">BẮT ĐẦU NHANH</div><div class="buddy-quick">${quickButtons.map(x=>`<button type="button" class="buddy-qbtn" data-q="${esc(x.q)}"><span>${esc(x.label)}</span><span>→</span></button>`).join('')}</div>`);
   };
   renderHome();
   robotLibrary().then(lib=>{rLib=lib}).catch(()=>{});
@@ -157,6 +215,7 @@ export function initBuddy(){
   chat.querySelector('form').onsubmit=e=>{e.preventDefault();const i=e.target.q,t=i.value.trim();if(t){ask(t);i.value=''}};
   syncBuddy();
   setTimeout(()=>{
+    if(isMockActiveExam())return;
     const due=(ctx.stats?.due)||0;
     if(due>0)showBuddyTip(`Chào ${greetName()}!`,`Bạn có ${due} từ đến hạn ôn tập hôm nay. Làm nhanh 1 lượt nhé!`,'Ôn từ vựng hôm nay','Ôn từ vựng hôm nay','happy');
     else showBuddyTip(`Chào ${greetName()}!`,`Mình là Buddy — sẵn sàng đồng hành cùng bạn trong phiên học này.`,'Lên kế hoạch 10 phút','Lên kế hoạch 10 phút','happy');

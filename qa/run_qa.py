@@ -136,6 +136,9 @@ def main():
                 pg = ctx.new_page()
                 pg.goto(url)
                 pg.wait_for_selector('#main h1')
+                pg.wait_for_selector('.eval-grid')
+                assert 'Chưa đủ dữ liệu' in pg.inner_text('#main'), f'{label}: dashboard honest evaluation missing'
+                B[f'{label}_dashboard_eval'] = True
 
                 # Flashcards 10 cards + reload resume
                 pg.goto(url + '#/flashcards')
@@ -171,6 +174,8 @@ def main():
                 pg.click('dialog [data-v=ok]')
                 pg.wait_for_timeout(150)
                 assert pg.locator('.opt.ok').count() == 1, f'{label}: answer not revealed after confirm'
+                assert pg.locator('.qmap .chip.ok, .qmap .chip.bad').count() >= 1, f'{label}: question map ok/bad missing'
+                assert 'Option A' not in pg.inner_text('#main'), f'{label}: Option A leaked in choices'
                 pg.click('[data-act=mreset]')
                 pg.wait_for_selector('[data-act=mstart]')
                 assert 'Lịch sử 10 lần thi gần nhất' in pg.inner_text('#main'), f'{label}: mock history missing'
@@ -213,7 +218,7 @@ def main():
 
                 # Part 1 no-shuffle verification & legacy shuffled Part 1 session recovery
                 part1_check = pg.evaluate("""async () => {
-                    const s = JSON.parse(localStorage.getItem('tw.sess.v1') || '{}');
+                    const s = JSON.parse(localStorage.getItem('tw.sessions.mirror.v1') || '{}');
                     const m = s.mocktest;
                     if (!m || !Array.isArray(m.qids)) return {ok: false, reason: 'no session'};
                     const p1Idx = m.qids.findIndex(k => String(k).startsWith('L:part1-'));
@@ -223,7 +228,7 @@ def main():
                     m.perms[p1Idx] = [3, 2, 1, 0];
                     m.ans[p1Idx] = 2;
                     m.cur = p1Idx;
-                    localStorage.setItem('tw.sess.v1', JSON.stringify(s));
+                    localStorage.setItem('tw.sessions.mirror.v1', JSON.stringify(s));
                     return {ok: isIdent, p1Idx};
                 }""")
                 assert part1_check['ok'], f'{label}: Part 1 permutation was shuffled: {part1_check}'
@@ -233,7 +238,7 @@ def main():
                     pg.goto(url + '#/mocktest')
                     pg.wait_for_selector('[data-act=ans]')
                     legacy_ok = pg.evaluate("""(idx) => {
-                        const s = JSON.parse(localStorage.getItem('tw.sess.v1') || '{}');
+                        const s = JSON.parse(localStorage.getItem('tw.sessions.mirror.v1') || '{}');
                         const m = s.mocktest;
                         return m.perms[idx].every((v, i) => v === i) && m.ans[idx] === 2;
                     }""", part1_check['p1Idx'])
@@ -241,23 +246,23 @@ def main():
 
                 # Timer 5-min warn, 1-min err, and auto-submit on expiry without duplicate
                 pg.evaluate("""() => {
-                    const s = JSON.parse(localStorage.getItem('tw.sess.v1') || '{}');
+                    const s = JSON.parse(localStorage.getItem('tw.sessions.mirror.v1') || '{}');
                     s.mocktest.limitSec = 300; s.mocktest.elapsedMs = 1000; s.mocktest.startedAt = Date.now();
-                    localStorage.setItem('tw.sess.v1', JSON.stringify(s));
+                    localStorage.setItem('tw.sessions.mirror.v1', JSON.stringify(s));
                 }""")
                 pg.reload(); pg.wait_for_selector('#main h1'); pg.goto(url + '#/mocktest')
                 pg.wait_for_selector('#mk-timer.badge-warn')
                 pg.evaluate("""() => {
-                    const s = JSON.parse(localStorage.getItem('tw.sess.v1') || '{}');
+                    const s = JSON.parse(localStorage.getItem('tw.sessions.mirror.v1') || '{}');
                     s.mocktest.limitSec = 60; s.mocktest.elapsedMs = 1000; s.mocktest.startedAt = Date.now();
-                    localStorage.setItem('tw.sess.v1', JSON.stringify(s));
+                    localStorage.setItem('tw.sessions.mirror.v1', JSON.stringify(s));
                 }""")
                 pg.reload(); pg.wait_for_selector('#main h1'); pg.goto(url + '#/mocktest')
                 pg.wait_for_selector('#mk-timer.badge-err')
                 pg.evaluate("""() => {
-                    const s = JSON.parse(localStorage.getItem('tw.sess.v1') || '{}');
+                    const s = JSON.parse(localStorage.getItem('tw.sessions.mirror.v1') || '{}');
                     s.mocktest.limitSec = 2; s.mocktest.elapsedMs = 2000; s.mocktest.startedAt = Date.now();
-                    localStorage.setItem('tw.sess.v1', JSON.stringify(s));
+                    localStorage.setItem('tw.sessions.mirror.v1', JSON.stringify(s));
                 }""")
                 pg.reload(); pg.wait_for_selector('#main h1'); pg.goto(url + '#/mocktest')
                 pg.wait_for_timeout(1400)
@@ -271,6 +276,7 @@ def main():
                 assert 'Từng lượt thoại' not in lis_txt and 'Hiện transcript' not in lis_txt, f'{label}: listening leaked transcript'
                 assert 'Part Directions' in lis_txt and pg.locator('[data-act=lquestion],[data-act=lchoice],[data-act=lseg]').count() == 0, f'{label}: Part Directions missing or per-line audio still present'
                 assert 'Bài nghe Part 1' in lis_txt, f'{label}: Part 1 placeholder title missing before submit'
+                assert 'Option A' not in lis_txt, f'{label}: Option A leaked in listening Part 1'
                 pg.click('[data-act=lans][data-arg="0"]')
                 pg.click('[data-act=lconfirm]')
                 pg.wait_for_timeout(150)
@@ -349,13 +355,39 @@ def main():
                 pg.wait_for_selector('.hl-legend')
                 assert pg.locator('.hl-cue, .hl-scope, .hl-pos, .hl-ok').count() >= 2, f'{label}: grammar highlights missing'
 
+                # Roadmap & Placement reload persistence
+                pg.goto(url + '#/roadmap')
+                pg.wait_for_selector('[data-act=rmtab]')
+                pg.click('[data-act=rmtab]:has-text("Kiểm tra đầu vào")')
+                pg.wait_for_selector('[data-act=pl_ans]')
+                pg.click('[data-act=pl_ans] >> nth=0')
+                pg.click('[data-act=pl_sub]')
+                pg.wait_for_timeout(120)
+                pg.reload()
+                pg.wait_for_selector('#main h1')
+                pg.goto(url + '#/roadmap')
+                pg.click('[data-act=rmtab]:has-text("Kiểm tra đầu vào")')
+                pg.wait_for_timeout(120)
+                assert 'Làm lại' in pg.inner_text('#main'), f'{label}: placement persistence failed on reload'
+                B[f'{label}_roadmap_placement_reload'] = True
+
+                # Profile 24-char save / 10-char compact header
+                long_name = 'Nguyen Van Minh Hoang 24'
                 pg.click('#who')
                 pg.wait_for_selector('#dlg-pname')
-                pg.fill('#dlg-pname', 'Minh')
+                pg.fill('#dlg-pname', long_name)
                 pg.click('dialog [data-v=ok]')
                 pg.wait_for_timeout(150)
-                assert 'Minh' in pg.inner_text('#who'), f'{label}: learner name not updated in #who'
+                assert pg.inner_text('#who').strip() == long_name[:10], f'{label}: #who did not compact to 10 chars'
+                saved_len = pg.evaluate("() => JSON.parse(localStorage.getItem('tw.prefs.v1')||'{}').learnerName?.length || 0")
+                assert saved_len == len(long_name), f'{label}: profile learnerName truncated to {saved_len}'
                 B[f'{label}_dot9_ui_profile_highlights'] = True
+
+                # Backup page export button check
+                pg.goto(url + '#/data')
+                pg.wait_for_selector('[data-act=export]')
+                assert pg.locator('#imp').count() == 1, f'{label}: backup import input missing'
+                B[f'{label}_backup_controls'] = True
 
                 # Speaking 17 sets accessible
                 pg.goto(url + '#/speaking')

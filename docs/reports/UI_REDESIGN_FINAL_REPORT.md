@@ -120,3 +120,17 @@
   - Thêm thẻ **Đánh giá năng lực (L · R · W · S)** trên Dashboard hiển thị % từng kỹ năng, huy hiệu **CEFR** (`PRE-A1`–`C1`), ước lượng điểm **TOEIC (/990)** và **IELTS** tham khảo.
   - Thêm **12 huy hiệu chinh phục** trong Hồ sơ người học (`#who` & `#/settings`): huy hiệu chưa đạt bị làm mờ/ẩn (`🔒 Huy hiệu ẩn`), huy hiệu đã đạt hiển thị đầy đủ màu sắc.
 
+## 13. Cập nhật Đợt 13 (`v2.96.18`) – Sửa lỗi Trang chủ, Nhịp ngưng Audio, Giải thích từng dòng A/B/C/D & Hoàn thiện theo đối chiếu QA
+- **Sửa lỗi khẩn cấp Trang chủ không hiển thị (`assets/js/modules/screens.js`):** Bổ sung import `bar` từ `./shared.js` (thiếu `bar` trong lần sửa thẻ đánh giá L/R/W/S gây `ReferenceError: bar is not defined` khi mở `#/dashboard`).
+- **Nhịp ngưng rõ ràng khi phát audio (`assets/js/modules/shared.js`):** Nâng cấp `speakSequence()` hỗ trợ `pauseAfterMs` riêng cho từng câu/đoạn; `buildListeningAudioParts()` chèn điểm ngưng `650ms` ngay sau các ký tự `A.`, `B.`, `C.`, `D.` và `1100–1500ms` giữa `Directions`, `Example`, câu hỏi và từng phương án.
+- **Giải thích đáp án từng dòng A/B/C/D & làm sạch nhãn Part 1 (`assets/js/modules/shared.js`, `content.js`, `learn.js`, `components.css`):**
+  - Bổ sung `formatExplanationHtml()` tách giải thích từng phương án `A`, `B`, `C`, `D` thành các dòng `.exp-line` riêng biệt để dễ đối chiếu.
+  - Bỏ chữ `Option A / Option B / Option C / Option D` trên nút lựa chọn Part 1: khi đang làm bài hiện `Nghe câu A..D trong audio`, sau khi nộp hiện nội dung tiếng Anh và bản dịch tiếng Việt xuống dòng bên dưới.
+  - Xác nhận nguyên tắc xáo trộn: **Học tập (Nghe hiểu / Đọc hiểu)** giữ nguyên thứ tự gốc A–D; **Thi thử** xáo trộn Part 2–7 để tránh học vẹt, còn **Part 1 giữ cố định thứ tự A–D**.
+- **Lưu trữ bền vững & Đánh giá trung thực (`assets/js/data/progress.js`, `evaluation.js`, `content.js`, `screens.js`):**
+  - Đưa `speakingDone`, `roadmapScore`, `roadmapAns`, `roadmapSel`, `placement` vào `emptyProgress()` và `normalizeProgress()` để không bị rơi khi tải lại hoặc Sao lưu/Khôi phục.
+  - Lưu bền vững `roadmapAns`, `roadmapSel` và kết quả `Kiểm tra đầu vào` (`placement`) vào `ctx.progress` qua `writeProgress()`.
+  - Tách bạch kỹ năng có chấm điểm (`L`, `R`) khỏi tự luyện chưa chấm (`W` số bài nháp, `S` số bản thu); hiển thị `"Chưa đủ dữ liệu"` khi chưa đủ tối thiểu 3 mục Nghe và 3 mục Đọc/Thi thử, bỏ quy đổi IELTS chưa kiểm chứng.
+  - Cho phép lưu `prefs.learnerName` dài 1–24 ký tự trong Hồ sơ/Cài đặt và chỉ rút gọn tối đa 10 ký tự tại `#who` trên thanh đầu trang.
+- **Robot Buddy ngữ cảnh & chế độ im lặng khi thi (`assets/js/ui/buddy.js`):** Buddy đọc trực tiếp ngữ cảnh màn hình đang mở (câu Thi thử ở chế độ xem lại, bài Ngữ pháp, bài Nghe/Đọc, hoặc từ Từ điển đang mở) và tự động giữ chế độ im lặng (ẩn bóng thoại chủ động) trong lúc đang làm bài Thi thử (`ph === 'answer'`).
+- **Cập nhật bộ kiểm thử (`qa/run_qa.py`):** Cập nhật key phiên học từ `tw.sess.v1` sang `tw.sessions.mirror.v1`, bổ sung kiểm tra Dashboard `.eval-grid`, bản đồ câu hỏi `.chip.ok/.bad`, không rò rỉ `Option A`, lưu trữ Roadmap/Placement khi tải lại, hồ sơ 24 ký tự / header 10 ký tự và điều khiển Sao lưu.

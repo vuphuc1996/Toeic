@@ -6,7 +6,7 @@ import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
 import {grammarLessons,listeningLibrary,readingLibraryActive,irregularVerbs,speakingBank,writingPrompts,placementDiagnostic,loadJSON} from '../data/loader.js';
 import {writeProgress,stats} from '../data/progress.js';
-import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,posLabel} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel} from './shared.js';
 import {getSession,setSession,states} from './sessions.js';
 import {ctx,redraw} from './screens.js';
 
@@ -76,6 +76,12 @@ export async function roadmapLoad(){
     for(const f of files){try{const j=await loadJSON('data/learning-path/'+f,true);tracks.push({id:f,title:j.title,desc:j.description,level:(j.track||''),lessons:j.lessons||[]})}catch(e){console.warn('track failed',f,e)}}
     R.tracks=tracks;
     if(!R.diag){try{R.diag=await placementDiagnostic()}catch{}}
+    if(ctx.progress?.roadmapAns)R.ans={...ctx.progress.roadmapAns};
+    if(ctx.progress?.roadmapSel)R.sel=ctx.progress.roadmapSel;
+    if(ctx.progress?.placement){
+      R.diagAns={...(ctx.progress.placement.ans||{})};
+      R.diagDone=!!ctx.progress.placement.done;
+    }
     if(!R.tracks.length&&!R.diag){R.err='Không tải được dữ liệu lộ trình. Vui lòng kiểm tra kết nối và thử lại.';R.ready=false}
     else{R.ready=true}
   }catch(e){R.err=String(e?.message||e);R.ready=false}
@@ -146,7 +152,7 @@ reg('roadmap',{title:'Lộ trình học',render:()=>{
 export function roadmapTab(v){R.tab=v.includes('Kiểm tra')?'diag':v.includes('Nền tảng')?'found':'tracks';redraw()}
 export function roadmapLevel(v){R.level=v;redraw()}
 export async function roadmapToggle(id){roadmapSelect(id)}
-export function roadmapSelect(id){R.sel=(!id||R.sel===id)?null:id;redraw()}
+export function roadmapSelect(id){R.sel=(!id||R.sel===id)?null:id;ctx.progress.roadmapSel=R.sel;writeProgress(ctx.progress).catch(()=>{});redraw()}
 export async function roadmapAns(arg){
   const [lid,qid,ciStr]=String(arg||'').split('|');
   const ci=Number(ciStr);
@@ -159,6 +165,7 @@ export async function roadmapAns(arg){
     const correct=qs.filter(q=>R.ans[q._qid]===q.answerIndex).length;
     const total=qs.length||1;
     const pct=Math.round(correct/total*100);
+    ctx.progress.roadmapAns={...R.ans};
     ctx.progress.roadmapScore=ctx.progress.roadmapScore||{};
     ctx.progress.roadmapScore[lid]={answered,correct,total,pct};
     ctx.progress.roadmap=ctx.progress.roadmap||{};
@@ -172,9 +179,16 @@ export async function roadmapAns(arg){
 export function foundSub(v){R.found.sub=v;R.found.idx=0;redraw()}
 export function foundNav(d){R.found.idx=Math.max(0,R.found.idx+Number(d||0));redraw()}
 export function foundAns(v){R.found.ans[R.found.idx]=v;redraw()}
-export function placementAns(arg){const [i,c]=String(arg).split(':').map(Number);R.diagAns[i]=c;redraw()}
-export function placementSubmit(){R.diagDone=true;redraw()}
-export function placementReset(){R.diagAns={};R.diagDone=false;redraw()}
+function savePlacement(){
+  const qs=R.diag?.questions||[];
+  const score=qs.filter((q,i)=>R.diagAns[i]===q.answerIndex).length;
+  const cefr=score>=17?'B2-C1':score>=12?'B1':score>=7?'A2':'PRE-A1 / A1';
+  ctx.progress.placement={ans:{...R.diagAns},done:R.diagDone,score,total:qs.length,cefr,at:Date.now()};
+  writeProgress(ctx.progress).catch(()=>{});
+}
+export function placementAns(arg){const [i,c]=String(arg).split(':').map(Number);R.diagAns[i]=c;savePlacement();redraw()}
+export function placementSubmit(){R.diagDone=true;savePlacement();redraw()}
+export function placementReset(){R.diagAns={};R.diagDone=false;ctx.progress.placement=null;writeProgress(ctx.progress).catch(()=>{});redraw()}
 
 /* ================= Grammar — 154 lessons + 150 Irregular Verbs ================= */
 const G={tab:'lessons',cat:'Tất cả',q:'',sel:null,lessons:[],verbs:[],ans:{},ready:false,err:null};
@@ -354,18 +368,21 @@ function listeningQ(it){
   const qs=it.questions||[];if(!qs.length)return '';
   const q=qs[Math.min(L.qi,qs.length-1)],rev=L.confirmed,st=lessonStatus(ctx.progress?.listeningDone,ctx.progress?.listeningScore,it.id);
   const ansCount=qs.filter((_,i)=>L.answered[i]!==undefined).length;
-  const isP1=it.part==='Part 1',isP2=it.part==='Part 2',segs=it.segments||[];
-  const choiceLabel=(o,i)=>{
-    if(!rev&&isP2)return `Đáp án ${'ABC'[i]||i+1} (nghe trong audio)`;
-    if(rev&&isP1&&segs[i]?.text)return `${o} — ${segs[i].text}`;
-    return o;
+  const isP1=it.part==='Part 1',isP2=it.part==='Part 2',segs=it.segments||[],transList=pairTranscriptTranslations(segs,it.transcriptTranslation);
+  const choiceHtml=(o,i)=>{
+    if(!rev&&(isP1||isP2))return `Nghe câu ${'ABCD'[i]||i+1} trong audio`;
+    if(rev&&isP1&&segs[i]?.text){
+      const vi=transList[i]?transList[i].replace(/^[A-D]\.\s*/,''):'';
+      return `${esc(segs[i].text)}${vi?`<small class="mut" style="display:block;font-weight:400">${esc(vi)}</small>`:''}`;
+    }
+    return esc(o);
   };
   return `<section id="lis-q" class="card stack" ${st.attr} aria-label="Câu hỏi"><div class="chips">${qs.map((_,i)=>`<button class="chip ${L.answered[i]!==undefined?'done':''}" data-act="lqi" data-arg="${i}" aria-pressed="${i===L.qi}">Câu ${i+1}${L.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
   <h3 class="wrap">${esc(q.question)}</h3>
   ${q.choices.map((o,i)=>rev
-    ?`<button class="opt ${i===q.answerIndex?'ok':i===L.answered[L.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${esc(choiceLabel(o,i))}${i===q.answerIndex?' ✓ Đáp án đúng':i===L.answered[L.qi]?' ✕ Bạn chọn':''}</span></button>`
-    :`<button class="opt ${L.answered[L.qi]===i?'sel':''}" data-act="lans" data-arg="${i}" aria-pressed="${L.answered[L.qi]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(choiceLabel(o,i))}</span></button>`).join('')}
-  ${rev?`<div class="card tint sm"><b>Giải thích</b> ${hlText(q.explanation||'')}</div>`:''}
+    ?`<button class="opt ${i===q.answerIndex?'ok':i===L.answered[L.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${choiceHtml(o,i)}${i===q.answerIndex?' <span class="hl-ok">✓ Đáp án đúng</span>':i===L.answered[L.qi]?' <span class="hl-cue">✕ Bạn chọn</span>':''}</span></button>`
+    :`<button class="opt ${L.answered[L.qi]===i?'sel':''}" data-act="lans" data-arg="${i}" aria-pressed="${L.answered[L.qi]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${choiceHtml(o,i)}</span></button>`).join('')}
+  ${rev?`<div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(q,{segs,transList,isPart1:isP1,userChoice:L.answered[L.qi],hlFn:hlText})}</div>`:''}
   <div class="row">${rev?'':`<button class="btn p" data-act="lconfirm" ${ansCount?'':'disabled'}>Nộp bài (${ansCount}/${qs.length} câu)</button>`}<button class="btn" data-act="lnqi" ${L.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
   <p class="sm mut">Đáp án, transcript và giải thích chỉ mở sau khi nộp toàn bộ bài nghe.</p></section>`;
 }
@@ -447,7 +464,7 @@ function readingQ(it){
   return `<section id="rd-q" class="card stack" ${st.attr} aria-label="Câu hỏi đọc"><div class="chips">${qs.map((_,i)=>`<button class="chip ${RD.answered[i]!==undefined?'done':''}" data-act="rdqi" data-arg="${i}" aria-pressed="${i===RD.qi}">Câu ${i+1}${RD.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
     <h3 class="wrap">${esc(q.question)}</h3>
     ${q.choices.map((o,i)=>rev?`<button class="opt ${i===q.answerIndex?'ok':i===RD.answered[RD.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===q.answerIndex?' ✓ Đáp án đúng':i===RD.answered[RD.qi]?' ✕ Bạn chọn':''}</span></button>`:`<button class="opt ${RD.answered[RD.qi]===i?'sel':''}" data-act="rdans" data-arg="${i}" aria-pressed="${RD.answered[RD.qi]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}</span></button>`).join('')}
-    ${rev?`<div class="card tint sm"><b>Giải thích</b> ${hlText(q.explanation||'')}</div>`:''}
+    ${rev?`<div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(q,{userChoice:RD.answered[RD.qi],hlFn:hlText})}</div>`:''}
     <div class="row">${rev?'':`<button class="btn p" data-act="rdconfirm" ${ansCount?'':'disabled'}>Nộp bài (${ansCount}/${qs.length} câu)</button>`}<button class="btn" data-act="rdnqi" ${RD.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
     <p class="sm mut">Đáp án và giải thích chỉ mở sau khi nộp toàn bộ bài đọc.</p></section>`;
 }

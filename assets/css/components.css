@@ -214,3 +214,7 @@ dialog.drawer.closing{transform:translateX(-16px)}
 .ach-badge.earned{background:linear-gradient(145deg,#eef5ff,#fff);border-color:#9fb8f2;color:var(--ink);box-shadow:0 3px 10px rgba(49,95,206,.1)}
 .ach-badge.locked{background:#f5f7fb;border-style:dashed;color:var(--mut);opacity:.72;filter:grayscale(.9)}
 .ach-badge.locked .ach-ico{filter:blur(1.5px)}
+.exp-detail{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+.exp-detail p{margin:0;line-height:1.55}
+.exp-line{margin:0;padding:4px 8px;border-left:3px solid #c7d6f5;background:#f8faff;border-radius:0 8px 8px 0;line-height:1.5}
+.exp-line b{color:var(--blue)}

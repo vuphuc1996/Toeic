@@ -40,7 +40,7 @@ function pickSpeakerProfile(item, voices){
 }
 export function speakSequence(parts,rate=1,{pauseMs=800,onDone,onErr,lang='en-US'}={}){
  const raw=Array.isArray(parts)?parts:[parts];
- const queue=raw.map(x=>typeof x==='object'&&x!==null?{text:String(x.text??'').trim(),speaker:x.speaker||'',voice:x.voice||'',pitch:x.pitch}: {text:String(x??'').trim()}).filter(x=>x.text);
+ const queue=raw.map(x=>typeof x==='object'&&x!==null?{text:String(x.text??'').trim(),speaker:x.speaker||'',voice:x.voice||'',pitch:x.pitch,pauseAfterMs:x.pauseAfterMs}: {text:String(x??'').trim()}).filter(x=>x.text);
  const cur=++tok;
  if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}
  if(!queue.length){onDone?.();return false}
@@ -58,7 +58,8 @@ export function speakSequence(parts,rate=1,{pauseMs=800,onDone,onErr,lang='en-US
   const prof=pickSpeakerProfile(item,voices);
   if(prof.voice)u.voice=prof.voice;
   u.pitch=typeof item.pitch==='number'?item.pitch:prof.pitch;
-  u.onend=()=>{if(cur!==tok)return;if(i<queue.length)speechPauseTimer=setTimeout(()=>{speechPauseTimer=null;next()},pauseMs);else onDone?.()};
+  const wait=typeof item.pauseAfterMs==='number'?item.pauseAfterMs:pauseMs;
+  u.onend=()=>{if(cur!==tok)return;if(i<queue.length)speechPauseTimer=setTimeout(()=>{speechPauseTimer=null;next()},wait);else onDone?.()};
   u.onerror=e=>{if(cur===tok){if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}onErr?.(e)}};
   try{speechSynthesis.speak(u)}catch(e){if(cur===tok)onErr?.(e)}
  };
@@ -211,44 +212,78 @@ export function buildListeningAudioParts(it, opts={}){
   const parts=[];
   const partName=String(it.part||'').trim();
   if(opts.includeDirections && PART_DIRECTIONS[partName]?.en){
-    parts.push({text:PART_DIRECTIONS[partName].en,speaker:'Narrator',voice:'narrator'});
+    parts.push({text:PART_DIRECTIONS[partName].en,speaker:'Narrator',voice:'narrator',pauseAfterMs:1400});
     if(opts.includeExample!==false && PART_DIRECTIONS[partName].example){
-      parts.push({text:PART_DIRECTIONS[partName].example,speaker:'Narrator',voice:'narrator'});
+      parts.push({text:PART_DIRECTIONS[partName].example,speaker:'Narrator',voice:'narrator',pauseAfterMs:1500});
     }
   }
   const segs=it.segments||[];
   if(partName==='Part 1'){
     segs.forEach((s,i)=>{
-      const txt=String(s?.text||'').trim();
-      if(txt)parts.push({text:`${'ABCD'[i]||i+1}. ${txt}`,speaker:s?.speaker||'Narrator',voice:s?.voice||'female'});
+      const txt=String(s?.text||'').trim(),ltr='ABCD'[i]||String(i+1);
+      if(txt){
+        parts.push({text:ltr,speaker:'Narrator',voice:'narrator',pauseAfterMs:650});
+        parts.push({text:txt,speaker:s?.speaker||'Narrator',voice:s?.voice||'female',pauseAfterMs:1300});
+      }
     });
     return parts;
   }
   if(partName==='Part 2'){
-    segs.forEach(s=>{
+    segs.forEach((s,si)=>{
       const sents=String(s?.text||'').split(/(?<=[.!?])\s+/).filter(Boolean);
-      sents.forEach(t=>parts.push({text:t,speaker:s?.speaker||'Speaker',voice:s?.voice||'female'}));
+      sents.forEach((t,ti)=>parts.push({text:t,speaker:s?.speaker||'Speaker',voice:s?.voice||'female',pauseAfterMs:(si===segs.length-1&&ti===sents.length-1)?1100:600}));
     });
     const q0=(it.questions||[])[0];
     const ch=q0?.choices||[];
     const perm=Array.isArray(opts.perm)&&opts.perm.length===ch.length?opts.perm:ch.map((_,i)=>i);
     perm.forEach((oi,di)=>{
-      const ctxt=String(ch[oi]||'').trim();
-      if(ctxt)parts.push({text:`${'ABC'[di]||di+1}. ${ctxt}`,speaker:'Speaker',voice:di%2===0?'male':'female'});
+      const ctxt=String(ch[oi]||'').trim(),ltr='ABC'[di]||String(di+1);
+      if(ctxt){
+        parts.push({text:ltr,speaker:'Narrator',voice:'narrator',pauseAfterMs:600});
+        parts.push({text:ctxt,speaker:'Speaker',voice:di%2===0?'male':'female',pauseAfterMs:1100});
+      }
     });
     return parts;
   }
   segs.forEach(s=>{
     const sents=String(s?.text||'').split(/(?<=[.!?])\s+/).filter(Boolean);
-    sents.forEach(t=>parts.push({text:t,speaker:s?.speaker||'Speaker',voice:s?.voice||''}));
+    sents.forEach((t,ti)=>parts.push({text:t,speaker:s?.speaker||'Speaker',voice:s?.voice||'',pauseAfterMs:ti===sents.length-1?750:450}));
   });
   if(opts.includeQuestions!==false && (it.questions||[]).length){
     (it.questions||[]).forEach((q,qi)=>{
-      if(q?.question)parts.push({text:`Question ${qi+1}. ${q.question}`,speaker:'Narrator',voice:'narrator'});
+      if(q?.question){
+        parts.push({text:`Question ${qi+1}`,speaker:'Narrator',voice:'narrator',pauseAfterMs:600});
+        parts.push({text:q.question,speaker:'Narrator',voice:'narrator',pauseAfterMs:900});
+      }
       (q?.choices||[]).forEach((c,ci)=>{
-        if(c)parts.push({text:`${'ABCD'[ci]||ci+1}. ${c}`,speaker:'Narrator',voice:'narrator'});
+        const ltr='ABCD'[ci]||String(ci+1);
+        if(c){
+          parts.push({text:ltr,speaker:'Narrator',voice:'narrator',pauseAfterMs:550});
+          parts.push({text:c,speaker:'Narrator',voice:'narrator',pauseAfterMs:850});
+        }
       });
     });
   }
   return parts;
+}
+
+export function formatExplanationHtml(q, opts={}){
+  if(!q)return '';
+  const fmt=opts.hlFn||esc;
+  const segs=opts.segs||[],transList=opts.transList||[];
+  const ch=q.choices||[];
+  const perm=Array.isArray(opts.perm)&&opts.perm.length===ch.length?opts.perm:ch.map((_,i)=>i);
+  const lines=perm.map((oi,di)=>{
+    const ltr='ABCD'[di]||String(di+1);
+    const isOk=oi===q.answerIndex,isUser=opts.userChoice===oi;
+    const tag=isOk?'<span class="hl-ok">✓ Đáp án đúng</span>':isUser?'<span class="hl-cue">✕ Bạn chọn sai</span>':'<span class="mut">Loại trừ</span>';
+    const txt=(opts.isPart1&&segs[oi]?.text)?segs[oi].text:ch[oi];
+    const vi=(opts.isPart1&&transList[oi])?` <span class="mut">(${esc(transList[oi].replace(/^[A-D]\.\s*/,''))})</span>`:'';
+    return `<div class="exp-line"><b>${ltr}.</b> ${esc(txt||'')}${vi} · ${tag}</div>`;
+  }).join('');
+  const rawExp=String(q.explanation||'').trim()
+    .replace(/\s+(?=[A-D][\.:]\s)/g,'\n')
+    .replace(/\s+(?=Đáp án\s+[A-D])/g,'\n');
+  const expHtml=rawExp?`<div class="exp-detail">${rawExp.split(/\n+/).map(p=>`<p>${fmt(p)}</p>`).join('')}</div>`:'';
+  return `<div class="stack" style="gap:6px">${lines}${expHtml}</div>`;
 }
