@@ -44,16 +44,17 @@ export async function dictLoad(){
   }catch(e){D.err=String(e?.message||e);D.ready=false}
 }
 const topicLabel=id=>topicMap[id]||id;
+const fold=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 export const dictFiltered=()=>{
-  const q=D.query.trim().toLowerCase();
+  const q=D.query.trim().toLowerCase(),qf=fold(q);
   if(D.tab==='acad'){
-    return D.acad.filter(w=>!q||String(w.word||'').toLowerCase().includes(q)||String(w.meaning_vi||'').toLowerCase().includes(q));
+    return D.acad.filter(w=>!q||(String(w.word||'').toLowerCase().includes(q)||fold(w.word).includes(qf))||String(w.meaning_vi||'').toLowerCase().includes(q));
   }
   if(D.tab==='terms'){
     return D.terms.filter(t=>!q||String(t.term||t.word||'').toLowerCase().includes(q)||String(t.meaning_vi||t.definition||'').toLowerCase().includes(q));
   }
   return D.words.filter(w=>{
-    if(q&&!(String(w.word||'').toLowerCase().includes(q)||(w.senses||[]).some(s=>String(s.meaning_vi||'').toLowerCase().includes(q)||(String(s.definition_en||'').trim()!==String(s.meaning_vi||'').trim()&&String(s.definition_en||'').toLowerCase().includes(q)))))return false;
+    if(q&&!((String(w.word||'').toLowerCase().includes(q)||fold(w.word).includes(qf))||(w.senses||[]).some(s=>String(s.meaning_vi||'').toLowerCase().includes(q)||(String(s.definition_en||'').trim()!==String(s.meaning_vi||'').trim()&&String(s.definition_en||'').toLowerCase().includes(q)))))return false;
     if(D.topic!=='Tất cả'&&!(w.topics||[]).some(t=>topicLabel(t)===D.topic))return false;
     if(D.pos!=='Tất cả'&&!(w.senses||[]).some(s=>(POS_ALIAS[s.pos]||s.pos)===D.pos))return false;
     if(D.cefr!=='Tất cả'&&w.cefr_level!==D.cefr)return false;

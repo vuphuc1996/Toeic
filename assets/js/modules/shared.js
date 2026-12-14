@@ -56,11 +56,15 @@ export function wordListItem(w,selectedId){
 export function detailCard(w){
   const senses=w.senses||[],ex=(w.examples||[]).slice(0,4);
   const tipText=w.tips||w.tip||'';
+  const rawW=String(w.word||''),folded=rawW.normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const hasAccent=folded!==rawW;
+  const accentNote=hasAccent?(folded.toLowerCase()==='resume'?'Từ mượn tiếng Pháp (không dấu: resume). Phân biệt: résumé (danh từ = sơ yếu lý lịch/CV) ≠ resume (động từ tiếng Anh = tiếp tục).':`Từ có dấu / từ mượn (tìm không dấu: ${folded}).`):'';
   return `<article class="card stack" aria-label="Chi tiết từ: ${esc(w.word)}">
   <div class="row sp"><div class="grow"><h2 class="wrap">${esc(w.word)}</h2><div class="mut wrap">${esc(w.phonetic?.us||'')} ${w.phonetic?.uk?`· UK ${esc(w.phonetic.uk)}`:''} ${w._letter?`· ${esc(w._letter)}`:''}</div></div><span class="badge">${esc(w.cefr_level||'')}</span></div>
-  <div class="chips" aria-label="Chủ đề">${(w.topics||[]).map(t=>`<span class="chip" aria-pressed="true" style="cursor:default">${esc(t)}</span>`).join('')}</div>
+  <div class="chips" aria-label="Chủ đề">${(w.topics||[]).map(t=>`<span class="badge topic-tag">${esc(t)}</span>`).join('')}</div>
   <div><h3>Nghĩa</h3>${senses.map(s=>{const en=String(s.definition_en||'').trim(),vi=String(s.meaning_vi||'').trim();return `<div class="stack" style="gap:4px;margin-top:8px"><b class="sm">${esc(posLabel(s.pos))}</b><p class="wrap">${esc(vi)}</p>${en&&en!==vi?`<p class="mut sm wrap">${esc(en)}</p>`:''}</div>`}).join('')||'<p class="mut sm">Chưa có nghĩa trong dữ liệu.</p>'}</div>
   ${ex.length?`<div><h3>Ví dụ</h3>${ex.map(e=>`<div style="margin-top:8px"><p class="wrap">${esc(e.en)}</p><p class="mut sm wrap">${esc(e.vi)}</p></div>`).join('')}</div>`:''}
+  ${accentNote?`<div class="card tint sm"><b>Nhận biết mặt chữ:</b> ${esc(accentNote)}</div>`:''}
   ${tipText?`<div><h3>Mẹo ghi nhớ</h3><p class="wrap sm">${esc(tipText)}</p></div>`:''}
   ${(w.collocations||[]).length?`<div><h3>Cụm từ thường đi kèm</h3><p class="wrap sm">${esc(w.collocations.join(' · '))}</p></div>`:''}
   ${(w.word_family||[]).length?`<div><h3>Họ từ</h3><p class="wrap sm">${esc(w.word_family.join(' · '))}</p></div>`:''}

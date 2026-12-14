@@ -174,19 +174,103 @@ def main():
                 pg.click('[data-act=mreset]')
                 pg.wait_for_selector('[data-act=mstart]')
                 assert 'Lịch sử 10 lần thi gần nhất' in pg.inner_text('#main'), f'{label}: mock history missing'
-                # Mocktest L&R 40 mode: TTS + transcript hidden before review
+                # Mocktest L&R 40 mode: TTS, no transcript, reload persistence (pool, order, answers, marked, time)
                 pg.click('[data-act=mmode]:has-text("TOEIC L&R Rút gọn")')
                 pg.wait_for_selector('[data-act=mstart]')
                 pg.click('[data-act=mstart]')
                 pg.wait_for_selector('[data-act=mplay]')
                 assert 'Từng lượt thoại' not in pg.inner_text('#main'), f'{label}: mock LR leaked transcript'
+                assert 'Câu 1 / 40' in pg.inner_text('#main'), f'{label}: LR40 total != 40'
+                pg.click('[data-act=ans][data-arg="1"]')
+                pg.click('[data-act=mmark]')
+                q0_text = pg.inner_text('.card.q h3')
+                pg.reload()
+                pg.wait_for_selector('#main h1')
+                pg.goto(url + '#/mocktest')
+                pg.wait_for_selector('[data-act=ans]')
+                assert 'Câu 1 / 40' in pg.inner_text('#main') and pg.inner_text('.card.q h3') == q0_text, f'{label}: LR40 reload failed'
+                assert pg.locator('.opt.sel').count() == 1 and 'Bỏ đánh dấu' in pg.inner_text('#main'), f'{label}: LR40 answer/mark lost on reload'
+                B[f'{label}_mocktest_lr40_reload'] = True
+
+                # Mocktest L&R 200 mode: reload persistence
+                pg.click('[data-act=msubmit]')
+                pg.click('[data-act=mconfirm]')
+                pg.wait_for_selector('dialog[open]')
+                pg.click('dialog [data-v=ok]')
+                pg.wait_for_timeout(150)
+                pg.click('[data-act=mreset]')
+                pg.click('[data-act=mmode]:has-text("TOEIC L&R Đầy đủ")')
+                pg.wait_for_selector('[data-act=mstart]')
+                pg.click('[data-act=mstart]')
+                pg.wait_for_selector('[data-act=ans]')
+                assert 'Câu 1 / 200' in pg.inner_text('#main'), f'{label}: LR200 total != 200'
+                pg.click('[data-act=ans][data-arg="0"]')
+                pg.reload()
+                pg.wait_for_selector('#main h1')
+                pg.goto(url + '#/mocktest')
+                pg.wait_for_selector('[data-act=ans]')
+                assert 'Câu 1 / 200' in pg.inner_text('#main') and pg.locator('.opt.sel').count() == 1, f'{label}: LR200 reload failed'
+
+                # Part 1 no-shuffle verification & legacy shuffled Part 1 session recovery
+                part1_check = pg.evaluate("""async () => {
+                    const s = JSON.parse(localStorage.getItem('tw.sess.v1') || '{}');
+                    const m = s.mocktest;
+                    if (!m || !Array.isArray(m.qids)) return {ok: false, reason: 'no session'};
+                    const p1Idx = m.qids.findIndex(k => String(k).startsWith('L:part1-'));
+                    if (p1Idx < 0) return {ok: true, skipped: true};
+                    const perm = m.perms[p1Idx];
+                    const isIdent = Array.isArray(perm) && perm.every((v, i) => v === i);
+                    m.perms[p1Idx] = [3, 2, 1, 0];
+                    m.ans[p1Idx] = 2;
+                    m.cur = p1Idx;
+                    localStorage.setItem('tw.sess.v1', JSON.stringify(s));
+                    return {ok: isIdent, p1Idx};
+                }""")
+                assert part1_check['ok'], f'{label}: Part 1 permutation was shuffled: {part1_check}'
+                if not part1_check.get('skipped'):
+                    pg.reload()
+                    pg.wait_for_selector('#main h1')
+                    pg.goto(url + '#/mocktest')
+                    pg.wait_for_selector('[data-act=ans]')
+                    legacy_ok = pg.evaluate("""(idx) => {
+                        const s = JSON.parse(localStorage.getItem('tw.sess.v1') || '{}');
+                        const m = s.mocktest;
+                        return m.perms[idx].every((v, i) => v === i) && m.ans[idx] === 2;
+                    }""", part1_check['p1Idx'])
+                    assert legacy_ok, f'{label}: legacy shuffled Part 1 recovery failed'
+
+                # Timer 5-min warn, 1-min err, and auto-submit on expiry without duplicate
+                pg.evaluate("""() => {
+                    const s = JSON.parse(localStorage.getItem('tw.sess.v1') || '{}');
+                    s.mocktest.limitSec = 300; s.mocktest.elapsedMs = 1000; s.mocktest.startedAt = Date.now();
+                    localStorage.setItem('tw.sess.v1', JSON.stringify(s));
+                }""")
+                pg.reload(); pg.wait_for_selector('#main h1'); pg.goto(url + '#/mocktest')
+                pg.wait_for_selector('#mk-timer.badge-warn')
+                pg.evaluate("""() => {
+                    const s = JSON.parse(localStorage.getItem('tw.sess.v1') || '{}');
+                    s.mocktest.limitSec = 60; s.mocktest.elapsedMs = 1000; s.mocktest.startedAt = Date.now();
+                    localStorage.setItem('tw.sess.v1', JSON.stringify(s));
+                }""")
+                pg.reload(); pg.wait_for_selector('#main h1'); pg.goto(url + '#/mocktest')
+                pg.wait_for_selector('#mk-timer.badge-err')
+                pg.evaluate("""() => {
+                    const s = JSON.parse(localStorage.getItem('tw.sess.v1') || '{}');
+                    s.mocktest.limitSec = 2; s.mocktest.elapsedMs = 2000; s.mocktest.startedAt = Date.now();
+                    localStorage.setItem('tw.sess.v1', JSON.stringify(s));
+                }""")
+                pg.reload(); pg.wait_for_selector('#main h1'); pg.goto(url + '#/mocktest')
+                pg.wait_for_timeout(1400)
+                assert 'Đáp án và giải thích' in pg.inner_text('#main') and pg.locator('#mk-timer').count() == 0, f'{label}: timer auto-submit failed'
                 B[f'{label}_mocktest_flow'] = True
 
-                # Listening: transcript/segments hidden before submit, revealed after
+                # Listening: Part 1 title & transcript hidden before submit, revealed after
                 pg.goto(url + '#/listening')
                 pg.wait_for_selector('[data-act=lans]')
                 lis_txt = pg.inner_text('#main')
                 assert 'Từng lượt thoại' not in lis_txt and 'Hiện transcript' not in lis_txt, f'{label}: listening leaked transcript'
+                assert pg.locator('[data-act=ltitle]').count() == 0, f'{label}: Part 1 title speak button visible before submit'
+                assert 'Bài nghe Part 1' in lis_txt, f'{label}: Part 1 placeholder title missing before submit'
                 pg.click('[data-act=lans][data-arg="0"]')
                 pg.click('[data-act=lconfirm]')
                 pg.wait_for_timeout(150)
@@ -194,6 +278,7 @@ def main():
                     pg.click('dialog [data-v=ok]')
                     pg.wait_for_timeout(150)
                 assert 'Transcript' in pg.inner_text('#main'), f'{label}: listening transcript not revealed after submit'
+                assert pg.locator('[data-act=ltitle]').count() == 1, f'{label}: Part 1 title speak button not revealed after submit'
                 B[f'{label}_listening_flow'] = True
 
                 # Reading: split layout & whole-passage submit
@@ -223,6 +308,38 @@ def main():
                 pg.wait_for_timeout(150)
                 assert 'Không tìm thấy' in pg.inner_text('#main'), f'{label}: dict empty state missing'
                 B[f'{label}_dictionary_search'] = True
+
+                # Đợt 9 checks: collapsed rail centering, résumé search + topic-tag badge, grammar highlights, qmap ok/bad, profile + Buddy 2.0
+                pg.click('#col')
+                pg.wait_for_timeout(120)
+                rail_center = pg.evaluate("""() => {
+                    const nv = document.querySelector('.shell.col .nv');
+                    const sv = nv?.querySelector('svg');
+                    if (!nv || !sv) return 999;
+                    const nr = nv.getBoundingClientRect(), sr = sv.getBoundingClientRect();
+                    return Math.abs((sr.left + sr.width / 2) - (nr.left + nr.width / 2));
+                }""")
+                assert rail_center < 2.0, f'{label}: collapsed rail icon off-center by {rail_center}px'
+                pg.click('#col')
+
+                pg.fill('[data-in=dict]', 'resume')
+                pg.wait_for_timeout(150)
+                assert 'résumé' in pg.inner_text('#main').lower(), f'{label}: accent-folded resume->résumé search failed'
+                pg.click('#res .item >> nth=0')
+                pg.wait_for_timeout(100)
+                assert pg.locator('.badge.topic-tag').count() >= 1, f'{label}: topic-tag badge missing'
+
+                pg.goto(url + '#/grammar')
+                pg.wait_for_selector('.hl-legend')
+                assert pg.locator('.hl-cue, .hl-scope, .hl-pos, .hl-ok').count() >= 2, f'{label}: grammar highlights missing'
+
+                pg.click('#who')
+                pg.wait_for_selector('#dlg-pname')
+                pg.fill('#dlg-pname', 'Minh')
+                pg.click('dialog [data-v=ok]')
+                pg.wait_for_timeout(150)
+                assert 'Minh' in pg.inner_text('#who'), f'{label}: learner name not updated in #who'
+                B[f'{label}_dot9_ui_profile_highlights'] = True
 
                 # Speaking 17 sets accessible
                 pg.goto(url + '#/speaking')

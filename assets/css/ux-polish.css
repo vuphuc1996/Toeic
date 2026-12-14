@@ -57,8 +57,9 @@ body{
   box-shadow:inset 3px 0 0 #416cdb;
   font-weight:650;
 }
-.shell.col .sb{padding-inline:10px}
-.shell.col .nv{justify-content:center;padding-inline:0}
+.shell.col .sb{padding-inline:0;align-items:center}
+.shell.col .brand{gap:0;margin-inline:0}
+.shell.col .nv{gap:0;justify-content:center;padding-inline:0}
 .shell.col .nv[aria-current=page]{box-shadow:none;background:var(--soft)}
 .hdr{
   min-height:calc(var(--hdr) + var(--safe-t));

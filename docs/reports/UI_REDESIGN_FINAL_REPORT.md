@@ -60,3 +60,28 @@
 - `node --check sw.js` & `node --input-type=module --check` toàn bộ `assets/js/**/*.js`: **PASS** (đã chạy trực tiếp).
 - `python3 qa/run_qa.py` (đã cập nhật kiểm thử Listening, Reading, Dictionary `.scroll-pane`, Mock L&R/Timer/Pause/History, Buddy identity): **CHƯA KIỂM TRA** (môi trường sandbox không có `playwright`/Chromium).
 - Kiểm tra thủ công trên Chrome & chế độ offline `/Toeic/`: **CHƯA KIỂM TRA** (cần chạy trên máy có Chrome/Playwright trước khi commit).
+
+## 8. Cập nhật Đợt 8 (`v2.96.13`) – Khóa câu hỏi Thi thử, Part 1 & Service Worker
+- **Ghi chú Git / Commit SHA:** Gói ZIP cục bộ không chứa thư mục `.git`, nên **chưa xác minh được trực tiếp** gói ZIP tương ứng với commit SHA nào trên GitHub; bản sửa được áp dụng trên nền đối chiếu commit `988d2d4a51e7e818349e0a127b17f4b5e1ad09d0` (nhánh `candidate`, không sửa `main`).
+- **Khóa định danh câu hỏi Thi thử (`assets/js/modules/learn.js`):**
+  - `buildMockPool()` và `restoreMockPool()` gắn khóa `_key` duy nhất: Listening `L:<it.id>:<qi>`, Reading `R:<it.id>:<qi>`, Part 5 giữ nguyên `q.id` (không sửa `data/**`, không ghi đè `q.id` gốc, loại bỏ khóa rỗng/trùng).
+  - `mockReload()` kiểm tra tính hợp lệ và duy nhất của `saved.qids`; nếu khôi phục thất bại thì **không** tự gọi `mockMode()` ghi đè phiên cũ, giữ nguyên dữ liệu phiên đã lưu và hiển thị thông báo lỗi kèm nút thử lại / tạo đề mới thủ công.
+- **Không đảo lựa chọn Part 1 (`assets/js/modules/learn.js`):**
+  - `makePerms()` giữ thứ tự gốc `[0..n-1]` cho mọi câu Listening `Part 1`; các Part khác vẫn đảo bình thường.
+  - Phiên đang làm dở từ bản cũ có `perms` Part 1 bị đảo được `mockReload()` chuẩn hóa về thứ tự gốc trong khi vẫn giữ `m.ans[i]` theo chỉ số đáp án gốc.
+- **Ẩn tiêu đề Part 1 (`assets/js/modules/content.js`):**
+  - Ẩn tiêu đề thật trong `<select data-ch="ljump">` và trình phát (`Bài nghe Part 1 · #...`), ẩn nút `🔊 Nghe tiêu đề` và chặn `listeningSpeakTitle()` trước khi nộp; chỉ mở sau khi nộp (`L.confirmed` hoặc `ctx.progress.listeningDone[it.id]` theo đúng ID từng bài).
+- **Cache & Phiên bản (`sw.js`, `index.html`, `assets/js/app.js`):** Tăng `CACHE_VERSION` lên `toeic-workspace-shell-v2.96.13`; giữ nguyên `data/**`, `assets/listening/**`, `manifest.webmanifest`.
+- **Trạng thái kiểm thử Đợt 8:**
+  - `node --check sw.js`, `node --input-type=module --check` toàn bộ `assets/js/**/*.js`, `python3 -m py_compile qa/run_qa.py`, kiểm tra `diff` không đổi `data/**`, `assets/listening/**`, `manifest.webmanifest`: **PASS**.
+  - `python3 qa/run_qa.py` (bao gồm L&R 40/200 reload, Part 1 không đảo & phiên cũ, cảnh báo 5p/1p & hết giờ tự nộp, ẩn tiêu đề Part 1, root & `/Toeic/`): **CHƯA KIỂM TRA (SKIP)** do container không cài `playwright`/Chromium.
+
+## 9. Cập nhật Đợt 9 (`v2.96.14`) – Chip chủ đề, `résumé`, Bản đồ câu Xanh/Đỏ, Highlight Ngữ pháp, Hồ sơ & Robot Buddy 2.0
+- **Chip chủ đề Từ điển (`assets/js/modules/shared.js`, `assets/css/components.css`):** Thay `<span class="chip" aria-pressed="true">` (bị kéo cao thành hình bầu dục do `min-height: 44px` không căn flex) bằng `<span class="badge topic-tag">` gọn đẹp; đồng thời bổ sung `display: inline-flex; align-items: center; justify-content: center; gap: 4px;` cho `.chip`.
+- **Từ đặc biệt `résumé` (`assets/js/modules/dictionary.js`, `assets/js/modules/shared.js`):** Bổ sung `fold()` chuẩn hóa NFD bỏ dấu khi tìm kiếm để gõ `resume` vẫn tìm ra `résumé`, và hiển thị ghi chú phân biệt `résumé` (từ mượn tiếng Pháp = sơ yếu lý lịch) với `resume` (động từ tiếng Anh = tiếp tục) trong chi tiết từ mà không sửa `data/**`.
+- **Bản đồ câu hỏi Xanh/Đỏ (`assets/js/modules/learn.js`, `assets/css/components.css`):** Khi xem lại bài Thi thử (`ph === 'review'`), nút trong `qMap()` gắn class `.ok` (xanh) cho câu đúng và `.bad` (đỏ) cho câu sai/bỏ trống, vẫn giữ viền chọn câu đang xem.
+- **Highlight Ngữ pháp & Giải thích (`assets/js/modules/content.js`, `assets/css/components.css`):** Bổ sung chú giải màu `.hl-legend` và tô màu ngữ nghĩa (`Nhận biết` `.hl-cue`, `Phạm vi/Tính từ` `.hl-scope`, `Từ loại/Cấu trúc` `.hl-pos`, `Động từ/Phù hợp` `.hl-ok`) trong `grammarCard()` và giải thích Nghe/Đọc.
+- **Hồ sơ người học (`assets/js/ui/avatars.js`, `assets/js/ui/util.js`, `assets/js/app.js`, `assets/js/modules/screens.js`):** Thêm 12 ảnh đại diện SVG động vật pastel tích hợp sẵn (`fox`, `panda`, `cat`, `owl`, `bunny`, `penguin`, `turtle`, `dolphin`, `bee`, `squirrel`, `dino`, `unicorn`), cho phép đổi tên + ảnh đại diện từ nút `#who` trên thanh tiêu đề hoặc `#/settings`, lưu vào `prefs` + sao lưu/khôi phục JSON, và kích hoạt Robot Buddy chào theo tên mới.
+- **Căn giữa Menu trái thu gọn (`assets/css/layout.css`, `assets/css/ux-polish.css`):** Ẩn `.lb` (`display: none`) và đặt `gap: 0` trên `.shell.col .nv` / `.shell.col .brand` để loại bỏ khoảng trống `13px` làm lệch icon sang trái ~6.5px.
+- **Robot Buddy 2.0 (`assets/js/ui/mascot.js`, `assets/js/ui/buddy.js`, `assets/css/components.css`):** Nâng cấp 11 biểu cảm SVG (`happy`, `excited`, `laughing`, `curious`, `thinking`, `listening`, `empathetic`, `sad`, `playfully_grumpy`, `determined`, `proud`), bong bóng gợi ý chủ động theo ngữ cảnh, giao diện chat 3 lớp (`BẮT ĐẦU NHANH`: `Luyện Nói Part 2`, `Lên kế hoạch 10 phút`, `Ôn từ vựng hôm nay`, nút `← Chọn chủ đề khác`), tư vấn dựa trên dữ liệu học thật (`ctx.stats`, từ đến hạn, `speakingBank`) và giữ nguyên luật tác giả `Vũ Nguyễn Hoàng Phúc`.
+- **Service Worker & QA (`sw.js`, `index.html`, `qa/run_qa.py`):** Thêm `./assets/js/ui/avatars.js` vào `SHELL_ASSETS`, nâng `CACHE_VERSION` lên `toeic-workspace-shell-v2.96.14`, đồng bộ `?v=2.96.14`.

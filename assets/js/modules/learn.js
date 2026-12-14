@@ -153,7 +153,10 @@ function mkDefault(mode='part5'){const meta=modeMeta(mode);return {state:states.
 function permFor(q,m,idx){const n=(q?.choices||[]).length,p=m?.perms?.[idx];return Array.isArray(p)&&p.length===n?p:Array.from({length:n},(_,i)=>i)}
 const mk=()=>getSession('mocktest')||mkDefault();
 
-let mkTimerId=null;
+let mkTimerId=null,mkRestoreErr=null,mkAutoSubmitting=false;
+const isPart1=q=>q?._sec==='L'&&String(q?._part||'').trim().toLowerCase()==='part 1';
+const identityPerm=q=>Array.from({length:(q?.choices||[]).length},(_,i)=>i);
+const hasValidKeys=qids=>Array.isArray(qids)&&qids.length>0&&!qids.some(k=>typeof k!=='string'||!k)&&new Set(qids).size===qids.length;
 function fmtSec(sec){const s=Math.max(0,Math.floor(sec));const mm=Math.floor(s/60),ss=s%60;return String(mm).padStart(2,'0')+':'+String(ss).padStart(2,'0')}
 function curElapsedMs(m){return (m.elapsedMs||0)+(m.state===states.ACTIVE&&m.startedAt?Math.max(0,Date.now()-m.startedAt):0)}
 function timerState(m){
@@ -175,7 +178,7 @@ function ensureMockTimer(){
     const ts=timerState(cur);
     const el=document.getElementById('mk-timer');
     if(el){el.textContent=(cur.timed===false?'⏱ ':'⏳ ')+fmtSec(ts.sec);el.className=ts.cls}
-    if(ts.expired){mockStopTimer();mockAutoSubmit()}
+    if(ts.expired&&!mkAutoSubmitting){mkAutoSubmitting=true;mockStopTimer();mockAutoSubmit().finally(()=>{mkAutoSubmitting=false})}
   },1000);
 }
 
@@ -188,6 +191,7 @@ function estScore(correct,total){
 reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   const m=mk(),qs=ctx.p5||[],total=Math.min(m.limit||qs.length,qs.length);
   const meta=modeMeta(m.mode),modeLabel=meta.label;
+  if(mkRestoreErr)return `${head('Thi thử TOEIC','Khôi phục phiên thi thử.')}${badData('Không thể khôi phục phiên thi thử đã lưu.',mkRestoreErr)}<div class="row" style="margin-top:12px"><button class="btn" data-act="mreload">Thử khôi phục lại</button><button class="btn p" data-act="mreset">Bỏ phiên lỗi &amp; tạo đề mới</button></div>`;
   if(m.err)return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.')}${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}${badData('Không tải được ngân hàng câu hỏi.',m.err)}`;
   if(!qs.length)return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.')}${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}${empty('Chưa có câu hỏi phù hợp','Nếu không mở được hoặc mục câu sai đang trống, hãy thử chọn chế độ khác hoặc tải lại.','<button class="btn p" data-act="mreload">Tải lại</button>')}`;
   const rev=m.ph==='review',slice=qs.slice(0,total),good=slice.filter((q,i)=>m.ans[i]===q.answerIndex).length;
@@ -255,14 +259,28 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
     <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button><button class="btn ${m.marked[m.cur]?'p':''}" data-act="mmark" style="margin-left:auto">${m.marked[m.cur]?'Bỏ đánh dấu':'Đánh dấu xem lại'}</button></div>
   </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="qmap">${qMap(m,slice,total,false)}</div><div class="stack" style="gap:8px"><button class="btn p" data-act="msubmit">Nộp bài</button><span class="sm mut">Câu đã trả lời ${nAns} · đánh dấu ${Object.keys(m.marked).length}</span></div></section></div></div>`;
 }});
-const qMap=(m,qs,total,rev)=>qs.slice(0,total).map((q,i)=>`<button class="chip ${i in m.ans?'done':''} ${m.marked[i]&&!rev?'mk':''}" data-act="goq" data-arg="${i}" aria-pressed="${i===m.cur}" aria-label="Câu ${i+1}${i in m.ans?', đã trả lời':''}${m.marked[i]?', đánh dấu xem lại':''}">${i+1}</button>`).join('');
+const qMap=(m,qs,total,rev)=>qs.slice(0,total).map((q,i)=>{
+  const stCls=rev?(m.ans[i]===q.answerIndex?'ok':'bad'):(i in m.ans?'done':'');
+  const stLbl=rev?(m.ans[i]===q.answerIndex?', đúng':', sai'):(i in m.ans?', đã trả lời':'');
+  return `<button class="chip ${stCls} ${m.marked[i]&&!rev?'mk':''}" data-act="goq" data-arg="${i}" aria-pressed="${i===m.cur}" aria-label="Câu ${i+1}${stLbl}${m.marked[i]?', đánh dấu xem lại':''}">${i+1}</button>`;
+}).join('');
 
+function dedupPool(list){
+  const seen=new Set(),out=[];
+  for(const q of list){
+    const k=q?._key;
+    if(!k||seen.has(k))continue;
+    seen.add(k);
+    out.push(q);
+  }
+  return out;
+}
 async function buildMockPool(mode){
   const p5=await practicePart5Active();
-  const cleanP5=p5.filter(q=>['approved','verified'].includes(q.editorialStatus)&&q.mockEligible!==false);
+  const cleanP5=p5.filter(q=>q?.id&&['approved','verified'].includes(q.editorialStatus)&&q.mockEligible!==false).map(q=>({...q,_key:String(q.id),_sec:'R',_part:'Part 5'}));
   if(mode==='wrong'){
     const wrongIds=new Set(Object.keys(ctx.progress?.p5Wrong||{}));
-    return shuffle(cleanP5.filter(q=>wrongIds.has(q.id))).slice(0,20);
+    return dedupPool(shuffle(cleanP5.filter(q=>wrongIds.has(q.id)))).slice(0,20);
   }
   if(mode==='lr40'||mode==='lr100'||mode==='lr200'){
     const target=mode==='lr40'?40:mode==='lr100'?100:200;
@@ -270,72 +288,127 @@ async function buildMockPool(mode){
     const [lis,rds]=await Promise.all([listeningLibrary(),readingLibraryActive()]);
     const lPool=[];
     for(const it of lis){
+      if(!it?.id)continue;
       const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
       const audioParts=(it.segments||[]).flatMap(s=>String(s.text||'').split(/(?<=[.!?])\s+/).filter(Boolean));
-      for(const q of (it.questions||[])){
-        if(q.mockEligible===false)continue;
-        lPool.push({...q,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_audioParts:audioParts,_transcript:ctxTxt});
+      const qs=it.questions||[];
+      for(let qi=0;qi<qs.length;qi++){
+        const q=qs[qi];
+        if(!q||q.mockEligible===false)continue;
+        lPool.push({...q,_key:`L:${it.id}:${qi}`,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_audioParts:audioParts,_transcript:ctxTxt});
       }
     }
-    const rPool=[];
-    for(const q of cleanP5)rPool.push({...q,_sec:'R',_part:'Part 5'});
+    const rPool=[...cleanP5];
     for(const it of rds){
+      if(!it?.id)continue;
       const ctxTxt=it.passage||(it.documents||[]).map(d=>d.text||d.content||'').join('\n\n');
-      for(const q of (it.questions||[])){
-        rPool.push({...q,_sec:'R',_part:it.part||'Part 7',_context:ctxTxt});
+      const qs=it.questions||[];
+      for(let qi=0;qi<qs.length;qi++){
+        const q=qs[qi];
+        if(!q)continue;
+        rPool.push({...q,_key:`R:${it.id}:${qi}`,_sec:'R',_part:it.part||'Part 7',_context:ctxTxt});
       }
     }
-    return [...shuffle(lPool).slice(0,half),...shuffle(rPool).slice(0,half)];
+    return [...dedupPool(shuffle(lPool)).slice(0,half),...dedupPool(shuffle(rPool)).slice(0,half)];
   }
-  return shuffle(cleanP5).slice(0,20);
+  return dedupPool(shuffle(cleanP5)).slice(0,20);
 }
 
-function makePerms(qs){return qs.map(q=>shuffle(Array.from({length:(q.choices||[]).length},(_,i)=>i)))}
+function makePerms(qs){return qs.map(q=>{const idxs=identityPerm(q);return isPart1(q)?idxs:shuffle(idxs)})}
 export async function mockMode(label){
+  mkRestoreErr=null;mkAutoSubmitting=false;
   const found=MK_MODES.find(x=>x.label===label||x.id===label);
   const mode=found?found.id:'part5';
   const m=mkDefault(mode);m.err=null;
   try{
     ctx.p5=await buildMockPool(mode);
-    m.qids=ctx.p5.map(q=>q.id||'');
+    m.qids=ctx.p5.map(q=>q._key);
+    if(!hasValidKeys(m.qids))throw new Error('Khóa câu hỏi không hợp lệ hoặc bị trùng.');
     m.perms=makePerms(ctx.p5);
   }catch(e){ctx.p5=[];m.err=String(e?.message||e)}
   m.limit=ctx.p5.length;
   setSession('mocktest',m);redraw();
 }
 async function restoreMockPool(saved){
+  if(!hasValidKeys(saved?.qids))return null;
   const [p5,lis,rds]=await Promise.all([
     practicePart5Active(),
     String(saved.mode).startsWith('lr')?listeningLibrary():Promise.resolve([]),
     String(saved.mode).startsWith('lr')?readingLibraryActive():Promise.resolve([])
   ]);
-  const byId=new Map();
-  for(const q of p5)if(q.id)byId.set(q.id,{...q,_sec:'R',_part:'Part 5'});
+  const byKey=new Map();
+  for(const q of p5)if(q?.id)byKey.set(String(q.id),{...q,_key:String(q.id),_sec:'R',_part:'Part 5'});
   for(const it of lis){
+    if(!it?.id)continue;
     const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
     const audioParts=(it.segments||[]).flatMap(s=>String(s.text||'').split(/(?<=[.!?])\s+/).filter(Boolean));
-    for(const q of (it.questions||[]))if(q.id)byId.set(q.id,{...q,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_audioParts:audioParts,_transcript:ctxTxt});
+    const qs=it.questions||[];
+    for(let qi=0;qi<qs.length;qi++){
+      const q=qs[qi];
+      if(!q)continue;
+      const key=`L:${it.id}:${qi}`;
+      byKey.set(key,{...q,_key:key,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_audioParts:audioParts,_transcript:ctxTxt});
+    }
   }
   for(const it of rds){
+    if(!it?.id)continue;
     const ctxTxt=it.passage||(it.documents||[]).map(d=>d.text||d.content||'').join('\n\n');
-    for(const q of (it.questions||[]))if(q.id)byId.set(q.id,{...q,_sec:'R',_part:it.part||'Part 7',_context:ctxTxt});
+    const qs=it.questions||[];
+    for(let qi=0;qi<qs.length;qi++){
+      const q=qs[qi];
+      if(!q)continue;
+      const key=`R:${it.id}:${qi}`;
+      byKey.set(key,{...q,_key:key,_sec:'R',_part:it.part||'Part 7',_context:ctxTxt});
+    }
   }
-  const restored=saved.qids.map(id=>byId.get(id)).filter(Boolean);
+  const restored=saved.qids.map(key=>byKey.get(key)).filter(Boolean);
   return restored.length===saved.qids.length?restored:null;
 }
 export async function mockReload(){
+  mkRestoreErr=null;
   const saved=getSession('mocktest');
-  if(saved&&saved.state!==states.IDLE&&Array.isArray(saved.qids)&&saved.qids.length&&Array.isArray(saved.perms)&&saved.perms.length===saved.qids.length){
+  if(saved&&saved.state!==states.IDLE){
+    if(!hasValidKeys(saved.qids)||!Array.isArray(saved.perms)||saved.perms.length!==saved.qids.length){
+      ctx.p5=[];
+      mkRestoreErr='Phiên thi thử đã lưu có khóa hoặc cấu trúc lựa chọn không hợp lệ. Dữ liệu phiên cũ vẫn được giữ nguyên.';
+      redraw();
+      return;
+    }
     try{
       const restored=await restoreMockPool(saved);
-      if(restored){ctx.p5=restored;redraw();return}
-    }catch{}
+      if(restored){
+        let permChanged=false;
+        restored.forEach((q,i)=>{
+          if(isPart1(q)){
+            const id=identityPerm(q);
+            const cur=saved.perms[i];
+            if(!Array.isArray(cur)||cur.length!==id.length||cur.some((v,idx)=>v!==id[idx])){
+              saved.perms[i]=id;
+              permChanged=true;
+            }
+          }
+        });
+        if(permChanged)setSession('mocktest',saved);
+        ctx.p5=restored;
+        redraw();
+        return;
+      }
+      ctx.p5=[];
+      mkRestoreErr='Không khớp được toàn bộ câu hỏi từ dữ liệu hiện tại. Dữ liệu phiên cũ vẫn được giữ nguyên.';
+      redraw();
+      return;
+    }catch(e){
+      ctx.p5=[];
+      mkRestoreErr=`Lỗi khôi phục phiên thi thử (${e?.message||e}). Dữ liệu phiên cũ vẫn được giữ nguyên.`;
+      redraw();
+      return;
+    }
   }
   const curMode=mk().mode||'part5';
   await mockMode(curMode);
 }
 export function mockToggleTimer(){const m=mk();m.timed=m.timed===false;setSession('mocktest',m);redraw()}
-export function mockStart(){const prev=mk(),m=mkDefault(prev.mode||'part5');m.timed=prev.timed!==false;m.limitSec=prev.limitSec||m.limitSec;m.qids=prev.qids?.length?prev.qids:(ctx.p5||[]).map(q=>q.id||'');m.perms=prev.perms?.length?prev.perms:makePerms(ctx.p5||[]);m.limit=(ctx.p5||[]).length;m.state=states.ACTIVE;m.startedAt=Date.now();m.elapsedMs=0;setSession('mocktest',m);redraw()}
+export function mockStart(){const prev=mk(),m=mkDefault(prev.mode||'part5');m.timed=prev.timed!==false;m.limitSec=prev.limitSec||m.limitSec;m.qids=prev.qids?.length?prev.qids:(ctx.p5||[]).map(q=>q._key||q.id||'');m.perms=prev.perms?.length?prev.perms:makePerms(ctx.p5||[]);m.limit=(ctx.p5||[]).length;m.state=states.ACTIVE;m.startedAt=Date.now();m.elapsedMs=0;setSession('mocktest',m);redraw()}
 export function mockAns(a){const m=mk(),q=(ctx.p5||[])[m.cur],perm=permFor(q,m,m.cur);m.ans[m.cur]=perm[+a];m.state=states.ACTIVE;setSession('mocktest',m);redraw()}
 export const mockGo=i=>{const m=mk();m.cur=+i;setSession('mocktest',m);redraw()};
 export const mockPrev=()=>{const m=mk();m.cur=Math.max(0,m.cur-1);setSession('mocktest',m);redraw()};
@@ -344,6 +417,7 @@ export function mockMark(){const m=mk();m.marked[m.cur]=!m.marked[m.cur];if(!m.m
 export function mockSubmit(){const m=mk();m.elapsedMs=curElapsedMs(m);m.startedAt=0;m.ph='summary';mockStopTimer();setSession('mocktest',m);redraw()}
 export function mockBack(){const m=mk();m.ph='answer';if(m.state===states.ACTIVE)m.startedAt=Date.now();setSession('mocktest',m);redraw()}
 async function finalizeMock(m){
+  if(!m||m.state===states.COMPLETED)return;
   mockStopTimer();
   const qs=(ctx.p5||[]).slice(0,m.limit||20);
   const nextProgress=JSON.parse(JSON.stringify(ctx.progress||{}));

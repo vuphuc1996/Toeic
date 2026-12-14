@@ -1,15 +1,16 @@
 import {icon} from './ui/icons.js';
-import {$,prefs,save,applyPrefs} from './ui/util.js';
+import {avatarSvg} from './ui/avatars.js';
+import {$,esc,prefs,save,applyPrefs} from './ui/util.js';
 import {toast} from './ui/toast.js';
 import {NAV,routes,start,parent} from './router.js';
-import {initApp,enterRoute,ctx,draw} from './modules/screens.js';
+import {initApp,enterRoute,ctx,draw,openProfileModal} from './modules/screens.js';
 applyPrefs();
 const link=n=>`<a class="nv" href="#/${n[0]}" data-r="${n[0]}" data-close title="${n[1]}" aria-label="${n[1]}">${icon(n[2],18)}<span class="lb">${n[1]}</span></a>`;
 const grp=(g,t)=>`<div class="gt lb">${t}</div>`+NAV.filter(n=>n[3]===g).map(link).join('');
 const side=()=>`<div class="brand"><i class="brand-logo"><img src="./assets/icons/icon.svg" alt="" width="38" height="38"></i><span class="lb"><b>TOEIC Dictionary</b><small>&amp; Workspace</small></span></div>${grp('m','KHÔNG GIAN HỌC')}${grp('p','LUYỆN TOEIC')}<div class="push"></div>${grp('c','TRỢ LÝ &amp; CÀI ĐẶT')}`;
 const L=['flashcards','roadmap','grammar','listening','reading','speaking','writing','mocktest'],C=['buddy','settings','data'];
 document.getElementById('app').innerHTML=`<div class="shell${prefs.col?' col':''}" id="shell"><aside class="sb" aria-label="Điều hướng chính">${side()}</aside><div class="main"><header class="hdr">
-<button class="btn ic btn-rail" id="menu" aria-label="Mở menu">☰</button><button class="btn ic btn-col" id="col" aria-label="Thu gọn thanh bên" aria-expanded="${!prefs.col}">«</button><h2 id="ttl"></h2><span class="badge off" id="off" hidden>⌁ Ngoại tuyến</span><button class="btn ic" id="bell" aria-label="Thông báo">${icon('bell',18)}</button><span class="row nw who"><span class="ico" style="border-radius:50%">${icon('user',17)}</span><span>Người học</span></span></header><main id="main" tabindex="-1"></main><footer class="app-footer"><span>Phát triển bởi <b>Vũ Nguyễn Hoàng Phúc</b> · TOEIC Dictionary &amp; Workspace · v2.96.12</span><span><a href="https://github.com/vuphuc1996/Toeic" target="_blank" rel="noopener noreferrer">GitHub</a></span></footer></div></div>
+<button class="btn ic btn-rail" id="menu" aria-label="Mở menu">☰</button><button class="btn ic btn-col" id="col" aria-label="Thu gọn thanh bên" aria-expanded="${!prefs.col}">«</button><h2 id="ttl"></h2><span class="badge off" id="off" hidden>⌁ Ngoại tuyến</span><button class="btn ic" id="bell" aria-label="Thông báo">${icon('bell',18)}</button><button type="button" class="btn who-btn" id="who" aria-label="Chỉnh sửa hồ sơ người học">${avatarSvg(prefs.avatar,28)}<span>${esc(prefs.learnerName||'Người học')}</span></button></header><main id="main" tabindex="-1"></main><footer class="app-footer"><span>Phát triển bởi <b>Vũ Nguyễn Hoàng Phúc</b> · TOEIC Dictionary &amp; Workspace · v2.96.14</span><span><a href="https://github.com/vuphuc1996/Toeic" target="_blank" rel="noopener noreferrer">GitHub</a></span></footer></div></div>
 <nav class="bn" aria-label="Điều hướng nhanh"><a href="#/dashboard" data-r="dashboard">${icon('home',20)}Trang chủ</a><a href="#/dictionary" data-r="dictionary">${icon('book2',20)}Từ vựng</a><a href="#/review" data-r="review">${icon('rep',20)}Ôn tập</a><button data-sheet="L" aria-haspopup="dialog">${icon('route',20)}Học tập</button><button data-sheet="C" aria-haspopup="dialog">${icon('gear',20)}Cấu hình</button></nav>`;
 const main=$('#main');
 const setActive=()=>{const id=parent(ctx.cur);document.querySelectorAll('[data-r]').forEach(a=>{if(a.dataset.r===id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});$('[data-sheet=L]')?.toggleAttribute('aria-current',L.includes(id));$('[data-sheet=C]')?.toggleAttribute('aria-current',C.includes(id))};
@@ -18,6 +19,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-sheet]');i
 $('#menu').onclick=()=>sheet($('#menu'),'Menu',NAV.map(n=>n[0]),'drawer');
 $('#col').onclick=e=>{prefs.col=!prefs.col;save();$('#shell').classList.toggle('col',prefs.col);e.currentTarget.setAttribute('aria-expanded',!prefs.col)};
 $('#bell').onclick=()=>toast({type:'info',title:'Thông báo',msg:'Chưa có thông báo mới.'});
+$('#who').onclick=()=>openProfileModal();
 const net=()=>{const off=!navigator.onLine;$('#off').hidden=!off;if(off)toast({type:'offline',id:'net',title:'Ngoại tuyến',msg:'Các dữ liệu đã tải và lưu trên thiết bị vẫn có thể sử dụng.'});else toast({type:'success',id:'net',title:'Đã kết nối lại'})};
 addEventListener('offline',net);addEventListener('online',net);if(!navigator.onLine)net();
 const vv=window.visualViewport,setVV=()=>{const h=vv?vv.height:innerHeight,r=document.documentElement;r.style.setProperty('--vvh',h+'px');r.classList.toggle('kb',innerWidth<600&&innerHeight-h>150)};

@@ -4,7 +4,8 @@ import {toast} from '../ui/toast.js';
 import {prefs,save,applyPrefs,esc,store} from '../ui/util.js';
 import {icon} from '../ui/icons.js';
 import {buildAiPrompt,openGoogleAiHandoff} from './shared.js';
-import {initBuddy,syncBuddy,openBuddy,setBuddyFocus} from '../ui/buddy.js';
+import {AVATARS,avatarSvg} from '../ui/avatars.js';
+import {initBuddy,syncBuddy,openBuddy,setBuddyFocus,buddyGreetProfile} from '../ui/buddy.js';
 import {PKEY,loadProgress,writeProgress,stats,emptyProgress,localDateKey} from '../data/progress.js';
 import {SESSION_KEY,exportAllStore,restoreAllStore} from '../data/store.js';
 import {initSessions,getSessions,flushSessions,clearSessionMirror} from './sessions.js';
@@ -36,11 +37,39 @@ export function redraw(){
 }
 export function draw(fresh=false){if(!ctx.view||!routes[ctx.cur])return;setBuddyFocus(ctx.cur);redraw();if(fresh){ctx.view.classList.remove('enter');ctx.view.classList.add('pre');void ctx.view.offsetWidth;ctx.view.classList.add('enter');requestAnimationFrame(()=>requestAnimationFrame(()=>ctx.view?.classList.remove('pre')))}}
 export function stopSpeak(){listeningStop()}
+export function syncWho(){
+ const b=document.getElementById('who');if(!b)return;
+ b.innerHTML=`${avatarSvg(prefs.avatar,28)}<span>${esc(prefs.learnerName||'Người học')}</span>`;
+}
+export async function openProfileModal(){
+ const {modal}=await import('../ui/dialog.js');
+ let name=prefs.learnerName||'Người học',av=prefs.avatar||'fox';
+ const html=`<div class="stack">
+  <label class="stack sm"><b>Tên người học</b><input id="dlg-pname" class="in" maxlength="32" value="${esc(name)}" placeholder="Nhập tên của bạn..."></label>
+  <div class="stack sm"><b>Chọn ảnh đại diện</b><div class="avatar-grid">${AVATARS.map(a=>`<button type="button" class="avatar-opt" data-av="${a.id}" aria-pressed="${a.id===av}" title="${a.label}">${avatarSvg(a.id,42)}<span>${a.label}</span></button>`).join('')}</div></div>
+ </div>`;
+ const prom=modal({title:'Hồ sơ người học',html,ok:'Lưu & Chào Buddy',cancel:'Hủy'});
+ const dlg=document.querySelector('dialog.dlg[open]');
+ if(dlg){
+  dlg.querySelector('#dlg-pname')?.addEventListener('input',e=>{name=e.target.value});
+  dlg.querySelectorAll('[data-av]').forEach(btn=>btn.addEventListener('click',()=>{
+   av=btn.dataset.av;
+   dlg.querySelectorAll('[data-av]').forEach(x=>x.setAttribute('aria-pressed',String(x===btn)));
+  }));
+ }
+ const res=await prom;
+ if(res){
+  prefs.learnerName=String(name||'').trim().slice(0,32)||'Người học';
+  prefs.avatar=av;
+  save();syncWho();buddyGreetProfile(prefs.learnerName);redraw();
+  toast({type:'success',title:'Đã lưu hồ sơ',msg:`Xin chào ${prefs.learnerName}!`});
+ }
+}
 export function bind(view){ctx.view=view;
  view.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const a=b.dataset.act,v=b.dataset.arg;
  const fn=actions[a];if(fn)fn(v,b);
  });
- view.addEventListener('input',e=>{const t=e.target;if(t.dataset?.in==='dict')dictQuery(t.value);if(t.dataset?.in==='gq')grammarQuery(t.value);if(t.dataset?.in==='wr')writingInput(t.value)});
+ view.addEventListener('input',e=>{const t=e.target;if(t.dataset?.in==='dict')dictQuery(t.value);if(t.dataset?.in==='gq')grammarQuery(t.value);if(t.dataset?.in==='wr')writingInput(t.value);if(t.dataset?.in==='pname')prefs.learnerName=String(t.value||'').slice(0,32)});
  view.addEventListener('change',e=>{const t=e.target;if(t.id==='imp'&&t.files?.[0])importBackup(t.files[0]);if(t.dataset?.ch==='ljump')listeningJump(t.value);if(t.dataset?.ch==='rdjump')readingJump(t.value);if(t.dataset?.ch==='dtopic')dictFilter('topic',t.value)});
  view.addEventListener('toggle',e=>{if(e.target.matches?.('.filter-box'))dictFilterToggle(e.target.open)},true);
 }
@@ -76,7 +105,7 @@ function dashboard(){
 }
 reg('dashboard',{title:'Tổng quan học tập',render:dashboard});
 reg('buddy',{title:'Robot Buddy',render:()=>`<div class="page-h"><div><h1>Robot Buddy</h1><p class="mut">Trợ lý theo kịch bản có sẵn trên thiết bị.</p></div></div><section class="card stack"><p>Robot Buddy hỗ trợ điều hướng nhanh đến các chức năng học tập. Không có kết nối chatbot AI trực tuyến trong phiên bản này.</p><div class="row"><button class="btn p" data-act="openbuddy">Mở Robot Buddy</button><button class="btn" data-act="ai" data-arg="general">✨ Mở Google AI</button></div></section>`});
-reg('settings',{title:'Cài đặt',render:()=>`<div class="page-h"><div><h1>Cài đặt</h1><p class="mut">Tùy chỉnh giao diện và trải nghiệm trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Hiển thị</h3><div class="chips">${[100,112.5,125].map(n=>`<button class="chip" data-act="size" data-arg="${n}" aria-pressed="${prefs.size===n}">${n}%</button>`).join('')}</div><button class="btn" data-act="toggle" data-arg="buddy">Robot Buddy: ${prefs.buddy?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="anim">Hiệu ứng: ${prefs.anim?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="remind">Nhắc học: ${prefs.remind?'Bật':'Tắt'}</button></section><section class="card stack"><h3>Dữ liệu cá nhân</h3><p class="mut sm">Cài đặt lưu trong trình duyệt. Tiến độ và phiên học lưu bằng IndexedDB.</p><button class="btn" data-act="resetPrefs">Khôi phục cài đặt mặc định</button></section></div>`});
+reg('settings',{title:'Cài đặt',render:()=>`<div class="page-h"><div><h1>Cài đặt</h1><p class="mut">Tùy chỉnh hồ sơ, giao diện và trải nghiệm trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Hồ sơ người học</h3><label class="stack sm"><b>Tên hiển thị</b><input id="pf-name" class="in" data-in="pname" maxlength="32" value="${esc(prefs.learnerName||'Người học')}" placeholder="Nhập tên của bạn..."></label><div class="stack sm"><b>Ảnh đại diện vui nhộn</b><div class="avatar-grid">${AVATARS.map(a=>`<button type="button" class="avatar-opt" data-act="pavatar" data-arg="${a.id}" aria-pressed="${(prefs.avatar||'fox')===a.id}" title="${a.label}">${avatarSvg(a.id,40)}<span>${a.label}</span></button>`).join('')}</div></div><div class="row"><button class="btn p" data-act="psave">Lưu hồ sơ &amp; Chào Buddy</button></div></section><section class="card stack"><h3>Hiển thị</h3><div class="chips">${[100,112.5,125].map(n=>`<button class="chip" data-act="size" data-arg="${n}" aria-pressed="${prefs.size===n}">${n}%</button>`).join('')}</div><button class="btn" data-act="toggle" data-arg="buddy">Robot Buddy: ${prefs.buddy?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="anim">Hiệu ứng: ${prefs.anim?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="remind">Nhắc học: ${prefs.remind?'Bật':'Tắt'}</button></section><section class="card stack"><h3>Dữ liệu cá nhân</h3><p class="mut sm">Cài đặt lưu trong trình duyệt. Tiến độ và phiên học lưu bằng IndexedDB.</p><button class="btn" data-act="resetPrefs">Khôi phục cài đặt mặc định</button></section></div>`});
 reg('data',{title:'Quản lý dữ liệu',render:()=>`<div class="page-h"><div><h1>Quản lý dữ liệu</h1><p class="mut">Sao lưu và khôi phục tiến độ học trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Sao lưu</h3><p class="mut sm">Bao gồm cài đặt, tiến độ từ vựng, lịch sử thi và các phiên học trong IndexedDB.</p><button class="btn p" data-act="export">Xuất bản sao lưu JSON</button><label class="btn">Khôi phục từ tệp<input id="imp" type="file" accept=".json,application/json" hidden></label></section><section class="card stack"><h3>Trạng thái kho dữ liệu</h3><div class="row sp"><span>Từ vựng</span><b>2.384 (chính)</b></div><div class="row sp"><span>Ngữ pháp</span><b>154 bài · 150 ĐTBQT</b></div><div class="row sp"><span>Bài nghe</span><b>335 mục</b></div><div class="row sp"><span>Bài đọc</span><b>149 mục hoạt động</b></div><p class="sm mut">Số lượng theo manifest và các thư viện dữ liệu đã kiểm định.</p></section></div>`});
 const actions={
  dtab(v){dictTab(v)},async dletter(v){await dictFilter('letter',v)},dtopic(v){dictFilter('topic',v)},dpos(v){dictFilter('pos',v)},dcefr(v){dictFilter('cefr',v)},dpage(v){dictPage(v)},dclr(){dictReset()},pick(v){dictPick(v)},async addrev(v){await dictAddReview(v)},speak(v){import('./shared.js').then(m=>m.speakWord(v))},
@@ -88,7 +117,7 @@ const actions={
  gtab(v){grammarTab(v)},gcat(v){grammarCategory(v)},gsel(v){grammarSelect(v)},gclr(){grammarClear()},gans(v){grammarAns(v)},gdone(){const id=grammarDone();if(id)persistProgress().then(redraw)},gq(v){grammarQuery(v)},
  rtab(v){roadmapTab(v)},rlevel(v){roadmapLevel(v)},async rtog(v){await roadmapToggle(v)},fsub(v){foundSub(v)},fnav(v){foundNav(v)},fans(v){foundAns(v)},plans(v){placementAns(v)},plsub(){placementSubmit()},plreset(){placementReset()},
  wsel(v){writingSelect(v)},wrestore(){writingRestore()},wsave(){writingSave()},wclr(){writingClear()},spsel(v){speakingSelect(v)},spstart(){speakingStart()},spstop(){speakingStop()},spclear(){speakingClear()},
- openbuddy(){openBuddy()},size(v){prefs.size=Number(v);save();applyPrefs();redraw()},toggle(k){prefs[k]=!prefs[k];save();applyPrefs();syncBuddy();redraw()},resetPrefs(){Object.assign(prefs,{buddy:true,anim:true,remind:false,size:100,col:false,mini:false});save();applyPrefs();syncBuddy();redraw()},export(){exportBackup()},toast(v){toast({type:v,msg:v})},retry(){enterRoute(ctx.cur,null)},ai(k){const data=k==='word'?(dictState.opened||{}):k==='mocktest'?mockAiPayload():(['grammar','listening','reading'].includes(k)?contentAiPayload(k):{});openGoogleAiHandoff(buildAiPrompt(k,data))}
+ openbuddy(){openBuddy()},pavatar(v){prefs.avatar=v;redraw()},psave(){prefs.learnerName=String(prefs.learnerName||'').trim().slice(0,32)||'Người học';save();syncWho();buddyGreetProfile(prefs.learnerName);redraw();toast({type:'success',title:'Đã lưu hồ sơ'})},size(v){prefs.size=Number(v);save();applyPrefs();redraw()},toggle(k){prefs[k]=!prefs[k];save();applyPrefs();syncBuddy();redraw()},resetPrefs(){Object.assign(prefs,{buddy:true,anim:true,remind:false,size:100,col:false,mini:false});save();applyPrefs();syncBuddy();redraw()},export(){exportBackup()},toast(v){toast({type:v,msg:v})},retry(){enterRoute(ctx.cur,null)},ai(k){const data=k==='word'?(dictState.opened||{}):k==='mocktest'?mockAiPayload():(['grammar','listening','reading'].includes(k)?contentAiPayload(k):{});openGoogleAiHandoff(buildAiPrompt(k,data))}
 };
 async function persistProgress(){await writeProgress(ctx.progress);ctx.stats=stats(ctx.progress)}
 async function exportBackup(){
@@ -123,6 +152,8 @@ function validateBackupSchema(j){
   if(!isPlainObj(j.prefs))throw new Error('Cấu hình giao diện không hợp lệ');
   if(j.prefs.size!==undefined&&![100,112.5,125].includes(Number(j.prefs.size)))throw new Error('Cấu hình kích thước chữ không hợp lệ');
   for(const bk of ['buddy','anim','remind','col','mini']){if(j.prefs[bk]!==undefined&&typeof j.prefs[bk]!=='boolean')throw new Error('Sai kiểu tùy chọn '+bk)}
+  if(j.prefs.learnerName!==undefined&&typeof j.prefs.learnerName!=='string')throw new Error('Sai kiểu tên người học');
+  if(j.prefs.avatar!==undefined&&typeof j.prefs.avatar!=='string')throw new Error('Sai kiểu ảnh đại diện');
  }
  if(j.sessions!==undefined&&!isPlainObj(j.sessions))throw new Error('Dữ liệu phiên học không hợp lệ');
  if(j.localStorageSessions!==undefined&&!isPlainObj(j.localStorageSessions))throw new Error('Dữ liệu phiên localStorage không hợp lệ');
@@ -147,7 +178,7 @@ async function importBackup(file){
   ctx.progress=p?p:(idbPayload?await loadProgress():ctx.progress);
   if(j.prefs){Object.assign(prefs,j.prefs);save();applyPrefs()}
   if(j.localStorageSessions)store.set('tw.sess.v1',j.localStorageSessions);
-  ctx.stats=stats(ctx.progress);syncBuddy();redraw();toast({type:'success',title:'Đã khôi phục dữ liệu'});
+  ctx.stats=stats(ctx.progress);syncWho();syncBuddy();redraw();toast({type:'success',title:'Đã khôi phục dữ liệu'});
  }catch(e){
   Object.assign(prefs,prevPrefs);save();applyPrefs();
   if(prevLsSess!==undefined&&prevLsSess!==null)store.set('tw.sess.v1',prevLsSess);
