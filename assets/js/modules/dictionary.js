@@ -70,7 +70,7 @@ function results(){
     :D.tab==='acad'
       ?slice.map(w=>`<li><button class="item" data-act="pick" data-arg="${esc(w.id)}" ${D.opened?.id===w.id?'aria-current="true"':''}><span class="grow wrap"><b>${esc(w.word)}</b> <span class="badge">${esc(w.cefr_level||'C1')}</span><small>${esc(w.meaning_vi||'')}</small></span>${icon('arr',15)}</button></li>`).join('')
       :slice.map(t=>`<li><span class="item" style="cursor:default"><span class="grow wrap"><b>${esc(t.term||t.word||'')}</b> <span class="sm mut">${esc(t.category||t.pos||'')}</span><small>${esc(t.meaning_vi||t.definition||'')}</small></span></span></li>`).join('');
-  return `<div class="row sp"><span class="sm mut">${all.length.toLocaleString('vi-VN')} mục · trang ${D.page+1}/${pages}</span><div class="row"><button class="btn" data-act="dpage" data-arg="-1" ${D.page?'':'disabled'}>←</button><button class="btn" data-act="dpage" data-arg="1" ${D.page<pages-1?'':'disabled'}>→</button></div></div><ul class="list" aria-label="Kết quả từ điển">${listHtml}</ul>`;
+  return `<div class="row sp"><span class="sm mut">${all.length.toLocaleString('vi-VN')} mục · trang ${D.page+1}/${pages}</span><div class="row"><button class="btn" data-act="dpage" data-arg="-1" ${D.page?'':'disabled'}>←</button><button class="btn" data-act="dpage" data-arg="1" ${D.page<pages-1?'':'disabled'}>→</button></div></div><div class="scroll-pane"><ul class="list" aria-label="Kết quả từ điển">${listHtml}</ul></div>`;
 }
 function acadDetail(w){
   const ex=(w.examples||[]).slice(0,3);
@@ -91,7 +91,7 @@ ${chips('Kho từ',['TOEIC Chính','Học thuật C1-C2','Thuật ngữ liên qu
   <input class="field grow" type="search" name="dq" data-in="dict" value="${esc(D.query)}" aria-label="Tra từ vựng" placeholder="Nhập từ hoặc nghĩa tiếng Việt…">
 </div>
 ${D.tab==='main'?`<details class="filter-box" ${D.filterOpen?'open':''}><summary><span>Bộ lọc: Chữ ${esc(D.letter)} · ${esc(D.topic)} · ${esc(D.pos==='Tất cả'?'Tất cả loại':POS_LABELS[D.pos])} · ${esc(D.cefr)}</span><span class="badge">Mở / Thu gọn</span></summary><div class="stack" style="gap:10px">${azChips}
-${chips('Chủ đề',topicOptions,D.topic,'dtopic')}
+<label class="row" style="gap:8px"><span class="sm mut" style="flex:none">Chủ đề</span><select class="field grow" data-ch="dtopic" aria-label="Chủ đề">${topicOptions.map(t=>`<option value="${esc(t)}" ${t===D.topic?'selected':''}>${esc(t)}</option>`).join('')}</select></label>
 <div class="row sp" style="gap:12px">${chips('Từ loại',POS_OPTS.map(p=>p==='Tất cả'?'Tất cả':POS_LABELS[p]),D.pos==='Tất cả'?'Tất cả':POS_LABELS[D.pos],'dpos')}${chips('Trình độ CEFR',CEFR_OPTS,D.cefr,'dcefr')}</div></div></details>`:''}
 <div class="dict-split">
   <div id="res" aria-live="polite">${D.err?badData('Không tải được kho từ vựng.',D.err):!D.ready?loading('Đang nạp dữ liệu…'):results()}</div>

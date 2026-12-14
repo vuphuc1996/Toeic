@@ -151,8 +151,16 @@ def main():
                 assert '2 / 10' in txt and '/ 10' in txt, f'{label}: flashcard resume failed'
                 B[f'{label}_flashcard_10_resume'] = True
 
-                # Mocktest choice shuffling & no leak before confirm
+                # Mocktest Start screen, Timer, Pause/Resume, L&R, History & no leak before confirm
                 pg.goto(url + '#/mocktest')
+                pg.wait_for_selector('[data-act=mstart]')
+                pg.click('[data-act=mstart]')
+                pg.wait_for_selector('[data-act=ans]')
+                assert pg.locator('#mk-timer').count() == 1, f'{label}: mock timer missing'
+                pg.click('[data-act=mpause]')
+                pg.wait_for_selector('[data-act=mresume]')
+                assert pg.locator('[data-act=ans]').count() == 0, f'{label}: question visible while paused'
+                pg.click('[data-act=mresume]')
                 pg.wait_for_selector('[data-act=ans]')
                 pg.click('[data-act=ans][data-arg="0"]')
                 assert pg.locator('.opt.ok').count() == 0, f'{label}: answer leaked before confirm'
@@ -163,11 +171,54 @@ def main():
                 pg.click('dialog [data-v=ok]')
                 pg.wait_for_timeout(150)
                 assert pg.locator('.opt.ok').count() == 1, f'{label}: answer not revealed after confirm'
+                pg.click('[data-act=mreset]')
+                pg.wait_for_selector('[data-act=mstart]')
+                assert 'Lịch sử 10 lần thi gần nhất' in pg.inner_text('#main'), f'{label}: mock history missing'
+                # Mocktest L&R 40 mode: TTS + transcript hidden before review
+                pg.click('[data-act=mmode]:has-text("TOEIC L&R Rút gọn")')
+                pg.wait_for_selector('[data-act=mstart]')
+                pg.click('[data-act=mstart]')
+                pg.wait_for_selector('[data-act=mplay]')
+                assert 'Từng lượt thoại' not in pg.inner_text('#main'), f'{label}: mock LR leaked transcript'
                 B[f'{label}_mocktest_flow'] = True
 
-                # Dictionary search
+                # Listening: transcript/segments hidden before submit, revealed after
+                pg.goto(url + '#/listening')
+                pg.wait_for_selector('[data-act=lans]')
+                lis_txt = pg.inner_text('#main')
+                assert 'Từng lượt thoại' not in lis_txt and 'Hiện transcript' not in lis_txt, f'{label}: listening leaked transcript'
+                pg.click('[data-act=lans][data-arg="0"]')
+                pg.click('[data-act=lconfirm]')
+                pg.wait_for_timeout(150)
+                if pg.locator('dialog[open]').count():
+                    pg.click('dialog [data-v=ok]')
+                    pg.wait_for_timeout(150)
+                assert 'Transcript' in pg.inner_text('#main'), f'{label}: listening transcript not revealed after submit'
+                B[f'{label}_listening_flow'] = True
+
+                # Reading: split layout & whole-passage submit
+                pg.goto(url + '#/reading')
+                pg.wait_for_selector('.read-split')
+                assert pg.locator('[data-act=rdconfirm]').count() == 1, f'{label}: reading submit button missing'
+                B[f'{label}_reading_flow'] = True
+
+                # Buddy identity rule
+                pg.click('.fab')
+                pg.wait_for_timeout(150)
+                pg.fill('.chat input', 'ai tạo ra bạn')
+                pg.press('.chat input', 'Enter')
+                pg.wait_for_timeout(450)
+                assert 'Vũ Nguyễn Hoàng Phúc' in pg.inner_text('.chat .conv'), f'{label}: buddy creator identity missing'
+                pg.click('.chat [data-a=close]')
+                B[f'{label}_buddy_identity'] = True
+
+                # Dictionary .scroll-pane, compact topic select, pagination & search
                 pg.goto(url + '#/dictionary')
-                pg.wait_for_selector('[data-in=dict]')
+                pg.wait_for_selector('.dict-split .scroll-pane')
+                assert pg.locator('select[data-ch=dtopic]').count() == 1, f'{label}: compact topic select missing'
+                pg.click('[data-act=dpage][data-arg="1"]')
+                pg.wait_for_timeout(100)
+                assert 'trang 2/' in pg.inner_text('#res'), f'{label}: dict pagination failed'
                 pg.fill('[data-in=dict]', 'zzzznotfound')
                 pg.wait_for_timeout(150)
                 assert 'Không tìm thấy' in pg.inner_text('#main'), f'{label}: dict empty state missing'

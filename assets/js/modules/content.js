@@ -195,23 +195,23 @@ reg('listening',{title:'Nghe hiểu',render:()=>{
     <section class="card stack" ${st.attr} aria-label="Trình phát"><div class="row sp"><div class="grow"><h3 class="wrap">${esc(it.title)}</h3><button class="btn sm" data-act="ltitle">🔊 Nghe tiêu đề</button></div><div class="row"><span class="badge">${esc(it.level||'')}</span>${st.badge}</div></div>
     ${img}
     <div class="row"><button class="btn p" data-act="lplay" aria-pressed="${L.playing}">${L.playing?'■ Dừng':'▶ Phát toàn bài · có ngắt nghỉ'}</button><button class="btn" data-act="lreplay">↻ Nghe lại từ đầu</button><button class="btn" data-act="ai" data-arg="listening">✨ Hỏi Google AI</button></div>
-    <div class="stack sm" style="gap:7px"><b>Từng lượt thoại</b>${segs.map((s,i)=>`<div class="row sp item"><span class="grow wrap"><b>${esc(s.speaker||'')}</b><small>${esc(s.text)}</small></span><button class="btn sm" data-act="lseg" data-arg="${i}">▶ Nghe lượt này</button></div>`).join('')}</div>
     <div><div class="sm mut" style="margin-bottom:6px">Tốc độ đọc</div>${chips('Tốc độ',['0.8×','1×','1.2×'],L.rate+'×','lrate')}</div>
-    <details><summary class="btn" style="display:inline-flex">Hiện transcript</summary><p class="wrap" style="margin-top:10px;white-space:pre-line">${esc(transcript)}</p>${it.transcriptTranslation?`<p class="mut sm wrap" style="white-space:pre-line">${esc(it.transcriptTranslation)}</p>`:''}</details></section>
+    ${L.confirmed?`<details open><summary class="btn" style="display:inline-flex">Transcript &amp; từng lượt thoại</summary><div class="stack sm" style="gap:7px;margin-top:10px">${segs.map((s,i)=>`<div class="row sp item"><span class="grow wrap"><b>${esc(s.speaker||'')}</b><small>${esc(s.text)}</small></span><button class="btn sm" data-act="lseg" data-arg="${i}">▶ Nghe lượt này</button></div>`).join('')}</div>${it.transcriptTranslation?`<p class="mut sm wrap" style="margin-top:8px;white-space:pre-line">${esc(it.transcriptTranslation)}</p>`:''}</details>`:`<p class="sm mut">Lời thoại (transcript) và bản dịch sẽ mở sau khi bạn nộp bài.</p>`}</section>
     ${listeningQ(it)}
   </div>`;
 }});
 function listeningQ(it){
   const qs=it.questions||[];if(!qs.length)return '';
   const q=qs[Math.min(L.qi,qs.length-1)],rev=L.confirmed,st=lessonStatus(ctx.progress?.listeningDone,ctx.progress?.listeningScore,it.id);
+  const ansCount=qs.filter((_,i)=>L.answered[i]!==undefined).length;
   return `<section id="lis-q" class="card stack" ${st.attr} aria-label="Câu hỏi"><div class="chips">${qs.map((_,i)=>`<button class="chip ${L.answered[i]!==undefined?'done':''}" data-act="lqi" data-arg="${i}" aria-pressed="${i===L.qi}">Câu ${i+1}${L.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
   <div class="row sp"><h3 class="wrap">${esc(q.question)}</h3><button class="btn sm" data-act="lquestion">🔊 Nghe câu hỏi</button></div>
   ${q.choices.map((o,i)=>rev
-    ?`<div class="row sp"><button class="opt grow ${i===q.answerIndex?'ok':i===L.answered[L.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===q.answerIndex?' ✓ Đáp án đúng':''}</span></button><button class="btn sm" data-act="lchoice" data-arg="${i}">🔊</button></div>`
+    ?`<div class="row sp"><button class="opt grow ${i===q.answerIndex?'ok':i===L.answered[L.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===q.answerIndex?' ✓ Đáp án đúng':i===L.answered[L.qi]?' ✕ Bạn chọn':''}</span></button><button class="btn sm" data-act="lchoice" data-arg="${i}">🔊</button></div>`
     :`<div class="row sp"><button class="opt grow ${L.answered[L.qi]===i?'sel':''}" data-act="lans" data-arg="${i}" aria-pressed="${L.answered[L.qi]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}</span></button><button class="btn sm" data-act="lchoice" data-arg="${i}">🔊</button></div>`).join('')}
   ${rev?`<div class="card tint sm"><div class="row sp"><b>Giải thích</b><button class="btn sm" data-act="lexplain">🔊 Nghe giải thích</button></div> ${esc(q.explanation||'')}</div>`:''}
-  <div class="row">${rev?'':`<button class="btn p" data-act="lconfirm" ${L.answered[L.qi]===undefined?'disabled':''}>Kiểm tra đáp án</button>`}<button class="btn" data-act="lnqi" ${L.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
-  <p class="sm mut">Đáp án và giải thích chỉ mở sau khi bạn chọn và xác nhận.</p></section>`;
+  <div class="row">${rev?'':`<button class="btn p" data-act="lconfirm" ${ansCount?'':'disabled'}>Nộp bài (${ansCount}/${qs.length} câu)</button>`}<button class="btn" data-act="lnqi" ${L.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
+  <p class="sm mut">Đáp án, transcript và giải thích chỉ mở sau khi nộp toàn bộ bài nghe.</p></section>`;
 }
 function currentListening(){return listeningFiltered()[L.idx]}
 function listeningQueue(parts){
@@ -238,16 +238,20 @@ export function listeningNav(d){stopSpeak();L.playing=false;L.idx+=d;L.qi=0;L.an
 export function listeningRate(v){L.rate=parseFloat(v);redraw()}
 export function listeningAns(a){L.answered[L.qi]=+a;const el=ctx.view?.querySelector('#lis-q');const it=currentListening();if(el&&it&&ctx.cur==='listening'){el.outerHTML=listeningQ(it);ctx.view?.querySelector(`[data-act="lans"][data-arg="${CSS.escape(String(a))}"]`)?.focus?.({preventScroll:true});return}redraw()}
 export function listeningQi(i){L.qi=+i;const el=ctx.view?.querySelector('#lis-q');const it=currentListening();if(el&&it&&ctx.cur==='listening'){el.outerHTML=listeningQ(it);ctx.view?.querySelector(`[data-act="lqi"][data-arg="${CSS.escape(String(i))}"]`)?.focus?.({preventScroll:true});return}redraw()}
+export function listeningNextQi(){const qs=currentListening()?.questions||[];if(L.qi<qs.length-1)listeningQi(L.qi+1)}
 export async function listeningConfirm(){
-  L.confirmed=true;const it=currentListening();
-  if(it){
-    ctx.progress.listeningDone=ctx.progress.listeningDone||{};
-    ctx.progress.listeningDone[it.id]=Date.now();
-    const qs=it.questions||[];
-    ctx.progress.listeningScore=ctx.progress.listeningScore||{};
-    ctx.progress.listeningScore[it.id]=qs.length?{correct:qs.filter((q,i)=>L.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
-    await writeProgress(ctx.progress);
+  const it=currentListening();if(!it)return;
+  const qs=it.questions||[],ansCount=qs.filter((_,i)=>L.answered[i]!==undefined).length;
+  if(qs.length&&ansCount<qs.length){
+    const ok=await modal({title:'Nộp bài nghe?',html:`<p>Bạn mới trả lời <b>${ansCount}/${qs.length}</b> câu. Còn ${qs.length-ansCount} câu chưa trả lời sẽ tính là chưa đúng.</p>`,actions:[{t:'Làm tiếp',v:'no'},{t:'Nộp bài',v:'ok',k:'p'}]});
+    if(ok!=='ok')return;
   }
+  L.confirmed=true;
+  ctx.progress.listeningDone=ctx.progress.listeningDone||{};
+  ctx.progress.listeningDone[it.id]=Date.now();
+  ctx.progress.listeningScore=ctx.progress.listeningScore||{};
+  ctx.progress.listeningScore[it.id]=qs.length?{correct:qs.filter((q,i)=>L.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
+  await writeProgress(ctx.progress);
   redraw();
 }
 export const listeningStop=()=>{stopSpeak();L.playing=false};
@@ -294,6 +298,7 @@ export const readingPart=v=>{stopSpeak();RD.part=v;RD.idx=0;RD.qi=0;RD.answered=
 export const readingJump=i=>{stopSpeak();RD.idx=Math.max(0,+i||0);RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
 export const readingNav=d=>{stopSpeak();RD.idx+=d;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
 export const readingAns=a=>{RD.answered[RD.qi]=+a;const el=ctx.view?.querySelector('#rd-q');const it=currentReading();if(el&&it&&ctx.cur==='reading'){el.outerHTML=readingQ(it);ctx.view?.querySelector(`[data-act="rdans"][data-arg="${CSS.escape(String(a))}"]`)?.focus?.({preventScroll:true});return}redraw()};
+export const readingNextQi=()=>{const qs=currentReading()?.questions||[];if(RD.qi<qs.length-1)readingQi(RD.qi+1)};
 export const readingQi=i=>{RD.qi=+i;const el=ctx.view?.querySelector('#rd-q');const it=currentReading();if(el&&it&&ctx.cur==='reading'){el.outerHTML=readingQ(it);ctx.view?.querySelector(`[data-act="rdqi"][data-arg="${CSS.escape(String(i))}"]`)?.focus?.({preventScroll:true});return}redraw()};
 export const readingTab=v=>{RD.viewTab=v.includes('Câu hỏi')?'questions':'passage';redraw()};
 export async function readingConfirm(){

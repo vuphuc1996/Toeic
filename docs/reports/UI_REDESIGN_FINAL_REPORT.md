@@ -44,3 +44,19 @@
 - **Dashboard `.ring` & Rail (`components.css`, `layout.css`, `ux-polish.css`, `screens.js`, `app.js`):** Sửa `.ring svg` kích thước `100%` căn tâm chuẩn trong khung `clamp(104px, 28vw, 128px)` (hiển thị `x / 20 phút`), xếp dọc trên `< 480px`; rail thu gọn ẩn scrollbar, nút `48×48` và logo căn giữa, bổ sung `aria-label` + `title`.
 - **Từ điển 50/50 (`dictionary.js`, `components.css`):** Dùng `.dict-split` hai khung `50/50` cân bằng từ `>= 1100px`, đưa ô tìm kiếm và thanh lọc gọn (kèm hàng chữ cái `A–Z` cuộn ngang `.az-row`) lên phía trên hai cột.
 - **Footer & Robot Buddy (`app.js`, `buddy.js`):** Cập nhật ghi nhận tác giả Vũ Nguyễn Hoàng Phúc ở footer và luật trả lời trước FAQ trong `buddy.js` (không sửa `data/robot/**`).
+
+## 6. Rà soát & Sửa bổ sung sau đối chiếu commit `988d2d4a51e7e818349e0a127b17f4b5e1ad09d0`
+- **Nghe hiểu (`assets/js/modules/content.js`):** Sửa triệt để phần hiển thị khi làm bài — ẩn `Từng lượt thoại`, tên người nói (`Narrator`/Speaker), `transcript` và bản dịch cho tới khi bấm `Nộp bài (X/N câu)` và xác nhận (câu chưa trả lời có hộp thoại cảnh báo và tính sai nếu vẫn nộp); sửa nút `Câu tiếp →` (`lnqi`/`rdnqi`) tiến tới câu kế tiếp thay vì quay về câu 0.
+- **Từ điển (`assets/js/modules/dictionary.js`, `screens.js`):** Giữ bố cục `.dict-split` 50/50 và thanh lọc phía trên; bọc `<ul class="list">` trong `<div class="scroll-pane">` để khớp `dictPage()` cuộn độc lập trong `#res`; thu gọn 32 chip chủ đề thành `<select data-ch="dtopic">`.
+- **Thi thử TOEIC (`assets/js/modules/learn.js`, `screens.js`):**
+  - Thêm màn hình bắt đầu (`states.IDLE`) hiển thị chế độ thi, số câu (`m.limit`), thời lượng gợi ý (`limitSec` ~10/24/60/120 phút, không dùng nhầm `m.limit`), bật/tắt đồng hồ (`mtimer`), nút `Bắt đầu làm bài` (`mstart`) và lịch sử 10 lần thi gần nhất từ `mockHistory`.
+  - Bổ sung đồng hồ `MM:SS` (`#mk-timer`) đổi màu cảnh báo ở `<= 5 phút` và `<= 1 phút`, tự nộp khi hết giờ (`mockAutoSubmit`).
+  - Sửa `mockPause()` / `mockResume()` tính `elapsedMs` chính xác (không tính thời gian tạm dừng), ẩn câu hỏi khi tạm dừng, lưu `durationSec` và `limitSec` vào `mockHistory`.
+  - Màn hình xem lại (`ph === 'review'`) hiển thị cả `_photo` và `curQ._transcript || curQ._context` (không lộ transcript Listening khi đang làm bài).
+- **Kiểm toán Lộ trình (`docs/reports/ROADMAP_EVIDENCE_AUDIT.md`):** Hoàn tất báo cáo kiểm toán chỉ đọc (không sửa `data/**`, chưa triển khai tự hoàn thành 80%).
+- **Lưu ý giao diện Rail thu gọn:** Khi ở chế độ thu gọn (`72px`), rail vẫn có thể cuộn dọc trên các màn hình có chiều cao thấp (`< 700px`).
+
+## 7. Trạng thái kiểm thử thực tế (Trung thực theo môi trường)
+- `node --check sw.js` & `node --input-type=module --check` toàn bộ `assets/js/**/*.js`: **PASS** (đã chạy trực tiếp).
+- `python3 qa/run_qa.py` (đã cập nhật kiểm thử Listening, Reading, Dictionary `.scroll-pane`, Mock L&R/Timer/Pause/History, Buddy identity): **CHƯA KIỂM TRA** (môi trường sandbox không có `playwright`/Chromium).
+- Kiểm tra thủ công trên Chrome & chế độ offline `/Toeic/`: **CHƯA KIỂM TRA** (cần chạy trên máy có Chrome/Playwright trước khi commit).
