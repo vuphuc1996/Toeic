@@ -1,96 +1,153 @@
-// Roadmap (real learning-path data), Grammar (real lessons), Listening (real library + TTS), Reading (real passages), Speaking, Writing.
+// Roadmap, Grammar (+ 150 Irregular Verbs), Listening (+ TTS queue), Reading, Speaking, Writing.
 import {reg} from '../router.js';
 import {icon} from '../ui/icons.js';
-import {esc,prefs} from '../ui/util.js';
+import {esc} from '../ui/util.js';
 import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
-import {grammarLessons,listeningLibrary,readingLibrary,loadJSON} from '../data/loader.js';
-import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,loading,badData,lnk} from './shared.js';
+import {grammarLessons,listeningLibrary,readingLibraryActive,irregularVerbs,speakingBank,writingPrompts,placementDiagnostic,loadJSON} from '../data/loader.js';
+import {writeProgress,stats} from '../data/progress.js';
+import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,loading,badData} from './shared.js';
 import {getSession,setSession,states} from './sessions.js';
 import {ctx,redraw} from './screens.js';
-import {logMinutes} from '../data/progress.js';
 
-/* ================= Roadmap — real learning-path files ================= */
-const R={level:'Tất cả',tracks:[],ready:false,err:null};
+/* ================= Roadmap — learning-path + PRE-A1 Foundation + Placement Diagnostic ================= */
+const R={tab:'tracks',level:'Tất cả',tracks:[],found:{sub:'alpha',idx:0,ans:{}},diag:null,diagAns:{},diagDone:false,ready:false,err:null};
 export async function roadmapLoad(){
   R.ready=false;R.err=null;
   try{
     const files=['pre-a1-a1.json','b1-c1.json'];
     const tracks=[];
     for(const f of files){try{const j=await loadJSON('data/learning-path/'+f,true);tracks.push({id:f,title:j.title,desc:j.description,level:(j.track||''),lessons:j.lessons||[]})}catch(e){console.warn('track failed',f,e)}}
-    R.tracks=tracks;R.ready=true;
-  }catch(e){R.err=String(e?.message||e);R.ready=true}
+    R.tracks=tracks;
+    if(!R.diag){try{R.diag=await placementDiagnostic()}catch{}}
+    if(!R.tracks.length&&!R.diag){R.err='Không tải được dữ liệu lộ trình. Vui lòng kiểm tra kết nối và thử lại.';R.ready=false}
+    else{R.ready=true}
+  }catch(e){R.err=String(e?.message||e);R.ready=false}
 }
 const LV_OPTS=['Tất cả','PRE-A1','A1','A2','B1','B2','C1'];
 reg('roadmap',{title:'Lộ trình học',render:()=>{
-  let body;
+  const tabLabel=R.tab==='diag'?'Kiểm tra đầu vào':R.tab==='found'?'Nền tảng PRE-A1':'Lộ trình theo cấp độ';
+  let body='';
   if(!R.ready)body=R.err?badData('Không tải được lộ trình học.',R.err):loading('Đang nạp lộ trình…');
-  else{
+  else if(R.tab==='diag'){
+    const qs=R.diag?.questions||[];
+    if(!qs.length)body=empty('Chưa có bài kiểm tra đầu vào','Không tải được dữ liệu placement-diagnostic.json.');
+    else{
+      const doneCount=Object.keys(R.diagAns).length;
+      const score=qs.filter((q,i)=>R.diagAns[i]===q.answerIndex).length;
+      const estCefr=score>=17?'B2-C1':score>=12?'B1':score>=7?'A2':'PRE-A1 / A1';
+      body=`<div class="card stack"><h3>Kiểm tra nhanh đầu vào (${qs.length} câu)</h3><p class="mut sm">Đã trả lời ${doneCount}/${qs.length} câu.</p>
+      ${R.diagDone?`<div class="card tint stack"><b>Kết quả: ${score}/${qs.length} câu đúng · Gợi ý bắt đầu: ${estCefr}</b><button class="btn" data-act="plreset">Làm lại</button></div>`:''}
+      ${qs.map((q,i)=>`<div class="stack" style="gap:6px;padding-top:8px;border-top:1px solid var(--bd)"><b>Câu ${i+1}: ${esc(q.question||q.prompt||'')}</b><div class="chips">${(q.choices||[]).map((c,ci)=>`<button class="chip ${R.diagDone?(ci===q.answerIndex?'done':R.diagAns[i]===ci?'mk':''):''}" data-act="plans" data-arg="${i}:${ci}" aria-pressed="${R.diagAns[i]===ci}">${'ABCD'[ci]}. ${esc(c)}</button>`).join('')}</div></div>`).join('')}
+      ${R.diagDone?'':`<div class="row"><button class="btn p" data-act="plsub" ${doneCount?'':'disabled'}>Xem gợi ý cấp độ</button></div>`}
+      </div>`;
+    }
+  }else if(R.tab==='found'){
+    body=`<div class="card stack"><h3>Nền tảng PRE-A1</h3><p class="mut sm">Luyện bảng chữ cái, âm cơ bản và làm quen câu ngắn.</p>
+    ${chips('Phần nền tảng',['alpha','listening','reading'],R.found.sub,'fsub')}
+    <p class="sm mut">Mục đang chọn: <b>${esc(R.found.sub)}</b> · Hãy kết hợp Từ điển và Nghe hiểu Part 1 để luyện phát âm chuẩn.</p></div>`;
+  }else{
     const ts=R.tracks.filter(t=>R.level==='Tất cả'||t.lessons.some(l=>l.level===R.level));
     body=ts.length?`<div class="stack">${ts.map(t=>{
       const n=t.lessons.length,done=t.lessons.filter(l=>ctx.progress?.roadmap?.[l.id]).length;
       return `<article class="card stack" style="gap:8px"><div class="row sp"><span class="badge">${esc(t.level||'')}</span><span class="sm mut">${done} / ${n} bài hoàn thành</span></div><h3 class="wrap">${esc(t.title)}</h3><p class="mut sm wrap">${esc(t.desc||'')}</p>${bar(n?done/n*100:0,t.title)}
-      <details><summary class="btn" style="display:inline-flex">Xem ${n} bài</summary><ul class="list" style="margin-top:10px">${t.lessons.map(l=>`<li><span class="item" style="cursor:default"><span class="grow wrap"><b class="sm">${esc(l.title)}</b><small>${esc(l.level||'')} · ${esc((l.objective||'').slice(0,90))}${(l.objective||'').length>90?'…':''}</small></span>${ctx.progress?.roadmap?.[l.id]?`<span class="badge" style="background:#e7f5ed;color:var(--ok)">✓</span>`:''}</span></li>`).join('')}</ul></details></article>`;
+      <details><summary class="btn" style="display:inline-flex">Xem ${n} bài</summary><ul class="list" style="margin-top:10px">${t.lessons.map(l=>{const ok=!!ctx.progress?.roadmap?.[l.id];return `<li><button class="item" data-act="rtog" data-arg="${esc(l.id)}"><span class="grow wrap"><b class="sm">${esc(l.title)}</b><small>${esc(l.level||'')} · ${esc((l.objective||'').slice(0,90))}${(l.objective||'').length>90?'…':''}</small></span><span class="badge" style="${ok?'background:#e7f5ed;color:var(--ok)':''}">${ok?'✓ Xong':'Đánh dấu'}</span></button></li>`}).join('')}</ul></details></article>`;
     }).join('')}</div>`:empty('Chưa có chặng ở cấp độ này','Hãy chọn cấp độ khác.');
   }
-  return `${head('Lộ trình học','Các chặng học theo cấp độ, từ nền tảng đến nâng cao.')}<div class="stack">${chips('Cấp độ',LV_OPTS,R.level,'rlevel')}${body}<div class="card warn stack"><h3>Về cấp độ CEFR</h3><p class="mut sm">Phân loại cấp độ trong dữ liệu là ước lượng biên tập, dùng để gợi ý điểm bắt đầu — không phải chứng chỉ CEFR hay ETS.</p></div></div>`;
+  return `${head('Lộ trình học','Các chặng học theo cấp độ, từ nền tảng đến nâng cao.')}<div class="stack">${chips('Chế độ lộ trình',['Lộ trình theo cấp độ','Nền tảng PRE-A1','Kiểm tra đầu vào'],tabLabel,'rtab')}${R.tab==='tracks'?chips('Cấp độ',LV_OPTS,R.level,'rlevel'):''}${body}<div class="card warn stack"><h3>Về cấp độ CEFR</h3><p class="mut sm">Phân loại cấp độ trong dữ liệu là ước lượng biên tập, dùng để gợi ý điểm bắt đầu — không phải chứng chỉ CEFR hay ETS.</p></div></div>`;
 }});
+export function roadmapTab(v){R.tab=v.includes('Kiểm tra')?'diag':v.includes('Nền tảng')?'found':'tracks';redraw()}
+export function roadmapLevel(v){R.level=v;redraw()}
+export async function roadmapToggle(id){if(!id)return;ctx.progress.roadmap=ctx.progress.roadmap||{};if(ctx.progress.roadmap[id])delete ctx.progress.roadmap[id];else ctx.progress.roadmap[id]=Date.now();await writeProgress(ctx.progress);ctx.stats=stats(ctx.progress);redraw()}
+export function foundSub(v){R.found.sub=v;R.found.idx=0;redraw()}
+export function foundNav(d){R.found.idx=Math.max(0,R.found.idx+Number(d||0));redraw()}
+export function foundAns(v){R.found.ans[R.found.idx]=v;redraw()}
+export function placementAns(arg){const [i,c]=String(arg).split(':').map(Number);R.diagAns[i]=c;redraw()}
+export function placementSubmit(){R.diagDone=true;redraw()}
+export function placementReset(){R.diagAns={};R.diagDone=false;redraw()}
 
-/* ================= Grammar — real lessons.json (58 lessons) ================= */
-const G={cat:'Tất cả',q:'',sel:null,lessons:[],ready:false,err:null};
+/* ================= Grammar — 154 lessons + 150 Irregular Verbs ================= */
+const G={tab:'lessons',cat:'Tất cả',q:'',sel:null,lessons:[],verbs:[],ans:{},ready:false,err:null};
 let cats=null;
+const GCAT={SENTENCE:'Câu',VERB:'Động từ',TENSE:'Thì',CLAUSE:'Mệnh đề',MODIFIER:'Từ bổ nghĩa',WORD:'Từ loại',OTHER:'Khác'};
+const GCAT_REV=Object.fromEntries(Object.entries(GCAT).map(([k,v])=>[v,k]));
 export async function grammarLoad(){
   G.ready=false;G.err=null;
   try{
-    G.lessons=await grammarLessons();
-    const ids=[...new Set(G.lessons.map(l=>l.category))];cats=ids;G.ready=true;
-  }catch(e){G.err=String(e?.message||e);G.ready=true}
+    const [ls,vs]=await Promise.all([grammarLessons(),G.verbs.length?Promise.resolve(G.verbs):irregularVerbs().catch(()=>[])]);
+    G.lessons=ls;G.verbs=vs;
+    cats=[...new Set(G.lessons.map(l=>l.category))];G.ready=true;
+  }catch(e){G.err=String(e?.message||e);G.ready=false}
 }
-const GCAT={SENTENCE:'Câu',VERB:'Động từ',TENSE:'Thì',CLAUSE:'Mệnh đề',MODIFIER:'Từ bổ nghĩa',WORD:'Từ loại',OTHER:'Khác'};
 reg('grammar',{title:'Ngữ pháp',render:()=>{
-  if(!G.ready)return `${head('Ngữ pháp','Tìm bài học, xem công thức và ví dụ.')}${G.err?badData('Không tải được dữ liệu ngữ pháp.',G.err):loading('Đang nạp bài học…')}`;
+  if(G.err)return `${head('Ngữ pháp','Tìm bài học, xem công thức và ví dụ.')}${badData('Không tải được dữ liệu ngữ pháp.',G.err)}`;
+  if(!G.ready)return `${head('Ngữ pháp','Tìm bài học, xem công thức và ví dụ.')}${loading('Đang nạp bài học…')}`;
+  const tabLabel=G.tab==='verbs'?'150 Động từ bất quy tắc':'Bài học ngữ pháp';
+  if(G.tab==='verbs'){
+    const q=G.q.trim().toLowerCase();
+    const vs=G.verbs.filter(v=>!q||String(v.base||v.v1||'').toLowerCase().includes(q)||String(v.meaning_vi||v.meaning||'').toLowerCase().includes(q));
+    return `${head('Ngữ pháp & Động từ bất quy tắc',`${G.verbs.length} động từ bất quy tắc thường gặp trong TOEIC.`)}
+    <div class="stack">${chips('Mục ngữ pháp',['Bài học ngữ pháp','150 Động từ bất quy tắc'],tabLabel,'gtab')}
+    <input class="field" type="search" data-in="gq" value="${esc(G.q)}" aria-label="Tìm động từ" placeholder="Tìm động từ (V1 hoặc nghĩa)…">
+    <div id="gres" aria-live="polite"><ul class="list">${vs.map(v=>`<li><button class="item" data-act="speak" data-arg="${esc((v.base||v.v1||'')+', '+(v.past||v.v2||'')+', '+(v.participle||v.v3||''))}"><span class="grow wrap"><b>${esc(v.base||v.v1||'')} · ${esc(v.past||v.v2||'')} · ${esc(v.participle||v.v3||'')}</b><small>${esc(v.meaning_vi||v.meaning||'')}</small></span>${icon('lis',16,'currentColor')}</button></li>`).join('')}</ul></div></div>`;
+  }
   const q=G.q.trim().toLowerCase();
   let ls=G.lessons.filter(l=>(G.cat==='Tất cả'||l.category===G.cat)&&(!q||l.title.toLowerCase().includes(q)||(l.summary||'').toLowerCase().includes(q)));
   if(G.sel==null&&ls.length)G.sel=ls[0].id;
   const cur=G.lessons.find(l=>l.id===G.sel);
   return `${head('Ngữ pháp',`${G.lessons.length} bài học với công thức, giải thích và ví dụ.`)}
+  <div class="stack">${chips('Mục ngữ pháp',['Bài học ngữ pháp','150 Động từ bất quy tắc'],tabLabel,'gtab')}
   <div class="grid split"><div class="stack">
     <input class="field" type="search" data-in="gq" value="${esc(G.q)}" aria-label="Tìm bài ngữ pháp" placeholder="Tìm bài học ngữ pháp…">
     ${chips('Loại',['Tất cả',...(cats||[]).map(c=>GCAT[c]||c)],G.cat==='Tất cả'?'Tất cả':GCAT[G.cat]||G.cat,'gcat')}
-    <div id="gres" aria-live="polite"><ul class="list">${ls.length?ls.map(l=>`<li><button class="item" data-act="gsel" data-arg="${esc(l.id)}" ${G.sel===l.id?'aria-current="true"':''}><span class="grow wrap"><b>${esc(l.title)}</b><small>${esc(GCAT[l.category]||l.category||'')} · ${esc(l.level||'')}</small></span>${icon('arr',15)}</button></li>`).join(''):`<li>${empty('Không có bài phù hợp','Thử từ khóa khác hoặc xóa bộ lọc.','<button class="btn" data-act="gclr">Xóa tìm kiếm</button>')}</li>`}</ul></div>
+    <div id="gres" aria-live="polite"><ul class="list">${ls.length?ls.map(l=>`<li><button class="item" data-act="gsel" data-arg="${esc(l.id)}" ${G.sel===l.id?'aria-current="true"':''}><span class="grow wrap"><b>${esc(l.title)}</b><small>${esc(GCAT[l.category]||l.category||'')} · ${esc(l.level||'')}</small></span>${ctx.progress?.grammar?.[l.id]?`<span class="badge" style="background:#e7f5ed;color:var(--ok)">✓</span>`:icon('arr',15)}</button></li>`).join(''):`<li>${empty('Không có bài phù hợp','Thử từ khóa khác hoặc xóa bộ lọc.','<button class="btn" data-act="gclr">Xóa tìm kiếm</button>')}</li>`}</ul></div>
   </div>
-  <div class="pane">${cur?grammarCard(cur):'<div class="empty card"><b>Chọn một bài học</b></div>'}</div></div>`;
+  <div class="pane">${cur?grammarCard(cur):'<div class="empty card"><b>Chọn một bài học</b></div>'}</div></div></div>`;
 }});
 function grammarCard(l){
+  const qs=l.questions||l.exercises||[];
   return `<article class="card stack"><span class="badge">${esc(GCAT[l.category]||l.category||'')} · ${esc(l.level||'')}</span><h2 class="wrap">${esc(l.title)}</h2>
   <p class="mut wrap">${esc(l.summary||'')}</p>
   ${l.formula?`<div><h3>Công thức</h3><p class="wrap"><code>${esc(l.formula)}</code></p></div>`:''}
   ${l.explanation?`<div><h3>Giải thích</h3><p class="wrap sm">${esc(l.explanation)}</p></div>`:''}
   ${(l.examples||[]).length?`<div><h3>Ví dụ</h3>${l.examples.slice(0,5).map(e=>`<div style="margin-top:8px"><p class="wrap">${esc(e.en)}</p><p class="mut sm wrap">${esc(e.vi)}</p>${(e.breakdown||[]).length?`<p class="sm mut wrap">${e.breakdown.map(b=>esc(b.part+': '+b.text+' = '+b.meaning)).join(' · ')}</p>`:''}</div>`).join('')}</div>`:''}
-  <div class="row"><button class="btn" data-act="speak" data-arg="${esc(l.examples?.[0]?.en||l.title)}">${icon('lis',17,'currentColor')} Nghe ví dụ</button><button class="btn p" data-act="gdone">${ctx.progress?.grammar?.[l.id]?'✓ Đã hoàn thành':'Đánh dấu đã học'}</button></div></article>`;
+  ${qs.length?`<div class="stack" style="gap:8px"><h3>Bài tập nhanh (${qs.length} câu)</h3>${qs.slice(0,3).map((q,qi)=>{const picked=G.ans[l.id+':'+qi];return `<div class="card tint stack" style="gap:6px"><b class="sm">${esc(q.question||q.sentence||'')}</b><div class="chips">${(q.choices||[]).map((c,ci)=>`<button class="chip ${picked!==undefined?(ci===q.answerIndex?'done':picked===ci?'mk':''):''}" data-act="gans" data-arg="${esc(l.id)}:${qi}:${ci}" aria-pressed="${picked===ci}">${'ABCD'[ci]}. ${esc(c)}</button>`).join('')}</div></div>`}).join('')}</div>`:''}
+  <div class="row"><button class="btn" data-act="speak" data-arg="${esc(l.examples?.[0]?.en||l.title)}">${icon('lis',17,'currentColor')} Nghe ví dụ</button><button class="btn p" data-act="gdone">${ctx.progress?.grammar?.[l.id]?'✓ Đã hoàn thành':'Đánh dấu đã học'}</button><button class="btn" data-act="ai" data-arg="grammar">✨ Hỏi Google AI</button></div></article>`;
 }
+export function grammarTab(v){G.tab=v.includes('Động từ')?'verbs':'lessons';redraw()}
+export function grammarSelect(id){G.sel=id;redraw()}
+export function grammarCategory(v){G.cat=v==='Tất cả'?'Tất cả':(GCAT_REV[v]||v);redraw()}
+export const grammarCat=grammarCategory;
+export function grammarQuery(v){G.q=v;redraw()}
+export function grammarClear(){G.q='';G.cat='Tất cả';redraw()}
+export function grammarAns(arg){const [id,qi,ci]=String(arg).split(':');G.ans[id+':'+qi]=Number(ci);redraw()}
+export function grammarDone(){const id=G.sel;if(id){ctx.progress.grammar=ctx.progress.grammar||{};ctx.progress.grammar[id]=Date.now();return id}return null}
 
-/* ================= Listening — real library (148 items, Parts 1–4) + TTS ================= */
-const L={part:'Part 1',idx:0,qi:0,playing:false,answered:{},confirmed:false,rate:1,items:null,ready:false,err:null};
+/* ================= Listening — 335 items + TTS sequence queue ================= */
+const L={part:'Part 1',todo:'Tất cả',idx:0,qi:0,playing:false,answered:{},confirmed:false,rate:1,items:null,ready:false,err:null};
 export async function listeningLoad(){
   L.ready=false;L.err=null;
-  try{L.items=await listeningLibrary();L.ready=true}catch(e){L.err=String(e?.message||e);L.ready=true}
+  try{L.items=await listeningLibrary();L.ready=true}catch(e){L.err=String(e?.message||e);L.ready=false}
 }
-const IMG={ 'part1-airport-suitcase':'assets/listening/part1-airport-suitcase.jpg','part1-construction-plans':'assets/listening/part1-construction-plans.jpg','part1-laboratory-bench':'assets/listening/part1-laboratory-bench.jpg','part1-meeting-documents':'assets/listening/part1-meeting-documents.jpg','part1-office-cleaning':'assets/listening/part1-office-cleaning.jpg','part1-photocopier':'assets/listening/part1-photocopier.jpg','part1-presentation-room':'assets/listening/part1-presentation-room.jpg','part1-reception-plant':'assets/listening/part1-reception-plant.jpg','part1-restaurant-setting':'assets/listening/part1-restaurant-setting.jpg','part1-supermarket-shelf':'assets/listening/part1-supermarket-shelf.jpg','part1-technician-inspection':'assets/listening/part1-technician-inspection.jpg','part1-warehouse-box':'assets/listening/part1-warehouse-box.jpg'};
+const IMG={'part1-airport-suitcase':'assets/listening/part1-airport-suitcase.jpg','part1-construction-plans':'assets/listening/part1-construction-plans.jpg','part1-laboratory-bench':'assets/listening/part1-laboratory-bench.jpg','part1-meeting-documents':'assets/listening/part1-meeting-documents.jpg','part1-office-cleaning':'assets/listening/part1-office-cleaning.jpg','part1-photocopier':'assets/listening/part1-photocopier.jpg','part1-presentation-room':'assets/listening/part1-presentation-room.jpg','part1-reception-plant':'assets/listening/part1-reception-plant.jpg','part1-restaurant-setting':'assets/listening/part1-restaurant-setting.jpg','part1-supermarket-shelf':'assets/listening/part1-supermarket-shelf.jpg','part1-technician-inspection':'assets/listening/part1-technician-inspection.jpg','part1-warehouse-box':'assets/listening/part1-warehouse-box.jpg'};
+const listeningFiltered=()=>(L.items||[]).filter(x=>x.part===L.part&&(L.todo!=='Chưa làm'||!ctx.progress?.listeningDone?.[x.id]));
 reg('listening',{title:'Nghe hiểu',render:()=>{
-  if(!L.ready)return `${head('Nghe hiểu','Luyện nghe theo Part 1–4.')}${L.err?badData('Không tải được thư viện nghe.',L.err):loading('Đang nạp bài nghe…')}`;
-  const items=L.items.filter(x=>x.part===L.part);
+  if(L.err)return `${head('Nghe hiểu','Luyện nghe theo Part 1–4.')}${badData('Không tải được thư viện nghe.',L.err)}`;
+  if(!L.ready)return `${head('Nghe hiểu','Luyện nghe theo Part 1–4.')}${loading('Đang nạp bài nghe…')}`;
+  const items=listeningFiltered();
+  if(!items.length)return `${head('Nghe hiểu',`${L.items.length} bài luyện nghe Parts 1–4 · giọng đọc của thiết bị (TTS).`)}${chips('Part',['Part 1','Part 2','Part 3','Part 4'],L.part,'lpart')}${chips('Trạng thái',['Tất cả','Chưa làm'],L.todo,'ltodo')}${empty('Không còn bài nào trong bộ lọc này','Bạn đã hoàn thành hoặc hãy chuyển sang Tất cả.')}`;
   if(L.idx>=items.length)L.idx=0;
   const it=items[L.idx];
   const img=IMG[it.id]?`<img src="${IMG[it.id]}" alt="${esc(it.imageAlt||it.title)}" style="border-radius:12px;max-height:280px;object-fit:cover;width:100%" loading="lazy">`:'';
   const segs=it.segments||[],transcript=segs.map(s=>(s.speaker&&s.speaker!=='Narrator'?s.speaker+': ':'')+s.text).join('\n');
+  const isDone=!!ctx.progress?.listeningDone?.[it.id];
   return `${head('Nghe hiểu',`${L.items.length} bài luyện nghe Parts 1–4 · giọng đọc của thiết bị (TTS).`)}
   <div class="stack">
-    ${chips('Part',['Part 1','Part 2','Part 3','Part 4'],L.part,'lpart')}
-    <div class="row sp"><button class="btn" data-act="lprev" ${L.idx?'':'disabled'}>← Bài trước</button><span class="sm mut">Bài ${L.idx+1}/${items.length} · ${esc(it.topic||'')}</span><button class="btn" data-act="lnext" ${L.idx<items.length-1?'':'disabled'}>Bài sau →</button></div>
-    <section class="card stack" aria-label="Trình phát"><div class="row sp"><div class="grow"><h3 class="wrap">${esc(it.title)}</h3><button class="btn sm" data-act="ltitle">🔊 Nghe tiêu đề</button></div><span class="badge">${esc(it.level||'')}</span></div>
+    <div class="row sp">${chips('Part',['Part 1','Part 2','Part 3','Part 4'],L.part,'lpart')}${chips('Trạng thái',['Tất cả','Chưa làm'],L.todo,'ltodo')}</div>
+    <div class="row sp"><button class="btn" data-act="lprev" ${L.idx?'':'disabled'}>← Bài trước</button><select class="field" style="width:auto;max-width:260px" data-ch="ljump" aria-label="Chọn nhanh bài nghe">${items.map((x,i)=>`<option value="${i}" ${i===L.idx?'selected':''}>${i+1}. ${esc((x.title||x.id).slice(0,36))}</option>`).join('')}</select><button class="btn" data-act="lnext" ${L.idx<items.length-1?'':'disabled'}>Bài sau →</button></div>
+    <section class="card stack" aria-label="Trình phát"><div class="row sp"><div class="grow"><h3 class="wrap">${esc(it.title)}</h3><button class="btn sm" data-act="ltitle">🔊 Nghe tiêu đề</button></div><span class="badge">${esc(it.level||'')} ${isDone?'· ✓ Đã làm':''}</span></div>
     ${img}
-    <div class="row"><button class="btn p" data-act="lplay" aria-pressed="${L.playing}">${L.playing?'■ Dừng':'▶ Phát toàn bài · có ngắt nghỉ'}</button><button class="btn" data-act="lreplay">↻ Nghe lại từ đầu</button></div>
+    <div class="row"><button class="btn p" data-act="lplay" aria-pressed="${L.playing}">${L.playing?'■ Dừng':'▶ Phát toàn bài · có ngắt nghỉ'}</button><button class="btn" data-act="lreplay">↻ Nghe lại từ đầu</button><button class="btn" data-act="ai" data-arg="listening">✨ Hỏi Google AI</button></div>
     <div class="stack sm" style="gap:7px"><b>Từng lượt thoại</b>${segs.map((s,i)=>`<div class="row sp item"><span class="grow wrap"><b>${esc(s.speaker||'')}</b><small>${esc(s.text)}</small></span><button class="btn sm" data-act="lseg" data-arg="${i}">▶ Nghe lượt này</button></div>`).join('')}</div>
     <div><div class="sm mut" style="margin-bottom:6px">Tốc độ đọc</div>${chips('Tốc độ',['0.8×','1×','1.2×'],L.rate+'×','lrate')}</div>
     <details><summary class="btn" style="display:inline-flex">Hiện transcript</summary><p class="wrap" style="margin-top:10px;white-space:pre-line">${esc(transcript)}</p>${it.transcriptTranslation?`<p class="mut sm wrap" style="white-space:pre-line">${esc(it.transcriptTranslation)}</p>`:''}</details></section>
@@ -100,7 +157,7 @@ reg('listening',{title:'Nghe hiểu',render:()=>{
 function listeningQ(it){
   const qs=it.questions||[];if(!qs.length)return '';
   const q=qs[Math.min(L.qi,qs.length-1)],rev=L.confirmed;
-  return `<section class="card stack" aria-label="Câu hỏi">${qs.map((_,i)=>`<button class="chip ${L.answered[i]!==undefined?'done':''}" data-act="lqi" data-arg="${i}" aria-pressed="${i===L.qi}">Câu ${i+1}${L.answered[i]!==undefined?' ✓':''}</button>`).join('')}
+  return `<section class="card stack" aria-label="Câu hỏi"><div class="chips">${qs.map((_,i)=>`<button class="chip ${L.answered[i]!==undefined?'done':''}" data-act="lqi" data-arg="${i}" aria-pressed="${i===L.qi}">Câu ${i+1}${L.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
   <div class="row sp"><h3 class="wrap">${esc(q.question)}</h3><button class="btn sm" data-act="lquestion">🔊 Nghe câu hỏi</button></div>
   ${q.choices.map((o,i)=>rev
     ?`<div class="row sp"><button class="opt grow ${i===q.answerIndex?'ok':i===L.answered[L.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===q.answerIndex?' ✓ Đáp án đúng':''}</span></button><button class="btn sm" data-act="lchoice" data-arg="${i}">🔊</button></div>`
@@ -109,7 +166,7 @@ function listeningQ(it){
   <div class="row">${rev?'':`<button class="btn p" data-act="lconfirm" ${L.answered[L.qi]===undefined?'disabled':''}>Kiểm tra đáp án</button>`}<button class="btn" data-act="lnqi" ${L.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
   <p class="sm mut">Đáp án và giải thích chỉ mở sau khi bạn chọn và xác nhận.</p></section>`;
 }
-function currentListening(){return L.items?.filter(x=>x.part===L.part)[L.idx]}
+function currentListening(){return listeningFiltered()[L.idx]}
 function listeningQueue(parts){
  L.playing=true;redraw();
  const ok=speakSequence(parts,L.rate,{pauseMs:900,onDone:()=>{L.playing=false;if(ctx.cur==='listening')redraw()},onErr:()=>{L.playing=false;if(ctx.cur==='listening')redraw()}});
@@ -119,54 +176,61 @@ function listeningReadOne(text,lang='en-US'){stopSpeak();L.playing=false;redraw(
 export function listeningPlay(){
  const it=currentListening();if(!it)return;
  if(L.playing){stopSpeak();L.playing=false;redraw();return}
- listeningQueue((it.segments||[]).flatMap(s=>String(s.text||'').split(/(?<=[.!?])\\s+/).filter(Boolean)));
+ listeningQueue((it.segments||[]).flatMap(s=>String(s.text||'').split(/(?<=[.!?])\s+/).filter(Boolean)));
 }
 export function listeningReplay(){stopSpeak();L.playing=false;listeningPlay()}
 export function listeningSpeakTitle(){listeningReadOne(currentListening()?.title)}
-export function listeningSpeakSegment(i){const t=currentListening()?.segments?.[+i]?.text;listeningQueue(String(t||'').split(/(?<=[.!?])\\s+/).filter(Boolean))}
+export function listeningSpeakSegment(i){const t=currentListening()?.segments?.[+i]?.text;listeningQueue(String(t||'').split(/(?<=[.!?])\s+/).filter(Boolean))}
 export function listeningSpeakQuestion(){listeningReadOne(currentListening()?.questions?.[L.qi]?.question)}
 export function listeningSpeakChoice(i){const t=currentListening()?.questions?.[L.qi]?.choices?.[+i];listeningReadOne(t?('Option '+String.fromCharCode(65+(+i))+'. '+t):'')}
 export function listeningSpeakExplanation(){listeningReadOne(currentListening()?.questions?.[L.qi]?.explanation,'vi-VN')}
+export function listeningTodo(v){stopSpeak();L.playing=false;L.todo=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;redraw()}
 export function listeningPart(v){stopSpeak();L.playing=false;L.part=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;redraw()}
+export function listeningJump(i){stopSpeak();L.playing=false;L.idx=Math.max(0,+i||0);L.qi=0;L.answered={};L.confirmed=false;redraw()}
 export function listeningNav(d){stopSpeak();L.playing=false;L.idx+=d;L.qi=0;L.answered={};L.confirmed=false;redraw()}
 export function listeningRate(v){L.rate=parseFloat(v);redraw()}
 export function listeningAns(a){L.answered[L.qi]=+a;redraw()}
 export function listeningQi(i){L.qi=+i;redraw()}
-export function listeningConfirm(){L.confirmed=true;redraw()}
+export async function listeningConfirm(){L.confirmed=true;const it=currentListening();if(it){ctx.progress.listeningDone=ctx.progress.listeningDone||{};ctx.progress.listeningDone[it.id]=Date.now();await writeProgress(ctx.progress)}redraw()}
 export const listeningStop=()=>{stopSpeak();L.playing=false};
 
-/* ================= Reading — real passages (73) ================= */
-const RD={part:'Part 5',idx:0,qi:0,answered:{},confirmed:false,items:null,ready:false,err:null};
+/* ================= Reading — 149 active passages (Parts 6-7 + active) ================= */
+const RD={part:'Part 6',todo:'Tất cả',idx:0,qi:0,answered:{},confirmed:false,items:null,ready:false,err:null};
 export async function readingLoad(){
   RD.ready=false;RD.err=null;
-  try{RD.items=await readingLibrary();RD.ready=true}catch(e){RD.err=String(e?.message||e);RD.ready=true}
+  try{RD.items=await readingLibraryActive();RD.ready=true}catch(e){RD.err=String(e?.message||e);RD.ready=false}
 }
+const readingFiltered=()=>(RD.items||[]).filter(x=>(x.part||'Part 6')===RD.part&&(RD.todo!=='Chưa làm'||!ctx.progress?.readingDone?.[x.id]));
 reg('reading',{title:'Đọc hiểu',render:()=>{
-  if(!RD.ready)return `${head('Đọc hiểu','Đọc bài khoán và trả lời câu hỏi.')}${RD.err?badData('Không tải được thư viện đọc.',RD.err):loading('Đang nạp bài đọc…')}`;
-  const items=RD.items.filter(x=>(x.part||'Part 5')===RD.part);
+  if(RD.err)return `${head('Đọc hiểu','Đọc bài khóa và trả lời câu hỏi.')}${badData('Không tải được thư viện đọc.',RD.err)}`;
+  if(!RD.ready)return `${head('Đọc hiểu','Đọc bài khóa và trả lời câu hỏi.')}${loading('Đang nạp bài đọc…')}`;
+  const items=readingFiltered();
   if(RD.idx>=items.length)RD.idx=0;
   const it=items[RD.idx],qs=it?.questions||[],q=qs[Math.min(RD.qi,Math.max(0,qs.length-1))],rev=RD.confirmed;
-  return `${head('Đọc hiểu',`${RD.items.length} bài đọc Parts 5–7.`)}
+  const isDone=it&&!!ctx.progress?.readingDone?.[it.id];
+  return `${head('Đọc hiểu',`${RD.items.length} bài đọc đang hoạt động (Parts 6–7).`)}
   <div class="stack">
-    ${chips('Part đọc',['Part 5','Part 6','Part 7'],RD.part,'rpart')}
-    ${it?`<div class="row sp"><button class="btn" data-act="rdprev" ${RD.idx?'':'disabled'}>← Bài trước</button><span class="sm mut">Bài ${RD.idx+1}/${items.length} · ${esc(it.topic||'')} · ${it.wordCount||'?'} từ</span><button class="btn" data-act="rdnext" ${RD.idx<items.length-1?'':'disabled'}>Bài sau →</button></div>
-    <article class="card prose wrap"><div class="row sp"><h3 class="wrap">${esc(it.title)}</h3><button class="btn sm" data-act="rdtitle">🔊 Nghe tiêu đề</button></div>${(it.documents||[]).length?it.documents.map((d,i)=>`<div style="margin-top:10px"><p class="sm mut">${esc(d.label||d.type||'')}</p><div class="row sp"><p style="white-space:pre-line" class="wrap grow">${esc(d.text||d.content||'')}</p><button class="btn sm" data-act="rddoc" data-arg="${i}">🔊 Nghe đoạn này</button></div></div>`).join(''):it.passage?`<div class="row sp"><p style="white-space:pre-line;margin-top:10px" class="grow">${esc(it.passage)}</p><button class="btn sm" data-act="rdpassage">🔊 Nghe bài đọc</button></div>`:''}${it.translation?`<details><summary class="btn sm" style="display:inline-flex;margin-top:10px">Xem dịch tham khảo</summary><p class="mut sm" style="white-space:pre-line;margin-top:8px">${esc(it.translation)}</p></details>`:''}</article>
+    <div class="row sp">${chips('Part đọc',['Part 6','Part 7'],RD.part,'rpart')}${chips('Trạng thái',['Tất cả','Chưa làm'],RD.todo,'rdtodo')}</div>
+    ${it?`<div class="row sp"><button class="btn" data-act="rdprev" ${RD.idx?'':'disabled'}>← Bài trước</button><select class="field" style="width:auto;max-width:260px" data-ch="rdjump" aria-label="Chọn nhanh bài đọc">${items.map((x,i)=>`<option value="${i}" ${i===RD.idx?'selected':''}>${i+1}. ${esc((x.title||x.id).slice(0,36))}</option>`).join('')}</select><button class="btn" data-act="rdnext" ${RD.idx<items.length-1?'':'disabled'}>Bài sau →</button></div>
+    <article class="card prose wrap"><div class="row sp"><h3 class="wrap">${esc(it.title)}</h3><div class="row">${isDone?`<span class="badge" style="background:#e7f5ed;color:var(--ok)">✓ Đã làm</span>`:''}<button class="btn sm" data-act="rdtitle">🔊 Nghe tiêu đề</button><button class="btn sm" data-act="ai" data-arg="reading">✨ Hỏi Google AI</button></div></div>${(it.documents||[]).length?it.documents.map((d,i)=>`<div style="margin-top:10px"><p class="sm mut">${esc(d.label||d.type||'')}</p><div class="row sp"><p style="white-space:pre-line" class="wrap grow">${esc(d.text||d.content||'')}</p><button class="btn sm" data-act="rddoc" data-arg="${i}">🔊 Nghe đoạn này</button></div></div>`).join(''):it.passage?`<div class="row sp"><p style="white-space:pre-line;margin-top:10px" class="grow">${esc(it.passage)}</p><button class="btn sm" data-act="rdpassage">🔊 Nghe bài đọc</button></div>`:''}${it.translation?`<details><summary class="btn sm" style="display:inline-flex;margin-top:10px">Xem dịch tham khảo</summary><p class="mut sm" style="white-space:pre-line;margin-top:8px">${esc(it.translation)}</p></details>`:''}</article>
     ${qs.length&&q?`<section class="card stack" aria-label="Câu hỏi đọc"><div class="chips">${qs.map((_,i)=>`<button class="chip ${RD.answered[i]!==undefined?'done':''}" data-act="rdqi" data-arg="${i}" aria-pressed="${i===RD.qi}">Câu ${i+1}${RD.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
     <div class="row sp"><h3 class="wrap">${esc(q.question)}</h3><button class="btn sm" data-act="rdquestion">🔊 Nghe câu hỏi</button></div>
     ${q.choices.map((o,i)=>rev?`<div class="row sp"><button class="opt grow ${i===q.answerIndex?'ok':i===RD.answered[RD.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===q.answerIndex?' ✓ Đáp án đúng':''}</span></button><button class="btn sm" data-act="rdchoice" data-arg="${i}">🔊</button></div>`:`<div class="row sp"><button class="opt grow ${RD.answered[RD.qi]===i?'sel':''}" data-act="rdans" data-arg="${i}" aria-pressed="${RD.answered[RD.qi]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}</span></button><button class="btn sm" data-act="rdchoice" data-arg="${i}">🔊</button></div>`).join('')}
     ${rev?`<div class="card tint sm"><div class="row sp"><b>Giải thích</b><button class="btn sm" data-act="rdexplain">🔊 Nghe giải thích</button></div> ${esc(q.explanation||'')}</div>`:''}
     <div class="row">${rev?'':`<button class="btn p" data-act="rdconfirm" ${RD.answered[RD.qi]===undefined?'disabled':''}>Kiểm tra đáp án</button>`}<button class="btn" data-act="rdnqi" ${RD.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
-    <p class="sm mut">Đáp án và giải thích chỉ mở sau khi bạn chọn và xác nhận.</p></section>`:''}`:empty('Không có bài đọc ở Part này','Chọn Part khác.')}
+    <p class="sm mut">Đáp án và giải thích chỉ mở sau khi bạn chọn và xác nhận.</p></section>`:''}`:empty('Không có bài đọc ở mục này','Chọn Part hoặc trạng thái khác.')}
   </div>`;
 }});
-export const readingPart=v=>{RD.part=v;RD.idx=0;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
-export const readingNav=d=>{RD.idx+=d;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
+export const readingTodo=v=>{stopSpeak();RD.todo=v;RD.idx=0;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
+export const readingPart=v=>{stopSpeak();RD.part=v;RD.idx=0;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
+export const readingJump=i=>{stopSpeak();RD.idx=Math.max(0,+i||0);RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
+export const readingNav=d=>{stopSpeak();RD.idx+=d;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
 export const readingAns=a=>{RD.answered[RD.qi]=+a;redraw()};
 export const readingQi=i=>{RD.qi=+i;redraw()};
-export const readingConfirm=()=>{RD.confirmed=true;redraw()};
-const currentReading=()=>RD.items?.filter(x=>(x.part||'Part 5')===RD.part)[RD.idx];
+export async function readingConfirm(){RD.confirmed=true;const it=currentReading();if(it){ctx.progress.readingDone=ctx.progress.readingDone||{};ctx.progress.readingDone[it.id]=Date.now();await writeProgress(ctx.progress)}redraw()}
+const currentReading=()=>readingFiltered()[RD.idx];
 function readingReadOne(text,lang='en-US'){stopSpeak();if(text)speakWord(text,1,{lang})}
-function readingReadParts(text){const parts=String(text||'').split(/(?<=[.!?])\\s+/).filter(Boolean);stopSpeak();if(parts.length)speakSequence(parts,1,{pauseMs:900})}
+function readingReadParts(text){const parts=String(text||'').split(/(?<=[.!?])\s+/).filter(Boolean);stopSpeak();if(parts.length)speakSequence(parts,1,{pauseMs:900})}
 export function readingSpeakTitle(){readingReadOne(currentReading()?.title)}
 export function readingSpeakDocument(i){const d=currentReading()?.documents?.[+i];readingReadParts(d?.text||d?.content)}
 export function readingSpeakPassage(){readingReadParts(currentReading()?.passage)}
@@ -174,20 +238,30 @@ export function readingSpeakQuestion(){readingReadOne(currentReading()?.question
 export function readingSpeakChoice(i){const t=currentReading()?.questions?.[RD.qi]?.choices?.[+i];readingReadOne(t?('Option '+String.fromCharCode(65+(+i))+'. '+t):'')}
 export function readingSpeakExplanation(){readingReadOne(currentReading()?.questions?.[RD.qi]?.explanation,'vi-VN')}
 
-/* ================= Speaking — real device capabilities only ================= */
-const SP={rec:null,recording:false,url:null,level:null,denied:false};
+/* ================= Speaking — 12 sets from speaking-bank.json + MediaRecorder ================= */
+const SP={rec:null,recording:false,url:null,denied:false,sets:[],idx:0,ready:false};
+export async function speakingLoad(){
+  if(SP.ready)return;
+  try{SP.sets=await speakingBank()}catch{SP.sets=[]}
+  SP.ready=true;
+}
+export function speakingSelect(i){SP.idx=Math.max(0,+i||0);redraw()}
 reg('speaking',{title:'Luyện Nói',render:()=>{
   const canRec=typeof MediaRecorder!=='undefined';
-  return `${head('Luyện Nói Part 1','Đọc to câu mẫu và ghi âm để tự nghe lại. Bản ghi chỉ lưu trên thiết bị, không gửi đi đâu.')}
+  const cur=SP.sets[SP.idx]||{title:'Part 1 · Mô tả tranh',prompt:'In this picture, I can see two people in an office. On the left, a man is pointing at the screen.'};
+  const promptText=cur.prompt||cur.sample||cur.question||cur.cueCard||cur.questions?.[0]?.question||cur.sampleAnswer||'In this picture, I can see two people in an office.';
+  return `${head('Luyện Nói','Đọc to câu mẫu và ghi âm để tự nghe lại. Bản ghi chỉ lưu trên thiết bị, không gửi đi đâu.')}
+  <div class="stack">
+  ${SP.sets.length>1?`<div class="chips">${SP.sets.map((s,i)=>`<button class="chip" data-act="spsel" data-arg="${i}" aria-pressed="${i===SP.idx}">${esc(s.title||s.topic||`Đề ${i+1}`)}</button>`).join('')}</div>`:''}
   <div class="grid g2">
-  <article class="card stack"><h3>Câu mẫu</h3><p class="wrap">“In this picture, I can see two people in an office. On the left, a man is pointing at the screen.”</p>
-  <div class="row"><button class="btn" data-act="speak" data-arg="In this picture, I can see two people in an office. On the left, a man is pointing at the screen.">${icon('lis',17,'currentColor')} Nghe câu mẫu</button></div></article>
+  <article class="card stack"><h3>${esc(cur.title||'Câu mẫu')}</h3><p class="wrap">“${esc(promptText)}”</p>
+  <div class="row"><button class="btn" data-act="speak" data-arg="${esc(promptText)}">${icon('lis',17,'currentColor')} Nghe câu mẫu</button></div></article>
   <article class="card stack"><h3>Ghi âm</h3>
   ${canRec?`<p class="mut sm">${SP.denied?'Quyền microphone bị từ chối. Hãy bật quyền truy cập trong cài đặt trình duyệt rồi thử lại.':SP.recording?'Đang ghi âm… Nhấn dừng để kết thúc.':'Ghi âm dùng microphone của thiết bị. Bản ghi không rời khỏi máy bạn.'}</p>
     <div class="row">${SP.recording?`<button class="btn d" data-act="spstop">■ Dừng ghi âm</button>`:`<button class="btn p" data-act="spstart">● Bắt đầu ghi âm</button>`}${SP.url?`<button class="btn" data-act="spclear">Xóa bản ghi</button>`:''}</div>
     ${SP.url?`<audio controls src="${SP.url}" style="width:100%"></audio><p class="sm mut">Bản ghi vừa rồi. Không có chức năng chấm điểm tự động.</p>`:''}`
   :`<p class="mut sm">Thiết bị hoặc trình duyệt này không hỗ trợ ghi âm trong ứng dụng (MediaRecorder). Không có chế độ giả lập.</p><div><button class="btn" disabled>● Bắt đầu ghi âm</button></div>`}
-  </article></div>`;
+  </article></div></div>`;
 }});
 export async function speakingStart(){
   if(typeof MediaRecorder==='undefined')return;
@@ -204,16 +278,27 @@ export async function speakingStart(){
 export function speakingStop(){SP.rec?.state==='recording'&&SP.rec.stop()}
 export function speakingClear(){if(SP.url)URL.revokeObjectURL(SP.url);SP.url=null;redraw()}
 
-/* ================= Writing — drafts saved per prompt in session store ================= */
-const PROMPTS=[
-  {id:'wr-free',title:'Luyện viết tự do',min:0,placeholder:'Viết bằng tiếng Anh…'}];
-const WR={sel:0,txt:'',savedAt:null,ph:'edit'};
+/* ================= Writing — 3 base + 14 writing-prompts.json ================= */
+const BASE_PROMPTS=[
+  {id:'wr-free',title:'Luyện viết tự do',min:0,placeholder:'Viết bằng tiếng Anh…'},
+  {id:'wr-email',title:'Email phản hồi khách hàng',min:40,placeholder:'Dear Ms. Taylor, Thank you for contacting us…'},
+  {id:'wr-memo',title:'Thông báo nội bộ',min:40,placeholder:'To all staff, Please be informed that…'}
+];
+const WR={sel:0,txt:'',savedAt:null,ph:'edit',prompts:BASE_PROMPTS,ready:false};
+export async function writingLoad(){
+  if(WR.ready)return;
+  try{
+    const extra=await writingPrompts();
+    WR.prompts=[...BASE_PROMPTS,...extra.map((x,i)=>({id:x.id||'wr-x-'+i,title:x.title||x.topic||`Đề ${i+1}`,min:x.minWords||40,placeholder:x.prompt||x.question||'Viết bằng tiếng Anh…'}))];
+  }catch{}
+  WR.ready=true;
+}
 reg('writing',{title:'Viết',render:()=>{
-  const p=PROMPTS[WR.sel],saved=getSession('writing');
+  const p=WR.prompts[WR.sel]||WR.prompts[0],saved=getSession('writing');
   const words=WR.txt.trim()?WR.txt.trim().split(/\s+/).length:0;
   const restore=saved?.drafts?.[p.id];
   return `${head('Viết câu và email ngắn','Bài viết được lưu nháp trên thiết bị.')}
-  <div class="stack">${chips('Đề bài',PROMPTS.map(x=>x.title),p.title,'wsel')}
+  <div class="stack"><div class="chips">${WR.prompts.map((x,i)=>`<button class="chip" data-act="wsel" data-arg="${i}" aria-pressed="${i===WR.sel}">${esc(x.title)}</button>`).join('')}</div>
   <div class="card stack"><label for="wr" class="mut">${esc(p.title)}${p.min?` (tối thiểu ${p.min} từ)`:''}</label>
   <textarea id="wr" class="field" data-in="wr" placeholder="${esc(p.placeholder)}">${esc(WR.txt)}</textarea>
   <div class="row sp"><span class="sm mut" id="wc" aria-live="polite">${words} từ</span><div class="row">
@@ -221,14 +306,14 @@ reg('writing',{title:'Viết',render:()=>{
   <button class="btn d" data-act="wclr">Xóa</button><button class="btn p" data-act="wsave" ${WR.txt.trim()?'':'disabled'}>Lưu nháp</button></div></div>
   ${WR.savedAt?`<span class="sm mut">Đã lưu lúc ${esc(WR.savedAt)}</span>`:''}</div></div>`;
 }});
-export const writingSelect=i=>{WR.sel=+i;WR.txt='';WR.savedAt=null;WR.ph='edit';redraw()};
+export const writingSelect=i=>{WR.sel=Math.max(0,+i||0);WR.txt='';WR.savedAt=null;WR.ph='edit';redraw()};
 export const writingInput=v=>{WR.txt=v;WR.savedAt=null;WR.ph='edit'};
-export const writingSave=()=>{const p=PROMPTS[WR.sel],s=getSession('writing')||{state:states.ACTIVE,drafts:{}};
+export const writingSave=()=>{const p=WR.prompts[WR.sel]||WR.prompts[0],s=getSession('writing')||{state:states.ACTIVE,drafts:{}};
   if(!s.drafts)s.drafts={};s.drafts[p.id]={txt:WR.txt,at:Date.now()};
   if(WR.txt.trim())s.state=states.ACTIVE;else if(!Object.values(s.drafts).some(d=>d.txt.trim()))s.state=states.IDLE;
   setSession('writing',s);WR.savedAt=new Date().toLocaleTimeString('vi-VN');WR.ph='saved';
   toast({type:'success',title:'Đã lưu nháp'})};
-export const writingRestore=()=>{const p=PROMPTS[WR.sel],s=getSession('writing');if(s?.drafts?.[p.id]){WR.txt=s.drafts[p.id].txt;WR.savedAt='đã khôi phục';redraw()}};
+export const writingRestore=()=>{const p=WR.prompts[WR.sel]||WR.prompts[0],s=getSession('writing');if(s?.drafts?.[p.id]){WR.txt=s.drafts[p.id].txt;WR.savedAt='đã khôi phục';redraw()}};
 export async function writingClear(){
   if(!WR.txt.trim())return;
   if(await modal({title:'Xóa bài viết?',html:'<p>Nội dung hiện tại sẽ bị xóa và không thể khôi phục. Nháp đã lưu trước đó vẫn còn.</p>',actions:[{t:'Giữ lại',v:'no'},{t:'Xóa',v:'ok',k:'d'}]})==='ok'){WR.txt='';WR.savedAt=null;redraw()}
@@ -236,9 +321,26 @@ export async function writingClear(){
 export const writingDirty=()=>WR.ph==='edit'&&!!WR.txt.trim();
 export const writingSaveGuard=()=>{if(writingDirty())writingSave()};
 
-export function grammarSelect(id){G.sel=id;redraw()}
-export function grammarCategory(v){G.cat=v;redraw()}
-export function grammarQuery(v){G.q=v;const el=ctx.view?.querySelector('#gres');if(el&&G.ready){const q=G.q.trim().toLowerCase(),ls=G.lessons.filter(x=>(G.cat==='Tất cả'||x.category===G.cat)&&(!q||x.title.toLowerCase().includes(q)||(x.summary||'').toLowerCase().includes(q)));el.innerHTML=`<ul class="list">${ls.map(x=>`<li><button class="item" data-act="gsel" data-arg="${esc(x.id)}"><span class="grow wrap"><b>${esc(x.title)}</b><small>${esc(GCAT[x.category]||x.category||'')} · ${esc(x.level||'')}</small></span></button></li>`).join('')}</ul>`}}
-export function grammarDone(){const id=G.sel;if(id){ctx.progress.grammar=ctx.progress.grammar||{};ctx.progress.grammar[id]=Date.now();return id}return null}
-export function roadmapLevel(v){R.level=v;redraw()}
+export function contentStats(){
+  return {
+    listeningDone:Object.keys(ctx.progress?.listeningDone||{}).length,
+    readingDone:Object.keys(ctx.progress?.readingDone||{}).length,
+    grammarDone:Object.keys(ctx.progress?.grammar||{}).length,
+    roadmapDone:Object.keys(ctx.progress?.roadmap||{}).length
+  };
+}
 
+export function contentAiPayload(kind){
+  if(kind==='grammar')return G.lessons.find(l=>l.id===G.sel)||{};
+  if(kind==='listening'){
+    const it=currentListening();if(!it)return {};
+    const q=it.questions?.[L.qi];
+    return {part:it.part,title:it.title,segments:it.segments,question:q?.question,choices:q?.choices};
+  }
+  if(kind==='reading'){
+    const it=currentReading();if(!it)return {};
+    const q=it.questions?.[RD.qi];
+    return {part:it.part,title:it.title,passage:it.passage,documents:it.documents,question:q?.question,choices:q?.choices};
+  }
+  return {};
+}

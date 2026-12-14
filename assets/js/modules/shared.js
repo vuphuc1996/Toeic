@@ -1,7 +1,9 @@
 // Shared screen helpers and partials.
 import {icon} from '../ui/icons.js';
-import {esc,prefs} from '../ui/util.js';
+import {esc} from '../ui/util.js';
 import {toast} from '../ui/toast.js';
+import {modal} from '../ui/dialog.js';
+import {ctx} from './screens.js';
 
 export const head=(t,s,x='')=>`<div class="page-h"><div><h1>${esc(t)}</h1><p class="mut">${esc(s)}</p></div>${x}</div>`;
 export const demo=`<span class="badge">${icon('info',14)} Bản thử nghiệm</span>`;
@@ -45,7 +47,7 @@ export function speakSequence(parts,rate=1,{pauseMs=800,onDone,onErr,lang='en-US
  };
  next();return true;
 }
-export const stopSpeak=()=>{tok++;if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}try{speechSynthesis?.cancel()}catch{}}; 
+export const stopSpeak=()=>{tok++;if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}try{speechSynthesis?.cancel()}catch{}};
 
 export function wordListItem(w,selectedId){
   const s0=w.senses?.[0]||{};
@@ -53,17 +55,65 @@ export function wordListItem(w,selectedId){
 }
 export function detailCard(w){
   const senses=w.senses||[],ex=(w.examples||[]).slice(0,4);
+  const tipText=w.tips||w.tip||'';
   return `<article class="card stack" aria-label="Chi tiết từ: ${esc(w.word)}">
-  <div class="row sp"><div class="grow"><h2 class="wrap">${esc(w.word)}</h2><div class="mut wrap">${esc(w.phonetic?.us||'')} ${w._letter?`· ${esc(w._letter)}`:''}</div></div><span class="badge">${esc(w.cefr_level||'')}</span></div>
+  <div class="row sp"><div class="grow"><h2 class="wrap">${esc(w.word)}</h2><div class="mut wrap">${esc(w.phonetic?.us||'')} ${w.phonetic?.uk?`· UK ${esc(w.phonetic.uk)}`:''} ${w._letter?`· ${esc(w._letter)}`:''}</div></div><span class="badge">${esc(w.cefr_level||'')}</span></div>
   <div class="chips" aria-label="Chủ đề">${(w.topics||[]).map(t=>`<span class="chip" aria-pressed="true" style="cursor:default">${esc(t)}</span>`).join('')}</div>
   <div><h3>Nghĩa</h3>${senses.map(s=>{const en=String(s.definition_en||'').trim(),vi=String(s.meaning_vi||'').trim();return `<div class="stack" style="gap:4px;margin-top:8px"><b class="sm">${esc(posLabel(s.pos))}</b><p class="wrap">${esc(vi)}</p>${en&&en!==vi?`<p class="mut sm wrap">${esc(en)}</p>`:''}</div>`}).join('')||'<p class="mut sm">Chưa có nghĩa trong dữ liệu.</p>'}</div>
   ${ex.length?`<div><h3>Ví dụ</h3>${ex.map(e=>`<div style="margin-top:8px"><p class="wrap">${esc(e.en)}</p><p class="mut sm wrap">${esc(e.vi)}</p></div>`).join('')}</div>`:''}
+  ${tipText?`<div><h3>Mẹo ghi nhớ</h3><p class="wrap sm">${esc(tipText)}</p></div>`:''}
   ${(w.collocations||[]).length?`<div><h3>Cụm từ thường đi kèm</h3><p class="wrap sm">${esc(w.collocations.join(' · '))}</p></div>`:''}
   ${(w.word_family||[]).length?`<div><h3>Họ từ</h3><p class="wrap sm">${esc(w.word_family.join(' · '))}</p></div>`:''}
-  <div class="row"><button class="btn" data-act="speak" data-arg="${esc(w.word)}">${icon('lis',17,'currentColor')} Nghe phát âm</button>${inReview(w.id)?`<span class="badge">Đang trong bộ ôn tập</span>`:''}</div>
+  <div class="row"><button class="btn" data-act="speak" data-arg="${esc(w.word)}">${icon('lis',17,'currentColor')} Nghe phát âm</button>${inReview(w.id)?`<span class="badge" style="background:#e7f5ed;color:var(--ok)">✓ Đang trong bộ ôn tập</span>`:`<button class="btn p" data-act="addrev" data-arg="${esc(w.id)}">+ Thêm vào Ôn tập</button>`}<button class="btn" data-act="ai" data-arg="word">✨ Hỏi Google AI</button></div>
   </article>`;
 }
-import {ctx} from './screens.js';
 const inReview=id=>!!(ctx.progress?.words?.[id]);
-const POS={n:'danh từ',noun:'danh từ',v:'động từ',verb:'động từ',adj:'tính từ',adjective:'tính từ',adv:'trạng từ',adverb:'trạng từ',phr:'cụm từ',prep:'giới từ',preposition:'giới từ',conj:'liên từ'};
+const POS={n:'danh từ',noun:'danh từ',v:'động từ',verb:'động từ',adj:'tính từ',adjective:'tính từ',adv:'trạng từ',adverb:'trạng từ',phr:'cụm từ',phrase:'cụm từ',prep:'giới từ',preposition:'giới từ',conj:'liên từ',conjunction:'liên từ',pron:'đại từ',pronoun:'đại từ',det:'hạn định từ',determiner:'hạn định từ',interj:'thán từ',interjection:'thán từ'};
 export const posLabel=p=>POS[p]||p||'';
+
+export function buildAiPrompt(kind, data={}){
+  if(kind==='word'&&data.word){
+    const s0=data.senses?.[0]||{};
+    const meaning=s0.meaning_vi||data.meaning_vi||'';
+    const def=(s0.definition_en||data.definition_en||'').trim();
+    const ex=data.examples?.[0]?.en||'';
+    return `Hãy giải thích chi tiết từ vựng TOEIC "${data.word}" (${data.phonetic?.us||''}, CEFR ${data.cefr_level||''}).\nNghĩa: ${meaning}${def&&def!==meaning?'\nĐịnh nghĩa EN: '+def:''}${ex?'\nVí dụ: '+ex:''}\nHãy cho thêm 2 collocations hay gặp trong đề TOEIC, bẫy dễ nhầm và 1 câu ví dụ kèm dịch tiếng Việt.`;
+  }
+  if(kind==='grammar'&&data.title){
+    return `Hãy giải thích ngắn gọn chủ điểm ngữ pháp TOEIC "${data.title}" (${data.level||''}).\nCông thức: ${data.formula||'N/A'}\nTóm tắt: ${data.summary||''}\nHãy nêu các dấu hiệu nhận biết nhanh trong TOEIC Part 5 và 2 ví dụ đối chiếu dễ nhầm.`;
+  }
+  if(kind==='listening'&&data.title){
+    const segs=(data.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
+    const q=data.question?`\nCâu hỏi hiện tại: ${data.question}\nCác lựa chọn: ${(data.choices||[]).map((c,i)=>'ABCD'[i]+'. '+c).join(' | ')}`:'';
+    return `Hãy phân tích bài luyện nghe TOEIC (${data.part||''}) "${data.title}".\nTranscript:\n${segs}${q}\nHãy giải thích từ khóa bẫy nghe và ngữ cảnh tình huống công sở.`;
+  }
+  if(kind==='reading'&&data.title){
+    const txt=(data.passage||(data.documents||[]).map(d=>d.text||d.content||'').join('\n\n')).slice(0,1200);
+    const q=data.question?`\nCâu hỏi hiện tại: ${data.question}\nCác lựa chọn: ${(data.choices||[]).map((c,i)=>'ABCD'[i]+'. '+c).join(' | ')}`:'';
+    return `Hãy phân tích bài đọc TOEIC (${data.part||''}) "${data.title}".\nNội dung trích dẫn:\n${txt}${q}\nHãy chỉ ra câu chứa thông tin trả lời, từ đồng nghĩa/paraphrase và giải thích chi tiết.`;
+  }
+  if(kind==='mocktest'&&data.sentence){
+    const ch=(data.choices||[]).map((c,i)=>'ABCD'[i]+'. '+c).join(' | ');
+    const ansInfo=data.review&&data.answerIndex!==undefined?`\nĐáp án đúng: ${'ABCD'[data.answerIndex]} (${data.choices?.[data.answerIndex]||''})\nGiải thích gốc: ${data.explanation||''}`:'\n(Đang làm bài: chỉ gợi ý phương pháp phân tích ngữ pháp/từ loại, chưa chốt đáp án.)';
+    return `Hãy phân tích câu hỏi TOEIC:\n"${data.sentence}"\nLựa chọn: ${ch}${ansInfo}`;
+  }
+  return 'Tôi đang ôn luyện TOEIC (Từ vựng, Ngữ pháp, Nghe hiểu, Đọc hiểu). Hãy đóng vai trợ giảng TOEIC và hỏi tôi muốn luyện kỹ năng nào hôm nay.';
+}
+
+export async function openGoogleAiHandoff(prompt, title='Chuyển ngữ cảnh sang Google AI'){
+  const url='https://gemini.google.com/app?q='+encodeURIComponent(String(prompt||'').slice(0,1500));
+  const v=await modal({
+    title,
+    html:`<p class="mut sm">Prompt đã được tạo theo ngữ cảnh học tập hiện tại (không gửi dữ liệu tự động nếu bạn chưa bấm mở).</p>
+    <textarea id="ai-prompt-box" class="field" readonly style="min-height:150px;margin-top:8px">${esc(prompt)}</textarea>
+    <div class="row" style="margin-top:10px">
+      <a class="btn p" href="${esc(url)}" target="_blank" rel="noopener noreferrer" data-v="open">Mở Google AI (Gemini) ↗</a>
+    </div>`,
+    actions:[{t:'Sao chép prompt',v:'copy'},{t:'Đóng',v:'cancel'}]
+  });
+  if(v==='copy'){
+    try{await navigator.clipboard?.writeText(prompt);toast({type:'success',title:'Đã sao chép prompt'})}
+    catch{toast({type:'info',title:'Hãy sao chép thủ công',msg:'Trình duyệt chưa cấp quyền clipboard.'})}
+  }
+  return {url,prompt};
+}

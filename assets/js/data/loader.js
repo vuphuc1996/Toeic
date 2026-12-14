@@ -12,10 +12,19 @@ async function cached(path,small){
 }
 export const loadJSON=(path,small=false)=>cached(path,small);
 export const manifest=()=>loadJSON('data/manifest.json',true);
+export const letterList=m=>Array.isArray(m?.letters)?m.letters.map(l=>typeof l==='string'?l:l.letter):Object.keys(m?.letters||{});
 export const categories=()=>loadJSON('data/categories.json',true);
 export const letterWords=async letter=>(await loadJSON(`data/vocabulary/${letter}.json`)).words;
 export const grammarLessons=async()=>(await loadJSON('data/grammar/lessons.json',true)).lessons;
 export const listeningLibrary=async()=>(await loadJSON('data/listening/listening-library.json',true)).listening;
 export const readingLibrary=async()=>(await loadJSON('data/readings/reading-library.json',true)).readings;
+export const readingLibraryActive=async()=>(await readingLibrary()).filter(r=>r?.editorialStatus!=='archived-reading-part5');
 export const practicePart5=async()=>(await loadJSON('data/practice/part5-sentence-completion.json',true)).questions;
+export const practicePart5Active=async()=>(await practicePart5()).filter(q=>q?.editorialStatus!=='archived-duplicate');
 export const robotLibrary=()=>loadJSON('data/robot/robot-library.json',true);
+export const irregularVerbs=async()=>(await loadJSON('data/verbs/irregular-verbs.json',true)).verbs||[];
+export const speakingBank=async()=>(await loadJSON('data/ielts/speaking-bank.json',true)).sets||[];
+export const writingPrompts=async()=>(await loadJSON('data/ielts/writing-prompts.json',true)).prompts||[];
+export const placementDiagnostic=()=>loadJSON('data/learning-path/placement-diagnostic.json',true);
+export const relatedTerms=async()=>(await loadJSON('data/related-terms.json',true)).terms||[];
+export const academicVocab=async()=>(await loadJSON('data/ielts/academic-vocab-c1-c2.json',true)).words||[];

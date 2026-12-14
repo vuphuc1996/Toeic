@@ -70,6 +70,8 @@ body{
 }
 .hdr h2{font-size:.96rem;font-weight:650;letter-spacing:-.01em}
 .hdr>.btn{
+  min-width:44px;
+  min-height:44px;
   border-color:transparent;
   background:transparent;
   color:#60718b;
@@ -233,7 +235,7 @@ body{
 }
 @media(max-width:379.98px){
   .hdr{gap:5px}
-  .hdr>.btn{min-width:40px;width:40px}
+  .hdr>.btn{min-width:44px;min-height:44px;width:auto}
   .page-h h1{font-size:1.42rem}
   .card{padding:14px}
 }

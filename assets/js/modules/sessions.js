@@ -1,11 +1,52 @@
 // Session persistence on IndexedDB: one object per workflow, state machine idle/active/paused/saved/completed.
 import {loadSessions,saveSessions} from '../data/store.js';
 export const states={IDLE:'idle',ACTIVE:'active',PAUSED:'paused',SAVED:'saved',COMPLETED:'completed'};
-let cache=null,writeT=null;
-const flush=()=>{writeT=null;saveSessions(cache)};
-export async function initSessions(){cache=await loadSessions();return cache}
+const MIRROR_KEY='tw.sessions.mirror.v1',PENDING_KEY='tw.sessions.pending.v1';
+let cache=null,seq=0,writing=Promise.resolve();
+function readLS(k){try{return typeof localStorage!=='undefined'?localStorage.getItem(k):null}catch{return null}}
+function writeLS(k,v){try{if(typeof localStorage!=='undefined')localStorage.setItem(k,v)}catch{}}
+function delLS(k){try{if(typeof localStorage!=='undefined')localStorage.removeItem(k)}catch{}}
+function syncMirror(){
+  writeLS(MIRROR_KEY,JSON.stringify(cache||{}));
+  writeLS(PENDING_KEY,'1');
+}
+function queueWrite(){
+  const mySeq=++seq;
+  const snap=JSON.parse(JSON.stringify(cache||{}));
+  writing=writing.then(()=>saveSessions(snap)).then(()=>{
+    if(mySeq===seq)delLS(PENDING_KEY);
+  }).catch(e=>console.warn('session save failed',e));
+  return writing;
+}
+export function clearSessionMirror(){delLS(PENDING_KEY);delLS(MIRROR_KEY)}
+export async function initSessions(){
+  const idbData=await loadSessions();
+  if(readLS(PENDING_KEY)==='1'){
+    const raw=readLS(MIRROR_KEY);
+    if(raw){
+      try{
+        const m=JSON.parse(raw);
+        if(m&&typeof m==='object'&&!Array.isArray(m)){
+          cache=m;
+          queueWrite();
+          return cache;
+        }
+      }catch{}
+    }
+  }
+  cache=idbData;
+  return cache;
+}
 export function getSessions(){return cache||{}}
 export function getSession(k){return cache?.[k]||null}
-export function setSession(k,v){cache=cache||{};cache[k]=v;if(writeT)clearTimeout(writeT);writeT=setTimeout(flush,150)}
-export function clearSession(k){if(cache)delete cache[k];if(writeT)clearTimeout(writeT);writeT=setTimeout(flush,150)}
-export async function flushSessions(){if(writeT){clearTimeout(writeT);writeT=null;await saveSessions(cache)}}
+export function setSession(k,v){cache=cache||{};cache[k]=v;syncMirror();queueWrite()}
+export function clearSession(k){if(cache)delete cache[k];syncMirror();queueWrite()}
+export async function flushSessions(){
+  const mySeq=++seq;
+  const snap=JSON.parse(JSON.stringify(cache||{}));
+  await (writing=writing.then(()=>saveSessions(snap)));
+  if(mySeq===seq)delLS(PENDING_KEY);
+}
+if(typeof addEventListener==='function'){
+  addEventListener('pagehide',()=>{if(readLS(PENDING_KEY)==='1')flushSessions().catch(()=>{})});
+}

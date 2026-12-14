@@ -1,18 +1,26 @@
-// Learning sessions: Flashcards (exactly 10 new words), Spaced Repetition Review, Mock Test.
-// Session state machine: idle → active → paused/saved → completed. Persisted via sessions.js.
+// Learning sessions: Flashcards (strictly 10 words), Spaced Repetition Review, Mock Test (Part 5 & TOEIC L&R 40/100/200).
+// Session state machine: idle -> active -> paused/saved -> completed. Persisted via sessions.js.
 import {reg} from '../router.js';
 import {icon} from '../ui/icons.js';
 import {esc} from '../ui/util.js';
 import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
-import {getSession,setSession,clearSession,states} from './sessions.js';
-import {flashcardsPool,reviewQueue,recordAnswer,markSeen,logMinutes,wordById} from '../data/progress.js';
-import {head,bar,speakWord,stopSpeak,empty} from './shared.js';
+import {getSession,setSession,states} from './sessions.js';
+import {flashcardsPool,reviewQueue,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
+import {categories,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
+import {head,chips,bar,speakWord,stopSpeak,empty,badData} from './shared.js';
 import {ctx,redraw} from './screens.js';
 
-/* ================= Flashcards — always exactly 10 words per session ================= */
+/* ================= Flashcards — always 10 words per session ================= */
+const FC_CEFR=['Tất cả','A1','A2','B1','B2','C1'];
+const F_OPT={topic:'Tất cả',cefr:'Tất cả',topics:null};
 function flDefault(){return {state:states.IDLE,ids:[],i:0,flip:false,answers:{},startedAt:0}}
 function fl(){return getSession('flashcards')||flDefault()}
+async function ensureFcTopics(){
+  if(F_OPT.topics)return F_OPT.topics;
+  try{const c=await categories();F_OPT.topics=['Tất cả',...(c.categories||[]).map(x=>x.id)]}catch{F_OPT.topics=['Tất cả']}
+  return F_OPT.topics;
+}
 
 reg('flashcards',{title:'Flashcards',render:()=>{
   const f=fl(),total=f.ids.length||10;
@@ -20,19 +28,22 @@ reg('flashcards',{title:'Flashcards',render:()=>{
   if(f.state===states.COMPLETED){
     body=`<div class="card stack"><span class="badge">PHIÊN ĐÃ HOÀN TẤT</span><h3>Bạn đã xem hết ${f.ids.length} thẻ</h3><p class="mut sm">Từ đã được ghi vào bộ ôn tập. Quay lại sau để ôn theo lịch ngắt quãng.</p><div class="row"><button class="btn p" data-act="fstart">Học 10 từ mới</button><a class="btn" href="#/review">Mở Ôn tập</a></div></div>`;
   }else if(f.state===states.IDLE){
-    body=`<div class="card stack"><span class="badge">PHIÊN 10 TỪ</span><h3>Sẵn sàng học 10 từ mới?</h3><p class="mut">Mỗi phiên có đúng 10 từ lấy từ kho từ vựng. Khi kho còn ít từ chưa học, phiên sẽ ngắn hơn theo số từ thực tế. Bạn có thể dừng và quay lại đúng thẻ đang học.</p><div class="row"><button class="btn p" data-act="fstart">Bắt đầu phiên</button><a class="btn" href="#/dictionary">Chọn từ trong Từ điển</a></div></div>`;
+    body=`<div class="card stack"><span class="badge">PHIÊN 10 TỪ</span><h3>Sẵn sàng học 10 từ mới?</h3><p class="mut">Mỗi phiên có đúng 10 từ lấy từ kho từ vựng. Bạn có thể lọc theo trình độ CEFR hoặc chủ đề.</p>
+    <div><div class="sm mut" style="margin-bottom:6px">Trình độ CEFR</div>${chips('CEFR Flashcard',FC_CEFR,F_OPT.cefr,'fcefr')}</div>
+    <div class="row"><button class="btn p" data-act="fstart">Bắt đầu phiên</button><a class="btn" href="#/dictionary">Chọn từ trong Từ điển</a></div></div>`;
   }else{
     const w=f.words?.[f.i];
-    if(!w){body=empty('Phiên không còn từ nào','Hãy bắt đầu một phiên mới.',['<div><button class="btn p" data-act="fstart">Bắt đầu phiên mới</button></div>'].join(''))}
+    if(!w){body=empty('Phiên không còn từ nào','Hãy bắt đầu một phiên mới.','<div><button class="btn p" data-act="fstart">Bắt đầu phiên mới</button></div>')}
     else{
-      const meaning=w.meaning||w.senses?.[0]?.meaning_vi||'',def=w.definition||w.senses?.[0]?.definition_en||'',phon=w.phonetic?.us||w.phonetic||'';
+      const meaning=w.meaning||w.senses?.[0]?.meaning_vi||'',rawDef=w.definition||w.senses?.[0]?.definition_en||'',def=(rawDef.trim()!==meaning.trim()?rawDef:'');
+      const phon=w.phonetic?.us||w.phonetic||'',ex=w.examples?.[0],tip=w.tips||w.tip||'';
       body=`<div class="stack" style="max-width:640px;margin:auto">
       <div class="row sp sm"><b>Thẻ ${f.i+1} / ${total}</b><span class="mut">${f.flip?'Mặt sau':'Mặt trước · chưa hiện nghĩa'}</span></div>
       ${bar((f.i+1)/total*100,'Tiến độ phiên')}
       <button class="fc ${f.flip?'back':''}" data-act="flip" aria-label="Thẻ ${esc(w.word)}. ${f.flip?'Đang hiện nghĩa':'Nhấn để lật'}">
         <div class="stack wrap" style="gap:6px;align-items:center">${f.flip
-          ?`<b class="sm">${esc(meaning)}</b><span class="mut sm wrap">${esc(def)}</span>`
-          :`<b>${esc(w.word)}</b><span class="mut">${esc(phon)}</span>`}</div>
+          ?`<b class="sm">${esc(meaning)}</b>${def?`<span class="mut sm wrap">${esc(def)}</span>`:''}${ex?`<span class="sm wrap" style="margin-top:6px">“${esc(ex.en)}”</span><span class="mut sm wrap">${esc(ex.vi||'')}</span>`:''}${tip?`<span class="badge" style="margin-top:4px">${esc(tip)}</span>`:''}`
+          :`<b>${esc(w.word)}</b><span class="mut">${esc(phon)}</span><span class="badge">${esc(w.cefr_level||'')}</span>`}</div>
       </button>
       <div class="row"><button class="btn" data-act="speak" data-arg="${esc(w.word)}">${icon('lis',17,'currentColor')} Nghe</button><button class="btn" data-act="flip">Lật thẻ</button><button class="btn p" data-act="fnext" style="margin-left:auto">${f.i<total-1?'Thẻ tiếp →':'Hoàn thành'}</button></div>
     </div>`;
@@ -41,21 +52,26 @@ reg('flashcards',{title:'Flashcards',render:()=>{
   return `${head('Flashcards','Học theo phiên đúng 10 từ · tách biệt với Ôn tập ngắt quãng.')}${body}`;
 }});
 
+export function flashTopic(v){F_OPT.topic=v;redraw()}
+export function flashCefr(v){F_OPT.cefr=v;redraw()}
 export async function flashStart(){
   stopSpeak();
+  await ensureFcTopics();
   const f=flDefault();
   toast({type:'info',title:'Đang tạo phiên',msg:'Chọn 10 từ từ kho từ vựng…'});
-  const ids=await flashcardsPool(ctx.progress);
+  const ids=await flashcardsPool(ctx.progress,{topic:F_OPT.topic,cefr:F_OPT.cefr});
   if(!ids.length)return toast({type:'warning',title:'Chưa có từ nào',msg:'Kho từ vựng chưa tải được. Hãy thử lại.'});
-  f.ids=ids;f.state=states.ACTIVE;f.startedAt=Date.now();
-  f.words=await Promise.all(ids.map(id=>wordById(id)));
+  f.ids=ids.slice(0,10);f.state=states.ACTIVE;f.startedAt=Date.now();
+  f.words=await Promise.all(f.ids.map(id=>wordById(id)));
   setSession('flashcards',f);redraw();
 }
 export function flashFlip(){const f=fl();f.flip=!f.flip;setSession('flashcards',f);redraw()}
 export async function flashNext(){
   const f=fl();stopSpeak();
-  markSeen(ctx.progress,f.ids[f.i]);
-  f.answers[f.ids[f.i]]=f.flip?1:0;
+  if(f.ids[f.i]){
+    markSeen(ctx.progress,f.ids[f.i]);
+    f.answers[f.ids[f.i]]=f.flip?1:0;
+  }
   if(f.i<f.ids.length-1){f.i++;f.flip=false;setSession('flashcards',f)}
   else{f.state=states.COMPLETED;setSession('flashcards',f);logMinutes(ctx.progress,5);toast({type:'success',title:'Hoàn thành phiên',msg:'Bạn đã xem '+f.ids.length+' thẻ.'})}
   redraw();
@@ -78,15 +94,18 @@ reg('review',{title:'Ôn tập ngắt quãng',render:()=>{
     body=`<div class="card tint stack"><h3>Đến lúc ôn từ vựng</h3><p class="mut">${due?`${due} từ đang đến hạn · lịch ôn theo thuật toán ngắt quãng.`:'Chưa có từ nào đến hạn. Hãy học Flashcards trước — từ mới sẽ vào lịch ôn tự động.'}</p><div>${due?`<button class="btn p" data-act="rstart">Bắt đầu phiên ôn</button>`:`<a class="btn p" href="#/flashcards">Học từ mới</a>`}</div></div>`;
   }else{
     const w=r.queue[r.i];
-    if(!w)body=empty('Phiên ôn trống','Không có từ nào trong hàng đợi.',['<div><button class="btn" data-act="rdone">Kết thúc</button></div>'].join(''));
-    else body=`<div class="card stack" style="max-width:640px">
+    if(!w)body=empty('Phiên ôn trống','Không có từ nào trong hàng đợi.','<div><button class="btn" data-act="rdone">Kết thúc</button></div>');
+    else{
+      const def=w.definition&&w.definition.trim()!==(w.meaning||'').trim()?w.definition:'';
+      body=`<div class="card stack" style="max-width:640px">
       <div class="row sp sm"><b>Từ ${r.i+1} / ${r.queue.length}</b><span class="mut">${esc(w.cefr||'')}</span></div>
       ${bar((r.i+1)/r.queue.length*100,'Tiến độ ôn')}
-      <div class="wrap"><h2>${esc(w.word)}</h2><p class="mut">${esc(w.phonetic||'')}</p></div>
-      ${r.rev?`<div class="card tint"><b class="wrap">${esc(w.meaning||'')}</b><p class="mut sm wrap">${esc(w.definition||'')}</p></div>
+      <div class="row sp"><div class="wrap"><h2>${esc(w.word)}</h2><p class="mut">${esc(w.phonetic||'')}</p></div><button class="btn sm" data-act="speak" data-arg="${esc(w.word)}">${icon('lis',17,'currentColor')} Nghe</button></div>
+      ${r.rev?`<div class="card tint stack" style="gap:6px"><b class="wrap">${esc(w.meaning||'')}</b>${def?`<p class="mut sm wrap">${esc(def)}</p>`:''}${w.example?`<p class="sm wrap">“${esc(w.example.en)}” — <span class="mut">${esc(w.example.vi||'')}</span></p>`:''}</div>
       <div class="row">${['Chưa nhớ','Hơi nhớ','Đã nhớ'].map((x,q)=>`<button class="btn ${q===2?'p':''}" data-act="rnext" data-arg="${q}">${x}</button>`).join('')}</div>`
       :`<p class="mut">Hãy thử tự nhớ nghĩa trước khi mở đáp án.</p><div><button class="btn p" data-act="rrev">Xem đáp án</button></div>`}
     </div>`;
+    }
   }
   return `${head('Ôn tập ngắt quãng','Ôn lại từ đến hạn theo lịch · lưu lịch sử từng lần trả lời.')}${body}`;
 }});
@@ -112,50 +131,147 @@ export async function reviewNext(q){
   else{r.state=states.COMPLETED;setSession('review',r);logMinutes(ctx.progress,4);toast({type:'success',title:'Hoàn thành phiên ôn',msg:'Lịch ôn đã được cập nhật.'})}
   redraw();
 }
+export function reviewDone(){const r=rv();r.state=states.COMPLETED;setSession('review',r);redraw()}
 export function reviewPause(){const r=rv();if(r.state===states.ACTIVE){r.state=states.PAUSED;setSession('review',r)}}
 export function reviewSave(){const r=rv();if(r.state===states.ACTIVE){r.state=states.SAVED;setSession('review',r)}}
 
-/* ================= Mock Test — real Part 5 bank (80 questions) ================= */
-const MK_SIZE=20;
-function mkDefault(){return {state:states.IDLE,ph:'answer',cur:0,ans:{},marked:{},startedAt:0,elapsed:0}}
+/* ================= Mock Test — Part 5 + TOEIC L&R 40/100/200 ================= */
+const MK_MODES=[
+  {id:'part5',label:'Part 5 Ngẫu nhiên (20 câu)'},
+  {id:'wrong',label:'Ôn câu từng sai'},
+  {id:'lr40',label:'TOEIC L&R Rút gọn (40 câu)'},
+  {id:'lr100',label:'TOEIC L&R Trung bình (100 câu)'},
+  {id:'lr200',label:'TOEIC L&R Đầy đủ (200 câu)'}
+];
+const shuffle=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+function mkDefault(){return {state:states.IDLE,mode:'part5',ph:'answer',cur:0,ans:{},marked:{},qids:[],perms:[],startedAt:0,elapsed:0,limit:20}}
+function permFor(q,m,idx){const n=(q?.choices||[]).length,p=m?.perms?.[idx];return Array.isArray(p)&&p.length===n?p:Array.from({length:n},(_,i)=>i)}
 const mk=()=>getSession('mocktest')||mkDefault();
 
+function estScore(correct,total){
+  if(!total)return 10;
+  const raw=Math.round((correct/total)*495/5)*5;
+  return Math.max(5,Math.min(495,raw));
+}
+
 reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
-  const m=mk(),qs=ctx.p5||[],total=m.limit||qs.length;
-  if(!qs.length)return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.')}${empty('Đang nạp ngân hàng câu hỏi…','Nếu không mở được, hãy kiểm tra kết nối hoặc thử lại.','<button class="btn p" data-act="mreload">Tải lại</button>')}`;
-  const rev=m.ph==='review',good=qs.filter((q,i)=>m.ans[i]===q.answerIndex).length;
+  const m=mk(),qs=ctx.p5||[],total=Math.min(m.limit||qs.length,qs.length);
+  const modeLabel=(MK_MODES.find(x=>x.id===m.mode)||MK_MODES[0]).label;
+  if(m.err)return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.')}${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}${badData('Không tải được ngân hàng câu hỏi.',m.err)}`;
+  if(!qs.length)return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.')}${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}${empty('Chưa có câu hỏi phù hợp','Nếu không mở được hoặc mục câu sai đang trống, hãy thử chọn chế độ khác hoặc tải lại.','<button class="btn p" data-act="mreload">Tải lại</button>')}`;
+  const rev=m.ph==='review',slice=qs.slice(0,total),good=slice.filter((q,i)=>m.ans[i]===q.answerIndex).length;
   if(m.state===states.COMPLETED&&rev){
-    return `${head('Đáp án và giải thích',`Đúng ${good}/${total} · tỷ lệ đúng không phải điểm TOEIC quy đổi.`)}
+    const isLR=String(m.mode).startsWith('lr');
+    const lQs=slice.filter(q=>q._sec==='L'),rQs=slice.filter(q=>q._sec==='R');
+    const lGood=slice.filter((q,i)=>q._sec==='L'&&m.ans[i]===q.answerIndex).length;
+    const rGood=slice.filter((q,i)=>q._sec==='R'&&m.ans[i]===q.answerIndex).length;
+    const estTotal=isLR?(estScore(lGood,lQs.length)+estScore(rGood,rQs.length)):null;
+    const curQ=slice[m.cur]||slice[0];
+    return `${head('Đáp án và giải thích',isLR?`Đúng ${good}/${total} · Ước lượng tham khảo: ${estTotal}/990 (L: ${estScore(lGood,lQs.length)} · R: ${estScore(rGood,rQs.length)}).`:`Đúng ${good}/${total} · tỷ lệ đúng không phải điểm TOEIC quy đổi.`)}
     <div class="grid split"><section class="card q">
-      <div class="sm mut">Câu ${m.cur+1} / ${total}</div><h3 class="wrap">${esc(qs[m.cur].sentence)}</h3>
-      ${qs[m.cur].choices.map((o,i)=>`<button class="opt ${i===qs[m.cur].answerIndex?'ok':i===m.ans[m.cur]?'bad':''}" disabled aria-pressed="${m.ans[m.cur]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===qs[m.cur].answerIndex?' ✓ Đáp án đúng':''}</span></button>`).join('')}
-      <div class="card tint sm"><b>Giải thích</b> ${esc(qs[m.cur].explanation||'')}</div>
-      <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button></div>
-    </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="qmap">${qMap(m,qs,total,rev)}</div><button class="btn" data-act="mreset">Làm bài mới</button></section></div>`;
+      <div class="sm mut">Câu ${m.cur+1} / ${total} ${curQ._part?`· ${esc(curQ._part)}`:''}</div>
+      ${curQ._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(curQ._context)}</p>`:''}
+      <h3 class="wrap">${esc(curQ.sentence||curQ.question||'')}</h3>
+      ${permFor(curQ,m,m.cur).map((oi,di)=>`<button class="opt ${oi===curQ.answerIndex?'ok':oi===m.ans[m.cur]?'bad':''}" disabled aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(curQ.choices[oi])}${oi===curQ.answerIndex?' ✓ Đáp án đúng':''}</span></button>`).join('')}
+      <div class="card tint sm"><b>Giải thích</b> ${esc(curQ.explanation||'')}</div>
+      <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button></div>
+    </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="qmap">${qMap(m,slice,total,rev)}</div><button class="btn" data-act="mreset">Làm bài mới</button></section></div>`;
   }
   if(m.ph==='summary'){
     const nAns=Object.keys(m.ans).length;
     return `${head('Tóm tắt bài làm','Chưa mở đáp án và giải thích.')}<div class="card stack"><h3>Đã trả lời ${nAns} / ${total} câu</h3><p class="mut">${total-nAns?`Còn ${total-nAns} câu chưa làm sẽ tính là chưa đúng.`:'Bạn đã trả lời tất cả các câu.'}</p><p class="sm mut">Sau khi xác nhận, bạn không thể sửa câu trả lời.</p><div class="row"><button class="btn" data-act="mback">← Quay lại làm bài</button><button class="btn p" data-act="mconfirm">Xác nhận &amp; xem đáp án</button></div></div>`;
   }
-  const q=qs[m.cur],nAns=Object.keys(m.ans).length;
-  return `${head('Thi thử TOEIC · Part 5',`Đã trả lời ${nAns}/${total} · đáp án chỉ hiện sau khi bạn nộp và xác nhận.`)}
+  const q=slice[Math.min(m.cur,total-1)],nAns=Object.keys(m.ans).length;
+  return `${head('Thi thử TOEIC',`Đã trả lời ${nAns}/${total} · đáp án chỉ hiện sau khi bạn nộp và xác nhận.`)}
+  <div class="stack">
+  ${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}
   <div class="grid split"><section class="card q">
-    <div class="sm mut">Câu ${m.cur+1} / ${total} ${m.marked[m.cur]?'· <span class="badge">Đánh dấu xem lại</span>':''}</div>
-    <h3 class="wrap">${esc(q.sentence)}</h3>
-    ${q.choices.map((o,i)=>`<button class="opt ${m.ans[m.cur]===i?'sel':''}" data-act="ans" data-arg="${i}" aria-pressed="${m.ans[m.cur]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}</span></button>`).join('')}
-    <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn ${m.marked[m.cur]?'p':''}" data-act="mmark" style="margin-left:auto">${m.marked[m.cur]?'Bỏ đánh dấu':'Đánh dấu xem lại'}</button></div>
-  </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="qmap">${qMap(m,qs,total,false)}</div><div class="stack" style="gap:8px"><button class="btn p" data-act="msubmit">Nộp bài</button><span class="sm mut">Câu đã trả lời ${nAns} · đánh dấu ${Object.keys(m.marked).length}</span></div></section></div>`;
+    <div class="sm mut">Câu ${m.cur+1} / ${total} ${q._part?`· ${esc(q._part)}`:''} ${m.marked[m.cur]?'· <span class="badge">Đánh dấu xem lại</span>':''}</div>
+    ${q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:''}
+    <h3 class="wrap">${esc(q.sentence||q.question||'')}</h3>
+    ${permFor(q,m,m.cur).map((oi,di)=>`<button class="opt ${m.ans[m.cur]===oi?'sel':''}" data-act="ans" data-arg="${di}" aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(q.choices[oi])}</span></button>`).join('')}
+    <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button><button class="btn ${m.marked[m.cur]?'p':''}" data-act="mmark" style="margin-left:auto">${m.marked[m.cur]?'Bỏ đánh dấu':'Đánh dấu xem lại'}</button></div>
+  </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="qmap">${qMap(m,slice,total,false)}</div><div class="stack" style="gap:8px"><button class="btn p" data-act="msubmit">Nộp bài</button><span class="sm mut">Câu đã trả lời ${nAns} · đánh dấu ${Object.keys(m.marked).length}</span></div></section></div></div>`;
 }});
 const qMap=(m,qs,total,rev)=>qs.slice(0,total).map((q,i)=>`<button class="chip ${i in m.ans?'done':''} ${m.marked[i]&&!rev?'mk':''}" data-act="goq" data-arg="${i}" aria-pressed="${i===m.cur}" aria-label="Câu ${i+1}${i in m.ans?', đã trả lời':''}${m.marked[i]?', đánh dấu xem lại':''}">${i+1}</button>`).join('');
 
-export async function mockReload(){
-  const m=mkDefault();
-  try{const {practicePart5}=await import('../data/loader.js');const bank=await practicePart5();const excluded=new Set(['p5-sc-688','p5-sc-1403','p5-sc-706',...Array.from({length:100},(_,i)=>'p5-sc-'+(1251+i))]);const seen=new Set();ctx.p5=bank.filter(q=>!excluded.has(q.id)&&['approved','verified'].includes(q.editorialStatus)&&q.mockEligible!==false&&!seen.has(q.sentence.trim().toLowerCase())&&seen.add(q.sentence.trim().toLowerCase())).map(q=>q.id==='p5-sc-1372'?{...q,answerIndex:0}:q)}catch{ctx.p5=[]}
-  m.limit=Math.min(MK_SIZE,(ctx.p5||[]).length);
+async function buildMockPool(mode){
+  const p5=await practicePart5Active();
+  const cleanP5=p5.filter(q=>['approved','verified'].includes(q.editorialStatus)&&q.mockEligible!==false);
+  if(mode==='wrong'){
+    const wrongIds=new Set(Object.keys(ctx.progress?.p5Wrong||{}));
+    return shuffle(cleanP5.filter(q=>wrongIds.has(q.id))).slice(0,20);
+  }
+  if(mode==='lr40'||mode==='lr100'||mode==='lr200'){
+    const target=mode==='lr40'?40:mode==='lr100'?100:200;
+    const half=target/2;
+    const [lis,rds]=await Promise.all([listeningLibrary(),readingLibraryActive()]);
+    const lPool=[];
+    for(const it of lis){
+      const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
+      for(const q of (it.questions||[])){
+        if(q.mockEligible===false)continue;
+        lPool.push({...q,_sec:'L',_part:it.part,_context:ctxTxt});
+      }
+    }
+    const rPool=[];
+    for(const q of cleanP5)rPool.push({...q,_sec:'R',_part:'Part 5'});
+    for(const it of rds){
+      const ctxTxt=it.passage||(it.documents||[]).map(d=>d.text||d.content||'').join('\n\n');
+      for(const q of (it.questions||[])){
+        rPool.push({...q,_sec:'R',_part:it.part||'Part 7',_context:ctxTxt});
+      }
+    }
+    return [...shuffle(lPool).slice(0,half),...shuffle(rPool).slice(0,half)];
+  }
+  return shuffle(cleanP5).slice(0,20);
+}
+
+function makePerms(qs){return qs.map(q=>shuffle(Array.from({length:(q.choices||[]).length},(_,i)=>i)))}
+export async function mockMode(label){
+  const found=MK_MODES.find(x=>x.label===label||x.id===label);
+  const mode=found?found.id:'part5';
+  const m=mkDefault();m.mode=mode;m.err=null;
+  try{
+    ctx.p5=await buildMockPool(mode);
+    m.qids=ctx.p5.map(q=>q.id||'');
+    m.perms=makePerms(ctx.p5);
+  }catch(e){ctx.p5=[];m.err=String(e?.message||e)}
+  m.limit=ctx.p5.length;
   setSession('mocktest',m);redraw();
 }
-export function mockStart(){const m=mkDefault();m.limit=Math.min(MK_SIZE,(ctx.p5||[]).length);m.state=states.ACTIVE;m.startedAt=Date.now();setSession('mocktest',m);redraw()}
-export function mockAns(a){const m=mk();m.ans[m.cur]=+a;m.state=states.ACTIVE;setSession('mocktest',m);redraw()}
+async function restoreMockPool(saved){
+  const [p5,lis,rds]=await Promise.all([
+    practicePart5Active(),
+    String(saved.mode).startsWith('lr')?listeningLibrary():Promise.resolve([]),
+    String(saved.mode).startsWith('lr')?readingLibraryActive():Promise.resolve([])
+  ]);
+  const byId=new Map();
+  for(const q of p5)if(q.id)byId.set(q.id,{...q,_sec:'R',_part:'Part 5'});
+  for(const it of lis){
+    const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
+    for(const q of (it.questions||[]))if(q.id)byId.set(q.id,{...q,_sec:'L',_part:it.part,_context:ctxTxt});
+  }
+  for(const it of rds){
+    const ctxTxt=it.passage||(it.documents||[]).map(d=>d.text||d.content||'').join('\n\n');
+    for(const q of (it.questions||[]))if(q.id)byId.set(q.id,{...q,_sec:'R',_part:it.part||'Part 7',_context:ctxTxt});
+  }
+  const restored=saved.qids.map(id=>byId.get(id)).filter(Boolean);
+  return restored.length===saved.qids.length?restored:null;
+}
+export async function mockReload(){
+  const saved=getSession('mocktest');
+  if(saved&&saved.state!==states.IDLE&&Array.isArray(saved.qids)&&saved.qids.length&&Array.isArray(saved.perms)&&saved.perms.length===saved.qids.length){
+    try{
+      const restored=await restoreMockPool(saved);
+      if(restored){ctx.p5=restored;redraw();return}
+    }catch{}
+  }
+  const curMode=mk().mode||'part5';
+  await mockMode(curMode);
+}
+export function mockStart(){const prev=mk(),m=mkDefault();m.mode=prev.mode||'part5';m.qids=prev.qids?.length?prev.qids:(ctx.p5||[]).map(q=>q.id||'');m.perms=prev.perms?.length?prev.perms:makePerms(ctx.p5||[]);m.limit=(ctx.p5||[]).length;m.state=states.ACTIVE;m.startedAt=Date.now();setSession('mocktest',m);redraw()}
+export function mockAns(a){const m=mk(),q=(ctx.p5||[])[m.cur],perm=permFor(q,m,m.cur);m.ans[m.cur]=perm[+a];m.state=states.ACTIVE;setSession('mocktest',m);redraw()}
 export const mockGo=i=>{const m=mk();m.cur=+i;setSession('mocktest',m);redraw()};
 export const mockPrev=()=>{const m=mk();m.cur=Math.max(0,m.cur-1);setSession('mocktest',m);redraw()};
 export const mockNext=()=>{const m=mk();m.cur=Math.min((m.limit||20)-1,m.cur+1);setSession('mocktest',m);redraw()};
@@ -164,10 +280,39 @@ export function mockSubmit(){const m=mk();m.ph='summary';setSession('mocktest',m
 export function mockBack(){const m=mk();m.ph='answer';setSession('mocktest',m);redraw()}
 export async function mockConfirm(){
   if(await modal({title:'Mở đáp án?',html:'<p>Sau khi xác nhận, bạn không thể sửa câu trả lời.</p>',actions:[{t:'Quay lại',v:'no'},{t:'Xác nhận',v:'ok',k:'p'}]})==='ok'){
-    const m=mk();m.ph='review';m.cur=0;m.state=states.COMPLETED;setSession('mocktest',m);redraw();
+    const m=mk(),qs=(ctx.p5||[]).slice(0,m.limit||20);
+    const nextProgress=JSON.parse(JSON.stringify(ctx.progress||{}));
+    nextProgress.p5Wrong=nextProgress.p5Wrong||{};
+    let good=0;
+    qs.forEach((q,i)=>{
+      if(m.ans[i]===q.answerIndex){good++;if(q.id&&nextProgress.p5Wrong[q.id])delete nextProgress.p5Wrong[q.id]}
+      else if(q.id&&m.ans[i]!==undefined){nextProgress.p5Wrong[q.id]=Date.now()}
+    });
+    nextProgress.mockHistory=nextProgress.mockHistory||[];
+    nextProgress.mockHistory.unshift({at:Date.now(),mode:m.mode,good,total:qs.length});
+    if(nextProgress.mockHistory.length>30)nextProgress.mockHistory.length=30;
+    logMinutes(nextProgress,Math.max(5,Math.round(qs.length/2)));
+    try{
+      await writeProgress(nextProgress);
+      ctx.progress=nextProgress;ctx.stats=stats(ctx.progress);
+      m.ph='review';m.cur=0;m.state=states.COMPLETED;
+      setSession('mocktest',m);redraw();
+    }catch(e){
+      toast({type:'error',title:'Không thể lưu kết quả',msg:(e?.message||'Lỗi ghi dữ liệu')+' — Bạn có thể thử lại.'});
+      redraw();
+    }
   }
 }
-export function mockReset(){const m=mkDefault();m.limit=Math.min(MK_SIZE,(ctx.p5||[]).length);setSession('mocktest',m);redraw()}
+export function mockReset(){mockMode(mk().mode||'part5')}
 export function mockPause(){const m=mk();if(m.state===states.ACTIVE&&m.ph==='answer'){m.state=states.PAUSED;setSession('mocktest',m)}}
 export function mockSave(){const m=mk();if(m.state===states.ACTIVE&&m.ph==='answer'){m.state=states.SAVED;setSession('mocktest',m)}}
 export const mkDirty=()=>{const m=mk();return m.state===states.ACTIVE&&m.ph==='answer'&&Object.keys(m.ans).length>0};
+
+export function mockAiPayload(){
+  const m=mk(),qs=ctx.p5||[],q=qs[Math.min(m.cur,Math.max(0,qs.length-1))];
+  if(!q)return {};
+  const review=m.state===states.COMPLETED&&m.ph==='review';
+  const perm=permFor(q,m,Math.min(m.cur,Math.max(0,qs.length-1)));
+  const dispChoices=perm.map(i=>q.choices[i]);
+  return {sentence:q.sentence||q.question||'',choices:dispChoices,review,answerIndex:review?perm.indexOf(q.answerIndex):undefined,explanation:review?q.explanation:undefined};
+}
