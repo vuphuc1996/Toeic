@@ -253,7 +253,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   <div class="row sp"><span class="badge">${esc(modeLabel)}</span><div class="row"><span id="mk-timer" class="${ts.cls}" aria-live="off">${m.timed===false?'⏱ ':'⏳ '}${fmtSec(ts.sec)}</span><button class="btn sm" data-act="mpause">⏸ Tạm dừng</button></div></div>
   <div class="mock-layout"><section class="card q">
     <div class="sm mut">Câu ${m.cur+1} / ${total} ${q._part?`· ${esc(q._part)}`:''} ${m.marked[m.cur]?'· <span class="badge">Đánh dấu xem lại</span>':''}</div>
-    ${q._sec==='L'?`${PART_DIRECTIONS[q._part]?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions (${esc(q._part)})</summary><p class="wrap sm" style="margin-top:6px">${esc(PART_DIRECTIONS[q._part].en)}</p><p class="mut wrap sm" style="margin-top:4px">${esc(PART_DIRECTIONS[q._part].vi)}</p></details>`:''}${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._audioParts||[]).length?`<div class="row"><button class="btn p" data-act="mplay">${icon('lis',17,'currentColor')} Phát toàn bài (từ đầu)</button><button class="btn" data-act="mstop">■ Dừng</button></div>`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
+    ${q._sec==='L'?`${PART_DIRECTIONS[q._part]?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions &amp; Example (${esc(q._part)})</summary><p class="wrap sm" style="margin-top:6px">${esc(PART_DIRECTIONS[q._part].en)}</p>${PART_DIRECTIONS[q._part].example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(PART_DIRECTIONS[q._part].example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(PART_DIRECTIONS[q._part].vi)}</p></details>`:''}${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._audioParts||[]).length?`<div class="row"><button class="btn p" data-act="mplay">${icon('lis',17,'currentColor')} Phát</button><button class="btn" data-act="mstop">■ Dừng</button></div>`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
     <h3 class="wrap">${esc(q.sentence||q.question||'')}</h3>
     ${permFor(q,m,m.cur).map((oi,di)=>{const maskP2=q._sec==='L'&&q._part==='Part 2';const lbl=maskP2?`Đáp án ${'ABC'[di]||di+1} (nghe trong audio)`:q.choices[oi];return `<button class="opt ${m.ans[m.cur]===oi?'sel':''}" data-act="ans" data-arg="${di}" aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(lbl)}</span></button>`}).join('')}
     <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button><button class="btn ${m.marked[m.cur]?'p':''}" data-act="mmark" style="margin-left:auto">${m.marked[m.cur]?'Bỏ đánh dấu':'Đánh dấu xem lại'}</button></div>
@@ -290,7 +290,7 @@ async function buildMockPool(mode){
     for(const it of lis){
       if(!it?.id)continue;
       const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
-      const audioParts=buildListeningAudioParts(it,{includeDirections:true});
+      const audioParts=buildListeningAudioParts(it,{includeDirections:true,includeExample:true,includeQuestions:true});
       const qs=it.questions||[];
       for(let qi=0;qi<qs.length;qi++){
         const q=qs[qi];
@@ -341,7 +341,7 @@ async function restoreMockPool(saved){
   for(const it of lis){
     if(!it?.id)continue;
     const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
-    const audioParts=buildListeningAudioParts(it,{includeDirections:true});
+    const audioParts=buildListeningAudioParts(it,{includeDirections:true,includeExample:true,includeQuestions:true});
     const qs=it.questions||[];
     for(let qi=0;qi<qs.length;qi++){
       const q=qs[qi];
@@ -473,7 +473,7 @@ export async function mockReviewHistory(idx){
 export function mockPlay(){
   const m=mk(),q=(ctx.p5||[])[m.cur];
   if(!q)return;
-  const parts=q._rawSegs?buildListeningAudioParts({part:q._part,segments:q._rawSegs,questions:[q]},{includeDirections:true,perm:permFor(q,m,m.cur)}):q._audioParts;
+  const parts=q._rawSegs?buildListeningAudioParts({part:q._part,segments:q._rawSegs,questions:[q]},{includeDirections:true,includeExample:true,includeQuestions:true,perm:permFor(q,m,m.cur)}):q._audioParts;
   if(parts?.length)speakSequence(parts,1,{pauseMs:800});
 }
 export function mockStop(){stopSpeak()}

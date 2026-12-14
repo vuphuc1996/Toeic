@@ -27,8 +27,20 @@ export function speakWord(text,rate=1,{onDone,onErr,lang='en-US'}={}){
   try{speechSynthesis.speak(u);return true}catch(e){if(cur===tok)onErr?.(e);return false}
 }
 let speechPauseTimer=null;
+function pickSpeakerProfile(item, voices){
+  const sp=String(item?.speaker||'').toLowerCase(),g=String(item?.voice||'').toLowerCase();
+  const enVoices=(voices||[]).filter(v=>/^en/i.test(v.lang||''));
+  const fVoice=enVoices.find(v=>/female|samantha|victoria|karen|zira|aria|jenny|libby|google us english/i.test(v.name))||enVoices[0]||null;
+  const mVoice=enVoices.find(v=>/male|daniel|alex|david|guy|ryan|mark|christopher|google uk english male/i.test(v.name))||enVoices[1]||enVoices[0]||null;
+  const tVoice=enVoices[2]||enVoices.find(v=>v!==fVoice&&v!==mVoice)||enVoices[0]||null;
+  if(g==='male'||/^(man|male|speaker b|speaker 2|mr\.)/i.test(sp))return {voice:mVoice,pitch:0.86};
+  if(g==='female'||/^(woman|female|speaker a|speaker 1|ms\.|mrs\.)/i.test(sp))return {voice:fVoice,pitch:1.12};
+  if(/speaker [c3]|manager|supervisor|clerk|receptionist/i.test(sp))return {voice:tVoice,pitch:1.04};
+  return {voice:enVoices[0]||null,pitch:1.0};
+}
 export function speakSequence(parts,rate=1,{pauseMs=800,onDone,onErr,lang='en-US'}={}){
- const queue=(Array.isArray(parts)?parts:[parts]).map(x=>String(x??'').trim()).filter(Boolean);
+ const raw=Array.isArray(parts)?parts:[parts];
+ const queue=raw.map(x=>typeof x==='object'&&x!==null?{text:String(x.text??'').trim(),speaker:x.speaker||'',voice:x.voice||'',pitch:x.pitch}: {text:String(x??'').trim()}).filter(x=>x.text);
  const cur=++tok;
  if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}
  if(!queue.length){onDone?.();return false}
@@ -36,11 +48,16 @@ export function speakSequence(parts,rate=1,{pauseMs=800,onDone,onErr,lang='en-US
   onErr?.();toast({type:'error',title:'Không đọc được',msg:'Thiết bị này không hỗ trợ đọc thành tiếng.'});return false;
  }
  try{speechSynthesis.cancel()}catch{}
+ const voices=(()=>{try{return speechSynthesis.getVoices()||[]}catch{return []}})();
  let i=0;
  const next=()=>{
   if(cur!==tok)return;
   if(i>=queue.length){onDone?.();return}
-  const u=new SpeechSynthesisUtterance(queue[i++]);u.lang=lang;u.rate=rate;
+  const item=queue[i++];
+  const u=new SpeechSynthesisUtterance(item.text);u.lang=lang;u.rate=rate;
+  const prof=pickSpeakerProfile(item,voices);
+  if(prof.voice)u.voice=prof.voice;
+  u.pitch=typeof item.pitch==='number'?item.pitch:prof.pitch;
   u.onend=()=>{if(cur!==tok)return;if(i<queue.length)speechPauseTimer=setTimeout(()=>{speechPauseTimer=null;next()},pauseMs);else onDone?.()};
   u.onerror=e=>{if(cur===tok){if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}onErr?.(e)}};
   try{speechSynthesis.speak(u)}catch(e){if(cur===tok)onErr?.(e)}
@@ -140,54 +157,98 @@ export function openGoogleAiHandoff(prompt, title='Mở Google AI'){
 export const PART_DIRECTIONS={
   'Part 1':{
     en:'Directions: For each question in this part, you will hear four statements about a picture in your textbook. When you hear the statements, you must select the one statement that best describes what you see in the picture. Then find the number of the question on your answer sheet and mark your answer. The statements will not be printed in your test book and will be spoken only one time.',
-    vi:'Hướng dẫn Part 1: Bạn sẽ nghe 4 câu mô tả một bức ảnh. Chọn câu mô tả đúng nhất nội dung trong ảnh. Các câu sẽ không được in trên màn hình và chỉ đọc một lượt.'
+    example:'Example. Look at the picture marked Example. A. He is reading a newspaper. B. He is typing on a laptop. C. He is watering a plant. D. He is opening a window. Statement B, He is typing on a laptop, is the best description of the picture, so you should select answer B.',
+    vi:'Hướng dẫn Part 1: Bạn sẽ nghe 4 câu mô tả một bức ảnh (A, B, C, D). Chọn câu mô tả đúng nhất nội dung trong ảnh. Các câu sẽ không được in trên màn hình và chỉ đọc một lượt.'
   },
   'Part 2':{
     en:'Directions: You will hear a question or statement and three responses spoken in English. They will not be printed in your test book and will be spoken only one time. Select the best response to the question or statement and mark the letter (A), (B), or (C) on your answer sheet.',
+    example:'Example. Where is the meeting room? A. To meet the new director. B. It is the first room on the right. C. Yes, at two o clock. The best response to the question Where is the meeting room? is choice B, It is the first room on the right, so you should select answer B.',
     vi:'Hướng dẫn Part 2: Bạn sẽ nghe một câu hỏi hoặc câu nói và 3 câu phản hồi (A, B, C) bằng tiếng Anh. Cả câu hỏi lẫn 3 đáp án đều không in trên màn hình. Chọn phản hồi phù hợp nhất.'
   },
   'Part 3':{
     en:'Directions: You will hear some conversations between two or more people. You will be asked to answer three questions about what the speakers say in each conversation. Select the best response to each question and mark the letter (A), (B), (C), or (D) on your answer sheet. The conversations will not be printed in your test book and will be spoken only one time.',
-    vi:'Hướng dẫn Part 3: Bạn sẽ nghe các đoạn hội thoại và trả lời các câu hỏi về nội dung đã nghe. Đoạn hội thoại không in trên màn hình.'
+    example:'',
+    vi:'Hướng dẫn Part 3: Bạn sẽ nghe các đoạn hội thoại giữa 2 đến 3 người, sau đó trả lời các câu hỏi về nội dung đã nghe. Đoạn hội thoại không in trên màn hình.'
   },
   'Part 4':{
     en:'Directions: You will hear some talks given by a single speaker. You will be asked to answer three questions about what the speaker says in each talk. Select the best response to each question and mark the letter (A), (B), (C), or (D) on your answer sheet. The talks will not be printed in your test book and will be spoken only one time.',
-    vi:'Hướng dẫn Part 4: Bạn sẽ nghe các bài nói ngắn của một người nói và trả lời các câu hỏi về nội dung bài nói. Bài nói không in trên màn hình.'
+    example:'',
+    vi:'Hướng dẫn Part 4: Bạn sẽ nghe các bài nói ngắn của một người nói, sau đó trả lời các câu hỏi về nội dung bài nói. Bài nói không in trên màn hình.'
   }
 };
+
+const LIS_TOPIC_MAP=[
+  [/airport|flight/i,'Sân bay & Chuyến bay'],
+  [/bank/i,'Ngân hàng & Tài chính'],
+  [/construct/i,'Xây dựng & Kỹ thuật'],
+  [/customer|service/i,'Chăm sóc khách hàng'],
+  [/facilit|building/i,'Cơ sở vật chất & Tòa nhà'],
+  [/financ|account/i,'Tài chính & Kế toán'],
+  [/food|restaurant|hospitality/i,'Ẩm thực & Nhà hàng'],
+  [/health/i,'Y tế & Sức khỏe'],
+  [/hotel/i,'Khách sạn & Lưu trú'],
+  [/hr|human|staff|training/i,'Nhân sự & Đào tạo'],
+  [/it|tech|science/i,'Công nghệ & Kỹ thuật'],
+  [/legal|contract/i,'Pháp lý & Hợp đồng'],
+  [/ship|logistic|warehouse|inventory|supply/i,'Vận chuyển & Kho vận'],
+  [/market|sales/i,'Tiếp thị & Bán hàng'],
+  [/meeting|present/i,'Hội họp & Thuyết trình'],
+  [/purchas|procure/i,'Thu mua & Đặt hàng'],
+  [/retail|shop/i,'Bán lẻ & Mua sắm'],
+  [/travel|transport/i,'Du lịch & Công tác'],
+  [/weather|environ/i,'Thời tiết & Môi trường'],
+  [/event/i,'Sự kiện & Lịch trình'],
+  [/office|business|operat/i,'Văn phòng & Kinh doanh']
+];
+export function listeningTopicLabel(topic){
+  const t=String(topic||'').trim();
+  for(const [re,lbl] of LIS_TOPIC_MAP)if(re.test(t))return lbl;
+  return t||'Tình huống công sở';
+}
 
 export function buildListeningAudioParts(it, opts={}){
   if(!it)return [];
   const parts=[];
   const partName=String(it.part||'').trim();
   if(opts.includeDirections && PART_DIRECTIONS[partName]?.en){
-    parts.push(PART_DIRECTIONS[partName].en);
+    parts.push({text:PART_DIRECTIONS[partName].en,speaker:'Narrator',voice:'narrator'});
+    if(opts.includeExample!==false && PART_DIRECTIONS[partName].example){
+      parts.push({text:PART_DIRECTIONS[partName].example,speaker:'Narrator',voice:'narrator'});
+    }
   }
   const segs=it.segments||[];
   if(partName==='Part 1'){
     segs.forEach((s,i)=>{
       const txt=String(s?.text||'').trim();
-      if(txt)parts.push(`Statement ${'ABCD'[i]||i+1}. ${txt}`);
+      if(txt)parts.push({text:`${'ABCD'[i]||i+1}. ${txt}`,speaker:s?.speaker||'Narrator',voice:s?.voice||'female'});
     });
     return parts;
   }
   if(partName==='Part 2'){
     segs.forEach(s=>{
       const sents=String(s?.text||'').split(/(?<=[.!?])\s+/).filter(Boolean);
-      parts.push(...sents);
+      sents.forEach(t=>parts.push({text:t,speaker:s?.speaker||'Speaker',voice:s?.voice||'female'}));
     });
     const q0=(it.questions||[])[0];
     const ch=q0?.choices||[];
     const perm=Array.isArray(opts.perm)&&opts.perm.length===ch.length?opts.perm:ch.map((_,i)=>i);
     perm.forEach((oi,di)=>{
       const ctxt=String(ch[oi]||'').trim();
-      if(ctxt)parts.push(`${'ABC'[di]||di+1}. ${ctxt}`);
+      if(ctxt)parts.push({text:`${'ABC'[di]||di+1}. ${ctxt}`,speaker:'Speaker',voice:di%2===0?'male':'female'});
     });
     return parts;
   }
   segs.forEach(s=>{
     const sents=String(s?.text||'').split(/(?<=[.!?])\s+/).filter(Boolean);
-    parts.push(...sents);
+    sents.forEach(t=>parts.push({text:t,speaker:s?.speaker||'Speaker',voice:s?.voice||''}));
   });
+  if(opts.includeQuestions!==false && (it.questions||[]).length){
+    (it.questions||[]).forEach((q,qi)=>{
+      if(q?.question)parts.push({text:`Question ${qi+1}. ${q.question}`,speaker:'Narrator',voice:'narrator'});
+      (q?.choices||[]).forEach((c,ci)=>{
+        if(c)parts.push({text:`${'ABCD'[ci]||ci+1}. ${c}`,speaker:'Narrator',voice:'narrator'});
+      });
+    });
+  }
   return parts;
 }

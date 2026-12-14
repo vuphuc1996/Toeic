@@ -107,3 +107,16 @@
 - **Dịch nghĩa tiếng Việt ngay dưới từng câu tiếng Anh (`assets/js/modules/content.js`):** `pairTranscriptTranslations()` ghép bản dịch tiếng Việt nằm ngay dưới mỗi câu tiếng Anh trong transcript sau khi nộp bài.
 - **Sửa lỗi highlight chữ cái đơn `a, n, v, s...` (`assets/js/modules/content.js`):** Tách `HL_POS_SINGLE_RE` phân biệt chữ hoa (`S, V, O, N`) không khớp vào `'s` hay chữ thường, chỉ áp dụng ngoài thẻ HTML, và dùng `partLabel()` chuyển đổi các nhãn đơn (`s, o, v, n, a, an...`) sang tên tiếng Việt rõ ràng trong phân tích ví dụ ngữ pháp.
 
+## 12. Cập nhật Đợt 12 (`v2.96.17`) – Sửa triệt để Highlight, Nút thu gọn giữa, Lộ trình %, Nghe đa giọng, Đánh giá L/R/W/S & Huy hiệu ẩn
+- **Sửa triệt để lỗi `="hl-pos">` và thẻ `(v)` tách ngoặc (`assets/js/modules/content.js`):** Chuyển `hlText()` và `hlFormula()` sang **bộ tách token một lượt trên văn bản thô** (`HL_TOKEN_RE`, `FORMULA_TOK_RE`) rồi mới escape HTML từng đoạn, loại bỏ hoàn toàn khả năng rò rỉ thuộc tính `="hl-pos">`, bọc trọn dấu ngoặc `(n)`, `(v)`, `(adj)`, `(adv)`, `(S)`, `(V)`, `(O)` và không tô màu chữ cái đơn lẻ trong văn xuôi.
+- **Nút Mở / Thu gọn ở giữa (`assets/js/app.js`, `assets/css/layout.css`):** Chuyển `#col` ra cạnh phải của thanh bên ở vị trí `top: 50%; transform: translateY(-50%)`, đổi ký hiệu `«` / `»` theo trạng thái thu gọn/mở rộng.
+- **Lộ trình học tự động tính % tiến độ (`assets/js/modules/content.js`, `screens.js`):** Bỏ đánh dấu thủ công; mỗi bài học trong Lộ trình mở trực tiếp nội dung + câu hỏi trắc nghiệm thật (`questionBank` + `applicationTask`), tự động tính `%` đúng (`roadmapScore`) và tự ghi nhận hoàn thành khi đạt `>= 80%`, đồng thời tính `%` trung bình của toàn chặng.
+- **Nghe hiểu & Đọc hiểu & Thi thử (`assets/js/modules/shared.js`, `content.js`, `learn.js`):**
+  - Hiển thị tiêu đề theo **chủ đề tiếng Việt** (`listeningTopicLabel()`), đổi nút phát thống nhất thành **`▶ Phát`**, bỏ toàn bộ nút nghe rời rạc ở Nghe hiểu, Đọc hiểu và Thi thử.
+  - Bổ sung đầy đủ **Directions + Example + cấu trúc đọc A, B, C, D** trong `buildListeningAudioParts()`.
+  - Nâng cấp `speakSequence()` hỗ trợ chọn **giọng nam/nữ/người thứ 3 + cao độ (`pitch`) khác nhau** cho hội thoại 2–3 người.
+- **Tên người học trên Mobile dọc (`assets/js/app.js`, `screens.js`, `assets/css/responsive.css`):** Giữ hiển thị tên cạnh avatar khi dựng dọc điện thoại và giới hạn tối đa **10 ký tự** (bao gồm khoảng trắng).
+- **Dashboard đánh giá L/R/W/S & Huy hiệu ẩn (`assets/js/data/evaluation.js`, `screens.js`, `components.css`, `sw.js`):**
+  - Thêm thẻ **Đánh giá năng lực (L · R · W · S)** trên Dashboard hiển thị % từng kỹ năng, huy hiệu **CEFR** (`PRE-A1`–`C1`), ước lượng điểm **TOEIC (/990)** và **IELTS** tham khảo.
+  - Thêm **12 huy hiệu chinh phục** trong Hồ sơ người học (`#who` & `#/settings`): huy hiệu chưa đạt bị làm mờ/ẩn (`🔒 Huy hiệu ẩn`), huy hiệu đã đạt hiển thị đầy đủ màu sắc.
+

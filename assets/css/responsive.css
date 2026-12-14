@@ -6,8 +6,9 @@
  .bn [aria-current=page],.bn [aria-expanded=true]{color:var(--blue);background:var(--soft)}
  .bn [aria-current=page]::after{content:"";position:absolute;top:2px;width:20px;height:3px;border-radius:3px;background:var(--blue)}
  #main{padding-bottom:calc(var(--nav-h) + var(--safe-b) + 96px)}
- .hdr .who span,.hdr .who-btn span{display:none}
- .hdr .who-btn{min-width:44px;min-height:44px;padding:6px 8px}
+ .hdr .who span{display:none}
+ .hdr .who-btn{min-width:44px;min-height:44px;padding:4px 10px 4px 6px}
+ .hdr .who-btn span{display:inline-block;max-width:10ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 }
 /* Tablet 600-1023: compact rail + drawer */
 @media (min-width:600px) and (max-width:1023.98px){.shell,.shell.col{--sb:72px}.shell .lb{display:none}.shell .gt{height:0;padding:0;overflow:hidden}.shell .sb{padding-inline:0;align-items:center}.shell .brand{gap:0;margin-inline:0}.shell .nv{gap:0;justify-content:center;padding-inline:0}.btn-col{display:none}}

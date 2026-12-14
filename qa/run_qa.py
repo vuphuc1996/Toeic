@@ -278,7 +278,7 @@ def main():
                     pg.click('dialog [data-v=ok]')
                     pg.wait_for_timeout(150)
                 assert 'Transcript' in pg.inner_text('#main'), f'{label}: listening transcript not revealed after submit'
-                assert 'part1-' not in pg.inner_text('#main') or pg.locator('[data-act=lseg]').count() == 0, f'{label}: per-segment audio leaked'
+                assert pg.locator('[data-act=lseg],[data-act=rdtitle],[data-act=rddoc],[data-act=rdpassage],[data-act=rdquestion],[data-act=rdchoice]').count() == 0, f'{label}: per-item audio leaked'
                 B[f'{label}_listening_flow'] = True
 
                 # Mocktest: Ôn câu từng sai empty state & review past history item
