@@ -569,6 +569,7 @@ function readingQ(it){
   const ansCount=qs.filter((_,i)=>RD.answered[i]!==undefined).length;
   if(!q)return '';
   return `<section id="rd-q" class="card stack" ${st.attr} aria-label="Câu hỏi đọc"><div class="chips">${qs.map((_,i)=>`<button class="chip ${RD.answered[i]!==undefined?'done':''}" data-act="rdqi" data-arg="${i}" aria-pressed="${i===RD.qi}">Câu ${i+1}${RD.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
+    ${it.part==='Part 6'&&Math.min(RD.qi,qs.length-1)===4?`<p class="sm"><span class="badge">Câu bổ trợ – không thuộc 4 câu Part 6 chuẩn</span></p>`:''}
     <h3 class="wrap">${esc(q.question)}</h3>
     ${(()=>{const rperm=displayPerm('R:'+it.id+':'+RD.qi,q.choices.length);return rperm.map((oi,di)=>{const o=q.choices[oi];return rev?`<button class="opt ${oi===q.answerIndex?'ok':oi===RD.answered[RD.qi]?'bad':''}" disabled><b>${'ABCD'[di]}</b><span class="wrap">${esc(o)}${oi===q.answerIndex?' ✓ Đáp án đúng':oi===RD.answered[RD.qi]?' ✕ Bạn chọn':''}</span></button>`:`<button class="opt ${RD.answered[RD.qi]===oi?'sel':''}" data-act="rdans" data-arg="${oi}" aria-pressed="${RD.answered[RD.qi]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(o)}</span></button>`}).join('')})()}
     ${rev?`<div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(q,{perm:displayPerm('R:'+it.id+':'+RD.qi,q.choices.length),userChoice:RD.answered[RD.qi],hlFn:hlText})}</div>`:''}

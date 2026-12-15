@@ -306,7 +306,7 @@ async function buildMockPool(mode){
       const qs=it.questions||[];
       for(let qi=0;qi<qs.length;qi++){
         const q=qs[qi];
-        if(!q)continue;
+        if(!q||q.mockEligible===false)continue;
         rPool.push({...q,_key:`R:${it.id}:${qi}`,_sec:'R',_part:it.part||'Part 7',_context:ctxTxt});
       }
     }

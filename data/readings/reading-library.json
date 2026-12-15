@@ -2868,7 +2868,8 @@
           ],
           "answerIndex": 0,
           "explanation": "Từ “renovated” trong bài có nghĩa là “được cải tạo”.",
-          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn."
+          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn.",
+          "mockEligible": false
         }
       ],
       "wordCount": 78,
@@ -2984,7 +2985,8 @@
           ],
           "answerIndex": 0,
           "explanation": "Từ “replacement” trong bài có nghĩa là “sản phẩm thay thế”.",
-          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn."
+          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn.",
+          "mockEligible": false
         }
       ],
       "wordCount": 80,
@@ -3100,7 +3102,8 @@
           ],
           "answerIndex": 0,
           "explanation": "Từ “coordinator” trong bài có nghĩa là “điều phối viên”.",
-          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn."
+          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn.",
+          "mockEligible": false
         }
       ],
       "wordCount": 71,
@@ -4124,7 +4127,8 @@
           ],
           "answerIndex": 0,
           "explanation": "Từ “registration period” trong bài có nghĩa là “thời gian đăng ký”.",
-          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn."
+          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn.",
+          "mockEligible": false
         }
       ],
       "contentSource": "original-editorial",
@@ -5614,7 +5618,8 @@
           ],
           "answerIndex": 0,
           "explanation": "Từ “acknowledgment” trong bài có nghĩa là “xác nhận đã nhận”.",
-          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn."
+          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn.",
+          "mockEligible": false
         }
       ],
       "contentSource": "original-editorial",
@@ -5732,7 +5737,8 @@
           ],
           "answerIndex": 0,
           "explanation": "Từ “statement” trong bài có nghĩa là “bản sao kê”.",
-          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn."
+          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn.",
+          "mockEligible": false
         }
       ],
       "contentSource": "original-editorial",
@@ -5850,7 +5856,8 @@
           ],
           "answerIndex": 0,
           "explanation": "Từ “session” trong bài có nghĩa là “buổi học/phiên”.",
-          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn."
+          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn.",
+          "mockEligible": false
         }
       ],
       "contentSource": "original-editorial",
@@ -5968,7 +5975,8 @@
           ],
           "answerIndex": 0,
           "explanation": "Từ “scheduled maintenance” trong bài có nghĩa là “bảo trì theo lịch”.",
-          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn."
+          "tip": "Mẹo từ vựng: Đọc lại câu chứa từ khóa trong bài để đoán sắc thái nghĩa trước khi chọn.",
+          "mockEligible": false
         }
       ],
       "contentSource": "original-editorial",
@@ -11148,7 +11156,8 @@
             "D"
           ],
           "evidenceText": "from 6:00 A.M. to 11:00 A.M. During this five-hour window",
-          "evidence": "from 6:00 A.M. to 11:00 A.M. During this five-hour window"
+          "evidence": "from 6:00 A.M. to 11:00 A.M. During this five-hour window",
+          "mockEligible": false
         }
       ],
       "wordCount": 115,
@@ -11958,7 +11967,8 @@
             "D"
           ],
           "evidenceText": "saved nearly $4,200 in toner and paper costs during the third quarter",
-          "evidence": "saved nearly $4,200 in toner and paper costs during the third quarter"
+          "evidence": "saved nearly $4,200 in toner and paper costs during the third quarter",
+          "mockEligible": false
         }
       ],
       "wordCount": 102,
@@ -12756,7 +12766,8 @@
             "D"
           ],
           "evidenceText": "arrive at the main lobby by 8:45 A.M.",
-          "evidence": "arrive at the main lobby by 8:45 A.M."
+          "evidence": "arrive at the main lobby by 8:45 A.M.",
+          "mockEligible": false
         }
       ],
       "wordCount": 102,
@@ -13280,7 +13291,8 @@
             "D"
           ],
           "evidenceText": "issued a $35 credit to your account",
-          "evidence": "issued a $35 credit to your account"
+          "evidence": "issued a $35 credit to your account",
+          "mockEligible": false
         }
       ],
       "wordCount": 88,
@@ -14066,7 +14078,8 @@
             "D"
           ],
           "evidenceText": "takes roughly 10 minutes",
-          "evidence": "takes roughly 10 minutes"
+          "evidence": "takes roughly 10 minutes",
+          "mockEligible": false
         }
       ],
       "wordCount": 79,
@@ -14721,7 +14734,8 @@
             "D"
           ],
           "evidenceText": "immediately once the truck is parked",
-          "evidence": "immediately once the truck is parked"
+          "evidence": "immediately once the truck is parked",
+          "mockEligible": false
         }
       ],
       "wordCount": 79,
@@ -15245,7 +15259,8 @@
             "D"
           ],
           "evidenceText": "extended weekday hours until 7:00 P.M.",
-          "evidence": "extended weekday hours until 7:00 P.M."
+          "evidence": "extended weekday hours until 7:00 P.M.",
+          "mockEligible": false
         }
       ],
       "wordCount": 90,
@@ -15896,7 +15911,9 @@
             "The contract expired"
           ],
           "answerIndex": 0,
-          "explanation": "Đơn $460 được miễn phí giao hàng 2 ngày nhưng vẫn bị tính phí."
+          "explanation": "Đơn $460 được miễn phí giao hàng 2 ngày nhưng vẫn bị tính phí.",
+          "question": "Why does the sender request a revised invoice?",
+          "mockEligible": false
         }
       ],
       "wordCount": 71,
@@ -16240,7 +16257,9 @@
             "New hires on day one"
           ],
           "answerIndex": 0,
-          "explanation": "Full-time employees who have completed their 90-day probation."
+          "explanation": "Full-time employees who have completed their 90-day probation.",
+          "question": "Who qualifies for the $400 stipend?",
+          "mockEligible": false
         }
       ],
       "wordCount": 67,
@@ -16584,7 +16603,9 @@
             "Waived setup fee"
           ],
           "answerIndex": 0,
-          "explanation": "'we will lock in last year's rate for another 12 months.'"
+          "explanation": "'we will lock in last year's rate for another 12 months.'",
+          "question": "What benefit is offered for renewing before March 1?",
+          "mockEligible": false
         }
       ],
       "wordCount": 88,
@@ -16928,7 +16949,9 @@
             "Every Friday"
           ],
           "answerIndex": 0,
-          "explanation": "'This weekend, contractors will repaint all yellow forklift lanes'."
+          "explanation": "'This weekend, contractors will repaint all yellow forklift lanes'.",
+          "question": "When will the lanes be repainted?",
+          "mockEligible": false
         }
       ],
       "wordCount": 76,
@@ -17272,7 +17295,9 @@
             "48 hours"
           ],
           "answerIndex": 0,
-          "explanation": "'Your current card will remain active for 14 days'."
+          "explanation": "'Your current card will remain active for 14 days'.",
+          "question": "How long will the old card continue to work?",
+          "mockEligible": false
         }
       ],
       "wordCount": 79,
@@ -17530,7 +17555,9 @@
             "10:00 a.m."
           ],
           "answerIndex": 0,
-          "explanation": "'before 11:15 a.m.'"
+          "explanation": "'before 11:15 a.m.'",
+          "question": "By what time must mobile orders be placed?",
+          "mockEligible": false
         }
       ],
       "wordCount": 73,
@@ -17874,7 +17901,9 @@
             "Friday hours end at noon"
           ],
           "answerIndex": 0,
-          "explanation": "'HR will host an ice cream social next Wednesday.'"
+          "explanation": "'HR will host an ice cream social next Wednesday.'",
+          "question": "What happens if 85% of staff complete the survey?",
+          "mockEligible": false
         }
       ],
       "wordCount": 69,
@@ -18390,7 +18419,9 @@
             "Monday morning"
           ],
           "answerIndex": 0,
-          "explanation": "'will take place on Saturday, December 28'."
+          "explanation": "'will take place on Saturday, December 28'.",
+          "question": "When will the inventory count happen?",
+          "mockEligible": false
         }
       ],
       "wordCount": 80,
@@ -18734,7 +18765,9 @@
             "Complimentary dinner buffet"
           ],
           "answerIndex": 0,
-          "explanation": "'two 60-minute massages and unlimited access to our mineral hot springs.'"
+          "explanation": "'two 60-minute massages and unlimited access to our mineral hot springs.'",
+          "question": "What is included in the Autumn Wellness Retreat?",
+          "mockEligible": false
         }
       ],
       "wordCount": 76,
@@ -19179,7 +19212,9 @@
             "Building B"
           ],
           "answerIndex": 2,
-          "explanation": "Thông báo ghi rõ dùng máy in dự phòng tại Room 205."
+          "explanation": "Thông báo ghi rõ dùng máy in dự phòng tại Room 205.",
+          "question": "Where should staff print urgent files during maintenance?",
+          "mockEligible": false
         }
       ],
       "wordCount": 80,
@@ -19280,7 +19315,9 @@
             "Friday"
           ],
           "answerIndex": 2,
-          "explanation": "Email nêu rõ 'your order will ship on Wednesday morning'."
+          "explanation": "Email nêu rõ 'your order will ship on Wednesday morning'.",
+          "question": "When is the order expected to ship?",
+          "mockEligible": false
         }
       ],
       "wordCount": 70,
@@ -19381,7 +19418,9 @@
             "A travel voucher"
           ],
           "answerIndex": 1,
-          "explanation": "Memo nêu rõ 'receive their laptop and security badge before 9:30 A.M. on Day 1'."
+          "explanation": "Memo nêu rõ 'receive their laptop and security badge before 9:30 A.M. on Day 1'.",
+          "question": "What should supervisors provide by 9:30 A.M. on Day 1?",
+          "mockEligible": false
         }
       ],
       "wordCount": 74,
@@ -19482,7 +19521,9 @@
             "By canceling early"
           ],
           "answerIndex": 0,
-          "explanation": "Quảng cáo nêu rõ 'Reserve your dates before November 30 to receive a 10% early-bird discount'."
+          "explanation": "Quảng cáo nêu rõ 'Reserve your dates before November 30 to receive a 10% early-bird discount'.",
+          "question": "How can companies get a 10% discount on catering?",
+          "mockEligible": false
         }
       ],
       "wordCount": 56,
