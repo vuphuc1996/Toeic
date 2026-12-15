@@ -507,9 +507,24 @@ export function formatExplanationHtml(q, opts={}){
     const vi=(opts.isPart1&&transList[oi])?` <span class="mut">(${esc(transList[oi].replace(/^[A-D]\.\s*/,''))})</span>`:'';
     return `<div class="exp-line"><b>${ltr}.</b> ${esc(txt||'')}${vi} · ${tag}</div>`;
   }).join('');
-  const rawExp=String(q.explanation||'').trim()
+  let rawExp=String(q.explanation||'').trim()
     .replace(/\s+(?=[A-D][\.:]\s)/g,'\n')
     .replace(/\s+(?=Đáp án\s+[A-D])/g,'\n');
+  const isShuffled=perm.some((oi,di)=>oi!==di);
+  if(rawExp&&isShuffled){
+    const ltrMap={};
+    perm.forEach((oi,di)=>{ltrMap['ABCD'[oi]]='ABCD'[di]});
+    rawExp=rawExp
+      .replace(/^([A-D])([\.:]\s)/gm,(_,l,sep)=>(ltrMap[l]||l)+sep)
+      .replace(/\b(Đáp án|đáp án|lựa chọn|phương án)\s+([A-D])\b/g,(_,pre,l)=>`${pre} ${ltrMap[l]||l}`)
+      .replace(/\(([A-D])\)/g,(_,l)=>`(${ltrMap[l]||l})`);
+    const expLines=rawExp.split(/\n+/);
+    const optRows=expLines.filter(p=>/^[A-D][\.:]\s/.test(p)).sort((a,b)=>a[0].localeCompare(b[0]));
+    if(optRows.length>=2){
+      const lead=expLines.filter(p=>!/^[A-D][\.:]\s/.test(p));
+      rawExp=[...lead,...optRows].join('\n');
+    }
+  }
   const expHtml=rawExp?`<div class="exp-detail">${rawExp.split(/\n+/).map(p=>`<p>${fmt(p)}</p>`).join('')}</div>`:'';
   return `<div class="stack" style="gap:6px">${lines}${expHtml}</div>`;
 }
