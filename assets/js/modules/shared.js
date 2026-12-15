@@ -451,7 +451,7 @@ export function buildListeningAudioParts(it, opts={}){
     });
     const q0=(it.questions||[])[0];
     const ch=q0?.choices||[];
-    const perm=Array.isArray(opts.perm)&&opts.perm.length===ch.length?opts.perm:ch.map((_,i)=>i);
+    const perm=ch.map((_,i)=>i);
     perm.forEach((oi,di)=>{
       const ctxt=String(ch[oi]||'').trim(),ltr='ABC'[di]||String(di+1);
       if(ctxt){
@@ -481,8 +481,11 @@ export function buildListeningAudioParts(it, opts={}){
         parts.push({text:`Question ${qi+1}.`,speaker:'Narrator',voice:'narrator',pauseAfterMs:600,noSplit:true});
         parts.push({text:q.question,speaker:'Narrator',voice:'narrator',pauseAfterMs:900});
       }
-      (q?.choices||[]).forEach((c,ci)=>{
-        const ltr='ABCD'[ci]||String(ci+1);
+      const ch=q?.choices||[];
+      const pList=Array.isArray(opts.perms?.[qi])&&opts.perms[qi].length===ch.length?opts.perms[qi]:(Array.isArray(opts.perm)&&opts.perm.length===ch.length?opts.perm:ch.map((_,i)=>i));
+      pList.forEach((oi,di)=>{
+        const ltr='ABCD'[di]||String(di+1);
+        const c=ch[oi];
         if(c){
           parts.push({text:`${ltr}.`,speaker:'Narrator',voice:'narrator',pauseAfterMs:550,noSplit:true});
           parts.push({text:c,speaker:'Narrator',voice:'narrator',pauseAfterMs:850});

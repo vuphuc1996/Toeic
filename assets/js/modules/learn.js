@@ -330,29 +330,35 @@ export async function mockMode(label){
   m.limit=ctx.p5.length;
   setSession('mocktest',m);redraw();
 }
-async function restoreMockPool(saved){
+async function restoreMockPool(saved, opts={}){
   if(!hasValidKeys(saved?.qids))return null;
+  const allowReserve=!!opts.allowReserve;
   const [p5,lis,rds]=await Promise.all([
     practicePart5Active(),
     String(saved.mode).startsWith('lr')?listeningLibrary():Promise.resolve([]),
     String(saved.mode).startsWith('lr')?readingLibraryActive():Promise.resolve([])
   ]);
   const byKey=new Map();
-  for(const q of p5)if(q?.id)byKey.set(String(q.id),{...q,_key:String(q.id),_sec:'R',_part:'Part 5'});
+  for(const q of p5){
+    if(!q?.id)continue;
+    if(!allowReserve&&(!['approved','verified'].includes(q.editorialStatus)||q.mockEligible===false))continue;
+    byKey.set(String(q.id),{...q,_key:String(q.id),_sec:'R',_part:'Part 5'});
+  }
   for(const it of lis){
     if(!it?.id)continue;
+    if(!allowReserve&&it.editorialStatus==='reserve-pending-independent-review')continue;
     const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
     const audioParts=buildListeningAudioParts(it,{includeDirections:true,includeExample:true,includeQuestions:true});
     const qs=it.questions||[];
     for(let qi=0;qi<qs.length;qi++){
       const q=qs[qi];
-      if(!q)continue;
+      if(!q||(!allowReserve&&q.mockEligible===false))continue;
       const key=`L:${it.id}:${qi}`;
       byKey.set(key,{...q,_key:key,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_audioParts:audioParts,_rawSegs:it.segments||[],_transcript:ctxTxt});
     }
   }
   for(const it of rds){
-    if(!it?.id)continue;
+    if(!it?.id||(!allowReserve&&it.editorialStatus==='reserve-pending-independent-review'))continue;
     const ctxTxt=it.passage||(it.documents||[]).map(d=>d.text||d.content||'').join('\n\n');
     const qs=it.questions||[];
     for(let qi=0;qi<qs.length;qi++){
@@ -380,7 +386,7 @@ export async function mockReload(){
       if(restored){
         let permChanged=false;
         restored.forEach((q,i)=>{
-          if(isPart1(q)){
+          if(isPart1(q)||q?._part==='Part 2'){
             const id=identityPerm(q);
             const cur=saved.perms[i];
             if(!Array.isArray(cur)||cur.length!==id.length||cur.some((v,idx)=>v!==id[idx])){
@@ -467,7 +473,7 @@ export async function mockReviewHistory(idx){
   if(!h||!h.qids?.length)return toast({type:'info',title:'Không có dữ liệu chi tiết',msg:'Bài thi cũ này chưa lưu danh sách câu hỏi chi tiết.'});
   toast({type:'info',title:'Đang mở lại bài thi…'});
   try{
-    const restored=await restoreMockPool({mode:h.mode,qids:h.qids});
+    const restored=await restoreMockPool({mode:h.mode,qids:h.qids},{allowReserve:true});
     if(!restored||!restored.length)return toast({type:'error',title:'Không khôi phục được câu hỏi'});
     ctx.p5=restored;
     const m=mkDefault(h.mode);

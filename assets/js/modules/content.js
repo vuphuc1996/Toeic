@@ -244,6 +244,11 @@ let cats=null;
 const GCAT={SENTENCE:'Câu',VERB:'Động từ',TENSE:'Thì',CLAUSE:'Mệnh đề',MODIFIER:'Từ bổ nghĩa',WORD:'Từ loại',OTHER:'Khác'};
 const GCAT_REV=Object.fromEntries(Object.entries(GCAT).map(([k,v])=>[v,k]));
 
+function listeningChoicePerm(it, qi){
+  const ch=it?.questions?.[qi]?.choices||[];
+  if(!it||it.part==='Part 1'||it.part==='Part 2')return ch.map((_,i)=>i);
+  return displayPerm('L:'+it.id+':'+qi,ch.length);
+}
 function displayPerm(key, n){
   const arr=Array.from({length:n},(_,i)=>i);
   if(n<2)return arr;
@@ -456,10 +461,10 @@ function listeningQ(it){
   };
   return `<section id="lis-q" class="card stack" ${st.attr} aria-label="Câu hỏi"><div class="chips">${qs.map((_,i)=>`<button class="chip ${L.answered[i]!==undefined?'done':''}" data-act="lqi" data-arg="${i}" aria-pressed="${i===L.qi}">Câu ${i+1}${L.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
   <h3 class="wrap">${esc(q.question)}</h3>
-  ${(()=>{const noShuf=isP1||it.part==='Part 2';const lperm=noShuf?q.choices.map((_,i)=>i):displayPerm('L:'+it.id+':'+L.qi,q.choices.length);return lperm.map((oi,di)=>{const o=q.choices[oi];return rev
+  ${(()=>{const lperm=listeningChoicePerm(it,L.qi);return lperm.map((oi,di)=>{const o=q.choices[oi];return rev
     ?`<button class="opt ${oi===q.answerIndex?'ok':oi===L.answered[L.qi]?'bad':''}" disabled><b>${'ABCD'[di]}</b><span class="wrap">${choiceHtml(o,oi)}${oi===q.answerIndex?' <span class="hl-ok">✓ Đáp án đúng</span>':oi===L.answered[L.qi]?' <span class="hl-cue">✕ Bạn chọn</span>':''}</span></button>`
     :`<button class="opt ${L.answered[L.qi]===oi?'sel':''}" data-act="lans" data-arg="${oi}" aria-pressed="${L.answered[L.qi]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${choiceHtml(o,oi)}</span></button>`}).join('')})()}
-  ${rev?`<div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(q,{segs,transList,isPart1:isP1,perm:(isP1||it.part==='Part 2')?q.choices.map((_,i)=>i):displayPerm('L:'+it.id+':'+L.qi,q.choices.length),userChoice:L.answered[L.qi],hlFn:hlText})}</div>`:''}
+  ${rev?`<div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(q,{segs,transList,isPart1:isP1,perm:listeningChoicePerm(it,L.qi),userChoice:L.answered[L.qi],hlFn:hlText})}</div>`:''}
   <div class="row">${rev?'':`<button class="btn p" data-act="lconfirm" ${ansCount?'':'disabled'}>Nộp bài (${ansCount}/${qs.length} câu)</button>`}<button class="btn" data-act="lnqi" ${L.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
   <p class="sm mut">Đáp án, transcript và giải thích chỉ mở sau khi nộp toàn bộ bài nghe.</p></section>`;
 }
@@ -474,7 +479,7 @@ export function listeningPlay(){
  const it=currentListening();if(!it)return;
  if(L.playing||L.paused){stopSpeak();L.playing=false;L.paused=false;redraw();return}
  buddyEvent('listening_play');
- listeningQueue(buildListeningAudioParts(it,{includeDirections:L.directions,includeExample:true,includeQuestions:true}));
+ listeningQueue(buildListeningAudioParts(it,{includeDirections:L.directions,includeExample:true,includeQuestions:true,perms:(it.questions||[]).map((_,qi)=>listeningChoicePerm(it,qi))}));
 }
 export function listeningPause(){
  if(L.paused){if(resumeSpeak()){L.paused=false;L.playing=true;redraw()}return}
@@ -485,7 +490,7 @@ export function listeningReplay(){stopSpeak();L.playing=false;L.paused=false;lis
 export function listeningSpeakTitle(){const it=currentListening();if(!it||(it.part==='Part 1'&&!L.confirmed&&!ctx.progress?.listeningDone?.[it.id]))return;listeningReadOne(it.title)}
 export function listeningSpeakSegment(i){const t=currentListening()?.segments?.[+i]?.text;if(t)listeningQueue([{text:t}])}
 export function listeningSpeakQuestion(){listeningReadOne(currentListening()?.questions?.[L.qi]?.question)}
-export function listeningSpeakChoice(i){const t=currentListening()?.questions?.[L.qi]?.choices?.[+i];listeningReadOne(t?('Option '+String.fromCharCode(65+(+i))+'. '+t):'')}
+export function listeningSpeakChoice(i){const it=currentListening(),perm=listeningChoicePerm(it,L.qi),oi=+i,di=perm.indexOf(oi),ltr=String.fromCharCode(65+(di>=0?di:oi)),t=it?.questions?.[L.qi]?.choices?.[oi];listeningReadOne(t?('Option '+ltr+'. '+t):'')}
 export function listeningSpeakExplanation(){listeningReadOne(currentListening()?.questions?.[L.qi]?.explanation,'vi-VN')}
 export function listeningTodo(v){stopSpeak();L.playing=false;L.paused=false;L.todo=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
 export function listeningPart(v){stopSpeak();L.playing=false;L.paused=false;L.part=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
