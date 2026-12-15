@@ -211,7 +211,7 @@ body{
   :root{--nav-h:66px;--hdr:56px}
   .hdr{padding-inline:12px;gap:7px}
   .hdr h2{font-size:.9rem}
-  #main{padding:20px 14px calc(var(--nav-h) + var(--safe-b) + 96px)}
+  #main{padding:20px 14px calc(var(--nav-h) + var(--safe-b) + 120px)}
   .page-h{margin-bottom:17px}
   .page-h h1{font-size:1.55rem}
   .grid{gap:13px}
@@ -224,7 +224,7 @@ body{
     -webkit-backdrop-filter:blur(16px);
     box-shadow:0 -6px 24px rgba(26,47,82,.06);
   }
-  .bn a,.bn button{font-size:.68rem;font-weight:570;min-height:var(--nav-h);gap:3px}
+  .bn a,.bn button{font-size:.75rem;font-weight:570;min-height:var(--nav-h);gap:3px}
   .bn svg{width:20px;height:20px}
   .bn [aria-current=page],.bn [aria-expanded=true]{background:#eff4ff}
   .fab{filter:drop-shadow(0 4px 8px rgba(20,40,75,.16))}

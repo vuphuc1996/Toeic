@@ -19,7 +19,7 @@ html.onboarding-open .bn,html.onboarding-open .fab,html.onboarding-open .buddy-b
 .main{min-width:0;display:flex;flex-direction:column}
 .hdr{position:sticky;top:0;z-index:20;min-height:calc(var(--hdr) + var(--safe-t));padding:var(--safe-t) calc(clamp(12px,3vw,32px) + var(--safe-r)) 0 calc(clamp(12px,3vw,32px) + var(--safe-l));display:flex;align-items:center;gap:10px;background:#fff;border-bottom:1px solid var(--line)}
 .hdr h2{font-size:1rem;font-weight:600;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#main{width:100%;max-width:1280px;margin:0 auto;padding:clamp(14px,2.5vw,28px) calc(clamp(12px,3vw,32px) + var(--safe-r)) 104px calc(clamp(12px,3vw,32px) + var(--safe-l));outline:0;min-width:0}
+#main{width:100%;max-width:1280px;margin:0 auto;padding:clamp(14px,2.5vw,28px) calc(clamp(12px,3vw,32px) + var(--safe-r)) 124px calc(clamp(12px,3vw,32px) + var(--safe-l));outline:0;min-width:0}
 #main.enter>*{animation:rise var(--t-std) var(--ease) backwards}
 .page-h{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:flex-end;justify-content:space-between;margin-bottom:16px}
 .page-h h1{font-size:clamp(1.5rem,1.1rem + 1.4vw,2rem);line-height:1.2;letter-spacing:-.02em}

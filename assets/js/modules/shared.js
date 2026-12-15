@@ -283,7 +283,7 @@ export function detailCard(w){
   ${accentNote?`<div class="card tint sm"><b>Nhận biết mặt chữ:</b> ${esc(accentNote)}</div>`:''}
   ${tipText?`<div><h3>Mẹo ghi nhớ</h3><p class="wrap sm">${esc(tipText)}</p></div>`:''}
   ${(w.collocations||[]).length?`<div><h3>Cụm từ thường đi kèm</h3><p class="wrap sm">${esc(w.collocations.join(' · '))}</p></div>`:''}
-  ${(w.word_family||[]).length?`<div><h3>Họ từ</h3><p class="wrap sm">${esc(w.word_family.join(' · '))}</p></div>`:''}
+  ${(w.word_family||[]).length?`<div><h3>Họ từ</h3><p class="wrap sm">${esc(w.word_family.map(x=>typeof x==='string'?x:[x?.word||'',x?.pos?`(${x.pos})`:'',x?.meaning_vi?`: ${x.meaning_vi}`:''].filter(Boolean).join(' ').replace(' :',':')).filter(Boolean).join(' · '))}</p></div>`:''}
   <div class="row"><button class="btn" data-act="speak" data-arg="${esc(w.word)}">${icon('lis',17,'currentColor')} Nghe phát âm</button>${inReview(w.id)?`<span class="badge" style="background:#e7f5ed;color:var(--ok)">✓ Đang trong bộ ôn tập</span>`:`<button class="btn p" data-act="addrev" data-arg="${esc(w.id)}">+ Thêm vào Ôn tập</button>`}<button class="btn" data-act="ai" data-arg="word">✨ Hỏi Google AI</button>${ctx.cur==='dictionary'?'<a class="btn" href="#/word">Mở toàn trang ↗</a>':''}</div>
   </article>`;
 }
