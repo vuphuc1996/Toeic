@@ -382,7 +382,8 @@ export async function mockReload(){
       return;
     }
     try{
-      const restored=await restoreMockPool(saved);
+      const isCompletedReview=saved.state===states.COMPLETED||saved.ph==='review';
+      const restored=await restoreMockPool(saved,{allowReserve:isCompletedReview});
       if(restored){
         let permChanged=false;
         restored.forEach((q,i)=>{
