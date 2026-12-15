@@ -34,7 +34,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “cuối cùng; tối hậu” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “cuối cùng; tối hậu” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -254,7 +253,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “phát hiện ra; phanh phui” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “phát hiện ra; phanh phui” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -386,7 +384,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “gạch chân; nhấn mạnh” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “gạch chân; nhấn mạnh” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -431,7 +428,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “làm suy yếu; phá ngầm” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “làm suy yếu; phá ngầm” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -817,7 +813,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “diễn ra; mở ra” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “diễn ra; mở ra” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1043,7 +1038,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “hợp nhất; đoàn kết” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “hợp nhất; đoàn kết” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1082,7 +1076,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “phổ quát; chung cho mọi nơi” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “phổ quát; chung cho mọi nơi” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1281,7 +1274,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "duy trì, giữ vững (tiêu chuẩn/quyết định)",
           "definition_en": "to confirm or support something that has been questioned, such as a law or standard"
         }
@@ -1297,19 +1290,16 @@
         "QUALITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'uphold standards / law / decision'.",
       "verb_forms": {
         "v1": "uphold",
         "v2": "upholded",
         "v3": "upholded",
         "ving": "upholding",
-        "vs": "upholds"
+        "vs_es": "upholds"
       },
       "tips": "Mẹo: 'uphold standards / law / decision'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "urgency-n",
@@ -1614,7 +1604,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "phổ biến khắp nơi",
           "definition_en": "Present, appearing, or found everywhere."
         }
@@ -1643,7 +1633,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "nhấn mạnh tầm quan trọng",
           "definition_en": "Emphasize or show the importance of."
         }
@@ -1672,7 +1662,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "chưa từng có tiền lệ",
           "definition_en": "Never done or known before."
         }
@@ -1701,7 +1691,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "công bố, ra mắt chính thức",
           "definition_en": "Remove a veil from; announce publicly for the first time."
         }

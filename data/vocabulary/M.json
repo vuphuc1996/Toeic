@@ -34,7 +34,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “máy móc; thiết bị cơ giới” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “máy móc; thiết bị cơ giới” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -73,7 +72,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “tầm cỡ; mức độ lớn” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “tầm cỡ; mức độ lớn” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -112,7 +110,6 @@
       "collocations": [],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, A1): Ghi nhớ nghĩa “thư tín; bưu phẩm” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, A1): Ghi nhớ nghĩa “thư tín; bưu phẩm” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -151,7 +148,6 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “chính; chủ yếu” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “chính; chủ yếu” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -377,7 +373,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “chính; lớn; trọng yếu” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “chính; lớn; trọng yếu” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -416,7 +411,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “đa số; phần lớn” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “đa số; phần lớn” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -794,7 +788,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sổ tay hướng dẫn” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sổ tay hướng dẫn” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -974,7 +967,6 @@
       "collocations": [],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, A1): Ghi nhớ nghĩa “thị trường; chợ” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, A1): Ghi nhớ nghĩa “thị trường; chợ” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1095,7 +1087,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “khổng lồ; quy mô rất lớn” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “khổng lồ; quy mô rất lớn” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1396,7 +1387,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "tầm thường, trung bình yếu",
           "definition_en": "of only moderate quality; not very good"
         }
@@ -1412,12 +1403,9 @@
         "QUALITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Đánh giá chất lượng không đạt kỳ vọng.",
       "tips": "Mẹo: Đánh giá chất lượng không đạt kỳ vọng.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "mentor-n",
@@ -1777,7 +1765,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "tỉ mỉ, kỹ lưỡng",
           "definition_en": "showing great attention to detail; very careful and precise"
         }
@@ -1793,12 +1781,9 @@
         "OFFICE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Hay khen nhân viên cẩn thận trong thư giới thiệu (recommendation).",
       "tips": "Mẹo: Hay khen nhân viên cẩn thận trong thư giới thiệu (recommendation).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "milestone-n",
@@ -2709,7 +2694,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "lặp đi lặp lại, nhàm chán",
           "definition_en": "lacking interest or excitement; dull and routine"
         }
@@ -2725,12 +2710,9 @@
         "OFFICE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'mundane tasks / routine'.",
       "tips": "Mẹo: 'mundane tasks / routine'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "myriad-n",
@@ -2741,7 +2723,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "vô số, rất nhiều",
           "definition_en": "a countless or extremely great number"
         }
@@ -2757,12 +2739,9 @@
         "TRAVEL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'a myriad of + N số nhiều' = rất nhiều.",
       "tips": "Mẹo: 'a myriad of + N số nhiều' = rất nhiều.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "mediate-v",
@@ -2773,7 +2752,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "hòa giải, làm trung gian",
           "definition_en": "Intervene in a dispute to bring about agreement."
         }
@@ -2802,7 +2781,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "độc quyền, chiếm trọn",
           "definition_en": "Obtain exclusive possession or control of."
         }
@@ -2831,7 +2810,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "tinh thần làm việc",
           "definition_en": "The confidence and enthusiasm of a group."
         }

@@ -34,7 +34,6 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “thói quen” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “thói quen” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -79,7 +78,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “dừng lại; tạm ngừng” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “dừng lại; tạm ngừng” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -166,7 +164,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sổ tay hướng dẫn” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sổ tay hướng dẫn” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -361,7 +358,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “tiện lợi; hữu ích” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “tiện lợi; hữu ích” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -400,7 +396,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “bến cảng” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “bến cảng” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -439,7 +434,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phần cứng; đồ kim khí” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phần cứng; đồ kim khí” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -478,7 +472,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “tổn hại; thiệt hại” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “tổn hại; thiệt hại” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -494,7 +487,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "khai thác, tận dụng nguồn lực",
           "definition_en": "to control and make use of resources or energy"
         }
@@ -510,19 +503,16 @@
         "TECHNOLOGY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'harness + solar/wind power / data'.",
       "verb_forms": {
         "v1": "harness",
         "v2": "harnessed",
         "v3": "harnessed",
         "ving": "harnessing",
-        "vs": "harnesses"
+        "vs_es": "harnesses"
       },
       "tips": "Mẹo: 'harness + solar/wind power / data'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "harsh-adj",
@@ -556,7 +546,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “khắc nghiệt; gay gắt” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “khắc nghiệt; gay gắt” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -595,7 +584,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự vội vàng; hấp tấp” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự vội vàng; hấp tấp” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -841,7 +829,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “hồi phục; chữa lành” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “hồi phục; chữa lành” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -897,7 +884,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "chú ý, nghe theo (cảnh báo)",
           "definition_en": "to pay attention to or take notice of advice or a warning"
         }
@@ -913,19 +900,16 @@
         "CONSTRUCTION"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'heed + warning / advice'.",
       "verb_forms": {
         "v1": "heed",
         "v2": "heeded",
         "v3": "heeded",
         "ving": "heeding",
-        "vs": "heeds"
+        "vs_es": "heeds"
       },
       "tips": "Mẹo: 'heed + warning / advice'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "heighten-v",
@@ -965,7 +949,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “tăng cường; làm gia tăng” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “tăng cường; làm gia tăng” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1004,7 +987,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “người kế thừa; người thừa kế” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “người kế thừa; người thừa kế” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1049,7 +1031,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “do dự; ngần ngại” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “do dự; ngần ngại” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1094,7 +1075,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “làm nổi bật; nhấn mạnh” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “làm nổi bật; nhấn mạnh” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1139,7 +1119,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cản trở; gây khó khăn” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cản trở; gây khó khăn” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1178,7 +1157,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “gợi ý; dấu hiệu nhẹ” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “gợi ý; dấu hiệu nhẹ” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1322,7 +1300,6 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “trung thực; thẳng thắn” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “trung thực; thẳng thắn” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1361,7 +1338,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chân trời; tầm nhìn (kế hoạch)” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chân trời; tầm nhìn (kế hoạch)” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1670,7 +1646,6 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “to lớn; khổng lồ” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “to lớn; khổng lồ” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1722,7 +1697,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "bừa bãi, thiếu tổ chức",
           "definition_en": "Lacking any obvious principle of organization."
         }
@@ -1751,7 +1726,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "đẩy nhanh, xúc tiến",
           "definition_en": "Be quick to do something; speed up."
         }

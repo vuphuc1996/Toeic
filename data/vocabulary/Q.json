@@ -76,7 +76,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đủ điều kiện; đạt chuẩn” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đủ điều kiện; đạt chuẩn” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -247,7 +246,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “định lượng; đo bằng số liệu” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “định lượng; đo bằng số liệu” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -454,7 +452,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "số đại biểu tối thiểu để họp",
           "definition_en": "the minimum number of members of an assembly that must be present to make proceedings valid"
         }
@@ -470,12 +468,9 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Thuật ngữ họp hội đồng quản trị.",
       "tips": "Mẹo: Thuật ngữ họp hội đồng quản trị.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "quota-n",
@@ -640,7 +635,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "định tính (chất lượng)",
           "definition_en": "Relating to quality rather than quantity."
         }
@@ -669,7 +664,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "dập tắt, làm dịu (lo ngại)",
           "definition_en": "Put an end to or calm."
         }

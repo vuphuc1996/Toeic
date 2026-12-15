@@ -289,7 +289,7 @@ async function buildMockPool(mode){
     const [lis,rds]=await Promise.all([listeningLibrary(),readingLibraryActive()]);
     const lPool=[];
     for(const it of lis){
-      if(!it?.id)continue;
+      if(!it?.id||it.editorialStatus==='reserve-pending-independent-review')continue;
       const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
       const audioParts=buildListeningAudioParts(it,{includeDirections:true,includeExample:true,includeQuestions:true});
       const qs=it.questions||[];
@@ -301,7 +301,7 @@ async function buildMockPool(mode){
     }
     const rPool=[...cleanP5];
     for(const it of rds){
-      if(!it?.id)continue;
+      if(!it?.id||it.editorialStatus==='reserve-pending-independent-review')continue;
       const ctxTxt=it.passage||(it.documents||[]).map(d=>d.text||d.content||'').join('\n\n');
       const qs=it.questions||[];
       for(let qi=0;qi<qs.length;qi++){
@@ -315,7 +315,7 @@ async function buildMockPool(mode){
   return dedupPool(shuffle(cleanP5)).slice(0,20);
 }
 
-function makePerms(qs){return qs.map(q=>{const idxs=identityPerm(q);return isPart1(q)?idxs:shuffle(idxs)})}
+function makePerms(qs){return qs.map(q=>{const idxs=identityPerm(q);return (isPart1(q)||q?._part==='Part 2')?idxs:shuffle(idxs)})}
 export async function mockMode(label){
   mkRestoreErr=null;mkAutoSubmitting=false;
   const found=MK_MODES.find(x=>x.label===label||x.id===label);

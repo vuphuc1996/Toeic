@@ -358,7 +358,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "vật dằn ổn định (tàu/hệ thống)",
           "definition_en": "heavy material placed in a ship or system to provide stability"
         }
@@ -374,12 +374,9 @@
         "SHIPPING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Dùng cả trong hàng hải và tài chính.",
       "tips": "Mẹo: Dùng cả trong hàng hải và tài chính.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "ballot-n",
@@ -427,7 +424,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "nhàm chán, sáo rỗng",
           "definition_en": "so lacking in originality as to be obvious and boring"
         }
@@ -443,12 +440,9 @@
         "COMMUNICATION"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Trái nghĩa với 'original / innovative'.",
       "tips": "Mẹo: Trái nghĩa với 'original / innovative'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "banish-v",
@@ -832,7 +826,7 @@
       },
       "senses": [
         {
-          "pos": "preposition",
+          "pos": "prep",
           "meaning_vi": "trừ khi có, ngoại trừ",
           "definition_en": "except for; if not for"
         }
@@ -848,12 +842,9 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Giới từ đứng đầu câu nghĩa là 'nếu không có (sự cố)'.",
       "tips": "Mẹo: Giới từ đứng đầu câu nghĩa là 'nếu không có (sự cố)'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "barter-v",
@@ -981,7 +972,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "nền tảng vững chắc",
           "definition_en": "the fundamental principles or solid foundation on which something is based"
         }
@@ -997,12 +988,9 @@
         "CUSTOMER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'bedrock of + N'.",
       "tips": "Mẹo: 'bedrock of + N'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "behalf-n",
@@ -1013,7 +1001,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự đại diện",
           "definition_en": "in the interests of a person, group, or principle; as a representative of"
         }
@@ -1029,12 +1017,9 @@
         "COMMUNICATION"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: Cụm cố định: 'on behalf of + người/tổ chức'.",
       "tips": "Mẹo: Cụm cố định: 'on behalf of + người/tổ chức'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "belabor-v",
@@ -1045,7 +1030,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "nhắc đi nhắc lại quá mức",
           "definition_en": "to argue or elaborate on a point in excessive detail"
         }
@@ -1061,19 +1046,16 @@
         "OFFICE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'belabor a point' = nói mãi một ý.",
       "verb_forms": {
         "v1": "belabor",
         "v2": "belabored",
         "v3": "belabored",
         "ving": "belaboring",
-        "vs": "belabors"
+        "vs_es": "belabors"
       },
       "tips": "Mẹo: 'belabor a point' = nói mãi một ý.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "benchmark-n",
@@ -1387,7 +1369,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "truyền lại, để lại",
           "definition_en": "to leave property or a legacy to someone by a will or pass it down"
         }
@@ -1403,19 +1385,16 @@
         "FINANCE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Thuật ngữ pháp lý/thừa kế.",
       "verb_forms": {
         "v1": "bequeath",
         "v2": "bequeathed",
         "v3": "bequeathed",
         "ving": "bequeathing",
-        "vs": "bequeaths"
+        "vs_es": "bequeaths"
       },
       "tips": "Mẹo: Thuật ngữ pháp lý/thừa kế.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "bequest-n",
@@ -2101,7 +2080,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "rõ ràng, trắng trợn (vi phạm)",
           "definition_en": "done openly and unashamedly; completely obvious"
         }
@@ -2117,12 +2096,9 @@
         "TECHNOLOGY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'blatant violation / error'.",
       "tips": "Mẹo: 'blatant violation / error'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "blue-collar-adj",
@@ -2282,7 +2258,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "báo trước điềm (tốt/xấu)",
           "definition_en": "to be an omen of a particular outcome"
         }
@@ -2298,19 +2274,16 @@
         "MARKETING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'bode well for' = báo hiệu điều tốt.",
       "verb_forms": {
         "v1": "bode",
         "v2": "boded",
         "v3": "boded",
         "ving": "boding",
-        "vs": "bodes"
+        "vs_es": "bodes"
       },
       "tips": "Mẹo: 'bode well for' = báo hiệu điều tốt.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "boiler-n",
@@ -3361,7 +3334,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "khơi gợi, mở lời (vấn đề nhạy cảm)",
           "definition_en": "to raise a sensitive or difficult subject for discussion"
         }
@@ -3377,19 +3350,16 @@
         "HR"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'broach a subject/topic'.",
       "verb_forms": {
         "v1": "broach",
         "v2": "broached",
         "v3": "broached",
         "ving": "broaching",
-        "vs": "broaches"
+        "vs_es": "broaches"
       },
       "tips": "Mẹo: 'broach a subject/topic'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "broaden-v",
@@ -3400,7 +3370,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "mở rộng",
           "definition_en": "to become or make wider in scope or range"
         }
@@ -3416,19 +3386,16 @@
         "BUSINESS"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: Broad (rộng) + -en (làm cho) -> mở rộng.",
       "verb_forms": {
         "v1": "broaden",
         "v2": "broadened",
         "v3": "broadened",
         "ving": "broadening",
-        "vs": "broadens"
+        "vs_es": "broadens"
       },
       "tips": "Mẹo: Broad (rộng) + -en (làm cho) -> mở rộng.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "brochure-n",
@@ -4124,7 +4091,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "củng cố, chống đỡ thêm",
           "definition_en": "to strengthen, support, or reinforce an argument or structure"
         }
@@ -4140,19 +4107,16 @@
         "MEETING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Đồng nghĩa với 'reinforce / support'.",
       "verb_forms": {
         "v1": "buttress",
         "v2": "buttressed",
         "v3": "buttressed",
         "ving": "buttressing",
-        "vs": "buttresses"
+        "vs_es": "buttresses"
       },
       "tips": "Mẹo: Đồng nghĩa với 'reinforce / support'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "buyer-n",
@@ -4286,7 +4250,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "đi vòng qua, bỏ qua bước trung gian",
           "definition_en": "to go past or around an obstacle or intermediate step"
         }
@@ -4302,19 +4266,16 @@
         "OFFICE"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: 'bypass + step / traffic / middleman'.",
       "verb_forms": {
         "v1": "bypass",
         "v2": "bypassed",
         "v3": "bypassed",
         "ving": "bypassing",
-        "vs": "bypasses"
+        "vs_es": "bypasses"
       },
       "tips": "Mẹo: 'bypass + step / traffic / middleman'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "boast-v",
@@ -4325,7 +4286,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "tự hào sở hữu (tính năng/thành tích)",
           "definition_en": "Possess a feature that is a source of pride."
         }
@@ -4354,7 +4315,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "xem lướt, dạo xem hàng",
           "definition_en": "Survey goods or web pages casually."
         }
@@ -4383,7 +4344,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "thủ tục hành chính rườm rà",
           "definition_en": "Excessively complicated administrative procedure."
         }
@@ -4412,7 +4373,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "nhộn nhịp, tấp nập",
           "definition_en": "Full of energetic and noisy activity."
         }
@@ -4441,7 +4402,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "gây bối rối, khó hiểu",
           "definition_en": "Impossible to understand; perplexing."
         }
@@ -4470,7 +4431,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "cằn cỗi, trống rỗng",
           "definition_en": "Too poor to produce; bleak and lifeless."
         }
@@ -4499,7 +4460,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "muộn màng",
           "definition_en": "Coming or happening later than should have been."
         }
@@ -4528,7 +4489,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "lành tính, vô hại",
           "definition_en": "Gentle and kindly; not harmful."
         }
@@ -4557,7 +4518,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "ảm đạm, không khả quan",
           "definition_en": "Charmless and inhospitable; not hopeful."
         }
@@ -4586,7 +4547,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "thẳng thừng; cùn",
           "definition_en": "Uncompromisingly forthright; not sharp."
         }
@@ -4615,7 +4576,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "ồn ào, náo nhiệt",
           "definition_en": "Noisy, energetic, and cheerful."
         }
@@ -4644,7 +4605,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "lợi ích lớn, điều may mắn",
           "definition_en": "A thing that is helpful or beneficial."
         }
@@ -4673,7 +4634,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "nhanh nhẹn, sôi động (buôn bán)",
           "definition_en": "Active, fast, and energetic."
         }
@@ -4702,7 +4663,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "giòn, dễ gãy/vỡ",
           "definition_en": "Hard but liable to break or shatter easily."
         }
@@ -4731,7 +4692,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "lạc quan, tăng trưởng sôi nổi",
           "definition_en": "Cheerful and optimistic; thriving."
         }
@@ -4760,7 +4721,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "ngắn gọn, vắn tắt",
           "definition_en": "lasting a short time or using few words"
         }

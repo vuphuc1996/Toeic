@@ -189,7 +189,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "mê cung, hệ thống phức tạp",
           "definition_en": "a complicated irregular network of passages or paths; a complex system"
         }
@@ -205,12 +205,9 @@
         "DAILY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Dùng ẩn dụ cho quy trình phức tạp.",
       "tips": "Mẹo: Dùng ẩn dụ cho quy trình phức tạp.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "lack-n",
@@ -244,7 +241,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sự thiếu hụt” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sự thiếu hụt” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -289,7 +285,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “tụt lại phía sau; chậm trễ” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “tụt lại phía sau; chậm trễ” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -400,7 +395,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “cột mốc; địa danh nổi bật” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “cột mốc; địa danh nổi bật” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -439,7 +433,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “làn đường; lối đi” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “làn đường; lối đi” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -478,7 +471,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự sơ suất; sự hết hạn” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự sơ suất; sự hết hạn” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -517,7 +509,6 @@
       "collocations": [],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, A1): Ghi nhớ nghĩa “lớn; quy mô lớn” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, A1): Ghi nhớ nghĩa “lớn; quy mô lớn” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -533,7 +524,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "tiềm ẩn, chưa bộc lộ",
           "definition_en": "existing but not yet developed or manifest; hidden"
         }
@@ -549,12 +540,9 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'latent demand / defect' = nhu cầu/lỗi tiềm ẩn.",
       "tips": "Mẹo: 'latent demand / defect' = nhu cầu/lỗi tiềm ẩn.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "latest-adj",
@@ -588,7 +576,6 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “mới nhất; gần đây nhất” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “mới nhất; gần đây nhất” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -692,7 +679,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “vụ kiện tụng” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “vụ kiện tụng” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -731,7 +717,6 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “luật sư” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “luật sư” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -770,7 +755,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “sự cắt giảm nhân sự” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “sự cắt giảm nhân sự” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -809,7 +793,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “bố cục; mặt bằng” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “bố cục; mặt bằng” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1296,7 +1279,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "nới lỏng, khoan dung (quy định)",
           "definition_en": "permissive, merciful, or tolerant rather than strict"
         }
@@ -1312,12 +1295,9 @@
         "CUSTOMER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Trái nghĩa với 'strict / stringent'.",
       "tips": "Mẹo: Trái nghĩa với 'strict / stringent'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "lessee-n",
@@ -1406,7 +1386,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "tận dụng tối đa",
           "definition_en": "to use something to maximum advantage"
         }
@@ -1422,19 +1402,16 @@
         "MARKETING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Nghĩa TOEIC: tận dụng lợi thế/nguồn lực sẵn có.",
       "verb_forms": {
         "v1": "leverage",
         "v2": "leveraged",
         "v3": "leveraged",
         "ving": "leveraging",
-        "vs": "leverages"
+        "vs_es": "leverages"
       },
       "tips": "Mẹo: Nghĩa TOEIC: tận dụng lợi thế/nguồn lực sẵn có.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "levy-n",
@@ -1522,7 +1499,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "người đầu mối liên lạc",
           "definition_en": "a person who acts as a link to assist communication between groups"
         }
@@ -1538,12 +1515,9 @@
         "HR"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'act/serve as a liaison between A and B'.",
       "tips": "Mẹo: 'act/serve as a liaison between A and B'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "license-v",
@@ -1721,7 +1695,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "danh sách (diễn giả/sản phẩm)",
           "definition_en": "a group of people or things arranged in a row or scheduled to appear"
         }
@@ -1737,12 +1711,9 @@
         "MARKETING"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: 'speaker lineup / product lineup'.",
       "tips": "Mẹo: 'speaker lineup / product lineup'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "liquidate-v",
@@ -2447,7 +2418,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "rõ ràng, dễ hiểu",
           "definition_en": "expressed clearly and easy to understand"
         }
@@ -2463,12 +2434,9 @@
         "EDUCATION"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Đồng nghĩa với 'clear / concise'.",
       "tips": "Mẹo: Đồng nghĩa với 'clear / concise'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "lucrative-adj",
@@ -2563,7 +2531,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "suy yếu, trì trệ",
           "definition_en": "Fail to make progress or be successful."
         }
@@ -2592,7 +2560,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "đáng khen ngợi",
           "definition_en": "Deserving praise and commendation."
         }
@@ -2621,7 +2589,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "lỏng lẻo, thiếu chặt chẽ",
           "definition_en": "Not sufficiently strict, severe, or careful."
         }
@@ -2650,7 +2618,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "hợp pháp, chính đáng",
           "definition_en": "Conforming to the law or to rules."
         }
@@ -2679,7 +2647,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "chịu trách nhiệm pháp lý; dễ bị",
           "definition_en": "Responsible by law; likely to do something."
         }

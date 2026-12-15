@@ -265,7 +265,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự khan hiếm, thiếu hụt",
           "definition_en": "a scarcity or lack of something"
         }
@@ -281,12 +281,9 @@
         "CAREER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'a dearth of' = sự thiếu hụt (= shortage).",
       "tips": "Mẹo: 'a dearth of' = sự thiếu hụt (= shortage).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "debase-v",
@@ -297,7 +294,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "làm giảm giá trị, hạ thấp",
           "definition_en": "to reduce the quality, value, or status of something"
         }
@@ -313,19 +310,16 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: De- (xuống) + base -> hạ thấp giá trị.",
       "verb_forms": {
         "v1": "debase",
         "v2": "debased",
         "v3": "debased",
         "ving": "debasing",
-        "vs": "debases"
+        "vs_es": "debases"
       },
       "tips": "Mẹo: De- (xuống) + base -> hạ thấp giá trị.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "debate-nv",
@@ -401,7 +395,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "làm suy yếu",
           "definition_en": "to make someone or something weak and infirm"
         }
@@ -417,19 +411,16 @@
         "CUSTOMER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Tính từ 'debilitating' = gây suy kiệt.",
       "verb_forms": {
         "v1": "debilitate",
         "v2": "debilitated",
         "v3": "debilitated",
         "ving": "debilitating",
-        "vs": "debilitates"
+        "vs_es": "debilitates"
       },
       "tips": "Mẹo: Tính từ 'debilitating' = gây suy kiệt.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "debit-n",
@@ -630,7 +621,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “thập kỷ; mười năm” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “thập kỷ; mười năm” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -697,7 +687,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "phá hủy nặng nề, làm sụt giảm mạnh",
           "definition_en": "to kill, destroy, or remove a large percentage of something"
         }
@@ -713,19 +703,16 @@
         "SHOPPING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Nghĩa hiện đại: tàn phá phần lớn.",
       "verb_forms": {
         "v1": "decimate",
         "v2": "decimated",
         "v3": "decimated",
         "ving": "decimating",
-        "vs": "decimates"
+        "vs_es": "decimates"
       },
       "tips": "Mẹo: Nghĩa hiện đại: tàn phá phần lớn.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "decisive-adj",
@@ -801,7 +788,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tờ khai; tuyên bố” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tờ khai; tuyên bố” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -877,7 +863,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "ngừng vận hành, tháo dỡ (máy cũ)",
           "definition_en": "to withdraw equipment, a facility, or a system from active service"
         }
@@ -893,19 +879,16 @@
         "TECHNOLOGY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: De- (hủy) + commission (vận hành) -> cho nghỉ hưu máy móc.",
       "verb_forms": {
         "v1": "decommission",
         "v2": "decommissioned",
         "v3": "decommissioned",
         "ving": "decommissioning",
-        "vs": "decommissions"
+        "vs_es": "decommissions"
       },
       "tips": "Mẹo: De- (hủy) + commission (vận hành) -> cho nghỉ hưu máy móc.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "decontamination-n",
@@ -957,7 +940,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "phép lịch sự, tác phong chuẩn mực",
           "definition_en": "behavior in keeping with good taste and propriety"
         }
@@ -973,12 +956,9 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'professional decorum'.",
       "tips": "Mẹo: 'professional decorum'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "decree-n",
@@ -989,7 +969,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "nghị định, sắc lệnh",
           "definition_en": "an official order issued by a legal or government authority"
         }
@@ -1005,12 +985,9 @@
         "CONSTRUCTION"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Thuật ngữ văn bản pháp quy.",
       "tips": "Mẹo: Thuật ngữ văn bản pháp quy.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "dedicate-v",
@@ -1052,7 +1029,7 @@
         "vs_es": "dedicates",
         "v2": "dedicated",
         "v3": "dedicated",
-        "ving": "dedicateing"
+        "ving": "dedicating"
       },
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1395,7 +1372,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự tôn trọng, tuân theo",
           "definition_en": "humble submission and respect toward someone’s judgment or authority"
         }
@@ -1411,12 +1388,9 @@
         "COMMUNICATION"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'in deference to' = để tôn trọng ai.",
       "tips": "Mẹo: 'in deference to' = để tôn trọng ai.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "deferment-n",
@@ -1532,7 +1506,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “thiếu hụt; không đạt chuẩn” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “thiếu hụt; không đạt chuẩn” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1610,7 +1583,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “dứt khoát; cuối cùng” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “dứt khoát; cuối cùng” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1626,7 +1598,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "trang trải, thanh toán đỡ chi phí",
           "definition_en": "to provide money to pay a cost or expense"
         }
@@ -1642,19 +1614,16 @@
         "TRAVEL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Cụm cố định: 'defray the cost/expenses'.",
       "verb_forms": {
         "v1": "defray",
         "v2": "defrayed",
         "v3": "defrayed",
         "ving": "defraying",
-        "vs": "defrays"
+        "vs_es": "defrays"
       },
       "tips": "Mẹo: Cụm cố định: 'defray the cost/expenses'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "defunct-adj",
@@ -1665,7 +1634,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "ngừng hoạt động, không còn tồn tại",
           "definition_en": "no longer existing or functioning"
         }
@@ -1681,12 +1650,9 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Dùng cho website, công ty hoặc phần mềm đã ngừng chạy.",
       "tips": "Mẹo: Dùng cho website, công ty hoặc phần mềm đã ngừng chạy.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "delay-v",
@@ -1876,7 +1842,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “có chủ ý; thận trọng” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “có chủ ý; thận trọng” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1931,7 +1896,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự cân nhắc kỹ lưỡng, thảo luận",
           "definition_en": "long and careful consideration or discussion"
         }
@@ -1947,12 +1912,9 @@
         "PURCHASING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'after careful deliberation'.",
       "tips": "Mẹo: 'after careful deliberation'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "delicate-adj",
@@ -1986,7 +1948,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhạy cảm; dễ vỡ” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhạy cảm; dễ vỡ” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2002,7 +1963,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "vạch rõ, mô tả chi tiết",
           "definition_en": "to describe or portray something precisely"
         }
@@ -2018,19 +1979,16 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Line (đường nét) -> vạch ranh giới rõ ràng.",
       "verb_forms": {
         "v1": "delineate",
         "v2": "delineated",
         "v3": "delineated",
         "ving": "delineating",
-        "vs": "delineates"
+        "vs_es": "delineates"
       },
       "tips": "Mẹo: Line (đường nét) -> vạch ranh giới rõ ràng.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "deliver-v",
@@ -2248,7 +2206,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "cơn lũ, lượng lớn dồn dập (email/đơn hàng)",
           "definition_en": "a severe flood, or a great quantity of something arriving at the same time"
         }
@@ -2264,12 +2222,9 @@
         "WEATHER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'a deluge of calls/orders/inquiries'.",
       "tips": "Mẹo: 'a deluge of calls/orders/inquiries'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "demarcate-v",
@@ -2280,7 +2235,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "phân định ranh giới rõ ràng",
           "definition_en": "to set the boundaries or limits of something clearly"
         }
@@ -2296,19 +2251,16 @@
         "SHIPPING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Danh từ 'demarcation' = sự phân giới.",
       "verb_forms": {
         "v1": "demarcate",
         "v2": "demarcated",
         "v3": "demarcated",
         "ving": "demarcating",
-        "vs": "demarcates"
+        "vs_es": "demarcates"
       },
       "tips": "Mẹo: Danh từ 'demarcation' = sự phân giới.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "demeanor-n",
@@ -2319,7 +2271,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "thái độ, phong thái",
           "definition_en": "outward behavior or bearing"
         }
@@ -2335,12 +2287,9 @@
         "HR"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'calm/professional demeanor'.",
       "tips": "Mẹo: 'calm/professional demeanor'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "demographics-n",
@@ -2421,7 +2370,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “phá dỡ; bác bỏ hoàn toàn” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “phá dỡ; bác bỏ hoàn toàn” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2582,7 +2530,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "phản đối nhẹ, ngần ngại",
           "definition_en": "to raise doubts or objections or show reluctance"
         }
@@ -2598,19 +2546,16 @@
         "MEETING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'demur at + N'.",
       "verb_forms": {
         "v1": "demur",
         "v2": "demured",
         "v3": "demured",
         "ving": "demuring",
-        "vs": "demurs"
+        "vs_es": "demurs"
       },
       "tips": "Mẹo: 'demur at + N'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "demurrage-n",
@@ -2741,7 +2686,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “dày đặc; đông đúc” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “dày đặc; đông đúc” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2971,7 +2915,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “mô tả; khắc họa” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “mô tả; khắc họa” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3016,7 +2959,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “làm cạn kiệt; rút cạn” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “làm cạn kiệt; rút cạn” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3061,7 +3003,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “triển khai; bố trí” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “triển khai; bố trí” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3339,7 +3280,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “tước đoạt; làm mất đi” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “tước đoạt; làm mất đi” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3378,7 +3318,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “phó; người đại diện” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “phó; người đại diện” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3620,7 +3559,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “đáng mong muốn; hấp dẫn” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “đáng mong muốn; hấp dẫn” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3756,7 +3694,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “ngăn chặn; răn đe” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “ngăn chặn; răn đe” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3849,7 +3786,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “xác định; quyết định” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “xác định; quyết định” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3865,7 +3801,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "làm giảm giá trị, làm mất tập trung",
           "definition_en": "to diminish the worth, value, or attractiveness of something"
         }
@@ -3881,19 +3817,16 @@
         "FACILITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Luôn đi với FROM: 'detract from'.",
       "verb_forms": {
         "v1": "detract",
         "v2": "detracted",
         "v3": "detracted",
         "ving": "detracting",
-        "vs": "detracts"
+        "vs_es": "detracts"
       },
       "tips": "Mẹo: Luôn đi với FROM: 'detract from'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "detrimental-adj",
@@ -3927,7 +3860,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “có hại; gây bất lợi” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “có hại; gây bất lợi” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -4064,7 +3996,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “chệch hướng; sai lệch” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “chệch hướng; sai lệch” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -4109,7 +4040,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “vạch ra; sáng chế” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “vạch ra; sáng chế” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -4154,7 +4084,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cống hiến; dành thời gian” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cống hiến; dành thời gian” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -5106,7 +5035,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự chênh lệch",
           "definition_en": "a great difference or inequality"
         }
@@ -5122,12 +5051,9 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'disparity in / between'.",
       "tips": "Mẹo: 'disparity in / between'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "dispatch-n",
@@ -5485,7 +5411,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự bất đồng ý kiến",
           "definition_en": "the expression or holding of opinions at variance with those commonly held"
         }
@@ -5501,12 +5427,9 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Trái nghĩa với 'consensus'.",
       "tips": "Mẹo: Trái nghĩa với 'consensus'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "distort-v",
@@ -5863,7 +5786,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "chuyển hướng (chuyến bay/xe/cuộc gọi)",
           "definition_en": "to cause someone or something to change course or turn from one use to another"
         }
@@ -5879,19 +5802,16 @@
         "TRANSPORT"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: 'divert traffic / flights / calls'.",
       "verb_forms": {
         "v1": "divert",
         "v2": "diverted",
         "v3": "diverted",
         "ving": "diverting",
-        "vs": "diverts"
+        "vs_es": "diverts"
       },
       "tips": "Mẹo: 'divert traffic / flights / calls'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "dividend-n",
@@ -5943,7 +5863,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "tiết lộ (bí mật)",
           "definition_en": "to make known private or sensitive information"
         }
@@ -5959,19 +5879,16 @@
         "BANKING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'divulge confidential information'.",
       "verb_forms": {
         "v1": "divulge",
         "v2": "divulged",
         "v3": "divulged",
         "ving": "divulging",
-        "vs": "divulges"
+        "vs_es": "divulges"
       },
       "tips": "Mẹo: 'divulge confidential information'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "document-v",
@@ -6125,7 +6042,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "tạm ngừng hoạt động, ngủ yên",
           "definition_en": "having normal physical functions suspended or slowed down; temporarily inactive"
         }
@@ -6141,12 +6058,9 @@
         "TECHNOLOGY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'dormant account' = tài khoản không giao dịch.",
       "tips": "Mẹo: 'dormant account' = tài khoản không giao dịch.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "downsize-v",
@@ -6424,7 +6338,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "đáng nghi ngờ, không chắc chắn",
           "definition_en": "hesitating or doubting; not to be relied upon"
         }
@@ -6440,12 +6354,9 @@
         "MEETING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'be dubious about' = nghi ngờ về.",
       "tips": "Mẹo: 'be dubious about' = nghi ngờ về.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "ductwork-n",
@@ -6743,7 +6654,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "giảm dần, thu hẹp dần",
           "definition_en": "to diminish gradually in size, amount, or strength"
         }
@@ -6759,19 +6670,16 @@
         "MARKETING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Nội động từ chỉ sự sụt giảm từ từ.",
       "verb_forms": {
         "v1": "dwindle",
         "v2": "dwindled",
         "v3": "dwindled",
         "ving": "dwindling",
-        "vs": "dwindles"
+        "vs_es": "dwindles"
       },
       "tips": "Mẹo: Nội động từ chỉ sự sụt giảm từ từ.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "daunting-a",
@@ -6782,7 +6690,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "nản lòng, đầy thử thách",
           "definition_en": "Seeming difficult to deal with; intimidating."
         }
@@ -6811,7 +6719,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "thất bại thảm hại",
           "definition_en": "A sudden and ignominious failure."
         }
@@ -6840,7 +6748,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "giảm tốc độ",
           "definition_en": "Reduce the speed of a vehicle or process."
         }
@@ -6869,7 +6777,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "dễ gây hiểu lầm, đánh lừa",
           "definition_en": "Giving an appearance or impression different from the true one."
         }
@@ -6898,7 +6806,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "giải mã, đọc hiểu (chữ/mã)",
           "definition_en": "Convert text into normal language; succeed in understanding."
         }
@@ -6927,7 +6835,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "cho là, coi là",
           "definition_en": "Regard or consider in a specified way."
         }
@@ -6956,7 +6864,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "khéo léo, nhanh nhẹn",
           "definition_en": "Neatly skillful and quick in movement."
         }
@@ -6985,7 +6893,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "xuống cấp, suy thoái",
           "definition_en": "Decline or deteriorate physically or mentally."
         }
@@ -7014,7 +6922,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "phản đối kịch liệt, lấy làm tiếc",
           "definition_en": "Feel or express strong disapproval of."
         }
@@ -7043,7 +6951,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "làm chệch hướng, phá hỏng kế hoạch",
           "definition_en": "Obstruct a process by diverting it from its intended course."
         }
@@ -7072,7 +6980,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "bãi bỏ quy định kiểm soát",
           "definition_en": "Remove regulations or restrictions from."
         }
@@ -7101,7 +7009,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "chế giễu, coi thường",
           "definition_en": "Express contempt for; ridicule."
         }
@@ -7130,7 +7038,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "hoang vắng, đìu hiu",
           "definition_en": "Deserted of people and in a state of bleak emptiness."
         }
@@ -7159,7 +7067,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "nản lòng, chán nản",
           "definition_en": "In low spirits from loss of hope or courage."
         }
@@ -7188,7 +7096,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "thiếu thốn cùng cực",
           "definition_en": "Without the basic necessities of life."
         }
@@ -7217,7 +7125,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "hoàn toàn thiếu vắng",
           "definition_en": "Entirely lacking or free from."
         }
@@ -7246,7 +7154,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "chuyển giao (quyền hạn/nhiệm vụ)",
           "definition_en": "Transfer or delegate power to a lower level."
         }
@@ -7275,7 +7183,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "khéo tay, thành thạo",
           "definition_en": "Showing or having skill, especially with the hands."
         }
@@ -7304,7 +7212,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "bài chỉ trích gay gắt",
           "definition_en": "A forceful and bitter verbal attack."
         }
@@ -7333,7 +7241,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "mang tính giáo huấn, hướng dẫn",
           "definition_en": "Intended to teach or instruct."
         }
@@ -7362,7 +7270,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "rụt rè, thiếu tự tin",
           "definition_en": "Modest or shy because of a lack of self-confidence."
         }
@@ -7391,7 +7299,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "khuếch tán, lan tỏa",
           "definition_en": "Spread or cause to spread over a wide area."
         }
@@ -7420,7 +7328,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "xiêu vẹo, xuống cấp (tòa nhà)",
           "definition_en": "In a state of disrepair or ruin."
         }
@@ -7449,7 +7357,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "nghiêm trọng, cấp bách",
           "definition_en": "Extremely serious or urgent."
         }
@@ -7478,7 +7386,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "nhận ra, phân biệt rõ",
           "definition_en": "Perceive or recognize something."
         }
@@ -7507,7 +7415,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "gây lo lắng, bối rối",
           "definition_en": "Causing one to feel unsettled."
         }
@@ -7536,7 +7444,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "bất mãn, không hài lòng",
           "definition_en": "Angry or dissatisfied."
         }
@@ -7565,7 +7473,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "tháo dỡ (máy móc/gian hàng)",
           "definition_en": "Take a machine or structure to pieces."
         }
@@ -7594,7 +7502,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "khác biệt hoàn toàn",
           "definition_en": "Essentially different in kind; not able to be compared."
         }
@@ -7623,7 +7531,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "phân phát; bỏ qua (dispense with)",
           "definition_en": "Distribute or provide; manage without."
         }
@@ -7652,7 +7560,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "giải tán, phân tán",
           "definition_en": "Distribute or spread over a wide area."
         }
@@ -7681,7 +7589,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "tan biến, tiêu tán",
           "definition_en": "Disappear or cause to disappear."
         }
@@ -7710,7 +7618,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "can ngăn, khuyên đừng làm",
           "definition_en": "Persuade someone not to take a course of action."
         }
@@ -7739,7 +7647,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "chắt lọc, cô đọng (ý chính)",
           "definition_en": "Extract the essential meaning or most important aspects of."
         }
@@ -7768,7 +7676,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "phân nhánh, khác biệt ý kiến",
           "definition_en": "Separate from another route and go in a different direction."
         }
@@ -7797,7 +7705,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "dễ bảo, ngoan ngoãn",
           "definition_en": "Ready to accept control or instruction."
         }
@@ -7826,7 +7734,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "học thuyết, nguyên tắc cốt lõi",
           "definition_en": "A belief or set of beliefs held and taught."
         }
@@ -7855,7 +7763,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "giáo điều, bảo thủ",
           "definition_en": "Inclined to lay down principles as undeniably true."
         }
@@ -7884,7 +7792,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "mạnh tay, quyết liệt",
           "definition_en": "Likely to have a strong or far-reaching effect."
         }
@@ -7913,7 +7821,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự ép buộc, cưỡng bức",
           "definition_en": "Threats or constraints used to force someone."
         }
@@ -7942,7 +7850,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "ngừng sản xuất, ngừng cung cấp",
           "definition_en": "to stop making or offering something"
         }
@@ -7970,7 +7878,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "nội địa, trong nước",
           "definition_en": "within one's own country"
         }

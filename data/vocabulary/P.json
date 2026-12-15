@@ -231,7 +231,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “hiệp ước; thỏa thuận” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “hiệp ước; thỏa thuận” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -288,7 +287,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "giảm nhẹ tạm thời",
           "definition_en": "relieving pain or a problem temporarily without dealing with the underlying cause"
         }
@@ -304,12 +303,9 @@
         "HEALTHCARE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Dùng cho giải pháp xoa dịu tạm thời.",
       "tips": "Mẹo: Dùng cho giải pháp xoa dịu tạm thời.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "pamphlet-n",
@@ -343,7 +339,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tờ rơi; tập sách mỏng” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tờ rơi; tập sách mỏng” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -382,7 +377,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “hội đồng; bảng điều khiển” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “hội đồng; bảng điều khiển” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -421,7 +415,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “giấy tờ hành chính” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “giấy tờ hành chính” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -460,7 +453,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “song song; tương đồng” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “song song; tương đồng” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -597,7 +589,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự ngang bằng, bình đẳng",
           "definition_en": "the state or condition of being equal, especially regarding status or pay"
         }
@@ -613,12 +605,9 @@
         "FINANCE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'pay parity / price parity'.",
       "tips": "Mẹo: 'pay parity / price parity'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "partial-adj",
@@ -652,7 +641,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “một phần; không toàn bộ” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “một phần; không toàn bộ” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1425,7 +1413,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “đang chờ xử lý” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “đang chờ xử lý” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1618,7 +1605,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "công tác phí theo ngày",
           "definition_en": "a daily allowance for expenses, especially while traveling for work"
         }
@@ -1634,12 +1621,9 @@
         "FINANCE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Tiếng Latin nghĩa là 'mỗi ngày'.",
       "tips": "Mẹo: Tiếng Latin nghĩa là 'mỗi ngày'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "perform-v",
@@ -1790,7 +1774,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "định kỳ",
           "definition_en": "appearing or occurring at intervals"
         }
@@ -1806,12 +1790,9 @@
         "TIME"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: Trạng từ 'periodically' = một cách định kỳ (giống regularly).",
       "tips": "Mẹo: Trạng từ 'periodically' = một cách định kỳ (giống regularly).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "periodically-adv",
@@ -2214,7 +2195,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "then chốt, mang tính bước ngoặt",
           "definition_en": "of crucial importance in relation to the development or success of something"
         }
@@ -2230,12 +2211,9 @@
         "CAREER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'play a pivotal role in'.",
       "tips": "Mẹo: 'play a pivotal role in'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "placard-n",
@@ -2246,7 +2224,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "biển báo, tấm bảng",
           "definition_en": "a printed or handwritten notice or sign for public display"
         }
@@ -2262,12 +2240,9 @@
         "TRANSPORT"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Hay gặp trong quy định bãi đậu xe công ty.",
       "tips": "Mẹo: Hay gặp trong quy định bãi đậu xe công ty.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "placement-n",
@@ -2317,7 +2292,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "hợp lý, khả dĩ",
           "definition_en": "seeming reasonable or probable"
         }
@@ -2333,12 +2308,9 @@
         "MEETING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'plausible explanation / reason'.",
       "tips": "Mẹo: 'plausible explanation / reason'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "plumber-n",
@@ -3000,7 +2972,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "ngăn cản, loại trừ khả năng",
           "definition_en": "to prevent from happening or make impossible"
         }
@@ -3016,19 +2988,16 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'preclude + N/V-ing'.",
       "verb_forms": {
         "v1": "preclude",
         "v2": "precluded",
         "v3": "precluded",
         "ving": "precluding",
-        "vs": "precludes"
+        "vs_es": "precludes"
       },
       "tips": "Mẹo: 'preclude + N/V-ing'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "preemptive-adj",
@@ -3039,7 +3008,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "phòng ngừa trước",
           "definition_en": "taken as a measure against something possible, anticipated, or feared"
         }
@@ -3055,12 +3024,9 @@
         "FACILITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Pre- (trước) -> hành động chặn rủi ro từ sớm.",
       "tips": "Mẹo: Pre- (trước) -> hành động chặn rủi ro từ sớm.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "preliminary-adj",
@@ -3366,7 +3332,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "đặc quyền, quyền riêng",
           "definition_en": "a right or privilege exclusive to a particular individual or class"
         }
@@ -3382,12 +3348,9 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Hay đi với sở hữu cách (manager's prerogative).",
       "tips": "Mẹo: Hay đi với sở hữu cách (manager's prerogative).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "prescribe-v",
@@ -4969,7 +4932,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "quá đắt đỏ (đến mức không mua nổi)",
           "definition_en": "excessively high in price or cost so as to prevent purchase or use"
         }
@@ -4985,12 +4948,9 @@
         "FINANCE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'prohibitive cost/price' = giá cao chót vót.",
       "tips": "Mẹo: 'prohibitive cost/price' = giá cao chót vót.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "project-v",
@@ -5198,7 +5158,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "nổi bật, uy tín, hàng đầu",
           "definition_en": "important, famous, or projecting from something"
         }
@@ -5214,12 +5174,9 @@
         "CAREER"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: Đồng nghĩa với 'leading / well-known'.",
       "tips": "Mẹo: Đồng nghĩa với 'leading / well-known'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "promote-v",
@@ -6232,7 +6189,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "lui tới ủng hộ (cửa hàng)",
           "definition_en": "Frequent a store, theater, or restaurant as a customer."
         }
@@ -6261,7 +6218,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "liên tục, vĩnh viễn",
           "definition_en": "Never ending or changing."
         }
@@ -6290,7 +6247,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "kiên trì, bền bỉ",
           "definition_en": "Continue in a course of action despite difficulty."
         }
@@ -6319,7 +6276,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "thích đáng, liên quan trực tiếp",
           "definition_en": "Relevant or applicable to a particular matter."
         }
@@ -6348,7 +6305,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "lao dốc, giảm mạnh",
           "definition_en": "Fall or drop straight down at high speed."
         }
@@ -6377,7 +6334,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "thực tế, thực dụng",
           "definition_en": "Dealing with things sensibly and realistically."
         }
@@ -6406,7 +6363,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "gây ra đột ngột, đẩy nhanh",
           "definition_en": "Cause an event to happen suddenly."
         }
@@ -6435,7 +6392,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "chiếm ưu thế, chủ yếu",
           "definition_en": "Present as the strongest or main element."
         }
@@ -6464,7 +6421,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "uy tín, danh tiếng cao",
           "definition_en": "Widespread respect and admiration."
         }
@@ -6493,7 +6450,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "thắng thế, phổ biến",
           "definition_en": "Prove more powerful than opposing forces."
         }
@@ -6522,7 +6479,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "gia tăng nhanh chóng",
           "definition_en": "Increase rapidly in numbers; multiply."
         }
@@ -6551,7 +6508,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "dễ bị, có xu hướng gặp phải",
           "definition_en": "Likely to suffer from something unpleasant."
         }
@@ -6580,7 +6537,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "thúc đẩy, đẩy tới trước",
           "definition_en": "Drive, push, or cause to move forward."
         }
@@ -6609,7 +6566,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "tiềm năng, tương lai",
           "definition_en": "Expected or expecting to be something in the future."
         }
@@ -6638,7 +6595,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "phát đạt, thịnh vượng",
           "definition_en": "Succeed in material terms; be financially successful."
         }
@@ -6667,7 +6624,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "thận trọng, khôn ngoan",
           "definition_en": "Acting with or showing care and thought for the future."
         }
@@ -6696,7 +6653,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "tự nhận là, có vẻ như",
           "definition_en": "Appear or claim to be or do something."
         }

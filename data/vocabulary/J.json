@@ -128,7 +128,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “thuật ngữ chuyên ngành” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “thuật ngữ chuyên ngành” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -432,7 +431,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “chung; liên kết” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “chung; liên kết” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -605,7 +603,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đánh giá; xét xử” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đánh giá; xét xử” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -643,7 +640,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “thuộc tư pháp; tòa án” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “thuộc tư pháp; tòa án” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -682,7 +678,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “giao lộ; điểm nối” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “giao lộ; điểm nối” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -698,7 +693,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "thời điểm then chốt",
           "definition_en": "a particular point in events or time"
         }
@@ -714,12 +709,9 @@
         "TIME"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Cụm cố định: 'at this juncture' = vào lúc này.",
       "tips": "Mẹo: Cụm cố định: 'at this juncture' = vào lúc này.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "junior-adj",
@@ -895,7 +887,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
-      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “non nớt; thuộc thanh thiếu niên” gắn với ngữ cảnh công việc.",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “non nớt; thuộc thanh thiếu niên” gắn với ngữ cảnh công việc.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [

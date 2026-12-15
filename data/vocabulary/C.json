@@ -11,7 +11,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "nhịp độ đều đặn (họp/phát hành)",
           "definition_en": "a regular, rhythmic sequence or schedule of events"
         }
@@ -27,12 +27,9 @@
         "TIME"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'release cadence / meeting cadence'.",
       "tips": "Mẹo: 'release cadence / meeting cadence'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "calamity-n",
@@ -459,7 +456,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự thẳng thắn, chân thành",
           "definition_en": "the quality of being open, honest, and frank in expression"
         }
@@ -475,12 +472,9 @@
         "COMMUNICATION"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Tính từ 'candid' = thẳng thắn.",
       "tips": "Mẹo: Tính từ 'candid' = thẳng thắn.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "canvass-v",
@@ -534,7 +528,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "khả năng, năng lực",
           "definition_en": "the power or ability to do something"
         }
@@ -550,12 +544,9 @@
         "BUSINESS"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: Đuôi -ity là danh từ từ tính từ 'capable'.",
       "tips": "Mẹo: Đuôi -ity là danh từ từ tính từ 'capable'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "capable-adj",
@@ -1296,7 +1287,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "bảng thực đơn / quyền tự do",
           "definition_en": "a menu or list of items; freedom to act as one chooses (carte blanche)"
         }
@@ -1312,12 +1303,9 @@
         "SHOPPING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'a la carte' = chọn từng món lẻ.",
       "tips": "Mẹo: 'a la carte' = chọn từng món lẻ.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "cartel-n",
@@ -1772,7 +1760,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "cuộc họp kín nhóm nhỏ",
           "definition_en": "a closed meeting of members of a group or party to decide policy"
         }
@@ -1788,12 +1776,9 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Từ chỉ cuộc họp nhóm trước phiên chính thức.",
       "tips": "Mẹo: Từ chỉ cuộc họp nhóm trước phiên chính thức.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "cause-v",
@@ -1947,7 +1932,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "điều lưu ý, cảnh báo ngoại lệ",
           "definition_en": "a warning or proviso of specific stipulations, conditions, or limitations"
         }
@@ -1963,12 +1948,9 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'with one caveat' = kèm một điều kiện lưu ý.",
       "tips": "Mẹo: 'with one caveat' = kèm một điều kiện lưu ý.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "cease-v",
@@ -2069,7 +2051,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "khiển trách chính thức",
           "definition_en": "to express severe disapproval of someone or something, especially formally"
         }
@@ -2085,19 +2067,16 @@
         "QUALITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Khác 'censor' (kiểm duyệt); censure = khiển trách.",
       "verb_forms": {
         "v1": "censure",
         "v2": "censured",
         "v3": "censured",
         "ving": "censuring",
-        "vs": "censures"
+        "vs_es": "censures"
       },
       "tips": "Mẹo: Khác 'censor' (kiểm duyệt); censure = khiển trách.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "census-n",
@@ -2376,7 +2355,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự thất vọng, bực mình",
           "definition_en": "distress or embarrassment at having failed or been humiliated"
         }
@@ -2392,12 +2371,9 @@
         "AIRPORT"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'to someone's chagrin' = thật đáng thất vọng cho ai.",
       "tips": "Mẹo: 'to someone's chagrin' = thật đáng thất vọng cho ai.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "chairperson-n",
@@ -2649,7 +2625,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "hộ tống, đi kèm giám sát",
           "definition_en": "to accompany and look after someone or a group to ensure proper conduct"
         }
@@ -2665,19 +2641,16 @@
         "EVENT"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Dùng trong sự kiện tham quan đoàn khách.",
       "verb_forms": {
         "v1": "chaperone",
         "v2": "chaperoned",
         "v3": "chaperoned",
         "ving": "chaperoning",
-        "vs": "chaperones"
+        "vs_es": "chaperones"
       },
       "tips": "Mẹo: Dùng trong sự kiện tham quan đoàn khách.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "charge-v",
@@ -3157,7 +3130,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "theo thứ tự thời gian",
           "definition_en": "arranged in the order in which events happened in time"
         }
@@ -3173,12 +3146,9 @@
         "TIME"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Cụm cố định: 'in chronological order' = từ cũ đến mới hoặc ngược lại theo thời gian.",
       "tips": "Mẹo: Cụm cố định: 'in chronological order' = từ cũ đến mới hoặc ngược lại theo thời gian.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "circulate-v",
@@ -3273,7 +3243,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "thận trọng, cân nhắc kỹ",
           "definition_en": "wary and unwilling to take risks; cautious"
         }
@@ -3289,12 +3259,9 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Circum- (xung quanh) + spect (nhìn) -> nhìn trước ngó sau.",
       "tips": "Mẹo: Circum- (xung quanh) + spect (nhìn) -> nhìn trước ngó sau.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "circumstance-n",
@@ -3346,7 +3313,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "lách, né tránh (quy định)",
           "definition_en": "to find a way around an obstacle, rule, or restriction"
         }
@@ -3362,19 +3329,16 @@
         "OFFICE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'circumvent rules / regulations'.",
       "verb_forms": {
         "v1": "circumvent",
         "v2": "circumvented",
         "v3": "circumvented",
         "ving": "circumventing",
-        "vs": "circumvents"
+        "vs_es": "circumvents"
       },
       "tips": "Mẹo: 'circumvent rules / regulations'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "cite-v",
@@ -3979,7 +3943,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "hợp nhất lại thành một",
           "definition_en": "to come together to form one mass, group, or whole"
         }
@@ -3995,19 +3959,16 @@
         "HR"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'coalesce into' = gộp lại thành.",
       "verb_forms": {
         "v1": "coalesce",
         "v2": "coalesced",
         "v3": "coalesced",
         "ving": "coalescing",
-        "vs": "coalesces"
+        "vs_es": "coalesces"
       },
       "tips": "Mẹo: 'coalesce into' = gộp lại thành.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "coalition-n",
@@ -4096,7 +4057,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "ép buộc",
           "definition_en": "to persuade an unwilling person to do something by using force or threats"
         }
@@ -4112,19 +4073,16 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Danh từ 'coercion' = sự cưỡng ép.",
       "verb_forms": {
         "v1": "coerce",
         "v2": "coerced",
         "v3": "coerced",
         "ving": "coercing",
-        "vs": "coerces"
+        "vs_es": "coerces"
       },
       "tips": "Mẹo: Danh từ 'coercion' = sự cưỡng ép.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "coercive-adj",
@@ -4209,7 +4167,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "nhận thức rõ về",
           "definition_en": "having knowledge or being aware of something"
         }
@@ -4225,12 +4183,9 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Luôn đi với OF: 'cognizant of' (= aware of).",
       "tips": "Mẹo: Luôn đi với OF: 'cognizant of' (= aware of).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "coherent-adj",
@@ -4500,7 +4455,7 @@
         "vs_es": "collaborates",
         "v2": "collaborated",
         "v3": "collaborated",
-        "ving": "collaborateing"
+        "ving": "collaborating"
       },
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -4990,7 +4945,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "tương xứng với",
           "definition_en": "corresponding in size, degree, or proportion"
         }
@@ -5006,12 +4961,9 @@
         "CAREER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Cụm kinh điển trong tin tuyển dụng: 'commensurate with'.",
       "tips": "Mẹo: Cụm kinh điển trong tin tuyển dụng: 'commensurate with'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "commerce-n",
@@ -5117,7 +5069,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "chia sẻ, cảm thông",
           "definition_en": "to express or feel sympathy or pity for someone"
         }
@@ -5133,19 +5085,16 @@
         "COMMUNICATION"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'commiserate with someone'.",
       "verb_forms": {
         "v1": "commiserate",
         "v2": "commiserated",
         "v3": "commiserated",
         "ving": "commiserating",
-        "vs": "commiserates"
+        "vs_es": "commiserates"
       },
       "tips": "Mẹo: 'commiserate with someone'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "commission-n",
@@ -5657,7 +5606,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "súc tích mà đầy đủ",
           "definition_en": "containing or presenting the essential facts in a comprehensive yet brief way"
         }
@@ -5673,12 +5622,9 @@
         "EDUCATION"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Danh từ 'compendium' = bản tóm lược tổng hợp.",
       "tips": "Mẹo: Danh từ 'compendium' = bản tóm lược tổng hợp.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "compensate-v",
@@ -6524,7 +6470,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "cư xử, phù hợp với",
           "definition_en": "to conduct or behave oneself in a specified manner; to agree with"
         }
@@ -6540,19 +6486,16 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'comport with' = phù hợp/tương thích với.",
       "verb_forms": {
         "v1": "comport",
         "v2": "comported",
         "v3": "comported",
         "ving": "comporting",
-        "vs": "comports"
+        "vs_es": "comports"
       },
       "tips": "Mẹo: 'comport with' = phù hợp/tương thích với.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "compost-n",
@@ -7224,7 +7167,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "đi kèm đồng thời",
           "definition_en": "naturally accompanying or associated with something at the same time"
         }
@@ -7240,12 +7183,9 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Chỉ yếu tố phát sinh song hành.",
       "tips": "Mẹo: Chỉ yếu tố phát sinh song hành.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "concourse-n",
@@ -7256,7 +7196,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sảnh lớn (sân bay/nhà ga)",
           "definition_en": "a large open area inside or in front of a public building such as an airport or station"
         }
@@ -7272,12 +7212,9 @@
         "TRANSPORT"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Hay xuất hiện trong thông báo sân bay/ga tàu Part 4.",
       "tips": "Mẹo: Hay xuất hiện trong thông báo sân bay/ga tàu Part 4.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "concur-v",
@@ -7459,7 +7396,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "kênh trung gian, ống dẫn",
           "definition_en": "a channel, pipe, or intermediary through which something is conveyed"
         }
@@ -7475,12 +7412,9 @@
         "MARKETING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'conduit for/to'.",
       "tips": "Mẹo: 'conduit for/to'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "confer-v",
@@ -7996,7 +7930,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "gộp nhầm, đánh đồng hai thứ",
           "definition_en": "to combine two or more ideas, texts, or sets of information into one mistakenly"
         }
@@ -8012,19 +7946,16 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'conflate A with B'.",
       "verb_forms": {
         "v1": "conflate",
         "v2": "conflated",
         "v3": "conflated",
         "ving": "conflating",
-        "vs": "conflates"
+        "vs_es": "conflates"
       },
       "tips": "Mẹo: 'conflate A with B'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "conform-v",
@@ -8119,7 +8050,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "hòa đồng, dễ chịu (môi trường)",
           "definition_en": "pleasant, friendly, and suited to one’s tastes or personality"
         }
@@ -8135,12 +8066,9 @@
         "FACILITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'congenial environment / colleagues'.",
       "tips": "Mẹo: 'congenial environment / colleagues'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "conjecture-n",
@@ -8151,7 +8079,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự phỏng đoán chưa có bằng chứng",
           "definition_en": "an opinion or conclusion formed on the basis of incomplete information"
         }
@@ -8167,12 +8095,9 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Trái nghĩa với 'fact / evidence'.",
       "tips": "Mẹo: Trái nghĩa với 'fact / evidence'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "connecting-flight-n",
@@ -8533,7 +8458,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "gửi hàng, giao phó",
           "definition_en": "to deliver or send goods to someone, or hand something over"
         }
@@ -8549,19 +8474,16 @@
         "TRANSPORT"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Danh từ 'consignment' = lô hàng gửi.",
       "verb_forms": {
         "v1": "consign",
         "v2": "consigned",
         "v3": "consigned",
         "ving": "consigning",
-        "vs": "consigns"
+        "vs_es": "consigns"
       },
       "tips": "Mẹo: Danh từ 'consignment' = lô hàng gửi.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "consignee-n",
@@ -8861,7 +8783,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự hoang mang, lo ngại",
           "definition_en": "feelings of anxiety or dismay, typically at something unexpected"
         }
@@ -8877,12 +8799,9 @@
         "FINANCE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Danh từ chỉ sự sửng sốt/bất an.",
       "tips": "Mẹo: Danh từ chỉ sự sửng sốt/bất an.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "constrain-v",
@@ -8997,7 +8916,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "hiểu theo nghĩa, diễn giải",
           "definition_en": "to interpret words or actions in a particular way"
         }
@@ -9013,19 +8932,16 @@
         "COMMUNICATION"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Hay dùng bị động 'be construed as'.",
       "verb_forms": {
         "v1": "construe",
         "v2": "construed",
         "v3": "construed",
         "ving": "construing",
-        "vs": "construes"
+        "vs_es": "construes"
       },
       "tips": "Mẹo: Hay dùng bị động 'be construed as'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "consultancy-n",
@@ -9639,7 +9555,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "tùy thuộc vào (điều kiện)",
           "definition_en": "subject to chance or dependent on certain conditions"
         }
@@ -9655,12 +9571,9 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Luôn đi với ON/UPON: 'contingent on/upon'.",
       "tips": "Mẹo: Luôn đi với ON/UPON: 'contingent on/upon'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "contract-v",
@@ -9922,7 +9835,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "vi phạm, làm trái (luật)",
           "definition_en": "to violate the prohibition or order of a law, treaty, or code of conduct"
         }
@@ -9938,19 +9851,16 @@
         "QUALITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Đồng nghĩa với 'violate'.",
       "verb_forms": {
         "v1": "contravene",
         "v2": "contravened",
         "v3": "contravened",
         "ving": "contravening",
-        "vs": "contravenes"
+        "vs_es": "contravenes"
       },
       "tips": "Mẹo: Đồng nghĩa với 'violate'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "contribute-v",
@@ -10008,7 +9918,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "bài toán hóc búa, tình thế khó xử",
           "definition_en": "a confusing and difficult problem or question"
         }
@@ -10024,12 +9934,9 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Đồng nghĩa với 'dilemma / puzzle'.",
       "tips": "Mẹo: Đồng nghĩa với 'dilemma / puzzle'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "convene-v",
@@ -10463,7 +10370,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "vui vẻ, thân mật (tiệc/hội nghị)",
           "definition_en": "friendly, lively, and enjoyable in atmosphere or company"
         }
@@ -10479,12 +10386,9 @@
         "FOOD"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Dùng mô tả không khí tiệc công ty.",
       "tips": "Mẹo: Dùng mô tả không khí tiệc công ty.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "cooling-n",
@@ -10682,7 +10586,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "rất nhiều, phong phú (ghi chú/dữ liệu)",
           "definition_en": "abundant in supply or quantity"
         }
@@ -10698,12 +10602,9 @@
         "OFFICE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'copious notes / data'.",
       "tips": "Mẹo: 'copious notes / data'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "cordial-adj",
@@ -10714,7 +10615,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "thân ái, hòa nhã",
           "definition_en": "warm and friendly"
         }
@@ -10730,12 +10631,9 @@
         "COMMUNICATION"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Trạng từ 'cordially' hay dùng trong thư mời.",
       "tips": "Mẹo: Trạng từ 'cordially' hay dùng trong thư mời.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "corollary-n",
@@ -10746,7 +10644,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "hệ quả tất yếu",
           "definition_en": "a proposition that follows from one already proved; a natural consequence"
         }
@@ -10762,12 +10660,9 @@
         "HR"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'natural corollary of'.",
       "tips": "Mẹo: 'natural corollary of'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "corporation-tax-n",
@@ -10904,7 +10799,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "chứng thực, củng cố thêm (bằng chứng)",
           "definition_en": "to confirm or give support to a statement, theory, or finding"
         }
@@ -10920,19 +10815,16 @@
         "QUALITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Dùng cho số liệu/tài liệu xác nhận chéo.",
       "verb_forms": {
         "v1": "corroborate",
         "v2": "corroborated",
         "v3": "corroborated",
         "ving": "corroborating",
-        "vs": "corroborates"
+        "vs_es": "corroborates"
       },
       "tips": "Mẹo: Dùng cho số liệu/tài liệu xác nhận chéo.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "cost-v",
@@ -11486,7 +11378,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự tin cậy, giá trị tin tưởng",
           "definition_en": "belief in or acceptance of something as true"
         }
@@ -11502,12 +11394,9 @@
         "MARKETING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Cụm cố định: 'lend credence to'.",
       "tips": "Mẹo: Cụm cố định: 'lend credence to'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "credential-n",
@@ -12088,7 +11977,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "thuộc về ẩm thực, nấu nướng",
           "definition_en": "of or for cooking and the kitchen"
         }
@@ -12104,12 +11993,9 @@
         "HOTEL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'culinary team / skills / event'.",
       "tips": "Mẹo: 'culinary team / skills / event'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "culminate-v",
@@ -12120,7 +12006,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "lên đến đỉnh điểm, kết thúc bằng",
           "definition_en": "to reach a climax or point of highest development"
         }
@@ -12136,19 +12022,16 @@
         "TIME"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Luôn đi với IN: 'culminate in'.",
       "verb_forms": {
         "v1": "culminate",
         "v2": "culminated",
         "v3": "culminated",
         "ving": "culminating",
-        "vs": "culminates"
+        "vs_es": "culminates"
       },
       "tips": "Mẹo: Luôn đi với IN: 'culminate in'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "culpable-adj",
@@ -12159,7 +12042,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "có lỗi, phải chịu trách nhiệm",
           "definition_en": "deserving blame; responsible for a wrong or fault"
         }
@@ -12175,12 +12058,9 @@
         "SHIPPING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Thuật ngữ pháp lý.",
       "tips": "Mẹo: Thuật ngữ pháp lý.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "cumbersome-adj",
@@ -12284,7 +12164,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "kiềm chế, hạn chế",
           "definition_en": "to restrain or keep something under control"
         }
@@ -12300,19 +12180,16 @@
         "OFFICE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'curb waste / emissions / spending'.",
       "verb_forms": {
         "v1": "curb",
         "v2": "curbed",
         "v3": "curbed",
         "ving": "curbing",
-        "vs": "curbs"
+        "vs_es": "curbs"
       },
       "tips": "Mẹo: 'curb waste / emissions / spending'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "current-adj",
@@ -12404,7 +12281,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "qua loa, sơ sài",
           "definition_en": "hasty and therefore not thorough or detailed"
         }
@@ -12420,12 +12297,9 @@
         "QUALITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'a cursory glance / check'.",
       "tips": "Mẹo: 'a cursory glance / check'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "curtail-v",
@@ -12484,7 +12358,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự cắt giảm",
           "definition_en": "the action or fact of reducing or restricting something"
         }
@@ -12500,12 +12374,9 @@
         "FACILITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Danh từ của 'curtail'.",
       "tips": "Mẹo: Danh từ của 'curtail'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "custodial-adj",
@@ -12919,7 +12790,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự thận trọng, cảnh báo",
           "definition_en": "Care taken to avoid danger or mistakes."
         }
@@ -12948,7 +12819,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "tắc nghẽn, ùn ứ",
           "definition_en": "Blocked with traffic or people."
         }
@@ -12977,7 +12848,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "dễ thấy, nổi bật",
           "definition_en": "Standing out so as to be clearly visible."
         }
@@ -13006,7 +12877,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "cấu thành, tạo nên",
           "definition_en": "Be a part of a whole."
         }
@@ -13035,7 +12906,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "tham vấn, hỏi ý kiến",
           "definition_en": "Seek information or advice from."
         }
@@ -13064,7 +12935,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "vô tâm, nhẫn tâm",
           "definition_en": "Showing an insensitive disregard for others."
         }
@@ -13093,7 +12964,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "thất thường, hay thay đổi",
           "definition_en": "Given to sudden and unaccountable changes."
         }
@@ -13122,7 +12993,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "cốt lõi, quan trọng bậc nhất",
           "definition_en": "Of the greatest importance; fundamental."
         }
@@ -13151,7 +13022,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "ăn mòn; gay gắt",
           "definition_en": "Able to burn or corrode; sarcastic."
         }
@@ -13180,7 +13051,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sức hút cá nhân",
           "definition_en": "Compelling attractiveness or charm."
         }
@@ -13209,7 +13080,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "kinh niên, kéo dài dai dẳng",
           "definition_en": "Persisting for a long time or constantly recurring."
         }
@@ -13238,7 +13109,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "bí mật, lén lút",
           "definition_en": "Kept secret or done secretively."
         }
@@ -13267,7 +13138,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "khổng lồ, to lớn",
           "definition_en": "Extremely large."
         }
@@ -13296,7 +13167,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "chống lại, ngăn chặn",
           "definition_en": "Take action to reduce or prevent."
         }
@@ -13325,7 +13196,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "tuân thủ đúng quy chuẩn",
           "definition_en": "Inclined to agree or obey rules."
         }
@@ -13354,7 +13225,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "hòa giải, xoa dịu",
           "definition_en": "Intended or likely to placate or pacify."
         }
@@ -13383,7 +13254,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "tận tâm, chu đáo",
           "definition_en": "Wishing to do one's work or duty well."
         }
@@ -13412,7 +13283,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "khẳng định; đối phó cạnh tranh",
           "definition_en": "Assert something as a position; struggle to surmount."
         }
@@ -13441,7 +13312,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "gây tranh cãi",
           "definition_en": "Causing or likely to cause an argument."
         }
@@ -13470,7 +13341,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "tiếp giáp, liền kề",
           "definition_en": "Sharing a common border; touching."
         }
@@ -13499,7 +13370,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "xoay xở, thiết kế khéo",
           "definition_en": "Create or bring about by deliberate use of skill."
         }
@@ -13528,7 +13399,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "hội tụ, gặp nhau tại một điểm",
           "definition_en": "Tend to meet at a point."
         }
@@ -13557,7 +13428,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "chống lại, làm giảm tác dụng",
           "definition_en": "Act against something to reduce its force."
         }
@@ -13586,7 +13457,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "giả mạo, hàng nhái",
           "definition_en": "Made in exact imitation of something valuable."
         }
@@ -13615,7 +13486,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "kín đáo, bí mật",
           "definition_en": "Not openly acknowledged or displayed."
         }
@@ -13644,7 +13515,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "khao khát, mong muốn có được",
           "definition_en": "Yearn to possess or have something."
         }
@@ -13673,7 +13544,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "hoài nghi, đa nghi",
           "definition_en": "Believing people are motivated purely by self-interest."
         }
@@ -13702,7 +13573,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "tiến hành, thực hiện",
           "definition_en": "to organize and carry out an activity"
         }
@@ -13730,7 +13601,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "nhất quán, ổn định",
           "definition_en": "always behaving or happening in the same way"
         }

@@ -222,7 +222,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “yếu tố; nhân tố” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “yếu tố; nhân tố” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -303,7 +302,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “khoa; đội ngũ giảng viên; năng lực” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “khoa; đội ngũ giảng viên; năng lực” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -393,7 +391,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “chững lại; suy yếu” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “chững lại; suy yếu” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -432,7 +429,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “quen thuộc; thông thạo” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “quen thuộc; thông thạo” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -588,7 +584,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “thuận lợi; có lợi” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “thuận lợi; có lợi” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -745,7 +740,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “liên bang” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “liên bang” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -784,7 +778,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phí; lệ phí” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phí; lệ phí” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -843,7 +836,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "giả vờ",
           "definition_en": "to pretend to be affected by a feeling, state, or injury"
         }
@@ -859,19 +852,16 @@
         "CAREER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Đồng nghĩa với 'pretend'.",
       "verb_forms": {
         "v1": "feign",
         "v2": "feigned",
         "v3": "feigned",
         "ving": "feigning",
-        "vs": "feigns"
+        "vs_es": "feigns"
       },
       "tips": "Mẹo: Đồng nghĩa với 'pretend'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "ferry-n",
@@ -952,7 +942,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “lấy về; bán được giá” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “lấy về; bán được giá” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -991,7 +980,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “thất bại thảm hại” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “thất bại thảm hại” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1007,7 +995,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "độ trung thực, chính xác (âm thanh/hình ảnh)",
           "definition_en": "faithfulness to a person, cause, or standard; exactness of reproduction"
         }
@@ -1023,12 +1011,9 @@
         "QUALITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Viết tắt quen thuộc là 'Hi-Fi' (High Fidelity).",
       "tips": "Mẹo: Viết tắt quen thuộc là 'Hi-Fi' (High Fidelity).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "fiduciary-adj",
@@ -1039,7 +1024,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "thuộc ủy thác tài chính",
           "definition_en": "involving trust, especially with regard to the relationship between a trustee and beneficiary"
         }
@@ -1055,12 +1040,9 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Từ chuyên ngành tài chính-ngân hàng.",
       "tips": "Mẹo: Từ chuyên ngành tài chính-ngân hàng.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "figure-n",
@@ -1094,7 +1076,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “số liệu; nhân vật” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “số liệu; nhân vật” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1139,7 +1120,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “nộp (hồ sơ); lưu trữ” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “nộp (hồ sơ); lưu trữ” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1184,7 +1164,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “lọc; sàng lọc” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “lọc; sàng lọc” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1223,7 +1202,6 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “cuối cùng; chung cuộc” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “cuối cùng; chung cuộc” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1546,7 +1524,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “tiền phạt” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “tiền phạt” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1667,7 +1644,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “công ty; hãng” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “công ty; hãng” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1916,7 +1892,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "hoàn hảo, không tì vết",
           "definition_en": "without any blemishes or imperfections; perfect"
         }
@@ -1932,12 +1908,9 @@
         "QUALITY"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: Flaw (lỗi) + -less (không) -> không lỗi.",
       "tips": "Mẹo: Flaw (lỗi) + -less (không) -> không lỗi.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "fleet-n",
@@ -2534,7 +2507,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "tiền thân, người đi đầu",
           "definition_en": "a person or thing that precedes the coming or development of someone or something else"
         }
@@ -2550,12 +2523,9 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Fore- (trước) + runner -> mẫu đi trước.",
       "tips": "Mẹo: Fore- (trước) + runner -> mẫu đi trước.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "foresee-v",
@@ -2739,7 +2709,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "từ bỏ, không nhận (quyền lợi)",
           "definition_en": "to omit or decline to take something pleasant or valuable; to go without"
         }
@@ -2755,19 +2725,16 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Khác 'forego' (đi trước); forgo = bỏ qua/không lấy.",
       "verb_forms": {
         "v1": "forgo",
-        "v2": "forgoed",
-        "v3": "forgoed",
+        "v2": "forwent",
+        "v3": "forgone",
         "ving": "forgoing",
-        "vs": "forgoes"
+        "vs_es": "forgoes"
       },
       "tips": "Mẹo: Khác 'forego' (đi trước); forgo = bỏ qua/không lấy.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "forklift-n",
@@ -2861,7 +2828,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "xây dựng, đề ra (kế hoạch/chiến lược)",
           "definition_en": "to create or devise methodically a strategy or proposal"
         }
@@ -2877,19 +2844,16 @@
         "MARKETING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Hay đi với 'plan', 'policy', 'strategy'.",
       "verb_forms": {
         "v1": "formulate",
         "v2": "formulated",
         "v3": "formulated",
         "ving": "formulating",
-        "vs": "formulates"
+        "vs_es": "formulates"
       },
       "tips": "Mẹo: Hay đi với 'plan', 'policy', 'strategy'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "fortify-v",
@@ -2900,7 +2864,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "tăng cường, củng cố",
           "definition_en": "to strengthen a place or system against attack or failure"
         }
@@ -2916,19 +2880,16 @@
         "QUALITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Đuôi -fy là động từ.",
       "verb_forms": {
         "v1": "fortify",
-        "v2": "fortifyed",
-        "v3": "fortifyed",
+        "v2": "fortified",
+        "v3": "fortified",
         "ving": "fortifying",
-        "vs": "fortifys"
+        "vs_es": "fortifies"
       },
       "tips": "Mẹo: Đuôi -fy là động từ.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "forward-v",
@@ -2984,7 +2945,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "thúc đẩy, nuôi dưỡng",
           "definition_en": "to encourage or promote the development of something"
         }
@@ -3000,19 +2961,16 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Nghĩa TOEIC: khuyến khích phát triển (innovation, teamwork).",
       "verb_forms": {
         "v1": "foster",
         "v2": "fostered",
         "v3": "fostered",
         "ving": "fostering",
-        "vs": "fosters"
+        "vs_es": "fosters"
       },
       "tips": "Mẹo: Nghĩa TOEIC: khuyến khích phát triển (innovation, teamwork).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "fragile-adj",
@@ -3196,7 +3154,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "gian lận, lừa đảo",
           "definition_en": "obtained, done by, or involving deception, especially criminal deception"
         }
@@ -3212,12 +3170,9 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Danh từ gốc là 'fraud' (sự gian lận).",
       "tips": "Mẹo: Danh từ gốc là 'fraud' (sự gian lận).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "freight-n",
@@ -3399,7 +3354,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "phúc lợi phụ; rìa ngoài",
           "definition_en": "an extra benefit or the outer edge of an area or group"
         }
@@ -3415,12 +3370,9 @@
         "CAREER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Cụm cố định HR: 'fringe benefits'.",
       "tips": "Mẹo: Cụm cố định HR: 'fringe benefits'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "fruition-n",
@@ -3431,7 +3383,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự đơm hoa kết trái, thành hiện thực",
           "definition_en": "the point at which a plan or project is realized"
         }
@@ -3447,12 +3399,9 @@
         "CAREER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Cụm cố định: 'come to fruition'.",
       "tips": "Mẹo: Cụm cố định: 'come to fruition'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "fulfill-v",
@@ -3661,7 +3610,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "đáng gờm, rất lớn",
           "definition_en": "Inspiring fear or respect through size or capability."
         }
@@ -3690,7 +3639,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "phù phiếm, không cần thiết",
           "definition_en": "Not having any serious purpose or value."
         }
@@ -3719,7 +3668,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "tiết kiệm, đạm bạc",
           "definition_en": "Sparing or economical with money."
         }

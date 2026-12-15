@@ -40,7 +40,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “giải quyết; xử lý” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “giải quyết; xử lý” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -79,7 +78,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chiến thuật; phương pháp” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chiến thuật; phương pháp” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -124,7 +122,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “điều chỉnh cho phù hợp riêng” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “điều chỉnh cho phù hợp riêng” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -163,7 +160,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “nhân tài; tài năng” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “nhân tài; tài năng” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -202,7 +198,6 @@
       "collocations": [],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “hữu hình; rõ ràng” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “hữu hình; rõ ràng” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -385,7 +380,6 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “thuế” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “thuế” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1057,7 +1051,6 @@
       "collocations": [],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “kỹ thuật; phương pháp” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “kỹ thuật; phương pháp” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1096,7 +1089,6 @@
       "collocations": [],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “công nghệ” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “công nghệ” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1135,7 +1127,6 @@
       "collocations": [],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
-      "tip": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhàm chán; tẻ nhạt” gắn với ví dụ công sở.",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhàm chán; tẻ nhạt” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1463,7 +1454,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "mỏng manh, yếu ớt",
           "definition_en": "very weak or slight"
         }
@@ -1479,12 +1470,9 @@
         "QUALITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'tenuous link / grasp'.",
       "tips": "Mẹo: 'tenuous link / grasp'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "tenure-n",
@@ -2500,7 +2488,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "bản chép lời; bảng điểm",
           "definition_en": "a written or printed version of material originally presented in another medium"
         }
@@ -2516,12 +2504,9 @@
         "COMMUNICATION"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: Trans- (chuyển) + script (viết) -> viết lại nguyên văn lời nói.",
       "tips": "Mẹo: Trans- (chuyển) + script (viết) -> viết lại nguyên văn lời nói.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "transfer-nv",
@@ -3345,7 +3330,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "tương đương với (thường nghĩa tiêu cực)",
           "definition_en": "Equivalent in seriousness to; virtually the same as."
         }
@@ -3374,7 +3359,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "ngăn chặn, làm thất bại",
           "definition_en": "Prevent someone from accomplishing something."
         }
@@ -3403,7 +3388,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "chịu đựng, cho phép",
           "definition_en": "Allow the existence or occurrence of."
         }
@@ -3432,7 +3417,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "vượt ra ngoài giới hạn",
           "definition_en": "Be or go beyond the range or limits of."
         }
@@ -3461,7 +3446,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "nhất thời, ngắn ngủi",
           "definition_en": "Lasting only for a short time; impermanent."
         }
@@ -3490,7 +3475,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "minh bạch, rõ ràng",
           "definition_en": "Open to public scrutiny; easy to perceive."
         }
@@ -3519,7 +3504,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "kích hoạt, gây ra",
           "definition_en": "Cause an event or situation to happen."
         }
@@ -3548,7 +3533,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "vặt vãnh, không đáng kể",
           "definition_en": "Of little value or importance."
         }
@@ -3577,7 +3562,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "biến động mạnh, hỗn loạn",
           "definition_en": "Characterized by conflict, disorder, or confusion."
         }

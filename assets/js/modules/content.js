@@ -243,6 +243,21 @@ const G={tab:'lessons',cat:'Tất cả',q:'',sel:null,lessons:[],verbs:[],ans:{}
 let cats=null;
 const GCAT={SENTENCE:'Câu',VERB:'Động từ',TENSE:'Thì',CLAUSE:'Mệnh đề',MODIFIER:'Từ bổ nghĩa',WORD:'Từ loại',OTHER:'Khác'};
 const GCAT_REV=Object.fromEntries(Object.entries(GCAT).map(([k,v])=>[v,k]));
+
+function displayPerm(key, n){
+  const arr=Array.from({length:n},(_,i)=>i);
+  if(n<2)return arr;
+  let h=2166136261;
+  const s=String(key||'');
+  for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}
+  for(let i=n-1;i>0;i--){
+    h=(Math.imul(h,1664525)+1013904223)>>>0;
+    const j=h%(i+1);
+    const t=arr[i];arr[i]=arr[j];arr[j]=t;
+  }
+  return arr;
+}
+
 export async function grammarLoad(){
   G.ready=false;G.err=null;
   try{
@@ -294,7 +309,7 @@ function renderGrammarQuiz(l){
   const shown=(l.questions||l.exercises||[]).slice(0,3);
   if(!shown.length)return '';
   const ansCnt=shown.filter((q,qi)=>G.ans[l.id+':'+qi]!==undefined).length;
-  return `<div id="gram-quiz" class="stack" style="gap:8px"><div class="row sp"><h3>Bài tập nhanh (${shown.length} câu)</h3><span class="sm mut">Đã trả lời ${ansCnt}/${shown.length} câu</span></div>${shown.map((q,qi)=>{const picked=G.ans[l.id+':'+qi];return `<div class="card tint stack" style="gap:6px"><b class="sm">${esc(q.question||q.sentence||'')}</b><div class="chips">${(q.choices||[]).map((c,ci)=>`<button class="chip ${picked!==undefined?(ci===q.answerIndex?'done':picked===ci?'mk':''):''}" data-act="gans" data-arg="${esc(l.id)}:${qi}:${ci}" aria-pressed="${picked===ci}">${'ABCD'[ci]}. ${esc(c)}</button>`).join('')}</div></div>`}).join('')}</div>`;
+  return `<div id="gram-quiz" class="stack" style="gap:8px"><div class="row sp"><h3>Bài tập nhanh (${shown.length} câu)</h3><span class="sm mut">Đã trả lời ${ansCnt}/${shown.length} câu</span></div>${shown.map((q,qi)=>{const picked=G.ans[l.id+':'+qi],ch=q.choices||[],perm=displayPerm('G:'+l.id+':'+qi,ch.length);return `<div class="card tint stack" style="gap:6px"><b class="sm">${esc(q.question||q.sentence||'')}</b><div class="chips">${perm.map((oi,di)=>`<button class="chip ${picked!==undefined?(oi===q.answerIndex?'done':picked===oi?'mk':''):''}" data-act="gans" data-arg="${esc(l.id)}:${qi}:${oi}" aria-pressed="${picked===oi}">${'ABCD'[di]}. ${esc(ch[oi])}</button>`).join('')}</div></div>`}).join('')}</div>`;
 }
 function grammarCard(l){
   const qs=l.questions||l.exercises||[];
@@ -392,7 +407,7 @@ function pairTranscriptTranslations(segs, trans){
 }
 export async function listeningLoad(){
   L.ready=false;L.err=null;
-  try{L.items=await listeningLibrary();L.ready=true}catch(e){L.err=String(e?.message||e);L.ready=false}
+  try{L.items=(await listeningLibrary()).filter(x=>x?.editorialStatus!=='reserve-pending-independent-review');L.ready=true}catch(e){L.err=String(e?.message||e);L.ready=false}
 }
 const IMG={'part1-airport-suitcase':'assets/listening/part1-airport-suitcase.jpg','part1-construction-plans':'assets/listening/part1-construction-plans.jpg','part1-laboratory-bench':'assets/listening/part1-laboratory-bench.jpg','part1-meeting-documents':'assets/listening/part1-meeting-documents.jpg','part1-office-cleaning':'assets/listening/part1-office-cleaning.jpg','part1-photocopier':'assets/listening/part1-photocopier.jpg','part1-presentation-room':'assets/listening/part1-presentation-room.jpg','part1-reception-plant':'assets/listening/part1-reception-plant.jpg','part1-restaurant-setting':'assets/listening/part1-restaurant-setting.jpg','part1-supermarket-shelf':'assets/listening/part1-supermarket-shelf.jpg','part1-technician-inspection':'assets/listening/part1-technician-inspection.jpg','part1-warehouse-box':'assets/listening/part1-warehouse-box.jpg'};
 const listeningFiltered=()=>(L.items||[]).filter(x=>x.part===L.part&&(L.todo!=='Chưa làm'||!ctx.progress?.listeningDone?.[x.id]));
@@ -441,10 +456,10 @@ function listeningQ(it){
   };
   return `<section id="lis-q" class="card stack" ${st.attr} aria-label="Câu hỏi"><div class="chips">${qs.map((_,i)=>`<button class="chip ${L.answered[i]!==undefined?'done':''}" data-act="lqi" data-arg="${i}" aria-pressed="${i===L.qi}">Câu ${i+1}${L.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
   <h3 class="wrap">${esc(q.question)}</h3>
-  ${q.choices.map((o,i)=>rev
-    ?`<button class="opt ${i===q.answerIndex?'ok':i===L.answered[L.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${choiceHtml(o,i)}${i===q.answerIndex?' <span class="hl-ok">✓ Đáp án đúng</span>':i===L.answered[L.qi]?' <span class="hl-cue">✕ Bạn chọn</span>':''}</span></button>`
-    :`<button class="opt ${L.answered[L.qi]===i?'sel':''}" data-act="lans" data-arg="${i}" aria-pressed="${L.answered[L.qi]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${choiceHtml(o,i)}</span></button>`).join('')}
-  ${rev?`<div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(q,{segs,transList,isPart1:isP1,userChoice:L.answered[L.qi],hlFn:hlText})}</div>`:''}
+  ${(()=>{const noShuf=isP1||it.part==='Part 2';const lperm=noShuf?q.choices.map((_,i)=>i):displayPerm('L:'+it.id+':'+L.qi,q.choices.length);return lperm.map((oi,di)=>{const o=q.choices[oi];return rev
+    ?`<button class="opt ${oi===q.answerIndex?'ok':oi===L.answered[L.qi]?'bad':''}" disabled><b>${'ABCD'[di]}</b><span class="wrap">${choiceHtml(o,oi)}${oi===q.answerIndex?' <span class="hl-ok">✓ Đáp án đúng</span>':oi===L.answered[L.qi]?' <span class="hl-cue">✕ Bạn chọn</span>':''}</span></button>`
+    :`<button class="opt ${L.answered[L.qi]===oi?'sel':''}" data-act="lans" data-arg="${oi}" aria-pressed="${L.answered[L.qi]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${choiceHtml(o,oi)}</span></button>`}).join('')})()}
+  ${rev?`<div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(q,{segs,transList,isPart1:isP1,perm:(isP1||it.part==='Part 2')?q.choices.map((_,i)=>i):displayPerm('L:'+it.id+':'+L.qi,q.choices.length),userChoice:L.answered[L.qi],hlFn:hlText})}</div>`:''}
   <div class="row">${rev?'':`<button class="btn p" data-act="lconfirm" ${ansCount?'':'disabled'}>Nộp bài (${ansCount}/${qs.length} câu)</button>`}<button class="btn" data-act="lnqi" ${L.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
   <p class="sm mut">Đáp án, transcript và giải thích chỉ mở sau khi nộp toàn bộ bài nghe.</p></section>`;
 }
@@ -504,7 +519,7 @@ export const listeningStop=()=>{stopSpeak();L.playing=false;L.paused=false};
 const RD={part:'Part 6',todo:'Tất cả',idx:0,qi:0,answered:{},confirmed:false,viewTab:'passage',items:null,ready:false,err:null};
 export async function readingLoad(){
   RD.ready=false;RD.err=null;
-  try{RD.items=await readingLibraryActive();RD.ready=true}catch(e){RD.err=String(e?.message||e);RD.ready=false}
+  try{RD.items=(await readingLibraryActive()).filter(x=>x?.editorialStatus!=='reserve-pending-independent-review');RD.ready=true}catch(e){RD.err=String(e?.message||e);RD.ready=false}
 }
 const readingFiltered=()=>(RD.items||[]).filter(x=>(x.part||'Part 6')===RD.part&&(RD.todo!=='Chưa làm'||!ctx.progress?.readingDone?.[x.id]));
 function renderReadingPassageText(rawText, it){
@@ -550,8 +565,8 @@ function readingQ(it){
   if(!q)return '';
   return `<section id="rd-q" class="card stack" ${st.attr} aria-label="Câu hỏi đọc"><div class="chips">${qs.map((_,i)=>`<button class="chip ${RD.answered[i]!==undefined?'done':''}" data-act="rdqi" data-arg="${i}" aria-pressed="${i===RD.qi}">Câu ${i+1}${RD.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
     <h3 class="wrap">${esc(q.question)}</h3>
-    ${q.choices.map((o,i)=>rev?`<button class="opt ${i===q.answerIndex?'ok':i===RD.answered[RD.qi]?'bad':''}" disabled><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}${i===q.answerIndex?' ✓ Đáp án đúng':i===RD.answered[RD.qi]?' ✕ Bạn chọn':''}</span></button>`:`<button class="opt ${RD.answered[RD.qi]===i?'sel':''}" data-act="rdans" data-arg="${i}" aria-pressed="${RD.answered[RD.qi]===i}"><b>${'ABCD'[i]}</b><span class="wrap">${esc(o)}</span></button>`).join('')}
-    ${rev?`<div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(q,{userChoice:RD.answered[RD.qi],hlFn:hlText})}</div>`:''}
+    ${(()=>{const rperm=displayPerm('R:'+it.id+':'+RD.qi,q.choices.length);return rperm.map((oi,di)=>{const o=q.choices[oi];return rev?`<button class="opt ${oi===q.answerIndex?'ok':oi===RD.answered[RD.qi]?'bad':''}" disabled><b>${'ABCD'[di]}</b><span class="wrap">${esc(o)}${oi===q.answerIndex?' ✓ Đáp án đúng':oi===RD.answered[RD.qi]?' ✕ Bạn chọn':''}</span></button>`:`<button class="opt ${RD.answered[RD.qi]===oi?'sel':''}" data-act="rdans" data-arg="${oi}" aria-pressed="${RD.answered[RD.qi]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(o)}</span></button>`}).join('')})()}
+    ${rev?`<div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(q,{perm:displayPerm('R:'+it.id+':'+RD.qi,q.choices.length),userChoice:RD.answered[RD.qi],hlFn:hlText})}</div>`:''}
     <div class="row">${rev?'':`<button class="btn p" data-act="rdconfirm" ${ansCount?'':'disabled'}>Nộp bài (${ansCount}/${qs.length} câu)</button>`}<button class="btn" data-act="rdnqi" ${RD.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
     <p class="sm mut">Đáp án và giải thích chỉ mở sau khi nộp toàn bộ bài đọc.</p></section>`;
 }

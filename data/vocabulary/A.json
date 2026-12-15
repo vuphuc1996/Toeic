@@ -11,7 +11,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "giảm bớt, dịu đi (bão/khiếu nại)",
           "definition_en": "to become less intense, severe, or widespread"
         }
@@ -27,19 +27,16 @@
         "WEATHER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Nội động từ chỉ mức độ giảm dần.",
       "verb_forms": {
         "v1": "abate",
         "v2": "abated",
         "v3": "abated",
         "ving": "abating",
-        "vs": "abates"
+        "vs_es": "abates"
       },
       "tips": "Mẹo: Nội động từ chỉ mức độ giảm dần.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "abbreviate-v",
@@ -50,7 +47,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "viết tắt, rút gọn",
           "definition_en": "to shorten a word, phrase, or text"
         }
@@ -66,19 +63,16 @@
         "COMMUNICATION"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: Danh từ 'abbreviation' = chữ viết tắt.",
       "verb_forms": {
         "v1": "abbreviate",
         "v2": "abbreviated",
         "v3": "abbreviated",
         "ving": "abbreviating",
-        "vs": "abbreviates"
+        "vs_es": "abbreviates"
       },
       "tips": "Mẹo: Danh từ 'abbreviation' = chữ viết tắt.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "abide-v",
@@ -175,7 +169,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "có rất nhiều, dồi dào",
           "definition_en": "to exist in large numbers or amounts"
         }
@@ -191,19 +185,16 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'abound in/at' = có nhiều.",
       "verb_forms": {
         "v1": "abound",
         "v2": "abounded",
         "v3": "abounded",
         "ving": "abounding",
-        "vs": "abounds"
+        "vs_es": "abounds"
       },
       "tips": "Mẹo: 'abound in/at' = có nhiều.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "abridge-v",
@@ -214,7 +205,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "rút gọn (báo cáo/tài liệu)",
           "definition_en": "to shorten a book, report, or text without losing its main meaning"
         }
@@ -230,19 +221,16 @@
         "COMMUNICATION"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'abridged edition/version' = bản rút gọn.",
       "verb_forms": {
         "v1": "abridge",
         "v2": "abridged",
         "v3": "abridged",
         "ving": "abridging",
-        "vs": "abridges"
+        "vs_es": "abridges"
       },
       "tips": "Mẹo: 'abridged edition/version' = bản rút gọn.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "abrupt-adj",
@@ -290,7 +278,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "bỏ trốn (mang theo tiền/tài sản)",
           "definition_en": "to leave hurriedly and secretly, especially to escape custody or with stolen money"
         }
@@ -306,19 +294,16 @@
         "LEGAL"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Từ pháp lý tài chính.",
       "verb_forms": {
         "v1": "abscond",
         "v2": "absconded",
         "v3": "absconded",
         "ving": "absconding",
-        "vs": "absconds"
+        "vs_es": "absconds"
       },
       "tips": "Mẹo: Từ pháp lý tài chính.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "absence-n",
@@ -449,7 +434,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "kiêng, bỏ phiếu trắng",
           "definition_en": "to choose not to do or have something, or not to vote"
         }
@@ -465,19 +450,16 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Luôn đi với giới từ FROM: 'abstain from + V-ing'.",
       "verb_forms": {
         "v1": "abstain",
         "v2": "abstained",
         "v3": "abstained",
         "ving": "abstaining",
-        "vs": "abstains"
+        "vs_es": "abstains"
       },
       "tips": "Mẹo: Luôn đi với giới từ FROM: 'abstain from + V-ing'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "abstract-adj",
@@ -1642,7 +1624,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "công nhận chính thức, cấp chứng nhận",
           "definition_en": "to officially recognize or certify an institution or person as meeting standards"
         }
@@ -1658,19 +1640,16 @@
         "QUALITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Danh từ 'accreditation' = sự kiểm định chất lượng.",
       "verb_forms": {
         "v1": "accredit",
         "v2": "accredited",
         "v3": "accredited",
         "ving": "accrediting",
-        "vs": "accredits"
+        "vs_es": "accredits"
       },
       "tips": "Mẹo: Danh từ 'accreditation' = sự kiểm định chất lượng.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "accreditation-n",
@@ -2099,7 +2078,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "đỉnh cao",
           "definition_en": "the highest point of achievement or excellence"
         }
@@ -2115,12 +2094,9 @@
         "FINANCE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Đồng nghĩa với 'peak / pinnacle'.",
       "tips": "Mẹo: Đồng nghĩa với 'peak / pinnacle'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "acquisition-n",
@@ -2303,7 +2279,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự nhạy bén (kinh doanh/tài chính)",
           "definition_en": "the ability to make good judgments and quick decisions in business or finance"
         }
@@ -2319,12 +2295,9 @@
         "CAREER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Cụm cố định: 'business acumen'.",
       "tips": "Mẹo: Cụm cố định: 'business acumen'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "adapt-v",
@@ -2631,7 +2604,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "đưa ra (bằng chứng/lý lẽ)",
           "definition_en": "to cite as evidence or proof in an argument"
         }
@@ -2647,19 +2620,16 @@
         "SHIPPING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'adduce evidence / proof'.",
       "verb_forms": {
         "v1": "adduce",
         "v2": "adduced",
         "v3": "adduced",
         "ving": "adducing",
-        "vs": "adduces"
+        "vs_es": "adduces"
       },
       "tips": "Mẹo: 'adduce evidence / proof'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "adept-adj",
@@ -2670,7 +2640,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "thành thạo, giỏi",
           "definition_en": "very skilled or proficient at something"
         }
@@ -2686,12 +2656,9 @@
         "CUSTOMER"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Luôn đi với AT: 'adept at + V-ing'.",
       "tips": "Mẹo: Luôn đi với AT: 'adept at + V-ing'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "adequate-adj",
@@ -2908,7 +2875,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "tiếp giáp, nằm sát bên",
           "definition_en": "to be next to and joined with another building, room, or area"
         }
@@ -2924,19 +2891,16 @@
         "REAL_ESTATE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Tính từ 'adjoining rooms' = các phòng thông/liền nhau.",
       "verb_forms": {
         "v1": "adjoin",
         "v2": "adjoined",
         "v3": "adjoined",
         "ving": "adjoining",
-        "vs": "adjoins"
+        "vs_es": "adjoins"
       },
       "tips": "Mẹo: Tính từ 'adjoining rooms' = các phòng thông/liền nhau.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "adjourn-v",
@@ -2992,7 +2956,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "phần bổ trợ; giảng viên thỉnh giảng",
           "definition_en": "something added to another thing as a supplement rather than an essential part"
         }
@@ -3008,12 +2972,9 @@
         "HR"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'adjunct to + N'.",
       "tips": "Mẹo: 'adjunct to + N'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "adjustment-n",
@@ -3333,7 +3294,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "nhắc nhở, khiển trách nhẹ",
           "definition_en": "to warn or reprimand someone firmly but gently"
         }
@@ -3349,19 +3310,16 @@
         "OFFICE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Nhẹ hơn 'reprimand'.",
       "verb_forms": {
         "v1": "admonish",
         "v2": "admonished",
         "v3": "admonished",
         "ving": "admonishing",
-        "vs": "admonishes"
+        "vs_es": "admonishes"
       },
       "tips": "Mẹo: Nhẹ hơn 'reprimand'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "adopt-v",
@@ -3459,7 +3417,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự xuất hiện, ra đời (công nghệ mới)",
           "definition_en": "the arrival or emergence of a notable person, thing, or technology"
         }
@@ -3475,12 +3433,9 @@
         "OFFICE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'the advent of + công nghệ/kỷ nguyên'.",
       "tips": "Mẹo: 'the advent of + công nghệ/kỷ nguyên'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "adverse-adj",
@@ -3720,7 +3675,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự bảo trợ, dưới sự điều hành của",
           "definition_en": "the protection, backing, or support of a particular person or organization"
         }
@@ -3736,12 +3691,9 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'under the aegis of' = dưới sự bảo trợ của.",
       "tips": "Mẹo: 'under the aegis of' = dưới sự bảo trợ của.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "affidavit-n",
@@ -3887,7 +3839,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "dán, gắn lên",
           "definition_en": "to stick, attach, or fasten something to something else"
         }
@@ -3903,19 +3855,16 @@
         "OFFICE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'affix + label/stamp + to'.",
       "verb_forms": {
         "v1": "affix",
         "v2": "affixed",
         "v3": "affixed",
         "ving": "affixing",
-        "vs": "affixes"
+        "vs_es": "affixes"
       },
       "tips": "Mẹo: 'affix + label/stamp + to'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "affluent-adj",
@@ -4462,7 +4411,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự nhanh nhẹn, sẵn sàng",
           "definition_en": "brisk and cheerful readiness"
         }
@@ -4478,12 +4427,9 @@
         "OFFICE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'with alacrity' = một cách sốt sắng, nhanh chóng.",
       "tips": "Mẹo: 'with alacrity' = một cách sốt sắng, nhanh chóng.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "albeit-conj",
@@ -4994,7 +4940,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "sáp nhập, hợp nhất",
           "definition_en": "to combine or unite two or more organizations or things into one"
         }
@@ -5010,19 +4956,16 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Đồng nghĩa với 'merge / consolidate'.",
       "verb_forms": {
         "v1": "amalgamate",
         "v2": "amalgamated",
         "v3": "amalgamated",
         "ving": "amalgamating",
-        "vs": "amalgamates"
+        "vs_es": "amalgamates"
       },
       "tips": "Mẹo: Đồng nghĩa với 'merge / consolidate'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "amass-v",
@@ -5033,7 +4976,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "tích lũy được nhiều",
           "definition_en": "to gather together or accumulate a large amount of something over time"
         }
@@ -5049,19 +4992,16 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Tương tự 'accumulate'.",
       "verb_forms": {
         "v1": "amass",
         "v2": "amassed",
         "v3": "amassed",
         "ving": "amassing",
-        "vs": "amasses"
+        "vs_es": "amasses"
       },
       "tips": "Mẹo: Tương tự 'accumulate'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "ambiguous-adj",
@@ -5123,7 +5063,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "phạm vi quyền hạn",
           "definition_en": "the scope, extent, or bounds of something such as authority or law"
         }
@@ -5139,12 +5079,9 @@
         "HR"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'within/outside the ambit of'.",
       "tips": "Mẹo: 'within/outside the ambit of'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "amend-v",
@@ -6693,7 +6630,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "chia phần, phân bổ",
           "definition_en": "to divide and allocate something among people or groups"
         }
@@ -6709,19 +6646,16 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Portion (phần) -> chia phần.",
       "verb_forms": {
         "v1": "apportion",
         "v2": "apportioned",
         "v3": "apportioned",
         "ving": "apportioning",
-        "vs": "apportions"
+        "vs_es": "apportions"
       },
       "tips": "Mẹo: Portion (phần) -> chia phần.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "appraisal-n",
@@ -6915,7 +6849,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "thông báo cho ai biết",
           "definition_en": "to inform or notify someone about something"
         }
@@ -6931,19 +6865,16 @@
         "SHIPPING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'apprise someone of something'.",
       "verb_forms": {
         "v1": "apprise",
         "v2": "apprised",
         "v3": "apprised",
         "ving": "apprising",
-        "vs": "apprises"
+        "vs_es": "apprises"
       },
       "tips": "Mẹo: 'apprise someone of something'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "appropriation-n",
@@ -7622,7 +7553,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "tự nhận quyền hạn trái phép",
           "definition_en": "to take or claim something, especially authority, without justification"
         }
@@ -7638,19 +7569,16 @@
         "FINANCE"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Thuật ngữ quản trị/pháp lý.",
       "verb_forms": {
         "v1": "arrogate",
         "v2": "arrogated",
         "v3": "arrogated",
         "ving": "arrogating",
-        "vs": "arrogates"
+        "vs_es": "arrogates"
       },
       "tips": "Mẹo: Thuật ngữ quản trị/pháp lý.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "asbestos-n",
@@ -7822,7 +7750,7 @@
         "vs_es": "assembles",
         "v2": "assembled",
         "v3": "assembled",
-        "ving": "assembleing"
+        "ving": "assembling"
       },
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -8097,7 +8025,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "siêng năng, cần mẫn",
           "definition_en": "showing great care, attention, and perseverance"
         }
@@ -8113,12 +8041,9 @@
         "HR"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Đồng nghĩa với 'diligent / meticulous'.",
       "tips": "Mẹo: Đồng nghĩa với 'diligent / meticulous'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "assign-v",
@@ -8584,7 +8509,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "làm suy yếu, giảm bớt tác động",
           "definition_en": "to reduce the force, effect, or value of something"
         }
@@ -8600,19 +8525,16 @@
         "QUALITY"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Dùng trong kỹ thuật/âm thanh/rủi ro.",
       "verb_forms": {
         "v1": "attenuate",
         "v2": "attenuated",
         "v3": "attenuated",
         "ving": "attenuating",
-        "vs": "attenuates"
+        "vs_es": "attenuates"
       },
       "tips": "Mẹo: Dùng trong kỹ thuật/âm thanh/rủi ro.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "attest-v",
@@ -9012,7 +8934,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "khán phòng, thính phòng",
           "definition_en": "a large room or hall used for public gatherings, lectures, or performances"
         }
@@ -9028,12 +8950,9 @@
         "FACILITY"
       ],
       "cefr_level": "B2",
-      "tip": "Mẹo: Audio (nghe) + -orium (nơi) -> nơi nghe thuyết trình/hòa nhạc.",
       "tips": "Mẹo: Audio (nghe) + -orium (nơi) -> nơi nghe thuyết trình/hòa nhạc.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "augment-v",
@@ -9087,7 +9006,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "báo hiệu (tốt/xấu)",
           "definition_en": "to be a sign or omen of a good or bad outcome"
         }
@@ -9103,19 +9022,16 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Cụm cố định: 'augur well/ill for'.",
       "verb_forms": {
         "v1": "augur",
         "v2": "augured",
         "v3": "augured",
         "ving": "auguring",
-        "vs": "augurs"
+        "vs_es": "augurs"
       },
       "tips": "Mẹo: Cụm cố định: 'augur well/ill for'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "auspice-n",
@@ -9126,7 +9042,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "sự bảo trợ (thường dùng số nhiều: auspices)",
           "definition_en": "protection, patronage, or guidance (usually plural: auspices)"
         }
@@ -9142,12 +9058,9 @@
         "BUSINESS"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: 'under the auspices of'.",
       "tips": "Mẹo: 'under the auspices of'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "authentic-adj",
@@ -9589,7 +9502,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "khẳng định chắc chắn",
           "definition_en": "to state or assert something to be the case with confidence"
         }
@@ -9605,19 +9518,16 @@
         "PURCHASING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Từ trang trọng thay cho 'state / assert'.",
       "verb_forms": {
         "v1": "aver",
         "v2": "avered",
         "v3": "avered",
         "ving": "avering",
-        "vs": "avers"
+        "vs_es": "avers"
       },
       "tips": "Mẹo: Từ trang trọng thay cho 'state / assert'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "avert-v",
@@ -9786,7 +9696,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "chân lý, nguyên tắc hiển nhiên",
           "definition_en": "a statement or principle regarded as established, accepted, or self-evidently true"
         }
@@ -9802,12 +9712,9 @@
         "MEETING"
       ],
       "cefr_level": "C1",
-      "tip": "Mẹo: Nguyên tắc được công nhận rộng rãi.",
       "tips": "Mẹo: Nguyên tắc được công nhận rộng rãi.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "definition_en_not_english"
-      ]
+      "auditIssues": []
     },
     {
       "id": "acquaint-v",
@@ -9818,7 +9725,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "làm quen, thông báo cho biết",
           "definition_en": "Make someone aware of or familiar with."
         }
@@ -9847,7 +9754,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "liên kết, trực thuộc",
           "definition_en": "Officially attached or connected to an organization."
         }
@@ -9876,7 +9783,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "làm trầm trọng thêm",
           "definition_en": "Make a problem or injury worse."
         }
@@ -9905,7 +9812,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "linh hoạt, nhanh nhạy",
           "definition_en": "Able to move or adapt quickly."
         }
@@ -9934,7 +9841,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "dư dả, rộng rãi",
           "definition_en": "Enough or more than enough; plentiful."
         }
@@ -9963,7 +9870,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "lưu trữ hồ sơ cũ",
           "definition_en": "Place or store in an archive."
         }
@@ -9992,7 +9899,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "tận dụng (avail oneself of)",
           "definition_en": "Use or take advantage of an opportunity."
         }
@@ -10021,7 +9928,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "trang trí, tô điểm",
           "definition_en": "Make more beautiful or attractive."
         }
@@ -10050,7 +9957,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "cáo buộc, cho rằng (chưa chứng minh)",
           "definition_en": "Claim something without proof."
         }
@@ -10079,7 +9986,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "vị tha, vì cộng đồng",
           "definition_en": "Showing selfless concern for others."
         }
@@ -10108,7 +10015,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "cải thiện (tình huống xấu)",
           "definition_en": "Make something bad or unsatisfactory better."
         }
@@ -10137,7 +10044,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "thân thiện, dễ mến",
           "definition_en": "Having a friendly and pleasant manner."
         }
@@ -10166,7 +10073,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "bất thường, dị thường",
           "definition_en": "Deviating from what is standard or expected."
         }
@@ -10195,7 +10102,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "đáng kể, thấy rõ được",
           "definition_en": "Large or important enough to be noticed."
         }
@@ -10224,7 +10131,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "phù hợp, có khuynh hướng",
           "definition_en": "Appropriate or suitable; likely to."
         }
@@ -10253,7 +10160,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "nhiệt thành, hăng hái",
           "definition_en": "Enthusiastic or passionate."
         }
@@ -10282,7 +10189,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "diễn đạt rõ ràng, mạch lạc",
           "definition_en": "Express an idea fluently and coherently."
         }
@@ -10311,7 +10218,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "đầy khát vọng, đang phấn đấu",
           "definition_en": "Directing one's hopes toward becoming a specific type."
         }
@@ -10340,7 +10247,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "quyết đoán, tự tin",
           "definition_en": "Having or showing a confident personality."
         }
@@ -10369,7 +10276,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "nhạy bén, sắc sảo",
           "definition_en": "Having an ability to accurately assess situations."
         }
@@ -10398,7 +10305,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "không điển hình, ngoại lệ",
           "definition_en": "Not representative of a type or group."
         }
@@ -10427,7 +10334,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "táo bạo, mạnh dạn",
           "definition_en": "Showing a willingness to take bold risks."
         }
@@ -10456,7 +10363,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "thuận lợi, đầy hứa hẹn",
           "definition_en": "Conducive to success; favorable."
         }
@@ -10485,7 +10392,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "tối giản, khắc khổ (ngân sách)",
           "definition_en": "Severe or strict in manner; having no luxuries."
         }
@@ -10514,7 +10421,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "ngại, không thích (rủi ro)",
           "definition_en": "Having a strong dislike of or opposition to."
         }
@@ -10543,7 +10450,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "say mê, cuồng nhiệt",
           "definition_en": "Having a keen interest or enthusiasm for."
         }
@@ -10572,7 +10479,7 @@
       },
       "senses": [
         {
-          "pos": "noun",
+          "pos": "n",
           "meaning_vi": "thành tựu, sự hoàn thành",
           "definition_en": "something impressive achieved through effort"
         }
@@ -10600,7 +10507,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "mua lại, thu được, đạt được",
           "definition_en": "to buy or obtain something"
         }
@@ -10628,7 +10535,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "điều chỉnh, thích nghi",
           "definition_en": "to change slightly to fit or improve"
         }
@@ -10656,7 +10563,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "đánh giá cao, cảm kích",
           "definition_en": "to be grateful for or value something"
         }
@@ -10684,7 +10591,7 @@
       },
       "senses": [
         {
-          "pos": "adjective",
+          "pos": "adj",
           "meaning_vi": "thích hợp, phù hợp",
           "definition_en": "suitable or right for a particular situation"
         }
@@ -10712,7 +10619,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "hỗ trợ, giúp đỡ",
           "definition_en": "to help someone do something"
         }
@@ -10740,7 +10647,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "đính kèm, gắn vào",
           "definition_en": "to fasten or include a file with a message"
         }
@@ -10768,7 +10675,7 @@
       },
       "senses": [
         {
-          "pos": "verb",
+          "pos": "v",
           "meaning_vi": "tham dự, có mặt",
           "definition_en": "to be present at an event or meeting"
         }
