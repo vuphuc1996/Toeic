@@ -57,7 +57,24 @@
         }
       ],
       "transcriptTranslation": "A. Một nhân viên bảo trì đang quét sàn hành lang. B. Một nhân viên vệ sinh đang lau cửa kính bằng khăn. C. Một công nhân đang đẩy xe vệ sinh dọc hành lang. D. Một số chiếc ghế đang được sắp xếp gần lối vào.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "maintenance",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "statement",
+          "meaning": "bản sao kê; tuyên bố"
+        },
+        {
+          "word": "arrange",
+          "meaning": "sắp xếp; thu xếp"
+        },
+        {
+          "word": "select",
+          "meaning": "lựa chọn; tuyển chọn"
+        }
+      ],
       "contentSource": "original-editorial",
       "sourceNote": "AI-generated image created for the TOEIC Dictionary project using OpenAI image generation. Asset origin and usage notes are recorded in assets/listening/ATTRIBUTION.csv. Practice content is original editorial material and is not official ETS content.",
       "visualType": "photograph",
@@ -1140,7 +1157,24 @@
         }
       ],
       "transcriptTranslation": "Hội thoại/thông báo tiếng Anh trong bối cảnh công việc.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "considerably",
+          "meaning": "đáng kể"
+        },
+        {
+          "word": "department",
+          "meaning": "phòng ban; bộ phận"
+        },
+        {
+          "word": "additional",
+          "meaning": "bổ sung; thêm"
+        },
+        {
+          "word": "inspection",
+          "meaning": "sự kiểm tra; đợt thanh tra"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 3: Đọc trước 3 câu hỏi và từ khóa trong lúc hướng dẫn đọc đề để biết cần nghe thông tin gì.",
@@ -1230,7 +1264,24 @@
         }
       ],
       "transcriptTranslation": "Hội thoại/thông báo tiếng Anh trong bối cảnh công việc.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "professional",
+          "meaning": "chuyên nghiệp; người làm nghề"
+        },
+        {
+          "word": "registration",
+          "meaning": "việc đăng ký"
+        },
+        {
+          "word": "recruitment",
+          "meaning": "việc tuyển dụng"
+        },
+        {
+          "word": "application",
+          "meaning": "đơn; hồ sơ xin việc hoặc xin cấp phép"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 3: Đọc trước 3 câu hỏi và từ khóa trong lúc hướng dẫn đọc đề để biết cần nghe thông tin gì.",
@@ -1334,7 +1385,24 @@
         }
       ],
       "transcriptTranslation": "Hội thoại/thông báo tiếng Anh trong bối cảnh công việc.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "information",
+          "meaning": "thông tin"
+        },
+        {
+          "word": "supervisor",
+          "meaning": "người giám sát; quản lý trực tiếp"
+        },
+        {
+          "word": "inventory",
+          "meaning": "hàng tồn kho; kiểm kê"
+        },
+        {
+          "word": "warehouse",
+          "meaning": "nhà kho; kho hàng"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 3: Đọc trước 3 câu hỏi và từ khóa trong lúc hướng dẫn đọc đề để biết cần nghe thông tin gì.",
@@ -1464,7 +1532,24 @@
         }
       ],
       "transcriptTranslation": "Hội thoại/thông báo tiếng Anh trong bối cảnh công việc.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "announcement",
+          "meaning": "thông báo"
+        },
+        {
+          "word": "arrangement",
+          "meaning": "sự sắp xếp; thỏa thuận"
+        },
+        {
+          "word": "contractor",
+          "meaning": "nhà thầu"
+        },
+        {
+          "word": "inspection",
+          "meaning": "sự kiểm tra; đợt thanh tra"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 4: Câu đầu tiên thường hỏi chủ đề/người nói (15 giây đầu); câu cuối thường hỏi hành động tiếp theo của người nghe.",
@@ -1594,7 +1679,24 @@
         }
       ],
       "transcriptTranslation": "Hội thoại/thông báo tiếng Anh trong bối cảnh công việc.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "implementation",
+          "meaning": "việc triển khai; thực hiện"
+        },
+        {
+          "word": "recruitment",
+          "meaning": "việc tuyển dụng"
+        },
+        {
+          "word": "reservation",
+          "meaning": "sự đặt chỗ; đặt phòng"
+        },
+        {
+          "word": "resolution",
+          "meaning": "cách giải quyết; sự giải quyết vấn đề"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 4: Câu đầu tiên thường hỏi chủ đề/người nói (15 giây đầu); câu cuối thường hỏi hành động tiếp theo của người nghe.",
@@ -1655,7 +1757,24 @@
         }
       ],
       "transcriptTranslation": "Bốn câu mô tả được phát lần lượt. Hãy nghe và chọn câu mô tả chính xác nhất về bức ảnh.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "statement",
+          "meaning": "bản sao kê; tuyên bố"
+        },
+        {
+          "word": "employee",
+          "meaning": "nhân viên; người lao động"
+        },
+        {
+          "word": "document",
+          "meaning": "tài liệu; văn bản hoặc tệp chứa thông tin"
+        },
+        {
+          "word": "review",
+          "meaning": "đánh giá; xem xét lại"
+        }
+      ],
       "contentSource": "original-editorial",
       "sourceNote": "Licensed Pexels photograph by Mikhail Nilov; source page and license are recorded in assets/listening/ATTRIBUTION.csv. Practice content is editorial and is not official ETS material.",
       "visualType": "photograph",
@@ -1720,7 +1839,24 @@
         }
       ],
       "transcriptTranslation": "Bốn câu mô tả được phát lần lượt. Hãy nghe và chọn câu mô tả chính xác nhất về bức ảnh.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "warehouse",
+          "meaning": "nhà kho; kho hàng"
+        },
+        {
+          "word": "statement",
+          "meaning": "bản sao kê; tuyên bố"
+        },
+        {
+          "word": "organize",
+          "meaning": "tổ chức; sắp xếp"
+        },
+        {
+          "word": "delivery",
+          "meaning": "sự giao hàng; việc chuyển phát"
+        }
+      ],
       "contentSource": "original-editorial",
       "sourceNote": "Licensed Pexels photograph by cottonbro studio; source page and license are recorded in assets/listening/ATTRIBUTION.csv. Practice content is editorial and is not official ETS material.",
       "visualType": "photograph",
@@ -1785,7 +1921,24 @@
         }
       ],
       "transcriptTranslation": "Bốn câu mô tả được phát lần lượt. Hãy nghe và chọn câu mô tả chính xác nhất về bức ảnh.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "technician",
+          "meaning": "kỹ thuật viên"
+        },
+        {
+          "word": "equipment",
+          "meaning": "thiết bị; dụng cụ"
+        },
+        {
+          "word": "condition",
+          "meaning": "điều kiện; tình trạng"
+        },
+        {
+          "word": "statement",
+          "meaning": "bản sao kê; tuyên bố"
+        }
+      ],
       "contentSource": "original-editorial",
       "sourceNote": "Licensed Pexels photograph by José Andrés Pacheco Cortes; source page and license are recorded in assets/listening/ATTRIBUTION.csv. Practice content is editorial and is not official ETS material.",
       "visualType": "photograph",
@@ -1850,7 +2003,24 @@
         }
       ],
       "transcriptTranslation": "Bốn câu mô tả được phát lần lượt. Hãy nghe và chọn câu mô tả chính xác nhất về bức ảnh.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "passenger",
+          "meaning": "hành khách"
+        },
+        {
+          "word": "statement",
+          "meaning": "bản sao kê; tuyên bố"
+        },
+        {
+          "word": "boarding",
+          "meaning": "việc lên máy bay"
+        },
+        {
+          "word": "terminal",
+          "meaning": "nhà ga; thiết bị đầu cuối"
+        }
+      ],
       "contentSource": "original-editorial",
       "sourceNote": "Licensed Pexels photograph by Gustavo Fring; source page and license are recorded in assets/listening/ATTRIBUTION.csv. Practice content is editorial and is not official ETS material.",
       "visualType": "photograph",
@@ -1915,7 +2085,24 @@
         }
       ],
       "transcriptTranslation": "Bốn câu mô tả được phát lần lượt. Hãy nghe và chọn câu mô tả chính xác nhất về bức ảnh.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "conference",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "statement",
+          "meaning": "bản sao kê; tuyên bố"
+        },
+        {
+          "word": "arrange",
+          "meaning": "sắp xếp; thu xếp"
+        },
+        {
+          "word": "screen",
+          "meaning": "sàng lọc; kiểm tra an ninh"
+        }
+      ],
       "contentSource": "original-editorial",
       "sourceNote": "Licensed Pexels photograph by Pavel Danilyuk; source page and license are recorded in assets/listening/ATTRIBUTION.csv. Practice content is editorial and is not official ETS material.",
       "visualType": "photograph",
@@ -1980,7 +2167,24 @@
         }
       ],
       "transcriptTranslation": "Bốn câu mô tả được phát lần lượt. Hãy nghe và chọn câu mô tả chính xác nhất về bức ảnh.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "statement",
+          "meaning": "bản sao kê; tuyên bố"
+        },
+        {
+          "word": "delivery",
+          "meaning": "sự giao hàng; việc chuyển phát"
+        },
+        {
+          "word": "select",
+          "meaning": "lựa chọn; tuyển chọn"
+        },
+        {
+          "word": "option",
+          "meaning": "lựa chọn"
+        }
+      ],
       "contentSource": "original-editorial",
       "sourceNote": "Licensed Pexels photograph by Anastasiya Gepp; source page and license are recorded in assets/listening/ATTRIBUTION.csv. Practice content is editorial and is not official ETS material.",
       "visualType": "photograph",
@@ -2045,7 +2249,24 @@
         }
       ],
       "transcriptTranslation": "Bốn câu mô tả được phát lần lượt. Hãy nghe và chọn câu mô tả chính xác nhất về bức ảnh.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "restaurant",
+          "meaning": "nhà hàng"
+        },
+        {
+          "word": "statement",
+          "meaning": "bản sao kê; tuyên bố"
+        },
+        {
+          "word": "employee",
+          "meaning": "nhân viên; người lao động"
+        },
+        {
+          "word": "select",
+          "meaning": "lựa chọn; tuyển chọn"
+        }
+      ],
       "contentSource": "original-editorial",
       "sourceNote": "Licensed Pexels photograph by Western Skyline Hotel; source page and license are recorded in assets/listening/ATTRIBUTION.csv. Practice content is editorial and is not official ETS material.",
       "visualType": "photograph",
@@ -2110,7 +2331,24 @@
         }
       ],
       "transcriptTranslation": "Bốn câu mô tả được phát lần lượt. Hãy nghe và chọn câu mô tả chính xác nhất về bức ảnh.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "statement",
+          "meaning": "bản sao kê; tuyên bố"
+        },
+        {
+          "word": "document",
+          "meaning": "tài liệu; văn bản hoặc tệp chứa thông tin"
+        },
+        {
+          "word": "employee",
+          "meaning": "nhân viên; người lao động"
+        },
+        {
+          "word": "monitor",
+          "meaning": "theo dõi; màn hình"
+        }
+      ],
       "contentSource": "original-editorial",
       "sourceNote": "Licensed Pexels photograph by Mikhail Nilov; source page and license are recorded in assets/listening/ATTRIBUTION.csv. Practice content is editorial and is not official ETS material.",
       "visualType": "photograph",
@@ -2153,7 +2391,20 @@
         }
       ],
       "transcriptTranslation": "Tôi có thể nhận thẻ khách ở đâu?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "visitor",
+          "meaning": "khách tham quan; khách đến thăm"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2192,7 +2443,24 @@
         }
       ],
       "transcriptTranslation": "Hóa đơn đã chỉnh sửa đã được phê duyệt chưa?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "supplier",
+          "meaning": "nhà cung cấp"
+        },
+        {
+          "word": "shipping",
+          "meaning": "hoạt động vận chuyển"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2231,7 +2499,24 @@
         }
       ],
       "transcriptTranslation": "Sao chúng ta không chuyển buổi đào tạo sang thứ Năm?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "training",
+          "meaning": "đào tạo; huấn luyện"
+        },
+        {
+          "word": "Thursday",
+          "meaning": "Thứ Năm"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2270,7 +2555,24 @@
         }
       ],
       "transcriptTranslation": "Ai chịu trách nhiệm cập nhật cơ sở dữ liệu khách hàng?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "operation",
+          "meaning": "hoạt động; vận hành"
+        },
+        {
+          "word": "database",
+          "meaning": "cơ sở dữ liệu"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2309,7 +2611,24 @@
         }
       ],
       "transcriptTranslation": "Khi nào máy in thay thế sẽ đến?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "replacement",
+          "meaning": "sự thay thế; vật thay thế"
+        },
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "request",
+          "meaning": "yêu cầu; đề nghị"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2348,7 +2667,24 @@
         }
       ],
       "transcriptTranslation": "Bạn muốn ghế cạnh cửa sổ hay ghế ở lối đi?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "prefer",
+          "meaning": "thích hơn, ưu tiên hơn"
+        },
+        {
+          "word": "flight",
+          "meaning": "chuyến bay"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2387,7 +2723,24 @@
         }
       ],
       "transcriptTranslation": "Phòng hội nghị không thể sử dụng vào chiều nay, phải không?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "maintenance",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "conference",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2426,7 +2779,24 @@
         }
       ],
       "transcriptTranslation": "Tôi nên chuẩn bị bao nhiêu bản sao cho buổi hội thảo?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "workshop",
+          "meaning": "hội thảo; xưởng"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "prepare",
+          "meaning": "chuẩn bị"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2465,7 +2835,24 @@
         }
       ],
       "transcriptTranslation": "Bạn có thể gửi cho tôi số liệu doanh số mới nhất không?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "latest",
+          "meaning": "mới nhất; gần đây nhất"
+        },
+        {
+          "word": "figure",
+          "meaning": "số liệu; nhân vật"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2504,7 +2891,24 @@
         }
       ],
       "transcriptTranslation": "Tại sao lô hàng lại được gửi nhầm đến chi nhánh?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "condition",
+          "meaning": "điều kiện; tình trạng"
+        },
+        {
+          "word": "shipment",
+          "meaning": "lô hàng; việc vận chuyển hàng"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2543,7 +2947,24 @@
         }
       ],
       "transcriptTranslation": "Bạn có biết ông Chen đã trở về sau chuyến công tác chưa?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "terminal",
+          "meaning": "nhà ga; thiết bị đầu cuối"
+        },
+        {
+          "word": "approve",
+          "meaning": "phê duyệt; chấp thuận"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2582,7 +3003,24 @@
         }
       ],
       "transcriptTranslation": "Ủy ban đã chọn đề xuất nào?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "proposal",
+          "meaning": "đề xuất; bản kiến nghị"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "monthly",
+          "meaning": "hằng tháng"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2621,7 +3059,24 @@
         }
       ],
       "transcriptTranslation": "Tôi có nên đặt taxi ra sân bay không?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "conference",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "shuttle",
+          "meaning": "xe trung chuyển; dịch vụ đưa đón theo tuyến"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2660,7 +3115,24 @@
         }
       ],
       "transcriptTranslation": "Buổi giới thiệu sản phẩm được tổ chức ở đâu?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "demonstration",
+          "meaning": "sự trình diễn; minh chứng"
+        },
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "product",
+          "meaning": "sản phẩm"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2699,7 +3171,24 @@
         }
       ],
       "transcriptTranslation": "Tôi vẫn chưa nhận được mã truy cập.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "receive",
+          "meaning": "nhận"
+        },
+        {
+          "word": "access",
+          "meaning": "quyền truy cập; lối vào"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2738,7 +3227,24 @@
         }
       ],
       "transcriptTranslation": "Việc kiểm tra thiết bị thường mất bao lâu?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "inspection",
+          "meaning": "sự kiểm tra; đợt thanh tra"
+        },
+        {
+          "word": "equipment",
+          "meaning": "thiết bị; dụng cụ"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2777,7 +3283,24 @@
         }
       ],
       "transcriptTranslation": "Tôi nên liên hệ ai về khoản thanh toán còn thiếu?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "department",
+          "meaning": "phòng ban; bộ phận"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "contact",
+          "meaning": "liên hệ; người liên hệ"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2816,7 +3339,20 @@
         }
       ],
       "transcriptTranslation": "Nhà ăn sẽ đóng cửa sớm hôm nay.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "lobby",
+          "meaning": "sảnh khách sạn"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2855,7 +3391,24 @@
         }
       ],
       "transcriptTranslation": "Bạn đã xem xét hợp đồng xong chưa?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "contract",
+          "meaning": "hợp đồng; ký hợp đồng"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "review",
+          "meaning": "đánh giá; xem xét lại"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2894,7 +3447,24 @@
         }
       ],
       "transcriptTranslation": "Có thể gia hạn thời hạn đăng ký được không?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "registration",
+          "meaning": "việc đăng ký"
+        },
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "coordinator",
+          "meaning": "điều phối viên"
+        },
+        {
+          "word": "deadline",
+          "meaning": "hạn chót; thời hạn cuối"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2933,7 +3503,24 @@
         }
       ],
       "transcriptTranslation": "Chuyến xe đưa đón đầu tiên ra sân bay khởi hành lúc mấy giờ?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "shuttle",
+          "meaning": "xe trung chuyển; dịch vụ đưa đón theo tuyến"
+        },
+        {
+          "word": "time",
+          "meaning": "thời gian; thời điểm; lần"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -2972,7 +3559,24 @@
         }
       ],
       "transcriptTranslation": "Tại sao trang web lại được cập nhật vào tối nay?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "address",
+          "meaning": "địa chỉ (nơi liên hệ hoặc nhận thư)"
+        },
+        {
+          "word": "booking",
+          "meaning": "việc đặt chỗ; đặt dịch vụ"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -3011,7 +3615,24 @@
         }
       ],
       "transcriptTranslation": "Nhà cung cấp đã hứa giao mẫu hàng hôm nay, phải không?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "laboratory",
+          "meaning": "phòng thí nghiệm"
+        },
+        {
+          "word": "supplier",
+          "meaning": "nhà cung cấp"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        }
+      ],
       "contentSource": "original-editorial",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -8278,7 +8899,24 @@
         }
       ],
       "transcriptTranslation": "Chào Daniel. Bộ phận cơ sở vật chất cho biết máy chiếu ở phòng họp chính cần thay linh kiện. Họ có thể lắp vào sáng thứ Tư, nhưng phòng đã được đặt cho buổi lập kế hoạch quý. Daniel đề nghị chuyển buổi họp sang Phòng 4, nhưng phòng đó chỉ có 12 chỗ trong khi có 15 trưởng bộ phận tham dự. Maya đề nghị đặt lịch lắp đặt lúc 3 giờ 30 chiều, khi phòng trống, đồng thời kiểm tra kết nối không dây trước khi kỹ thuật viên rời đi.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "installation",
+          "meaning": "việc lắp đặt; thiết bị được lắp đặt"
+        },
+        {
+          "word": "replacement",
+          "meaning": "sự thay thế; vật thay thế"
+        },
+        {
+          "word": "appointment",
+          "meaning": "cuộc hẹn; lịch hẹn"
+        },
+        {
+          "word": "conference",
+          "meaning": "hội nghị; hội thảo"
+        }
+      ],
       "contentSource": "original-editorial",
       "editorialStatus": "reserve-pending-independent-review",
       "editorialBatch": "024",
@@ -8375,7 +9013,24 @@
         }
       ],
       "transcriptTranslation": "Priya, tôi đã kiểm tra hóa đơn của Northstar Supplies. Tổng tiền đúng nhưng phí giao hàng bị tính hai lần. Chúng ta không nên duyệt hóa đơn cho đến khi nhà cung cấp gửi bản điều chỉnh. Priya sẽ liên hệ bộ phận thanh toán và đính kèm đơn đặt hàng, trong đó ghi một khoản phí giao hàng 80 đô la. Cô ấy được yêu cầu xin bản sửa trước thứ Năm vì bộ phận công nợ khóa đợt thanh toán vào sáng thứ Sáu. Nếu chưa nhận được vào ngày mai, cô ấy sẽ gọi trực tiếp cho đại diện tài khoản.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "immediately",
+          "meaning": "ngay lập tức"
+        },
+        {
+          "word": "department",
+          "meaning": "phòng ban; bộ phận"
+        },
+        {
+          "word": "duplicate",
+          "meaning": "trùng lặp; bản sao"
+        },
+        {
+          "word": "delivery",
+          "meaning": "sự giao hàng; việc chuyển phát"
+        }
+      ],
       "contentSource": "original-editorial",
       "editorialStatus": "reserve-pending-independent-review",
       "editorialBatch": "024",
@@ -8472,7 +9127,24 @@
         }
       ],
       "transcriptTranslation": "Buổi hội thảo dịch vụ khách hàng được chuyển từ Phòng 2 sang trung tâm đào tạo vì Phòng 2 sẽ dùng để trình diễn thiết bị và số người đăng ký vượt dự kiến. Trung tâm đào tạo có 20 máy tính, nhưng có 24 người tham gia. Nora đã mượn thêm bốn máy tính xách tay từ bộ phận hỗ trợ; nhóm IT sẽ chuyển chúng đến trước 9 giờ. Buổi học bắt đầu lúc 9 giờ 30. Ethan sẽ cập nhật lời mời lịch và nhắc giảng viên đến sớm 15 phút để kiểm tra tài khoản đăng nhập.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "demonstration",
+          "meaning": "sự trình diễn; minh chứng"
+        },
+        {
+          "word": "registration",
+          "meaning": "việc đăng ký"
+        },
+        {
+          "word": "participant",
+          "meaning": "người tham gia"
+        },
+        {
+          "word": "certificate",
+          "meaning": "chứng chỉ; giấy chứng nhận"
+        }
+      ],
       "contentSource": "original-editorial",
       "editorialStatus": "reserve-pending-independent-review",
       "editorialBatch": "024",
@@ -8554,7 +9226,24 @@
         }
       ],
       "transcriptTranslation": "Bắt đầu từ thứ Hai tới, nhân viên sử dụng bãi đỗ xe phía Nam phải đặt thẻ màu xanh mới ở góc dưới bên trái kính chắn gió. Có thể nhận thẻ tại bàn an ninh từ 8 giờ đến 17 giờ. Nhân viên cần mang theo thẻ nhận dạng. Xe không có thẻ hiển thị rõ có thể bị hướng dẫn sang khu vực dành cho khách. Bãi đỗ xe phía Bắc không bị ảnh hưởng bởi thay đổi này.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "procedure",
+          "meaning": "quy trình; thủ tục"
+        },
+        {
+          "word": "employee",
+          "meaning": "nhân viên; người lao động"
+        },
+        {
+          "word": "security",
+          "meaning": "an ninh; biện pháp bảo vệ"
+        },
+        {
+          "word": "resource",
+          "meaning": "nguồn lực; tài nguyên"
+        }
+      ],
       "contentSource": "original-editorial",
       "editorialStatus": "reserve-pending-independent-review",
       "editorialBatch": "024",
@@ -8636,7 +9325,24 @@
         }
       ],
       "transcriptTranslation": "Nhóm trải nghiệm khách hàng đã hoàn thành khảo sát dịch vụ hàng quý. Mức độ hài lòng chung tăng sáu điểm phần trăm, chủ yếu nhờ thời gian phản hồi được cải thiện. Tuy nhiên, khách hàng vẫn gặp khó khăn khi tìm biểu mẫu trả hàng trên trang web. Nhóm kỹ thuật số sẽ chuyển biểu mẫu vào menu hỗ trợ trước cuối tuần này. Trưởng nhóm nên xem kết quả chi tiết trước cuộc họp nhân viên thứ Hai. Bản tóm tắt sẽ được gửi qua email vào chiều nay.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "experience",
+          "meaning": "kinh nghiệm; kiến thức hoặc kỹ năng tích lũy qua thực tế"
+        },
+        {
+          "word": "contribute",
+          "meaning": "đóng góp; góp phần"
+        },
+        {
+          "word": "quarterly",
+          "meaning": "hằng quý"
+        },
+        {
+          "word": "complete",
+          "meaning": "hoàn thành; đầy đủ"
+        }
+      ],
       "contentSource": "original-editorial",
       "editorialStatus": "reserve-pending-independent-review",
       "editorialBatch": "024",
@@ -8718,7 +9424,24 @@
         }
       ],
       "transcriptTranslation": "Đợt kiểm kê hằng năm sẽ bắt đầu vào thứ Ba, ngày 17 tháng 10, muộn hơn kế hoạch ban đầu một ngày. Việc lùi lịch giúp nhóm kho hoàn tất dán nhãn khu vực lưu trữ mới. Nhân viên tham gia kiểm kê cần có mặt tại lối vào phía Đông lúc 7 giờ 30 và nhận máy quét ở bàn vận hành. Ca sáng kiểm đếm thiết bị nhỏ; ca chiều kiểm tra vật tư đóng hộp. Mọi người cần hoàn thành khóa ôn tập an toàn trực tuyến trước thứ Hai.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "maintenance",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "inventory",
+          "meaning": "hàng tồn kho; kiểm kê"
+        },
+        {
+          "word": "warehouse",
+          "meaning": "nhà kho; kho hàng"
+        },
+        {
+          "word": "operation",
+          "meaning": "hoạt động; vận hành"
+        }
+      ],
       "contentSource": "original-editorial",
       "editorialStatus": "reserve-pending-independent-review",
       "editorialBatch": "024",
@@ -8763,7 +9486,24 @@
         }
       ],
       "transcriptTranslation": "Người nói hỏi liệu có thể chuyển cuộc hẹn với khách hàng sang chiều thứ Năm hay không.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appointment",
+          "meaning": "cuộc hẹn; lịch hẹn"
+        },
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "Wednesday",
+          "meaning": "Thứ Tư"
+        },
+        {
+          "word": "Thursday",
+          "meaning": "Thứ Năm"
+        }
+      ],
       "contentSource": "original-editorial",
       "editorialStatus": "reserve-pending-independent-review",
       "editorialBatch": "025",
@@ -8808,7 +9548,24 @@
         }
       ],
       "transcriptTranslation": "Người nói muốn biết máy in thay thế đã được giao đến chi nhánh hay chưa.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "replacement",
+          "meaning": "sự thay thế; vật thay thế"
+        },
+        {
+          "word": "appropriate",
+          "meaning": "thích hợp, phù hợp"
+        },
+        {
+          "word": "response",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "purchase",
+          "meaning": "mua; sắm"
+        }
+      ],
       "contentSource": "original-editorial",
       "editorialStatus": "reserve-pending-independent-review",
       "editorialBatch": "025",
@@ -8918,7 +9675,24 @@
         }
       ],
       "transcriptTranslation": "Buổi đào tạo dịch vụ khách hàng được chuyển từ phòng B sang phòng D vì máy chiếu đang được sửa. Daniel sẽ cập nhật lịch và thông báo cho nhân viên mới. Thời gian bắt đầu vẫn là 9 giờ và mọi người cần mang thẻ ra vào.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "conference",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "instructor",
+          "meaning": "giảng viên; người hướng dẫn"
+        },
+        {
+          "word": "projector",
+          "meaning": "máy chiếu"
+        },
+        {
+          "word": "training",
+          "meaning": "đào tạo; huấn luyện"
+        }
+      ],
       "contentSource": "original-editorial",
       "editorialStatus": "reserve-pending-independent-review",
       "editorialBatch": "025",
@@ -9028,7 +9802,24 @@
         }
       ],
       "transcriptTranslation": "Nora phát hiện hóa đơn của nhà cung cấp cao hơn đơn đặt hàng do có thể tính nhầm phí giao nhanh. Cô sẽ yêu cầu hóa đơn điều chỉnh. Ethan sẽ tạm giữ thanh toán cho đến khi nhận được chứng từ đúng.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "purchase",
+          "meaning": "mua; sắm"
+        },
+        {
+          "word": "delivery",
+          "meaning": "sự giao hàng; việc chuyển phát"
+        },
+        {
+          "word": "standard",
+          "meaning": "tiêu chuẩn; tiêu chuẩn hóa"
+        },
+        {
+          "word": "shipping",
+          "meaning": "hoạt động vận chuyển"
+        }
+      ],
       "contentSource": "original-editorial",
       "editorialStatus": "reserve-pending-independent-review",
       "editorialBatch": "025",
@@ -9138,7 +9929,24 @@
         }
       ],
       "transcriptTranslation": "Nhóm an ninh sẽ thay thẻ ra vào. Mark đang chờ xác nhận danh sách nhân viên thời vụ và sẽ gửi lời nhắc. Nhân viên nhận thẻ mới tại lễ tân và phải trả lại thẻ cũ.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "announcement",
+          "meaning": "thông báo"
+        },
+        {
+          "word": "confirmation",
+          "meaning": "sự xác nhận"
+        },
+        {
+          "word": "replacement",
+          "meaning": "sự thay thế; vật thay thế"
+        },
+        {
+          "word": "instruction",
+          "meaning": "hướng dẫn; chỉ dẫn"
+        }
+      ],
       "contentSource": "original-editorial",
       "editorialStatus": "reserve-pending-independent-review",
       "editorialBatch": "025",
@@ -9223,7 +10031,24 @@
         }
       ],
       "transcriptTranslation": "Do bảo trì đường gần chợ trung tâm, tài xế giao hàng đến quận phía Đông phải đi theo đại lộ Riverside. Họ cần xem tuyến đường mới và ghi nhận lần giao không thành công trên thiết bị.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "maintenance",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "immediately",
+          "meaning": "ngay lập tức"
+        },
+        {
+          "word": "departure",
+          "meaning": "sự khởi hành"
+        },
+        {
+          "word": "available",
+          "meaning": "có sẵn; rảnh"
+        }
+      ],
       "contentSource": "original-editorial",
       "editorialStatus": "reserve-pending-independent-review",
       "editorialBatch": "025",
@@ -9308,7 +10133,24 @@
         }
       ],
       "transcriptTranslation": "Đợt đăng ký quyền lợi theo quý kết thúc ngày 28 lúc 5 giờ chiều. Nếu không thay đổi, lựa chọn hiện tại được giữ nguyên. Chuyên viên nhân sự tư vấn vào thứ Ba và thứ Năm.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "transportation",
+          "meaning": "sự vận chuyển; phương tiện giao thông"
+        },
+        {
+          "word": "automatically",
+          "meaning": "một cách tự động"
+        },
+        {
+          "word": "consultation",
+          "meaning": "sự tham vấn; buổi tư vấn"
+        },
+        {
+          "word": "enrollment",
+          "meaning": "việc đăng ký; ghi danh"
+        }
+      ],
       "contentSource": "original-editorial",
       "editorialStatus": "reserve-pending-independent-review",
       "editorialBatch": "025",
@@ -9393,7 +10235,24 @@
         }
       ],
       "transcriptTranslation": "Khu trưng bày tầng hai đóng cửa từ 6 đến 8 giờ sáng để nâng cấp chiếu sáng. Nhân viên chuyển vật liệu quảng bá vào kho trước khi kết thúc ngày làm việc. Khu vực mở lại sau kiểm tra an toàn.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "maintenance",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "inspection",
+          "meaning": "sự kiểm tra; đợt thanh tra"
+        },
+        {
+          "word": "department",
+          "meaning": "phòng ban; bộ phận"
+        },
+        {
+          "word": "material",
+          "meaning": "vật liệu; tài liệu"
+        }
+      ],
       "contentSource": "original-editorial",
       "editorialStatus": "reserve-pending-independent-review",
       "editorialBatch": "025",
@@ -9505,6 +10364,24 @@
       "tips": [
         "Mẹo Part 3: Đọc trước 3 câu hỏi và từ khóa trong lúc hướng dẫn đọc đề để biết cần nghe thông tin gì.",
         "Tránh bẫy: Chú ý lời nói đổi ý ở phút cuối ('Actually...', 'Wait, let's...') vì đáp án thường nằm sau từ chuyển ý."
+      ],
+      "vocabulary": [
+        {
+          "word": "distribution",
+          "meaning": "sự phân phối; quá trình đưa hàng đến nơi tiêu thụ"
+        },
+        {
+          "word": "replacement",
+          "meaning": "sự thay thế; vật thay thế"
+        },
+        {
+          "word": "immediately",
+          "meaning": "ngay lập tức"
+        },
+        {
+          "word": "technician",
+          "meaning": "kỹ thuật viên"
+        }
       ]
     },
     {
@@ -9614,6 +10491,24 @@
       "tips": [
         "Mẹo Part 3: Đọc trước 3 câu hỏi và từ khóa trong lúc hướng dẫn đọc đề để biết cần nghe thông tin gì.",
         "Tránh bẫy: Chú ý lời nói đổi ý ở phút cuối ('Actually...', 'Wait, let's...') vì đáp án thường nằm sau từ chuyển ý."
+      ],
+      "vocabulary": [
+        {
+          "word": "workstation",
+          "meaning": "bàn hoặc khu vực làm việc dành cho một người, thường có máy tính; máy trạm"
+        },
+        {
+          "word": "participant",
+          "meaning": "người tham gia"
+        },
+        {
+          "word": "conference",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "instructor",
+          "meaning": "giảng viên; người hướng dẫn"
+        }
       ]
     },
     {
@@ -9717,6 +10612,24 @@
       "tips": [
         "Mẹo Part 3: Đọc trước 3 câu hỏi và từ khóa trong lúc hướng dẫn đọc đề để biết cần nghe thông tin gì.",
         "Tránh bẫy: Chú ý lời nói đổi ý ở phút cuối ('Actually...', 'Wait, let's...') vì đáp án thường nằm sau từ chuyển ý."
+      ],
+      "vocabulary": [
+        {
+          "word": "discrepancy",
+          "meaning": "sự sai lệch; điểm không khớp"
+        },
+        {
+          "word": "appointment",
+          "meaning": "cuộc hẹn; lịch hẹn"
+        },
+        {
+          "word": "purchase",
+          "meaning": "mua; sắm"
+        },
+        {
+          "word": "schedule",
+          "meaning": "lịch trình; thời gian biểu"
+        }
       ]
     },
     {
@@ -9820,6 +10733,24 @@
       "tips": [
         "Mẹo Part 3: Đọc trước 3 câu hỏi và từ khóa trong lúc hướng dẫn đọc đề để biết cần nghe thông tin gì.",
         "Tránh bẫy: Chú ý lời nói đổi ý ở phút cuối ('Actually...', 'Wait, let's...') vì đáp án thường nằm sau từ chuyển ý."
+      ],
+      "vocabulary": [
+        {
+          "word": "confirmation",
+          "meaning": "sự xác nhận"
+        },
+        {
+          "word": "purchasing",
+          "meaning": "việc mua hàng"
+        },
+        {
+          "word": "warehouse",
+          "meaning": "nhà kho; kho hàng"
+        },
+        {
+          "word": "security",
+          "meaning": "an ninh; biện pháp bảo vệ"
+        }
       ]
     },
     {
@@ -9905,6 +10836,24 @@
       "tips": [
         "Mẹo Part 4: Câu đầu tiên thường hỏi chủ đề/người nói (15 giây đầu); câu cuối thường hỏi hành động tiếp theo của người nghe.",
         "Tránh bẫy: Nghe kỹ các mốc thời gian, số liệu và từ đồng nghĩa (paraphrase) với đáp án."
+      ],
+      "vocabulary": [
+        {
+          "word": "inconvenience",
+          "meaning": "sự bất tiện; điều gây phiền hà"
+        },
+        {
+          "word": "temporarily",
+          "meaning": "tạm thời"
+        },
+        {
+          "word": "maintenance",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "appreciate",
+          "meaning": "đánh giá cao, cảm kích"
+        }
       ]
     },
     {
@@ -9990,6 +10939,24 @@
       "tips": [
         "Mẹo Part 4: Câu đầu tiên thường hỏi chủ đề/người nói (15 giây đầu); câu cuối thường hỏi hành động tiếp theo của người nghe.",
         "Tránh bẫy: Nghe kỹ các mốc thời gian, số liệu và từ đồng nghĩa (paraphrase) với đáp án."
+      ],
+      "vocabulary": [
+        {
+          "word": "schedule",
+          "meaning": "lịch trình; thời gian biểu"
+        },
+        {
+          "word": "shuttle",
+          "meaning": "xe trung chuyển; dịch vụ đưa đón theo tuyến"
+        },
+        {
+          "word": "luggage",
+          "meaning": "hành lý"
+        },
+        {
+          "word": "collect",
+          "meaning": "thu thập; nhận; thu tiền"
+        }
       ]
     },
     {
@@ -10075,6 +11042,24 @@
       "tips": [
         "Mẹo Part 4: Câu đầu tiên thường hỏi chủ đề/người nói (15 giây đầu); câu cuối thường hỏi hành động tiếp theo của người nghe.",
         "Tránh bẫy: Nghe kỹ các mốc thời gian, số liệu và từ đồng nghĩa (paraphrase) với đáp án."
+      ],
+      "vocabulary": [
+        {
+          "word": "demonstration",
+          "meaning": "sự trình diễn; minh chứng"
+        },
+        {
+          "word": "accommodate",
+          "meaning": "đáp ứng; cung cấp chỗ ở"
+        },
+        {
+          "word": "auditorium",
+          "meaning": "khán phòng, thính phòng"
+        },
+        {
+          "word": "additional",
+          "meaning": "bổ sung; thêm"
+        }
       ]
     },
     {
@@ -10160,6 +11145,24 @@
       "tips": [
         "Mẹo Part 4: Câu đầu tiên thường hỏi chủ đề/người nói (15 giây đầu); câu cuối thường hỏi hành động tiếp theo của người nghe.",
         "Tránh bẫy: Nghe kỹ các mốc thời gian, số liệu và từ đồng nghĩa (paraphrase) với đáp án."
+      ],
+      "vocabulary": [
+        {
+          "word": "transportation",
+          "meaning": "sự vận chuyển; phương tiện giao thông"
+        },
+        {
+          "word": "employee",
+          "meaning": "nhân viên; người lao động"
+        },
+        {
+          "word": "deadline",
+          "meaning": "hạn chót; thời hạn cuối"
+        },
+        {
+          "word": "passport",
+          "meaning": "hộ chiếu"
+        }
       ]
     },
     {
@@ -11525,7 +12528,24 @@
         }
       ],
       "transcriptTranslation": "A. Một kỹ sư công trường đang xem bộ bản vẽ xây dựng. B. Một công nhân đang sơn mặt ngoài của tòa nhà. C. Một số công nhân đang lắp các tấm kính vào tòa nhà. D. Một xe tải giao hàng đang dỡ vật liệu xây dựng.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "statement",
+          "meaning": "bản sao kê; tuyên bố"
+        },
+        {
+          "word": "delivery",
+          "meaning": "sự giao hàng; việc chuyển phát"
+        },
+        {
+          "word": "material",
+          "meaning": "vật liệu; tài liệu"
+        },
+        {
+          "word": "install",
+          "meaning": "cài đặt; lắp đặt"
+        }
+      ],
       "contentSource": "original-editorial",
       "sourceNote": "AI-generated photograph created with Google Imagen in Google AI Studio for the TOEIC Dictionary project. Asset origin and usage notes are recorded in assets/listening/ATTRIBUTION.csv. Practice material is original editorial content and is not official ETS material.",
       "visualType": "photograph",
@@ -11597,7 +12617,24 @@
         }
       ],
       "transcriptTranslation": "A. Một kỹ thuật viên đang sửa bảng điều khiển điện tử. B. Một kỹ thuật viên phòng thí nghiệm đang nhìn qua kính hiển vi. C. Một nhà nghiên cứu đang dán nhãn các chai trên kệ lưu trữ. D. Một số thiết bị phòng thí nghiệm đang được đóng vào hộp.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "technician",
+          "meaning": "kỹ thuật viên"
+        },
+        {
+          "word": "electronic",
+          "meaning": "điện tử"
+        },
+        {
+          "word": "laboratory",
+          "meaning": "phòng thí nghiệm"
+        },
+        {
+          "word": "equipment",
+          "meaning": "thiết bị; dụng cụ"
+        }
+      ],
       "contentSource": "original-editorial",
       "sourceNote": "AI-generated photograph created with Google Imagen in Google AI Studio for the TOEIC Dictionary project. Asset origin and usage notes are recorded in assets/listening/ATTRIBUTION.csv. Practice material is original editorial content and is not official ETS material.",
       "visualType": "photograph",
@@ -11669,7 +12706,24 @@
         }
       ],
       "transcriptTranslation": "A. Một khách hàng đang thanh toán hàng hóa tại quầy thu ngân. B. Một người mua hàng đang cân rau tươi tại quầy thực phẩm. C. Một nhân viên cửa hàng đang kiểm tra một sản phẩm đóng hộp trên kệ siêu thị. D. Một nhân viên giao hàng đang dỡ các thùng hàng khỏi xe đẩy.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "statement",
+          "meaning": "bản sao kê; tuyên bố"
+        },
+        {
+          "word": "checkout",
+          "meaning": "thủ tục trả phòng"
+        },
+        {
+          "word": "employee",
+          "meaning": "nhân viên; người lao động"
+        },
+        {
+          "word": "delivery",
+          "meaning": "sự giao hàng; việc chuyển phát"
+        }
+      ],
       "contentSource": "original-editorial",
       "sourceNote": "AI-generated photograph created with Google Imagen in Google AI Studio for the TOEIC Dictionary project. Asset origin and usage notes are recorded in assets/listening/ATTRIBUTION.csv. Practice material is original editorial content and is not official ETS material.",
       "visualType": "photograph",
@@ -15628,7 +16682,24 @@
         }
       ],
       "transcriptTranslation": "When is the quarterly budget review scheduled?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "conference",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "quarterly",
+          "meaning": "hằng quý"
+        },
+        {
+          "word": "schedule",
+          "meaning": "lịch trình; thời gian biểu"
+        },
+        {
+          "word": "Tuesday",
+          "meaning": "Thứ Ba"
+        }
+      ],
       "tips": "Hỏi 'When' -> đáp án chỉ thời gian.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -15658,7 +16729,16 @@
         }
       ],
       "transcriptTranslation": "Where should I store the extra printer toner?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "deliver",
+          "meaning": "giao; chuyển phát"
+        },
+        {
+          "word": "Monday",
+          "meaning": "Thứ Hai"
+        }
+      ],
       "tips": "Hỏi 'Where' -> đáp án chỉ vị trí.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -15688,7 +16768,24 @@
         }
       ],
       "transcriptTranslation": "Who is leading the morning safety briefing?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "operation",
+          "meaning": "hoạt động; vận hành"
+        },
+        {
+          "word": "briefing",
+          "meaning": "buổi phổ biến thông tin"
+        },
+        {
+          "word": "safety",
+          "meaning": "sự an toàn"
+        },
+        {
+          "word": "minute",
+          "meaning": "phút; một phần sáu mươi của một giờ"
+        }
+      ],
       "tips": "Hỏi 'Who' -> đáp án chỉ tên người/bộ phận.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -15718,7 +16815,12 @@
         }
       ],
       "transcriptTranslation": "Would you like me to print copies of the agenda?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "agenda",
+          "meaning": "chương trình nghị sự; nội dung cuộc họp"
+        }
+      ],
       "tips": "Câu đề nghị 'Would you like me to...' -> 'Yes, fifteen copies please.'",
       "contentSource": "toeic-lr-mega2"
     },
@@ -15748,7 +16850,24 @@
         }
       ],
       "transcriptTranslation": "Why was the cargo shipment delayed?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "warehouse",
+          "meaning": "nhà kho; kho hàng"
+        },
+        {
+          "word": "shipment",
+          "meaning": "lô hàng; việc vận chuyển hàng"
+        },
+        {
+          "word": "cargo",
+          "meaning": "hàng hóa vận chuyển"
+        },
+        {
+          "word": "delay",
+          "meaning": "sự chậm trễ; trì hoãn"
+        }
+      ],
       "tips": "Hỏi 'Why' -> 'Because of...'",
       "contentSource": "toeic-lr-mega2"
     },
@@ -15778,7 +16897,16 @@
         }
       ],
       "transcriptTranslation": "How long does the express train take to reach downtown?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "minute",
+          "meaning": "phút; một phần sáu mươi của một giờ"
+        },
+        {
+          "word": "reach",
+          "meaning": "đạt tới; liên hệ được"
+        }
+      ],
       "tips": "Hỏi 'How long' -> khoảng thời gian 'Roughly 25 minutes' (bẫy: Every 15 minutes là How often).",
       "contentSource": "toeic-lr-mega2"
     },
@@ -15808,7 +16936,20 @@
         }
       ],
       "transcriptTranslation": "Didn't Mr. Kim already sign the lease renewal?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "renewal",
+          "meaning": "sự gia hạn; đổi mới"
+        },
+        {
+          "word": "review",
+          "meaning": "đánh giá; xem xét lại"
+        },
+        {
+          "word": "lease",
+          "meaning": "hợp đồng thuê; thời hạn thuê"
+        }
+      ],
       "tips": "Câu hỏi phủ định 'Didn't...' trả lời thực tế: No, he's reviewing it today.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -15838,7 +16979,24 @@
         }
       ],
       "transcriptTranslation": "Should we book the large auditorium or the seminar room?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "auditorium",
+          "meaning": "khán phòng, thính phòng"
+        },
+        {
+          "word": "Thursday",
+          "meaning": "Thứ Năm"
+        },
+        {
+          "word": "seminar",
+          "meaning": "hội thảo chuyên đề"
+        },
+        {
+          "word": "reserve",
+          "meaning": "đặt trước; dự trữ"
+        }
+      ],
       "tips": "Câu hỏi lựa chọn 'A or B' -> chọn một phương án (không trả lời Yes/No).",
       "contentSource": "toeic-lr-mega2"
     },
@@ -15868,7 +17026,20 @@
         }
       ],
       "transcriptTranslation": "Have the new security badges arrived yet?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "security",
+          "meaning": "an ninh; biện pháp bảo vệ"
+        },
+        {
+          "word": "employee",
+          "meaning": "nhân viên; người lao động"
+        },
+        {
+          "word": "badge",
+          "meaning": "thẻ tên, phù hiệu"
+        }
+      ],
       "tips": "Trả lời gián tiếp cho 'arrived yet': 'They're still at reception.'",
       "contentSource": "toeic-lr-mega2"
     },
@@ -15898,7 +17069,12 @@
         }
       ],
       "transcriptTranslation": "Could you check if the projector is working?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "projector",
+          "meaning": "máy chiếu"
+        }
+      ],
       "tips": "Câu nhờ vả 'Could you...' -> 'Sure, I'll test it right now.'",
       "contentSource": "toeic-lr-mega2"
     },
@@ -15951,7 +17127,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Pin laptop tôi hết sau 20 phút dù đã sạc đầy.\nNữ: Nghe như pin bị chai. Mã thiết bị của anh là gì?\nNam: IT-4490. Tôi có buổi demo khách lúc 2h chiều nên không chờ sửa nhiều ngày được.\nNữ: Không sao. Tôi sẽ cấp máy mượn ngay và thay pin xong trước sáng mai.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "manager",
+          "meaning": "quản lý; người điều hành"
+        },
+        {
+          "word": "request",
+          "meaning": "yêu cầu; đề nghị"
+        },
+        {
+          "word": "minute",
+          "meaning": "phút; một phần sáu mươi của một giờ"
+        },
+        {
+          "word": "charge",
+          "meaning": "khoản phí; số tiền phải trả cho dịch vụ"
+        }
+      ],
       "tips": "Nghe từ khóa tên riêng, lý do vấn đề và hành động tiếp theo của người nói.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -16004,7 +17197,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Chào mừng tới khách sạn Grand Harbor. Nhận phòng tên Clara Lin ạ?\nNam: Thực ra đặt phòng tên Carlos Mendez. Có phòng yên tĩnh không?\nNữ: Chúng tôi có thể chuyển anh từ phía đường sang phòng suite hướng sân vườn tầng 8 miễn phí.\nNam: Tuyệt quá. À, bữa sáng mấy giờ bắt đầu?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "reservation",
+          "meaning": "sự đặt chỗ; đặt phòng"
+        },
+        {
+          "word": "available",
+          "meaning": "có sẵn; rảnh"
+        },
+        {
+          "word": "checkout",
+          "meaning": "thủ tục trả phòng"
+        },
+        {
+          "word": "elevator",
+          "meaning": "thang máy"
+        }
+      ],
       "tips": "Nghe từ khóa tên riêng, lý do vấn đề và hành động tiếp theo của người nói.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -16057,7 +17267,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Priya, bản kê ghi 12 pallet gạch men đến nhưng tôi chỉ đếm được 11 ở Bến 3.\nNữ: Pallet 12 bị đánh dấu sứt góc nên chuyển sang khu kiểm tra rồi.\nNam: Có giữ phần còn lại không?\nNữ: Không, chất 11 pallet tốt lên Xe 7 và gửi email ảnh pallet thứ 12 cho nhà cung cấp.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "inspection",
+          "meaning": "sự kiểm tra; đợt thanh tra"
+        },
+        {
+          "word": "warehouse",
+          "meaning": "nhà kho; kho hàng"
+        },
+        {
+          "word": "manifest",
+          "meaning": "bản kê khai chi tiết hàng hóa hoặc hành khách trên tàu, máy bay"
+        },
+        {
+          "word": "supplier",
+          "meaning": "nhà cung cấp"
+        }
+      ],
       "tips": "Nghe từ khóa tên riêng, lý do vấn đề và hành động tiếp theo của người nói.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -16110,7 +17337,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Nhà in xác nhận 2.000 tờ rơi hội chợ chưa?\nNam: Có bản in thử sáng nay rồi, ổn hết trừ số gian hàng trang 4 vẫn ghi B12 thay vì B18.\nNữ: May mà anh thấy! Gọi họ sửa ngay trước khi chạy máy in.\nNam: Tôi gọi ngay. Họ hứa giao trước 3h chiều thứ Năm.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "immediately",
+          "meaning": "ngay lập tức"
+        },
+        {
+          "word": "brochure",
+          "meaning": "tờ rơi; sách giới thiệu"
+        },
+        {
+          "word": "delivery",
+          "meaning": "sự giao hàng; việc chuyển phát"
+        },
+        {
+          "word": "Thursday",
+          "meaning": "Thứ Năm"
+        }
+      ],
       "tips": "Nghe từ khóa tên riêng, lý do vấn đề và hành động tiếp theo của người nói.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -16163,7 +17407,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Chào Sofia, thứ Hai có 4 nhân viên kinh doanh mới. Phòng đào tạo xong chưa?\nNữ: Gần xong. IT lắp màn hình rồi, tôi đang đặt bộ tài liệu chào mừng lên từng bàn.\nNam: Tuyệt. Tôi sẽ nói về sản phẩm lúc 9:30 sáng. Cô phụ trách đăng ký phúc lợi sau bữa trưa nhé?\nNữ: Được, tôi đã giữ lịch 1:30 đến 2:30 chiều.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "enrollment",
+          "meaning": "việc đăng ký; ghi danh"
+        },
+        {
+          "word": "training",
+          "meaning": "đào tạo; huấn luyện"
+        },
+        {
+          "word": "monitor",
+          "meaning": "theo dõi; màn hình"
+        },
+        {
+          "word": "product",
+          "meaning": "sản phẩm"
+        }
+      ],
       "tips": "Nghe từ khóa tên riêng, lý do vấn đề và hành động tiếp theo của người nói.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -16216,7 +17477,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Anh có thấy thang máy phía bắc phát ra tiếng kêu lạch cạch không?\nNam: Có, tôi gọi nhà thầu bảo trì sáng nay rồi. Họ cử thợ tới lúc 7:00 sáng mai.\nNữ: Có nên dán biển chỉ nhân viên sang thang máy phía nam không?\nNam: Tôi dán rồi — và đã gửi email cho mọi người từ tầng 4 đến tầng 8.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "maintenance",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "contractor",
+          "meaning": "nhà thầu"
+        },
+        {
+          "word": "elevator",
+          "meaning": "thang máy"
+        },
+        {
+          "word": "notice",
+          "meaning": "thông báo; sự chú ý"
+        }
+      ],
       "tips": "Nghe từ khóa tên riêng, lý do vấn đề và hành động tiếp theo của người nói.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -16269,7 +17547,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Xin lỗi, hồ sơ thanh toán công tác Berlin của tôi bị trả lại vì thiếu.\nNữ: Anh đã đính kèm hóa đơn khách sạn và vé tàu, nhưng thiếu hóa đơn ăn uống chi tiết — chỉ có biên lai thẻ.\nNam: Tôi có bản chi tiết trong cặp. Hôm nay tôi tải lên được không?\nNữ: Được, tải lên xong tài chính sẽ duyệt chi vào kỳ thứ Sáu.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "immediately",
+          "meaning": "ngay lập tức"
+        },
+        {
+          "word": "itemized",
+          "meaning": "được liệt kê chi tiết từng khoản"
+        },
+        {
+          "word": "expense",
+          "meaning": "chi phí; khoản tiêu dùng"
+        },
+        {
+          "word": "receipt",
+          "meaning": "biên lai; giấy biên nhận"
+        }
+      ],
       "tips": "Nghe từ khóa tên riêng, lý do vấn đề và hành động tiếp theo của người nói.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -16322,7 +17617,24 @@
         }
       ],
       "transcriptTranslation": "Chào buổi chiều quý khách trên chuyến bay 412 đi Seoul. Chúng tôi sẽ bắt đầu lên máy bay sau khoảng 10 phút tại Cổng B14. Đầu tiên mời gia đình có trẻ nhỏ và khách cần thêm thời gian, sau đó Nhóm 1 và thẻ Vàng đi làn ưu tiên. Vui lòng mở sẵn hộ chiếu trang có ảnh cùng thẻ lên máy bay.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "approximately",
+          "meaning": "xấp xỉ; khoảng"
+        },
+        {
+          "word": "confirmation",
+          "meaning": "sự xác nhận"
+        },
+        {
+          "word": "passenger",
+          "meaning": "hành khách"
+        },
+        {
+          "word": "boarding",
+          "meaning": "việc lên máy bay"
+        }
+      ],
       "tips": "Chú ý câu mở đầu xác định bối cảnh và các con số/thời hạn cuối bài.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -16375,7 +17687,24 @@
         }
       ],
       "transcriptTranslation": "Cảm ơn đã gọi Phòng khám Nha khoa BrightSmile. Mở cửa Thứ Hai–Thứ Sáu 8:00–18:00, Thứ Bảy đến 13:00. Đặt lịch cạo vôi răng nhấn 1, hỏi hóa đơn nhấn 2. Khẩn cấp ngoài giờ gọi 555-0192.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "reschedule",
+          "meaning": "lên lịch lại"
+        },
+        {
+          "word": "emergency",
+          "meaning": "trường hợp khẩn cấp; khẩn cấp"
+        },
+        {
+          "word": "insurance",
+          "meaning": "bảo hiểm"
+        },
+        {
+          "word": "applicant",
+          "meaning": "người ứng tuyển"
+        }
+      ],
       "tips": "Chú ý câu mở đầu xác định bối cảnh và các con số/thời hạn cuối bài.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -16428,7 +17757,24 @@
         }
       ],
       "transcriptTranslation": "Trước khi kết thúc họp kinh doanh, tôi xin chúc mừng khu vực Midwest đã vượt chỉ tiêu Q3 tới 18%. Nhờ tiếp cận khách hàng mới, chúng ta đã ký 12 chuỗi bán lẻ vừa. Cả đội Midwest sẽ nhận thêm 1 ngày nghỉ có lương tháng tới và bữa trưa đãi tiệc thứ Sáu này.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "receive",
+          "meaning": "nhận"
+        },
+        {
+          "word": "expense",
+          "meaning": "chi phí; khoản tiêu dùng"
+        },
+        {
+          "word": "exceed",
+          "meaning": "vượt quá; vượt mức"
+        },
+        {
+          "word": "target",
+          "meaning": "mục tiêu; nhắm tới"
+        }
+      ],
       "tips": "Chú ý câu mở đầu xác định bối cảnh và các con số/thời hạn cuối bài.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -16481,7 +17827,24 @@
         }
       ],
       "transcriptTranslation": "Chào mừng quý khách tới Vườn Bách thảo Riverfront. Tour đi bộ kéo dài 90 phút qua nhà kính lan, hồ cá koi Nhật và vườn thảo mộc. Được chụp ảnh ngoài trời nhưng không mang chân máy vào nhà kính. Nhà vệ sinh và quán cà phê nằm cạnh cửa hàng quà tặng nơi tour kết thúc.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "conclude",
+          "meaning": "kết luận; kết thúc"
+        },
+        {
+          "word": "minute",
+          "meaning": "phút; một phần sáu mươi của một giờ"
+        },
+        {
+          "word": "permit",
+          "meaning": "giấy phép; cho phép"
+        },
+        {
+          "word": "locate",
+          "meaning": "xác định vị trí; tìm thấy"
+        }
+      ],
       "tips": "Chú ý câu mở đầu xác định bối cảnh và các con số/thời hạn cuối bài.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -16534,7 +17897,24 @@
         }
       ],
       "transcriptTranslation": "Cần in bìa hồ sơ hay băng rôn gấp? SwiftPrint cam kết lấy trong ngày cho đơn đặt online trước 11:00 sáng. Tải PDF, chọn định lượng giấy và nhận tại 6 cửa hàng sau 4:00 chiều. Tài khoản doanh nghiệp lần đầu giảm 25% với mã SWIFT25 hết tháng này.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "guarantee",
+          "meaning": "sự bảo đảm; giấy bảo hành"
+        },
+        {
+          "word": "weekend",
+          "meaning": "cuối tuần"
+        },
+        {
+          "word": "order",
+          "meaning": "đơn đặt hàng; yêu cầu mua hàng"
+        },
+        {
+          "word": "month",
+          "meaning": "tháng"
+        }
+      ],
       "tips": "Chú ý câu mở đầu xác định bối cảnh và các con số/thời hạn cuối bài.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -16587,7 +17967,24 @@
         }
       ],
       "transcriptTranslation": "Thông báo công nhân Nhà máy 2: Từ thứ Hai, mọi dung môi tẩy rửa phải trả về tủ thông gió màu vàng ở Khoang 4 ngay sau mỗi ca. Không để bình không nhãn trên bàn làm việc. Giám sát sẽ kiểm tra đột xuất hai lần một tuần.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "immediately",
+          "meaning": "ngay lập tức"
+        },
+        {
+          "word": "supervisor",
+          "meaning": "người giám sát; quản lý trực tiếp"
+        },
+        {
+          "word": "extension",
+          "meaning": "sự gia hạn; số máy lẻ"
+        },
+        {
+          "word": "operator",
+          "meaning": "người vận hành"
+        }
+      ],
       "tips": "Chú ý câu mở đầu xác định bối cảnh và các con số/thời hạn cuối bài.",
       "contentSource": "toeic-lr-mega2"
     },
@@ -16617,7 +18014,24 @@
         }
       ],
       "transcriptTranslation": "Who is in charge of ordering office supplies?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "charge",
+          "meaning": "khoản phí; số tiền phải trả cho dịch vụ"
+        },
+        {
+          "word": "supply",
+          "meaning": "nguồn cung; lượng hàng hóa hoặc vật liệu sẵn có để sử dụng"
+        },
+        {
+          "word": "Monday",
+          "meaning": "Thứ Hai"
+        },
+        {
+          "word": "order",
+          "meaning": "đơn đặt hàng; yêu cầu mua hàng"
+        }
+      ],
       "tips": "Hỏi 'Who' -> tên người và bộ phận.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -16647,7 +18061,16 @@
         }
       ],
       "transcriptTranslation": "How much did the new barcode scanners cost?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "barcode",
+          "meaning": "mã vạch"
+        },
+        {
+          "word": "cost",
+          "meaning": "chi phí; có giá"
+        }
+      ],
       "tips": "Hỏi 'How much' -> đáp án giá tiền.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -16677,7 +18100,16 @@
         }
       ],
       "transcriptTranslation": "Which gate does the flight to Tokyo leave from?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "flight",
+          "meaning": "chuyến bay"
+        },
+        {
+          "word": "gate",
+          "meaning": "cổng (sân bay)"
+        }
+      ],
       "tips": "Hỏi 'Which gate' -> số cổng 'Gate 22B'.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -16707,7 +18139,16 @@
         }
       ],
       "transcriptTranslation": "Would you prefer coffee or green tea?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "prefer",
+          "meaning": "thích hơn, ưu tiên hơn"
+        },
+        {
+          "word": "order",
+          "meaning": "đơn đặt hàng; yêu cầu mua hàng"
+        }
+      ],
       "tips": "Câu hỏi lựa chọn 'A or B' -> chọn một món.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -16737,7 +18178,24 @@
         }
       ],
       "transcriptTranslation": "When will the revised budget be ready?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "prepare",
+          "meaning": "chuẩn bị"
+        },
+        {
+          "word": "revise",
+          "meaning": "điều chỉnh; sửa đổi"
+        },
+        {
+          "word": "budget",
+          "meaning": "ngân sách"
+        },
+        {
+          "word": "market",
+          "meaning": "thị trường; chợ"
+        }
+      ],
       "tips": "Hỏi 'When' -> mốc thời gian.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -16767,7 +18225,16 @@
         }
       ],
       "transcriptTranslation": "Why is the north parking lot closed today?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "staff",
+          "meaning": "nhân viên; bố trí nhân sự"
+        },
+        {
+          "word": "main",
+          "meaning": "chính; chủ yếu"
+        }
+      ],
       "tips": "Hỏi 'Why' -> nêu lý do.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -16797,7 +18264,24 @@
         }
       ],
       "transcriptTranslation": "Hasn't the client signed the contract yet?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "contract",
+          "meaning": "hợp đồng; ký hợp đồng"
+        },
+        {
+          "word": "client",
+          "meaning": "khách hàng; thân chủ"
+        },
+        {
+          "word": "review",
+          "meaning": "đánh giá; xem xét lại"
+        },
+        {
+          "word": "legal",
+          "meaning": "hợp pháp; thuộc pháp lý"
+        }
+      ],
       "tips": "Câu hỏi phủ định 'Hasn't...' -> trả lời thực tế.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -16827,7 +18311,20 @@
         }
       ],
       "transcriptTranslation": "Could you send me the link to the shared folder?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "message",
+          "meaning": "tin nhắn; thông điệp"
+        },
+        {
+          "word": "shared",
+          "meaning": "được chia sẻ"
+        },
+        {
+          "word": "folder",
+          "meaning": "thư mục"
+        }
+      ],
       "tips": "Câu nhờ vả 'Could you...' -> 'Sure, I'll message it to you now.'",
       "contentSource": "toeic-lr-mega3"
     },
@@ -16857,7 +18354,16 @@
         }
       ],
       "transcriptTranslation": "How often do we back up the customer database?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "automatically",
+          "meaning": "một cách tự động"
+        },
+        {
+          "word": "database",
+          "meaning": "cơ sở dữ liệu"
+        }
+      ],
       "tips": "Hỏi 'How often' -> tần suất 'every night'.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -16887,7 +18393,20 @@
         }
       ],
       "transcriptTranslation": "Where can I validate my parking ticket?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "validate",
+          "meaning": "xác nhận hợp lệ, đóng dấu vé xe"
+        },
+        {
+          "word": "lobby",
+          "meaning": "sảnh khách sạn"
+        },
+        {
+          "word": "hour",
+          "meaning": "giờ; khoảng thời gian 60 phút"
+        }
+      ],
       "tips": "Hỏi 'Where' -> vị trí 'At the reception desk'.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -16940,7 +18459,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Mark, 5 phút nữa gọi London mà loa phòng 3B không thu tiếng.\nNam: Nút tắt tiếng bị kẹt và dây lỏng rồi. Sang phòng 3A đối diện đi, trống đến 11h.\nNữ: Ý hay. Anh gửi link phòng mới cho đội London nhé, tôi đi lấy laptop.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "available",
+          "meaning": "có sẵn; rảnh"
+        },
+        {
+          "word": "security",
+          "meaning": "an ninh; biện pháp bảo vệ"
+        },
+        {
+          "word": "minute",
+          "meaning": "phút; một phần sáu mươi của một giờ"
+        },
+        {
+          "word": "cancel",
+          "meaning": "hủy"
+        }
+      ],
       "tips": "Nghe kỹ mục đích cuộc gọi/cuộc trao đổi và hành động tiếp theo của từng người.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -16993,7 +18529,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Tôi muốn mua áo khoác mùa đông này và có phiếu giảm giá trên điện thoại.\nNữ: Phiếu này hết hạn hôm qua 31/10 rồi ạ.\nNam: Ồ tôi không để ý ngày. Hôm nay có khuyến mãi nào khác không?\nNữ: Có ạ, nếu anh đăng ký nhận bản tin email miễn phí tại quầy, em giảm ngay 15% chào mừng.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "promotion",
+          "meaning": "sự thăng chức; khuyến mãi"
+        },
+        {
+          "word": "register",
+          "meaning": "đăng ký; sổ đăng ký"
+        },
+        {
+          "word": "discount",
+          "meaning": "khoản giảm giá"
+        },
+        {
+          "word": "loyalty",
+          "meaning": "lòng trung thành; sự gắn bó của khách hàng"
+        }
+      ],
       "tips": "Nghe kỹ mục đích cuộc gọi/cuộc trao đổi và hành động tiếp theo của từng người.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -17046,7 +18599,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Omar, khách Munich cần 200 van dự phòng trước sáng thứ Tư, mà đi tàu biển mất 3 tuần.\nNam: Vậy phải gửi hàng không hỏa tốc tối nay. Nếu đóng thùng xong trước 4:30 chiều, CourierJet kịp xếp lên chuyến bay 8:00 tối.\nNữ: Tuyệt, bảo đội đóng gói ưu tiên đơn đó ngay.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "immediately",
+          "meaning": "ngay lập tức"
+        },
+        {
+          "word": "prioritize",
+          "meaning": "ưu tiên; sắp xếp theo thứ tự quan trọng"
+        },
+        {
+          "word": "Wednesday",
+          "meaning": "Thứ Tư"
+        },
+        {
+          "word": "shipping",
+          "meaning": "hoạt động vận chuyển"
+        }
+      ],
       "tips": "Nghe kỹ mục đích cuộc gọi/cuộc trao đổi và hành động tiếp theo của từng người.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -17099,7 +18669,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Nina, thấy thông báo của Nhân sự về Thứ Sáu Mùa Hè chưa?\nNữ: Rồi! Từ 1/6, nhân viên có thể về lúc 1h chiều thứ Sáu nếu làm thêm 30 phút từ thứ Hai đến thứ Năm.\nNam: Tránh kẹt xe cuối tuần quá tuyệt. Có cần quản lý ký duyệt không?\nNữ: Chỉ cần đăng ký lịch trên cổng nhân sự trước 25/5 thôi.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "Thursday",
+          "meaning": "Thứ Năm"
+        },
+        {
+          "word": "schedule",
+          "meaning": "lịch trình; thời gian biểu"
+        },
+        {
+          "word": "weekend",
+          "meaning": "cuối tuần"
+        },
+        {
+          "word": "manager",
+          "meaning": "quản lý; người điều hành"
+        }
+      ],
       "tips": "Nghe kỹ mục đích cuộc gọi/cuộc trao đổi và hành động tiếp theo của từng người.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -17152,7 +18739,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Chào Carlos, tiệc tối TechSummit 120 khách bắt đầu lúc 7h tối, khách vừa yêu cầu thêm bục phát biểu và 2 micro không dây.\nNam: Được, tôi sẽ bảo bộ phận âm thanh giao và thử micro xong trước 5:30 chiều. Họ chốt số suất chay chưa?\nNữ: Rồi, 18 suất chay và 102 suất thường.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "standard",
+          "meaning": "tiêu chuẩn; tiêu chuẩn hóa"
+        },
+        {
+          "word": "deliver",
+          "meaning": "giao; chuyển phát"
+        },
+        {
+          "word": "confirm",
+          "meaning": "xác nhận; chứng thực"
+        },
+        {
+          "word": "service",
+          "meaning": "dịch vụ; sự phục vụ"
+        }
+      ],
       "tips": "Nghe kỹ mục đích cuộc gọi/cuộc trao đổi và hành động tiếp theo của từng người.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -17205,7 +18809,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Chào chị, tôi cần chuyển khoản $35.000 cho nhà cung cấp máy ở Osaka nhưng ứng dụng chặn ở mức $20.000.\nNữ: Mặc định hạn mức di động là $20.000/ngày. Tôi có thể nâng tạm lên $50.000 hôm nay sau khi xác minh giấy phép kinh doanh và mã hai lớp.\nNam: Giấy tờ đây ạ.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "machinery",
+          "meaning": "máy móc; thiết bị cơ giới"
+        },
+        {
+          "word": "temporary",
+          "meaning": "tạm thời; có thời hạn"
+        },
+        {
+          "word": "transfer",
+          "meaning": "chuyển; điều chuyển; chuyển khoản"
+        },
+        {
+          "word": "security",
+          "meaning": "an ninh; biện pháp bảo vệ"
+        }
+      ],
       "tips": "Nghe kỹ mục đích cuộc gọi/cuộc trao đổi và hành động tiếp theo của từng người.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -17258,7 +18879,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Chào Ken, thanh tra thành phố sẽ tới thứ Năm lúc 9h sáng để nghiệm thu pin mặt trời mái nhà.\nNam: Dây nhợ dán nhãn xong hết rồi, chỉ còn 2 pallet bìa các-tông trống gần cửa lên mái cần dọn.\nNữ: Tôi sẽ nhờ đội vệ sinh mang tái chế chiều nay để lối đi thông thoáng.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "janitorial",
+          "meaning": "thuộc công việc vệ sinh và duy trì vệ sinh tòa nhà"
+        },
+        {
+          "word": "electrical",
+          "meaning": "thuộc về điện; liên quan đến hệ thống điện"
+        },
+        {
+          "word": "contractor",
+          "meaning": "nhà thầu"
+        },
+        {
+          "word": "inspector",
+          "meaning": "thanh tra viên; người kiểm định"
+        }
+      ],
       "tips": "Nghe kỹ mục đích cuộc gọi/cuộc trao đổi và hành động tiếp theo của từng người.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -17311,7 +18949,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Công ty quảng cáo đề xuất tài trợ podcast công nghệ hàng tuần thay vì mua quảng cáo báo in quý tới.\nNữ: Độ phủ ước tính sao?\nNam: Khoảng 80.000 người nghe mỗi tập, chủ yếu là quản lý phần mềm — kèm mã giảm giá.\nNữ: Thử 4 tập xem có bao nhiêu lượt đăng ký dùng mã đó.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "estimate",
+          "meaning": "bản ước tính; sự ước lượng"
+        },
+        {
+          "word": "discount",
+          "meaning": "khoản giảm giá"
+        },
+        {
+          "word": "employee",
+          "meaning": "nhân viên; người lao động"
+        },
+        {
+          "word": "suggest",
+          "meaning": "đề xuất; gợi ý"
+        }
+      ],
       "tips": "Nghe kỹ mục đích cuộc gọi/cuộc trao đổi và hành động tiếp theo của từng người.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -17364,7 +19019,24 @@
         }
       ],
       "transcriptTranslation": "Thông báo hành khách tại Sân ga 2. Tàu Airport Express 9:15 sáng đang vào ga. Tàu chỉ dừng tại Chợ Trung tâm và Nhà ga 1 trước khi kết thúc ở Nhà ga 2. Vui lòng đứng sau vạch vàng an toàn.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "passenger",
+          "meaning": "hành khách"
+        },
+        {
+          "word": "terminate",
+          "meaning": "chấm dứt; kết thúc"
+        },
+        {
+          "word": "terminal",
+          "meaning": "nhà ga; thiết bị đầu cuối"
+        },
+        {
+          "word": "luggage",
+          "meaning": "hành lý"
+        }
+      ],
       "tips": "Xác định địa điểm/người nói ở 2 câu đầu và nghe kỹ con số/hạn chót.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -17417,7 +19089,24 @@
         }
       ],
       "transcriptTranslation": "Chào anh Brooks, tôi là Nadia từ FreshBite Catering. Chúng tôi nhận đơn 50 hộp cơm trưa thứ Sáu nhưng tuần này hết cá hồi xông khói. Chúng tôi đổi 12 hộp đó sang gà nướng thảo mộc hoặc cuộn rau củ nướng được không? Gọi lại trước 3h chiều nay nhé.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "catering",
+          "meaning": "dịch vụ cung cấp đồ ăn"
+        },
+        {
+          "word": "workshop",
+          "meaning": "hội thảo; xưởng"
+        },
+        {
+          "word": "supplier",
+          "meaning": "nhà cung cấp"
+        },
+        {
+          "word": "delivery",
+          "meaning": "sự giao hàng; việc chuyển phát"
+        }
+      ],
       "tips": "Xác định địa điểm/người nói ở 2 câu đầu và nghe kỹ con số/hạn chót.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -17470,7 +19159,24 @@
         }
       ],
       "transcriptTranslation": "Thông báo quý khách Horizon Department Store: hiện là 9:45 tối, cửa hàng sẽ đóng cửa sau 15 phút nữa lúc 10:00 tối. Vui lòng mang hàng ra quầy thu ngân tầng trệt. Ngày mai mở cửa lúc 9:00 sáng với sự kiện xả hàng gia dụng cuối tuần.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "department",
+          "meaning": "phòng ban; bộ phận"
+        },
+        {
+          "word": "clearance",
+          "meaning": "thông quan; giải phóng hàng; thanh lý"
+        },
+        {
+          "word": "appliance",
+          "meaning": "thiết bị gia dụng/điện"
+        },
+        {
+          "word": "inventory",
+          "meaning": "hàng tồn kho; kiểm kê"
+        }
+      ],
       "tips": "Xác định địa điểm/người nói ở 2 câu đầu và nghe kỹ con số/hạn chót.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -17523,7 +19229,24 @@
         }
       ],
       "transcriptTranslation": "Chào buổi sáng mọi người. Từ tháng tới, mỗi nhân viên toàn thời gian sẽ nhận trợ cấp sức khỏe $50/tháng cho thẻ gym, lớp yoga hoặc thiết bị công thái học. Tải hóa đơn lên tab Benefits trong WorkPortal trước ngày 25 hàng tháng.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "reimbursement",
+          "meaning": "sự hoàn trả chi phí"
+        },
+        {
+          "word": "restaurant",
+          "meaning": "nhà hàng"
+        },
+        {
+          "word": "allowance",
+          "meaning": "phụ cấp; khoản trợ cấp"
+        },
+        {
+          "word": "ergonomic",
+          "meaning": "công thái học, thiết kế tối ưu hóa tư thế"
+        }
+      ],
       "tips": "Xác định địa điểm/người nói ở 2 câu đầu và nghe kỹ con số/hạn chót.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -17576,7 +19299,24 @@
         }
       ],
       "transcriptTranslation": "Chào mừng tới Phòng trưng bày 4: Lịch sử Thương mại Hàng hải. Ở tủ kính giữa là la bàn đồng thế kỷ 19. Không chụp ảnh có đèn flash để bảo vệ bản đồ lụa bên tường trái. Xong xuôi, đi cầu thang bên phải xuống khu triển lãm xưởng đóng tàu.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "blueprint",
+          "meaning": "bản thiết kế; bản vẽ"
+        },
+        {
+          "word": "prohibit",
+          "meaning": "nghiêm cấm; cấm"
+        },
+        {
+          "word": "delicate",
+          "meaning": "nhạy cảm; dễ vỡ"
+        },
+        {
+          "word": "elevator",
+          "meaning": "thang máy"
+        }
+      ],
       "tips": "Xác định địa điểm/người nói ở 2 câu đầu và nghe kỹ con số/hạn chót.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -17629,7 +19369,24 @@
         }
       ],
       "transcriptTranslation": "Đây là thông báo tự động từ IT. Thứ Bảy lúc 11:00 tối sẽ nâng cấp cổng đăng nhập một lần. Sáng thứ Hai đăng nhập, bạn sẽ được yêu cầu tạo mật khẩu mới 12 ký tự có ít nhất 1 ký hiệu, không dùng lại mật khẩu trong 1 năm qua.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "automated",
+          "meaning": "được tự động hóa"
+        },
+        {
+          "word": "extension",
+          "meaning": "sự gia hạn; số máy lẻ"
+        },
+        {
+          "word": "Saturday",
+          "meaning": "Thứ Bảy"
+        },
+        {
+          "word": "employee",
+          "meaning": "nhân viên; người lao động"
+        }
+      ],
       "tips": "Xác định địa điểm/người nói ở 2 câu đầu và nghe kỹ con số/hạn chót.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -17682,7 +19439,24 @@
         }
       ],
       "transcriptTranslation": "Chào mừng tới Nhà máy Lắp ráp Zenith Motors. Trước khi vào xưởng, vui lòng đeo kính bảo hộ và áo phản quang. Luôn đi trong làn xanh lá cho người đi bộ. Tour kéo dài 40 phút và kết thúc tại Phòng trưng bày Đổi mới.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "assembly",
+          "meaning": "sự lắp ráp; dây chuyền lắp ráp"
+        },
+        {
+          "word": "factory",
+          "meaning": "nhà máy"
+        },
+        {
+          "word": "provide",
+          "meaning": "cung cấp"
+        },
+        {
+          "word": "safety",
+          "meaning": "sự an toàn"
+        }
+      ],
       "tips": "Xác định địa điểm/người nói ở 2 câu đầu và nghe kỹ con số/hạn chót.",
       "contentSource": "toeic-lr-mega3"
     },
@@ -17712,7 +19486,24 @@
         }
       ],
       "transcriptTranslation": "When does the morning shuttle to the airport depart?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "complimentary",
+          "meaning": "miễn phí; được tặng kèm"
+        },
+        {
+          "word": "shuttle",
+          "meaning": "xe trung chuyển; dịch vụ đưa đón theo tuyến"
+        },
+        {
+          "word": "depart",
+          "meaning": "khởi hành; rời đi"
+        },
+        {
+          "word": "minute",
+          "meaning": "phút; một phần sáu mươi của một giờ"
+        }
+      ],
       "tips": "Hỏi 'When' -> giờ khởi hành.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -17742,7 +19533,16 @@
         }
       ],
       "transcriptTranslation": "Where should I put the signed purchase orders?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "purchase",
+          "meaning": "mua; sắm"
+        },
+        {
+          "word": "order",
+          "meaning": "đơn đặt hàng; yêu cầu mua hàng"
+        }
+      ],
       "tips": "Hỏi 'Where' -> vị trí cụ thể.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -17772,7 +19572,24 @@
         }
       ],
       "transcriptTranslation": "Who approved the new travel reimbursement policy?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "reimbursement",
+          "meaning": "sự hoàn trả chi phí"
+        },
+        {
+          "word": "financial",
+          "meaning": "thuộc về tài chính; liên quan đến tiền bạc hoặc quản lý vốn"
+        },
+        {
+          "word": "effective",
+          "meaning": "hiệu quả; có tác dụng"
+        },
+        {
+          "word": "approve",
+          "meaning": "phê duyệt; chấp thuận"
+        }
+      ],
       "tips": "Hỏi 'Who' -> chức danh/người.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -17802,7 +19619,24 @@
         }
       ],
       "transcriptTranslation": "Would you like me to reserve a larger conference room?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "conference",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "reserve",
+          "meaning": "đặt trước; dự trữ"
+        },
+        {
+          "word": "agenda",
+          "meaning": "chương trình nghị sự; nội dung cuộc họp"
+        },
+        {
+          "word": "guest",
+          "meaning": "khách lưu trú; khách mời"
+        }
+      ],
       "tips": "Câu đề nghị 'Would you like me to...' -> 'Yes, please...'.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -17832,7 +19666,20 @@
         }
       ],
       "transcriptTranslation": "Why was the product launch pushed back to May?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "packaging",
+          "meaning": "việc đóng gói; vật liệu bao bì"
+        },
+        {
+          "word": "product",
+          "meaning": "sản phẩm"
+        },
+        {
+          "word": "launch",
+          "meaning": "ra mắt; khởi động; phóng"
+        }
+      ],
       "tips": "Hỏi 'Why' -> nêu nguyên nhân.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -17862,7 +19709,16 @@
         }
       ],
       "transcriptTranslation": "How many copies of the handout should I print?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "handout",
+          "meaning": "tài liệu phát tay"
+        },
+        {
+          "word": "recycle",
+          "meaning": "tái chế"
+        }
+      ],
       "tips": "Hỏi 'How many' -> số lượng 'Thirty'.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -17892,7 +19748,20 @@
         }
       ],
       "transcriptTranslation": "Didn't the technician already inspect the elevator?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "technician",
+          "meaning": "kỹ thuật viên"
+        },
+        {
+          "word": "elevator",
+          "meaning": "thang máy"
+        },
+        {
+          "word": "inspect",
+          "meaning": "kiểm tra; thanh tra"
+        }
+      ],
       "tips": "Câu hỏi phủ định 'Didn't...' -> trả lời thực tế.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -17922,7 +19791,16 @@
         }
       ],
       "transcriptTranslation": "Should we ship the samples by sea or by air?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "sample",
+          "meaning": "mẫu; lấy mẫu"
+        },
+        {
+          "word": "Friday",
+          "meaning": "Thứ Sáu"
+        }
+      ],
       "tips": "Câu hỏi lựa chọn 'A or B' -> chọn 1 phương án.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -17952,7 +19830,20 @@
         }
       ],
       "transcriptTranslation": "Have you heard whether our booth location changed?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "annual",
+          "meaning": "hằng năm; thường niên"
+        },
+        {
+          "word": "expo",
+          "meaning": "triển lãm"
+        },
+        {
+          "word": "day",
+          "meaning": "ngày; ban ngày"
+        }
+      ],
       "tips": "Câu hỏi Yes/No về thông tin thay đổi.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -17982,7 +19873,12 @@
         }
       ],
       "transcriptTranslation": "Could you double-check the totals on Page 3?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "total",
+          "meaning": "tổng số"
+        }
+      ],
       "tips": "Câu nhờ vả 'Could you...' -> 'Sure, I'll look at them...'",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18035,7 +19931,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Chào chị, tôi ở Phòng 612. Chuyến bay lúc 6:30 tối nên tôi xin trả phòng muộn hôm nay được không?\nNữ: Trả phòng chuẩn là 12h trưa, thành viên thân thiết được miễn phí tới 2:00 chiều, hoặc 4:00 chiều phí $30.\nNam: Tôi là thành viên Bạc nên 2:00 chiều rất ổn. Tôi gửi vali ở quầy hành lý tới 4:30 được chứ?\nNữ: Dĩ nhiên, giữ hành lý luôn miễn phí.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "complimentary",
+          "meaning": "miễn phí; được tặng kèm"
+        },
+        {
+          "word": "checkout",
+          "meaning": "thủ tục trả phòng"
+        },
+        {
+          "word": "standard",
+          "meaning": "tiêu chuẩn; tiêu chuẩn hóa"
+        },
+        {
+          "word": "loyalty",
+          "meaning": "lòng trung thành; sự gắn bó của khách hàng"
+        }
+      ],
       "tips": "Nghe kỹ vấn đề phát sinh, lý do và hành động tiếp theo của từng người nói.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18088,7 +20001,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Leo, Nhân sự duyệt đề xuất 6 bàn đứng điều chỉnh độ cao cho nhóm thiết kế rồi.\nNam: Tuyệt! Khi nào giao?\nNữ: Sáng thứ Tư tới. Bộ phận cơ sở vật chất dặn dọn sạch bàn hiện tại trước khi về vào thứ Ba.\nNam: Rõ rồi, tôi gửi lịch nhắc cho cả nhóm thiết kế ngay.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "Wednesday",
+          "meaning": "Thứ Tư"
+        },
+        {
+          "word": "facility",
+          "meaning": "cơ sở; tiện nghi; công trình"
+        },
+        {
+          "word": "assemble",
+          "meaning": "lắp ráp; tập hợp"
+        },
+        {
+          "word": "approve",
+          "meaning": "phê duyệt; chấp thuận"
+        }
+      ],
       "tips": "Nghe kỹ vấn đề phát sinh, lý do và hành động tiếp theo của từng người nói.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18141,7 +20071,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Xin chào, tôi gọi về Đơn #8841 — máy pha cà phê đặt online. Bình thủy tinh bị nứt khi giao.\nNữ: Rất xin lỗi anh! Anh gửi ảnh qua email được không?\nNam: Tôi vừa đính kèm ảnh trong khung chat app cách đây 5 phút rồi.\nNữ: À tôi thấy rồi! Tôi gửi bình thay thế miễn phí hôm nay qua chuyển phát nhanh qua đêm, anh không cần gửi trả bình vỡ.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "replacement",
+          "meaning": "sự thay thế; vật thay thế"
+        },
+        {
+          "word": "shipping",
+          "meaning": "hoạt động vận chuyển"
+        },
+        {
+          "word": "schedule",
+          "meaning": "lịch trình; thời gian biểu"
+        },
+        {
+          "word": "support",
+          "meaning": "hỗ trợ; sự hỗ trợ"
+        }
+      ],
       "tips": "Nghe kỹ vấn đề phát sinh, lý do và hành động tiếp theo của từng người nói.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18194,7 +20141,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Raj, cảm biến Kho Lạnh 2 vừa báo lên máy tính bảng — nhiệt độ tăng từ 2 độ lên 6 độ.\nNam: Để tôi xem gioăng cửa. À, xe nâng tay va vào dải cao su nên cửa đóng không khít.\nNữ: Chuyển ngay các thùng sữa sang Kho Lạnh 1 và gọi bảo trì thay gioăng cao su đó đi.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "temperature",
+          "meaning": "nhiệt độ"
+        },
+        {
+          "word": "maintenance",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "shipment",
+          "meaning": "lô hàng; việc vận chuyển hàng"
+        },
+        {
+          "word": "delivery",
+          "meaning": "sự giao hàng; việc chuyển phát"
+        }
+      ],
       "tips": "Nghe kỹ vấn đề phát sinh, lý do và hành động tiếp theo của từng người nói.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18247,7 +20211,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Clara, hội chợ việc làm đại học bắt đầu 10h sáng thứ Năm. Mình có đủ tờ rơi mã QR cho thực tập sinh không?\nNữ: Có 300 tờ rơi, cộng 2 máy tính bảng tại gian hàng để sinh viên nộp đơn tại chỗ.\nNam: Hay đấy! Ai bên Kỹ thuật đi cùng trả lời câu hỏi chuyên môn?\nNữ: David Tran trực từ 10h đến 1h, còn Mei Lin trực ca chiều.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "application",
+          "meaning": "đơn; hồ sơ xin việc hoặc xin cấp phép"
+        },
+        {
+          "word": "shareholder",
+          "meaning": "cổ đông"
+        },
+        {
+          "word": "internship",
+          "meaning": "kỳ thực tập"
+        },
+        {
+          "word": "attendance",
+          "meaning": "sự tham dự; chuyên cần"
+        }
+      ],
       "tips": "Nghe kỹ vấn đề phát sinh, lý do và hành động tiếp theo của từng người nói.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18300,7 +20281,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Phí gia hạn phần mềm phân tích năm nay tăng 18%, từ $10.000 lên $11.800.\nNam: Đã hỏi đại diện tài khoản về gói khóa giá nhiều năm chưa?\nNữ: Tôi vừa email — họ đồng ý giữ giá $10.000 nếu mình ký hợp đồng 2 năm trước thứ Sáu.\nNam: Tiết kiệm được $3.600 trong hai năm. Gửi Pháp chế duyệt ngay hôm nay.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "subscription",
+          "meaning": "thuê bao; gói đăng ký định kỳ"
+        },
+        {
+          "word": "agreement",
+          "meaning": "thỏa thuận; hợp đồng"
+        },
+        {
+          "word": "renewal",
+          "meaning": "sự gia hạn; đổi mới"
+        },
+        {
+          "word": "Friday",
+          "meaning": "Thứ Sáu"
+        }
+      ],
       "tips": "Nghe kỹ vấn đề phát sinh, lý do và hành động tiếp theo của từng người nói.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18353,7 +20351,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Xin lỗi, tàu vùng của tôi đến trễ 10 phút nên tôi lỡ chuyến tốc hành 2:15 đi Lyon.\nNữ: Để tôi quét vé. Vì tàu đến trễ do hệ thống chúng tôi, tôi đổi miễn phí cho anh sang chuyến 2:45.\nNam: Cảm ơn! Có đi cùng sân ga không?\nNữ: Chuyến 2:45 khởi hành ở Sân ga 6, ngay đường ray bên cạnh.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "network",
+          "meaning": "mạng lưới; kết nối"
+        },
+        {
+          "word": "minute",
+          "meaning": "phút; một phần sáu mươi của một giờ"
+        },
+        {
+          "word": "rebook",
+          "meaning": "đặt lại vé hoặc chỗ sau khi thay đổi kế hoạch"
+        },
+        {
+          "word": "charge",
+          "meaning": "khoản phí; số tiền phải trả cho dịch vụ"
+        }
+      ],
       "tips": "Nghe kỹ vấn đề phát sinh, lý do và hành động tiếp theo của từng người nói.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18406,7 +20421,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Chào Tom, khách hàng cứ phàn nàn sảnh chính bị vang tiếng vào buổi sáng.\nNam: Chuyên gia âm học gợi ý lắp tấm tiêu âm bọc vải dọc bức tường phía tây trên cao.\nNữ: Có cần đóng cửa sảnh không?\nNam: Không hề — thợ lắp đặt ban đêm từ 8h tối đến 4h sáng thứ Năm này.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "consultant",
+          "meaning": "chuyên gia tư vấn"
+        },
+        {
+          "word": "condition",
+          "meaning": "điều kiện; tình trạng"
+        },
+        {
+          "word": "Thursday",
+          "meaning": "Thứ Năm"
+        },
+        {
+          "word": "suggest",
+          "meaning": "đề xuất; gợi ý"
+        }
+      ],
       "tips": "Nghe kỹ vấn đề phát sinh, lý do và hành động tiếp theo của từng người nói.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18459,7 +20491,24 @@
         }
       ],
       "transcriptTranslation": "Chào mừng lên phà tốc hành 10:30 sáng đi Đảo Bắc. Chuyến đi mất 25 phút. Áo phao để dưới mỗi băng ghế, cà phê và đồ ăn nhẹ bán ở quầy tầng trên. Vui lòng ngồi yên cho đến khi thủy thủ cố định cầu dẫn.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "available",
+          "meaning": "có sẵn; rảnh"
+        },
+        {
+          "word": "arrival",
+          "meaning": "sự đến nơi; thời điểm đến"
+        },
+        {
+          "word": "harbor",
+          "meaning": "bến cảng"
+        },
+        {
+          "word": "minute",
+          "meaning": "phút; một phần sáu mươi của một giờ"
+        }
+      ],
       "tips": "Nắm bối cảnh thông báo ở 2 câu đầu và nghe chính xác giờ giấc, địa điểm, hành động yêu cầu.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18512,7 +20561,24 @@
         }
       ],
       "transcriptTranslation": "Xin chào, đây là lời nhắc từ Nha khoa Oakwood cho cô Taylor. Cô có lịch khám định kỳ ngày mai, thứ Tư lúc 2:30 chiều với BS. Nguyễn. Vui lòng đến sớm 10 phút để cập nhật bảo hiểm và mang theo giấy tờ tùy thân có ảnh.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "reschedule",
+          "meaning": "lên lịch lại"
+        },
+        {
+          "word": "Wednesday",
+          "meaning": "Thứ Tư"
+        },
+        {
+          "word": "insurance",
+          "meaning": "bảo hiểm"
+        },
+        {
+          "word": "schedule",
+          "meaning": "lịch trình; thời gian biểu"
+        }
+      ],
       "tips": "Nắm bối cảnh thông báo ở 2 câu đầu và nghe chính xác giờ giấc, địa điểm, hành động yêu cầu.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18565,7 +20631,24 @@
         }
       ],
       "transcriptTranslation": "Chào mọi người, thông báo nhanh về chiến dịch xanh văn phòng. Từ hôm nay có trạm phân loại 3 màu ở mỗi phòng nghỉ: xanh dương cho giấy, xanh lá cho thủy tinh & lon, xám cho rác thường. Vui lòng tráng sạch cốc và hộp trước khi bỏ vào thùng xanh lá.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "announcement",
+          "meaning": "thông báo"
+        },
+        {
+          "word": "contaminate",
+          "meaning": "làm nhiễm bẩn; làm nhiễm tạp chất"
+        },
+        {
+          "word": "initiative",
+          "meaning": "sáng kiến; chương trình chủ động"
+        },
+        {
+          "word": "recycle",
+          "meaning": "tái chế"
+        }
+      ],
       "tips": "Nắm bối cảnh thông báo ở 2 câu đầu và nghe chính xác giờ giấc, địa điểm, hành động yêu cầu.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18618,7 +20701,24 @@
         }
       ],
       "transcriptTranslation": "Mệt mỏi vì tìm hóa đơn giấy mùa thuế? Dùng ngay CloudBooks Accounting! Chụp ảnh hóa đơn trên điện thoại, máy quét thông minh tự động lưu ngày, nhà cung cấp và thuế. Đồng bộ hơn 300 ngân hàng. Dùng thử miễn phí 30 ngày tuần này.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "automatically",
+          "meaning": "một cách tự động"
+        },
+        {
+          "word": "accounting",
+          "meaning": "kế toán"
+        },
+        {
+          "word": "receipt",
+          "meaning": "biên lai; giấy biên nhận"
+        },
+        {
+          "word": "require",
+          "meaning": "yêu cầu; đòi hỏi"
+        }
+      ],
       "tips": "Nắm bối cảnh thông báo ở 2 câu đầu và nghe chính xác giờ giấc, địa điểm, hành động yêu cầu.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18671,7 +20771,24 @@
         }
       ],
       "transcriptTranslation": "Chào buổi sáng và chào mừng tới Triển lãm Đổi mới Thiết kế! Trước bài phát biểu khai mạc lúc 9:30 sáng, vui lòng tắt chuông điện thoại. Phiếu ăn trưa dùng được tại mọi xe đồ ăn ở Sân Đông từ 12h đến 2h chiều. Đừng bỏ lỡ trình diễn in 3D tại Gian 105 ngay sau bữa trưa.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "demonstration",
+          "meaning": "sự trình diễn; minh chứng"
+        },
+        {
+          "word": "auditorium",
+          "meaning": "khán phòng, thính phòng"
+        },
+        {
+          "word": "keynote",
+          "meaning": "bài phát biểu chính; chủ đề trọng tâm"
+        },
+        {
+          "word": "voucher",
+          "meaning": "phiếu mua hàng; phiếu dịch vụ; phiếu thanh toán"
+        }
+      ],
       "tips": "Nắm bối cảnh thông báo ở 2 câu đầu và nghe chính xác giờ giấc, địa điểm, hành động yêu cầu.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18724,7 +20841,24 @@
         }
       ],
       "transcriptTranslation": "Thông báo quý khách TechZone! Chỉ hôm nay, mọi tai nghe không dây và loa Bluetooth giảm 20% tại Lối 4. Khách mua laptop trên $700 được tặng túi chống sốc miễn phí tại quầy thanh toán.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "protective",
+          "meaning": "có tác dụng bảo vệ"
+        },
+        {
+          "word": "technical",
+          "meaning": "kỹ thuật; chuyên môn"
+        },
+        {
+          "word": "checkout",
+          "meaning": "thủ tục trả phòng"
+        },
+        {
+          "word": "transfer",
+          "meaning": "chuyển; điều chuyển; chuyển khoản"
+        }
+      ],
       "tips": "Nắm bối cảnh thông báo ở 2 câu đầu và nghe chính xác giờ giấc, địa điểm, hành động yêu cầu.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18777,7 +20911,24 @@
         }
       ],
       "transcriptTranslation": "Thông báo hành khách chuyến bay 809 từ Seoul. Băng chuyền nhận hành lý đã chuyển từ Băng 3 sang Băng 7 do kiểm tra băng tải. Hành lý gắn thẻ ưu tiên sẽ ra trước. Nếu thất lạc hoặc hư hại, vui lòng tới Văn phòng Hành lý cạnh Cổng ra B.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "accommodate",
+          "meaning": "đáp ứng; cung cấp chỗ ở"
+        },
+        {
+          "word": "inspection",
+          "meaning": "sự kiểm tra; đợt thanh tra"
+        },
+        {
+          "word": "passenger",
+          "meaning": "hành khách"
+        },
+        {
+          "word": "priority",
+          "meaning": "ưu tiên; điều được ưu tiên"
+        }
+      ],
       "tips": "Nắm bối cảnh thông báo ở 2 câu đầu và nghe chính xác giờ giấc, địa điểm, hành động yêu cầu.",
       "contentSource": "toeic-lr-mega4"
     },
@@ -18807,7 +20958,24 @@
         }
       ],
       "transcriptTranslation": "When did the new quality inspector start?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "inspector",
+          "meaning": "thanh tra viên; người kiểm định"
+        },
+        {
+          "word": "quality",
+          "meaning": "chất lượng; phẩm chất"
+        },
+        {
+          "word": "inspect",
+          "meaning": "kiểm tra; thanh tra"
+        },
+        {
+          "word": "Monday",
+          "meaning": "Thứ Hai"
+        }
+      ],
       "tips": "Hỏi 'When did...' -> mốc thời gian quá khứ.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -18837,7 +21005,12 @@
         }
       ],
       "transcriptTranslation": "Where is the nearest pharmacy to the hotel?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "pharmacy",
+          "meaning": "nhà thuốc"
+        }
+      ],
       "tips": "Hỏi 'Where' -> chỉ đường/vị trí.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -18867,7 +21040,20 @@
         }
       ],
       "transcriptTranslation": "Who will chair tomorrow's budget committee?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "conference",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "budget",
+          "meaning": "ngân sách"
+        },
+        {
+          "word": "lead",
+          "meaning": "dẫn dắt; người dẫn đầu"
+        }
+      ],
       "tips": "Hỏi 'Who' -> tên người.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -18897,7 +21083,16 @@
         }
       ],
       "transcriptTranslation": "Would you like me to forward the revised floor plan?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "forward",
+          "meaning": "chuyển tiếp"
+        },
+        {
+          "word": "revise",
+          "meaning": "điều chỉnh; sửa đổi"
+        }
+      ],
       "tips": "Câu đề nghị 'Would you like me to...' -> 'Yes, please...'.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -18927,7 +21122,20 @@
         }
       ],
       "transcriptTranslation": "Why didn't the printer receive my document?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "document",
+          "meaning": "tài liệu; văn bản hoặc tệp chứa thông tin"
+        },
+        {
+          "word": "receive",
+          "meaning": "nhận"
+        },
+        {
+          "word": "guest",
+          "meaning": "khách lưu trú; khách mời"
+        }
+      ],
       "tips": "Hỏi 'Why' -> gợi ý nguyên nhân kỹ thuật.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -18957,7 +21165,16 @@
         }
       ],
       "transcriptTranslation": "How soon can the lab deliver the test report?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "deliver",
+          "meaning": "giao; chuyển phát"
+        },
+        {
+          "word": "main",
+          "meaning": "chính; chủ yếu"
+        }
+      ],
       "tips": "Hỏi 'How soon' -> mốc thời gian sớm nhất.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -18987,7 +21204,20 @@
         }
       ],
       "transcriptTranslation": "Aren't you flying to Singapore this Thursday?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "Thursday",
+          "meaning": "Thứ Năm"
+        },
+        {
+          "word": "terminal",
+          "meaning": "nhà ga; thiết bị đầu cuối"
+        },
+        {
+          "word": "Friday",
+          "meaning": "Thứ Sáu"
+        }
+      ],
       "tips": "Câu hỏi phủ định 'Aren't you...' -> trả lời thực tế.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19017,7 +21247,16 @@
         }
       ],
       "transcriptTranslation": "Should we order boxed lunches or a buffet?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "distribute",
+          "meaning": "phân phối"
+        },
+        {
+          "word": "order",
+          "meaning": "đơn đặt hàng; yêu cầu mua hàng"
+        }
+      ],
       "tips": "Câu hỏi lựa chọn 'A or B' -> chọn một phương án.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19047,7 +21286,16 @@
         }
       ],
       "transcriptTranslation": "Have all forty badges been printed yet?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "badge",
+          "meaning": "thẻ tên, phù hiệu"
+        },
+        {
+          "word": "expo",
+          "meaning": "triển lãm"
+        }
+      ],
       "tips": "Trả lời gián tiếp cho 'yet': 'Only five left to go.'",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19077,7 +21325,20 @@
         }
       ],
       "transcriptTranslation": "Could you lock the supply closet before leaving?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "supply",
+          "meaning": "nguồn cung; lượng hàng hóa hoặc vật liệu sẵn có để sử dụng"
+        },
+        {
+          "word": "Friday",
+          "meaning": "Thứ Sáu"
+        },
+        {
+          "word": "order",
+          "meaning": "đơn đặt hàng; yêu cầu mua hàng"
+        }
+      ],
       "tips": "Câu nhờ vả 'Could you...' -> 'Sure, I have the spare key...'",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19130,7 +21391,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Chúng tôi vừa thấy Đơn #5109 gồm 30 ghế văn phòng bị ghi nhầm địa chỉ cũ ở Oak Street.\nNữ: Tin tốt là xe chưa rời trung tâm vùng nên tôi chuyển hướng sang kho Maple Avenue hôm nay được.\nNam: May quá! Có bị trễ giao hàng không?\nNữ: Không hề, vẫn giao chiều mai.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "warehouse",
+          "meaning": "nhà kho; kho hàng"
+        },
+        {
+          "word": "delivery",
+          "meaning": "sự giao hàng; việc chuyển phát"
+        },
+        {
+          "word": "address",
+          "meaning": "địa chỉ (nơi liên hệ hoặc nhận thư)"
+        },
+        {
+          "word": "invoice",
+          "meaning": "hóa đơn thanh toán"
+        }
+      ],
       "tips": "Nghe kỹ lý do vấn đề phát sinh, điều kiện áp dụng và hành động tiếp theo.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19183,7 +21461,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Kevin, máy lạnh tầng 3 thổi gió nóng từ 9h sáng.\nNam: Tôi đã báo bảo trì tòa nhà. Kỹ thuật viên vừa nhắn đang làm nốt ở tầng 5 và 15 phút nữa sẽ xuống.\nNữ: Có nên mở cửa sổ ra sân trong lúc chờ không?\nNam: Bộ phận cơ sở vật chất dặn đóng cửa sổ để họ kiểm tra luồng gió.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "maintenance",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "technician",
+          "meaning": "kỹ thuật viên"
+        },
+        {
+          "word": "priority",
+          "meaning": "ưu tiên; điều được ưu tiên"
+        },
+        {
+          "word": "facility",
+          "meaning": "cơ sở; tiện nghi; công trình"
+        }
+      ],
       "tips": "Nghe kỹ lý do vấn đề phát sinh, điều kiện áp dụng và hành động tiếp theo.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19236,7 +21531,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Xin lỗi, tôi muốn mua bàn phím không dây này bằng hai thẻ quà tặng $25.\nNữ: Thẻ đầu còn $25, thẻ hai còn $18 — tổng $43 cho bàn phím giá $60 ạ.\nNam: Ồ, tôi tưởng cả hai đều còn đủ. Tôi trả $17 còn lại bằng thẻ ghi nợ được không?\nNữ: Dạ được ạ, anh chạm thẻ vào máy.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "remain",
+          "meaning": "vẫn còn; duy trì"
+        },
+        {
+          "word": "debit",
+          "meaning": "khoản ghi nợ; khoản tiền được trừ khỏi tài khoản"
+        },
+        {
+          "word": "scan",
+          "meaning": "quét (mã/tài liệu)"
+        },
+        {
+          "word": "cash",
+          "meaning": "tiền mặt"
+        }
+      ],
       "tips": "Nghe kỹ lý do vấn đề phát sinh, điều kiện áp dụng và hành động tiếp theo.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19289,7 +21601,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Sam, xong khóa Bảo mật Dữ liệu online chưa? Hạn chót của Nhân sự là thứ Sáu này.\nNam: Tối qua tôi qua bài thi cuối được 95%, nhưng quên tải file PDF hoàn thành.\nNữ: Vẫn lấy lại được — vào LearnHub, bấm 'My Transcript' rồi lưu chứng chỉ để tải lên WorkPortal.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "certificate",
+          "meaning": "chứng chỉ; giấy chứng nhận"
+        },
+        {
+          "word": "completion",
+          "meaning": "sự hoàn thành"
+        },
+        {
+          "word": "transcript",
+          "meaning": "bản chép lời; bảng điểm"
+        },
+        {
+          "word": "deadline",
+          "meaning": "hạn chót; thời hạn cuối"
+        }
+      ],
       "tips": "Nghe kỹ lý do vấn đề phát sinh, điều kiện áp dụng và hành động tiếp theo.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19342,7 +21671,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Chào chị, tôi vừa hạ cánh Nhà ga 2 và lấy hành lý rồi. Tôi đón xe đưa đón của PineHotel ở đâu?\nNữ: Anh ra Cửa số 4 tầng Ga đến, sang đảo xe buýt màu xanh lá. Xe van trắng có logo PineHotel xanh dương chạy mỗi 20 phút — chuyến tới đến lúc 3:40 chiều.\nNam: Rõ rồi, 8 phút nữa!",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "terminal",
+          "meaning": "nhà ga; thiết bị đầu cuối"
+        },
+        {
+          "word": "collect",
+          "meaning": "thu thập; nhận; thu tiền"
+        },
+        {
+          "word": "shuttle",
+          "meaning": "xe trung chuyển; dịch vụ đưa đón theo tuyến"
+        },
+        {
+          "word": "arrival",
+          "meaning": "sự đến nơi; thời điểm đến"
+        }
+      ],
       "tips": "Nghe kỹ lý do vấn đề phát sinh, điều kiện áp dụng và hành động tiếp theo.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19395,7 +21741,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Quà tặng nào hiệu quả nhất ở hội chợ tháng trước?\nNam: Chắc chắn là bình giữ nhiệt inox — khách mang đi khắp nơi, logo hiện rõ cả 3 ngày.\nNữ: Vậy đặt 500 bình cho triển lãm Tokyo tháng tới thay vì bút và túi vải nhé.\nNam: Đồng ý. Hôm nay tôi sẽ bảo nhà cung cấp gửi mẫu thiết kế kèm khẩu hiệu mới.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "attendee",
+          "meaning": "người tham dự"
+        },
+        {
+          "word": "supplier",
+          "meaning": "nhà cung cấp"
+        },
+        {
+          "word": "shipping",
+          "meaning": "hoạt động vận chuyển"
+        },
+        {
+          "word": "delivery",
+          "meaning": "sự giao hàng; việc chuyển phát"
+        }
+      ],
       "tips": "Nghe kỹ lý do vấn đề phát sinh, điều kiện áp dụng và hành động tiếp theo.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19448,7 +21811,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Maya, tôi sắp bay Berlin dự hội thảo khách hàng. Tôi có được thanh toán phí chọn chỗ ngồi máy bay không?\nNữ: Có, chọn ghế phổ thông chuẩn được chi trả tối đa $35 mỗi chặng. Ghế rộng chân chỉ được hoàn nếu chuyến bay dài hơn 6 tiếng.\nNam: Chuyến của tôi 7 tiếng rưỡi nên đủ điều kiện rồi!\nNữ: Nhớ đính kèm biên lai có thời lượng bay khi nộp nhé.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "confirmation",
+          "meaning": "sự xác nhận"
+        },
+        {
+          "word": "reimburse",
+          "meaning": "hoàn tiền; bồi hoàn chi phí"
+        },
+        {
+          "word": "workshop",
+          "meaning": "hội thảo; xưởng"
+        },
+        {
+          "word": "standard",
+          "meaning": "tiêu chuẩn; tiêu chuẩn hóa"
+        }
+      ],
       "tips": "Nghe kỹ lý do vấn đề phát sinh, điều kiện áp dụng và hành động tiếp theo.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19501,7 +21881,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Xin lỗi, tôi in hợp đồng ra máy in màu Tầng 4 mà laptop báo 'Printer Offline'.\nNam: Sáng nay tụi tôi chuyển hết máy in Tầng 4 sang máy chủ in bảo mật mới. Chị vào Settings chọn 'Add Printer' rồi chọn 'SecurePrint-F4' là được.\nNữ: Có cần mật khẩu quản trị không?\nNam: Không cần đâu, tài khoản nhân viên tự thêm trong 10 giây.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "contract",
+          "meaning": "hợp đồng; ký hợp đồng"
+        },
+        {
+          "word": "secure",
+          "meaning": "an toàn; bảo mật"
+        },
+        {
+          "word": "select",
+          "meaning": "lựa chọn; tuyển chọn"
+        },
+        {
+          "word": "color",
+          "meaning": "màu sắc"
+        }
+      ],
       "tips": "Nghe kỹ lý do vấn đề phát sinh, điều kiện áp dụng và hành động tiếp theo.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19554,7 +21951,24 @@
         }
       ],
       "transcriptTranslation": "Thông báo hành khách đi xe khách liên tỉnh 1:15 chiều đi Đà Lạt. Do bảo dưỡng phanh định kỳ trên Xe 12, chuyến đi được chuyển từ Cổng 3 sang Cổng 8. Lên xe sau 5 phút nữa.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "departure",
+          "meaning": "sự khởi hành"
+        },
+        {
+          "word": "boarding",
+          "meaning": "việc lên máy bay"
+        },
+        {
+          "word": "undergo",
+          "meaning": "trải qua; chịu (quá trình)"
+        },
+        {
+          "word": "minute",
+          "meaning": "phút; một phần sáu mươi của một giờ"
+        }
+      ],
       "tips": "Xác định bối cảnh thông báo ở 2 câu đầu và nghe chính xác con số/hạn chót.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19607,7 +22021,24 @@
         }
       ],
       "transcriptTranslation": "Xin chào, tôi gọi từ Cửa hàng Kính ClearView cho anh Chen. Kính cận mới của anh đã xong tại cửa hàng Main Street. Hôm nay mở đến 7h tối, mai 9h sáng–6h tối. Mang theo phiếu đặt hàng để chúng tôi chỉnh gọng miễn phí.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "prescription",
+          "meaning": "đơn thuốc; sự kê đơn"
+        },
+        {
+          "word": "reschedule",
+          "meaning": "lên lịch lại"
+        },
+        {
+          "word": "adjustment",
+          "meaning": "sự điều chỉnh"
+        },
+        {
+          "word": "delivery",
+          "meaning": "sự giao hàng; việc chuyển phát"
+        }
+      ],
       "tips": "Xác định bối cảnh thông báo ở 2 câu đầu và nghe chính xác con số/hạn chót.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19660,7 +22091,24 @@
         }
       ],
       "transcriptTranslation": "Chào buổi sáng mọi người. Dựa theo khảo sát tháng trước, căng-tin tầng 2 mở rộng giờ từ thứ Hai: bữa sáng mở sớm lúc 7:00 sáng, quầy salad & bánh mì mở tới 3:30 chiều. Cơm tối cho ca đêm vẫn đặt trước lúc 2:00 chiều.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "restaurant",
+          "meaning": "nhà hàng"
+        },
+        {
+          "word": "feedback",
+          "meaning": "phản hồi; nhận xét"
+        },
+        {
+          "word": "service",
+          "meaning": "dịch vụ; sự phục vụ"
+        },
+        {
+          "word": "survey",
+          "meaning": "khảo sát; cuộc khảo sát"
+        }
+      ],
       "tips": "Xác định bối cảnh thông báo ở 2 câu đầu và nghe chính xác con số/hạn chót.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19713,7 +22161,24 @@
         }
       ],
       "transcriptTranslation": "Cần thay nhớt hay đảo lốp trước chuyến đi cuối tuần? Ghé QuickFix Auto Service ở River Road! Không cần đặt hẹn — kiểm tra 20 điểm mất dưới 30 phút. Nhắc quảng cáo radio này trước Chủ nhật để giảm $15 gói nhớt tổng hợp.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appointment",
+          "meaning": "cuộc hẹn; lịch hẹn"
+        },
+        {
+          "word": "weekend",
+          "meaning": "cuối tuần"
+        },
+        {
+          "word": "service",
+          "meaning": "dịch vụ; sự phục vụ"
+        },
+        {
+          "word": "package",
+          "meaning": "gói hàng; kiện hàng"
+        }
+      ],
       "tips": "Xác định bối cảnh thông báo ở 2 câu đầu và nghe chính xác con số/hạn chót.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19766,7 +22231,24 @@
         }
       ],
       "transcriptTranslation": "Chào mừng tới phiên chiều về Bao bì Bền vững. Xin giới thiệu TS. Kenji Sato, Nhà khoa học Vật liệu trưởng tại EcoPack Labs, sở hữu 14 bằng sáng chế polymer thực vật. Hôm nay ông chia sẻ cách bọt nấm thay thế xốp nhựa với chi phí cạnh tranh.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "sustainable",
+          "meaning": "bền vững; có thể duy trì lâu dài"
+        },
+        {
+          "word": "competitive",
+          "meaning": "có tính cạnh tranh; cạnh tranh"
+        },
+        {
+          "word": "packaging",
+          "meaning": "việc đóng gói; vật liệu bao bì"
+        },
+        {
+          "word": "introduce",
+          "meaning": "giới thiệu; đưa vào"
+        }
+      ],
       "tips": "Xác định bối cảnh thông báo ở 2 câu đầu và nghe chính xác con số/hạn chót.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19819,7 +22301,24 @@
         }
       ],
       "transcriptTranslation": "Thông báo bạn đọc Thư viện Trung tâm: tòa nhà đóng cửa sau 20 phút nữa lúc 8:00 tối. Vui lòng mượn sách tại máy tự động Tầng 1. Máy tính tự đăng xuất lúc 7:55 tối nên hãy lưu tài liệu ngay.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "automatically",
+          "meaning": "một cách tự động"
+        },
+        {
+          "word": "checkout",
+          "meaning": "thủ tục trả phòng"
+        },
+        {
+          "word": "visitor",
+          "meaning": "khách tham quan; khách đến thăm"
+        },
+        {
+          "word": "storage",
+          "meaning": "kho lưu trữ"
+        }
+      ],
       "tips": "Xác định bối cảnh thông báo ở 2 câu đầu và nghe chính xác con số/hạn chót.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19872,7 +22371,24 @@
         }
       ],
       "transcriptTranslation": "Cảm ơn đã gọi Hỗ trợ SmartLocker. Nếu cửa tủ không mở sau khi quét mã QR, nhấn 1 và nhập mã tủ 4 chữ số. Mã hết hạn sau 72 giờ kể từ khi giao, nhấn 2 để gia hạn miễn phí 24 giờ.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "extension",
+          "meaning": "sự gia hạn; số máy lẻ"
+        },
+        {
+          "word": "delivery",
+          "meaning": "sự giao hàng; việc chuyển phát"
+        },
+        {
+          "word": "support",
+          "meaning": "hỗ trợ; sự hỗ trợ"
+        },
+        {
+          "word": "request",
+          "meaning": "yêu cầu; đề nghị"
+        }
+      ],
       "tips": "Xác định bối cảnh thông báo ở 2 câu đầu và nghe chính xác con số/hạn chót.",
       "contentSource": "toeic-lr-mega5"
     },
@@ -19902,7 +22418,24 @@
         }
       ],
       "transcriptTranslation": "Cuộc họp ngân sách quý được tổ chức ở đâu?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "conference",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "quarterly",
+          "meaning": "hằng quý"
+        },
+        {
+          "word": "approve",
+          "meaning": "phê duyệt; chấp thuận"
+        },
+        {
+          "word": "budget",
+          "meaning": "ngân sách"
+        }
+      ],
       "tips": "Mẹo Part 2: Câu hỏi 'Where' -> loại ngay câu trả lời Yes/No hoặc chỉ thời gian.",
       "contentSource": "mega6-550plus"
     },
@@ -19932,7 +22465,24 @@
         }
       ],
       "transcriptTranslation": "Khi nào lô laptop mới sẽ tới?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "shipment",
+          "meaning": "lô hàng; việc vận chuyển hàng"
+        },
+        {
+          "word": "Thursday",
+          "meaning": "Thứ Năm"
+        },
+        {
+          "word": "supplier",
+          "meaning": "nhà cung cấp"
+        },
+        {
+          "word": "latest",
+          "meaning": "mới nhất; gần đây nhất"
+        }
+      ],
       "tips": "Mẹo Part 2: Nghe kỹ từ để hỏi đầu câu 'When'.",
       "contentSource": "mega6-550plus"
     },
@@ -19962,7 +22512,24 @@
         }
       ],
       "transcriptTranslation": "Ai đang chủ trì buổi đào tạo cho nhân viên mới?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "auditorium",
+          "meaning": "khán phòng, thính phòng"
+        },
+        {
+          "word": "training",
+          "meaning": "đào tạo; huấn luyện"
+        },
+        {
+          "word": "resource",
+          "meaning": "nguồn lực; tài nguyên"
+        },
+        {
+          "word": "session",
+          "meaning": "phiên họp; buổi đào tạo"
+        }
+      ],
       "tips": "Mẹo Part 2: Câu hỏi 'Who' -> có thể trả lời bằng tên người, chức danh, hoặc 'I think...' / 'It hasn't been decided'.",
       "contentSource": "mega6-550plus"
     },
@@ -19992,7 +22559,20 @@
         }
       ],
       "transcriptTranslation": "Tại sao buổi thuyết trình cho khách hàng bị hoãn?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "postpone",
+          "meaning": "hoãn; trì hoãn"
+        },
+        {
+          "word": "client",
+          "meaning": "khách hàng; thân chủ"
+        },
+        {
+          "word": "flight",
+          "meaning": "chuyến bay"
+        }
+      ],
       "tips": "Mẹo Part 2: Câu hỏi 'Why' không nhất thiết bắt đầu bằng 'Because' — có thể nêu thẳng lý do.",
       "contentSource": "mega6-550plus"
     },
@@ -20022,7 +22602,24 @@
         }
       ],
       "transcriptTranslation": "Bạn đã gửi hóa đơn cập nhật cho khách hàng chưa?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "signature",
+          "meaning": "chữ ký"
+        },
+        {
+          "word": "invoice",
+          "meaning": "hóa đơn thanh toán"
+        },
+        {
+          "word": "Tuesday",
+          "meaning": "Thứ Ba"
+        },
+        {
+          "word": "update",
+          "meaning": "cập nhật; làm mới"
+        }
+      ],
       "tips": "Mẹo Part 2: Với câu hỏi Yes/No, đáp án hay né bằng 'Actually, I'm still...' hoặc 'Not yet, I'm waiting for...'.",
       "contentSource": "mega6-550plus"
     },
@@ -20052,7 +22649,20 @@
         }
       ],
       "transcriptTranslation": "Bạn muốn dùng cà phê hay trà trước khi chúng ta bắt đầu?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "begin",
+          "meaning": "bắt đầu"
+        },
+        {
+          "word": "coffee",
+          "meaning": "cà phê"
+        },
+        {
+          "word": "water",
+          "meaning": "nước"
+        }
+      ],
       "tips": "Mẹo Part 2: Câu hỏi lựa chọn 'A or B' KHÔNG trả lời Yes/No.",
       "contentSource": "mega6-550plus"
     },
@@ -20082,7 +22692,24 @@
         }
       ],
       "transcriptTranslation": "Từ đây ra sân bay mất bao lâu?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "terminal",
+          "meaning": "nhà ga; thiết bị đầu cuối"
+        },
+        {
+          "word": "minute",
+          "meaning": "phút; một phần sáu mươi của một giờ"
+        },
+        {
+          "word": "flight",
+          "meaning": "chuyến bay"
+        },
+        {
+          "word": "reach",
+          "meaning": "đạt tới; liên hệ được"
+        }
+      ],
       "tips": "Mẹo Part 2: 'How long' hỏi khoảng thời gian -> tìm khoảng phút/giờ.",
       "contentSource": "mega6-550plus"
     },
@@ -20112,7 +22739,20 @@
         }
       ],
       "transcriptTranslation": "Máy in ở tầng này lại hết mực rồi phải không?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "replacement",
+          "meaning": "sự thay thế; vật thay thế"
+        },
+        {
+          "word": "minute",
+          "meaning": "phút; một phần sáu mươi của một giờ"
+        },
+        {
+          "word": "order",
+          "meaning": "đơn đặt hàng; yêu cầu mua hàng"
+        }
+      ],
       "tips": "Mẹo Part 2: Câu hỏi đuôi (tag question) nghe kỹ ý khẳng định/phủ định thực tế.",
       "contentSource": "mega6-550plus"
     },
@@ -20142,7 +22782,16 @@
         }
       ],
       "transcriptTranslation": "Bạn có thể giúp tôi mang mấy thùng này vào kho không?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "storage",
+          "meaning": "kho lưu trữ"
+        },
+        {
+          "word": "cart",
+          "meaning": "xe đẩy"
+        }
+      ],
       "tips": "Mẹo Part 2: Câu nhờ vả 'Could you...' -> đáp án đồng ý hoặc từ chối lịch sự kèm lý do.",
       "contentSource": "mega6-550plus"
     },
@@ -20172,7 +22821,16 @@
         }
       ],
       "transcriptTranslation": "Tôi nên in bao nhiêu bản tờ rơi?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "brochure",
+          "meaning": "tờ rơi; sách giới thiệu"
+        },
+        {
+          "word": "color",
+          "meaning": "màu sắc"
+        }
+      ],
       "tips": "Mẹo Part 2: 'How many' hỏi số lượng -> tìm con số hoặc 'At least...'.",
       "contentSource": "mega6-550plus"
     },
@@ -20202,7 +22860,20 @@
         }
       ],
       "transcriptTranslation": "Bạn có biết xe đưa đón của khách sạn có chạy Chủ nhật không?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "schedule",
+          "meaning": "lịch trình; thời gian biểu"
+        },
+        {
+          "word": "shuttle",
+          "meaning": "xe trung chuyển; dịch vụ đưa đón theo tuyến"
+        },
+        {
+          "word": "Sunday",
+          "meaning": "Chủ Nhật"
+        }
+      ],
       "tips": "Mẹo Part 2: Câu hỏi gián tiếp 'Do you know...' -> rất hay trả lời 'Let me check...' hoặc 'I'm not sure, ask...'.",
       "contentSource": "mega6-550plus"
     },
@@ -20232,7 +22903,20 @@
         }
       ],
       "transcriptTranslation": "Tại sao chúng ta không xem lại số liệu bán hàng sau bữa trưa nhỉ?",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "restaurant",
+          "meaning": "nhà hàng"
+        },
+        {
+          "word": "review",
+          "meaning": "đánh giá; xem xét lại"
+        },
+        {
+          "word": "figure",
+          "meaning": "số liệu; nhân vật"
+        }
+      ],
       "tips": "Mẹo Part 2: 'Why don't we...' là lời ĐỀ NGHỊ (không phải hỏi lý do!) -> trả lời đồng ý/từ chối.",
       "contentSource": "mega6-550plus"
     },
@@ -20293,7 +22977,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Chào David, ông Sato từ Tokyo vừa nhắn chuyến bay bị trễ 2 tiếng. Nam: Ôi, chúng ta hẹn ăn trưa lúc 12:30 ở Harbor Grill. Nữ: Đúng rồi. Bạn gọi nhà hàng dời bàn sang 2 giờ chiều nhé? Mình sẽ cập nhật lịch mời.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "reservation",
+          "meaning": "sự đặt chỗ; đặt phòng"
+        },
+        {
+          "word": "restaurant",
+          "meaning": "nhà hàng"
+        },
+        {
+          "word": "flight",
+          "meaning": "chuyến bay"
+        },
+        {
+          "word": "harbor",
+          "meaning": "bến cảng"
+        }
+      ],
       "tips": "Mẹo Part 3: Nghe kỹ lời nhờ vả ở lượt nói cuối ('Could you call the restaurant...').",
       "contentSource": "mega6-550plus"
     },
@@ -20354,7 +23055,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Lô giấy cho phòng photo đã tới chưa? Nữ: Tới 5 thùng sáng nay rồi, nhưng họ giao nhầm khổ legal thay vì khổ letter chuẩn. Nam: Liên hệ nhà cung cấp ngay để họ đổi lại trước buổi in báo cáo thứ Sáu nhé.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "inventory",
+          "meaning": "hàng tồn kho; kiểm kê"
+        },
+        {
+          "word": "shipment",
+          "meaning": "lô hàng; việc vận chuyển hàng"
+        },
+        {
+          "word": "standard",
+          "meaning": "tiêu chuẩn; tiêu chuẩn hóa"
+        },
+        {
+          "word": "supplier",
+          "meaning": "nhà cung cấp"
+        }
+      ],
       "tips": "Mẹo Part 3: Chú ý sự cố 'instead of' (giao nhầm cái A thay vì cái B).",
       "contentSource": "mega6-550plus"
     },
@@ -20415,7 +23133,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Chào mừng tới Riverside Hotel, nhận phòng tên Chen ạ? Nam: Đúng rồi, tôi đặt phòng tiêu chuẩn 3 đêm. Nữ: Vì anh là thành viên Gold, chúng tôi nâng hạng miễn phí lên suite hướng sông. Bữa sáng phục vụ 6:30–10:00 ở tầng 2.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "standard",
+          "meaning": "tiêu chuẩn; tiêu chuẩn hóa"
+        },
+        {
+          "word": "upgrade",
+          "meaning": "nâng cấp"
+        },
+        {
+          "word": "charge",
+          "meaning": "khoản phí; số tiền phải trả cho dịch vụ"
+        },
+        {
+          "word": "suite",
+          "meaning": "phòng hạng sang; căn hộ"
+        }
+      ],
       "tips": "Mẹo Part 3: Chi tiết con số (số đêm, giờ ăn sáng, số tầng) rất hay được hỏi.",
       "contentSource": "mega6-550plus"
     },
@@ -20476,7 +23211,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Sarah ơi, máy chiếu phòng 302 không lên hình khi mình cắm laptop. Nữ: Để mình xem. Ồ, dây HDMI bị lỏng. Thử lấy dây dự phòng trong tủ IT nhé. Nam: Tuyệt, 10 phút nữa họp khách hàng rồi.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appreciate",
+          "meaning": "đánh giá cao, cảm kích"
+        },
+        {
+          "word": "projector",
+          "meaning": "máy chiếu"
+        },
+        {
+          "word": "client",
+          "meaning": "khách hàng; thân chủ"
+        },
+        {
+          "word": "minute",
+          "meaning": "phút; một phần sáu mươi của một giờ"
+        }
+      ],
       "tips": "Mẹo Part 3: Nghe nguyên nhân sự cố và giải pháp đề xuất.",
       "contentSource": "mega6-550plus"
     },
@@ -20537,7 +23289,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Chào bạn, tôi mua áo khoác này thứ Bảy tuần trước nhưng khóa kéo bị hỏng ngay lần đầu mặc. Nam: Xin lỗi chị. Chị có hóa đơn không? Chúng tôi có thể đổi cái mới hoặc hoàn tiền đủ. Nữ: Đây ạ, tôi muốn đổi size M màu xanh navy.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "Saturday",
+          "meaning": "Thứ Bảy"
+        },
+        {
+          "word": "exchange",
+          "meaning": "trao đổi; đổi hàng"
+        },
+        {
+          "word": "receipt",
+          "meaning": "biên lai; giấy biên nhận"
+        },
+        {
+          "word": "refund",
+          "meaning": "hoàn tiền; khoản hoàn tiền"
+        }
+      ],
       "tips": "Mẹo Part 3: Phân biệt khách hàng chọn 'exchange' (đổi) hay 'refund' (hoàn tiền).",
       "contentSource": "mega6-550plus"
     },
@@ -20598,7 +23367,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Chúng ta đã thu hẹp danh sách ứng viên thiết kế đồ họa chưa? Nữ: Rồi, phỏng vấn 6 người và chọn 2 người vào vòng cuối. Cả hai đều có portfolio tốt, nhưng Maya có nhiều kinh nghiệm thiết kế bao bì hơn. Nam: Vì đợt ra mắt đồ uống mùa hè cần nhãn chai mới, mời Maya trao đổi lần cuối vào thứ Năm nhé.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "experience",
+          "meaning": "kinh nghiệm; kiến thức hoặc kỹ năng tích lũy qua thực tế"
+        },
+        {
+          "word": "candidate",
+          "meaning": "ứng viên"
+        },
+        {
+          "word": "interview",
+          "meaning": "phỏng vấn; cuộc phỏng vấn"
+        },
+        {
+          "word": "portfolio",
+          "meaning": "danh mục đầu tư; hồ sơ năng lực"
+        }
+      ],
       "tips": "Mẹo Part 3: Lý do chọn ứng viên thường gắn với nhu cầu dự án sắp tới.",
       "contentSource": "mega6-550plus"
     },
@@ -20655,7 +23441,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Xin lỗi, chuyến tàu nhanh lúc 3:15 đi Bristol của tôi vừa bị hủy do bảo trì tín hiệu. Nam: Xin lỗi quý khách. Chị có thể đi chuyến 3:45 bằng vé cũ, hoặc tôi hoàn tiền đủ tại Quầy 2.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "inconvenience",
+          "meaning": "sự bất tiện; điều gây phiền hà"
+        },
+        {
+          "word": "maintenance",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "apologize",
+          "meaning": "xin lỗi"
+        },
+        {
+          "word": "shortage",
+          "meaning": "tình trạng thiếu hụt"
+        }
+      ],
       "tips": "Mẹo Part 3: Nắm 2 lựa chọn nhân viên đưa ra cho hành khách.",
       "contentSource": "mega6-550plus"
     },
@@ -20712,7 +23515,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Cần chốt đơn ăn trưa cho hội thảo thứ Sáu. Bao nhiêu người đăng ký rồi? Nữ: 42 người tính tới giờ, gồm 3 người ăn chay. FreshBite Cafe bảo có thể giao lúc 11:45 sáng nếu mình chốt trước 3 giờ chiều nay.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "finalize",
+          "meaning": "hoàn tất; chốt lại"
+        },
+        {
+          "word": "workshop",
+          "meaning": "hội thảo; xưởng"
+        },
+        {
+          "word": "register",
+          "meaning": "đăng ký; sổ đăng ký"
+        },
+        {
+          "word": "Thursday",
+          "meaning": "Thứ Năm"
+        }
+      ],
       "tips": "Mẹo Part 3: Phân biệt tổng số người (42) và số người ăn chay (3).",
       "contentSource": "mega6-550plus"
     },
@@ -20773,7 +23593,24 @@
         }
       ],
       "transcriptTranslation": "Nữ: Bạn xem thông báo về nhà xe nhân viên chưa? Nam: Chưa, có gì thay đổi à? Nữ: Từ thứ Hai, mọi người cần tem QR điện tử từ bảo vệ. Thẻ giấy treo gương sẽ không mở được cổng nữa.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "employee",
+          "meaning": "nhân viên; người lao động"
+        },
+        {
+          "word": "security",
+          "meaning": "an ninh; biện pháp bảo vệ"
+        },
+        {
+          "word": "increase",
+          "meaning": "sự gia tăng; tăng lên"
+        },
+        {
+          "word": "shuttle",
+          "meaning": "xe trung chuyển; dịch vụ đưa đón theo tuyến"
+        }
+      ],
       "tips": "Mẹo Part 3: Hỏi 'What changed?' -> so sánh cái mới (QR) vs cái cũ (paper hangtags).",
       "contentSource": "mega6-550plus"
     },
@@ -20834,7 +23671,24 @@
         }
       ],
       "transcriptTranslation": "Nam: Mình đã xem bản thiết kế trang chủ mới. Ảnh sản phẩm sắc nét hơn hẳn. Nữ: Cảm ơn! Cần chỉnh gì trước khi ra mắt thứ Hai không? Nam: Một điểm thôi—nút 'Contact Us' trên cùng hơi nhỏ trên màn hình điện thoại, làm to hơn chút nhé.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "Wednesday",
+          "meaning": "Thứ Tư"
+        },
+        {
+          "word": "checkout",
+          "meaning": "thủ tục trả phòng"
+        },
+        {
+          "word": "Saturday",
+          "meaning": "Thứ Bảy"
+        },
+        {
+          "word": "product",
+          "meaning": "sản phẩm"
+        }
+      ],
       "tips": "Mẹo Part 3: Nghe lời khen trước rồi mới tới điểm cần chỉnh sửa sau ('Just one thing...').",
       "contentSource": "mega6-550plus"
     },
@@ -20887,7 +23741,24 @@
         }
       ],
       "transcriptTranslation": "Thông báo tới hành khách chuyến bay 214 đi Singapore. Việc lên máy bay sẽ bắt đầu sau 15 phút tại Cổng 12. Gia đình có trẻ nhỏ và khách hạng Thương gia lên trước. Vui lòng chuẩn bị sẵn hộ chiếu và thẻ lên máy bay.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "inspection",
+          "meaning": "sự kiểm tra; đợt thanh tra"
+        },
+        {
+          "word": "passenger",
+          "meaning": "hành khách"
+        },
+        {
+          "word": "boarding",
+          "meaning": "việc lên máy bay"
+        },
+        {
+          "word": "passport",
+          "meaning": "hộ chiếu"
+        }
+      ],
       "tips": "Mẹo Part 4: Thông báo sân bay luôn hỏi: số hiệu chuyến bay/điểm đến, cổng, và nhóm ưu tiên.",
       "contentSource": "mega6-550plus"
     },
@@ -20940,7 +23811,24 @@
         }
       ],
       "transcriptTranslation": "Cảm ơn quý khách đã gọi Phòng khám Nha khoa Metro. Chúng tôi mở cửa Thứ Hai đến Thứ Bảy từ 8:00 sáng đến 6:00 tối. Để đặt hoặc đổi lịch hẹn, nhấn phím 1. Về hóa đơn và bảo hiểm, nhấn phím 2. Nếu cần cấp cứu nha khoa, vui lòng giữ máy để gặp y tá trực.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appointment",
+          "meaning": "cuộc hẹn; lịch hẹn"
+        },
+        {
+          "word": "experience",
+          "meaning": "kinh nghiệm; kiến thức hoặc kỹ năng tích lũy qua thực tế"
+        },
+        {
+          "word": "insurance",
+          "meaning": "bảo hiểm"
+        },
+        {
+          "word": "emergency",
+          "meaning": "trường hợp khẩn cấp; khẩn cấp"
+        }
+      ],
       "tips": "Mẹo Part 4: Ghi nhớ nhanh: Phím 1 = gì? Phím 2 = gì? Giữ máy = làm gì?",
       "contentSource": "mega6-550plus"
     },
@@ -20993,7 +23881,24 @@
         }
       ],
       "transcriptTranslation": "Xin chào, tôi là Marcus từ RapidCourier gọi cho cô Linh. Chúng tôi đã thử giao kiện hàng cần ký nhận lúc 10:20 sáng nhưng quầy lễ tân đóng cửa. Chúng tôi sẽ giao lại ngày mai từ 9:00 đến 11:00 sáng.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "deliver",
+          "meaning": "giao; chuyển phát"
+        },
+        {
+          "word": "package",
+          "meaning": "gói hàng; kiện hàng"
+        },
+        {
+          "word": "address",
+          "meaning": "địa chỉ (nơi liên hệ hoặc nhận thư)"
+        },
+        {
+          "word": "prefer",
+          "meaning": "thích hơn, ưu tiên hơn"
+        }
+      ],
       "tips": "Mẹo Part 4: Tin nhắn thoại hay hỏi lý do giao thất bại và khung giờ giao lại.",
       "contentSource": "mega6-550plus"
     },
@@ -21046,7 +23951,24 @@
         }
       ],
       "transcriptTranslation": "Kính báo quý khách, GreenMart sẽ đóng cửa sau 15 phút nữa. Vui lòng mang hàng hóa ra quầy thu ngân phía trước. Xin nhắc lại, toàn bộ bánh nướng tươi được giảm 40% cho đến giờ đóng cửa tối nay.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "register",
+          "meaning": "đăng ký; sổ đăng ký"
+        },
+        {
+          "word": "beverage",
+          "meaning": "đồ uống"
+        },
+        {
+          "word": "forward",
+          "meaning": "chuyển tiếp"
+        },
+        {
+          "word": "minute",
+          "meaning": "phút; một phần sáu mươi của một giờ"
+        }
+      ],
       "tips": "Mẹo Part 4: Thông báo siêu thị hay có mức giảm giá cuối ngày và giờ mở cửa ngày mai.",
       "contentSource": "mega6-550plus"
     },
@@ -21099,7 +24021,24 @@
         }
       ],
       "transcriptTranslation": "Chào buổi sáng mọi người, chào mừng tới Hội nghị Doanh nghiệp nhỏ thường niên. Tôi hân hạnh giới thiệu diễn giả chính, Tiến sĩ Elena Gomez. Bà có 12 năm tư vấn cho các startup bán lẻ và mới xuất bản sách bán chạy về marketing số. Sau bài nói, bà sẽ ký tặng sách tại sảnh.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "conference",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "introduce",
+          "meaning": "giới thiệu; đưa vào"
+        },
+        {
+          "word": "workshop",
+          "meaning": "hội thảo; xưởng"
+        },
+        {
+          "word": "keynote",
+          "meaning": "bài phát biểu chính; chủ đề trọng tâm"
+        }
+      ],
       "tips": "Mẹo Part 4: Bài giới thiệu diễn giả luôn hỏi nghề nghiệp/kinh nghiệm của diễn giả và hoạt động sau bài nói.",
       "contentSource": "mega6-550plus"
     },
@@ -21152,7 +24091,24 @@
         }
       ],
       "transcriptTranslation": "Cập nhật nhanh trước khi kết thúc: từ thứ Hai tới, chúng ta chuyển từ mẫu chi phí giấy sang ứng dụng SpendTrack. Chỉ cần chụp ảnh hóa đơn và chọn mã dự án. Mọi hóa đơn tháng này vẫn phải nộp bằng mẫu giấy cũ trước thứ Sáu.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "assistant",
+          "meaning": "trợ lý; phụ tá"
+        },
+        {
+          "word": "Wednesday",
+          "meaning": "Thứ Tư"
+        },
+        {
+          "word": "increase",
+          "meaning": "sự gia tăng; tăng lên"
+        },
+        {
+          "word": "expense",
+          "meaning": "chi phí; khoản tiêu dùng"
+        }
+      ],
       "tips": "Mẹo Part 4: Chú ý mốc chuyển đổi giữa hệ thống cũ (thứ Sáu) và hệ thống mới (thứ Hai).",
       "contentSource": "mega6-550plus"
     },
@@ -21205,7 +24161,24 @@
         }
       ],
       "transcriptTranslation": "Chào mừng tới Bảo tàng Hàng hải Thành phố. Chuyến tham quan có hướng dẫn dài 45 phút tại Phòng Lịch sử Cảng sẽ bắt đầu sau 2 phút. Không được chụp ảnh có đèn flash trong phòng trưng bày. Sau tour, mời quý khách ghé quán cà phê tầng thượng ở Tầng 4.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "exhibit",
+          "meaning": "trưng bày sản phẩm tại triển lãm hoặc thể hiện rõ một phẩm chất"
+        },
+        {
+          "word": "minute",
+          "meaning": "phút; một phần sáu mươi của một giờ"
+        },
+        {
+          "word": "harbor",
+          "meaning": "bến cảng"
+        },
+        {
+          "word": "permit",
+          "meaning": "giấy phép; cho phép"
+        }
+      ],
       "tips": "Mẹo Part 4: Tour tham quan hay hỏi: thời lượng tour, quy định chụp ảnh, và gợi ý sau tour.",
       "contentSource": "mega6-550plus"
     },
@@ -21258,7 +24231,24 @@
         }
       ],
       "transcriptTranslation": "Chào buổi sáng, Lisa Chen xin gửi bản tin giao thông 7:30 sáng. Mưa lớn gây ngập nhẹ trên Cao tốc 9 gần Lối ra 14, làm chậm hướng nam khoảng 20 phút. Tài xế vào trung tâm nên đi đường Oak Avenue thay thế. Tàu điện thành phố vẫn chạy đúng giờ.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "commuter",
+          "meaning": "người đi làm hằng ngày"
+        },
+        {
+          "word": "schedule",
+          "meaning": "lịch trình; thời gian biểu"
+        },
+        {
+          "word": "accident",
+          "meaning": "tai nạn"
+        },
+        {
+          "word": "operate",
+          "meaning": "vận hành; hoạt động; điều hành"
+        }
+      ],
       "tips": "Mẹo Part 4: Bản tin giao thông luôn hỏi: nguyên nhân kẹt xe, tuyến thay thế, và phương tiện không bị ảnh hưởng.",
       "contentSource": "mega6-550plus"
     }

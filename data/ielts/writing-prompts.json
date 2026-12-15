@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "total": 20,
+  "total": 40,
   "prompts": [
     {
       "id": "ielts-w-t1-01",
@@ -485,6 +485,2611 @@
       "modelEssay": "Traffic gridlock during rush hours has become a chronic problem in major cities worldwide. This issue stems largely from overreliance on private vehicles and inadequate public transit networks, yet targeted policy measures can substantially ease the strain.\n\nExpanding reliable metro and bus corridors alongside staggered office hours offers commuters practical alternatives to driving alone.",
       "translationVi": "Ùn tắc giao thông giờ cao điểm đã trở thành vấn đề mãn tính tại nhiều đô thị lớn. Nguyên nhân chủ yếu do phụ thuộc xe cá nhân và hạ tầng công cộng chưa đáp ứng, nhưng các giải pháp đồng bộ có thể giảm tải đáng kể.",
       "tips": "Mỗi nguyên nhân nêu ở Body 1 nên có giải pháp tương ứng ở Body 2."
+    },
+    {
+      "id": "ielts-w-toeic-01",
+      "task": "TOEIC Email",
+      "type": "Schedule Change Notice",
+      "bandTarget": "650+",
+      "prompt": "Write an email to a client informing them that Friday's product demo must be moved from 10:00 a.m. to 2:00 p.m. and offering an alternative date if needed.",
+      "outline": [
+        "Opening: Nhắc lại lịch hẹn hiện tại và lý do thay đổi ngắn gọn.",
+        "Body: Đề xuất giờ mới (2:00 p.m. thứ Sáu) và một phương án dự phòng vào tuần sau.",
+        "Closing: Xin lỗi vì sự bất tiện và xác nhận lại lịch."
+      ],
+      "keyVocabulary": [
+        "reschedule",
+        "inconvenience",
+        "alternative",
+        "confirm"
+      ],
+      "modelEssay": "Dear Ms. Tran,\n\nI am writing to inform you of a slight adjustment to our product demonstration scheduled for this Friday. Due to an urgent system maintenance window at our lab, we would like to move the session from 10:00 a.m. to 2:00 p.m. on the same day.\n\nIf Friday afternoon does not fit your calendar, I would be happy to arrange the demonstration for Monday morning at 9:30 a.m. instead. Please let me know which time works best for your team.\n\nWe apologize for any inconvenience and look forward to speaking with you soon.\n\nBest regards,\nMinh Nguyen",
+      "translationVi": "Kính gửi chị Trần,\n\nTôi viết thư này để thông báo một điều chỉnh nhỏ đối với buổi giới thiệu sản phẩm dự kiến vào thứ Sáu tuần này. Do phòng lab có lịch bảo trì hệ thống khẩn cấp, chúng tôi xin phép chuyển buổi họp từ 10:00 sáng sang 2:00 chiều cùng ngày.\n\nNếu chiều thứ Sáu không phù hợp với lịch của chị, tôi rất sẵn lòng sắp xếp buổi giới thiệu vào 9:30 sáng thứ Hai tuần tới. Vui lòng cho tôi biết khung giờ thuận tiện nhất cho nhóm của chị.\n\nChúng tôi xin lỗi vì sự bất tiện này và mong sớm được trao đổi cùng chị.\n\nTrân trọng,\nMinh Nguyễn",
+      "tips": [
+        "Dùng thì hiện tại/tương lai lịch sự (would like to move) thay vì mệnh lệnh.",
+        "Luôn đưa sẵn 1 khung giờ thay thế để khách dễ phản hồi."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-02",
+      "task": "TOEIC Email",
+      "type": "Order Delay Apology",
+      "bandTarget": "650+",
+      "prompt": "Write an email to a wholesale customer explaining a 3-day shipping delay caused by severe weather and offering expedited delivery at no extra cost.",
+      "outline": [
+        "Opening: Xác nhận mã đơn hàng và thông báo thẳng về việc chậm 3 ngày.",
+        "Body: Nêu nguyên nhân khách quan (thời tiết xấu) và giải pháp bù đắp (giao nhanh miễn phí).",
+        "Closing: Gửi mã theo dõi mới và cam kết hỗ trợ."
+      ],
+      "keyVocabulary": [
+        "shipment",
+        "expedited",
+        "complimentary",
+        "tracking"
+      ],
+      "modelEssay": "Dear Mr. Sato,\n\nThank you for your recent wholesale order (#WH-4821). Unfortunately, severe winter storms along the northern freight corridor have delayed dispatch by three business days. Your shipment is now scheduled to arrive on Thursday, November 14.\n\nTo minimize disruption to your store, we have upgraded your order to expedited courier service at no additional charge. You will receive an updated tracking link as soon as the truck departs tomorrow morning.\n\nThank you for your patience and continued partnership.\n\nSincerely,\nCustomer Logistics Team",
+      "translationVi": "Kính gửi ông Sato,\n\nCảm ơn ông đã đặt đơn hàng bán buôn (#WH-4821). Rất tiếc, bão tuyết nghiêm trọng dọc tuyến vận tải phía Bắc đã làm chậm lịch xuất kho ba ngày làm việc. Lô hàng của ông hiện dự kiến đến nơi vào thứ Năm, ngày 14 tháng 11.\n\nĐể giảm thiểu ảnh hưởng đến cửa hàng, chúng tôi đã nâng cấp đơn hàng lên dịch vụ chuyển phát nhanh miễn phí phụ thu. Ông sẽ nhận được liên kết theo dõi mới ngay khi xe rời kho sáng mai.\n\nCảm ơn sự kiên nhẫn và hợp tác bền chặt của ông.\n\nTrân trọng,\nĐội ngũ Hậu cần Khách hàng",
+      "tips": [
+        "Nêu rõ ngày giao dự kiến mới và hành động khắc phục cụ thể (at no additional charge)."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-03",
+      "task": "TOEIC Email",
+      "type": "Invoice Discrepancy Inquiry",
+      "bandTarget": "700+",
+      "prompt": "Write an email to a vendor regarding an overcharge of $250 on Invoice #904 and request a corrected statement.",
+      "outline": [
+        "Opening: Nêu rõ số hóa đơn và khoản chênh lệch $250.",
+        "Body: Đối chiếu với báo giá ban đầu (discount 10% chưa được áp dụng).",
+        "Closing: Đề nghị gửi lại hóa đơn điều chỉnh trước ngày thanh toán."
+      ],
+      "keyVocabulary": [
+        "discrepancy",
+        "overcharge",
+        "revised",
+        "settlement"
+      ],
+      "modelEssay": "Dear Billing Department,\n\nI am writing regarding Invoice #904, dated October 3, for our recent office supply order. Upon reviewing the statement, we noticed a $250 discrepancy compared with our approved quotation.\n\nSpecifically, the agreed 10% volume discount was omitted from the printer paper line item. Could you please issue a revised invoice reflecting the discounted total so we can process payment before Friday's settlement deadline?\n\nThank you for your prompt assistance.\n\nBest regards,\nLan Pham\nAccounts Payable",
+      "translationVi": "Kính gửi Bộ phận Thanh toán,\n\nTôi viết thư này liên quan đến Hóa đơn #904 đề ngày 3 tháng 10 cho đơn hàng văn phòng phẩm gần đây. Khi đối chiếu bảng kê, chúng tôi nhận thấy có khoản chênh lệch 250 đô la so với báo giá đã duyệt.\n\nCụ thể, mức chiết khấu 10% theo thỏa thuận cho mục giấy in đã bị bỏ sót. Quý vị vui lòng phát hành lại hóa đơn điều chỉnh theo đúng tổng tiền sau chiết khấu để chúng tôi xử lý thanh toán trước hạn thứ Sáu.\n\nCảm ơn sự hỗ trợ kịp thời của quý vị.\n\nTrân trọng,\nLan Phạm\nBộ phận Công nợ phải trả",
+      "tips": [
+        "Giữ giọng điệu hợp tác, nêu chính xác con số và điều khoản đã thỏa thuận."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-04",
+      "task": "TOEIC Email",
+      "type": "Vendor Quote Request",
+      "bandTarget": "650+",
+      "prompt": "Write an email requesting a price quote and delivery timeline from a catering company for a 120-person company seminar.",
+      "outline": [
+        "Opening: Giới thiệu sự kiện (hội thảo 120 người, ngày giờ, địa điểm).",
+        "Body: Hỏi rõ thực đơn (bao gồm lựa chọn chay), báo giá trọn gói và thời gian set up.",
+        "Closing: Đề nghị phản hồi trước thứ Tư."
+      ],
+      "keyVocabulary": [
+        "quotation",
+        "dietary",
+        "inclusive",
+        "setup"
+      ],
+      "modelEssay": "Dear Horizon Catering,\n\nOur company is hosting a full-day training seminar for 120 employees on December 12 at the Riverside Conference Center, and we would like to request a quotation for lunch and two coffee breaks.\n\nCould you please send menu options—including at least two vegetarian selections—along with an all-inclusive price per person? Kindly let us know how early your team requires access for setup and your cancellation policy.\n\nWe would appreciate receiving your proposal by Wednesday so our committee can finalize arrangements.\n\nBest regards,\nOperations Office",
+      "translationVi": "Kính gửi Horizon Catering,\n\nCông ty chúng tôi sẽ tổ chức hội thảo đào tạo cả ngày cho 120 nhân viên vào ngày 12 tháng 12 tại Trung tâm Hội nghị Riverside và mong muốn nhận báo giá cho bữa trưa cùng hai giờ giải lao.\n\nQuý đơn vị vui lòng gửi các lựa chọn thực đơn — bao gồm ít nhất hai món chay — kèm đơn giá trọn gói mỗi người? Xin cho biết thêm đội ngũ của quý vị cần có mặt sớm bao lâu để chuẩn bị và chính sách hủy dịch vụ.\n\nChúng tôi rất mong nhận được đề xuất trước thứ Tư để ban tổ chức chốt kế hoạch.\n\nTrân trọng,\nVăn phòng Vận hành",
+      "tips": [
+        "Liệt kê yêu cầu bằng câu hỏi lịch sự (Could you please...) giúp người đọc không bỏ sót ý."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-05",
+      "task": "TOEIC Memo",
+      "type": "IT Security Policy Update",
+      "bandTarget": "700+",
+      "prompt": "Write an internal memo announcing mandatory two-factor authentication (2FA) for all staff accounts starting next Monday.",
+      "outline": [
+        "Header/Purpose: Thông báo chính sách bảo mật 2FA bắt buộc từ thứ Hai tới.",
+        "Action Required: Hướng dẫn 2 bước cài đặt trước 5:00 p.m. thứ Sáu.",
+        "Support: Đầu mối IT hỗ trợ nếu gặp sự cố."
+      ],
+      "keyVocabulary": [
+        "mandatory",
+        "authentication",
+        "credentials",
+        "compliance"
+      ],
+      "modelEssay": "MEMORANDUM\nTo: All Staff\nFrom: IT Security Team\nSubject: Mandatory Two-Factor Authentication Starting Monday\n\nTo strengthen protection of company and client data, two-factor authentication (2FA) will become mandatory for all email and cloud workspace logins starting Monday at 8:00 a.m.\n\nPlease complete setup before 5:00 p.m. this Friday by opening Account Settings > Security and linking your mobile authenticator app. After Monday, accounts without 2FA enabled will be temporarily locked until verification is completed.\n\nIf you need help with setup, please visit the IT Helpdesk on Floor 2 or email support@company.local.",
+      "translationVi": "THÔNG BÁO NỘI BỘ\nGửi: Toàn thể nhân viên\nTừ: Nhóm An ninh CNTT\nChủ đề: Bắt buộc xác thực hai yếu tố từ thứ Hai\n\nNhằm tăng cường bảo vệ dữ liệu công ty và khách hàng, xác thực hai yếu tố (2FA) sẽ bắt buộc đối với mọi lượt đăng nhập email và không gian làm việc đám mây từ 8:00 sáng thứ Hai.\n\nVui lòng hoàn tất cài đặt trước 5:00 chiều thứ Sáu tuần này bằng cách mở Cài đặt tài khoản > Bảo mật và liên kết ứng dụng xác thực trên điện thoại. Sau thứ Hai, các tài khoản chưa bật 2FA sẽ tạm khóa cho đến khi hoàn tất xác minh.\n\nNếu cần hỗ trợ, vui lòng ghé Quầy Hỗ trợ CNTT ở tầng 2 hoặc gửi email tới support@company.local.",
+      "tips": [
+        "Memo nội bộ cần nêu rõ thời hạn (deadline), hệ quả và kênh hỗ trợ."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-06",
+      "task": "TOEIC Email",
+      "type": "Job Interview Invitation",
+      "bandTarget": "700+",
+      "prompt": "Write an email inviting a shortlisted candidate to a 45-minute panel interview and asking them to confirm availability.",
+      "outline": [
+        "Opening: Chúc mừng ứng viên vượt qua vòng hồ sơ cho vị trí Marketing Coordinator.",
+        "Body: Nêu rõ hình thức, thời lượng (45 phút), địa điểm/link và danh sách người phỏng vấn.",
+        "Closing: Đề nghị xác nhận trước 24 giờ."
+      ],
+      "keyVocabulary": [
+        "shortlisted",
+        "panel",
+        "availability",
+        "confirm"
+      ],
+      "modelEssay": "Dear Ms. Le,\n\nThank you for applying for the Marketing Coordinator position at BrightPath Solutions. We were impressed by your campaign portfolio and would like to invite you to a 45-minute panel interview.\n\nThe interview is scheduled for Tuesday, May 19, at 10:00 a.m. at our downtown office (Floor 6, Room 604) with our Marketing Director and HR Lead. Please bring a valid photo ID for building check-in.\n\nKindly reply by tomorrow at 3:00 p.m. to confirm your availability, or let us know if you need an alternative time slot.\n\nBest regards,\nTalent Acquisition Team",
+      "translationVi": "Kính gửi chị Lê,\n\nCảm ơn chị đã ứng tuyển vị trí Điều phối viên Tiếp thị tại BrightPath Solutions. Chúng tôi rất ấn tượng với hồ sơ chiến dịch của chị và trân trọng mời chị tham dự buổi phỏng vấn hội đồng kéo dài 45 phút.\n\nBuổi phỏng vấn dự kiến diễn ra vào thứ Ba, ngày 19 tháng 5 lúc 10:00 sáng tại văn phòng trung tâm (Tầng 6, Phòng 604) cùng Giám đốc Tiếp thị và Trưởng phòng Nhân sự. Vui lòng mang theo giấy tờ tùy thân có ảnh để đăng ký tại sảnh.\n\nChị vui lòng phản hồi trước 3:00 chiều mai để xác nhận lịch, hoặc báo lại nếu cần khung giờ khác.\n\nTrân trọng,\nBộ phận Tuyển dụng",
+      "tips": [
+        "Ghi rõ thời lượng, phòng họp và giấy tờ cần mang theo là điểm cộng chuyên nghiệp."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-07",
+      "task": "TOEIC Email",
+      "type": "Customer Complaint Response",
+      "bandTarget": "700+",
+      "prompt": "Respond to a customer who received a damaged coffee maker, apologizing and explaining how a free replacement will be shipped.",
+      "outline": [
+        "Opening: Xin lỗi chân thành về sản phẩm bị hư hỏng khi giao.",
+        "Body: Xác nhận đã tạo đơn đổi mới miễn phí và không cần khách gửi trả máy hỏng ngay/hoặc gửi nhãn hoàn trả miễn phí.",
+        "Closing: Tặng mã giảm giá 15% cho lần mua tiếp theo."
+      ],
+      "keyVocabulary": [
+        "defective",
+        "replacement",
+        "prepaid",
+        "loyalty"
+      ],
+      "modelEssay": "Dear Mr. Park,\n\nThank you for contacting us, and please accept our sincere apologies that your espresso maker arrived with a cracked water tank. This falls short of our quality standards.\n\nWe have already dispatched a brand-new replacement unit via express shipping at no cost to you, which will arrive within two business days. A prepaid return label is also enclosed in your email so you can drop off the damaged unit at your convenience.\n\nAs a token of appreciation for your patience, please enjoy a 15% discount code (CARE15) on your next order.\n\nWarm regards,\nCustomer Care Team",
+      "translationVi": "Kính gửi ông Park,\n\nCảm ơn ông đã liên hệ, và xin thành thật xin lỗi vì máy pha cà phê của ông bị nứt bình chứa nước khi giao tới. Điều này chưa đạt tiêu chuẩn chất lượng của chúng tôi.\n\nChúng tôi đã gửi ngay một sản phẩm thay thế mới hoàn toàn qua chuyển phát nhanh miễn phí, dự kiến tới nơi trong hai ngày làm việc. Nhãn hoàn trả trả trước cũng được đính kèm trong email này để ông gửi lại máy hỏng vào thời điểm thuận tiện.\n\nĐể tri ân sự kiên nhẫn của ông, xin gửi tặng mã giảm giá 15% (CARE15) cho đơn hàng tiếp theo.\n\nTrân trọng,\nĐội ngũ Chăm sóc Khách hàng",
+      "tips": [
+        "Công thức 3 bước: Xin lỗi + Hành động khắc phục ngay + Bồi thường thiện chí."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-08",
+      "task": "TOEIC Proposal",
+      "type": "Hybrid Work Pilot Summary",
+      "bandTarget": "750+",
+      "prompt": "Write a short proposal recommending a 3-month hybrid work pilot (3 days in-office, 2 days remote) for the customer support department.",
+      "outline": [
+        "Purpose: Đề xuất thử nghiệm 3 tháng mô hình làm việc kết hợp.",
+        "Benefits: Giảm chi phí đi lại, tăng năng suất xử lý ticket, giữ gắn kết qua 3 ngày tại văn phòng.",
+        "Metrics: Đo lường qua CSAT và thời gian phản hồi trung bình."
+      ],
+      "keyVocabulary": [
+        "pilot",
+        "productivity",
+        "metrics",
+        "retention"
+      ],
+      "modelEssay": "Subject: Proposal for a Three-Month Hybrid Work Pilot\n\nI propose launching a three-month hybrid work pilot for the Customer Support team starting next quarter, under which staff work three days on-site and two days remotely.\n\nAllowing focused remote days reduces commuting fatigue and quiet-hour interruptions, while three core office days preserve mentoring and cross-team collaboration. During the pilot, we will track customer satisfaction (CSAT), average response time, and employee retention monthly.\n\nIf key metrics remain stable or improve after 90 days, we can evaluate expanding the model to additional departments.",
+      "translationVi": "Chủ đề: Đề xuất thử nghiệm làm việc kết hợp trong ba tháng\n\nTôi đề xuất triển khai chương trình thử nghiệm làm việc kết hợp trong ba tháng cho bộ phận Hỗ trợ Khách hàng từ quý tới, theo đó nhân viên làm việc ba ngày tại văn phòng và hai ngày từ xa.\n\nViệc bố trí ngày làm việc từ xa giúp giảm mệt mỏi di chuyển và tiếng ồn, trong khi ba ngày tập trung tại văn phòng duy trì hoạt động hướng dẫn và phối hợp liên nhóm. Trong thời gian thử nghiệm, chúng tôi sẽ theo dõi hàng tháng chỉ số hài lòng khách hàng (CSAT), thời gian phản hồi trung bình và tỷ lệ giữ chân nhân sự.\n\nNếu các chỉ số chính ổn định hoặc cải thiện sau 90 ngày, công ty có thể cân nhắc mở rộng sang các phòng ban khác.",
+      "tips": [
+        "Đề xuất kinh doanh thuyết phục nhất khi có chỉ số đo lường (metrics) rõ ràng."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-09",
+      "task": "TOEIC Email",
+      "type": "Contract Renewal Follow-up",
+      "bandTarget": "700+",
+      "prompt": "Write an email reminding a corporate client that their annual software license expires in 30 days and outlining early-renewal benefits.",
+      "outline": [
+        "Opening: Nhắc lịch hết hạn gói phần mềm sau 30 ngày.",
+        "Body: Nêu ưu đãi gia hạn sớm (giữ nguyên đơn giá năm cũ + tặng 2 giờ đào tạo).",
+        "Closing: Đính kèm bảng gia hạn và mời trao đổi nếu cần điều chỉnh số lượng tài khoản."
+      ],
+      "keyVocabulary": [
+        "expiration",
+        "renewal",
+        "lock in",
+        "seat"
+      ],
+      "modelEssay": "Dear Ms. Gomez,\n\nThis is a friendly reminder that your company's annual software license (50 seats) is due to expire in 30 days on June 30.\n\nIf you renew before June 15, you can lock in last year's subscription rate and receive two complimentary onboarding hours for new staff. No service interruption will occur once your renewal is confirmed.\n\nPlease let me know if you need to adjust your seat count for the upcoming year so I can send an updated renewal form.\n\nBest regards,\nAccount Management Team",
+      "translationVi": "Kính gửi chị Gomez,\n\nĐây là thư nhắc nhẹ rằng gói bản quyền phần mềm thường niên của công ty chị (50 tài khoản) sẽ hết hạn sau 30 ngày nữa vào ngày 30 tháng 6.\n\nNếu gia hạn trước ngày 15 tháng 6, quý công ty sẽ được giữ nguyên mức giá năm ngoái và nhận thêm hai giờ đào tạo miễn phí cho nhân viên mới. Dịch vụ sẽ không bị gián đoạn ngay khi việc gia hạn được xác nhận.\n\nVui lòng cho tôi biết nếu chị cần điều chỉnh số lượng tài khoản cho năm tới để tôi gửi biểu mẫu gia hạn cập nhật.\n\nTrân trọng,\nĐội ngũ Quản lý Tài khoản",
+      "tips": [
+        "Dùng 'friendly reminder' để tránh cảm giác thúc ép khi nhắc gia hạn."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-10",
+      "task": "TOEIC Memo",
+      "type": "Office Relocation Notice",
+      "bandTarget": "700+",
+      "prompt": "Write an announcement informing employees about moving to a new building next month, covering key dates and packing instructions.",
+      "outline": [
+        "Opening: Thông báo địa chỉ mới và ngày làm việc đầu tiên tại tòa nhà mới.",
+        "Logistics: Thời hạn đóng gói đồ cá nhân, phát thùng carton, lịch ngắt mạng cuối tuần.",
+        "Closing: Hướng dẫn thẻ ra vào và chỗ gửi xe mới."
+      ],
+      "keyVocabulary": [
+        "relocation",
+        "pack",
+        "downtime",
+        "transit"
+      ],
+      "modelEssay": "MEMORANDUM\nTo: All Employees\nSubject: Office Relocation Schedule – Harbor Tower\n\nAs announced earlier, our headquarters will relocate to Harbor Tower (120 Marina Boulevard, Floors 8–9) on Monday, August 4.\n\nPacking crates and color-coded labels will be delivered to every desk this Wednesday. Please pack personal items and label monitors by 4:00 p.m. on Friday, August 1. Local network servers will be offline over the weekend during transit.\n\nNew building access badges and underground parking passes will be distributed at reception starting Monday morning.",
+      "translationVi": "THÔNG BÁO NỘI BỘ\nGửi: Toàn thể nhân viên\nChủ đề: Lịch chuyển văn phòng – Tòa nhà Harbor Tower\n\nNhư đã thông báo trước đó, trụ sở chính của chúng ta sẽ chuyển sang tòa nhà Harbor Tower (120 Đại lộ Marina, Tầng 8–9) vào thứ Hai, ngày 4 tháng 8.\n\nThùng đóng gói và nhãn phân màu sẽ được phát đến từng bàn làm việc vào thứ Tư tuần này. Vui lòng đóng gói đồ cá nhân và dán nhãn màn hình trước 4:00 chiều thứ Sáu, ngày 1 tháng 8. Hệ thống máy chủ nội bộ sẽ tạm ngưng vào cuối tuần trong quá trình vận chuyển.\n\nThẻ ra vào tòa nhà mới và thẻ gửi xe tầng hầm sẽ được phát tại quầy lễ tân từ sáng thứ Hai.",
+      "tips": [
+        "Chia rõ mốc thời gian (thứ Tư phát thùng, thứ Sáu đóng gói, thứ Hai làm việc) giúp nhân viên dễ theo dõi."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-11",
+      "task": "TOEIC Email",
+      "type": "Travel Expense Clarification",
+      "bandTarget": "650+",
+      "prompt": "Write an email to Accounting explaining why your hotel bill exceeded the standard $150/night limit during a trade show.",
+      "outline": [
+        "Opening: Nêu mã báo cáo chi phí và khoản chênh lệch giá phòng ($185/đêm).",
+        "Body: Giải thích khách sạn đối tác đã kín phòng do hội chợ thương mại và đã xin duyệt miệng từ quản lý.",
+        "Closing: Đính kèm email xác nhận của quản lý và hóa đơn."
+      ],
+      "keyVocabulary": [
+        "exceed",
+        "reimbursement",
+        "conference",
+        "attached"
+      ],
+      "modelEssay": "Dear Accounting Team,\n\nI am writing to clarify the hotel charge on my October Expense Report (#EXP-319), which lists $185 per night instead of our standard $150 cap.\n\nBecause the annual trade expo filled all partner hotels within two miles of the venue, the nearest available room was at Harbor Inn. My department manager approved this rate exception prior to booking, and her confirmation email is attached along with the itemized receipt.\n\nPlease let me know if you need any further documentation to process reimbursement.\n\nBest regards,\nKhang Vo",
+      "translationVi": "Kính gửi Đội ngũ Kế toán,\n\nTôi viết thư này để làm rõ khoản phí khách sạn trong Báo cáo chi phí tháng 10 (#EXP-319), trong đó ghi mức 185 đô la/đêm thay vì hạn mức chuẩn 150 đô la.\n\nDo hội chợ thương mại thường niên khiến tất cả khách sạn đối tác trong bán kính hai dặm đều kín phòng, phòng trống gần nhất là tại Harbor Inn. Quản lý bộ phận của tôi đã duyệt ngoại lệ mức giá này trước khi đặt phòng, và email xác nhận của chị ấy được đính kèm cùng hóa đơn chi tiết.\n\nVui lòng cho tôi biết nếu anh/chị cần thêm chứng từ để xử lý hoàn ứng.\n\nTrân trọng,\nKhang Võ",
+      "tips": [
+        "Luôn đính kèm bằng chứng phê duyệt trước (prior approval) khi giải trình vượt hạn mức."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-12",
+      "task": "TOEIC Email",
+      "type": "Conference Speaker Invitation",
+      "bandTarget": "750+",
+      "prompt": "Invite an industry expert to deliver a 30-minute keynote speech at your company's annual Supply Chain Forum.",
+      "outline": [
+        "Opening: Giới thiệu sự kiện (ngày, chủ đề, đối tượng 300 lãnh đạo chuỗi cung ứng).",
+        "Body: Mời diễn giả trình bày 30 phút về chủ đề tự động hóa kho bãi.",
+        "Closing: Đề cập chi phí đi lại/lưu trú được đài thọ và hẹn gọi điện trao đổi."
+      ],
+      "keyVocabulary": [
+        "keynote",
+        "forum",
+        "honorarium",
+        "accommodations"
+      ],
+      "modelEssay": "Dear Dr. Lin,\n\nOn behalf of Apex Logistics, I am honored to invite you to be a keynote speaker at our Annual Supply Chain Forum on October 22 in Singapore, attended by over 300 industry leaders.\n\nGiven your recent research on smart warehousing, we would love for you to deliver a 30-minute talk on practical warehouse automation, followed by a brief Q&A. Naturally, we will cover all airfare and hotel accommodations in addition to a speaker honorarium.\n\nIf you are available, may we schedule a 15-minute call next week to share the full agenda?\n\nSincerely,\nEvent Committee",
+      "translationVi": "Kính gửi Tiến sĩ Lin,\n\nThay mặt Apex Logistics, tôi hân hạnh trân trọng mời ông làm diễn giả chính tại Diễn đàn Chuỗi cung ứng Thường niên vào ngày 22 tháng 10 tại Singapore, với sự tham dự của hơn 300 lãnh đạo ngành.\n\nVới nghiên cứu gần đây của ông về kho bãi thông minh, chúng tôi rất mong ông chia sẻ bài nói 30 phút về tự động hóa kho thực tiễn, tiếp nối bằng phần hỏi đáp ngắn. Công ty sẽ chi trả toàn bộ vé máy bay, khách sạn cùng thù lao diễn giả.\n\nNếu ông sắp xếp được thời gian, chúng tôi xin phép hẹn một cuộc gọi 15 phút vào tuần tới để gửi chương trình chi tiết?\n\nTrân trọng,\nBan Tổ chức Sự kiện",
+      "tips": [
+        "Nêu rõ thời lượng bài nói, quy mô khán giả và chế độ đài thọ giúp lời mời chuyên nghiệp hơn."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-13",
+      "task": "Task 2",
+      "type": "Opinion: Automation & Jobs",
+      "bandTarget": "7.5+",
+      "prompt": "Some people believe workplace automation creates more skilled jobs than it eliminates, while others fear rising unemployment. Discuss both views and give your opinion.",
+      "outline": [
+        "Intro: Paraphrase cả hai luồng ý kiến và nêu quan điểm cá nhân (lợi ích vượt trội nếu đi kèm đào tạo lại).",
+        "Body 1: Lo ngại chính đáng về mất việc ở các công việc lặp đi lặp lại.",
+        "Body 2: Cơ hội việc làm kỹ thuật mới, năng suất cao và vai trò của reskilling.",
+        "Conclusion: Tóm tắt hai chiều và khẳng định cần chính sách đào tạo lại."
+      ],
+      "keyVocabulary": [
+        "displacement",
+        "reskilling",
+        "repetitive",
+        "productivity"
+      ],
+      "modelEssay": "Workplace automation has sparked debate over whether intelligent systems generate higher-value roles or trigger widespread job losses. While short-term displacement is a real concern, I believe automation yields net employment gains when paired with proactive worker retraining.\n\nCritics rightly note that robotics and automated software rapidly replace routine clerical and assembly-line tasks. Without transition support, older or lower-skilled workers may struggle to re-enter the labor market, widening regional income gaps.\n\nHowever, historical technological shifts show that automation also lowers production costs, expands demand, and creates new categories of technical, maintenance, and supervisory jobs. Companies that invest in reskilling programs enable existing staff to move from repetitive duties into higher-paying quality control and system oversight roles.\n\nIn conclusion, although automation disrupts traditional roles, targeted retraining policies allow societies to capture its productivity gains without leaving workers behind.",
+      "translationVi": "Tự động hóa nơi làm việc làm dấy lên tranh luận liệu các hệ thống thông minh có tạo ra nhiều việc làm chất lượng cao hơn hay gây thất nghiệp diện rộng. Dù sự thay thế việc làm ngắn hạn là mối lo có thật, tôi tin rằng tự động hóa mang lại lợi ích ròng về việc làm khi đi kèm đào tạo lại chủ động.\n\nNhững người lo ngại có lý khi chỉ ra rằng robot và phần mềm tự động nhanh chóng thay thế các công việc văn phòng lặp lại và dây chuyền lắp ráp. Nếu thiếu hỗ trợ chuyển đổi, người lao động lớn tuổi hoặc kỹ năng thấp có thể khó quay lại thị trường lao động, làm gia tăng khoảng cách thu nhập.\n\nTuy nhiên, lịch sử chuyển đổi công nghệ cho thấy tự động hóa cũng giúp giảm chi phí sản xuất, mở rộng nhu cầu và tạo ra các nhóm nghề kỹ thuật, bảo trì và giám sát mới. Các doanh nghiệp đầu tư đào tạo lại giúp nhân sự hiện hữu chuyển từ tác vụ lặp lại sang kiểm soát chất lượng và vận hành hệ thống với thu nhập cao hơn.\n\nTóm lại, dù tự động hóa làm thay đổi các vai trò truyền thống, chính sách đào tạo lại đúng trọng tâm sẽ giúp xã hội tận dụng tăng trưởng năng suất mà không bỏ lại người lao động phía sau.",
+      "tips": [
+        "Dùng cấu trúc nhượng bộ (While..., I believe...) và phát triển cân bằng cả hai đoạn thân bài."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-14",
+      "task": "Task 2",
+      "type": "Problem/Solution: Employee Burnout",
+      "bandTarget": "7.5+",
+      "prompt": "Employee burnout has become increasingly common in modern corporate environments. What are the main causes, and what measures can employers take to address it?",
+      "outline": [
+        "Intro: Đặt vấn đề kiệt sức công sở và nêu hướng bài (nguyên nhân + giải pháp).",
+        "Body 1 (Causes): Văn hóa luôn trực tuyến (always-on) và khối lượng công việc thiếu ưu tiên.",
+        "Body 2 (Solutions): Giới hạn liên lạc ngoài giờ, phân bổ nhân lực hợp lý và nghỉ phép thực chất.",
+        "Conclusion: Khẳng định phòng ngừa kiệt sức giúp tăng gắn kết dài hạn."
+      ],
+      "keyVocabulary": [
+        "burnout",
+        "boundaries",
+        "workload",
+        "sustainable"
+      ],
+      "modelEssay": "Occupational burnout has emerged as a major challenge across fast-paced corporate workplaces. This problem stems primarily from blurred work-life boundaries and chronic understaffing, but employers can mitigate it through clear communication rules and realistic workload planning.\n\nTwo factors drive widespread exhaustion. First, mobile messaging apps often foster an implicit expectation that employees remain reachable late into the evening, preventing mental recovery. Second, lean teams frequently absorb unfilled vacancies without corresponding adjustments to project deadlines.\n\nTo reverse this trend, companies should enforce strict quiet-hour policies that prohibit non-urgent messages after 6:00 p.m. In addition, managers must audit team capacity quarterly, redistribute excessive tasks, and encourage staff to take uninterrupted annual leave.\n\nIn summary, tackling burnout requires structural boundary-setting and capacity management rather than superficial wellness perks.",
+      "translationVi": "Kiệt sức nghề nghiệp đã trở thành thách thức lớn tại các môi trường doanh nghiệp nhịp độ nhanh. Vấn đề này chủ yếu bắt nguồn từ ranh giới công việc – đời sống bị xóa nhòa và tình trạng thiếu nhân sự kéo dài, nhưng doanh nghiệp có thể giảm thiểu qua quy tắc giao tiếp rõ ràng và lập kế hoạch khối lượng công việc thực tế.\n\nCó hai yếu tố chính dẫn đến kiệt sức. Thứ nhất, các ứng dụng nhắn tin di động thường tạo kỳ vọng ngầm rằng nhân viên phải luôn phản hồi vào buổi tối, cản trở quá trình hồi phục tinh thần. Thứ hai, các nhóm tinh gọn thường phải gánh thêm đầu việc trống mà không được điều chỉnh hạn chót tương ứng.\n\nĐể đảo ngược xu hướng này, công ty nên áp dụng quy định giờ yên tĩnh nghiêm ngặt, hạn chế tin nhắn không khẩn cấp sau 6 giờ tối. Bên cạnh đó, quản lý cần rà soát năng lực nhóm hàng quý, phân bổ lại đầu việc quá tải và khuyến khích nhân viên nghỉ phép năm trọn vẹn.\n\nTóm lại, giải quyết tình trạng kiệt sức đòi hỏi thiết lập ranh giới mang tính hệ thống và quản trị nguồn lực thay vì chỉ các phúc lợi hình thức.",
+      "tips": [
+        "Tránh giải pháp chung chung; nêu cụ thể giờ giới nghiêm email/tin nhắn và kiểm tra năng lực hàng quý."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-15",
+      "task": "Task 2",
+      "type": "Advantages/Disadvantages: Paperless Offices",
+      "bandTarget": "7.0+",
+      "prompt": "Many organizations are transitioning to completely paperless operations. Do the advantages of this trend outweigh the disadvantages?",
+      "outline": [
+        "Intro: Nêu xu hướng văn phòng không giấy và khẳng định lợi ích vượt trội hơn hẳn bất lợi.",
+        "Body 1 (Disadvantages): Chi phí đầu tư hạ tầng ban đầu và rủi ro an ninh mạng/mất điện.",
+        "Body 2 (Advantages): Tiết kiệm chi phí lưu trữ, tìm kiếm tức thì và giảm tác động môi trường.",
+        "Conclusion: Kết luận ưu thế dài hạn của số hóa tài liệu."
+      ],
+      "keyVocabulary": [
+        "digitization",
+        "archive",
+        "retrieve",
+        "cybersecurity"
+      ],
+      "modelEssay": "Transitioning to paperless workflows has become a priority for modern enterprises. Although digital systems entail upfront software expenses and cybersecurity risks, I believe the long-term gains in efficiency and sustainability clearly outweigh these drawbacks.\n\nAdmittedly, eliminating paper requires initial investment in cloud storage, e-signature licenses, and staff training. Organizations must also guard against data breaches or server outages that could temporarily block access to vital records.\n\nNevertheless, digital archives dramatically cut printing, shipping, and physical filing-room costs. Employees can retrieve invoices or contracts in seconds via keyword search rather than sorting through cabinets, while companies substantially reduce paper waste and carbon emissions.\n\nOverall, provided robust backups and access controls are maintained, going paperless delivers decisive operational and environmental benefits.",
+      "translationVi": "Chuyển đổi sang quy trình không giấy tờ đã trở thành ưu tiên của các doanh nghiệp hiện đại. Dù hệ thống số đòi hỏi chi phí phần mềm ban đầu và tiềm ẩn rủi ro an ninh mạng, tôi tin rằng lợi ích dài hạn về hiệu quả và tính bền vững hoàn toàn vượt trội so với các hạn chế này.\n\nPhải thừa nhận rằng việc bỏ giấy đòi hỏi đầu tư ban đầu vào lưu trữ đám mây, bản quyền chữ ký số và đào tạo nhân viên. Doanh nghiệp cũng cần phòng ngừa rò rỉ dữ liệu hoặc sự cố máy chủ có thể làm gián đoạn tạm thời việc truy cập hồ sơ.\n\nTuy nhiên, kho lưu trữ số giúp cắt giảm mạnh chi phí in ấn, vận chuyển và phòng lưu trữ vật lý. Nhân viên có thể tra cứu hóa đơn hay hợp đồng trong vài giây bằng từ khóa thay vì lục tủ hồ sơ, đồng thời doanh nghiệp giảm đáng kể rác thải giấy và phát thải carbon.\n\nNhìn chung, miễn là duy trì sao lưu và phân quyền chặt chẽ, văn phòng không giấy mang lại lợi thế vận hành và môi trường vượt trội.",
+      "tips": [
+        "Dùng cấu trúc 'provided + clause' ở kết bài để nêu điều kiện an toàn đi kèm."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-16",
+      "task": "Task 1",
+      "type": "Bar Chart: Training Hours by Dept",
+      "bandTarget": "7.0+",
+      "prompt": "The bar chart compares average annual training hours per employee across four departments (IT, Sales, Operations, Finance) in 2020 and 2025.",
+      "outline": [
+        "Intro: Paraphrase biểu đồ so sánh giờ đào tạo trung bình năm 2020 và 2025 ở 4 phòng ban.",
+        "Overview: Cả 4 phòng ban đều tăng; IT cao nhất ở cả hai năm, Operations tăng nhanh nhất.",
+        "Detail 1: Số liệu IT và Sales.",
+        "Detail 2: Số liệu Operations và Finance."
+      ],
+      "keyVocabulary": [
+        "surged",
+        "respectively",
+        "outpaced",
+        "remained highest"
+      ],
+      "modelEssay": "The bar chart illustrates the average number of annual training hours completed per employee across four departments—IT, Sales, Operations, and Finance—in 2020 and 2025.\n\nOverall, training investment rose across all four divisions over the five-year period. IT recorded the highest figures in both years, while Operations experienced the sharpest percentage increase.\n\nIn 2020, IT staff averaged 42 training hours, rising to 60 hours in 2025. Sales followed a steadier upward path, growing from 30 to 38 hours over the same timeframe.\n\nBy contrast, Operations nearly doubled its figure from 22 hours in 2020 to 43 hours in 2025, overtaking Sales. Finance remained the lowest-trained group throughout, edging up modestly from 18 to 24 hours.",
+      "translationVi": "Biểu đồ cột minh họa số giờ đào tạo trung bình hàng năm của mỗi nhân viên tại bốn phòng ban — CNTT, Kinh doanh, Vận hành và Tài chính — vào năm 2020 và 2025.\n\nNhìn chung, đầu tư đào tạo đều tăng ở cả bốn bộ phận trong giai đoạn năm năm. Bộ phận CNTT ghi nhận mức cao nhất ở cả hai năm, trong khi Vận hành có mức tăng nhanh nhất.\n\nNăm 2020, nhân viên CNTT đạt trung bình 42 giờ đào tạo và tăng lên 60 giờ vào năm 2025. Kinh doanh tăng ổn định hơn từ 30 lên 38 giờ trong cùng khoảng thời gian.\n\nNgược lại, Vận hành tăng gần gấp đôi từ 22 giờ năm 2020 lên 43 giờ năm 2025, vượt qua Kinh doanh. Tài chính vẫn là nhóm có số giờ thấp nhất, nhích nhẹ từ 18 lên 24 giờ.",
+      "tips": [
+        "Trong Task 1 luôn có đoạn Overview không chứa số liệu chi tiết, chỉ nêu xu hướng tổng thể và điểm nổi bật."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-17",
+      "task": "Task 1",
+      "type": "Table: Retail Channel Revenue",
+      "bandTarget": "7.5+",
+      "prompt": "The table summarizes quarterly revenue shares (%) across In-Store, Website, and Mobile App channels for a retail chain in 2022 and 2025.",
+      "outline": [
+        "Intro: Giới thiệu bảng cơ cấu tỷ trọng doanh thu 3 kênh bán lẻ năm 2022 và 2025.",
+        "Overview: Cửa hàng vật lý giảm tỷ trọng nhưng vẫn lớn nhất; Mobile App tăng mạnh nhất.",
+        "Detail: So sánh số liệu thay đổi của 3 kênh."
+      ],
+      "keyVocabulary": [
+        "accounted for",
+        "proportion",
+        "overtook",
+        "declined"
+      ],
+      "modelEssay": "The table compares the percentage share of quarterly revenue generated by three retail channels—In-Store, Website, and Mobile App—in 2022 and 2025.\n\nOverall, although physical stores continued to account for the largest share of sales, their dominance narrowed as mobile app purchases expanded rapidly.\n\nIn 2022, in-store sales represented 64% of total revenue, compared with 24% from the website and just 12% from the mobile app.\n\nBy 2025, the in-store share had declined to 46%, while mobile app revenue nearly tripled to 32%, overtaking the website channel, which edged down slightly to 22%.",
+      "translationVi": "Bảng số liệu so sánh tỷ trọng phần trăm doanh thu hàng quý từ ba kênh bán lẻ — Cửa hàng, Website và Ứng dụng di động — vào năm 2022 và 2025.\n\nNhìn chung, dù cửa hàng vật lý vẫn chiếm tỷ trọng lớn nhất, mức độ áp đảo đã thu hẹp khi doanh số qua ứng dụng di động tăng trưởng nhanh.\n\nNăm 2022, bán hàng tại cửa hàng chiếm 64% tổng doanh thu, so với 24% từ website và chỉ 12% từ ứng dụng di động.\n\nĐến năm 2025, tỷ trọng tại cửa hàng giảm xuống 46%, trong khi doanh thu từ ứng dụng di động tăng gần gấp ba lên 32%, vượt qua kênh website vốn giảm nhẹ xuống 22%.",
+      "tips": [
+        "Sử dụng động từ chỉ tỷ trọng đa dạng: account for, represent, constitute."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-18",
+      "task": "TOEIC Email",
+      "type": "Meeting Minutes & Action Items",
+      "bandTarget": "700+",
+      "prompt": "Write a follow-up email summarizing three action items agreed upon during today's product launch meeting.",
+      "outline": [
+        "Opening: Cảm ơn mọi người đã tham dự cuộc họp sáng nay.",
+        "Body: Liệt kê 3 đầu việc kèm người phụ trách và hạn chót.",
+        "Closing: Xác nhận lịch họp rà soát tiếp theo."
+      ],
+      "keyVocabulary": [
+        "action items",
+        "minutes",
+        "deadline",
+        "follow up"
+      ],
+      "modelEssay": "Hi Team,\n\nThank you for your productive input during this morning's Q3 product launch meeting. Below is a summary of our agreed action items:\n\n1. Packaging Artwork: Design Team to submit final print-ready files by Wednesday, May 7.\n2. Pricing Sheet: Finance to circulate approved wholesale tiers by Friday, May 9.\n3. Retailer Briefing: Sales Lead to schedule demo calls with our top 15 distributors next week.\n\nOur next checkpoint meeting is set for Tuesday at 10:00 a.m. Please reply if anything needs adjustment.\n\nBest,\nProject Coordinator",
+      "translationVi": "Chào cả nhóm,\n\nCảm ơn đóng góp hiệu quả của mọi người trong cuộc họp ra mắt sản phẩm quý 3 sáng nay. Dưới đây là tóm tắt các đầu việc đã thống nhất:\n\n1. Thiết kế bao bì: Nhóm Thiết kế gửi tệp in hoàn chỉnh trước thứ Tư, ngày 7 tháng 5.\n2. Bảng giá: Phòng Tài chính gửi các mức giá bán buôn đã duyệt trước thứ Sáu, ngày 9 tháng 5.\n3. Thông báo đại lý: Trưởng nhóm Kinh doanh hẹn lịch giới thiệu với 15 nhà phân phối lớn nhất trong tuần tới.\n\nCuộc họp kiểm tra tiến độ tiếp theo diễn ra vào 10:00 sáng thứ Ba. Vui lòng phản hồi nếu cần điều chỉnh.\n\nThân mến,\nĐiều phối viên Dự án",
+      "tips": [
+        "Đánh số 1-2-3 theo cấu trúc [Đầu việc]: [Người phụ trách] + [Hạn chót] giúp email cực kỳ dễ đọc."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-19",
+      "task": "TOEIC Email",
+      "type": "Supplier Quality Feedback",
+      "bandTarget": "750+",
+      "prompt": "Write a constructive email to a packaging supplier reporting that 8% of cartons in the latest batch arrived with weak glue seals.",
+      "outline": [
+        "Opening: Thông báo tỷ lệ lỗi 8% trên lô hàng #B-209.",
+        "Body: Nêu rõ vấn đề (keo dán đáy thùng yếu) và yêu cầu kiểm tra quy trình trước lô tiếp theo.",
+        "Closing: Đề nghị đổi bù số thùng lỗi và xác nhận biện pháp khắc phục."
+      ],
+      "keyVocabulary": [
+        "batch",
+        "defective",
+        "corrective",
+        "inspection"
+      ],
+      "modelEssay": "Dear Mr. Cho,\n\nWe are writing to share quality inspection results for packaging batch #B-209, delivered on Monday. Our receiving team found that approximately 8% of the cartons had weak bottom glue seals, causing several boxes to split during stacking.\n\nBecause we value our long-standing partnership, we kindly request replacement cartons for the defective units and ask that your production line verify adhesive temperature settings prior to our next shipment.\n\nCould you please confirm a corrective action plan by Thursday?\n\nSincerely,\nQuality Assurance Manager",
+      "translationVi": "Kính gửi ông Cho,\n\nChúng tôi viết thư này để chia sẻ kết quả kiểm tra chất lượng lô bao bì #B-209 giao vào thứ Hai. Nhóm nhận hàng phát hiện khoảng 8% số thùng có đường keo đáy yếu, khiến một số thùng bị bung khi xếp chồng.\n\nVì rất trân trọng mối quan hệ hợp tác lâu năm, chúng tôi đề nghị quý công ty đổi bù số thùng bị lỗi và kiểm tra lại mức nhiệt keo dán trên dây chuyền trước lô hàng kế tiếp.\n\nÔng vui lòng xác nhận kế hoạch khắc phục trước thứ Năm giúp chúng tôi nhé?\n\nTrân trọng,\nTrưởng phòng Đảm bảo Chất lượng",
+      "tips": [
+        "Phản hồi nhà cung cấp cần khách quan (nêu số liệu 8%, mô tả lỗi) và mang tính xây dựng."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-20",
+      "task": "Task 2",
+      "type": "Opinion: Lifelong Learning at Work",
+      "bandTarget": "7.5+",
+      "prompt": "In rapidly changing industries, continuous professional training is more important than a university degree obtained early in life. To what extent do you agree?",
+      "outline": [
+        "Intro: Paraphrase và nêu quan điểm đồng ý phần lớn (bằng đại học là nền tảng, nhưng đào tạo liên tục quyết định năng lực thích nghi).",
+        "Body 1: Vai trò nền tảng tư duy của bằng đại học.",
+        "Body 2: Tốc độ lỗi thời của kiến thức kỹ thuật khiến học tập suốt đời trở nên thiết yếu.",
+        "Conclusion: Kết luận cân bằng, nhấn mạnh giá trị của đào tạo liên tục."
+      ],
+      "keyVocabulary": [
+        "lifelong learning",
+        "obsolescence",
+        "foundational",
+        "adaptability"
+      ],
+      "modelEssay": "As industries evolve at an unprecedented pace, continuous workplace training has become arguably more decisive than an initial university degree. I largely agree with this view: while higher education builds foundational reasoning, ongoing learning determines long-term career adaptability.\n\nA university degree undeniably equips graduates with analytical habits, academic literacy, and core theoretical frameworks. In regulated fields such as accounting or engineering, formal credentials remain an essential entry requirement.\n\nHowever, specific tools, regulations, and software workflows can become obsolete within five years. Professionals who engage in continuous upskilling—through short courses, certifications, and peer mentoring—adapt far more effectively to shifting market demands than peers relying solely on past qualifications.\n\nIn conclusion, although a degree opens the door, lifelong professional training is what sustains competence and progression over decades.",
+      "translationVi": "Khi các ngành nghề biến đổi với tốc độ chưa từng có, đào tạo nghề liên tục đang trở nên mang tính quyết định hơn một tấm bằng đại học ban đầu. Tôi phần lớn đồng tình với quan điểm này: trong khi giáo dục đại học xây dựng tư duy nền tảng, việc học liên tục quyết định khả năng thích nghi nghề nghiệp dài hạn.\n\nKhông thể phủ nhận bằng đại học trang bị cho sinh viên thói quen phân tích, kỹ năng học thuật và khung lý thuyết cốt lõi. Ở các ngành có quy chuẩn chặt chẽ như kế toán hay kỹ thuật, bằng cấp chính quy vẫn là điều kiện đầu vào thiết yếu.\n\nTuy nhiên, các công cụ, quy định và quy trình phần mềm cụ thể có thể lỗi thời chỉ trong vòng năm năm. Những người chủ động nâng cao kỹ năng liên tục — qua khóa học ngắn hạn, chứng chỉ và cố vấn đồng nghiệp — thích nghi tốt hơn nhiều so với người chỉ dựa vào bằng cấp cũ.\n\nTóm lại, dù tấm bằng mở ra cánh cửa ban đầu, đào tạo chuyên môn suốt đời mới là yếu tố duy trì năng lực và thăng tiến qua nhiều thập kỷ.",
+      "tips": [
+        "Tránh khẳng định tuyệt đối 100%; thừa nhận giá trị nền tảng của bằng cấp rồi mới nhấn mạnh yếu tố vượt trội của học liên tục."
+      ]
+    },
+    {
+      "id": "ielts-w-toeic-21",
+      "task": "TOEIC Business Email",
+      "type": "Email: Vendor SLA Breach & Corrective Action",
+      "bandTarget": "7.0+",
+      "prompt": "Write a formal email to a logistics vendor addressing repeated late deliveries over the past month and requesting a corrective action plan within five business days.",
+      "outline": [
+        "Subject & Opening: Nêu rõ mã hợp đồng và mục đích thư một cách chuyên nghiệp.",
+        "Issue Details: Trích dẫn số liệu cụ thể về 4 đơn hàng giao trễ.",
+        "Impact & Request: Nêu tác động đến tiến độ sản xuất và yêu cầu kế hoạch khắc phục trong 5 ngày làm việc.",
+        "Closing: Đề xuất lịch họp rà soát và giữ thái độ hợp tác."
+      ],
+      "keyVocabulary": [
+        "service-level agreement",
+        "remedial plan",
+        "disruption",
+        "mitigate"
+      ],
+      "modelEssay": "Subject: Urgent: SLA Delivery Variance & Corrective Action Request (Contract #LG-409)\n\nDear Mr. Tran,\n\nI am writing to address a recurring issue with delivery timelines under Contract #LG-409. Over the past four weeks, four scheduled shipments arrived more than 48 hours past the agreed SLA window, causing production delays at our Binh Duong facility.\n\nTo prevent further operational disruption, please provide a written corrective action plan by Friday at 5:00 PM outlining root causes and preventive measures. Let us also schedule a brief review call early next week to align on Q1 targets.\n\nSincerely,\nOperations Procurement Team",
+      "translationVi": "Chủ đề: Khẩn: Sai lệch thời gian giao hàng theo SLA & Yêu cầu kế hoạch khắc phục (Hợp đồng #LG-409)...",
+      "tips": "Dùng giọng điệu chuyên nghiệp, dựa trên số liệu thực tế thay vì chỉ trích cảm tính."
+    },
+    {
+      "id": "ielts-w-toeic-22",
+      "task": "TOEIC Business Memo",
+      "type": "Memo: Cybersecurity & Phishing Awareness",
+      "bandTarget": "7.0+",
+      "prompt": "Draft an internal company memo announcing mandatory phishing-simulation training for all staff following a recent increase in suspicious external emails.",
+      "outline": [
+        "Purpose: Thông báo khóa đào tạo an ninh mạng bắt buộc.",
+        "Context: Giải thích ngắn gọn lý do (gia tăng email giả mạo).",
+        "Action Required: Thời hạn hoàn thành và đường dẫn truy cập hệ thống LMS.",
+        "Support: Đầu mối liên hệ bộ phận IT khi gặp email nghi ngờ."
+      ],
+      "keyVocabulary": [
+        "phishing",
+        "mandatory",
+        "credential",
+        "escalate"
+      ],
+      "modelEssay": "MEMORANDUM\nTo: All Staff\nFrom: Information Security Office\nSubject: Mandatory Phishing Awareness Training\n\nFollowing a recent rise in spoofed external emails targeting corporate accounts, all employees are required to complete a 20-minute cybersecurity refresher module on the Learning Portal by the 25th of this month.\n\nNever share login credentials or approve unexpected MFA prompts. Please forward any suspicious messages immediately to security@company.com.",
+      "translationVi": "BẢN GHI NHỚ: Gửi toàn thể nhân viên về khóa đào tạo nhận diện email giả mạo bắt buộc trước ngày 25...",
+      "tips": "Memo nội bộ cần ngắn gọn, nêu rõ hạn chót và hành động cụ thể."
+    },
+    {
+      "id": "ielts-w-toeic-23",
+      "task": "TOEIC Business Email",
+      "type": "Email: Client Price Adjustment Notice",
+      "bandTarget": "7.5+",
+      "prompt": "Write a polite, persuasive email informing long-term B2B clients of a 5% annual service fee adjustment taking effect next quarter due to infrastructure upgrades.",
+      "outline": [
+        "Appreciation: Cảm ơn khách hàng đã đồng hành.",
+        "Announcement: Thông báo mức điều chỉnh 5% và thời điểm áp dụng.",
+        "Value Justification: Nhấn mạnh các nâng cấp hạ tầng và tốc độ hỗ trợ.",
+        "Transition Option: Đề xuất gia hạn sớm để giữ mức giá cũ thêm 6 tháng."
+      ],
+      "keyVocabulary": [
+        "adjustment",
+        "effective",
+        "infrastructure",
+        "grandfather rate"
+      ],
+      "modelEssay": "Dear Valued Partner,\n\nThank you for your continued trust in our platform over the past three years. Following significant investments in cloud redundancy and 24/7 technical support, our annual subscription rates will undergo a modest 5% adjustment effective July 1.\n\nAs a gesture of appreciation, clients who renew before June 15 may lock in current pricing for an additional six months. Please reach out to your account manager with any questions.",
+      "translationVi": "Kính gửi Đối tác, cảm ơn sự đồng hành trong 3 năm qua. Từ 1/7 phí dịch vụ điều chỉnh 5% do nâng cấp hạ tầng...",
+      "tips": "Luôn đặt giá trị gia tăng và ưu đãi chuyển tiếp trước khi kết thúc thư tăng giá."
+    },
+    {
+      "id": "ielts-w-toeic-24",
+      "task": "Task 2",
+      "type": "Discussion: AI Automation in White-Collar Jobs",
+      "bandTarget": "7.5+",
+      "prompt": "Artificial intelligence is increasingly capable of performing administrative and analytical tasks. Some argue this will cause widespread unemployment, while others believe it will create higher-value roles. Discuss both views and give your opinion.",
+      "outline": [
+        "Intro: Giới thiệu xu hướng AI và nêu quan điểm cá nhân (tái cấu trúc việc làm thay vì xóa sổ hoàn toàn).",
+        "Body 1: Rủi ro thay thế các công việc lặp lại (nhập liệu, báo cáo cơ bản).",
+        "Body 2: Cơ hội nâng cao năng suất và tạo ra vai trò giám sát, chiến lược.",
+        "Conclusion: Cần chính sách đào tạo lại kỹ năng để cân bằng chuyển dịch."
+      ],
+      "keyVocabulary": [
+        "displacement",
+        "augmentation",
+        "reskilling",
+        "repetitive"
+      ],
+      "modelEssay": "The rapid adoption of generative AI in corporate workflows has sparked debate over the future of office employment. While routine administrative tasks face clear automation risks, AI is equally likely to elevate human workers toward strategic oversight.\n\nOn one hand, entry-level roles centered on data entry and basic drafting are shrinking as algorithms process information at negligible marginal cost. On the other hand, organizations using AI tools report higher demand for professionals who can audit outputs, manage exceptions, and design client-facing solutions.\n\nIn conclusion, although short-term job displacement is real, proactive reskilling programs will allow the workforce to capture productivity gains rather than suffer structural unemployment.",
+      "translationVi": "Sự phổ biến nhanh chóng của AI tạo sinh trong văn phòng gây ra tranh luận về tương lai việc làm...",
+      "tips": "Dùng cấu trúc nhượng bộ (While..., On the one hand / On the other hand) để đạt điểm Coherence cao."
+    },
+    {
+      "id": "ielts-w-toeic-25",
+      "task": "Task 1",
+      "type": "Report: Quarterly Expense Breakdown",
+      "bandTarget": "7.0+",
+      "prompt": "Summarize a corporate report comparing departmental operating expenses (R&D, Marketing, Operations, HR) across Q1 and Q4 of the same fiscal year.",
+      "outline": [
+        "Overview: Nêu xu hướng tổng thể (R&D tăng mạnh nhất, Operations giảm nhẹ nhờ tự động hóa).",
+        "Detail 1: So sánh chi tiết số liệu R&D và Marketing.",
+        "Detail 2: Phân tích biến động của Operations và HR."
+      ],
+      "keyVocabulary": [
+        "expenditure",
+        "account for",
+        "outpace",
+        "fiscal year"
+      ],
+      "modelEssay": "The chart illustrates operating expenditure across four corporate departments between Q1 and Q4. Overall, total spending shifted noticeably toward innovation, with R&D experiencing the steepest rise while Operations recorded a slight contraction.\n\nSpecifically, R&D expenditure climbed from 22% of total costs in Q1 to 31% in Q4, overtaking Marketing as the second-largest cost center. Meanwhile, Marketing remained relatively stable at roughly 25%. By contrast, Operations declined from 40% to 32% following warehouse automation, and HR edged down by 1 percentage point to 12%.",
+      "translationVi": "Biểu đồ minh họa chi phí vận hành qua 4 phòng ban từ Q1 đến Q4. Nhìn chung R&D tăng mạnh nhất...",
+      "tips": "Luôn có câu Overview không chứa số liệu chi tiết, chỉ nêu xu hướng nổi bật nhất."
+    },
+    {
+      "id": "ielts-w-toeic-26",
+      "task": "TOEIC Business Email",
+      "type": "Email: Conference Speaker Invitation",
+      "bandTarget": "7.0+",
+      "prompt": "Write an invitation email to an industry expert asking them to deliver a 25-minute keynote speech at your company's annual Supply Chain Summit.",
+      "outline": [
+        "Invitation: Mời diễn giả tham dự sự kiện kèm ngày giờ, địa điểm.",
+        "Relevance: Lý do chọn diễn giả (chuyên môn về chuỗi cung ứng xanh).",
+        "Logistics: Thời lượng bài nói, hỗ trợ đi lại và thù lao.",
+        "CTA: Hạn xác nhận để kịp in ấn tài liệu."
+      ],
+      "keyVocabulary": [
+        "keynote",
+        "honorarium",
+        "accommodate",
+        "agenda"
+      ],
+      "modelEssay": "Dear Dr. Nguyen,\n\nOn behalf of the Organizing Committee, I am pleased to invite you to deliver a 25-minute keynote address at our Annual Supply Chain Summit on November 14 in Ho Chi Minh City.\n\nGiven your recent research on resilient regional logistics, our 400+ executive attendees would benefit greatly from your insights. All travel expenses and an honorarium will be covered. Please let us know your availability by October 5 so we may finalize the program.",
+      "translationVi": "Kính gửi Tiến sĩ Nguyễn, thay mặt Ban Tổ chức, trân trọng mời ông/bà phát biểu 25 phút tại Hội nghị Chuỗi cung ứng...",
+      "tips": "Nêu rõ lợi ích cho khán giả và quyền lợi/hỗ trợ dành cho diễn giả."
+    },
+    {
+      "id": "ielts-w-toeic-27",
+      "task": "TOEIC Business Proposal",
+      "type": "Proposal: Flexible Hybrid Work Policy",
+      "bandTarget": "7.5+",
+      "prompt": "Write a concise proposal to senior management recommending a structured 3-2 hybrid work schedule to improve talent retention and reduce office overhead.",
+      "outline": [
+        "Executive Summary: Đề xuất mô hình 3 ngày tại văn phòng, 2 ngày từ xa.",
+        "Benefits: Giảm tỷ lệ nghỉ việc và tiết kiệm chi phí mặt bằng.",
+        "Governance: Quy định ngày họp cố định (Core Days) để giữ gắn kết nhóm.",
+        "Pilot Plan: Thử nghiệm 90 ngày và đo lường KPI."
+      ],
+      "keyVocabulary": [
+        "retention",
+        "overhead",
+        "pilot program",
+        "collaboration"
+      ],
+      "modelEssay": "PROPOSAL: 90-Day Hybrid Work Pilot\n\nObjective: Enhance employee retention and optimize office space utilization by adopting a 3-2 hybrid model (Tuesday–Thursday on-site; Monday and Friday remote).\n\nRationale: Internal surveys indicate that 78% of staff value commute flexibility, while consolidating desks could reduce utility and facility overhead by 15%. Core on-site days ensure uninterrupted cross-team collaboration. We recommend a 90-day pilot evaluated against quarterly productivity and engagement metrics.",
+      "translationVi": "ĐỀ XUẤT: Thử nghiệm làm việc kết hợp 90 ngày nhằm giữ chân nhân tài và tối ưu chi phí văn phòng...",
+      "tips": "Đề xuất gửi lãnh đạo luôn cần gắn với con số tác động và lộ trình thử nghiệm đo lường được."
+    },
+    {
+      "id": "ielts-w-toeic-28",
+      "task": "Task 2",
+      "type": "Problem & Solution: Urban Traffic Congestion",
+      "bandTarget": "7.0+",
+      "prompt": "Traffic congestion in major metropolitan areas continues to worsen, harming economic productivity and air quality. What are the main causes, and what practical solutions can governments implement?",
+      "outline": [
+        "Intro: Nêu thực trạng ùn tắc đô thị và mục tiêu bài viết.",
+        "Causes: Hạ tầng công cộng chưa đồng bộ và phụ thuộc xe cá nhân.",
+        "Solutions: Đầu tư metro/xe buýt nhanh và áp dụng giờ làm việc linh hoạt.",
+        "Conclusion: Kết hợp hạ tầng và chính sách điều tiết giao thông."
+      ],
+      "keyVocabulary": [
+        "congestion",
+        "commuter",
+        "transit",
+        "incentivize"
+      ],
+      "modelEssay": "Severe traffic gridlock in fast-growing cities imposes heavy economic and environmental costs. This essay examines the primary drivers of urban congestion and outlines actionable remedies.\n\nTwo key causes stand out: inadequate public transit coverage and heavy reliance on private vehicles. When suburban commuters lack reliable rail or bus links, car and motorbike usage surges during peak hours. To address this, municipal authorities should expand dedicated bus lanes and integrated metro networks while incentivizing staggered office hours for large employers.\n\nUltimately, combining high-capacity public transport with smart demand management offers the most sustainable path forward.",
+      "translationVi": "Ùn tắc giao thông nghiêm trọng tại các đô thị lớn gây thiệt hại kinh tế và môi trường...",
+      "tips": "Đảm bảo mỗi nguyên nhân nêu ra đều có giải pháp tương ứng trực tiếp."
+    },
+    {
+      "id": "ielts-w-toeic-29",
+      "task": "TOEIC Business Email",
+      "type": "Email: Apology for Billing Error",
+      "bandTarget": "7.0+",
+      "prompt": "Write a formal apology email to a corporate customer who was accidentally double-charged on their monthly invoice, explaining how the refund will be processed.",
+      "outline": [
+        "Apology: Nhận lỗi trực tiếp và xin lỗi chân thành.",
+        "Explanation: Giải thích ngắn gọn nguyên nhân kỹ thuật (lỗi đồng bộ cổng thanh toán).",
+        "Resolution: Xác nhận đã hoàn tiền và thời gian tiền về tài khoản (3–5 ngày).",
+        "Goodwill: Tặng voucher giảm 10% cho kỳ hóa đơn tiếp theo."
+      ],
+      "keyVocabulary": [
+        "duplicate charge",
+        "reimburse",
+        "rectify",
+        "goodwill"
+      ],
+      "modelEssay": "Subject: Apology & Immediate Refund for Duplicate Invoice #INV-8821\n\nDear Ms. Le,\n\nPlease accept our sincere apologies for the duplicate charge of $1,250 processed on Invoice #INV-8821 yesterday. A temporary payment-gateway sync error triggered the second debit.\n\nOur finance team has already issued a full refund of $1,250, which will reflect in your account within 3 to 5 business days. As a token of goodwill, we have also applied a 10% credit toward next month's billing cycle.",
+      "translationVi": "Chủ đề: Xin lỗi & Hoàn tiền ngay cho hóa đơn bị thu trùng #INV-8821...",
+      "tips": "Trong thư xin lỗi tài chính, cần nêu rõ số tiền, mã hóa đơn và thời gian hoàn tiền cụ thể."
+    },
+    {
+      "id": "ielts-w-toeic-30",
+      "task": "Task 2",
+      "type": "Advantage/Disadvantage: Cashless Economy",
+      "bandTarget": "7.5+",
+      "prompt": "Many countries are rapidly transitioning toward a cashless society where digital payments replace physical currency. Do the advantages of this trend outweigh the disadvantages?",
+      "outline": [
+        "Intro: Paraphrase và nêu lập trường (lợi ích vượt trội nếu bảo vệ được nhóm dễ tổn thương).",
+        "Advantages: Minh bạch tài chính, giảm chi phí in ấn tiền mặt, tiện lợi.",
+        "Disadvantages: Rủi ro an ninh mạng và gạt bỏ người cao tuổi/vùng sâu.",
+        "Conclusion: Khẳng định lợi ích lớn hơn khi đi kèm giáo dục số."
+      ],
+      "keyVocabulary": [
+        "cashless",
+        "transparency",
+        "digital divide",
+        "vulnerability"
+      ],
+      "modelEssay": "Digital wallets and contactless cards are steadily displacing banknotes across global commerce. Although cybersecurity threats and financial exclusion pose valid concerns, the overall benefits of a cashless economy are substantially greater.\n\nElectronic transactions reduce cash-handling costs, curb tax evasion through transparent audit trails, and speed up checkout times. Conversely, system outages or online fraud can disrupt daily trade, and elderly citizens without smartphones risk being marginalized. Nevertheless, governments can mitigate these drawbacks through offline fallback payment standards and digital literacy initiatives.\n\nIn summary, the efficiency and transparency of digital payments outweigh the manageable risks.",
+      "translationVi": "Ví điện tử và thẻ không tiếp xúc đang dần thay thế tiền mặt trong thương mại toàn cầu...",
+      "tips": "Với dạng Outweigh, hãy nêu rõ bên nào nặng hơn ngay từ mở bài và xuyên suốt kết bài."
+    },
+    {
+      "id": "ielts-w-toeic-31",
+      "task": "TOEIC Business Email",
+      "type": "Email: Request for Product Quotation (RFQ)",
+      "bandTarget": "7.0+",
+      "prompt": "Write an email to a packaging supplier requesting a detailed price quotation for 50,000 eco-friendly corrugated shipping boxes, including lead time and bulk discounts.",
+      "outline": [
+        "Introduction: Giới thiệu công ty và nhu cầu đặt hàng.",
+        "Specifications: Số lượng 50.000 hộp, chất liệu tái chế, kích thước chuẩn.",
+        "Questions: Hỏi đơn giá theo bậc số lượng, thời gian giao hàng và phí khuôn in.",
+        "Deadline: Hạn nhận báo giá trước thứ Sáu."
+      ],
+      "keyVocabulary": [
+        "quotation",
+        "specification",
+        "lead time",
+        "volume discount"
+      ],
+      "modelEssay": "Subject: Request for Quotation: 50,000 Eco-Friendly Corrugated Boxes\n\nDear Sales Team,\n\nWe are sourcing a reliable supplier for 50,000 recyclable corrugated shipping boxes (40x30x25 cm) with two-color logo printing for our upcoming Q3 product launch.\n\nCould you please send a formal quotation detailing unit pricing across 25,000 and 50,000 tiers, tooling fees, estimated production lead time, and payment terms? We would appreciate receiving your quote by Friday, May 12.",
+      "translationVi": "Chủ đề: Yêu cầu báo giá: 50.000 hộp carton thân thiện môi trường...",
+      "tips": "Liệt kê rõ quy cách kỹ thuật và điều kiện thương mại để nhận báo giá chính xác ngay lần đầu."
+    },
+    {
+      "id": "ielts-w-toeic-32",
+      "task": "TOEIC Business Memo",
+      "type": "Memo: Office Energy-Saving Initiative",
+      "bandTarget": "6.5+",
+      "prompt": "Write an internal memo encouraging employees to participate in a new workplace sustainability program aimed at reducing electricity and paper consumption by 20%.",
+      "outline": [
+        "Goal: Mục tiêu giảm 20% điện và giấy in trong 6 tháng.",
+        "Practical Steps: Tắt màn hình khi ra về, in hai mặt mặc định, dùng bình nước cá nhân.",
+        "Tracking: Bảng theo dõi hàng tháng tại sảnh."
+      ],
+      "keyVocabulary": [
+        "sustainability",
+        "consumption",
+        "default setting",
+        "initiative"
+      ],
+      "modelEssay": "MEMORANDUM\nTo: All Office Personnel\nFrom: Facilities & ESG Committee\nSubject: Green Office 20% Reduction Challenge\n\nStarting next Monday, we are launching a six-month initiative to cut office electricity and paper usage by 20%. Simple daily habits make a major impact: power down monitors before leaving, use double-sided printing by default, and switch to digital sign-offs whenever possible.\n\nMonthly progress dashboards will be posted in the main lobby. Thank you for helping us build a greener workplace.",
+      "translationVi": "BẢN GHI NHỚ: Phát động chiến dịch Văn phòng Xanh giảm 20% điện và giấy trong 6 tháng...",
+      "tips": "Đưa ra các hành động cụ thể, dễ làm ngay lập tức."
+    },
+    {
+      "id": "ielts-w-toeic-33",
+      "task": "Task 2",
+      "type": "Opinion: Corporate Social Responsibility (ESG)",
+      "bandTarget": "7.5+",
+      "prompt": "Some people believe that a company's sole responsibility is to maximize profits for shareholders, whereas others argue businesses must prioritize environmental and social goals. What is your opinion?",
+      "outline": [
+        "Intro: Nêu quan điểm cân bằng (lợi nhuận bền vững gắn liền với trách nhiệm ESG).",
+        "Body 1: Lợi nhuận là điều kiện tồn tại để trả lương và đầu tư.",
+        "Body 2: Bỏ qua môi trường và xã hội gây rủi ro pháp lý, mất niềm tin khách hàng.",
+        "Conclusion: ESG và lợi nhuận bổ trợ cho nhau trong dài hạn."
+      ],
+      "keyVocabulary": [
+        "shareholder",
+        "stakeholder",
+        "long-term viability",
+        "accountability"
+      ],
+      "modelEssay": "Whether corporations owe duties strictly to shareholders or to society at large remains a central debate in modern economics. In my view, long-term profitability and environmental stewardship are mutually reinforcing rather than mutually exclusive.\n\nAdmittedly, generating healthy financial returns is essential for paying wages, funding innovation, and surviving downturns. However, firms that ignore carbon emissions or fair labor practices increasingly face regulatory fines, supply chain disruptions, and consumer boycotts. Conversely, companies investing in clean energy and workforce well-being often attract loyal talent and lower-cost capital.\n\nTherefore, integrating ESG principles into core strategy is the most prudent route to durable corporate value.",
+      "translationVi": "Việc doanh nghiệp chỉ có trách nhiệm tối đa hóa lợi nhuận hay phải ưu tiên mục tiêu xã hội vẫn là tranh luận trọng tâm...",
+      "tips": "Phân biệt rõ 'shareholder' (cổ đông) và 'stakeholder' (các bên liên quan) để ghi điểm từ vựng."
+    },
+    {
+      "id": "ielts-w-toeic-34",
+      "task": "TOEIC Business Email",
+      "type": "Email: Post-Interview Follow-Up & Offer",
+      "bandTarget": "7.0+",
+      "prompt": "Write a formal job offer email to a successful candidate for a Senior Data Analyst position, specifying start date, compensation package, and acceptance deadline.",
+      "outline": [
+        "Offer: Chúc mừng và chính thức mời nhận việc.",
+        "Terms: Vị trí, ngày bắt đầu dự kiến, mức lương và phúc lợi chính.",
+        "Next Steps: Ký thư mời điện tử trước ngày quy định."
+      ],
+      "keyVocabulary": [
+        "compensation package",
+        "contingent upon",
+        "onboarding",
+        "counterpart"
+      ],
+      "modelEssay": "Subject: Job Offer: Senior Data Analyst – TechNova Vietnam\n\nDear Ms. Pham,\n\nFollowing your impressive final interview, we are delighted to offer you the position of Senior Data Analyst at TechNova Vietnam, starting August 1.\n\nYour annual base salary will be 600,000,000 VND, accompanied by a performance bonus, comprehensive health insurance, and 15 days of paid leave. Please review the attached formal offer letter and return a signed copy by July 15 to initiate your onboarding process.",
+      "translationVi": "Chủ đề: Thư mời nhận việc: Chuyên viên Phân tích Dữ liệu Cấp cao...",
+      "tips": "Thư mời nhận việc cần rõ ràng, trang trọng và nêu chính xác hạn phản hồi."
+    },
+    {
+      "id": "ielts-w-toeic-35",
+      "task": "Task 1",
+      "type": "Process: Automated Order Fulfillment",
+      "bandTarget": "7.0+",
+      "prompt": "Describe the five-stage automated e-commerce order fulfillment process from customer checkout to final doorstep delivery.",
+      "outline": [
+        "Overview: Quy trình khép kín gồm 5 bước tự động hóa cao.",
+        "Stage 1-3: Xác nhận thanh toán, robot lấy hàng tại kho và đóng gói mã vạch.",
+        "Stage 4-5: Phân loại theo tuyến giao vận và xác nhận giao hàng thành công."
+      ],
+      "keyVocabulary": [
+        "fulfillment",
+        "inventory",
+        "barcode",
+        "dispatch"
+      ],
+      "modelEssay": "The diagram outlines the five-stage automated fulfillment workflow used in modern e-commerce warehouses. Overall, the process transforms an online purchase into a delivered parcel through synchronized software and robotic handling.\n\nFirst, once a customer completes checkout, the order management system verifies payment and reserves stock. Next, autonomous warehouse robots retrieve the selected items and transport them to a packing station, where goods are boxed and labeled with tracking barcodes. Finally, automated sorters route parcels onto regional delivery vans, and drivers capture a digital signature upon doorstep handover.",
+      "translationVi": "Sơ đồ mô tả quy trình hoàn tất đơn hàng tự động 5 bước trong kho thương mại điện tử hiện đại...",
+      "tips": "Dùng từ nối trình tự (First, Next, Finally) và thể bị động hợp lý khi mô tả quy trình."
+    },
+    {
+      "id": "ielts-w-toeic-36",
+      "task": "TOEIC Business Email",
+      "type": "Email: Project Scope Change Notification",
+      "bandTarget": "7.5+",
+      "prompt": "Write an email to a client explaining that their newly requested dashboard features fall outside the original project scope and will require a timeline and budget revision.",
+      "outline": [
+        "Acknowledge: Ghi nhận yêu cầu tính năng mới của khách hàng.",
+        "Scope Gap: Giải thích tính năng này nằm ngoài hợp đồng ban đầu.",
+        "Impact: Dự kiến tăng thêm 2 tuần và chi phí bổ sung.",
+        "Options: Đề xuất giữ nguyên mốc Go-live và đưa tính năng mới vào Phase 2."
+      ],
+      "keyVocabulary": [
+        "scope creep",
+        "deliverable",
+        "addendum",
+        "phase two"
+      ],
+      "modelEssay": "Subject: Scope Assessment for Additional Analytics Features\n\nDear Mr. Hoang,\n\nThank you for sharing the new custom-reporting requirements. Our engineering lead has reviewed the specifications and confirmed that real-time ERP integration falls outside the agreed Phase 1 deliverables.\n\nAdding this module now would extend the launch date by two weeks and require a budget addendum of $3,500. Alternatively, we can keep our original launch date intact and schedule the ERP connector for Phase 2 immediately afterward. Please let us know which option you prefer.",
+      "translationVi": "Chủ đề: Đánh giá phạm vi cho các tính năng phân tích bổ sung...",
+      "tips": "Đưa ra 2 phương án rõ ràng giúp khách hàng dễ quyết định mà không cảm thấy bị từ chối."
+    },
+    {
+      "id": "ielts-w-toeic-37",
+      "task": "Task 2",
+      "type": "Opinion: Multilingual Skills in Global Business",
+      "bandTarget": "7.0+",
+      "prompt": "With real-time translation technology improving rapidly, learning foreign languages for international business is becoming unnecessary. To what extent do you agree or disagree?",
+      "outline": [
+        "Intro: Không đồng ý (công nghệ hỗ trợ giao dịch nhanh, nhưng ngoại ngữ tạo niềm tin và hiểu văn hóa).",
+        "Body 1: Vai trò của phần mềm dịch trong tài liệu kỹ thuật và hội họp cơ bản.",
+        "Body 2: Giới hạn về sắc thái văn hóa, đàm phán cấp cao và xây dựng quan hệ.",
+        "Conclusion: Khẳng định năng lực ngoại ngữ vẫn là lợi thế cạnh tranh lớn."
+      ],
+      "keyVocabulary": [
+        "nuance",
+        "rapport",
+        "indispensable",
+        "cross-cultural"
+      ],
+      "modelEssay": "Instant translation apps have made cross-border communication far more accessible, leading some to question the value of language study. However, I strongly disagree that foreign language proficiency has become obsolete in global commerce.\n\nWhile AI translators handle routine emails and technical manuals efficiently, high-stakes negotiations depend heavily on cultural nuance, humor, and personal rapport. Speaking a partner's language signals respect and prevents subtle misunderstandings that automated tools often miss. Consequently, bilingual professionals continue to command stronger trust and leadership opportunities.\n\nIn conclusion, translation technology is a useful aid, not a substitute for genuine linguistic competence.",
+      "translationVi": "Các ứng dụng dịch tức thời giúp giao tiếp xuyên biên giới dễ dàng hơn, nhưng năng lực ngoại ngữ vẫn không thể thay thế...",
+      "tips": "Thừa nhận lợi ích của công nghệ ở đoạn thân bài 1 rồi phản biện sâu ở đoạn 2."
+    },
+    {
+      "id": "ielts-w-toeic-38",
+      "task": "TOEIC Business Email",
+      "type": "Email: Quarterly Business Review (QBR) Agenda",
+      "bandTarget": "7.0+",
+      "prompt": "Write an email to a key enterprise client proposing the agenda and pre-read materials for an upcoming Quarterly Business Review meeting.",
+      "outline": [
+        "Confirmation: Xác nhận ngày giờ và link họp trực tuyến.",
+        "Agenda: 3 mục chính (KPI quý vừa qua, lộ trình sản phẩm mới, kế hoạch quý tới).",
+        "Pre-read: Đính kèm báo cáo hiệu suất để khách hàng xem trước."
+      ],
+      "keyVocabulary": [
+        "agenda",
+        "benchmark",
+        "roadmap",
+        "actionable"
+      ],
+      "modelEssay": "Subject: Agenda & Pre-Read: Q3 Business Review – Thursday, 10:00 AM\n\nDear Ms. Vu,\n\nWe look forward to hosting your team for our Q3 Business Review this Thursday at 10:00 AM via the calendar link provided. To make the 45-minute session as productive as possible, we propose covering three items: (1) Q3 usage benchmarks, (2) upcoming Q4 feature roadmap, and (3) support ticket optimization.\n\nAttached is the executive summary deck for your advance review. Please feel free to suggest additional topics ahead of the call.",
+      "translationVi": "Chủ đề: Chương trình họp & Tài liệu xem trước: Đánh giá Kinh doanh Quý 3...",
+      "tips": "Đánh số các mục chương trình họp giúp email dễ đọc lướt."
+    },
+    {
+      "id": "ielts-w-toeic-39",
+      "task": "Task 2",
+      "type": "Discussion: Specialization vs. Generalist Skills",
+      "bandTarget": "7.5+",
+      "prompt": "Some employers prefer hiring specialists with deep expertise in one field, while others value generalists who can adapt across multiple roles. Discuss both views and state your preference.",
+      "outline": [
+        "Intro: Nêu hai xu hướng tuyển dụng và quan điểm cá nhân (kết hợp T-shaped skills).",
+        "Body 1: Giá trị của chuyên gia sâu trong kỹ thuật, y tế, tài chính.",
+        "Body 2: Giá trị của người đa năng tại startup và quản lý liên phòng ban.",
+        "Conclusion: Mô hình chữ T (chuyên sâu 1 mảng, hiểu rộng nhiều mảng) là tối ưu."
+      ],
+      "keyVocabulary": [
+        "specialist",
+        "generalist",
+        "versatility",
+        "cross-functional"
+      ],
+      "modelEssay": "Organizations face an ongoing choice between recruiting narrow specialists and adaptable generalists. While both profiles bring distinct strengths, a hybrid 'T-shaped' skill set offers the greatest resilience.\n\nSpecialists drive breakthroughs in complex domains such as cybersecurity, taxation, or machine learning, where deep technical rigor prevents costly errors. Conversely, generalists thrive in fast-moving startups and cross-functional management, bridging gaps between engineering, sales, and operations. Ultimately, professionals who pair one core area of mastery with broad business literacy deliver the highest sustained value.",
+      "translationVi": "Các tổ chức luôn cân nhắc giữa việc tuyển chuyên gia sâu hay người đa năng linh hoạt...",
+      "tips": "Sử dụng khái niệm 'T-shaped' giúp bài luận mang tính học thuật và thực tiễn cao."
+    },
+    {
+      "id": "ielts-w-toeic-40",
+      "task": "TOEIC Business Email",
+      "type": "Email: Warehouse Relocation Notice",
+      "bandTarget": "7.0+",
+      "prompt": "Write an official notice to suppliers announcing that your company's central distribution warehouse is relocating to a new address next month, including cut-off dates.",
+      "outline": [
+        "Notice: Thông báo chuyển kho tổng sang địa chỉ mới từ ngày 1 tháng sau.",
+        "Cut-off Dates: Ngừng nhận hàng tại kho cũ vào ngày 27.",
+        "Instructions: Yêu cầu cập nhật địa chỉ trên vận đơn và liên hệ điều phối viên."
+      ],
+      "keyVocabulary": [
+        "relocation",
+        "cut-off date",
+        "bill of lading",
+        "dispatch"
+      ],
+      "modelEssay": "Subject: Important Notice: Distribution Warehouse Relocation Effective October 1\n\nDear Logistics Partners,\n\nPlease be advised that our central distribution hub is relocating to Lot B4, Saigon Hi-Tech Park, Thu Duc City, effective October 1. The final receiving date at our current District 7 facility will be September 27 at 4:00 PM.\n\nKindly update all bills of lading and delivery manifests for shipments arriving on or after October 1. For dock scheduling at the new site, please contact warehouse@company.com.",
+      "translationVi": "Chủ đề: Thông báo quan trọng: Di dời kho phân phối trung tâm từ ngày 1/10...",
+      "tips": "Nêu bật ngày chốt nhận hàng tại địa điểm cũ để tránh thất lạc hàng hóa."
+    },
+    {
+      "id": "ielts-w-toeic-41",
+      "task": "TOEIC Business Email",
+      "type": "Email: IT System Cutover Notice",
+      "bandTarget": "7.0+",
+      "prompt": "Write an email to all employees announcing a weekend migration of the company email server, including downtime windows and emergency support contacts.",
+      "outline": [
+        "Notice: Thời gian bảo trì từ 22:00 thứ Bảy đến 06:00 Chủ nhật.",
+        "Impact: Email gửi đến trong lúc bảo trì sẽ được xếp hàng chờ.",
+        "Preparation: Sao lưu nháp quan trọng trước 21:00 thứ Bảy.",
+        "Support: Đường dây nóng IT 24/7."
+      ],
+      "keyVocabulary": [
+        "migration",
+        "downtime",
+        "queue",
+        "cutover"
+      ],
+      "modelEssay": "Subject: Scheduled Email Server Migration This Weekend\n\nDear Team,\n\nIT Operations will migrate our corporate mail server between Saturday 10:00 PM and Sunday 6:00 AM. During this eight-hour cutover window, webmail and mobile sync will be temporarily unavailable, though incoming messages will queue safely.\n\nPlease save any unsent drafts before 9:30 PM Saturday. For urgent issues after Sunday 6:00 AM, contact the IT Help Desk at ext. 100.",
+      "translationVi": "Chủ đề: Lịch chuyển đổi máy chủ email cuối tuần này...",
+      "tips": "Nêu rõ múi giờ và hướng dẫn nhân viên việc cần làm trước giờ cắt dịch vụ."
+    },
+    {
+      "id": "ielts-w-toeic-42",
+      "task": "TOEIC Business Email",
+      "type": "Email: Declining a Sponsorship Request",
+      "bandTarget": "7.0+",
+      "prompt": "Write a polite refusal email to a local organization that requested corporate sponsorship for an upcoming charity concert, citing budget allocation.",
+      "outline": [
+        "Gratitude: Cảm ơn lời mời và ghi nhận ý nghĩa cộng đồng.",
+        "Decline: Từ chối khéo vì ngân sách tài trợ năm nay đã phân bổ hết.",
+        "Goodwill: Mời họ gửi hồ sơ sớm cho chu kỳ ngân sách năm tới."
+      ],
+      "keyVocabulary": [
+        "sponsorship",
+        "allocated",
+        "fiscal cycle",
+        "commendable"
+      ],
+      "modelEssay": "Dear Ms. Tran,\n\nThank you for inviting our company to sponsor the Autumn Youth Concert. We truly admire your organization's community impact.\n\nUnfortunately, our corporate sponsorship budget for the current fiscal year has already been fully allocated, so we are unable to participate this time. Please feel free to reach out in January when next year's funding cycle opens. We wish your event great success.",
+      "translationVi": "Kính gửi bà Trần, cảm ơn lời mời tài trợ Chương trình Hòa nhạc Thanh niên Mùa thu...",
+      "tips": "Từ chối dứt khoát nhưng vẫn giữ thiện chí cho năm tài chính tiếp theo."
+    },
+    {
+      "id": "ielts-w-toeic-43",
+      "task": "Task 2",
+      "type": "Opinion: Four-Day Workweek",
+      "bandTarget": "7.5+",
+      "prompt": "Some companies are experimenting with a four-day workweek without reducing employee pay. Do you think this model brings more benefits than drawbacks for businesses?",
+      "outline": [
+        "Intro: Giới thiệu xu hướng tuần làm việc 4 ngày và nêu quan điểm (lợi ích vượt trội ở ngành tri thức).",
+        "Body 1: Tăng tập trung, giảm kiệt sức và tiết kiệm chi phí vận hành văn phòng.",
+        "Body 2: Thách thức với ngành dịch vụ khách hàng 24/7 và sản xuất theo ca.",
+        "Conclusion: Phù hợp với doanh nghiệp văn phòng nếu thiết kế ca trực linh hoạt."
+      ],
+      "keyVocabulary": [
+        "burnout",
+        "compressed schedule",
+        "output-driven",
+        "shift coverage"
+      ],
+      "modelEssay": "A growing number of employers are piloting a four-day workweek at full salary. While operational hurdles exist in continuous-service sectors, I believe the productivity and retention benefits generally outweigh the drawbacks.\n\nShorter weeks incentivize teams to trim redundant meetings and focus on high-value deliverables, lowering burnout and absenteeism. Although retail and logistics firms still require staggered shifts to maintain seven-day coverage, structured handovers can resolve most gaps. Overall, measuring output rather than hours logged makes the four-day model a smart competitive advantage.",
+      "translationVi": "Ngày càng nhiều doanh nghiệp thử nghiệm tuần làm việc 4 ngày vẫn giữ nguyên lương...",
+      "tips": "Phân biệt rõ ngành tri thức và ngành dịch vụ vận hành liên tục để lập luận chặt chẽ."
+    },
+    {
+      "id": "ielts-w-toeic-44",
+      "task": "TOEIC Business Memo",
+      "type": "Memo: Updated Expense Reimbursement Limits",
+      "bandTarget": "7.0+",
+      "prompt": "Write an internal memo updating daily meal and hotel caps for domestic business travel, effective next month.",
+      "outline": [
+        "Summary: Điều chỉnh hạn mức ăn uống và lưu trú công tác nội địa.",
+        "Details: Bảng mức trần mới theo thành phố loại 1 và tỉnh khác.",
+        "Compliance: Yêu cầu nộp hóa đơn VAT điện tử trong 10 ngày."
+      ],
+      "keyVocabulary": [
+        "per diem",
+        "ceiling",
+        "itemized receipt",
+        "effective"
+      ],
+      "modelEssay": "MEMORANDUM\nTo: All Staff\nFrom: Finance & Accounting\nSubject: Revised Domestic Travel Expense Caps (Effective November 1)\n\nDue to updated hospitality rates, our domestic meal per diem will rise to 500,000 VND/day, and hotel caps in Hanoi and Ho Chi Minh City will increase to 2,200,000 VND/night effective November 1.\n\nPlease continue attaching itemized e-invoices within 10 business days of return via the Expense Portal.",
+      "translationVi": "BẢN GHI NHỚ: Điều chỉnh hạn mức chi phí công tác nội địa áp dụng từ 1/11...",
+      "tips": "Ghi rõ ngày hiệu lực và chứng từ bắt buộc (hóa đơn điện tử tách dòng)."
+    },
+    {
+      "id": "ielts-w-toeic-45",
+      "task": "Task 1",
+      "type": "Table: Regional E-Commerce Delivery Times",
+      "bandTarget": "7.0+",
+      "prompt": "Summarize a table comparing average parcel delivery times (in hours) and on-time rates across four metropolitan regions before and after hub automation.",
+      "outline": [
+        "Overview: Toàn bộ 4 khu vực đều giảm thời gian giao và tăng tỷ lệ đúng hẹn sau tự động hóa.",
+        "Detail 1: Khu vực phía Nam cải thiện mạnh nhất.",
+        "Detail 2: So sánh tỷ lệ đúng hẹn đạt trên 96% ở mọi vùng."
+      ],
+      "keyVocabulary": [
+        "turnaround time",
+        "on-time rate",
+        "metropolitan",
+        "automation"
+      ],
+      "modelEssay": "The table compares average delivery durations and punctuality across four urban regions before and after warehouse automation. Overall, automation reduced transit times across every region while lifting on-time performance above 96%.\n\nThe Southern hub recorded the sharpest gain, cutting average delivery from 38 hours to 21 hours. Northern and Central hubs saw similar reductions of roughly 35%, while on-time delivery climbed from an average of 88% to 97.4%.",
+      "translationVi": "Bảng số liệu so sánh thời gian giao hàng trung bình và tỷ lệ đúng hẹn trước và sau tự động hóa kho...",
+      "tips": "Nhóm các số liệu cùng xu hướng tăng/giảm để tránh liệt kê rời rạc."
+    },
+    {
+      "id": "ielts-w-toeic-46",
+      "task": "TOEIC Business Email",
+      "type": "Email: Following Up on Unpaid Invoice",
+      "bandTarget": "7.0+",
+      "prompt": "Write a firm yet courteous second reminder email regarding an invoice that is 21 days past due.",
+      "outline": [
+        "Reference: Nhắc lại số hóa đơn, ngày đến hạn và số tiền.",
+        "Action: Đề nghị thanh toán trong 5 ngày làm việc hoặc xác nhận ngày chuyển khoản.",
+        "Attachment: Đính kèm bản sao PDF hóa đơn."
+      ],
+      "keyVocabulary": [
+        "overdue",
+        "remittance",
+        "outstanding balance",
+        "prompt attention"
+      ],
+      "modelEssay": "Subject: Second Reminder: Overdue Invoice #INV-5519 ($4,800)\n\nDear Accounts Payable Team,\n\nOur records show that Invoice #INV-5519 for $4,800, originally due on September 10, remains unpaid 21 days past its due date. A duplicate PDF copy is attached for your convenience.\n\nCould you please confirm the scheduled remittance date or settle the outstanding balance within five business days? If payment has already been dispatched, kindly share the transfer reference.",
+      "translationVi": "Chủ đề: Nhắc lần 2: Hóa đơn quá hạn #INV-5519 ($4,800)...",
+      "tips": "Luôn chừa đường lùi lịch sự ('Nếu quý vị đã thanh toán, vui lòng gửi mã giao dịch')."
+    },
+    {
+      "id": "ielts-w-toeic-47",
+      "task": "Task 2",
+      "type": "Problem & Solution: E-Waste from Rapid Tech Upgrades",
+      "bandTarget": "7.5+",
+      "prompt": "Electronic waste is growing rapidly as consumers and businesses replace devices every few years. What problems does this cause, and how can manufacturers and governments address it?",
+      "outline": [
+        "Intro: Thực trạng rác thải điện tử tăng nhanh.",
+        "Problems: Ô nhiễm kim loại nặng và lãng phí đất hiếm.",
+        "Solutions: Luật quyền tự sửa chữa (Right to Repair) và chương trình thu hồi tái chế của hãng.",
+        "Conclusion: Kết hợp chính sách và thiết kế mô-đun."
+      ],
+      "keyVocabulary": [
+        "e-waste",
+        "toxic leachate",
+        "modular design",
+        "extended producer responsibility"
+      ],
+      "modelEssay": "Shortened product lifecycles have made electronic waste one of the fastest-growing environmental hazards. This essay examines its primary impacts and practical policy remedies.\n\nDiscarded batteries and circuit boards leach heavy metals into groundwater while wasting scarce rare-earth minerals. To reverse this trend, governments should mandate Right-to-Repair standards requiring replaceable batteries, while requiring manufacturers to fund certified take-back recycling hubs. Together, modular design and producer accountability can close the material loop.",
+      "translationVi": "Vòng đời sản phẩm rút ngắn khiến rác thải điện tử trở thành mối nguy môi trường tăng nhanh nhất...",
+      "tips": "Dùng thuật ngữ chuyên ngành chính xác như 'Right-to-Repair', 'modular design'."
+    },
+    {
+      "id": "ielts-w-toeic-48",
+      "task": "TOEIC Business Email",
+      "type": "Email: Requesting Customer Testimonial / Case Study",
+      "bandTarget": "7.0+",
+      "prompt": "Write an email to a satisfied enterprise client asking if they would participate in a brief written case study highlighting their 30% productivity gain.",
+      "outline": [
+        "Appreciation: Chúc mừng kết quả tăng 30% năng suất của khách hàng.",
+        "Ask: Mời tham gia bài viết Case Study ngắn (chỉ mất 15 phút phỏng vấn).",
+        "Benefit: Gắn link thương hiệu khách hàng và gửi bản duyệt trước khi đăng."
+      ],
+      "keyVocabulary": [
+        "case study",
+        "testimonial",
+        "editorial approval",
+        "benchmark"
+      ],
+      "modelEssay": "Dear Mr. Dang,\n\nWe were thrilled to hear during your Q3 review that our workflow suite helped your team cut report preparation time by 30%.\n\nWould you be open to featuring this success in a brief two-page case study on our website? It would require only a 15-minute phone interview, and your team would retain full editorial approval before publication. Let me know if next Tuesday works for a quick chat.",
+      "translationVi": "Kính gửi ông Đặng, chúng tôi rất vui khi nghe đội ngũ của ông giảm 30% thời gian lập báo cáo...",
+      "tips": "Nhấn mạnh sự tiện lợi (chỉ 15 phút) và quyền duyệt bài trước khi xuất bản."
+    },
+    {
+      "id": "ielts-w-toeic-49",
+      "task": "TOEIC Business Proposal",
+      "type": "Proposal: Automated Customer Chatbot Integration",
+      "bandTarget": "7.5+",
+      "prompt": "Write a short proposal to the Customer Service Director recommending an AI FAQ chatbot to handle tier-1 order-tracking inquiries.",
+      "outline": [
+        "Problem: 62% ticket hiện tại chỉ là hỏi mã vận đơn và giờ mở cửa.",
+        "Solution: Triển khai chatbot xử lý câu hỏi tầng 1, chuyển ca khó cho nhân viên.",
+        "ROI: Giảm thời gian chờ từ 12 phút xuống dưới 30 giây."
+      ],
+      "keyVocabulary": [
+        "tier-one inquiry",
+        "escalation",
+        "deflection rate",
+        "latency"
+      ],
+      "modelEssay": "PROPOSAL: Tier-1 Order-Tracking Chatbot\n\nBackground: Over 60% of incoming support chats ask repetitive shipment-status questions, creating a 12-minute queue during peak hours.\n\nRecommendation: Deploy an integrated FAQ chatbot connected to our courier API to resolve basic tracking requests instantly and route complex billing issues to live agents. Industry benchmarks suggest a 40% ticket deflection rate within 60 days.",
+      "translationVi": "ĐỀ XUẤT: Triển khai Chatbot tự động cho câu hỏi tra cứu đơn hàng tầng 1...",
+      "tips": "Chỉ rõ cơ chế chuyển tiếp (escalation) sang nhân viên thật để tránh gây ức chế cho khách."
+    },
+    {
+      "id": "ielts-w-toeic-50",
+      "task": "Task 2",
+      "type": "Discussion: Global Supply Chains vs. Local Manufacturing",
+      "bandTarget": "7.5+",
+      "prompt": "Some economists advocate bringing manufacturing back to domestic markets to avoid global disruptions, while others argue international supply chains keep prices affordable. Discuss both views.",
+      "outline": [
+        "Intro: Nêu tranh luận giữa nội địa hóa (reshoring) và chuỗi cung ứng toàn cầu.",
+        "Body 1: Lợi ích của sản xuất nội địa (giảm rủi ro đứt gãy, kiểm soát chất lượng).",
+        "Body 2: Lợi thế chi phí và chuyên môn hóa của chuỗi cung ứng toàn cầu.",
+        "Conclusion: Chiến lược 'China+1' hoặc chuỗi cung ứng đa cực cân bằng nhất."
+      ],
+      "keyVocabulary": [
+        "reshoring",
+        "comparative advantage",
+        "vulnerability",
+        "diversification"
+      ],
+      "modelEssay": "Recent shipping shocks have prompted debate over whether nations should prioritize domestic manufacturing or preserve globalized supply networks. Both strategies carry clear economic trade-offs.\n\nReshoring critical goods shields industries from port closures and geopolitical tariffs while shortening lead times. Conversely, global sourcing leverages comparative advantage and economies of scale, keeping consumer prices competitive. Consequently, a diversified 'multi-hub' sourcing model offers the best balance between resilience and affordability.",
+      "translationVi": "Những cú sốc vận tải gần đây làm dấy lên tranh luận giữa đưa sản xuất về nước và giữ chuỗi cung ứng toàn cầu...",
+      "tips": "Trình bày cân bằng cả hai mặt trước khi đưa ra giải pháp dung hòa."
+    },
+    {
+      "id": "ielts-w-toeic-51",
+      "task": "TOEIC Business Email",
+      "type": "Email: Confirming Workshop Logistics & Materials",
+      "bandTarget": "6.5+",
+      "prompt": "Write a confirmation email to 30 registered participants for a weekend Excel & Power BI workshop, sharing room location, Wi-Fi info, and pre-installed software links.",
+      "outline": [
+        "Welcome: Xác nhận suất tham dự.",
+        "Logistics: Địa điểm, giờ đón khách và ăn nhẹ.",
+        "Checklist: Mang laptop đã cài sẵn Power BI Desktop."
+      ],
+      "keyVocabulary": [
+        "prerequisite",
+        "refreshments",
+        "check-in",
+        "venue"
+      ],
+      "modelEssay": "Subject: Confirmed: Data Analytics Workshop – Saturday, 9:00 AM\n\nDear Participant,\n\nWe are excited to welcome you to our Excel & Power BI Workshop this Saturday at Room 302, Innovation Hub. Check-in and light refreshments open at 8:30 AM.\n\nPlease bring a fully charged laptop with Power BI Desktop pre-installed using the link below. Sample datasets will be shared via Wi-Fi at the start of the session.",
+      "translationVi": "Chủ đề: Xác nhận tham dự Hội thảo Phân tích Dữ liệu – Thứ Bảy 9:00 sáng...",
+      "tips": "Gửi kèm yêu cầu chuẩn bị phần mềm trước để không mất thời gian đầu giờ."
+    },
+    {
+      "id": "ielts-w-toeic-52",
+      "task": "TOEIC Business Email",
+      "type": "Email: Product Recall & Safety Replacement",
+      "bandTarget": "7.5+",
+      "prompt": "Write an urgent, transparent notice to retail distributors regarding a voluntary recall of one defective batch of smart power strips.",
+      "outline": [
+        "Action: Yêu cầu ngừng bán ngay lập tức lô hàng mã #Batch-09X.",
+        "Reason: Phát hiện lỗi cầu chì nhiệt ở 0.2% sản phẩm.",
+        "Remedy: Hãng thu hồi miễn phí và đổi mới 1-đổi-1 trong 7 ngày."
+      ],
+      "keyVocabulary": [
+        "voluntary recall",
+        "serial batch",
+        "precautionary",
+        "quarantine"
+      ],
+      "modelEssay": "Subject: URGENT: Precautionary Recall & Replacement for Batch #09X Power Strips\n\nDear Retail Partners,\n\nOut of an abundance of caution, we are initiating a voluntary recall of Smart Power Strip Model S400 (Batch #09X only) due to a potential thermal-fuse defect.\n\nPlease remove any remaining #09X units from display immediately and quarantine them in your stockroom. Our logistics team will collect all affected inventory this week and issue 100% replacement stock plus handling credits.",
+      "translationVi": "Chủ đề: KHẨN: Thu hồi phòng ngừa & Đổi mới lô ổ cắm thông minh #09X...",
+      "tips": "Trong thư thu hồi sản phẩm, phải nêu chính xác mã lô (Batch) để không gây hoang mang cho các lô khác."
+    },
+    {
+      "id": "ielts-w-toeic-53",
+      "task": "Task 2",
+      "type": "Opinion: Mandatory Financial Literacy in High School",
+      "bandTarget": "7.0+",
+      "prompt": "Personal finance management—such as budgeting, taxes, and compound interest—should be a mandatory subject in all secondary schools. To what extent do you agree?",
+      "outline": [
+        "Intro: Hoàn toàn đồng ý.",
+        "Body 1: Giúp học sinh tránh bẫy nợ thẻ tín dụng và lừa đảo tài chính.",
+        "Body 2: Tạo thói quen tiết kiệm, đầu tư sớm cho tương lai.",
+        "Conclusion: Khẳng định đây là kỹ năng sống thiết yếu ngang bằng toán học."
+      ],
+      "keyVocabulary": [
+        "financial literacy",
+        "compound interest",
+        "indebtedness",
+        "curriculum"
+      ],
+      "modelEssay": "Although secondary schools teach advanced algebra, many graduates enter adulthood unprepared to manage a paycheck or read a loan contract. I strongly agree that personal finance should be compulsory nationwide.\n\nEarly instruction in budgeting, credit scores, and compound interest equips young adults to avoid predatory debt and online scams. Moreover, understanding basic taxation and retirement savings fosters long-term financial independence. Integrating practical money management into high school curricula yields lifelong economic benefits.",
+      "translationVi": "Dù trường phổ thông dạy đại số nâng cao, nhiều học sinh tốt nghiệp vẫn lúng túng khi quản lý tài chính cá nhân...",
+      "tips": "Đưa ví dụ cụ thể (lãi kép, thẻ tín dụng, thuế) để bài luận thuyết phục hơn."
+    },
+    {
+      "id": "ielts-w-toeic-54",
+      "task": "TOEIC Business Memo",
+      "type": "Memo: Clean-Desk & Data Privacy Policy",
+      "bandTarget": "7.0+",
+      "prompt": "Write a memo reminding employees to lock screens when stepping away and clear confidential printouts from desks at the end of each shift.",
+      "outline": [
+        "Policy: Chính sách bàn làm việc sạch (Clean-Desk) chuẩn ISO 27001.",
+        "Rules: Khóa màn hình (Win+L), hủy giấy tờ có dữ liệu khách hàng.",
+        "Audit: Kiểm tra ngẫu nhiên vào cuối tuần."
+      ],
+      "keyVocabulary": [
+        "clean-desk policy",
+        "unattended",
+        "shredder",
+        "compliance"
+      ],
+      "modelEssay": "MEMORANDUM\nTo: All Office Staff\nFrom: Data Protection Officer\nSubject: Clean-Desk & Screen-Lock Reminder\n\nAs part of our annual ISO 27001 readiness review, please lock your computer screen whenever stepping away and store or shred any printed documents containing customer data before leaving for the day.\n\nPeriodic walk-through checks will begin next Monday. Thank you for safeguarding client trust.",
+      "translationVi": "BẢN GHI NHỚ: Nhắc nhở tuân thủ chính sách Bàn làm việc sạch và Khóa màn hình...",
+      "tips": "Gắn lý do với tiêu chuẩn bảo mật (ISO 27001) để nhân viên thấy rõ tầm quan trọng."
+    },
+    {
+      "id": "ielts-w-toeic-55",
+      "task": "Task 1",
+      "type": "Bar Chart: Employee Training Hours by Department",
+      "bandTarget": "7.0+",
+      "prompt": "Describe a bar chart comparing average annual training hours per employee across IT, Sales, Finance, and Operations in 2023 and 2025.",
+      "outline": [
+        "Overview: Tổng giờ đào tạo tăng ở tất cả phòng ban, riêng IT dẫn đầu cả hai năm.",
+        "Detail 1: IT tăng từ 42 lên 64 giờ nhờ chương trình AI.",
+        "Detail 2: Operations tăng gấp đôi từ 18 lên 36 giờ."
+      ],
+      "keyVocabulary": [
+        "upskilling",
+        "outstrip",
+        "twofold",
+        "across the board"
+      ],
+      "modelEssay": "The bar chart compares average annual staff training hours across four departments in 2023 and 2025. Overall, training investment rose across the board, with IT consistently recording the highest figures.\n\nIn 2023, IT staff averaged 42 training hours, climbing to 64 hours in 2025 following cloud and AI bootcamps. Operations posted the fastest relative growth, doubling from 18 to 36 hours, while Sales and Finance increased modestly by 6 to 8 hours each.",
+      "translationVi": "Biểu đồ cột so sánh số giờ đào tạo trung bình mỗi nhân viên qua 4 phòng ban năm 2023 và 2025...",
+      "tips": "Kết hợp so sánh mức tăng tuyệt đối (giờ) và tốc độ tăng tương đối (gấp đôi)."
+    },
+    {
+      "id": "ielts-w-toeic-56",
+      "task": "TOEIC Business Email",
+      "type": "Email: Negotiating Extended Payment Terms",
+      "bandTarget": "7.5+",
+      "prompt": "Write an email to a key raw-material supplier requesting to extend payment terms from Net 30 to Net 60 in exchange for a committed annual volume increase.",
+      "outline": [
+        "Context: Hợp tác tốt đẹp suốt 4 năm qua.",
+        "Proposal: Tăng sản lượng đặt hàng năm tới thêm 25%.",
+        "Ask: Đề nghị điều chỉnh điều khoản thanh toán từ Net 30 lên Net 60."
+      ],
+      "keyVocabulary": [
+        "net terms",
+        "working capital",
+        "volume commitment",
+        "mutually beneficial"
+      ],
+      "modelEssay": "Dear Mr. Choi,\n\nThank you for your consistent supply quality over the past four years. As we finalize our 2027 production plan, we are prepared to increase our annual resin commitment with your firm by 25%.\n\nTo align this higher volume with our working capital cycle, we would like to propose adjusting payment terms from Net 30 to Net 60 starting Q1. Please let us know if we can discuss this mutually beneficial update this week.",
+      "translationVi": "Kính gửi ông Choi, cảm ơn chất lượng cung ứng ổn định suốt 4 năm qua...",
+      "tips": "Trong đàm phán điều khoản thanh toán, luôn đưa ra lợi ích đối ứng (tăng cam kết sản lượng)."
+    },
+    {
+      "id": "ielts-w-toeic-57",
+      "task": "Task 2",
+      "type": "Advantage/Disadvantage: Influencer Marketing for B2B",
+      "bandTarget": "7.0+",
+      "prompt": "Many businesses now allocate large marketing budgets to social media influencers rather than traditional print or TV ads. Discuss the advantages and disadvantages of this shift.",
+      "outline": [
+        "Intro: Xu hướng chuyển ngân sách sang người có ảnh hưởng (KOL/KOC).",
+        "Advantages: Nhắm đúng tệp khách hàng ngách, đo lường chuyển đổi trực tiếp.",
+        "Disadvantages: Rủi ro khủng hoảng hình ảnh cá nhân của KOL và lượt tương tác ảo.",
+        "Conclusion: Cần kết hợp thẩm định dữ liệu thật để giảm rủi ro."
+      ],
+      "keyVocabulary": [
+        "endorsement",
+        "authenticity",
+        "reputational risk",
+        "return on ad spend"
+      ],
+      "modelEssay": "Brands across industries are redirecting advertising spend from broadcast media toward digital creators. While influencer partnerships offer superior targeting and measurable engagement, they also introduce brand-safety risks.\n\nCreators often command high niche credibility, driving stronger click-through rates than banner ads. However, relying on individual personalities exposes companies to sudden PR scandals or inflated follower metrics. Vetting partners with verified conversion data helps capture the upside while limiting exposure.",
+      "translationVi": "Nhiều doanh nghiệp đang chuyển ngân sách quảng cáo từ báo đài truyền thống sang người ảnh hưởng trên mạng xã hội...",
+      "tips": "Dùng từ vựng marketing chuẩn như 'brand-safety', 'niche credibility', 'click-through rates'."
+    },
+    {
+      "id": "ielts-w-toeic-58",
+      "task": "TOEIC Business Email",
+      "type": "Email: Handover Note Before Annual Leave",
+      "bandTarget": "6.5+",
+      "prompt": "Write a clear handover email to your team lead before taking a 5-day annual leave, listing ongoing tasks, statuses, and backup contacts.",
+      "outline": [
+        "Dates: Thời gian nghỉ phép và ngày quay lại.",
+        "Status Table: 3 đầu việc đang chạy và người phụ trách thay.",
+        "Emergency: Chỉ liên hệ điện thoại khi có sự cố khẩn cấp."
+      ],
+      "keyVocabulary": [
+        "handover",
+        "point of contact",
+        "pending approval",
+        "out of office"
+      ],
+      "modelEssay": "Subject: Leave Handover Notes (Oct 14–18) – Minh Nguyen\n\nHi Linh,\n\nAhead of my leave from October 14 to 18 (returning October 21), here is the handover summary:\n1. Q3 Vendor Audit: Final draft sent; Hoa is covering follow-up questions.\n2. Client X Renewal: Waiting on Legal sign-off; Tuan will route the PDF once approved.\n3. Weekly KPI Sheet: Automated template is ready for Friday export.\n\nI will have limited email access but can be reached by phone for urgent matters.",
+      "translationVi": "Chủ đề: Bàn giao công việc nghỉ phép (14–18/10) – Minh Nguyễn...",
+      "tips": "Ghi rõ tên người thay thế (backup) cho từng đầu việc cụ thể."
+    },
+    {
+      "id": "ielts-w-toeic-59",
+      "task": "Task 2",
+      "type": "Opinion: Green Spaces in Business Districts",
+      "bandTarget": "7.0+",
+      "prompt": "Urban planners should require every new commercial office tower to include public green spaces or rooftop gardens. To what extent do you agree?",
+      "outline": [
+        "Intro: Đồng ý hoàn toàn.",
+        "Body 1: Giảm hiệu ứng đảo nhiệt đô thị và cải thiện sức khỏe tinh thần nhân viên.",
+        "Body 2: Tăng giá trị bất động sản và thu hút doanh nghiệp theo đuổi chuẩn ESG.",
+        "Conclusion: Lợi ích môi trường và thương mại song hành."
+      ],
+      "keyVocabulary": [
+        "urban heat island",
+        "biophilic design",
+        "well-being",
+        "mandate"
+      ],
+      "modelEssay": "Dense glass office districts often trap heat and offer workers little respite from concrete surroundings. I firmly agree that municipal codes should require public greenery or sky gardens in all new commercial towers.\n\nVegetation lowers ambient street temperatures, absorbs stormwater runoff, and reduces employee stress during midday breaks. Far from being a pure cost, biophilic buildings command higher occupancy rates from ESG-conscious tenants. Green mandates therefore benefit both public health and long-term property value.",
+      "translationVi": "Các khu văn phòng kính dày đặc thường tích nhiệt và thiếu không gian thư giãn cho người lao động...",
+      "tips": "Kết hợp góc nhìn môi trường (đảo nhiệt, thoát nước) với góc nhìn kinh tế (tỷ lệ lấp đầy)."
+    },
+    {
+      "id": "ielts-w-toeic-60",
+      "task": "TOEIC Business Email",
+      "type": "Email: Apology for Delayed Shipment & Partial Air Freight",
+      "bandTarget": "7.5+",
+      "prompt": "Write an email to an international buyer apologizing for a 5-day ocean freight delay and offering to air-freight 20% of urgent units at your company's expense.",
+      "outline": [
+        "Issue: Tàu bị chậm 5 ngày do tắc nghẽn cảng trung chuyển.",
+        "Proactive Fix: Tự chi trả cước hàng không gửi gấp 20% lượng hàng trước.",
+        "Tracking: Cung cấp mã vận đơn hàng không ngay trong ngày."
+      ],
+      "keyVocabulary": [
+        "transshipment",
+        "expedite",
+        "at our expense",
+        "contingency"
+      ],
+      "modelEssay": "Subject: Shipment Update & Expedited Air-Freight Solution – PO #7732\n\nDear Mr. Weber,\n\nWe regret to inform you that vessel congestion at the transshipment port has delayed our sea container for PO #7732 by five days, shifting arrival to November 19.\n\nTo protect your store launch schedule, we are air-freighting 20% of the most urgent SKUs tomorrow at our own expense, arriving this Friday. I will email the airway bill number as soon as the flight departs.",
+      "translationVi": "Chủ đề: Cập nhật lô hàng & Giải pháp gửi gấp đường hàng không – PO #7732...",
+      "tips": "Chủ động đưa giải pháp giảm thiệt hại trước khi khách hàng phải hỏi."
+    },
+    {
+      "id": "ielts-w-toeic-61",
+      "task": "TOEIC Business Email",
+      "type": "Email: Requesting Cloud Security Questionnaire",
+      "bandTarget": "7.0+",
+      "prompt": "Write an email to a prospective SaaS vendor requesting completion of your company's 40-item IT security and GDPR compliance questionnaire prior to contract review.",
+      "outline": [
+        "Purpose: Đề nghị hoàn thành bảng câu hỏi bảo mật trước khi ký hợp đồng.",
+        "Scope: Kiểm tra mã hóa dữ liệu, sao lưu và quyền truy cập.",
+        "Deadline: Nộp lại trước thứ Tư tuần sau."
+      ],
+      "keyVocabulary": [
+        "compliance",
+        "encryption",
+        "questionnaire",
+        "procurement"
+      ],
+      "modelEssay": "Subject: Security & Compliance Questionnaire – Vendor Onboarding\n\nDear Enterprise Sales Team,\n\nBefore our Legal and IT teams finalize the service agreement, all SaaS providers must complete the attached 40-item Security & Privacy Questionnaire.\n\nPlease have your security lead fill in the encryption, backup, and access-control sections and return it by next Wednesday. Let us know if you already hold an active SOC 2 Type II report.",
+      "translationVi": "Chủ đề: Bảng câu hỏi Bảo mật & Tuân thủ – Tiếp nhận Nhà cung cấp...",
+      "tips": "Hỏi thêm chứng chỉ SOC 2 hoặc ISO 27001 để rút ngắn thời gian thẩm định."
+    },
+    {
+      "id": "ielts-w-toeic-62",
+      "task": "TOEIC Business Memo",
+      "type": "Memo: Annual Performance Review Timeline",
+      "bandTarget": "7.0+",
+      "prompt": "Write an internal HR memo outlining the three-step schedule for annual performance appraisals (self-review, manager evaluation, and calibration meetings).",
+      "outline": [
+        "Stage 1: Tự đánh giá của nhân viên (1–10/12).",
+        "Stage 2: Quản lý nhận xét (11–20/12).",
+        "Stage 3: Họp hiệu chuẩn và phản hồi trực tiếp (21–30/12)."
+      ],
+      "keyVocabulary": [
+        "appraisal",
+        "calibration",
+        "self-assessment",
+        "milestone"
+      ],
+      "modelEssay": "MEMORANDUM\nTo: All Staff & People Managers\nFrom: Human Resources\nSubject: 2026 Annual Performance Review Schedule\n\nOur annual review cycle opens December 1. Employees should submit self-assessments in the HR portal by December 10, followed by manager evaluations through December 20. Calibration sessions will conclude December 30, with 1-on-1 feedback meetings held in early January.",
+      "translationVi": "BẢN GHI NHỚ: Lịch trình Đánh giá Năng lực Thường niên 2026...",
+      "tips": "Chia rõ từng mốc thời gian cho nhân viên và quản lý để dễ theo dõi."
+    },
+    {
+      "id": "ielts-w-toeic-63",
+      "task": "Task 2",
+      "type": "Opinion: Remote Onboarding for New Graduates",
+      "bandTarget": "7.5+",
+      "prompt": "Many companies now onboard recent university graduates fully remotely. Do you think the benefits of remote onboarding outweigh the drawbacks for young professionals?",
+      "outline": [
+        "Intro: Nêu quan điểm (bất lợi lớn hơn nếu thiếu kèm cặp trực tiếp giai đoạn đầu).",
+        "Body 1: Lợi ích linh hoạt địa lý và tài liệu số hóa.",
+        "Body 2: Khó khăn trong học hỏi ngầm, kết nối văn hóa và phản hồi nhanh.",
+        "Conclusion: Mô hình kết hợp (hybrid onboarding) hiệu quả nhất cho người mới."
+      ],
+      "keyVocabulary": [
+        "mentorship",
+        "tacit knowledge",
+        "isolation",
+        "hybrid model"
+      ],
+      "modelEssay": "Virtual onboarding allows firms to hire graduates regardless of city, yet I believe purely remote entry hurts early career growth more than it helps.\n\nWhile recorded modules standardize policy training, new graduates rely heavily on informal observation and spontaneous desk-side coaching to learn workplace norms. Prolonged isolation often slows confidence building. Therefore, a hybrid onboarding model combining in-person mentoring during the first month with remote flexibility later is far more effective.",
+      "translationVi": "Việc hội nhập hoàn toàn từ xa giúp tuyển dụng không giới hạn địa lý, nhưng lại làm chậm quá trình học hỏi của sinh viên mới ra trường...",
+      "tips": "Sử dụng cụm 'tacit knowledge' (kiến thức ngầm định) để nâng band từ vựng."
+    },
+    {
+      "id": "ielts-w-toeic-64",
+      "task": "TOEIC Business Email",
+      "type": "Email: Confirming Exhibition Booth Specifications",
+      "bandTarget": "6.5+",
+      "prompt": "Write an email to a trade show organizer confirming booth dimensions, electrical outlets, and badge pickup for four staff members.",
+      "outline": [
+        "Booth Info: Xác nhận gian hàng số B14, kích thước 3x3m.",
+        "Utilities: Yêu cầu 2 ổ cắm 220V và kết nối LAN có dây.",
+        "Badges: Đăng ký 4 thẻ nhân sự triển lãm."
+      ],
+      "keyVocabulary": [
+        "exhibition",
+        "booth",
+        "utility",
+        "credentials"
+      ],
+      "modelEssay": "Subject: Booth #B14 Confirmation & Utility Request – TechExpo 2026\n\nDear Exhibitor Services,\n\nWe are writing to confirm our 3m x 3m corner booth (#B14) for TechExpo 2026. Please equip the space with two 220V power drops and one wired Ethernet line.\n\nAdditionally, we will require four exhibitor badges for our team arriving on Thursday afternoon for setup. Kindly confirm total utility fees.",
+      "translationVi": "Chủ đề: Xác nhận gian hàng #B14 & Yêu cầu điện mạng – TechExpo 2026...",
+      "tips": "Liệt kê thông số kỹ thuật rõ ràng để tránh thiếu thiết bị ngày dựng gian hàng."
+    },
+    {
+      "id": "ielts-w-toeic-65",
+      "task": "Task 1",
+      "type": "Line Graph: Monthly SaaS Churn vs. Retention",
+      "bandTarget": "7.0+",
+      "prompt": "Summarize a line graph showing monthly customer churn dropping from 6.5% to 2.1% over 12 months following the introduction of guided onboarding.",
+      "outline": [
+        "Overview: Tỷ lệ rời bỏ giảm mạnh và ổn định sau khi triển khai hướng dẫn trực tiếp.",
+        "Detail 1: Giai đoạn tháng 1–4 dao động quanh 6%.",
+        "Detail 2: Từ tháng 5 giảm dốc xuống 2.1% vào tháng 12."
+      ],
+      "keyVocabulary": [
+        "churn rate",
+        "plateau",
+        "steep decline",
+        "stabilize"
+      ],
+      "modelEssay": "The line graph tracks monthly subscriber churn over a 12-month period. Overall, churn fell sharply after guided onboarding launched in April, eventually stabilizing near 2%.\n\nBetween January and April, monthly churn hovered between 6.1% and 6.5%. Following the April rollout, the rate dropped steadily to 3.4% by August and reached a low of 2.1% in December, marking a two-thirds reduction over the year.",
+      "translationVi": "Biểu đồ đường theo dõi tỷ lệ khách hàng rời bỏ hằng tháng trong 12 tháng...",
+      "tips": "Chia mốc trước và sau thời điểm can thiệp (tháng 4) để bài phân tích có điểm nhấn."
+    },
+    {
+      "id": "ielts-w-toeic-66",
+      "task": "TOEIC Business Email",
+      "type": "Email: Proposing a Joint Webinar with a Partner",
+      "bandTarget": "7.5+",
+      "prompt": "Write an email to a strategic software partner proposing a co-hosted 45-minute webinar on automated supply chain analytics.",
+      "outline": [
+        "Idea: Đề xuất đồng tổ chức hội thảo trực tuyến 45 phút.",
+        "Value: Chia sẻ tệp khách hàng chung và trình diễn tích hợp hai nền tảng.",
+        "Split: Bên bạn phụ trách landing page, đối tác cử 1 diễn giả."
+      ],
+      "keyVocabulary": [
+        "co-host",
+        "synergy",
+        "lead generation",
+        "rehearsal"
+      ],
+      "modelEssay": "Dear Ms. Cho,\n\nGiven the strong overlap between our enterprise logistics clients, I would love to propose co-hosting a 45-minute live webinar next month titled 'Real-Time Supply Chain Visibility.'\n\nOur marketing team can build the registration page and manage promotion, while your product lead could present a 15-minute integration demo. Both firms would share opt-in attendee leads. Would Thursday morning work to discuss?",
+      "translationVi": "Kính gửi bà Cho, nhận thấy sự giao thoa lớn giữa tệp khách hàng hậu cần của hai bên...",
+      "tips": "Phân chia rõ trách nhiệm và quyền lợi (chia sẻ danh sách đăng ký) để đối tác dễ gật đầu."
+    },
+    {
+      "id": "ielts-w-toeic-67",
+      "task": "Task 2",
+      "type": "Problem & Solution: Rising Commercial Office Vacancies",
+      "bandTarget": "7.5+",
+      "prompt": "Many city centers face high office vacancy rates due to remote work. What problems does this create for urban economies, and how can cities repurpose empty office towers?",
+      "outline": [
+        "Intro: Thực trạng tỷ lệ trống văn phòng tăng cao.",
+        "Problems: Giảm doanh thu quán ăn/dịch vụ quanh khu trung tâm và giảm thuế bất động sản.",
+        "Solutions: Chuyển đổi công năng thành căn hộ ở, phòng lab hoặc không gian sáng tạo.",
+        "Conclusion: Tái quy hoạch linh hoạt giúp hồi sinh lõi đô thị."
+      ],
+      "keyVocabulary": [
+        "vacancy rate",
+        "repurpose",
+        "mixed-use",
+        "foot traffic"
+      ],
+      "modelEssay": "Persistent hybrid work has left many downtown office towers half-empty, threatening local service businesses and municipal tax bases. Converting surplus commercial floors into mixed-use residential and community spaces offers a practical remedy.\n\nReduced commuter foot traffic hurts neighborhood cafés, transit revenue, and retail storefronts. To revitalize business districts, city planners should ease zoning rules so older office buildings can be retrofitted into affordable apartments, medical clinics, or co-working hubs.",
+      "translationVi": "Làm việc kết hợp kéo dài khiến nhiều tòa nhà văn phòng trung tâm trống tỷ lệ cao...",
+      "tips": "Nhấn mạnh giải pháp nới lỏng quy hoạch (zoning rules) để chuyển đổi công năng."
+    },
+    {
+      "id": "ielts-w-toeic-68",
+      "task": "TOEIC Business Email",
+      "type": "Email: Notifying Staff of Parking Garage Maintenance",
+      "bandTarget": "6.5+",
+      "prompt": "Write a brief notice informing employees that Level B2 of the office parking garage will be closed for repainting and lighting upgrades over three days.",
+      "outline": [
+        "Closure: Đóng tầng hầm B2 từ thứ Tư đến thứ Sáu.",
+        "Alternative: Đỗ xe tại bãi ngoài trời khu C cách 150m.",
+        "Safety: Di dời toàn bộ xe trước 20:00 thứ Ba."
+      ],
+      "keyVocabulary": [
+        "resurfacing",
+        "alternative",
+        "clearance",
+        "inconvenience"
+      ],
+      "modelEssay": "Subject: Temporary Closure of Parking Level B2 (Nov 18–20)\n\nDear Colleagues,\n\nLevel B2 of the underground garage will be closed from Wednesday through Friday for LED lighting upgrades and lane repainting. Please remove all vehicles from B2 by 8:00 PM Tuesday.\n\nOverflow parking will be available at Lot C across the street using your existing staff badge. Thank you for your cooperation.",
+      "translationVi": "Chủ đề: Tạm đóng tầng hầm đỗ xe B2 (18–20/11)...",
+      "tips": "Luôn cung cấp bãi đỗ thay thế và giờ chót di dời xe."
+    },
+    {
+      "id": "ielts-w-toeic-69",
+      "task": "TOEIC Business Proposal",
+      "type": "Proposal: Implementing Electronic Document Signing",
+      "bandTarget": "7.0+",
+      "prompt": "Write a short proposal to Finance and Legal recommending an e-signature platform to replace physical couriered paper contracts.",
+      "outline": [
+        "Current Pain: Mất 5–7 ngày chuyển phát nhanh hợp đồng giấy và chi phí in ấn.",
+        "Solution: Áp dụng nền tảng chữ ký điện tử có dấu thời gian pháp lý.",
+        "Impact: Rút ngắn thời gian ký xuống dưới 4 giờ, tiết kiệm 80% phí chuyển phát."
+      ],
+      "keyVocabulary": [
+        "e-signature",
+        "turnaround",
+        "audit trail",
+        "paperless"
+      ],
+      "modelEssay": "PROPOSAL: Enterprise E-Signature Adoption\n\nSummary: Current paper contract routing takes an average of six business days due to printing and physical courier delays.\n\nRecommendation: Adopt a legally binding e-signature platform with automated audit trails and two-factor signer verification. Pilot estimates show an 80% reduction in courier costs and contract turnaround cut to under four hours.",
+      "translationVi": "ĐỀ XUẤT: Áp dụng Nền tảng Chữ ký Điện tử Doanh nghiệp...",
+      "tips": "Nhấn mạnh tính pháp lý (audit trail, xác thực hai lớp) để thuyết phục phòng Pháp chế."
+    },
+    {
+      "id": "ielts-w-toeic-70",
+      "task": "Task 2",
+      "type": "Discussion: Standardized Testing vs. Portfolio Assessment",
+      "bandTarget": "7.5+",
+      "prompt": "Some employers rely on standardized aptitude tests when hiring, while others evaluate candidates through practical work portfolios. Discuss both approaches and give your view.",
+      "outline": [
+        "Intro: So sánh hai phương pháp sàng lọc ứng viên.",
+        "Body 1: Bài test chuẩn hóa giúp sàng lọc nhanh số lượng lớn và giảm thiên vị.",
+        "Body 2: Portfolio phản ánh năng lực giải quyết vấn đề thực tế.",
+        "Conclusion: Kết hợp test ngắn đầu vào và bài tập tình huống thực tế."
+      ],
+      "keyVocabulary": [
+        "aptitude test",
+        "portfolio",
+        "bias",
+        "predictive validity"
+      ],
+      "modelEssay": "Recruiters frequently debate whether standardized cognitive tests or practical portfolios better predict workplace success. Combining both methods yields the most reliable hiring outcomes.\n\nStandardized assessments efficiently screen large applicant pools and reduce subjective resume bias. However, portfolios and work samples reveal real-world execution, creativity, and attention to detail that multiple-choice tests miss. Using a brief initial screening test followed by a paid practical task balances speed with accuracy.",
+      "translationVi": "Nhà tuyển dụng thường tranh luận giữa bài kiểm tra chuẩn hóa và hồ sơ năng lực thực tế...",
+      "tips": "Dùng thuật ngữ nhân sự chuẩn như 'applicant pools', 'predictive validity'."
+    },
+    {
+      "id": "ielts-w-toeic-71",
+      "task": "TOEIC Business Email",
+      "type": "Email: Acknowledging Receipt of Job Application",
+      "bandTarget": "6.5+",
+      "prompt": "Write an automated-style yet warm confirmation email acknowledging receipt of a candidate's application for a Supply Chain Specialist role and outlining next steps.",
+      "outline": [
+        "Confirmation: Xác nhận đã nhận hồ sơ ứng tuyển.",
+        "Timeline: Bộ phận nhân sự rà soát trong 7 ngày làm việc.",
+        "Next Step: Ứng viên phù hợp sẽ được mời phỏng vấn trực tuyến 20 phút."
+      ],
+      "keyVocabulary": [
+        "acknowledge",
+        "shortlist",
+        "screening",
+        "updates"
+      ],
+      "modelEssay": "Subject: Application Received: Supply Chain Specialist – Horizon Logistics\n\nDear Candidate,\n\nThank you for applying for the Supply Chain Specialist position at Horizon Logistics. We confirm that your resume has been received.\n\nOur talent acquisition team is reviewing applications and will contact shortlisted candidates within seven business days to schedule an initial 20-minute video screening.",
+      "translationVi": "Chủ đề: Đã nhận hồ sơ ứng tuyển: Chuyên viên Chuỗi cung ứng...",
+      "tips": "Nêu rõ thời hạn phản hồi dự kiến để tạo trải nghiệm ứng viên chuyên nghiệp."
+    },
+    {
+      "id": "ielts-w-toeic-72",
+      "task": "Task 2",
+      "type": "Opinion: Subsidizing Public EV Charging Infrastructure",
+      "bandTarget": "7.0+",
+      "prompt": "Governments should subsidize public fast-charging stations rather than giving cash rebates to individual electric car buyers. To what extent do you agree?",
+      "outline": [
+        "Intro: Đồng ý phần lớn.",
+        "Body 1: Nỗi lo thiếu trạm sạc (range anxiety) là rào cản lớn hơn giá xe.",
+        "Body 2: Hạ tầng công cộng phục vụ số đông (kể cả xe giao hàng, taxi) công bằng hơn.",
+        "Conclusion: Ưu tiên trạm sạc công cộng mang lại hiệu quả lan tỏa dài hạn."
+      ],
+      "keyVocabulary": [
+        "range anxiety",
+        "subsidize",
+        "public utility",
+        "adoption"
+      ],
+      "modelEssay": "Accelerating electric vehicle adoption requires choosing between buyer rebates and charging infrastructure. I strongly agree that public fast-charging subsidies deliver greater long-term value.\n\nFor many urban drivers, anxiety over finding reliable chargers outweighs the sticker price of an EV. Moreover, a dense charging network benefits commercial delivery vans, ride-share fleets, and apartment residents without private garages—groups excluded from home-charger rebates. Public infrastructure therefore unlocks broader market transition.",
+      "translationVi": "Thúc đẩy xe điện đòi hỏi lựa chọn giữa trợ giá người mua và đầu tư trạm sạc công cộng...",
+      "tips": "Nhắc đến nhóm cư dân chung cư và đội xe giao hàng để lập luận có chiều sâu."
+    },
+    {
+      "id": "ielts-w-toeic-73",
+      "task": "TOEIC Business Email",
+      "type": "Email: Requesting Reference Check for Finalist Candidate",
+      "bandTarget": "7.0+",
+      "prompt": "Write a polite email to a former supervisor listed as a reference by a finalist candidate, asking for a 10-minute call or brief written feedback.",
+      "outline": [
+        "Context: Ứng viên đã lọt vào vòng cuối vị trí Kế toán trưởng.",
+        "Ask: Xin 10 phút trao đổi điện thoại hoặc 3 câu hỏi ngắn qua email.",
+        "Confidentiality: Cam kết bảo mật thông tin trao đổi."
+      ],
+      "keyVocabulary": [
+        "reference check",
+        "finalist",
+        "confidentiality",
+        "competency"
+      ],
+      "modelEssay": "Dear Mr. Vu,\n\nMs. Lan Nguyen is a finalist for our Senior Accountant role and listed you as a professional reference from her time at Apex Manufacturing.\n\nWould you have 10 minutes this Thursday or Friday for a brief confidential call regarding her financial reporting accuracy and team collaboration? If preferred, I can also send three short questions by email.",
+      "translationVi": "Kính gửi ông Vũ, chị Lan Nguyễn đã vào vòng cuối vị trí Kế toán trưởng...",
+      "tips": "Đưa lựa chọn gọi điện 10 phút hoặc trả lời 3 câu ngắn qua email để người nhận tiện phản hồi."
+    },
+    {
+      "id": "ielts-w-toeic-74",
+      "task": "TOEIC Business Memo",
+      "type": "Memo: Guidelines for Generative AI Use at Work",
+      "bandTarget": "7.5+",
+      "prompt": "Write an internal policy memo permitting staff to use approved AI writing tools for drafting, while strictly banning the input of client personal data or source code.",
+      "outline": [
+        "Permitted: Dùng công cụ AI được duyệt để tóm tắt tài liệu công khai và soạn nháp.",
+        "Prohibited: Cấm nhập dữ liệu khách hàng, hợp đồng mật, mã nguồn nội bộ.",
+        "Verification: Con người chịu trách nhiệm kiểm chứng mọi số liệu đầu ra."
+      ],
+      "keyVocabulary": [
+        "generative AI",
+        "proprietary",
+        "sanctioned",
+        "human oversight"
+      ],
+      "modelEssay": "MEMORANDUM\nTo: All Staff\nFrom: IT Governance & Legal\nSubject: Acceptable Use of Generative AI Tools\n\nEmployees may use company-approved AI assistants to brainstorm, translate public text, and polish internal drafts. However, pasting confidential client records, unpublished financials, or proprietary source code into unapproved external tools is strictly prohibited.\n\nAll AI-assisted outputs must be fact-checked by the author before external distribution.",
+      "translationVi": "BẢN GHI NHỚ: Quy định sử dụng Công cụ AI Tạo sinh tại nơi làm việc...",
+      "tips": "Tách rõ 2 mục: Được phép làm gì và Tuyệt đối cấm nhập dữ liệu gì."
+    },
+    {
+      "id": "ielts-w-toeic-75",
+      "task": "Task 1",
+      "type": "Pie Charts: Corporate Energy Mix Shift (2020 vs. 2026)",
+      "bandTarget": "7.0+",
+      "prompt": "Compare two pie charts illustrating how a manufacturing plant's electricity sources shifted from grid coal power toward rooftop solar and wind contracts between 2020 and 2026.",
+      "outline": [
+        "Overview: Năng lượng tái tạo tăng từ 15% lên 65%, giảm mạnh phụ thuộc điện lưới truyền thống.",
+        "Detail 1: Điện mặt trời áp mái tăng gấp bốn lần.",
+        "Detail 2: Điện lưới giảm từ 80% xuống 30%."
+      ],
+      "keyVocabulary": [
+        "energy mix",
+        "renewables",
+        "quadruple",
+        "proportion"
+      ],
+      "modelEssay": "The pie charts compare the electricity sources powering a manufacturing facility in 2020 and 2026. Overall, the plant transitioned decisively from conventional grid power toward renewable energy.\n\nIn 2020, traditional grid electricity accounted for 80% of consumption, while rooftop solar supplied just 10% and wind contracts 5%. By 2026, rooftop solar quadrupled to 40% and wind reached 25%, cutting grid reliance down to 30%.",
+      "translationVi": "Biểu đồ tròn so sánh cơ cấu nguồn điện của nhà máy sản xuất năm 2020 và 2026...",
+      "tips": "Dùng động từ miêu tả tỷ trọng chính xác: 'accounted for', 'quadrupled to'."
+    },
+    {
+      "id": "ielts-w-toeic-76",
+      "task": "TOEIC Business Email",
+      "type": "Email: Canceling a Hotel Room Block Without Penalty",
+      "bandTarget": "7.0+",
+      "prompt": "Write an email to a hotel group sales manager requesting a release of 15 unused conference rooms before the contract cut-off date to avoid attrition fees.",
+      "outline": [
+        "Reference: Mã đặt đoàn #GRP-304.",
+        "Request: Giảm từ 40 phòng xuống 25 phòng trước hạn chót ngày 15.",
+        "Confirmation: Xin xác nhận bằng văn bản không phát sinh phí phạt."
+      ],
+      "keyVocabulary": [
+        "room block",
+        "attrition fee",
+        "cut-off date",
+        "amendment"
+      ],
+      "modelEssay": "Subject: Room Block Adjustment Request – Group #GRP-304\n\nDear Ms. Pham,\n\nAhead of our contract cut-off date on October 15, we would like to release 15 unused rooms from Group Block #GRP-304, adjusting our total reservation from 40 to 25 rooms for November 2–4.\n\nKindly send an updated confirmation showing zero attrition penalties for this timely reduction.",
+      "translationVi": "Chủ đề: Yêu cầu điều chỉnh số lượng phòng đoàn #GRP-304...",
+      "tips": "Nhấn mạnh việc thông báo trước hạn chót (cut-off date) để miễn phí phạt."
+    },
+    {
+      "id": "ielts-w-toeic-77",
+      "task": "Task 2",
+      "type": "Opinion: Mandatory Packaging Recycling Labels",
+      "bandTarget": "7.0+",
+      "prompt": "All consumer goods should carry standardized color-coded recycling labels showing exactly how each packaging layer should be disposed of. Do you agree?",
+      "outline": [
+        "Intro: Hoàn toàn đồng ý.",
+        "Body 1: Giảm nhầm lẫn của người tiêu dùng và giảm tỷ lệ rác tái chế bị nhiễm bẩn.",
+        "Body 2: Chi phí in ấn rất nhỏ nếu chuẩn hóa toàn quốc.",
+        "Conclusion: Nhãn phân loại trực quan giúp tăng mạnh tỷ lệ thu hồi."
+      ],
+      "keyVocabulary": [
+        "contamination",
+        "standardized",
+        "disposal",
+        "recovery rate"
+      ],
+      "modelEssay": "Many recyclable items end up in landfills simply because consumers cannot tell whether a lid, film, or tray belongs in the recycling bin. I fully agree that standardized color-coded disposal labels should be mandatory on all consumer packaging.\n\nClear visual icons eliminate guesswork, drastically lowering recycling-stream contamination. Because label templates are printed during routine packaging runs, compliance costs for manufacturers are negligible compared with the municipal savings from higher material recovery.",
+      "translationVi": "Nhiều bao bì có thể tái chế vẫn bị vứt ra bãi rác chỉ vì người tiêu dùng không rõ cách phân loại từng lớp...",
+      "tips": "Nêu rõ cơ chế: giảm nhầm lẫn -> giảm nhiễm bẩn luồng rác tái chế (contamination)."
+    },
+    {
+      "id": "ielts-w-toeic-78",
+      "task": "TOEIC Business Email",
+      "type": "Email: Following Up After a Trade Show Demo",
+      "bandTarget": "7.0+",
+      "prompt": "Write a concise post-event follow-up email to a prospect who visited your booth at a logistics expo, attaching a product brochure and offering a 20-minute live demo.",
+      "outline": [
+        "Warm Recall: Nhắc lại cuộc trò chuyện tại gian hàng về bài toán quản lý kho.",
+        "Value: Đính kèm brochure PDF và video 2 phút.",
+        "CTA: Đề xuất 2 khung giờ demo tuần tới."
+      ],
+      "keyVocabulary": [
+        "prospect",
+        "follow-up",
+        "tailored demo",
+        "brochure"
+      ],
+      "modelEssay": "Subject: Great Meeting You at LogiFair – Warehouse Scanner Info\n\nDear Mr. Tan,\n\nIt was a pleasure speaking with you at Booth #A12 yesterday about reducing picking errors at your Binh Duong hub. As promised, I have attached our handheld scanner brochure and pricing tier sheet.\n\nWould you be available next Tuesday at 10:00 AM or Thursday at 2:00 PM for a tailored 20-minute demo with your warehouse lead?",
+      "translationVi": "Chủ đề: Rất vui được gặp ông tại LogiFair – Tài liệu máy quét kho...",
+      "tips": "Đề xuất 2 khung giờ cụ thể giúp tỷ lệ phản hồi lịch hẹn cao hơn hẳn."
+    },
+    {
+      "id": "ielts-w-toeic-79",
+      "task": "Task 2",
+      "type": "Discussion: Subscription Models vs. One-Time Purchases",
+      "bandTarget": "7.5+",
+      "prompt": "Software and consumer services increasingly use monthly subscriptions instead of one-time purchases. Does this shift benefit consumers or mainly corporations? Discuss both views.",
+      "outline": [
+        "Intro: Phân tích tác động hai chiều của mô hình thuê bao.",
+        "Body 1: Lợi ích cho người dùng (chi phí ban đầu thấp, cập nhật liên tục).",
+        "Body 2: Bất lợi (chi phí cộng dồn dài hạn cao và lệ thuộc nhà cung cấp).",
+        "Conclusion: Tốt cho phần mềm cần cập nhật bảo mật, nhưng cần quyền hủy dễ dàng."
+      ],
+      "keyVocabulary": [
+        "subscription fatigue",
+        "upfront cost",
+        "recurring revenue",
+        "lock-in"
+      ],
+      "modelEssay": "Recurring subscriptions have largely replaced perpetual licenses across software and media. While this model lowers upfront barriers and funds continuous updates, it also creates long-term cost creep for users.\n\nConsumers benefit from predictable security patches and cloud storage without large initial outlays. Conversely, companies gain steady recurring revenue while users risk 'subscription fatigue' and vendor lock-in. Protecting one-click cancellation rights ensures the model remains fair to both sides.",
+      "translationVi": "Mô hình thuê bao định kỳ đã thay thế phần lớn giấy phép mua đứt một lần...",
+      "tips": "Dùng cụm 'subscription fatigue' và 'vendor lock-in' để phân tích sắc bén."
+    },
+    {
+      "id": "ielts-w-toeic-80",
+      "task": "TOEIC Business Email",
+      "type": "Email: Announcing New Regional Account Manager",
+      "bandTarget": "7.0+",
+      "prompt": "Write a transition email introducing a newly appointed Account Manager to a key enterprise client while thanking them for past collaboration.",
+      "outline": [
+        "Transition: Thông báo chuyển giao đầu mối chăm sóc khách hàng từ ngày 1 tháng sau.",
+        "Introduction: Giới thiệu kinh nghiệm của quản lý mới.",
+        "Continuity: Cam kết giữ nguyên toàn bộ điều khoản SLA và lịch họp."
+      ],
+      "keyVocabulary": [
+        "transition",
+        "dedicated",
+        "continuity",
+        "handover"
+      ],
+      "modelEssay": "Subject: Introducing Your New Account Manager – Ms. Mai Le\n\nDear Mr. Kim,\n\nAs I transition to a regional product role next month, I am pleased to introduce Ms. Mai Le as your new dedicated Account Manager effective November 1.\n\nMai brings eight years of enterprise logistics experience and has already completed a full handover of your account history and SLA targets. We will both join next Tuesday's call to ensure a seamless transition.",
+      "translationVi": "Chủ đề: Giới thiệu Quản lý Khách hàng Mới của Quý vị – Chị Mai Lê...",
+      "tips": "Đảm bảo khách hàng thấy sự chuyển giao có chuẩn bị kỹ (đã bàn giao đầy đủ và họp cùng nhau)."
+    },
+    {
+      "id": "ielts-w-toeic-81",
+      "task": "TOEIC Business Email",
+      "type": "Email: Requesting Expedited Customs Release",
+      "bandTarget": "7.5+",
+      "prompt": "Write an urgent email to a customs brokerage requesting prioritized clearance for a temperature-sensitive shipment stuck at the port terminal.",
+      "outline": [
+        "Urgency: Nêu số vận đơn và tình trạng container lạnh.",
+        "Action: Yêu cầu nộp bổ sung C/O điện tử ngay trong sáng nay.",
+        "Contact: Đính kèm giấy ủy quyền và số điện thoại trực."
+      ],
+      "keyVocabulary": [
+        "customs broker",
+        "perishable",
+        "expedite",
+        "certificate of origin"
+      ],
+      "modelEssay": "Subject: URGENT: Prioritized Clearance Needed for Reefer Container #MSCU-4419\n\nDear Customs Team,\n\nOur temperature-controlled container (#MSCU-4419) has been held at Cat Lai Terminal since yesterday afternoon. Attached is the digitized Certificate of Origin and signed authorization letter.\n\nPlease submit the electronic amendment immediately to prevent spoilage and demurrage charges. Call me directly at 090-xxx-xxxx once released.",
+      "translationVi": "Chủ đề: KHẨN: Cần ưu tiên thông quan cho Container lạnh #MSCU-4419...",
+      "tips": "Nhấn mạnh rủi ro hư hỏng hàng lạnh và đính kèm đủ chứng từ ngay trong email đầu."
+    },
+    {
+      "id": "ielts-w-toeic-82",
+      "task": "TOEIC Business Memo",
+      "type": "Memo: Annual Fire Drill & Evacuation Protocol",
+      "bandTarget": "6.5+",
+      "prompt": "Write a clear internal memo informing all building staff of a mandatory fire evacuation drill scheduled for Friday morning.",
+      "outline": [
+        "Schedule: 09:30 sáng thứ Sáu, kéo dài 25 phút.",
+        "Rules: Không dùng thang máy, tập trung tại bãi xe khu A.",
+        "Compliance: Trưởng tầng điểm danh quân số."
+      ],
+      "keyVocabulary": [
+        "evacuation",
+        "assembly point",
+        "mandatory",
+        "stairwell"
+      ],
+      "modelEssay": "MEMORANDUM\nTo: All Building Personnel\nFrom: Health & Safety Committee\nSubject: Mandatory Fire Evacuation Drill – Friday 9:30 AM\n\nA building-wide fire drill will take place this Friday at 9:30 AM. When the alarm sounds, exit immediately via the nearest stairwell—do not use elevators—and gather at Assembly Point A in the north courtyard.\n\nFloor wardens will conduct headcounts before giving the all-clear around 9:55 AM.",
+      "translationVi": "BẢN GHI NHỚ: Diễn tập sơ tán phòng cháy bắt buộc – Thứ Sáu 9:30 sáng...",
+      "tips": "Nêu rõ quy tắc cấm dùng thang máy và điểm tập kết an toàn."
+    },
+    {
+      "id": "ielts-w-toeic-83",
+      "task": "Task 2",
+      "type": "Opinion: Transparency in Corporate Pay Bands",
+      "bandTarget": "7.5+",
+      "prompt": "Employers should be legally required to publish exact salary ranges in all job advertisements. To what extent do you agree or disagree?",
+      "outline": [
+        "Intro: Đồng ý mạnh mẽ.",
+        "Body 1: Tiết kiệm thời gian phỏng vấn cho cả ứng viên và nhà tuyển dụng.",
+        "Body 2: Thu hẹp khoảng cách lương bất công và tăng niềm tin nội bộ.",
+        "Conclusion: Minh bạch dải lương là chuẩn mực tuyển dụng hiện đại."
+      ],
+      "keyVocabulary": [
+        "pay transparency",
+        "wage gap",
+        "screening",
+        "benchmark"
+      ],
+      "modelEssay": "Requiring salary ranges in job postings is rapidly becoming best practice worldwide. I strongly agree that legal pay transparency benefits both job seekers and employers.\n\nPublishing compensation bands upfront prevents mismatched expectations after multiple interview rounds, saving recruiters considerable time. Moreover, open ranges curb arbitrary wage disparities across demographic groups. Far from hurting competitiveness, transparent pay attracts better-aligned talent.",
+      "translationVi": "Việc bắt buộc công khai khung lương trong tin tuyển dụng đang nhanh chóng trở thành chuẩn mực...",
+      "tips": "Nêu rõ cả lợi ích vận hành (tiết kiệm thời gian phỏng vấn) và lợi ích công bằng xã hội."
+    },
+    {
+      "id": "ielts-w-toeic-84",
+      "task": "TOEIC Business Email",
+      "type": "Email: Confirming Catering Order for Board Meeting",
+      "bandTarget": "6.5+",
+      "prompt": "Write an email to a corporate catering vendor confirming headcount, dietary restrictions, and delivery time for an executive board lunch.",
+      "outline": [
+        "Order: Xác nhận 18 suất ăn trưa cho thứ Năm.",
+        "Dietary: 3 suất chay và 2 suất không gluten.",
+        "Logistics: Giao tại tầng 12 trước 11:45 sáng."
+      ],
+      "keyVocabulary": [
+        "catering",
+        "dietary restriction",
+        "setup",
+        "invoice"
+      ],
+      "modelEssay": "Subject: Final Confirmation: Executive Board Lunch – Thursday (18 Guests)\n\nDear Catering Team,\n\nPlease confirm our order for 18 executive lunch boxes this Thursday, delivered to the 12th-floor Boardroom by 11:45 AM. The final breakdown includes 13 standard menus, 3 vegetarian meals, and 2 gluten-free options, all clearly labeled.\n\nKindly send the updated VAT invoice to accounts@company.com.",
+      "translationVi": "Chủ đề: Xác nhận cuối cùng: Bữa trưa Hội đồng Quản trị – Thứ Năm (18 khách)...",
+      "tips": "Nhắc rõ việc dán nhãn riêng các suất ăn kiêng để tránh nhầm lẫn."
+    },
+    {
+      "id": "ielts-w-toeic-85",
+      "task": "Task 1",
+      "type": "Bar Chart: Warehouse Error Rates Before & After RFID",
+      "bandTarget": "7.0+",
+      "prompt": "Summarize a bar chart showing picking error rates per 1,000 orders falling across four product categories after adopting RFID tagging.",
+      "outline": [
+        "Overview: Tỷ lệ sai sót giảm mạnh ở cả 4 nhóm hàng sau khi gắn thẻ RFID.",
+        "Detail 1: Nhóm Điện tử giảm từ 14.2 xuống 1.8 lỗi/1.000 đơn.",
+        "Detail 2: Nhóm May mặc và Mỹ phẩm cũng giảm hơn 80%."
+      ],
+      "keyVocabulary": [
+        "picking error",
+        "RFID",
+        "plummet",
+        "accuracy"
+      ],
+      "modelEssay": "The bar chart compares order-picking errors per 1,000 shipments across four categories before and after RFID deployment. Overall, error rates plummeted across every category following automation.\n\nElectronics recorded the steepest absolute drop, falling from 14.2 errors per 1,000 orders to just 1.8. Apparel and Cosmetics saw reductions exceeding 80%, while Packaged Foods dropped from 6.5 to 1.1 errors.",
+      "translationVi": "Biểu đồ cột so sánh tỷ lệ lỗi soạn hàng trên 1.000 đơn trước và sau khi triển khai RFID...",
+      "tips": "Nêu đơn vị đo chính xác ('per 1,000 orders') ngay ở câu mở đầu."
+    },
+    {
+      "id": "ielts-w-toeic-86",
+      "task": "TOEIC Business Email",
+      "type": "Email: Requesting Software License Renewal Quote",
+      "bandTarget": "7.0+",
+      "prompt": "Write an email to an enterprise software vendor requesting a 3-year renewal quote with a 15% multi-year discount and seat adjustment.",
+      "outline": [
+        "Context: Hợp đồng 100 tài khoản sắp hết hạn vào cuối quý.",
+        "Adjustment: Giảm xuống 85 tài khoản hoạt động.",
+        "Ask: Đề nghị báo giá gói 3 năm kèm chiết khấu 15%."
+      ],
+      "keyVocabulary": [
+        "renewal",
+        "seat count",
+        "multi-year",
+        "procurement"
+      ],
+      "modelEssay": "Subject: Renewal Quote Request: 85 Seats (3-Year Term) – Account #ENT-209\n\nDear Account Team,\n\nOur annual 100-seat license expires on December 31. Following a usage audit, we would like to renew for 85 active seats on a three-year commitment.\n\nCould you send a formal renewal quote reflecting a 15% multi-year discount by next Friday so we can clear internal budget approval?",
+      "translationVi": "Chủ đề: Yêu cầu báo giá gia hạn: 85 tài khoản (Kỳ hạn 3 năm)...",
+      "tips": "Dựa trên số liệu kiểm tra sử dụng thực tế (usage audit) để đàm phán giảm số lượng chỗ ngồi."
+    },
+    {
+      "id": "ielts-w-toeic-87",
+      "task": "Task 2",
+      "type": "Problem & Solution: Burnout in Always-On Digital Workplaces",
+      "bandTarget": "7.5+",
+      "prompt": "Constant connectivity via chat apps and smartphones has blurred boundaries between work and rest, leading to burnout. What causes this culture, and how can companies fix it?",
+      "outline": [
+        "Intro: Ranh giới công việc - nghỉ ngơi bị xóa nhòa.",
+        "Causes: Kỳ vọng phản hồi tức thì và thiếu quy ước giờ im lặng.",
+        "Solutions: Áp dụng 'Quyền ngắt kết nối' sau 19:00 và gửi email hẹn giờ.",
+        "Conclusion: Thiết lập ranh giới số bảo vệ hiệu suất bền vững."
+      ],
+      "keyVocabulary": [
+        "right to disconnect",
+        "burnout",
+        "boundary",
+        "scheduled send"
+      ],
+      "modelEssay": "Ubiquitous messaging apps have created an always-on workplace culture that erodes recovery time and fuels burnout. Clear digital norms can restore healthy boundaries.\n\nMuch of the pressure stems from unspoken expectations of instant replies and managers emailing late at night. To counter this, firms should adopt a formal Right-to-Disconnect policy after 7:00 PM and encourage scheduled email delivery for the next business morning. Protecting uninterrupted rest ultimately sustains higher daytime focus.",
+      "translationVi": "Các ứng dụng nhắn tin phổ biến tạo ra văn hóa làm việc trực tuyến 24/7 làm xói mòn thời gian nghỉ ngơi...",
+      "tips": "Đề xuất giải pháp cụ thể như tính năng hẹn giờ gửi email (scheduled send)."
+    },
+    {
+      "id": "ielts-w-toeic-88",
+      "task": "TOEIC Business Email",
+      "type": "Email: Apology for Cancelled Training Session",
+      "bandTarget": "6.5+",
+      "prompt": "Write a polite email to registered staff apologizing for postponing a scheduled Excel training session due to trainer illness, and offering two new dates.",
+      "outline": [
+        "Apology: Xin lỗi vì phải hoãn buổi đào tạo sáng mai.",
+        "Reason: Giảng viên bị ốm đột xuất.",
+        "Reschedule: Đề xuất dời sang thứ Ba hoặc thứ Năm tuần sau."
+      ],
+      "keyVocabulary": [
+        "postpone",
+        "unforeseen",
+        "reschedule",
+        "confirmation"
+      ],
+      "modelEssay": "Subject: Rescheduled: Advanced Excel Workshop (New Dates Available)\n\nDear Colleagues,\n\nWe sincerely apologize for the short notice, but tomorrow's Advanced Excel Workshop must be postponed because our lead instructor is unwell.\n\nWe have secured two replacement dates next week: Tuesday at 2:00 PM or Thursday at 9:30 AM. Please click the calendar poll to select your preferred slot.",
+      "translationVi": "Chủ đề: Đổi lịch: Hội thảo Excel Nâng cao (Các ngày mới)...",
+      "tips": "Thông báo ngay kèm phương án thay thế để người học không phải chờ đợi."
+    },
+    {
+      "id": "ielts-w-toeic-89",
+      "task": "TOEIC Business Proposal",
+      "type": "Proposal: Solar Carport Canopy at Factory Lot",
+      "bandTarget": "7.5+",
+      "prompt": "Write a proposal to the Operations VP recommending installing solar panel canopies over the employee parking lot to shade vehicles and cut daytime grid electricity costs.",
+      "outline": [
+        "Concept: Lắp mái pin mặt trời trên bãi xe nhân viên.",
+        "Dual Benefit: Che nắng cho 120 xe và phát điện 350 MWh/năm.",
+        "Payback: Hoàn vốn sau 4.2 năm nhờ giá điện giờ cao điểm."
+      ],
+      "keyVocabulary": [
+        "canopy",
+        "payback period",
+        "peak tariff",
+        "capital expenditure"
+      ],
+      "modelEssay": "PROPOSAL: Employee Parking Solar Canopy\n\nObjective: Convert our 120-space open parking lot into a dual-purpose solar canopy generating 350 MWh annually.\n\nBusiness Case: Beyond shielding staff vehicles from heat, daytime solar output directly offsets our highest peak-tariff grid consumption, yielding an estimated 4.2-year payback period and advancing our 2030 carbon-reduction target.",
+      "translationVi": "ĐỀ XUẤT: Lắp đặt mái che năng lượng mặt trời tại bãi đỗ xe nhân viên...",
+      "tips": "Nhấn mạnh lợi ích kép: phúc lợi nhân viên (che nắng) + tiết kiệm điện giờ cao điểm."
+    },
+    {
+      "id": "ielts-w-toeic-90",
+      "task": "Task 2",
+      "type": "Discussion: Autonomous Delivery Drones vs. Human Couriers",
+      "bandTarget": "7.5+",
+      "prompt": "Autonomous drones and sidewalk robots are increasingly tested for last-mile parcel delivery. Discuss the potential benefits and societal challenges of this technology.",
+      "outline": [
+        "Intro: Giới thiệu xu hướng giao hàng tự hành chặng cuối.",
+        "Benefits: Giảm tắc đường, giao nhanh 24/7 và cắt phát thải.",
+        "Challenges: An toàn không phận/vỉa hè, quyền riêng tư camera và việc làm tài xế.",
+        "Conclusion: Phù hợp khu vực ngoại ô/y tế trước khi mở rộng nội đô."
+      ],
+      "keyVocabulary": [
+        "autonomous",
+        "last-mile",
+        "airspace",
+        "displacement"
+      ],
+      "modelEssay": "Automated drones and ground robots promise to transform last-mile logistics, though widespread deployment raises safety and labor concerns.\n\nOn the upside, electric delivery robots operate around the clock, cut urban van congestion, and speed up urgent medical drops in remote areas. However, dense city sidewalks, low-altitude airspace rules, and courier job displacement pose real hurdles. Phased rollouts in suburban zones alongside courier retraining offer the most balanced path.",
+      "translationVi": "Drone và robot giao hàng tự hành hứa hẹn thay đổi khâu giao hàng chặng cuối...",
+      "tips": "Phân tích cân bằng cả hạ tầng pháp lý (airspace rules) và tác động việc làm."
+    },
+    {
+      "id": "ielts-w-toeic-91",
+      "task": "TOEIC Business Email",
+      "type": "Email: Requesting Updated Bank Details Verification",
+      "bandTarget": "7.0+",
+      "prompt": "Write a security-conscious email to a vendor explaining that your company requires a phone callback verification before updating their bank account details in the ERP system.",
+      "outline": [
+        "Request: Đã nhận yêu cầu đổi số tài khoản ngân hàng.",
+        "Security Rule: Chính sách chống gian lận bắt buộc gọi xác minh qua số điện thoại đã đăng ký trước đó.",
+        "Timeline: Thanh toán kỳ tới sẽ xử lý ngay sau khi xác minh."
+      ],
+      "keyVocabulary": [
+        "verification",
+        "callback",
+        "fraud prevention",
+        "disbursement"
+      ],
+      "modelEssay": "Subject: Security Verification Required for Bank Account Update\n\nDear Vendor Finance Team,\n\nWe received your email requesting a change to your remittance bank account. Under our anti-fraud policy, all banking updates require a verbal callback to your previously registered landline before ERP changes take effect.\n\nOur payables lead will call your office tomorrow morning to complete this two-minute check.",
+      "translationVi": "Chủ đề: Yêu cầu Xác minh Bảo mật để Cập nhật Tài khoản Ngân hàng...",
+      "tips": "Giải thích rõ quy trình gọi lại vào số cũ (out-of-band verification) để đối tác hợp tác."
+    },
+    {
+      "id": "ielts-w-toeic-92",
+      "task": "Task 2",
+      "type": "Opinion: Compulsory Cybersecurity Training for All Employees",
+      "bandTarget": "7.0+",
+      "prompt": "Human error causes the majority of corporate data breaches. Therefore, every employee should pass an annual cybersecurity exam regardless of their role. Do you agree?",
+      "outline": [
+        "Intro: Hoàn toàn đồng ý.",
+        "Body 1: Tin tặc nhắm vào mọi phòng ban (kế toán, nhân sự, lễ tân), không chỉ IT.",
+        "Body 2: Diễn tập thực tế giúp nhận diện email lừa đảo nhanh hơn.",
+        "Conclusion: Bảo mật là trách nhiệm chung của toàn tổ chức."
+      ],
+      "keyVocabulary": [
+        "phishing",
+        "human firewall",
+        "breach",
+        "compulsory"
+      ],
+      "modelEssay": "Technical firewalls alone cannot stop social engineering if staff click malicious links. I strongly agree that annual cybersecurity certification should be mandatory across all departments.\n\nAttackers routinely target HR and Finance clerks with spoofed invoices rather than attacking core servers directly. Regular phishing simulations build a resilient 'human firewall' at minimal cost, turning every employee into an active line of defense.",
+      "translationVi": "Tường lửa kỹ thuật đơn thuần không thể ngăn tấn công phi kỹ thuật nếu nhân viên bấm vào liên kết độc hại...",
+      "tips": "Dùng hình ảnh 'human firewall' (tường lửa con người) để làm nổi bật luận điểm."
+    },
+    {
+      "id": "ielts-w-toeic-93",
+      "task": "TOEIC Business Email",
+      "type": "Email: Confirming Office Lease Renewal Terms",
+      "bandTarget": "7.5+",
+      "prompt": "Write an email to a commercial property manager confirming acceptance of a 3-year office lease renewal with a 4% annual escalation cap and free painting.",
+      "outline": [
+        "Acceptance: Chấp thuận gia hạn hợp đồng thuê 3 năm.",
+        "Key Terms: Trần tăng giá tối đa 4%/năm và hỗ trợ sơn sửa lại văn phòng.",
+        "Next Step: Đề nghị gửi bản hợp đồng hoàn chỉnh để phòng Pháp chế ký."
+      ],
+      "keyVocabulary": [
+        "lease renewal",
+        "escalation cap",
+        "refurbishment",
+        "execution"
+      ],
+      "modelEssay": "Subject: Lease Renewal Acceptance – Suite 801 (3-Year Term)\n\nDear Mr. Hung,\n\nWe are pleased to accept your three-year lease renewal proposal for Suite 801, incorporating the 4% annual rent escalation cap and complimentary weekend repainting prior to January 1.\n\nPlease forward the clean execution copy so our Legal team can finalize signatures by next Wednesday.",
+      "translationVi": "Chủ đề: Chấp thuận Gia hạn Hợp đồng Thuê – Tầng 801 (Kỳ hạn 3 năm)...",
+      "tips": "Nhắc lại các điều khoản thương lượng trọng tâm (trần tăng giá, sơn sửa) trước khi ký."
+    },
+    {
+      "id": "ielts-w-toeic-94",
+      "task": "TOEIC Business Memo",
+      "type": "Memo: Visitor Escort & Badge Visibility Policy",
+      "bandTarget": "6.5+",
+      "prompt": "Write an internal security memo reminding staff to ensure all external visitors wear visible temporary badges and remain escorted in restricted floors.",
+      "outline": [
+        "Rule 1: Khách phải đăng ký tại lễ tân và đeo thẻ đỏ.",
+        "Rule 2: Nhân viên đón khách phải đi cùng trong khu vực làm việc.",
+        "Rule 3: Báo ngay cho bảo vệ nếu thấy người lạ không đeo thẻ."
+      ],
+      "keyVocabulary": [
+        "escort",
+        "tailgating",
+        "restricted zone",
+        "vigilance"
+      ],
+      "modelEssay": "MEMORANDUM\nTo: All Staff\nFrom: Corporate Security\nSubject: Visitor Badge & Escort Reminder\n\nTo keep our workspace secure, all external guests must sign in at Reception, wear a visible visitor badge, and remain escorted by their host inside operational floors. Please avoid holding secure doors open for unbadged individuals ('tailgating').",
+      "translationVi": "BẢN GHI NHỚ: Nhắc nhở Quy định Đeo thẻ Khách & Đi cùng Khách...",
+      "tips": "Nhắc thêm khái niệm 'tailgating' (đi bám đuôi qua cửa từ) để tăng tính thực tế."
+    },
+    {
+      "id": "ielts-w-toeic-95",
+      "task": "Task 1",
+      "type": "Table: Customer Support Channel Response Times",
+      "bandTarget": "7.0+",
+      "prompt": "Summarize a table comparing median first-response times and customer satisfaction (CSAT) scores across Phone, Live Chat, Email, and Social Media.",
+      "outline": [
+        "Overview: Live Chat và Phone nhanh nhất và đạt CSAT cao nhất; Email chậm nhất.",
+        "Detail 1: Live Chat phản hồi trong 45 giây với CSAT 94%.",
+        "Detail 2: Email mất trung bình 6.5 giờ với CSAT 81%."
+      ],
+      "keyVocabulary": [
+        "median",
+        "first-response time",
+        "CSAT",
+        "outperform"
+      ],
+      "modelEssay": "The table compares median first-response times and customer satisfaction (CSAT) across four support channels. Overall, real-time channels significantly outperformed asynchronous channels in both speed and satisfaction.\n\nLive Chat led with a 45-second median reply and 94% CSAT, closely followed by Phone at 1.5 minutes (91% CSAT). By contrast, Email averaged 6.5 hours with the lowest satisfaction at 81%.",
+      "translationVi": "Bảng số liệu so sánh thời gian phản hồi đầu tiên trung vị và điểm hài lòng khách hàng qua 4 kênh...",
+      "tips": "Nhóm theo cặp 'kênh thời gian thực' vs 'kênh bất đồng bộ' để bài viết mạch lạc."
+    },
+    {
+      "id": "ielts-w-toeic-96",
+      "task": "TOEIC Business Email",
+      "type": "Email: Requesting Product Warranty Replacement",
+      "bandTarget": "6.5+",
+      "prompt": "Write an email to an office equipment supplier requesting a warranty replacement for three malfunctioning barcode scanners purchased four months ago.",
+      "outline": [
+        "Issue: 3 máy quét mã vạch không đọc được mã 2D sau 4 tháng sử dụng.",
+        "Evidence: Đính kèm số serial và bản sao hóa đơn mua hàng.",
+        "Request: Đề nghị đổi mới hoặc bảo hành tận nơi trong tuần này."
+      ],
+      "keyVocabulary": [
+        "warranty claim",
+        "serial number",
+        "malfunction",
+        "replacement"
+      ],
+      "modelEssay": "Subject: Warranty Replacement Request – 3 Barcode Scanners (Inv #EQ-991)\n\nDear Support Team,\n\nThree Model X20 barcode scanners purchased on Invoice #EQ-991 four months ago have stopped reading 2D labels despite firmware resets. Serial numbers and the original invoice are attached.\n\nUnder our two-year onsite warranty, please arrange replacement units or a technician visit this week.",
+      "translationVi": "Chủ đề: Yêu cầu Đổi Bảo hành – 3 Máy quét Mã vạch (HĐ #EQ-991)...",
+      "tips": "Ghi sẵn số serial và mã hóa đơn giúp bên bán duyệt bảo hành ngay không cần hỏi lại."
+    },
+    {
+      "id": "ielts-w-toeic-97",
+      "task": "Task 2",
+      "type": "Opinion: Investing in Soft Skills vs. Technical Training",
+      "bandTarget": "7.5+",
+      "prompt": "Employers often spend most training budgets on technical software skills, yet communication and leadership skills matter just as much for career growth. Discuss and give your opinion.",
+      "outline": [
+        "Intro: Đồng ý cả hai cần cân bằng, kỹ năng mềm quyết định khả năng thăng tiến.",
+        "Body 1: Kỹ năng kỹ thuật là điều kiện cần để hoàn thành công việc chuyên môn.",
+        "Body 2: Kỹ năng giao tiếp, đàm phán và đồng cảm giúp dẫn dắt đội ngũ.",
+        "Conclusion: Phân bổ ngân sách đào tạo cân đối giữa chuyên môn và lãnh đạo."
+      ],
+      "keyVocabulary": [
+        "soft skills",
+        "technical proficiency",
+        "cross-functional",
+        "advancement"
+      ],
+      "modelEssay": "While technical fluency enables employees to execute specialized tasks, soft skills determine how effectively teams collaborate and lead. Companies should therefore split training budgets evenly between hard and interpersonal competencies.\n\nCoding or financial modeling skills get professionals hired, yet poor communication creates costly project misunderstandings. Investing equally in negotiation, feedback delivery, and conflict resolution unlocks higher organizational agility.",
+      "translationVi": "Trong khi năng lực kỹ thuật giúp hoàn thành công việc chuyên môn, kỹ năng mềm quyết định hiệu quả phối hợp và thăng tiến...",
+      "tips": "Tránh hạ thấp kỹ năng cứng; hãy nhấn mạnh sự bổ trợ giữa hai nhóm kỹ năng."
+    },
+    {
+      "id": "ielts-w-toeic-98",
+      "task": "TOEIC Business Email",
+      "type": "Email: Welcoming a New International Client",
+      "bandTarget": "7.0+",
+      "prompt": "Write a warm welcome email to a newly signed international client, outlining their onboarding kickoff call and dedicated support contacts.",
+      "outline": [
+        "Welcome: Chào mừng đối tác chính thức sử dụng dịch vụ.",
+        "Kickoff: Lịch họp khởi động 45 phút vào thứ Tư.",
+        "Contacts: Đầu mối kỹ thuật và quản lý tài khoản."
+      ],
+      "keyVocabulary": [
+        "kickoff",
+        "onboarding",
+        "dedicated",
+        "milestone"
+      ],
+      "modelEssay": "Subject: Welcome Aboard! Your Onboarding Kickoff & Support Contacts\n\nDear Ms. Novak,\n\nWelcome to our platform! We are thrilled to partner with your European operations team. Your onboarding kickoff call is scheduled for Wednesday at 3:00 PM CET.\n\nTuan Tran will serve as your Integration Lead, and I remain your primary Account Manager. Attached is a short pre-call checklist to help us hit the ground running.",
+      "translationVi": "Chủ đề: Chào mừng Quý đối tác! Lịch họp Khởi động & Đầu mối Hỗ trợ...",
+      "tips": "Dùng thành ngữ tự nhiên 'hit the ground running' (bắt tay vào việc ngay hiệu quả)."
+    },
+    {
+      "id": "ielts-w-toeic-99",
+      "task": "Task 2",
+      "type": "Advantage/Disadvantage: Dynamic Surge Pricing in Services",
+      "bandTarget": "7.5+",
+      "prompt": "Ride-hailing apps, airlines, and hotels increasingly use dynamic pricing that raises rates sharply during peak demand. Discuss the advantages and disadvantages for businesses and consumers.",
+      "outline": [
+        "Intro: Giới thiệu cơ chế định giá linh hoạt theo cung cầu thời gian thực.",
+        "Advantages: Điều tiết nguồn cung (thu hút tài xế ra đường giờ cao điểm), tối ưu doanh thu.",
+        "Disadvantages: Gây bức xúc cho khách hàng và khó dự báo chi phí.",
+        "Conclusion: Cần giới hạn mức trần giá trong tình huống khẩn cấp."
+      ],
+      "keyVocabulary": [
+        "dynamic pricing",
+        "surge",
+        "allocation",
+        "price gouging"
+      ],
+      "modelEssay": "Real-time dynamic pricing adjusts fares instantly as demand fluctuates. While this mechanism balances scarce supply during peak hours, unchecked surges risk alienating loyal customers.\n\nHigher peak rates incentivize extra drivers or flights to serve busy routes and maximize asset utilization. However, steep unexpected spikes during storms or holidays feel unfair to commuters. Setting transparent surge caps preserves trust while retaining market flexibility.",
+      "translationVi": "Định giá linh hoạt theo thời gian thực điều chỉnh giá ngay khi cung cầu biến động...",
+      "tips": "Nêu đề xuất đặt mức trần (surge caps) trong trường hợp khẩn cấp để cân bằng lợi ích."
+    },
+    {
+      "id": "ielts-w-toeic-100",
+      "task": "TOEIC Business Email",
+      "type": "Email: Requesting Final Sign-Off on Project Closure",
+      "bandTarget": "7.0+",
+      "prompt": "Write a concise project-closure email to a client sponsor confirming all deliverables are live, summarizing final metrics, and requesting formal sign-off.",
+      "outline": [
+        "Completion: Xác nhận toàn bộ hạng mục Phase 1 đã vận hành ổn định.",
+        "Metrics: Thời gian tải giảm 40%, 0 lỗi nghiêm trọng.",
+        "Sign-off: Đề nghị ký biên bản nghiệm thu bàn giao trong 3 ngày."
+      ],
+      "keyVocabulary": [
+        "sign-off",
+        "deliverable",
+        "handover",
+        "post-launch"
+      ],
+      "modelEssay": "Subject: Project Closure & Final Sign-Off Request – Portal Upgrade\n\nDear Mr. Patel,\n\nWe are pleased to confirm that all Phase 1 deliverables for the Client Portal Upgrade are live and passed final QA with zero critical defects and a 40% faster page load.\n\nAttached is the Project Closure Certificate. Kindly review and return a signed copy by Friday to formally transition the portal to our 24/7 maintenance team.",
+      "translationVi": "Chủ đề: Đóng Dự án & Yêu cầu Ký Nghiệm thu Cuối cùng – Nâng cấp Cổng Khách hàng...",
+      "tips": "Nêu rõ kết quả đo lường đạt được trước khi đề nghị ký biên bản nghiệm thu."
+    },
+    {
+      "id": "ielts-w-toeic-101",
+      "task": "TOEIC Business Email",
+      "type": "Email: Requesting Extension on Audit Submission",
+      "bandTarget": "7.0+",
+      "prompt": "Write a formal email to an external compliance auditor requesting a 5-day extension to submit regional warehouse inventory logs due to an ERP upgrade.",
+      "outline": [
+        "Request: Xin gia hạn 5 ngày làm việc cho báo cáo kiểm kê.",
+        "Reason: Đang hoàn tất đối chiếu sau nâng cấp ERP cuối tuần.",
+        "Commitment: Cam kết nộp đủ file đã ký trước 17:00 thứ Tư tuần sau."
+      ],
+      "keyVocabulary": [
+        "extension",
+        "reconciliation",
+        "compliance",
+        "submit"
+      ],
+      "modelEssay": "Subject: Request for 5-Day Extension: Q4 Inventory Audit Logs\n\nDear Mr. Tan,\n\nDue to a scheduled ERP database migration completed this weekend, our regional warehouses are finishing final stock reconciliations. Could we request a five-business-day extension to submit the signed Q4 inventory logs?\n\nWe will upload the complete package to your secure portal by next Wednesday at 5:00 PM.",
+      "translationVi": "Chủ đề: Yêu cầu gia hạn 5 ngày: Nhật ký Kiểm kê Tồn kho Quý 4...",
+      "tips": "Nêu lý do kỹ thuật khách quan và ấn định giờ nộp cam kết cụ thể."
+    },
+    {
+      "id": "ielts-w-toeic-102",
+      "task": "TOEIC Business Memo",
+      "type": "Memo: Holiday Office Closure & On-Call Schedule",
+      "bandTarget": "6.5+",
+      "prompt": "Write an internal memo announcing office closure dates for the Lunar New Year break and listing emergency IT and Facilities on-call contacts.",
+      "outline": [
+        "Dates: Nghỉ lễ từ thứ Hai đến hết thứ Sáu tuần tới.",
+        "Preparation: Bật trả lời tự động (Out-of-Office) và tắt thiết bị điện.",
+        "Emergency: Danh sách trực khẩn cấp IT & Tòa nhà."
+      ],
+      "keyVocabulary": [
+        "closure",
+        "on-call",
+        "auto-responder",
+        "resume"
+      ],
+      "modelEssay": "MEMORANDUM\nTo: All Staff\nFrom: Office Administration\nSubject: Holiday Closure & Emergency Contacts\n\nOur offices will be closed from Monday through Friday next week for the holiday break, resuming normal hours the following Monday at 8:30 AM. Please activate your Out-of-Office email auto-responder before leaving.\n\nFor urgent building or IT issues during the break, contact the on-call hotline at 090-xxx-xxxx.",
+      "translationVi": "BẢN GHI NHỚ: Lịch nghỉ lễ Văn phòng & Đầu mối Trực Khẩn cấp...",
+      "tips": "Nhắc nhân viên bật tự động trả lời email để khách hàng không bị chờ đợi."
+    },
+    {
+      "id": "ielts-w-toeic-103",
+      "task": "Task 2",
+      "type": "Opinion: Banning Single-Use Plastics in Corporate Cafeterias",
+      "bandTarget": "7.0+",
+      "prompt": "Large corporations should prohibit all single-use plastic cups, cutlery, and food containers in workplace cafeterias. To what extent do you agree?",
+      "outline": [
+        "Intro: Hoàn toàn đồng ý.",
+        "Body 1: Lượng rác thải nhựa từ văn phòng lớn rất khổng lồ mỗi ngày.",
+        "Body 2: Khay inox/gốm và bình nước cá nhân dễ triển khai với chi phí thấp.",
+        "Conclusion: Doanh nghiệp lớn nên đi đầu làm gương về tiêu dùng xanh."
+      ],
+      "keyVocabulary": [
+        "single-use",
+        "reusable",
+        "cafeteria",
+        "waste reduction"
+      ],
+      "modelEssay": "Office cafeterias generate thousands of disposable cups and containers every week. I strongly agree that large employers should ban single-use plastics onsite.\n\nSwitching to washable ceramic mugs, stainless cutlery, and subsidized reusable lunchboxes cuts landfill waste immediately. Although dishwashing adds minor utility costs, bulk procurement and lower waste-hauling fees quickly offset the expense while reinforcing corporate sustainability values.",
+      "translationVi": "Căng-tin văn phòng thải ra hàng nghìn cốc và hộp nhựa dùng một lần mỗi tuần...",
+      "tips": "Nêu rõ chi phí rửa bát đĩa được bù đắp bởi phí thu gom rác giảm xuống."
+    },
+    {
+      "id": "ielts-w-toeic-104",
+      "task": "TOEIC Business Email",
+      "type": "Email: Confirming Freight Insurance Coverage",
+      "bandTarget": "7.0+",
+      "prompt": "Write an email to a marine insurance broker confirming all-risk coverage for a $250,000 electronics shipment from Hai Phong to Rotterdam.",
+      "outline": [
+        "Shipment: Lô hàng điện tử trị giá 250.000 USD, cảng đi Hải Phòng, cảng đến Rotterdam.",
+        "Coverage: Xác nhận gói bảo hiểm mọi rủi ro (All-Risk) kèm điều khoản chống ẩm.",
+        "Certificate: Yêu cầu gửi chứng thư bảo hiểm PDF trước ngày tàu chạy."
+      ],
+      "keyVocabulary": [
+        "all-risk",
+        "marine insurance",
+        "consignment",
+        "certificate"
+      ],
+      "modelEssay": "Subject: Insurance Confirmation: $250,000 Shipment (Hai Phong to Rotterdam)\n\nDear Underwriting Team,\n\nPlease confirm All-Risk marine cargo coverage for our $250,000 consumer electronics consignment departing Hai Phong on October 22 aboard MV Pacific Star, bound for Rotterdam.\n\nKindly include standard moisture-damage protection and email the signed insurance certificate by Thursday afternoon.",
+      "translationVi": "Chủ đề: Xác nhận Bảo hiểm: Lô hàng 250.000 USD (Hải Phòng – Rotterdam)...",
+      "tips": "Ghi rõ giá trị lô hàng, tên tàu và điều khoản bảo vệ chống ẩm đặc thù cho hàng điện tử."
+    },
+    {
+      "id": "ielts-w-toeic-105",
+      "task": "Task 1",
+      "type": "Line Graph: Factory Defect Rates Over Six Quarters",
+      "bandTarget": "7.0+",
+      "prompt": "Summarize a line graph showing electronics assembly defect rates falling from 4.8% in Q1 2025 to 0.9% in Q2 2026 after introducing optical inspection.",
+      "outline": [
+        "Overview: Tỷ lệ lỗi giảm liên tục trong 6 quý, đặc biệt nhanh sau khi lắp máy kiểm tra quang học.",
+        "Detail 1: Q1–Q2 2025 giữ quanh 4.5–4.8%.",
+        "Detail 2: Từ Q3 2025 giảm mạnh xuống còn 0.9% ở Q2 2026."
+      ],
+      "keyVocabulary": [
+        "defect rate",
+        "optical inspection",
+        "steady decline",
+        "plummet"
+      ],
+      "modelEssay": "The line graph illustrates assembly-line defect rates over six quarters from Q1 2025 to Q2 2026. Overall, product defects fell markedly following the installation of automated optical inspection in mid-2025.\n\nIn the first two quarters of 2025, defect rates remained elevated at 4.8% and 4.5%. After optical scanners went live in Q3 2025, defects dropped sharply to 2.4% and continued declining steadily to a low of 0.9% by Q2 2026.",
+      "translationVi": "Biểu đồ đường minh họa tỷ lệ lỗi dây chuyền lắp ráp qua 6 quý...",
+      "tips": "Nêu rõ mốc thời điểm bước ngoặt (Q3 2025) làm tỷ lệ lỗi giảm mạnh."
+    },
+    {
+      "id": "ielts-w-toeic-106",
+      "task": "TOEIC Business Email",
+      "type": "Email: Following Up on Unanswered Partnership Proposal",
+      "bandTarget": "7.0+",
+      "prompt": "Write a polite, low-pressure follow-up email 10 days after sending a co-marketing partnership proposal that has not yet received a reply.",
+      "outline": [
+        "Recall: Nhắc nhẹ đề xuất hợp tác đồng tiếp thị gửi ngày 4.",
+        "Value: Tóm tắt ngắn 1 câu lợi ích chung cho quý 4.",
+        "Easy Out: Hỏi xem có cần gửi thêm thông tin hay trao đổi lại vào tháng sau."
+      ],
+      "keyVocabulary": [
+        "follow up",
+        "co-marketing",
+        "bandwidth",
+        "align"
+      ],
+      "modelEssay": "Subject: Re: Q4 Co-Marketing Partnership Proposal\n\nHi Ms. Linh,\n\nI hope your week is going smoothly. I wanted to briefly follow up on the Q4 co-marketing proposal I sent on October 4.\n\nGiven your upcoming holiday campaign, partnering on a bundled newsletter could boost sign-ups for both teams with minimal setup. If now isn't the right time, please let me know when it might make sense to revisit.",
+      "translationVi": "Chủ đề: Phản hồi: Đề xuất Hợp tác Đồng Tiếp thị Quý 4...",
+      "tips": "Giữ giọng điệu nhẹ nhàng, không thúc ép để người nhận thoải mái trả lời."
+    },
+    {
+      "id": "ielts-w-toeic-107",
+      "task": "Task 2",
+      "type": "Problem & Solution: Skill Shortages in Green Energy",
+      "bandTarget": "7.5+",
+      "prompt": "The rapid shift toward solar, wind, and electric vehicles has created an acute shortage of certified technicians. What causes this gap, and how can governments and industry close it?",
+      "outline": [
+        "Intro: Thực trạng thiếu hụt kỹ thuật viên năng lượng sạch.",
+        "Causes: Chương trình đào tạo nghề chậm cập nhật và ít người trẻ chọn ngành kỹ thuật.",
+        "Solutions: Học bổng nghề hợp tác doanh nghiệp - trường cao đẳng và chứng chỉ chuyển đổi cho thợ điện truyền thống.",
+        "Conclusion: Đào tạo chuyển đổi nhanh (upskilling) là chìa khóa."
+      ],
+      "keyVocabulary": [
+        "vocational training",
+        "apprenticeship",
+        "certification",
+        "transition"
+      ],
+      "modelEssay": "Expanding renewable grids and EV fleets requires thousands of qualified installers, yet vocational pipelines lag behind industry demand. Targeted apprenticeships and fast-track retraining can bridge this gap.\n\nOutdated technical curricula and low awareness among students limit new entrants. Governments should co-fund paid apprenticeships with energy firms while offering streamlined certification programs that help conventional electricians transition into solar and battery maintenance.",
+      "translationVi": "Mở rộng lưới điện tái tạo và xe điện đòi hỏi hàng nghìn kỹ thuật viên đạt chuẩn, nhưng đào tạo nghề chưa theo kịp...",
+      "tips": "Nhấn mạnh giải pháp chuyển đổi nhanh cho thợ điện truyền thống."
+    },
+    {
+      "id": "ielts-w-toeic-108",
+      "task": "TOEIC Business Email",
+      "type": "Email: Confirming Guest Speaker Travel Itinerary",
+      "bandTarget": "6.5+",
+      "prompt": "Write an email confirming flight details, airport pickup, and hotel check-in for a keynote speaker visiting for your annual summit.",
+      "outline": [
+        "Flight: Xác nhận mã chuyến bay VN214 hạ cánh lúc 14:20.",
+        "Pickup: Tài xế cầm bảng tên đón tại Cổng A.",
+        "Hotel: Phòng đã đặt sẵn tại khách sạn Rex, nhận phòng từ 15:00."
+      ],
+      "keyVocabulary": [
+        "itinerary",
+        "pickup",
+        "confirmation",
+        "accommodations"
+      ],
+      "modelEssay": "Subject: Confirmed Travel Itinerary – Annual Logistics Summit\n\nDear Dr. Park,\n\nWe are delighted to confirm your travel arrangements for next week's summit. You are booked on Flight VN214 arriving at Tan Son Nhat Airport at 2:20 PM on Thursday.\n\nOur driver will meet you outside Arrival Gate A holding a Summit sign and take you directly to the Rex Hotel, where your room is reserved under confirmation #RX-882.",
+      "translationVi": "Chủ đề: Xác nhận Lịch trình Di chuyển – Hội nghị Hậu cần Thường niên...",
+      "tips": "Cung cấp đầy đủ giờ hạ cánh, điểm đón cụ thể và mã đặt phòng."
+    },
+    {
+      "id": "ielts-w-toeic-109",
+      "task": "TOEIC Business Proposal",
+      "type": "Proposal: Cross-Training Warehouse & Support Staff",
+      "bandTarget": "7.0+",
+      "prompt": "Write a concise proposal recommending cross-training 15% of warehouse and customer-support staff to handle peak-season order surges without relying solely on temporary hires.",
+      "outline": [
+        "Problem: Mùa cao điểm thiếu người xử lý đơn hàng và trả lời tin nhắn, thuê ngoài chất lượng không đều.",
+        "Proposal: Đào tạo chéo 15% nhân sự nội bộ có phụ cấp tăng cường.",
+        "Benefit: Giảm lỗi giao hàng 25% và tiết kiệm chi phí tuyển thời vụ."
+      ],
+      "keyVocabulary": [
+        "cross-training",
+        "peak surge",
+        "agility",
+        "retention"
+      ],
+      "modelEssay": "PROPOSAL: Peak-Season Cross-Training Program\n\nRationale: Hiring untrained temporary workers during November sales spikes increases picking errors and support delays.\n\nPlan: Cross-train 15% of back-office and support staff on basic order-verification and tier-1 tracking workflows, offering a modest peak-shift stipend. This builds internal agility while cutting seasonal recruiting costs.",
+      "translationVi": "ĐỀ XUẤT: Chương trình Đào tạo Chéo Mùa Cao điểm...",
+      "tips": "Kết hợp phụ cấp khuyến khích để nhân viên hào hứng tham gia đào tạo chéo."
+    },
+    {
+      "id": "ielts-w-toeic-110",
+      "task": "Task 2",
+      "type": "Discussion: Automation in Healthcare Diagnostics",
+      "bandTarget": "7.5+",
+      "prompt": "AI diagnostic tools can analyze medical scans faster than human doctors. Some welcome this as lifesaving, while others worry about accountability and empathy. Discuss both views.",
+      "outline": [
+        "Intro: AI hỗ trợ chẩn đoán hình ảnh y khoa.",
+        "Body 1: Lợi ích phát hiện sớm ung thư/tổn thương nhỏ và giảm tải cho bác sĩ.",
+        "Body 2: Rủi ro trách nhiệm pháp lý khi AI sai và thiếu sự đồng cảm con người.",
+        "Conclusion: AI là công cụ hỗ trợ quyết định, bác sĩ vẫn chịu trách nhiệm cuối."
+      ],
+      "keyVocabulary": [
+        "diagnostics",
+        "accountability",
+        "triage",
+        "human oversight"
+      ],
+      "modelEssay": "Diagnostic algorithms increasingly rival specialists in spotting subtle patterns on X-rays and MRIs. While AI triage speeds up early detection, clinical accountability must remain firmly with human physicians.\n\nAutomated screening reduces radiologist fatigue in overcrowded clinics, flagging urgent cases within seconds. Nevertheless, opaque model errors raise legal liability questions, and patients still need empathetic doctors to explain treatment choices. AI should therefore act strictly as a second pair of eyes.",
+      "translationVi": "Thuật toán chẩn đoán ngày càng hỗ trợ đắc lực trong việc phát hiện sớm bất thường trên phim chụp...",
+      "tips": "Dùng cụm 'second pair of eyes' để diễn tả vai trò trợ lý của AI."
+    },
+    {
+      "id": "ielts-w-toeic-111",
+      "task": "TOEIC Business Email",
+      "type": "Email: Requesting Missing Shipping Documents",
+      "bandTarget": "6.5+",
+      "prompt": "Write an email to an overseas supplier requesting a corrected Packing List and Bill of Lading because the carton weights on the original documents do not match.",
+      "outline": [
+        "Issue: Trọng lượng thùng hàng trên Packing List và Vận đơn không khớp (lệch 120 kg).",
+        "Impact: Hải quan tạm giữ lô hàng chờ chỉnh sửa.",
+        "Request: Gửi bản PDF sửa đúng trong hôm nay."
+      ],
+      "keyVocabulary": [
+        "packing list",
+        "discrepancy",
+        "bill of lading",
+        "amendment"
+      ],
+      "modelEssay": "Subject: Urgent: Weight Discrepancy on Packing List & B/L (#PO-904)\n\nDear Export Team,\n\nOur customs broker noticed a 120 kg weight discrepancy between the Packing List and the Bill of Lading for PO #904, which is holding up port release.\n\nPlease issue corrected PDF copies matching the actual container scale weight by 4:00 PM today so we can clear customs without storage penalties.",
+      "translationVi": "Chủ đề: Khẩn: Sai lệch Trọng lượng trên Packing List & Vận đơn (#PO-904)...",
+      "tips": "Nêu chính xác con số sai lệch (120 kg) để bên xuất khẩu sửa ngay."
+    },
+    {
+      "id": "ielts-w-toeic-112",
+      "task": "Task 2",
+      "type": "Opinion: Right to Repair for Consumer Electronics",
+      "bandTarget": "7.5+",
+      "prompt": "Electronics manufacturers should be legally required to sell spare parts and publish repair manuals for at least seven years after a product launches. Do you agree?",
+      "outline": [
+        "Intro: Đồng ý mạnh mẽ.",
+        "Body 1: Kéo dài tuổi thọ thiết bị, giảm rác thải điện tử và tiết kiệm cho người dùng.",
+        "Body 2: Thúc đẩy ngành sửa chữa độc lập mà vẫn bảo vệ bí mật sở hữu trí tuệ cốt lõi.",
+        "Conclusion: Quyền tự sửa chữa là bước tiến tất yếu của kinh tế tuần hoàn."
+      ],
+      "keyVocabulary": [
+        "right to repair",
+        "spare parts",
+        "longevity",
+        "circular economy"
+      ],
+      "modelEssay": "Making laptops and appliances difficult to open forces premature replacement. I strongly agree that manufacturers should supply spare parts and repair guides for seven years.\n\nAccessible batteries and screens double device lifespans, saving households money while curbing toxic e-waste. Providing standardized diagnostic manuals empowers local repair shops without exposing proprietary chip designs.",
+      "translationVi": "Thiết kế thiết bị khó tháo lắp buộc người dùng phải thay mới sớm gây lãng phí...",
+      "tips": "Phản biện được nỗi lo lộ bí mật công nghệ bằng cách tách biệt linh kiện thay thế thông thường."
+    },
+    {
+      "id": "ielts-w-toeic-113",
+      "task": "TOEIC Business Email",
+      "type": "Email: Announcing Internal Promotion & Team Reorganization",
+      "bandTarget": "7.0+",
+      "prompt": "Write an internal announcement congratulating a senior analyst on their promotion to Analytics Manager and outlining updated reporting lines.",
+      "outline": [
+        "Announcement: Chúc mừng chị Thảo thăng chức Quản lý Phân tích Dữ liệu từ 1/11.",
+        "Achievements: Dẫn dắt dự án tự động hóa báo cáo tiết kiệm 300 giờ/quý.",
+        "Reporting Line: Nhóm BI gồm 4 bạn sẽ báo cáo trực tiếp cho chị Thảo."
+      ],
+      "keyVocabulary": [
+        "promotion",
+        "reporting line",
+        "milestone",
+        "leadership"
+      ],
+      "modelEssay": "Subject: Team Announcement: Thao Nguyen Promoted to Analytics Manager\n\nDear Team,\n\nI am delighted to announce that Thao Nguyen has been promoted to Analytics Manager effective November 1. Over the past two years, Thao led our automated KPI dashboard rollout, saving 300 manual hours per quarter.\n\nGoing forward, the four-person BI team will report directly to Thao. Please join me in congratulating her!",
+      "translationVi": "Chủ đề: Thông báo Nội bộ: Chị Thảo Nguyễn Thăng chức Quản lý Phân tích...",
+      "tips": "Nêu thành tích cụ thể (tiết kiệm 300 giờ/quý) để tập thể thấy sự công tâm."
+    },
+    {
+      "id": "ielts-w-toeic-114",
+      "task": "TOEIC Business Memo",
+      "type": "Memo: Updated Visitor Wi-Fi & Guest Network Access",
+      "bandTarget": "6.5+",
+      "prompt": "Write a short IT memo explaining that guest Wi-Fi passwords now rotate daily and must be generated via the Reception tablet rather than shared verbally.",
+      "outline": [
+        "Change: Mật khẩu Wi-Fi khách đổi hằng ngày từ thứ Hai tới.",
+        "How-to: Khách quét mã QR tại quầy lễ tân để lấy mật khẩu dùng trong 24 giờ.",
+        "Security: Tuyệt đối không chia sẻ mật khẩu Wi-Fi nội bộ cho khách."
+      ],
+      "keyVocabulary": [
+        "guest network",
+        "rotate",
+        "QR code",
+        "segregation"
+      ],
+      "modelEssay": "MEMORANDUM\nTo: All Staff\nFrom: IT Security\nSubject: New Daily Guest Wi-Fi QR Access\n\nEffective next Monday, guest Wi-Fi passwords will rotate every 24 hours. Visiting clients can scan the QR code at Reception to receive an instant one-day pass.\n\nPlease never share internal corporate Wi-Fi credentials with external guests.",
+      "translationVi": "BẢN GHI NHỚ: Quy trình Truy cập Wi-Fi Khách qua Mã QR Hằng ngày...",
+      "tips": "Ngắn gọn, dễ làm theo ngay tại quầy lễ tân."
+    },
+    {
+      "id": "ielts-w-toeic-115",
+      "task": "Task 1",
+      "type": "Pie Charts: Global Smartphone Revenue vs. Unit Share",
+      "bandTarget": "7.0+",
+      "prompt": "Summarize two pie charts contrasting global smartphone unit market share with total operating profit share across four leading manufacturers.",
+      "outline": [
+        "Overview: Một hãng dù chiếm tỷ trọng số lượng máy nhỏ hơn nhưng lại thu về phần lớn lợi nhuận ngành.",
+        "Detail 1: Hãng A chiếm 22% số lượng nhưng nắm 68% lợi nhuận.",
+        "Detail 2: Các hãng còn lại cạnh tranh ở phân khúc phổ thông biên lãi mỏng."
+      ],
+      "keyVocabulary": [
+        "unit share",
+        "profit margin",
+        "disproportionate",
+        "contrast"
+      ],
+      "modelEssay": "The two pie charts contrast global smartphone unit shipments with industry profit share across four brands. Overall, profitability is heavily concentrated in one premium brand despite more evenly split unit volumes.\n\nBrand A accounted for only 22% of units shipped yet captured 68% of total operating profits. Conversely, Brands B and C shipped a combined 48% of devices but earned just 21% of sector profits due to lower average selling prices.",
+      "translationVi": "Hai biểu đồ tròn đối chiếu thị phần số lượng máy bán ra và thị phần lợi nhuận ngành điện thoại...",
+      "tips": "Dùng từ nối đối lập mạnh: 'yet captured', 'Conversely'."
+    },
+    {
+      "id": "ielts-w-toeic-116",
+      "task": "TOEIC Business Email",
+      "type": "Email: Confirming Receipt of Signed Contract",
+      "bandTarget": "6.5+",
+      "prompt": "Write a concise confirmation email acknowledging receipt of a fully countersigned service agreement and attaching the PDF for the client's records.",
+      "outline": [
+        "Confirm: Xác nhận đã nhận bản hợp đồng đã ký đủ hai bên.",
+        "Attachment: Đính kèm bản PDF lưu trữ.",
+        "Next Step: Đội triển khai sẽ gửi lịch họp khởi động trong 24 giờ."
+      ],
+      "keyVocabulary": [
+        "countersigned",
+        "executed copy",
+        "kickoff",
+        "records"
+      ],
+      "modelEssay": "Subject: Fully Executed Contract Attached – Service Agreement #SA-2026\n\nDear Ms. Han,\n\nThank you for returning the signed agreement. Attached is the fully countersigned PDF copy for your legal and accounting records.\n\nOur implementation lead will reach out within 24 hours to schedule next week's kickoff call. We look forward to working together!",
+      "translationVi": "Chủ đề: Đính kèm Hợp đồng Đã Ký Đầy Đủ – Thỏa thuận #SA-2026...",
+      "tips": "Dùng thuật ngữ chuẩn 'countersigned' / 'fully executed copy'."
+    },
+    {
+      "id": "ielts-w-toeic-117",
+      "task": "Task 2",
+      "type": "Opinion: Teaching Entrepreneurship in Universities",
+      "bandTarget": "7.0+",
+      "prompt": "Universities should require every undergraduate student, regardless of major, to take at least one practical course in entrepreneurship and project budgeting. Do you agree?",
+      "outline": [
+        "Intro: Đồng ý phần lớn.",
+        "Body 1: Kỹ năng lập ngân sách, gọi vốn và giải quyết vấn đề hữu ích cho mọi ngành.",
+        "Body 2: Không phải ai cũng mở công ty, nhưng tư duy làm chủ (intrapreneurship) giúp tiến xa khi đi làm.",
+        "Conclusion: Khóa học thực hành giúp sinh viên thích nghi tốt hơn với thị trường lao động."
+      ],
+      "keyVocabulary": [
+        "entrepreneurship",
+        "budgeting",
+        "intrapreneurship",
+        "interdisciplinary"
+      ],
+      "modelEssay": "Practical business literacy benefits engineers, designers, and healthcare graduates alike. I strongly agree that every undergraduate degree should include a foundational course in entrepreneurship and budgeting.\n\nLearning how to validate customer needs, price a service, and manage a break-even budget prepares graduates whether they launch startups or lead internal corporate projects. Combining technical majors with commercial fluency builds a far more adaptable workforce.",
+      "translationVi": "Kiến thức kinh doanh thực tiễn mang lại lợi ích cho cả sinh viên kỹ thuật, thiết kế lẫn y tế...",
+      "tips": "Đề cập khái niệm 'intrapreneurship' (tinh thần khởi nghiệp trong lòng doanh nghiệp)."
+    },
+    {
+      "id": "ielts-w-toeic-118",
+      "task": "TOEIC Business Email",
+      "type": "Email: Requesting Quotation for Office Furniture",
+      "bandTarget": "6.5+",
+      "prompt": "Write an email to a commercial furniture vendor requesting a quote for 40 ergonomic task chairs and 20 height-adjustable desks, including delivery and assembly.",
+      "outline": [
+        "Items: 40 ghế công thái học lưng lưới + 20 bàn nâng hạ điện.",
+        "Services: Báo giá đã bao gồm VAT, giao hàng tầng 5 và lắp đặt.",
+        "Warranty: Hỏi rõ chính sách bảo hành 5 năm cho piston và động cơ bàn."
+      ],
+      "keyVocabulary": [
+        "ergonomic",
+        "assembly",
+        "warranty",
+        "quotation"
+      ],
+      "modelEssay": "Subject: RFQ: 40 Ergonomic Chairs & 20 Standing Desks\n\nDear Sales Team,\n\nWe are furnishing a new engineering floor and would like a formal quotation for 40 mesh ergonomic chairs and 20 dual-motor standing desks.\n\nPlease ensure pricing includes VAT, delivery to our 5th-floor office (elevator access available), onsite assembly, and five-year warranty terms. Kindly reply by Friday.",
+      "translationVi": "Chủ đề: Yêu cầu Báo giá: 40 Ghế Công thái học & 20 Bàn Nâng hạ...",
+      "tips": "Nêu rõ điều kiện vận chuyển (tầng 5 có thang máy) để báo giá sát thực tế."
+    },
+    {
+      "id": "ielts-w-toeic-119",
+      "task": "Task 2",
+      "type": "Discussion: Shorter Product Lifespans vs. Consumer Choice",
+      "bandTarget": "7.5+",
+      "prompt": "Tech companies release new models every year with minor updates, encouraging frequent upgrades. Discuss the economic drivers behind this trend and its environmental impact.",
+      "outline": [
+        "Intro: Chu kỳ ra mắt sản phẩm hằng năm trong ngành công nghệ.",
+        "Drivers: Duy trì doanh thu phần cứng, cạnh tranh truyền thông và khấu hao pin.",
+        "Impact: Gia tăng khai thác khoáng sản và rác thải điện tử.",
+        "Conclusion: Cần kéo dài hỗ trợ phần mềm 5–7 năm để giảm nâng cấp lãng phí."
+      ],
+      "keyVocabulary": [
+        "planned obsolescence",
+        "incremental",
+        "e-waste",
+        "software support"
+      ],
+      "modelEssay": "Annual flagship launches keep consumer electronics brands in the spotlight, even when year-over-year hardware changes are incremental. While frequent releases sustain hardware revenue, they accelerate resource depletion.\n\nManufacturers rely on annual cycles and carrier trade-ins to stabilize quarterly sales. However, persuading users to replace functioning phones every 18 months swells global e-waste. Extending OS security updates to seven years lets buyers keep devices longer without sacrificing safety.",
+      "translationVi": "Việc ra mắt sản phẩm mới hằng năm giúp các hãng công nghệ giữ sức nóng truyền thông...",
+      "tips": "Chỉ ra giải pháp kéo dài thời gian cập nhật phần mềm (OS security updates)."
+    },
+    {
+      "id": "ielts-w-toeic-120",
+      "task": "TOEIC Business Email",
+      "type": "Email: Expressing Appreciation After Successful Audit",
+      "bandTarget": "7.0+",
+      "prompt": "Write a warm thank-you email to your cross-functional warehouse and finance teams after passing an annual ISO 9001 quality audit with zero major non-conformities.",
+      "outline": [
+        "Celebrate: Chúc mừng toàn đội vượt qua kiểm toán ISO 9001 với 0 lỗi nghiêm trọng.",
+        "Credit: Ghi nhận sự chuẩn bị hồ sơ của kho và đối chiếu số liệu của tài chính.",
+        "Reward: Mời toàn đội tiệc trà chiều thứ Sáu."
+      ],
+      "keyVocabulary": [
+        "non-conformity",
+        "cross-functional",
+        "milestone",
+        "appreciation"
+      ],
+      "modelEssay": "Subject: Congratulations! Zero Major Findings on Our ISO 9001 Audit\n\nDear Warehouse & Finance Teams,\n\nI am thrilled to share that we passed this week's external ISO 9001 surveillance audit with zero major non-conformities! The auditor specifically praised our clean pallet labeling and accurate invoice logs.\n\nThank you for weeks of disciplined teamwork. Please join us in the cafeteria this Friday at 4:00 PM for celebratory refreshments.",
+      "translationVi": "Chủ đề: Chúc mừng! Đạt Kiểm toán ISO 9001 với Không Lỗi Nghiêm trọng...",
+      "tips": "Trích dẫn lời khen cụ thể của kiểm toán viên để ghi nhận công sức từng bộ phận."
     }
   ]
 }

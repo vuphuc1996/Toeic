@@ -1130,7 +1130,33 @@
       "passage": "Dear Customer Support Team, I am writing regarding order VP-2841, which was delivered on October 28. Although the outer package was intact, the wireless keyboard inside was damaged and could not be used. I have attached photographs of the item and the original receipt. Could you please advise whether a replacement can be dispatched this week or whether I should return the product first? I would appreciate confirmation of the next steps by Friday. Thank you for your assistance.",
       "translation": "A customer reports a damaged keyboard and requests a replacement or return instructions.",
       "wordCount": 79,
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "confirmation",
+          "pos": "n",
+          "meaning": "sự xác nhận"
+        },
+        {
+          "word": "replacement",
+          "pos": "n",
+          "meaning": "sự thay thế; vật thay thế"
+        },
+        {
+          "word": "appreciate",
+          "pos": "v",
+          "meaning": "đánh giá cao, cảm kích"
+        },
+        {
+          "word": "assistance",
+          "pos": "n",
+          "meaning": "sự hỗ trợ; trợ giúp"
+        },
+        {
+          "word": "dispatch",
+          "pos": "n",
+          "meaning": "việc gửi đi; điều phối giao hàng"
+        }
+      ],
       "questions": [
         {
           "question": "What does the customer request?",
@@ -1240,7 +1266,33 @@
       "passage": "Please be advised that the east-wing elevators will be unavailable from 7:00 a.m. to noon on Saturday while technicians replace the control panels. Employees who need to access floors above the fifth level should use the west-wing elevators. The maintenance team expects normal service to resume by 12:30 p.m. Contractors must check in at the security desk before entering restricted areas. We apologize for any inconvenience and appreciate your cooperation.",
       "translation": "Thông báo bảo trì thang máy cánh đông vào sáng thứ Bảy.",
       "wordCount": 74,
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "inconvenience",
+          "pos": "n",
+          "meaning": "sự bất tiện; điều gây phiền hà"
+        },
+        {
+          "word": "maintenance",
+          "pos": "n",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "technician",
+          "pos": "n",
+          "meaning": "kỹ thuật viên"
+        },
+        {
+          "word": "contractor",
+          "pos": "n",
+          "meaning": "nhà thầu"
+        },
+        {
+          "word": "appreciate",
+          "pos": "v",
+          "meaning": "đánh giá cao, cảm kích"
+        }
+      ],
       "questions": [
         {
           "question": "When will the elevators be unavailable?",
@@ -1352,7 +1404,33 @@
       "passage": "Northstar Logistics is seeking a business analyst to support its regional operations team. Applicants should have at least three years of experience working with operational data and be comfortable preparing reports for senior managers. Familiarity with spreadsheet software and dashboard tools is required. The successful candidate will coordinate with warehouse supervisors, identify process delays, and recommend improvements. Applications, including a résumé and a brief cover letter, must be submitted through the careers portal by November 20.",
       "translation": "Tin tuyển dụng chuyên viên phân tích kinh doanh tại công ty logistics.",
       "wordCount": 76,
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "operational",
+          "pos": "adj",
+          "meaning": "thuộc vận hành"
+        },
+        {
+          "word": "application",
+          "pos": "n",
+          "meaning": "đơn; hồ sơ xin việc hoặc xin cấp phép"
+        },
+        {
+          "word": "experience",
+          "pos": "n",
+          "meaning": "kinh nghiệm; kiến thức hoặc kỹ năng tích lũy qua thực tế"
+        },
+        {
+          "word": "coordinate",
+          "pos": "v",
+          "meaning": "điều phối; phối hợp"
+        },
+        {
+          "word": "supervisor",
+          "pos": "n",
+          "meaning": "người giám sát; quản lý trực tiếp"
+        }
+      ],
       "questions": [
         {
           "question": "What is required from applicants?",
@@ -1464,7 +1542,33 @@
       "passage": "Hello Ms. Nguyen, Our accounting department has reviewed invoice INV-9037 for the office furniture delivered last month. The purchase order lists 24 desks, whereas the invoice indicates 26. Before we schedule payment, please confirm whether the additional two units were approved by the purchasing manager. If the invoice was issued in error, send us a corrected copy by Wednesday. Payment will be processed within five business days after the documents have been verified.",
       "translation": "Email yêu cầu nhà cung cấp xác nhận chênh lệch số lượng trên hóa đơn.",
       "wordCount": 73,
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "accounting",
+          "pos": "n",
+          "meaning": "kế toán"
+        },
+        {
+          "word": "department",
+          "pos": "n",
+          "meaning": "phòng ban; bộ phận"
+        },
+        {
+          "word": "additional",
+          "pos": "adj",
+          "meaning": "bổ sung; thêm"
+        },
+        {
+          "word": "purchasing",
+          "pos": "n",
+          "meaning": "việc mua hàng"
+        },
+        {
+          "word": "Wednesday",
+          "pos": "n",
+          "meaning": "Thứ Tư"
+        }
+      ],
       "questions": [
         {
           "question": "Why has payment not been scheduled?",
@@ -1574,7 +1678,33 @@
       "passage": "The sales team will depart for Singapore on Flight VN651 at 9:15 a.m. on Tuesday. All participants should arrive at the international terminal at least two hours before departure. The hotel shuttle will meet the group outside Gate 4 and take them to the Marina Business Hotel. Wednesday morning is reserved for client visits, while the regional sales conference begins at 1:30 p.m. on Thursday. Any changes to dietary requirements should be sent to the travel coordinator no later than Monday.",
       "translation": "Lịch trình chuyến công tác Singapore của nhóm kinh doanh.",
       "wordCount": 85,
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "participant",
+          "pos": "n",
+          "meaning": "người tham gia"
+        },
+        {
+          "word": "requirement",
+          "pos": "n",
+          "meaning": "yêu cầu; điều kiện cần"
+        },
+        {
+          "word": "coordinator",
+          "pos": "n",
+          "meaning": "điều phối viên"
+        },
+        {
+          "word": "conference",
+          "pos": "n",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "departure",
+          "pos": "n",
+          "meaning": "sự khởi hành"
+        }
+      ],
       "questions": [
         {
           "question": "Where will the hotel shuttle meet the group?",
@@ -1672,7 +1802,33 @@
       "passage": "Passage 1 – Customer email: Our branch has not received shipment 77102, although the tracking portal showed an expected delivery date of November 3. The items are required for a product launch next week. Please confirm the revised arrival date and whether partial delivery is possible.\n\nPassage 2 – Warehouse response: Shipment 77102 was held at the regional sorting center because one carton was incorrectly labeled. The carton has now been relabeled, and the remaining packages are scheduled to leave tonight. We can arrange a partial delivery of the available items tomorrow morning.",
       "translation": "Hai văn bản liên quan: email khách hàng hỏi đơn hàng và phản hồi từ kho.",
       "wordCount": 91,
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "warehouse",
+          "pos": "n",
+          "meaning": "nhà kho; kho hàng"
+        },
+        {
+          "word": "available",
+          "pos": "adj",
+          "meaning": "có sẵn; rảnh"
+        },
+        {
+          "word": "shipment",
+          "pos": "n",
+          "meaning": "lô hàng; việc vận chuyển hàng"
+        },
+        {
+          "word": "delivery",
+          "pos": "n",
+          "meaning": "sự giao hàng; việc chuyển phát"
+        },
+        {
+          "word": "response",
+          "pos": "n",
+          "meaning": "phản hồi; câu trả lời"
+        }
+      ],
       "questions": [
         {
           "question": "What caused the delay?",
@@ -1831,7 +1987,33 @@
       "passage": "The Human Resources Department will conduct a customer communication workshop on December 4 and 5 in Training Room 3. The workshop is open to employees who regularly communicate with customers by phone or email. Participants should bring a laptop and review the short preparation guide attached to the invitation. Attendance is limited to 20 people, so employees are encouraged to register before November 25. A confirmation email will be sent to everyone who secures a place.",
       "translation": "Thông báo khóa đào tạo kỹ năng giao tiếp khách hàng.",
       "wordCount": 76,
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "confirmation",
+          "pos": "n",
+          "meaning": "sự xác nhận"
+        },
+        {
+          "word": "communicate",
+          "pos": "v",
+          "meaning": "giao tiếp; truyền đạt"
+        },
+        {
+          "word": "participant",
+          "pos": "n",
+          "meaning": "người tham gia"
+        },
+        {
+          "word": "department",
+          "pos": "n",
+          "meaning": "phòng ban; bộ phận"
+        },
+        {
+          "word": "attendance",
+          "pos": "n",
+          "meaning": "sự tham dự; chuyên cần"
+        }
+      ],
       "questions": [
         {
           "question": "Who is the workshop intended for?",
@@ -1941,7 +2123,33 @@
       "passage": "Passage 1 – Invitation: The annual partners conference will take place on March 12 at the Riverside Convention Center. Registration opens at 8:00 a.m.\n\nPassage 2 – Venue notice: The main hall is available from 7:00 a.m. Exhibitors may deliver display materials through the loading entrance on the north side.\n\nPassage 3 – Organizer email: Due to a scheduling conflict, the opening presentation has been moved from 9:00 to 9:30 a.m. The registration desk will remain open until 10:00 a.m.",
       "translation": "Ba văn bản: thư mời, thông báo địa điểm và email cập nhật lịch.",
       "wordCount": 86,
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "registration",
+          "pos": "n",
+          "meaning": "việc đăng ký"
+        },
+        {
+          "word": "conference",
+          "pos": "n",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "available",
+          "pos": "adj",
+          "meaning": "có sẵn; rảnh"
+        },
+        {
+          "word": "exhibitor",
+          "pos": "n",
+          "meaning": "đơn vị trưng bày"
+        },
+        {
+          "word": "organizer",
+          "pos": "n",
+          "meaning": "người tổ chức"
+        }
+      ],
       "questions": [
         {
           "question": "What time does the opening presentation begin now?",
@@ -6815,7 +7023,33 @@
       "passage": "EMAIL FROM TRAINING\nTo: Department Supervisors\nFrom: Learning and Development\nSubject: Registration for the service workshop\n\nThe next customer service workshop will take place on April 18 in Training Room C. Each department may register up to four employees. Please submit names through the staff portal by April 10. Employees who attended the January session should not register again because the new workshop covers the same introductory material. A separate advanced session is planned for June.\n\nREPLY FROM OPERATIONS\nTo: Learning and Development\nFrom: Operations Supervisor\nSubject: Re: Registration for the service workshop\n\nOur department would like to register three employees: Linh Tran, Marco Ruiz, and Helen Park. None of them attended the January session. Could you confirm whether laptops will be provided? They will need to access the updated customer record system during the final exercise.\n\nThank you,\nOperations",
       "wordCount": 140,
       "translation": "Email đầu thông báo hội thảo dịch vụ khách hàng sẽ diễn ra ngày 18 tháng 4 tại Phòng đào tạo C. Mỗi bộ phận được đăng ký tối đa bốn nhân viên trước ngày 10 tháng 4. Người đã tham dự buổi học nhập môn tháng 1 không nên đăng ký lại; một buổi nâng cao riêng dự kiến tổ chức vào tháng 6. Trong thư trả lời, giám sát vận hành muốn đăng ký ba nhân viên và hỏi liệu máy tính xách tay có được cung cấp để thực hiện bài tập trên hệ thống hồ sơ khách hàng hay không.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "registration",
+          "pos": "n",
+          "meaning": "việc đăng ký"
+        },
+        {
+          "word": "department",
+          "pos": "n",
+          "meaning": "phòng ban; bộ phận"
+        },
+        {
+          "word": "supervisor",
+          "pos": "n",
+          "meaning": "người giám sát; quản lý trực tiếp"
+        },
+        {
+          "word": "operation",
+          "pos": "n",
+          "meaning": "hoạt động; vận hành"
+        },
+        {
+          "word": "training",
+          "pos": "n",
+          "meaning": "đào tạo; huấn luyện"
+        }
+      ],
       "questions": [
         {
           "question": "What is the purpose of the first email?",
@@ -6974,7 +7208,33 @@
       "passage": "CUSTOMER MESSAGE\nTo: Harbor Office Delivery\nFrom: Daniel Cho\nSubject: Delivery appointment\n\nOur office renovation is taking longer than expected, and the receiving area will not be ready on August 7. Could you move the delivery of order HO-8842 to August 12? The building manager has confirmed that the loading bay will be available after 10 A.M. on that date. Please let me know if the change affects the delivery charge.\n\nDELIVERY TEAM RESPONSE\nTo: Daniel Cho\nFrom: Harbor Office Delivery\nSubject: Re: Delivery appointment\n\nWe have moved order HO-8842 to August 12. The delivery window is 10 A.M. to noon, as requested. There is no additional charge because the request was received more than three business days before the original appointment. Please ensure that the loading bay is clear when the driver arrives.",
       "wordCount": 136,
       "translation": "Daniel cho biết việc cải tạo văn phòng kéo dài nên khu vực nhận hàng chưa sẵn sàng vào ngày 7 tháng 8. Anh đề nghị chuyển đơn HO-8842 sang ngày 12 tháng 8, sau 10 giờ sáng. Đội giao hàng xác nhận khung giờ mới từ 10 giờ đến trưa. Không phát sinh phí vì yêu cầu được gửi trước lịch hẹn ban đầu hơn ba ngày làm việc. Daniel cần bảo đảm khu vực bốc dỡ thông thoáng khi tài xế đến.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "appointment",
+          "pos": "n",
+          "meaning": "cuộc hẹn; lịch hẹn"
+        },
+        {
+          "word": "renovation",
+          "pos": "n",
+          "meaning": "việc cải tạo"
+        },
+        {
+          "word": "additional",
+          "pos": "adj",
+          "meaning": "bổ sung; thêm"
+        },
+        {
+          "word": "confirmed",
+          "pos": "adj",
+          "meaning": "đã xác nhận"
+        },
+        {
+          "word": "available",
+          "pos": "adj",
+          "meaning": "có sẵn; rảnh"
+        }
+      ],
       "questions": [
         {
           "question": "Why does Daniel request a new delivery date?",
@@ -7129,7 +7389,33 @@
       "passage": "NOTICE\nNOTICE TO ALL STAFF\n\nThe third-floor office will be closed for electrical inspection on Friday, November 21. Employees assigned to that floor should work remotely or use available desks on the second floor. The inspection is expected to finish by 3 P.M.; however, staff should wait for an all-clear message from Facilities before returning. The small meeting room on the third floor will remain unavailable throughout the day. Questions should be directed to extension 204.",
       "wordCount": 77,
       "translation": "Văn phòng tầng ba sẽ đóng cửa vào thứ Sáu, ngày 21 tháng 11 để kiểm tra điện. Nhân viên làm việc tại tầng này có thể làm việc từ xa hoặc sử dụng bàn trống ở tầng hai. Việc kiểm tra dự kiến hoàn tất trước 3 giờ chiều, nhưng nhân viên phải chờ thông báo xác nhận an toàn từ bộ phận Cơ sở vật chất trước khi quay lại. Phòng họp nhỏ ở tầng ba sẽ không sử dụng được trong cả ngày. Có thể liên hệ số máy lẻ 204 nếu cần hỏi thêm.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "electrical",
+          "pos": "adj",
+          "meaning": "thuộc về điện; liên quan đến hệ thống điện"
+        },
+        {
+          "word": "inspection",
+          "pos": "n",
+          "meaning": "sự kiểm tra; đợt thanh tra"
+        },
+        {
+          "word": "available",
+          "pos": "adj",
+          "meaning": "có sẵn; rảnh"
+        },
+        {
+          "word": "extension",
+          "pos": "n",
+          "meaning": "sự gia hạn; số máy lẻ"
+        },
+        {
+          "word": "employee",
+          "pos": "n",
+          "meaning": "nhân viên; người lao động"
+        }
+      ],
       "questions": [
         {
           "question": "Why will the third-floor office be closed?",
@@ -7271,7 +7557,33 @@
       "passage": "INTERNAL GUIDELINE\nTRAVEL EXPENSE SUBMISSIONS\n\nEmployees must submit travel expenses within ten calendar days of returning from a business trip. Original receipts are required for individual expenses above $25. For public transportation, a digital ticket or payment confirmation is acceptable. Claims missing required documents will be returned to the employee and may be delayed until the next payment cycle. Managers should approve complete claims within three business days.",
       "wordCount": 68,
       "translation": "Nhân viên phải gửi chi phí công tác trong vòng mười ngày theo lịch kể từ khi trở về. Hóa đơn gốc được yêu cầu đối với từng khoản chi trên 25 đô la. Với phương tiện công cộng, vé điện tử hoặc xác nhận thanh toán kỹ thuật số được chấp nhận. Hồ sơ thiếu giấy tờ sẽ được trả lại và có thể bị chuyển sang chu kỳ thanh toán tiếp theo. Quản lý nên phê duyệt hồ sơ đầy đủ trong vòng ba ngày làm việc.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "transportation",
+          "pos": "n",
+          "meaning": "sự vận chuyển; phương tiện giao thông"
+        },
+        {
+          "word": "confirmation",
+          "pos": "n",
+          "meaning": "sự xác nhận"
+        },
+        {
+          "word": "submission",
+          "pos": "n",
+          "meaning": "sự đệ trình; bài nộp"
+        },
+        {
+          "word": "guideline",
+          "pos": "n",
+          "meaning": "hướng dẫn; nguyên tắc chỉ đạo"
+        },
+        {
+          "word": "employee",
+          "pos": "n",
+          "meaning": "nhân viên; người lao động"
+        }
+      ],
       "questions": [
         {
           "question": "What is the deadline for submitting travel expenses?",
@@ -7417,7 +7729,33 @@
       "passage": "CUSTOMER BULLETIN\nPRODUCT NOTICE: MODEL AX-40\n\nNorthstar Electronics is asking customers who purchased an AX-40 desk scanner between February 1 and May 30 to stop using the device. A component may overheat during extended operation. Customers can request a free replacement by entering the serial number on the support website. The company will cover return shipping. Orders placed after May 30 use an updated component and are not included in this notice.\n\nSERVICE TEAM EMAIL\nTo: Customer Support Team\nFrom: Quality Assurance\nSubject: Handling AX-40 inquiries\n\nWhen customers contact us about an AX-40 scanner, first confirm the purchase date and serial number. If the device was purchased within the affected period, direct the customer to the replacement form. Do not promise a specific delivery date; replacement units are being shipped in batches. Escalate any report of smoke or unusual heat to the safety desk immediately.",
       "wordCount": 145,
       "translation": "Northstar Electronics yêu cầu khách hàng đã mua máy quét bàn AX-40 trong khoảng từ ngày 1 tháng 2 đến 30 tháng 5 ngừng sử dụng thiết bị vì một linh kiện có thể quá nóng khi vận hành lâu. Khách hàng có thể yêu cầu đổi miễn phí bằng cách nhập số sê-ri trên trang hỗ trợ; công ty chịu phí vận chuyển trả hàng. Đơn hàng sau ngày 30 tháng 5 dùng linh kiện đã cập nhật và không thuộc diện thông báo. Nhóm hỗ trợ cần xác nhận ngày mua và số sê-ri trước, hướng dẫn khách đủ điều kiện điền biểu mẫu đổi máy, không hứa ngày giao cụ thể và chuyển ngay báo cáo có khói hoặc nhiệt bất thường tới bộ phận an toàn.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "replacement",
+          "pos": "n",
+          "meaning": "sự thay thế; vật thay thế"
+        },
+        {
+          "word": "immediately",
+          "pos": "adv",
+          "meaning": "ngay lập tức"
+        },
+        {
+          "word": "electronic",
+          "pos": "adj",
+          "meaning": "điện tử"
+        },
+        {
+          "word": "component",
+          "pos": "n",
+          "meaning": "linh kiện; thành phần"
+        },
+        {
+          "word": "operation",
+          "pos": "n",
+          "meaning": "hoạt động; vận hành"
+        }
+      ],
       "questions": [
         {
           "question": "What issue is associated with the AX-40?",
@@ -7572,7 +7910,33 @@
       "passage": "EVENT ANNOUNCEMENT\nCAREER OPEN HOUSE\n\nThe annual career open house will be held on Saturday, September 13, from 9 A.M. to 1 P.M. at the Riverside Training Center. Visitors can speak with recruitment specialists, attend short sessions on interview preparation, and submit résumés for current openings. Registration is free, but attendees must reserve a time slot online. Parking is limited, so visitors are encouraged to use the public bus stop outside the east entrance. A confirmation email will include the room schedule.",
       "wordCount": 84,
       "translation": "Ngày hội nghề nghiệp thường niên diễn ra vào thứ Bảy, ngày 13 tháng 9, từ 9 giờ sáng đến 1 giờ chiều tại Trung tâm đào tạo Riverside. Khách có thể trao đổi với chuyên viên tuyển dụng, tham dự các buổi ngắn về chuẩn bị phỏng vấn và nộp hồ sơ cho vị trí đang tuyển. Việc đăng ký miễn phí nhưng người tham dự phải đặt khung giờ trực tuyến. Do chỗ đỗ xe hạn chế, ban tổ chức khuyến khích đi xe buýt và xuống tại điểm dừng bên ngoài lối vào phía Đông. Email xác nhận sẽ có lịch phòng.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "announcement",
+          "pos": "n",
+          "meaning": "thông báo"
+        },
+        {
+          "word": "registration",
+          "pos": "n",
+          "meaning": "việc đăng ký"
+        },
+        {
+          "word": "confirmation",
+          "pos": "n",
+          "meaning": "sự xác nhận"
+        },
+        {
+          "word": "recruitment",
+          "pos": "n",
+          "meaning": "việc tuyển dụng"
+        },
+        {
+          "word": "interview",
+          "pos": "v",
+          "meaning": "phỏng vấn; cuộc phỏng vấn"
+        }
+      ],
       "questions": [
         {
           "question": "What is the main purpose of the announcement?",
@@ -7714,7 +8078,33 @@
       "passage": "MAINTENANCE NOTICE\nThe annual inspection of office equipment will take place on May 6 and 7. Technicians will visit each department between 9 A.M. and 3 P.M. Employees should save their work and leave desktop computers powered on. Any device that cannot be inspected during the scheduled visit should be reported to Facilities by May 3. A temporary loan unit may be requested if essential equipment must be removed for repair.",
       "wordCount": 73,
       "translation": "Thông báo lịch kiểm tra thiết bị văn phòng vào ngày 6 và 7 tháng 5. Nhân viên cần để máy tính bật nguồn và báo trước ngày 3 nếu thiết bị không thể kiểm tra đúng lịch.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "maintenance",
+          "pos": "n",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "inspection",
+          "pos": "n",
+          "meaning": "sự kiểm tra; đợt thanh tra"
+        },
+        {
+          "word": "technician",
+          "pos": "n",
+          "meaning": "kỹ thuật viên"
+        },
+        {
+          "word": "department",
+          "pos": "n",
+          "meaning": "phòng ban; bộ phận"
+        },
+        {
+          "word": "equipment",
+          "pos": "n",
+          "meaning": "thiết bị; dụng cụ"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch025-part7-single-equipment-inspection:1",
@@ -7860,7 +8250,33 @@
       "passage": "TRAINING PORTAL MESSAGE\nRegistration for the project-management workshop is now open. The two-day workshop will be held June 18–19 in the West Training Center. Staff members must complete the online registration form and obtain approval from their supervisors by June 10. Because seating is limited to twenty-four participants, applications will be processed in the order received. A confirmation message will be sent within two business days.",
       "wordCount": 67,
       "translation": "Cổng đào tạo mở đăng ký workshop quản lý dự án trong hai ngày 18–19 tháng 6. Nhân viên cần hoàn tất biểu mẫu và xin quản lý phê duyệt trước ngày 10 tháng 6.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "registration",
+          "pos": "n",
+          "meaning": "việc đăng ký"
+        },
+        {
+          "word": "confirmation",
+          "pos": "n",
+          "meaning": "sự xác nhận"
+        },
+        {
+          "word": "participant",
+          "pos": "n",
+          "meaning": "người tham gia"
+        },
+        {
+          "word": "application",
+          "pos": "n",
+          "meaning": "đơn; hồ sơ xin việc hoặc xin cấp phép"
+        },
+        {
+          "word": "supervisor",
+          "pos": "n",
+          "meaning": "người giám sát; quản lý trực tiếp"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch025-part7-single-training-registration:1",
@@ -8006,7 +8422,33 @@
       "passage": "SERVICE QUALITY UPDATE\nThe customer support team received 486 survey responses in April. Overall satisfaction increased from 82 percent to 87 percent, mainly because average response time fell by three hours. However, comments about the returns process remained negative. The operations manager will review the current return instructions and propose revisions at the May 14 meeting. Team leaders are asked to share the updated procedure with all agents after approval.",
       "wordCount": 70,
       "translation": "Bản cập nhật cho biết mức hài lòng tăng nhờ thời gian phản hồi giảm. Tuy nhiên, quy trình đổi trả vẫn cần cải thiện và sẽ được xem xét tại cuộc họp ngày 14 tháng 5.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "instruction",
+          "pos": "n",
+          "meaning": "hướng dẫn; chỉ dẫn"
+        },
+        {
+          "word": "operation",
+          "pos": "n",
+          "meaning": "hoạt động; vận hành"
+        },
+        {
+          "word": "procedure",
+          "pos": "n",
+          "meaning": "quy trình; thủ tục"
+        },
+        {
+          "word": "response",
+          "pos": "n",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "increase",
+          "pos": "v",
+          "meaning": "sự gia tăng; tăng lên"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch025-part7-single-customer-feedback:1",
@@ -8152,7 +8594,33 @@
       "passage": "COMMUNITY LIBRARY ANNOUNCEMENT\nBeginning September 1, the Central Community Library will open at 8 A.M. on weekdays instead of 9 A.M. Weekend hours will remain unchanged. The earlier opening is intended to provide students and commuters with additional study time before work or classes. The self-service return box will continue to operate outside the building after closing. Visitors who need assistance with research databases should book a twenty-minute appointment with a librarian.",
       "wordCount": 74,
       "translation": "Thư viện mở cửa sớm hơn vào các ngày trong tuần từ ngày 1 tháng 9 để phục vụ sinh viên và người đi làm. Giờ cuối tuần không đổi.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "announcement",
+          "pos": "n",
+          "meaning": "thông báo"
+        },
+        {
+          "word": "appointment",
+          "pos": "n",
+          "meaning": "cuộc hẹn; lịch hẹn"
+        },
+        {
+          "word": "additional",
+          "pos": "adj",
+          "meaning": "bổ sung; thêm"
+        },
+        {
+          "word": "assistance",
+          "pos": "n",
+          "meaning": "sự hỗ trợ; trợ giúp"
+        },
+        {
+          "word": "commuter",
+          "pos": "n",
+          "meaning": "người đi làm hằng ngày"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch025-part7-single-library-hours:1",
@@ -8302,7 +8770,33 @@
       "passage": "EMAIL\nTo: Department Coordinators\nSubject: Conference room reservations\nThe third-floor conference rooms will be unavailable on July 8 while new video equipment is installed. Teams that already reserved a room for that date may use the second-floor training rooms instead. Please reply to this email by July 2 with your preferred time. Reservations for all other dates are unaffected.\n\nREPLY\nTo: Facilities Desk\nSubject: Re: Conference room reservations\nOur product team has a reservation for July 8 at 10 A.M. We would like to use Training Room 2 at the same time. We will need the large display and a speakerphone for a remote presentation. Please confirm whether these items will be available before we notify the attendees.",
       "wordCount": 119,
       "translation": "Email thông báo các phòng họp tầng ba tạm đóng ngày 8 tháng 7 để lắp thiết bị video. Nhóm sản phẩm xin chuyển sang Training Room 2 cùng giờ và cần xác nhận thiết bị trước khi báo người tham dự.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "coordinator",
+          "pos": "n",
+          "meaning": "điều phối viên"
+        },
+        {
+          "word": "reservation",
+          "pos": "n",
+          "meaning": "sự đặt chỗ; đặt phòng"
+        },
+        {
+          "word": "department",
+          "pos": "n",
+          "meaning": "phòng ban; bộ phận"
+        },
+        {
+          "word": "conference",
+          "pos": "n",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "equipment",
+          "pos": "n",
+          "meaning": "thiết bị; dụng cụ"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch025-part7-double-conference-booking:1",
@@ -8466,7 +8960,33 @@
       "passage": "CUSTOMER EMAIL\nHello, our order of replacement filters was expected to arrive on March 12, but the tracking page has not changed for two days. We need the filters before our maintenance shutdown on March 18. Could you check the shipment status and advise whether delivery can be expedited?\n\nSUPPLIER RESPONSE\nThank you for contacting us. The shipment was held at the regional sorting center because of severe weather. It has now been released and is scheduled to reach your facility on March 15. We cannot guarantee an earlier delivery, but we have upgraded the shipment to priority handling at no additional charge. The tracking page should refresh by this evening.",
       "wordCount": 111,
       "translation": "Khách hàng hỏi về lô bộ lọc bị chậm do thời tiết xấu. Nhà cung cấp dự kiến giao ngày 15 tháng 3 và đã nâng cấp xử lý ưu tiên miễn phí.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "replacement",
+          "pos": "n",
+          "meaning": "sự thay thế; vật thay thế"
+        },
+        {
+          "word": "maintenance",
+          "pos": "n",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "additional",
+          "pos": "adj",
+          "meaning": "bổ sung; thêm"
+        },
+        {
+          "word": "guarantee",
+          "pos": "n",
+          "meaning": "sự bảo đảm; giấy bảo hành"
+        },
+        {
+          "word": "shipment",
+          "pos": "n",
+          "meaning": "lô hàng; việc vận chuyển hàng"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch025-part7-double-shipping-delay:1",
@@ -8630,7 +9150,33 @@
       "passage": "EVENT WEBPAGE\nThe Regional Careers Fair will take place on October 4 at the Civic Exhibition Hall. Employers from finance, technology and logistics will attend. Job seekers may register online until September 27. Bring printed copies of your résumé; on-site printing will not be available. A free shuttle will run every thirty minutes from Central Station.\n\nFOLLOW-UP EMAIL\nThank you for registering for the Regional Careers Fair. Your entry pass is attached. The logistics employers will be located in Hall C, while finance and technology companies will be in Hall A. The first career advice session begins at 10:30 A.M. If you can no longer attend, please cancel your registration so another visitor can use the place.",
       "wordCount": 119,
       "translation": "Trang sự kiện thông báo hội chợ nghề nghiệp ngày 4 tháng 10. Email xác nhận cung cấp sơ đồ gian hàng, thời gian tư vấn và đề nghị hủy đăng ký nếu không thể tham dự.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "registration",
+          "pos": "n",
+          "meaning": "việc đăng ký"
+        },
+        {
+          "word": "exhibition",
+          "pos": "n",
+          "meaning": "triển lãm"
+        },
+        {
+          "word": "technology",
+          "pos": "n",
+          "meaning": "công nghệ"
+        },
+        {
+          "word": "logistics",
+          "pos": "n",
+          "meaning": "hậu cần; quản lý luồng hàng"
+        },
+        {
+          "word": "available",
+          "pos": "adj",
+          "meaning": "có sẵn; rảnh"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch025-part7-double-job-fair:1",
@@ -8794,7 +9340,33 @@
       "passage": "IT PROPOSAL\nThe design department currently uses 18 licenses of the StudioPro application. The annual subscription expires on November 30. The vendor has offered a 12 percent discount if the company renews at least 15 licenses before November 15. Usage records show that three licenses have not been used in the past six months. IT recommends renewing 15 licenses and reallocating the remaining budget to staff training.\n\nFINANCE APPROVAL\nThe proposal is approved, provided that the department confirms the three unused licenses can be removed without losing archived project files. Please submit the final license count and training estimate by November 8. Finance will process the renewal after receiving written confirmation from IT. The discount should be listed separately in the purchase request.",
       "wordCount": 123,
       "translation": "IT đề xuất gia hạn 15 trên 18 giấy phép phần mềm do ba giấy phép không sử dụng. Finance chấp thuận với điều kiện xác nhận dữ liệu lưu trữ không bị mất và nhận số lượng cuối cùng trước ngày 8 tháng 11.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "subscription",
+          "pos": "n",
+          "meaning": "thuê bao; gói đăng ký định kỳ"
+        },
+        {
+          "word": "confirmation",
+          "pos": "n",
+          "meaning": "sự xác nhận"
+        },
+        {
+          "word": "application",
+          "pos": "n",
+          "meaning": "đơn; hồ sơ xin việc hoặc xin cấp phép"
+        },
+        {
+          "word": "department",
+          "pos": "n",
+          "meaning": "phòng ban; bộ phận"
+        },
+        {
+          "word": "reallocate",
+          "pos": "v",
+          "meaning": "phân bổ lại"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch025-part7-double-software-renewal:1",
@@ -8948,7 +9520,33 @@
       "passage": "Hello team, Beginning next Monday, the customer-support desk will open at 7:30 a.m. instead of 8:00 a.m. to cover early inquiries from overseas clients. The afternoon shift will end at 4:30 p.m., and the rotating lunch schedule remains unchanged. Employees who cannot work the revised hours should contact Jordan in Human Resources by Thursday. The updated roster will be posted on the internal portal Friday afternoon. Please review your assigned hours before the weekend.",
       "wordCount": 80,
       "translation": "Chăm sóc khách hàng sẽ mở cửa sớm hơn từ thứ Hai tới để hỗ trợ khách hàng quốc tế. Nhân viên cần báo HR nếu không thể làm theo lịch mới trước thứ Năm; lịch sẽ được đăng vào chiều thứ Sáu.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "schedule",
+          "pos": "n",
+          "meaning": "lịch trình; thời gian biểu"
+        },
+        {
+          "word": "employee",
+          "pos": "n",
+          "meaning": "nhân viên; người lao động"
+        },
+        {
+          "word": "resource",
+          "pos": "n",
+          "meaning": "nguồn lực; tài nguyên"
+        },
+        {
+          "word": "Thursday",
+          "pos": "n",
+          "meaning": "Thứ Năm"
+        },
+        {
+          "word": "support",
+          "pos": "v",
+          "meaning": "hỗ trợ; sự hỗ trợ"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch026-part7-schedule-email:1",
@@ -9077,7 +9675,33 @@
       "passage": "Need a quiet space for a client presentation? The Riverside Business Center offers four meeting rooms with video conferencing, whiteboards, and complimentary Wi-Fi. Small rooms accommodate up to six guests, while the largest room seats twenty. Bookings made at least three days in advance receive a ten-percent discount. Catering is available by request, but orders must be placed before 5 p.m. on the previous business day. Call the reception desk to check availability. The center also provides a projector at no extra charge, and its staff can help arrange seating before the event.",
       "wordCount": 94,
       "translation": "Riverside Business Center có bốn phòng họp trang bị họp video, bảng trắng và Wi-Fi. Đặt trước ít nhất ba ngày được giảm 10%; catering phải đặt trước 17 giờ ngày làm việc liền trước.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "complimentary",
+          "pos": "adj",
+          "meaning": "miễn phí; được tặng kèm"
+        },
+        {
+          "word": "availability",
+          "pos": "n",
+          "meaning": "tình trạng sẵn có; khả năng có mặt"
+        },
+        {
+          "word": "accommodate",
+          "pos": "v",
+          "meaning": "đáp ứng; cung cấp chỗ ở"
+        },
+        {
+          "word": "available",
+          "pos": "adj",
+          "meaning": "có sẵn; rảnh"
+        },
+        {
+          "word": "projector",
+          "pos": "n",
+          "meaning": "máy chiếu"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch026-part7-room-ad:1",
@@ -9206,7 +9830,33 @@
       "passage": "The company cafeteria will close at 2 p.m. on Thursday for a scheduled deep cleaning. Lunch service will be available from 11 a.m. to 1:30 p.m., and the coffee station will remain open until noon. Employees may use the vending area on the first floor after the cafeteria closes. The regular cafeteria schedule will resume on Friday. Please remove personal items from the tables before leaving. The cleaning contractor will place signs near the elevators to direct employees to the alternative facilities.",
       "wordCount": 86,
       "translation": "Căng-tin đóng cửa lúc 14 giờ thứ Năm để vệ sinh tổng thể. Bữa trưa phục vụ đến 13:30; khu máy bán hàng tầng một vẫn có thể sử dụng sau khi đóng cửa.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "contractor",
+          "pos": "n",
+          "meaning": "nhà thầu"
+        },
+        {
+          "word": "available",
+          "pos": "adj",
+          "meaning": "có sẵn; rảnh"
+        },
+        {
+          "word": "Thursday",
+          "pos": "n",
+          "meaning": "Thứ Năm"
+        },
+        {
+          "word": "schedule",
+          "pos": "n",
+          "meaning": "lịch trình; thời gian biểu"
+        },
+        {
+          "word": "employee",
+          "pos": "n",
+          "meaning": "nhân viên; người lao động"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch026-part7-cafeteria-notice:1",
@@ -9335,7 +9985,33 @@
       "passage": "The facilities department will interview three candidates for the maintenance technician position next Wednesday. Each interview will last thirty minutes and take place in Room 204. Candidates should bring a copy of their certification and a list of previous projects. The hiring panel includes the facilities supervisor and two senior technicians. HR will send parking instructions to candidates who confirm attendance by Monday afternoon. Applicants who need to change their appointment should reply to the invitation rather than call the facilities desk.",
       "wordCount": 82,
       "translation": "Bộ phận cơ sở vật chất phỏng vấn ba ứng viên vào thứ Tư tuần tới. Mỗi buổi kéo dài 30 phút tại phòng 204. Ứng viên cần mang chứng chỉ và danh sách dự án đã làm.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "certification",
+          "pos": "n",
+          "meaning": "chứng nhận; giấy chứng nhận"
+        },
+        {
+          "word": "maintenance",
+          "pos": "n",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "instruction",
+          "pos": "n",
+          "meaning": "hướng dẫn; chỉ dẫn"
+        },
+        {
+          "word": "appointment",
+          "pos": "n",
+          "meaning": "cuộc hẹn; lịch hẹn"
+        },
+        {
+          "word": "department",
+          "pos": "n",
+          "meaning": "phòng ban; bộ phận"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch026-part7-interview-memo:1",
@@ -9464,7 +10140,33 @@
       "passage": "Dear Ms. Tran, Your order of display stands has left our central warehouse and is scheduled to arrive at your store on Tuesday, October 14. The carrier will call approximately one hour before delivery. Please ensure that the loading area is clear and that a staff member is available to sign the receipt. If the delivery address has changed, notify our logistics desk before 4 p.m. today. Tracking details are available in your account.",
       "wordCount": 75,
       "translation": "Đơn hàng giá trưng bày đã rời kho trung tâm và dự kiến đến cửa hàng vào thứ Ba, 14/10. Đơn vị vận chuyển sẽ gọi trước khoảng một giờ; cần bố trí người ký nhận và báo đổi địa chỉ trước 16 giờ hôm nay.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "approximately",
+          "pos": "adv",
+          "meaning": "xấp xỉ; khoảng"
+        },
+        {
+          "word": "warehouse",
+          "pos": "n",
+          "meaning": "nhà kho; kho hàng"
+        },
+        {
+          "word": "available",
+          "pos": "adj",
+          "meaning": "có sẵn; rảnh"
+        },
+        {
+          "word": "logistics",
+          "pos": "n",
+          "meaning": "hậu cần; quản lý luồng hàng"
+        },
+        {
+          "word": "schedule",
+          "pos": "n",
+          "meaning": "lịch trình; thời gian biểu"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch026-part7-shipment-email:1",
@@ -9593,7 +10295,33 @@
       "passage": "Congratulations to the customer-service team for receiving this quarter’s service award. The team reduced average response time by 18 percent while maintaining its customer satisfaction rating. The award will be presented during the monthly staff meeting on November 6. Team members who work at the regional office may join by video conference. The department director thanked employees for sharing updated response templates and coordinating their schedules during the busy period. A short summary of the team’s improvement will appear in the internal newsletter later this month.",
       "wordCount": 88,
       "translation": "Đội chăm sóc khách hàng nhận giải quý vì giảm 18% thời gian phản hồi nhưng vẫn giữ mức hài lòng. Giải được trao trong cuộc họp nhân viên ngày 6/11; nhân viên ở văn phòng vùng có thể tham dự qua video.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "conference",
+          "pos": "n",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "department",
+          "pos": "n",
+          "meaning": "phòng ban; bộ phận"
+        },
+        {
+          "word": "coordinate",
+          "pos": "v",
+          "meaning": "điều phối; phối hợp"
+        },
+        {
+          "word": "response",
+          "pos": "n",
+          "meaning": "phản hồi; câu trả lời"
+        },
+        {
+          "word": "maintain",
+          "pos": "v",
+          "meaning": "duy trì; bảo trì; giữ gìn"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch026-part7-award-news:1",
@@ -9722,7 +10450,33 @@
       "passage": "Starting with orders placed in January, business customers may choose either a thirty-day invoice or a discounted prepaid option. The discount applies only when payment is received before the order is shipped. Customers who select the invoice option will receive a reminder five days before the due date. Questions about account balances should be directed to the billing team rather than the sales representative. Account statements can be downloaded from the customer portal, and billing inquiries are answered on business days.",
       "wordCount": 81,
       "translation": "Từ tháng Một, khách hàng doanh nghiệp có thể chọn thanh toán hóa đơn 30 ngày hoặc trả trước có chiết khấu. Trả trước chỉ được giảm khi tiền đến trước lúc giao hàng; câu hỏi về số dư gửi nhóm billing.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "statement",
+          "pos": "n",
+          "meaning": "bản sao kê; tuyên bố"
+        },
+        {
+          "word": "discount",
+          "pos": "n",
+          "meaning": "khoản giảm giá"
+        },
+        {
+          "word": "invoice",
+          "pos": "n",
+          "meaning": "hóa đơn thanh toán"
+        },
+        {
+          "word": "payment",
+          "pos": "n",
+          "meaning": "khoản thanh toán; việc thanh toán"
+        },
+        {
+          "word": "receive",
+          "pos": "v",
+          "meaning": "nhận"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch026-part7-payment-terms:1",
@@ -9851,7 +10605,33 @@
       "passage": "Due to a timetable change, the express train to Central City will depart at 7:40 a.m. instead of 8:10 a.m. on Friday. Conference registration opens at 9:30, so travelers should use the earlier service to avoid arriving late. Tickets purchased for the original departure remain valid. The travel coordinator will email the group with platform information on Thursday evening. Travelers should keep the confirmation email available and arrive at the station at least ten minutes early.",
       "wordCount": 81,
       "translation": "Do thay đổi lịch tàu, chuyến express đến Central City thứ Sáu khởi hành 7:40 thay vì 8:10. Vé cũ vẫn có hiệu lực; điều phối viên sẽ gửi thông tin sân ga tối thứ Năm.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "registration",
+          "pos": "n",
+          "meaning": "việc đăng ký"
+        },
+        {
+          "word": "confirmation",
+          "pos": "n",
+          "meaning": "sự xác nhận"
+        },
+        {
+          "word": "coordinator",
+          "pos": "n",
+          "meaning": "điều phối viên"
+        },
+        {
+          "word": "information",
+          "pos": "n",
+          "meaning": "thông tin"
+        },
+        {
+          "word": "conference",
+          "pos": "n",
+          "meaning": "hội nghị; hội thảo"
+        }
+      ],
       "questions": [
         {
           "id": "reading:batch026-part7-travel-change:1",
@@ -18317,7 +19097,33 @@
       "level": "B1",
       "passage": "To: All Staff\nFrom: Facilities Management\nSubject: Scheduled Printer Maintenance\n\nPlease be [1] _____ that the main color printers on Floors 3 and 4 will undergo routine maintenance this Thursday from 1:00 P.M. to 3:00 P.M. During this window, print jobs sent to those units will be [2] _____ paused. [3] _____ If you have urgent documents to print, please use the backup printer in Room 205. We apologize for any [4] _____ this may cause and appreciate your cooperation.",
       "translation": "Gửi: Toàn thể nhân viên\nTừ: Quản lý cơ sở vật chất\nChủ đề: Bảo trì máy in định kỳ\n\nXin lưu ý rằng các máy in màu chính ở tầng 3 và 4 sẽ được bảo trì định kỳ vào thứ Năm tuần này từ 1:00 đến 3:00 chiều. Trong khoảng thời gian này, lệnh in gửi tới các máy đó sẽ tạm dừng. Nếu bạn có tài liệu khẩn cần in, vui lòng dùng máy in dự phòng tại Phòng 205.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "maintenance",
+          "pos": "n",
+          "meaning": "bảo trì; sự duy tu"
+        },
+        {
+          "word": "appreciate",
+          "pos": "v",
+          "meaning": "đánh giá cao, cảm kích"
+        },
+        {
+          "word": "apologize",
+          "pos": "v",
+          "meaning": "xin lỗi"
+        },
+        {
+          "word": "facility",
+          "pos": "n",
+          "meaning": "cơ sở; tiện nghi; công trình"
+        },
+        {
+          "word": "schedule",
+          "pos": "n",
+          "meaning": "lịch trình; thời gian biểu"
+        }
+      ],
       "tips": "Mẹo Part 6: Đọc kỹ câu trước và sau chỗ trống [3] để chọn câu chuyển tiếp hợp logic.",
       "questions": [
         {
@@ -18392,7 +19198,33 @@
       "level": "B1",
       "passage": "Dear Ms. Tran,\n\nThank you for your recent order (#4829) with Harbor Office Supply. Unfortunately, the ergonomic desk chairs you selected are currently [1] _____ stock due to high seasonal demand. [2] _____ We expect a new shipment to arrive at our warehouse on Tuesday, and your order will ship [3] _____ Wednesday morning. As a gesture of goodwill, we have applied a 15% discount to your [4] _____ invoice.",
       "translation": "Kính gửi cô Trần,\n\nCảm ơn đơn hàng gần đây (#4829) tại Harbor Office Supply. Rất tiếc, mẫu ghế công thái học bạn chọn hiện đang hết hàng do nhu cầu cao theo mùa. Chúng tôi dự kiến lô hàng mới về kho vào thứ Ba, và đơn của bạn sẽ được giao ngay sáng thứ Tư.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "ergonomic",
+          "pos": "adj",
+          "meaning": "công thái học, thiết kế tối ưu hóa tư thế"
+        },
+        {
+          "word": "warehouse",
+          "pos": "n",
+          "meaning": "nhà kho; kho hàng"
+        },
+        {
+          "word": "Wednesday",
+          "pos": "n",
+          "meaning": "Thứ Tư"
+        },
+        {
+          "word": "shipment",
+          "pos": "n",
+          "meaning": "lô hàng; việc vận chuyển hàng"
+        },
+        {
+          "word": "goodwill",
+          "pos": "n",
+          "meaning": "lợi thế thương mại; giá trị vô hình gắn với uy tín, khách hàng hoặc khả năng sinh lợi của doanh nghiệp"
+        }
+      ],
       "tips": "Mẹo Part 6: Chú ý cụm giới từ cố định 'out of stock' và thì tương lai đơn cho lịch giao dự kiến.",
       "questions": [
         {
@@ -18467,7 +19299,33 @@
       "level": "B1",
       "passage": "To: Department Supervisors\nFrom: Human Resources\nSubject: Updated Onboarding Checklist\n\nStarting next month, all new hires must complete their cybersecurity training [1] _____ their first week. [2] _____ Please ensure that new team members receive their laptop and security badge before 9:30 A.M. on Day 1. In addition, supervisors are asked to [3] _____ a buddy from the same team to help answer daily questions. Thank you for making our onboarding process [4] _____.",
       "translation": "Gửi: Các quản lý bộ phận\nTừ: Phòng Nhân sự\nChủ đề: Danh sách tiếp nhận nhân sự mới cập nhật\n\nTừ tháng tới, tất cả nhân viên mới phải hoàn thành khóa đào tạo an ninh mạng trong tuần đầu tiên. Vui lòng đảm bảo nhân sự mới nhận laptop và thẻ an ninh trước 9:30 sáng ngày đầu tiên.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "department",
+          "pos": "n",
+          "meaning": "phòng ban; bộ phận"
+        },
+        {
+          "word": "supervisor",
+          "pos": "n",
+          "meaning": "người giám sát; quản lý trực tiếp"
+        },
+        {
+          "word": "onboarding",
+          "pos": "n",
+          "meaning": "quy trình tiếp nhận và hội nhập nhân viên mới"
+        },
+        {
+          "word": "checklist",
+          "pos": "n",
+          "meaning": "danh sách các mục cần kiểm tra hoặc hoàn thành theo thứ tự"
+        },
+        {
+          "word": "resource",
+          "pos": "n",
+          "meaning": "nguồn lực; tài nguyên"
+        }
+      ],
       "tips": "Mẹo Part 6: Phân biệt 'within' (trong vòng) và 'until' (cho đến khi).",
       "questions": [
         {
@@ -18542,7 +19400,33 @@
       "level": "B1",
       "passage": "Host your next corporate retreat at Grandview Hotel! Our newly renovated conference wing can [1] _____ groups of 20 to 300 attendees. Every booking includes high-speed Wi-Fi, projection equipment, and [2] _____ coffee breaks throughout the day. [3] _____ Reserve your dates before November 30 to receive a 10% early-bird discount on [4] _____ catering packages.",
       "translation": "Hãy tổ chức kỳ nghỉ kết hợp hội họp tiếp theo tại Grandview Hotel! Khu hội nghị mới cải tạo của chúng tôi có thể chứa các nhóm từ 20 đến 300 người tham dự. Mọi đặt chỗ đều bao gồm Wi-Fi tốc độ cao, thiết bị trình chiếu và tiệc trà miễn phí suốt ngày.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "conference",
+          "pos": "n",
+          "meaning": "hội nghị; hội thảo"
+        },
+        {
+          "word": "projection",
+          "pos": "n",
+          "meaning": "dự báo; ước tính về kết quả trong tương lai"
+        },
+        {
+          "word": "equipment",
+          "pos": "n",
+          "meaning": "thiết bị; dụng cụ"
+        },
+        {
+          "word": "renovate",
+          "pos": "v",
+          "meaning": "cải tạo; tân trang"
+        },
+        {
+          "word": "attendee",
+          "pos": "n",
+          "meaning": "người tham dự"
+        }
+      ],
       "tips": "Mẹo Part 6: Quảng cáo TOEIC rất hay kiểm tra từ 'accommodate' và 'complimentary'.",
       "questions": [
         {
@@ -18617,7 +19501,33 @@
       "level": "B1",
       "passage": "To: Warehouse Supervisors\nFrom: Safety Compliance Team\nDate: October 8\nSubject: Quarterly Safety Audit Results\n\nThank you for preparing your teams for yesterday's safety inspection. Overall, Warehouse A scored 96%, meeting all emergency exit and forklift lane standards. However, inspectors noted two minor issues in the loading bay: three fire extinguishers need updated inspection tags, and two overhead lights above Dock 4 should be replaced. Please resolve both items by October 15 and upload photos to the compliance portal. No follow-up visit will be required once photos are verified.",
       "translation": "Gửi: Giám sát kho\nTừ: Đội Tuân thủ An toàn\nNgày: 8/10\nChủ đề: Kết quả kiểm tra an toàn quý\n\nCảm ơn các bạn đã chuẩn bị cho buổi kiểm tra hôm qua. Kho A đạt 96%, đáp ứng mọi tiêu chuẩn lối thoát hiểm và làn xe nâng. Tuy nhiên, có 2 lỗi nhỏ ở khu bốc dỡ: 3 bình chữa cháy cần cập nhật tem kiểm định, và 2 đèn trần trên Cửa 4 cần thay thế.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "supervisor",
+          "pos": "n",
+          "meaning": "người giám sát; quản lý trực tiếp"
+        },
+        {
+          "word": "compliance",
+          "pos": "n",
+          "meaning": "sự tuân thủ"
+        },
+        {
+          "word": "inspection",
+          "pos": "n",
+          "meaning": "sự kiểm tra; đợt thanh tra"
+        },
+        {
+          "word": "warehouse",
+          "pos": "n",
+          "meaning": "nhà kho; kho hàng"
+        },
+        {
+          "word": "quarterly",
+          "pos": "adj",
+          "meaning": "hằng quý"
+        }
+      ],
       "tips": "Mẹo Part 7: Với email thông báo kết quả kiểm tra, gạch chân ngay: điểm số, lỗi cần sửa, hạn chót và hành động tiếp theo.",
       "questions": [
         {
@@ -18692,7 +19602,33 @@
       "level": "B1",
       "passage": "Notice to MetroBean Rewards Members\n\nEffective November 1, we are simplifying how you earn and redeem points at all MetroBean cafes. Members will now earn 10 points for every $1 spent on drinks, pastries, and whole-bean coffee. Previously, points were only awarded on beverages. In addition, points will no longer expire after 6 months; instead, they remain active as long as you make at least one purchase every 12 months. To celebrate, all members will receive a free pastry voucher in the mobile app on November 1.",
       "translation": "Thông báo tới thành viên MetroBean Rewards\n\nTừ ngày 1/11, chúng tôi đơn giản hóa cách tích và đổi điểm. Thành viên sẽ nhận 10 điểm cho mỗi $1 chi tiêu cho đồ uống, bánh ngọt và cà phê hạt. Trước đây chỉ đồ uống mới được tích điểm. Điểm sẽ không hết hạn sau 6 tháng mà còn hiệu lực miễn là bạn mua ít nhất 1 lần mỗi 12 tháng.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "effective",
+          "pos": "adj",
+          "meaning": "hiệu quả; có tác dụng"
+        },
+        {
+          "word": "beverage",
+          "pos": "n",
+          "meaning": "đồ uống"
+        },
+        {
+          "word": "purchase",
+          "pos": "v",
+          "meaning": "mua; sắm"
+        },
+        {
+          "word": "receive",
+          "pos": "v",
+          "meaning": "nhận"
+        },
+        {
+          "word": "voucher",
+          "pos": "n",
+          "meaning": "phiếu mua hàng; phiếu dịch vụ; phiếu thanh toán"
+        }
+      ],
       "tips": "Mẹo Part 7: Câu hỏi 'What is changing?' luôn đối chiếu giữa 'Previously' (trước đây) và 'now' (hiện tại).",
       "questions": [
         {
@@ -18767,7 +19703,33 @@
       "level": "B1",
       "passage": "CloudSync Solutions — Annual Renewal Notice\nAccount: GreenLeaf Design Studio\nPlan: Business Team (15 Users)\nBilling Period: Jan 1 – Dec 31\nSubtotal: $1,800.00\nLoyalty Discount (10%): -$180.00\nTotal Due: $1,620.00\n\nPayment is due by December 20 to avoid service interruption. If you wish to add or remove user seats before the new billing cycle starts, please update your seat count in the Admin Dashboard by December 15. Questions? Contact billing@cloudsync.example.",
       "translation": "CloudSync Solutions — Thông báo gia hạn năm\nTài khoản: GreenLeaf Design Studio\nGói: Business Team (15 người dùng)\nKỳ thanh toán: 1/1 – 31/12\nTạm tính: $1,800 | Giảm giá khách hàng thân thiết (10%): -$180 | Tổng cần trả: $1,620.\nHạn thanh toán: 20/12.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "solution",
+          "pos": "n",
+          "meaning": "giải pháp; lời giải"
+        },
+        {
+          "word": "discount",
+          "pos": "n",
+          "meaning": "khoản giảm giá"
+        },
+        {
+          "word": "renewal",
+          "pos": "n",
+          "meaning": "sự gia hạn; đổi mới"
+        },
+        {
+          "word": "billing",
+          "pos": "n",
+          "meaning": "việc lập hóa đơn"
+        },
+        {
+          "word": "loyalty",
+          "pos": "n",
+          "meaning": "lòng trung thành; sự gắn bó của khách hàng"
+        }
+      ],
       "tips": "Mẹo Part 7: Với hóa đơn, chú ý các mốc ngày khác nhau (hạn đổi số lượng người dùng vs hạn thanh toán).",
       "questions": [
         {
@@ -18842,7 +19804,33 @@
       "level": "B1",
       "passage": "Maya (9:05 A.M.): Hi team, I just arrived at Hall C for the TechExpo setup. The booth frame is up, and the power outlet works.\nKenji (9:08 A.M.): Great! Are the product brochures there yet?\nMaya (9:10 A.M.): Not yet. The courier texted that traffic near the bridge delayed the van by 30 minutes, so they should arrive around 9:40.\nLinh (9:12 A.M.): No problem—doors don't open to visitors until 10:30. I'm bringing the tablet stands and extra extension cords from the office right now.",
       "translation": "Maya (9:05): Mình vừa tới Sảnh C để dựng gian hàng TechExpo. Khung gian hàng đã xong, ổ điện hoạt động.\nKenji (9:08): Tuyệt! Tờ rơi sản phẩm tới chưa?\nMaya (9:10): Chưa, xe giao hàng bị kẹt xe gần cầu trễ 30 phút, tầm 9:40 sẽ tới.\nLinh (9:12): Không sao, 10:30 mới mở cửa đón khách. Mình đang mang giá đỡ máy tính bảng và dây nối điện từ văn phòng sang đây.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "extension",
+          "pos": "n",
+          "meaning": "sự gia hạn; số máy lẻ"
+        },
+        {
+          "word": "brochure",
+          "pos": "n",
+          "meaning": "tờ rơi; sách giới thiệu"
+        },
+        {
+          "word": "product",
+          "pos": "n",
+          "meaning": "sản phẩm"
+        },
+        {
+          "word": "courier",
+          "pos": "n",
+          "meaning": "người/đơn vị chuyển phát nhanh"
+        },
+        {
+          "word": "visitor",
+          "pos": "n",
+          "meaning": "khách tham quan; khách đến thăm"
+        }
+      ],
       "tips": "Mẹo Part 7: Tin nhắn nhóm hay hỏi 'Ai mang gì?' và 'Tại sao bị trễ?'.",
       "questions": [
         {
@@ -18917,7 +19905,33 @@
       "level": "B1",
       "passage": "City Express Airport Shuttle — Schedule Update\n\nBeginning Monday, June 2, Route A1 (Downtown Station to International Terminal) will depart every 20 minutes instead of every 30 minutes between 5:00 A.M. and 10:00 P.M. One-way tickets remain $8 when purchased via the CityTransit app, or $10 if paid onboard. Please note that the stop at Central Park Plaza is temporarily closed for roadwork; passengers should board at Oak Street Station, one block east.",
       "translation": "Cập nhật lịch trình Xe buýt Sân bay City Express\n\nTừ thứ Hai 2/6, tuyến A1 sẽ chạy mỗi 20 phút thay vì 30 phút từ 5:00 sáng đến 10:00 tối. Vé một chiều vẫn giữ giá $8 qua app CityTransit, hoặc $10 khi trả trên xe. Điểm dừng Central Park Plaza tạm đóng để sửa đường; hành khách đón xe tại Oak Street Station.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "temporarily",
+          "pos": "adv",
+          "meaning": "tạm thời"
+        },
+        {
+          "word": "passenger",
+          "pos": "n",
+          "meaning": "hành khách"
+        },
+        {
+          "word": "schedule",
+          "pos": "n",
+          "meaning": "lịch trình; thời gian biểu"
+        },
+        {
+          "word": "terminal",
+          "pos": "n",
+          "meaning": "nhà ga; thiết bị đầu cuối"
+        },
+        {
+          "word": "purchase",
+          "pos": "v",
+          "meaning": "mua; sắm"
+        }
+      ],
       "tips": "Mẹo Part 7: So sánh giá vé qua app vs trả trực tiếp và điểm đón thay thế.",
       "questions": [
         {
@@ -18992,7 +20006,33 @@
       "level": "B2",
       "passage": "[Document 1: Job Posting]\nPosition: Junior Logistics Coordinator — BrightPort Freight\nRequirements: Bachelor's degree or 2+ years in supply chain; proficiency in Excel; fluent English. Send your resume and cover letter to jobs@brightport.example by May 18. Mention code JLC-09 in the subject line.\n\n[Document 2: Email]\nTo: jobs@brightport.example\nFrom: minh.pham@mail.example\nDate: May 15\nSubject: Application for JLC-09\n\nDear Hiring Team,\nI am writing to apply for the Junior Logistics Coordinator role. I have three years of experience tracking sea shipments and creating inventory dashboards in Excel. Attached are my resume and references. I am available for an interview any afternoon next week.",
       "translation": "[Tài liệu 1: Tin tuyển dụng] Vị trí: Điều phối viên Logistics — BrightPort Freight. Yêu cầu: Bằng ĐH hoặc 2+ năm kinh nghiệm chuỗi cung ứng; thạo Excel; tiếng Anh lưu loát. Gửi CV & thư xin việc trước 18/5 kèm mã JLC-09.\n[Tài liệu 2: Email ứng tuyển] Minh Phạm nộp đơn ngày 15/5 với 3 năm kinh nghiệm theo dõi vận tải biển và làm dashboard Excel, đính kèm CV và người tham chiếu.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "coordinator",
+          "pos": "n",
+          "meaning": "điều phối viên"
+        },
+        {
+          "word": "requirement",
+          "pos": "n",
+          "meaning": "yêu cầu; điều kiện cần"
+        },
+        {
+          "word": "proficiency",
+          "pos": "n",
+          "meaning": "sự thành thạo; trình độ"
+        },
+        {
+          "word": "application",
+          "pos": "n",
+          "meaning": "đơn; hồ sơ xin việc hoặc xin cấp phép"
+        },
+        {
+          "word": "experience",
+          "pos": "n",
+          "meaning": "kinh nghiệm; kiến thức hoặc kỹ năng tích lũy qua thực tế"
+        }
+      ],
       "tips": "Mẹo Part 7 Double Passage: Đối chiếu yêu cầu ở Tài liệu 1 xem ứng viên ở Tài liệu 2 đã đáp ứng đủ hay còn thiếu gì.",
       "questions": [
         {
@@ -19067,7 +20107,33 @@
       "level": "B1",
       "passage": "[Document 1: FreshBite Catering Packages]\n- Standard Box ($14/person): Sandwich, fruit cup, bottled water\n- Executive Box ($19/person): Wrap or salad, pasta side, dessert, sparkling water\nFree delivery on orders of 25 boxes or more. Orders must be finalized 48 hours prior to the event.\n\n[Document 2: Order Confirmation]\nClient: Vertex Consulting\nEvent Date: Thursday, Oct 24, 12:00 P.M.\nSelection: 30 Executive Boxes\nNote: 5 boxes must be vegetarian.",
       "translation": "[Tài liệu 1: Gói tiệc FreshBite] Standard ($14/người), Executive ($19/người). Miễn phí giao hàng cho đơn từ 25 hộp trở lên. Chốt đơn trước sự kiện 48 giờ.\n[Tài liệu 2: Xác nhận đơn] Vertex Consulting đặt 30 hộp Executive cho trưa thứ Năm 24/10 (5 hộp chay).",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "confirmation",
+          "pos": "n",
+          "meaning": "sự xác nhận"
+        },
+        {
+          "word": "executive",
+          "pos": "n",
+          "meaning": "lãnh đạo; thuộc ban điều hành"
+        },
+        {
+          "word": "document",
+          "pos": "n",
+          "meaning": "tài liệu; văn bản hoặc tệp chứa thông tin"
+        },
+        {
+          "word": "catering",
+          "pos": "n",
+          "meaning": "dịch vụ cung cấp đồ ăn"
+        },
+        {
+          "word": "standard",
+          "pos": "n",
+          "meaning": "tiêu chuẩn; tiêu chuẩn hóa"
+        }
+      ],
       "tips": "Mẹo Part 7: Bài toán tính tiền đơn giản (30 x $19) và kiểm tra điều kiện miễn phí giao hàng rất hay ra thi!",
       "questions": [
         {
@@ -19142,7 +20208,33 @@
       "level": "B2",
       "passage": "ClearSound Audio — Two-Year Limited Warranty\n\nAll ClearSound headphones are covered against manufacturing defects for 24 months from the date of purchase. This warranty covers faulty drivers, charging ports, and headband hinges. It does not cover physical damage caused by drops, liquid spills, or unauthorized repairs. To submit a claim, visit clearsound.example/warranty, upload your proof of purchase, and describe the issue. Approved claims receive a prepaid shipping label within 2 business days.",
       "translation": "ClearSound Audio — Bảo hành giới hạn 2 năm\n\nTai nghe ClearSound được bảo hành lỗi sản xuất trong 24 tháng kể từ ngày mua (lỗi củ loa, cổng sạc, bản lề). Không bảo hành hư hỏng vật lý do rơi vỡ, vào nước hoặc tự ý sửa chữa. Để yêu cầu bảo hành, tải hóa đơn mua hàng lên website; yêu cầu được duyệt sẽ nhận nhãn gửi hàng trả trước trong 2 ngày làm việc.",
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word": "manufacture",
+          "pos": "v",
+          "meaning": "sản xuất"
+        },
+        {
+          "word": "warranty",
+          "pos": "n",
+          "meaning": "bảo hành; giấy bảo hành"
+        },
+        {
+          "word": "purchase",
+          "pos": "v",
+          "meaning": "mua; sắm"
+        },
+        {
+          "word": "shipping",
+          "pos": "n",
+          "meaning": "hoạt động vận chuyển"
+        },
+        {
+          "word": "approve",
+          "pos": "v",
+          "meaning": "phê duyệt; chấp thuận"
+        }
+      ],
       "tips": "Mẹo Part 7: Chú ý câu hỏi phủ định 'What is NOT covered?' — đọc kỹ câu 'It does not cover...'.",
       "questions": [
         {

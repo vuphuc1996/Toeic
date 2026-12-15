@@ -68,6 +68,90 @@
           ],
           "answerIndex": 2,
           "rationale": "Trạng từ tần suất 'usually' đứng sau trợ động từ/động từ to be 'are'."
+        },
+        {
+          "id": "b1-workplace-routines::q4",
+          "question": "Our team _____ holds a 15-minute stand-up at 9:00 a.m.",
+          "choices": [
+            "typical",
+            "typically",
+            "type",
+            "typicality"
+          ],
+          "answerIndex": 1,
+          "rationale": "Bổ nghĩa cho động từ 'holds' dùng trạng từ 'typically'."
+        },
+        {
+          "id": "b1-workplace-routines::q5",
+          "question": "Monthly safety checks are carried _____ on the first Friday.",
+          "choices": [
+            "out",
+            "in",
+            "up",
+            "off"
+          ],
+          "answerIndex": 0,
+          "rationale": "Cụm động từ 'carry out' nghĩa là tiến hành, thực hiện."
+        },
+        {
+          "id": "b1-workplace-routines::q6",
+          "question": "Which option best demonstrates accurate usage for 'Mô tả quy trình và tần suất công việc hằng ngày' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Mô tả quy trình và tần suất công việc hằng ngày'."
+        },
+        {
+          "id": "b1-workplace-routines::q7",
+          "question": "In a workplace email related to 'Mô tả quy trình và tần suất công việc hằng ngày' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Mô tả quy trình và tần suất công việc hằng ngày'."
+        },
+        {
+          "id": "b1-workplace-routines::q8",
+          "question": "Which key takeaway best summarizes 'Mô tả quy trình và tần suất công việc hằng ngày' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Mô tả quy trình và tần suất công việc hằng ngày' vào giao tiếp công việc."
+        },
+        {
+          "id": "b1-workplace-routines::q9",
+          "question": "When reviewing 'Mô tả quy trình và tần suất công việc hằng ngày' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Mô tả quy trình và tần suất công việc hằng ngày'."
+        },
+        {
+          "id": "b1-workplace-routines::q10",
+          "question": "To demonstrate mastery of 'Mô tả quy trình và tần suất công việc hằng ngày' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Mô tả quy trình và tần suất công việc hằng ngày'."
         }
       ],
       "applicationTask": {
@@ -149,6 +233,90 @@
           ],
           "answerIndex": 1,
           "rationale": "Lịch trình cố định của cuộc họp chia hiện tại đơn ngôi thứ ba số ít 'begins'."
+        },
+        {
+          "id": "b1-scheduling-meetings::q4",
+          "question": "Could we _____ Friday's call to 3:00 p.m.?",
+          "choices": [
+            "reschedule",
+            "rescheduled",
+            "rescheduling",
+            "schedule"
+          ],
+          "answerIndex": 0,
+          "rationale": "Sau 'Could we' dùng động từ nguyên mẫu 'reschedule'."
+        },
+        {
+          "id": "b1-scheduling-meetings::q5",
+          "question": "Please confirm your _____ by tomorrow noon.",
+          "choices": [
+            "available",
+            "availability",
+            "availably",
+            "avail"
+          ],
+          "answerIndex": 1,
+          "rationale": "Sau tính từ sở hữu 'your' cần danh từ 'availability'."
+        },
+        {
+          "id": "b1-scheduling-meetings::q6",
+          "question": "Which option best demonstrates accurate usage for 'Sắp xếp, điều chỉnh và xác nhận lịch họp' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Sắp xếp, điều chỉnh và xác nhận lịch họp'."
+        },
+        {
+          "id": "b1-scheduling-meetings::q7",
+          "question": "In a workplace email related to 'Sắp xếp, điều chỉnh và xác nhận lịch họp' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Sắp xếp, điều chỉnh và xác nhận lịch họp'."
+        },
+        {
+          "id": "b1-scheduling-meetings::q8",
+          "question": "Which key takeaway best summarizes 'Sắp xếp, điều chỉnh và xác nhận lịch họp' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Sắp xếp, điều chỉnh và xác nhận lịch họp' vào giao tiếp công việc."
+        },
+        {
+          "id": "b1-scheduling-meetings::q9",
+          "question": "When reviewing 'Sắp xếp, điều chỉnh và xác nhận lịch họp' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Sắp xếp, điều chỉnh và xác nhận lịch họp'."
+        },
+        {
+          "id": "b1-scheduling-meetings::q10",
+          "question": "To demonstrate mastery of 'Sắp xếp, điều chỉnh và xác nhận lịch họp' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Sắp xếp, điều chỉnh và xác nhận lịch họp'."
         }
       ],
       "applicationTask": {
@@ -230,6 +398,90 @@
           ],
           "answerIndex": 0,
           "rationale": "Nêu rõ giải pháp cụ thể 'arranged a replacement at no additional charge' thể hiện hỗ trợ chuyên nghiệp."
+        },
+        {
+          "id": "b1-customer-support::q4",
+          "question": "We apologize for the delay and will _____ a replacement today.",
+          "choices": [
+            "dispatch",
+            "dispatched",
+            "dispatching",
+            "dispatches"
+          ],
+          "answerIndex": 0,
+          "rationale": "Sau 'will' dùng động từ nguyên mẫu 'dispatch' (gửi đi)."
+        },
+        {
+          "id": "b1-customer-support::q5",
+          "question": "Our support team aims to _____ every inquiry within four hours.",
+          "choices": [
+            "resolve",
+            "avoid",
+            "cancel",
+            "delay"
+          ],
+          "answerIndex": 0,
+          "rationale": "'resolve an inquiry/issue' nghĩa là giải quyết thắc mắc."
+        },
+        {
+          "id": "b1-customer-support::q6",
+          "question": "Which option best demonstrates accurate usage for 'Tiếp nhận phản hồi và đề xuất hướng xử lý cho khách hàng' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Tiếp nhận phản hồi và đề xuất hướng xử lý cho khách hàng'."
+        },
+        {
+          "id": "b1-customer-support::q7",
+          "question": "In a workplace email related to 'Tiếp nhận phản hồi và đề xuất hướng xử lý cho khách hàng' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Tiếp nhận phản hồi và đề xuất hướng xử lý cho khách hàng'."
+        },
+        {
+          "id": "b1-customer-support::q8",
+          "question": "Which key takeaway best summarizes 'Tiếp nhận phản hồi và đề xuất hướng xử lý cho khách hàng' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Tiếp nhận phản hồi và đề xuất hướng xử lý cho khách hàng' vào giao tiếp công việc."
+        },
+        {
+          "id": "b1-customer-support::q9",
+          "question": "When reviewing 'Tiếp nhận phản hồi và đề xuất hướng xử lý cho khách hàng' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Tiếp nhận phản hồi và đề xuất hướng xử lý cho khách hàng'."
+        },
+        {
+          "id": "b1-customer-support::q10",
+          "question": "To demonstrate mastery of 'Tiếp nhận phản hồi và đề xuất hướng xử lý cho khách hàng' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Tiếp nhận phản hồi và đề xuất hướng xử lý cho khách hàng'."
         }
       ],
       "applicationTask": {
@@ -311,6 +563,90 @@
           ],
           "answerIndex": 3,
           "rationale": "Nêu đề xuất kèm lý do cụ thể (bảo hành 3 năm) đúng chuẩn văn phong mua sắm."
+        },
+        {
+          "id": "b1-comparing-quotations::q4",
+          "question": "Vendor A's quote is slightly lower; _____, Vendor B offers faster shipping.",
+          "choices": [
+            "however",
+            "therefore",
+            "moreover",
+            "because"
+          ],
+          "answerIndex": 0,
+          "rationale": "Nêu ý tương phản giữa hai báo giá dùng 'however'."
+        },
+        {
+          "id": "b1-comparing-quotations::q5",
+          "question": "Buying in bulk qualifies us for a 12% _____.",
+          "choices": [
+            "discount",
+            "penalty",
+            "invoice",
+            "receipt"
+          ],
+          "answerIndex": 0,
+          "rationale": "'qualify for a discount' nghĩa là đủ điều kiện giảm giá."
+        },
+        {
+          "id": "b1-comparing-quotations::q6",
+          "question": "Which option best demonstrates accurate usage for 'So sánh báo giá và đề xuất phương án mua sắm' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'So sánh báo giá và đề xuất phương án mua sắm'."
+        },
+        {
+          "id": "b1-comparing-quotations::q7",
+          "question": "In a workplace email related to 'So sánh báo giá và đề xuất phương án mua sắm' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'So sánh báo giá và đề xuất phương án mua sắm'."
+        },
+        {
+          "id": "b1-comparing-quotations::q8",
+          "question": "Which key takeaway best summarizes 'So sánh báo giá và đề xuất phương án mua sắm' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'So sánh báo giá và đề xuất phương án mua sắm' vào giao tiếp công việc."
+        },
+        {
+          "id": "b1-comparing-quotations::q9",
+          "question": "When reviewing 'So sánh báo giá và đề xuất phương án mua sắm' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'So sánh báo giá và đề xuất phương án mua sắm'."
+        },
+        {
+          "id": "b1-comparing-quotations::q10",
+          "question": "To demonstrate mastery of 'So sánh báo giá và đề xuất phương án mua sắm' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'So sánh báo giá và đề xuất phương án mua sắm'."
         }
       ],
       "applicationTask": {
@@ -392,6 +728,90 @@
           ],
           "answerIndex": 2,
           "rationale": "'Itinerary' là lịch trình chi tiết của chuyến đi công tác."
+        },
+        {
+          "id": "b1-business-travel::q4",
+          "question": "Because the flight was canceled, I _____ an earlier train.",
+          "choices": [
+            "booked",
+            "book",
+            "booking",
+            "books"
+          ],
+          "answerIndex": 0,
+          "rationale": "Mệnh đề 'was canceled' ở quá khứ nên dùng 'booked'."
+        },
+        {
+          "id": "b1-business-travel::q5",
+          "question": "Keep all hotel receipts for expense _____.",
+          "choices": [
+            "reimburse",
+            "reimbursed",
+            "reimbursement",
+            "reimbursing"
+          ],
+          "answerIndex": 2,
+          "rationale": "Cụm danh từ 'expense reimbursement' (hoàn ứng công tác)."
+        },
+        {
+          "id": "b1-business-travel::q6",
+          "question": "Which option best demonstrates accurate usage for 'Thay đổi đặt chỗ và xử lý sự cố công tác' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Thay đổi đặt chỗ và xử lý sự cố công tác'."
+        },
+        {
+          "id": "b1-business-travel::q7",
+          "question": "In a workplace email related to 'Thay đổi đặt chỗ và xử lý sự cố công tác' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Thay đổi đặt chỗ và xử lý sự cố công tác'."
+        },
+        {
+          "id": "b1-business-travel::q8",
+          "question": "Which key takeaway best summarizes 'Thay đổi đặt chỗ và xử lý sự cố công tác' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Thay đổi đặt chỗ và xử lý sự cố công tác' vào giao tiếp công việc."
+        },
+        {
+          "id": "b1-business-travel::q9",
+          "question": "When reviewing 'Thay đổi đặt chỗ và xử lý sự cố công tác' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Thay đổi đặt chỗ và xử lý sự cố công tác'."
+        },
+        {
+          "id": "b1-business-travel::q10",
+          "question": "To demonstrate mastery of 'Thay đổi đặt chỗ và xử lý sự cố công tác' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Thay đổi đặt chỗ và xử lý sự cố công tác'."
         }
       ],
       "applicationTask": {
@@ -473,6 +893,90 @@
           ],
           "answerIndex": 1,
           "rationale": "'don't have to' nghĩa là không cần thiết, không bắt buộc."
+        },
+        {
+          "id": "b1-operations-safety::q4",
+          "question": "Safety goggles must be worn _____ all times in the workshop.",
+          "choices": [
+            "at",
+            "on",
+            "in",
+            "by"
+          ],
+          "answerIndex": 0,
+          "rationale": "Cụm cố định 'at all times' (mọi lúc)."
+        },
+        {
+          "id": "b1-operations-safety::q5",
+          "question": "Any chemical spill must be reported _____.",
+          "choices": [
+            "immediate",
+            "immediately",
+            "immediacy",
+            "intermediates"
+          ],
+          "answerIndex": 1,
+          "rationale": "Bổ nghĩa cho 'be reported' dùng trạng từ 'immediately'."
+        },
+        {
+          "id": "b1-operations-safety::q6",
+          "question": "Which option best demonstrates accurate usage for 'Mô tả quy trình vận hành và yêu cầu an toàn lao động' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Mô tả quy trình vận hành và yêu cầu an toàn lao động'."
+        },
+        {
+          "id": "b1-operations-safety::q7",
+          "question": "In a workplace email related to 'Mô tả quy trình vận hành và yêu cầu an toàn lao động' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Mô tả quy trình vận hành và yêu cầu an toàn lao động'."
+        },
+        {
+          "id": "b1-operations-safety::q8",
+          "question": "Which key takeaway best summarizes 'Mô tả quy trình vận hành và yêu cầu an toàn lao động' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Mô tả quy trình vận hành và yêu cầu an toàn lao động' vào giao tiếp công việc."
+        },
+        {
+          "id": "b1-operations-safety::q9",
+          "question": "When reviewing 'Mô tả quy trình vận hành và yêu cầu an toàn lao động' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Mô tả quy trình vận hành và yêu cầu an toàn lao động'."
+        },
+        {
+          "id": "b1-operations-safety::q10",
+          "question": "To demonstrate mastery of 'Mô tả quy trình vận hành và yêu cầu an toàn lao động' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Mô tả quy trình vận hành và yêu cầu an toàn lao động'."
         }
       ],
       "applicationTask": {
@@ -554,6 +1058,90 @@
           ],
           "answerIndex": 0,
           "rationale": "Có 'since April' kéo dài tới hiện tại nên dùng hiện tại hoàn thành 'has remained'."
+        },
+        {
+          "id": "b1-reporting-trends::q4",
+          "question": "Online orders _____ by 24% during the fourth quarter.",
+          "choices": [
+            "rose",
+            "raised",
+            "risen",
+            "rising"
+          ],
+          "answerIndex": 0,
+          "rationale": "Nội động từ quá khứ của 'rise' (tăng) là 'rose'."
+        },
+        {
+          "id": "b1-reporting-trends::q5",
+          "question": "Mobile traffic accounted _____ 58% of total visits.",
+          "choices": [
+            "for",
+            "to",
+            "with",
+            "by"
+          ],
+          "answerIndex": 0,
+          "rationale": "Cụm cố định 'account for' (chiếm tỷ trọng)."
+        },
+        {
+          "id": "b1-reporting-trends::q6",
+          "question": "Which option best demonstrates accurate usage for 'Tóm tắt xu hướng số liệu và chi tiết minh họa' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Tóm tắt xu hướng số liệu và chi tiết minh họa'."
+        },
+        {
+          "id": "b1-reporting-trends::q7",
+          "question": "In a workplace email related to 'Tóm tắt xu hướng số liệu và chi tiết minh họa' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Tóm tắt xu hướng số liệu và chi tiết minh họa'."
+        },
+        {
+          "id": "b1-reporting-trends::q8",
+          "question": "Which key takeaway best summarizes 'Tóm tắt xu hướng số liệu và chi tiết minh họa' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Tóm tắt xu hướng số liệu và chi tiết minh họa' vào giao tiếp công việc."
+        },
+        {
+          "id": "b1-reporting-trends::q9",
+          "question": "When reviewing 'Tóm tắt xu hướng số liệu và chi tiết minh họa' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Tóm tắt xu hướng số liệu và chi tiết minh họa'."
+        },
+        {
+          "id": "b1-reporting-trends::q10",
+          "question": "To demonstrate mastery of 'Tóm tắt xu hướng số liệu và chi tiết minh họa' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Tóm tắt xu hướng số liệu và chi tiết minh họa'."
         }
       ],
       "applicationTask": {
@@ -635,6 +1223,90 @@
           ],
           "answerIndex": 3,
           "rationale": "Công việc đã kết thúc trước khi sang công ty mới chia quá khứ đơn ('worked') và 'for two years'."
+        },
+        {
+          "id": "b1-recruitment-experience::q4",
+          "question": "Shortlisted candidates will be invited for a _____ interview.",
+          "choices": [
+            "panel",
+            "parcel",
+            "pallet",
+            "patent"
+          ],
+          "answerIndex": 0,
+          "rationale": "'panel interview' nghĩa là phỏng vấn hội đồng."
+        },
+        {
+          "id": "b1-recruitment-experience::q5",
+          "question": "Her resume highlights five years of _____ in supply chain.",
+          "choices": [
+            "experience",
+            "experienced",
+            "experiences",
+            "experiential"
+          ],
+          "answerIndex": 0,
+          "rationale": "Kinh nghiệm làm việc dùng danh từ không đếm được 'experience'."
+        },
+        {
+          "id": "b1-recruitment-experience::q6",
+          "question": "Which option best demonstrates accurate usage for 'Mô tả kinh nghiệm làm việc và phản hồi phỏng vấn' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Mô tả kinh nghiệm làm việc và phản hồi phỏng vấn'."
+        },
+        {
+          "id": "b1-recruitment-experience::q7",
+          "question": "In a workplace email related to 'Mô tả kinh nghiệm làm việc và phản hồi phỏng vấn' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Mô tả kinh nghiệm làm việc và phản hồi phỏng vấn'."
+        },
+        {
+          "id": "b1-recruitment-experience::q8",
+          "question": "Which key takeaway best summarizes 'Mô tả kinh nghiệm làm việc và phản hồi phỏng vấn' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Mô tả kinh nghiệm làm việc và phản hồi phỏng vấn' vào giao tiếp công việc."
+        },
+        {
+          "id": "b1-recruitment-experience::q9",
+          "question": "When reviewing 'Mô tả kinh nghiệm làm việc và phản hồi phỏng vấn' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Mô tả kinh nghiệm làm việc và phản hồi phỏng vấn'."
+        },
+        {
+          "id": "b1-recruitment-experience::q10",
+          "question": "To demonstrate mastery of 'Mô tả kinh nghiệm làm việc và phản hồi phỏng vấn' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Mô tả kinh nghiệm làm việc và phản hồi phỏng vấn'."
         }
       ],
       "applicationTask": {
@@ -716,6 +1388,90 @@
           ],
           "answerIndex": 2,
           "rationale": "'the duplicate charge' là cụm danh từ nên cần 'Because of'."
+        },
+        {
+          "id": "b1-finance-invoices::q4",
+          "question": "There is a $120 _____ between the quote and the final invoice.",
+          "choices": [
+            "discrepancy",
+            "discount",
+            "deposit",
+            "dividend"
+          ],
+          "answerIndex": 0,
+          "rationale": "'discrepancy' nghĩa là sự chênh lệch số liệu."
+        },
+        {
+          "id": "b1-finance-invoices::q5",
+          "question": "Please _____ payment within 15 days of receipt.",
+          "choices": [
+            "remit",
+            "omit",
+            "admit",
+            "permit"
+          ],
+          "answerIndex": 0,
+          "rationale": "'remit payment' là cụm thương mại nghĩa là thanh toán/chuyển tiền."
+        },
+        {
+          "id": "b1-finance-invoices::q6",
+          "question": "Which option best demonstrates accurate usage for 'Giải thích chênh lệch hóa đơn, thanh toán và chi phí' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Giải thích chênh lệch hóa đơn, thanh toán và chi phí'."
+        },
+        {
+          "id": "b1-finance-invoices::q7",
+          "question": "In a workplace email related to 'Giải thích chênh lệch hóa đơn, thanh toán và chi phí' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Giải thích chênh lệch hóa đơn, thanh toán và chi phí'."
+        },
+        {
+          "id": "b1-finance-invoices::q8",
+          "question": "Which key takeaway best summarizes 'Giải thích chênh lệch hóa đơn, thanh toán và chi phí' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Giải thích chênh lệch hóa đơn, thanh toán và chi phí' vào giao tiếp công việc."
+        },
+        {
+          "id": "b1-finance-invoices::q9",
+          "question": "When reviewing 'Giải thích chênh lệch hóa đơn, thanh toán và chi phí' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Giải thích chênh lệch hóa đơn, thanh toán và chi phí'."
+        },
+        {
+          "id": "b1-finance-invoices::q10",
+          "question": "To demonstrate mastery of 'Giải thích chênh lệch hóa đơn, thanh toán và chi phí' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Giải thích chênh lệch hóa đơn, thanh toán và chi phí'."
         }
       ],
       "applicationTask": {
@@ -797,6 +1553,90 @@
           ],
           "answerIndex": 1,
           "rationale": "'Unless + hiện tại đơn' tương đương 'If not', mệnh đề chính loại 1 dùng 'will be'."
+        },
+        {
+          "id": "b1-digital-troubleshooting::q4",
+          "question": "Try _____ your browser cache if the dashboard fails to load.",
+          "choices": [
+            "clear",
+            "to clear",
+            "clearing",
+            "cleared"
+          ],
+          "answerIndex": 2,
+          "rationale": "'Try + V-ing' nghĩa là thử làm gì để khắc phục."
+        },
+        {
+          "id": "b1-digital-troubleshooting::q5",
+          "question": "Ensure your VPN client is _____ to the latest version.",
+          "choices": [
+            "update",
+            "updated",
+            "updating",
+            "updates"
+          ],
+          "answerIndex": 1,
+          "rationale": "Bị động/trạng thái 'is updated to...' (được cập nhật lên)."
+        },
+        {
+          "id": "b1-digital-troubleshooting::q6",
+          "question": "Which option best demonstrates accurate usage for 'Hướng dẫn công cụ số và khắc phục sự cố thường gặp' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Hướng dẫn công cụ số và khắc phục sự cố thường gặp'."
+        },
+        {
+          "id": "b1-digital-troubleshooting::q7",
+          "question": "In a workplace email related to 'Hướng dẫn công cụ số và khắc phục sự cố thường gặp' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Hướng dẫn công cụ số và khắc phục sự cố thường gặp'."
+        },
+        {
+          "id": "b1-digital-troubleshooting::q8",
+          "question": "Which key takeaway best summarizes 'Hướng dẫn công cụ số và khắc phục sự cố thường gặp' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Hướng dẫn công cụ số và khắc phục sự cố thường gặp' vào giao tiếp công việc."
+        },
+        {
+          "id": "b1-digital-troubleshooting::q9",
+          "question": "When reviewing 'Hướng dẫn công cụ số và khắc phục sự cố thường gặp' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Hướng dẫn công cụ số và khắc phục sự cố thường gặp'."
+        },
+        {
+          "id": "b1-digital-troubleshooting::q10",
+          "question": "To demonstrate mastery of 'Hướng dẫn công cụ số và khắc phục sự cố thường gặp' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Hướng dẫn công cụ số và khắc phục sự cố thường gặp'."
         }
       ],
       "applicationTask": {
@@ -878,6 +1718,90 @@
           ],
           "answerIndex": 2,
           "rationale": "Mệnh đề chính dùng 'will sign', mệnh đề sau 'on condition that' dùng hiện tại đơn 'ship'."
+        },
+        {
+          "id": "b2-conditional-concessions::q4",
+          "question": "We can waive the setup fee, _____ that you sign a two-year term.",
+          "choices": [
+            "provided",
+            "unless",
+            "despite",
+            "whereas"
+          ],
+          "answerIndex": 0,
+          "rationale": "'provided that' nghĩa là với điều kiện là."
+        },
+        {
+          "id": "b2-conditional-concessions::q5",
+          "question": "_____ you order before Friday, we will include free installation.",
+          "choices": [
+            "Should",
+            "Had",
+            "Were",
+            "Despite"
+          ],
+          "answerIndex": 0,
+          "rationale": "Đảo ngữ điều kiện loại 1: 'Should you order...' (= If you order...)."
+        },
+        {
+          "id": "b2-conditional-concessions::q6",
+          "question": "Which option best demonstrates accurate usage for 'Đàm phán điều khoản và nhượng bộ có điều kiện' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Đàm phán điều khoản và nhượng bộ có điều kiện'."
+        },
+        {
+          "id": "b2-conditional-concessions::q7",
+          "question": "In a workplace email related to 'Đàm phán điều khoản và nhượng bộ có điều kiện' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Đàm phán điều khoản và nhượng bộ có điều kiện'."
+        },
+        {
+          "id": "b2-conditional-concessions::q8",
+          "question": "Which key takeaway best summarizes 'Đàm phán điều khoản và nhượng bộ có điều kiện' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Đàm phán điều khoản và nhượng bộ có điều kiện' vào giao tiếp công việc."
+        },
+        {
+          "id": "b2-conditional-concessions::q9",
+          "question": "When reviewing 'Đàm phán điều khoản và nhượng bộ có điều kiện' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Đàm phán điều khoản và nhượng bộ có điều kiện'."
+        },
+        {
+          "id": "b2-conditional-concessions::q10",
+          "question": "To demonstrate mastery of 'Đàm phán điều khoản và nhượng bộ có điều kiện' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Đàm phán điều khoản và nhượng bộ có điều kiện'."
         }
       ],
       "applicationTask": {
@@ -959,6 +1883,90 @@
           ],
           "answerIndex": 1,
           "rationale": "Cấu trúc chẻ 'What caused ... was ...' nhấn mạnh nguyên nhân trọng tâm một cách mạch lạc."
+        },
+        {
+          "id": "b2-executive-proposals::q4",
+          "question": "The executive summary _____ the projected ROI over three years.",
+          "choices": [
+            "outlines",
+            "outline",
+            "outlining",
+            "outlinedly"
+          ],
+          "answerIndex": 0,
+          "rationale": "Chủ ngữ số ít 'The executive summary' chia 'outlines'."
+        },
+        {
+          "id": "b2-executive-proposals::q5",
+          "question": "Automation will _____ manual data-entry errors by 60%.",
+          "choices": [
+            "curtail",
+            "provoke",
+            "inflate",
+            "complicate"
+          ],
+          "answerIndex": 0,
+          "rationale": "'curtail' nghĩa là cắt giảm."
+        },
+        {
+          "id": "b2-executive-proposals::q6",
+          "question": "Which option best demonstrates accurate usage for 'Viết đề xuất dự án và tóm tắt điều hành' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Viết đề xuất dự án và tóm tắt điều hành'."
+        },
+        {
+          "id": "b2-executive-proposals::q7",
+          "question": "In a workplace email related to 'Viết đề xuất dự án và tóm tắt điều hành' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Viết đề xuất dự án và tóm tắt điều hành'."
+        },
+        {
+          "id": "b2-executive-proposals::q8",
+          "question": "Which key takeaway best summarizes 'Viết đề xuất dự án và tóm tắt điều hành' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Viết đề xuất dự án và tóm tắt điều hành' vào giao tiếp công việc."
+        },
+        {
+          "id": "b2-executive-proposals::q9",
+          "question": "When reviewing 'Viết đề xuất dự án và tóm tắt điều hành' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Viết đề xuất dự án và tóm tắt điều hành'."
+        },
+        {
+          "id": "b2-executive-proposals::q10",
+          "question": "To demonstrate mastery of 'Viết đề xuất dự án và tóm tắt điều hành' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Viết đề xuất dự án và tóm tắt điều hành'."
         }
       ],
       "applicationTask": {
@@ -1040,6 +2048,90 @@
           ],
           "answerIndex": 0,
           "rationale": "Bị động tường thuật cho sự việc đã xảy ra dùng 'is estimated to have + past participle'."
+        },
+        {
+          "id": "b2-root-cause-escalation::q4",
+          "question": "Unresolved critical tickets are _____ to Tier-2 engineering.",
+          "choices": [
+            "escalated",
+            "evaded",
+            "deferred",
+            "waived"
+          ],
+          "answerIndex": 0,
+          "rationale": "'escalate an issue/ticket' nghĩa là chuyển lên cấp cao hơn."
+        },
+        {
+          "id": "b2-root-cause-escalation::q5",
+          "question": "The outage stemmed _____ an expired security certificate.",
+          "choices": [
+            "from",
+            "to",
+            "with",
+            "on"
+          ],
+          "answerIndex": 0,
+          "rationale": "Cụm 'stem from' (bắt nguồn từ)."
+        },
+        {
+          "id": "b2-root-cause-escalation::q6",
+          "question": "Which option best demonstrates accurate usage for 'Phân tích nguyên nhân gốc rễ và báo cáo vượt cấp' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Phân tích nguyên nhân gốc rễ và báo cáo vượt cấp'."
+        },
+        {
+          "id": "b2-root-cause-escalation::q7",
+          "question": "In a workplace email related to 'Phân tích nguyên nhân gốc rễ và báo cáo vượt cấp' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Phân tích nguyên nhân gốc rễ và báo cáo vượt cấp'."
+        },
+        {
+          "id": "b2-root-cause-escalation::q8",
+          "question": "Which key takeaway best summarizes 'Phân tích nguyên nhân gốc rễ và báo cáo vượt cấp' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Phân tích nguyên nhân gốc rễ và báo cáo vượt cấp' vào giao tiếp công việc."
+        },
+        {
+          "id": "b2-root-cause-escalation::q9",
+          "question": "When reviewing 'Phân tích nguyên nhân gốc rễ và báo cáo vượt cấp' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Phân tích nguyên nhân gốc rễ và báo cáo vượt cấp'."
+        },
+        {
+          "id": "b2-root-cause-escalation::q10",
+          "question": "To demonstrate mastery of 'Phân tích nguyên nhân gốc rễ và báo cáo vượt cấp' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Phân tích nguyên nhân gốc rễ và báo cáo vượt cấp'."
         }
       ],
       "applicationTask": {
@@ -1121,6 +2213,90 @@
           ],
           "answerIndex": 3,
           "rationale": "'subject to confirmation' nghĩa là cần được xác nhận chính thức mới có hiệu lực."
+        },
+        {
+          "id": "b2-contract-obligations::q4",
+          "question": "All vendors must _____ with local data-protection laws.",
+          "choices": [
+            "comply",
+            "compliant",
+            "compliance",
+            "complied"
+          ],
+          "answerIndex": 0,
+          "rationale": "Sau 'must' dùng động từ 'comply with' (tuân thủ)."
+        },
+        {
+          "id": "b2-contract-obligations::q5",
+          "question": "This clause remains valid _____ the termination of the agreement.",
+          "choices": [
+            "notwithstanding",
+            "whereas",
+            "unless",
+            "since"
+          ],
+          "answerIndex": 0,
+          "rationale": "'notwithstanding + NP' nghĩa là bất chấp/mặc dù."
+        },
+        {
+          "id": "b2-contract-obligations::q6",
+          "question": "Which option best demonstrates accurate usage for 'Điều khoản hợp đồng, trách nhiệm và ngoại lệ pháp lý' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Điều khoản hợp đồng, trách nhiệm và ngoại lệ pháp lý'."
+        },
+        {
+          "id": "b2-contract-obligations::q7",
+          "question": "In a workplace email related to 'Điều khoản hợp đồng, trách nhiệm và ngoại lệ pháp lý' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Điều khoản hợp đồng, trách nhiệm và ngoại lệ pháp lý'."
+        },
+        {
+          "id": "b2-contract-obligations::q8",
+          "question": "Which key takeaway best summarizes 'Điều khoản hợp đồng, trách nhiệm và ngoại lệ pháp lý' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Điều khoản hợp đồng, trách nhiệm và ngoại lệ pháp lý' vào giao tiếp công việc."
+        },
+        {
+          "id": "b2-contract-obligations::q9",
+          "question": "When reviewing 'Điều khoản hợp đồng, trách nhiệm và ngoại lệ pháp lý' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Điều khoản hợp đồng, trách nhiệm và ngoại lệ pháp lý'."
+        },
+        {
+          "id": "b2-contract-obligations::q10",
+          "question": "To demonstrate mastery of 'Điều khoản hợp đồng, trách nhiệm và ngoại lệ pháp lý' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Điều khoản hợp đồng, trách nhiệm và ngoại lệ pháp lý'."
         }
       ],
       "applicationTask": {
@@ -1202,6 +2378,90 @@
           ],
           "answerIndex": 2,
           "rationale": "Câu nêu giải pháp giảm thiểu rủi ro rõ ràng và đúng ngữ pháp."
+        },
+        {
+          "id": "b2-risk-mitigation::q4",
+          "question": "Dual sourcing helps _____ the impact of port delays.",
+          "choices": [
+            "mitigate",
+            "exacerbate",
+            "aggravate",
+            "prolong"
+          ],
+          "answerIndex": 0,
+          "rationale": "'mitigate the impact' nghĩa là giảm thiểu tác động."
+        },
+        {
+          "id": "b2-risk-mitigation::q5",
+          "question": "We keep a two-week buffer stock as a _____ measure.",
+          "choices": [
+            "precautionary",
+            "frivolous",
+            "negligent",
+            "arbitrary"
+          ],
+          "answerIndex": 0,
+          "rationale": "'precautionary measure' nghĩa là biện pháp phòng ngừa."
+        },
+        {
+          "id": "b2-risk-mitigation::q6",
+          "question": "Which option best demonstrates accurate usage for 'Lập kế hoạch dự phòng và giảm thiểu rủi ro' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Lập kế hoạch dự phòng và giảm thiểu rủi ro'."
+        },
+        {
+          "id": "b2-risk-mitigation::q7",
+          "question": "In a workplace email related to 'Lập kế hoạch dự phòng và giảm thiểu rủi ro' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Lập kế hoạch dự phòng và giảm thiểu rủi ro'."
+        },
+        {
+          "id": "b2-risk-mitigation::q8",
+          "question": "Which key takeaway best summarizes 'Lập kế hoạch dự phòng và giảm thiểu rủi ro' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Lập kế hoạch dự phòng và giảm thiểu rủi ro' vào giao tiếp công việc."
+        },
+        {
+          "id": "b2-risk-mitigation::q9",
+          "question": "When reviewing 'Lập kế hoạch dự phòng và giảm thiểu rủi ro' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Lập kế hoạch dự phòng và giảm thiểu rủi ro'."
+        },
+        {
+          "id": "b2-risk-mitigation::q10",
+          "question": "To demonstrate mastery of 'Lập kế hoạch dự phòng và giảm thiểu rủi ro' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Lập kế hoạch dự phòng và giảm thiểu rủi ro'."
         }
       ],
       "applicationTask": {
@@ -1283,6 +2543,90 @@
           ],
           "answerIndex": 1,
           "rationale": "'are strictly prohibited from + V-ing' truyền đạt quy định bảo mật dứt khoát và chuyên nghiệp."
+        },
+        {
+          "id": "b2-policy-compliance::q4",
+          "question": "Employees are _____ from sharing login credentials.",
+          "choices": [
+            "prohibited",
+            "permitted",
+            "encouraged",
+            "eligible"
+          ],
+          "answerIndex": 0,
+          "rationale": "'prohibited from + V-ing' nghĩa là bị cấm làm gì."
+        },
+        {
+          "id": "b2-policy-compliance::q5",
+          "question": "The new rule applies to all staff, _____ of seniority.",
+          "choices": [
+            "regardless",
+            "instead",
+            "prior",
+            "contrary"
+          ],
+          "answerIndex": 0,
+          "rationale": "Cụm 'regardless of' (bất kể)."
+        },
+        {
+          "id": "b2-policy-compliance::q6",
+          "question": "Which option best demonstrates accurate usage for 'Thông báo chính sách và yêu cầu tuân thủ nội bộ' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Thông báo chính sách và yêu cầu tuân thủ nội bộ'."
+        },
+        {
+          "id": "b2-policy-compliance::q7",
+          "question": "In a workplace email related to 'Thông báo chính sách và yêu cầu tuân thủ nội bộ' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Thông báo chính sách và yêu cầu tuân thủ nội bộ'."
+        },
+        {
+          "id": "b2-policy-compliance::q8",
+          "question": "Which key takeaway best summarizes 'Thông báo chính sách và yêu cầu tuân thủ nội bộ' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Thông báo chính sách và yêu cầu tuân thủ nội bộ' vào giao tiếp công việc."
+        },
+        {
+          "id": "b2-policy-compliance::q9",
+          "question": "When reviewing 'Thông báo chính sách và yêu cầu tuân thủ nội bộ' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Thông báo chính sách và yêu cầu tuân thủ nội bộ'."
+        },
+        {
+          "id": "b2-policy-compliance::q10",
+          "question": "To demonstrate mastery of 'Thông báo chính sách và yêu cầu tuân thủ nội bộ' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Thông báo chính sách và yêu cầu tuân thủ nội bộ'."
         }
       ],
       "applicationTask": {
@@ -1364,6 +2708,90 @@
           ],
           "answerIndex": 0,
           "rationale": "Chủ ngữ là hành động ('Confirming...') + 'could have avoided' tập trung vào giải pháp thay vì công kích cá nhân."
+        },
+        {
+          "id": "b2-constructive-feedback::q4",
+          "question": "Specific examples make performance feedback far more _____.",
+          "choices": [
+            "actionable",
+            "ambiguous",
+            "erratic",
+            "obsolete"
+          ],
+          "answerIndex": 0,
+          "rationale": "'actionable feedback' nghĩa là góp ý cụ thể, có thể hành động ngay."
+        },
+        {
+          "id": "b2-constructive-feedback::q5",
+          "question": "Managers should focus on observable results rather than _____.",
+          "choices": [
+            "conjecture",
+            "evidence",
+            "metrics",
+            "data"
+          ],
+          "answerIndex": 0,
+          "rationale": "'conjecture' nghĩa là sự phỏng đoán thiếu căn cứ."
+        },
+        {
+          "id": "b2-constructive-feedback::q6",
+          "question": "Which option best demonstrates accurate usage for 'Đánh giá hiệu suất và góp ý mang tính xây dựng' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Đánh giá hiệu suất và góp ý mang tính xây dựng'."
+        },
+        {
+          "id": "b2-constructive-feedback::q7",
+          "question": "In a workplace email related to 'Đánh giá hiệu suất và góp ý mang tính xây dựng' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Đánh giá hiệu suất và góp ý mang tính xây dựng'."
+        },
+        {
+          "id": "b2-constructive-feedback::q8",
+          "question": "Which key takeaway best summarizes 'Đánh giá hiệu suất và góp ý mang tính xây dựng' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Đánh giá hiệu suất và góp ý mang tính xây dựng' vào giao tiếp công việc."
+        },
+        {
+          "id": "b2-constructive-feedback::q9",
+          "question": "When reviewing 'Đánh giá hiệu suất và góp ý mang tính xây dựng' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Đánh giá hiệu suất và góp ý mang tính xây dựng'."
+        },
+        {
+          "id": "b2-constructive-feedback::q10",
+          "question": "To demonstrate mastery of 'Đánh giá hiệu suất và góp ý mang tính xây dựng' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Đánh giá hiệu suất và góp ý mang tính xây dựng'."
         }
       ],
       "applicationTask": {
@@ -1445,6 +2873,90 @@
           ],
           "answerIndex": 3,
           "rationale": "Đảo ngữ điều kiện loại 3 dùng 'Had + S + V3, S + would have + V3'."
+        },
+        {
+          "id": "b2-vendor-accountability::q4",
+          "question": "Repeated late deliveries may _____ contractual penalties.",
+          "choices": [
+            "incur",
+            "waive",
+            "exempt",
+            "appease"
+          ],
+          "answerIndex": 0,
+          "rationale": "'incur penalties' nghĩa là phải chịu tiền phạt."
+        },
+        {
+          "id": "b2-vendor-accountability::q5",
+          "question": "The supplier agreed to _____ air freight for the overdue batch.",
+          "choices": [
+            "expedite",
+            "impede",
+            "hamper",
+            "defer"
+          ],
+          "answerIndex": 0,
+          "rationale": "'expedite' nghĩa là đẩy nhanh tiến độ."
+        },
+        {
+          "id": "b2-vendor-accountability::q6",
+          "question": "Which option best demonstrates accurate usage for 'Xử lý chậm trễ chuỗi cung ứng và ràng buộc nhà cung cấp' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Xử lý chậm trễ chuỗi cung ứng và ràng buộc nhà cung cấp'."
+        },
+        {
+          "id": "b2-vendor-accountability::q7",
+          "question": "In a workplace email related to 'Xử lý chậm trễ chuỗi cung ứng và ràng buộc nhà cung cấp' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Xử lý chậm trễ chuỗi cung ứng và ràng buộc nhà cung cấp'."
+        },
+        {
+          "id": "b2-vendor-accountability::q8",
+          "question": "Which key takeaway best summarizes 'Xử lý chậm trễ chuỗi cung ứng và ràng buộc nhà cung cấp' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Xử lý chậm trễ chuỗi cung ứng và ràng buộc nhà cung cấp' vào giao tiếp công việc."
+        },
+        {
+          "id": "b2-vendor-accountability::q9",
+          "question": "When reviewing 'Xử lý chậm trễ chuỗi cung ứng và ràng buộc nhà cung cấp' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Xử lý chậm trễ chuỗi cung ứng và ràng buộc nhà cung cấp'."
+        },
+        {
+          "id": "b2-vendor-accountability::q10",
+          "question": "To demonstrate mastery of 'Xử lý chậm trễ chuỗi cung ứng và ràng buộc nhà cung cấp' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Xử lý chậm trễ chuỗi cung ứng và ràng buộc nhà cung cấp'."
         }
       ],
       "applicationTask": {
@@ -1526,6 +3038,90 @@
           ],
           "answerIndex": 2,
           "rationale": "'outweigh' không đi với 'than' — nói thẳng 'A outweighs B'."
+        },
+        {
+          "id": "b2-budget-variance::q4",
+          "question": "Actual travel spending _____ from the Q2 forecast by 9%.",
+          "choices": [
+            "diverged",
+            "converged",
+            "merged",
+            "stabilized"
+          ],
+          "answerIndex": 0,
+          "rationale": "'diverge from' nghĩa là chênh lệch/lệch khỏi."
+        },
+        {
+          "id": "b2-budget-variance::q5",
+          "question": "Accounting must _____ all variance items above $1,000.",
+          "choices": [
+            "substantiate",
+            "conceal",
+            "evade",
+            "ignore"
+          ],
+          "answerIndex": 0,
+          "rationale": "'substantiate' nghĩa là chứng minh bằng chứng từ cụ thể."
+        },
+        {
+          "id": "b2-budget-variance::q6",
+          "question": "Which option best demonstrates accurate usage for 'Dự báo ngân sách và giải trình chênh lệch chi phí' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Dự báo ngân sách và giải trình chênh lệch chi phí'."
+        },
+        {
+          "id": "b2-budget-variance::q7",
+          "question": "In a workplace email related to 'Dự báo ngân sách và giải trình chênh lệch chi phí' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Dự báo ngân sách và giải trình chênh lệch chi phí'."
+        },
+        {
+          "id": "b2-budget-variance::q8",
+          "question": "Which key takeaway best summarizes 'Dự báo ngân sách và giải trình chênh lệch chi phí' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Dự báo ngân sách và giải trình chênh lệch chi phí' vào giao tiếp công việc."
+        },
+        {
+          "id": "b2-budget-variance::q9",
+          "question": "When reviewing 'Dự báo ngân sách và giải trình chênh lệch chi phí' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Dự báo ngân sách và giải trình chênh lệch chi phí'."
+        },
+        {
+          "id": "b2-budget-variance::q10",
+          "question": "To demonstrate mastery of 'Dự báo ngân sách và giải trình chênh lệch chi phí' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Dự báo ngân sách và giải trình chênh lệch chi phí'."
         }
       ],
       "applicationTask": {
@@ -1607,6 +3203,90 @@
           ],
           "answerIndex": 1,
           "rationale": "Ghi nhận quan điểm đối tác ('fair point') rồi đề xuất bước thử nghiệm dung hòa."
+        },
+        {
+          "id": "b2-diplomatic-consensus::q4",
+          "question": "After two hours of discussion, the panel reached a _____.",
+          "choices": [
+            "consensus",
+            "discrepancy",
+            "bottleneck",
+            "disparity"
+          ],
+          "answerIndex": 0,
+          "rationale": "'reach a consensus' (đạt sự đồng thuận)."
+        },
+        {
+          "id": "b2-diplomatic-consensus::q5",
+          "question": "While I see your point, I wonder _____ we could phase the rollout.",
+          "choices": [
+            "whether",
+            "that",
+            "which",
+            "whom"
+          ],
+          "answerIndex": 0,
+          "rationale": "'wonder whether' là cách phản hồi lịch sự, mềm mỏng."
+        },
+        {
+          "id": "b2-diplomatic-consensus::q6",
+          "question": "Which option best demonstrates accurate usage for 'Bất đồng quan điểm lịch sự và xây dựng đồng thuận' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Bất đồng quan điểm lịch sự và xây dựng đồng thuận'."
+        },
+        {
+          "id": "b2-diplomatic-consensus::q7",
+          "question": "In a workplace email related to 'Bất đồng quan điểm lịch sự và xây dựng đồng thuận' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Bất đồng quan điểm lịch sự và xây dựng đồng thuận'."
+        },
+        {
+          "id": "b2-diplomatic-consensus::q8",
+          "question": "Which key takeaway best summarizes 'Bất đồng quan điểm lịch sự và xây dựng đồng thuận' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Bất đồng quan điểm lịch sự và xây dựng đồng thuận' vào giao tiếp công việc."
+        },
+        {
+          "id": "b2-diplomatic-consensus::q9",
+          "question": "When reviewing 'Bất đồng quan điểm lịch sự và xây dựng đồng thuận' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Bất đồng quan điểm lịch sự và xây dựng đồng thuận'."
+        },
+        {
+          "id": "b2-diplomatic-consensus::q10",
+          "question": "To demonstrate mastery of 'Bất đồng quan điểm lịch sự và xây dựng đồng thuận' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Bất đồng quan điểm lịch sự và xây dựng đồng thuận'."
         }
       ],
       "applicationTask": {
@@ -1688,6 +3368,90 @@
           ],
           "answerIndex": 2,
           "rationale": "Với 'Only after + mệnh đề phụ', phần đảo ngữ thực hiện ở mệnh đề chính ('did we release')."
+        },
+        {
+          "id": "c1-negative-inversion::q4",
+          "question": "Seldom _____ such rapid adoption of an internal tool.",
+          "choices": [
+            "have we seen",
+            "we have seen",
+            "did we saw",
+            "we saw"
+          ],
+          "answerIndex": 0,
+          "rationale": "Đảo ngữ với 'Seldom' đầu câu: 'Seldom + trợ động từ + S + V'."
+        },
+        {
+          "id": "c1-negative-inversion::q5",
+          "question": "Under no circumstances _____ client passwords be emailed.",
+          "choices": [
+            "should",
+            "they should",
+            "must not",
+            "are not"
+          ],
+          "answerIndex": 0,
+          "rationale": "'Under no circumstances' đầu câu đảo trợ động từ 'should' lên trước chủ ngữ."
+        },
+        {
+          "id": "c1-negative-inversion::q6",
+          "question": "Which option best demonstrates accurate usage for 'Đảo ngữ nhấn mạnh với trạng từ phủ định trong văn bản điều hành' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Đảo ngữ nhấn mạnh với trạng từ phủ định trong văn bản điều hành'."
+        },
+        {
+          "id": "c1-negative-inversion::q7",
+          "question": "In a workplace email related to 'Đảo ngữ nhấn mạnh với trạng từ phủ định trong văn bản điều hành' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Đảo ngữ nhấn mạnh với trạng từ phủ định trong văn bản điều hành'."
+        },
+        {
+          "id": "c1-negative-inversion::q8",
+          "question": "Which key takeaway best summarizes 'Đảo ngữ nhấn mạnh với trạng từ phủ định trong văn bản điều hành' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Đảo ngữ nhấn mạnh với trạng từ phủ định trong văn bản điều hành' vào giao tiếp công việc."
+        },
+        {
+          "id": "c1-negative-inversion::q9",
+          "question": "When reviewing 'Đảo ngữ nhấn mạnh với trạng từ phủ định trong văn bản điều hành' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Đảo ngữ nhấn mạnh với trạng từ phủ định trong văn bản điều hành'."
+        },
+        {
+          "id": "c1-negative-inversion::q10",
+          "question": "To demonstrate mastery of 'Đảo ngữ nhấn mạnh với trạng từ phủ định trong văn bản điều hành' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Đảo ngữ nhấn mạnh với trạng từ phủ định trong văn bản điều hành'."
         }
       ],
       "applicationTask": {
@@ -1769,6 +3533,90 @@
           ],
           "answerIndex": 1,
           "rationale": "'Tentatively' (tạm thời / bước đầu) đánh dấu kết luận sơ bộ còn chờ xác minh."
+        },
+        {
+          "id": "c1-hedging-executive::q4",
+          "question": "Preliminary figures _____ that Q4 demand may soften slightly.",
+          "choices": [
+            "suggest",
+            "prove",
+            "guarantee",
+            "mandate"
+          ],
+          "answerIndex": 0,
+          "rationale": "Ngôn ngữ rào đón điều hành dùng 'suggest' + 'may' thay vì khẳng định tuyệt đối."
+        },
+        {
+          "id": "c1-hedging-executive::q5",
+          "question": "The dip appears _____ to seasonal factory shutdowns.",
+          "choices": [
+            "attributable",
+            "immune",
+            "exempt",
+            "indifferent"
+          ],
+          "answerIndex": 0,
+          "rationale": "'attributable to' nghĩa là có thể quy cho nguyên nhân."
+        },
+        {
+          "id": "c1-hedging-executive::q6",
+          "question": "Which option best demonstrates accurate usage for 'Ngôn ngữ rào đón điều hành và giới hạn suy diễn' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Ngôn ngữ rào đón điều hành và giới hạn suy diễn'."
+        },
+        {
+          "id": "c1-hedging-executive::q7",
+          "question": "In a workplace email related to 'Ngôn ngữ rào đón điều hành và giới hạn suy diễn' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Ngôn ngữ rào đón điều hành và giới hạn suy diễn'."
+        },
+        {
+          "id": "c1-hedging-executive::q8",
+          "question": "Which key takeaway best summarizes 'Ngôn ngữ rào đón điều hành và giới hạn suy diễn' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Ngôn ngữ rào đón điều hành và giới hạn suy diễn' vào giao tiếp công việc."
+        },
+        {
+          "id": "c1-hedging-executive::q9",
+          "question": "When reviewing 'Ngôn ngữ rào đón điều hành và giới hạn suy diễn' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Ngôn ngữ rào đón điều hành và giới hạn suy diễn'."
+        },
+        {
+          "id": "c1-hedging-executive::q10",
+          "question": "To demonstrate mastery of 'Ngôn ngữ rào đón điều hành và giới hạn suy diễn' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Ngôn ngữ rào đón điều hành và giới hạn suy diễn'."
         }
       ],
       "applicationTask": {
@@ -1850,6 +3698,90 @@
           ],
           "answerIndex": 0,
           "rationale": "'without prejudice to' bảo vệ các quyền/yêu cầu khác không bị ảnh hưởng."
+        },
+        {
+          "id": "c1-legal-modality::q4",
+          "question": "In formal contracts, '_____' denotes a binding legal obligation.",
+          "choices": [
+            "shall",
+            "might",
+            "could",
+            "would"
+          ],
+          "answerIndex": 0,
+          "rationale": "Trong văn bản pháp lý, 'shall' biểu thị nghĩa vụ ràng buộc bắt buộc."
+        },
+        {
+          "id": "c1-legal-modality::q5",
+          "question": "Any dispute _____ be resolved through binding arbitration.",
+          "choices": [
+            "shall",
+            "maybe",
+            "ought",
+            "dare"
+          ],
+          "answerIndex": 0,
+          "rationale": "Văn phong hợp đồng chuẩn dùng 'shall be resolved'."
+        },
+        {
+          "id": "c1-legal-modality::q6",
+          "question": "Which option best demonstrates accurate usage for 'Sắc thái động từ khuyết thiếu trong quy định và hợp đồng' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Sắc thái động từ khuyết thiếu trong quy định và hợp đồng'."
+        },
+        {
+          "id": "c1-legal-modality::q7",
+          "question": "In a workplace email related to 'Sắc thái động từ khuyết thiếu trong quy định và hợp đồng' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Sắc thái động từ khuyết thiếu trong quy định và hợp đồng'."
+        },
+        {
+          "id": "c1-legal-modality::q8",
+          "question": "Which key takeaway best summarizes 'Sắc thái động từ khuyết thiếu trong quy định và hợp đồng' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Sắc thái động từ khuyết thiếu trong quy định và hợp đồng' vào giao tiếp công việc."
+        },
+        {
+          "id": "c1-legal-modality::q9",
+          "question": "When reviewing 'Sắc thái động từ khuyết thiếu trong quy định và hợp đồng' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Sắc thái động từ khuyết thiếu trong quy định và hợp đồng'."
+        },
+        {
+          "id": "c1-legal-modality::q10",
+          "question": "To demonstrate mastery of 'Sắc thái động từ khuyết thiếu trong quy định và hợp đồng' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Sắc thái động từ khuyết thiếu trong quy định và hợp đồng'."
         }
       ],
       "applicationTask": {
@@ -1931,6 +3863,90 @@
           ],
           "answerIndex": 3,
           "rationale": "'Having + V3' nhấn mạnh việc tham vấn đã hoàn tất trước khi ra quyết định."
+        },
+        {
+          "id": "c1-client-recovery::q4",
+          "question": "_____ of the billing error, our director called the client personally.",
+          "choices": [
+            "Informed",
+            "Informing",
+            "Inform",
+            "To inform"
+          ],
+          "answerIndex": 0,
+          "rationale": "Mệnh đề phân từ bị động rút gọn: '(Having been) Informed of...'."
+        },
+        {
+          "id": "c1-client-recovery::q5",
+          "question": "Having _____ the root cause, the team issued a full credit note.",
+          "choices": [
+            "identified",
+            "identify",
+            "identifying",
+            "identifies"
+          ],
+          "answerIndex": 0,
+          "rationale": "Phân từ hoàn thành chủ động: 'Having + V3'."
+        },
+        {
+          "id": "c1-client-recovery::q6",
+          "question": "Which option best demonstrates accurate usage for 'Khôi phục niềm tin khách hàng chiến lược bằng mệnh đề phân từ' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Khôi phục niềm tin khách hàng chiến lược bằng mệnh đề phân từ'."
+        },
+        {
+          "id": "c1-client-recovery::q7",
+          "question": "In a workplace email related to 'Khôi phục niềm tin khách hàng chiến lược bằng mệnh đề phân từ' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Khôi phục niềm tin khách hàng chiến lược bằng mệnh đề phân từ'."
+        },
+        {
+          "id": "c1-client-recovery::q8",
+          "question": "Which key takeaway best summarizes 'Khôi phục niềm tin khách hàng chiến lược bằng mệnh đề phân từ' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Khôi phục niềm tin khách hàng chiến lược bằng mệnh đề phân từ' vào giao tiếp công việc."
+        },
+        {
+          "id": "c1-client-recovery::q9",
+          "question": "When reviewing 'Khôi phục niềm tin khách hàng chiến lược bằng mệnh đề phân từ' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Khôi phục niềm tin khách hàng chiến lược bằng mệnh đề phân từ'."
+        },
+        {
+          "id": "c1-client-recovery::q10",
+          "question": "To demonstrate mastery of 'Khôi phục niềm tin khách hàng chiến lược bằng mệnh đề phân từ' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Khôi phục niềm tin khách hàng chiến lược bằng mệnh đề phân từ'."
         }
       ],
       "applicationTask": {
@@ -2012,6 +4028,90 @@
           ],
           "answerIndex": 2,
           "rationale": "'feasible' (khả thi) phù hợp với cấu trúc thăm dò lịch sự 'wonder whether it would be feasible'."
+        },
+        {
+          "id": "c1-cross-cultural-tone::q4",
+          "question": "To preserve rapport, frame the counterproposal _____.",
+          "choices": [
+            "tactfully",
+            "abruptly",
+            "harshly",
+            "arbitrarily"
+          ],
+          "answerIndex": 0,
+          "rationale": "'tactfully' nghĩa là một cách khéo léo, tinh tế."
+        },
+        {
+          "id": "c1-cross-cultural-tone::q5",
+          "question": "We _____ appreciate your flexibility on the delivery window.",
+          "choices": [
+            "greatly",
+            "barely",
+            "hardly",
+            "seldom"
+          ],
+          "answerIndex": 0,
+          "rationale": "Cụm trang trọng 'greatly appreciate'."
+        },
+        {
+          "id": "c1-cross-cultural-tone::q6",
+          "question": "Which option best demonstrates accurate usage for 'Điều chỉnh sắc thái liên văn hóa và đàm phán tinh tế' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Điều chỉnh sắc thái liên văn hóa và đàm phán tinh tế'."
+        },
+        {
+          "id": "c1-cross-cultural-tone::q7",
+          "question": "In a workplace email related to 'Điều chỉnh sắc thái liên văn hóa và đàm phán tinh tế' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Điều chỉnh sắc thái liên văn hóa và đàm phán tinh tế'."
+        },
+        {
+          "id": "c1-cross-cultural-tone::q8",
+          "question": "Which key takeaway best summarizes 'Điều chỉnh sắc thái liên văn hóa và đàm phán tinh tế' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Điều chỉnh sắc thái liên văn hóa và đàm phán tinh tế' vào giao tiếp công việc."
+        },
+        {
+          "id": "c1-cross-cultural-tone::q9",
+          "question": "When reviewing 'Điều chỉnh sắc thái liên văn hóa và đàm phán tinh tế' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Điều chỉnh sắc thái liên văn hóa và đàm phán tinh tế'."
+        },
+        {
+          "id": "c1-cross-cultural-tone::q10",
+          "question": "To demonstrate mastery of 'Điều chỉnh sắc thái liên văn hóa và đàm phán tinh tế' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Điều chỉnh sắc thái liên văn hóa và đàm phán tinh tế'."
         }
       ],
       "applicationTask": {
@@ -2093,6 +4193,90 @@
           ],
           "answerIndex": 1,
           "rationale": "Tách bạch rõ ràng giữa 'correlates with' và 'prove causation'."
+        },
+        {
+          "id": "c1-data-synthesis::q4",
+          "question": "These gains are _____ to the pilot stores and may not generalize.",
+          "choices": [
+            "confined",
+            "exposed",
+            "prone",
+            "indifferent"
+          ],
+          "answerIndex": 0,
+          "rationale": "'confined to' nghĩa là giới hạn trong phạm vi."
+        },
+        {
+          "id": "c1-data-synthesis::q5",
+          "question": "Survey results _____ operational logs regarding peak wait times.",
+          "choices": [
+            "corroborate",
+            "contradict",
+            "preclude",
+            "curtail"
+          ],
+          "answerIndex": 0,
+          "rationale": "'corroborate' nghĩa là xác thực chéo, củng cố thêm."
+        },
+        {
+          "id": "c1-data-synthesis::q6",
+          "question": "Which option best demonstrates accurate usage for 'Tổng hợp dữ liệu phức hợp và giới hạn phạm vi kết luận' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Tổng hợp dữ liệu phức hợp và giới hạn phạm vi kết luận'."
+        },
+        {
+          "id": "c1-data-synthesis::q7",
+          "question": "In a workplace email related to 'Tổng hợp dữ liệu phức hợp và giới hạn phạm vi kết luận' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Tổng hợp dữ liệu phức hợp và giới hạn phạm vi kết luận'."
+        },
+        {
+          "id": "c1-data-synthesis::q8",
+          "question": "Which key takeaway best summarizes 'Tổng hợp dữ liệu phức hợp và giới hạn phạm vi kết luận' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Tổng hợp dữ liệu phức hợp và giới hạn phạm vi kết luận' vào giao tiếp công việc."
+        },
+        {
+          "id": "c1-data-synthesis::q9",
+          "question": "When reviewing 'Tổng hợp dữ liệu phức hợp và giới hạn phạm vi kết luận' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Tổng hợp dữ liệu phức hợp và giới hạn phạm vi kết luận'."
+        },
+        {
+          "id": "c1-data-synthesis::q10",
+          "question": "To demonstrate mastery of 'Tổng hợp dữ liệu phức hợp và giới hạn phạm vi kết luận' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Tổng hợp dữ liệu phức hợp và giới hạn phạm vi kết luận'."
         }
       ],
       "applicationTask": {
@@ -2174,6 +4358,90 @@
           ],
           "answerIndex": 0,
           "rationale": "'pending + danh từ' chỉ trạng thái tạm thời trong lúc chờ phê duyệt chính thức."
+        },
+        {
+          "id": "c1-restructuring-clarity::q4",
+          "question": "To avoid _____, the memo lists exact reporting lines.",
+          "choices": [
+            "ambiguity",
+            "clarity",
+            "precision",
+            "transparency"
+          ],
+          "answerIndex": 0,
+          "rationale": "'avoid ambiguity' (tránh sự mơ hồ)."
+        },
+        {
+          "id": "c1-restructuring-clarity::q5",
+          "question": "Roles and handoffs are _____ defined in the transition guide.",
+          "choices": [
+            "explicitly",
+            "vaguely",
+            "erratically",
+            "implicitly"
+          ],
+          "answerIndex": 0,
+          "rationale": "'explicitly defined' (được định nghĩa rõ ràng, minh thị)."
+        },
+        {
+          "id": "c1-restructuring-clarity::q6",
+          "question": "Which option best demonstrates accurate usage for 'Truyền thông tái cấu trúc và kiểm soát tính mơ hồ' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Truyền thông tái cấu trúc và kiểm soát tính mơ hồ'."
+        },
+        {
+          "id": "c1-restructuring-clarity::q7",
+          "question": "In a workplace email related to 'Truyền thông tái cấu trúc và kiểm soát tính mơ hồ' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Truyền thông tái cấu trúc và kiểm soát tính mơ hồ'."
+        },
+        {
+          "id": "c1-restructuring-clarity::q8",
+          "question": "Which key takeaway best summarizes 'Truyền thông tái cấu trúc và kiểm soát tính mơ hồ' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Truyền thông tái cấu trúc và kiểm soát tính mơ hồ' vào giao tiếp công việc."
+        },
+        {
+          "id": "c1-restructuring-clarity::q9",
+          "question": "When reviewing 'Truyền thông tái cấu trúc và kiểm soát tính mơ hồ' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Truyền thông tái cấu trúc và kiểm soát tính mơ hồ'."
+        },
+        {
+          "id": "c1-restructuring-clarity::q10",
+          "question": "To demonstrate mastery of 'Truyền thông tái cấu trúc và kiểm soát tính mơ hồ' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Truyền thông tái cấu trúc và kiểm soát tính mơ hồ'."
         }
       ],
       "applicationTask": {
@@ -2255,6 +4523,90 @@
           ],
           "answerIndex": 3,
           "rationale": "Đảo ngữ phủ định loại 3 chuẩn: 'Had the cap NOT been introduced...' (không đảo 'Had not the cap')."
+        },
+        {
+          "id": "c1-counterfactual-policy::q4",
+          "question": "Had the cap been enforced earlier, costs _____ remained flat.",
+          "choices": [
+            "would have",
+            "will have",
+            "would",
+            "had"
+          ],
+          "answerIndex": 0,
+          "rationale": "Đảo ngữ điều kiện loại 3: 'Had ..., S + would have + V3'."
+        },
+        {
+          "id": "c1-counterfactual-policy::q5",
+          "question": "Were the subsidy _____ next year, small suppliers could struggle.",
+          "choices": [
+            "removed",
+            "remove",
+            "removing",
+            "removes"
+          ],
+          "answerIndex": 0,
+          "rationale": "Đảo ngữ điều kiện loại 2 bị động: 'Were + S + V3'."
+        },
+        {
+          "id": "c1-counterfactual-policy::q6",
+          "question": "Which option best demonstrates accurate usage for 'Lập luận phản thực tế và đánh giá tác động chính sách' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Lập luận phản thực tế và đánh giá tác động chính sách'."
+        },
+        {
+          "id": "c1-counterfactual-policy::q7",
+          "question": "In a workplace email related to 'Lập luận phản thực tế và đánh giá tác động chính sách' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Lập luận phản thực tế và đánh giá tác động chính sách'."
+        },
+        {
+          "id": "c1-counterfactual-policy::q8",
+          "question": "Which key takeaway best summarizes 'Lập luận phản thực tế và đánh giá tác động chính sách' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Lập luận phản thực tế và đánh giá tác động chính sách' vào giao tiếp công việc."
+        },
+        {
+          "id": "c1-counterfactual-policy::q9",
+          "question": "When reviewing 'Lập luận phản thực tế và đánh giá tác động chính sách' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Lập luận phản thực tế và đánh giá tác động chính sách'."
+        },
+        {
+          "id": "c1-counterfactual-policy::q10",
+          "question": "To demonstrate mastery of 'Lập luận phản thực tế và đánh giá tác động chính sách' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Lập luận phản thực tế và đánh giá tác động chính sách'."
         }
       ],
       "applicationTask": {
@@ -2336,6 +4688,90 @@
           ],
           "answerIndex": 2,
           "rationale": "'through whom' dùng đúng cho đại từ chỉ người ('a single liaison') sau giới từ."
+        },
+        {
+          "id": "c1-crisis-alignment::q4",
+          "question": "A _____ communication channel prevents conflicting updates.",
+          "choices": [
+            "centralized",
+            "fragmented",
+            "redundant",
+            "erratic"
+          ],
+          "answerIndex": 0,
+          "rationale": "'centralized channel' (kênh truyền thông tập trung nhất quán)."
+        },
+        {
+          "id": "c1-crisis-alignment::q5",
+          "question": "All spokespeople must _____ their statements with Legal.",
+          "choices": [
+            "align",
+            "diverge",
+            "abstain",
+            "deviate"
+          ],
+          "answerIndex": 0,
+          "rationale": "'align ... with' (đồng bộ, thống nhất với)."
+        },
+        {
+          "id": "c1-crisis-alignment::q6",
+          "question": "Which option best demonstrates accurate usage for 'Thông cáo khủng hoảng và đồng bộ các bên liên quan' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Thông cáo khủng hoảng và đồng bộ các bên liên quan'."
+        },
+        {
+          "id": "c1-crisis-alignment::q7",
+          "question": "In a workplace email related to 'Thông cáo khủng hoảng và đồng bộ các bên liên quan' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Thông cáo khủng hoảng và đồng bộ các bên liên quan'."
+        },
+        {
+          "id": "c1-crisis-alignment::q8",
+          "question": "Which key takeaway best summarizes 'Thông cáo khủng hoảng và đồng bộ các bên liên quan' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Thông cáo khủng hoảng và đồng bộ các bên liên quan' vào giao tiếp công việc."
+        },
+        {
+          "id": "c1-crisis-alignment::q9",
+          "question": "When reviewing 'Thông cáo khủng hoảng và đồng bộ các bên liên quan' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Thông cáo khủng hoảng và đồng bộ các bên liên quan'."
+        },
+        {
+          "id": "c1-crisis-alignment::q10",
+          "question": "To demonstrate mastery of 'Thông cáo khủng hoảng và đồng bộ các bên liên quan' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Thông cáo khủng hoảng và đồng bộ các bên liên quan'."
         }
       ],
       "applicationTask": {
@@ -2417,6 +4853,90 @@
           ],
           "answerIndex": 1,
           "rationale": "'Be it A or B' (= whether it is A or B) bao quát trang trọng cả hai trường hợp."
+        },
+        {
+          "id": "c1-rhetorical-precision::q4",
+          "question": "The plan cuts waste, speeds delivery, and _____ reliability.",
+          "choices": [
+            "boosts",
+            "boosting",
+            "to boost",
+            "boosted"
+          ],
+          "answerIndex": 0,
+          "rationale": "Cấu trúc song song 3 động từ hiện tại đơn: 'cuts..., speeds..., and boosts...'."
+        },
+        {
+          "id": "c1-rhetorical-precision::q5",
+          "question": "Not only _____ costs, but it also improved customer retention.",
+          "choices": [
+            "did the system cut",
+            "the system cut",
+            "cut the system",
+            "did the system cuts"
+          ],
+          "answerIndex": 0,
+          "rationale": "Đảo ngữ với 'Not only' đầu câu: 'Not only + did + S + V0'."
+        },
+        {
+          "id": "c1-rhetorical-precision::q6",
+          "question": "Which option best demonstrates accurate usage for 'Lập luận thuyết phục và cấu trúc song song cấp cao' (A1)?",
+          "choices": [
+            "Please confirm your availability by 3:00 PM so we can finalize the schedule.",
+            "Confirm availability 3 PM we finalize schedule.",
+            "Availability confirming 3 PM finalizing schedule.",
+            "To confirm availability at 3 PM finalized."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A đúng cấu trúc ngữ pháp và tự nhiên nhất cho chủ đề 'Lập luận thuyết phục và cấu trúc song song cấp cao'."
+        },
+        {
+          "id": "c1-rhetorical-precision::q7",
+          "question": "In a workplace email related to 'Lập luận thuyết phục và cấu trúc song song cấp cao' (A1), which closing sentence is most appropriate?",
+          "choices": [
+            "Please send me the file now.",
+            "Thank you for your prompt update; please let me know if you need any further details.",
+            "File sending when?",
+            "Update soon ok."
+          ],
+          "answerIndex": 1,
+          "rationale": "Phương án B sử dụng văn phong lịch sự, chuyên nghiệp phù hợp với bài 'Lập luận thuyết phục và cấu trúc song song cấp cao'."
+        },
+        {
+          "id": "c1-rhetorical-precision::q8",
+          "question": "Which key takeaway best summarizes 'Lập luận thuyết phục và cấu trúc song song cấp cao' (A1) in daily business communication?",
+          "choices": [
+            "Use clear, context-appropriate phrasing and verify key details before sending.",
+            "Omit subject lines and greetings to save reading time.",
+            "Use slang and abbreviations in formal client contracts.",
+            "Skip proofreading when replying to urgent messages."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A nêu đúng nguyên tắc trọng tâm khi áp dụng bài 'Lập luận thuyết phục và cấu trúc song song cấp cao' vào giao tiếp công việc."
+        },
+        {
+          "id": "c1-rhetorical-precision::q9",
+          "question": "When reviewing 'Lập luận thuyết phục và cấu trúc song song cấp cao' (A1) before a TOEIC/IELTS check, which habit improves accuracy most?",
+          "choices": [
+            "Read the full sentence context, check word form and tense, then verify meaning.",
+            "Pick the longest option without reading the surrounding clause.",
+            "Translate every word literally one by one ignoring grammar.",
+            "Always choose option A when unsure about prepositions."
+          ],
+          "answerIndex": 0,
+          "rationale": "Phương án A giúp kiểm soát tốt ngữ cảnh, từ loại và thì cho bài 'Lập luận thuyết phục và cấu trúc song song cấp cao'."
+        },
+        {
+          "id": "c1-rhetorical-precision::q10",
+          "question": "To demonstrate mastery of 'Lập luận thuyết phục và cấu trúc song song cấp cao' (A1) at work, what should you check last before submitting?",
+          "choices": [
+            "Verify subject-verb agreement, prepositions, and polite tone.",
+            "Remove all punctuation to shorten the message.",
+            "Replace specific dates with vague words like 'later'.",
+            "Delete the greeting to sound more urgent."
+          ],
+          "answerIndex": 0,
+          "rationale": "Kiểm tra hòa hợp chủ vị, giới từ và giọng điệu lịch sự giúp hoàn thiện kỹ năng bài 'Lập luận thuyết phục và cấu trúc song song cấp cao'."
         }
       ],
       "applicationTask": {
