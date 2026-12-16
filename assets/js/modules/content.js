@@ -469,34 +469,39 @@ function listeningQ(it){
   <p class="sm mut">Đáp án, transcript và giải thích chỉ mở sau khi nộp toàn bộ bài nghe.</p></section>`;
 }
 function currentListening(){return listeningFiltered()[L.idx]}
+function stopListeningAudio(){
+ const wasActive=L.playing||L.paused;
+ stopSpeak();L.playing=false;L.paused=false;
+ if(wasActive)buddyEvent('listening_stop');
+}
 function listeningQueue(parts){
  L.playing=true;L.paused=false;redraw();
- const ok=speakSequence(parts,L.rate,{pauseMs:750,onDone:()=>{L.playing=false;L.paused=false;if(ctx.cur==='listening')redraw()},onErr:()=>{L.playing=false;L.paused=false;if(ctx.cur==='listening')redraw()}});
- if(!ok){L.playing=false;L.paused=false;redraw()}
+ const ok=speakSequence(parts,L.rate,{pauseMs:750,onDone:()=>{L.playing=false;L.paused=false;buddyEvent('listening_stop');if(ctx.cur==='listening')redraw()},onErr:()=>{L.playing=false;L.paused=false;buddyEvent('listening_stop');if(ctx.cur==='listening')redraw()}});
+ if(!ok){L.playing=false;L.paused=false;buddyEvent('listening_stop');redraw()}
 }
-function listeningReadOne(text,lang='en-US'){stopSpeak();L.playing=false;L.paused=false;redraw();if(text)speakWord(text,L.rate,{lang})}
+function listeningReadOne(text,lang='en-US'){stopListeningAudio();redraw();if(text)speakWord(text,L.rate,{lang})}
 export function listeningPlay(){
  const it=currentListening();if(!it)return;
- if(L.playing||L.paused){stopSpeak();L.playing=false;L.paused=false;redraw();return}
+ if(L.playing||L.paused){stopListeningAudio();redraw();return}
  buddyEvent('listening_play');
  listeningQueue(buildListeningAudioParts(it,{includeDirections:L.directions,includeExample:true,includeQuestions:true,perms:(it.questions||[]).map((_,qi)=>listeningChoicePerm(it,qi))}));
 }
 export function listeningPause(){
- if(L.paused){if(resumeSpeak()){L.paused=false;L.playing=true;redraw()}return}
+ if(L.paused){if(resumeSpeak()){L.paused=false;L.playing=true;buddyEvent('listening_play');redraw()}return}
  if(L.playing&&pauseSpeak()){L.paused=true;L.playing=false;redraw()}
 }
 export function listeningDir(){L.directions=!L.directions;redraw()}
-export function listeningReplay(){stopSpeak();L.playing=false;L.paused=false;listeningPlay()}
+export function listeningReplay(){stopListeningAudio();listeningPlay()}
 export function listeningSpeakTitle(){const it=currentListening();if(!it||(it.part==='Part 1'&&!L.confirmed&&!ctx.progress?.listeningDone?.[it.id]))return;listeningReadOne(it.title)}
-export function listeningSpeakSegment(i){const t=currentListening()?.segments?.[+i]?.text;if(t)listeningQueue([{text:t}])}
+export function listeningSpeakSegment(i){const t=currentListening()?.segments?.[+i]?.text;if(t){buddyEvent('listening_play');listeningQueue([{text:t}])}}
 export function listeningSpeakQuestion(){listeningReadOne(currentListening()?.questions?.[L.qi]?.question)}
 export function listeningSpeakChoice(i){const it=currentListening(),perm=listeningChoicePerm(it,L.qi),oi=+i,di=perm.indexOf(oi),ltr=String.fromCharCode(65+(di>=0?di:oi)),t=it?.questions?.[L.qi]?.choices?.[oi];listeningReadOne(t?('Option '+ltr+'. '+t):'')}
 export function listeningSpeakExplanation(){listeningReadOne(currentListening()?.questions?.[L.qi]?.explanation,'vi-VN')}
-export function listeningTodo(v){stopSpeak();L.playing=false;L.paused=false;L.todo=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
-export function listeningPart(v){stopSpeak();L.playing=false;L.paused=false;L.part=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
-export function listeningJump(i){stopSpeak();L.playing=false;L.paused=false;L.idx=Math.max(0,+i||0);L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
-export function listeningNav(d){stopSpeak();L.playing=false;L.paused=false;L.idx+=d;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
-export function listeningRate(v){const next=parseFloat(v);if(L.rate!==next){L.rate=next;if(L.playing||L.paused){stopSpeak();L.playing=false;L.paused=false}}redraw()}
+export function listeningTodo(v){stopListeningAudio();L.todo=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
+export function listeningPart(v){stopListeningAudio();L.part=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
+export function listeningJump(i){stopListeningAudio();L.idx=Math.max(0,+i||0);L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
+export function listeningNav(d){stopListeningAudio();L.idx+=d;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
+export function listeningRate(v){const next=parseFloat(v);if(L.rate!==next){L.rate=next;if(L.playing||L.paused)stopListeningAudio()}redraw()}
 export function listeningTab(v){L.viewTab=v.includes('Câu hỏi')?'questions':'player';redraw()}
 export function listeningAns(a){L.answered[L.qi]=+a;const el=ctx.view?.querySelector('#lis-q');const it=currentListening();if(el&&it&&ctx.cur==='listening'){el.outerHTML=listeningQ(it);ctx.view?.querySelector(`[data-act="lans"][data-arg="${CSS.escape(String(a))}"]`)?.focus?.({preventScroll:true});return}redraw()}
 export function listeningQi(i){L.qi=+i;const el=ctx.view?.querySelector('#lis-q');const it=currentListening();if(el&&it&&ctx.cur==='listening'){el.outerHTML=listeningQ(it);ctx.view?.querySelector(`[data-act="lqi"][data-arg="${CSS.escape(String(i))}"]`)?.focus?.({preventScroll:true});return}redraw()}
@@ -518,7 +523,7 @@ export async function listeningConfirm(){
   buddyEvent('listening_done',sc);
   redraw();
 }
-export const listeningStop=()=>{stopSpeak();L.playing=false;L.paused=false};
+export const listeningStop=()=>stopListeningAudio();
 
 /* ================= Reading — 149 active passages (Parts 6-7 + active) ================= */
 const RD={part:'Part 6',todo:'Tất cả',idx:0,qi:0,answered:{},confirmed:false,viewTab:'passage',items:null,ready:false,err:null};

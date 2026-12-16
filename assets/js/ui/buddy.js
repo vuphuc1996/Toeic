@@ -10,7 +10,7 @@ import {mockAiPayload} from '../modules/learn.js';
 import {contentAiPayload} from '../modules/content.js';
 import {dictState} from '../modules/dictionary.js';
 
-let fab,chat,conv,bubble,rLib=null,mockFocus=false,lastQ='',bubbleTimer=null;
+let fab,chat,conv,bubble,rLib=null,lastQ='',bubbleTimer=null,askSeq=0;
 let idleTimer=null,lastActiveAt=Date.now(),idleShownForSpell=false;
 let rightStreak=0,wrongStreak=0;
 const rotIdx={};
@@ -60,7 +60,7 @@ export function setState(s='happy'){
 }
 const add=(h,me)=>{const m=document.createElement('div');m.className='msg'+(me?' me':'');m.innerHTML=h;conv.append(m);conv.scrollTop=conv.scrollHeight;return m};
 
-export function setBuddyFocus(routeId){mockFocus=routeId==='mocktest';syncBuddy()}
+export function setBuddyFocus(){syncBuddy()}
 export function syncBuddy(){
   if(!fab)return;
   if(!prefs.buddy||ctx.cur==='welcome'){
@@ -74,9 +74,9 @@ export function syncBuddy(){
     document.documentElement.classList.remove('chat-open');
   }
   fab.hidden=!chat.hidden;
-  if(bubble&&(!chat.hidden||locked||mockFocus||!isBubbleViewportAllowed()))bubble.hidden=true;
-  fab.classList.toggle('mini',mockFocus||locked);
-  fab.classList.toggle('focus-dim',mockFocus||locked);
+  if(bubble&&(!chat.hidden||locked||!isBubbleViewportAllowed()))bubble.hidden=true;
+  fab.classList.toggle('mini',locked);
+  fab.classList.toggle('focus-dim',locked);
   fab.classList.toggle('exam-locked',locked);
   if(locked){
     fab.setAttribute('aria-disabled','true');
@@ -104,19 +104,21 @@ function shut(focus=true){
   focus&&!fab.hidden&&fab.focus();
 }
 export function showBuddyTip(title,body,ctaLabel='',ctaQuery='',mood='curious'){
-  if(!prefs.buddy||ctx.cur==='welcome'||!bubble||!chat.hidden||mockFocus||isMockExamLocked()||!isBubbleViewportAllowed())return;
+  if(!prefs.buddy||ctx.cur==='welcome'||isMockExamLocked())return false;
   setState(mood);
+  if(!bubble||!chat?.hidden||!isBubbleViewportAllowed())return false;
   bubble.innerHTML=`<div class="buddy-bubble-h"><span class="buddy-dot"></span><b class="grow sm">${esc(title)}</b><button class="btn ic sm" data-b="dismiss" aria-label="Bỏ qua lời nhắn">✕</button></div><p class="sm mut wrap">${esc(body)}</p>${ctaLabel?`<div class="row"><button class="btn sm" data-b="cta" data-q="${esc(ctaQuery||ctaLabel)}">${esc(ctaLabel)} →</button></div>`:''}`;
   bubble.style.visibility='hidden';
   bubble.hidden=false;
   if(bubbleOverlapsContent()){
     bubble.hidden=true;
     bubble.style.visibility='';
-    return;
+    return false;
   }
   bubble.style.visibility='';
   clearTimeout(bubbleTimer);
   bubbleTimer=setTimeout(()=>{if(bubble)bubble.hidden=true},10000);
+  return true;
 }
 export function buddyGreetProfile(name){
   const who=name&&name!=='Người học'?name:'bạn';
@@ -133,16 +135,17 @@ function startIdleMonitor(){
   if(idleTimer)return;
   ['pointerdown','keydown','hashchange'].forEach(ev=>addEventListener(ev,resetIdleWatch,{passive:true}));
   idleTimer=setInterval(()=>{
-    if(!prefs.buddy||ctx.cur==='welcome'||!chat?.hidden||mockFocus||isMockExamLocked()||idleShownForSpell)return;
+    if(!prefs.buddy||ctx.cur==='welcome'||!chat?.hidden||isMockExamLocked()||idleShownForSpell)return;
     const idleMs=Date.now()-lastActiveAt;
     if(idleMs>=110000){
-      idleShownForSpell=true;
       const due=ctx.stats?.due||0;
       const take=Math.min(5,due);
       const msg=due>0
         ?pickVaried('idleDue',[`Mình đợi hơi lâu rồi đấy! Còn ${due} từ đến hạn ôn tập kìa.`,`Nghỉ tay một chút đủ rồi nè ${greetName()}, làm nhanh ${take} từ đến hạn nhé!`])
         :pickVaried('idleStudy',['Ê, đứng hình hơi lâu rồi nha! Làm thêm 1 câu nữa cho nóng máy nào.','Bạn đang suy nghĩ kỹ hay giải lao thế? Bấm gợi ý nếu cần mình hỗ trợ nhé!']);
-      showBuddyTip('Buddy nhắc nhẹ',msg,due>0?'Ôn từ vựng hôm nay':'Lên kế hoạch 10 phút',due>0?'Ôn từ vựng hôm nay':'Lên kế hoạch 10 phút','playfully_grumpy');
+      if(showBuddyTip('Buddy nhắc nhẹ',msg,due>0?'Ôn từ vựng hôm nay':'Lên kế hoạch 10 phút',due>0?'Ôn từ vựng hôm nay':'Lên kế hoạch 10 phút','playfully_grumpy')){
+        idleShownForSpell=true;
+      }
     }
   },15000);
 }
@@ -159,7 +162,6 @@ export function buddyEvent(type, payload={}){
       showBuddyTip('Tuyệt đỉnh!',txt,'','','laughing');
     }else{
       setState('happy');
-      setTimeout(()=>fab?.dataset.state==='happy'&&syncBuddy(),1500);
     }
     return;
   }
@@ -190,8 +192,16 @@ export function buddyEvent(type, payload={}){
     showBuddyTip('Hoàn thành ôn tập',txt,'Xem báo cáo học tập','Báo cáo học tập','proud');
     return;
   }
+  if(type==='curious'){
+    setState('curious');
+    return;
+  }
   if(type==='listening_play'){
     setState('listening');
+    return;
+  }
+  if(type==='listening_stop'){
+    if(fab.dataset.state==='listening')setState('happy');
     return;
   }
   if(type==='listening_done'||type==='reading_done'){
@@ -222,6 +232,7 @@ export function buddyEvent(type, payload={}){
     return;
   }
   if(type==='mock_submit'){
+    syncBuddy();
     const ratio=payload.total?payload.good/payload.total:0;
     const mood=ratio>=0.75?'proud':ratio>=0.45?'determined':'sad';
     showBuddyTip(
@@ -438,6 +449,7 @@ export function initBuddy(){
   robotLibrary().then(lib=>{rLib=lib}).catch(()=>{});
 
   const ask=async t=>{
+    const seq=++askSeq;
     lastQ=t;
     resetIdleWatch();
     add(esc(t),true);
@@ -445,15 +457,20 @@ export function initBuddy(){
     const botMsg=add(isReduced()?'...':'<span class="thinking-dots" role="status" aria-label="Đang suy nghĩ"><i></i><i></i><i></i></span>');
     const res=await resolveCompanionReply(t);
     if(isReduced()){
-      botMsg.innerHTML=res.html;setState(res.mood);
-      setTimeout(()=>fab.dataset.state===res.mood&&setState('happy'),1200);
+      botMsg.innerHTML=res.html;
+      if(seq===askSeq){
+        setState(res.mood);
+        setTimeout(()=>{if(seq===askSeq&&fab.dataset.state===res.mood)setState('happy')},1200);
+      }
       return;
     }
     setTimeout(()=>{
-      setState(res.mood);
       botMsg.innerHTML=res.html;
       conv.scrollTop=conv.scrollHeight;
-      setTimeout(()=>fab.dataset.state===res.mood&&setState('happy'),1400);
+      if(seq===askSeq){
+        setState(res.mood);
+        setTimeout(()=>{if(seq===askSeq&&fab.dataset.state===res.mood)setState('happy')},1400);
+      }
     },280);
   };
 
@@ -486,17 +503,17 @@ export function initBuddy(){
 
 export function renderBuddySpecsAccordion(){
   const expressions=[
-    {id:'happy',label:'Happy (Mặc định)',alias:'greeting, idle',trigger:'Mặc định, đóng chat, trả lời đúng đơn lẻ (right < 3), nhắc ôn từ khi khởi tạo.',status:'Hoạt động (reset right sau 1,5s)'},
-    {id:'excited',label:'Excited (Hào hứng)',alias:'—',trigger:'Bắt đầu 10 thẻ Flashcards (flash_start), chào lưu hồ sơ (buddyGreetProfile), gợi ý Luyện nói.',status:'Hoạt động (lưu hồ sơ ẩn trên mobile <600px)'},
-    {id:'laughing',label:'Laughing (Cười vui)',alias:'—',trigger:'Trả lời đúng liên tiếp từ 3 câu trở lên (rightStreak ≥ 3).',status:'Hoạt động'},
-    {id:'curious',label:'Curious (Tò mò)',alias:'—',trigger:'Chọn từ trong Từ điển (dict_pick), hỏi về ôn từ vựng hoặc chưa khớp kịch bản chat.',status:'Cần lưu ý: sự kiện curious từ Ôn tập SRS chưa có handler (B1); dict_pick không hiện bubble (B7)'},
+    {id:'happy',label:'Happy (Mặc định)',alias:'greeting, idle',trigger:'Mặc định, đóng chat, trả lời đúng đơn lẻ (right < 3), dừng/kết thúc Nghe (listening_stop), nhắc ôn từ khi khởi tạo.',status:'Hoạt động'},
+    {id:'excited',label:'Excited (Hào hứng)',alias:'—',trigger:'Bắt đầu 10 thẻ Flashcards (flash_start), chào lưu hồ sơ (buddyGreetProfile), gợi ý Luyện nói.',status:'Hoạt động (biểu cảm cập nhật cả trên mobile; bubble ẩn <600px)'},
+    {id:'laughing',label:'Laughing (Cười vui)',alias:'—',trigger:'Trả lời đúng liên tiếp từ 3 câu trở lên (rightStreak ≥ 3).',status:'Hoạt động (biểu cảm + bubble khi đủ điều kiện)'},
+    {id:'curious',label:'Curious (Tò mò)',alias:'—',trigger:'Chọn mức Hơi nhớ trong Ôn tập SRS (curious), chọn từ trong Từ điển (dict_pick), hỏi về ôn từ vựng hoặc chưa khớp kịch bản chat.',status:'Hoạt động (chỉ đổi biểu cảm FAB, không hiện bubble)'},
     {id:'thinking',label:'Thinking (Suy nghĩ)',alias:'—',trigger:'Đang xử lý câu hỏi trong khung chat (ask) hoặc giải thích câu Thi thử/Nghe/Đọc.',status:'Hoạt động'},
-    {id:'listening',label:'Listening (Đang nghe)',alias:'—',trigger:'Mở khung chat (openBuddy) hoặc bấm phát bài Nghe (listening_play).',status:'Cần lưu ý: tạm dừng/chuyển bài Nghe chưa tự trả về happy (B3)'},
+    {id:'listening',label:'Listening (Đang nghe)',alias:'—',trigger:'Mở khung chat (openBuddy) hoặc phát/tiếp tục bài Nghe (listening_play); tự về happy khi dừng/kết thúc.',status:'Hoạt động (giữ listening khi pause, không giả định đã xong)'},
     {id:'empathetic',label:'Empathetic (Đồng cảm)',alias:'—',trigger:'Trả lời sai 1–2 câu, hoàn thành Nghe/Đọc < 40%, hoặc hỏi khi nản/sai trong Thi thử.',status:'Hoạt động'},
-    {id:'sad',label:'Sad (Buồn / Động viên)',alias:'—',trigger:'Trả lời sai liên tiếp ≥ 3 câu (wrongStreak ≥ 3) hoặc nộp Thi thử < 45%.',status:'Cần lưu ý: bubble mock_submit bị mockFocus chặn trên #/mocktest (B2)'},
-    {id:'playfully_grumpy',label:'Playfully Grumpy (Hờn nhẹ)',alias:'—',trigger:'Người học không tương tác ≥ 110 giây (startIdleMonitor).',status:'Cần lưu ý: có thể bị bỏ lỡ nếu bubble đè nội dung hoặc màn hình <600px (B4, B5)'},
-    {id:'determined',label:'Determined (Quyết tâm)',alias:'—',trigger:'Bắt đầu Thi thử (mock_start), hoàn thành Nghe/Đọc 40–69%, nộp Thi thử 45–74%, kế hoạch 10 phút.',status:'Hoạt động (mock_start thu nhỏ FAB)'},
-    {id:'proud',label:'Proud (Tự hào)',alias:'responding',trigger:'Hoàn thành Flashcards/Ôn tập/Ngữ pháp, Nghe/Đọc ≥ 70%, nộp Thi thử ≥ 75%, hỏi tác giả/báo cáo/FAQ.',status:'Hoạt động (mock_submit bị chặn bubble trên #/mocktest)'}
+    {id:'sad',label:'Sad (Buồn / Động viên)',alias:'—',trigger:'Trả lời sai liên tiếp ≥ 3 câu (wrongStreak ≥ 3) hoặc nộp Thi thử < 45%.',status:'Hoạt động (hiển thị sau khi mock_submit mở khóa Thi thử)'},
+    {id:'playfully_grumpy',label:'Playfully Grumpy (Hờn nhẹ)',alias:'—',trigger:'Người học không tương tác ≥ 110 giây (startIdleMonitor).',status:'Hoạt động (chỉ đánh dấu đã nhắc khi bubble thực sự hiển thị)'},
+    {id:'determined',label:'Determined (Quyết tâm)',alias:'—',trigger:'Bắt đầu Thi thử (mock_start), hoàn thành Nghe/Đọc 40–69%, nộp Thi thử 45–74%, kế hoạch 10 phút.',status:'Hoạt động (khóa FAB khi đang thi; mở khóa sau khi nộp)'},
+    {id:'proud',label:'Proud (Tự hào)',alias:'responding',trigger:'Hoàn thành Flashcards/Ôn tập/Ngữ pháp, Nghe/Đọc ≥ 70%, nộp Thi thử ≥ 75%, hỏi tác giả/báo cáo/FAQ.',status:'Hoạt động'}
   ];
   const animations=[
     {name:'wave (.fab .arm)',detail:'Vẫy tay nhịp 2,4s lặp vô hạn khi FAB hiển thị; tự tắt khi .fab.exam-locked.'},
@@ -504,26 +521,28 @@ export function renderBuddySpecsAccordion(){
     {name:'pop (.chat, .buddy-bubble)',detail:'Hiệu ứng bật mở mượt khi hiện khung chat hoặc bong bóng nhắc học.'}
   ];
   const uiStates=[
-    {name:'Mặc định (.fab)',detail:'Nút Robot 78×78px (mobile 52×52px) góc dưới phải.'},
-    {name:'Tập trung thi (.mini.focus-dim)',detail:'Thu nhỏ và giảm độ nổi khi ở tuyến #/mocktest (mockFocus = true).'},
-    {name:'Tạm khóa thi (.exam-locked)',detail:'Giảm mờ, tắt animation vẫy tay, chặn mở chat khi bài thi đang active hoặc paused.'},
+    {name:'Mặc định (.fab)',detail:'Nút Robot 78×78px (mobile 52×52px) góc dưới phải; tự mở khóa lại sau khi nộp Thi thử.'},
+    {name:'Hover / Active / Focus-visible',detail:'Hover nâng nhẹ FAB (-3px) và làm nổi nút chat/Accordion; Active thu nhẹ (.fab scale 0.95); Focus-visible hiện viền sáng #7aa2ff (tắt transform khi .exam-locked).'},
+    {name:'Tạm khóa thi (.mini.focus-dim.exam-locked)',detail:'Chỉ bật khi Thi thử đang active hoặc paused (phần trả lời/tóm tắt): thu nhỏ, giảm mờ, tắt vẫy tay, chặn mở chat và ẩn đáp án.'},
     {name:'Đang trò chuyện (.chat)',detail:'Mở khung hội thoại cố định (FAB ẩn, html.chat-open bật).'},
-    {name:'Bong bóng nhắc (.buddy-bubble)',detail:'Hiện tối đa 10 giây cạnh FAB; tự ẩn nếu <600×520px hoặc đè nội dung.'},
+    {name:'Bong bóng nhắc (.buddy-bubble)',detail:'Hiện tối đa 10 giây cạnh FAB trên màn hình ≥600×520px khi không đè nội dung; mobile chỉ đổi biểu cảm FAB.'},
     {name:'Đã tắt (prefs.buddy = false)',detail:'Ẩn hoàn toàn FAB, bubble và chat (hoặc khi ở màn hình chào #/welcome).'}
   ];
   const events=[
-    {ev:'right',cond:'Đúng câu hỏi: ≥3 câu liên tiếp hiện bubble laughing; <3 câu đổi mặt happy 1,5s.',status:'Hoạt động (có timeout 1,5s — B6)'},
-    {ev:'wrong',cond:'Sai câu hỏi: ≥3 câu liên tiếp hiện bubble sad + nút giải thích; <3 câu hiện empathetic.',status:'Hoạt động'},
-    {ev:'flash_start',cond:'Bắt đầu phiên 10 thẻ Flashcards; reset chuỗi đúng/sai, hiện bubble excited.',status:'Hoạt động'},
-    {ev:'flash_done',cond:'Hoàn thành phiên Flashcards; hiện bubble proud + nút xem báo cáo.',status:'Hoạt động'},
-    {ev:'review_done',cond:'Hoàn thành lượt Ôn tập SRS; hiện bubble proud + nút xem báo cáo.',status:'Hoạt động'},
-    {ev:'listening_play',cond:'Bấm phát audio Listening; đổi FAB sang biểu cảm listening.',status:'Thiếu sự kiện reset khi dừng/chuyển bài (B3)'},
-    {ev:'listening_done',cond:'Nộp bài Nghe; hiện bubble theo tỷ lệ đúng (proud / determined / empathetic).',status:'Hoạt động'},
-    {ev:'reading_done',cond:'Nộp bài Đọc; hiện bubble theo tỷ lệ đúng (proud / determined / empathetic).',status:'Hoạt động'},
-    {ev:'grammar_done',cond:'Đánh dấu xong bài Ngữ pháp; hiện bubble proud gợi ý luyện tiếp.',status:'Hoạt động'},
-    {ev:'dict_pick',cond:'Chọn một từ trong Từ điển; đổi mặt curious (không bật bubble).',status:'Phản hồi nhẹ, khó thấy trên mobile (B7)'},
-    {ev:'mock_start',cond:'Bắt đầu Thi thử; reset chuỗi, đổi mặt determined, bật chế độ thu nhỏ/tạm khóa.',status:'Hoạt động'},
-    {ev:'mock_submit',cond:'Nộp bài Thi thử; gọi showBuddyTip theo điểm số.',status:'Bị mockFocus chặn hiển thị trên #/mocktest (B2)'}
+    {ev:'right',cond:'Đúng câu hỏi: ≥3 câu liên tiếp đổi mặt laughing + bubble; <3 câu đổi mặt happy.',status:'Hoạt động'},
+    {ev:'wrong',cond:'Sai câu hỏi: ≥3 câu liên tiếp đổi mặt sad + bubble giải thích; <3 câu đổi mặt empathetic + bubble.',status:'Hoạt động'},
+    {ev:'curious',cond:'Chọn mức Hơi nhớ (1) trong Ôn tập SRS; đổi biểu cảm FAB sang curious (không bật bubble).',status:'Hoạt động'},
+    {ev:'flash_start',cond:'Bắt đầu phiên 10 thẻ Flashcards; reset chuỗi đúng/sai, đổi mặt excited + bubble.',status:'Hoạt động'},
+    {ev:'flash_done',cond:'Hoàn thành phiên Flashcards; đổi mặt proud + bubble nút xem báo cáo.',status:'Hoạt động'},
+    {ev:'review_done',cond:'Hoàn thành lượt Ôn tập SRS; đổi mặt proud + bubble nút xem báo cáo.',status:'Hoạt động'},
+    {ev:'listening_play',cond:'Phát hoặc tiếp tục audio Listening; đổi FAB sang biểu cảm listening.',status:'Hoạt động'},
+    {ev:'listening_stop',cond:'Dừng, kết thúc tự nhiên, lỗi audio hoặc chuyển bài/tuyến; đưa FAB từ listening về happy.',status:'Hoạt động'},
+    {ev:'listening_done',cond:'Nộp bài Nghe; đổi biểu cảm + bubble theo tỷ lệ đúng (proud / determined / empathetic).',status:'Hoạt động'},
+    {ev:'reading_done',cond:'Nộp bài Đọc; đổi biểu cảm + bubble theo tỷ lệ đúng (proud / determined / empathetic).',status:'Hoạt động'},
+    {ev:'grammar_done',cond:'Đánh dấu xong bài Ngữ pháp; đổi mặt proud + bubble gợi ý luyện tiếp.',status:'Hoạt động'},
+    {ev:'dict_pick',cond:'Chọn một từ trong Từ điển; đổi mặt curious (không bật bubble).',status:'Hoạt động'},
+    {ev:'mock_start',cond:'Bắt đầu Thi thử; reset chuỗi, đổi mặt determined và bật trạng thái tạm khóa thi.',status:'Hoạt động'},
+    {ev:'mock_submit',cond:'Nộp bài Thi thử thành công (COMPLETED); mở khóa FAB và hiện biểu cảm + bubble kết quả.',status:'Hoạt động'}
   ];
   const quickBtns=[
     'Giải thích bài/câu đang xem',
@@ -566,11 +585,10 @@ export function renderBuddySpecsAccordion(){
         </div>
       </div>
       <div class="stack" style="gap:8px">
-        <h4>4. 12 sự kiện học tập đã có handler (buddyEvent)</h4>
+        <h4>4. ${events.length} sự kiện học tập đã có handler (buddyEvent)</h4>
         <div class="buddy-ev-grid">
           ${events.map(x=>`<div class="card tint stack" style="gap:4px;padding:10px 12px"><div class="row sp"><code>${esc(x.ev)}</code><span class="sm mut">${esc(x.status)}</span></div><p class="sm" style="margin:0">${esc(x.cond)}</p></div>`).join('')}
         </div>
-        <p class="sm mut" style="margin:0"><b>Lưu ý kiểm định (B1):</b> Ôn tập SRS khi chọn mức nhớ mờ có gọi <code>buddyEvent('curious')</code> nhưng chưa có handler riêng trong <code>buddyEvent()</code>.</p>
       </div>
       <div class="grid g2">
         <div class="card tint stack" style="gap:6px">
@@ -590,16 +608,16 @@ export function renderBuddySpecsAccordion(){
         <div class="card tint stack" style="gap:6px">
           <h4>7. Điều kiện tự động xuất hiện và nhắc học</h4>
           <ul class="report-list">
-            <li><b>Khi khởi tạo (sau 1,8 giây):</b> Tự hiện bubble nhắc ôn tập nếu có từ đến hạn (<code>due &gt; 0</code>).</li>
-            <li><b>Theo dõi nhàn rỗi (110 giây):</b> Kiểm tra mỗi 15 giây; nếu chưa có thao tác mới, hiện bubble <code>playfully_grumpy</code> nhắc ôn từ đến hạn hoặc làm thêm câu hỏi.</li>
+            <li><b>Khi khởi tạo (sau 1,8 giây):</b> Tự hiện bubble nhắc ôn tập nếu có từ đến hạn (<code>due &gt; 0</code>) và màn hình đủ rộng.</li>
+            <li><b>Theo dõi nhàn rỗi (110 giây):</b> Kiểm tra mỗi 15 giây; chỉ đánh dấu đã nhắc khi bubble thực sự hiển thị (không đè nội dung, màn hình ≥600×520px).</li>
           </ul>
         </div>
         <div class="card tint stack" style="gap:6px">
-          <h4>8. Điều kiện bị ẩn, tạm khóa hoặc không phát thông báo</h4>
+          <h4>8. Điều kiện bị ẩn, tạm khóa hoặc giới hạn hiển thị</h4>
           <ul class="report-list">
             <li><b>Ẩn toàn bộ:</b> Tắt Robot Buddy trong Cài đặt (<code>prefs.buddy = false</code>) hoặc đang ở <code>#/welcome</code>.</li>
-            <li><b>Tạm khóa thi:</b> Đang làm bài Thi thử (<code>active</code>/<code>paused</code> ở bước trả lời hoặc tóm tắt).</li>
-            <li><b>Không hiện bubble:</b> Trên tuyến <code>#/mocktest</code> (<code>mockFocus</code>), khung chat đang mở, màn hình nhỏ hơn <code>600×520px</code> (mobile ẩn hoàn toàn qua CSS), hoặc vị trí bubble đè lên nút/câu hỏi chính.</li>
+            <li><b>Tạm khóa thi:</b> Chỉ khóa khi Thi thử đang <code>active</code> hoặc <code>paused</code> (bước trả lời/tóm tắt); tự mở khóa ngay sau khi nộp bài (<code>COMPLETED</code>).</li>
+            <li><b>Phản hồi biểu cảm vs Bubble:</b> Biểu cảm FAB vẫn cập nhật trên mobile (&lt;600px) với mọi sự kiện hợp lệ; riêng bubble chỉ hiện trên màn hình ≥600×520px và không đè lên nội dung chính.</li>
           </ul>
         </div>
       </div>
