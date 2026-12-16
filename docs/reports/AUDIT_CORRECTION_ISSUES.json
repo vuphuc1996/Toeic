@@ -1,0 +1,209 @@
+{
+  "reportVersion": "1.0",
+  "auditTimestamp": "2026-12-16T00:18:00-08:00",
+  "sourceVerification": {
+    "localWorkspacePath": "/app/applet",
+    "localDotGitPresent": false,
+    "localGitVerificationStatus": "NOT_VERIFIED_NO_DOT_GIT",
+    "remoteReference": {
+      "repository": "vuphuc1996/Toeic",
+      "branch": "candidate",
+      "remoteHead": "22a21ce67def78e926033ca924c6b0166b1eeb97",
+      "parentCommit": "a6a15bf600e04faefc8de956094081f85d358056"
+    },
+    "sourceTreeSha256": {
+      "baselinePreUiFix": "cc0d41c77ad595ef1669eb90ea07b59b1f05228eaf9920cecf6dee1db0b00528",
+      "currentPostUiFix": "b6e75c40d6d99c1a121e4c9957bd0b6ab89ef95cf7a9f927f9fd8a2e67a3c709"
+    },
+    "dataFilesSha256": {
+      "data/manifest.json": "f1b41ffca1788284e1a1b1d360c7d0a4586203b627af67759425ce3fad08ab4e",
+      "data/vocabulary/[A-Z].json": "98262292a2437ae88258f57523fbb885cd639e03e1dd51fe37fb1c49f0feed9c",
+      "data/ielts/academic-vocab-c1-c2.json": "65617c2b837ed0238257d03db398b45daaa8a9f4081f30d674e7205eb7aa00e5",
+      "data/related-terms.json": "02637a1d62360a69482921c77dd03b7ca68117373c8f995dc613c2993104350a",
+      "data/grammar/lessons.json": "3be3bb7367c750d608109c04a384fd05b199f445f391ffce4d7016b72e9fd25d",
+      "data/verbs/irregular-verbs.json": "e1f2792d877a995bda622ee3e2c4b9a502a8ebb22f70503f1a0b862d50dc786b",
+      "data/listening/listening-library.json": "4223e73203435acd29fc82e65088a366bc74b464508c489c04efde30f8814656",
+      "data/readings/reading-library.json": "375c3bdedac91408fdc8450f4017252f7544c319d29281dde7cca0b0be9b212",
+      "data/practice/part5-sentence-completion.json": "11f37784b8bf19defb564b33e861a09d244ef36e33f0f8c6c348a9e2702a8400",
+      "data/ielts/speaking-bank.json": "6ff03e2ab77939a11d992c04f4f2f5ad574c20b19177c53b4c55062aa2c794a",
+      "data/ielts/writing-prompts.json": "0f1998b837d183e0d41fd27613412c6724eef6648b0825f2849659bf810c82ef",
+      "data/learning-path/pre-a1-a1.json": "6883d3f9e190337384434c9272336cad37bb736a85a0bc69521ff232a696501f",
+      "data/learning-path/b1-c1.json": "d294350c9c4eafb397a9cfd9609e1ab0a4587c24f161b6e38d78ebafb6a1be06",
+      "data/learning-path/placement-diagnostic.json": "2aee2cc2c6302c2b890eabb5939e48d3696b67e1ec8a93a38c6ef4fbf5468a43"
+    }
+  },
+  "retractedOrCorrectedClaims": [
+    {
+      "id": "CORR-ACAD-001",
+      "dataset": "data/ielts/academic-vocab-c1-c2.json",
+      "previousFalseClaim": "720/720 entries copy Vietnamese meaning_vi into definition_en.",
+      "rootCause": "Prior audit script checked top-level w.definition_en == w.meaning_vi (both undefined -> empty equal) instead of words[].senses[].definition_en and words[].senses[].meaning_vi.",
+      "verifiedTruth": {
+        "totalWords": 720,
+        "totalSenses": 720,
+        "withEnglishDefinitionEn": 720,
+        "exactMatchWithMeaningVi": 0,
+        "normalizedMatchWithMeaningVi": 0,
+        "missingExamples": 0,
+        "missingPhoneticUk": 0,
+        "phoneticUkEqualsUs": 720
+      },
+      "provingIds": ["ielts-acad-001", "ielts-acad-002", "ielts-acad-003"],
+      "uiObservation": "assets/js/modules/dictionary.js:83 references w.meaning_vi in acadDetail(), but line 102 checks !D.opened.senses so all 720 entries render through detailCard(D.opened)."
+    },
+    {
+      "id": "CORR-VOC-SYN-001",
+      "dataset": "data/vocabulary/[A-Z].json",
+      "previousFalseClaim": "All 2,384 words lack synonyms and antonyms (0% coverage).",
+      "rootCause": "Prior audit script inspected top-level w.synonyms/w.antonyms instead of words[].senses[].synonyms and words[].senses[].antonyms.",
+      "verifiedTruth": {
+        "totalWords": 2384,
+        "totalSenses": 2546,
+        "sensesWithSynonyms": 514,
+        "sensesWithoutSynonyms": 2032,
+        "sensesWithAntonyms": 254,
+        "sensesWithoutAntonyms": 2292,
+        "wordsWithAtLeastOneSynonym": 405,
+        "wordsWithAtLeastOneAntonym": 210,
+        "wordsMissingBothAcrossAllSenses": 1978,
+        "wordsWithAtLeastOneOfSynOrAnt": 406,
+        "collocationsWordLevelPresent": 1403,
+        "collocationsWordLevelEmpty": 981,
+        "wordFamilyPresent": 331,
+        "wordFamilyEmpty": 2053,
+        "tipsPresent": 712,
+        "tipsEmpty": 1672,
+        "phoneticUkPresentEqualUs": 481,
+        "phoneticUkMissing": 1903
+      },
+      "provingIds": [
+        "accept-v",
+        "access-nv",
+        "accommodation-n",
+        "acquisition-n",
+        "allocate-v",
+        "always-adv",
+        "apply-v"
+      ]
+    },
+    {
+      "id": "CORR-OVERLAP-407",
+      "dataset": "data/ielts/academic-vocab-c1-c2.json vs data/vocabulary/[A-Z].json",
+      "previousOversimplification": "407 shared headwords treated as redundant duplicates.",
+      "verifiedClassification": {
+        "totalOverlaps": 407,
+        "category1_exactDuplicate": { "count": 0, "sampleIds": [] },
+        "category2_differentSenseOrPos": {
+          "count": 7,
+          "sampleIds": [
+            "ielts-acad-088",
+            "ielts-acad-107",
+            "ielts-acad-306",
+            "ielts-acad-458",
+            "ielts-acad-520",
+            "ielts-acad-586",
+            "ielts-acad-621"
+          ]
+        },
+        "category3_academicEnrichment": {
+          "count": 380,
+          "sampleIds": [
+            "ielts-acad-002",
+            "ielts-acad-003",
+            "ielts-acad-004",
+            "ielts-acad-005",
+            "ielts-acad-006",
+            "ielts-acad-007"
+          ],
+          "notes": "393/407 add academic collocations, 407/407 add IELTS examples and band/domain metadata, 265/407 shift CEFR."
+        },
+        "category4_sharedFoundationalIntentional": {
+          "count": 20,
+          "sampleIds": [
+            "ielts-acad-001",
+            "ielts-acad-032",
+            "ielts-acad-039",
+            "ielts-acad-042",
+            "ielts-acad-080",
+            "ielts-acad-087"
+          ]
+        }
+      },
+      "policyDecision": "Do NOT merge or delete these 407 academic entries solely for matching headwords; keep datasets distinct and optionally add cross-reference links in UI."
+    }
+  ],
+  "patchedIn22a21ce": [
+    {
+      "id": "PATCH-GRAM-PROMPT",
+      "file": "assets/js/modules/content.js",
+      "line": 317,
+      "summary": "Added || q.prompt fallback so 49 Group 8 grammar lessons render question stems."
+    },
+    {
+      "id": "PATCH-WRIT-LABEL",
+      "file": "assets/js/modules/content.js",
+      "lines": "698-706",
+      "summary": "Used x.type for writing prompt titles and added .wrap-chips CSS wrap rule for 320px viewports."
+    },
+    {
+      "id": "PATCH-DATA-COUNTS",
+      "file": "assets/js/modules/screens.js",
+      "lines": "247-283",
+      "summary": "Replaced hardcoded 335/149 counts with dynamic DATA_STATS from loader.js."
+    },
+    {
+      "id": "PATCH-DICT-FORMAT",
+      "file": "assets/js/modules/dictionary.js",
+      "line": 89,
+      "summary": "Removed stale 100/815 fallbacks and standardized toLocaleString('vi-VN') formatting."
+    },
+    {
+      "id": "PATCH-SW-VERSION",
+      "file": "sw.js",
+      "line": 1,
+      "summary": "Updated CACHE_VERSION to toeic-workspace-shell-v2.96.18-r8."
+    }
+  ],
+  "openTechnicalAndDataIssues": {
+    "dataStatsPartialFailureDesignPlan": {
+      "file": "assets/js/modules/screens.js",
+      "lines": "247-283",
+      "currentDefect": "DATA_STATS.ready = !!(m || g || l || rAll || p5All) marks global ready=true if even one source loads, causing failed sources to display stale initialization defaults without warning or retry.",
+      "plannedFixNextCodeRound": "Track per-source { status: 'idle'|'loading'|'ok'|'error', active, total }, display 'Chưa xác minh (lỗi tải)' for rejected sources instead of fallback numbers, and add retry action."
+    },
+    "answerIndexAndPermutationAnalysis": {
+      "part1": "Intentionally unshuffled (audio segments[0..3] match choices A-D). Keep unchanged.",
+      "part2": "OPEN P1: 111/145 raw answerIndex=0 AND runtime does NOT shuffle Part 2 (content.js:249, learn.js:318, shared.js:454 hardcodes const perm=ch.map((_,i)=>i)). Needs runtime Part 2 permutation + audio choice reordering or raw editorial balancing.",
+      "part3And4": "Shuffled at runtime via displayPerm/makePerms, persisted in m.perms/mockHistory, explanations aligned via formatExplanationHtml.",
+      "readingLr": "All 39 lr-* passages (raw answerIndex=0) ARE shuffled at runtime via displayPerm/makePerms; do not mechanically alter raw JSON answerIndex.",
+      "part5": "1,757/3,897 active (45.1%) raw answerIndex=0 ARE shuffled at runtime via makePerms and restored via saved.perms/h.perms; do not alter raw JSON answerIndex.",
+      "grammar": "Shuffled via displayPerm (content.js:250,318); 351 duplicate rewrites remain open in DATA_DUPLICATE_REPORT.md."
+    },
+    "unclassifiedEditorialStatus": {
+      "listeningActiveMissingStatus": 243,
+      "readingActiveMissingStatus": 28,
+      "grammarMissingStatus": 154,
+      "placementDiagnosticMissingStatus": 20,
+      "rule": "Explicitly classified as 'unclassified' pending editorial audit; never auto-approved."
+    },
+    "preservedFromEarlierReports": {
+      "grammarRewriteProposals": 351,
+      "part5NearDuplicatePairs": 5,
+      "grammarLegacyExercises": 169,
+      "listeningReservePendingReview": 94,
+      "readingReservePendingReview": 22
+    }
+  },
+  "updatedReportFiles": [
+    "docs/reports/SYSTEM_AUDIT_EXECUTIVE.md",
+    "docs/reports/SYSTEM_AUDIT_DATA_MATRIX.md",
+    "docs/reports/SYSTEM_AUDIT_ISSUES.json",
+    "docs/reports/DATA_DUPLICATE_REPORT.md",
+    "docs/reports/DATA_DEVELOPMENT_ROADMAP.md",
+    "docs/reports/UI_UX_POSITION_AUDIT.md",
+    "docs/reports/DATA_STATUS_AUDIT.md",
+    "docs/reports/SYSTEM_QA_FINAL_REPORT.md",
+    "docs/reports/AUDIT_CORRECTION_REPORT.md",
+    "docs/reports/AUDIT_CORRECTION_ISSUES.json"
+  ]
+}
