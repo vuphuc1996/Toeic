@@ -226,7 +226,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
       <div class="sm mut">Câu ${m.cur+1} / ${total} ${curQ._part?`· ${esc(curQ._part)}`:''}</div>
       ${curQ._photo?`<img class="listening-image" src="${esc(curQ._photo)}" alt="${esc(curQ._imageAlt||curQ._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}
       ${(curQ._transcript||curQ._context)?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(curQ._transcript||curQ._context)}</p>`:''}
-      <h3 class="wrap">${esc(curQ.sentence||curQ.question||'')}</h3>
+      <h3 class="wrap">${esc(curQ.sentence||curQ.question||curQ.prompt||'')}</h3>
       ${permFor(curQ,m,m.cur).map((oi,di)=>{const p1t=(curQ._sec==='L'&&curQ._part==='Part 1'&&curQ._rawSegs?.[oi]?.text)?curQ._rawSegs[oi].text:curQ.choices[oi];return `<button class="opt ${oi===curQ.answerIndex?'ok':oi===m.ans[m.cur]?'bad':''}" disabled aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(p1t)}${oi===curQ.answerIndex?' ✓ Đáp án đúng':oi===m.ans[m.cur]?' ✕ Bạn chọn':''}</span></button>`}).join('')}
       <div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(curQ,{segs:curQ._rawSegs||[],isPart1:curQ._sec==='L'&&curQ._part==='Part 1',perm:permFor(curQ,m,m.cur),userChoice:m.ans[m.cur]})}</div>
       <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button></div>
@@ -255,7 +255,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   <div class="mock-layout"><section class="card q">
     <div class="sm mut">Câu ${m.cur+1} / ${total} ${q._part?`· ${esc(q._part)}`:''} ${m.marked[m.cur]?'· <span class="badge">Đánh dấu xem lại</span>':''}</div>
     ${q._sec==='L'?`${PART_DIRECTIONS[q._part]?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions &amp; Example (${esc(q._part)})</summary><p class="wrap sm" style="margin-top:6px">${esc(PART_DIRECTIONS[q._part].en)}</p>${PART_DIRECTIONS[q._part].example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(PART_DIRECTIONS[q._part].example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(PART_DIRECTIONS[q._part].vi)}</p></details>`:''}${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._audioParts||[]).length?`<div class="row"><button class="btn p" data-act="mplay">${icon('lis',17,'currentColor')} Phát</button><button class="btn" data-act="mstop">■ Dừng</button></div>`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
-    <h3 class="wrap">${esc(q.sentence||q.question||'')}</h3>
+    <h3 class="wrap">${esc(q.sentence||q.question||q.prompt||'')}</h3>
     ${permFor(q,m,m.cur).map((oi,di)=>{const maskL=q._sec==='L'&&(q._part==='Part 1'||q._part==='Part 2');const lbl=maskL?`Nghe câu ${'ABCD'[di]||di+1} trong audio`:q.choices[oi];return `<button class="opt ${m.ans[m.cur]===oi?'sel':''}" data-act="ans" data-arg="${di}" aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(lbl)}</span></button>`}).join('')}
     <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button><button class="btn ${m.marked[m.cur]?'p':''}" data-act="mmark" style="margin-left:auto">${m.marked[m.cur]?'Bỏ đánh dấu':'Đánh dấu xem lại'}</button></div>
   </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="qmap">${qMap(m,slice,total,false)}</div><div class="stack" style="gap:8px"><button class="btn p" data-act="msubmit">Nộp bài</button><span class="sm mut">Câu đã trả lời ${nAns} · đánh dấu ${Object.keys(m.marked).length}</span></div></section></div></div>`;
@@ -382,8 +382,7 @@ export async function mockReload(){
       return;
     }
     try{
-      const isCompletedReview=saved.state===states.COMPLETED||saved.ph==='review';
-      const restored=await restoreMockPool(saved,{allowReserve:isCompletedReview});
+      const restored=await restoreMockPool(saved,{allowReserve:true});
       if(restored){
         let permChanged=false;
         restored.forEach((q,i)=>{
@@ -505,5 +504,5 @@ export function mockAiPayload(){
   const review=m.state===states.COMPLETED&&m.ph==='review';
   const perm=permFor(q,m,Math.min(m.cur,Math.max(0,qs.length-1)));
   const dispChoices=perm.map(i=>q.choices[i]);
-  return {sentence:q.sentence||q.question||'',choices:dispChoices,review,answerIndex:review?perm.indexOf(q.answerIndex):undefined,explanation:review?q.explanation:undefined};
+  return {sentence:q.sentence||q.question||q.prompt||'',choices:dispChoices,review,answerIndex:review?perm.indexOf(q.answerIndex):undefined,explanation:review?q.explanation:undefined};
 }

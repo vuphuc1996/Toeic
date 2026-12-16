@@ -6114,7 +6114,7 @@
           "evidenceText": "Could you confirm whether the revised freight invoice includes the weekend surcharge?"
         }
       ],
-      "transcriptTranslation": "Could you confirm whether the revised freight invoice includes the weekend surcharge?",
+      "transcriptTranslation": "Bạn có thể xác nhận xem hóa đơn cước vận chuyển đã điều chỉnh có bao gồm phụ phí cuối tuần không?",
       "vocabulary": [
         {
           "word": "the weekend surcharge",
@@ -6163,7 +6163,7 @@
           "evidenceText": "Who is responsible for obtaining the updated safety certificate?"
         }
       ],
-      "transcriptTranslation": "Who is responsible for obtaining the updated safety certificate?",
+      "transcriptTranslation": "Ai chịu trách nhiệm xin cấp chứng nhận an toàn cập nhật?",
       "vocabulary": [
         {
           "word": "obtaining a safety certificate",
@@ -6212,7 +6212,7 @@
           "evidenceText": "When will the purchasing team release the order?"
         }
       ],
-      "transcriptTranslation": "When will the purchasing team release the order?",
+      "transcriptTranslation": "Khi nào nhóm mua hàng sẽ phát hành đơn đặt hàng?",
       "vocabulary": [
         {
           "word": "releasing a purchase order",
@@ -6261,7 +6261,7 @@
           "evidenceText": "Why was the replacement unit sent back?"
         }
       ],
-      "transcriptTranslation": "Why was the replacement unit sent back?",
+      "transcriptTranslation": "Tại sao thiết bị thay thế lại bị gửi trả về?",
       "vocabulary": [
         {
           "word": "returning a replacement unit",
@@ -6310,7 +6310,7 @@
           "evidenceText": "Would you mind forwarding the itemized receipt?"
         }
       ],
-      "transcriptTranslation": "Would you mind forwarding the itemized receipt?",
+      "transcriptTranslation": "Bạn vui lòng chuyển tiếp biên lai chi tiết giúp tôi được không?",
       "vocabulary": [
         {
           "word": "forwarding an itemized receipt",
@@ -6359,7 +6359,7 @@
           "evidenceText": "Have the warehouse labels been printed?"
         }
       ],
-      "transcriptTranslation": "Have the warehouse labels been printed?",
+      "transcriptTranslation": "Các nhãn kho hàng đã được in chưa?",
       "vocabulary": [
         {
           "word": "printing warehouse labels",
@@ -6408,7 +6408,7 @@
           "evidenceText": "Is the revised budget ready for the director?"
         }
       ],
-      "transcriptTranslation": "Is the revised budget ready for the director?",
+      "transcriptTranslation": "Ngân sách đã điều chỉnh đã sẵn sàng để trình giám đốc chưa?",
       "vocabulary": [
         {
           "word": "until Finance checks the figures",
@@ -6457,7 +6457,7 @@
           "evidenceText": "The supplier can only meet before noon, can’t they?"
         }
       ],
-      "transcriptTranslation": "The supplier can only meet before noon, can’t they?",
+      "transcriptTranslation": "Nhà cung cấp chỉ có thể gặp trước buổi trưa, phải không?",
       "vocabulary": [
         {
           "word": "scheduling a supplier call",
@@ -6506,7 +6506,7 @@
           "evidenceText": "Which room is reserved for the safety workshop?"
         }
       ],
-      "transcriptTranslation": "Which room is reserved for the safety workshop?",
+      "transcriptTranslation": "Phòng nào đã được đặt cho buổi hội thảo an toàn?",
       "vocabulary": [
         {
           "word": "next to the loading area",
@@ -6555,7 +6555,7 @@
           "evidenceText": "Didn’t the vendor offer a discount for bulk orders?"
         }
       ],
-      "transcriptTranslation": "Didn’t the vendor offer a discount for bulk orders?",
+      "transcriptTranslation": "Chẳng phải nhà cung cấp đã giảm giá cho các đơn hàng số lượng lớn sao?",
       "vocabulary": [
         {
           "word": "for quantities above five hundred",
@@ -6604,7 +6604,7 @@
           "evidenceText": "Do you know whether the pallets arrived?"
         }
       ],
-      "transcriptTranslation": "Do you know whether the pallets arrived?",
+      "transcriptTranslation": "Bạn có biết các pallet hàng đã đến chưa?",
       "vocabulary": [
         {
           "word": "checking pallet arrival",
@@ -6653,7 +6653,7 @@
           "evidenceText": "Who should review the applicants’ references?"
         }
       ],
-      "transcriptTranslation": "Who should review the applicants’ references?",
+      "transcriptTranslation": "Ai nên kiểm tra thông tin tham chiếu của các ứng viên?",
       "vocabulary": [
         {
           "word": "assigning reference checks",
@@ -6702,7 +6702,7 @@
           "evidenceText": "How long will the server room be unavailable?"
         }
       ],
-      "transcriptTranslation": "How long will the server room be unavailable?",
+      "transcriptTranslation": "Phòng máy chủ sẽ không sử dụng được trong bao lâu?",
       "vocabulary": [
         {
           "word": "scheduling server-room access",
@@ -6751,7 +6751,7 @@
           "evidenceText": "Would you prefer the blue samples or the gray ones?"
         }
       ],
-      "transcriptTranslation": "Would you prefer the blue samples or the gray ones?",
+      "transcriptTranslation": "Bạn thích các mẫu màu xanh dương hay các mẫu màu xám hơn?",
       "vocabulary": [
         {
           "word": "compare both before deciding",
@@ -6800,7 +6800,7 @@
           "evidenceText": "Why haven’t the hotel rooms been confirmed?"
         }
       ],
-      "transcriptTranslation": "Why haven’t the hotel rooms been confirmed?",
+      "transcriptTranslation": "Tại sao các phòng khách sạn vẫn chưa được xác nhận?",
       "vocabulary": [
         {
           "word": "The conference dates changed.",
@@ -6849,7 +6849,7 @@
           "evidenceText": "Where can I find the latest survey results?"
         }
       ],
-      "transcriptTranslation": "Where can I find the latest survey results?",
+      "transcriptTranslation": "Tôi có thể tìm kết quả khảo sát mới nhất ở đâu?",
       "vocabulary": [
         {
           "word": "in the shared project folder",
@@ -9482,7 +9482,8 @@
             "listening:batch025-part2-client-appointment:1:choice:2",
             "listening:batch025-part2-client-appointment:1:choice:3"
           ],
-          "evidenceText": "Thursday afternoon"
+          "evidenceText": "Thursday afternoon",
+          "mockEligible": false
         }
       ],
       "transcriptTranslation": "Người nói hỏi liệu có thể chuyển cuộc hẹn với khách hàng sang chiều thứ Năm hay không.",
@@ -9544,7 +9545,8 @@
             "listening:batch025-part2-equipment-status:1:choice:2",
             "listening:batch025-part2-equipment-status:1:choice:3"
           ],
-          "evidenceText": "Has the replacement printer arrived"
+          "evidenceText": "Has the replacement printer arrived",
+          "mockEligible": false
         }
       ],
       "transcriptTranslation": "Người nói muốn biết máy in thay thế đã được giao đến chi nhánh hay chưa.",
@@ -24251,6 +24253,130 @@
       ],
       "tips": "Mẹo Part 4: Bản tin giao thông luôn hỏi: nguyên nhân kẹt xe, tuyến thay thế, và phương tiện không bị ảnh hưởng.",
       "contentSource": "mega6-550plus"
+    },
+    {
+      "id": "batch025-part2-client-appointment-v2",
+      "part": "Part 2",
+      "type": "question-response",
+      "title": "A revised client appointment",
+      "topic": "Customer Service",
+      "level": "A2–B1",
+      "segments": [
+        {
+          "speaker": "Woman",
+          "voice": "female",
+          "text": "Could we move the client appointment to Thursday afternoon?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening:batch025-part2-client-appointment-v2:1",
+          "question": "Choose the most appropriate response.",
+          "choices": [
+            "The client called this morning.",
+            "Let me check the consultant’s calendar first.",
+            "It was held in Conference Room B."
+          ],
+          "answerIndex": 1,
+          "explanation": "Người nói đề nghị chuyển lịch hẹn với khách hàng sang chiều thứ Năm. Đáp án B ('Let me check the consultant’s calendar first.') là phản hồi tự nhiên trước một yêu cầu đổi lịch, vì người nghe cần kiểm tra lịch trống trước khi xác nhận. Đáp án A lặp từ 'client' nhưng không trả lời yêu cầu dời lịch; đáp án C dùng sai thì quá khứ và trả lời về địa điểm.",
+          "choiceIds": [
+            "listening:batch025-part2-client-appointment-v2:1:choice:1",
+            "listening:batch025-part2-client-appointment-v2:1:choice:2",
+            "listening:batch025-part2-client-appointment-v2:1:choice:3"
+          ],
+          "evidenceText": "Could we move the client appointment to Thursday afternoon?"
+        }
+      ],
+      "transcriptTranslation": "Người nói hỏi liệu có thể chuyển cuộc hẹn với khách hàng sang chiều thứ Năm hay không.",
+      "vocabulary": [
+        {
+          "word": "appointment",
+          "meaning": "cuộc hẹn; lịch hẹn"
+        },
+        {
+          "word": "consultant",
+          "meaning": "chuyên viên tư vấn"
+        },
+        {
+          "word": "calendar",
+          "meaning": "lịch làm việc"
+        },
+        {
+          "word": "Thursday",
+          "meaning": "Thứ Năm"
+        }
+      ],
+      "contentSource": "original-editorial",
+      "editorialStatus": "reserve-pending-independent-review",
+      "editorialBatch": "025",
+      "contentBatch": "batch-025-listening-expansion",
+      "reviewNote": "remediated-from-batch025-part2-client-appointment; independent-second-review-pending",
+      "tips": [
+        "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
+        "Tránh bẫy: Loại ngay đáp án lặp lại từ hoặc có từ phát âm na ná câu hỏi (bẫy đồng âm), và loại Yes/No cho câu hỏi Wh-."
+      ]
+    },
+    {
+      "id": "batch025-part2-equipment-status-v2",
+      "part": "Part 2",
+      "type": "question-response",
+      "title": "A question about equipment delivery",
+      "topic": "Office Operations",
+      "level": "A2–B1",
+      "segments": [
+        {
+          "speaker": "Man",
+          "voice": "male",
+          "text": "Has the replacement printer arrived at the branch yet?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening:batch025-part2-equipment-status-v2:1",
+          "question": "Choose the most appropriate response.",
+          "choices": [
+            "Yes, it was delivered earlier this morning.",
+            "We ordered extra ink cartridges too.",
+            "The branch manager is reviewing the purchase request."
+          ],
+          "answerIndex": 0,
+          "explanation": "Người nói hỏi máy in thay thế đã được giao đến chi nhánh hay chưa. Đáp án A xác nhận trực tiếp máy in đã được giao vào đầu giờ sáng nay. Đáp án B nhắc đến việc đặt thêm mực in nhưng không trả lời tình trạng giao máy; đáp án C đề cập đến yêu cầu mua hàng nhưng không xác nhận máy in đã đến hay chưa.",
+          "choiceIds": [
+            "listening:batch025-part2-equipment-status-v2:1:choice:1",
+            "listening:batch025-part2-equipment-status-v2:1:choice:2",
+            "listening:batch025-part2-equipment-status-v2:1:choice:3"
+          ],
+          "evidenceText": "Has the replacement printer arrived at the branch yet?"
+        }
+      ],
+      "transcriptTranslation": "Người nói muốn biết máy in thay thế đã được giao đến chi nhánh hay chưa.",
+      "vocabulary": [
+        {
+          "word": "replacement",
+          "meaning": "sự thay thế; vật thay thế"
+        },
+        {
+          "word": "printer",
+          "meaning": "máy in"
+        },
+        {
+          "word": "branch",
+          "meaning": "chi nhánh"
+        },
+        {
+          "word": "deliver",
+          "meaning": "giao hàng"
+        }
+      ],
+      "contentSource": "original-editorial",
+      "editorialStatus": "reserve-pending-independent-review",
+      "editorialBatch": "025",
+      "contentBatch": "batch-025-listening-expansion",
+      "reviewNote": "remediated-from-batch025-part2-equipment-status; independent-second-review-pending",
+      "tips": [
+        "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
+        "Tránh bẫy: Loại ngay đáp án lặp lại từ hoặc có từ phát âm na ná câu hỏi (bẫy đồng âm), và loại Yes/No cho câu hỏi Wh-."
+      ]
     }
   ]
 }
