@@ -314,7 +314,7 @@ function renderGrammarQuiz(l){
   const shown=(l.questions||l.exercises||[]).slice(0,3);
   if(!shown.length)return '';
   const ansCnt=shown.filter((q,qi)=>G.ans[l.id+':'+qi]!==undefined).length;
-  return `<div id="gram-quiz" class="stack" style="gap:8px"><div class="row sp"><h3>Bài tập nhanh (${shown.length} câu)</h3><span class="sm mut">Đã trả lời ${ansCnt}/${shown.length} câu</span></div>${shown.map((q,qi)=>{const picked=G.ans[l.id+':'+qi],ch=q.choices||[],perm=displayPerm('G:'+l.id+':'+qi,ch.length);return `<div class="card tint stack" style="gap:6px"><b class="sm">${esc(q.question||q.sentence||'')}</b><div class="chips">${perm.map((oi,di)=>`<button class="chip ${picked!==undefined?(oi===q.answerIndex?'done':picked===oi?'mk':''):''}" data-act="gans" data-arg="${esc(l.id)}:${qi}:${oi}" aria-pressed="${picked===oi}">${'ABCD'[di]}. ${esc(ch[oi])}</button>`).join('')}</div></div>`}).join('')}</div>`;
+  return `<div id="gram-quiz" class="stack" style="gap:8px"><div class="row sp"><h3>Bài tập nhanh (${shown.length} câu)</h3><span class="sm mut">Đã trả lời ${ansCnt}/${shown.length} câu</span></div>${shown.map((q,qi)=>{const picked=G.ans[l.id+':'+qi],ch=q.choices||[],perm=displayPerm('G:'+l.id+':'+qi,ch.length);return `<div class="card tint stack" style="gap:6px"><b class="sm">${esc(q.question||q.sentence||q.prompt||'')}</b><div class="chips">${perm.map((oi,di)=>`<button class="chip ${picked!==undefined?(oi===q.answerIndex?'done':picked===oi?'mk':''):''}" data-act="gans" data-arg="${esc(l.id)}:${qi}:${oi}" aria-pressed="${picked===oi}">${'ABCD'[di]}. ${esc(ch[oi])}</button>`).join('')}</div></div>`}).join('')}</div>`;
 }
 function grammarCard(l){
   const qs=l.questions||l.exercises||[];
@@ -696,7 +696,7 @@ export async function writingLoad(){
   if(WR.ready)return;
   try{
     const extra=await writingPrompts();
-    WR.prompts=[...BASE_PROMPTS,...extra.map((x,i)=>({id:x.id||'wr-x-'+i,title:x.title||x.topic||`Đề ${i+1}`,min:x.minWords||40,placeholder:x.prompt||x.question||'Viết bằng tiếng Anh…'}))];
+    WR.prompts=[...BASE_PROMPTS,...extra.map((x,i)=>({id:x.id||'wr-x-'+i,title:x.title||x.topic||x.type||`Đề ${i+1}`,min:x.minWords||40,placeholder:x.prompt||x.question||'Viết bằng tiếng Anh…'}))];
   }catch{}
   WR.ready=true;
 }
@@ -705,7 +705,7 @@ reg('writing',{title:'Viết',render:()=>{
   const words=WR.txt.trim()?WR.txt.trim().split(/\s+/).length:0;
   const restore=saved?.drafts?.[p.id];
   return `${head('Viết câu và email ngắn','Bài viết được lưu nháp trên thiết bị.')}
-  <div class="stack"><div class="chips">${WR.prompts.map((x,i)=>`<button class="chip" data-act="wsel" data-arg="${i}" aria-pressed="${i===WR.sel}">${esc(x.title)}</button>`).join('')}</div>
+  <div class="stack"><div class="chips wrap-chips">${WR.prompts.map((x,i)=>`<button class="chip" data-act="wsel" data-arg="${i}" aria-pressed="${i===WR.sel}">${esc(x.title)}</button>`).join('')}</div>
   <div class="card stack"><label for="wr" class="mut">${esc(p.title)}${p.min?` (tối thiểu ${p.min} từ)`:''}</label>
   <textarea id="wr" class="field" data-in="wr" placeholder="${esc(p.placeholder)}">${esc(WR.txt)}</textarea>
   <div class="row sp"><span class="sm mut" id="wc" aria-live="polite">${words} từ</span><div class="row">

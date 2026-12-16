@@ -14,6 +14,7 @@ import {SESSION_KEY,exportAllStore,restoreAllStore} from '../data/store.js';
 import {initSessions,getSessions,flushSessions,clearSessionMirror} from './sessions.js';
 import {dictTab,dictLoad,dictTopics,dictQuery,dictFilter,dictFilterToggle,dictPick,dictPage,dictReset,dictAddReview,dictState} from './dictionary.js';
 import {roadmapLoad,roadmapTab,roadmapLevel,roadmapToggle,roadmapSelect,roadmapAns,foundSub,foundNav,foundAns,placementAns,placementSubmit,placementReset,grammarLoad,grammarTab,grammarCategory,grammarSelect,grammarQuery,grammarClear,grammarDone,grammarAns,listeningLoad,listeningPlay,listeningPause,listeningReplay,listeningTodo,listeningPart,listeningJump,listeningNav,listeningRate,listeningTab,listeningDir,listeningAns,listeningQi,listeningConfirm,listeningNextQi,listeningStop,listeningSpeakTitle,listeningSpeakSegment,listeningSpeakQuestion,listeningSpeakChoice,listeningSpeakExplanation,readingLoad,readingTodo,readingPart,readingJump,readingNav,readingAns,readingQi,readingTab,readingConfirm,readingNextQi,readingSpeakTitle,readingSpeakDocument,readingSpeakPassage,readingSpeakQuestion,readingSpeakChoice,readingSpeakExplanation,speakingLoad,speakingSelect,speakingStart,speakingStop,speakingClear,writingLoad,writingDirty,writingSaveGuard,writingSelect,writingInput,writingSave,writingRestore,writingClear,contentStats,contentAiPayload} from './content.js';
+import {manifest,grammarLessons,irregularVerbs,listeningLibrary,readingLibrary,readingLibraryActive,practicePart5,practicePart5Active} from '../data/loader.js';
 import {flashTopic,flashCefr,flashStart,flashFlip,flashNext,flashPause,flashResume,reviewStart,reviewReveal,reviewNext,reviewDone,reviewPause,mockMode,mockReload,mockStart,mockAns,mockGo,mockPrev,mockNext,mockMark,mockSubmit,mockBack,mockConfirm,mockReset,mockReviewHistory,mockPause,mockResume,mockToggleTimer,mockStopTimer,mockPlay,mockStop,mkDirty,mockAiPayload} from './learn.js';
 
 export const ctx={view:null,cur:'dashboard',progress:emptyProgress(),stats:null,p5:[]};
@@ -243,7 +244,43 @@ reg('welcome',{title:'Chào mừng',render:onboarding});
 reg('dashboard',{title:'Tổng quan học tập',render:dashboard});
 reg('buddy',{title:'Robot Buddy',render:()=>`<div class="page-h"><div><h1>Robot Buddy</h1><p class="mut">Bạn đồng hành theo dõi tiến độ thật và giải thích ngữ cảnh trên thiết bị.</p></div></div><div class="stack"><section class="card stack"><p>Robot Buddy cung cấp nhắc học thông minh, giải thích bài/câu đang mở từ dữ liệu thật và tổng hợp báo cáo học tập cá nhân (không sử dụng AI giả lập).</p><div class="row"><button class="btn p" data-act="openbuddy">Mở Robot Buddy</button><button class="btn" data-act="ai" data-arg="general">✨ Mở Google AI</button></div></section>${renderBuddyReportCard(ctx.progress,ctx.stats,getSessions())}${renderBuddySpecsAccordion()}</div>`});
 reg('settings',{title:'Cài đặt',render:()=>`<div class="page-h"><div><h1>Cài đặt</h1><p class="mut">Tùy chỉnh hồ sơ, cài đặt ứng dụng, giao diện và trải nghiệm trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Hồ sơ người học</h3><label class="stack sm"><b>Tên hiển thị</b><input id="pf-name" class="in" data-in="pname" maxlength="24" value="${esc(prefs.learnerName||'Người học')}" placeholder="Nhập tên của bạn..."></label><div class="stack sm"><b>Ảnh đại diện vui nhộn</b><div class="avatar-grid">${AVATARS.map(a=>`<button type="button" class="avatar-opt" data-act="pavatar" data-arg="${a.id}" aria-pressed="${(prefs.avatar||'fox')===a.id}" title="${a.label}">${avatarSvg(a.id,40)}<span>${a.label}</span></button>`).join('')}</div></div><div class="row"><button class="btn p" data-act="psave">Lưu hồ sơ &amp; Chào Buddy</button><button type="button" class="btn" data-act="reopenOb">Xem lại màn hình giới thiệu</button></div>${renderBadgesHtml()}</section><div class="stack">${renderPwaSettingsCard()}<section class="card stack"><h3>Hiển thị</h3><div class="chips">${[100,112.5,125].map(n=>`<button class="chip" data-act="size" data-arg="${n}" aria-pressed="${prefs.size===n}">${n}%</button>`).join('')}</div><button class="btn" data-act="toggle" data-arg="buddy">Robot Buddy: ${prefs.buddy?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="anim">Hiệu ứng: ${prefs.anim?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="remind">Nhắc học: ${prefs.remind?'Bật':'Tắt'}</button></section><section class="card stack"><h3>Dữ liệu cá nhân</h3><p class="mut sm">Cài đặt lưu trong trình duyệt. Tiến độ và phiên học lưu bằng IndexedDB.</p><button class="btn" data-act="resetPrefs">Khôi phục cài đặt mặc định</button></section></div></div>`});
-reg('data',{title:'Quản lý dữ liệu',render:()=>`<div class="page-h"><div><h1>Quản lý dữ liệu</h1><p class="mut">Sao lưu và khôi phục tiến độ học trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Sao lưu</h3><p class="mut sm">Bao gồm cài đặt, tiến độ từ vựng, lịch sử thi và các phiên học trong IndexedDB.</p><button class="btn p" data-act="export">Xuất bản sao lưu JSON</button><label class="btn">Khôi phục từ tệp<input id="imp" type="file" accept=".json,application/json" hidden></label></section><section class="card stack"><h3>Trạng thái kho dữ liệu &amp; Ngoại tuyến</h3><div class="row sp"><span>Từ vựng</span><b>2.384 (chính)</b></div><div class="row sp"><span>Ngữ pháp</span><b>154 bài · 150 ĐTBQT</b></div><div class="row sp"><span>Bài nghe</span><b>335 mục</b></div><div class="row sp"><span>Bài đọc</span><b>149 mục hoạt động</b></div><p class="sm mut">App Shell và tiến độ trong IndexedDB chạy ngoại tuyến ngay. Các tệp dữ liệu bài học JSON lớn được tải theo nhu cầu và chỉ dùng ngoại tuyến sau khi đã mở ít nhất một lần khi có mạng.</p></section></div>`});
+const DATA_STATS={ready:false,vocab:2384,grammar:154,verbs:150,lisActive:243,lisTotal:337,rdActive:127,rdTotal:162,p5Active:3897,p5Total:4003};
+async function dataLoad(){
+  if(DATA_STATS.ready)return;
+  const [m,g,v,l,rAll,rAct,p5All,p5Act]=await Promise.all([
+    manifest().catch(()=>null),
+    grammarLessons().catch(()=>null),
+    irregularVerbs().catch(()=>null),
+    listeningLibrary().catch(()=>null),
+    readingLibrary().catch(()=>null),
+    readingLibraryActive().catch(()=>null),
+    practicePart5().catch(()=>null),
+    practicePart5Active().catch(()=>null)
+  ]);
+  if(m?.totalWords)DATA_STATS.vocab=Number(m.totalWords)||DATA_STATS.vocab;
+  if(Array.isArray(g))DATA_STATS.grammar=g.length;
+  if(Array.isArray(v))DATA_STATS.verbs=v.length;
+  if(Array.isArray(l)){
+    DATA_STATS.lisTotal=l.length;
+    DATA_STATS.lisActive=l.filter(x=>x?.editorialStatus!=='reserve-pending-independent-review').length;
+  }
+  if(Array.isArray(rAll))DATA_STATS.rdTotal=rAll.length;
+  if(Array.isArray(rAct))DATA_STATS.rdActive=rAct.filter(x=>x?.editorialStatus!=='reserve-pending-independent-review').length;
+  if(Array.isArray(p5All))DATA_STATS.p5Total=p5All.length;
+  if(Array.isArray(p5Act))DATA_STATS.p5Active=p5Act.length;
+  DATA_STATS.ready=!!(m||g||l||rAll||p5All);
+}
+let dataLoadProm=null;
+function triggerDataLoad(){
+  if(DATA_STATS.ready||dataLoadProm)return dataLoadProm;
+  dataLoadProm=dataLoad().then(()=>{if(ctx.cur==='data')redraw()}).finally(()=>{dataLoadProm=null});
+  return dataLoadProm;
+}
+reg('data',{title:'Quản lý dữ liệu',render:()=>{
+  const n=v=>Number(v||0).toLocaleString('vi-VN');
+  if(!DATA_STATS.ready)triggerDataLoad();
+  return `<div class="page-h"><div><h1>Quản lý dữ liệu</h1><p class="mut">Sao lưu và khôi phục tiến độ học trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Sao lưu</h3><p class="mut sm">Bao gồm cài đặt, tiến độ từ vựng, lịch sử thi và các phiên học trong IndexedDB.</p><button class="btn p" data-act="export">Xuất bản sao lưu JSON</button><label class="btn">Khôi phục từ tệp<input id="imp" type="file" accept=".json,application/json" hidden></label></section><section class="card stack"><h3>Trạng thái kho dữ liệu &amp; Ngoại tuyến</h3><div class="row sp"><span>Từ vựng</span><b>${n(DATA_STATS.vocab)} (chính)</b></div><div class="row sp"><span>Ngữ pháp</span><b>${n(DATA_STATS.grammar)} bài · ${n(DATA_STATS.verbs)} ĐTBQT</b></div><div class="row sp"><span>Bài nghe</span><b>${n(DATA_STATS.lisActive)} hoạt động / ${n(DATA_STATS.lisTotal)} tổng</b></div><div class="row sp"><span>Bài đọc</span><b>${n(DATA_STATS.rdActive)} hoạt động / ${n(DATA_STATS.rdTotal)} tổng</b></div><div class="row sp"><span>Câu hỏi Part 5</span><b>${n(DATA_STATS.p5Active)} hoạt động / ${n(DATA_STATS.p5Total)} tổng</b></div><p class="sm mut">App Shell và tiến độ trong IndexedDB chạy ngoại tuyến ngay. Các tệp dữ liệu bài học JSON lớn được tải theo nhu cầu và chỉ dùng ngoại tuyến sau khi đã mở ít nhất một lần khi có mạng.</p></section></div>`;
+}});
 const actions={
  dtab(v){dictTab(v)},async dletter(v){await dictFilter('letter',v)},dtopic(v){dictFilter('topic',v)},dpos(v){dictFilter('pos',v)},dcefr(v){dictFilter('cefr',v)},dpage(v){dictPage(v)},dclr(){dictReset()},pick(v){dictPick(v)},async addrev(v){await dictAddReview(v)},speak(v){import('./shared.js').then(m=>m.speakWord(v))},
  ftopic(v){flashTopic(v)},fcefr(v){flashCefr(v)},async fstart(){await flashStart()},flip(){flashFlip()},async fnext(){await flashNext();await persistProgress()},fpause(){flashPause()},fresume(){flashResume()},

@@ -1,0 +1,147 @@
+{
+  "auditTimestamp": "2026-12-15T23:10:00-08:00",
+  "sourceTreeSha256": "cc0d41c77ad595ef1669eb90ea07b59b1f05228eaf9920cecf6dee1db0b00528",
+  "gitBaselineStatus": "UNVERIFIED_NO_DOT_GIT_IN_WORKSPACE (expected a6a15bf600e04faefc8de956094081f85d358056 on candidate)",
+  "issues": [
+    {
+      "id": "AUD-GRAM-001",
+      "severity": "P0",
+      "category": "runtime-ui-data-schema",
+      "file": "assets/js/modules/content.js",
+      "line": 317,
+      "affectedData": "data/grammar/lessons.json (49 lessons, 245 questions)",
+      "summary": "49 Grammar lessons use `prompt` instead of `question`/`sentence`, while `renderGrammarQuiz` only reads `q.question || q.sentence || ''`, causing all quiz stems to render blank in live browser.",
+      "evidence": "Live Playwright check on `toeic-inversion-negative-adverbs` yielded `qs: ['', '', '']`.",
+      "recommendedAction": "Add `|| q.prompt` in `content.js` immediately and normalize `prompt` -> `question` + assign `q.id` in future data migration."
+    },
+    {
+      "id": "AUD-GRAM-002",
+      "severity": "P0",
+      "category": "curriculum-duplicate",
+      "file": "data/grammar/lessons.json",
+      "affectedData": "70 lessons (Groups 1-7, 350 question slots sharing 35 templates) + 2 lessons (`toeic-prepositions-of-time-by-until-within` / `toeic-prep-time-by-until-within`, 1 shared template)",
+      "summary": "36 unique question stems appear 352 times across 72 lessons. Groups 1-7 paste identical 5-question quizzes across 6 to 17 unrelated lessons, causing severe topic mismatches (e.g. `present-simple` testing `has opened` with `since last year`).",
+      "evidence": "Direct JSON extraction & grouping across 154 grammar lessons.",
+      "recommendedAction": "Author topic-specific questions per provided rewrite proposal table in DATA_DUPLICATE_REPORT.md."
+    },
+    {
+      "id": "AUD-GRAM-003",
+      "severity": "P2",
+      "category": "ui-hidden-content",
+      "file": "assets/js/modules/content.js",
+      "line": 314,
+      "affectedData": "data/grammar/lessons.json (308 questions Q4-Q5 + 169 legacy exercises)",
+      "summary": "`renderGrammarQuiz` slices `(l.questions || l.exercises || []).slice(0, 3)`, hiding Q4-Q5 (308 questions) and failing to display `q.explanation` after user selection.",
+      "evidence": "Code inspection `content.js:314-318`.",
+      "recommendedAction": "Either expose all 5 questions (or toggle/pagination) with post-answer explanation, and archive/remove 169 redundant `exercises` after confirming 0 code usage."
+    },
+    {
+      "id": "AUD-IELTS-001",
+      "severity": "P1",
+      "category": "field-quality",
+      "file": "data/ielts/academic-vocab-c1-c2.json",
+      "affectedData": "720 / 720 words",
+      "summary": "All 720 entries copy Vietnamese `meaning_vi` verbatim into `definition_en`; 407 headwords also duplicate entries already in `data/vocabulary/[A-Z].json`.",
+      "evidence": "Python schema audit `acad_def_eq_vi = 720 / 720`, `len(acad & az) = 407`.",
+      "recommendedAction": "Backfill genuine English academic definitions for all 720 entries and cross-link or deduplicate the 407 TOEIC A-Z overlaps."
+    },
+    {
+      "id": "AUD-UI-001",
+      "severity": "P1",
+      "category": "stale-hardcoded-counts",
+      "file": "assets/js/modules/screens.js",
+      "line": 246,
+      "summary": "`#/data` hardcodes stale counts (`Bài nghe: 335 mục`, `Bài đọc: 149 mục hoạt động`) whereas live runtime loads 243 active / 337 total listening and 127 active / 162 total reading.",
+      "evidence": "Live DOM check of `#/data` vs `listeningLoad()` (243) and `readingLoad()` (127).",
+      "recommendedAction": "Replace hardcoded numbers in `#/data` with dynamic counts from live libraries (showing active vs total/reserve honestly)."
+    },
+    {
+      "id": "AUD-WRIT-001",
+      "severity": "P1",
+      "category": "ui-data-mismatch",
+      "file": "assets/js/modules/content.js",
+      "line": 699,
+      "affectedData": "data/ielts/writing-prompts.json (140 prompts)",
+      "summary": "`writingLoad` reads `x.title || x.topic || 'Đề ' + (i+1)`, but all 140 entries lack `title`/`topic` and use `type`. UI renders 143 pill chips labeled `Đề 1`..`Đề 140` and ignores `outline`, `keyVocabulary`, `modelEssay`, `tips`.",
+      "evidence": "Live Playwright check on `#/writing` (`chipCount: 143`, `['Đề 1', 'Đề 2', ...]`).",
+      "recommendedAction": "Use `x.title || x.topic || x.type` (or compact dropdown/search selector for 140 prompts) and surface optional collapsible `outline`/`keyVocabulary`/`modelEssay` aids."
+    },
+    {
+      "id": "AUD-SPK-001",
+      "severity": "P2",
+      "category": "curriculum-alignment",
+      "file": "data/ielts/speaking-bank.json",
+      "affectedData": "17 sets",
+      "summary": "Dataset contains IELTS Speaking Parts 1-3 (mixed schema: `questions` vs `cueCard`), not TOEIC Speaking tasks, and `#/speaking` hides `sampleAnswer`, `usefulPhrases`, `prepNotes`, `tips`.",
+      "evidence": "Schema inspection & live `#/speaking` DOM dump.",
+      "recommendedAction": "Clearly label IELTS vs TOEIC Speaking or add TOEIC Speaking tasks (Read a text aloud, Describe a picture, Respond to questions) while keeping 17 IELTS sets accessible."
+    },
+    {
+      "id": "AUD-LIS-001",
+      "severity": "P1",
+      "category": "context-title-mismatch",
+      "file": "data/listening/listening-library.json",
+      "affectedData": "part1-photocopier, part1-reception-plant",
+      "summary": "`part1-photocopier` keeps stale title `Collecting printed documents` despite image & keyed D (`An employee is operating a photocopier.`). `part1-reception-plant` keeps title `Watering a plant at reception` though the photo shows a studio/florist backdrop with a red apron and no reception desk.",
+      "evidence": "Direct visual inspection (`view_file`) of `assets/listening/part1-*.jpg` + `listening-library.json`.",
+      "recommendedAction": "Update `part1-photocopier.title` to `Operating a photocopier` and `part1-reception-plant.title` to `Watering an indoor plant` (preserving IDs and answerIndex)."
+    },
+    {
+      "id": "AUD-LIS-002",
+      "severity": "P1",
+      "category": "answer-distribution-bias",
+      "file": "data/listening/listening-library.json",
+      "affectedData": "Part 2 (111 / 145 total, active majority) & content.js:249 / learn.js:318",
+      "summary": "111 of 145 Part 2 items have raw `answerIndex: 0`, and neither `listeningChoicePerm` nor `makePerms` shuffles Part 2 choices—meaning >75% of Part 2 exercises have Choice A as correct in live UI.",
+      "evidence": "Python distribution check `{0: 111, 1: 24, 2: 10}` + `content.js:249` + `learn.js:318`.",
+      "recommendedAction": "Rebalance raw Part 2 `answerIndex` across A/B/C or enable deterministic display permutation for Part 2 (remapping explanations safely)."
+    },
+    {
+      "id": "AUD-LIS-003",
+      "severity": "P2",
+      "category": "image-artifact",
+      "file": "assets/listening/part1-supermarket-shelf.jpg",
+      "summary": "AI-generated reserve image shows misspelled aisle sign `Soups & Vegetsbles` and garbled brand text (`AOMY'S`, `Mel Moote`).",
+      "evidence": "Direct visual inspection via `view_file`.",
+      "recommendedAction": "Replace with clean stock photo or regenerate before promoting `part1-supermarket-shelf` out of `reserve-pending-independent-review`."
+    },
+    {
+      "id": "AUD-READ-001",
+      "severity": "P1",
+      "category": "duplicate-title-and-answer-bias",
+      "file": "data/readings/reading-library.json",
+      "affectedData": "39 passages (`lr-part6/7`) + `mega-part7-recruitment-ad` vs `lr-part7-job-posting-supply-analyst` + 6 reserve Part 7 items",
+      "summary": "2 distinct active approved passages share identical title `Job Posting: Junior Supply Chain Analyst`; 6 reserve items share generic title `Part 7`; 39 `lr-*` passages have `answerIndex: 0` for all questions in raw JSON; 195 questions use `prompt` instead of `question`; 28 active Part 6 passages lack `editorialStatus`.",
+      "evidence": "Python audit on `data/readings/reading-library.json`.",
+      "recommendedAction": "Disambiguate titles (`GreenLeaf Foods - Portland` vs `Vanguard Logistics - Hai Phong`), rename 6 `Part 7` titles, normalize `prompt` -> `question`, assign `editorialStatus` to 28 Part 6 passages."
+    },
+    {
+      "id": "AUD-VOC-001",
+      "severity": "P1",
+      "category": "ipa-and-enrichment-gaps",
+      "file": "data/vocabulary/[A-Z].json",
+      "affectedData": "2,384 words",
+      "summary": "1,903 words lack `phonetic.uk` and all 481 words with `phonetic.uk` are identical to `phonetic.us`; 2,384 lack `synonyms`/`antonyms`; `per-diem-n`/`perdiem-n` and `non-compliance`/`noncompliance` exist as duplicate/variant pairs.",
+      "evidence": "Python vocabulary shard audit.",
+      "recommendedAction": "Add genuine UK IPA, populate synonyms/antonyms/collocations for high-frequency TOEIC core words, and merge `perdiem-n` into `per-diem-n`."
+    },
+    {
+      "id": "AUD-A11Y-001",
+      "severity": "P2",
+      "category": "accessibility-vs-requirement",
+      "file": "index.html & assets/js/app.js",
+      "summary": "`maximum-scale=1,user-scalable=no` and multi-touch/wheel/keydown zoom blocking are enforced globally (per explicit Turn 8 prompt), disabling visual pinch/browser zoom (WCAG 1.4.4).",
+      "evidence": "`index.html:5`, `app.js:8-18`.",
+      "recommendedAction": "Retain only if strict product policy requires kiosk/app-like zoom lock; document trade-off and keep Settings font-scale `100%/112.5%/125%` prominent."
+    },
+    {
+      "id": "AUD-CLEAN-001",
+      "severity": "P3",
+      "category": "repo-bloat-and-dead-code",
+      "file": "docs/archive/PROJECT_HISTORY.md & assets/css/components.css & qa/__pycache__",
+      "summary": "32.2 MB `PROJECT_HISTORY.md`, 48 unused JSON files, 11 unused CSS classes (`.pwa-banner*`, etc.), 24 unused JS exports, `qa/__pycache__/run_qa.cpython-311.pyc`, `qa/run_qa.py`, `public/assets/aistudio/image_81f5ee6a.png`.",
+      "evidence": "Static code/asset reference scan.",
+      "recommendedAction": "Follow tiered cleanup recommendations in `CLEANUP_CANDIDATES.md` without deleting canonical learning data."
+    }
+  ]
+}

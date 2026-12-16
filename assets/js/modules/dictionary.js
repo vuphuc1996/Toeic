@@ -86,7 +86,7 @@ function acadDetail(w){
 }
 reg('dictionary',{title:'Từ điển TOEIC',render:()=>{
   const tabLabel=D.tab==='acad'?'Học thuật C1-C2':D.tab==='terms'?'Thuật ngữ liên quan':'TOEIC Chính';
-  const sub=D.err?'Không tải được kho từ vựng.':D.totalWords?`${D.totalWords.toLocaleString('vi-VN')} mục từ chính · ${D.acad.length||100} học thuật · ${D.terms.length||815} thuật ngữ.`:'Đang tải kho từ vựng…';
+  const sub=D.err?'Không tải được kho từ vựng.':D.totalWords?`${D.totalWords.toLocaleString('vi-VN')} mục từ chính · ${D.acad.length.toLocaleString('vi-VN')} học thuật · ${D.terms.length.toLocaleString('vi-VN')} thuật ngữ.`:'Đang tải kho từ vựng…';
   const azChips=`<div class="az-row" role="group" aria-label="Chữ cái">${['Tất cả',...LETTERS].map(x=>`<button class="chip" aria-pressed="${x===D.letter}" data-act="dletter" data-arg="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
   return `${head('Từ điển TOEIC',sub)}
 <div class="stack">
