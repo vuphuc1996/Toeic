@@ -483,3 +483,126 @@ export function initBuddy(){
     if(due>0)showBuddyTip(`Chào ${greetName()}!`,`Bạn có ${due} từ đến hạn ôn tập hôm nay. Làm nhanh 1 lượt nhé!`,'Ôn từ vựng hôm nay','Ôn từ vựng hôm nay','happy');
   },1800);
 }
+
+export function renderBuddySpecsAccordion(){
+  const expressions=[
+    {id:'happy',label:'Happy (Mặc định)',alias:'greeting, idle',trigger:'Mặc định, đóng chat, trả lời đúng đơn lẻ (right < 3), nhắc ôn từ khi khởi tạo.',status:'Hoạt động (reset right sau 1,5s)'},
+    {id:'excited',label:'Excited (Hào hứng)',alias:'—',trigger:'Bắt đầu 10 thẻ Flashcards (flash_start), chào lưu hồ sơ (buddyGreetProfile), gợi ý Luyện nói.',status:'Hoạt động (lưu hồ sơ ẩn trên mobile <600px)'},
+    {id:'laughing',label:'Laughing (Cười vui)',alias:'—',trigger:'Trả lời đúng liên tiếp từ 3 câu trở lên (rightStreak ≥ 3).',status:'Hoạt động'},
+    {id:'curious',label:'Curious (Tò mò)',alias:'—',trigger:'Chọn từ trong Từ điển (dict_pick), hỏi về ôn từ vựng hoặc chưa khớp kịch bản chat.',status:'Cần lưu ý: sự kiện curious từ Ôn tập SRS chưa có handler (B1); dict_pick không hiện bubble (B7)'},
+    {id:'thinking',label:'Thinking (Suy nghĩ)',alias:'—',trigger:'Đang xử lý câu hỏi trong khung chat (ask) hoặc giải thích câu Thi thử/Nghe/Đọc.',status:'Hoạt động'},
+    {id:'listening',label:'Listening (Đang nghe)',alias:'—',trigger:'Mở khung chat (openBuddy) hoặc bấm phát bài Nghe (listening_play).',status:'Cần lưu ý: tạm dừng/chuyển bài Nghe chưa tự trả về happy (B3)'},
+    {id:'empathetic',label:'Empathetic (Đồng cảm)',alias:'—',trigger:'Trả lời sai 1–2 câu, hoàn thành Nghe/Đọc < 40%, hoặc hỏi khi nản/sai trong Thi thử.',status:'Hoạt động'},
+    {id:'sad',label:'Sad (Buồn / Động viên)',alias:'—',trigger:'Trả lời sai liên tiếp ≥ 3 câu (wrongStreak ≥ 3) hoặc nộp Thi thử < 45%.',status:'Cần lưu ý: bubble mock_submit bị mockFocus chặn trên #/mocktest (B2)'},
+    {id:'playfully_grumpy',label:'Playfully Grumpy (Hờn nhẹ)',alias:'—',trigger:'Người học không tương tác ≥ 110 giây (startIdleMonitor).',status:'Cần lưu ý: có thể bị bỏ lỡ nếu bubble đè nội dung hoặc màn hình <600px (B4, B5)'},
+    {id:'determined',label:'Determined (Quyết tâm)',alias:'—',trigger:'Bắt đầu Thi thử (mock_start), hoàn thành Nghe/Đọc 40–69%, nộp Thi thử 45–74%, kế hoạch 10 phút.',status:'Hoạt động (mock_start thu nhỏ FAB)'},
+    {id:'proud',label:'Proud (Tự hào)',alias:'responding',trigger:'Hoàn thành Flashcards/Ôn tập/Ngữ pháp, Nghe/Đọc ≥ 70%, nộp Thi thử ≥ 75%, hỏi tác giả/báo cáo/FAQ.',status:'Hoạt động (mock_submit bị chặn bubble trên #/mocktest)'}
+  ];
+  const animations=[
+    {name:'wave (.fab .arm)',detail:'Vẫy tay nhịp 2,4s lặp vô hạn khi FAB hiển thị; tự tắt khi .fab.exam-locked.'},
+    {name:'pulseDot (.thinking-dots i)',detail:'Ba chấm nhấp nháy 0,9s khi Robot Buddy đang xử lý câu trả lời trong chat.'},
+    {name:'pop (.chat, .buddy-bubble)',detail:'Hiệu ứng bật mở mượt khi hiện khung chat hoặc bong bóng nhắc học.'}
+  ];
+  const uiStates=[
+    {name:'Mặc định (.fab)',detail:'Nút Robot 78×78px (mobile 52×52px) góc dưới phải.'},
+    {name:'Tập trung thi (.mini.focus-dim)',detail:'Thu nhỏ và giảm độ nổi khi ở tuyến #/mocktest (mockFocus = true).'},
+    {name:'Tạm khóa thi (.exam-locked)',detail:'Giảm mờ, tắt animation vẫy tay, chặn mở chat khi bài thi đang active hoặc paused.'},
+    {name:'Đang trò chuyện (.chat)',detail:'Mở khung hội thoại cố định (FAB ẩn, html.chat-open bật).'},
+    {name:'Bong bóng nhắc (.buddy-bubble)',detail:'Hiện tối đa 10 giây cạnh FAB; tự ẩn nếu <600×520px hoặc đè nội dung.'},
+    {name:'Đã tắt (prefs.buddy = false)',detail:'Ẩn hoàn toàn FAB, bubble và chat (hoặc khi ở màn hình chào #/welcome).'}
+  ];
+  const events=[
+    {ev:'right',cond:'Đúng câu hỏi: ≥3 câu liên tiếp hiện bubble laughing; <3 câu đổi mặt happy 1,5s.',status:'Hoạt động (có timeout 1,5s — B6)'},
+    {ev:'wrong',cond:'Sai câu hỏi: ≥3 câu liên tiếp hiện bubble sad + nút giải thích; <3 câu hiện empathetic.',status:'Hoạt động'},
+    {ev:'flash_start',cond:'Bắt đầu phiên 10 thẻ Flashcards; reset chuỗi đúng/sai, hiện bubble excited.',status:'Hoạt động'},
+    {ev:'flash_done',cond:'Hoàn thành phiên Flashcards; hiện bubble proud + nút xem báo cáo.',status:'Hoạt động'},
+    {ev:'review_done',cond:'Hoàn thành lượt Ôn tập SRS; hiện bubble proud + nút xem báo cáo.',status:'Hoạt động'},
+    {ev:'listening_play',cond:'Bấm phát audio Listening; đổi FAB sang biểu cảm listening.',status:'Thiếu sự kiện reset khi dừng/chuyển bài (B3)'},
+    {ev:'listening_done',cond:'Nộp bài Nghe; hiện bubble theo tỷ lệ đúng (proud / determined / empathetic).',status:'Hoạt động'},
+    {ev:'reading_done',cond:'Nộp bài Đọc; hiện bubble theo tỷ lệ đúng (proud / determined / empathetic).',status:'Hoạt động'},
+    {ev:'grammar_done',cond:'Đánh dấu xong bài Ngữ pháp; hiện bubble proud gợi ý luyện tiếp.',status:'Hoạt động'},
+    {ev:'dict_pick',cond:'Chọn một từ trong Từ điển; đổi mặt curious (không bật bubble).',status:'Phản hồi nhẹ, khó thấy trên mobile (B7)'},
+    {ev:'mock_start',cond:'Bắt đầu Thi thử; reset chuỗi, đổi mặt determined, bật chế độ thu nhỏ/tạm khóa.',status:'Hoạt động'},
+    {ev:'mock_submit',cond:'Nộp bài Thi thử; gọi showBuddyTip theo điểm số.',status:'Bị mockFocus chặn hiển thị trên #/mocktest (B2)'}
+  ];
+  const quickBtns=[
+    'Giải thích bài/câu đang xem',
+    'Buddy – Báo cáo học tập',
+    'Lên kế hoạch 10 phút',
+    'Ôn từ vựng hôm nay'
+  ];
+  return `<details class="card buddy-acc">
+    <summary class="buddy-acc-sum">
+      <div class="grow stack" style="gap:4px">
+        <div class="row" style="gap:8px;flex-wrap:wrap;align-items:center">
+          <h3 style="margin:0">Robot Buddy 2.0 – Biểu cảm, hiệu ứng và tương tác</h3>
+        </div>
+        <p class="sm mut" style="margin:0">Khám phá các biểu cảm, hiệu ứng, trạng thái và cách Robot Buddy tương tác trong quá trình học TOEIC.</p>
+        <div class="chips" style="margin-top:4px">
+          <span class="badge">${expressions.length} biểu cảm</span>
+          <span class="badge">${animations.length} animation chính</span>
+          <span class="badge">${events.length} sự kiện đã có handler</span>
+          <span class="badge">${quickBtns.length} nút hỏi nhanh</span>
+        </div>
+      </div>
+      <span class="buddy-acc-pill" aria-hidden="true"><span>Chi tiết</span><svg class="buddy-acc-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+    </summary>
+    <div class="buddy-acc-body stack">
+      <div class="stack" style="gap:8px">
+        <h4>1. 11 biểu cảm Robot Buddy (SVG trực tiếp từ mascot.js)</h4>
+        <div class="buddy-spec-grid">
+          ${expressions.map(e=>`<div class="card tint buddy-expr-card"><div class="buddy-expr-top"><span class="buddy-expr-svg">${mascot(52,e.id)}</span><div class="grow"><b class="sm">${esc(e.label)}</b><div class="sm mut">Alias: ${esc(e.alias)}</div></div></div><p class="sm" style="margin:0">${esc(e.trigger)}</p><span class="sm mut">${esc(e.status)}</span></div>`).join('')}
+        </div>
+      </div>
+      <div class="grid g2">
+        <div class="card tint stack" style="gap:6px">
+          <h4>2. Các hiệu ứng animation (${animations.length} chính)</h4>
+          <ul class="report-list">${animations.map(a=>`<li><b>${esc(a.name)}:</b> ${esc(a.detail)}</li>`).join('')}</ul>
+          <p class="sm mut" style="margin:0">Tự giảm còn 0,01ms khi bật <code>anim=off</code> hoặc <code>prefers-reduced-motion: reduce</code>.</p>
+        </div>
+        <div class="card tint stack" style="gap:6px">
+          <h4>3. Trạng thái giao diện và vận hành</h4>
+          <ul class="report-list">${uiStates.map(u=>`<li><b>${esc(u.name)}:</b> ${esc(u.detail)}</li>`).join('')}</ul>
+        </div>
+      </div>
+      <div class="stack" style="gap:8px">
+        <h4>4. 12 sự kiện học tập đã có handler (buddyEvent)</h4>
+        <div class="buddy-ev-grid">
+          ${events.map(x=>`<div class="card tint stack" style="gap:4px;padding:10px 12px"><div class="row sp"><code>${esc(x.ev)}</code><span class="sm mut">${esc(x.status)}</span></div><p class="sm" style="margin:0">${esc(x.cond)}</p></div>`).join('')}
+        </div>
+        <p class="sm mut" style="margin:0"><b>Lưu ý kiểm định (B1):</b> Ôn tập SRS khi chọn mức nhớ mờ có gọi <code>buddyEvent('curious')</code> nhưng chưa có handler riêng trong <code>buddyEvent()</code>.</p>
+      </div>
+      <div class="grid g2">
+        <div class="card tint stack" style="gap:6px">
+          <h4>5. Bốn nút hỏi nhanh khi mở chat</h4>
+          <ul class="report-list">${quickBtns.map(q=>`<li>${esc(q)}</li>`).join('')}</ul>
+        </div>
+        <div class="card tint stack" style="gap:6px">
+          <h4>6. Các tương tác hội thoại</h4>
+          <ul class="report-list">
+            <li><b>Theo ngữ cảnh đang mở:</b> Thi thử (đang khóa hoặc giải thích sau nộp), Ngữ pháp, Nghe, Đọc, Từ đang xem ở Từ điển.</li>
+            <li><b>Theo từ khóa câu hỏi:</b> Tác giả, báo cáo tiến độ, luyện nói, kế hoạch 10 phút, ôn từ vựng, thi thử, cùng kho FAQ (<code>robot-library.json</code>).</li>
+            <li><b>Chuyển tiếp mở rộng:</b> Nút <i>✨ Hỏi sâu hơn</i> / <i>✨ Hỏi Google AI</i> khi cần trợ giúp ngoài kịch bản.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid g2">
+        <div class="card tint stack" style="gap:6px">
+          <h4>7. Điều kiện tự động xuất hiện và nhắc học</h4>
+          <ul class="report-list">
+            <li><b>Khi khởi tạo (sau 1,8 giây):</b> Tự hiện bubble nhắc ôn tập nếu có từ đến hạn (<code>due &gt; 0</code>).</li>
+            <li><b>Theo dõi nhàn rỗi (110 giây):</b> Kiểm tra mỗi 15 giây; nếu chưa có thao tác mới, hiện bubble <code>playfully_grumpy</code> nhắc ôn từ đến hạn hoặc làm thêm câu hỏi.</li>
+          </ul>
+        </div>
+        <div class="card tint stack" style="gap:6px">
+          <h4>8. Điều kiện bị ẩn, tạm khóa hoặc không phát thông báo</h4>
+          <ul class="report-list">
+            <li><b>Ẩn toàn bộ:</b> Tắt Robot Buddy trong Cài đặt (<code>prefs.buddy = false</code>) hoặc đang ở <code>#/welcome</code>.</li>
+            <li><b>Tạm khóa thi:</b> Đang làm bài Thi thử (<code>active</code>/<code>paused</code> ở bước trả lời hoặc tóm tắt).</li>
+            <li><b>Không hiện bubble:</b> Trên tuyến <code>#/mocktest</code> (<code>mockFocus</code>), khung chat đang mở, màn hình nhỏ hơn <code>600×520px</code> (mobile ẩn hoàn toàn qua CSS), hoặc vị trí bubble đè lên nút/câu hỏi chính.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </details>`;
+}
