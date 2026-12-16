@@ -14,6 +14,24 @@ export const loading=m=>`<div class="empty card" role="status"><span class="sk" 
 export const badData=(t,m)=>`<div class="empty card" role="alert"><span class="ico" style="background:#fde9e7;color:var(--err)">${icon('info',18)}</span><b>${esc(t)}</b><p class="mut sm wrap">${esc(m)}</p><button class="btn" data-act="retry">Thử lại</button></div>`;
 export const lnk=(r,t,c='')=>`<a class="btn ${c}" href="#/${r}">${esc(t)}</a>`;
 
+export function isValidPerm(perm, n){
+  if(!Array.isArray(perm)||perm.length!==n||n<0)return false;
+  const seen=new Set();
+  for(const v of perm){
+    if(!Number.isInteger(v)||v<0||v>=n||seen.has(v))return false;
+    seen.add(v);
+  }
+  return seen.size===n;
+}
+export function randomPerm(n){
+  const arr=Array.from({length:n},(_,i)=>i);
+  for(let i=n-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    const t=arr[i];arr[i]=arr[j];arr[j]=t;
+  }
+  return arr;
+}
+
 let tok=0,activeSeq=null,speechPauseTimer=null;
 export function speakWord(text,rate=1,{onDone,onErr,lang='en-US'}={}){
   const cur=++tok;
@@ -451,7 +469,8 @@ export function buildListeningAudioParts(it, opts={}){
     });
     const q0=(it.questions||[])[0];
     const ch=q0?.choices||[];
-    const perm=ch.map((_,i)=>i);
+    const rawPerm=Array.isArray(opts.perm)?opts.perm:opts.perms?.[0];
+    const perm=isValidPerm(rawPerm,ch.length)?rawPerm:ch.map((_,i)=>i);
     perm.forEach((oi,di)=>{
       const ctxt=String(ch[oi]||'').trim(),ltr='ABC'[di]||String(di+1);
       if(ctxt){
@@ -517,10 +536,18 @@ export function formatExplanationHtml(q, opts={}){
   if(rawExp&&isShuffled){
     const ltrMap={};
     perm.forEach((oi,di)=>{ltrMap['ABCD'[oi]]='ABCD'[di]});
-    rawExp=rawExp
-      .replace(/^([A-D])([\.:]\s)/gm,(_,l,sep)=>(ltrMap[l]||l)+sep)
-      .replace(/\b(Đáp án|đáp án|lựa chọn|phương án)\s+([A-D])\b/g,(_,pre,l)=>`${pre} ${ltrMap[l]||l}`)
-      .replace(/\(([A-D])\)/g,(_,l)=>`(${ltrMap[l]||l})`);
+    const quotes=[];
+    rawExp=rawExp.replace(/(['"“])(?:[A-D]\s+(?:or|và)\s+[A-D])\1/gi,m=>{quotes.push(m);return `\uE020${quotes.length-1}\uE021`});
+    const singlePassRe=/^([A-D])([\.:]\s)|(?<![\p{L}\p{N}_])(Đáp án|đáp án|Lựa chọn|lựa chọn|Phương án|phương án|Câu|câu)\s+([A-D])(?![\p{L}\p{N}_])|\(([A-D])\)|(?<![\p{L}\p{N}_])([A-D])(\s+(?:và|hoặc)\s+)([A-D])(?![\p{L}\p{N}_])|(?<=^|[\s;,.])([A-D])(?=[\.:]\s|\s+(?:và|hoặc|nói|trả lời|là|nhắc|đề cập|xác nhận|chỉ|giải thích|sai|đúng|lặp|dùng|nêu|không|đáp|bị|nêu rõ)\b)/gmu;
+    rawExp=rawExp.replace(singlePassRe,(m,s1,s1p,k2,l2,p3,a4,sep4,b4,st5)=>{
+      if(s1)return (ltrMap[s1]||s1)+s1p;
+      if(l2)return `${k2} ${ltrMap[l2]||l2}`;
+      if(p3)return `(${ltrMap[p3]||p3})`;
+      if(a4)return `${ltrMap[a4]||a4}${sep4}${ltrMap[b4]||b4}`;
+      if(st5)return ltrMap[st5]||st5;
+      return m;
+    });
+    if(quotes.length)rawExp=rawExp.replace(/\uE020(\d+)\uE021/g,(_,i)=>quotes[+i]??'');
     const expLines=rawExp.split(/\n+/);
     const optRows=expLines.filter(p=>/^[A-D][\.:]\s/.test(p)).sort((a,b)=>a[0].localeCompare(b[0]));
     if(optRows.length>=2){

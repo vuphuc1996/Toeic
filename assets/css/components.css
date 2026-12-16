@@ -185,8 +185,11 @@ dialog.drawer.closing{transform:translateX(-16px)}
 
 /* Topic badges, QMap review colors, Grammar multi-color highlights, Profile & Buddy 2.0 */
 .badge.topic-tag{background:var(--soft);color:var(--blue);font-weight:700;letter-spacing:.03em}
-.qmap .chip.ok{background:var(--ok-bg);border-color:var(--ok);color:var(--ok);font-weight:700}
-.qmap .chip.bad{background:var(--err-bg);border-color:var(--err);color:var(--err);font-weight:700}
+.qmap .chip.ok,.chip.ok,.chip.ok[aria-pressed=true]{background:var(--ok-bg);border-color:var(--ok);color:var(--ok);font-weight:700}
+.qmap .chip.bad,.chip.bad,.chip.bad[aria-pressed=true]{background:var(--err-bg);border-color:var(--err);color:var(--err);font-weight:700}
+.chip.ok::before{content:"✓ "}
+.chip.bad::before,.chip.bad[aria-pressed=true]::before{content:"✕ "}
+.qmap .chip.ok::before,.qmap .chip.bad::before{content:""}
 .qmap .chip[aria-pressed=true].ok,.qmap .chip[aria-pressed=true].bad{box-shadow:0 0 0 2px var(--blue)}
 
 .hl-legend{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}

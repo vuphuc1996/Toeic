@@ -1,0 +1,140 @@
+{
+  "reportVersion": "1.0",
+  "phase": "P0-P2",
+  "project": "TOEIC Dictionary & Workspace (v2.96.18)",
+  "sourceVerification": {
+    "workingCopyPath": "/app/applet",
+    "localDotGitPresent": false,
+    "localGitVerificationStatus": "NOT_VERIFIED_NO_DOT_GIT",
+    "remoteReference": {
+      "repository": "vuphuc1996/Toeic",
+      "branch": "candidate",
+      "remoteHead": "22a21ce67def78e926033ca924c6b0166b1eeb97",
+      "parentCommit": "a6a15bf600e04faefc8de956094081f85d358056"
+    },
+    "dataDirectoryUnchanged": true,
+    "dataJsonCountValidated": 89,
+    "sourceTreeSha256AppAndData": "fe87d68bcb1720cfbd4f01d5dd1591b65a8d71430bc1af4ad6051d8c3286bd6b"
+  },
+  "tasks": [
+    {
+      "id": "P0",
+      "title": "Listening Part 2 Runtime Answer Shuffle & Audio/Explanation Remapping",
+      "status": "FIXED_AND_TESTED",
+      "modifiedFiles": [
+        "assets/js/modules/shared.js",
+        "assets/js/modules/learn.js",
+        "assets/js/ui/buddy.js",
+        "assets/js/modules/content.js",
+        "assets/js/modules/screens.js"
+      ],
+      "testSuite": "qa/test_p0.mjs",
+      "passedChecks": 10,
+      "report": "docs/reports/P0_LISTENING_PART2_SHUFFLE_FIX_REPORT.md",
+      "notes": "Part 1 remains intentionally unshuffled; Part 2 shuffled & persisted in #/listening and #/mocktest; Vietnamese Unicode word-boundary fix in formatExplanationHtml."
+    },
+    {
+      "id": "P1-A",
+      "title": "DATA_STATS Resilience & Honest Per-Source Error/Cache States on #/data",
+      "status": "FIXED_AND_TESTED",
+      "modifiedFiles": [
+        "assets/js/data/loader.js",
+        "assets/js/modules/screens.js",
+        "sw.js"
+      ],
+      "testSuite": "qa/test_p1a.mjs",
+      "passedChecks": 8,
+      "report": "docs/reports/P1_DATA_STATS_RESILIENCE_REPORT.md",
+      "notes": "Removed hardcoded numeric fallbacks; added per-source status (idle/loading/loaded/cache/error/unknown), retry/refresh actions, offline notice, and bumped sw.js CACHE_VERSION to r9."
+    },
+    {
+      "id": "P1-B",
+      "title": "Grammar Quiz Full 5-Question Visibility, Feedback Chips & Explanations on #/grammar",
+      "status": "FIXED_AND_TESTED",
+      "modifiedFiles": [
+        "assets/js/modules/content.js",
+        "assets/css/components.css"
+      ],
+      "testSuite": "qa/test_p1b.mjs",
+      "passedChecks": 8,
+      "report": "docs/reports/P1_GRAMMAR_UX_FIX_REPORT.md",
+      "notes": "Removed .slice(0,3) hiding 308 Q4-Q5 items; added .chip.ok/.chip.bad CSS; post-answer feedback & real q.explanation rendering without fabricating missing explanations."
+    },
+    {
+      "id": "P1-C",
+      "title": "Editorial Review of 351 Grammar Rewrite Proposals Across 71 Lessons (6 Batches)",
+      "status": "REVIEW_COMPLETED_NO_SOURCE_CHANGE",
+      "subStatus": "PROPOSED_ONLY",
+      "metrics": {
+        "totalGrammarLessons": 154,
+        "totalGrammarQuestions": 770,
+        "proposedRewritesReviewed": 351,
+        "affectedLessons": 71,
+        "batchesCount": 6,
+        "currentDuplicateExactCount": 351,
+        "proposedDistinctLearningObjectiveCount": 342,
+        "proposedNeedsEditorialReviewCount": 9,
+        "untouchedQuestionsCrossChecked": 419,
+        "untouchedNearDuplicatePairs": 1
+      },
+      "flaggedProposalIds": [
+        "present-perfect-q2",
+        "conditionals-q3",
+        "toeic-prep-time-by-until-within-q2 (missing id)",
+        "batch025-articles-institutional-nouns-toeic-q1",
+        "gerund-infinitive-business-verbs-toeic-q3",
+        "batch025-parallel-structure-toeic-q3",
+        "batch025-parallel-structure-toeic-q5",
+        "sentence-svo-q4",
+        "batch026-conditionals-toeic-q1"
+      ],
+      "report": "docs/reports/P1_GRAMMAR_351_EDITORIAL_REVIEW.md"
+    },
+    {
+      "id": "P2-A",
+      "title": "Editorial Review of 5 Part 5 Near-Duplicate Pairs",
+      "status": "REVIEW_COMPLETED_NO_SOURCE_CHANGE",
+      "subStatus": "PROPOSED_ONLY",
+      "pairs": [
+        { "ids": ["p5-sc-533", "p5-sc-671"], "classification": "near_duplicate_same_objective", "recommendedKeep": "p5-sc-533", "recommendedAction": "archive or rewrite p5-sc-671" },
+        { "ids": ["p5-sc-185", "p5-new-571"], "classification": "near_duplicate_same_objective", "recommendedKeep": "p5-sc-185", "recommendedAction": "archive or rewrite p5-new-571; update p5-sc-185 topic to ESG" },
+        { "ids": ["p5-sc-216", "p5-sc-766"], "classification": "near_duplicate_same_objective", "recommendedKeep": "p5-sc-216", "recommendedAction": "archive or rewrite p5-sc-766 to test such...that" },
+        { "ids": ["p5-sc-400", "p5-new-160"], "classification": "exact_duplicate", "recommendedKeep": "p5-sc-400", "recommendedAction": "archive or rewrite p5-new-160 to test until" },
+        { "ids": ["p5-sc-480", "p5-sc-705"], "classification": "exact_duplicate", "recommendedKeep": "p5-sc-480", "recommendedAction": "archive or rewrite p5-sc-705 to test benchmark" }
+      ],
+      "report": "docs/reports/P2_PART5_NEAR_DUP_REVIEW.md"
+    },
+    {
+      "id": "P2-B",
+      "title": "Editorial Status & Mock Eligibility Inventory Across All 89 Data JSON Files",
+      "status": "REVIEW_COMPLETED_NO_SOURCE_CHANGE",
+      "subStatus": "PROPOSED_ONLY",
+      "inventory": {
+        "listening": { "total": 337, "activeMissingStatus": 243, "reservePending": 94, "activeQuestionsMockEligible": 499, "activeQuestionsMockFalse": 13 },
+        "reading": { "total": 162, "activeApproved": 77, "activeVerified": 12, "activeInternalReviewed": 10, "activeMissingStatus": 28, "activeMissingStatusBreakdown": { "Part 6": 4, "Part 7": 24 }, "reservePending": 22, "archivedReadingPart5": 13 },
+        "part5": { "total": 4003, "approved": 3389, "verified": 508, "archivedDuplicate": 106 },
+        "vocabularyAZ": { "total": 2384, "approved": 267, "missingStatus": 2117, "batchArchiveFiles": 39 },
+        "grammar": { "total": 154, "questionsTotal": 770, "missingStatus": 154 },
+        "academicC1C2": { "total": 720, "missingStatus": 720 },
+        "relatedTerms": { "total": 2422, "missingStatus": 2422 },
+        "speaking": { "total": 17, "missingStatus": 17 },
+        "writing": { "total": 140, "missingStatus": 140 },
+        "verbs": { "total": 150, "missingStatus": 150 },
+        "learningPathFoundationExtended": { "total": 13, "pendingIndependentReview": 13 }
+      },
+      "report": "docs/reports/P2_EDITORIAL_STATUS_AUDIT.md"
+    },
+    {
+      "id": "DEFERRED-DATA-APPLY",
+      "title": "Apply Approved P1-C / P2-A / P2-B Data Updates & Normalize 49 Prompt-Only Grammar Lessons",
+      "status": "STILL_OPEN",
+      "notes": "Deferred per strict constraint forbidding edits to data/** without separate editorial sign-off."
+    }
+  ],
+  "gitOperations": {
+    "committed": false,
+    "pushed": false,
+    "deployed": false,
+    "mainTouched": false
+  }
+}

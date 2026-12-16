@@ -6,7 +6,7 @@ import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
 import {grammarLessons,listeningLibrary,readingLibraryActive,irregularVerbs,speakingBank,writingPrompts,placementDiagnostic,loadJSON} from '../data/loader.js';
 import {writeProgress,stats} from '../data/progress.js';
-import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel,isValidPerm,randomPerm} from './shared.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {getSession,setSession,states} from './sessions.js';
 import {ctx,redraw} from './screens.js';
@@ -244,9 +244,58 @@ let cats=null;
 const GCAT={SENTENCE:'Câu',VERB:'Động từ',TENSE:'Thì',CLAUSE:'Mệnh đề',MODIFIER:'Từ bổ nghĩa',WORD:'Từ loại',OTHER:'Khác'};
 const GCAT_REV=Object.fromEntries(Object.entries(GCAT).map(([k,v])=>[v,k]));
 
+const LISTENING_PARTS=['Part 1','Part 2','Part 3','Part 4'];
+function listeningSessionObj(create=false){
+  let s=getSession('listening');
+  if(!s&&!create)return null;
+  if(!s||typeof s!=='object')s={state:states.ACTIVE,part:L.part,todo:L.todo,idx:L.idx,qi:L.qi,rate:L.rate,directions:L.directions,viewTab:L.viewTab,p2Perms:{},answeredByItem:{},confirmedByItem:{}};
+  if(!s.p2Perms||typeof s.p2Perms!=='object'||Array.isArray(s.p2Perms))s.p2Perms={};
+  if(!s.answeredByItem||typeof s.answeredByItem!=='object'||Array.isArray(s.answeredByItem))s.answeredByItem={};
+  if(!s.confirmedByItem||typeof s.confirmedByItem!=='object'||Array.isArray(s.confirmedByItem))s.confirmedByItem={};
+  return s;
+}
+function syncListeningSession(extra={}){
+  const curIt=currentListening();
+  const s=listeningSessionObj(true);
+  s.part=L.part;
+  s.todo=L.todo;
+  s.idx=L.idx;
+  s.qi=L.qi;
+  s.rate=L.rate;
+  s.directions=L.directions;
+  s.viewTab=L.viewTab;
+  if(curIt?.id){
+    s.itemId=curIt.id;
+    if(Object.keys(L.answered||{}).length)s.answeredByItem[curIt.id]={...L.answered};
+    else delete s.answeredByItem[curIt.id];
+    if(L.confirmed)s.confirmedByItem[curIt.id]=true;
+    else delete s.confirmedByItem[curIt.id];
+  }
+  Object.assign(s,extra);
+  setSession('listening',s);
+  return s;
+}
+function restoreItemStateFromSession(it){
+  const s=listeningSessionObj(false);
+  if(!it||!s){L.answered={};L.confirmed=false;return}
+  const rawAns=s.answeredByItem?.[it.id];
+  L.answered=(rawAns&&typeof rawAns==='object'&&!Array.isArray(rawAns))?{...rawAns}:{};
+  L.confirmed=!!s.confirmedByItem?.[it.id];
+}
 function listeningChoicePerm(it, qi){
   const ch=it?.questions?.[qi]?.choices||[];
-  if(!it||it.part==='Part 1'||it.part==='Part 2')return ch.map((_,i)=>i);
+  if(!it||it.part==='Part 1')return ch.map((_,i)=>i);
+  if(it.part==='Part 2'){
+    if(ch.length<2)return ch.map((_,i)=>i);
+    const key='L:'+it.id+':'+qi;
+    const s=listeningSessionObj(true);
+    if(isValidPerm(s.p2Perms[key],ch.length))return s.p2Perms[key];
+    const perm=randomPerm(ch.length);
+    s.p2Perms[key]=perm;
+    if(!s.state)s.state=states.ACTIVE;
+    setSession('listening',s);
+    return perm;
+  }
   return displayPerm('L:'+it.id+':'+qi,ch.length);
 }
 function displayPerm(key, n){
@@ -310,14 +359,33 @@ function renderVerbsList(){
   return `<ul class="list">${vs.map(v=>`<li><button class="item" data-act="speak" data-arg="${esc((v.base||v.v1||'')+', '+(v.past||v.v2||'')+', '+(v.participle||v.v3||''))}"><span class="grow wrap"><b>${esc(v.base||v.v1||'')} · ${esc(v.past||v.v2||'')} · ${esc(v.participle||v.v3||'')}</b><small>${esc(v.meaning_vi||v.meaning||'')}</small></span>${icon('lis',16,'currentColor')}</button></li>`).join('')}</ul>`;
 }
 
+function grammarLessonQuestions(l){
+  return (l?.questions||l?.exercises||[]).filter(q=>q&&typeof q==='object'&&Array.isArray(q.choices)&&q.choices.length>0);
+}
 function renderGrammarQuiz(l){
-  const shown=(l.questions||l.exercises||[]).slice(0,3);
+  const shown=grammarLessonQuestions(l);
   if(!shown.length)return '';
   const ansCnt=shown.filter((q,qi)=>G.ans[l.id+':'+qi]!==undefined).length;
-  return `<div id="gram-quiz" class="stack" style="gap:8px"><div class="row sp"><h3>Bài tập nhanh (${shown.length} câu)</h3><span class="sm mut">Đã trả lời ${ansCnt}/${shown.length} câu</span></div>${shown.map((q,qi)=>{const picked=G.ans[l.id+':'+qi],ch=q.choices||[],perm=displayPerm('G:'+l.id+':'+qi,ch.length);return `<div class="card tint stack" style="gap:6px"><b class="sm">${esc(q.question||q.sentence||q.prompt||'')}</b><div class="chips">${perm.map((oi,di)=>`<button class="chip ${picked!==undefined?(oi===q.answerIndex?'done':picked===oi?'mk':''):''}" data-act="gans" data-arg="${esc(l.id)}:${qi}:${oi}" aria-pressed="${picked===oi}">${'ABCD'[di]}. ${esc(ch[oi])}</button>`).join('')}</div></div>`}).join('')}</div>`;
+  const rightCnt=shown.filter((q,qi)=>G.ans[l.id+':'+qi]===q.answerIndex).length;
+  return `<div id="gram-quiz" class="stack" style="gap:10px"><div class="row sp"><h3>Bài tập nhanh (${shown.length} câu)</h3><span class="sm mut">Đã trả lời ${ansCnt}/${shown.length} câu${ansCnt>0?` · Đúng ${rightCnt}/${ansCnt}`:''}</span></div>${shown.map((q,qi)=>{
+    const picked=G.ans[l.id+':'+qi];
+    const answered=picked!==undefined;
+    const isOk=answered&&picked===q.answerIndex;
+    const ch=q.choices||[];
+    const perm=displayPerm('G:'+l.id+':'+qi,ch.length);
+    const stem=q.question||q.sentence||q.prompt||'';
+    const expText=String(q.explanation||'').trim();
+    return `<div class="card tint stack" data-gram-q="${qi}" style="gap:8px">
+      <div class="row sp" style="align-items:flex-start"><b class="sm grow wrap">Câu ${qi+1}: ${esc(stem)}</b>${answered?`<span class="badge ${isOk?'badge-ok':'badge-err'}">${isOk?'✓ Đúng':'✕ Sai'}</span>`:''}</div>
+      <div class="chips wrap-chips">${perm.map((oi,di)=>{
+        const cls=answered?(oi===q.answerIndex?'ok':(picked===oi?'bad':'')):'';
+        return `<button class="chip ${cls}" data-act="gans" data-arg="${esc(l.id)}:${qi}:${oi}" aria-pressed="${picked===oi}">${'ABCD'[di]||di+1}. ${esc(ch[oi])}</button>`;
+      }).join('')}</div>
+      ${answered&&expText?`<div class="sm mut wrap" data-gram-exp="${qi}" style="line-height:1.55;border-top:1px solid #d5e2f9;padding-top:6px"><b style="color:var(--ink)">Giải thích:</b> ${hlText(expText)}</div>`:''}
+    </div>`;
+  }).join('')}</div>`;
 }
 function grammarCard(l){
-  const qs=l.questions||l.exercises||[];
   const st=lessonStatus(ctx.progress?.grammar,ctx.progress?.grammarScore,l.id);
   return `<article class="card stack" ${st.attr}><div class="row sp"><span class="badge">${esc(GCAT[l.category]||l.category||'')} · ${esc(l.level||'')}</span>${st.badge}</div><h2 class="wrap">${esc(l.title)}</h2>
   <p class="mut wrap">${esc(l.summary||'')}</p>
@@ -340,7 +408,7 @@ function openGrammarModal(id){
     if(act==='gans'){
       const [lid,qi,ci]=String(arg).split(':');
       G.ans[lid+':'+qi]=Number(ci);
-      const q=l?.questions?.[+qi]||l?.exercises?.[+qi];
+      const q=grammarLessonQuestions(l)[+qi];
       if(q&&typeof q.answerIndex==='number')buddyEvent(Number(ci)===q.answerIndex?'right':'wrong');
       const box=dlg.querySelector('#gram-quiz');
       if(box){box.outerHTML=renderGrammarQuiz(l);dlg.querySelector(`[data-act="gans"][data-arg="${CSS.escape(arg)}"]`)?.focus?.({preventScroll:true})}
@@ -372,7 +440,7 @@ export function grammarAns(arg){
   const [id,qi,ci]=String(arg).split(':');
   G.ans[id+':'+qi]=Number(ci);
   const l=G.lessons.find(x=>x.id===id);
-  const q=(l?.questions||l?.exercises||[])[+qi];
+  const q=grammarLessonQuestions(l)[+qi];
   if(q&&typeof q.answerIndex==='number')buddyEvent(Number(ci)===q.answerIndex?'right':'wrong');
   const box=ctx.view?.querySelector('#gram-quiz');
   if(box&&l&&ctx.cur==='grammar'){box.outerHTML=renderGrammarQuiz(l);const btn=ctx.view?.querySelector(`[data-act="gans"][data-arg="${CSS.escape(arg)}"]`);btn?.focus?.({preventScroll:true});return}redraw();
@@ -381,7 +449,7 @@ export function grammarDone(){
   const id=G.sel;
   if(!id)return null;
   const l=G.lessons.find(x=>x.id===id);
-  const qs=(l?.questions||l?.exercises||[]).slice(0,3);
+  const qs=grammarLessonQuestions(l);
   ctx.progress.grammar=ctx.progress.grammar||{};
   ctx.progress.grammar[id]=Date.now();
   ctx.progress.grammarScore=ctx.progress.grammarScore||{};
@@ -412,7 +480,44 @@ function pairTranscriptTranslations(segs, trans){
 }
 export async function listeningLoad(){
   L.ready=false;L.err=null;
-  try{L.items=(await listeningLibrary()).filter(x=>x?.editorialStatus!=='reserve-pending-independent-review');L.ready=true}catch(e){L.err=String(e?.message||e);L.ready=false}
+  try{
+    L.items=(await listeningLibrary()).filter(x=>x?.editorialStatus!=='reserve-pending-independent-review');
+    const s=listeningSessionObj(false);
+    if(s){
+      if(LISTENING_PARTS.includes(s.part))L.part=s.part;
+      if(['Tất cả','Chưa làm'].includes(s.todo))L.todo=s.todo;
+      if(typeof s.rate==='number'&&Number.isFinite(s.rate))L.rate=s.rate;
+      if(typeof s.directions==='boolean')L.directions=s.directions;
+      if(s.viewTab==='player'||s.viewTab==='questions')L.viewTab=s.viewTab;
+      const items=listeningFiltered();
+      let foundIdx=s.itemId?items.findIndex(x=>x.id===s.itemId):-1;
+      if(foundIdx<0&&typeof s.idx==='number'&&Number.isFinite(s.idx))foundIdx=Math.min(Math.max(0,s.idx),Math.max(0,items.length-1));
+      L.idx=Math.max(0,foundIdx);
+      const curIt=items[L.idx];
+      if(curIt){
+        L.qi=Math.min(Math.max(0,Number(s.qi||0)),Math.max(0,(curIt.questions?.length||1)-1));
+        if(!s.answeredByItem?.[curIt.id]&&s.answered&&typeof s.answered==='object'&&(!s.itemId||s.itemId===curIt.id)){
+          s.answeredByItem[curIt.id]={...s.answered};
+        }
+        if(!s.confirmedByItem?.[curIt.id]&&s.confirmed&&(!s.itemId||s.itemId===curIt.id)){
+          s.confirmedByItem[curIt.id]=true;
+        }
+        restoreItemStateFromSession(curIt);
+        if(curIt.part==='Part 2'){
+          let changed=false;
+          (curIt.questions||[]).forEach((q,qi)=>{
+            const key='L:'+curIt.id+':'+qi,ch=q?.choices||[];
+            if(ch.length>=2&&!isValidPerm(s.p2Perms[key],ch.length)){
+              s.p2Perms[key]=randomPerm(ch.length);
+              changed=true;
+            }
+          });
+          if(changed)setSession('listening',s);
+        }
+      }
+    }
+    L.ready=true;
+  }catch(e){L.err=String(e?.message||e);L.ready=false}
 }
 const IMG={'part1-airport-suitcase':'assets/listening/part1-airport-suitcase.jpg','part1-construction-plans':'assets/listening/part1-construction-plans.jpg','part1-laboratory-bench':'assets/listening/part1-laboratory-bench.jpg','part1-meeting-documents':'assets/listening/part1-meeting-documents.jpg','part1-office-cleaning':'assets/listening/part1-office-cleaning.jpg','part1-photocopier':'assets/listening/part1-photocopier.jpg','part1-presentation-room':'assets/listening/part1-presentation-room.jpg','part1-reception-plant':'assets/listening/part1-reception-plant.jpg','part1-restaurant-setting':'assets/listening/part1-restaurant-setting.jpg','part1-supermarket-shelf':'assets/listening/part1-supermarket-shelf.jpg','part1-technician-inspection':'assets/listening/part1-technician-inspection.jpg','part1-warehouse-box':'assets/listening/part1-warehouse-box.jpg'};
 const listeningFiltered=()=>(L.items||[]).filter(x=>x.part===L.part&&(L.todo!=='Chưa làm'||!ctx.progress?.listeningDone?.[x.id]));
@@ -448,24 +553,26 @@ reg('listening',{title:'Nghe hiểu',render:()=>{
 }});
 function listeningQ(it){
   const qs=it.questions||[];if(!qs.length)return '';
-  const q=qs[Math.min(L.qi,qs.length-1)],rev=L.confirmed,st=lessonStatus(ctx.progress?.listeningDone,ctx.progress?.listeningScore,it.id);
+  const qi=Math.min(L.qi,qs.length-1);
+  const q=qs[qi],rev=L.confirmed,st=lessonStatus(ctx.progress?.listeningDone,ctx.progress?.listeningScore,it.id);
   const ansCount=qs.filter((_,i)=>L.answered[i]!==undefined).length;
   const isP1=it.part==='Part 1',isP2=it.part==='Part 2',segs=it.segments||[],transList=pairTranscriptTranslations(segs,it.transcriptTranslation);
-  const choiceHtml=(o,i)=>{
-    if(!rev&&(isP1||isP2))return `Nghe câu ${'ABCD'[i]||i+1} trong audio`;
-    if(rev&&isP1&&segs[i]?.text){
-      const vi=transList[i]?transList[i].replace(/^[A-D]\.\s*/,''):'';
-      return `${esc(segs[i].text)}${vi?`<small class="mut" style="display:block;font-weight:400">${esc(vi)}</small>`:''}`;
+  const lperm=listeningChoicePerm(it,qi);
+  const choiceHtml=(o,oi,di)=>{
+    if(!rev&&(isP1||isP2))return `Nghe câu ${'ABCD'[di]||di+1} trong audio`;
+    if(rev&&isP1&&segs[oi]?.text){
+      const vi=transList[oi]?transList[oi].replace(/^[A-D]\.\s*/,''):'';
+      return `${esc(segs[oi].text)}${vi?`<small class="mut" style="display:block;font-weight:400">${esc(vi)}</small>`:''}`;
     }
     return esc(o);
   };
-  return `<section id="lis-q" class="card stack" ${st.attr} aria-label="Câu hỏi"><div class="chips">${qs.map((_,i)=>`<button class="chip ${L.answered[i]!==undefined?'done':''}" data-act="lqi" data-arg="${i}" aria-pressed="${i===L.qi}">Câu ${i+1}${L.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
+  return `<section id="lis-q" class="card stack" ${st.attr} aria-label="Câu hỏi"><div class="chips">${qs.map((_,i)=>`<button class="chip ${L.answered[i]!==undefined?'done':''}" data-act="lqi" data-arg="${i}" aria-pressed="${i===qi}">Câu ${i+1}${L.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
   <h3 class="wrap">${esc(q.question)}</h3>
-  ${(()=>{const lperm=listeningChoicePerm(it,L.qi);return lperm.map((oi,di)=>{const o=q.choices[oi];return rev
-    ?`<button class="opt ${oi===q.answerIndex?'ok':oi===L.answered[L.qi]?'bad':''}" disabled><b>${'ABCD'[di]}</b><span class="wrap">${choiceHtml(o,oi)}${oi===q.answerIndex?' <span class="hl-ok">✓ Đáp án đúng</span>':oi===L.answered[L.qi]?' <span class="hl-cue">✕ Bạn chọn</span>':''}</span></button>`
-    :`<button class="opt ${L.answered[L.qi]===oi?'sel':''}" data-act="lans" data-arg="${oi}" aria-pressed="${L.answered[L.qi]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${choiceHtml(o,oi)}</span></button>`}).join('')})()}
-  ${rev?`<div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(q,{segs,transList,isPart1:isP1,perm:listeningChoicePerm(it,L.qi),userChoice:L.answered[L.qi],hlFn:hlText})}</div>`:''}
-  <div class="row">${rev?'':`<button class="btn p" data-act="lconfirm" ${ansCount?'':'disabled'}>Nộp bài (${ansCount}/${qs.length} câu)</button>`}<button class="btn" data-act="lnqi" ${L.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
+  ${lperm.map((oi,di)=>{const o=q.choices[oi];return rev
+    ?`<button class="opt ${oi===q.answerIndex?'ok':oi===L.answered[qi]?'bad':''}" disabled><b>${'ABCD'[di]}</b><span class="wrap">${choiceHtml(o,oi,di)}${oi===q.answerIndex?' <span class="hl-ok">✓ Đáp án đúng</span>':oi===L.answered[qi]?' <span class="hl-cue">✕ Bạn chọn</span>':''}</span></button>`
+    :`<button class="opt ${L.answered[qi]===oi?'sel':''}" data-act="lans" data-arg="${oi}" aria-pressed="${L.answered[qi]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${choiceHtml(o,oi,di)}</span></button>`}).join('')}
+  ${rev?`<div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(q,{segs,transList,isPart1:isP1,perm:lperm,userChoice:L.answered[qi],hlFn:hlText})}</div>`:''}
+  <div class="row">${rev?`<button class="btn" data-act="lretry">Làm lại</button>`:`<button class="btn p" data-act="lconfirm" ${ansCount?'':'disabled'}>Nộp bài (${ansCount}/${qs.length} câu)</button>`}<button class="btn" data-act="lnqi" ${qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
   <p class="sm mut">Đáp án, transcript và giải thích chỉ mở sau khi nộp toàn bộ bài nghe.</p></section>`;
 }
 function currentListening(){return listeningFiltered()[L.idx]}
@@ -482,29 +589,30 @@ function listeningQueue(parts){
 function listeningReadOne(text,lang='en-US'){stopListeningAudio();redraw();if(text)speakWord(text,L.rate,{lang})}
 export function listeningPlay(){
  const it=currentListening();if(!it)return;
- if(L.playing||L.paused){stopListeningAudio();redraw();return}
+ if(L.playing||L.paused){stopListeningAudio();syncListeningSession({state:states.ACTIVE});redraw();return}
+ syncListeningSession({state:states.ACTIVE});
  buddyEvent('listening_play');
  listeningQueue(buildListeningAudioParts(it,{includeDirections:L.directions,includeExample:true,includeQuestions:true,perms:(it.questions||[]).map((_,qi)=>listeningChoicePerm(it,qi))}));
 }
 export function listeningPause(){
- if(L.paused){if(resumeSpeak()){L.paused=false;L.playing=true;buddyEvent('listening_play');redraw()}return}
- if(L.playing&&pauseSpeak()){L.paused=true;L.playing=false;redraw()}
+ if(L.paused){if(resumeSpeak()){L.paused=false;L.playing=true;syncListeningSession({state:states.ACTIVE});buddyEvent('listening_play');redraw()}return}
+ if(L.playing&&pauseSpeak()){L.paused=true;L.playing=false;syncListeningSession({state:states.PAUSED});redraw()}
 }
-export function listeningDir(){L.directions=!L.directions;redraw()}
+export function listeningDir(){L.directions=!L.directions;syncListeningSession();redraw()}
 export function listeningReplay(){stopListeningAudio();listeningPlay()}
 export function listeningSpeakTitle(){const it=currentListening();if(!it||(it.part==='Part 1'&&!L.confirmed&&!ctx.progress?.listeningDone?.[it.id]))return;listeningReadOne(it.title)}
 export function listeningSpeakSegment(i){const t=currentListening()?.segments?.[+i]?.text;if(t){buddyEvent('listening_play');listeningQueue([{text:t}])}}
 export function listeningSpeakQuestion(){listeningReadOne(currentListening()?.questions?.[L.qi]?.question)}
 export function listeningSpeakChoice(i){const it=currentListening(),perm=listeningChoicePerm(it,L.qi),oi=+i,di=perm.indexOf(oi),ltr=String.fromCharCode(65+(di>=0?di:oi)),t=it?.questions?.[L.qi]?.choices?.[oi];listeningReadOne(t?('Option '+ltr+'. '+t):'')}
 export function listeningSpeakExplanation(){listeningReadOne(currentListening()?.questions?.[L.qi]?.explanation,'vi-VN')}
-export function listeningTodo(v){stopListeningAudio();L.todo=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
-export function listeningPart(v){stopListeningAudio();L.part=v;L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
-export function listeningJump(i){stopListeningAudio();L.idx=Math.max(0,+i||0);L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
-export function listeningNav(d){stopListeningAudio();L.idx+=d;L.qi=0;L.answered={};L.confirmed=false;L.viewTab='player';redraw()}
-export function listeningRate(v){const next=parseFloat(v);if(L.rate!==next){L.rate=next;if(L.playing||L.paused)stopListeningAudio()}redraw()}
-export function listeningTab(v){L.viewTab=v.includes('Câu hỏi')?'questions':'player';redraw()}
-export function listeningAns(a){L.answered[L.qi]=+a;const el=ctx.view?.querySelector('#lis-q');const it=currentListening();if(el&&it&&ctx.cur==='listening'){el.outerHTML=listeningQ(it);ctx.view?.querySelector(`[data-act="lans"][data-arg="${CSS.escape(String(a))}"]`)?.focus?.({preventScroll:true});return}redraw()}
-export function listeningQi(i){L.qi=+i;const el=ctx.view?.querySelector('#lis-q');const it=currentListening();if(el&&it&&ctx.cur==='listening'){el.outerHTML=listeningQ(it);ctx.view?.querySelector(`[data-act="lqi"][data-arg="${CSS.escape(String(i))}"]`)?.focus?.({preventScroll:true});return}redraw()}
+export function listeningTodo(v){stopListeningAudio();L.todo=v;L.idx=0;L.qi=0;L.viewTab='player';restoreItemStateFromSession(currentListening());syncListeningSession({state:states.ACTIVE});redraw()}
+export function listeningPart(v){stopListeningAudio();L.part=v;L.idx=0;L.qi=0;L.viewTab='player';restoreItemStateFromSession(currentListening());syncListeningSession({state:states.ACTIVE});redraw()}
+export function listeningJump(i){stopListeningAudio();const items=listeningFiltered();L.idx=Math.min(Math.max(0,+i||0),Math.max(0,items.length-1));L.qi=0;L.viewTab='player';restoreItemStateFromSession(currentListening());syncListeningSession({state:states.ACTIVE});redraw()}
+export function listeningNav(d){stopListeningAudio();const items=listeningFiltered();L.idx=Math.min(Math.max(0,L.idx+d),Math.max(0,items.length-1));L.qi=0;L.viewTab='player';restoreItemStateFromSession(currentListening());syncListeningSession({state:states.ACTIVE});redraw()}
+export function listeningRate(v){const next=parseFloat(v);if(L.rate!==next){L.rate=next;if(L.playing||L.paused)stopListeningAudio();syncListeningSession()}redraw()}
+export function listeningTab(v){L.viewTab=v.includes('Câu hỏi')?'questions':'player';syncListeningSession();redraw()}
+export function listeningAns(a){L.answered[L.qi]=+a;syncListeningSession({state:states.ACTIVE});const el=ctx.view?.querySelector('#lis-q');const it=currentListening();if(el&&it&&ctx.cur==='listening'){el.outerHTML=listeningQ(it);ctx.view?.querySelector(`[data-act="lans"][data-arg="${CSS.escape(String(a))}"]`)?.focus?.({preventScroll:true});return}redraw()}
+export function listeningQi(i){L.qi=+i;syncListeningSession();const el=ctx.view?.querySelector('#lis-q');const it=currentListening();if(el&&it&&ctx.cur==='listening'){el.outerHTML=listeningQ(it);ctx.view?.querySelector(`[data-act="lqi"][data-arg="${CSS.escape(String(i))}"]`)?.focus?.({preventScroll:true});return}redraw()}
 export function listeningNextQi(){const qs=currentListening()?.questions||[];if(L.qi<qs.length-1)listeningQi(L.qi+1)}
 export async function listeningConfirm(){
   const it=currentListening();if(!it)return;
@@ -514,6 +622,7 @@ export async function listeningConfirm(){
     if(ok!=='ok')return;
   }
   L.confirmed=true;
+  syncListeningSession({state:states.COMPLETED});
   ctx.progress.listeningDone=ctx.progress.listeningDone||{};
   ctx.progress.listeningDone[it.id]=Date.now();
   ctx.progress.listeningScore=ctx.progress.listeningScore||{};
@@ -521,6 +630,21 @@ export async function listeningConfirm(){
   ctx.progress.listeningScore[it.id]=sc;
   await writeProgress(ctx.progress);
   buddyEvent('listening_done',sc);
+  redraw();
+}
+export function listeningRetry(){
+  stopListeningAudio();
+  const it=currentListening();if(!it)return;
+  const s=listeningSessionObj(true);
+  L.answered={};L.confirmed=false;L.qi=0;
+  delete s.answeredByItem[it.id];
+  delete s.confirmedByItem[it.id];
+  delete s.answered;
+  delete s.confirmed;
+  if(it.part==='Part 2'){
+    (it.questions||[]).forEach((_,qi)=>{delete s.p2Perms['L:'+it.id+':'+qi]});
+  }
+  syncListeningSession({state:states.ACTIVE});
   redraw();
 }
 export const listeningStop=()=>stopListeningAudio();
@@ -742,7 +866,9 @@ export function contentAiPayload(kind){
   if(kind==='listening'){
     const it=currentListening();if(!it)return {};
     const q=it.questions?.[L.qi];
-    return {part:it.part,title:it.title,segments:it.segments,question:q?.question,choices:q?.choices};
+    const ch=q?.choices||[];
+    const perm=listeningChoicePerm(it,L.qi);
+    return {part:it.part,title:it.title,segments:it.segments,question:q?.question,choices:perm.map(i=>ch[i]),rawChoices:ch,perm};
   }
   if(kind==='reading'){
     const it=currentReading();if(!it)return {};

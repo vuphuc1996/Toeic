@@ -351,7 +351,7 @@ function buildContextReply(low){
     if(p.review){
       const ansLtr=typeof p.answerIndex==='number'?String.fromCharCode(65+p.answerIndex):'';
       const ansTxt=ansLtr&&p.choices?.[p.answerIndex]?`<b>${ansLtr}. ${esc(p.choices[p.answerIndex])}</b>`:'';
-      const expHtml=p.explanation?formatExplanationHtml({explanation:p.explanation}):'<p class="sm mut">Câu này chưa có giải thích chi tiết.</p>';
+      const expHtml=p.explanation?formatExplanationHtml({choices:p.rawChoices||p.choices,answerIndex:p.rawAnswerIndex??p.answerIndex,explanation:p.explanation},{perm:p.perm}):'<p class="sm mut">Câu này chưa có giải thích chi tiết.</p>';
       return {mood:'thinking',html:`<b>GIẢI THÍCH CÂU ĐANG XEM</b>${p.sentence?`<p class="sm" style="margin-top:4px"><i>${esc(p.sentence.slice(0,180))}</i></p>`:''}${ansTxt?`<p class="sm" style="margin-top:4px">Đáp án đúng: ${ansTxt}</p>`:''}<div class="exp-detail" style="margin-top:6px">${expHtml}</div><div class="row" style="margin-top:8px"><button class="btn sm" data-a="ai_handoff">✨ Hỏi sâu hơn</button><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
     }
   }

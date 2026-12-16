@@ -8,7 +8,7 @@ import {modal} from '../ui/dialog.js';
 import {getSession,setSession,states} from './sessions.js';
 import {flashcardsPool,reviewQueue,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
 import {categories,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
-import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml,isValidPerm} from './shared.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
 
@@ -151,7 +151,7 @@ const MK_MODES=[
 const shuffle=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
 const modeMeta=id=>MK_MODES.find(x=>x.id===id)||MK_MODES[0];
 function mkDefault(mode='part5'){const meta=modeMeta(mode);return {state:states.IDLE,mode:meta.id,ph:'answer',cur:0,ans:{},marked:{},qids:[],perms:[],startedAt:0,elapsedMs:0,limit:20,timed:true,limitSec:meta.min*60}}
-function permFor(q,m,idx){const n=(q?.choices||[]).length,p=m?.perms?.[idx];return Array.isArray(p)&&p.length===n?p:Array.from({length:n},(_,i)=>i)}
+function permFor(q,m,idx){const n=(q?.choices||[]).length,p=m?.perms?.[idx];return isValidPerm(p,n)?p:Array.from({length:n},(_,i)=>i)}
 const mk=()=>getSession('mocktest')||mkDefault();
 
 let mkTimerId=null,mkRestoreErr=null,mkAutoSubmitting=false;
@@ -315,7 +315,7 @@ async function buildMockPool(mode){
   return dedupPool(shuffle(cleanP5)).slice(0,20);
 }
 
-function makePerms(qs){return qs.map(q=>{const idxs=identityPerm(q);return (isPart1(q)||q?._part==='Part 2')?idxs:shuffle(idxs)})}
+function makePerms(qs){return qs.map(q=>{const idxs=identityPerm(q);return isPart1(q)?idxs:shuffle(idxs)})}
 export async function mockMode(label){
   mkRestoreErr=null;mkAutoSubmitting=false;
   const found=MK_MODES.find(x=>x.label===label||x.id===label);
@@ -375,7 +375,8 @@ export async function mockReload(){
   mkRestoreErr=null;
   const saved=getSession('mocktest');
   if(saved&&saved.state!==states.IDLE){
-    if(!hasValidKeys(saved.qids)||!Array.isArray(saved.perms)||saved.perms.length!==saved.qids.length){
+    const missingAllPerms=saved.perms===undefined||saved.perms===null;
+    if(!hasValidKeys(saved.qids)||(!missingAllPerms&&(!Array.isArray(saved.perms)||saved.perms.length!==saved.qids.length))){
       ctx.p5=[];
       mkRestoreErr='Phiên thi thử đã lưu có khóa hoặc cấu trúc lựa chọn không hợp lệ. Dữ liệu phiên cũ vẫn được giữ nguyên.';
       redraw();
@@ -385,14 +386,21 @@ export async function mockReload(){
       const restored=await restoreMockPool(saved,{allowReserve:true});
       if(restored){
         let permChanged=false;
+        if(!Array.isArray(saved.perms)){
+          saved.perms=makePerms(restored);
+          permChanged=true;
+        }
         restored.forEach((q,i)=>{
-          if(isPart1(q)||q?._part==='Part 2'){
-            const id=identityPerm(q);
-            const cur=saved.perms[i];
+          const id=identityPerm(q);
+          const cur=saved.perms[i];
+          if(isPart1(q)){
             if(!Array.isArray(cur)||cur.length!==id.length||cur.some((v,idx)=>v!==id[idx])){
               saved.perms[i]=id;
               permChanged=true;
             }
+          }else if(!isValidPerm(cur,id.length)){
+            saved.perms[i]=shuffle(id);
+            permChanged=true;
           }
         });
         if(permChanged)setSession('mocktest',saved);
@@ -504,5 +512,5 @@ export function mockAiPayload(){
   const review=m.state===states.COMPLETED&&m.ph==='review';
   const perm=permFor(q,m,Math.min(m.cur,Math.max(0,qs.length-1)));
   const dispChoices=perm.map(i=>q.choices[i]);
-  return {sentence:q.sentence||q.question||q.prompt||'',choices:dispChoices,review,answerIndex:review?perm.indexOf(q.answerIndex):undefined,explanation:review?q.explanation:undefined};
+  return {sentence:q.sentence||q.question||q.prompt||'',choices:dispChoices,rawChoices:q.choices,perm,rawAnswerIndex:q.answerIndex,review,answerIndex:review?perm.indexOf(q.answerIndex):undefined,explanation:review?q.explanation:undefined};
 }
