@@ -1,6 +1,6 @@
 # BÁO CÁO SỬA LỖI UX QUIZ NGỮ PHÁP P1-B (`#/grammar`)
 
-- **Trạng thái:** **`FIXED_AND_TESTED`**
+- **Trạng thái nghiệm thu:** **`ACCEPTED_AUTOMATED_TESTED`**
 - **Dữ liệu gốc (`data/grammar/lessons.json`):** Bảo toàn nguyên vẹn 100% (`SHA256: 3be3bb7367c750d608109c04a384fd05b199f445f391ffce4d7016b72e9fd25d`, `154` bài × `5` câu = `770` câu).
 - **Vấn đề gốc:**
   1. `renderGrammarQuiz` và `grammarDone` trong `assets/js/modules/content.js` cắt `.slice(0, 3)`, làm ẩn **308 câu hỏi Q4–Q5** trên cả 154 bài và chỉ chấm điểm trên 3 câu.

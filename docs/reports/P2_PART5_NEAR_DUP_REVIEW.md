@@ -8,13 +8,15 @@
 
 ## 1. Bảng tổng hợp phân loại 5 cặp
 
+*Quy ước phân loại:* `exact_duplicate` chỉ dùng khi câu dẫn trùng nguyên văn ký tự; hai cặp khác từ ngữ bề mặt nhưng kiểm tra y hệt cùng một mục tiêu ngữ pháp/từ vựng và cùng bộ lựa chọn được phân loại là **`semantic_duplicate_same_objective`**.
+
 | Cặp ID | Bản ghi A (ID / Status / Level / Topic) | Bản ghi B (ID / Status / Level / Topic) | Phân loại thẩm định | Khuyến nghị ưu tiên (`PROPOSED_ONLY`) |
 | :--- | :--- | :--- | :--- | :--- |
 | **1** | `p5-sc-533` (`approved`, `B1`, `Technology`) | `p5-sc-671` (`approved`, `B1`, `HR`) | `near_duplicate_same_objective` | Chuyển `p5-sc-671` sang `archived-duplicate` (giữ `p5-sc-533`), **hoặc** viết lại `p5-sc-671` thành câu HR mới về giới từ. |
 | **2** | `p5-sc-185` (`verified`, `B2`, `Finance`) | `p5-new-571` (`approved`, `B1`, `ESG`) | `near_duplicate_same_objective` | Giữ `p5-sc-185` (bản `verified`, metadata đầy đủ; sửa `topic` từ `Finance` -> `ESG`), chuyển `p5-new-571` sang `archived-duplicate` **hoặc** viết lại `p5-new-571`. |
 | **3** | `p5-sc-216` (`verified`, `B2`, `Events`) | `p5-sc-766` (`approved`, `B1`, `Training`) | `near_duplicate_same_objective` | Giữ `p5-sc-216` (`verified`, câu tự nhiên hơn), chuyển `p5-sc-766` sang `archived-duplicate` **hoặc** viết lại `p5-sc-766` kiểm tra `such ... that`. |
-| **4** | `p5-sc-400` (`approved`, `B1`, `Customer Service`) | `p5-new-160` (`approved`, `A2`, `Customer Policy`) | `exact_duplicate` *(trùng hoàn toàn nghĩa, mẫu câu & choices)* | Giữ `p5-sc-400` (đầy đủ `singleAnswerReason` & `optionExplanations`), chuyển `p5-new-160` sang `archived-duplicate` **hoặc** viết lại `p5-new-160` kiểm tra `until`. |
-| **5** | `p5-sc-480` (`approved`, `B2`, `Logistics`) | `p5-sc-705` (`approved`, `B2`, `Logistics`) | `exact_duplicate` *(chỉ thay `workers` ↔ `staff`)* | Giữ `p5-sc-480`, chuyển `p5-sc-705` sang `archived-duplicate` **hoặc** viết lại `p5-sc-705` kiểm tra từ `benchmark`. |
+| **4** | `p5-sc-400` (`approved`, `B1`, `Customer Service`) | `p5-new-160` (`approved`, `A2`, `Customer Policy`) | `semantic_duplicate_same_objective` *(khác `30`/`thirty` và `purchase`/`purchase date`, cùng mục tiêu `within` & cùng 4 choices)* | Giữ `p5-sc-400` (đầy đủ `singleAnswerReason` & `optionExplanations`), chuyển `p5-new-160` sang `archived-duplicate` **hoặc** viết lại `p5-new-160` kiểm tra `until`. |
+| **5** | `p5-sc-480` (`approved`, `B2`, `Logistics`) | `p5-sc-705` (`approved`, `B2`, `Logistics`) | `semantic_duplicate_same_objective` *(khác `workers` ↔ `staff`, cùng mục tiêu `backlog` & cùng 4 choices)* | Giữ `p5-sc-480`, chuyển `p5-sc-705` sang `archived-duplicate` **hoặc** viết lại `p5-sc-705` kiểm tra từ `benchmark`. |
 
 ---
 
@@ -71,7 +73,7 @@
     - `choices`: `["such", "so", "too", "very"]` · `answerIndex`: `0` (`such`)
     - `grammarPoint`: `"such + noun phrase + that"` · `explanation`: `"Trước cụm danh từ không đếm được 'practical guidance' trong cấu trúc '... đến nỗi mà' dùng 'such ... that'."`
 
-### Cặp 4: `p5-sc-400` vs `p5-new-160` (`exact_duplicate`)
+### Cặp 4: `p5-sc-400` vs `p5-new-160` (`semantic_duplicate_same_objective`)
 - **`p5-sc-400`** (`approved`, `toeic-mega-expansion`, `batch-mega-01`, `level: B1`, `topic: Customer Service`):
   - `sentence`: `"All warranty claims must be filed _____ 30 days of purchase."`
   - `choices`: `["within", "until", "during", "among"]` · `answerIndex`: `0` (`within`)
@@ -80,7 +82,7 @@
   - `sentence`: `"All warranty claims must be filed _____ thirty days of the purchase date."`
   - `choices`: `["during", "within", "until", "among"]` · `answerIndex`: `1` (`within`)
   - `singleAnswerReason` & `optionExplanations`: Thiếu.
-- **Nhận xét chuyên môn:** Trùng hoàn toàn cấu trúc, chủ ngữ (`All warranty claims`), động từ (`must be filed`), cụm mục tiêu (`within 30/thirty days of purchase`), và cùng bộ 4 choices `{within, until, during, among}`. Chỉ viết chữ `thirty` thay số `30` và thêm `the ... date`.
+- **Nhận xét chuyên môn:** Khác câu chữ bề mặt (`30 days of purchase` vs `thirty days of the purchase date`), nhưng trùng hoàn toàn cấu trúc, chủ ngữ (`All warranty claims`), động từ (`must be filed`), điểm ngữ pháp (`within + time period`) và bộ 4 choices `{within, until, during, among}`. Không gọi là exact textual duplicate vì văn bản không trùng nguyên văn, mà thuộc nhóm `semantic_duplicate_same_objective`.
 - **Đề xuất (`PROPOSED_ONLY`):**
   - *Phương án A:* Giữ `p5-sc-400` (schema đầy đủ `optionExplanations`), chuyển `p5-new-160` sang `archived-duplicate`.
   - *Phương án B (Viết lại `p5-new-160` kiểm tra `until`):*
@@ -88,14 +90,14 @@
     - `choices`: `["during", "within", "until", "among"]` · `answerIndex`: `2` (`until`)
     - `grammarPoint`: `"until + point in time"` · `explanation`: `"Trạng thái kéo dài liên tục tới một mốc thời gian ('remain open ... 7:00 p.m.') dùng giới từ 'until'."`
 
-### Cặp 5: `p5-sc-480` vs `p5-sc-705` (`exact_duplicate`)
+### Cặp 5: `p5-sc-480` vs `p5-sc-705` (`semantic_duplicate_same_objective`)
 - **`p5-sc-480`** (`approved`, `toeic-mega-expansion`, `batch-mega-01`, `level: B2`, `topic: Logistics`):
   - `sentence`: `"We hired temporary workers to clear the _____ of holiday orders."`
   - `choices`: `["backlog", "blueprint", "benchmark", "breakdown"]` · `answerIndex`: `0` (`backlog`)
 - **`p5-sc-705`** (`approved`, `toeic-lr-ultimate`, `batch-lr-ult`, `level: B2`, `topic: Logistics`):
   - `sentence`: `"We hired temporary staff to clear the _____ of holiday orders."`
   - `choices`: `["backlog", "blueprint", "benchmark", "breakdown"]` · `answerIndex`: `0` (`backlog`)
-- **Nhận xét chuyên môn:** Khác duy nhất 1 từ đồng nghĩa `workers` ↔ `staff`; cùng 4 đáp án, cùng `answerIndex: 0`, cùng `level: B2`, cùng `topic: Logistics`. Đây là trùng lặp hoàn toàn về mặt kiểm tra năng lực.
+- **Nhận xét chuyên môn:** Khác 1 từ đồng nghĩa (`workers` vs `staff`) nên không phải exact textual duplicate, nhưng trùng hệt mục tiêu từ vựng (`clear the backlog`), cùng 4 choices, cùng `answerIndex: 0`, cùng `level: B2`, cùng `topic: Logistics` -> `semantic_duplicate_same_objective`.
 - **Đề xuất (`PROPOSED_ONLY`):**
   - *Phương án A:* Giữ `p5-sc-480`, chuyển `p5-sc-705` sang `archived-duplicate` (tăng số lưu trữ Part 5 từ `106` lên `107`, hoặc `111` nếu lưu trữ cả 5 bản trùng).
   - *Phương án B (Viết lại `p5-sc-705` dùng bộ lựa chọn sẵn có nhưng kiểm tra từ `benchmark`):*

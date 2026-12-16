@@ -1,5 +1,5 @@
 {
-  "reportVersion": "1.0",
+  "reportVersion": "1.1-reconciled",
   "phase": "P0-P2",
   "project": "TOEIC Dictionary & Workspace (v2.96.18)",
   "sourceVerification": {
@@ -9,18 +9,34 @@
     "remoteReference": {
       "repository": "vuphuc1996/Toeic",
       "branch": "candidate",
-      "remoteHead": "22a21ce67def78e926033ca924c6b0166b1eeb97",
-      "parentCommit": "a6a15bf600e04faefc8de956094081f85d358056"
+      "previousReferenceCommit": "22a21ce67def78e926033ca924c6b0166b1eeb97",
+      "intermediateCommit": "bc22aac464b8aec9109a2970490d4c02f0893d71",
+      "remoteHead": "add75a07ec957d3b60e83fe0da1d1a0641403356",
+      "parentHead": "bc22aac464b8aec9109a2970490d4c02f0893d71",
+      "mainHeadChecked": "8c8ade38fab21a0177edc585afb24e12e83adcb0",
+      "diff22a21ceToAdd75a07": {
+        "ahead": 2,
+        "behind": 0,
+        "totalFilesChanged": 38,
+        "sourceAndSwFiles": 8,
+        "reportFiles": 18,
+        "qaFiles": 12,
+        "dataFilesChanged": 0,
+        "reportFilesDeleted": 0
+      },
+      "authorshipAttribution": "UNKNOWN_NOT_ATTRIBUTED",
+      "workingCopyVsRemoteNote": "Two commits exist on GitHub remote candidate, verified separately from local /app/applet which lacks .git."
     },
     "dataDirectoryUnchanged": true,
     "dataJsonCountValidated": 89,
-    "sourceTreeSha256AppAndData": "fe87d68bcb1720cfbd4f01d5dd1591b65a8d71430bc1af4ad6051d8c3286bd6b"
+    "sourceTreeSha256AppAndData": "4b25964d3ac02f6a8c0836efcdc010ba8a4fb874b5f7b8cabe3231a913653ad8",
+    "sourceTreeFileCountAppAndData": 138
   },
   "tasks": [
     {
       "id": "P0",
-      "title": "Listening Part 2 Runtime Answer Shuffle & Audio/Explanation Remapping",
-      "status": "FIXED_AND_TESTED",
+      "title": "Listening Part 2 Runtime Answer Shuffle & TTS Text/Explanation Remapping",
+      "status": "ACCEPTED_WITH_MANUAL_QA_PENDING",
       "modifiedFiles": [
         "assets/js/modules/shared.js",
         "assets/js/modules/learn.js",
@@ -30,13 +46,14 @@
       ],
       "testSuite": "qa/test_p0.mjs",
       "passedChecks": 10,
+      "manualRealDeviceAudioQa": "NOT_VERIFIED",
       "report": "docs/reports/P0_LISTENING_PART2_SHUFFLE_FIX_REPORT.md",
-      "notes": "Part 1 remains intentionally unshuffled; Part 2 shuffled & persisted in #/listening and #/mocktest; Vietnamese Unicode word-boundary fix in formatExplanationHtml."
+      "notes": "qa/test_p0.mjs verifies TTS utterance text sequence pushed to stubbed speechSynthesis; real physical-device audio playback remains NOT TESTED."
     },
     {
       "id": "P1-A",
-      "title": "DATA_STATS Resilience & Honest Per-Source Error/Cache States on #/data",
-      "status": "FIXED_AND_TESTED",
+      "title": "DATA_STATS Resilience & Per-Source Error/Cache States on #/data",
+      "status": "ACCEPTED_AUTOMATED_TESTED",
       "modifiedFiles": [
         "assets/js/data/loader.js",
         "assets/js/modules/screens.js",
@@ -44,21 +61,20 @@
       ],
       "testSuite": "qa/test_p1a.mjs",
       "passedChecks": 8,
-      "report": "docs/reports/P1_DATA_STATS_RESILIENCE_REPORT.md",
-      "notes": "Removed hardcoded numeric fallbacks; added per-source status (idle/loading/loaded/cache/error/unknown), retry/refresh actions, offline notice, and bumped sw.js CACHE_VERSION to r9."
+      "knownLimitation": "DATA_STATS.vocab fetches DATA_PATHS.manifest and reports manifest.totalWords (declared count in manifest), not live verification of all 26 A-Z shard files.",
+      "report": "docs/reports/P1_DATA_STATS_RESILIENCE_REPORT.md"
     },
     {
       "id": "P1-B",
-      "title": "Grammar Quiz Full 5-Question Visibility, Feedback Chips & Explanations on #/grammar",
-      "status": "FIXED_AND_TESTED",
+      "title": "Grammar Quiz Full Question Visibility, Feedback Chips & Explanations on #/grammar",
+      "status": "ACCEPTED_AUTOMATED_TESTED",
       "modifiedFiles": [
         "assets/js/modules/content.js",
         "assets/css/components.css"
       ],
       "testSuite": "qa/test_p1b.mjs",
       "passedChecks": 8,
-      "report": "docs/reports/P1_GRAMMAR_UX_FIX_REPORT.md",
-      "notes": "Removed .slice(0,3) hiding 308 Q4-Q5 items; added .chip.ok/.chip.bad CSS; post-answer feedback & real q.explanation rendering without fabricating missing explanations."
+      "report": "docs/reports/P1_GRAMMAR_UX_FIX_REPORT.md"
     },
     {
       "id": "P1-C",
@@ -88,7 +104,8 @@
         "sentence-svo-q4",
         "batch026-conditionals-toeic-q1"
       ],
-      "report": "docs/reports/P1_GRAMMAR_351_EDITORIAL_REVIEW.md"
+      "report": "docs/reports/P1_GRAMMAR_351_EDITORIAL_REVIEW.md",
+      "notes": "All 9 needs_editorial_review entries remain unapproved; present-perfect-q2 analysis updated to avoid ago/since distractors in Present Perfect."
     },
     {
       "id": "P2-A",
@@ -96,39 +113,60 @@
       "status": "REVIEW_COMPLETED_NO_SOURCE_CHANGE",
       "subStatus": "PROPOSED_ONLY",
       "pairs": [
-        { "ids": ["p5-sc-533", "p5-sc-671"], "classification": "near_duplicate_same_objective", "recommendedKeep": "p5-sc-533", "recommendedAction": "archive or rewrite p5-sc-671" },
-        { "ids": ["p5-sc-185", "p5-new-571"], "classification": "near_duplicate_same_objective", "recommendedKeep": "p5-sc-185", "recommendedAction": "archive or rewrite p5-new-571; update p5-sc-185 topic to ESG" },
-        { "ids": ["p5-sc-216", "p5-sc-766"], "classification": "near_duplicate_same_objective", "recommendedKeep": "p5-sc-216", "recommendedAction": "archive or rewrite p5-sc-766 to test such...that" },
-        { "ids": ["p5-sc-400", "p5-new-160"], "classification": "exact_duplicate", "recommendedKeep": "p5-sc-400", "recommendedAction": "archive or rewrite p5-new-160 to test until" },
-        { "ids": ["p5-sc-480", "p5-sc-705"], "classification": "exact_duplicate", "recommendedKeep": "p5-sc-480", "recommendedAction": "archive or rewrite p5-sc-705 to test benchmark" }
+        { "ids": ["p5-sc-533", "p5-sc-671"], "classification": "near_duplicate_same_objective", "recommendedKeep": "p5-sc-533", "recommendedAction": "PROPOSED_ONLY: archive or rewrite p5-sc-671" },
+        { "ids": ["p5-sc-185", "p5-new-571"], "classification": "near_duplicate_same_objective", "recommendedKeep": "p5-sc-185", "recommendedAction": "PROPOSED_ONLY: archive or rewrite p5-new-571; update p5-sc-185 topic to ESG" },
+        { "ids": ["p5-sc-216", "p5-sc-766"], "classification": "near_duplicate_same_objective", "recommendedKeep": "p5-sc-216", "recommendedAction": "PROPOSED_ONLY: archive or rewrite p5-sc-766 to test such...that" },
+        { "ids": ["p5-sc-400", "p5-new-160"], "classification": "semantic_duplicate_same_objective", "recommendedKeep": "p5-sc-400", "recommendedAction": "PROPOSED_ONLY: archive or rewrite p5-new-160 to test until" },
+        { "ids": ["p5-sc-480", "p5-sc-705"], "classification": "semantic_duplicate_same_objective", "recommendedKeep": "p5-sc-480", "recommendedAction": "PROPOSED_ONLY: archive or rewrite p5-sc-705 to test benchmark" }
       ],
       "report": "docs/reports/P2_PART5_NEAR_DUP_REVIEW.md"
     },
     {
       "id": "P2-B",
-      "title": "Editorial Status & Mock Eligibility Inventory Across All 89 Data JSON Files",
+      "title": "Editorial Status & Mock Eligibility Applicability Audit Across All 89 Data JSON Files",
       "status": "REVIEW_COMPLETED_NO_SOURCE_CHANGE",
       "subStatus": "PROPOSED_ONLY",
-      "inventory": {
-        "listening": { "total": 337, "activeMissingStatus": 243, "reservePending": 94, "activeQuestionsMockEligible": 499, "activeQuestionsMockFalse": 13 },
-        "reading": { "total": 162, "activeApproved": 77, "activeVerified": 12, "activeInternalReviewed": 10, "activeMissingStatus": 28, "activeMissingStatusBreakdown": { "Part 6": 4, "Part 7": 24 }, "reservePending": 22, "archivedReadingPart5": 13 },
-        "part5": { "total": 4003, "approved": 3389, "verified": 508, "archivedDuplicate": 106 },
-        "vocabularyAZ": { "total": 2384, "approved": 267, "missingStatus": 2117, "batchArchiveFiles": 39 },
-        "grammar": { "total": 154, "questionsTotal": 770, "missingStatus": 154 },
-        "academicC1C2": { "total": 720, "missingStatus": 720 },
-        "relatedTerms": { "total": 2422, "missingStatus": 2422 },
-        "speaking": { "total": 17, "missingStatus": 17 },
-        "writing": { "total": 140, "missingStatus": 140 },
-        "verbs": { "total": 150, "missingStatus": 150 },
-        "learningPathFoundationExtended": { "total": 13, "pendingIndependentReview": 13 }
+      "applicabilityGroups": {
+        "group1_editorialStatusWorkflowRequired": {
+          "listening": { "total": 337, "activeMissingStatus": 243, "reservePending": 94 },
+          "reading": { "total": 162, "approved": 77, "verified": 12, "internalReviewed": 10, "activeMissingStatus": 28, "activeMissingBreakdown": { "Part 6": 4, "Part 7": 24 }, "reservePending": 22, "archivedReadingPart5": 13 },
+          "part5": { "total": 4003, "approved": 3389, "verified": 508, "archivedDuplicate": 106 },
+          "foundationReadingExtended": { "total": 13, "pendingIndependentReview": 13 }
+        },
+        "group2_noEditorialStatusUsed": [
+          "data/verbs/irregular-verbs.json (150)",
+          "data/categories.json (32)",
+          "data/manifest.json",
+          "data/robot/robot-library.json (6 faq, 16 quickPrompts)",
+          "data/ielts/ielts-bridge.json (4)",
+          "data/learning-path/pre-a1-a1.json (23)",
+          "data/learning-path/b1-c1.json (30)",
+          "data/learning-path/alphabet-sounds.json (26)",
+          "data/learning-path/foundation-listening.json (36)",
+          "data/learning-path/foundation-reading.json (23)",
+          "data/learning-path/objective-criterion-map.json (1163)",
+          "data/learning-path/objective-outcomes.json (11)",
+          "data/learning-path/objective-resource-map.json (11)",
+          "data/learning-path/placement-objective-map.json (3 domains, 20 maps)",
+          "data/vocabulary/batch-*.json (39 historical files)"
+        ],
+        "group3_undeterminedApplicabilityPendingSchemaDecision": [
+          "data/vocabulary/[A-Z].json (2384 words: 267 approved, 2117 without field)",
+          "data/grammar/lessons.json (154 lessons without field)",
+          "data/ielts/academic-vocab-c1-c2.json (720)",
+          "data/related-terms.json (2422)",
+          "data/ielts/speaking-bank.json (17)",
+          "data/ielts/writing-prompts.json (140)",
+          "data/learning-path/placement-diagnostic.json (20)"
+        ]
       },
       "report": "docs/reports/P2_EDITORIAL_STATUS_AUDIT.md"
     },
     {
       "id": "DEFERRED-DATA-APPLY",
-      "title": "Apply Approved P1-C / P2-A / P2-B Data Updates & Normalize 49 Prompt-Only Grammar Lessons",
-      "status": "STILL_OPEN",
-      "notes": "Deferred per strict constraint forbidding edits to data/** without separate editorial sign-off."
+      "title": "Apply Approved P1-C / P2-A / P2-B Data Updates & Optional 26-Shard Check",
+      "status": "PROPOSED_ONLY",
+      "notes": "No edits made to data/** or runtime during Final Acceptance Reconciliation."
     }
   ],
   "gitOperations": {

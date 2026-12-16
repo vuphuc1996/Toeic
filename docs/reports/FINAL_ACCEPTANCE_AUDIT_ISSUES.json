@@ -1,0 +1,717 @@
+{
+  "auditTitle": "TOEIC Dictionary – Final Acceptance Reconciliation (P0–P2)",
+  "auditMode": "READ_ONLY_AUDIT_AND_REPORT_CORRECTION",
+  "overallVerdict": "ACCEPTED_WITH_MANUAL_QA_PENDING",
+  "finalPassGranted": false,
+  "finalPassBlockers": [
+    "Manual real-device Web Speech API (speechSynthesis) audio verification on desktop/iOS Safari/Android Chrome is NOT_VERIFIED.",
+    "P1-C (351 Grammar rewrites across 71 lessons, including 9 needs_editorial_review), P2-A (5 Part 5 pairs), and P2-B (editorialStatus applicability schema decision) remain PROPOSED_ONLY pending editorial/schema sign-off.",
+    "Local /app/applet working copy contains no .git directory (localGitVerificationStatus = NOT_VERIFIED_NO_DOT_GIT); GitHub remote history metadata relies on independent external GitHub inspection."
+  ],
+  "sourceReconciliation": {
+    "workingCopyPath": "/app/applet",
+    "localDotGitPresent": false,
+    "localGitVerificationStatus": "NOT_VERIFIED_NO_DOT_GIT",
+    "remoteGitHub": {
+      "repository": "vuphuc1996/Toeic",
+      "branch": "candidate",
+      "previousReferenceCommit": "22a21ce67def78e926033ca924c6b0166b1eeb97",
+      "intermediateCommit": "bc22aac464b8aec9109a2970490d4c02f0893d71",
+      "remoteHead": "add75a07ec957d3b60e83fe0da1d1a0641403356",
+      "parentHead": "bc22aac464b8aec9109a2970490d4c02f0893d71",
+      "mainHeadChecked": "8c8ade38fab21a0177edc585afb24e12e83adcb0",
+      "diff22a21ceToAdd75a07": {
+        "ahead": 2,
+        "behind": 0,
+        "totalFilesChanged": 38,
+        "sourceAndSwFiles": 8,
+        "reportFiles": 18,
+        "qaFiles": 12,
+        "dataFilesChanged": 0,
+        "reportFilesDeleted": 0
+      },
+      "verificationOrigin": "Independent GitHub remote inspection provided in reconciliation brief; unverified directly from /app/applet due to missing .git and no remote authorship attribution."
+    },
+    "sourceTreeSpec": {
+      "scope": "App+Data (invariant across docs/ and qa/ updates)",
+      "excludedDirectories": [
+        ".aistudio",
+        ".git",
+        "docs",
+        "node_modules",
+        "qa",
+        "screenshots"
+      ],
+      "pathNormalization": "Relative POSIX paths without leading './'",
+      "ordering": "Lexicographical ascending sort on UTF-8 path",
+      "lineFormat": "<posix_path>:<lowercase_sha256>\\n (LF)",
+      "finalEncoding": "UTF-8",
+      "fileCount": 138,
+      "countsByTopLevel": {
+        "<root>": 7,
+        "assets": 41,
+        "data": 89,
+        "public": 1
+      },
+      "sourceTreeSha256": "4b25964d3ac02f6a8c0836efcdc010ba8a4fb874b5f7b8cabe3231a913653ad8"
+    },
+    "dataFilesCount": 89,
+    "dataFilesAllValidJson": true
+  },
+  "issues": [
+    {
+      "id": "ACC-GIT-01",
+      "category": "Source Control & Traceability",
+      "title": "Local /app/applet lacks .git directory; remote commit authorship & live sync not locally verifiable",
+      "severity": "medium",
+      "status": "NOT_VERIFIED",
+      "affectedFiles": [
+        "docs/reports/IMPLEMENTATION_P0_P2_FINAL_REPORT.md",
+        "docs/reports/IMPLEMENTATION_P0_P2_ISSUES.json",
+        "docs/reports/FINAL_ACCEPTANCE_AUDIT.md"
+      ],
+      "evidence": "Filesystem check confirms /app/applet/.git does not exist (localGitVerificationStatus = NOT_VERIFIED_NO_DOT_GIT). Remote candidate metadata (22a21ce -> bc22aac -> add75a0, main 8c8ade3, 38 files changed) comes from external GitHub inspection.",
+      "nextAction": "Perform git status / git diff against vuphuc1996/Toeic@candidate (add75a07) in an environment holding the .git clone before merging or tagging release."
+    },
+    {
+      "id": "ACC-P0-01",
+      "category": "P0 Runtime & Accessibility",
+      "title": "Listening Part 2 runtime shuffle & TTS text remap passed automated DOM/stub checks; real-device audio unverified",
+      "severity": "high",
+      "status": "ACCEPTED_WITH_MANUAL_QA_PENDING",
+      "affectedFiles": [
+        "assets/js/modules/shared.js",
+        "assets/js/modules/learn.js",
+        "assets/js/ui/buddy.js",
+        "assets/js/modules/content.js",
+        "assets/js/modules/screens.js",
+        "qa/test_p0.mjs"
+      ],
+      "evidence": "qa/test_p0.mjs passes 10/10 checks verifying shufflePart2Choices determinism, displayed A/B/C text consistency across #/listening and #/mocktest, formatExplanationHtml remapped labels, and __ttsSpoken utterance strings captured via window.SpeechSynthesisUtterance stub.",
+      "nextAction": "Execute manual audio QA on Desktop Chrome, iOS Safari (PWA & browser), and Android Chrome to confirm audible playback, pause/stop/reload interruption handling, and voice intelligibility before granting FINAL PASS."
+    },
+    {
+      "id": "ACC-P1A-01",
+      "category": "P1-A Data Integrity & UI Stats",
+      "title": "DATA_STATS.vocab relies on manifest.totalWords rather than probing all 26 A–Z vocabulary shard files",
+      "severity": "low",
+      "status": "ACCEPTED_AUTOMATED_TESTED",
+      "affectedFiles": [
+        "assets/js/modules/screens.js",
+        "assets/js/data/loader.js",
+        "sw.js",
+        "qa/test_p1a.mjs"
+      ],
+      "evidence": "screens.js reads DATA_PATHS.manifest and extracts Number(m?.totalWords) (2384), rendering label 'Tổng số từ theo manifest' and handling per-source errors without hardcoded numbers (qa/test_p1a.mjs 8/8 PASS). Actual readability/validity of data/vocabulary/[A-Z].json is not verified by #/data.",
+      "nextAction": "Keep Dashboard free of 26-shard prefetch overhead; optionally add a manual user-triggered 'Kiểm tra 26 shard A–Z' button inside #/data in a future UI maintenance sprint."
+    },
+    {
+      "id": "ACC-P1B-01",
+      "category": "P1-B Grammar Learning UX",
+      "title": "Grammar quiz displays all 5 questions with instant .chip.ok/.bad feedback and real explanations",
+      "severity": "low",
+      "status": "ACCEPTED_AUTOMATED_TESTED",
+      "affectedFiles": [
+        "assets/js/modules/content.js",
+        "assets/css/components.css",
+        "qa/test_p1b.mjs"
+      ],
+      "evidence": "Removed .slice(0,3) cap so all 770 questions (5/lesson across 154 lessons, including 308 previously hidden Q4–Q5 items) are rendered and scored; added .chip.ok/.chip.bad styling and non-synthetic q.explanation rendering (qa/test_p1b.mjs 8/8 PASS; 0 edits to lessons.json).",
+      "nextAction": "No code change needed; monitor visually on narrow 320px/375px viewports during real-device QA."
+    },
+    {
+      "id": "ACC-P1C-01",
+      "category": "P1-C Content Editorial Review",
+      "title": "351 Grammar rewrite proposals reviewed (342 ready for editorial sign-off, 9 flagged needs_editorial_review)",
+      "severity": "medium",
+      "status": "PROPOSED_ONLY",
+      "affectedFiles": [
+        "data/grammar/lessons.json",
+        "docs/reports/P1_GRAMMAR_351_EDITORIAL_REVIEW.md"
+      ],
+      "evidence": "Review confirms all 351 source items are exact duplicates of other items in lessons.json. 342 proposed rewrites achieve distinct_learning_objective; 9 entries remain flagged needs_editorial_review (including reconciled present-perfect-q2 prohibiting 'ago' and ill-formed 'since' distractors). Zero mutations applied to data/grammar/lessons.json.",
+      "nextAction": "Curriculum editor must resolve and approve the 9 flagged proposals plus sign off on applying the 342 approved rewrites while preserving all question IDs."
+    },
+    {
+      "id": "ACC-P2A-01",
+      "category": "P2-A Content Duplicate Audit",
+      "title": "5 Part 5 near/semantic duplicate pairs documented with keep/rewrite/archive proposals",
+      "severity": "low",
+      "status": "PROPOSED_ONLY",
+      "affectedFiles": [
+        "data/part5/part5-questions.json",
+        "docs/reports/P2_PART5_NEAR_DUP_REVIEW.md"
+      ],
+      "evidence": "Reconciled classification distinguishes 3 near_duplicate_same_objective pairs (533/671, 185/new-571, 216/766) from 2 semantic_duplicate_same_objective pairs (400/new-160 differing '30'/'thirty', 480/705 differing 'workers'/'staff'). Original IDs and answerIndex remain untouched.",
+      "nextAction": "Await editorial approval before archiving or rewriting the redundant member of each pair in data/part5/part5-questions.json."
+    },
+    {
+      "id": "ACC-P2B-01",
+      "category": "P2-B Data Governance & Schema",
+      "title": "editorialStatus & mockEligible missing on active exam items and undefined on schema Group 3 datasets",
+      "severity": "medium",
+      "status": "PROPOSED_ONLY",
+      "affectedFiles": [
+        "data/listening/listening-items.json",
+        "data/reading/reading-items.json",
+        "data/part5/part5-questions.json",
+        "data/learning-path/foundation-reading-extended.json",
+        "docs/reports/P2_EDITORIAL_STATUS_AUDIT.md"
+      ],
+      "evidence": "Group 1 exam banks have 243/337 Listening active items and 28/162 Reading active items (4 Part 6, 24 Part 7) lacking editorialStatus, plus 13 foundation-reading-extended items awaiting independent review. Reserve/archived pools (94 Listening reserve, 22 Reading reserve, 13 Reading archived, 106 Part 5 archived duplicates) remain untouched. Group 3 (vocabulary 267/2384 approved, grammar, academic, related-terms, speaking, writing, placement) awaits schema applicability ruling.",
+      "nextAction": "Approve governance policy for Group 3 applicability and authorize editorial backfill for the 243 Listening, 28 Reading, and 13 foundation-reading-extended items."
+    },
+    {
+      "id": "ACC-INTEGRITY-01",
+      "category": "Read-Only Audit Integrity",
+      "title": "Zero runtime or curriculum data modifications during Final Acceptance Reconciliation",
+      "severity": "info",
+      "status": "REVIEW_COMPLETED_NO_SOURCE_CHANGE",
+      "affectedFiles": [
+        "data/**",
+        "assets/**",
+        "sw.js",
+        "index.html",
+        "server.mjs"
+      ],
+      "evidence": "All 89/89 data/**/*.json files validated via json.loads and hashed individually. App+Data deterministic 138-file SOURCE_TREE_SHA256 verified unchanged at 4b25964d3ac02f6a8c0836efcdc010ba8a4fb874b5f7b8cabe3231a913653ad8.",
+      "nextAction": "Keep working copy clean; do not run commit/push/deploy or alter main."
+    }
+  ],
+  "dataSha256Manifest": [
+    {
+      "path": "data/categories.json",
+      "bytes": 5000,
+      "sha256": "6ea7f70d8d609f9bb774d891d178d1e6fb7110d9d80a3c507127b38e6f54db4e",
+      "validJson": true
+    },
+    {
+      "path": "data/grammar/lessons.json",
+      "bytes": 822747,
+      "sha256": "3be3bb7367c750d608109c04a384fd05b199f445f391ffce4d7016b72e9fd25d",
+      "validJson": true
+    },
+    {
+      "path": "data/ielts/academic-vocab-c1-c2.json",
+      "bytes": 604829,
+      "sha256": "65617c2b837ed0238257d03db398b45daaa8a9f4081f30d674e7205eb7aa00e5",
+      "validJson": true
+    },
+    {
+      "path": "data/ielts/ielts-bridge.json",
+      "bytes": 3004,
+      "sha256": "407fdcb50ea1d7d0951ae04c40df34478110e0f977a78bb6efaac9bd1c1ef617",
+      "validJson": true
+    },
+    {
+      "path": "data/ielts/speaking-bank.json",
+      "bytes": 26833,
+      "sha256": "6ff03e2ab77939a11d992c04f40f2f5ad574c20b19177c53b4c55062aa2c794a",
+      "validJson": true
+    },
+    {
+      "path": "data/ielts/writing-prompts.json",
+      "bytes": 249971,
+      "sha256": "0f1998b837d183e0d41fd27613412c6724eef6648b0825f2849659bf810c82ef",
+      "validJson": true
+    },
+    {
+      "path": "data/learning-path/alphabet-sounds.json",
+      "bytes": 10970,
+      "sha256": "7ad902ffaa67b3e8a611c24468e912ead5155c8ec3f5093507cc390a72e55b1a",
+      "validJson": true
+    },
+    {
+      "path": "data/learning-path/b1-c1.json",
+      "bytes": 267124,
+      "sha256": "d294350c9c4eafb397a9cfd9609e1ab0a4587c24f161b6e38d78ebafb6a1be06",
+      "validJson": true
+    },
+    {
+      "path": "data/learning-path/foundation-listening.json",
+      "bytes": 112709,
+      "sha256": "a940e42665acf973c172266c652ee8798ece993a520379b01d95692a356f3fc8",
+      "validJson": true
+    },
+    {
+      "path": "data/learning-path/foundation-reading-extended.json",
+      "bytes": 39199,
+      "sha256": "e2736258b4fe515d0cd0e080dcfbfae7ae57a7145cf4c835ac4c4c76251660f4",
+      "validJson": true
+    },
+    {
+      "path": "data/learning-path/foundation-reading.json",
+      "bytes": 48632,
+      "sha256": "31a0bb801bf7443afd1cd04cf8b5c43f1009cb48603b4290495de61e342e9032",
+      "validJson": true
+    },
+    {
+      "path": "data/learning-path/objective-criterion-map.json",
+      "bytes": 476626,
+      "sha256": "1184d358b6ffc1f1c64040689e7f0a2c1f1697799a89840985467caec9d42cfe",
+      "validJson": true
+    },
+    {
+      "path": "data/learning-path/objective-outcomes.json",
+      "bytes": 29649,
+      "sha256": "8cafba0f3dd672d65e84c685a832c92d2acc76dd3ce8f1d3712a7eff66ad815c",
+      "validJson": true
+    },
+    {
+      "path": "data/learning-path/objective-resource-map.json",
+      "bytes": 17608,
+      "sha256": "242c046508cec5e6212c5304a33e9829bc768daaea19a613051e2eb0db7f3a98",
+      "validJson": true
+    },
+    {
+      "path": "data/learning-path/placement-diagnostic.json",
+      "bytes": 10528,
+      "sha256": "2aee2cc2c6302c2b890eabb5939e48d3696b67e1ec8a93a38c6ef4fbf5468a43",
+      "validJson": true
+    },
+    {
+      "path": "data/learning-path/placement-objective-map.json",
+      "bytes": 4150,
+      "sha256": "77b0de02b133453160bb91c88ea2997e9b48bf8530154fa768a7aaefa3b76df4",
+      "validJson": true
+    },
+    {
+      "path": "data/learning-path/pre-a1-a1.json",
+      "bytes": 227226,
+      "sha256": "6883d3f9e190337384434c9272336cad37bb736a85a0bc69521ff232a696501f",
+      "validJson": true
+    },
+    {
+      "path": "data/listening/listening-library.json",
+      "bytes": 949868,
+      "sha256": "4223e73203435acd29fc82e65088a366bc74b464508c489c04efde30f8814656",
+      "validJson": true
+    },
+    {
+      "path": "data/manifest.json",
+      "bytes": 157142,
+      "sha256": "f1b41ffca1788284e1a1b1d360c7d0a4586203b627af67759425ce3fad08ab4e",
+      "validJson": true
+    },
+    {
+      "path": "data/practice/part5-sentence-completion.json",
+      "bytes": 3978171,
+      "sha256": "11f37784b8bf19defb564b33e861a09d244ef36e33f0f8c6c348a9e2702a8400",
+      "validJson": true
+    },
+    {
+      "path": "data/readings/reading-library.json",
+      "bytes": 884510,
+      "sha256": "375c3bdedac91408fdc8450f4f017252f7544c319d29281dde7cca0b0be9b212",
+      "validJson": true
+    },
+    {
+      "path": "data/related-terms.json",
+      "bytes": 806098,
+      "sha256": "02637a1d62360a69482921c77dd03b7ca68117373c8f995dc613c2993104350a",
+      "validJson": true
+    },
+    {
+      "path": "data/robot/robot-library.json",
+      "bytes": 111180,
+      "sha256": "5dea76f6d26a5dd2f5b0616ce76e91a26636cf3bda0dddff3533bc31e4bbae44",
+      "validJson": true
+    },
+    {
+      "path": "data/verbs/irregular-verbs.json",
+      "bytes": 24138,
+      "sha256": "e1f2792d877a995bda622ee3e2c4b9a502a8ebb22f70503f1a0b862d50dc786b",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/A.json",
+      "bytes": 291616,
+      "sha256": "42c4bf861b1e29a662676161dc157bbbf68a21aeae1c33f615159c19d6b0403f",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/B.json",
+      "bytes": 130727,
+      "sha256": "64b7017fa3d51c00c1c9a3e3f2b077ac5a85ab8b70c96e634913d7d24765a143",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/C.json",
+      "bytes": 373206,
+      "sha256": "0e48d48dcb49408525f3a4c7cfea645d9d4b0fe168ebdbeef647c479a9f5643a",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/D.json",
+      "bytes": 217027,
+      "sha256": "f8bf578aad333fee5458e655d48175a4e393d1a80006c895de7c59f1507d0130",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/E.json",
+      "bytes": 181219,
+      "sha256": "ffa59d366afc392ec8d8d1ef47d0795f9ec9de30c8822314a3f4c02f51eed52d",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/F.json",
+      "bytes": 101631,
+      "sha256": "5e1101ff5abd37eb44a6ff554470ce20e0ac6858c02213a4dc8487fa5c0e24af",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/G.json",
+      "bytes": 53373,
+      "sha256": "088635b78a0c56dddc7a79464c98f848e6a29748f41cbed2b12c73c2fc0e6445",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/H.json",
+      "bytes": 48578,
+      "sha256": "9830557605a0b06b4dafcfa52d57c0a1150cd165f0bb80c25d653697fa566416",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/I.json",
+      "bytes": 135602,
+      "sha256": "bfa5aeda3a4d87f6b43129a3d78190b6f0dbd157de97726684f1d40f49e8fc8f",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/J.json",
+      "bytes": 25584,
+      "sha256": "46e611a623f38d0bc04e2a50a4e429b7b625fbba3754f397d329e2f5a752e400",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/K.json",
+      "bytes": 17743,
+      "sha256": "9e624bd74d904f6a7c7168ec89422fbc01a6c3c424868c4de785d964174f4551",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/L.json",
+      "bytes": 72836,
+      "sha256": "74f3a75082507cae8168fde0451e9ce0a17f10788876e3b5a5c25aaca40d6bb0",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/M.json",
+      "bytes": 76727,
+      "sha256": "41ea8b88395dc2c31604edbb9b56c0aa4289bcf5bff68673e8bd806ed004f1f4",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/N.json",
+      "bytes": 49530,
+      "sha256": "13918b2b3d5e815d5b7118b901eb7db080650802363c4c06384741b1180b5c25",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/O.json",
+      "bytes": 84488,
+      "sha256": "8d90675e6716c3ee903fadc8a69606e38aa49fc721b8b6db3fd8fd812cf27ad7",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/P.json",
+      "bytes": 181562,
+      "sha256": "a287fcd83e3d4af6ce67c935a05abcf53293b39b1dfb89b7ea74d6392f57cb9c",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/Q.json",
+      "bytes": 18301,
+      "sha256": "de8598ab85d9902cb6f31dd6265762934bd354077af3ba6b72b2d114881d482f",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/R.json",
+      "bytes": 192124,
+      "sha256": "d6d1c6e9eb4b86c7c702dd2501a149b2c9f3f460be799ea929e14c2c56645f26",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/S.json",
+      "bytes": 192402,
+      "sha256": "99358e3110605017374310d810007e53790d7a58364f2d00ecd48e02adbfa4d7",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/T.json",
+      "bytes": 99271,
+      "sha256": "9077303ad1236cf1046fa123808ff8a319b00fb14a971f92a9deee26658db1f8",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/U.json",
+      "bytes": 46852,
+      "sha256": "96770fb1861cc9adc9a95c03b6dddbeb11e1e78ae11d7a570da65746b1c639af",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/V.json",
+      "bytes": 45519,
+      "sha256": "e80a9e37da5fb81c62da3aed8d617a416e738f81355f0210cc9b17084350530c",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/W.json",
+      "bytes": 56497,
+      "sha256": "ec6423123ec6e6f7746f3b8e400d9c82eddb1a3d4258f4a26429dae553d26e24",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/X.json",
+      "bytes": 1111,
+      "sha256": "65ced463821deddccdc1e2f34cf781d0d32e6ec5f6afe2a1cc60979dfd2a3499",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/Y.json",
+      "bytes": 7745,
+      "sha256": "f83d7bcd95e9a02eba19e91dd8fde2ecd31ee4c8a00b47cad1e7ebf2d4daf51e",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/Z.json",
+      "bytes": 6745,
+      "sha256": "726401ce1d095dd729e2db02014266d198179d9ab63cbc60fae7c7c282aa4084",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-001.json",
+      "bytes": 1157,
+      "sha256": "f612e7456034f0e693b00646ebac2cca1db7dec638941cde5d95cc30e6eb676d",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-002.json",
+      "bytes": 1494,
+      "sha256": "21b8ce07ee8793e27142872bc0140446e8968e03b6e76cfec4210e20ef1c7715",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-003.json",
+      "bytes": 2225,
+      "sha256": "0b7b3a82ca83143ada55617c91ab6d852660ce975b2335c42e7d89c22845caf6",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-004.json",
+      "bytes": 68928,
+      "sha256": "a0c87747a0d7ecae5f9bc214e03605286a6449fbdc53a62108d70b4d307b179c",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-005.json",
+      "bytes": 105621,
+      "sha256": "9327d9f9870f17bfdd88501d27945ad3fbc2ca877800928565a2856c9748c7cc",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-006.json",
+      "bytes": 46613,
+      "sha256": "71c15a6b66202350bc8ce2403b9ace3c488515f656b7aaf370e05cd8d13c3d5e",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-007.json",
+      "bytes": 7793,
+      "sha256": "e233d8392462c4214ffe2581c8df38a64a9386900b6a6757186e2b69f6bd4770",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-008.json",
+      "bytes": 15236,
+      "sha256": "a11c530e1dca95cdf252f32ceec988444723bc02f905cff8a1f673c62fabde10",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-009.json",
+      "bytes": 40854,
+      "sha256": "14817c93cb81eff4e233d50bfc5208e9ab9df2dcb2ee8664df6348566b92bd32",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-010.json",
+      "bytes": 47472,
+      "sha256": "ecfae51e40ab3a57b5d7bb6ca8d32ea14e56b889e56efe64b23e1d193c2eca1a",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-011.json",
+      "bytes": 43625,
+      "sha256": "909c41646246f08f0b5df8c1ccddcc50f638269d450a3b01ecf4d475ca433a1a",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-012.json",
+      "bytes": 44749,
+      "sha256": "9d550239bce8b93fef83b92ec073bfb1291ab04f6a42465add1343bae7423325",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-013.json",
+      "bytes": 5668,
+      "sha256": "e240cf20d55bd9d97a9e7223cd52fcfd818493413f8331ba537fbb7c5dcd8f59",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-014.json",
+      "bytes": 13859,
+      "sha256": "afed111e2113baeda6536915274c724ce8a9c4035afbfca61312e58ed39c1f41",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-015.json",
+      "bytes": 975,
+      "sha256": "88a4375dfa06dda7e71f92cad78e7db8ce15c2a09e9a03c2e93d2c1454f7b79b",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-016.json",
+      "bytes": 8320,
+      "sha256": "88dc175d75ddc2d3c884e3f431a2198dd98260ad4b7f9fe8126ffcf9197c890f",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-017.json",
+      "bytes": 16141,
+      "sha256": "4e5a5b050fe2e262a9f2a81e97ee1a82c73cdd6719b5090459779d7799b0c788",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-018.json",
+      "bytes": 1891,
+      "sha256": "ef893358e4573fd25c3aa1194e3f37605e7797cbc4ed06a7bc81be6b2025c51d",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-019.json",
+      "bytes": 1546,
+      "sha256": "116f78c5763256c7cb5bb50f4ea519573f6c5b44f2940fa03e57ca8584c5577d",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-020.json",
+      "bytes": 1642,
+      "sha256": "1de4e5254e0112246c56a782ba2564e0e2101e139b56354ebd5d311065f7a088",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-021.json",
+      "bytes": 4508,
+      "sha256": "68f616174d85e71cfd4a226ff5902a6d46d3f731caae4836c9f43708e0dd06aa",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-022.json",
+      "bytes": 2167,
+      "sha256": "5844656c0ba21ba366d01f4611b1c41b74612a1b5c150a988439a0fce3f6425a",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-023.json",
+      "bytes": 4389,
+      "sha256": "05f5ca3738ba628d52a2d6aee3f3ba0f812427363451aeb25f3ff1a441d37087",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-024.json",
+      "bytes": 4407,
+      "sha256": "9229f2752f309a8d93882732e11024037cae1815d5a1f4ac6d6794508594d6d8",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-025.json",
+      "bytes": 3884,
+      "sha256": "ee23f1f459b2461ff42d84216da2aa57b173544167e9cc49b8a093afeb1d82f6",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-026.json",
+      "bytes": 50160,
+      "sha256": "5c40dadcf2977ba66cb2477631064a4c2dd73dce67b808eca4f4c24cf533c23f",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-028.json",
+      "bytes": 44451,
+      "sha256": "3109a1d129b7c75a8edcc0cb7500808b8c4fbedbba498c5f5ad9b5ceff9e0499",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-029.json",
+      "bytes": 64786,
+      "sha256": "a48770ff2409cbd468ace259d4330a5f03814b8dd317af081761948c0d909a18",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-030.json",
+      "bytes": 20735,
+      "sha256": "97c1150910c0da4fa550f2a98ab73a63dfa1f50bd5bb4b82ffadb34969505e07",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-031.json",
+      "bytes": 40823,
+      "sha256": "49e46d4bcc983d031d0ed9c67dad8b7f0fbb2792472035cbb451a8ec0d05aa48",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-032.json",
+      "bytes": 47235,
+      "sha256": "c60d875c7047aec97604ed5e965ad617e6e3027ded92b4247b5d90ee8049e93e",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-033.json",
+      "bytes": 70020,
+      "sha256": "5778e0b75d4592288995f766449e6e3b6cf068bd4ffe56bab780a159211e1507",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-034.json",
+      "bytes": 71697,
+      "sha256": "d1caed969f70716b20c5d3673ff3610e7e072392e32d1e7a4503aaa522a3ed2b",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-035.json",
+      "bytes": 13423,
+      "sha256": "68c8d5904fca30d3930527a0078f07a9bc6323c8fee60c9061b90d43b218b9f3",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-036.json",
+      "bytes": 85337,
+      "sha256": "be02a3adaa00934e56a1490486e99b1d2b54505c2708ae7559fe4c44080e3d0e",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-037.json",
+      "bytes": 18935,
+      "sha256": "0a1dfede39528336b519676e83295bf3ff8e550ad4a5a5d1331fbd1752f0b882",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-038.json",
+      "bytes": 19439,
+      "sha256": "326448390da5b7ee76ae1d685d7a59ae96f22d1417471506b21836889b643420",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-039.json",
+      "bytes": 59066,
+      "sha256": "bf370ce226b7803831f12769535e0b64a2e5e2f27436a7f2049bc7222047f5c6",
+      "validJson": true
+    },
+    {
+      "path": "data/vocabulary/batch-040.json",
+      "bytes": 59670,
+      "sha256": "b50a6afe930f1dec45eff30138171c58eef9d88542da582f9bcb06167a7db0e8",
+      "validJson": true
+    }
+  ]
+}
