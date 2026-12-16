@@ -293,11 +293,19 @@ export function detailCard(w){
   const rawW=String(w.word||''),folded=rawW.normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   const hasAccent=folded!==rawW;
   const accentNote=hasAccent?(folded.toLowerCase()==='resume'?'Từ mượn tiếng Pháp (không dấu: resume). Phân biệt: résumé (danh từ = sơ yếu lý lịch/CV) ≠ resume (động từ tiếng Anh = tiếp tục).':`Từ có dấu / từ mượn (tìm không dấu: ${folded}).`):'';
+  const uniq=arr=>[...new Set(arr.map(x=>String(x||'').trim()).filter(Boolean))];
+  const syns=uniq([...(Array.isArray(w.synonyms)?w.synonyms:[]),...senses.flatMap(s=>Array.isArray(s.synonyms)?s.synonyms:[])]);
+  const ants=uniq([...(Array.isArray(w.antonyms)?w.antonyms:[]),...senses.flatMap(s=>Array.isArray(s.antonyms)?s.antonyms:[])]);
+  const vf=w.verb_forms&&typeof w.verb_forms==='object'?w.verb_forms:null;
+  const vfParts=vf?[['V1',vf.v1],['V2',vf.v2],['V3',vf.v3],['V-ing',vf.ving],['V-s/es',vf.vs_es]].filter(([,v])=>v):[];
   return `<article class="card stack" aria-label="Chi tiết từ: ${esc(w.word)}">
-  <div class="row sp"><div class="grow"><h2 class="wrap">${esc(w.word)}</h2><div class="mut wrap">${esc(w.phonetic?.us||'')} ${w.phonetic?.uk?`· UK ${esc(w.phonetic.uk)}`:''} ${w._letter?`· ${esc(w._letter)}`:''}</div></div><span class="badge">${esc(w.cefr_level||'')}</span></div>
-  <div class="chips" aria-label="Chủ đề">${(w.topics||[]).map(t=>`<span class="badge topic-tag">${esc(t)}</span>`).join('')}</div>
+  <div class="row sp"><div class="grow"><h2 class="wrap">${esc(w.word)}</h2><div class="mut wrap">${esc(w.phonetic?.us||'')} ${w.phonetic?.uk&&w.phonetic.uk!==w.phonetic?.us?`· UK ${esc(w.phonetic.uk)}`:''} ${w._letter?`· ${esc(w._letter)}`:''}</div></div><div class="row" style="gap:6px">${w.cefr_level?`<span class="badge">${esc(w.cefr_level)}</span>`:''}${w.ielts_band?`<span class="badge topic-tag">IELTS ${esc(w.ielts_band)}</span>`:''}</div></div>
+  ${(w.topics||[]).length||w.domain?`<div class="chips" aria-label="Chủ đề">${w.domain?`<span class="badge topic-tag">${esc(w.domain)}</span>`:''}${(w.topics||[]).map(t=>`<span class="badge topic-tag">${esc(t)}</span>`).join('')}</div>`:''}
   <div><h3>Nghĩa</h3>${senses.map(s=>{const en=String(s.definition_en||'').trim(),vi=String(s.meaning_vi||'').trim();return `<div class="stack" style="gap:4px;margin-top:8px"><b class="sm">${esc(posLabel(s.pos))}</b><p class="wrap">${esc(vi)}</p>${en&&en!==vi?`<p class="mut sm wrap">${esc(en)}</p>`:''}</div>`}).join('')||'<p class="mut sm">Chưa có nghĩa trong dữ liệu.</p>'}</div>
+  ${vfParts.length?`<div><h3>Chia động từ</h3><div class="chips" style="margin-top:4px">${vfParts.map(([k,v])=>`<span class="badge"><b>${esc(k)}:</b> ${esc(v)}</span>`).join('')}</div></div>`:''}
   ${ex.length?`<div><h3>Ví dụ</h3>${ex.map(e=>`<div style="margin-top:8px"><p class="wrap">${esc(e.en)}</p><p class="mut sm wrap">${esc(e.vi)}</p></div>`).join('')}</div>`:''}
+  ${syns.length?`<div><h3>Từ đồng nghĩa</h3><div class="chips" style="margin-top:4px">${syns.map(s=>`<span class="badge">${esc(s)}</span>`).join('')}</div></div>`:''}
+  ${ants.length?`<div><h3>Từ trái nghĩa</h3><div class="chips" style="margin-top:4px">${ants.map(a=>`<span class="badge">${esc(a)}</span>`).join('')}</div></div>`:''}
   ${accentNote?`<div class="card tint sm"><b>Nhận biết mặt chữ:</b> ${esc(accentNote)}</div>`:''}
   ${tipText?`<div><h3>Mẹo ghi nhớ</h3><p class="wrap sm">${esc(tipText)}</p></div>`:''}
   ${(w.collocations||[]).length?`<div><h3>Cụm từ thường đi kèm</h3><p class="wrap sm">${esc(w.collocations.join(' · '))}</p></div>`:''}

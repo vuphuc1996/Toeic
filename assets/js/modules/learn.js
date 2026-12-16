@@ -107,7 +107,8 @@ reg('review',{title:'Ôn tập ngắt quãng',render:()=>{
       ${bar((r.i+1)/r.queue.length*100,'Tiến độ ôn')}
       <div class="row sp"><div class="wrap"><h2>${esc(w.word)}</h2><p class="mut">${esc(w.phonetic||'')}</p></div><button class="btn sm" data-act="speak" data-arg="${esc(w.word)}">${icon('lis',17,'currentColor')} Nghe</button></div>
       ${r.rev?`<div class="card tint stack" style="gap:6px"><b class="wrap">${esc(w.meaning||'')}</b>${def?`<p class="mut sm wrap">${esc(def)}</p>`:''}${w.example?`<p class="sm wrap">“${esc(w.example.en)}” — <span class="mut">${esc(w.example.vi||'')}</span></p>`:''}</div>
-      <div class="row">${['Chưa nhớ','Hơi nhớ','Đã nhớ'].map((x,q)=>`<button class="btn ${q===2?'p':''}" data-act="rnext" data-arg="${q}">${x}</button>`).join('')}</div>`
+      <div class="row">${['Chưa nhớ','Hơi nhớ','Đã nhớ'].map((x,q)=>`<button class="btn ${q===2?'p':''}" data-act="rnext" data-arg="${q}">${x}</button>`).join('')}</div>
+      <p class="sm mut"><b>Chưa nhớ:</b> ôn lại sớm và lùi bậc · <b>Hơi nhớ:</b> giữ bậc hiện tại · <b>Đã nhớ:</b> tăng bậc và giãn ngày ôn.</p>`
       :`<p class="mut">Hãy thử tự nhớ nghĩa trước khi mở đáp án.</p><div><button class="btn p" data-act="rrev">Xem đáp án</button></div>`}
     </div>`;
     }
