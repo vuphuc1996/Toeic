@@ -4658,7 +4658,7 @@
       "contentSource": "original-editorial",
       "editorialBatch": "042",
       "contentBatch": "batch-042-part5-large-expansion",
-      "editorialStatus": "verified",
+      "editorialStatus": "archived-duplicate",
       "reviewNote": "independent-audit-passed-phase4",
       "tip": "Mẹo 5 giây: Chủ ngữ là vật không tự thực hiện hành động + thấy 'be / been / modal be' => chọn V3/ed. (Điểm ngữ pháp: Passive structure in business)"
     },
@@ -26008,7 +26008,7 @@
       "topic": "Purchasing",
       "grammarCategory": "Conjunctions",
       "grammarPoint": "Unless",
-      "explanation": "'Unless' = trừ khi.",
+      "explanation": "Chọn 'Unless' (trừ khi = nếu không) để nối mệnh đề điều kiện phủ định: nếu nhà cung cấp không hạ báo giá, chúng tôi sẽ đổi nhà cung cấp. Loại 'Although' (mặc dù) và 'Because' (vì) do sai logic câu điều kiện; loại 'Despite' vì đây là giới từ, không đi trước mệnh đề S + V.",
       "translationVi": "Trừ khi nhà cung cấp hạ báo giá, chúng tôi sẽ đổi nhà cung cấp.",
       "singleAnswerReason": "'Unless' = trừ khi.",
       "optionExplanations": [
@@ -33958,7 +33958,7 @@
       "topic": "Shopping",
       "grammarCategory": "Conjunctions",
       "grammarPoint": "Once + S + V",
-      "explanation": "'Once' = một khi.",
+      "explanation": "Chọn 'Once' (một khi / ngay khi) đứng trước mệnh đề thời gian S + V (hiện tại đơn) để chỉ kết quả sẽ xảy ra ở mệnh đề chính ('will move faster'). Loại 'Despite' và 'Without' vì là giới từ, không theo sau bởi mệnh đề; loại 'Until' (cho đến khi) vì không hợp nghĩa nhân quả tích cực.",
       "translationVi": "Một khi máy quét mới được lắp đặt, hàng chờ thanh toán sẽ nhanh hơn.",
       "singleAnswerReason": "'Once' = một khi.",
       "optionExplanations": [
@@ -34708,7 +34708,7 @@
       "topic": "Shipping",
       "grammarCategory": "Conjunctions",
       "grammarPoint": "Unless",
-      "explanation": "'Unless' = trừ khi.",
+      "explanation": "Chọn 'Unless' (trừ khi) để diễn tả điều kiện phủ định: nếu người giao hàng không đến trước 4:00 chiều, chúng tôi sẽ gửi vào ngày mai. Loại 'Although' và 'Because' vì sai quan hệ điều kiện; loại 'Despite' vì là giới từ, không dùng trước mệnh đề.",
       "translationVi": "Trừ khi người giao hàng đến trước 4:00 chiều, chúng tôi sẽ gửi vào ngày mai.",
       "singleAnswerReason": "'Unless' = trừ khi.",
       "optionExplanations": [
@@ -35908,7 +35908,7 @@
       "topic": "Marketing",
       "grammarCategory": "Conjunctions",
       "grammarPoint": "Once + S + V",
-      "explanation": "'Once' = một khi.",
+      "explanation": "Chọn 'Once' (một khi / ngay sau khi) làm liên từ nối mệnh đề chỉ thời gian ở thì hiện tại đơn với mệnh đề chính ở tương lai đơn ('will start'). Loại 'Despite', 'During' và 'Without' vì cả ba đều là giới từ, chỉ đi với cụm danh từ hoặc V-ing.",
       "translationVi": "Một khi khách hàng duyệt bố cục, việc in ấn sẽ bắt đầu ngay.",
       "singleAnswerReason": "'Once' = một khi.",
       "optionExplanations": [
@@ -36628,7 +36628,7 @@
       "topic": "Purchasing",
       "grammarCategory": "Conjunctions",
       "grammarPoint": "Unless = If not",
-      "explanation": "'Unless' = trừ khi.",
+      "explanation": "Chọn 'Unless' (trừ khi = if not) vì nghĩa câu là nếu nhà cung cấp không xác nhận còn hàng trước trưa thì chúng tôi sẽ đặt chỗ khác. Loại 'If', 'Once' và 'Since' vì đều mang nghĩa khẳng định, làm ngược logic câu.",
       "translationVi": "Trừ khi nhà cung cấp xác nhận còn hàng trước trưa, chúng tôi sẽ đặt chỗ khác.",
       "singleAnswerReason": "'Unless' = trừ khi.",
       "optionExplanations": [
@@ -41708,7 +41708,7 @@
       "topic": "EVENT",
       "grammarCategory": "SENTENCE",
       "grammarPoint": "Correlative Conjunction",
-      "explanation": "'Both A and B'.",
+      "explanation": "Chọn 'and' theo cấu trúc liên từ tương quan 'Both A and B' (cả A lẫn B), nối hai cụm danh từ đồng đẳng làm chủ ngữ số nhiều (đi với động từ 'require'). Loại 'or' (đi với 'either'), 'nor' (đi với 'neither') và 'but' (không đi với 'both').",
       "translationVi": "Cả hội thảo buổi sáng và tọa đàm buổi chiều đều yêu cầu đăng ký.",
       "singleAnswerReason": "'Both A and B'.",
       "optionExplanations": [
@@ -42399,7 +42399,7 @@
       "topic": "MEETING",
       "grammarCategory": "SENTENCE",
       "grammarPoint": "Correlative Conjunction",
-      "explanation": "'both A and B'.",
+      "explanation": "Chọn 'and' theo cặp liên từ tương quan 'both A and B' (vừa A vừa B), nối hai tính từ song song 'informative' và 'engaging'. Loại 'or' (either...or), 'nor' (neither...nor) và 'but' (not only...but also).",
       "translationVi": "Bài thuyết trình của ông Kim vừa nhiều thông tin vừa cuốn hút.",
       "singleAnswerReason": "'both A and B'.",
       "optionExplanations": [
@@ -42489,7 +42489,7 @@
       "topic": "OFFICE",
       "grammarCategory": "CLAUSE",
       "grammarPoint": "Conditional Conjunction",
-      "explanation": "'If' = nếu.",
+      "explanation": "Chọn 'If' (nếu) để mở đầu câu điều kiện loại 1 kết hợp mệnh đề mệnh lệnh ('send it...'): nếu hoàn thành bản nháp sớm thì gửi cho biên tập viên. Loại 'Unless' (trừ khi) vì ngược nghĩa; loại 'Despite' và 'During' vì là giới từ, không đứng trước mệnh đề.",
       "translationVi": "Nếu bạn hoàn thành bản nháp sớm, hãy gửi cho biên tập viên.",
       "singleAnswerReason": "'If' = nếu.",
       "optionExplanations": [
@@ -43179,7 +43179,7 @@
       "topic": "EVENT",
       "grammarCategory": "SENTENCE",
       "grammarPoint": "Correlative Conjunction",
-      "explanation": "'Neither...nor'.",
+      "explanation": "Chọn 'nor' theo cấu trúc liên từ tương quan 'Neither A nor B' (không A cũng không B), ở đây động từ 'was tested' chia theo chủ ngữ gần hơn 'the microphone'. Loại 'or' (either...or), 'and' (both...and) và 'but'.",
       "translationVi": "Cả máy chiếu lẫn micro đều chưa được kiểm tra trước sự kiện.",
       "singleAnswerReason": "'Neither...nor'.",
       "optionExplanations": [
@@ -43329,7 +43329,7 @@
       "topic": "CUSTOMER",
       "grammarCategory": "CLAUSE",
       "grammarPoint": "Conditional Conjunction",
-      "explanation": "'unless' = trừ khi.",
+      "explanation": "Chọn 'unless' (trừ khi = nếu không) vì phù hợp ngữ cảnh phủ định: chúng tôi không thể hoàn tiền nếu bạn không cung cấp hóa đơn gốc. Loại 'if' và 'provided' (miễn là) vì mang nghĩa điều kiện khẳng định; loại 'since' (vì/từ khi) do sai quan hệ điều kiện.",
       "translationVi": "Chúng tôi không thể hoàn tiền trừ khi bạn cung cấp hóa đơn gốc.",
       "singleAnswerReason": "'unless' = trừ khi.",
       "optionExplanations": [
@@ -57651,7 +57651,7 @@
       "grammarPoint": "Adjective before noun",
       "explanation": "Áp dụng điểm ngữ pháp 'Adjective before noun' nên chọn 'unauthorized'.\nA. unauthorized — đúng.\nB. unauthorize.\nC. authority.\nD. author.",
       "translationVi": "Bảo hành mất hiệu lực nếu thiết bị bị mở bởi cửa hàng sửa chữa không được ủy quyền.",
-      "editorialStatus": "approved"
+      "editorialStatus": "archived-duplicate"
     },
     {
       "id": "p5-new-636",
@@ -58076,7 +58076,7 @@
       "grammarPoint": "Adjective after 'remain'",
       "explanation": "Áp dụng điểm ngữ pháp 'Adjective after 'remain'' nên chọn 'accessible'.\nA. accessible — đúng.\nB. access.\nC. accessibility.\nD. accessibly.",
       "translationVi": "Mọi tủ điện phải luôn dễ tiếp cận mọi lúc để xử lý khẩn cấp.",
-      "editorialStatus": "approved"
+      "editorialStatus": "archived-duplicate"
     },
     {
       "id": "p5-new-661",
