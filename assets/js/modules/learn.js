@@ -1,21 +1,156 @@
-// Learning sessions: Flashcards (strictly 10 words), Spaced Repetition Review, Mock Test (Part 5 & TOEIC L&R 40/100/200).
+// Learning sessions: Flashcards (10 words + active retrieval quiz), Unified Spaced Review Engine, Mock Test (Part 5 & TOEIC L&R 40/100/200).
 // Session state machine: idle -> active -> paused/saved -> completed. Persisted via sessions.js.
-import {reg} from '../router.js';
+import {reg,go} from '../router.js';
 import {icon} from '../ui/icons.js';
 import {esc} from '../ui/util.js';
 import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
 import {getSession,setSession,states} from './sessions.js';
-import {flashcardsPool,reviewQueue,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
+import {flashcardsPool,vocabPool,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
 import {categories,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
 import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml,isValidPerm} from './shared.js';
+import {recordQuestionReview,recordReviewSessionSummary,questionReviewKey,buildUnifiedReviewQueue,questionReviewStats,getWeakTopicsSummary} from './review-bank.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
 
-/* ================= Flashcards — always 10 words per session ================= */
+const shuffle=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const normFill=s=>String(s||'').trim().replace(/\s+/g,' ').toLowerCase();
+const letterCount=s=>(String(s||'').match(/[a-zA-Z]/g)||[]).length;
+
+function wordMeta(w){
+  const meaning=w?.meaning||w?.senses?.[0]?.meaning_vi||'';
+  const rawDef=w?.definition||w?.senses?.[0]?.definition_en||'';
+  const definition=rawDef&&rawDef.trim()!==meaning.trim()?rawDef:'';
+  const phon=w?.phonetic?.us||w?.phonetic||'';
+  const pos=w?.pos||w?.senses?.[0]?.pos||'';
+  const ex=w?.example||w?.examples?.[0]||null;
+  const tip=w?.tips||w?.tip||'';
+  const cefr=w?.cefr||w?.cefr_level||'';
+  return {meaning,definition,phon,pos,ex,tip,cefr};
+}
+
+// Builds a fill-in-the-missing-letters mask keeping ~20–30% spaced hint letters while preserving spaces, hyphens, and apostrophes.
+function buildFillMask(word){
+  const chars=[...String(word||'')];
+  const letterIdxs=[];
+  chars.forEach((ch,idx)=>{if(/[a-zA-Z]/.test(ch))letterIdxs.push(idx)});
+  const totalLetters=letterIdxs.length;
+  const keepCount=totalLetters>=4?Math.max(1,Math.min(Math.floor(totalLetters*0.3),Math.round(totalLetters*0.25)||1)):1;
+  const keepSet=new Set();
+  if(totalLetters>0){
+    keepSet.add(letterIdxs[0]);
+    if(keepCount>1){
+      const step=Math.max(2,Math.floor(totalLetters/keepCount));
+      for(let k=step;k<totalLetters&&keepSet.size<keepCount;k+=step){
+        keepSet.add(letterIdxs[k]);
+      }
+      if(keepSet.size<keepCount&&totalLetters>3)keepSet.add(letterIdxs[totalLetters-1]);
+    }
+  }
+  const tokens=chars.map((ch,idx)=>{
+    if(!/[a-zA-Z]/.test(ch))return {ch,type:'sep'};
+    if(keepSet.has(idx))return {ch,type:'hint'};
+    return {ch:'_',type:'blank'};
+  });
+  const maskText=tokens.map(t=>t.ch).join(' ');
+  return {tokens,maskText,hintCount:keepSet.size,totalLetters};
+}
+
+function renderFillMaskHtml(mask){
+  const tokens=mask?.tokens||[];
+  return `<div class="fill-mask" aria-label="Gợi ý chữ cái">${tokens.map(t=>
+    t.type==='hint'?`<span class="fill-char fill-hint">${esc(t.ch)}</span>`:
+    t.type==='blank'?`<span class="fill-char fill-blank" aria-hidden="true">_</span>`:
+    `<span class="fill-sep">${t.ch===' '?'&nbsp;':esc(t.ch)}</span>`
+  ).join('')}</div>`;
+}
+
+// Smart distractors for Vocab A/B/C/D: prioritize matching POS/CEFR, strictly non-duplicate display text.
+function buildVocabAbcdQuestion(w, pool, dir='en2vi'){
+  const m=wordMeta(w);
+  let modeDir=dir;
+  if(modeDir==='def2en'&&!m.definition)modeDir='vi2en';
+  if(!m.meaning&&m.definition)modeDir='def2en';
+  const isViPrompt=modeDir==='vi2en'||modeDir==='def2en';
+  const correctText=isViPrompt?w.word:m.meaning;
+  const correctNorm=normFill(correctText);
+  const used=new Set([correctNorm]);
+
+  const candidates=pool.filter(p=>p&&p.id!==w.id&&normFill(p.word)!==normFill(w.word));
+  const samePos=candidates.filter(p=>m.pos&&p.pos===m.pos);
+  const sameCefr=candidates.filter(p=>m.cefr&&p.cefr===m.cefr&&(!m.pos||p.pos!==m.pos));
+  const rest=candidates.filter(p=>(!m.pos||p.pos!==m.pos)&&(!m.cefr||p.cefr!==m.cefr));
+  const ordered=[...shuffle(samePos),...shuffle(sameCefr),...shuffle(rest)];
+
+  const distractors=[];
+  for(const c of ordered){
+    if(distractors.length>=3)break;
+    const cm=wordMeta(c);
+    const label=isViPrompt?c.word:cm.meaning;
+    const norm=normFill(label);
+    if(!norm||used.has(norm))continue;
+    used.add(norm);
+    distractors.push(label);
+  }
+  while(distractors.length<3){
+    const fallback=isViPrompt?`option_${distractors.length+1}`:`Phương án ${distractors.length+1}`;
+    distractors.push(fallback);
+  }
+
+  const rawChoices=[correctText,...distractors];
+  const perm=shuffle([0,1,2,3]);
+  const prompt=modeDir==='vi2en'
+    ?`Chọn từ tiếng Anh có nghĩa là: “${m.meaning}”`
+    :modeDir==='def2en'
+      ?`Chọn từ tiếng Anh khớp định nghĩa: “${m.definition}”`
+      :`Từ “${w.word}” ${m.phon?`(${m.phon}) `:''}có nghĩa tiếng Việt là gì?`;
+
+  return {
+    mode:'abcd',
+    dir:modeDir,
+    prompt,
+    choices:rawChoices,
+    answerIndex:0,
+    perm
+  };
+}
+
+function renderSummaryCardHtml(sum, opts={}){
+  if(!sum)return '';
+  const isFlash=opts.kind==='flashcards';
+  const weakList=(sum.weakItems||[]).slice(0,6);
+  const title=isFlash?'Hoàn thành phiên Flashcards & Kiểm tra 10 từ':'Hoàn thành phiên Ôn tập tổng hợp';
+  return `<section class="card stack summary-card" aria-label="Tổng kết phiên học">
+    <div class="row sp">
+      <div class="grow">
+        <span class="badge badge-ok">TỔNG KẾT PHIÊN HỌC</span>
+        <h3 style="margin-top:6px">${esc(title)}</h3>
+      </div>
+      <span class="badge">${sum.firstAccPct}% đúng ngay lần 1</span>
+    </div>
+    <div class="summary-kpis">
+      <div class="rkpi"><span class="sm mut">Tổng mục kiểm tra</span><b>${sum.totalChecked}</b><small class="mut">${sum.totalAttempts} lượt trả lời</small></div>
+      <div class="rkpi"><span class="sm mut">Đúng ngay lần 1</span><b style="color:var(--ok)">${sum.firstRight}</b><small class="mut">Tỉ lệ chính xác: ${sum.firstAccPct}%</small></div>
+      <div class="rkpi"><span class="sm mut">Sai ở lần 1</span><b style="color:var(--err)">${sum.firstWrong}</b><small class="mut">Tách riêng khỏi đúng lần 1</small></div>
+      <div class="rkpi"><span class="sm mut">Đã làm lại &amp; sửa đúng</span><b style="color:var(--blue)">${sum.recovered}</b><small class="mut">Tỉ lệ phục hồi: ${sum.recoveryPct}%</small></div>
+    </div>
+    <div class="card tint stack" style="gap:6px">
+      <div class="row sp sm"><span>Mục đến hạn / cần ôn tiếp theo</span><b>${sum.nextDueCount} mục</b></div>
+      ${sum.weakestTopic?`<div class="row sp sm"><span>Chủ điểm / nguồn cần chú ý nhất</span><b>${esc(sum.weakestTopic)}</b></div>`:''}
+      ${weakList.length?`<div class="stack" style="gap:4px"><span class="sm mut">Các mục từng sai trong phiên (đã được xếp ôn sớm):</span><div class="chips">${weakList.map(x=>`<span class="badge badge-warn">${esc(x)}</span>`).join('')}</div></div>`:`<p class="sm mut" style="margin:0">Không có mục nào bị sai ở lần 1 — trí nhớ rất vững!</p>`}
+    </div>
+    <div class="row">
+      ${opts.primaryBtn||''}
+      ${opts.secondaryBtn||''}
+      <a class="btn" href="#/buddy">Xem phân tích Buddy</a>
+    </div>
+  </section>`;
+}
+
+/* ================= Flashcards — always 10 words per session + mandatory 10-word retrieval quiz ================= */
 const FC_CEFR=['Tất cả','A1','A2','B1','B2','C1'];
 const F_OPT={topic:'Tất cả',cefr:'Tất cả',topics:null};
-function flDefault(){return {state:states.IDLE,ids:[],i:0,flip:false,answers:{},startedAt:0}}
+function flDefault(){return {state:states.IDLE,phase:'cards',ids:[],i:0,flip:false,answers:{},quiz:null,summary:null,startedAt:0}}
 function fl(){return getSession('flashcards')||flDefault()}
 async function ensureFcTopics(){
   if(F_OPT.topics)return F_OPT.topics;
@@ -23,15 +158,149 @@ async function ensureFcTopics(){
   return F_OPT.topics;
 }
 
+async function buildFlashcardQuiz(words){
+  const pool=await vocabPool();
+  const dirs=['en2vi','vi2en','def2en'];
+  let fillUsed=0;
+  const items=(words||[]).filter(Boolean).slice(0,10).map((w,idx)=>{
+    const m=wordMeta(w);
+    const canFill=letterCount(w.word)>=4;
+    // Mix ~40% Mode B fill-in and ~60% Mode A A/B/C/D cleanly.
+    const wantFill=canFill&&(idx%3===1||fillUsed<3&&idx>=6);
+    if(wantFill)fillUsed++;
+    const base={
+      idx,
+      wordId:w.id,
+      word:w.word,
+      meaning:m.meaning,
+      definition:m.definition,
+      phonetic:m.phon,
+      pos:m.pos,
+      cefr:m.cefr,
+      example:m.ex,
+      tip:m.tip,
+      topics:w.topics||[],
+      firstTried:false,
+      wrongInSession:false,
+      wrongCount:0,
+      recovered:false
+    };
+    if(wantFill){
+      return {
+        ...base,
+        mode:'fill',
+        prompt:`Điền từ tiếng Anh phù hợp (giữ nguyên dấu cách/gạch nối nếu có):`,
+        mask:buildFillMask(w.word)
+      };
+    }
+    const qData=buildVocabAbcdQuestion(w,pool,dirs[idx%dirs.length]);
+    return {...base,...qData};
+  });
+  return {
+    items,
+    queue:items.map((_,i)=>i),
+    cursor:0,
+    curInput:'',
+    answered:false,
+    lastResult:null,
+    stats:{totalItems:items.length,firstRight:0,firstWrong:0,recovered:0,totalAttempts:0,wrongWords:[]}
+  };
+}
+
+function renderFlashQuiz(f){
+  const q=f.quiz;
+  if(!q||!q.items?.length)return empty('Không có dữ liệu bài kiểm tra','Hãy bắt đầu một phiên 10 từ mới.','<div><button class="btn p" data-act="fstart">Bắt đầu phiên mới</button></div>');
+  const itemIdx=q.queue[q.cursor];
+  const item=q.items[itemIdx];
+  if(!item)return empty('Phiên kiểm tra đã xong','Nhấn tiếp tục để xem tổng kết.');
+  const doneUnique=q.items.filter(x=>x.firstTried&&!x.wrongInSession||x.recovered).length;
+  const totalUnique=q.items.length;
+  const lr=q.lastResult;
+  const isRetry=item.wrongCount>0&&!(q.answered&&lr?.correct);
+
+  const feedbackHtml=q.answered&&lr?`<div class="card ${lr.correct?'ok':'warn'} stack" style="gap:6px" data-quiz-feedback>
+    <div class="row sp">
+      <b>${lr.correct?(lr.recovered?'✓ Đã sửa đúng (tính là câu phục hồi)':'✓ Chính xác ngay lần đầu!'):'✕ Chưa đúng — từ này sẽ quay lại để bạn làm lại'}</b>
+      <span class="badge ${lr.correct?'badge-ok':'badge-warn'}">${lr.correct?'Đã qua':'Cần làm lại'}</span>
+    </div>
+    <div><b>${esc(item.word)}</b> ${item.phonetic?`<span class="mut sm">${esc(item.phonetic)}</span>`:''} ${item.pos?`<span class="badge">${esc(posLabel(item.pos))}</span>`:''}</div>
+    <p class="sm" style="margin:0">Nghĩa: <b>${esc(item.meaning)}</b>${item.definition?` · <span class="mut">${esc(item.definition)}</span>`:''}</p>
+    ${item.example?.en?`<p class="sm mut" style="margin:0">“${esc(item.example.en)}”${item.example.vi?` — ${esc(item.example.vi)}`:''}</p>`:''}
+    ${item.tip?`<p class="sm" style="margin:0"><b>Mẹo nhớ:</b> ${esc(item.tip)}</p>`:''}
+    <div class="row"><button class="btn sm" data-act="speak" data-arg="${esc(item.word)}">${icon('lis',16,'currentColor')} Nghe phát âm</button><button class="btn p" data-act="fqcont" style="margin-left:auto">${q.cursor<q.queue.length-1?'Câu tiếp theo →':'Xem tổng kết phiên →'}</button></div>
+  </div>`:'';
+
+  if(item.mode==='fill'){
+    return `<div class="stack" style="max-width:640px;margin:auto">
+      <div class="row sp sm">
+        <b>Kiểm tra ghi nhớ · Đã xong ${doneUnique}/${totalUnique} từ</b>
+        <span class="badge ${isRetry?'badge-warn':'topic-tag'}">${isRetry?'Làm lại từ chưa đúng':'Điền chữ cái còn thiếu'}</span>
+      </div>
+      ${bar(Math.round((doneUnique/Math.max(1,totalUnique))*100),'Tiến độ kiểm tra 10 từ')}
+      <section class="card q stack">
+        <div class="row sp">
+          <div class="grow">
+            <div class="sm mut">Nghĩa tiếng Việt</div>
+            <h3 class="wrap" style="margin-top:2px">${esc(item.meaning)}</h3>
+            ${item.definition?`<p class="sm mut wrap" style="margin-top:4px">${esc(item.definition)}</p>`:''}
+          </div>
+          <button type="button" class="btn sm" data-act="speak" data-arg="${esc(item.word)}">${icon('lis',17,'currentColor')} Nghe từ</button>
+        </div>
+        ${item.pos||item.cefr?`<div class="row">${item.pos?`<span class="badge">${esc(posLabel(item.pos))}</span>`:''}${item.cefr?`<span class="badge">${esc(item.cefr)}</span>`:''}${item.phonetic?`<span class="sm mut">${esc(item.phonetic)}</span>`:''}</div>`:''}
+        ${renderFillMaskHtml(item.mask)}
+        <div class="stack sm">
+          <label class="sm mut" for="fq-fill">Gõ đầy đủ từ tiếng Anh (không phân biệt hoa/thường, giữ khoảng trắng hoặc dấu gạch nối):</label>
+          <div class="row">
+            <input id="fq-fill" class="in grow" data-in="ffill" value="${esc(q.curInput||'')}" placeholder="Nhập từ tiếng Anh…" autocomplete="off" autocapitalize="none" spellcheck="false" ${q.answered?'disabled':''}>
+            ${q.answered?'':`<button type="button" class="btn p" data-act="ffillsub">Kiểm tra</button>`}
+          </div>
+        </div>
+        ${feedbackHtml}
+      </section>
+    </div>`;
+  }
+
+  const perm=isValidPerm(item.perm,(item.choices||[]).length)?item.perm:[0,1,2,3];
+  return `<div class="stack" style="max-width:640px;margin:auto">
+    <div class="row sp sm">
+      <b>Kiểm tra ghi nhớ · Đã xong ${doneUnique}/${totalUnique} từ</b>
+      <span class="badge ${isRetry?'badge-warn':'topic-tag'}">${isRetry?'Làm lại từ chưa đúng':'Trắc nghiệm 4 lựa chọn'}</span>
+    </div>
+    ${bar(Math.round((doneUnique/Math.max(1,totalUnique))*100),'Tiến độ kiểm tra 10 từ')}
+    <section class="card q stack">
+      <div class="row sp">
+        <span class="sm mut">Câu ${q.cursor+1} / ${q.queue.length}${isRetry?' (ôn lại)':''}</span>
+        ${item.dir==='en2vi'?`<button type="button" class="btn sm" data-act="speak" data-arg="${esc(item.word)}">${icon('lis',17,'currentColor')} Nghe</button>`:''}
+      </div>
+      <h3 class="wrap">${esc(item.prompt)}</h3>
+      ${perm.map((oi,di)=>{
+        const isCorrectChoice=q.answered&&oi===item.answerIndex;
+        const isChosenWrong=q.answered&&lr&&!lr.correct&&lr.chosenOrig===oi;
+        const cls=isCorrectChoice?'ok':isChosenWrong?'bad':'';
+        return `<button class="opt ${cls}" data-act="fquizans" data-arg="${di}" ${q.answered?'disabled':''} aria-pressed="${q.answered&&lr?.chosenOrig===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(item.choices[oi])}</span></button>`;
+      }).join('')}
+      ${feedbackHtml}
+    </section>
+  </div>`;
+}
+
 reg('flashcards',{title:'Flashcards',render:()=>{
   const f=fl(),total=f.ids.length||10;
   let body='';
   if(f.state===states.COMPLETED){
-    body=`<div class="card stack"><span class="badge">PHIÊN ĐÃ HOÀN TẤT</span><h3>Bạn đã xem hết ${f.ids.length} thẻ</h3><p class="mut sm">Từ đã được ghi vào bộ ôn tập. Quay lại sau để ôn theo lịch ngắt quãng.</p><div class="row"><button class="btn p" data-act="fstart">Học 10 từ mới</button><a class="btn" href="#/review">Mở Ôn tập</a></div></div>`;
+    body=f.summary
+      ?renderSummaryCardHtml(f.summary,{
+        kind:'flashcards',
+        primaryBtn:`<button class="btn p" data-act="fstart">Học 10 từ mới</button>`,
+        secondaryBtn:`<a class="btn" href="#/review">Mở Ôn tập tổng hợp</a>`
+      })
+      :`<div class="card stack"><span class="badge">PHIÊN ĐÃ HOÀN TẤT</span><h3>Bạn đã hoàn thành 10 từ</h3><div class="row"><button class="btn p" data-act="fstart">Học 10 từ mới</button><a class="btn" href="#/review">Mở Ôn tập</a></div></div>`;
   }else if(f.state===states.IDLE){
-    body=`<div class="card stack"><span class="badge">PHIÊN 10 TỪ</span><h3>Sẵn sàng học 10 từ mới?</h3><p class="mut">Mỗi phiên có đúng 10 từ lấy từ kho từ vựng. Bạn có thể lọc theo trình độ CEFR hoặc chủ đề.</p>
+    body=`<div class="card stack"><span class="badge">PHIÊN 10 TỪ + KIỂM TRA GHI NHỚ</span><h3>Sẵn sàng học 10 từ mới?</h3><p class="mut">Mỗi phiên gồm đúng 10 thẻ từ vựng, tiếp theo là bài kiểm tra 10 câu (Trắc nghiệm A/B/C/D &amp; Điền chữ cái). Câu trả lời sai sẽ quay lại cho đến khi làm đúng.</p>
     <div><div class="sm mut" style="margin-bottom:6px">Trình độ CEFR</div>${chips('CEFR Flashcard',FC_CEFR,F_OPT.cefr,'fcefr')}</div>
     <div class="row"><button class="btn p" data-act="fstart">Bắt đầu phiên</button><a class="btn" href="#/dictionary">Chọn từ trong Từ điển</a></div></div>`;
+  }else if(f.phase==='quiz'){
+    body=renderFlashQuiz(f);
   }else{
     const w=f.words?.[f.i];
     if(!w){body=empty('Phiên không còn từ nào','Hãy bắt đầu một phiên mới.','<div><button class="btn p" data-act="fstart">Bắt đầu phiên mới</button></div>')}
@@ -50,11 +319,11 @@ reg('flashcards',{title:'Flashcards',render:()=>{
             ${tip?`<div class="fc-tip"><b>Mẹo ghi nhớ:</b> ${esc(tip)}</div>`:''}`
           :`<b>${esc(w.word)}</b><span class="mut">${esc(phon)}</span><span class="badge">${esc(w.cefr_level||'')}</span>`}</div>
       </button>
-      <div class="row"><button class="btn" data-act="speak" data-arg="${esc(w.word)}">${icon('lis',17,'currentColor')} Nghe</button><button class="btn" data-act="flip">Lật thẻ</button><button class="btn p" data-act="fnext" style="margin-left:auto">${f.i<total-1?'Thẻ tiếp →':'Hoàn thành'}</button></div>
+      <div class="row"><button class="btn" data-act="speak" data-arg="${esc(w.word)}">${icon('lis',17,'currentColor')} Nghe</button><button class="btn" data-act="flip">Lật thẻ</button><button class="btn p" data-act="fnext" style="margin-left:auto">${f.i<total-1?'Thẻ tiếp →':'Làm bài kiểm tra 10 từ →'}</button></div>
     </div>`;
     }
   }
-  return `${head('Flashcards','Học theo phiên đúng 10 từ · tách biệt với Ôn tập ngắt quãng.')}${body}`;
+  return `${head('Flashcards','Phiên đúng 10 từ · kết thúc bằng bài kiểm tra ghi nhớ chủ động.')}${body}`;
 }});
 
 export function flashTopic(v){F_OPT.topic=v;redraw()}
@@ -66,7 +335,7 @@ export async function flashStart(){
   toast({type:'info',title:'Đang tạo phiên',msg:'Chọn 10 từ từ kho từ vựng…'});
   const ids=await flashcardsPool(ctx.progress,{topic:F_OPT.topic,cefr:F_OPT.cefr});
   if(!ids.length)return toast({type:'warning',title:'Chưa có từ nào',msg:'Kho từ vựng chưa tải được. Hãy thử lại.'});
-  f.ids=ids.slice(0,10);f.state=states.ACTIVE;f.startedAt=Date.now();
+  f.ids=ids.slice(0,10);f.state=states.ACTIVE;f.phase='cards';f.startedAt=Date.now();
   f.words=await Promise.all(f.ids.map(id=>wordById(id)));
   setSession('flashcards',f);buddyEvent('flash_start');redraw();
 }
@@ -77,68 +346,562 @@ export async function flashNext(){
     markSeen(ctx.progress,f.ids[f.i]);
     f.answers[f.ids[f.i]]=f.flip?1:0;
   }
-  if(f.i<f.ids.length-1){f.i++;f.flip=false;setSession('flashcards',f)}
-  else{f.state=states.COMPLETED;setSession('flashcards',f);logMinutes(ctx.progress,5);toast({type:'success',title:'Hoàn thành phiên',msg:'Bạn đã xem '+f.ids.length+' thẻ.'});buddyEvent('flash_done')}
+  if(f.i<f.ids.length-1){
+    f.i++;f.flip=false;setSession('flashcards',f);
+  }else{
+    f.quiz=await buildFlashcardQuiz(f.words||[]);
+    f.phase='quiz';
+    f.state=states.ACTIVE;
+    setSession('flashcards',f);
+    toast({type:'info',title:'Kiểm tra ghi nhớ 10 từ',msg:'Hãy trả lời hết 10 câu để hoàn tất phiên học.'});
+    buddyEvent('curious');
+  }
   redraw();
 }
+
+function recordVocabRetrievalAttempt(item, correct, firstAttempt){
+  const rk=questionReviewKey('vocab',item.wordId,0);
+  recordQuestionReview(rk,{
+    kind:'vocab',
+    sourceId:item.wordId,
+    sourceTitle:item.word,
+    topic:(item.topics||[])[0]||'',
+    cefr:item.cefr||'',
+    pos:item.pos||'',
+    wordId:item.wordId,
+    word:item.word,
+    phonetic:item.phonetic||'',
+    meaning:item.meaning||'',
+    definition:item.definition||'',
+    tip:item.tip||'',
+    example:item.example||null,
+    prompt:item.prompt||item.word,
+    choices:item.choices||[],
+    answerIndex:Number.isInteger(item.answerIndex)?item.answerIndex:0
+  },correct,{firstAttempt});
+}
+
+function evaluateFlashQuizAnswer(f, isCorrect, chosenOrig=null){
+  const q=f.quiz;
+  if(!q||q.answered)return;
+  const itemIdx=q.queue[q.cursor];
+  const item=q.items[itemIdx];
+  if(!item)return;
+  const firstAttempt=!item.firstTried;
+  item.firstTried=true;
+  q.stats.totalAttempts=(q.stats.totalAttempts||0)+1;
+
+  if(firstAttempt){
+    if(isCorrect)q.stats.firstRight++;
+    else{
+      q.stats.firstWrong++;
+      item.wrongInSession=true;
+      if(!q.stats.wrongWords.includes(item.word))q.stats.wrongWords.push(item.word);
+    }
+  }
+
+  let recoveredNow=false;
+  if(isCorrect){
+    if(item.wrongInSession&&!item.recovered){
+      item.recovered=true;
+      recoveredNow=true;
+      q.stats.recovered++;
+    }
+    const rec=recordAnswer(ctx.progress,item.wordId,item.wrongInSession?0:2);
+    writeProgress(ctx.progress).catch(()=>{});
+    ctx.stats=stats(ctx.progress);
+    recordVocabRetrievalAttempt(item,true,firstAttempt);
+    if(recoveredNow)buddyEvent('review_recovered',{kind:'vocab',word:item.word});
+    else buddyEvent('review_answered',{correct:true,kind:'vocab',word:item.word});
+    if(!item.wrongInSession&&rec?.box>=5)buddyEvent('vocab_mastered',{word:item.word,box:rec.box});
+  }else{
+    item.wrongCount=(item.wrongCount||0)+1;
+    item.wrongInSession=true;
+    // Re-insert into queue so the learner MUST retry until answered right.
+    const insertAt=Math.min(q.queue.length,q.cursor+3);
+    q.queue.splice(insertAt,0,itemIdx);
+    recordVocabRetrievalAttempt(item,false,firstAttempt);
+    buddyEvent('review_wrong',{kind:'vocab',word:item.word,sourceTitle:item.word});
+  }
+
+  q.answered=true;
+  q.lastResult={correct:isCorrect,firstAttempt,recovered:recoveredNow,chosenOrig,willRetry:!isCorrect};
+  setSession('flashcards',f);
+  redraw();
+}
+
+export function flashFillInput(v){
+  const f=fl();
+  if(f.phase!=='quiz'||!f.quiz||f.quiz.answered)return;
+  f.quiz.curInput=String(v||'');
+  setSession('flashcards',f);
+}
+export function flashFillSubmit(){
+  const f=fl();
+  if(f.phase!=='quiz'||!f.quiz||f.quiz.answered)return;
+  const item=f.quiz.items[f.quiz.queue[f.quiz.cursor]];
+  if(!item||item.mode!=='fill')return;
+  const typed=String(f.quiz.curInput||'').trim();
+  if(!typed)return toast({type:'warning',title:'Chưa nhập từ',msg:'Hãy gõ từ tiếng Anh trước khi kiểm tra.'});
+  const ok=normFill(typed)===normFill(item.word);
+  evaluateFlashQuizAnswer(f,ok,null);
+}
+export function flashQuizAns(di){
+  const f=fl();
+  if(f.phase!=='quiz'||!f.quiz||f.quiz.answered)return;
+  const item=f.quiz.items[f.quiz.queue[f.quiz.cursor]];
+  if(!item||item.mode!=='abcd')return;
+  const perm=isValidPerm(item.perm,(item.choices||[]).length)?item.perm:[0,1,2,3];
+  const origIdx=perm[+di];
+  evaluateFlashQuizAnswer(f,origIdx===item.answerIndex,origIdx);
+}
+export async function flashQuizContinue(){
+  const f=fl();
+  if(f.phase!=='quiz'||!f.quiz||!f.quiz.answered)return;
+  stopSpeak();
+  const q=f.quiz;
+  q.answered=false;
+  q.lastResult=null;
+  q.curInput='';
+  if(q.cursor<q.queue.length-1){
+    q.cursor++;
+    setSession('flashcards',f);
+    redraw();
+    return;
+  }
+  const s=q.stats;
+  const totalChecked=q.items.length;
+  const curStats=stats(ctx.progress);
+  const qStats=questionReviewStats();
+  const summary={
+    type:'flashcard_quiz',
+    totalChecked,
+    firstRight:s.firstRight,
+    firstWrong:s.firstWrong,
+    recovered:s.recovered,
+    totalAttempts:s.totalAttempts,
+    firstAccPct:totalChecked?Math.round(s.firstRight/totalChecked*100):0,
+    recoveryPct:s.firstWrong?Math.round(s.recovered/s.firstWrong*100):100,
+    nextDueCount:(curStats?.due||0)+(qStats?.due||0),
+    weakItems:s.wrongWords||[],
+    weakestTopic:s.wrongWords?.length?`Từ vựng (${s.wrongWords[0]})`:''
+  };
+  recordReviewSessionSummary(summary);
+  logMinutes(ctx.progress,5);
+  ctx.stats=stats(ctx.progress);
+  f.summary=summary;
+  f.state=states.COMPLETED;
+  f.phase='done';
+  setSession('flashcards',f);
+  toast({type:'success',title:'Hoàn thành 10 từ',msg:`Đúng ngay lần 1: ${summary.firstRight}/${totalChecked} · Đã sửa đúng: ${summary.recovered}.`});
+  buddyEvent('flash_done',summary);
+  buddyEvent('review_session_completed',summary);
+  redraw();
+  await writeProgress(ctx.progress);
+}
+
 export function flashPause(){const f=fl();if(f.state===states.ACTIVE){f.state=states.PAUSED;setSession('flashcards',f)}}
 export function flashResume(){const f=fl();if(f.state===states.PAUSED||f.state===states.SAVED){f.state=states.ACTIVE;setSession('flashcards',f)}}
 export function flashSave(){const f=fl();if(f.state===states.ACTIVE){f.state=states.SAVED;setSession('flashcards',f)}}
 
-/* ================= Spaced Repetition Review — separate flow ================= */
-function rvDefault(){return {state:states.IDLE,queue:[],i:0,rev:false,results:{},startedAt:0}}
+/* ================= Unified Spaced Review & Active Retrieval Engine (#/review) ================= */
+function rvDefault(){return {state:states.IDLE,queue:[],cursor:0,curInput:'',answered:false,lastResult:null,stats:null,summary:null,focus:null,startedAt:0}}
 const rv=()=>getSession('review')||rvDefault();
+const identityPerm=q=>Array.from({length:(q?.choices||[]).length},(_,i)=>i);
 
-reg('review',{title:'Ôn tập ngắt quãng',render:()=>{
-  const r=rv(),due=ctx.stats?.due||0;
-  let body='';
-  if(r.state===states.COMPLETED){
-    const good=Object.values(r.results).filter(v=>v===2).length,bad=Object.values(r.results).filter(v=>v===0).length;
-    body=`<div class="card stack"><span class="badge">PHIÊN ĐÃ HOÀN TẤT</span><h3>Bạn đã ôn ${r.queue.length} từ</h3><p class="mut sm">Đã nhớ: ${good} · Hơi nhớ: ${Object.values(r.results).filter(v=>v===1).length} · Chưa nhớ: ${bad}. Lịch ôn của từng từ đã được cập nhật theo đáp án của bạn.</p><div class="row"><button class="btn p" data-act="rstart">Ôn tiếp từ đến hạn</button><a class="btn" href="#/dashboard">Về Trang chủ</a></div></div>`;
-  }else if(r.state===states.IDLE){
-    body=`<div class="card tint stack"><h3>Đến lúc ôn từ vựng</h3><p class="mut">${due?`${due} từ đang đến hạn · lịch ôn theo thuật toán ngắt quãng.`:'Chưa có từ nào đến hạn. Hãy học Flashcards trước — từ mới sẽ vào lịch ôn tự động.'}</p><div>${due?`<button class="btn p" data-act="rstart">Bắt đầu phiên ôn</button>`:`<a class="btn p" href="#/flashcards">Học từ mới</a>`}</div></div>`;
-  }else{
-    const w=r.queue[r.i];
-    if(!w)body=empty('Phiên ôn trống','Không có từ nào trong hàng đợi.','<div><button class="btn" data-act="rdone">Kết thúc</button></div>');
-    else{
-      const def=w.definition&&w.definition.trim()!==(w.meaning||'').trim()?w.definition:'';
-      body=`<div class="card stack" style="max-width:640px">
-      <div class="row sp sm"><b>Từ ${r.i+1} / ${r.queue.length}</b><span class="mut">${esc(w.cefr||'')}</span></div>
-      ${bar((r.i+1)/r.queue.length*100,'Tiến độ ôn')}
-      <div class="row sp"><div class="wrap"><h2>${esc(w.word)}</h2><p class="mut">${esc(w.phonetic||'')}</p></div><button class="btn sm" data-act="speak" data-arg="${esc(w.word)}">${icon('lis',17,'currentColor')} Nghe</button></div>
-      ${r.rev?`<div class="card tint stack" style="gap:6px"><b class="wrap">${esc(w.meaning||'')}</b>${def?`<p class="mut sm wrap">${esc(def)}</p>`:''}${w.example?`<p class="sm wrap">“${esc(w.example.en)}” — <span class="mut">${esc(w.example.vi||'')}</span></p>`:''}</div>
-      <div class="row">${['Chưa nhớ','Hơi nhớ','Đã nhớ'].map((x,q)=>`<button class="btn ${q===2?'p':''}" data-act="rnext" data-arg="${q}">${x}</button>`).join('')}</div>
-      <p class="sm mut"><b>Chưa nhớ:</b> ôn lại sớm và lùi bậc · <b>Hơi nhớ:</b> giữ bậc hiện tại · <b>Đã nhớ:</b> tăng bậc và giãn ngày ôn.</p>`
-      :`<p class="mut">Hãy thử tự nhớ nghĩa trước khi mở đáp án.</p><div><button class="btn p" data-act="rrev">Xem đáp án</button></div>`}
-    </div>`;
+const KIND_LABELS={
+  vocab:'Từ vựng',
+  grammar:'Ngữ pháp',
+  part5:'Part 5',
+  listening:'Nghe hiểu',
+  reading:'Đọc hiểu',
+  roadmap:'Lộ trình'
+};
+
+function renderReviewActive(r){
+  const item=r.queue[r.cursor];
+  if(!item)return empty('Phiên ôn trống','Không có mục nào trong hàng đợi.','<div><button class="btn" data-act="rdone">Kết thúc</button></div>');
+  const uniqueIds=new Set(r.queue.map(x=>x.reviewKey));
+  const totalUnique=r.stats?.totalUnique||uniqueIds.size||r.queue.length;
+  const doneUnique=(r.stats?.completedKeys||[]).length;
+  const lr=r.lastResult;
+  const isRetry=!!item._wrongCount&&!(r.answered&&lr?.correct);
+  const kindLbl=KIND_LABELS[item.kind]||item.part||'Câu hỏi';
+
+  const feedbackBox=r.answered&&lr?`<div class="card ${lr.correct?'ok':'warn'} stack" style="gap:6px" data-rv-feedback>
+    <div class="row sp">
+      <b>${lr.correct?(lr.recovered?'✓ Đã sửa đúng (tính là câu phục hồi)':'✓ Chính xác ngay lần đầu!'):'✕ Chưa đúng — câu này sẽ quay lại để bạn làm lại'}</b>
+      <span class="badge ${lr.correct?'badge-ok':'badge-warn'}">${lr.correct?'Cập nhật lịch ôn ↑':'Lùi bậc · Làm lại'}</span>
+    </div>
+    ${item.itemType==='vocab'
+      ?`<div><b>${esc(item.word)}</b> ${item.phonetic?`<span class="mut sm">${esc(item.phonetic)}</span>`:''} ${item.pos?`<span class="badge">${esc(posLabel(item.pos))}</span>`:''}</div>
+        <p class="sm" style="margin:0">Nghĩa: <b>${esc(item.meaning)}</b>${item.definition?` · <span class="mut">${esc(item.definition)}</span>`:''}</p>
+        ${item.example?.en?`<p class="sm mut" style="margin:0">“${esc(item.example.en)}”${item.example.vi?` — ${esc(item.example.vi)}`:''}</p>`:''}
+        ${item.tip?`<p class="sm" style="margin:0"><b>Mẹo nhớ:</b> ${esc(item.tip)}</p>`:''}`
+      :`<div class="exp-detail">${formatExplanationHtml({choices:item.choices,answerIndex:item.answerIndex,explanation:item.explanation},{segs:(item.rawSegments||[]).map(t=>({text:t})),isPart1:!!item.isPart1,perm:item.perm,userChoice:lr.chosenOrig})}</div>
+        ${item.tip?`<p class="sm" style="margin:0"><b>Mẹo ngữ pháp:</b> ${esc(item.tip)}</p>`:''}
+        ${item.kind==='listening'&&item.context?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Xem transcript audio</summary><p class="sm mut wrap" style="margin-top:6px;white-space:pre-line">${esc(item.context)}</p></details>`:''}`
     }
+    <div class="row">
+      ${(item.itemType==='vocab'||item.kind==='listening')?`<button type="button" class="btn sm" data-act="rplay">${icon('lis',16,'currentColor')} Nghe lại</button>`:''}
+      <button type="button" class="btn p" data-act="rcont" style="margin-left:auto">${r.cursor<r.queue.length-1?'Mục tiếp theo →':'Hoàn thành &amp; xem tổng kết →'}</button>
+    </div>
+  </div>`:'';
+
+  let bodyHtml='';
+  if(item.itemType==='vocab'&&item.mode==='fill'){
+    bodyHtml=`
+      <div class="row sp">
+        <div class="grow">
+          <div class="sm mut">Nghĩa tiếng Việt</div>
+          <h3 class="wrap" style="margin-top:2px">${esc(item.meaning)}</h3>
+          ${item.definition?`<p class="sm mut wrap" style="margin-top:4px">${esc(item.definition)}</p>`:''}
+        </div>
+        <button type="button" class="btn sm" data-act="rplay">${icon('lis',17,'currentColor')} Nghe từ</button>
+      </div>
+      ${item.pos||item.cefr?`<div class="row">${item.pos?`<span class="badge">${esc(posLabel(item.pos))}</span>`:''}${item.cefr?`<span class="badge">${esc(item.cefr)}</span>`:''}${item.phonetic?`<span class="sm mut">${esc(item.phonetic)}</span>`:''}</div>`:''}
+      ${renderFillMaskHtml(item.mask)}
+      <div class="stack sm">
+        <label class="sm mut" for="rv-fill">Nhập từ tiếng Anh khớp gợi ý (không phân biệt hoa/thường):</label>
+        <div class="row">
+          <input id="rv-fill" class="in grow" data-in="rfill" value="${esc(r.curInput||'')}" placeholder="Nhập từ tiếng Anh…" autocomplete="off" autocapitalize="none" spellcheck="false" ${r.answered?'disabled':''}>
+          ${r.answered?'':`<button type="button" class="btn p" data-act="rfillsub">Kiểm tra</button><button type="button" class="btn sm" data-act="rtoggle_fill">Đổi sang A/B/C/D</button>`}
+        </div>
+      </div>`;
+  }else{
+    const perm=isValidPerm(item.perm,(item.choices||[]).length)?item.perm:identityPerm(item);
+    const canSwitchFill=item.itemType==='vocab'&&letterCount(item.word)>=4&&!r.answered;
+    bodyHtml=`
+      ${item.photo?`<img class="listening-image" src="${esc(item.photo)}" alt="${esc(item.part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}
+      ${item.context&&item.kind!=='listening'?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Xem đoạn văn / ngữ cảnh</summary><p class="sm mut wrap" style="margin-top:6px;white-space:pre-line;max-height:200px;overflow:auto">${esc(item.context)}</p></details>`:''}
+      <div class="row sp">
+        <h3 class="wrap grow">${esc(item.prompt||'')}</h3>
+        ${(item.itemType==='vocab'||item.kind==='listening')?`<button type="button" class="btn sm" data-act="rplay">${icon('lis',17,'currentColor')} Nghe</button>`:''}
+      </div>
+      ${perm.map((oi,di)=>{
+        const maskP1=item.isPart1&&!r.answered;
+        const lbl=maskP1?`Nghe đáp án ${'ABCD'[di]} trong audio`:(item.isPart1&&item.rawSegments?.[oi]?item.rawSegments[oi]:item.choices[oi]);
+        const isCorrectChoice=r.answered&&oi===item.answerIndex;
+        const isChosenWrong=r.answered&&lr&&!lr.correct&&lr.chosenOrig===oi;
+        const cls=isCorrectChoice?'ok':isChosenWrong?'bad':'';
+        return `<button class="opt ${cls}" data-act="rquizans" data-arg="${di}" ${r.answered?'disabled':''} aria-pressed="${r.answered&&lr?.chosenOrig===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(lbl)}</span></button>`;
+      }).join('')}
+      ${canSwitchFill?`<div><button type="button" class="btn sm" data-act="rtoggle_fill">Luyện gõ chữ cái còn thiếu</button></div>`:''}`;
   }
-  return `${head('Ôn tập ngắt quãng','Ôn lại từ đến hạn theo lịch · lưu lịch sử từng lần trả lời.')}${body}`;
+
+  return `<div class="stack" style="max-width:680px;margin:auto">
+    <div class="row sp sm">
+      <b>Ôn tập · Đã xử lý ${doneUnique}/${totalUnique} mục (lượt ${r.cursor+1}/${r.queue.length})</b>
+      <button type="button" class="btn sm" data-act="rpause">⏸ Lưu &amp; Tạm dừng</button>
+    </div>
+    ${bar(Math.round((doneUnique/Math.max(1,totalUnique))*100),'Tiến độ phiên ôn')}
+    <section class="card q stack">
+      <div class="row sp">
+        <div class="row" style="gap:6px">
+          <span class="badge topic-tag">${esc(kindLbl)}${item.part&&item.kind!=='part5'?` · ${esc(item.part)}`:''}</span>
+          <span class="badge ${isRetry?'badge-warn':item.tier===1?'badge-err':item.tier===2?'badge-warn':item.tier===4?'badge-ok':''}">${esc(isRetry?'Làm lại câu chưa đúng':(item.tierLabel||'Ôn tập'))}</span>
+        </div>
+        ${item.sourceTitle&&item.itemType!=='vocab'?`<span class="sm mut wrap">${esc(item.sourceTitle)}</span>`:''}
+      </div>
+      ${bodyHtml}
+      ${feedbackBox}
+      <p class="sm mut" style="margin:0"><b>Quy tắc SRS:</b> Sai: lùi bậc &amp; làm lại ngay trong phiên · Đúng: tăng bậc và giãn ngày ôn (${[0,1,3,7,14,30,60].join(' → ')} ngày).</p>
+    </section>
+  </div>`;
+}
+
+reg('review',{title:'Ôn tập tổng hợp',render:()=>{
+  const r=rv();
+  const vDue=ctx.stats?.due||0;
+  const qStats=questionReviewStats();
+  const weakSum=getWeakTopicsSummary(ctx.progress);
+  const totalWaiting=vDue+qStats.due;
+  let body='';
+
+  if(r.state===states.COMPLETED){
+    body=r.summary
+      ?renderSummaryCardHtml(r.summary,{
+        kind:'review',
+        primaryBtn:`<button class="btn p" data-act="rstart">Bắt đầu phiên ôn mới</button>`,
+        secondaryBtn:`<a class="btn" href="#/dashboard">Về Trang chủ</a>`
+      })
+      :`<div class="card stack"><span class="badge">PHIÊN ĐÃ HOÀN TẤT</span><h3>Hoàn thành phiên ôn</h3><div class="row"><button class="btn p" data-act="rstart">Ôn tiếp</button><a class="btn" href="#/dashboard">Về Trang chủ</a></div></div>`;
+  }else if(r.state===states.ACTIVE&&r.queue?.length){
+    body=renderReviewActive(r);
+  }else{
+    const hasPaused=(r.state===states.PAUSED||r.state===states.SAVED)&&r.queue?.length;
+    const totalEligible=(Object.keys(ctx.progress?.words||{}).length)+qStats.total;
+    const topWeakGram=weakSum.weakGrammarTopics[0];
+    body=`<div class="stack">
+      ${hasPaused?`<section class="card warn stack"><div class="row sp"><div><b>Bạn đang có phiên ôn tập làm dở (${r.cursor+1}/${r.queue.length})</b><p class="sm mut" style="margin:2px 0 0">Tiếp tục ngay tại câu đang dừng với đúng thứ tự lựa chọn đã lưu.</p></div><button class="btn p" data-act="rresume">▶ Tiếp tục phiên cũ</button></div></section>`:''}
+      <section class="card tint stack">
+        <div class="row sp">
+          <div class="grow">
+            <h3>Ngân hàng ôn tập chủ động đa nguồn</h3>
+            <p class="mut sm" style="margin-top:4px">Gom toàn bộ nội dung có đáp án khách quan: Từ vựng SRS, Ngữ pháp, Part 5, Nghe hiểu, Đọc hiểu &amp; Lộ trình (không gộp Speaking/Writing tự luyện).</p>
+          </div>
+          <span class="badge">${totalEligible} mục trong kho</span>
+        </div>
+        <div class="summary-kpis">
+          <div class="rkpi"><span class="sm mut">Chờ sửa / từng sai</span><b style="color:var(--err)">${qStats.wrong+weakSum.weakWords.filter(w=>w.box===0).length}</b><small class="mut">Ưu tiên cao nhất · phải làm lại</small></div>
+          <div class="rkpi"><span class="sm mut">Đến hạn SRS</span><b style="color:var(--blue)">${totalWaiting}</b><small class="mut">${vDue} từ vựng · ${qStats.due} câu hỏi</small></div>
+          <div class="rkpi"><span class="sm mut">Đã phục hồi</span><b>${qStats.recovered}</b><small class="mut">Từ sai → làm lại đúng</small></div>
+          <div class="rkpi"><span class="sm mut">Điểm yếu nổi bật</span><b>${topWeakGram?esc(topWeakGram.title).slice(0,28):`${weakSum.weakWords.length} từ yếu`}</b><small class="mut">${topWeakGram?`${topWeakGram.wrong} lỗi sai`:'Từ điển & Flashcards'}</small></div>
+        </div>
+        <div class="row">
+          <button class="btn p" data-act="rstart" data-arg="all">${totalEligible?'Bắt đầu phiên ôn thông minh':'Chưa có dữ liệu để ôn'}</button>
+          ${weakSum.weakGrammarTopics.length?`<button class="btn" data-act="rstart" data-arg="grammar">Ưu tiên Ngữ pháp yếu</button>`:''}
+          ${vDue||Object.keys(ctx.progress?.words||{}).length?`<button class="btn" data-act="rstart" data-arg="vocab">Ưu tiên Từ vựng</button>`:''}
+          <a class="btn" href="#/flashcards">Học 10 thẻ Flashcards</a>
+        </div>
+        <p class="sm mut" style="margin:0"><b>Thứ tự ưu tiên:</b> 1) Câu/từ từng sai → 2) Hay nhầm → 3) Đến hạn SRS (0→1→3→7→14→30→60 ngày) → 4) Khoảng 20% từ/câu đã thuộc quay vòng ngẫu nhiên để tránh quên.</p>
+      </section>
+    </div>`;
+  }
+  return `${head('Ôn tập ngắt quãng','Ôn tập & kiểm tra ghi nhớ chủ động đa nguồn · câu sai bắt buộc làm lại đến khi đúng.')}${body}`;
 }});
 
-export async function reviewStart(){
+function prepareReviewQueueItems(rawItems, pool, preferFill=false){
+  const dirs=['en2vi','vi2en','def2en'];
+  return rawItems.map((it,idx)=>{
+    if(it.itemType==='question'){
+      const idxs=identityPerm(it);
+      const perm=it.isPart1?idxs:shuffle(idxs);
+      return {...it,perm,_firstTried:false,_wrongInRun:false,_wrongCount:0,_recovered:false,_origKey:it.reviewKey};
+    }
+    const canFill=letterCount(it.word)>=4;
+    const wantFill=canFill&&(preferFill||((it.wrong>0&&idx%4!==3)||idx%3===1));
+    if(wantFill){
+      return {
+        ...it,
+        mode:'fill',
+        prompt:'Điền từ tiếng Anh phù hợp:',
+        mask:buildFillMask(it.word),
+        _firstTried:false,_wrongInRun:false,_wrongCount:0,_recovered:false,_origKey:it.reviewKey
+      };
+    }
+    const qData=buildVocabAbcdQuestion(it,pool,dirs[idx%dirs.length]);
+    return {...it,...qData,_firstTried:false,_wrongInRun:false,_wrongCount:0,_recovered:false,_origKey:it.reviewKey};
+  });
+}
+
+export async function reviewStartWithFocus(opts={}){
   stopSpeak();
-  const cur=rv();
-  const fresh=rvDefault();
-  if((cur.state===states.PAUSED||cur.state===states.SAVED)&&cur.queue?.length){cur.state=states.ACTIVE;setSession('review',cur);redraw();return}
-  toast({type:'info',title:'Đang nạp hàng đợi',msg:'Tìm từ đến hạn ôn…'});
-  const words=await reviewQueue(ctx.progress);
-  if(!words.length)return toast({type:'info',title:'Không có từ đến hạn',msg:'Hãy học Flashcards để thêm từ mới vào lịch ôn.'});
-  fresh.queue=words;fresh.state=states.ACTIVE;fresh.startedAt=Date.now();
-  setSession('review',fresh);redraw();
+  const focusArg=typeof opts==='string'?opts:null;
+  const focusObj=typeof opts==='object'&&opts?opts:(focusArg==='grammar'?{focusKind:'grammar'}:focusArg==='vocab'?{focusKind:'vocab'}:{});
+  toast({type:'info',title:'Đang dựng hàng đợi ôn tập',msg:'Tổng hợp câu sai, câu yếu, mục đến hạn & từ đã thuộc…'});
+  const pool=await vocabPool();
+  const built=buildUnifiedReviewQueue(ctx.progress,pool,{limit:12,...focusObj});
+  if(!built.queue.length){
+    return toast({type:'info',title:'Chưa có nội dung trong ngân hàng ôn',msg:'Hãy học 10 thẻ Flashcards, Ngữ pháp hoặc bài Nghe/Đọc để hệ thống ghi nhận dữ liệu ôn tập.'});
+  }
+  const items=prepareReviewQueueItems(built.queue,pool,!!focusObj.preferFill);
+  const r=rvDefault();
+  r.queue=items;
+  r.poolSnapshot=null;
+  r.state=states.ACTIVE;
+  r.startedAt=Date.now();
+  r.focus=focusObj;
+  r.stats={
+    totalUnique:items.length,
+    completedKeys:[],
+    firstRight:0,
+    firstWrong:0,
+    recovered:0,
+    totalAttempts:0,
+    wrongLabels:[],
+    sourceWrongs:{}
+  };
+  setSession('review',r);
+  if(ctx.cur!=='review')go('review');
+  else redraw();
+}
+
+export async function reviewStart(arg){
+  await reviewStartWithFocus(arg||'all');
+}
+export function reviewResume(){
+  const r=rv();
+  if((r.state===states.PAUSED||r.state===states.SAVED)&&r.queue?.length){
+    r.state=states.ACTIVE;
+    setSession('review',r);
+    redraw();
+  }
+}
+export async function reviewToggleFill(){
+  const r=rv();
+  if(r.state!==states.ACTIVE||r.answered)return;
+  const item=r.queue[r.cursor];
+  if(!item||item.itemType!=='vocab'||letterCount(item.word)<4)return;
+  if(item.mode==='fill'){
+    const pool=await vocabPool();
+    const qData=buildVocabAbcdQuestion(item,pool,'en2vi');
+    Object.assign(item,qData);
+  }else{
+    item.mode='fill';
+    item.prompt='Điền từ tiếng Anh phù hợp:';
+    item.mask=buildFillMask(item.word);
+  }
+  r.curInput='';
+  setSession('review',r);
+  redraw();
+}
+
+function evaluateReviewAnswer(r, isCorrect, chosenOrig=null){
+  if(!r||r.answered)return;
+  const item=r.queue[r.cursor];
+  if(!item)return;
+  const s=r.stats||(r.stats={totalUnique:r.queue.length,completedKeys:[],firstRight:0,firstWrong:0,recovered:0,totalAttempts:0,wrongLabels:[],sourceWrongs:{}});
+  const origKey=item._origKey||item.reviewKey;
+  const firstAttempt=!item._firstTried&&!s.completedKeys.includes(origKey)&&!item._wrongCount;
+  // Mark all copies in queue with same origKey as tried on 1st encounter
+  r.queue.forEach(x=>{if((x._origKey||x.reviewKey)===origKey)x._firstTried=true});
+  s.totalAttempts=(s.totalAttempts||0)+1;
+
+  if(firstAttempt){
+    if(isCorrect)s.firstRight++;
+    else{
+      s.firstWrong++;
+      const lbl=item.itemType==='vocab'?item.word:(item.sourceTitle||KIND_LABELS[item.kind]||item.kind);
+      if(lbl&&!s.wrongLabels.includes(lbl))s.wrongLabels.push(lbl);
+      const srcKey=item.sourceTitle||KIND_LABELS[item.kind]||item.kind||'Khác';
+      s.sourceWrongs[srcKey]=(s.sourceWrongs[srcKey]||0)+1;
+    }
+  }
+
+  let recoveredNow=false;
+  if(isCorrect){
+    if(item._wrongInRun&&!item._recovered){
+      item._recovered=true;
+      recoveredNow=true;
+      s.recovered++;
+    }
+    if(!s.completedKeys.includes(origKey))s.completedKeys.push(origKey);
+    if(item.itemType==='vocab'){
+      const rec=recordAnswer(ctx.progress,item.wordId,item._wrongInRun?0:2);
+      writeProgress(ctx.progress).catch(()=>{});
+      ctx.stats=stats(ctx.progress);
+      recordVocabRetrievalAttempt(item,true,firstAttempt);
+      if(!item._wrongInRun&&rec?.box>=5)buddyEvent('vocab_mastered',{word:item.word,box:rec.box});
+    }else{
+      recordQuestionReview(origKey,item,true,{firstAttempt});
+    }
+    if(recoveredNow)buddyEvent('review_recovered',{kind:item.kind,sourceTitle:item.sourceTitle||item.word});
+    else buddyEvent('review_answered',{correct:true,kind:item.kind,sourceTitle:item.sourceTitle||item.word});
+  }else{
+    item._wrongCount=(item._wrongCount||0)+1;
+    item._wrongInRun=true;
+    // Clone item cleanly for mandatory retry later in the run
+    const retryClone={...item,_wrongInRun:true,_firstTried:true};
+    const insertAt=Math.min(r.queue.length,r.cursor+3);
+    r.queue.splice(insertAt,0,retryClone);
+    if(item.itemType==='vocab'){
+      recordVocabRetrievalAttempt(item,false,firstAttempt);
+    }else{
+      recordQuestionReview(origKey,item,false,{firstAttempt});
+    }
+    buddyEvent('review_wrong',{kind:item.kind,sourceTitle:item.sourceTitle||item.word});
+  }
+
+  r.answered=true;
+  r.lastResult={correct:isCorrect,firstAttempt,recovered:recoveredNow,chosenOrig,willRetry:!isCorrect};
+  setSession('review',r);
+  redraw();
+}
+
+export function reviewFillInput(v){
+  const r=rv();
+  if(r.state!==states.ACTIVE||r.answered)return;
+  r.curInput=String(v||'');
+  setSession('review',r);
+}
+export function reviewFillSubmit(){
+  const r=rv();
+  if(r.state!==states.ACTIVE||r.answered)return;
+  const item=r.queue[r.cursor];
+  if(!item||item.mode!=='fill')return;
+  const typed=String(r.curInput||'').trim();
+  if(!typed)return toast({type:'warning',title:'Chưa nhập từ',msg:'Hãy gõ từ tiếng Anh trước khi kiểm tra.'});
+  const ok=normFill(typed)===normFill(item.word);
+  evaluateReviewAnswer(r,ok,null);
+}
+export function reviewQuizAns(di){
+  const r=rv();
+  if(r.state!==states.ACTIVE||r.answered)return;
+  const item=r.queue[r.cursor];
+  if(!item||item.mode==='fill')return;
+  const perm=isValidPerm(item.perm,(item.choices||[]).length)?item.perm:identityPerm(item);
+  const origIdx=perm[+di];
+  evaluateReviewAnswer(r,origIdx===item.answerIndex,origIdx);
+}
+export async function reviewContinue(){
+  const r=rv();
+  if(r.state!==states.ACTIVE||!r.answered)return;
+  stopSpeak();
+  r.answered=false;
+  r.lastResult=null;
+  r.curInput='';
+  if(r.cursor<r.queue.length-1){
+    r.cursor++;
+    setSession('review',r);
+    redraw();
+    return;
+  }
+  const s=r.stats||{totalUnique:r.queue.length,firstRight:0,firstWrong:0,recovered:0,totalAttempts:r.queue.length,wrongLabels:[],sourceWrongs:{}};
+  const totalChecked=s.totalUnique||1;
+  const curStats=stats(ctx.progress);
+  const qStats=questionReviewStats();
+  const topSource=Object.entries(s.sourceWrongs||{}).sort((a,b)=>b[1]-a[1])[0];
+  const summary={
+    type:'unified_review',
+    totalChecked,
+    firstRight:s.firstRight,
+    firstWrong:s.firstWrong,
+    recovered:s.recovered,
+    totalAttempts:s.totalAttempts,
+    firstAccPct:Math.round(s.firstRight/totalChecked*100),
+    recoveryPct:s.firstWrong?Math.round(s.recovered/s.firstWrong*100):100,
+    nextDueCount:(curStats?.due||0)+(qStats?.due||0),
+    weakItems:s.wrongLabels||[],
+    weakestTopic:topSource?`${topSource[0]} (${topSource[1]} lỗi)`:''
+  };
+  recordReviewSessionSummary(summary);
+  logMinutes(ctx.progress,4);
+  ctx.stats=stats(ctx.progress);
+  r.summary=summary;
+  r.state=states.COMPLETED;
+  setSession('review',r);
+  toast({type:'success',title:'Hoàn thành phiên ôn',msg:`Đúng ngay lần 1: ${summary.firstRight}/${totalChecked} · Đã sửa đúng: ${summary.recovered}.`});
+  buddyEvent('review_done',summary);
+  buddyEvent('review_session_completed',summary);
+  redraw();
+  await writeProgress(ctx.progress);
+}
+export function reviewPlayAudio(){
+  const r=rv();
+  const item=r.queue?.[r.cursor];
+  if(!item)return;
+  if(item.itemType==='vocab'&&item.word){speakWord(item.word);return}
+  if(item.kind==='listening'){
+    const perm=isValidPerm(item.perm,(item.choices||[]).length)?item.perm:identityPerm(item);
+    const segs=(item.rawSegments||[]).map(t=>({text:t}));
+    const parts=segs.length
+      ?buildListeningAudioParts({part:item.part,segments:segs,questions:[item]},{includeDirections:false,includeExample:false,includeQuestions:true,perm})
+      :[{text:item.prompt,lang:'en-US'}];
+    if(parts.length)speakSequence(parts,1,{pauseMs:650});
+  }else if(item.prompt){
+    speakWord(item.prompt);
+  }
 }
 export function reviewReveal(){const r=rv();r.rev=true;setSession('review',r);redraw()}
 export async function reviewNext(q){
   const r=rv();stopSpeak();
-  const id=r.queue[r.i]?.id;
-  if(id){recordAnswer(ctx.progress,id,+q);r.results[id]=+q}
-  r.rev=false;
-  if(r.i<r.queue.length-1){r.i++;setSession('review',r);buddyEvent(+q===2?'right':+q===0?'wrong':'curious')}
-  else{r.state=states.COMPLETED;setSession('review',r);logMinutes(ctx.progress,4);toast({type:'success',title:'Hoàn thành phiên ôn',msg:'Lịch ôn đã được cập nhật.'});buddyEvent('review_done')}
-  redraw();
+  const item=r.queue?.[r.cursor];
+  if(item?.wordId){recordAnswer(ctx.progress,item.wordId,+q);await writeProgress(ctx.progress);ctx.stats=stats(ctx.progress)}
+  evaluateReviewAnswer(r,+q>0,null);
 }
 export function reviewDone(){const r=rv();r.state=states.COMPLETED;setSession('review',r);redraw()}
-export function reviewPause(){const r=rv();if(r.state===states.ACTIVE){r.state=states.PAUSED;setSession('review',r)}}
+export function reviewPause(){const r=rv();if(r.state===states.ACTIVE){r.state=states.PAUSED;setSession('review',r);redraw()}}
 export function reviewSave(){const r=rv();if(r.state===states.ACTIVE){r.state=states.SAVED;setSession('review',r)}}
 
 /* ================= Mock Test — Part 5 + TOEIC L&R 40/100/200 ================= */
@@ -149,7 +912,6 @@ const MK_MODES=[
   {id:'lr100',label:'TOEIC L&R Trung bình (100 câu)',min:60},
   {id:'lr200',label:'TOEIC L&R Đầy đủ (200 câu)',min:120}
 ];
-const shuffle=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
 const modeMeta=id=>MK_MODES.find(x=>x.id===id)||MK_MODES[0];
 function mkDefault(mode='part5'){const meta=modeMeta(mode);return {state:states.IDLE,mode:meta.id,ph:'answer',cur:0,ans:{},marked:{},qids:[],perms:[],startedAt:0,elapsedMs:0,limit:20,timed:true,limitSec:meta.min*60}}
 function permFor(q,m,idx){const n=(q?.choices||[]).length,p=m?.perms?.[idx];return isValidPerm(p,n)?p:Array.from({length:n},(_,i)=>i)}
@@ -157,7 +919,6 @@ const mk=()=>getSession('mocktest')||mkDefault();
 
 let mkTimerId=null,mkRestoreErr=null,mkAutoSubmitting=false;
 const isPart1=q=>q?._sec==='L'&&String(q?._part||'').trim().toLowerCase()==='part 1';
-const identityPerm=q=>Array.from({length:(q?.choices||[]).length},(_,i)=>i);
 const hasValidKeys=qids=>Array.isArray(qids)&&qids.length>0&&!qids.some(k=>typeof k!=='string'||!k)&&new Set(qids).size===qids.length;
 function fmtSec(sec){const s=Math.max(0,Math.floor(sec));const mm=Math.floor(s/60),ss=s%60;return String(mm).padStart(2,'0')+':'+String(ss).padStart(2,'0')}
 function curElapsedMs(m){return (m.elapsedMs||0)+(m.state===states.ACTIVE&&m.startedAt?Math.max(0,Date.now()-m.startedAt):0)}
@@ -443,13 +1204,37 @@ async function finalizeMock(m){
   qs.forEach((q,i)=>{
     const isP5=q._part==='Part 5'&&!/^listening:|^reading:/i.test(String(q.id||''));
     const wKey=String(q.id||q._key||'');
-    if(m.ans[i]===q.answerIndex){
+    const isRight=m.ans[i]===q.answerIndex;
+    if(isRight){
       good++;
       if(isP5&&wKey&&nextProgress.p5Wrong[wKey])delete nextProgress.p5Wrong[wKey];
       if(!isP5&&q._key&&nextProgress.mockWrong[q._key])delete nextProgress.mockWrong[q._key];
     }else if(wKey&&m.ans[i]!==undefined){
       if(isP5)nextProgress.p5Wrong[wKey]=Date.now();
       else nextProgress.mockWrong[q._key||wKey]=Date.now();
+    }
+    if(m.ans[i]!==undefined){
+      const secKind=q._sec==='L'?'listening':(q._part==='Part 5'?'part5':'reading');
+      const parts=String(q._key||'').split(':');
+      const baseId=parts.length>=2?parts[1]:(q.id||m.mode);
+      const qi=parts.length>=3&&Number.isFinite(Number(parts[2]))?Number(parts[2]):i;
+      const rk=questionReviewKey(secKind,baseId,qi,q);
+      recordQuestionReview(rk,{
+        kind:secKind,
+        sourceId:baseId,
+        sourceTitle:`${q._part||'TOEIC Mock'} (${modeMeta(m.mode).label})`,
+        part:q._part||'',
+        topic:q.grammarPoint||q.topic||q._part||'',
+        prompt:q.sentence||q.question||q.prompt||'',
+        choices:q.choices||[],
+        answerIndex:q.answerIndex,
+        explanation:q.explanation||'',
+        tip:q.tip||'',
+        context:q._context||q._transcript||'',
+        photo:q._photo||'',
+        isPart1:isPart1(q),
+        rawSegments:Array.isArray(q._rawSegs)?q._rawSegs.map(s=>s?.text||''):undefined
+      },isRight,{firstAttempt:true});
     }
   });
   const durationSec=Math.round(curElapsedMs(m)/1000);

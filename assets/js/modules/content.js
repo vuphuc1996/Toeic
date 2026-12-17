@@ -1,5 +1,5 @@
 // Roadmap, Grammar (+ 150 Irregular Verbs), Listening (+ TTS queue), Reading, Speaking, Writing.
-import {reg} from '../router.js';
+import {reg,go} from '../router.js';
 import {icon} from '../ui/icons.js';
 import {esc} from '../ui/util.js';
 import {toast} from '../ui/toast.js';
@@ -9,6 +9,7 @@ import {writeProgress,stats} from '../data/progress.js';
 import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel,isValidPerm,randomPerm} from './shared.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {getSession,setSession,states} from './sessions.js';
+import {recordQuestionReview,questionReviewKey,questionFingerprint} from './review-bank.js';
 import {ctx,redraw} from './screens.js';
 
 
@@ -208,7 +209,22 @@ export async function roadmapAns(arg){
   R.ans[qid]=ci;
   const l=R.tracks.flatMap(t=>t.lessons||[]).find(x=>x.id===lid);
   if(l){
-    const qs=[...(l.questionBank||[]).map((q,i)=>({...q,_qid:`${l.id}:qb:${i}`})),...(l.applicationTask?[{answerIndex:l.applicationTask.answerIndex,_qid:`${l.id}:app`}]:[])];
+    const qs=[...(l.questionBank||[]).map((q,i)=>({...q,_qid:`${l.id}:qb:${i}`})),...(l.applicationTask?[{question:l.applicationTask.prompt,choices:l.applicationTask.choices,answerIndex:l.applicationTask.answerIndex,explanation:l.applicationTask.rationale||'',_qid:`${l.id}:app`}]:[])];
+    const targetQ=qs.find(q=>q._qid===qid);
+    if(targetQ&&Array.isArray(targetQ.choices)&&Number.isInteger(targetQ.answerIndex)){
+      recordQuestionReview(questionReviewKey('roadmap',lid,0,{...targetQ,id:qid}),{
+        kind:'roadmap',
+        sourceId:lid,
+        sourceTitle:l.title,
+        topic:l.level||'',
+        prompt:targetQ.question||'',
+        choices:targetQ.choices,
+        answerIndex:targetQ.answerIndex,
+        explanation:targetQ.explanation||targetQ.rationale||'',
+        questionId:qid,
+        fingerprint:questionFingerprint(targetQ)
+      },ci===targetQ.answerIndex);
+    }
     const answered=qs.filter(q=>R.ans[q._qid]!==undefined).length;
     const correct=qs.filter(q=>R.ans[q._qid]===q.answerIndex).length;
     const total=qs.length||1;
@@ -375,28 +391,53 @@ function renderGrammarQuiz(l){
     const perm=displayPerm('G:'+l.id+':'+qi,ch.length);
     const stem=q.question||q.sentence||q.prompt||'';
     const expText=String(q.explanation||'').trim();
+    const qTip=String(q.tip||'').trim();
     return `<div class="card tint stack" data-gram-q="${qi}" style="gap:8px">
       <div class="row sp" style="align-items:flex-start"><b class="sm grow wrap">Câu ${qi+1}: ${esc(stem)}</b>${answered?`<span class="badge ${isOk?'badge-ok':'badge-err'}">${isOk?'✓ Đúng':'✕ Sai'}</span>`:''}</div>
       <div class="chips wrap-chips">${perm.map((oi,di)=>{
         const cls=answered?(oi===q.answerIndex?'ok':(picked===oi?'bad':'')):'';
         return `<button class="chip ${cls}" data-act="gans" data-arg="${esc(l.id)}:${qi}:${oi}" aria-pressed="${picked===oi}">${'ABCD'[di]||di+1}. ${esc(ch[oi])}</button>`;
       }).join('')}</div>
-      ${answered&&expText?`<div class="sm mut wrap" data-gram-exp="${qi}" style="line-height:1.55;border-top:1px solid #d5e2f9;padding-top:6px"><b style="color:var(--ink)">Giải thích:</b> ${hlText(expText)}</div>`:''}
+      ${answered&&expText?`<div class="sm mut wrap" data-gram-exp="${qi}" style="line-height:1.55;border-top:1px solid #d5e2f9;padding-top:6px"><b style="color:var(--ink)">Giải thích:</b> ${hlText(expText)}${qTip?`<div style="margin-top:4px"><b style="color:var(--navy)">Mẹo nhanh:</b> ${esc(qTip)}</div>`:''}</div>`:''}
     </div>`;
   }).join('')}</div>`;
 }
 function grammarCard(l){
   const st=lessonStatus(ctx.progress?.grammar,ctx.progress?.grammarScore,l.id);
+  const tips=Array.isArray(l.tips)?l.tips.filter(Boolean):(l.tip?[l.tip]:[]);
   return `<article class="card stack" ${st.attr}><div class="row sp"><span class="badge">${esc(GCAT[l.category]||l.category||'')} · ${esc(l.level||'')}</span>${st.badge}</div><h2 class="wrap">${esc(l.title)}</h2>
   <p class="mut wrap">${esc(l.summary||'')}</p>
   <div class="hl-legend sm"><span class="hl-pill hl-cue">Nhận biết</span><span class="hl-pill hl-scope">Phạm vi / Tính từ</span><span class="hl-pill hl-pos">Từ loại / Cấu trúc</span><span class="hl-pill hl-ok">Động từ / Phù hợp</span></div>
   ${l.formula?renderGrammarFormulaBlock(l.formula):''}
   ${l.explanation?`<div><h3>Giải thích</h3><p class="wrap sm" style="line-height:1.65">${hlText(l.explanation)}</p></div>`:''}
+  ${tips.length?`<div class="card tint sm stack" style="gap:4px"><b>Mẹo học &amp; ghi nhớ nhanh</b><ul class="report-list">${tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
   ${(l.examples||[]).length?`<div><h3>Ví dụ &amp; Phân tích</h3>${l.examples.slice(0,5).map(e=>`<div style="margin-top:10px"><p class="wrap"><b>${esc(e.en)}</b></p><p class="mut sm wrap">${esc(e.vi)}</p>${(e.breakdown||[]).length?`<div class="hl-bd-list">${e.breakdown.map(b=>`<span class="hl-pill ${hlPartCls(b.part)}">${esc(partLabel(b.part))}: ${esc(b.text)} = ${esc(b.meaning)}</span>`).join('')}</div>`:''}</div>`).join('')}</div>`:''}
   ${renderGrammarQuiz(l)}
   <div class="row"><button class="btn" data-act="speak" data-arg="${esc(l.examples?.[0]?.en||l.title)}">${icon('lis',17,'currentColor')} Nghe ví dụ</button><button class="btn p" data-act="gdone">${ctx.progress?.grammar?.[l.id]?'✓ Đã hoàn thành':'Đánh dấu đã học'}</button><button class="btn" data-act="ai" data-arg="grammar">✨ Hỏi Google AI</button></div></article>`;
 }
 export function grammarTab(v){G.tab=v.includes('Động từ')?'verbs':'lessons';redraw()}
+function recordGrammarAttempt(l, qi, chosen){
+  const q=grammarLessonQuestions(l)[+qi];
+  if(!l||!q||typeof q.answerIndex!=='number')return false;
+  const ok=Number(chosen)===q.answerIndex;
+  recordQuestionReview(questionReviewKey('grammar',l.id,+qi,q),{
+    kind:'grammar',
+    sourceId:l.id,
+    sourceTitle:l.title,
+    grammarCategory:l.category||'',
+    grammarLevel:l.level||'',
+    topic:l.title,
+    prompt:q.question||q.sentence||q.prompt||'',
+    choices:q.choices||[],
+    answerIndex:q.answerIndex,
+    explanation:q.explanation||'',
+    tip:q.tip||'',
+    questionId:q.id||'',
+    fingerprint:questionFingerprint(q)
+  },ok);
+  buddyEvent(ok?'right':'wrong',{kind:'grammar',sourceId:l.id,sourceTitle:l.title,category:l.category});
+  return ok;
+}
 function openGrammarModal(id){
   const l=G.lessons.find(x=>x.id===id);if(!l)return;
   modal({title:l.title,html:grammarCard(l),cls:'gram-dlg'});
@@ -408,8 +449,7 @@ function openGrammarModal(id){
     if(act==='gans'){
       const [lid,qi,ci]=String(arg).split(':');
       G.ans[lid+':'+qi]=Number(ci);
-      const q=grammarLessonQuestions(l)[+qi];
-      if(q&&typeof q.answerIndex==='number')buddyEvent(Number(ci)===q.answerIndex?'right':'wrong');
+      recordGrammarAttempt(l,qi,ci);
       const box=dlg.querySelector('#gram-quiz');
       if(box){box.outerHTML=renderGrammarQuiz(l);dlg.querySelector(`[data-act="gans"][data-arg="${CSS.escape(arg)}"]`)?.focus?.({preventScroll:true})}
     }else if(act==='gdone'){
@@ -432,6 +472,12 @@ export function grammarSelect(id){
   G.sel=id;redraw();
   if(typeof matchMedia==='function'&&matchMedia('(max-width: 767.98px)').matches)openGrammarModal(id);
 }
+export function grammarFocusLesson(id){
+  G.tab='lessons';G.cat='Tất cả';G.q='';
+  if(id)G.sel=id;
+  if(ctx.cur!=='grammar')go('grammar');
+  else redraw();
+}
 export function grammarCategory(v){G.cat=v==='Tất cả'?'Tất cả':(GCAT_REV[v]||v);redraw()}
 export const grammarCat=grammarCategory;
 export function grammarQuery(v){G.q=v;const el=ctx.view?.querySelector('#gres');if(el&&ctx.cur==='grammar'&&G.ready){el.innerHTML=G.tab==='verbs'?renderVerbsList():renderLessonsList(grammarFiltered());return}redraw()}
@@ -440,8 +486,7 @@ export function grammarAns(arg){
   const [id,qi,ci]=String(arg).split(':');
   G.ans[id+':'+qi]=Number(ci);
   const l=G.lessons.find(x=>x.id===id);
-  const q=grammarLessonQuestions(l)[+qi];
-  if(q&&typeof q.answerIndex==='number')buddyEvent(Number(ci)===q.answerIndex?'right':'wrong');
+  if(l)recordGrammarAttempt(l,qi,ci);
   const box=ctx.view?.querySelector('#gram-quiz');
   if(box&&l&&ctx.cur==='grammar'){box.outerHTML=renderGrammarQuiz(l);const btn=ctx.view?.querySelector(`[data-act="gans"][data-arg="${CSS.escape(arg)}"]`);btn?.focus?.({preventScroll:true});return}redraw();
 }
@@ -457,10 +502,13 @@ export function grammarDone(){
   if(qs.length&&answeredCount>0){
     const correct=qs.filter((q,qi)=>G.ans[id+':'+qi]===q.answerIndex).length;
     ctx.progress.grammarScore[id]={correct,total:qs.length};
+    const wrong=answeredCount-correct;
+    if(wrong>=2)buddyEvent('grammar_weakness_detected',{id,title:l?.title||id,wrong});
+    else buddyEvent('grammar_done');
   }else{
     delete ctx.progress.grammarScore[id];
+    buddyEvent('grammar_done');
   }
-  buddyEvent('grammar_done');
   return id;
 }
 
@@ -626,6 +674,28 @@ export async function listeningConfirm(){
   ctx.progress.listeningDone=ctx.progress.listeningDone||{};
   ctx.progress.listeningDone[it.id]=Date.now();
   ctx.progress.listeningScore=ctx.progress.listeningScore||{};
+  const isP1=it.part==='Part 1';
+  const transcriptTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
+  qs.forEach((q,qi)=>{
+    if(!q||!Array.isArray(q.choices)||!Number.isInteger(q.answerIndex))return;
+    recordQuestionReview(questionReviewKey('listening',it.id,qi,q),{
+      kind:'listening',
+      sourceId:it.id,
+      sourceTitle:it.title||it.id,
+      topic:it.topic||'',
+      part:it.part||'',
+      prompt:q.question||'',
+      choices:q.choices,
+      answerIndex:q.answerIndex,
+      explanation:q.explanation||'',
+      photo:IMG[it.id]||it.photo||'',
+      isPart1:isP1,
+      rawSegments:isP1?(it.segments||[]).map(s=>s.text):undefined,
+      context:isP1?'':transcriptTxt,
+      questionId:q.id||'',
+      fingerprint:questionFingerprint(q)
+    },L.answered[qi]===q.answerIndex);
+  });
   const sc=qs.length?{correct:qs.filter((q,i)=>L.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
   ctx.progress.listeningScore[it.id]=sc;
   await writeProgress(ctx.progress);
@@ -753,6 +823,24 @@ export async function readingConfirm(){
   ctx.progress.readingDone=ctx.progress.readingDone||{};
   ctx.progress.readingDone[it.id]=Date.now();
   ctx.progress.readingScore=ctx.progress.readingScore||{};
+  const passageTxt=it.passage||(it.documents||[]).map(d=>d.text||d.content||'').join('\n\n');
+  qs.forEach((q,qi)=>{
+    if(!q||!Array.isArray(q.choices)||!Number.isInteger(q.answerIndex))return;
+    recordQuestionReview(questionReviewKey('reading',it.id,qi,q),{
+      kind:'reading',
+      sourceId:it.id,
+      sourceTitle:it.title||it.id,
+      topic:it.topic||'',
+      part:it.part||'Part 7',
+      prompt:q.question||q.prompt||'',
+      choices:q.choices,
+      answerIndex:q.answerIndex,
+      explanation:q.explanation||'',
+      context:passageTxt,
+      questionId:q.id||'',
+      fingerprint:questionFingerprint(q)
+    },RD.answered[qi]===q.answerIndex);
+  });
   const sc=qs.length?{correct:qs.filter((q,i)=>RD.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
   ctx.progress.readingScore[it.id]=sc;
   await writeProgress(ctx.progress);
@@ -769,26 +857,49 @@ export function readingSpeakQuestion(){const q=currentReading()?.questions?.[RD.
 export function readingSpeakChoice(i){const t=currentReading()?.questions?.[RD.qi]?.choices?.[+i];readingReadOne(t?('Option '+String.fromCharCode(65+(+i))+'. '+t):'')}
 export function readingSpeakExplanation(){readingReadOne(currentReading()?.questions?.[RD.qi]?.explanation,'vi-VN')}
 
-/* ================= Speaking — 12 sets from speaking-bank.json + MediaRecorder ================= */
-const SP={rec:null,recording:false,url:null,denied:false,sets:[],idx:0,ready:false};
+/* ================= Speaking — 17 IELTS sets from speaking-bank.json + MediaRecorder ================= */
+const SP={rec:null,recording:false,url:null,denied:false,sets:[],part:'Tất cả',idx:0,ready:false};
+const SP_PARTS=['Tất cả','Part 1','Part 2','Part 3'];
+const spFiltered=()=>SP.part==='Tất cả'?SP.sets:SP.sets.filter(s=>s.part===SP.part);
 export async function speakingLoad(){
   if(SP.ready)return;
   try{SP.sets=await speakingBank()}catch{SP.sets=[]}
   SP.ready=true;
 }
-export function speakingSelect(i){SP.idx=Math.max(0,+i||0);redraw()}
+export function speakingPart(v){SP.part=SP_PARTS.includes(v)?v:'Tất cả';SP.idx=0;redraw()}
+export function speakingSelect(i){const list=spFiltered();SP.idx=Math.min(Math.max(0,+i||0),Math.max(0,list.length-1));redraw()}
+export function speakingNav(d){const list=spFiltered();SP.idx=Math.min(Math.max(0,SP.idx+Number(d||0)),Math.max(0,list.length-1));redraw()}
+function renderSpeakingCard(cur){
+  const qList=Array.isArray(cur.questions)?cur.questions:[];
+  const cue=cur.cueCard&&typeof cur.cueCard==='object'?cur.cueCard:null;
+  const cuePrompt=cue?.prompt||(typeof cur.cueCard==='string'?cur.cueCard:'')||cur.prompt||cur.sample||'';
+  const bullets=Array.isArray(cue?.bullets)?cue.bullets:[];
+  const mainSpeech=cuePrompt||qList[0]?.question||'In this picture, I can see two people in an office.';
+  const sampleAns=cur.sampleAnswer||qList[0]?.sampleAnswer||'';
+  const tips=Array.isArray(cur.tips)?cur.tips:[];
+  return `<article class="card stack">
+    <div class="row sp"><span class="badge topic-tag">IELTS Speaking · Bổ trợ (không phải đề TOEIC)</span><div class="row">${cur.part?`<span class="badge">${esc(cur.part)}</span>`:''}${cur.bandTarget?`<span class="badge">Band ${esc(cur.bandTarget)}</span>`:''}</div></div>
+    <h3 class="wrap">${esc(cur.topic||cur.title||'Câu hỏi Speaking')}</h3>
+    ${cuePrompt?`<div class="card tint stack" style="gap:6px">${cur.part==='Part 2'?'<b>Cue Card</b>':''}<p class="wrap">“${esc(cuePrompt)}”</p>${bullets.length?`<ul class="report-list">${bullets.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>`:''}</div>`:''}
+    ${qList.length?`<div class="stack" style="gap:8px">${qList.map((q,qi)=>`<div class="card tint stack" style="gap:6px"><b>${qi+1}. ${esc(q.question||'')}</b>${q.sampleAnswer?`<details><summary class="btn sm" style="display:inline-flex">Xem câu trả lời mẫu</summary><div class="stack" style="gap:6px;margin-top:8px"><p class="sm wrap">${esc(q.sampleAnswer)}</p>${q.translationVi?`<p class="sm mut wrap">${esc(q.translationVi)}</p>`:''}<div class="row"><button class="btn sm" data-act="speak" data-arg="${esc(q.sampleAnswer)}">${icon('lis',16,'currentColor')} Nghe bài mẫu</button></div></div></details>`:''}</div>`).join('')}</div>`:''}
+    ${sampleAns&&!qList.length?`<details><summary class="btn sm" style="display:inline-flex">Xem bài mẫu &amp; gợi ý</summary><div class="stack" style="gap:6px;margin-top:8px"><p class="sm wrap">${esc(sampleAns)}</p>${cur.translationVi?`<p class="sm mut wrap">${esc(cur.translationVi)}</p>`:''}<div class="row"><button class="btn sm" data-act="speak" data-arg="${esc(sampleAns)}">${icon('lis',16,'currentColor')} Nghe bài mẫu</button></div></div></details>`:''}
+    ${tips.length?`<ul class="report-list mut">${tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}
+    <div class="row"><button class="btn" data-act="speak" data-arg="${esc(mainSpeech)}">${icon('lis',17,'currentColor')} Nghe câu hỏi</button></div>
+  </article>`;
+}
 reg('speaking',{title:'Luyện Nói',render:()=>{
   const canRec=typeof MediaRecorder!=='undefined';
-  const cur=SP.sets[SP.idx]||{title:'Part 1 · Mô tả tranh',prompt:'In this picture, I can see two people in an office. On the left, a man is pointing at the screen.'};
-  const promptText=cur.prompt||cur.sample||cur.question||cur.cueCard||cur.questions?.[0]?.question||cur.sampleAnswer||'In this picture, I can see two people in an office.';
-  return `${head('Luyện Nói','Đọc to câu mẫu và ghi âm để tự nghe lại. Bản ghi chỉ lưu trên thiết bị, không gửi đi đâu.')}
+  const list=spFiltered();
+  if(SP.idx>=list.length)SP.idx=0;
+  const cur=list[SP.idx]||{topic:'Part 1 · Mô tả tranh',prompt:'In this picture, I can see two people in an office.'};
+  return `${head('Luyện Nói','Kho IELTS Speaking bổ trợ tự luyện · đọc to và ghi âm nghe lại trên thiết bị (không tự động chấm điểm).')}
   <div class="stack">
-  ${SP.sets.length>1?`<div class="chips">${SP.sets.map((s,i)=>`<button class="chip" data-act="spsel" data-arg="${i}" aria-pressed="${i===SP.idx}">${esc(s.title||s.topic||`Đề ${i+1}`)}</button>`).join('')}</div>`:''}
+  ${chips('Part Speaking',SP_PARTS,SP.part,'sppart')}
+  ${list.length>1?`<div class="row sp lesson-nav-bar"><button class="btn" data-act="spprev" ${SP.idx?'':'disabled'}>← Đề trước</button><select class="field lesson-jump" data-ch="spsel" aria-label="Chọn đề luyện nói">${list.map((s,i)=>`<option value="${i}" ${i===SP.idx?'selected':''}>${i+1}. ${esc((s.part?s.part+' · ':'')+(s.topic||s.title||`Đề ${i+1}`)).slice(0,52)}</option>`).join('')}</select><button class="btn" data-act="spnext" ${SP.idx<list.length-1?'':'disabled'}>Đề sau →</button></div>`:''}
   <div class="grid g2">
-  <article class="card stack"><h3>${esc(cur.title||'Câu mẫu')}</h3><p class="wrap">“${esc(promptText)}”</p>
-  <div class="row"><button class="btn" data-act="speak" data-arg="${esc(promptText)}">${icon('lis',17,'currentColor')} Nghe câu mẫu</button></div></article>
-  <article class="card stack"><h3>Ghi âm</h3>
-  ${canRec?`<p class="mut sm">${SP.denied?'Quyền microphone bị từ chối. Hãy bật quyền truy cập trong cài đặt trình duyệt rồi thử lại.':SP.recording?'Đang ghi âm… Nhấn dừng để kết thúc.':'Ghi âm dùng microphone của thiết bị. Bản ghi không rời khỏi máy bạn.'}</p>
+  ${renderSpeakingCard(cur)}
+  <article class="card stack"><h3>Ghi âm tự nghe lại</h3>
+  ${canRec?`<p class="mut sm">${SP.denied?'Quyền microphone bị từ chối. Hãy bật quyền truy cập trong cài đặt trình duyệt rồi thử lại.':SP.recording?'Đang ghi âm… Nhấn dừng để kết thúc.':'Ghi âm dùng microphone của thiết bị. Bản ghi chỉ lưu cục bộ, không chấm điểm tự động.'}</p>
     <div class="row">${SP.recording?`<button class="btn d" data-act="spstop">■ Dừng ghi âm</button>`:`<button class="btn p" data-act="spstart">● Bắt đầu ghi âm</button>`}${SP.url?`<button class="btn" data-act="spclear">Xóa bản ghi</button>`:''}</div>
     ${SP.url?`<audio controls src="${SP.url}" style="width:100%"></audio><p class="sm mut">Bản ghi vừa rồi. Không có chức năng chấm điểm tự động.</p>`:''}`
   :`<p class="mut sm">Thiết bị hoặc trình duyệt này không hỗ trợ ghi âm trong ứng dụng (MediaRecorder). Không có chế độ giả lập.</p><div><button class="btn" disabled>● Bắt đầu ghi âm</button></div>`}
@@ -802,49 +913,96 @@ export async function speakingStart(){
     const chunks=[];
     SP.rec=new MediaRecorder(stream);
     SP.rec.ondataavailable=e=>chunks.push(e.data);
-    SP.rec.onstop=async()=>{stream.getTracks().forEach(t=>t.stop());const blob=new Blob(chunks,{type:SP.rec.mimeType||'audio/webm'});if(SP.url)URL.revokeObjectURL(SP.url);SP.url=URL.createObjectURL(blob);SP.recording=false;const cur=SP.sets[SP.idx];ctx.progress.speakingDone=ctx.progress.speakingDone||{};ctx.progress.speakingDone[cur?.id||('sp-'+SP.idx)]=Date.now();await writeProgress(ctx.progress);ctx.stats=stats(ctx.progress);redraw()};
+    SP.rec.onstop=async()=>{stream.getTracks().forEach(t=>t.stop());const blob=new Blob(chunks,{type:SP.rec.mimeType||'audio/webm'});if(SP.url)URL.revokeObjectURL(SP.url);SP.url=URL.createObjectURL(blob);SP.recording=false;const cur=spFiltered()[SP.idx];ctx.progress.speakingDone=ctx.progress.speakingDone||{};ctx.progress.speakingDone[cur?.id||('sp-'+SP.idx)]=Date.now();await writeProgress(ctx.progress);ctx.stats=stats(ctx.progress);redraw()};
     SP.rec.start();redraw();
   }catch(e){SP.denied=true;SP.recording=false;toast({type:'error',title:'Không ghi được âm thanh',msg:'Quyền microphone bị từ chối hoặc không khả dụng.'});redraw()}
 }
 export function speakingStop(){SP.rec?.state==='recording'&&SP.rec.stop()}
 export function speakingClear(){if(SP.url)URL.revokeObjectURL(SP.url);SP.url=null;redraw()}
 
-/* ================= Writing — 3 base + 14 writing-prompts.json ================= */
+/* ================= Writing — 3 base + 140 writing-prompts.json ================= */
 const BASE_PROMPTS=[
-  {id:'wr-free',title:'Luyện viết tự do',min:0,placeholder:'Viết bằng tiếng Anh…'},
-  {id:'wr-email',title:'Email phản hồi khách hàng',min:40,placeholder:'Dear Ms. Taylor, Thank you for contacting us…'},
-  {id:'wr-memo',title:'Thông báo nội bộ',min:40,placeholder:'To all staff, Please be informed that…'}
+  {id:'wr-free',cat:'TOEIC Writing',badge:'TOEIC Writing · Tự do',title:'Luyện viết tự do',min:0,placeholder:'Viết câu hoặc email bằng tiếng Anh…'},
+  {id:'wr-email',cat:'TOEIC Writing',badge:'TOEIC Writing',title:'Email phản hồi khách hàng',min:40,placeholder:'Dear Ms. Taylor, Thank you for contacting us…'},
+  {id:'wr-memo',cat:'TOEIC Writing',badge:'TOEIC Writing',title:'Thông báo nội bộ',min:40,placeholder:'To all staff, Please be informed that…'}
 ];
-const WR={sel:0,txt:'',savedAt:null,ph:'edit',prompts:BASE_PROMPTS,ready:false};
+const WR_CATS=['Tất cả','TOEIC Writing','IELTS Task 1','IELTS Task 2'];
+const WR={cat:'Tất cả',sel:0,txt:'',savedAt:null,ph:'edit',prompts:BASE_PROMPTS,ready:false};
+function mapWritingPrompt(x,i){
+  const t=String(x.task||'');
+  const isT1=/^task\s*1/i.test(t),isT2=/^task\s*2/i.test(t);
+  const cat=isT1?'IELTS Task 1':isT2?'IELTS Task 2':'TOEIC Writing';
+  const badge=isT1?'IELTS Writing · Task 1 (Bổ trợ)':isT2?'IELTS Writing · Task 2 (Bổ trợ)':'TOEIC Writing';
+  const title=x.type||x.title||x.topic||`Đề ${i+1}`;
+  return {
+    id:x.id||'wr-x-'+i,
+    cat,
+    badge,
+    title,
+    bandTarget:x.bandTarget||'',
+    min:x.minWords||(isT2?250:isT1?150:40),
+    prompt:x.prompt||x.question||'',
+    placeholder:x.prompt||x.question||'Viết bằng tiếng Anh…',
+    outline:Array.isArray(x.outline)?x.outline:[],
+    keyVocabulary:Array.isArray(x.keyVocabulary)?x.keyVocabulary:[],
+    modelEssay:x.modelEssay||'',
+    translationVi:x.translationVi||'',
+    tips:Array.isArray(x.tips)?x.tips:[]
+  };
+}
+const wrFiltered=()=>WR.cat==='Tất cả'?WR.prompts:WR.prompts.filter(p=>p.cat===WR.cat);
 export async function writingLoad(){
   if(WR.ready)return;
   try{
     const extra=await writingPrompts();
-    WR.prompts=[...BASE_PROMPTS,...extra.map((x,i)=>({id:x.id||'wr-x-'+i,title:x.title||x.topic||x.type||`Đề ${i+1}`,min:x.minWords||40,placeholder:x.prompt||x.question||'Viết bằng tiếng Anh…'}))];
+    WR.prompts=[...BASE_PROMPTS,...extra.map(mapWritingPrompt)];
   }catch{}
   WR.ready=true;
 }
 reg('writing',{title:'Viết',render:()=>{
-  const p=WR.prompts[WR.sel]||WR.prompts[0],saved=getSession('writing');
+  const list=wrFiltered();
+  if(WR.sel>=list.length)WR.sel=0;
+  const p=list[WR.sel]||list[0]||WR.prompts[0],saved=getSession('writing');
   const words=WR.txt.trim()?WR.txt.trim().split(/\s+/).length:0;
   const restore=saved?.drafts?.[p.id];
-  return `${head('Viết câu và email ngắn','Bài viết được lưu nháp trên thiết bị.')}
-  <div class="stack"><div class="chips wrap-chips">${WR.prompts.map((x,i)=>`<button class="chip" data-act="wsel" data-arg="${i}" aria-pressed="${i===WR.sel}">${esc(x.title)}</button>`).join('')}</div>
-  <div class="card stack"><label for="wr" class="mut">${esc(p.title)}${p.min?` (tối thiểu ${p.min} từ)`:''}</label>
-  <textarea id="wr" class="field" data-in="wr" placeholder="${esc(p.placeholder)}">${esc(WR.txt)}</textarea>
-  <div class="row sp"><span class="sm mut" id="wc" aria-live="polite">${words} từ</span><div class="row">
-  ${restore&&!WR.txt.trim()?`<button class="btn" data-act="wrestore">Khôi phục nháp đã lưu</button>`:''}
-  <button class="btn d" data-act="wclr">Xóa</button><button class="btn p" data-act="wsave" ${WR.txt.trim()?'':'disabled'}>Lưu nháp</button></div></div>
-  ${WR.savedAt?`<span class="sm mut">Đã lưu lúc ${esc(WR.savedAt)}</span>`:''}</div></div>`;
+  const hasGuide=(p.outline?.length||p.keyVocabulary?.length||p.modelEssay||p.tips?.length);
+  return `${head('Viết câu và email ngắn','Tự luyện viết câu, email TOEIC và bài luận IELTS bổ trợ. Nháp lưu cục bộ trên thiết bị.')}
+  <div class="stack">
+  ${chips('Loại đề viết',WR_CATS,WR.cat,'wcat')}
+  <div class="row sp lesson-nav-bar"><button class="btn" data-act="wprev" ${WR.sel?'':'disabled'}>← Đề trước</button><select class="field lesson-jump" data-ch="wsel" aria-label="Chọn đề luyện viết">${list.map((x,i)=>`<option value="${i}" ${i===WR.sel?'selected':''}>${i+1}. ${esc(x.title).slice(0,52)}</option>`).join('')}</select><button class="btn" data-act="wnext" ${WR.sel<list.length-1?'':'disabled'}>Đề sau →</button></div>
+  <div class="card stack">
+    <div class="row sp"><span class="badge topic-tag">${esc(p.badge||'TOEIC Writing')}</span>${p.bandTarget?`<span class="badge">Mục tiêu ${esc(p.bandTarget)}</span>`:''}</div>
+    <h3 class="wrap">${esc(p.title)}${p.min?` <span class="sm mut">(gợi ý ≥ ${p.min} từ)</span>`:''}</h3>
+    ${p.prompt?`<p class="wrap card tint sm">${esc(p.prompt)}</p>`:''}
+    ${hasGuide?`<details><summary class="btn sm" style="display:inline-flex">Xem dàn ý, từ khóa &amp; bài mẫu</summary><div class="stack" style="gap:10px;margin-top:10px">
+      ${p.outline?.length?`<div><b>Dàn ý gợi ý:</b><ul class="report-list">${p.outline.map(o=>`<li>${esc(o)}</li>`).join('')}</ul></div>`:''}
+      ${p.keyVocabulary?.length?`<div><b>Từ vựng trọng tâm:</b><div class="chips" style="margin-top:4px">${p.keyVocabulary.map(v=>`<span class="badge">${esc(v)}</span>`).join('')}</div></div>`:''}
+      ${p.modelEssay?`<div><b>Bài mẫu tham khảo:</b><p class="sm wrap" style="white-space:pre-line;margin-top:4px">${esc(p.modelEssay)}</p>${p.translationVi?`<p class="sm mut wrap" style="white-space:pre-line;margin-top:4px">${esc(p.translationVi)}</p>`:''}</div>`:''}
+      ${p.tips?.length?`<ul class="report-list mut">${p.tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}
+    </div></details>`:''}
+    <label for="wr" class="sm mut">Bài làm của bạn (chưa hỗ trợ chấm điểm tự động)</label>
+    <textarea id="wr" class="field" data-in="wr" placeholder="${esc(p.placeholder)}">${esc(WR.txt)}</textarea>
+    <div class="row sp"><span class="sm mut" id="wc" aria-live="polite">${words} từ</span><div class="row">
+    ${restore&&!WR.txt.trim()?`<button class="btn" data-act="wrestore">Khôi phục nháp đã lưu</button>`:''}
+    <button class="btn d" data-act="wclr">Xóa</button><button class="btn p" data-act="wsave" ${WR.txt.trim()?'':'disabled'}>Lưu nháp</button></div></div>
+    ${WR.savedAt?`<span class="sm mut">Đã lưu lúc ${esc(WR.savedAt)}</span>`:''}
+  </div></div>`;
 }});
-export const writingSelect=i=>{WR.sel=Math.max(0,+i||0);WR.txt='';WR.savedAt=null;WR.ph='edit';redraw()};
-export const writingInput=v=>{WR.txt=v;WR.savedAt=null;WR.ph='edit'};
-export const writingSave=()=>{const p=WR.prompts[WR.sel]||WR.prompts[0],s=getSession('writing')||{state:states.ACTIVE,drafts:{}};
+export const writingCategory=v=>{WR.cat=WR_CATS.includes(v)?v:'Tất cả';WR.sel=0;WR.txt='';WR.savedAt=null;WR.ph='edit';redraw()};
+export const writingSelect=i=>{const list=wrFiltered();WR.sel=Math.min(Math.max(0,+i||0),Math.max(0,list.length-1));WR.txt='';WR.savedAt=null;WR.ph='edit';redraw()};
+export const writingNav=d=>{const list=wrFiltered();WR.sel=Math.min(Math.max(0,WR.sel+Number(d||0)),Math.max(0,list.length-1));WR.txt='';WR.savedAt=null;WR.ph='edit';redraw()};
+export const writingInput=v=>{
+  WR.txt=String(v??'');WR.savedAt=null;WR.ph='edit';
+  const words=WR.txt.trim()?WR.txt.trim().split(/\s+/).length:0;
+  const wc=ctx.view?.querySelector('#wc');if(wc)wc.textContent=`${words} từ`;
+  const btn=ctx.view?.querySelector('[data-act=wsave]');if(btn)btn.disabled=!WR.txt.trim();
+};
+export const writingSave=()=>{const list=wrFiltered(),p=list[WR.sel]||list[0]||WR.prompts[0],s=getSession('writing')||{state:states.ACTIVE,drafts:{}};
   if(!s.drafts)s.drafts={};s.drafts[p.id]={txt:WR.txt,at:Date.now()};
   if(WR.txt.trim())s.state=states.ACTIVE;else if(!Object.values(s.drafts).some(d=>d.txt.trim()))s.state=states.IDLE;
   setSession('writing',s);WR.savedAt=new Date().toLocaleTimeString('vi-VN');WR.ph='saved';
-  toast({type:'success',title:'Đã lưu nháp'})};
-export const writingRestore=()=>{const p=WR.prompts[WR.sel]||WR.prompts[0],s=getSession('writing');if(s?.drafts?.[p.id]){WR.txt=s.drafts[p.id].txt;WR.savedAt='đã khôi phục';redraw()}};
+  toast({type:'success',title:'Đã lưu nháp'});redraw()};
+export const writingRestore=()=>{const list=wrFiltered(),p=list[WR.sel]||list[0]||WR.prompts[0],s=getSession('writing');if(s?.drafts?.[p.id]){WR.txt=s.drafts[p.id].txt;WR.savedAt='đã khôi phục';redraw()}};
 export async function writingClear(){
   if(!WR.txt.trim())return;
   if(await modal({title:'Xóa bài viết?',html:'<p>Nội dung hiện tại sẽ bị xóa và không thể khôi phục. Nháp đã lưu trước đó vẫn còn.</p>',actions:[{t:'Giữ lại',v:'no'},{t:'Xóa',v:'ok',k:'d'}]})==='ok'){WR.txt='';WR.savedAt=null;redraw()}

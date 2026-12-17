@@ -1,0 +1,3379 @@
+{
+  "generated_for": "data/grammar/lessons.json (READ-ONLY AUDIT — NOT APPLIED TO data/**)",
+  "summary": {
+    "total_lessons": 154,
+    "total_questions": 770,
+    "questions_with_id": 525,
+    "questions_missing_id": 245,
+    "lessons_with_cloned_5q_template": 70,
+    "cloned_template_groups": 7,
+    "duplicate_normalized_stem_clusters": 36,
+    "duplicate_stem_slots_total": 352,
+    "excess_duplicate_question_slots": 316,
+    "lessons_preserving_original_exercises": 58,
+    "explanations_lacking_distractor_reasoning": 688,
+    "curated_full_lesson_replacements": [
+      "sentence-svo",
+      "modal-verbs",
+      "present-perfect",
+      "past-simple",
+      "present-simple",
+      "future-forms",
+      "toeic-prep-time-by-until-within",
+      "toeic-modal-verbs-advice-necessity"
+    ],
+    "curated_question_proposals_count": 32,
+    "remaining_cloned_lessons_needing_replacement": 64
+  },
+  "curated_question_proposals": [
+    {
+      "lesson_id": "sentence-svo",
+      "lesson_title": "Cấu trúc câu cơ bản: S + V + O",
+      "question_index": 0,
+      "question_id": "sentence-svo-q1",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "The regional manager _____ the quarterly sales report before the meeting.",
+      "old_choices": [
+        "review",
+        "reviewed",
+        "reviewing",
+        "reviewal"
+      ],
+      "old_answerIndex": 1,
+      "old_explanation": "Câu thiếu động từ chính chia thì sau chủ ngữ 'The regional manager'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm SENTENCE thay vì bám sát mục tiêu riêng 'Cấu trúc câu cơ bản: S + V + O'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Câu thiếu động từ chính chia thì sau chủ ngữ 'The regional manager'.",
+      "expected_topic": "Cấu trúc câu cơ bản: S + V + O",
+      "proposed_question": "The operations manager _____ a revised safety checklist every Monday morning.",
+      "proposed_choices": [
+        "reviews",
+        "review",
+        "reviewing",
+        "reviewer"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'reviews' đúng: câu cần động từ chính chia thì sau chủ ngữ số ít 'The operations manager' (S + V + O). B. 'review' sai hòa hợp chủ-vị (ngôi thứ ba số ít). C. 'reviewing' là phân từ/V-ing, không đứng làm V chính khi thiếu trợ động từ. D. 'reviewer' là danh từ, khiến câu thiếu động từ chính.",
+      "proposed_tip": "Bước 1: Tìm Chủ ngữ (S) số ít → cần Động từ chính (V) chia -s/es trước Tân ngữ (O)."
+    },
+    {
+      "lesson_id": "sentence-svo",
+      "lesson_title": "Cấu trúc câu cơ bản: S + V + O",
+      "question_index": 1,
+      "question_id": "sentence-svo-q2",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "Our office needs to order paper, ink cartridges, and _____.",
+      "old_choices": [
+        "store",
+        "stored",
+        "folders",
+        "quickly"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Cấu trúc song song liệt kê danh từ: paper, ink cartridges, and folders.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm SENTENCE thay vì bám sát mục tiêu riêng 'Cấu trúc câu cơ bản: S + V + O'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Cấu trúc song song liệt kê danh từ: paper, ink cartridges, and folders.",
+      "expected_topic": "Cấu trúc câu cơ bản: S + V + O",
+      "proposed_question": "Our client approved _____ during yesterday's budget meeting.",
+      "proposed_choices": [
+        "the updated proposal",
+        "propose",
+        "proposed",
+        "importantly"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'the updated proposal' đúng: ngoại động từ 'approved' cần một cụm danh từ làm Tân ngữ (O). B. 'propose' là động từ, không làm tân ngữ. C. 'proposed' là động từ/tính từ đơn lẻ thiếu danh từ trung tâm. D. 'importantly' là trạng từ, không thể làm tân ngữ trực tiếp cho 'approved'.",
+      "proposed_tip": "Sau ngoại động từ (S + V + ___) thường cần Danh từ/Cụm danh từ làm Tân ngữ (O)."
+    },
+    {
+      "lesson_id": "sentence-svo",
+      "lesson_title": "Cấu trúc câu cơ bản: S + V + O",
+      "question_index": 2,
+      "question_id": "sentence-svo-q3",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "_____ you need any technical assistance, please call extension 402.",
+      "old_choices": [
+        "Should",
+        "Despite",
+        "During",
+        "Because of"
+      ],
+      "old_answerIndex": 0,
+      "old_explanation": "Đảo ngữ câu điều kiện loại 1: Should + S + V.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm SENTENCE thay vì bám sát mục tiêu riêng 'Cấu trúc câu cơ bản: S + V + O'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Đảo ngữ câu điều kiện loại 1: Should + S + V.",
+      "expected_topic": "Cấu trúc câu cơ bản: S + V + O",
+      "proposed_question": "_____ presented the quarterly revenue forecast to the board.",
+      "proposed_choices": [
+        "The finance director",
+        "Financially",
+        "Presenting",
+        "To the finance"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'The finance director' đúng: trước động từ chính 'presented' cần một cụm danh từ làm Chủ ngữ (S). B. 'Financially' là trạng từ, không làm chủ ngữ được. C. 'Presenting' thiếu danh từ/mệnh đề đi kèm nếu đứng đầu câu không có dấu phẩy. D. 'To the finance' là cụm giới từ, không làm chủ ngữ cho động từ 'presented'.",
+      "proposed_tip": "Đầu câu trước động từ chia thì cần Chủ ngữ (S) là Danh từ, Cụm danh từ hoặc Đại từ."
+    },
+    {
+      "lesson_id": "sentence-svo",
+      "lesson_title": "Cấu trúc câu cơ bản: S + V + O",
+      "question_index": 3,
+      "question_id": "sentence-svo-q4",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "The software is fast, reliable, and _____ to configure.",
+      "old_choices": [
+        "easy",
+        "easily",
+        "ease",
+        "easiness"
+      ],
+      "old_answerIndex": 0,
+      "old_explanation": "Cấu trúc song song với tính từ sau 'is': fast, reliable, and easy.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm SENTENCE thay vì bám sát mục tiêu riêng 'Cấu trúc câu cơ bản: S + V + O'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Cấu trúc song song với tính từ sau 'is': fast, reliable, and easy.",
+      "expected_topic": "Cấu trúc câu cơ bản: S + V + O",
+      "proposed_question": "Which sentence follows the standard English S + V + O word order?",
+      "proposed_choices": [
+        "The technician repaired the printer quickly.",
+        "Repaired the technician the printer quickly.",
+        "The printer the technician repaired quickly.",
+        "Quickly the technician the printer repaired."
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A đúng: trật tự chuẩn Chủ ngữ ('The technician') + Động từ ('repaired') + Tân ngữ ('the printer') + Trạng từ ('quickly'). B sai vì đưa động từ lên đầu câu trần thuật. C/D sai vì đặt cả S và O trước động từ chính.",
+      "proposed_tip": "Trật tự câu khẳng định cơ bản luôn là S → V → O (chỉ đặt trạng từ sau tân ngữ hoặc trước động từ)."
+    },
+    {
+      "lesson_id": "sentence-svo",
+      "lesson_title": "Cấu trúc câu cơ bản: S + V + O",
+      "question_index": 4,
+      "question_id": "sentence-svo-q5",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "All staff members must sign the attendance sheet _____ leaving.",
+      "old_choices": [
+        "before",
+        "whence",
+        "during",
+        "despite"
+      ],
+      "old_answerIndex": 0,
+      "old_explanation": "Trước V-ing 'leaving' dùng giới từ chỉ thời gian 'before'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm SENTENCE thay vì bám sát mục tiêu riêng 'Cấu trúc câu cơ bản: S + V + O'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Trước V-ing 'leaving' dùng giới từ chỉ thời gian 'before'.",
+      "expected_topic": "Cấu trúc câu cơ bản: S + V + O",
+      "proposed_question": "Ms. Tran sent _____ a confirmation email immediately after the interview.",
+      "proposed_choices": [
+        "every candidate",
+        "applying",
+        "to apply",
+        "promptly"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'every candidate' đúng: động từ 'sent' có 2 tân ngữ (send someone something), vị trí giữa 'sent' và 'a confirmation email' là Tân ngữ gián tiếp (O1). B/C là dạng động từ không làm tân ngữ chỉ người. D. 'promptly' là trạng từ, không làm tân ngữ gián tiếp.",
+      "proposed_tip": "Với cấu trúc S + V + O1 (người) + O2 (vật), cả O1 và O2 đều phải là danh từ/đại từ."
+    },
+    {
+      "lesson_id": "modal-verbs",
+      "lesson_title": "Động từ khuyết thiếu (Modal Verbs)",
+      "question_index": 0,
+      "question_id": "modal-verbs-q1",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "All travel reimbursement forms must be _____ by Friday afternoon.",
+      "old_choices": [
+        "submit",
+        "submitting",
+        "submitted",
+        "submission"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Cấu trúc bị động với modal verb: must be + V3 ('submitted').",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm VERB thay vì bám sát mục tiêu riêng 'Động từ khuyết thiếu (Modal Verbs)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Cấu trúc bị động với modal verb: must be + V3 ('submitted').",
+      "expected_topic": "Động từ khuyết thiếu (Modal Verbs)",
+      "proposed_question": "All visitors _____ wear an identification badge while inside the laboratory.",
+      "proposed_choices": [
+        "must",
+        "might",
+        "would",
+        "could have"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'must' đúng: diễn tả quy định bắt buộc tại nơi làm việc/phòng thí nghiệm. B. 'might' chỉ khả năng không chắc chắn (có lẽ), sai sắc thái nội quy. C. 'would' dùng cho điều kiện/lời mời lịch sự. D. 'could have' chỉ khả năng trong quá khứ (cùng V3), sai ngữ pháp trước V0 'wear'.",
+      "proposed_tip": "Nội quy/bắt buộc → 'must / have to + V0'; khả năng thấp → 'may / might + V0'."
+    },
+    {
+      "lesson_id": "modal-verbs",
+      "lesson_title": "Động từ khuyết thiếu (Modal Verbs)",
+      "question_index": 1,
+      "question_id": "modal-verbs-q2",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "The number of online subscribers _____ increased by twenty percent.",
+      "old_choices": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "old_answerIndex": 1,
+      "old_explanation": "Cụm 'The number of + N số nhiều' luôn đi với động từ số ít 'has'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm VERB thay vì bám sát mục tiêu riêng 'Động từ khuyết thiếu (Modal Verbs)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Cụm 'The number of + N số nhiều' luôn đi với động từ số ít 'has'.",
+      "expected_topic": "Động từ khuyết thiếu (Modal Verbs)",
+      "proposed_question": "Could you please _____ the revised contract to our legal team before 4:00 p.m.?",
+      "proposed_choices": [
+        "forward",
+        "forwarded",
+        "forwarding",
+        "to forward"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'forward' đúng: sau modal verb 'Could' luôn dùng động từ nguyên mẫu không 'to' (V0). B. 'forwarded' sai vì chia quá khứ sau modal. C. 'forwarding' là V-ing. D. 'to forward' sai vì không dùng 'to V' trực tiếp sau 'can/could/must/should'.",
+      "proposed_tip": "Mọi Modal Verb (can, could, may, might, must, should, will) đều đi với V0 nguyên mẫu."
+    },
+    {
+      "lesson_id": "modal-verbs",
+      "lesson_title": "Động từ khuyết thiếu (Modal Verbs)",
+      "question_index": 2,
+      "question_id": "modal-verbs-q3",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "The manager recommended that the intern _____ the safety briefing.",
+      "old_choices": [
+        "attends",
+        "attended",
+        "attend",
+        "attending"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Thức giả định sau 'recommend that + S' dùng động từ nguyên mẫu 'attend'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm VERB thay vì bám sát mục tiêu riêng 'Động từ khuyết thiếu (Modal Verbs)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Thức giả định sau 'recommend that + S' dùng động từ nguyên mẫu 'attend'.",
+      "expected_topic": "Động từ khuyết thiếu (Modal Verbs)",
+      "proposed_question": "Since the storm disrupted regional flights, Mr. Kim _____ arrive later than scheduled.",
+      "proposed_choices": [
+        "may",
+        "must to",
+        "ought",
+        "had better to"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'may' đúng: diễn tả khả năng có thể xảy ra trong hiện tại/tương lai + V0 'arrive'. B. 'must to' sai ngữ pháp (không có 'to' sau 'must'). C. 'ought' bắt buộc phải có 'to' ('ought to arrive'). D. 'had better' đi trực tiếp với V0, không thêm 'to'.",
+      "proposed_tip": "Kiểm tra đồng thời nghĩa (khả năng = may/might) và cấu trúc (có/không có 'to')."
+    },
+    {
+      "lesson_id": "modal-verbs",
+      "lesson_title": "Động từ khuyết thiếu (Modal Verbs)",
+      "question_index": 3,
+      "question_id": "modal-verbs-q4",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "We will have a certified electrician _____ the backup generator.",
+      "old_choices": [
+        "inspect",
+        "inspected",
+        "inspecting",
+        "inspection"
+      ],
+      "old_answerIndex": 0,
+      "old_explanation": "Cấu trúc cầu khiến chủ động: have + người + V nguyên mẫu.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm VERB thay vì bám sát mục tiêu riêng 'Động từ khuyết thiếu (Modal Verbs)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Cấu trúc cầu khiến chủ động: have + người + V nguyên mẫu.",
+      "expected_topic": "Động từ khuyết thiếu (Modal Verbs)",
+      "proposed_question": "Employees _____ park in the reserved executive spaces without a valid permit.",
+      "proposed_choices": [
+        "must not",
+        "don't have to",
+        "might not to",
+        "needn't to"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'must not' đúng: diễn tả sự cấm đoán nghiêm ngặt ('không được phép'). B. 'don't have to' mang nghĩa 'không cần thiết', sai logic câu 'without a valid permit'. C/D sai ngữ pháp vì 'might not' và 'needn't' không đi kèm 'to'.",
+      "proposed_tip": "Phân biệt: 'must not' = bị cấm (không được làm); 'don't have to' = không cần thiết phải làm."
+    },
+    {
+      "lesson_id": "modal-verbs",
+      "lesson_title": "Động từ khuyết thiếu (Modal Verbs)",
+      "question_index": 4,
+      "question_id": "modal-verbs-q5",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "The marketing team plans _____ a new loyalty program next month.",
+      "old_choices": [
+        "launch",
+        "to launch",
+        "launching",
+        "launched"
+      ],
+      "old_answerIndex": 1,
+      "old_explanation": "Động từ 'plan' đi với 'to + V' (plan to launch).",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm VERB thay vì bám sát mục tiêu riêng 'Động từ khuyết thiếu (Modal Verbs)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Động từ 'plan' đi với 'to + V' (plan to launch).",
+      "expected_topic": "Động từ khuyết thiếu (Modal Verbs)",
+      "proposed_question": "You _____ back up all project files onto the company server before updating the software.",
+      "proposed_choices": [
+        "should",
+        "are should",
+        "should to",
+        "shoulded"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'should' đúng: đưa ra lời khuyên/khuyến nghị hợp lý trước V0 'back up'. B. 'are should' sai vì không dùng 'be' trước modal verb. C. 'should to' thừa 'to'. D. 'shoulded' sai vì modal verb không thêm '-ed'.",
+      "proposed_tip": "Modal verb không chia -s/-ed/-ing và không đứng sau trợ động từ 'be/do'."
+    },
+    {
+      "lesson_id": "present-perfect",
+      "lesson_title": "Thì hiện tại hoàn thành (Present Perfect)",
+      "question_index": 0,
+      "question_id": "present-perfect-q1",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "Our logistics partner _____ three new hubs since last year.",
+      "old_choices": [
+        "opens",
+        "opened",
+        "has opened",
+        "will open"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Có dấu hiệu 'since last year' => dùng thì hiện tại hoàn thành 'has opened'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì hiện tại hoàn thành (Present Perfect)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Có dấu hiệu 'since last year' => dùng thì hiện tại hoàn thành 'has opened'.",
+      "expected_topic": "Thì hiện tại hoàn thành (Present Perfect)",
+      "proposed_question": "Our logistics partner _____ three regional distribution hubs since last year.",
+      "proposed_choices": [
+        "has opened",
+        "opened",
+        "opens",
+        "will open"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'has opened' đúng: cụm 'since last year' nối hành động từ quá khứ đến hiện tại → Hiện tại hoàn thành (S số ít + has + V3). B. 'opened' dùng cho mốc quá khứ đã kết thúc hoàn toàn. C. 'opens' chỉ thói quen hiện tại. D. 'will open' chỉ tương lai.",
+      "proposed_tip": "Thấy 'since + mốc quá khứ' hoặc 'for + khoảng thời gian đến nay' → dùng have/has + V3."
+    },
+    {
+      "lesson_id": "present-perfect",
+      "lesson_title": "Thì hiện tại hoàn thành (Present Perfect)",
+      "question_index": 1,
+      "question_id": "present-perfect-q2",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "The CEO _____ the annual award ceremony last Friday evening.",
+      "old_choices": [
+        "attends",
+        "attended",
+        "has attended",
+        "will attend"
+      ],
+      "old_answerIndex": 1,
+      "old_explanation": "Có mốc thời gian quá khứ xác định 'last Friday' => dùng quá khứ đơn 'attended'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì hiện tại hoàn thành (Present Perfect)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Có mốc thời gian quá khứ xác định 'last Friday' => dùng quá khứ đơn 'attended'.",
+      "expected_topic": "Thì hiện tại hoàn thành (Present Perfect)",
+      "proposed_question": "Ms. Sato _____ for three different multinational banks over the past decade.",
+      "proposed_choices": [
+        "has worked",
+        "worked",
+        "works",
+        "is working"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'has worked' đúng: 'over the past decade' (trong thập kỷ vừa qua tính đến nay) là dấu hiệu kinh điển của Hiện tại hoàn thành. B. 'worked' chỉ mốc đã khép lại (như 'ten years ago'). C. 'works' là thói quen chung không nhấn mạnh quãng thời gian tích lũy. D. 'is working' không phù hợp với diễn tiến 'three different banks over the past decade'.",
+      "proposed_tip": "Các cụm 'over the past / in the last + khoảng thời gian' luôn ưu tiên Present Perfect."
+    },
+    {
+      "lesson_id": "present-perfect",
+      "lesson_title": "Thì hiện tại hoàn thành (Present Perfect)",
+      "question_index": 2,
+      "question_id": "present-perfect-q3",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "By next quarter, the factory _____ installing the automated line.",
+      "old_choices": [
+        "completes",
+        "completed",
+        "will have completed",
+        "is completing"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Cụm 'By + mốc tương lai' đi với thì tương lai hoàn thành 'will have completed'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì hiện tại hoàn thành (Present Perfect)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Cụm 'By + mốc tương lai' đi với thì tương lai hoàn thành 'will have completed'.",
+      "expected_topic": "Thì hiện tại hoàn thành (Present Perfect)",
+      "proposed_question": "Although the contract was drafted on Monday, the legal department has not signed it _____.",
+      "proposed_choices": [
+        "yet",
+        "ago",
+        "yesterday",
+        "last week"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'yet' đúng: dùng ở cuối câu phủ định/nghi vấn thì Hiện tại hoàn thành ('chưa'). B/C/D ('ago', 'yesterday', 'last week') là mốc quá khứ xác định, chỉ dùng với Quá khứ đơn, không đi với Hiện tại hoàn thành.",
+      "proposed_tip": "Phủ định Present Perfect ở cuối câu → 'yet'; mốc quá khứ chấm dứt → không dùng với have/has + V3."
+    },
+    {
+      "lesson_id": "present-perfect",
+      "lesson_title": "Thì hiện tại hoàn thành (Present Perfect)",
+      "question_index": 3,
+      "question_id": "present-perfect-q4",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "The shuttle bus _____ from the main entrance every thirty minutes.",
+      "old_choices": [
+        "depart",
+        "departs",
+        "departed",
+        "departing"
+      ],
+      "old_answerIndex": 1,
+      "old_explanation": "Lịch trình cố định lặp lại dùng hiện tại đơn với chủ ngữ số ít 'departs'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì hiện tại hoàn thành (Present Perfect)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Lịch trình cố định lặp lại dùng hiện tại đơn với chủ ngữ số ít 'departs'.",
+      "expected_topic": "Thì hiện tại hoàn thành (Present Perfect)",
+      "proposed_question": "This is the first time our branch _____ an international supply-chain conference.",
+      "proposed_choices": [
+        "has hosted",
+        "hosted",
+        "hosts",
+        "was hosting"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'has hosted' đúng: mẫu câu 'This is the first/second time + S + have/has + V3' diễn tả trải nghiệm tính đến hiện tại. B/D là thì quá khứ không khớp 'This is'. C. 'hosts' sai thì sau cấu trúc 'This is the first time'.",
+      "proposed_tip": "Mẫu chuẩn: 'This is the first time + S + have/has + V3'."
+    },
+    {
+      "lesson_id": "present-perfect",
+      "lesson_title": "Thì hiện tại hoàn thành (Present Perfect)",
+      "question_index": 4,
+      "question_id": "present-perfect-q5",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "Currently, the IT department _____ all office laptops to Windows 11.",
+      "old_choices": [
+        "upgrades",
+        "upgraded",
+        "is upgrading",
+        "has upgraded"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Có 'Currently' diễn tả hành động đang diễn ra => dùng hiện tại tiếp diễn 'is upgrading'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì hiện tại hoàn thành (Present Perfect)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Có 'Currently' diễn tả hành động đang diễn ra => dùng hiện tại tiếp diễn 'is upgrading'.",
+      "expected_topic": "Thì hiện tại hoàn thành (Present Perfect)",
+      "proposed_question": "Have you ever _____ a bilingual product brochure for an overseas trade fair?",
+      "proposed_choices": [
+        "designed",
+        "design",
+        "designing",
+        "to design"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'designed' đúng: câu hỏi trải nghiệm Hiện tại hoàn thành dùng cấu trúc 'Have/Has + S + (ever) + V3?'. B. 'design' là V0. C. 'designing' là V-ing. D. 'to design' là to-infinitive.",
+      "proposed_tip": "Sau trợ động từ 'Have/Has' trong Present Perfect, động từ chính bắt buộc ở dạng V3/ed."
+    },
+    {
+      "lesson_id": "past-simple",
+      "lesson_title": "Thì quá khứ đơn (Past Simple)",
+      "question_index": 0,
+      "question_id": "past-simple-q1",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "Our logistics partner _____ three new hubs since last year.",
+      "old_choices": [
+        "opens",
+        "opened",
+        "has opened",
+        "will open"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Có dấu hiệu 'since last year' => dùng thì hiện tại hoàn thành 'has opened'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì quá khứ đơn (Past Simple)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Có dấu hiệu 'since last year' => dùng thì hiện tại hoàn thành 'has opened'.",
+      "expected_topic": "Thì quá khứ đơn (Past Simple)",
+      "proposed_question": "The CEO _____ the annual supplier award ceremony last Friday evening.",
+      "proposed_choices": [
+        "attended",
+        "has attended",
+        "attends",
+        "will attend"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'attended' đúng: 'last Friday evening' là mốc quá khứ đã kết thúc hoàn toàn → Quá khứ đơn (V2/ed). B. 'has attended' sai vì Present Perfect không đi với mốc quá khứ xác định. C/D sai thì.",
+      "proposed_tip": "Yesterday / last + time / ... ago / in + năm quá khứ → dùng Quá khứ đơn."
+    },
+    {
+      "lesson_id": "past-simple",
+      "lesson_title": "Thì quá khứ đơn (Past Simple)",
+      "question_index": 1,
+      "question_id": "past-simple-q2",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "The CEO _____ the annual award ceremony last Friday evening.",
+      "old_choices": [
+        "attends",
+        "attended",
+        "has attended",
+        "will attend"
+      ],
+      "old_answerIndex": 1,
+      "old_explanation": "Có mốc thời gian quá khứ xác định 'last Friday' => dùng quá khứ đơn 'attended'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì quá khứ đơn (Past Simple)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Có mốc thời gian quá khứ xác định 'last Friday' => dùng quá khứ đơn 'attended'.",
+      "expected_topic": "Thì quá khứ đơn (Past Simple)",
+      "proposed_question": "Did the procurement team _____ the delivery schedule with the vendor yesterday?",
+      "proposed_choices": [
+        "confirm",
+        "confirmed",
+        "confirming",
+        "confirms"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'confirm' đúng: trong câu hỏi Quá khứ đơn có trợ động từ 'Did', động từ chính quay về nguyên mẫu V0. B/C/D sai dạng động từ sau 'Did'.",
+      "proposed_tip": "Câu phủ định/nghi vấn Quá khứ đơn: Did + S + V0 (không chia -ed lần nữa)."
+    },
+    {
+      "lesson_id": "past-simple",
+      "lesson_title": "Thì quá khứ đơn (Past Simple)",
+      "question_index": 2,
+      "question_id": "past-simple-q3",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "By next quarter, the factory _____ installing the automated line.",
+      "old_choices": [
+        "completes",
+        "completed",
+        "will have completed",
+        "is completing"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Cụm 'By + mốc tương lai' đi với thì tương lai hoàn thành 'will have completed'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì quá khứ đơn (Past Simple)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Cụm 'By + mốc tương lai' đi với thì tương lai hoàn thành 'will have completed'.",
+      "expected_topic": "Thì quá khứ đơn (Past Simple)",
+      "proposed_question": "Our R&D division _____ the prototype in 2022 before launching commercial sales.",
+      "proposed_choices": [
+        "completed",
+        "has completed",
+        "completes",
+        "completing"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'completed' đúng: năm 'in 2022' là mốc quá khứ xác định đã chấm dứt → dùng Quá khứ đơn. B. 'has completed' sai khi đi kèm 'in 2022'. C sai thì. D thiếu trợ động từ.",
+      "proposed_tip": "Thấy 'in + năm đã qua' → dùng Quá khứ đơn (V2/ed)."
+    },
+    {
+      "lesson_id": "past-simple",
+      "lesson_title": "Thì quá khứ đơn (Past Simple)",
+      "question_index": 3,
+      "question_id": "past-simple-q4",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "The shuttle bus _____ from the main entrance every thirty minutes.",
+      "old_choices": [
+        "depart",
+        "departs",
+        "departed",
+        "departing"
+      ],
+      "old_answerIndex": 1,
+      "old_explanation": "Lịch trình cố định lặp lại dùng hiện tại đơn với chủ ngữ số ít 'departs'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì quá khứ đơn (Past Simple)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Lịch trình cố định lặp lại dùng hiện tại đơn với chủ ngữ số ít 'departs'.",
+      "expected_topic": "Thì quá khứ đơn (Past Simple)",
+      "proposed_question": "The courier _____ the signed contract at the reception desk twenty minutes ago.",
+      "proposed_choices": [
+        "left",
+        "leaves",
+        "has left",
+        "leaving"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'left' đúng: có 'twenty minutes ago' nên dùng quá khứ bất quy tắc của 'leave' là 'left'. B là hiện tại đơn. C sai vì có 'ago'. D là V-ing.",
+      "proposed_tip": "Cụm '... ago' luôn đi với Quá khứ đơn."
+    },
+    {
+      "lesson_id": "past-simple",
+      "lesson_title": "Thì quá khứ đơn (Past Simple)",
+      "question_index": 4,
+      "question_id": "past-simple-q5",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "Currently, the IT department _____ all office laptops to Windows 11.",
+      "old_choices": [
+        "upgrades",
+        "upgraded",
+        "is upgrading",
+        "has upgraded"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Có 'Currently' diễn tả hành động đang diễn ra => dùng hiện tại tiếp diễn 'is upgrading'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì quá khứ đơn (Past Simple)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Có 'Currently' diễn tả hành động đang diễn ra => dùng hiện tại tiếp diễn 'is upgrading'.",
+      "expected_topic": "Thì quá khứ đơn (Past Simple)",
+      "proposed_question": "Unfortunately, the keynote speaker _____ able to join due to a flight cancellation.",
+      "proposed_choices": [
+        "was not",
+        "were not",
+        "did not",
+        "has not"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'was not' đúng: trước tính từ 'able' cần động từ 'be' chia quá khứ số ít cho 'the keynote speaker'. B. 'were not' sai số ít/nhiều. C. 'did not' phải đi với V0 (không đi với tính từ 'able'). D. 'has not' cần V3 ('been').",
+      "proposed_tip": "Phủ định của 'to be' ở quá khứ là 'was/were not' — không dùng 'did not' trước tính từ."
+    },
+    {
+      "lesson_id": "present-simple",
+      "lesson_title": "Thì hiện tại đơn (Present Simple)",
+      "question_index": 0,
+      "question_id": "present-simple-q1",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "Our logistics partner _____ three new hubs since last year.",
+      "old_choices": [
+        "opens",
+        "opened",
+        "has opened",
+        "will open"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Có dấu hiệu 'since last year' => dùng thì hiện tại hoàn thành 'has opened'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì hiện tại đơn (Present Simple)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Có dấu hiệu 'since last year' => dùng thì hiện tại hoàn thành 'has opened'.",
+      "expected_topic": "Thì hiện tại đơn (Present Simple)",
+      "proposed_question": "The company shuttle _____ from the main terminal every thirty minutes.",
+      "proposed_choices": [
+        "departs",
+        "depart",
+        "departed",
+        "departing"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'departs' đúng: lịch trình cố định lặp lại + chủ ngữ số ít 'The company shuttle' → Hiện tại đơn thêm -s. B không chia -s. C là quá khứ. D là V-ing.",
+      "proposed_tip": "Lịch trình tàu xe, giờ làm việc, sự thật lặp lại → chia Hiện tại đơn."
+    },
+    {
+      "lesson_id": "present-simple",
+      "lesson_title": "Thì hiện tại đơn (Present Simple)",
+      "question_index": 1,
+      "question_id": "present-simple-q2",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "The CEO _____ the annual award ceremony last Friday evening.",
+      "old_choices": [
+        "attends",
+        "attended",
+        "has attended",
+        "will attend"
+      ],
+      "old_answerIndex": 1,
+      "old_explanation": "Có mốc thời gian quá khứ xác định 'last Friday' => dùng quá khứ đơn 'attended'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì hiện tại đơn (Present Simple)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Có mốc thời gian quá khứ xác định 'last Friday' => dùng quá khứ đơn 'attended'.",
+      "expected_topic": "Thì hiện tại đơn (Present Simple)",
+      "proposed_question": "Ms. Gomez _____ all incoming invoices before sending them to accounting.",
+      "proposed_choices": [
+        "verifies",
+        "verify",
+        "verified",
+        "is verify"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'verifies' đúng: thói quen công việc hằng ngày, chủ ngữ ngôi 3 số ít ('y' sau phụ âm 'f' đổi thành 'ies'). B thiếu -s. C là quá khứ. D sai cấu trúc 'be + V0'.",
+      "proposed_tip": "Động từ tận cùng bằng phụ âm + y → đổi y thành ies với ngôi thứ ba số ít."
+    },
+    {
+      "lesson_id": "present-simple",
+      "lesson_title": "Thì hiện tại đơn (Present Simple)",
+      "question_index": 2,
+      "question_id": "present-simple-q3",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "By next quarter, the factory _____ installing the automated line.",
+      "old_choices": [
+        "completes",
+        "completed",
+        "will have completed",
+        "is completing"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Cụm 'By + mốc tương lai' đi với thì tương lai hoàn thành 'will have completed'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì hiện tại đơn (Present Simple)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Cụm 'By + mốc tương lai' đi với thì tương lai hoàn thành 'will have completed'.",
+      "expected_topic": "Thì hiện tại đơn (Present Simple)",
+      "proposed_question": "Our customer support desk _____ open until 8:00 p.m. on weekdays.",
+      "proposed_choices": [
+        "remains",
+        "remain",
+        "remaining",
+        "are remaining"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'remains' đúng: chủ ngữ số ít 'desk' + trạng thái thường xuyên ('on weekdays') → dùng 'remains'. B/D sai số ít. C thiếu trợ động từ.",
+      "proposed_tip": "Các động từ trạng thái (remain, stay, seem, cost) ít khi dùng tiếp diễn."
+    },
+    {
+      "lesson_id": "present-simple",
+      "lesson_title": "Thì hiện tại đơn (Present Simple)",
+      "question_index": 3,
+      "question_id": "present-simple-q4",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "The shuttle bus _____ from the main entrance every thirty minutes.",
+      "old_choices": [
+        "depart",
+        "departs",
+        "departed",
+        "departing"
+      ],
+      "old_answerIndex": 1,
+      "old_explanation": "Lịch trình cố định lặp lại dùng hiện tại đơn với chủ ngữ số ít 'departs'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì hiện tại đơn (Present Simple)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Lịch trình cố định lặp lại dùng hiện tại đơn với chủ ngữ số ít 'departs'.",
+      "expected_topic": "Thì hiện tại đơn (Present Simple)",
+      "proposed_question": "How often _____ the facilities team inspect the emergency exits?",
+      "proposed_choices": [
+        "does",
+        "do",
+        "is",
+        "has"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'does' đúng: câu hỏi Hiện tại đơn với động từ thường 'inspect' và chủ ngữ tập thể số ít 'the facilities team' → mượn trợ động từ 'does'. B dùng cho số nhiều. C/D sai vì 'inspect' là V0.",
+      "proposed_tip": "Câu hỏi Hiện tại đơn với V thường: Do/Does + S + V0."
+    },
+    {
+      "lesson_id": "present-simple",
+      "lesson_title": "Thì hiện tại đơn (Present Simple)",
+      "question_index": 4,
+      "question_id": "present-simple-q5",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "Currently, the IT department _____ all office laptops to Windows 11.",
+      "old_choices": [
+        "upgrades",
+        "upgraded",
+        "is upgrading",
+        "has upgraded"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Có 'Currently' diễn tả hành động đang diễn ra => dùng hiện tại tiếp diễn 'is upgrading'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Thì hiện tại đơn (Present Simple)'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Có 'Currently' diễn tả hành động đang diễn ra => dùng hiện tại tiếp diễn 'is upgrading'.",
+      "expected_topic": "Thì hiện tại đơn (Present Simple)",
+      "proposed_question": "Quarterly safety workshops _____ mandatory for all warehouse staff.",
+      "proposed_choices": [
+        "are",
+        "is",
+        "do",
+        "be"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'are' đúng: chủ ngữ số nhiều 'workshops' + tính từ 'mandatory' → dùng 'are'. B dùng cho số ít. C dùng cho V thường. D là nguyên mẫu chưa chia.",
+      "proposed_tip": "Xác định danh từ chính của chủ ngữ ('workshops' số nhiều) để chọn 'is/are'."
+    },
+    {
+      "lesson_id": "future-forms",
+      "lesson_title": "Diễn tả tương lai: will và be going to",
+      "question_index": 0,
+      "question_id": "future-forms-q1",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "Our logistics partner _____ three new hubs since last year.",
+      "old_choices": [
+        "opens",
+        "opened",
+        "has opened",
+        "will open"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Có dấu hiệu 'since last year' => dùng thì hiện tại hoàn thành 'has opened'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Diễn tả tương lai: will và be going to'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Có dấu hiệu 'since last year' => dùng thì hiện tại hoàn thành 'has opened'.",
+      "expected_topic": "Diễn tả tương lai: will và be going to",
+      "proposed_question": "The engineering team _____ the new tracking dashboard next Tuesday.",
+      "proposed_choices": [
+        "will launch",
+        "launched",
+        "launches having",
+        "launching"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'will launch' đúng: mốc thời gian tương lai 'next Tuesday' → 'will + V0'. B là quá khứ. C sai cấu trúc. D thiếu trợ động từ.",
+      "proposed_tip": "Next week/month, tomorrow, soon → kiểm tra cấu trúc 'will + V0' hoặc 'be going to + V0'."
+    },
+    {
+      "lesson_id": "future-forms",
+      "lesson_title": "Diễn tả tương lai: will và be going to",
+      "question_index": 1,
+      "question_id": "future-forms-q2",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "The CEO _____ the annual award ceremony last Friday evening.",
+      "old_choices": [
+        "attends",
+        "attended",
+        "has attended",
+        "will attend"
+      ],
+      "old_answerIndex": 1,
+      "old_explanation": "Có mốc thời gian quá khứ xác định 'last Friday' => dùng quá khứ đơn 'attended'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Diễn tả tương lai: will và be going to'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Có mốc thời gian quá khứ xác định 'last Friday' => dùng quá khứ đơn 'attended'.",
+      "expected_topic": "Diễn tả tương lai: will và be going to",
+      "proposed_question": "Look at those signed purchase orders—our supplier _____ a very busy week ahead.",
+      "proposed_choices": [
+        "is going to have",
+        "will having",
+        "had",
+        "has had"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'is going to have' đúng: dự đoán có căn cứ rõ ràng ngay ở hiện tại ('Look at those signed purchase orders'). B sai 'will + V-ing'. C/D là quá khứ/hiện tại hoàn thành.",
+      "proposed_tip": "Dự đoán có bằng chứng nhìn thấy ngay hiện tại → ưu tiên 'be going to + V0'."
+    },
+    {
+      "lesson_id": "future-forms",
+      "lesson_title": "Diễn tả tương lai: will và be going to",
+      "question_index": 2,
+      "question_id": "future-forms-q3",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "By next quarter, the factory _____ installing the automated line.",
+      "old_choices": [
+        "completes",
+        "completed",
+        "will have completed",
+        "is completing"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Cụm 'By + mốc tương lai' đi với thì tương lai hoàn thành 'will have completed'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Diễn tả tương lai: will và be going to'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Cụm 'By + mốc tương lai' đi với thì tương lai hoàn thành 'will have completed'.",
+      "expected_topic": "Diễn tả tương lai: will và be going to",
+      "proposed_question": "When the regional director _____ tomorrow morning, we will begin the audit.",
+      "proposed_choices": [
+        "arrives",
+        "will arrive",
+        "arrived",
+        "arriving"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'arrives' đúng: trong mệnh đề trạng ngữ chỉ thời gian ('when/before/after/as soon as'), KHÔNG dùng 'will' — dùng Hiện tại đơn để thay nghĩa tương lai. B sai quy tắc mệnh đề thời gian. C/D sai thì.",
+      "proposed_tip": "Trong mệnh đề 'when/if/until/before' nói về tương lai → dùng Hiện tại đơn, KHÔNG dùng 'will'."
+    },
+    {
+      "lesson_id": "future-forms",
+      "lesson_title": "Diễn tả tương lai: will và be going to",
+      "question_index": 3,
+      "question_id": "future-forms-q4",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "The shuttle bus _____ from the main entrance every thirty minutes.",
+      "old_choices": [
+        "depart",
+        "departs",
+        "departed",
+        "departing"
+      ],
+      "old_answerIndex": 1,
+      "old_explanation": "Lịch trình cố định lặp lại dùng hiện tại đơn với chủ ngữ số ít 'departs'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Diễn tả tương lai: will và be going to'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Lịch trình cố định lặp lại dùng hiện tại đơn với chủ ngữ số ít 'departs'.",
+      "expected_topic": "Diễn tả tương lai: will và be going to",
+      "proposed_question": "Please rest assured that we _____ your reimbursement request within three business days.",
+      "proposed_choices": [
+        "will process",
+        "process had",
+        "are process",
+        "processed"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'will process' đúng: lời cam kết/hứa hẹn hướng tới tương lai ('within three business days') dùng 'will + V0'. B/C sai ngữ pháp. D là quá khứ.",
+      "proposed_tip": "Lời hứa, cam kết dịch vụ khách hàng → dùng 'will + V0'."
+    },
+    {
+      "lesson_id": "future-forms",
+      "lesson_title": "Diễn tả tương lai: will và be going to",
+      "question_index": 4,
+      "question_id": "future-forms-q5",
+      "issue_type": "cloned_category_template_mismatch",
+      "old_question": "Currently, the IT department _____ all office laptops to Windows 11.",
+      "old_choices": [
+        "upgrades",
+        "upgraded",
+        "is upgrading",
+        "has upgraded"
+      ],
+      "old_answerIndex": 2,
+      "old_explanation": "Có 'Currently' diễn tả hành động đang diễn ra => dùng hiện tại tiếp diễn 'is upgrading'.",
+      "pedagogical_issue": "Sử dụng chung bộ 5 câu hỏi mẫu của nhóm TENSE thay vì bám sát mục tiêu riêng 'Diễn tả tương lai: will và be going to'; thiếu giải thích lý do sai của từng đáp án nhiễu.",
+      "actual_topic_tested": "Có 'Currently' diễn tả hành động đang diễn ra => dùng hiện tại tiếp diễn 'is upgrading'.",
+      "expected_topic": "Diễn tả tương lai: will và be going to",
+      "proposed_question": "Are the technicians _____ to upgrade the conference room audio system this weekend?",
+      "proposed_choices": [
+        "going",
+        "will",
+        "go",
+        "went"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'going' đúng: cấu trúc câu hỏi kế hoạch tương lai 'Are + S + going + to V?'. B. 'will' không đi sau 'Are'. C/D sai mẫu 'be going to V'.",
+      "proposed_tip": "Khi câu đã có sẵn 'Am/Is/Are ... to V', chọn 'going'."
+    },
+    {
+      "lesson_id": "toeic-prep-time-by-until-within",
+      "lesson_title": "Bẫy giới từ thời gian: By, Until, Within, During, For",
+      "question_index": 1,
+      "question_id": "grammar:toeic-prep-time-by-until-within:q2",
+      "issue_type": "duplicate_question_across_lessons",
+      "old_question": "The exhibition will remain open _____ Sunday evening.",
+      "old_choices": [
+        "by",
+        "until",
+        "within",
+        "for"
+      ],
+      "old_answerIndex": 1,
+      "old_explanation": "'remain open' là trạng thái kéo dài liên tục -> 'until'.",
+      "pedagogical_issue": "Trùng nguyên văn câu hỏi Q2 với bài 'toeic-prepositions-of-time-by-until-within' (chỉ đảo thứ tự đáp án nhiễu).",
+      "actual_topic_tested": "Prepositions of time: until vs by",
+      "expected_topic": "Bẫy giới từ thời gian: By, Until, Within, During, For",
+      "proposed_question": "Guests may use the fitness center _____ midnight each evening.",
+      "proposed_choices": [
+        "until",
+        "by",
+        "within",
+        "since"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A. 'until' đúng: hành động 'may use' diễn ra liên tục cho đến mốc midnight rồi dừng. B. 'by' chỉ hạn chót hoàn thành 1 việc trước mốc đó, không dùng cho hành động kéo dài. C. 'within' đi với khoảng thời gian ('within two hours'), không đi với mốc giờ 'midnight'. D. 'since' đi với thì hoàn thành.",
+      "proposed_tip": "Hành động duy trì liên tục đến mốc thời gian → 'until'; hành động chốt hạn → 'by'."
+    },
+    {
+      "lesson_id": "toeic-modal-verbs-advice-necessity",
+      "lesson_title": "Động từ khuyết thiếu chỉ nghĩa vụ & lời khuyên (Must, Have to, Needn't, Ought to)",
+      "question_index": 2,
+      "question_id": "grammar:toeic-modal-verbs-advice-necessity:q3",
+      "issue_type": "underexplained_answer",
+      "old_question": "We ought _____ verify the customs code before shipping.",
+      "old_choices": [
+        "to",
+        "for",
+        "at",
+        "be"
+      ],
+      "old_answerIndex": 0,
+      "old_explanation": "'ought + to + V0'.",
+      "pedagogical_issue": "Giải thích gốc quá ngắn (17 ký tự: \"'ought + to + V0'.\"), thiếu giải thích nghĩa câu và lý do loại 3 phương án nhiễu.",
+      "actual_topic_tested": "Modal verbs of advice: ought to",
+      "expected_topic": "Động từ khuyết thiếu chỉ nghĩa vụ & lời khuyên (Must, Have to, Needn't, Ought to)",
+      "proposed_question": "We ought _____ verify the customs code before shipping.",
+      "proposed_choices": [
+        "to",
+        "for",
+        "at",
+        "be"
+      ],
+      "proposed_answerIndex": 0,
+      "proposed_explanation_all_choices": "A/B/C/D: Phương án đúng là 'to' vì cấu trúc đầy đủ là 'ought + to + V0' (nên làm gì). Các phương án thiếu 'to' hoặc dùng V-ing/for đều sai cấu trúc theo sau 'ought'.",
+      "proposed_tip": "'ought to' luôn đi liền với 'to', còn 'should / must / can' không đi với 'to'."
+    }
+  ],
+  "remaining_cloned_lessons_action_plan": [
+    {
+      "lesson_id": "subject-verb-agreement",
+      "lesson_title": "Sự hòa hợp chủ ngữ – động từ",
+      "category": "VERB",
+      "level": "A2–B1",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "The list of new employees _____ ready.",
+          "choices": [
+            "are",
+            "is",
+            "were",
+            "be"
+          ],
+          "answerIndex": 1,
+          "explanation": "Chủ ngữ chính là list (số ít), nên dùng is."
+        },
+        {
+          "question": "All department managers _____ the monthly meeting.",
+          "choices": [
+            "attends",
+            "attend",
+            "attending",
+            "has attend"
+          ],
+          "answerIndex": 1,
+          "explanation": "Managers là chủ ngữ số nhiều; hiện tại đơn dùng attend."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "auxiliaries",
+      "lesson_title": "Trợ động từ be, do, have",
+      "category": "VERB",
+      "level": "A2–B1",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "_____ the employees received their ID cards?",
+          "choices": [
+            "Do",
+            "Have",
+            "Are",
+            "Did been"
+          ],
+          "answerIndex": 1,
+          "explanation": "Received là V3 trong hiện tại hoàn thành: Have + subject + V3."
+        },
+        {
+          "question": "The new system _____ being tested now.",
+          "choices": [
+            "is",
+            "does",
+            "has",
+            "do"
+          ],
+          "answerIndex": 0,
+          "explanation": "Bị động tiếp diễn dùng is being + V3."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "passive-voice",
+      "lesson_title": "Câu bị động (Passive Voice)",
+      "category": "VERB",
+      "level": "B1–B2",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "All applications _____ by the HR team last week.",
+          "choices": [
+            "reviewed",
+            "were reviewed",
+            "are reviewing",
+            "have review"
+          ],
+          "answerIndex": 1,
+          "explanation": "Last week là quá khứ; applications số nhiều nên were reviewed."
+        },
+        {
+          "question": "The meeting room _____ every evening.",
+          "choices": [
+            "cleans",
+            "is cleaned",
+            "cleaned",
+            "is cleaning"
+          ],
+          "answerIndex": 1,
+          "explanation": "Thói quen ở thể bị động: is cleaned."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "gerund-infinitive",
+      "lesson_title": "Gerund và Infinitive: V-ing / to V",
+      "category": "VERB",
+      "level": "B1–B2",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "We look forward to _____ from you.",
+          "choices": [
+            "hear",
+            "hearing",
+            "heard",
+            "to hear"
+          ],
+          "answerIndex": 1,
+          "explanation": "Look forward to + V-ing; to là giới từ."
+        },
+        {
+          "question": "The director agreed _____ the proposal.",
+          "choices": [
+            "considering",
+            "consider",
+            "to consider",
+            "considered"
+          ],
+          "answerIndex": 2,
+          "explanation": "Agree thường đi với to-infinitive."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "verb-patterns-toeic",
+      "lesson_title": "Mẫu động từ thường gặp trong TOEIC",
+      "category": "VERB",
+      "level": "B1–B2",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "The committee agreed _____ the proposal at its next meeting.",
+          "choices": [
+            "consider",
+            "considering",
+            "to consider",
+            "considered"
+          ],
+          "answerIndex": 2,
+          "explanation": "Agree đi với to-infinitive: agree to consider."
+        },
+        {
+          "question": "Please avoid _____ confidential information by email.",
+          "choices": [
+            "send",
+            "to send",
+            "sent",
+            "sending"
+          ],
+          "answerIndex": 3,
+          "explanation": "Avoid đi với V-ing."
+        },
+        {
+          "question": "The supervisor asked all staff _____ the updated form.",
+          "choices": [
+            "to complete",
+            "complete",
+            "completing",
+            "completed"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ask + object + to-infinitive: asked all staff to complete."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "advanced-subject-verb-agreement-toeic",
+      "lesson_title": "Hòa hợp chủ ngữ – động từ nâng cao",
+      "category": "VERB",
+      "level": "B1–B2",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "A number of applicants _____ requested an extension of the submission deadline.",
+          "choices": [
+            "has",
+            "have",
+            "is",
+            "was"
+          ],
+          "answerIndex": 1,
+          "explanation": "A number of mang nghĩa “nhiều”, nên đi với động từ số nhiều have requested."
+        },
+        {
+          "question": "The number of unresolved customer complaints _____ fallen since Monday.",
+          "choices": [
+            "have",
+            "are",
+            "has",
+            "were"
+          ],
+          "answerIndex": 2,
+          "explanation": "Chủ ngữ chính là the number (số lượng), số ít; hiện tại hoàn thành dùng has fallen."
+        },
+        {
+          "question": "The revised schedule, together with the route map, _____ available on the intranet.",
+          "choices": [
+            "are",
+            "have been",
+            "were",
+            "is"
+          ],
+          "answerIndex": 3,
+          "explanation": "Chủ ngữ chính là schedule, số ít. Cụm together with the route map chỉ bổ sung thông tin."
+        },
+        {
+          "question": "Every employee and every contractor _____ required to complete the safety briefing.",
+          "choices": [
+            "is",
+            "are",
+            "have",
+            "were"
+          ],
+          "answerIndex": 0,
+          "explanation": "Every đứng trước từng danh từ trong cấu trúc này làm chủ ngữ được hiểu là từng người; dùng is required."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "gerund-infinitive-business-verbs-toeic",
+      "lesson_title": "Gerund và infinitive sau động từ công việc",
+      "category": "VERB",
+      "level": "B1–B2",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "The committee agreed _____ the revised budget next week.",
+          "choices": [
+            "review",
+            "reviewing",
+            "to review",
+            "reviewed"
+          ],
+          "answerIndex": 2,
+          "explanation": "Agree đi với to-infinitive."
+        },
+        {
+          "question": "The technician avoided _____ the system during peak hours.",
+          "choices": [
+            "restart",
+            "to restart",
+            "restarting",
+            "restarted"
+          ],
+          "answerIndex": 2,
+          "explanation": "Avoid đi với gerund V-ing."
+        },
+        {
+          "question": "Please remember _____ the access card before leaving.",
+          "choices": [
+            "return",
+            "returning",
+            "to return",
+            "returned"
+          ],
+          "answerIndex": 2,
+          "explanation": "Remember to do = nhớ phải thực hiện hành động."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "passive-reporting-process-toeic",
+      "lesson_title": "Câu bị động trong báo cáo và quy trình",
+      "category": "VERB",
+      "level": "B1–B2",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "The final schedule _____ to all participants yesterday.",
+          "choices": [
+            "sent",
+            "was sent",
+            "has send",
+            "is sending"
+          ],
+          "answerIndex": 1,
+          "explanation": "Yesterday yêu cầu quá khứ đơn; bị động là was sent."
+        },
+        {
+          "question": "Replacement parts must _____ before Friday.",
+          "choices": [
+            "order",
+            "be ordered",
+            "ordered",
+            "be ordering"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sau must dùng be + quá khứ phân từ."
+        },
+        {
+          "question": "The access cards _____ already been activated.",
+          "choices": [
+            "have",
+            "has",
+            "was",
+            "is"
+          ],
+          "answerIndex": 0,
+          "explanation": "Chủ ngữ số nhiều cards đi với have; cấu trúc hiện tại hoàn thành bị động."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch025-subjunctive-recommendation-toeic",
+      "lesson_title": "Giả định thức sau động từ đề xuất",
+      "category": "VERB",
+      "level": "B2",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "The supervisor requested that every employee _____ the safety form.",
+          "choices": [
+            "completes",
+            "complete",
+            "completed",
+            "completing"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sau requested that dùng động từ nguyên mẫu."
+        },
+        {
+          "question": "The committee recommended that the policy _____ revised.",
+          "choices": [
+            "is",
+            "be",
+            "was",
+            "being"
+          ],
+          "answerIndex": 1,
+          "explanation": "Dạng giả định be được dùng trong mệnh đề that."
+        },
+        {
+          "question": "The client suggested that we _____ the delivery date.",
+          "choices": [
+            "confirm",
+            "confirms",
+            "confirmed",
+            "confirming"
+          ],
+          "answerIndex": 0,
+          "explanation": "Sau suggested that dùng base form."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch025-causative-have-get-toeic",
+      "lesson_title": "Cấu trúc nhờ/thuê người khác thực hiện",
+      "category": "VERB",
+      "level": "B1–B2",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "The company will have the air-conditioning system _____ next week.",
+          "choices": [
+            "inspect",
+            "inspected",
+            "inspecting",
+            "to inspect"
+          ],
+          "answerIndex": 1,
+          "explanation": "Hệ thống là vật được kiểm tra: have + object + past participle."
+        },
+        {
+          "question": "The director had the assistant _____ the revised schedule.",
+          "choices": [
+            "to circulate",
+            "circulating",
+            "circulate",
+            "circulated"
+          ],
+          "answerIndex": 2,
+          "explanation": "Người thực hiện theo sau have dùng động từ nguyên mẫu."
+        },
+        {
+          "question": "We need to get these documents _____ before noon.",
+          "choices": [
+            "sign",
+            "signed",
+            "signing",
+            "to sign"
+          ],
+          "answerIndex": 1,
+          "explanation": "Documents là vật nhận hành động ký: get + object + past participle."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch025-verb-complement-meaning-toeic",
+      "lesson_title": "Động từ thay đổi nghĩa theo V-ing và to-infinitive",
+      "category": "VERB",
+      "level": "B2",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "Please remember _____ the revised file before sending the email.",
+          "choices": [
+            "attaching",
+            "to attach",
+            "attached",
+            "attach"
+          ],
+          "answerIndex": 1,
+          "explanation": "Remember to do = nhớ cần thực hiện việc đó."
+        },
+        {
+          "question": "The technician stopped _____ the instructions after noticing an error.",
+          "choices": [
+            "to read",
+            "read",
+            "reading",
+            "reads"
+          ],
+          "answerIndex": 2,
+          "explanation": "Stop doing = dừng hành động đang thực hiện."
+        },
+        {
+          "question": "We regret _____ you that the application was unsuccessful.",
+          "choices": [
+            "inform",
+            "to inform",
+            "informing",
+            "informed"
+          ],
+          "answerIndex": 1,
+          "explanation": "Regret to inform là cách diễn đạt trang trọng khi thông báo tin không vui."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch026-passive-operations-toeic",
+      "lesson_title": "Câu bị động trong quy trình và thông báo",
+      "category": "VERB",
+      "level": "B1",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "All travel requests _____ by the department manager.",
+          "choices": [
+            "are approved",
+            "approve",
+            "approving",
+            "have approve"
+          ],
+          "answerIndex": 0,
+          "explanation": "Travel requests là đối tượng được duyệt; hiện tại đơn bị động are approved."
+        },
+        {
+          "question": "The new software _____ last Friday.",
+          "choices": [
+            "installed",
+            "was installed",
+            "is installing",
+            "has install"
+          ],
+          "answerIndex": 1,
+          "explanation": "Last Friday xác định quá khứ; bị động was installed."
+        },
+        {
+          "question": "The documents _____ before the contract is signed.",
+          "choices": [
+            "must check",
+            "must checking",
+            "must be checked",
+            "must checked"
+          ],
+          "answerIndex": 2,
+          "explanation": "Modal bị động: must be + past participle."
+        },
+        {
+          "question": "Several offices _____ during the renovation next month.",
+          "choices": [
+            "will relocate",
+            "are relocating",
+            "relocated",
+            "will be relocated"
+          ],
+          "answerIndex": 3,
+          "explanation": "Dự kiến tương lai bị động: will be relocated."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch026-modals-policy-toeic",
+      "lesson_title": "Modal verbs trong quy định và yêu cầu",
+      "category": "VERB",
+      "level": "B1",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "Employees _____ wear their identification badges inside the building.",
+          "choices": [
+            "must",
+            "must to",
+            "must wearing",
+            "must wears"
+          ],
+          "answerIndex": 0,
+          "explanation": "Must đi trực tiếp với động từ nguyên mẫu wear."
+        },
+        {
+          "question": "You _____ submit the expense report by Friday; it is required.",
+          "choices": [
+            "should",
+            "have to",
+            "might",
+            "could"
+          ],
+          "answerIndex": 1,
+          "explanation": "Have to diễn đạt nghĩa vụ được quy định."
+        },
+        {
+          "question": "Staff _____ use the conference room after 3 p.m. if it is free.",
+          "choices": [
+            "must not",
+            "have",
+            "may",
+            "should to"
+          ],
+          "answerIndex": 2,
+          "explanation": "May diễn đạt quyền được phép khi phòng trống."
+        },
+        {
+          "question": "The supervisor _____ review the draft before publication.",
+          "choices": [
+            "ought",
+            "is should",
+            "should to",
+            "should"
+          ],
+          "answerIndex": 3,
+          "explanation": "Should + động từ nguyên mẫu review là lời khuyên/yêu cầu phù hợp."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "toeic-part5-causative-verbs",
+      "lesson_title": "Cấu trúc cầu khiến (Have / Get / Make / Let)",
+      "category": "VERB",
+      "level": "B2",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 0,
+      "preserved_original_exercises": [],
+      "recommended_action": "Thay thế toàn bộ 5 câu trùng của nhóm VERB bằng 5 câu chuyên biệt cho 'Cấu trúc cầu khiến (Have / Get / Make / Let)' với giải thích đầy đủ 4 lựa chọn."
+    },
+    {
+      "lesson_id": "toeic-part5-subjunctive-mood",
+      "lesson_title": "Thức giả định với động từ đề xuất/yêu cầu",
+      "category": "VERB",
+      "level": "B2",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 0,
+      "preserved_original_exercises": [],
+      "recommended_action": "Thay thế toàn bộ 5 câu trùng của nhóm VERB bằng 5 câu chuyên biệt cho 'Thức giả định với động từ đề xuất/yêu cầu' với giải thích đầy đủ 4 lựa chọn."
+    },
+    {
+      "lesson_id": "toeic-part5-subject-verb-agreement-complex",
+      "lesson_title": "Hòa hợp chủ ngữ – động từ với cụm giới từ và định lượng",
+      "category": "VERB",
+      "level": "B2",
+      "template_group_size": 17,
+      "preserved_original_exercises_count": 0,
+      "preserved_original_exercises": [],
+      "recommended_action": "Thay thế toàn bộ 5 câu trùng của nhóm VERB bằng 5 câu chuyên biệt cho 'Hòa hợp chủ ngữ – động từ với cụm giới từ và định lượng' với giải thích đầy đủ 4 lựa chọn."
+    },
+    {
+      "lesson_id": "conditionals",
+      "lesson_title": "Câu điều kiện loại 0 và loại 1",
+      "category": "CLAUSE",
+      "level": "B1–B2",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "If the client _____ the form today, we will process the request.",
+          "choices": [
+            "will submit",
+            "submits",
+            "submitted",
+            "submitting"
+          ],
+          "answerIndex": 1,
+          "explanation": "Mệnh đề if loại 1 dùng hiện tại đơn: submits."
+        },
+        {
+          "question": "If you heat water to 100°C, it _____.",
+          "choices": [
+            "boiled",
+            "boils",
+            "will boiling",
+            "boil"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sự thật khoa học dùng điều kiện loại 0; chủ ngữ it dùng boils."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "relative-clauses",
+      "lesson_title": "Mệnh đề quan hệ: who, which, that, whose",
+      "category": "CLAUSE",
+      "level": "B1–B2",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "The consultant _____ prepared the report will attend the meeting.",
+          "choices": [
+            "which",
+            "who",
+            "whose",
+            "where"
+          ],
+          "answerIndex": 1,
+          "explanation": "Consultant là người; đại từ quan hệ làm chủ ngữ nên dùng who."
+        },
+        {
+          "question": "Please review the document _____ was sent this morning.",
+          "choices": [
+            "who",
+            "whose",
+            "which",
+            "where"
+          ],
+          "answerIndex": 2,
+          "explanation": "Document là vật; dùng which hoặc that."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "relative-clause-reference-toeic",
+      "lesson_title": "Mệnh đề quan hệ và đại từ tham chiếu",
+      "category": "CLAUSE",
+      "level": "B1–B2",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "The consultant _____ prepared the market report will present it tomorrow.",
+          "choices": [
+            "which",
+            "who",
+            "where",
+            "whose"
+          ],
+          "answerIndex": 1,
+          "explanation": "Consultant là người và cần đại từ làm chủ ngữ, nên dùng who."
+        },
+        {
+          "question": "The software _____ we installed last month is now fully operational.",
+          "choices": [
+            "who",
+            "where",
+            "which",
+            "whose"
+          ],
+          "answerIndex": 2,
+          "explanation": "Software là vật; which làm tân ngữ của installed."
+        },
+        {
+          "question": "The branch _____ Ms. Lee works is located downtown.",
+          "choices": [
+            "who",
+            "which",
+            "whose",
+            "where"
+          ],
+          "answerIndex": 3,
+          "explanation": "Nói về địa điểm nơi làm việc, dùng where."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "reduced-relative-participial-clauses-toeic",
+      "lesson_title": "Mệnh đề quan hệ rút gọn và phân từ",
+      "category": "CLAUSE",
+      "level": "B1–B2",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "The files _____ on the shared drive are accessible to all department managers.",
+          "choices": [
+            "storing",
+            "stored",
+            "store",
+            "to store"
+          ],
+          "answerIndex": 1,
+          "explanation": "Files nhận hành động lưu; dạng rút gọn bị động là stored (which are stored)."
+        },
+        {
+          "question": "Staff members _____ the orientation program must sign the attendance sheet.",
+          "choices": [
+            "completed",
+            "completing",
+            "completion",
+            "to completed"
+          ],
+          "answerIndex": 1,
+          "explanation": "Staff members chủ động tham gia chương trình; dùng V-ing completing (who are completing/participating)."
+        },
+        {
+          "question": "The contract _____ by both parties becomes effective on Monday.",
+          "choices": [
+            "signing",
+            "sign",
+            "signed",
+            "to sign"
+          ],
+          "answerIndex": 2,
+          "explanation": "Contract nhận hành động ký; dùng V3 signed (which is signed)."
+        },
+        {
+          "question": "Customers _____ a refund should complete the online request form.",
+          "choices": [
+            "request",
+            "requested",
+            "to requesting",
+            "requesting"
+          ],
+          "answerIndex": 3,
+          "explanation": "Customers là bên chủ động yêu cầu hoàn tiền; cụm V-ing requesting rút gọn who request."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "conditional-forms-business-toeic",
+      "lesson_title": "Câu điều kiện trong tình huống công việc",
+      "category": "CLAUSE",
+      "level": "B1–B2",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "If the carrier _____ the package before noon, it will arrive tomorrow.",
+          "choices": [
+            "collects",
+            "collected",
+            "had collected",
+            "would collect"
+          ],
+          "answerIndex": 0,
+          "explanation": "Điều kiện có thể xảy ra trong tương lai dùng hiện tại đơn sau if."
+        },
+        {
+          "question": "If the branch had received the notice earlier, it _____ the appointment.",
+          "choices": [
+            "will change",
+            "would change",
+            "would have changed",
+            "changes"
+          ],
+          "answerIndex": 2,
+          "explanation": "Điều kiện loại 3: would have + quá khứ phân từ."
+        },
+        {
+          "question": "If I _____ responsible for the project, I would request another review.",
+          "choices": [
+            "am",
+            "were",
+            "will be",
+            "have been"
+          ],
+          "answerIndex": 1,
+          "explanation": "Giả định trái thực tế hiện tại dùng were trong mệnh đề if."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "reported-speech-workplace-toeic",
+      "lesson_title": "Câu tường thuật trong email và thông báo",
+      "category": "CLAUSE",
+      "level": "B1–B2",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "The manager said that the shipment _____ delayed by one day.",
+          "choices": [
+            "is",
+            "has",
+            "had been",
+            "will be"
+          ],
+          "answerIndex": 2,
+          "explanation": "Động từ said ở quá khứ; sự việc bị hoãn đã được ghi nhận trước thời điểm tường thuật."
+        },
+        {
+          "question": "The receptionist asked the visitor _____ the registration form.",
+          "choices": [
+            "complete",
+            "completing",
+            "to complete",
+            "completed"
+          ],
+          "answerIndex": 2,
+          "explanation": "Cấu trúc ask + object + to-infinitive."
+        },
+        {
+          "question": "The analyst asked _____ the revised figures were final.",
+          "choices": [
+            "that",
+            "what",
+            "whether",
+            "which"
+          ],
+          "answerIndex": 2,
+          "explanation": "Câu hỏi Yes/No tường thuật dùng whether hoặc if."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "relative-clauses-reference-toeic",
+      "lesson_title": "Mệnh đề quan hệ và cách rút gọn",
+      "category": "CLAUSE",
+      "level": "B1–B2",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "The applicant _____ references were verified has accepted the offer.",
+          "choices": [
+            "who",
+            "whose",
+            "which",
+            "where"
+          ],
+          "answerIndex": 1,
+          "explanation": "Whose biểu thị quan hệ sở hữu giữa applicant và references."
+        },
+        {
+          "question": "The software _____ we installed last week is working properly.",
+          "choices": [
+            "who",
+            "where",
+            "that",
+            "whose"
+          ],
+          "answerIndex": 2,
+          "explanation": "That thay cho software trong mệnh đề quan hệ xác định."
+        },
+        {
+          "question": "Employees _____ the safety course may enter the production area.",
+          "choices": [
+            "complete",
+            "completing",
+            "completed",
+            "completion"
+          ],
+          "answerIndex": 1,
+          "explanation": "Mệnh đề chủ động rút gọn: employees who are completing/completing; ở đây V-ing bổ nghĩa cho employees."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch025-noun-clause-connectors-toeic",
+      "lesson_title": "Mệnh đề danh từ và từ nối",
+      "category": "CLAUSE",
+      "level": "B1–B2",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "Please let us know _____ the revised quotation is acceptable.",
+          "choices": [
+            "what",
+            "whether",
+            "how",
+            "that"
+          ],
+          "answerIndex": 1,
+          "explanation": "Whether giới thiệu điều cần xác nhận có/không."
+        },
+        {
+          "question": "The manual describes _____ employees can reset their passwords.",
+          "choices": [
+            "how",
+            "what",
+            "that",
+            "which"
+          ],
+          "answerIndex": 0,
+          "explanation": "How diễn tả cách thức thực hiện."
+        },
+        {
+          "question": "The manager explained _____ caused the delay.",
+          "choices": [
+            "that",
+            "whether",
+            "what",
+            "if"
+          ],
+          "answerIndex": 2,
+          "explanation": "What là chủ ngữ của caused trong mệnh đề danh từ."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch025-reduced-adverbial-clauses-toeic",
+      "lesson_title": "Rút gọn mệnh đề trạng ngữ",
+      "category": "CLAUSE",
+      "level": "B2",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "_____ the contract, the legal team sent it to the client.",
+          "choices": [
+            "Review",
+            "Having reviewed",
+            "Reviewed",
+            "To reviewing"
+          ],
+          "answerIndex": 1,
+          "explanation": "Having reviewed diễn tả hành động hoàn tất trước hành động chính."
+        },
+        {
+          "question": "When _____, the application will be forwarded to the manager.",
+          "choices": [
+            "complete",
+            "completing",
+            "completed",
+            "to complete"
+          ],
+          "answerIndex": 2,
+          "explanation": "Application được hoàn thành: dùng V3."
+        },
+        {
+          "question": "_____ the final figures, the analyst contacted the finance office.",
+          "choices": [
+            "Need",
+            "Needing",
+            "Having reviewed",
+            "To need"
+          ],
+          "answerIndex": 2,
+          "explanation": "Having reviewed là cụm phân từ hoàn thành, diễn tả việc xem xét số liệu xong trước khi liên hệ phòng tài chính."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch026-conditionals-toeic",
+      "lesson_title": "Điều kiện thực tế và unless trong thông báo công việc",
+      "category": "CLAUSE",
+      "level": "B1",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "If the supplier _____ before noon, we will begin installation today.",
+          "choices": [
+            "arrives",
+            "arrived",
+            "will arrive",
+            "arrival"
+          ],
+          "answerIndex": 0,
+          "explanation": "Sau if diễn tả điều kiện tương lai, dùng hiện tại đơn: arrives."
+        },
+        {
+          "question": "_____ the payment is confirmed, the order will be released.",
+          "choices": [
+            "Although",
+            "Once",
+            "Unless",
+            "Despite"
+          ],
+          "answerIndex": 1,
+          "explanation": "Once diễn tả thời điểm điều kiện hoàn tất; mệnh đề dùng hiện tại đơn."
+        },
+        {
+          "question": "Unless the room is available, we _____ the meeting online.",
+          "choices": [
+            "held",
+            "holding",
+            "will hold",
+            "holds"
+          ],
+          "answerIndex": 2,
+          "explanation": "Unless = if not; mệnh đề chính dùng will hold."
+        },
+        {
+          "question": "Please contact reception if you _____ any assistance.",
+          "choices": [
+            "needed",
+            "will need",
+            "needing",
+            "need"
+          ],
+          "answerIndex": 3,
+          "explanation": "Trong mệnh đề if, dùng hiện tại đơn need."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch026-relative-clauses-toeic",
+      "lesson_title": "Mệnh đề quan hệ trong mô tả nhân sự và dịch vụ",
+      "category": "CLAUSE",
+      "level": "B1",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "The consultant _____ prepared the proposal will join the call.",
+          "choices": [
+            "who",
+            "where",
+            "whose",
+            "when"
+          ],
+          "answerIndex": 0,
+          "explanation": "Who thay consultant và làm chủ ngữ của prepared."
+        },
+        {
+          "question": "Please review the file _____ contains the updated prices.",
+          "choices": [
+            "who",
+            "which",
+            "where",
+            "whose"
+          ],
+          "answerIndex": 1,
+          "explanation": "Which thay file, là chủ ngữ của contains."
+        },
+        {
+          "question": "We contacted a supplier _____ products meet our safety standards.",
+          "choices": [
+            "who",
+            "where",
+            "whose",
+            "when"
+          ],
+          "answerIndex": 2,
+          "explanation": "Whose biểu thị sản phẩm thuộc nhà cung cấp."
+        },
+        {
+          "question": "The branch _____ opened in May is already profitable.",
+          "choices": [
+            "who",
+            "where",
+            "whose",
+            "which"
+          ],
+          "answerIndex": 3,
+          "explanation": "Which thay branch và làm chủ ngữ opened."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch026-reported-speech-toeic",
+      "lesson_title": "Reported speech trong email và thông báo",
+      "category": "CLAUSE",
+      "level": "B2",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "The manager said that the meeting _____ at 2 p.m.",
+          "choices": [
+            "would start",
+            "will start",
+            "starts",
+            "starting"
+          ],
+          "answerIndex": 0,
+          "explanation": "Reported speech với said ở quá khứ thường lùi will thành would."
+        },
+        {
+          "question": "The supervisor _____ us that the forms were incomplete.",
+          "choices": [
+            "said",
+            "told",
+            "spoke",
+            "talked"
+          ],
+          "answerIndex": 1,
+          "explanation": "Tell cần tân ngữ us."
+        },
+        {
+          "question": "Mr. Lee said he _____ the revised contract the next day.",
+          "choices": [
+            "reviewed",
+            "will review",
+            "would review",
+            "reviews"
+          ],
+          "answerIndex": 2,
+          "explanation": "Reported future lùi will review thành would review."
+        },
+        {
+          "question": "The assistant said that she _____ the reservation already.",
+          "choices": [
+            "has confirmed",
+            "will confirm",
+            "confirm",
+            "had confirmed"
+          ],
+          "answerIndex": 3,
+          "explanation": "Present perfect thường lùi thành past perfect trong reported speech."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "toeic-part5-preposition-vs-conjunction",
+      "lesson_title": "Phân biệt Giới từ và Liên từ (Despite vs Although / During vs While)",
+      "category": "CLAUSE",
+      "level": "B1",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 0,
+      "preserved_original_exercises": [],
+      "recommended_action": "Thay thế toàn bộ 5 câu trùng của nhóm CLAUSE bằng 5 câu chuyên biệt cho 'Phân biệt Giới từ và Liên từ (Despite vs Although / During vs While)' với giải thích đầy đủ 4 lựa chọn."
+    },
+    {
+      "lesson_id": "toeic-part5-inversion-conditionals",
+      "lesson_title": "Đảo ngữ câu điều kiện (Should / Were / Had)",
+      "category": "CLAUSE",
+      "level": "C1",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 0,
+      "preserved_original_exercises": [],
+      "recommended_action": "Thay thế toàn bộ 5 câu trùng của nhóm CLAUSE bằng 5 câu chuyên biệt cho 'Đảo ngữ câu điều kiện (Should / Were / Had)' với giải thích đầy đủ 4 lựa chọn."
+    },
+    {
+      "lesson_id": "toeic-part5-relative-pronouns",
+      "lesson_title": "Đại từ quan hệ và Trạng từ quan hệ (who, whom, whose, which, where)",
+      "category": "CLAUSE",
+      "level": "B1",
+      "template_group_size": 15,
+      "preserved_original_exercises_count": 0,
+      "preserved_original_exercises": [],
+      "recommended_action": "Thay thế toàn bộ 5 câu trùng của nhóm CLAUSE bằng 5 câu chuyên biệt cho 'Đại từ quan hệ và Trạng từ quan hệ (who, whom, whose, which, where)' với giải thích đầy đủ 4 lựa chọn."
+    },
+    {
+      "lesson_id": "parts-of-speech",
+      "lesson_title": "Các loại từ: Noun, Verb, Adjective, Adverb",
+      "category": "WORD",
+      "level": "A1–B1",
+      "template_group_size": 11,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "The report was completed _____. Chọn dạng đúng của ‘accurate’.",
+          "choices": [
+            "accuracy",
+            "accurate",
+            "accurately",
+            "accurateness"
+          ],
+          "answerIndex": 2,
+          "explanation": "Accurately là trạng từ bổ nghĩa cho completed."
+        },
+        {
+          "question": "We need a _____ solution. Chọn dạng đúng của ‘rely’.",
+          "choices": [
+            "rely",
+            "reliably",
+            "reliable",
+            "reliability"
+          ],
+          "answerIndex": 2,
+          "explanation": "Reliable là tính từ đứng trước danh từ solution."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "nouns-countability",
+      "lesson_title": "Danh từ đếm được và không đếm được",
+      "category": "WORD",
+      "level": "A2–B1",
+      "template_group_size": 11,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "There is not much _____ left in the printer.",
+          "choices": [
+            "papers",
+            "paper",
+            "a paper",
+            "many paper"
+          ],
+          "answerIndex": 1,
+          "explanation": "Paper với nghĩa giấy là danh từ không đếm được; dùng much paper."
+        },
+        {
+          "question": "The company purchased two new _____.",
+          "choices": [
+            "equipment",
+            "equipments",
+            "pieces equipment",
+            "pieces of equipment"
+          ],
+          "answerIndex": 3,
+          "explanation": "Equipment không đếm được; dùng two pieces of equipment."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "articles",
+      "lesson_title": "Mạo từ a, an, the và không dùng mạo từ",
+      "category": "WORD",
+      "level": "A2–B1",
+      "template_group_size": 11,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "We need _____ experienced accountant.",
+          "choices": [
+            "a",
+            "an",
+            "the a",
+            "no article"
+          ],
+          "answerIndex": 1,
+          "explanation": "Experienced bắt đầu bằng âm nguyên âm /ɪ/, dùng an."
+        },
+        {
+          "question": "_____ equipment in this room is new.",
+          "choices": [
+            "A",
+            "An",
+            "The",
+            "Many"
+          ],
+          "answerIndex": 2,
+          "explanation": "The equipment xác định là thiết bị trong căn phòng này."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "adjective-adverb",
+      "lesson_title": "Phân biệt tính từ và trạng từ",
+      "category": "WORD",
+      "level": "B1–B2",
+      "template_group_size": 11,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "The new receptionist speaks English _____.",
+          "choices": [
+            "fluent",
+            "fluently",
+            "fluency",
+            "more fluent"
+          ],
+          "answerIndex": 1,
+          "explanation": "Fluently là trạng từ bổ nghĩa cho speaks."
+        },
+        {
+          "question": "The instructions are very _____.",
+          "choices": [
+            "clearly",
+            "clear",
+            "clarity",
+            "clears"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sau be dùng tính từ clear để mô tả instructions."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "participial-adjectives-toeic",
+      "lesson_title": "Phân từ làm tính từ: -ed và -ing",
+      "category": "WORD",
+      "level": "B1",
+      "template_group_size": 11,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "The presentation was so _____ that several employees requested a copy.",
+          "choices": [
+            "interested",
+            "interest",
+            "interestingly",
+            "interesting"
+          ],
+          "answerIndex": 3,
+          "explanation": "Presentation gây sự quan tâm nên dùng interesting."
+        },
+        {
+          "question": "The participants were _____ in the new safety procedure.",
+          "choices": [
+            "interested",
+            "interesting",
+            "interest",
+            "interests"
+          ],
+          "answerIndex": 0,
+          "explanation": "Participants là người có cảm nhận, dùng interested."
+        },
+        {
+          "question": "The instructions were confusing, so some users felt _____.",
+          "choices": [
+            "confusing",
+            "confused",
+            "confuse",
+            "confusion"
+          ],
+          "answerIndex": 1,
+          "explanation": "Users là người cảm thấy bối rối, dùng confused."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "determiners-quantifiers-toeic",
+      "lesson_title": "Từ hạn định và lượng từ trong TOEIC",
+      "category": "WORD",
+      "level": "B1–B2",
+      "template_group_size": 11,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "Each of the shortlisted candidates _____ asked to attend a second interview.",
+          "choices": [
+            "was",
+            "were",
+            "have been",
+            "are"
+          ],
+          "answerIndex": 0,
+          "explanation": "Each of + cụm danh từ số nhiều đi với động từ số ít trong văn phong chuẩn: was asked."
+        },
+        {
+          "question": "The updated policy gives employees _____ flexibility in choosing their shifts than the previous policy.",
+          "choices": [
+            "more",
+            "many",
+            "most",
+            "few"
+          ],
+          "answerIndex": 0,
+          "explanation": "Flexibility là danh từ không đếm được; more flexibility là cấu trúc so sánh phù hợp."
+        },
+        {
+          "question": "The warehouse has _____ space left for additional pallets.",
+          "choices": [
+            "few",
+            "a few",
+            "little",
+            "many"
+          ],
+          "answerIndex": 2,
+          "explanation": "Space theo nghĩa diện tích/dung lượng là danh từ không đếm được; little space diễn tả còn rất ít."
+        },
+        {
+          "question": "Neither of the two proposals _____ suitable for the current budget.",
+          "choices": [
+            "are",
+            "has",
+            "is",
+            "be"
+          ],
+          "answerIndex": 2,
+          "explanation": "Neither of + danh từ số nhiều thường dùng động từ số ít trong cấu trúc trang trọng: neither proposal is suitable."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "pronouns-reference-agreement-toeic",
+      "lesson_title": "Đại từ và sự quy chiếu trong văn bản công việc",
+      "category": "WORD",
+      "level": "B1–B2",
+      "template_group_size": 11,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "The company revised _____ travel policy to include stricter booking rules.",
+          "choices": [
+            "its",
+            "their",
+            "it’s",
+            "it"
+          ],
+          "answerIndex": 0,
+          "explanation": "The company là chủ thể số ít; cần tính từ sở hữu its đứng trước travel policy."
+        },
+        {
+          "question": "The supervisor asked Daniel and _____ to review the applications.",
+          "choices": [
+            "I",
+            "me",
+            "my",
+            "myself"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sau động từ asked là tân ngữ; dùng me, song song với Daniel."
+        },
+        {
+          "question": "The two branches submitted _____ quarterly reports before the deadline.",
+          "choices": [
+            "its",
+            "his",
+            "their",
+            "them"
+          ],
+          "answerIndex": 2,
+          "explanation": "The two branches là danh từ số nhiều; their là tính từ sở hữu đứng trước reports."
+        },
+        {
+          "question": "All visitors must sign in at reception. _____ must also wear a visitor badge.",
+          "choices": [
+            "It",
+            "He",
+            "She",
+            "They"
+          ],
+          "answerIndex": 3,
+          "explanation": "They thay cho all visitors, danh từ số nhiều, và làm chủ ngữ của must wear."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "countability-quantifiers-toeic",
+      "lesson_title": "Danh từ đếm được, không đếm được và lượng từ",
+      "category": "WORD",
+      "level": "A2–B2",
+      "template_group_size": 11,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "The department needs _____ equipment for the new laboratory.",
+          "choices": [
+            "many",
+            "several",
+            "additional",
+            "a few"
+          ],
+          "answerIndex": 2,
+          "explanation": "Equipment là danh từ không đếm được; additional dùng tự nhiên không cần lượng từ đếm."
+        },
+        {
+          "question": "Only a _____ applicants met all the requirements.",
+          "choices": [
+            "little",
+            "few",
+            "much",
+            "amount"
+          ],
+          "answerIndex": 1,
+          "explanation": "Applicants là danh từ đếm được số nhiều; dùng few."
+        },
+        {
+          "question": "The report contains a large amount of useful _____.",
+          "choices": [
+            "informations",
+            "information",
+            "informative",
+            "inform"
+          ],
+          "answerIndex": 1,
+          "explanation": "Information là danh từ không đếm được, không thêm -s."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch025-articles-institutional-nouns-toeic",
+      "lesson_title": "Mạo từ với danh từ tổ chức và địa điểm",
+      "category": "WORD",
+      "level": "B1–B2",
+      "template_group_size": 11,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "Please send the signed copy to _____ regional office.",
+          "choices": [
+            "a",
+            "an",
+            "the",
+            "—"
+          ],
+          "answerIndex": 2,
+          "explanation": "Đang nói đến văn phòng khu vực cụ thể."
+        },
+        {
+          "question": "The company is looking for _____ experienced accountant.",
+          "choices": [
+            "a",
+            "an",
+            "the",
+            "—"
+          ],
+          "answerIndex": 1,
+          "explanation": "Experienced bắt đầu bằng âm nguyên âm; danh từ số ít đếm được."
+        },
+        {
+          "question": "_____ employees must complete the annual security course.",
+          "choices": [
+            "A",
+            "An",
+            "The",
+            "—"
+          ],
+          "answerIndex": 3,
+          "explanation": "Employees được dùng theo nghĩa khái quát."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch026-quantifiers-toeic",
+      "lesson_title": "Lượng từ trong báo cáo tồn kho và ngân sách",
+      "category": "WORD",
+      "level": "B1",
+      "template_group_size": 11,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "There are _____ invoices waiting for approval.",
+          "choices": [
+            "several",
+            "little",
+            "much",
+            "enough of"
+          ],
+          "answerIndex": 0,
+          "explanation": "Invoices là danh từ đếm được số nhiều; several phù hợp."
+        },
+        {
+          "question": "We do not have _____ information to finalize the report.",
+          "choices": [
+            "many",
+            "enough",
+            "few",
+            "several"
+          ],
+          "answerIndex": 1,
+          "explanation": "Information không đếm được; enough information."
+        },
+        {
+          "question": "Very _____ equipment was damaged during transport.",
+          "choices": [
+            "many",
+            "few",
+            "little",
+            "several"
+          ],
+          "answerIndex": 2,
+          "explanation": "Equipment không đếm được; little biểu thị số lượng ít."
+        },
+        {
+          "question": "The department received _____ requests this week than last week.",
+          "choices": [
+            "less",
+            "few",
+            "little",
+            "fewer"
+          ],
+          "answerIndex": 3,
+          "explanation": "Requests đếm được; fewer than dùng so sánh số lượng."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "toeic-part5-noun-suffixes",
+      "lesson_title": "Hậu tố danh từ thông dụng trong TOEIC",
+      "category": "WORD",
+      "level": "A2",
+      "template_group_size": 11,
+      "preserved_original_exercises_count": 0,
+      "preserved_original_exercises": [],
+      "recommended_action": "Thay thế toàn bộ 5 câu trùng của nhóm WORD bằng 5 câu chuyên biệt cho 'Hậu tố danh từ thông dụng trong TOEIC' với giải thích đầy đủ 4 lựa chọn."
+    },
+    {
+      "lesson_id": "prepositions-time",
+      "lesson_title": "Giới từ thời gian: at, on, in",
+      "category": "MODIFIER",
+      "level": "A2–B1",
+      "template_group_size": 10,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "The conference begins _____ 8:30 a.m.",
+          "choices": [
+            "in",
+            "on",
+            "at",
+            "by"
+          ],
+          "answerIndex": 2,
+          "explanation": "Giờ cụ thể dùng at."
+        },
+        {
+          "question": "Our annual review takes place _____ September.",
+          "choices": [
+            "at",
+            "on",
+            "in",
+            "to"
+          ],
+          "answerIndex": 2,
+          "explanation": "Tháng dùng in."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "prepositions-place",
+      "lesson_title": "Giới từ địa điểm: at, on, in",
+      "category": "MODIFIER",
+      "level": "A2–B1",
+      "template_group_size": 10,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "Ms. Lee is waiting _____ the reception desk.",
+          "choices": [
+            "at",
+            "in",
+            "on",
+            "into"
+          ],
+          "answerIndex": 0,
+          "explanation": "At the reception desk chỉ vị trí/điểm chờ."
+        },
+        {
+          "question": "The documents are _____ the top drawer.",
+          "choices": [
+            "at",
+            "on",
+            "in",
+            "by"
+          ],
+          "answerIndex": 2,
+          "explanation": "In the drawer = bên trong ngăn kéo."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "comparatives",
+      "lesson_title": "So sánh hơn và so sánh nhất",
+      "category": "MODIFIER",
+      "level": "A2–B1",
+      "template_group_size": 10,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "This route is _____ than the alternative route.",
+          "choices": [
+            "short",
+            "shorter",
+            "shortest",
+            "the short"
+          ],
+          "answerIndex": 1,
+          "explanation": "So sánh hơn của short là shorter."
+        },
+        {
+          "question": "It is the _____ solution available.",
+          "choices": [
+            "most practical",
+            "more practical",
+            "practicaler",
+            "much practical"
+          ],
+          "answerIndex": 0,
+          "explanation": "So sánh nhất của tính từ dài: the most practical."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "dependent-prepositions-business-toeic",
+      "lesson_title": "Giới từ đi kèm động từ, tính từ và danh từ",
+      "category": "MODIFIER",
+      "level": "B1–B2",
+      "template_group_size": 10,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "All contractors must comply _____ the site’s safety regulations.",
+          "choices": [
+            "with",
+            "to",
+            "at",
+            "by"
+          ],
+          "answerIndex": 0,
+          "explanation": "Comply đi với giới từ with: comply with regulations."
+        },
+        {
+          "question": "Employees who travel for work may be eligible _____ reimbursement.",
+          "choices": [
+            "to",
+            "with",
+            "at",
+            "for"
+          ],
+          "answerIndex": 3,
+          "explanation": "Eligible đi với for khi nói đủ điều kiện nhận một quyền lợi/khoản chi trả."
+        },
+        {
+          "question": "The procurement team will participate _____ the supplier evaluation next week.",
+          "choices": [
+            "in",
+            "on",
+            "at",
+            "for"
+          ],
+          "answerIndex": 0,
+          "explanation": "Participate đi với in: participate in an activity."
+        },
+        {
+          "question": "The company reported a significant increase _____ demand for replacement parts.",
+          "choices": [
+            "at",
+            "in",
+            "on",
+            "to"
+          ],
+          "answerIndex": 1,
+          "explanation": "Increase đi với in khi nêu lĩnh vực/đại lượng có sự gia tăng."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "comparatives-business-reporting-toeic",
+      "lesson_title": "So sánh hơn, nhất và cấu trúc so sánh kép",
+      "category": "MODIFIER",
+      "level": "A2–B2",
+      "template_group_size": 10,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "The new booking system is _____ reliable than the old platform.",
+          "choices": [
+            "much",
+            "more",
+            "most",
+            "as"
+          ],
+          "answerIndex": 1,
+          "explanation": "Reliable là tính từ dài; so sánh hơn dùng more reliable."
+        },
+        {
+          "question": "Of the three proposals, the third is the _____.",
+          "choices": [
+            "practical",
+            "more practical",
+            "most practical",
+            "as practical"
+          ],
+          "answerIndex": 2,
+          "explanation": "So sánh trong nhóm ba phương án dùng the most + adjective."
+        },
+        {
+          "question": "The _____ the delivery route, the lower the fuel cost is likely to be.",
+          "choices": [
+            "short",
+            "shorter",
+            "shortest",
+            "shortly"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cấu trúc the + comparative, the + comparative."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "prepositions-time-deadlines-toeic",
+      "lesson_title": "Giới từ thời gian, hạn chót và lịch trình",
+      "category": "MODIFIER",
+      "level": "A2–B2",
+      "template_group_size": 10,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "All expense claims must be submitted _____ the end of the month.",
+          "choices": [
+            "until",
+            "by",
+            "during",
+            "within"
+          ],
+          "answerIndex": 1,
+          "explanation": "By the end of the month là hạn chót."
+        },
+        {
+          "question": "The training session is scheduled _____ Thursday afternoon.",
+          "choices": [
+            "at",
+            "in",
+            "on",
+            "by"
+          ],
+          "answerIndex": 2,
+          "explanation": "Dùng on với ngày/thứ, kể cả khi có buổi sáng/chiều."
+        },
+        {
+          "question": "The service desk will respond _____ two business days.",
+          "choices": [
+            "within",
+            "until",
+            "during",
+            "at"
+          ],
+          "answerIndex": 0,
+          "explanation": "Within two business days diễn tả thời gian phản hồi trong vòng hai ngày làm việc."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch026-comparatives-toeic",
+      "lesson_title": "So sánh trong báo cáo và lựa chọn nhà cung cấp",
+      "category": "MODIFIER",
+      "level": "B1",
+      "template_group_size": 10,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "The revised schedule is _____ than the original one.",
+          "choices": [
+            "more flexible",
+            "most flexible",
+            "flexible as",
+            "flexiblest"
+          ],
+          "answerIndex": 0,
+          "explanation": "Than yêu cầu dạng so sánh hơn; flexible dùng more flexible."
+        },
+        {
+          "question": "This supplier offers the _____ delivery service in the region.",
+          "choices": [
+            "reliable",
+            "most reliable",
+            "more reliable",
+            "reliably"
+          ],
+          "answerIndex": 1,
+          "explanation": "So sánh nhất trong nhóm: the most reliable."
+        },
+        {
+          "question": "The two proposals are not as _____ as we expected.",
+          "choices": [
+            "cost",
+            "costlier",
+            "costly",
+            "costliest"
+          ],
+          "answerIndex": 2,
+          "explanation": "Cấu trúc as + adjective + as dùng costly."
+        },
+        {
+          "question": "The downtown office is _____ convenient for clients than the airport location.",
+          "choices": [
+            "least",
+            "few",
+            "little",
+            "less"
+          ],
+          "answerIndex": 3,
+          "explanation": "Less convenient than diễn đạt kém thuận tiện hơn."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "toeic-part5-adjective-suffixes",
+      "lesson_title": "Hậu tố tính từ thông dụng trong TOEIC",
+      "category": "MODIFIER",
+      "level": "A2",
+      "template_group_size": 10,
+      "preserved_original_exercises_count": 0,
+      "preserved_original_exercises": [],
+      "recommended_action": "Thay thế toàn bộ 5 câu trùng của nhóm MODIFIER bằng 5 câu chuyên biệt cho 'Hậu tố tính từ thông dụng trong TOEIC' với giải thích đầy đủ 4 lựa chọn."
+    },
+    {
+      "lesson_id": "toeic-part5-adverb-placement",
+      "lesson_title": "Vị trí trạng từ (-ly) trong câu TOEIC",
+      "category": "MODIFIER",
+      "level": "B1",
+      "template_group_size": 10,
+      "preserved_original_exercises_count": 0,
+      "preserved_original_exercises": [],
+      "recommended_action": "Thay thế toàn bộ 5 câu trùng của nhóm MODIFIER bằng 5 câu chuyên biệt cho 'Vị trí trạng từ (-ly) trong câu TOEIC' với giải thích đầy đủ 4 lựa chọn."
+    },
+    {
+      "lesson_id": "toeic-part5-participle-adjectives",
+      "lesson_title": "Tính từ phân từ V-ing và V-ed",
+      "category": "MODIFIER",
+      "level": "B1",
+      "template_group_size": 10,
+      "preserved_original_exercises_count": 0,
+      "preserved_original_exercises": [],
+      "recommended_action": "Thay thế toàn bộ 5 câu trùng của nhóm MODIFIER bằng 5 câu chuyên biệt cho 'Tính từ phân từ V-ing và V-ed' với giải thích đầy đủ 4 lựa chọn."
+    },
+    {
+      "lesson_id": "question-forms",
+      "lesson_title": "Câu hỏi Yes/No và Wh-questions",
+      "category": "SENTENCE",
+      "level": "A2–B1",
+      "template_group_size": 6,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "Where _____ the accounting department located?",
+          "choices": [
+            "does",
+            "is",
+            "do",
+            "has"
+          ],
+          "answerIndex": 1,
+          "explanation": "Located diễn tả vị trí; dùng be: is the department located."
+        },
+        {
+          "question": "How often _____ the buses run?",
+          "choices": [
+            "does",
+            "is",
+            "do",
+            "has"
+          ],
+          "answerIndex": 2,
+          "explanation": "Buses số nhiều; hiện tại đơn dùng do + subject + V1."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "parallel-structure-toeic",
+      "lesson_title": "Cấu trúc song song trong danh sách và liên từ",
+      "category": "SENTENCE",
+      "level": "B1–B2",
+      "template_group_size": 6,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "The assistant is responsible for scheduling interviews and _____ travel arrangements.",
+          "choices": [
+            "coordinating",
+            "coordinate",
+            "coordination",
+            "coordinated"
+          ],
+          "answerIndex": 0,
+          "explanation": "Scheduling là V-ing; coordinating tạo cấu trúc song song."
+        },
+        {
+          "question": "The report is intended to inform managers and _____ recommendations.",
+          "choices": [
+            "providing",
+            "provide",
+            "provider",
+            "provided"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sau to inform dùng động từ nguyên mẫu; and nối với provide."
+        },
+        {
+          "question": "The new system is both reliable and _____.",
+          "choices": [
+            "efficiency",
+            "efficiently",
+            "efficient",
+            "to be efficient"
+          ],
+          "answerIndex": 2,
+          "explanation": "Reliable là tính từ; vị trí sau and cần tính từ efficient."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "text-cohesion-part6-toeic",
+      "lesson_title": "Liên kết ý và quy chiếu trong TOEIC Part 6",
+      "category": "SENTENCE",
+      "level": "B1–B2",
+      "template_group_size": 6,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "Choose the sentence that best completes the notice.\n“The company will replace the building’s access-control system this weekend. _____. Employees should use the south entrance while the work is underway.”",
+          "choices": [
+            "The installation is scheduled to begin at 7:00 a.m. on Saturday.",
+            "The finance team submitted its annual budget yesterday.",
+            "New cafeteria menus are available in the staff lounge.",
+            "All travel claims must be approved before payment."
+          ],
+          "answerIndex": 0,
+          "explanation": "Câu A tiếp nối trực tiếp thông tin về việc thay hệ thống kiểm soát ra vào và dẫn hợp lý đến hướng dẫn dùng lối vào phía nam."
+        },
+        {
+          "question": "Choose the sentence that best completes the paragraph.\n“The purchasing team compared bids from four suppliers and selected the offer with the shortest delivery time. _____. The first shipment is expected next Monday.”",
+          "choices": [
+            "The company’s annual picnic will be held in June.",
+            "The selected supplier has confirmed that all items are in stock.",
+            "Several employees requested new parking spaces.",
+            "The finance director will present the quarterly results."
+          ],
+          "answerIndex": 1,
+          "explanation": "Thông tin nhà cung cấp xác nhận hàng có sẵn giải thích hợp lý vì sao lô hàng đầu tiên dự kiến đến vào thứ Hai."
+        },
+        {
+          "question": "Choose the sentence that best completes the paragraph.\n“A revised travel policy will take effect on 1 December. Managers should explain the new approval process to their teams. _____. Employees can find the full policy in the HR portal.”",
+          "choices": [
+            "The company opened its first branch ten years ago.",
+            "The cafeteria will close early on Friday.",
+            "It also introduces a new limit for hotel expenses.",
+            "They were delivered to the warehouse this morning."
+          ],
+          "answerIndex": 2,
+          "explanation": "It thay thế cho a revised travel policy; nội dung giới hạn chi phí khách sạn bổ sung một thay đổi của chính sách."
+        },
+        {
+          "question": "Choose the sentence that best completes the paragraph.\n“The service desk has introduced a new ticketing platform. _____. As a result, requests can now be tracked from submission to completion.”",
+          "choices": [
+            "The supplier will send the invoice next week.",
+            "The office cafeteria has changed its opening hours.",
+            "Several job applicants attended the interview.",
+            "The platform assigns each request a unique reference number."
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu D giải thích tính năng của nền tảng mới; As a result nối tính năng đó với khả năng theo dõi yêu cầu."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch025-parallel-structure-toeic",
+      "lesson_title": "Cấu trúc song song trong danh sách và phép so sánh",
+      "category": "SENTENCE",
+      "level": "B1–B2",
+      "template_group_size": 6,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "The position involves preparing reports, answering inquiries, and _____ records.",
+          "choices": [
+            "maintain",
+            "maintained",
+            "maintaining",
+            "maintenance"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ba thành phần liệt kê đều ở dạng V-ing."
+        },
+        {
+          "question": "The updated portal is not only secure _____ easy to navigate.",
+          "choices": [
+            "and",
+            "but also",
+            "or",
+            "so"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cấu trúc not only…but also nối hai tính từ/cụm đồng dạng."
+        },
+        {
+          "question": "Applicants may submit the form either online _____ by mail.",
+          "choices": [
+            "nor",
+            "but",
+            "or",
+            "yet"
+          ],
+          "answerIndex": 2,
+          "explanation": "Cấu trúc either…or."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch025-inversion-negative-adverbials-toeic",
+      "lesson_title": "Đảo ngữ với trạng từ phủ định",
+      "category": "SENTENCE",
+      "level": "B2",
+      "template_group_size": 6,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "Rarely _____ the company offer refunds without a receipt.",
+          "choices": [
+            "does",
+            "do",
+            "is",
+            "has"
+          ],
+          "answerIndex": 0,
+          "explanation": "Chủ ngữ số ít company; hiện tại đơn cần does."
+        },
+        {
+          "question": "Not until the audit is complete _____ the results be published.",
+          "choices": [
+            "the team will",
+            "will",
+            "the team",
+            "does"
+          ],
+          "answerIndex": 1,
+          "explanation": "Đảo ngữ sau Not until: will + subject + verb."
+        },
+        {
+          "question": "Under no circumstances _____ confidential files be shared externally.",
+          "choices": [
+            "should",
+            "they should",
+            "are",
+            "have"
+          ],
+          "answerIndex": 0,
+          "explanation": "Under no circumstances yêu cầu đảo ngữ với should."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "perfect-tense-sequence-toeic",
+      "lesson_title": "Thì hoàn thành và trình tự thời gian",
+      "category": "TENSE",
+      "level": "B1–B2",
+      "template_group_size": 6,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "By the time the auditors arrived, the finance team _____ the annual accounts.",
+          "choices": [
+            "had finalized",
+            "has finalized",
+            "will finalize",
+            "finalizes"
+          ],
+          "answerIndex": 0,
+          "explanation": "Việc hoàn tất sổ sách xảy ra trước khi kiểm toán viên đến (mốc quá khứ), nên dùng had finalized."
+        },
+        {
+          "question": "The company _____ three regional offices since 2022.",
+          "choices": [
+            "opened",
+            "opens",
+            "has opened",
+            "had open"
+          ],
+          "answerIndex": 2,
+          "explanation": "Since 2022 nối quá khứ với hiện tại; chủ ngữ số ít company dùng has opened."
+        },
+        {
+          "question": "Before the new tracking system was introduced, staff _____ shipment records manually for several years.",
+          "choices": [
+            "record",
+            "have recorded",
+            "will be recording",
+            "had been keeping"
+          ],
+          "answerIndex": 3,
+          "explanation": "Quá trình kéo dài nhiều năm trước một mốc quá khứ khác; past perfect continuous nhấn mạnh thời lượng."
+        },
+        {
+          "question": "By the end of this quarter, the department _____ all overdue invoices.",
+          "choices": [
+            "processes",
+            "will have processed",
+            "had processed",
+            "has process"
+          ],
+          "answerIndex": 1,
+          "explanation": "By the end of this quarter là hạn chót tương lai; dùng future perfect will have + V3."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "toeic-part5-time-tense-markers",
+      "lesson_title": "Dấu hiệu nhận biết thì qua trạng từ thời gian",
+      "category": "TENSE",
+      "level": "A2",
+      "template_group_size": 6,
+      "preserved_original_exercises_count": 0,
+      "preserved_original_exercises": [],
+      "recommended_action": "Thay thế toàn bộ 5 câu trùng của nhóm TENSE bằng 5 câu chuyên biệt cho 'Dấu hiệu nhận biết thì qua trạng từ thời gian' với giải thích đầy đủ 4 lựa chọn."
+    },
+    {
+      "lesson_id": "conjunctions",
+      "lesson_title": "Liên từ: because, although, while, therefore",
+      "category": "OTHER",
+      "level": "B1–B2",
+      "template_group_size": 5,
+      "preserved_original_exercises_count": 2,
+      "preserved_original_exercises": [
+        {
+          "question": "The meeting was postponed _____ the director was ill.",
+          "choices": [
+            "because",
+            "although",
+            "therefore",
+            "despite"
+          ],
+          "answerIndex": 0,
+          "explanation": "Sau because là mệnh đề đầy đủ (the director was ill)."
+        },
+        {
+          "question": "_____ the high cost, the company approved the project.",
+          "choices": [
+            "Although",
+            "Because",
+            "Despite",
+            "Therefore"
+          ],
+          "answerIndex": 2,
+          "explanation": "Despite + cụm danh từ: the high cost."
+        }
+      ],
+      "recommended_action": "Khôi phục 2 câu exercises[] gốc đúng chủ điểm và viết bổ sung 3 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "transition-connectors-part6-toeic",
+      "lesson_title": "Từ nối và trạng từ chuyển ý trong văn bản",
+      "category": "OTHER",
+      "level": "B1–B2",
+      "template_group_size": 5,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "The supplier offered a substantial discount; _____, the purchasing manager placed a larger order.",
+          "choices": [
+            "although",
+            "despite",
+            "therefore",
+            "because"
+          ],
+          "answerIndex": 2,
+          "explanation": "Câu thứ hai là kết quả của việc giảm giá; therefore là trạng từ nối chỉ kết quả, dùng sau dấu chấm phẩy."
+        },
+        {
+          "question": "The warehouse closed early _____ a power outage affected the loading system.",
+          "choices": [
+            "because",
+            "despite",
+            "however",
+            "therefore"
+          ],
+          "answerIndex": 0,
+          "explanation": "Sau chỗ trống là mệnh đề đầy đủ (a power outage affected...), nên dùng because."
+        },
+        {
+          "question": "The new route is longer. _____, it avoids the congestion near the city center.",
+          "choices": [
+            "Because",
+            "Despite",
+            "Although",
+            "However"
+          ],
+          "answerIndex": 3,
+          "explanation": "Hai câu có quan hệ tương phản: tuyến đường dài hơn nhưng tránh ùn tắc; dùng However ở đầu câu."
+        },
+        {
+          "question": "_____ the unexpected delay, the installation team completed the work on time.",
+          "choices": [
+            "Although",
+            "Despite",
+            "Because",
+            "However"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sau chỗ trống là cụm danh từ the unexpected delay, nên dùng giới từ despite."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch025-concessive-contrast-connectors-toeic",
+      "lesson_title": "Liên từ nhượng bộ và tương phản nâng cao",
+      "category": "OTHER",
+      "level": "B1–B2",
+      "template_group_size": 5,
+      "preserved_original_exercises_count": 3,
+      "preserved_original_exercises": [
+        {
+          "question": "_____ the equipment was expensive, the department approved the purchase.",
+          "choices": [
+            "Despite",
+            "Although",
+            "Nevertheless",
+            "Whereas"
+          ],
+          "answerIndex": 1,
+          "explanation": "Although theo sau bởi mệnh đề có chủ ngữ và động từ."
+        },
+        {
+          "question": "_____ the unexpected delay, the order arrived on time.",
+          "choices": [
+            "Although",
+            "Whereas",
+            "Despite",
+            "Nevertheless"
+          ],
+          "answerIndex": 2,
+          "explanation": "Despite đi với cụm danh từ."
+        },
+        {
+          "question": "The first proposal was costly; _____, it offered better long-term value.",
+          "choices": [
+            "although",
+            "despite",
+            "nevertheless",
+            "whereas"
+          ],
+          "answerIndex": 2,
+          "explanation": "Nevertheless là trạng từ liên kết diễn tả tương phản."
+        }
+      ],
+      "recommended_action": "Khôi phục 3 câu exercises[] gốc đúng chủ điểm và viết bổ sung 2 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "batch026-contrast-connectors-toeic",
+      "lesson_title": "Liên từ tương phản và nhượng bộ",
+      "category": "OTHER",
+      "level": "B2",
+      "template_group_size": 5,
+      "preserved_original_exercises_count": 4,
+      "preserved_original_exercises": [
+        {
+          "question": "_____ the high demand, the store extended its opening hours.",
+          "choices": [
+            "Despite",
+            "Although",
+            "However",
+            "Because"
+          ],
+          "answerIndex": 0,
+          "explanation": "Despite đi với cụm danh từ the high demand."
+        },
+        {
+          "question": "The proposal is expensive. _____, it may reduce maintenance costs.",
+          "choices": [
+            "Despite",
+            "However",
+            "Although",
+            "Because of"
+          ],
+          "answerIndex": 1,
+          "explanation": "However nối hai câu độc lập để thể hiện tương phản."
+        },
+        {
+          "question": "_____ the technician arrived late, the repair was completed on time.",
+          "choices": [
+            "Despite",
+            "However",
+            "Although",
+            "In spite"
+          ],
+          "answerIndex": 2,
+          "explanation": "Although theo sau là mệnh đề đầy đủ."
+        },
+        {
+          "question": "_____ having limited staff, the team completed the inventory.",
+          "choices": [
+            "Although",
+            "Even",
+            "However",
+            "Despite"
+          ],
+          "answerIndex": 3,
+          "explanation": "Despite + V-ing diễn đạt nhượng bộ."
+        }
+      ],
+      "recommended_action": "Khôi phục 4 câu exercises[] gốc đúng chủ điểm và viết bổ sung 1 câu mới kèm giải thích 4 lựa chọn A/B/C/D."
+    },
+    {
+      "lesson_id": "toeic-part5-correlative-conjunctions",
+      "lesson_title": "Liên từ tương quan (Both...and / Either...or / Neither...nor)",
+      "category": "OTHER",
+      "level": "B1",
+      "template_group_size": 5,
+      "preserved_original_exercises_count": 0,
+      "preserved_original_exercises": [],
+      "recommended_action": "Thay thế toàn bộ 5 câu trùng của nhóm OTHER bằng 5 câu chuyên biệt cho 'Liên từ tương quan (Both...and / Either...or / Neither...nor)' với giải thích đầy đủ 4 lựa chọn."
+    }
+  ]
+}

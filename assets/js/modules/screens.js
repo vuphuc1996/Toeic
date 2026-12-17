@@ -13,9 +13,9 @@ import {computeEvaluation,evaluateBadges} from '../data/evaluation.js';
 import {SESSION_KEY,exportAllStore,restoreAllStore} from '../data/store.js';
 import {initSessions,getSessions,flushSessions,clearSessionMirror} from './sessions.js';
 import {dictTab,dictLoad,dictTopics,dictQuery,dictFilter,dictFilterToggle,dictPick,dictPage,dictReset,dictAddReview,dictState} from './dictionary.js';
-import {roadmapLoad,roadmapTab,roadmapLevel,roadmapToggle,roadmapSelect,roadmapAns,foundSub,foundNav,foundAns,placementAns,placementSubmit,placementReset,grammarLoad,grammarTab,grammarCategory,grammarSelect,grammarQuery,grammarClear,grammarDone,grammarAns,listeningLoad,listeningPlay,listeningPause,listeningReplay,listeningTodo,listeningPart,listeningJump,listeningNav,listeningRate,listeningTab,listeningDir,listeningAns,listeningQi,listeningConfirm,listeningRetry,listeningNextQi,listeningStop,listeningSpeakTitle,listeningSpeakSegment,listeningSpeakQuestion,listeningSpeakChoice,listeningSpeakExplanation,readingLoad,readingTodo,readingPart,readingJump,readingNav,readingAns,readingQi,readingTab,readingConfirm,readingNextQi,readingSpeakTitle,readingSpeakDocument,readingSpeakPassage,readingSpeakQuestion,readingSpeakChoice,readingSpeakExplanation,speakingLoad,speakingSelect,speakingStart,speakingStop,speakingClear,writingLoad,writingDirty,writingSaveGuard,writingSelect,writingInput,writingSave,writingRestore,writingClear,contentStats,contentAiPayload} from './content.js';
+import {roadmapLoad,roadmapTab,roadmapLevel,roadmapToggle,roadmapSelect,roadmapAns,foundSub,foundNav,foundAns,placementAns,placementSubmit,placementReset,grammarLoad,grammarTab,grammarCategory,grammarSelect,grammarQuery,grammarClear,grammarDone,grammarAns,grammarFocusLesson,listeningLoad,listeningPlay,listeningPause,listeningReplay,listeningTodo,listeningPart,listeningJump,listeningNav,listeningRate,listeningTab,listeningDir,listeningAns,listeningQi,listeningConfirm,listeningRetry,listeningNextQi,listeningStop,listeningSpeakTitle,listeningSpeakSegment,listeningSpeakQuestion,listeningSpeakChoice,listeningSpeakExplanation,readingLoad,readingTodo,readingPart,readingJump,readingNav,readingAns,readingQi,readingTab,readingConfirm,readingNextQi,readingSpeakTitle,readingSpeakDocument,readingSpeakPassage,readingSpeakQuestion,readingSpeakChoice,readingSpeakExplanation,speakingLoad,speakingPart,speakingNav,speakingSelect,speakingStart,speakingStop,speakingClear,writingLoad,writingDirty,writingSaveGuard,writingCategory,writingNav,writingSelect,writingInput,writingSave,writingRestore,writingClear,contentStats,contentAiPayload} from './content.js';
 import {DATA_PATHS,dataSourceKind,manifest,letterList,loadJSON,grammarLessons,irregularVerbs,listeningLibrary,readingLibrary,practicePart5} from '../data/loader.js';
-import {flashTopic,flashCefr,flashStart,flashFlip,flashNext,flashPause,flashResume,reviewStart,reviewReveal,reviewNext,reviewDone,reviewPause,mockMode,mockReload,mockStart,mockAns,mockGo,mockPrev,mockNext,mockMark,mockSubmit,mockBack,mockConfirm,mockReset,mockReviewHistory,mockPause,mockResume,mockToggleTimer,mockStopTimer,mockPlay,mockStop,mkDirty,mockAiPayload} from './learn.js';
+import {flashTopic,flashCefr,flashStart,flashFlip,flashNext,flashFillInput,flashFillSubmit,flashQuizAns,flashQuizContinue,flashPause,flashResume,reviewStart,reviewStartWithFocus,reviewResume,reviewToggleFill,reviewFillInput,reviewFillSubmit,reviewQuizAns,reviewContinue,reviewPlayAudio,reviewReveal,reviewNext,reviewDone,reviewPause,mockMode,mockReload,mockStart,mockAns,mockGo,mockPrev,mockNext,mockMark,mockSubmit,mockBack,mockConfirm,mockReset,mockReviewHistory,mockPause,mockResume,mockToggleTimer,mockStopTimer,mockPlay,mockStop,mkDirty,mockAiPayload} from './learn.js';
 
 export const ctx={view:null,cur:'dashboard',progress:emptyProgress(),stats:null,p5:[]};
 let booted=false;
@@ -117,8 +117,16 @@ export function bind(view){ctx.view=view;
   if(t.dataset?.in==='dict')dictQuery(t.value);
   if(t.dataset?.in==='gq')grammarQuery(t.value);
   if(t.dataset?.in==='wr')writingInput(t.value);
+  if(t.dataset?.in==='ffill')flashFillInput(t.value);
+  if(t.dataset?.in==='rfill')reviewFillInput(t.value);
   if(t.dataset?.in==='pname')prefs.learnerName=String(t.value||'').slice(0,24);
   if(t.dataset?.in==='obname'){OB.name=String(t.value||'');if(OB.err){OB.err='';const errEl=ctx.view?.querySelector('#ob-err');if(errEl)errEl.hidden=true}}
+ });
+ view.addEventListener('keydown',e=>{
+  if(e.key!=='Enter')return;
+  const t=e.target;
+  if(t?.dataset?.in==='ffill'){e.preventDefault();flashFillSubmit()}
+  if(t?.dataset?.in==='rfill'){e.preventDefault();reviewFillSubmit()}
  });
  view.addEventListener('change',e=>{const t=e.target;if(t.id==='imp'&&t.files?.[0])importBackup(t.files[0]);if(t.dataset?.ch==='ljump')listeningJump(t.value);if(t.dataset?.ch==='rdjump')readingJump(t.value);if(t.dataset?.ch==='dtopic')dictFilter('topic',t.value);if(t.dataset?.ch==='spsel')speakingSelect(t.value);if(t.dataset?.ch==='wsel')writingSelect(t.value)});
  view.addEventListener('toggle',e=>{if(e.target.matches?.('.filter-box'))dictFilterToggle(e.target.open)},true);
@@ -382,15 +390,15 @@ reg('data',{title:'Quản lý dữ liệu',render:()=>{
 }});
 const actions={
  dtab(v){dictTab(v)},async dletter(v){await dictFilter('letter',v)},dtopic(v){dictFilter('topic',v)},dpos(v){dictFilter('pos',v)},dcefr(v){dictFilter('cefr',v)},dpage(v){dictPage(v)},dclr(){dictReset()},pick(v){dictPick(v)},async addrev(v){await dictAddReview(v)},speak(v){import('./shared.js').then(m=>m.speakWord(v))},
- ftopic(v){flashTopic(v)},fcefr(v){flashCefr(v)},async fstart(){await flashStart()},flip(){flashFlip()},async fnext(){await flashNext();await persistProgress()},fpause(){flashPause()},fresume(){flashResume()},
- async rstart(){await reviewStart()},rrev(){reviewReveal()},async rnext(v){await reviewNext(v);await persistProgress()},rdone(){reviewDone()},
+ ftopic(v){flashTopic(v)},fcefr(v){flashCefr(v)},async fstart(){await flashStart()},flip(){flashFlip()},async fnext(){await flashNext();await persistProgress()},fquizans(v){flashQuizAns(v)},ffillsub(){flashFillSubmit()},async fqcont(){await flashQuizContinue()},fpause(){flashPause()},fresume(){flashResume()},
+ async rstart(v){await reviewStart(v)},rresume(){reviewResume()},async rtoggle_fill(){await reviewToggleFill()},rquizans(v){reviewQuizAns(v)},rfillsub(){reviewFillSubmit()},async rcont(){await reviewContinue()},rplay(){reviewPlayAudio()},rrev(){reviewReveal()},async rnext(v){await reviewNext(v);await persistProgress()},rdone(){reviewDone()},rpause(){reviewPause()},
  async mmode(v){await mockMode(v)},async mreload(){await mockReload()},mstart(){mockStart()},ans(v){mockAns(v)},goq(v){mockGo(v)},mprev(){mockPrev()},mnext(){mockNext()},mmark(){mockMark()},msubmit(){mockSubmit()},mback(){mockBack()},async mconfirm(){await mockConfirm()},mreset(){mockReset()},mhist(v){mockReviewHistory(v)},mpause(){mockPause()},mresume(){mockResume()},mtimer(){mockToggleTimer()},mplay(){mockPlay()},mstop(){mockStop()},
  rdtodo(v){readingTodo(v)},rpart(v){readingPart(v)},rdtab(v){readingTab(v)},rdprev(){readingNav(-1)},rdnext(){readingNav(1)},rdtitle(){readingSpeakTitle()},rddoc(v){readingSpeakDocument(v)},rdpassage(){readingSpeakPassage()},rdquestion(){readingSpeakQuestion()},rdchoice(v){readingSpeakChoice(v)},rdexplain(){readingSpeakExplanation()},rdans(v){readingAns(v)},rdqi(v,b){readingQi(v,b)},async rdconfirm(){await readingConfirm()},rdnqi(){readingNextQi()},
  ltodo(v){listeningTodo(v)},lpart(v){listeningPart(v)},lprev(){listeningNav(-1)},lnext(){listeningNav(1)},lplay(){listeningPlay()},lpause(){listeningPause()},lreplay(){listeningReplay()},ltitle(){listeningSpeakTitle()},lseg(v){listeningSpeakSegment(v)},lquestion(){listeningSpeakQuestion()},lchoice(v){listeningSpeakChoice(v)},lexplain(){listeningSpeakExplanation()},lans(v){listeningAns(v)},lqi(v){listeningQi(v)},async lconfirm(){await listeningConfirm()},lretry(){listeningRetry()},lnqi(){listeningNextQi()},lrate(v){listeningRate(parseFloat(v))},ltab(v){listeningTab(v)},ldir(){listeningDir()},
  gtab(v){grammarTab(v)},gcat(v){grammarCategory(v)},gsel(v){grammarSelect(v)},gclr(){grammarClear()},gans(v){grammarAns(v)},gdone(){const id=grammarDone();if(id)persistProgress().then(redraw)},gq(v){grammarQuery(v)},
  rtab(v){roadmapTab(v)},rlevel(v){roadmapLevel(v)},async rtog(v){await roadmapToggle(v)},rsel(v){roadmapSelect(v)},async rans(v){await roadmapAns(v)},fsub(v){foundSub(v)},fnav(v){foundNav(v)},fans(v){foundAns(v)},plans(v){placementAns(v)},plsub(){placementSubmit()},plreset(){placementReset()},
- wsel(v){writingSelect(v)},wrestore(){writingRestore()},wsave(){writingSave()},wclr(){writingClear()},spsel(v){speakingSelect(v)},spstart(){speakingStart()},spstop(){speakingStop()},spclear(){speakingClear()},
- openbuddy(){openBuddy()},
+ wcat(v){writingCategory(v)},wprev(){writingNav(-1)},wnext(){writingNav(1)},wsel(v){writingSelect(v)},wrestore(){writingRestore()},wsave(){writingSave()},wclr(){writingClear()},sppart(v){speakingPart(v)},spprev(){speakingNav(-1)},spnext(){speakingNav(1)},spsel(v){speakingSelect(v)},spstart(){speakingStart()},spstop(){speakingStop()},spclear(){speakingClear()},
+ openbuddy(){openBuddy()},opengram(v){grammarFocusLesson(v)},async focusreview(v){await reviewStartWithFocus(v?{focusTopic:v}:{})},async focusvocabfill(){await reviewStartWithFocus({focusKind:'vocab',preferFill:true})},
  pavatar(v){prefs.avatar=v;redraw()},
  psave(){prefs.learnerName=String(prefs.learnerName||'').trim().slice(0,24)||'Người học';prefs.onboarded=true;save();syncWho();buddyGreetProfile(prefs.learnerName);redraw();toast({type:'success',title:'Đã lưu hồ sơ'})},
  obavatar(v){OB.avatar=v;redraw()},
@@ -432,6 +440,7 @@ function validateProgressObj(p){
  if(!isPlainObj(p)||!isPlainObj(p.words)||!isPlainObj(p.days)||!isPlainObj(p.totals))throw new Error('Thiếu hoặc sai kiểu dữ liệu tiến độ');
  if(p.mockHistory!==undefined&&!Array.isArray(p.mockHistory))throw new Error('Sai kiểu dữ liệu lịch sử thi thử');
  if(p.p5Wrong!==undefined&&!isPlainObj(p.p5Wrong))throw new Error('Sai kiểu dữ liệu câu sai Part 5');
+ if(p.mockWrong!==undefined&&!isPlainObj(p.mockWrong))throw new Error('Sai kiểu dữ liệu câu sai Thi thử');
 }
 function validateBackupSchema(j){
  if(!isPlainObj(j)||!['toeic-dictionary','toeic-workspace','toeic-workspace-proto'].includes(j.app))throw new Error('Cấu trúc bản sao lưu không hợp lệ');

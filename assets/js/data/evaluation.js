@@ -1,4 +1,6 @@
 // Grounded skill progress & reference evaluation (separates scored L/R from ungraded W/S self-practice).
+import {questionReviewStats,getWeakTopicsSummary} from '../modules/review-bank.js';
+
 const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
 const round5=n=>Math.max(5,Math.min(495,Math.round(n/5)*5));
 
@@ -44,6 +46,9 @@ export function computeEvaluation(progress={}, sessions={}){
   const drafts=Object.values(sessions?.writing?.drafts||{}).filter(d=>String(d?.txt||'').trim().length>0);
   const spCount=Object.keys(p.speakingDone||{}).length;
 
+  const rb=questionReviewStats();
+  const weak=getWeakTopicsSummary(p);
+
   const enoughForRef=(lEntries.length>=3)&&(rEntries.length>=3)&&L!==null&&R!==null;
   const lrAvg=enoughForRef?Math.round((L+R)/2):null;
   const cefr=!enoughForRef?'Chưa đủ dữ liệu':lrAvg>=85?'C1':lrAvg>=70?'B2':lrAvg>=50?'B1':lrAvg>=35?'A2':lrAvg>=15?'A1':'PRE-A1';
@@ -65,6 +70,16 @@ export function computeEvaluation(progress={}, sessions={}){
       R:gradedStatus(R,rEntries.length),
       W:practiceStatus(drafts.length),
       S:practiceStatus(spCount)
+    },
+    reviewSummary:{
+      total:rb.total,
+      due:rb.due,
+      wrong:rb.wrong,
+      attempts:weak.totals.attempts,
+      accuracyPct:weak.totals.accuracyPct,
+      recoveryPct:weak.totals.recoveryPct,
+      weakGrammarCount:weak.weakGrammarTopics.length,
+      weakWordsCount:weak.weakWords.length
     },
     lrAvg,
     cefr,

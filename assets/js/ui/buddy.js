@@ -4,10 +4,11 @@ import {robotLibrary,speakingBank} from '../data/loader.js';
 import {dueList,localDateKey,stats as calcStats} from '../data/progress.js';
 import {computeEvaluation,evaluateBadges} from '../data/evaluation.js';
 import {buildAiPrompt,openGoogleAiHandoff,formatExplanationHtml} from '../modules/shared.js';
+import {getWeakTopicsSummary,questionReviewStats} from '../modules/review-bank.js';
 import {ctx} from '../modules/screens.js';
 import {getSession,getSessions} from '../modules/sessions.js';
-import {mockAiPayload} from '../modules/learn.js';
-import {contentAiPayload} from '../modules/content.js';
+import {mockAiPayload,reviewStartWithFocus} from '../modules/learn.js';
+import {contentAiPayload,grammarFocusLesson} from '../modules/content.js';
 import {dictState} from '../modules/dictionary.js';
 
 let fab,chat,conv,bubble,rLib=null,lastQ='',bubbleTimer=null,askSeq=0;
@@ -155,7 +156,10 @@ export function buddyEvent(type, payload={}){
   if(!prefs.buddy||!fab)return;
   if(isMockExamLocked()||ctx.cur==='welcome'){syncBuddy();return}
 
-  if(type==='right'){
+  if(type==='right'||type==='review_answered'){
+    if(type==='review_answered'&&payload.correct===false){
+      return buddyEvent('review_wrong',payload);
+    }
     rightStreak++;wrongStreak=0;
     if(rightStreak>=3){
       const txt=pickVaried('r3',['Chuỗi 3 câu đúng liên tiếp! Phong độ cực đỉnh!','Tuyệt vời ông mặt trời, đúng liền mạch luôn!','Quá mượt! Tiếp tục giữ nhịp độ này nhé!']);
@@ -165,30 +169,59 @@ export function buddyEvent(type, payload={}){
     }
     return;
   }
-  if(type==='wrong'){
+  if(type==='wrong'||type==='review_wrong'){
     wrongStreak++;rightStreak=0;
+    const targetName=payload.word||payload.sourceTitle||'';
     if(wrongStreak>=3){
       const txt=pickVaried('w3',['Mấy câu này hơi khoai nhỉ. Dừng lại 10 giây đọc kỹ ngữ cảnh nhé!','Đừng nản nha! Sai lúc luyện tập giúp tránh mất điểm khi thi thật đấy.']);
       showBuddyTip('Bình tĩnh nhé',txt,'Giải thích câu đang xem','Giải thích câu đang xem','sad');
+    }else if(type==='review_wrong'){
+      const txt=targetName
+        ?`Chưa chính xác ở “${targetName}”. Mục này sẽ quay lại trong phiên để bạn làm lại đến khi nhớ!`
+        :'Chưa đúng — câu này sẽ quay lại ngay trong phiên để bạn sửa đúng trước khi kết thúc.';
+      showBuddyTip('Làm lại để nhớ chắc',txt,'','','empathetic');
     }else{
       const txt=pickVaried('w1',['Gần đúng rồi! Đọc lại từ khóa xung quanh chỗ trống nhé.','Không sao cả, xem giải thích để rút kinh nghiệm câu này nha!']);
       showBuddyTip('Đừng lo!',txt,'','','empathetic');
     }
     return;
   }
+  if(type==='review_recovered'){
+    wrongStreak=0;rightStreak++;
+    const lbl=payload.word||payload.sourceTitle||'mục vừa rồi';
+    showBuddyTip('Đã sửa đúng!',`Bạn đã vượt qua lại “${lbl}”. Hệ thống vẫn xếp lịch kiểm tra lại sớm để củng cố.`,'','','proud');
+    return;
+  }
+  if(type==='vocab_mastered'){
+    const w=payload.word||'từ này';
+    showBuddyTip('Thành thạo từ mới!',`Từ “${w}” đã lên box cao. Hệ thống vẫn thỉnh thoảng kiểm tra ngẫu nhiên để không quên.`,'','','proud');
+    return;
+  }
+  if(type==='grammar_weakness_detected'){
+    const title=payload.title||'ngữ pháp';
+    showBuddyTip('Phát hiện điểm yếu ngữ pháp',`Chủ điểm “${title}” đang có ${payload.wrong||1} lỗi sai — nên mở xem lại công thức & mẹo nhớ.`,'Phân tích điểm yếu','Ngữ pháp yếu','determined');
+    return;
+  }
+  if(type==='review_session_completed'){
+    const right=Number(payload.firstRight)||0,total=Number(payload.totalChecked)||0,rec=Number(payload.recovered)||0;
+    const acc=Number(payload.firstAccPct)||0;
+    const mood=acc>=75?'proud':acc>=45?'determined':'empathetic';
+    showBuddyTip('Tổng kết phiên ôn',`Đúng lần 1: ${right}/${total} (${acc}%) · Đã sửa đúng lại: ${rec}.`,'Xem báo cáo học tập','Báo cáo học tập',mood);
+    return;
+  }
   if(type==='flash_start'){
     rightStreak=0;wrongStreak=0;
-    const txt=pickVaried('fcStart',['10 thẻ từ vựng mới sẵn sàng! Cố gắng đọc to theo audio để nhớ lâu hơn nha.','Phiên 10 thẻ bắt đầu! Thử đoán nghĩa trước khi lật mặt sau nhé.']);
+    const txt=pickVaried('fcStart',['10 thẻ từ vựng mới sẵn sàng! Xong 10 thẻ sẽ có bài kiểm tra ghi nhớ 10 câu.','Phiên 10 thẻ bắt đầu! Hãy nghe audio & thử đoán nghĩa trước khi lật mặt sau nhé.']);
     showBuddyTip('Bắt đầu phiên 10 từ',txt,'','','excited');
     return;
   }
   if(type==='flash_done'){
-    const txt=pickVaried('fcDone',['Hoàn thành 10 thẻ xuất sắc! Các từ đã vào lịch ôn ngắt quãng.','Xong phiên 10 từ rồi! Bạn kiên trì lắm luôn.']);
+    const txt=pickVaried('fcDone',['Hoàn thành 10 thẻ & kiểm tra xuất sắc! Các từ đã vào lịch ôn ngắt quãng.','Xong phiên 10 từ rồi! Từ nào từng sai đã được đưa vào diện ưu tiên ôn sớm.']);
     showBuddyTip('Tuyệt vời!',txt,'Xem báo cáo học tập','Báo cáo học tập','proud');
     return;
   }
   if(type==='review_done'){
-    const txt=pickVaried('rvDone',['Tuyệt vời! Bạn đã xử lý xong lượt ôn ngắt quãng hôm nay.','Kho từ vựng của bạn lại được củng cố thêm một nấc rồi!']);
+    const txt=pickVaried('rvDone',['Tuyệt vời! Bạn đã hoàn thành lượt ôn tập tổng hợp hôm nay.','Kho kiến thức của bạn vừa được củng cố thêm một nấc!']);
     showBuddyTip('Hoàn thành ôn tập',txt,'Xem báo cáo học tập','Báo cáo học tập','proud');
     return;
   }
@@ -218,7 +251,7 @@ export function buddyEvent(type, payload={}){
     return;
   }
   if(type==='grammar_done'){
-    showBuddyTip('Đã hoàn thành bài ngữ pháp','Tiếp tục làm thêm 1 bài đọc hoặc đề Part 5 để áp dụng ngay cấu trúc vừa học nhé!','','','proud');
+    showBuddyTip('Đã hoàn thành bài ngữ pháp','Các câu hỏi bài này đã vào Ngân hàng ôn tập để quay lại kiểm tra ngắt quãng khi đến hạn!','','','proud');
     return;
   }
   if(type==='dict_pick'){
@@ -237,7 +270,7 @@ export function buddyEvent(type, payload={}){
     const mood=ratio>=0.75?'proud':ratio>=0.45?'determined':'sad';
     showBuddyTip(
       `Kết quả: ${payload.good}/${payload.total}`,
-      ratio>=0.75?'Kết quả rất ấn tượng! Hãy mở lại các câu đánh dấu để rà soát lần cuối.':ratio>=0.45?'Cố gắng tốt! Hãy bấm vào từng câu đỏ trên bản đồ để xem giải thích chi tiết.':'Đề này hơi thử thách đúng không? Hãy ôn lại các câu sai trong chế độ “Ôn câu từng sai” nhé.',
+      ratio>=0.75?'Kết quả rất ấn tượng! Các câu sai cũng đã được đưa vào Ngân hàng ôn tập để nhắc lại.':ratio>=0.45?'Cố gắng tốt! Hãy bấm vào từng câu đỏ trên bản đồ để xem giải thích chi tiết.':'Đề này hơi thử thách đúng không? Hãy ôn lại các câu sai trong chế độ “Ôn câu từng sai” hoặc Ôn tập tổng hợp nhé.',
       'Giải thích câu đang xem',
       'Giải thích câu đang xem',
       mood
@@ -251,6 +284,8 @@ export function buildBuddyReportData(progress={}, st=null, sessions={}){
   const s=st||calcStats(p);
   const ev=computeEvaluation(p,sessions);
   const bd=evaluateBadges(p,sessions,ev);
+  const weakSum=getWeakTopicsSummary(p);
+  const rbStats=questionReviewStats();
   const days=p.days||{};
   let weekMinutes=0;
   for(let i=0;i<7;i++){
@@ -272,14 +307,24 @@ export function buildBuddyReportData(progress={}, st=null, sessions={}){
   mockOtherWrongCount+=Object.keys(p.mockWrong||{}).length;
   const wrongCount=p5WrongCount;
 
+  const topWeakGrammar=weakSum.weakGrammarTopics.slice(0,3);
+  const topWeakVocabCount=weakSum.weakWords.length;
+
   const strengths=[];
   if(s.learned>=10)strengths.push(`Đã ghi nhận học ${s.learned} từ vựng (${s.mastered} từ thành thạo, box ≥ 5).`);
+  if(weakSum.totals.recovered>0)strengths.push(`Đã làm lại & sửa đúng ${weakSum.totals.recovered}/${weakSum.totals.wrong} lượt sai (phục hồi ${weakSum.totals.recoveryPct}%).`);
+  if(weakSum.totals.attempts>=5&&weakSum.totals.accuracyPct>=75)strengths.push(`Tỉ lệ đúng trên ngân hàng ôn tập đạt ${weakSum.totals.accuracyPct}% qua ${weakSum.totals.attempts} lượt trả lời.`);
   if(ev.skills.L!==null&&ev.skills.L>=65)strengths.push(`Kỹ năng Nghe hiểu đạt ${ev.skills.L}% qua ${ev.details.L.count} bài (${ev.details.L.correct}/${ev.details.L.total} câu đúng).`);
   if(ev.skills.R!==null&&ev.skills.R>=65)strengths.push(`Kỹ năng Đọc hiểu đạt ${ev.skills.R}% qua ${ev.details.R.count} bài (${ev.details.R.correct}/${ev.details.R.total} câu đúng).`);
   if(s.todayMinutes>=20)strengths.push(`Đã hoàn thành mục tiêu ${s.todayMinutes}/20 phút học hôm nay.`);
   if(gramDone>=3)strengths.push(`Đã hoàn thành ${gramDone} bài Ngữ pháp.`);
 
   const improvements=[];
+  if(topWeakGrammar.length){
+    improvements.push(`Chủ điểm Ngữ pháp yếu nhất: “${topWeakGrammar[0].title}” (${topWeakGrammar[0].wrong} lỗi sai${topWeakGrammar[0].unresolved?`, ${topWeakGrammar[0].unresolved} câu chưa sửa đúng`:''}).`);
+  }
+  if(topWeakVocabCount>0)improvements.push(`Có ${topWeakVocabCount} từ vựng thuộc nhóm hay quên / sai — nên luyện dạng điền chữ cái còn thiếu.`);
+  if(rbStats.wrong>0)improvements.push(`Ngân hàng ôn tập còn ${rbStats.wrong} câu đang ở trạng thái sai chưa sửa đúng.`);
   if(s.due>0)improvements.push(`Có ${s.due} từ vựng đã đến hạn ôn tập ngắt quãng.`);
   if(wrongCount>0)improvements.push(`Còn ${wrongCount} câu Part 5 từng trả lời sai chưa ôn lại đúng.`);
   if(mockOtherWrongCount>0)improvements.push(`Có ${mockOtherWrongCount} câu Nghe/Đọc từng làm sai trong đề Thi thử L&R cần xem lại.`);
@@ -288,27 +333,35 @@ export function buildBuddyReportData(progress={}, st=null, sessions={}){
 
   const warnings=[];
   if(s.due>=15)warnings.push(`Số từ đến hạn đang tích lũy khá nhiều (${s.due} từ) — nên chia 2 lượt ôn ngắn để tránh dồn.`);
+  if(weakSum.recentTrend.total>=6&&weakSum.recentTrend.accuracyPct!==null&&weakSum.totals.accuracyPct!==null&&weakSum.recentTrend.accuracyPct+10<weakSum.totals.accuracyPct){
+    warnings.push(`Xu hướng 20 câu gần nhất (${weakSum.recentTrend.accuracyPct}%) thấp hơn mức trung bình (${weakSum.totals.accuracyPct}%) — nên giảm tốc độ và đọc kỹ giải thích.`);
+  }
   if(weekMinutes===0&&s.total>0)warnings.push('Trong 7 ngày gần nhất chưa ghi nhận thêm phút học từ Flashcards, Ôn tập hoặc Thi thử.');
   const activeMock=sessions?.mocktest;
   if(activeMock&&activeMock.state&&activeMock.state!=='idle'&&activeMock.state!=='completed')warnings.push('Bạn đang có một bài Thi thử làm dở chưa nộp.');
 
-  let nextSuggestion={text:'Chưa đủ dữ liệu để đề xuất sâu — hãy bắt đầu với phiên 10 thẻ Flashcards hoặc 1 bài Nghe Part 1.',href:'#/flashcards',label:'Học 10 thẻ mới'};
-  if(s.due>0)nextSuggestion={text:`Ưu tiên ôn ${Math.min(10,s.due)}/${s.due} từ đến hạn để giữ trí nhớ dài hạn.`,href:'#/review',label:'Mở Ôn tập ngay'};
+  let nextSuggestion={text:'Chưa đủ dữ liệu để đề xuất sâu — hãy bắt đầu với phiên 10 thẻ Flashcards + kiểm tra ghi nhớ.',href:'#/flashcards',label:'Học 10 thẻ mới'};
+  if(topWeakGrammar.length&&topWeakGrammar[0].unresolved>0)nextSuggestion={text:`Ưu tiên ôn ngay “${topWeakGrammar[0].title}” (${topWeakGrammar[0].unresolved} câu chưa sửa đúng) để vá lỗ hổng ngữ pháp.`,href:'#/review',label:'Ôn điểm yếu ngay',act:'focusreview',arg:topWeakGrammar[0].id};
+  else if(s.due>0||rbStats.due>0)nextSuggestion={text:`Ưu tiên xử lý ${s.due} từ & ${rbStats.due} câu hỏi đang đến hạn trong Ngân hàng ôn tập tổng hợp.`,href:'#/review',label:'Mở Ôn tập tổng hợp'};
   else if(wrongCount>0)nextSuggestion={text:`Làm lại ${wrongCount} câu Part 5 từng sai để vá lỗ hổng ngữ pháp.`,href:'#/mocktest',label:'Mở Thi thử'};
   else if(lisDone<2)nextSuggestion={text:'Hoàn thành thêm ít nhất 2 bài Nghe hiểu để Buddy có đủ dữ liệu đánh giá kỹ năng Nghe.',href:'#/listening',label:'Luyện Nghe hiểu'};
   else if(readDone<2)nextSuggestion={text:'Hoàn thành thêm bài Đọc hiểu Part 6–7 để tăng phản xạ đọc tìm từ khóa.',href:'#/reading',label:'Luyện Đọc hiểu'};
-  else if(gramDone<5)nextSuggestion={text:'Học thêm 1 chủ điểm Ngữ pháp trọng tâm và làm 3 câu kiểm tra cuối bài.',href:'#/grammar',label:'Mở Ngữ pháp'};
+  else if(gramDone<5)nextSuggestion={text:'Học thêm 1 chủ điểm Ngữ pháp trọng tâm và làm 5 câu kiểm tra cuối bài.',href:'#/grammar',label:'Mở Ngữ pháp'};
 
-  return {s,ev,bd,weekMinutes,gramDone,lisDone,readDone,roadDone,mh,wrongCount,mockOtherWrongCount,strengths,improvements,warnings,nextSuggestion};
+  return {s,ev,bd,weakSum,rbStats,topWeakGrammar,topWeakVocabCount,weekMinutes,gramDone,lisDone,readDone,roadDone,mh,wrongCount,mockOtherWrongCount,strengths,improvements,warnings,nextSuggestion};
 }
 
 export function renderBuddyReportCard(progress={}, st=null, sessions={}){
   const r=buildBuddyReportData(progress,st,sessions);
   const lastMock=r.mh[0];
   const emptyEval='Chưa đủ dữ liệu để đánh giá';
+  const rbAcc=r.weakSum.totals.accuracyPct!==null?`${r.weakSum.totals.accuracyPct}%`:'—';
+  const rbRec=r.weakSum.totals.wrong>0?`${r.weakSum.totals.recoveryPct}%`:'—';
+  const trendTxt=r.weakSum.recentTrend.total?`20 lượt gần nhất: ${r.weakSum.recentTrend.accuracyPct}% (${r.weakSum.recentTrend.recovered} phục hồi)`:'Chưa đủ lượt ôn để tính xu hướng';
+
   return `<section class="card stack buddy-report" aria-label="Buddy – Báo cáo học tập">
     <div class="row sp">
-      <div class="grow"><h3>Buddy – Báo cáo học tập</h3><p class="sm mut">Tổng hợp trực tiếp từ dữ liệu học tập thực tế đã lưu trên thiết bị.</p></div>
+      <div class="grow"><h3>Buddy – Báo cáo học tập</h3><p class="sm mut">Tổng hợp trực tiếp từ dữ liệu học tập thực tế &amp; Ngân hàng ôn tập trên thiết bị.</p></div>
       <span class="badge">${r.bd.unlocked}/${r.bd.total} huy hiệu</span>
     </div>
     <div class="report-kpis">
@@ -316,6 +369,20 @@ export function renderBuddyReportCard(progress={}, st=null, sessions={}){
       <div class="rkpi"><span class="sm mut">Thời gian đã ghi nhận (7 ngày)</span><b>${r.weekMinutes} phút</b><small class="mut">Từ Flashcards, Ôn tập &amp; Thi thử · Hôm nay: ${r.s.todayMinutes}/20 phút</small></div>
       <div class="rkpi"><span class="sm mut">Bài học đã hoàn thành</span><b>${r.gramDone} NP · ${r.lisDone} Nghe · ${r.readDone} Đọc</b><small class="mut">Lộ trình: ${r.roadDone} bài</small></div>
       <div class="rkpi"><span class="sm mut">Lịch sử Thi thử</span><b>${r.mh.length} lượt thi</b><small class="mut">${lastMock?`Gần nhất: ${lastMock.good}/${lastMock.total} câu`:'Chưa có bài thi thử'}</small></div>
+    </div>
+    <div class="card tint stack" style="gap:8px">
+      <div class="row sp"><b>Phân tích điểm yếu &amp; Hành động nhanh (Buddy Learning Intelligence)</b><span class="sm mut">${esc(trendTxt)}</span></div>
+      <div class="row" style="gap:8px">
+        <span class="badge">Ngân hàng ôn: ${r.rbStats.total} mục</span>
+        <span class="badge badge-ok">Chính xác: ${rbAcc}</span>
+        <span class="badge">Phục hồi sai: ${rbRec}</span>
+        <span class="badge ${r.rbStats.wrong?'badge-warn':''}">${r.rbStats.wrong} mục chờ sửa</span>
+      </div>
+      ${r.topWeakGrammar.length?`<div class="stack" style="gap:6px"><span class="sm mut">Chủ điểm Ngữ pháp có lỗi sai gần đây (nhấn để mở thẳng bài học):</span><div class="row">${r.topWeakGrammar.map(g=>`<button type="button" class="btn sm" data-act="opengram" data-arg="${esc(g.id)}">${esc(g.title)} (${g.wrong} sai)</button>`).join('')}</div></div>`:`<p class="sm mut" style="margin:0">Chưa ghi nhận chủ điểm Ngữ pháp bị sai — làm trắc nghiệm trong mục Ngữ pháp hoặc Ôn tập để Buddy theo dõi tự động.</p>`}
+      <div class="row">
+        <button type="button" class="btn p sm" data-act="focusreview" data-arg="${esc(r.topWeakGrammar[0]?.id||'')}">Ôn câu &amp; từ đang yếu →</button>
+        <button type="button" class="btn sm" data-act="focusvocabfill" data-arg="vocab">Luyện điền từ hay sai (${r.topWeakVocabCount}) →</button>
+      </div>
     </div>
     <div class="grid g2">
       <div class="card tint stack" style="gap:6px">
@@ -335,7 +402,7 @@ export function renderBuddyReportCard(progress={}, st=null, sessions={}){
       <div class="card stack" style="gap:8px;border-color:#c6d5f5">
         <b>Gợi ý buổi học tiếp theo</b>
         <p class="sm">${esc(r.nextSuggestion.text)}</p>
-        <div><a class="btn p sm" href="${r.nextSuggestion.href}">${esc(r.nextSuggestion.label)} →</a></div>
+        <div>${r.nextSuggestion.act?`<button type="button" class="btn p sm" data-act="${esc(r.nextSuggestion.act)}" data-arg="${esc(r.nextSuggestion.arg||'')}">${esc(r.nextSuggestion.label)} →</button>`:`<a class="btn p sm" href="${r.nextSuggestion.href}">${esc(r.nextSuggestion.label)} →</a>`}</div>
       </div>
     </div>
   </section>`;
@@ -355,11 +422,35 @@ function buildContextReply(low){
       return {mood:'thinking',html:`<b>GIẢI THÍCH CÂU ĐANG XEM</b>${p.sentence?`<p class="sm" style="margin-top:4px"><i>${esc(p.sentence.slice(0,180))}</i></p>`:''}${ansTxt?`<p class="sm" style="margin-top:4px">Đáp án đúng: ${ansTxt}</p>`:''}<div class="exp-detail" style="margin-top:6px">${expHtml}</div><div class="row" style="margin-top:8px"><button class="btn sm" data-a="ai_handoff">✨ Hỏi sâu hơn</button><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
     }
   }
+  if(route==='flashcards'){
+    const f=getSession('flashcards');
+    if(f&&f.phase==='quiz'&&f.quiz?.items?.length){
+      const item=f.quiz.items[f.quiz.queue?.[f.quiz.cursor]];
+      if(item){
+        if(!f.quiz.answered){
+          return {mood:'curious',html:`<b>GỢI Ý FLASHCARD (KHÔNG LỘ ĐÁP ÁN)</b><p class="sm" style="margin-top:4px">Loại từ: <b>${esc(item.pos||'từ vựng')}</b> · Trình độ: <b>${esc(item.cefr||'TOEIC')}</b>.</p>${item.phonetic?`<p class="sm mut">Phát âm: ${esc(item.phonetic)}</p>`:''}<p class="sm" style="margin-top:4px">Bấm nút <b>Nghe</b> trên thẻ để nghe phát âm rồi chọn/nhập câu trả lời nhé!</p><div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+        }
+        return {mood:'thinking',html:`<b>GIẢI THÍCH TỪ VỪA TRẢ LỜI: ${esc(item.word)}</b><p class="sm" style="margin-top:4px">Nghĩa: <b>${esc(item.meaning)}</b></p>${item.tip?`<p class="sm mut">Mẹo: ${esc(item.tip)}</p>`:''}<div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+      }
+    }
+  }
+  if(route==='review'){
+    const r=getSession('review');
+    if(r&&r.state==='active'&&r.queue?.[r.cursor]){
+      const item=r.queue[r.cursor];
+      if(!r.answered){
+        return {mood:'thinking',html:`<b>GỢI Ý ÔN TẬP (CHƯA MỞ ĐÁP ÁN)</b><p class="sm" style="margin-top:4px">Nguồn: <b>${esc(item.sourceTitle||item.kind)}</b> · Mức ưu tiên: <b>${esc(item.tierLabel||'Ôn tập')}</b>.</p><p class="sm mut">Hãy tự nhớ hoặc nghe lại trước khi chọn. Nếu lỡ sai, câu sẽ tự quay lại để bạn làm lại đến khi đúng.</p><div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+      }
+      const title=item.itemType==='vocab'?item.word:(item.sourceTitle||'Câu ôn tập');
+      const exp=item.itemType==='vocab'?`<p class="sm">Nghĩa: <b>${esc(item.meaning)}</b></p>`:formatExplanationHtml({choices:item.choices,answerIndex:item.answerIndex,explanation:item.explanation},{segs:(item.rawSegments||[]).map(t=>({text:t})),isPart1:!!item.isPart1,perm:item.perm});
+      return {mood:'thinking',html:`<b>GIẢI THÍCH MỤC ĐANG ÔN: ${esc(title)}</b><div class="exp-detail" style="margin-top:6px">${exp}</div><div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+    }
+  }
   if(route==='grammar'){
     const g=contentAiPayload('grammar');
     if(g?.title){
       const tip=g.summary||g.explanation||'Chú ý dấu hiệu nhận biết thì, loại từ đứng trước/sau chỗ trống.';
-      return {mood:'curious',html:`<b>NGỮ PHÁP ĐANG MỞ: ${esc(g.title)}</b>${g.formula?`<p class="sm" style="margin-top:4px"><code>${esc(g.formula)}</code></p>`:''}<p class="sm" style="margin-top:4px">${esc(String(tip).slice(0,220))}</p><p class="sm mut" style="margin-top:4px">Mẹo nhớ: làm ngay các câu trắc nghiệm bên dưới bài học để khắc sâu mẫu câu.</p><div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+      return {mood:'curious',html:`<b>NGỮ PHÁP ĐANG MỞ: ${esc(g.title)}</b>${g.formula?`<p class="sm" style="margin-top:4px"><code>${esc(g.formula)}</code></p>`:''}<p class="sm" style="margin-top:4px">${esc(String(tip).slice(0,220))}</p><p class="sm mut" style="margin-top:4px">Mẹo nhớ: làm ngay 5 câu trắc nghiệm bên dưới bài học — các câu sai sẽ tự vào Ngân hàng ôn tập.</p><div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
     }
   }
   if(route==='listening'||route==='reading'){
@@ -376,7 +467,7 @@ function buildContextReply(low){
     return {mood:'excited',html:`<b>TỪ ĐANG XEM: ${esc(w.word)}</b> ${w.pos?`<span class="sm mut">(${esc(w.pos)})</span>`:''}<p class="sm" style="margin-top:4px">Nghĩa: <b>${esc(w.meaning_vi||w.vi||'')}</b></p>${ex?`<p class="sm mut" style="margin-top:4px">Ví dụ: <i>“${esc(ex)}”</i></p>`:''}<p class="sm" style="margin-top:4px">Mẹo ghi nhớ: đặt 1 câu ngắn gắn với bối cảnh văn phòng hoặc bấm <b>+ Ôn tập</b> để SRS nhắc lại đúng hạn.</p><div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
   }
   if(/câu này|giải thích|tại sao|đáp án|bài này|từ này|ghi nhớ/.test(low)){
-    return {mood:'curious',html:`Bạn hãy mở một <b>câu hỏi Thi thử (sau khi nộp)</b>, <b>bài Ngữ pháp</b> hoặc <b>một từ trong Từ điển</b> rồi hỏi lại “Giải thích bài/câu này”, mình sẽ phân tích đúng nội dung bạn đang xem!<div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+    return {mood:'curious',html:`Bạn hãy mở một <b>câu hỏi Thi thử (sau khi nộp)</b>, <b>bài Ngữ pháp</b>, <b>Flashcards</b>, <b>Ôn tập</b> hoặc <b>một từ trong Từ điển</b> rồi hỏi lại “Giải thích bài/câu này”, mình sẽ phân tích đúng nội dung bạn đang xem!<div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
   }
   return null;
 }
@@ -386,11 +477,23 @@ async function resolveCompanionReply(t){
   if(/bạn là ai|ai (tạo|làm ra|phát triển)|tác giả|who (are you|made)/i.test(t)){
     return {mood:'proud',html:'Mình là Robot Buddy của TOEIC Dictionary &amp; Workspace, do <b>Vũ Nguyễn Hoàng Phúc</b> phát triển.'};
   }
+  if(/ngữ pháp yếu|điểm yếu|yếu nhất|lỗ hổng|phân tích lỗi/i.test(low)){
+    const weak=getWeakTopicsSummary(ctx.progress);
+    const wg=weak.weakGrammarTopics.slice(0,3);
+    const ww=weak.weakWords.length;
+    if(!wg.length&&!ww){
+      return {mood:'curious',html:`Hiện tại chưa ghi nhận chủ điểm Ngữ pháp hay từ vựng bị sai nhiều! Hãy làm bài Ngữ pháp, Flashcards hoặc Thi thử để mình phân tích điểm yếu chính xác hơn.<div class="row" style="margin-top:8px"><a class="btn sm" href="#/grammar" data-a="link">Mở Ngữ pháp</a><button class="btn sm" data-a="topics">← Chủ đề khác</button></div>`};
+    }
+    const wgHtml=wg.length?`<ul class="report-list">${wg.map(g=>`<li><b>${esc(g.title)}</b> (${g.wrong} sai / ${g.right} đúng)</li>`).join('')}</ul>`:'<p class="sm mut">Chưa có lỗi ngữ pháp nổi bật.</p>';
+    return {mood:'determined',html:`<b>BUDDY – PHÂN TÍCH ĐIỂM YẾU</b>${wgHtml}<p class="sm" style="margin-top:6px">Từ vựng cần củng cố (dễ sai/mới): <b>${ww}</b> từ.</p><div class="row" style="margin-top:8px">${wg[0]?`<button class="btn sm p" data-a="opengram" data-arg="${esc(wg[0].id)}">Mở bài ${esc(wg[0].title)}</button>`:''}<button class="btn sm" data-a="focusreview" data-arg="${esc(wg[0]?.id||'')}">Ôn câu yếu ngay</button><button class="btn sm" data-a="topics">← Chủ đề khác</button></div>`};
+  }
   if(/báo cáo|tiến độ|thống kê|tổng kết/i.test(low)){
     const r=buildBuddyReportData(ctx.progress,ctx.stats,getSessions());
     const strong=r.strengths[0]||'Chưa đủ dữ liệu để đánh giá';
     const imp=r.improvements[0]||'Chưa phát hiện điểm nghẽn lớn';
-    return {mood:'proud',html:`<b>BUDDY – BÁO CÁO NHANH</b><br>• Từ vựng: <b>${r.s.total}</b> từ (${r.s.due} đến hạn)<br>• 7 ngày qua: <b>${r.weekMinutes} phút</b> · Huy hiệu: <b>${r.bd.unlocked}/${r.bd.total}</b><br>• Điểm tốt: ${esc(strong)}<br>• Cần chú ý: ${esc(imp)}<br>• Gợi ý: ${esc(r.nextSuggestion.text)}<div class="row" style="margin-top:8px"><a class="btn sm p" href="#/buddy" data-a="link">Xem báo cáo đầy đủ</a><button class="btn sm" data-a="topics">← Chủ đề khác</button></div>`};
+    const rbAcc=r.weakSum.totals.accuracyPct!==null?`${r.weakSum.totals.accuracyPct}%`:'—';
+    const rbRec=r.weakSum.totals.wrong>0?`${r.weakSum.totals.recoveryPct}%`:'—';
+    return {mood:'proud',html:`<b>BUDDY – BÁO CÁO NHANH</b><br>• Từ vựng: <b>${r.s.total}</b> từ (${r.s.due} đến hạn)<br>• Ngân hàng ôn tập: <b>${r.rbStats.total}</b> mục · Chính xác: <b>${rbAcc}</b> · Phục hồi sai: <b>${rbRec}</b><br>• 7 ngày qua: <b>${r.weekMinutes} phút</b> · Huy hiệu: <b>${r.bd.unlocked}/${r.bd.total}</b><br>• Điểm tốt: ${esc(strong)}<br>• Cần chú ý: ${esc(imp)}<div class="row" style="margin-top:8px"><a class="btn sm p" href="#/buddy" data-a="link">Xem báo cáo đầy đủ</a><button class="btn sm" data-a="topics">← Chủ đề khác</button></div>`};
   }
   if(/câu này|giải thích|tại sao|đáp án|bài này|từ này|ghi nhớ|đang xem|hiện tại/i.test(low)){
     const ctxReply=buildContextReply(low);
@@ -405,18 +508,21 @@ async function resolveCompanionReply(t){
   }
   if(/kế hoạch|plan|10 phút|hôm nay học gì|lộ trình/i.test(low)){
     const minsLeft=Math.max(0,20-(s.todayMinutes||0));
-    const step1=dueIds.length?`2 phút ôn <b>${Math.min(10,dueIds.length)} từ đến hạn</b>`:'2 phút lướt <b>10 thẻ Flashcards</b>';
-    return {mood:'determined',html:`<b>ROBOT BUDDY</b><br>Chào ${esc(greetName())}! Gợi ý 10 phút cho bạn:<br>• ${step1}<br>• 5 phút làm <b>1 bài Nghe/Đọc ngắn</b><br>• 3 phút xem lại giải thích các câu dễ nhầm${minsLeft?`<br><span class="sm mut">Mục tiêu hôm nay còn ${minsLeft} phút nữa!</span>`:`<br><span class="sm" style="color:var(--ok)">Bạn đã đạt mục tiêu 20 phút hôm nay!</span>`}<div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+    const weak=getWeakTopicsSummary(ctx.progress);
+    const step1=dueIds.length?`3 phút ôn tổng hợp <b>${Math.min(10,dueIds.length)} mục đến hạn/sai</b>`:'3 phút học <b>10 thẻ Flashcards + bài kiểm tra ghi nhớ</b>';
+    const step2=weak.weakGrammarTopics[0]?`4 phút sửa bài Ngữ pháp yếu <b>“${esc(weak.weakGrammarTopics[0].title)}”</b>`:'4 phút làm <b>1 bài Nghe/Đọc ngắn</b>';
+    return {mood:'determined',html:`<b>ROBOT BUDDY</b><br>Chào ${esc(greetName())}! Gợi ý 10 phút cho bạn:<br>• ${step1}<br>• ${step2}<br>• 3 phút xem lại giải thích các câu sai${minsLeft?`<br><span class="sm mut">Mục tiêu hôm nay còn ${minsLeft} phút nữa!</span>`:`<br><span class="sm" style="color:var(--ok)">Bạn đã đạt mục tiêu 20 phút hôm nay!</span>`}<div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
   }
   if(/ôn từ|từ vựng|vocab|flash/i.test(low)){
-    const hasDue=dueIds.length>0;
-    return {mood:'curious',html:`<b>ROBOT BUDDY</b><br>${hasDue?`Bạn đang có <b>${dueIds.length} từ đến hạn ôn</b>. Hãy thử đặt 1 câu công sở với từ đầu tiên bạn gặp trong Ôn tập nhé!`:`Bạn đã học <b>${s.learned||0}</b> từ (${s.mastered||0} từ thành thạo). Thử lấy từ “<b>schedule</b>” (lịch trình): <i>“We need to update the meeting schedule.”</i>`}<div class="row" style="margin-top:8px"><a class="btn sm" href="#/${hasDue?'review':'flashcards'}" data-a="link">${hasDue?'Mở Ôn tập':'Học 10 thẻ mới'}</a><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+    const weak=getWeakTopicsSummary(ctx.progress);
+    const hasDue=dueIds.length>0||questionReviewStats().due>0;
+    return {mood:'curious',html:`<b>ROBOT BUDDY</b><br>${hasDue?`Bạn đang có <b>${dueIds.length} từ đến hạn</b> và <b>${weak.weakWords.length} từ hay nhầm</b>. Ôn tập tổng hợp sẽ tự động trộn trắc nghiệm &amp; điền chữ cái để kiểm tra trí nhớ thực!`:`Bạn đã học <b>${s.learned||0}</b> từ (${s.mastered||0} từ thành thạo). Học phiên 10 thẻ Flashcards ngay — cuối phiên có bài test 10 câu kiểm tra ghi nhớ.`}<div class="row" style="margin-top:8px"><a class="btn sm p" href="#/${hasDue?'review':'flashcards'}" data-a="link">${hasDue?'Mở Ôn tập tổng hợp':'Học 10 thẻ mới'}</a><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
   }
   if(/thi thử|mock|điểm|sai|buồn|nản|khó/i.test(low)){
     const last=ctx.progress?.mockHistory?.[0];
     const mood=/buồn|nản|khó|sai/i.test(low)?'empathetic':'determined';
     const msg=last?`Lần thi gần nhất bạn đạt <b>${last.good}/${last.total}</b>. `:'';
-    return {mood,html:`<b>ROBOT BUDDY</b><br>${msg}Nếu thấy hơi khó, mình chia nhỏ từng bước nhé: làm 20 câu Part 5 trước rồi xem kỹ bảng đồ câu xanh/đỏ và giải thích.<div class="row" style="margin-top:8px"><a class="btn sm" href="#/mocktest" data-a="link">Mở Thi thử</a><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+    return {mood,html:`<b>ROBOT BUDDY</b><br>${msg}Các câu trả lời sai trong Thi thử đã được đưa vào <b>Ôn tập tổng hợp</b> để nhắc lại ngắt quãng. Bạn có thể làm 20 câu Part 5 hoặc vào Ôn tập để sửa dứt điểm từng lỗi!<div class="row" style="margin-top:8px"><a class="btn sm" href="#/review" data-a="link">Ôn lại câu sai</a><a class="btn sm" href="#/mocktest" data-a="link">Mở Thi thử</a><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
   }
   const faqHit=(rLib?.faq||[]).find(f=>(f.keywords||[]).some(kw=>low.includes(String(kw).toLowerCase())));
   if(faqHit){
@@ -424,7 +530,7 @@ async function resolveCompanionReply(t){
   }
   const fallbackCtx=buildContextReply(low);
   if(fallbackCtx)return fallbackCtx;
-  return {mood:'curious',html:`Mình chưa có kịch bản sâu cho câu này, nhưng bạn có thể hỏi về <b>giải thích câu/bài đang xem</b>, <b>báo cáo học tập</b>, <b>kế hoạch 10 phút</b>, <b>luyện nói</b>, <b>ôn từ vựng</b>, <b>thi thử</b> — hoặc mở Google AI:<div class="row" style="margin-top:8px"><button class="btn sm" data-a="ai_handoff">✨ Hỏi Google AI</button><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
+  return {mood:'curious',html:`Mình chưa có kịch bản sâu cho câu này, nhưng bạn có thể hỏi về <b>điểm yếu ngữ pháp</b>, <b>giải thích câu/bài đang xem</b>, <b>báo cáo học tập</b>, <b>kế hoạch 10 phút</b>, <b>ôn từ vựng</b>, <b>thi thử</b> — hoặc mở Google AI:<div class="row" style="margin-top:8px"><button class="btn sm" data-a="ai_handoff">✨ Hỏi Google AI</button><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
 }
 
 export function initBuddy(){
@@ -438,12 +544,12 @@ export function initBuddy(){
   const quickButtons=[
     {label:'Giải thích bài/câu đang xem',q:'Giải thích bài đang xem'},
     {label:'Buddy – Báo cáo học tập',q:'Báo cáo học tập'},
-    {label:'Lên kế hoạch 10 phút',q:'Lên kế hoạch 10 phút'},
+    {label:'Phân tích điểm yếu ngữ pháp',q:'Ngữ pháp yếu'},
     {label:'Ôn từ vựng hôm nay',q:'Ôn từ vựng hôm nay'}
   ];
   const renderHome=()=>{
     conv.innerHTML=`<div class="sm mut" style="text-align:center;font-weight:700;font-size:.7rem;letter-spacing:.06em">HÔM NAY</div>`;
-    add(`<b>Chào ${esc(greetName())}! Mình là Buddy.</b><p class="sm" style="margin-top:4px">Bạn muốn xem báo cáo học tập, giải thích bài đang xem, ôn từ vựng hay lên lịch học?</p><div class="sm mut" style="margin-top:10px;font-weight:700;font-size:.7rem;letter-spacing:.06em">BẮT ĐẦU NHANH</div><div class="buddy-quick">${quickButtons.map(x=>`<button type="button" class="buddy-qbtn" data-q="${esc(x.q)}"><span>${esc(x.label)}</span><span>→</span></button>`).join('')}</div>`);
+    add(`<b>Chào ${esc(greetName())}! Mình là Buddy.</b><p class="sm" style="margin-top:4px">Bạn muốn xem báo cáo học tập, phân tích điểm yếu, giải thích bài đang xem hay ôn tập?</p><div class="sm mut" style="margin-top:10px;font-weight:700;font-size:.7rem;letter-spacing:.06em">BẮT ĐẦU NHANH</div><div class="buddy-quick">${quickButtons.map(x=>`<button type="button" class="buddy-qbtn" data-q="${esc(x.q)}"><span>${esc(x.label)}</span><span>→</span></button>`).join('')}</div>`);
   };
   renderHome();
   robotLibrary().then(lib=>{rLib=lib}).catch(()=>{});
@@ -488,6 +594,8 @@ export function initBuddy(){
     if(a==='close')shut();
     else if(a==='link')shut(false);
     else if(a==='topics')renderHome();
+    else if(a==='opengram'){shut(false);grammarFocusLesson(b.dataset.arg)}
+    else if(a==='focusreview'){shut(false);reviewStartWithFocus(b.dataset.arg?{focusTopic:b.dataset.arg}:{})}
     else if(a==='ai_handoff')openGoogleAiHandoff(lastQ?`Tôi đang học TOEIC và muốn hỏi: ${lastQ}`:buildAiPrompt('general'));
   });
   chat.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();shut()}});
@@ -497,7 +605,9 @@ export function initBuddy(){
   setTimeout(()=>{
     if(isMockExamLocked()||ctx.cur==='welcome'||!isBubbleViewportAllowed())return;
     const due=(ctx.stats?.due)||0;
-    if(due>0)showBuddyTip(`Chào ${greetName()}!`,`Bạn có ${due} từ đến hạn ôn tập hôm nay. Làm nhanh 1 lượt nhé!`,'Ôn từ vựng hôm nay','Ôn từ vựng hôm nay','happy');
+    const qDue=questionReviewStats().due||0;
+    const totDue=due+qDue;
+    if(totDue>0)showBuddyTip(`Chào ${greetName()}!`,`Bạn có ${totDue} mục (${due} từ · ${qDue} câu) đến hạn ôn tập hôm nay.`,'Ôn từ vựng hôm nay','Ôn từ vựng hôm nay','happy');
   },1800);
 }
 
@@ -512,8 +622,8 @@ export function renderBuddySpecsAccordion(){
     {id:'empathetic',label:'Empathetic (Đồng cảm)',alias:'—',trigger:'Trả lời sai 1–2 câu, hoàn thành Nghe/Đọc < 40%, hoặc hỏi khi nản/sai trong Thi thử.',status:'Hoạt động'},
     {id:'sad',label:'Sad (Buồn / Động viên)',alias:'—',trigger:'Trả lời sai liên tiếp ≥ 3 câu (wrongStreak ≥ 3) hoặc nộp Thi thử < 45%.',status:'Hoạt động (hiển thị sau khi mock_submit mở khóa Thi thử)'},
     {id:'playfully_grumpy',label:'Playfully Grumpy (Hờn nhẹ)',alias:'—',trigger:'Người học không tương tác ≥ 110 giây (startIdleMonitor).',status:'Hoạt động (chỉ đánh dấu đã nhắc khi bubble thực sự hiển thị)'},
-    {id:'determined',label:'Determined (Quyết tâm)',alias:'—',trigger:'Bắt đầu Thi thử (mock_start), hoàn thành Nghe/Đọc 40–69%, nộp Thi thử 45–74%, kế hoạch 10 phút.',status:'Hoạt động (khóa FAB khi đang thi; mở khóa sau khi nộp)'},
-    {id:'proud',label:'Proud (Tự hào)',alias:'responding',trigger:'Hoàn thành Flashcards/Ôn tập/Ngữ pháp, Nghe/Đọc ≥ 70%, nộp Thi thử ≥ 75%, hỏi tác giả/báo cáo/FAQ.',status:'Hoạt động'}
+    {id:'determined',label:'Determined (Quyết tâm)',alias:'—',trigger:'Bắt đầu Thi thử (mock_start), hoàn thành Nghe/Đọc 40–69%, nộp Thi thử 45–74%, phát hiện điểm yếu ngữ pháp.',status:'Hoạt động (khóa FAB khi đang thi; mở khóa sau khi nộp)'},
+    {id:'proud',label:'Proud (Tự hào)',alias:'responding',trigger:'Hoàn thành Flashcards/Ôn tập/Ngữ pháp, phục hồi câu sai, thành thạo từ, Nghe/Đọc ≥ 70%, nộp Thi thử ≥ 75%.',status:'Hoạt động'}
   ];
   const animations=[
     {name:'wave (.fab .arm)',detail:'Vẫy tay nhịp 2,4s lặp vô hạn khi FAB hiển thị; tự tắt khi .fab.exam-locked.'},
@@ -531,10 +641,16 @@ export function renderBuddySpecsAccordion(){
   const events=[
     {ev:'right',cond:'Đúng câu hỏi: ≥3 câu liên tiếp đổi mặt laughing + bubble; <3 câu đổi mặt happy.',status:'Hoạt động'},
     {ev:'wrong',cond:'Sai câu hỏi: ≥3 câu liên tiếp đổi mặt sad + bubble giải thích; <3 câu đổi mặt empathetic + bubble.',status:'Hoạt động'},
-    {ev:'curious',cond:'Chọn mức Hơi nhớ (1) trong Ôn tập SRS; đổi biểu cảm FAB sang curious (không bật bubble).',status:'Hoạt động'},
+    {ev:'curious',cond:'Chuyển sang bước kiểm tra hoặc chọn mức Hơi nhớ; đổi biểu cảm FAB sang curious (không bật bubble).',status:'Hoạt động'},
     {ev:'flash_start',cond:'Bắt đầu phiên 10 thẻ Flashcards; reset chuỗi đúng/sai, đổi mặt excited + bubble.',status:'Hoạt động'},
-    {ev:'flash_done',cond:'Hoàn thành phiên Flashcards; đổi mặt proud + bubble nút xem báo cáo.',status:'Hoạt động'},
-    {ev:'review_done',cond:'Hoàn thành lượt Ôn tập SRS; đổi mặt proud + bubble nút xem báo cáo.',status:'Hoạt động'},
+    {ev:'flash_done',cond:'Hoàn thành phiên 10 thẻ + kiểm tra ghi nhớ; đổi mặt proud + bubble nút xem báo cáo.',status:'Hoạt động'},
+    {ev:'review_done',cond:'Hoàn thành lượt Ôn tập tổng hợp; đổi mặt proud + bubble nút xem báo cáo.',status:'Hoạt động'},
+    {ev:'review_answered',cond:'Trả lời trong bài kiểm tra Flashcards hoặc Ôn tập tổng hợp (tăng chuỗi đúng hoặc chuyển sang review_wrong nếu sai).',status:'Hoạt động'},
+    {ev:'review_wrong',cond:'Trả lời sai trong phiên ôn/kiểm tra; nhắc nhở mục sai sẽ quay lại cho đến khi làm đúng (empathetic / sad).',status:'Hoạt động'},
+    {ev:'review_recovered',cond:'Làm lại và sửa đúng mục từng sai; chúc mừng phục hồi thành công (proud).',status:'Hoạt động'},
+    {ev:'review_session_completed',cond:'Hoàn tất tổng kết phiên kiểm tra 10 từ hoặc Ôn tập tổng hợp; thông báo số câu đúng lần 1 & phục hồi.',status:'Hoạt động'},
+    {ev:'vocab_mastered',cond:'Từ vựng đạt box thành thạo (≥ 5); ghi nhận và thông báo giữ lịch ôn ngẫu nhiên chống quên.',status:'Hoạt động'},
+    {ev:'grammar_weakness_detected',cond:'Phát hiện bài Ngữ pháp có câu sai hoặc tỷ lệ thấp; nhắc mở lại bài & ôn tập (determined).',status:'Hoạt động'},
     {ev:'listening_play',cond:'Phát hoặc tiếp tục audio Listening; đổi FAB sang biểu cảm listening.',status:'Hoạt động'},
     {ev:'listening_stop',cond:'Dừng, kết thúc tự nhiên, lỗi audio hoặc chuyển bài/tuyến; đưa FAB từ listening về happy.',status:'Hoạt động'},
     {ev:'listening_done',cond:'Nộp bài Nghe; đổi biểu cảm + bubble theo tỷ lệ đúng (proud / determined / empathetic).',status:'Hoạt động'},
@@ -547,7 +663,7 @@ export function renderBuddySpecsAccordion(){
   const quickBtns=[
     'Giải thích bài/câu đang xem',
     'Buddy – Báo cáo học tập',
-    'Lên kế hoạch 10 phút',
+    'Phân tích điểm yếu ngữ pháp',
     'Ôn từ vựng hôm nay'
   ];
   return `<details class="card buddy-acc">
@@ -556,7 +672,7 @@ export function renderBuddySpecsAccordion(){
         <div class="row" style="gap:8px;flex-wrap:wrap;align-items:center">
           <h3 style="margin:0">Robot Buddy 2.0 – Biểu cảm, hiệu ứng và tương tác</h3>
         </div>
-        <p class="sm mut" style="margin:0">Khám phá các biểu cảm, hiệu ứng, trạng thái và cách Robot Buddy tương tác trong quá trình học TOEIC.</p>
+        <p class="sm mut" style="margin:0">Khám phá các biểu cảm, hiệu ứng, trạng thái và cách Robot Buddy phân tích điểm yếu từ dữ liệu học tập thật.</p>
         <div class="chips" style="margin-top:4px">
           <span class="badge">${expressions.length} biểu cảm</span>
           <span class="badge">${animations.length} animation chính</span>
@@ -596,10 +712,10 @@ export function renderBuddySpecsAccordion(){
           <ul class="report-list">${quickBtns.map(q=>`<li>${esc(q)}</li>`).join('')}</ul>
         </div>
         <div class="card tint stack" style="gap:6px">
-          <h4>6. Các tương tác hội thoại</h4>
+          <h4>6. Tương tác &amp; Trí tuệ học tập (Learning Intelligence)</h4>
           <ul class="report-list">
-            <li><b>Theo ngữ cảnh đang mở:</b> Thi thử (đang khóa hoặc giải thích sau nộp), Ngữ pháp, Nghe, Đọc, Từ đang xem ở Từ điển.</li>
-            <li><b>Theo từ khóa câu hỏi:</b> Tác giả, báo cáo tiến độ, luyện nói, kế hoạch 10 phút, ôn từ vựng, thi thử, cùng kho FAQ (<code>robot-library.json</code>).</li>
+            <li><b>Theo ngữ cảnh đang mở:</b> Thi thử (đang khóa hoặc giải thích sau nộp), Flashcards (gợi ý không lộ đáp án trước khi trả lời), Ôn tập, Ngữ pháp, Nghe, Đọc, Từ đang xem ở Từ điển.</li>
+            <li><b>Phân tích điểm yếu thật:</b> Đọc trực tiếp <code>questionReviewBank</code>, <code>progress.words</code>, <code>grammarScore</code> để chỉ ra chủ điểm ngữ pháp yếu, từ hay quên, xu hướng phục hồi và nút nhảy thẳng tới bài yếu.</li>
             <li><b>Chuyển tiếp mở rộng:</b> Nút <i>✨ Hỏi sâu hơn</i> / <i>✨ Hỏi Google AI</i> khi cần trợ giúp ngoài kịch bản.</li>
           </ul>
         </div>
@@ -608,7 +724,7 @@ export function renderBuddySpecsAccordion(){
         <div class="card tint stack" style="gap:6px">
           <h4>7. Điều kiện tự động xuất hiện và nhắc học</h4>
           <ul class="report-list">
-            <li><b>Khi khởi tạo (sau 1,8 giây):</b> Tự hiện bubble nhắc ôn tập nếu có từ đến hạn (<code>due &gt; 0</code>) và màn hình đủ rộng.</li>
+            <li><b>Khi khởi tạo (sau 1,8 giây):</b> Tự hiện bubble nhắc ôn tập nếu có mục đến hạn và màn hình đủ rộng.</li>
             <li><b>Theo dõi nhàn rỗi (110 giây):</b> Kiểm tra mỗi 15 giây; chỉ đánh dấu đã nhắc khi bubble thực sự hiển thị (không đè nội dung, màn hình ≥600×520px).</li>
           </ul>
         </div>

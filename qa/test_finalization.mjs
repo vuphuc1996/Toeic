@@ -205,13 +205,18 @@ async function main() {
       await pg.waitForTimeout(80);
       await pg.goto(baseUrl + '#/review');
       await pg.waitForSelector('[data-act=rstart]');
-      await pg.click('[data-act=rstart]');
-      await pg.waitForSelector('[data-act=rrev]');
-      await pg.click('[data-act=rrev]');
-      await pg.waitForSelector('[data-act=rnext]');
+      await pg.click('[data-act=rstart][data-arg="all"]');
+      await pg.waitForSelector('[data-act=rquizans],[data-act=rfillsub]');
       const revTxt = await pg.innerText('#main');
-      assert(revTxt.includes('lùi bậc') && revTxt.includes('giữ bậc hiện tại') && revTxt.includes('giãn ngày ôn'), 'Review SRS explanation text missing');
-      await pg.click('[data-act=rnext][data-arg="2"]');
+      assert(revTxt.includes('lùi bậc') && revTxt.includes('tăng bậc') && revTxt.includes('giãn ngày ôn'), 'Review SRS rules explanation text missing');
+      if (await pg.locator('[data-act=rquizans]').count()) {
+        await pg.click('[data-act=rquizans] >> nth=0');
+      } else {
+        await pg.fill('[data-in=rfill]', 'abandon');
+        await pg.click('[data-act=rfillsub]');
+      }
+      await pg.waitForSelector('[data-rv-feedback]');
+      await pg.click('[data-act=rcont]');
       await pg.waitForTimeout(80);
 
       // Data Dashboard 26-shard live verification

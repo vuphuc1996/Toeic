@@ -1,6 +1,6 @@
 # QA Report (Node Playwright)
 
-- Server port: 60249
+- Server port: 52812
 - Viewports checked: 15
 - Routes per viewport: 16
 
