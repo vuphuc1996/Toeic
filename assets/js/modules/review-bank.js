@@ -1,6 +1,7 @@
 // Unified cross-content question & vocabulary spaced review bank.
 // Persisted inside the existing IndexedDB-backed sessions store ('questionReviewBank').
 import {getSession,setSession} from './sessions.js';
+import {summarizeVocabProgress} from '../data/progress.js';
 
 const BANK_KEY='questionReviewBank';
 const DAY=86400000;
@@ -95,8 +96,9 @@ export function recordQuestionReview(key, snapshot, correct, meta={}){
   if(isVocabReviewItem(id,snapshot)){
     const wid=String(snapshot?.wordId||snapshot?.sourceId||id.replace(/^vocab:/,'')).trim()||id;
     const prevT=bank.vocabTelemetry[wid];
-    const vt=prevT||{wordId:wid,seen:0,right:0,wrong:0,recovered:0,firstAttemptRight:0,firstAttemptWrong:0,independentRight:0,assistedRight:0,firstAttemptAssisted:0,last:0,lastResult:null,wrongInCurrentRun:false};
+    const vt=prevT||{wordId:wid,seen:0,right:0,wrong:0,recovered:0,firstAttemptRight:0,firstAttemptWrong:0,independentRight:0,assistedRight:0,firstAttemptAssisted:0,shakyRight:0,last:0,lastResult:null,wrongInCurrentRun:false};
     const wasWrongRun=!!vt.wrongInCurrentRun;
+    const isRecovered=!!(wasWrongRun||meta.recovered);
     const isFirstAttempt=meta.firstAttempt!==undefined?!!meta.firstAttempt:!wasWrongRun;
     const hintUsed=!!meta.hintUsed;
     vt.seen=(Number(vt.seen)||0)+1;
@@ -109,16 +111,18 @@ export function recordQuestionReview(key, snapshot, correct, meta={}){
     bank.totals.attempts=(Number(bank.totals.attempts)||0)+1;
     if(correct){
       vt.right=(Number(vt.right)||0)+1;
-      if(hintUsed){
-        vt.assistedRight=(Number(vt.assistedRight)||0)+1;
-        if(!wasWrongRun&&isFirstAttempt)vt.firstAttemptAssisted=(Number(vt.firstAttemptAssisted)||0)+1;
-      }else{
-        vt.independentRight=(Number(vt.independentRight)||0)+1;
-        if(!wasWrongRun&&isFirstAttempt)vt.firstAttemptRight=(Number(vt.firstAttemptRight)||0)+1;
-      }
-      if(wasWrongRun){
+      if(isRecovered){
         vt.recovered=(Number(vt.recovered)||0)+1;
         bank.totals.recovered=(Number(bank.totals.recovered)||0)+1;
+        if(hintUsed)vt.assistedRight=(Number(vt.assistedRight)||0)+1;
+      }else if(hintUsed){
+        vt.assistedRight=(Number(vt.assistedRight)||0)+1;
+        if(isFirstAttempt)vt.firstAttemptAssisted=(Number(vt.firstAttemptAssisted)||0)+1;
+      }else if(Number(meta.quality)===1){
+        vt.shakyRight=(Number(vt.shakyRight)||0)+1;
+      }else{
+        vt.independentRight=(Number(vt.independentRight)||0)+1;
+        if(isFirstAttempt)vt.firstAttemptRight=(Number(vt.firstAttemptRight)||0)+1;
       }
       vt.wrongInCurrentRun=false;
       bank.totals.correct=(Number(bank.totals.correct)||0)+1;
@@ -133,7 +137,7 @@ export function recordQuestionReview(key, snapshot, correct, meta={}){
     bank.history.unshift({
       id:`vocab:${wid}`,
       correct:!!correct,
-      recovered:!!(correct&&wasWrongRun),
+      recovered:!!(correct&&isRecovered),
       firstAttempt:isFirstAttempt,
       hintUsed,
       at:now,
@@ -531,16 +535,7 @@ export function getWeakTopicsSummary(progress={}){
     .map(([id,w])=>({id,box:w.box||0,wrong:w.wrong||0,right:w.right||0,seen:w.seen||0,due:w.due||0,lastResult:w.lastResult??null}))
     .sort((a,b)=>(b.wrong-a.wrong)||(a.box-b.box)||(a.right-b.right));
 
-  const viewedOnlyCount=wordEntries.filter(([,w])=>(w.seen||0)>0&&!(w.right||0)&&!(w.wrong||0)).length;
-  const testedCount=wordEntries.filter(([,w])=>(w.right||0)+(w.wrong||0)>0).length;
-  const independentCount=wordEntries.filter(([,w])=>{
-    const indep=Number(w.independentRight)||0;
-    const assist=Number(w.assistedRight)||0;
-    if(indep>0)return true;
-    return (Number(w.right)||0)>assist&&w.lastResult!==0;
-  }).length;
-  const assistedCount=wordEntries.filter(([,w])=>(Number(w.assistedRight)||0)>0&&(Number(w.independentRight)||0)===0).length;
-  const masteredCount=wordEntries.filter(([,w])=>(w.box||0)>=5&&w.lastResult!==0).length;
+  const vocabBreakdown=summarizeVocabProgress(progress?.words);
 
   const recentWrong=recentHist.filter(h=>!h.correct).length;
   const recentRecovered=recentHist.filter(h=>h.recovered).length;
@@ -565,15 +560,7 @@ export function getWeakTopicsSummary(progress={}){
       completedLessons:Object.keys(progress?.grammar||{}).length,
       partialLessons:Object.keys(progress?.grammarPartial||{}).length
     },
-    vocabBreakdown:{
-      total:wordEntries.length,
-      viewedOnly:viewedOnlyCount,
-      tested:testedCount,
-      independent:independentCount,
-      assisted:assistedCount,
-      mastered:masteredCount,
-      weak:weakWords.length
-    },
+    vocabBreakdown,
     totals:{
       attempts:totalAttempts,
       right:totalRight,

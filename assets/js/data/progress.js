@@ -35,27 +35,48 @@ function normalizeProgress(p){
 export async function loadProgress(){try{return normalizeProgress(await idb.get(PKEY))}catch(e){console.warn('progress load failed',e);return emptyProgress()}}
 export async function writeProgress(p){p.savedAt=Date.now();await idb.set(PKEY,p);return p}
 export function recordAnswer(p,wordId,quality,meta={}){
-  // quality: 0 forgotten, 1 shaky, 2 known
-  const w=p.words[wordId]||{box:0,seen:0,right:0,wrong:0,last:0,due:0};
+  // quality: 0 forgotten/wrong, 1 shaky/assisted/recovered, 2 known independently
+  const prev=p.words[wordId];
+  const w=prev?{...prev}:{box:0,seen:0,right:0,wrong:0,last:0,due:0};
   const hintUsed=!!meta?.hintUsed;
-  const effQuality=hintUsed&&quality>0?1:quality;
-  w.seen=(Number(w.seen)||0)+1;w.last=Date.now();
+  const isRecovered=!!meta?.recovered;
+  const effQuality=(hintUsed||isRecovered)&&quality>0?1:quality;
+  w.seen=(Number(w.seen)||0)+1;
+  w.last=Date.now();
   w.lastResult=effQuality===0?0:1;
+  w.lastQuality=effQuality;
   w.lastHintUsed=hintUsed;
+  w.lastRecovered=effQuality>0&&isRecovered;
+  w.classificationVersion=2;
+
   if(effQuality===0){
     w.wrong=(Number(w.wrong)||0)+1;
     w.box=Math.max(0,(Number(w.box)||0)-1);
+    w.lastRecovered=false;
+    w.lastClassification='wrong';
   }else{
     w.right=(Number(w.right)||0)+1;
-    if(hintUsed){
+    if(isRecovered&&hintUsed){
+      w.recoveredCount=(Number(w.recoveredCount)||0)+1;
       w.assistedRight=(Number(w.assistedRight)||0)+1;
       w.box=Math.max(0,Math.min(6,(Number(w.box)||0)));
+      w.lastClassification='recovered_assisted';
+    }else if(isRecovered){
+      w.recoveredCount=(Number(w.recoveredCount)||0)+1;
+      w.box=Math.max(0,Math.min(6,(Number(w.box)||0)));
+      w.lastClassification='recovered';
+    }else if(hintUsed){
+      w.assistedRight=(Number(w.assistedRight)||0)+1;
+      w.box=Math.max(0,Math.min(6,(Number(w.box)||0)));
+      w.lastClassification='assisted';
     }else if(effQuality===2){
       w.box=Math.min(6,(Number(w.box)||0)+1);
       w.independentRight=(Number(w.independentRight)||0)+1;
+      w.lastClassification='independent';
     }else{
       w.box=Math.max(0,Math.min(6,(Number(w.box)||0)));
-      if(meta?.recovered)w.recoveredCount=(Number(w.recoveredCount)||0)+1;
+      w.shakyRight=(Number(w.shakyRight)||0)+1;
+      w.lastClassification='shaky';
     }
   }
   w.due=Date.now()+Math.max(1,BOX_DAYS[w.box]||1)*DAY;
@@ -66,22 +87,77 @@ export function markSeen(p,wordId){const w=p.words[wordId]||{box:0,seen:0,right:
 export function localDateKey(date=new Date()){const y=date.getFullYear(),m=String(date.getMonth()+1).padStart(2,'0'),d=String(date.getDate()).padStart(2,'0');return y+'-'+m+'-'+d}
 export function logMinutes(p,mins,dateKey){const k=dateKey||localDateKey();p.days[k]=(p.days[k]||0)+Math.max(0,Math.round(mins));return p.days[k]}
 export const dueList=p=>{const now=Date.now();return Object.entries(p?.words||{}).filter(([,w])=>(w.due||0)<=now).map(([id])=>id)};
-export function stats(p){
-  const all=Object.values(p?.words||{}),n=all.length;
-  const viewedOnly=all.filter(w=>(w.seen||0)>0&&!(w.right||0)&&!(w.wrong||0)).length;
-  const tested=all.filter(w=>(w.right||0)+(w.wrong||0)>0).length;
-  const weak=all.filter(w=>(w.wrong||0)>0&&((w.box||0)<5||w.lastResult===0)).length;
-  const developing=all.filter(w=>(w.box||0)>=2&&(w.box||0)<5).length;
-  const independent=all.filter(w=>{
+
+// Single source of truth for vocabulary SRS classification (unique-word counts; overlapping behavior buckets documented explicitly).
+export function summarizeVocabProgress(wordsMap={}){
+  const all=Object.values(wordsMap||{});
+  let viewedOnly=0,tested=0,independent=0,assisted=0,recovered=0,shaky=0,unclassifiedLegacy=0,weak=0,developing=0,learned=0,mastered=0;
+  let rightAttempts=0,wrongAttempts=0,independentAttempts=0,assistedAttempts=0,recoveredAttempts=0,shakyAttempts=0;
+
+  for(const w of all){
+    if(!w||typeof w!=='object')continue;
+    const seen=Number(w.seen)||0;
+    const right=Number(w.right)||0;
+    const wrong=Number(w.wrong)||0;
+    const box=Number(w.box)||0;
     const indep=Number(w.independentRight)||0;
     const assist=Number(w.assistedRight)||0;
-    if(indep>0)return true;
-    return (Number(w.right)||0)>assist&&w.lastResult!==0;
-  }).length;
-  const assisted=all.filter(w=>(Number(w.assistedRight)||0)>0&&(Number(w.independentRight)||0)===0).length;
-  const learned=all.filter(w=>w.box>=2).length,mastered=all.filter(w=>(w.box||0)>=5&&w.lastResult!==0).length;
+    const recov=Number(w.recoveredCount)||0;
+    const sh=Number(w.shakyRight)||0;
+
+    rightAttempts+=right;
+    wrongAttempts+=wrong;
+    independentAttempts+=indep;
+    assistedAttempts+=assist;
+    recoveredAttempts+=recov;
+    shakyAttempts+=sh;
+
+    if(seen>0&&right===0&&wrong===0)viewedOnly++;
+    if(right+wrong>0)tested++;
+    if(indep>0)independent++;
+    if(assist>0)assisted++;
+    if(recov>0)recovered++;
+    if(sh>0)shaky++;
+    if(right>0&&indep===0&&assist===0&&recov===0&&sh===0)unclassifiedLegacy++;
+    if(wrong>0&&(box<5||w.lastResult===0))weak++;
+    if(box>=2&&box<5)developing++;
+    if(box>=2)learned++;
+    if(box>=5&&w.lastResult!==0)mastered++;
+  }
+
+  return {
+    total:all.length,
+    viewedOnly,
+    tested,
+    independent,
+    assisted,
+    recovered,
+    shaky,
+    unclassifiedLegacy,
+    weak,
+    developing,
+    learned,
+    mastered,
+    attemptTotals:{
+      right:rightAttempts,
+      wrong:wrongAttempts,
+      independentRight:independentAttempts,
+      assistedRight:assistedAttempts,
+      recoveredCount:recoveredAttempts,
+      shakyRight:shakyAttempts
+    }
+  };
+}
+
+export function stats(p){
+  const vb=summarizeVocabProgress(p?.words);
   const today=localDateKey();
-  return {total:n,learned,mastered,viewedOnly,tested,independent,assisted,weak,developing,due:dueList(p||{words:{}}).length,todayMinutes:(p?.days||{})[today]||0,totals:(p?.totals)||{sessions:0,wordsSeen:0,reviews:0}};
+  return {
+    ...vb,
+    due:dueList(p||{words:{}}).length,
+    todayMinutes:(p?.days||{})[today]||0,
+    totals:(p?.totals)||{sessions:0,wordsSeen:0,reviews:0}
+  };
 }
 // --- Flashcards / Review word pools ---
 let letterIndex=null;
@@ -101,12 +177,11 @@ export async function vocabPool(){
 }
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 export async function flashcardsPool(p,opts={}){
-  // New-session words: least-recently-seen first, 10 max. Supports optional topic & cefr filter.
+  // New-session words: least-recently-seen first, up to 10. Respects topic & cefr filter without padding invalid/unrelated items.
   const all=await vocabPool(),prog=p?.words||{};
   let pool=all;
   if(opts.topic&&opts.topic!=='Tất cả')pool=pool.filter(w=>(w.topics||[]).includes(opts.topic));
   if(opts.cefr&&opts.cefr!=='Tất cả')pool=pool.filter(w=>w.cefr===opts.cefr);
-  if(pool.length<10)pool=all;
   const fresh=pool.filter(w=>!prog[w.id]).map(w=>w.id);
   const old=pool.filter(w=>prog[w.id]).sort((a,b)=>(prog[a.id].last||0)-(prog[b.id].last||0)).map(w=>w.id);
   return shuffle(fresh).concat(old).slice(0,10);

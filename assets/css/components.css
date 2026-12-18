@@ -374,3 +374,23 @@ dialog.drawer.closing{transform:translateX(-16px)}
  .fc-card-actions .btn{flex:1 1 100%}
 }
 
+/* Global Loading & Interaction Lock */
+.gl-overlay{position:fixed;z-index:24;top:calc(var(--hdr) + var(--safe-t));left:var(--sb);right:0;bottom:0;display:grid;place-items:center;padding:16px;background:rgba(243,246,252,.78);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);pointer-events:auto;box-sizing:border-box}
+.gl-card{display:flex;align-items:center;gap:14px;width:min(360px,calc(100vw - 32px));max-width:100%;padding:16px 18px;border-radius:16px;background:#fff;border:1px solid #d5e1f7;box-shadow:0 16px 40px -8px rgba(20,38,77,.18);color:var(--ink)}
+.gl-spinner{flex:none;width:28px;height:28px;border-radius:50%;border:3px solid #dce6fa;border-top-color:var(--blue);animation:spin .75s linear infinite}
+.gl-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.gl-msg{font-size:.95rem;font-weight:700;color:var(--navy);overflow-wrap:anywhere}
+.gl-detail{font-size:.8125rem;color:var(--mut);overflow-wrap:anywhere}
+.chip.busy{pointer-events:none;opacity:.85}.chip.busy::after{content:"";width:.85em;height:.85em;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite}
+.item.busy{pointer-events:none;opacity:.8}
+@media(max-width:599.98px){
+ .gl-overlay{left:0;bottom:calc(var(--nav-h) + var(--safe-b))}
+ .gl-card{padding:14px}
+}
+@media(prefers-reduced-motion:reduce){
+ .gl-spinner{animation:none;border-style:dashed;border-color:var(--blue)}
+ .btn.busy::after,.chip.busy::after{animation:none;border-style:dotted}
+}
+html[data-anim=off] .gl-spinner{animation:none;border-style:dashed;border-color:var(--blue)}
+html[data-anim=off] .btn.busy::after,html[data-anim=off] .chip.busy::after{animation:none;border-style:dotted}
+

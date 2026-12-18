@@ -12,6 +12,7 @@ import {getSession,setSession,states} from './sessions.js';
 import {recordQuestionReview,questionReviewKey,questionFingerprint} from './review-bank.js';
 import {getResolvedGrammarQuestions} from './grammar-overrides.js';
 import {ctx,redraw} from './screens.js';
+import {withLoading,nextToken,isLatestToken} from '../ui/loading.js';
 
 
 
@@ -125,13 +126,15 @@ function lessonStatus(doneMap, scoreMap, id, partialMap=null){
 /* ================= Roadmap — learning-path + PRE-A1 Foundation + Placement Diagnostic ================= */
 const R={tab:'tracks',level:'Tất cả',tracks:[],sel:null,ans:{},found:{sub:'alpha',idx:0,ans:{}},diag:null,diagAns:{},diagDone:false,ready:false,err:null};
 export async function roadmapLoad(){
+  const tok=nextToken('roadmap');
   R.ready=false;R.err=null;
   try{
     const files=['pre-a1-a1.json','b1-c1.json'];
     const tracks=[];
     for(const f of files){try{const j=await loadJSON('data/learning-path/'+f,true);tracks.push({id:f,title:j.title,desc:j.description,level:(j.track||''),lessons:j.lessons||[]})}catch(e){console.warn('track failed',f,e)}}
+    if(!isLatestToken('roadmap',tok))return;
     R.tracks=tracks;
-    if(!R.diag){try{R.diag=await placementDiagnostic()}catch{}}
+    if(!R.diag){try{const d=await placementDiagnostic();if(!isLatestToken('roadmap',tok))return;R.diag=d}catch{}}
     if(ctx.progress?.roadmapAns)R.ans={...ctx.progress.roadmapAns};
     if(ctx.progress?.roadmapSel)R.sel=ctx.progress.roadmapSel;
     if(ctx.progress?.placement){
@@ -140,7 +143,10 @@ export async function roadmapLoad(){
     }
     if(!R.tracks.length&&!R.diag){R.err='Không tải được dữ liệu lộ trình. Vui lòng kiểm tra kết nối và thử lại.';R.ready=false}
     else{R.ready=true}
-  }catch(e){R.err=String(e?.message||e);R.ready=false}
+  }catch(e){
+    if(!isLatestToken('roadmap',tok))return;
+    R.err=String(e?.message||e);R.ready=false;
+  }
 }
 const LV_OPTS=['Tất cả','PRE-A1','A1','A2','B1','B2','C1'];
 reg('roadmap',{title:'Lộ trình học',render:()=>{
@@ -336,12 +342,17 @@ function displayPerm(key, n){
 }
 
 export async function grammarLoad(){
+  const tok=nextToken('grammar');
   G.ready=false;G.err=null;
   try{
     const [ls,vs]=await Promise.all([grammarLessons(),G.verbs.length?Promise.resolve(G.verbs):irregularVerbs().catch(()=>[])]);
+    if(!isLatestToken('grammar',tok))return;
     G.lessons=ls;G.verbs=vs;
     cats=[...new Set(G.lessons.map(l=>l.category))];G.ready=true;
-  }catch(e){G.err=String(e?.message||e);G.ready=false}
+  }catch(e){
+    if(!isLatestToken('grammar',tok))return;
+    G.err=String(e?.message||e);G.ready=false;
+  }
 }
 reg('grammar',{title:'Ngữ pháp',render:()=>{
   if(G.err)return `${head('Ngữ pháp','Tìm bài học, xem công thức và ví dụ.')}${badData('Không tải được dữ liệu ngữ pháp.',G.err)}`;
@@ -585,9 +596,12 @@ function pairTranscriptTranslations(segs, trans){
   return segs.map((s,i)=>s.translation||s.vi||(i===segs.length-1?t:''));
 }
 export async function listeningLoad(){
+  const tok=nextToken('listening');
   L.ready=false;L.err=null;
   try{
-    L.items=(await listeningLibrary()).filter(x=>x?.editorialStatus!=='reserve-pending-independent-review');
+    const raw=await listeningLibrary();
+    if(!isLatestToken('listening',tok))return;
+    L.items=raw.filter(x=>x?.editorialStatus!=='reserve-pending-independent-review');
     const s=listeningSessionObj(false);
     if(s){
       if(LISTENING_PARTS.includes(s.part))L.part=s.part;
@@ -623,7 +637,10 @@ export async function listeningLoad(){
       }
     }
     L.ready=true;
-  }catch(e){L.err=String(e?.message||e);L.ready=false}
+  }catch(e){
+    if(!isLatestToken('listening',tok))return;
+    L.err=String(e?.message||e);L.ready=false;
+  }
 }
 const IMG={'part1-airport-suitcase':'assets/listening/part1-airport-suitcase.jpg','part1-construction-plans':'assets/listening/part1-construction-plans.jpg','part1-laboratory-bench':'assets/listening/part1-laboratory-bench.jpg','part1-meeting-documents':'assets/listening/part1-meeting-documents.jpg','part1-office-cleaning':'assets/listening/part1-office-cleaning.jpg','part1-photocopier':'assets/listening/part1-photocopier.jpg','part1-presentation-room':'assets/listening/part1-presentation-room.jpg','part1-reception-plant':'assets/listening/part1-reception-plant.jpg','part1-restaurant-setting':'assets/listening/part1-restaurant-setting.jpg','part1-supermarket-shelf':'assets/listening/part1-supermarket-shelf.jpg','part1-technician-inspection':'assets/listening/part1-technician-inspection.jpg','part1-warehouse-box':'assets/listening/part1-warehouse-box.jpg'};
 const listeningFiltered=()=>(L.items||[]).filter(x=>x.part===L.part&&(L.todo!=='Chưa làm'||!ctx.progress?.listeningDone?.[x.id]));
@@ -720,45 +737,53 @@ export function listeningTab(v){L.viewTab=v.includes('Câu hỏi')?'questions':'
 export function listeningAns(a){L.answered[L.qi]=+a;syncListeningSession({state:states.ACTIVE});const el=ctx.view?.querySelector('#lis-q');const it=currentListening();if(el&&it&&ctx.cur==='listening'){el.outerHTML=listeningQ(it);ctx.view?.querySelector(`[data-act="lans"][data-arg="${CSS.escape(String(a))}"]`)?.focus?.({preventScroll:true});return}redraw()}
 export function listeningQi(i){L.qi=+i;syncListeningSession();const el=ctx.view?.querySelector('#lis-q');const it=currentListening();if(el&&it&&ctx.cur==='listening'){el.outerHTML=listeningQ(it);ctx.view?.querySelector(`[data-act="lqi"][data-arg="${CSS.escape(String(i))}"]`)?.focus?.({preventScroll:true});return}redraw()}
 export function listeningNextQi(){const qs=currentListening()?.questions||[];if(L.qi<qs.length-1)listeningQi(L.qi+1)}
-export async function listeningConfirm(){
+export async function listeningConfirm(targetEl=null){
   const it=currentListening();if(!it)return;
   const qs=it.questions||[],ansCount=qs.filter((_,i)=>L.answered[i]!==undefined).length;
   if(qs.length&&ansCount<qs.length){
     const ok=await modal({title:'Nộp bài nghe?',html:`<p>Bạn mới trả lời <b>${ansCount}/${qs.length}</b> câu. Còn ${qs.length-ansCount} câu chưa trả lời sẽ tính là chưa đúng.</p>`,actions:[{t:'Làm tiếp',v:'no'},{t:'Nộp bài',v:'ok',k:'p'}]});
     if(ok!=='ok')return;
   }
-  L.confirmed=true;
-  syncListeningSession({state:states.COMPLETED});
-  ctx.progress.listeningDone=ctx.progress.listeningDone||{};
-  ctx.progress.listeningDone[it.id]=Date.now();
-  ctx.progress.listeningScore=ctx.progress.listeningScore||{};
-  const isP1=it.part==='Part 1';
-  const transcriptTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
-  qs.forEach((q,qi)=>{
-    if(!q||!Array.isArray(q.choices)||!Number.isInteger(q.answerIndex))return;
-    recordQuestionReview(questionReviewKey('listening',it.id,qi,q),{
-      kind:'listening',
-      sourceId:it.id,
-      sourceTitle:it.title||it.id,
-      topic:it.topic||'',
-      part:it.part||'',
-      prompt:q.question||'',
-      choices:q.choices,
-      answerIndex:q.answerIndex,
-      explanation:q.explanation||'',
-      photo:IMG[it.id]||it.photo||'',
-      isPart1:isP1,
-      rawSegments:isP1?(it.segments||[]).map(s=>s.text):undefined,
-      context:isP1?'':transcriptTxt,
-      questionId:q.id||'',
-      fingerprint:questionFingerprint(q)
-    },L.answered[qi]===q.answerIndex);
+  await withLoading({
+    key:'listening:confirm:'+it.id,
+    block:false,
+    targetEl,
+    lockSelector:'[data-act=lconfirm]',
+    fn:async()=>{
+      L.confirmed=true;
+      syncListeningSession({state:states.COMPLETED});
+      ctx.progress.listeningDone=ctx.progress.listeningDone||{};
+      ctx.progress.listeningDone[it.id]=Date.now();
+      ctx.progress.listeningScore=ctx.progress.listeningScore||{};
+      const isP1=it.part==='Part 1';
+      const transcriptTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
+      qs.forEach((q,qi)=>{
+        if(!q||!Array.isArray(q.choices)||!Number.isInteger(q.answerIndex))return;
+        recordQuestionReview(questionReviewKey('listening',it.id,qi,q),{
+          kind:'listening',
+          sourceId:it.id,
+          sourceTitle:it.title||it.id,
+          topic:it.topic||'',
+          part:it.part||'',
+          prompt:q.question||'',
+          choices:q.choices,
+          answerIndex:q.answerIndex,
+          explanation:q.explanation||'',
+          photo:IMG[it.id]||it.photo||'',
+          isPart1:isP1,
+          rawSegments:isP1?(it.segments||[]).map(s=>s.text):undefined,
+          context:isP1?'':transcriptTxt,
+          questionId:q.id||'',
+          fingerprint:questionFingerprint(q)
+        },L.answered[qi]===q.answerIndex);
+      });
+      const sc=qs.length?{correct:qs.filter((q,i)=>L.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
+      ctx.progress.listeningScore[it.id]=sc;
+      await writeProgress(ctx.progress);
+      buddyEvent('listening_done',sc);
+      if(ctx.cur==='listening')redraw();
+    }
   });
-  const sc=qs.length?{correct:qs.filter((q,i)=>L.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
-  ctx.progress.listeningScore[it.id]=sc;
-  await writeProgress(ctx.progress);
-  buddyEvent('listening_done',sc);
-  redraw();
 }
 export function listeningRetry(){
   stopListeningAudio();
@@ -780,8 +805,17 @@ export const listeningStop=()=>stopListeningAudio();
 /* ================= Reading — 149 active passages (Parts 6-7 + active) ================= */
 const RD={part:'Part 6',todo:'Tất cả',idx:0,qi:0,answered:{},confirmed:false,viewTab:'passage',items:null,ready:false,err:null};
 export async function readingLoad(){
+  const tok=nextToken('reading');
   RD.ready=false;RD.err=null;
-  try{RD.items=(await readingLibraryActive()).filter(x=>x?.editorialStatus!=='reserve-pending-independent-review');RD.ready=true}catch(e){RD.err=String(e?.message||e);RD.ready=false}
+  try{
+    const raw=await readingLibraryActive();
+    if(!isLatestToken('reading',tok))return;
+    RD.items=raw.filter(x=>x?.editorialStatus!=='reserve-pending-independent-review');
+    RD.ready=true;
+  }catch(e){
+    if(!isLatestToken('reading',tok))return;
+    RD.err=String(e?.message||e);RD.ready=false;
+  }
 }
 const readingFiltered=()=>(RD.items||[]).filter(x=>(x.part||'Part 6')===RD.part&&(RD.todo!=='Chưa làm'||!ctx.progress?.readingDone?.[x.id]));
 function renderReadingPassageText(rawText, it){
@@ -870,40 +904,48 @@ export const readingQi=(i,btn)=>{
   redraw();
 };
 export const readingTab=v=>{RD.viewTab=v.includes('Câu hỏi')?'questions':'passage';redraw()};
-export async function readingConfirm(){
+export async function readingConfirm(targetEl=null){
   const it=currentReading();if(!it)return;
   const qs=it.questions||[],ansCount=qs.filter((_,i)=>RD.answered[i]!==undefined).length;
   if(qs.length&&ansCount<qs.length){
     const ok=await modal({title:'Nộp bài đọc?',html:`<p>Bạn mới trả lời <b>${ansCount}/${qs.length}</b> câu. Còn ${qs.length-ansCount} câu chưa trả lời sẽ tính là chưa đúng.</p>`,actions:[{t:'Làm tiếp',v:'no'},{t:'Nộp bài',v:'ok',k:'p'}]});
     if(ok!=='ok')return;
   }
-  RD.confirmed=true;
-  ctx.progress.readingDone=ctx.progress.readingDone||{};
-  ctx.progress.readingDone[it.id]=Date.now();
-  ctx.progress.readingScore=ctx.progress.readingScore||{};
-  const passageTxt=it.passage||(it.documents||[]).map(d=>d.text||d.content||'').join('\n\n');
-  qs.forEach((q,qi)=>{
-    if(!q||!Array.isArray(q.choices)||!Number.isInteger(q.answerIndex))return;
-    recordQuestionReview(questionReviewKey('reading',it.id,qi,q),{
-      kind:'reading',
-      sourceId:it.id,
-      sourceTitle:it.title||it.id,
-      topic:it.topic||'',
-      part:it.part||'Part 7',
-      prompt:q.question||q.prompt||'',
-      choices:q.choices,
-      answerIndex:q.answerIndex,
-      explanation:q.explanation||'',
-      context:passageTxt,
-      questionId:q.id||'',
-      fingerprint:questionFingerprint(q)
-    },RD.answered[qi]===q.answerIndex);
+  await withLoading({
+    key:'reading:confirm:'+it.id,
+    block:false,
+    targetEl,
+    lockSelector:'[data-act=rdconfirm]',
+    fn:async()=>{
+      RD.confirmed=true;
+      ctx.progress.readingDone=ctx.progress.readingDone||{};
+      ctx.progress.readingDone[it.id]=Date.now();
+      ctx.progress.readingScore=ctx.progress.readingScore||{};
+      const passageTxt=it.passage||(it.documents||[]).map(d=>d.text||d.content||'').join('\n\n');
+      qs.forEach((q,qi)=>{
+        if(!q||!Array.isArray(q.choices)||!Number.isInteger(q.answerIndex))return;
+        recordQuestionReview(questionReviewKey('reading',it.id,qi,q),{
+          kind:'reading',
+          sourceId:it.id,
+          sourceTitle:it.title||it.id,
+          topic:it.topic||'',
+          part:it.part||'Part 7',
+          prompt:q.question||q.prompt||'',
+          choices:q.choices,
+          answerIndex:q.answerIndex,
+          explanation:q.explanation||'',
+          context:passageTxt,
+          questionId:q.id||'',
+          fingerprint:questionFingerprint(q)
+        },RD.answered[qi]===q.answerIndex);
+      });
+      const sc=qs.length?{correct:qs.filter((q,i)=>RD.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
+      ctx.progress.readingScore[it.id]=sc;
+      await writeProgress(ctx.progress);
+      buddyEvent('reading_done',sc);
+      if(ctx.cur==='reading')redraw();
+    }
   });
-  const sc=qs.length?{correct:qs.filter((q,i)=>RD.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
-  ctx.progress.readingScore[it.id]=sc;
-  await writeProgress(ctx.progress);
-  buddyEvent('reading_done',sc);
-  redraw();
 }
 const currentReading=()=>readingFiltered()[RD.idx];
 function readingReadOne(text,lang='en-US'){stopSpeak();if(text)speakWord(text,1,{lang})}

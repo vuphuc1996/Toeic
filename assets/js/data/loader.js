@@ -1,6 +1,6 @@
 // Static JSON loader: fetch + memory cache + small sessionStorage cache for index files.
 import {applyGrammarRuntimeOverrides} from '../modules/grammar-overrides.js';
-const mem={},srcMeta={},CACHE_MAX=30*1024;
+const mem={},srcMeta={},inflight=new Map(),CACHE_MAX=30*1024;
 async function cached(path,small,fresh=false){
   const offline=typeof navigator!=='undefined'&&navigator.onLine===false;
   if(!fresh&&mem[path]){
@@ -9,21 +9,27 @@ async function cached(path,small,fresh=false){
   }
   const sk='tw.cache:'+path;
   if(!fresh&&small){try{const s=sessionStorage.getItem(sk);if(s){const j=JSON.parse(s);mem[path]=j;srcMeta[path]='cache';return j}}catch{}}
-  let r;
-  try{
-    r=await fetch(path,{cache:fresh?'no-store':'force-cache'});
-  }catch(e){
-    if(offline){
-      throw new Error('Bạn đang ngoại tuyến và dữ liệu này ('+path+') chưa được tải trước trên thiết bị. Hãy kết nối mạng một lần để nạp nội dung.');
+  if(!fresh&&inflight.has(path))return inflight.get(path);
+  const p=(async()=>{
+    let r;
+    try{
+      r=await fetch(path,{cache:fresh?'no-store':'force-cache'});
+    }catch(e){
+      if(offline){
+        throw new Error('Bạn đang ngoại tuyến và dữ liệu này ('+path+') chưa được tải trước trên thiết bị. Hãy kết nối mạng một lần để nạp nội dung.');
+      }
+      throw e;
     }
-    throw e;
-  }
-  if(!r.ok)throw new Error('HTTP '+r.status+' — '+path);
-  const j=await r.json();
-  if(small){try{const s=JSON.stringify(j);if(s.length<CACHE_MAX)sessionStorage.setItem(sk,s)}catch{}}
-  mem[path]=j;
-  srcMeta[path]=offline?'cache':'network';
-  return j;
+    if(!r.ok)throw new Error('HTTP '+r.status+' — '+path);
+    const j=await r.json();
+    if(small){try{const s=JSON.stringify(j);if(s.length<CACHE_MAX)sessionStorage.setItem(sk,s)}catch{}}
+    mem[path]=j;
+    srcMeta[path]=offline?'cache':'network';
+    return j;
+  })();
+  if(!fresh)inflight.set(path,p);
+  try{return await p}
+  finally{if(inflight.get(path)===p)inflight.delete(path)}
 }
 const READING_REV='2.96.18-r7';
 export const DATA_PATHS={

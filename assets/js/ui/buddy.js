@@ -305,7 +305,7 @@ export function buildBuddyReportData(progress={}, st=null, sessions={}){
   const gramPartial=Object.keys(p.grammarPartial||{}).length;
   const gramQuestions=weakSum.grammarStats?.bankQuestionsCount||0;
   const gramAttempts=weakSum.grammarStats?.questionsAnswered||0;
-  const vocabBreakdown=weakSum.vocabBreakdown||{total:s.total,viewedOnly:s.viewedOnly||0,tested:s.tested||0,independent:s.independent||0,assisted:s.assisted||0,mastered:s.mastered||0,weak:0};
+  const vocabBreakdown=weakSum.vocabBreakdown||{total:s.total,viewedOnly:s.viewedOnly||0,tested:s.tested||0,independent:s.independent||0,assisted:s.assisted||0,recovered:s.recovered||0,shaky:s.shaky||0,unclassifiedLegacy:s.unclassifiedLegacy||0,mastered:s.mastered||0,weak:0};
   const lisDone=Object.keys(p.listeningDone||{}).length;
   const readDone=Object.keys(p.readingDone||{}).length;
   const roadDone=Object.keys(p.roadmap||{}).length;
@@ -387,7 +387,7 @@ export function renderBuddyReportCard(progress={}, st=null, sessions={}){
       <span class="badge">${r.bd.unlocked}/${r.bd.total} huy hiệu</span>
     </div>
     <div class="report-kpis">
-      <div class="rkpi"><span class="sm mut">Từ vựng đã ghi nhận</span><b>${r.s.total} từ</b><small class="mut">${r.vocabBreakdown.viewedOnly} mới xem · ${r.vocabBreakdown.tested} đã kiểm tra (${r.vocabBreakdown.independent} độc lập · ${r.vocabBreakdown.assisted} có gợi ý · ${r.vocabBreakdown.mastered} thành thạo · ${r.vocabBreakdown.weak} yếu)</small></div>
+      <div class="rkpi"><span class="sm mut">Từ vựng đã ghi nhận</span><b>${r.s.total} từ</b><small class="mut">${r.vocabBreakdown.viewedOnly} mới xem · ${r.vocabBreakdown.tested} đã kiểm tra (${r.vocabBreakdown.independent} độc lập · ${r.vocabBreakdown.assisted} có gợi ý${r.vocabBreakdown.recovered?` · ${r.vocabBreakdown.recovered} phục hồi`:''}${r.vocabBreakdown.unclassifiedLegacy?` · ${r.vocabBreakdown.unclassifiedLegacy} cũ chưa phân loại`:''} · ${r.vocabBreakdown.mastered} thành thạo · ${r.vocabBreakdown.weak} yếu)</small></div>
       <div class="rkpi"><span class="sm mut">Thời gian đã ghi nhận (7 ngày)</span><b>${r.weekMinutes} phút</b><small class="mut">Từ Flashcards, Ôn tập &amp; Thi thử · Hôm nay: ${r.s.todayMinutes}/20 phút</small></div>
       <div class="rkpi"><span class="sm mut">Bài học đã hoàn thành</span><b>${r.gramDone} NP · ${r.lisDone} Nghe · ${r.readDone} Đọc</b><small class="mut">${r.gramQuestions} câu NP đã ôn${r.gramPartial?` · ${r.gramPartial} bài NP dở`:''} · Lộ trình: ${r.roadDone} bài</small></div>
       <div class="rkpi"><span class="sm mut">Lịch sử Thi thử</span><b>${r.mh.length} lượt thi</b><small class="mut">${lastMock?`Gần nhất: ${lastMock.good}/${lastMock.total} câu`:'Chưa có bài thi thử'}</small></div>

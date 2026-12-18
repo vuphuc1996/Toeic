@@ -8,6 +8,7 @@ import {markSeen,writeProgress,stats} from '../data/progress.js';
 import {head,chips,empty,loading,badData,detailCard,wordListItem,posLabel} from './shared.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
+import {withLoading,nextToken,isLatestToken} from '../ui/loading.js';
 
 const PAGE=30;
 const LETTERS='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
@@ -27,9 +28,12 @@ export async function dictTopics(){
   }catch(e){console.warn('category load failed',e)}
 }
 export async function dictLoad(){
+  const tok=nextToken('dict');
   D.ready=false;D.err=null;D.acadErr=null;D.termsErr=null;D.failedLetters=[];
   try{
-    const m=await manifest();D.totalWords=Number(m.totalWords)||0;
+    const m=await manifest();
+    if(!isLatestToken('dict',tok))return;
+    D.totalWords=Number(m.totalWords)||0;
     const letters=D.letter==='Tất cả'?letterList(m):[D.letter];
     const failed=[];
     const [chunks,acad,terms]=await Promise.all([
@@ -40,13 +44,17 @@ export async function dictLoad(){
       D.acad.length?Promise.resolve(D.acad):academicVocab().catch(e=>{D.acadErr=String(e?.message||e);return []}),
       D.terms.length?Promise.resolve(D.terms):relatedTerms().catch(e=>{D.termsErr=String(e?.message||e);return []})
     ]);
+    if(!isLatestToken('dict',tok))return;
     D.failedLetters=failed;
     D.words=chunks.flat();
     D.acad=acad;
     D.terms=terms.map((t,i)=>t&&t._tid?t:{...t,_tid:'term:'+i});
     if(!D.words.length&&!D.acad.length&&!D.terms.length){D.err=D.acadErr||D.termsErr||'Không tải được kho từ vựng. Vui lòng kiểm tra kết nối và thử lại.';D.ready=false}
     else{D.ready=true}
-  }catch(e){D.err=String(e?.message||e);D.ready=false}
+  }catch(e){
+    if(!isLatestToken('dict',tok))return;
+    D.err=String(e?.message||e);D.ready=false;
+  }
 }
 const topicLabel=id=>topicMap[id]||id;
 const fold=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -143,11 +151,21 @@ ${D.tab==='main'?`<details class="filter-box" ${D.filterOpen?'open':''}><summary
 reg('word',{title:'Chi tiết từ vựng',render:()=>`${head('Chi tiết từ vựng','Nghĩa, phát âm và ví dụ trong ngữ cảnh.',`<a class="btn" href="#/dictionary">← Về Từ điển</a>`)}${D.opened?renderOpenedPane():empty('Chưa chọn từ','Hãy mở Từ điển và chọn một mục từ.')}`});
 export function dictTab(v){D.tab=v.includes('Học thuật')?'acad':v.includes('Thuật ngữ')?'terms':'main';D.page=0;D.opened=null;redraw()}
 export function dictQuery(value){D.query=value;D.page=0;const el=ctx.view?.querySelector('#res');if(el&&ctx.cur==='dictionary'&&D.ready)el.innerHTML=results()}
-export async function dictFilter(key,value){
+export async function dictFilter(key,value,targetEl=null){
   if(!['letter','topic','pos','cefr'].includes(key))return;
   if(key==='pos')value=POS_REV[value]||value;
   D[key]=value;D.page=0;D.filterOpen=true;
-  if(key==='letter'){await dictLoad()}
+  if(key==='letter'){
+    await withLoading({
+      key:'dict:letter:'+value,
+      block:false,
+      message:`Đang tải từ nhóm ${value}…`,
+      targetEl,
+      lockSelector:`[data-act=dletter][data-arg="${CSS.escape(String(value))}"]`,
+      fn:()=>dictLoad()
+    });
+    if(D.letter!==value)return;
+  }
   if(D.opened&&D.tab==='main'){
     const still=dictFiltered().some(w=>w.id===D.opened.id);
     if(!still)D.opened=null;
@@ -166,19 +184,36 @@ export function dictPick(id){
 }
 export function dictFilterToggle(open){D.filterOpen=!!open}
 export function dictPage(delta){const pages=Math.max(1,Math.ceil(dictFiltered().length/PAGE));D.page=Math.min(pages-1,Math.max(0,D.page+Number(delta||0)));const el=ctx.view?.querySelector('#res');if(el&&ctx.cur==='dictionary'&&D.ready){el.innerHTML=results();el.querySelector('.scroll-pane')?.scrollTo?.({top:0});return}redraw()}
-export async function dictReset(){
+export async function dictReset(targetEl=null){
   const needReload=D.letter!=='Tất cả';
   D.query='';D.letter='Tất cả';D.topic='Tất cả';D.pos='Tất cả';D.cefr='Tất cả';D.page=0;
-  if(needReload)await dictLoad();
-  redraw();
+  if(needReload){
+    await withLoading({
+      key:'dict:reset',
+      block:false,
+      message:'Đang tải lại kho từ vựng…',
+      targetEl,
+      lockSelector:'[data-act=dclr]',
+      fn:()=>dictLoad()
+    });
+  }
+  if(ctx.cur==='dictionary')redraw();
 }
-export async function dictAddReview(id){
+export async function dictAddReview(id,targetEl=null){
   if(!id)return;
-  markSeen(ctx.progress,id);
-  if(ctx.progress.words[id])ctx.progress.words[id].due=Date.now();
-  await writeProgress(ctx.progress);
-  ctx.stats=stats(ctx.progress);
-  toast({type:'success',title:'Đã thêm vào bộ ôn tập'});
-  redraw();
+  await withLoading({
+    key:'dict:addrev:'+id,
+    block:false,
+    targetEl,
+    lockSelector:`[data-act=addrev][data-arg="${CSS.escape(String(id))}"]`,
+    fn:async()=>{
+      markSeen(ctx.progress,id);
+      if(ctx.progress.words[id])ctx.progress.words[id].due=Date.now();
+      await writeProgress(ctx.progress);
+      ctx.stats=stats(ctx.progress);
+      toast({type:'success',title:'Đã thêm vào bộ ôn tập'});
+      if(ctx.cur==='dictionary'||ctx.cur==='word')redraw();
+    }
+  });
 }
 export const dictState=D;

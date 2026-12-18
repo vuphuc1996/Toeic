@@ -58,7 +58,7 @@ export function computeEvaluation(progress={}, sessions={}){
 
   const gPartialCount=Object.keys(p.grammarPartial||{}).length;
   const gQuestionsCount=weak.grammarStats?.bankQuestionsCount||0;
-  const vb=weak.vocabBreakdown||{viewedOnly:0,tested:0,independent:0,assisted:0,mastered:0};
+  const vb=weak.vocabBreakdown||{viewedOnly:0,tested:0,independent:0,assisted:0,recovered:0,shaky:0,unclassifiedLegacy:0,mastered:0};
 
   return {
     enoughForRef,
@@ -88,6 +88,9 @@ export function computeEvaluation(progress={}, sessions={}){
       vocabTested:vb.tested,
       vocabIndependent:vb.independent,
       vocabAssisted:vb.assisted,
+      vocabRecovered:vb.recovered||0,
+      vocabShaky:vb.shaky||0,
+      vocabUnclassifiedLegacy:vb.unclassifiedLegacy||0,
       vocabMastered:vb.mastered
     },
     lrAvg,

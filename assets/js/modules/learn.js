@@ -12,6 +12,7 @@ import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,badData,posLabel,
 import {recordQuestionReview,recordReviewSessionSummary,questionReviewKey,buildUnifiedReviewQueue,questionReviewStats,getWeakTopicsSummary} from './review-bank.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
+import {withLoading,nextToken,isLatestToken} from '../ui/loading.js';
 
 const shuffle=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
 function reshufflePerm(oldPerm, n){
@@ -124,18 +125,21 @@ function renderFillMaskHtml(mask){
   ).join('')}</div>`;
 }
 
-// Smart distractors for Vocab A/B/C/D: prioritize matching POS/CEFR, strictly non-duplicate display text.
-function buildVocabAbcdQuestion(w, pool, dir='en2vi'){
+// Smart distractors for Vocab A/B/C/D: strictly real non-duplicate choices from pool, never synthetic placeholders.
+export function buildVocabAbcdQuestion(w, pool=[], dir='en2vi'){
+  if(!w||!String(w.word||'').trim())return null;
   const m=wordMeta(w);
-  let modeDir=dir;
-  if(modeDir==='def2en'&&!m.definition)modeDir='vi2en';
-  if(!m.meaning&&m.definition)modeDir='def2en';
+  let modeDir=dir||'en2vi';
+  if(modeDir==='def2en'&&!hasUsableDefinition(w,m))return null;
+  if((modeDir==='en2vi'||modeDir==='vi2en')&&!String(m.meaning||'').trim())return null;
   const isViPrompt=modeDir==='vi2en'||modeDir==='def2en';
-  const correctText=isViPrompt?w.word:m.meaning;
+  const correctText=isViPrompt?String(w.word).trim():String(m.meaning).trim();
   const correctNorm=normFill(correctText);
+  if(!correctNorm)return null;
   const used=new Set([correctNorm]);
 
-  const candidates=pool.filter(p=>p&&p.id!==w.id&&normFill(p.word)!==normFill(w.word));
+  const safePool=Array.isArray(pool)?pool:[];
+  const candidates=safePool.filter(p=>p&&p.id!==w.id&&normFill(p.word)!==normFill(w.word));
   const samePos=candidates.filter(p=>m.pos&&p.pos===m.pos);
   const sameCefr=candidates.filter(p=>m.cefr&&p.cefr===m.cefr&&(!m.pos||p.pos!==m.pos));
   const rest=candidates.filter(p=>(!m.pos||p.pos!==m.pos)&&(!m.cefr||p.cefr!==m.cefr));
@@ -149,12 +153,9 @@ function buildVocabAbcdQuestion(w, pool, dir='en2vi'){
     const norm=normFill(label);
     if(!norm||used.has(norm))continue;
     used.add(norm);
-    distractors.push(label);
+    distractors.push(String(label).trim());
   }
-  while(distractors.length<3){
-    const fallback=isViPrompt?`option_${distractors.length+1}`:`Phương án ${distractors.length+1}`;
-    distractors.push(fallback);
-  }
+  if(distractors.length<3)return null;
 
   const rawChoices=[correctText,...distractors];
   const perm=shuffle([0,1,2,3]);
@@ -295,17 +296,31 @@ async function buildSingleWordQuiz(slot, srsBefore, poolArg=null){
     recovered:false,
     lastResult:null
   };
-  if(diff.mode==='fill'){
-    return {
-      ...base,
-      mode:'fill',
-      dir:'fill',
-      prompt:'Điền từ tiếng Anh phù hợp (giữ nguyên dấu cách/gạch nối nếu có):',
-      mask:buildFillMask(slot.word)
-    };
+  const makeFill=()=>({
+    ...base,
+    mode:'fill',
+    dir:'fill',
+    difficultyLevel:diff.mode==='fill'?diff.level:3,
+    difficultyLabel:diff.mode==='fill'?diff.label:'Cấp 3 · Điền chữ cái',
+    prompt:'Điền từ tiếng Anh phù hợp (giữ nguyên dấu cách/gạch nối nếu có):',
+    mask:buildFillMask(slot.word)
+  });
+  const canFill=letterCount(slot.word)>=4&&!!String(slot.meaning||'').trim();
+  if(diff.mode==='fill'&&canFill)return makeFill();
+  let qData=buildVocabAbcdQuestion(wObj,pool,diff.dir);
+  if(!qData&&diff.dir!=='en2vi'){
+    qData=buildVocabAbcdQuestion(wObj,pool,'vi2en')||buildVocabAbcdQuestion(wObj,pool,'en2vi');
   }
-  const qData=buildVocabAbcdQuestion(wObj,pool,diff.dir);
+  if(!qData&&canFill)return makeFill();
+  if(!qData)return null;
   return {...base,...qData};
+}
+
+function isWordTestable(w, pool){
+  if(!w||!String(w.word||'').trim())return false;
+  const m=wordMeta(w);
+  if(letterCount(w.word)>=4&&!!String(m.meaning||'').trim())return true;
+  return !!(buildVocabAbcdQuestion(w,pool,'en2vi')||buildVocabAbcdQuestion(w,pool,'def2en'));
 }
 
 // Legacy batch quiz builder preserved for compatibility with older saved sessions
@@ -321,12 +336,17 @@ async function buildFlashcardQuiz(words){
       difficultyLevel:diff.level,difficultyLabel:diff.label,
       firstTried:false,wrongInSession:false,wrongCount:0,recovered:false
     };
-    if(diff.mode==='fill'){
+    const canFill=letterCount(w.word)>=4&&!!String(m.meaning||'').trim();
+    if(diff.mode==='fill'&&canFill){
       return {...base,mode:'fill',prompt:'Điền từ tiếng Anh phù hợp (giữ nguyên dấu cách/gạch nối nếu có):',mask:buildFillMask(w.word)};
     }
-    const qData=buildVocabAbcdQuestion(w,pool,diff.dir);
+    const qData=buildVocabAbcdQuestion(w,pool,diff.dir)||buildVocabAbcdQuestion(w,pool,'en2vi');
+    if(!qData){
+      if(canFill)return {...base,mode:'fill',prompt:'Điền từ tiếng Anh phù hợp (giữ nguyên dấu cách/gạch nối nếu có):',mask:buildFillMask(w.word)};
+      return null;
+    }
     return {...base,...qData};
-  });
+  }).filter(Boolean);
   return {
     items,
     queue:items.map((_,i)=>i),
@@ -362,6 +382,16 @@ function renderProgressiveQuiz(f){
   const slot=f.items?.[f.i];
   const item=slot?.quiz;
   if(!slot||!item)return empty('Không có dữ liệu câu hỏi','Hãy bắt đầu một phiên 10 từ mới.','<div><button class="btn p" data-act="fstart">Bắt đầu phiên mới</button></div>');
+  if(item.mode==='unusable'||item.unusable||(item.mode==='abcd'&&(!Array.isArray(item.choices)||item.choices.length<2))){
+    return `<div class="stack fc-wrap">
+      <div class="row sp sm"><b>Kiểm tra từng từ · Từ ${f.i+1} / ${total}</b><span class="badge badge-warn">Thiếu dữ liệu kiểm tra</span></div>
+      <section class="card stack">
+        <h3>Không đủ dữ liệu để tạo câu hỏi cho “${esc(item.word||slot.word||'từ này')}”</h3>
+        <p class="mut sm">Từ này không có đủ nghĩa/đáp án nhiễu hợp lệ để kiểm tra khách quan nên hệ thống không chấm sai và không tạo lựa chọn giả.</p>
+        <div><button type="button" class="btn p" data-act="fqskip">${f.i<total-1?'Bỏ qua & sang từ tiếp theo →':'Bỏ qua & hoàn tất phiên →'}</button></div>
+      </section>
+    </div>`;
+  }
   const doneWords=f.items.filter(x=>x.completed).length;
   const lr=item.lastResult;
   const isRetry=item.wrongCount>0&&!(item.answered&&lr?.correct);
@@ -646,50 +676,77 @@ reg('flashcards',{title:'Flashcards',render:()=>{
 
 export function flashTopic(v){F_OPT.topic=v;redraw()}
 export function flashCefr(v){F_OPT.cefr=v;redraw()}
-export async function flashStart(){
+export async function flashStart(targetEl=null){
   if(fcStarting)return;
   fcStarting=true;
   try{
-    stopSpeak();
-    await ensureFcTopics();
-    const f=flDefault();
-    toast({type:'info',title:'Đang tạo phiên',msg:'Chọn 10 từ từ kho từ vựng…'});
-    const ids=await flashcardsPool(ctx.progress,{topic:F_OPT.topic,cefr:F_OPT.cefr});
-    if(!ids.length)return toast({type:'warning',title:'Chưa có từ nào',msg:'Kho từ vựng chưa tải được. Hãy thử lại.'});
-    f.ids=ids.slice(0,10);
-    f.words=(await Promise.all(f.ids.map(id=>wordById(id)))).filter(Boolean);
-    f.ids=f.words.map(w=>w.id);
-    f.items=f.words.map((w,idx)=>{
-      const m=wordMeta(w);
-      const rec=ctx.progress?.words?.[w.id]||null;
-      return {
-        idx,
-        wordId:w.id,
-        word:w.word,
-        meaning:m.meaning,
-        definition:m.definition,
-        phonetic:m.phon,
-        pos:m.pos,
-        cefr:m.cefr,
-        example:m.ex,
-        tip:m.tip,
-        topics:w.topics||[],
-        step:'study',
-        meaningOpen:false,
-        meaningViewed:false,
-        seenRecorded:false,
-        completed:false,
-        srsBefore:rec?{box:rec.box||0,seen:rec.seen||0,right:rec.right||0,wrong:rec.wrong||0,lastResult:rec.lastResult??null}:null,
-        quiz:null
-      };
+    return await withLoading({
+      key:'flash:start',
+      block:true,
+      scope:'route',
+      message:'Đang tạo phiên Flashcards…',
+      detail:'Đang chọn các từ vựng hợp lệ từ kho dữ liệu.',
+      targetEl,
+      lockSelector:'[data-act=fstart]',
+      fn:async()=>{
+        stopSpeak();
+        await ensureFcTopics();
+        const f=flDefault();
+        toast({type:'info',title:'Đang tạo phiên',msg:'Chọn từ vựng hợp lệ từ kho từ vựng…'});
+        const [ids,pool]=await Promise.all([
+          flashcardsPool(ctx.progress,{topic:F_OPT.topic,cefr:F_OPT.cefr}),
+          vocabPool()
+        ]);
+        if(!ids.length){
+          toast({type:'warning',title:'Chưa có từ phù hợp',msg:'Không tìm thấy từ vựng khớp bộ lọc hiện tại.'});
+          if(ctx.cur==='flashcards')redraw();
+          return;
+        }
+        const loadedWords=(await Promise.all(ids.map(id=>wordById(id)))).filter(Boolean);
+        const validWords=loadedWords.filter(w=>isWordTestable(w,pool)).slice(0,10);
+        if(!validWords.length){
+          toast({type:'warning',title:'Không đủ dữ liệu kiểm tra',msg:'Các từ khớp bộ lọc chưa đủ nghĩa hoặc phương án nhiễu hợp lệ để tạo bài kiểm tra.'});
+          if(ctx.cur==='flashcards')redraw();
+          return;
+        }
+        f.words=validWords;
+        f.ids=f.words.map(w=>w.id);
+        f.items=f.words.map((w,idx)=>{
+          const m=wordMeta(w);
+          const rec=ctx.progress?.words?.[w.id]||null;
+          return {
+            idx,
+            wordId:w.id,
+            word:w.word,
+            meaning:m.meaning,
+            definition:m.definition,
+            phonetic:m.phon,
+            pos:m.pos,
+            cefr:m.cefr,
+            example:m.ex,
+            tip:m.tip,
+            topics:w.topics||[],
+            step:'study',
+            meaningOpen:false,
+            meaningViewed:false,
+            seenRecorded:false,
+            completed:false,
+            srsBefore:rec?{box:rec.box||0,seen:rec.seen||0,right:rec.right||0,wrong:rec.wrong||0,lastResult:rec.lastResult??null}:null,
+            quiz:null
+          };
+        });
+        f.stats.totalWords=f.items.length;
+        f.state=states.ACTIVE;
+        f.phase='cards';
+        f.startedAt=Date.now();
+        setSession('flashcards',f);
+        if(f.items.length<10){
+          toast({type:'info',title:`Phiên gồm ${f.items.length} từ`,msg:'Bộ lọc hiện tại chỉ có đủ dữ liệu hợp lệ cho số từ này (không bù từ ngoài bộ lọc).'});
+        }
+        buddyEvent('flash_start');
+        if(ctx.cur==='flashcards')redraw();
+      }
     });
-    f.stats.totalWords=f.items.length;
-    f.state=states.ACTIVE;
-    f.phase='cards';
-    f.startedAt=Date.now();
-    setSession('flashcards',f);
-    buddyEvent('flash_start');
-    redraw();
   }finally{
     fcStarting=false;
   }
@@ -713,7 +770,7 @@ export function flashFlip(){
   redraw();
 }
 
-export async function flashNext(){
+export async function flashNext(targetEl=null){
   const f=fl();stopSpeak();
   if(f.state!==states.ACTIVE)return;
   if(f.flow==='progressive'){
@@ -721,28 +778,40 @@ export async function flashNext(){
     if(!slot||slot.step!=='study'||slot._advancing)return;
     slot._advancing=true;
     try{
-      if(!slot.srsBefore){
-        const curRec=ctx.progress?.words?.[slot.wordId]||null;
-        slot.srsBefore=curRec?{box:curRec.box||0,seen:curRec.seen||0,right:curRec.right||0,wrong:curRec.wrong||0,lastResult:curRec.lastResult??null}:null;
-      }
-      if(!slot.seenRecorded){
-        slot.seenRecorded=true;
-        markSeen(ctx.progress,slot.wordId);
-        f.answers[slot.wordId]=slot.meaningViewed?1:0;
-        f.stats.studiedCount=(f.stats.studiedCount||0)+1;
-      }
-      if(!slot.quiz){
-        slot.quiz=await buildSingleWordQuiz(slot,slot.srsBefore);
-      }
-      slot.step='quiz';
-      f.phase='quiz';
-      f.flip=false;
-      delete slot._advancing;
-      setSession('flashcards',f);
-      ctx.stats=stats(ctx.progress);
-      buddyEvent('curious');
-      redraw();
-      await writeProgress(ctx.progress).catch(()=>{});
+      await withLoading({
+        key:'flash:next:'+slot.wordId,
+        block:false,
+        targetEl,
+        lockSelector:'[data-act=fnext]',
+        fn:async()=>{
+          if(!slot.srsBefore){
+            const curRec=ctx.progress?.words?.[slot.wordId]||null;
+            slot.srsBefore=curRec?{box:curRec.box||0,seen:curRec.seen||0,right:curRec.right||0,wrong:curRec.wrong||0,lastResult:curRec.lastResult??null}:null;
+          }
+          if(!slot.seenRecorded){
+            slot.seenRecorded=true;
+            markSeen(ctx.progress,slot.wordId);
+            f.answers[slot.wordId]=slot.meaningViewed?1:0;
+            f.stats.studiedCount=(f.stats.studiedCount||0)+1;
+          }
+          if(!slot.quiz){
+            const built=await buildSingleWordQuiz(slot,slot.srsBefore);
+            slot.quiz=built||{
+              wordId:slot.wordId,word:slot.word,meaning:slot.meaning,definition:slot.definition,
+              phonetic:slot.phonetic,pos:slot.pos,cefr:slot.cefr,example:slot.example,tip:slot.tip,
+              topics:slot.topics||[],mode:'unusable',unusable:true,answered:false
+            };
+          }
+          slot.step='quiz';
+          f.phase='quiz';
+          f.flip=false;
+          setSession('flashcards',f);
+          ctx.stats=stats(ctx.progress);
+          buddyEvent('curious');
+          if(ctx.cur==='flashcards')redraw();
+          await writeProgress(ctx.progress).catch(()=>{});
+        }
+      });
     }finally{
       if(slot._advancing)delete slot._advancing;
     }
@@ -764,7 +833,7 @@ export async function flashNext(){
     f.phase='quiz';
     f.state=states.ACTIVE;
     setSession('flashcards',f);
-    toast({type:'info',title:'Kiểm tra ghi nhớ 10 từ',msg:'Hãy trả lời hết 10 câu để hoàn tất phiên học.'});
+    toast({type:'info',title:`Kiểm tra ghi nhớ ${f.quiz.items.length} từ`,msg:'Hãy trả lời các câu để hoàn tất phiên học.'});
     buddyEvent('curious');
   }
   redraw();
@@ -815,7 +884,12 @@ function recordVocabRetrievalAttempt(item, correct, firstAttempt, extraMeta={}){
     prompt:item.prompt||item.word,
     choices:item.choices||[],
     answerIndex:Number.isInteger(item.answerIndex)?item.answerIndex:0
-  },correct,{firstAttempt,hintUsed:!!extraMeta.hintUsed,recovered:!!extraMeta.recovered});
+  },correct,{
+    firstAttempt,
+    hintUsed:!!extraMeta.hintUsed,
+    recovered:!!extraMeta.recovered,
+    quality:extraMeta.quality
+  });
 }
 
 function evaluateProgressiveAnswer(f, isCorrect, chosenOrig=null){
@@ -851,21 +925,22 @@ function evaluateProgressiveAnswer(f, isCorrect, chosenOrig=null){
       recoveredNow=true;
       f.stats.recovered=(f.stats.recovered||0)+1;
     }
-    const quality=(item.wrongInSession||hintUsed)?1:2;
-    const rec=recordAnswer(ctx.progress,item.wordId,quality,{hintUsed,recovered:recoveredNow});
+    const isRecoveredRun=!!(item.wrongInSession||recoveredNow);
+    const quality=(isRecoveredRun||hintUsed)?1:2;
+    const rec=recordAnswer(ctx.progress,item.wordId,quality,{hintUsed,recovered:isRecoveredRun});
     writeProgress(ctx.progress).catch(()=>{});
     ctx.stats=stats(ctx.progress);
-    recordVocabRetrievalAttempt(item,true,firstAttempt,{hintUsed,recovered:recoveredNow});
+    recordVocabRetrievalAttempt(item,true,firstAttempt,{hintUsed,recovered:isRecoveredRun,quality});
     if(recoveredNow)buddyEvent('review_recovered',{kind:'vocab',word:item.word,hintUsed});
     else buddyEvent('review_answered',{correct:true,kind:'vocab',word:item.word,hintUsed});
-    if(!item.wrongInSession&&!hintUsed&&rec?.box>=5)buddyEvent('vocab_mastered',{word:item.word,box:rec.box});
+    if(!isRecoveredRun&&!hintUsed&&rec?.box>=5)buddyEvent('vocab_mastered',{word:item.word,box:rec.box});
   }else{
     item.wrongCount=(item.wrongCount||0)+1;
     item.wrongInSession=true;
     recordAnswer(ctx.progress,item.wordId,0,{hintUsed});
     writeProgress(ctx.progress).catch(()=>{});
     ctx.stats=stats(ctx.progress);
-    recordVocabRetrievalAttempt(item,false,firstAttempt,{hintUsed});
+    recordVocabRetrievalAttempt(item,false,firstAttempt,{hintUsed,quality:0});
     buddyEvent('review_wrong',{kind:'vocab',word:item.word,sourceTitle:item.word});
   }
 
@@ -911,14 +986,15 @@ function evaluateFlashQuizAnswer(f, isCorrect, chosenOrig=null){
       recoveredNow=true;
       q.stats.recovered++;
     }
-    const quality=(item.wrongInSession||hintUsed)?1:2;
-    const rec=recordAnswer(ctx.progress,item.wordId,quality,{hintUsed,recovered:recoveredNow});
+    const isRecoveredRun=!!(item.wrongInSession||recoveredNow);
+    const quality=(isRecoveredRun||hintUsed)?1:2;
+    const rec=recordAnswer(ctx.progress,item.wordId,quality,{hintUsed,recovered:isRecoveredRun});
     writeProgress(ctx.progress).catch(()=>{});
     ctx.stats=stats(ctx.progress);
-    recordVocabRetrievalAttempt(item,true,firstAttempt,{hintUsed,recovered:recoveredNow});
+    recordVocabRetrievalAttempt(item,true,firstAttempt,{hintUsed,recovered:isRecoveredRun,quality});
     if(recoveredNow)buddyEvent('review_recovered',{kind:'vocab',word:item.word,hintUsed});
     else buddyEvent('review_answered',{correct:true,kind:'vocab',word:item.word,hintUsed});
-    if(!item.wrongInSession&&!hintUsed&&rec?.box>=5)buddyEvent('vocab_mastered',{word:item.word,box:rec.box});
+    if(!isRecoveredRun&&!hintUsed&&rec?.box>=5)buddyEvent('vocab_mastered',{word:item.word,box:rec.box});
   }else{
     item.wrongCount=(item.wrongCount||0)+1;
     item.wrongInSession=true;
@@ -927,7 +1003,7 @@ function evaluateFlashQuizAnswer(f, isCorrect, chosenOrig=null){
     ctx.stats=stats(ctx.progress);
     const insertAt=Math.min(q.queue.length,q.cursor+3);
     q.queue.splice(insertAt,0,itemIdx);
-    recordVocabRetrievalAttempt(item,false,firstAttempt,{hintUsed});
+    recordVocabRetrievalAttempt(item,false,firstAttempt,{hintUsed,quality:0});
     buddyEvent('review_wrong',{kind:'vocab',word:item.word,sourceTitle:item.word});
   }
 
@@ -988,7 +1064,70 @@ export function flashQuizAns(di){
   evaluateFlashQuizAnswer(f,origIdx===item.answerIndex,origIdx);
 }
 
-export async function flashQuizContinue(){
+function finishProgressiveFlashSession(f){
+  const s=f.stats||{};
+  const checkedItems=(f.items||[]).filter(x=>!x.skipped);
+  const totalChecked=checkedItems.length;
+  const firstRightIndependent=Number(s.firstRightIndependent)||0;
+  const firstRightAssisted=Number(s.firstRightAssisted)||0;
+  const firstRight=firstRightIndependent+firstRightAssisted;
+  const firstWrong=Number(s.firstWrong)||0;
+  const recovered=Number(s.recovered)||0;
+  const totalAttempts=Number(s.totalAttempts)||0;
+  const curStats=stats(ctx.progress);
+  const qStats=questionReviewStats();
+  const summary={
+    type:'flashcard_quiz',
+    totalChecked,
+    firstRightIndependent,
+    firstRightAssisted,
+    firstRight,
+    firstWrong,
+    recovered,
+    totalAttempts,
+    firstAccPct:totalChecked?Math.round(firstRight/totalChecked*100):0,
+    independentAccPct:totalChecked?Math.round(firstRightIndependent/totalChecked*100):0,
+    recoveryPct:firstWrong?Math.round(recovered/firstWrong*100):100,
+    nextDueCount:(curStats?.due||0)+(qStats?.due||0),
+    weakItems:s.wrongWords||[],
+    assistedWords:s.assistedWords||[],
+    weakestTopic:s.wrongWords?.length?`Từ vựng (${s.wrongWords[0]})`:''
+  };
+  recordReviewSessionSummary(summary);
+  logMinutes(ctx.progress,5);
+  ctx.stats=stats(ctx.progress);
+  f.summary=summary;
+  f.state=states.COMPLETED;
+  f.phase='done';
+  setSession('flashcards',f);
+  toast({type:'success',title:`Hoàn thành ${totalChecked} từ`,msg:`Độc lập lần 1: ${firstRightIndependent}/${totalChecked} · Có gợi ý: ${firstRightAssisted} · Sửa đúng: ${recovered}.`});
+  buddyEvent('flash_done',summary);
+  buddyEvent('review_session_completed',summary);
+  if(ctx.cur==='flashcards')redraw();
+  return writeProgress(ctx.progress);
+}
+
+export function flashQuizSkip(){
+  const f=fl();
+  if(f.state!==states.ACTIVE||f.flow!=='progressive')return;
+  const slot=f.items?.[f.i];
+  if(!slot)return;
+  stopSpeak();
+  slot.completed=true;
+  slot.skipped=true;
+  slot.step='done';
+  if(f.i<f.items.length-1){
+    f.i++;
+    f.phase='cards';
+    f.flip=!!(f.items[f.i]?.meaningOpen);
+    setSession('flashcards',f);
+    redraw();
+    return;
+  }
+  finishProgressiveFlashSession(f).catch(()=>{});
+}
+
+export async function flashQuizContinue(targetEl=null){
   const f=fl();
   if(f.state!==states.ACTIVE)return;
   if(f.flow==='progressive'){
@@ -998,89 +1137,57 @@ export async function flashQuizContinue(){
     item._advancing=true;
     stopSpeak();
     try{
-      const prevWrong=!!(item.lastResult&&!item.lastResult.correct);
-      if(prevWrong){
-        item.answered=false;
-        item.lastResult=null;
-        item.curInput='';
-        item.retryCount=(item.retryCount||0)+1;
-        // On repeated mistakes, keep or step down difficulty tier so beginner is never stuck
-        if(item.mode==='fill'&&item.wrongCount>=2&&item.meaning){
-          const pool=await vocabPool();
-          const wObj={id:item.wordId,word:item.word,meaning:item.meaning,definition:item.definition,phonetic:item.phonetic,pos:item.pos,cefr:item.cefr};
-          const downgraded=buildVocabAbcdQuestion(wObj,pool,'en2vi');
-          Object.assign(item,downgraded,{difficultyLevel:1,difficultyLabel:'Cấp 1 · Nhận biết EN → VI'});
-        }else if(item.mode==='abcd'&&item.dir==='def2en'&&item.wrongCount>=1&&item.meaning){
-          const pool=await vocabPool();
-          const wObj={id:item.wordId,word:item.word,meaning:item.meaning,definition:item.definition,phonetic:item.phonetic,pos:item.pos,cefr:item.cefr};
-          const downgraded=buildVocabAbcdQuestion(wObj,pool,'vi2en');
-          Object.assign(item,downgraded,{difficultyLevel:2,difficultyLabel:'Cấp 2 · Nhớ chủ động VI → EN'});
-        }else if(item.mode==='abcd'&&item.dir==='vi2en'&&item.wrongCount>=2&&item.meaning){
-          const pool=await vocabPool();
-          const wObj={id:item.wordId,word:item.word,meaning:item.meaning,definition:item.definition,phonetic:item.phonetic,pos:item.pos,cefr:item.cefr};
-          const downgraded=buildVocabAbcdQuestion(wObj,pool,'en2vi');
-          Object.assign(item,downgraded,{difficultyLevel:1,difficultyLabel:'Cấp 1 · Nhận biết EN → VI'});
-        }else if(item.mode==='abcd'&&Array.isArray(item.choices)&&item.choices.length>=2){
-          item.perm=reshufflePerm(item.perm,item.choices.length);
+      await withLoading({
+        key:'flash:continue:'+f.i,
+        block:false,
+        targetEl,
+        lockSelector:'[data-act=fqcont]',
+        fn:async()=>{
+          const prevWrong=!!(item.lastResult&&!item.lastResult.correct);
+          if(prevWrong){
+            item.answered=false;
+            item.lastResult=null;
+            item.curInput='';
+            item.retryCount=(item.retryCount||0)+1;
+            if(item.mode==='fill'&&item.wrongCount>=2&&item.meaning){
+              const pool=await vocabPool();
+              const wObj={id:item.wordId,word:item.word,meaning:item.meaning,definition:item.definition,phonetic:item.phonetic,pos:item.pos,cefr:item.cefr};
+              const downgraded=buildVocabAbcdQuestion(wObj,pool,'en2vi');
+              if(downgraded)Object.assign(item,downgraded,{difficultyLevel:1,difficultyLabel:'Cấp 1 · Nhận biết EN → VI'});
+            }else if(item.mode==='abcd'&&item.dir==='def2en'&&item.wrongCount>=1&&item.meaning){
+              const pool=await vocabPool();
+              const wObj={id:item.wordId,word:item.word,meaning:item.meaning,definition:item.definition,phonetic:item.phonetic,pos:item.pos,cefr:item.cefr};
+              const downgraded=buildVocabAbcdQuestion(wObj,pool,'vi2en')||buildVocabAbcdQuestion(wObj,pool,'en2vi');
+              if(downgraded)Object.assign(item,downgraded,{difficultyLevel:downgraded.dir==='vi2en'?2:1,difficultyLabel:downgraded.dir==='vi2en'?'Cấp 2 · Nhớ chủ động VI → EN':'Cấp 1 · Nhận biết EN → VI'});
+              else if(Array.isArray(item.choices)&&item.choices.length>=2)item.perm=reshufflePerm(item.perm,item.choices.length);
+            }else if(item.mode==='abcd'&&item.dir==='vi2en'&&item.wrongCount>=2&&item.meaning){
+              const pool=await vocabPool();
+              const wObj={id:item.wordId,word:item.word,meaning:item.meaning,definition:item.definition,phonetic:item.phonetic,pos:item.pos,cefr:item.cefr};
+              const downgraded=buildVocabAbcdQuestion(wObj,pool,'en2vi');
+              if(downgraded)Object.assign(item,downgraded,{difficultyLevel:1,difficultyLabel:'Cấp 1 · Nhận biết EN → VI'});
+              else if(Array.isArray(item.choices)&&item.choices.length>=2)item.perm=reshufflePerm(item.perm,item.choices.length);
+            }else if(item.mode==='abcd'&&Array.isArray(item.choices)&&item.choices.length>=2){
+              item.perm=reshufflePerm(item.perm,item.choices.length);
+            }
+            setSession('flashcards',f);
+            if(ctx.cur==='flashcards')redraw();
+            return;
+          }
+
+          slot.completed=true;
+          slot.step='done';
+          if(f.i<f.items.length-1){
+            f.i++;
+            f.phase='cards';
+            f.flip=!!(f.items[f.i]?.meaningOpen);
+            setSession('flashcards',f);
+            if(ctx.cur==='flashcards')redraw();
+            return;
+          }
+
+          await finishProgressiveFlashSession(f);
         }
-        delete item._advancing;
-        setSession('flashcards',f);
-        redraw();
-        return;
-      }
-
-      // Answered right -> mark current word done and move to next word or finish
-      slot.completed=true;
-      slot.step='done';
-      delete item._advancing;
-      if(f.i<f.items.length-1){
-        f.i++;
-        f.phase='cards';
-        f.flip=!!(f.items[f.i]?.meaningOpen);
-        setSession('flashcards',f);
-        redraw();
-        return;
-      }
-
-      const s=f.stats||{};
-      const totalChecked=f.items.length;
-      const firstRightIndependent=Number(s.firstRightIndependent)||0;
-      const firstRightAssisted=Number(s.firstRightAssisted)||0;
-      const firstRight=firstRightIndependent+firstRightAssisted;
-      const firstWrong=Number(s.firstWrong)||0;
-      const recovered=Number(s.recovered)||0;
-      const totalAttempts=Number(s.totalAttempts)||0;
-      const curStats=stats(ctx.progress);
-      const qStats=questionReviewStats();
-      const summary={
-        type:'flashcard_quiz',
-        totalChecked,
-        firstRightIndependent,
-        firstRightAssisted,
-        firstRight,
-        firstWrong,
-        recovered,
-        totalAttempts,
-        firstAccPct:totalChecked?Math.round(firstRight/totalChecked*100):0,
-        independentAccPct:totalChecked?Math.round(firstRightIndependent/totalChecked*100):0,
-        recoveryPct:firstWrong?Math.round(recovered/firstWrong*100):100,
-        nextDueCount:(curStats?.due||0)+(qStats?.due||0),
-        weakItems:s.wrongWords||[],
-        assistedWords:s.assistedWords||[],
-        weakestTopic:s.wrongWords?.length?`Từ vựng (${s.wrongWords[0]})`:''
-      };
-      recordReviewSessionSummary(summary);
-      logMinutes(ctx.progress,5);
-      ctx.stats=stats(ctx.progress);
-      f.summary=summary;
-      f.state=states.COMPLETED;
-      f.phase='done';
-      setSession('flashcards',f);
-      toast({type:'success',title:'Hoàn thành 10 từ',msg:`Độc lập lần 1: ${firstRightIndependent}/${totalChecked} · Có gợi ý: ${firstRightAssisted} · Sửa đúng: ${recovered}.`});
-      buddyEvent('flash_done',summary);
-      buddyEvent('review_session_completed',summary);
-      redraw();
-      await writeProgress(ctx.progress);
+      });
     }finally{
       if(item._advancing)delete item._advancing;
     }
@@ -1186,8 +1293,18 @@ function renderReviewActive(r){
     </div>
   </div>`:'';
 
+  const itemInvalid=item.itemType==='vocab'
+    ?(item.mode==='fill'?!String(item.word||'').trim():(!Array.isArray(item.choices)||item.choices.length<2))
+    :(!Array.isArray(item.choices)||item.choices.length<2||!Number.isInteger(item.answerIndex)||item.answerIndex<0||item.answerIndex>=item.choices.length);
+
   let bodyHtml='';
-  if(item.itemType==='vocab'&&item.mode==='fill'){
+  if(itemInvalid){
+    bodyHtml=`<div class="stack" style="gap:8px">
+      <h3>Mục ôn tập không đủ dữ liệu hợp lệ</h3>
+      <p class="sm mut">Mục này thiếu nghĩa hoặc phương án nhiễu hợp lệ để kiểm tra khách quan nên không tạo lựa chọn giả.</p>
+      <div><button type="button" class="btn p" data-act="rskip">${r.cursor<r.queue.length-1?'Bỏ qua & sang mục tiếp →':'Bỏ qua & hoàn tất →'}</button></div>
+    </div>`;
+  }else if(item.itemType==='vocab'&&item.mode==='fill'){
     bodyHtml=`
       <div class="row sp">
         <div class="grow">
@@ -1302,6 +1419,9 @@ reg('review',{title:'Ôn tập tổng hợp',render:()=>{
 function prepareReviewQueueItems(rawItems, pool, preferFill=false){
   return rawItems.map(it=>{
     if(it.itemType==='question'){
+      if(!Array.isArray(it.choices)||it.choices.length<2||!Number.isInteger(it.answerIndex)||it.answerIndex<0||it.answerIndex>=it.choices.length){
+        return null;
+      }
       const idxs=identityPerm(it);
       const perm=it.isPart1?idxs:shuffle(idxs);
       return {...it,perm,_firstTried:false,_wrongInRun:false,_wrongCount:0,_recovered:false,_origKey:it.reviewKey};
@@ -1310,7 +1430,7 @@ function prepareReviewQueueItems(rawItems, pool, preferFill=false){
     const canFill=letterCount(it.word)>=4&&!!(it.meaning||wordMeta(it).meaning);
     const altFill=canFill?{prompt:'Điền từ tiếng Anh phù hợp:',mask:buildFillMask(it.word)}:null;
     const altDir=diff.dir==='en2vi'?'vi2en':'en2vi';
-    const altAbcd=buildVocabAbcdQuestion(it,pool,altDir);
+    const altAbcd=buildVocabAbcdQuestion(it,pool,altDir)||buildVocabAbcdQuestion(it,pool,'en2vi');
     const wantFill=canFill&&(preferFill||diff.mode==='fill');
     if(wantFill){
       return {
@@ -1323,45 +1443,80 @@ function prepareReviewQueueItems(rawItems, pool, preferFill=false){
         _firstTried:false,_wrongInRun:false,_wrongCount:0,_recovered:false,_origKey:it.reviewKey
       };
     }
-    const qData=buildVocabAbcdQuestion(it,pool,diff.dir==='fill'?'vi2en':diff.dir);
+    const qData=buildVocabAbcdQuestion(it,pool,diff.dir==='fill'?'vi2en':diff.dir)
+      ||buildVocabAbcdQuestion(it,pool,'vi2en')
+      ||buildVocabAbcdQuestion(it,pool,'en2vi');
+    if(!qData){
+      if(altFill){
+        return {
+          ...it,
+          mode:'fill',
+          prompt:'Điền từ tiếng Anh phù hợp:',
+          mask:altFill.mask,
+          _altAbcd:null,
+          _altFill:altFill,
+          _firstTried:false,_wrongInRun:false,_wrongCount:0,_recovered:false,_origKey:it.reviewKey
+        };
+      }
+      return null;
+    }
     return {...it,...qData,_altFill:altFill,_altAbcd:altAbcd,_firstTried:false,_wrongInRun:false,_wrongCount:0,_recovered:false,_origKey:it.reviewKey};
-  });
+  }).filter(Boolean);
 }
 
-export async function reviewStartWithFocus(opts={}){
+export async function reviewStartWithFocus(opts={}, targetEl=null){
   stopSpeak();
   const focusArg=typeof opts==='string'?opts:null;
   const focusObj=typeof opts==='object'&&opts?opts:(focusArg==='grammar'?{focusKind:'grammar'}:focusArg==='vocab'?{focusKind:'vocab'}:{});
-  toast({type:'info',title:'Đang dựng hàng đợi ôn tập',msg:'Tổng hợp câu sai, câu yếu, mục đến hạn & từ đã thuộc…'});
-  const pool=await vocabPool();
-  const built=buildUnifiedReviewQueue(ctx.progress,pool,{limit:12,...focusObj});
-  if(!built.queue.length){
-    return toast({type:'info',title:'Chưa có nội dung trong ngân hàng ôn',msg:'Hãy học 10 thẻ Flashcards, Ngữ pháp hoặc bài Nghe/Đọc để hệ thống ghi nhận dữ liệu ôn tập.'});
-  }
-  const items=prepareReviewQueueItems(built.queue,pool,!!focusObj.preferFill);
-  const r=rvDefault();
-  r.queue=items;
-  r.poolSnapshot=null;
-  r.state=states.ACTIVE;
-  r.startedAt=Date.now();
-  r.focus=focusObj;
-  r.stats={
-    totalUnique:items.length,
-    completedKeys:[],
-    firstRight:0,
-    firstWrong:0,
-    recovered:0,
-    totalAttempts:0,
-    wrongLabels:[],
-    sourceWrongs:{}
-  };
-  setSession('review',r);
-  if(ctx.cur!=='review')go('review');
-  else redraw();
+  const focusKey=[focusObj.focusKind||'all',focusObj.focusTopic||'',focusObj.preferFill?'fill':''].join(':');
+  const revTok=nextToken('review');
+  return withLoading({
+    key:'review:start:'+focusKey,
+    block:true,
+    scope:'route',
+    message:'Đang dựng hàng đợi ôn tập…',
+    detail:'Đang tổng hợp từ vựng và câu hỏi cần ôn.',
+    targetEl,
+    lockSelector:'[data-act=rstart],[data-act=focusreview],[data-act=focusvocabfill]',
+    fn:async()=>{
+      toast({type:'info',title:'Đang dựng hàng đợi ôn tập',msg:'Tổng hợp câu sai, câu yếu, mục đến hạn & từ đã thuộc…'});
+      const pool=await vocabPool();
+      if(!isLatestToken('review',revTok))return;
+      const built=buildUnifiedReviewQueue(ctx.progress,pool,{limit:12,...focusObj});
+      if(!built.queue.length){
+        toast({type:'info',title:'Chưa có nội dung trong ngân hàng ôn',msg:'Hãy học Flashcards, Ngữ pháp hoặc bài Nghe/Đọc để hệ thống ghi nhận dữ liệu ôn tập.'});
+        return;
+      }
+      const items=prepareReviewQueueItems(built.queue,pool,!!focusObj.preferFill);
+      if(!items.length){
+        toast({type:'warning',title:'Chưa đủ dữ liệu tạo câu hỏi',msg:'Các mục hiện có chưa đủ nghĩa hoặc đáp án nhiễu hợp lệ để ôn tập.'});
+        return;
+      }
+      const r=rvDefault();
+      r.queue=items;
+      r.poolSnapshot=null;
+      r.state=states.ACTIVE;
+      r.startedAt=Date.now();
+      r.focus=focusObj;
+      r.stats={
+        totalUnique:items.length,
+        completedKeys:[],
+        firstRight:0,
+        firstWrong:0,
+        recovered:0,
+        totalAttempts:0,
+        wrongLabels:[],
+        sourceWrongs:{}
+      };
+      setSession('review',r);
+      if(ctx.cur!=='review')go('review');
+      else redraw();
+    }
+  });
 }
 
-export async function reviewStart(arg){
-  await reviewStartWithFocus(arg||'all');
+export async function reviewStart(arg, targetEl=null){
+  await reviewStartWithFocus(arg||'all', targetEl);
 }
 export function reviewResume(){
   const r=rv();
@@ -1371,15 +1526,30 @@ export function reviewResume(){
     redraw();
   }
 }
-export async function reviewToggleFill(){
+export async function reviewToggleFill(targetEl=null){
   const r=rv();
   if(r.state!==states.ACTIVE||r.answered)return;
   const item=r.queue[r.cursor];
   if(!item||item.itemType!=='vocab'||letterCount(item.word)<4)return;
   if(item.mode==='fill'){
-    const pool=await vocabPool();
-    const qData=buildVocabAbcdQuestion(item,pool,'en2vi');
-    Object.assign(item,qData);
+    return withLoading({
+      key:'review:togglefill:'+item.wordId,
+      block:false,
+      targetEl,
+      lockSelector:'[data-act=rtoggle_fill]',
+      fn:async()=>{
+        const pool=await vocabPool();
+        const qData=buildVocabAbcdQuestion(item,pool,'en2vi')||buildVocabAbcdQuestion(item,pool,'vi2en');
+        if(!qData){
+          toast({type:'warning',title:'Chưa thể đổi sang trắc nghiệm',msg:'Không đủ phương án nhiễu hợp lệ cho từ này.'});
+          return;
+        }
+        Object.assign(item,qData);
+        r.curInput='';
+        setSession('review',r);
+        if(ctx.cur==='review')redraw();
+      }
+    });
   }else{
     item.mode='fill';
     item.prompt='Điền từ tiếng Anh phù hợp:';
@@ -1390,7 +1560,7 @@ export async function reviewToggleFill(){
   redraw();
 }
 
-function evaluateReviewAnswer(r, isCorrect, chosenOrig=null){
+function evaluateReviewAnswer(r, isCorrect, chosenOrig=null, qualityOverride=null){
   if(!r||r.answered)return;
   const item=r.queue[r.cursor];
   if(!item)return;
@@ -1419,15 +1589,18 @@ function evaluateReviewAnswer(r, isCorrect, chosenOrig=null){
       recoveredNow=true;
       s.recovered++;
     }
+    const isRecoveredRun=!!(item._wrongInRun||recoveredNow);
     if(!s.completedKeys.includes(origKey))s.completedKeys.push(origKey);
     if(item.itemType==='vocab'){
-      const rec=recordAnswer(ctx.progress,item.wordId,item._wrongInRun?1:2);
+      const requestedQ=Number.isFinite(qualityOverride)?qualityOverride:(isRecoveredRun?1:2);
+      const effQ=isRecoveredRun?1:requestedQ;
+      const rec=recordAnswer(ctx.progress,item.wordId,effQ,{hintUsed:false,recovered:isRecoveredRun});
       writeProgress(ctx.progress).catch(()=>{});
       ctx.stats=stats(ctx.progress);
-      recordVocabRetrievalAttempt(item,true,firstAttempt);
-      if(!item._wrongInRun&&rec?.box>=5)buddyEvent('vocab_mastered',{word:item.word,box:rec.box});
+      recordVocabRetrievalAttempt(item,true,firstAttempt,{hintUsed:false,recovered:isRecoveredRun,quality:effQ});
+      if(!isRecoveredRun&&effQ===2&&rec?.box>=5)buddyEvent('vocab_mastered',{word:item.word,box:rec.box});
     }else{
-      recordQuestionReview(origKey,item,true,{firstAttempt});
+      recordQuestionReview(origKey,item,true,{firstAttempt,recovered:isRecoveredRun});
     }
     if(recoveredNow)buddyEvent('review_recovered',{kind:item.kind,sourceTitle:item.sourceTitle||item.word});
     else buddyEvent('review_answered',{correct:true,kind:item.kind,sourceTitle:item.sourceTitle||item.word});
@@ -1457,10 +1630,10 @@ function evaluateReviewAnswer(r, isCorrect, chosenOrig=null){
     const insertAt=Math.min(r.queue.length,r.cursor+3);
     r.queue.splice(insertAt,0,retryClone);
     if(item.itemType==='vocab'){
-      recordAnswer(ctx.progress,item.wordId,0);
+      recordAnswer(ctx.progress,item.wordId,0,{hintUsed:false});
       writeProgress(ctx.progress).catch(()=>{});
       ctx.stats=stats(ctx.progress);
-      recordVocabRetrievalAttempt(item,false,firstAttempt);
+      recordVocabRetrievalAttempt(item,false,firstAttempt,{hintUsed:false,quality:0});
     }else{
       recordQuestionReview(origKey,item,false,{firstAttempt});
     }
@@ -1498,21 +1671,10 @@ export function reviewQuizAns(di){
   const origIdx=perm[+di];
   evaluateReviewAnswer(r,origIdx===item.answerIndex,origIdx);
 }
-export async function reviewContinue(){
-  const r=rv();
-  if(r.state!==states.ACTIVE||!r.answered)return;
-  stopSpeak();
-  r.answered=false;
-  r.lastResult=null;
-  r.curInput='';
-  if(r.cursor<r.queue.length-1){
-    r.cursor++;
-    setSession('review',r);
-    redraw();
-    return;
-  }
+function finishReviewSession(r){
   const s=r.stats||{totalUnique:r.queue.length,firstRight:0,firstWrong:0,recovered:0,totalAttempts:r.queue.length,wrongLabels:[],sourceWrongs:{}};
-  const totalChecked=s.totalUnique||1;
+  const totalChecked=Math.max(0,s.totalUnique||0);
+  const denom=totalChecked||1;
   const curStats=stats(ctx.progress);
   const qStats=questionReviewStats();
   const topSource=Object.entries(s.sourceWrongs||{}).sort((a,b)=>b[1]-a[1])[0];
@@ -1523,7 +1685,7 @@ export async function reviewContinue(){
     firstWrong:s.firstWrong,
     recovered:s.recovered,
     totalAttempts:s.totalAttempts,
-    firstAccPct:Math.round(s.firstRight/totalChecked*100),
+    firstAccPct:Math.round(s.firstRight/denom*100),
     recoveryPct:s.firstWrong?Math.round(s.recovered/s.firstWrong*100):100,
     nextDueCount:(curStats?.due||0)+(qStats?.due||0),
     weakItems:s.wrongLabels||[],
@@ -1538,8 +1700,49 @@ export async function reviewContinue(){
   toast({type:'success',title:'Hoàn thành phiên ôn',msg:`Đúng ngay lần 1: ${summary.firstRight}/${totalChecked} · Đã sửa đúng: ${summary.recovered}.`});
   buddyEvent('review_done',summary);
   buddyEvent('review_session_completed',summary);
-  redraw();
-  await writeProgress(ctx.progress);
+  if(ctx.cur==='review')redraw();
+  return writeProgress(ctx.progress);
+}
+
+export function reviewSkip(){
+  const r=rv();
+  if(r.state!==states.ACTIVE)return;
+  stopSpeak();
+  r.answered=false;
+  r.lastResult=null;
+  r.curInput='';
+  if(r.stats&&r.stats.totalUnique>0)r.stats.totalUnique=Math.max(0,r.stats.totalUnique-1);
+  if(r.cursor<r.queue.length-1){
+    r.cursor++;
+    setSession('review',r);
+    redraw();
+    return;
+  }
+  finishReviewSession(r).catch(()=>{});
+}
+
+export async function reviewContinue(targetEl=null){
+  const r=rv();
+  if(r.state!==states.ACTIVE||!r.answered)return;
+  return withLoading({
+    key:'review:continue:'+r.cursor,
+    block:false,
+    targetEl,
+    lockSelector:'[data-act=rcont]',
+    fn:async()=>{
+      stopSpeak();
+      r.answered=false;
+      r.lastResult=null;
+      r.curInput='';
+      if(r.cursor<r.queue.length-1){
+        r.cursor++;
+        setSession('review',r);
+        if(ctx.cur==='review')redraw();
+        return;
+      }
+      await finishReviewSession(r);
+    }
+  });
 }
 export function reviewPlayAudio(){
   const r=rv();
@@ -1560,9 +1763,8 @@ export function reviewPlayAudio(){
 export function reviewReveal(){const r=rv();r.rev=true;setSession('review',r);redraw()}
 export async function reviewNext(q){
   const r=rv();stopSpeak();
-  const item=r.queue?.[r.cursor];
-  if(item?.wordId){recordAnswer(ctx.progress,item.wordId,+q);await writeProgress(ctx.progress);ctx.stats=stats(ctx.progress)}
-  evaluateReviewAnswer(r,+q>0,null);
+  const qNum=Number(q);
+  evaluateReviewAnswer(r,qNum>0,null,Number.isFinite(qNum)?qNum:null);
 }
 export function reviewDone(){const r=rv();r.state=states.COMPLETED;setSession('review',r);redraw()}
 export function reviewPause(){const r=rv();if(r.state===states.ACTIVE){r.state=states.PAUSED;setSession('review',r);redraw()}}
@@ -1748,19 +1950,38 @@ async function buildMockPool(mode){
 }
 
 function makePerms(qs){return qs.map(q=>{const idxs=identityPerm(q);return isPart1(q)?idxs:shuffle(idxs)})}
-export async function mockMode(label){
+export async function mockMode(label, targetEl=null){
   mkRestoreErr=null;mkAutoSubmitting=false;
   const found=MK_MODES.find(x=>x.label===label||x.id===label);
   const mode=found?found.id:'part5';
-  const m=mkDefault(mode);m.err=null;
-  try{
-    ctx.p5=await buildMockPool(mode);
-    m.qids=ctx.p5.map(q=>q._key);
-    if(ctx.p5.length&&!hasValidKeys(m.qids))throw new Error('Khóa câu hỏi không hợp lệ hoặc bị trùng.');
-    m.perms=makePerms(ctx.p5);
-  }catch(e){ctx.p5=[];m.err=String(e?.message||e)}
-  m.limit=ctx.p5.length;
-  setSession('mocktest',m);redraw();
+  const tok=nextToken('mock');
+  return withLoading({
+    key:'mock:mode:'+mode,
+    block:true,
+    scope:'route',
+    message:'Đang nạp bộ câu hỏi thi thử…',
+    detail:found?found.label:modeMeta(mode).label,
+    targetEl,
+    lockSelector:'[data-act=mmode],[data-act=mreload],[data-act=mreset]',
+    fn:async()=>{
+      const m=mkDefault(mode);m.err=null;
+      try{
+        const pool=await buildMockPool(mode);
+        if(!isLatestToken('mock',tok))return;
+        ctx.p5=pool;
+        m.qids=ctx.p5.map(q=>q._key);
+        if(ctx.p5.length&&!hasValidKeys(m.qids))throw new Error('Khóa câu hỏi không hợp lệ hoặc bị trùng.');
+        m.perms=makePerms(ctx.p5);
+      }catch(e){
+        if(!isLatestToken('mock',tok))return;
+        ctx.p5=[];m.err=String(e?.message||e);
+      }
+      if(!isLatestToken('mock',tok))return;
+      m.limit=ctx.p5.length;
+      setSession('mocktest',m);
+      if(ctx.cur==='mocktest')redraw();
+    }
+  });
 }
 async function restoreMockPool(saved, opts={}){
   if(!hasValidKeys(saved?.qids))return null;
@@ -1803,7 +2024,7 @@ async function restoreMockPool(saved, opts={}){
   const restored=saved.qids.map(key=>byKey.get(key)).filter(Boolean);
   return restored.length===saved.qids.length?restored:null;
 }
-export async function mockReload(){
+export async function mockReload(targetEl=null){
   mkRestoreErr=null;
   const saved=getSession('mocktest');
   if(saved&&saved.state!==states.IDLE){
@@ -1814,45 +2035,58 @@ export async function mockReload(){
       redraw();
       return;
     }
-    try{
-      const restored=await restoreMockPool(saved,{allowReserve:true});
-      if(restored){
-        let permChanged=false;
-        if(!Array.isArray(saved.perms)){
-          saved.perms=makePerms(restored);
-          permChanged=true;
-        }
-        restored.forEach((q,i)=>{
-          const id=identityPerm(q);
-          const cur=saved.perms[i];
-          if(isPart1(q)){
-            if(!Array.isArray(cur)||cur.length!==id.length||cur.some((v,idx)=>v!==id[idx])){
-              saved.perms[i]=id;
+    const tok=nextToken('mock');
+    return withLoading({
+      key:'mock:reload',
+      block:true,
+      scope:'route',
+      message:'Đang khôi phục phiên thi thử…',
+      targetEl,
+      lockSelector:'[data-act=mreload]',
+      fn:async()=>{
+        try{
+          const restored=await restoreMockPool(saved,{allowReserve:true});
+          if(!isLatestToken('mock',tok))return;
+          if(restored){
+            let permChanged=false;
+            if(!Array.isArray(saved.perms)){
+              saved.perms=makePerms(restored);
               permChanged=true;
             }
-          }else if(!isValidPerm(cur,id.length)){
-            saved.perms[i]=shuffle(id);
-            permChanged=true;
+            restored.forEach((q,i)=>{
+              const id=identityPerm(q);
+              const cur=saved.perms[i];
+              if(isPart1(q)){
+                if(!Array.isArray(cur)||cur.length!==id.length||cur.some((v,idx)=>v!==id[idx])){
+                  saved.perms[i]=id;
+                  permChanged=true;
+                }
+              }else if(!isValidPerm(cur,id.length)){
+                saved.perms[i]=shuffle(id);
+                permChanged=true;
+              }
+            });
+            if(permChanged)setSession('mocktest',saved);
+            ctx.p5=restored;
+            if(ctx.cur==='mocktest')redraw();
+            return;
           }
-        });
-        if(permChanged)setSession('mocktest',saved);
-        ctx.p5=restored;
-        redraw();
-        return;
+          ctx.p5=[];
+          mkRestoreErr='Không khớp được toàn bộ câu hỏi từ dữ liệu hiện tại. Dữ liệu phiên cũ vẫn được giữ nguyên.';
+          if(ctx.cur==='mocktest')redraw();
+          return;
+        }catch(e){
+          if(!isLatestToken('mock',tok))return;
+          ctx.p5=[];
+          mkRestoreErr=`Lỗi khôi phục phiên thi thử (${e?.message||e}). Dữ liệu phiên cũ vẫn được giữ nguyên.`;
+          if(ctx.cur==='mocktest')redraw();
+          return;
+        }
       }
-      ctx.p5=[];
-      mkRestoreErr='Không khớp được toàn bộ câu hỏi từ dữ liệu hiện tại. Dữ liệu phiên cũ vẫn được giữ nguyên.';
-      redraw();
-      return;
-    }catch(e){
-      ctx.p5=[];
-      mkRestoreErr=`Lỗi khôi phục phiên thi thử (${e?.message||e}). Dữ liệu phiên cũ vẫn được giữ nguyên.`;
-      redraw();
-      return;
-    }
+    });
   }
   const curMode=mk().mode||'part5';
-  await mockMode(curMode);
+  await mockMode(curMode, targetEl);
 }
 export function mockToggleTimer(){const m=mk();m.timed=m.timed===false;setSession('mocktest',m);redraw()}
 export function mockStart(){const prev=mk(),m=mkDefault(prev.mode||'part5');m.timed=prev.timed!==false;m.limitSec=prev.limitSec||m.limitSec;m.qids=prev.qids?.length?prev.qids:(ctx.p5||[]).map(q=>q._key||q.id||'');m.perms=prev.perms?.length?prev.perms:makePerms(ctx.p5||[]);m.limit=(ctx.p5||[]).length;m.state=states.ACTIVE;m.startedAt=Date.now();m.elapsedMs=0;setSession('mocktest',m);buddyEvent('mock_start');redraw()}
@@ -1925,33 +2159,61 @@ async function finalizeMock(m){
     redraw();
   }
 }
-export async function mockConfirm(){
+export async function mockConfirm(targetEl=null){
   if(await modal({title:'Mở đáp án?',html:'<p>Sau khi xác nhận, bạn không thể sửa câu trả lời.</p>',actions:[{t:'Quay lại',v:'no'},{t:'Xác nhận',v:'ok',k:'p'}]})==='ok'){
-    await finalizeMock(mk());
+    await withLoading({
+      key:'mock:finalize',
+      block:true,
+      scope:'route',
+      message:'Đang chấm điểm & lưu bài thi…',
+      targetEl,
+      lockSelector:'[data-act=mconfirm]',
+      fn:()=>finalizeMock(mk())
+    });
   }
 }
 export async function mockAutoSubmit(){
   toast({type:'warning',title:'Hết giờ làm bài',msg:'Hệ thống đã tự động nộp bài của bạn.'});
-  await finalizeMock(mk());
+  await withLoading({
+    key:'mock:finalize',
+    block:true,
+    scope:'route',
+    message:'Đang chấm điểm & lưu bài thi…',
+    fn:()=>finalizeMock(mk())
+  });
 }
 export function mockReset(){mockStopTimer();mockMode(mk().mode||'part5')}
-export async function mockReviewHistory(idx){
+export async function mockReviewHistory(idx, targetEl=null){
   const h=ctx.progress?.mockHistory?.[+idx];
   if(!h||!h.qids?.length)return toast({type:'info',title:'Không có dữ liệu chi tiết',msg:'Bài thi cũ này chưa lưu danh sách câu hỏi chi tiết.'});
-  toast({type:'info',title:'Đang mở lại bài thi…'});
-  try{
-    const restored=await restoreMockPool({mode:h.mode,qids:h.qids},{allowReserve:true});
-    if(!restored||!restored.length)return toast({type:'error',title:'Không khôi phục được câu hỏi'});
-    ctx.p5=restored;
-    const m=mkDefault(h.mode);
-    m.state=states.COMPLETED;m.ph='review';m.cur=0;
-    m.qids=h.qids;m.ans={...(h.ans||{})};m.marked={...(h.marked||{})};
-    m.perms=Array.isArray(h.perms)&&h.perms.length===restored.length?h.perms:makePerms(restored);
-    m.limit=restored.length;m.timed=!!h.limitSec;m.limitSec=h.limitSec||0;m.elapsedMs=(h.durationSec||0)*1000;
-    setSession('mocktest',m);redraw();
-  }catch(e){
-    toast({type:'error',title:'Lỗi mở lại bài thi',msg:String(e?.message||e)});
-  }
+  const tok=nextToken('mock');
+  return withLoading({
+    key:'mock:history:'+idx,
+    block:true,
+    scope:'route',
+    message:'Đang mở lại bài thi đã lưu…',
+    targetEl,
+    lockSelector:`[data-act=mhist][data-arg="${CSS.escape(String(idx))}"]`,
+    fn:async()=>{
+      toast({type:'info',title:'Đang mở lại bài thi…'});
+      try{
+        const restored=await restoreMockPool({mode:h.mode,qids:h.qids},{allowReserve:true});
+        if(!isLatestToken('mock',tok))return;
+        if(!restored||!restored.length)return toast({type:'error',title:'Không khôi phục được câu hỏi'});
+        ctx.p5=restored;
+        const m=mkDefault(h.mode);
+        m.state=states.COMPLETED;m.ph='review';m.cur=0;
+        m.qids=h.qids;m.ans={...(h.ans||{})};m.marked={...(h.marked||{})};
+        m.perms=Array.isArray(h.perms)&&h.perms.length===restored.length?h.perms:makePerms(restored);
+        m.limit=restored.length;m.timed=!!h.limitSec;m.limitSec=h.limitSec||0;m.elapsedMs=(h.durationSec||0)*1000;
+        setSession('mocktest',m);
+        if(ctx.cur==='mocktest')redraw();
+      }catch(e){
+        if(!isLatestToken('mock',tok))return;
+        toast({type:'error',title:'Lỗi mở lại bài thi',msg:String(e?.message||e)});
+      }
+    }
+  });
 }
 export function mockPlay(){
   const m=mk(),q=(ctx.p5||[])[m.cur];

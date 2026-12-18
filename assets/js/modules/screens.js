@@ -15,7 +15,8 @@ import {initSessions,getSessions,flushSessions,clearSessionMirror} from './sessi
 import {dictTab,dictLoad,dictTopics,dictQuery,dictFilter,dictFilterToggle,dictPick,dictPage,dictReset,dictAddReview,dictState} from './dictionary.js';
 import {roadmapLoad,roadmapTab,roadmapLevel,roadmapToggle,roadmapSelect,roadmapAns,foundSub,foundNav,foundAns,placementAns,placementSubmit,placementReset,grammarLoad,grammarTab,grammarCategory,grammarSelect,grammarQuery,grammarClear,grammarDone,grammarReset,grammarAns,grammarFocusLesson,listeningLoad,listeningPlay,listeningPause,listeningReplay,listeningTodo,listeningPart,listeningJump,listeningNav,listeningRate,listeningTab,listeningDir,listeningAns,listeningQi,listeningConfirm,listeningRetry,listeningNextQi,listeningStop,listeningSpeakTitle,listeningSpeakSegment,listeningSpeakQuestion,listeningSpeakChoice,listeningSpeakExplanation,readingLoad,readingTodo,readingPart,readingJump,readingNav,readingAns,readingQi,readingTab,readingConfirm,readingNextQi,readingSpeakTitle,readingSpeakDocument,readingSpeakPassage,readingSpeakQuestion,readingSpeakChoice,readingSpeakExplanation,speakingLoad,speakingPart,speakingNav,speakingSelect,speakingStart,speakingStop,speakingClear,writingLoad,writingDirty,writingSaveGuard,writingCategory,writingNav,writingSelect,writingInput,writingSave,writingRestore,writingClear,contentStats,contentAiPayload} from './content.js';
 import {DATA_PATHS,dataSourceKind,manifest,letterList,loadJSON,grammarLessons,irregularVerbs,listeningLibrary,readingLibrary,practicePart5} from '../data/loader.js';
-import {flashTopic,flashCefr,flashStart,flashFlip,flashNext,flashQuizHint,flashFillInput,flashFillSubmit,flashQuizAns,flashQuizContinue,flashPause,flashResume,reviewStart,reviewStartWithFocus,reviewResume,reviewToggleFill,reviewFillInput,reviewFillSubmit,reviewQuizAns,reviewContinue,reviewPlayAudio,reviewReveal,reviewNext,reviewDone,reviewPause,mockMode,mockReload,mockStart,mockAns,mockGo,mockPrev,mockNext,mockMark,mockSubmit,mockBack,mockConfirm,mockReset,mockReviewHistory,mockPause,mockResume,mockToggleTimer,mockStopTimer,mockPlay,mockStop,mkDirty,mockAiPayload} from './learn.js';
+import {flashTopic,flashCefr,flashStart,flashFlip,flashNext,flashQuizHint,flashFillInput,flashFillSubmit,flashQuizAns,flashQuizContinue,flashQuizSkip,flashPause,flashResume,reviewStart,reviewStartWithFocus,reviewResume,reviewToggleFill,reviewFillInput,reviewFillSubmit,reviewQuizAns,reviewContinue,reviewSkip,reviewPlayAudio,reviewReveal,reviewNext,reviewDone,reviewPause,mockMode,mockReload,mockStart,mockAns,mockGo,mockPrev,mockNext,mockMark,mockSubmit,mockBack,mockConfirm,mockReset,mockReviewHistory,mockPause,mockResume,mockToggleTimer,mockStopTimer,mockPlay,mockStop,mkDirty,mockAiPayload} from './learn.js';
+import {withLoading,nextToken,isLatestToken,clearLoadingScope} from '../ui/loading.js';
 
 export const ctx={view:null,cur:'dashboard',progress:emptyProgress(),stats:null,p5:[]};
 let booted=false;
@@ -109,7 +110,7 @@ export async function openProfileModal(){
  }
 }
 export function bind(view){ctx.view=view;
- view.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const a=b.dataset.act,v=b.dataset.arg;
+ view.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.disabled||b.getAttribute('aria-disabled')==='true')return;const a=b.dataset.act,v=b.dataset.arg;
  const fn=actions[a];if(fn)fn(v,b);
  });
  view.addEventListener('input',e=>{
@@ -389,16 +390,16 @@ reg('data',{title:'Quản lý dữ liệu',render:()=>{
   return `<div class="page-h"><div><h1>Quản lý dữ liệu</h1><p class="mut">Sao lưu và khôi phục tiến độ học trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Sao lưu</h3><p class="mut sm">Bao gồm cài đặt, tiến độ từ vựng, lịch sử thi và các phiên học trong IndexedDB.</p><button class="btn p" data-act="export">Xuất bản sao lưu JSON</button><label class="btn">Khôi phục từ tệp<input id="imp" type="file" accept=".json,application/json" hidden></label></section><section class="card stack"><h3>Trạng thái kho dữ liệu &amp; Ngoại tuyến</h3>${statusBanner}${renderStatRow('Từ vựng (chính)',DATA_STATS.vocab,s=>`${n(s.count)} mục từ${vocabNote}`)}${renderStatRow('Ngữ pháp',DATA_STATS.grammar,s=>`${n(s.count)} bài`)}${renderStatRow('Động từ bất quy tắc',DATA_STATS.verbs,s=>`${n(s.count)} từ`)}${renderStatRow('Bài nghe',DATA_STATS.listening,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${renderStatRow('Bài đọc',DATA_STATS.reading,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${renderStatRow('Câu hỏi Part 5',DATA_STATS.part5,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${shardPanel}<div class="row">${hasError?`<button class="btn p" data-act="dataretry" ${isLoading?'disabled':''}>Thử lại mục lỗi</button>`:''}<button class="btn" data-act="datarefresh" ${isLoading?'disabled':''}>Kiểm tra lại dữ liệu</button><button class="btn" data-act="datashards" ${sh.status==='loading'?'disabled':''}>Kiểm tra 26 shard A–Z</button></div><p class="sm mut">App Shell và tiến độ trong IndexedDB chạy ngoại tuyến ngay. Các tệp dữ liệu bài học JSON lớn được tải theo nhu cầu và chỉ dùng ngoại tuyến sau khi đã mở ít nhất một lần khi có mạng.</p></section></div>`;
 }});
 const actions={
- dtab(v){dictTab(v)},async dletter(v){await dictFilter('letter',v)},dtopic(v){dictFilter('topic',v)},dpos(v){dictFilter('pos',v)},dcefr(v){dictFilter('cefr',v)},dpage(v){dictPage(v)},dclr(){dictReset()},pick(v){dictPick(v)},async addrev(v){await dictAddReview(v)},speak(v){import('./shared.js').then(m=>m.speakWord(v))},
- ftopic(v){flashTopic(v)},fcefr(v){flashCefr(v)},async fstart(){await flashStart()},flip(){flashFlip()},async fnext(){await flashNext();await persistProgress()},fqhint(){flashQuizHint()},fquizans(v){flashQuizAns(v)},ffillsub(){flashFillSubmit()},async fqcont(){await flashQuizContinue()},fpause(){flashPause()},fresume(){flashResume()},
- async rstart(v){await reviewStart(v)},rresume(){reviewResume()},async rtoggle_fill(){await reviewToggleFill()},rquizans(v){reviewQuizAns(v)},rfillsub(){reviewFillSubmit()},async rcont(){await reviewContinue()},rplay(){reviewPlayAudio()},rrev(){reviewReveal()},async rnext(v){await reviewNext(v);await persistProgress()},rdone(){reviewDone()},rpause(){reviewPause()},
- async mmode(v){await mockMode(v)},async mreload(){await mockReload()},mstart(){mockStart()},ans(v){mockAns(v)},goq(v){mockGo(v)},mprev(){mockPrev()},mnext(){mockNext()},mmark(){mockMark()},msubmit(){mockSubmit()},mback(){mockBack()},async mconfirm(){await mockConfirm()},mreset(){mockReset()},mhist(v){mockReviewHistory(v)},mpause(){mockPause()},mresume(){mockResume()},mtimer(){mockToggleTimer()},mplay(){mockPlay()},mstop(){mockStop()},
- rdtodo(v){readingTodo(v)},rpart(v){readingPart(v)},rdtab(v){readingTab(v)},rdprev(){readingNav(-1)},rdnext(){readingNav(1)},rdtitle(){readingSpeakTitle()},rddoc(v){readingSpeakDocument(v)},rdpassage(){readingSpeakPassage()},rdquestion(){readingSpeakQuestion()},rdchoice(v){readingSpeakChoice(v)},rdexplain(){readingSpeakExplanation()},rdans(v){readingAns(v)},rdqi(v,b){readingQi(v,b)},async rdconfirm(){await readingConfirm()},rdnqi(){readingNextQi()},
- ltodo(v){listeningTodo(v)},lpart(v){listeningPart(v)},lprev(){listeningNav(-1)},lnext(){listeningNav(1)},lplay(){listeningPlay()},lpause(){listeningPause()},lreplay(){listeningReplay()},ltitle(){listeningSpeakTitle()},lseg(v){listeningSpeakSegment(v)},lquestion(){listeningSpeakQuestion()},lchoice(v){listeningSpeakChoice(v)},lexplain(){listeningSpeakExplanation()},lans(v){listeningAns(v)},lqi(v){listeningQi(v)},async lconfirm(){await listeningConfirm()},lretry(){listeningRetry()},lnqi(){listeningNextQi()},lrate(v){listeningRate(parseFloat(v))},ltab(v){listeningTab(v)},ldir(){listeningDir()},
- gtab(v){grammarTab(v)},gcat(v){grammarCategory(v)},gsel(v){grammarSelect(v)},gclr(){grammarClear()},greset(v){grammarReset(v)},gans(v){grammarAns(v)},gdone(){const id=grammarDone();if(id)persistProgress().then(redraw)},gq(v){grammarQuery(v)},
- rtab(v){roadmapTab(v)},rlevel(v){roadmapLevel(v)},async rtog(v){await roadmapToggle(v)},rsel(v){roadmapSelect(v)},async rans(v){await roadmapAns(v)},fsub(v){foundSub(v)},fnav(v){foundNav(v)},fans(v){foundAns(v)},plans(v){placementAns(v)},plsub(){placementSubmit()},plreset(){placementReset()},
+ dtab(v){dictTab(v)},async dletter(v,b){await dictFilter('letter',v,b)},dtopic(v){dictFilter('topic',v)},dpos(v){dictFilter('pos',v)},dcefr(v){dictFilter('cefr',v)},dpage(v){dictPage(v)},async dclr(v,b){await dictReset(b)},pick(v){dictPick(v)},async addrev(v,b){await dictAddReview(v,b)},speak(v){import('./shared.js').then(m=>m.speakWord(v))},
+ ftopic(v){flashTopic(v)},fcefr(v){flashCefr(v)},async fstart(v,b){await flashStart(b)},flip(){flashFlip()},async fnext(v,b){await flashNext(b);await persistProgress()},fqhint(){flashQuizHint()},fquizans(v){flashQuizAns(v)},ffillsub(){flashFillSubmit()},async fqcont(v,b){await flashQuizContinue(b)},fqskip(){flashQuizSkip()},fpause(){flashPause()},fresume(){flashResume()},
+ async rstart(v,b){await reviewStart(v,b)},rresume(){reviewResume()},async rtoggle_fill(v,b){await reviewToggleFill(b)},rquizans(v){reviewQuizAns(v)},rfillsub(){reviewFillSubmit()},async rcont(v,b){await reviewContinue(b)},rskip(){reviewSkip()},rplay(){reviewPlayAudio()},rrev(){reviewReveal()},async rnext(v,b){await withLoading({key:'review:next',block:false,targetEl:b,fn:async()=>{await reviewNext(v);await persistProgress()}})},rdone(){reviewDone()},rpause(){reviewPause()},
+ async mmode(v,b){await mockMode(v,b)},async mreload(v,b){await mockReload(b)},mstart(){mockStart()},ans(v){mockAns(v)},goq(v){mockGo(v)},mprev(){mockPrev()},mnext(){mockNext()},mmark(){mockMark()},msubmit(){mockSubmit()},mback(){mockBack()},async mconfirm(v,b){await mockConfirm(b)},mreset(){mockReset()},async mhist(v,b){await mockReviewHistory(v,b)},mpause(){mockPause()},mresume(){mockResume()},mtimer(){mockToggleTimer()},mplay(){mockPlay()},mstop(){mockStop()},
+ rdtodo(v){readingTodo(v)},rpart(v){readingPart(v)},rdtab(v){readingTab(v)},rdprev(){readingNav(-1)},rdnext(){readingNav(1)},rdtitle(){readingSpeakTitle()},rddoc(v){readingSpeakDocument(v)},rdpassage(){readingSpeakPassage()},rdquestion(){readingSpeakQuestion()},rdchoice(v){readingSpeakChoice(v)},rdexplain(){readingSpeakExplanation()},rdans(v){readingAns(v)},rdqi(v,b){readingQi(v,b)},async rdconfirm(v,b){await readingConfirm(b)},rdnqi(){readingNextQi()},
+ ltodo(v){listeningTodo(v)},lpart(v){listeningPart(v)},lprev(){listeningNav(-1)},lnext(){listeningNav(1)},lplay(){listeningPlay()},lpause(){listeningPause()},lreplay(){listeningReplay()},ltitle(){listeningSpeakTitle()},lseg(v){listeningSpeakSegment(v)},lquestion(){listeningSpeakQuestion()},lchoice(v){listeningSpeakChoice(v)},lexplain(){listeningSpeakExplanation()},lans(v){listeningAns(v)},lqi(v){listeningQi(v)},async lconfirm(v,b){await listeningConfirm(b)},lretry(){listeningRetry()},lnqi(){listeningNextQi()},lrate(v){listeningRate(parseFloat(v))},ltab(v){listeningTab(v)},ldir(){listeningDir()},
+ gtab(v){grammarTab(v)},gcat(v){grammarCategory(v)},gsel(v){grammarSelect(v)},gclr(){grammarClear()},greset(v){grammarReset(v)},gans(v){grammarAns(v)},async gdone(v,b){const id=grammarDone();if(id)await withLoading({key:'grammar:done:'+id,block:false,targetEl:b,lockSelector:'[data-act=gdone]',fn:async()=>{await persistProgress();redraw()}})},gq(v){grammarQuery(v)},
+ rtab(v){roadmapTab(v)},rlevel(v){roadmapLevel(v)},async rtog(v){await roadmapToggle(v)},rsel(v){roadmapSelect(v)},async rans(v,b){await withLoading({key:'roadmap:ans',block:false,targetEl:b,fn:()=>roadmapAns(v)})},fsub(v){foundSub(v)},fnav(v){foundNav(v)},fans(v){foundAns(v)},plans(v){placementAns(v)},plsub(){placementSubmit()},plreset(){placementReset()},
  wcat(v){writingCategory(v)},wprev(){writingNav(-1)},wnext(){writingNav(1)},wsel(v){writingSelect(v)},wrestore(){writingRestore()},wsave(){writingSave()},wclr(){writingClear()},sppart(v){speakingPart(v)},spprev(){speakingNav(-1)},spnext(){speakingNav(1)},spsel(v){speakingSelect(v)},spstart(){speakingStart()},spstop(){speakingStop()},spclear(){speakingClear()},
- openbuddy(){openBuddy()},opengram(v){grammarFocusLesson(v)},async focusreview(v){await reviewStartWithFocus(v?{focusTopic:v}:{})},async focusvocabfill(){await reviewStartWithFocus({focusKind:'vocab',preferFill:true})},
+ openbuddy(){openBuddy()},opengram(v){grammarFocusLesson(v)},async focusreview(v,b){await reviewStartWithFocus(v?{focusTopic:v}:{},b)},async focusvocabfill(v,b){await reviewStartWithFocus({focusKind:'vocab',preferFill:true},b)},
  pavatar(v){prefs.avatar=v;redraw()},
  psave(){prefs.learnerName=String(prefs.learnerName||'').trim().slice(0,24)||'Người học';prefs.onboarded=true;save();syncWho();buddyGreetProfile(prefs.learnerName);redraw();toast({type:'success',title:'Đã lưu hồ sơ'})},
  obavatar(v){OB.avatar=v;redraw()},
@@ -416,13 +417,18 @@ const actions={
    go('dashboard');
  },
  reopenOb(){OB.name=prefs.learnerName&&prefs.learnerName!=='Người học'?prefs.learnerName:'';OB.avatar=prefs.avatar||'fox';OB.err='';go('welcome')},
- async pwainstall(){await triggerPwaInstall();redraw()},
- async pwaguide(){await openPwaGuideModal()},
+ async pwainstall(v,b){await withLoading({key:'pwa:install',block:false,targetEl:b,fn:async()=>{await triggerPwaInstall();redraw()}})},
+ async pwaguide(v,b){await withLoading({key:'pwa:guide',block:false,targetEl:b,fn:()=>openPwaGuideModal()})},
  pwadismiss(){dismissPwaBanner();redraw()},
  size(v){prefs.size=Number(v);save();applyPrefs();redraw()},
  toggle(k){prefs[k]=!prefs[k];save();applyPrefs();syncBuddy();redraw()},
  resetPrefs(){Object.assign(prefs,{buddy:true,anim:true,remind:false,size:100,col:false,mini:false});save();applyPrefs();syncBuddy();redraw()},
- export(){exportBackup()},dataretry(){triggerDataLoad({retry:true,fresh:true});redraw()},datarefresh(){triggerDataLoad({all:true,fresh:true});redraw()},datashards(){verifyVocabShards()},toast(v){toast({type:v,msg:v})},retry(){enterRoute(ctx.cur,null)},
+ async export(v,b){await withLoading({key:'data:export',block:false,targetEl:b,lockSelector:'[data-act=export]',fn:()=>exportBackup()})},
+ async dataretry(v,b){await withLoading({key:'data:retry',block:false,targetEl:b,lockSelector:'[data-act=dataretry]',fn:async()=>{const p=triggerDataLoad({retry:true,fresh:true});redraw();if(p)await p}})},
+ async datarefresh(v,b){await withLoading({key:'data:refresh',block:false,targetEl:b,lockSelector:'[data-act=datarefresh]',fn:async()=>{const p=triggerDataLoad({all:true,fresh:true});redraw();if(p)await p}})},
+ async datashards(v,b){await withLoading({key:'data:shards',block:false,targetEl:b,lockSelector:'[data-act=datashards]',fn:()=>verifyVocabShards()})},
+ toast(v){toast({type:v,msg:v})},
+ async retry(v,b){await withLoading({key:'route:retry:'+ctx.cur,block:true,scope:'route',message:'Đang tải lại dữ liệu…',targetEl:b,fn:()=>enterRoute(ctx.cur,null)})},
  ai(k){const data=k==='word'?(dictState.opened||{}):k==='mocktest'?mockAiPayload():(['grammar','listening','reading'].includes(k)?contentAiPayload(k):{});openGoogleAiHandoff(buildAiPrompt(k,data))}
 };
 async function persistProgress(){await writeProgress(ctx.progress);ctx.stats=stats(ctx.progress)}
@@ -466,33 +472,42 @@ function validateBackupSchema(j){
  if(j.localStorageSessions!==undefined&&!isPlainObj(j.localStorageSessions))throw new Error('Dữ liệu phiên localStorage không hợp lệ');
 }
 async function importBackup(file){
- const prevPrefs={...prefs},prevLsSess=store.get('tw.sess.v1'),prevProgress=ctx.progress;
- try{
-  if(file.size>2*1024*1024)throw new Error('Tệp vượt quá 2 MB');
-  const j=JSON.parse(await file.text());
-  validateBackupSchema(j);
-  const p=j.progress;
-  const idbPayload=j.store||j.idbEntries;
-  const combined=idbPayload?{...idbPayload}:{};
-  if(p){p.savedAt=Date.now();combined[PKEY]=p}
-  if(j.sessions){
-   const baseSessions=isPlainObj(combined[SESSION_KEY])?combined[SESSION_KEY]:getSessions();
-   combined[SESSION_KEY]={...(isPlainObj(baseSessions)?baseSessions:{}),...j.sessions};
+ return withLoading({
+  key:'data:import',
+  block:true,
+  scope:'route',
+  message:'Đang khôi phục bản sao lưu…',
+  lockSelector:'#imp',
+  fn:async()=>{
+   const prevPrefs={...prefs},prevLsSess=store.get('tw.sess.v1'),prevProgress=ctx.progress;
+   try{
+    if(file.size>2*1024*1024)throw new Error('Tệp vượt quá 2 MB');
+    const j=JSON.parse(await file.text());
+    validateBackupSchema(j);
+    const p=j.progress;
+    const idbPayload=j.store||j.idbEntries;
+    const combined=idbPayload?{...idbPayload}:{};
+    if(p){p.savedAt=Date.now();combined[PKEY]=p}
+    if(j.sessions){
+     const baseSessions=isPlainObj(combined[SESSION_KEY])?combined[SESSION_KEY]:getSessions();
+     combined[SESSION_KEY]={...(isPlainObj(baseSessions)?baseSessions:{}),...j.sessions};
+    }
+    if(Object.keys(combined).length)await restoreAllStore(combined);
+    clearSessionMirror();
+    await initSessions();
+    ctx.progress=p?p:(idbPayload?await loadProgress():ctx.progress);
+    if(j.prefs){Object.assign(prefs,j.prefs);save();applyPrefs()}
+    if(detectLegacyUser(ctx.progress,getSessions())&&!prefs.onboarded){prefs.onboarded=true;save()}
+    ctx.stats=stats(ctx.progress);syncWho();syncBuddy();redraw();toast({type:'success',title:'Đã khôi phục dữ liệu'});
+   }catch(e){
+    Object.assign(prefs,prevPrefs);save();applyPrefs();
+    if(prevLsSess!==undefined&&prevLsSess!==null)store.set('tw.sess.v1',prevLsSess);
+    ctx.progress=prevProgress;
+    await initSessions().catch(()=>{});
+    toast({type:'error',title:'Không thể khôi phục',msg:e.message||'Lỗi ghi dữ liệu'});
+   }finally{file.value=''}
   }
-  if(Object.keys(combined).length)await restoreAllStore(combined);
-  clearSessionMirror();
-  await initSessions();
-  ctx.progress=p?p:(idbPayload?await loadProgress():ctx.progress);
-  if(j.prefs){Object.assign(prefs,j.prefs);save();applyPrefs()}
-  if(detectLegacyUser(ctx.progress,getSessions())&&!prefs.onboarded){prefs.onboarded=true;save()}
-  ctx.stats=stats(ctx.progress);syncWho();syncBuddy();redraw();toast({type:'success',title:'Đã khôi phục dữ liệu'});
- }catch(e){
-  Object.assign(prefs,prevPrefs);save();applyPrefs();
-  if(prevLsSess!==undefined&&prevLsSess!==null)store.set('tw.sess.v1',prevLsSess);
-  ctx.progress=prevProgress;
-  await initSessions().catch(()=>{});
-  toast({type:'error',title:'Không thể khôi phục',msg:e.message||'Lỗi ghi dữ liệu'});
- }finally{file.value=''}
+ });
 }
 async function boot(){
  if(booted)return;booted=true;
@@ -517,6 +532,8 @@ async function boot(){
  if(initial==='mocktest')await mockReload();
 }
 export async function enterRoute(route,previous){
+ clearLoadingScope('route');
+ const routeTok=nextToken('route');
  if(previous==='listening'&&route!=='listening')stopSpeak();
  if(previous==='speaking'&&route!=='speaking')speakingStop();
  if(previous==='mocktest'&&route!=='mocktest')mockStopTimer();
@@ -524,7 +541,21 @@ export async function enterRoute(route,previous){
  syncOnboardingBackdrop(route==='welcome');
  if(route!==previous)window.scrollTo(0,0);
  const loaders={dictionary:dictLoad,roadmap:roadmapLoad,grammar:grammarLoad,listening:listeningLoad,reading:readingLoad,speaking:speakingLoad,writing:writingLoad,mocktest:mockReload};
- if(loaders[route]&&route!==previous){await loaders[route]();if(route==='dictionary')await dictTopics()}
+ if(loaders[route]&&route!==previous){
+  draw(false);
+  await withLoading({
+   key:'route:'+route,
+   block:true,
+   scope:'route',
+   message:'Đang tải dữ liệu…',
+   fn:async()=>{
+    await loaders[route]();
+    if(!isLatestToken('route',routeTok)||ctx.cur!==route)return;
+    if(route==='dictionary')await dictTopics();
+   }
+  });
+  if(!isLatestToken('route',routeTok)||ctx.cur!==route)return;
+ }
  ctx.stats=stats(ctx.progress);draw(true);
 }
 let startupNoticeShown=false;

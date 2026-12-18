@@ -303,6 +303,24 @@ async function main() {
       });
       await pg.click(`[data-act=fquizans][data-arg="${w2RightDi}"]`);
       await pg.waitForSelector('[data-act=fqcont]');
+      const w2SrsCheck = await pg.evaluate(async () => {
+        const { getSession } = await import('./assets/js/modules/sessions.js');
+        const { ctx } = await import('./assets/js/modules/screens.js');
+        const { getQuestionReviewBank } = await import('./assets/js/modules/review-bank.js');
+        const f = getSession('flashcards');
+        const w2Wid = f.items[1].wordId;
+        const rec = ctx.progress.words[w2Wid];
+        const vt = getQuestionReviewBank().vocabTelemetry?.[w2Wid];
+        return { w2Wid, rec, vt };
+      });
+      assert.equal(w2SrsCheck.rec.recoveredCount, 1, `Word 2 recoveredCount expected 1, got ${JSON.stringify(w2SrsCheck.rec)}`);
+      assert.equal(w2SrsCheck.rec.independentRight || 0, 0, 'Recovered word must NOT increment independentRight!');
+      assert.equal(w2SrsCheck.rec.assistedRight || 0, 0);
+      assert.equal(w2SrsCheck.rec.lastQuality, 1);
+      assert.equal(w2SrsCheck.rec.lastRecovered, true);
+      assert.equal(w2SrsCheck.rec.lastClassification, 'recovered');
+      assert.equal(w2SrsCheck.vt.recovered, 1);
+      assert.equal(w2SrsCheck.vt.independentRight || 0, 0);
       await pg.click('[data-act=fqcont]');
       checks['10_wrong_mandatory_retry'] = 'PASS';
 
