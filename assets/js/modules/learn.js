@@ -14,6 +14,17 @@ import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
 
 const shuffle=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+function reshufflePerm(oldPerm, n){
+  const len=Number(n)||0;
+  if(len<2)return Array.from({length:len},(_,i)=>i);
+  const base=Array.from({length:len},(_,i)=>i);
+  const prev=Array.isArray(oldPerm)&&oldPerm.length===len?oldPerm:base;
+  for(let k=0;k<12;k++){
+    const cand=shuffle(base);
+    if(cand.some((v,idx)=>v!==prev[idx]))return cand;
+  }
+  return prev.slice(1).concat(prev[0]);
+}
 const normFill=s=>String(s||'').trim().replace(/\s+/g,' ').toLowerCase();
 const letterCount=s=>(String(s||'').match(/[a-zA-Z]/g)||[]).length;
 
@@ -407,7 +418,7 @@ function evaluateFlashQuizAnswer(f, isCorrect, chosenOrig=null){
       recoveredNow=true;
       q.stats.recovered++;
     }
-    const rec=recordAnswer(ctx.progress,item.wordId,item.wrongInSession?0:2);
+    const rec=recordAnswer(ctx.progress,item.wordId,item.wrongInSession?1:2);
     writeProgress(ctx.progress).catch(()=>{});
     ctx.stats=stats(ctx.progress);
     recordVocabRetrievalAttempt(item,true,firstAttempt);
@@ -417,6 +428,9 @@ function evaluateFlashQuizAnswer(f, isCorrect, chosenOrig=null){
   }else{
     item.wrongCount=(item.wrongCount||0)+1;
     item.wrongInSession=true;
+    recordAnswer(ctx.progress,item.wordId,0);
+    writeProgress(ctx.progress).catch(()=>{});
+    ctx.stats=stats(ctx.progress);
     // Re-insert into queue so the learner MUST retry until answered right.
     const insertAt=Math.min(q.queue.length,q.cursor+3);
     q.queue.splice(insertAt,0,itemIdx);
@@ -460,10 +474,15 @@ export async function flashQuizContinue(){
   if(f.phase!=='quiz'||!f.quiz||!f.quiz.answered)return;
   stopSpeak();
   const q=f.quiz;
+  const prevItem=q.items?.[q.queue?.[q.cursor]];
+  const prevWrong=!!(q.lastResult&&!q.lastResult.correct);
   q.answered=false;
   q.lastResult=null;
   q.curInput='';
   if(q.cursor<q.queue.length-1){
+    if(prevWrong&&prevItem?.mode==='abcd'&&Array.isArray(prevItem.choices)&&prevItem.choices.length>=2){
+      prevItem.perm=reshufflePerm(prevItem.perm,prevItem.choices.length);
+    }
     q.cursor++;
     setSession('flashcards',f);
     redraw();
@@ -538,7 +557,7 @@ function renderReviewActive(r){
         <p class="sm" style="margin:0">Nghĩa: <b>${esc(item.meaning)}</b>${item.definition?` · <span class="mut">${esc(item.definition)}</span>`:''}</p>
         ${item.example?.en?`<p class="sm mut" style="margin:0">“${esc(item.example.en)}”${item.example.vi?` — ${esc(item.example.vi)}`:''}</p>`:''}
         ${item.tip?`<p class="sm" style="margin:0"><b>Mẹo nhớ:</b> ${esc(item.tip)}</p>`:''}`
-      :`<div class="exp-detail">${formatExplanationHtml({choices:item.choices,answerIndex:item.answerIndex,explanation:item.explanation},{segs:(item.rawSegments||[]).map(t=>({text:t})),isPart1:!!item.isPart1,perm:item.perm,userChoice:lr.chosenOrig})}</div>
+      :`<div class="exp-detail">${formatExplanationHtml({choices:item.choices,answerIndex:item.answerIndex,explanation:item.explanation,answerExplanation:item.answerExplanation,choiceExplanations:item.choiceExplanations,grammarRule:item.grammarRule},{segs:(item.rawSegments||[]).map(t=>({text:t})),isPart1:!!item.isPart1,perm:item.perm,userChoice:lr.chosenOrig})}</div>
         ${item.tip?`<p class="sm" style="margin:0"><b>Mẹo ngữ pháp:</b> ${esc(item.tip)}</p>`:''}
         ${item.kind==='listening'&&item.context?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Xem transcript audio</summary><p class="sm mut wrap" style="margin-top:6px;white-space:pre-line">${esc(item.context)}</p></details>`:''}`
     }
@@ -670,18 +689,22 @@ function prepareReviewQueueItems(rawItems, pool, preferFill=false){
       return {...it,perm,_firstTried:false,_wrongInRun:false,_wrongCount:0,_recovered:false,_origKey:it.reviewKey};
     }
     const canFill=letterCount(it.word)>=4;
+    const altFill=canFill?{prompt:'Điền từ tiếng Anh phù hợp:',mask:buildFillMask(it.word)}:null;
+    const altAbcd=buildVocabAbcdQuestion(it,pool,dirs[(idx+1)%dirs.length]);
     const wantFill=canFill&&(preferFill||((it.wrong>0&&idx%4!==3)||idx%3===1));
     if(wantFill){
       return {
         ...it,
         mode:'fill',
         prompt:'Điền từ tiếng Anh phù hợp:',
-        mask:buildFillMask(it.word),
+        mask:altFill.mask,
+        _altAbcd:altAbcd,
+        _altFill:altFill,
         _firstTried:false,_wrongInRun:false,_wrongCount:0,_recovered:false,_origKey:it.reviewKey
       };
     }
     const qData=buildVocabAbcdQuestion(it,pool,dirs[idx%dirs.length]);
-    return {...it,...qData,_firstTried:false,_wrongInRun:false,_wrongCount:0,_recovered:false,_origKey:it.reviewKey};
+    return {...it,...qData,_altFill:altFill,_altAbcd:altAbcd,_firstTried:false,_wrongInRun:false,_wrongCount:0,_recovered:false,_origKey:it.reviewKey};
   });
 }
 
@@ -778,7 +801,7 @@ function evaluateReviewAnswer(r, isCorrect, chosenOrig=null){
     }
     if(!s.completedKeys.includes(origKey))s.completedKeys.push(origKey);
     if(item.itemType==='vocab'){
-      const rec=recordAnswer(ctx.progress,item.wordId,item._wrongInRun?0:2);
+      const rec=recordAnswer(ctx.progress,item.wordId,item._wrongInRun?1:2);
       writeProgress(ctx.progress).catch(()=>{});
       ctx.stats=stats(ctx.progress);
       recordVocabRetrievalAttempt(item,true,firstAttempt);
@@ -791,11 +814,32 @@ function evaluateReviewAnswer(r, isCorrect, chosenOrig=null){
   }else{
     item._wrongCount=(item._wrongCount||0)+1;
     item._wrongInRun=true;
-    // Clone item cleanly for mandatory retry later in the run
+    // Clone item cleanly for mandatory retry later in the run, reshuffling options (except Part 1) / rotating vocab mode
     const retryClone={...item,_wrongInRun:true,_firstTried:true};
+    if(retryClone.itemType==='question'&&!retryClone.isPart1&&Array.isArray(retryClone.choices)&&retryClone.choices.length>=2){
+      retryClone.perm=reshufflePerm(item.perm,retryClone.choices.length);
+    }else if(retryClone.itemType==='vocab'){
+      if(retryClone.mode==='abcd'){
+        if(item._wrongCount===1&&retryClone._altFill){
+          retryClone.mode='fill';
+          retryClone.prompt=retryClone._altFill.prompt;
+          retryClone.mask=retryClone._altFill.mask;
+        }else if(Array.isArray(retryClone.choices)&&retryClone.choices.length>=2){
+          retryClone.perm=reshufflePerm(item.perm,retryClone.choices.length);
+        }
+      }else if(retryClone.mode==='fill'&&retryClone._altAbcd){
+        Object.assign(retryClone,retryClone._altAbcd,{
+          mode:'abcd',
+          perm:reshufflePerm(retryClone._altAbcd.perm,(retryClone._altAbcd.choices||[]).length)
+        });
+      }
+    }
     const insertAt=Math.min(r.queue.length,r.cursor+3);
     r.queue.splice(insertAt,0,retryClone);
     if(item.itemType==='vocab'){
+      recordAnswer(ctx.progress,item.wordId,0);
+      writeProgress(ctx.progress).catch(()=>{});
+      ctx.stats=stats(ctx.progress);
       recordVocabRetrievalAttempt(item,false,firstAttempt);
     }else{
       recordQuestionReview(origKey,item,false,{firstAttempt});
@@ -972,7 +1016,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
           <button class="btn p" data-act="mstart">Bắt đầu làm bài</button>
         </div>
       </section>
-      ${hist.length?`<section class="card stack"><h3>Lịch sử 10 lần thi gần nhất</h3><ul class="list">${hist.map((h,hi)=>h.qids?.length?`<li><button class="item" data-act="mhist" data-arg="${hi}"><span class="grow wrap"><b>${esc(modeMeta(h.mode).label)}</b><small>${new Date(h.at).toLocaleString('vi-VN')}${h.durationSec?` · ${fmtSec(h.durationSec)}`:''}${h.limitSec?` / ${Math.round(h.limitSec/60)}p`:''}</small></span><span class="badge">${h.good}/${h.total}</span><span class="sm" style="color:var(--blue);font-weight:600">Xem lại →</span></button></li>`:`<li class="item" style="cursor:default"><span class="grow wrap"><b>${esc(modeMeta(h.mode).label)}</b><small>${new Date(h.at).toLocaleString('vi-VN')}${h.durationSec?` · ${fmtSec(h.durationSec)}`:''}${h.limitSec?` / ${Math.round(h.limitSec/60)}p`:''}</small></span><span class="badge">${h.good}/${h.total}</span></li>`).join('')}</ul></section>`:''}
+      ${hist.length?`<section class="card stack"><h3>Lịch sử 10 lần thi gần nhất</h3><ul class="list">${hist.map((h,hi)=>{const ansMeta=Number.isFinite(h.answered)?` · đã trả lời ${h.answered}/${h.total}`:'';const metaLine=`${new Date(h.at).toLocaleString('vi-VN')}${h.durationSec?` · ${fmtSec(h.durationSec)}`:''}${h.limitSec?` / ${Math.round(h.limitSec/60)}p`:''}${ansMeta}`;return h.qids?.length?`<li><button class="item" data-act="mhist" data-arg="${hi}"><span class="grow wrap"><b>${esc(modeMeta(h.mode).label)}</b><small>${metaLine}</small></span><span class="badge">${h.good}/${h.total}</span><span class="sm" style="color:var(--blue);font-weight:600">Xem lại →</span></button></li>`:`<li class="item" style="cursor:default"><span class="grow wrap"><b>${esc(modeMeta(h.mode).label)}</b><small>${metaLine}</small></span><span class="badge">${h.good}/${h.total}</span></li>`}).join('')}</ul></section>`:''}
     </div>`;
   }
   if(m.state===states.COMPLETED&&rev){
@@ -981,18 +1025,21 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
     const lQs=slice.filter(q=>q._sec==='L'),rQs=slice.filter(q=>q._sec==='R');
     const lGood=slice.filter((q,i)=>q._sec==='L'&&m.ans[i]===q.answerIndex).length;
     const rGood=slice.filter((q,i)=>q._sec==='R'&&m.ans[i]===q.answerIndex).length;
+    const answeredCount=slice.filter((_,i)=>m.ans[i]!==undefined).length;
+    const blankCount=Math.max(0,total-answeredCount);
     const estTotal=isLR?(estScore(lGood,lQs.length)+estScore(rGood,rQs.length)):null;
     const curQ=slice[m.cur]||slice[0];
-    return `${head('Đáp án và giải thích',isLR?`Đúng ${good}/${total} · Ước lượng tham khảo: ${estTotal}/990 (L: ${estScore(lGood,lQs.length)} · R: ${estScore(rGood,rQs.length)}).`:`Đúng ${good}/${total} · tỷ lệ đúng không phải điểm TOEIC quy đổi.`)}
+    const isBlankCur=m.ans[m.cur]===undefined;
+    return `${head('Đáp án và giải thích',isLR?`Đúng ${good}/${total} (đã trả lời ${answeredCount}, bỏ trống ${blankCount}) · Ước lượng tham khảo: ${estTotal}/990 (L: ${estScore(lGood,lQs.length)} · R: ${estScore(rGood,rQs.length)}).`:`Đúng ${good}/${total} (đã trả lời ${answeredCount}, bỏ trống ${blankCount}) · tỷ lệ đúng không phải điểm TOEIC quy đổi.`)}
     <div class="grid split"><section class="card q">
-      <div class="sm mut">Câu ${m.cur+1} / ${total} ${curQ._part?`· ${esc(curQ._part)}`:''}</div>
+      <div class="row sp"><span class="sm mut">Câu ${m.cur+1} / ${total} ${curQ._part?`· ${esc(curQ._part)}`:''}</span>${isBlankCur?`<span class="badge badge-warn">Bỏ trống (Chưa trả lời)</span>`:''}</div>
       ${curQ._photo?`<img class="listening-image" src="${esc(curQ._photo)}" alt="${esc(curQ._imageAlt||curQ._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}
       ${(curQ._transcript||curQ._context)?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(curQ._transcript||curQ._context)}</p>`:''}
       <h3 class="wrap">${esc(curQ.sentence||curQ.question||curQ.prompt||'')}</h3>
       ${permFor(curQ,m,m.cur).map((oi,di)=>{const p1t=(curQ._sec==='L'&&curQ._part==='Part 1'&&curQ._rawSegs?.[oi]?.text)?curQ._rawSegs[oi].text:curQ.choices[oi];return `<button class="opt ${oi===curQ.answerIndex?'ok':oi===m.ans[m.cur]?'bad':''}" disabled aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(p1t)}${oi===curQ.answerIndex?' ✓ Đáp án đúng':oi===m.ans[m.cur]?' ✕ Bạn chọn':''}</span></button>`}).join('')}
       <div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(curQ,{segs:curQ._rawSegs||[],isPart1:curQ._sec==='L'&&curQ._part==='Part 1',perm:permFor(curQ,m,m.cur),userChoice:m.ans[m.cur]})}</div>
       <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button></div>
-    </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="qmap">${qMap(m,slice,total,rev)}</div><button class="btn" data-act="mreset">Làm bài mới</button></section></div>`;
+    </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="row sm mut" style="gap:6px"><span class="badge badge-ok">Đúng</span><span class="badge badge-err">Sai</span><span class="badge badge-warn">Bỏ trống (${blankCount})</span></div><div class="qmap">${qMap(m,slice,total,rev)}</div><button class="btn" data-act="mreset">Làm bài mới</button></section></div>`;
   }
   if(m.ph==='summary'){
     mockStopTimer();
@@ -1023,9 +1070,12 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="qmap">${qMap(m,slice,total,false)}</div><div class="stack" style="gap:8px"><button class="btn p" data-act="msubmit">Nộp bài</button><span class="sm mut">Câu đã trả lời ${nAns} · đánh dấu ${Object.keys(m.marked).length}</span></div></section></div></div>`;
 }});
 const qMap=(m,qs,total,rev)=>qs.slice(0,total).map((q,i)=>{
-  const stCls=rev?(m.ans[i]===q.answerIndex?'ok':'bad'):(i in m.ans?'done':'');
-  const stLbl=rev?(m.ans[i]===q.answerIndex?', đúng':', sai'):(i in m.ans?', đã trả lời':'');
-  return `<button class="chip ${stCls} ${m.marked[i]&&!rev?'mk':''}" data-act="goq" data-arg="${i}" aria-pressed="${i===m.cur}" aria-label="Câu ${i+1}${stLbl}${m.marked[i]?', đánh dấu xem lại':''}">${i+1}</button>`;
+  const isAns=i in m.ans;
+  const isOk=isAns&&m.ans[i]===q.answerIndex;
+  const isBlank=rev&&!isAns;
+  const stCls=rev?(isOk?'ok':isBlank?'mk':'bad'):(isAns?'done':'');
+  const stLbl=rev?(isOk?', đúng':isBlank?', bỏ trống (chưa trả lời)':', sai'):(isAns?', đã trả lời':'');
+  return `<button class="chip ${stCls} ${m.marked[i]&&!rev?'mk':''}" data-act="goq" data-arg="${i}" data-unanswered="${isBlank?1:0}" aria-pressed="${i===m.cur}" aria-label="Câu ${i+1}${stLbl}${m.marked[i]?', đánh dấu xem lại':''}">${i+1}</button>`;
 }).join('');
 
 function dedupPool(list){
@@ -1200,20 +1250,22 @@ async function finalizeMock(m){
   const nextProgress=JSON.parse(JSON.stringify(ctx.progress||{}));
   nextProgress.p5Wrong=nextProgress.p5Wrong||{};
   nextProgress.mockWrong=nextProgress.mockWrong||{};
-  let good=0;
+  let good=0,answered=0;
   qs.forEach((q,i)=>{
     const isP5=q._part==='Part 5'&&!/^listening:|^reading:/i.test(String(q.id||''));
     const wKey=String(q.id||q._key||'');
-    const isRight=m.ans[i]===q.answerIndex;
+    const isAns=m.ans[i]!==undefined;
+    if(isAns)answered++;
+    const isRight=isAns&&m.ans[i]===q.answerIndex;
     if(isRight){
       good++;
       if(isP5&&wKey&&nextProgress.p5Wrong[wKey])delete nextProgress.p5Wrong[wKey];
       if(!isP5&&q._key&&nextProgress.mockWrong[q._key])delete nextProgress.mockWrong[q._key];
-    }else if(wKey&&m.ans[i]!==undefined){
+    }else if(wKey&&isAns){
       if(isP5)nextProgress.p5Wrong[wKey]=Date.now();
       else nextProgress.mockWrong[q._key||wKey]=Date.now();
     }
-    if(m.ans[i]!==undefined){
+    if(isAns){
       const secKind=q._sec==='L'?'listening':(q._part==='Part 5'?'part5':'reading');
       const parts=String(q._key||'').split(':');
       const baseId=parts.length>=2?parts[1]:(q.id||m.mode);
@@ -1237,9 +1289,10 @@ async function finalizeMock(m){
       },isRight,{firstAttempt:true});
     }
   });
+  const unanswered=Math.max(0,qs.length-answered);
   const durationSec=Math.round(curElapsedMs(m)/1000);
   nextProgress.mockHistory=nextProgress.mockHistory||[];
-  nextProgress.mockHistory.unshift({at:Date.now(),mode:m.mode,good,total:qs.length,durationSec,limitSec:m.timed!==false?(m.limitSec||0):0,qids:qs.map(q=>q._key),ans:{...m.ans},perms:(m.perms||[]).slice(0,qs.length),marked:{...m.marked}});
+  nextProgress.mockHistory.unshift({at:Date.now(),mode:m.mode,good,answered,unanswered,total:qs.length,durationSec,limitSec:m.timed!==false?(m.limitSec||0):0,qids:qs.map(q=>q._key),ans:{...m.ans},perms:(m.perms||[]).slice(0,qs.length),marked:{...m.marked}});
   if(nextProgress.mockHistory.length>15)nextProgress.mockHistory.length=15;
   logMinutes(nextProgress,Math.max(1,Math.round((durationSec||qs.length*30)/60)));
   try{

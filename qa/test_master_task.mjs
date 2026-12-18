@@ -377,8 +377,9 @@ async function main() {
     // C. Verify sw.js includes review-bank.js & r12 cache version + responsive mobile 320x740 & tablet 768x1024 on active quiz/review/buddy
     {
       const swTxt = fs.readFileSync('sw.js', 'utf8');
-      assert(swTxt.includes('toeic-workspace-shell-v2.96.18-r12'), 'sw.js cache version not bumped to r12');
+      assert(swTxt.includes('toeic-workspace-shell-v2.96.18-r13'), 'sw.js cache version not bumped to r13');
       assert(swTxt.includes('./assets/js/modules/review-bank.js'), 'sw.js SHELL_ASSETS missing review-bank.js');
+      assert(swTxt.includes('./assets/js/modules/grammar-overrides.js'), 'sw.js SHELL_ASSETS missing grammar-overrides.js');
 
       for (const [w, h] of [[320, 740], [390, 844], [768, 1024], [1366, 768]]) {
         const ctx = await onboardedContext(browser, w, h);

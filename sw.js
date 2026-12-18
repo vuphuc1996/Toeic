@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r12';
+const CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r13';
 const SHELL_ASSETS = [
   './',
   './index.html',
@@ -19,6 +19,7 @@ const SHELL_ASSETS = [
   './assets/js/data/store.js',
   './assets/js/modules/content.js',
   './assets/js/modules/dictionary.js',
+  './assets/js/modules/grammar-overrides.js',
   './assets/js/modules/learn.js',
   './assets/js/modules/review-bank.js',
   './assets/js/modules/screens.js',

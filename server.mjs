@@ -62,7 +62,7 @@ const server = http.createServer((req, res) => {
         'Content-Type': MIME[ext] || 'application/octet-stream',
         'Cache-Control': 'no-store',
       });
-      res.end(data);
+      res.end(req.method === 'HEAD' ? undefined : data);
     });
   });
 });
@@ -70,3 +70,11 @@ const server = http.createServer((req, res) => {
 server.listen(PORT, '0.0.0.0', () => {
   console.log(`TOEIC Dictionary dev server listening on http://0.0.0.0:${PORT}`);
 });
+
+const shutdown = () => {
+  server.closeAllConnections?.();
+  server.close(() => process.exit(0));
+  setTimeout(() => process.exit(0), 500).unref();
+};
+process.on('SIGTERM', shutdown);
+process.on('SIGINT', shutdown);

@@ -293,6 +293,10 @@ export function buildBuddyReportData(progress={}, st=null, sessions={}){
     weekMinutes+=Number(days[localDateKey(d)]||0);
   }
   const gramDone=Object.keys(p.grammar||{}).length;
+  const gramPartial=Object.keys(p.grammarPartial||{}).length;
+  const gramQuestions=weakSum.grammarStats?.bankQuestionsCount||0;
+  const gramAttempts=weakSum.grammarStats?.questionsAnswered||0;
+  const vocabBreakdown=weakSum.vocabBreakdown||{total:s.total,viewedOnly:s.viewedOnly||0,tested:s.tested||0,mastered:s.mastered||0,weak:0};
   const lisDone=Object.keys(p.listeningDone||{}).length;
   const readDone=Object.keys(p.readingDone||{}).length;
   const roadDone=Object.keys(p.roadmap||{}).length;
@@ -311,7 +315,8 @@ export function buildBuddyReportData(progress={}, st=null, sessions={}){
   const topWeakVocabCount=weakSum.weakWords.length;
 
   const strengths=[];
-  if(s.learned>=10)strengths.push(`Đã ghi nhận học ${s.learned} từ vựng (${s.mastered} từ thành thạo, box ≥ 5).`);
+  if(vocabBreakdown.tested>=10)strengths.push(`Đã kiểm tra ghi nhớ ${vocabBreakdown.tested} từ vựng (${s.mastered} từ thành thạo, box ≥ 5).`);
+  else if(s.learned>=10)strengths.push(`Đã ghi nhận học ${s.learned} từ vựng (${s.mastered} từ thành thạo, box ≥ 5).`);
   if(weakSum.totals.recovered>0)strengths.push(`Đã làm lại & sửa đúng ${weakSum.totals.recovered}/${weakSum.totals.wrong} lượt sai (phục hồi ${weakSum.totals.recoveryPct}%).`);
   if(weakSum.totals.attempts>=5&&weakSum.totals.accuracyPct>=75)strengths.push(`Tỉ lệ đúng trên ngân hàng ôn tập đạt ${weakSum.totals.accuracyPct}% qua ${weakSum.totals.attempts} lượt trả lời.`);
   if(ev.skills.L!==null&&ev.skills.L>=65)strengths.push(`Kỹ năng Nghe hiểu đạt ${ev.skills.L}% qua ${ev.details.L.count} bài (${ev.details.L.correct}/${ev.details.L.total} câu đúng).`);
@@ -321,9 +326,11 @@ export function buildBuddyReportData(progress={}, st=null, sessions={}){
 
   const improvements=[];
   if(topWeakGrammar.length){
-    improvements.push(`Chủ điểm Ngữ pháp yếu nhất: “${topWeakGrammar[0].title}” (${topWeakGrammar[0].wrong} lỗi sai${topWeakGrammar[0].unresolved?`, ${topWeakGrammar[0].unresolved} câu chưa sửa đúng`:''}).`);
+    const g0=topWeakGrammar[0];
+    improvements.push(`Chủ điểm Ngữ pháp yếu nhất: “${g0.title}” (${g0.wrong}/${g0.attempts} sai${g0.smallSample?' · cần theo dõi thêm':''}${g0.unresolved?`, ${g0.unresolved} câu chưa sửa đúng`:''}).`);
   }
   if(topWeakVocabCount>0)improvements.push(`Có ${topWeakVocabCount} từ vựng thuộc nhóm hay quên / sai — nên luyện dạng điền chữ cái còn thiếu.`);
+  if(gramPartial>0)improvements.push(`Còn ${gramPartial} bài Ngữ pháp đang làm dở — nên hoàn thành nốt để chấm đủ điểm.`);
   if(rbStats.wrong>0)improvements.push(`Ngân hàng ôn tập còn ${rbStats.wrong} câu đang ở trạng thái sai chưa sửa đúng.`);
   if(s.due>0)improvements.push(`Có ${s.due} từ vựng đã đến hạn ôn tập ngắt quãng.`);
   if(wrongCount>0)improvements.push(`Còn ${wrongCount} câu Part 5 từng trả lời sai chưa ôn lại đúng.`);
@@ -348,7 +355,7 @@ export function buildBuddyReportData(progress={}, st=null, sessions={}){
   else if(readDone<2)nextSuggestion={text:'Hoàn thành thêm bài Đọc hiểu Part 6–7 để tăng phản xạ đọc tìm từ khóa.',href:'#/reading',label:'Luyện Đọc hiểu'};
   else if(gramDone<5)nextSuggestion={text:'Học thêm 1 chủ điểm Ngữ pháp trọng tâm và làm 5 câu kiểm tra cuối bài.',href:'#/grammar',label:'Mở Ngữ pháp'};
 
-  return {s,ev,bd,weakSum,rbStats,topWeakGrammar,topWeakVocabCount,weekMinutes,gramDone,lisDone,readDone,roadDone,mh,wrongCount,mockOtherWrongCount,strengths,improvements,warnings,nextSuggestion};
+  return {s,ev,bd,weakSum,rbStats,topWeakGrammar,topWeakVocabCount,vocabBreakdown,weekMinutes,gramDone,gramPartial,gramQuestions,gramAttempts,lisDone,readDone,roadDone,mh,wrongCount,mockOtherWrongCount,strengths,improvements,warnings,nextSuggestion};
 }
 
 export function renderBuddyReportCard(progress={}, st=null, sessions={}){
@@ -365,9 +372,9 @@ export function renderBuddyReportCard(progress={}, st=null, sessions={}){
       <span class="badge">${r.bd.unlocked}/${r.bd.total} huy hiệu</span>
     </div>
     <div class="report-kpis">
-      <div class="rkpi"><span class="sm mut">Từ vựng đã ghi nhận</span><b>${r.s.total} từ</b><small class="mut">${r.s.learned} đã học · ${r.s.mastered} thành thạo · ${r.s.due} đến hạn</small></div>
+      <div class="rkpi"><span class="sm mut">Từ vựng đã ghi nhận</span><b>${r.s.total} từ</b><small class="mut">${r.vocabBreakdown.tested} đã kiểm tra (${r.s.mastered} thành thạo) · ${r.vocabBreakdown.viewedOnly} mới xem · ${r.s.due} đến hạn</small></div>
       <div class="rkpi"><span class="sm mut">Thời gian đã ghi nhận (7 ngày)</span><b>${r.weekMinutes} phút</b><small class="mut">Từ Flashcards, Ôn tập &amp; Thi thử · Hôm nay: ${r.s.todayMinutes}/20 phút</small></div>
-      <div class="rkpi"><span class="sm mut">Bài học đã hoàn thành</span><b>${r.gramDone} NP · ${r.lisDone} Nghe · ${r.readDone} Đọc</b><small class="mut">Lộ trình: ${r.roadDone} bài</small></div>
+      <div class="rkpi"><span class="sm mut">Bài học đã hoàn thành</span><b>${r.gramDone} NP · ${r.lisDone} Nghe · ${r.readDone} Đọc</b><small class="mut">${r.gramQuestions} câu NP đã ôn${r.gramPartial?` · ${r.gramPartial} bài NP dở`:''} · Lộ trình: ${r.roadDone} bài</small></div>
       <div class="rkpi"><span class="sm mut">Lịch sử Thi thử</span><b>${r.mh.length} lượt thi</b><small class="mut">${lastMock?`Gần nhất: ${lastMock.good}/${lastMock.total} câu`:'Chưa có bài thi thử'}</small></div>
     </div>
     <div class="card tint stack" style="gap:8px">
@@ -378,7 +385,7 @@ export function renderBuddyReportCard(progress={}, st=null, sessions={}){
         <span class="badge">Phục hồi sai: ${rbRec}</span>
         <span class="badge ${r.rbStats.wrong?'badge-warn':''}">${r.rbStats.wrong} mục chờ sửa</span>
       </div>
-      ${r.topWeakGrammar.length?`<div class="stack" style="gap:6px"><span class="sm mut">Chủ điểm Ngữ pháp có lỗi sai gần đây (nhấn để mở thẳng bài học):</span><div class="row">${r.topWeakGrammar.map(g=>`<button type="button" class="btn sm" data-act="opengram" data-arg="${esc(g.id)}">${esc(g.title)} (${g.wrong} sai)</button>`).join('')}</div></div>`:`<p class="sm mut" style="margin:0">Chưa ghi nhận chủ điểm Ngữ pháp bị sai — làm trắc nghiệm trong mục Ngữ pháp hoặc Ôn tập để Buddy theo dõi tự động.</p>`}
+      ${r.topWeakGrammar.length?`<div class="stack" style="gap:6px"><span class="sm mut">Chủ điểm Ngữ pháp có lỗi sai gần đây (nhấn để mở thẳng bài học):</span><div class="row">${r.topWeakGrammar.map(g=>`<button type="button" class="btn sm" data-act="opengram" data-arg="${esc(g.id)}">${esc(g.title)} (${g.wrong}/${g.attempts} sai${g.smallSample?' · cần theo dõi thêm':''})</button>`).join('')}</div></div>`:`<p class="sm mut" style="margin:0">Chưa ghi nhận chủ điểm Ngữ pháp bị sai — làm trắc nghiệm trong mục Ngữ pháp hoặc Ôn tập để Buddy theo dõi tự động.</p>`}
       <div class="row">
         <button type="button" class="btn p sm" data-act="focusreview" data-arg="${esc(r.topWeakGrammar[0]?.id||'')}">Ôn câu &amp; từ đang yếu →</button>
         <button type="button" class="btn sm" data-act="focusvocabfill" data-arg="vocab">Luyện điền từ hay sai (${r.topWeakVocabCount}) →</button>
@@ -442,7 +449,7 @@ function buildContextReply(low){
         return {mood:'thinking',html:`<b>GỢI Ý ÔN TẬP (CHƯA MỞ ĐÁP ÁN)</b><p class="sm" style="margin-top:4px">Nguồn: <b>${esc(item.sourceTitle||item.kind)}</b> · Mức ưu tiên: <b>${esc(item.tierLabel||'Ôn tập')}</b>.</p><p class="sm mut">Hãy tự nhớ hoặc nghe lại trước khi chọn. Nếu lỡ sai, câu sẽ tự quay lại để bạn làm lại đến khi đúng.</p><div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
       }
       const title=item.itemType==='vocab'?item.word:(item.sourceTitle||'Câu ôn tập');
-      const exp=item.itemType==='vocab'?`<p class="sm">Nghĩa: <b>${esc(item.meaning)}</b></p>`:formatExplanationHtml({choices:item.choices,answerIndex:item.answerIndex,explanation:item.explanation},{segs:(item.rawSegments||[]).map(t=>({text:t})),isPart1:!!item.isPart1,perm:item.perm});
+      const exp=item.itemType==='vocab'?`<p class="sm">Nghĩa: <b>${esc(item.meaning)}</b></p>`:formatExplanationHtml({choices:item.choices,answerIndex:item.answerIndex,explanation:item.explanation,answerExplanation:item.answerExplanation,choiceExplanations:item.choiceExplanations,grammarRule:item.grammarRule},{segs:(item.rawSegments||[]).map(t=>({text:t})),isPart1:!!item.isPart1,perm:item.perm});
       return {mood:'thinking',html:`<b>GIẢI THÍCH MỤC ĐANG ÔN: ${esc(title)}</b><div class="exp-detail" style="margin-top:6px">${exp}</div><div class="row" style="margin-top:8px"><button class="btn sm" data-a="topics">← Chọn chủ đề khác</button></div>`};
     }
   }
@@ -484,8 +491,8 @@ async function resolveCompanionReply(t){
     if(!wg.length&&!ww){
       return {mood:'curious',html:`Hiện tại chưa ghi nhận chủ điểm Ngữ pháp hay từ vựng bị sai nhiều! Hãy làm bài Ngữ pháp, Flashcards hoặc Thi thử để mình phân tích điểm yếu chính xác hơn.<div class="row" style="margin-top:8px"><a class="btn sm" href="#/grammar" data-a="link">Mở Ngữ pháp</a><button class="btn sm" data-a="topics">← Chủ đề khác</button></div>`};
     }
-    const wgHtml=wg.length?`<ul class="report-list">${wg.map(g=>`<li><b>${esc(g.title)}</b> (${g.wrong} sai / ${g.right} đúng)</li>`).join('')}</ul>`:'<p class="sm mut">Chưa có lỗi ngữ pháp nổi bật.</p>';
-    return {mood:'determined',html:`<b>BUDDY – PHÂN TÍCH ĐIỂM YẾU</b>${wgHtml}<p class="sm" style="margin-top:6px">Từ vựng cần củng cố (dễ sai/mới): <b>${ww}</b> từ.</p><div class="row" style="margin-top:8px">${wg[0]?`<button class="btn sm p" data-a="opengram" data-arg="${esc(wg[0].id)}">Mở bài ${esc(wg[0].title)}</button>`:''}<button class="btn sm" data-a="focusreview" data-arg="${esc(wg[0]?.id||'')}">Ôn câu yếu ngay</button><button class="btn sm" data-a="topics">← Chủ đề khác</button></div>`};
+    const wgHtml=wg.length?`<ul class="report-list">${wg.map(g=>`<li><b>${esc(g.title)}</b> (${g.wrong}/${g.attempts} sai · ${g.right} đúng${g.smallSample?' · cần theo dõi thêm':''})</li>`).join('')}</ul>`:'<p class="sm mut">Chưa có lỗi ngữ pháp nổi bật.</p>';
+    return {mood:'determined',html:`<b>BUDDY – PHÂN TÍCH ĐIỂM YẾU</b>${wgHtml}<p class="sm" style="margin-top:6px">Từ vựng cần củng cố (đã từng sai): <b>${ww}</b> từ.</p><div class="row" style="margin-top:8px">${wg[0]?`<button class="btn sm p" data-a="opengram" data-arg="${esc(wg[0].id)}">Mở bài ${esc(wg[0].title)}</button>`:''}<button class="btn sm" data-a="focusreview" data-arg="${esc(wg[0]?.id||'')}">Ôn câu yếu ngay</button><button class="btn sm" data-a="topics">← Chủ đề khác</button></div>`};
   }
   if(/báo cáo|tiến độ|thống kê|tổng kết/i.test(low)){
     const r=buildBuddyReportData(ctx.progress,ctx.stats,getSessions());

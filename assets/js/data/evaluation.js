@@ -56,12 +56,16 @@ export function computeEvaluation(progress={}, sessions={}){
   const toeicR=enoughForRef?round5(R/100*495):null;
   const toeicTotal=enoughForRef?(toeicL+toeicR):null;
 
+  const gPartialCount=Object.keys(p.grammarPartial||{}).length;
+  const gQuestionsCount=weak.grammarStats?.bankQuestionsCount||0;
+  const vb=weak.vocabBreakdown||{viewedOnly:0,tested:0,mastered:0};
+
   return {
     enoughForRef,
     skills:{L,R,W:drafts.length,S:spCount},
     details:{
       L:{...lSum,scorePct:L},
-      R:{...rSum,scorePct:R,grammarCount:gEntries.length,mockCount:mh.length},
+      R:{...rSum,scorePct:R,grammarCount:gEntries.length,grammarPartialCount:gPartialCount,grammarQuestionsCount:gQuestionsCount,mockCount:mh.length},
       W:{count:drafts.length,ungraded:true},
       S:{count:spCount,ungraded:true}
     },
@@ -79,7 +83,10 @@ export function computeEvaluation(progress={}, sessions={}){
       accuracyPct:weak.totals.accuracyPct,
       recoveryPct:weak.totals.recoveryPct,
       weakGrammarCount:weak.weakGrammarTopics.length,
-      weakWordsCount:weak.weakWords.length
+      weakWordsCount:weak.weakWords.length,
+      vocabViewedOnly:vb.viewedOnly,
+      vocabTested:vb.tested,
+      vocabMastered:vb.mastered
     },
     lrAvg,
     cefr,

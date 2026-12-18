@@ -529,15 +529,17 @@ export function formatExplanationHtml(q, opts={}){
   const segs=opts.segs||[],transList=opts.transList||[];
   const ch=q.choices||[];
   const perm=Array.isArray(opts.perm)&&opts.perm.length===ch.length?opts.perm:ch.map((_,i)=>i);
+  const choiceExps=Array.isArray(q.choiceExplanations)&&q.choiceExplanations.length===ch.length?q.choiceExplanations:null;
   const lines=perm.map((oi,di)=>{
     const ltr='ABCD'[di]||String(di+1);
     const isOk=oi===q.answerIndex,isUser=opts.userChoice===oi;
     const tag=isOk?'<span class="hl-ok">✓ Đáp án đúng</span>':isUser?'<span class="hl-cue">✕ Bạn chọn sai</span>':'<span class="mut">Loại trừ</span>';
     const txt=(opts.isPart1&&segs[oi]?.text)?segs[oi].text:ch[oi];
     const vi=(opts.isPart1&&transList[oi])?` <span class="mut">(${esc(transList[oi].replace(/^[A-D]\.\s*/,''))})</span>`:'';
-    return `<div class="exp-line"><b>${ltr}.</b> ${esc(txt||'')}${vi} · ${tag}</div>`;
+    const cExp=choiceExps?String(choiceExps[oi]||'').trim():'';
+    return `<div class="exp-line"><b>${ltr}.</b> ${esc(txt||'')}${vi} · ${tag}${cExp?`<div class="sm mut" style="margin-top:2px">${fmt(cExp)}</div>`:''}</div>`;
   }).join('');
-  let rawExp=String(q.explanation||'').trim()
+  let rawExp=String(q.answerExplanation||q.explanation||'').trim()
     .replace(/\s+(?=[A-D][\.:]\s)/g,'\n')
     .replace(/\s+(?=Đáp án\s+[A-D])/g,'\n');
   const isShuffled=perm.some((oi,di)=>oi!==di);
@@ -563,6 +565,10 @@ export function formatExplanationHtml(q, opts={}){
       rawExp=[...lead,...optRows].join('\n');
     }
   }
+  const ruleTxt=String(q.grammarRule||'').trim();
+  const tipTxt=opts.includeTip?String(q.tip||'').trim():'';
   const expHtml=rawExp?`<div class="exp-detail">${rawExp.split(/\n+/).map(p=>`<p>${fmt(p)}</p>`).join('')}</div>`:'';
-  return `<div class="stack" style="gap:6px">${lines}${expHtml}</div>`;
+  const ruleHtml=ruleTxt?`<div class="sm" style="margin-top:2px"><b>Cấu trúc:</b> <code>${esc(ruleTxt)}</code></div>`:'';
+  const tipHtml=tipTxt?`<div class="sm" style="margin-top:2px"><b>Mẹo nhanh:</b> ${esc(tipTxt)}</div>`:'';
+  return `<div class="stack" style="gap:6px">${lines}${expHtml}${ruleHtml}${tipHtml}</div>`;
 }

@@ -1,4 +1,5 @@
 // Static JSON loader: fetch + memory cache + small sessionStorage cache for index files.
+import {applyGrammarRuntimeOverrides} from '../modules/grammar-overrides.js';
 const mem={},srcMeta={},CACHE_MAX=30*1024;
 async function cached(path,small,fresh=false){
   const offline=typeof navigator!=='undefined'&&navigator.onLine===false;
@@ -39,7 +40,7 @@ export const manifest=(fresh=false)=>loadJSON(DATA_PATHS.manifest,true,fresh);
 export const letterList=m=>Array.isArray(m?.letters)?m.letters.map(l=>typeof l==='string'?l:l.letter):Object.keys(m?.letters||{});
 export const categories=()=>loadJSON('data/categories.json',true);
 export const letterWords=async letter=>(await loadJSON(`data/vocabulary/${letter}.json`)).words;
-export const grammarLessons=async(fresh=false)=>(await loadJSON(DATA_PATHS.grammar,true,fresh)).lessons;
+export const grammarLessons=async(fresh=false)=>applyGrammarRuntimeOverrides((await loadJSON(DATA_PATHS.grammar,true,fresh)).lessons);
 export const listeningLibrary=async(fresh=false)=>(await loadJSON(DATA_PATHS.listening,true,fresh)).listening;
 export const readingLibrary=async(fresh=false)=>(await loadJSON(DATA_PATHS.reading,true,fresh)).readings;
 export const readingLibraryActive=async(fresh=false)=>(await readingLibrary(fresh)).filter(r=>r?.editorialStatus!=='archived-reading-part5');

@@ -5,7 +5,7 @@ export const PKEY='tw.progress.v1';
 const DAY=86400000;
 // Leitner-style boxes (box 0 = new/again, 6 = mastered); intervals in days.
 const BOX_DAYS=[0,1,3,7,14,30,60];
-export const emptyProgress=()=>({words:{},days:{},totals:{sessions:0,wordsSeen:0,reviews:0},grammar:{},grammarScore:{},listeningDone:{},listeningScore:{},readingDone:{},readingScore:{},roadmap:{},roadmapScore:{},roadmapAns:{},roadmapSel:null,speakingDone:{},p5Wrong:{},mockWrong:{},mockHistory:[],mockTests:[],placement:null});
+export const emptyProgress=()=>({words:{},days:{},totals:{sessions:0,wordsSeen:0,reviews:0},grammar:{},grammarScore:{},grammarPartial:{},listeningDone:{},listeningScore:{},readingDone:{},readingScore:{},roadmap:{},roadmapScore:{},roadmapAns:{},roadmapSel:null,speakingDone:{},p5Wrong:{},mockWrong:{},mockHistory:[],mockTests:[],placement:null});
 function normalizeProgress(p){
   if(!p||typeof p!=='object'||Array.isArray(p))return emptyProgress();
   return {
@@ -14,6 +14,7 @@ function normalizeProgress(p){
     totals:{sessions:Number(p.totals?.sessions)||0,wordsSeen:Number(p.totals?.wordsSeen)||0,reviews:Number(p.totals?.reviews)||0},
     grammar:p.grammar&&typeof p.grammar==='object'?p.grammar:{},
     grammarScore:p.grammarScore&&typeof p.grammarScore==='object'?p.grammarScore:{},
+    grammarPartial:p.grammarPartial&&typeof p.grammarPartial==='object'&&!Array.isArray(p.grammarPartial)?p.grammarPartial:{},
     roadmap:p.roadmap&&typeof p.roadmap==='object'?p.roadmap:{},
     roadmapScore:p.roadmapScore&&typeof p.roadmapScore==='object'?p.roadmapScore:{},
     roadmapAns:p.roadmapAns&&typeof p.roadmapAns==='object'?p.roadmapAns:{},
@@ -36,22 +37,27 @@ export async function writeProgress(p){p.savedAt=Date.now();await idb.set(PKEY,p
 export function recordAnswer(p,wordId,quality){
   // quality: 0 forgotten, 1 shaky, 2 known
   const w=p.words[wordId]||{box:0,seen:0,right:0,wrong:0,last:0,due:0};
-  w.seen++;w.last=Date.now();
-  if(quality===0){w.wrong++;w.box=Math.max(0,w.box-1)}
-  else{w.right++;if(quality===2)w.box=Math.min(6,w.box+1);else w.box=Math.max(0,Math.min(6,w.box))}
+  w.seen=(Number(w.seen)||0)+1;w.last=Date.now();
+  w.lastResult=quality===0?0:1;
+  if(quality===0){w.wrong=(Number(w.wrong)||0)+1;w.box=Math.max(0,(Number(w.box)||0)-1)}
+  else{w.right=(Number(w.right)||0)+1;if(quality===2)w.box=Math.min(6,(Number(w.box)||0)+1);else w.box=Math.max(0,Math.min(6,(Number(w.box)||0)))}
   w.due=Date.now()+Math.max(1,BOX_DAYS[w.box]||1)*DAY;
-  p.words[wordId]=w;p.totals.reviews++;
+  p.words[wordId]=w;p.totals.reviews=(Number(p.totals.reviews)||0)+1;
   return w;
 }
-export function markSeen(p,wordId){const w=p.words[wordId]||{box:0,seen:0,right:0,wrong:0,last:0,due:0};w.seen++;w.last=Date.now();if(!w.due)w.due=Date.now()+DAY;p.words[wordId]=w;p.totals.wordsSeen++}
+export function markSeen(p,wordId){const w=p.words[wordId]||{box:0,seen:0,right:0,wrong:0,last:0,due:0};w.seen=(Number(w.seen)||0)+1;w.last=Date.now();if(!w.due)w.due=Date.now()+DAY;p.words[wordId]=w;p.totals.wordsSeen=(Number(p.totals.wordsSeen)||0)+1}
 export function localDateKey(date=new Date()){const y=date.getFullYear(),m=String(date.getMonth()+1).padStart(2,'0'),d=String(date.getDate()).padStart(2,'0');return y+'-'+m+'-'+d}
 export function logMinutes(p,mins,dateKey){const k=dateKey||localDateKey();p.days[k]=(p.days[k]||0)+Math.max(0,Math.round(mins));return p.days[k]}
 export const dueList=p=>{const now=Date.now();return Object.entries(p?.words||{}).filter(([,w])=>(w.due||0)<=now).map(([id])=>id)};
 export function stats(p){
   const all=Object.values(p?.words||{}),n=all.length;
+  const viewedOnly=all.filter(w=>(w.seen||0)>0&&!(w.right||0)&&!(w.wrong||0)).length;
+  const tested=all.filter(w=>(w.right||0)+(w.wrong||0)>0).length;
+  const weak=all.filter(w=>(w.wrong||0)>0&&((w.box||0)<5||w.lastResult===0)).length;
+  const developing=all.filter(w=>(w.box||0)>=2&&(w.box||0)<5).length;
   const learned=all.filter(w=>w.box>=2).length,mastered=all.filter(w=>w.box>=5).length;
   const today=localDateKey();
-  return {total:n,learned,mastered,due:dueList(p||{words:{}}).length,todayMinutes:(p?.days||{})[today]||0,totals:(p?.totals)||{sessions:0,wordsSeen:0,reviews:0}};
+  return {total:n,learned,mastered,viewedOnly,tested,weak,developing,due:dueList(p||{words:{}}).length,todayMinutes:(p?.days||{})[today]||0,totals:(p?.totals)||{sessions:0,wordsSeen:0,reviews:0}};
 }
 // --- Flashcards / Review word pools ---
 let letterIndex=null;
