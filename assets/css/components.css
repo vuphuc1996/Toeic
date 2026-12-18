@@ -9,7 +9,7 @@
 @media (hover:hover){.btn:hover{background:#f0f4ff;border-color:#c9d6f5}.btn.p:hover{background:var(--blue-d)}.nv:hover{background:#f3f6fc}.card.link:hover{border-color:#b9c9f2}}
 .btn:active{transform:scale(.97)}.btn:disabled,.btn[aria-disabled=true]{opacity:.5;cursor:not-allowed;transform:none}
 .btn.busy{pointer-events:none;opacity:.85}.btn.busy::after{content:"";width:1em;height:1em;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite}
-.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--mut);font:inherit;cursor:pointer;transition:background var(--t-fast),color var(--t-fast),border-color var(--t-fast)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:44px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--mut);font:inherit;cursor:pointer;transition:background var(--t-fast),color var(--t-fast),border-color var(--t-fast)}
 .chips.wrap-chips .chip{height:auto;max-width:100%;padding:8px 14px;text-align:left;overflow-wrap:anywhere}
 .chip[aria-pressed=true],.chip[aria-selected=true]{background:var(--blue);border-color:var(--blue);color:#fff}.chip[aria-pressed=true]::before,.chip[aria-selected=true]::before{content:"✓ "}
 .field{width:100%;min-height:44px;padding:10px 12px;border:1px solid #cdd6e6;border-radius:10px;background:#fff;font:inherit;font-size:1rem;color:var(--ink);transition:border-color var(--t-fast),box-shadow var(--t-fast)}

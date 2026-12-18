@@ -274,6 +274,7 @@ async function main() {
 
       // 5) Unified Review Engine (#/review)
       await pg.goto(baseUrl + '#/review');
+      await pg.reload();
       await pg.waitForSelector('[data-act=rstart][data-arg="all"]');
       await pg.click('[data-act=rstart][data-arg="all"]');
       await pg.waitForSelector('[data-act=rquizans],[data-act=rfillsub]');

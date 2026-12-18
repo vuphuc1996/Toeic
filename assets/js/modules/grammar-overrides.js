@@ -21,44 +21,44 @@ const CLONED_SIGNATURES = new Set([
   [
     'The board reached a final _____ on the warehouse expansion.',
     'Please review the _____ instructions carefully before assembling the unit.',
-    'The technician spoke _____ to reassure the worried client.',
-    'We need to _____ the shipping schedule before noon.',
-    'Every _____ must wear a visible security badge inside the plant.'
+    'Our customer service team responds _____ to all urgent inquiries.',
+    'Mr. Park has _____ experience in international freight forwarding.',
+    'There is a _____ of training workshops available this semester.'
   ].map(normStem).join('||'),
   [
     'All travel reimbursement forms must be _____ by Friday afternoon.',
     'The number of online subscribers _____ increased by twenty percent.',
     'The manager recommended that the intern _____ the safety briefing.',
-    'We look forward to _____ your feedback on the prototype.',
-    'The committee agreed _____ the revised budget at its next meeting.'
+    'We will have a certified electrician _____ the backup generator.',
+    'The marketing team plans _____ a new loyalty program next month.'
   ].map(normStem).join('||'),
   [
     'Our logistics partner _____ three new hubs since last year.',
     'The CEO _____ the annual award ceremony last Friday evening.',
-    'By the time the auditors arrived, the finance team _____ the report.',
-    'The company shuttle _____ from the main terminal every thirty minutes.',
-    'Next Tuesday, the engineering team _____ the new tracking dashboard.'
+    'By next quarter, the factory _____ installing the automated line.',
+    'The shuttle bus _____ from the main entrance every thirty minutes.',
+    'Currently, the IT department _____ all office laptops to Windows 11.'
   ].map(normStem).join('||'),
   [
     'The updated manual is much _____ to follow than the previous edition.',
     'All confidential contracts must be filed _____ in the locked cabinet.',
-    'Only a _____ number of seats remain for the afternoon workshop.',
-    'The _____ presentation kept everyone engaged for two hours.',
-    'Please submit the expense claim _____ to Friday at 5:00 p.m.'
+    'The quarterly review meeting will begin promptly _____ 9:00 a.m.',
+    'Customers were very _____ with the speed of our technical support.',
+    "This year's conference attracted the _____ number of exhibitors ever."
   ].map(normStem).join('||'),
   [
     '_____ the heavy traffic, the courier delivered the parcel on schedule.',
     'The candidate _____ portfolio impressed the panel was hired immediately.',
-    'If the supplier _____ the parts before noon, assembly can begin today.',
-    'The manual clearly explains _____ employees can reset their passwords.',
-    '_____ the contract carefully, the legal director signed the final page.'
+    'The warranty is void _____ the product is serviced by an authorized dealer.',
+    'Please let us know _____ the new schedule works for your team.',
+    'The hotel _____ we stayed during the trade show was near the venue.'
   ].map(normStem).join('||'),
   [
     '_____ the Tokyo office and the Osaka branch exceeded their sales quotas.',
     'Sales grew by 15%; _____, operating costs also rose slightly.',
-    'The maintenance window starts _____ 11:00 p.m. and ends at 2:00 a.m.',
-    'All purchase orders must be approved _____ the department head.',
-    'Applicants may submit the form either online _____ in person.'
+    'You may submit your feedback _____ by email or through the portal.',
+    '_____ the printer was out of ink, we sent the handouts digitally.',
+    'The shipment was delayed; _____, the client still renewed the contract.'
   ].map(normStem).join('||')
 ]);
 
@@ -2044,6 +2044,168 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       tip: 'Gặp "___ that + S + V" mang nghĩa "miễn là" → chọn "provided (that)" hoặc "assuming (that)".',
       grammarRule: 'provided (that) + S + V (= if)'
     }
+  },
+
+  'batch025-parallel-structure-toeic': {
+    2: {
+      explanation: "C. 'or' đúng: cặp liên từ tương quan cố định 'either A or B' (= hoặc A hoặc B). A ('nor') đi với 'neither'. B ('but') đi với 'not only... but also'. D ('yet') không ghép với 'either'.",
+      choiceExplanations: [
+        "'nor' đi thành cặp với 'neither' (neither ... nor), không đi với 'either'.",
+        "'but' không đi thành cặp với 'either'.",
+        "'or' đúng: cấu trúc liên từ tương quan chuẩn 'either ... or'.",
+        "'yet' không ghép thành cặp liên từ với 'either'."
+      ],
+      tip: 'Nhớ cặp cố định: either...or / neither...nor / both...and / not only...but also.',
+      grammarRule: 'either A or B'
+    }
+  },
+
+  'gerund-infinitive': {
+    1: {
+      explanation: "C. 'to consider' đúng: động từ 'agree' luôn đi với động từ nguyên mẫu có 'to' ('agree to V' = đồng ý làm gì). A ('considering') là V-ing, B ('consider') thiếu 'to', D ('considered') là quá khứ phân từ.",
+      choiceExplanations: [
+        "'considering' (V-ing) sai vì sau 'agree' dùng 'to V', không dùng V-ing.",
+        "'consider' (V0) sai vì thiếu 'to' sau 'agree'.",
+        "'to consider' đúng: cấu trúc 'agree + to V'.",
+        "'considered' (V2/V3) không hợp sau động từ chính 'agreed'."
+      ],
+      tip: 'Động từ chỉ quyết định/cam kết (agree, decide, plan, refuse, promise) + to V.',
+      grammarRule: 'agree + to V'
+    }
+  },
+
+  'verb-patterns-toeic': {
+    1: {
+      explanation: "D. 'sending' đúng: động từ 'avoid' (= tránh làm gì) bắt buộc đi với danh động từ V-ing ('avoid V-ing'). A/B/C ('send / to send / sent') đều sai cấu trúc theo sau 'avoid'.",
+      choiceExplanations: [
+        "'send' (V0) sai cấu trúc theo sau 'avoid'.",
+        "'to send' (to V) sai vì 'avoid' đi với V-ing, không đi với 'to V'.",
+        "'sent' (V2/V3) sai dạng sau 'avoid'.",
+        "'sending' đúng: cấu trúc bắt buộc 'avoid + V-ing'."
+      ],
+      tip: 'Nhóm động từ + V-ing hay gặp: avoid, enjoy, finish, consider, postpone, suggest.',
+      grammarRule: 'avoid + V-ing'
+    }
+  },
+
+  'gerund-infinitive-business-verbs-toeic': {
+    0: {
+      explanation: "C. 'to review' đúng: 'agree' đòi hỏi tân ngữ là động từ nguyên mẫu có 'to' ('agreed to review the revised budget'). A ('review') thiếu 'to', B ('reviewing') dùng sai V-ing, D ('reviewed') sai thì/dạng.",
+      choiceExplanations: [
+        "'review' (V0) sai vì 'agree' phải có 'to'.",
+        "'reviewing' (V-ing) không đi trực tiếp sau 'agree'.",
+        "'to review' đúng: cấu trúc 'agree + to V'.",
+        "'reviewed' (V2/V3) sai dạng."
+      ],
+      tip: 'agree / plan / intend / expect + to V.',
+      grammarRule: 'agree + to V'
+    },
+    1: {
+      explanation: "C. 'restarting' đúng: sau 'avoid' bắt buộc dùng V-ing ('avoided restarting the system' = tránh khởi động lại hệ thống). A ('restart'), B ('to restart'), D ('restarted') đều sai mẫu động từ của 'avoid'.",
+      choiceExplanations: [
+        "'restart' (V0) sai sau 'avoid'.",
+        "'to restart' (to V) sai vì 'avoid' chỉ đi với V-ing.",
+        "'restarting' đúng: 'avoid + V-ing'.",
+        "'restarted' (V2/V3) sai dạng."
+      ],
+      tip: 'avoid + V-ing (không bao giờ dùng avoid + to V).',
+      grammarRule: 'avoid + V-ing'
+    }
+  },
+
+  'batch025-subjunctive-recommendation-toeic': {
+    2: {
+      explanation: "A. 'confirm' đúng: cấu trúc giả định thức sau 'suggest that + S + (should) + V0' nên động từ 'confirm' giữ dạng nguyên mẫu không chia thì dù ngữ cảnh quá khứ ('suggested'). B/C/D đều chia dạng sai.",
+      choiceExplanations: [
+        "'confirm' đúng: nguyên mẫu không 'to' (V0) trong mệnh đề giả định 'suggest that S + V0'.",
+        "'confirms' sai vì thêm '-s' (và chủ ngữ là 'we').",
+        "'confirmed' sai vì chia quá khứ thay vì V0 trong giả định thức.",
+        "'confirming' sai vì thiếu trợ động từ và không phải V0."
+      ],
+      tip: 'recommend / suggest / request / insist + that + S + V0 (nguyên mẫu).',
+      grammarRule: 'suggest + that + S + V0'
+    }
+  },
+
+  'prepositions-time': {
+    0: {
+      explanation: "C. 'at' đúng: với mốc giờ cụ thể trên đồng hồ ('8:30 a.m.'), tiếng Anh luôn dùng giới từ 'at'. 'in' dùng cho tháng/năm/mùa, 'on' dùng cho ngày/thứ, 'by' mang nghĩa 'trước hạn chót' chứ không phải giờ bắt đầu.",
+      choiceExplanations: [
+        "'in' dùng cho khoảng thời gian dài (tháng, năm, buổi), không dùng cho giờ cụ thể.",
+        "'on' dùng cho thứ hoặc ngày cụ thể.",
+        "'at' đúng: dùng trước mốc giờ cụ thể ('at 8:30 a.m.').",
+        "'by' nghĩa là 'muộn nhất là trước...', không diễn tả thời điểm bắt đầu cuộc họp."
+      ],
+      tip: 'Quy tắc giới từ thời gian: at (giờ) · on (ngày/thứ) · in (tháng/năm/mùa).',
+      grammarRule: 'at + giờ cụ thể'
+    },
+    1: {
+      explanation: "C. 'in' đúng: trước tên tháng đứng riêng lẻ không kèm ngày ('September'), ta dùng giới từ 'in'. 'at' dùng cho giờ, 'on' dùng khi có ngày cụ thể (vd: on September 15), 'to' không chỉ thời điểm diễn ra.",
+      choiceExplanations: [
+        "'at' dùng cho giờ cụ thể hoặc 'at noon/night', không dùng trước tên tháng.",
+        "'on' chỉ dùng khi có ngày cụ thể kèm theo (vd: on September 5).",
+        "'in' đúng: dùng trước tên tháng đứng riêng ('in September').",
+        "'to' chỉ đích đến hoặc khoảng 'from...to...', không dùng ở đây."
+      ],
+      tip: 'in + tháng (in September), nhưng on + tháng + ngày (on September 10).',
+      grammarRule: 'in + tháng/năm'
+    }
+  },
+
+  'comparatives': {
+    0: {
+      explanation: "B. 'shorter' đúng: có từ nối so sánh hơn 'than' phía sau chỗ trống → tính từ ngắn 'short' phải thêm đuôi '-er' thành 'shorter'. A ('short') là dạng gốc, C ('shortest') là so sánh nhất, D ('the short') sai ngữ pháp.",
+      choiceExplanations: [
+        "'short' là tính từ nguyên mẫu, thiếu đuôi '-er' khi đi với 'than'.",
+        "'shorter' đúng: dạng so sánh hơn của tính từ ngắn 'short' trước 'than'.",
+        "'shortest' là so sánh nhất, thường đi với 'the', không đi với 'than'.",
+        "'the short' sai cấu trúc so sánh."
+      ],
+      tip: 'Thấy "than" + tính từ 1 âm tiết → chọn ngay dạng Adj-er.',
+      grammarRule: 'Adj-er + than'
+    }
+  },
+
+  'batch025-noun-clause-connectors-toeic': {
+    1: {
+      explanation: "A. 'how' đúng: nghĩa câu là 'Tài liệu hướng dẫn mô tả CÁCH nhân viên có thể đặt lại mật khẩu', và mệnh đề sau đã đủ S + V + O ('employees can reset their passwords') nên dùng trạng từ nghi vấn 'how'. 'what/which' làm tân ngữ thừa khi câu đã đủ O, 'that' không mang nghĩa phương thức.",
+      choiceExplanations: [
+        "'how' đúng: diễn tả cách thức/phương pháp, theo sau là mệnh đề đủ thành phần S + V + O.",
+        "'what' sai vì mệnh đề sau đã có tân ngữ 'their passwords' rồi.",
+        "'that' chỉ nối mệnh đề trần thuật ('rằng'), không diễn tả hướng dẫn cách làm.",
+        "'which' không hợp nghĩa và thiếu danh từ làm tiền ngữ."
+      ],
+      tip: 'Đằng sau chỗ trống đã đủ S + V + O và nói về cách thực hiện → chọn "how".',
+      grammarRule: 'describe + how + S + V + O'
+    }
+  },
+
+  'batch026-reported-speech-toeic': {
+    1: {
+      explanation: "B. 'told' đúng: phía sau chỗ trống có tân ngữ chỉ người 'us' trước mệnh đề 'that ...'. Động từ 'tell sb that...' bắt buộc có tân ngữ trực tiếp, trong khi 'say/speak/talk' không đi trực tiếp với tân ngữ người như vậy (phải có 'to us').",
+      choiceExplanations: [
+        "'said' sai vì 'say' không đứng trực tiếp trước tân ngữ người 'us' (phải là 'said to us').",
+        "'told' đúng: cấu trúc 'tell + someone + (that) + clause'.",
+        "'spoke' không dùng trực tiếp với cấu trúc 'spoke us that...'.",
+        "'talked' là nội động từ, không nhận trực tiếp 'us that...'."
+      ],
+      tip: 'Phân biệt nhanh: told + O (person) + that... vs said + (to O) + that...',
+      grammarRule: 'tell + O (người) + that + S + V'
+    }
+  },
+
+  'batch025-concessive-contrast-connectors-toeic': {
+    1: {
+      explanation: "C. 'Despite' đúng: phía sau chỗ trống là CỤM DANH TỪ 'the unexpected delay' (không có động từ chia thì), nên bắt buộc dùng giới từ nhượng bộ 'Despite' (= Mặc dù). 'Although/Whereas' là liên từ phải đi với mệnh đề S + V; 'Nevertheless' là trạng từ liên kết không nối trực tiếp danh từ.",
+      choiceExplanations: [
+        "'Although' là liên từ, phải đi với mệnh đề đầy đủ S + V, không đi với cụm danh từ.",
+        "'Whereas' là liên từ chỉ sự đối lập + S + V, sai cấu trúc trước cụm danh từ.",
+        "'Despite' đúng: giới từ chỉ sự nhượng bộ đi trực tiếp với cụm danh từ ('the unexpected delay').",
+        "'Nevertheless' là trạng từ liên kết, không làm giới từ đứng trước danh từ."
+      ],
+      tip: 'Sau chỗ trống là cụm danh từ / V-ing → chọn Despite / In spite of; là S + V → chọn Although / Even though.',
+      grammarRule: 'Despite + Noun Phrase'
+    }
   }
 };
 
@@ -2120,13 +2282,14 @@ export function getResolvedGrammarQuestions(lesson) {
   }
 
   // 2) Restore valid original exercises[] on the remaining 52 cloned lessons
+  const exPatches = QUESTION_OVERRIDES_BY_LESSON[lesson.id];
   const exs = validFilter(lesson.exercises);
   if (isCloned && exs.length > 0) {
     return exs.map((ex, idx) => enrichQuestionObject({
       ...ex,
       id: ex.id || `${lesson.id}-ex-${idx + 1}`,
       choices: [...ex.choices]
-    }));
+    }, exPatches?.[idx] || null));
   }
 
   // 3) 84 non-cloned lessons (plus any non-cloned custom runtime payloads):
@@ -2171,6 +2334,7 @@ export function applyGrammarRuntimeOverrides(lessons) {
 }
 
 export const GRAMMAR_OVERRIDES_META = {
+  clonedSignaturesCount: CLONED_SIGNATURES.size,
   curatedLessonsCount: Object.keys(CURATED_LESSON_QUESTIONS).length,
   curatedPart5Count: Object.keys(CURATED_LESSON_QUESTIONS).filter(k => k.startsWith('toeic-part5-')).length,
   questionPatchLessonsCount: Object.keys(QUESTION_OVERRIDES_BY_LESSON).length
