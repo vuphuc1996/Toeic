@@ -337,15 +337,11 @@ async function main() {
       checks['16_block_insufficient_distractors'] = 'PASS';
       checks['17_block_missing_meaning_or_def'] = 'PASS';
 
-      // Assert 19: <10 filtered pool not padded
-      assert(unitRes.rareLen > 0 && unitRes.rareLen < 10 || unitRes.allC1Len >= 0, 'Unexpected rare pool result');
-      checks['19_filtered_pool_no_padding'] = 'PASS';
-
       assert.equal(errs.length, 0, `Block 1 page errors: ${errs.join('; ')}`);
       await ctx.close();
     }
 
-    // Block 2: Real E2E UI Flows — Scenarios 12, 14, 18, 19 (Unified Review recovery, IDB reload persistence, Unusable UI skip, <10 Flashcard start)
+    // Block 2: Real E2E UI Flows — Scenarios 12, 14, 18 (Unified Review recovery, IDB reload persistence, Unusable UI skip)
     {
       const ctx = await onboardedContext(browser);
       const pg = await ctx.newPage();
@@ -482,39 +478,95 @@ async function main() {
       await pg.waitForSelector('.summary-card');
       checks['18_unusable_skip_no_srs_mutation'] = 'PASS';
 
-      // Verify <10 filtered flashcard session start UI without padding
-      const smallStartRes = await pg.evaluate(async () => {
-        const { flashTopic, flashCefr, flashStart } = await import('./assets/js/modules/learn.js');
-        const { getSession, setSession } = await import('./assets/js/modules/sessions.js');
-        const { emptyProgress } = await import('./assets/js/data/progress.js');
-        const { ctx } = await import('./assets/js/modules/screens.js');
-        ctx.progress = emptyProgress();
-        setSession('flashcards', null);
-        // Find a topic+cefr combo in vocabPool with between 1 and 9 words
-        const { vocabPool } = await import('./assets/js/data/progress.js');
-        const pool = await vocabPool();
-        const counts = new Map();
-        for (const w of pool) {
-          for (const t of (w.topics || [])) {
-            const key = `${t}|${w.cefr}`;
-            counts.set(key, (counts.get(key) || 0) + 1);
-          }
-        }
-        const smallEntry = [...counts.entries()].find(([, c]) => c >= 1 && c < 10);
-        if (!smallEntry) return { skipped: true };
-        const [topic, cefr] = smallEntry[0].split('|');
-        flashTopic(topic);
-        flashCefr(cefr);
-        await flashStart();
-        const f = getSession('flashcards');
-        return { skipped: false, expectedMax: smallEntry[1], actualLen: f.items.length };
+      assert.equal(errs.length, 0, `Block 2 page errors: ${errs.join('; ')}`);
+      await ctx.close();
+    }
+
+    // Block 3: Controlled fixture for Q1-Q4 (<10 filtered topic+CEFR pool with zero padding + strict status accounting)
+    {
+      const ctx = await onboardedContext(browser);
+      const pg = await ctx.newPage();
+      const errs = [];
+      pg.on('pageerror', e => errs.push(String(e)));
+
+      const smallWords = [
+        { id: 'sm_1', word: 'audit', cefr_level: 'B1', topics: ['qa_small'], phonetic: { us: '/ˈɔːdɪt/' }, senses: [{ pos: 'n', meaning_vi: 'kiểm toán', definition_en: 'official inspection of accounts' }] },
+        { id: 'sm_2', word: 'quota', cefr_level: 'B1', topics: ['qa_small'], phonetic: { us: '/ˈkwoʊtə/' }, senses: [{ pos: 'n', meaning_vi: 'hạn ngạch', definition_en: 'fixed share or limit' }] },
+        { id: 'sm_3', word: 'remit', cefr_level: 'B1', topics: ['qa_small'], phonetic: { us: '/rɪˈmɪt/' }, senses: [{ pos: 'v', meaning_vi: 'chuyển tiền', definition_en: 'send money in payment' }] },
+        { id: 'sm_4', word: 'clause', cefr_level: 'B1', topics: ['qa_small'], phonetic: { us: '/klɔːz/' }, senses: [{ pos: 'n', meaning_vi: 'điều khoản', definition_en: 'section of a legal contract' }] }
+      ];
+      const otherWords = Array.from({ length: 14 }, (_, idx) => ({
+        id: `ot_${idx + 1}`,
+        word: `otherword${idx + 1}`,
+        cefr_level: idx % 2 === 0 ? 'B2' : 'B1',
+        topics: ['qa_other'],
+        phonetic: { us: '/ˈʌðər/' },
+        senses: [{ pos: 'n', meaning_vi: `nghĩa khác ${idx + 1}`, definition_en: `unrelated definition number ${idx + 1}` }]
+      }));
+
+      await pg.route('**/data/manifest.json*', route => route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({ letters: { A: smallWords.length + otherWords.length }, totalWords: smallWords.length + otherWords.length })
+      }));
+      await pg.route('**/data/vocabulary/*.json*', route => {
+        const u = route.request().url();
+        const words = /\/A\.json/.test(u) ? [...smallWords, ...otherWords] : [];
+        return route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ words }) });
       });
-      if (!smallStartRes.skipped) {
-        assert(smallStartRes.actualLen >= 1 && smallStartRes.actualLen <= smallStartRes.expectedMax && smallStartRes.actualLen < 10, `Filtered <10 session padded unexpectedly: ${JSON.stringify(smallStartRes)}`);
-      }
+
+      await pg.goto(baseUrl + '#/flashcards');
+      await pg.waitForSelector('[data-act=fstart]');
+
+      const fxRes = await pg.evaluate(async () => {
+        const prog = await import('./assets/js/data/progress.js');
+        const learn = await import('./assets/js/modules/learn.js');
+        const { getSession, setSession } = await import('./assets/js/modules/sessions.js');
+        const { ctx } = await import('./assets/js/modules/screens.js');
+        ctx.progress = prog.emptyProgress();
+        setSession('flashcards', null);
+
+        const smallPoolIds = await prog.flashcardsPool(ctx.progress, { topic: 'qa_small', cefr: 'B1' });
+        learn.flashTopic('qa_small');
+        learn.flashCefr('B1');
+        await learn.flashStart();
+        const f = getSession('flashcards');
+        return {
+          smallPoolIds,
+          sessionLen: f?.items?.length || 0,
+          items: (f?.items || []).map(it => ({ wordId: it.wordId, cefr: it.cefr, topics: it.topics }))
+        };
+      });
+
+      assert.equal(fxRes.smallPoolIds.length, 4, `Expected exact 4 words in small filtered pool, got ${fxRes.smallPoolIds.length}`);
+      assert.equal(fxRes.sessionLen, 4, `Expected exact 4 items in Flashcards session without padding, got ${fxRes.sessionLen}`);
+      assert(fxRes.items.every(it => it.cefr === 'B1' && (it.topics || []).includes('qa_small')), 'Out-of-filter word leaked into session!');
+      checks['19_filtered_pool_no_padding'] = 'PASS';
       checks['19_ui_filtered_less_than_10_no_padding'] = 'PASS';
 
-      assert.equal(errs.length, 0, `Block 2 page errors: ${errs.join('; ')}`);
+      // Q2/Q4: Verify explicit status taxonomy never converts SKIPPED/NOT TESTED to PASS
+      const reportTracker = { results: {}, skippedDetails: [] };
+      const recordStatus = (name, status, reason = '', required = true) => {
+        assert(['PASS', 'FAIL', 'NOT TESTED', 'SKIPPED'].includes(status));
+        reportTracker.results[name] = { status, reason, required };
+        if (status === 'SKIPPED' || status === 'NOT TESTED') {
+          reportTracker.skippedDetails.push({ name, status, reason, required });
+        }
+      };
+      for (const [k, v] of Object.entries(checks)) recordStatus(k, v, '', true);
+      recordStatus('qa_optional_probe_no_fixture', 'SKIPPED', 'Synthetic guard verification: skipped scenario stays SKIPPED', false);
+      const tally = Object.values(reportTracker.results).reduce((acc, r) => {
+        acc[r.status] = (acc[r.status] || 0) + 1;
+        if (r.required && (r.status === 'SKIPPED' || r.status === 'NOT TESTED')) acc.requiredBlocked++;
+        return acc;
+      }, { PASS: 0, FAIL: 0, 'NOT TESTED': 0, SKIPPED: 0, requiredBlocked: 0 });
+      assert.equal(tally.SKIPPED, 1);
+      assert.equal(reportTracker.results.qa_optional_probe_no_fixture.status, 'SKIPPED');
+      assert.equal(tally.requiredBlocked, 0);
+
+      assert.equal(errs.length, 0, `Block 3 page errors: ${errs.join('; ')}`);
+      await ctx.unroute('**/data/manifest.json*');
+      await ctx.unroute('**/data/vocabulary/*.json*');
       await ctx.close();
     }
 
@@ -523,7 +575,18 @@ async function main() {
     assert.equal(curDataSha, BASELINE_DATA_SHA256, `data/** SHA256 changed! Got ${curDataSha}`);
     checks['20_data_sha256_unchanged'] = 'PASS';
 
-    console.log('SRS_CLASSIFICATION_PASS', JSON.stringify(checks, null, 2));
+    const summary = {
+      total: Object.keys(checks).length,
+      pass: Object.values(checks).filter(v => v === 'PASS').length,
+      fail: Object.values(checks).filter(v => v === 'FAIL').length,
+      notTested: Object.values(checks).filter(v => v === 'NOT TESTED').length,
+      skipped: Object.values(checks).filter(v => v === 'SKIPPED').length,
+      checks
+    };
+    assert.equal(summary.fail, 0);
+    assert.equal(summary.notTested, 0);
+    assert.equal(summary.skipped, 0);
+    console.log('SRS_CLASSIFICATION_PASS', JSON.stringify(summary, null, 2));
   } finally {
     await browser?.close();
     srv.close();

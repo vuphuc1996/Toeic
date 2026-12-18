@@ -6,13 +6,13 @@ import {esc} from '../ui/util.js';
 import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
 import {getSession,setSession,states} from './sessions.js';
-import {flashcardsPool,vocabPool,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
-import {categories,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
+import {flashcardsCandidates,vocabPool,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
+import {categories,letterWords,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
 import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml,isValidPerm} from './shared.js';
 import {recordQuestionReview,recordReviewSessionSummary,questionReviewKey,buildUnifiedReviewQueue,questionReviewStats,getWeakTopicsSummary} from './review-bank.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
-import {withLoading,nextToken,isLatestToken} from '../ui/loading.js';
+import {withLoading,nextToken,currentToken,isLatestToken} from '../ui/loading.js';
 
 const shuffle=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
 function reshufflePerm(oldPerm, n){
@@ -219,7 +219,6 @@ function renderSummaryCardHtml(sum, opts={}){
 /* ================= Flashcards — Progressive 1-by-1 (Study 1 -> Quiz 1 -> Next) across 10 words ================= */
 const FC_CEFR=['Tất cả','A1','A2','B1','B2','C1'];
 const F_OPT={topic:'Tất cả',cefr:'Tất cả',topics:null};
-let fcStarting=false;
 
 function flDefault(){
   return {
@@ -677,79 +676,107 @@ reg('flashcards',{title:'Flashcards',render:()=>{
 export function flashTopic(v){F_OPT.topic=v;redraw()}
 export function flashCefr(v){F_OPT.cefr=v;redraw()}
 export async function flashStart(targetEl=null){
-  if(fcStarting)return;
-  fcStarting=true;
-  try{
-    return await withLoading({
-      key:'flash:start',
-      block:true,
-      scope:'route',
-      message:'Đang tạo phiên Flashcards…',
-      detail:'Đang chọn các từ vựng hợp lệ từ kho dữ liệu.',
-      targetEl,
-      lockSelector:'[data-act=fstart]',
-      fn:async()=>{
-        stopSpeak();
-        await ensureFcTopics();
-        const f=flDefault();
-        toast({type:'info',title:'Đang tạo phiên',msg:'Chọn từ vựng hợp lệ từ kho từ vựng…'});
-        const [ids,pool]=await Promise.all([
-          flashcardsPool(ctx.progress,{topic:F_OPT.topic,cefr:F_OPT.cefr}),
-          vocabPool()
-        ]);
-        if(!ids.length){
-          toast({type:'warning',title:'Chưa có từ phù hợp',msg:'Không tìm thấy từ vựng khớp bộ lọc hiện tại.'});
-          if(ctx.cur==='flashcards')redraw();
-          return;
-        }
-        const loadedWords=(await Promise.all(ids.map(id=>wordById(id)))).filter(Boolean);
-        const validWords=loadedWords.filter(w=>isWordTestable(w,pool)).slice(0,10);
-        if(!validWords.length){
-          toast({type:'warning',title:'Không đủ dữ liệu kiểm tra',msg:'Các từ khớp bộ lọc chưa đủ nghĩa hoặc phương án nhiễu hợp lệ để tạo bài kiểm tra.'});
-          if(ctx.cur==='flashcards')redraw();
-          return;
-        }
-        f.words=validWords;
-        f.ids=f.words.map(w=>w.id);
-        f.items=f.words.map((w,idx)=>{
-          const m=wordMeta(w);
-          const rec=ctx.progress?.words?.[w.id]||null;
-          return {
-            idx,
-            wordId:w.id,
-            word:w.word,
-            meaning:m.meaning,
-            definition:m.definition,
-            phonetic:m.phon,
-            pos:m.pos,
-            cefr:m.cefr,
-            example:m.ex,
-            tip:m.tip,
-            topics:w.topics||[],
-            step:'study',
-            meaningOpen:false,
-            meaningViewed:false,
-            seenRecorded:false,
-            completed:false,
-            srsBefore:rec?{box:rec.box||0,seen:rec.seen||0,right:rec.right||0,wrong:rec.wrong||0,lastResult:rec.lastResult??null}:null,
-            quiz:null
-          };
-        });
-        f.stats.totalWords=f.items.length;
-        f.state=states.ACTIVE;
-        f.phase='cards';
-        f.startedAt=Date.now();
-        setSession('flashcards',f);
-        if(f.items.length<10){
-          toast({type:'info',title:`Phiên gồm ${f.items.length} từ`,msg:'Bộ lọc hiện tại chỉ có đủ dữ liệu hợp lệ cho số từ này (không bù từ ngoài bộ lọc).'});
-        }
-        buddyEvent('flash_start');
+  return withLoading({
+    key:'flash:start',
+    block:true,
+    scope:'route',
+    message:'Đang tạo phiên Flashcards…',
+    detail:'Đang chọn các từ vựng hợp lệ từ kho dữ liệu.',
+    targetEl,
+    lockSelector:'[data-act=fstart]',
+    fn:async()=>{
+      const navGen=currentToken('route');
+      const flashTok=nextToken('flash');
+      const isValid=()=>isLatestToken('flash',flashTok)&&isLatestToken('route',navGen);
+      stopSpeak();
+      await ensureFcTopics();
+      if(!isValid())return;
+      const f=flDefault();
+      toast({type:'info',title:'Đang tạo phiên',msg:'Chọn từ vựng hợp lệ từ kho từ vựng…'});
+      const pool=await vocabPool();
+      if(!isValid())return;
+      const candidateIds=await flashcardsCandidates(ctx.progress,{topic:F_OPT.topic,cefr:F_OPT.cefr,pool});
+      if(!isValid())return;
+      if(!candidateIds.length){
+        toast({type:'warning',title:'Chưa có từ phù hợp',msg:'Không tìm thấy từ vựng khớp bộ lọc hiện tại.'});
         if(ctx.cur==='flashcards')redraw();
+        return;
       }
-    });
-  }finally{
-    fcStarting=false;
-  }
+      const poolById=new Map(pool.map(w=>[w.id,w]));
+      const shardCache=new Map();
+      const loadRawWord=async id=>{
+        const meta=poolById.get(id);
+        const letter=meta?.letter||(String(id).match(/^[a-z]/i)?.[0]||'a').toUpperCase();
+        if(!shardCache.has(letter)){
+          try{
+            const ws=await letterWords(letter);
+            shardCache.set(letter,new Map((ws||[]).map(w=>[w.id,w])));
+          }catch{
+            shardCache.set(letter,new Map());
+          }
+        }
+        return shardCache.get(letter).get(id)||wordById(id);
+      };
+      const validWords=[];
+      let cursor=0;
+      while(validWords.length<10&&cursor<candidateIds.length){
+        if(!isValid())return;
+        const need=10-validWords.length;
+        const batchIds=candidateIds.slice(cursor,cursor+need);
+        cursor+=batchIds.length;
+        const loadedBatch=(await Promise.all(batchIds.map(loadRawWord))).filter(Boolean);
+        if(!isValid())return;
+        for(const w of loadedBatch){
+          if(isWordTestable(w,pool)){
+            validWords.push(w);
+            if(validWords.length>=10)break;
+          }
+        }
+      }
+      if(!isValid())return;
+      if(!validWords.length){
+        toast({type:'warning',title:'Không đủ dữ liệu kiểm tra',msg:'Các từ khớp bộ lọc chưa đủ nghĩa hoặc phương án nhiễu hợp lệ để tạo bài kiểm tra.'});
+        if(ctx.cur==='flashcards')redraw();
+        return;
+      }
+      f.words=validWords;
+      f.ids=f.words.map(w=>w.id);
+      f.items=f.words.map((w,idx)=>{
+        const m=wordMeta(w);
+        const rec=ctx.progress?.words?.[w.id]||null;
+        return {
+          idx,
+          wordId:w.id,
+          word:w.word,
+          meaning:m.meaning,
+          definition:m.definition,
+          phonetic:m.phon,
+          pos:m.pos,
+          cefr:m.cefr,
+          example:m.ex,
+          tip:m.tip,
+          topics:w.topics||[],
+          step:'study',
+          meaningOpen:false,
+          meaningViewed:false,
+          seenRecorded:false,
+          completed:false,
+          srsBefore:rec?{box:rec.box||0,seen:rec.seen||0,right:rec.right||0,wrong:rec.wrong||0,lastResult:rec.lastResult??null}:null,
+          quiz:null
+        };
+      });
+      f.stats.totalWords=f.items.length;
+      f.state=states.ACTIVE;
+      f.phase='cards';
+      f.startedAt=Date.now();
+      setSession('flashcards',f);
+      if(f.items.length<10){
+        toast({type:'info',title:`Phiên gồm ${f.items.length} từ`,msg:'Bộ lọc hiện tại chỉ có đủ dữ liệu hợp lệ cho số từ này (không bù từ ngoài bộ lọc).'});
+      }
+      buddyEvent('flash_start');
+      if(ctx.cur==='flashcards')redraw();
+    }
+  });
 }
 
 export function flashFlip(){
@@ -1469,7 +1496,6 @@ export async function reviewStartWithFocus(opts={}, targetEl=null){
   const focusArg=typeof opts==='string'?opts:null;
   const focusObj=typeof opts==='object'&&opts?opts:(focusArg==='grammar'?{focusKind:'grammar'}:focusArg==='vocab'?{focusKind:'vocab'}:{});
   const focusKey=[focusObj.focusKind||'all',focusObj.focusTopic||'',focusObj.preferFill?'fill':''].join(':');
-  const revTok=nextToken('review');
   return withLoading({
     key:'review:start:'+focusKey,
     block:true,
@@ -1479,9 +1505,12 @@ export async function reviewStartWithFocus(opts={}, targetEl=null){
     targetEl,
     lockSelector:'[data-act=rstart],[data-act=focusreview],[data-act=focusvocabfill]',
     fn:async()=>{
+      const navGen=currentToken('route');
+      const revTok=nextToken('review');
+      const isValid=()=>isLatestToken('review',revTok)&&isLatestToken('route',navGen);
       toast({type:'info',title:'Đang dựng hàng đợi ôn tập',msg:'Tổng hợp câu sai, câu yếu, mục đến hạn & từ đã thuộc…'});
       const pool=await vocabPool();
-      if(!isLatestToken('review',revTok))return;
+      if(!isValid())return;
       const built=buildUnifiedReviewQueue(ctx.progress,pool,{limit:12,...focusObj});
       if(!built.queue.length){
         toast({type:'info',title:'Chưa có nội dung trong ngân hàng ôn',msg:'Hãy học Flashcards, Ngữ pháp hoặc bài Nghe/Đọc để hệ thống ghi nhận dữ liệu ôn tập.'});
@@ -1492,6 +1521,7 @@ export async function reviewStartWithFocus(opts={}, targetEl=null){
         toast({type:'warning',title:'Chưa đủ dữ liệu tạo câu hỏi',msg:'Các mục hiện có chưa đủ nghĩa hoặc đáp án nhiễu hợp lệ để ôn tập.'});
         return;
       }
+      if(!isValid())return;
       const r=rvDefault();
       r.queue=items;
       r.poolSnapshot=null;

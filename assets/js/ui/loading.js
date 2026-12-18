@@ -41,30 +41,59 @@ function resolveLockTargets(opts={}){
   return [...set];
 }
 
-function lockControl(el){
-  if(!el||!el.isConnected)return ()=>{};
-  const prevAriaDisabled=el.getAttribute('aria-disabled');
-  const prevAriaBusy=el.getAttribute('aria-busy');
-  const prevMinW=el.style.minWidth;
-  const hadBusy=el.classList.contains('busy');
-  const prevDisabledProp='disabled'in el?!!el.disabled:false;
-  const rect=el.getBoundingClientRect?.();
-  if(rect&&rect.width>0&&!el.style.minWidth){
-    el.style.minWidth=Math.ceil(rect.width)+'px';
+const elementLockStates=new WeakMap();
+
+export function getElementLockCount(el){
+  return el?elementLockStates.get(el)?.count||0:0;
+}
+
+export function lockControl(el){
+  if(!el||el.nodeType!==1||!el.isConnected)return ()=>{};
+  let state=elementLockStates.get(el);
+  if(!state){
+    const hasDisabledProp='disabled'in el&&el.tagName!=='A';
+    state={
+      count:0,
+      hadAriaDisabled:el.hasAttribute('aria-disabled'),
+      prevAriaDisabled:el.getAttribute('aria-disabled'),
+      hadAriaBusy:el.hasAttribute('aria-busy'),
+      prevAriaBusy:el.getAttribute('aria-busy'),
+      hadBusyClass:el.classList.contains('busy'),
+      prevMinWidth:el.style.minWidth,
+      hasDisabledProp,
+      prevDisabled:hasDisabledProp?!!el.disabled:false
+    };
+    const rect=el.getBoundingClientRect?.();
+    if(rect&&rect.width>0&&!el.style.minWidth){
+      el.style.minWidth=Math.ceil(rect.width)+'px';
+    }
+    elementLockStates.set(el,state);
   }
+  state.count+=1;
   el.classList.add('busy');
   el.setAttribute('aria-disabled','true');
   el.setAttribute('aria-busy','true');
-  if('disabled'in el&&el.tagName!=='A')el.disabled=true;
+  if(state.hasDisabledProp)el.disabled=true;
+
+  let released=false;
   return ()=>{
-    if(!el)return;
-    if(!hadBusy)el.classList.remove('busy');
-    if(prevAriaDisabled===null)el.removeAttribute('aria-disabled');
-    else el.setAttribute('aria-disabled',prevAriaDisabled);
-    if(prevAriaBusy===null)el.removeAttribute('aria-busy');
-    else el.setAttribute('aria-busy',prevAriaBusy);
-    if('disabled'in el&&el.tagName!=='A')el.disabled=prevDisabledProp;
-    el.style.minWidth=prevMinW;
+    if(released)return;
+    released=true;
+    const cur=elementLockStates.get(el);
+    if(!cur)return;
+    cur.count=Math.max(0,cur.count-1);
+    if(cur.count>0)return;
+    elementLockStates.delete(el);
+    try{
+      if(!cur.hadBusyClass)el.classList.remove('busy');
+      else el.classList.add('busy');
+      if(!cur.hadAriaDisabled)el.removeAttribute('aria-disabled');
+      else el.setAttribute('aria-disabled',cur.prevAriaDisabled);
+      if(!cur.hadAriaBusy)el.removeAttribute('aria-busy');
+      else el.setAttribute('aria-busy',cur.prevAriaBusy);
+      if(cur.hasDisabledProp)el.disabled=cur.prevDisabled;
+      el.style.minWidth=cur.prevMinWidth;
+    }catch{}
   };
 }
 

@@ -534,6 +534,8 @@ async function boot(){
 export async function enterRoute(route,previous){
  clearLoadingScope('route');
  const routeTok=nextToken('route');
+ nextToken('review');
+ nextToken('flash');
  if(previous==='listening'&&route!=='listening')stopSpeak();
  if(previous==='speaking'&&route!=='speaking')speakingStop();
  if(previous==='mocktest'&&route!=='mocktest')mockStopTimer();

@@ -176,15 +176,21 @@ export async function vocabPool(){
   return pool;
 }
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-export async function flashcardsPool(p,opts={}){
-  // New-session words: least-recently-seen first, up to 10. Respects topic & cefr filter without padding invalid/unrelated items.
-  const all=await vocabPool(),prog=p?.words||{};
+export async function flashcardsCandidates(p,opts={}){
+  // Ordered candidate IDs within filter: fresh (shuffled) first, then old least-recently-seen first. Never pads outside filters.
+  const all=Array.isArray(opts.pool)?opts.pool:await vocabPool(),prog=p?.words||{};
   let pool=all;
   if(opts.topic&&opts.topic!=='Tất cả')pool=pool.filter(w=>(w.topics||[]).includes(opts.topic));
   if(opts.cefr&&opts.cefr!=='Tất cả')pool=pool.filter(w=>w.cefr===opts.cefr);
   const fresh=pool.filter(w=>!prog[w.id]).map(w=>w.id);
   const old=pool.filter(w=>prog[w.id]).sort((a,b)=>(prog[a.id].last||0)-(prog[b.id].last||0)).map(w=>w.id);
-  return shuffle(fresh).concat(old).slice(0,10);
+  return shuffle(fresh).concat(old);
+}
+export async function flashcardsPool(p,opts={}){
+  // Bounded up to opts.limit (default 10) for callers needing a pre-sized list.
+  const candidates=await flashcardsCandidates(p,opts);
+  const limit=opts.limit===Infinity||opts.all?candidates.length:Math.max(0,Number.isFinite(Number(opts.limit))?Number(opts.limit):10);
+  return candidates.slice(0,limit);
 }
 export async function reviewQueue(p){
   const pool=await vocabPool(),now=Date.now();
