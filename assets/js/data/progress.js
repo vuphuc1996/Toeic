@@ -34,13 +34,30 @@ function normalizeProgress(p){
 }
 export async function loadProgress(){try{return normalizeProgress(await idb.get(PKEY))}catch(e){console.warn('progress load failed',e);return emptyProgress()}}
 export async function writeProgress(p){p.savedAt=Date.now();await idb.set(PKEY,p);return p}
-export function recordAnswer(p,wordId,quality){
+export function recordAnswer(p,wordId,quality,meta={}){
   // quality: 0 forgotten, 1 shaky, 2 known
   const w=p.words[wordId]||{box:0,seen:0,right:0,wrong:0,last:0,due:0};
+  const hintUsed=!!meta?.hintUsed;
+  const effQuality=hintUsed&&quality>0?1:quality;
   w.seen=(Number(w.seen)||0)+1;w.last=Date.now();
-  w.lastResult=quality===0?0:1;
-  if(quality===0){w.wrong=(Number(w.wrong)||0)+1;w.box=Math.max(0,(Number(w.box)||0)-1)}
-  else{w.right=(Number(w.right)||0)+1;if(quality===2)w.box=Math.min(6,(Number(w.box)||0)+1);else w.box=Math.max(0,Math.min(6,(Number(w.box)||0)))}
+  w.lastResult=effQuality===0?0:1;
+  w.lastHintUsed=hintUsed;
+  if(effQuality===0){
+    w.wrong=(Number(w.wrong)||0)+1;
+    w.box=Math.max(0,(Number(w.box)||0)-1);
+  }else{
+    w.right=(Number(w.right)||0)+1;
+    if(hintUsed){
+      w.assistedRight=(Number(w.assistedRight)||0)+1;
+      w.box=Math.max(0,Math.min(6,(Number(w.box)||0)));
+    }else if(effQuality===2){
+      w.box=Math.min(6,(Number(w.box)||0)+1);
+      w.independentRight=(Number(w.independentRight)||0)+1;
+    }else{
+      w.box=Math.max(0,Math.min(6,(Number(w.box)||0)));
+      if(meta?.recovered)w.recoveredCount=(Number(w.recoveredCount)||0)+1;
+    }
+  }
   w.due=Date.now()+Math.max(1,BOX_DAYS[w.box]||1)*DAY;
   p.words[wordId]=w;p.totals.reviews=(Number(p.totals.reviews)||0)+1;
   return w;
@@ -55,9 +72,16 @@ export function stats(p){
   const tested=all.filter(w=>(w.right||0)+(w.wrong||0)>0).length;
   const weak=all.filter(w=>(w.wrong||0)>0&&((w.box||0)<5||w.lastResult===0)).length;
   const developing=all.filter(w=>(w.box||0)>=2&&(w.box||0)<5).length;
-  const learned=all.filter(w=>w.box>=2).length,mastered=all.filter(w=>w.box>=5).length;
+  const independent=all.filter(w=>{
+    const indep=Number(w.independentRight)||0;
+    const assist=Number(w.assistedRight)||0;
+    if(indep>0)return true;
+    return (Number(w.right)||0)>assist&&w.lastResult!==0;
+  }).length;
+  const assisted=all.filter(w=>(Number(w.assistedRight)||0)>0&&(Number(w.independentRight)||0)===0).length;
+  const learned=all.filter(w=>w.box>=2).length,mastered=all.filter(w=>(w.box||0)>=5&&w.lastResult!==0).length;
   const today=localDateKey();
-  return {total:n,learned,mastered,viewedOnly,tested,weak,developing,due:dueList(p||{words:{}}).length,todayMinutes:(p?.days||{})[today]||0,totals:(p?.totals)||{sessions:0,wordsSeen:0,reviews:0}};
+  return {total:n,learned,mastered,viewedOnly,tested,independent,assisted,weak,developing,due:dueList(p||{words:{}}).length,todayMinutes:(p?.days||{})[today]||0,totals:(p?.totals)||{sessions:0,wordsSeen:0,reviews:0}};
 }
 // --- Flashcards / Review word pools ---
 let letterIndex=null;

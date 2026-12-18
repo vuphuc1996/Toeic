@@ -387,12 +387,25 @@ async function main() {
       await pg.waitForSelector('[data-act=lplay]');
       B[`${label}_listening_tts_and_pause_resume`] = true;
 
-      // Flashcards 10 cards + reload resume
+      // Flashcards progressive 10 words + reload resume
       await pg.goto(url + '#/flashcards');
       await pg.waitForSelector('[data-act=fstart]');
       await pg.click('[data-act=fstart]');
+      await pg.waitForSelector('[data-act=flip]');
       await pg.click('[data-act=flip]');
+      await pg.waitForSelector('[data-fc-meaning]');
       await pg.click('[data-act=fnext]');
+      await pg.waitForSelector('[data-act=fquizans]');
+      const w1Info = await pg.evaluate(async () => {
+        const { getSession } = await import('./assets/js/modules/sessions.js');
+        const f = getSession('flashcards');
+        const q = f.items[f.i].quiz;
+        return { ansIdx: q.answerIndex, perm: q.perm };
+      });
+      await pg.click(`[data-act=fquizans][data-arg="${w1Info.perm.indexOf(w1Info.ansIdx)}"]`);
+      await pg.waitForSelector('[data-act=fqcont]');
+      await pg.click('[data-act=fqcont]');
+      await pg.waitForSelector('[data-act=flip]');
       await pg.reload();
       await pg.waitForSelector('#main h1');
       await pg.goto(url + '#/flashcards');

@@ -95,23 +95,30 @@ export function recordQuestionReview(key, snapshot, correct, meta={}){
   if(isVocabReviewItem(id,snapshot)){
     const wid=String(snapshot?.wordId||snapshot?.sourceId||id.replace(/^vocab:/,'')).trim()||id;
     const prevT=bank.vocabTelemetry[wid];
-    const vt=prevT||{wordId:wid,seen:0,right:0,wrong:0,recovered:0,firstAttemptRight:0,firstAttemptWrong:0,last:0,lastResult:null,wrongInCurrentRun:false};
+    const vt=prevT||{wordId:wid,seen:0,right:0,wrong:0,recovered:0,firstAttemptRight:0,firstAttemptWrong:0,independentRight:0,assistedRight:0,firstAttemptAssisted:0,last:0,lastResult:null,wrongInCurrentRun:false};
     const wasWrongRun=!!vt.wrongInCurrentRun;
     const isFirstAttempt=meta.firstAttempt!==undefined?!!meta.firstAttempt:!wasWrongRun;
+    const hintUsed=!!meta.hintUsed;
     vt.seen=(Number(vt.seen)||0)+1;
     vt.last=now;
     vt.lastResult=correct?1:0;
+    vt.lastHintUsed=hintUsed;
     vt.word=String(snapshot?.word||snapshot?.sourceTitle||vt.word||'');
     vt.topic=String(snapshot?.topic||vt.topic||'');
     vt.cefr=String(snapshot?.cefr||vt.cefr||'');
     bank.totals.attempts=(Number(bank.totals.attempts)||0)+1;
     if(correct){
       vt.right=(Number(vt.right)||0)+1;
+      if(hintUsed){
+        vt.assistedRight=(Number(vt.assistedRight)||0)+1;
+        if(!wasWrongRun&&isFirstAttempt)vt.firstAttemptAssisted=(Number(vt.firstAttemptAssisted)||0)+1;
+      }else{
+        vt.independentRight=(Number(vt.independentRight)||0)+1;
+        if(!wasWrongRun&&isFirstAttempt)vt.firstAttemptRight=(Number(vt.firstAttemptRight)||0)+1;
+      }
       if(wasWrongRun){
         vt.recovered=(Number(vt.recovered)||0)+1;
         bank.totals.recovered=(Number(bank.totals.recovered)||0)+1;
-      }else if(isFirstAttempt){
-        vt.firstAttemptRight=(Number(vt.firstAttemptRight)||0)+1;
       }
       vt.wrongInCurrentRun=false;
       bank.totals.correct=(Number(bank.totals.correct)||0)+1;
@@ -128,6 +135,7 @@ export function recordQuestionReview(key, snapshot, correct, meta={}){
       correct:!!correct,
       recovered:!!(correct&&wasWrongRun),
       firstAttempt:isFirstAttempt,
+      hintUsed,
       at:now,
       kind:'vocab',
       sourceId:wid,
@@ -525,7 +533,14 @@ export function getWeakTopicsSummary(progress={}){
 
   const viewedOnlyCount=wordEntries.filter(([,w])=>(w.seen||0)>0&&!(w.right||0)&&!(w.wrong||0)).length;
   const testedCount=wordEntries.filter(([,w])=>(w.right||0)+(w.wrong||0)>0).length;
-  const masteredCount=wordEntries.filter(([,w])=>(w.box||0)>=5).length;
+  const independentCount=wordEntries.filter(([,w])=>{
+    const indep=Number(w.independentRight)||0;
+    const assist=Number(w.assistedRight)||0;
+    if(indep>0)return true;
+    return (Number(w.right)||0)>assist&&w.lastResult!==0;
+  }).length;
+  const assistedCount=wordEntries.filter(([,w])=>(Number(w.assistedRight)||0)>0&&(Number(w.independentRight)||0)===0).length;
+  const masteredCount=wordEntries.filter(([,w])=>(w.box||0)>=5&&w.lastResult!==0).length;
 
   const recentWrong=recentHist.filter(h=>!h.correct).length;
   const recentRecovered=recentHist.filter(h=>h.recovered).length;
@@ -554,6 +569,8 @@ export function getWeakTopicsSummary(progress={}){
       total:wordEntries.length,
       viewedOnly:viewedOnlyCount,
       tested:testedCount,
+      independent:independentCount,
+      assisted:assistedCount,
       mastered:masteredCount,
       weak:weakWords.length
     },

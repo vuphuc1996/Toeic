@@ -165,14 +165,14 @@ async function main() {
       // 2. Grammar UI Lock + Reset + Partial Progress Check (using a curated lesson)
       await pg.evaluate(async () => {
         const { grammarFocusLesson } = await import('./assets/js/modules/content.js');
-        grammarFocusLesson('toeic-part5-word-families');
+        grammarFocusLesson('toeic-part5-noun-suffixes');
       });
       await pg.waitForSelector('#gram-quiz [data-gram-q="0"]');
 
       const q0Ans = await pg.evaluate(async () => {
         const { grammarLessons } = await import('./assets/js/data/loader.js');
         const ls = await grammarLessons();
-        const l = ls.find(x => x.id === 'toeic-part5-word-families');
+        const l = ls.find(x => x.id === 'toeic-part5-noun-suffixes');
         return { id: l.id, ans: l.questions[0].answerIndex };
       });
       const wrongDi = [0, 1, 2, 3].find(x => x !== q0Ans.ans);
@@ -342,21 +342,17 @@ async function main() {
       await pg.waitForSelector('[data-act=fstart]');
       await pg.click('[data-act=fstart]');
       await pg.waitForSelector('[data-act=fnext]');
-      for (let i = 0; i < 10; i++) await pg.click('[data-act=fnext]');
+      await pg.click('[data-act=fnext]');
       await pg.waitForSelector('[data-act=fquizans],[data-act=ffillsub]');
 
-      // Find an ABCD item to fail intentionally & verify perm reshuffles on retry
+      // Verify Word 1 quiz is ABCD (fresh beginner) -> fail intentionally & verify perm reshuffles on retry
       const fcResult = await pg.evaluate(async () => {
-        const { getSession, setSession } = await import('./assets/js/modules/sessions.js');
-        const { redraw } = await import('./assets/js/modules/screens.js');
+        const { getSession } = await import('./assets/js/modules/sessions.js');
         const f = getSession('flashcards');
-        const abcdIdx = f.quiz.queue.findIndex(idx => f.quiz.items[idx].mode === 'abcd');
-        f.quiz.cursor = abcdIdx;
-        setSession('flashcards', f);
-        redraw();
-        const it = f.quiz.items[f.quiz.queue[abcdIdx]];
-        return { wordId: it.wordId, ansIdx: it.answerIndex, permBefore: [...it.perm], qIdx: f.quiz.queue[abcdIdx] };
+        const it = f.items[f.i].quiz;
+        return { wordId: it.wordId, mode: it.mode, ansIdx: it.answerIndex, permBefore: [...it.perm], slotIdx: f.i };
       });
+      assert.equal(fcResult.mode, 'abcd', 'Fresh word should start at Level 1 ABCD');
       const fcWrongDi = fcResult.permBefore.findIndex(oi => oi !== fcResult.ansIdx);
       await pg.click(`[data-act=fquizans][data-arg="${fcWrongDi}"]`);
       await pg.waitForSelector('[data-act=fqcont]');
@@ -369,10 +365,10 @@ async function main() {
 
       await pg.click('[data-act=fqcont]');
       await pg.waitForTimeout(80);
-      const fcAfterContinue = await pg.evaluate(async (qIdx) => {
+      const fcAfterContinue = await pg.evaluate(async (slotIdx) => {
         const { getSession } = await import('./assets/js/modules/sessions.js');
-        return getSession('flashcards').quiz.items[qIdx].perm;
-      }, fcResult.qIdx);
+        return getSession('flashcards').items[slotIdx].quiz.perm;
+      }, fcResult.slotIdx);
       assert.notDeepEqual(fcAfterContinue, fcResult.permBefore, 'Flashcard retry did not reshuffle perm!');
 
       // Review Engine Part 1 guard vs non-Part 1 reshuffle on wrong retry

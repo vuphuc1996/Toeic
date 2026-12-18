@@ -359,3 +359,18 @@ dialog.drawer.closing{transform:translateX(-16px)}
 .summary-kpis{display:grid;gap:10px;grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:859.98px){.summary-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:419.98px){.summary-kpis{grid-template-columns:minmax(0,1fr)}}
+
+/* Progressive Flashcards: Study 1 -> Meaning-on-demand -> Quiz 1 -> Next */
+.fc-wrap{max-width:680px;margin:0 auto;width:100%}
+.fc-study{cursor:default;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:220px;padding:clamp(18px,3vw,28px)}
+.fc-study.back{background:var(--soft);border-color:#c9d8f8}
+.fc-word-hero{font-size:clamp(1.75rem,5vw,2.45rem);font-weight:700;color:var(--navy);line-height:1.2;margin:0}
+.fc-phon-lg{font-size:1rem;font-weight:500;color:var(--mut);line-height:1.35}
+.fc-card-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;width:100%}
+.fc-meaning-panel{width:100%;border-top:1px solid #d7e3f9;padding-top:12px;margin-top:4px;align-items:center;text-align:center}
+.fc-quiz-hint{border-left:4px solid var(--blue);border-radius:12px;padding:10px 12px}
+.fc-hint-vi{font-size:1rem;color:var(--blue-d);line-height:1.45}
+@media(max-width:479.98px){
+ .fc-card-actions .btn{flex:1 1 100%}
+}
+

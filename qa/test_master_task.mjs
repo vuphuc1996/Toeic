@@ -57,7 +57,7 @@ async function main() {
       : undefined;
     browser = await chromium.launch(execPath ? { executablePath: execPath } : {});
 
-    // A. Post-Flashcard 10-word Retrieval Quiz (Mode A + Mode B + Wrong-Must-Retry + Reload + Summary Card)
+    // A. Progressive Flashcards (Study 1 -> Quiz 1 -> Next) + Wrong-Must-Retry + Reload + Fill Norm + Buddy Non-Leak + Summary Card
     {
       const ctx = await onboardedContext(browser, 1366, 768);
       const pg = await ctx.newPage();
@@ -69,35 +69,26 @@ async function main() {
       await pg.click('[data-act=fstart]');
       await pg.waitForSelector('[data-act=fnext]');
 
-      for (let i = 0; i < 10; i++) {
-        assert((await pg.innerText('#main')).includes(`Thẻ ${i + 1} / 10`), `Expected Thẻ ${i + 1} / 10`);
-        await pg.click('[data-act=fnext]');
-      }
-
-      // Now inside 10-question retrieval quiz
-      await pg.waitForSelector('[data-act=fquizans],[data-act=ffillsub]');
-      const initQuiz = await pg.evaluate(async () => {
+      // Word 1: Verify front has NO Vietnamese meaning automatically, then transition to Word 1 quiz
+      const w1Study = await pg.evaluate(async () => {
         const { getSession } = await import('./assets/js/modules/sessions.js');
         const f = getSession('flashcards');
-        return {
-          phase: f.phase,
-          items: f.quiz.items.length,
-          queueLen: f.quiz.queue.length,
-          fillCount: f.quiz.items.filter(x => x.mode === 'fill').length,
-          abcdCount: f.quiz.items.filter(x => x.mode === 'abcd').length
-        };
+        return { flow: f.flow, len: f.items.length, meaningOpen: f.items[0].meaningOpen, hasMeaningPanel: !!document.querySelector('[data-fc-meaning]') };
       });
-      assert.equal(initQuiz.phase, 'quiz');
-      assert.equal(initQuiz.items, 10);
-      assert.equal(initQuiz.queueLen, 10);
-      assert(initQuiz.fillCount >= 2 && initQuiz.abcdCount >= 4, `Expected mixed Mode A/B quiz, got ${JSON.stringify(initQuiz)}`);
+      assert.equal(w1Study.flow, 'progressive');
+      assert.equal(w1Study.len, 10);
+      assert.equal(w1Study.meaningOpen, false);
+      assert.equal(w1Study.hasMeaningPanel, false);
+      assert((await pg.innerText('#main')).includes('Từ 1 / 10'), 'Expected Từ 1 / 10');
 
-      // Answer first question INTENTIONALLY WRONG -> verify retry queued & reload preserved
-      await pg.evaluate(() => window.__forcedWrongDone = false);
+      await pg.click('[data-act=fnext]');
+      await pg.waitForSelector('[data-act=fquizans],[data-act=ffillsub]');
+
+      // Answer Word 1 INTENTIONALLY WRONG -> verify immediate retry & reload persistence
       const firstInfo = await pg.evaluate(async () => {
         const { getSession } = await import('./assets/js/modules/sessions.js');
         const f = getSession('flashcards');
-        const it = f.quiz.items[f.quiz.queue[0]];
+        const it = f.items[f.i].quiz;
         return { mode: it.mode, word: it.word, ansIdx: it.answerIndex, perm: it.perm };
       });
       if (firstInfo.mode === 'fill') {
@@ -109,22 +100,24 @@ async function main() {
       }
       await pg.waitForSelector('[data-quiz-feedback]');
       const fbWrongTxt = await pg.innerText('[data-quiz-feedback]');
-      assert(fbWrongTxt.includes('Chưa đúng') && fbWrongTxt.includes('quay lại'), 'Wrong feedback did not announce retry');
+      assert(fbWrongTxt.includes('Chưa đúng') && fbWrongTxt.includes('làm lại'), 'Wrong feedback did not announce retry');
 
-      // Reload mid-quiz & assert state persists (cursor at 0, queueLen=11, firstWrong=1)
+      // Reload mid-quiz & assert state persists (cursor at 0, wrongCount=1, firstWrong=1, answered=true)
       await pg.reload();
       await pg.waitForSelector('[data-quiz-feedback]');
       const afterReload = await pg.evaluate(async () => {
         const { getSession } = await import('./assets/js/modules/sessions.js');
         const f = getSession('flashcards');
-        return { queueLen: f.quiz.queue.length, firstWrong: f.quiz.stats.firstWrong, answered: f.quiz.answered };
+        const slot = f.items[f.i];
+        return { i: f.i, wrongCount: slot.quiz.wrongCount, firstWrong: f.stats.firstWrong, answered: slot.quiz.answered };
       });
-      assert.equal(afterReload.queueLen, 11, 'Retry item was lost or queue count wrong on reload');
+      assert.equal(afterReload.i, 0);
+      assert.equal(afterReload.wrongCount, 1);
       assert.equal(afterReload.firstWrong, 1);
       assert.equal(afterReload.answered, true);
       await pg.click('[data-act=fqcont]');
 
-      // Verify Buddy chat during unanswered quiz does NOT leak answer
+      // Word 1 retry is now open -> Verify Buddy chat during unanswered quiz does NOT leak answer/meaning
       await pg.click('.fab');
       await pg.waitForSelector('.chat input');
       await pg.fill('.chat input', 'giải thích từ này');
@@ -133,43 +126,70 @@ async function main() {
       const curAnsWord = await pg.evaluate(async () => {
         const { getSession } = await import('./assets/js/modules/sessions.js');
         const f = getSession('flashcards');
-        return f.quiz.items[f.quiz.queue[f.quiz.cursor]].word;
+        const q = f.items[f.i].quiz;
+        return { word: q.word, meaning: q.meaning };
       });
       const buddyChatTxt = await pg.innerText('.chat .conv');
-      assert(!buddyChatTxt.toLowerCase().includes(curAnsWord.toLowerCase()), `Buddy leaked unanswered word "${curAnsWord}" in chat!`);
+      assert(!buddyChatTxt.toLowerCase().includes(curAnsWord.word.toLowerCase()), `Buddy leaked unanswered word "${curAnsWord.word}" in chat!`);
+      assert(!buddyChatTxt.toLowerCase().includes(curAnsWord.meaning.toLowerCase()), `Buddy leaked unanswered meaning "${curAnsWord.meaning}" in chat!`);
       await pg.click('.chat [data-a=close]');
 
-      // Complete remaining 10 steps cleanly (including Mode B space/case normalization & recovery)
-      let steps = 0;
+      // Answer Word 1 retry correctly -> advance to Word 2
+      const w1RetryInfo = await pg.evaluate(async () => {
+        const { getSession } = await import('./assets/js/modules/sessions.js');
+        const q = getSession('flashcards').items[0].quiz;
+        return { mode: q.mode, word: q.word, ansIdx: q.answerIndex, perm: q.perm };
+      });
+      if (w1RetryInfo.mode === 'fill') {
+        await pg.fill('[data-in=ffill]', w1RetryInfo.word);
+        await pg.click('[data-act=ffillsub]');
+      } else {
+        await pg.click(`[data-act=fquizans][data-arg="${w1RetryInfo.perm.indexOf(w1RetryInfo.ansIdx)}"]`);
+      }
+      await pg.waitForSelector('[data-act=fqcont]');
+      await pg.click('[data-act=fqcont]');
+
+      // For Word 5 (i=4), simulate SRS box=4, right=3 before clicking fnext so Level 3 fill-in + case/space normalization is exercised E2E
       let checkedFillNorm = false;
-      while (steps < 20) {
-        const st = await pg.evaluate(async () => {
+      for (let i = 1; i < 10; i++) {
+        await pg.waitForSelector('[data-act=fnext]');
+        assert((await pg.innerText('#main')).includes(`Từ ${i + 1} / 10`), `Expected Từ ${i + 1} / 10`);
+        if (i === 4) {
+          await pg.evaluate(async () => {
+            const { getSession, setSession } = await import('./assets/js/modules/sessions.js');
+            const f = getSession('flashcards');
+            const slot = f.items[f.i];
+            if ((slot.word.match(/[a-zA-Z]/g) || []).length >= 4 && slot.meaning) {
+              slot.srsBefore = { box: 4, seen: 4, right: 3, wrong: 0, lastResult: 1 };
+              setSession('flashcards', f);
+            }
+          });
+        }
+        await pg.click('[data-act=fnext]');
+        await pg.waitForSelector('[data-act=fquizans],[data-act=ffillsub]');
+        const qInfo = await pg.evaluate(async () => {
           const { getSession } = await import('./assets/js/modules/sessions.js');
           const f = getSession('flashcards');
-          if (f.state === 'completed') return { done: true, summary: f.summary };
-          const it = f.quiz.items[f.quiz.queue[f.quiz.cursor]];
-          return { done: false, mode: it.mode, word: it.word, ansIdx: it.answerIndex, perm: it.perm };
+          const it = f.items[f.i].quiz;
+          return { mode: it.mode, word: it.word, ansIdx: it.answerIndex, perm: it.perm };
         });
-        if (st.done) break;
-        if (st.mode === 'fill') {
-          const inputVal = !checkedFillNorm ? `  ${st.word.toUpperCase()}  ` : st.word;
+        if (qInfo.mode === 'fill') {
+          const inputVal = !checkedFillNorm ? `  ${qInfo.word.toUpperCase()}  ` : qInfo.word;
           checkedFillNorm = true;
           await pg.fill('[data-in=ffill]', inputVal);
           await pg.click('[data-act=ffillsub]');
         } else {
-          const rightDi = st.perm.indexOf(st.ansIdx);
+          const rightDi = qInfo.perm.indexOf(qInfo.ansIdx);
           await pg.click(`[data-act=fquizans][data-arg="${rightDi}"]`);
         }
         await pg.waitForSelector('[data-act=fqcont]');
         await pg.click('[data-act=fqcont]');
-        steps++;
       }
 
       await pg.waitForSelector('.summary-card');
       const sumTxt = await pg.innerText('.summary-card');
-      assert(sumTxt.includes('Đúng ngay lần 1') && sumTxt.includes('9'), `Expected firstRight=9 in summary: ${sumTxt}`);
-      assert(sumTxt.includes('Sai ở lần 1') && sumTxt.includes('1'), `Expected firstWrong=1 in summary: ${sumTxt}`);
-      assert(sumTxt.includes('Đã làm lại & sửa đúng') && sumTxt.includes('1'), `Expected recovered=1 in summary: ${sumTxt}`);
+      assert(sumTxt.includes('Đúng độc lập lần 1') && sumTxt.includes('9'), `Expected firstRightIndependent=9 in summary: ${sumTxt}`);
+      assert(sumTxt.includes('Sai lần 1 · Đã sửa đúng') && sumTxt.includes('1 sai · 1 sửa'), `Expected firstWrong=1 & recovered=1 in summary: ${sumTxt}`);
       assert(checkedFillNorm, 'Did not test fill-in case/whitespace normalization');
 
       // Responsive check on Summary Card at 320px width
@@ -375,10 +395,10 @@ async function main() {
       await ctx.close();
     }
 
-    // C. Verify sw.js includes review-bank.js & r12 cache version + responsive mobile 320x740 & tablet 768x1024 on active quiz/review/buddy
+    // C. Verify sw.js includes review-bank.js & r14 cache version + responsive mobile 320x740 & tablet 768x1024 on active quiz/review/buddy
     {
       const swTxt = fs.readFileSync('sw.js', 'utf8');
-      assert(swTxt.includes('toeic-workspace-shell-v2.96.18-r13'), 'sw.js cache version not bumped to r13');
+      assert(swTxt.includes('toeic-workspace-shell-v2.96.18-r14'), 'sw.js cache version not bumped to r14');
       assert(swTxt.includes('./assets/js/modules/review-bank.js'), 'sw.js SHELL_ASSETS missing review-bank.js');
       assert(swTxt.includes('./assets/js/modules/grammar-overrides.js'), 'sw.js SHELL_ASSETS missing grammar-overrides.js');
 
