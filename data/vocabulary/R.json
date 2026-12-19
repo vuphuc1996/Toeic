@@ -2168,6 +2168,49 @@
       ]
     },
     {
+      "id": "reforestation-n",
+      "word": "reforestation",
+      "phonetic": {
+        "us": "/ˌriːˌfɔːr.əˈsteɪ.ʃən/",
+        "uk": "/ˌriːˌfɒr.ɪˈsteɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "việc tái trồng rừng",
+          "definition_en": "the act of replanting trees on land where forests have been cleared or damaged",
+          "synonyms": [
+            "afforestation"
+          ],
+          "antonyms": [
+            "deforestation"
+          ],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The sustainability grant funds a regional reforestation project along the valley.",
+          "vi": "Khoản tài trợ bền vững cấp vốn cho dự án tái trồng rừng khu vực dọc thung lũng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "reforestation project",
+        "reforestation effort",
+        "reforestation program"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "refreshment-n",
       "word": "refreshment",
       "phonetic": {
@@ -2694,7 +2737,7 @@
       "word": "reinforce",
       "phonetic": {
         "us": "/ˌriːɪnˈfɔːrs/",
-        "uk": "/ˌriːɪnˈfɔːrs/"
+        "uk": "/ˌriː.ɪnˈfɔːs/"
       },
       "senses": [
         {
@@ -3888,7 +3931,7 @@
       "word": "repercussion",
       "phonetic": {
         "us": "/ˌriː.pərˈkʌʃ.ən/",
-        "uk": "/ˌriː.pərˈkʌʃ.ən/"
+        "uk": "/ˌriː.pəˈkʌʃ.ən/"
       },
       "senses": [
         {
@@ -6106,7 +6149,7 @@
       "word": "retroactive",
       "phonetic": {
         "us": "/ˌret.roʊˈæk.tɪv/",
-        "uk": "/ˌret.roʊˈæk.tɪv/"
+        "uk": "/ˌret.rəʊˈæk.tɪv/"
       },
       "senses": [
         {
@@ -7154,7 +7197,7 @@
       "word": "roster",
       "phonetic": {
         "us": "/ˈrɑː.stər/",
-        "uk": "/ˈrɑː.stər/"
+        "uk": "/ˈrɒs.tər/"
       },
       "senses": [
         {
@@ -7332,7 +7375,50 @@
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
       "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "runway-n",
+      "word": "runway",
+      "phonetic": {
+        "us": "/ˈrʌn.weɪ/",
+        "uk": "/ˈrʌn.weɪ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đường băng sân bay",
+          "definition_en": "a long, flat paved strip of ground at an airport used by planes for takeoff and landing",
+          "synonyms": [
+            "airstrip"
+          ],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRANSPORT",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The airport closed runway 2 temporarily for routine surface inspection.",
+          "vi": "Sân bay tạm đóng đường băng số 2 để kiểm tra mặt đường định kỳ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "airport runway",
+        "main runway",
+        "runway closure"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     }
   ],
-  "total": 168
+  "total": 170
 }

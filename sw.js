@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r16';
+const CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r17';
 const SHELL_ASSETS = [
   './',
   './index.html',

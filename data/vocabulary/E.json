@@ -45,7 +45,7 @@
       "word": "earmark",
       "phonetic": {
         "us": "/ˈɪr.mɑːrk/",
-        "uk": "/ˈɪr.mɑːrk/"
+        "uk": "/ˈɪə.mɑːk/"
       },
       "senses": [
         {
@@ -131,7 +131,7 @@
       "word": "earnest",
       "phonetic": {
         "us": "/ˈɜːrnɪst/",
-        "uk": "/ˈɜːrnɪst/"
+        "uk": "/ˈɜː.nɪst/"
       },
       "senses": [
         {
@@ -196,6 +196,48 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "easement-n",
+      "word": "easement",
+      "phonetic": {
+        "us": "/ˈiːz.mənt/",
+        "uk": "/ˈiːz.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quyền sử dụng hạn chế đất liền kề (quyền địa dịch)",
+          "definition_en": "a legal right allowing someone to cross or use a specific portion of another person’s land",
+          "synonyms": [
+            "right of way"
+          ],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The city holds a utility easement along the rear edge of the office property.",
+          "vi": "Thành phố giữ quyền sử dụng đường kỹ thuật dọc theo rìa sau của khu đất văn phòng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "utility easement",
+        "access easement",
+        "grant an easement"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "ebullient-a",
@@ -2766,7 +2808,7 @@
       "word": "encroach",
       "phonetic": {
         "us": "/ɪnˈkroʊtʃ/",
-        "uk": "/ɪnˈkroʊtʃ/"
+        "uk": "/ɪnˈkrəʊtʃ/"
       },
       "senses": [
         {
@@ -2844,7 +2886,7 @@
       "word": "endeavor",
       "phonetic": {
         "us": "/enˈdev.ər/",
-        "uk": "/enˈdev.ər/"
+        "uk": "/ɪnˈdev.ər/"
       },
       "senses": [
         {
@@ -3583,7 +3625,7 @@
       "word": "enterprise",
       "phonetic": {
         "us": "/ˈentərpraɪz/",
-        "uk": "/ˈentərpraɪz/"
+        "uk": "/ˈen.tə.praɪz/"
       },
       "senses": [
         {
@@ -4313,7 +4355,7 @@
       "word": "erroneous",
       "phonetic": {
         "us": "/ɪˈroʊ.ni.əs/",
-        "uk": "/ɪˈroʊ.ni.əs/"
+        "uk": "/ɪˈrəʊ.ni.əs/"
       },
       "senses": [
         {
@@ -5110,7 +5152,7 @@
       "word": "exacerbate",
       "phonetic": {
         "us": "/ɪɡˈzæsərbeɪt/",
-        "uk": "/ɪɡˈzæsərbeɪt/"
+        "uk": "/ɪɡˈzæs.ə.beɪt/"
       },
       "senses": [
         {
@@ -5273,7 +5315,7 @@
       "word": "excerpt",
       "phonetic": {
         "us": "/ˈek.sɜːrpt/",
-        "uk": "/ˈek.sɜːrpt/"
+        "uk": "/ˈek.sɜːpt/"
       },
       "senses": [
         {
@@ -5847,7 +5889,7 @@
       "word": "exorbitant",
       "phonetic": {
         "us": "/ɪɡˈzɔːr.bɪ.tənt/",
-        "uk": "/ɪɡˈzɔːr.bɪ.tənt/"
+        "uk": "/ɪɡˈzɔː.bɪ.tənt/"
       },
       "senses": [
         {
@@ -6575,7 +6617,7 @@
       "word": "extol",
       "phonetic": {
         "us": "/ɪkˈstoʊl/",
-        "uk": "/ɪkˈstoʊl/"
+        "uk": "/ɪkˈstəʊl/"
       },
       "senses": [
         {
@@ -6677,5 +6719,5 @@
       ]
     }
   ],
-  "total": 167
+  "total": 168
 }

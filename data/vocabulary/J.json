@@ -183,6 +183,47 @@
       ]
     },
     {
+      "id": "jet-lag-n",
+      "word": "jet lag",
+      "phonetic": {
+        "us": "/ˈdʒet læɡ/",
+        "uk": "/ˈdʒet læɡ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự mệt mỏi do lệch múi giờ sau chuyến bay dài",
+          "definition_en": "temporary tiredness and sleep disruption caused by flying across multiple time zones",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRAVEL",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Because of jet lag, the director scheduled the client presentation for the following afternoon.",
+          "vi": "Do mệt mỏi vì lệch múi giờ, giám đốc đã xếp lịch buổi thuyết trình với khách hàng vào chiều hôm sau.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "recover from jet lag",
+        "severe jet lag",
+        "suffer from jet lag"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "job-description-n",
       "word": "job description",
       "phonetic": {
@@ -893,5 +934,5 @@
       ]
     }
   ],
-  "total": 21
+  "total": 22
 }

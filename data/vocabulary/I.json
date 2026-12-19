@@ -623,6 +623,50 @@
       ]
     },
     {
+      "id": "immunization-n",
+      "word": "immunization",
+      "phonetic": {
+        "us": "/ˌɪm.jə.nəˈzeɪ.ʃən/",
+        "uk": "/ˌɪm.jə.naɪˈzeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự tiêm chủng, miễn dịch phòng bệnh",
+          "definition_en": "the process of protecting people against disease, usually by administering a vaccine",
+          "synonyms": [
+            "vaccination"
+          ],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HEALTHCARE",
+        "HEALTH",
+        "HR"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The clinic offers free seasonal flu immunization for all full-time employees.",
+          "vi": "Phòng khám cung cấp dịch vụ tiêm chủng cúm mùa miễn phí cho toàn bộ nhân viên toàn thời gian.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "immunization record",
+        "immunization program",
+        "flu immunization"
+      ],
+      "tips": "Chính tả Anh-Anh: immunisation.",
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "impact-n",
       "word": "impact",
       "phonetic": {
@@ -1353,7 +1397,7 @@
       "word": "inadvertent",
       "phonetic": {
         "us": "/ˌɪn.ədˈvɜːr.tənt/",
-        "uk": "/ˌɪn.ədˈvɜːr.tənt/"
+        "uk": "/ˌɪn.ədˈvɜː.tənt/"
       },
       "senses": [
         {
@@ -1411,7 +1455,7 @@
       "word": "inauguration",
       "phonetic": {
         "us": "/ɪˌnɑː.ɡjəˈreɪ.ʃən/",
-        "uk": "/ɪˌnɔː.ɡjʊˈreɪ.ʃən/"
+        "uk": "/ɪˌnɔː.ɡjəˈreɪ.ʃən/"
       },
       "senses": [
         {
@@ -2755,7 +2799,7 @@
       "word": "inherent",
       "phonetic": {
         "us": "/ɪnˈhɪərənt/",
-        "uk": "/ɪnˈhɪərənt/"
+        "uk": "/ɪnˈher.ənt/"
       },
       "senses": [
         {
@@ -3960,7 +4004,7 @@
       "word": "intercept",
       "phonetic": {
         "us": "/ˌɪntərˈsept/",
-        "uk": "/ˌɪntərˈsept/"
+        "uk": "/ˌɪn.təˈsept/"
       },
       "senses": [
         {
@@ -4113,7 +4157,7 @@
       "word": "intermittent",
       "phonetic": {
         "us": "/ˌɪntərˈmɪtənt/",
-        "uk": "/ˌɪntərˈmɪtənt/"
+        "uk": "/ˌɪn.təˈmɪt.ənt/"
       },
       "senses": [
         {
@@ -5012,5 +5056,5 @@
       ]
     }
   ],
-  "total": 124
+  "total": 125
 }

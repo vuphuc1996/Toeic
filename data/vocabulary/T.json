@@ -335,6 +335,49 @@
       ]
     },
     {
+      "id": "tarmac-n",
+      "word": "tarmac",
+      "phonetic": {
+        "us": "/ˈtɑːr.mæk/",
+        "uk": "/ˈtɑː.mæk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "mặt đường nhựa sân bay / sân đỗ máy bay",
+          "definition_en": "the paved area at an airport where aircraft park and passengers sometimes board",
+          "synonyms": [
+            "apron"
+          ],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRANSPORT",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Passengers walked across the tarmac to board the regional commuter plane.",
+          "vi": "Hành khách đi bộ qua sân đỗ máy bay để lên chiếc phi cơ chặng ngắn khu vực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "wait on the tarmac",
+        "airport tarmac",
+        "tarmac delay"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "task-n",
       "word": "task",
       "cefr_level": "A1",
@@ -1206,7 +1249,7 @@
       "word": "teleconference",
       "phonetic": {
         "us": "/ˈtel.əˌkɑːn.fɚ.əns/",
-        "uk": "/ˈtel.ɪˌkɒn.fər.əns/"
+        "uk": "/ˌtel.ɪˈkɒn.fər.əns/"
       },
       "senses": [
         {
@@ -1242,7 +1285,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trọng âm UK: Cambridge ghi /ˌtel.ɪˈkɒn.fər.əns/ (Oxford cũng ghi nhận /ˈtelɪkɒnfərəns/)."
     },
     {
       "id": "temperature-n",
@@ -1848,6 +1892,49 @@
       ]
     },
     {
+      "id": "thermostat-n",
+      "word": "thermostat",
+      "phonetic": {
+        "us": "/ˈθɝː.mə.stæt/",
+        "uk": "/ˈθɜː.mə.stæt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bộ điều chỉnh nhiệt độ tự động",
+          "definition_en": "a device that automatically regulates the temperature of a room, building, or appliance",
+          "synonyms": [
+            "temperature control"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "OFFICE",
+        "HOTEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Facilities staff installed a programmable thermostat in every conference room to save energy.",
+          "vi": "Bộ phận cơ sở vật chất đã lắp đặt bộ điều nhiệt lập trình được ở mọi phòng họp để tiết kiệm năng lượng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "adjust the thermostat",
+        "smart thermostat",
+        "programmable thermostat"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "thoroughly-adv",
       "word": "thoroughly",
       "phonetic": {
@@ -2049,7 +2136,7 @@
       "word": "thwart",
       "phonetic": {
         "us": "/θwɔːrt/",
-        "uk": "/θwɔːrt/"
+        "uk": "/θwɔːt/"
       },
       "senses": [
         {
@@ -3610,7 +3697,7 @@
       "word": "turbulent",
       "phonetic": {
         "us": "/ˈtɜːrbjʊlənt/",
-        "uk": "/ˈtɜːrbjʊlənt/"
+        "uk": "/ˈtɜː.bjə.lənt/"
       },
       "senses": [
         {
@@ -3749,5 +3836,5 @@
       ]
     }
   ],
-  "total": 89
+  "total": 91
 }

@@ -937,7 +937,7 @@
       "word": "cardinal",
       "phonetic": {
         "us": "/ˈkɑːrdɪnəl/",
-        "uk": "/ˈkɑːrdɪnəl/"
+        "uk": "/ˈkɑː.dɪ.nəl/"
       },
       "senses": [
         {
@@ -7697,6 +7697,48 @@
       ]
     },
     {
+      "id": "condiment-n",
+      "word": "condiment",
+      "phonetic": {
+        "us": "/ˈkɑːn.də.mənt/",
+        "uk": "/ˈkɒn.dɪ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "gia vị, nước chấm ăn kèm",
+          "definition_en": "a substance such as sauce, salt, or mustard used to add flavor to food",
+          "synonyms": [
+            "seasoning"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FOOD",
+        "HOTEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Napkins and condiments are available at the counter next to the coffee station.",
+          "vi": "Khăn giấy và gia vị được đặt tại quầy bên cạnh khu vực pha cà phê.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "condiment packet",
+        "condiment station",
+        "variety of condiments"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "condition-n",
       "word": "condition",
       "cefr_level": "A2",
@@ -7738,6 +7780,48 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "condominium-n",
+      "word": "condominium",
+      "phonetic": {
+        "us": "/ˌkɑːn.dəˈmɪn.i.əm/",
+        "uk": "/ˌkɒn.dəˈmɪn.i.əm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "căn hộ chung cư sở hữu riêng",
+          "definition_en": "a building or complex containing individually owned residential units with shared common areas",
+          "synonyms": [
+            "condo"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "CONSTRUCTION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The new riverside condominium includes underground parking and a rooftop fitness center.",
+          "vi": "Khu chung cư mới ven sông có bãi đỗ xe tầng hầm và phòng tập thể dục trên sân thượng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "condominium complex",
+        "condominium association",
+        "luxury condominium"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "conducive-adj",
@@ -7809,7 +7893,7 @@
       "word": "conduit",
       "phonetic": {
         "us": "/ˈkɑːn.duː.ɪt/",
-        "uk": "/ˈkɑːn.duː.ɪt/"
+        "uk": "/ˈkɒn.dʒuː.ɪt/"
       },
       "senses": [
         {
@@ -10552,7 +10636,7 @@
       "word": "contravene",
       "phonetic": {
         "us": "/ˌkɑːn.trəˈviːn/",
-        "uk": "/ˌkɑːn.trəˈviːn/"
+        "uk": "/ˌkɒn.trəˈviːn/"
       },
       "senses": [
         {
@@ -10876,7 +10960,7 @@
       "word": "converge",
       "phonetic": {
         "us": "/kənˈvɜːrdʒ/",
-        "uk": "/kənˈvɜːrdʒ/"
+        "uk": "/kənˈvɜːdʒ/"
       },
       "senses": [
         {
@@ -11097,6 +11181,49 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "conveyor-n",
+      "word": "conveyor",
+      "phonetic": {
+        "us": "/kənˈveɪ.ɚ/",
+        "uk": "/kənˈveɪ.ə/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "băng chuyền vận chuyển hàng hóa",
+          "definition_en": "a continuous moving belt or mechanical system used to move packages or parts inside a factory or warehouse",
+          "synonyms": [
+            "conveyor belt"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHIPPING",
+        "QUALITY",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Maintenance technicians paused the packaging conveyor for 20 minutes to replace a worn belt.",
+          "vi": "Kỹ thuật viên bảo trì tạm dừng băng chuyền đóng gói trong 20 phút để thay dây đai bị mòn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "conveyor belt",
+        "conveyor system",
+        "assembly conveyor"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "conveyor-belt-n",
@@ -11431,7 +11558,7 @@
       "word": "cordial",
       "phonetic": {
         "us": "/ˈkɔːr.dʒəl/",
-        "uk": "/ˈkɔːr.dʒəl/"
+        "uk": "/ˈkɔː.di.əl/"
       },
       "senses": [
         {
@@ -11460,7 +11587,7 @@
       "word": "corollary",
       "phonetic": {
         "us": "/ˈkɔːr.ə.ler.i/",
-        "uk": "/ˈkɔːr.ə.ler.i/"
+        "uk": "/kəˈrɒl.ər.i/"
       },
       "senses": [
         {
@@ -11780,7 +11907,7 @@
       "word": "counterfeit",
       "phonetic": {
         "us": "/ˈkaʊntərfɪt/",
-        "uk": "/ˈkaʊntərfɪt/"
+        "uk": "/ˈkaʊn.tə.fɪt/"
       },
       "senses": [
         {
@@ -12200,7 +12327,7 @@
       "word": "covert",
       "phonetic": {
         "us": "/ˈkəʊvɜːrt/",
-        "uk": "/ˈkəʊvɜːrt/"
+        "uk": "/ˈkəʊ.vɜːt/"
       },
       "senses": [
         {
@@ -12950,7 +13077,7 @@
       "word": "culinary",
       "phonetic": {
         "us": "/ˈkʌl.ə.ner.i/",
-        "uk": "/ˈkʌl.ə.ner.i/"
+        "uk": "/ˈkʌl.ɪ.nər.i/"
       },
       "senses": [
         {
@@ -13137,7 +13264,7 @@
       "word": "curb",
       "phonetic": {
         "us": "/kɜːrb/",
-        "uk": "/kɜːrb/"
+        "uk": "/kɜːb/"
       },
       "senses": [
         {
@@ -13254,7 +13381,7 @@
       "word": "cursory",
       "phonetic": {
         "us": "/ˈkɜːr.sər.i/",
-        "uk": "/ˈkɜːr.sər.i/"
+        "uk": "/ˈkɜː.sər.i/"
       },
       "senses": [
         {
@@ -13331,7 +13458,7 @@
       "word": "curtailment",
       "phonetic": {
         "us": "/kɜːrˈteɪl.mənt/",
-        "uk": "/kɜːrˈteɪl.mənt/"
+        "uk": "/kəˈteɪl.mənt/"
       },
       "senses": [
         {
@@ -13718,6 +13845,50 @@
       ]
     },
     {
+      "id": "cutlery-n",
+      "word": "cutlery",
+      "phonetic": {
+        "us": "/ˈkʌt.lɚ.i/",
+        "uk": "/ˈkʌt.lər.i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bộ dao, nĩa, thìa dùng khi ăn",
+          "definition_en": "knives, forks, and spoons used for eating or serving food",
+          "synonyms": [
+            "silverware",
+            "flatware"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FOOD",
+        "HOTEL",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The catering company provides disposable bamboo cutlery for outdoor corporate picnics.",
+          "vi": "Công ty tiệc cung cấp bộ dao nĩa tre dùng một lần cho các buổi dã ngoại công ty ngoài trời.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "stainless steel cutlery",
+        "disposable cutlery",
+        "cutlery set"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "cycle-count-n",
       "word": "cycle count",
       "phonetic": {
@@ -13788,5 +13959,5 @@
       "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
-  "total": 337
+  "total": 341
 }

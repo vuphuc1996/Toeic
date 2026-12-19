@@ -369,7 +369,7 @@
       "word": "haphazard",
       "phonetic": {
         "us": "/hæpˈhæzərd/",
-        "uk": "/hæpˈhæzərd/"
+        "uk": "/ˌhæpˈhæz.əd/"
       },
       "senses": [
         {
@@ -512,7 +512,7 @@
       "word": "harness",
       "phonetic": {
         "us": "/ˈhɑːr.nəs/",
-        "uk": "/ˈhɑːr.nəs/"
+        "uk": "/ˈhɑː.nəs/"
       },
       "senses": [
         {
@@ -932,6 +932,49 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "heatwave-n",
+      "word": "heatwave",
+      "phonetic": {
+        "us": "/ˈhiːt.weɪv/",
+        "uk": "/ˈhiːt.weɪv/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đợt nắng nóng kéo dài",
+          "definition_en": "a period of unusually hot weather lasting several days or weeks",
+          "synonyms": [],
+          "antonyms": [
+            "cold snap"
+          ],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "WEATHER",
+        "ENVIRONMENT",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Electricity demand reached a record high during the July heatwave.",
+          "vi": "Nhu cầu tiêu thụ điện đạt mức cao kỷ lục trong đợt nắng nóng tháng Bảy.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "summer heatwave",
+        "prolonged heatwave",
+        "heatwave warning"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "heed-v",
@@ -1744,7 +1787,52 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "humidity-n",
+      "word": "humidity",
+      "phonetic": {
+        "us": "/hjuːˈmɪd.ə.t̬i/",
+        "uk": "/hjuːˈmɪd.ə.ti/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "độ ẩm không khí",
+          "definition_en": "the amount of water vapor present in the air",
+          "synonyms": [
+            "moisture"
+          ],
+          "antonyms": [
+            "aridity"
+          ],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "WEATHER",
+        "ENVIRONMENT",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The archive room maintains low humidity to protect fragile paper records.",
+          "vi": "Phòng lưu trữ duy trì độ ẩm thấp để bảo vệ các hồ sơ giấy dễ hư hỏng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "high humidity",
+        "relative humidity",
+        "humidity level"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     }
   ],
-  "total": 42
+  "total": 44
 }

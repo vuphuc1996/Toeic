@@ -1020,7 +1020,7 @@
       "word": "fiduciary",
       "phonetic": {
         "us": "/fɪˈduː.ʃer.i/",
-        "uk": "/fɪˈduː.ʃer.i/"
+        "uk": "/fɪˈdʒuː.ʃi.ə.ri/"
       },
       "senses": [
         {
@@ -2587,7 +2587,7 @@
       "word": "forerunner",
       "phonetic": {
         "us": "/ˈfɔːr.rʌn.ər/",
-        "uk": "/ˈfɔːr.rʌn.ər/"
+        "uk": "/ˈfɔːˌrʌn.ər/"
       },
       "senses": [
         {
@@ -2789,7 +2789,7 @@
       "word": "forgo",
       "phonetic": {
         "us": "/fɔːrˈɡoʊ/",
-        "uk": "/fɔːrˈɡoʊ/"
+        "uk": "/fɔːˈɡəʊ/"
       },
       "senses": [
         {
@@ -2908,7 +2908,7 @@
       "word": "formidable",
       "phonetic": {
         "us": "/ˈfɔːrmɪdəbəl/",
-        "uk": "/ˈfɔːrmɪdəbəl/"
+        "uk": "/ˈfɔː.mɪ.də.bəl/"
       },
       "senses": [
         {
@@ -2937,7 +2937,7 @@
       "word": "formulate",
       "phonetic": {
         "us": "/ˈfɔːr.mjə.leɪt/",
-        "uk": "/ˈfɔːr.mjə.leɪt/"
+        "uk": "/ˈfɔː.mjə.leɪt/"
       },
       "senses": [
         {
@@ -2973,7 +2973,7 @@
       "word": "fortify",
       "phonetic": {
         "us": "/ˈfɔːr.tɪ.faɪ/",
-        "uk": "/ˈfɔːr.tɪ.faɪ/"
+        "uk": "/ˈfɔː.tɪ.faɪ/"
       },
       "senses": [
         {
@@ -3054,7 +3054,7 @@
       "word": "foster",
       "phonetic": {
         "us": "/ˈfɑː.stər/",
-        "uk": "/ˈfɑː.stər/"
+        "uk": "/ˈfɒs.tər/"
       },
       "senses": [
         {
@@ -3516,6 +3516,49 @@
       "auditStatus": "VERIFIED_COMPLETE"
     },
     {
+      "id": "front-desk-n",
+      "word": "front desk",
+      "phonetic": {
+        "us": "/ˌfrʌnt ˈdesk/",
+        "uk": "/ˌfrʌnt ˈdesk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "quầy lễ tân",
+          "definition_en": "the reception counter of a hotel, hospital, or office where visitors check in and ask for help",
+          "synonyms": [
+            "reception desk"
+          ],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HOTEL",
+        "OFFICE",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please leave your room key card at the front desk when checking out.",
+          "vi": "Vui lòng gửi lại thẻ phòng tại quầy lễ tân khi làm thủ tục trả phòng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "front desk agent",
+        "call the front desk",
+        "front desk manager"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "frugal-a",
       "word": "frugal",
       "phonetic": {
@@ -3772,5 +3815,5 @@
       ]
     }
   ],
-  "total": 92
+  "total": 93
 }

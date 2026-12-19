@@ -1170,6 +1170,50 @@
       ]
     },
     {
+      "id": "paycheck-n",
+      "word": "paycheck",
+      "phonetic": {
+        "us": "/ˈpeɪ.tʃek/",
+        "uk": "/ˈpeɪ.tʃek/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "kỳ lương, séc/khoản thanh toán tiền lương",
+          "definition_en": "a check or electronic payment issued to an employee as wages or salary",
+          "synonyms": [
+            "salary payment"
+          ],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "FINANCE",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "New hires who enroll in direct deposit receive their first paycheck on the 15th.",
+          "vi": "Nhân viên mới đăng ký nhận lương qua chuyển khoản sẽ nhận kỳ lương đầu tiên vào ngày 15.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "biweekly paycheck",
+        "first paycheck",
+        "monthly paycheck"
+      ],
+      "tips": "Trong tiếng Anh-Anh có thể gặp dạng pay cheque.",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "payee-n",
       "word": "payee",
       "phonetic": {
@@ -1798,7 +1842,7 @@
       "word": "periodic",
       "phonetic": {
         "us": "/ˌpɪr.iˈɑː.dɪk/",
-        "uk": "/ˌpɪr.iˈɑː.dɪk/"
+        "uk": "/ˌpɪə.riˈɒd.ɪk/"
       },
       "senses": [
         {
@@ -1972,7 +2016,7 @@
       "word": "perpetual",
       "phonetic": {
         "us": "/pərˈpetʃuəl/",
-        "uk": "/pərˈpetʃuəl/"
+        "uk": "/pəˈpetʃ.u.əl/"
       },
       "senses": [
         {
@@ -2001,7 +2045,7 @@
       "word": "persevere",
       "phonetic": {
         "us": "/ˌpɜːrsɪˈvɪər/",
-        "uk": "/ˌpɜːrsɪˈvɪər/"
+        "uk": "/ˌpɜː.sɪˈvɪər/"
       },
       "senses": [
         {
@@ -2200,7 +2244,7 @@
       "word": "pertinent",
       "phonetic": {
         "us": "/ˈpɜːrtɪnənt/",
-        "uk": "/ˈpɜːrtɪnənt/"
+        "uk": "/ˈpɜː.tɪ.nənt/"
       },
       "senses": [
         {
@@ -2417,7 +2461,7 @@
       "word": "placard",
       "phonetic": {
         "us": "/ˈplæk.ɑːrd/",
-        "uk": "/ˈplæk.ɑːrd/"
+        "uk": "/ˈplæk.ɑːd/"
       },
       "senses": [
         {
@@ -6727,7 +6771,7 @@
       "word": "purport",
       "phonetic": {
         "us": "/pərˈpɔːrt/",
-        "uk": "/pərˈpɔːrt/"
+        "uk": "/pəˈpɔːt/"
       },
       "senses": [
         {
@@ -6795,5 +6839,5 @@
       ]
     }
   ],
-  "total": 164
+  "total": 165
 }

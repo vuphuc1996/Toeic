@@ -4771,6 +4771,49 @@
       "auditStatus": "VERIFIED_COMPLETE"
     },
     {
+      "id": "allergy-n",
+      "word": "allergy",
+      "phonetic": {
+        "us": "/ˈæl.ɚ.dʒi/",
+        "uk": "/ˈæl.ə.dʒi/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "dị ứng",
+          "definition_en": "a medical condition in which the body reacts negatively to a particular food, substance, or environment",
+          "synonyms": [
+            "sensitivity"
+          ],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "HEALTHCARE",
+        "HEALTH",
+        "FOOD"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Guests should notify the caterer of any food allergy at least 48 hours before the banquet.",
+          "vi": "Khách nên thông báo cho bên cung cấp tiệc về bất kỳ dị ứng thực phẩm nào ít nhất 48 giờ trước bữa tiệc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "food allergy",
+        "severe allergy",
+        "allergy medication"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "alleviate-v",
       "word": "alleviate",
       "phonetic": {
@@ -5366,6 +5409,47 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'within/outside the ambit of'.",
       "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": []
+    },
+    {
+      "id": "ambulance-n",
+      "word": "ambulance",
+      "phonetic": {
+        "us": "/ˈæm.bjə.ləns/",
+        "uk": "/ˈæm.bjə.ləns/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "xe cứu thương",
+          "definition_en": "a specially equipped vehicle used to transport sick or injured people to a hospital",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "HEALTHCARE",
+        "HEALTH",
+        "TRANSPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Security immediately called an ambulance after a visitor fainted in the lobby.",
+          "vi": "Bộ phận an ninh lập tức gọi xe cứu thương sau khi một khách tham quan ngất xỉu ở sảnh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "call an ambulance",
+        "ambulance service",
+        "emergency ambulance"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
       "auditIssues": []
     },
     {
@@ -6551,6 +6635,52 @@
       ]
     },
     {
+      "id": "appetizer-n",
+      "word": "appetizer",
+      "phonetic": {
+        "us": "/ˈæp.ɪˌtaɪ.zər/",
+        "uk": "/ˈæp.ə.taɪ.zər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "món khai vị",
+          "definition_en": "a small dish served before the main course of a meal to stimulate the appetite",
+          "synonyms": [
+            "starter"
+          ],
+          "antonyms": [
+            "dessert"
+          ],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FOOD",
+        "HOTEL",
+        "EVENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Guests enjoyed complimentary appetizers while waiting for the keynote speaker.",
+          "vi": "Khách mời thưởng thức món khai vị miễn phí trong khi chờ diễn giả chính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "serve appetizers",
+        "order an appetizer",
+        "cold appetizer"
+      ],
+      "tips": "Trong tiếng Anh-Anh, starter cũng rất phổ biến.",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "applaud-v",
       "word": "applaud",
       "phonetic": {
@@ -7150,6 +7280,50 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "appraiser-n",
+      "word": "appraiser",
+      "phonetic": {
+        "us": "/əˈpreɪ.zɚ/",
+        "uk": "/əˈpreɪ.zər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chuyên viên thẩm định giá",
+          "definition_en": "a licensed professional who determines the financial market value of property or assets",
+          "synonyms": [
+            "valuer",
+            "assessor"
+          ],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "FINANCE",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The mortgage lender sent an independent appraiser to inspect the commercial warehouse.",
+          "vi": "Bên cho vay thế chấp đã cử một chuyên viên thẩm định giá độc lập tới kiểm tra kho thương mại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "licensed appraiser",
+        "property appraiser",
+        "real estate appraiser"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "appreciable-a",
@@ -10692,5 +10866,5 @@
       "auditIssues": []
     }
   ],
-  "total": 259
+  "total": 263
 }

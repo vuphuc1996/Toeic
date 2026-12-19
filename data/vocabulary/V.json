@@ -139,7 +139,7 @@
       "word": "valet",
       "phonetic": {
         "us": "/væˈleɪ/",
-        "uk": "/ˈvæl.ɪt/"
+        "uk": "/ˈvæl.eɪ/"
       },
       "senses": [
         {
@@ -175,7 +175,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong nghĩa nhân viên đỗ xe/khách sạn: UK thường đọc /ˈvæl.eɪ/ (cách đọc /ˈvæl.ɪt/ là biến thể truyền thống chỉ người hầu nam). US: /væˈleɪ/ hoặc /ˈvæl.eɪ/."
     },
     {
       "id": "valid-adj",
@@ -646,6 +647,57 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "vegetarian-adj",
+      "word": "vegetarian",
+      "phonetic": {
+        "us": "/ˌvedʒ.ɪˈteər.i.ən/",
+        "uk": "/ˌvedʒ.ɪˈteə.ri.ən/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "chay, không chứa thịt",
+          "definition_en": "containing no meat or fish",
+          "synonyms": [
+            "meatless"
+          ],
+          "antonyms": [],
+          "cefr_level": "A2"
+        },
+        {
+          "pos": "n",
+          "meaning_vi": "người ăn chay",
+          "definition_en": "a person who does not eat meat or fish",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "FOOD",
+        "EVENT",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please indicate on the registration form if you require a vegetarian meal.",
+          "vi": "Vui lòng ghi rõ trên mẫu đăng ký nếu quý vị cần suất ăn chay.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "vegetarian option",
+        "vegetarian meal",
+        "vegetarian menu"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "vehement-a",
@@ -1160,7 +1212,7 @@
       "word": "versatile",
       "phonetic": {
         "us": "/ˈvɜːrsətaɪl/",
-        "uk": "/ˈvɜːrsətaɪl/"
+        "uk": "/ˈvɜː.sə.taɪl/"
       },
       "senses": [
         {
@@ -1729,5 +1781,5 @@
       ]
     }
   ],
-  "total": 41
+  "total": 42
 }

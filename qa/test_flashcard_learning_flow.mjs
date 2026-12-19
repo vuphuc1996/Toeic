@@ -5,8 +5,8 @@ import assert from 'node:assert/strict';
 import { execSync } from 'node:child_process';
 import { chromium } from 'playwright';
 
-// Pre-Data-Quality-Sprint baseline SHA256: 640de4fbca22c519274c1e67c2a50f64e4c62d3772c3884ed08b3542742e2690
-const BASELINE_DATA_SHA256 = 'b8cf1ba41fb570b239f165f2904893c43ae20bfc7ec38588c86aac9d4b922c52';
+// Pre-Master-Task baseline SHA256s: 640de4fbca22c519274c1e67c2a50f64e4c62d3772c3884ed08b3542742e2690 -> b8cf1ba41fb570b239f165f2904893c43ae20bfc7ec38588c86aac9d4b922c52
+const BASELINE_DATA_SHA256 = '3fcb02613a636c173f235a30a7518e16efa8f6a9b98b889ceb7f45def573a7f2';
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',

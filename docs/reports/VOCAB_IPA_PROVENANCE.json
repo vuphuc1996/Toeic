@@ -1,0 +1,1676 @@
+{
+  "generatedAt": "2026-12-19T03:41:40.861Z",
+  "verifiedDate": "2026-12-18",
+  "primarySource": "Cambridge Dictionary (UK/US)",
+  "secondarySource": "Oxford Learner's Dictionaries",
+  "flaggedChecks": [
+    {
+      "id": "teleconference-n",
+      "word": "teleconference",
+      "pos": "n",
+      "oldUk": "/ˈtel.ɪˌkɒn.fər.əns/",
+      "newUk": "/ˌtel.ɪˈkɒn.fər.əns/",
+      "us": "/ˈtel.əˌkɑːn.fɚ.əns/",
+      "source": "Cambridge Dictionary (primary) & Oxford Learner's Dictionaries",
+      "url": "https://dictionary.cambridge.org/dictionary/english/teleconference",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "valet-n",
+      "word": "valet",
+      "pos": "n",
+      "oldUk": "/ˈvæl.ɪt/",
+      "newUk": "/ˈvæl.eɪ/",
+      "us": "/væˈleɪ/",
+      "source": "Cambridge Dictionary & Oxford Learner's Dictionaries",
+      "url": "https://dictionary.cambridge.org/dictionary/english/valet",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "inauguration-n",
+      "word": "inauguration",
+      "pos": "n",
+      "oldUk": "/ɪˌnɔː.ɡjʊˈreɪ.ʃən/",
+      "newUk": "/ɪˌnɔː.ɡjəˈreɪ.ʃən/",
+      "us": "/ɪˌnɑː.ɡjəˈreɪ.ʃən/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/inauguration",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    }
+  ],
+  "suspect103Checked": [
+    {
+      "id": "arrogate-v",
+      "word": "arrogate",
+      "pos": "v",
+      "oldUk": "/ˈær.ə.ɡeɪt/",
+      "newUk": "/ˈær.ə.ɡeɪt/",
+      "us": "/ˈær.ə.ɡeɪt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/arrogate",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "bedrock-n",
+      "word": "bedrock",
+      "pos": "n",
+      "oldUk": "/ˈbed.rɑːk/",
+      "newUk": "/ˈbed.rɒk/",
+      "us": "/ˈbed.rɑːk/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/bedrock",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "cardinal-a",
+      "word": "cardinal",
+      "pos": "adj",
+      "oldUk": "/ˈkɑːrdɪnəl/",
+      "newUk": "/ˈkɑː.dɪ.nəl/",
+      "us": "/ˈkɑːrdɪnəl/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/cardinal",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "conduit-n",
+      "word": "conduit",
+      "pos": "n",
+      "oldUk": "/ˈkɑːn.duː.ɪt/",
+      "newUk": "/ˈkɒn.dʒuː.ɪt/",
+      "us": "/ˈkɑːn.duː.ɪt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/conduit",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "contravene-v",
+      "word": "contravene",
+      "pos": "v",
+      "oldUk": "/ˌkɑːn.trəˈviːn/",
+      "newUk": "/ˌkɒn.trəˈviːn/",
+      "us": "/ˌkɑːn.trəˈviːn/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/contravene",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "converge-v",
+      "word": "converge",
+      "pos": "v",
+      "oldUk": "/kənˈvɜːrdʒ/",
+      "newUk": "/kənˈvɜːdʒ/",
+      "us": "/kənˈvɜːrdʒ/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/converge",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "cordial-adj",
+      "word": "cordial",
+      "pos": "adj",
+      "oldUk": "/ˈkɔːr.dʒəl/",
+      "newUk": "/ˈkɔː.di.əl/",
+      "us": "/ˈkɔːr.dʒəl/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/cordial",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "corollary-n",
+      "word": "corollary",
+      "pos": "n",
+      "oldUk": "/ˈkɔːr.ə.ler.i/",
+      "newUk": "/kəˈrɒl.ər.i/",
+      "us": "/ˈkɔːr.ə.ler.i/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/corollary",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "counteract-v",
+      "word": "counteract",
+      "pos": "v",
+      "oldUk": "/ˌkaʊntərˈækt/",
+      "newUk": "/ˌkaʊntərˈækt/",
+      "us": "/ˌkaʊntərˈækt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/counteract",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "counterfeit-a",
+      "word": "counterfeit",
+      "pos": "adj",
+      "oldUk": "/ˈkaʊntərfɪt/",
+      "newUk": "/ˈkaʊn.tə.fɪt/",
+      "us": "/ˈkaʊntərfɪt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/counterfeit",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "covert-a",
+      "word": "covert",
+      "pos": "adj",
+      "oldUk": "/ˈkəʊvɜːrt/",
+      "newUk": "/ˈkəʊ.vɜːt/",
+      "us": "/ˈkəʊvɜːrt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/covert",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "culinary-adj",
+      "word": "culinary",
+      "pos": "adj",
+      "oldUk": "/ˈkʌl.ə.ner.i/",
+      "newUk": "/ˈkʌl.ɪ.nər.i/",
+      "us": "/ˈkʌl.ə.ner.i/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/culinary",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "curb-v",
+      "word": "curb",
+      "pos": "v",
+      "oldUk": "/kɜːrb/",
+      "newUk": "/kɜːb/",
+      "us": "/kɜːrb/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/curb",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "cursory-adj",
+      "word": "cursory",
+      "pos": "adj",
+      "oldUk": "/ˈkɜːr.sər.i/",
+      "newUk": "/ˈkɜː.sər.i/",
+      "us": "/ˈkɜːr.sər.i/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/cursory",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "curtailment-n",
+      "word": "curtailment",
+      "pos": "n",
+      "oldUk": "/kɜːrˈteɪl.mənt/",
+      "newUk": "/kəˈteɪl.mənt/",
+      "us": "/kɜːrˈteɪl.mənt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/curtailment",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "dearth-n",
+      "word": "dearth",
+      "pos": "n",
+      "oldUk": "/dɜːrθ/",
+      "newUk": "/dɜːθ/",
+      "us": "/dɜːrθ/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/dearth",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "debacle-n",
+      "word": "debacle",
+      "pos": "n",
+      "oldUk": "/deɪˈbɑːkəl/",
+      "newUk": "/deɪˈbɑːkəl/",
+      "us": "/deɪˈbɑːkəl/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/debacle",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "decipher-v",
+      "word": "decipher",
+      "pos": "v",
+      "oldUk": "/dɪˈsaɪfər/",
+      "newUk": "/dɪˈsaɪfər/",
+      "us": "/dɪˈsaɪfər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/decipher",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "deference-n",
+      "word": "deference",
+      "pos": "n",
+      "oldUk": "/ˈdef.ər.əns/",
+      "newUk": "/ˈdef.ər.əns/",
+      "us": "/ˈdef.ər.əns/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/deference",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "demarcate-v",
+      "word": "demarcate",
+      "pos": "v",
+      "oldUk": "/ˈdiː.mɑːr.keɪt/",
+      "newUk": "/ˈdiː.mɑː.keɪt/",
+      "us": "/ˈdiː.mɑːr.keɪt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/demarcate",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "demeanor-n",
+      "word": "demeanor",
+      "pos": "n",
+      "oldUk": "/dɪˈmiː.nər/",
+      "newUk": "/dɪˈmiː.nər/",
+      "us": "/dɪˈmiː.nər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/demeanor",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "demur-v",
+      "word": "demur",
+      "pos": "v",
+      "oldUk": "/dɪˈmɜːr/",
+      "newUk": "/dɪˈmɜːr/",
+      "us": "/dɪˈmɜːr/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/demur",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "deplore-v",
+      "word": "deplore",
+      "pos": "v",
+      "oldUk": "/dɪˈplɔːr/",
+      "newUk": "/dɪˈplɔːr/",
+      "us": "/dɪˈplɔːr/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/deplore",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "dire-a",
+      "word": "dire",
+      "pos": "adj",
+      "oldUk": "/ˈdaɪər/",
+      "newUk": "/daɪər/",
+      "us": "/ˈdaɪər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/dire",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "discern-v",
+      "word": "discern",
+      "pos": "v",
+      "oldUk": "/dɪˈsɜːrn/",
+      "newUk": "/dɪˈsɜːn/",
+      "us": "/dɪˈsɜːrn/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/discern",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "disconcerting-a",
+      "word": "disconcerting",
+      "pos": "adj",
+      "oldUk": "/ˌdɪskənˈsɜːrtɪŋ/",
+      "newUk": "/ˌdɪs.kənˈsɜː.tɪŋ/",
+      "us": "/ˌdɪskənˈsɜːrtɪŋ/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/disconcerting",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "disparity-n",
+      "word": "disparity",
+      "pos": "n",
+      "oldUk": "/dɪˈspær.ə.ti/",
+      "newUk": "/dɪˈspær.ə.ti/",
+      "us": "/dɪˈspær.ə.ti/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/disparity",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "disperse-v",
+      "word": "disperse",
+      "pos": "v",
+      "oldUk": "/dɪˈspɜːrs/",
+      "newUk": "/dɪˈspɜːs/",
+      "us": "/dɪˈspɜːrs/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/disperse",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "diverge-v",
+      "word": "diverge",
+      "pos": "v",
+      "oldUk": "/daɪˈvɜːrdʒ/",
+      "newUk": "/daɪˈvɜːdʒ/",
+      "us": "/daɪˈvɜːrdʒ/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/diverge",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "divert-v",
+      "word": "divert",
+      "pos": "v",
+      "oldUk": "/daɪˈvɜːrt/",
+      "newUk": "/daɪˈvɜːt/",
+      "us": "/daɪˈvɜːrt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/divert",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "dormant-adj",
+      "word": "dormant",
+      "pos": "adj",
+      "oldUk": "/ˈdɔːr.mənt/",
+      "newUk": "/ˈdɔː.mənt/",
+      "us": "/ˈdɔːr.mənt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/dormant",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "earmark-v",
+      "word": "earmark",
+      "pos": "v",
+      "oldUk": "/ˈɪr.mɑːrk/",
+      "newUk": "/ˈɪə.mɑːk/",
+      "us": "/ˈɪr.mɑːrk/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/earmark",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "earnest-a",
+      "word": "earnest",
+      "pos": "adj",
+      "oldUk": "/ˈɜːrnɪst/",
+      "newUk": "/ˈɜː.nɪst/",
+      "us": "/ˈɜːrnɪst/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/earnest",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "encroach-v",
+      "word": "encroach",
+      "pos": "v",
+      "oldUk": "/ɪnˈkroʊtʃ/",
+      "newUk": "/ɪnˈkrəʊtʃ/",
+      "us": "/ɪnˈkroʊtʃ/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/encroach",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "endeavor-n",
+      "word": "endeavor",
+      "pos": "n",
+      "oldUk": "/enˈdev.ər/",
+      "newUk": "/ɪnˈdev.ər/",
+      "us": "/enˈdev.ər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/endeavour",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "engender-v",
+      "word": "engender",
+      "pos": "v",
+      "oldUk": "/ɪnˈdʒendər/",
+      "newUk": "/ɪnˈdʒendər/",
+      "us": "/ɪnˈdʒendər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/engender",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "enterprise-n",
+      "word": "enterprise",
+      "pos": "n",
+      "oldUk": "/ˈentərpraɪz/",
+      "newUk": "/ˈen.tə.praɪz/",
+      "us": "/ˈentərpraɪz/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/enterprise",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "erroneous-adj",
+      "word": "erroneous",
+      "pos": "adj",
+      "oldUk": "/ɪˈroʊ.ni.əs/",
+      "newUk": "/ɪˈrəʊ.ni.əs/",
+      "us": "/ɪˈroʊ.ni.əs/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/erroneous",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "exacerbate-v",
+      "word": "exacerbate",
+      "pos": "v",
+      "oldUk": "/ɪɡˈzæsərbeɪt/",
+      "newUk": "/ɪɡˈzæs.ə.beɪt/",
+      "us": "/ɪɡˈzæsərbeɪt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/exacerbate",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "excerpt-n",
+      "word": "excerpt",
+      "pos": "n",
+      "oldUk": "/ˈek.sɜːrpt/",
+      "newUk": "/ˈek.sɜːpt/",
+      "us": "/ˈek.sɜːrpt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/excerpt",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "exorbitant-adj",
+      "word": "exorbitant",
+      "pos": "adj",
+      "oldUk": "/ɪɡˈzɔːr.bɪ.tənt/",
+      "newUk": "/ɪɡˈzɔː.bɪ.tənt/",
+      "us": "/ɪɡˈzɔːr.bɪ.tənt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/exorbitant",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "extol-v",
+      "word": "extol",
+      "pos": "v",
+      "oldUk": "/ɪkˈstoʊl/",
+      "newUk": "/ɪkˈstəʊl/",
+      "us": "/ɪkˈstoʊl/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/extol",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "fiduciary-adj",
+      "word": "fiduciary",
+      "pos": "adj",
+      "oldUk": "/fɪˈduː.ʃer.i/",
+      "newUk": "/fɪˈdʒuː.ʃi.ə.ri/",
+      "us": "/fɪˈduː.ʃer.i/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/fiduciary",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "forerunner-n",
+      "word": "forerunner",
+      "pos": "n",
+      "oldUk": "/ˈfɔːr.rʌn.ər/",
+      "newUk": "/ˈfɔːˌrʌn.ər/",
+      "us": "/ˈfɔːr.rʌn.ər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/forerunner",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "forgo-v",
+      "word": "forgo",
+      "pos": "v",
+      "oldUk": "/fɔːrˈɡoʊ/",
+      "newUk": "/fɔːˈɡəʊ/",
+      "us": "/fɔːrˈɡoʊ/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/forgo",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "formidable-a",
+      "word": "formidable",
+      "pos": "adj",
+      "oldUk": "/ˈfɔːrmɪdəbəl/",
+      "newUk": "/ˈfɔː.mɪ.də.bəl/",
+      "us": "/ˈfɔːrmɪdəbəl/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/formidable",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "formulate-v",
+      "word": "formulate",
+      "pos": "v",
+      "oldUk": "/ˈfɔːr.mjə.leɪt/",
+      "newUk": "/ˈfɔː.mjə.leɪt/",
+      "us": "/ˈfɔːr.mjə.leɪt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/formulate",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "fortify-v",
+      "word": "fortify",
+      "pos": "v",
+      "oldUk": "/ˈfɔːr.tɪ.faɪ/",
+      "newUk": "/ˈfɔː.tɪ.faɪ/",
+      "us": "/ˈfɔːr.tɪ.faɪ/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/fortify",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "foster-v",
+      "word": "foster",
+      "pos": "v",
+      "oldUk": "/ˈfɑː.stər/",
+      "newUk": "/ˈfɒs.tər/",
+      "us": "/ˈfɑː.stər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/foster",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "garner-v",
+      "word": "garner",
+      "pos": "v",
+      "oldUk": "/ˈɡɑːr.nər/",
+      "newUk": "/ˈɡɑː.nər/",
+      "us": "/ˈɡɑːr.nər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/garner",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "gloss-v",
+      "word": "gloss",
+      "pos": "v",
+      "oldUk": "/ɡlɑːs/",
+      "newUk": "/ɡlɒs/",
+      "us": "/ɡlɑːs/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/gloss",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "haphazard-a",
+      "word": "haphazard",
+      "pos": "adj",
+      "oldUk": "/hæpˈhæzərd/",
+      "newUk": "/ˌhæpˈhæz.əd/",
+      "us": "/hæpˈhæzərd/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/haphazard",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "harness-v",
+      "word": "harness",
+      "pos": "v",
+      "oldUk": "/ˈhɑːr.nəs/",
+      "newUk": "/ˈhɑː.nəs/",
+      "us": "/ˈhɑːr.nəs/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/harness",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "inadvertent-adj",
+      "word": "inadvertent",
+      "pos": "adj",
+      "oldUk": "/ˌɪn.ədˈvɜːr.tənt/",
+      "newUk": "/ˌɪn.ədˈvɜː.tənt/",
+      "us": "/ˌɪn.ədˈvɜːr.tənt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/inadvertent",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "inherent-a",
+      "word": "inherent",
+      "pos": "adj",
+      "oldUk": "/ɪnˈhɪərənt/",
+      "newUk": "/ɪnˈher.ənt/",
+      "us": "/ɪnˈhɪərənt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/inherent",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "intercept-v",
+      "word": "intercept",
+      "pos": "v",
+      "oldUk": "/ˌɪntərˈsept/",
+      "newUk": "/ˌɪn.təˈsept/",
+      "us": "/ˌɪntərˈsept/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/intercept",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "intermittent-a",
+      "word": "intermittent",
+      "pos": "adj",
+      "oldUk": "/ˌɪntərˈmɪtənt/",
+      "newUk": "/ˌɪn.təˈmɪt.ənt/",
+      "us": "/ˌɪntərˈmɪtənt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/intermittent",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "juncture-n",
+      "word": "juncture",
+      "pos": "n",
+      "oldUk": "/ˈdʒʌŋk.tʃər/",
+      "newUk": "/ˈdʒʌŋk.tʃər/",
+      "us": "/ˈdʒʌŋk.tʃər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/juncture",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "leverage-v",
+      "word": "leverage",
+      "pos": "v",
+      "oldUk": "/ˈlev.ər.ɪdʒ/",
+      "newUk": "/ˈliː.vər.ɪdʒ/",
+      "us": "/ˈlev.ər.ɪdʒ/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/leverage",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "liaison-n",
+      "word": "liaison",
+      "pos": "n",
+      "oldUk": "/ˈliː.eɪ.zɑːn/",
+      "newUk": "/liˈeɪ.zɒn/",
+      "us": "/ˈliː.eɪ.zɑːn/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/liaison",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "mediocre-adj",
+      "word": "mediocre",
+      "pos": "adj",
+      "oldUk": "/ˌmiː.diˈoʊ.kər/",
+      "newUk": "/ˌmiː.diˈəʊ.kər/",
+      "us": "/ˌmiː.diˈoʊ.kər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/mediocre",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "myriad-n",
+      "word": "myriad",
+      "pos": "n",
+      "oldUk": "/ˈmɪr.i.əd/",
+      "newUk": "/ˈmɪr.i.əd/",
+      "us": "/ˈmɪr.i.əd/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/myriad",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "onus-n",
+      "word": "onus",
+      "pos": "n",
+      "oldUk": "/ˈoʊ.nəs/",
+      "newUk": "/ˈəʊ.nəs/",
+      "us": "/ˈoʊ.nəs/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/onus",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "orchestrate-v",
+      "word": "orchestrate",
+      "pos": "v",
+      "oldUk": "/ˈɔːrkɪstreɪt/",
+      "newUk": "/ˈɔː.kɪ.streɪt/",
+      "us": "/ˈɔːrkɪstreɪt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/orchestrate",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "oversight-n",
+      "word": "oversight",
+      "pos": "n",
+      "oldUk": "/ˈoʊ.vər.saɪt/",
+      "newUk": "/ˈəʊ.və.saɪt/",
+      "us": "/ˈoʊ.vər.saɪt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/oversight",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "parity-n",
+      "word": "parity",
+      "pos": "n",
+      "oldUk": "/ˈpær.ə.ti/",
+      "newUk": "/ˈpær.ə.ti/",
+      "us": "/ˈpær.ə.ti/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/parity",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "periodic-adj",
+      "word": "periodic",
+      "pos": "adj",
+      "oldUk": "/ˌpɪr.iˈɑː.dɪk/",
+      "newUk": "/ˌpɪə.riˈɒd.ɪk/",
+      "us": "/ˌpɪr.iˈɑː.dɪk/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/periodic",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "perpetual-a",
+      "word": "perpetual",
+      "pos": "adj",
+      "oldUk": "/pərˈpetʃuəl/",
+      "newUk": "/pəˈpetʃ.u.əl/",
+      "us": "/pərˈpetʃuəl/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/perpetual",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "persevere-v",
+      "word": "persevere",
+      "pos": "v",
+      "oldUk": "/ˌpɜːrsɪˈvɪər/",
+      "newUk": "/ˌpɜː.sɪˈvɪər/",
+      "us": "/ˌpɜːrsɪˈvɪər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/persevere",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "pertinent-a",
+      "word": "pertinent",
+      "pos": "adj",
+      "oldUk": "/ˈpɜːrtɪnənt/",
+      "newUk": "/ˈpɜː.tɪ.nənt/",
+      "us": "/ˈpɜːrtɪnənt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/pertinent",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "placard-n",
+      "word": "placard",
+      "pos": "n",
+      "oldUk": "/ˈplæk.ɑːrd/",
+      "newUk": "/ˈplæk.ɑːd/",
+      "us": "/ˈplæk.ɑːrd/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/placard",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "prosper-v",
+      "word": "prosper",
+      "pos": "v",
+      "oldUk": "/ˈprɒspər/",
+      "newUk": "/ˈprɒspər/",
+      "us": "/ˈprɒspər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/prosper",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "purport-v",
+      "word": "purport",
+      "pos": "v",
+      "oldUk": "/pərˈpɔːrt/",
+      "newUk": "/pəˈpɔːt/",
+      "us": "/pərˈpɔːrt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/purport",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "reinforce-v",
+      "word": "reinforce",
+      "pos": "v",
+      "oldUk": "/ˌriːɪnˈfɔːrs/",
+      "newUk": "/ˌriː.ɪnˈfɔːs/",
+      "us": "/ˌriːɪnˈfɔːrs/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/reinforce",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "render-v",
+      "word": "render",
+      "pos": "v",
+      "oldUk": "/ˈrendər/",
+      "newUk": "/ˈrendər/",
+      "us": "/ˈrendər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/render",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "repercussion-n",
+      "word": "repercussion",
+      "pos": "n",
+      "oldUk": "/ˌriː.pərˈkʌʃ.ən/",
+      "newUk": "/ˌriː.pəˈkʌʃ.ən/",
+      "us": "/ˌriː.pərˈkʌʃ.ən/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/repercussion",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "retroactive-adj",
+      "word": "retroactive",
+      "pos": "adj",
+      "oldUk": "/ˌret.roʊˈæk.tɪv/",
+      "newUk": "/ˌret.rəʊˈæk.tɪv/",
+      "us": "/ˌret.roʊˈæk.tɪv/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/retroactive",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "roster-n",
+      "word": "roster",
+      "pos": "n",
+      "oldUk": "/ˈrɑː.stər/",
+      "newUk": "/ˈrɒs.tər/",
+      "us": "/ˈrɑː.stər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/roster",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "scarcity-n",
+      "word": "scarcity",
+      "pos": "n",
+      "oldUk": "/ˈskeərsəti/",
+      "newUk": "/ˈskeə.sə.ti/",
+      "us": "/ˈskeərsəti/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/scarcity",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "sever-v",
+      "word": "sever",
+      "pos": "v",
+      "oldUk": "/ˈsev.ər/",
+      "newUk": "/ˈsev.ər/",
+      "us": "/ˈsev.ər/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/sever",
+      "verifiedDate": "2026-12-18",
+      "status": "VERIFIED_NO_CHANGE"
+    },
+    {
+      "id": "sparse-a",
+      "word": "sparse",
+      "pos": "adj",
+      "oldUk": "/spɑːrs/",
+      "newUk": "/spɑːs/",
+      "us": "/spɑːrs/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/sparse",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "spearhead-v",
+      "word": "spearhead",
+      "pos": "v",
+      "oldUk": "/ˈspɪərhed/",
+      "newUk": "/ˈspɪə.hed/",
+      "us": "/ˈspɪərhed/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/spearhead",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "subordinate-n",
+      "word": "subordinate",
+      "pos": "n",
+      "oldUk": "/səˈbɔːrdɪnət/",
+      "newUk": "/səˈbɔː.dɪ.nət/",
+      "us": "/səˈbɔːrdɪnət/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/subordinate",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "superficial-a",
+      "word": "superficial",
+      "pos": "adj",
+      "oldUk": "/ˌsuːpərˈfɪʃəl/",
+      "newUk": "/ˌsuː.pəˈfɪʃ.əl/",
+      "us": "/ˌsuːpərˈfɪʃəl/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/superficial",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "supersede-v",
+      "word": "supersede",
+      "pos": "v",
+      "oldUk": "/ˌsuː.pərˈsiːd/",
+      "newUk": "/ˌsuː.pəˈsiːd/",
+      "us": "/ˌsuː.pərˈsiːd/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/supersede",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "thwart-v",
+      "word": "thwart",
+      "pos": "v",
+      "oldUk": "/θwɔːrt/",
+      "newUk": "/θwɔːt/",
+      "us": "/θwɔːrt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/thwart",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "turbulent-a",
+      "word": "turbulent",
+      "pos": "adj",
+      "oldUk": "/ˈtɜːrbjʊlənt/",
+      "newUk": "/ˈtɜː.bjə.lənt/",
+      "us": "/ˈtɜːrbjʊlənt/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/turbulent",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "underscore-v",
+      "word": "underscore",
+      "pos": "v",
+      "oldUk": "/ˌʌndərˈskɔːr/",
+      "newUk": "/ˌʌn.dəˈskɔːr/",
+      "us": "/ˌʌndərˈskɔːr/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/underscore",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "uphold-v",
+      "word": "uphold",
+      "pos": "v",
+      "oldUk": "/ʌpˈhoʊld/",
+      "newUk": "/ʌpˈhəʊld/",
+      "us": "/ʌpˈhoʊld/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/uphold",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    },
+    {
+      "id": "versatile-a",
+      "word": "versatile",
+      "pos": "adj",
+      "oldUk": "/ˈvɜːrsətaɪl/",
+      "newUk": "/ˈvɜː.sə.taɪl/",
+      "us": "/ˈvɜːrsətaɪl/",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/versatile",
+      "verifiedDate": "2026-12-18",
+      "status": "FIXED"
+    }
+  ],
+  "batch4Added": [
+    {
+      "id": "allergy-n",
+      "word": "allergy",
+      "shard": "A",
+      "cefr": "B1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "HEALTHCARE",
+        "HEALTH",
+        "FOOD"
+      ],
+      "us": "/ˈæl.ɚ.dʒi/",
+      "uk": "/ˈæl.ə.dʒi/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "ambulance-n",
+      "word": "ambulance",
+      "shard": "A",
+      "cefr": "A2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "HEALTHCARE",
+        "HEALTH",
+        "TRANSPORT"
+      ],
+      "us": "/ˈæm.bjə.ləns/",
+      "uk": "/ˈæm.bjə.ləns/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "dosage-n",
+      "word": "dosage",
+      "shard": "D",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "HEALTHCARE",
+        "HEALTH"
+      ],
+      "us": "/ˈdoʊ.sɪdʒ/",
+      "uk": "/ˈdəʊ.sɪdʒ/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "immunization-n",
+      "word": "immunization",
+      "shard": "I",
+      "cefr": "C1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "HEALTHCARE",
+        "HEALTH",
+        "HR"
+      ],
+      "us": "/ˌɪm.jə.nəˈzeɪ.ʃən/",
+      "uk": "/ˌɪm.jə.naɪˈzeɪ.ʃən/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "outpatient-n",
+      "word": "outpatient",
+      "shard": "O",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "HEALTHCARE",
+        "HEALTH"
+      ],
+      "us": "/ˈaʊtˌpeɪ.ʃənt/",
+      "uk": "/ˈaʊtˌpeɪ.ʃənt/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "appetizer-n",
+      "word": "appetizer",
+      "shard": "A",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "FOOD",
+        "HOTEL",
+        "EVENT"
+      ],
+      "us": "/ˈæp.ɪˌtaɪ.zər/",
+      "uk": "/ˈæp.ə.taɪ.zər/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "buffet-n",
+      "word": "buffet",
+      "shard": "B",
+      "cefr": "B1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "FOOD",
+        "HOTEL",
+        "EVENT"
+      ],
+      "us": "/bəˈfeɪ/",
+      "uk": "/ˈbʊf.eɪ/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "condiment-n",
+      "word": "condiment",
+      "shard": "C",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "FOOD",
+        "HOTEL"
+      ],
+      "us": "/ˈkɑːn.də.mənt/",
+      "uk": "/ˈkɒn.dɪ.mənt/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "cutlery-n",
+      "word": "cutlery",
+      "shard": "C",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "FOOD",
+        "HOTEL",
+        "SHOPPING"
+      ],
+      "us": "/ˈkʌt.lɚ.i/",
+      "uk": "/ˈkʌt.lər.i/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "vegetarian-adj",
+      "word": "vegetarian",
+      "shard": "V",
+      "cefr": "A2",
+      "pos": [
+        "adj",
+        "n"
+      ],
+      "topics": [
+        "FOOD",
+        "EVENT",
+        "HEALTH"
+      ],
+      "us": "/ˌvedʒ.ɪˈteər.i.ən/",
+      "uk": "/ˌvedʒ.ɪˈteə.ri.ən/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "blizzard-n",
+      "word": "blizzard",
+      "shard": "B",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "WEATHER",
+        "TRANSPORT",
+        "AIRPORT"
+      ],
+      "us": "/ˈblɪz.ɚd/",
+      "uk": "/ˈblɪz.əd/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "downpour-n",
+      "word": "downpour",
+      "shard": "D",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "WEATHER",
+        "EVENT"
+      ],
+      "us": "/ˈdaʊn.pɔːr/",
+      "uk": "/ˈdaʊn.pɔːr/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "drizzle-n",
+      "word": "drizzle",
+      "shard": "D",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "WEATHER"
+      ],
+      "us": "/ˈdrɪz.əl/",
+      "uk": "/ˈdrɪz.əl/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "heatwave-n",
+      "word": "heatwave",
+      "shard": "H",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "WEATHER",
+        "ENVIRONMENT",
+        "HEALTH"
+      ],
+      "us": "/ˈhiːt.weɪv/",
+      "uk": "/ˈhiːt.weɪv/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "humidity-n",
+      "word": "humidity",
+      "shard": "H",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "WEATHER",
+        "ENVIRONMENT",
+        "FACILITY"
+      ],
+      "us": "/hjuːˈmɪd.ə.t̬i/",
+      "uk": "/hjuːˈmɪd.ə.ti/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "bellhop-n",
+      "word": "bellhop",
+      "shard": "B",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "HOTEL",
+        "CUSTOMER",
+        "TRAVEL"
+      ],
+      "us": "/ˈbel.hɑːp/",
+      "uk": "/ˈbel.hɒp/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "front-desk-n",
+      "word": "front desk",
+      "shard": "F",
+      "cefr": "B1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "HOTEL",
+        "OFFICE",
+        "CUSTOMER"
+      ],
+      "us": "/ˌfrʌnt ˈdesk/",
+      "uk": "/ˌfrʌnt ˈdesk/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "jet-lag-n",
+      "word": "jet lag",
+      "shard": "J",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRAVEL",
+        "HEALTH"
+      ],
+      "us": "/ˈdʒet læɡ/",
+      "uk": "/ˈdʒet læɡ/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "minibar-n",
+      "word": "minibar",
+      "shard": "M",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "HOTEL",
+        "FOOD"
+      ],
+      "us": "/ˈmɪn.i.bɑːr/",
+      "uk": "/ˈmɪn.i.bɑːr/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "runway-n",
+      "word": "runway",
+      "shard": "R",
+      "cefr": "B1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRANSPORT",
+        "TRAVEL"
+      ],
+      "us": "/ˈrʌn.weɪ/",
+      "uk": "/ˈrʌn.weɪ/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "tarmac-n",
+      "word": "tarmac",
+      "shard": "T",
+      "cefr": "C1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRANSPORT",
+        "CONSTRUCTION"
+      ],
+      "us": "/ˈtɑːr.mæk/",
+      "uk": "/ˈtɑː.mæk/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "appraiser-n",
+      "word": "appraiser",
+      "shard": "A",
+      "cefr": "C1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "FINANCE",
+        "BANKING"
+      ],
+      "us": "/əˈpreɪ.zɚ/",
+      "uk": "/əˈpreɪ.zər/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "condominium-n",
+      "word": "condominium",
+      "shard": "C",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "CONSTRUCTION"
+      ],
+      "us": "/ˌkɑːn.dəˈmɪn.i.əm/",
+      "uk": "/ˌkɒn.dəˈmɪn.i.əm/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "easement-n",
+      "word": "easement",
+      "shard": "E",
+      "cefr": "C1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "LEGAL"
+      ],
+      "us": "/ˈiːz.mənt/",
+      "uk": "/ˈiːz.mənt/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "reforestation-n",
+      "word": "reforestation",
+      "shard": "R",
+      "cefr": "C1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "ENVIRONMENT"
+      ],
+      "us": "/ˌriːˌfɔːr.əˈsteɪ.ʃən/",
+      "uk": "/ˌriːˌfɒr.ɪˈsteɪ.ʃən/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "solar-panel-n",
+      "word": "solar panel",
+      "shard": "S",
+      "cefr": "B1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "ENVIRONMENT",
+        "FACILITY",
+        "TECHNOLOGY"
+      ],
+      "us": "/ˌsoʊ.lɚ ˈpæn.əl/",
+      "uk": "/ˌsəʊ.lə ˈpæn.əl/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "conveyor-n",
+      "word": "conveyor",
+      "shard": "C",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "SHIPPING",
+        "QUALITY",
+        "FACILITY"
+      ],
+      "us": "/kənˈveɪ.ɚ/",
+      "uk": "/kənˈveɪ.ə/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "paycheck-n",
+      "word": "paycheck",
+      "shard": "P",
+      "cefr": "B1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "HR",
+        "FINANCE",
+        "BANKING"
+      ],
+      "us": "/ˈpeɪ.tʃek/",
+      "uk": "/ˈpeɪ.tʃek/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "sabbatical-n",
+      "word": "sabbatical",
+      "shard": "S",
+      "cefr": "C1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "HR",
+        "CAREER",
+        "EDUCATION"
+      ],
+      "us": "/səˈbæt̬.ɪ.kəl/",
+      "uk": "/səˈbæt.ɪ.kəl/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "slogan-n",
+      "word": "slogan",
+      "shard": "S",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS",
+        "COMMUNICATION"
+      ],
+      "us": "/ˈsloʊ.ɡən/",
+      "uk": "/ˈsləʊ.ɡən/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    },
+    {
+      "id": "thermostat-n",
+      "word": "thermostat",
+      "shard": "T",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "FACILITY",
+        "OFFICE",
+        "HOTEL"
+      ],
+      "us": "/ˈθɝː.mə.stæt/",
+      "uk": "/ˈθɜː.mə.stæt/",
+      "source": "Cambridge Dictionary",
+      "verifiedDate": "2026-12-18"
+    }
+  ]
+}

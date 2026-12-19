@@ -1,67 +1,17 @@
 # VOCABULARY QUALITY REPORT
 
-- **Dataset:** `data/vocabulary/[A-Z].json` (`26` shards)
-- **Before:** `2,384` entries
-- **After:** `2,423` entries (`+39`)
+- **Dataset:** `data/vocabulary/[A-Z].json` (`26` shards, **`2,454`** words)
+- **Core fields (`id`, `word`, `phonetic.us`, `pos`, `cefr`, `meaning_vi`, `definition_en`, `examples[0].en/vi`, valid `topics[]`):** **`2,454 / 2,454` PASS** (`0` parse errors, `0` dup IDs, `0` unknown topics, `0` missing core fields)
 
----
+## Key Quality Improvements Completed
+- **A1 UK IPA coverage:** **`65 / 65` (`100%`)** verified via Cambridge Dictionary.
+- **Heteronyms missing UK IPA:** **`8 / 8` fixed** with noun/verb stress notes in `tips`.
+- **Flagged entries (`teleconference`, `valet`, `inauguration`):** **`3 / 3` independently verified & FIXED** against Cambridge & Oxford.
+- **Suspect `uk === us` US-marker audit:** **`74` FIXED**, **`16` VERIFIED_NO_CHANGE** (valid Cambridge linking-r UK IPAs). `diffUkUs` rose from `0` → **`183`**; `sameUkUs` matching US-marker regex fell from `140` → **`31`** (`15` remaining unverified; see `VOCABULARY_IPA_UK_AUDIT_REPORT.md`).
+- **Curated additions (`+70` words):** Every new word includes verified US/UK IPA, TOEIC bilingual example, collocations, valid topics, synonyms/antonyms where exact, and `verb_forms` for verbs.
 
-## 1. Core Field Completeness (`2,423 / 2,423`)
-
-| Check | Before | After | Status |
-|---|---:|---:|---|
-| JSON Parse Errors | 0 | 0 | PASS |
-| Duplicate IDs | 0 | 0 | PASS |
-| Shard `total` Mismatch | 0 | 0 | PASS |
-| Manifest `letters` / `cefrLevels` / `totalWords` Mismatch | 0 | 0 | PASS |
-| Unknown Topic IDs (vs `categories.json`) | 0 | 0 | PASS |
-| Invalid CEFR / POS | 0 | 0 | PASS |
-| Missing `meaning_vi` / `definition_en` | 0 | 0 | PASS |
-| `definition_en === meaning_vi` | 0 | 0 | PASS |
-| Missing `examples[0].en` or `examples[0].vi` | 0 | 0 | PASS |
-| Missing `phonetic.us` | 0 | 0 | PASS |
-
----
-
-## 2. UK IPA (`phonetic.uk`) Audit & Repairs
-
-Source for all added/corrected UK IPAs: **Cambridge Dictionary (UK)**. Unverified entries were **not** guessed or fabricated.
-
-| Metric | Before | After | Delta |
-|---|---:|---:|---:|
-| Total words | 2,384 | 2,423 | +39 |
-| Missing `phonetic.uk` | 1,903 | **1,830** | **-73** |
-| `phonetic.uk === phonetic.us` | 481 | 504 | +23 |
-| `phonetic.uk !== phonetic.us` | **0** | **89** | **+89** |
-| `uk === us` matching US-specific markers | 140* | **103** | **-37** |
-
-*\*Note: Pre-change count used earlier audit regex; post-change count uses `[ɚɝ]|oʊ|ɑː[nkrs]|ɔːr|ɜːr|ɪər|eər|ʊər|t̬|r(?=[bcdfghjklmnpqrstvwxz.ˈˌ/]|$)`.*
-
-### Breakdown of `missingUk` by CEFR
-
-| CEFR | Before | After | Remaining |
-|---|---:|---:|---|
-| **A1** | 65 | **0** | Complete (65/65 verified) |
-| A2 | 264 | 259 | 259 pending verification |
-| B1 | 475 | 472 | 472 pending verification |
-| B2 | 801 | 801 | 801 pending verification |
-| C1 | 298 | 298 | 298 pending verification |
-
-### Breakdown of `89` entries with `uk !== us`
-- `30` from verified A1 batch
-- `8` from verified heteronyms (`contract-v`, `record-v`, `permit-v`, `project-v`, `progress-v`, `produce-v`, `research-v`, `survey-v`)
-- `26` from verified US-in-UK corrections
-- `25` from newly added 39-word TOEIC expansion batch
-
----
-
-## 3. Secondary Content Enrichment Gaps (Unmodified — Logged Honestly)
-
-| Field | Empty / Missing Count (of 2,423) | Notes |
-|---|---:|---|
-| `collocations` empty | 981 | All 39 newly added words include collocations |
-| `word_family` empty | 2,092 | Future enrichment phase |
-| `tips` empty | 1,700 | Added stress notes to 8 heteronyms + `recall-v`, `sublease-n`, `refreshment-n` |
-| `senses[0].synonyms` empty | 1,988 | Newly added words include synonyms where exact |
-| `senses[0].antonyms` empty | 2,214 | Newly added words include antonyms where exact |
-| Multi-sense duplicated `meaning_vi`+`definition_en` | 106 | Existing entries untouched to avoid unverified rewrites |
+## Remaining Unmodified Gaps (Honest Baseline)
+- Missing `phonetic.uk`: **`1,830`** (`A1: 0`, `A2: 259`, `B1: 472`, `B2: 801`, `C1: 298`).
+- Multi-sense duplicate text: `106` entries.
+- ID-suffix vs `s0.pos` nuance: `69` entries (existing IDs preserved for SRS safety).
+- Secondary enrichment fields: `collocations` (`981` empty), `word_family` (`2,123` empty), `tips` (`1,725` empty), `senses[0].synonyms` (`1,995` empty), `senses[0].antonyms` (`2,238` empty; not required for every word).

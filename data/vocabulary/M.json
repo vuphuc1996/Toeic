@@ -1455,7 +1455,7 @@
       "word": "mediocre",
       "phonetic": {
         "us": "/ˌmiː.diˈoʊ.kər/",
-        "uk": "/ˌmiː.diˈoʊ.kər/"
+        "uk": "/ˌmiː.diˈəʊ.kər/"
       },
       "senses": [
         {
@@ -1894,6 +1894,46 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "minibar-n",
+      "word": "minibar",
+      "phonetic": {
+        "us": "/ˈmɪn.i.bɑːr/",
+        "uk": "/ˈmɪn.i.bɑːr/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tủ lạnh nhỏ đựng đồ uống trong phòng khách sạn",
+          "definition_en": "a small refrigerator inside a hotel room stocked with snacks and drinks for guests to buy",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HOTEL",
+        "FOOD"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Any items taken from the minibar will be added automatically to your final bill.",
+          "vi": "Mọi món đồ lấy từ tủ minibar sẽ được tự động cộng vào hóa đơn cuối cùng của quý khách.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "hotel minibar",
+        "stocked minibar",
+        "minibar charges"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "minimize-v",
@@ -2871,5 +2911,5 @@
       "auditIssues": []
     }
   ],
-  "total": 66
+  "total": 67
 }

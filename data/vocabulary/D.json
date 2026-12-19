@@ -288,7 +288,7 @@
       "word": "dearth",
       "phonetic": {
         "us": "/dɜːrθ/",
-        "uk": "/dɜːrθ/"
+        "uk": "/dɜːθ/"
       },
       "senses": [
         {
@@ -2460,7 +2460,7 @@
       "word": "demarcate",
       "phonetic": {
         "us": "/ˈdiː.mɑːr.keɪt/",
-        "uk": "/ˈdiː.mɑːr.keɪt/"
+        "uk": "/ˈdiː.mɑː.keɪt/"
       },
       "senses": [
         {
@@ -5103,7 +5103,7 @@
       "word": "dire",
       "phonetic": {
         "us": "/ˈdaɪər/",
-        "uk": "/ˈdaɪər/"
+        "uk": "/daɪər/"
       },
       "senses": [
         {
@@ -5310,7 +5310,7 @@
       "word": "discern",
       "phonetic": {
         "us": "/dɪˈsɜːrn/",
-        "uk": "/dɪˈsɜːrn/"
+        "uk": "/dɪˈsɜːn/"
       },
       "senses": [
         {
@@ -5384,7 +5384,7 @@
       "word": "disconcerting",
       "phonetic": {
         "us": "/ˌdɪskənˈsɜːrtɪŋ/",
-        "uk": "/ˌdɪskənˈsɜːrtɪŋ/"
+        "uk": "/ˌdɪs.kənˈsɜː.tɪŋ/"
       },
       "senses": [
         {
@@ -6114,7 +6114,7 @@
       "word": "disperse",
       "phonetic": {
         "us": "/dɪˈspɜːrs/",
-        "uk": "/dɪˈspɜːrs/"
+        "uk": "/dɪˈspɜːs/"
       },
       "senses": [
         {
@@ -6785,7 +6785,7 @@
       "word": "diverge",
       "phonetic": {
         "us": "/daɪˈvɜːrdʒ/",
-        "uk": "/daɪˈvɜːrdʒ/"
+        "uk": "/daɪˈvɜːdʒ/"
       },
       "senses": [
         {
@@ -6903,7 +6903,7 @@
       "word": "divert",
       "phonetic": {
         "us": "/daɪˈvɜːrt/",
-        "uk": "/daɪˈvɜːrt/"
+        "uk": "/daɪˈvɜːt/"
       },
       "senses": [
         {
@@ -7274,7 +7274,7 @@
       "word": "dormant",
       "phonetic": {
         "us": "/ˈdɔːr.mənt/",
-        "uk": "/ˈdɔːr.mənt/"
+        "uk": "/ˈdɔː.mənt/"
       },
       "senses": [
         {
@@ -7296,6 +7296,93 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'dormant account' = tài khoản không giao dịch.",
       "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": []
+    },
+    {
+      "id": "dosage-n",
+      "word": "dosage",
+      "phonetic": {
+        "us": "/ˈdoʊ.sɪdʒ/",
+        "uk": "/ˈdəʊ.sɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "liều lượng (thuốc)",
+          "definition_en": "the measured amount of medicine to be taken at a given time or over a specific period",
+          "synonyms": [
+            "dose"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTHCARE",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please consult the pharmacist before increasing the daily dosage listed on the label.",
+          "vi": "Vui lòng tham khảo ý kiến dược sĩ trước khi tăng liều lượng hằng ngày ghi trên nhãn.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "recommended dosage",
+        "daily dosage",
+        "dosage instructions"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
+      "id": "downpour-n",
+      "word": "downpour",
+      "phonetic": {
+        "us": "/ˈdaʊn.pɔːr/",
+        "uk": "/ˈdaʊn.pɔːr/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "cơn mưa rào rất lớn, mưa như trút",
+          "definition_en": "a sudden, heavy fall of rain",
+          "synonyms": [
+            "cloudburst",
+            "deluge"
+          ],
+          "antonyms": [
+            "drizzle"
+          ],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "WEATHER",
+        "EVENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The outdoor reception moved inside the atrium when a sudden downpour began.",
+          "vi": "Buổi tiệc đón tiếp ngoài trời đã chuyển vào sảnh trong khi cơn mưa lớn bất ngờ đổ xuống.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "heavy downpour",
+        "sudden downpour",
+        "brief downpour"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
       "auditIssues": []
     },
     {
@@ -7516,6 +7603,49 @@
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
       "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "drizzle-n",
+      "word": "drizzle",
+      "phonetic": {
+        "us": "/ˈdrɪz.əl/",
+        "uk": "/ˈdrɪz.əl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "mưa phùn nhẹ",
+          "definition_en": "very light rain falling in fine drops",
+          "synonyms": [
+            "light rain"
+          ],
+          "antonyms": [
+            "downpour"
+          ],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "WEATHER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Morning commuters experienced light drizzle and slightly slippery roads.",
+          "vi": "Người đi làm buổi sáng gặp mưa phùn nhẹ và đường hơi trơn trượt.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "light drizzle",
+        "fine drizzle",
+        "steady drizzle"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "drought-n",
@@ -7976,5 +8106,5 @@
       "auditIssues": []
     }
   ],
-  "total": 198
+  "total": 201
 }

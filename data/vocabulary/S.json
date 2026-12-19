@@ -3,6 +3,49 @@
   "letter": "S",
   "words": [
     {
+      "id": "sabbatical-n",
+      "word": "sabbatical",
+      "phonetic": {
+        "us": "/səˈbæt̬.ɪ.kəl/",
+        "uk": "/səˈbæt.ɪ.kəl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "kỳ nghỉ dài hạn để nghiên cứu hoặc nghỉ phép đặc biệt",
+          "definition_en": "an extended period of leave from work granted for study, research, or personal renewal",
+          "synonyms": [
+            "study leave"
+          ],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "HR",
+        "CAREER",
+        "EDUCATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "After ten years with the firm, senior consultants may apply for a six-month sabbatical.",
+          "vi": "Sau mười năm gắn bó với công ty, các chuyên gia tư vấn cấp cao có thể xin nghỉ phép dài hạn sáu tháng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "take a sabbatical",
+        "paid sabbatical",
+        "sabbatical leave"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "sabotage-v",
       "word": "sabotage",
       "phonetic": {
@@ -990,7 +1033,7 @@
       "word": "scarcity",
       "phonetic": {
         "us": "/ˈskeərsəti/",
-        "uk": "/ˈskeərsəti/"
+        "uk": "/ˈskeə.sə.ti/"
       },
       "senses": [
         {
@@ -3220,6 +3263,50 @@
       "auditStatus": "VERIFIED_COMPLETE"
     },
     {
+      "id": "slogan-n",
+      "word": "slogan",
+      "phonetic": {
+        "us": "/ˈsloʊ.ɡən/",
+        "uk": "/ˈsləʊ.ɡən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khẩu hiệu quảng cáo/thương hiệu",
+          "definition_en": "a short, memorable phrase used in advertising to promote a brand, product, or campaign",
+          "synonyms": [
+            "tagline",
+            "motto"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS",
+        "COMMUNICATION"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The agency presented three new slogans for the global recycling campaign.",
+          "vi": "Công ty quảng cáo đã trình bày ba khẩu hiệu mới cho chiến dịch tái chế toàn cầu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "catchy slogan",
+        "advertising slogan",
+        "brand slogan"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "smoke-detector-n",
       "word": "smoke detector",
       "phonetic": {
@@ -3259,6 +3346,47 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "solar-panel-n",
+      "word": "solar panel",
+      "phonetic": {
+        "us": "/ˌsoʊ.lɚ ˈpæn.əl/",
+        "uk": "/ˌsəʊ.lə ˈpæn.əl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tấm pin năng lượng mặt trời",
+          "definition_en": "a flat device that converts sunlight into electricity for buildings or equipment",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT",
+        "FACILITY",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Installing a solar panel array on the factory roof reduced monthly energy costs by 25 percent.",
+          "vi": "Việc lắp đặt hệ thống tấm pin mặt trời trên mái nhà máy giúp giảm 25% chi phí điện hằng tháng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "install solar panels",
+        "rooftop solar panel",
+        "solar panel array"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "sole-source-adj",
@@ -3625,7 +3753,7 @@
       "word": "sparse",
       "phonetic": {
         "us": "/spɑːrs/",
-        "uk": "/spɑːrs/"
+        "uk": "/spɑːs/"
       },
       "senses": [
         {
@@ -3654,7 +3782,7 @@
       "word": "spearhead",
       "phonetic": {
         "us": "/ˈspɪərhed/",
-        "uk": "/ˈspɪərhed/"
+        "uk": "/ˈspɪə.hed/"
       },
       "senses": [
         {
@@ -5546,7 +5674,7 @@
       "word": "subordinate",
       "phonetic": {
         "us": "/səˈbɔːrdɪnət/",
-        "uk": "/səˈbɔːrdɪnət/"
+        "uk": "/səˈbɔː.dɪ.nət/"
       },
       "senses": [
         {
@@ -6300,7 +6428,7 @@
       "word": "superficial",
       "phonetic": {
         "us": "/ˌsuːpərˈfɪʃəl/",
-        "uk": "/ˌsuːpərˈfɪʃəl/"
+        "uk": "/ˌsuː.pəˈfɪʃ.əl/"
       },
       "senses": [
         {
@@ -6329,7 +6457,7 @@
       "word": "supersede",
       "phonetic": {
         "us": "/ˌsuː.pərˈsiːd/",
-        "uk": "/ˌsuː.pərˈsiːd/"
+        "uk": "/ˌsuː.pəˈsiːd/"
       },
       "senses": [
         {
@@ -7380,5 +7508,5 @@
       ]
     }
   ],
-  "total": 174
+  "total": 177
 }

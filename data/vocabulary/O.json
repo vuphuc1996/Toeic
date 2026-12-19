@@ -1340,7 +1340,7 @@
       "word": "onus",
       "phonetic": {
         "us": "/ˈoʊ.nəs/",
-        "uk": "/ˈoʊ.nəs/"
+        "uk": "/ˈəʊ.nəs/"
       },
       "senses": [
         {
@@ -1751,7 +1751,7 @@
       "word": "orchestrate",
       "phonetic": {
         "us": "/ˈɔːrkɪstreɪt/",
-        "uk": "/ˈɔːrkɪstreɪt/"
+        "uk": "/ˈɔː.kɪ.streɪt/"
       },
       "senses": [
         {
@@ -2256,6 +2256,48 @@
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
       "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "outpatient-n",
+      "word": "outpatient",
+      "phonetic": {
+        "us": "/ˈaʊtˌpeɪ.ʃənt/",
+        "uk": "/ˈaʊtˌpeɪ.ʃənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bệnh nhân ngoại trú",
+          "definition_en": "a patient who receives medical treatment at a hospital or clinic without staying overnight",
+          "synonyms": [],
+          "antonyms": [
+            "inpatient"
+          ],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HEALTHCARE",
+        "HEALTH"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The updated health plan covers 80 percent of outpatient diagnostic tests.",
+          "vi": "Gói bảo hiểm sức khỏe cập nhật chi trả 80% chi phí xét nghiệm chẩn đoán ngoại trú.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "outpatient clinic",
+        "outpatient care",
+        "outpatient visit"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "outsource-v",
@@ -2911,7 +2953,7 @@
       "word": "oversight",
       "phonetic": {
         "us": "/ˈoʊ.vər.saɪt/",
-        "uk": "/ˈoʊ.vər.saɪt/"
+        "uk": "/ˈəʊ.və.saɪt/"
       },
       "senses": [
         {
@@ -3080,5 +3122,5 @@
       "auditIssues": []
     }
   ],
-  "total": 71
+  "total": 72
 }

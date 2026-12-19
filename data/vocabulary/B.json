@@ -1152,7 +1152,7 @@
       "word": "bedrock",
       "phonetic": {
         "us": "/ˈbed.rɑːk/",
-        "uk": "/ˈbed.rɑːk/"
+        "uk": "/ˈbed.rɒk/"
       },
       "senses": [
         {
@@ -1269,6 +1269,50 @@
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
       "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "bellhop-n",
+      "word": "bellhop",
+      "phonetic": {
+        "us": "/ˈbel.hɑːp/",
+        "uk": "/ˈbel.hɒp/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhân viên khuân vác hành lý khách sạn",
+          "definition_en": "a hotel employee who carries guests’ luggage to their rooms and runs errands",
+          "synonyms": [
+            "bellboy",
+            "porter"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HOTEL",
+        "CUSTOMER",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A bellhop will bring your suitcases up to room 804 as soon as you check in.",
+          "vi": "Nhân viên hành lý sẽ mang vali của quý khách lên phòng 804 ngay khi quý khách làm thủ tục nhận phòng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "hotel bellhop",
+        "bellhop service",
+        "tip a bellhop"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "benchmark-n",
@@ -2412,6 +2456,49 @@
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
       "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "blizzard-n",
+      "word": "blizzard",
+      "phonetic": {
+        "us": "/ˈblɪz.ɚd/",
+        "uk": "/ˈblɪz.əd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bão tuyết lớn",
+          "definition_en": "a severe snowstorm accompanied by strong winds and low visibility",
+          "synonyms": [
+            "snowstorm"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "WEATHER",
+        "TRANSPORT",
+        "AIRPORT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All evening departures were canceled due to an approaching blizzard.",
+          "vi": "Tất cả chuyến bay khởi hành buổi tối đều bị hủy do cơn bão tuyết đang tiến tới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "severe blizzard",
+        "blizzard warning",
+        "blizzard conditions"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "blue-collar-adj",
@@ -4261,6 +4348,48 @@
       ]
     },
     {
+      "id": "buffet-n",
+      "word": "buffet",
+      "phonetic": {
+        "us": "/bəˈfeɪ/",
+        "uk": "/ˈbʊf.eɪ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tiệc đứng tự chọn (buffet)",
+          "definition_en": "a meal consisting of several dishes from which guests serve themselves",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "FOOD",
+        "HOTEL",
+        "EVENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "A complimentary breakfast buffet is served in the dining room from 6:30 to 9:30 a.m.",
+          "vi": "Tiệc sáng tự chọn miễn phí được phục vụ tại phòng ăn từ 6:30 đến 9:30 sáng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "breakfast buffet",
+        "buffet lunch",
+        "all-you-can-eat buffet"
+      ],
+      "tips": "Lưu ý phát âm: UK /ˈbʊf.eɪ/ · US /bəˈfeɪ/.",
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified batch 4 expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "building-code-n",
       "word": "building code",
       "phonetic": {
@@ -4950,5 +5079,5 @@
       "auditIssues": []
     }
   ],
-  "total": 125
+  "total": 128
 }
