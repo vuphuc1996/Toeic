@@ -1,3 +1,5 @@
+> **STATUS: SUPERSEDED (2026-12-18)** — Kept for historical traceability only. For current verified source, test, cache (`r18`), and read-only data metrics, see `docs/PROJECT_STATUS.md`, `docs/reports/AUDIT_REGISTER.md`, and `docs/reports/CHANGE_MANIFEST.json`.
+
 # DATA MASTER AUDIT REPORT — TOEIC Master Task
 
 - **Target branch:** `candidate` (`main` untouched)

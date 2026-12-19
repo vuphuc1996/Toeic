@@ -539,20 +539,26 @@ export function formatExplanationHtml(q, opts={}){
     const cExp=choiceExps?String(choiceExps[oi]||'').trim():'';
     return `<div class="exp-line"><b>${ltr}.</b> ${esc(txt||'')}${vi} · ${tag}${cExp?`<div class="sm mut" style="margin-top:2px">${fmt(cExp)}</div>`:''}</div>`;
   }).join('');
+  const hasAllChoiceExps=!!(choiceExps&&choiceExps.every(x=>String(x||'').trim().length>0));
   let rawExp=String(q.answerExplanation||q.explanation||'').trim()
     .replace(/\s+(?=[A-D][\.:]\s)/g,'\n')
     .replace(/\s+(?=Đáp án\s+[A-D])/g,'\n');
+  const skipRawForDup=!!(opts.dedupeLetterLines&&hasAllChoiceExps&&rawExp&&(/^[A-D][\.:]\s/.test(rawExp)||/^[A-D]\s+đúng[:\s]/i.test(rawExp)));
+  if(skipRawForDup)rawExp='';
   const isShuffled=perm.some((oi,di)=>oi!==di);
   if(rawExp&&isShuffled){
     const ltrMap={};
     perm.forEach((oi,di)=>{ltrMap['ABCD'[oi]]='ABCD'[di]});
     const quotes=[];
-    rawExp=rawExp.replace(/(['"“])(?:[A-D]\s+(?:or|và)\s+[A-D])\1/gi,m=>{quotes.push(m);return `\uE020${quotes.length-1}\uE021`});
-    const singlePassRe=/^([A-D])([\.:]\s)|(?<![\p{L}\p{N}_])(Đáp án|đáp án|Lựa chọn|lựa chọn|Phương án|phương án|Câu|câu)\s+([A-D])(?![\p{L}\p{N}_])|\(([A-D])\)|(?<![\p{L}\p{N}_])([A-D])(\s+(?:và|hoặc)\s+)([A-D])(?![\p{L}\p{N}_])|(?<=^|[\s;,.])([A-D])(?=[\.:]\s|\s+(?:và|hoặc|nói|trả lời|là|nhắc|đề cập|xác nhận|chỉ|giải thích|sai|đúng|lặp|dùng|nêu|không|đáp|bị|nêu rõ)\b)/gmu;
-    rawExp=rawExp.replace(singlePassRe,(m,s1,s1p,k2,l2,p3,a4,sep4,b4,st5)=>{
+    const stash=m=>{quotes.push(m);return `\uE020${quotes.length-1}\uE021`};
+    // Protect quoted/parenthesized English correlative-conjunction formulas (e.g. 'either A or B', 'Both A and B', '(cả A và B)')
+    rawExp=rawExp.replace(/(['"“])(?:(?:either|neither|both|not\s+only|whether)\s+[A-D]\s+(?:or|nor|and|but(?:\s+also)?)\s+[A-D]|[A-D]\s+(?:or|nor|and|và)\s+[A-D])\1|\((?:cả|hoặc|liệu)\s+[A-D]\s+(?:và|hoặc|hay)\s+[A-D]\)/giu,stash);
+    const singlePassRe=/^([A-D])([\.:]\s)|(?<![\p{L}\p{N}_])(Đáp án|đáp án|Lựa chọn|lựa chọn|Phương án|phương án|Câu|câu)\s+([A-D])(?![\p{L}\p{N}_])|\(([A-D])\)|(?<![\p{L}\p{N}_])([A-D](?:\/[A-D])+)(?![\p{L}\p{N}_])|(?<![\p{L}\p{N}_])([A-D])(\s+(?:và|hoặc)\s+)([A-D])(?![\p{L}\p{N}_])|(?<=^|[\s;,.])([A-D])(?=[\.:]\s|\s+(?:và|hoặc|nói|trả lời|là|nhắc|đề cập|xác nhận|chỉ|giải thích|sai|đúng|lặp|dùng|nêu|không|đáp|bị|nêu rõ|thiếu|đều)\b)/gmu;
+    rawExp=rawExp.replace(singlePassRe,(m,s1,s1p,k2,l2,p3,sl,a4,sep4,b4,st5)=>{
       if(s1)return (ltrMap[s1]||s1)+s1p;
       if(l2)return `${k2} ${ltrMap[l2]||l2}`;
       if(p3)return `(${ltrMap[p3]||p3})`;
+      if(sl)return sl.split('/').map(x=>ltrMap[x]||x).sort().join('/');
       if(a4)return `${ltrMap[a4]||a4}${sep4}${ltrMap[b4]||b4}`;
       if(st5)return ltrMap[st5]||st5;
       return m;

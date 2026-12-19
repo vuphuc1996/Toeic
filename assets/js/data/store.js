@@ -7,8 +7,14 @@ function open(){
   openP=new Promise((res,rej)=>{
     const rq=indexedDB.open(DB,VER);
     rq.onupgradeneeded=()=>{const db=rq.result;if(!db.objectStoreNames.contains(SN))db.createObjectStore(SN)};
-    rq.onsuccess=()=>{rq.result.onversionchange=()=>rq.result.close();res(rq.result)};
-    rq.onerror=()=>rej(rq.error);
+    rq.onsuccess=()=>{
+      const db=rq.result;
+      db.onversionchange=()=>{openP=null;try{db.close()}catch{}};
+      db.onclose=()=>{openP=null};
+      res(db);
+    };
+    rq.onblocked=()=>{openP=null;rej(new Error('IndexedDB bị chặn bởi một tab khác. Hãy đóng bớt tab cũ rồi thử lại.'))};
+    rq.onerror=()=>{openP=null;rej(rq.error)};
   }).catch(e=>{openP=null;throw e});
   return openP;
 }
@@ -37,16 +43,34 @@ export const idb={
   all:()=>tx('readonly',s=>s.getAll()),
 };
 export async function exportAllStore(){
-  const keys=(await idb.keys())||[];
-  const out={};
-  for(const k of keys){out[k]=await idb.get(k)}
-  return out;
+  const db=await open();
+  const t=db.transaction(SN,'readonly');
+  const s=t.objectStore(SN);
+  return new Promise((res,rej)=>{
+    let keys=[],vals=[];
+    const kr=s.getAllKeys();
+    const vr=s.getAll();
+    kr.onsuccess=()=>{keys=kr.result||[]};
+    vr.onsuccess=()=>{vals=vr.result||[]};
+    t.oncomplete=()=>{
+      const out={};
+      for(let i=0;i<keys.length;i++){
+        const k=keys[i];
+        if(typeof k==='string'&&k.length>0&&!BAD_KEYS.has(k))out[k]=vals[i];
+      }
+      res(out);
+    };
+    t.onerror=()=>rej(t.error||new Error('IndexedDB export failed'));
+    t.onabort=()=>rej(t.error||new Error('IndexedDB export aborted'));
+  });
 }
-export async function restoreAllStore(entries){
+export async function restoreAllStore(entries, opts={}){
   if(!entries||typeof entries!=='object'||Array.isArray(entries))throw new Error('Dữ liệu store không hợp lệ');
   const pairs=Object.entries(entries).filter(([k])=>typeof k==='string'&&k.length>0&&!BAD_KEYS.has(k));
-  if(!pairs.length)return 0;
+  const replace=!!opts.replace;
+  if(!pairs.length&&!replace)return 0;
   await tx('readwrite',s=>{
+    if(replace)s.clear();
     for(const [k,v] of pairs){s.put(v,k)}
   });
   return pairs.length;

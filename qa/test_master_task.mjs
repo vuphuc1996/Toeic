@@ -398,7 +398,7 @@ async function main() {
     // C. Verify sw.js includes review-bank.js, loading.js & r15 cache version + responsive mobile 320x740 & tablet 768x1024 on active quiz/review/buddy
     {
       const swTxt = fs.readFileSync('sw.js', 'utf8');
-      assert(swTxt.includes('toeic-workspace-shell-v2.96.18-r17'), 'sw.js cache version not bumped to r17');
+      assert(swTxt.includes('toeic-workspace-shell-v2.96.18-r18'), 'sw.js cache version not bumped to r18');
       assert(swTxt.includes('./assets/js/modules/review-bank.js'), 'sw.js SHELL_ASSETS missing review-bank.js');
       assert(swTxt.includes('./assets/js/modules/grammar-overrides.js'), 'sw.js SHELL_ASSETS missing grammar-overrides.js');
       assert(swTxt.includes('./assets/js/ui/loading.js'), 'sw.js SHELL_ASSETS missing loading.js');

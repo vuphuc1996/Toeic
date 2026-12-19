@@ -1,0 +1,103 @@
+{
+  "manifestVersion": "1.0",
+  "updatedAt": "2026-12-18",
+  "swCacheVersion": "toeic-workspace-shell-v2.96.18-r18",
+  "dataCacheName": "toeic-workspace-data-v1",
+  "gitStatus": "LOCAL_GIT_UNVERIFIED",
+  "workflowsStatus": "NO_GITHUB_WORKFLOWS",
+  "referenceCommits": {
+    "candidate": "7e77933854a9b2274803404c30f572cf99863f82",
+    "main": "8c8ade38fab21a0177edc585afb24e12e83adcb0"
+  },
+  "protectedBaselines": {
+    "method": "find <dir> -type f | LC_ALL=C sort | xargs sha256sum | sha256sum",
+    "data": {
+      "fileCount": 89,
+      "sha256": "3fcb02613a636c173f235a30a7518e16efa8f6a9b98b889ceb7f45def573a7f2",
+      "modified": false
+    },
+    "assetsListening": {
+      "fileCount": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+      "modified": false
+    }
+  },
+  "modifiedRuntimeFiles": [
+    "assets/js/data/loader.js",
+    "assets/js/data/store.js",
+    "assets/js/data/progress.js",
+    "assets/js/modules/shared.js",
+    "assets/js/modules/grammar-overrides.js",
+    "assets/js/modules/content.js",
+    "assets/js/modules/sessions.js",
+    "assets/js/modules/screens.js",
+    "assets/js/modules/learn.js",
+    "assets/js/ui/pwa.js",
+    "sw.js",
+    "server.mjs",
+    "package.json"
+  ],
+  "qaFiles": {
+    "added": [
+      "qa/test_grammar_shuffle_explanations.mjs",
+      "qa/test_storage_integrity.mjs"
+    ],
+    "updated": [
+      "qa/test_data_cache_update.mjs",
+      "qa/test_p1b.mjs",
+      "qa/test_master_task.mjs",
+      "qa/test_hardening_phase.mjs",
+      "qa/test_finalization.mjs"
+    ],
+    "allPassingMjsSuites": 13,
+    "failingMjsSuites": 0
+  },
+  "documentationFiles": {
+    "createdOrUpdated": [
+      "docs/PROJECT_STATUS.md",
+      "docs/reports/AUDIT_REGISTER.md",
+      "docs/reports/DECISION_LOG.md",
+      "docs/reports/CHANGE_MANIFEST.json",
+      "docs/reports/CHANGELOG.md"
+    ],
+    "markedSuperseded": [
+      "docs/reports/DATA_MASTER_AUDIT_REPORT.md",
+      "docs/reports/FINAL_HARDENING_REPORT.md",
+      "docs/reports/ROADMAP_EVIDENCE_AUDIT.md",
+      "docs/reports/GRAMMAR_RUNTIME_VERIFICATION_REPORT.md",
+      "docs/reports/VOCABULARY_IPA_UK_AUDIT_REPORT.md"
+    ]
+  },
+  "readOnlyDataFindings": {
+    "vocabTotalWords": 2454,
+    "vocabMissingUkIpa": 1830,
+    "vocabMissingUsIpa": 0,
+    "vocabMissingTips": 1725,
+    "vocabUkEqualsUs": 441,
+    "vocabSuspectRhoticOrUsVowel": 46,
+    "vocabCodaR": 30,
+    "vocabIdSuffixMismatch": 69,
+    "vocabNormalizedDuplicateGroups": [
+      ["non-compliance-n", "noncompliance-n"],
+      ["non-compliant-adj", "noncompliant-adj"],
+      ["per-diem-n", "perdiem-n"]
+    ],
+    "grammarRawLessons": 154,
+    "grammarRawQuestions": 770,
+    "grammarRuntimeQuestions": 667,
+    "part5Total": 4003,
+    "part5MissingTips": 2443,
+    "readingTotal": 162,
+    "listeningTotal": 337,
+    "listeningAudioFiles": 0,
+    "unreferencedVocabBatches": 39,
+    "missingBatchNumbers": ["batch-027.json"]
+  },
+  "unverifiedChecks": [
+    "Real-device iOS Safari PWA cold-start offline",
+    "Real-device Android Chrome PWA install and storage quota eviction",
+    "Screen readers (VoiceOver / TalkBack)",
+    "Live hardware microphone recording in Speaking",
+    "Local git branch/commit/PR verification (no .git directory)"
+  ]
+}

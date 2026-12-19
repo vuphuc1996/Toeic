@@ -1339,9 +1339,9 @@ function renderReviewActive(r){
           <h3 class="wrap" style="margin-top:2px">${esc(item.meaning)}</h3>
           ${item.definition?`<p class="sm mut wrap" style="margin-top:4px">${esc(item.definition)}</p>`:''}
         </div>
-        <button type="button" class="btn sm" data-act="rplay">${icon('lis',17,'currentColor')} Nghe từ</button>
+        ${r.answered?`<button type="button" class="btn sm" data-act="rplay">${icon('lis',17,'currentColor')} Nghe từ</button>`:''}
       </div>
-      ${item.pos||item.cefr?`<div class="row">${item.pos?`<span class="badge">${esc(posLabel(item.pos))}</span>`:''}${item.cefr?`<span class="badge">${esc(item.cefr)}</span>`:''}${item.phonetic?`<span class="sm mut">${esc(item.phonetic)}</span>`:''}</div>`:''}
+      ${(item.pos||item.cefr||(r.answered&&item.phonetic))?`<div class="row">${item.pos?`<span class="badge">${esc(posLabel(item.pos))}</span>`:''}${item.cefr?`<span class="badge">${esc(item.cefr)}</span>`:''}${(r.answered&&item.phonetic)?`<span class="sm mut">${esc(item.phonetic)}</span>`:''}</div>`:''}
       ${renderFillMaskHtml(item.mask)}
       <div class="stack sm">
         <label class="sm mut" for="rv-fill">Nhập từ tiếng Anh khớp gợi ý (không phân biệt hoa/thường):</label>
@@ -1358,7 +1358,7 @@ function renderReviewActive(r){
       ${item.context&&item.kind!=='listening'?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Xem đoạn văn / ngữ cảnh</summary><p class="sm mut wrap" style="margin-top:6px;white-space:pre-line;max-height:200px;overflow:auto">${esc(item.context)}</p></details>`:''}
       <div class="row sp">
         <h3 class="wrap grow">${esc(item.prompt||'')}</h3>
-        ${(item.itemType==='vocab'||item.kind==='listening')?`<button type="button" class="btn sm" data-act="rplay">${icon('lis',17,'currentColor')} Nghe</button>`:''}
+        ${(item.kind==='listening'||(item.itemType==='vocab'&&(r.answered||(item.dir!=='vi2en'&&item.dir!=='def2en'&&item.mode!=='fill'))))?`<button type="button" class="btn sm" data-act="rplay">${icon('lis',17,'currentColor')} Nghe</button>`:''}
       </div>
       ${perm.map((oi,di)=>{
         const maskP1=item.isPart1&&!r.answered;
@@ -1631,6 +1631,19 @@ function evaluateReviewAnswer(r, isCorrect, chosenOrig=null, qualityOverride=nul
       if(!isRecoveredRun&&effQ===2&&rec?.box>=5)buddyEvent('vocab_mastered',{word:item.word,box:rec.box});
     }else{
       recordQuestionReview(origKey,item,true,{firstAttempt,recovered:isRecoveredRun});
+      // Sync clearing p5Wrong/mockWrong when a Part 5 or Mock question is answered correctly in Unified Review.
+      let clearedWrong=false;
+      const pid=String(item.questionId||item.sourceId||'');
+      if(item.kind==='part5'&&pid&&ctx.progress?.p5Wrong?.[pid]){
+        delete ctx.progress.p5Wrong[pid];
+        clearedWrong=true;
+      }
+      if(ctx.progress?.mockWrong){
+        const mkKeys=[origKey,pid,item.sourceId&&item.questionId?`${item.kind==='listening'?'L':'R'}:${item.sourceId}:${item.questionId}`:''].filter(Boolean);
+        for(const k of mkKeys){if(ctx.progress.mockWrong[k]){delete ctx.progress.mockWrong[k];clearedWrong=true}}
+        if(item.kind==='part5'&&pid&&ctx.progress.mockWrong[pid]){delete ctx.progress.mockWrong[pid];clearedWrong=true}
+      }
+      if(clearedWrong)writeProgress(ctx.progress).catch(()=>{});
     }
     if(recoveredNow)buddyEvent('review_recovered',{kind:item.kind,sourceTitle:item.sourceTitle||item.word});
     else buddyEvent('review_answered',{correct:true,kind:item.kind,sourceTitle:item.sourceTitle||item.word});
@@ -1915,7 +1928,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   <div class="row sp"><span class="badge">${esc(modeLabel)}</span><div class="row"><span id="mk-timer" class="${ts.cls}" aria-live="off">${m.timed===false?'⏱ ':'⏳ '}${fmtSec(ts.sec)}</span><button class="btn sm" data-act="mpause">⏸ Tạm dừng</button></div></div>
   <div class="mock-layout"><section class="card q">
     <div class="sm mut">Câu ${m.cur+1} / ${total} ${q._part?`· ${esc(q._part)}`:''} ${m.marked[m.cur]?'· <span class="badge">Đánh dấu xem lại</span>':''}</div>
-    ${q._sec==='L'?`${PART_DIRECTIONS[q._part]?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions &amp; Example (${esc(q._part)})</summary><p class="wrap sm" style="margin-top:6px">${esc(PART_DIRECTIONS[q._part].en)}</p>${PART_DIRECTIONS[q._part].example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(PART_DIRECTIONS[q._part].example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(PART_DIRECTIONS[q._part].vi)}</p></details>`:''}${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._audioParts||[]).length?`<div class="row"><button class="btn p" data-act="mplay">${icon('lis',17,'currentColor')} Phát</button><button class="btn" data-act="mstop">■ Dừng</button></div>`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
+    ${q._sec==='L'?`${PART_DIRECTIONS[q._part]?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions &amp; Example (${esc(q._part)})</summary><p class="wrap sm" style="margin-top:6px">${esc(PART_DIRECTIONS[q._part].en)}</p>${PART_DIRECTIONS[q._part].example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(PART_DIRECTIONS[q._part].example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(PART_DIRECTIONS[q._part].vi)}</p></details>`:''}${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._hasAudio||(q._audioParts||[]).length)?`<div class="row"><button class="btn p" data-act="mplay">${icon('lis',17,'currentColor')} ${mkTtsPlaying?'Đang phát…':'Phát'}</button><button class="btn" data-act="mstop">■ Dừng</button></div>`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
     <h3 class="wrap">${esc(q.sentence||q.question||q.prompt||'')}</h3>
     ${permFor(q,m,m.cur).map((oi,di)=>{const maskL=q._sec==='L'&&(q._part==='Part 1'||q._part==='Part 2');const lbl=maskL?`Nghe câu ${'ABCD'[di]||di+1} trong audio`:q.choices[oi];return `<button class="opt ${m.ans[m.cur]===oi?'sel':''}" data-act="ans" data-arg="${di}" aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(lbl)}</span></button>`}).join('')}
     <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button><button class="btn ${m.marked[m.cur]?'p':''}" data-act="mmark" style="margin-left:auto">${m.marked[m.cur]?'Bỏ đánh dấu':'Đánh dấu xem lại'}</button></div>
@@ -1955,12 +1968,12 @@ async function buildMockPool(mode){
     for(const it of lis){
       if(!it?.id||it.editorialStatus==='reserve-pending-independent-review')continue;
       const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
-      const audioParts=buildListeningAudioParts(it,{includeDirections:true,includeExample:true,includeQuestions:true});
+      const hasAudio=Boolean((it.segments||[]).length||(it.questions||[]).length);
       const qs=it.questions||[];
       for(let qi=0;qi<qs.length;qi++){
         const q=qs[qi];
         if(!q||q.mockEligible===false)continue;
-        lPool.push({...q,_key:`L:${it.id}:${qi}`,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_audioParts:audioParts,_rawSegs:it.segments||[],_transcript:ctxTxt});
+        lPool.push({...q,_key:`L:${it.id}:${qi}`,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_hasAudio:hasAudio,_rawSegs:it.segments||[],_transcript:ctxTxt});
       }
     }
     const rPool=[...cleanP5];
@@ -2031,13 +2044,13 @@ async function restoreMockPool(saved, opts={}){
     if(!it?.id)continue;
     if(!allowReserve&&it.editorialStatus==='reserve-pending-independent-review')continue;
     const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
-    const audioParts=buildListeningAudioParts(it,{includeDirections:true,includeExample:true,includeQuestions:true});
+    const hasAudio=Boolean((it.segments||[]).length||(it.questions||[]).length);
     const qs=it.questions||[];
     for(let qi=0;qi<qs.length;qi++){
       const q=qs[qi];
       if(!q||(!allowReserve&&q.mockEligible===false))continue;
       const key=`L:${it.id}:${qi}`;
-      byKey.set(key,{...q,_key:key,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_audioParts:audioParts,_rawSegs:it.segments||[],_transcript:ctxTxt});
+      byKey.set(key,{...q,_key:key,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_hasAudio:hasAudio,_rawSegs:it.segments||[],_transcript:ctxTxt});
     }
   }
   for(const it of rds){
@@ -2046,7 +2059,7 @@ async function restoreMockPool(saved, opts={}){
     const qs=it.questions||[];
     for(let qi=0;qi<qs.length;qi++){
       const q=qs[qi];
-      if(!q)continue;
+      if(!q||(!allowReserve&&q.mockEligible===false))continue;
       const key=`R:${it.id}:${qi}`;
       byKey.set(key,{...q,_key:key,_sec:'R',_part:it.part||'Part 7',_context:ctxTxt});
     }
@@ -2135,6 +2148,7 @@ async function finalizeMock(m){
   nextProgress.p5Wrong=nextProgress.p5Wrong||{};
   nextProgress.mockWrong=nextProgress.mockWrong||{};
   let good=0,answered=0;
+  const pendingReviews=[];
   qs.forEach((q,i)=>{
     const isP5=q._part==='Part 5'&&!/^listening:|^reading:/i.test(String(q.id||''));
     const wKey=String(q.id||q._key||'');
@@ -2155,22 +2169,26 @@ async function finalizeMock(m){
       const baseId=parts.length>=2?parts[1]:(q.id||m.mode);
       const qi=parts.length>=3&&Number.isFinite(Number(parts[2]))?Number(parts[2]):i;
       const rk=questionReviewKey(secKind,baseId,qi,q);
-      recordQuestionReview(rk,{
-        kind:secKind,
-        sourceId:baseId,
-        sourceTitle:`${q._part||'TOEIC Mock'} (${modeMeta(m.mode).label})`,
-        part:q._part||'',
-        topic:q.grammarPoint||q.topic||q._part||'',
-        prompt:q.sentence||q.question||q.prompt||'',
-        choices:q.choices||[],
-        answerIndex:q.answerIndex,
-        explanation:q.explanation||'',
-        tip:q.tip||'',
-        context:q._context||q._transcript||'',
-        photo:q._photo||'',
-        isPart1:isPart1(q),
-        rawSegments:Array.isArray(q._rawSegs)?q._rawSegs.map(s=>s?.text||''):undefined
-      },isRight,{firstAttempt:true});
+      pendingReviews.push({
+        rk,
+        snapshot:{
+          kind:secKind,
+          sourceId:baseId,
+          sourceTitle:`${q._part||'TOEIC Mock'} (${modeMeta(m.mode).label})`,
+          part:q._part||'',
+          topic:q.grammarPoint||q.topic||q._part||'',
+          prompt:q.sentence||q.question||q.prompt||'',
+          choices:q.choices||[],
+          answerIndex:q.answerIndex,
+          explanation:q.explanation||'',
+          tip:q.tip||'',
+          context:q._context||q._transcript||'',
+          photo:q._photo||'',
+          isPart1:isPart1(q),
+          rawSegments:Array.isArray(q._rawSegs)?q._rawSegs.map(s=>s?.text||''):undefined
+        },
+        isRight
+      });
     }
   });
   const unanswered=Math.max(0,qs.length-answered);
@@ -2181,6 +2199,10 @@ async function finalizeMock(m){
   logMinutes(nextProgress,Math.max(1,Math.round((durationSec||qs.length*30)/60)));
   try{
     await writeProgress(nextProgress);
+    // Commit review bank entries ONLY after durable progress write succeeds (MOCK-001).
+    for(const rvItem of pendingReviews){
+      recordQuestionReview(rvItem.rk,rvItem.snapshot,rvItem.isRight,{firstAttempt:true});
+    }
     ctx.progress=nextProgress;ctx.stats=stats(ctx.progress);
     m.elapsedMs=durationSec*1000;m.startedAt=0;m.ph='review';m.cur=0;m.state=states.COMPLETED;
     setSession('mocktest',m);buddyEvent('mock_submit',{good,total:qs.length});redraw();
@@ -2245,14 +2267,22 @@ export async function mockReviewHistory(idx, targetEl=null){
     }
   });
 }
+let mkTtsPlaying=false;
 export function mockPlay(){
   const m=mk(),q=(ctx.p5||[])[m.cur];
   if(!q)return;
+  if(mkTtsPlaying){mockStop();return}
   const parts=q._rawSegs?buildListeningAudioParts({part:q._part,segments:q._rawSegs,questions:[q]},{includeDirections:true,includeExample:true,includeQuestions:true,perm:permFor(q,m,m.cur)}):q._audioParts;
-  if(parts?.length)speakSequence(parts,1,{pauseMs:800});
+  if(parts?.length){
+    mkTtsPlaying=true;
+    buddyEvent('listening_play');
+    const ok=speakSequence(parts,1,{pauseMs:800,onDone:()=>{mkTtsPlaying=false;buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()},onErr:()=>{mkTtsPlaying=false;buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()}});
+    if(!ok){mkTtsPlaying=false;buddyEvent('listening_stop')}
+    if(ctx.cur==='mocktest')redraw();
+  }
 }
-export function mockStop(){stopSpeak()}
-export function mockPause(){const m=mk();if(m.state===states.ACTIVE&&m.ph==='answer'){m.elapsedMs=curElapsedMs(m);m.startedAt=0;m.state=states.PAUSED;mockStopTimer();setSession('mocktest',m);if(ctx.cur==='mocktest')redraw()}}
+export function mockStop(){const was=mkTtsPlaying;mkTtsPlaying=false;stopSpeak();if(was){buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()}}
+export function mockPause(){mockStop();const m=mk();if(m.state===states.ACTIVE&&m.ph==='answer'){m.elapsedMs=curElapsedMs(m);m.startedAt=0;m.state=states.PAUSED;mockStopTimer();setSession('mocktest',m);if(ctx.cur==='mocktest')redraw()}}
 export function mockResume(){const m=mk();if(m.state===states.PAUSED){m.startedAt=Date.now();m.state=states.ACTIVE;setSession('mocktest',m);redraw()}}
 export function mockSave(){const m=mk();if(m.state===states.ACTIVE&&m.ph==='answer'){m.state=states.SAVED;setSession('mocktest',m)}}
 export const mkDirty=()=>{const m=mk();return m.state===states.ACTIVE&&m.ph==='answer'&&Object.keys(m.ans).length>0};

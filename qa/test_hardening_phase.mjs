@@ -102,6 +102,7 @@ async function main() {
         scr.ctx.progress.words[w.id] = { box: 0, seen: 1, right: 0, wrong: 0, last: Date.now() - 5000, due: Date.now() - 1000 };
         await prog.writeProgress(scr.ctx.progress);
         sess.setSession('review', null);
+        if (typeof caches !== 'undefined') await caches.delete('toeic-workspace-data-v1');
       });
       await pg.reload();
       await pg.waitForSelector('#main h1');
@@ -173,6 +174,7 @@ async function main() {
         scr.ctx.progress.words[w.id] = { box: 0, seen: 1, right: 0, wrong: 0, last: Date.now() - 5000, due: Date.now() - 1000 };
         await prog.writeProgress(scr.ctx.progress);
         sess.setSession('review', null);
+        if (typeof caches !== 'undefined') await caches.delete('toeic-workspace-data-v1');
       });
       await pg.reload();
       await pg.waitForSelector('#main h1');
@@ -225,7 +227,8 @@ async function main() {
         if (holdSecond) await holdPromise2;
         await route.continue();
       });
-      // Reset loader mem cache by testing in fresh page context or using fresh page navigation -> simpler: reload to clear mem cache!
+      // Reset loader mem & durable CacheStorage before reloading so delayed Z.json route actually intercepts.
+      await pg.evaluate(async () => { if (typeof caches !== 'undefined') await caches.delete('toeic-workspace-data-v1'); });
       await pg.reload();
       await pg.waitForSelector('[data-act=rstart]');
       await pg.click('[data-act=rstart][data-arg="all"]');
@@ -300,6 +303,7 @@ async function main() {
       await pg.evaluate(async () => {
         const { setSession } = await import('./assets/js/modules/sessions.js');
         setSession('review', null);
+        if (typeof caches !== 'undefined') await caches.delete('toeic-workspace-data-v1');
       });
       await pg.reload();
       await pg.waitForSelector('[data-act=rstart]');

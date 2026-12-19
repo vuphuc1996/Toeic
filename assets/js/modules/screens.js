@@ -291,7 +291,9 @@ async function dataLoad(keys, opts={}){
       const kind=dataSourceKind(src.path);
       DATA_STATS[src.key]={status:kind==='cache'?'cache':'loaded',count:parsed.count??null,active:parsed.active??null,total:parsed.total??null,valid:parsed.valid??null,invalid:parsed.invalid??0,err:''};
     }catch(e){
-      DATA_STATS[src.key]={status:'error',count:null,active:null,total:null,valid:null,invalid:0,err:String(e?.message||e||'Không tải được dữ liệu')};
+      const msg=String(e?.message||e||'Không tải được dữ liệu');
+      const isSchema=/Cấu trúc dữ liệu không hợp lệ/.test(msg);
+      DATA_STATS[src.key]={status:isSchema?'unknown':'error',count:null,active:null,total:null,valid:null,invalid:0,err:isSchema?'Cấu trúc dữ liệu chưa xác định':msg};
     }
   }));
   DATA_STATS.lastCheckedAt=Date.now();
@@ -387,7 +389,7 @@ reg('data',{title:'Quản lý dữ liệu',render:()=>{
       :sh.status==='error'
         ?`<p class="sm" style="color:var(--err)">Lỗi quét shard: ${esc(sh.err)}</p>`
         :`<div class="card tint sm stack" style="gap:4px"><b>Kết quả quét 26 shard A–Z:</b><span>Shard tải thành công: <b>${sh.okShards}/26</b> · Shard lỗi: <b>${sh.errShards}</b>${sh.failedLetters.length?` (${esc(sh.failedLetters.join(', '))})`:''}</span><span>Thực tế đọc được: <b>${n(sh.actualWords)}</b> từ · Hợp lệ: <b>${n(sh.validRecords)}</b> · Không hợp lệ: <b>${n(sh.invalidRecords)}</b></span></div>`;
-  return `<div class="page-h"><div><h1>Quản lý dữ liệu</h1><p class="mut">Sao lưu và khôi phục tiến độ học trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Sao lưu</h3><p class="mut sm">Bao gồm cài đặt, tiến độ từ vựng, lịch sử thi và các phiên học trong IndexedDB.</p><button class="btn p" data-act="export">Xuất bản sao lưu JSON</button><label class="btn">Khôi phục từ tệp<input id="imp" type="file" accept=".json,application/json" hidden></label></section><section class="card stack"><h3>Trạng thái kho dữ liệu &amp; Ngoại tuyến</h3>${statusBanner}${renderStatRow('Từ vựng (chính)',DATA_STATS.vocab,s=>`${n(s.count)} mục từ${vocabNote}`)}${renderStatRow('Ngữ pháp',DATA_STATS.grammar,s=>`${n(s.count)} bài`)}${renderStatRow('Động từ bất quy tắc',DATA_STATS.verbs,s=>`${n(s.count)} từ`)}${renderStatRow('Bài nghe',DATA_STATS.listening,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${renderStatRow('Bài đọc',DATA_STATS.reading,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${renderStatRow('Câu hỏi Part 5',DATA_STATS.part5,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${shardPanel}<div class="row">${hasError?`<button class="btn p" data-act="dataretry" ${isLoading?'disabled':''}>Thử lại mục lỗi</button>`:''}<button class="btn" data-act="datarefresh" ${isLoading?'disabled':''}>Kiểm tra lại dữ liệu</button><button class="btn" data-act="datashards" ${sh.status==='loading'?'disabled':''}>Kiểm tra 26 shard A–Z</button></div><p class="sm mut">App Shell và tiến độ trong IndexedDB chạy ngoại tuyến ngay. Các tệp dữ liệu bài học JSON lớn được tải theo nhu cầu và chỉ dùng ngoại tuyến sau khi đã mở ít nhất một lần khi có mạng.</p></section></div>`;
+  return `<div class="page-h"><div><h1>Quản lý dữ liệu</h1><p class="mut">Sao lưu và khôi phục tiến độ học trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Sao lưu</h3><p class="mut sm">Bao gồm cài đặt, tiến độ từ vựng, lịch sử thi và các phiên học trong IndexedDB.</p><button class="btn p" data-act="export">Xuất bản sao lưu JSON</button><label class="btn">Khôi phục từ tệp<input id="imp" type="file" accept=".json,application/json" hidden></label></section><section class="card stack"><h3>Trạng thái kho dữ liệu &amp; Ngoại tuyến</h3>${statusBanner}${renderStatRow('Từ vựng (chính)',DATA_STATS.vocab,s=>`${n(s.count)} mục từ${vocabNote}`)}${renderStatRow('Ngữ pháp',DATA_STATS.grammar,s=>`${n(s.count)} bài`)}${renderStatRow('Động từ bất quy tắc',DATA_STATS.verbs,s=>`${n(s.count)} từ`)}${renderStatRow('Bài nghe',DATA_STATS.listening,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${renderStatRow('Bài đọc',DATA_STATS.reading,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${renderStatRow('Câu hỏi Part 5',DATA_STATS.part5,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${shardPanel}<div class="row">${hasError?`<button class="btn p" data-act="dataretry" ${isLoading?'disabled':''}>Thử lại mục lỗi</button>`:''}<button class="btn" data-act="datarefresh" ${isLoading?'disabled':''}>Kiểm tra lại dữ liệu</button><button class="btn" data-act="datashards" ${sh.status==='loading'?'disabled':''}>Kiểm tra 26 shard A–Z</button></div><p class="sm mut">App Shell và tiến độ trong IndexedDB chạy ngoại tuyến ngay. Chỉ các tệp dữ liệu bài học JSON đã được tải và lưu vào bộ nhớ đệm (CacheStorage) mới dùng được ngoại tuyến sau khi đóng/mở lại ứng dụng (tùy hạn mức bộ nhớ trình duyệt). Nguồn chưa từng tải khi có mạng sẽ yêu cầu kết nối mạng lần đầu.</p></section></div>`;
 }});
 const actions={
  dtab(v){dictTab(v)},async dletter(v,b){await dictFilter('letter',v,b)},dtopic(v){dictFilter('topic',v)},dpos(v){dictFilter('pos',v)},dcefr(v){dictFilter('cefr',v)},dpage(v){dictPage(v)},async dclr(v,b){await dictReset(b)},pick(v){dictPick(v)},async addrev(v,b){await dictAddReview(v,b)},speak(v){import('./shared.js').then(m=>m.speakWord(v))},
@@ -444,9 +446,13 @@ async function exportBackup(){
 function isPlainObj(v){return !!v&&typeof v==='object'&&!Array.isArray(v)}
 function validateProgressObj(p){
  if(!isPlainObj(p)||!isPlainObj(p.words)||!isPlainObj(p.days)||!isPlainObj(p.totals))throw new Error('Thiếu hoặc sai kiểu dữ liệu tiến độ');
+ for(const [wid,rec] of Object.entries(p.words)){
+  if(!wid||!isPlainObj(rec))throw new Error('Bản ghi từ vựng không hợp lệ: '+wid);
+ }
  if(p.mockHistory!==undefined&&!Array.isArray(p.mockHistory))throw new Error('Sai kiểu dữ liệu lịch sử thi thử');
  if(p.p5Wrong!==undefined&&!isPlainObj(p.p5Wrong))throw new Error('Sai kiểu dữ liệu câu sai Part 5');
  if(p.mockWrong!==undefined&&!isPlainObj(p.mockWrong))throw new Error('Sai kiểu dữ liệu câu sai Thi thử');
+ if(p.savedAt!==undefined&&!Number.isFinite(Number(p.savedAt)))throw new Error('Sai kiểu dữ liệu savedAt');
 }
 function validateBackupSchema(j){
  if(!isPlainObj(j)||!['toeic-dictionary','toeic-workspace','toeic-workspace-proto'].includes(j.app))throw new Error('Cấu trúc bản sao lưu không hợp lệ');
@@ -479,7 +485,8 @@ async function importBackup(file){
   message:'Đang khôi phục bản sao lưu…',
   lockSelector:'#imp',
   fn:async()=>{
-   const prevPrefs={...prefs},prevLsSess=store.get('tw.sess.v1'),prevProgress=ctx.progress;
+   const prevPrefs={...prefs},prevLsSess=store.get('tw.sess.v1',null),prevProgress=ctx.progress;
+   let prevIdb=null,idbWritten=false;
    try{
     if(file.size>2*1024*1024)throw new Error('Tệp vượt quá 2 MB');
     const j=JSON.parse(await file.text());
@@ -492,7 +499,11 @@ async function importBackup(file){
      const baseSessions=isPlainObj(combined[SESSION_KEY])?combined[SESSION_KEY]:getSessions();
      combined[SESSION_KEY]={...(isPlainObj(baseSessions)?baseSessions:{}),...j.sessions};
     }
-    if(Object.keys(combined).length)await restoreAllStore(combined);
+    if(Object.keys(combined).length){
+     prevIdb=await exportAllStore();
+     await restoreAllStore(combined,{replace:!!idbPayload});
+     idbWritten=true;
+    }
     clearSessionMirror();
     await initSessions();
     ctx.progress=p?p:(idbPayload?await loadProgress():ctx.progress);
@@ -500,10 +511,15 @@ async function importBackup(file){
     if(detectLegacyUser(ctx.progress,getSessions())&&!prefs.onboarded){prefs.onboarded=true;save()}
     ctx.stats=stats(ctx.progress);syncWho();syncBuddy();redraw();toast({type:'success',title:'Đã khôi phục dữ liệu'});
    }catch(e){
+    if(idbWritten&&prevIdb!==null){
+     try{await restoreAllStore(prevIdb,{replace:true})}catch(rbErr){console.warn('backup rollback failed',rbErr)}
+    }
     Object.assign(prefs,prevPrefs);save();applyPrefs();
-    if(prevLsSess!==undefined&&prevLsSess!==null)store.set('tw.sess.v1',prevLsSess);
+    if(prevLsSess!==null&&prevLsSess!==undefined)store.set('tw.sess.v1',prevLsSess);
     ctx.progress=prevProgress;
+    ctx.stats=stats(ctx.progress);
     await initSessions().catch(()=>{});
+    syncWho();syncBuddy();redraw();
     toast({type:'error',title:'Không thể khôi phục',msg:e.message||'Lỗi ghi dữ liệu'});
    }finally{file.value=''}
   }

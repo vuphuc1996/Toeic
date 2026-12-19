@@ -58,13 +58,19 @@ const server = http.createServer((req, res) => {
         return;
       }
       const ext = path.extname(target).toLowerCase();
+      const isDataJson = target.includes(`${path.sep}data${path.sep}`) && ext === '.json';
       res.writeHead(200, {
         'Content-Type': MIME[ext] || 'application/octet-stream',
-        'Cache-Control': 'no-store',
+        'Cache-Control': isDataJson ? 'no-cache' : 'no-store',
       });
       res.end(req.method === 'HEAD' ? undefined : data);
     });
   });
+});
+
+server.on('error', (err) => {
+  console.error(`TOEIC Dictionary dev server failed on port ${PORT}:`, err?.message || err);
+  process.exit(1);
 });
 
 server.listen(PORT, '0.0.0.0', () => {

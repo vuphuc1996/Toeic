@@ -698,7 +698,7 @@ export const CURATED_LESSON_QUESTIONS = {
         "'generated' sai dạng sau 'let + O'.",
         "'generating' không dùng sau 'let + O'."
       ],
-      'Both make and let take bare infinitive (V0): make/let + O + V0.',
+      'Cả make và let đều đi với động từ nguyên mẫu không to (V0): make/let + O + V0.',
       'let/make + O + V0'
     ),
     makeQ(
@@ -1268,9 +1268,9 @@ export const CURATED_LESSON_QUESTIONS = {
     makeQ(
       'toeic-part5-inv-cond-q1',
       '_____ you require further assistance with your expense report, please contact Accounting.',
-      ['Should', 'Were', 'Had', 'If'],
+      ['Should', 'Were', 'Had', 'Unless'],
       0,
-      "A. 'Should' đúng: đảo ngữ câu điều kiện loại 1 ('If you require...' → 'Should you require...') với động từ chính ở dạng nguyên mẫu 'require' và vế chính dạng mệnh lệnh. B/C sai thì và dạng động từ. D. 'If' không đảo ngữ; với 'If', câu cũng đúng về nghĩa? Lưu ý: 'Should' + S + V0 là cấu trúc đảo ngữ TOEIC kinh điển; để tránh nhiễu với 'If' ở loại 1 khi chia 'you require', nhưng nhìn kỹ 'If you require...' cũng đúng ngữ pháp! Đổi lựa chọn D thành 'Do' hoặc 'Unless' -> wait: ở đây 'Should' đứng đầu câu đảo ngữ trang trọng, còn 'Unless' sẽ sai nghĩa ('Trừ phi bạn cần hỗ trợ, hãy liên hệ'). Đáp án A 'Should' rõ ràng nhất.",
+      "A. 'Should' đúng: đảo ngữ câu điều kiện loại 1 trang trọng ('If you require...' → 'Should you require...') với động từ nguyên mẫu 'require' và vế chính dạng mệnh lệnh. B. 'Were' dùng cho điều kiện loại 2 và cần 'to require'. C. 'Had' dùng cho điều kiện loại 3 và cần V3 'required'. D. 'Unless' mang nghĩa 'trừ phi', làm sai logic của câu đề nghị liên hệ khi cần hỗ trợ.",
       [
         "'Should' đúng: đảo ngữ câu điều kiện loại 1 trang trọng (Should + S + V0, please + V0).",
         "'Were' dùng cho điều kiện loại 2 và phải đi với 'to V' (Were you to require).",

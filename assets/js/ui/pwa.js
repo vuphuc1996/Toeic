@@ -249,9 +249,9 @@ export function openPwaGuideModal(){
 export function renderPwaSettingsCard(){
   const st=getPwaState();
   const desc=st.installed
-    ?'Ứng dụng đang chạy ở chế độ độc lập (PWA). Giao diện App Shell được cache qua Service Worker; tiến độ học lưu cục bộ trong IndexedDB; các tệp bài học JSON lớn cần được mở tải trước khi còn kết nối mạng.'
+    ?'Ứng dụng đang chạy ở chế độ độc lập (PWA). Giao diện App Shell được cache qua Service Worker; tiến độ học lưu cục bộ trong IndexedDB. Chỉ các tệp dữ liệu JSON đã được tải và lưu vào bộ nhớ đệm (CacheStorage) mới dùng được ngoại tuyến sau khi đóng/mở lại ứng dụng (tùy hạn mức bộ nhớ trình duyệt).'
     :st.canPrompt
-      ?'Thiết bị hỗ trợ cài đặt trực tiếp để mở nhanh từ màn hình chính. Lưu ý: App Shell hoạt động ngoại tuyến nhờ Service Worker, còn dữ liệu JSON chưa mở tải trước vẫn cần mạng lần đầu.'
+      ?'Thiết bị hỗ trợ cài đặt trực tiếp để mở nhanh từ màn hình chính. App Shell hoạt động ngoại tuyến nhờ Service Worker; chỉ các tệp dữ liệu JSON đã mở tải trước (được lưu trong CacheStorage) mới dùng được ngoại tuyến giữa các lần mở.'
       :st.isIOS
         ?'Safari trên iOS/iPadOS không hỗ trợ hộp thoại cài đặt tự động — hãy xem hướng dẫn 4 bước trực quan bên dưới.'
         :'Nếu nút cài đặt tự động chưa xuất hiện, hãy xem hướng dẫn cài đặt từ thanh địa chỉ hoặc menu trình duyệt.';

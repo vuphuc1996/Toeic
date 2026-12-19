@@ -1,3 +1,5 @@
+> **STATUS: SUPERSEDED (2026-12-18)** — `alphabet-sounds.json`, `foundation-listening.json`, and `foundation-reading.json` are now loaded interactively inside the `Nền tảng PRE-A1` tab (`ROAD-001`). Evidence scoring (`objective-outcomes.json`, `objective-criterion-map.json`) remains unlinked pending product approval; see `docs/reports/DECISION_LOG.md`.
+
 # Kiểm toán Bằng chứng Lộ trình Học tập (Roadmap Evidence Audit)
 
 - **Phạm vi:** Kiểm toán chỉ đọc (`read-only`), **không** chỉnh sửa `data/**` và **không** triển khai cơ chế tự hoàn thành 80% trong đợt này.

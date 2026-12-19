@@ -2,13 +2,14 @@
 import {loadSessions,saveSessions} from '../data/store.js';
 export const states={IDLE:'idle',ACTIVE:'active',PAUSED:'paused',SAVED:'saved',COMPLETED:'completed'};
 const MIRROR_KEY='tw.sessions.mirror.v1',PENDING_KEY='tw.sessions.pending.v1';
-let cache=null,seq=0,writing=Promise.resolve();
+let cache=null,seq=0,writing=Promise.resolve(),lastMirrorError='';
 function readLS(k){try{return typeof localStorage!=='undefined'?localStorage.getItem(k):null}catch{return null}}
-function writeLS(k,v){try{if(typeof localStorage!=='undefined')localStorage.setItem(k,v)}catch{}}
+function writeLS(k,v){try{if(typeof localStorage!=='undefined')localStorage.setItem(k,v);return true}catch(e){lastMirrorError=String(e?.name||e?.message||'localStorage_write_failed');console.warn('session mirror write failed',k,e);return false}}
 function delLS(k){try{if(typeof localStorage!=='undefined')localStorage.removeItem(k)}catch{}}
+export function getLastSessionError(){return lastMirrorError}
 function syncMirror(){
-  writeLS(MIRROR_KEY,JSON.stringify(cache||{}));
-  writeLS(PENDING_KEY,'1');
+  const ok=writeLS(MIRROR_KEY,JSON.stringify(cache||{}));
+  if(ok){lastMirrorError='';writeLS(PENDING_KEY,'1')}
 }
 function queueWrite(){
   const mySeq=++seq;

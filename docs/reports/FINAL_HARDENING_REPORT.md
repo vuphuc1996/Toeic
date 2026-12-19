@@ -1,3 +1,5 @@
+> **STATUS: SUPERSEDED (2026-12-18)** — This report reflects `sw.js` `r16`. Subsequent fixes (`OFF-001..004`, `GRAM-001`, `STOR-001/002`, `ROAD-001`, `READ-001`, `REV-001`, `MOCK-001/002`, `CONT-001`, `r18`) are tracked in `docs/PROJECT_STATUS.md` and `docs/reports/AUDIT_REGISTER.md`.
+
 # FINAL HARDENING REPORT — TOEIC DICTIONARY & WORKSPACE
 
 - **Repository:** `vuphuc1996/Toeic`

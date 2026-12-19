@@ -222,8 +222,12 @@ async function main() {
       // Data Dashboard 26-shard live verification
       await pg.goto(baseUrl + '#/data');
       await pg.waitForSelector('[data-act=datashards]');
+      await pg.waitForFunction(() => {
+        const el = document.querySelector('[data-stat-src="Từ vựng (chính)"]');
+        return el && !['idle', 'loading'].includes(el.dataset.statStatus);
+      }, { timeout: 8000 });
       const preShardTxt = await pg.innerText('[data-stat-src="Từ vựng (chính)"]');
-      assert(preShardTxt.includes('theo manifest'), 'Missing manifest disclosure before shard scan');
+      assert(preShardTxt.includes('theo manifest'), `Missing manifest disclosure before shard scan: ${preShardTxt}`);
       await pg.click('[data-act=datashards]');
       await pg.waitForFunction(() => document.querySelector('#main')?.innerText.includes('26/26'), { timeout: 10000 });
       const postShardTxt = await pg.innerText('#main');

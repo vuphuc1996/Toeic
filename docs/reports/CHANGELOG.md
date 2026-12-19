@@ -1,5 +1,24 @@
 # NHẬT KÝ THAY ĐỔI KIỂM ĐỊNH & VÁ LỖI (CHANGELOG)
 
+## 2026-12-18 — Independent Audit Remediation, Offline CacheStorage & Traceability (`sw.js` `r17` → `r18`)
+
+- **Git status:** `LOCAL_GIT_UNVERIFIED` (no `.git` directory in `/app/applet`); `NO_GITHUB_WORKFLOWS` (no `.github/workflows`).
+- **Protected assets (unchanged):**
+  - `data/**`: `89` files, SHA-256 `3fcb02613a636c173f235a30a7518e16efa8f6a9b98b889ceb7f45def573a7f2` (shell `find ... | LC_ALL=C sort | xargs sha256sum | sha256sum`)
+  - `assets/listening/**`: `13` files, SHA-256 `e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1`
+- **Summary of code & test updates:**
+  - `assets/js/data/loader.js`: Durable `CacheStorage` (`toeic-workspace-data-v1`) + `localStorage['tw.data.revs.v1']`, orphaned `tw.cache:*` eviction, atomic text-parse-validate before replace (manifest validator rejects arrays/corrupt JSON while allowing valid `letters` mock manifests), `QuotaExceededError` surfacing, `cacheModeFor()` `'default'` when manifest validated, `await syncIntegrity(j)`, `verifyCachedEntrySha1()`, `getDataCacheInfo()`, `onDataCacheReset()`, and foundation dataset loaders (`OFF-001`, `OFF-003`, `OFF-004`).
+  - `sw.js` / `server.mjs` / `assets/js/ui/pwa.js`: Bumped `CACHE_VERSION` to `toeic-workspace-shell-v2.96.18-r18`; set `Cache-Control: no-cache` for `data/*.json` (kept `no-store` for HTML/JS/CSS/SW); updated offline copy honestly.
+  - `assets/js/modules/shared.js` / `assets/js/modules/grammar-overrides.js`: Enhanced `formatExplanationHtml()` with `dedupeLetterLines`, slash-separated option group remapping (`B/C/D`), correlative quote/parenthesis protection, and Vietnamese verb lookahead (`thiếu|đều`) (`GRAM-001`); fixed double-correct distractor `'If'`→`'Unless'` and removed raw author draft note in `toeic-part5-inv-cond-q1`; translated causative-verbs-q4 tip to Vietnamese (`GRAM-002`).
+  - `assets/js/data/store.js` / `assets/js/data/progress.js` / `assets/js/modules/sessions.js` / `assets/js/modules/screens.js`: Reset `openP=null` on IDB lifecycle events, single-transaction `exportAllStore()`, atomic `{ replace: true }` `restoreAllStore()` with rollback on failed `importBackup`, hardened `validateProgressObj()`, `lastMirrorError` export, `foundationAns: {}` normalization, `onDataCacheReset` letter index invalidation, and schema-rejection mapping to `'unknown'` on `#/data` (`STOR-001`, `STOR-002`).
+  - `assets/js/modules/content.js`: Interactive `Nền tảng PRE-A1` tab backed by real `alphabet-sounds.json`, `foundation-listening.json`, `foundation-reading.json` (`ROAD-001`); Reading session persistence (`READ-001`); `speakingLoad()`/`writingLoad()` error tracking, `capturedId` closure fix in `speakingStart()`, and unsaved-writing confirmation modal (`CONT-001`).
+  - `assets/js/modules/learn.js`: Hidden `rplay` Speak button (and phonetic on `fill`) pre-answer on `fill`/`vi2en`/`def2en` (`REV-001`); deferred `recordQuestionReview()` in `finalizeMock()` until after `writeProgress()`, clearing matching `p5Wrong`/`mockWrong` keys on Unified Review correct answers (`MOCK-001`); lazy `buildListeningAudioParts()` in `mockPlay()`, `mkTtsPlaying` toggle + `buddyEvent`, and Reading `mockEligible === false` check in `restoreMockPool()` (`MOCK-002`).
+  - QA suites: Added `qa/test_grammar_shuffle_explanations.mjs` (4,669 checks), `qa/test_storage_integrity.mjs` (5 checks), upgraded `qa/test_data_cache_update.mjs` (persistent cold-start offline + byte-level SHA-1), updated `qa/test_p1b.mjs`, `qa/test_master_task.mjs` (`r18`), `qa/test_hardening_phase.mjs` (clear durable CacheStorage before reload in R1/R2/R4 race tests), `qa/test_finalization.mjs` (await manifest row load), and wired new tests into `package.json`. All `13/13` `.mjs` QA suites pass (`EXIT=0`).
+
+---
+
+## Historical Log (Prior Phases)
+
 - **Phạm vi phiên làm việc:** Kiểm định toàn hệ thống TOEIC Dictionary (`v2.96.18`), lập 11 báo cáo kỹ thuật/biên tập trong `docs/reports/`, và chỉ áp dụng các bản vá giao diện/logic an toàn không làm thay đổi dữ liệu học tập (`data/**`).
 - **Pre-fix `SOURCE_TREE_SHA256`:** `cc0d41c77ad595ef1669eb90ea07b59b1f05228eaf9920cecf6dee1db0b00528`
 - **Post-fix `SOURCE_TREE_SHA256`:** `b6e75c40d6d99c1a121e4c9957bd0b6ab89ef95cf7a9f927f9fd8a2e67a3c709`

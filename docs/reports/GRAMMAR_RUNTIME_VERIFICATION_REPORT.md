@@ -1,3 +1,5 @@
+> **STATUS: SUPERSEDED (2026-12-18)** — `GRAM-001` (slash-separated groups, correlative quote guards, Vietnamese verb lookahead, `dedupeLetterLines`) and `toeic-part5-inv-cond-q1` (`If`→`Unless` + draft note removal) have been fixed and verified across 4,669 shuffle checks. See `docs/PROJECT_STATUS.md` and `docs/reports/AUDIT_REGISTER.md`.
+
 # GRAMMAR RUNTIME VERIFICATION REPORT
 
 - **Repository:** `vuphuc1996/Toeic` (Branch target: `candidate`)

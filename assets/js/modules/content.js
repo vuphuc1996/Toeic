@@ -4,7 +4,7 @@ import {icon} from '../ui/icons.js';
 import {esc} from '../ui/util.js';
 import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
-import {grammarLessons,listeningLibrary,readingLibraryActive,irregularVerbs,speakingBank,writingPrompts,placementDiagnostic,loadJSON} from '../data/loader.js';
+import {grammarLessons,listeningLibrary,readingLibraryActive,irregularVerbs,speakingBank,writingPrompts,placementDiagnostic,alphabetSounds,foundationListening,foundationReading,loadJSON} from '../data/loader.js';
 import {writeProgress,stats} from '../data/progress.js';
 import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel,isValidPerm,randomPerm} from './shared.js';
 import {buddyEvent} from '../ui/buddy.js';
@@ -124,10 +124,10 @@ function lessonStatus(doneMap, scoreMap, id, partialMap=null){
 }
 
 /* ================= Roadmap — learning-path + PRE-A1 Foundation + Placement Diagnostic ================= */
-const R={tab:'tracks',level:'Tất cả',tracks:[],sel:null,ans:{},found:{sub:'alpha',idx:0,ans:{}},diag:null,diagAns:{},diagDone:false,ready:false,err:null};
+const R={tab:'tracks',level:'Tất cả',tracks:[],sel:null,ans:{},found:{sub:'alpha',idx:0,ans:{},showScript:{},alpha:[],listening:[],reading:[],err:''},diag:null,diagAns:{},diagDone:false,ready:false,err:null};
 export async function roadmapLoad(){
   const tok=nextToken('roadmap');
-  R.ready=false;R.err=null;
+  R.ready=false;R.err=null;R.found.err='';
   try{
     const files=['pre-a1-a1.json','b1-c1.json'];
     const tracks=[];
@@ -135,8 +135,21 @@ export async function roadmapLoad(){
     if(!isLatestToken('roadmap',tok))return;
     R.tracks=tracks;
     if(!R.diag){try{const d=await placementDiagnostic();if(!isLatestToken('roadmap',tok))return;R.diag=d}catch{}}
+    const [alphaRes,fLisRes,fReadRes]=await Promise.allSettled([
+      R.found.alpha.length?Promise.resolve({letters:R.found.alpha}):alphabetSounds(),
+      R.found.listening.length?Promise.resolve({clips:R.found.listening}):foundationListening(),
+      R.found.reading.length?Promise.resolve({passages:R.found.reading}):foundationReading()
+    ]);
+    if(!isLatestToken('roadmap',tok))return;
+    if(alphaRes.status==='fulfilled')R.found.alpha=Array.isArray(alphaRes.value?.letters)?alphaRes.value.letters:[];
+    if(fLisRes.status==='fulfilled')R.found.listening=Array.isArray(fLisRes.value?.clips)?fLisRes.value.clips:[];
+    if(fReadRes.status==='fulfilled')R.found.reading=Array.isArray(fReadRes.value?.passages)?fReadRes.value.passages:[];
+    if(!R.found.alpha.length&&!R.found.listening.length&&!R.found.reading.length){
+      R.found.err='Chưa tải được dữ liệu Nền tảng PRE-A1. Hãy kiểm tra kết nối mạng và thử lại.';
+    }
     if(ctx.progress?.roadmapAns)R.ans={...ctx.progress.roadmapAns};
     if(ctx.progress?.roadmapSel)R.sel=ctx.progress.roadmapSel;
+    if(ctx.progress?.foundationAns&&typeof ctx.progress.foundationAns==='object')R.found.ans={...ctx.progress.foundationAns};
     if(ctx.progress?.placement){
       R.diagAns={...(ctx.progress.placement.ans||{})};
       R.diagDone=!!ctx.progress.placement.done;
@@ -167,9 +180,7 @@ reg('roadmap',{title:'Lộ trình học',render:()=>{
       </div>`;
     }
   }else if(R.tab==='found'){
-    body=`<div class="card stack"><h3>Nền tảng PRE-A1</h3><p class="mut sm">Luyện bảng chữ cái, âm cơ bản và làm quen câu ngắn.</p>
-    ${chips('Phần nền tảng',['alpha','listening','reading'],R.found.sub,'fsub')}
-    <p class="sm mut">Mục đang chọn: <b>${esc(R.found.sub)}</b> · Hãy kết hợp Từ điển và Nghe hiểu Part 1 để luyện phát âm chuẩn.</p></div>`;
+    body=renderFoundationTab();
   }else{
     const ts=R.tracks.filter(t=>R.level==='Tất cả'||t.lessons.some(l=>l.level===R.level));
     const allLessons=R.tracks.flatMap(t=>t.lessons||[]);
@@ -253,9 +264,102 @@ export async function roadmapAns(arg){
   }
   redraw();
 }
-export function foundSub(v){R.found.sub=v;R.found.idx=0;redraw()}
-export function foundNav(d){R.found.idx=Math.max(0,R.found.idx+Number(d||0));redraw()}
-export function foundAns(v){R.found.ans[R.found.idx]=v;redraw()}
+function renderFoundationTab(){
+  const sub=R.found.sub||'alpha';
+  const navBar=(len,label)=>`<div class="row sp lesson-nav-bar"><button class="btn" data-act="fnav" data-arg="-1" ${R.found.idx?'':'disabled'}>← ${esc(label)} trước</button><span class="sm mut">${Math.min(R.found.idx+1,len)} / ${len}</span><button class="btn" data-act="fnav" data-arg="1" ${R.found.idx<len-1?'':'disabled'}>${esc(label)} sau →</button></div>`;
+  const renderQs=(qs,prefix)=>{
+    if(!qs.length)return '';
+    return `<div class="stack" style="gap:8px">${qs.map((q,qi)=>{
+      const key=`${prefix}:${q.id||qi}`;
+      const picked=R.found.ans[key];
+      const answered=picked!==undefined;
+      return `<div class="card tint stack" style="gap:6px"><b class="sm">${qi+1}. ${esc(q.prompt||q.question||'')}</b><div class="chips wrap-chips">${(q.choices||[]).map((ch,ci)=>`<button class="chip ${answered?(ci===q.answerIndex?'ok':(picked===ci?'bad':'')):''}" data-act="fans" data-arg="${esc(key)}|${ci}" aria-pressed="${picked===ci}">${'ABCD'[ci]||ci+1}. ${esc(ch)}</button>`).join('')}</div>${answered&&q.rationale?`<small class="mut wrap">${esc(q.rationale)}</small>`:''}</div>`;
+    }).join('')}</div>`;
+  };
+  let content='';
+  if(R.found.err&&!R.found.alpha.length&&!R.found.listening.length&&!R.found.reading.length){
+    content=badData('Chưa tải được dữ liệu Nền tảng PRE-A1.',R.found.err);
+  }else if(sub==='alpha'){
+    const list=R.found.alpha||[];
+    if(!list.length)content=empty('Chưa có dữ liệu bảng chữ cái','Hãy kết nối mạng để tải alphabet-sounds.json.');
+    else{
+      const idx=Math.min(Math.max(0,R.found.idx),list.length-1);
+      const item=list[idx];
+      content=`${navBar(list.length,'Chữ')}
+      <div class="card tint stack">
+        <div class="row sp">
+          <div><span style="font-size:2rem;font-weight:800">${esc(item.letter)} ${esc(item.lowercase||'')}</span> <span class="badge">${esc(item.letterNameIpa||'')}</span></div>
+          <button class="btn sm" data-act="speak" data-arg="${esc(item.letter+'. '+item.exampleWord)}">${icon('lis',16,'currentColor')} Nghe chữ &amp; từ mẫu</button>
+        </div>
+        <div class="sm"><b>Âm tiêu biểu:</b> <code>${esc(item.focusSound||'')}</code> · <b>Từ mẫu:</b> <b>${esc(item.exampleWord||'')}</b> ${esc(item.exampleIpa||'')} — ${esc(item.exampleMeaning||'')}</div>
+        ${item.note?`<p class="sm mut wrap">${esc(item.note)}</p>`:''}
+        ${item.tip?`<p class="sm wrap"><b>Mẹo:</b> ${esc(item.tip)}</p>`:''}
+      </div>
+      <div class="chips wrap-chips">${list.map((x,i)=>`<button class="chip ${i===idx?'done':''}" data-act="fnav" data-arg="set:${i}" aria-pressed="${i===idx}">${esc(x.letter)}</button>`).join('')}</div>`;
+    }
+  }else if(sub==='listening'){
+    const list=R.found.listening||[];
+    if(!list.length)content=empty('Chưa có bài nghe nền tảng','Hãy kết nối mạng để tải foundation-listening.json.');
+    else{
+      const idx=Math.min(Math.max(0,R.found.idx),list.length-1);
+      const item=list[idx];
+      const qs=Array.isArray(item.questions)?item.questions:[];
+      const allAnswered=qs.length>0&&qs.every((q,qi)=>R.found.ans[`fl:${item.id||idx}:${q.id||qi}`]!==undefined);
+      content=`${navBar(list.length,'Bài')}
+      <div class="card tint stack">
+        <div class="row sp"><h4 class="wrap">${esc(item.title||item.id)}</h4><span class="badge">${esc(item.level||'PRE-A1')}</span></div>
+        <div class="row"><button class="btn p sm" data-act="speak" data-arg="${esc(item.script||'')}">${icon('lis',16,'currentColor')} Nghe đoạn ngắn (TTS)</button></div>
+        <details ${allAnswered?'open':''}><summary class="btn sm" style="display:inline-flex">Xem văn bản (script)</summary><p class="sm wrap" style="margin-top:8px;line-height:1.6">${esc(item.script||'')}</p></details>
+      </div>
+      ${renderQs(qs,`fl:${item.id||idx}`)}`;
+    }
+  }else{
+    const list=R.found.reading||[];
+    if(!list.length)content=empty('Chưa có bài đọc nền tảng','Hãy kết nối mạng để tải foundation-reading.json.');
+    else{
+      const idx=Math.min(Math.max(0,R.found.idx),list.length-1);
+      const item=list[idx];
+      const qs=Array.isArray(item.questions)?item.questions:[];
+      content=`${navBar(list.length,'Bài')}
+      <div class="card tint stack">
+        <div class="row sp"><h4 class="wrap">${esc(item.title||item.id)}</h4><span class="badge">${esc(item.level||'PRE-A1')}</span></div>
+        <p class="sm wrap" style="white-space:pre-line;line-height:1.65">${esc(item.text||'')}</p>
+        ${(item.tips||[]).length?`<ul class="report-list mut">${item.tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}
+      </div>
+      ${renderQs(qs,`fr:${item.id||idx}`)}`;
+    }
+  }
+  const subLabel=sub==='listening'?'Nghe ngắn (36 bài)':sub==='reading'?'Đọc ngắn (23 bài)':'Bảng chữ cái (26 chữ)';
+  return `<div class="card stack"><h3>Nền tảng PRE-A1</h3><p class="mut sm">Luyện bảng chữ cái, âm cơ bản, nghe ngắn và đọc ngắn trực tiếp từ dữ liệu foundation (tự luyện, chưa áp dụng ngưỡng chứng nhận CEFR/ETS).</p>${chips('Phần nền tảng',['Bảng chữ cái (26 chữ)','Nghe ngắn (36 bài)','Đọc ngắn (23 bài)'],subLabel,'fsub')}${content}</div>`;
+}
+export function foundSub(v){
+  const s=String(v||'').toLowerCase();
+  R.found.sub=(s.includes('nghe')||s==='listening')?'listening':(s.includes('đọc')||s==='reading')?'reading':'alpha';
+  R.found.idx=0;
+  redraw();
+}
+export function foundNav(d){
+  const str=String(d??'');
+  const len=R.found.sub==='listening'?R.found.listening.length:R.found.sub==='reading'?R.found.reading.length:R.found.alpha.length;
+  if(str.startsWith('set:'))R.found.idx=Math.min(Math.max(0,Number(str.slice(4))||0),Math.max(0,len-1));
+  else R.found.idx=Math.min(Math.max(0,R.found.idx+Number(d||0)),Math.max(0,len-1));
+  redraw();
+}
+export function foundAns(v){
+  const raw=String(v||'');
+  const sep=raw.lastIndexOf('|');
+  if(sep>0){
+    const key=raw.slice(0,sep),ci=Number(raw.slice(sep+1));
+    if(key&&Number.isFinite(ci)){
+      R.found.ans[key]=ci;
+      ctx.progress.foundationAns={...R.found.ans};
+      writeProgress(ctx.progress).catch(()=>{});
+    }
+  }else{
+    R.found.ans[R.found.idx]=v;
+  }
+  redraw();
+}
 function savePlacement(){
   const qs=R.diag?.questions||[];
   const score=qs.filter((q,i)=>R.diagAns[i]===q.answerIndex).length;
@@ -413,20 +517,16 @@ function renderGrammarQuiz(l){
     const gRule=String(q.grammarRule||'').trim();
     const qTip=String(q.tip||'').trim();
     const hasExp=!!(ansExp||(choiceExps&&choiceExps.some(Boolean))||gRule||qTip);
-    const choiceLinesHtml=(answered&&choiceExps)?`<div class="stack" style="gap:4px;margin-top:6px">${perm.map((oi,di)=>{
-      const ltr='ABCD'[di]||String(di+1);
-      const isRightOpt=oi===q.answerIndex,isPickedOpt=picked===oi;
-      const tag=isRightOpt?'<span class="hl-ok">✓ Đúng</span>':(isPickedOpt?'<span class="hl-cue">✕ Bạn chọn</span>':'<span class="mut">Loại</span>');
-      const ce=String(choiceExps[oi]||'').trim();
-      return `<div class="exp-line"><b>${ltr}. ${esc(ch[oi])}</b> · ${tag}${ce?`<div class="sm mut" style="margin-top:2px">${hlText(ce)}</div>`:''}</div>`;
-    }).join('')}</div>`:'';
+    const expBlockHtml=(answered&&hasExp)
+      ?formatExplanationHtml(q,{perm,userChoice:picked,hlFn:hlText,includeTip:true,dedupeLetterLines:true})
+      :'';
     return `<div class="card tint stack" data-gram-q="${qi}" style="gap:8px">
       <div class="row sp" style="align-items:flex-start"><b class="sm grow wrap">Câu ${qi+1}: ${esc(stem)}</b>${answered?`<span class="badge ${isOk?'badge-ok':'badge-err'}">${isOk?'✓ Đúng':'✕ Sai'}</span>`:''}</div>
       <div class="chips wrap-chips">${perm.map((oi,di)=>{
         const cls=answered?(oi===q.answerIndex?'ok':(picked===oi?'bad':'')):'';
         return `<button class="chip ${cls}" data-act="gans" data-arg="${esc(l.id)}:${qi}:${oi}" ${answered?'disabled':''} aria-pressed="${picked===oi}">${'ABCD'[di]||di+1}. ${esc(ch[oi])}</button>`;
       }).join('')}</div>
-      ${answered&&hasExp?`<div class="sm mut wrap" data-gram-exp="${qi}" style="line-height:1.55;border-top:1px solid #d5e2f9;padding-top:6px">${ansExp?`<div><b style="color:var(--ink)">Giải thích:</b> ${hlText(ansExp)}</div>`:''}${choiceLinesHtml}${gRule?`<div style="margin-top:4px"><b style="color:var(--navy)">Cấu trúc:</b> <code>${esc(gRule)}</code></div>`:''}${qTip?`<div style="margin-top:4px"><b style="color:var(--navy)">Mẹo nhanh:</b> ${esc(qTip)}</div>`:''}</div>`:''}
+      ${answered&&hasExp?`<div class="sm mut wrap" data-gram-exp="${qi}" style="line-height:1.55;border-top:1px solid #d5e2f9;padding-top:6px">${expBlockHtml}</div>`:''}
     </div>`;
   }).join('')}</div>`;
 }
@@ -804,6 +904,37 @@ export const listeningStop=()=>stopListeningAudio();
 
 /* ================= Reading — 149 active passages (Parts 6-7 + active) ================= */
 const RD={part:'Part 6',todo:'Tất cả',idx:0,qi:0,answered:{},confirmed:false,viewTab:'passage',items:null,ready:false,err:null};
+const READING_PARTS=['Part 6','Part 7'];
+function readingSessionObj(create=false){
+  let s=getSession('reading');
+  if(!s&&!create)return null;
+  if(!s||typeof s!=='object')s={state:states.ACTIVE,part:RD.part,todo:RD.todo,idx:RD.idx,qi:RD.qi,viewTab:RD.viewTab,answeredByItem:{},confirmedByItem:{}};
+  if(!s.answeredByItem||typeof s.answeredByItem!=='object'||Array.isArray(s.answeredByItem))s.answeredByItem={};
+  if(!s.confirmedByItem||typeof s.confirmedByItem!=='object'||Array.isArray(s.confirmedByItem))s.confirmedByItem={};
+  return s;
+}
+function syncReadingSession(extra={}){
+  const curIt=currentReading();
+  const s=readingSessionObj(true);
+  s.part=RD.part;s.todo=RD.todo;s.idx=RD.idx;s.qi=RD.qi;s.viewTab=RD.viewTab;
+  if(curIt?.id){
+    s.itemId=curIt.id;
+    if(Object.keys(RD.answered||{}).length)s.answeredByItem[curIt.id]={...RD.answered};
+    else delete s.answeredByItem[curIt.id];
+    if(RD.confirmed)s.confirmedByItem[curIt.id]=true;
+    else delete s.confirmedByItem[curIt.id];
+  }
+  Object.assign(s,extra);
+  setSession('reading',s);
+  return s;
+}
+function restoreReadingItemFromSession(it){
+  const s=readingSessionObj(false);
+  if(!it||!s){RD.answered={};RD.confirmed=false;return}
+  const rawAns=s.answeredByItem?.[it.id];
+  RD.answered=(rawAns&&typeof rawAns==='object'&&!Array.isArray(rawAns))?{...rawAns}:{};
+  RD.confirmed=!!s.confirmedByItem?.[it.id];
+}
 export async function readingLoad(){
   const tok=nextToken('reading');
   RD.ready=false;RD.err=null;
@@ -811,6 +942,21 @@ export async function readingLoad(){
     const raw=await readingLibraryActive();
     if(!isLatestToken('reading',tok))return;
     RD.items=raw.filter(x=>x?.editorialStatus!=='reserve-pending-independent-review');
+    const s=readingSessionObj(false);
+    if(s){
+      if(READING_PARTS.includes(s.part))RD.part=s.part;
+      if(['Tất cả','Chưa làm'].includes(s.todo))RD.todo=s.todo;
+      if(s.viewTab==='passage'||s.viewTab==='questions')RD.viewTab=s.viewTab;
+      const items=readingFiltered();
+      let foundIdx=s.itemId?items.findIndex(x=>x.id===s.itemId):-1;
+      if(foundIdx<0&&typeof s.idx==='number'&&Number.isFinite(s.idx))foundIdx=Math.min(Math.max(0,s.idx),Math.max(0,items.length-1));
+      RD.idx=Math.max(0,foundIdx);
+      const curIt=items[RD.idx];
+      if(curIt){
+        RD.qi=Math.min(Math.max(0,Number(s.qi||0)),Math.max(0,(curIt.questions?.length||1)-1));
+        restoreReadingItemFromSession(curIt);
+      }
+    }
     RD.ready=true;
   }catch(e){
     if(!isLatestToken('reading',tok))return;
@@ -882,16 +1028,17 @@ function syncPart6Blanks(it){
     btn.setAttribute('aria-pressed',String(active));
   });
 }
-export const readingTodo=v=>{stopSpeak();RD.todo=v;RD.idx=0;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
-export const readingPart=v=>{stopSpeak();RD.part=v;RD.idx=0;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
-export const readingJump=i=>{stopSpeak();RD.idx=Math.max(0,+i||0);RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
-export const readingNav=d=>{stopSpeak();RD.idx+=d;RD.qi=0;RD.answered={};RD.confirmed=false;redraw()};
-export const readingAns=a=>{RD.answered[RD.qi]=+a;const el=ctx.view?.querySelector('#rd-q');const it=currentReading();if(el&&it&&ctx.cur==='reading'){el.outerHTML=readingQ(it);syncPart6Blanks(it);ctx.view?.querySelector(`[data-act="rdans"][data-arg="${CSS.escape(String(a))}"]`)?.focus?.({preventScroll:true});return}redraw()};
+export const readingTodo=v=>{stopSpeak();RD.todo=v;RD.idx=0;RD.qi=0;restoreReadingItemFromSession(currentReading());syncReadingSession({state:states.ACTIVE});redraw()};
+export const readingPart=v=>{stopSpeak();RD.part=v;RD.idx=0;RD.qi=0;restoreReadingItemFromSession(currentReading());syncReadingSession({state:states.ACTIVE});redraw()};
+export const readingJump=i=>{stopSpeak();const items=readingFiltered();RD.idx=Math.min(Math.max(0,+i||0),Math.max(0,items.length-1));RD.qi=0;restoreReadingItemFromSession(currentReading());syncReadingSession({state:states.ACTIVE});redraw()};
+export const readingNav=d=>{stopSpeak();const items=readingFiltered();RD.idx=Math.min(Math.max(0,RD.idx+d),Math.max(0,items.length-1));RD.qi=0;restoreReadingItemFromSession(currentReading());syncReadingSession({state:states.ACTIVE});redraw()};
+export const readingAns=a=>{RD.answered[RD.qi]=+a;syncReadingSession({state:states.ACTIVE});const el=ctx.view?.querySelector('#rd-q');const it=currentReading();if(el&&it&&ctx.cur==='reading'){el.outerHTML=readingQ(it);syncPart6Blanks(it);ctx.view?.querySelector(`[data-act="rdans"][data-arg="${CSS.escape(String(a))}"]`)?.focus?.({preventScroll:true});return}redraw()};
 export const readingNextQi=()=>{const qs=currentReading()?.questions||[];if(RD.qi<qs.length-1)readingQi(RD.qi+1)};
 export const readingQi=(i,btn)=>{
   RD.qi=+i;
+  syncReadingSession();
   if(btn?.dataset?.from==='passage'&&typeof matchMedia==='function'&&matchMedia('(max-width: 899.98px)').matches){
-    RD.viewTab='questions';redraw();return;
+    RD.viewTab='questions';syncReadingSession();redraw();return;
   }
   const el=ctx.view?.querySelector('#rd-q');const it=currentReading();
   if(el&&it&&ctx.cur==='reading'){
@@ -903,7 +1050,7 @@ export const readingQi=(i,btn)=>{
   }
   redraw();
 };
-export const readingTab=v=>{RD.viewTab=v.includes('Câu hỏi')?'questions':'passage';redraw()};
+export const readingTab=v=>{RD.viewTab=v.includes('Câu hỏi')?'questions':'passage';syncReadingSession();redraw()};
 export async function readingConfirm(targetEl=null){
   const it=currentReading();if(!it)return;
   const qs=it.questions||[],ansCount=qs.filter((_,i)=>RD.answered[i]!==undefined).length;
@@ -918,6 +1065,7 @@ export async function readingConfirm(targetEl=null){
     lockSelector:'[data-act=rdconfirm]',
     fn:async()=>{
       RD.confirmed=true;
+      syncReadingSession({state:states.COMPLETED});
       ctx.progress.readingDone=ctx.progress.readingDone||{};
       ctx.progress.readingDone[it.id]=Date.now();
       ctx.progress.readingScore=ctx.progress.readingScore||{};
@@ -958,13 +1106,20 @@ export function readingSpeakChoice(i){const t=currentReading()?.questions?.[RD.q
 export function readingSpeakExplanation(){readingReadOne(currentReading()?.questions?.[RD.qi]?.explanation,'vi-VN')}
 
 /* ================= Speaking — 17 IELTS sets from speaking-bank.json + MediaRecorder ================= */
-const SP={rec:null,recording:false,url:null,denied:false,sets:[],part:'Tất cả',idx:0,ready:false};
+const SP={rec:null,recording:false,url:null,denied:false,sets:[],part:'Tất cả',idx:0,ready:false,err:''};
 const SP_PARTS=['Tất cả','Part 1','Part 2','Part 3'];
 const spFiltered=()=>SP.part==='Tất cả'?SP.sets:SP.sets.filter(s=>s.part===SP.part);
 export async function speakingLoad(){
-  if(SP.ready)return;
-  try{SP.sets=await speakingBank()}catch{SP.sets=[]}
-  SP.ready=true;
+  if(SP.ready&&SP.sets.length)return;
+  SP.err='';
+  try{
+    SP.sets=await speakingBank();
+    SP.ready=true;
+  }catch(e){
+    SP.sets=[];
+    SP.ready=false;
+    SP.err=String(e?.message||e||'Không tải được kho đề Speaking.');
+  }
 }
 export function speakingPart(v){SP.part=SP_PARTS.includes(v)?v:'Tất cả';SP.idx=0;redraw()}
 export function speakingSelect(i){const list=spFiltered();SP.idx=Math.min(Math.max(0,+i||0),Math.max(0,list.length-1));redraw()}
@@ -988,6 +1143,7 @@ function renderSpeakingCard(cur){
   </article>`;
 }
 reg('speaking',{title:'Luyện Nói',render:()=>{
+  if(SP.err)return `${head('Luyện Nói','Kho IELTS Speaking bổ trợ tự luyện · đọc to và ghi âm nghe lại trên thiết bị.')}${badData('Không tải được kho đề Speaking.',SP.err)}`;
   const canRec=typeof MediaRecorder!=='undefined';
   const list=spFiltered();
   if(SP.idx>=list.length)SP.idx=0;
@@ -1008,13 +1164,16 @@ reg('speaking',{title:'Luyện Nói',render:()=>{
 export async function speakingStart(){
   if(typeof MediaRecorder==='undefined')return;
   try{
+    const capturedIdx=SP.idx;
+    const capturedId=spFiltered()[capturedIdx]?.id||('sp-'+capturedIdx);
     const stream=await navigator.mediaDevices.getUserMedia({audio:true});
     SP.denied=false;SP.recording=true;
     const chunks=[];
-    SP.rec=new MediaRecorder(stream);
-    SP.rec.ondataavailable=e=>chunks.push(e.data);
-    SP.rec.onstop=async()=>{stream.getTracks().forEach(t=>t.stop());const blob=new Blob(chunks,{type:SP.rec.mimeType||'audio/webm'});if(SP.url)URL.revokeObjectURL(SP.url);SP.url=URL.createObjectURL(blob);SP.recording=false;const cur=spFiltered()[SP.idx];ctx.progress.speakingDone=ctx.progress.speakingDone||{};ctx.progress.speakingDone[cur?.id||('sp-'+SP.idx)]=Date.now();await writeProgress(ctx.progress);ctx.stats=stats(ctx.progress);redraw()};
-    SP.rec.start();redraw();
+    const rec=new MediaRecorder(stream);
+    SP.rec=rec;
+    rec.ondataavailable=e=>chunks.push(e.data);
+    rec.onstop=async()=>{stream.getTracks().forEach(t=>t.stop());const blob=new Blob(chunks,{type:rec.mimeType||'audio/webm'});if(SP.url)URL.revokeObjectURL(SP.url);SP.url=URL.createObjectURL(blob);SP.recording=false;ctx.progress.speakingDone=ctx.progress.speakingDone||{};ctx.progress.speakingDone[capturedId]=Date.now();await writeProgress(ctx.progress);ctx.stats=stats(ctx.progress);redraw()};
+    rec.start();redraw();
   }catch(e){SP.denied=true;SP.recording=false;toast({type:'error',title:'Không ghi được âm thanh',msg:'Quyền microphone bị từ chối hoặc không khả dụng.'});redraw()}
 }
 export function speakingStop(){SP.rec?.state==='recording'&&SP.rec.stop()}
@@ -1027,7 +1186,7 @@ const BASE_PROMPTS=[
   {id:'wr-memo',cat:'TOEIC Writing',badge:'TOEIC Writing',title:'Thông báo nội bộ',min:40,placeholder:'To all staff, Please be informed that…'}
 ];
 const WR_CATS=['Tất cả','TOEIC Writing','IELTS Task 1','IELTS Task 2'];
-const WR={cat:'Tất cả',sel:0,txt:'',savedAt:null,ph:'edit',prompts:BASE_PROMPTS,ready:false};
+const WR={cat:'Tất cả',sel:0,txt:'',savedAt:null,ph:'edit',prompts:BASE_PROMPTS,ready:false,err:''};
 function mapWritingPrompt(x,i){
   const t=String(x.task||'');
   const isT1=/^task\s*1/i.test(t),isT2=/^task\s*2/i.test(t);
@@ -1052,12 +1211,16 @@ function mapWritingPrompt(x,i){
 }
 const wrFiltered=()=>WR.cat==='Tất cả'?WR.prompts:WR.prompts.filter(p=>p.cat===WR.cat);
 export async function writingLoad(){
-  if(WR.ready)return;
+  if(WR.ready&&WR.prompts.length>BASE_PROMPTS.length)return;
+  WR.err='';
   try{
     const extra=await writingPrompts();
     WR.prompts=[...BASE_PROMPTS,...extra.map(mapWritingPrompt)];
-  }catch{}
-  WR.ready=true;
+    WR.ready=true;
+  }catch(e){
+    WR.ready=false;
+    WR.err=String(e?.message||e||'Không tải được kho đề Writing bổ sung.');
+  }
 }
 reg('writing',{title:'Viết',render:()=>{
   const list=wrFiltered();
@@ -1068,6 +1231,7 @@ reg('writing',{title:'Viết',render:()=>{
   const hasGuide=(p.outline?.length||p.keyVocabulary?.length||p.modelEssay||p.tips?.length);
   return `${head('Viết câu và email ngắn','Tự luyện viết câu, email TOEIC và bài luận IELTS bổ trợ. Nháp lưu cục bộ trên thiết bị.')}
   <div class="stack">
+  ${WR.err?`<div class="card warn sm">Chưa tải được kho đề Writing mở rộng (${esc(WR.err)}). Bạn vẫn có thể luyện 3 đề cơ bản bên dưới hoặc thử tải lại.</div>`:''}
   ${chips('Loại đề viết',WR_CATS,WR.cat,'wcat')}
   <div class="row sp lesson-nav-bar"><button class="btn" data-act="wprev" ${WR.sel?'':'disabled'}>← Đề trước</button><select class="field lesson-jump" data-ch="wsel" aria-label="Chọn đề luyện viết">${list.map((x,i)=>`<option value="${i}" ${i===WR.sel?'selected':''}>${i+1}. ${esc(x.title).slice(0,52)}</option>`).join('')}</select><button class="btn" data-act="wnext" ${WR.sel<list.length-1?'':'disabled'}>Đề sau →</button></div>
   <div class="card stack">
@@ -1088,9 +1252,28 @@ reg('writing',{title:'Viết',render:()=>{
     ${WR.savedAt?`<span class="sm mut">Đã lưu lúc ${esc(WR.savedAt)}</span>`:''}
   </div></div>`;
 }});
-export const writingCategory=v=>{WR.cat=WR_CATS.includes(v)?v:'Tất cả';WR.sel=0;WR.txt='';WR.savedAt=null;WR.ph='edit';redraw()};
-export const writingSelect=i=>{const list=wrFiltered();WR.sel=Math.min(Math.max(0,+i||0),Math.max(0,list.length-1));WR.txt='';WR.savedAt=null;WR.ph='edit';redraw()};
-export const writingNav=d=>{const list=wrFiltered();WR.sel=Math.min(Math.max(0,WR.sel+Number(d||0)),Math.max(0,list.length-1));WR.txt='';WR.savedAt=null;WR.ph='edit';redraw()};
+async function confirmDiscardWritingDraft(){
+  if(!writingDirty())return true;
+  const res=await modal({
+    title:'Chưa lưu nháp bài viết',
+    html:'<p>Bạn có nội dung chưa lưu. Lưu nháp trước khi chuyển đề hay bỏ qua thay đổi?</p>',
+    actions:[{t:'Ở lại',v:'cancel'},{t:'Bỏ qua',v:'discard',k:'d'},{t:'Lưu & Chuyển',v:'save',k:'p'}]
+  });
+  if(res==='save'){writingSave();return true}
+  return res==='discard';
+}
+export async function writingCategory(v){
+  if(!await confirmDiscardWritingDraft()){redraw();return}
+  WR.cat=WR_CATS.includes(v)?v:'Tất cả';WR.sel=0;WR.txt='';WR.savedAt=null;WR.ph='edit';redraw();
+}
+export async function writingSelect(i){
+  if(!await confirmDiscardWritingDraft()){redraw();return}
+  const list=wrFiltered();WR.sel=Math.min(Math.max(0,+i||0),Math.max(0,list.length-1));WR.txt='';WR.savedAt=null;WR.ph='edit';redraw();
+}
+export async function writingNav(d){
+  if(!await confirmDiscardWritingDraft()){redraw();return}
+  const list=wrFiltered();WR.sel=Math.min(Math.max(0,WR.sel+Number(d||0)),Math.max(0,list.length-1));WR.txt='';WR.savedAt=null;WR.ph='edit';redraw();
+}
 export const writingInput=v=>{
   WR.txt=String(v??'');WR.savedAt=null;WR.ph='edit';
   const words=WR.txt.trim()?WR.txt.trim().split(/\s+/).length:0;

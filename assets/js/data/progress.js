@@ -1,11 +1,11 @@
 // Learner progress: per-word SRS records, daily activity, sessions. Stored in IndexedDB (workspace store).
 import {idb} from './store.js';
-import {manifest,letterList,letterWords} from './loader.js';
+import {manifest,letterList,letterWords,onDataCacheReset} from './loader.js';
 export const PKEY='tw.progress.v1';
 const DAY=86400000;
 // Leitner-style boxes (box 0 = new/again, 6 = mastered); intervals in days.
 const BOX_DAYS=[0,1,3,7,14,30,60];
-export const emptyProgress=()=>({words:{},days:{},totals:{sessions:0,wordsSeen:0,reviews:0},grammar:{},grammarScore:{},grammarPartial:{},listeningDone:{},listeningScore:{},readingDone:{},readingScore:{},roadmap:{},roadmapScore:{},roadmapAns:{},roadmapSel:null,speakingDone:{},p5Wrong:{},mockWrong:{},mockHistory:[],mockTests:[],placement:null});
+export const emptyProgress=()=>({words:{},days:{},totals:{sessions:0,wordsSeen:0,reviews:0},grammar:{},grammarScore:{},grammarPartial:{},listeningDone:{},listeningScore:{},readingDone:{},readingScore:{},roadmap:{},roadmapScore:{},roadmapAns:{},roadmapSel:null,foundationAns:{},speakingDone:{},p5Wrong:{},mockWrong:{},mockHistory:[],mockTests:[],placement:null});
 function normalizeProgress(p){
   if(!p||typeof p!=='object'||Array.isArray(p))return emptyProgress();
   return {
@@ -19,6 +19,7 @@ function normalizeProgress(p){
     roadmapScore:p.roadmapScore&&typeof p.roadmapScore==='object'?p.roadmapScore:{},
     roadmapAns:p.roadmapAns&&typeof p.roadmapAns==='object'?p.roadmapAns:{},
     roadmapSel:typeof p.roadmapSel==='string'?p.roadmapSel:null,
+    foundationAns:p.foundationAns&&typeof p.foundationAns==='object'&&!Array.isArray(p.foundationAns)?p.foundationAns:{},
     speakingDone:p.speakingDone&&typeof p.speakingDone==='object'?p.speakingDone:{},
     listeningDone:p.listeningDone&&typeof p.listeningDone==='object'?p.listeningDone:{},
     listeningScore:p.listeningScore&&typeof p.listeningScore==='object'?p.listeningScore:{},
@@ -161,6 +162,7 @@ export function stats(p){
 }
 // --- Flashcards / Review word pools ---
 let letterIndex=null;
+onDataCacheReset(()=>{letterIndex=null});
 async function ensureIndex(){
   if(letterIndex)return letterIndex;
   const m=await manifest();

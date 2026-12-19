@@ -1,10 +1,10 @@
 {
   "scripts": {
-    "dev": "node server.mjs",
+    "dev": "PORT=3000 node server.mjs",
     "start": "node server.mjs",
     "build": "node --check server.mjs && find assets/js sw.js -name '*.js' -print0 | xargs -0 -n1 node --check",
     "lint": "node --check server.mjs && find assets/js sw.js -name '*.js' -print0 | xargs -0 -n1 node --check",
-    "qa": "node qa/run_qa.mjs && node qa/test_p0.mjs && node qa/test_p1a.mjs && node qa/test_p1b.mjs && node qa/test_finalization.mjs && node qa/test_quality_corrections.mjs && node qa/test_master_task.mjs && node qa/test_flashcard_learning_flow.mjs && node qa/test_srs_classification.mjs && node qa/test_global_loading_and_interaction_lock.mjs && node qa/test_hardening_phase.mjs"
+    "qa": "node qa/run_qa.mjs && node qa/test_grammar_shuffle_explanations.mjs && node qa/test_data_cache_update.mjs && node qa/test_storage_integrity.mjs && node qa/test_p0.mjs && node qa/test_p1a.mjs && node qa/test_p1b.mjs && node qa/test_finalization.mjs && node qa/test_quality_corrections.mjs && node qa/test_master_task.mjs && node qa/test_flashcard_learning_flow.mjs && node qa/test_srs_classification.mjs && node qa/test_global_loading_and_interaction_lock.mjs && node qa/test_hardening_phase.mjs"
   },
   "dependencies": {
     "playwright": "^1.66.0"

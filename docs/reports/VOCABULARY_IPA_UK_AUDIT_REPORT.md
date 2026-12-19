@@ -1,3 +1,5 @@
+> **STATUS: SUPERSEDED (2026-12-18)** — Historical snapshot retained. Current read-only counts (`2,454` words, `1,830` missing UK IPA, `441` `uk === us` of which `46` match rhotic/US-vowel heuristic and `30` contain coda `/r/`, `3` normalized duplicate groups) are recorded in `docs/reports/AUDIT_REGISTER.md`.
+
 # VOCABULARY IPA UK AUDIT REPORT
 
 - **Primary source:** Cambridge Dictionary (UK/US)

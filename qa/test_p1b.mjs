@@ -94,7 +94,7 @@ async function main() {
         exp: document.querySelector('#gram-quiz [data-gram-exp="0"]')?.textContent || ''
       }));
       assert(q1Check.badge.includes('Đúng') && q1Check.okCnt === 1 && q1Check.badCnt === 0);
-      assert(q1Check.exp.includes(initInfo.qs[0].exp.slice(0, 20)), `Q1 explanation missing: ${q1Check.exp}`);
+      assert(q1Check.exp.includes('C.') && q1Check.exp.includes('reviews') && q1Check.exp.includes('Đáp án đúng'), `Q1 explanation missing or letter not remapped to C: ${q1Check.exp}`);
       results['3_right_feedback_and_exp'] = 'PASS';
 
       // Pick WRONG on Q4 (qi=3) and RIGHT on Q2, Q3, Q5 (qi=1,2,4)
@@ -108,7 +108,7 @@ async function main() {
         exp: document.querySelector('#gram-quiz [data-gram-exp="3"]')?.textContent || ''
       }));
       assert(q4Check.badge.includes('Sai') && q4Check.okCnt === 1 && q4Check.badCnt === 1);
-      assert(q4Check.exp.includes(initInfo.qs[3].exp.slice(0, 20)), `Q4 explanation missing: ${q4Check.exp}`);
+      assert(q4Check.exp.includes('D.') && q4Check.exp.includes('Đáp án đúng') && q4Check.exp.includes('trật tự'), `Q4 explanation missing or letter not remapped to D: ${q4Check.exp}`);
       results['4_wrong_feedback_and_q4_exp'] = 'PASS';
 
       // Answer Q2, Q3, Q5 right and click Đánh dấu đã học -> score must be 4/5
