@@ -135,6 +135,49 @@
       "auditIssues": []
     },
     {
+      "id": "valet-n",
+      "word": "valet",
+      "phonetic": {
+        "us": "/væˈleɪ/",
+        "uk": "/ˈvæl.ɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhân viên đỗ xe hộ (khách sạn/nhà hàng)",
+          "definition_en": "an employee who parks and retrieves guests’ vehicles at a hotel, restaurant, or event venue",
+          "synonyms": [
+            "parking attendant"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HOTEL",
+        "TRANSPORT",
+        "CUSTOMER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Guests attending the gala may use complimentary valet parking at the main entrance.",
+          "vi": "Khách dự tiệc có thể sử dụng dịch vụ đỗ xe hộ miễn phí tại lối vào chính.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "valet parking",
+        "valet service",
+        "valet attendant"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "valid-adj",
       "word": "valid",
       "cefr_level": "B1",
@@ -178,6 +221,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "validate-v",
+      "word": "validate",
+      "phonetic": {
+        "us": "/ˈvælɪdeɪt/",
+        "uk": "/ˈvælɪdeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xác nhận hợp lệ, đóng dấu vé xe",
+          "definition_en": "Check or prove the validity or accuracy of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ask reception to validate your parking pass.",
+          "vi": "Nhờ lễ tân xác nhận thẻ gửi xe của bạn."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Validate + ticket/parking/data.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "validity-n",
@@ -574,6 +646,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "vehement-a",
+      "word": "vehement",
+      "phonetic": {
+        "us": "/ˈviːəmənt/",
+        "uk": "/ˈviːəmənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "mãnh liệt, gay gắt",
+          "definition_en": "Showing strong feeling; forceful."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Residents voiced vehement opposition.",
+          "vi": "Cư dân bày tỏ sự phản đối gay gắt."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Vehemently deny/oppose.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "vehicle-n",
@@ -1055,6 +1156,35 @@
       ]
     },
     {
+      "id": "versatile-a",
+      "word": "versatile",
+      "phonetic": {
+        "us": "/ˈvɜːrsətaɪl/",
+        "uk": "/ˈvɜːrsətaɪl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đa năng, linh hoạt",
+          "definition_en": "Able to adapt or be adapted to many different functions."
+        }
+      ],
+      "examples": [
+        {
+          "en": "This modular desk is highly versatile.",
+          "vi": "Chiếc bàn lắp ghép này cực kỳ đa năng."
+        }
+      ],
+      "topics": [
+        "OFFICE"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Versatile tool/employee.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "version-n",
       "word": "version",
       "cefr_level": "A2",
@@ -1266,6 +1396,64 @@
       ]
     },
     {
+      "id": "vigilant-a",
+      "word": "vigilant",
+      "phonetic": {
+        "us": "/ˈvɪdʒɪlənt/",
+        "uk": "/ˈvɪdʒɪlənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "cảnh giác, thận trọng",
+          "definition_en": "Keeping careful watch for possible danger."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Stay vigilant against phishing emails.",
+          "vi": "Luôn cảnh giác với email lừa đảo."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Remain vigilant.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "vindicate-v",
+      "word": "vindicate",
+      "phonetic": {
+        "us": "/ˈvɪndɪkeɪt/",
+        "uk": "/ˈvɪndɪkeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "minh oan, chứng minh là đúng",
+          "definition_en": "Clear someone of blame or suspicion."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Sales data vindicated her pricing strategy.",
+          "vi": "Số liệu bán hàng chứng minh chiến lược giá của cô ấy đúng."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Vindicate + decision/person.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "visa-n",
       "word": "visa",
       "phonetic": {
@@ -1312,7 +1500,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈvɪz.ɪ.t̬ɚ/"
+        "us": "/ˈvɪz.ɪ.t̬ɚ/",
+        "uk": "/ˈvɪz.ɪ.tər/"
       },
       "senses": [
         {
@@ -1345,9 +1534,7 @@
         "visitor badge"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "voicemail-n",
@@ -1384,6 +1571,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "volatile-a",
+      "word": "volatile",
+      "phonetic": {
+        "us": "/ˈvɒlətaɪl/",
+        "uk": "/ˈvɒlətaɪl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "biến động thất thường (giá/thị trường)",
+          "definition_en": "Liable to change rapidly and unpredictably."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Fuel prices remained volatile all year.",
+          "vi": "Giá nhiên liệu biến động suốt cả năm."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Volatile market/prices.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "volume-n",
@@ -1511,181 +1727,7 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
-    },
-    {
-      "id": "validate-v",
-      "word": "validate",
-      "phonetic": {
-        "us": "/ˈvælɪdeɪt/",
-        "uk": "/ˈvælɪdeɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "xác nhận hợp lệ, đóng dấu vé xe",
-          "definition_en": "Check or prove the validity or accuracy of."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Ask reception to validate your parking pass.",
-          "vi": "Nhờ lễ tân xác nhận thẻ gửi xe của bạn."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Validate + ticket/parking/data.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "vehement-a",
-      "word": "vehement",
-      "phonetic": {
-        "us": "/ˈviːəmənt/",
-        "uk": "/ˈviːəmənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "mãnh liệt, gay gắt",
-          "definition_en": "Showing strong feeling; forceful."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Residents voiced vehement opposition.",
-          "vi": "Cư dân bày tỏ sự phản đối gay gắt."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Vehemently deny/oppose.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "versatile-a",
-      "word": "versatile",
-      "phonetic": {
-        "us": "/ˈvɜːrsətaɪl/",
-        "uk": "/ˈvɜːrsətaɪl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "đa năng, linh hoạt",
-          "definition_en": "Able to adapt or be adapted to many different functions."
-        }
-      ],
-      "examples": [
-        {
-          "en": "This modular desk is highly versatile.",
-          "vi": "Chiếc bàn lắp ghép này cực kỳ đa năng."
-        }
-      ],
-      "topics": [
-        "OFFICE"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Versatile tool/employee.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "vigilant-a",
-      "word": "vigilant",
-      "phonetic": {
-        "us": "/ˈvɪdʒɪlənt/",
-        "uk": "/ˈvɪdʒɪlənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "cảnh giác, thận trọng",
-          "definition_en": "Keeping careful watch for possible danger."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Stay vigilant against phishing emails.",
-          "vi": "Luôn cảnh giác với email lừa đảo."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Remain vigilant.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "vindicate-v",
-      "word": "vindicate",
-      "phonetic": {
-        "us": "/ˈvɪndɪkeɪt/",
-        "uk": "/ˈvɪndɪkeɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "minh oan, chứng minh là đúng",
-          "definition_en": "Clear someone of blame or suspicion."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Sales data vindicated her pricing strategy.",
-          "vi": "Số liệu bán hàng chứng minh chiến lược giá của cô ấy đúng."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Vindicate + decision/person.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "volatile-a",
-      "word": "volatile",
-      "phonetic": {
-        "us": "/ˈvɒlətaɪl/",
-        "uk": "/ˈvɒlətaɪl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "biến động thất thường (giá/thị trường)",
-          "definition_en": "Liable to change rapidly and unpredictably."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Fuel prices remained volatile all year.",
-          "vi": "Giá nhiên liệu biến động suốt cả năm."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Volatile market/prices.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
-  "total": 40
+  "total": 41
 }

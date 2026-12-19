@@ -82,7 +82,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɝːn/"
+        "us": "/ɝːn/",
+        "uk": "/ɜːn/"
       },
       "senses": [
         {
@@ -123,9 +124,36 @@
         "earn interest"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
+    },
+    {
+      "id": "earnest-a",
+      "word": "earnest",
+      "phonetic": {
+        "us": "/ˈɜːrnɪst/",
+        "uk": "/ˈɜːrnɪst/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nghiêm túc, chân thành",
+          "definition_en": "Resulting from or showing sincere and intense conviction."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They made an earnest effort to improve.",
+          "vi": "Họ nỗ lực nghiêm túc để cải thiện."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: In earnest = một cách nghiêm túc.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "earnings-n",
@@ -168,6 +196,93 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "ebullient-a",
+      "word": "ebullient",
+      "phonetic": {
+        "us": "/ɪˈbʌliənt/",
+        "uk": "/ɪˈbʌliənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "hào hứng, sôi nổi",
+          "definition_en": "Cheerful and full of energy."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The host gave an ebullient welcome.",
+          "vi": "Người dẫn chương trình chào đón đầy hào hứng."
+        }
+      ],
+      "topics": [
+        "EVENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Ebullient mood.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "eclectic-a",
+      "word": "eclectic",
+      "phonetic": {
+        "us": "/ɪˈklektɪk/",
+        "uk": "/ɪˈklektɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đa dạng, tổng hợp từ nhiều nguồn",
+          "definition_en": "Deriving ideas or style from a broad range of sources."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The lobby features eclectic artwork.",
+          "vi": "Sảnh có các tác phẩm nghệ thuật đa phong cách."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Eclectic mix/style.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "eclipse-v",
+      "word": "eclipse",
+      "phonetic": {
+        "us": "/ɪˈklɪps/",
+        "uk": "/ɪˈklɪps/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm lu mờ, vượt xa",
+          "definition_en": "Deprive something of significance; surpass."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Digital sales eclipsed print revenue.",
+          "vi": "Doanh số số vượt xa doanh thu báo in."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Eclipse = surpass.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "economic-adj",
@@ -492,6 +607,35 @@
       ]
     },
     {
+      "id": "efficacious-a",
+      "word": "efficacious",
+      "phonetic": {
+        "us": "/ˌefɪˈkeɪʃəs/",
+        "uk": "/ˌefɪˈkeɪʃəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "hiệu nghiệm, đạt kết quả như ý",
+          "definition_en": "Successful in producing a desired result."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Targeted ads proved highly efficacious.",
+          "vi": "Quảng cáo nhắm mục tiêu tỏ ra rất hiệu quả."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Đồng nghĩa effective.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "efficiency-n",
       "word": "efficiency",
       "phonetic": {
@@ -685,6 +829,35 @@
       ]
     },
     {
+      "id": "egregious-a",
+      "word": "egregious",
+      "phonetic": {
+        "us": "/ɪˈɡriːdʒəs/",
+        "uk": "/ɪˈɡriːdʒəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nghiêm trọng quá mức, trắng trợn",
+          "definition_en": "Outstandingly bad; shocking."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An egregious billing error upset clients.",
+          "vi": "Lỗi hóa đơn nghiêm trọng làm khách bực mình."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Egregious error/violation.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "elaborate-adj",
       "word": "elaborate",
       "phonetic": {
@@ -765,6 +938,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "elated-a",
+      "word": "elated",
+      "phonetic": {
+        "us": "/ɪˈleɪtɪd/",
+        "uk": "/ɪˈleɪtɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "phấn khởi, vui sướng",
+          "definition_en": "Ecstatically happy."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Staff were elated by the record bonus.",
+          "vi": "Nhân viên phấn khởi vì mức thưởng kỷ lục."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Elated = thrilled.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "elect-v",
@@ -1241,6 +1443,122 @@
       ]
     },
     {
+      "id": "eloquent-a",
+      "word": "eloquent",
+      "phonetic": {
+        "us": "/ˈeləkwənt/",
+        "uk": "/ˈeləkwənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "hùng biện, lưu loát",
+          "definition_en": "Fluent or persuasive in speaking or writing."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She gave an eloquent closing speech.",
+          "vi": "Cô ấy có bài phát biểu bế mạc đầy thuyết phục."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Eloquent speaker.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "elucidate-v",
+      "word": "elucidate",
+      "phonetic": {
+        "us": "/ɪˈluːsɪdeɪt/",
+        "uk": "/ɪˈluːsɪdeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm sáng tỏ, giải thích rõ",
+          "definition_en": "Make something clear; explain."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Charts elucidate quarterly revenue shifts.",
+          "vi": "Biểu đồ làm rõ biến động doanh thu quý."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Elucidate = clarify.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "elusive-a",
+      "word": "elusive",
+      "phonetic": {
+        "us": "/ɪˈluːsɪv/",
+        "uk": "/ɪˈluːsɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "khó nắm bắt, khó đạt được",
+          "definition_en": "Difficult to find, catch, or achieve."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Full consensus remained elusive.",
+          "vi": "Sự đồng thuận hoàn toàn vẫn khó đạt được."
+        }
+      ],
+      "topics": [
+        "MEETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Elusive target/solution.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "emanate-v",
+      "word": "emanate",
+      "phonetic": {
+        "us": "/ˈeməneɪt/",
+        "uk": "/ˈeməneɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bắt nguồn từ, phát ra từ",
+          "definition_en": "Originate from; be produced by."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Complaints emanated from slow shipping.",
+          "vi": "Khiếu nại bắt nguồn từ giao hàng chậm."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Emanate + FROM.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "embark-v",
       "word": "embark",
       "phonetic": {
@@ -1369,6 +1687,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "embellish-v",
+      "word": "embellish",
+      "phonetic": {
+        "us": "/ɪmˈbelɪʃ/",
+        "uk": "/ɪmˈbelɪʃ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tô điểm; thêu dệt thêm",
+          "definition_en": "Make more attractive by adding decorative details."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Do not embellish sales projections.",
+          "vi": "Đừng tô hồng số liệu dự báo bán hàng."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Embellish + facts/report.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "embezzlement-n",
@@ -1802,7 +2149,8 @@
       "id": "employee-n",
       "word": "employee",
       "phonetic": {
-        "us": "/ɪmˈplɔɪ.iː/"
+        "us": "/ɪmˈplɔɪ.iː/",
+        "uk": "/ɪmˈplɔɪ.iː/"
       },
       "senses": [
         {
@@ -1855,9 +2203,7 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "employee-turnover-n",
@@ -2452,6 +2798,48 @@
       "auditIssues": []
     },
     {
+      "id": "encryption-n",
+      "word": "encryption",
+      "phonetic": {
+        "us": "/ɪnˈkrɪp.ʃən/",
+        "uk": "/ɪnˈkrɪp.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự mã hóa dữ liệu",
+          "definition_en": "the process of converting electronic data into coded form to prevent unauthorized access",
+          "synonyms": [],
+          "antonyms": [
+            "decryption"
+          ],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The bank uses end-to-end encryption to safeguard customer transactions.",
+          "vi": "Ngân hàng sử dụng mã hóa đầu cuối để bảo vệ các giao dịch của khách hàng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "data encryption",
+        "end-to-end encryption",
+        "encryption key"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "endeavor-n",
       "word": "endeavor",
       "phonetic": {
@@ -2763,6 +3151,35 @@
       ]
     },
     {
+      "id": "engender-v",
+      "word": "engender",
+      "phonetic": {
+        "us": "/ɪnˈdʒendər/",
+        "uk": "/ɪnˈdʒendər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "sinh ra, tạo ra (niềm tin/tranh cãi)",
+          "definition_en": "Cause or give rise to a feeling or situation."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Clear pricing engenders buyer trust.",
+          "vi": "Bảng giá rõ ràng tạo dựng niềm tin người mua."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Engender + trust/support.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "enhance-v",
       "word": "enhance",
       "phonetic": {
@@ -2808,6 +3225,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "enigma-n",
+      "word": "enigma",
+      "phonetic": {
+        "us": "/ɪˈnɪɡmə/",
+        "uk": "/ɪˈnɪɡmə/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "điều bí ẩn, khó lý giải",
+          "definition_en": "A person or thing that is mysterious or puzzling."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The sudden drop in clicks was an enigma.",
+          "vi": "Lượt nhấp giảm đột ngột là điều khó hiểu."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Remain an enigma.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "enlist-v",
@@ -3104,6 +3550,63 @@
       ]
     },
     {
+      "id": "entail-v",
+      "word": "entail",
+      "phonetic": {
+        "us": "/ɪnˈteɪl/",
+        "uk": "/ɪnˈteɪl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đòi hỏi, kéo theo",
+          "definition_en": "Involve something as a necessary part."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The upgrade entails two hours of downtime.",
+          "vi": "Việc nâng cấp đòi hỏi hai giờ ngừng hệ thống."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Entail + N/V-ing.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "enterprise-n",
+      "word": "enterprise",
+      "phonetic": {
+        "us": "/ˈentərpraɪz/",
+        "uk": "/ˈentərpraɪz/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "doanh nghiệp, dự án lớn",
+          "definition_en": "a business organization or ambitious project"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The software is designed for medium and large enterprises.",
+          "vi": "Phần mềm được thiết kế cho các doanh nghiệp vừa và lớn."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Hay gặp trong cụm enterprise solutions (giải pháp doanh nghiệp).",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "entice-v",
       "word": "entice",
       "phonetic": {
@@ -3267,6 +3770,122 @@
       ]
     },
     {
+      "id": "entrench-v",
+      "word": "entrench",
+      "phonetic": {
+        "us": "/ɪnˈtrentʃ/",
+        "uk": "/ɪnˈtrentʃ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "ăn sâu, bám rễ vững chắc",
+          "definition_en": "Establish an attitude or habit so firmly that change is difficult."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Remote work is entrenched in tech firms.",
+          "vi": "Làm việc từ xa đã ăn sâu tại các công ty công nghệ."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Deeply entrenched.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "enumerate-v",
+      "word": "enumerate",
+      "phonetic": {
+        "us": "/ɪˈnjuːməreɪt/",
+        "uk": "/ɪˈnjuːməreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "liệt kê từng mục",
+          "definition_en": "Mention a number of things one by one."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The contract enumerates all deliverables.",
+          "vi": "Hợp đồng liệt kê từng hạng mục bàn giao."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Enumerate = list one by one.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "envisage-v",
+      "word": "envisage",
+      "phonetic": {
+        "us": "/ɪnˈvɪzɪdʒ/",
+        "uk": "/ɪnˈvɪzɪdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "hình dung, dự kiến",
+          "definition_en": "Contemplate or conceive of as a possibility."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We envisage steady growth next year.",
+          "vi": "Chúng tôi dự kiến tăng trưởng ổn định năm tới."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Đồng nghĩa envision.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "ephemeral-a",
+      "word": "ephemeral",
+      "phonetic": {
+        "us": "/ɪˈfemərəl/",
+        "uk": "/ɪˈfemərəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "phù du, ngắn ngủi",
+          "definition_en": "Lasting for a very short time."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Flash-sale traffic spikes are ephemeral.",
+          "vi": "Lượng truy cập giảm giá chớp nhoáng chỉ ngắn ngủi."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Ephemeral = short-lived.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "epitome-n",
       "word": "epitome",
       "phonetic": {
@@ -3294,6 +3913,34 @@
       "tips": "Mẹo: 'the epitome of' = điển hình hoàn hảo của.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
+    },
+    {
+      "id": "equip-v",
+      "word": "equip",
+      "phonetic": {
+        "us": "/ɪˈkwɪp/",
+        "uk": "/ɪˈkwɪp/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trang bị",
+          "definition_en": "to supply with necessary tools or items"
+        }
+      ],
+      "examples": [
+        {
+          "en": "All meeting rooms are equipped with video conferencing tools.",
+          "vi": "Mọi phòng họp đều được trang bị thiết bị hội nghị truyền hình."
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "B1",
+      "tips": "Mẹo: Cấu trúc bị động cực quen: be equipped WITH + thiết bị.",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "equipment-n",
@@ -3505,6 +4152,64 @@
       ]
     },
     {
+      "id": "equivocal-a",
+      "word": "equivocal",
+      "phonetic": {
+        "us": "/ɪˈkwɪvəkəl/",
+        "uk": "/ɪˈkwɪvəkəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nước đôi, mập mờ",
+          "definition_en": "Open to more than one interpretation; uncertain."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The vendor gave an equivocal answer.",
+          "vi": "Nhà cung cấp trả lời nước đôi."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Equivocal = ambiguous.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "eradicate-v",
+      "word": "eradicate",
+      "phonetic": {
+        "us": "/ɪˈrædɪkeɪt/",
+        "uk": "/ɪˈrædɪkeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xóa bỏ hoàn toàn, diệt trừ",
+          "definition_en": "Destroy completely; put an end to."
+        }
+      ],
+      "examples": [
+        {
+          "en": "New checks eradicate manual entry errors.",
+          "vi": "Kiểm tra mới xóa bỏ hoàn toàn lỗi nhập tay."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Eradicate + errors/waste.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "ergonomic-adj",
       "word": "ergonomic",
       "phonetic": {
@@ -3544,6 +4249,64 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "erode-v",
+      "word": "erode",
+      "phonetic": {
+        "us": "/ɪˈrəʊd/",
+        "uk": "/ɪˈrəʊd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xói mòn, làm suy giảm dần",
+          "definition_en": "Gradually destroy or be gradually destroyed."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Hidden fees erode customer loyalty.",
+          "vi": "Phí ẩn làm xói mòn lòng trung thành khách hàng."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Erode + trust/margins.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "erratic-a",
+      "word": "erratic",
+      "phonetic": {
+        "us": "/ɪˈrætɪk/",
+        "uk": "/ɪˈrætɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thất thường, không ổn định",
+          "definition_en": "Not even or regular in pattern."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Erratic Wi-Fi disrupted the video call.",
+          "vi": "Wi-Fi chập chờn làm gián đoạn cuộc gọi."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Erratic supply/behavior.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "erroneous-adj",
@@ -3708,6 +4471,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "eschew-v",
+      "word": "eschew",
+      "phonetic": {
+        "us": "/ɪsˈtʃuː/",
+        "uk": "/ɪsˈtʃuː/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tránh xa, kiêng dùng",
+          "definition_en": "Deliberately avoid using; abstain from."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our café eschews single-use plastic.",
+          "vi": "Quán cà phê chúng tôi tránh dùng nhựa một lần."
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Eschew = avoid.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "escrow-n",
@@ -3900,6 +4692,64 @@
       ]
     },
     {
+      "id": "estranged-a",
+      "word": "estranged",
+      "phonetic": {
+        "us": "/ɪˈstreɪndʒd/",
+        "uk": "/ɪˈstreɪndʒd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "xa lánh, rạn nứt quan hệ",
+          "definition_en": "No longer close or affectionate to someone."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Mediation helped estranged partners talk.",
+          "vi": "Hòa giải giúp các đối tác rạn nứt nói chuyện lại."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Estranged partner.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "euphemism-n",
+      "word": "euphemism",
+      "phonetic": {
+        "us": "/ˈjuːfəmɪzəm/",
+        "uk": "/ˈjuːfəmɪzəm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lối nói giảm nói tránh",
+          "definition_en": "A mild word substituted for one considered too harsh."
+        }
+      ],
+      "examples": [
+        {
+          "en": "'Right-sizing' is a euphemism for layoffs.",
+          "vi": "'Tinh gọn' là cách nói giảm của cắt giảm nhân sự."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Euphemism for...",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "evacuate-v",
       "word": "evacuate",
       "phonetic": {
@@ -3946,6 +4796,47 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "evacuation-n",
+      "word": "evacuation",
+      "phonetic": {
+        "us": "/ɪˌvæk.juˈeɪ.ʃən/",
+        "uk": "/ɪˌvæk.juˈeɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự sơ tán khẩn cấp",
+          "definition_en": "the organized movement of people away from a dangerous building or area to safety",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "HEALTH",
+        "EVENT"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "An annual evacuation drill ensures all employees know the nearest emergency exit.",
+          "vi": "Diễn tập sơ tán hằng năm đảm bảo mọi nhân viên đều biết lối thoát hiểm gần nhất.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "evacuation drill",
+        "evacuation route",
+        "emergency evacuation"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "evade-v",
@@ -4035,12 +4926,42 @@
       ]
     },
     {
+      "id": "evasive-a",
+      "word": "evasive",
+      "phonetic": {
+        "us": "/ɪˈveɪsɪv/",
+        "uk": "/ɪˈveɪsɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "lảng tránh, né tránh",
+          "definition_en": "Tending to avoid commitment or self-revelation."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Avoid evasive answers during audits.",
+          "vi": "Tránh trả lời lảng tránh khi kiểm toán."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Evasive reply.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "event-n",
       "word": "event",
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪˈvent/"
+        "us": "/ɪˈvent/",
+        "uk": "/ɪˈvent/"
       },
       "senses": [
         {
@@ -4073,9 +4994,7 @@
         "corporate event"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "event-coordinator-n",
@@ -4156,6 +5075,151 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "evoke-v",
+      "word": "evoke",
+      "phonetic": {
+        "us": "/ɪˈvəʊk/",
+        "uk": "/ɪˈvəʊk/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "gợi lên",
+          "definition_en": "Bring or recall to the conscious mind."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The ad campaign evokes nostalgia.",
+          "vi": "Chiến dịch quảng cáo gợi lên sự hoài niệm."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Evoke + emotion/memory.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "exacerbate-v",
+      "word": "exacerbate",
+      "phonetic": {
+        "us": "/ɪɡˈzæsərbeɪt/",
+        "uk": "/ɪɡˈzæsərbeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm trầm trọng thêm",
+          "definition_en": "Make a problem or bad situation worse."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Port strikes exacerbated supply delays.",
+          "vi": "Đình công cảng làm trễ hàng nặng thêm."
+        }
+      ],
+      "topics": [
+        "SHIPPING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Exacerbate + crisis/shortage.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "exalt-v",
+      "word": "exalt",
+      "phonetic": {
+        "us": "/ɪɡˈzɔːlt/",
+        "uk": "/ɪɡˈzɔːlt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đề cao, tán dương",
+          "definition_en": "Think or speak very highly of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Reviews exalt the hotel's rooftop spa.",
+          "vi": "Đánh giá khen ngợi spa tầng thượng khách sạn."
+        }
+      ],
+      "topics": [
+        "HOTEL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Exalt = praise highly.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "exasperate-v",
+      "word": "exasperate",
+      "phonetic": {
+        "us": "/ɪɡˈzæspəreɪt/",
+        "uk": "/ɪɡˈzæspəreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm bực tức, cáu tiết",
+          "definition_en": "Irritate intensely; infuriate."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Long hold times exasperate callers.",
+          "vi": "Thời gian chờ máy lâu làm người gọi bực bội."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Exasperated = frustrated.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "excavate-v",
+      "word": "excavate",
+      "phonetic": {
+        "us": "/ˈekskəveɪt/",
+        "uk": "/ˈekskəveɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đào móng, khai quật",
+          "definition_en": "Make a hole or channel by digging."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Crews will excavate the basement Monday.",
+          "vi": "Đội thợ sẽ đào móng tầng hầm thứ Hai."
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Excavate + site/trench.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "exceed-v",
@@ -4468,6 +5532,35 @@
       ]
     },
     {
+      "id": "exemplary-a",
+      "word": "exemplary",
+      "phonetic": {
+        "us": "/ɪɡˈzempləri/",
+        "uk": "/ɪɡˈzempləri/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "gương mẫu, xuất sắc",
+          "definition_en": "Serving as a desirable model; very good."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She received an award for exemplary service.",
+          "vi": "Cô ấy nhận giải thưởng vì dịch vụ xuất sắc."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Exemplary performance/conduct.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "exempt-adj",
       "word": "exempt",
       "phonetic": {
@@ -4558,6 +5651,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "exhaustive-a",
+      "word": "exhaustive",
+      "phonetic": {
+        "us": "/ɪɡˈzɔːstɪv/",
+        "uk": "/ɪɡˈzɔːstɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thấu đáo, toàn diện",
+          "definition_en": "Including all elements; comprehensive."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Auditors ran an exhaustive review.",
+          "vi": "Kiểm toán viên thực hiện rà soát toàn diện."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Phân biệt exhaustive (toàn diện) vs exhausted (kiệt sức).",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "exhibit-v",
@@ -4748,6 +5870,34 @@
       "tips": "Mẹo: Dùng cho giá cả/phí ('exorbitant prices/fees').",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
+    },
+    {
+      "id": "expand-v",
+      "word": "expand",
+      "phonetic": {
+        "us": "/ɪkˈspænd/",
+        "uk": "/ɪkˈspænd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "mở rộng",
+          "definition_en": "to increase in size, scope, or number"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The company plans to expand into Southeast Asian markets.",
+          "vi": "Công ty dự kiến mở rộng sang các thị trường Đông Nam Á."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "MARKETING"
+      ],
+      "cefr_level": "B1",
+      "tips": "Mẹo: Danh từ là expansion (sự mở rộng), không nhầm với expense (chi phí)!",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "expedite-v",
@@ -5171,6 +6321,34 @@
       ]
     },
     {
+      "id": "expire-v",
+      "word": "expire",
+      "phonetic": {
+        "us": "/ɪkˈspaɪər/",
+        "uk": "/ɪkˈspaɪər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "hết hạn",
+          "definition_en": "to come to an end of validity"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Your software license will expire at the end of this month.",
+          "vi": "Giấy phép phần mềm của bạn sẽ hết hạn vào cuối tháng này."
+        }
+      ],
+      "topics": [
+        "TIME",
+        "LEGAL"
+      ],
+      "cefr_level": "B1",
+      "tips": "Mẹo: Danh từ expiration date (ngày hết hạn) rất hay gặp trên thẻ, phiếu giảm giá.",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "export-license-n",
       "word": "export license",
       "phonetic": {
@@ -5429,6 +6607,35 @@
       "auditIssues": []
     },
     {
+      "id": "extrapolate-v",
+      "word": "extrapolate",
+      "phonetic": {
+        "us": "/ɪkˈstræpəleɪt/",
+        "uk": "/ɪkˈstræpəleɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "ngoại suy, ước tính từ dữ liệu",
+          "definition_en": "Extend the application of data to an unknown situation."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Analysts extrapolate Q4 trends from Q3.",
+          "vi": "Chuyên viên ngoại suy xu hướng Q4 từ Q3."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Extrapolate from + data.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "eyewash-n",
       "word": "eyewash",
       "phonetic": {
@@ -5468,1134 +6675,7 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
-    },
-    {
-      "id": "eclectic-a",
-      "word": "eclectic",
-      "phonetic": {
-        "us": "/ɪˈklektɪk/",
-        "uk": "/ɪˈklektɪk/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "đa dạng, tổng hợp từ nhiều nguồn",
-          "definition_en": "Deriving ideas or style from a broad range of sources."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The lobby features eclectic artwork.",
-          "vi": "Sảnh có các tác phẩm nghệ thuật đa phong cách."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Eclectic mix/style.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "entail-v",
-      "word": "entail",
-      "phonetic": {
-        "us": "/ɪnˈteɪl/",
-        "uk": "/ɪnˈteɪl/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "đòi hỏi, kéo theo",
-          "definition_en": "Involve something as a necessary part."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The upgrade entails two hours of downtime.",
-          "vi": "Việc nâng cấp đòi hỏi hai giờ ngừng hệ thống."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Entail + N/V-ing.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "envisage-v",
-      "word": "envisage",
-      "phonetic": {
-        "us": "/ɪnˈvɪzɪdʒ/",
-        "uk": "/ɪnˈvɪzɪdʒ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "hình dung, dự kiến",
-          "definition_en": "Contemplate or conceive of as a possibility."
-        }
-      ],
-      "examples": [
-        {
-          "en": "We envisage steady growth next year.",
-          "vi": "Chúng tôi dự kiến tăng trưởng ổn định năm tới."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Đồng nghĩa envision.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "eradicate-v",
-      "word": "eradicate",
-      "phonetic": {
-        "us": "/ɪˈrædɪkeɪt/",
-        "uk": "/ɪˈrædɪkeɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "xóa bỏ hoàn toàn, diệt trừ",
-          "definition_en": "Destroy completely; put an end to."
-        }
-      ],
-      "examples": [
-        {
-          "en": "New checks eradicate manual entry errors.",
-          "vi": "Kiểm tra mới xóa bỏ hoàn toàn lỗi nhập tay."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Eradicate + errors/waste.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "erratic-a",
-      "word": "erratic",
-      "phonetic": {
-        "us": "/ɪˈrætɪk/",
-        "uk": "/ɪˈrætɪk/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thất thường, không ổn định",
-          "definition_en": "Not even or regular in pattern."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Erratic Wi-Fi disrupted the video call.",
-          "vi": "Wi-Fi chập chờn làm gián đoạn cuộc gọi."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Erratic supply/behavior.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "evoke-v",
-      "word": "evoke",
-      "phonetic": {
-        "us": "/ɪˈvəʊk/",
-        "uk": "/ɪˈvəʊk/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "gợi lên",
-          "definition_en": "Bring or recall to the conscious mind."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The ad campaign evokes nostalgia.",
-          "vi": "Chiến dịch quảng cáo gợi lên sự hoài niệm."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Evoke + emotion/memory.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "exacerbate-v",
-      "word": "exacerbate",
-      "phonetic": {
-        "us": "/ɪɡˈzæsərbeɪt/",
-        "uk": "/ɪɡˈzæsərbeɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "làm trầm trọng thêm",
-          "definition_en": "Make a problem or bad situation worse."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Port strikes exacerbated supply delays.",
-          "vi": "Đình công cảng làm trễ hàng nặng thêm."
-        }
-      ],
-      "topics": [
-        "SHIPPING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Exacerbate + crisis/shortage.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "exemplary-a",
-      "word": "exemplary",
-      "phonetic": {
-        "us": "/ɪɡˈzempləri/",
-        "uk": "/ɪɡˈzempləri/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "gương mẫu, xuất sắc",
-          "definition_en": "Serving as a desirable model; very good."
-        }
-      ],
-      "examples": [
-        {
-          "en": "She received an award for exemplary service.",
-          "vi": "Cô ấy nhận giải thưởng vì dịch vụ xuất sắc."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Exemplary performance/conduct.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "exhaustive-a",
-      "word": "exhaustive",
-      "phonetic": {
-        "us": "/ɪɡˈzɔːstɪv/",
-        "uk": "/ɪɡˈzɔːstɪv/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thấu đáo, toàn diện",
-          "definition_en": "Including all elements; comprehensive."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Auditors ran an exhaustive review.",
-          "vi": "Kiểm toán viên thực hiện rà soát toàn diện."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Phân biệt exhaustive (toàn diện) vs exhausted (kiệt sức).",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "extrapolate-v",
-      "word": "extrapolate",
-      "phonetic": {
-        "us": "/ɪkˈstræpəleɪt/",
-        "uk": "/ɪkˈstræpəleɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "ngoại suy, ước tính từ dữ liệu",
-          "definition_en": "Extend the application of data to an unknown situation."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Analysts extrapolate Q4 trends from Q3.",
-          "vi": "Chuyên viên ngoại suy xu hướng Q4 từ Q3."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Extrapolate from + data.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "earnest-a",
-      "word": "earnest",
-      "phonetic": {
-        "us": "/ˈɜːrnɪst/",
-        "uk": "/ˈɜːrnɪst/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nghiêm túc, chân thành",
-          "definition_en": "Resulting from or showing sincere and intense conviction."
-        }
-      ],
-      "examples": [
-        {
-          "en": "They made an earnest effort to improve.",
-          "vi": "Họ nỗ lực nghiêm túc để cải thiện."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: In earnest = một cách nghiêm túc.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "ebullient-a",
-      "word": "ebullient",
-      "phonetic": {
-        "us": "/ɪˈbʌliənt/",
-        "uk": "/ɪˈbʌliənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "hào hứng, sôi nổi",
-          "definition_en": "Cheerful and full of energy."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The host gave an ebullient welcome.",
-          "vi": "Người dẫn chương trình chào đón đầy hào hứng."
-        }
-      ],
-      "topics": [
-        "EVENT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Ebullient mood.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "eclipse-v",
-      "word": "eclipse",
-      "phonetic": {
-        "us": "/ɪˈklɪps/",
-        "uk": "/ɪˈklɪps/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "làm lu mờ, vượt xa",
-          "definition_en": "Deprive something of significance; surpass."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Digital sales eclipsed print revenue.",
-          "vi": "Doanh số số vượt xa doanh thu báo in."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Eclipse = surpass.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "efficacious-a",
-      "word": "efficacious",
-      "phonetic": {
-        "us": "/ˌefɪˈkeɪʃəs/",
-        "uk": "/ˌefɪˈkeɪʃəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "hiệu nghiệm, đạt kết quả như ý",
-          "definition_en": "Successful in producing a desired result."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Targeted ads proved highly efficacious.",
-          "vi": "Quảng cáo nhắm mục tiêu tỏ ra rất hiệu quả."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Đồng nghĩa effective.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "egregious-a",
-      "word": "egregious",
-      "phonetic": {
-        "us": "/ɪˈɡriːdʒəs/",
-        "uk": "/ɪˈɡriːdʒəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nghiêm trọng quá mức, trắng trợn",
-          "definition_en": "Outstandingly bad; shocking."
-        }
-      ],
-      "examples": [
-        {
-          "en": "An egregious billing error upset clients.",
-          "vi": "Lỗi hóa đơn nghiêm trọng làm khách bực mình."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Egregious error/violation.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "elated-a",
-      "word": "elated",
-      "phonetic": {
-        "us": "/ɪˈleɪtɪd/",
-        "uk": "/ɪˈleɪtɪd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "phấn khởi, vui sướng",
-          "definition_en": "Ecstatically happy."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Staff were elated by the record bonus.",
-          "vi": "Nhân viên phấn khởi vì mức thưởng kỷ lục."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Elated = thrilled.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "eloquent-a",
-      "word": "eloquent",
-      "phonetic": {
-        "us": "/ˈeləkwənt/",
-        "uk": "/ˈeləkwənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "hùng biện, lưu loát",
-          "definition_en": "Fluent or persuasive in speaking or writing."
-        }
-      ],
-      "examples": [
-        {
-          "en": "She gave an eloquent closing speech.",
-          "vi": "Cô ấy có bài phát biểu bế mạc đầy thuyết phục."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Eloquent speaker.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "elucidate-v",
-      "word": "elucidate",
-      "phonetic": {
-        "us": "/ɪˈluːsɪdeɪt/",
-        "uk": "/ɪˈluːsɪdeɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "làm sáng tỏ, giải thích rõ",
-          "definition_en": "Make something clear; explain."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Charts elucidate quarterly revenue shifts.",
-          "vi": "Biểu đồ làm rõ biến động doanh thu quý."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Elucidate = clarify.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "elusive-a",
-      "word": "elusive",
-      "phonetic": {
-        "us": "/ɪˈluːsɪv/",
-        "uk": "/ɪˈluːsɪv/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "khó nắm bắt, khó đạt được",
-          "definition_en": "Difficult to find, catch, or achieve."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Full consensus remained elusive.",
-          "vi": "Sự đồng thuận hoàn toàn vẫn khó đạt được."
-        }
-      ],
-      "topics": [
-        "MEETING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Elusive target/solution.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "emanate-v",
-      "word": "emanate",
-      "phonetic": {
-        "us": "/ˈeməneɪt/",
-        "uk": "/ˈeməneɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "bắt nguồn từ, phát ra từ",
-          "definition_en": "Originate from; be produced by."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Complaints emanated from slow shipping.",
-          "vi": "Khiếu nại bắt nguồn từ giao hàng chậm."
-        }
-      ],
-      "topics": [
-        "CUSTOMER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Emanate + FROM.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "embellish-v",
-      "word": "embellish",
-      "phonetic": {
-        "us": "/ɪmˈbelɪʃ/",
-        "uk": "/ɪmˈbelɪʃ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tô điểm; thêu dệt thêm",
-          "definition_en": "Make more attractive by adding decorative details."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Do not embellish sales projections.",
-          "vi": "Đừng tô hồng số liệu dự báo bán hàng."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Embellish + facts/report.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "engender-v",
-      "word": "engender",
-      "phonetic": {
-        "us": "/ɪnˈdʒendər/",
-        "uk": "/ɪnˈdʒendər/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "sinh ra, tạo ra (niềm tin/tranh cãi)",
-          "definition_en": "Cause or give rise to a feeling or situation."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Clear pricing engenders buyer trust.",
-          "vi": "Bảng giá rõ ràng tạo dựng niềm tin người mua."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Engender + trust/support.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "enigma-n",
-      "word": "enigma",
-      "phonetic": {
-        "us": "/ɪˈnɪɡmə/",
-        "uk": "/ɪˈnɪɡmə/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "điều bí ẩn, khó lý giải",
-          "definition_en": "A person or thing that is mysterious or puzzling."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The sudden drop in clicks was an enigma.",
-          "vi": "Lượt nhấp giảm đột ngột là điều khó hiểu."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Remain an enigma.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "entrench-v",
-      "word": "entrench",
-      "phonetic": {
-        "us": "/ɪnˈtrentʃ/",
-        "uk": "/ɪnˈtrentʃ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "ăn sâu, bám rễ vững chắc",
-          "definition_en": "Establish an attitude or habit so firmly that change is difficult."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Remote work is entrenched in tech firms.",
-          "vi": "Làm việc từ xa đã ăn sâu tại các công ty công nghệ."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Deeply entrenched.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "enumerate-v",
-      "word": "enumerate",
-      "phonetic": {
-        "us": "/ɪˈnjuːməreɪt/",
-        "uk": "/ɪˈnjuːməreɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "liệt kê từng mục",
-          "definition_en": "Mention a number of things one by one."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The contract enumerates all deliverables.",
-          "vi": "Hợp đồng liệt kê từng hạng mục bàn giao."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Enumerate = list one by one.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "ephemeral-a",
-      "word": "ephemeral",
-      "phonetic": {
-        "us": "/ɪˈfemərəl/",
-        "uk": "/ɪˈfemərəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "phù du, ngắn ngủi",
-          "definition_en": "Lasting for a very short time."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Flash-sale traffic spikes are ephemeral.",
-          "vi": "Lượng truy cập giảm giá chớp nhoáng chỉ ngắn ngủi."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Ephemeral = short-lived.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "equivocal-a",
-      "word": "equivocal",
-      "phonetic": {
-        "us": "/ɪˈkwɪvəkəl/",
-        "uk": "/ɪˈkwɪvəkəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nước đôi, mập mờ",
-          "definition_en": "Open to more than one interpretation; uncertain."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The vendor gave an equivocal answer.",
-          "vi": "Nhà cung cấp trả lời nước đôi."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Equivocal = ambiguous.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "erode-v",
-      "word": "erode",
-      "phonetic": {
-        "us": "/ɪˈrəʊd/",
-        "uk": "/ɪˈrəʊd/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "xói mòn, làm suy giảm dần",
-          "definition_en": "Gradually destroy or be gradually destroyed."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Hidden fees erode customer loyalty.",
-          "vi": "Phí ẩn làm xói mòn lòng trung thành khách hàng."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Erode + trust/margins.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "eschew-v",
-      "word": "eschew",
-      "phonetic": {
-        "us": "/ɪsˈtʃuː/",
-        "uk": "/ɪsˈtʃuː/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tránh xa, kiêng dùng",
-          "definition_en": "Deliberately avoid using; abstain from."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Our café eschews single-use plastic.",
-          "vi": "Quán cà phê chúng tôi tránh dùng nhựa một lần."
-        }
-      ],
-      "topics": [
-        "ENVIRONMENT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Eschew = avoid.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "estranged-a",
-      "word": "estranged",
-      "phonetic": {
-        "us": "/ɪˈstreɪndʒd/",
-        "uk": "/ɪˈstreɪndʒd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "xa lánh, rạn nứt quan hệ",
-          "definition_en": "No longer close or affectionate to someone."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Mediation helped estranged partners talk.",
-          "vi": "Hòa giải giúp các đối tác rạn nứt nói chuyện lại."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Estranged partner.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "euphemism-n",
-      "word": "euphemism",
-      "phonetic": {
-        "us": "/ˈjuːfəmɪzəm/",
-        "uk": "/ˈjuːfəmɪzəm/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "lối nói giảm nói tránh",
-          "definition_en": "A mild word substituted for one considered too harsh."
-        }
-      ],
-      "examples": [
-        {
-          "en": "'Right-sizing' is a euphemism for layoffs.",
-          "vi": "'Tinh gọn' là cách nói giảm của cắt giảm nhân sự."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Euphemism for...",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "evasive-a",
-      "word": "evasive",
-      "phonetic": {
-        "us": "/ɪˈveɪsɪv/",
-        "uk": "/ɪˈveɪsɪv/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "lảng tránh, né tránh",
-          "definition_en": "Tending to avoid commitment or self-revelation."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Avoid evasive answers during audits.",
-          "vi": "Tránh trả lời lảng tránh khi kiểm toán."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Evasive reply.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "exalt-v",
-      "word": "exalt",
-      "phonetic": {
-        "us": "/ɪɡˈzɔːlt/",
-        "uk": "/ɪɡˈzɔːlt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "đề cao, tán dương",
-          "definition_en": "Think or speak very highly of."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Reviews exalt the hotel's rooftop spa.",
-          "vi": "Đánh giá khen ngợi spa tầng thượng khách sạn."
-        }
-      ],
-      "topics": [
-        "HOTEL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Exalt = praise highly.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "exasperate-v",
-      "word": "exasperate",
-      "phonetic": {
-        "us": "/ɪɡˈzæspəreɪt/",
-        "uk": "/ɪɡˈzæspəreɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "làm bực tức, cáu tiết",
-          "definition_en": "Irritate intensely; infuriate."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Long hold times exasperate callers.",
-          "vi": "Thời gian chờ máy lâu làm người gọi bực bội."
-        }
-      ],
-      "topics": [
-        "CUSTOMER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Exasperated = frustrated.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "excavate-v",
-      "word": "excavate",
-      "phonetic": {
-        "us": "/ˈekskəveɪt/",
-        "uk": "/ˈekskəveɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "đào móng, khai quật",
-          "definition_en": "Make a hole or channel by digging."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Crews will excavate the basement Monday.",
-          "vi": "Đội thợ sẽ đào móng tầng hầm thứ Hai."
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Excavate + site/trench.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "enterprise-n",
-      "word": "enterprise",
-      "phonetic": {
-        "us": "/ˈentərpraɪz/",
-        "uk": "/ˈentərpraɪz/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "doanh nghiệp, dự án lớn",
-          "definition_en": "a business organization or ambitious project"
-        }
-      ],
-      "examples": [
-        {
-          "en": "The software is designed for medium and large enterprises.",
-          "vi": "Phần mềm được thiết kế cho các doanh nghiệp vừa và lớn."
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Hay gặp trong cụm enterprise solutions (giải pháp doanh nghiệp).",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "equip-v",
-      "word": "equip",
-      "phonetic": {
-        "us": "/ɪˈkwɪp/",
-        "uk": "/ɪˈkwɪp/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "trang bị",
-          "definition_en": "to supply with necessary tools or items"
-        }
-      ],
-      "examples": [
-        {
-          "en": "All meeting rooms are equipped with video conferencing tools.",
-          "vi": "Mọi phòng họp đều được trang bị thiết bị hội nghị truyền hình."
-        }
-      ],
-      "topics": [
-        "FACILITY",
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "B1",
-      "tips": "Mẹo: Cấu trúc bị động cực quen: be equipped WITH + thiết bị.",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "expand-v",
-      "word": "expand",
-      "phonetic": {
-        "us": "/ɪkˈspænd/",
-        "uk": "/ɪkˈspænd/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "mở rộng",
-          "definition_en": "to increase in size, scope, or number"
-        }
-      ],
-      "examples": [
-        {
-          "en": "The company plans to expand into Southeast Asian markets.",
-          "vi": "Công ty dự kiến mở rộng sang các thị trường Đông Nam Á."
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "MARKETING"
-      ],
-      "cefr_level": "B1",
-      "tips": "Mẹo: Danh từ là expansion (sự mở rộng), không nhầm với expense (chi phí)!",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "expire-v",
-      "word": "expire",
-      "phonetic": {
-        "us": "/ɪkˈspaɪər/",
-        "uk": "/ɪkˈspaɪər/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "hết hạn",
-          "definition_en": "to come to an end of validity"
-        }
-      ],
-      "examples": [
-        {
-          "en": "Your software license will expire at the end of this month.",
-          "vi": "Giấy phép phần mềm của bạn sẽ hết hạn vào cuối tháng này."
-        }
-      ],
-      "topics": [
-        "TIME",
-        "LEGAL"
-      ],
-      "cefr_level": "B1",
-      "tips": "Mẹo: Danh từ expiration date (ngày hết hạn) rất hay gặp trên thẻ, phiếu giảm giá.",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
-  "total": 165
+  "total": 167
 }

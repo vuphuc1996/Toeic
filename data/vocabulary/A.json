@@ -274,7 +274,7 @@
       "word": "abscond",
       "phonetic": {
         "us": "/əbˈskɑːnd/",
-        "uk": "/əbˈskɑːnd/"
+        "uk": "/əbˈskɒnd/"
       },
       "senses": [
         {
@@ -1168,6 +1168,34 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "accomplishment-n",
+      "word": "accomplishment",
+      "phonetic": {
+        "us": "/əˈkɑːmplɪʃmənt/",
+        "uk": "/əˈkɑːmplɪʃmənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thành tựu, sự hoàn thành",
+          "definition_en": "something impressive achieved through effort"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Listing key accomplishments strengthens your annual review.",
+          "vi": "Liệt kê các thành tựu chính giúp bản đánh giá năm thuyết phục hơn."
+        }
+      ],
+      "topics": [
+        "CAREER",
+        "HR"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Đuôi -ment là danh từ; động từ gốc là accomplish (hoàn thành).",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "accord-n",
@@ -2099,6 +2127,63 @@
       "auditIssues": []
     },
     {
+      "id": "acquaint-v",
+      "word": "acquaint",
+      "phonetic": {
+        "us": "/əˈkweɪnt/",
+        "uk": "/əˈkweɪnt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm quen, thông báo cho biết",
+          "definition_en": "Make someone aware of or familiar with."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Acquaint yourself with the fire exits.",
+          "vi": "Hãy làm quen với các lối thoát hiểm."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Acquaint + oneself + with.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "acquire-v",
+      "word": "acquire",
+      "phonetic": {
+        "us": "/əˈkwaɪər/",
+        "uk": "/əˈkwaɪər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "mua lại, thu được, đạt được",
+          "definition_en": "to buy or obtain something"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Apex Corp plans to acquire a regional logistics firm.",
+          "vi": "Apex Corp dự định mua lại một công ty logistics khu vực."
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Trong tin tức kinh doanh TOEIC, acquire thường là mua lại/thâu tóm công ty.",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "acquisition-n",
       "word": "acquisition",
       "cefr_level": "B2",
@@ -2537,7 +2622,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əˈdres/"
+        "us": "/əˈdres/",
+        "uk": "/əˈdres/"
       },
       "senses": [
         {
@@ -2591,9 +2677,7 @@
         "address a concern"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "adduce-v",
@@ -2977,6 +3061,34 @@
       "auditIssues": []
     },
     {
+      "id": "adjust-v",
+      "word": "adjust",
+      "phonetic": {
+        "us": "/əˈdʒʌst/",
+        "uk": "/əˈdʒʌst/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "điều chỉnh, thích nghi",
+          "definition_en": "to change slightly to fit or improve"
+        }
+      ],
+      "examples": [
+        {
+          "en": "You can adjust the chair height using the side lever.",
+          "vi": "Bạn có thể điều chỉnh độ cao ghế bằng cần gạt bên hông."
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "QUALITY"
+      ],
+      "cefr_level": "B1",
+      "tips": "Mẹo: Danh từ là adjustment (sự điều chỉnh) — hay gặp trong hóa đơn/bảo hành.",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "adjustment-n",
       "word": "adjustment",
       "phonetic": {
@@ -3290,7 +3402,7 @@
       "word": "admonish",
       "phonetic": {
         "us": "/ədˈmɑː.nɪʃ/",
-        "uk": "/ədˈmɑː.nɪʃ/"
+        "uk": "/ədˈmɒnɪʃ/"
       },
       "senses": [
         {
@@ -3365,6 +3477,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "adorn-v",
+      "word": "adorn",
+      "phonetic": {
+        "us": "/əˈdɔːrn/",
+        "uk": "/əˈdɔːn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trang trí, tô điểm",
+          "definition_en": "Make more beautiful or attractive."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Plants adorn the reception atrium.",
+          "vi": "Cây xanh tô điểm sảnh lễ tân."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Adorn + with.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "advantageous-adj",
@@ -3788,6 +3929,35 @@
       ]
     },
     {
+      "id": "affiliated-a",
+      "word": "affiliated",
+      "phonetic": {
+        "us": "/əˈfɪlieɪtɪd/",
+        "uk": "/əˈfɪlieɪtɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "liên kết, trực thuộc",
+          "definition_en": "Officially attached or connected to an organization."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We partner with affiliated clinics.",
+          "vi": "Chúng tôi hợp tác với các phòng khám liên kết."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Affiliated + WITH + tổ chức.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "affirm-v",
       "word": "affirm",
       "phonetic": {
@@ -4072,6 +4242,35 @@
       ]
     },
     {
+      "id": "aggravate-v",
+      "word": "aggravate",
+      "phonetic": {
+        "us": "/ˈæɡrəveɪt/",
+        "uk": "/ˈæɡrəveɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm trầm trọng thêm",
+          "definition_en": "Make a problem or injury worse."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Staff shortages aggravated the backlog.",
+          "vi": "Thiếu nhân sự làm tồn đọng nặng thêm."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Aggravate + problem/situation.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "aggregate-nv",
       "word": "aggregate",
       "phonetic": {
@@ -4124,6 +4323,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "agile-a",
+      "word": "agile",
+      "phonetic": {
+        "us": "/ˈædʒaɪl/",
+        "uk": "/ˈædʒaɪl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "linh hoạt, nhanh nhạy",
+          "definition_en": "Able to move or adapt quickly."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An agile team responds fast to feedback.",
+          "vi": "Đội ngũ linh hoạt phản hồi nhanh góp ý."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Agile methodology/team.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "agreement-n",
@@ -4514,6 +4742,35 @@
       ]
     },
     {
+      "id": "allege-v",
+      "word": "allege",
+      "phonetic": {
+        "us": "/əˈledʒ/",
+        "uk": "/əˈledʒ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cáo buộc, cho rằng (chưa chứng minh)",
+          "definition_en": "Claim something without proof."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The report alleged billing delays.",
+          "vi": "Báo cáo cho rằng có sự chậm trễ hóa đơn."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Allegedly = được cho là.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "alleviate-v",
       "word": "alleviate",
       "phonetic": {
@@ -4887,10 +5144,40 @@
       ]
     },
     {
+      "id": "altruistic-a",
+      "word": "altruistic",
+      "phonetic": {
+        "us": "/ˌæltruˈɪstɪk/",
+        "uk": "/ˌæltruˈɪstɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "vị tha, vì cộng đồng",
+          "definition_en": "Showing selfless concern for others."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The firm runs altruistic charity drives.",
+          "vi": "Công ty tổ chức các đợt thiện nguyện vì cộng đồng."
+        }
+      ],
+      "topics": [
+        "EVENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Altruistic initiative.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "always-adv",
       "word": "always",
       "phonetic": {
-        "us": "/ˈɔːl.weɪz/"
+        "us": "/ˈɔːl.weɪz/",
+        "uk": "/ˈɔːl.weɪz/"
       },
       "senses": [
         {
@@ -4927,9 +5214,7 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "amalgamate-v",
@@ -5084,6 +5369,35 @@
       "auditIssues": []
     },
     {
+      "id": "ameliorate-v",
+      "word": "ameliorate",
+      "phonetic": {
+        "us": "/əˈmiːliəreɪt/",
+        "uk": "/əˈmiːliəreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cải thiện (tình huống xấu)",
+          "definition_en": "Make something bad or unsatisfactory better."
+        }
+      ],
+      "examples": [
+        {
+          "en": "New buses will ameliorate crowding.",
+          "vi": "Xe buýt mới sẽ cải thiện tình trạng đông đúc."
+        }
+      ],
+      "topics": [
+        "TRANSPORT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Ameliorate + conditions.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "amend-v",
       "word": "amend",
       "phonetic": {
@@ -5214,6 +5528,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "amiable-a",
+      "word": "amiable",
+      "phonetic": {
+        "us": "/ˈeɪmiəbəl/",
+        "uk": "/ˈeɪmiəbəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thân thiện, dễ mến",
+          "definition_en": "Having a friendly and pleasant manner."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our receptionist has an amiable tone.",
+          "vi": "Lễ tân của chúng tôi có giọng nói thân thiện."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Amiable manner.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "amicable-adj",
@@ -5379,6 +5722,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "ample-a",
+      "word": "ample",
+      "phonetic": {
+        "us": "/ˈæmpəl/",
+        "uk": "/ˈæmpəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dư dả, rộng rãi",
+          "definition_en": "Enough or more than enough; plentiful."
+        }
+      ],
+      "examples": [
+        {
+          "en": "There is ample parking behind the annex.",
+          "vi": "Có bãi đỗ xe rộng rãi sau khu phụ."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Ample time/space/parking.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "amplify-v",
@@ -5842,6 +6214,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "anomalous-a",
+      "word": "anomalous",
+      "phonetic": {
+        "us": "/əˈnɒmələs/",
+        "uk": "/əˈnɒmələs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "bất thường, dị thường",
+          "definition_en": "Deviating from what is standard or expected."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Auditors flagged an anomalous charge.",
+          "vi": "Kiểm toán gắn cờ một khoản chi bất thường."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Anomalous spike/data.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "anomaly-n",
@@ -6626,7 +7027,7 @@
       "word": "apportion",
       "phonetic": {
         "us": "/əˈpɔːr.ʃən/",
-        "uk": "/əˈpɔːr.ʃən/"
+        "uk": "/əˈpɔːʃən/"
       },
       "senses": [
         {
@@ -6749,6 +7150,63 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "appreciable-a",
+      "word": "appreciable",
+      "phonetic": {
+        "us": "/əˈpriːʃəbəl/",
+        "uk": "/əˈpriːʃəbəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đáng kể, thấy rõ được",
+          "definition_en": "Large or important enough to be noticed."
+        }
+      ],
+      "examples": [
+        {
+          "en": "There was an appreciable drop in noise.",
+          "vi": "Có sự giảm tiếng ồn thấy rõ."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Appreciable difference.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "appreciate-v",
+      "word": "appreciate",
+      "phonetic": {
+        "us": "/əˈpriːʃieɪt/",
+        "uk": "/əˈpriːʃieɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đánh giá cao, cảm kích",
+          "definition_en": "to be grateful for or value something"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We truly appreciate your patience during the system upgrade.",
+          "vi": "Chúng tôi thực sự cảm kích sự kiên nhẫn của bạn trong lúc nâng cấp hệ thống."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "CUSTOMER"
+      ],
+      "cefr_level": "B1",
+      "tips": "Mẹo: Sau appreciate dùng Noun hoặc V-ing (I appreciate your helping us).",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "apprentice-n",
@@ -6875,6 +7333,34 @@
       "tips": "Mẹo: 'apprise someone of something'.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
+    },
+    {
+      "id": "appropriate-adj",
+      "word": "appropriate",
+      "phonetic": {
+        "us": "/əˈproʊpriət/",
+        "uk": "/əˈprəʊ.pri.ət/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thích hợp, phù hợp",
+          "definition_en": "suitable or right for a particular situation"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Please wear appropriate attire for the client presentation.",
+          "vi": "Vui lòng mặc trang phục phù hợp cho buổi thuyết trình với khách hàng."
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "HR"
+      ],
+      "cefr_level": "B1",
+      "tips": "Mẹo: Trái nghĩa là inappropriate (không phù hợp).",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "appropriation-n",
@@ -7117,6 +7603,35 @@
       ]
     },
     {
+      "id": "apt-a",
+      "word": "apt",
+      "phonetic": {
+        "us": "/æpt/",
+        "uk": "/æpt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "phù hợp, có khuynh hướng",
+          "definition_en": "Appropriate or suitable; likely to."
+        }
+      ],
+      "examples": [
+        {
+          "en": "New laptops are apt to boost speed.",
+          "vi": "Laptop mới có khả năng tăng tốc độ."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Apt + to V / apt remark.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "arbitrary-adj",
       "word": "arbitrary",
       "phonetic": {
@@ -7323,6 +7838,64 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "archive-v",
+      "word": "archive",
+      "phonetic": {
+        "us": "/ˈɑːrkaɪv/",
+        "uk": "/ˈɑː.kaɪv/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "lưu trữ hồ sơ cũ",
+          "definition_en": "Place or store in an archive."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Tax records are archived for seven years.",
+          "vi": "Hồ sơ thuế được lưu trữ 7 năm."
+        }
+      ],
+      "topics": [
+        "OFFICE"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Archive + files/records.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "ardent-a",
+      "word": "ardent",
+      "phonetic": {
+        "us": "/ˈɑːrdənt/",
+        "uk": "/ˈɑː.dənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nhiệt thành, hăng hái",
+          "definition_en": "Enthusiastic or passionate."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She is an ardent advocate for solar.",
+          "vi": "Cô ấy là người ủng hộ nhiệt thành điện mặt trời."
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Ardent supporter.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "arduous-adj",
@@ -7581,6 +8154,35 @@
       "auditIssues": []
     },
     {
+      "id": "articulate-v",
+      "word": "articulate",
+      "phonetic": {
+        "us": "/ɑːrˈtɪkjuleɪt/",
+        "uk": "/ɑːˈtɪk.jə.leɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "diễn đạt rõ ràng, mạch lạc",
+          "definition_en": "Express an idea fluently and coherently."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He articulated the Q4 vision clearly.",
+          "vi": "Anh ấy diễn đạt tầm nhìn Q4 rất rõ ràng."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Articulate + strategy/goals.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "asbestos-n",
       "word": "asbestos",
       "phonetic": {
@@ -7709,6 +8311,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "aspiring-a",
+      "word": "aspiring",
+      "phonetic": {
+        "us": "/əˈspaɪərɪŋ/",
+        "uk": "/əˈspaɪərɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đầy khát vọng, đang phấn đấu",
+          "definition_en": "Directing one's hopes toward becoming a specific type."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The course aids aspiring managers.",
+          "vi": "Khóa học hỗ trợ các quản lý tương lai."
+        }
+      ],
+      "topics": [
+        "CAREER"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Aspiring leader/entrepreneur.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "assemble-v",
@@ -7880,6 +8511,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "assertive-a",
+      "word": "assertive",
+      "phonetic": {
+        "us": "/əˈsɜːrtɪv/",
+        "uk": "/əˈsɜː.tɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "quyết đoán, tự tin",
+          "definition_en": "Having or showing a confident personality."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Negotiators should be polite yet assertive.",
+          "vi": "Người đàm phán nên lịch sự nhưng quyết đoán."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Assertive communication.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "assess-v",
@@ -8193,6 +8853,34 @@
       ]
     },
     {
+      "id": "assist-v",
+      "word": "assist",
+      "phonetic": {
+        "us": "/əˈsɪst/",
+        "uk": "/əˈsɪst/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "hỗ trợ, giúp đỡ",
+          "definition_en": "to help someone do something"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Staff members are ready to assist passengers with luggage.",
+          "vi": "Nhân viên sẵn sàng hỗ trợ hành khách mang hành lý."
+        }
+      ],
+      "topics": [
+        "CUSTOMER",
+        "OFFICE"
+      ],
+      "cefr_level": "B1",
+      "tips": "Mẹo: Cấu trúc: assist someone with something / in doing something.",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "assistance-n",
       "word": "assistance",
       "phonetic": {
@@ -8237,7 +8925,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əˈsɪs.tənt/"
+        "us": "/əˈsɪs.tənt/",
+        "uk": "/əˈsɪs.tənt/"
       },
       "senses": [
         {
@@ -8285,9 +8974,7 @@
         "sales assistant"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "assumption-n",
@@ -8329,6 +9016,63 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "astute-a",
+      "word": "astute",
+      "phonetic": {
+        "us": "/əˈstjuːt/",
+        "uk": "/əˈstjuːt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nhạy bén, sắc sảo",
+          "definition_en": "Having an ability to accurately assess situations."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An astute buyer compares total costs.",
+          "vi": "Người mua sắc sảo so sánh tổng chi phí."
+        }
+      ],
+      "topics": [
+        "PURCHASING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Astute investor/observation.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "attach-v",
+      "word": "attach",
+      "phonetic": {
+        "us": "/əˈtætʃ/",
+        "uk": "/əˈtætʃ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đính kèm, gắn vào",
+          "definition_en": "to fasten or include a file with a message"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Please find the updated price list attached to this email.",
+          "vi": "Vui lòng xem bảng giá cập nhật được đính kèm trong email này."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION",
+        "OFFICE"
+      ],
+      "cefr_level": "B1",
+      "tips": "Mẹo: Hay gặp ở dạng phân từ: attached file / Please see the attached...",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "attachment-n",
@@ -8412,6 +9156,34 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "attend-v",
+      "word": "attend",
+      "phonetic": {
+        "us": "/əˈtend/",
+        "uk": "/əˈtend/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tham dự, có mặt",
+          "definition_en": "to be present at an event or meeting"
+        }
+      ],
+      "examples": [
+        {
+          "en": "All department heads are required to attend Friday's briefing.",
+          "vi": "Tất cả trưởng phòng phải tham dự buổi họp ngắn thứ Sáu."
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "EVENT"
+      ],
+      "cefr_level": "B1",
+      "tips": "Mẹo: Attend là ngoại động từ: attend a meeting (KHÔNG dùng 'attend to a meeting').",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "attendance-n",
@@ -8807,6 +9579,64 @@
       ]
     },
     {
+      "id": "atypical-a",
+      "word": "atypical",
+      "phonetic": {
+        "us": "/eɪˈtɪpɪkəl/",
+        "uk": "/eɪˈtɪpɪkəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "không điển hình, ngoại lệ",
+          "definition_en": "Not representative of a type or group."
+        }
+      ],
+      "examples": [
+        {
+          "en": "July saw atypical rainfall levels.",
+          "vi": "Tháng 7 ghi nhận lượng mưa bất thường."
+        }
+      ],
+      "topics": [
+        "WEATHER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Atypical pattern.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "audacious-a",
+      "word": "audacious",
+      "phonetic": {
+        "us": "/ɔːˈdeɪʃəs/",
+        "uk": "/ɔːˈdeɪʃəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "táo bạo, mạnh dạn",
+          "definition_en": "Showing a willingness to take bold risks."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They set an audacious zero-waste goal.",
+          "vi": "Họ đặt mục tiêu không rác thải đầy táo bạo."
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Audacious plan/goal.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "audit-n",
       "word": "audit",
       "phonetic": {
@@ -8930,7 +9760,7 @@
       "word": "auditorium",
       "phonetic": {
         "us": "/ˌɔː.dɪˈtɔːr.i.əm/",
-        "uk": "/ˌɔː.dɪˈtɔːr.i.əm/"
+        "uk": "/ˌɔː.dɪˈtɔː.ri.əm/"
       },
       "senses": [
         {
@@ -9061,6 +9891,64 @@
       "tips": "Mẹo: 'under the auspices of'.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
+    },
+    {
+      "id": "auspicious-a",
+      "word": "auspicious",
+      "phonetic": {
+        "us": "/ɔːˈspɪʃəs/",
+        "uk": "/ɔːˈspɪʃəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thuận lợi, đầy hứa hẹn",
+          "definition_en": "Conducive to success; favorable."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Strong pre-orders marked an auspicious start.",
+          "vi": "Đơn đặt trước cao đánh dấu khởi đầu thuận lợi."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Auspicious beginning.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "austere-a",
+      "word": "austere",
+      "phonetic": {
+        "us": "/ɔːˈstɪər/",
+        "uk": "/ɔːˈstɪər/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tối giản, khắc khổ (ngân sách)",
+          "definition_en": "Severe or strict in manner; having no luxuries."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An austere budget paused office perks.",
+          "vi": "Ngân sách thắt chặt tạm dừng phúc lợi văn phòng."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Austere budget/design.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "authentic-adj",
@@ -9408,6 +10296,35 @@
       ]
     },
     {
+      "id": "avail-v",
+      "word": "avail",
+      "phonetic": {
+        "us": "/əˈveɪl/",
+        "uk": "/əˈveɪl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tận dụng (avail oneself of)",
+          "definition_en": "Use or take advantage of an opportunity."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Guests may avail themselves of free Wi-Fi.",
+          "vi": "Khách có thể tận dụng Wi-Fi miễn phí."
+        }
+      ],
+      "topics": [
+        "HOTEL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Avail oneself of + dịch vụ/cơ hội.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "availability-n",
       "word": "availability",
       "phonetic": {
@@ -9498,7 +10415,7 @@
       "word": "aver",
       "phonetic": {
         "us": "/əˈvɜːr/",
-        "uk": "/əˈvɜːr/"
+        "uk": "/əˈvɜː/"
       },
       "senses": [
         {
@@ -9528,6 +10445,35 @@
       "tips": "Mẹo: Từ trang trọng thay cho 'state / assert'.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
+    },
+    {
+      "id": "averse-a",
+      "word": "averse",
+      "phonetic": {
+        "us": "/əˈvɜːrs/",
+        "uk": "/əˈvɜːs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ngại, không thích (rủi ro)",
+          "definition_en": "Having a strong dislike of or opposition to."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Banks are risk-averse during downturns.",
+          "vi": "Ngân hàng ngại rủi ro trong giai đoạn suy giảm."
+        }
+      ],
+      "topics": [
+        "BANKING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Risk-averse / averse TO.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "avert-v",
@@ -9571,6 +10517,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "avid-a",
+      "word": "avid",
+      "phonetic": {
+        "us": "/ˈævɪd/",
+        "uk": "/ˈævɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "say mê, cuồng nhiệt",
+          "definition_en": "Having a keen interest or enthusiasm for."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Avid readers love the loyalty app.",
+          "vi": "Độc giả say mê rất thích ứng dụng thành viên."
+        }
+      ],
+      "topics": [
+        "SHOPPING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Avid reader/fan.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "avoid-v",
@@ -9715,984 +10690,6 @@
       "tips": "Mẹo: Nguyên tắc được công nhận rộng rãi.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
-    },
-    {
-      "id": "acquaint-v",
-      "word": "acquaint",
-      "phonetic": {
-        "us": "/əˈkweɪnt/",
-        "uk": "/əˈkweɪnt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "làm quen, thông báo cho biết",
-          "definition_en": "Make someone aware of or familiar with."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Acquaint yourself with the fire exits.",
-          "vi": "Hãy làm quen với các lối thoát hiểm."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Acquaint + oneself + with.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "affiliated-a",
-      "word": "affiliated",
-      "phonetic": {
-        "us": "/əˈfɪlieɪtɪd/",
-        "uk": "/əˈfɪlieɪtɪd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "liên kết, trực thuộc",
-          "definition_en": "Officially attached or connected to an organization."
-        }
-      ],
-      "examples": [
-        {
-          "en": "We partner with affiliated clinics.",
-          "vi": "Chúng tôi hợp tác với các phòng khám liên kết."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Affiliated + WITH + tổ chức.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "aggravate-v",
-      "word": "aggravate",
-      "phonetic": {
-        "us": "/ˈæɡrəveɪt/",
-        "uk": "/ˈæɡrəveɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "làm trầm trọng thêm",
-          "definition_en": "Make a problem or injury worse."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Staff shortages aggravated the backlog.",
-          "vi": "Thiếu nhân sự làm tồn đọng nặng thêm."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Aggravate + problem/situation.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "agile-a",
-      "word": "agile",
-      "phonetic": {
-        "us": "/ˈædʒaɪl/",
-        "uk": "/ˈædʒaɪl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "linh hoạt, nhanh nhạy",
-          "definition_en": "Able to move or adapt quickly."
-        }
-      ],
-      "examples": [
-        {
-          "en": "An agile team responds fast to feedback.",
-          "vi": "Đội ngũ linh hoạt phản hồi nhanh góp ý."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Agile methodology/team.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "ample-a",
-      "word": "ample",
-      "phonetic": {
-        "us": "/ˈæmpəl/",
-        "uk": "/ˈæmpəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "dư dả, rộng rãi",
-          "definition_en": "Enough or more than enough; plentiful."
-        }
-      ],
-      "examples": [
-        {
-          "en": "There is ample parking behind the annex.",
-          "vi": "Có bãi đỗ xe rộng rãi sau khu phụ."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Ample time/space/parking.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "archive-v",
-      "word": "archive",
-      "phonetic": {
-        "us": "/ˈɑːrkaɪv/",
-        "uk": "/ˈɑːrkaɪv/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "lưu trữ hồ sơ cũ",
-          "definition_en": "Place or store in an archive."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Tax records are archived for seven years.",
-          "vi": "Hồ sơ thuế được lưu trữ 7 năm."
-        }
-      ],
-      "topics": [
-        "OFFICE"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Archive + files/records.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "avail-v",
-      "word": "avail",
-      "phonetic": {
-        "us": "/əˈveɪl/",
-        "uk": "/əˈveɪl/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tận dụng (avail oneself of)",
-          "definition_en": "Use or take advantage of an opportunity."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Guests may avail themselves of free Wi-Fi.",
-          "vi": "Khách có thể tận dụng Wi-Fi miễn phí."
-        }
-      ],
-      "topics": [
-        "HOTEL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Avail oneself of + dịch vụ/cơ hội.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "adorn-v",
-      "word": "adorn",
-      "phonetic": {
-        "us": "/əˈdɔːrn/",
-        "uk": "/əˈdɔːrn/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "trang trí, tô điểm",
-          "definition_en": "Make more beautiful or attractive."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Plants adorn the reception atrium.",
-          "vi": "Cây xanh tô điểm sảnh lễ tân."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Adorn + with.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "allege-v",
-      "word": "allege",
-      "phonetic": {
-        "us": "/əˈledʒ/",
-        "uk": "/əˈledʒ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "cáo buộc, cho rằng (chưa chứng minh)",
-          "definition_en": "Claim something without proof."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The report alleged billing delays.",
-          "vi": "Báo cáo cho rằng có sự chậm trễ hóa đơn."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Allegedly = được cho là.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "altruistic-a",
-      "word": "altruistic",
-      "phonetic": {
-        "us": "/ˌæltruˈɪstɪk/",
-        "uk": "/ˌæltruˈɪstɪk/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "vị tha, vì cộng đồng",
-          "definition_en": "Showing selfless concern for others."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The firm runs altruistic charity drives.",
-          "vi": "Công ty tổ chức các đợt thiện nguyện vì cộng đồng."
-        }
-      ],
-      "topics": [
-        "EVENT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Altruistic initiative.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "ameliorate-v",
-      "word": "ameliorate",
-      "phonetic": {
-        "us": "/əˈmiːliəreɪt/",
-        "uk": "/əˈmiːliəreɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "cải thiện (tình huống xấu)",
-          "definition_en": "Make something bad or unsatisfactory better."
-        }
-      ],
-      "examples": [
-        {
-          "en": "New buses will ameliorate crowding.",
-          "vi": "Xe buýt mới sẽ cải thiện tình trạng đông đúc."
-        }
-      ],
-      "topics": [
-        "TRANSPORT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Ameliorate + conditions.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "amiable-a",
-      "word": "amiable",
-      "phonetic": {
-        "us": "/ˈeɪmiəbəl/",
-        "uk": "/ˈeɪmiəbəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thân thiện, dễ mến",
-          "definition_en": "Having a friendly and pleasant manner."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Our receptionist has an amiable tone.",
-          "vi": "Lễ tân của chúng tôi có giọng nói thân thiện."
-        }
-      ],
-      "topics": [
-        "CUSTOMER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Amiable manner.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "anomalous-a",
-      "word": "anomalous",
-      "phonetic": {
-        "us": "/əˈnɒmələs/",
-        "uk": "/əˈnɒmələs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "bất thường, dị thường",
-          "definition_en": "Deviating from what is standard or expected."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Auditors flagged an anomalous charge.",
-          "vi": "Kiểm toán gắn cờ một khoản chi bất thường."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Anomalous spike/data.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "appreciable-a",
-      "word": "appreciable",
-      "phonetic": {
-        "us": "/əˈpriːʃəbəl/",
-        "uk": "/əˈpriːʃəbəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "đáng kể, thấy rõ được",
-          "definition_en": "Large or important enough to be noticed."
-        }
-      ],
-      "examples": [
-        {
-          "en": "There was an appreciable drop in noise.",
-          "vi": "Có sự giảm tiếng ồn thấy rõ."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Appreciable difference.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "apt-a",
-      "word": "apt",
-      "phonetic": {
-        "us": "/æpt/",
-        "uk": "/æpt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "phù hợp, có khuynh hướng",
-          "definition_en": "Appropriate or suitable; likely to."
-        }
-      ],
-      "examples": [
-        {
-          "en": "New laptops are apt to boost speed.",
-          "vi": "Laptop mới có khả năng tăng tốc độ."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Apt + to V / apt remark.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "ardent-a",
-      "word": "ardent",
-      "phonetic": {
-        "us": "/ˈɑːrdənt/",
-        "uk": "/ˈɑːrdənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nhiệt thành, hăng hái",
-          "definition_en": "Enthusiastic or passionate."
-        }
-      ],
-      "examples": [
-        {
-          "en": "She is an ardent advocate for solar.",
-          "vi": "Cô ấy là người ủng hộ nhiệt thành điện mặt trời."
-        }
-      ],
-      "topics": [
-        "ENVIRONMENT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Ardent supporter.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "articulate-v",
-      "word": "articulate",
-      "phonetic": {
-        "us": "/ɑːrˈtɪkjuleɪt/",
-        "uk": "/ɑːrˈtɪkjuleɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "diễn đạt rõ ràng, mạch lạc",
-          "definition_en": "Express an idea fluently and coherently."
-        }
-      ],
-      "examples": [
-        {
-          "en": "He articulated the Q4 vision clearly.",
-          "vi": "Anh ấy diễn đạt tầm nhìn Q4 rất rõ ràng."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Articulate + strategy/goals.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "aspiring-a",
-      "word": "aspiring",
-      "phonetic": {
-        "us": "/əˈspaɪərɪŋ/",
-        "uk": "/əˈspaɪərɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "đầy khát vọng, đang phấn đấu",
-          "definition_en": "Directing one's hopes toward becoming a specific type."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The course aids aspiring managers.",
-          "vi": "Khóa học hỗ trợ các quản lý tương lai."
-        }
-      ],
-      "topics": [
-        "CAREER"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Aspiring leader/entrepreneur.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "assertive-a",
-      "word": "assertive",
-      "phonetic": {
-        "us": "/əˈsɜːrtɪv/",
-        "uk": "/əˈsɜːrtɪv/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "quyết đoán, tự tin",
-          "definition_en": "Having or showing a confident personality."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Negotiators should be polite yet assertive.",
-          "vi": "Người đàm phán nên lịch sự nhưng quyết đoán."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Assertive communication.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "astute-a",
-      "word": "astute",
-      "phonetic": {
-        "us": "/əˈstjuːt/",
-        "uk": "/əˈstjuːt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nhạy bén, sắc sảo",
-          "definition_en": "Having an ability to accurately assess situations."
-        }
-      ],
-      "examples": [
-        {
-          "en": "An astute buyer compares total costs.",
-          "vi": "Người mua sắc sảo so sánh tổng chi phí."
-        }
-      ],
-      "topics": [
-        "PURCHASING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Astute investor/observation.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "atypical-a",
-      "word": "atypical",
-      "phonetic": {
-        "us": "/eɪˈtɪpɪkəl/",
-        "uk": "/eɪˈtɪpɪkəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "không điển hình, ngoại lệ",
-          "definition_en": "Not representative of a type or group."
-        }
-      ],
-      "examples": [
-        {
-          "en": "July saw atypical rainfall levels.",
-          "vi": "Tháng 7 ghi nhận lượng mưa bất thường."
-        }
-      ],
-      "topics": [
-        "WEATHER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Atypical pattern.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "audacious-a",
-      "word": "audacious",
-      "phonetic": {
-        "us": "/ɔːˈdeɪʃəs/",
-        "uk": "/ɔːˈdeɪʃəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "táo bạo, mạnh dạn",
-          "definition_en": "Showing a willingness to take bold risks."
-        }
-      ],
-      "examples": [
-        {
-          "en": "They set an audacious zero-waste goal.",
-          "vi": "Họ đặt mục tiêu không rác thải đầy táo bạo."
-        }
-      ],
-      "topics": [
-        "ENVIRONMENT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Audacious plan/goal.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "auspicious-a",
-      "word": "auspicious",
-      "phonetic": {
-        "us": "/ɔːˈspɪʃəs/",
-        "uk": "/ɔːˈspɪʃəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thuận lợi, đầy hứa hẹn",
-          "definition_en": "Conducive to success; favorable."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Strong pre-orders marked an auspicious start.",
-          "vi": "Đơn đặt trước cao đánh dấu khởi đầu thuận lợi."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Auspicious beginning.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "austere-a",
-      "word": "austere",
-      "phonetic": {
-        "us": "/ɔːˈstɪər/",
-        "uk": "/ɔːˈstɪər/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "tối giản, khắc khổ (ngân sách)",
-          "definition_en": "Severe or strict in manner; having no luxuries."
-        }
-      ],
-      "examples": [
-        {
-          "en": "An austere budget paused office perks.",
-          "vi": "Ngân sách thắt chặt tạm dừng phúc lợi văn phòng."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Austere budget/design.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "averse-a",
-      "word": "averse",
-      "phonetic": {
-        "us": "/əˈvɜːrs/",
-        "uk": "/əˈvɜːrs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "ngại, không thích (rủi ro)",
-          "definition_en": "Having a strong dislike of or opposition to."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Banks are risk-averse during downturns.",
-          "vi": "Ngân hàng ngại rủi ro trong giai đoạn suy giảm."
-        }
-      ],
-      "topics": [
-        "BANKING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Risk-averse / averse TO.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "avid-a",
-      "word": "avid",
-      "phonetic": {
-        "us": "/ˈævɪd/",
-        "uk": "/ˈævɪd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "say mê, cuồng nhiệt",
-          "definition_en": "Having a keen interest or enthusiasm for."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Avid readers love the loyalty app.",
-          "vi": "Độc giả say mê rất thích ứng dụng thành viên."
-        }
-      ],
-      "topics": [
-        "SHOPPING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Avid reader/fan.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "accomplishment-n",
-      "word": "accomplishment",
-      "phonetic": {
-        "us": "/əˈkɑːmplɪʃmənt/",
-        "uk": "/əˈkɑːmplɪʃmənt/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thành tựu, sự hoàn thành",
-          "definition_en": "something impressive achieved through effort"
-        }
-      ],
-      "examples": [
-        {
-          "en": "Listing key accomplishments strengthens your annual review.",
-          "vi": "Liệt kê các thành tựu chính giúp bản đánh giá năm thuyết phục hơn."
-        }
-      ],
-      "topics": [
-        "CAREER",
-        "HR"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Đuôi -ment là danh từ; động từ gốc là accomplish (hoàn thành).",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "acquire-v",
-      "word": "acquire",
-      "phonetic": {
-        "us": "/əˈkwaɪər/",
-        "uk": "/əˈkwaɪər/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "mua lại, thu được, đạt được",
-          "definition_en": "to buy or obtain something"
-        }
-      ],
-      "examples": [
-        {
-          "en": "Apex Corp plans to acquire a regional logistics firm.",
-          "vi": "Apex Corp dự định mua lại một công ty logistics khu vực."
-        }
-      ],
-      "topics": [
-        "BUSINESS",
-        "FINANCE"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Trong tin tức kinh doanh TOEIC, acquire thường là mua lại/thâu tóm công ty.",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "adjust-v",
-      "word": "adjust",
-      "phonetic": {
-        "us": "/əˈdʒʌst/",
-        "uk": "/əˈdʒʌst/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "điều chỉnh, thích nghi",
-          "definition_en": "to change slightly to fit or improve"
-        }
-      ],
-      "examples": [
-        {
-          "en": "You can adjust the chair height using the side lever.",
-          "vi": "Bạn có thể điều chỉnh độ cao ghế bằng cần gạt bên hông."
-        }
-      ],
-      "topics": [
-        "OFFICE",
-        "QUALITY"
-      ],
-      "cefr_level": "B1",
-      "tips": "Mẹo: Danh từ là adjustment (sự điều chỉnh) — hay gặp trong hóa đơn/bảo hành.",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "appreciate-v",
-      "word": "appreciate",
-      "phonetic": {
-        "us": "/əˈpriːʃieɪt/",
-        "uk": "/əˈpriːʃieɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "đánh giá cao, cảm kích",
-          "definition_en": "to be grateful for or value something"
-        }
-      ],
-      "examples": [
-        {
-          "en": "We truly appreciate your patience during the system upgrade.",
-          "vi": "Chúng tôi thực sự cảm kích sự kiên nhẫn của bạn trong lúc nâng cấp hệ thống."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION",
-        "CUSTOMER"
-      ],
-      "cefr_level": "B1",
-      "tips": "Mẹo: Sau appreciate dùng Noun hoặc V-ing (I appreciate your helping us).",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "appropriate-adj",
-      "word": "appropriate",
-      "phonetic": {
-        "us": "/əˈproʊpriət/",
-        "uk": "/əˈproʊpriət/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thích hợp, phù hợp",
-          "definition_en": "suitable or right for a particular situation"
-        }
-      ],
-      "examples": [
-        {
-          "en": "Please wear appropriate attire for the client presentation.",
-          "vi": "Vui lòng mặc trang phục phù hợp cho buổi thuyết trình với khách hàng."
-        }
-      ],
-      "topics": [
-        "OFFICE",
-        "HR"
-      ],
-      "cefr_level": "B1",
-      "tips": "Mẹo: Trái nghĩa là inappropriate (không phù hợp).",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "assist-v",
-      "word": "assist",
-      "phonetic": {
-        "us": "/əˈsɪst/",
-        "uk": "/əˈsɪst/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "hỗ trợ, giúp đỡ",
-          "definition_en": "to help someone do something"
-        }
-      ],
-      "examples": [
-        {
-          "en": "Staff members are ready to assist passengers with luggage.",
-          "vi": "Nhân viên sẵn sàng hỗ trợ hành khách mang hành lý."
-        }
-      ],
-      "topics": [
-        "CUSTOMER",
-        "OFFICE"
-      ],
-      "cefr_level": "B1",
-      "tips": "Mẹo: Cấu trúc: assist someone with something / in doing something.",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "attach-v",
-      "word": "attach",
-      "phonetic": {
-        "us": "/əˈtætʃ/",
-        "uk": "/əˈtætʃ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "đính kèm, gắn vào",
-          "definition_en": "to fasten or include a file with a message"
-        }
-      ],
-      "examples": [
-        {
-          "en": "Please find the updated price list attached to this email.",
-          "vi": "Vui lòng xem bảng giá cập nhật được đính kèm trong email này."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION",
-        "OFFICE"
-      ],
-      "cefr_level": "B1",
-      "tips": "Mẹo: Hay gặp ở dạng phân từ: attached file / Please see the attached...",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "attend-v",
-      "word": "attend",
-      "phonetic": {
-        "us": "/əˈtend/",
-        "uk": "/əˈtend/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tham dự, có mặt",
-          "definition_en": "to be present at an event or meeting"
-        }
-      ],
-      "examples": [
-        {
-          "en": "All department heads are required to attend Friday's briefing.",
-          "vi": "Tất cả trưởng phòng phải tham dự buổi họp ngắn thứ Sáu."
-        }
-      ],
-      "topics": [
-        "MEETING",
-        "EVENT"
-      ],
-      "cefr_level": "B1",
-      "tips": "Mẹo: Attend là ngoại động từ: attend a meeting (KHÔNG dùng 'attend to a meeting').",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
   "total": 259

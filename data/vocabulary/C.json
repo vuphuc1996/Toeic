@@ -222,6 +222,35 @@
       ]
     },
     {
+      "id": "callous-a",
+      "word": "callous",
+      "phonetic": {
+        "us": "/ˈkæləs/",
+        "uk": "/ˈkæləs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "vô tâm, nhẫn tâm",
+          "definition_en": "Showing an insensitive disregard for others."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Callous customer replies hurt brand trust.",
+          "vi": "Phản hồi vô tâm làm tổn hại niềm tin thương hiệu."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Callous attitude.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "cancel-v",
       "word": "cancel",
       "cefr_level": "A2",
@@ -875,6 +904,64 @@
       ]
     },
     {
+      "id": "capricious-a",
+      "word": "capricious",
+      "phonetic": {
+        "us": "/kəˈprɪʃəs/",
+        "uk": "/kəˈprɪʃəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thất thường, hay thay đổi",
+          "definition_en": "Given to sudden and unaccountable changes."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Capricious weather delayed roofing work.",
+          "vi": "Thời tiết thất thường làm trễ việc lợp mái."
+        }
+      ],
+      "topics": [
+        "WEATHER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Capricious = unpredictable.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "cardinal-a",
+      "word": "cardinal",
+      "phonetic": {
+        "us": "/ˈkɑːrdɪnəl/",
+        "uk": "/ˈkɑːrdɪnəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "cốt lõi, quan trọng bậc nhất",
+          "definition_en": "Of the greatest importance; fundamental."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Data accuracy is a cardinal rule here.",
+          "vi": "Độ chính xác dữ liệu là nguyên tắc cốt lõi."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Cardinal rule.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "career-n",
       "word": "career",
       "cefr_level": "A2",
@@ -1393,7 +1480,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/kæʃ/"
+        "us": "/kæʃ/",
+        "uk": "/kæʃ/"
       },
       "senses": [
         {
@@ -1427,9 +1515,7 @@
         "pay in cash"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "cash-advance-n",
@@ -1560,7 +1646,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/kæˈʃɪr/"
+        "us": "/kæˈʃɪr/",
+        "uk": "/kæʃˈɪər/"
       },
       "senses": [
         {
@@ -1592,9 +1679,7 @@
         "cashier desk"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "catalogue-n",
@@ -1714,6 +1799,49 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "caterer-n",
+      "word": "caterer",
+      "phonetic": {
+        "us": "/ˈkeɪ.t̬ɚ.ər/",
+        "uk": "/ˈkeɪ.tər.ər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đơn vị/nhà cung cấp dịch vụ tiệc ăn uống",
+          "definition_en": "a person or company hired to prepare and serve food and drinks for an event",
+          "synonyms": [
+            "catering service"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "FOOD",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "We contacted the caterer to confirm vegetarian options for the conference lunch.",
+          "vi": "Chúng tôi đã liên hệ bên cung cấp tiệc để xác nhận các món chay cho bữa trưa hội nghị.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "hire a caterer",
+        "licensed caterer",
+        "outside caterer"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "catering-n",
@@ -1843,6 +1971,64 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "caustic-a",
+      "word": "caustic",
+      "phonetic": {
+        "us": "/ˈkɔːstɪk/",
+        "uk": "/ˈkɔːstɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ăn mòn; gay gắt",
+          "definition_en": "Able to burn or corrode; sarcastic."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Store caustic cleaners in locked bins.",
+          "vi": "Cất chất tẩy ăn mòn trong thùng có khóa."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Caustic chemical.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "caution-n",
+      "word": "caution",
+      "phonetic": {
+        "us": "/ˈkɔːʃən/",
+        "uk": "/ˈkɔːʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự thận trọng, cảnh báo",
+          "definition_en": "Care taken to avoid danger or mistakes."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Proceed with caution near wet floors.",
+          "vi": "Di chuyển thận trọng gần sàn ướt."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Exercise/Proceed with caution.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "cautious-adj",
@@ -2621,7 +2807,7 @@
       "word": "chaperone",
       "phonetic": {
         "us": "/ˈʃæp.ə.roʊn/",
-        "uk": "/ˈʃæp.ə.roʊn/"
+        "uk": "/ˈʃæp.ə.rəʊn/"
       },
       "senses": [
         {
@@ -2772,6 +2958,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "charisma-n",
+      "word": "charisma",
+      "phonetic": {
+        "us": "/kəˈrɪzmə/",
+        "uk": "/kəˈrɪzmə/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sức hút cá nhân",
+          "definition_en": "Compelling attractiveness or charm."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The keynote speaker has natural charisma.",
+          "vi": "Diễn giả chính có sức hút tự nhiên."
+        }
+      ],
+      "topics": [
+        "EVENT"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Charismatic leader.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "chart-of-accounts-n",
@@ -3079,6 +3294,35 @@
       ]
     },
     {
+      "id": "chronic-a",
+      "word": "chronic",
+      "phonetic": {
+        "us": "/ˈkrɒnɪk/",
+        "uk": "/ˈkrɒnɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "kinh niên, kéo dài dai dẳng",
+          "definition_en": "Persisting for a long time or constantly recurring."
+        }
+      ],
+      "examples": [
+        {
+          "en": "New routes fixed chronic bus delays.",
+          "vi": "Tuyến mới khắc phục tình trạng trễ xe buýt kéo dài."
+        }
+      ],
+      "topics": [
+        "TRANSPORT"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Chronic shortage/delay.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "chronicle-v",
       "word": "chronicle",
       "phonetic": {
@@ -3239,7 +3483,7 @@
       "word": "circumspect",
       "phonetic": {
         "us": "/ˈsɜːr.kəm.spekt/",
-        "uk": "/ˈsɜːr.kəm.spekt/"
+        "uk": "/ˈsɜː.kəm.spekt/"
       },
       "senses": [
         {
@@ -3309,7 +3553,7 @@
       "word": "circumvent",
       "phonetic": {
         "us": "/ˌsɜːr.kəmˈvent/",
-        "uk": "/ˌsɜːr.kəmˈvent/"
+        "uk": "/ˌsɜː.kəmˈvent/"
       },
       "senses": [
         {
@@ -3536,6 +3780,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "clandestine-a",
+      "word": "clandestine",
+      "phonetic": {
+        "us": "/klænˈdestɪn/",
+        "uk": "/klænˈdestɪn/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "bí mật, lén lút",
+          "definition_en": "Kept secret or done secretively."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Clandestine data sharing violates policy.",
+          "vi": "Chia sẻ dữ liệu lén lút vi phạm chính sách."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Clandestine = secret.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "clarify-v",
@@ -3939,7 +4212,7 @@
       "word": "coalesce",
       "phonetic": {
         "us": "/ˌkoʊ.əˈles/",
-        "uk": "/ˌkoʊ.əˈles/"
+        "uk": "/kəʊ.əˈles/"
       },
       "senses": [
         {
@@ -4053,7 +4326,7 @@
       "word": "coerce",
       "phonetic": {
         "us": "/koʊˈɜːrs/",
-        "uk": "/koʊˈɜːrs/"
+        "uk": "/kəʊˈɜːs/"
       },
       "senses": [
         {
@@ -4751,6 +5024,64 @@
       ]
     },
     {
+      "id": "colossal-a",
+      "word": "colossal",
+      "phonetic": {
+        "us": "/kəˈlɒsəl/",
+        "uk": "/kəˈlɒsəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "khổng lồ, to lớn",
+          "definition_en": "Extremely large."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The port expansion is a colossal project.",
+          "vi": "Mở rộng cảng là dự án quy mô khổng lồ."
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Colossal = massive.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "combat-v",
+      "word": "combat",
+      "phonetic": {
+        "us": "/kəmˈbæt/",
+        "uk": "/kəmˈbæt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chống lại, ngăn chặn",
+          "definition_en": "Take action to reduce or prevent."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Filters combat indoor dust effectively.",
+          "vi": "Bộ lọc chống bụi trong nhà hiệu quả."
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Combat + fraud/waste.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "commemorate-v",
       "word": "commemorate",
       "phonetic": {
@@ -4941,7 +5272,7 @@
       "word": "commensurate",
       "phonetic": {
         "us": "/kəˈmen.ʃər.ət/",
-        "uk": "/kəˈmen.ʃər.ət/"
+        "uk": "/kəˈmen.sjər.ət/"
       },
       "senses": [
         {
@@ -6335,6 +6666,35 @@
       ]
     },
     {
+      "id": "compliant-a",
+      "word": "compliant",
+      "phonetic": {
+        "us": "/kəmˈplaɪənt/",
+        "uk": "/kəmˈplaɪənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tuân thủ đúng quy chuẩn",
+          "definition_en": "Inclined to agree or obey rules."
+        }
+      ],
+      "examples": [
+        {
+          "en": "All crates are compliant with export rules.",
+          "vi": "Mọi thùng hàng tuân thủ quy định xuất khẩu."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Compliant + WITH.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "complimentary-adj",
       "word": "complimentary",
       "phonetic": {
@@ -6466,7 +6826,7 @@
       "word": "comport",
       "phonetic": {
         "us": "/kəmˈpɔːrt/",
-        "uk": "/kəmˈpɔːrt/"
+        "uk": "/kəmˈpɔːt/"
       },
       "senses": [
         {
@@ -7074,6 +7434,35 @@
       ]
     },
     {
+      "id": "conciliatory-a",
+      "word": "conciliatory",
+      "phonetic": {
+        "us": "/kənˈsɪliətəri/",
+        "uk": "/kənˈsɪliətəri/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "hòa giải, xoa dịu",
+          "definition_en": "Intended or likely to placate or pacify."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They sent a conciliatory email to the client.",
+          "vi": "Họ gửi email xoa dịu tới khách hàng."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Conciliatory tone.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "concise-adj",
       "word": "concise",
       "phonetic": {
@@ -7192,7 +7581,7 @@
       "word": "concourse",
       "phonetic": {
         "us": "/ˈkɑːŋ.kɔːrs/",
-        "uk": "/ˈkɑːŋ.kɔːrs/"
+        "uk": "/ˈkɒŋ.kɔːs/"
       },
       "senses": [
         {
@@ -7386,6 +7775,34 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "conduct-v",
+      "word": "conduct",
+      "phonetic": {
+        "us": "/kənˈdʌkt/",
+        "uk": "/kənˈdʌkt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tiến hành, thực hiện",
+          "definition_en": "to organize and carry out an activity"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We will conduct a safety inspection tomorrow morning.",
+          "vi": "Chúng tôi sẽ tiến hành kiểm tra an toàn vào sáng mai."
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "QUALITY"
+      ],
+      "cefr_level": "B1",
+      "tips": "Mẹo: Động từ hay đi với survey, interview, inspection, research, meeting.",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "conduit-n",
@@ -8071,6 +8488,35 @@
       "auditIssues": []
     },
     {
+      "id": "congested-a",
+      "word": "congested",
+      "phonetic": {
+        "us": "/kənˈdʒestɪd/",
+        "uk": "/kənˈdʒestɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tắc nghẽn, ùn ứ",
+          "definition_en": "Blocked with traffic or people."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Highway 9 is congested during rush hour.",
+          "vi": "Quốc lộ 9 ùn tắc vào giờ cao điểm."
+        }
+      ],
+      "topics": [
+        "TRANSPORT"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Congested road/network.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "conjecture-n",
       "word": "conjecture",
       "phonetic": {
@@ -8139,6 +8585,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "conscientious-a",
+      "word": "conscientious",
+      "phonetic": {
+        "us": "/ˌkɒnʃiˈenʃəs/",
+        "uk": "/ˌkɒnʃiˈenʃəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tận tâm, chu đáo",
+          "definition_en": "Wishing to do one's work or duty well."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Conscientious inspectors check every seal.",
+          "vi": "Thanh tra tận tâm kiểm tra từng niêm phong."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Conscientious worker.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "consecutive-adj",
@@ -8648,6 +9123,34 @@
       ]
     },
     {
+      "id": "consistent-adj",
+      "word": "consistent",
+      "phonetic": {
+        "us": "/kənˈsɪstənt/",
+        "uk": "/kənˈsɪstənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nhất quán, ổn định",
+          "definition_en": "always behaving or happening in the same way"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our goal is to deliver consistent service across all branches.",
+          "vi": "Mục tiêu của chúng tôi là cung cấp dịch vụ nhất quán trên mọi chi nhánh."
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Đi với giới từ WITH: consistent with (nhất quán/phù hợp với).",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "consistently-adv",
       "word": "consistently",
       "phonetic": {
@@ -8775,11 +9278,84 @@
       ]
     },
     {
+      "id": "consortium-n",
+      "word": "consortium",
+      "phonetic": {
+        "us": "/kənˈsɔːr.ʃəm/",
+        "uk": "/kənˈsɔː.ti.əm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "liên danh, hiệp hội doanh nghiệp",
+          "definition_en": "an association or group of companies or organizations formed to undertake a joint project",
+          "synonyms": [
+            "alliance",
+            "syndicate"
+          ],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "An international consortium won the bid to build the new transit hub.",
+          "vi": "Một liên danh quốc tế đã trúng thầu xây dựng trung tâm trung chuyển mới.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "form a consortium",
+        "banking consortium",
+        "industry consortium"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
+      "id": "conspicuous-a",
+      "word": "conspicuous",
+      "phonetic": {
+        "us": "/kənˈspɪkjuəs/",
+        "uk": "/kənˈspɪkjuəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dễ thấy, nổi bật",
+          "definition_en": "Standing out so as to be clearly visible."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Post notices in a conspicuous spot.",
+          "vi": "Dán thông báo ở nơi dễ thấy."
+        }
+      ],
+      "topics": [
+        "OFFICE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Conspicuous place/sign.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "consternation-n",
       "word": "consternation",
       "phonetic": {
         "us": "/ˌkɑːn.stərˈneɪ.ʃən/",
-        "uk": "/ˌkɑːn.stərˈneɪ.ʃən/"
+        "uk": "/ˌkɒn.stəˈneɪ.ʃən/"
       },
       "senses": [
         {
@@ -8802,6 +9378,35 @@
       "tips": "Mẹo: Danh từ chỉ sự sửng sốt/bất an.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
+    },
+    {
+      "id": "constitute-v",
+      "word": "constitute",
+      "phonetic": {
+        "us": "/ˈkɒnstɪtjuːt/",
+        "uk": "/ˈkɒnstɪtjuːt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cấu thành, tạo nên",
+          "definition_en": "Be a part of a whole."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Exports constitute 60% of revenue.",
+          "vi": "Xuất khẩu chiếm 60% doanh thu."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Constitute + % / a violation.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "constrain-v",
@@ -8942,6 +9547,35 @@
       "tips": "Mẹo: Hay dùng bị động 'be construed as'.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
+    },
+    {
+      "id": "consult-v",
+      "word": "consult",
+      "phonetic": {
+        "us": "/kənˈsʌlt/",
+        "uk": "/kənˈsʌlt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tham vấn, hỏi ý kiến",
+          "definition_en": "Seek information or advice from."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Consult legal counsel before signing.",
+          "vi": "Tham vấn cố vấn pháp lý trước khi ký."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Consult + expert/manual.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "consultancy-n",
@@ -9502,6 +10136,93 @@
       ]
     },
     {
+      "id": "contend-v",
+      "word": "contend",
+      "phonetic": {
+        "us": "/kənˈtend/",
+        "uk": "/kənˈtend/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "khẳng định; đối phó cạnh tranh",
+          "definition_en": "Assert something as a position; struggle to surmount."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Small shops contend with rising rent.",
+          "vi": "Cửa hàng nhỏ đối phó tiền thuê tăng."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Contend + WITH + khó khăn.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "contentious-a",
+      "word": "contentious",
+      "phonetic": {
+        "us": "/kənˈtenʃəs/",
+        "uk": "/kənˈtenʃəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "gây tranh cãi",
+          "definition_en": "Causing or likely to cause an argument."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Overtime rules were a contentious topic.",
+          "vi": "Quy định tăng ca là chủ đề gây tranh cãi."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Contentious issue.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "contiguous-a",
+      "word": "contiguous",
+      "phonetic": {
+        "us": "/kənˈtɪɡjuəs/",
+        "uk": "/kənˈtɪɡjuəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tiếp giáp, liền kề",
+          "definition_en": "Sharing a common border; touching."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We leased two contiguous warehouse bays.",
+          "vi": "Chúng tôi thuê hai khoang kho liền kề."
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Contiguous + WITH/TO.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "contingency-n",
       "word": "contingency",
       "cefr_level": "B2",
@@ -9581,7 +10302,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈkɑːn.trækt/"
+        "us": "/ˈkɑːn.trækt/",
+        "uk": "/kənˈtrækt/"
       },
       "senses": [
         {
@@ -9637,9 +10359,8 @@
         "employment contract"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": [],
+      "tips": "Trọng âm UK/US: (v) /kənˈtrækt/ · (n) /ˈkɒn.trækt/."
     },
     {
       "id": "contractor-n",
@@ -9910,6 +10631,35 @@
       ]
     },
     {
+      "id": "contrive-v",
+      "word": "contrive",
+      "phonetic": {
+        "us": "/kənˈtraɪv/",
+        "uk": "/kənˈtraɪv/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xoay xở, thiết kế khéo",
+          "definition_en": "Create or bring about by deliberate use of skill."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Engineers contrived a compact adapter.",
+          "vi": "Kỹ sư chế tạo bộ chuyển đổi nhỏ gọn."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Contrive + to V.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "conundrum-n",
       "word": "conundrum",
       "phonetic": {
@@ -10120,6 +10870,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "converge-v",
+      "word": "converge",
+      "phonetic": {
+        "us": "/kənˈvɜːrdʒ/",
+        "uk": "/kənˈvɜːrdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "hội tụ, gặp nhau tại một điểm",
+          "definition_en": "Tend to meet at a point."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Three metro lines converge at Central.",
+          "vi": "Ba tuyến metro hội tụ tại Ga Trung tâm."
+        }
+      ],
+      "topics": [
+        "TRANSPORT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Converge + AT/ON.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "conversion-n",
@@ -10582,7 +11361,7 @@
       "word": "copious",
       "phonetic": {
         "us": "/ˈkoʊ.pi.əs/",
-        "uk": "/ˈkoʊ.pi.əs/"
+        "uk": "/ˈkəʊ.pi.əs/"
       },
       "senses": [
         {
@@ -10604,6 +11383,47 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'copious notes / data'.",
       "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": []
+    },
+    {
+      "id": "copyright-n",
+      "word": "copyright",
+      "phonetic": {
+        "us": "/ˈkɑːp.i.raɪt/",
+        "uk": "/ˈkɒp.i.raɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bản quyền (tác phẩm, nội dung)",
+          "definition_en": "the exclusive legal right to reproduce, publish, or distribute original creative work",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "MARKETING",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "All training videos are protected by copyright and may not be shared externally.",
+          "vi": "Tất cả video đào tạo đều được bảo vệ bản quyền và không được chia sẻ ra bên ngoài.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "copyright infringement",
+        "copyright notice",
+        "protected by copyright"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
       "auditIssues": []
     },
     {
@@ -10832,7 +11652,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/kɔːst/"
+        "us": "/kɔːst/",
+        "uk": "/kɒst/"
       },
       "senses": [
         {
@@ -10882,9 +11703,7 @@
         "operating costs"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "cost-overrun-n",
@@ -10926,6 +11745,64 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "counteract-v",
+      "word": "counteract",
+      "phonetic": {
+        "us": "/ˌkaʊntərˈækt/",
+        "uk": "/ˌkaʊntərˈækt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chống lại, làm giảm tác dụng",
+          "definition_en": "Act against something to reduce its force."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Discounts counteract slow winter traffic.",
+          "vi": "Giảm giá bù đắp cho lượng khách thấp mùa đông."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Counteract + effects.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "counterfeit-a",
+      "word": "counterfeit",
+      "phonetic": {
+        "us": "/ˈkaʊntərfɪt/",
+        "uk": "/ˈkaʊntərfɪt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "giả mạo, hàng nhái",
+          "definition_en": "Made in exact imitation of something valuable."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Scanners detect counterfeit banknotes.",
+          "vi": "Máy quét phát hiện tiền giấy giả."
+        }
+      ],
+      "topics": [
+        "BANKING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Counterfeit goods/bills.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "counteroffer-n",
@@ -11317,6 +12194,64 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "covert-a",
+      "word": "covert",
+      "phonetic": {
+        "us": "/ˈkəʊvɜːrt/",
+        "uk": "/ˈkəʊvɜːrt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "kín đáo, bí mật",
+          "definition_en": "Not openly acknowledged or displayed."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Mystery shoppers do covert store audits.",
+          "vi": "Khách hàng bí mật kiểm tra cửa hàng âm thầm."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Đối nghĩa overt.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "covet-v",
+      "word": "covet",
+      "phonetic": {
+        "us": "/ˈkʌvɪt/",
+        "uk": "/ˈkʌvɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "khao khát, mong muốn có được",
+          "definition_en": "Yearn to possess or have something."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Designers covet this annual industry prize.",
+          "vi": "Nhà thiết kế khao khát giải thưởng ngành này."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Coveted award/role.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "create-v",
@@ -11931,6 +12866,48 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "cubicle-n",
+      "word": "cubicle",
+      "phonetic": {
+        "us": "/ˈkjuː.bɪ.kəl/",
+        "uk": "/ˈkjuː.bɪ.kl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "ô/khoang làm việc có vách ngăn",
+          "definition_en": "a small partially enclosed workspace inside a larger office",
+          "synonyms": [
+            "workstation"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Each new analyst will be assigned a cubicle near the window on the fifth floor.",
+          "vi": "Mỗi chuyên viên phân tích mới sẽ được bố trí một ô làm việc gần cửa sổ ở tầng năm.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "office cubicle",
+        "assigned cubicle",
+        "cubicle partition"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "cuisine-n",
@@ -12782,760 +13759,6 @@
       ]
     },
     {
-      "id": "caution-n",
-      "word": "caution",
-      "phonetic": {
-        "us": "/ˈkɔːʃən/",
-        "uk": "/ˈkɔːʃən/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sự thận trọng, cảnh báo",
-          "definition_en": "Care taken to avoid danger or mistakes."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Proceed with caution near wet floors.",
-          "vi": "Di chuyển thận trọng gần sàn ướt."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Exercise/Proceed with caution.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "congested-a",
-      "word": "congested",
-      "phonetic": {
-        "us": "/kənˈdʒestɪd/",
-        "uk": "/kənˈdʒestɪd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "tắc nghẽn, ùn ứ",
-          "definition_en": "Blocked with traffic or people."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Highway 9 is congested during rush hour.",
-          "vi": "Quốc lộ 9 ùn tắc vào giờ cao điểm."
-        }
-      ],
-      "topics": [
-        "TRANSPORT"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Congested road/network.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "conspicuous-a",
-      "word": "conspicuous",
-      "phonetic": {
-        "us": "/kənˈspɪkjuəs/",
-        "uk": "/kənˈspɪkjuəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "dễ thấy, nổi bật",
-          "definition_en": "Standing out so as to be clearly visible."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Post notices in a conspicuous spot.",
-          "vi": "Dán thông báo ở nơi dễ thấy."
-        }
-      ],
-      "topics": [
-        "OFFICE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Conspicuous place/sign.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "constitute-v",
-      "word": "constitute",
-      "phonetic": {
-        "us": "/ˈkɒnstɪtjuːt/",
-        "uk": "/ˈkɒnstɪtjuːt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "cấu thành, tạo nên",
-          "definition_en": "Be a part of a whole."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Exports constitute 60% of revenue.",
-          "vi": "Xuất khẩu chiếm 60% doanh thu."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Constitute + % / a violation.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "consult-v",
-      "word": "consult",
-      "phonetic": {
-        "us": "/kənˈsʌlt/",
-        "uk": "/kənˈsʌlt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tham vấn, hỏi ý kiến",
-          "definition_en": "Seek information or advice from."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Consult legal counsel before signing.",
-          "vi": "Tham vấn cố vấn pháp lý trước khi ký."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Consult + expert/manual.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "callous-a",
-      "word": "callous",
-      "phonetic": {
-        "us": "/ˈkæləs/",
-        "uk": "/ˈkæləs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "vô tâm, nhẫn tâm",
-          "definition_en": "Showing an insensitive disregard for others."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Callous customer replies hurt brand trust.",
-          "vi": "Phản hồi vô tâm làm tổn hại niềm tin thương hiệu."
-        }
-      ],
-      "topics": [
-        "CUSTOMER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Callous attitude.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "capricious-a",
-      "word": "capricious",
-      "phonetic": {
-        "us": "/kəˈprɪʃəs/",
-        "uk": "/kəˈprɪʃəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thất thường, hay thay đổi",
-          "definition_en": "Given to sudden and unaccountable changes."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Capricious weather delayed roofing work.",
-          "vi": "Thời tiết thất thường làm trễ việc lợp mái."
-        }
-      ],
-      "topics": [
-        "WEATHER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Capricious = unpredictable.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "cardinal-a",
-      "word": "cardinal",
-      "phonetic": {
-        "us": "/ˈkɑːrdɪnəl/",
-        "uk": "/ˈkɑːrdɪnəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "cốt lõi, quan trọng bậc nhất",
-          "definition_en": "Of the greatest importance; fundamental."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Data accuracy is a cardinal rule here.",
-          "vi": "Độ chính xác dữ liệu là nguyên tắc cốt lõi."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Cardinal rule.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "caustic-a",
-      "word": "caustic",
-      "phonetic": {
-        "us": "/ˈkɔːstɪk/",
-        "uk": "/ˈkɔːstɪk/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "ăn mòn; gay gắt",
-          "definition_en": "Able to burn or corrode; sarcastic."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Store caustic cleaners in locked bins.",
-          "vi": "Cất chất tẩy ăn mòn trong thùng có khóa."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Caustic chemical.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "charisma-n",
-      "word": "charisma",
-      "phonetic": {
-        "us": "/kəˈrɪzmə/",
-        "uk": "/kəˈrɪzmə/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sức hút cá nhân",
-          "definition_en": "Compelling attractiveness or charm."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The keynote speaker has natural charisma.",
-          "vi": "Diễn giả chính có sức hút tự nhiên."
-        }
-      ],
-      "topics": [
-        "EVENT"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Charismatic leader.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "chronic-a",
-      "word": "chronic",
-      "phonetic": {
-        "us": "/ˈkrɒnɪk/",
-        "uk": "/ˈkrɒnɪk/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "kinh niên, kéo dài dai dẳng",
-          "definition_en": "Persisting for a long time or constantly recurring."
-        }
-      ],
-      "examples": [
-        {
-          "en": "New routes fixed chronic bus delays.",
-          "vi": "Tuyến mới khắc phục tình trạng trễ xe buýt kéo dài."
-        }
-      ],
-      "topics": [
-        "TRANSPORT"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Chronic shortage/delay.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "clandestine-a",
-      "word": "clandestine",
-      "phonetic": {
-        "us": "/klænˈdestɪn/",
-        "uk": "/klænˈdestɪn/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "bí mật, lén lút",
-          "definition_en": "Kept secret or done secretively."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Clandestine data sharing violates policy.",
-          "vi": "Chia sẻ dữ liệu lén lút vi phạm chính sách."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Clandestine = secret.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "colossal-a",
-      "word": "colossal",
-      "phonetic": {
-        "us": "/kəˈlɒsəl/",
-        "uk": "/kəˈlɒsəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "khổng lồ, to lớn",
-          "definition_en": "Extremely large."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The port expansion is a colossal project.",
-          "vi": "Mở rộng cảng là dự án quy mô khổng lồ."
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Colossal = massive.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "combat-v",
-      "word": "combat",
-      "phonetic": {
-        "us": "/kəmˈbæt/",
-        "uk": "/kəmˈbæt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "chống lại, ngăn chặn",
-          "definition_en": "Take action to reduce or prevent."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Filters combat indoor dust effectively.",
-          "vi": "Bộ lọc chống bụi trong nhà hiệu quả."
-        }
-      ],
-      "topics": [
-        "ENVIRONMENT"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Combat + fraud/waste.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "compliant-a",
-      "word": "compliant",
-      "phonetic": {
-        "us": "/kəmˈplaɪənt/",
-        "uk": "/kəmˈplaɪənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "tuân thủ đúng quy chuẩn",
-          "definition_en": "Inclined to agree or obey rules."
-        }
-      ],
-      "examples": [
-        {
-          "en": "All crates are compliant with export rules.",
-          "vi": "Mọi thùng hàng tuân thủ quy định xuất khẩu."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Compliant + WITH.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "conciliatory-a",
-      "word": "conciliatory",
-      "phonetic": {
-        "us": "/kənˈsɪliətəri/",
-        "uk": "/kənˈsɪliətəri/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "hòa giải, xoa dịu",
-          "definition_en": "Intended or likely to placate or pacify."
-        }
-      ],
-      "examples": [
-        {
-          "en": "They sent a conciliatory email to the client.",
-          "vi": "Họ gửi email xoa dịu tới khách hàng."
-        }
-      ],
-      "topics": [
-        "CUSTOMER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Conciliatory tone.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "conscientious-a",
-      "word": "conscientious",
-      "phonetic": {
-        "us": "/ˌkɒnʃiˈenʃəs/",
-        "uk": "/ˌkɒnʃiˈenʃəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "tận tâm, chu đáo",
-          "definition_en": "Wishing to do one's work or duty well."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Conscientious inspectors check every seal.",
-          "vi": "Thanh tra tận tâm kiểm tra từng niêm phong."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Conscientious worker.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "contend-v",
-      "word": "contend",
-      "phonetic": {
-        "us": "/kənˈtend/",
-        "uk": "/kənˈtend/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "khẳng định; đối phó cạnh tranh",
-          "definition_en": "Assert something as a position; struggle to surmount."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Small shops contend with rising rent.",
-          "vi": "Cửa hàng nhỏ đối phó tiền thuê tăng."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Contend + WITH + khó khăn.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "contentious-a",
-      "word": "contentious",
-      "phonetic": {
-        "us": "/kənˈtenʃəs/",
-        "uk": "/kənˈtenʃəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "gây tranh cãi",
-          "definition_en": "Causing or likely to cause an argument."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Overtime rules were a contentious topic.",
-          "vi": "Quy định tăng ca là chủ đề gây tranh cãi."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Contentious issue.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "contiguous-a",
-      "word": "contiguous",
-      "phonetic": {
-        "us": "/kənˈtɪɡjuəs/",
-        "uk": "/kənˈtɪɡjuəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "tiếp giáp, liền kề",
-          "definition_en": "Sharing a common border; touching."
-        }
-      ],
-      "examples": [
-        {
-          "en": "We leased two contiguous warehouse bays.",
-          "vi": "Chúng tôi thuê hai khoang kho liền kề."
-        }
-      ],
-      "topics": [
-        "REAL_ESTATE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Contiguous + WITH/TO.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "contrive-v",
-      "word": "contrive",
-      "phonetic": {
-        "us": "/kənˈtraɪv/",
-        "uk": "/kənˈtraɪv/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "xoay xở, thiết kế khéo",
-          "definition_en": "Create or bring about by deliberate use of skill."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Engineers contrived a compact adapter.",
-          "vi": "Kỹ sư chế tạo bộ chuyển đổi nhỏ gọn."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Contrive + to V.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "converge-v",
-      "word": "converge",
-      "phonetic": {
-        "us": "/kənˈvɜːrdʒ/",
-        "uk": "/kənˈvɜːrdʒ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "hội tụ, gặp nhau tại một điểm",
-          "definition_en": "Tend to meet at a point."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Three metro lines converge at Central.",
-          "vi": "Ba tuyến metro hội tụ tại Ga Trung tâm."
-        }
-      ],
-      "topics": [
-        "TRANSPORT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Converge + AT/ON.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "counteract-v",
-      "word": "counteract",
-      "phonetic": {
-        "us": "/ˌkaʊntərˈækt/",
-        "uk": "/ˌkaʊntərˈækt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "chống lại, làm giảm tác dụng",
-          "definition_en": "Act against something to reduce its force."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Discounts counteract slow winter traffic.",
-          "vi": "Giảm giá bù đắp cho lượng khách thấp mùa đông."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Counteract + effects.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "counterfeit-a",
-      "word": "counterfeit",
-      "phonetic": {
-        "us": "/ˈkaʊntərfɪt/",
-        "uk": "/ˈkaʊntərfɪt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "giả mạo, hàng nhái",
-          "definition_en": "Made in exact imitation of something valuable."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Scanners detect counterfeit banknotes.",
-          "vi": "Máy quét phát hiện tiền giấy giả."
-        }
-      ],
-      "topics": [
-        "BANKING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Counterfeit goods/bills.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "covert-a",
-      "word": "covert",
-      "phonetic": {
-        "us": "/ˈkəʊvɜːrt/",
-        "uk": "/ˈkəʊvɜːrt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "kín đáo, bí mật",
-          "definition_en": "Not openly acknowledged or displayed."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Mystery shoppers do covert store audits.",
-          "vi": "Khách hàng bí mật kiểm tra cửa hàng âm thầm."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Đối nghĩa overt.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "covet-v",
-      "word": "covet",
-      "phonetic": {
-        "us": "/ˈkʌvɪt/",
-        "uk": "/ˈkʌvɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "khao khát, mong muốn có được",
-          "definition_en": "Yearn to possess or have something."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Designers covet this annual industry prize.",
-          "vi": "Nhà thiết kế khao khát giải thưởng ngành này."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Coveted award/role.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
       "id": "cynical-a",
       "word": "cynical",
       "phonetic": {
@@ -13563,63 +13786,7 @@
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
       "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "conduct-v",
-      "word": "conduct",
-      "phonetic": {
-        "us": "/kənˈdʌkt/",
-        "uk": "/kənˈdʌkt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tiến hành, thực hiện",
-          "definition_en": "to organize and carry out an activity"
-        }
-      ],
-      "examples": [
-        {
-          "en": "We will conduct a safety inspection tomorrow morning.",
-          "vi": "Chúng tôi sẽ tiến hành kiểm tra an toàn vào sáng mai."
-        }
-      ],
-      "topics": [
-        "MEETING",
-        "QUALITY"
-      ],
-      "cefr_level": "B1",
-      "tips": "Mẹo: Động từ hay đi với survey, interview, inspection, research, meeting.",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "consistent-adj",
-      "word": "consistent",
-      "phonetic": {
-        "us": "/kənˈsɪstənt/",
-        "uk": "/kənˈsɪstənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nhất quán, ổn định",
-          "definition_en": "always behaving or happening in the same way"
-        }
-      ],
-      "examples": [
-        {
-          "en": "Our goal is to deliver consistent service across all branches.",
-          "vi": "Mục tiêu của chúng tôi là cung cấp dịch vụ nhất quán trên mọi chi nhánh."
-        }
-      ],
-      "topics": [
-        "QUALITY",
-        "BUSINESS"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Đi với giới từ WITH: consistent with (nhất quán/phù hợp với).",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
-  "total": 333
+  "total": 337
 }

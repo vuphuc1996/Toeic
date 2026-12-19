@@ -350,7 +350,8 @@
       "id": "join-v",
       "word": "join",
       "phonetic": {
-        "us": "/dʒɔɪn/"
+        "us": "/dʒɔɪn/",
+        "uk": "/dʒɔɪn/"
       },
       "senses": [
         {
@@ -395,9 +396,7 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "joint-adj",

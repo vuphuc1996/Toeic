@@ -440,6 +440,35 @@
       ]
     },
     {
+      "id": "languish-v",
+      "word": "languish",
+      "phonetic": {
+        "us": "/ˈlæŋɡwɪʃ/",
+        "uk": "/ˈlæŋɡwɪʃ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "suy yếu, trì trệ",
+          "definition_en": "Fail to make progress or be successful."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Sales languished during the remodel.",
+          "vi": "Doanh số trì trệ trong lúc cải tạo."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Languish in + stagnation.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "lapse-n",
       "word": "lapse",
       "phonetic": {
@@ -481,7 +510,8 @@
       "id": "large-adj",
       "word": "large",
       "phonetic": {
-        "us": "/lɑːrdʒ/"
+        "us": "/lɑːrdʒ/",
+        "uk": "/lɑːdʒ/"
       },
       "senses": [
         {
@@ -511,9 +541,7 @@
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, A1): Ghi nhớ nghĩa “lớn; quy mô lớn” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "latent-adj",
@@ -581,6 +609,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "laudable-a",
+      "word": "laudable",
+      "phonetic": {
+        "us": "/ˈlɔːdəbəl/",
+        "uk": "/ˈlɔːdəbəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đáng khen ngợi",
+          "definition_en": "Deserving praise and commendation."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Their zero-waste goal is laudable.",
+          "vi": "Mục tiêu không rác thải của họ đáng khen."
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Laudable effort/goal.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "launch-nv",
@@ -722,6 +779,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "lax-a",
+      "word": "lax",
+      "phonetic": {
+        "us": "/læks/",
+        "uk": "/læks/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "lỏng lẻo, thiếu chặt chẽ",
+          "definition_en": "Not sufficiently strict, severe, or careful."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Lax password rules invite breaches.",
+          "vi": "Quy định mật khẩu lỏng lẻo dễ gây rò rỉ."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Lax security/enforcement.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "layoff-n",
@@ -1179,6 +1265,35 @@
       ]
     },
     {
+      "id": "legitimate-a",
+      "word": "legitimate",
+      "phonetic": {
+        "us": "/lɪˈdʒɪtɪmət/",
+        "uk": "/lɪˈdʒɪtɪmət/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "hợp pháp, chính đáng",
+          "definition_en": "Conforming to the law or to rules."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Only legitimate expenses are reimbursed.",
+          "vi": "Chỉ các chi phí hợp lệ mới được hoàn."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Legitimate claim/concern.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "lend-v",
       "word": "lend",
       "cefr_level": "A2",
@@ -1489,6 +1604,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "liable-a",
+      "word": "liable",
+      "phonetic": {
+        "us": "/ˈlaɪəbəl/",
+        "uk": "/ˈlaɪəbəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "chịu trách nhiệm pháp lý; dễ bị",
+          "definition_en": "Responsible by law; likely to do something."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Carriers are liable for transit damage.",
+          "vi": "Đơn vị vận chuyển chịu trách nhiệm hư hại khi chở."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Liable FOR + thiệt hại; Liable TO + sự cố.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "liaison-n",
@@ -2521,151 +2665,6 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
-    },
-    {
-      "id": "languish-v",
-      "word": "languish",
-      "phonetic": {
-        "us": "/ˈlæŋɡwɪʃ/",
-        "uk": "/ˈlæŋɡwɪʃ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "suy yếu, trì trệ",
-          "definition_en": "Fail to make progress or be successful."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Sales languished during the remodel.",
-          "vi": "Doanh số trì trệ trong lúc cải tạo."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Languish in + stagnation.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "laudable-a",
-      "word": "laudable",
-      "phonetic": {
-        "us": "/ˈlɔːdəbəl/",
-        "uk": "/ˈlɔːdəbəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "đáng khen ngợi",
-          "definition_en": "Deserving praise and commendation."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Their zero-waste goal is laudable.",
-          "vi": "Mục tiêu không rác thải của họ đáng khen."
-        }
-      ],
-      "topics": [
-        "ENVIRONMENT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Laudable effort/goal.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "lax-a",
-      "word": "lax",
-      "phonetic": {
-        "us": "/læks/",
-        "uk": "/læks/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "lỏng lẻo, thiếu chặt chẽ",
-          "definition_en": "Not sufficiently strict, severe, or careful."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Lax password rules invite breaches.",
-          "vi": "Quy định mật khẩu lỏng lẻo dễ gây rò rỉ."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Lax security/enforcement.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "legitimate-a",
-      "word": "legitimate",
-      "phonetic": {
-        "us": "/lɪˈdʒɪtɪmət/",
-        "uk": "/lɪˈdʒɪtɪmət/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "hợp pháp, chính đáng",
-          "definition_en": "Conforming to the law or to rules."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Only legitimate expenses are reimbursed.",
-          "vi": "Chỉ các chi phí hợp lệ mới được hoàn."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Legitimate claim/concern.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "liable-a",
-      "word": "liable",
-      "phonetic": {
-        "us": "/ˈlaɪəbəl/",
-        "uk": "/ˈlaɪəbəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "chịu trách nhiệm pháp lý; dễ bị",
-          "definition_en": "Responsible by law; likely to do something."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Carriers are liable for transit damage.",
-          "vi": "Đơn vị vận chuyển chịu trách nhiệm hư hại khi chở."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Liable FOR + thiệt hại; Liable TO + sự cố.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
   "total": 66

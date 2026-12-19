@@ -1,0 +1,324 @@
+{
+  "generatedAt": "2026-12-19T02:59:33.681Z",
+  "totalWords": 2423,
+  "missingUkCount": 1830,
+  "sameUkUsCount": 504,
+  "diffUkUsCount": 89,
+  "sameUkUsWithUsMarkersCount": 103,
+  "missingUkByCefr": {
+    "B2": 801,
+    "A2": 259,
+    "C1": 298,
+    "B1": 472
+  },
+  "missingUkByShard": {
+    "A": 191,
+    "B": 89,
+    "C": 257,
+    "D": 125,
+    "E": 106,
+    "F": 74,
+    "G": 37,
+    "H": 37,
+    "I": 90,
+    "J": 19,
+    "K": 11,
+    "L": 53,
+    "M": 52,
+    "N": 37,
+    "O": 61,
+    "P": 124,
+    "Q": 13,
+    "R": 134,
+    "S": 133,
+    "T": 69,
+    "U": 33,
+    "V": 32,
+    "W": 43,
+    "X": 1,
+    "Y": 5,
+    "Z": 4
+  },
+  "sameUkUsWithUsMarkersSample": [
+    {
+      "id": "acquire-v",
+      "word": "acquire",
+      "cefr": "B2",
+      "uk": "/əˈkwaɪər/",
+      "us": "/əˈkwaɪər/"
+    },
+    {
+      "id": "arrogate-v",
+      "word": "arrogate",
+      "cefr": "C1",
+      "uk": "/ˈær.ə.ɡeɪt/",
+      "us": "/ˈær.ə.ɡeɪt/"
+    },
+    {
+      "id": "aspiring-a",
+      "word": "aspiring",
+      "cefr": "B2",
+      "uk": "/əˈspaɪərɪŋ/",
+      "us": "/əˈspaɪərɪŋ/"
+    },
+    {
+      "id": "augur-v",
+      "word": "augur",
+      "cefr": "C1",
+      "uk": "/ˈɔː.ɡər/",
+      "us": "/ˈɔː.ɡər/"
+    },
+    {
+      "id": "austere-a",
+      "word": "austere",
+      "cefr": "C1",
+      "uk": "/ɔːˈstɪər/",
+      "us": "/ɔːˈstɪər/"
+    },
+    {
+      "id": "bedrock-n",
+      "word": "bedrock",
+      "cefr": "C1",
+      "uk": "/ˈbed.rɑːk/",
+      "us": "/ˈbed.rɑːk/"
+    },
+    {
+      "id": "belabor-v",
+      "word": "belabor",
+      "cefr": "C1",
+      "uk": "/bɪˈleɪ.bər/",
+      "us": "/bɪˈleɪ.bər/"
+    },
+    {
+      "id": "candor-n",
+      "word": "candor",
+      "cefr": "C1",
+      "uk": "/ˈkæn.dər/",
+      "us": "/ˈkæn.dər/"
+    },
+    {
+      "id": "cardinal-a",
+      "word": "cardinal",
+      "cefr": "C1",
+      "uk": "/ˈkɑːrdɪnəl/",
+      "us": "/ˈkɑːrdɪnəl/"
+    },
+    {
+      "id": "carte-n",
+      "word": "carte",
+      "cefr": "C1",
+      "uk": "/kɑːrt/",
+      "us": "/kɑːrt/"
+    },
+    {
+      "id": "censure-v",
+      "word": "censure",
+      "cefr": "C1",
+      "uk": "/ˈsen.ʃər/",
+      "us": "/ˈsen.ʃər/"
+    },
+    {
+      "id": "conduit-n",
+      "word": "conduit",
+      "cefr": "C1",
+      "uk": "/ˈkɑːn.duː.ɪt/",
+      "us": "/ˈkɑːn.duː.ɪt/"
+    },
+    {
+      "id": "conjecture-n",
+      "word": "conjecture",
+      "cefr": "C1",
+      "uk": "/kənˈdʒek.tʃər/",
+      "us": "/kənˈdʒek.tʃər/"
+    },
+    {
+      "id": "contravene-v",
+      "word": "contravene",
+      "cefr": "C1",
+      "uk": "/ˌkɑːn.trəˈviːn/",
+      "us": "/ˌkɑːn.trəˈviːn/"
+    },
+    {
+      "id": "converge-v",
+      "word": "converge",
+      "cefr": "C1",
+      "uk": "/kənˈvɜːrdʒ/",
+      "us": "/kənˈvɜːrdʒ/"
+    },
+    {
+      "id": "cordial-adj",
+      "word": "cordial",
+      "cefr": "C1",
+      "uk": "/ˈkɔːr.dʒəl/",
+      "us": "/ˈkɔːr.dʒəl/"
+    },
+    {
+      "id": "corollary-n",
+      "word": "corollary",
+      "cefr": "C1",
+      "uk": "/ˈkɔːr.ə.ler.i/",
+      "us": "/ˈkɔːr.ə.ler.i/"
+    },
+    {
+      "id": "counteract-v",
+      "word": "counteract",
+      "cefr": "B2",
+      "uk": "/ˌkaʊntərˈækt/",
+      "us": "/ˌkaʊntərˈækt/"
+    },
+    {
+      "id": "counterfeit-a",
+      "word": "counterfeit",
+      "cefr": "C1",
+      "uk": "/ˈkaʊntərfɪt/",
+      "us": "/ˈkaʊntərfɪt/"
+    },
+    {
+      "id": "covert-a",
+      "word": "covert",
+      "cefr": "C1",
+      "uk": "/ˈkəʊvɜːrt/",
+      "us": "/ˈkəʊvɜːrt/"
+    },
+    {
+      "id": "culinary-adj",
+      "word": "culinary",
+      "cefr": "C1",
+      "uk": "/ˈkʌl.ə.ner.i/",
+      "us": "/ˈkʌl.ə.ner.i/"
+    },
+    {
+      "id": "curb-v",
+      "word": "curb",
+      "cefr": "C1",
+      "uk": "/kɜːrb/",
+      "us": "/kɜːrb/"
+    },
+    {
+      "id": "cursory-adj",
+      "word": "cursory",
+      "cefr": "C1",
+      "uk": "/ˈkɜːr.sər.i/",
+      "us": "/ˈkɜːr.sər.i/"
+    },
+    {
+      "id": "curtailment-n",
+      "word": "curtailment",
+      "cefr": "C1",
+      "uk": "/kɜːrˈteɪl.mənt/",
+      "us": "/kɜːrˈteɪl.mənt/"
+    },
+    {
+      "id": "dearth-n",
+      "word": "dearth",
+      "cefr": "C1",
+      "uk": "/dɜːrθ/",
+      "us": "/dɜːrθ/"
+    },
+    {
+      "id": "debacle-n",
+      "word": "debacle",
+      "cefr": "C1",
+      "uk": "/deɪˈbɑːkəl/",
+      "us": "/deɪˈbɑːkəl/"
+    },
+    {
+      "id": "decipher-v",
+      "word": "decipher",
+      "cefr": "C1",
+      "uk": "/dɪˈsaɪfər/",
+      "us": "/dɪˈsaɪfər/"
+    },
+    {
+      "id": "decorum-n",
+      "word": "decorum",
+      "cefr": "C1",
+      "uk": "/dɪˈkɔːr.əm/",
+      "us": "/dɪˈkɔːr.əm/"
+    },
+    {
+      "id": "deference-n",
+      "word": "deference",
+      "cefr": "C1",
+      "uk": "/ˈdef.ər.əns/",
+      "us": "/ˈdef.ər.əns/"
+    },
+    {
+      "id": "demarcate-v",
+      "word": "demarcate",
+      "cefr": "C1",
+      "uk": "/ˈdiː.mɑːr.keɪt/",
+      "us": "/ˈdiː.mɑːr.keɪt/"
+    },
+    {
+      "id": "demeanor-n",
+      "word": "demeanor",
+      "cefr": "C1",
+      "uk": "/dɪˈmiː.nər/",
+      "us": "/dɪˈmiː.nər/"
+    },
+    {
+      "id": "demur-v",
+      "word": "demur",
+      "cefr": "C1",
+      "uk": "/dɪˈmɜːr/",
+      "us": "/dɪˈmɜːr/"
+    },
+    {
+      "id": "deplore-v",
+      "word": "deplore",
+      "cefr": "C1",
+      "uk": "/dɪˈplɔːr/",
+      "us": "/dɪˈplɔːr/"
+    },
+    {
+      "id": "dire-a",
+      "word": "dire",
+      "cefr": "C1",
+      "uk": "/ˈdaɪər/",
+      "us": "/ˈdaɪər/"
+    },
+    {
+      "id": "discern-v",
+      "word": "discern",
+      "cefr": "C1",
+      "uk": "/dɪˈsɜːrn/",
+      "us": "/dɪˈsɜːrn/"
+    },
+    {
+      "id": "disconcerting-a",
+      "word": "disconcerting",
+      "cefr": "C1",
+      "uk": "/ˌdɪskənˈsɜːrtɪŋ/",
+      "us": "/ˌdɪskənˈsɜːrtɪŋ/"
+    },
+    {
+      "id": "disparity-n",
+      "word": "disparity",
+      "cefr": "C1",
+      "uk": "/dɪˈspær.ə.ti/",
+      "us": "/dɪˈspær.ə.ti/"
+    },
+    {
+      "id": "disperse-v",
+      "word": "disperse",
+      "cefr": "B2",
+      "uk": "/dɪˈspɜːrs/",
+      "us": "/dɪˈspɜːrs/"
+    },
+    {
+      "id": "diverge-v",
+      "word": "diverge",
+      "cefr": "C1",
+      "uk": "/daɪˈvɜːrdʒ/",
+      "us": "/daɪˈvɜːrdʒ/"
+    },
+    {
+      "id": "divert-v",
+      "word": "divert",
+      "cefr": "B2",
+      "uk": "/daɪˈvɜːrt/",
+      "us": "/daɪˈvɜːrt/"
+    }
+  ]
+}

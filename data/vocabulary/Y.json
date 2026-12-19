@@ -49,7 +49,8 @@
       "id": "year-n",
       "word": "year",
       "phonetic": {
-        "us": "/jɪr/"
+        "us": "/jɪr/",
+        "uk": "/jɪər/"
       },
       "senses": [
         {
@@ -85,9 +86,7 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "year-end-n",

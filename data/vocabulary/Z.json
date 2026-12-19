@@ -41,10 +41,40 @@
       ]
     },
     {
+      "id": "zealous-a",
+      "word": "zealous",
+      "phonetic": {
+        "us": "/ˈzeləs/",
+        "uk": "/ˈzeləs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nhiệt huyết, hăng hái",
+          "definition_en": "Having or showing zeal."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Zealous interns volunteered for the expo.",
+          "vi": "Thực tập sinh nhiệt huyết xung phong dự triển lãm."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Zealous = enthusiastic.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "zero-nadj",
       "word": "zero",
       "phonetic": {
-        "us": "/ˈzɪr.oʊ/"
+        "us": "/ˈzɪr.oʊ/",
+        "uk": "/ˈzɪə.rəʊ/"
       },
       "senses": [
         {
@@ -95,9 +125,7 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "zero-based-budgeting-n",
@@ -226,34 +254,48 @@
       ]
     },
     {
-      "id": "zealous-a",
-      "word": "zealous",
+      "id": "zoning-n",
+      "word": "zoning",
       "phonetic": {
-        "us": "/ˈzeləs/",
-        "uk": "/ˈzeləs/"
+        "us": "/ˈzoʊ.nɪŋ/",
+        "uk": "/ˈzəʊ.nɪŋ/"
       },
       "senses": [
         {
-          "pos": "adj",
-          "meaning_vi": "nhiệt huyết, hăng hái",
-          "definition_en": "Having or showing zeal."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Zealous interns volunteered for the expo.",
-          "vi": "Thực tập sinh nhiệt huyết xung phong dự triển lãm."
+          "pos": "n",
+          "meaning_vi": "quy hoạch phân khu sử dụng đất",
+          "definition_en": "official regulations specifying how land and buildings in particular areas may be used",
+          "synonyms": [
+            "land-use regulation"
+          ],
+          "antonyms": [],
+          "cefr_level": "C1"
         }
       ],
       "topics": [
-        "HR"
+        "REAL_ESTATE",
+        "CONSTRUCTION",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The developers applied for a zoning variance before building the retail plaza.",
+          "vi": "Chủ đầu tư đã xin điều chỉnh quy hoạch phân khu trước khi xây dựng khu thương mại.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "zoning laws",
+        "zoning approval",
+        "commercial zoning"
       ],
       "cefr_level": "C1",
-      "tips": "Mẹo: Zealous = enthusiastic.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     }
   ],
-  "total": 6
+  "total": 7
 }

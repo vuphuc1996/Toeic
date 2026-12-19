@@ -1,0 +1,1909 @@
+{
+  "generatedAt": "2026-12-19T02:59:33.526Z",
+  "preChangeDataSha256": "640de4fbca22c519274c1e67c2a50f64e4c62d3772c3884ed08b3542742e2690",
+  "academicVocabIdFixes": [
+    {
+      "index": 162,
+      "word": "abstain",
+      "oldId": "ielts-acad-163",
+      "newId": "ielts-acad-721",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 163,
+      "word": "accessible",
+      "oldId": "ielts-acad-164",
+      "newId": "ielts-acad-722",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 165,
+      "word": "adhere",
+      "oldId": "ielts-acad-166",
+      "newId": "ielts-acad-723",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 166,
+      "word": "affiliated",
+      "oldId": "ielts-acad-167",
+      "newId": "ielts-acad-724",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 168,
+      "word": "annualize",
+      "oldId": "ielts-acad-169",
+      "newId": "ielts-acad-725",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 169,
+      "word": "apportion",
+      "oldId": "ielts-acad-170",
+      "newId": "ielts-acad-726",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 171,
+      "word": "augmentative",
+      "oldId": "ielts-acad-172",
+      "newId": "ielts-acad-727",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 173,
+      "word": "authoritative",
+      "oldId": "ielts-acad-174",
+      "newId": "ielts-acad-728",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 174,
+      "word": "bottleneck",
+      "oldId": "ielts-acad-175",
+      "newId": "ielts-acad-729",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 175,
+      "word": "calibrate",
+      "oldId": "ielts-acad-176",
+      "newId": "ielts-acad-730",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 179,
+      "word": "commensurate",
+      "oldId": "ielts-acad-180",
+      "newId": "ielts-acad-731",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 181,
+      "word": "conjecture",
+      "oldId": "ielts-acad-182",
+      "newId": "ielts-acad-732",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 182,
+      "word": "consensus",
+      "oldId": "ielts-acad-183",
+      "newId": "ielts-acad-733",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 183,
+      "word": "conspicuous",
+      "oldId": "ielts-acad-184",
+      "newId": "ielts-acad-734",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 187,
+      "word": "defer",
+      "oldId": "ielts-acad-188",
+      "newId": "ielts-acad-735",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 190,
+      "word": "disseminator",
+      "oldId": "ielts-acad-191",
+      "newId": "ielts-acad-736",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 191,
+      "word": "diverge",
+      "oldId": "ielts-acad-192",
+      "newId": "ielts-acad-737",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 192,
+      "word": "efficacious",
+      "oldId": "ielts-acad-193",
+      "newId": "ielts-acad-738",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 195,
+      "word": "ensue",
+      "oldId": "ielts-acad-196",
+      "newId": "ielts-acad-739",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    },
+    {
+      "index": 197,
+      "word": "equivalency",
+      "oldId": "ielts-acad-198",
+      "newId": "ielts-acad-740",
+      "reason": "Duplicate ID shadowed entry in dictionary lookup"
+    }
+  ],
+  "vocabUkIpaAddedA1": [
+    {
+      "id": "address-v",
+      "word": "address",
+      "oldUk": null,
+      "newUk": "/əˈdres/",
+      "us": "/əˈdres/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "always-adv",
+      "word": "always",
+      "oldUk": null,
+      "newUk": "/ˈɔːl.weɪz/",
+      "us": "/ˈɔːl.weɪz/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "assistant-n",
+      "word": "assistant",
+      "oldUk": null,
+      "newUk": "/əˈsɪs.tənt/",
+      "us": "/əˈsɪs.tənt/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "bank-n",
+      "word": "bank",
+      "oldUk": null,
+      "newUk": "/ˈbæŋk/",
+      "us": "/bæŋk/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "borrow-v",
+      "word": "borrow",
+      "oldUk": null,
+      "newUk": "/ˈbɒr.əʊ/",
+      "us": "/ˈbɑːr.oʊ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "cash-n",
+      "word": "cash",
+      "oldUk": null,
+      "newUk": "/kæʃ/",
+      "us": "/kæʃ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "cashier-n",
+      "word": "cashier",
+      "oldUk": null,
+      "newUk": "/kæʃˈɪər/",
+      "us": "/kæˈʃɪr/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "cost-v",
+      "word": "cost",
+      "oldUk": null,
+      "newUk": "/kɒst/",
+      "us": "/kɔːst/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "date-nv",
+      "word": "date",
+      "oldUk": null,
+      "newUk": "/deɪt/",
+      "us": "/deɪt/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "day-n",
+      "word": "day",
+      "oldUk": null,
+      "newUk": "/deɪ/",
+      "us": "/deɪ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "decide-v",
+      "word": "decide",
+      "oldUk": null,
+      "newUk": "/dɪˈsaɪd/",
+      "us": "/dɪˈsaɪd/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "department-n",
+      "word": "department",
+      "oldUk": null,
+      "newUk": "/dɪˈpɑːt.mənt/",
+      "us": "/dɪˈpɑːrt.mənt/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "difference-n",
+      "word": "difference",
+      "oldUk": null,
+      "newUk": "/ˈdɪf.ər.əns/",
+      "us": "/ˈdɪf.ɚ.əns/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "earn-v",
+      "word": "earn",
+      "oldUk": null,
+      "newUk": "/ɜːn/",
+      "us": "/ɝːn/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "employee-n",
+      "word": "employee",
+      "oldUk": null,
+      "newUk": "/ɪmˈplɔɪ.iː/",
+      "us": "/ɪmˈplɔɪ.iː/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "event-n",
+      "word": "event",
+      "oldUk": null,
+      "newUk": "/ɪˈvent/",
+      "us": "/ɪˈvent/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "friday-n",
+      "word": "Friday",
+      "oldUk": null,
+      "newUk": "/ˈfraɪ.deɪ/",
+      "us": "/ˈfraɪ.deɪ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "goal-n",
+      "word": "goal",
+      "oldUk": null,
+      "newUk": "/ɡəʊl/",
+      "us": "/ɡoʊl/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "guest-n",
+      "word": "guest",
+      "oldUk": null,
+      "newUk": "/ɡest/",
+      "us": "/ɡest/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "guide-v",
+      "word": "guide",
+      "oldUk": null,
+      "newUk": "/ɡaɪd/",
+      "us": "/ɡaɪd/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "hour-n",
+      "word": "hour",
+      "oldUk": null,
+      "newUk": "/ˈaʊər/",
+      "us": "/aʊr/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "improve-v",
+      "word": "improve",
+      "oldUk": null,
+      "newUk": "/ɪmˈpruːv/",
+      "us": "/ɪmˈpruːv/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "include-v",
+      "word": "include",
+      "oldUk": null,
+      "newUk": "/ɪnˈkluːd/",
+      "us": "/ɪnˈkluːd/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "information-n",
+      "word": "information",
+      "oldUk": null,
+      "newUk": "/ˌɪn.fəˈmeɪ.ʃən/",
+      "us": "/ˌɪn.fɚˈmeɪ.ʃən/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "item-n",
+      "word": "item",
+      "oldUk": null,
+      "newUk": "/ˈaɪ.təm/",
+      "us": "/ˈaɪ.t̬əm/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "join-v",
+      "word": "join",
+      "oldUk": null,
+      "newUk": "/dʒɔɪn/",
+      "us": "/dʒɔɪn/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "keep-v",
+      "word": "keep",
+      "oldUk": null,
+      "newUk": "/kiːp/",
+      "us": "/kiːp/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "key-adj",
+      "word": "key",
+      "oldUk": null,
+      "newUk": "/kiː/",
+      "us": "/kiː/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "kitchen-n",
+      "word": "kitchen",
+      "oldUk": null,
+      "newUk": "/ˈkɪtʃ.ən/",
+      "us": "/ˈkɪtʃ.ən/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "large-adj",
+      "word": "large",
+      "oldUk": null,
+      "newUk": "/lɑːdʒ/",
+      "us": "/lɑːrdʒ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "mail-n",
+      "word": "mail",
+      "oldUk": null,
+      "newUk": "/meɪl/",
+      "us": "/meɪl/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "manager-n",
+      "word": "manager",
+      "oldUk": null,
+      "newUk": "/ˈmæn.ɪ.dʒər/",
+      "us": "/ˈmæn.ɪ.dʒɚ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "market-n",
+      "word": "market",
+      "oldUk": null,
+      "newUk": "/ˈmɑː.kɪt/",
+      "us": "/ˈmɑːr.kɪt/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "message-n",
+      "word": "message",
+      "oldUk": null,
+      "newUk": "/ˈmes.ɪdʒ/",
+      "us": "/ˈmes.ɪdʒ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "monday-n",
+      "word": "Monday",
+      "oldUk": null,
+      "newUk": "/ˈmʌn.deɪ/",
+      "us": "/ˈmʌn.deɪ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "month-n",
+      "word": "month",
+      "oldUk": null,
+      "newUk": "/mʌnθ/",
+      "us": "/mʌnθ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "order-v",
+      "word": "order",
+      "oldUk": null,
+      "newUk": "/ˈɔː.dər/",
+      "us": "/ˈɔːr.dɚ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "owner-n",
+      "word": "owner",
+      "oldUk": null,
+      "newUk": "/ˈəʊ.nər/",
+      "us": "/ˈoʊ.nɚ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "passenger-n",
+      "word": "passenger",
+      "oldUk": null,
+      "newUk": "/ˈpæs.ən.dʒər/",
+      "us": "/ˈpæs.ən.dʒɚ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "prepare-v",
+      "word": "prepare",
+      "oldUk": null,
+      "newUk": "/prɪˈpeər/",
+      "us": "/prɪˈper/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "product-n",
+      "word": "product",
+      "oldUk": null,
+      "newUk": "/ˈprɒd.ʌkt/",
+      "us": "/ˈprɑː.dʌkt/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "provide-v",
+      "word": "provide",
+      "oldUk": null,
+      "newUk": "/prəˈvaɪd/",
+      "us": "/prəˈvaɪd/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "receive-v",
+      "word": "receive",
+      "oldUk": null,
+      "newUk": "/rɪˈsiːv/",
+      "us": "/rɪˈsiːv/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "rent-nv",
+      "word": "rent",
+      "oldUk": null,
+      "newUk": "/rent/",
+      "us": "/rent/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "result-v",
+      "word": "result",
+      "oldUk": null,
+      "newUk": "/rɪˈzʌlt/",
+      "us": "/rɪˈzʌlt/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "saturday-n",
+      "word": "Saturday",
+      "oldUk": null,
+      "newUk": "/ˈsæt.ə.deɪ/",
+      "us": "/ˈsæt̬.ɚ.deɪ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "section-n",
+      "word": "section",
+      "oldUk": null,
+      "newUk": "/ˈsek.ʃən/",
+      "us": "/ˈsek.ʃən/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "service-n",
+      "word": "service",
+      "oldUk": null,
+      "newUk": "/ˈsɜː.vɪs/",
+      "us": "/ˈsɝː.vɪs/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "staff-v",
+      "word": "staff",
+      "oldUk": null,
+      "newUk": "/stɑːf/",
+      "us": "/stæf/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "sunday-n",
+      "word": "Sunday",
+      "oldUk": null,
+      "newUk": "/ˈsʌn.deɪ/",
+      "us": "/ˈsʌn.deɪ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "support-v",
+      "word": "support",
+      "oldUk": null,
+      "newUk": "/səˈpɔːt/",
+      "us": "/səˈpɔːrt/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "system-n",
+      "word": "system",
+      "oldUk": null,
+      "newUk": "/ˈsɪs.təm/",
+      "us": "/ˈsɪs.təm/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "task-n",
+      "word": "task",
+      "oldUk": null,
+      "newUk": "/tɑːsk/",
+      "us": "/tæsk/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "team-n",
+      "word": "team",
+      "oldUk": null,
+      "newUk": "/tiːm/",
+      "us": "/tiːm/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "thursday-n",
+      "word": "Thursday",
+      "oldUk": null,
+      "newUk": "/ˈθɜːz.deɪ/",
+      "us": "/ˈθɝːz.deɪ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "time-n",
+      "word": "time",
+      "oldUk": null,
+      "newUk": "/taɪm/",
+      "us": "/taɪm/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "tuesday-n",
+      "word": "Tuesday",
+      "oldUk": null,
+      "newUk": "/ˈtjuːz.deɪ/",
+      "us": "/ˈtuːz.deɪ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "visitor-n",
+      "word": "visitor",
+      "oldUk": null,
+      "newUk": "/ˈvɪz.ɪ.tər/",
+      "us": "/ˈvɪz.ɪ.t̬ɚ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "waiter-n",
+      "word": "waiter",
+      "oldUk": null,
+      "newUk": "/ˈweɪ.tər/",
+      "us": "/ˈweɪ.t̬ɚ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "wednesday-n",
+      "word": "Wednesday",
+      "oldUk": null,
+      "newUk": "/ˈwenz.deɪ/",
+      "us": "/ˈwenz.deɪ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "weekend-n",
+      "word": "weekend",
+      "oldUk": null,
+      "newUk": "/ˌwiːkˈend/",
+      "us": "/ˌwiːkˈend/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "weekly-adjadv",
+      "word": "weekly",
+      "oldUk": null,
+      "newUk": "/ˈwiːk.li/",
+      "us": "/ˈwiːk.li/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "windy-adj",
+      "word": "windy",
+      "oldUk": null,
+      "newUk": "/ˈwɪn.di/",
+      "us": "/ˈwɪn.di/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "year-n",
+      "word": "year",
+      "oldUk": null,
+      "newUk": "/jɪər/",
+      "us": "/jɪr/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "zero-nadj",
+      "word": "zero",
+      "oldUk": null,
+      "newUk": "/ˈzɪə.rəʊ/",
+      "us": "/ˈzɪr.oʊ/",
+      "source": "Cambridge Dictionary (UK)"
+    }
+  ],
+  "vocabUkIpaAddedHeteronyms": [
+    {
+      "id": "contract-v",
+      "word": "contract",
+      "primaryPos": "v",
+      "oldUk": null,
+      "newUk": "/kənˈtrækt/",
+      "us": "/ˈkɑːn.trækt/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "permit-v",
+      "word": "permit",
+      "primaryPos": "v",
+      "oldUk": null,
+      "newUk": "/pəˈmɪt/",
+      "us": "/ˈpɝː.mɪt/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "produce-v",
+      "word": "produce",
+      "primaryPos": "v",
+      "oldUk": null,
+      "newUk": "/prəˈdjuːs/",
+      "us": "/prəˈduːs/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "progress-v",
+      "word": "progress",
+      "primaryPos": "v",
+      "oldUk": null,
+      "newUk": "/prəˈɡres/",
+      "us": "/ˈprɑː.ɡres/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "project-v",
+      "word": "project",
+      "primaryPos": "v",
+      "oldUk": null,
+      "newUk": "/prəˈdʒekt/",
+      "us": "/ˈprɑː.dʒekt/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "record-v",
+      "word": "record",
+      "primaryPos": "n",
+      "oldUk": null,
+      "newUk": "/ˈrek.ɔːd/",
+      "us": "/ˈrek.ɚd/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "research-v",
+      "word": "research",
+      "primaryPos": "v",
+      "oldUk": null,
+      "newUk": "/rɪˈsɜːtʃ/",
+      "us": "/ˈriː.sɝːtʃ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "survey-v",
+      "word": "survey",
+      "primaryPos": "v",
+      "oldUk": null,
+      "newUk": "/sɜːˈveɪ/",
+      "us": "/ˈsɝː.veɪ/",
+      "source": "Cambridge Dictionary (UK)"
+    }
+  ],
+  "vocabUkIpaUpdatedFromUs": [
+    {
+      "id": "abscond-v",
+      "word": "abscond",
+      "oldUk": "/əbˈskɑːnd/",
+      "newUk": "/əbˈskɒnd/",
+      "us": "/əbˈskɑːnd/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "admonish-v",
+      "word": "admonish",
+      "oldUk": "/ədˈmɑː.nɪʃ/",
+      "newUk": "/ədˈmɒnɪʃ/",
+      "us": "/ədˈmɑː.nɪʃ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "apportion-v",
+      "word": "apportion",
+      "oldUk": "/əˈpɔːr.ʃən/",
+      "newUk": "/əˈpɔːʃən/",
+      "us": "/əˈpɔːr.ʃən/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "auditorium-n",
+      "word": "auditorium",
+      "oldUk": "/ˌɔː.dɪˈtɔːr.i.əm/",
+      "newUk": "/ˌɔː.dɪˈtɔː.ri.əm/",
+      "us": "/ˌɔː.dɪˈtɔːr.i.əm/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "aver-v",
+      "word": "aver",
+      "oldUk": "/əˈvɜːr/",
+      "newUk": "/əˈvɜː/",
+      "us": "/əˈvɜːr/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "archive-v",
+      "word": "archive",
+      "oldUk": "/ˈɑːrkaɪv/",
+      "newUk": "/ˈɑː.kaɪv/",
+      "us": "/ˈɑːrkaɪv/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "adorn-v",
+      "word": "adorn",
+      "oldUk": "/əˈdɔːrn/",
+      "newUk": "/əˈdɔːn/",
+      "us": "/əˈdɔːrn/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "ardent-a",
+      "word": "ardent",
+      "oldUk": "/ˈɑːrdənt/",
+      "newUk": "/ˈɑː.dənt/",
+      "us": "/ˈɑːrdənt/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "articulate-v",
+      "word": "articulate",
+      "oldUk": "/ɑːrˈtɪkjuleɪt/",
+      "newUk": "/ɑːˈtɪk.jə.leɪt/",
+      "us": "/ɑːrˈtɪkjuleɪt/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "assertive-a",
+      "word": "assertive",
+      "oldUk": "/əˈsɜːrtɪv/",
+      "newUk": "/əˈsɜː.tɪv/",
+      "us": "/əˈsɜːrtɪv/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "averse-a",
+      "word": "averse",
+      "oldUk": "/əˈvɜːrs/",
+      "newUk": "/əˈvɜːs/",
+      "us": "/əˈvɜːrs/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "appropriate-adj",
+      "word": "appropriate",
+      "oldUk": "/əˈproʊpriət/",
+      "newUk": "/əˈprəʊ.pri.ət/",
+      "us": "/əˈproʊpriət/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "barring-prep",
+      "word": "barring",
+      "oldUk": "/ˈbɑːr.ɪŋ/",
+      "newUk": "/ˈbɑː.rɪŋ/",
+      "us": "/ˈbɑːr.ɪŋ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "bode-v",
+      "word": "bode",
+      "oldUk": "/boʊd/",
+      "newUk": "/bəʊd/",
+      "us": "/boʊd/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "broach-v",
+      "word": "broach",
+      "oldUk": "/broʊtʃ/",
+      "newUk": "/brəʊtʃ/",
+      "us": "/broʊtʃ/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "boisterous-a",
+      "word": "boisterous",
+      "oldUk": "/ˈbɔɪstərəs/",
+      "newUk": "/ˈbɔɪ.stər.əs/",
+      "us": "/ˈbɔɪstərəs/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "chaperone-v",
+      "word": "chaperone",
+      "oldUk": "/ˈʃæp.ə.roʊn/",
+      "newUk": "/ˈʃæp.ə.rəʊn/",
+      "us": "/ˈʃæp.ə.roʊn/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "circumspect-adj",
+      "word": "circumspect",
+      "oldUk": "/ˈsɜːr.kəm.spekt/",
+      "newUk": "/ˈsɜː.kəm.spekt/",
+      "us": "/ˈsɜːr.kəm.spekt/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "circumvent-v",
+      "word": "circumvent",
+      "oldUk": "/ˌsɜːr.kəmˈvent/",
+      "newUk": "/ˌsɜː.kəmˈvent/",
+      "us": "/ˌsɜːr.kəmˈvent/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "coalesce-v",
+      "word": "coalesce",
+      "oldUk": "/ˌkoʊ.əˈles/",
+      "newUk": "/kəʊ.əˈles/",
+      "us": "/ˌkoʊ.əˈles/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "coerce-v",
+      "word": "coerce",
+      "oldUk": "/koʊˈɜːrs/",
+      "newUk": "/kəʊˈɜːs/",
+      "us": "/koʊˈɜːrs/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "commensurate-adj",
+      "word": "commensurate",
+      "oldUk": "/kəˈmen.ʃər.ət/",
+      "newUk": "/kəˈmen.sjər.ət/",
+      "us": "/kəˈmen.ʃər.ət/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "comport-v",
+      "word": "comport",
+      "oldUk": "/kəmˈpɔːrt/",
+      "newUk": "/kəmˈpɔːt/",
+      "us": "/kəmˈpɔːrt/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "concourse-n",
+      "word": "concourse",
+      "oldUk": "/ˈkɑːŋ.kɔːrs/",
+      "newUk": "/ˈkɒŋ.kɔːs/",
+      "us": "/ˈkɑːŋ.kɔːrs/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "consternation-n",
+      "word": "consternation",
+      "oldUk": "/ˌkɑːn.stərˈneɪ.ʃən/",
+      "newUk": "/ˌkɒn.stəˈneɪ.ʃən/",
+      "us": "/ˌkɑːn.stərˈneɪ.ʃən/",
+      "source": "Cambridge Dictionary (UK)"
+    },
+    {
+      "id": "copious-adj",
+      "word": "copious",
+      "oldUk": "/ˈkoʊ.pi.əs/",
+      "newUk": "/ˈkəʊ.pi.əs/",
+      "us": "/ˈkoʊ.pi.əs/",
+      "source": "Cambridge Dictionary (UK)"
+    }
+  ],
+  "vocabUkIpaVerifiedUnchanged": [
+    {
+      "id": "augur-v",
+      "word": "augur",
+      "uk": "/ˈɔː.ɡər/",
+      "us": "/ˈɔː.ɡər/",
+      "source": "Cambridge Dictionary (UK) — already matched"
+    },
+    {
+      "id": "aspiring-a",
+      "word": "aspiring",
+      "uk": "/əˈspaɪərɪŋ/",
+      "us": "/əˈspaɪərɪŋ/",
+      "source": "Cambridge Dictionary (UK) — already matched"
+    },
+    {
+      "id": "austere-a",
+      "word": "austere",
+      "uk": "/ɔːˈstɪər/",
+      "us": "/ɔːˈstɪər/",
+      "source": "Cambridge Dictionary (UK) — already matched"
+    },
+    {
+      "id": "acquire-v",
+      "word": "acquire",
+      "uk": "/əˈkwaɪər/",
+      "us": "/əˈkwaɪər/",
+      "source": "Cambridge Dictionary (UK) — already matched"
+    },
+    {
+      "id": "belabor-v",
+      "word": "belabor",
+      "uk": "/bɪˈleɪ.bər/",
+      "us": "/bɪˈleɪ.bər/",
+      "source": "Cambridge Dictionary (UK) — already matched"
+    },
+    {
+      "id": "candor-n",
+      "word": "candor",
+      "uk": "/ˈkæn.dər/",
+      "us": "/ˈkæn.dər/",
+      "source": "Cambridge Dictionary (UK) — already matched"
+    },
+    {
+      "id": "censure-v",
+      "word": "censure",
+      "uk": "/ˈsen.ʃər/",
+      "us": "/ˈsen.ʃər/",
+      "source": "Cambridge Dictionary (UK) — already matched"
+    },
+    {
+      "id": "conjecture-n",
+      "word": "conjecture",
+      "uk": "/kənˈdʒek.tʃər/",
+      "us": "/kənˈdʒek.tʃər/",
+      "source": "Cambridge Dictionary (UK) — already matched"
+    }
+  ],
+  "vocabAddedBatch": [
+    {
+      "id": "baggage-claim-n",
+      "word": "baggage claim",
+      "shard": "B",
+      "cefr": "A2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRAVEL"
+      ],
+      "us": "/ˈbæɡ.ɪdʒ kleɪm/",
+      "uk": "/ˈbæɡ.ɪdʒ kleɪm/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "bandwidth-n",
+      "word": "bandwidth",
+      "shard": "B",
+      "cefr": "C1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "OFFICE"
+      ],
+      "us": "/ˈbændˌwɪtθ/",
+      "uk": "/ˈbænd.wɪtθ/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "banquet-n",
+      "word": "banquet",
+      "shard": "B",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "EVENT",
+        "HOTEL",
+        "FOOD"
+      ],
+      "us": "/ˈbæŋ.kwɪt/",
+      "uk": "/ˈbæŋ.kwɪt/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "billboard-n",
+      "word": "billboard",
+      "shard": "B",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "us": "/ˈbɪl.bɔːrd/",
+      "uk": "/ˈbɪl.bɔːd/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "boarding-pass-n",
+      "word": "boarding pass",
+      "shard": "B",
+      "cefr": "A2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRAVEL"
+      ],
+      "us": "/ˈbɔːr.dɪŋ ˌpæs/",
+      "uk": "/ˈbɔː.dɪŋ ˌpɑːs/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "caterer-n",
+      "word": "caterer",
+      "shard": "C",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "EVENT",
+        "FOOD",
+        "BUSINESS"
+      ],
+      "us": "/ˈkeɪ.t̬ɚ.ər/",
+      "uk": "/ˈkeɪ.tər.ər/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "consortium-n",
+      "word": "consortium",
+      "shard": "C",
+      "cefr": "C1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "BUSINESS",
+        "FINANCE",
+        "LEGAL"
+      ],
+      "us": "/kənˈsɔːr.ʃəm/",
+      "uk": "/kənˈsɔː.ti.əm/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "copyright-n",
+      "word": "copyright",
+      "shard": "C",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "LEGAL",
+        "MARKETING",
+        "TECHNOLOGY"
+      ],
+      "us": "/ˈkɑːp.i.raɪt/",
+      "uk": "/ˈkɒp.i.raɪt/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "cubicle-n",
+      "word": "cubicle",
+      "shard": "C",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "OFFICE",
+        "FACILITY"
+      ],
+      "us": "/ˈkjuː.bɪ.kəl/",
+      "uk": "/ˈkjuː.bɪ.kl/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "departure-lounge-n",
+      "word": "departure lounge",
+      "shard": "D",
+      "cefr": "B1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRAVEL"
+      ],
+      "us": "/dɪˈpɑːr.tʃɚ ˌlaʊndʒ/",
+      "uk": "/dɪˈpɑː.tʃə ˌlaʊndʒ/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "detour-n",
+      "word": "detour",
+      "shard": "D",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "TRANSPORT",
+        "TRAVEL"
+      ],
+      "us": "/ˈdiː.tʊr/",
+      "uk": "/ˈdiː.tɔːr/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "encryption-n",
+      "word": "encryption",
+      "shard": "E",
+      "cefr": "C1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "LEGAL"
+      ],
+      "us": "/ɪnˈkrɪp.ʃən/",
+      "uk": "/ɪnˈkrɪp.ʃən/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "evacuation-n",
+      "word": "evacuation",
+      "shard": "E",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "FACILITY",
+        "HEALTH",
+        "EVENT"
+      ],
+      "us": "/ɪˌvæk.juˈeɪ.ʃən/",
+      "uk": "/ɪˌvæk.juˈeɪ.ʃən/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "firewall-n",
+      "word": "firewall",
+      "shard": "F",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "OFFICE"
+      ],
+      "us": "/ˈfaɪrˌwɔːl/",
+      "uk": "/ˈfaɪə.wɔːl/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "flyer-n",
+      "word": "flyer",
+      "shard": "F",
+      "cefr": "B1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "MARKETING",
+        "EVENT",
+        "BUSINESS"
+      ],
+      "us": "/ˈflaɪ.ɚ/",
+      "uk": "/ˈflaɪ.ər/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "inauguration-n",
+      "word": "inauguration",
+      "shard": "I",
+      "cefr": "C1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "EVENT",
+        "BUSINESS",
+        "CAREER"
+      ],
+      "us": "/ɪˌnɑː.ɡjəˈreɪ.ʃən/",
+      "uk": "/ɪˌnɔː.ɡjʊˈreɪ.ʃən/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "markdown-n",
+      "word": "markdown",
+      "shard": "M",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "SHOPPING",
+        "FINANCE",
+        "MARKETING"
+      ],
+      "us": "/ˈmɑːrk.daʊn/",
+      "uk": "/ˈmɑːk.daʊn/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "overbook-v",
+      "word": "overbook",
+      "shard": "O",
+      "cefr": "B2",
+      "pos": [
+        "v"
+      ],
+      "topics": [
+        "HOTEL",
+        "AIRPORT",
+        "TRAVEL"
+      ],
+      "us": "/ˌoʊ.vɚˈbʊk/",
+      "uk": "/ˌəʊ.vəˈbʊk/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "phishing-n",
+      "word": "phishing",
+      "shard": "P",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "BANKING"
+      ],
+      "us": "/ˈfɪʃ.ɪŋ/",
+      "uk": "/ˈfɪʃ.ɪŋ/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "photocopier-n",
+      "word": "photocopier",
+      "shard": "P",
+      "cefr": "B1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "OFFICE",
+        "FACILITY"
+      ],
+      "us": "/ˈfoʊ.t̬oʊˌkɑː.pi.ɚ/",
+      "uk": "/ˈfəʊ.təʊˌkɒp.i.ər/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "press-release-n",
+      "word": "press release",
+      "shard": "P",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "MARKETING",
+        "COMMUNICATION",
+        "BUSINESS"
+      ],
+      "us": "/ˌpres rɪˈliːs/",
+      "uk": "/ˌpres rɪˈliːs/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "recall-v",
+      "word": "recall",
+      "shard": "R",
+      "cefr": "B2",
+      "pos": [
+        "v",
+        "n"
+      ],
+      "topics": [
+        "QUALITY",
+        "CUSTOMER",
+        "LEGAL"
+      ],
+      "us": "/rɪˈkɑːl/",
+      "uk": "/rɪˈkɔːl/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "refreshment-n",
+      "word": "refreshment",
+      "shard": "R",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "EVENT",
+        "FOOD",
+        "HOTEL"
+      ],
+      "us": "/rɪˈfreʃ.mənt/",
+      "uk": "/rɪˈfreʃ.mənt/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "reroute-v",
+      "word": "reroute",
+      "shard": "R",
+      "cefr": "B2",
+      "pos": [
+        "v"
+      ],
+      "topics": [
+        "TRANSPORT",
+        "SHIPPING",
+        "TRAVEL"
+      ],
+      "us": "/ˌriːˈruːt/",
+      "uk": "/ˌriːˈruːt/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "restock-v",
+      "word": "restock",
+      "shard": "R",
+      "cefr": "B2",
+      "pos": [
+        "v"
+      ],
+      "topics": [
+        "PURCHASING",
+        "SHOPPING",
+        "SHIPPING"
+      ],
+      "us": "/ˌriːˈstɑːk/",
+      "uk": "/ˌriːˈstɒk/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "scaffolding-n",
+      "word": "scaffolding",
+      "shard": "S",
+      "cefr": "C1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "FACILITY"
+      ],
+      "us": "/ˈskæf.əl.dɪŋ/",
+      "uk": "/ˈskæf.əl.dɪŋ/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "shredder-n",
+      "word": "shredder",
+      "shard": "S",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "OFFICE",
+        "FACILITY"
+      ],
+      "us": "/ˈʃred.ɚ/",
+      "uk": "/ˈʃred.ər/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "spreadsheet-n",
+      "word": "spreadsheet",
+      "shard": "S",
+      "cefr": "B1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "OFFICE",
+        "TECHNOLOGY",
+        "FINANCE"
+      ],
+      "us": "/ˈspred.ʃiːt/",
+      "uk": "/ˈspred.ʃiːt/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "stationery-n",
+      "word": "stationery",
+      "shard": "S",
+      "cefr": "B1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "OFFICE",
+        "PURCHASING",
+        "SHOPPING"
+      ],
+      "us": "/ˈsteɪ.ʃən.er.i/",
+      "uk": "/ˈsteɪ.ʃən.ər.i/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "sublease-n",
+      "word": "sublease",
+      "shard": "S",
+      "cefr": "C1",
+      "pos": [
+        "n",
+        "v"
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "LEGAL",
+        "OFFICE"
+      ],
+      "us": "/ˈsʌb.liːs/",
+      "uk": "/ˈsʌb.liːs/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "sublet-v",
+      "word": "sublet",
+      "shard": "S",
+      "cefr": "C1",
+      "pos": [
+        "v"
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "LEGAL",
+        "FINANCE"
+      ],
+      "us": "/ˌsʌbˈlet/",
+      "uk": "/ˌsʌbˈlet/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "syllabus-n",
+      "word": "syllabus",
+      "shard": "S",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "EDUCATION",
+        "CAREER"
+      ],
+      "us": "/ˈsɪl.ə.bəs/",
+      "uk": "/ˈsɪl.ə.bəs/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "teleconference-n",
+      "word": "teleconference",
+      "shard": "T",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "MEETING",
+        "COMMUNICATION",
+        "TECHNOLOGY"
+      ],
+      "us": "/ˈtel.əˌkɑːn.fɚ.əns/",
+      "uk": "/ˈtel.ɪˌkɒn.fər.əns/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "toll-n",
+      "word": "toll",
+      "shard": "T",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "TRANSPORT",
+        "FINANCE",
+        "TRAVEL"
+      ],
+      "us": "/toʊl/",
+      "uk": "/təʊl/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "trademark-n",
+      "word": "trademark",
+      "shard": "T",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "LEGAL",
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "us": "/ˈtreɪd.mɑːrk/",
+      "uk": "/ˈtreɪd.mɑːk/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "tuition-n",
+      "word": "tuition",
+      "shard": "T",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "EDUCATION",
+        "FINANCE"
+      ],
+      "us": "/tuːˈɪʃ.ən/",
+      "uk": "/tjuːˈɪʃ.ən/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "upkeep-n",
+      "word": "upkeep",
+      "shard": "U",
+      "cefr": "C1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "FACILITY",
+        "REAL_ESTATE",
+        "FINANCE"
+      ],
+      "us": "/ˈʌp.kiːp/",
+      "uk": "/ˈʌp.kiːp/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "valet-n",
+      "word": "valet",
+      "shard": "V",
+      "cefr": "B2",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "HOTEL",
+        "TRANSPORT",
+        "CUSTOMER"
+      ],
+      "us": "/væˈleɪ/",
+      "uk": "/ˈvæl.ɪt/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    },
+    {
+      "id": "zoning-n",
+      "word": "zoning",
+      "shard": "Z",
+      "cefr": "C1",
+      "pos": [
+        "n"
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "CONSTRUCTION",
+        "LEGAL"
+      ],
+      "us": "/ˈzoʊ.nɪŋ/",
+      "uk": "/ˈzəʊ.nɪŋ/",
+      "source": "Curated TOEIC expansion; IPA verified via Cambridge Dictionary"
+    }
+  ],
+  "manifestUpdates": {
+    "old": {
+      "totalWords": 2384,
+      "cefrLevels": {
+        "A1": 65,
+        "A2": 264,
+        "B1": 488,
+        "B2": 877,
+        "C1": 690
+      },
+      "ieltsBridge": {
+        "bridgeConfig": "data/ielts/ielts-bridge.json",
+        "academicVocabFile": "data/ielts/academic-vocab-c1-c2.json",
+        "writingPromptsFile": "data/ielts/writing-prompts.json",
+        "speakingBankFile": "data/ielts/speaking-bank.json",
+        "academicVocabCount": 100,
+        "writingPromptCount": 14,
+        "speakingSetCount": 12
+      }
+    },
+    "new": {
+      "totalWords": 2423,
+      "cefrLevels": {
+        "A1": 65,
+        "A2": 266,
+        "B1": 493,
+        "B2": 900,
+        "C1": 699
+      },
+      "ieltsBridge": {
+        "bridgeConfig": "data/ielts/ielts-bridge.json",
+        "academicVocabFile": "data/ielts/academic-vocab-c1-c2.json",
+        "writingPromptsFile": "data/ielts/writing-prompts.json",
+        "speakingBankFile": "data/ielts/speaking-bank.json",
+        "academicVocabCount": 720,
+        "writingPromptCount": 140,
+        "speakingSetCount": 17
+      }
+    },
+    "modifiedShards": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "O",
+      "P",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "Y",
+      "Z"
+    ],
+    "updatedIntegrityFilesCount": 33,
+    "updatedIntegrityFiles": [
+      {
+        "file": "data/ielts/academic-vocab-c1-c2.json",
+        "oldSha1": "4b462610119fe7088e8ff24648f8e9d047515f5c",
+        "newSha1": "dc071c00bf2ae2f41f4820b106fee20490117fe0"
+      },
+      {
+        "file": "data/ielts/writing-prompts.json",
+        "oldSha1": "1544d6398abc2753774995691e8606b88c171c39",
+        "newSha1": "af15eb4e2d20f5724ade76227d9d5e6d3ae672fc"
+      },
+      {
+        "file": "data/learning-path/b1-c1.json",
+        "oldSha1": "0c5da72fe9e1c09eafccf5b28dcd530c7ba4a8bd",
+        "newSha1": "a25ef08d07a35faa1577afd93bb11b6477a776bd"
+      },
+      {
+        "file": "data/learning-path/pre-a1-a1.json",
+        "oldSha1": "433046283453eff428a1601b6d02bf78ae8cda71",
+        "newSha1": "6c02688728afaf664a940f51b0bdf12c872d82cf"
+      },
+      {
+        "file": "data/listening/listening-library.json",
+        "oldSha1": "10dff4153592df6ea2adab1fb3102ae2f4f06b5d",
+        "newSha1": "5a378a0e0847aeb27d7c10a3bcb5a6b30f8896c0"
+      },
+      {
+        "file": "data/practice/part5-sentence-completion.json",
+        "oldSha1": "aea159df329fe68f039439b3a831b6c99ff6cbf1",
+        "newSha1": "dfbd67fdffb58b0c6fdba3b7ad992c8926c879d5"
+      },
+      {
+        "file": "data/readings/reading-library.json",
+        "oldSha1": "f366b78760bd31431fbc2f469f7791b6b0966261",
+        "newSha1": "738f10c92de454b5c973b347453a494fa67fde57"
+      },
+      {
+        "file": "data/related-terms.json",
+        "oldSha1": "344fac7fc85e8debc978fb5c2568d0681a4e4f30",
+        "newSha1": "943ad563c6b4df2c5333b73ac019f9b11c3da0d5"
+      },
+      {
+        "file": "data/vocabulary/A.json",
+        "oldSha1": "cd2bf0cdc2bbbeb5c68d3dbe76a43f8b842e2e76",
+        "newSha1": "347e9a0c9a419ca6aed4b25849a6801115c4373a"
+      },
+      {
+        "file": "data/vocabulary/B.json",
+        "oldSha1": "7bc3b84a25b00da71a0a63e54e68649707cd17f4",
+        "newSha1": "a2d7c18e32f549c183425531e7085ba4f1abd373"
+      },
+      {
+        "file": "data/vocabulary/C.json",
+        "oldSha1": "6902dde4cf38e4c750439b8f15ebf591bcfcbc9b",
+        "newSha1": "6d4bb04b2fcaca4089e2dd032e54be6f7ad32810"
+      },
+      {
+        "file": "data/vocabulary/D.json",
+        "oldSha1": "4a0790c98815d1221d70c52e81c8583ceedc669e",
+        "newSha1": "0dbfc75c1e94b2ebfe3385b3fe5f595e30f470b7"
+      },
+      {
+        "file": "data/vocabulary/E.json",
+        "oldSha1": "3ece381e57feebc49c6fa1a4e6a2843f8e74db02",
+        "newSha1": "07249cf9dea65d4e963d53de6aa30a49cafd2952"
+      },
+      {
+        "file": "data/vocabulary/F.json",
+        "oldSha1": "6362f001fe3e54affd6246cc98866994192e3174",
+        "newSha1": "4c27cbf2b5087bb0cab2328079d27d2653d76194"
+      },
+      {
+        "file": "data/vocabulary/G.json",
+        "oldSha1": "a285e83f2efe451b670b4464dad42dd3f40ede68",
+        "newSha1": "c1095101ce0bcf56578894a80e30f6b9c00a0586"
+      },
+      {
+        "file": "data/vocabulary/H.json",
+        "oldSha1": "2d4a9cef05347022b22309babb020ec716815f93",
+        "newSha1": "baa141b10f9dd4f43af81bac8458f42fbb38f6ca"
+      },
+      {
+        "file": "data/vocabulary/I.json",
+        "oldSha1": "e7e883ea343d9c4abaa176e77dd918dc3026bbce",
+        "newSha1": "633df894a4a53b7361a86a49fa352716b86caaa3"
+      },
+      {
+        "file": "data/vocabulary/J.json",
+        "oldSha1": "59213afa673f60cf4dc188e7354b59a96c7e1a0f",
+        "newSha1": "6e237339bde8b0a6f5b29061cabc10a273c5c716"
+      },
+      {
+        "file": "data/vocabulary/K.json",
+        "oldSha1": "854fdec62358361b381cd7382ad380171705c946",
+        "newSha1": "d7b17b0b3e7d6d16bd08d9bf50fc0edf9de8cb52"
+      },
+      {
+        "file": "data/vocabulary/L.json",
+        "oldSha1": "14d14bd1414972161fd7b7ad51b1c59380f1357d",
+        "newSha1": "7f2a22100d44c664c04680f9cdc67325622b2d24"
+      },
+      {
+        "file": "data/vocabulary/M.json",
+        "oldSha1": "d02ab0b493bc011a93d6b7822b954214e31cb594",
+        "newSha1": "d98dd895578d80c94cf39cfdc048a4a758c7ce3d"
+      },
+      {
+        "file": "data/vocabulary/N.json",
+        "oldSha1": "44a746830257eb7ab4a9c4e3750a9c93128c3a62",
+        "newSha1": "4ff2ecfa0d890818bd2e5f68ec3708a11c2d4aeb"
+      },
+      {
+        "file": "data/vocabulary/O.json",
+        "oldSha1": "720758a9ac84c69a17ea6299cff40f9c3da1b388",
+        "newSha1": "09fe7bae66c08827e1b56d3c9322dafd5349d3df"
+      },
+      {
+        "file": "data/vocabulary/P.json",
+        "oldSha1": "baf91b7f43609eae993b8cc5c236ac3df2bb1388",
+        "newSha1": "b81c87b8118cb369fa2e4b7991eb59c619586dc2"
+      },
+      {
+        "file": "data/vocabulary/Q.json",
+        "oldSha1": "6e867374a688a6eebd489426207ae93af70a4b74",
+        "newSha1": "7f0a081a816e36fc95ac1a9d7c35762970256419"
+      },
+      {
+        "file": "data/vocabulary/R.json",
+        "oldSha1": "49319d0194dde063defb790ea251b5eed1781511",
+        "newSha1": "275698d7bca4e3f3060c672671db8ddff68e50be"
+      },
+      {
+        "file": "data/vocabulary/S.json",
+        "oldSha1": "79bdba021219ab780bd26034c8e698b5faef2572",
+        "newSha1": "f8f1269857e3ffb253f7784520df7cd0251cc9f9"
+      },
+      {
+        "file": "data/vocabulary/T.json",
+        "oldSha1": "646acd58701f5dfdc3f191c4d216dd97cc2365a2",
+        "newSha1": "338baffd44ff5adfdb717f092b025c87e0a40417"
+      },
+      {
+        "file": "data/vocabulary/U.json",
+        "oldSha1": "470dfb5501b704e2448092a9682034ad5992807d",
+        "newSha1": "a67f444d75d6cbdf1066ff1e1c75b180837e5a6b"
+      },
+      {
+        "file": "data/vocabulary/V.json",
+        "oldSha1": "d29390531a692eb413fb336c80fc55ccb2f679b4",
+        "newSha1": "f44e33f704cbdeafd0d51c0e38c94cdd7d0c48c9"
+      },
+      {
+        "file": "data/vocabulary/W.json",
+        "oldSha1": "0b5cf3a33d68dd3041c115e997b762daecfa5b06",
+        "newSha1": "11dc9b66fe04ebcc4174871daf3cca7d14a53e5d"
+      },
+      {
+        "file": "data/vocabulary/Y.json",
+        "oldSha1": "2a2a74068298fbb5ee40c8e1870f9298056c8122",
+        "newSha1": "1559c31a663413f98f292461f70a70402789b9f8"
+      },
+      {
+        "file": "data/vocabulary/Z.json",
+        "oldSha1": "22a4b18b60ab8aa3a8d8cbd676dca961c7ab3309",
+        "newSha1": "b7ce87876538cf1e5efd67441d481b04455a830a"
+      }
+    ]
+  },
+  "postChangeDataSha256": "b8cf1ba41fb570b239f165f2904893c43ae20bfc7ec38588c86aac9d4b922c52",
+  "listeningAssetsSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+  "listeningAssetsUnchanged": true,
+  "preExistingStaleManifestHashes": [
+    "data/ielts/writing-prompts.json",
+    "data/learning-path/b1-c1.json",
+    "data/learning-path/pre-a1-a1.json",
+    "data/listening/listening-library.json",
+    "data/practice/part5-sentence-completion.json",
+    "data/readings/reading-library.json",
+    "data/related-terms.json",
+    "data/vocabulary/N.json",
+    "data/vocabulary/Q.json"
+  ]
+}

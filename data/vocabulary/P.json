@@ -816,7 +816,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈpæs.ən.dʒɚ/"
+        "us": "/ˈpæs.ən.dʒɚ/",
+        "uk": "/ˈpæs.ən.dʒər/"
       },
       "senses": [
         {
@@ -851,9 +852,7 @@
         "passenger information"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "passport-n",
@@ -1019,6 +1018,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "patronize-v",
+      "word": "patronize",
+      "phonetic": {
+        "us": "/ˈpætrənaɪz/",
+        "uk": "/ˈpætrənaɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "lui tới ủng hộ (cửa hàng)",
+          "definition_en": "Frequent a store, theater, or restaurant as a customer."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Locals patronize the café every morning.",
+          "vi": "Người dân địa phương ghé quán cà phê mỗi sáng."
+        }
+      ],
+      "topics": [
+        "SHOPPING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Patronize + business/restaurant.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "pay-raise-n",
@@ -1881,7 +1909,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈpɝː.mɪt/"
+        "us": "/ˈpɝː.mɪt/",
+        "uk": "/pəˈmɪt/"
       },
       "senses": [
         {
@@ -1935,9 +1964,66 @@
         "permit access"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": [],
+      "tips": "Trọng âm UK: (v) /pəˈmɪt/ · (n) /ˈpɜː.mɪt/."
+    },
+    {
+      "id": "perpetual-a",
+      "word": "perpetual",
+      "phonetic": {
+        "us": "/pərˈpetʃuəl/",
+        "uk": "/pərˈpetʃuəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "liên tục, vĩnh viễn",
+          "definition_en": "Never ending or changing."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Software licenses are perpetual or annual.",
+          "vi": "Giấy phép phần mềm có loại vĩnh viễn hoặc theo năm."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Perpetual license/motion.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "persevere-v",
+      "word": "persevere",
+      "phonetic": {
+        "us": "/ˌpɜːrsɪˈvɪər/",
+        "uk": "/ˌpɜːrsɪˈvɪər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "kiên trì, bền bỉ",
+          "definition_en": "Continue in a course of action despite difficulty."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The R&D team persevered through setbacks.",
+          "vi": "Đội R&D kiên trì vượt qua trở ngại."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Persevere + despite/through.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "persist-v",
@@ -2110,6 +2196,35 @@
       ]
     },
     {
+      "id": "pertinent-a",
+      "word": "pertinent",
+      "phonetic": {
+        "us": "/ˈpɜːrtɪnənt/",
+        "uk": "/ˈpɜːrtɪnənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thích đáng, liên quan trực tiếp",
+          "definition_en": "Relevant or applicable to a particular matter."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Attach only pertinent tax receipts.",
+          "vi": "Chỉ đính kèm hóa đơn thuế liên quan."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Pertinent + TO + chủ đề.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "petty-cash-n",
       "word": "petty cash",
       "phonetic": {
@@ -2185,6 +2300,88 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "phishing-n",
+      "word": "phishing",
+      "phonetic": {
+        "us": "/ˈfɪʃ.ɪŋ/",
+        "uk": "/ˈfɪʃ.ɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hình thức lừa đảo giả mạo qua email/tin nhắn",
+          "definition_en": "the fraudulent practice of sending deceptive messages to trick people into revealing sensitive data",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "BANKING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Employees were warned not to click links in suspected phishing emails.",
+          "vi": "Nhân viên được cảnh báo không nhấp vào đường link trong các email nghi là lừa đảo giả mạo.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "phishing email",
+        "phishing scam",
+        "phishing attempt"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
+      "id": "photocopier-n",
+      "word": "photocopier",
+      "phonetic": {
+        "us": "/ˈfoʊ.t̬oʊˌkɑː.pi.ɚ/",
+        "uk": "/ˈfəʊ.təʊˌkɒp.i.ər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "máy photocopy, máy sao chụp tài liệu",
+          "definition_en": "an office machine that makes paper copies of documents quickly",
+          "synonyms": [
+            "copier"
+          ],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please call facilities support if the third-floor photocopier runs out of toner.",
+          "vi": "Vui lòng gọi bộ phận hỗ trợ cơ sở vật chất nếu máy photocopy tầng ba hết mực.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "office photocopier",
+        "color photocopier",
+        "use a photocopier"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "pivotal-adj",
@@ -2383,6 +2580,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "plummet-v",
+      "word": "plummet",
+      "phonetic": {
+        "us": "/ˈplʌmɪt/",
+        "uk": "/ˈplʌmɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "lao dốc, giảm mạnh",
+          "definition_en": "Fall or drop straight down at high speed."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Print ad revenue plummeted last year.",
+          "vi": "Doanh thu quảng cáo báo in giảm mạnh năm ngoái."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Đối nghĩa surge/soar.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "point-of-sale-n",
@@ -2928,6 +3154,35 @@
       ]
     },
     {
+      "id": "pragmatic-a",
+      "word": "pragmatic",
+      "phonetic": {
+        "us": "/præɡˈmætɪk/",
+        "uk": "/præɡˈmætɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thực tế, thực dụng",
+          "definition_en": "Dealing with things sensibly and realistically."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We took a pragmatic approach to staffing.",
+          "vi": "Chúng tôi áp dụng cách tiếp cận thực tế về nhân sự."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Pragmatic solution/approach.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "precaution-n",
       "word": "precaution",
       "phonetic": {
@@ -2964,6 +3219,35 @@
       ]
     },
     {
+      "id": "precipitate-v",
+      "word": "precipitate",
+      "phonetic": {
+        "us": "/prɪˈsɪpɪteɪt/",
+        "uk": "/prɪˈsɪpɪteɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "gây ra đột ngột, đẩy nhanh",
+          "definition_en": "Cause an event to happen suddenly."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Tariffs precipitated price hikes.",
+          "vi": "Thuế quan gây ra đợt tăng giá đột ngột."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Precipitate + crisis/change.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "preclude-v",
       "word": "preclude",
       "phonetic": {
@@ -2998,6 +3282,35 @@
       "tips": "Mẹo: 'preclude + N/V-ing'.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
+    },
+    {
+      "id": "predominant-a",
+      "word": "predominant",
+      "phonetic": {
+        "us": "/prɪˈdɒmɪnənt/",
+        "uk": "/prɪˈdɒmɪnənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "chiếm ưu thế, chủ yếu",
+          "definition_en": "Present as the strongest or main element."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Mobile orders are our predominant channel.",
+          "vi": "Đơn di động là kênh chủ lực của chúng tôi."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Predominant factor/role.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "preemptive-adj",
@@ -3195,7 +3508,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/prɪˈper/"
+        "us": "/prɪˈper/",
+        "uk": "/prɪˈpeər/"
       },
       "senses": [
         {
@@ -3236,9 +3550,7 @@
         "prepare for an interview"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "prepayment-n",
@@ -3530,6 +3842,78 @@
       ]
     },
     {
+      "id": "press-release-n",
+      "word": "press release",
+      "phonetic": {
+        "us": "/ˌpres rɪˈliːs/",
+        "uk": "/ˌpres rɪˈliːs/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thông cáo báo chí",
+          "definition_en": "an official written statement issued to the media to share news or announcements",
+          "synonyms": [
+            "news release"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "COMMUNICATION",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The company will distribute a press release following the merger announcement.",
+          "vi": "Công ty sẽ phát hành thông cáo báo chí sau khi công bố vụ sáp nhập.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "issue a press release",
+        "official press release",
+        "draft a press release"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
+      "id": "prestige-n",
+      "word": "prestige",
+      "phonetic": {
+        "us": "/preˈstiːʒ/",
+        "uk": "/preˈstiːʒ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "uy tín, danh tiếng cao",
+          "definition_en": "Widespread respect and admiration."
+        }
+      ],
+      "examples": [
+        {
+          "en": "ISO certification adds brand prestige.",
+          "vi": "Chứng nhận ISO tăng thêm uy tín thương hiệu."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Brand prestige.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "pretax-adj",
       "word": "pretax",
       "phonetic": {
@@ -3569,6 +3953,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "prevail-v",
+      "word": "prevail",
+      "phonetic": {
+        "us": "/prɪˈveɪl/",
+        "uk": "/prɪˈveɪl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thắng thế, phổ biến",
+          "definition_en": "Prove more powerful than opposing forces."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Quality standards must prevail over speed.",
+          "vi": "Tiêu chuẩn chất lượng phải được đặt trên tốc độ."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Prevail + OVER.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "prevent-v",
@@ -4268,7 +4681,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/prəˈduːs/"
+        "us": "/prəˈduːs/",
+        "uk": "/prəˈdjuːs/"
       },
       "senses": [
         {
@@ -4333,9 +4747,8 @@
         "agricultural produce"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": [],
+      "tips": "Trọng âm UK: (v) /prəˈdjuːs/ · (n) /ˈprɒd.juːs/."
     },
     {
       "id": "product-n",
@@ -4343,7 +4756,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈprɑː.dʌkt/"
+        "us": "/ˈprɑː.dʌkt/",
+        "uk": "/ˈprɒd.ʌkt/"
       },
       "senses": [
         {
@@ -4387,9 +4801,7 @@
         "product launch"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "product-recall-n",
@@ -4817,7 +5229,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈprɑː.ɡres/"
+        "us": "/ˈprɑː.ɡres/",
+        "uk": "/prəˈɡres/"
       },
       "senses": [
         {
@@ -4871,9 +5284,8 @@
         "progress report"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": [],
+      "tips": "Trọng âm UK: (v) /prəˈɡres/ · (n) /ˈprəʊ.ɡres/."
     },
     {
       "id": "prohibit-v",
@@ -4958,7 +5370,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈprɑː.dʒekt/"
+        "us": "/ˈprɑː.dʒekt/",
+        "uk": "/prəˈdʒekt/"
       },
       "senses": [
         {
@@ -5014,9 +5427,8 @@
         "project budget"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": [],
+      "tips": "Trọng âm UK: (v) /prəˈdʒekt/ · (n) /ˈprɒdʒ.ekt/."
     },
     {
       "id": "projection-n",
@@ -5064,6 +5476,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "proliferate-v",
+      "word": "proliferate",
+      "phonetic": {
+        "us": "/prəˈlɪfəreɪt/",
+        "uk": "/prəˈlɪfəreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "gia tăng nhanh chóng",
+          "definition_en": "Increase rapidly in numbers; multiply."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Mobile payment apps have proliferated.",
+          "vi": "Ứng dụng thanh toán di động tăng nhanh chóng."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Proliferate = multiply rapidly.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "prolong-v",
@@ -5358,6 +5799,64 @@
       ]
     },
     {
+      "id": "prone-a",
+      "word": "prone",
+      "phonetic": {
+        "us": "/prəʊn/",
+        "uk": "/prəʊn/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dễ bị, có xu hướng gặp phải",
+          "definition_en": "Likely to suffer from something unpleasant."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Old cables are prone to overheating.",
+          "vi": "Dây cáp cũ dễ bị quá nhiệt."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Prone + TO + N/V-ing.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "propel-v",
+      "word": "propel",
+      "phonetic": {
+        "us": "/prəˈpel/",
+        "uk": "/prəˈpel/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thúc đẩy, đẩy tới trước",
+          "definition_en": "Drive, push, or cause to move forward."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Strong exports propelled Q3 earnings.",
+          "vi": "Xuất khẩu mạnh thúc đẩy lợi nhuận Q3."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Propel + growth/sales.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "property-n",
       "word": "property",
       "cefr_level": "A2",
@@ -5561,6 +6060,64 @@
       ]
     },
     {
+      "id": "prospective-a",
+      "word": "prospective",
+      "phonetic": {
+        "us": "/prəˈspektɪv/",
+        "uk": "/prəˈspektɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tiềm năng, tương lai",
+          "definition_en": "Expected or expecting to be something in the future."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We sent brochures to prospective clients.",
+          "vi": "Chúng tôi gửi tờ giới thiệu cho khách hàng tiềm năng."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Prospective client/buyer/employee.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "prosper-v",
+      "word": "prosper",
+      "phonetic": {
+        "us": "/ˈprɒspər/",
+        "uk": "/ˈprɒspər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phát đạt, thịnh vượng",
+          "definition_en": "Succeed in material terms; be financially successful."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Local shops prospered near the new station.",
+          "vi": "Cửa hàng địa phương phát đạt gần ga mới."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Prosper = thrive.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "protective-n",
       "word": "protective",
       "cefr_level": "B1",
@@ -5686,7 +6243,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/prəˈvaɪd/"
+        "us": "/prəˈvaɪd/",
+        "uk": "/prəˈvaɪd/"
       },
       "senses": [
         {
@@ -5727,9 +6285,7 @@
         "provide support"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "provision-n",
@@ -5844,6 +6400,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "prudent-a",
+      "word": "prudent",
+      "phonetic": {
+        "us": "/ˈpruːdənt/",
+        "uk": "/ˈpruːdənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thận trọng, khôn ngoan",
+          "definition_en": "Acting with or showing care and thought for the future."
+        }
+      ],
+      "examples": [
+        {
+          "en": "It is prudent to keep backup servers.",
+          "vi": "Thật thận trọng khi duy trì máy chủ dự phòng."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Prudent decision/policy.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "punctual-adj",
@@ -6138,6 +6723,35 @@
       ]
     },
     {
+      "id": "purport-v",
+      "word": "purport",
+      "phonetic": {
+        "us": "/pərˈpɔːrt/",
+        "uk": "/pərˈpɔːrt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tự nhận là, có vẻ như",
+          "definition_en": "Appear or claim to be or do something."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The email purported to be from IT support.",
+          "vi": "Email tự nhận là từ bộ phận hỗ trợ IT."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Purport + to be/to V.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "purpose-n",
       "word": "purpose",
       "cefr_level": "A2",
@@ -6179,500 +6793,7 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
-    },
-    {
-      "id": "patronize-v",
-      "word": "patronize",
-      "phonetic": {
-        "us": "/ˈpætrənaɪz/",
-        "uk": "/ˈpætrənaɪz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "lui tới ủng hộ (cửa hàng)",
-          "definition_en": "Frequent a store, theater, or restaurant as a customer."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Locals patronize the café every morning.",
-          "vi": "Người dân địa phương ghé quán cà phê mỗi sáng."
-        }
-      ],
-      "topics": [
-        "SHOPPING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Patronize + business/restaurant.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "perpetual-a",
-      "word": "perpetual",
-      "phonetic": {
-        "us": "/pərˈpetʃuəl/",
-        "uk": "/pərˈpetʃuəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "liên tục, vĩnh viễn",
-          "definition_en": "Never ending or changing."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Software licenses are perpetual or annual.",
-          "vi": "Giấy phép phần mềm có loại vĩnh viễn hoặc theo năm."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Perpetual license/motion.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "persevere-v",
-      "word": "persevere",
-      "phonetic": {
-        "us": "/ˌpɜːrsɪˈvɪər/",
-        "uk": "/ˌpɜːrsɪˈvɪər/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "kiên trì, bền bỉ",
-          "definition_en": "Continue in a course of action despite difficulty."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The R&D team persevered through setbacks.",
-          "vi": "Đội R&D kiên trì vượt qua trở ngại."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Persevere + despite/through.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "pertinent-a",
-      "word": "pertinent",
-      "phonetic": {
-        "us": "/ˈpɜːrtɪnənt/",
-        "uk": "/ˈpɜːrtɪnənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thích đáng, liên quan trực tiếp",
-          "definition_en": "Relevant or applicable to a particular matter."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Attach only pertinent tax receipts.",
-          "vi": "Chỉ đính kèm hóa đơn thuế liên quan."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Pertinent + TO + chủ đề.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "plummet-v",
-      "word": "plummet",
-      "phonetic": {
-        "us": "/ˈplʌmɪt/",
-        "uk": "/ˈplʌmɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "lao dốc, giảm mạnh",
-          "definition_en": "Fall or drop straight down at high speed."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Print ad revenue plummeted last year.",
-          "vi": "Doanh thu quảng cáo báo in giảm mạnh năm ngoái."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Đối nghĩa surge/soar.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "pragmatic-a",
-      "word": "pragmatic",
-      "phonetic": {
-        "us": "/præɡˈmætɪk/",
-        "uk": "/præɡˈmætɪk/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thực tế, thực dụng",
-          "definition_en": "Dealing with things sensibly and realistically."
-        }
-      ],
-      "examples": [
-        {
-          "en": "We took a pragmatic approach to staffing.",
-          "vi": "Chúng tôi áp dụng cách tiếp cận thực tế về nhân sự."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Pragmatic solution/approach.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "precipitate-v",
-      "word": "precipitate",
-      "phonetic": {
-        "us": "/prɪˈsɪpɪteɪt/",
-        "uk": "/prɪˈsɪpɪteɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "gây ra đột ngột, đẩy nhanh",
-          "definition_en": "Cause an event to happen suddenly."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Tariffs precipitated price hikes.",
-          "vi": "Thuế quan gây ra đợt tăng giá đột ngột."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Precipitate + crisis/change.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "predominant-a",
-      "word": "predominant",
-      "phonetic": {
-        "us": "/prɪˈdɒmɪnənt/",
-        "uk": "/prɪˈdɒmɪnənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "chiếm ưu thế, chủ yếu",
-          "definition_en": "Present as the strongest or main element."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Mobile orders are our predominant channel.",
-          "vi": "Đơn di động là kênh chủ lực của chúng tôi."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Predominant factor/role.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "prestige-n",
-      "word": "prestige",
-      "phonetic": {
-        "us": "/preˈstiːʒ/",
-        "uk": "/preˈstiːʒ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "uy tín, danh tiếng cao",
-          "definition_en": "Widespread respect and admiration."
-        }
-      ],
-      "examples": [
-        {
-          "en": "ISO certification adds brand prestige.",
-          "vi": "Chứng nhận ISO tăng thêm uy tín thương hiệu."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Brand prestige.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "prevail-v",
-      "word": "prevail",
-      "phonetic": {
-        "us": "/prɪˈveɪl/",
-        "uk": "/prɪˈveɪl/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "thắng thế, phổ biến",
-          "definition_en": "Prove more powerful than opposing forces."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Quality standards must prevail over speed.",
-          "vi": "Tiêu chuẩn chất lượng phải được đặt trên tốc độ."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Prevail + OVER.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "proliferate-v",
-      "word": "proliferate",
-      "phonetic": {
-        "us": "/prəˈlɪfəreɪt/",
-        "uk": "/prəˈlɪfəreɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "gia tăng nhanh chóng",
-          "definition_en": "Increase rapidly in numbers; multiply."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Mobile payment apps have proliferated.",
-          "vi": "Ứng dụng thanh toán di động tăng nhanh chóng."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Proliferate = multiply rapidly.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "prone-a",
-      "word": "prone",
-      "phonetic": {
-        "us": "/prəʊn/",
-        "uk": "/prəʊn/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "dễ bị, có xu hướng gặp phải",
-          "definition_en": "Likely to suffer from something unpleasant."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Old cables are prone to overheating.",
-          "vi": "Dây cáp cũ dễ bị quá nhiệt."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Prone + TO + N/V-ing.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "propel-v",
-      "word": "propel",
-      "phonetic": {
-        "us": "/prəˈpel/",
-        "uk": "/prəˈpel/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "thúc đẩy, đẩy tới trước",
-          "definition_en": "Drive, push, or cause to move forward."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Strong exports propelled Q3 earnings.",
-          "vi": "Xuất khẩu mạnh thúc đẩy lợi nhuận Q3."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Propel + growth/sales.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "prospective-a",
-      "word": "prospective",
-      "phonetic": {
-        "us": "/prəˈspektɪv/",
-        "uk": "/prəˈspektɪv/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "tiềm năng, tương lai",
-          "definition_en": "Expected or expecting to be something in the future."
-        }
-      ],
-      "examples": [
-        {
-          "en": "We sent brochures to prospective clients.",
-          "vi": "Chúng tôi gửi tờ giới thiệu cho khách hàng tiềm năng."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Prospective client/buyer/employee.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "prosper-v",
-      "word": "prosper",
-      "phonetic": {
-        "us": "/ˈprɒspər/",
-        "uk": "/ˈprɒspər/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "phát đạt, thịnh vượng",
-          "definition_en": "Succeed in material terms; be financially successful."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Local shops prospered near the new station.",
-          "vi": "Cửa hàng địa phương phát đạt gần ga mới."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Prosper = thrive.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "prudent-a",
-      "word": "prudent",
-      "phonetic": {
-        "us": "/ˈpruːdənt/",
-        "uk": "/ˈpruːdənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thận trọng, khôn ngoan",
-          "definition_en": "Acting with or showing care and thought for the future."
-        }
-      ],
-      "examples": [
-        {
-          "en": "It is prudent to keep backup servers.",
-          "vi": "Thật thận trọng khi duy trì máy chủ dự phòng."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Prudent decision/policy.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "purport-v",
-      "word": "purport",
-      "phonetic": {
-        "us": "/pərˈpɔːrt/",
-        "uk": "/pərˈpɔːrt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tự nhận là, có vẻ như",
-          "definition_en": "Appear or claim to be or do something."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The email purported to be from IT support.",
-          "vi": "Email tự nhận là từ bộ phận hỗ trợ IT."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Purport + to be/to V.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
-  "total": 161
+  "total": 164
 }

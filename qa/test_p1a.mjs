@@ -78,7 +78,7 @@ async function main() {
         return els.length === 6 && els.every(e => e.dataset.statStatus === 'loaded');
       });
       const rows = await readStatRows(pg);
-      assert(rows['Từ vựng (chính)'].text.includes('2.384'), `vocab mismatch: ${rows['Từ vựng (chính)'].text}`);
+      assert(rows['Từ vựng (chính)'].text.includes('2.423'), `vocab mismatch: ${rows['Từ vựng (chính)'].text}`);
       assert(rows['Ngữ pháp'].text.includes('154 bài'), `grammar mismatch: ${rows['Ngữ pháp'].text}`);
       assert(rows['Động từ bất quy tắc'].text.includes('150 từ'), `verbs mismatch: ${rows['Động từ bất quy tắc'].text}`);
       assert(rows['Bài nghe'].text.includes('243 hoạt động / 337 tổng'), `listening mismatch: ${rows['Bài nghe'].text}`);
@@ -161,7 +161,7 @@ async function main() {
         assert(rows[k].text.includes('Không tải được'));
       }
       const fullTxt = await pg.innerText('#main');
-      for (const fakeNum of ['2.384', '154 bài', '243', '337', '127', '162', '3.897', '4.003']) {
+      for (const fakeNum of ['2.423', '154 bài', '243', '337', '127', '162', '3.897', '4.003']) {
         assert(!fullTxt.includes(fakeNum), `Hardcoded fake number leaked when failed: ${fakeNum}`);
       }
       results['3_4_multi_fail_and_single_ok'] = 'PASS';
@@ -210,7 +210,7 @@ async function main() {
       }
       const txt = await pg.innerText('#main');
       assert(txt.includes('Đang ngoại tuyến'));
-      for (const fakeNum of ['2.384', '154 bài', '150 từ', '243', '127', '3.897']) {
+      for (const fakeNum of ['2.423', '154 bài', '150 từ', '243', '127', '3.897']) {
         assert(!txt.includes(fakeNum), `Offline without cache leaked fake number ${fakeNum}`);
       }
       results['6_offline_without_cache'] = 'PASS';

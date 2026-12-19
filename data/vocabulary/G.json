@@ -717,6 +717,35 @@
       ]
     },
     {
+      "id": "glean-v",
+      "word": "glean",
+      "phonetic": {
+        "us": "/ɡliːn/",
+        "uk": "/ɡliːn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thu thập từng chút thông tin",
+          "definition_en": "Extract information from various sources."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We gleaned insights from exit interviews.",
+          "vi": "Chúng tôi thu thập thông tin từ phỏng vấn nghỉ việc."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Glean + insights/data.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "global-adj",
       "word": "global",
       "phonetic": {
@@ -796,7 +825,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɡoʊl/"
+        "us": "/ɡoʊl/",
+        "uk": "/ɡəʊl/"
       },
       "senses": [
         {
@@ -829,9 +859,7 @@
         "set a goal"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "goods-n",
@@ -1164,6 +1192,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "gratuitous-a",
+      "word": "gratuitous",
+      "phonetic": {
+        "us": "/ɡrəˈtjuːɪtəs/",
+        "uk": "/ɡrəˈtjuːɪtəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "vô cớ, không cần thiết",
+          "definition_en": "Uncalled for; lacking good reason."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Avoid gratuitous jargon in memos.",
+          "vi": "Tránh thuật ngữ thừa thãi trong thông báo."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Gratuitous = unnecessary.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "gravity-n",
@@ -1590,7 +1647,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɡest/"
+        "us": "/ɡest/",
+        "uk": "/ɡest/"
       },
       "senses": [
         {
@@ -1616,9 +1674,7 @@
       ],
       "collocations": [],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "guidance-n",
@@ -1681,7 +1737,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɡaɪd/"
+        "us": "/ɡaɪd/",
+        "uk": "/ɡaɪd/"
       },
       "senses": [
         {
@@ -1741,9 +1798,7 @@
         "tour guide"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "guideline-n",
@@ -1827,64 +1882,6 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
-    },
-    {
-      "id": "glean-v",
-      "word": "glean",
-      "phonetic": {
-        "us": "/ɡliːn/",
-        "uk": "/ɡliːn/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "thu thập từng chút thông tin",
-          "definition_en": "Extract information from various sources."
-        }
-      ],
-      "examples": [
-        {
-          "en": "We gleaned insights from exit interviews.",
-          "vi": "Chúng tôi thu thập thông tin từ phỏng vấn nghỉ việc."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Glean + insights/data.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "gratuitous-a",
-      "word": "gratuitous",
-      "phonetic": {
-        "us": "/ɡrəˈtjuːɪtəs/",
-        "uk": "/ɡrəˈtjuːɪtəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "vô cớ, không cần thiết",
-          "definition_en": "Uncalled for; lacking good reason."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Avoid gratuitous jargon in memos.",
-          "vi": "Tránh thuật ngữ thừa thãi trong thông báo."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Gratuitous = unnecessary.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
   "total": 46

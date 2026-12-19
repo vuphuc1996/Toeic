@@ -209,6 +209,35 @@
       ]
     },
     {
+      "id": "baffling-a",
+      "word": "baffling",
+      "phonetic": {
+        "us": "/ˈbæflɪŋ/",
+        "uk": "/ˈbæflɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "gây bối rối, khó hiểu",
+          "definition_en": "Impossible to understand; perplexing."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The sudden server error was baffling.",
+          "vi": "Lỗi máy chủ đột ngột thật khó hiểu."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Baffling issue.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "baggage-n",
       "word": "baggage",
       "cefr_level": "A2",
@@ -243,6 +272,47 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "baggage-claim-n",
+      "word": "baggage claim",
+      "phonetic": {
+        "us": "/ˈbæɡ.ɪdʒ kleɪm/",
+        "uk": "/ˈbæɡ.ɪdʒ kleɪm/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "khu vực nhận hành lý ký gửi (ở sân bay)",
+          "definition_en": "the area in an airport where passengers collect checked luggage after a flight",
+          "synonyms": [
+            "luggage reclaim"
+          ],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "After passing immigration, please proceed to baggage claim carousel 4.",
+          "vi": "Sau khi qua khu vực nhập cảnh, vui lòng đi tới băng chuyền nhận hành lý số 4.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "baggage claim area",
+        "baggage claim carousel"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "balance-v",
@@ -445,6 +515,48 @@
       "auditIssues": []
     },
     {
+      "id": "bandwidth-n",
+      "word": "bandwidth",
+      "phonetic": {
+        "us": "/ˈbændˌwɪtθ/",
+        "uk": "/ˈbænd.wɪtθ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "băng thông mạng; năng lực/thời gian đáp ứng công việc",
+          "definition_en": "the capacity of a network connection to transmit data; informally, available time or resources to take on tasks",
+          "synonyms": [
+            "capacity"
+          ],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The office upgraded its internet plan to gain more bandwidth for video calls.",
+          "vi": "Văn phòng đã nâng cấp gói internet để có thêm băng thông cho các cuộc gọi video.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "high bandwidth",
+        "limited bandwidth",
+        "bandwidth capacity"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "banish-v",
       "word": "banish",
       "phonetic": {
@@ -493,7 +605,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/bæŋk/"
+        "us": "/bæŋk/",
+        "uk": "/ˈbæŋk/"
       },
       "senses": [
         {
@@ -525,9 +638,7 @@
         "bank transfer"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "bank-account-n",
@@ -729,6 +840,50 @@
       ]
     },
     {
+      "id": "banquet-n",
+      "word": "banquet",
+      "phonetic": {
+        "us": "/ˈbæŋ.kwɪt/",
+        "uk": "/ˈbæŋ.kwɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tiệc chiêu đãi, dạ tiệc lớn",
+          "definition_en": "a large, formal meal held for many people to celebrate an occasion or honor someone",
+          "synonyms": [
+            "feast",
+            "gala dinner"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "HOTEL",
+        "FOOD"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The annual awards banquet will be hosted in the hotel ballroom on Friday.",
+          "vi": "Tiệc trao giải thường niên sẽ được tổ chức tại phòng đại tiệc của khách sạn vào thứ Sáu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "banquet hall",
+        "awards banquet",
+        "host a banquet"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "barcode-n",
       "word": "barcode",
       "cefr_level": "A2",
@@ -818,11 +973,40 @@
       ]
     },
     {
+      "id": "barren-a",
+      "word": "barren",
+      "phonetic": {
+        "us": "/ˈbærən/",
+        "uk": "/ˈbærən/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "cằn cỗi, trống rỗng",
+          "definition_en": "Too poor to produce; bleak and lifeless."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The barren lobby needs potted plants.",
+          "vi": "Sảnh trống trải cần thêm cây cảnh."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Barren land/space.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "barring-prep",
       "word": "barring",
       "phonetic": {
         "us": "/ˈbɑːr.ɪŋ/",
-        "uk": "/ˈbɑːr.ɪŋ/"
+        "uk": "/ˈbɑː.rɪŋ/"
       },
       "senses": [
         {
@@ -1056,6 +1240,35 @@
       "tips": "Mẹo: 'belabor a point' = nói mãi một ý.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
+    },
+    {
+      "id": "belated-a",
+      "word": "belated",
+      "phonetic": {
+        "us": "/bɪˈleɪtɪd/",
+        "uk": "/bɪˈleɪtɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "muộn màng",
+          "definition_en": "Coming or happening later than should have been."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Please accept our belated apology.",
+          "vi": "Xin hãy nhận lời xin lỗi muộn màng của chúng tôi."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Belated reply/thanks.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "benchmark-n",
@@ -1359,6 +1572,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "benign-a",
+      "word": "benign",
+      "phonetic": {
+        "us": "/bɪˈnaɪn/",
+        "uk": "/bɪˈnaɪn/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "lành tính, vô hại",
+          "definition_en": "Gentle and kindly; not harmful."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The software warning proved benign.",
+          "vi": "Cảnh báo phần mềm hóa ra vô hại."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Benign error/effect.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "bequeath-v",
@@ -1958,6 +2200,48 @@
       ]
     },
     {
+      "id": "billboard-n",
+      "word": "billboard",
+      "phonetic": {
+        "us": "/ˈbɪl.bɔːrd/",
+        "uk": "/ˈbɪl.bɔːd/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "biển quảng cáo cỡ lớn ngoài trời",
+          "definition_en": "a large outdoor board used to display advertisements along roads or in public spaces",
+          "synonyms": [
+            "hoarding"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The marketing team rented a highway billboard to promote the summer launch.",
+          "vi": "Đội ngũ tiếp thị đã thuê một biển quảng cáo trên đường cao tốc để quảng bá đợt ra mắt mùa hè.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "billboard advertisement",
+        "digital billboard",
+        "rent a billboard"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "billing-n",
       "word": "billing",
       "phonetic": {
@@ -2101,6 +2385,35 @@
       "auditIssues": []
     },
     {
+      "id": "bleak-a",
+      "word": "bleak",
+      "phonetic": {
+        "us": "/bliːk/",
+        "uk": "/bliːk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ảm đạm, không khả quan",
+          "definition_en": "Charmless and inhospitable; not hopeful."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Retail forecasts looked bleak in winter.",
+          "vi": "Dự báo bán lẻ trông ảm đạm vào mùa đông."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Bleak outlook.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "blue-collar-adj",
       "word": "blue-collar",
       "cefr_level": "B2",
@@ -2173,6 +2486,35 @@
       ]
     },
     {
+      "id": "blunt-a",
+      "word": "blunt",
+      "phonetic": {
+        "us": "/blʌnt/",
+        "uk": "/blʌnt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thẳng thừng; cùn",
+          "definition_en": "Uncompromisingly forthright; not sharp."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She gave a blunt assessment of delays.",
+          "vi": "Cô ấy đưa ra đánh giá thẳng thừng về sự chậm trễ."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Blunt feedback/tool.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "boarding-n",
       "word": "boarding",
       "cefr_level": "B1",
@@ -2207,6 +2549,48 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "boarding-pass-n",
+      "word": "boarding pass",
+      "phonetic": {
+        "us": "/ˈbɔːr.dɪŋ ˌpæs/",
+        "uk": "/ˈbɔː.dɪŋ ˌpɑːs/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thẻ lên máy bay",
+          "definition_en": "a printed or digital document showing a passenger is allowed to enter an airplane",
+          "synonyms": [
+            "boarding card"
+          ],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please have your passport and boarding pass ready at the departure gate.",
+          "vi": "Vui lòng chuẩn bị sẵn hộ chiếu và thẻ lên máy bay tại cửa khởi hành.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "mobile boarding pass",
+        "print a boarding pass",
+        "scan a boarding pass"
+      ],
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "boardroom-n",
@@ -2250,11 +2634,40 @@
       ]
     },
     {
+      "id": "boast-v",
+      "word": "boast",
+      "phonetic": {
+        "us": "/bəʊst/",
+        "uk": "/bəʊst/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tự hào sở hữu (tính năng/thành tích)",
+          "definition_en": "Possess a feature that is a source of pride."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The hotel boasts a rooftop pool.",
+          "vi": "Khách sạn tự hào có hồ bơi tầng thượng."
+        }
+      ],
+      "topics": [
+        "HOTEL"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Hotel/City boasts + tiện ích.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "bode-v",
       "word": "bode",
       "phonetic": {
         "us": "/boʊd/",
-        "uk": "/boʊd/"
+        "uk": "/bəʊd/"
       },
       "senses": [
         {
@@ -2366,6 +2779,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "boisterous-a",
+      "word": "boisterous",
+      "phonetic": {
+        "us": "/ˈbɔɪstərəs/",
+        "uk": "/ˈbɔɪ.stər.əs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ồn ào, náo nhiệt",
+          "definition_en": "Noisy, energetic, and cheerful."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The trade show floor was boisterous.",
+          "vi": "Sàn hội chợ thương mại rất náo nhiệt."
+        }
+      ],
+      "topics": [
+        "EVENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Boisterous crowd.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "bolster-v",
@@ -2655,12 +3097,42 @@
       ]
     },
     {
+      "id": "boon-n",
+      "word": "boon",
+      "phonetic": {
+        "us": "/buːn/",
+        "uk": "/buːn/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lợi ích lớn, điều may mắn",
+          "definition_en": "A thing that is helpful or beneficial."
+        }
+      ],
+      "examples": [
+        {
+          "en": "High-speed rail is a boon for tourism.",
+          "vi": "Đường sắt cao tốc là cú hích lớn cho du lịch."
+        }
+      ],
+      "topics": [
+        "TRANSPORT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: A boon to/for + ngành.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "borrow-v",
       "word": "borrow",
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈbɑːr.oʊ/"
+        "us": "/ˈbɑːr.oʊ/",
+        "uk": "/ˈbɒr.əʊ/"
       },
       "senses": [
         {
@@ -2700,9 +3172,7 @@
         "borrow equipment"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "borrower-n",
@@ -3290,6 +3760,34 @@
       ]
     },
     {
+      "id": "brief-adj",
+      "word": "brief",
+      "phonetic": {
+        "us": "/briːf/",
+        "uk": "/briːf/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ngắn gọn, vắn tắt",
+          "definition_en": "lasting a short time or using few words"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The director gave a brief overview of Q3 earnings.",
+          "vi": "Giám đốc đã trình bày tổng quan ngắn gọn về doanh thu quý 3."
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "COMMUNICATION"
+      ],
+      "cefr_level": "B1",
+      "tips": "Mẹo: Danh từ briefing là cuộc họp giao ban ngắn.",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "briefing-n",
       "word": "briefing",
       "phonetic": {
@@ -3326,11 +3824,69 @@
       ]
     },
     {
+      "id": "brisk-a",
+      "word": "brisk",
+      "phonetic": {
+        "us": "/brɪsk/",
+        "uk": "/brɪsk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nhanh nhẹn, sôi động (buôn bán)",
+          "definition_en": "Active, fast, and energetic."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Holiday sales were brisk this morning.",
+          "vi": "Doanh số dịp lễ sáng nay rất sôi động."
+        }
+      ],
+      "topics": [
+        "SHOPPING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Brisk business/pace.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "brittle-a",
+      "word": "brittle",
+      "phonetic": {
+        "us": "/ˈbrɪtəl/",
+        "uk": "/ˈbrɪtəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "giòn, dễ gãy/vỡ",
+          "definition_en": "Hard but liable to break or shatter easily."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Cold weather makes plastic brittle.",
+          "vi": "Thời tiết lạnh làm nhựa dễ giòn gãy."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Brittle material.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "broach-v",
       "word": "broach",
       "phonetic": {
         "us": "/broʊtʃ/",
-        "uk": "/broʊtʃ/"
+        "uk": "/brəʊtʃ/"
       },
       "senses": [
         {
@@ -3519,6 +4075,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "browse-v",
+      "word": "browse",
+      "phonetic": {
+        "us": "/braʊz/",
+        "uk": "/braʊz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xem lướt, dạo xem hàng",
+          "definition_en": "Survey goods or web pages casually."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Feel free to browse our new catalog.",
+          "vi": "Cứ thoải mái xem qua danh mục mới của chúng tôi."
+        }
+      ],
+      "topics": [
+        "SHOPPING"
+      ],
+      "cefr_level": "B1",
+      "tips": "Mẹo: Browse + catalog/website.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "budget-nv",
@@ -3998,6 +4583,64 @@
       ]
     },
     {
+      "id": "buoyant-a",
+      "word": "buoyant",
+      "phonetic": {
+        "us": "/ˈbɔɪənt/",
+        "uk": "/ˈbɔɪənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "lạc quan, tăng trưởng sôi nổi",
+          "definition_en": "Cheerful and optimistic; thriving."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Tech stocks remained buoyant in Q2.",
+          "vi": "Cổ phiếu công nghệ duy trì đà tăng tốt Q2."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Buoyant market/mood.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "bureaucracy-n",
+      "word": "bureaucracy",
+      "phonetic": {
+        "us": "/bjʊəˈrɒkrəsi/",
+        "uk": "/bjʊəˈrɒkrəsi/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thủ tục hành chính rườm rà",
+          "definition_en": "Excessively complicated administrative procedure."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Digital forms reduced office bureaucracy.",
+          "vi": "Biểu mẫu số giúp giảm thủ tục rườm rà."
+        }
+      ],
+      "topics": [
+        "OFFICE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Cut bureaucracy = giảm thủ tục.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "burgeon-v",
       "word": "burgeon",
       "phonetic": {
@@ -4081,6 +4724,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "bustling-a",
+      "word": "bustling",
+      "phonetic": {
+        "us": "/ˈbʌslɪŋ/",
+        "uk": "/ˈbʌslɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nhộn nhịp, tấp nập",
+          "definition_en": "Full of energetic and noisy activity."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The terminal is bustling during holidays.",
+          "vi": "Nhà ga tấp nập suốt kỳ nghỉ lễ."
+        }
+      ],
+      "topics": [
+        "AIRPORT"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Bustling market/district/hub.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "buttress-v",
@@ -4276,470 +4948,7 @@
       "tips": "Mẹo: 'bypass + step / traffic / middleman'.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
-    },
-    {
-      "id": "boast-v",
-      "word": "boast",
-      "phonetic": {
-        "us": "/bəʊst/",
-        "uk": "/bəʊst/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tự hào sở hữu (tính năng/thành tích)",
-          "definition_en": "Possess a feature that is a source of pride."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The hotel boasts a rooftop pool.",
-          "vi": "Khách sạn tự hào có hồ bơi tầng thượng."
-        }
-      ],
-      "topics": [
-        "HOTEL"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Hotel/City boasts + tiện ích.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "browse-v",
-      "word": "browse",
-      "phonetic": {
-        "us": "/braʊz/",
-        "uk": "/braʊz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "xem lướt, dạo xem hàng",
-          "definition_en": "Survey goods or web pages casually."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Feel free to browse our new catalog.",
-          "vi": "Cứ thoải mái xem qua danh mục mới của chúng tôi."
-        }
-      ],
-      "topics": [
-        "SHOPPING"
-      ],
-      "cefr_level": "B1",
-      "tips": "Mẹo: Browse + catalog/website.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "bureaucracy-n",
-      "word": "bureaucracy",
-      "phonetic": {
-        "us": "/bjʊəˈrɒkrəsi/",
-        "uk": "/bjʊəˈrɒkrəsi/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thủ tục hành chính rườm rà",
-          "definition_en": "Excessively complicated administrative procedure."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Digital forms reduced office bureaucracy.",
-          "vi": "Biểu mẫu số giúp giảm thủ tục rườm rà."
-        }
-      ],
-      "topics": [
-        "OFFICE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Cut bureaucracy = giảm thủ tục.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "bustling-a",
-      "word": "bustling",
-      "phonetic": {
-        "us": "/ˈbʌslɪŋ/",
-        "uk": "/ˈbʌslɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nhộn nhịp, tấp nập",
-          "definition_en": "Full of energetic and noisy activity."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The terminal is bustling during holidays.",
-          "vi": "Nhà ga tấp nập suốt kỳ nghỉ lễ."
-        }
-      ],
-      "topics": [
-        "AIRPORT"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Bustling market/district/hub.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "baffling-a",
-      "word": "baffling",
-      "phonetic": {
-        "us": "/ˈbæflɪŋ/",
-        "uk": "/ˈbæflɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "gây bối rối, khó hiểu",
-          "definition_en": "Impossible to understand; perplexing."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The sudden server error was baffling.",
-          "vi": "Lỗi máy chủ đột ngột thật khó hiểu."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Baffling issue.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "barren-a",
-      "word": "barren",
-      "phonetic": {
-        "us": "/ˈbærən/",
-        "uk": "/ˈbærən/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "cằn cỗi, trống rỗng",
-          "definition_en": "Too poor to produce; bleak and lifeless."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The barren lobby needs potted plants.",
-          "vi": "Sảnh trống trải cần thêm cây cảnh."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Barren land/space.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "belated-a",
-      "word": "belated",
-      "phonetic": {
-        "us": "/bɪˈleɪtɪd/",
-        "uk": "/bɪˈleɪtɪd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "muộn màng",
-          "definition_en": "Coming or happening later than should have been."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Please accept our belated apology.",
-          "vi": "Xin hãy nhận lời xin lỗi muộn màng của chúng tôi."
-        }
-      ],
-      "topics": [
-        "CUSTOMER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Belated reply/thanks.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "benign-a",
-      "word": "benign",
-      "phonetic": {
-        "us": "/bɪˈnaɪn/",
-        "uk": "/bɪˈnaɪn/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "lành tính, vô hại",
-          "definition_en": "Gentle and kindly; not harmful."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The software warning proved benign.",
-          "vi": "Cảnh báo phần mềm hóa ra vô hại."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Benign error/effect.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "bleak-a",
-      "word": "bleak",
-      "phonetic": {
-        "us": "/bliːk/",
-        "uk": "/bliːk/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "ảm đạm, không khả quan",
-          "definition_en": "Charmless and inhospitable; not hopeful."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Retail forecasts looked bleak in winter.",
-          "vi": "Dự báo bán lẻ trông ảm đạm vào mùa đông."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Bleak outlook.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "blunt-a",
-      "word": "blunt",
-      "phonetic": {
-        "us": "/blʌnt/",
-        "uk": "/blʌnt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thẳng thừng; cùn",
-          "definition_en": "Uncompromisingly forthright; not sharp."
-        }
-      ],
-      "examples": [
-        {
-          "en": "She gave a blunt assessment of delays.",
-          "vi": "Cô ấy đưa ra đánh giá thẳng thừng về sự chậm trễ."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Blunt feedback/tool.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "boisterous-a",
-      "word": "boisterous",
-      "phonetic": {
-        "us": "/ˈbɔɪstərəs/",
-        "uk": "/ˈbɔɪstərəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "ồn ào, náo nhiệt",
-          "definition_en": "Noisy, energetic, and cheerful."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The trade show floor was boisterous.",
-          "vi": "Sàn hội chợ thương mại rất náo nhiệt."
-        }
-      ],
-      "topics": [
-        "EVENT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Boisterous crowd.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "boon-n",
-      "word": "boon",
-      "phonetic": {
-        "us": "/buːn/",
-        "uk": "/buːn/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "lợi ích lớn, điều may mắn",
-          "definition_en": "A thing that is helpful or beneficial."
-        }
-      ],
-      "examples": [
-        {
-          "en": "High-speed rail is a boon for tourism.",
-          "vi": "Đường sắt cao tốc là cú hích lớn cho du lịch."
-        }
-      ],
-      "topics": [
-        "TRANSPORT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: A boon to/for + ngành.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "brisk-a",
-      "word": "brisk",
-      "phonetic": {
-        "us": "/brɪsk/",
-        "uk": "/brɪsk/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nhanh nhẹn, sôi động (buôn bán)",
-          "definition_en": "Active, fast, and energetic."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Holiday sales were brisk this morning.",
-          "vi": "Doanh số dịp lễ sáng nay rất sôi động."
-        }
-      ],
-      "topics": [
-        "SHOPPING"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Brisk business/pace.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "brittle-a",
-      "word": "brittle",
-      "phonetic": {
-        "us": "/ˈbrɪtəl/",
-        "uk": "/ˈbrɪtəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "giòn, dễ gãy/vỡ",
-          "definition_en": "Hard but liable to break or shatter easily."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Cold weather makes plastic brittle.",
-          "vi": "Thời tiết lạnh làm nhựa dễ giòn gãy."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Brittle material.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "buoyant-a",
-      "word": "buoyant",
-      "phonetic": {
-        "us": "/ˈbɔɪənt/",
-        "uk": "/ˈbɔɪənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "lạc quan, tăng trưởng sôi nổi",
-          "definition_en": "Cheerful and optimistic; thriving."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Tech stocks remained buoyant in Q2.",
-          "vi": "Cổ phiếu công nghệ duy trì đà tăng tốt Q2."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Buoyant market/mood.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "brief-adj",
-      "word": "brief",
-      "phonetic": {
-        "us": "/briːf/",
-        "uk": "/briːf/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "ngắn gọn, vắn tắt",
-          "definition_en": "lasting a short time or using few words"
-        }
-      ],
-      "examples": [
-        {
-          "en": "The director gave a brief overview of Q3 earnings.",
-          "vi": "Giám đốc đã trình bày tổng quan ngắn gọn về doanh thu quý 3."
-        }
-      ],
-      "topics": [
-        "MEETING",
-        "COMMUNICATION"
-      ],
-      "cefr_level": "B1",
-      "tips": "Mẹo: Danh từ briefing là cuộc họp giao ban ngắn.",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
-  "total": 120
+  "total": 125
 }

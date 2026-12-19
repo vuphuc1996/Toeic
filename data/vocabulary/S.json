@@ -687,10 +687,40 @@
       ]
     },
     {
+      "id": "saturate-v",
+      "word": "saturate",
+      "phonetic": {
+        "us": "/ˈsætʃəreɪt/",
+        "uk": "/ˈsætʃəreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bão hòa (thị trường)",
+          "definition_en": "Cause to become thoroughly soaked or full."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Budget cafes have saturated downtown.",
+          "vi": "Quán cà phê giá rẻ đã bão hòa khu trung tâm."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Saturated market.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "saturday-n",
       "word": "Saturday",
       "phonetic": {
-        "us": "/ˈsæt̬.ɚ.deɪ/"
+        "us": "/ˈsæt̬.ɚ.deɪ/",
+        "uk": "/ˈsæt.ə.deɪ/"
       },
       "senses": [
         {
@@ -721,9 +751,7 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "savings-account-n",
@@ -796,6 +824,46 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "scaffolding-n",
+      "word": "scaffolding",
+      "phonetic": {
+        "us": "/ˈskæf.əl.dɪŋ/",
+        "uk": "/ˈskæf.əl.dɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "giàn giáo xây dựng",
+          "definition_en": "a temporary metal or wooden structure erected around a building to support workers during construction or repair",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Workers removed the scaffolding once the exterior painting project was complete.",
+          "vi": "Công nhân đã tháo dỡ giàn giáo khi dự án sơn mặt ngoài hoàn tất.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "erect scaffolding",
+        "metal scaffolding",
+        "remove scaffolding"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "scale-n",
@@ -916,6 +984,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "scarcity-n",
+      "word": "scarcity",
+      "phonetic": {
+        "us": "/ˈskeərsəti/",
+        "uk": "/ˈskeərsəti/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự khan hiếm",
+          "definition_en": "The state of being scarce or in short supply."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Chip scarcity slowed laptop assembly.",
+          "vi": "Khan hiếm chip làm chậm lắp ráp laptop."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Scarcity of + nguyên liệu.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "schedule-nv",
@@ -1275,7 +1372,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈsek.ʃən/"
+        "us": "/ˈsek.ʃən/",
+        "uk": "/ˈsek.ʃən/"
       },
       "senses": [
         {
@@ -1310,9 +1408,7 @@
         "section of a report"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "secure-adj",
@@ -1472,6 +1568,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "seize-v",
+      "word": "seize",
+      "phonetic": {
+        "us": "/siːz/",
+        "uk": "/siːz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nắm bắt (cơ hội); tịch thu",
+          "definition_en": "Take hold of suddenly and forcibly."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We must seize this export opportunity.",
+          "vi": "Chúng ta phải nắm bắt cơ hội xuất khẩu này."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Seize an opportunity.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "select-v",
@@ -1704,7 +1829,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈsɝː.vɪs/"
+        "us": "/ˈsɝː.vɪs/",
+        "uk": "/ˈsɜː.vɪs/"
       },
       "senses": [
         {
@@ -1739,9 +1865,7 @@
         "maintenance service"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "service-charge-n",
@@ -2484,6 +2608,77 @@
       ]
     },
     {
+      "id": "shredder-n",
+      "word": "shredder",
+      "phonetic": {
+        "us": "/ˈʃred.ɚ/",
+        "uk": "/ˈʃred.ər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "máy hủy tài liệu/giấy",
+          "definition_en": "a machine used to cut confidential paper documents into thin strips so they cannot be read",
+          "synonyms": [
+            "paper shredder"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "FACILITY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please place outdated client invoices in the shredder instead of the recycling bin.",
+          "vi": "Vui lòng cho các hóa đơn cũ của khách hàng vào máy hủy giấy thay vì thùng tái chế.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "paper shredder",
+        "document shredder",
+        "cross-cut shredder"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
+      "id": "shrewd-a",
+      "word": "shrewd",
+      "phonetic": {
+        "us": "/ʃruːd/",
+        "uk": "/ʃruːd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "sắc sảo, khôn ngoan (kinh doanh)",
+          "definition_en": "Having or showing sharp powers of judgment."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She made a shrewd real estate purchase.",
+          "vi": "Cô ấy thực hiện thương vụ bất động sản khôn ngoan."
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Shrewd investor/move.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "shuttle-n",
       "word": "shuttle",
       "phonetic": {
@@ -2780,6 +2975,64 @@
       ]
     },
     {
+      "id": "simulate-v",
+      "word": "simulate",
+      "phonetic": {
+        "us": "/ˈsɪmjuleɪt/",
+        "uk": "/ˈsɪmjuleɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "mô phỏng",
+          "definition_en": "Imitate the appearance or character of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Software simulates peak server traffic.",
+          "vi": "Phần mềm mô phỏng lưu lượng máy chủ cao điểm."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Simulate + conditions/load.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "simultaneous-a",
+      "word": "simultaneous",
+      "phonetic": {
+        "us": "/ˌsɪməlˈteɪniəs/",
+        "uk": "/ˌsɪməlˈteɪniəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đồng thời, cùng lúc",
+          "definition_en": "Occurring, operating, or done at the same time."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The app launches in simultaneous markets.",
+          "vi": "Ứng dụng ra mắt đồng thời tại các thị trường."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Simultaneous translation/release.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "site-inspection-n",
       "word": "site inspection",
       "phonetic": {
@@ -2864,6 +3117,35 @@
       ]
     },
     {
+      "id": "skeptical-a",
+      "word": "skeptical",
+      "phonetic": {
+        "us": "/ˈskeptɪkəl/",
+        "uk": "/ˈskeptɪkəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "hoài nghi, nghi ngờ",
+          "definition_en": "Not easily convinced; having doubts."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Investors were skeptical of the forecast.",
+          "vi": "Nhà đầu tư hoài nghi về bản dự báo."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Skeptical + ABOUT/OF.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "skill-n",
       "word": "skill",
       "cefr_level": "A2",
@@ -2907,6 +3189,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "slack-n",
+      "word": "slack",
+      "phonetic": {
+        "us": "/slæk/",
+        "uk": "/slæk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự chùng xuống, giai đoạn ế ẩm",
+          "definition_en": "A spell of inactivity or laziness."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Hiring picks up after the winter slack.",
+          "vi": "Tuyển dụng tăng lại sau giai đoạn trầm lắng mùa đông."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Pick up the slack = gánh vác phần việc tồn.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "smoke-detector-n",
@@ -3310,6 +3621,64 @@
       ]
     },
     {
+      "id": "sparse-a",
+      "word": "sparse",
+      "phonetic": {
+        "us": "/spɑːrs/",
+        "uk": "/spɑːrs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thưa thớt, ít ỏi",
+          "definition_en": "Thinly dispersed or scattered."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Attendance was sparse due to the storm.",
+          "vi": "Người tham dự thưa thớt do bão."
+        }
+      ],
+      "topics": [
+        "EVENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Sparse attendance/data.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "spearhead-v",
+      "word": "spearhead",
+      "phonetic": {
+        "us": "/ˈspɪərhed/",
+        "uk": "/ˈspɪərhed/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "dẫn đầu, tiên phong (chiến dịch)",
+          "definition_en": "Lead an attack or movement."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ms. Lin will spearhead our green drive.",
+          "vi": "Cô Lin sẽ dẫn đầu chiến dịch xanh của chúng ta."
+        }
+      ],
+      "topics": [
+        "ENVIRONMENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Spearhead + initiative/project.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "specific-adj",
       "word": "specific",
       "cefr_level": "B1",
@@ -3455,6 +3824,35 @@
       ]
     },
     {
+      "id": "speculate-v",
+      "word": "speculate",
+      "phonetic": {
+        "us": "/ˈspekjuleɪt/",
+        "uk": "/ˈspekjuleɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "suy đoán; đầu cơ",
+          "definition_en": "Form a theory without firm evidence."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Analysts speculate rates may fall soon.",
+          "vi": "Chuyên viên dự đoán lãi suất có thể sớm giảm."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Speculate + about/that.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "sponsor-n",
       "word": "sponsor",
       "phonetic": {
@@ -3539,6 +3937,49 @@
       ]
     },
     {
+      "id": "spreadsheet-n",
+      "word": "spreadsheet",
+      "phonetic": {
+        "us": "/ˈspred.ʃiːt/",
+        "uk": "/ˈspred.ʃiːt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bảng tính điện tử",
+          "definition_en": "a digital document organized in rows and columns for storing, calculating, and analyzing data",
+          "synonyms": [
+            "worksheet"
+          ],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "TECHNOLOGY",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The accountant updated the budget spreadsheet to reflect the revised travel expenses.",
+          "vi": "Kế toán viên đã cập nhật bảng tính ngân sách để phản ánh chi phí đi lại được điều chỉnh.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "budget spreadsheet",
+        "spreadsheet software",
+        "shared spreadsheet"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "sprinkler-n",
       "word": "sprinkler",
       "phonetic": {
@@ -3621,7 +4062,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/stæf/"
+        "us": "/stæf/",
+        "uk": "/stɑːf/"
       },
       "senses": [
         {
@@ -3675,9 +4117,7 @@
         "staff member"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "staffing-n",
@@ -3938,6 +4378,78 @@
       ]
     },
     {
+      "id": "stationery-n",
+      "word": "stationery",
+      "phonetic": {
+        "us": "/ˈsteɪ.ʃən.er.i/",
+        "uk": "/ˈsteɪ.ʃən.ər.i/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "văn phòng phẩm",
+          "definition_en": "writing materials and office paper supplies such as pens, envelopes, and notepads",
+          "synonyms": [
+            "office supplies"
+          ],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "OFFICE",
+        "PURCHASING",
+        "SHOPPING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The administrative assistant orders stationery from a local vendor at the start of each month.",
+          "vi": "Trợ lý hành chính đặt mua văn phòng phẩm từ nhà cung cấp địa phương vào đầu mỗi tháng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "office stationery",
+        "stationery supply",
+        "company stationery"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
+      "id": "staunch-a",
+      "word": "staunch",
+      "phonetic": {
+        "us": "/stɔːntʃ/",
+        "uk": "/stɔːntʃ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "kiên định, trung thành",
+          "definition_en": "Loyal and committed in attitude."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He is a staunch supporter of remote work.",
+          "vi": "Anh ấy là người ủng hộ kiên định làm việc từ xa."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Staunch advocate/supporter.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "stevedore-n",
       "word": "stevedore",
       "phonetic": {
@@ -4019,6 +4531,64 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "stifle-v",
+      "word": "stifle",
+      "phonetic": {
+        "us": "/ˈstaɪfəl/",
+        "uk": "/ˈstaɪfəl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "kìm hãm, bóp nghẹt (sáng tạo)",
+          "definition_en": "Restrain a reaction or stop oneself acting."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Excessive rules stifle team innovation.",
+          "vi": "Quá nhiều quy tắc kìm hãm đổi mới."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Stifle + creativity/growth.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "stimulate-v",
+      "word": "stimulate",
+      "phonetic": {
+        "us": "/ˈstɪmjuleɪt/",
+        "uk": "/ˈstɪmjuleɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "kích thích, thúc đẩy",
+          "definition_en": "Raise levels of activity or interest."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Zero-interest loans stimulate car sales.",
+          "vi": "Vay lãi suất 0% kích thích doanh số ô tô."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Stimulate + demand/economy.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "stipend-n",
@@ -4540,6 +5110,35 @@
       ]
     },
     {
+      "id": "strive-v",
+      "word": "strive",
+      "phonetic": {
+        "us": "/straɪv/",
+        "uk": "/straɪv/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phấn đấu, nỗ lực hết mình",
+          "definition_en": "Make great efforts to achieve something."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We strive to answer tickets within an hour.",
+          "vi": "Chúng tôi nỗ lực trả lời yêu cầu trong một giờ."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Strive + TO V0 / FOR.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "structural-damage-n",
       "word": "structural damage",
       "phonetic": {
@@ -4737,6 +5336,109 @@
       ]
     },
     {
+      "id": "sublease-n",
+      "word": "sublease",
+      "phonetic": {
+        "us": "/ˈsʌb.liːs/",
+        "uk": "/ˈsʌb.liːs/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hợp đồng cho thuê lại",
+          "definition_en": "a lease agreement in which an existing tenant rents out part or all of a property to another tenant",
+          "synonyms": [
+            "sublet"
+          ],
+          "antonyms": [],
+          "cefr_level": "C1"
+        },
+        {
+          "pos": "v",
+          "meaning_vi": "cho thuê lại hoặc thuê lại bất động sản",
+          "definition_en": "to rent out or lease property from an existing tenant under a sublease agreement",
+          "synonyms": [
+            "sublet"
+          ],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "LEGAL",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Written approval from the landlord is required before signing a sublease for the office suite.",
+          "vi": "Cần có sự chấp thuận bằng văn bản của chủ nhà trước khi ký hợp đồng cho thuê lại văn phòng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sublease agreement",
+        "commercial sublease",
+        "sign a sublease"
+      ],
+      "tips": "Trọng âm: (n) /ˈsʌb.liːs/ · (v) /ˌsʌbˈliːs/ (cho thuê lại).",
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
+      "id": "sublet-v",
+      "word": "sublet",
+      "phonetic": {
+        "us": "/ˌsʌbˈlet/",
+        "uk": "/ˌsʌbˈlet/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cho thuê lại (từ người thuê hiện tại)",
+          "definition_en": "to lease part or all of a rented property to another person or business",
+          "synonyms": [
+            "sublease"
+          ],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "REAL_ESTATE",
+        "LEGAL",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "sublet",
+        "v2": "sublet",
+        "v3": "sublet",
+        "ving": "subletting",
+        "vs_es": "sublets"
+      },
+      "examples": [
+        {
+          "en": "Since the team shifted to remote work, the firm plans to sublet two unused floors.",
+          "vi": "Vì đội ngũ chuyển sang làm việc từ xa, công ty dự định cho thuê lại hai tầng bỏ trống.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "sublet an office",
+        "sublet an apartment",
+        "permission to sublet"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "submission-n",
       "word": "submission",
       "cefr_level": "B1",
@@ -4838,6 +5540,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "subordinate-n",
+      "word": "subordinate",
+      "phonetic": {
+        "us": "/səˈbɔːrdɪnət/",
+        "uk": "/səˈbɔːrdɪnət/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhân viên cấp dưới",
+          "definition_en": "A person under the authority or control of another."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Managers must coach their subordinates.",
+          "vi": "Quản lý phải hướng dẫn nhân viên cấp dưới."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Subordinate = junior staff.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "subscribe-v",
@@ -5193,6 +5924,35 @@
       ]
     },
     {
+      "id": "substantiate-v",
+      "word": "substantiate",
+      "phonetic": {
+        "us": "/səbˈstænʃieɪt/",
+        "uk": "/səbˈstænʃieɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chứng minh bằng chứng cứ",
+          "definition_en": "Provide evidence to support or prove the truth of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Provide receipts to substantiate claims.",
+          "vi": "Cung cấp hóa đơn để chứng minh khoản chi."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Substantiate + claim/report.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "succession-n",
       "word": "succession",
       "phonetic": {
@@ -5273,6 +6033,64 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "succinct-a",
+      "word": "succinct",
+      "phonetic": {
+        "us": "/səkˈsɪŋkt/",
+        "uk": "/səkˈsɪŋkt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ngắn gọn, cô đọng",
+          "definition_en": "Briefly and clearly expressed."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Keep executive memos succinct.",
+          "vi": "Giữ thông báo điều hành thật cô đọng."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Đồng nghĩa concise.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "suffice-v",
+      "word": "suffice",
+      "phonetic": {
+        "us": "/səˈfaɪs/",
+        "uk": "/səˈfaɪs/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đủ dùng, đáp ứng đủ",
+          "definition_en": "Be enough or adequate."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A digital receipt will suffice for returns.",
+          "vi": "Biên lai điện tử là đủ để đổi trả hàng."
+        }
+      ],
+      "topics": [
+        "SHOPPING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Will suffice = will be enough.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "sufficient-adj",
@@ -5443,7 +6261,8 @@
       "id": "sunday-n",
       "word": "Sunday",
       "phonetic": {
-        "us": "/ˈsʌn.deɪ/"
+        "us": "/ˈsʌn.deɪ/",
+        "uk": "/ˈsʌn.deɪ/"
       },
       "senses": [
         {
@@ -5474,9 +6293,36 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
+    },
+    {
+      "id": "superficial-a",
+      "word": "superficial",
+      "phonetic": {
+        "us": "/ˌsuːpərˈfɪʃəl/",
+        "uk": "/ˌsuːpərˈfɪʃəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "bề mặt, nông cạn",
+          "definition_en": "Existing or occurring at or on the surface."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Only superficial scratches appeared on the crate.",
+          "vi": "Chỉ có vết xước bề mặt trên thùng hàng."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Superficial damage/review.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "supersede-v",
@@ -5846,7 +6692,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/səˈpɔːrt/"
+        "us": "/səˈpɔːrt/",
+        "uk": "/səˈpɔːt/"
       },
       "senses": [
         {
@@ -5900,9 +6747,36 @@
         "customer support"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
+    },
+    {
+      "id": "suppress-v",
+      "word": "suppress",
+      "phonetic": {
+        "us": "/səˈpres/",
+        "uk": "/səˈpres/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "kìm nén, ngăn chặn",
+          "definition_en": "Forcibly put an end to or prevent dissemination."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Acoustic panels suppress office noise.",
+          "vi": "Tấm tiêu âm giảm tiếng ồn văn phòng."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Suppress + noise/data.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "surcharge-n",
@@ -6033,7 +6907,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈsɝː.veɪ/"
+        "us": "/ˈsɝː.veɪ/",
+        "uk": "/sɜːˈveɪ/"
       },
       "senses": [
         {
@@ -6083,9 +6958,37 @@
         "conduct a survey"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": [],
+      "tips": "Trọng âm UK: (v) /sɜːˈveɪ/ · (n) /ˈsɜː.veɪ/."
+    },
+    {
+      "id": "susceptible-a",
+      "word": "susceptible",
+      "phonetic": {
+        "us": "/səˈseptəbəl/",
+        "uk": "/səˈseptəbəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dễ bị tổn thương/ảnh hưởng",
+          "definition_en": "Likely or liable to be influenced or harmed by."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Unencrypted drives are susceptible to leaks.",
+          "vi": "Ổ đĩa chưa mã hóa dễ bị rò rỉ dữ liệu."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Susceptible + TO.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "suspend-v",
@@ -6315,6 +7218,49 @@
       ]
     },
     {
+      "id": "syllabus-n",
+      "word": "syllabus",
+      "phonetic": {
+        "us": "/ˈsɪl.ə.bəs/",
+        "uk": "/ˈsɪl.ə.bəs/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đề cương khóa học, chương trình giảng dạy",
+          "definition_en": "an outline detailing the topics, schedule, and requirements of a course or training program",
+          "synonyms": [
+            "course outline",
+            "curriculum"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "EDUCATION",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please review the workshop syllabus before arriving on Monday morning.",
+          "vi": "Vui lòng xem qua đề cương buổi hội thảo trước khi đến vào sáng thứ Hai.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "course syllabus",
+        "training syllabus",
+        "updated syllabus"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "symptom-n",
       "word": "symptom",
       "cefr_level": "B1",
@@ -6356,7 +7302,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈsɪs.təm/"
+        "us": "/ˈsɪs.təm/",
+        "uk": "/ˈsɪs.təm/"
       },
       "senses": [
         {
@@ -6389,9 +7336,7 @@
         "payment system"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "system-backup-n",
@@ -6433,645 +7378,7 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
-    },
-    {
-      "id": "saturate-v",
-      "word": "saturate",
-      "phonetic": {
-        "us": "/ˈsætʃəreɪt/",
-        "uk": "/ˈsætʃəreɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "bão hòa (thị trường)",
-          "definition_en": "Cause to become thoroughly soaked or full."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Budget cafes have saturated downtown.",
-          "vi": "Quán cà phê giá rẻ đã bão hòa khu trung tâm."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Saturated market.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "scarcity-n",
-      "word": "scarcity",
-      "phonetic": {
-        "us": "/ˈskeərsəti/",
-        "uk": "/ˈskeərsəti/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sự khan hiếm",
-          "definition_en": "The state of being scarce or in short supply."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Chip scarcity slowed laptop assembly.",
-          "vi": "Khan hiếm chip làm chậm lắp ráp laptop."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Scarcity of + nguyên liệu.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "seize-v",
-      "word": "seize",
-      "phonetic": {
-        "us": "/siːz/",
-        "uk": "/siːz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "nắm bắt (cơ hội); tịch thu",
-          "definition_en": "Take hold of suddenly and forcibly."
-        }
-      ],
-      "examples": [
-        {
-          "en": "We must seize this export opportunity.",
-          "vi": "Chúng ta phải nắm bắt cơ hội xuất khẩu này."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Seize an opportunity.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "shrewd-a",
-      "word": "shrewd",
-      "phonetic": {
-        "us": "/ʃruːd/",
-        "uk": "/ʃruːd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "sắc sảo, khôn ngoan (kinh doanh)",
-          "definition_en": "Having or showing sharp powers of judgment."
-        }
-      ],
-      "examples": [
-        {
-          "en": "She made a shrewd real estate purchase.",
-          "vi": "Cô ấy thực hiện thương vụ bất động sản khôn ngoan."
-        }
-      ],
-      "topics": [
-        "REAL_ESTATE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Shrewd investor/move.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "simulate-v",
-      "word": "simulate",
-      "phonetic": {
-        "us": "/ˈsɪmjuleɪt/",
-        "uk": "/ˈsɪmjuleɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "mô phỏng",
-          "definition_en": "Imitate the appearance or character of."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Software simulates peak server traffic.",
-          "vi": "Phần mềm mô phỏng lưu lượng máy chủ cao điểm."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Simulate + conditions/load.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "simultaneous-a",
-      "word": "simultaneous",
-      "phonetic": {
-        "us": "/ˌsɪməlˈteɪniəs/",
-        "uk": "/ˌsɪməlˈteɪniəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "đồng thời, cùng lúc",
-          "definition_en": "Occurring, operating, or done at the same time."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The app launches in simultaneous markets.",
-          "vi": "Ứng dụng ra mắt đồng thời tại các thị trường."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Simultaneous translation/release.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "skeptical-a",
-      "word": "skeptical",
-      "phonetic": {
-        "us": "/ˈskeptɪkəl/",
-        "uk": "/ˈskeptɪkəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "hoài nghi, nghi ngờ",
-          "definition_en": "Not easily convinced; having doubts."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Investors were skeptical of the forecast.",
-          "vi": "Nhà đầu tư hoài nghi về bản dự báo."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Skeptical + ABOUT/OF.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "slack-n",
-      "word": "slack",
-      "phonetic": {
-        "us": "/slæk/",
-        "uk": "/slæk/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sự chùng xuống, giai đoạn ế ẩm",
-          "definition_en": "A spell of inactivity or laziness."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Hiring picks up after the winter slack.",
-          "vi": "Tuyển dụng tăng lại sau giai đoạn trầm lắng mùa đông."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Pick up the slack = gánh vác phần việc tồn.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "sparse-a",
-      "word": "sparse",
-      "phonetic": {
-        "us": "/spɑːrs/",
-        "uk": "/spɑːrs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thưa thớt, ít ỏi",
-          "definition_en": "Thinly dispersed or scattered."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Attendance was sparse due to the storm.",
-          "vi": "Người tham dự thưa thớt do bão."
-        }
-      ],
-      "topics": [
-        "EVENT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Sparse attendance/data.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "spearhead-v",
-      "word": "spearhead",
-      "phonetic": {
-        "us": "/ˈspɪərhed/",
-        "uk": "/ˈspɪərhed/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "dẫn đầu, tiên phong (chiến dịch)",
-          "definition_en": "Lead an attack or movement."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Ms. Lin will spearhead our green drive.",
-          "vi": "Cô Lin sẽ dẫn đầu chiến dịch xanh của chúng ta."
-        }
-      ],
-      "topics": [
-        "ENVIRONMENT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Spearhead + initiative/project.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "speculate-v",
-      "word": "speculate",
-      "phonetic": {
-        "us": "/ˈspekjuleɪt/",
-        "uk": "/ˈspekjuleɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "suy đoán; đầu cơ",
-          "definition_en": "Form a theory without firm evidence."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Analysts speculate rates may fall soon.",
-          "vi": "Chuyên viên dự đoán lãi suất có thể sớm giảm."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Speculate + about/that.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "staunch-a",
-      "word": "staunch",
-      "phonetic": {
-        "us": "/stɔːntʃ/",
-        "uk": "/stɔːntʃ/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "kiên định, trung thành",
-          "definition_en": "Loyal and committed in attitude."
-        }
-      ],
-      "examples": [
-        {
-          "en": "He is a staunch supporter of remote work.",
-          "vi": "Anh ấy là người ủng hộ kiên định làm việc từ xa."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Staunch advocate/supporter.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "stifle-v",
-      "word": "stifle",
-      "phonetic": {
-        "us": "/ˈstaɪfəl/",
-        "uk": "/ˈstaɪfəl/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "kìm hãm, bóp nghẹt (sáng tạo)",
-          "definition_en": "Restrain a reaction or stop oneself acting."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Excessive rules stifle team innovation.",
-          "vi": "Quá nhiều quy tắc kìm hãm đổi mới."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Stifle + creativity/growth.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "stimulate-v",
-      "word": "stimulate",
-      "phonetic": {
-        "us": "/ˈstɪmjuleɪt/",
-        "uk": "/ˈstɪmjuleɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "kích thích, thúc đẩy",
-          "definition_en": "Raise levels of activity or interest."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Zero-interest loans stimulate car sales.",
-          "vi": "Vay lãi suất 0% kích thích doanh số ô tô."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Stimulate + demand/economy.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "strive-v",
-      "word": "strive",
-      "phonetic": {
-        "us": "/straɪv/",
-        "uk": "/straɪv/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "phấn đấu, nỗ lực hết mình",
-          "definition_en": "Make great efforts to achieve something."
-        }
-      ],
-      "examples": [
-        {
-          "en": "We strive to answer tickets within an hour.",
-          "vi": "Chúng tôi nỗ lực trả lời yêu cầu trong một giờ."
-        }
-      ],
-      "topics": [
-        "CUSTOMER"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Strive + TO V0 / FOR.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "subordinate-n",
-      "word": "subordinate",
-      "phonetic": {
-        "us": "/səˈbɔːrdɪnət/",
-        "uk": "/səˈbɔːrdɪnət/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "nhân viên cấp dưới",
-          "definition_en": "A person under the authority or control of another."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Managers must coach their subordinates.",
-          "vi": "Quản lý phải hướng dẫn nhân viên cấp dưới."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Subordinate = junior staff.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "substantiate-v",
-      "word": "substantiate",
-      "phonetic": {
-        "us": "/səbˈstænʃieɪt/",
-        "uk": "/səbˈstænʃieɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "chứng minh bằng chứng cứ",
-          "definition_en": "Provide evidence to support or prove the truth of."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Provide receipts to substantiate claims.",
-          "vi": "Cung cấp hóa đơn để chứng minh khoản chi."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Substantiate + claim/report.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "succinct-a",
-      "word": "succinct",
-      "phonetic": {
-        "us": "/səkˈsɪŋkt/",
-        "uk": "/səkˈsɪŋkt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "ngắn gọn, cô đọng",
-          "definition_en": "Briefly and clearly expressed."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Keep executive memos succinct.",
-          "vi": "Giữ thông báo điều hành thật cô đọng."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Đồng nghĩa concise.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "suffice-v",
-      "word": "suffice",
-      "phonetic": {
-        "us": "/səˈfaɪs/",
-        "uk": "/səˈfaɪs/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "đủ dùng, đáp ứng đủ",
-          "definition_en": "Be enough or adequate."
-        }
-      ],
-      "examples": [
-        {
-          "en": "A digital receipt will suffice for returns.",
-          "vi": "Biên lai điện tử là đủ để đổi trả hàng."
-        }
-      ],
-      "topics": [
-        "SHOPPING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Will suffice = will be enough.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "superficial-a",
-      "word": "superficial",
-      "phonetic": {
-        "us": "/ˌsuːpərˈfɪʃəl/",
-        "uk": "/ˌsuːpərˈfɪʃəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "bề mặt, nông cạn",
-          "definition_en": "Existing or occurring at or on the surface."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Only superficial scratches appeared on the crate.",
-          "vi": "Chỉ có vết xước bề mặt trên thùng hàng."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Superficial damage/review.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "suppress-v",
-      "word": "suppress",
-      "phonetic": {
-        "us": "/səˈpres/",
-        "uk": "/səˈpres/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "kìm nén, ngăn chặn",
-          "definition_en": "Forcibly put an end to or prevent dissemination."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Acoustic panels suppress office noise.",
-          "vi": "Tấm tiêu âm giảm tiếng ồn văn phòng."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Suppress + noise/data.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "susceptible-a",
-      "word": "susceptible",
-      "phonetic": {
-        "us": "/səˈseptəbəl/",
-        "uk": "/səˈseptəbəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "dễ bị tổn thương/ảnh hưởng",
-          "definition_en": "Likely or liable to be influenced or harmed by."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Unencrypted drives are susceptible to leaks.",
-          "vi": "Ổ đĩa chưa mã hóa dễ bị rò rỉ dữ liệu."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Susceptible + TO.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
-  "total": 167
+  "total": 174
 }

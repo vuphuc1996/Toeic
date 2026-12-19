@@ -964,6 +964,64 @@
       ]
     },
     {
+      "id": "implicate-v",
+      "word": "implicate",
+      "phonetic": {
+        "us": "/ˈɪmplɪkeɪt/",
+        "uk": "/ˈɪmplɪkeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "liên đới, dính líu",
+          "definition_en": "Show someone to be involved in a crime or error."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The audit implicated two suppliers.",
+          "vi": "Kiểm toán chỉ ra hai nhà cung cấp liên đới."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Implicate + in.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "implicit-a",
+      "word": "implicit",
+      "phonetic": {
+        "us": "/ɪmˈplɪsɪt/",
+        "uk": "/ɪmˈplɪsɪt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ngầm hiểu, hàm ý",
+          "definition_en": "Implied though not plainly expressed."
+        }
+      ],
+      "examples": [
+        {
+          "en": "There was implicit agreement on goals.",
+          "vi": "Có sự đồng thuận ngầm về các mục tiêu."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Đối nghĩa explicit.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "import-license-n",
       "word": "import license",
       "phonetic": {
@@ -1136,6 +1194,35 @@
       ]
     },
     {
+      "id": "impoverish-v",
+      "word": "impoverish",
+      "phonetic": {
+        "us": "/ɪmˈpɒvərɪʃ/",
+        "uk": "/ɪmˈpɒvərɪʃ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm suy kiệt, nghèo đi",
+          "definition_en": "Make poor or exhaust strength."
+        }
+      ],
+      "examples": [
+        {
+          "en": "High debt can impoverish small firms.",
+          "vi": "Nợ cao có thể làm kiệt quệ doanh nghiệp nhỏ."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Impoverish = weaken/deplete.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "impromptu-adj",
       "word": "impromptu",
       "phonetic": {
@@ -1170,7 +1257,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪmˈpruːv/"
+        "us": "/ɪmˈpruːv/",
+        "uk": "/ɪmˈpruːv/"
       },
       "senses": [
         {
@@ -1211,9 +1299,7 @@
         "improve quality"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "in-house-adj",
@@ -1289,6 +1375,77 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Trạng từ 'inadvertently' = vô tình.",
       "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": []
+    },
+    {
+      "id": "inaugurate-v",
+      "word": "inaugurate",
+      "phonetic": {
+        "us": "/ɪˈnɔːɡjəreɪt/",
+        "uk": "/ɪˈnɔːɡjəreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "khánh thành, khai trương",
+          "definition_en": "Mark the beginning of an institution or period."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The mayor inaugurated the new rail line.",
+          "vi": "Thị trưởng khánh thành tuyến đường sắt mới."
+        }
+      ],
+      "topics": [
+        "EVENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Inaugurate + facility/service.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "inauguration-n",
+      "word": "inauguration",
+      "phonetic": {
+        "us": "/ɪˌnɑː.ɡjəˈreɪ.ʃən/",
+        "uk": "/ɪˌnɔː.ɡjʊˈreɪ.ʃən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "lễ khánh thành, lễ nhậm chức",
+          "definition_en": "a formal ceremony marking the beginning of a new facility, service, or official term",
+          "synonyms": [
+            "opening ceremony"
+          ],
+          "antonyms": [],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "BUSINESS",
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Local business leaders attended the inauguration of the expanded research center.",
+          "vi": "Các lãnh đạo doanh nghiệp địa phương đã dự lễ khánh thành trung tâm nghiên cứu mở rộng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "inauguration ceremony",
+        "formal inauguration"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
       "auditIssues": []
     },
     {
@@ -1402,12 +1559,71 @@
       "auditIssues": []
     },
     {
+      "id": "incessant-a",
+      "word": "incessant",
+      "phonetic": {
+        "us": "/ɪnˈsesənt/",
+        "uk": "/ɪnˈsesənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "không ngớt, liên miên",
+          "definition_en": "Continuing without pause or interruption."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Incessant rain flooded the parking lot.",
+          "vi": "Mưa không ngớt làm ngập bãi đỗ xe."
+        }
+      ],
+      "topics": [
+        "WEATHER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Incessant noise/rain.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "incidental-a",
+      "word": "incidental",
+      "phonetic": {
+        "us": "/ˌɪnsɪˈdentəl/",
+        "uk": "/ˌɪnsɪˈdentəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "phát sinh phụ, ngoài lề",
+          "definition_en": "Accompanying as a minor consequence."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Incidental hotel fees are not covered.",
+          "vi": "Phí phát sinh nhỏ ở khách sạn không được chi trả."
+        }
+      ],
+      "topics": [
+        "TRAVEL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Incidental expenses.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "include-v",
       "word": "include",
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪnˈkluːd/"
+        "us": "/ɪnˈkluːd/",
+        "uk": "/ɪnˈkluːd/"
       },
       "senses": [
         {
@@ -1448,9 +1664,7 @@
         "include details"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "income-n",
@@ -2049,6 +2263,35 @@
       ]
     },
     {
+      "id": "induce-v",
+      "word": "induce",
+      "phonetic": {
+        "us": "/ɪnˈdjuːs/",
+        "uk": "/ɪnˈdjuːs/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thuyết phục, gây ra",
+          "definition_en": "Succeed in persuading or bringing about."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Discounts induce customers to buy early.",
+          "vi": "Giảm giá thúc đẩy khách mua sớm."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Induce + O + to V.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "induct-v",
       "word": "induct",
       "phonetic": {
@@ -2258,12 +2501,42 @@
       ]
     },
     {
+      "id": "inflexible-a",
+      "word": "inflexible",
+      "phonetic": {
+        "us": "/ɪnˈfleksəbəl/",
+        "uk": "/ɪnˈfleksəbəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "cứng nhắc, không linh hoạt",
+          "definition_en": "Unwilling to change or compromise."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Inflexible schedules hurt morale.",
+          "vi": "Lịch trình cứng nhắc ảnh hưởng tinh thần."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Inflexible policy/terms.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "information-n",
       "word": "information",
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌɪn.fɚˈmeɪ.ʃən/"
+        "us": "/ˌɪn.fɚˈmeɪ.ʃən/",
+        "uk": "/ˌɪn.fəˈmeɪ.ʃən/"
       },
       "senses": [
         {
@@ -2296,9 +2569,7 @@
         "information desk"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "infrastructure-n",
@@ -2344,6 +2615,35 @@
       ]
     },
     {
+      "id": "infringe-v",
+      "word": "infringe",
+      "phonetic": {
+        "us": "/ɪnˈfrɪndʒ/",
+        "uk": "/ɪnˈfrɪndʒ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "vi phạm (bản quyền/quyền lợi)",
+          "definition_en": "Actively break the terms of a law or agreement."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Copying logos infringes trademark rights.",
+          "vi": "Sao chép logo vi phạm quyền thương hiệu."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Infringe + ON/UPON.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "infringement-n",
       "word": "infringement",
       "phonetic": {
@@ -2386,6 +2686,35 @@
       ]
     },
     {
+      "id": "ingenious-a",
+      "word": "ingenious",
+      "phonetic": {
+        "us": "/ɪnˈdʒiːniəs/",
+        "uk": "/ɪnˈdʒiːniəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "khéo léo, sáng tạo tài tình",
+          "definition_en": "Clever, original, and inventive."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An ingenious hinge saves desk space.",
+          "vi": "Bản lề sáng tạo giúp tiết kiệm diện tích bàn."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Ingenious solution/design.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "ingredient-n",
       "word": "ingredient",
       "cefr_level": "B1",
@@ -2420,6 +2749,64 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "inherent-a",
+      "word": "inherent",
+      "phonetic": {
+        "us": "/ɪnˈhɪərənt/",
+        "uk": "/ɪnˈhɪərənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "vốn có, cố hữu",
+          "definition_en": "Existing as a permanent, essential attribute."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Risk is inherent in new ventures.",
+          "vi": "Rủi ro là điều vốn có trong các dự án mới."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Inherent + IN.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "inhibit-v",
+      "word": "inhibit",
+      "phonetic": {
+        "us": "/ɪnˈhɪbɪt/",
+        "uk": "/ɪnˈhɪbɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "kìm hãm, ngăn cản",
+          "definition_en": "Hinder, restrain, or prevent an action."
+        }
+      ],
+      "examples": [
+        {
+          "en": "High fees inhibit small orders.",
+          "vi": "Phí cao kìm hãm các đơn hàng nhỏ."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Inhibit + growth/investment.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "initiative-n",
@@ -2624,6 +3011,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "inquisitive-a",
+      "word": "inquisitive",
+      "phonetic": {
+        "us": "/ɪnˈkwɪzətɪv/",
+        "uk": "/ɪnˈkwɪzətɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "ham học hỏi, tò mò",
+          "definition_en": "Curious or inquiring."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Inquisitive interns learn processes fast.",
+          "vi": "Thực tập sinh ham học hỏi nắm quy trình nhanh."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Inquisitive mind.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "insolvency-n",
@@ -3076,6 +3492,35 @@
       "auditIssues": []
     },
     {
+      "id": "instigate-v",
+      "word": "instigate",
+      "phonetic": {
+        "us": "/ˈɪnstɪɡeɪt/",
+        "uk": "/ˈɪnstɪɡeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "khởi xướng, thúc đẩy",
+          "definition_en": "Bring about or initiate an action."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Management instigated a cost review.",
+          "vi": "Ban quản lý khởi xướng đợt rà soát chi phí."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Instigate + reform/inquiry.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "instruction-n",
       "word": "instruction",
       "cefr_level": "A2",
@@ -3364,6 +3809,64 @@
       ]
     },
     {
+      "id": "intact-a",
+      "word": "intact",
+      "phonetic": {
+        "us": "/ɪnˈtækt/",
+        "uk": "/ɪnˈtækt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nguyên vẹn",
+          "definition_en": "Not damaged or impaired in any way."
+        }
+      ],
+      "examples": [
+        {
+          "en": "All glass panels arrived intact.",
+          "vi": "Mọi tấm kính đến nơi nguyên vẹn."
+        }
+      ],
+      "topics": [
+        "SHIPPING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Arrive/Remain intact.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "integral-a",
+      "word": "integral",
+      "phonetic": {
+        "us": "/ˈɪntɪɡrəl/",
+        "uk": "/ˈɪntɪɡrəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thiết yếu, không thể thiếu",
+          "definition_en": "Necessary to make a whole complete."
+        }
+      ],
+      "examples": [
+        {
+          "en": "QA testing is integral to every release.",
+          "vi": "Kiểm thử QA là phần thiết yếu của mọi bản phát hành."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Integral + TO.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "integrate-v",
       "word": "integrate",
       "phonetic": {
@@ -3451,6 +3954,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "intercept-v",
+      "word": "intercept",
+      "phonetic": {
+        "us": "/ˌɪntərˈsept/",
+        "uk": "/ˌɪntərˈsept/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chặn đứng, đón đầu",
+          "definition_en": "Obstruct someone or something to prevent arrival."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Filters intercept spam before inbox.",
+          "vi": "Bộ lọc chặn thư rác trước khi vào hộp thư."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Intercept + package/signal.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "interest-rate-n",
@@ -3575,6 +4107,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "intermittent-a",
+      "word": "intermittent",
+      "phonetic": {
+        "us": "/ˌɪntərˈmɪtənt/",
+        "uk": "/ˌɪntərˈmɪtənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "gián đoạn, lúc có lúc không",
+          "definition_en": "Occurring at irregular intervals; not continuous."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Intermittent power flickers halted lines.",
+          "vi": "Điện chập chờn làm dừng dây chuyền."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Intermittent outage/rain.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "internship-n",
@@ -3720,6 +4281,35 @@
       ]
     },
     {
+      "id": "intricate-a",
+      "word": "intricate",
+      "phonetic": {
+        "us": "/ˈɪntrɪkət/",
+        "uk": "/ˈɪntrɪkət/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "phức tạp, tinh xảo",
+          "definition_en": "Very complicated or detailed."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Intricate tax rules require experts.",
+          "vi": "Quy định thuế phức tạp cần chuyên gia."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Intricate design/process.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "introduce-v",
       "word": "introduce",
       "cefr_level": "A2",
@@ -3769,6 +4359,64 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "inundate-v",
+      "word": "inundate",
+      "phonetic": {
+        "us": "/ˈɪnʌndeɪt/",
+        "uk": "/ˈɪnʌndeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tràn ngập (đơn hàng/email)",
+          "definition_en": "Overwhelm someone with things or people."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Support was inundated with refund calls.",
+          "vi": "Bộ phận hỗ trợ ngập trong cuộc gọi hoàn tiền."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Be inundated WITH.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "invaluable-a",
+      "word": "invaluable",
+      "phonetic": {
+        "us": "/ɪnˈvæljuəbəl/",
+        "uk": "/ɪnˈvæljuəbəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "vô giá, cực kỳ hữu ích",
+          "definition_en": "Extremely useful; indispensable."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Her bilingual skills proved invaluable.",
+          "vi": "Kỹ năng song ngữ của cô ấy cực kỳ quý giá."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Invaluable = cực kỳ giá trị (KHÔNG phải vô giá trị!).",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "inventory-n",
@@ -4166,7 +4814,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈaɪ.t̬əm/"
+        "us": "/ˈaɪ.t̬əm/",
+        "uk": "/ˈaɪ.təm/"
       },
       "senses": [
         {
@@ -4199,9 +4848,7 @@
         "list of items"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "itemize-v",
@@ -4363,616 +5010,7 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
-    },
-    {
-      "id": "implicate-v",
-      "word": "implicate",
-      "phonetic": {
-        "us": "/ˈɪmplɪkeɪt/",
-        "uk": "/ˈɪmplɪkeɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "liên đới, dính líu",
-          "definition_en": "Show someone to be involved in a crime or error."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The audit implicated two suppliers.",
-          "vi": "Kiểm toán chỉ ra hai nhà cung cấp liên đới."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Implicate + in.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "implicit-a",
-      "word": "implicit",
-      "phonetic": {
-        "us": "/ɪmˈplɪsɪt/",
-        "uk": "/ɪmˈplɪsɪt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "ngầm hiểu, hàm ý",
-          "definition_en": "Implied though not plainly expressed."
-        }
-      ],
-      "examples": [
-        {
-          "en": "There was implicit agreement on goals.",
-          "vi": "Có sự đồng thuận ngầm về các mục tiêu."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Đối nghĩa explicit.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "impoverish-v",
-      "word": "impoverish",
-      "phonetic": {
-        "us": "/ɪmˈpɒvərɪʃ/",
-        "uk": "/ɪmˈpɒvərɪʃ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "làm suy kiệt, nghèo đi",
-          "definition_en": "Make poor or exhaust strength."
-        }
-      ],
-      "examples": [
-        {
-          "en": "High debt can impoverish small firms.",
-          "vi": "Nợ cao có thể làm kiệt quệ doanh nghiệp nhỏ."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Impoverish = weaken/deplete.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "inaugurate-v",
-      "word": "inaugurate",
-      "phonetic": {
-        "us": "/ɪˈnɔːɡjəreɪt/",
-        "uk": "/ɪˈnɔːɡjəreɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "khánh thành, khai trương",
-          "definition_en": "Mark the beginning of an institution or period."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The mayor inaugurated the new rail line.",
-          "vi": "Thị trưởng khánh thành tuyến đường sắt mới."
-        }
-      ],
-      "topics": [
-        "EVENT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Inaugurate + facility/service.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "incessant-a",
-      "word": "incessant",
-      "phonetic": {
-        "us": "/ɪnˈsesənt/",
-        "uk": "/ɪnˈsesənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "không ngớt, liên miên",
-          "definition_en": "Continuing without pause or interruption."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Incessant rain flooded the parking lot.",
-          "vi": "Mưa không ngớt làm ngập bãi đỗ xe."
-        }
-      ],
-      "topics": [
-        "WEATHER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Incessant noise/rain.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "incidental-a",
-      "word": "incidental",
-      "phonetic": {
-        "us": "/ˌɪnsɪˈdentəl/",
-        "uk": "/ˌɪnsɪˈdentəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "phát sinh phụ, ngoài lề",
-          "definition_en": "Accompanying as a minor consequence."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Incidental hotel fees are not covered.",
-          "vi": "Phí phát sinh nhỏ ở khách sạn không được chi trả."
-        }
-      ],
-      "topics": [
-        "TRAVEL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Incidental expenses.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "induce-v",
-      "word": "induce",
-      "phonetic": {
-        "us": "/ɪnˈdjuːs/",
-        "uk": "/ɪnˈdjuːs/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "thuyết phục, gây ra",
-          "definition_en": "Succeed in persuading or bringing about."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Discounts induce customers to buy early.",
-          "vi": "Giảm giá thúc đẩy khách mua sớm."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Induce + O + to V.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "inflexible-a",
-      "word": "inflexible",
-      "phonetic": {
-        "us": "/ɪnˈfleksəbəl/",
-        "uk": "/ɪnˈfleksəbəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "cứng nhắc, không linh hoạt",
-          "definition_en": "Unwilling to change or compromise."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Inflexible schedules hurt morale.",
-          "vi": "Lịch trình cứng nhắc ảnh hưởng tinh thần."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Inflexible policy/terms.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "infringe-v",
-      "word": "infringe",
-      "phonetic": {
-        "us": "/ɪnˈfrɪndʒ/",
-        "uk": "/ɪnˈfrɪndʒ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "vi phạm (bản quyền/quyền lợi)",
-          "definition_en": "Actively break the terms of a law or agreement."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Copying logos infringes trademark rights.",
-          "vi": "Sao chép logo vi phạm quyền thương hiệu."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Infringe + ON/UPON.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "ingenious-a",
-      "word": "ingenious",
-      "phonetic": {
-        "us": "/ɪnˈdʒiːniəs/",
-        "uk": "/ɪnˈdʒiːniəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "khéo léo, sáng tạo tài tình",
-          "definition_en": "Clever, original, and inventive."
-        }
-      ],
-      "examples": [
-        {
-          "en": "An ingenious hinge saves desk space.",
-          "vi": "Bản lề sáng tạo giúp tiết kiệm diện tích bàn."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Ingenious solution/design.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "inherent-a",
-      "word": "inherent",
-      "phonetic": {
-        "us": "/ɪnˈhɪərənt/",
-        "uk": "/ɪnˈhɪərənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "vốn có, cố hữu",
-          "definition_en": "Existing as a permanent, essential attribute."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Risk is inherent in new ventures.",
-          "vi": "Rủi ro là điều vốn có trong các dự án mới."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Inherent + IN.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "inhibit-v",
-      "word": "inhibit",
-      "phonetic": {
-        "us": "/ɪnˈhɪbɪt/",
-        "uk": "/ɪnˈhɪbɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "kìm hãm, ngăn cản",
-          "definition_en": "Hinder, restrain, or prevent an action."
-        }
-      ],
-      "examples": [
-        {
-          "en": "High fees inhibit small orders.",
-          "vi": "Phí cao kìm hãm các đơn hàng nhỏ."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Inhibit + growth/investment.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "inquisitive-a",
-      "word": "inquisitive",
-      "phonetic": {
-        "us": "/ɪnˈkwɪzətɪv/",
-        "uk": "/ɪnˈkwɪzətɪv/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "ham học hỏi, tò mò",
-          "definition_en": "Curious or inquiring."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Inquisitive interns learn processes fast.",
-          "vi": "Thực tập sinh ham học hỏi nắm quy trình nhanh."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Inquisitive mind.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "instigate-v",
-      "word": "instigate",
-      "phonetic": {
-        "us": "/ˈɪnstɪɡeɪt/",
-        "uk": "/ˈɪnstɪɡeɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "khởi xướng, thúc đẩy",
-          "definition_en": "Bring about or initiate an action."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Management instigated a cost review.",
-          "vi": "Ban quản lý khởi xướng đợt rà soát chi phí."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Instigate + reform/inquiry.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "intact-a",
-      "word": "intact",
-      "phonetic": {
-        "us": "/ɪnˈtækt/",
-        "uk": "/ɪnˈtækt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nguyên vẹn",
-          "definition_en": "Not damaged or impaired in any way."
-        }
-      ],
-      "examples": [
-        {
-          "en": "All glass panels arrived intact.",
-          "vi": "Mọi tấm kính đến nơi nguyên vẹn."
-        }
-      ],
-      "topics": [
-        "SHIPPING"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Arrive/Remain intact.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "integral-a",
-      "word": "integral",
-      "phonetic": {
-        "us": "/ˈɪntɪɡrəl/",
-        "uk": "/ˈɪntɪɡrəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thiết yếu, không thể thiếu",
-          "definition_en": "Necessary to make a whole complete."
-        }
-      ],
-      "examples": [
-        {
-          "en": "QA testing is integral to every release.",
-          "vi": "Kiểm thử QA là phần thiết yếu của mọi bản phát hành."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Integral + TO.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "intercept-v",
-      "word": "intercept",
-      "phonetic": {
-        "us": "/ˌɪntərˈsept/",
-        "uk": "/ˌɪntərˈsept/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "chặn đứng, đón đầu",
-          "definition_en": "Obstruct someone or something to prevent arrival."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Filters intercept spam before inbox.",
-          "vi": "Bộ lọc chặn thư rác trước khi vào hộp thư."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Intercept + package/signal.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "intermittent-a",
-      "word": "intermittent",
-      "phonetic": {
-        "us": "/ˌɪntərˈmɪtənt/",
-        "uk": "/ˌɪntərˈmɪtənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "gián đoạn, lúc có lúc không",
-          "definition_en": "Occurring at irregular intervals; not continuous."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Intermittent power flickers halted lines.",
-          "vi": "Điện chập chờn làm dừng dây chuyền."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Intermittent outage/rain.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "intricate-a",
-      "word": "intricate",
-      "phonetic": {
-        "us": "/ˈɪntrɪkət/",
-        "uk": "/ˈɪntrɪkət/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "phức tạp, tinh xảo",
-          "definition_en": "Very complicated or detailed."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Intricate tax rules require experts.",
-          "vi": "Quy định thuế phức tạp cần chuyên gia."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Intricate design/process.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "inundate-v",
-      "word": "inundate",
-      "phonetic": {
-        "us": "/ˈɪnʌndeɪt/",
-        "uk": "/ˈɪnʌndeɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tràn ngập (đơn hàng/email)",
-          "definition_en": "Overwhelm someone with things or people."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Support was inundated with refund calls.",
-          "vi": "Bộ phận hỗ trợ ngập trong cuộc gọi hoàn tiền."
-        }
-      ],
-      "topics": [
-        "CUSTOMER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Be inundated WITH.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "invaluable-a",
-      "word": "invaluable",
-      "phonetic": {
-        "us": "/ɪnˈvæljuəbəl/",
-        "uk": "/ɪnˈvæljuəbəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "vô giá, cực kỳ hữu ích",
-          "definition_en": "Extremely useful; indispensable."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Her bilingual skills proved invaluable.",
-          "vi": "Kỹ năng song ngữ của cô ấy cực kỳ quý giá."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Invaluable = cực kỳ giá trị (KHÔNG phải vô giá trị!).",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
-  "total": 123
+  "total": 124
 }

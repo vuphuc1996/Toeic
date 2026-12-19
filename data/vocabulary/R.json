@@ -940,6 +940,124 @@
       ]
     },
     {
+      "id": "rebut-v",
+      "word": "rebut",
+      "phonetic": {
+        "us": "/rɪˈbʌt/",
+        "uk": "/rɪˈbʌt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bác bỏ, phản biện",
+          "definition_en": "Claim or prove that evidence or an accusation is false."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The firm rebutted the safety claim.",
+          "vi": "Công ty bác bỏ cáo buộc an toàn."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Rebut + claim/argument.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "recall-v",
+      "word": "recall",
+      "phonetic": {
+        "us": "/rɪˈkɑːl/",
+        "uk": "/rɪˈkɔːl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "thu hồi (sản phẩm lỗi); nhớ lại",
+          "definition_en": "to officially ask customers to return a faulty product; to remember something",
+          "synonyms": [
+            "withdraw"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        },
+        {
+          "pos": "n",
+          "meaning_vi": "đợt thu hồi sản phẩm",
+          "definition_en": "an official order requesting the return of defective merchandise",
+          "synonyms": [
+            "product withdrawal"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "QUALITY",
+        "CUSTOMER",
+        "LEGAL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "recall",
+        "v2": "recalled",
+        "v3": "recalled",
+        "ving": "recalling",
+        "vs_es": "recalls"
+      },
+      "examples": [
+        {
+          "en": "The manufacturer decided to recall 5,000 heaters after a wiring defect was found.",
+          "vi": "Nhà sản xuất quyết định thu hồi 5.000 máy sưởi sau khi phát hiện lỗi dây điện.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "product recall",
+        "voluntary recall",
+        "issue a recall"
+      ],
+      "tips": "Trọng âm UK/US: (v) /rɪˈkɔːl/ · (n) /ˈriː.kɔːl/ (đợt thu hồi sản phẩm).",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
+      "id": "recede-v",
+      "word": "recede",
+      "phonetic": {
+        "us": "/rɪˈsiːd/",
+        "uk": "/rɪˈsiːd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "lùi lại, giảm dần",
+          "definition_en": "Go or move back or further away."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Inflation fears began to recede.",
+          "vi": "Lo ngại lạm phát bắt đầu giảm dần."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Recede = subside/pull back.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "receipt-n",
       "word": "receipt",
       "phonetic": {
@@ -1028,7 +1146,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈsiːv/"
+        "us": "/rɪˈsiːv/",
+        "uk": "/rɪˈsiːv/"
       },
       "senses": [
         {
@@ -1069,9 +1188,7 @@
         "receive payment"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "recent-adj",
@@ -1378,7 +1495,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈrek.ɚd/"
+        "us": "/ˈrek.ɚd/",
+        "uk": "/ˈrek.ɔːd/"
       },
       "senses": [
         {
@@ -1435,9 +1553,8 @@
         "record a transaction"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": [],
+      "tips": "Trọng âm UK: (n) /ˈrek.ɔːd/ · (v) /rɪˈkɔːd/."
     },
     {
       "id": "recoup-v",
@@ -2051,6 +2168,50 @@
       ]
     },
     {
+      "id": "refreshment-n",
+      "word": "refreshment",
+      "phonetic": {
+        "us": "/rɪˈfreʃ.mənt/",
+        "uk": "/rɪˈfreʃ.mənt/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đồ ăn nhẹ và thức uống (giải lao)",
+          "definition_en": "light food or drink served to restore energy during a meeting, break, or event",
+          "synonyms": [
+            "light snacks"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "EVENT",
+        "FOOD",
+        "HOTEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Light refreshments will be served in the lobby during the afternoon break.",
+          "vi": "Đồ ăn nhẹ và nước uống sẽ được phục vụ tại sảnh trong giờ nghỉ buổi chiều.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "light refreshments",
+        "serve refreshments",
+        "complimentary refreshments"
+      ],
+      "tips": "Trong bối cảnh hội họp/sự kiện thường dùng số nhiều: refreshments (đồ ăn nhẹ và thức uống).",
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "refund-v",
       "word": "refund",
       "cefr_level": "B1",
@@ -2161,6 +2322,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "refute-v",
+      "word": "refute",
+      "phonetic": {
+        "us": "/rɪˈfjuːt/",
+        "uk": "/rɪˈfjuːt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bác bỏ bằng chứng cứ",
+          "definition_en": "Prove a statement or theory to be wrong."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Lab tests refuted the defect rumor.",
+          "vi": "Thử nghiệm phòng lab bác bỏ tin đồn lỗi."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Refute + allegation/claim.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "register-v",
@@ -2500,6 +2690,64 @@
       ]
     },
     {
+      "id": "reinforce-v",
+      "word": "reinforce",
+      "phonetic": {
+        "us": "/ˌriːɪnˈfɔːrs/",
+        "uk": "/ˌriːɪnˈfɔːrs/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "gia cố, tăng cường",
+          "definition_en": "Strengthen or support an object or idea."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Steel beams reinforce the warehouse roof.",
+          "vi": "Dầm thép gia cố mái kho hàng."
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Reinforce + structure/message.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "reiterate-v",
+      "word": "reiterate",
+      "phonetic": {
+        "us": "/riˈɪtəreɪt/",
+        "uk": "/riˈɪtəreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nhắc lại, nhấn mạnh lại",
+          "definition_en": "Say something again or a number of times for emphasis."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Let me reiterate our refund deadline.",
+          "vi": "Xin nhắc lại hạn chót hoàn tiền của chúng tôi."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Reiterate = repeat for emphasis.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "reject-v",
       "word": "reject",
       "cefr_level": "B1",
@@ -2705,6 +2953,35 @@
       ]
     },
     {
+      "id": "relinquish-v",
+      "word": "relinquish",
+      "phonetic": {
+        "us": "/rɪˈlɪŋkwɪʃ/",
+        "uk": "/rɪˈlɪŋkwɪʃ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "từ bỏ, chuyển giao (quyền/vị trí)",
+          "definition_en": "Voluntarily cease to keep or claim; give up."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He will relinquish his role in June.",
+          "vi": "Ông ấy sẽ bàn giao vai trò vào tháng Sáu."
+        }
+      ],
+      "topics": [
+        "CAREER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Relinquish + control/post.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "relocate-v",
       "word": "relocate",
       "phonetic": {
@@ -2793,6 +3070,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "reluctant-a",
+      "word": "reluctant",
+      "phonetic": {
+        "us": "/rɪˈlʌktənt/",
+        "uk": "/rɪˈlʌktənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "miễn cưỡng, do dự",
+          "definition_en": "Unwilling and hesitant."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Suppliers were reluctant to cut prices.",
+          "vi": "Nhà cung cấp ngần ngại giảm giá."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Reluctant + TO + V0.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "remain-v",
@@ -2886,6 +3192,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "remedy-n",
+      "word": "remedy",
+      "phonetic": {
+        "us": "/ˈremədi/",
+        "uk": "/ˈremədi/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "biện pháp khắc phục",
+          "definition_en": "A means of counteracting or eliminating something undesirable."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Adding staff is the fastest remedy.",
+          "vi": "Thêm nhân sự là biện pháp khắc phục nhanh nhất."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Effective remedy.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "remind-v",
@@ -3108,6 +3443,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "render-v",
+      "word": "render",
+      "phonetic": {
+        "us": "/ˈrendər/",
+        "uk": "/ˈrendər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cung cấp (dịch vụ); làm cho trở nên",
+          "definition_en": "Provide or give; cause to be."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Services rendered are billed monthly.",
+          "vi": "Dịch vụ đã cung cấp được xuất hóa đơn hàng tháng."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Services rendered / render obsolete.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "renew-v",
@@ -3336,7 +3700,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rent/"
+        "us": "/rent/",
+        "uk": "/rent/"
       },
       "senses": [
         {
@@ -3379,9 +3744,7 @@
         "rent office space"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "repair-nv",
@@ -3740,6 +4103,35 @@
       ]
     },
     {
+      "id": "replicate-v",
+      "word": "replicate",
+      "phonetic": {
+        "us": "/ˈreplɪkeɪt/",
+        "uk": "/ˈreplɪkeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tái tạo, nhân rộng mô hình",
+          "definition_en": "Make an exact copy of; reproduce."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We aim to replicate this store model.",
+          "vi": "Chúng tôi muốn nhân rộng mô hình cửa hàng này."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Replicate + success/results.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "repossession-n",
       "word": "repossession",
       "phonetic": {
@@ -3780,6 +4172,64 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "reprimand-v",
+      "word": "reprimand",
+      "phonetic": {
+        "us": "/ˈreprɪmænd/",
+        "uk": "/ˈreprɪmænd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "khiển trách",
+          "definition_en": "Rebuke someone officially."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Staff are reprimanded for safety breaches.",
+          "vi": "Nhân viên bị khiển trách nếu vi phạm an toàn."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Reprimand + FOR.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "repudiate-v",
+      "word": "repudiate",
+      "phonetic": {
+        "us": "/rɪˈpjuːdieɪt/",
+        "uk": "/rɪˈpjuːdieɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bác bỏ, từ chối công nhận",
+          "definition_en": "Refuse to accept or be associated with."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The board repudiated the unauthorized memo.",
+          "vi": "Hội đồng bác bỏ thông báo chưa được phép."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Repudiate + claim/contract.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "request-v",
@@ -4021,6 +4471,56 @@
       ]
     },
     {
+      "id": "reroute-v",
+      "word": "reroute",
+      "phonetic": {
+        "us": "/ˌriːˈruːt/",
+        "uk": "/ˌriːˈruːt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "điều hướng lại, chuyển sang lộ trình khác",
+          "definition_en": "to send a vehicle, shipment, or message along a different path or route",
+          "synonyms": [
+            "redirect",
+            "divert"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TRANSPORT",
+        "SHIPPING",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "reroute",
+        "v2": "rerouted",
+        "v3": "rerouted",
+        "ving": "rerouting",
+        "vs_es": "reroutes"
+      },
+      "examples": [
+        {
+          "en": "Due to severe storms, the logistics team had to reroute shipments through Dallas.",
+          "vi": "Do bão lớn, đội ngũ hậu cần phải chuyển hướng các lô hàng qua Dallas.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "reroute traffic",
+        "reroute a shipment",
+        "reroute a call"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "reschedule-v",
       "word": "reschedule",
       "phonetic": {
@@ -4116,7 +4616,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈriː.sɝːtʃ/"
+        "us": "/ˈriː.sɝːtʃ/",
+        "uk": "/rɪˈsɜːtʃ/"
       },
       "senses": [
         {
@@ -4166,9 +4667,8 @@
         "conduct research"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": [],
+      "tips": "UK thường đọc /rɪˈsɜːtʃ/ hoặc /ˈriː.sɜːtʃ/ (n)."
     },
     {
       "id": "reservation-n",
@@ -4380,6 +4880,64 @@
       ]
     },
     {
+      "id": "resilient-a",
+      "word": "resilient",
+      "phonetic": {
+        "us": "/rɪˈzɪliənt/",
+        "uk": "/rɪˈzɪliənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "kiên cường, phục hồi nhanh",
+          "definition_en": "Able to withstand or recover quickly from difficult conditions."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our supply chain proved resilient.",
+          "vi": "Chuỗi cung ứng chứng tỏ khả năng phục hồi tốt."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Resilient + economy/system.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "resolute-a",
+      "word": "resolute",
+      "phonetic": {
+        "us": "/ˈrezəluːt/",
+        "uk": "/ˈrezəluːt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "kiên quyết, dứt khoát",
+          "definition_en": "Admirably purposeful, determined, and unwavering."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Management stayed resolute on quality.",
+          "vi": "Ban quản lý kiên quyết giữ chuẩn chất lượng."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Resolute + stance/commitment.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "resolution-n",
       "word": "resolution",
       "phonetic": {
@@ -4523,6 +5081,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "respective-a",
+      "word": "respective",
+      "phonetic": {
+        "us": "/rɪˈspektɪv/",
+        "uk": "/rɪˈspektɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tương ứng của từng người/bên",
+          "definition_en": "Belonging or relating separately to each."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Leads returned to their respective desks.",
+          "vi": "Các trưởng nhóm quay về bàn làm việc tương ứng."
+        }
+      ],
+      "topics": [
+        "OFFICE"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Their respective + N(số nhiều).",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "respond-v",
@@ -4799,6 +5386,55 @@
       ]
     },
     {
+      "id": "restock-v",
+      "word": "restock",
+      "phonetic": {
+        "us": "/ˌriːˈstɑːk/",
+        "uk": "/ˌriːˈstɒk/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bổ sung hàng tồn kho, nhập thêm hàng lên kệ",
+          "definition_en": "to fill a store, shelf, or warehouse with a fresh supply of goods",
+          "synonyms": [
+            "replenish"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "SHOPPING",
+        "SHIPPING"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "restock",
+        "v2": "restocked",
+        "v3": "restocked",
+        "ving": "restocking",
+        "vs_es": "restocks"
+      },
+      "examples": [
+        {
+          "en": "Warehouse staff worked overnight to restock the best-selling electronics before the sale.",
+          "vi": "Nhân viên kho làm việc xuyên đêm để bổ sung các mặt hàng điện tử bán chạy trước đợt khuyến mãi.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "restock shelves",
+        "restock inventory",
+        "restocking fee"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "restocking-fee-n",
       "word": "restocking fee",
       "phonetic": {
@@ -4935,7 +5571,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈzʌlt/"
+        "us": "/rɪˈzʌlt/",
+        "uk": "/rɪˈzʌlt/"
       },
       "senses": [
         {
@@ -4988,6 +5625,40 @@
         "final result",
         "result in"
       ],
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": []
+    },
+    {
+      "id": "r-sum-n",
+      "word": "résumé",
+      "cefr_level": "A2",
+      "level_basis": "editorial-estimate",
+      "phonetic": {
+        "us": "/ˈrez.ə.meɪ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sơ yếu lý lịch; CV",
+          "definition_en": "a document describing education and work experience",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "A2"
+        }
+      ],
+      "topics": [
+        "CAREER"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Please attach your résumé to the application.",
+          "vi": "Vui lòng đính kèm CV vào đơn ứng tuyển.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
@@ -5170,6 +5841,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "retaliate-v",
+      "word": "retaliate",
+      "phonetic": {
+        "us": "/rɪˈtælieɪt/",
+        "uk": "/rɪˈtælieɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "trả đũa (thuế/thương mại)",
+          "definition_en": "Make an attack or return like for like."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Rivals may retaliate with lower prices.",
+          "vi": "Đối thủ có thể đáp trả bằng giá thấp hơn."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Retaliate + against/with.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "retention-n",
@@ -5659,6 +6359,35 @@
       ]
     },
     {
+      "id": "revamp-v",
+      "word": "revamp",
+      "phonetic": {
+        "us": "/ˌriːˈvæmp/",
+        "uk": "/ˌriːˈvæmp/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cải tiến, làm mới diện mạo",
+          "definition_en": "Give new and improved form or appearance to."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We revamped our checkout web page.",
+          "vi": "Chúng tôi làm mới trang thanh toán web."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Revamp + website/menu.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "revenue-n",
       "word": "revenue",
       "phonetic": {
@@ -6056,6 +6785,35 @@
       ]
     },
     {
+      "id": "rigorous-a",
+      "word": "rigorous",
+      "phonetic": {
+        "us": "/ˈrɪɡərəs/",
+        "uk": "/ˈrɪɡərəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nghiêm ngặt, khắt khe",
+          "definition_en": "Extremely thorough, exhaustive, or accurate."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Every batch undergoes rigorous testing.",
+          "vi": "Mỗi lô hàng đều qua kiểm tra nghiêm ngặt."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Rigorous standards/testing.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "risk-v",
       "word": "risk",
       "cefr_level": "B1",
@@ -6118,6 +6876,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "robust-a",
+      "word": "robust",
+      "phonetic": {
+        "us": "/rəʊˈbʌst/",
+        "uk": "/rəʊˈbʌst/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "vững chắc, mạnh mẽ",
+          "definition_en": "Strong and healthy; vigorous."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Sales showed robust growth in Asia.",
+          "vi": "Doanh số tăng trưởng mạnh mẽ tại châu Á."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Robust + demand/system.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "role-n",
@@ -6518,593 +7305,6 @@
       ]
     },
     {
-      "id": "r-sum-n",
-      "word": "résumé",
-      "cefr_level": "A2",
-      "level_basis": "editorial-estimate",
-      "phonetic": {
-        "us": "/ˈrez.ə.meɪ/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sơ yếu lý lịch; CV",
-          "definition_en": "a document describing education and work experience",
-          "synonyms": [],
-          "antonyms": [],
-          "cefr_level": "A2"
-        }
-      ],
-      "topics": [
-        "CAREER"
-      ],
-      "word_family": [],
-      "verb_forms": null,
-      "examples": [
-        {
-          "en": "Please attach your résumé to the application.",
-          "vi": "Vui lòng đính kèm CV vào đơn ứng tuyển.",
-          "sense_index": 0
-        }
-      ],
-      "collocations": [],
-      "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
-    },
-    {
-      "id": "rebut-v",
-      "word": "rebut",
-      "phonetic": {
-        "us": "/rɪˈbʌt/",
-        "uk": "/rɪˈbʌt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "bác bỏ, phản biện",
-          "definition_en": "Claim or prove that evidence or an accusation is false."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The firm rebutted the safety claim.",
-          "vi": "Công ty bác bỏ cáo buộc an toàn."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Rebut + claim/argument.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "recede-v",
-      "word": "recede",
-      "phonetic": {
-        "us": "/rɪˈsiːd/",
-        "uk": "/rɪˈsiːd/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "lùi lại, giảm dần",
-          "definition_en": "Go or move back or further away."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Inflation fears began to recede.",
-          "vi": "Lo ngại lạm phát bắt đầu giảm dần."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Recede = subside/pull back.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "refute-v",
-      "word": "refute",
-      "phonetic": {
-        "us": "/rɪˈfjuːt/",
-        "uk": "/rɪˈfjuːt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "bác bỏ bằng chứng cứ",
-          "definition_en": "Prove a statement or theory to be wrong."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Lab tests refuted the defect rumor.",
-          "vi": "Thử nghiệm phòng lab bác bỏ tin đồn lỗi."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Refute + allegation/claim.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "reinforce-v",
-      "word": "reinforce",
-      "phonetic": {
-        "us": "/ˌriːɪnˈfɔːrs/",
-        "uk": "/ˌriːɪnˈfɔːrs/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "gia cố, tăng cường",
-          "definition_en": "Strengthen or support an object or idea."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Steel beams reinforce the warehouse roof.",
-          "vi": "Dầm thép gia cố mái kho hàng."
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Reinforce + structure/message.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "reiterate-v",
-      "word": "reiterate",
-      "phonetic": {
-        "us": "/riˈɪtəreɪt/",
-        "uk": "/riˈɪtəreɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "nhắc lại, nhấn mạnh lại",
-          "definition_en": "Say something again or a number of times for emphasis."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Let me reiterate our refund deadline.",
-          "vi": "Xin nhắc lại hạn chót hoàn tiền của chúng tôi."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Reiterate = repeat for emphasis.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "relinquish-v",
-      "word": "relinquish",
-      "phonetic": {
-        "us": "/rɪˈlɪŋkwɪʃ/",
-        "uk": "/rɪˈlɪŋkwɪʃ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "từ bỏ, chuyển giao (quyền/vị trí)",
-          "definition_en": "Voluntarily cease to keep or claim; give up."
-        }
-      ],
-      "examples": [
-        {
-          "en": "He will relinquish his role in June.",
-          "vi": "Ông ấy sẽ bàn giao vai trò vào tháng Sáu."
-        }
-      ],
-      "topics": [
-        "CAREER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Relinquish + control/post.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "reluctant-a",
-      "word": "reluctant",
-      "phonetic": {
-        "us": "/rɪˈlʌktənt/",
-        "uk": "/rɪˈlʌktənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "miễn cưỡng, do dự",
-          "definition_en": "Unwilling and hesitant."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Suppliers were reluctant to cut prices.",
-          "vi": "Nhà cung cấp ngần ngại giảm giá."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Reluctant + TO + V0.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "remedy-n",
-      "word": "remedy",
-      "phonetic": {
-        "us": "/ˈremədi/",
-        "uk": "/ˈremədi/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "biện pháp khắc phục",
-          "definition_en": "A means of counteracting or eliminating something undesirable."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Adding staff is the fastest remedy.",
-          "vi": "Thêm nhân sự là biện pháp khắc phục nhanh nhất."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Effective remedy.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "render-v",
-      "word": "render",
-      "phonetic": {
-        "us": "/ˈrendər/",
-        "uk": "/ˈrendər/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "cung cấp (dịch vụ); làm cho trở nên",
-          "definition_en": "Provide or give; cause to be."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Services rendered are billed monthly.",
-          "vi": "Dịch vụ đã cung cấp được xuất hóa đơn hàng tháng."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Services rendered / render obsolete.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "replicate-v",
-      "word": "replicate",
-      "phonetic": {
-        "us": "/ˈreplɪkeɪt/",
-        "uk": "/ˈreplɪkeɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tái tạo, nhân rộng mô hình",
-          "definition_en": "Make an exact copy of; reproduce."
-        }
-      ],
-      "examples": [
-        {
-          "en": "We aim to replicate this store model.",
-          "vi": "Chúng tôi muốn nhân rộng mô hình cửa hàng này."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Replicate + success/results.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "reprimand-v",
-      "word": "reprimand",
-      "phonetic": {
-        "us": "/ˈreprɪmænd/",
-        "uk": "/ˈreprɪmænd/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "khiển trách",
-          "definition_en": "Rebuke someone officially."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Staff are reprimanded for safety breaches.",
-          "vi": "Nhân viên bị khiển trách nếu vi phạm an toàn."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Reprimand + FOR.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "repudiate-v",
-      "word": "repudiate",
-      "phonetic": {
-        "us": "/rɪˈpjuːdieɪt/",
-        "uk": "/rɪˈpjuːdieɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "bác bỏ, từ chối công nhận",
-          "definition_en": "Refuse to accept or be associated with."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The board repudiated the unauthorized memo.",
-          "vi": "Hội đồng bác bỏ thông báo chưa được phép."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Repudiate + claim/contract.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "resilient-a",
-      "word": "resilient",
-      "phonetic": {
-        "us": "/rɪˈzɪliənt/",
-        "uk": "/rɪˈzɪliənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "kiên cường, phục hồi nhanh",
-          "definition_en": "Able to withstand or recover quickly from difficult conditions."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Our supply chain proved resilient.",
-          "vi": "Chuỗi cung ứng chứng tỏ khả năng phục hồi tốt."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Resilient + economy/system.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "resolute-a",
-      "word": "resolute",
-      "phonetic": {
-        "us": "/ˈrezəluːt/",
-        "uk": "/ˈrezəluːt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "kiên quyết, dứt khoát",
-          "definition_en": "Admirably purposeful, determined, and unwavering."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Management stayed resolute on quality.",
-          "vi": "Ban quản lý kiên quyết giữ chuẩn chất lượng."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Resolute + stance/commitment.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "respective-a",
-      "word": "respective",
-      "phonetic": {
-        "us": "/rɪˈspektɪv/",
-        "uk": "/rɪˈspektɪv/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "tương ứng của từng người/bên",
-          "definition_en": "Belonging or relating separately to each."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Leads returned to their respective desks.",
-          "vi": "Các trưởng nhóm quay về bàn làm việc tương ứng."
-        }
-      ],
-      "topics": [
-        "OFFICE"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Their respective + N(số nhiều).",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "retaliate-v",
-      "word": "retaliate",
-      "phonetic": {
-        "us": "/rɪˈtælieɪt/",
-        "uk": "/rɪˈtælieɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "trả đũa (thuế/thương mại)",
-          "definition_en": "Make an attack or return like for like."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Rivals may retaliate with lower prices.",
-          "vi": "Đối thủ có thể đáp trả bằng giá thấp hơn."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Retaliate + against/with.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "revamp-v",
-      "word": "revamp",
-      "phonetic": {
-        "us": "/ˌriːˈvæmp/",
-        "uk": "/ˌriːˈvæmp/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "cải tiến, làm mới diện mạo",
-          "definition_en": "Give new and improved form or appearance to."
-        }
-      ],
-      "examples": [
-        {
-          "en": "We revamped our checkout web page.",
-          "vi": "Chúng tôi làm mới trang thanh toán web."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Revamp + website/menu.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "rigorous-a",
-      "word": "rigorous",
-      "phonetic": {
-        "us": "/ˈrɪɡərəs/",
-        "uk": "/ˈrɪɡərəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nghiêm ngặt, khắt khe",
-          "definition_en": "Extremely thorough, exhaustive, or accurate."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Every batch undergoes rigorous testing.",
-          "vi": "Mỗi lô hàng đều qua kiểm tra nghiêm ngặt."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Rigorous standards/testing.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "robust-a",
-      "word": "robust",
-      "phonetic": {
-        "us": "/rəʊˈbʌst/",
-        "uk": "/rəʊˈbʌst/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "vững chắc, mạnh mẽ",
-          "definition_en": "Strong and healthy; vigorous."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Sales showed robust growth in Asia.",
-          "vi": "Doanh số tăng trưởng mạnh mẽ tại châu Á."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Robust + demand/system.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
       "id": "rudimentary-a",
       "word": "rudimentary",
       "phonetic": {
@@ -7134,5 +7334,5 @@
       "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
-  "total": 164
+  "total": 168
 }

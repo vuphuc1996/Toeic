@@ -365,6 +365,35 @@
       ]
     },
     {
+      "id": "haphazard-a",
+      "word": "haphazard",
+      "phonetic": {
+        "us": "/hæpˈhæzərd/",
+        "uk": "/hæpˈhæzərd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "bừa bãi, thiếu tổ chức",
+          "definition_en": "Lacking any obvious principle of organization."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Haphazard filing slows down audits.",
+          "vi": "Lưu trữ bừa bãi làm chậm kiểm toán."
+        }
+      ],
+      "topics": [
+        "OFFICE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Haphazard manner/system.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "harbor-n",
       "word": "harbor",
       "phonetic": {
@@ -589,6 +618,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "hasten-v",
+      "word": "hasten",
+      "phonetic": {
+        "us": "/ˈheɪsən/",
+        "uk": "/ˈheɪsən/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "đẩy nhanh, xúc tiến",
+          "definition_en": "Be quick to do something; speed up."
+        }
+      ],
+      "examples": [
+        {
+          "en": "E-signatures hasten contract closure.",
+          "vi": "Chữ ký điện tử đẩy nhanh việc chốt hợp đồng."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Hasten + process/decision.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "hazard-n",
@@ -1496,7 +1554,8 @@
       "id": "hour-n",
       "word": "hour",
       "phonetic": {
-        "us": "/aʊr/"
+        "us": "/aʊr/",
+        "uk": "/ˈaʊər/"
       },
       "senses": [
         {
@@ -1532,9 +1591,7 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "hourly-adj",
@@ -1687,64 +1744,6 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
-    },
-    {
-      "id": "haphazard-a",
-      "word": "haphazard",
-      "phonetic": {
-        "us": "/hæpˈhæzərd/",
-        "uk": "/hæpˈhæzərd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "bừa bãi, thiếu tổ chức",
-          "definition_en": "Lacking any obvious principle of organization."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Haphazard filing slows down audits.",
-          "vi": "Lưu trữ bừa bãi làm chậm kiểm toán."
-        }
-      ],
-      "topics": [
-        "OFFICE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Haphazard manner/system.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "hasten-v",
-      "word": "hasten",
-      "phonetic": {
-        "us": "/ˈheɪsən/",
-        "uk": "/ˈheɪsən/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "đẩy nhanh, xúc tiến",
-          "definition_en": "Be quick to do something; speed up."
-        }
-      ],
-      "examples": [
-        {
-          "en": "E-signatures hasten contract closure.",
-          "vi": "Chữ ký điện tử đẩy nhanh việc chốt hợp đồng."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Hasten + process/decision.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
   "total": 42

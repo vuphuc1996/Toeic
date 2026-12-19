@@ -205,6 +205,35 @@
       ]
     },
     {
+      "id": "tantamount-a",
+      "word": "tantamount",
+      "phonetic": {
+        "us": "/ˈtæntəmaʊnt/",
+        "uk": "/ˈtæntəmaʊnt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tương đương với (thường nghĩa tiêu cực)",
+          "definition_en": "Equivalent in seriousness to; virtually the same as."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ignoring warnings is tantamount to negligence.",
+          "vi": "Phớt lờ cảnh báo tương đương với tắc trách."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Tantamount + TO.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "target-v",
       "word": "target",
       "cefr_level": "A2",
@@ -311,7 +340,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/tæsk/"
+        "us": "/tæsk/",
+        "uk": "/tɑːsk/"
       },
       "senses": [
         {
@@ -344,9 +374,7 @@
         "assign a task"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "tax-n",
@@ -894,7 +922,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/tiːm/"
+        "us": "/tiːm/",
+        "uk": "/tiːm/"
       },
       "senses": [
         {
@@ -927,9 +956,7 @@
         "team leader"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "technical-adj",
@@ -1173,6 +1200,49 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "teleconference-n",
+      "word": "teleconference",
+      "phonetic": {
+        "us": "/ˈtel.əˌkɑːn.fɚ.əns/",
+        "uk": "/ˈtel.ɪˌkɒn.fər.əns/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "hội nghị từ xa qua điện thoại/truyền hình",
+          "definition_en": "a meeting held by participants in different locations using telephone or video links",
+          "synonyms": [
+            "conference call"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "MEETING",
+        "COMMUNICATION",
+        "TECHNOLOGY"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Regional directors joined the quarterly budget teleconference from four time zones.",
+          "vi": "Các giám đốc khu vực đã tham gia hội nghị ngân sách quý từ bốn múi giờ khác nhau.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "hold a teleconference",
+        "scheduled teleconference",
+        "join a teleconference"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "temperature-n",
@@ -1940,7 +2010,8 @@
       "id": "thursday-n",
       "word": "Thursday",
       "phonetic": {
-        "us": "/ˈθɝːz.deɪ/"
+        "us": "/ˈθɝːz.deɪ/",
+        "uk": "/ˈθɜːz.deɪ/"
       },
       "senses": [
         {
@@ -1971,9 +2042,36 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
+    },
+    {
+      "id": "thwart-v",
+      "word": "thwart",
+      "phonetic": {
+        "us": "/θwɔːrt/",
+        "uk": "/θwɔːrt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "ngăn chặn, làm thất bại",
+          "definition_en": "Prevent someone from accomplishing something."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Firewalls thwarted the unauthorized login.",
+          "vi": "Tường lửa ngăn chặn đăng nhập trái phép."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Thwart + attempt/plan.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "ticketing-n",
@@ -2021,7 +2119,8 @@
       "id": "time-n",
       "word": "time",
       "phonetic": {
-        "us": "/taɪm/"
+        "us": "/taɪm/",
+        "uk": "/taɪm/"
       },
       "senses": [
         {
@@ -2059,9 +2158,7 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "time-zone-n",
@@ -2230,6 +2327,78 @@
       ]
     },
     {
+      "id": "tolerate-v",
+      "word": "tolerate",
+      "phonetic": {
+        "us": "/ˈtɒləreɪt/",
+        "uk": "/ˈtɒləreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chịu đựng, cho phép",
+          "definition_en": "Allow the existence or occurrence of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Zero safety shortcuts will be tolerated.",
+          "vi": "Không chấp nhận bất kỳ hành vi làm tắt an toàn nào."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Tolerate + delays/errors.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "toll-n",
+      "word": "toll",
+      "phonetic": {
+        "us": "/toʊl/",
+        "uk": "/təʊl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phí cầu đường, phí sử dụng đường cao tốc",
+          "definition_en": "a fee charged for driving on a specific road, bridge, or tunnel",
+          "synonyms": [
+            "road charge"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TRANSPORT",
+        "FINANCE",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Company drivers may submit highway toll receipts for monthly reimbursement.",
+          "vi": "Tài xế công ty có thể nộp biên lai phí đường cao tốc để được hoàn tiền hằng tháng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "toll road",
+        "bridge toll",
+        "toll booth"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "trade-v",
       "word": "trade",
       "cefr_level": "B1",
@@ -2329,6 +2498,49 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "trademark-n",
+      "word": "trademark",
+      "phonetic": {
+        "us": "/ˈtreɪd.mɑːrk/",
+        "uk": "/ˈtreɪd.mɑːk/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "nhãn hiệu đã đăng ký bảo hộ",
+          "definition_en": "a legally registered symbol, word, or logo representing a company or product",
+          "synonyms": [
+            "brand mark"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "LEGAL",
+        "MARKETING",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The legal department filed an application to register the new product logo as a trademark.",
+          "vi": "Bộ phận pháp chế đã nộp đơn đăng ký logo sản phẩm mới làm nhãn hiệu.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "registered trademark",
+        "trademark protection",
+        "trademark filing"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "training-n",
@@ -2480,6 +2692,35 @@
       ]
     },
     {
+      "id": "transcend-v",
+      "word": "transcend",
+      "phonetic": {
+        "us": "/trænˈsend/",
+        "uk": "/trænˈsend/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "vượt ra ngoài giới hạn",
+          "definition_en": "Be or go beyond the range or limits of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Great service transcends language barriers.",
+          "vi": "Dịch vụ tốt vượt qua rào cản ngôn ngữ."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Transcend + borders/limits.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "transcript-n",
       "word": "transcript",
       "phonetic": {
@@ -2629,6 +2870,35 @@
       ]
     },
     {
+      "id": "transient-a",
+      "word": "transient",
+      "phonetic": {
+        "us": "/ˈtrænziənt/",
+        "uk": "/ˈtrænziənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nhất thời, ngắn ngủi",
+          "definition_en": "Lasting only for a short time; impermanent."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The dip in traffic was transient.",
+          "vi": "Sự sụt giảm lượt truy cập chỉ là nhất thời."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Transient = temporary.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "transit-n",
       "word": "transit",
       "phonetic": {
@@ -2749,6 +3019,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "transparent-a",
+      "word": "transparent",
+      "phonetic": {
+        "us": "/trænsˈpærənt/",
+        "uk": "/trænsˈpærənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "minh bạch, rõ ràng",
+          "definition_en": "Open to public scrutiny; easy to perceive."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We promise transparent shipping pricing.",
+          "vi": "Chúng tôi cam kết bảng giá vận chuyển minh bạch."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Transparent pricing/process.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "transport-v",
@@ -2985,6 +3284,64 @@
       ]
     },
     {
+      "id": "trigger-v",
+      "word": "trigger",
+      "phonetic": {
+        "us": "/ˈtrɪɡər/",
+        "uk": "/ˈtrɪɡər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "kích hoạt, gây ra",
+          "definition_en": "Cause an event or situation to happen."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Low stock levels trigger auto-reorders.",
+          "vi": "Mức tồn kho thấp kích hoạt đặt hàng tự động."
+        }
+      ],
+      "topics": [
+        "PURCHASING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Trigger + alert/audit.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "trivial-a",
+      "word": "trivial",
+      "phonetic": {
+        "us": "/ˈtrɪviəl/",
+        "uk": "/ˈtrɪviəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "vặt vãnh, không đáng kể",
+          "definition_en": "Of little value or importance."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Do not waste meeting time on trivial points.",
+          "vi": "Đừng lãng phí giờ họp vào các điểm vặt vãnh."
+        }
+      ],
+      "topics": [
+        "MEETING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Trivial matter/detail.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "troubleshoot-v",
       "word": "troubleshoot",
       "phonetic": {
@@ -3131,7 +3488,8 @@
       "id": "tuesday-n",
       "word": "Tuesday",
       "phonetic": {
-        "us": "/ˈtuːz.deɪ/"
+        "us": "/ˈtuːz.deɪ/",
+        "uk": "/ˈtjuːz.deɪ/"
       },
       "senses": [
         {
@@ -3162,9 +3520,49 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
+    },
+    {
+      "id": "tuition-n",
+      "word": "tuition",
+      "phonetic": {
+        "us": "/tuːˈɪʃ.ən/",
+        "uk": "/tjuːˈɪʃ.ən/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "học phí",
+          "definition_en": "money charged for instruction at a school, college, university, or professional program",
+          "synonyms": [
+            "tuition fee"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "EDUCATION",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Eligible employees receive partial tuition reimbursement for job-related courses.",
+          "vi": "Nhân viên đủ điều kiện sẽ được hoàn lại một phần học phí cho các khóa học liên quan đến công việc.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "tuition reimbursement",
+        "tuition fee",
+        "annual tuition"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "tuition-reimbursement-n",
@@ -3206,6 +3604,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "turbulent-a",
+      "word": "turbulent",
+      "phonetic": {
+        "us": "/ˈtɜːrbjʊlənt/",
+        "uk": "/ˈtɜːrbjʊlənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "biến động mạnh, hỗn loạn",
+          "definition_en": "Characterized by conflict, disorder, or confusion."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The firm navigated a turbulent market.",
+          "vi": "Công ty vượt qua thị trường biến động mạnh."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Turbulent economy/flight.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "turnaround-n",
@@ -3320,268 +3747,7 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
-    },
-    {
-      "id": "tantamount-a",
-      "word": "tantamount",
-      "phonetic": {
-        "us": "/ˈtæntəmaʊnt/",
-        "uk": "/ˈtæntəmaʊnt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "tương đương với (thường nghĩa tiêu cực)",
-          "definition_en": "Equivalent in seriousness to; virtually the same as."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Ignoring warnings is tantamount to negligence.",
-          "vi": "Phớt lờ cảnh báo tương đương với tắc trách."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Tantamount + TO.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "thwart-v",
-      "word": "thwart",
-      "phonetic": {
-        "us": "/θwɔːrt/",
-        "uk": "/θwɔːrt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "ngăn chặn, làm thất bại",
-          "definition_en": "Prevent someone from accomplishing something."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Firewalls thwarted the unauthorized login.",
-          "vi": "Tường lửa ngăn chặn đăng nhập trái phép."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Thwart + attempt/plan.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "tolerate-v",
-      "word": "tolerate",
-      "phonetic": {
-        "us": "/ˈtɒləreɪt/",
-        "uk": "/ˈtɒləreɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "chịu đựng, cho phép",
-          "definition_en": "Allow the existence or occurrence of."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Zero safety shortcuts will be tolerated.",
-          "vi": "Không chấp nhận bất kỳ hành vi làm tắt an toàn nào."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Tolerate + delays/errors.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "transcend-v",
-      "word": "transcend",
-      "phonetic": {
-        "us": "/trænˈsend/",
-        "uk": "/trænˈsend/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "vượt ra ngoài giới hạn",
-          "definition_en": "Be or go beyond the range or limits of."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Great service transcends language barriers.",
-          "vi": "Dịch vụ tốt vượt qua rào cản ngôn ngữ."
-        }
-      ],
-      "topics": [
-        "CUSTOMER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Transcend + borders/limits.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "transient-a",
-      "word": "transient",
-      "phonetic": {
-        "us": "/ˈtrænziənt/",
-        "uk": "/ˈtrænziənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nhất thời, ngắn ngủi",
-          "definition_en": "Lasting only for a short time; impermanent."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The dip in traffic was transient.",
-          "vi": "Sự sụt giảm lượt truy cập chỉ là nhất thời."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Transient = temporary.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "transparent-a",
-      "word": "transparent",
-      "phonetic": {
-        "us": "/trænsˈpærənt/",
-        "uk": "/trænsˈpærənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "minh bạch, rõ ràng",
-          "definition_en": "Open to public scrutiny; easy to perceive."
-        }
-      ],
-      "examples": [
-        {
-          "en": "We promise transparent shipping pricing.",
-          "vi": "Chúng tôi cam kết bảng giá vận chuyển minh bạch."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Transparent pricing/process.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "trigger-v",
-      "word": "trigger",
-      "phonetic": {
-        "us": "/ˈtrɪɡər/",
-        "uk": "/ˈtrɪɡər/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "kích hoạt, gây ra",
-          "definition_en": "Cause an event or situation to happen."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Low stock levels trigger auto-reorders.",
-          "vi": "Mức tồn kho thấp kích hoạt đặt hàng tự động."
-        }
-      ],
-      "topics": [
-        "PURCHASING"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Trigger + alert/audit.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "trivial-a",
-      "word": "trivial",
-      "phonetic": {
-        "us": "/ˈtrɪviəl/",
-        "uk": "/ˈtrɪviəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "vặt vãnh, không đáng kể",
-          "definition_en": "Of little value or importance."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Do not waste meeting time on trivial points.",
-          "vi": "Đừng lãng phí giờ họp vào các điểm vặt vãnh."
-        }
-      ],
-      "topics": [
-        "MEETING"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Trivial matter/detail.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "turbulent-a",
-      "word": "turbulent",
-      "phonetic": {
-        "us": "/ˈtɜːrbjʊlənt/",
-        "uk": "/ˈtɜːrbjʊlənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "biến động mạnh, hỗn loạn",
-          "definition_en": "Characterized by conflict, disorder, or confusion."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The firm navigated a turbulent market.",
-          "vi": "Công ty vượt qua thị trường biến động mạnh."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Turbulent economy/flight.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
-  "total": 85
+  "total": 89
 }

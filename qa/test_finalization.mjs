@@ -227,7 +227,7 @@ async function main() {
       await pg.click('[data-act=datashards]');
       await pg.waitForFunction(() => document.querySelector('#main')?.innerText.includes('26/26'), { timeout: 10000 });
       const postShardTxt = await pg.innerText('#main');
-      assert(postShardTxt.includes('Shard lỗi: 0') && postShardTxt.includes('Thực tế đọc được: 2.384'), `Unexpected shard scan result: ${postShardTxt}`);
+      assert(postShardTxt.includes('Shard lỗi: 0') && postShardTxt.includes('Thực tế đọc được: 2.423'), `Unexpected shard scan result: ${postShardTxt}`);
 
       // Mock Test lr40 Pause -> Resume -> Reload + lr200 build + Auto-submit on timer expiry
       await pg.goto(baseUrl + '#/mocktest');

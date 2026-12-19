@@ -1613,6 +1613,46 @@
       ]
     },
     {
+      "id": "firewall-n",
+      "word": "firewall",
+      "phonetic": {
+        "us": "/ˈfaɪrˌwɔːl/",
+        "uk": "/ˈfaɪə.wɔːl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tường lửa bảo mật mạng",
+          "definition_en": "a security system that monitors and controls incoming and outgoing network traffic",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY",
+        "OFFICE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "IT technicians updated the corporate firewall to block suspicious external connections.",
+          "vi": "Kỹ thuật viên CNTT đã cập nhật tường lửa công ty để chặn các kết nối bên ngoài đáng ngờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "network firewall",
+        "corporate firewall",
+        "firewall settings"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "firm-n",
       "word": "firm",
       "phonetic": {
@@ -2266,6 +2306,50 @@
       ]
     },
     {
+      "id": "flyer-n",
+      "word": "flyer",
+      "phonetic": {
+        "us": "/ˈflaɪ.ɚ/",
+        "uk": "/ˈflaɪ.ər/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tờ rơi quảng cáo/thông báo",
+          "definition_en": "a small printed sheet advertising a product, event, or service for distribution",
+          "synonyms": [
+            "leaflet",
+            "handout"
+          ],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "MARKETING",
+        "EVENT",
+        "BUSINESS"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Volunteers handed out flyers announcing the grand opening of the bookstore.",
+          "vi": "Tình nguyện viên đã phát tờ rơi thông báo khai trương hiệu sách.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "promotional flyer",
+        "distribute flyers",
+        "event flyer"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "focus-group-n",
       "word": "focus group",
       "phonetic": {
@@ -2820,6 +2904,35 @@
       ]
     },
     {
+      "id": "formidable-a",
+      "word": "formidable",
+      "phonetic": {
+        "us": "/ˈfɔːrmɪdəbəl/",
+        "uk": "/ˈfɔːrmɪdəbəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đáng gờm, rất lớn",
+          "definition_en": "Inspiring fear or respect through size or capability."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They face formidable competition.",
+          "vi": "Họ đối mặt với sự cạnh tranh đáng gờm."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Formidable competitor/challenge.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "formulate-v",
       "word": "formulate",
       "phonetic": {
@@ -3308,7 +3421,8 @@
       "id": "friday-n",
       "word": "Friday",
       "phonetic": {
-        "us": "/ˈfraɪ.deɪ/"
+        "us": "/ˈfraɪ.deɪ/",
+        "uk": "/ˈfraɪ.deɪ/"
       },
       "senses": [
         {
@@ -3341,9 +3455,7 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "fringe-n",
@@ -3373,6 +3485,64 @@
       "tips": "Mẹo: Cụm cố định HR: 'fringe benefits'.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
+    },
+    {
+      "id": "frivolous-a",
+      "word": "frivolous",
+      "phonetic": {
+        "us": "/ˈfrɪvələs/",
+        "uk": "/ˈfrɪvələs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "phù phiếm, không cần thiết",
+          "definition_en": "Not having any serious purpose or value."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Cut frivolous travel expenses.",
+          "vi": "Cắt giảm chi phí công tác không cần thiết."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Frivolous spending/claim.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "frugal-a",
+      "word": "frugal",
+      "phonetic": {
+        "us": "/ˈfruːɡəl/",
+        "uk": "/ˈfruːɡəl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "tiết kiệm, đạm bạc",
+          "definition_en": "Sparing or economical with money."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Frugal budgeting kept the startup alive.",
+          "vi": "Ngân sách tiết kiệm giúp công ty khởi nghiệp trụ vững."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Frugal = economical.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "fruition-n",
@@ -3600,94 +3770,7 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
-    },
-    {
-      "id": "formidable-a",
-      "word": "formidable",
-      "phonetic": {
-        "us": "/ˈfɔːrmɪdəbəl/",
-        "uk": "/ˈfɔːrmɪdəbəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "đáng gờm, rất lớn",
-          "definition_en": "Inspiring fear or respect through size or capability."
-        }
-      ],
-      "examples": [
-        {
-          "en": "They face formidable competition.",
-          "vi": "Họ đối mặt với sự cạnh tranh đáng gờm."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Formidable competitor/challenge.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "frivolous-a",
-      "word": "frivolous",
-      "phonetic": {
-        "us": "/ˈfrɪvələs/",
-        "uk": "/ˈfrɪvələs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "phù phiếm, không cần thiết",
-          "definition_en": "Not having any serious purpose or value."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Cut frivolous travel expenses.",
-          "vi": "Cắt giảm chi phí công tác không cần thiết."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Frivolous spending/claim.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "frugal-a",
-      "word": "frugal",
-      "phonetic": {
-        "us": "/ˈfruːɡəl/",
-        "uk": "/ˈfruːɡəl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "tiết kiệm, đạm bạc",
-          "definition_en": "Sparing or economical with money."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Frugal budgeting kept the startup alive.",
-          "vi": "Ngân sách tiết kiệm giúp công ty khởi nghiệp trụ vững."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Frugal = economical.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
-  "total": 90
+  "total": 92
 }

@@ -49,7 +49,8 @@
       "id": "date-nv",
       "word": "date",
       "phonetic": {
-        "us": "/deɪt/"
+        "us": "/deɪt/",
+        "uk": "/deɪt/"
       },
       "senses": [
         {
@@ -121,15 +122,43 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
+    },
+    {
+      "id": "daunting-a",
+      "word": "daunting",
+      "phonetic": {
+        "us": "/ˈdɔːntɪŋ/",
+        "uk": "/ˈdɔːntɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nản lòng, đầy thử thách",
+          "definition_en": "Seeming difficult to deal with; intimidating."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A full ERP migration seems daunting.",
+          "vi": "Chuyển đổi ERP toàn diện nghe có vẻ đầy thử thách."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Daunting task/challenge.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "day-n",
       "word": "day",
       "phonetic": {
-        "us": "/deɪ/"
+        "us": "/deɪ/",
+        "uk": "/deɪ/"
       },
       "senses": [
         {
@@ -166,9 +195,7 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "deadline-n",
@@ -284,6 +311,35 @@
       "tips": "Mẹo: 'a dearth of' = sự thiếu hụt (= shortage).",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
+    },
+    {
+      "id": "debacle-n",
+      "word": "debacle",
+      "phonetic": {
+        "us": "/deɪˈbɑːkəl/",
+        "uk": "/deɪˈbɑːkəl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "thất bại thảm hại",
+          "definition_en": "A sudden and ignominious failure."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The faulty launch was a PR debacle.",
+          "vi": "Đợt ra mắt lỗi là một thất bại truyền thông."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: PR/Financial debacle.",
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "debase-v",
@@ -628,12 +684,71 @@
       ]
     },
     {
+      "id": "decelerate-v",
+      "word": "decelerate",
+      "phonetic": {
+        "us": "/diːˈseləreɪt/",
+        "uk": "/diːˈseləreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "giảm tốc độ",
+          "definition_en": "Reduce the speed of a vehicle or process."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Trucks decelerate near the loading bay.",
+          "vi": "Xe tải giảm tốc gần khu vực bốc hàng."
+        }
+      ],
+      "topics": [
+        "TRANSPORT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Đối nghĩa accelerate.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "deceptive-a",
+      "word": "deceptive",
+      "phonetic": {
+        "us": "/dɪˈseptɪv/",
+        "uk": "/dɪˈseptɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dễ gây hiểu lầm, đánh lừa",
+          "definition_en": "Giving an appearance or impression different from the true one."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The small print had deceptive pricing.",
+          "vi": "Chữ nhỏ có mức giá dễ gây hiểu lầm."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Deceptive advertising.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "decide-v",
       "word": "decide",
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/dɪˈsaɪd/"
+        "us": "/dɪˈsaɪd/",
+        "uk": "/dɪˈsaɪd/"
       },
       "senses": [
         {
@@ -674,9 +789,7 @@
         "decide to do something"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "decimate-v",
@@ -713,6 +826,35 @@
       "tips": "Mẹo: Nghĩa hiện đại: tàn phá phần lớn.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
+    },
+    {
+      "id": "decipher-v",
+      "word": "decipher",
+      "phonetic": {
+        "us": "/dɪˈsaɪfər/",
+        "uk": "/dɪˈsaɪfər/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "giải mã, đọc hiểu (chữ/mã)",
+          "definition_en": "Convert text into normal language; succeed in understanding."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Clerks could barely decipher the fax.",
+          "vi": "Nhân viên khó khăn lắm mới đọc được bản fax."
+        }
+      ],
+      "topics": [
+        "OFFICE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Decipher + code/handwriting.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "decisive-adj",
@@ -1185,6 +1327,35 @@
       ]
     },
     {
+      "id": "deem-v",
+      "word": "deem",
+      "phonetic": {
+        "us": "/diːm/",
+        "uk": "/diːm/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cho là, coi là",
+          "definition_en": "Regard or consider in a specified way."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Expenses deemed essential are covered.",
+          "vi": "Các chi phí được coi là thiết yếu sẽ được chi trả."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Deem + O + Adj.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "default-n",
       "word": "default",
       "phonetic": {
@@ -1626,6 +1797,35 @@
       "auditIssues": []
     },
     {
+      "id": "deft-a",
+      "word": "deft",
+      "phonetic": {
+        "us": "/deft/",
+        "uk": "/deft/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "khéo léo, nhanh nhẹn",
+          "definition_en": "Neatly skillful and quick in movement."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Deft handling prevented glass breakage.",
+          "vi": "Thao tác khéo léo đã ngăn vỡ kính."
+        }
+      ],
+      "topics": [
+        "SHIPPING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Deft + handling/touch.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "defunct-adj",
       "word": "defunct",
       "phonetic": {
@@ -1653,6 +1853,35 @@
       "tips": "Mẹo: Dùng cho website, công ty hoặc phần mềm đã ngừng chạy.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
+    },
+    {
+      "id": "degenerate-v",
+      "word": "degenerate",
+      "phonetic": {
+        "us": "/dɪˈdʒenəreɪt/",
+        "uk": "/dɪˈdʒenəreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "xuống cấp, suy thoái",
+          "definition_en": "Decline or deteriorate physically or mentally."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Poor storage makes rubber degenerate.",
+          "vi": "Bảo quản kém làm cao su xuống cấp."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Degenerate into.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "delay-v",
@@ -2756,7 +2985,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/dɪˈpɑːrt.mənt/"
+        "us": "/dɪˈpɑːrt.mənt/",
+        "uk": "/dɪˈpɑːt.mənt/"
       },
       "senses": [
         {
@@ -2789,9 +3019,7 @@
         "department manager"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "departure-n",
@@ -2834,6 +3062,47 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "departure-lounge-n",
+      "word": "departure lounge",
+      "phonetic": {
+        "us": "/dɪˈpɑːr.tʃɚ ˌlaʊndʒ/",
+        "uk": "/dɪˈpɑː.tʃə ˌlaʊndʒ/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "phòng chờ khởi hành tại sân bay",
+          "definition_en": "a waiting area in an airport where passengers stay after security checks before boarding",
+          "synonyms": [
+            "boarding lounge"
+          ],
+          "antonyms": [],
+          "cefr_level": "B1"
+        }
+      ],
+      "topics": [
+        "AIRPORT",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Because the flight was delayed, passengers waited in the departure lounge for two hours.",
+          "vi": "Vì chuyến bay bị hoãn, hành khách đã chờ tại phòng chờ khởi hành trong hai giờ.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "international departure lounge",
+        "wait in the departure lounge"
+      ],
+      "cefr_level": "B1",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "dependable-adj",
@@ -2964,6 +3233,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "deplore-v",
+      "word": "deplore",
+      "phonetic": {
+        "us": "/dɪˈplɔːr/",
+        "uk": "/dɪˈplɔːr/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phản đối kịch liệt, lấy làm tiếc",
+          "definition_en": "Feel or express strong disapproval of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The union deplored unsafe shift lengths.",
+          "vi": "Công đoàn phản đối độ dài ca làm thiếu an toàn."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Deplore + action/delay.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "deploy-v",
@@ -3325,6 +3623,93 @@
       ]
     },
     {
+      "id": "derail-v",
+      "word": "derail",
+      "phonetic": {
+        "us": "/dɪˈreɪl/",
+        "uk": "/dɪˈreɪl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "làm chệch hướng, phá hỏng kế hoạch",
+          "definition_en": "Obstruct a process by diverting it from its intended course."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Budget cuts derailed the office move.",
+          "vi": "Cắt giảm ngân sách làm chệch hướng kế hoạch chuyển văn phòng."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Derail + talks/project.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "deregulate-v",
+      "word": "deregulate",
+      "phonetic": {
+        "us": "/ˌdiːˈreɡjuleɪt/",
+        "uk": "/ˌdiːˈreɡjuleɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "bãi bỏ quy định kiểm soát",
+          "definition_en": "Remove regulations or restrictions from."
+        }
+      ],
+      "examples": [
+        {
+          "en": "New laws deregulate regional airfares.",
+          "vi": "Luật mới nới lỏng quy định giá vé bay khu vực."
+        }
+      ],
+      "topics": [
+        "AIRPORT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Deregulate + market/industry.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "deride-v",
+      "word": "deride",
+      "phonetic": {
+        "us": "/dɪˈraɪd/",
+        "uk": "/dɪˈraɪd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chế giễu, coi thường",
+          "definition_en": "Express contempt for; ridicule."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Critics derided the clumsy app layout.",
+          "vi": "Giới phê bình chê bai bố cục ứng dụng vụng về."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Deride = mock.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "derive-v",
       "word": "derive",
       "phonetic": {
@@ -3566,6 +3951,64 @@
       ]
     },
     {
+      "id": "desolate-a",
+      "word": "desolate",
+      "phonetic": {
+        "us": "/ˈdesələt/",
+        "uk": "/ˈdesələt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "hoang vắng, đìu hiu",
+          "definition_en": "Deserted of people and in a state of bleak emptiness."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The industrial park looks desolate at night.",
+          "vi": "Khu công nghiệp trông vắng vẻ vào ban đêm."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Desolate area.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "despondent-a",
+      "word": "despondent",
+      "phonetic": {
+        "us": "/dɪˈspɒndənt/",
+        "uk": "/dɪˈspɒndənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nản lòng, chán nản",
+          "definition_en": "In low spirits from loss of hope or courage."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Staff felt despondent after bonus cuts.",
+          "vi": "Nhân viên nản lòng sau khi bị cắt thưởng."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Despondent = discouraged.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "destination-n",
       "word": "destination",
       "cefr_level": "A2",
@@ -3609,6 +4052,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "destitute-a",
+      "word": "destitute",
+      "phonetic": {
+        "us": "/ˈdestɪtjuːt/",
+        "uk": "/ˈdestɪtjuːt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "thiếu thốn cùng cực",
+          "definition_en": "Without the basic necessities of life."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Charity funds aid destitute families.",
+          "vi": "Quỹ từ thiện hỗ trợ các gia đình khó khăn."
+        }
+      ],
+      "topics": [
+        "EVENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Destitute of.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "detect-v",
@@ -3791,6 +4263,48 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "detour-n",
+      "word": "detour",
+      "phonetic": {
+        "us": "/ˈdiː.tʊr/",
+        "uk": "/ˈdiː.tɔːr/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "đường vòng, lộ trình tránh",
+          "definition_en": "a longer or alternative route taken to avoid roadwork, traffic, or an obstacle",
+          "synonyms": [
+            "diversion"
+          ],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "TRANSPORT",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "Drivers should follow the posted detour signs while Main Street is closed for repairs.",
+          "vi": "Tài xế nên đi theo biển chỉ dẫn đường vòng khi phố Main đang đóng cửa để sửa chữa.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "take a detour",
+        "detour sign",
+        "temporary detour"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "detract-v",
@@ -4047,6 +4561,64 @@
       ]
     },
     {
+      "id": "devoid-a",
+      "word": "devoid",
+      "phonetic": {
+        "us": "/dɪˈvɔɪd/",
+        "uk": "/dɪˈvɔɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "hoàn toàn thiếu vắng",
+          "definition_en": "Entirely lacking or free from."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The draft was devoid of concrete figures.",
+          "vi": "Bản nháp hoàn toàn thiếu số liệu cụ thể."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Devoid + OF.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "devolve-v",
+      "word": "devolve",
+      "phonetic": {
+        "us": "/dɪˈvɒlv/",
+        "uk": "/dɪˈvɒlv/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chuyển giao (quyền hạn/nhiệm vụ)",
+          "definition_en": "Transfer or delegate power to a lower level."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Approval duties devolve to team leads.",
+          "vi": "Nhiệm vụ phê duyệt được chuyển xuống trưởng nhóm."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Devolve + TO/ON.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "devote-v",
       "word": "devote",
       "phonetic": {
@@ -4091,6 +4663,35 @@
       ]
     },
     {
+      "id": "dexterous-a",
+      "word": "dexterous",
+      "phonetic": {
+        "us": "/ˈdekstərəs/",
+        "uk": "/ˈdekstərəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "khéo tay, thành thạo",
+          "definition_en": "Showing or having skill, especially with the hands."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Dexterous workers assemble microchips.",
+          "vi": "Công nhân khéo tay lắp ráp vi mạch."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Dexterous = skillful.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "diagnosis-n",
       "word": "diagnosis",
       "phonetic": {
@@ -4132,12 +4733,71 @@
       ]
     },
     {
+      "id": "diatribe-n",
+      "word": "diatribe",
+      "phonetic": {
+        "us": "/ˈdaɪətraɪb/",
+        "uk": "/ˈdaɪətraɪb/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "bài chỉ trích gay gắt",
+          "definition_en": "A forceful and bitter verbal attack."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The review turned into an unfair diatribe.",
+          "vi": "Bài đánh giá biến thành lời công kích thiếu công bằng."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Bitter diatribe.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "didactic-a",
+      "word": "didactic",
+      "phonetic": {
+        "us": "/daɪˈdæktɪk/",
+        "uk": "/daɪˈdæktɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "mang tính giáo huấn, hướng dẫn",
+          "definition_en": "Intended to teach or instruct."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Training videos should be practical, not didactic.",
+          "vi": "Video đào tạo nên thực tế chứ không giáo điều."
+        }
+      ],
+      "topics": [
+        "EDUCATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Didactic tone.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "difference-n",
       "word": "difference",
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈdɪf.ɚ.əns/"
+        "us": "/ˈdɪf.ɚ.əns/",
+        "uk": "/ˈdɪf.ər.əns/"
       },
       "senses": [
         {
@@ -4172,9 +4832,94 @@
         "key difference"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
+    },
+    {
+      "id": "diffident-a",
+      "word": "diffident",
+      "phonetic": {
+        "us": "/ˈdɪfɪdənt/",
+        "uk": "/ˈdɪfɪdənt/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "rụt rè, thiếu tự tin",
+          "definition_en": "Modest or shy because of a lack of self-confidence."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A diffident speaker may struggle on stage.",
+          "vi": "Diễn giả rụt rè có thể gặp khó trên sân khấu."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Diffident manner.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "diffuse-v",
+      "word": "diffuse",
+      "phonetic": {
+        "us": "/dɪˈfjuːz/",
+        "uk": "/dɪˈfjuːz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "khuếch tán, lan tỏa",
+          "definition_en": "Spread or cause to spread over a wide area."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Frosted glass diffuses bright sunlight.",
+          "vi": "Kính mờ làm dịu ánh nắng gắt."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Diffuse + light/tension.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "dilapidated-a",
+      "word": "dilapidated",
+      "phonetic": {
+        "us": "/dɪˈlæpɪdeɪtɪd/",
+        "uk": "/dɪˈlæpɪdeɪtɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "xiêu vẹo, xuống cấp (tòa nhà)",
+          "definition_en": "In a state of disrepair or ruin."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We demolished the dilapidated shed.",
+          "vi": "Chúng tôi phá bỏ nhà kho xuống cấp."
+        }
+      ],
+      "topics": [
+        "CONSTRUCTION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Dilapidated building.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "diligent-adj",
@@ -4352,6 +5097,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "dire-a",
+      "word": "dire",
+      "phonetic": {
+        "us": "/ˈdaɪər/",
+        "uk": "/ˈdaɪər/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nghiêm trọng, cấp bách",
+          "definition_en": "Extremely serious or urgent."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The plant faced a dire parts shortage.",
+          "vi": "Nhà máy đối mặt tình trạng thiếu linh kiện nghiêm trọng."
+        }
+      ],
+      "topics": [
+        "SHIPPING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Dire need/shortage.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "direct-debit-n",
@@ -4532,6 +5306,35 @@
       ]
     },
     {
+      "id": "discern-v",
+      "word": "discern",
+      "phonetic": {
+        "us": "/dɪˈsɜːrn/",
+        "uk": "/dɪˈsɜːrn/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nhận ra, phân biệt rõ",
+          "definition_en": "Perceive or recognize something."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Analysts discerned a shift to mobile.",
+          "vi": "Chuyên viên nhận ra sự dịch chuyển sang di động."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Discern + pattern/difference.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "disclose-v",
       "word": "disclose",
       "phonetic": {
@@ -4575,6 +5378,63 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "disconcerting-a",
+      "word": "disconcerting",
+      "phonetic": {
+        "us": "/ˌdɪskənˈsɜːrtɪŋ/",
+        "uk": "/ˌdɪskənˈsɜːrtɪŋ/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "gây lo lắng, bối rối",
+          "definition_en": "Causing one to feel unsettled."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A sudden drop in orders is disconcerting.",
+          "vi": "Đơn hàng giảm đột ngột thật đáng lo."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Disconcerting trend.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "discontinue-v",
+      "word": "discontinue",
+      "phonetic": {
+        "us": "/ˌdɪskənˈtɪnjuː/",
+        "uk": "/ˌdɪskənˈtɪnjuː/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "ngừng sản xuất, ngừng cung cấp",
+          "definition_en": "to stop making or offering something"
+        }
+      ],
+      "examples": [
+        {
+          "en": "This printer model has been discontinued by the manufacturer.",
+          "vi": "Mẫu máy in này đã bị nhà sản xuất ngừng sản xuất."
+        }
+      ],
+      "topics": [
+        "PURCHASING",
+        "CUSTOMER"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Rất hay xuất hiện trong email xin lỗi khách hàng ở Part 7.",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "discount-nv",
@@ -4950,6 +5810,35 @@
       ]
     },
     {
+      "id": "disgruntled-a",
+      "word": "disgruntled",
+      "phonetic": {
+        "us": "/dɪsˈɡrʌntəld/",
+        "uk": "/dɪsˈɡrʌntəld/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "bất mãn, không hài lòng",
+          "definition_en": "Angry or dissatisfied."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Refunds calmed disgruntled passengers.",
+          "vi": "Hoàn tiền giúp xoa dịu hành khách bất mãn."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Disgruntled customer.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "dish-n",
       "word": "dish",
       "cefr_level": "A2",
@@ -4984,6 +5873,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "dismantle-v",
+      "word": "dismantle",
+      "phonetic": {
+        "us": "/dɪsˈmæntəl/",
+        "uk": "/dɪsˈmæntəl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tháo dỡ (máy móc/gian hàng)",
+          "definition_en": "Take a machine or structure to pieces."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Crews dismantle expo booths at 6:00 p.m.",
+          "vi": "Đội thợ tháo dỡ gian hàng lúc 6:00 tối."
+        }
+      ],
+      "topics": [
+        "EVENT"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Dismantle + booth/equipment.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "dismissal-n",
@@ -5025,6 +5943,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "disparate-a",
+      "word": "disparate",
+      "phonetic": {
+        "us": "/ˈdɪspərət/",
+        "uk": "/ˈdɪspərət/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "khác biệt hoàn toàn",
+          "definition_en": "Essentially different in kind; not able to be compared."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Unify disparate regional databases.",
+          "vi": "Hợp nhất các cơ sở dữ liệu khu vực khác biệt."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Disparate systems/sources.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "disparity-n",
@@ -5132,6 +6079,64 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "dispense-v",
+      "word": "dispense",
+      "phonetic": {
+        "us": "/dɪˈspens/",
+        "uk": "/dɪˈspens/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phân phát; bỏ qua (dispense with)",
+          "definition_en": "Distribute or provide; manage without."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Let's dispense with formal introductions.",
+          "vi": "Hãy bỏ qua phần giới thiệu hình thức."
+        }
+      ],
+      "topics": [
+        "MEETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Dispense + WITH = lược bỏ.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "disperse-v",
+      "word": "disperse",
+      "phonetic": {
+        "us": "/dɪˈspɜːrs/",
+        "uk": "/dɪˈspɜːrs/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "giải tán, phân tán",
+          "definition_en": "Distribute or spread over a wide area."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Crowds dispersed after the fire drill.",
+          "vi": "Đám đông giải tán sau buổi diễn tập cháy."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Disperse + crowd/smoke.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "disposable-adj",
@@ -5432,6 +6437,93 @@
       "auditIssues": []
     },
     {
+      "id": "dissipate-v",
+      "word": "dissipate",
+      "phonetic": {
+        "us": "/ˈdɪsɪpeɪt/",
+        "uk": "/ˈdɪsɪpeɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "tan biến, tiêu tán",
+          "definition_en": "Disappear or cause to disappear."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Morning fog will dissipate by 9:00 a.m.",
+          "vi": "Sương mù sáng sẽ tan trước 9:00 sáng."
+        }
+      ],
+      "topics": [
+        "WEATHER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Dissipate = vanish.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "dissuade-v",
+      "word": "dissuade",
+      "phonetic": {
+        "us": "/dɪˈsweɪd/",
+        "uk": "/dɪˈsweɪd/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "can ngăn, khuyên đừng làm",
+          "definition_en": "Persuade someone not to take a course of action."
+        }
+      ],
+      "examples": [
+        {
+          "en": "High fees dissuaded late cancellations.",
+          "vi": "Phí cao ngăn khách hủy muộn."
+        }
+      ],
+      "topics": [
+        "CUSTOMER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Dissuade + O + FROM + V-ing.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "distill-v",
+      "word": "distill",
+      "phonetic": {
+        "us": "/dɪˈstɪl/",
+        "uk": "/dɪˈstɪl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "chắt lọc, cô đọng (ý chính)",
+          "definition_en": "Extract the essential meaning or most important aspects of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Distill the 50-page study into one slide.",
+          "vi": "Cô đọng nghiên cứu 50 trang thành một slide."
+        }
+      ],
+      "topics": [
+        "COMMUNICATION"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Distill + key points.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "distort-v",
       "word": "distort",
       "phonetic": {
@@ -5689,6 +6781,35 @@
       ]
     },
     {
+      "id": "diverge-v",
+      "word": "diverge",
+      "phonetic": {
+        "us": "/daɪˈvɜːrdʒ/",
+        "uk": "/daɪˈvɜːrdʒ/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "phân nhánh, khác biệt ý kiến",
+          "definition_en": "Separate from another route and go in a different direction."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Board opinions diverged on pricing.",
+          "vi": "Ý kiến hội đồng khác nhau về định giá."
+        }
+      ],
+      "topics": [
+        "MEETING"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Diverge + FROM.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "diverse-adj",
       "word": "diverse",
       "phonetic": {
@@ -5891,6 +7012,64 @@
       "auditIssues": []
     },
     {
+      "id": "docile-a",
+      "word": "docile",
+      "phonetic": {
+        "us": "/ˈdəʊsaɪl/",
+        "uk": "/ˈdəʊsaɪl/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "dễ bảo, ngoan ngoãn",
+          "definition_en": "Ready to accept control or instruction."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Docile pets are welcome in pet rooms.",
+          "vi": "Thú cưng hiền lành được chào đón tại phòng thú cưng."
+        }
+      ],
+      "topics": [
+        "HOTEL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Docile = obedient.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "doctrine-n",
+      "word": "doctrine",
+      "phonetic": {
+        "us": "/ˈdɒktrɪn/",
+        "uk": "/ˈdɒktrɪn/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "học thuyết, nguyên tắc cốt lõi",
+          "definition_en": "A belief or set of beliefs held and taught."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Lean manufacturing is our core doctrine.",
+          "vi": "Sản xuất tinh gọn là nguyên tắc cốt lõi của chúng tôi."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Company doctrine.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "document-v",
       "word": "document",
       "cefr_level": "B1",
@@ -5994,6 +7173,35 @@
       ]
     },
     {
+      "id": "dogmatic-a",
+      "word": "dogmatic",
+      "phonetic": {
+        "us": "/dɒɡˈmætɪk/",
+        "uk": "/dɒɡˈmætɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "giáo điều, bảo thủ",
+          "definition_en": "Inclined to lay down principles as undeniably true."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Avoid dogmatic rules in creative teams.",
+          "vi": "Tránh quy tắc cứng nhắc trong đội sáng tạo."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Dogmatic = inflexible.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "domain-n",
       "word": "domain",
       "phonetic": {
@@ -6032,6 +7240,34 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "domestic-adj",
+      "word": "domestic",
+      "phonetic": {
+        "us": "/dəˈmestɪk/",
+        "uk": "/dəˈmestɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "nội địa, trong nước",
+          "definition_en": "within one's own country"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Domestic flights depart from Terminal 1.",
+          "vi": "Các chuyến bay nội địa khởi hành từ Nhà ga số 1."
+        }
+      ],
+      "topics": [
+        "AIRPORT",
+        "BUSINESS"
+      ],
+      "cefr_level": "B1",
+      "tips": "Mẹo: Trái nghĩa trực tiếp là international (quốc tế).",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "dormant-adj",
@@ -6251,6 +7487,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "drastic-a",
+      "word": "drastic",
+      "phonetic": {
+        "us": "/ˈdræstɪk/",
+        "uk": "/ˈdræstɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "mạnh tay, quyết liệt",
+          "definition_en": "Likely to have a strong or far-reaching effect."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Drastic cost cuts saved the branch.",
+          "vi": "Cắt giảm chi phí mạnh tay đã cứu chi nhánh."
+        }
+      ],
+      "topics": [
+        "FINANCE"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Drastic measures/action.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "drought-n",
@@ -6601,6 +7866,35 @@
       ]
     },
     {
+      "id": "duress-n",
+      "word": "duress",
+      "phonetic": {
+        "us": "/djʊˈres/",
+        "uk": "/djʊˈres/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "sự ép buộc, cưỡng bức",
+          "definition_en": "Threats or constraints used to force someone."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Contracts signed under duress are void.",
+          "vi": "Hợp đồng ký dưới sự ép buộc đều vô hiệu."
+        }
+      ],
+      "topics": [
+        "LEGAL"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Under duress.",
+      "contentSource": "toeic-lr-mega5",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "duty-n",
       "word": "duty",
       "cefr_level": "A2",
@@ -6680,1223 +7974,7 @@
       "tips": "Mẹo: Nội động từ chỉ sự sụt giảm từ từ.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
-    },
-    {
-      "id": "daunting-a",
-      "word": "daunting",
-      "phonetic": {
-        "us": "/ˈdɔːntɪŋ/",
-        "uk": "/ˈdɔːntɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nản lòng, đầy thử thách",
-          "definition_en": "Seeming difficult to deal with; intimidating."
-        }
-      ],
-      "examples": [
-        {
-          "en": "A full ERP migration seems daunting.",
-          "vi": "Chuyển đổi ERP toàn diện nghe có vẻ đầy thử thách."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Daunting task/challenge.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "debacle-n",
-      "word": "debacle",
-      "phonetic": {
-        "us": "/deɪˈbɑːkəl/",
-        "uk": "/deɪˈbɑːkəl/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "thất bại thảm hại",
-          "definition_en": "A sudden and ignominious failure."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The faulty launch was a PR debacle.",
-          "vi": "Đợt ra mắt lỗi là một thất bại truyền thông."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: PR/Financial debacle.",
-      "contentSource": "toeic-lr-mega4",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "decelerate-v",
-      "word": "decelerate",
-      "phonetic": {
-        "us": "/diːˈseləreɪt/",
-        "uk": "/diːˈseləreɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "giảm tốc độ",
-          "definition_en": "Reduce the speed of a vehicle or process."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Trucks decelerate near the loading bay.",
-          "vi": "Xe tải giảm tốc gần khu vực bốc hàng."
-        }
-      ],
-      "topics": [
-        "TRANSPORT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Đối nghĩa accelerate.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "deceptive-a",
-      "word": "deceptive",
-      "phonetic": {
-        "us": "/dɪˈseptɪv/",
-        "uk": "/dɪˈseptɪv/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "dễ gây hiểu lầm, đánh lừa",
-          "definition_en": "Giving an appearance or impression different from the true one."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The small print had deceptive pricing.",
-          "vi": "Chữ nhỏ có mức giá dễ gây hiểu lầm."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Deceptive advertising.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "decipher-v",
-      "word": "decipher",
-      "phonetic": {
-        "us": "/dɪˈsaɪfər/",
-        "uk": "/dɪˈsaɪfər/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "giải mã, đọc hiểu (chữ/mã)",
-          "definition_en": "Convert text into normal language; succeed in understanding."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Clerks could barely decipher the fax.",
-          "vi": "Nhân viên khó khăn lắm mới đọc được bản fax."
-        }
-      ],
-      "topics": [
-        "OFFICE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Decipher + code/handwriting.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "deem-v",
-      "word": "deem",
-      "phonetic": {
-        "us": "/diːm/",
-        "uk": "/diːm/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "cho là, coi là",
-          "definition_en": "Regard or consider in a specified way."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Expenses deemed essential are covered.",
-          "vi": "Các chi phí được coi là thiết yếu sẽ được chi trả."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Deem + O + Adj.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "deft-a",
-      "word": "deft",
-      "phonetic": {
-        "us": "/deft/",
-        "uk": "/deft/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "khéo léo, nhanh nhẹn",
-          "definition_en": "Neatly skillful and quick in movement."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Deft handling prevented glass breakage.",
-          "vi": "Thao tác khéo léo đã ngăn vỡ kính."
-        }
-      ],
-      "topics": [
-        "SHIPPING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Deft + handling/touch.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "degenerate-v",
-      "word": "degenerate",
-      "phonetic": {
-        "us": "/dɪˈdʒenəreɪt/",
-        "uk": "/dɪˈdʒenəreɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "xuống cấp, suy thoái",
-          "definition_en": "Decline or deteriorate physically or mentally."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Poor storage makes rubber degenerate.",
-          "vi": "Bảo quản kém làm cao su xuống cấp."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Degenerate into.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "deplore-v",
-      "word": "deplore",
-      "phonetic": {
-        "us": "/dɪˈplɔːr/",
-        "uk": "/dɪˈplɔːr/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "phản đối kịch liệt, lấy làm tiếc",
-          "definition_en": "Feel or express strong disapproval of."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The union deplored unsafe shift lengths.",
-          "vi": "Công đoàn phản đối độ dài ca làm thiếu an toàn."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Deplore + action/delay.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "derail-v",
-      "word": "derail",
-      "phonetic": {
-        "us": "/dɪˈreɪl/",
-        "uk": "/dɪˈreɪl/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "làm chệch hướng, phá hỏng kế hoạch",
-          "definition_en": "Obstruct a process by diverting it from its intended course."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Budget cuts derailed the office move.",
-          "vi": "Cắt giảm ngân sách làm chệch hướng kế hoạch chuyển văn phòng."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Derail + talks/project.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "deregulate-v",
-      "word": "deregulate",
-      "phonetic": {
-        "us": "/ˌdiːˈreɡjuleɪt/",
-        "uk": "/ˌdiːˈreɡjuleɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "bãi bỏ quy định kiểm soát",
-          "definition_en": "Remove regulations or restrictions from."
-        }
-      ],
-      "examples": [
-        {
-          "en": "New laws deregulate regional airfares.",
-          "vi": "Luật mới nới lỏng quy định giá vé bay khu vực."
-        }
-      ],
-      "topics": [
-        "AIRPORT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Deregulate + market/industry.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "deride-v",
-      "word": "deride",
-      "phonetic": {
-        "us": "/dɪˈraɪd/",
-        "uk": "/dɪˈraɪd/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "chế giễu, coi thường",
-          "definition_en": "Express contempt for; ridicule."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Critics derided the clumsy app layout.",
-          "vi": "Giới phê bình chê bai bố cục ứng dụng vụng về."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Deride = mock.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "desolate-a",
-      "word": "desolate",
-      "phonetic": {
-        "us": "/ˈdesələt/",
-        "uk": "/ˈdesələt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "hoang vắng, đìu hiu",
-          "definition_en": "Deserted of people and in a state of bleak emptiness."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The industrial park looks desolate at night.",
-          "vi": "Khu công nghiệp trông vắng vẻ vào ban đêm."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Desolate area.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "despondent-a",
-      "word": "despondent",
-      "phonetic": {
-        "us": "/dɪˈspɒndənt/",
-        "uk": "/dɪˈspɒndənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nản lòng, chán nản",
-          "definition_en": "In low spirits from loss of hope or courage."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Staff felt despondent after bonus cuts.",
-          "vi": "Nhân viên nản lòng sau khi bị cắt thưởng."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Despondent = discouraged.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "destitute-a",
-      "word": "destitute",
-      "phonetic": {
-        "us": "/ˈdestɪtjuːt/",
-        "uk": "/ˈdestɪtjuːt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "thiếu thốn cùng cực",
-          "definition_en": "Without the basic necessities of life."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Charity funds aid destitute families.",
-          "vi": "Quỹ từ thiện hỗ trợ các gia đình khó khăn."
-        }
-      ],
-      "topics": [
-        "EVENT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Destitute of.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "devoid-a",
-      "word": "devoid",
-      "phonetic": {
-        "us": "/dɪˈvɔɪd/",
-        "uk": "/dɪˈvɔɪd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "hoàn toàn thiếu vắng",
-          "definition_en": "Entirely lacking or free from."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The draft was devoid of concrete figures.",
-          "vi": "Bản nháp hoàn toàn thiếu số liệu cụ thể."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Devoid + OF.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "devolve-v",
-      "word": "devolve",
-      "phonetic": {
-        "us": "/dɪˈvɒlv/",
-        "uk": "/dɪˈvɒlv/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "chuyển giao (quyền hạn/nhiệm vụ)",
-          "definition_en": "Transfer or delegate power to a lower level."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Approval duties devolve to team leads.",
-          "vi": "Nhiệm vụ phê duyệt được chuyển xuống trưởng nhóm."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Devolve + TO/ON.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "dexterous-a",
-      "word": "dexterous",
-      "phonetic": {
-        "us": "/ˈdekstərəs/",
-        "uk": "/ˈdekstərəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "khéo tay, thành thạo",
-          "definition_en": "Showing or having skill, especially with the hands."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Dexterous workers assemble microchips.",
-          "vi": "Công nhân khéo tay lắp ráp vi mạch."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Dexterous = skillful.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "diatribe-n",
-      "word": "diatribe",
-      "phonetic": {
-        "us": "/ˈdaɪətraɪb/",
-        "uk": "/ˈdaɪətraɪb/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "bài chỉ trích gay gắt",
-          "definition_en": "A forceful and bitter verbal attack."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The review turned into an unfair diatribe.",
-          "vi": "Bài đánh giá biến thành lời công kích thiếu công bằng."
-        }
-      ],
-      "topics": [
-        "CUSTOMER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Bitter diatribe.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "didactic-a",
-      "word": "didactic",
-      "phonetic": {
-        "us": "/daɪˈdæktɪk/",
-        "uk": "/daɪˈdæktɪk/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "mang tính giáo huấn, hướng dẫn",
-          "definition_en": "Intended to teach or instruct."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Training videos should be practical, not didactic.",
-          "vi": "Video đào tạo nên thực tế chứ không giáo điều."
-        }
-      ],
-      "topics": [
-        "EDUCATION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Didactic tone.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "diffident-a",
-      "word": "diffident",
-      "phonetic": {
-        "us": "/ˈdɪfɪdənt/",
-        "uk": "/ˈdɪfɪdənt/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "rụt rè, thiếu tự tin",
-          "definition_en": "Modest or shy because of a lack of self-confidence."
-        }
-      ],
-      "examples": [
-        {
-          "en": "A diffident speaker may struggle on stage.",
-          "vi": "Diễn giả rụt rè có thể gặp khó trên sân khấu."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Diffident manner.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "diffuse-v",
-      "word": "diffuse",
-      "phonetic": {
-        "us": "/dɪˈfjuːz/",
-        "uk": "/dɪˈfjuːz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "khuếch tán, lan tỏa",
-          "definition_en": "Spread or cause to spread over a wide area."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Frosted glass diffuses bright sunlight.",
-          "vi": "Kính mờ làm dịu ánh nắng gắt."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Diffuse + light/tension.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "dilapidated-a",
-      "word": "dilapidated",
-      "phonetic": {
-        "us": "/dɪˈlæpɪdeɪtɪd/",
-        "uk": "/dɪˈlæpɪdeɪtɪd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "xiêu vẹo, xuống cấp (tòa nhà)",
-          "definition_en": "In a state of disrepair or ruin."
-        }
-      ],
-      "examples": [
-        {
-          "en": "We demolished the dilapidated shed.",
-          "vi": "Chúng tôi phá bỏ nhà kho xuống cấp."
-        }
-      ],
-      "topics": [
-        "CONSTRUCTION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Dilapidated building.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "dire-a",
-      "word": "dire",
-      "phonetic": {
-        "us": "/ˈdaɪər/",
-        "uk": "/ˈdaɪər/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nghiêm trọng, cấp bách",
-          "definition_en": "Extremely serious or urgent."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The plant faced a dire parts shortage.",
-          "vi": "Nhà máy đối mặt tình trạng thiếu linh kiện nghiêm trọng."
-        }
-      ],
-      "topics": [
-        "SHIPPING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Dire need/shortage.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "discern-v",
-      "word": "discern",
-      "phonetic": {
-        "us": "/dɪˈsɜːrn/",
-        "uk": "/dɪˈsɜːrn/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "nhận ra, phân biệt rõ",
-          "definition_en": "Perceive or recognize something."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Analysts discerned a shift to mobile.",
-          "vi": "Chuyên viên nhận ra sự dịch chuyển sang di động."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Discern + pattern/difference.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "disconcerting-a",
-      "word": "disconcerting",
-      "phonetic": {
-        "us": "/ˌdɪskənˈsɜːrtɪŋ/",
-        "uk": "/ˌdɪskənˈsɜːrtɪŋ/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "gây lo lắng, bối rối",
-          "definition_en": "Causing one to feel unsettled."
-        }
-      ],
-      "examples": [
-        {
-          "en": "A sudden drop in orders is disconcerting.",
-          "vi": "Đơn hàng giảm đột ngột thật đáng lo."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Disconcerting trend.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "disgruntled-a",
-      "word": "disgruntled",
-      "phonetic": {
-        "us": "/dɪsˈɡrʌntəld/",
-        "uk": "/dɪsˈɡrʌntəld/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "bất mãn, không hài lòng",
-          "definition_en": "Angry or dissatisfied."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Refunds calmed disgruntled passengers.",
-          "vi": "Hoàn tiền giúp xoa dịu hành khách bất mãn."
-        }
-      ],
-      "topics": [
-        "CUSTOMER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Disgruntled customer.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "dismantle-v",
-      "word": "dismantle",
-      "phonetic": {
-        "us": "/dɪsˈmæntəl/",
-        "uk": "/dɪsˈmæntəl/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tháo dỡ (máy móc/gian hàng)",
-          "definition_en": "Take a machine or structure to pieces."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Crews dismantle expo booths at 6:00 p.m.",
-          "vi": "Đội thợ tháo dỡ gian hàng lúc 6:00 tối."
-        }
-      ],
-      "topics": [
-        "EVENT"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Dismantle + booth/equipment.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "disparate-a",
-      "word": "disparate",
-      "phonetic": {
-        "us": "/ˈdɪspərət/",
-        "uk": "/ˈdɪspərət/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "khác biệt hoàn toàn",
-          "definition_en": "Essentially different in kind; not able to be compared."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Unify disparate regional databases.",
-          "vi": "Hợp nhất các cơ sở dữ liệu khu vực khác biệt."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Disparate systems/sources.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "dispense-v",
-      "word": "dispense",
-      "phonetic": {
-        "us": "/dɪˈspens/",
-        "uk": "/dɪˈspens/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "phân phát; bỏ qua (dispense with)",
-          "definition_en": "Distribute or provide; manage without."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Let's dispense with formal introductions.",
-          "vi": "Hãy bỏ qua phần giới thiệu hình thức."
-        }
-      ],
-      "topics": [
-        "MEETING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Dispense + WITH = lược bỏ.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "disperse-v",
-      "word": "disperse",
-      "phonetic": {
-        "us": "/dɪˈspɜːrs/",
-        "uk": "/dɪˈspɜːrs/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "giải tán, phân tán",
-          "definition_en": "Distribute or spread over a wide area."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Crowds dispersed after the fire drill.",
-          "vi": "Đám đông giải tán sau buổi diễn tập cháy."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Disperse + crowd/smoke.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "dissipate-v",
-      "word": "dissipate",
-      "phonetic": {
-        "us": "/ˈdɪsɪpeɪt/",
-        "uk": "/ˈdɪsɪpeɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "tan biến, tiêu tán",
-          "definition_en": "Disappear or cause to disappear."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Morning fog will dissipate by 9:00 a.m.",
-          "vi": "Sương mù sáng sẽ tan trước 9:00 sáng."
-        }
-      ],
-      "topics": [
-        "WEATHER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Dissipate = vanish.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "dissuade-v",
-      "word": "dissuade",
-      "phonetic": {
-        "us": "/dɪˈsweɪd/",
-        "uk": "/dɪˈsweɪd/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "can ngăn, khuyên đừng làm",
-          "definition_en": "Persuade someone not to take a course of action."
-        }
-      ],
-      "examples": [
-        {
-          "en": "High fees dissuaded late cancellations.",
-          "vi": "Phí cao ngăn khách hủy muộn."
-        }
-      ],
-      "topics": [
-        "CUSTOMER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Dissuade + O + FROM + V-ing.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "distill-v",
-      "word": "distill",
-      "phonetic": {
-        "us": "/dɪˈstɪl/",
-        "uk": "/dɪˈstɪl/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "chắt lọc, cô đọng (ý chính)",
-          "definition_en": "Extract the essential meaning or most important aspects of."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Distill the 50-page study into one slide.",
-          "vi": "Cô đọng nghiên cứu 50 trang thành một slide."
-        }
-      ],
-      "topics": [
-        "COMMUNICATION"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Distill + key points.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "diverge-v",
-      "word": "diverge",
-      "phonetic": {
-        "us": "/daɪˈvɜːrdʒ/",
-        "uk": "/daɪˈvɜːrdʒ/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "phân nhánh, khác biệt ý kiến",
-          "definition_en": "Separate from another route and go in a different direction."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Board opinions diverged on pricing.",
-          "vi": "Ý kiến hội đồng khác nhau về định giá."
-        }
-      ],
-      "topics": [
-        "MEETING"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Diverge + FROM.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "docile-a",
-      "word": "docile",
-      "phonetic": {
-        "us": "/ˈdəʊsaɪl/",
-        "uk": "/ˈdəʊsaɪl/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "dễ bảo, ngoan ngoãn",
-          "definition_en": "Ready to accept control or instruction."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Docile pets are welcome in pet rooms.",
-          "vi": "Thú cưng hiền lành được chào đón tại phòng thú cưng."
-        }
-      ],
-      "topics": [
-        "HOTEL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Docile = obedient.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "doctrine-n",
-      "word": "doctrine",
-      "phonetic": {
-        "us": "/ˈdɒktrɪn/",
-        "uk": "/ˈdɒktrɪn/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "học thuyết, nguyên tắc cốt lõi",
-          "definition_en": "A belief or set of beliefs held and taught."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Lean manufacturing is our core doctrine.",
-          "vi": "Sản xuất tinh gọn là nguyên tắc cốt lõi của chúng tôi."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Company doctrine.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "dogmatic-a",
-      "word": "dogmatic",
-      "phonetic": {
-        "us": "/dɒɡˈmætɪk/",
-        "uk": "/dɒɡˈmætɪk/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "giáo điều, bảo thủ",
-          "definition_en": "Inclined to lay down principles as undeniably true."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Avoid dogmatic rules in creative teams.",
-          "vi": "Tránh quy tắc cứng nhắc trong đội sáng tạo."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Dogmatic = inflexible.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "drastic-a",
-      "word": "drastic",
-      "phonetic": {
-        "us": "/ˈdræstɪk/",
-        "uk": "/ˈdræstɪk/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "mạnh tay, quyết liệt",
-          "definition_en": "Likely to have a strong or far-reaching effect."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Drastic cost cuts saved the branch.",
-          "vi": "Cắt giảm chi phí mạnh tay đã cứu chi nhánh."
-        }
-      ],
-      "topics": [
-        "FINANCE"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Drastic measures/action.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "duress-n",
-      "word": "duress",
-      "phonetic": {
-        "us": "/djʊˈres/",
-        "uk": "/djʊˈres/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "sự ép buộc, cưỡng bức",
-          "definition_en": "Threats or constraints used to force someone."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Contracts signed under duress are void.",
-          "vi": "Hợp đồng ký dưới sự ép buộc đều vô hiệu."
-        }
-      ],
-      "topics": [
-        "LEGAL"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Under duress.",
-      "contentSource": "toeic-lr-mega5",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "discontinue-v",
-      "word": "discontinue",
-      "phonetic": {
-        "us": "/ˌdɪskənˈtɪnjuː/",
-        "uk": "/ˌdɪskənˈtɪnjuː/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "ngừng sản xuất, ngừng cung cấp",
-          "definition_en": "to stop making or offering something"
-        }
-      ],
-      "examples": [
-        {
-          "en": "This printer model has been discontinued by the manufacturer.",
-          "vi": "Mẫu máy in này đã bị nhà sản xuất ngừng sản xuất."
-        }
-      ],
-      "topics": [
-        "PURCHASING",
-        "CUSTOMER"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Rất hay xuất hiện trong email xin lỗi khách hàng ở Part 7.",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "domestic-adj",
-      "word": "domestic",
-      "phonetic": {
-        "us": "/dəˈmestɪk/",
-        "uk": "/dəˈmestɪk/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "nội địa, trong nước",
-          "definition_en": "within one's own country"
-        }
-      ],
-      "examples": [
-        {
-          "en": "Domestic flights depart from Terminal 1.",
-          "vi": "Các chuyến bay nội địa khởi hành từ Nhà ga số 1."
-        }
-      ],
-      "topics": [
-        "AIRPORT",
-        "BUSINESS"
-      ],
-      "cefr_level": "B1",
-      "tips": "Mẹo: Trái nghĩa trực tiếp là international (quốc tế).",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
-  "total": 196
+  "total": 198
 }

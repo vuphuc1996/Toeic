@@ -82,7 +82,8 @@
       "id": "mail-n",
       "word": "mail",
       "phonetic": {
-        "us": "/meɪl/"
+        "us": "/meɪl/",
+        "uk": "/meɪl/"
       },
       "senses": [
         {
@@ -112,9 +113,7 @@
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, A1): Ghi nhớ nghĩa “thư tín; bưu phẩm” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "main-adj",
@@ -541,7 +540,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈmæn.ɪ.dʒɚ/"
+        "us": "/ˈmæn.ɪ.dʒɚ/",
+        "uk": "/ˈmæn.ɪ.dʒər/"
       },
       "senses": [
         {
@@ -582,9 +582,7 @@
         "project manager"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "mandate-n",
@@ -936,10 +934,57 @@
       ]
     },
     {
+      "id": "markdown-n",
+      "word": "markdown",
+      "phonetic": {
+        "us": "/ˈmɑːrk.daʊn/",
+        "uk": "/ˈmɑːk.daʊn/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "mức giảm giá bán lẻ",
+          "definition_en": "a reduction in the selling price of merchandise, usually to clear inventory",
+          "synonyms": [
+            "price cut",
+            "discount"
+          ],
+          "antonyms": [
+            "markup"
+          ],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "SHOPPING",
+        "FINANCE",
+        "MARKETING"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The department store announced a 30 percent markdown on all winter coats.",
+          "vi": "Trung tâm thương mại thông báo giảm giá 30% cho toàn bộ áo khoác mùa đông.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "seasonal markdown",
+        "price markdown",
+        "deep markdown"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
+    },
+    {
       "id": "market-n",
       "word": "market",
       "phonetic": {
-        "us": "/ˈmɑːr.kɪt/"
+        "us": "/ˈmɑːr.kɪt/",
+        "uk": "/ˈmɑː.kɪt/"
       },
       "senses": [
         {
@@ -969,9 +1014,7 @@
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, A1): Ghi nhớ nghĩa “thị trường; chợ” gắn với ví dụ công sở.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "market-share-n",
@@ -1338,6 +1381,35 @@
       ]
     },
     {
+      "id": "mediate-v",
+      "word": "mediate",
+      "phonetic": {
+        "us": "/ˈmiːdieɪt/",
+        "uk": "/ˈmiːdieɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "hòa giải, làm trung gian",
+          "definition_en": "Intervene in a dispute to bring about agreement."
+        }
+      ],
+      "examples": [
+        {
+          "en": "HR mediated the scheduling dispute.",
+          "vi": "Phòng nhân sự hòa giải tranh chấp lịch trực."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Mediate a dispute.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "mediation-n",
       "word": "mediation",
       "phonetic": {
@@ -1683,7 +1755,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈmes.ɪdʒ/"
+        "us": "/ˈmes.ɪdʒ/",
+        "uk": "/ˈmes.ɪdʒ/"
       },
       "senses": [
         {
@@ -1709,9 +1782,7 @@
       ],
       "collocations": [],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "method-n",
@@ -2299,7 +2370,8 @@
       "id": "monday-n",
       "word": "Monday",
       "phonetic": {
-        "us": "/ˈmʌn.deɪ/"
+        "us": "/ˈmʌn.deɪ/",
+        "uk": "/ˈmʌn.deɪ/"
       },
       "senses": [
         {
@@ -2332,9 +2404,7 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "monitor-v",
@@ -2401,10 +2471,40 @@
       ]
     },
     {
+      "id": "monopolize-v",
+      "word": "monopolize",
+      "phonetic": {
+        "us": "/məˈnɒpəlaɪz/",
+        "uk": "/məˈnɒpəlaɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "độc quyền, chiếm trọn",
+          "definition_en": "Obtain exclusive possession or control of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "One firm monopolized regional rail.",
+          "vi": "Một công ty độc quyền đường sắt khu vực."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Monopolize the market.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "month-n",
       "word": "month",
       "phonetic": {
-        "us": "/mʌnθ/"
+        "us": "/mʌnθ/",
+        "uk": "/mʌnθ/"
       },
       "senses": [
         {
@@ -2446,9 +2546,7 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "monthly-adjadv",
@@ -2516,6 +2614,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "morale-n",
+      "word": "morale",
+      "phonetic": {
+        "us": "/məˈrɑːl/",
+        "uk": "/məˈrɑːl/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "tinh thần làm việc",
+          "definition_en": "The confidence and enthusiasm of a group."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Flexible hours boosted team morale.",
+          "vi": "Giờ làm linh hoạt nâng cao tinh thần đội ngũ."
+        }
+      ],
+      "topics": [
+        "HR"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Boost/Improve staff morale.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "moratorium-n",
@@ -2742,94 +2869,7 @@
       "tips": "Mẹo: 'a myriad of + N số nhiều' = rất nhiều.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
-    },
-    {
-      "id": "mediate-v",
-      "word": "mediate",
-      "phonetic": {
-        "us": "/ˈmiːdieɪt/",
-        "uk": "/ˈmiːdieɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "hòa giải, làm trung gian",
-          "definition_en": "Intervene in a dispute to bring about agreement."
-        }
-      ],
-      "examples": [
-        {
-          "en": "HR mediated the scheduling dispute.",
-          "vi": "Phòng nhân sự hòa giải tranh chấp lịch trực."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Mediate a dispute.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "monopolize-v",
-      "word": "monopolize",
-      "phonetic": {
-        "us": "/məˈnɒpəlaɪz/",
-        "uk": "/məˈnɒpəlaɪz/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "độc quyền, chiếm trọn",
-          "definition_en": "Obtain exclusive possession or control of."
-        }
-      ],
-      "examples": [
-        {
-          "en": "One firm monopolized regional rail.",
-          "vi": "Một công ty độc quyền đường sắt khu vực."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Monopolize the market.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "morale-n",
-      "word": "morale",
-      "phonetic": {
-        "us": "/məˈrɑːl/",
-        "uk": "/məˈrɑːl/"
-      },
-      "senses": [
-        {
-          "pos": "n",
-          "meaning_vi": "tinh thần làm việc",
-          "definition_en": "The confidence and enthusiasm of a group."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Flexible hours boosted team morale.",
-          "vi": "Giờ làm linh hoạt nâng cao tinh thần đội ngũ."
-        }
-      ],
-      "topics": [
-        "HR"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Boost/Improve staff morale.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
-  "total": 65
+  "total": 66
 }

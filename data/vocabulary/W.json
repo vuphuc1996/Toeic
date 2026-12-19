@@ -51,7 +51,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈweɪ.t̬ɚ/"
+        "us": "/ˈweɪ.t̬ɚ/",
+        "uk": "/ˈweɪ.tər/"
       },
       "senses": [
         {
@@ -77,9 +78,7 @@
       ],
       "collocations": [],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "waive-v",
@@ -564,7 +563,8 @@
       "id": "wednesday-n",
       "word": "Wednesday",
       "phonetic": {
-        "us": "/ˈwenz.deɪ/"
+        "us": "/ˈwenz.deɪ/",
+        "uk": "/ˈwenz.deɪ/"
       },
       "senses": [
         {
@@ -595,9 +595,7 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "weekday-n",
@@ -648,7 +646,8 @@
       "id": "weekend-n",
       "word": "weekend",
       "phonetic": {
-        "us": "/ˌwiːkˈend/"
+        "us": "/ˌwiːkˈend/",
+        "uk": "/ˌwiːkˈend/"
       },
       "senses": [
         {
@@ -685,15 +684,14 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "weekly-adjadv",
       "word": "weekly",
       "phonetic": {
-        "us": "/ˈwiːk.li/"
+        "us": "/ˈwiːk.li/",
+        "uk": "/ˈwiːk.li/"
       },
       "senses": [
         {
@@ -746,9 +744,7 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "welfare-n",
@@ -1002,7 +998,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈwɪn.di/"
+        "us": "/ˈwɪn.di/",
+        "uk": "/ˈwɪn.di/"
       },
       "senses": [
         {
@@ -1028,9 +1025,7 @@
       ],
       "collocations": [],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "wire-transfer-n",

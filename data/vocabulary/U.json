@@ -3,6 +3,35 @@
   "letter": "U",
   "words": [
     {
+      "id": "ubiquitous-a",
+      "word": "ubiquitous",
+      "phonetic": {
+        "us": "/juːˈbɪkwɪtəs/",
+        "uk": "/juːˈbɪkwɪtəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "phổ biến khắp nơi",
+          "definition_en": "Present, appearing, or found everywhere."
+        }
+      ],
+      "examples": [
+        {
+          "en": "QR menus are now ubiquitous in cafés.",
+          "vi": "Thực đơn mã QR nay phổ biến khắp quán cà phê."
+        }
+      ],
+      "topics": [
+        "TECHNOLOGY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Ubiquitous = everywhere.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "ultimate-adj",
       "word": "ultimate",
       "phonetic": {
@@ -475,6 +504,35 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "underscore-v",
+      "word": "underscore",
+      "phonetic": {
+        "us": "/ˌʌndərˈskɔːr/",
+        "uk": "/ˌʌndərˈskɔːr/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nhấn mạnh tầm quan trọng",
+          "definition_en": "Emphasize or show the importance of."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The recall underscores quality checks.",
+          "vi": "Đợt thu hồi nhấn mạnh tầm quan trọng kiểm tra chất lượng."
+        }
+      ],
+      "topics": [
+        "QUALITY"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Underscore = highlight/emphasize.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "understaffed-adj",
@@ -1083,6 +1141,64 @@
       ]
     },
     {
+      "id": "unprecedented-a",
+      "word": "unprecedented",
+      "phonetic": {
+        "us": "/ʌnˈpresɪdentɪd/",
+        "uk": "/ʌnˈpresɪdentɪd/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "chưa từng có tiền lệ",
+          "definition_en": "Never done or known before."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Holiday orders hit unprecedented highs.",
+          "vi": "Đơn hàng dịp lễ đạt mức cao chưa từng có."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Unprecedented demand/scale.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
+      "id": "unveil-v",
+      "word": "unveil",
+      "phonetic": {
+        "us": "/ˌʌnˈveɪl/",
+        "uk": "/ˌʌnˈveɪl/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "công bố, ra mắt chính thức",
+          "definition_en": "Remove a veil from; announce publicly for the first time."
+        }
+      ],
+      "examples": [
+        {
+          "en": "TechCorp will unveil its tablet Tuesday.",
+          "vi": "TechCorp sẽ ra mắt máy tính bảng vào thứ Ba."
+        }
+      ],
+      "topics": [
+        "MARKETING"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Unveil + product/plan.",
+      "contentSource": "toeic-lr-mega3",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "upcoming-adj",
       "word": "upcoming",
       "phonetic": {
@@ -1299,6 +1415,51 @@
       },
       "tips": "Mẹo: 'uphold standards / law / decision'.",
       "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": []
+    },
+    {
+      "id": "upkeep-n",
+      "word": "upkeep",
+      "phonetic": {
+        "us": "/ˈʌp.kiːp/",
+        "uk": "/ˈʌp.kiːp/"
+      },
+      "senses": [
+        {
+          "pos": "n",
+          "meaning_vi": "chi phí/công việc bảo trì, duy tu",
+          "definition_en": "the regular maintenance and expense required to keep a building, vehicle, or system in good condition",
+          "synonyms": [
+            "maintenance"
+          ],
+          "antonyms": [
+            "neglect"
+          ],
+          "cefr_level": "C1"
+        }
+      ],
+      "topics": [
+        "FACILITY",
+        "REAL_ESTATE",
+        "FINANCE"
+      ],
+      "word_family": [],
+      "verb_forms": null,
+      "examples": [
+        {
+          "en": "The property budget allocates funds for the monthly upkeep of elevators and landscaping.",
+          "vi": "Ngân sách tòa nhà phân bổ kinh phí cho việc bảo trì thang máy và cảnh quan hằng tháng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "building upkeep",
+        "upkeep costs",
+        "regular upkeep"
+      ],
+      "cefr_level": "C1",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
       "auditIssues": []
     },
     {
@@ -1594,123 +1755,7 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
-    },
-    {
-      "id": "ubiquitous-a",
-      "word": "ubiquitous",
-      "phonetic": {
-        "us": "/juːˈbɪkwɪtəs/",
-        "uk": "/juːˈbɪkwɪtəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "phổ biến khắp nơi",
-          "definition_en": "Present, appearing, or found everywhere."
-        }
-      ],
-      "examples": [
-        {
-          "en": "QR menus are now ubiquitous in cafés.",
-          "vi": "Thực đơn mã QR nay phổ biến khắp quán cà phê."
-        }
-      ],
-      "topics": [
-        "TECHNOLOGY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Ubiquitous = everywhere.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "underscore-v",
-      "word": "underscore",
-      "phonetic": {
-        "us": "/ˌʌndərˈskɔːr/",
-        "uk": "/ˌʌndərˈskɔːr/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "nhấn mạnh tầm quan trọng",
-          "definition_en": "Emphasize or show the importance of."
-        }
-      ],
-      "examples": [
-        {
-          "en": "The recall underscores quality checks.",
-          "vi": "Đợt thu hồi nhấn mạnh tầm quan trọng kiểm tra chất lượng."
-        }
-      ],
-      "topics": [
-        "QUALITY"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Underscore = highlight/emphasize.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "unprecedented-a",
-      "word": "unprecedented",
-      "phonetic": {
-        "us": "/ʌnˈpresɪdentɪd/",
-        "uk": "/ʌnˈpresɪdentɪd/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "chưa từng có tiền lệ",
-          "definition_en": "Never done or known before."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Holiday orders hit unprecedented highs.",
-          "vi": "Đơn hàng dịp lễ đạt mức cao chưa từng có."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Unprecedented demand/scale.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "unveil-v",
-      "word": "unveil",
-      "phonetic": {
-        "us": "/ˌʌnˈveɪl/",
-        "uk": "/ˌʌnˈveɪl/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "công bố, ra mắt chính thức",
-          "definition_en": "Remove a veil from; announce publicly for the first time."
-        }
-      ],
-      "examples": [
-        {
-          "en": "TechCorp will unveil its tablet Tuesday.",
-          "vi": "TechCorp sẽ ra mắt máy tính bảng vào thứ Ba."
-        }
-      ],
-      "topics": [
-        "MARKETING"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Unveil + product/plan.",
-      "contentSource": "toeic-lr-mega3",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
     }
   ],
-  "total": 38
+  "total": 39
 }

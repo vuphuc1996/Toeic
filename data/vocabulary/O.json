@@ -389,6 +389,35 @@
       ]
     },
     {
+      "id": "obstruct-v",
+      "word": "obstruct",
+      "phonetic": {
+        "us": "/əbˈstrʌkt/",
+        "uk": "/əbˈstrʌkt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "cản trở, chắn lối",
+          "definition_en": "Block an opening or path; impede."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Boxes must not obstruct fire exits.",
+          "vi": "Thùng hàng không được chắn lối thoát hiểm."
+        }
+      ],
+      "topics": [
+        "FACILITY"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Obstruct + exits/view/progress.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "obtain-v",
       "word": "obtain",
       "phonetic": {
@@ -1152,6 +1181,35 @@
       ]
     },
     {
+      "id": "ominous-a",
+      "word": "ominous",
+      "phonetic": {
+        "us": "/ˈɒmɪnəs/",
+        "uk": "/ˈɒmɪnəs/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "đáng ngại, điềm xấu",
+          "definition_en": "Giving the impression that something bad will happen."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ominous clouds delayed takeoff.",
+          "vi": "Mây đen đáng ngại làm trễ giờ cất cánh."
+        }
+      ],
+      "topics": [
+        "WEATHER"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Ominous sign/forecast.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "omit-v",
       "word": "omit",
       "phonetic": {
@@ -1305,6 +1363,35 @@
       "tips": "Mẹo: Cụm cố định: 'the onus is on someone to V'.",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": []
+    },
+    {
+      "id": "opaque-a",
+      "word": "opaque",
+      "phonetic": {
+        "us": "/əʊˈpeɪk/",
+        "uk": "/əʊˈpeɪk/"
+      },
+      "senses": [
+        {
+          "pos": "adj",
+          "meaning_vi": "mờ đục; khó hiểu, thiếu minh bạch",
+          "definition_en": "Not able to be seen through; not transparent."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Clients complained about opaque pricing.",
+          "vi": "Khách phàn nàn về bảng giá thiếu minh bạch."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Opaque terms/glass.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
     },
     {
       "id": "operate-v",
@@ -1660,12 +1747,42 @@
       ]
     },
     {
+      "id": "orchestrate-v",
+      "word": "orchestrate",
+      "phonetic": {
+        "us": "/ˈɔːrkɪstreɪt/",
+        "uk": "/ˈɔːrkɪstreɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "dàn xếp, điều phối",
+          "definition_en": "Plan or coordinate the elements of a situation."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She orchestrated the three-city launch.",
+          "vi": "Cô ấy điều phối sự kiện ra mắt ở ba thành phố."
+        }
+      ],
+      "topics": [
+        "EVENT"
+      ],
+      "cefr_level": "C1",
+      "tips": "Mẹo: Orchestrate + launch/campaign.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "order-v",
       "word": "order",
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɔːr.dɚ/"
+        "us": "/ˈɔːr.dɚ/",
+        "uk": "/ˈɔː.dər/"
       },
       "senses": [
         {
@@ -1737,9 +1854,7 @@
         "order confirmation"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
+      "auditIssues": []
     },
     {
       "id": "order-fulfillment-n",
@@ -2114,6 +2229,35 @@
       ]
     },
     {
+      "id": "outpace-v",
+      "word": "outpace",
+      "phonetic": {
+        "us": "/ˌaʊtˈpeɪs/",
+        "uk": "/ˌaʊtˈpeɪs/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "vượt tốc độ, bỏ xa",
+          "definition_en": "Go, rise, or improve faster than."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Online sales outpaced store sales.",
+          "vi": "Doanh số trực tuyến vượt xa cửa hàng."
+        }
+      ],
+      "topics": [
+        "BUSINESS"
+      ],
+      "cefr_level": "B2",
+      "tips": "Mẹo: Outpace + competitors/demand.",
+      "contentSource": "toeic-lr-mega2",
+      "editorialStatus": "approved",
+      "auditStatus": "VERIFIED_COMPLETE"
+    },
+    {
       "id": "outsource-v",
       "word": "outsource",
       "phonetic": {
@@ -2244,6 +2388,53 @@
       "auditIssues": [
         "phonetic_uk_missing"
       ]
+    },
+    {
+      "id": "overbook-v",
+      "word": "overbook",
+      "phonetic": {
+        "us": "/ˌoʊ.vɚˈbʊk/",
+        "uk": "/ˌəʊ.vəˈbʊk/"
+      },
+      "senses": [
+        {
+          "pos": "v",
+          "meaning_vi": "nhận đặt chỗ vượt quá số lượng thực tế",
+          "definition_en": "to accept more reservations for a flight, hotel, or event than there are seats or rooms available",
+          "synonyms": [],
+          "antonyms": [],
+          "cefr_level": "B2"
+        }
+      ],
+      "topics": [
+        "HOTEL",
+        "AIRPORT",
+        "TRAVEL"
+      ],
+      "word_family": [],
+      "verb_forms": {
+        "v1": "overbook",
+        "v2": "overbooked",
+        "v3": "overbooked",
+        "ving": "overbooking",
+        "vs_es": "overbooks"
+      },
+      "examples": [
+        {
+          "en": "The airline offered travel vouchers because the morning flight was overbooked.",
+          "vi": "Hãng hàng không đã tặng phiếu du lịch vì chuyến bay buổi sáng bị nhận đặt chỗ quá số lượng.",
+          "sense_index": 0
+        }
+      ],
+      "collocations": [
+        "overbooked flight",
+        "overbooked hotel",
+        "accidentally overbook"
+      ],
+      "cefr_level": "B2",
+      "level_basis": "editorial-estimate; verified batch expansion",
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": []
     },
     {
       "id": "overbooking-n",
@@ -2850,7 +3041,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈoʊ.nɚ/"
+        "us": "/ˈoʊ.nɚ/",
+        "uk": "/ˈəʊ.nər/"
       },
       "senses": [
         {
@@ -2885,155 +3077,8 @@
         "property owner"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": [
-        "phonetic_uk_missing"
-      ]
-    },
-    {
-      "id": "obstruct-v",
-      "word": "obstruct",
-      "phonetic": {
-        "us": "/əbˈstrʌkt/",
-        "uk": "/əbˈstrʌkt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "cản trở, chắn lối",
-          "definition_en": "Block an opening or path; impede."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Boxes must not obstruct fire exits.",
-          "vi": "Thùng hàng không được chắn lối thoát hiểm."
-        }
-      ],
-      "topics": [
-        "FACILITY"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Obstruct + exits/view/progress.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "ominous-a",
-      "word": "ominous",
-      "phonetic": {
-        "us": "/ˈɒmɪnəs/",
-        "uk": "/ˈɒmɪnəs/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "đáng ngại, điềm xấu",
-          "definition_en": "Giving the impression that something bad will happen."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Ominous clouds delayed takeoff.",
-          "vi": "Mây đen đáng ngại làm trễ giờ cất cánh."
-        }
-      ],
-      "topics": [
-        "WEATHER"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Ominous sign/forecast.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "opaque-a",
-      "word": "opaque",
-      "phonetic": {
-        "us": "/əʊˈpeɪk/",
-        "uk": "/əʊˈpeɪk/"
-      },
-      "senses": [
-        {
-          "pos": "adj",
-          "meaning_vi": "mờ đục; khó hiểu, thiếu minh bạch",
-          "definition_en": "Not able to be seen through; not transparent."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Clients complained about opaque pricing.",
-          "vi": "Khách phàn nàn về bảng giá thiếu minh bạch."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Opaque terms/glass.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "orchestrate-v",
-      "word": "orchestrate",
-      "phonetic": {
-        "us": "/ˈɔːrkɪstreɪt/",
-        "uk": "/ˈɔːrkɪstreɪt/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "dàn xếp, điều phối",
-          "definition_en": "Plan or coordinate the elements of a situation."
-        }
-      ],
-      "examples": [
-        {
-          "en": "She orchestrated the three-city launch.",
-          "vi": "Cô ấy điều phối sự kiện ra mắt ở ba thành phố."
-        }
-      ],
-      "topics": [
-        "EVENT"
-      ],
-      "cefr_level": "C1",
-      "tips": "Mẹo: Orchestrate + launch/campaign.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
-    },
-    {
-      "id": "outpace-v",
-      "word": "outpace",
-      "phonetic": {
-        "us": "/ˌaʊtˈpeɪs/",
-        "uk": "/ˌaʊtˈpeɪs/"
-      },
-      "senses": [
-        {
-          "pos": "v",
-          "meaning_vi": "vượt tốc độ, bỏ xa",
-          "definition_en": "Go, rise, or improve faster than."
-        }
-      ],
-      "examples": [
-        {
-          "en": "Online sales outpaced store sales.",
-          "vi": "Doanh số trực tuyến vượt xa cửa hàng."
-        }
-      ],
-      "topics": [
-        "BUSINESS"
-      ],
-      "cefr_level": "B2",
-      "tips": "Mẹo: Outpace + competitors/demand.",
-      "contentSource": "toeic-lr-mega2",
-      "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditIssues": []
     }
   ],
-  "total": 70
+  "total": 71
 }
