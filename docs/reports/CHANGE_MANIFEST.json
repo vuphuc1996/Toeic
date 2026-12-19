@@ -1,15 +1,19 @@
 {
-  "manifestVersion": "1.0",
-  "updatedAt": "2026-12-18",
-  "swCacheVersion": "toeic-workspace-shell-v2.96.18-r18",
+  "manifestVersion": "1.1",
+  "updatedAt": "2026-12-19T08:04:35+00:00",
+  "swCacheVersion": "toeic-workspace-shell-v2.96.18-r19",
   "dataCacheName": "toeic-workspace-data-v1",
+  "baseCommitReference": "44e8b7197057dbd246f92b4a2659ebe33d001562",
   "gitStatus": "LOCAL_GIT_UNVERIFIED",
-  "workflowsStatus": "NO_GITHUB_WORKFLOWS",
+  "commitStatus": "NOT_COMMITTED",
+  "pushStatus": "NOT_PUSHED",
+  "workflowsStatus": "GITHUB_WORKFLOW_CREATED_NOT_EXECUTED_REMOTELY",
   "referenceCommits": {
-    "candidate": "7e77933854a9b2274803404c30f572cf99863f82",
-    "main": "8c8ade38fab21a0177edc585afb24e12e83adcb0"
+    "baselineCandidateReference": "44e8b7197057dbd246f92b4a2659ebe33d001562",
+    "priorCandidateReference": "7e77933854a9b2274803404c30f572cf99863f82",
+    "protectedMainReference": "8c8ade38fab21a0177edc585afb24e12e83adcb0"
   },
-  "protectedBaselines": {
+  "protectedDataBaseline": {
     "method": "find <dir> -type f | LC_ALL=C sort | xargs sha256sum | sha256sum",
     "data": {
       "fileCount": 89,
@@ -24,49 +28,79 @@
   },
   "modifiedRuntimeFiles": [
     "assets/js/data/loader.js",
+    "assets/js/modules/screens.js",
+    "assets/js/modules/shared.js",
+    "assets/js/modules/learn.js",
+    "sw.js",
+    "package.json"
+  ],
+  "priorSessionModifiedRuntimeFiles": [
     "assets/js/data/store.js",
     "assets/js/data/progress.js",
-    "assets/js/modules/shared.js",
     "assets/js/modules/grammar-overrides.js",
     "assets/js/modules/content.js",
     "assets/js/modules/sessions.js",
-    "assets/js/modules/screens.js",
-    "assets/js/modules/learn.js",
     "assets/js/ui/pwa.js",
-    "sw.js",
-    "server.mjs",
-    "package.json"
+    "server.mjs"
   ],
-  "qaFiles": {
-    "added": [
-      "qa/test_grammar_shuffle_explanations.mjs",
-      "qa/test_storage_integrity.mjs"
-    ],
-    "updated": [
-      "qa/test_data_cache_update.mjs",
-      "qa/test_p1b.mjs",
-      "qa/test_master_task.mjs",
-      "qa/test_hardening_phase.mjs",
-      "qa/test_finalization.mjs"
-    ],
-    "allPassingMjsSuites": 13,
-    "failingMjsSuites": 0
-  },
-  "documentationFiles": {
-    "createdOrUpdated": [
-      "docs/PROJECT_STATUS.md",
-      "docs/reports/AUDIT_REGISTER.md",
-      "docs/reports/DECISION_LOG.md",
-      "docs/reports/CHANGE_MANIFEST.json",
-      "docs/reports/CHANGELOG.md"
-    ],
-    "markedSuperseded": [
-      "docs/reports/DATA_MASTER_AUDIT_REPORT.md",
-      "docs/reports/FINAL_HARDENING_REPORT.md",
-      "docs/reports/ROADMAP_EVIDENCE_AUDIT.md",
-      "docs/reports/GRAMMAR_RUNTIME_VERIFICATION_REPORT.md",
-      "docs/reports/VOCABULARY_IPA_UK_AUDIT_REPORT.md"
-    ]
+  "modifiedQAFiles": [
+    "qa/lint.mjs",
+    ".github/workflows/qa.yml",
+    "qa/test_data_cache_update.mjs",
+    "qa/test_storage_integrity.mjs",
+    "qa/test_master_task.mjs"
+  ],
+  "modifiedDocumentationFiles": [
+    "docs/PROJECT_STATUS.md",
+    "docs/reports/AUDIT_REGISTER.md",
+    "docs/reports/DECISION_LOG.md",
+    "docs/reports/CHANGE_MANIFEST.json",
+    "docs/reports/CHANGELOG.md",
+    "qa/REPORT_LATEST.md"
+  ],
+  "testResults": {
+    "buildSyntaxCheck": {
+      "command": "npm run build",
+      "exitCode": 0,
+      "note": "Syntax check only (node --check); static app with no bundler"
+    },
+    "staticLint": {
+      "command": "npm run lint",
+      "script": "qa/lint.mjs",
+      "exitCode": 0,
+      "runtimeFilesChecked": 25,
+      "qaFilesChecked": 16,
+      "coreJsonChecked": 5,
+      "warnings": 0,
+      "errors": 0
+    },
+    "mainQaRunner": {
+      "script": "qa/run_qa.mjs",
+      "exitCode": 0,
+      "passed": 28,
+      "total": 28,
+      "note": "Tracked separately from the 13 .mjs regression suites"
+    },
+    "regressionMjsSuites": {
+      "totalSuites": 13,
+      "passingSuites": 13,
+      "failingSuites": 0,
+      "suites": {
+        "qa/test_data_cache_update.mjs": { "exitCode": 0, "checks": "6/6 PASS" },
+        "qa/test_storage_integrity.mjs": { "exitCode": 0, "checks": "8/8 PASS" },
+        "qa/test_grammar_shuffle_explanations.mjs": { "exitCode": 0, "checks": "154 lessons / 667 Qs / 4669 checks / 0 failures" },
+        "qa/test_p0.mjs": { "exitCode": 0, "checks": "10/10 PASS" },
+        "qa/test_p1a.mjs": { "exitCode": 0, "checks": "8/8 PASS" },
+        "qa/test_p1b.mjs": { "exitCode": 0, "checks": "PASS" },
+        "qa/test_finalization.mjs": { "exitCode": 0, "checks": "PASS (3 functional + 10 viewports)" },
+        "qa/test_quality_corrections.mjs": { "exitCode": 0, "checks": "PASS (re-run after reviewNext/rnext fix)" },
+        "qa/test_master_task.mjs": { "exitCode": 0, "checks": "3/3 PASS (SW r19 verified)" },
+        "qa/test_flashcard_learning_flow.mjs": { "exitCode": 0, "checks": "20/20 PASS" },
+        "qa/test_srs_classification.mjs": { "exitCode": 0, "checks": "21/21 PASS" },
+        "qa/test_global_loading_and_interaction_lock.mjs": { "exitCode": 0, "checks": "5/5 PASS" },
+        "qa/test_hardening_phase.mjs": { "exitCode": 0, "checks": "22/22 PASS" }
+      }
+    }
   },
   "readOnlyDataFindings": {
     "vocabTotalWords": 2454,
@@ -94,10 +128,19 @@
     "missingBatchNumbers": ["batch-027.json"]
   },
   "unverifiedChecks": [
-    "Real-device iOS Safari PWA cold-start offline",
-    "Real-device Android Chrome PWA install and storage quota eviction",
+    "Real-device iOS Safari PWA cold-start offline and Web Speech API voices",
+    "Real-device Android Chrome PWA install, TTS playback, and storage quota eviction",
     "Screen readers (VoiceOver / TalkBack)",
     "Live hardware microphone recording in Speaking",
+    "GitHub Actions execution of .github/workflows/qa.yml",
     "Local git branch/commit/PR verification (no .git directory)"
+  ],
+  "remainingIssues": [
+    "DATA-001: 3 normalized duplicate vocab headword groups + 39 unverified rhotic uk===us pairs (read-only protected data/**)",
+    "DATA-002: 1830 missing UK IPA, 1725 missing vocab tips, 69 idSuffixMismatch, 2443/4003 Part 5 missing tips",
+    "DATA-003: 0 real audio files in assets/listening/** (relies on Web Speech API TTS); reserve Reading/Listening items pending review",
+    "DATA-004: 39 unreferenced vocab batch files (batch-027.json missing) and 5 unlinked learning-path metadata files",
+    "GRAM-002: 523 runtime grammar questions retain generic fallback choiceExplanations",
+    "A11Y-001: Mobile viewport zoom policy awaiting product decision"
   ]
 }

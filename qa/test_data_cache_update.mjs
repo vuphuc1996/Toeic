@@ -231,6 +231,150 @@ async function run() {
       results['4_cold_start_offline_persistent_profile'] = 'PASS';
     }
 
+    // 5. QuotaExceededError simulation: app stays usable in RAM, marks network_uncached, warns in #/data UI, IDB intact, and offline cold-start detects missing entry
+    {
+      const qProfile = fs.mkdtempSync(path.join(os.tmpdir(), 'tw-quota-profile-'));
+      try {
+        const qCtx1 = await launchPersistent(qProfile);
+        const qPg1 = await qCtx1.newPage();
+        const qErrs = [];
+        qPg1.on('pageerror', e => qErrs.push(String(e)));
+        await qPg1.addInitScript(() => {
+          localStorage.setItem('tw.prefs.v1', JSON.stringify({ onboarded: true, learnerName: 'Quota QA', avatar: 'fox', size: 100, buddy: false, anim: false }));
+          const origPut = Cache.prototype.put;
+          Cache.prototype.put = function (req, res) {
+            const url = typeof req === 'string' ? req : (req?.url || '');
+            if (url.includes('data/vocabulary/D.json') || url.includes('data/practice/part5-sentence-completion.json')) {
+              return Promise.reject(new DOMException('Quota exceeded (simulated)', 'QuotaExceededError'));
+            }
+            return origPut.call(this, req, res);
+          };
+        });
+        await qPg1.goto(baseUrl + '#/data');
+        await qPg1.waitForFunction(() => document.querySelector('#main')?.innerText.includes('Bộ nhớ đệm dữ liệu'), { timeout: 15000 });
+        await qPg1.waitForSelector('[data-cache-quota-alert="1"]', { timeout: 10000 });
+
+        const qRes = await qPg1.evaluate(async () => {
+          const loader = await import('./assets/js/data/loader.js');
+          const prog = await import('./assets/js/data/progress.js');
+          // Ensure IDB personal data is unaffected
+          const p = prog.emptyProgress();
+          p.words['quota-idb-keep'] = { box: 4, seen: 5, right: 4, independentRight: 4, lastResult: 1, due: Date.now() + 86400000 };
+          await prog.writeProgress(p);
+
+          const dWords = await loader.letterWords('D');
+          const dSrc = loader.dataSourceKind('data/vocabulary/D.json');
+          const p5Src = loader.dataSourceKind('data/practice/part5-sentence-completion.json');
+          const info = await loader.getDataCacheInfo();
+          const loaded = await prog.loadProgress();
+          return {
+            dCount: dWords.length,
+            dSrc,
+            p5Src,
+            quotaExceeded: info.quotaExceeded,
+            hasQuotaMsg: /QuotaExceededError|đầy/i.test(info.lastQuotaError || ''),
+            uncachedHasD: info.uncachedPaths.includes('data/vocabulary/D.json'),
+            idbKept: loaded.words?.['quota-idb-keep']?.box === 4,
+            alertText: document.querySelector('[data-cache-quota-alert="1"]')?.innerText || '',
+            p5StatusAttr: document.querySelector('[data-stat-src="Câu hỏi Part 5"]')?.dataset?.statStatus || ''
+          };
+        });
+        assert.ok(qRes.dCount > 0, 'RAM data D.json should remain usable despite quota failure');
+        assert.equal(qRes.dSrc, 'network_uncached', `Expected D.json marked network_uncached, got ${qRes.dSrc}`);
+        assert.equal(qRes.p5Src, 'network_uncached', `Expected Part 5 marked network_uncached, got ${qRes.p5Src}`);
+        assert.equal(qRes.quotaExceeded, true);
+        assert.equal(qRes.hasQuotaMsg, true);
+        assert.equal(qRes.uncachedHasD, true);
+        assert.equal(qRes.idbKept, true, 'IndexedDB progress was affected by CacheStorage quota error!');
+        assert.equal(qRes.p5StatusAttr, 'uncached', `Expected #/data Part 5 row status 'uncached', got ${qRes.p5StatusAttr}`);
+        assert.equal(qErrs.length, 0, `Quota test page errors: ${qErrs.join('; ')}`);
+        await qCtx1.close();
+
+        // Reopen same profile offline: unsaved D.json MUST be unavailable, IDB STILL intact!
+        const qCtx2 = await launchPersistent(qProfile);
+        await qCtx2.setOffline(true);
+        const qPg2 = await qCtx2.newPage();
+        await qPg2.goto(baseUrl + '#/dashboard', { waitUntil: 'domcontentloaded' });
+        const qOffline = await qPg2.evaluate(async () => {
+          const loader = await import('./assets/js/data/loader.js');
+          const prog = await import('./assets/js/data/progress.js');
+          let dErr = '';
+          try { await loader.letterWords('D'); } catch (e) { dErr = String(e?.message || e); }
+          const loaded = await prog.loadProgress();
+          return { dErr, idbKept: loaded.words?.['quota-idb-keep']?.box === 4 };
+        });
+        assert(qOffline.dErr.includes('ngoại tuyến') || qOffline.dErr.includes('chưa được tải'), `Expected offline error for unsaved D.json, got: ${qOffline.dErr}`);
+        assert.equal(qOffline.idbKept, true, 'IndexedDB progress lost on cold-start offline after quota error!');
+        await qCtx2.close();
+        results['5_quota_exceeded_ram_usable_ui_warning_and_idb_intact'] = 'PASS';
+      } finally {
+        try { fs.rmSync(qProfile, { recursive: true, force: true }); } catch {}
+      }
+    }
+
+    // 6. Full Flashcards cold-start offline flow using a dedicated persistent profile
+    {
+      const fProfile = fs.mkdtempSync(path.join(os.tmpdir(), 'tw-flash-offline-'));
+      try {
+        const fCtx1 = await launchPersistent(fProfile);
+        const fPg1 = await fCtx1.newPage();
+        const fErrs1 = [];
+        fPg1.on('pageerror', e => fErrs1.push(String(e)));
+        await fPg1.addInitScript(() => {
+          localStorage.setItem('tw.prefs.v1', JSON.stringify({ onboarded: true, learnerName: 'Flash QA', avatar: 'fox', size: 100, buddy: false, anim: false }));
+        });
+        await fPg1.goto(baseUrl + '#/flashcards');
+        await fPg1.waitForSelector('[data-act=fstart]', { timeout: 15000 });
+        await fPg1.click('[data-act=fstart]');
+        await fPg1.waitForSelector('.fc, [data-act=flip]', { timeout: 15000 });
+        const onlineCardWord = await fPg1.evaluate(() => {
+          const raw = JSON.parse(localStorage.getItem('tw.sessions.mirror.v1') || '{}');
+          return raw?.flashcards?.items?.[0]?.word || '';
+        });
+        assert.ok(onlineCardWord.length > 0, 'Flashcards online session did not load a real word');
+        await fPg1.waitForTimeout(400);
+        await fCtx1.close(); // FULL CLOSE
+
+        // Reopen SAME profile OFFLINE and exercise Flashcards flow
+        const fCtx2 = await launchPersistent(fProfile);
+        await fCtx2.setOffline(true);
+        const fPg2 = await fCtx2.newPage();
+        const fErrs2 = [];
+        fPg2.on('pageerror', e => fErrs2.push(String(e)));
+        await fPg2.goto(baseUrl + '#/flashcards', { waitUntil: 'domcontentloaded' });
+        await fPg2.waitForSelector('.fc, [data-act=flip], [data-act=fstart]', { timeout: 15000 });
+        const offStart = await fPg2.evaluate(async () => {
+          const { getSession } = await import('./assets/js/modules/sessions.js');
+          const f = getSession('flashcards');
+          return { state: f?.state, count: f?.items?.length || 0, firstWord: f?.items?.[0]?.word || '', firstMeaning: f?.items?.[0]?.meaning || '' };
+        });
+        assert.equal(offStart.count, 10, `Expected 10 real Flashcard items offline, got ${offStart.count}`);
+        assert.equal(offStart.firstWord, onlineCardWord, 'Offline session word did not match persisted online session!');
+        assert.ok(offStart.firstMeaning.length > 0, 'Offline Flashcard missing meaning');
+        // Flip card & verify revealed back side + verify uncached shard fails honestly
+        if (await fPg2.locator('[data-act=flip]').count()) {
+          await fPg2.click('[data-act=flip]');
+          await fPg2.waitForTimeout(100);
+        }
+        const offUncached = await fPg2.evaluate(async () => {
+          const loader = await import('./assets/js/data/loader.js');
+          try {
+            await loader.loadJSON('data/learning-path/objective-outcomes.json', false);
+            return '';
+          } catch (e) {
+            return String(e?.message || e);
+          }
+        });
+        assert(offUncached.includes('ngoại tuyến') || offUncached.includes('chưa được tải'), `Expected honest offline error for uncached JSON, got: ${offUncached}`);
+        assert.equal(fErrs1.length, 0, `Flashcards online errors: ${fErrs1.join('; ')}`);
+        assert.equal(fErrs2.length, 0, `Flashcards offline errors: ${fErrs2.join('; ')}`);
+        await fCtx2.close();
+        results['6_flashcards_cold_start_offline_persistent_profile'] = 'PASS';
+      } finally {
+        try { fs.rmSync(fProfile, { recursive: true, force: true }); } catch {}
+      }
+    }
+
     console.log('DATA_CACHE_UPDATE_PASS', JSON.stringify(results, null, 2));
   } finally {
     await browser?.close();

@@ -4,7 +4,8 @@ const mem={},srcMeta={},inflight=new Map(),stalePaths=new Set(),CACHE_MAX=30*102
 const DATA_CACHE_NAME='toeic-workspace-data-v1';
 const REV_KEY='tw.revs'; // legacy sessionStorage key (kept in sync for compatibility)
 const DURABLE_REV_KEY='tw.data.revs.v1'; // durable localStorage revision map paired with CacheStorage
-let revMap=null,manifestRevalidated=false,lastQuotaError='';
+const uncachedPaths=new Set();
+let revMap=null,manifestRevalidated=false,lastQuotaError='',lastQuotaFlag=false;
 const baseKey=p=>String(p||'').split('?')[0];
 const hasCacheStorage=()=>typeof caches!=='undefined'&&typeof caches.open==='function';
 function readStorageJson(store,key){
@@ -81,7 +82,13 @@ async function deleteDurableCache(bk){
   }catch{}
 }
 async function writeDurableCache(bk,rawText){
-  if(!hasCacheStorage()||typeof rawText!=='string'||!rawText)return false;
+  if(typeof rawText!=='string'||!rawText)return false;
+  if(!hasCacheStorage()){
+    uncachedPaths.add(bk);
+    lastQuotaError='Trình duyệt không hỗ trợ CacheStorage; dữ liệu vừa tải chỉ dùng tạm trong phiên hiện tại.';
+    lastQuotaFlag=false;
+    return false;
+  }
   try{
     const cache=await caches.open(DATA_CACHE_NAME);
     const res=new Response(rawText,{
@@ -89,14 +96,18 @@ async function writeDurableCache(bk,rawText){
       headers:{'Content-Type':'application/json; charset=utf-8','X-TW-Cached-At':String(Date.now())}
     });
     await cache.put(cacheUrlFor(bk),res);
-    lastQuotaError='';
+    uncachedPaths.delete(bk);
+    if(uncachedPaths.size===0){lastQuotaError='';lastQuotaFlag=false}
     return true;
   }catch(e){
     const msg=String(e?.message||e||'');
+    uncachedPaths.add(bk);
     if(e?.name==='QuotaExceededError'||/quota/i.test(msg)){
-      lastQuotaError='Bộ nhớ đệm thiết bị đã đầy (QuotaExceededError); chỉ giữ dữ liệu trong phiên hiện tại.';
+      lastQuotaFlag=true;
+      lastQuotaError='Bộ nhớ đệm thiết bị đã đầy (QuotaExceededError); dữ liệu vừa tải chỉ dùng được trong phiên hiện tại (RAM) và không khả dụng khi mở lại ngoại tuyến.';
       console.warn('data cache quota exceeded for',bk,e);
     }else{
+      lastQuotaError='Không thể lưu dữ liệu vào bộ nhớ đệm (CacheStorage); dữ liệu vừa tải chỉ giữ tạm trong RAM.';
       console.warn('data cache write failed for',bk,e);
     }
     return false;
@@ -145,9 +156,13 @@ function cacheModeFor(path,fresh,revalidate){
   return 'no-cache';
 }
 async function readFallback(bk,sk,allowSession,offline=false){
-  if(mem[bk]){if(offline||!srcMeta[bk])srcMeta[bk]='cache';return mem[bk]}
+  if(mem[bk]){
+    if(uncachedPaths.has(bk))srcMeta[bk]=offline?'memory_only':'network_uncached';
+    else if(offline||!srcMeta[bk])srcMeta[bk]='cache';
+    return mem[bk];
+  }
   const durable=await readDurableCache(bk);
-  if(durable&&isValidPayloadFor(bk,durable)){mem[bk]=durable;srcMeta[bk]='cache';return durable}
+  if(durable&&isValidPayloadFor(bk,durable)){mem[bk]=durable;uncachedPaths.delete(bk);srcMeta[bk]='cache';return durable}
   if(allowSession){
     try{const s=sessionStorage.getItem(sk);if(s){const j=JSON.parse(s);if(isValidPayloadFor(bk,j)){mem[bk]=j;srcMeta[bk]='cache';return j}}}catch{}
   }
@@ -199,10 +214,10 @@ async function cached(path,small,fresh=false,revalidate=false){
     }else if(mem[DATA_PATHS.manifest]?.integrity?.[bk]){
       saveEntryRev(bk,mem[DATA_PATHS.manifest].integrity[bk]);
     }
-    await writeDurableCache(bk,rawText);
+    const cacheOk=await writeDurableCache(bk,rawText);
     if(small&&rawText.length<CACHE_MAX){try{sessionStorage.setItem(sk,rawText)}catch{}}
     mem[bk]=j;
-    srcMeta[bk]='network';
+    srcMeta[bk]=cacheOk?'network':'network_uncached';
     return j;
   })();
   if(!fresh)inflight.set(bk,p);
@@ -229,14 +244,31 @@ export async function verifyCachedEntrySha1(rel){
     return {ok:false,reason:String(e?.message||e),path:bk,expected};
   }
 }
+export async function verifyAllCachedSha1(){
+  const info=await getDataCacheInfo();
+  if(!info.supported)return {supported:false,total:0,ok:0,failed:0,skipped:0,results:[]};
+  const rels=info.keys.map(u=>{
+    try{const p=new URL(u).pathname;const idx=p.indexOf('/data/');return idx>=0?p.slice(idx+1):''}catch{return ''}
+  }).filter(Boolean).sort();
+  let ok=0,failed=0,skipped=0;
+  const results=[];
+  for(const rel of rels){
+    const r=await verifyCachedEntrySha1(rel);
+    if(r.ok)ok++;
+    else if(r.reason==='missing_expected_sha1'||r.reason==='not_cached')skipped++;
+    else failed++;
+    results.push(r);
+  }
+  return {supported:true,total:rels.length,ok,failed,skipped,results};
+}
 export async function getDataCacheInfo(){
-  if(!hasCacheStorage())return {cacheName:DATA_CACHE_NAME,supported:false,count:0,keys:[],lastQuotaError};
+  if(!hasCacheStorage())return {cacheName:DATA_CACHE_NAME,supported:false,count:0,keys:[],lastQuotaError,quotaExceeded:lastQuotaFlag,uncachedPaths:[...uncachedPaths],sha1VerificationMode:'on_demand_diagnostic'};
   try{
     const cache=await caches.open(DATA_CACHE_NAME);
     const reqs=await cache.keys();
-    return {cacheName:DATA_CACHE_NAME,supported:true,count:reqs.length,keys:reqs.map(r=>r.url),lastQuotaError};
+    return {cacheName:DATA_CACHE_NAME,supported:true,count:reqs.length,keys:reqs.map(r=>r.url),lastQuotaError,quotaExceeded:lastQuotaFlag,uncachedPaths:[...uncachedPaths],sha1VerificationMode:'on_demand_diagnostic'};
   }catch(e){
-    return {cacheName:DATA_CACHE_NAME,supported:false,count:0,keys:[],lastQuotaError:lastQuotaError||String(e?.message||e)};
+    return {cacheName:DATA_CACHE_NAME,supported:false,count:0,keys:[],lastQuotaError:lastQuotaError||String(e?.message||e),quotaExceeded:lastQuotaFlag,uncachedPaths:[...uncachedPaths],sha1VerificationMode:'on_demand_diagnostic'};
   }
 }
 const READING_REV='2.96.18-r7';
@@ -279,5 +311,6 @@ export function resetDataLoaderCache(){
   inflight.clear();
   manifestRevalidated=false;
   revMap=null;
+  uncachedPaths.clear();
   cacheResetListeners.forEach(fn=>{try{fn()}catch{}});
 }

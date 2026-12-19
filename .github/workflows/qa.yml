@@ -1,0 +1,63 @@
+name: TOEIC Dictionary QA
+
+on:
+  push:
+    branches:
+      - candidate
+  pull_request:
+    branches:
+      - candidate
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: qa-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  qa:
+    name: Syntax, Lint & Playwright QA
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Install dependencies from bun.lock
+        run: bun install --frozen-lockfile
+
+      - name: Install Playwright Chromium & system deps
+        run: bunx playwright install --with-deps chromium
+
+      - name: Verify protected data & audio baselines
+        run: |
+          DATA_COUNT=$(find data -type f | wc -l)
+          DATA_SHA=$(find data -type f | LC_ALL=C sort | xargs sha256sum | sha256sum | awk '{print $1}')
+          AUDIO_COUNT=$(find assets/listening -type f | wc -l)
+          AUDIO_SHA=$(find assets/listening -type f | LC_ALL=C sort | xargs -r sha256sum | sha256sum | awk '{print $1}')
+          echo "DATA: count=$DATA_COUNT sha256=$DATA_SHA"
+          echo "AUDIO: count=$AUDIO_COUNT sha256=$AUDIO_SHA"
+          test "$DATA_COUNT" -eq 89
+          test "$DATA_SHA" = "3fcb02613a636c173f235a30a7518e16efa8f6a9b98b889ceb7f45def573a7f2"
+          test "$AUDIO_COUNT" -eq 13
+          test "$AUDIO_SHA" = "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+
+      - name: Syntax check (static app, no bundler artifact)
+        run: npm run build
+
+      - name: Static lint check
+        run: npm run lint
+
+      - name: Run full QA suite
+        run: npm run qa

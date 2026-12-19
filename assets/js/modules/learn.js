@@ -8,7 +8,7 @@ import {modal} from '../ui/dialog.js';
 import {getSession,setSession,states} from './sessions.js';
 import {flashcardsCandidates,vocabPool,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
 import {categories,letterWords,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
-import {head,chips,bar,speakWord,speakSequence,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml,isValidPerm} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,getSpeakState,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml,isValidPerm} from './shared.js';
 import {recordQuestionReview,recordReviewSessionSummary,questionReviewKey,buildUnifiedReviewQueue,questionReviewStats,getWeakTopicsSummary} from './review-bank.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
@@ -1590,103 +1590,130 @@ export async function reviewToggleFill(targetEl=null){
   redraw();
 }
 
-function evaluateReviewAnswer(r, isCorrect, chosenOrig=null, qualityOverride=null){
-  if(!r||r.answered)return;
+let reviewEvaluating=false;
+async function evaluateReviewAnswer(r, isCorrect, chosenOrig=null, qualityOverride=null){
+  if(!r||r.answered||reviewEvaluating)return false;
   const item=r.queue[r.cursor];
-  if(!item)return;
-  const s=r.stats||(r.stats={totalUnique:r.queue.length,completedKeys:[],firstRight:0,firstWrong:0,recovered:0,totalAttempts:0,wrongLabels:[],sourceWrongs:{}});
-  const origKey=item._origKey||item.reviewKey;
-  const firstAttempt=!item._firstTried&&!s.completedKeys.includes(origKey)&&!item._wrongCount;
-  // Mark all copies in queue with same origKey as tried on 1st encounter
-  r.queue.forEach(x=>{if((x._origKey||x.reviewKey)===origKey)x._firstTried=true});
-  s.totalAttempts=(s.totalAttempts||0)+1;
+  if(!item)return false;
+  reviewEvaluating=true;
+  try{
+    const prevStats=r.stats||{totalUnique:r.queue.length,completedKeys:[],firstRight:0,firstWrong:0,recovered:0,totalAttempts:0,wrongLabels:[],sourceWrongs:{}};
+    const s=JSON.parse(JSON.stringify(prevStats));
+    const origKey=item._origKey||item.reviewKey;
+    const firstAttempt=!item._firstTried&&!s.completedKeys.includes(origKey)&&!item._wrongCount;
+    s.totalAttempts=(s.totalAttempts||0)+1;
 
-  if(firstAttempt){
-    if(isCorrect)s.firstRight++;
-    else{
-      s.firstWrong++;
-      const lbl=item.itemType==='vocab'?item.word:(item.sourceTitle||KIND_LABELS[item.kind]||item.kind);
-      if(lbl&&!s.wrongLabels.includes(lbl))s.wrongLabels.push(lbl);
-      const srcKey=item.sourceTitle||KIND_LABELS[item.kind]||item.kind||'Khác';
-      s.sourceWrongs[srcKey]=(s.sourceWrongs[srcKey]||0)+1;
+    if(firstAttempt){
+      if(isCorrect)s.firstRight++;
+      else{
+        s.firstWrong++;
+        const lbl=item.itemType==='vocab'?item.word:(item.sourceTitle||KIND_LABELS[item.kind]||item.kind);
+        if(lbl&&!s.wrongLabels.includes(lbl))s.wrongLabels.push(lbl);
+        const srcKey=item.sourceTitle||KIND_LABELS[item.kind]||item.kind||'Khác';
+        s.sourceWrongs[srcKey]=(s.sourceWrongs[srcKey]||0)+1;
+      }
     }
-  }
 
-  let recoveredNow=false;
-  if(isCorrect){
-    if(item._wrongInRun&&!item._recovered){
-      item._recovered=true;
-      recoveredNow=true;
-      s.recovered++;
-    }
-    const isRecoveredRun=!!(item._wrongInRun||recoveredNow);
-    if(!s.completedKeys.includes(origKey))s.completedKeys.push(origKey);
-    if(item.itemType==='vocab'){
-      const requestedQ=Number.isFinite(qualityOverride)?qualityOverride:(isRecoveredRun?1:2);
-      const effQ=isRecoveredRun?1:requestedQ;
-      const rec=recordAnswer(ctx.progress,item.wordId,effQ,{hintUsed:false,recovered:isRecoveredRun});
-      writeProgress(ctx.progress).catch(()=>{});
-      ctx.stats=stats(ctx.progress);
-      recordVocabRetrievalAttempt(item,true,firstAttempt,{hintUsed:false,recovered:isRecoveredRun,quality:effQ});
-      if(!isRecoveredRun&&effQ===2&&rec?.box>=5)buddyEvent('vocab_mastered',{word:item.word,box:rec.box});
-    }else{
-      recordQuestionReview(origKey,item,true,{firstAttempt,recovered:isRecoveredRun});
-      // Sync clearing p5Wrong/mockWrong when a Part 5 or Mock question is answered correctly in Unified Review.
-      let clearedWrong=false;
-      const pid=String(item.questionId||item.sourceId||'');
-      if(item.kind==='part5'&&pid&&ctx.progress?.p5Wrong?.[pid]){
-        delete ctx.progress.p5Wrong[pid];
-        clearedWrong=true;
-      }
-      if(ctx.progress?.mockWrong){
-        const mkKeys=[origKey,pid,item.sourceId&&item.questionId?`${item.kind==='listening'?'L':'R'}:${item.sourceId}:${item.questionId}`:''].filter(Boolean);
-        for(const k of mkKeys){if(ctx.progress.mockWrong[k]){delete ctx.progress.mockWrong[k];clearedWrong=true}}
-        if(item.kind==='part5'&&pid&&ctx.progress.mockWrong[pid]){delete ctx.progress.mockWrong[pid];clearedWrong=true}
-      }
-      if(clearedWrong)writeProgress(ctx.progress).catch(()=>{});
-    }
-    if(recoveredNow)buddyEvent('review_recovered',{kind:item.kind,sourceTitle:item.sourceTitle||item.word});
-    else buddyEvent('review_answered',{correct:true,kind:item.kind,sourceTitle:item.sourceTitle||item.word});
-  }else{
-    item._wrongCount=(item._wrongCount||0)+1;
-    item._wrongInRun=true;
-    // Clone item cleanly for mandatory retry later in the run, reshuffling options (except Part 1) / rotating vocab mode
-    const retryClone={...item,_wrongInRun:true,_firstTried:true};
-    if(retryClone.itemType==='question'&&!retryClone.isPart1&&Array.isArray(retryClone.choices)&&retryClone.choices.length>=2){
-      retryClone.perm=reshufflePerm(item.perm,retryClone.choices.length);
-    }else if(retryClone.itemType==='vocab'){
-      if(retryClone.mode==='abcd'){
-        if(item._wrongCount===1&&retryClone._altFill){
-          retryClone.mode='fill';
-          retryClone.prompt=retryClone._altFill.prompt;
-          retryClone.mask=retryClone._altFill.mask;
-        }else if(Array.isArray(retryClone.choices)&&retryClone.choices.length>=2){
-          retryClone.perm=reshufflePerm(item.perm,retryClone.choices.length);
+    let recoveredNow=false;
+    if(isCorrect){
+      if(item._wrongInRun&&!item._recovered)recoveredNow=true;
+      const isRecoveredRun=!!(item._wrongInRun||recoveredNow);
+      if(recoveredNow)s.recovered++;
+      if(!s.completedKeys.includes(origKey))s.completedKeys.push(origKey);
+
+      if(item.itemType==='vocab'){
+        const nextProgress=JSON.parse(JSON.stringify(ctx.progress||{}));
+        nextProgress.words=nextProgress.words||{};
+        nextProgress.totals=nextProgress.totals||{};
+        const requestedQ=Number.isFinite(qualityOverride)?qualityOverride:(isRecoveredRun?1:2);
+        const effQ=isRecoveredRun?1:requestedQ;
+        const rec=recordAnswer(nextProgress,item.wordId,effQ,{hintUsed:false,recovered:isRecoveredRun});
+        // Authoritative write: persist Progress BEFORE committing Review Bank or advancing review session (MOCK-001).
+        await writeProgress(nextProgress);
+        ctx.progress=nextProgress;
+        ctx.stats=stats(ctx.progress);
+        recordVocabRetrievalAttempt(item,true,firstAttempt,{hintUsed:false,recovered:isRecoveredRun,quality:effQ});
+        if(!isRecoveredRun&&effQ===2&&rec?.box>=5)buddyEvent('vocab_mastered',{word:item.word,box:rec.box});
+      }else{
+        const nextProgress=JSON.parse(JSON.stringify(ctx.progress||{}));
+        let clearedWrong=false;
+        const pid=String(item.questionId||item.sourceId||'');
+        if(item.kind==='part5'&&pid&&nextProgress.p5Wrong?.[pid]){
+          delete nextProgress.p5Wrong[pid];
+          clearedWrong=true;
         }
-      }else if(retryClone.mode==='fill'&&retryClone._altAbcd){
-        Object.assign(retryClone,retryClone._altAbcd,{
-          mode:'abcd',
-          perm:reshufflePerm(retryClone._altAbcd.perm,(retryClone._altAbcd.choices||[]).length)
-        });
+        if(nextProgress.mockWrong){
+          const mkKeys=[origKey,pid,item.sourceId&&item.questionId?`${item.kind==='listening'?'L':'R'}:${item.sourceId}:${item.questionId}`:''].filter(Boolean);
+          for(const k of mkKeys){if(nextProgress.mockWrong[k]){delete nextProgress.mockWrong[k];clearedWrong=true}}
+          if(item.kind==='part5'&&pid&&nextProgress.mockWrong[pid]){delete nextProgress.mockWrong[pid];clearedWrong=true}
+        }
+        if(clearedWrong){
+          // Persist clearing p5Wrong/mockWrong BEFORE recording completion in Review Bank (MOCK-001).
+          await writeProgress(nextProgress);
+          ctx.progress=nextProgress;
+          ctx.stats=stats(ctx.progress);
+        }
+        recordQuestionReview(origKey,item,true,{firstAttempt,recovered:isRecoveredRun});
       }
-    }
-    const insertAt=Math.min(r.queue.length,r.cursor+3);
-    r.queue.splice(insertAt,0,retryClone);
-    if(item.itemType==='vocab'){
-      recordAnswer(ctx.progress,item.wordId,0,{hintUsed:false});
-      writeProgress(ctx.progress).catch(()=>{});
-      ctx.stats=stats(ctx.progress);
-      recordVocabRetrievalAttempt(item,false,firstAttempt,{hintUsed:false,quality:0});
+      if(recoveredNow)item._recovered=true;
+      r.queue.forEach(x=>{if((x._origKey||x.reviewKey)===origKey)x._firstTried=true});
+      r.stats=s;
+      if(recoveredNow)buddyEvent('review_recovered',{kind:item.kind,sourceTitle:item.sourceTitle||item.word});
+      else buddyEvent('review_answered',{correct:true,kind:item.kind,sourceTitle:item.sourceTitle||item.word});
     }else{
-      recordQuestionReview(origKey,item,false,{firstAttempt});
+      if(item.itemType==='vocab'){
+        const nextProgress=JSON.parse(JSON.stringify(ctx.progress||{}));
+        nextProgress.words=nextProgress.words||{};
+        nextProgress.totals=nextProgress.totals||{};
+        recordAnswer(nextProgress,item.wordId,0,{hintUsed:false});
+        // Persist SRS box regression BEFORE committing Review Bank or mutating retry queue (MOCK-001).
+        await writeProgress(nextProgress);
+        ctx.progress=nextProgress;
+        ctx.stats=stats(ctx.progress);
+        recordVocabRetrievalAttempt(item,false,firstAttempt,{hintUsed:false,quality:0});
+      }else{
+        recordQuestionReview(origKey,item,false,{firstAttempt});
+      }
+      item._wrongCount=(item._wrongCount||0)+1;
+      item._wrongInRun=true;
+      r.queue.forEach(x=>{if((x._origKey||x.reviewKey)===origKey)x._firstTried=true});
+      r.stats=s;
+      // Clone item cleanly for mandatory retry later in the run, reshuffling options (except Part 1) / rotating vocab mode
+      const retryClone={...item,_wrongInRun:true,_firstTried:true};
+      if(retryClone.itemType==='question'&&!retryClone.isPart1&&Array.isArray(retryClone.choices)&&retryClone.choices.length>=2){
+        retryClone.perm=reshufflePerm(item.perm,retryClone.choices.length);
+      }else if(retryClone.itemType==='vocab'){
+        if(retryClone.mode==='abcd'){
+          if(item._wrongCount===1&&retryClone._altFill){
+            retryClone.mode='fill';
+            retryClone.prompt=retryClone._altFill.prompt;
+            retryClone.mask=retryClone._altFill.mask;
+          }else if(Array.isArray(retryClone.choices)&&retryClone.choices.length>=2){
+            retryClone.perm=reshufflePerm(item.perm,retryClone.choices.length);
+          }
+        }else if(retryClone.mode==='fill'&&retryClone._altAbcd){
+          Object.assign(retryClone,retryClone._altAbcd,{
+            mode:'abcd',
+            perm:reshufflePerm(retryClone._altAbcd.perm,(retryClone._altAbcd.choices||[]).length)
+          });
+        }
+      }
+      const insertAt=Math.min(r.queue.length,r.cursor+3);
+      r.queue.splice(insertAt,0,retryClone);
+      buddyEvent('review_wrong',{kind:item.kind,sourceTitle:item.sourceTitle||item.word});
     }
-    buddyEvent('review_wrong',{kind:item.kind,sourceTitle:item.sourceTitle||item.word});
-  }
 
-  r.answered=true;
-  r.lastResult={correct:isCorrect,firstAttempt,recovered:recoveredNow,chosenOrig,willRetry:!isCorrect};
-  setSession('review',r);
-  redraw();
+    r.answered=true;
+    r.lastResult={correct:isCorrect,firstAttempt,recovered:recoveredNow,chosenOrig,willRetry:!isCorrect};
+    setSession('review',r);
+    redraw();
+    return true;
+  }catch(e){
+    toast({type:'error',title:'Chưa thể lưu tiến độ',msg:(e?.message||'Lỗi ghi IndexedDB')+' — Câu hỏi vẫn được giữ nguyên, hãy thử trả lời lại.'});
+    return false;
+  }finally{
+    reviewEvaluating=false;
+  }
 }
 
 export function reviewFillInput(v){
@@ -1703,7 +1730,7 @@ export function reviewFillSubmit(){
   const typed=String(r.curInput||'').trim();
   if(!typed)return toast({type:'warning',title:'Chưa nhập từ',msg:'Hãy gõ từ tiếng Anh trước khi kiểm tra.'});
   const ok=normFill(typed)===normFill(item.word);
-  evaluateReviewAnswer(r,ok,null);
+  return evaluateReviewAnswer(r,ok,null);
 }
 export function reviewQuizAns(di){
   const r=rv();
@@ -1712,7 +1739,7 @@ export function reviewQuizAns(di){
   if(!item||item.mode==='fill')return;
   const perm=isValidPerm(item.perm,(item.choices||[]).length)?item.perm:identityPerm(item);
   const origIdx=perm[+di];
-  evaluateReviewAnswer(r,origIdx===item.answerIndex,origIdx);
+  return evaluateReviewAnswer(r,origIdx===item.answerIndex,origIdx);
 }
 function finishReviewSession(r){
   const s=r.stats||{totalUnique:r.queue.length,firstRight:0,firstWrong:0,recovered:0,totalAttempts:r.queue.length,wrongLabels:[],sourceWrongs:{}};
@@ -1807,7 +1834,7 @@ export function reviewReveal(){const r=rv();r.rev=true;setSession('review',r);re
 export async function reviewNext(q){
   const r=rv();stopSpeak();
   const qNum=Number(q);
-  evaluateReviewAnswer(r,qNum>0,null,Number.isFinite(qNum)?qNum:null);
+  return await evaluateReviewAnswer(r,qNum>0,null,Number.isFinite(qNum)?qNum:null);
 }
 export function reviewDone(){const r=rv();r.state=states.COMPLETED;setSession('review',r);redraw()}
 export function reviewPause(){const r=rv();if(r.state===states.ACTIVE){r.state=states.PAUSED;setSession('review',r);redraw()}}
@@ -1928,7 +1955,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   <div class="row sp"><span class="badge">${esc(modeLabel)}</span><div class="row"><span id="mk-timer" class="${ts.cls}" aria-live="off">${m.timed===false?'⏱ ':'⏳ '}${fmtSec(ts.sec)}</span><button class="btn sm" data-act="mpause">⏸ Tạm dừng</button></div></div>
   <div class="mock-layout"><section class="card q">
     <div class="sm mut">Câu ${m.cur+1} / ${total} ${q._part?`· ${esc(q._part)}`:''} ${m.marked[m.cur]?'· <span class="badge">Đánh dấu xem lại</span>':''}</div>
-    ${q._sec==='L'?`${PART_DIRECTIONS[q._part]?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions &amp; Example (${esc(q._part)})</summary><p class="wrap sm" style="margin-top:6px">${esc(PART_DIRECTIONS[q._part].en)}</p>${PART_DIRECTIONS[q._part].example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(PART_DIRECTIONS[q._part].example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(PART_DIRECTIONS[q._part].vi)}</p></details>`:''}${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._hasAudio||(q._audioParts||[]).length)?`<div class="row"><button class="btn p" data-act="mplay">${icon('lis',17,'currentColor')} ${mkTtsPlaying?'Đang phát…':'Phát'}</button><button class="btn" data-act="mstop">■ Dừng</button></div>`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
+    ${q._sec==='L'?`${PART_DIRECTIONS[q._part]?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions &amp; Example (${esc(q._part)})</summary><p class="wrap sm" style="margin-top:6px">${esc(PART_DIRECTIONS[q._part].en)}</p>${PART_DIRECTIONS[q._part].example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(PART_DIRECTIONS[q._part].example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(PART_DIRECTIONS[q._part].vi)}</p></details>`:''}${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._hasAudio||(q._audioParts||[]).length)?`<div class="row" style="flex-wrap:wrap"><button class="btn p" data-act="mplay" data-tts-state="${mkTtsState}">${icon('lis',17,'currentColor')} ${mkTtsState==='playing'?'Tạm dừng phát':(mkTtsState==='paused'?'Tiếp tục phát':'Phát')}</button>${(q._part==='Part 3'||q._part==='Part 4')?`<button class="btn" data-act="mreplayctx">↻ Phát lại hội thoại</button>`:''}<button class="btn" data-act="mstop">■ Dừng</button></div>${mkTtsError?`<p class="sm" style="color:var(--err)" data-mk-tts-err="1">${esc(mkTtsError)}</p>`:''}`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
     <h3 class="wrap">${esc(q.sentence||q.question||q.prompt||'')}</h3>
     ${permFor(q,m,m.cur).map((oi,di)=>{const maskL=q._sec==='L'&&(q._part==='Part 1'||q._part==='Part 2');const lbl=maskL?`Nghe câu ${'ABCD'[di]||di+1} trong audio`:q.choices[oi];return `<button class="opt ${m.ans[m.cur]===oi?'sel':''}" data-act="ans" data-arg="${di}" aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(lbl)}</span></button>`}).join('')}
     <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button><button class="btn ${m.marked[m.cur]?'p':''}" data-act="mmark" style="margin-left:auto">${m.marked[m.cur]?'Bỏ đánh dấu':'Đánh dấu xem lại'}</button></div>
@@ -2132,16 +2159,17 @@ export async function mockReload(targetEl=null){
   await mockMode(curMode, targetEl);
 }
 export function mockToggleTimer(){const m=mk();m.timed=m.timed===false;setSession('mocktest',m);redraw()}
-export function mockStart(){const prev=mk(),m=mkDefault(prev.mode||'part5');m.timed=prev.timed!==false;m.limitSec=prev.limitSec||m.limitSec;m.qids=prev.qids?.length?prev.qids:(ctx.p5||[]).map(q=>q._key||q.id||'');m.perms=prev.perms?.length?prev.perms:makePerms(ctx.p5||[]);m.limit=(ctx.p5||[]).length;m.state=states.ACTIVE;m.startedAt=Date.now();m.elapsedMs=0;setSession('mocktest',m);buddyEvent('mock_start');redraw()}
+export function mockStart(){mockStop();mkLastAudioGroup='';mkPlayedPartDirs.clear();mkTtsError='';const prev=mk(),m=mkDefault(prev.mode||'part5');m.timed=prev.timed!==false;m.limitSec=prev.limitSec||m.limitSec;m.qids=prev.qids?.length?prev.qids:(ctx.p5||[]).map(q=>q._key||q.id||'');m.perms=prev.perms?.length?prev.perms:makePerms(ctx.p5||[]);m.limit=(ctx.p5||[]).length;m.state=states.ACTIVE;m.startedAt=Date.now();m.elapsedMs=0;setSession('mocktest',m);buddyEvent('mock_start');redraw()}
 export function mockAns(a){const m=mk(),q=(ctx.p5||[])[m.cur],perm=permFor(q,m,m.cur);m.ans[m.cur]=perm[+a];m.state=states.ACTIVE;setSession('mocktest',m);redraw()}
-export const mockGo=i=>{const m=mk();m.cur=+i;setSession('mocktest',m);redraw()};
-export const mockPrev=()=>{const m=mk();m.cur=Math.max(0,m.cur-1);setSession('mocktest',m);redraw()};
-export const mockNext=()=>{const m=mk();m.cur=Math.min((m.limit||20)-1,m.cur+1);setSession('mocktest',m);redraw()};
+export const mockGo=i=>{const m=mk();if(m.cur!==+i)mockStop();m.cur=+i;setSession('mocktest',m);redraw()};
+export const mockPrev=()=>{const m=mk();const next=Math.max(0,m.cur-1);if(m.cur!==next)mockStop();m.cur=next;setSession('mocktest',m);redraw()};
+export const mockNext=()=>{const m=mk();const next=Math.min((m.limit||20)-1,m.cur+1);if(m.cur!==next)mockStop();m.cur=next;setSession('mocktest',m);redraw()};
 export function mockMark(){const m=mk();m.marked[m.cur]=!m.marked[m.cur];if(!m.marked[m.cur])delete m.marked[m.cur];setSession('mocktest',m);redraw()}
-export function mockSubmit(){const m=mk();m.elapsedMs=curElapsedMs(m);m.startedAt=0;m.ph='summary';mockStopTimer();setSession('mocktest',m);redraw()}
+export function mockSubmit(){mockStop();const m=mk();m.elapsedMs=curElapsedMs(m);m.startedAt=0;m.ph='summary';mockStopTimer();setSession('mocktest',m);redraw()}
 export function mockBack(){const m=mk();m.ph='answer';if(m.state===states.ACTIVE)m.startedAt=Date.now();setSession('mocktest',m);redraw()}
 async function finalizeMock(m){
   if(!m||m.state===states.COMPLETED)return;
+  mockStop();
   mockStopTimer();
   const qs=(ctx.p5||[]).slice(0,m.limit||20);
   const nextProgress=JSON.parse(JSON.stringify(ctx.progress||{}));
@@ -2234,7 +2262,7 @@ export async function mockAutoSubmit(){
     fn:()=>finalizeMock(mk())
   });
 }
-export function mockReset(){mockStopTimer();mockMode(mk().mode||'part5')}
+export function mockReset(){mockStop();mkLastAudioGroup='';mkPlayedPartDirs.clear();mkTtsError='';mockStopTimer();mockMode(mk().mode||'part5')}
 export async function mockReviewHistory(idx, targetEl=null){
   const h=ctx.progress?.mockHistory?.[+idx];
   if(!h||!h.qids?.length)return toast({type:'info',title:'Không có dữ liệu chi tiết',msg:'Bài thi cũ này chưa lưu danh sách câu hỏi chi tiết.'});
@@ -2267,24 +2295,93 @@ export async function mockReviewHistory(idx, targetEl=null){
     }
   });
 }
-let mkTtsPlaying=false;
-export function mockPlay(){
+let mkTtsState='idle'; // 'idle' | 'playing' | 'paused'
+let mkTtsError='';
+let mkLastAudioGroup='';
+const mkPlayedPartDirs=new Set();
+function mockConvGroupKey(q){
+  const parts=String(q?._key||'').split(':');
+  return (q?._sec==='L'&&parts.length>=2)?`${q._part||''}|${parts[0]}:${parts[1]}`:'';
+}
+export function getMockTtsInfo(){
+  return {state:mkTtsState,speakState:getSpeakState(),error:mkTtsError,lastAudioGroup:mkLastAudioGroup,playedPartDirs:[...mkPlayedPartDirs]};
+}
+export function mockPlay(opts={}){
   const m=mk(),q=(ctx.p5||[])[m.cur];
   if(!q)return;
-  if(mkTtsPlaying){mockStop();return}
-  const parts=q._rawSegs?buildListeningAudioParts({part:q._part,segments:q._rawSegs,questions:[q]},{includeDirections:true,includeExample:true,includeQuestions:true,perm:permFor(q,m,m.cur)}):q._audioParts;
-  if(parts?.length){
-    mkTtsPlaying=true;
-    buddyEvent('listening_play');
-    const ok=speakSequence(parts,1,{pauseMs:800,onDone:()=>{mkTtsPlaying=false;buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()},onErr:()=>{mkTtsPlaying=false;buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()}});
-    if(!ok){mkTtsPlaying=false;buddyEvent('listening_stop')}
+  const forceReplay=!!opts.forceReplay;
+  if(!forceReplay){
+    const curSp=getSpeakState();
+    if(curSp==='playing'||mkTtsState==='playing'){
+      if(pauseSpeak()){mkTtsState='paused';if(ctx.cur==='mocktest')redraw();return}
+    }
+    if(curSp==='paused'||mkTtsState==='paused'){
+      if(resumeSpeak()){mkTtsState='playing';if(ctx.cur==='mocktest')redraw();return}
+    }
+  }
+  const isPart34=q._part==='Part 3'||q._part==='Part 4';
+  const convKey=mockConvGroupKey(q);
+  const needDirs=forceReplay?false:!mkPlayedPartDirs.has(q._part);
+  const needDialogue=isPart34?(forceReplay||!convKey||mkLastAudioGroup!==convKey):true;
+  const parts=q._rawSegs?buildListeningAudioParts(
+    {part:q._part,segments:q._rawSegs,questions:[q]},
+    {includeDirections:needDirs,includeExample:needDirs,includeDialogue:needDialogue,includeQuestions:true,perm:permFor(q,m,m.cur)}
+  ):q._audioParts;
+  if(!parts?.length){mkTtsError='Câu hỏi này chưa có dữ liệu audio.';if(ctx.cur==='mocktest')redraw();return}
+  mkTtsError='';
+  mkTtsState='playing';
+  if(needDirs&&q._part)mkPlayedPartDirs.add(q._part);
+  if(isPart34&&needDialogue&&convKey)mkLastAudioGroup=convKey;
+  buddyEvent('listening_play');
+  const ok=speakSequence(parts,1,{
+    pauseMs:800,
+    onDone:()=>{mkTtsState='idle';buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()},
+    onErr:()=>{mkTtsState='idle';mkTtsError='Không thể phát audio bằng giọng đọc trình duyệt (TTS).';buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()}
+  });
+  if(!ok){
+    mkTtsState='idle';
+    if(!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance==='undefined'){
+      mkTtsError='Trình duyệt/thiết bị này không hỗ trợ phát audio TTS.';
+    }
+    buddyEvent('listening_stop');
+  }
+  if(ctx.cur==='mocktest')redraw();
+}
+export function mockReplayContext(){
+  mockStop();
+  mockPlay({forceReplay:true});
+}
+export function mockStop(){
+  const was=mkTtsState!=='idle'||getSpeakState()!=='idle';
+  mkTtsState='idle';
+  stopSpeak();
+  if(was){buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()}
+}
+export function mockPause(){
+  // Pause TTS without discarding utterance position so user can resume independently of exam timer.
+  if(getSpeakState()==='playing'||mkTtsState==='playing'){
+    if(pauseSpeak())mkTtsState='paused';
+  }
+  const m=mk();
+  if(m.state===states.ACTIVE&&m.ph==='answer'){
+    m.elapsedMs=curElapsedMs(m);
+    m.startedAt=0;
+    m.state=states.PAUSED;
+    mockStopTimer();
+    setSession('mocktest',m);
     if(ctx.cur==='mocktest')redraw();
   }
 }
-export function mockStop(){const was=mkTtsPlaying;mkTtsPlaying=false;stopSpeak();if(was){buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()}}
-export function mockPause(){mockStop();const m=mk();if(m.state===states.ACTIVE&&m.ph==='answer'){m.elapsedMs=curElapsedMs(m);m.startedAt=0;m.state=states.PAUSED;mockStopTimer();setSession('mocktest',m);if(ctx.cur==='mocktest')redraw()}}
-export function mockResume(){const m=mk();if(m.state===states.PAUSED){m.startedAt=Date.now();m.state=states.ACTIVE;setSession('mocktest',m);redraw()}}
-export function mockSave(){const m=mk();if(m.state===states.ACTIVE&&m.ph==='answer'){m.state=states.SAVED;setSession('mocktest',m)}}
+export function mockResume(){
+  const m=mk();
+  if(m.state===states.PAUSED){
+    m.startedAt=Date.now();
+    m.state=states.ACTIVE;
+    setSession('mocktest',m);
+    redraw();
+  }
+}
+export function mockSave(){mockStop();const m=mk();if(m.state===states.ACTIVE&&m.ph==='answer'){m.state=states.SAVED;setSession('mocktest',m)}}
 export const mkDirty=()=>{const m=mk();return m.state===states.ACTIVE&&m.ph==='answer'&&Object.keys(m.ans).length>0};
 
 export function mockAiPayload(){

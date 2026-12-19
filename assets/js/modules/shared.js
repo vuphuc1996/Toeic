@@ -488,20 +488,22 @@ export function buildListeningAudioParts(it, opts={}){
     });
     return parts;
   }
-  const turns=segs.flatMap(parseDialogueTurns);
-  turns.forEach((t,ti)=>{
-    const spKey=String(t.speaker||'Speaker').trim().toLowerCase();
-    const nextSp=turns[ti+1]?String(turns[ti+1].speaker||'Speaker').trim().toLowerCase():'';
-    const isTurnSwitch=!!nextSp&&nextSp!==spKey;
-    const isLastTurn=ti===turns.length-1;
-    const slot=resolveTurnVoiceSlot(t.speaker,t.voice,speakerSlots);
-    parts.push({
-      text:t.text,
-      speaker:t.speaker,
-      voice:slot,
-      pauseAfterMs:isLastTurn?900:(isTurnSwitch?500:700)
+  if(opts.includeDialogue!==false){
+    const turns=segs.flatMap(parseDialogueTurns);
+    turns.forEach((t,ti)=>{
+      const spKey=String(t.speaker||'Speaker').trim().toLowerCase();
+      const nextSp=turns[ti+1]?String(turns[ti+1].speaker||'Speaker').trim().toLowerCase():'';
+      const isTurnSwitch=!!nextSp&&nextSp!==spKey;
+      const isLastTurn=ti===turns.length-1;
+      const slot=resolveTurnVoiceSlot(t.speaker,t.voice,speakerSlots);
+      parts.push({
+        text:t.text,
+        speaker:t.speaker,
+        voice:slot,
+        pauseAfterMs:isLastTurn?900:(isTurnSwitch?500:700)
+      });
     });
-  });
+  }
   if(opts.includeQuestions!==false && (it.questions||[]).length){
     (it.questions||[]).forEach((q,qi)=>{
       if(q?.question){

@@ -1,69 +1,56 @@
 # AUDIT REGISTER — Independent Cross-Audit & Issue Tracker
 
-- **Updated:** 2026-12-18
-- **Scope:** Consolidation of Google AI & ChatGPT independent audits against live source and read-only `data/**` inspection.
-- **Local Git:** `LOCAL_GIT_UNVERIFIED` | **SW:** `toeic-workspace-shell-v2.96.18-r18`
+- **Updated:** `2026-12-19T08:04:35+00:00`
+- **Git Status:** `LOCAL_GIT_UNVERIFIED` | `NOT_COMMITTED` | `NOT_PUSHED` | `BASELINE_REFERENCE: 44e8b7197057dbd246f92b4a2659ebe33d001562`
+- **SW Version:** `toeic-workspace-shell-v2.96.18-r19` | **Data Cache:** `toeic-workspace-data-v1`
+- **Scope:** Option 1 remediation of P0–P2 items on `/app/applet`, verified with static lint + Playwright QA without altering `data/**` or `assets/listening/**`.
 
 ---
 
-## 1. Google AI vs ChatGPT Cross-Audit Comparison
+## 1. Google AI vs ChatGPT Cross-Audit & Remediation Status
 
 | Finding | Google AI Initial | ChatGPT Audit | Verified Live Source Result | Final Status |
 | :--- | :--- | :--- | :--- | :--- |
-| `OFF-001..004` Data Cache & Offline | Partial / noted `sessionStorage` limits | Confirmed 30 KB limit prevented durable offline JSON & rev eviction | **CONFIRMED** — `loader.js` only cached `<30 KB` in `sessionStorage` | **PASS** (fixed via `CacheStorage` + `tw.data.revs.v1` + atomic parse + SHA-1 verifier + `server.mjs` `no-cache`) |
-| `GRAM-001` Explanation Remapping | Noted `dedupe` opportunity | Confirmed letter drift / duplicate lines on shuffle | **CONFIRMED + deeper bugs caught** — missed slash groups (`B/C/D`), Vietnamese verb `thiếu`, and correlative templates (`either A or B`, `Both A and B`, etc.) | **PASS** (fixed in `shared.js` & `content.js`; 4,669 checks, 0 failures) |
-| `GRAM-002` Editorial Draft / Distractor Bug | Missed in raw `data/` scan | Flagged `toeic-part5-inversion-conditionals:0` draft note | **CONFIRMED IN `grammar-overrides.js:1271-1273`** (NOT in `data/grammar/lessons.json`). Choice D was `'If'` (second valid answer) + raw author draft note | **PARTIAL** (fixed `If`→`Unless`, cleaned draft note, translated line 701 tip in runtime JS; `523` legacy `choiceExplanations` remain `NEEDS_EDITORIAL_REVIEW`) |
-| `STOR-001/002` IDB & Backup Atomicity | Noted IDB lifecycle risk | Confirmed non-atomic export/restore & missing rollback | **CONFIRMED** in `store.js`, `screens.js`, `sessions.js`, `progress.js` | **PASS** (`openP` reset, single-tx export, `{ replace: true }` rollback, `validateProgressObj`, `lastMirrorError`, `onDataCacheReset`) |
-| `ROAD-001` Unlinked Foundation JSONs | Noted files existed | Confirmed `alphabet-sounds`, `foundation-listening`, `foundation-reading` unreferenced | **CONFIRMED** — 3 interactive datasets unused; 5 mapping/outcome files remain metadata | **PASS** (3 interactive datasets wired into `Nền tảng PRE-A1` tab; `objective-*` mapping kept `NEEDS_PRODUCT_DECISION`) |
-| `READ-001` Reading Session Loss | Not flagged | Confirmed Reading lacked persistence | **CONFIRMED** in `content.js` | **PASS** (Reading state persisted in `sessions.js`, verified in `test_storage_integrity.mjs`) |
-| `REV-001` Review Audio/Phonetic Spoiler | Not flagged | Confirmed `rplay` Speak button leaked answer pre-submit | **CONFIRMED** on `fill`, `vi2en`, `def2en` | **PASS** (hidden pre-answer in `learn.js`, verified in `test_storage_integrity.mjs`) |
-| `MOCK-001/002` Mock Finalize & Lazy Audio | Not flagged | Confirmed `recordQuestionReview` ran before `writeProgress` & eager audio build | **CONFIRMED** in `learn.js` | **PASS** (deferred until after write succeeds, lazy audio build, `mkTtsPlaying`, Reading `mockEligible === false` check) |
-| `CONT-001` Speaking/Writing Edge Cases | Not flagged | Confirmed stale `SP.idx` in `onstop`, silent fetch errors, unsaved `WR.txt` | **CONFIRMED** in `content.js` | **PASS** (`capturedId` closure, error state flags, unsaved confirmation modal) |
-| `QA-001` Test Gaps / Stale Assertions | Reported prior passes | Noted missing cold-start offline, grammar shuffle, and storage tests | **CONFIRMED** | **PASS** (added 3 suites, fixed stale `r18`/remapped/cache assumptions; `13/13` `.mjs` suites pass) |
+| `OFF-001..004` Data Cache, Quota & Offline | Partial / noted `sessionStorage` limits | Confirmed 30 KB limit + quota failure under-reporting + SHA-1 check | **CONFIRMED** — `writeDurableCache()` now tracks `uncachedPaths`/`lastQuotaFlag`, surfaces `network_uncached`/`memory_only` badges + `[data-cache-quota-alert="1"]` on `#/data`, and runs on-demand `verifyAllCachedSha1()` diagnostic (`DEC-007`) | **PASS** (`test_data_cache_update.mjs` `6/6`, incl. QuotaExceededError & Flashcards cold-start offline) |
+| `GRAM-001` Explanation Remapping | Noted `dedupe` opportunity | Confirmed letter drift / duplicate lines on shuffle | **CONFIRMED + deeper bugs caught** — slash groups (`B/C/D`), Vietnamese verb `thiếu`, correlative templates | **PASS** (`test_grammar_shuffle_explanations.mjs`: `4,669` checks, `0` failures) |
+| `GRAM-002` Editorial Draft / Distractor Bug | Missed in raw `data/` scan | Flagged `toeic-part5-inversion-conditionals:0` draft note | **CONFIRMED IN `grammar-overrides.js:1271-1273`** (fixed `If`→`Unless`, draft note cleaned, line 701 tip translated) | **PARTIAL** (`523` legacy `choiceExplanations` remain `NEEDS_EDITORIAL_REVIEW`) |
+| `STOR-001/002` IDB & Backup Rollback | Noted IDB lifecycle risk | Confirmed non-atomic restore & untested post-IDB rollback | **CONFIRMED + BUG CAUGHT** — `save()` silently swallowed `localStorage.setItem` throws inside `importBackup()`, skipping rollback and wiping `unrelated.meta.v1`. Fixed via strict `localStorage.setItem('tw.prefs.v1', ...)` inside `try` + snapshot/restore of `tw.sessions.mirror.v1`, `tw.sessions.pending.v1`, `tw.sess.v1` + explicit rollback-failure toast | **PASS** (`test_storage_integrity.mjs` Test `6_stor001_real_import_backup_rollback`) |
+| `ROAD-001` Unlinked Foundation JSONs | Noted files existed | Confirmed 3 interactive foundation datasets unused | **CONFIRMED** — wired into `Nền tảng PRE-A1` tab; 5 metadata files remain `NEEDS_PRODUCT_DECISION` | **PASS** (`test_storage_integrity.mjs` Test `4`) |
+| `READ-001` Reading Session Loss | Not flagged | Confirmed Reading lacked persistence | **CONFIRMED** in `content.js` | **PASS** (`test_storage_integrity.mjs` Test `5`) |
+| `REV-001` Review Audio/Phonetic Spoiler | Not flagged | Confirmed `rplay` Speak button leaked answer pre-submit | **CONFIRMED** on `fill`, `vi2en`, `def2en` | **PASS** (`test_storage_integrity.mjs` Test `3`) |
+| `MOCK-001` Review Bank ↔ Progress Consistency | Not flagged | Confirmed Review Bank could diverge from Progress on IDB write failure | **CONFIRMED + BUG CAUGHT** — `evaluateReviewAnswer()` converted to `async` with double-click guard, writing `writeProgress(nextProgress)` *before* mutating `ctx.progress`, clearing `p5Wrong`/`mockWrong`, committing Review Bank, or setting `r.answered`. Also caught missing `return await` in `reviewNext()` (via `test_srs_classification.mjs:313`) and gated `rnext` `persistProgress()` on `ok` | **PASS** (`test_storage_integrity.mjs` Test `7` + `test_srs_classification.mjs` `21/21` + `test_quality_corrections.mjs`) |
+| `MOCK-002` Mock Test Listening TTS | Not flagged | Confirmed timer coupling & repeated Part 3/4 dialogue/directions | **CONFIRMED** — real `pauseSpeak()`/`resumeSpeak()` decoupled from exam timer; Part 3/4 skips repeated Directions/Example/Dialogue on consecutive questions in same conversation with `"↻ Phát lại hội thoại"` (`mreplayctx`); Part 1 unshuffled & Part 2 perm audio order preserved; stops on move/route leave; surfaces `[data-mk-tts-err="1"]` on unsupported TTS | **PASS (simulated API)** (`test_storage_integrity.mjs` Test `8`); real-device hardware TTS `NOT_TESTED` |
+| `CONT-001` Speaking/Writing Edge Cases | Not flagged | Confirmed stale `SP.idx` in `onstop`, silent fetch errors, unsaved `WR.txt` | **CONFIRMED** in `content.js` | **PASS** (code-verified + `compile_applet`/`lint_applet`); live mic `NOT_TESTED` |
+| `QA-001` / `CI-001` QA, Lint & CI Separation | Reported prior passes | Noted missing real lint, missing CI workflow, syntax conflated with lint | **CONFIRMED** — added zero-dependency `qa/lint.mjs` (`npm run lint`), kept `npm run build` as syntax check, added `.github/workflows/qa.yml` targeting `candidate` only (`DEC-008`) | **PASS locally** (`build`, `lint`, `run_qa.mjs` `28/28`, `13/13` `.mjs` suites); GitHub Actions run `NOT_EXECUTED` |
 
 ---
 
-## 2. Full Issue Register (Status Taxonomy)
+## 2. Detailed Issue Register (Status Taxonomy)
 
 ### Fixed & Automated-Test Verified (`PASS`)
 - `OFF-001`: Durable `CacheStorage` (`toeic-workspace-data-v1`) + `localStorage['tw.data.revs.v1']` — **PASS** (`test_data_cache_update.mjs`)
 - `OFF-002`: Orphaned legacy `tw.cache:*` eviction when revision maps are missing — **PASS** (`test_data_cache_update.mjs`)
-- `OFF-003`: Atomic text→parse→validate update before mutating RAM/CacheStorage + `QuotaExceededError` tracking — **PASS** (`test_data_cache_update.mjs`, `test_p1a.mjs`)
-- `OFF-004`: `cacheModeFor()` `'default'` when manifest validated, `await syncIntegrity(j)`, byte-level `verifyCachedEntrySha1()`, `server.mjs` `Cache-Control: no-cache` for `data/*.json` — **PASS** (`test_data_cache_update.mjs`)
-- `GRAM-001`: `formatExplanationHtml()` slash-group remap, correlative quote guards, `thiếu|đều` verb lookahead, `dedupeLetterLines: true` — **PASS** (`test_grammar_shuffle_explanations.mjs`: 4,669 checks)
-- `STOR-001`: Single-tx `exportAllStore()`, atomic `{ replace: true }` `restoreAllStore()`, `importBackup()` rollback & hardened `validateProgressObj()` — **PASS** (`test_storage_integrity.mjs`)
+- `OFF-003`: Atomic text→parse→validate update + honest `QuotaExceededError` tracking (`uncachedPaths`, `network_uncached`, `memory_only`, `#/data` warning alert) + Flashcards cold-start offline — **PASS** (`test_data_cache_update.mjs` `6/6`, `test_p1a.mjs`)
+- `OFF-004`: `cacheModeFor()` `'default'` when manifest validated, `await syncIntegrity(j)`, on-demand `verifyAllCachedSha1()` diagnostic (`#/data`), `server.mjs` `Cache-Control: no-cache` for `data/*.json` — **PASS** (`test_data_cache_update.mjs`)
+- `GRAM-001`: `formatExplanationHtml()` slash-group remap, correlative quote guards, `thiếu|đều` verb lookahead, `dedupeLetterLines: true` — **PASS** (`test_grammar_shuffle_explanations.mjs`: `4,669` checks)
+- `STOR-001`: Single-tx `exportAllStore()`, atomic `{ replace: true }` `restoreAllStore()`, strict `tw.prefs.v1` persistence inside `importBackup()` so post-IDB failure triggers full rollback (IDB keys/values/unrelated key, progress, sessions, prefs, `tw.sessions.mirror.v1`, `tw.sessions.pending.v1`, `tw.sess.v1`, `ctx.progress`) + explicit rollback-failure warning — **PASS** (`test_storage_integrity.mjs` Tests `1`, `2`, `6`)
 - `STOR-002`: IDB `openP=null` reset on close/versionchange/blocked/error, `lastMirrorError` export, `onDataCacheReset` letterIndex reset, `foundationAns` normalization — **PASS** (`test_storage_integrity.mjs`)
 - `ROAD-001`: Interactive `Nền tảng PRE-A1` tab (`alphabet-sounds.json` 26, `foundation-listening.json` 36, `foundation-reading.json` 23) — **PASS** (`test_storage_integrity.mjs`)
 - `READ-001`: Reading (`RD`) session persistence in `sessions.js` — **PASS** (`test_storage_integrity.mjs`)
 - `REV-001`: Pre-answer hiding of `rplay` Speak button (and phonetic on `fill`) on `fill`/`vi2en`/`def2en` — **PASS** (`test_storage_integrity.mjs`)
-- `MOCK-001`: Deferred `recordQuestionReview()` after `writeProgress()`, clearing matching `p5Wrong`/`mockWrong` on right answer — **PASS** (code-verified; `test_finalization.mjs` & `test_master_task.mjs` pass)
-- `MOCK-002`: Lazy `buildListeningAudioParts()`, `mkTtsPlaying` + Buddy events, Reading `mockEligible === false` in `restoreMockPool()` — **PASS** (code-verified; `test_finalization.mjs` & `test_p0.mjs` pass)
-- `CONT-001`: `speakingLoad()`/`writingLoad()` error flags, `capturedId` in `speakingStart()`, unsaved `WR.txt` confirm modal — **PASS** (code-verified; `lint_applet` & `compile_applet` pass; real mic `NOT_TESTED`)
-- `QA-001`: 3 new/upgraded suites + stale assertions repaired across `test_p1b.mjs`, `test_master_task.mjs`, `test_hardening_phase.mjs`, `test_finalization.mjs` — **PASS** (`13/13` `.mjs` suites exit 0)
+- `MOCK-001`: Authoritative Progress-first async `evaluateReviewAnswer()` (double-click guard, safe retry on IDB failure, zero duplicate Review Bank entries, recovered SRS never counted as independent), `await` fix in `reviewNext()`, `ok`-gated `persistProgress()` in `rnext`, and `finalizeMock()` Progress-first — **PASS** (`test_storage_integrity.mjs` Test `7`, `test_srs_classification.mjs` `21/21`, `test_quality_corrections.mjs`, `test_master_task.mjs`)
+- `MOCK-002`: Decoupled Mock Test TTS `pauseSpeak()`/`resumeSpeak()` vs exam timer, Part 3/4 conversation dedup + `"↻ Phát lại hội thoại"` (`mreplayctx`), Part 1 unshuffled / Part 2 perm audio order verified via drained utterance spy, stop on move/route leave, honest `[data-mk-tts-err="1"]` on unsupported TTS — **PASS (simulated API)** (`test_storage_integrity.mjs` Test `8`); real-device audio `NOT_TESTED`
+- `QA-001` / `CI-001`: `qa/lint.mjs` (`0` errors, `0` warnings; `npm run lint` separated from `npm run build` syntax check), `.github/workflows/qa.yml` targeting `candidate` only, SW bumped to `r19` (`test_master_task.mjs` updated), `run_qa.mjs` (`28/28`) & `13/13` `.mjs` suites pass — **PASS locally** (remote GitHub Actions `NOT_EXECUTED`)
 
 ### Read-Only Data & Editorial Backlog (`data/**` UNTOUCHED)
-- `DATA-001` (**NEEDS_EDITORIAL_REVIEW**):
-  - **3 normalized duplicate headword groups** in `data/vocabulary/A-Z.json`:
-    1. `non-compliance-n` vs `noncompliance-n`
-    2. `non-compliant-adj` vs `noncompliant-adj`
-    3. `per-diem-n` (`uk: ""`, `us: "/ˌpɜːr ˈdiː.əm/"`, vi: `"phụ cấp theo ngày; tính theo ngày"`) vs `perdiem-n` (`uk: "/pər ˈdiː.əm/"`, `us: "/pər ˈdiː.əm/"`, vi: `"công tác phí theo ngày"`)
-  - **Proposed migration design (not executed):** Merge each pair onto the canonical hyphenated ID (keeping a read-only alias lookup table in `progress.js` / `review-bank.js` so existing IndexedDB learner progress keyed under `perdiem-n`/`noncompliance-n`/`noncompliant-adj` is migrated cleanly without loss).
-  - **`uk === us` IPA check (`441` words):** `46` match rhotic/US-vowel heuristic (`ər|ɜːr|ɑːr|ɔːr|ɪr|ʊr|er|oʊ|t̬|ɚ|ɝ`), `30` contain coda `/r/`.
-  - **Cambridge Dictionary spot-check (7 rhotic + `per diem`):**
-    - `per diem`: UK `/ˌpɜː ˈdaɪ.əm/` vs US `/ˌpɝː ˈdaɪ.əm/` (note: dataset currently uses `/diː.əm/` — **NEEDS_SOURCE_VERIFICATION** against secondary Oxford/Merriam-Webster sense for business Latin usage).
-    - `decorum`: UK `/dɪˈkɔː.rəm/` vs US `/dɪˈkɔːr.əm/`.
-    - `deplore`: UK `/dɪˈplɔː/` vs US `/dɪˈplɔːr/`.
-    - `downpour`: UK `/ˈdaʊn.pɔːr/` (or `/ˈdaʊn.pɔː/`) vs US `/ˈdaʊn.pɔːr/`.
-    - `quorum`: UK `/ˈkwɔː.rəm/` vs US `/ˈkwɔːr.əm/`.
-    - `myriad`: UK `/ˈmɪr.i.əd/` vs US `/ˈmɪr.i.əd/` (legitimately identical).
-    - `minibar`: UK `/ˈmɪn.i.bɑːr/` (or `/ˈmɪn.i.bɑː/`) vs US `/ˈmɪn.i.bɑːr/`.
-    - Remaining `39` of the `46` suspect words: **NEEDS_SOURCE_VERIFICATION**.
-- `DATA-002` (**NEEDS_EDITORIAL_REVIEW**): `2,454` vocab words — `1,830` missing UK IPA, `0` missing US IPA, `1,725` missing tips, `69` `idSuffixMismatch` (strict first-sense POS prefix check), `2,443/4,003` Part 5 questions missing `tip`/`tips` (`3,389` approved, `508` verified, `106` archived-duplicate).
-- `DATA-003` (**NEEDS_PRODUCT_DECISION**): Reading `162` total (`28` active, `77` approved, `12` verified, `10` internal-editorial-reviewed, `22` reserve-pending-independent-review, `13` archived-reading-part5). Listening `337` total (`243` active, `94` reserve-pending-independent-review) with **`0` audio files** in `assets/listening/**` (`12` Part 1 images + `ATTRIBUTION.csv`).
-- `DATA-004` (**NEEDS_PRODUCT_DECISION**): `39` unreferenced `data/vocabulary/batch-*.json` files (`batch-001.json`..`batch-040.json`, **`batch-027.json` missing**) and `5` unlinked `data/learning-path/*.json` metadata files (`foundation-reading-extended.json`, `objective-criterion-map.json`, `objective-outcomes.json`, `objective-resource-map.json`, `placement-objective-map.json`).
-- `GRAM-002` (**PARTIAL**): Fixed `toeic-part5-inv-cond-q1` (`If`→`Unless` + removed draft note) and line 701 English tip in `grammar-overrides.js`. Remaining editorial backlog: `523` runtime questions with generic fallback `choiceExplanations` (preserved honestly without fabricating distractors). Note: raw `data/grammar/lessons.json` has `154` lessons / `770` `questions` (`exercises`/`quiz` legacy structure); runtime overrides produce `667` active quiz questions.
+- `DATA-001` (**NEEDS_EDITORIAL_REVIEW**): `3` normalized duplicate headword groups in `data/vocabulary/A-Z.json` (`non-compliance-n`/`noncompliance-n`, `non-compliant-adj`/`noncompliant-adj`, `per-diem-n`/`perdiem-n`); `441` `uk === us` words (`46` rhotic/US-vowel heuristic, `30` coda `/r/`; `7` spot-checked previously, `39` pending verification).
+- `DATA-002` (**NEEDS_EDITORIAL_REVIEW**): `2,454` vocab words (`1,830` missing UK IPA, `0` missing US IPA, `1,725` missing tips, `69` `idSuffixMismatch`), `2,443/4,003` Part 5 missing `tip`/`tips`.
+- `DATA-003` (**NEEDS_PRODUCT_DECISION**): Reading `162` total (`28` active), Listening `337` total (`243` active, `0` real MP3/WAV/OGG/M4A files in `assets/listening/**`).
+- `DATA-004` (**NEEDS_PRODUCT_DECISION**): `39` unreferenced `data/vocabulary/batch-*.json` (`batch-027.json` missing) and `5` unlinked `data/learning-path/*.json` metadata files.
+- `GRAM-002` (**PARTIAL**): Fixed `toeic-part5-inv-cond-q1` and line 701 tip in `grammar-overrides.js`; `523` runtime questions remain generic fallback `choiceExplanations`.
 
-### Pending Decisions / Real-Device Checks
-- `A11Y-001`: **NEEDS_PRODUCT_DECISION** — Viewport zoom policy (WCAG 1.4.4). See `docs/reports/DECISION_LOG.md`.
-- `MOB-001`: **NOT_TESTED** — Physical iOS Safari / Android Chrome cold-start PWA offline, quota eviction, TalkBack/VoiceOver, and live microphone recording.
-- `GIT-001`: **BLOCKED** — `LOCAL_GIT_UNVERIFIED` / `NO_GITHUB_WORKFLOWS` inside `/app/applet`.
+### Pending Decisions / Unverified Checks
+- `A11Y-001`: **NEEDS_PRODUCT_DECISION** — Viewport zoom policy (WCAG 1.4.4).
+- `MOB-001`: **NOT_TESTED** — Physical iOS Safari / Android Chrome PWA cold-start offline, quota eviction, native VoiceOver/TalkBack, hardware TTS voices, and live microphone recording.
+- `CI-001` (remote): **NOT_EXECUTED** — `.github/workflows/qa.yml` has not run on GitHub Actions yet.
+- `GIT-001`: **BLOCKED** — `LOCAL_GIT_UNVERIFIED` / `NOT_COMMITTED` / `NOT_PUSHED` inside `/app/applet`.

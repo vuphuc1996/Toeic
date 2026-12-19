@@ -14,8 +14,8 @@ import {SESSION_KEY,exportAllStore,restoreAllStore} from '../data/store.js';
 import {initSessions,getSessions,flushSessions,clearSessionMirror} from './sessions.js';
 import {dictTab,dictLoad,dictTopics,dictQuery,dictFilter,dictFilterToggle,dictPick,dictPage,dictReset,dictAddReview,dictState} from './dictionary.js';
 import {roadmapLoad,roadmapTab,roadmapLevel,roadmapToggle,roadmapSelect,roadmapAns,foundSub,foundNav,foundAns,placementAns,placementSubmit,placementReset,grammarLoad,grammarTab,grammarCategory,grammarSelect,grammarQuery,grammarClear,grammarDone,grammarReset,grammarAns,grammarFocusLesson,listeningLoad,listeningPlay,listeningPause,listeningReplay,listeningTodo,listeningPart,listeningJump,listeningNav,listeningRate,listeningTab,listeningDir,listeningAns,listeningQi,listeningConfirm,listeningRetry,listeningNextQi,listeningStop,listeningSpeakTitle,listeningSpeakSegment,listeningSpeakQuestion,listeningSpeakChoice,listeningSpeakExplanation,readingLoad,readingTodo,readingPart,readingJump,readingNav,readingAns,readingQi,readingTab,readingConfirm,readingNextQi,readingSpeakTitle,readingSpeakDocument,readingSpeakPassage,readingSpeakQuestion,readingSpeakChoice,readingSpeakExplanation,speakingLoad,speakingPart,speakingNav,speakingSelect,speakingStart,speakingStop,speakingClear,writingLoad,writingDirty,writingSaveGuard,writingCategory,writingNav,writingSelect,writingInput,writingSave,writingRestore,writingClear,contentStats,contentAiPayload} from './content.js';
-import {DATA_PATHS,dataSourceKind,manifest,letterList,loadJSON,grammarLessons,irregularVerbs,listeningLibrary,readingLibrary,practicePart5} from '../data/loader.js';
-import {flashTopic,flashCefr,flashStart,flashFlip,flashNext,flashQuizHint,flashFillInput,flashFillSubmit,flashQuizAns,flashQuizContinue,flashQuizSkip,flashPause,flashResume,reviewStart,reviewStartWithFocus,reviewResume,reviewToggleFill,reviewFillInput,reviewFillSubmit,reviewQuizAns,reviewContinue,reviewSkip,reviewPlayAudio,reviewReveal,reviewNext,reviewDone,reviewPause,mockMode,mockReload,mockStart,mockAns,mockGo,mockPrev,mockNext,mockMark,mockSubmit,mockBack,mockConfirm,mockReset,mockReviewHistory,mockPause,mockResume,mockToggleTimer,mockStopTimer,mockPlay,mockStop,mkDirty,mockAiPayload} from './learn.js';
+import {DATA_PATHS,dataSourceKind,manifest,letterList,loadJSON,grammarLessons,irregularVerbs,listeningLibrary,readingLibrary,practicePart5,getDataCacheInfo,verifyAllCachedSha1} from '../data/loader.js';
+import {flashTopic,flashCefr,flashStart,flashFlip,flashNext,flashQuizHint,flashFillInput,flashFillSubmit,flashQuizAns,flashQuizContinue,flashQuizSkip,flashPause,flashResume,reviewStart,reviewStartWithFocus,reviewResume,reviewToggleFill,reviewFillInput,reviewFillSubmit,reviewQuizAns,reviewContinue,reviewSkip,reviewPlayAudio,reviewReveal,reviewNext,reviewDone,reviewPause,mockMode,mockReload,mockStart,mockAns,mockGo,mockPrev,mockNext,mockMark,mockSubmit,mockBack,mockConfirm,mockReset,mockReviewHistory,mockPause,mockResume,mockToggleTimer,mockStopTimer,mockPlay,mockReplayContext,mockStop,mkDirty,mockAiPayload} from './learn.js';
 import {withLoading,nextToken,isLatestToken,clearLoadingScope} from '../ui/loading.js';
 
 export const ctx={view:null,cur:'dashboard',progress:emptyProgress(),stats:null,p5:[]};
@@ -262,8 +262,29 @@ const DATA_STATS={
   reading:EMPTY_SRC(),
   part5:EMPTY_SRC(),
   shards:{status:'idle',okShards:0,errShards:0,failedLetters:[],actualWords:0,validRecords:0,invalidRecords:0,err:''},
+  cacheInfo:null,
+  sha1:{status:'idle',total:0,ok:0,failed:0,skipped:0,err:''},
   lastCheckedAt:0
 };
+let cacheInfoProm=null;
+async function refreshCacheInfo(){
+  if(cacheInfoProm)return cacheInfoProm;
+  cacheInfoProm=getDataCacheInfo().then(info=>{DATA_STATS.cacheInfo=info}).catch(()=>{}).finally(()=>{cacheInfoProm=null;if(ctx.cur==='data')redraw()});
+  return cacheInfoProm;
+}
+async function runSha1Diagnostic(){
+  DATA_STATS.sha1={status:'loading',total:0,ok:0,failed:0,skipped:0,err:''};
+  redraw();
+  try{
+    const res=await verifyAllCachedSha1();
+    if(!res.supported)DATA_STATS.sha1={status:'error',total:0,ok:0,failed:0,skipped:0,err:'Trình duyệt không hỗ trợ CacheStorage hoặc Web Crypto SHA-1.'};
+    else DATA_STATS.sha1={status:res.failed>0?'partial':'loaded',total:res.total,ok:res.ok,failed:res.failed,skipped:res.skipped,err:''};
+  }catch(e){
+    DATA_STATS.sha1={status:'error',total:0,ok:0,failed:0,skipped:0,err:String(e?.message||e)};
+  }
+  await refreshCacheInfo();
+  if(ctx.cur==='data')redraw();
+}
 function countValid(arr, pred){
   let valid=0,invalid=0;
   for(const x of arr){if(pred(x))valid++;else invalid++}
@@ -289,7 +310,8 @@ async function dataLoad(keys, opts={}){
         return;
       }
       const kind=dataSourceKind(src.path);
-      DATA_STATS[src.key]={status:kind==='cache'?'cache':'loaded',count:parsed.count??null,active:parsed.active??null,total:parsed.total??null,valid:parsed.valid??null,invalid:parsed.invalid??0,err:''};
+      const st=kind==='cache'?'cache':(kind==='network_uncached'?'uncached':(kind==='memory_only'?'memory_only':'loaded'));
+      DATA_STATS[src.key]={status:st,count:parsed.count??null,active:parsed.active??null,total:parsed.total??null,valid:parsed.valid??null,invalid:parsed.invalid??0,err:''};
     }catch(e){
       const msg=String(e?.message||e||'Không tải được dữ liệu');
       const isSchema=/Cấu trúc dữ liệu không hợp lệ/.test(msg);
@@ -297,6 +319,7 @@ async function dataLoad(keys, opts={}){
     }
   }));
   DATA_STATS.lastCheckedAt=Date.now();
+  await refreshCacheInfo();
 }
 let shardScanProm=null;
 async function verifyVocabShards(){
@@ -330,7 +353,7 @@ async function verifyVocabShards(){
     }catch(e){
       DATA_STATS.shards={status:'error',okShards:0,errShards:0,failedLetters:[],actualWords:0,validRecords:0,invalidRecords:0,err:String(e?.message||e||'Không kiểm tra được shard')};
     }
-  })().finally(()=>{shardScanProm=null;if(ctx.cur==='data')redraw()});
+  })().finally(()=>{shardScanProm=null;refreshCacheInfo();if(ctx.cur==='data')redraw()});
   return shardScanProm;
 }
 let dataLoadProm=null;
@@ -357,6 +380,12 @@ function renderStatRow(label, st, fmtVal){
   }else if(st.status==='cache'){
     valHtml=`<b>${fmtVal(st)}</b>`;
     bdg='<span class="badge badge-warn">Từ bộ nhớ đệm</span>';
+  }else if(st.status==='uncached'){
+    valHtml=`<b>${fmtVal(st)}</b><small class="mut sm" style="display:block">Chưa lưu bền vững vào CacheStorage — chỉ dùng trong phiên hiện tại (RAM).</small>`;
+    bdg='<span class="badge badge-warn">Chưa lưu đệm</span>';
+  }else if(st.status==='memory_only'){
+    valHtml=`<b>${fmtVal(st)}</b><small class="mut sm" style="display:block">Chỉ còn trong RAM của phiên này; không có bản sao bền vững ngoại tuyến.</small>`;
+    bdg='<span class="badge badge-warn">Chỉ trong RAM</span>';
   }else if(st.status==='error'){
     valHtml=`<span class="sm" style="color:var(--err)">Không tải được</span>${st.err?`<small class="mut sm" style="display:block">${esc(st.err)}</small>`:''}`;
     bdg='<span class="badge badge-err">Lỗi</span>';
@@ -370,15 +399,30 @@ reg('data',{title:'Quản lý dữ liệu',render:()=>{
   const n=v=>Number(v).toLocaleString('vi-VN');
   const hasIdle=DATA_SOURCES.some(s=>DATA_STATS[s.key].status==='idle');
   if(hasIdle)triggerDataLoad();
+  else if(!DATA_STATS.cacheInfo)refreshCacheInfo();
   const offline=typeof navigator!=='undefined'&&navigator.onLine===false;
   const statuses=DATA_SOURCES.map(s=>DATA_STATS[s.key].status);
   const isLoading=!!dataLoadProm||statuses.some(st=>st==='loading');
   const hasError=statuses.some(st=>st==='error'||st==='unknown');
   const hasCache=statuses.some(st=>st==='cache');
+  const hasUncached=statuses.some(st=>st==='uncached'||st==='memory_only');
+  const ci=DATA_STATS.cacheInfo;
   const sh=DATA_STATS.shards;
+  const sha1=DATA_STATS.sha1;
   const vocabNote=sh.status==='loaded'||sh.status==='partial'
     ?` (theo manifest; thực tế ${n(sh.actualWords)} từ / ${sh.okShards}/26 shard)`
     :' (theo manifest · chưa quét 26 shard)';
+  const quotaAlert=(ci?.lastQuotaError||ci?.uncachedPaths?.length||hasUncached)
+    ?`<div class="card warn sm" data-cache-quota-alert="1"><b>Cảnh báo lưu đệm ngoại tuyến</b> · ${esc(ci?.lastQuotaError||'Một số tệp vừa tải chưa được lưu bền vững vào CacheStorage và chỉ dùng tạm trong RAM.')}${ci?.uncachedPaths?.length?` (${ci.uncachedPaths.length} mục chưa lưu đệm)`:''}</div>`
+    :'';
+  const cacheSummary=ci
+    ?`<div class="card tint sm stack" style="gap:4px" data-cache-info="1"><b>Bộ nhớ đệm dữ liệu (${esc(ci.cacheName)})</b><span>Trạng thái CacheStorage: <b>${ci.supported?'Khả dụng':'Không khả dụng'}</b> · Tệp JSON đã lưu: <b>${n(ci.count)}</b>${ci.uncachedPaths?.length?` · Chưa lưu bền vững: <b>${n(ci.uncachedPaths.length)}</b>`:''}</span><span class="mut">Chế độ SHA-1: xác minh theo byte khi người dùng yêu cầu (on-demand diagnostic), không tự động quét lại toàn bộ 26 shard ở mỗi lần đọc.</span></div>`
+    :'';
+  const sha1Panel=sha1.status==='idle'?'':sha1.status==='loading'
+    ?`<p class="sm mut">Đang kiểm tra toàn vẹn SHA-1 các tệp JSON trong CacheStorage…</p>`
+    :sha1.status==='error'
+      ?`<p class="sm" style="color:var(--err)">Lỗi kiểm tra SHA-1: ${esc(sha1.err)}</p>`
+      :`<div class="card ${sha1.failed?'warn':'tint'} sm">SHA-1 CacheStorage: hợp lệ <b>${sha1.ok}/${sha1.total}</b> · lỗi <b>${sha1.failed}</b>${sha1.skipped?` · bỏ qua (thiếu hash gốc) <b>${sha1.skipped}</b>`:''}</div>`;
   const statusBanner=offline
     ?`<div class="card warn sm"><b>Đang ngoại tuyến</b> · ${hasCache?'Các nguồn đã tải trước đang hiển thị từ bộ nhớ đệm trên thiết bị; nguồn chưa tải trước không khả dụng khi mất mạng.':'Thiết bị đang ngoại tuyến; chỉ các dữ liệu đã tải trước mới khả dụng.'}</div>`
     :(hasError?`<div class="card warn sm"><b>Một số nguồn dữ liệu chưa tải được</b> · Các nguồn tải thành công vẫn hiển thị số liệu thực tế. Nhấn Thử lại để nạp lại phần bị lỗi.</div>`:'');
@@ -389,13 +433,13 @@ reg('data',{title:'Quản lý dữ liệu',render:()=>{
       :sh.status==='error'
         ?`<p class="sm" style="color:var(--err)">Lỗi quét shard: ${esc(sh.err)}</p>`
         :`<div class="card tint sm stack" style="gap:4px"><b>Kết quả quét 26 shard A–Z:</b><span>Shard tải thành công: <b>${sh.okShards}/26</b> · Shard lỗi: <b>${sh.errShards}</b>${sh.failedLetters.length?` (${esc(sh.failedLetters.join(', '))})`:''}</span><span>Thực tế đọc được: <b>${n(sh.actualWords)}</b> từ · Hợp lệ: <b>${n(sh.validRecords)}</b> · Không hợp lệ: <b>${n(sh.invalidRecords)}</b></span></div>`;
-  return `<div class="page-h"><div><h1>Quản lý dữ liệu</h1><p class="mut">Sao lưu và khôi phục tiến độ học trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Sao lưu</h3><p class="mut sm">Bao gồm cài đặt, tiến độ từ vựng, lịch sử thi và các phiên học trong IndexedDB.</p><button class="btn p" data-act="export">Xuất bản sao lưu JSON</button><label class="btn">Khôi phục từ tệp<input id="imp" type="file" accept=".json,application/json" hidden></label></section><section class="card stack"><h3>Trạng thái kho dữ liệu &amp; Ngoại tuyến</h3>${statusBanner}${renderStatRow('Từ vựng (chính)',DATA_STATS.vocab,s=>`${n(s.count)} mục từ${vocabNote}`)}${renderStatRow('Ngữ pháp',DATA_STATS.grammar,s=>`${n(s.count)} bài`)}${renderStatRow('Động từ bất quy tắc',DATA_STATS.verbs,s=>`${n(s.count)} từ`)}${renderStatRow('Bài nghe',DATA_STATS.listening,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${renderStatRow('Bài đọc',DATA_STATS.reading,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${renderStatRow('Câu hỏi Part 5',DATA_STATS.part5,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${shardPanel}<div class="row">${hasError?`<button class="btn p" data-act="dataretry" ${isLoading?'disabled':''}>Thử lại mục lỗi</button>`:''}<button class="btn" data-act="datarefresh" ${isLoading?'disabled':''}>Kiểm tra lại dữ liệu</button><button class="btn" data-act="datashards" ${sh.status==='loading'?'disabled':''}>Kiểm tra 26 shard A–Z</button></div><p class="sm mut">App Shell và tiến độ trong IndexedDB chạy ngoại tuyến ngay. Chỉ các tệp dữ liệu bài học JSON đã được tải và lưu vào bộ nhớ đệm (CacheStorage) mới dùng được ngoại tuyến sau khi đóng/mở lại ứng dụng (tùy hạn mức bộ nhớ trình duyệt). Nguồn chưa từng tải khi có mạng sẽ yêu cầu kết nối mạng lần đầu.</p></section></div>`;
+  return `<div class="page-h"><div><h1>Quản lý dữ liệu</h1><p class="mut">Sao lưu và khôi phục tiến độ học trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Sao lưu</h3><p class="mut sm">Bao gồm cài đặt, tiến độ từ vựng, lịch sử thi và các phiên học trong IndexedDB.</p><button class="btn p" data-act="export">Xuất bản sao lưu JSON</button><label class="btn">Khôi phục từ tệp<input id="imp" type="file" accept=".json,application/json" hidden></label></section><section class="card stack"><h3>Trạng thái kho dữ liệu &amp; Ngoại tuyến</h3>${statusBanner}${quotaAlert}${cacheSummary}${renderStatRow('Từ vựng (chính)',DATA_STATS.vocab,s=>`${n(s.count)} mục từ${vocabNote}`)}${renderStatRow('Ngữ pháp',DATA_STATS.grammar,s=>`${n(s.count)} bài`)}${renderStatRow('Động từ bất quy tắc',DATA_STATS.verbs,s=>`${n(s.count)} từ`)}${renderStatRow('Bài nghe',DATA_STATS.listening,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${renderStatRow('Bài đọc',DATA_STATS.reading,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${renderStatRow('Câu hỏi Part 5',DATA_STATS.part5,s=>`${n(s.active)} hoạt động / ${n(s.total)} tổng`)}${shardPanel}${sha1Panel}<div class="row">${hasError?`<button class="btn p" data-act="dataretry" ${isLoading?'disabled':''}>Thử lại mục lỗi</button>`:''}<button class="btn" data-act="datarefresh" ${isLoading?'disabled':''}>Kiểm tra lại dữ liệu</button><button class="btn" data-act="datashards" ${sh.status==='loading'?'disabled':''}>Kiểm tra 26 shard A–Z</button><button class="btn" data-act="datasha1" ${sha1.status==='loading'?'disabled':''}>Kiểm tra SHA-1 cache</button></div><p class="sm mut">App Shell và tiến độ trong IndexedDB chạy ngoại tuyến ngay. Chỉ các tệp dữ liệu bài học JSON đã được tải và lưu vào bộ nhớ đệm (CacheStorage) mới dùng được ngoại tuyến sau khi đóng/mở lại ứng dụng (tùy hạn mức bộ nhớ trình duyệt). Nguồn chưa từng tải khi có mạng sẽ yêu cầu kết nối mạng lần đầu.</p></section></div>`;
 }});
 const actions={
  dtab(v){dictTab(v)},async dletter(v,b){await dictFilter('letter',v,b)},dtopic(v){dictFilter('topic',v)},dpos(v){dictFilter('pos',v)},dcefr(v){dictFilter('cefr',v)},dpage(v){dictPage(v)},async dclr(v,b){await dictReset(b)},pick(v){dictPick(v)},async addrev(v,b){await dictAddReview(v,b)},speak(v){import('./shared.js').then(m=>m.speakWord(v))},
  ftopic(v){flashTopic(v)},fcefr(v){flashCefr(v)},async fstart(v,b){await flashStart(b)},flip(){flashFlip()},async fnext(v,b){await flashNext(b);await persistProgress()},fqhint(){flashQuizHint()},fquizans(v){flashQuizAns(v)},ffillsub(){flashFillSubmit()},async fqcont(v,b){await flashQuizContinue(b)},fqskip(){flashQuizSkip()},fpause(){flashPause()},fresume(){flashResume()},
- async rstart(v,b){await reviewStart(v,b)},rresume(){reviewResume()},async rtoggle_fill(v,b){await reviewToggleFill(b)},rquizans(v){reviewQuizAns(v)},rfillsub(){reviewFillSubmit()},async rcont(v,b){await reviewContinue(b)},rskip(){reviewSkip()},rplay(){reviewPlayAudio()},rrev(){reviewReveal()},async rnext(v,b){await withLoading({key:'review:next',block:false,targetEl:b,fn:async()=>{await reviewNext(v);await persistProgress()}})},rdone(){reviewDone()},rpause(){reviewPause()},
- async mmode(v,b){await mockMode(v,b)},async mreload(v,b){await mockReload(b)},mstart(){mockStart()},ans(v){mockAns(v)},goq(v){mockGo(v)},mprev(){mockPrev()},mnext(){mockNext()},mmark(){mockMark()},msubmit(){mockSubmit()},mback(){mockBack()},async mconfirm(v,b){await mockConfirm(b)},mreset(){mockReset()},async mhist(v,b){await mockReviewHistory(v,b)},mpause(){mockPause()},mresume(){mockResume()},mtimer(){mockToggleTimer()},mplay(){mockPlay()},mstop(){mockStop()},
+ async rstart(v,b){await reviewStart(v,b)},rresume(){reviewResume()},async rtoggle_fill(v,b){await reviewToggleFill(b)},rquizans(v){reviewQuizAns(v)},rfillsub(){reviewFillSubmit()},async rcont(v,b){await reviewContinue(b)},rskip(){reviewSkip()},rplay(){reviewPlayAudio()},rrev(){reviewReveal()},async rnext(v,b){await withLoading({key:'review:next',block:false,targetEl:b,fn:async()=>{const ok=await reviewNext(v);if(ok)await persistProgress()}})},rdone(){reviewDone()},rpause(){reviewPause()},
+ async mmode(v,b){await mockMode(v,b)},async mreload(v,b){await mockReload(b)},mstart(){mockStart()},ans(v){mockAns(v)},goq(v){mockGo(v)},mprev(){mockPrev()},mnext(){mockNext()},mmark(){mockMark()},msubmit(){mockSubmit()},mback(){mockBack()},async mconfirm(v,b){await mockConfirm(b)},mreset(){mockReset()},async mhist(v,b){await mockReviewHistory(v,b)},mpause(){mockPause()},mresume(){mockResume()},mtimer(){mockToggleTimer()},mplay(){mockPlay()},mreplayctx(){mockReplayContext()},mstop(){mockStop()},
  rdtodo(v){readingTodo(v)},rpart(v){readingPart(v)},rdtab(v){readingTab(v)},rdprev(){readingNav(-1)},rdnext(){readingNav(1)},rdtitle(){readingSpeakTitle()},rddoc(v){readingSpeakDocument(v)},rdpassage(){readingSpeakPassage()},rdquestion(){readingSpeakQuestion()},rdchoice(v){readingSpeakChoice(v)},rdexplain(){readingSpeakExplanation()},rdans(v){readingAns(v)},rdqi(v,b){readingQi(v,b)},async rdconfirm(v,b){await readingConfirm(b)},rdnqi(){readingNextQi()},
  ltodo(v){listeningTodo(v)},lpart(v){listeningPart(v)},lprev(){listeningNav(-1)},lnext(){listeningNav(1)},lplay(){listeningPlay()},lpause(){listeningPause()},lreplay(){listeningReplay()},ltitle(){listeningSpeakTitle()},lseg(v){listeningSpeakSegment(v)},lquestion(){listeningSpeakQuestion()},lchoice(v){listeningSpeakChoice(v)},lexplain(){listeningSpeakExplanation()},lans(v){listeningAns(v)},lqi(v){listeningQi(v)},async lconfirm(v,b){await listeningConfirm(b)},lretry(){listeningRetry()},lnqi(){listeningNextQi()},lrate(v){listeningRate(parseFloat(v))},ltab(v){listeningTab(v)},ldir(){listeningDir()},
  gtab(v){grammarTab(v)},gcat(v){grammarCategory(v)},gsel(v){grammarSelect(v)},gclr(){grammarClear()},greset(v){grammarReset(v)},gans(v){grammarAns(v)},async gdone(v,b){const id=grammarDone();if(id)await withLoading({key:'grammar:done:'+id,block:false,targetEl:b,lockSelector:'[data-act=gdone]',fn:async()=>{await persistProgress();redraw()}})},gq(v){grammarQuery(v)},
@@ -429,6 +473,7 @@ const actions={
  async dataretry(v,b){await withLoading({key:'data:retry',block:false,targetEl:b,lockSelector:'[data-act=dataretry]',fn:async()=>{const p=triggerDataLoad({retry:true,fresh:true});redraw();if(p)await p}})},
  async datarefresh(v,b){await withLoading({key:'data:refresh',block:false,targetEl:b,lockSelector:'[data-act=datarefresh]',fn:async()=>{const p=triggerDataLoad({all:true,fresh:true});redraw();if(p)await p}})},
  async datashards(v,b){await withLoading({key:'data:shards',block:false,targetEl:b,lockSelector:'[data-act=datashards]',fn:()=>verifyVocabShards()})},
+ async datasha1(v,b){await withLoading({key:'data:sha1',block:false,targetEl:b,lockSelector:'[data-act=datasha1]',fn:()=>runSha1Diagnostic()})},
  toast(v){toast({type:v,msg:v})},
  async retry(v,b){await withLoading({key:'route:retry:'+ctx.cur,block:true,scope:'route',message:'Đang tải lại dữ liệu…',targetEl:b,fn:()=>enterRoute(ctx.cur,null)})},
  ai(k){const data=k==='word'?(dictState.opened||{}):k==='mocktest'?mockAiPayload():(['grammar','listening','reading'].includes(k)?contentAiPayload(k):{});openGoogleAiHandoff(buildAiPrompt(k,data))}
@@ -486,6 +531,8 @@ async function importBackup(file){
   lockSelector:'#imp',
   fn:async()=>{
    const prevPrefs={...prefs},prevLsSess=store.get('tw.sess.v1',null),prevProgress=ctx.progress;
+   let prevMirror=null,prevPending=null;
+   try{if(typeof localStorage!=='undefined'){prevMirror=localStorage.getItem('tw.sessions.mirror.v1');prevPending=localStorage.getItem('tw.sessions.pending.v1')}}catch{}
    let prevIdb=null,idbWritten=false;
    try{
     if(file.size>2*1024*1024)throw new Error('Tệp vượt quá 2 MB');
@@ -507,20 +554,31 @@ async function importBackup(file){
     clearSessionMirror();
     await initSessions();
     ctx.progress=p?p:(idbPayload?await loadProgress():ctx.progress);
-    if(j.prefs){Object.assign(prefs,j.prefs);save();applyPrefs()}
-    if(detectLegacyUser(ctx.progress,getSessions())&&!prefs.onboarded){prefs.onboarded=true;save()}
+    if(j.prefs){Object.assign(prefs,j.prefs);if(typeof localStorage!=='undefined')localStorage.setItem('tw.prefs.v1',JSON.stringify(prefs));applyPrefs()}
+    if(detectLegacyUser(ctx.progress,getSessions())&&!prefs.onboarded){prefs.onboarded=true;if(typeof localStorage!=='undefined')localStorage.setItem('tw.prefs.v1',JSON.stringify(prefs))}
     ctx.stats=stats(ctx.progress);syncWho();syncBuddy();redraw();toast({type:'success',title:'Đã khôi phục dữ liệu'});
    }catch(e){
+    let rollbackFailed=false;
     if(idbWritten&&prevIdb!==null){
-     try{await restoreAllStore(prevIdb,{replace:true})}catch(rbErr){console.warn('backup rollback failed',rbErr)}
+     try{await restoreAllStore(prevIdb,{replace:true})}catch(rbErr){rollbackFailed=true;console.error('backup rollback failed',rbErr)}
     }
-    Object.assign(prefs,prevPrefs);save();applyPrefs();
-    if(prevLsSess!==null&&prevLsSess!==undefined)store.set('tw.sess.v1',prevLsSess);
+    try{Object.assign(prefs,prevPrefs);save();applyPrefs()}catch(pfErr){console.warn('prefs rollback failed',pfErr)}
+    try{
+     if(prevLsSess!==null&&prevLsSess!==undefined)store.set('tw.sess.v1',prevLsSess);
+     else if(typeof localStorage!=='undefined')localStorage.removeItem('tw.sess.v1');
+     if(typeof localStorage!=='undefined'){
+      if(prevMirror!==null)localStorage.setItem('tw.sessions.mirror.v1',prevMirror);
+      else localStorage.removeItem('tw.sessions.mirror.v1');
+      if(prevPending!==null)localStorage.setItem('tw.sessions.pending.v1',prevPending);
+      else localStorage.removeItem('tw.sessions.pending.v1');
+     }
+    }catch(lsErr){console.warn('session mirror rollback failed',lsErr)}
     ctx.progress=prevProgress;
     ctx.stats=stats(ctx.progress);
     await initSessions().catch(()=>{});
     syncWho();syncBuddy();redraw();
-    toast({type:'error',title:'Không thể khôi phục',msg:e.message||'Lỗi ghi dữ liệu'});
+    const baseMsg=e?.message||'Lỗi ghi dữ liệu';
+    toast({type:'error',title:'Không thể khôi phục',msg:rollbackFailed?`${baseMsg} (CẢNH BÁO: hoàn tác IndexedDB gặp lỗi, hãy kiểm tra lại dữ liệu.)`:baseMsg});
    }finally{file.value=''}
   }
  });
@@ -554,7 +612,7 @@ export async function enterRoute(route,previous){
  nextToken('flash');
  if(previous==='listening'&&route!=='listening')stopSpeak();
  if(previous==='speaking'&&route!=='speaking')speakingStop();
- if(previous==='mocktest'&&route!=='mocktest')mockStopTimer();
+ if(previous==='mocktest'&&route!=='mocktest'){mockStop();mockStopTimer()}
  ctx.cur=route;
  syncOnboardingBackdrop(route==='welcome');
  if(route!==previous)window.scrollTo(0,0);

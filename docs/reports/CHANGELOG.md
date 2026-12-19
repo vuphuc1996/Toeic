@@ -1,5 +1,34 @@
 # NHẬT KÝ THAY ĐỔI KIỂM ĐỊNH & VÁ LỖI (CHANGELOG)
 
+## 2026-12-19 — Option 1 P0/P1/P2 Remediation, Static Linter, CI Workflow & SW `r19` (`2026-12-19T08:04:35+00:00`)
+
+- **Git status:** `LOCAL_GIT_UNVERIFIED` | `NOT_COMMITTED` | `NOT_PUSHED` | `BASELINE_REFERENCE: 44e8b7197057dbd246f92b4a2659ebe33d001562` (protected `main` ref: `8c8ade38fab21a0177edc585afb24e12e83adcb0`).
+- **Protected assets (unchanged):**
+  - `data/**`: `89` files, SHA-256 `3fcb02613a636c173f235a30a7518e16efa8f6a9b98b889ceb7f45def573a7f2`
+  - `assets/listening/**`: `13` files, SHA-256 `e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1`
+- **P0 — Offline CacheStorage & Quota Honesty:**
+  - `assets/js/data/loader.js`: Added `uncachedPaths`/`lastQuotaFlag` tracking in `writeDurableCache()`, explicit `network_uncached` vs `memory_only` source statuses, on-demand `verifyAllCachedSha1()` Web Crypto diagnostic (`DEC-007`), and expanded `getDataCacheInfo()` metadata.
+  - `assets/js/modules/screens.js`: Wired `getDataCacheInfo()` & `verifyAllCachedSha1()` into `#/data` with `[data-cache-quota-alert="1"]`, `[data-cache-info="1"]`, `Kiểm tra SHA-1 cache` (`datasha1`), and clear Vietnamese `badge-warn` statuses.
+  - `qa/test_data_cache_update.mjs`: Added `5_quota_exceeded_ram_usable_ui_warning_and_idb_intact` and `6_flashcards_cold_start_offline_persistent_profile` (`6/6 PASS`).
+- **P1 — `STOR-001` Backup Import Transactional Rollback:**
+  - `assets/js/modules/screens.js`: **Fixed real silent-swallow bug caught by Test 6** — `importBackup()` previously called `save()` which caught and swallowed `localStorage.setItem` errors, preventing rollback after IDB commit. Now writes `tw.prefs.v1` strictly inside `try`, snapshots/restores `tw.sessions.mirror.v1`, `tw.sessions.pending.v1`, and `tw.sess.v1`, and surfaces an explicit warning toast if rollback fails.
+  - `qa/test_storage_integrity.mjs`: Added `6_stor001_real_import_backup_rollback` (PASS).
+- **P1 — `MOCK-001` Review Bank ↔ Progress Consistency:**
+  - `assets/js/modules/learn.js`: Converted `evaluateReviewAnswer()` to `async` with `reviewEvaluating` double-click guard, awaiting authoritative `writeProgress(nextProgress)` *before* mutating `ctx.progress`, clearing `p5Wrong`/`mockWrong`, committing Review Bank, or setting `r.answered`; **fixed missing `return await` in `reviewNext()` caught by `test_srs_classification.mjs`**.
+  - `assets/js/modules/screens.js`: Gated `persistProgress()` in `rnext` action on `reviewNext(v)` returning truthy.
+  - `qa/test_storage_integrity.mjs`: Added `7_mock001_review_bank_progress_consistency` (PASS; deep-clones `afterFailSess` before retry mutation).
+- **P1 — `MOCK-002` Mock Test Listening TTS:**
+  - `assets/js/modules/shared.js`: Added `opts.includeDialogue` flag (default `true`) to `buildListeningAudioParts()`.
+  - `assets/js/modules/learn.js` & `assets/js/modules/screens.js`: Replaced boolean flag with `mkTtsState` (`'idle'|'playing'|'paused'`), decoupled real `pauseSpeak()`/`resumeSpeak()` from exam timer, prevented exam resume from auto-playing audio, deduplicated Part 3/4 Directions/Example/Dialogue across consecutive questions in the same conversation, added `"↻ Phát lại hội thoại"` (`mreplayctx`), stopped TTS on question move/submit/reset/route leave, and surfaced unsupported/error states in `[data-mk-tts-err="1"]`.
+  - `qa/test_storage_integrity.mjs`: Added `8_mock002_mock_tts_pause_resume_and_part34_dedup` covering full drained utterances for Part 1 unshuffled order, Part 2 permutation audio order, pause/resume decoupling, Part 3 dedup + replay, route-leave stop, and unsupported TTS UI error (simulated API; real devices `NOT_TESTED`).
+- **P2 — Static Lint, CI Workflow & SW Bump (`r18` → `r19`):**
+  - `qa/lint.mjs` (new) & `package.json`: Zero-dependency static linter (`npm run lint`) preserving `bun.lock` (`25` runtime JS, `16` QA `.mjs`, `5` core JSON, `0` warnings, `0` errors), refined to ignore object method calls like `deferredPrompt.prompt()` and track brace depth for duplicate action keys in `screens.js`. Kept `npm run build` as syntax check.
+  - `.github/workflows/qa.yml` (new): GitHub Actions QA workflow targeting `candidate` only (no deploy, no `main`; not yet executed remotely).
+  - `sw.js` & `qa/test_master_task.mjs`: Bumped `CACHE_VERSION` from `r18` to `toeic-workspace-shell-v2.96.18-r19`.
+- **Verification Summary:** `npm run build` PASS, `npm run lint` PASS (`0/0`), `qa/run_qa.mjs` PASS (`28/28`, exit 0 — tracked separately), and `13/13` `.mjs` regression suites PASS (all exit 0).
+
+---
+
 ## 2026-12-18 — Independent Audit Remediation, Offline CacheStorage & Traceability (`sw.js` `r17` → `r18`)
 
 - **Git status:** `LOCAL_GIT_UNVERIFIED` (no `.git` directory in `/app/applet`); `NO_GITHUB_WORKFLOWS` (no `.github/workflows`).
