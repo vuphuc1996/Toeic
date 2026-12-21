@@ -3,7 +3,7 @@
   "reviewedAt": "2026-12-21T06:38:39+00:00",
   "reviewerType": "AI_EDITORIAL_REVIEW_NOT_OWNER_APPROVAL",
   "commitReviewed": "91e324de9a4cb4a6122cffd483e224d402aad201",
-  "pilotOverallStatus": "PUSHED_CI_VERIFIED_PENDING_OWNER_EDITORIAL_SIGN_OFF",
+  "pilotOverallStatus": "OWNER_APPROVED_19_OF_20_PILOT4_DEFERRED_FOR_STEM_REMEDIATION",
   "summary": {
     "totalReviewed": 20,
     "APPROVED_BY_EDITORIAL_REVIEW": 15,
@@ -35,9 +35,11 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "MINOR_WORDING_IMPROVEMENT",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "Overgeneralizes V3/ed as adjective-only (omits passive/perfect/reduced relative); keep/prevent... from example slightly narrow.",
-      "recommendation": "Refine distractor note for completed to mention passive/perfect/reduced relative uses."
+      "recommendation": "Refine distractor note for completed to mention passive/perfect/reduced relative uses.",
+      "phase23WordingStatus": "UPDATED_IN_0c05433",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 2,
@@ -55,9 +57,10 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "Artifact bug only: GRAM002_PILOT_REMEDIATION.json omitted stem because raw field is prompt (UI renders properly).",
-      "recommendation": "Keep explanation; update JSON generator & shuffle test to read prompt."
+      "recommendation": "Keep explanation; update JSON generator & shuffle test to read prompt.",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 3,
@@ -75,9 +78,10 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "Artifact bug only: GRAM002_PILOT_REMEDIATION.json omitted stem because raw field is prompt (UI renders properly).",
-      "recommendation": "Keep explanation; update JSON generator & shuffle test to read prompt."
+      "recommendation": "Keep explanation; update JSON generator & shuffle test to read prompt.",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 4,
@@ -95,7 +99,7 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "NEEDS_STEM_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "EXCLUDED_FROM_PILOT_SIGN_OFF_PENDING_STEM_REMEDIATION",
       "risk": "English stem contains trailing Vietnamese hint and trailing space (same issue found in sibling parts-of-speech-ex-2).",
       "recommendation": "Separate word-form instruction from English stem in a dedicated data cleanup PR; keep explanation as-is."
     },
@@ -115,9 +119,10 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "None.",
-      "recommendation": "Hold for owner editorial sign-off."
+      "recommendation": "Hold for owner editorial sign-off.",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 6,
@@ -135,9 +140,10 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "Negligible.",
-      "recommendation": "Hold for owner editorial sign-off."
+      "recommendation": "Hold for owner editorial sign-off.",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 7,
@@ -155,9 +161,11 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "MINOR_WORDING_IMPROVEMENT",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "Tip overgeneralizes N1 + of + N2 without noting quantifier exceptions (most/some/a lot of/percent of + N2).",
-      "recommendation": "Add quantifier-exception parenthetical to tip."
+      "recommendation": "Add quantifier-exception parenthetical to tip.",
+      "phase23WordingStatus": "UPDATED_IN_0c05433",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 8,
@@ -175,9 +183,10 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "None.",
-      "recommendation": "Hold for owner editorial sign-off."
+      "recommendation": "Hold for owner editorial sign-off.",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 9,
@@ -195,9 +204,10 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "None.",
-      "recommendation": "Hold for owner editorial sign-off."
+      "recommendation": "Hold for owner editorial sign-off.",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 10,
@@ -215,9 +225,10 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "None.",
-      "recommendation": "Hold for owner editorial sign-off."
+      "recommendation": "Hold for owner editorial sign-off.",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 11,
@@ -235,9 +246,10 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "None.",
-      "recommendation": "Hold for owner editorial sign-off."
+      "recommendation": "Hold for owner editorial sign-off.",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 12,
@@ -255,9 +267,10 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "None.",
-      "recommendation": "Hold for owner editorial sign-off."
+      "recommendation": "Hold for owner editorial sign-off.",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 13,
@@ -275,9 +288,10 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "None.",
-      "recommendation": "Hold for owner editorial sign-off."
+      "recommendation": "Hold for owner editorial sign-off.",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 14,
@@ -295,9 +309,10 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "None.",
-      "recommendation": "Hold for owner editorial sign-off."
+      "recommendation": "Hold for owner editorial sign-off.",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 15,
@@ -315,9 +330,11 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "MINOR_WORDING_IMPROVEMENT",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "Tip lists Only... without clarifying inversion requires Only + adverbial phrase/clause (not Only five employees...), and focuses only on do/does/did.",
-      "recommendation": "Clarify Only + cụm trạng ngữ and mention be/modal/have inversion."
+      "recommendation": "Clarify Only + cụm trạng ngữ and mention be/modal/have inversion.",
+      "phase23WordingStatus": "UPDATED_IN_0c05433",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 16,
@@ -335,9 +352,10 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "None.",
-      "recommendation": "Hold for owner editorial sign-off."
+      "recommendation": "Hold for owner editorial sign-off.",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 17,
@@ -355,9 +373,10 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "None.",
-      "recommendation": "Hold for owner editorial sign-off."
+      "recommendation": "Hold for owner editorial sign-off.",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 18,
@@ -375,9 +394,11 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "MINOR_WORDING_IMPROVEMENT",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "Awkward Vietnamese parenthetical inside although distractor (giám đốc ốm lại đáng lẽ khiến họp bị hoãn chứ không mâu thuẫn).",
-      "recommendation": "Rewrite concisely as direct cause-effect vs contrast."
+      "recommendation": "Rewrite concisely as direct cause-effect vs contrast.",
+      "phase23WordingStatus": "UPDATED_IN_0c05433",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 19,
@@ -395,9 +416,10 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "None.",
-      "recommendation": "Hold for owner editorial sign-off."
+      "recommendation": "Hold for owner editorial sign-off.",
+      "ownerApprovedDate": "2026-12-21"
     },
     {
       "pilotId": 20,
@@ -415,9 +437,25 @@
       "hardcodedLettersInProse": false,
       "distinctChoiceExplanationsCount": 4,
       "aiReviewStatus": "APPROVED_BY_EDITORIAL_REVIEW",
-      "ownerApprovalStatus": "PENDING_OWNER_EDITORIAL_SIGN_OFF",
+      "ownerApprovalStatus": "APPROVED",
       "risk": "None.",
-      "recommendation": "Hold for owner editorial sign-off."
+      "recommendation": "Hold for owner editorial sign-off.",
+      "ownerApprovedDate": "2026-12-21"
     }
-  ]
+  ],
+  "currentBranch": "main",
+  "currentRuntimeBaselineSha": "0c05433d053c1095fddd08bc3f7b01e68091a640",
+  "phase23Status": "QA_PASS_DEPLOY_SUCCESS",
+  "phase23QaRunId": 50792884344,
+  "phase23DeploymentId": 8725589103,
+  "ownerSignOff": {
+    "date": "2026-12-21",
+    "total": 20,
+    "approved": 19,
+    "excludedPendingStemRemediation": 1,
+    "excludedQuestionIds": [
+      "parts-of-speech-ex-1"
+    ],
+    "note": "Historical AI review status preserved in items[].aiReviewStatus (from commitReviewed 91e324de...)."
+  }
 }

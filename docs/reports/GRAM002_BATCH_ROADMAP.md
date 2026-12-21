@@ -1,11 +1,16 @@
-# GRAM-002 BATCH ROADMAP (Remaining `503` Questions — Planning Only)
+# GRAM-002 BATCH ROADMAP (Remaining `503` Questions — Phase 2.5 Finalized Scope)
 
-- **Date:** `2026-12-21T06:38:39+00:00`
-- **Scope:** **PLANNING ONLY.** Zero questions among the remaining `503` were edited in Phase 2.1.
-- **Verified Live Baseline (`data/grammar/lessons.json` + `grammar-overrides.js` at `91e324d`):**
-  - **Total remaining generic fallback questions:** **`503`** across `135` lessons (`0` English-only remaining after Phase 2 pilot).
+- **Updated:** `2026-12-21` (Phase 2.5 — Owner Sign-off & Batch 1 Finalization)
+- **Branch:** `main` (`candidate` kept as backup-only; no active development)
+- **Runtime Baseline SHA:** `0c05433d053c1095fddd08bc3f7b01e68091a640` (Phase 2.3 QA Run `50792884344` SUCCESS, Deployment `8725589103` SUCCESS)
+- **Historical Baseline Reference:** Initial roadmap snapshot was computed at `91e324d` on `candidate`; counts below were re-verified directly at `main` `0c05433d053c1095fddd08bc3f7b01e68091a640` in Phase 2.4.
+- **Scope:** **PLANNING & SIGN-OFF ONLY.** Zero questions among the remaining `503` have been edited yet.
+- **Verified Live Baseline (`data/grammar/lessons.json` + `grammar-overrides.js` at `0c05433d...`):**
+  - **Total lessons / questions:** **`154` lessons / `667` questions**
+  - **Total remaining generic fallback questions:** **`503`** across **`135` lessons** (`0` English-only remaining after pilot; `0` empty stems; `0` duplicate stems)
+  - **Projected remaining fallback after Batch 1:** **`453`** (`503 - 50`)
   - **By readiness tier (`164 + 87 + 252 = 503`):**
-    - **Tier 1 (`hasRT`, tip or grammarRule already present):** **`164`**
+    - **Tier 1 (`hasRT`, tip or grammarRule already present):** **`164`** (`35` lessons; **`B1: 66`, `B2: 79`, `C1: 19`** — **`0` `A2` items**)
     - **Tier 2A (`noRT_ge60`, solid base `>= 60` chars, no tip/rule):** **`87`**
     - **Tier 2B (`noRT_lt60`, short base `< 60` chars, no tip/rule):** **`252`**
   - **By category (`= 503`):** `VERB` `122`, `WORD` `100`, `CLAUSE` `100`, `MODIFIER` `86`, `SENTENCE` `52`, `OTHER` `22`, `TENSE` `21`.
@@ -13,42 +18,46 @@
 
 ---
 
-## 1. Proposed 10-Batch Execution Plan (`40–60` Questions / Batch = `503`)
+## 1. Execution Plan (`40–60` Questions / Batch = `503`)
 
-| Batch | Est. Size | Priority | Primary Tier & Mix | Categories / Focus | CEFR Mix | Key Dependency | Risk |
-| :--- | ---: | :---: | :--- | :--- | :--- | :--- | :--- |
-| **Pre-Batch (Pilot Polish)** | `5` *(from pilot)* | **P1** | Apply `4` wording fixes (`#1, #7, #15, #18`) + fix `prompt` check in `test_grammar_shuffle_explanations.mjs:152` | Pilot cleanup | `B1–B2` | Owner approval of Phase 2.1 review + Pages gate decision | Low |
-| **Batch 1** | **50** | **P1** | Tier 1 (`hasRT`, core Part 5 high-frequency) | `WORD` (12), `VERB` (14), `MODIFIER` (10), `CLAUSE` (8), `SENTENCE` (4), `TENSE` (2) | `A2–B2` | Pre-batch & `DEC-009` confirmation | Low |
-| **Batch 2** | **55** | **P1** | Tier 1 (`hasRT`, remaining high-value) | `VERB` (14), `CLAUSE` (14), `MODIFIER` (12), `SENTENCE` (8), `WORD` (5), `OTHER` (2) | `B1–B2` | Batch 1 editorial template sign-off | Low |
-| **Batch 3** | **59** | **P1** | Tier 1 (`hasRT`, remainder) | `CLAUSE` (12), `VERB` (12), `SENTENCE` (11), `MODIFIER` (10), `WORD` (6), `OTHER` (6), `TENSE` (2) | `B1–C1` | Batch 2 sign-off | Low–Med (`C1` nuances) |
-| **Batch 4** | **45** | **P2** | Tier 2A (`noRT_ge60`, solid base needing tip/rule + distractors) | `WORD` (12), `VERB` (10), `CLAUSE` (11), `MODIFIER` (5), `SENTENCE` (4), `TENSE` (3) | `A2–B2` | Editorial rule-consistency check vs lesson theory | Low–Med |
-| **Batch 5** | **42** | **P2** | Tier 2A (`noRT_ge60`, remainder) | `CLAUSE` (11), `WORD` (10), `VERB` (7), `MODIFIER` (4), `SENTENCE` (4), `TENSE` (3), `OTHER` (3) | `B1–C1` | Batch 4 sign-off | Med |
-| **Batch 6** | **52** | **P2** | Tier 2B (`noRT_lt60`, foundational A2–B1/B1 core `WORD`/`VERB`) | `WORD` (24), `VERB` (28) | `A1–B1–B2` | Check stems (esp. `parts-of-speech-ex-2`!) | Med (short source rationale) |
-| **Batch 7** | **50** | **P2** | Tier 2B (`noRT_lt60`, `MODIFIER`/`OTHER`/`TENSE`) | `MODIFIER` (28), `OTHER` (11), `TENSE` (11) | `A2–B2` | Collocation/preposition ambiguity review | Med |
-| **Batch 8** | **50** | **P3** | Tier 2B (`noRT_lt60`, `VERB` remainder + `SENTENCE`) | `VERB` (37), `SENTENCE` (13) | `B1–B2` | Careful tense/voice/inversion check | Med–High |
-| **Batch 9** | **50** | **P3** | Tier 2B (`noRT_lt60`, `WORD` + `CLAUSE`) | `WORD` (31), `CLAUSE` (19) | `B1–B2` | Check for valid-alternative answers | Med–High |
-| **Batch 10** | **50** | **P3** | Tier 2B (`noRT_lt60`, `CLAUSE` + `MODIFIER` + `SENTENCE` C1 tail) | `CLAUSE` (25), `MODIFIER` (17), `SENTENCE` (8) | `B2–C1` | Full stem + answer cross-verification | High |
+| Batch | Size | Priority | Status | Primary Tier & Mix | Categories / Focus | CEFR Mix | Key Dependency | Risk |
+| :--- | ---: | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Pre-Batch (Pilot Polish)** | `20` *(pilot)* | **P1** | **Phase 2.3 DEPLOYED · 19 APPROVED / 1 DEFERRED** | 4 wording fixes (`#1, #7, #15, #18`) + `prompt` stem fix in `test_grammar_shuffle_explanations.mjs` + JSON backfill (`#2, #3`) | Pilot `#1–#3, #5–#20` approved `2026-12-21`; `#4` deferred for stem cleanup | `A1–C1` | Completed (`0c05433d`, Run `50792884344`) | Low |
+| **Batch 1** | **50** | **P1** | **`READY_FOR_OWNER_FINAL_APPROVAL`** | Tier 1 (`hasRT`, core Part 5 high-frequency; `q-advt-1 → q-ca2-2`, `q-quant-3 → q-quant-4`) | `WORD` (12), `VERB` (14), `MODIFIER` (10), `CLAUSE` (8), `SENTENCE` (4), `TENSE` (2) | **`B1–B2`** (`B1: 24`, `B2: 26`) | Owner approval of final 50-item list (`GRAM002_BATCH1_FINALIZATION.md`) | Low |
+| **Batch 2** | **55** | **P1** | `PLANNED` | Tier 1 (`hasRT`, remaining high-value) | `VERB` (14), `CLAUSE` (14), `MODIFIER` (12), `SENTENCE` (8), `WORD` (5), `OTHER` (2) | `B1–B2` | Batch 1 sign-off | Low |
+| **Batch 3** | **59** | **P1** | `PLANNED` | Tier 1 (`hasRT`, remainder) | `CLAUSE` (12), `VERB` (12), `SENTENCE` (11), `MODIFIER` (10), `WORD` (6), `OTHER` (6), `TENSE` (2) | `B1–C1` | Batch 2 sign-off | Low–Med (`C1` nuances) |
+| **Batch 4** | **45** | **P2** | `PLANNED` | Tier 2A (`noRT_ge60`, solid base needing tip/rule + distractors) | `WORD` (12), `VERB` (10), `CLAUSE` (11), `MODIFIER` (5), `SENTENCE` (4), `TENSE` (3) | `A2–B2` | Editorial rule-consistency check vs lesson theory | Low–Med |
+| **Batch 5** | **42** | **P2** | `PLANNED` | Tier 2A (`noRT_ge60`, remainder) | `CLAUSE` (11), `WORD` (10), `VERB` (7), `MODIFIER` (4), `SENTENCE` (4), `TENSE` (3), `OTHER` (3) | `B1–C1` | Batch 4 sign-off | Med |
+| **Batch 6** | **52** | **P2** | `PLANNED` | Tier 2B (`noRT_lt60`, foundational A2–B1/B1 core `WORD`/`VERB`) | `WORD` (24), `VERB` (28) | `A1–B1–B2` | Check stems (excl. `parts-of-speech-ex-2` backlog!) | Med (short source rationale) |
+| **Batch 7** | **50** | **P2** | `PLANNED` | Tier 2B (`noRT_lt60`, `MODIFIER`/`OTHER`/`TENSE`) | `MODIFIER` (28), `OTHER` (11), `TENSE` (11) | `A2–B2` | Collocation/preposition ambiguity review | Med |
+| **Batch 8** | **50** | **P3** | `PLANNED` | Tier 2B (`noRT_lt60`, `VERB` remainder + `SENTENCE`) | `VERB` (37), `SENTENCE` (13) | `B1–B2` | Careful tense/voice/inversion check | Med–High |
+| **Batch 9** | **50** | **P3** | `PLANNED` | Tier 2B (`noRT_lt60`, `WORD` + `CLAUSE`) | `WORD` (31), `CLAUSE` (19) | `B1–B2` | Check for valid-alternative answers | Med–High |
+| **Batch 10** | **50** | **P3** | `PLANNED` | Tier 2B (`noRT_lt60`, `CLAUSE` + `MODIFIER` + `SENTENCE` C1 tail) | `CLAUSE` (25), `MODIFIER` (17), `SENTENCE` (8) | `B2–C1` | Full stem + answer cross-verification | High |
 
 **Sum check:** `50 + 55 + 59 (= 164 Tier 1) + 45 + 42 (= 87 Tier 2A) + 52 + 50 + 50 + 50 + 50 (= 252 Tier 2B)` = **`503` exact!**
 
-> **High-density lessons (`5` fallback Qs each — spread max `2–3` Qs/lesson per batch to prevent clustering):** `toeic-subjunctive-mood`, `toeic-negative-inversion`, `toeic-causative-verbs`, `toeic-reduced-relative-clauses`, `toeic-quantity-expressions`, `toeic-time-prepositions-by-until`, `toeic-cause-concession-prep-conj`, `toeic-another-other-others`, `toeic-used-to-forms`, `toeic-so-such-too-enough`, `toeic-participial-clauses`, `toeic-cleft-emphasis`, `toeic-adjective-preposition-collocations`, `toeic-verb-preposition-collocations`, `toeic-intransitive-active-verbs`, `toeic-conjunctive-adverbs-punctuation`, `toeic-make-keep-find-object-adj`, `toeic-collective-and-uncountable-nouns`, `toeic-preposition-vs-conjunction-time`, `toeic-gerund-vs-infinitive-pairs`.
+> **Batch 1 final scope:** See `docs/reports/GRAM002_BATCH1_FINALIZATION.md` for the full audited 50-question list, replacement rationale, and risk notes.
 
 ---
 
-## 2. Separate Stem & Answer Backlog (Do NOT Mix Into Override Batches)
+## 2. Separate Protected-Data Stem & Wording Backlog (Excluded from Batch 1)
 
-Any question needing stem cleanup or answer verification goes into a **separate backlog PR** requiring owner approval + coordinated `data/manifest.json` / SHA-256 update:
-1. `parts-of-speech-ex-1` (pilot `#4`): `"The report was completed _____. Chọn dạng đúng của ‘accurate’. "` — Vietnamese instruction + trailing space in English stem.
-2. `parts-of-speech-ex-2` (found during Phase 2.1 scan): `"We need a _____ solution. Chọn dạng đúng của ‘rely’. "` — identical trailing Vietnamese instruction + space pattern.
-3. Any item flagged `NEEDS_STEM_REVIEW` or `NEEDS_ANSWER_VERIFICATION` during Batches 1–10.
+Any question needing stem cleanup or source data edits goes into a **separate backlog PR** requiring owner approval + coordinated `data/manifest.json` / SHA-256 baseline update:
+1. **`parts-of-speech-ex-1`** (pilot `#4` — `EXCLUDED_FROM_PILOT_SIGN_OFF_PENDING_STEM_REMEDIATION`): `"The report was completed _____. Chọn dạng đúng của ‘accurate’. "` — Vietnamese instruction + trailing space in English stem.
+2. **`parts-of-speech-ex-2`** (Tier 2B): `"We need a _____ solution. Chọn dạng đúng của ‘rely’. "` — identical trailing Vietnamese instruction + trailing space pattern.
+3. **`q-mka-1`** (`toeic-make-keep-find-object-adj`, Tier 1 `MODIFIER / B1`): `"Automated templates make report writing much _____."` (`efficient`) — `much` should not modify positive-degree gradable adjective `efficient` (needs `more efficient` in source data).
+
+> **Valid-alternative exclusions from Batch 1 (kept in later Tier 1 review queue, not edited):**
+> - `q-advt-1` (`Has the finance director approved the Q3 budget _____?` — `already` can be valid in surprise questions).
+> - `q-quant-3` (`_____ every seat in the auditorium was occupied.` — `Most every` occurs in some informal AmE).
 
 ---
 
 ## 3. Acceptance Criteria & Verification Gate Per Batch
 
-1. **Pedagogical:** Every item has `explanation === answerExplanation`, 4 distinct Vietnamese `choiceExplanations` (each wrong distractor explained individually, noting valid-elsewhere structures without overgeneralizing), concise `tip` (with key exceptions noted), and `grammarRule` consistent with the parent lesson's theory section.
-2. **Shuffle safety:** Zero hardcoded `A/B/C/D` letters; `4! = 24` permutations tested per batch item in `qa/test_grammar_shuffle_explanations.mjs` (upgraded first to check `q.question || q.sentence || q.prompt || ''`).
+1. **Pedagogical:** Every item has `explanation === answerExplanation`, 4 distinct Vietnamese `choiceExplanations` (each wrong distractor explained individually, noting valid-elsewhere structures and AmE/BrE caveats where relevant without overgeneralizing), concise `tip` (with key exceptions noted), and `grammarRule` consistent with the parent lesson's theory section.
+2. **Shuffle safety:** Zero hardcoded `A/B/C/D` letters; `4! = 24` permutations tested per batch item in `qa/test_grammar_shuffle_explanations.mjs` (using `getQuestionStem` covering `question || sentence || prompt`).
 3. **Zero key/grading/SRS drift:** `answerIndex`, `choices`, stems, lesson IDs, question IDs, and `data/grammar/lessons.json` SHA-256 unchanged.
 4. **No filler:** Generic fallback count strictly decrements by exact batch size (`503 → 453 → ... → 0`), verified by assertion.
-5. **Release gate:** Resolve GitHub Pages gating (`candidate` vs dedicated deploy branch/workflow) **before** merging multi-batch work if you do not want each batch deployed immediately to `https://vuphuc1996.github.io/Toeic/`.
+5. **Release gate (`DEC-010` RESOLVED):** GitHub Pages deploy is gated strictly behind `needs.qa.result == 'success'` on branch `main` (verified by Stage D, Run `50792884344`, and Deployment `8725589103`).
 6. **Human sign-off:** AI editorial review precedes, and **never replaces**, owner approval.
