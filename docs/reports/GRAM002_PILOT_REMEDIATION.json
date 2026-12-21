@@ -1,0 +1,1088 @@
+{
+  "reportType": "GRAM002_PILOT_REMEDIATION",
+  "generatedAt": "2026-12-21T04:55:00+00:00",
+  "decisionRef": "DEC-009",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "candidate",
+  "localCommitStatus": "LOCAL_ONLY_NOT_COMMITTED_OR_PUSHED",
+  "modifiedSourceFile": "assets/js/modules/grammar-overrides.js",
+  "protectedDataGrammarLessonsJsonModified": false,
+  "conflictResolutionNote": "Direct edits to data/grammar/lessons.json would break data/manifest.json:6187 SHA-1, .github/workflows/qa.yml:52 data/** SHA-256, and 3 QA baseline assertions (test_flashcard_learning_flow.mjs:9, test_hardening_phase.mjs:9, test_srs_classification.mjs:9). Curated overrides live in assets/js/modules/grammar-overrides.js.",
+  "summary": {
+    "pilotCount": 20,
+    "mandatoryEnglishOnlyFixed": 3,
+    "representativeItemsAdded": 17,
+    "categoriesCovered": [
+      "VERB",
+      "TENSE",
+      "CLAUSE",
+      "WORD",
+      "MODIFIER",
+      "SENTENCE",
+      "OTHER"
+    ],
+    "phase1FallbackCount": 523,
+    "remainingFallbackCountAfterPilot": 503,
+    "totalPermutationChecks": 480
+  },
+  "items": [
+    {
+      "pilotNumber": 1,
+      "lessonId": "verb-patterns-toeic",
+      "lessonTitle": "Mẫu động từ thường gặp trong TOEIC",
+      "category": "VERB",
+      "cefr": "B1–B2",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 2,
+      "questionId": "verb-patterns-toeic-ex-3",
+      "selectionRationale": "Mandatory English-only #1 (GRAM-002-ENG-001)",
+      "stem": "The supervisor asked all staff _____ the updated form.",
+      "stemFlag": null,
+      "choices": [
+        "to complete",
+        "complete",
+        "completing",
+        "completed"
+      ],
+      "answerIndex": 0,
+      "correctAnswerText": "to complete",
+      "before": {
+        "explanation": "Ask + object + to-infinitive: asked all staff to complete.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Ask + object + to-infinitive: asked all staff to complete.",
+          "Phương án 'complete' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'to complete').",
+          "Phương án 'completing' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'to complete').",
+          "Phương án 'completed' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'to complete')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"verb-patterns-toeic\"][2]",
+        "explanation": "'to complete' đúng: động từ 'ask' khi mang nghĩa yêu cầu/nhờ ai làm gì tuân theo mẫu 'ask + tân ngữ chỉ người + to-infinitive' ('asked all staff to complete the updated form'). Ba dạng động từ còn lại đều sai cấu trúc theo sau 'ask + tân ngữ'.",
+        "answerExplanation": "'to complete' đúng: động từ 'ask' khi mang nghĩa yêu cầu/nhờ ai làm gì tuân theo mẫu 'ask + tân ngữ chỉ người + to-infinitive' ('asked all staff to complete the updated form'). Ba dạng động từ còn lại đều sai cấu trúc theo sau 'ask + tân ngữ'.",
+        "choiceExplanations": [
+          "'to complete' đúng: hoàn chỉnh cấu trúc bắt buộc 'ask + O (all staff) + to V' để diễn tả yêu cầu nhân viên điền xong biểu mẫu.",
+          "'complete' (V0 không 'to') sai sau 'ask + tân ngữ'; chỉ một số động từ sai khiến như 'make/let/have' mới đi với V0.",
+          "'completing' (V-ing) không dùng trực tiếp sau 'ask + tân ngữ' trong tiếng Anh chuẩn (dạng này hợp với 'keep/prevent... from').",
+          "'completed' (V2/V3) không diễn tả hành động yêu cầu chưa hoàn tất; chỉ dùng V3/ed khi làm tính từ bổ nghĩa cho danh từ (vd. 'the completed form')."
+        ],
+        "tip": "Nhóm động từ nhờ/yêu cầu thông dụng trong TOEIC (ask, tell, advise, remind, invite, require) + tân ngữ chỉ người + to V.",
+        "grammarRule": "ask + Object + to-infinitive"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 2,
+      "lessonId": "toeic-wish-would-rather-it-is-time",
+      "lessonTitle": "Cấu trúc giả định với Wish, Would rather & It's high time",
+      "category": "TENSE",
+      "cefr": "B2",
+      "sourceField": "data/grammar/lessons.json#questions[]",
+      "questionIndex": 1,
+      "questionId": "toeic-wish-would-rather-it-is-time:1",
+      "selectionRationale": "Mandatory English-only #2 (GRAM-002-ENG-002)",
+      "stemFlag": null,
+      "choices": [
+        "called",
+        "call",
+        "calling",
+        "to call"
+      ],
+      "answerIndex": 0,
+      "correctAnswerText": "called",
+      "before": {
+        "explanation": "'would rather + S2 + V2/ed' -> 'called'.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "'would rather + S2 + V2/ed' -> 'called'.",
+          "Phương án 'call' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'called').",
+          "Phương án 'calling' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'called').",
+          "Phương án 'to call' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'called')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"toeic-wish-would-rather-it-is-time\"][1]",
+        "explanation": "'called' đúng: cấu trúc 'would rather + chủ ngữ thứ 2 + V2/ed' (thức giả định) dùng để bày tỏ mong muốn ai đó làm gì ở hiện tại hoặc tương lai ('I would rather you called the client before noon'). Vì có chủ ngữ mới 'you' nên phải lùi động từ về quá khứ giả định, không dùng nguyên mẫu hay phân từ.",
+        "answerExplanation": "'called' đúng: cấu trúc 'would rather + chủ ngữ thứ 2 + V2/ed' (thức giả định) dùng để bày tỏ mong muốn ai đó làm gì ở hiện tại hoặc tương lai ('I would rather you called the client before noon'). Vì có chủ ngữ mới 'you' nên phải lùi động từ về quá khứ giả định, không dùng nguyên mẫu hay phân từ.",
+        "choiceExplanations": [
+          "'called' đúng: dạng quá khứ đơn giả định (V2/ed) trong mẫu 'would rather + S2 + V2/ed', diễn tả mong muốn ở hiện tại/tương lai.",
+          "'call' (V0) chỉ đúng khi không có chủ ngữ thứ 2 ('I would rather call the client'); ở đây có 'you' nên phải lùi thì.",
+          "'calling' (V-ing) không đứng làm động từ chia sau chủ ngữ 'you' trong mệnh đề giả định.",
+          "'to call' (to-infinitive) không thể đóng vai trò động từ chính sau chủ ngữ 'you' (dù 'prefer someone to call' thì dùng 'to V')."
+        ],
+        "tip": "Nhìn ngay sau 'would rather': cùng chủ ngữ → V0; có chủ ngữ thứ 2 → V2/ed (nói về hiện tại/tương lai) hoặc had + V3 (nói về quá khứ).",
+        "grammarRule": "would rather + S2 + V2/ed"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 3,
+      "lessonId": "toeic-perfect-participle-having-v3",
+      "lessonTitle": "Phân từ hoàn thành (Having + V3 / Having been + V3)",
+      "category": "CLAUSE",
+      "cefr": "C1",
+      "sourceField": "data/grammar/lessons.json#questions[]",
+      "questionIndex": 3,
+      "questionId": "toeic-perfect-participle-having-v3:3",
+      "selectionRationale": "Mandatory English-only #3 (GRAM-002-ENG-003)",
+      "stemFlag": null,
+      "choices": [
+        "informed",
+        "inform",
+        "informing",
+        "to inform"
+      ],
+      "answerIndex": 0,
+      "correctAnswerText": "informed",
+      "before": {
+        "explanation": "'Having been + V3/ed' -> 'informed'.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "'Having been + V3/ed' -> 'informed'.",
+          "Phương án 'inform' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'informed').",
+          "Phương án 'informing' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'informed').",
+          "Phương án 'to inform' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'informed')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"toeic-perfect-participle-having-v3\"][3]",
+        "explanation": "'informed' đúng: cấu trúc phân từ hoàn thành ở thể BỊ ĐỘNG 'Having been + V3/ed' nhấn mạnh hành động đã được thực hiện trước mệnh đề chính ('Having been informed of the price hike' = Sau khi đã được thông báo về việc tăng giá). Chủ ngữ 'buyers' là người tiếp nhận thông tin nên cần quá khứ phân từ bị động, không dùng dạng chủ động.",
+        "answerExplanation": "'informed' đúng: cấu trúc phân từ hoàn thành ở thể BỊ ĐỘNG 'Having been + V3/ed' nhấn mạnh hành động đã được thực hiện trước mệnh đề chính ('Having been informed of the price hike' = Sau khi đã được thông báo về việc tăng giá). Chủ ngữ 'buyers' là người tiếp nhận thông tin nên cần quá khứ phân từ bị động, không dùng dạng chủ động.",
+        "choiceExplanations": [
+          "'informed' đúng: quá khứ phân từ (V3/ed) hoàn chỉnh mẫu bị động 'Having been + V3/ed', diễn tả người mua đã được thông báo trước khi đặt hàng sớm.",
+          "'inform' là động từ nguyên mẫu không 'to' (V0), không thể đứng sau 'Having been'.",
+          "'informing' là hiện tại phân từ (V-ing); nếu dùng 'Having been informing' sẽ thành phân từ hoàn thành tiếp diễn chủ động và phải có tân ngữ người ngay sau, không hợp với 'of the price hike'.",
+          "'to inform' là động từ nguyên mẫu có 'to' (to-infinitive), không dùng sau cụm 'Having been' trong mệnh đề phân từ."
+        ],
+        "tip": "Phân biệt nhanh: 'Having + V3/ed' (chủ động: đã làm gì) với 'Having been + V3/ed' (bị động: đã được/bị làm gì).",
+        "grammarRule": "Having been + V3/ed (phân từ hoàn thành bị động)"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 4,
+      "lessonId": "parts-of-speech",
+      "lessonTitle": "Các loại từ: Noun, Verb, Adjective, Adverb",
+      "category": "WORD",
+      "cefr": "A1–B1",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "parts-of-speech-ex-1",
+      "selectionRationale": "Representative WORD A1-B1 (adverb after passive; stem Vietnamese tail flagged)",
+      "stem": "The report was completed _____. Chọn dạng đúng của ‘accurate’. ",
+      "stemFlag": "FLAGGED_ONLY_NOT_EDITED: stem contains trailing Vietnamese instruction \"Chọn dạng đúng của ‘accurate’. \"",
+      "choices": [
+        "accuracy",
+        "accurate",
+        "accurately",
+        "accurateness"
+      ],
+      "answerIndex": 2,
+      "correctAnswerText": "accurately",
+      "before": {
+        "explanation": "Accurately là trạng từ bổ nghĩa cho completed.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Phương án 'accuracy' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'accurately').",
+          "Phương án 'accurate' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'accurately').",
+          "Accurately là trạng từ bổ nghĩa cho completed.",
+          "Phương án 'accurateness' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'accurately')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"parts-of-speech\"][0]",
+        "explanation": "'accurately' đúng: câu đã đủ cấu trúc bị động 'The report was completed', nên chỗ trống cuối mệnh đề cần một TRẠNG TỪ để bổ nghĩa cho động từ 'completed' (hoàn thành một cách chính xác). Các lựa chọn còn lại là danh từ hoặc tính từ nên không đảm nhiệm được chức năng bổ nghĩa cho động từ thường.",
+        "answerExplanation": "'accurately' đúng: câu đã đủ cấu trúc bị động 'The report was completed', nên chỗ trống cuối mệnh đề cần một TRẠNG TỪ để bổ nghĩa cho động từ 'completed' (hoàn thành một cách chính xác). Các lựa chọn còn lại là danh từ hoặc tính từ nên không đảm nhiệm được chức năng bổ nghĩa cho động từ thường.",
+        "choiceExplanations": [
+          "'accuracy' là danh từ (sự chính xác), chỉ làm chủ ngữ hoặc tân ngữ (vd. 'check the accuracy'), không bổ nghĩa trực tiếp cho 'was completed'.",
+          "'accurate' là tính từ (chính xác), dùng để bổ nghĩa cho danh từ hoặc đứng sau linking verb (vd. 'an accurate report'), không bổ nghĩa cho động từ bị động 'was completed'.",
+          "'accurately' đúng: trạng từ đuôi '-ly' bổ nghĩa trực tiếp cho động từ hành động 'completed' để diễn tả cách thức thực hiện.",
+          "'accurateness' là danh từ ít dùng (sự chuẩn xác), tương tự 'accuracy' nên không thể đứng sau động từ hoàn chỉnh để chỉ cách thức."
+        ],
+        "tip": "Sau cấu trúc bị động đầy đủ (S + be + V3/ed) không còn thiếu danh từ/tính từ → ưu tiên chọn trạng từ (-ly) bổ nghĩa cho động từ.",
+        "grammarRule": "S + be + V3/ed + Adverb"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 5,
+      "lessonId": "nouns-countability",
+      "lessonTitle": "Danh từ đếm được và không đếm được",
+      "category": "WORD",
+      "cefr": "A2–B1",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "nouns-countability-ex-1",
+      "selectionRationale": "Representative WORD A2-B1 (uncountable noun with much)",
+      "stem": "There is not much _____ left in the printer.",
+      "stemFlag": null,
+      "choices": [
+        "papers",
+        "paper",
+        "a paper",
+        "many paper"
+      ],
+      "answerIndex": 1,
+      "correctAnswerText": "paper",
+      "before": {
+        "explanation": "Paper với nghĩa giấy là danh từ không đếm được; dùng much paper.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Phương án 'papers' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'paper').",
+          "Paper với nghĩa giấy là danh từ không đếm được; dùng much paper.",
+          "Phương án 'a paper' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'paper').",
+          "Phương án 'many paper' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'paper')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"nouns-countability\"][0]",
+        "explanation": "'paper' đúng: trong ngữ cảnh máy in hết giấy in, 'paper' là danh từ không đếm được và đứng sau từ chỉ lượng 'much' (dùng cho danh từ không đếm được trong câu phủ định/nghi vấn). Những dạng số nhiều, có mạo từ 'a' hoặc đi kèm 'many' đều sai quy tắc lượng từ với 'paper' = chất liệu giấy.",
+        "answerExplanation": "'paper' đúng: trong ngữ cảnh máy in hết giấy in, 'paper' là danh từ không đếm được và đứng sau từ chỉ lượng 'much' (dùng cho danh từ không đếm được trong câu phủ định/nghi vấn). Những dạng số nhiều, có mạo từ 'a' hoặc đi kèm 'many' đều sai quy tắc lượng từ với 'paper' = chất liệu giấy.",
+        "choiceExplanations": [
+          "'papers' (số nhiều) mang nghĩa tài liệu/giấy tờ hoặc bài báo/tờ báo; nó có thể đúng với 'many papers' trong ngữ cảnh hồ sơ, nhưng không đi sau 'much' và không chỉ giấy in.",
+          "'paper' đúng: danh từ không đếm được chỉ chất liệu giấy in, khớp cả từ chỉ lượng 'much' lẫn động từ số ít 'is'.",
+          "'a paper' là danh từ đếm được số ít (một tờ báo/một bài nghiên cứu), không thể đứng sau 'much'.",
+          "'many paper' sai kép: lặp lượng từ sau 'much' và 'many' bắt buộc phải đi với danh từ đếm được số nhiều."
+        ],
+        "tip": "Gặp 'There is (not) much ___' → chọn danh từ không đếm được dạng nguyên thể không '-s' (vd. paper, information, equipment).",
+        "grammarRule": "much + Uncountable Noun"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 6,
+      "lessonId": "participial-adjectives-toeic",
+      "lessonTitle": "Phân từ làm tính từ: -ed và -ing",
+      "category": "WORD",
+      "cefr": "B1",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "participial-adjectives-toeic-ex-1",
+      "selectionRationale": "Representative WORD B1 (-ing vs -ed participial adjectives)",
+      "stem": "The presentation was so _____ that several employees requested a copy.",
+      "stemFlag": null,
+      "choices": [
+        "interested",
+        "interest",
+        "interestingly",
+        "interesting"
+      ],
+      "answerIndex": 3,
+      "correctAnswerText": "interesting",
+      "before": {
+        "explanation": "Presentation gây sự quan tâm nên dùng interesting.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Phương án 'interested' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'interesting').",
+          "Phương án 'interest' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'interesting').",
+          "Phương án 'interestingly' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'interesting').",
+          "Presentation gây sự quan tâm nên dùng interesting."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"participial-adjectives-toeic\"][0]",
+        "explanation": "'interesting' đúng: chỗ trống đứng sau 'was so' để miêu tả bản chất của 'The presentation' (bài thuyết trình gây hứng thú đến mức nhiều nhân viên xin bản sao). Phân từ V-ing diễn tả tính chất GÂY RA cảm xúc ở người nghe/xem, phù hợp với chủ ngữ là sự vật.",
+        "answerExplanation": "'interesting' đúng: chỗ trống đứng sau 'was so' để miêu tả bản chất của 'The presentation' (bài thuyết trình gây hứng thú đến mức nhiều nhân viên xin bản sao). Phân từ V-ing diễn tả tính chất GÂY RA cảm xúc ở người nghe/xem, phù hợp với chủ ngữ là sự vật.",
+        "choiceExplanations": [
+          "'interested' (V-ed) diễn tả cảm xúc của người hoặc sinh vật bị tác động ('be interested in...'), không dùng để nói một bài thuyết trình tự cảm thấy hứng thú.",
+          "'interest' là danh từ/động từ, không đứng trực tiếp sau 'was so' để tạo cấu trúc 'so + tính từ + that'.",
+          "'interestingly' là trạng từ, không làm bổ ngữ tính chất sau động từ nối 'was' ('so + adv + that' chỉ bổ nghĩa cho động từ thường).",
+          "'interesting' đúng: tính từ phân từ đuôi '-ing' mô tả đặc điểm gây thích thú của sự vật 'The presentation'."
+        ],
+        "tip": "Phân biệt tính từ phân từ: V-ing = gây ra cảm xúc (thường cho vật/sự việc); V-ed = cảm nhận cảm xúc (thường cho người).",
+        "grammarRule": "be + so + Adjective (V-ing) + that"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 7,
+      "lessonId": "subject-verb-agreement",
+      "lessonTitle": "Sự hòa hợp chủ ngữ – động từ",
+      "category": "VERB",
+      "cefr": "A2–B1",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "subject-verb-agreement-ex-1",
+      "selectionRationale": "Representative VERB A2-B1 (singular head noun + of + plural)",
+      "stem": "The list of new employees _____ ready.",
+      "stemFlag": null,
+      "choices": [
+        "are",
+        "is",
+        "were",
+        "be"
+      ],
+      "answerIndex": 1,
+      "correctAnswerText": "is",
+      "before": {
+        "explanation": "Chủ ngữ chính là list (số ít), nên dùng is.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Phương án 'are' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'is').",
+          "Chủ ngữ chính là list (số ít), nên dùng is.",
+          "Phương án 'were' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'is').",
+          "Phương án 'be' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'is')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"subject-verb-agreement\"][0]",
+        "explanation": "'is' đúng: chủ ngữ chính của câu là danh từ số ít 'The list' (danh sách), còn cụm giới từ 'of new employees' chỉ bổ nghĩa cho danh từ chính và không quyết định số của động từ. Vì vậy cần động từ to be chia số ít ở hiện tại là 'is'.",
+        "answerExplanation": "'is' đúng: chủ ngữ chính của câu là danh từ số ít 'The list' (danh sách), còn cụm giới từ 'of new employees' chỉ bổ nghĩa cho danh từ chính và không quyết định số của động từ. Vì vậy cần động từ to be chia số ít ở hiện tại là 'is'.",
+        "choiceExplanations": [
+          "'are' là động từ số nhiều ở hiện tại, sai hòa hợp vì chủ ngữ thực sự là 'The list' (số ít) chứ không phải 'employees'.",
+          "'is' đúng: động từ to be số ít ở hiện tại khớp hoàn toàn với danh từ trung tâm 'The list'.",
+          "'were' là động từ số nhiều ở quá khứ, sai về số đối với chủ ngữ số ít 'The list'.",
+          "'be' là dạng nguyên mẫu không chia thì, không thể làm động từ chính khi không có trợ động từ khuyết thiếu (như will/must/can)."
+        ],
+        "tip": "Khi thấy 'N1 + of + N2', hãy che phần giới từ 'of + N2' để chia động từ theo danh từ chính N1.",
+        "grammarRule": "Singular Head Noun + of + Plural N + Singular Verb"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 8,
+      "lessonId": "passive-voice",
+      "lessonTitle": "Câu bị động (Passive Voice)",
+      "category": "VERB",
+      "cefr": "B1–B2",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "passive-voice-ex-1",
+      "selectionRationale": "Representative VERB B1-B2 (past simple passive with by-agent)",
+      "stem": "All applications _____ by the HR team last week.",
+      "stemFlag": null,
+      "choices": [
+        "reviewed",
+        "were reviewed",
+        "are reviewing",
+        "have review"
+      ],
+      "answerIndex": 1,
+      "correctAnswerText": "were reviewed",
+      "before": {
+        "explanation": "Last week là quá khứ; applications số nhiều nên were reviewed.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Phương án 'reviewed' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'were reviewed').",
+          "Last week là quá khứ; applications số nhiều nên were reviewed.",
+          "Phương án 'are reviewing' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'were reviewed').",
+          "Phương án 'have review' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'were reviewed')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"passive-voice\"][0]",
+        "explanation": "'were reviewed' đúng: mệnh đề có tác nhân 'by the HR team' cho thấy chủ ngữ vật 'All applications' (số nhiều) chịu tác động nên phải dùng thể bị động, kết hợp dấu hiệu thời gian quá khứ 'last week' → quá khứ đơn bị động 'were reviewed'.",
+        "answerExplanation": "'were reviewed' đúng: mệnh đề có tác nhân 'by the HR team' cho thấy chủ ngữ vật 'All applications' (số nhiều) chịu tác động nên phải dùng thể bị động, kết hợp dấu hiệu thời gian quá khứ 'last week' → quá khứ đơn bị động 'were reviewed'.",
+        "choiceExplanations": [
+          "'reviewed' (V2 chủ động) sai vì 'All applications' không tự xem xét được; dạng này chỉ đúng nếu chủ ngữ là người thực hiện hành động (vd. 'The HR team reviewed...').",
+          "'were reviewed' đúng: bị động thì quá khứ đơn (were + V3/ed), hợp chủ ngữ số nhiều 'All applications', cụm 'by the HR team' và mốc 'last week'.",
+          "'are reviewing' là hiện tại tiếp diễn chủ động, vừa sai thì quá khứ ('last week') vừa sai thể chủ động/bị động.",
+          "'have review' sai ngữ pháp kép: sau 'have' phải dùng quá khứ phân từ 'reviewed' (chủ động) hoặc 'have been reviewed' (bị động), và vẫn không hợp mốc quá khứ xác định 'last week'."
+        ],
+        "tip": "Phối hợp 2 bước: (1) Vật + 'by + tác nhân' → chọn bị động (be + V3/ed); (2) Thấy 'last week' → chia quá khứ (was/were).",
+        "grammarRule": "was/were + V3/ed (+ by Agent)"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 9,
+      "lessonId": "prepositions-place",
+      "lessonTitle": "Giới từ địa điểm: at, on, in",
+      "category": "MODIFIER",
+      "cefr": "A2–B1",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "prepositions-place-ex-1",
+      "selectionRationale": "Representative MODIFIER A2-B1 (preposition of point location)",
+      "stem": "Ms. Lee is waiting _____ the reception desk.",
+      "stemFlag": null,
+      "choices": [
+        "at",
+        "in",
+        "on",
+        "into"
+      ],
+      "answerIndex": 0,
+      "correctAnswerText": "at",
+      "before": {
+        "explanation": "At the reception desk chỉ vị trí/điểm chờ.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "At the reception desk chỉ vị trí/điểm chờ.",
+          "Phương án 'in' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'at').",
+          "Phương án 'on' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'at').",
+          "Phương án 'into' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'at')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"prepositions-place\"][0]",
+        "explanation": "'at' đúng: khi chỉ vị trí cụ thể như một điểm hẹn, quầy giao dịch hoặc bàn lễ tân ('the reception desk'), tiếng Anh dùng giới từ 'at'. Các giới từ 'in', 'on' và 'into' diễn tả không gian kín, bề mặt hoặc chuyển động vào bên trong nên không chuẩn cho ý đứng chờ tại quầy.",
+        "answerExplanation": "'at' đúng: khi chỉ vị trí cụ thể như một điểm hẹn, quầy giao dịch hoặc bàn lễ tân ('the reception desk'), tiếng Anh dùng giới từ 'at'. Các giới từ 'in', 'on' và 'into' diễn tả không gian kín, bề mặt hoặc chuyển động vào bên trong nên không chuẩn cho ý đứng chờ tại quầy.",
+        "choiceExplanations": [
+          "'at' đúng: dùng cho một điểm/vị trí cụ thể trong tòa nhà như quầy lễ tân ('at the reception desk').",
+          "'in' dùng cho không gian bao quanh bên trong (vd. 'in the lobby', 'in the office'), không dùng với danh từ chỉ bàn/quầy đơn lẻ.",
+          "'on' dùng cho bề mặt tiếp xúc (vd. 'on the desk' nghĩa là đặt ngay trên mặt bàn), không diễn tả việc Ms. Lee đang đứng chờ bên quầy.",
+          "'into' là giới từ chỉ chuyển động đi vào trong (vd. 'walk into the room'), không hợp với động từ chỉ trạng thái tĩnh 'is waiting'."
+        ],
+        "tip": "Ghi nhớ vị trí: at + điểm cụ thể (desk/door/entrance), on + bề mặt/tầng lầu (floor/table), in + không gian kín (room/building/city).",
+        "grammarRule": "at + specific point/location"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 10,
+      "lessonId": "dependent-prepositions-business-toeic",
+      "lessonTitle": "Giới từ đi kèm động từ, tính từ và danh từ",
+      "category": "MODIFIER",
+      "cefr": "B1–B2",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "dependent-prepositions-business-toeic-ex-1",
+      "selectionRationale": "Representative MODIFIER B1-B2 (comply with collocation)",
+      "stem": "All contractors must comply _____ the site’s safety regulations.",
+      "stemFlag": null,
+      "choices": [
+        "with",
+        "to",
+        "at",
+        "by"
+      ],
+      "answerIndex": 0,
+      "correctAnswerText": "with",
+      "before": {
+        "explanation": "Comply đi với giới từ with: comply with regulations.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Comply đi với giới từ with: comply with regulations.",
+          "Phương án 'to' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'with').",
+          "Phương án 'at' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'with').",
+          "Phương án 'by' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'with')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"dependent-prepositions-business-toeic\"][0]",
+        "explanation": "'with' đúng: trong tiếng Anh thương mại, động từ 'comply' (tuân thủ) luôn đi kèm giới từ cố định 'with' trước danh từ chỉ quy định, luật lệ hoặc tiêu chuẩn ('comply with the site’s safety regulations'). Đây là cụm giới từ bắt buộc, không thể thay bằng 'to', 'at' hay 'by'.",
+        "answerExplanation": "'with' đúng: trong tiếng Anh thương mại, động từ 'comply' (tuân thủ) luôn đi kèm giới từ cố định 'with' trước danh từ chỉ quy định, luật lệ hoặc tiêu chuẩn ('comply with the site’s safety regulations'). Đây là cụm giới từ bắt buộc, không thể thay bằng 'to', 'at' hay 'by'.",
+        "choiceExplanations": [
+          "'with' đúng: cụm động từ cố định 'comply with + quy định/yêu cầu' (= tuân thủ theo).",
+          "'to' là giới từ của các từ đồng nghĩa khác như 'adhere to' hoặc 'conform to', không đi sau 'comply'.",
+          "'at' thường chỉ điểm/hướng (vd. 'look at', 'arrive at'), không kết hợp với 'comply'.",
+          "'by' thường đứng sau dạng bị động để nêu tác nhân hoặc trước V-ing chỉ phương tiện ('by + V-ing'), không dùng thay cho 'with' sau 'comply'."
+        ],
+        "tip": "Nhóm cụm 'tuân thủ quy định' rất hay ra TOEIC: comply WITH = abide BY = adhere TO = conform TO.",
+        "grammarRule": "comply with + Noun"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 11,
+      "lessonId": "prepositions-time-deadlines-toeic",
+      "lessonTitle": "Giới từ thời gian, hạn chót và lịch trình",
+      "category": "MODIFIER",
+      "cefr": "A2–B2",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "prepositions-time-deadlines-toeic-ex-1",
+      "selectionRationale": "Representative MODIFIER A2-B2 (deadline by vs until/within)",
+      "stem": "All expense claims must be submitted _____ the end of the month.",
+      "stemFlag": null,
+      "choices": [
+        "until",
+        "by",
+        "during",
+        "within"
+      ],
+      "answerIndex": 1,
+      "correctAnswerText": "by",
+      "before": {
+        "explanation": "By the end of the month là hạn chót.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Phương án 'until' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'by').",
+          "By the end of the month là hạn chót.",
+          "Phương án 'during' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'by').",
+          "Phương án 'within' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'by')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"prepositions-time-deadlines-toeic\"][0]",
+        "explanation": "'by' đúng: câu nói về hạn chót phải nộp yêu cầu hoàn chi trước hoặc muộn nhất là cuối tháng ('must be submitted by the end of the month'). Trong TOEIC, 'by' đánh dấu thời điểm hoàn tất tối đa (deadline), khác với 'until' chỉ hành động kéo dài liên tục đến mốc đó.",
+        "answerExplanation": "'by' đúng: câu nói về hạn chót phải nộp yêu cầu hoàn chi trước hoặc muộn nhất là cuối tháng ('must be submitted by the end of the month'). Trong TOEIC, 'by' đánh dấu thời điểm hoàn tất tối đa (deadline), khác với 'until' chỉ hành động kéo dài liên tục đến mốc đó.",
+        "choiceExplanations": [
+          "'until' nghĩa là 'cho đến tận khi' (diễn tả hành động duy trì liên tục, vd. 'stay open until 6 p.m.'), không dùng để đặt hạn chót nộp xong hồ sơ.",
+          "'by' đúng: giới từ chỉ hạn chót (muộn nhất là vào cuối tháng), đi rất chuẩn với 'must be submitted'.",
+          "'during' nghĩa là 'trong suốt (một khoảng thời gian/sự kiện)' (vd. 'during the month'), không hợp với danh từ chỉ điểm kết thúc 'the end of the month'.",
+          "'within' đi với khoảng thời gian xác định độ dài (vd. 'within 30 days', 'within two weeks'), không đứng trước mốc điểm 'the end of the month'."
+        ],
+        "tip": "Hạn chót (submit, finish, confirm) + mốc thời gian → 'by'; kéo dài liên tục (remain, wait, last) + mốc thời gian → 'until'; + khoảng độ dài (3 days) → 'within'.",
+        "grammarRule": "by + deadline point"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 12,
+      "lessonId": "conditionals",
+      "lessonTitle": "Câu điều kiện loại 0 và loại 1",
+      "category": "CLAUSE",
+      "cefr": "B1–B2",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "conditionals-ex-1",
+      "selectionRationale": "Representative CLAUSE B1-B2 (first conditional)",
+      "stem": "If the client _____ the form today, we will process the request.",
+      "stemFlag": null,
+      "choices": [
+        "will submit",
+        "submits",
+        "submitted",
+        "submitting"
+      ],
+      "answerIndex": 1,
+      "correctAnswerText": "submits",
+      "before": {
+        "explanation": "Mệnh đề if loại 1 dùng hiện tại đơn: submits.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Phương án 'will submit' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'submits').",
+          "Mệnh đề if loại 1 dùng hiện tại đơn: submits.",
+          "Phương án 'submitted' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'submits').",
+          "Phương án 'submitting' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'submits')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"conditionals\"][0]",
+        "explanation": "'submits' đúng: mệnh đề chính dùng tương lai đơn 'will process', cho biết đây là câu điều kiện loại 1 (giả định có thật ở hiện tại/tương lai). Trong mệnh đề điều kiện bắt đầu bằng 'If', tiếng Anh bắt buộc dùng thì hiện tại đơn; chủ ngữ 'the client' số ít nên chia 'submits'.",
+        "answerExplanation": "'submits' đúng: mệnh đề chính dùng tương lai đơn 'will process', cho biết đây là câu điều kiện loại 1 (giả định có thật ở hiện tại/tương lai). Trong mệnh đề điều kiện bắt đầu bằng 'If', tiếng Anh bắt buộc dùng thì hiện tại đơn; chủ ngữ 'the client' số ít nên chia 'submits'.",
+        "choiceExplanations": [
+          "'will submit' sai trong mệnh đề điều kiện chuẩn vì không lặp lại 'will' sau 'If' ở điều kiện loại 1 (trừ trường hợp đặc biệt nhấn mạnh sự sẵn lòng).",
+          "'submits' đúng: hiện tại đơn ngôi thứ 3 số ít khớp chủ ngữ 'the client' trong cấu trúc 'If + S + V(hiện tại đơn), S + will + V0'.",
+          "'submitted' là quá khứ đơn, dùng cho điều kiện loại 2 đi với mệnh đề chính 'would + V0' chứ không đi với 'will process'.",
+          "'submitting' (V-ing) không thể đứng làm động từ chia thì duy nhất sau chủ ngữ 'the client'."
+        ],
+        "tip": "Câu điều kiện loại 1: thấy 'will + V0' ở mệnh đề kết quả → chia hiện tại đơn (V0 / V-s/es) trong mệnh đề 'If'.",
+        "grammarRule": "If + S + V(present simple), S + will + V0"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 13,
+      "lessonId": "reduced-relative-participial-clauses-toeic",
+      "lessonTitle": "Mệnh đề quan hệ rút gọn và phân từ",
+      "category": "CLAUSE",
+      "cefr": "B1–B2",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "reduced-relative-participial-clauses-toeic-ex-1",
+      "selectionRationale": "Representative CLAUSE B1-B2 (passive reduced relative clause)",
+      "stem": "The files _____ on the shared drive are accessible to all department managers.",
+      "stemFlag": null,
+      "choices": [
+        "storing",
+        "stored",
+        "store",
+        "to store"
+      ],
+      "answerIndex": 1,
+      "correctAnswerText": "stored",
+      "before": {
+        "explanation": "Files nhận hành động lưu; dạng rút gọn bị động là stored (which are stored).",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Phương án 'storing' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'stored').",
+          "Files nhận hành động lưu; dạng rút gọn bị động là stored (which are stored).",
+          "Phương án 'store' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'stored').",
+          "Phương án 'to store' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'stored')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"reduced-relative-participial-clauses-toeic\"][0]",
+        "explanation": "'stored' đúng: câu đã có động từ chính chia thì là 'are accessible', nên cụm '_____ on the shared drive' là mệnh đề quan hệ rút gọn bổ nghĩa cho 'The files'. Vì tệp tin 'được lưu trữ' (bị động của 'which are stored'), ta rút gọn bằng quá khứ phân từ V3/ed.",
+        "answerExplanation": "'stored' đúng: câu đã có động từ chính chia thì là 'are accessible', nên cụm '_____ on the shared drive' là mệnh đề quan hệ rút gọn bổ nghĩa cho 'The files'. Vì tệp tin 'được lưu trữ' (bị động của 'which are stored'), ta rút gọn bằng quá khứ phân từ V3/ed.",
+        "choiceExplanations": [
+          "'storing' (V-ing) là phân từ rút gọn chủ động (tức 'which store...'), sai vì tệp tin không tự thực hiện hành động lưu trữ.",
+          "'stored' đúng: quá khứ phân từ (V3/ed) rút gọn từ mệnh đề bị động 'which are stored on the shared drive'.",
+          "'store' (V0) là động từ nguyên mẫu, không thể chen vào giữa chủ ngữ và động từ chính 'are' để tạo mệnh đề rút gọn.",
+          "'to store' (to-infinitive) diễn tả mục đích hoặc việc cần làm ('files to store' = tệp để lưu), không mô tả trạng thái đã nằm sẵn trên ổ đĩa dùng chung."
+        ],
+        "tip": "Khi câu đã đủ động từ chính: rút gọn mệnh đề quan hệ chủ động dùng V-ing; rút gọn bị động (được/bị + thường có giới từ như on/in/by theo sau) dùng V3/ed.",
+        "grammarRule": "Noun + V3/ed (rút gọn bị động = which be + V3/ed)"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 14,
+      "lessonId": "parallel-structure-toeic",
+      "lessonTitle": "Cấu trúc song song trong danh sách và liên từ",
+      "category": "SENTENCE",
+      "cefr": "B1–B2",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "parallel-structure-toeic-ex-1",
+      "selectionRationale": "Representative SENTENCE B1-B2 (parallel gerunds after for)",
+      "stem": "The assistant is responsible for scheduling interviews and _____ travel arrangements.",
+      "stemFlag": null,
+      "choices": [
+        "coordinating",
+        "coordinate",
+        "coordination",
+        "coordinated"
+      ],
+      "answerIndex": 0,
+      "correctAnswerText": "coordinating",
+      "before": {
+        "explanation": "Scheduling là V-ing; coordinating tạo cấu trúc song song.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Scheduling là V-ing; coordinating tạo cấu trúc song song.",
+          "Phương án 'coordinate' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'coordinating').",
+          "Phương án 'coordination' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'coordinating').",
+          "Phương án 'coordinated' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'coordinating')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"parallel-structure-toeic\"][0]",
+        "explanation": "'coordinating' đúng: liên từ đẳng lập 'and' nối hai nhiệm vụ cùng chức năng sau giới từ 'for' ('responsible for [scheduling interviews] and [_____ travel arrangements]'). Do vế trước dùng danh động từ 'scheduling' (V-ing), vế sau bắt buộc phải song song ở dạng V-ing là 'coordinating'.",
+        "answerExplanation": "'coordinating' đúng: liên từ đẳng lập 'and' nối hai nhiệm vụ cùng chức năng sau giới từ 'for' ('responsible for [scheduling interviews] and [_____ travel arrangements]'). Do vế trước dùng danh động từ 'scheduling' (V-ing), vế sau bắt buộc phải song song ở dạng V-ing là 'coordinating'.",
+        "choiceExplanations": [
+          "'coordinating' đúng: danh động từ (V-ing) tạo cặp song song chuẩn xác với 'scheduling' sau cụm 'responsible for'.",
+          "'coordinate' (V0) phá vỡ cấu trúc song song với 'scheduling' và không hợp ngữ pháp sau giới từ 'for'.",
+          "'coordination' là danh từ thuần; nếu dùng phải thêm giới từ 'of' trước cụm 'travel arrangements' (vd. 'coordination of travel arrangements'), không nhận trực tiếp tân ngữ như V-ing.",
+          "'coordinated' (V2/V3) vừa lệch dạng với 'scheduling' vừa không diễn tả nhiệm vụ chủ động sau 'responsible for'."
+        ],
+        "tip": "Gặp 'and / or / but' nối 2 vế, soi dạng từ của vế đứng trước (V-ing, to V, Adj hay N) rồi chọn cùng dạng cho chỗ trống.",
+        "grammarRule": "for + V-ing + and + V-ing (cấu trúc song song)"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 15,
+      "lessonId": "batch025-inversion-negative-adverbials-toeic",
+      "lessonTitle": "Đảo ngữ với trạng từ phủ định",
+      "category": "SENTENCE",
+      "cefr": "B2",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "batch025-inversion-negative-adverbials-toeic-ex-1",
+      "selectionRationale": "Representative SENTENCE B2 (negative adverbial inversion)",
+      "stem": "Rarely _____ the company offer refunds without a receipt.",
+      "stemFlag": null,
+      "choices": [
+        "does",
+        "do",
+        "is",
+        "has"
+      ],
+      "answerIndex": 0,
+      "correctAnswerText": "does",
+      "before": {
+        "explanation": "Chủ ngữ số ít company; hiện tại đơn cần does.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Chủ ngữ số ít company; hiện tại đơn cần does.",
+          "Phương án 'do' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'does').",
+          "Phương án 'is' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'does').",
+          "Phương án 'has' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'does')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"batch025-inversion-negative-adverbials-toeic\"][0]",
+        "explanation": "'does' đúng: câu mở đầu bằng trạng từ phủ định 'Rarely' (hiếm khi) nên phải ĐẢO NGỮ trợ động từ lên trước chủ ngữ ('Rarely + trợ động từ + S + V'). Động từ chính phía sau là 'offer' (nguyên mẫu V0) và chủ ngữ 'the company' là số ít ở hiện tại đơn → cần trợ động từ 'does'.",
+        "answerExplanation": "'does' đúng: câu mở đầu bằng trạng từ phủ định 'Rarely' (hiếm khi) nên phải ĐẢO NGỮ trợ động từ lên trước chủ ngữ ('Rarely + trợ động từ + S + V'). Động từ chính phía sau là 'offer' (nguyên mẫu V0) và chủ ngữ 'the company' là số ít ở hiện tại đơn → cần trợ động từ 'does'.",
+        "choiceExplanations": [
+          "'does' đúng: trợ động từ hiện tại đơn cho chủ ngữ ngôi thứ 3 số ít 'the company', đi với động từ nguyên mẫu 'offer'.",
+          "'do' là trợ động từ hiện tại đơn cho chủ ngữ số nhiều (hoặc I/you/we/they), không hòa hợp với 'the company' số ít.",
+          "'is' là động từ to be, không đứng trước động từ nguyên mẫu 'offer' (sau 'is' phải là V-ing/V3/adj/N).",
+          "'has' là trợ động từ thì hoàn thành, phải đi với quá khứ phân từ 'offered' chứ không đi với V0 'offer'."
+        ],
+        "tip": "Thấy từ phủ định đầu câu (Rarely, Never, Seldom, Hardly, Only...): dùng đảo ngữ; kiểm tra động từ chính là V0 → chọn do/does/did tùy thì và số chủ ngữ.",
+        "grammarRule": "Rarely + do/does/did + S + V0"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 16,
+      "lessonId": "perfect-tense-sequence-toeic",
+      "lessonTitle": "Thì hoàn thành và trình tự thời gian",
+      "category": "TENSE",
+      "cefr": "B1–B2",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "perfect-tense-sequence-toeic-ex-1",
+      "selectionRationale": "Representative TENSE B1-B2 (past perfect with By the time)",
+      "stem": "By the time the auditors arrived, the finance team _____ the annual accounts.",
+      "stemFlag": null,
+      "choices": [
+        "had finalized",
+        "has finalized",
+        "will finalize",
+        "finalizes"
+      ],
+      "answerIndex": 0,
+      "correctAnswerText": "had finalized",
+      "before": {
+        "explanation": "Việc hoàn tất sổ sách xảy ra trước khi kiểm toán viên đến (mốc quá khứ), nên dùng had finalized.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Việc hoàn tất sổ sách xảy ra trước khi kiểm toán viên đến (mốc quá khứ), nên dùng had finalized.",
+          "Phương án 'has finalized' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'had finalized').",
+          "Phương án 'will finalize' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'had finalized').",
+          "Phương án 'finalizes' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'had finalized')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"perfect-tense-sequence-toeic\"][0]",
+        "explanation": "'had finalized' đúng: mệnh đề 'By the time the auditors arrived' đặt một mốc thời gian trong QUÁ KHỨ (quá khứ đơn 'arrived'). Hành động hoàn tất sổ sách năm xảy ra và kết thúc TRƯỚC mốc quá khứ đó, vì vậy bắt buộc chia thì quá khứ hoàn thành 'had + V3/ed'.",
+        "answerExplanation": "'had finalized' đúng: mệnh đề 'By the time the auditors arrived' đặt một mốc thời gian trong QUÁ KHỨ (quá khứ đơn 'arrived'). Hành động hoàn tất sổ sách năm xảy ra và kết thúc TRƯỚC mốc quá khứ đó, vì vậy bắt buộc chia thì quá khứ hoàn thành 'had + V3/ed'.",
+        "choiceExplanations": [
+          "'had finalized' đúng: thì quá khứ hoàn thành (had + V3/ed) diễn tả việc đã hoàn tất trước thời điểm 'the auditors arrived' trong quá khứ.",
+          "'has finalized' là hiện tại hoàn thành, chỉ gắn với hiện tại (nếu đi với 'by the time' thì mệnh đề 'by the time' không chia quá khứ đơn 'arrived').",
+          "'will finalize' là tương lai đơn, không dùng khi mốc sự kiện đã ở quá khứ ('arrived').",
+          "'finalizes' là hiện tại đơn, sai trình tự thời gian so với động từ quá khứ 'arrived'."
+        ],
+        "tip": "Cặp thì vàng với 'By the time': + V2/ed (quá khứ) → mệnh đề chính had + V3/ed; + V(hiện tại) → mệnh đề chính will have + V3/ed.",
+        "grammarRule": "By the time + S + V2/ed, S + had + V3/ed"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 17,
+      "lessonId": "toeic-future-perfect-continuous",
+      "lessonTitle": "Thì Tương lai hoàn thành & Tương lai tiếp diễn (Future Perfect & Continuous)",
+      "category": "TENSE",
+      "cefr": "B2",
+      "sourceField": "data/grammar/lessons.json#questions[]",
+      "questionIndex": 0,
+      "questionId": "q-futp-1",
+      "selectionRationale": "Representative TENSE B2 (future perfect from questions[])",
+      "stem": "By the end of this quarter, the firm _____ three new stores.",
+      "stemFlag": null,
+      "choices": [
+        "opens",
+        "opened",
+        "will have opened",
+        "is opening"
+      ],
+      "answerIndex": 2,
+      "correctAnswerText": "will have opened",
+      "before": {
+        "explanation": "Cụm 'By the end of this quarter' (trước cuối quý này) là dấu hiệu của Tương lai hoàn thành: 'will have opened'.",
+        "tip": "By + mốc tương lai → will have + V3.",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Phương án 'opens' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'will have opened').",
+          "Phương án 'opened' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'will have opened').",
+          "Cụm 'By the end of this quarter' (trước cuối quý này) là dấu hiệu của Tương lai hoàn thành: 'will have opened'.",
+          "Phương án 'is opening' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'will have opened')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"toeic-future-perfect-continuous\"][0]",
+        "explanation": "'will have opened' đúng: cụm 'By the end of this quarter' (= tính đến/trước khi kết thúc quý này) đánh dấu một thời hạn ở TƯƠNG LAI. Để nhấn mạnh một hành động sẽ hoàn tất trước mốc tương lai đó, tiếng Anh dùng thì tương lai hoàn thành 'will have + V3/ed'.",
+        "answerExplanation": "'will have opened' đúng: cụm 'By the end of this quarter' (= tính đến/trước khi kết thúc quý này) đánh dấu một thời hạn ở TƯƠNG LAI. Để nhấn mạnh một hành động sẽ hoàn tất trước mốc tương lai đó, tiếng Anh dùng thì tương lai hoàn thành 'will have + V3/ed'.",
+        "choiceExplanations": [
+          "'opens' là hiện tại đơn (chỉ lịch trình cố định hoặc thói quen), không thể diễn tả sự hoàn tất tích lũy 'ba cửa hàng mới' trước hạn cuối quý.",
+          "'opened' là quá khứ đơn, mâu thuẫn với mốc thời gian chưa đến 'this quarter'.",
+          "'will have opened' đúng: thì tương lai hoàn thành (will have + V3/ed), thể hiện việc mở xong 3 cửa hàng trước cuối quý này.",
+          "'is opening' là hiện tại tiếp diễn (dự định sắp xảy ra), không diễn đạt sắc thái 'đã hoàn thành xong' gắn với giới từ 'By'."
+        ],
+        "tip": "Thấy 'By + mốc thời gian tương lai' (end of this quarter/next month/Friday) → ưu tiên chọn 'will have + V3/ed'.",
+        "grammarRule": "By + future time, S + will have + V3/ed"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 18,
+      "lessonId": "conjunctions",
+      "lessonTitle": "Liên từ: because, although, while, therefore",
+      "category": "OTHER",
+      "cefr": "B1–B2",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "conjunctions-ex-1",
+      "selectionRationale": "Representative OTHER B1-B2 (cause conjunction vs contrast/prep)",
+      "stem": "The meeting was postponed _____ the director was ill.",
+      "stemFlag": null,
+      "choices": [
+        "because",
+        "although",
+        "therefore",
+        "despite"
+      ],
+      "answerIndex": 0,
+      "correctAnswerText": "because",
+      "before": {
+        "explanation": "Sau because là mệnh đề đầy đủ (the director was ill).",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Sau because là mệnh đề đầy đủ (the director was ill).",
+          "Phương án 'although' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'because').",
+          "Phương án 'therefore' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'because').",
+          "Phương án 'despite' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'because')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"conjunctions\"][0]",
+        "explanation": "'because' đúng: phía sau chỗ trống là một mệnh đề đầy đủ 'the director was ill' (có S + V) giải thích NGUYÊN NHÂN tại sao cuộc họp bị hoãn. Ta cần liên từ chỉ lý do để nối hai mệnh đề này trong cùng một câu.",
+        "answerExplanation": "'because' đúng: phía sau chỗ trống là một mệnh đề đầy đủ 'the director was ill' (có S + V) giải thích NGUYÊN NHÂN tại sao cuộc họp bị hoãn. Ta cần liên từ chỉ lý do để nối hai mệnh đề này trong cùng một câu.",
+        "choiceExplanations": [
+          "'because' đúng: liên từ chỉ nguyên nhân (bởi vì), đứng trước mệnh đề đầy đủ 'the director was ill' và khớp logic hoãn họp do giám đốc ốm.",
+          "'although' là liên từ đi với mệnh đề S + V nhưng mang nghĩa tương phản (mặc dù), làm câu ngược logic (giám đốc ốm lại đáng lẽ khiến họp bị hoãn chứ không mâu thuẫn).",
+          "'therefore' là trạng từ liên kết chỉ kết quả (do đó), vừa ngược chiều nhân–quả vừa cần dấu chấm câu/chấm phẩy và dấu phẩy ('; therefore,').",
+          "'despite' là giới từ nhượng bộ (mặc dù), không được đứng trước mệnh đề có động từ chia thì 'was ill' (chỉ đi với cụm danh từ hoặc V-ing)."
+        ],
+        "tip": "Soi 2 bước: (1) sau chỗ trống là S + V hay cụm N? (2) hai vế quan hệ nguyên nhân–kết quả hay tương phản?",
+        "grammarRule": "Clause + because + S + V (nguyên nhân)"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 19,
+      "lessonId": "transition-connectors-part6-toeic",
+      "lessonTitle": "Từ nối và trạng từ chuyển ý trong văn bản",
+      "category": "OTHER",
+      "cefr": "B1–B2",
+      "sourceField": "data/grammar/lessons.json#exercises[]",
+      "questionIndex": 0,
+      "questionId": "transition-connectors-part6-toeic-ex-1",
+      "selectionRationale": "Representative OTHER B1-B2 (conjunctive adverb after semicolon)",
+      "stem": "The supplier offered a substantial discount; _____, the purchasing manager placed a larger order.",
+      "stemFlag": null,
+      "choices": [
+        "although",
+        "despite",
+        "therefore",
+        "because"
+      ],
+      "answerIndex": 2,
+      "correctAnswerText": "therefore",
+      "before": {
+        "explanation": "Câu thứ hai là kết quả của việc giảm giá; therefore là trạng từ nối chỉ kết quả, dùng sau dấu chấm phẩy.",
+        "tip": "",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "Phương án 'although' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'therefore').",
+          "Phương án 'despite' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'therefore').",
+          "Câu thứ hai là kết quả của việc giảm giá; therefore là trạng từ nối chỉ kết quả, dùng sau dấu chấm phẩy.",
+          "Phương án 'because' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'therefore')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"transition-connectors-part6-toeic\"][0]",
+        "explanation": "'therefore' đúng: vị trí giữa dấu chấm phẩy (;) và dấu phẩy (,) yêu cầu một TRẠNG TỪ LIÊN KẾT (conjunctive adverb) để nối hai mệnh đề độc lập. Xét ngữ nghĩa, việc đặt đơn hàng lớn hơn là KẾT QUẢ của việc nhà cung cấp giảm giá mạnh nên chọn 'therefore' (= do đó/vì vậy).",
+        "answerExplanation": "'therefore' đúng: vị trí giữa dấu chấm phẩy (;) và dấu phẩy (,) yêu cầu một TRẠNG TỪ LIÊN KẾT (conjunctive adverb) để nối hai mệnh đề độc lập. Xét ngữ nghĩa, việc đặt đơn hàng lớn hơn là KẾT QUẢ của việc nhà cung cấp giảm giá mạnh nên chọn 'therefore' (= do đó/vì vậy).",
+        "choiceExplanations": [
+          "'although' là liên từ phụ thuộc chỉ sự tương phản, không đứng cô lập giữa dấu chấm phẩy và dấu phẩy kiểu '; although,' và cũng sai nghĩa nhân–quả.",
+          "'despite' là giới từ nhượng bộ, chỉ đứng trước cụm danh từ hoặc V-ing (không tách trước mệnh đề sau dấu phẩy) và sai quan hệ ý nghĩa.",
+          "'therefore' đúng: trạng từ liên kết chỉ kết quả đặt giữa ';' và ',', diễn tả việc tăng số lượng đặt hàng nhờ được giảm giá.",
+          "'because' là liên từ phụ thuộc chỉ nguyên nhân (đứng trước vế lý do), không phải trạng từ nối đứng sau dấu chấm phẩy để mở vế kết quả."
+        ],
+        "tip": "Mẫu dấu câu đặc trưng TOEIC Part 5/6: 'S + V; _____, S + V' → chọn trạng từ liên kết (therefore, however, moreover, consequently).",
+        "grammarRule": "S + V; therefore, S + V"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    },
+    {
+      "pilotNumber": 20,
+      "lessonId": "toeic-compound-prepositions-phrases",
+      "lessonTitle": "Cụm giới từ học thuật thường gặp (Compound Prepositions)",
+      "category": "OTHER",
+      "cefr": "B2",
+      "sourceField": "data/grammar/lessons.json#questions[]",
+      "questionIndex": 0,
+      "questionId": "q-cprep-1",
+      "selectionRationale": "Representative OTHER B2 (compound preposition from questions[])",
+      "stem": "_____ the director, I would like to thank our sponsors.",
+      "stemFlag": null,
+      "choices": [
+        "On behalf of",
+        "Regardless of",
+        "Prior to",
+        "Instead of"
+      ],
+      "answerIndex": 0,
+      "correctAnswerText": "On behalf of",
+      "before": {
+        "explanation": "'On behalf of' = thay mặt cho giám đốc.",
+        "tip": "Cảm ơn/phát biểu đại diện cho ai → ON BEHALF OF.",
+        "grammarRule": "",
+        "choiceExplanations": [
+          "'On behalf of' = thay mặt cho giám đốc.",
+          "Phương án 'Regardless of' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'On behalf of').",
+          "Phương án 'Prior to' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'On behalf of').",
+          "Phương án 'Instead of' chưa đáp ứng đúng cấu trúc/ngữ cảnh mà câu hỏi yêu cầu (xem giải thích đáp án đúng 'On behalf of')."
+        ]
+      },
+      "after": {
+        "storageFile": "assets/js/modules/grammar-overrides.js",
+        "overrideKey": "QUESTION_OVERRIDES_BY_LESSON[\"toeic-compound-prepositions-phrases\"][0]",
+        "explanation": "'On behalf of' đúng: cụm giới từ này nghĩa là 'thay mặt cho / đại diện cho' ai đó, rất khớp với ngữ cảnh phát biểu cảm ơn nhà tài trợ thay mặt giám đốc ('On behalf of the director, I would like to thank our sponsors.'). Các cụm còn lại đều hợp ngữ pháp trước cụm danh từ nhưng sai logic giao tiếp.",
+        "answerExplanation": "'On behalf of' đúng: cụm giới từ này nghĩa là 'thay mặt cho / đại diện cho' ai đó, rất khớp với ngữ cảnh phát biểu cảm ơn nhà tài trợ thay mặt giám đốc ('On behalf of the director, I would like to thank our sponsors.'). Các cụm còn lại đều hợp ngữ pháp trước cụm danh từ nhưng sai logic giao tiếp.",
+        "choiceExplanations": [
+          "'On behalf of' đúng: nghĩa là 'thay mặt cho / đại diện cho' giám đốc để cảm ơn các nhà tài trợ.",
+          "'Regardless of' nghĩa là 'bất kể / không màng đến', dùng được trước danh từ trong ngữ cảnh khác nhưng sai nghĩa khi cảm ơn thay mặt lãnh đạo.",
+          "'Prior to' nghĩa là 'trước khi' (chỉ mốc thời gian hoặc sự kiện), không hợp nghĩa khi đặt trước danh từ chỉ người 'the director'.",
+          "'Instead of' nghĩa là 'thay vì', hàm ý loại bỏ đối tượng kia chứ không phải đại diện phát biểu cho họ."
+        ],
+        "tip": "Khi phát biểu, ký nhận hoặc cảm ơn đại diện cho cá nhân/tổ chức khác, ưu tiên 'On behalf of + người/tổ chức'.",
+        "grammarRule": "On behalf of + Noun (thay mặt cho)"
+      },
+      "verification": {
+        "hardcodedAbcdInProse": false,
+        "genericFallbackRemaining": false,
+        "permutationsTested": 24,
+        "shuffleMappingPass": true
+      },
+      "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
+    }
+  ]
+}

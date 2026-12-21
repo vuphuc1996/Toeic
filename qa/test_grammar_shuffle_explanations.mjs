@@ -21,6 +21,43 @@ function stripTags(html) {
   return String(html || '').replace(/<[^>]+>/g, ' ').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
 }
 
+function allPerms(arr) {
+  if (arr.length <= 1) return [arr];
+  const out = [];
+  for (let i = 0; i < arr.length; i++) {
+    const rest = arr.slice(0, i).concat(arr.slice(i + 1));
+    for (const p of allPerms(rest)) out.push([arr[i], ...p]);
+  }
+  return out;
+}
+
+const PILOT_20 = [
+  ['verb-patterns-toeic', 2],
+  ['toeic-wish-would-rather-it-is-time', 1],
+  ['toeic-perfect-participle-having-v3', 3],
+  ['parts-of-speech', 0],
+  ['nouns-countability', 0],
+  ['participial-adjectives-toeic', 0],
+  ['subject-verb-agreement', 0],
+  ['passive-voice', 0],
+  ['prepositions-place', 0],
+  ['dependent-prepositions-business-toeic', 0],
+  ['prepositions-time-deadlines-toeic', 0],
+  ['conditionals', 0],
+  ['reduced-relative-participial-clauses-toeic', 0],
+  ['parallel-structure-toeic', 0],
+  ['batch025-inversion-negative-adverbials-toeic', 0],
+  ['perfect-tense-sequence-toeic', 0],
+  ['toeic-future-perfect-continuous', 0],
+  ['conjunctions', 0],
+  ['transition-connectors-part6-toeic', 0],
+  ['toeic-compound-prepositions-phrases', 0]
+];
+
+const GENERIC_FALLBACK_RE = /chưa đáp ứng đúng cấu trúc\/ngữ cảnh mà câu hỏi yêu cầu/;
+const HARDCODED_LETTER_RE = /(?:^|[\s(,;])([A-D](?:\/[A-D])+|(?:Đáp án|đáp án|Phương án|phương án|Lựa chọn|lựa chọn)\s+[A-D]|[A-D][\.:])(?=$|[\s).,;:])/u;
+const VI_DIACRITIC_RE = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđĐ]/;
+
 function main() {
   const rawLessons = JSON.parse(fs.readFileSync('data/grammar/lessons.json', 'utf8')).lessons;
   const lessons = applyGrammarRuntimeOverrides(rawLessons);
@@ -126,11 +163,106 @@ function main() {
   assert(corrDet.includes('(cả A và B)'), `Vietnamese parenthesized formula corrupted: ${corrDet}`);
   assert(corrDet.includes('A/B/D sai'), `Remaining slash options not remapped properly: ${corrDet}`);
 
+  // 6. GRAM-002 Phase 2 Pilot (20 questions): exhaustive 4! = 24 permutations, zero generic fallback,
+  // zero hardcoded A/B/C/D letter drift, unique Vietnamese rationales, and key/stem/choice preservation.
+  const rawById = new Map(rawLessons.map(l => [l.id, l]));
+  const resById = new Map(lessons.map(l => [l.id, l]));
+  const all24 = allPerms([0, 1, 2, 3]);
+  assert.equal(all24.length, 24, 'Expected 24 permutations for 4 choices');
+  let pilotChecks = 0;
+
+  for (const [lessonId, qi] of PILOT_20) {
+    const rawL = rawById.get(lessonId);
+    const resL = resById.get(lessonId);
+    assert(rawL && resL, `Missing pilot lesson: ${lessonId}`);
+    const q = getResolvedGrammarQuestions(resL)[qi];
+    assert(q, `Missing pilot question: ${lessonId}:${qi}`);
+
+    // Verify answerIndex, choices, and stem match raw source (exercises[] for restored cloned lessons, questions[] otherwise).
+    const rawUseEx = Boolean(rawL.exercises?.length) && Array.isArray(rawL.questions) && rawL.questions.some(rq =>
+      ['quarterly sales report', 'All travel reimbursement', 'heavy traffic', 'updated manual', 'reached a final', 'three new hubs', 'Tokyo office']
+        .some(sig => String(rq.question || '').includes(sig))
+    );
+    const rawQ = (rawUseEx ? rawL.exercises : rawL.questions)[qi];
+    assert(rawQ, `Missing raw pilot source question: ${lessonId}:${qi}`);
+    assert.equal(q.answerIndex, rawQ.answerIndex, `answerIndex drifted for ${lessonId}:${qi}`);
+    assert.deepEqual(q.choices, rawQ.choices, `choices drifted for ${lessonId}:${qi}`);
+    assert.equal(q.question || q.stem || '', rawQ.question || rawQ.stem || '', `stem drifted for ${lessonId}:${qi}`);
+
+    // Verify rich Vietnamese explanation & unique choiceExplanations with no generic fallback / no hardcoded letters.
+    const expText = String(q.explanation || '').trim();
+    const ansExpText = String(q.answerExplanation || '').trim();
+    assert(expText.length >= 60, `Short explanation for ${lessonId}:${qi}`);
+    assert.equal(expText, ansExpText, `explanation !== answerExplanation for ${lessonId}:${qi}`);
+    assert(VI_DIACRITIC_RE.test(expText), `Non-Vietnamese explanation for ${lessonId}:${qi}`);
+    assert(!GENERIC_FALLBACK_RE.test(expText), `Generic fallback in explanation for ${lessonId}:${qi}`);
+    assert(!HARDCODED_LETTER_RE.test(expText), `Hardcoded A/B/C/D in explanation for ${lessonId}:${qi}: ${expText}`);
+    assert(String(q.tip || '').trim().length >= 15, `Missing/short tip for ${lessonId}:${qi}`);
+    assert(String(q.grammarRule || '').trim().length >= 5, `Missing/short grammarRule for ${lessonId}:${qi}`);
+
+    assert(Array.isArray(q.choiceExplanations) && q.choiceExplanations.length === 4, `Expected 4 choiceExplanations for ${lessonId}:${qi}`);
+    const seenCE = new Set();
+    for (let oi = 0; oi < 4; oi++) {
+      const ce = String(q.choiceExplanations[oi] || '').trim();
+      assert(ce.length >= 25, `Short choiceExplanation[${oi}] for ${lessonId}:${qi}`);
+      assert(!GENERIC_FALLBACK_RE.test(ce), `Generic fallback in choiceExplanation[${oi}] for ${lessonId}:${qi}`);
+      assert(!HARDCODED_LETTER_RE.test(ce), `Hardcoded A/B/C/D in choiceExplanation[${oi}] for ${lessonId}:${qi}: ${ce}`);
+      assert(VI_DIACRITIC_RE.test(ce), `Non-Vietnamese choiceExplanation[${oi}] for ${lessonId}:${qi}`);
+      assert(!seenCE.has(ce), `Duplicate choiceExplanation[${oi}] for ${lessonId}:${qi}`);
+      seenCE.add(ce);
+    }
+
+    // Verify all 24 permutations map every original choice's explanation to its exact displayed letter.
+    for (const perm of all24) {
+      pilotChecks++;
+      const html = formatExplanationHtml(q, {
+        perm,
+        userChoice: perm[0],
+        includeTip: true,
+        dedupeLetterLines: true
+      });
+      const lines = [...html.matchAll(/<div class="exp-line[^"]*">([\s\S]*?)<\/div>/g)].map(m => stripTags(m[1]));
+      assert.equal(lines.length, 4, `Expected 4 exp-lines for ${lessonId}:${qi} perm=${perm.join(',')}`);
+      for (let di = 0; di < 4; di++) {
+        const oi = perm[di];
+        const dispLtr = 'ABCD'[di];
+        const line = lines[di];
+        assert(line.startsWith(`${dispLtr}.`), `Displayed letter mismatch for ${lessonId}:${qi} perm=${perm} di=${di}: ${line}`);
+        assert(line.includes(q.choiceExplanations[oi]), `Mapped explanation mismatch for ${lessonId}:${qi} perm=${perm} oi=${oi} di=${di}`);
+        if (oi === q.answerIndex) {
+          assert(line.includes('✓ Đáp án đúng'), `Missing correct badge on ${dispLtr} for ${lessonId}:${qi}`);
+        } else {
+          assert(!line.includes('✓ Đáp án đúng'), `Unexpected correct badge on wrong choice ${dispLtr} for ${lessonId}:${qi}`);
+        }
+      }
+    }
+  }
+
+  // 7. Verify backward compatibility: total remaining generic fallback questions across all 154 lessons equals 503 (523 - 20).
+  let fallbackCount = 0;
+  for (const l of lessons) {
+    for (const q of getResolvedGrammarQuestions(l)) {
+      if (Array.isArray(q.choiceExplanations) && q.choiceExplanations.some(c => GENERIC_FALLBACK_RE.test(String(c || '')))) {
+        fallbackCount++;
+      }
+    }
+  }
+  assert.equal(fallbackCount, 503, `Expected 503 remaining generic fallback questions after 20-item pilot, got ${fallbackCount}`);
+
+  // 8. Static check: pre-answer explanation hiding remains guarded by answered && hasExp in content.js.
+  const contentJs = fs.readFileSync('assets/js/modules/content.js', 'utf8');
+  assert(/const expBlockHtml=\(answered&&hasExp\)/.test(contentJs), 'content.js missing answered&&hasExp guard on expBlockHtml');
+  assert(/\$\{answered&&hasExp\?`[^`]*data-gram-exp=/.test(contentJs), 'content.js missing answered&&hasExp guard on data-gram-exp container');
+
   assert.equal(failures.length, 0, `Grammar shuffle explanation failures (${failures.length}): ${JSON.stringify(failures.slice(0, 5), null, 2)}`);
   console.log('GRAMMAR_SHUFFLE_EXPLANATIONS_PASS', JSON.stringify({
     lessons: lessons.length,
     totalQuestions,
     totalChecks,
+    pilotQuestions: PILOT_20.length,
+    pilotPermutationChecks: pilotChecks,
+    remainingFallbackQuestions: fallbackCount,
+    preAnswerHidingGuard: 'PASS',
     failures: failures.length,
     slashTest: 'PASS',
     correlativeQuoteTest: 'PASS'

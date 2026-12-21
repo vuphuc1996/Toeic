@@ -1,20 +1,69 @@
-# LỘ TRÌNH PHÁT TRIỂN DỮ LIỆU ƯU TIÊN CHẤT LƯỢNG (DATA DEVELOPMENT ROADMAP — ĐÃ HIỆU ĐÍNH)
+# DATA DEVELOPMENT ROADMAP (`DATA-001` .. `DATA-004` — Planning Only)
 
-**Nguyên tắc cốt lõi:** Ngưng mở rộng số lượng máy móc; ưu tiên làm sạch, sửa lỗi hiển thị, chuẩn hóa trạng thái biên tập (`editorialStatus`), chuẩn hóa phân loại và nâng chiều sâu học thuật cho kho dữ liệu hiện có trước khi bổ sung nội dung mới.
+- **Date:** `2026-12-21T04:55:00+00:00`
+- **Scope:** **ROADMAP ONLY** — Zero edits were applied to `data/vocabulary/**`, `data/listening/**`, `data/readings/**`, `data/practice/**`, `data/learning-path/**`, or `assets/listening/**` in Phase 2.
+- **Evidence Baseline:** `docs/reports/DATA_BACKLOG_REVIEW.json` (Phase 1 read-only audit, preserved untouched).
 
 ---
 
-## 10 Hạng mục ưu tiên (Xếp hạng theo tác động thực tế tới người học — Đã cập nhật trạng thái `22a21ce`)
+## Prioritization Matrix
 
-| Thứ tự | Hạng mục | Tác động | Khối lượng mục tiêu | Tiêu chí nghiệm thu (Definition of Done) |
-| :---: | :--- | :---: | :--- | :--- |
-| **1** | **Thay thế 351 câu Ngữ pháp trùng lặp & chuẩn hóa schema 49 bài Nhóm 8** | **P0** | `70` bài Groups 1–7 (`350` câu) + `1` câu `by/until` + `49` bài (`prompt` → `question` + `q.id`) | *(Lỗi trắng câu hỏi UI đã vá ở `22a21ce`)*. Còn phải: thay 351 câu theo `DATA_DUPLICATE_REPORT.md`; mở hiển thị đủ Q4–Q5 (`308` câu) + `q.explanation`; gán `editorialStatus` cho `154` bài. |
-| **2** | **Nâng cấp UX `#/writing` & `#/speaking` với học liệu sẵn có trong JSON** | **P1** | `140` đề Writing + `17` bộ Speaking | *(Nhãn `x.type` & wrap-chips đã vá ở `22a21ce`)*. Còn phải: thay 143 chip dài bằng bộ chọn gọn theo `task`, bổ sung `<details>` xem `outline` / `keyVocabulary` / `modelEssay`; `#/speaking` tách rõ IELTS vs TOEIC và hiện `sampleAnswer` / `usefulPhrases`. |
-| **3** | **Tối ưu Nghe hiểu Part 2 (`111/145` `answerIndex=0`) & giải pháp runtime permutation** | **P1** | `145` bài Part 2 + `shared.js:454`, `content.js:249`, `learn.js:318` | **Cần làm cho Part 2 (vì UI chưa shuffle Part 2):** bật hoán vị lựa chọn an toàn đồng bộ audio playback/session/history ở runtime hoặc cân bằng phân bố `answerIndex` ở bước biên tập dữ liệu. *(Lưu ý: Reading `lr-*` & Part 5 đã shuffle ở runtime nên không tự ý sửa `answerIndex` thô).* |
-| **4** | **Chuẩn hóa tiêu đề, gán `editorialStatus` cho nhóm `unclassified` & disambiguate Part 7** | **P1** | `part1-photocopier`, `part1-reception-plant`, **`28` Reading + `243` Listening thiếu status (`unclassified`)**, `2` bài `Junior Supply Chain Analyst`, `6` bài `"Part 7"` | Kiểm định thực chất trước khi gán `approved`/`verified` cho `28` Reading & `243` Listening (không auto-approve); sửa 2 tiêu đề Part 1; tách tên `GreenLeaf Foods` vs `Vanguard Logistics` và đặt tên 6 bài Part 7 reserve. |
-| **5** | **Làm sạch & kiểm duyệt độc lập gói Reserve (Listening 94 + Reading 22)** | **P1** | `94` Listening + `22` Reading + ảnh `part1-supermarket-shelf.jpg` | Thay ảnh `part1-supermarket-shelf.jpg` (lỗi `"Vegetsbles"`), hợp nhất trùng `batch025-part2-*-v2`, kiểm duyệt chéo trước khi mở khóa khỏi `reserve-pending-independent-review`. |
-| **6** | **Bổ sung UK IPA phân biệt & liên kết chéo cho `academic-vocab-c1-c2.json` (`720` từ)** | **P2** | `720` từ học thuật C1–C2 *(Đã đính chính: `720/720` đã có `definition_en` tiếng Anh thật)* | **Không** viết lại `definition_en` và **không** xóa `407` từ trùng headword với A–Z (`0` exact duplicate); bổ sung UK IPA thực khi khác US và liên kết tham chiếu chéo giữa hai tab. |
-| **7** | **Mở rộng UK IPA & Synonyms/Antonyms/Collocations cho Từ điển A–Z** | **P2** | `1.903` thiếu UK, `481` UK=US, **`1.978/2.384` từ còn thiếu cả `synonyms`/`antonyms` trong `senses[]`** *(405 từ đã có syn, 210 đã có ant)* | Ưu tiên nhóm từ lõi A1–B2 (~`800–1.000` từ): bổ sung UK IPA phân biệt, điền thêm `synonyms`/`antonyms` vào `senses[]` cho nhóm `1.978` từ còn thiếu, bổ sung `collocations` cho `981` từ còn trống. |
-| **8** | **Hợp nhất biến thể từ vựng trùng (`per diem`, `non-compliance`) & kiểm định Related Terms** | **P2** | `per-diem-n`/`perdiem-n`, `non-compliance*`/`noncompliance*`, `2.422` Related Terms | Gộp thành 1 ID chuẩn cho `per diem` (giữ bí danh/chuyển hướng progress), thống nhất CEFR cặp có/không gạch nối, và bổ sung thẻ chi tiết + liên kết A–Z cho `related-terms.json`. |
-| **9** | **Chuẩn hóa Topic Taxonomy & gia cố trạng thái `DATA_STATS` trên `#/data`** | **P2** | `~90` nhãn Reading + `~130` Listening + `screens.js` `DATA_STATS` | Quy Reading/Listening về `32` mã `categories.json`; nâng cấp `DATA_STATS` theo từng nguồn (`idle`/`loading`/`ok`/`error`) để không hiện fallback giả nếu fetch lỗi từng phần. |
-| **10** | **Kích hoạt hoặc dọn dẹp hệ Foundation Maps (`learning-path/`) & Mock Part 5** | **P3** | `8` tệp `learning-path` + `ielts-bridge.json` + `5` cặp Part 5 gần trùng | Quyết định tích hợp `alphabet-sounds` / `foundation-*` hoặc archive; xử lý `5` cặp gần trùng Part 5 (`p5-sc-533/671`, `p5-sc-185/new-571`, `p5-sc-216/766`, `p5-sc-400/new-160`, `p5-sc-480/705`) và gán `mockEligible` rõ ràng. |
+| Priority | Backlog Item | Scope | Key Dependency | Effort | Risk |
+| :---: | :--- | :--- | :--- | :---: | :---: |
+| **1 (P2)** | `DATA-001` | `3` normalized duplicate vocab headwords + `39` unverified rhotic/US-vowel `uk === us` words | `DEC-005` + IndexedDB alias map + authoritative dictionary check | Small–Medium | Medium (SRS ID continuity) |
+| **2 (P2)** | `DATA-003` (Audio Decision) | `0` real audio files for `243` active Listening items (`12` Part 1 photos only) | `DEC-006` (TTS-only disclosure vs licensed audio) | Decision: Low / Production: High | Medium (offline size & licensing) |
+| **3 (P3)** | `DATA-003` (Reserve Pool) | `94` Listening reserve + `22` Reading reserve (`13` archived Part 5 stay excluded) | Independent ESL editorial review | Medium | Low (currently filtered out) |
+| **4 (P3)** | `DATA-002` (High-Value Subset) | `1,830` missing UK IPA, `1,725` missing vocab `tips`, `7` single-POS `idSuffixMismatch`, `2,443/4,003` Part 5 missing tips | British dictionary verification + `DEC-005` (only if renaming the 7 IDs) | Large (incremental) | Low (additive metadata) / Medium (ID rename) |
+| **5 (P3)** | `DATA-004` | `39` historical `batch-*.json` snapshots (`0` missing words from `A–Z.json`) + `5` unlinked `learning-path/*.json` files | `DEC-004` (UI & rubric decision) | Small (`foundation-reading-extended`) / Medium (objective maps) | Low (unused at runtime today) |
+
+---
+
+## Detailed Plan by Backlog Group
+
+### 1. `DATA-001` — Duplicate Headwords & UK/US IPA Accuracy (Priority 1)
+- **Items:**
+  - `3` duplicate pairs: `non-compliance-n`/`noncompliance-n`, `non-compliant-adj`/`noncompliant-adj`, `per-diem-n`/`perdiem-n`.
+  - `39` unverified rhotic/US-vowel entries among `441` `uk === us` words (`46` heuristic, `27` strict coda-`r`, `7` prior spot-checked).
+- **Benefits:** Eliminates duplicate Flashcard/Dictionary rows and removes American rhotic bleed from British IPA transcriptions.
+- **Risks:** Deleting/merging vocab IDs without migration **orphans learner SRS history** in IndexedDB; blind regex conversion of IPA introduces transcription errors.
+- **Dependencies:** `DEC-005` sign-off; one-time IndexedDB progress alias/merge migration; manual lookup in Cambridge/Oxford/Merriam-Webster; coordinated `manifest.json` + SHA-256 baseline update.
+- **Acceptance Criteria:**
+  - Canonical ID chosen per pair with automated test verifying old-ID SRS progress migrates cleanly (no lost reps/lapses/ease).
+  - Each of the `39` UK IPA entries cites an authoritative British dictionary source (never US IPA copied).
+  - Zero duplicate normalized headwords remain in `A–Z.json` and full QA passes.
+
+### 2. `DATA-002` — Missing UK IPA, Tips, Single-POS Suffixes & Part 5 Tips (Priority 4)
+- **Items:**
+  - `1,830` / `2,454` missing `phonetic.uk` (`0` missing `phonetic.us`).
+  - `1,725` / `2,454` missing vocab `tips`.
+  - `7` genuine single-POS `idSuffixMismatch` (`biodegradable-n`, `enroll-n`, `nevertheless-adj`, `protective-n`, `recycle-n`, `renewable-n`, `sanitize-n`); keep the `195` shorthand/compound/multi-POS suffixes untouched.
+  - `2,443` / `4,003` Part 5 missing tips (`2,441` `approved`, `2` `archived-duplicate`).
+- **Benefits:** Completes BrE/AmE comparison across Dictionary/Flashcards and adds exam-shortcut tips where genuinely helpful.
+- **Risks:** Mass auto-generated tips add pedagogical noise; renaming the `7` IDs breaks IndexedDB progress keys if done without an alias map.
+- **Dependencies:** Verified BrE IPA sources; editorial guidelines forbidding filler tips; `DEC-005` alias map if IDs are ever normalized.
+- **Acceptance Criteria:**
+  - Incremental batches (e.g., top-500 TOEIC frequency words first) with human editorial sign-off.
+  - Zero US IPA copied into `phonetic.uk`; zero generic template tips.
+  - The `7` mismatched IDs remain unchanged unless paired with a tested migration map.
+
+### 3. `DATA-003` — Listening Audio Strategy & Reserve Content Review (Priority 2–3)
+- **Items:**
+  - Listening `337` total (`243` active, `94` reserve, `0` real audio files; `12` `.jpg` + `ATTRIBUTION.csv`).
+  - Reading `162` total (`127` usable after filtering `13` archived + `22` reserve).
+- **Benefits:** Honest learner expectations around TTS vs native audio; potential `+94` Listening & `+22` Reading pool expansion after independent review.
+- **Risks:** Real MP3/M4A assets significantly increase offline CacheStorage/repo size and carry licensing obligations; promoting reserve items prematurely degrades exam fidelity.
+- **Dependencies:** `DEC-006` (audio budget, licensing, hosting/CDN vs local assets, offline cache budget); independent ESL reviewer for reserve items.
+- **Acceptance Criteria:**
+  - Written product decision recorded in `DEC-006` (either clear TTS-only UX disclosure or phased Part 1/2 real audio pilot with attribution & offline budget test).
+  - Reserve items promoted only one batch at a time with recorded reviewer sign-off; all `13` archived Reading Part 5 items remain excluded.
+
+### 4. `DATA-004` — Historical Batches & Unlinked Learning-Path Files (Priority 5)
+- **Items:**
+  - `39` `data/vocabulary/batch-*.json` files (`39/39` in `manifest.json`, `0/39` runtime JS, `0` missing words from `A–Z.json`; `batch-027.json` absent).
+  - `5` unlinked `data/learning-path/*.json` files (`foundation-reading-extended.json` `13` passages + `objective-criterion-map.json` `1,163` mappings, `objective-outcomes.json` `11`, `objective-resource-map.json` `11`, `placement-objective-map.json` `20`).
+- **Benefits:** Cleaner repository hygiene and optional PRE-A1 Reading expansion / objective-driven diagnostic study plans.
+- **Risks:** Deleting `batch-*.json` loses historical provenance; wiring objective maps prematurely adds unvalidated UI complexity.
+- **Dependencies:** `DEC-004` product decision on `foundation-reading-extended.json` exposure and diagnostic rubric UX; coordinated `manifest.json` update if any historical batch is moved.
+- **Acceptance Criteria:**
+  - Explicit keep-as-provenance vs archive-outside-manifest decision for the `39` batch files (`0` vocabulary loss verified).
+  - If `foundation-reading-extended.json` is wired into PRE-A1, add automated load/render/session tests and offline cache test coverage.

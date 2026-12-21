@@ -1560,6 +1560,18 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
   },
 
   'toeic-compound-prepositions-phrases': {
+    0: {
+      explanation: "'On behalf of' đúng: cụm giới từ này nghĩa là 'thay mặt cho / đại diện cho' ai đó, rất khớp với ngữ cảnh phát biểu cảm ơn nhà tài trợ thay mặt giám đốc ('On behalf of the director, I would like to thank our sponsors.'). Các cụm còn lại đều hợp ngữ pháp trước cụm danh từ nhưng sai logic giao tiếp.",
+      answerExplanation: "'On behalf of' đúng: cụm giới từ này nghĩa là 'thay mặt cho / đại diện cho' ai đó, rất khớp với ngữ cảnh phát biểu cảm ơn nhà tài trợ thay mặt giám đốc ('On behalf of the director, I would like to thank our sponsors.'). Các cụm còn lại đều hợp ngữ pháp trước cụm danh từ nhưng sai logic giao tiếp.",
+      choiceExplanations: [
+        "'On behalf of' đúng: nghĩa là 'thay mặt cho / đại diện cho' giám đốc để cảm ơn các nhà tài trợ.",
+        "'Regardless of' nghĩa là 'bất kể / không màng đến', dùng được trước danh từ trong ngữ cảnh khác nhưng sai nghĩa khi cảm ơn thay mặt lãnh đạo.",
+        "'Prior to' nghĩa là 'trước khi' (chỉ mốc thời gian hoặc sự kiện), không hợp nghĩa khi đặt trước danh từ chỉ người 'the director'.",
+        "'Instead of' nghĩa là 'thay vì', hàm ý loại bỏ đối tượng kia chứ không phải đại diện phát biểu cho họ."
+      ],
+      tip: "Khi phát biểu, ký nhận hoặc cảm ơn đại diện cho cá nhân/tổ chức khác, ưu tiên 'On behalf of + người/tổ chức'.",
+      grammarRule: 'On behalf of + Noun (thay mặt cho)'
+    },
     3: {
       explanation: "A. 'prior to' đúng: nghĩa là 'trước (= before)', hợp nghĩa xác nhận tham dự trước trưa thứ Sáu. B. 'on behalf of' = thay mặt cho. C. 'in addition to' = ngoài ra. D. 'in spite of' = mặc dù.",
       choiceExplanations: [
@@ -1908,6 +1920,18 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       tip: 'Having + V3/ed, S + V2/ed (Sau khi đã làm xong việc 1 thì làm việc 2).',
       grammarRule: 'Having + V3/ed'
     },
+    3: {
+      explanation: "'informed' đúng: cấu trúc phân từ hoàn thành ở thể BỊ ĐỘNG 'Having been + V3/ed' nhấn mạnh hành động đã được thực hiện trước mệnh đề chính ('Having been informed of the price hike' = Sau khi đã được thông báo về việc tăng giá). Chủ ngữ 'buyers' là người tiếp nhận thông tin nên cần quá khứ phân từ bị động, không dùng dạng chủ động.",
+      answerExplanation: "'informed' đúng: cấu trúc phân từ hoàn thành ở thể BỊ ĐỘNG 'Having been + V3/ed' nhấn mạnh hành động đã được thực hiện trước mệnh đề chính ('Having been informed of the price hike' = Sau khi đã được thông báo về việc tăng giá). Chủ ngữ 'buyers' là người tiếp nhận thông tin nên cần quá khứ phân từ bị động, không dùng dạng chủ động.",
+      choiceExplanations: [
+        "'informed' đúng: quá khứ phân từ (V3/ed) hoàn chỉnh mẫu bị động 'Having been + V3/ed', diễn tả người mua đã được thông báo trước khi đặt hàng sớm.",
+        "'inform' là động từ nguyên mẫu không 'to' (V0), không thể đứng sau 'Having been'.",
+        "'informing' là hiện tại phân từ (V-ing); nếu dùng 'Having been informing' sẽ thành phân từ hoàn thành tiếp diễn chủ động và phải có tân ngữ người ngay sau, không hợp với 'of the price hike'.",
+        "'to inform' là động từ nguyên mẫu có 'to' (to-infinitive), không dùng sau cụm 'Having been' trong mệnh đề phân từ."
+      ],
+      tip: "Phân biệt nhanh: 'Having + V3/ed' (chủ động: đã làm gì) với 'Having been + V3/ed' (bị động: đã được/bị làm gì).",
+      grammarRule: 'Having been + V3/ed (phân từ hoàn thành bị động)'
+    },
     4: {
       explanation: "A. 'updated' đúng: sau 'Having' cần phân từ quá khứ V3/ed ('Having updated the software' = Sau khi đã cập nhật phần mềm). B/C/D sai cấu trúc 'Having + V3'.",
       choiceExplanations: [
@@ -2085,6 +2109,18 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       ],
       tip: 'Nhóm động từ + V-ing hay gặp: avoid, enjoy, finish, consider, postpone, suggest.',
       grammarRule: 'avoid + V-ing'
+    },
+    2: {
+      explanation: "'to complete' đúng: động từ 'ask' khi mang nghĩa yêu cầu/nhờ ai làm gì tuân theo mẫu 'ask + tân ngữ chỉ người + to-infinitive' ('asked all staff to complete the updated form'). Ba dạng động từ còn lại đều sai cấu trúc theo sau 'ask + tân ngữ'.",
+      answerExplanation: "'to complete' đúng: động từ 'ask' khi mang nghĩa yêu cầu/nhờ ai làm gì tuân theo mẫu 'ask + tân ngữ chỉ người + to-infinitive' ('asked all staff to complete the updated form'). Ba dạng động từ còn lại đều sai cấu trúc theo sau 'ask + tân ngữ'.",
+      choiceExplanations: [
+        "'to complete' đúng: hoàn chỉnh cấu trúc bắt buộc 'ask + O (all staff) + to V' để diễn tả yêu cầu nhân viên điền xong biểu mẫu.",
+        "'complete' (V0 không 'to') sai sau 'ask + tân ngữ'; chỉ một số động từ sai khiến như 'make/let/have' mới đi với V0.",
+        "'completing' (V-ing) không dùng trực tiếp sau 'ask + tân ngữ' trong tiếng Anh chuẩn (dạng này hợp với 'keep/prevent... from').",
+        "'completed' (V2/V3) không diễn tả hành động yêu cầu chưa hoàn tất; chỉ dùng V3/ed khi làm tính từ bổ nghĩa cho danh từ (vd. 'the completed form')."
+      ],
+      tip: "Nhóm động từ nhờ/yêu cầu thông dụng trong TOEIC (ask, tell, advise, remind, invite, require) + tân ngữ chỉ người + to V.",
+      grammarRule: 'ask + Object + to-infinitive'
     }
   },
 
@@ -2205,6 +2241,263 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       ],
       tip: 'Sau chỗ trống là cụm danh từ / V-ing → chọn Despite / In spite of; là S + V → chọn Although / Even though.',
       grammarRule: 'Despite + Noun Phrase'
+    }
+  },
+
+  // --- GRAM-002 Phase 2 Pilot (17 additional representative items) ---
+
+  'toeic-wish-would-rather-it-is-time': {
+    1: {
+      explanation: "'called' đúng: cấu trúc 'would rather + chủ ngữ thứ 2 + V2/ed' (thức giả định) dùng để bày tỏ mong muốn ai đó làm gì ở hiện tại hoặc tương lai ('I would rather you called the client before noon'). Vì có chủ ngữ mới 'you' nên phải lùi động từ về quá khứ giả định, không dùng nguyên mẫu hay phân từ.",
+      answerExplanation: "'called' đúng: cấu trúc 'would rather + chủ ngữ thứ 2 + V2/ed' (thức giả định) dùng để bày tỏ mong muốn ai đó làm gì ở hiện tại hoặc tương lai ('I would rather you called the client before noon'). Vì có chủ ngữ mới 'you' nên phải lùi động từ về quá khứ giả định, không dùng nguyên mẫu hay phân từ.",
+      choiceExplanations: [
+        "'called' đúng: dạng quá khứ đơn giả định (V2/ed) trong mẫu 'would rather + S2 + V2/ed', diễn tả mong muốn ở hiện tại/tương lai.",
+        "'call' (V0) chỉ đúng khi không có chủ ngữ thứ 2 ('I would rather call the client'); ở đây có 'you' nên phải lùi thì.",
+        "'calling' (V-ing) không đứng làm động từ chia sau chủ ngữ 'you' trong mệnh đề giả định.",
+        "'to call' (to-infinitive) không thể đóng vai trò động từ chính sau chủ ngữ 'you' (dù 'prefer someone to call' thì dùng 'to V')."
+      ],
+      tip: "Nhìn ngay sau 'would rather': cùng chủ ngữ → V0; có chủ ngữ thứ 2 → V2/ed (nói về hiện tại/tương lai) hoặc had + V3 (nói về quá khứ).",
+      grammarRule: 'would rather + S2 + V2/ed'
+    }
+  },
+
+  'parts-of-speech': {
+    0: {
+      explanation: "'accurately' đúng: câu đã đủ cấu trúc bị động 'The report was completed', nên chỗ trống cuối mệnh đề cần một TRẠNG TỪ để bổ nghĩa cho động từ 'completed' (hoàn thành một cách chính xác). Các lựa chọn còn lại là danh từ hoặc tính từ nên không đảm nhiệm được chức năng bổ nghĩa cho động từ thường.",
+      answerExplanation: "'accurately' đúng: câu đã đủ cấu trúc bị động 'The report was completed', nên chỗ trống cuối mệnh đề cần một TRẠNG TỪ để bổ nghĩa cho động từ 'completed' (hoàn thành một cách chính xác). Các lựa chọn còn lại là danh từ hoặc tính từ nên không đảm nhiệm được chức năng bổ nghĩa cho động từ thường.",
+      choiceExplanations: [
+        "'accuracy' là danh từ (sự chính xác), chỉ làm chủ ngữ hoặc tân ngữ (vd. 'check the accuracy'), không bổ nghĩa trực tiếp cho 'was completed'.",
+        "'accurate' là tính từ (chính xác), dùng để bổ nghĩa cho danh từ hoặc đứng sau linking verb (vd. 'an accurate report'), không bổ nghĩa cho động từ bị động 'was completed'.",
+        "'accurately' đúng: trạng từ đuôi '-ly' bổ nghĩa trực tiếp cho động từ hành động 'completed' để diễn tả cách thức thực hiện.",
+        "'accurateness' là danh từ ít dùng (sự chuẩn xác), tương tự 'accuracy' nên không thể đứng sau động từ hoàn chỉnh để chỉ cách thức."
+      ],
+      tip: "Sau cấu trúc bị động đầy đủ (S + be + V3/ed) không còn thiếu danh từ/tính từ → ưu tiên chọn trạng từ (-ly) bổ nghĩa cho động từ.",
+      grammarRule: 'S + be + V3/ed + Adverb'
+    }
+  },
+
+  'nouns-countability': {
+    0: {
+      explanation: "'paper' đúng: trong ngữ cảnh máy in hết giấy in, 'paper' là danh từ không đếm được và đứng sau từ chỉ lượng 'much' (dùng cho danh từ không đếm được trong câu phủ định/nghi vấn). Những dạng số nhiều, có mạo từ 'a' hoặc đi kèm 'many' đều sai quy tắc lượng từ với 'paper' = chất liệu giấy.",
+      answerExplanation: "'paper' đúng: trong ngữ cảnh máy in hết giấy in, 'paper' là danh từ không đếm được và đứng sau từ chỉ lượng 'much' (dùng cho danh từ không đếm được trong câu phủ định/nghi vấn). Những dạng số nhiều, có mạo từ 'a' hoặc đi kèm 'many' đều sai quy tắc lượng từ với 'paper' = chất liệu giấy.",
+      choiceExplanations: [
+        "'papers' (số nhiều) mang nghĩa tài liệu/giấy tờ hoặc bài báo/tờ báo; nó có thể đúng với 'many papers' trong ngữ cảnh hồ sơ, nhưng không đi sau 'much' và không chỉ giấy in.",
+        "'paper' đúng: danh từ không đếm được chỉ chất liệu giấy in, khớp cả từ chỉ lượng 'much' lẫn động từ số ít 'is'.",
+        "'a paper' là danh từ đếm được số ít (một tờ báo/một bài nghiên cứu), không thể đứng sau 'much'.",
+        "'many paper' sai kép: lặp lượng từ sau 'much' và 'many' bắt buộc phải đi với danh từ đếm được số nhiều."
+      ],
+      tip: "Gặp 'There is (not) much ___' → chọn danh từ không đếm được dạng nguyên thể không '-s' (vd. paper, information, equipment).",
+      grammarRule: 'much + Uncountable Noun'
+    }
+  },
+
+  'participial-adjectives-toeic': {
+    0: {
+      explanation: "'interesting' đúng: chỗ trống đứng sau 'was so' để miêu tả bản chất của 'The presentation' (bài thuyết trình gây hứng thú đến mức nhiều nhân viên xin bản sao). Phân từ V-ing diễn tả tính chất GÂY RA cảm xúc ở người nghe/xem, phù hợp với chủ ngữ là sự vật.",
+      answerExplanation: "'interesting' đúng: chỗ trống đứng sau 'was so' để miêu tả bản chất của 'The presentation' (bài thuyết trình gây hứng thú đến mức nhiều nhân viên xin bản sao). Phân từ V-ing diễn tả tính chất GÂY RA cảm xúc ở người nghe/xem, phù hợp với chủ ngữ là sự vật.",
+      choiceExplanations: [
+        "'interested' (V-ed) diễn tả cảm xúc của người hoặc sinh vật bị tác động ('be interested in...'), không dùng để nói một bài thuyết trình tự cảm thấy hứng thú.",
+        "'interest' là danh từ/động từ, không đứng trực tiếp sau 'was so' để tạo cấu trúc 'so + tính từ + that'.",
+        "'interestingly' là trạng từ, không làm bổ ngữ tính chất sau động từ nối 'was' ('so + adv + that' chỉ bổ nghĩa cho động từ thường).",
+        "'interesting' đúng: tính từ phân từ đuôi '-ing' mô tả đặc điểm gây thích thú của sự vật 'The presentation'."
+      ],
+      tip: "Phân biệt tính từ phân từ: V-ing = gây ra cảm xúc (thường cho vật/sự việc); V-ed = cảm nhận cảm xúc (thường cho người).",
+      grammarRule: 'be + so + Adjective (V-ing) + that'
+    }
+  },
+
+  'subject-verb-agreement': {
+    0: {
+      explanation: "'is' đúng: chủ ngữ chính của câu là danh từ số ít 'The list' (danh sách), còn cụm giới từ 'of new employees' chỉ bổ nghĩa cho danh từ chính và không quyết định số của động từ. Vì vậy cần động từ to be chia số ít ở hiện tại là 'is'.",
+      answerExplanation: "'is' đúng: chủ ngữ chính của câu là danh từ số ít 'The list' (danh sách), còn cụm giới từ 'of new employees' chỉ bổ nghĩa cho danh từ chính và không quyết định số của động từ. Vì vậy cần động từ to be chia số ít ở hiện tại là 'is'.",
+      choiceExplanations: [
+        "'are' là động từ số nhiều ở hiện tại, sai hòa hợp vì chủ ngữ thực sự là 'The list' (số ít) chứ không phải 'employees'.",
+        "'is' đúng: động từ to be số ít ở hiện tại khớp hoàn toàn với danh từ trung tâm 'The list'.",
+        "'were' là động từ số nhiều ở quá khứ, sai về số đối với chủ ngữ số ít 'The list'.",
+        "'be' là dạng nguyên mẫu không chia thì, không thể làm động từ chính khi không có trợ động từ khuyết thiếu (như will/must/can)."
+      ],
+      tip: "Khi thấy 'N1 + of + N2', hãy che phần giới từ 'of + N2' để chia động từ theo danh từ chính N1.",
+      grammarRule: 'Singular Head Noun + of + Plural N + Singular Verb'
+    }
+  },
+
+  'passive-voice': {
+    0: {
+      explanation: "'were reviewed' đúng: mệnh đề có tác nhân 'by the HR team' cho thấy chủ ngữ vật 'All applications' (số nhiều) chịu tác động nên phải dùng thể bị động, kết hợp dấu hiệu thời gian quá khứ 'last week' → quá khứ đơn bị động 'were reviewed'.",
+      answerExplanation: "'were reviewed' đúng: mệnh đề có tác nhân 'by the HR team' cho thấy chủ ngữ vật 'All applications' (số nhiều) chịu tác động nên phải dùng thể bị động, kết hợp dấu hiệu thời gian quá khứ 'last week' → quá khứ đơn bị động 'were reviewed'.",
+      choiceExplanations: [
+        "'reviewed' (V2 chủ động) sai vì 'All applications' không tự xem xét được; dạng này chỉ đúng nếu chủ ngữ là người thực hiện hành động (vd. 'The HR team reviewed...').",
+        "'were reviewed' đúng: bị động thì quá khứ đơn (were + V3/ed), hợp chủ ngữ số nhiều 'All applications', cụm 'by the HR team' và mốc 'last week'.",
+        "'are reviewing' là hiện tại tiếp diễn chủ động, vừa sai thì quá khứ ('last week') vừa sai thể chủ động/bị động.",
+        "'have review' sai ngữ pháp kép: sau 'have' phải dùng quá khứ phân từ 'reviewed' (chủ động) hoặc 'have been reviewed' (bị động), và vẫn không hợp mốc quá khứ xác định 'last week'."
+      ],
+      tip: "Phối hợp 2 bước: (1) Vật + 'by + tác nhân' → chọn bị động (be + V3/ed); (2) Thấy 'last week' → chia quá khứ (was/were).",
+      grammarRule: 'was/were + V3/ed (+ by Agent)'
+    }
+  },
+
+  'prepositions-place': {
+    0: {
+      explanation: "'at' đúng: khi chỉ vị trí cụ thể như một điểm hẹn, quầy giao dịch hoặc bàn lễ tân ('the reception desk'), tiếng Anh dùng giới từ 'at'. Các giới từ 'in', 'on' và 'into' diễn tả không gian kín, bề mặt hoặc chuyển động vào bên trong nên không chuẩn cho ý đứng chờ tại quầy.",
+      answerExplanation: "'at' đúng: khi chỉ vị trí cụ thể như một điểm hẹn, quầy giao dịch hoặc bàn lễ tân ('the reception desk'), tiếng Anh dùng giới từ 'at'. Các giới từ 'in', 'on' và 'into' diễn tả không gian kín, bề mặt hoặc chuyển động vào bên trong nên không chuẩn cho ý đứng chờ tại quầy.",
+      choiceExplanations: [
+        "'at' đúng: dùng cho một điểm/vị trí cụ thể trong tòa nhà như quầy lễ tân ('at the reception desk').",
+        "'in' dùng cho không gian bao quanh bên trong (vd. 'in the lobby', 'in the office'), không dùng với danh từ chỉ bàn/quầy đơn lẻ.",
+        "'on' dùng cho bề mặt tiếp xúc (vd. 'on the desk' nghĩa là đặt ngay trên mặt bàn), không diễn tả việc Ms. Lee đang đứng chờ bên quầy.",
+        "'into' là giới từ chỉ chuyển động đi vào trong (vd. 'walk into the room'), không hợp với động từ chỉ trạng thái tĩnh 'is waiting'."
+      ],
+      tip: "Ghi nhớ vị trí: at + điểm cụ thể (desk/door/entrance), on + bề mặt/tầng lầu (floor/table), in + không gian kín (room/building/city).",
+      grammarRule: 'at + specific point/location'
+    }
+  },
+
+  'dependent-prepositions-business-toeic': {
+    0: {
+      explanation: "'with' đúng: trong tiếng Anh thương mại, động từ 'comply' (tuân thủ) luôn đi kèm giới từ cố định 'with' trước danh từ chỉ quy định, luật lệ hoặc tiêu chuẩn ('comply with the site’s safety regulations'). Đây là cụm giới từ bắt buộc, không thể thay bằng 'to', 'at' hay 'by'.",
+      answerExplanation: "'with' đúng: trong tiếng Anh thương mại, động từ 'comply' (tuân thủ) luôn đi kèm giới từ cố định 'with' trước danh từ chỉ quy định, luật lệ hoặc tiêu chuẩn ('comply with the site’s safety regulations'). Đây là cụm giới từ bắt buộc, không thể thay bằng 'to', 'at' hay 'by'.",
+      choiceExplanations: [
+        "'with' đúng: cụm động từ cố định 'comply with + quy định/yêu cầu' (= tuân thủ theo).",
+        "'to' là giới từ của các từ đồng nghĩa khác như 'adhere to' hoặc 'conform to', không đi sau 'comply'.",
+        "'at' thường chỉ điểm/hướng (vd. 'look at', 'arrive at'), không kết hợp với 'comply'.",
+        "'by' thường đứng sau dạng bị động để nêu tác nhân hoặc trước V-ing chỉ phương tiện ('by + V-ing'), không dùng thay cho 'with' sau 'comply'."
+      ],
+      tip: "Nhóm cụm 'tuân thủ quy định' rất hay ra TOEIC: comply WITH = abide BY = adhere TO = conform TO.",
+      grammarRule: 'comply with + Noun'
+    }
+  },
+
+  'prepositions-time-deadlines-toeic': {
+    0: {
+      explanation: "'by' đúng: câu nói về hạn chót phải nộp yêu cầu hoàn chi trước hoặc muộn nhất là cuối tháng ('must be submitted by the end of the month'). Trong TOEIC, 'by' đánh dấu thời điểm hoàn tất tối đa (deadline), khác với 'until' chỉ hành động kéo dài liên tục đến mốc đó.",
+      answerExplanation: "'by' đúng: câu nói về hạn chót phải nộp yêu cầu hoàn chi trước hoặc muộn nhất là cuối tháng ('must be submitted by the end of the month'). Trong TOEIC, 'by' đánh dấu thời điểm hoàn tất tối đa (deadline), khác với 'until' chỉ hành động kéo dài liên tục đến mốc đó.",
+      choiceExplanations: [
+        "'until' nghĩa là 'cho đến tận khi' (diễn tả hành động duy trì liên tục, vd. 'stay open until 6 p.m.'), không dùng để đặt hạn chót nộp xong hồ sơ.",
+        "'by' đúng: giới từ chỉ hạn chót (muộn nhất là vào cuối tháng), đi rất chuẩn với 'must be submitted'.",
+        "'during' nghĩa là 'trong suốt (một khoảng thời gian/sự kiện)' (vd. 'during the month'), không hợp với danh từ chỉ điểm kết thúc 'the end of the month'.",
+        "'within' đi với khoảng thời gian xác định độ dài (vd. 'within 30 days', 'within two weeks'), không đứng trước mốc điểm 'the end of the month'."
+      ],
+      tip: "Hạn chót (submit, finish, confirm) + mốc thời gian → 'by'; kéo dài liên tục (remain, wait, last) + mốc thời gian → 'until'; + khoảng độ dài (3 days) → 'within'.",
+      grammarRule: 'by + deadline point'
+    }
+  },
+
+  'conditionals': {
+    0: {
+      explanation: "'submits' đúng: mệnh đề chính dùng tương lai đơn 'will process', cho biết đây là câu điều kiện loại 1 (giả định có thật ở hiện tại/tương lai). Trong mệnh đề điều kiện bắt đầu bằng 'If', tiếng Anh bắt buộc dùng thì hiện tại đơn; chủ ngữ 'the client' số ít nên chia 'submits'.",
+      answerExplanation: "'submits' đúng: mệnh đề chính dùng tương lai đơn 'will process', cho biết đây là câu điều kiện loại 1 (giả định có thật ở hiện tại/tương lai). Trong mệnh đề điều kiện bắt đầu bằng 'If', tiếng Anh bắt buộc dùng thì hiện tại đơn; chủ ngữ 'the client' số ít nên chia 'submits'.",
+      choiceExplanations: [
+        "'will submit' sai trong mệnh đề điều kiện chuẩn vì không lặp lại 'will' sau 'If' ở điều kiện loại 1 (trừ trường hợp đặc biệt nhấn mạnh sự sẵn lòng).",
+        "'submits' đúng: hiện tại đơn ngôi thứ 3 số ít khớp chủ ngữ 'the client' trong cấu trúc 'If + S + V(hiện tại đơn), S + will + V0'.",
+        "'submitted' là quá khứ đơn, dùng cho điều kiện loại 2 đi với mệnh đề chính 'would + V0' chứ không đi với 'will process'.",
+        "'submitting' (V-ing) không thể đứng làm động từ chia thì duy nhất sau chủ ngữ 'the client'."
+      ],
+      tip: "Câu điều kiện loại 1: thấy 'will + V0' ở mệnh đề kết quả → chia hiện tại đơn (V0 / V-s/es) trong mệnh đề 'If'.",
+      grammarRule: 'If + S + V(present simple), S + will + V0'
+    }
+  },
+
+  'reduced-relative-participial-clauses-toeic': {
+    0: {
+      explanation: "'stored' đúng: câu đã có động từ chính chia thì là 'are accessible', nên cụm '_____ on the shared drive' là mệnh đề quan hệ rút gọn bổ nghĩa cho 'The files'. Vì tệp tin 'được lưu trữ' (bị động của 'which are stored'), ta rút gọn bằng quá khứ phân từ V3/ed.",
+      answerExplanation: "'stored' đúng: câu đã có động từ chính chia thì là 'are accessible', nên cụm '_____ on the shared drive' là mệnh đề quan hệ rút gọn bổ nghĩa cho 'The files'. Vì tệp tin 'được lưu trữ' (bị động của 'which are stored'), ta rút gọn bằng quá khứ phân từ V3/ed.",
+      choiceExplanations: [
+        "'storing' (V-ing) là phân từ rút gọn chủ động (tức 'which store...'), sai vì tệp tin không tự thực hiện hành động lưu trữ.",
+        "'stored' đúng: quá khứ phân từ (V3/ed) rút gọn từ mệnh đề bị động 'which are stored on the shared drive'.",
+        "'store' (V0) là động từ nguyên mẫu, không thể chen vào giữa chủ ngữ và động từ chính 'are' để tạo mệnh đề rút gọn.",
+        "'to store' (to-infinitive) diễn tả mục đích hoặc việc cần làm ('files to store' = tệp để lưu), không mô tả trạng thái đã nằm sẵn trên ổ đĩa dùng chung."
+      ],
+      tip: "Khi câu đã đủ động từ chính: rút gọn mệnh đề quan hệ chủ động dùng V-ing; rút gọn bị động (được/bị + thường có giới từ như on/in/by theo sau) dùng V3/ed.",
+      grammarRule: 'Noun + V3/ed (rút gọn bị động = which be + V3/ed)'
+    }
+  },
+
+  'parallel-structure-toeic': {
+    0: {
+      explanation: "'coordinating' đúng: liên từ đẳng lập 'and' nối hai nhiệm vụ cùng chức năng sau giới từ 'for' ('responsible for [scheduling interviews] and [_____ travel arrangements]'). Do vế trước dùng danh động từ 'scheduling' (V-ing), vế sau bắt buộc phải song song ở dạng V-ing là 'coordinating'.",
+      answerExplanation: "'coordinating' đúng: liên từ đẳng lập 'and' nối hai nhiệm vụ cùng chức năng sau giới từ 'for' ('responsible for [scheduling interviews] and [_____ travel arrangements]'). Do vế trước dùng danh động từ 'scheduling' (V-ing), vế sau bắt buộc phải song song ở dạng V-ing là 'coordinating'.",
+      choiceExplanations: [
+        "'coordinating' đúng: danh động từ (V-ing) tạo cặp song song chuẩn xác với 'scheduling' sau cụm 'responsible for'.",
+        "'coordinate' (V0) phá vỡ cấu trúc song song với 'scheduling' và không hợp ngữ pháp sau giới từ 'for'.",
+        "'coordination' là danh từ thuần; nếu dùng phải thêm giới từ 'of' trước cụm 'travel arrangements' (vd. 'coordination of travel arrangements'), không nhận trực tiếp tân ngữ như V-ing.",
+        "'coordinated' (V2/V3) vừa lệch dạng với 'scheduling' vừa không diễn tả nhiệm vụ chủ động sau 'responsible for'."
+      ],
+      tip: "Gặp 'and / or / but' nối 2 vế, soi dạng từ của vế đứng trước (V-ing, to V, Adj hay N) rồi chọn cùng dạng cho chỗ trống.",
+      grammarRule: 'for + V-ing + and + V-ing (cấu trúc song song)'
+    }
+  },
+
+  'batch025-inversion-negative-adverbials-toeic': {
+    0: {
+      explanation: "'does' đúng: câu mở đầu bằng trạng từ phủ định 'Rarely' (hiếm khi) nên phải ĐẢO NGỮ trợ động từ lên trước chủ ngữ ('Rarely + trợ động từ + S + V'). Động từ chính phía sau là 'offer' (nguyên mẫu V0) và chủ ngữ 'the company' là số ít ở hiện tại đơn → cần trợ động từ 'does'.",
+      answerExplanation: "'does' đúng: câu mở đầu bằng trạng từ phủ định 'Rarely' (hiếm khi) nên phải ĐẢO NGỮ trợ động từ lên trước chủ ngữ ('Rarely + trợ động từ + S + V'). Động từ chính phía sau là 'offer' (nguyên mẫu V0) và chủ ngữ 'the company' là số ít ở hiện tại đơn → cần trợ động từ 'does'.",
+      choiceExplanations: [
+        "'does' đúng: trợ động từ hiện tại đơn cho chủ ngữ ngôi thứ 3 số ít 'the company', đi với động từ nguyên mẫu 'offer'.",
+        "'do' là trợ động từ hiện tại đơn cho chủ ngữ số nhiều (hoặc I/you/we/they), không hòa hợp với 'the company' số ít.",
+        "'is' là động từ to be, không đứng trước động từ nguyên mẫu 'offer' (sau 'is' phải là V-ing/V3/adj/N).",
+        "'has' là trợ động từ thì hoàn thành, phải đi với quá khứ phân từ 'offered' chứ không đi với V0 'offer'."
+      ],
+      tip: "Thấy từ phủ định đầu câu (Rarely, Never, Seldom, Hardly, Only...): dùng đảo ngữ; kiểm tra động từ chính là V0 → chọn do/does/did tùy thì và số chủ ngữ.",
+      grammarRule: 'Rarely + do/does/did + S + V0'
+    }
+  },
+
+  'perfect-tense-sequence-toeic': {
+    0: {
+      explanation: "'had finalized' đúng: mệnh đề 'By the time the auditors arrived' đặt một mốc thời gian trong QUÁ KHỨ (quá khứ đơn 'arrived'). Hành động hoàn tất sổ sách năm xảy ra và kết thúc TRƯỚC mốc quá khứ đó, vì vậy bắt buộc chia thì quá khứ hoàn thành 'had + V3/ed'.",
+      answerExplanation: "'had finalized' đúng: mệnh đề 'By the time the auditors arrived' đặt một mốc thời gian trong QUÁ KHỨ (quá khứ đơn 'arrived'). Hành động hoàn tất sổ sách năm xảy ra và kết thúc TRƯỚC mốc quá khứ đó, vì vậy bắt buộc chia thì quá khứ hoàn thành 'had + V3/ed'.",
+      choiceExplanations: [
+        "'had finalized' đúng: thì quá khứ hoàn thành (had + V3/ed) diễn tả việc đã hoàn tất trước thời điểm 'the auditors arrived' trong quá khứ.",
+        "'has finalized' là hiện tại hoàn thành, chỉ gắn với hiện tại (nếu đi với 'by the time' thì mệnh đề 'by the time' không chia quá khứ đơn 'arrived').",
+        "'will finalize' là tương lai đơn, không dùng khi mốc sự kiện đã ở quá khứ ('arrived').",
+        "'finalizes' là hiện tại đơn, sai trình tự thời gian so với động từ quá khứ 'arrived'."
+      ],
+      tip: "Cặp thì vàng với 'By the time': + V2/ed (quá khứ) → mệnh đề chính had + V3/ed; + V(hiện tại) → mệnh đề chính will have + V3/ed.",
+      grammarRule: 'By the time + S + V2/ed, S + had + V3/ed'
+    }
+  },
+
+  'toeic-future-perfect-continuous': {
+    0: {
+      explanation: "'will have opened' đúng: cụm 'By the end of this quarter' (= tính đến/trước khi kết thúc quý này) đánh dấu một thời hạn ở TƯƠNG LAI. Để nhấn mạnh một hành động sẽ hoàn tất trước mốc tương lai đó, tiếng Anh dùng thì tương lai hoàn thành 'will have + V3/ed'.",
+      answerExplanation: "'will have opened' đúng: cụm 'By the end of this quarter' (= tính đến/trước khi kết thúc quý này) đánh dấu một thời hạn ở TƯƠNG LAI. Để nhấn mạnh một hành động sẽ hoàn tất trước mốc tương lai đó, tiếng Anh dùng thì tương lai hoàn thành 'will have + V3/ed'.",
+      choiceExplanations: [
+        "'opens' là hiện tại đơn (chỉ lịch trình cố định hoặc thói quen), không thể diễn tả sự hoàn tất tích lũy 'ba cửa hàng mới' trước hạn cuối quý.",
+        "'opened' là quá khứ đơn, mâu thuẫn với mốc thời gian chưa đến 'this quarter'.",
+        "'will have opened' đúng: thì tương lai hoàn thành (will have + V3/ed), thể hiện việc mở xong 3 cửa hàng trước cuối quý này.",
+        "'is opening' là hiện tại tiếp diễn (dự định sắp xảy ra), không diễn đạt sắc thái 'đã hoàn thành xong' gắn với giới từ 'By'."
+      ],
+      tip: "Thấy 'By + mốc thời gian tương lai' (end of this quarter/next month/Friday) → ưu tiên chọn 'will have + V3/ed'.",
+      grammarRule: 'By + future time, S + will have + V3/ed'
+    }
+  },
+
+  'conjunctions': {
+    0: {
+      explanation: "'because' đúng: phía sau chỗ trống là một mệnh đề đầy đủ 'the director was ill' (có S + V) giải thích NGUYÊN NHÂN tại sao cuộc họp bị hoãn. Ta cần liên từ chỉ lý do để nối hai mệnh đề này trong cùng một câu.",
+      answerExplanation: "'because' đúng: phía sau chỗ trống là một mệnh đề đầy đủ 'the director was ill' (có S + V) giải thích NGUYÊN NHÂN tại sao cuộc họp bị hoãn. Ta cần liên từ chỉ lý do để nối hai mệnh đề này trong cùng một câu.",
+      choiceExplanations: [
+        "'because' đúng: liên từ chỉ nguyên nhân (bởi vì), đứng trước mệnh đề đầy đủ 'the director was ill' và khớp logic hoãn họp do giám đốc ốm.",
+        "'although' là liên từ đi với mệnh đề S + V nhưng mang nghĩa tương phản (mặc dù), làm câu ngược logic (giám đốc ốm lại đáng lẽ khiến họp bị hoãn chứ không mâu thuẫn).",
+        "'therefore' là trạng từ liên kết chỉ kết quả (do đó), vừa ngược chiều nhân–quả vừa cần dấu chấm câu/chấm phẩy và dấu phẩy ('; therefore,').",
+        "'despite' là giới từ nhượng bộ (mặc dù), không được đứng trước mệnh đề có động từ chia thì 'was ill' (chỉ đi với cụm danh từ hoặc V-ing)."
+      ],
+      tip: "Soi 2 bước: (1) sau chỗ trống là S + V hay cụm N? (2) hai vế quan hệ nguyên nhân–kết quả hay tương phản?",
+      grammarRule: 'Clause + because + S + V (nguyên nhân)'
+    }
+  },
+
+  'transition-connectors-part6-toeic': {
+    0: {
+      explanation: "'therefore' đúng: vị trí giữa dấu chấm phẩy (;) và dấu phẩy (,) yêu cầu một TRẠNG TỪ LIÊN KẾT (conjunctive adverb) để nối hai mệnh đề độc lập. Xét ngữ nghĩa, việc đặt đơn hàng lớn hơn là KẾT QUẢ của việc nhà cung cấp giảm giá mạnh nên chọn 'therefore' (= do đó/vì vậy).",
+      answerExplanation: "'therefore' đúng: vị trí giữa dấu chấm phẩy (;) và dấu phẩy (,) yêu cầu một TRẠNG TỪ LIÊN KẾT (conjunctive adverb) để nối hai mệnh đề độc lập. Xét ngữ nghĩa, việc đặt đơn hàng lớn hơn là KẾT QUẢ của việc nhà cung cấp giảm giá mạnh nên chọn 'therefore' (= do đó/vì vậy).",
+      choiceExplanations: [
+        "'although' là liên từ phụ thuộc chỉ sự tương phản, không đứng cô lập giữa dấu chấm phẩy và dấu phẩy kiểu '; although,' và cũng sai nghĩa nhân–quả.",
+        "'despite' là giới từ nhượng bộ, chỉ đứng trước cụm danh từ hoặc V-ing (không tách trước mệnh đề sau dấu phẩy) và sai quan hệ ý nghĩa.",
+        "'therefore' đúng: trạng từ liên kết chỉ kết quả đặt giữa ';' và ',', diễn tả việc tăng số lượng đặt hàng nhờ được giảm giá.",
+        "'because' là liên từ phụ thuộc chỉ nguyên nhân (đứng trước vế lý do), không phải trạng từ nối đứng sau dấu chấm phẩy để mở vế kết quả."
+      ],
+      tip: "Mẫu dấu câu đặc trưng TOEIC Part 5/6: 'S + V; _____, S + V' → chọn trạng từ liên kết (therefore, however, moreover, consequently).",
+      grammarRule: 'S + V; therefore, S + V'
     }
   }
 };
