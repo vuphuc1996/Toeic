@@ -105,9 +105,15 @@ jobs:
         run: |
           set -euo pipefail
           SITE_DATA_COUNT=$(find _site/data -type f | wc -l)
-          SITE_DATA_SHA=$(find _site/data -type f | LC_ALL=C sort | xargs sha256sum | sha256sum | awk '{print $1}')
+          SITE_DATA_SHA=$(
+            cd _site
+            find data -type f | LC_ALL=C sort | xargs sha256sum | sha256sum | awk '{print $1}'
+          )
           SITE_AUDIO_COUNT=$(find _site/assets/listening -type f | wc -l)
-          SITE_AUDIO_SHA=$(find _site/assets/listening -type f | LC_ALL=C sort | xargs -r sha256sum | sha256sum | awk '{print $1}')
+          SITE_AUDIO_SHA=$(
+            cd _site
+            find assets/listening -type f | LC_ALL=C sort | xargs -r sha256sum | sha256sum | awk '{print $1}'
+          )
           echo "SITE_DATA: count=$SITE_DATA_COUNT sha256=$SITE_DATA_SHA"
           echo "SITE_AUDIO: count=$SITE_AUDIO_COUNT sha256=$SITE_AUDIO_SHA"
           test "$SITE_DATA_COUNT" -eq 89
