@@ -1,4 +1,4 @@
-name: TOEIC Dictionary QA
+name: TOEIC Dictionary QA & Pages Deploy
 
 on:
   push:
@@ -8,23 +8,31 @@ on:
     branches:
       - candidate
   workflow_dispatch:
+    inputs:
+      # TEMPORARY — Stage C Test 1 only. MUST be removed in Stage D before enabling push-triggered deploy.
+      simulate_qa_failure:
+        description: 'TEMPORARY (Stage C Test 1): Run all QA checks, then exit non-zero to prove deploy is skipped'
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
-
-concurrency:
-  group: qa-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
 
 jobs:
   qa:
     name: Syntax, Lint & Playwright QA
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    concurrency:
+      group: qa-${{ github.workflow }}-${{ github.ref }}
+      cancel-in-progress: true
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -61,3 +69,178 @@ jobs:
 
       - name: Run full QA suite
         run: npm run qa
+
+      # TEMPORARY — Stage C Test 1 only. MUST be removed in Stage D before enabling push-triggered deploy.
+      - name: Simulate QA failure (TEMPORARY Stage C Test 1)
+        if: github.event_name == 'workflow_dispatch' && inputs.simulate_qa_failure == true
+        run: |
+          echo "::error::TEMPORARY Stage C Test 1: simulate_qa_failure=true. All real QA checks ran above; exiting 1 to verify deploy job is skipped."
+          exit 1
+
+      # Stage A gate: stage & upload Pages artifact ONLY on workflow_dispatch on refs/heads/candidate.
+      # Stage D will expand this gate to include github.event_name == 'push' after Tests 1 & 2 pass.
+      - name: Stage allowlisted static Pages bundle
+        if: >-
+          success() &&
+          github.ref == 'refs/heads/candidate' &&
+          github.event_name == 'workflow_dispatch'
+        env:
+          EXPECTED_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          rm -rf _site
+          mkdir -p _site
+          cp index.html sw.js manifest.webmanifest _site/
+          cp -r assets data _site/
+          : > _site/.nojekyll
+          printf '%s\n' "$EXPECTED_SHA" > _site/build-sha.txt
+
+      - name: Verify Pages artifact completeness & integrity
+        if: >-
+          success() &&
+          github.ref == 'refs/heads/candidate' &&
+          github.event_name == 'workflow_dispatch'
+        env:
+          EXPECTED_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          SITE_DATA_COUNT=$(find _site/data -type f | wc -l)
+          SITE_DATA_SHA=$(find _site/data -type f | LC_ALL=C sort | xargs sha256sum | sha256sum | awk '{print $1}')
+          SITE_AUDIO_COUNT=$(find _site/assets/listening -type f | wc -l)
+          SITE_AUDIO_SHA=$(find _site/assets/listening -type f | LC_ALL=C sort | xargs -r sha256sum | sha256sum | awk '{print $1}')
+          echo "SITE_DATA: count=$SITE_DATA_COUNT sha256=$SITE_DATA_SHA"
+          echo "SITE_AUDIO: count=$SITE_AUDIO_COUNT sha256=$SITE_AUDIO_SHA"
+          test "$SITE_DATA_COUNT" -eq 89
+          test "$SITE_DATA_SHA" = "3fcb02613a636c173f235a30a7518e16efa8f6a9b98b889ceb7f45def573a7f2"
+          test "$SITE_AUDIO_COUNT" -eq 13
+          test "$SITE_AUDIO_SHA" = "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const assert = require('node:assert/strict');
+
+          const siteDir = '_site';
+          const expectedSha = process.env.EXPECTED_SHA || '';
+          assert.match(expectedSha, /^[0-9a-f]{40}$/, 'EXPECTED_SHA must be a 40-char lowercase hex commit SHA');
+
+          const allowedTop = ['.nojekyll', 'assets', 'build-sha.txt', 'data', 'index.html', 'manifest.webmanifest', 'sw.js'];
+          const actualTop = fs.readdirSync(siteDir).sort();
+          assert.deepEqual(actualTop, allowedTop, `Unexpected top-level entries in _site/: ${actualTop.join(', ')}`);
+
+          const forbidden = ['.git', '.github', '.aistudio', '.gitignore', 'node_modules', 'docs', 'qa', 'public', 'server.mjs', 'package.json', 'package-lock.json', 'bun.lock', 'bun.lockb', 'metadata.json', 'README.md'];
+          for (const name of forbidden) {
+            assert.equal(fs.existsSync(path.join(siteDir, name)), false, `Forbidden path leaked into _site/: ${name}`);
+          }
+
+          const buildSha = fs.readFileSync(path.join(siteDir, 'build-sha.txt'), 'utf8').trim();
+          assert.equal(buildSha, expectedSha, `build-sha.txt mismatch: got ${buildSha}, expected ${expectedSha}`);
+
+          const swText = fs.readFileSync(path.join(siteDir, 'sw.js'), 'utf8');
+          assert.ok(swText.includes("const CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r19';"), 'sw.js CACHE_VERSION mismatch (expected toeic-workspace-shell-v2.96.18-r19)');
+
+          const shellMatch = swText.match(/const SHELL_ASSETS = \[([\s\S]*?)\];/);
+          assert.ok(shellMatch, 'Could not parse SHELL_ASSETS from _site/sw.js');
+          const shellAssets = [...shellMatch[1].matchAll(/'([^']+)'/g)].map(m => m[1]);
+          assert.ok(shellAssets.length > 0, 'Parsed SHELL_ASSETS list is empty');
+
+          for (const entry of shellAssets) {
+            const rel = entry === './' ? 'index.html' : entry.replace(/^\.\//, '');
+            const target = path.join(siteDir, rel);
+            assert.ok(fs.existsSync(target) && fs.statSync(target).isFile(), `Missing SHELL_ASSETS file in _site/: ${entry} -> ${rel}`);
+          }
+
+          const manifest = JSON.parse(fs.readFileSync(path.join(siteDir, 'manifest.webmanifest'), 'utf8'));
+          assert.equal(manifest.start_url, './', 'manifest.webmanifest start_url must remain relative ("./") for /Toeic/ hosting');
+          assert.equal(manifest.scope, './', 'manifest.webmanifest scope must remain relative ("./") for /Toeic/ hosting');
+          for (const icon of manifest.icons || []) {
+            const rel = String(icon.src || '').replace(/^\.\//, '');
+            const target = path.join(siteDir, rel);
+            assert.ok(rel && fs.existsSync(target) && fs.statSync(target).isFile(), `Missing manifest icon in _site/: ${icon.src}`);
+          }
+
+          const indexHtml = fs.readFileSync(path.join(siteDir, 'index.html'), 'utf8');
+          for (const [fileName, content] of [['index.html', indexHtml], ['manifest.webmanifest', JSON.stringify(manifest)], ['sw.js', swText]]) {
+            assert.ok(!/(?:href|src|url)\s*[:=(]\s*["']\/(?!\/)/i.test(content), `Unexpected root-relative path in ${fileName} (breaks /Toeic/ project-site base path)`);
+            for (const leak of ['docs/', 'qa/', 'server.mjs', 'package.json', 'bun.lock', 'public/']) {
+              assert.ok(!content.includes(leak), `Unexpected dev/internal reference "${leak}" in ${fileName}`);
+            }
+          }
+
+          const countFiles = (dir) => fs.readdirSync(dir, { withFileTypes: true }).reduce((acc, ent) => {
+            const full = path.join(dir, ent.name);
+            return acc + (ent.isDirectory() ? countFiles(full) : 1);
+          }, 0);
+          console.log(`ARTIFACT_OK: files=${countFiles(siteDir)} shell_assets=${shellAssets.length} build_sha=${buildSha}`);
+          NODE
+
+      - name: Upload GitHub Pages artifact
+        if: >-
+          success() &&
+          github.ref == 'refs/heads/candidate' &&
+          github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+          retention-days: 30
+
+      - name: Upload QA report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-report-${{ github.sha }}
+          path: qa/REPORT_LATEST.md
+          retention-days: 30
+          if-no-files-found: warn
+
+  deploy:
+    name: Deploy Verified Build to GitHub Pages
+    needs: qa
+    # Stage A gate: deploy ONLY on workflow_dispatch on refs/heads/candidate after qa succeeds.
+    # Stage D will expand this gate to include github.event_name == 'push' after Tests 1 & 2 pass.
+    if: >-
+      needs.qa.result == 'success' &&
+      github.ref == 'refs/heads/candidate' &&
+      github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Verify commit SHA is still current candidate HEAD
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_SHA: ${{ github.sha }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          CURRENT_HEAD=$(curl -fsSL \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/${REPO}/branches/candidate" | jq -r '.commit.sha')
+          echo "EXPECTED_SHA=$EXPECTED_SHA"
+          echo "CURRENT_HEAD=$CURRENT_HEAD"
+          if ! printf '%s' "$CURRENT_HEAD" | grep -Eq '^[0-9a-f]{40}$'; then
+            echo "::error::Failed to retrieve a valid 40-char commit SHA for refs/heads/candidate."
+            exit 1
+          fi
+          if [ "$CURRENT_HEAD" != "$EXPECTED_SHA" ]; then
+            echo "::error::Stale deployment blocked: commit ${EXPECTED_SHA} has been superseded by candidate HEAD ${CURRENT_HEAD}."
+            exit 1
+          fi
+          echo "HEAD SHA matches; proceeding with deployment of ${EXPECTED_SHA}."
+
+      - name: Deploy artifact to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
