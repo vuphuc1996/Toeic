@@ -4,7 +4,7 @@
   "decisionRef": "DEC-009",
   "repository": "vuphuc1996/Toeic",
   "branch": "candidate",
-  "localCommitStatus": "LOCAL_ONLY_NOT_COMMITTED_OR_PUSHED",
+  "localCommitStatus": "PUSHED_CI_VERIFIED_PENDING_OWNER_EDITORIAL_SIGN_OFF",
   "modifiedSourceFile": "assets/js/modules/grammar-overrides.js",
   "protectedDataGrammarLessonsJsonModified": false,
   "conflictResolutionNote": "Direct edits to data/grammar/lessons.json would break data/manifest.json:6187 SHA-1, .github/workflows/qa.yml:52 data/** SHA-256, and 3 QA baseline assertions (test_flashcard_learning_flow.mjs:9, test_hardening_phase.mjs:9, test_srs_classification.mjs:9). Curated overrides live in assets/js/modules/grammar-overrides.js.",
@@ -1084,5 +1084,9 @@
       },
       "editorialStatus": "IMPLEMENTED_LOCALLY_NEEDS_HUMAN_EDITORIAL_SIGN_OFF"
     }
-  ]
+  ],
+  "remoteCommitSha": "91e324de9a4cb4a6122cffd483e224d402aad201",
+  "githubActionsQaRun4Id": "50731864828",
+  "githubPagesRun1145Id": "50731863684",
+  "phase2_1Note": "All 20 items snapshot preserved verbatim. Note: items #2 and #3 store stem under raw field prompt (UI renders correctly via content.js:514); full stems & AI review verdicts are recorded in docs/reports/GRAM002_PILOT_EDITORIAL_REVIEW.json."
 }

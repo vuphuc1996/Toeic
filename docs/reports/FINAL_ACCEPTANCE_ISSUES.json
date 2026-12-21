@@ -1,17 +1,31 @@
 {
   "reportType": "FINAL_ACCEPTANCE_ISSUES",
-  "schemaVersion": "1.1",
-  "generatedAt": "2026-12-21T04:55:00+00:00",
+  "schemaVersion": "1.2",
+  "generatedAt": "2026-12-21T06:38:39+00:00",
   "repository": "vuphuc1996/Toeic",
   "branch": "candidate",
   "commitLineage": {
     "p0P2Implementation": "0d311b8f1d47b1878e92e9b6e847fa96ac0c28c1",
     "ciLockfileRepair": "b34dc49e8766876df202052e882e5b21ab44af2e",
-    "phase1AuditAndDocs": "21d9ef53b8e446b7abf5f883599b2ae21eddb43b"
+    "phase1AuditAndDocs": "21d9ef53b8e446b7abf5f883599b2ae21eddb43b",
+    "phase1_1AndPhase2Pilot": "91e324de9a4cb4a6122cffd483e224d402aad201"
   },
-  "githubActionsRunRef": "Run #3 (50725608804) — SUCCESS (on 21d9ef53b8e446b7abf5f883599b2ae21eddb43b); previous Run #2 (50722538042) — SUCCESS (on b34dc49e8766876df202052e882e5b21ab44af2e); Run #4 — NOT_RUN (local Phase 1.1/2 uncommitted)",
+  "githubActionsRunRef": "Run #4 (50731864828) — SUCCESS (14/14 steps on 91e324d); Pages Run #1145 (50731863684) — SUCCESS (live at https://vuphuc1996.github.io/Toeic/); prior Run #3 (50725608804) & Run #2 (50722538042) — SUCCESS",
   "statusModelNote": "Each issue separates issueOrDecisionStatus (triage/decision state), verificationStatus (evidence/testing state), and completionStatus (overall delivery state).",
   "issues": [
+    {
+      "id": "REL-001",
+      "file": "GitHub Pages config (candidate branch, / root, dynamic jekyll-build-pages)",
+      "recordOrQuestionId": "https://vuphuc1996.github.io/Toeic/ (deployment 8717922447)",
+      "evidence": "Direct GitHub API + live HTTP SHA-256 verification proved candidate (91e324d) deploys automatically and ungated to public GitHub Pages (0d311b8f deployed via Run #1142 despite QA Run #1 failing).",
+      "severity": "P1",
+      "category": "RELEASE_GOVERNANCE_RISK",
+      "proposedFix": "Owner decision (DEC-010): move Pages to a dedicated deploy workflow/branch gated on needs: qa, or restrict pushes to candidate to PR-reviewed commits.",
+      "impactScope": "Every push to candidate immediately updates the live public website without waiting for QA.",
+      "issueOrDecisionStatus": "NEEDS_PRODUCT_DECISION",
+      "verificationStatus": "CONFIRMED_LIVE_SHA256_MATCH",
+      "completionStatus": "OPEN"
+    },
     {
       "id": "MOB-001",
       "file": "sw.js; assets/js/data/loader.js; assets/js/modules/learn.js; assets/js/modules/content.js",
@@ -42,8 +56,8 @@
       "proposedFix": "Human editorial sign-off on Phase 2 override, then sync to GitHub candidate and run CI Run #4.",
       "impactScope": "Grammar practice UX for Vietnamese learners on lesson verb-patterns-toeic.",
       "issueOrDecisionStatus": "NEEDS_EDITORIAL_SIGN_OFF",
-      "verificationStatus": "AUTOMATED_PASS_LOCAL_24_PERMS",
-      "completionStatus": "PILOT_LOCAL_NOT_PUSHED"
+      "verificationStatus": "CI_PASS_RUN_4_AND_AI_EDITORIAL_REVIEWED",
+      "completionStatus": "PUSHED_CI_VERIFIED_PENDING_OWNER_EDITORIAL_SIGN_OFF"
     },
     {
       "id": "GRAM-002-ENG-002",
@@ -55,8 +69,8 @@
       "proposedFix": "Human editorial sign-off on Phase 2 override, then sync to GitHub candidate and run CI Run #4.",
       "impactScope": "Grammar practice UX on lesson toeic-wish-would-rather-it-is-time.",
       "issueOrDecisionStatus": "NEEDS_EDITORIAL_SIGN_OFF",
-      "verificationStatus": "AUTOMATED_PASS_LOCAL_24_PERMS",
-      "completionStatus": "PILOT_LOCAL_NOT_PUSHED"
+      "verificationStatus": "CI_PASS_RUN_4_AND_AI_EDITORIAL_REVIEWED",
+      "completionStatus": "PUSHED_CI_VERIFIED_PENDING_OWNER_EDITORIAL_SIGN_OFF"
     },
     {
       "id": "GRAM-002-ENG-003",
@@ -68,8 +82,8 @@
       "proposedFix": "Human editorial sign-off on Phase 2 override, then sync to GitHub candidate and run CI Run #4.",
       "impactScope": "Grammar practice UX on lesson toeic-perfect-participle-having-v3.",
       "issueOrDecisionStatus": "NEEDS_EDITORIAL_SIGN_OFF",
-      "verificationStatus": "AUTOMATED_PASS_LOCAL_24_PERMS",
-      "completionStatus": "PILOT_LOCAL_NOT_PUSHED"
+      "verificationStatus": "CI_PASS_RUN_4_AND_AI_EDITORIAL_REVIEWED",
+      "completionStatus": "PUSHED_CI_VERIFIED_PENDING_OWNER_EDITORIAL_SIGN_OFF"
     },
     {
       "id": "GRAM-002-PILOT-017",
@@ -81,8 +95,8 @@
       "proposedFix": "Human editorial sign-off, then decide DEC-009 consolidation strategy for remaining 503 items.",
       "impactScope": "17 representative grammar items across all 7 categories and CEFR A1-C1.",
       "issueOrDecisionStatus": "NEEDS_EDITORIAL_SIGN_OFF",
-      "verificationStatus": "AUTOMATED_PASS_LOCAL_24_PERMS",
-      "completionStatus": "PILOT_LOCAL_NOT_PUSHED"
+      "verificationStatus": "CI_PASS_RUN_4_AND_AI_EDITORIAL_REVIEWED",
+      "completionStatus": "PUSHED_CI_VERIFIED_PENDING_OWNER_EDITORIAL_SIGN_OFF"
     },
     {
       "id": "GRAM-002-FALLBACK-503",
@@ -91,11 +105,11 @@
       "evidence": "503/667 (75.4%) active grammar quiz items still emit generic fallback text from grammar-overrides.js extractStructuredExplanation(). 0 invalid answerIndex, 0 duplicate choices, 0 duplicate stems.",
       "severity": "P2",
       "category": "PEDAGOGICAL_EXPLANATION_DEPTH",
-      "proposedFix": "Execute batched Phase 3 editorial remediation after Phase 2 pilot review (prioritize core TOEIC Part 5 lessons).",
+      "proposedFix": "Execute 10-batch plan in docs/reports/GRAM002_BATCH_ROADMAP.md after owner sign-off and Pages gate decision (DEC-010).",
       "impactScope": "503/667 (75.4%) active grammar quiz items.",
       "issueOrDecisionStatus": "NEEDS_EDITORIAL_REVIEW",
       "verificationStatus": "COUNT_VERIFIED_AUTOMATED",
-      "completionStatus": "NOT_STARTED"
+      "completionStatus": "ROADMAP_ONLY"
     },
     {
       "id": "DATA-001-DUP-001",
@@ -237,6 +251,19 @@
       "proposedFix": "Owner decision: allow standard pinch-to-zoom (recommended for WCAG 1.4.4) and verify layout on real devices.",
       "impactScope": "Low-vision mobile users requiring pinch-to-zoom.",
       "issueOrDecisionStatus": "NEEDS_PRODUCT_DECISION",
+      "verificationStatus": "CODE_INSPECTED",
+      "completionStatus": "OPEN"
+    },
+    {
+      "id": "QA-PROMPT-001",
+      "file": "qa/test_grammar_shuffle_explanations.mjs:152; docs/reports/GRAM002_PILOT_REMEDIATION.json",
+      "recordOrQuestionId": "toeic-wish-would-rather-it-is-time:1; toeic-perfect-participle-having-v3:3",
+      "evidence": "Both questions store their stem in prompt rather than question. Test line 152 reads q.question || q.stem || \"\" (vacuous check) and GRAM002_PILOT_REMEDIATION.json omitted stem (UI content.js:514 renders prompt properly).",
+      "severity": "P3",
+      "category": "QA_TEST_AND_ARTIFACT_GAP",
+      "proposedFix": "Update test line 152 and future report generators to read q.question || q.sentence || q.prompt || \"\".",
+      "impactScope": "Test coverage & JSON artifact completeness only; zero live UI impact.",
+      "issueOrDecisionStatus": "CONFIRMED",
       "verificationStatus": "CODE_INSPECTED",
       "completionStatus": "OPEN"
     }

@@ -1,7 +1,8 @@
 # GRAM-002 PILOT REMEDIATION REPORT (20 Questions — Phase 2)
 
 - **Date:** `2026-12-21T04:55:00+00:00`
-- **Repository:** `vuphuc1996/Toeic` | **Branch:** `candidate` (`LOCAL_ONLY_NOT_COMMITTED_OR_PUSHED`)
+- **Repository:** `vuphuc1996/Toeic` | **Branch:** `candidate` (`91e324de9a4cb4a6122cffd483e224d402aad201` — **`PUSHED_CI_VERIFIED_PENDING_OWNER_EDITORIAL_SIGN_OFF`**)
+- **CI / Pages Verification:** QA **Run #4 (`50731864828`) — `success`** | Pages **Run #1145 (`50731863684`) — `success`** (see Phase 2.1 AI review in `docs/reports/GRAM002_PILOT_EDITORIAL_REVIEW.md`)
 - **Decision Ref:** `DEC-009`
 - **File Modified:** `assets/js/modules/grammar-overrides.js` (`QUESTION_OVERRIDES_BY_LESSON`)
 - **Protected File Preserved Untouched:** `data/grammar/lessons.json` (SHA-256 `3be3bb7367c750d608109c04a384fd05b199f445f391ffce4d7016b72e9fd25d`)

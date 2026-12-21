@@ -1,8 +1,10 @@
 {
-  "manifestVersion": "1.3",
-  "updatedAt": "2026-12-21T04:55:00+00:00",
+  "manifestVersion": "1.4",
+  "updatedAt": "2026-12-21T06:38:39+00:00",
   "repository": "vuphuc1996/Toeic",
+  "defaultBranch": "candidate",
   "branch": "candidate",
+  "mainComparison": { "aheadBy": 96, "behindBy": 0, "status": "ahead" },
   "protectedMainReference": "8c8ade38fab21a0177edc585afb24e12e83adcb0",
   "swCacheVersion": "toeic-workspace-shell-v2.96.18-r19",
   "dataCacheName": "toeic-workspace-data-v1",
@@ -11,67 +13,54 @@
       "sha": "0d311b8f1d47b1878e92e9b6e847fa96ac0c28c1",
       "phase": "P0-P2 Remediation",
       "responsibility": "Offline CacheStorage/quota honesty, IDB/backup rollback, Review Bank ↔ Progress consistency, Mock Test TTS pause/resume & Part 3/4 dedup, qa/lint.mjs, .github/workflows/qa.yml, SW r19",
-      "githubActionsRun": null,
-      "note": "CI Run #1 failed at bun install --frozen-lockfile due to stale bun.lock; fixed in b34dc49e."
+      "githubActionsQaRun": { "runNumber": 1, "runId": "50464428642", "conclusion": "failure", "note": "Failed at bun install --frozen-lockfile due to stale bun.lock" },
+      "githubPagesRun": { "runNumber": 1142, "runId": "50464427297", "conclusion": "success", "note": "Deployed publicly despite QA Run #1 failure" }
     },
     {
       "sha": "b34dc49e8766876df202052e882e5b21ab44af2e",
       "parentSha": "0d311b8f1d47b1878e92e9b6e847fa96ac0c28c1",
       "phase": "CI Repair",
       "responsibility": "bun.lock synchronization repair (playwright@1.66.1, unused Express removed, --frozen-lockfile preserved)",
-      "githubActionsRun": { "runNumber": 2, "runId": "50722538042", "conclusion": "SUCCESS" }
+      "githubActionsQaRun": { "runNumber": 2, "runId": "50722538042", "conclusion": "success" },
+      "githubPagesRun": { "runNumber": 1143, "runId": "50722536901", "conclusion": "success" }
     },
     {
       "sha": "21d9ef53b8e446b7abf5f883599b2ae21eddb43b",
       "parentSha": "b34dc49e8766876df202052e882e5b21ab44af2e",
       "phase": "Phase 1 Acceptance Docs & Read-Only Content Audit",
-      "responsibility": "Documentation reconciliation (docs/PROJECT_STATUS.md, AUDIT_REGISTER.md, DECISION_LOG.md, CHANGE_MANIFEST.json, FINAL_ACCEPTANCE_AUDIT.md, qa/REPORT_LATEST.md) and read-only audit outputs (FINAL_ACCEPTANCE_ISSUES.json, GRAM002_EDITORIAL_REVIEW.json, DATA_BACKLOG_REVIEW.json)",
-      "githubActionsRun": {
-        "runNumber": 3,
-        "runId": "50725608804",
-        "url": "https://github.com/vuphuc1996/Toeic/actions/runs/50725608804",
-        "conclusion": "SUCCESS"
-      }
+      "responsibility": "Documentation reconciliation and read-only audit outputs (FINAL_ACCEPTANCE_ISSUES.json, GRAM002_EDITORIAL_REVIEW.json, DATA_BACKLOG_REVIEW.json)",
+      "githubActionsQaRun": { "runNumber": 3, "runId": "50725608804", "url": "https://github.com/vuphuc1996/Toeic/actions/runs/50725608804", "conclusion": "success" },
+      "githubPagesRun": { "runNumber": 1144, "runId": "50725607146", "conclusion": "success" }
+    },
+    {
+      "sha": "91e324de9a4cb4a6122cffd483e224d402aad201",
+      "parentSha": "21d9ef53b8e446b7abf5f883599b2ae21eddb43b",
+      "phase": "Phase 1.1 & Phase 2 Pilot",
+      "message": "feat(grammar): add detailed rule and explanations for compound prepositions",
+      "responsibility": "20 curated GRAM-002 pilot explanations in grammar-overrides.js, expanded 24-perm test_grammar_shuffle_explanations.mjs, Phase 1.1 doc reconciliation, Phase 2 pilot & roadmap reports, 19 refreshed qa/screenshots/*.png",
+      "githubActionsQaRun": { "runNumber": 4, "runId": "50731864828", "url": "https://github.com/vuphuc1996/Toeic/actions/runs/50731864828", "conclusion": "success", "stepsPassed": 14, "stepsTotal": 14 },
+      "githubPagesRun": { "runNumber": 1145, "runId": "50731863684", "url": "https://github.com/vuphuc1996/Toeic/actions/runs/50731863684", "conclusion": "success", "deploymentId": 8717922447, "deploymentUrl": "https://vuphuc1996.github.io/Toeic/" }
     }
   ],
-  "localUncommittedWork": {
-    "phase": "Phase 1.1 & Phase 2",
-    "gitStatus": "NO_LOCAL_GIT_NOT_COMMITTED_OR_PUSHED",
-    "githubActionsRun4": "NOT_RUN"
-  },
-  "githubActions": {
-    "workflow": ".github/workflows/qa.yml",
-    "latestRunNumber": 3,
-    "latestRunId": "50725608804",
-    "latestRunCommit": "21d9ef53b8e446b7abf5f883599b2ae21eddb43b",
-    "latestRunUrl": "https://github.com/vuphuc1996/Toeic/actions/runs/50725608804",
-    "latestStatus": "SUCCESS",
-    "previousRunNumber": 2,
-    "previousRunId": "50722538042",
-    "previousRunCommit": "b34dc49e8766876df202052e882e5b21ab44af2e",
-    "branch": "candidate",
-    "rawStepLogsFetchedInLocalContainer": false,
-    "verificationNote": "External GitHub Actions Run #2 and Run #3 statuses reconciled from project baseline reference; local /app/applet has no .git directory or GitHub API credentials."
+  "phase2_1LocalDocsStatus": "LOCAL_ONLY_HOLD_DO_NOT_PUSH_UNTIL_PAGES_GATE_DECISION",
+  "githubPagesAudit": {
+    "sourceBranch": "candidate",
+    "publishingFolder": "/",
+    "workflowType": "dynamic (jekyll-build-pages:v1.0.13; no custom deploy workflow)",
+    "gatedOnQa": false,
+    "liveUrl": "https://vuphuc1996.github.io/Toeic/",
+    "liveCommitSha": "91e324de9a4cb4a6122cffd483e224d402aad201",
+    "liveSwCacheVersion": "toeic-workspace-shell-v2.96.18-r19",
+    "liveBytesMatchLocalAndRemote": true,
+    "pagesApiUnauthenticatedStatus": 404,
+    "releaseRisk": "CRITICAL_CANDIDATE_DEPLOYS_UNGATED_TO_PUBLIC_PAGES"
   },
   "overallP0P2Status": "AUTOMATED_CI_PASSED_PARTIAL_PENDING_MOB001",
   "protectedDataBaseline": {
     "method": "find <dir> -type f | LC_ALL=C sort | xargs sha256sum | sha256sum",
-    "data": {
-      "fileCount": 89,
-      "sha256": "3fcb02613a636c173f235a30a7518e16efa8f6a9b98b889ceb7f45def573a7f2",
-      "modified": false
-    },
-    "assetsListening": {
-      "fileCount": 13,
-      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
-      "modified": false
-    },
-    "grammarLessonsJson": {
-      "file": "data/grammar/lessons.json",
-      "sha256": "3be3bb7367c750d608109c04a384fd05b199f445f391ffce4d7016b72e9fd25d",
-      "manifestSha1": "850bb68f057c41b4c27f8450734b537e96dcff02",
-      "modified": false
-    }
+    "data": { "fileCount": 89, "sha256": "3fcb02613a636c173f235a30a7518e16efa8f6a9b98b889ceb7f45def573a7f2", "modified": false },
+    "assetsListening": { "fileCount": 13, "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1", "modified": false },
+    "grammarLessonsJson": { "file": "data/grammar/lessons.json", "sha256": "3be3bb7367c750d608109c04a384fd05b199f445f391ffce4d7016b72e9fd25d", "manifestSha1": "850bb68f057c41b4c27f8450734b537e96dcff02", "modified": false }
   },
   "phase1Files": {
     "modified": [
@@ -86,105 +75,87 @@
       "docs/reports/FINAL_ACCEPTANCE_ISSUES.json",
       "docs/reports/GRAM002_EDITORIAL_REVIEW.json",
       "docs/reports/DATA_BACKLOG_REVIEW.json"
-    ],
-    "correctionNote": "In manifestVersion 1.2, FINAL_ACCEPTANCE_AUDIT.md was mistakenly listed under createdAuditReportsPhase1; it already existed and was modified in Phase 1."
+    ]
   },
-  "phase1_1AndPhase2LocalFiles": {
-    "modified": [
+  "commit91e324dFiles": {
+    "modifiedNonPng": [
       "assets/js/modules/grammar-overrides.js",
       "qa/test_grammar_shuffle_explanations.mjs",
       "docs/PROJECT_STATUS.md",
       "docs/reports/AUDIT_REGISTER.md",
       "docs/reports/DECISION_LOG.md",
       "docs/reports/CHANGE_MANIFEST.json",
+      "docs/reports/DATA_DEVELOPMENT_ROADMAP.md",
       "docs/reports/FINAL_ACCEPTANCE_AUDIT.md",
       "docs/reports/FINAL_ACCEPTANCE_ISSUES.json",
       "qa/REPORT_LATEST.md"
     ],
-    "created": [
+    "addedNonPng": [
+      "docs/reports/PHASE_1_1_DOCUMENTATION_RECONCILIATION.md",
+      "docs/reports/GRAM002_PILOT_REMEDIATION_REPORT.md",
+      "docs/reports/GRAM002_PILOT_REMEDIATION.json"
+    ],
+    "modifiedScreenshotsPngCount": 19,
+    "correctionNote": "In manifestVersion 1.3, docs/reports/DATA_DEVELOPMENT_ROADMAP.md was mistakenly listed under created; GitHub compare/21d9ef5...91e324d proved it already existed at 21d9ef5 and was modified (+65/-16) in 91e324d."
+  },
+  "phase2_1LocalDocFiles": {
+    "modified": [
+      "docs/PROJECT_STATUS.md",
+      "docs/reports/AUDIT_REGISTER.md",
+      "docs/reports/DECISION_LOG.md",
+      "docs/reports/CHANGE_MANIFEST.json",
+      "docs/reports/FINAL_ACCEPTANCE_AUDIT.md",
+      "docs/reports/FINAL_ACCEPTANCE_ISSUES.json",
       "docs/reports/PHASE_1_1_DOCUMENTATION_RECONCILIATION.md",
       "docs/reports/GRAM002_PILOT_REMEDIATION_REPORT.md",
       "docs/reports/GRAM002_PILOT_REMEDIATION.json",
-      "docs/reports/DATA_DEVELOPMENT_ROADMAP.md"
+      "qa/REPORT_LATEST.md"
+    ],
+    "created": [
+      "docs/reports/PHASE_2_1_REMOTE_ACCEPTANCE_RECONCILIATION.md",
+      "docs/reports/GITHUB_PAGES_DEPLOYMENT_AUDIT.md",
+      "docs/reports/GRAM002_PILOT_EDITORIAL_REVIEW.md",
+      "docs/reports/GRAM002_PILOT_EDITORIAL_REVIEW.json",
+      "docs/reports/GRAM002_BATCH_ROADMAP.md"
     ],
     "preservedUntouched": [
-      "docs/reports/GRAM002_EDITORIAL_REVIEW.json",
-      "docs/reports/DATA_BACKLOG_REVIEW.json",
       "data/**",
       "assets/listening/**",
+      "assets/js/**",
+      "assets/css/**",
+      "index.html",
       "sw.js",
       "package.json",
       "bun.lock",
-      ".github/workflows/qa.yml"
+      ".github/workflows/**",
+      "docs/reports/GRAM002_EDITORIAL_REVIEW.json",
+      "docs/reports/DATA_BACKLOG_REVIEW.json",
+      "docs/reports/DATA_DEVELOPMENT_ROADMAP.md"
     ]
   },
   "gram002Progress": {
-    "phase1ReadOnlyBaseline": {
-      "rawLessons": 154,
-      "totalRuntimeQuestions": 667,
-      "curatedOrExplicit": 144,
-      "genericFallbackCount": 523,
-      "affectedLessons": 135,
-      "fromQuestionsArray": 378,
-      "fromExercisesArray": 145,
-      "englishOnlyRationales": 3
-    },
-    "phase2LocalPilot": {
-      "storageLocation": "assets/js/modules/grammar-overrides.js (QUESTION_OVERRIDES_BY_LESSON)",
-      "decisionRef": "DEC-009",
+    "phase1ReadOnlyBaseline": { "rawLessons": 154, "totalRuntimeQuestions": 667, "curatedOrExplicit": 144, "genericFallbackCount": 523, "englishOnlyRationales": 3 },
+    "phase2PilotAt91e324d": {
+      "status": "PUSHED_CI_VERIFIED_PENDING_OWNER_EDITORIAL_SIGN_OFF",
       "pilotCuratedCount": 20,
-      "mandatoryEnglishOnlyRemediated": 3,
-      "representativeItemsAdded": 17,
-      "categoriesCovered": ["WORD", "VERB", "MODIFIER", "CLAUSE", "SENTENCE", "TENSE", "OTHER"],
       "remainingGenericFallbackCount": 503,
-      "permutationChecksPassed": 480,
-      "editorialSignOff": "PENDING_HUMAN_REVIEW"
+      "remainingTiers": { "hasTipOrRule": 164, "noTipRuleBaseGe60": 87, "noTipRuleBaseLt60": 252 },
+      "aiEditorialReviewSummary": {
+        "reviewer": "AI_EDITORIAL_REVIEW_NOT_OWNER_APPROVAL",
+        "APPROVED_BY_EDITORIAL_REVIEW": 15,
+        "MINOR_WORDING_IMPROVEMENT": 4,
+        "NEEDS_STEM_REVIEW": 1,
+        "NEEDS_EXPLANATION_CORRECTION": 0,
+        "NEEDS_ANSWER_VERIFICATION": 0,
+        "NEEDS_FULL_REVIEW": 0
+      }
     }
   },
   "readOnlyDataBacklog": {
-    "data001": {
-      "vocabTotalWords": 2454,
-      "vocabNormalizedDuplicateGroups": [
-        ["non-compliance-n", "noncompliance-n"],
-        ["non-compliant-adj", "noncompliant-adj"],
-        ["per-diem-n", "perdiem-n"]
-      ],
-      "vocabUkEqualsUs": 441,
-      "vocabSuspectRhoticOrUsVowel": 46,
-      "vocabCodaRStrict": 27,
-      "priorSpotChecked": 7,
-      "unverifiedSuspectRhotic": 39
-    },
-    "data002": {
-      "vocabMissingUkIpa": 1830,
-      "vocabMissingUsIpa": 0,
-      "vocabMissingTips": 1725,
-      "idSuffixMismatchStrictSinglePos": 7,
-      "idSuffixShorthandOrMultiPos": 195,
-      "part5Total": 4003,
-      "part5MissingTips": 2443,
-      "part5MissingTipsApproved": 2441,
-      "part5MissingTipsArchivedDuplicate": 2
-    },
-    "data003": {
-      "listeningTotal": 337,
-      "listeningActive": 243,
-      "listeningReserve": 94,
-      "listeningActivePart1MissingPhoto": 0,
-      "listeningRealAudioFiles": 0,
-      "readingTotal": 162,
-      "readingUsable": 127,
-      "readingArchivedPart5": 13,
-      "readingReserve": 22
-    },
-    "data004": {
-      "vocabBatchFiles": 39,
-      "batchReferencedInManifest": 39,
-      "batchReferencedInRuntimeJs": 0,
-      "batchWordsMissingFromAZ": 0,
-      "missingBatchNumbers": ["batch-027.json"],
-      "unlinkedLearningPathFiles": 5
-    }
+    "data001": { "vocabTotalWords": 2454, "vocabNormalizedDuplicateGroups": 3, "vocabUkEqualsUs": 441, "unverifiedSuspectRhotic": 39 },
+    "data002": { "vocabMissingUkIpa": 1830, "vocabMissingUsIpa": 0, "vocabMissingTips": 1725, "idSuffixMismatchStrictSinglePos": 7, "idSuffixShorthandOrMultiPos": 195, "part5MissingTips": 2443 },
+    "data003": { "listeningTotal": 337, "listeningActive": 243, "listeningReserve": 94, "listeningRealAudioFiles": 0, "readingTotal": 162, "readingUsable": 127, "readingArchivedPart5": 13, "readingReserve": 22 },
+    "data004": { "vocabBatchFiles": 39, "batchWordsMissingFromAZ": 0, "unlinkedLearningPathFiles": 5 }
   },
   "unverifiedChecks": [
     "MOB-001: Real-device iOS Safari cold-start PWA offline — NOT_TESTED",
@@ -192,7 +163,6 @@
     "MOB-001: VoiceOver / TalkBack screen readers — NOT_TESTED",
     "MOB-001: Hardware Web Speech API TTS voices — NOT_TESTED",
     "MOB-001: Live hardware microphone recording in Speaking — NOT_TESTED",
-    "GitHub Actions Run #4 (for uncommitted local Phase 1.1 & Phase 2 edits) — NOT_RUN",
-    "Raw GitHub Actions Run #3 step logs (no GitHub API access in /app/applet)"
+    "GitHub Pages REST settings endpoint GET /pages (404 unauthenticated)"
   ]
 }

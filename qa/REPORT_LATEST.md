@@ -36,16 +36,17 @@
 
 ---
 
-## Reconciled Phase 1.1 & Phase 2 Metadata (`2026-12-21T04:58:00+00:00`)
+## Reconciled Phase 2.1 Metadata (`2026-12-21T06:38:39+00:00`)
 
-> Note: `qa/run_qa.mjs` regenerates the `## Behaviours` section above on every run; this metadata section was re-appended immediately after the full local `npm run qa` run exited `0`.
+> Note: `## Behaviours` above is untouched from the Phase 2 local `npm run qa` run; remote status below was verified directly via GitHub REST API & live HTTP SHA-256 checks.
 
-- **Repository:** `vuphuc1996/Toeic` | **Branch:** `candidate` (`main` untouched)
-- **External Commit Lineage (no `.git` in `/app/applet`):**
-  1. `0d311b8f1d47b1878e92e9b6e847fa96ac0c28c1` — P0–P2 remediation, `qa/lint.mjs`, `.github/workflows/qa.yml`, SW `r19`
-  2. `b34dc49e8766876df202052e882e5b21ab44af2e` — `bun.lock` sync repair → **Run #2 (`50722538042`) SUCCESS**
-  3. `21d9ef53b8e446b7abf5f883599b2ae21eddb43b` — Phase 1 docs & read-only audit → **Run #3 (`50725608804`) SUCCESS** (`https://github.com/vuphuc1996/Toeic/actions/runs/50725608804`)
-- **Local Phase 1.1 & Phase 2 Status:** `LOCAL_ONLY_NOT_COMMITTED_OR_PUSHED` (**GitHub Actions Run #4 = `NOT_RUN`**)
+- **Repository:** `vuphuc1996/Toeic` | **Branch:** `candidate` (`96` ahead, `0` behind `main` `8c8ade38...`)
+- **Verified Remote Commit Lineage:**
+  1. `0d311b8f1d47b1878e92e9b6e847fa96ac0c28c1` — P0–P2 remediation (QA Run #1 `50464428642` failure; Pages #1142 `50464427297` success)
+  2. `b34dc49e8766876df202052e882e5b21ab44af2e` — `bun.lock` sync repair → **QA Run #2 (`50722538042`) SUCCESS** | Pages #1143 SUCCESS
+  3. `21d9ef53b8e446b7abf5f883599b2ae21eddb43b` — Phase 1 docs & read-only audit → **QA Run #3 (`50725608804`) SUCCESS** | Pages #1144 SUCCESS
+  4. **`91e324de9a4cb4a6122cffd483e224d402aad201`** — Phase 1.1 & Phase 2 pilot → **QA Run #4 (`50731864828`) SUCCESS (`14/14` steps)** | **Pages Run #1145 (`50731863684`) SUCCESS** (`https://vuphuc1996.github.io/Toeic/`)
+- **Phase 2.1 Local Docs Status:** Held locally (`NOT` pushed until owner decides `DEC-010` Pages release gate)
 - **SW Cache Version:** `toeic-workspace-shell-v2.96.18-r19` (kept untouched per Phase 2 guard)
 - **Build (`npm run build`):** **PASS** (exit `0`; syntax check only via `node --check`, no bundler)
 - **Static Lint (`npm run lint` → `qa/lint.mjs`):** **PASS** (exit `0`; `25` runtime JS, `16` QA `.mjs`, `5` core JSON, `0` warnings, `0` errors)

@@ -42,3 +42,10 @@
 - **Modified (9):** `assets/js/modules/grammar-overrides.js`, `qa/test_grammar_shuffle_explanations.mjs`, `docs/PROJECT_STATUS.md`, `docs/reports/AUDIT_REGISTER.md`, `docs/reports/DECISION_LOG.md`, `docs/reports/CHANGE_MANIFEST.json`, `docs/reports/FINAL_ACCEPTANCE_AUDIT.md`, `docs/reports/FINAL_ACCEPTANCE_ISSUES.json`, `qa/REPORT_LATEST.md`.
 - **Created (4):** `docs/reports/PHASE_1_1_DOCUMENTATION_RECONCILIATION.md`, `docs/reports/GRAM002_PILOT_REMEDIATION_REPORT.md`, `docs/reports/GRAM002_PILOT_REMEDIATION.json`, `docs/reports/DATA_DEVELOPMENT_ROADMAP.md`.
 - **Preserved Untouched:** `data/**` (`89` files), `assets/listening/**` (`13` files), `data/manifest.json`, `sw.js` (`r19`), `package.json`, `bun.lock`, `.github/workflows/qa.yml`, `GRAM002_EDITORIAL_REVIEW.json`, `DATA_BACKLOG_REVIEW.json`.
+
+---
+
+## Phase 2.1 Remote Reconciliation Update (`2026-12-21T06:38:39+00:00`)
+- Phase 1.1 & Phase 2 changes above were **subsequently pushed** to `candidate` at commit **`91e324de9a4cb4a6122cffd483e224d402aad201`**, verified by **QA Run #4 (`50731864828`) — `success` (`14/14` steps)** and **Pages Run #1145 (`50731863684`) — `success`** (`https://vuphuc1996.github.io/Toeic/`).
+- **Correction:** `docs/reports/DATA_DEVELOPMENT_ROADMAP.md` was **`modified` (`+65/-16`)** in `91e324d` (it already existed at `21d9ef53`), NOT newly created.
+- See `docs/reports/PHASE_2_1_REMOTE_ACCEPTANCE_RECONCILIATION.md` and `docs/reports/GITHUB_PAGES_DEPLOYMENT_AUDIT.md`.
