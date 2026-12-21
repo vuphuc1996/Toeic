@@ -89,6 +89,8 @@
       "questionIndex": 1,
       "questionId": "toeic-wish-would-rather-it-is-time:1",
       "selectionRationale": "Mandatory English-only #2 (GRAM-002-ENG-002)",
+      "stem": "I would rather you _____ the client before noon.",
+      "stemField": "prompt",
       "stemFlag": null,
       "choices": [
         "called",
@@ -141,6 +143,8 @@
       "questionIndex": 3,
       "questionId": "toeic-perfect-participle-having-v3:3",
       "selectionRationale": "Mandatory English-only #3 (GRAM-002-ENG-003)",
+      "stem": "Having been _____ of the price hike, buyers ordered early.",
+      "stemField": "prompt",
       "stemFlag": null,
       "choices": [
         "informed",

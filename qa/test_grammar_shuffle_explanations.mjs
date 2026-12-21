@@ -17,6 +17,8 @@ globalThis.document = {
 const { applyGrammarRuntimeOverrides, getResolvedGrammarQuestions } = await import('../assets/js/modules/grammar-overrides.js');
 const { formatExplanationHtml } = await import('../assets/js/modules/shared.js');
 
+const getQuestionStem = q => String(q?.question || q?.sentence || q?.prompt || '').trim();
+
 function stripTags(html) {
   return String(html || '').replace(/<[^>]+>/g, ' ').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
 }
@@ -187,7 +189,11 @@ function main() {
     assert(rawQ, `Missing raw pilot source question: ${lessonId}:${qi}`);
     assert.equal(q.answerIndex, rawQ.answerIndex, `answerIndex drifted for ${lessonId}:${qi}`);
     assert.deepEqual(q.choices, rawQ.choices, `choices drifted for ${lessonId}:${qi}`);
-    assert.equal(q.question || q.stem || '', rawQ.question || rawQ.stem || '', `stem drifted for ${lessonId}:${qi}`);
+    const resolvedStem = getQuestionStem(q);
+    const rawStem = getQuestionStem(rawQ);
+    assert(resolvedStem.length > 0, `Missing runtime stem for ${lessonId}:${qi}`);
+    assert(rawStem.length > 0, `Missing raw source stem for ${lessonId}:${qi}`);
+    assert.equal(resolvedStem, rawStem, `stem drifted for ${lessonId}:${qi}`);
 
     // Verify rich Vietnamese explanation & unique choiceExplanations with no generic fallback / no hardcoded letters.
     const expText = String(q.explanation || '').trim();

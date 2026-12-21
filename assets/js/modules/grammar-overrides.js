@@ -2117,7 +2117,7 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
         "'to complete' đúng: hoàn chỉnh cấu trúc bắt buộc 'ask + O (all staff) + to V' để diễn tả yêu cầu nhân viên điền xong biểu mẫu.",
         "'complete' (V0 không 'to') sai sau 'ask + tân ngữ'; chỉ một số động từ sai khiến như 'make/let/have' mới đi với V0.",
         "'completing' (V-ing) không dùng trực tiếp sau 'ask + tân ngữ' trong tiếng Anh chuẩn (dạng này hợp với 'keep/prevent... from').",
-        "'completed' (V2/V3) không diễn tả hành động yêu cầu chưa hoàn tất; chỉ dùng V3/ed khi làm tính từ bổ nghĩa cho danh từ (vd. 'the completed form')."
+        "'completed' (V2/V3) không phù hợp sau 'ask + O' trong cấu trúc này. Tuy nhiên, V3/ed còn được dùng trong thể bị động, thì hoàn thành và mệnh đề quan hệ rút gọn, ngoài chức năng tính từ (ví dụ: 'the completed form')."
       ],
       tip: "Nhóm động từ nhờ/yêu cầu thông dụng trong TOEIC (ask, tell, advise, remind, invite, require) + tân ngữ chỉ người + to V.",
       grammarRule: 'ask + Object + to-infinitive'
@@ -2316,7 +2316,7 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
         "'were' là động từ số nhiều ở quá khứ, sai về số đối với chủ ngữ số ít 'The list'.",
         "'be' là dạng nguyên mẫu không chia thì, không thể làm động từ chính khi không có trợ động từ khuyết thiếu (như will/must/can)."
       ],
-      tip: "Khi thấy 'N1 + of + N2', hãy che phần giới từ 'of + N2' để chia động từ theo danh từ chính N1.",
+      tip: "Với cụm N1 + of + N2, động từ thường hòa hợp với danh từ chính N1 (The list is...). Riêng các cụm chỉ lượng như some/most/a lot/percent of + N2, động từ thường phụ thuộc vào danh từ N2 (some employees are; some information is).",
       grammarRule: 'Singular Head Noun + of + Plural N + Singular Verb'
     }
   },
@@ -2436,7 +2436,7 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
         "'is' là động từ to be, không đứng trước động từ nguyên mẫu 'offer' (sau 'is' phải là V-ing/V3/adj/N).",
         "'has' là trợ động từ thì hoàn thành, phải đi với quá khứ phân từ 'offered' chứ không đi với V0 'offer'."
       ],
-      tip: "Thấy từ phủ định đầu câu (Rarely, Never, Seldom, Hardly, Only...): dùng đảo ngữ; kiểm tra động từ chính là V0 → chọn do/does/did tùy thì và số chủ ngữ.",
+      tip: "Với từ/cụm phủ định đứng đầu câu (Rarely, Never, Seldom, Hardly...), dùng đảo ngữ bằng cách đưa trợ động từ lên trước chủ ngữ. Với Only, chỉ đảo ngữ khi Only bổ nghĩa cho trạng ngữ, cụm trạng ngữ hoặc mệnh đề (Only after..., Only when...); không đảo trong trường hợp 'Only five employees attended...'. Chọn trợ động từ phù hợp: dùng do/does/did khi cần, hoặc đưa be/modal/have có sẵn lên trước chủ ngữ.",
       grammarRule: 'Rarely + do/does/did + S + V0'
     }
   },
@@ -2477,7 +2477,7 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       answerExplanation: "'because' đúng: phía sau chỗ trống là một mệnh đề đầy đủ 'the director was ill' (có S + V) giải thích NGUYÊN NHÂN tại sao cuộc họp bị hoãn. Ta cần liên từ chỉ lý do để nối hai mệnh đề này trong cùng một câu.",
       choiceExplanations: [
         "'because' đúng: liên từ chỉ nguyên nhân (bởi vì), đứng trước mệnh đề đầy đủ 'the director was ill' và khớp logic hoãn họp do giám đốc ốm.",
-        "'although' là liên từ đi với mệnh đề S + V nhưng mang nghĩa tương phản (mặc dù), làm câu ngược logic (giám đốc ốm lại đáng lẽ khiến họp bị hoãn chứ không mâu thuẫn).",
+        "'although' là liên từ chỉ tương phản. Trong câu này, việc giám đốc bị ốm là nguyên nhân trực tiếp khiến cuộc họp bị hoãn, không phải quan hệ tương phản.",
         "'therefore' là trạng từ liên kết chỉ kết quả (do đó), vừa ngược chiều nhân–quả vừa cần dấu chấm câu/chấm phẩy và dấu phẩy ('; therefore,').",
         "'despite' là giới từ nhượng bộ (mặc dù), không được đứng trước mệnh đề có động từ chia thì 'was ill' (chỉ đi với cụm danh từ hoặc V-ing)."
       ],
