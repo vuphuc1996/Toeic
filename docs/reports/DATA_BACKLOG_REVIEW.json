@@ -1,0 +1,1572 @@
+{
+  "repository": "vuphuc1996/Toeic",
+  "branch": "candidate",
+  "externalVerifiedCommit": "b34dc49e8766876df202052e882e5b21ab44af2e",
+  "previousImplementationCommit": "0d311b8f1d47b1878e92e9b6e847fa96ac0c28c1",
+  "githubActionsRunRef": "Run #2 (50722538042) — SUCCESS (external reference; local /app/applet has no .git/GitHub API access)",
+  "auditMode": "READ_ONLY_DATA_AND_RUNTIME",
+  "generatedAt": "2026-12-21T04:01:10+00:00",
+  "protectedBaselines": {
+    "data": {
+      "fileCount": 89,
+      "sha256": "3fcb02613a636c173f235a30a7518e16efa8f6a9b98b889ceb7f45def573a7f2"
+    },
+    "assetsListening": {
+      "fileCount": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    }
+  },
+  "reportType": "DATA_BACKLOG_READ_ONLY_REVIEW",
+  "DATA_001": {
+    "vocabTotalWords": 2454,
+    "duplicateNormalizedHeadwordGroups": [
+      {
+        "norm": "noncompliance",
+        "entries": [
+          {
+            "id": "non-compliance-n",
+            "word": "non-compliance",
+            "file": "data/vocabulary/N.json",
+            "uk": "",
+            "us": "/ˌnɑːn.kəmˈplaɪ.əns/",
+            "pos": [
+              "n"
+            ],
+            "meaningVi": "sự không tuân thủ quy định, luật hoặc tiêu chuẩn",
+            "tips": "",
+            "cefr": "B2"
+          },
+          {
+            "id": "noncompliance-n",
+            "word": "noncompliance",
+            "file": "data/vocabulary/N.json",
+            "uk": "",
+            "us": "/ˌnɑn.kəm.ˈplaɪ.əns/",
+            "pos": [
+              "n"
+            ],
+            "meaningVi": "sự không tuân thủ",
+            "tips": "",
+            "cefr": "C1"
+          }
+        ]
+      },
+      {
+        "norm": "noncompliant",
+        "entries": [
+          {
+            "id": "non-compliant-adj",
+            "word": "non-compliant",
+            "file": "data/vocabulary/N.json",
+            "uk": "",
+            "us": "/ˌnɑːn.kəmˈplaɪ.ənt/",
+            "pos": [
+              "adj"
+            ],
+            "meaningVi": "không tuân thủ; không đáp ứng một quy định hoặc tiêu chuẩn",
+            "tips": "",
+            "cefr": "B2"
+          },
+          {
+            "id": "noncompliant-adj",
+            "word": "noncompliant",
+            "file": "data/vocabulary/N.json",
+            "uk": "",
+            "us": "/ˌnɑːn.kəmˈplaɪ.ənt/",
+            "pos": [
+              "adj"
+            ],
+            "meaningVi": "không tuân thủ",
+            "tips": "",
+            "cefr": "C1"
+          }
+        ]
+      },
+      {
+        "norm": "perdiem",
+        "entries": [
+          {
+            "id": "per-diem-n",
+            "word": "per diem",
+            "file": "data/vocabulary/P.json",
+            "uk": "",
+            "us": "/ˌpɜːr ˈdiː.əm/",
+            "pos": [
+              "n",
+              "adj"
+            ],
+            "meaningVi": "phụ cấp theo ngày; tính theo ngày",
+            "tips": "",
+            "cefr": "C1"
+          },
+          {
+            "id": "perdiem-n",
+            "word": "per diem",
+            "file": "data/vocabulary/P.json",
+            "uk": "/pər ˈdiː.əm/",
+            "us": "/pər ˈdiː.əm/",
+            "pos": [
+              "n"
+            ],
+            "meaningVi": "công tác phí theo ngày",
+            "tips": "Mẹo: Tiếng Latin nghĩa là 'mỗi ngày'.",
+            "cefr": "C1"
+          }
+        ]
+      }
+    ],
+    "ukEqualsUsTotal": 441,
+    "suspectRhoticOrUsVowelTotal": 46,
+    "codaRTotal": 27,
+    "priorSpotCheckedCount": 7,
+    "unverifiedSuspectRhoticCount": 39,
+    "unverifiedSuspectRhoticWords": [
+      {
+        "id": "acquire-v",
+        "word": "acquire",
+        "ipa": "/əˈkwaɪər/",
+        "file": "data/vocabulary/A.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "ameliorate-v",
+        "word": "ameliorate",
+        "ipa": "/əˈmiːliəreɪt/",
+        "file": "data/vocabulary/A.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "aspiring-a",
+        "word": "aspiring",
+        "ipa": "/əˈspaɪərɪŋ/",
+        "file": "data/vocabulary/A.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "augur-v",
+        "word": "augur",
+        "ipa": "/ˈɔː.ɡər/",
+        "file": "data/vocabulary/A.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "austere-a",
+        "word": "austere",
+        "ipa": "/ɔːˈstɪər/",
+        "file": "data/vocabulary/A.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "belabor-v",
+        "word": "belabor",
+        "ipa": "/bɪˈleɪ.bər/",
+        "file": "data/vocabulary/B.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "candor-n",
+        "word": "candor",
+        "ipa": "/ˈkæn.dər/",
+        "file": "data/vocabulary/C.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "carte-n",
+        "word": "carte",
+        "ipa": "/kɑːrt/",
+        "file": "data/vocabulary/C.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "censure-v",
+        "word": "censure",
+        "ipa": "/ˈsen.ʃər/",
+        "file": "data/vocabulary/C.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "conciliatory-a",
+        "word": "conciliatory",
+        "ipa": "/kənˈsɪliətəri/",
+        "file": "data/vocabulary/C.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "conjecture-n",
+        "word": "conjecture",
+        "ipa": "/kənˈdʒek.tʃər/",
+        "file": "data/vocabulary/C.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "counteract-v",
+        "word": "counteract",
+        "ipa": "/ˌkaʊntərˈækt/",
+        "file": "data/vocabulary/C.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "decelerate-v",
+        "word": "decelerate",
+        "ipa": "/diːˈseləreɪt/",
+        "file": "data/vocabulary/D.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "decipher-v",
+        "word": "decipher",
+        "ipa": "/dɪˈsaɪfər/",
+        "file": "data/vocabulary/D.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "deference-n",
+        "word": "deference",
+        "ipa": "/ˈdef.ər.əns/",
+        "file": "data/vocabulary/D.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "degenerate-v",
+        "word": "degenerate",
+        "ipa": "/dɪˈdʒenəreɪt/",
+        "file": "data/vocabulary/D.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "demeanor-n",
+        "word": "demeanor",
+        "ipa": "/dɪˈmiː.nər/",
+        "file": "data/vocabulary/D.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "demur-v",
+        "word": "demur",
+        "ipa": "/dɪˈmɜːr/",
+        "file": "data/vocabulary/D.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "dexterous-a",
+        "word": "dexterous",
+        "ipa": "/ˈdekstərəs/",
+        "file": "data/vocabulary/D.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "disparate-a",
+        "word": "disparate",
+        "ipa": "/ˈdɪspərət/",
+        "file": "data/vocabulary/D.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "engender-v",
+        "word": "engender",
+        "ipa": "/ɪnˈdʒendər/",
+        "file": "data/vocabulary/E.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "enumerate-v",
+        "word": "enumerate",
+        "ipa": "/ɪˈnjuːməreɪt/",
+        "file": "data/vocabulary/E.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "ephemeral-a",
+        "word": "ephemeral",
+        "ipa": "/ɪˈfemərəl/",
+        "file": "data/vocabulary/E.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "exasperate-v",
+        "word": "exasperate",
+        "ipa": "/ɪɡˈzæspəreɪt/",
+        "file": "data/vocabulary/E.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "exemplary-a",
+        "word": "exemplary",
+        "ipa": "/ɪɡˈzempləri/",
+        "file": "data/vocabulary/E.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "expire-v",
+        "word": "expire",
+        "ipa": "/ɪkˈspaɪər/",
+        "file": "data/vocabulary/E.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "impoverish-v",
+        "word": "impoverish",
+        "ipa": "/ɪmˈpɒvərɪʃ/",
+        "file": "data/vocabulary/I.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "inaugurate-v",
+        "word": "inaugurate",
+        "ipa": "/ɪˈnɔːɡjəreɪt/",
+        "file": "data/vocabulary/I.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "juncture-n",
+        "word": "juncture",
+        "ipa": "/ˈdʒʌŋk.tʃər/",
+        "file": "data/vocabulary/J.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "proliferate-v",
+        "word": "proliferate",
+        "ipa": "/prəˈlɪfəreɪt/",
+        "file": "data/vocabulary/P.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "prosper-v",
+        "word": "prosper",
+        "ipa": "/ˈprɒspər/",
+        "file": "data/vocabulary/P.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "reiterate-v",
+        "word": "reiterate",
+        "ipa": "/riˈɪtəreɪt/",
+        "file": "data/vocabulary/R.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "render-v",
+        "word": "render",
+        "ipa": "/ˈrendər/",
+        "file": "data/vocabulary/R.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "rigorous-a",
+        "word": "rigorous",
+        "ipa": "/ˈrɪɡərəs/",
+        "file": "data/vocabulary/R.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "rudimentary-a",
+        "word": "rudimentary",
+        "ipa": "/ˌruːdɪˈmentəri/",
+        "file": "data/vocabulary/R.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "saturate-v",
+        "word": "saturate",
+        "ipa": "/ˈsætʃəreɪt/",
+        "file": "data/vocabulary/S.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "sever-v",
+        "word": "sever",
+        "ipa": "/ˈsev.ər/",
+        "file": "data/vocabulary/S.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "tolerate-v",
+        "word": "tolerate",
+        "ipa": "/ˈtɒləreɪt/",
+        "file": "data/vocabulary/T.json",
+        "hasCodaR": false,
+        "priorSpotChecked": false
+      },
+      {
+        "id": "trigger-v",
+        "word": "trigger",
+        "ipa": "/ˈtrɪɡər/",
+        "file": "data/vocabulary/T.json",
+        "hasCodaR": true,
+        "priorSpotChecked": false
+      }
+    ],
+    "note": "No US IPA was copied into UK IPA. Unverified rhotic pairs require dictionary lookup (Cambridge/Oxford/MW) before any editorial edit."
+  },
+  "DATA_002": {
+    "missingUkIpaCount": 1830,
+    "missingUkIpaSample": [
+      {
+        "id": "abide-v",
+        "word": "abide",
+        "us": "/əˈbaɪd/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "abolish-v",
+        "word": "abolish",
+        "us": "/əˈbɑː.lɪʃ/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "abrupt-adj",
+        "word": "abrupt",
+        "us": "/əˈbrʌpt/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "absence-n",
+        "word": "absence",
+        "us": "/ˈæb.səns/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "absenteeism-n",
+        "word": "absenteeism",
+        "us": "/ˌæb.sən.ˈti.ɪ.zəm/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "absorb-v",
+        "word": "absorb",
+        "us": "/əbˈsɔːrb/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "abstract-adj",
+        "word": "abstract",
+        "us": "/ˈæb.strækt/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accelerate-v",
+        "word": "accelerate",
+        "us": "/əkˈsel.ɚ.eɪt/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accentuate-v",
+        "word": "accentuate",
+        "us": "/əkˈsen.tʃu.eɪt/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accept-v",
+        "word": "accept",
+        "us": "/əkˈsept/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "access-nv",
+        "word": "access",
+        "us": "/ˈæk.ses/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "access-badge-n",
+        "word": "access badge",
+        "us": "/ˈæk.ses bædʒ/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "access-panel-n",
+        "word": "access panel",
+        "us": "/ˈæk.ses ˈpæn.əl/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accessibility-n",
+        "word": "accessibility",
+        "us": "/ˌæk.se.sə.ˈbɪ.lɪ.ti/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accessible-adj",
+        "word": "accessible",
+        "us": "/æk.ˈse.sə.bəl/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accident-n",
+        "word": "accident",
+        "us": "/ˈæk.sə.dənt/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "acclaim-n",
+        "word": "acclaim",
+        "us": "/əˈkleɪm/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accommodate-v",
+        "word": "accommodate",
+        "us": "/əˈkɑː.mə.deɪt/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accommodating-adj",
+        "word": "accommodating",
+        "us": "/əˈkɑː.mə.deɪ.tɪŋ/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accommodation-n",
+        "word": "accommodation",
+        "us": "/əˌkɑː.məˈdeɪ.ʃən/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accomplish-v",
+        "word": "accomplish",
+        "us": "/ə.ˈkɑm.plɪʃ/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accord-n",
+        "word": "accord",
+        "us": "/əˈkɔːrd/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accordance-n",
+        "word": "accordance",
+        "us": "/ə.ˈkɔr.dəns/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accordingly-adv",
+        "word": "accordingly",
+        "us": "/əˈkɔːr.dɪŋ.li/",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "account-holder-n",
+        "word": "account holder",
+        "us": "/əˈkaʊnt ˌhoʊl.dɚ/",
+        "file": "data/vocabulary/A.json"
+      }
+    ],
+    "missingUsIpaCount": 0,
+    "missingTipsCount": 1725,
+    "missingTipsSample": [
+      {
+        "id": "abide-v",
+        "word": "abide",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "abolish-v",
+        "word": "abolish",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "abrupt-adj",
+        "word": "abrupt",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "absence-n",
+        "word": "absence",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "absenteeism-n",
+        "word": "absenteeism",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "absorb-v",
+        "word": "absorb",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "abstract-adj",
+        "word": "abstract",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accelerate-v",
+        "word": "accelerate",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accentuate-v",
+        "word": "accentuate",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accept-v",
+        "word": "accept",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "access-nv",
+        "word": "access",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "access-badge-n",
+        "word": "access badge",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "access-panel-n",
+        "word": "access panel",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accessibility-n",
+        "word": "accessibility",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accessible-adj",
+        "word": "accessible",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accident-n",
+        "word": "accident",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "acclaim-n",
+        "word": "acclaim",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accommodate-v",
+        "word": "accommodate",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accommodating-adj",
+        "word": "accommodating",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accommodation-n",
+        "word": "accommodation",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accomplish-v",
+        "word": "accomplish",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accord-n",
+        "word": "accord",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accordance-n",
+        "word": "accordance",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "accordingly-adv",
+        "word": "accordingly",
+        "file": "data/vocabulary/A.json"
+      },
+      {
+        "id": "account-holder-n",
+        "word": "account holder",
+        "file": "data/vocabulary/A.json"
+      }
+    ],
+    "idSuffixMismatch_strictSinglePos": {
+      "count": 7,
+      "items": [
+        {
+          "id": "biodegradable-n",
+          "word": "biodegradable",
+          "idSuffix": "n",
+          "firstPos": "adj",
+          "allPos": [
+            "adj"
+          ],
+          "file": "data/vocabulary/B.json"
+        },
+        {
+          "id": "enroll-n",
+          "word": "enroll",
+          "idSuffix": "n",
+          "firstPos": "v",
+          "allPos": [
+            "v"
+          ],
+          "file": "data/vocabulary/E.json"
+        },
+        {
+          "id": "nevertheless-adj",
+          "word": "nevertheless",
+          "idSuffix": "adj",
+          "firstPos": "adv",
+          "allPos": [
+            "adv"
+          ],
+          "file": "data/vocabulary/N.json"
+        },
+        {
+          "id": "protective-n",
+          "word": "protective",
+          "idSuffix": "n",
+          "firstPos": "adj",
+          "allPos": [
+            "adj"
+          ],
+          "file": "data/vocabulary/P.json"
+        },
+        {
+          "id": "recycle-n",
+          "word": "recycle",
+          "idSuffix": "n",
+          "firstPos": "v",
+          "allPos": [
+            "v"
+          ],
+          "file": "data/vocabulary/R.json"
+        },
+        {
+          "id": "renewable-n",
+          "word": "renewable",
+          "idSuffix": "n",
+          "firstPos": "adj",
+          "allPos": [
+            "adj"
+          ],
+          "file": "data/vocabulary/R.json"
+        },
+        {
+          "id": "sanitize-n",
+          "word": "sanitize",
+          "idSuffix": "n",
+          "firstPos": "v",
+          "allPos": [
+            "v"
+          ],
+          "file": "data/vocabulary/S.json"
+        }
+      ],
+      "note": "Confirmed single-POS suffix mismatches where id suffix disagrees with ALL senses[].pos. Do NOT rename IDs blindly because IndexedDB learner progress is keyed by wordId; require alias map if normalized."
+    },
+    "idSuffixMismatch_shorthandOrMultiPos": {
+      "count": 195,
+      "note": "Includes shorthand -a for adj, compound suffixes (-nv/-vn), and words where suffix matches a secondary sense POS; do NOT rename IDs blindly (would break IndexedDB progress keys).",
+      "compoundMovedFromStrict": [
+        {
+          "id": "emergency-nadj",
+          "word": "emergency",
+          "idSuffix": "nadj",
+          "firstPos": "n",
+          "allPos": [
+            "n",
+            "adj"
+          ],
+          "file": "data/vocabulary/E.json"
+        },
+        {
+          "id": "zero-nadj",
+          "word": "zero",
+          "idSuffix": "nadj",
+          "firstPos": "n",
+          "allPos": [
+            "n",
+            "adj"
+          ],
+          "file": "data/vocabulary/Z.json"
+        }
+      ]
+    },
+    "part5": {
+      "total": 4003,
+      "byStatus": {
+        "verified": 508,
+        "archived-duplicate": 106,
+        "approved": 3389
+      },
+      "missingTipCount": 2443,
+      "missingTipByStatus": {
+        "approved": 2441,
+        "archived-duplicate": 2
+      },
+      "sampleMissingTip": [
+        {
+          "id": "p5-new-001",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-002",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-003",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-004",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-005",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-006",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-007",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-008",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-009",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-010",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-011",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-012",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-013",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-014",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-015",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-016",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-017",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-018",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-019",
+          "status": "approved",
+          "part": "Part 5"
+        },
+        {
+          "id": "p5-new-020",
+          "status": "approved",
+          "part": "Part 5"
+        }
+      ]
+    }
+  },
+  "DATA_003": {
+    "listening": {
+      "total": 337,
+      "byStatus": {
+        "reserve-pending-independent-review (active=false)": 94,
+        "unset (active=true)": 243
+      },
+      "byPartAndStatus": {
+        "Part 1": {
+          "reserve-pending-independent-review": 4,
+          "unset": 8
+        },
+        "Part 2": {
+          "unset": 107,
+          "reserve-pending-independent-review": 38
+        },
+        "Part 3": {
+          "unset": 68,
+          "reserve-pending-independent-review": 28
+        },
+        "Part 4": {
+          "unset": 60,
+          "reserve-pending-independent-review": 24
+        }
+      },
+      "withPhoto": 12,
+      "activePart1MissingPhoto": []
+    },
+    "reading": {
+      "total": 162,
+      "byStatus": {
+        "unset (mockEligible=true)": 28,
+        "archived-reading-part5 (mockEligible=true)": 13,
+        "internal-editorial-reviewed (mockEligible=true)": 10,
+        "reserve-pending-independent-review (mockEligible=true)": 22,
+        "approved (mockEligible=true)": 77,
+        "verified (mockEligible=true)": 12
+      },
+      "byPartAndStatus": {
+        "Part 7": {
+          "unset": 24,
+          "internal-editorial-reviewed": 6,
+          "reserve-pending-independent-review": 22,
+          "approved": 61,
+          "verified": 8
+        },
+        "Part 5": {
+          "archived-reading-part5": 13
+        },
+        "Part 6": {
+          "unset": 4,
+          "internal-editorial-reviewed": 4,
+          "approved": 16,
+          "verified": 4
+        }
+      }
+    },
+    "assetsListening": {
+      "totalFiles": 13,
+      "realAudioFilesCount": 0,
+      "imageFilesCount": 12,
+      "attributionFiles": [
+        "ATTRIBUTION.csv"
+      ],
+      "files": [
+        "ATTRIBUTION.csv",
+        "part1-airport-suitcase.jpg",
+        "part1-construction-plans.jpg",
+        "part1-laboratory-bench.jpg",
+        "part1-meeting-documents.jpg",
+        "part1-office-cleaning.jpg",
+        "part1-photocopier.jpg",
+        "part1-presentation-room.jpg",
+        "part1-reception-plant.jpg",
+        "part1-restaurant-setting.jpg",
+        "part1-supermarket-shelf.jpg",
+        "part1-technician-inspection.jpg",
+        "part1-warehouse-box.jpg"
+      ]
+    },
+    "ttsLimitationNote": "Playback relies entirely on browser Web Speech API TTS; voice availability, accent fidelity (UK/US/AU), pacing, and offline behavior vary across iOS Safari, Android Chrome, and desktop OSes.",
+    "runtimeFiltersVerified": {
+      "reading": "loader.js:292 excludes archived-reading-part5 (13); content.js:944 and learn.js:2008/2084 exclude reserve-pending-independent-review (22) => 127 usable passages (28 unset + 77 approved + 12 verified + 10 internal-editorial-reviewed)",
+      "listening": "content.js:704 and learn.js:1996/2072 exclude reserve-pending-independent-review (94) => 243 active items; 0 real audio files in assets/listening/**"
+    }
+  },
+  "DATA_004": {
+    "vocabBatchFilesCount": 39,
+    "missingBatchNumbers": [
+      "batch-027.json"
+    ],
+    "referencedInManifestCount": 39,
+    "referencedInRuntimeJsCount": 0,
+    "batchWordsNotInAZCount": 0,
+    "batchWordsNotInAZ": [],
+    "batches": [
+      {
+        "file": "batch-001.json",
+        "bytes": 1157,
+        "schemaKind": "string_headword_list",
+        "batchMeta": "VOCAB-BATCH-001",
+        "status": "draft-review",
+        "focus": null,
+        "entryCount": 35,
+        "matchedInAZ": 35,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-002.json",
+        "bytes": 1494,
+        "schemaKind": "string_headword_list",
+        "batchMeta": "VOCAB-BATCH-002",
+        "status": "draft-review",
+        "focus": null,
+        "entryCount": 44,
+        "matchedInAZ": 44,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-003.json",
+        "bytes": 2225,
+        "schemaKind": "string_headword_list",
+        "batchMeta": "VOCAB-BATCH-003",
+        "status": "draft-review",
+        "focus": null,
+        "entryCount": 75,
+        "matchedInAZ": 75,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-004.json",
+        "bytes": 68928,
+        "schemaKind": "object_entries",
+        "batchMeta": "004",
+        "status": null,
+        "focus": "TOEIC comprehensive expansion",
+        "entryCount": 79,
+        "matchedInAZ": 79,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-005.json",
+        "bytes": 105621,
+        "schemaKind": "object_entries",
+        "batchMeta": "005",
+        "status": null,
+        "focus": "TOEIC comprehensive expansion: HR, finance, legal, business operations and workplace",
+        "entryCount": 118,
+        "matchedInAZ": 118,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-006.json",
+        "bytes": 46613,
+        "schemaKind": "object_entries",
+        "batchMeta": "006",
+        "status": null,
+        "focus": "TOEIC vocabulary expansion: corporate operations, finance, HR, legal and workplace communication",
+        "entryCount": 43,
+        "matchedInAZ": 43,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-007.json",
+        "bytes": 7793,
+        "schemaKind": "object_entries",
+        "batchMeta": "007",
+        "status": null,
+        "focus": "TOEIC vocabulary expansion: procurement, finance, HR, logistics and corporate operations",
+        "entryCount": 8,
+        "matchedInAZ": 8,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-008.json",
+        "bytes": 15236,
+        "schemaKind": "object_entries",
+        "batchMeta": "008",
+        "status": null,
+        "focus": "TOEIC vocabulary: accounting and finance, logistics, inventory operations, contracts and HR records",
+        "entryCount": 13,
+        "matchedInAZ": 13,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-009.json",
+        "bytes": 40854,
+        "schemaKind": "object_entries",
+        "batchMeta": "009",
+        "status": null,
+        "focus": "TOEIC vocabulary expansion: finance, legal compliance, procurement, HR and logistics",
+        "entryCount": 34,
+        "matchedInAZ": 34,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-010.json",
+        "bytes": 47472,
+        "schemaKind": "object_entries",
+        "batchMeta": "010",
+        "status": null,
+        "focus": "TOEIC vocabulary expansion: manufacturing, operations, quality assurance, maintenance, and supply chain",
+        "entryCount": 37,
+        "matchedInAZ": 37,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-011.json",
+        "bytes": 43625,
+        "schemaKind": "object_entries",
+        "batchMeta": "011",
+        "status": null,
+        "focus": "TOEIC vocabulary expansion: Travel operations and Customer Service",
+        "entryCount": 37,
+        "matchedInAZ": 37,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-012.json",
+        "bytes": 44749,
+        "schemaKind": "object_entries",
+        "batchMeta": "012",
+        "status": null,
+        "focus": "TOEIC vocabulary expansion: Contracts, Legal Procedures and Facilities Management",
+        "entryCount": 37,
+        "matchedInAZ": 37,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-013.json",
+        "bytes": 5668,
+        "schemaKind": "object_entries",
+        "batchMeta": "013",
+        "status": null,
+        "focus": "TOEIC vocabulary expansion: workplace coordination, office administration, HR and business operations",
+        "entryCount": 4,
+        "matchedInAZ": 4,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-014.json",
+        "bytes": 13859,
+        "schemaKind": "empty",
+        "batchMeta": "014",
+        "status": null,
+        "focus": null,
+        "entryCount": 0,
+        "matchedInAZ": 0,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-015.json",
+        "bytes": 975,
+        "schemaKind": "empty",
+        "batchMeta": "015",
+        "status": null,
+        "focus": null,
+        "entryCount": 0,
+        "matchedInAZ": 0,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-016.json",
+        "bytes": 8320,
+        "schemaKind": "empty",
+        "batchMeta": "016",
+        "status": null,
+        "focus": null,
+        "entryCount": 0,
+        "matchedInAZ": 0,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-017.json",
+        "bytes": 16141,
+        "schemaKind": "empty",
+        "batchMeta": "017",
+        "status": null,
+        "focus": null,
+        "entryCount": 0,
+        "matchedInAZ": 0,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-018.json",
+        "bytes": 1891,
+        "schemaKind": "empty",
+        "batchMeta": "018",
+        "status": null,
+        "focus": null,
+        "entryCount": 0,
+        "matchedInAZ": 0,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-019.json",
+        "bytes": 1546,
+        "schemaKind": "empty",
+        "batchMeta": null,
+        "status": null,
+        "focus": null,
+        "entryCount": 0,
+        "matchedInAZ": 0,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-020.json",
+        "bytes": 1642,
+        "schemaKind": "empty",
+        "batchMeta": null,
+        "status": null,
+        "focus": null,
+        "entryCount": 0,
+        "matchedInAZ": 0,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-021.json",
+        "bytes": 4508,
+        "schemaKind": "empty",
+        "batchMeta": "021",
+        "status": null,
+        "focus": null,
+        "entryCount": 0,
+        "matchedInAZ": 0,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-022.json",
+        "bytes": 2167,
+        "schemaKind": "empty",
+        "batchMeta": "022",
+        "status": null,
+        "focus": null,
+        "entryCount": 0,
+        "matchedInAZ": 0,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-023.json",
+        "bytes": 4389,
+        "schemaKind": "empty",
+        "batchMeta": "023",
+        "status": null,
+        "focus": null,
+        "entryCount": 0,
+        "matchedInAZ": 0,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-024.json",
+        "bytes": 4407,
+        "schemaKind": "empty",
+        "batchMeta": "024",
+        "status": null,
+        "focus": null,
+        "entryCount": 0,
+        "matchedInAZ": 0,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-025.json",
+        "bytes": 3884,
+        "schemaKind": "empty",
+        "batchMeta": "025",
+        "status": null,
+        "focus": null,
+        "entryCount": 0,
+        "matchedInAZ": 0,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-026.json",
+        "bytes": 50160,
+        "schemaKind": "object_entries",
+        "batchMeta": "026",
+        "status": null,
+        "focus": "TOEIC high-frequency derivational vocabulary expansion resolving 40 Word Family graph missing canonical targets with CMUdict single-pronunciation US IPA and reciprocal sense-matched links",
+        "entryCount": 40,
+        "matchedInAZ": 40,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-028.json",
+        "bytes": 44451,
+        "schemaKind": "object_entries",
+        "batchMeta": "028",
+        "status": null,
+        "focus": "TOEIC workplace Contracts / Legal Administration and Facilities / Property Maintenance vocabulary",
+        "entryCount": 40,
+        "matchedInAZ": 40,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-029.json",
+        "bytes": 64786,
+        "schemaKind": "object_entries",
+        "batchMeta": "029",
+        "status": null,
+        "focus": "TOEIC workplace Finance & Accounting, Procurement & Logistics, Human Resources, Marketing & Customer Service, and Corporate Events & IT Operations vocabulary",
+        "entryCount": 60,
+        "matchedInAZ": 60,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-030.json",
+        "bytes": 20735,
+        "schemaKind": "empty",
+        "batchMeta": "030",
+        "status": null,
+        "focus": null,
+        "entryCount": 0,
+        "matchedInAZ": 0,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-031.json",
+        "bytes": 40823,
+        "schemaKind": "object_entries",
+        "batchMeta": "031",
+        "status": null,
+        "focus": "Under-covered TOEIC domains: Procurement & Contracts, Logistics & Shipping, Accounting & Finance, HR & Workplace Policy, Facilities & Safety, and Customer Service & Business Travel",
+        "entryCount": 33,
+        "matchedInAZ": 33,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-032.json",
+        "bytes": 47235,
+        "schemaKind": "object_entries",
+        "batchMeta": "032",
+        "status": null,
+        "focus": "TOEIC workplace operations: HR and payroll, accounting, purchasing, logistics, customs, facilities, and trade compliance",
+        "entryCount": 40,
+        "matchedInAZ": 40,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-033.json",
+        "bytes": 70020,
+        "schemaKind": "object_entries",
+        "batchMeta": "033",
+        "status": null,
+        "focus": "Balanced TOEIC Listening & Reading non-noun expansion (verbs, adjectives, adverbs) across high-utility workplace, travel, hotel, customer, legal, finance, shipping, and meeting contexts with Cambridge-verified US IPA",
+        "entryCount": 40,
+        "matchedInAZ": 40,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-034.json",
+        "bytes": 71697,
+        "schemaKind": "object_entries",
+        "batchMeta": "034",
+        "status": null,
+        "focus": "Balanced TOEIC Listening & Reading non-noun expansion (verbs, adjectives, adverbs) across high-utility workplace, finance, banking, purchasing, logistics, and quality contexts with Cambridge-verified US IPA",
+        "entryCount": 40,
+        "matchedInAZ": 40,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-035.json",
+        "bytes": 13423,
+        "schemaKind": "object_entries",
+        "batchMeta": "035",
+        "status": null,
+        "focus": "Source-verified TOEIC/business vocabulary: accountability, debrief, follow-up, shortfall, turnaround, warehousing and workstation.",
+        "entryCount": 7,
+        "matchedInAZ": 7,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-036.json",
+        "bytes": 85337,
+        "schemaKind": "object_entries",
+        "batchMeta": "036",
+        "status": null,
+        "focus": "Major source-verified TOEIC/business expansion across HR, finance, procurement, logistics, compliance, and customer operations.",
+        "entryCount": 50,
+        "matchedInAZ": 50,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-037.json",
+        "bytes": 18935,
+        "schemaKind": "object_entries",
+        "batchMeta": "037",
+        "status": null,
+        "focus": "TOEIC finance, accounting, credit, business administration, retail operations and insurance",
+        "entryCount": 10,
+        "matchedInAZ": 10,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-038.json",
+        "bytes": 19439,
+        "schemaKind": "object_entries",
+        "batchMeta": "038",
+        "status": null,
+        "focus": "TOEIC banking, lending, card transactions and payment administration",
+        "entryCount": 10,
+        "matchedInAZ": 10,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-039.json",
+        "bytes": 59066,
+        "schemaKind": "object_entries",
+        "batchMeta": "039",
+        "status": null,
+        "focus": "TOEIC accounting, credit risk, lending, insurance, pensions and tax administration",
+        "entryCount": 32,
+        "matchedInAZ": 32,
+        "unmatchedInAZ": 0
+      },
+      {
+        "file": "batch-040.json",
+        "bytes": 59670,
+        "schemaKind": "object_entries",
+        "batchMeta": "040",
+        "status": null,
+        "focus": "TOEIC corporate accounting, financial reporting, banking controls, tax administration and currency valuation",
+        "entryCount": 30,
+        "matchedInAZ": 30,
+        "unmatchedInAZ": 0
+      }
+    ],
+    "unlinkedLearningPathMetadata": [
+      {
+        "file": "data/learning-path/foundation-reading-extended.json",
+        "bytes": 39199,
+        "inManifest": true,
+        "referencedInRuntimeJs": false,
+        "topKeys": [
+          "schemaVersion",
+          "version",
+          "title",
+          "description",
+          "evidencePolicy",
+          "passages"
+        ],
+        "recordCount": 13,
+        "runtimePolicy": {
+          "scope": "extended-reading-practice-only; separate from original reading evidence; not CEFR certification or independent reading mastery",
+          "minimumUniqueQuestions": 3,
+          "practiceAccuracyThreshold": 0.67,
+          "storageKey": "toeic:foundation-reading-progress:v1",
+          "progressScopeSuffix": "reading2",
+          "editorialStatus": "pending-independent-editorial-review"
+        },
+        "classification": "USABLE_CONTENT_AWAITING_PRODUCT_DECISION"
+      },
+      {
+        "file": "data/learning-path/objective-criterion-map.json",
+        "bytes": 476626,
+        "inManifest": true,
+        "referencedInRuntimeJs": false,
+        "topKeys": [
+          "schemaVersion",
+          "title",
+          "sourcePolicy",
+          "runtimePolicy",
+          "mappings",
+          "mappingCountsByCriterion",
+          "uniqueQuestionCount"
+        ],
+        "recordCount": 1163,
+        "runtimePolicy": "Evidence is collected only after a completed learner response. Mapping counts are inventory coverage, not learner mastery. Every criterion retains its own minimum unique-item count and threshold. Editorial gates continue to override practice status.",
+        "classification": "OBJECTIVE_MAPPING_METADATA_AWAITING_RUBRIC_UI"
+      },
+      {
+        "file": "data/learning-path/objective-outcomes.json",
+        "bytes": 29649,
+        "inManifest": true,
+        "referencedInRuntimeJs": false,
+        "topKeys": [
+          "schemaVersion",
+          "title",
+          "policy",
+          "objectives"
+        ],
+        "recordCount": 11,
+        "runtimePolicy": {
+          "masteryRequires": "minimum_unique_items_and_threshold",
+          "minimumUniqueItems": 10,
+          "defaultThreshold": 0.8,
+          "retestPolicy": "A later attempt may update mastery; retain attempt history.",
+          "scopeWarning": "Across all 33 criteria, Foundation retains 6/6 criterion-level local evidence paths. The TOEIC objectives now have explicit stable-question mappings for 26/27 sub-skill criteria; one criterion (listening-part-1-paraphrase-recognition) remains defined but deliberately uninstrumented because the approved Part 1 bank holds 8 items (below the 10-item minimum) and the 1 reserve photo remains pending independent review. Evidence is stored learner-locally under the existing objectiveProgress record without an IndexedDB schema migration. The map covers 1,163 criterion/question links across 651 unique stable question IDs; links are inventory coverage, not learner mastery. Every criterion still requires at least its declared minimum of unique observed items and its declared threshold. Optional Grammar and Reading Part 5 explanation rubrics are learner self-reports. Separate Part 5 timed_accuracy uses a 30-second internal practice target only. Listening reserve remains excluded; Reading Part 7 and Separate Part 5 editorial gates remain active. No CEFR/ETS certification is implied.",
+          "scoreTypes": [
+            "correct_rate",
+            "delayed_correct_rate",
+            "timed_accuracy",
+            "rubric_score",
+            "explanation_rubric"
+          ]
+        },
+        "classification": "OBJECTIVE_MAPPING_METADATA_AWAITING_RUBRIC_UI"
+      },
+      {
+        "file": "data/learning-path/objective-resource-map.json",
+        "bytes": 17608,
+        "inManifest": true,
+        "referencedInRuntimeJs": false,
+        "topKeys": [
+          "schemaVersion",
+          "title",
+          "scope",
+          "objectives"
+        ],
+        "recordCount": 11,
+        "runtimePolicy": null,
+        "classification": "OBJECTIVE_MAPPING_METADATA_AWAITING_RUBRIC_UI"
+      },
+      {
+        "file": "data/learning-path/placement-objective-map.json",
+        "bytes": 4150,
+        "inManifest": true,
+        "referencedInRuntimeJs": false,
+        "topKeys": [
+          "schemaVersion",
+          "title",
+          "scope",
+          "domains",
+          "questionMappings"
+        ],
+        "recordCount": 20,
+        "runtimePolicy": null,
+        "classification": "OBJECTIVE_MAPPING_METADATA_AWAITING_RUBRIC_UI"
+      }
+    ]
+  }
+}

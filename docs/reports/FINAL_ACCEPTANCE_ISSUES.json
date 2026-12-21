@@ -1,0 +1,188 @@
+{
+  "reportType": "FINAL_ACCEPTANCE_ISSUES",
+  "generatedAt": "2026-12-21T04:01:10+00:00",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "candidate",
+  "latestVerifiedCommit": "b34dc49e8766876df202052e882e5b21ab44af2e",
+  "previousImplementationCommit": "0d311b8f1d47b1878e92e9b6e847fa96ac0c28c1",
+  "githubActionsRunRef": "Run #2 (50722538042) — SUCCESS",
+  "auditMode": "READ_ONLY",
+  "issues": [
+    {
+      "id": "MOB-001",
+      "file": "sw.js; assets/js/data/loader.js; assets/js/modules/learn.js; assets/js/modules/content.js",
+      "recordOrQuestionId": "REAL_DEVICE_MATRIX (iOS Safari, Android Chrome)",
+      "evidence": "All P0-P2 checks passed in headless Playwright Chromium and GitHub Actions Run #2 (50722538042), but physical mobile devices (cold-start PWA offline, storage quota eviction, native TTS voices, VoiceOver/TalkBack, hardware mic recording) have not been tested.",
+      "severity": "P1",
+      "category": "REAL_DEVICE_VERIFICATION",
+      "proposedFix": "Execute manual acceptance checklist on at least 1 iOS Safari device and 1 Android Chrome device before declaring P0-P2 100% complete.",
+      "impactScope": "Offline reliability, Mock Test/Listening audio playback, Speaking mic capture, accessibility on mobile devices.",
+      "status": "NEEDS_PRODUCT_DECISION"
+    },
+    {
+      "id": "GRAM-002-ENG-001",
+      "file": "data/grammar/lessons.json#exercises[]",
+      "recordOrQuestionId": "verb-patterns-toeic / verb-patterns-toeic-ex-3",
+      "evidence": "Current explanation is English-only ('Ask + object + to-infinitive: asked all staff to complete.') and choiceExplanations uses generic fallback template.",
+      "severity": "P2",
+      "category": "GRAMMAR_EXPLANATION_LANGUAGE",
+      "proposedFix": "Translate base rationale to Vietnamese and author specific distractor explanations for 'complete', 'completing', and 'completed' (no generic template).",
+      "impactScope": "Grammar practice UX for Vietnamese learners on lesson verb-patterns-toeic.",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "GRAM-002-ENG-002",
+      "file": "data/grammar/lessons.json#questions[]",
+      "recordOrQuestionId": "toeic-wish-would-rather-it-is-time / toeic-wish-would-rather-it-is-time:1",
+      "evidence": "Current explanation is English-only (\"'would rather + S2 + V2/ed' -> 'called'.\") and choiceExplanations uses generic fallback template.",
+      "severity": "P2",
+      "category": "GRAMMAR_EXPLANATION_LANGUAGE",
+      "proposedFix": "Provide Vietnamese rule explanation for subjunctive past with 'would rather + S2' and per-choice reasons for 'call', 'calling', 'to call'.",
+      "impactScope": "Grammar practice UX on lesson toeic-wish-would-rather-it-is-time.",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "GRAM-002-ENG-003",
+      "file": "data/grammar/lessons.json#questions[]",
+      "recordOrQuestionId": "toeic-perfect-participle-having-v3 / toeic-perfect-participle-having-v3:3",
+      "evidence": "Current explanation is English-only (\"'Having been + V3/ed' -> 'informed'.\") and choiceExplanations uses generic fallback template.",
+      "severity": "P2",
+      "category": "GRAMMAR_EXPLANATION_LANGUAGE",
+      "proposedFix": "Provide Vietnamese rule explanation for passive perfect participle and per-choice reasons for 'inform', 'informing', 'to inform'.",
+      "impactScope": "Grammar practice UX on lesson toeic-perfect-participle-having-v3.",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "GRAM-002-FALLBACK-520",
+      "file": "data/grammar/lessons.json (#questions[] 377, #exercises[] 143) + runtime extractStructuredExplanation()",
+      "recordOrQuestionId": "520 remaining runtime questions across 135 lessons (full list in GRAM002_EDITORIAL_REVIEW.json)",
+      "evidence": "523 total runtime questions emit generic fallback text from grammar-overrides.js:2241 (3 English-only tracked above + 520 Vietnamese base rationales: 166 with rule/tip + 354 base rationale only). 0 invalid answerIndex, 0 duplicate choices, 0 duplicate stems.",
+      "severity": "P2",
+      "category": "PEDAGOGICAL_EXPLANATION_DEPTH",
+      "proposedFix": "Edit per-choice distractor rationales in curated batches (prioritize core TOEIC Part 5 lessons) without generating templated filler.",
+      "impactScope": "523/667 (78.4%) active grammar quiz items.",
+      "status": "NEEDS_EDITORIAL_REVIEW"
+    },
+    {
+      "id": "DATA-001-DUP-001",
+      "file": "data/vocabulary/N.json; data/vocabulary/P.json",
+      "recordOrQuestionId": "non-compliance-n vs noncompliance-n; non-compliant-adj vs noncompliant-adj; per-diem-n vs perdiem-n",
+      "evidence": "3 normalized duplicate headword groups verified live in A-Z shards with inconsistent phonetic/meaning entries (e.g. per-diem-n has empty uk and /ˌpɜːr ˈdiː.əm/ us; perdiem-n has /pər ˈdiː.əm/ for both).",
+      "severity": "P2",
+      "category": "DUPLICATE_HEADWORD",
+      "proposedFix": "Select canonical hyphenated IDs and introduce a one-time IndexedDB progress alias map before merging/removing duplicate entries so learner SRS history is preserved.",
+      "impactScope": "Dictionary search, Flashcards uniqueness, SRS progress consistency for 3 headword pairs.",
+      "status": "NEEDS_EDITORIAL_REVIEW"
+    },
+    {
+      "id": "DATA-001-IPA-039",
+      "file": "data/vocabulary/*.json",
+      "recordOrQuestionId": "39 unverified rhotic/US-vowel uk===us entries (full list in DATA_BACKLOG_REVIEW.json)",
+      "evidence": "441 entries have phonetic.uk === phonetic.us; 46 match rhotic/US-vowel heuristic (27 strict coda-r); 7 were spot-checked previously and 39 remain unverified against authoritative dictionaries.",
+      "severity": "P2",
+      "category": "PRONUNCIATION_IPA_ACCURACY",
+      "proposedFix": "Verify each of the 39 entries against Cambridge/Oxford/Merriam-Webster before editing UK IPA. Do not copy US IPA or apply blind regex rewrites.",
+      "impactScope": "UK pronunciation accuracy for up to 39 TOEIC vocabulary entries.",
+      "status": "NEEDS_EDITORIAL_REVIEW"
+    },
+    {
+      "id": "DATA-002-UK-1830",
+      "file": "data/vocabulary/*.json",
+      "recordOrQuestionId": "1,830 entries missing phonetic.uk (0 missing phonetic.us)",
+      "evidence": "Verified live across A-Z.json shards: 1,830/2,454 vocabulary items have empty phonetic.uk while 2,454/2,454 have phonetic.us.",
+      "severity": "P3",
+      "category": "MISSING_METADATA_UK_IPA",
+      "proposedFix": "Populate UK IPA incrementally from verified British dictionary sources (never copy US IPA into UK IPA).",
+      "impactScope": "Learners comparing BrE vs AmE pronunciation in Dictionary and Flashcards.",
+      "status": "NEEDS_EDITORIAL_REVIEW"
+    },
+    {
+      "id": "DATA-002-TIPS-1725",
+      "file": "data/vocabulary/*.json",
+      "recordOrQuestionId": "1,725 entries missing tips",
+      "evidence": "Verified live across A-Z.json shards: 1,725/2,454 vocabulary items have empty tips field.",
+      "severity": "P3",
+      "category": "MISSING_PEDAGOGICAL_TIPS",
+      "proposedFix": "Author high-value collocation/word-family tips incrementally for high-frequency TOEIC words; avoid generic filler tips.",
+      "impactScope": "Vocab study depth in Dictionary and Flashcards.",
+      "status": "NEEDS_EDITORIAL_REVIEW"
+    },
+    {
+      "id": "DATA-002-SUFFIX-007",
+      "file": "data/vocabulary/{B,E,N,P,R,S}.json",
+      "recordOrQuestionId": "biodegradable-n, enroll-n, nevertheless-adj, protective-n, recycle-n, renewable-n, sanitize-n",
+      "evidence": "7 entry IDs carry a single-POS suffix that contradicts ALL senses[].pos values (while 195 other non-exact suffixes such as -a, -nv, -vn, -nadj including emergency-nadj/zero-nadj are shorthand/compound/secondary POS).",
+      "severity": "P3",
+      "category": "ID_CONVENTION_MISMATCH",
+      "proposedFix": "Keep IDs stable in runtime (do NOT rename blindly, as IndexedDB progress is keyed by wordId). Only normalize if paired with a migration alias map.",
+      "impactScope": "Internal ID hygiene and data tooling consistency for 7 vocab records.",
+      "status": "NEEDS_EDITORIAL_REVIEW"
+    },
+    {
+      "id": "DATA-002-P5TIPS-2443",
+      "file": "data/practice/part5-sentence-completion.json",
+      "recordOrQuestionId": "2,443 Part 5 items (2,441 approved, 2 archived-duplicate; 0 verified)",
+      "evidence": "Verified live: 2,443/4,003 Part 5 questions have empty tip/tips (all 4,003 have explanation text).",
+      "severity": "P3",
+      "category": "MISSING_PEDAGOGICAL_TIPS",
+      "proposedFix": "Optionally add concise exam-shortcut tips only where genuinely helpful; do not fabricate generic tips.",
+      "impactScope": "Optional tip panel in Part 5 practice/review.",
+      "status": "NEEDS_EDITORIAL_REVIEW"
+    },
+    {
+      "id": "DATA-003-AUDIO-000",
+      "file": "assets/listening/; data/listening/listening-library.json",
+      "recordOrQuestionId": "243 active Listening items (+94 reserve-pending-independent-review)",
+      "evidence": "assets/listening/ contains 12 Part 1 JPG photos + ATTRIBUTION.csv and 0 MP3/WAV/OGG/M4A files. Playback relies entirely on Web Speech API TTS.",
+      "severity": "P2",
+      "category": "MEDIA_ASSET_GAP",
+      "proposedFix": "Decide between maintaining TTS-only (clearly disclosed) vs commissioning/licensing real audio clips for the 243 active Listening items.",
+      "impactScope": "Accent fidelity, listening realism, and offline playback consistency across mobile browsers.",
+      "status": "NEEDS_PRODUCT_DECISION"
+    },
+    {
+      "id": "DATA-003-RESERVE-116",
+      "file": "data/listening/listening-library.json; data/readings/reading-library.json",
+      "recordOrQuestionId": "94 Listening reserve + 22 Reading reserve (+ 13 archived-reading-part5)",
+      "evidence": "Verified runtime filters exclude all 94 Listening reserve (content.js:704, learn.js:1996/2072), 22 Reading reserve (content.js:944, learn.js:2008/2084), and 13 archived Reading Part 5 (loader.js:292). 127 Reading passages and 243 Listening items remain active.",
+      "severity": "P3",
+      "category": "EDITORIAL_PIPELINE_BACKLOG",
+      "proposedFix": "Conduct independent editorial review before promoting any reserve items to active; keep archived items excluded.",
+      "impactScope": "Content pool expansion (+94 Listening, +22 Reading) when reviewed.",
+      "status": "NEEDS_PRODUCT_DECISION"
+    },
+    {
+      "id": "DATA-004-BATCHES-039",
+      "file": "data/vocabulary/batch-001.json..batch-040.json (batch-027.json missing)",
+      "recordOrQuestionId": "39 batch JSON files",
+      "evidence": "All 39/39 are listed in data/manifest.json, 0/39 are imported by runtime JS, and 0 words across all 39 files are missing from A-Z.json.",
+      "severity": "P3",
+      "category": "HISTORICAL_ARCHIVE_HYGIENE",
+      "proposedFix": "Retain as read-only historical provenance or archive outside active manifest only after owner approval. Note batch-027.json gap has no lost words detected in remaining files.",
+      "impactScope": "Repository clarity and data manifest cleanliness; zero learner-facing impact.",
+      "status": "NEEDS_PRODUCT_DECISION"
+    },
+    {
+      "id": "DATA-004-LP-META-005",
+      "file": "data/learning-path/{foundation-reading-extended,objective-criterion-map,objective-outcomes,objective-resource-map,placement-objective-map}.json",
+      "recordOrQuestionId": "5 unlinked learning-path files (13 passages + 1,163 + 11 + 11 + 20 records)",
+      "evidence": "All 5/5 appear in data/manifest.json and 0/5 are referenced by runtime JS.",
+      "severity": "P3",
+      "category": "UNLINKED_METADATA_AND_CONTENT",
+      "proposedFix": "Product decision on whether to expose foundation-reading-extended.json (13 passages) in PRE-A1 Reading and whether to build objective-rubric UI from the 4 mapping files.",
+      "impactScope": "Potential expansion of PRE-A1 Reading and diagnostic feedback.",
+      "status": "NEEDS_PRODUCT_DECISION"
+    },
+    {
+      "id": "A11Y-001",
+      "file": "index.html",
+      "recordOrQuestionId": "viewport meta tag (pinch-to-zoom policy)",
+      "evidence": "Current viewport zoom restriction conflicts with WCAG 1.4.4 (200% resize text) and remains tracked as open product decision DEC-001.",
+      "severity": "P2",
+      "category": "ACCESSIBILITY_COMPLIANCE",
+      "proposedFix": "Owner decision: allow standard pinch-to-zoom (recommended for WCAG 1.4.4) and verify layout on real iOS Safari / Android Chrome devices.",
+      "impactScope": "Low-vision mobile users requiring pinch-to-zoom.",
+      "status": "NEEDS_PRODUCT_DECISION"
+    }
+  ]
+}

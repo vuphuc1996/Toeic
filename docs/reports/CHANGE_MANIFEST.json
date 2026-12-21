@@ -1,20 +1,32 @@
 {
-  "manifestVersion": "1.1",
-  "updatedAt": "2026-12-19T08:04:35+00:00",
+  "manifestVersion": "1.2",
+  "updatedAt": "2026-12-21T04:01:10+00:00",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "candidate",
+  "protectedMainReference": "8c8ade38fab21a0177edc585afb24e12e83adcb0",
   "swCacheVersion": "toeic-workspace-shell-v2.96.18-r19",
   "dataCacheName": "toeic-workspace-data-v1",
-  "baseCommitReference": "44e8b7197057dbd246f92b4a2659ebe33d001562",
-  "gitStatus": "LOCAL_GIT_UNVERIFIED",
-  "commitStatus": "NOT_COMMITTED",
-  "pushStatus": "NOT_PUSHED",
-  "workflowsStatus": "GITHUB_WORKFLOW_CREATED_NOT_EXECUTED_REMOTELY",
-  "referenceCommits": {
-    "baselineCandidateReference": "44e8b7197057dbd246f92b4a2659ebe33d001562",
-    "priorCandidateReference": "7e77933854a9b2274803404c30f572cf99863f82",
-    "protectedMainReference": "8c8ade38fab21a0177edc585afb24e12e83adcb0"
+  "commits": {
+    "latestVerifiedCommit": "b34dc49e8766876df202052e882e5b21ab44af2e",
+    "latestCommitPurpose": "bun.lock synchronization repair (playwright@1.66.1, unused express removed, --frozen-lockfile preserved)",
+    "previousImplementationCommit": "0d311b8f1d47b1878e92e9b6e847fa96ac0c28c1",
+    "previousImplementationPurpose": "P0-P2 remediation, qa/lint.mjs, .github/workflows/qa.yml, SW r19",
+    "priorReferenceCommit": "7e77933854a9b2274803404c30f572cf99863f82",
+    "verificationNote": "Commit SHAs and Actions Run #2 status reconciled from external GitHub acceptance verification metadata; local /app/applet has no .git directory."
   },
+  "githubActions": {
+    "workflow": ".github/workflows/qa.yml",
+    "runNumber": 2,
+    "runId": "50722538042",
+    "status": "SUCCESS",
+    "branch": "candidate",
+    "rawStepLogsFetchedInLocalContainer": false
+  },
+  "overallP0P2Status": "AUTOMATED_CI_PASSED_PARTIAL_PENDING_MOB001",
+  "phase1AuditMode": "READ_ONLY_CONTENT_AND_DATA_AUDIT",
   "protectedDataBaseline": {
     "method": "find <dir> -type f | LC_ALL=C sort | xargs sha256sum | sha256sum",
+    "verifiedLocallyAt": "2026-12-21T04:01:10+00:00",
     "data": {
       "fileCount": 89,
       "sha256": "3fcb02613a636c173f235a30a7518e16efa8f6a9b98b889ceb7f45def573a7f2",
@@ -26,121 +38,94 @@
       "modified": false
     }
   },
-  "modifiedRuntimeFiles": [
-    "assets/js/data/loader.js",
-    "assets/js/modules/screens.js",
-    "assets/js/modules/shared.js",
-    "assets/js/modules/learn.js",
-    "sw.js",
-    "package.json"
-  ],
-  "priorSessionModifiedRuntimeFiles": [
-    "assets/js/data/store.js",
-    "assets/js/data/progress.js",
-    "assets/js/modules/grammar-overrides.js",
-    "assets/js/modules/content.js",
-    "assets/js/modules/sessions.js",
-    "assets/js/ui/pwa.js",
-    "server.mjs"
-  ],
-  "modifiedQAFiles": [
-    "qa/lint.mjs",
-    ".github/workflows/qa.yml",
-    "qa/test_data_cache_update.mjs",
-    "qa/test_storage_integrity.mjs",
-    "qa/test_master_task.mjs"
-  ],
-  "modifiedDocumentationFiles": [
+  "modifiedDocumentationFilesPhase1": [
     "docs/PROJECT_STATUS.md",
     "docs/reports/AUDIT_REGISTER.md",
     "docs/reports/DECISION_LOG.md",
     "docs/reports/CHANGE_MANIFEST.json",
-    "docs/reports/CHANGELOG.md",
     "qa/REPORT_LATEST.md"
   ],
+  "createdAuditReportsPhase1": [
+    "docs/reports/FINAL_ACCEPTANCE_AUDIT.md",
+    "docs/reports/FINAL_ACCEPTANCE_ISSUES.json",
+    "docs/reports/GRAM002_EDITORIAL_REVIEW.json",
+    "docs/reports/DATA_BACKLOG_REVIEW.json"
+  ],
   "testResults": {
-    "buildSyntaxCheck": {
-      "command": "npm run build",
-      "exitCode": 0,
-      "note": "Syntax check only (node --check); static app with no bundler"
+    "githubActionsRun2": {
+      "runId": "50722538042",
+      "commit": "b34dc49e8766876df202052e882e5b21ab44af2e",
+      "conclusion": "SUCCESS"
     },
-    "staticLint": {
-      "command": "npm run lint",
-      "script": "qa/lint.mjs",
-      "exitCode": 0,
-      "runtimeFilesChecked": 25,
-      "qaFilesChecked": 16,
-      "coreJsonChecked": 5,
-      "warnings": 0,
-      "errors": 0
-    },
-    "mainQaRunner": {
-      "script": "qa/run_qa.mjs",
-      "exitCode": 0,
-      "passed": 28,
-      "total": 28,
-      "note": "Tracked separately from the 13 .mjs regression suites"
-    },
-    "regressionMjsSuites": {
-      "totalSuites": 13,
-      "passingSuites": 13,
-      "failingSuites": 0,
-      "suites": {
-        "qa/test_data_cache_update.mjs": { "exitCode": 0, "checks": "6/6 PASS" },
-        "qa/test_storage_integrity.mjs": { "exitCode": 0, "checks": "8/8 PASS" },
-        "qa/test_grammar_shuffle_explanations.mjs": { "exitCode": 0, "checks": "154 lessons / 667 Qs / 4669 checks / 0 failures" },
-        "qa/test_p0.mjs": { "exitCode": 0, "checks": "10/10 PASS" },
-        "qa/test_p1a.mjs": { "exitCode": 0, "checks": "8/8 PASS" },
-        "qa/test_p1b.mjs": { "exitCode": 0, "checks": "PASS" },
-        "qa/test_finalization.mjs": { "exitCode": 0, "checks": "PASS (3 functional + 10 viewports)" },
-        "qa/test_quality_corrections.mjs": { "exitCode": 0, "checks": "PASS (re-run after reviewNext/rnext fix)" },
-        "qa/test_master_task.mjs": { "exitCode": 0, "checks": "3/3 PASS (SW r19 verified)" },
-        "qa/test_flashcard_learning_flow.mjs": { "exitCode": 0, "checks": "20/20 PASS" },
-        "qa/test_srs_classification.mjs": { "exitCode": 0, "checks": "21/21 PASS" },
-        "qa/test_global_loading_and_interaction_lock.mjs": { "exitCode": 0, "checks": "5/5 PASS" },
-        "qa/test_hardening_phase.mjs": { "exitCode": 0, "checks": "22/22 PASS" }
-      }
-    }
+    "buildSyntaxCheck": { "command": "npm run build", "exitCode": 0, "note": "Syntax check only (node --check); static app with no bundler" },
+    "staticLint": { "command": "npm run lint", "script": "qa/lint.mjs", "exitCode": 0, "runtimeFilesChecked": 25, "qaFilesChecked": 16, "coreJsonChecked": 5, "warnings": 0, "errors": 0 },
+    "mainQaRunner": { "script": "qa/run_qa.mjs", "exitCode": 0, "passed": 28, "total": 28, "note": "Tracked separately from the 13 .mjs regression suites; not re-run in read-only Phase 1" },
+    "regressionMjsSuites": { "totalSuites": 13, "passingSuites": 13, "failingSuites": 0, "note": "All 13 suites passed prior to Phase 1 and Run #2 succeeded on candidate; not re-run in read-only Phase 1" }
   },
   "readOnlyDataFindings": {
-    "vocabTotalWords": 2454,
-    "vocabMissingUkIpa": 1830,
-    "vocabMissingUsIpa": 0,
-    "vocabMissingTips": 1725,
-    "vocabUkEqualsUs": 441,
-    "vocabSuspectRhoticOrUsVowel": 46,
-    "vocabCodaR": 30,
-    "vocabIdSuffixMismatch": 69,
-    "vocabNormalizedDuplicateGroups": [
-      ["non-compliance-n", "noncompliance-n"],
-      ["non-compliant-adj", "noncompliant-adj"],
-      ["per-diem-n", "perdiem-n"]
-    ],
-    "grammarRawLessons": 154,
-    "grammarRawQuestions": 770,
-    "grammarRuntimeQuestions": 667,
-    "part5Total": 4003,
-    "part5MissingTips": 2443,
-    "readingTotal": 162,
-    "listeningTotal": 337,
-    "listeningAudioFiles": 0,
-    "unreferencedVocabBatches": 39,
-    "missingBatchNumbers": ["batch-027.json"]
+    "gram002": {
+      "rawLessons": 154,
+      "totalRuntimeQuestions": 667,
+      "curatedOrExplicit": 144,
+      "genericFallbackCount": 523,
+      "affectedLessons": 135,
+      "fromQuestionsArray": 378,
+      "fromExercisesArray": 145,
+      "englishOnlyRationales": 3,
+      "shortRationalesLt30": 0,
+      "invalidAnswerIndex": 0,
+      "duplicateChoices": 0,
+      "duplicateStems": 0
+    },
+    "data001": {
+      "vocabTotalWords": 2454,
+      "vocabNormalizedDuplicateGroups": [
+        ["non-compliance-n", "noncompliance-n"],
+        ["non-compliant-adj", "noncompliant-adj"],
+        ["per-diem-n", "perdiem-n"]
+      ],
+      "vocabUkEqualsUs": 441,
+      "vocabSuspectRhoticOrUsVowel": 46,
+      "vocabCodaRStrict": 27,
+      "priorSpotChecked": 7,
+      "unverifiedSuspectRhotic": 39
+    },
+    "data002": {
+      "vocabMissingUkIpa": 1830,
+      "vocabMissingUsIpa": 0,
+      "vocabMissingTips": 1725,
+      "idSuffixMismatchStrictSinglePos": 7,
+      "idSuffixShorthandOrMultiPos": 195,
+      "part5Total": 4003,
+      "part5MissingTips": 2443,
+      "part5MissingTipsApproved": 2441,
+      "part5MissingTipsArchivedDuplicate": 2
+    },
+    "data003": {
+      "listeningTotal": 337,
+      "listeningActive": 243,
+      "listeningReserve": 94,
+      "listeningActivePart1MissingPhoto": 0,
+      "listeningRealAudioFiles": 0,
+      "readingTotal": 162,
+      "readingUsable": 127,
+      "readingArchivedPart5": 13,
+      "readingReserve": 22
+    },
+    "data004": {
+      "vocabBatchFiles": 39,
+      "batchReferencedInManifest": 39,
+      "batchReferencedInRuntimeJs": 0,
+      "batchWordsMissingFromAZ": 0,
+      "missingBatchNumbers": ["batch-027.json"],
+      "unlinkedLearningPathFiles": 5
+    }
   },
   "unverifiedChecks": [
-    "Real-device iOS Safari PWA cold-start offline and Web Speech API voices",
-    "Real-device Android Chrome PWA install, TTS playback, and storage quota eviction",
-    "Screen readers (VoiceOver / TalkBack)",
-    "Live hardware microphone recording in Speaking",
-    "GitHub Actions execution of .github/workflows/qa.yml",
-    "Local git branch/commit/PR verification (no .git directory)"
-  ],
-  "remainingIssues": [
-    "DATA-001: 3 normalized duplicate vocab headword groups + 39 unverified rhotic uk===us pairs (read-only protected data/**)",
-    "DATA-002: 1830 missing UK IPA, 1725 missing vocab tips, 69 idSuffixMismatch, 2443/4003 Part 5 missing tips",
-    "DATA-003: 0 real audio files in assets/listening/** (relies on Web Speech API TTS); reserve Reading/Listening items pending review",
-    "DATA-004: 39 unreferenced vocab batch files (batch-027.json missing) and 5 unlinked learning-path metadata files",
-    "GRAM-002: 523 runtime grammar questions retain generic fallback choiceExplanations",
-    "A11Y-001: Mobile viewport zoom policy awaiting product decision"
+    "MOB-001: Real-device iOS Safari PWA cold-start offline and Web Speech API voices",
+    "MOB-001: Real-device Android Chrome PWA install, TTS playback, and storage quota eviction",
+    "MOB-001: Screen readers (VoiceOver / TalkBack)",
+    "MOB-001: Live hardware microphone recording in Speaking",
+    "Raw GitHub Actions step logs (Run #2 status reconciled from external verification metadata)"
   ]
 }
