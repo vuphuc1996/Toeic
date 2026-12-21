@@ -1,0 +1,111 @@
+{
+  "reportType": "PHASE_2_2_DEPLOYMENT_SAFETY_AUDIT",
+  "auditedAt": "2026-12-21T07:00:57+00:00",
+  "mode": "READ_ONLY",
+  "repository": "vuphuc1996/Toeic",
+  "private": false,
+  "defaultBranch": "candidate",
+  "hasPages": true,
+  "localHasGit": false,
+  "branches": {
+    "candidate": {
+      "headSha": "40256237a7e9da1c1561332cd1c181c3d5bc156e",
+      "committedAt": "2026-12-21T06:51:33Z",
+      "message": "docs: update project status and audit reports for Phase 2.1",
+      "protected": false,
+      "aheadOfMain": 97,
+      "behindMain": 0
+    },
+    "main": {
+      "headSha": "8c8ade38fab21a0177edc585afb24e12e83adcb0",
+      "committedAt": "2026-12-11T02:30:16Z",
+      "protected": false,
+      "role": "FROZEN_UNTIL_100_PERCENT_ACCEPTANCE"
+    }
+  },
+  "workflows": {
+    "filesOnCandidate": [".github/workflows/qa.yml"],
+    "qaYmlMatchesLocal": true,
+    "qaYmlBytes": 1823,
+    "registeredInGitHub": [
+      { "id": 460174480, "name": "TOEIC Dictionary QA", "path": ".github/workflows/qa.yml", "state": "active" },
+      { "id": 446358282, "name": "Validate UI and Unified Design", "path": ".github/workflows/uiux-regression.yml", "state": "active", "orphanedOnCandidate": true },
+      { "id": 408839896, "name": "pages-build-deployment", "path": "dynamic/pages/pages-build-deployment", "state": "active" }
+    ]
+  },
+  "githubPages": {
+    "pagesApiUnauthenticatedStatus": 404,
+    "empiricallyVerifiedSourceBranch": "candidate",
+    "empiricallyVerifiedPublishingFolder": "/",
+    "buildEngine": "dynamic (ghcr.io/actions/jekyll-build-pages:v1.0.13)",
+    "gatedOnQa": false,
+    "liveUrl": "https://vuphuc1996.github.io/Toeic/",
+    "latestDeployment": {
+      "id": 8719652642,
+      "ref": "candidate",
+      "sha": "40256237a7e9da1c1561332cd1c181c3d5bc156e",
+      "state": "success",
+      "stateAt": "2026-12-21T06:55:30Z",
+      "liveAssetsLastModified": "Mon, 21 Dec 2026 06:55:24 GMT",
+      "liveAssetsSha256MatchLocal": true,
+      "cacheControl": "max-age=600",
+      "swCacheVersion": "toeic-workspace-shell-v2.96.18-r19"
+    },
+    "environment": {
+      "name": "github-pages",
+      "protectionRules": ["branch_policy"],
+      "requiredReviewersConfigured": false,
+      "waitTimerMinutes": 0,
+      "deploymentBranchPolicy": {
+        "protectedBranches": false,
+        "customBranchPolicies": true,
+        "allowedBranches": ["candidate", "candidate-uiux", "candidate-uiux-unified-design", "main"]
+      }
+    }
+  },
+  "qaVsPagesEvidence": {
+    "failedQaStillDeployed": {
+      "commitSha": "0d311b8f1d47b1878e92e9b6e847fa96ac0c28c1",
+      "qaRun": { "runNumber": 1, "id": 50464428642, "conclusion": "failure", "failedStep": "Install dependencies from bun.lock", "createdAt": "2026-12-19T08:18:08Z", "updatedAt": "2026-12-19T08:18:28Z" },
+      "pagesRun": { "runNumber": 1142, "id": 50464427297, "conclusion": "success", "createdAt": "2026-12-19T08:18:07Z", "updatedAt": "2026-12-19T08:23:22Z" },
+      "deployment": { "id": 8684068303, "stateSuccessAt": "2026-12-19T08:23:21Z", "supersededAt": "2026-12-21T03:43:15Z", "liveDurationApproxHours": 43.3 }
+    },
+    "deployedBeforeQaFinished": {
+      "commitSha": "40256237a7e9da1c1561332cd1c181c3d5bc156e",
+      "pagesRun": { "runNumber": 1146, "id": 50746339416, "conclusion": "success", "createdAt": "2026-12-21T06:51:35Z", "updatedAt": "2026-12-21T06:55:30Z" },
+      "qaRun": { "runNumber": 5, "id": 50746341094, "conclusion": "success", "stepsPassed": 14, "stepsTotal": 14, "createdAt": "2026-12-21T06:51:36Z", "updatedAt": "2026-12-21T06:56:01Z" },
+      "secondsDeployedBeforeQaFinished": 31
+    }
+  },
+  "protectedBaselines": {
+    "data": { "fileCount": 89, "sha256": "3fcb02613a636c173f235a30a7518e16efa8f6a9b98b889ceb7f45def573a7f2", "unchanged": true },
+    "assetsListening": { "fileCount": 13, "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1", "unchanged": true },
+    "grammarLessonsJson": { "file": "data/grammar/lessons.json", "sha256": "3be3bb7367c750d608109c04a384fd05b199f445f391ffce4d7016b72e9fd25d", "unchanged": true }
+  },
+  "runtimeRefsToDocsQaServer": false,
+  "risks": [
+    { "id": "REL-001", "severity": "P0", "summary": "Dynamic branch publishing deploys candidate immediately in parallel with QA; failed QA does not block deploy." },
+    { "id": "REL-002", "severity": "P1", "summary": "Jekyll publishes / root rather than an explicit allowlisted static bundle (index.html, sw.js, manifest.webmanifest, assets/, data/)." },
+    { "id": "REL-003", "severity": "P1", "summary": "github-pages environment allows 4 branches (candidate, candidate-uiux, candidate-uiux-unified-design, main) instead of candidate only." },
+    { "id": "REL-004", "severity": "P1", "summary": "candidate and main both have branch protection disabled (protected: false)." },
+    { "id": "REL-005", "severity": "P2", "summary": "Orphaned workflow entry uiux-regression.yml remains active in GitHub registry though missing from .github/workflows/ on candidate." },
+    { "id": "REL-006", "severity": "P2", "summary": "No immutable artifact or workflow_dispatch rollback target exists yet." },
+    { "id": "REL-007", "severity": "P2", "summary": "qa.yml uses cancel-in-progress: true globally; unsafe if shared with a deploy job." }
+  ],
+  "verifiedItems": [
+    "candidate/main heads and 97/0 divergence",
+    "branch protection false on candidate and main",
+    "qa.yml local === remote byte identity",
+    "Run #1/#2/#3/#4/#5 and Pages #1142-#1146 timelines",
+    "github-pages environment policy (4 branches, no reviewers, no wait timer)",
+    "live HTTP SHA-256 match at 4025623",
+    "protected data/listening/grammar SHA-256 unchanged",
+    "zero runtime references to docs/, qa/, server.mjs, package.json, bun.lock"
+  ],
+  "notVerifiedItems": [
+    "GET /repos/vuphuc1996/Toeic/pages JSON (HTTP 404 unauthenticated)",
+    "GitHub Settings -> Pages UI state (requires owner auth)",
+    "Repository Actions quota/billing and custom domain config"
+  ],
+  "filesChangedInPhase22": "ONLY 4 new report files under docs/reports/; zero runtime, workflow, data, or settings changes."
+}
