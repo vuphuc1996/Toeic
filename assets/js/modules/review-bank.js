@@ -27,7 +27,14 @@ export function questionReviewKey(kind, parentId, qi=0, q=null){
   const pid=String(parentId||'').trim();
   const qid=String(q?.id||'').trim();
   const idx=Number.isFinite(Number(qi))?Number(qi):0;
+  if(k==='grammar-ex'){
+    return qid?`grammar-ex:${pid}:${qid}`:`grammar-ex:${pid}:ex${idx}:${questionFingerprint(q)||idx}`;
+  }
   if(k==='grammar'){
+    const ver=Number(q?.contentVersion)||1;
+    if(ver>=2){
+      return qid?`grammar:${pid}:${qid}:v${ver}`:`grammar:${pid}:q${idx}:v${ver}:${questionFingerprint(q)||idx}`;
+    }
     return qid?`grammar:${pid}:${qid}`:`grammar:${pid}:q${idx}:${questionFingerprint(q)||idx}`;
   }
   if(k==='listening'||k==='reading'||k==='roadmap'){
@@ -48,12 +55,14 @@ const isObjectiveBankItem=(id,item)=>!!(item&&!isVocabReviewItem(id,item)&&item.
 function readBank(){
   const bank=getSession(BANK_KEY);
   if(!bank||typeof bank!=='object'||Array.isArray(bank)){
-    return {items:{},vocabTelemetry:{},history:[],sessions:[],totals:{attempts:0,correct:0,wrong:0,recovered:0}};
+    return {items:{},archivedItems:{},vocabTelemetry:{},history:[],sessions:[],migrations:[],totals:{attempts:0,correct:0,wrong:0,recovered:0}};
   }
   if(!bank.items||typeof bank.items!=='object'||Array.isArray(bank.items))bank.items={};
+  if(!bank.archivedItems||typeof bank.archivedItems!=='object'||Array.isArray(bank.archivedItems))bank.archivedItems={};
   if(!bank.vocabTelemetry||typeof bank.vocabTelemetry!=='object'||Array.isArray(bank.vocabTelemetry))bank.vocabTelemetry={};
   if(!Array.isArray(bank.history))bank.history=[];
   if(!Array.isArray(bank.sessions))bank.sessions=[];
+  if(!Array.isArray(bank.migrations))bank.migrations=[];
   if(!bank.totals||typeof bank.totals!=='object')bank.totals={attempts:0,correct:0,wrong:0,recovered:0};
   if(!Number.isFinite(Number(bank.totals.recovered)))bank.totals.recovered=0;
   return bank;
@@ -61,7 +70,7 @@ function readBank(){
 
 const STRING_SNAPSHOT_KEYS=[
   'kind','sourceId','sourceTitle','grammarCategory','grammarLevel','topic','cefr','pos',
-  'prompt','explanation','answerExplanation','grammarRule','tip','context','part','photo','questionId','fingerprint',
+  'prompt','explanation','answerExplanation','grammarRule','tip','context','part','photo','questionId','fingerprint','legacySrsKey',
   'wordId','word','phonetic','meaning','definition'
 ];
 
@@ -76,6 +85,7 @@ function cleanSnapshot(snapshot={}){
   if(Array.isArray(snapshot.choiceExplanations))out.choiceExplanations=snapshot.choiceExplanations.slice(0,8).map(x=>String(x||'').slice(0,400));
   if(Array.isArray(snapshot.rawSegments))out.rawSegments=snapshot.rawSegments.slice(0,8).map(x=>String(x).slice(0,300));
   if(Number.isInteger(snapshot.answerIndex))out.answerIndex=snapshot.answerIndex;
+  if(Number.isInteger(snapshot.contentVersion)&&snapshot.contentVersion>=1)out.contentVersion=snapshot.contentVersion;
   if(snapshot.isPart1===true)out.isPart1=true;
   if(snapshot.example&&typeof snapshot.example==='object'){
     out.example={en:String(snapshot.example.en||'').slice(0,400),vi:String(snapshot.example.vi||'').slice(0,400)};
@@ -462,7 +472,7 @@ export function getWeakTopicsSummary(progress={}){
 
   const recentWrongBySource=new Map();
   for(const h of recentHist){
-    if(!h.correct&&h.kind==='grammar'&&h.sourceId){
+    if(!h.correct&&(h.kind==='grammar'||h.kind==='grammar-ex')&&h.sourceId){
       recentWrongBySource.set(h.sourceId,(recentWrongBySource.get(h.sourceId)||0)+1);
     }
   }
@@ -477,7 +487,7 @@ export function getWeakTopicsSummary(progress={}){
     ks.attempts+=seen;ks.wrong+=w;ks.right+=r;ks.recovered+=rec;
     if(q.lastResult===0||q.wrongInCurrentRun)ks.unresolvedWrong++;
 
-    if(k==='grammar'){
+    if(k==='grammar'||k==='grammar-ex'){
       gramItemsCount++;
       gramAttempts+=seen;gramRight+=r;gramWrong+=w;gramRecovered+=rec;
       if(q.sourceId){
@@ -577,3 +587,109 @@ export function getWeakTopicsSummary(progress={}){
     }
   };
 }
+
+/**
+ * Safely migrate/archive grammar SRS records when questions are replaced (contentVersion >= 2)
+ * or schema-normalized (missing q.id / q.prompt -> stable id / question).
+ * - Never deletes bank.history or old SRS records.
+ * - Replaced questions start fresh on their versioned key (e.g. grammar:<lid>:<qid>:v2);
+ *   previous records are preserved in bank.archivedItems with superseded=true.
+ * - Unchanged questions keep their exact mastery record (carrying forward only if a legacy
+ *   no-id key was normalized to a stable q.id with the exact same content fingerprint).
+ */
+export function migrateGrammarReviewBank(lessons, now=Date.now()){
+  const bank=readBank();
+  if(!Array.isArray(lessons)||!lessons.length){
+    return {archivedCount:0,normalizedCount:0,untouchedCount:Object.keys(bank.items).length,totalActiveItems:Object.keys(bank.items).length,totalArchivedItems:Object.keys(bank.archivedItems).length};
+  }
+  let archivedCount=0;
+  let normalizedCount=0;
+
+  for(const l of lessons){
+    if(!l||!l.id||!Array.isArray(l.questions))continue;
+    for(let qi=0;qi<l.questions.length;qi++){
+      const q=l.questions[qi];
+      if(!q||typeof q!=='object')continue;
+      const newKey=questionReviewKey('grammar',l.id,qi,q);
+      const newFp=questionFingerprint(q);
+      const prevFp=String(q.previousFingerprint||'').trim();
+      const legacyKey=String(q.legacySrsKey||'').trim();
+      const ver=Number(q.contentVersion)||1;
+
+      if(ver>=2){
+        const candidateKeys=new Set();
+        if(q.id)candidateKeys.add(`grammar:${l.id}:${q.id}`);
+        if(prevFp)candidateKeys.add(`grammar:${l.id}:q${qi}:${prevFp}`);
+        if(legacyKey)candidateKeys.add(legacyKey);
+        for(const [ek,rec] of Object.entries(bank.items)){
+          if(ek===newKey||!rec||rec.kind!=='grammar'||rec.sourceId!==l.id)continue;
+          const sameId=Boolean(q.id&&rec.questionId===q.id);
+          const samePrevFp=Boolean(prevFp&&rec.fingerprint===prevFp);
+          if(sameId||samePrevFp)candidateKeys.add(ek);
+        }
+        for(const oldKey of candidateKeys){
+          if(!oldKey||oldKey===newKey)continue;
+          const oldRec=bank.items[oldKey];
+          if(!oldRec)continue;
+          if(oldRec.fingerprint&&newFp&&oldRec.fingerprint===newFp)continue;
+          if(!bank.archivedItems[oldKey]){
+            bank.archivedItems[oldKey]={
+              ...clone(oldRec),
+              archivedFromKey:oldKey,
+              superseded:true,
+              supersededBy:newKey,
+              archivedAt:now,
+              archiveReason:`content-replaced-v${ver}`
+            };
+          }
+          delete bank.items[oldKey];
+          archivedCount++;
+        }
+      }else if(legacyKey&&legacyKey!==newKey&&bank.items[legacyKey]){
+        const oldRec=bank.items[legacyKey];
+        const sameContent=!oldRec.fingerprint||!newFp||oldRec.fingerprint===newFp;
+        if(sameContent){
+          if(!bank.archivedItems[legacyKey]){
+            bank.archivedItems[legacyKey]={
+              ...clone(oldRec),
+              archivedFromKey:legacyKey,
+              superseded:false,
+              migratedTo:newKey,
+              archivedAt:now,
+              archiveReason:'schema-id-normalized'
+            };
+          }
+          if(!bank.items[newKey]){
+            bank.items[newKey]={
+              ...clone(oldRec),
+              id:newKey,
+              questionId:String(q.id||oldRec.questionId||''),
+              legacySrsKey:legacyKey,
+              migratedFromKey:legacyKey,
+              migratedAt:now,
+              fingerprint:newFp||oldRec.fingerprint
+            };
+          }
+          delete bank.items[legacyKey];
+          normalizedCount++;
+        }
+      }
+    }
+  }
+
+  const totalActiveItems=Object.keys(bank.items).length;
+  const totalArchivedItems=Object.keys(bank.archivedItems).length;
+  const untouchedCount=Math.max(0,totalActiveItems-normalizedCount);
+  if(archivedCount>0||normalizedCount>0){
+    bank.migrations.push({
+      id:'phase4a-grammar-srs-v2',
+      at:now,
+      archivedCount,
+      normalizedCount,
+      untouchedCount
+    });
+    setSession(BANK_KEY,bank);
+  }
+  return {archivedCount,normalizedCount,untouchedCount,totalActiveItems,totalArchivedItems};
+}
+

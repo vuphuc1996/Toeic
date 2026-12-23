@@ -5,7 +5,7 @@ export const PKEY='tw.progress.v1';
 const DAY=86400000;
 // Leitner-style boxes (box 0 = new/again, 6 = mastered); intervals in days.
 const BOX_DAYS=[0,1,3,7,14,30,60];
-export const emptyProgress=()=>({words:{},days:{},totals:{sessions:0,wordsSeen:0,reviews:0},grammar:{},grammarScore:{},grammarPartial:{},listeningDone:{},listeningScore:{},readingDone:{},readingScore:{},roadmap:{},roadmapScore:{},roadmapAns:{},roadmapSel:null,foundationAns:{},speakingDone:{},p5Wrong:{},mockWrong:{},mockHistory:[],mockTests:[],placement:null});
+export const emptyProgress=()=>({words:{},days:{},totals:{sessions:0,wordsSeen:0,reviews:0},grammar:{},grammarScore:{},grammarPartial:{},grammarExercises:{},listeningDone:{},listeningScore:{},readingDone:{},readingScore:{},roadmap:{},roadmapScore:{},roadmapAns:{},roadmapSel:null,foundationAns:{},speakingDone:{},p5Wrong:{},mockWrong:{},mockHistory:[],mockTests:[],placement:null});
 function normalizeProgress(p){
   if(!p||typeof p!=='object'||Array.isArray(p))return emptyProgress();
   return {
@@ -15,6 +15,7 @@ function normalizeProgress(p){
     grammar:p.grammar&&typeof p.grammar==='object'?p.grammar:{},
     grammarScore:p.grammarScore&&typeof p.grammarScore==='object'?p.grammarScore:{},
     grammarPartial:p.grammarPartial&&typeof p.grammarPartial==='object'&&!Array.isArray(p.grammarPartial)?p.grammarPartial:{},
+    grammarExercises:p.grammarExercises&&typeof p.grammarExercises==='object'&&!Array.isArray(p.grammarExercises)?p.grammarExercises:{},
     roadmap:p.roadmap&&typeof p.roadmap==='object'?p.roadmap:{},
     roadmapScore:p.roadmapScore&&typeof p.roadmapScore==='object'?p.roadmapScore:{},
     roadmapAns:p.roadmapAns&&typeof p.roadmapAns==='object'?p.roadmapAns:{},

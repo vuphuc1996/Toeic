@@ -1,0 +1,129 @@
+{
+  "phase": "4A",
+  "title": "Grammar Data Reconstruction & Safe SRS Migration",
+  "date": "2026-12-23",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "baselineHead": "81330288b1ec05213930cb6d6ffa8111ef7dd812",
+  "candidateBranch": "120259d96773bca267c0f9e918e4c398a45f14ba",
+  "candidateStatus": "UNCHANGED",
+  "status": {
+    "COMMIT": "NOT_COMMITTED",
+    "PUSH": "NOT_PUSHED",
+    "DEPLOY": "NOT_VERIFIED",
+    "REASON": "No .git directory, gh CLI, or GitHub token is available in the container environment."
+  },
+  "kpis": {
+    "GRAMMAR_LESSONS_AUDITED": 154,
+    "DUPLICATE_SLOTS_REMEDIATED": "351 / 351",
+    "EDITORIAL_FLAGS_RESOLVED": "9 / 9",
+    "UNIQUE_LESSON_ALIGNED_QUESTIONS": 770,
+    "EXERCISES_RECOVERED": "169 / 169",
+    "EXERCISES_LESSONS_RECOVERED": 58,
+    "SCHEMA_NORMALIZED_QUESTIONS": "245 / 245",
+    "NEW_QUESTIONS_ADDED": 0,
+    "PHASE_4B_NOTE": "Phase 4B (+2 new questions/lesson, target 308) not started in this pass to keep Phase 4A clean, verified, and reviewable.",
+    "CHOICE_EXPLANATIONS_COMPLETED": {
+      "replacedQuestionsWith4UniqueVi": 351,
+      "roleSpecificDistractorRationales": 601,
+      "contextualBlankAnchoredRationales": 452,
+      "totalReplacedDistractors": 1053,
+      "genericBoilerplateOnReplaced": 0,
+      "hardcodedLetterLeaksOnReplaced": 0,
+      "remainingFallbackQuestionsInQuestionsArray": {
+        "before": 453,
+        "after": 324
+      },
+      "remainingFallbackInRecoveredExercises": 141
+    },
+    "DUPLICATE_STEMS_REMAINING": 0,
+    "DUPLICATE_STEM_CLUSTERS_BEFORE": 36,
+    "DUPLICATE_POSITIONS_BEFORE": 352,
+    "RAW_CLONED_LESSONS_BEFORE": 70,
+    "RAW_CLONED_LESSONS_AFTER": 0,
+    "SRS_MIGRATION": "PASS",
+    "DATA_MANIFEST_INTEGRITY": "PASS (88/88 SHA-1 verified)",
+    "BUILD": "PASS",
+    "LINT": "PASS (0 warnings, 0 errors)",
+    "QA": "PASS",
+    "PROTECTED_DATA": "PASS (vocab/part5/reading/listening untouched; audio SHA-256 unchanged)"
+  },
+  "hashes": {
+    "dataGrammarLessonsSha1": {
+      "before": "850bb68f057c41b4c27f8450734b537e96dcff02",
+      "after": "0e3b70c16cd2be54f54ea3d521b56b3c3c9aeeda"
+    },
+    "dataTreeSha256": {
+      "fileCount": 89,
+      "before": "3fcb02613a636c173f235a30a7518e16efa8f6a9b98b889ceb7f45def573a7f2",
+      "after": "aa4bd67b3fc353dfeabdbf85edc8cfbb73ac6d954c93732747357dd371f1d311"
+    },
+    "listeningAssetsSha256": {
+      "fileCount": 13,
+      "before": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+      "after": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    }
+  },
+  "editorialFixesVerified": [
+    "sentence-svo-q4",
+    "batch025-parallel-structure-toeic-q3",
+    "batch025-parallel-structure-toeic-q5",
+    "batch025-articles-institutional-nouns-toeic-q1",
+    "gerund-infinitive-business-verbs-toeic-q3",
+    "present-perfect-q2",
+    "conditionals-q3",
+    "batch026-conditionals-toeic-q1",
+    "toeic-prep-time-by-until-within-q2"
+  ],
+  "testsExecuted": {
+    "npmRunBuild": "PASS",
+    "npmRunLint": "PASS (0 warnings, 0 errors)",
+    "test_phase4a_grammar_srs": "PASS (8424 permutations, 9 editorial fixes, 88/88 SHA-1, SRS migration idempotent, Playwright UI persist+reset)",
+    "test_grammar_shuffle_explanations": "PASS (5390 checks, 480 pilot checks, 1200 batch1 checks, 0 failures)",
+    "test_p1b": "PASS (8/8)",
+    "test_quality_corrections": "PASS (0 raw cloned, 0 dup stems, 6 viewports x 9 screens = 0 overflow/smallTargets)",
+    "test_srs_classification": "PASS (21/21)",
+    "test_flashcard_learning_flow": "PASS (20/20)",
+    "test_hardening_phase": "PASS (22/22)"
+  },
+  "changedFiles": [
+    "data/grammar/lessons.json",
+    "data/manifest.json",
+    "assets/js/modules/review-bank.js",
+    "assets/js/modules/content.js",
+    "assets/js/modules/screens.js",
+    "assets/js/data/progress.js",
+    "assets/js/modules/grammar-overrides.js",
+    "qa/test_phase4a_grammar_srs.mjs",
+    "qa/test_grammar_shuffle_explanations.mjs",
+    "qa/test_quality_corrections.mjs",
+    "qa/test_srs_classification.mjs",
+    "qa/test_flashcard_learning_flow.mjs",
+    "qa/test_hardening_phase.mjs",
+    ".github/workflows/qa.yml",
+    "docs/reports/PHASE_4A_GRAMMAR_RECONSTRUCTION_REPORT.md",
+    "docs/reports/PHASE_4A_GRAMMAR_RECONSTRUCTION_REPORT.json"
+  ],
+  "companionChangesOutsideDefaultAllowlist": [
+    {
+      "file": "assets/js/data/progress.js",
+      "reason": "Add grammarExercises map to emptyProgress()/normalizeProgress() so recovered exercises[] answers persist across page reloads and backups."
+    },
+    {
+      "file": "assets/js/modules/grammar-overrides.js",
+      "reason": "Skip legacy exercise patches on Phase 4A contentVersion>=2 questions and route non-stem patches to recovered exercises[] so 16 pilot items retain rich Vietnamese explanations."
+    },
+    {
+      "file": ".github/workflows/qa.yml",
+      "reason": "Synchronize DATA_SHA and SITE_DATA_SHA baselines (lines 53 & 105) with the intentionally updated data/grammar/lessons.json and data/manifest.json. Audio baseline unchanged."
+    },
+    {
+      "file": "qa/test_srs_classification.mjs, qa/test_flashcard_learning_flow.mjs, qa/test_hardening_phase.mjs",
+      "reason": "Synchronize BASELINE_DATA_SHA256 constant with the verified Phase 4A data tree SHA-256."
+    },
+    {
+      "file": "qa/test_quality_corrections.mjs",
+      "reason": "Update rawClonedCount assertion (70 -> 0) and prep01Distinct lookup (question||prompt) to reflect Phase 4A source data reconstruction."
+    }
+  ]
+}

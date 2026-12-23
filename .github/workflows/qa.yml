@@ -50,7 +50,7 @@ jobs:
           echo "DATA: count=$DATA_COUNT sha256=$DATA_SHA"
           echo "AUDIO: count=$AUDIO_COUNT sha256=$AUDIO_SHA"
           test "$DATA_COUNT" -eq 89
-          test "$DATA_SHA" = "3fcb02613a636c173f235a30a7518e16efa8f6a9b98b889ceb7f45def573a7f2"
+          test "$DATA_SHA" = "aa4bd67b3fc353dfeabdbf85edc8cfbb73ac6d954c93732747357dd371f1d311"
           test "$AUDIO_COUNT" -eq 13
           test "$AUDIO_SHA" = "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
 
@@ -102,7 +102,7 @@ jobs:
           echo "SITE_DATA: count=$SITE_DATA_COUNT sha256=$SITE_DATA_SHA"
           echo "SITE_AUDIO: count=$SITE_AUDIO_COUNT sha256=$SITE_AUDIO_SHA"
           test "$SITE_DATA_COUNT" -eq 89
-          test "$SITE_DATA_SHA" = "3fcb02613a636c173f235a30a7518e16efa8f6a9b98b889ceb7f45def573a7f2"
+          test "$SITE_DATA_SHA" = "aa4bd67b3fc353dfeabdbf85edc8cfbb73ac6d954c93732747357dd371f1d311"
           test "$SITE_AUDIO_COUNT" -eq 13
           test "$SITE_AUDIO_SHA" = "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
 

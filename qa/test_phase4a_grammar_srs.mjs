@@ -1,0 +1,393 @@
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright';
+
+// Minimal DOM/window shims for direct Node unit checks.
+globalThis.addEventListener = () => {};
+globalThis.matchMedia = () => ({ matches: false, addEventListener() {} });
+const memStore = new Map();
+globalThis.localStorage = {
+  getItem: k => memStore.get(k) ?? null,
+  setItem: (k, v) => memStore.set(k, String(v)),
+  removeItem: k => memStore.delete(k)
+};
+globalThis.sessionStorage = { getItem: () => null, setItem() {}, removeItem() {} };
+globalThis.document = {
+  documentElement: { dataset: {}, classList: { toggle() {} } },
+  querySelector: () => null,
+  querySelectorAll: () => [],
+  getElementById: () => null,
+  createElement: () => ({ style: {}, classList: { add() {}, remove() {} }, setAttribute() {}, addEventListener() {} })
+};
+
+const { applyGrammarRuntimeOverrides, getResolvedGrammarQuestions } = await import('../assets/js/modules/grammar-overrides.js');
+const { formatExplanationHtml } = await import('../assets/js/modules/shared.js');
+const { getSession, setSession } = await import('../assets/js/modules/sessions.js');
+const { questionReviewKey, questionFingerprint, migrateGrammarReviewBank } = await import('../assets/js/modules/review-bank.js');
+
+const GENERIC_FALLBACK_RE = /chưa đáp ứng đúng cấu trúc\/ngữ cảnh mà câu hỏi yêu cầu/;
+const HARDCODED_LETTER_RE = /(?:^|[\s(,;])([A-D](?:\/[A-D])+|(?:Đáp án|đáp án|Phương án|phương án|Lựa chọn|lựa chọn)\s+[A-D]|[A-D][\.:])(?=$|[\s).,;:])/u;
+const VI_DIACRITIC_RE = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđĐ]/;
+
+function stripTags(html) {
+  return String(html || '').replace(/<[^>]+>/g, ' ').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
+}
+
+function allPerms(arr) {
+  if (arr.length <= 1) return [arr];
+  const out = [];
+  for (let i = 0; i < arr.length; i++) {
+    const rest = arr.slice(0, i).concat(arr.slice(i + 1));
+    for (const p of allPerms(rest)) out.push([arr[i], ...p]);
+  }
+  return out;
+}
+
+const MIME = {
+  '.html': 'text/html; charset=utf-8',
+  '.js': 'application/javascript; charset=utf-8',
+  '.mjs': 'application/javascript; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.webmanifest': 'application/manifest+json; charset=utf-8',
+  '.svg': 'image/svg+xml',
+  '.png': 'image/png'
+};
+
+function startServer() {
+  const root = process.cwd();
+  const srv = http.createServer((req, res) => {
+    let u = (req.url || '/').split('?')[0];
+    if (u === '/') u = '/index.html';
+    const fp = path.join(root, decodeURIComponent(u));
+    if (!fp.startsWith(root) || !fs.existsSync(fp) || fs.statSync(fp).isDirectory()) {
+      res.writeHead(404); res.end('Not found'); return;
+    }
+    const ext = path.extname(fp).toLowerCase();
+    res.writeHead(200, { 'Content-Type': MIME[ext] || 'application/octet-stream' });
+    fs.createReadStream(fp).pipe(res);
+  });
+  return new Promise(resolve => srv.listen(0, '127.0.0.1', () => resolve({ srv, port: srv.address().port })));
+}
+
+async function runDataAndShuffleChecks() {
+  const rawData = JSON.parse(fs.readFileSync('data/grammar/lessons.json', 'utf8'));
+  const rawLessons = rawData.lessons;
+  const lessons = applyGrammarRuntimeOverrides(rawLessons);
+
+  assert.equal(lessons.length, 154, `Expected 154 lessons, got ${lessons.length}`);
+
+  const allIds = new Set();
+  const allStems = new Set();
+  let totalQ = 0;
+  let totalEx = 0;
+  let lessonsWithEx = 0;
+  let replacedCount = 0;
+  let normalizedCount = 0;
+  let permChecks = 0;
+  const all24 = allPerms([0, 1, 2, 3]);
+  const qById = new Map();
+
+  for (const l of lessons) {
+    const qs = getResolvedGrammarQuestions(l);
+    assert(qs.length > 0, `Empty questions for ${l.id}`);
+    for (const q of qs) {
+      totalQ++;
+      assert(q.id && typeof q.id === 'string', `Missing q.id in ${l.id}`);
+      assert(!allIds.has(q.id), `Duplicate id: ${q.id}`);
+      allIds.add(q.id);
+      assert(q.question && typeof q.question === 'string', `Missing q.question for ${q.id}`);
+      assert(!('prompt' in q), `Leftover q.prompt in ${q.id}`);
+      const norm = q.question.trim().toLowerCase();
+      assert(!allStems.has(norm), `Duplicate stem detected for ${q.id}: ${norm}`);
+      allStems.add(norm);
+      assert(Array.isArray(q.choices) && q.choices.length >= 2, `Bad choices for ${q.id}`);
+      assert(Number.isInteger(q.answerIndex) && q.answerIndex >= 0 && q.answerIndex < q.choices.length, `Bad answerIndex for ${q.id}`);
+      qById.set(q.id, { lessonId: l.id, q });
+
+      if (q.legacyPromptMigrated) normalizedCount++;
+
+      if (q.contentVersion === 2) {
+        replacedCount++;
+        assert(q.previousStem && q.previousFingerprint && q.legacySrsKey, `Missing migration metadata on ${q.id}`);
+        assert.equal(q.choices.length, 4, `Expected 4 choices on replaced ${q.id}`);
+        assert.equal(new Set(q.choices.map(c => c.toLowerCase())).size, 4, `Duplicate choices in ${q.id}`);
+        assert.equal(q.explanation, q.answerExplanation, `explanation !== answerExplanation on ${q.id}`);
+        assert(VI_DIACRITIC_RE.test(q.explanation), `Non-Vietnamese explanation on ${q.id}`);
+        assert(!GENERIC_FALLBACK_RE.test(q.explanation), `Generic fallback in explanation on ${q.id}`);
+        assert(!HARDCODED_LETTER_RE.test(q.explanation), `Hardcoded letter in explanation on ${q.id}: ${q.explanation}`);
+        assert(q.tip && !HARDCODED_LETTER_RE.test(q.tip), `Bad tip on ${q.id}`);
+        assert(Array.isArray(q.choiceExplanations) && q.choiceExplanations.length === 4, `Expected 4 choiceExplanations on ${q.id}`);
+        assert.equal(new Set(q.choiceExplanations).size, 4, `Duplicate choiceExplanations on ${q.id}`);
+        for (const ce of q.choiceExplanations) {
+          assert(!GENERIC_FALLBACK_RE.test(ce), `Generic fallback in choiceExplanations on ${q.id}`);
+          assert(!HARDCODED_LETTER_RE.test(ce), `Hardcoded letter in choiceExplanations on ${q.id}: ${ce}`);
+          assert(VI_DIACRITIC_RE.test(ce), `Non-Vietnamese choiceExplanation on ${q.id}`);
+        }
+        // Exhaustive 24 permutations for every single replaced question (351 * 24 = 8,424 checks)
+        for (const perm of all24) {
+          permChecks++;
+          const html = formatExplanationHtml(q, { perm, userChoice: perm[0], includeTip: true, dedupeLetterLines: true });
+          const lines = [...html.matchAll(/<div class="exp-line[^"]*">([\s\S]*?)<\/div>/g)].map(m => stripTags(m[1]));
+          assert.equal(lines.length, 4, `Expected 4 exp-lines for ${q.id}`);
+          for (let di = 0; di < 4; di++) {
+            const oi = perm[di];
+            const dispLtr = 'ABCD'[di];
+            assert(lines[di].startsWith(`${dispLtr}.`), `Letter mismatch for ${q.id}`);
+            assert(lines[di].includes(q.choiceExplanations[oi]), `Mapped explanation mismatch for ${q.id}`);
+            if (oi === q.answerIndex) assert(lines[di].includes('✓ Đáp án đúng'), `Missing correct badge for ${q.id}`);
+            else assert(!lines[di].includes('✓ Đáp án đúng'), `Unexpected correct badge for ${q.id}`);
+          }
+        }
+      }
+    }
+
+    if (Array.isArray(l.exercises) && l.exercises.length > 0) {
+      lessonsWithEx++;
+      for (const ex of l.exercises) {
+        totalEx++;
+        assert(ex.id && typeof ex.id === 'string', `Missing ex.id in ${l.id}`);
+        assert(!allIds.has(ex.id), `Duplicate ex.id: ${ex.id}`);
+        allIds.add(ex.id);
+        assert(Array.isArray(ex.choices) && ex.choices.length === 4, `Bad ex choices in ${ex.id}`);
+        assert(Number.isInteger(ex.answerIndex) && ex.answerIndex >= 0 && ex.answerIndex < ex.choices.length, `Bad ex answerIndex in ${ex.id}`);
+      }
+    }
+  }
+
+  assert.equal(totalQ, 770, `Expected 770 questions, got ${totalQ}`);
+  assert.equal(replacedCount, 351, `Expected 351 replaced questions, got ${replacedCount}`);
+  assert.equal(normalizedCount, 244, `Expected 244 unchanged normalized questions (+1 replaced), got ${normalizedCount}`);
+  assert.equal(lessonsWithEx, 58, `Expected 58 lessons with exercises, got ${lessonsWithEx}`);
+  assert.equal(totalEx, 169, `Expected 169 recovered exercises, got ${totalEx}`);
+
+  // Verify all 9 editorial review fixes explicitly
+  const sv4 = qById.get('sentence-svo-q4').q;
+  assert(!sv4.choices.some(c => /protocol(ing|led)/i.test(c)), 'sentence-svo-q4 must not contain protocoling/protocolled');
+  assert.equal(sv4.choices[sv4.answerIndex], 'the protocol');
+
+  const par3 = qById.get('batch025-parallel-structure-toeic-q3').q;
+  assert(!par3.choices.includes('workingly'), 'batch025-parallel-structure-toeic-q3 must not contain workingly');
+  assert.equal(par3.choices[par3.answerIndex], 'workplace');
+
+  const par5 = qById.get('batch025-parallel-structure-toeic-q5').q;
+  assert(par5.question.includes('petty cash'), 'batch025-parallel-structure-toeic-q5 must use lowercase petty cash');
+  assert.equal(par5.choices[par5.answerIndex], 'nor');
+
+  const art1 = qById.get('batch025-articles-institutional-nouns-toeic-q1').q;
+  assert(art1.question.includes('downtown hospital') && art1.explanation.includes('AmE') && art1.explanation.includes('BrE'));
+  assert.equal(art1.choices[art1.answerIndex], 'the');
+
+  const ger3 = qById.get('gerund-infinitive-business-verbs-toeic-q3').q;
+  assert(!ger3.choices.includes('be use') && ger3.choices.includes('to use'));
+  assert.equal(ger3.choices[ger3.answerIndex], 'using');
+
+  const pp2 = qById.get('present-perfect-q2').q;
+  assert(!pp2.choices.includes('ever') && pp2.question.startsWith('The payroll clerk has _____'));
+  assert.equal(pp2.choices[pp2.answerIndex], 'already');
+
+  const cond3 = qById.get('conditionals-q3').q;
+  assert.equal(cond3.choices[cond3.answerIndex], 'fails');
+  assert(cond3.question.includes('If the barcode scanner _____ to read'));
+
+  const b26c1 = qById.get('batch026-conditionals-toeic-q1').q;
+  assert(b26c1.explanation.includes('trừ khi người không có thẩm quyền mở vỏ máy'));
+  assert.equal(b26c1.choices[b26c1.answerIndex], 'unless');
+
+  const prep2 = qById.get('toeic-prep-time-by-until-within-q2').q;
+  assert.equal(prep2.choices[prep2.answerIndex], 'until');
+  assert(prep2.question.includes('Museum admission remains discounted'));
+
+  // Verify manifest SHA-1 integrity across all 88 files
+  const manifest = JSON.parse(fs.readFileSync('data/manifest.json', 'utf8'));
+  let manifestOk = 0;
+  for (const [fp, expectedSha1] of Object.entries(manifest.integrity)) {
+    const actualSha1 = crypto.createHash('sha1').update(fs.readFileSync(fp)).digest('hex');
+    assert.equal(actualSha1, expectedSha1, `manifest SHA-1 mismatch for ${fp}`);
+    manifestOk++;
+  }
+
+  return { lessons: lessons.length, totalQ, replacedCount, editorialFlagsVerified: 9, normalizedIncludingReplaced: normalizedCount + 1, lessonsWithEx, totalEx, permChecks, manifestOk };
+}
+
+function runSrsMigrationTest() {
+  const lessons = JSON.parse(fs.readFileSync('data/grammar/lessons.json', 'utf8')).lessons;
+  const svLesson = lessons.find(l => l.id === 'sentence-svo');
+  const svQ1 = svLesson.questions[0];
+  const normLesson = lessons.find(l => l.questions.some(q => q.legacyPromptMigrated));
+  const normIdx = normLesson.questions.findIndex(q => q.legacyPromptMigrated);
+  const normQ = normLesson.questions[normIdx];
+  const unchangedLesson = lessons.find(l => l.id === 'toeic-quantity-expressions');
+  const unchangedQ = unchangedLesson.questions[0];
+
+  const replacedOldKey = `grammar:sentence-svo:${svQ1.id}`;
+  const replacedNewKey = questionReviewKey('grammar', 'sentence-svo', 0, svQ1);
+  assert.equal(replacedNewKey, `grammar:sentence-svo:${svQ1.id}:v2`);
+
+  const normOldKey = normQ.legacySrsKey;
+  const normNewKey = questionReviewKey('grammar', normLesson.id, normIdx, normQ);
+  assert.notEqual(normOldKey, normNewKey);
+
+  const unchangedKey = questionReviewKey('grammar', 'toeic-quantity-expressions', 0, unchangedQ);
+  assert.equal(unchangedKey, `grammar:toeic-quantity-expressions:${unchangedQ.id}`);
+
+  const exKey = questionReviewKey('grammar-ex', 'sentence-svo', 0, svLesson.exercises[0]);
+  assert.equal(exKey, `grammar-ex:sentence-svo:${svLesson.exercises[0].id}`);
+
+  const seededBank = {
+    items: {
+      [replacedOldKey]: {
+        id: replacedOldKey, kind: 'grammar', sourceId: 'sentence-svo', questionId: svQ1.id,
+        prompt: svQ1.previousStem, fingerprint: svQ1.previousFingerprint,
+        seen: 4, right: 3, wrong: 1, recovered: 1, box: 3, due: 123456, last: 123000, lastResult: 1
+      },
+      [normOldKey]: {
+        id: normOldKey, kind: 'grammar', sourceId: normLesson.id, questionId: '',
+        prompt: normQ.question, choices: normQ.choices, answerIndex: normQ.answerIndex,
+        fingerprint: questionFingerprint(normQ),
+        seen: 3, right: 3, wrong: 0, recovered: 0, box: 4, due: 999999, last: 122000, lastResult: 1
+      },
+      [unchangedKey]: {
+        id: unchangedKey, kind: 'grammar', sourceId: 'toeic-quantity-expressions', questionId: unchangedQ.id,
+        prompt: unchangedQ.question, choices: unchangedQ.choices, answerIndex: unchangedQ.answerIndex,
+        fingerprint: questionFingerprint(unchangedQ),
+        seen: 5, right: 4, wrong: 1, recovered: 1, box: 3, due: 555555, last: 121000, lastResult: 1
+      }
+    },
+    archivedItems: {},
+    vocabTelemetry: {},
+    history: [
+      { key: replacedOldKey, kind: 'grammar', sourceId: 'sentence-svo', correct: true, at: 123000 },
+      { key: unchangedKey, kind: 'grammar', sourceId: 'toeic-quantity-expressions', correct: true, at: 121000 }
+    ],
+    sessions: [],
+    migrations: [],
+    totals: { attempts: 12, correct: 10, wrong: 2, recovered: 2 }
+  };
+
+  setSession('questionReviewBank', seededBank);
+  const res1 = migrateGrammarReviewBank(lessons, 200000);
+  assert.equal(res1.archivedCount, 1, `Expected 1 archived replaced record, got ${res1.archivedCount}`);
+  assert.equal(res1.normalizedCount, 1, `Expected 1 normalized unchanged record, got ${res1.normalizedCount}`);
+
+  const after1 = getSession('questionReviewBank');
+  // 1) Replaced question archived, NOT deleted, and new :v2 key starts fresh
+  assert(!after1.items[replacedOldKey], 'Old replaced key should not stay active');
+  assert(!after1.items[replacedNewKey], 'New :v2 key must start fresh until user attempts it');
+  assert(after1.archivedItems[replacedOldKey], 'Old replaced record must be preserved in archivedItems');
+  assert.equal(after1.archivedItems[replacedOldKey].superseded, true);
+  assert.equal(after1.archivedItems[replacedOldKey].supersededBy, replacedNewKey);
+  assert.equal(after1.archivedItems[replacedOldKey].seen, 4);
+  assert.equal(after1.archivedItems[replacedOldKey].box, 3);
+
+  // 2) Schema-normalized unchanged question keeps exact mastery under new stable id
+  assert(after1.items[normNewKey], 'Normalized question must carry mastery to new stable id');
+  assert.equal(after1.items[normNewKey].seen, 3);
+  assert.equal(after1.items[normNewKey].box, 4);
+  assert.equal(after1.archivedItems[normOldKey].superseded, false);
+
+  // 3) Untouched Batch 1 question stays completely intact
+  assert.equal(after1.items[unchangedKey].seen, 5);
+  assert.equal(after1.items[unchangedKey].box, 3);
+
+  // 4) History untouched
+  assert.equal(after1.history.length, 2, 'History entries must never be deleted');
+
+  // 5) Idempotency check
+  const res2 = migrateGrammarReviewBank(lessons, 200001);
+  assert.equal(res2.archivedCount, 0);
+  assert.equal(res2.normalizedCount, 0);
+
+  return { res1, idempotent: true, historyPreserved: after1.history.length };
+}
+
+async function runPlaywrightUiTest() {
+  const { srv, port } = await startServer();
+  const baseUrl = `http://127.0.0.1:${port}/index.html`;
+  let browser;
+  try {
+    const execPath = fs.existsSync('/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell')
+      ? '/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell'
+      : undefined;
+    browser = await chromium.launch(execPath ? { executablePath: execPath } : {});
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+    await ctx.addInitScript(() => {
+      if (!sessionStorage.getItem('p4a_onb')) {
+        localStorage.setItem('tw.prefs.v1', JSON.stringify({
+          learnerName: 'Phase4A QA', avatar: 'fox', size: 100, buddy: true, anim: true, onboarded: true
+        }));
+        sessionStorage.setItem('p4a_onb', '1');
+      }
+    });
+    const pg = await ctx.newPage();
+    const errs = [];
+    pg.on('pageerror', e => errs.push(String(e)));
+
+    await pg.goto(baseUrl + '#/grammar');
+    await pg.waitForSelector('#gram-quiz [data-gram-q]');
+    await pg.waitForSelector('#gram-exercises [data-gram-ex]');
+
+    const init = await pg.evaluate(() => ({
+      quizCount: document.querySelectorAll('#gram-quiz [data-gram-q]').length,
+      exCount: document.querySelectorAll('#gram-exercises [data-gram-ex]').length,
+      exTitle: document.querySelector('#gram-exercises h3')?.textContent || '',
+      exLeakedOk: document.querySelectorAll('#gram-exercises .chip.ok').length,
+      exLeakedExp: document.querySelectorAll('#gram-exercises [data-gram-ex-exp]').length,
+      ex0Ans: document.querySelector('#gram-exercises [data-gram-ex="0"] [data-act="gexans"]')?.dataset?.arg || ''
+    }));
+    assert.equal(init.quizCount, 5);
+    assert.equal(init.exCount, 2);
+    assert(init.exTitle.includes('Bài tập nền tảng (2 câu)'));
+    assert.equal(init.exLeakedOk, 0);
+    assert.equal(init.exLeakedExp, 0);
+
+    // Answer Exercise 1 using its exact correct choice (independent from #gram-quiz)
+    const ex0CorrectArg = await pg.evaluate(async () => {
+      const { grammarLessons } = await import('./assets/js/data/loader.js');
+      const ls = await grammarLessons();
+      const l = ls.find(x => x.id === 'sentence-svo');
+      return `${l.id}:0:${l.exercises[0].answerIndex}`;
+    });
+    await pg.click(`#gram-exercises [data-act="gexans"][data-arg="${ex0CorrectArg}"]`);
+    await pg.waitForSelector('#gram-exercises [data-gram-ex="0"] .badge-ok');
+
+    const afterAns = await pg.evaluate(() => ({
+      quizHeader: document.querySelector('#gram-quiz .sm.mut')?.textContent || '',
+      exHeader: document.querySelector('#gram-exercises .sm.mut')?.textContent || '',
+      exExpVisible: Boolean(document.querySelector('#gram-exercises [data-gram-ex-exp="0"]'))
+    }));
+    assert(afterAns.quizHeader.includes('Đã trả lời 0/5'), 'Answering exercises[] must NOT mutate #gram-quiz');
+    assert(afterAns.exHeader.includes('Đã trả lời 1/2') && afterAns.exHeader.includes('Đúng 1/1'));
+    assert.equal(afterAns.exExpVisible, true);
+
+    // Reload and confirm recovered exercise answer persists cleanly
+    await pg.reload();
+    await pg.waitForSelector('#gram-exercises [data-gram-ex="0"] .badge-ok');
+    const afterReload = await pg.evaluate(() => document.querySelector('#gram-exercises .sm.mut')?.textContent || '');
+    assert(afterReload.includes('Đã trả lời 1/2'), 'Recovered exercise progress must persist across reload');
+
+    // Reset exercises[] independently
+    await pg.click('#gram-exercises [data-act="gexreset"]');
+    await pg.waitForSelector('#gram-exercises [data-gram-ex="0"] button:not([disabled])');
+    const afterReset = await pg.evaluate(() => document.querySelector('#gram-exercises .sm.mut')?.textContent || '');
+    assert(afterReset.includes('Đã trả lời 0/2'));
+    assert.equal(errs.length, 0, `Page errors: ${errs.join('; ')}`);
+
+    return { quizCount: init.quizCount, exCount: init.exCount, persistence: 'PASS', reset: 'PASS', pageErrors: errs.length };
+  } finally {
+    if (browser) await browser.close();
+    srv.close();
+  }
+}
+
+async function main() {
+  const dataCheck = await runDataAndShuffleChecks();
+  const srsCheck = runSrsMigrationTest();
+  const uiCheck = await runPlaywrightUiTest();
+  console.log('PHASE_4A_GRAMMAR_SRS_PASS', JSON.stringify({ dataCheck, srsCheck, uiCheck }, null, 2));
+}
+
+main();

@@ -236,14 +236,13 @@ function main() {
     const rawL = rawById.get(lessonId);
     const resL = resById.get(lessonId);
     assert(rawL && resL, `Missing pilot lesson: ${lessonId}`);
-    const q = getResolvedGrammarQuestions(resL)[qi];
+    // In Phase 4A, cloned questions[] were reconstructed in source data; the 16 PILOT_20 items
+    // that originally came from exercises[] are now preserved in resL.exercises[qi].
+    const rawUseEx = Boolean(rawL.exercises?.length) && Array.isArray(rawL.questions) && rawL.questions.some(rq => Number(rq?.contentVersion) >= 2);
+    const q = (rawUseEx ? resL.exercises : getResolvedGrammarQuestions(resL))[qi];
     assert(q, `Missing pilot question: ${lessonId}:${qi}`);
 
-    // Verify answerIndex, choices, and stem match raw source (exercises[] for restored cloned lessons, questions[] otherwise).
-    const rawUseEx = Boolean(rawL.exercises?.length) && Array.isArray(rawL.questions) && rawL.questions.some(rq =>
-      ['quarterly sales report', 'All travel reimbursement', 'heavy traffic', 'updated manual', 'reached a final', 'three new hubs', 'Tokyo office']
-        .some(sig => String(rq.question || '').includes(sig))
-    );
+    // Verify answerIndex, choices, and stem match raw source (exercises[] for recovered exercises, questions[] otherwise).
     const rawQ = (rawUseEx ? rawL.exercises : rawL.questions)[qi];
     assert(rawQ, `Missing raw pilot source question: ${lessonId}:${qi}`);
     assert.equal(q.answerIndex, rawQ.answerIndex, `answerIndex drifted for ${lessonId}:${qi}`);
@@ -386,7 +385,7 @@ function main() {
   }
   assert.equal(batch1Checks, 1200, `Expected 1200 Batch 1 permutation assertions, got ${batch1Checks}`);
 
-  // 7. Verify remaining generic fallback questions across all 154 lessons equals 453 (503 - 50).
+  // 7. Verify remaining generic fallback questions across all 154 lessons' questions[] equals 324 after Phase 4A.
   let fallbackCount = 0;
   for (const l of lessons) {
     for (const q of getResolvedGrammarQuestions(l)) {
@@ -395,7 +394,7 @@ function main() {
       }
     }
   }
-  assert.equal(fallbackCount, 453, `Expected 453 remaining generic fallback questions after 50-item Batch 1, got ${fallbackCount}`);
+  assert.equal(fallbackCount, 324, `Expected 324 remaining generic fallback questions in questions[] after Phase 4A, got ${fallbackCount}`);
 
   // 8. Static check: pre-answer explanation hiding remains guarded by answered && hasExp in content.js.
   const contentJs = fs.readFileSync('assets/js/modules/content.js', 'utf8');

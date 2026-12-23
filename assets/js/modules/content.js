@@ -9,7 +9,7 @@ import {writeProgress,stats} from '../data/progress.js';
 import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel,isValidPerm,randomPerm} from './shared.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {getSession,setSession,states} from './sessions.js';
-import {recordQuestionReview,questionReviewKey,questionFingerprint} from './review-bank.js';
+import {recordQuestionReview,questionReviewKey,questionFingerprint,migrateGrammarReviewBank} from './review-bank.js';
 import {getResolvedGrammarQuestions} from './grammar-overrides.js';
 import {ctx,redraw} from './screens.js';
 import {withLoading,nextToken,isLatestToken} from '../ui/loading.js';
@@ -372,7 +372,7 @@ export function placementSubmit(){R.diagDone=true;savePlacement();redraw()}
 export function placementReset(){R.diagAns={};R.diagDone=false;ctx.progress.placement=null;writeProgress(ctx.progress).catch(()=>{});redraw()}
 
 /* ================= Grammar — 154 lessons + 150 Irregular Verbs ================= */
-const G={tab:'lessons',cat:'Tất cả',q:'',sel:null,lessons:[],verbs:[],ans:{},attemptSeq:{},attemptLogged:{},ready:false,err:null};
+const G={tab:'lessons',cat:'Tất cả',q:'',sel:null,lessons:[],verbs:[],ans:{},attemptSeq:{},attemptLogged:{},exAns:{},exAttemptSeq:{},exAttemptLogged:{},ready:false,err:null};
 let cats=null;
 const GCAT={SENTENCE:'Câu',VERB:'Động từ',TENSE:'Thì',CLAUSE:'Mệnh đề',MODIFIER:'Từ bổ nghĩa',WORD:'Từ loại',OTHER:'Khác'};
 const GCAT_REV=Object.fromEntries(Object.entries(GCAT).map(([k,v])=>[v,k]));
@@ -452,6 +452,7 @@ export async function grammarLoad(){
     const [ls,vs]=await Promise.all([grammarLessons(),G.verbs.length?Promise.resolve(G.verbs):irregularVerbs().catch(()=>[])]);
     if(!isLatestToken('grammar',tok))return;
     G.lessons=ls;G.verbs=vs;
+    try{migrateGrammarReviewBank(G.lessons)}catch{}
     cats=[...new Set(G.lessons.map(l=>l.category))];G.ready=true;
   }catch(e){
     if(!isLatestToken('grammar',tok))return;
@@ -500,6 +501,50 @@ function renderVerbsList(){
 function grammarLessonQuestions(l){
   return getResolvedGrammarQuestions(l);
 }
+function grammarLessonExercises(l){
+  return Array.isArray(l?.exercises)?l.exercises:[];
+}
+function getGrammarExChoice(l, ei){
+  const exs=grammarLessonExercises(l);
+  const q=exs[+ei];
+  if(!l||!q)return undefined;
+  const exKey=q.id||String(ei);
+  const memKey=l.id+':'+ei;
+  if(G.exAns[memKey]!==undefined)return G.exAns[memKey];
+  const saved=ctx.progress?.grammarExercises?.[l.id]?.[exKey];
+  if(typeof saved==='number'&&Number.isInteger(saved))return saved;
+  return undefined;
+}
+function renderGrammarExercises(l){
+  const exs=grammarLessonExercises(l);
+  if(!exs.length)return '';
+  const ansCnt=exs.filter((q,ei)=>getGrammarExChoice(l,ei)!==undefined).length;
+  const rightCnt=exs.filter((q,ei)=>getGrammarExChoice(l,ei)===q.answerIndex).length;
+  return `<div id="gram-exercises" class="stack" style="gap:10px;border-top:1px solid #d5e2f9;padding-top:12px"><div class="row sp"><h3>Bài tập nền tảng (${exs.length} câu)</h3><div class="row" style="gap:8px"><span class="sm mut">Đã trả lời ${ansCnt}/${exs.length} câu${ansCnt>0?` · Đúng ${rightCnt}/${ansCnt}`:''}</span>${ansCnt>0?`<button type="button" class="btn" data-act="gexreset" data-arg="${esc(l.id)}">Làm lại phần nền tảng</button>`:''}</div></div>${exs.map((q,ei)=>{
+    const picked=getGrammarExChoice(l,ei);
+    const answered=picked!==undefined;
+    const isOk=answered&&picked===q.answerIndex;
+    const ch=q.choices||[];
+    const perm=displayPerm('GEX:'+l.id+':'+ei,ch.length);
+    const stem=q.question||q.sentence||q.prompt||'';
+    const ansExp=String(q.explanation||q.answerExplanation||'').trim();
+    const choiceExps=Array.isArray(q.choiceExplanations)&&q.choiceExplanations.length===ch.length?q.choiceExplanations:null;
+    const gRule=String(q.grammarRule||'').trim();
+    const qTip=String(q.tip||'').trim();
+    const hasExp=!!(ansExp||(choiceExps&&choiceExps.some(Boolean))||gRule||qTip);
+    const expBlockHtml=(answered&&hasExp)
+      ?formatExplanationHtml(q,{perm,userChoice:picked,hlFn:hlText,includeTip:true,dedupeLetterLines:true})
+      :'';
+    return `<div class="card tint stack" data-gram-ex="${ei}" style="gap:8px">
+      <div class="row sp" style="align-items:flex-start"><b class="sm grow wrap">Nền tảng ${ei+1}: ${esc(stem)}</b>${answered?`<span class="badge ${isOk?'badge-ok':'badge-err'}">${isOk?'✓ Đúng':'✕ Sai'}</span>`:''}</div>
+      <div class="chips wrap-chips">${perm.map((oi,di)=>{
+        const cls=answered?(oi===q.answerIndex?'ok':(picked===oi?'bad':'')):'';
+        return `<button class="chip ${cls}" data-act="gexans" data-arg="${esc(l.id)}:${ei}:${oi}" ${answered?'disabled':''} aria-pressed="${picked===oi}">${'ABCD'[di]||di+1}. ${esc(ch[oi])}</button>`;
+      }).join('')}</div>
+      ${answered&&hasExp?`<div class="sm mut wrap" data-gram-ex-exp="${ei}" style="line-height:1.55;border-top:1px solid #d5e2f9;padding-top:6px">${expBlockHtml}</div>`:''}
+    </div>`;
+  }).join('')}</div>`;
+}
 function renderGrammarQuiz(l){
   const shown=grammarLessonQuestions(l);
   if(!shown.length)return '';
@@ -541,6 +586,7 @@ function grammarCard(l){
   ${tips.length?`<div class="card tint sm stack" style="gap:4px"><b>Mẹo học &amp; ghi nhớ nhanh</b><ul class="report-list">${tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
   ${(l.examples||[]).length?`<div><h3>Ví dụ &amp; Phân tích</h3>${l.examples.slice(0,5).map(e=>`<div style="margin-top:10px"><p class="wrap"><b>${esc(e.en)}</b></p><p class="mut sm wrap">${esc(e.vi)}</p>${(e.breakdown||[]).length?`<div class="hl-bd-list">${e.breakdown.map(b=>`<span class="hl-pill ${hlPartCls(b.part)}">${esc(partLabel(b.part))}: ${esc(b.text)} = ${esc(b.meaning)}</span>`).join('')}</div>`:''}</div>`).join('')}</div>`:''}
   ${renderGrammarQuiz(l)}
+  ${renderGrammarExercises(l)}
   <div class="row"><button class="btn" data-act="speak" data-arg="${esc(l.examples?.[0]?.en||l.title)}">${icon('lis',17,'currentColor')} Nghe ví dụ</button><button class="btn p" data-act="gdone">${ctx.progress?.grammar?.[l.id]?'✓ Đã hoàn thành':'Đánh dấu đã học'}</button><button class="btn" data-act="ai" data-arg="grammar">✨ Hỏi Google AI</button></div></article>`;
 }
 export function grammarTab(v){G.tab=v.includes('Động từ')?'verbs':'lessons';redraw()}
@@ -568,9 +614,40 @@ function recordGrammarAttempt(l, qi, chosen){
     grammarRule:q.grammarRule||'',
     tip:q.tip||'',
     questionId:q.id||'',
+    contentVersion:Number.isInteger(q.contentVersion)?q.contentVersion:1,
+    legacySrsKey:typeof q.legacySrsKey==='string'?q.legacySrsKey:'',
     fingerprint:questionFingerprint(q)
   },ok);
   buddyEvent(ok?'right':'wrong',{kind:'grammar',sourceId:l.id,sourceTitle:l.title,category:l.category});
+  return ok;
+}
+function recordGrammarExAttempt(l, ei, chosen){
+  const q=grammarLessonExercises(l)[+ei];
+  if(!l||!q||typeof q.answerIndex!=='number')return false;
+  const seq=G.exAttemptSeq[l.id]||0;
+  const attemptKey=`${l.id}:${ei}:${seq}`;
+  if(G.exAttemptLogged[attemptKey])return false;
+  G.exAttemptLogged[attemptKey]=true;
+  const ok=Number(chosen)===q.answerIndex;
+  recordQuestionReview(questionReviewKey('grammar-ex',l.id,+ei,q),{
+    kind:'grammar-ex',
+    sourceId:l.id,
+    sourceTitle:l.title,
+    grammarCategory:l.category||'',
+    grammarLevel:l.level||'',
+    topic:l.title,
+    prompt:q.question||q.sentence||q.prompt||'',
+    choices:q.choices||[],
+    answerIndex:q.answerIndex,
+    explanation:q.explanation||q.answerExplanation||'',
+    answerExplanation:q.answerExplanation||q.explanation||'',
+    choiceExplanations:Array.isArray(q.choiceExplanations)?q.choiceExplanations:null,
+    grammarRule:q.grammarRule||'',
+    tip:q.tip||'',
+    questionId:q.id||`${l.id}-ex-${+ei+1}`,
+    fingerprint:questionFingerprint(q)
+  },ok);
+  buddyEvent(ok?'right':'wrong',{kind:'grammar-ex',sourceId:l.id,sourceTitle:l.title,category:l.category});
   return ok;
 }
 function openGrammarModal(id){
@@ -591,6 +668,11 @@ function openGrammarModal(id){
       if(box){box.outerHTML=renderGrammarQuiz(l);dlg.querySelector(`[data-act="gans"][data-arg="${CSS.escape(arg)}"]`)?.focus?.({preventScroll:true})}
     }else if(act==='greset'){
       grammarReset(arg||l.id,dlg);
+    }else if(act==='gexans'){
+      const [lid,ei,ci]=String(arg).split(':');
+      await grammarExAns(lid+':'+ei+':'+ci,dlg);
+    }else if(act==='gexreset'){
+      await grammarExReset(arg||l.id,dlg);
     }else if(act==='gdone'){
       const doneId=grammarDone(l.id);
       if(doneId){
@@ -646,6 +728,39 @@ export function grammarAns(arg){
   if(l)recordGrammarAttempt(l,qi,ci);
   const box=ctx.view?.querySelector('#gram-quiz');
   if(box&&l&&ctx.cur==='grammar'){box.outerHTML=renderGrammarQuiz(l);const btn=ctx.view?.querySelector(`[data-act="gans"][data-arg="${CSS.escape(arg)}"]`);btn?.focus?.({preventScroll:true});return}redraw();
+}
+export async function grammarExAns(arg, dlg=null){
+  const [id,ei,ci]=String(arg).split(':');
+  const l=G.lessons.find(x=>x.id===id);
+  if(!l)return;
+  const exs=grammarLessonExercises(l);
+  const q=exs[+ei];
+  if(!q)return;
+  if(getGrammarExChoice(l,ei)!==undefined)return;
+  const picked=Number(ci);
+  G.exAns[id+':'+ei]=picked;
+  ctx.progress.grammarExercises=ctx.progress.grammarExercises||{};
+  ctx.progress.grammarExercises[id]=ctx.progress.grammarExercises[id]||{};
+  ctx.progress.grammarExercises[id][q.id||String(ei)]=picked;
+  recordGrammarExAttempt(l,ei,picked);
+  try{await writeProgress(ctx.progress)}catch{}
+  const root=dlg||ctx.view;
+  const box=root?.querySelector('#gram-exercises');
+  if(box&&(dlg||ctx.cur==='grammar')){box.outerHTML=renderGrammarExercises(l);const btn=root?.querySelector(`[data-act="gexans"][data-arg="${CSS.escape(arg)}"]`);btn?.focus?.({preventScroll:true});return}redraw();
+}
+export async function grammarExReset(id, dlg=null){
+  const tid=id||G.sel;
+  if(!tid)return;
+  const prefix=tid+':';
+  Object.keys(G.exAns).forEach(k=>{if(k.startsWith(prefix))delete G.exAns[k]});
+  if(ctx.progress?.grammarExercises?.[tid])delete ctx.progress.grammarExercises[tid];
+  G.exAttemptSeq[tid]=(G.exAttemptSeq[tid]||0)+1;
+  try{await writeProgress(ctx.progress)}catch{}
+  const l=G.lessons.find(x=>x.id===tid);
+  const root=dlg||ctx.view;
+  const box=root?.querySelector('#gram-exercises');
+  if(box&&l&&(dlg||ctx.cur==='grammar')){box.outerHTML=renderGrammarExercises(l);return}
+  redraw();
 }
 export function grammarDone(targetId=null){
   const id=targetId||G.sel;

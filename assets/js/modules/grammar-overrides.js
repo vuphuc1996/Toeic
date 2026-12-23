@@ -3226,6 +3226,9 @@ export function getResolvedGrammarQuestions(lesson) {
   const patches = QUESTION_OVERRIDES_BY_LESSON[lesson.id];
   if (rawQs.length > 0) {
     return validFilter(rawQs).map((q, idx) => {
+      // Phase 4A reconstructed questions (contentVersion >= 2) are authoritative in source data;
+      // do not let legacy exercise/fallback patches overwrite their stem-aligned explanations.
+      if (Number(q?.contentVersion) >= 2) return enrichQuestionObject(q);
       const p = patches?.[idx];
       if (!p) return enrichQuestionObject(q);
       // If patch replaces the whole question (like duplicate-stem fix), check it doesn't stomp unknown mocked fixtures
@@ -3253,11 +3256,25 @@ export function applyGrammarRuntimeOverrides(lessons) {
   if (!Array.isArray(lessons)) return [];
   return lessons.map(lesson => {
     if (!lesson || typeof lesson !== 'object') return lesson;
+    const rawQs = Array.isArray(lesson.questions) ? lesson.questions : [];
+    const hasReconstructedQs = rawQs.some(q => Number(q?.contentVersion) >= 2);
     const resolved = getResolvedGrammarQuestions(lesson);
+    const exPatches = hasReconstructedQs ? QUESTION_OVERRIDES_BY_LESSON[lesson.id] : null;
+    const resolvedExercises = Array.isArray(lesson.exercises)
+      ? lesson.exercises.filter(ex => ex && typeof ex === 'object' && Array.isArray(ex.choices) && ex.choices.length > 0).map((ex, idx) => {
+          const p = exPatches?.[idx] && !exPatches[idx].question ? exPatches[idx] : null;
+          return enrichQuestionObject({
+            ...ex,
+            id: ex.id || `${lesson.id}-ex-${idx + 1}`,
+            choices: [...ex.choices]
+          }, p);
+        })
+      : lesson.exercises;
     return {
       ...lesson,
       _grammarResolved: true,
-      questions: resolved
+      questions: resolved,
+      ...(Array.isArray(lesson.exercises) ? { exercises: resolvedExercises } : {})
     };
   });
 }

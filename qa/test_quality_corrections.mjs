@@ -126,7 +126,7 @@ async function main() {
 
         const prepLesson = resolved.find(l => l.id === 'toeic-prep-time-by-until-within');
         const prepQs = getResolvedGrammarQuestions(prepLesson);
-        const prep01Distinct = prepQs[0]?.prompt !== prepQs[1]?.prompt;
+        const prep01Distinct = (prepQs[0]?.question || prepQs[0]?.prompt) !== (prepQs[1]?.question || prepQs[1]?.prompt);
 
         // Check perm alignment in formatExplanationHtml
         const curatedSample = getResolvedGrammarQuestions(resolved.find(l => l.id === 'toeic-part5-noun-suffixes'))[0];
@@ -153,7 +153,7 @@ async function main() {
 
       assert.equal(gAudit.rawCount, 154);
       assert.equal(gAudit.resolvedCount, 154);
-      assert.equal(gAudit.rawClonedCount, 70, `Expected 70 raw cloned lessons, got ${gAudit.rawClonedCount}`);
+      assert.equal(gAudit.rawClonedCount, 0, `Expected 0 raw cloned lessons after Phase 4A, got ${gAudit.rawClonedCount}`);
       assert.equal(gAudit.resolvedClonedCount, 0, `Cloned lessons still remaining: ${gAudit.resolvedClonedCount}`);
       assert.deepEqual(gAudit.duplicateStemLessons, [], `Duplicate stems found in lessons: ${gAudit.duplicateStemLessons}`);
       assert.equal(gAudit.prep01Distinct, true, 'toeic-prep-time-by-until-within[0..1] duplicate stem not fixed');
