@@ -103,3 +103,71 @@ git add \
 git commit -m "feat(grammar): Phase 4A reconstruct 351 duplicate slots, recover 169 exercises, and add safe SRS migration"
 git push origin main
 ```
+
+---
+
+## 8. Phase 4A.1 — Semantic Quality Correction & CI Integration (`2026-12-23`)
+
+- **Baseline HEAD đã xác minh:** `34a709368e66b7eb27c5124e7632075590e15105`
+- **Backup branch `candidate`:** `120259d96773bca267c0f9e918e4c398a45f14ba` — **KHÔNG THAY ĐỔI**
+- **Trạng thái GitHub:** `COMMIT: NOT_COMMITTED` · `PUSH: NOT_PUSHED` · `DEPLOY: NOT_VERIFIED` (môi trường container không có `.git`, `gh` CLI hoặc GitHub token)
+
+### 8.1. Bảng KPI Phase 4A.1 (Xác minh thực tế)
+
+| KPI | Giá trị | Trạng thái |
+| :--- | :---: | :---: |
+| `DISTRACTOR_EXPLANATIONS_AUDITED` | **1.053 / 1.053** (`351` câu `v2` × `3` phương án sai) | PASS |
+| `SEMANTICALLY_CORRECT` (sau chỉnh sửa) | **1.053 / 1.053** (biên soạn lại thủ công toàn bộ `1.028` distractor template/regex; `1.369` `choiceExplanations` được cập nhật + `11` tinh chỉnh chính xác) | PASS |
+| `NEEDS_REWRITE` (trước → sau) | **1.028 → 0** (`452` filler ngữ cảnh + `576` template/regex; gồm `54` lỗi gán nhãn `v_ed_as_passive`, `10` `adj_like`, `38` `noun_like`) | PASS |
+| `KNOWN_FALSE_GRAMMAR_LABELS_FIXED` | **PASS** (`conditionals-q1`: `will arrive`, `arrived`, `had arrived`; `present-simple-q1`: `has opened`, `opened`, `will opening`; `reduced-relative-participial-clauses-toeic-q5`: `worked`; `toeic-part5-causative-verbs-q1`: `practiced`) | PASS |
+| `CHOICE_EXPLANATION_REGRESSION` | **0** (`0` boilerplate cũ, `0` rò rỉ chữ cái `A/B/C/D`, `4` giải thích Việt duy nhất/câu, `explanation === answerExplanation`) | PASS |
+| `QUESTION_SOURCE_DEFECT` | **37+ mục ghi nhận** (không sửa `stem`/`choices`/`answerIndex` trong Phase 4A.1 — liệt kê ở Mục 8.2 để chủ sở hữu xét duyệt ở Phase 4B) | RECORDED |
+| `BATCH1_PERMUTATION` | **1.200 / 1.200** (`50` câu × `24` hoán vị) | PASS |
+| `PILOT_PERMUTATION` | **480 / 480** (`20` câu × `24` hoán vị) | PASS |
+| `V2_PERMUTATION_CHECKS` | **8.424 / 8.424** (`351` câu × `24` hoán vị) | PASS |
+| `PHASE4A_SRS_TEST_IN_CI` | **PASS** (`node qa/test_phase4a_grammar_srs.mjs` đã tích hợp vào `package.json` `scripts.qa`, in marker `PHASE4A_GRAMMAR_SRS_PASS`) | PASS |
+| `SRS_MIGRATION_IDEMPOTENT` | **PASS** (chưa học, đúng, sai, phục hồi từ sai, `history` nhiều dòng `5/5`, câu chuẩn hóa ID giữ mastery, Flashcards/Mock Test nguyên vẹn, lần chạy thứ 2 không tạo bản ghi `archivedItems`/`migrations` trùng) | PASS |
+| `EXERCISE_PERSISTENCE` | **PASS** (lưu bền qua reload, reset `#gram-exercises` không xóa tiến độ `#gram-quiz`) | PASS |
+| `DATA_MANIFEST` | **88 / 88** SHA-1 khớp | PASS |
+| `BUILD` | `npm run build` | PASS |
+| `LINT` | `0 warnings, 0 errors` | PASS |
+| `QA` | `14/14` bộ script chạy cục bộ PASS (`run_qa.mjs` không chạy lại để tránh ghi đè artifact `qa/REPORT_LATEST.md` & `qa/screenshots/`) | PASS (local) |
+| `PROTECTED_DATA_INTEGRITY` | Vocab/Part 5/Reading/Listening/Audio nguyên vẹn (`89` tệp `data/`, `13` tệp `assets/listening/`) | PASS |
+
+### 8.2. Danh sách `QUESTION_SOURCE_DEFECT` (chỉ ghi nhận, không sửa đề nguồn)
+
+- **Mandative subjunctive AmE vs BrE (10 câu):** `batch025-subjunctive-recommendation-toeic-q1..q5`, `toeic-part5-subjunctive-mood-q1..q5`.
+- **Causative `have + person + V0` vs `V-ing` (2 câu):** `batch025-causative-have-get-toeic-q1` (`translate` / `translating`), `batch025-causative-have-get-toeic-q5` (`arrange` / `arranging`).
+- **Có thể có cách hiểu/đáp án khác trong ngữ cảnh rộng (4 câu):** `batch025-articles-institutional-nouns-toeic-q5` (`every plant` / `the plant`), `toeic-part5-subject-verb-agreement-complex-q2` (`neither of` + plural `include` trong BrE thông dụng), `toeic-part5-time-tense-markers-q2` (`before now` / `ago`), `text-cohesion-part6-toeic-q4` (`them` cho `clauses` / `it` cho `contract`).
+- **Phương án nhiễu không tồn tại hoặc sai cú pháp nhân tạo (chờ chuẩn hóa ở Phase 4B):** `promiseful` (`toeic-part5-adjective-suffixes-q5`), `Fortunateness` (`toeic-part5-adverb-placement-q3`), `under of` (`prepositions-place-q4`), `by during` (`prepositions-time-q1`), `until to` (`prepositions-time-q5`), `To writing`/`Written to` (`gerund-infinitive-q3`), `lock of` (`gerund-infinitive-q4`), `will opening` (`present-simple-q1`), `will be to` (`passive-voice-q5`, `reported-speech-workplace-toeic-q1`), `is been` (`reported-speech-workplace-toeic-q1/q4`), `was been` (`batch026-reported-speech-toeic-q3`), `were been`/`are been` (`batch025-inversion-negative-adverbials-toeic-q3/q4`, `batch026-passive-operations-toeic-q3`), `*to` sau modal / `aren't can` / `don't ought` (`batch026-modals-policy-toeic-q1..q5`, `modal-verbs-q1..q5`), `needs to be to`/`will needed`/`has needing` (`batch026-reported-speech-toeic-q2`), `quantity of single` (`countability-quantifiers-toeic-q1`), `efforts of many`/`a effort`/`few effort` (`countability-quantifiers-toeic-q2`), `to reconnect of` (`batch025-verb-complement-meaning-toeic-q3`), `negotiation of` (`batch025-parallel-structure-toeic-q2`), `about of` (`dependent-prepositions-business-toeic-q4`), `accessing of` (`verb-patterns-toeic-q2`), `what of`/`that of` (`batch025-noun-clause-connectors-toeic-q1/q5`), `so that not` (`batch026-conditionals-toeic-q3`), `If were` (`toeic-part5-inversion-conditionals-q2`), `most quietest` (`comparatives-q2`).
+
+### 8.3. Checksums Phase 4A.1
+
+- `data/grammar/lessons.json` SHA-1:
+  - Sau Phase 4A: `0e3b70c16cd2be54f54ea3d521b56b3c3c9aeeda`
+  - Sau Phase 4A.1: `61c2df213fc01f1a812976f700cecef954f290d7`
+- `data/**` (`89` tệp) SHA-256:
+  - Sau Phase 4A: `aa4bd67b3fc353dfeabdbf85edc8cfbb73ac6d954c93732747357dd371f1d311`
+  - Sau Phase 4A.1: `24f03d2f571b78bf5f99cb2cd796cf251cedb5a56afc426bea592c29ecbda811`
+- `assets/listening/**` (`13` tệp) SHA-256:
+  - Không đổi: `e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1`
+
+### 8.4. Lệnh commit/push Phase 4A.1 cho chủ sở hữu
+
+```bash
+git checkout main
+git add \
+  data/grammar/lessons.json \
+  data/manifest.json \
+  package.json \
+  qa/test_phase4a_grammar_srs.mjs \
+  qa/test_srs_classification.mjs \
+  qa/test_flashcard_learning_flow.mjs \
+  qa/test_hardening_phase.mjs \
+  .github/workflows/qa.yml \
+  docs/reports/PHASE_4A_GRAMMAR_RECONSTRUCTION_REPORT.md \
+  docs/reports/PHASE_4A_GRAMMAR_RECONSTRUCTION_REPORT.json
+git commit -m "fix(grammar): correct distractor explanations and enforce Phase 4A SRS CI"
+git push origin main
+```
+

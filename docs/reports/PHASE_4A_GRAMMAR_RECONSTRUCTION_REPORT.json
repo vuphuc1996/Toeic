@@ -125,5 +125,89 @@
       "file": "qa/test_quality_corrections.mjs",
       "reason": "Update rawClonedCount assertion (70 -> 0) and prep01Distinct lookup (question||prompt) to reflect Phase 4A source data reconstruction."
     }
-  ]
+  ],
+  "phase4a1": {
+    "title": "Semantic Quality Correction & CI Integration",
+    "date": "2026-12-23",
+    "baselineHead": "34a709368e66b7eb27c5124e7632075590e15105",
+    "candidateBranch": "120259d96773bca267c0f9e918e4c398a45f14ba",
+    "candidateStatus": "UNCHANGED",
+    "status": {
+      "COMMIT": "NOT_COMMITTED",
+      "PUSH": "NOT_PUSHED",
+      "DEPLOY": "NOT_VERIFIED",
+      "REASON": "No .git directory, gh CLI, or GitHub token is available in the container environment."
+    },
+    "kpis": {
+      "DISTRACTOR_EXPLANATIONS_AUDITED": "1053 / 1053",
+      "SEMANTICALLY_CORRECT": "1053 / 1053",
+      "NEEDS_REWRITE_BEFORE": 1028,
+      "NEEDS_REWRITE_AFTER": 0,
+      "QUESTION_SOURCE_DEFECT": {
+        "mandativeSubjunctiveAmEBrE": 10,
+        "causativeBareVsIngNuance": 2,
+        "possibleAlternativeInBroadContext": 4,
+        "syntheticOrUngrammaticalDistractorsNote": "Multiple legacy synthetic distractors documented in markdown report section 8.2; no stem/choices/answerIndex modified in Phase 4A.1."
+      },
+      "KNOWN_FALSE_GRAMMAR_LABELS_FIXED": "PASS (conditionals-q1, present-simple-q1, reduced-relative-participial-clauses-toeic-q5, toeic-part5-causative-verbs-q1, plus 52 v_ed_as_passive / 10 adj_like / 38 noun_like / 452 generic contextual fillers)",
+      "CHOICE_EXPLANATION_REGRESSION": 0,
+      "BATCH1_PERMUTATION": "1200 / 1200",
+      "PILOT_PERMUTATION": "480 / 480",
+      "V2_PERMUTATION_CHECKS": "8424 / 8424",
+      "PHASE4A_SRS_TEST_IN_CI": "PASS (package.json scripts.qa runs node qa/test_phase4a_grammar_srs.mjs; stdout marker PHASE4A_GRAMMAR_SRS_PASS)",
+      "SRS_MIGRATION_IDEMPOTENT": "PASS (unstudied, right, wrong, recovered, 5-entry history, normalized unchanged ID, Flashcards/Mock Test untouched, 0 duplicate archivedItems/migrations on 2nd run)",
+      "EXERCISE_PERSISTENCE": "PASS (reload persisted; #gram-exercises reset does not clear #gram-quiz)",
+      "DATA_MANIFEST": "PASS (88 / 88 SHA-1)",
+      "BUILD": "PASS",
+      "LINT": "PASS (0 warnings, 0 errors)",
+      "QA": "PASS (local 14/14 scripts; run_qa.mjs skipped to avoid regenerating transient qa/REPORT_LATEST.md & qa/screenshots/)",
+      "PROTECTED_DATA_INTEGRITY": "PASS (89 data files, 13 listening audio files unchanged)"
+    },
+    "hashes": {
+      "dataGrammarLessonsSha1": {
+        "beforePhase4a1": "0e3b70c16cd2be54f54ea3d521b56b3c3c9aeeda",
+        "afterPhase4a1": "61c2df213fc01f1a812976f700cecef954f290d7"
+      },
+      "dataTreeSha256": {
+        "fileCount": 89,
+        "beforePhase4a1": "aa4bd67b3fc353dfeabdbf85edc8cfbb73ac6d954c93732747357dd371f1d311",
+        "afterPhase4a1": "24f03d2f571b78bf5f99cb2cd796cf251cedb5a56afc426bea592c29ecbda811"
+      },
+      "listeningAssetsSha256": {
+        "fileCount": 13,
+        "unchanged": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+      }
+    },
+    "testsExecuted": {
+      "npmRunBuild": "PASS",
+      "npmRunLint": "PASS",
+      "test_phase4a_grammar_srs": "PASS (PHASE4A_GRAMMAR_SRS_PASS)",
+      "test_grammar_shuffle_explanations": "PASS (5390 total, 480 pilot, 1200 batch1)",
+      "test_quality_corrections": "PASS",
+      "test_srs_classification": "PASS (21/21)",
+      "test_flashcard_learning_flow": "PASS (20/20)",
+      "test_hardening_phase": "PASS (22/22)",
+      "test_p1b": "PASS (8/8)",
+      "test_data_cache_update": "PASS (6/6)",
+      "test_storage_integrity": "PASS (8/8)",
+      "test_p0": "PASS",
+      "test_p1a": "PASS",
+      "test_finalization": "PASS",
+      "test_master_task": "PASS",
+      "test_global_loading_and_interaction_lock": "PASS (5/5)"
+    },
+    "changedFiles": [
+      "data/grammar/lessons.json",
+      "data/manifest.json",
+      "package.json",
+      "qa/test_phase4a_grammar_srs.mjs",
+      "qa/test_srs_classification.mjs",
+      "qa/test_flashcard_learning_flow.mjs",
+      "qa/test_hardening_phase.mjs",
+      ".github/workflows/qa.yml",
+      "docs/reports/PHASE_4A_GRAMMAR_RECONSTRUCTION_REPORT.md",
+      "docs/reports/PHASE_4A_GRAMMAR_RECONSTRUCTION_REPORT.json"
+    ],
+    "recommendedCommitMessage": "fix(grammar): correct distractor explanations and enforce Phase 4A SRS CI"
+  }
 }

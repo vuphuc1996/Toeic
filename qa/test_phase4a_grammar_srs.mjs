@@ -29,6 +29,13 @@ const { getSession, setSession } = await import('../assets/js/modules/sessions.j
 const { questionReviewKey, questionFingerprint, migrateGrammarReviewBank } = await import('../assets/js/modules/review-bank.js');
 
 const GENERIC_FALLBACK_RE = /chưa đáp ứng đúng cấu trúc\/ngữ cảnh mà câu hỏi yêu cầu/;
+const FORBIDDEN_BOILERPLATE_RES = [
+  /làm lệch nghĩa hoặc sai cấu trúc câu mục tiêu/i,
+  /không kết hợp tự nhiên với ngữ cảnh/i,
+  /chưa bảo đảm tính chính xác ngữ pháp\/collocation/i,
+  /ở dạng quá khứ\/phân từ bị động không khớp/i,
+  /mang dạng tính từ/i
+];
 const HARDCODED_LETTER_RE = /(?:^|[\s(,;])([A-D](?:\/[A-D])+|(?:Đáp án|đáp án|Phương án|phương án|Lựa chọn|lựa chọn)\s+[A-D]|[A-D][\.:])(?=$|[\s).,;:])/u;
 const VI_DIACRITIC_RE = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđĐ]/;
 
@@ -124,6 +131,9 @@ async function runDataAndShuffleChecks() {
         assert.equal(new Set(q.choiceExplanations).size, 4, `Duplicate choiceExplanations on ${q.id}`);
         for (const ce of q.choiceExplanations) {
           assert(!GENERIC_FALLBACK_RE.test(ce), `Generic fallback in choiceExplanations on ${q.id}`);
+          for (const rx of FORBIDDEN_BOILERPLATE_RES) {
+            assert(!rx.test(ce), `Forbidden boilerplate ${rx} in choiceExplanations on ${q.id}: ${ce}`);
+          }
           assert(!HARDCODED_LETTER_RE.test(ce), `Hardcoded letter in choiceExplanations on ${q.id}: ${ce}`);
           assert(VI_DIACRITIC_RE.test(ce), `Non-Vietnamese choiceExplanation on ${q.id}`);
         }
@@ -201,6 +211,25 @@ async function runDataAndShuffleChecks() {
   assert.equal(prep2.choices[prep2.answerIndex], 'until');
   assert(prep2.question.includes('Museum admission remains discounted'));
 
+  // Semantic regression guards for known Phase 4A false grammar labels
+  const cond1 = qById.get('conditionals-q1').q;
+  const cond1Exp = (c) => cond1.choiceExplanations[cond1.choices.indexOf(c)];
+  assert(cond1Exp('will arrive').includes('tương lai đơn') && !/tính từ/i.test(cond1Exp('will arrive')), 'conditionals-q1 will arrive must not be mislabeled adjective');
+  assert(cond1Exp('arrived').includes('nội động từ') && cond1Exp('arrived').includes('không có thể bị động'), 'conditionals-q1 arrived must clarify intransitive active past');
+  assert(cond1Exp('had arrived').includes('quá khứ hoàn thành chủ động') && cond1Exp('had arrived').includes('không phải bị động'), 'conditionals-q1 had arrived must clarify past perfect active');
+
+  const ps1 = qById.get('present-simple-q1').q;
+  const ps1Exp = (c) => ps1.choiceExplanations[ps1.choices.indexOf(c)];
+  assert(ps1Exp('has opened').includes('hiện tại hoàn thành chủ động') && !/bị động/i.test(ps1Exp('has opened')), 'present-simple-q1 has opened must not be mislabeled passive');
+  assert(ps1Exp('opened').includes('quá khứ đơn chủ động') && !/bị động/i.test(ps1Exp('opened')), 'present-simple-q1 opened must not be mislabeled passive');
+  assert(ps1Exp('will opening').includes("nguyên mẫu không 'to'") && ps1Exp('will opening').includes("'be'"), 'present-simple-q1 will opening must explain will + V0 and missing be');
+
+  const red5 = qById.get('reduced-relative-participial-clauses-toeic-q5').q;
+  assert(!/bị động/i.test(red5.choiceExplanations[red5.choices.indexOf('worked')]), 'reduced-relative-participial-clauses-toeic-q5 worked must not be mislabeled passive');
+
+  const caus1 = qById.get('toeic-part5-causative-verbs-q1').q;
+  assert(!/bị động/i.test(caus1.choiceExplanations[caus1.choices.indexOf('practiced')]), 'toeic-part5-causative-verbs-q1 practiced must not be mislabeled passive');
+
   // Verify manifest SHA-1 integrity across all 88 files
   const manifest = JSON.parse(fs.readFileSync('data/manifest.json', 'utf8'));
   let manifestOk = 0;
@@ -210,22 +239,33 @@ async function runDataAndShuffleChecks() {
     manifestOk++;
   }
 
-  return { lessons: lessons.length, totalQ, replacedCount, editorialFlagsVerified: 9, normalizedIncludingReplaced: normalizedCount + 1, lessonsWithEx, totalEx, permChecks, manifestOk };
+  return { lessons: lessons.length, totalQ, replacedCount, semanticGuards: 4, editorialFlagsVerified: 9, normalizedIncludingReplaced: normalizedCount + 1, lessonsWithEx, totalEx, permChecks, manifestOk };
 }
 
 function runSrsMigrationTest() {
   const lessons = JSON.parse(fs.readFileSync('data/grammar/lessons.json', 'utf8')).lessons;
   const svLesson = lessons.find(l => l.id === 'sentence-svo');
-  const svQ1 = svLesson.questions[0];
+  const svQ1 = svLesson.questions[0]; // answered right
+  const svQ2 = svLesson.questions[1]; // answered wrong
+  const svQ3 = svLesson.questions[2]; // recovered from wrong
+  const svQ4 = svLesson.questions[3]; // unstudied
   const normLesson = lessons.find(l => l.questions.some(q => q.legacyPromptMigrated));
   const normIdx = normLesson.questions.findIndex(q => q.legacyPromptMigrated);
   const normQ = normLesson.questions[normIdx];
   const unchangedLesson = lessons.find(l => l.id === 'toeic-quantity-expressions');
   const unchangedQ = unchangedLesson.questions[0];
 
-  const replacedOldKey = `grammar:sentence-svo:${svQ1.id}`;
-  const replacedNewKey = questionReviewKey('grammar', 'sentence-svo', 0, svQ1);
-  assert.equal(replacedNewKey, `grammar:sentence-svo:${svQ1.id}:v2`);
+  const replacedRightOldKey = `grammar:sentence-svo:${svQ1.id}`;
+  const replacedRightNewKey = questionReviewKey('grammar', 'sentence-svo', 0, svQ1);
+  assert.equal(replacedRightNewKey, `grammar:sentence-svo:${svQ1.id}:v2`);
+
+  const replacedWrongOldKey = `grammar:sentence-svo:${svQ2.id}`;
+  const replacedWrongNewKey = questionReviewKey('grammar', 'sentence-svo', 1, svQ2);
+
+  const replacedRecoveredOldKey = `grammar:sentence-svo:${svQ3.id}`;
+  const replacedRecoveredNewKey = questionReviewKey('grammar', 'sentence-svo', 2, svQ3);
+
+  const unstudiedNewKey = questionReviewKey('grammar', 'sentence-svo', 3, svQ4);
 
   const normOldKey = normQ.legacySrsKey;
   const normNewKey = questionReviewKey('grammar', normLesson.id, normIdx, normQ);
@@ -237,71 +277,129 @@ function runSrsMigrationTest() {
   const exKey = questionReviewKey('grammar-ex', 'sentence-svo', 0, svLesson.exercises[0]);
   assert.equal(exKey, `grammar-ex:sentence-svo:${svLesson.exercises[0].id}`);
 
+  const flashcardKey = 'vocab:w1';
+  const mockPart5Key = 'part5:p5-1';
+
   const seededBank = {
     items: {
-      [replacedOldKey]: {
-        id: replacedOldKey, kind: 'grammar', sourceId: 'sentence-svo', questionId: svQ1.id,
+      [replacedRightOldKey]: {
+        id: replacedRightOldKey, kind: 'grammar', sourceId: 'sentence-svo', questionId: svQ1.id,
         prompt: svQ1.previousStem, fingerprint: svQ1.previousFingerprint,
-        seen: 4, right: 3, wrong: 1, recovered: 1, box: 3, due: 123456, last: 123000, lastResult: 1
+        seen: 4, reps: 4, right: 4, wrong: 0, lapses: 0, recovered: 0,
+        box: 3, interval: 6, ease: 2.5, due: 123456, last: 123000, lastResult: 1
+      },
+      [replacedWrongOldKey]: {
+        id: replacedWrongOldKey, kind: 'grammar', sourceId: 'sentence-svo', questionId: svQ2.id,
+        prompt: svQ2.previousStem, fingerprint: svQ2.previousFingerprint,
+        seen: 2, reps: 0, right: 0, wrong: 2, lapses: 2, recovered: 0,
+        box: 0, interval: 1, ease: 1.9, due: 100000, last: 122500, lastResult: 0
+      },
+      [replacedRecoveredOldKey]: {
+        id: replacedRecoveredOldKey, kind: 'grammar', sourceId: 'sentence-svo', questionId: svQ3.id,
+        prompt: svQ3.previousStem, fingerprint: svQ3.previousFingerprint,
+        seen: 3, reps: 1, right: 1, wrong: 2, lapses: 2, recovered: 1,
+        box: 1, interval: 2, ease: 2.1, due: 150000, last: 122800, lastResult: 1
       },
       [normOldKey]: {
         id: normOldKey, kind: 'grammar', sourceId: normLesson.id, questionId: '',
         prompt: normQ.question, choices: normQ.choices, answerIndex: normQ.answerIndex,
         fingerprint: questionFingerprint(normQ),
-        seen: 3, right: 3, wrong: 0, recovered: 0, box: 4, due: 999999, last: 122000, lastResult: 1
+        seen: 3, reps: 3, right: 3, wrong: 0, lapses: 0, recovered: 0,
+        box: 4, interval: 14, ease: 2.6, due: 999999, last: 122000, lastResult: 1
       },
       [unchangedKey]: {
         id: unchangedKey, kind: 'grammar', sourceId: 'toeic-quantity-expressions', questionId: unchangedQ.id,
         prompt: unchangedQ.question, choices: unchangedQ.choices, answerIndex: unchangedQ.answerIndex,
         fingerprint: questionFingerprint(unchangedQ),
-        seen: 5, right: 4, wrong: 1, recovered: 1, box: 3, due: 555555, last: 121000, lastResult: 1
+        seen: 5, reps: 4, right: 4, wrong: 1, lapses: 1, recovered: 1,
+        box: 3, interval: 7, ease: 2.4, due: 555555, last: 121000, lastResult: 1
+      },
+      [flashcardKey]: {
+        id: flashcardKey, kind: 'vocab', sourceId: 'core', questionId: 'w1',
+        seen: 6, reps: 5, right: 5, wrong: 1, box: 4, interval: 15, ease: 2.55, due: 777777, last: 120000, lastResult: 1
+      },
+      [mockPart5Key]: {
+        id: mockPart5Key, kind: 'part5', sourceId: 'mock-1', questionId: 'p5-1',
+        seen: 2, reps: 2, right: 1, wrong: 1, box: 2, interval: 3, ease: 2.3, due: 444444, last: 119000, lastResult: 1
       }
     },
     archivedItems: {},
-    vocabTelemetry: {},
+    vocabTelemetry: { w1: { seen: 6, right: 5, wrong: 1 } },
     history: [
-      { key: replacedOldKey, kind: 'grammar', sourceId: 'sentence-svo', correct: true, at: 123000 },
-      { key: unchangedKey, kind: 'grammar', sourceId: 'toeic-quantity-expressions', correct: true, at: 121000 }
+      { key: replacedRightOldKey, kind: 'grammar', sourceId: 'sentence-svo', correct: true, at: 123000 },
+      { key: replacedWrongOldKey, kind: 'grammar', sourceId: 'sentence-svo', correct: false, at: 122500 },
+      { key: replacedRecoveredOldKey, kind: 'grammar', sourceId: 'sentence-svo', correct: true, at: 122800 },
+      { key: unchangedKey, kind: 'grammar', sourceId: 'toeic-quantity-expressions', correct: true, at: 121000 },
+      { key: mockPart5Key, kind: 'part5', sourceId: 'mock-1', correct: true, at: 119000 }
     ],
     sessions: [],
     migrations: [],
-    totals: { attempts: 12, correct: 10, wrong: 2, recovered: 2 }
+    totals: { attempts: 22, correct: 15, wrong: 7, recovered: 2 }
   };
 
   setSession('questionReviewBank', seededBank);
   const res1 = migrateGrammarReviewBank(lessons, 200000);
-  assert.equal(res1.archivedCount, 1, `Expected 1 archived replaced record, got ${res1.archivedCount}`);
+  assert.equal(res1.archivedCount, 3, `Expected 3 archived replaced records, got ${res1.archivedCount}`);
   assert.equal(res1.normalizedCount, 1, `Expected 1 normalized unchanged record, got ${res1.normalizedCount}`);
 
   const after1 = getSession('questionReviewBank');
-  // 1) Replaced question archived, NOT deleted, and new :v2 key starts fresh
-  assert(!after1.items[replacedOldKey], 'Old replaced key should not stay active');
-  assert(!after1.items[replacedNewKey], 'New :v2 key must start fresh until user attempts it');
-  assert(after1.archivedItems[replacedOldKey], 'Old replaced record must be preserved in archivedItems');
-  assert.equal(after1.archivedItems[replacedOldKey].superseded, true);
-  assert.equal(after1.archivedItems[replacedOldKey].supersededBy, replacedNewKey);
-  assert.equal(after1.archivedItems[replacedOldKey].seen, 4);
-  assert.equal(after1.archivedItems[replacedOldKey].box, 3);
+  const migrationsAfter1 = after1.migrations.length;
+
+  // 1) Replaced right/wrong/recovered archived without deletion; :v2 keys start fresh
+  assert(!after1.items[replacedRightOldKey] && !after1.items[replacedRightNewKey]);
+  assert(!after1.items[replacedWrongOldKey] && !after1.items[replacedWrongNewKey]);
+  assert(!after1.items[replacedRecoveredOldKey] && !after1.items[replacedRecoveredNewKey]);
+  assert(!after1.items[unstudiedNewKey], 'Unstudied question must remain absent on :v2');
+
+  const archRight = after1.archivedItems[replacedRightOldKey];
+  assert.equal(archRight.superseded, true);
+  assert.equal(archRight.supersededBy, replacedRightNewKey);
+  assert.equal(archRight.seen, 4);
+  assert.equal(archRight.reps, 4);
+  assert.equal(archRight.interval, 6);
+  assert.equal(archRight.ease, 2.5);
+  assert.equal(archRight.box, 3);
+  assert.equal(archRight.due, 123456);
+
+  const archWrong = after1.archivedItems[replacedWrongOldKey];
+  assert.equal(archWrong.wrong, 2);
+  assert.equal(archWrong.lapses, 2);
+  assert.equal(archWrong.lastResult, 0);
+
+  const archRec = after1.archivedItems[replacedRecoveredOldKey];
+  assert.equal(archRec.wrong, 2);
+  assert.equal(archRec.right, 1);
+  assert.equal(archRec.recovered, 1);
 
   // 2) Schema-normalized unchanged question keeps exact mastery under new stable id
   assert(after1.items[normNewKey], 'Normalized question must carry mastery to new stable id');
   assert.equal(after1.items[normNewKey].seen, 3);
   assert.equal(after1.items[normNewKey].box, 4);
+  assert.equal(after1.items[normNewKey].interval, 14);
+  assert.equal(after1.items[normNewKey].ease, 2.6);
   assert.equal(after1.archivedItems[normOldKey].superseded, false);
 
-  // 3) Untouched Batch 1 question stays completely intact
+  // 3) Untouched Batch 1 question, Flashcard, and Mock Test stay 100% intact
   assert.equal(after1.items[unchangedKey].seen, 5);
   assert.equal(after1.items[unchangedKey].box, 3);
+  assert.equal(after1.items[flashcardKey].seen, 6);
+  assert.equal(after1.items[flashcardKey].due, 777777);
+  assert.equal(after1.vocabTelemetry.w1.right, 5);
+  assert.equal(after1.items[mockPart5Key].seen, 2);
+  assert.equal(after1.items[mockPart5Key].due, 444444);
 
-  // 4) History untouched
-  assert.equal(after1.history.length, 2, 'History entries must never be deleted');
+  // 4) Multi-entry history preserved intact (0 deletions)
+  assert.equal(after1.history.length, 5, 'History entries must never be deleted');
 
-  // 5) Idempotency check
+  // 5) Idempotency check (no duplicate archive or migration entries on 2nd run)
   const res2 = migrateGrammarReviewBank(lessons, 200001);
+  const after2 = getSession('questionReviewBank');
   assert.equal(res2.archivedCount, 0);
   assert.equal(res2.normalizedCount, 0);
+  assert.equal(Object.keys(after2.archivedItems).length, Object.keys(after1.archivedItems).length, 'No duplicate archivedItems on 2nd run');
+  assert.equal(after2.migrations.length, migrationsAfter1, 'No duplicate migration records on 2nd run');
 
-  return { res1, idempotent: true, historyPreserved: after1.history.length };
+  return { res1, idempotent: true, historyPreserved: after1.history.length, flashcardsUntouched: true, mockTestUntouched: true, migrationsAfter1 };
 }
 
 async function runPlaywrightUiTest() {
@@ -369,14 +467,27 @@ async function runPlaywrightUiTest() {
     const afterReload = await pg.evaluate(() => document.querySelector('#gram-exercises .sm.mut')?.textContent || '');
     assert(afterReload.includes('Đã trả lời 1/2'), 'Recovered exercise progress must persist across reload');
 
+    // Answer 1 #gram-quiz question first to confirm reset independence
+    const q0Arg = await pg.evaluate(() => document.querySelector('#gram-quiz [data-gram-q="0"] [data-act="gans"]')?.dataset?.arg || '');
+    if (q0Arg) {
+      await pg.click(`#gram-quiz [data-act="gans"][data-arg="${q0Arg}"]`);
+      await pg.waitForSelector('#gram-quiz [data-gram-q="0"] [disabled]');
+    }
+    const afterQuizAns = await pg.evaluate(() => document.querySelector('#gram-quiz .sm.mut')?.textContent || '');
+    assert(afterQuizAns.includes('Đã trả lời 1/5'), `Expected quiz 1/5 before exercise reset, got: ${afterQuizAns}`);
+
     // Reset exercises[] independently
     await pg.click('#gram-exercises [data-act="gexreset"]');
     await pg.waitForSelector('#gram-exercises [data-gram-ex="0"] button:not([disabled])');
-    const afterReset = await pg.evaluate(() => document.querySelector('#gram-exercises .sm.mut')?.textContent || '');
-    assert(afterReset.includes('Đã trả lời 0/2'));
+    const afterReset = await pg.evaluate(() => ({
+      exHeader: document.querySelector('#gram-exercises .sm.mut')?.textContent || '',
+      quizHeader: document.querySelector('#gram-quiz .sm.mut')?.textContent || ''
+    }));
+    assert(afterReset.exHeader.includes('Đã trả lời 0/2'));
+    assert(afterReset.quizHeader.includes('Đã trả lời 1/5'), 'Resetting #gram-exercises must NOT clear #gram-quiz progress');
     assert.equal(errs.length, 0, `Page errors: ${errs.join('; ')}`);
 
-    return { quizCount: init.quizCount, exCount: init.exCount, persistence: 'PASS', reset: 'PASS', pageErrors: errs.length };
+    return { quizCount: init.quizCount, exCount: init.exCount, persistence: 'PASS', resetIndependence: 'PASS', pageErrors: errs.length };
   } finally {
     if (browser) await browser.close();
     srv.close();
@@ -387,7 +498,7 @@ async function main() {
   const dataCheck = await runDataAndShuffleChecks();
   const srsCheck = runSrsMigrationTest();
   const uiCheck = await runPlaywrightUiTest();
-  console.log('PHASE_4A_GRAMMAR_SRS_PASS', JSON.stringify({ dataCheck, srsCheck, uiCheck }, null, 2));
+  console.log('PHASE4A_GRAMMAR_SRS_PASS', JSON.stringify({ dataCheck, srsCheck, uiCheck }, null, 2));
 }
 
 main();
