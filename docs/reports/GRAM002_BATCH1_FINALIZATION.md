@@ -1,10 +1,14 @@
 # GRAM-002 BATCH 1 FINALIZATION & PHASE 3 IMPLEMENTATION RECORD
 
 - **Owner Approval Date:** `2026-12-23` (Phase 2.6 commit `27bf1b5f69b55eb4c692c75e440f49d4270e176a`, Run `51239667306` SUCCESS, Deployment `8779945448`)
-- **Repository:** `vuphuc1996/Toeic` · **Branch:** `main` *(backup branch `candidate` untouched)*
+- **Repository:** `vuphuc1996/Toeic` · **Branch:** `main` *(backup branch `candidate` unchanged at `120259d96773bca267c0f9e918e4c398a45f14ba`)*
 - **Runtime Baseline Prior to Phase 3:** `0c05433d053c1095fddd08bc3f7b01e68091a640` (Phase 2.3 QA Run `50792884344` SUCCESS, Deployment `8725589103` SUCCESS)
-- **Batch 1 Status:** **`IMPLEMENTED_LOCAL_VERIFIED_NOT_PUSHED`** *(Phase 3 complete locally on all 50 locked questions; awaiting commit/push to `main` and remote CI/Pages verification.)*
-- **Implementation Status:** **`COMPLETE_LOCAL`** (`50/50` curated overrides added in `assets/js/modules/grammar-overrides.js`; `1,200/1,200` Batch 1 permutation assertions + `480/480` pilot assertions PASS; fallback `503 → 453`; `14/14` QA scripts EXIT=0)
+- **Batch 1 Status:** **`COMPLETE_AND_DEPLOYED`** (`IMPLEMENTED_PUSHED_CI_VERIFIED_DEPLOYED`)
+- **Implementation & Deployment History:**
+  - **Phase 3 (Implementation):** Commit `9647426333935ac7cd617b25b523dbfb715ce984` (`feat(grammar): implement Phase 3 Batch 1 grammar overrides and updates`), Run `51266616085` SUCCESS (QA `158361163585`, Deploy `158363478077`), Pages artifact `17634078512`, QA report artifact `17634793496`, Deployment `8782926205`. *(Historical note: commit `96474263...` included `19` transient out-of-scope QA artifacts — `qa/REPORT_LATEST.md` and `18` PNGs — for `26` total files changed.)*
+  - **Phase 3.1 (Corrective Cleanup):** Commit `a5c0ca9beed22c1abca46ea4b28a71816dbe5e49` (`chore(qa): update QA report and dashboard screenshots`), Run `51273722704` SUCCESS (QA `158384442282`, Deploy `158387393918`), Pages artifact `17638176814`, QA report artifact `17637297958`, Deployment `8783763322`. *(Restored `19/19` QA artifacts to baseline `27bf1b5f69b55eb4c692c75e440f49d4270e176a`.)*
+  - **Phase 3.2 (Report Status Correction):** Commit `30d1f434b5a707130e4daa72087a9c6c12250799` (`docs(reports): update Phase 3.1 reconciliation status in reports`), Run `51289396605` SUCCESS (QA `158436467766`, Deploy `158439044258`), Pages artifact `17643238335`, QA report artifact `17644441170`, Deployment `8785616474` (version SHA `30d1f434b5a707130e4daa72087a9c6c12250799`).
+- **Verification Summary:** `50/50` curated overrides in `assets/js/modules/grammar-overrides.js`; `1,200/1,200` Batch 1 permutation assertions + `480/480` pilot assertions PASS; fallback `503 → 453`; `14/14` QA scripts EXIT=0; protected data/audio/`bun.lock` unchanged.
 - **Pilot Status:** `19/20` `APPROVED` (`2026-12-21`); pilot `#4` (`parts-of-speech-ex-1`) remains `EXCLUDED_FROM_PILOT_SIGN_OFF_PENDING_STEM_REMEDIATION`.
 - **Detailed Phase 3 Reports:** `docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.md` & `.json`.
 
@@ -44,7 +48,7 @@
 
 ---
 
-## 3. Mandatory Pedagogical Authoring Requirements (For Future Batch 1 Implementation)
+## 3. Mandatory Pedagogical Authoring Requirements (Enforced in Phase 3 Implementation)
 
 1. **`q-gvi-2`:** Explicitly distinguish **`regret to inform`** (formal present announcement delivering bad news right now) from **`regret informing`** (regretting a past act of having informed someone, requiring prior/retraction context such as *last week / in error*).
 2. **`q-quant-4`:** **Do NOT state that `budget` is always uncountable.** Explain that `budget` can be countable in general (*budgets*), and that **`much of the budget`** treats it as a single whole/total budget in this context (`was allocated`).
@@ -59,9 +63,9 @@
 
 ---
 
-## 4. Complete Locked 50-Question Scope for Batch 1 (`OWNER_APPROVED_FOR_IMPLEMENTATION`, `NOT_STARTED`)
+## 4. Complete Locked 50-Question Scope for Batch 1 (`COMPLETE_AND_DEPLOYED` — Approval Scope Preserved)
 
-| # | Question ID | Lesson ID | Cat | CEFR | Stem | 4 Choices | Answer (`idx`) | Implementation Note |
+| # | Question ID | Lesson ID | Cat | CEFR | Stem | 4 Choices | Answer (`idx`) | Original Lock Note (Preserved) |
 | ---: | :--- | :--- | :--- | :---: | :--- | :--- | :--- | :--- |
 | 1 | `q-quant-1` | `toeic-quantity-expressions` | WORD | B2 | The number of visitors to the museum _____ increased this year. | `have / has / are / were` | `has` (`1`) | Not started. `The number of` + singular verb. |
 | 2 | `q-quant-2` | `toeic-quantity-expressions` | WORD | B2 | A number of new safety rules _____ been introduced. | `has / have / is / was` | `have` (`1`) | Not started. Contrast pair with `q-quant-1`. |

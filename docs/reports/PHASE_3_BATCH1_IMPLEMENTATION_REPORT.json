@@ -1,6 +1,6 @@
 {
   "reportType": "PHASE_3_BATCH1_IMPLEMENTATION_REPORT",
-  "reconciledInPhase": "3.2",
+  "reconciledInPhase": "3.3",
   "date": "2026-12-23",
   "repository": "vuphuc1996/Toeic",
   "branch": "main",
@@ -16,8 +16,17 @@
   "phase3_1CleanupCommit": "a5c0ca9beed22c1abca46ea4b28a71816dbe5e49",
   "phase3_1CommitMessage": "chore(qa): update QA report and dashboard screenshots",
   "phase3_1ParentCommit": "9647426333935ac7cd617b25b523dbfb715ce984",
+  "phase3_2ReportCorrectionCommit": "30d1f434b5a707130e4daa72087a9c6c12250799",
+  "phase3_2CommitMessage": "docs(reports): update Phase 3.1 reconciliation status in reports",
+  "phase3_2ParentCommit": "a5c0ca9beed22c1abca46ea4b28a71816dbe5e49",
+  "batch1Status": "COMPLETE_AND_DEPLOYED",
+  "batch2Status": "PLANNED / NOT_STARTED",
+  "batch2PlannedCount": 55,
+  "batch2ScopeLockedByOwner": false,
   "status": {
     "IMPLEMENTATION": "COMPLETE",
+    "BATCH1_STATUS": "COMPLETE_AND_DEPLOYED",
+    "BATCH2_STATUS": "PLANNED / NOT_STARTED",
     "CONTENT_VALIDATION": "PASS",
     "BATCH1_PERMUTATION": "1200/1200",
     "PILOT_REGRESSION": "480/480",
@@ -28,28 +37,28 @@
     "DATA_INTEGRITY": "PASS",
     "PUSH": "PUSHED",
     "GITHUB_ACTIONS": {
-      "runId": 51273722704,
+      "runId": 51289396605,
       "event": "push",
       "branch": "main",
-      "headSha": "a5c0ca9beed22c1abca46ea4b28a71816dbe5e49",
+      "headSha": "30d1f434b5a707130e4daa72087a9c6c12250799",
       "status": "completed",
       "conclusion": "success",
       "result": "SUCCESS",
-      "qaJobId": 158384442282,
+      "qaJobId": 158436467766,
       "qaJobResult": "SUCCESS",
-      "deployJobId": 158387393918,
+      "deployJobId": 158439044258,
       "deployJobResult": "SUCCESS",
       "pagesArtifactName": "github-pages",
-      "pagesArtifactId": 17638176814,
-      "pagesArtifactBytes": 5337258,
-      "qaReportArtifactName": "qa-report-a5c0ca9beed22c1abca46ea4b28a71816dbe5e49",
-      "qaReportArtifactId": 17637297958,
+      "pagesArtifactId": 17643238335,
+      "pagesArtifactBytes": 5337228,
+      "qaReportArtifactName": "qa-report-30d1f434b5a707130e4daa72087a9c6c12250799",
+      "qaReportArtifactId": 17644441170,
       "qaReportArtifactBytes": 581
     },
     "PAGES_DEPLOY": {
       "status": "SUCCESS",
-      "deploymentId": 8783763322,
-      "versionSha": "a5c0ca9beed22c1abca46ea4b28a71816dbe5e49"
+      "deploymentId": 8785616474,
+      "versionSha": "30d1f434b5a707130e4daa72087a9c6c12250799"
     },
     "CANDIDATE": "UNCHANGED"
   },
@@ -149,12 +158,47 @@
     ]
   },
   "phase3_2StatusCorrection": {
+    "status": "COMPLETED_AND_PUSHED",
+    "commitSha": "30d1f434b5a707130e4daa72087a9c6c12250799",
+    "parentSha": "a5c0ca9beed22c1abca46ea4b28a71816dbe5e49",
+    "commitMessage": "docs(reports): update Phase 3.1 reconciliation status in reports",
     "filesModified": [
       "docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.md",
       "docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.json"
     ],
-    "proposedCommitMessage": "docs(reports): finalize Phase 3.1 reconciliation status",
-    "note": "Updates only the two report files to reflect completed Phase 3.1 commit a5c0ca9beed22c1abca46ea4b28a71816dbe5e49, Run 51273722704, and Pages deployment 8783763322. Pending owner commit/push because container lacks .git, gh CLI, and GitHub tokens."
+    "githubActions": {
+      "runId": 51289396605,
+      "event": "push",
+      "branch": "main",
+      "headSha": "30d1f434b5a707130e4daa72087a9c6c12250799",
+      "status": "completed",
+      "conclusion": "success",
+      "result": "SUCCESS",
+      "qaJobId": 158436467766,
+      "qaJobResult": "SUCCESS",
+      "deployJobId": 158439044258,
+      "deployJobResult": "SUCCESS",
+      "pagesArtifactName": "github-pages",
+      "pagesArtifactId": 17643238335,
+      "pagesArtifactBytes": 5337228,
+      "qaReportArtifactName": "qa-report-30d1f434b5a707130e4daa72087a9c6c12250799",
+      "qaReportArtifactId": 17644441170,
+      "qaReportArtifactBytes": 581
+    },
+    "pagesDeploy": "SUCCESS",
+    "deploymentId": 8785616474,
+    "deploymentVersionSha": "30d1f434b5a707130e4daa72087a9c6c12250799"
+  },
+  "phase3_3DocumentationSync": {
+    "filesModified": [
+      "docs/reports/GRAM002_BATCH_ROADMAP.md",
+      "docs/reports/GRAM002_BATCH1_FINALIZATION.md",
+      "docs/reports/DECISION_LOG.md",
+      "docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.md",
+      "docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.json"
+    ],
+    "proposedCommitMessage": "docs(reports): finalize Grammar Batch 1 records",
+    "note": "Synchronizes all 5 GRAM-002 records with Batch 1 COMPLETE_AND_DEPLOYED (30d1f434b5a707130e4daa72087a9c6c12250799, Run 51289396605, Deployment 8785616474) and Batch 2 PLANNED / NOT_STARTED."
   },
   "phase3AllowlistedFiles": {
     "modified": [

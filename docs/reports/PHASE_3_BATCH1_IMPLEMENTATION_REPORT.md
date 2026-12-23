@@ -1,11 +1,12 @@
-# PHASE 3 — GRAMMAR BATCH 1 IMPLEMENTATION REPORT (FINALIZED IN PHASE 3.2)
+# PHASE 3 — GRAMMAR BATCH 1 IMPLEMENTATION REPORT (FINALIZED IN PHASE 3.3)
 
 - **Date:** `2026-12-23`
 - **Repository:** `vuphuc1996/Toeic` · **Branch:** `main` *(backup branch `candidate` unchanged at `120259d96773bca267c0f9e918e4c398a45f14ba`)*
 - **Baseline Before Phase 3:** `27bf1b5f69b55eb4c692c75e440f49d4270e176a` (Phase 2.6 QA Run `51239667306` SUCCESS, Deployment `8779945448`)
 - **Phase 3 Implementation Commit:** **`9647426333935ac7cd617b25b523dbfb715ce984`** (`feat(grammar): implement Phase 3 Batch 1 grammar overrides and updates`)
 - **Phase 3.1 Cleanup Commit:** **`a5c0ca9beed22c1abca46ea4b28a71816dbe5e49`** (`chore(qa): update QA report and dashboard screenshots`, parent `9647426333935ac7cd617b25b523dbfb715ce984`, `21` files changed)
-- **Phase 3.2 Status Correction:** Updates only these two report files so they accurately reflect the completed, pushed, tested, and deployed Phase 3.1 commit *(awaiting owner commit & push: `docs(reports): finalize Phase 3.1 reconciliation status`)*.
+- **Phase 3.2 Report Correction Commit:** **`30d1f434b5a707130e4daa72087a9c6c12250799`** (`docs(reports): update Phase 3.1 reconciliation status in reports`, parent `a5c0ca9beed22c1abca46ea4b28a71816dbe5e49`, `2` files changed)
+- **Phase 3.3 Documentation Sync:** Syncs all 5 GRAM-002 report files to reflect Batch 1 `COMPLETE_AND_DEPLOYED` and Batch 2 `PLANNED / NOT_STARTED` *(proposed commit message: `docs(reports): finalize Grammar Batch 1 records`)*.
 
 ---
 
@@ -13,7 +14,8 @@
 
 | Gate | Status |
 | :--- | :--- |
-| `IMPLEMENTATION` | **`COMPLETE`** (`50/50` locked questions curated in `assets/js/modules/grammar-overrides.js`) |
+| `BATCH1_STATUS` | **`COMPLETE_AND_DEPLOYED`** (`50/50` locked questions live on `main`) |
+| `BATCH2_STATUS` | **`PLANNED / NOT_STARTED`** (`55` planned items; scope not yet locked by owner) |
 | `CONTENT_VALIDATION` | **`PASS`** (`50` unique IDs, `explanation === answerExplanation`, `4` unique Vietnamese `choiceExplanations` each, zero generic fallback, zero hardcoded `A/B/C/D`, all `12` special pedagogical rules met) |
 | `BATCH1_PERMUTATION` | **`1200 / 1200`** (`50 × 24` permutations PASS) |
 | `PILOT_REGRESSION` | **`480 / 480`** (`20 × 24` permutations PASS) |
@@ -23,18 +25,19 @@
 | `QA` | **`PASS`** (`14/14` scripts in `npm run qa` exited `0`) |
 | `DATA_INTEGRITY` | **`PASS`** (`data/**`, `assets/listening/**`, `data/grammar/lessons.json`, `bun.lock` SHA-256 unchanged) |
 | `PHASE3_COMMIT` | **`9647426333935ac7cd617b25b523dbfb715ce984`** *(Run `51266616085` SUCCESS, QA job `158361163585`, Deploy job `158363478077`, Deployment `8782926205`)* |
-| `PHASE3_1_COMMIT` | **`a5c0ca9beed22c1abca46ea4b28a71816dbe5e49`** *(`chore(qa): update QA report and dashboard screenshots` — `COMPLETED_AND_PUSHED`, `21` files)* |
-| `PUSH` | **`PUSHED`** *(Both Phase 3 and Phase 3.1 are pushed on `main`)* |
-| `GITHUB_ACTIONS` | **Run `51273722704` — `SUCCESS`** (`push`, `main`, `a5c0ca9beed22c1abca46ea4b28a71816dbe5e49`, `status: completed`, `conclusion: success`; QA job **`158384442282`** `SUCCESS`, Deploy job **`158387393918`** `SUCCESS`) |
-| `PAGES_ARTIFACT` | **`github-pages`** (ID `17638176814`, `5,337,258` bytes, `expired: false`) + **`qa-report-a5c0ca9beed22c1abca46ea4b28a71816dbe5e49`** (ID `17637297958`, `581` bytes, `expired: false`) |
-| `PAGES_DEPLOY` | **`SUCCESS`** (Deployment `8783763322`, version/SHA `a5c0ca9beed22c1abca46ea4b28a71816dbe5e49`; live `build-sha.txt` confirmed) |
+| `PHASE3_1_COMMIT` | **`a5c0ca9beed22c1abca46ea4b28a71816dbe5e49`** *(`chore(qa): update QA report and dashboard screenshots` — Run `51273722704` SUCCESS, QA job `158384442282`, Deploy job `158387393918`, Deployment `8783763322`)* |
+| `PHASE3_2_COMMIT` | **`30d1f434b5a707130e4daa72087a9c6c12250799`** *(`docs(reports): update Phase 3.1 reconciliation status in reports` — `COMPLETED_AND_PUSHED`, `2` files)* |
+| `PUSH` | **`PUSHED`** *(Phase 3, Phase 3.1, and Phase 3.2 are all pushed on `main`)* |
+| `GITHUB_ACTIONS` | **Run `51289396605` — `SUCCESS`** (`push`, `main`, `30d1f434b5a707130e4daa72087a9c6c12250799`, `status: completed`, `conclusion: success`; QA job **`158436467766`** `SUCCESS`, Deploy job **`158439044258`** `SUCCESS`) |
+| `PAGES_ARTIFACT` | **`github-pages`** (ID `17643238335`, `5,337,228` bytes, `expired: false`) + **`qa-report-30d1f434b5a707130e4daa72087a9c6c12250799`** (ID `17644441170`, `581` bytes, `expired: false`) |
+| `PAGES_DEPLOY` | **`SUCCESS`** (Deployment `8785616474`, version/SHA `30d1f434b5a707130e4daa72087a9c6c12250799`; live `build-sha.txt` confirmed) |
 | `CANDIDATE` | **`UNCHANGED`** (`120259d96773bca267c0f9e918e4c398a45f14ba`) |
 | `PHASE3_INITIAL_OUT_OF_SCOPE_FILES` | **`19`** *(Historical discrepancy: commit `96474263...` changed **`26` files**, comprising `7` allowlisted Phase 3 files + `19` transient QA artifacts — `qa/REPORT_LATEST.md` and `18` PNGs in `qa/screenshots/`.)* |
 | `PHASE3_1_ARTIFACT_RESTORE` | **`19 / 19` COMPLETED_AND_PUSHED** *(All 19 Git tree blob SHAs at `a5c0ca9beed22c1abca46ea4b28a71816dbe5e49` match baseline `27bf1b5f69b55eb4c692c75e440f49d4270e176a`; `qa/report.json` was not in commit `96474263...` and was untouched.)* |
 
 ---
 
-## 2. Historical Discrepancy & Phase 3.1 Cleanup Record
+## 2. Historical Discrepancy, Cleanup & Reconciliation Record
 
 ### Initial Phase 3 Commit (`9647426333935ac7cd617b25b523dbfb715ce984`)
 - Commit **`9647426333935ac7cd617b25b523dbfb715ce984`** (`feat(grammar): implement Phase 3 Batch 1 grammar overrides and updates`) erroneously included **19 out-of-scope QA artifacts** generated by `qa/run_qa.mjs`, bringing the real GitHub compare total (`27bf1b5f...96474263...`) to **`26` files**:
@@ -49,14 +52,17 @@
 - Commit **`a5c0ca9beed22c1abca46ea4b28a71816dbe5e49`** (`chore(qa): update QA report and dashboard screenshots`, parent `9647426333935ac7cd617b25b523dbfb715ce984`) changed exactly **`21` files**:
   - Restored **`19 / 19`** out-of-scope QA artifacts to baseline `27bf1b5f69b55eb4c692c75e440f49d4270e176a` (verified by Git tree blob SHAs) without rewriting history or touching any Batch 1 runtime/data file.
   - Updated the **`2`** Phase 3 report files.
-- Phase 3.1 CI/CD record: Run **`51273722704`** (`push`, `main`, `2026-12-23T07:13:46Z` → `07:19:19Z`, `completed/success`), QA job **`158384442282`** (`SUCCESS`), Deploy job **`158387393918`** (`SUCCESS`).
-- Artifacts: `github-pages` (ID `17638176814`, `5,337,258` bytes) and `qa-report-a5c0ca9beed22c1abca46ea4b28a71816dbe5e49` (ID `17637297958`, `581` bytes).
+- Phase 3.1 CI/CD record: Run **`51273722704`** (`push`, `main`, `2026-12-23T07:13:46Z` → `07:19:19Z`, `completed/success`), QA job **`158384442282`** (`SUCCESS`), Deploy job **`158387393918`** (`SUCCESS`), artifacts `github-pages` (`17638176814`, `5,337,258` bytes) and `qa-report-a5c0ca9beed22c1abca46ea4b28a71816dbe5e49` (`17637297958`, `581` bytes), Deployment **`8783763322`**.
 - Deployment log confirmation (`Deployment 8783763322`):
   - `EXPECTED_SHA = a5c0ca9beed22c1abca46ea4b28a71816dbe5e49`
   - `CURRENT_HEAD = a5c0ca9beed22c1abca46ea4b28a71816dbe5e49`
   - `HEAD SHA matches; proceeding with deployment`
   - `Created deployment for a5c0ca9beed22c1abca46ea4b28a71816dbe5e49`
   - `Reported success!`
+
+### Phase 3.2 Report Correction Commit (`30d1f434b5a707130e4daa72087a9c6c12250799`)
+- Commit **`30d1f434b5a707130e4daa72087a9c6c12250799`** (`docs(reports): update Phase 3.1 reconciliation status in reports`, parent `a5c0ca9beed22c1abca46ea4b28a71816dbe5e49`) changed exactly **`2` files** (`PHASE_3_BATCH1_IMPLEMENTATION_REPORT.md` & `.json`).
+- Phase 3.2 CI/CD record: Run **`51289396605`** (`push`, `main`, `2026-12-23T08:42:41Z` → `08:47:08Z`, `completed/success`), QA job **`158436467766`** (`SUCCESS`), Deploy job **`158439044258`** (`SUCCESS`), Pages artifact **`17643238335`** (`5,337,228` bytes), QA report artifact **`17644441170`** (`581` bytes), Deployment **`8785616474`** (version SHA **`30d1f434b5a707130e4daa72087a9c6c12250799`**). Live `build-sha.txt` verified `30d1f434b5a707130e4daa72087a9c6c12250799`.
 
 ### Exact 19 Restored QA Artifacts (`19 / 19` Verified Match to `27bf1b5f69b55eb4c692c75e440f49d4270e176a`)
 1. `qa/REPORT_LATEST.md`
@@ -81,15 +87,15 @@
 
 ---
 
-## 3. Exact 7 Phase 3 Implementation Files (Unchanged in Phase 3.1 & Phase 3.2 Except the 2 Reports)
+## 3. Exact 7 Phase 3 Implementation Files
 
-1. `assets/js/modules/grammar-overrides.js` (`SHA-256: 3e55584fc8de52a93229c06907cabdc9073cb38231f3894058d9141da6520a08`)
-2. `qa/test_grammar_shuffle_explanations.mjs` (`SHA-256: c38ce5bb6bb44514e271af1b59178108ae23253819b20b8e350b0fbc01f5d36a`)
-3. `docs/reports/GRAM002_BATCH1_FINALIZATION.md`
-4. `docs/reports/GRAM002_BATCH_ROADMAP.md`
-5. `docs/reports/DECISION_LOG.md`
-6. `docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.md` *(status finalized in Phase 3.2)*
-7. `docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.json` *(status finalized in Phase 3.2)*
+1. `assets/js/modules/grammar-overrides.js` (`SHA-256: 3e55584fc8de52a93229c06907cabdc9073cb38231f3894058d9141da6520a08` — unchanged since Phase 3)
+2. `qa/test_grammar_shuffle_explanations.mjs` (`SHA-256: c38ce5bb6bb44514e271af1b59178108ae23253819b20b8e350b0fbc01f5d36a` — unchanged since Phase 3)
+3. `docs/reports/GRAM002_BATCH1_FINALIZATION.md` *(synced in Phase 3.3)*
+4. `docs/reports/GRAM002_BATCH_ROADMAP.md` *(synced in Phase 3.3)*
+5. `docs/reports/DECISION_LOG.md` *(synced in Phase 3.3)*
+6. `docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.md` *(synced in Phase 3.3)*
+7. `docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.json` *(synced in Phase 3.3)*
 
 ---
 
@@ -115,20 +121,20 @@
 - **`bun.lock`:** `0594bb327b8784d8dcc1e11ed1404ab9acc543c3274822d3faf1c3d24f2ea318` (unchanged)
 - **Lint fix recorded from Phase 3:** `qa/lint.mjs` flagged substring `confirm (` inside `q-caus-3`'s Vietnamese explanation (`[window-alert]`); changed to `to confirm [to V]` in `assets/js/modules/grammar-overrides.js` (`0 warnings, 0 errors`).
 - **QA verification:** `14/14` scripts passed, `pilot: 480/480`, `batch1: 1200/1200`, `remainingFallbackQuestions: 453`, `preAnswerHidingGuard: PASS`, `failures: 0`.
-- **Phase 3.2 note:** Do **not** run `qa/run_qa.mjs` before committing these two report files, to avoid regenerating the 19 restored QA artifacts.
+- **Phase 3.3 note:** Do **not** run `qa/run_qa.mjs` before committing these five documentation files, to avoid regenerating the 19 restored QA artifacts.
 
 ---
 
-## 6. Owner Commit Instructions (Phase 3.2 — Two Files Only)
+## 6. Owner Commit Instructions (Phase 3.3 — Five Documentation Files Only)
 
-In your local Git clone of `vuphuc1996/Toeic` on `main` (at `a5c0ca9beed22c1abca46ea4b28a71816dbe5e49`):
+In your local Git clone of `vuphuc1996/Toeic` on `main` (at `30d1f434b5a707130e4daa72087a9c6c12250799`):
 
 ```bash
-# copy updated docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.md and .json
-git diff --name-status
+# copy the 5 updated documentation files from workspace into repo
+git diff --name-status   # confirm exactly 5 files under docs/reports/
 git diff --check
-git add docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.md docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.json
-git commit -m "docs(reports): finalize Phase 3.1 reconciliation status"
+git add docs/reports/GRAM002_BATCH_ROADMAP.md docs/reports/GRAM002_BATCH1_FINALIZATION.md docs/reports/DECISION_LOG.md docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.md docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.json
+git commit -m "docs(reports): finalize Grammar Batch 1 records"
 git push origin main
 ```
 

@@ -1,10 +1,11 @@
 # DECISION LOG — Product & Architecture Decisions
 
-- **Updated:** `2026-12-23` (Phase 3 — Batch 1 Implemented & Verified Locally, `NOT_PUSHED`)
+- **Updated:** `2026-12-23` (Phase 3.3 — Final Grammar Batch 1 Documentation Reconciliation)
 - **Repository:** `vuphuc1996/Toeic` | **Branch:** `main`
+- **Current `main` HEAD (Phase 3.2):** `30d1f434b5a707130e4daa72087a9c6c12250799` (QA Run **`51289396605`** — **SUCCESS** | Deployment **`8785616474`** — **SUCCESS**)
 - **HEAD Prior to Phase 3:** `27bf1b5f69b55eb4c692c75e440f49d4270e176a` (Phase 2.6 QA Run **`51239667306`** — **SUCCESS** | Deployment **`8779945448`** — **SUCCESS**)
 - **Runtime Baseline Prior to Phase 3:** `0c05433d053c1095fddd08bc3f7b01e68091a640` (Phase 2.3 QA Run **`50792884344`** — **SUCCESS** | Deployment **`8725589103`** — **SUCCESS**)
-- **Historical Context (preserved):** Earlier Phase 2.1 baseline was tracked on `candidate` (`91e324de9a4cb4a6122cffd483e224d402aad201`, Run #4 `50731864828`, Pages #1145 `50731863684`). Branch `candidate` is now backup-only; no further edits are made on `candidate`.
+- **Historical Context (preserved):** Earlier Phase 2.1 baseline was tracked on `candidate` (`91e324de9a4cb4a6122cffd483e224d402aad201`, Run #4 `50731864828`, Pages #1145 `50731863684`). Branch `candidate` is now backup-only (`120259d96773bca267c0f9e918e4c398a45f14ba`); no further edits are made on `candidate`.
 
 ---
 
@@ -60,15 +61,20 @@
   - Phase 2.3 push (`Run 50792884344`, commit `0c05433d053c1095fddd08bc3f7b01e68091a640`) deployed automatically to Deployment **`8725589103`** with live `build-sha.txt` matching `0c05433d053c1095fddd08bc3f7b01e68091a640` and no dynamic `pages build and deployment` run.
   - GitHub Environment `github-pages` branch policy permits **only** branch `main` (`custom_branch_policies: true`, `protected_branches: false`).
 
-## DEC-011 (`GRAM-002` Batch 1): Owner Approval, Scope Lock & Phase 3 Local Implementation
-- **Status:** **`IMPLEMENTED_LOCAL_VERIFIED_NOT_PUSHED`** *(Owner approved `2026-12-23` at `27bf1b5f...`; implemented locally in Phase 3; awaiting commit/push to `main` and remote CI/Pages verification)*
+## DEC-011 (`GRAM-002` Batch 1): Owner Approval, Scope Lock, Implementation & Deployment
+- **Status:** **`IMPLEMENTED_PUSHED_CI_VERIFIED_DEPLOYED`** *(Owner approved `2026-12-23` at `27bf1b5f...`; implemented, cleaned up, reconciled, CI-verified, and deployed on `main`)*
 - **Owner Approval Date:** `2026-12-23` (following Phase 2.5.1 and Phase 2.5.2 read-only quality gates)
+- **Commits & CI/CD Evidence:**
+  - **Phase 3 (Implementation):** `9647426333935ac7cd617b25b523dbfb715ce984` (`feat(grammar): implement Phase 3 Batch 1 grammar overrides and updates`), Run **`51266616085`** SUCCESS (QA job `158361163585`, Deploy job `158363478077`, Pages artifact `17634078512`, QA report artifact `17634793496`, Deployment **`8782926205`**). *Historical discrepancy: commit included `19` transient out-of-scope QA artifacts (`26` total files changed).*
+  - **Phase 3.1 (Corrective Cleanup):** `a5c0ca9beed22c1abca46ea4b28a71816dbe5e49` (`chore(qa): update QA report and dashboard screenshots`), Run **`51273722704`** SUCCESS (QA job `158384442282`, Deploy job `158387393918`, Pages artifact `17638176814`, QA report artifact `17637297958`, Deployment **`8783763322`**). Restored `19/19` QA artifacts to baseline `27bf1b5f69b55eb4c692c75e440f49d4270e176a`.
+  - **Phase 3.2 (Report Status Correction):** `30d1f434b5a707130e4daa72087a9c6c12250799` (`docs(reports): update Phase 3.1 reconciliation status in reports`), Run **`51289396605`** SUCCESS (QA job `158436467766`, Deploy job `158439044258`, Pages artifact `17643238335`, QA report artifact `17644441170`, Deployment **`8785616474`**, version SHA `30d1f434b5a707130e4daa72087a9c6c12250799`).
+  - **Backup branch `candidate`:** unchanged at `120259d96773bca267c0f9e918e4c398a45f14ba`.
 - **Scope Summary:**
   - `50` unique Tier 1 (`hasRT`) generic fallback items across **`23` lessons** (`6 × 3 = 18`, `15 × 2 = 30`, `2 × 1 = 2`; max `3`/lesson).
   - **Categories:** `WORD 12`, `VERB 14`, `MODIFIER 10`, `CLAUSE 8`, `SENTENCE 4`, `TENSE 2`.
   - **CEFR:** `B1 24`, `B2 26`.
-  - **Fallback impact (verified locally):** `503 → 453` (`-50` exact).
-  - **Local verification:** `1,200/1,200` Batch 1 permutations PASS, `480/480` pilot permutations PASS, `npm run build` PASS, `npm run lint` PASS (`0 warnings, 0 errors`), `14/14` QA scripts EXIT=0, `data/**` & `assets/listening/**` & `bun.lock` SHA-256 unchanged.
+  - **Fallback impact:** `503 → 453` (`-50` exact).
+  - **Verification:** `1,200/1,200` Batch 1 permutations PASS, `480/480` pilot permutations PASS, `npm run build` PASS, `npm run lint` PASS (`0 warnings, 0 errors`), `14/14` QA scripts EXIT=0, `data/**` & `assets/listening/**` & `bun.lock` SHA-256 unchanged.
 - **Substitutions Recorded (cumulative through Phase 2.5.2):**
   - `q-advt-1 → q-ca2-2` (`already` valid in surprise questions)
   - `q-quant-3 → q-quant-4` (`Most every` occurs in some informal AmE)
