@@ -56,6 +56,65 @@ const PILOT_20 = [
   ['toeic-compound-prepositions-phrases', 0]
 ];
 
+const BATCH_1_50 = [
+  // WORD (12)
+  ['toeic-quantity-expressions', 0, 'q-quant-1'],
+  ['toeic-quantity-expressions', 1, 'q-quant-2'],
+  ['toeic-quantity-expressions', 3, 'q-quant-4'],
+  ['toeic-another-other-others', 0, 'q-oth-1'],
+  ['toeic-another-other-others', 1, 'q-oth-2'],
+  ['toeic-another-other-others', 2, 'q-oth-3'],
+  ['toeic-collective-and-uncountable-nouns', 0, 'q-unc-1'],
+  ['toeic-collective-and-uncountable-nouns', 1, 'q-unc-2'],
+  ['toeic-collective-and-uncountable-nouns', 2, 'q-unc-3'],
+  ['toeic-verb-collocations-business', 0, 'q-col-1'],
+  ['toeic-verb-collocations-business', 1, 'q-col-2'],
+  ['toeic-verb-collocations-business', 2, 'q-col-3'],
+  // VERB (14)
+  ['toeic-causative-verbs', 1, 'q-caus-2'],
+  ['toeic-causative-verbs', 2, 'q-caus-3'],
+  ['toeic-used-to-forms', 0, 'q-used-1'],
+  ['toeic-used-to-forms', 1, 'q-used-2'],
+  ['toeic-verb-preposition-collocations', 0, 'q-vp-1'],
+  ['toeic-verb-preposition-collocations', 1, 'q-vp-2'],
+  ['toeic-verb-preposition-collocations', 2, 'q-vp-3'],
+  ['toeic-intransitive-active-verbs', 0, 'q-int-1'],
+  ['toeic-intransitive-active-verbs', 2, 'q-int-3'],
+  ['toeic-intransitive-active-verbs', 3, 'q-int-4'],
+  ['toeic-gerund-vs-infinitive-pairs', 0, 'q-gvi-1'],
+  ['toeic-gerund-vs-infinitive-pairs', 1, 'q-gvi-2'],
+  ['toeic-passive-reporting-verbs', 1, 'q-prv-2'],
+  ['toeic-passive-reporting-verbs', 3, 'q-prv-4'],
+  // MODIFIER (10)
+  ['toeic-time-prepositions-by-until', 0, 'q-tprep-1'],
+  ['toeic-time-prepositions-by-until', 1, 'q-tprep-2'],
+  ['toeic-so-such-too-enough', 0, 'q-deg-1'],
+  ['toeic-so-such-too-enough', 1, 'q-deg-2'],
+  ['toeic-adjective-preposition-collocations', 0, 'q-ap-1'],
+  ['toeic-adjective-preposition-collocations', 1, 'q-ap-2'],
+  ['toeic-make-keep-find-object-adj', 1, 'q-mka-2'],
+  ['toeic-make-keep-find-object-adj', 2, 'q-mka-3'],
+  ['toeic-compound-adjectives-hyphen', 0, 'q-ca2-1'],
+  ['toeic-compound-adjectives-hyphen', 1, 'q-ca2-2'],
+  // CLAUSE (8)
+  ['toeic-reduced-relative-clauses', 0, 'q-rrc-1'],
+  ['toeic-reduced-relative-clauses', 1, 'q-rrc-2'],
+  ['toeic-cause-concession-prep-conj', 0, 'q-cc-1'],
+  ['toeic-cause-concession-prep-conj', 1, 'q-cc-2'],
+  ['toeic-noun-clauses-that-whether', 0, 'q-nc-1'],
+  ['toeic-noun-clauses-that-whether', 1, 'q-nc-2'],
+  ['toeic-who-whom-whose-which', 0, 'q-rel-1'],
+  ['toeic-who-whom-whose-which', 1, 'q-rel-2'],
+  // SENTENCE (4)
+  ['toeic-correlative-conjunctions', 0, 'q-corr-1'],
+  ['toeic-correlative-conjunctions', 1, 'q-corr-2'],
+  ['toeic-conjunctive-adverbs-punctuation', 0, 'q-ca-1'],
+  ['toeic-parallel-structure', 0, 'q-par-1'],
+  // TENSE (2)
+  ['toeic-future-perfect-continuous', 1, 'q-futp-2'],
+  ['toeic-future-perfect-continuous', 2, 'q-futp-3']
+];
+
 const GENERIC_FALLBACK_RE = /chưa đáp ứng đúng cấu trúc\/ngữ cảnh mà câu hỏi yêu cầu/;
 const HARDCODED_LETTER_RE = /(?:^|[\s(,;])([A-D](?:\/[A-D])+|(?:Đáp án|đáp án|Phương án|phương án|Lựa chọn|lựa chọn)\s+[A-D]|[A-D][\.:])(?=$|[\s).,;:])/u;
 const VI_DIACRITIC_RE = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđĐ]/;
@@ -244,7 +303,90 @@ function main() {
     }
   }
 
-  // 7. Verify backward compatibility: total remaining generic fallback questions across all 154 lessons equals 503 (523 - 20).
+  // 6b. GRAM-002 Phase 3 Batch 1 (50 locked questions): exhaustive 4! = 24 permutations (1,200 assertions),
+  // zero generic fallback, zero hardcoded A/B/C/D letter drift, unique Vietnamese rationales,
+  // and exact ID/stem/choices/answerIndex preservation against raw lessons.json.
+  assert.equal(BATCH_1_50.length, 50, `Expected 50 Batch 1 items, got ${BATCH_1_50.length}`);
+  const batch1IdSet = new Set(BATCH_1_50.map(x => x[2]));
+  assert.equal(batch1IdSet.size, 50, 'Duplicate IDs found in BATCH_1_50');
+  let batch1Checks = 0;
+
+  for (const [lessonId, qi, expectedId] of BATCH_1_50) {
+    const rawL = rawById.get(lessonId);
+    const resL = resById.get(lessonId);
+    assert(rawL && resL, `Missing Batch 1 lesson: ${lessonId}`);
+    const q = getResolvedGrammarQuestions(resL)[qi];
+    const rawQ = rawL.questions?.[qi];
+    assert(q && rawQ, `Missing Batch 1 question: ${lessonId}:${qi} (${expectedId})`);
+    assert.equal(q.id, expectedId, `Batch 1 ID mismatch at ${lessonId}:${qi}: got ${q.id}`);
+    assert.equal(rawQ.id, expectedId, `Raw Batch 1 ID mismatch at ${lessonId}:${qi}: got ${rawQ.id}`);
+    assert.equal(q.answerIndex, rawQ.answerIndex, `answerIndex drifted for ${expectedId}`);
+    assert.deepEqual(q.choices, rawQ.choices, `choices drifted for ${expectedId}`);
+    assert.equal(getQuestionStem(q), getQuestionStem(rawQ), `stem drifted for ${expectedId}`);
+
+    const expText = String(q.explanation || '').trim();
+    const ansExpText = String(q.answerExplanation || '').trim();
+    assert(expText.length >= 60, `Short explanation for ${expectedId}`);
+    assert.equal(expText, ansExpText, `explanation !== answerExplanation for ${expectedId}`);
+    assert(VI_DIACRITIC_RE.test(expText), `Non-Vietnamese explanation for ${expectedId}`);
+    assert(!GENERIC_FALLBACK_RE.test(expText), `Generic fallback in explanation for ${expectedId}`);
+    assert(!HARDCODED_LETTER_RE.test(expText), `Hardcoded A/B/C/D in explanation for ${expectedId}: ${expText}`);
+    assert(String(q.tip || '').trim().length >= 15, `Missing/short tip for ${expectedId}`);
+    assert(!HARDCODED_LETTER_RE.test(String(q.tip || '')), `Hardcoded A/B/C/D in tip for ${expectedId}`);
+    assert(String(q.grammarRule || '').trim().length >= 5, `Missing/short grammarRule for ${expectedId}`);
+
+    assert(Array.isArray(q.choiceExplanations) && q.choiceExplanations.length === 4, `Expected 4 choiceExplanations for ${expectedId}`);
+    const seenCE = new Set();
+    for (let oi = 0; oi < 4; oi++) {
+      const ce = String(q.choiceExplanations[oi] || '').trim();
+      assert(ce.length >= 25, `Short choiceExplanation[${oi}] for ${expectedId}`);
+      assert(!GENERIC_FALLBACK_RE.test(ce), `Generic fallback in choiceExplanation[${oi}] for ${expectedId}`);
+      assert(!HARDCODED_LETTER_RE.test(ce), `Hardcoded A/B/C/D in choiceExplanation[${oi}] for ${expectedId}: ${ce}`);
+      assert(VI_DIACRITIC_RE.test(ce), `Non-Vietnamese choiceExplanation[${oi}] for ${expectedId}`);
+      assert(!seenCE.has(ce), `Duplicate choiceExplanation[${oi}] for ${expectedId}`);
+      seenCE.add(ce);
+    }
+
+    // Special pedagogical guards from Phase 2.6 scope lock.
+    if (expectedId === 'q-gvi-2') {
+      assert(expText.includes('regret to inform') && expText.includes('regret informing'), 'q-gvi-2 must distinguish regret to inform vs regret informing');
+    }
+    if (expectedId === 'q-quant-4') {
+      assert(expText.includes('đếm được'), 'q-quant-4 must clarify budget can be countable in other contexts');
+      assert(!/budget' là danh từ không đếm được/i.test(expText), 'q-quant-4 must not claim budget is always uncountable');
+    }
+    if (expectedId === 'q-rrc-2') {
+      assert(!/Vật \+ chỗ trống \+ giới từ/.test(String(q.tip || '')), 'q-rrc-2 must not keep preposition shortcut tip');
+      assert(expText.includes('items that were purchased'), 'q-rrc-2 must show reduced passive relative clause derivation');
+    }
+
+    for (const perm of all24) {
+      batch1Checks++;
+      const html = formatExplanationHtml(q, {
+        perm,
+        userChoice: perm[0],
+        includeTip: true,
+        dedupeLetterLines: true
+      });
+      const lines = [...html.matchAll(/<div class="exp-line[^"]*">([\s\S]*?)<\/div>/g)].map(m => stripTags(m[1]));
+      assert.equal(lines.length, 4, `Expected 4 exp-lines for ${expectedId} perm=${perm.join(',')}`);
+      for (let di = 0; di < 4; di++) {
+        const oi = perm[di];
+        const dispLtr = 'ABCD'[di];
+        const line = lines[di];
+        assert(line.startsWith(`${dispLtr}.`), `Displayed letter mismatch for ${expectedId} perm=${perm} di=${di}: ${line}`);
+        assert(line.includes(q.choiceExplanations[oi]), `Mapped explanation mismatch for ${expectedId} perm=${perm} oi=${oi} di=${di}`);
+        if (oi === q.answerIndex) {
+          assert(line.includes('✓ Đáp án đúng'), `Missing correct badge on ${dispLtr} for ${expectedId}`);
+        } else {
+          assert(!line.includes('✓ Đáp án đúng'), `Unexpected correct badge on wrong choice ${dispLtr} for ${expectedId}`);
+        }
+      }
+    }
+  }
+  assert.equal(batch1Checks, 1200, `Expected 1200 Batch 1 permutation assertions, got ${batch1Checks}`);
+
+  // 7. Verify remaining generic fallback questions across all 154 lessons equals 453 (503 - 50).
   let fallbackCount = 0;
   for (const l of lessons) {
     for (const q of getResolvedGrammarQuestions(l)) {
@@ -253,7 +395,7 @@ function main() {
       }
     }
   }
-  assert.equal(fallbackCount, 503, `Expected 503 remaining generic fallback questions after 20-item pilot, got ${fallbackCount}`);
+  assert.equal(fallbackCount, 453, `Expected 453 remaining generic fallback questions after 50-item Batch 1, got ${fallbackCount}`);
 
   // 8. Static check: pre-answer explanation hiding remains guarded by answered && hasExp in content.js.
   const contentJs = fs.readFileSync('assets/js/modules/content.js', 'utf8');
@@ -267,6 +409,8 @@ function main() {
     totalChecks,
     pilotQuestions: PILOT_20.length,
     pilotPermutationChecks: pilotChecks,
+    batch1Questions: BATCH_1_50.length,
+    batch1PermutationChecks: batch1Checks,
     remainingFallbackQuestions: fallbackCount,
     preAnswerHidingGuard: 'PASS',
     failures: failures.length,

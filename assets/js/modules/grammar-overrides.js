@@ -1521,6 +1521,30 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
   },
 
   'toeic-correlative-conjunctions': {
+    0: {
+      explanation: "'is' đúng: cấu trúc tương quan 'Neither ... nor ...' nối hai chủ ngữ số ít ('the hotel' và 'the airline'). Trong văn phong chuẩn và bài thi TOEIC, động từ hòa hợp với chủ ngữ đứng gần động từ nhất là 'the airline' (số ít), kết hợp 'offering' nên cần 'is'.",
+      answerExplanation: "'is' đúng: cấu trúc tương quan 'Neither ... nor ...' nối hai chủ ngữ số ít ('the hotel' và 'the airline'). Trong văn phong chuẩn và bài thi TOEIC, động từ hòa hợp với chủ ngữ đứng gần động từ nhất là 'the airline' (số ít), kết hợp 'offering' nên cần 'is'.",
+      choiceExplanations: [
+        "'are' là động từ số nhiều ở hiện tại, chưa phù hợp với quy tắc hòa hợp theo chủ ngữ gần nhất 'the airline' (số ít) trong văn phong chuẩn (dù văn nói không trang trọng đôi khi chấp nhận số nhiều).",
+        "'is' đúng: động từ to be hiện tại số ít khớp chủ ngữ gần nhất 'the airline' trong cấu trúc chuẩn 'Neither ... nor ...' và tạo thì tiếp diễn 'is offering'.",
+        "'were' là động từ số nhiều ở quá khứ, vừa sai số ít so với 'the airline' vừa lệch ngữ cảnh hiện tại của thông báo hoàn tiền.",
+        "'have' là trợ động từ số nhiều thì hoàn thành, phải đi với quá khứ phân từ 'offered' chứ không đi với V-ing 'offering', và cũng sai số so với 'the airline'."
+      ],
+      tip: "Với 'Neither + S1 + nor + S2' hoặc 'Either + S1 + or + S2' trong văn phong chuẩn, chia động từ theo S2 (chủ ngữ gần động từ nhất). Văn nói thân mật đôi khi dùng số nhiều khi ghép hai đối tượng.",
+      grammarRule: "Neither S1 nor S2 + V (theo S2 trong văn phong chuẩn)"
+    },
+    1: {
+      explanation: "'both' đúng: phía sau chỗ trống có liên từ 'and' nối hai cụm danh từ song song ('safety rules' và 'emergency procedures'). Chỉ có cặp liên từ tương quan 'both ... and ...' kết hợp đúng với 'and'.",
+      answerExplanation: "'both' đúng: phía sau chỗ trống có liên từ 'and' nối hai cụm danh từ song song ('safety rules' và 'emergency procedures'). Chỉ có cặp liên từ tương quan 'both ... and ...' kết hợp đúng với 'and'.",
+      choiceExplanations: [
+        "'either' luôn đi theo cặp 'either ... or ...' (hoặc cái này hoặc cái kia), không ghép với 'and'.",
+        "'neither' luôn đi theo cặp 'neither ... nor ...' (không cái này cũng không cái kia), không ghép với 'and'.",
+        "'both' đúng: hoàn chỉnh cặp liên từ cố định 'both ... and ...' mang nghĩa 'cả hai': cả quy định an toàn lẫn quy trình khẩn cấp.",
+        "'not only' phải đi kèm 'but also' (hoặc biến thể 'but ... as well'), không ghép đơn lẻ với 'and'."
+      ],
+      tip: "Nhìn từ nối đi sau để chốt cặp cố định: both ... and / either ... or / neither ... nor / not only ... but also.",
+      grammarRule: "both + X + and + Y"
+    },
     2: {
       explanation: "C. 'or' đúng: hoàn chỉnh cặp liên từ cố định 'either ... or ...' (hoặc hồ sơ giấy hoặc trực tuyến). A. 'and' đi với 'both'. B. 'nor' đi với 'neither'. D. 'but' dùng trong 'not only...but also'.",
       choiceExplanations: [
@@ -1546,6 +1570,30 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
   },
 
   'toeic-noun-clauses-that-whether': {
+    0: {
+      explanation: "'that' đúng: sau động từ tường thuật 'states' là một mệnh đề đầy đủ cả chủ ngữ, động từ và trạng ngữ ('the office will close early on Friday'). Do mệnh đề không thiếu thành phần danh từ nào, cần liên từ 'that' để mở đầu mệnh đề danh ngữ làm tân ngữ.",
+      answerExplanation: "'that' đúng: sau động từ tường thuật 'states' là một mệnh đề đầy đủ cả chủ ngữ, động từ và trạng ngữ ('the office will close early on Friday'). Do mệnh đề không thiếu thành phần danh từ nào, cần liên từ 'that' để mở đầu mệnh đề danh ngữ làm tân ngữ.",
+      choiceExplanations: [
+        "'what' dùng cho mệnh đề danh ngữ còn thiếu chủ ngữ hoặc tân ngữ (tương đương 'the thing that'), không dùng khi mệnh đề phía sau đã đầy đủ như 'the office will close early on Friday'.",
+        "'that' đúng: liên từ danh ngữ dẫn mệnh đề hoàn chỉnh nêu nội dung mà bản ghi nhớ khẳng định ('states that...').",
+        "'which' thường là đại từ quan hệ bổ nghĩa cho danh từ đứng trước hoặc dùng trong câu hỏi lựa chọn, không thay thế cho 'that' sau 'states' khi không có danh từ tiền tố.",
+        "'who' dùng cho mệnh đề liên quan đến người hoặc làm chủ ngữ/tân ngữ chỉ người, không thể dẫn mệnh đề trần thuật hoàn chỉnh sau 'states'."
+      ],
+      tip: "Sau động từ tường thuật (state, confirm, announce, note) + mệnh đề đã đủ chủ ngữ và vị ngữ → chọn 'that'.",
+      grammarRule: "state/confirm/announce + that + Clause"
+    },
+    1: {
+      explanation: "'whether' đúng: sau 'Please let me know' câu diễn đạt câu hỏi gián tiếp dạng có/không ('liệu báo cáo có đáp ứng kỳ vọng của bạn hay không'). Với mệnh đề danh ngữ yes/no như vậy, tiếng Anh dùng 'whether' (hoặc 'if').",
+      answerExplanation: "'whether' đúng: sau 'Please let me know' câu diễn đạt câu hỏi gián tiếp dạng có/không ('liệu báo cáo có đáp ứng kỳ vọng của bạn hay không'). Với mệnh đề danh ngữ yes/no như vậy, tiếng Anh dùng 'whether' (hoặc 'if').",
+      choiceExplanations: [
+        "'what' hỏi về vật/nội dung chưa xác định và đòi hỏi mệnh đề sau thiếu chủ ngữ hoặc tân ngữ; ở đây 'the report meets your expectations' đã hoàn chỉnh.",
+        "'whether' đúng: dẫn mệnh đề danh ngữ dạng có/không (= liệu có ... hay không), phù hợp tự nhiên với câu nhờ xác nhận 'let me know'.",
+        "'which' dùng khi hỏi lựa chọn cụ thể hoặc thay cho danh từ đứng trước, không diễn đạt nghĩa nghi vấn 'có hay không'.",
+        "'that of' là cụm đại từ chỉ sự thay thế cho một danh từ lặp lại (như 'the price of X and that of Y'), không đứng trước một mệnh đề hoàn chỉnh."
+      ],
+      tip: "Câu trần thuật gián tiếp đủ thành phần: nếu nghĩa là 'rằng' → 'that'; nếu nghĩa là 'liệu có ... hay không' → 'whether' (hoặc 'if').",
+      grammarRule: "let me know / ask + whether + Clause"
+    },
     4: {
       explanation: "B. 'how' đúng: cụm 'how to + V0' (= cách làm gì) làm tân ngữ cho động từ 'explains'. A. 'what' (làm gì) không hợp ngữ cảnh hướng dẫn cách cài đặt máy in đã nêu đủ tân ngữ 'the wireless printer'. C/D ('that/which') không ghép trực tiếp thành 'that/which to set up'.",
       choiceExplanations: [
@@ -1614,6 +1662,30 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
   },
 
   'toeic-compound-adjectives-hyphen': {
+    0: {
+      explanation: "'five-year' đúng: cụm từ nằm giữa mạo từ 'a' và danh từ chính 'expansion plan' đóng vai trò tính từ ghép có dấu gạch nối để mô tả độ dài kế hoạch. Theo quy tắc cấu tạo từ tiếng Anh, danh từ chỉ đơn vị trong tính từ ghép có gạch nối luôn giữ dạng số ít ('five-year', không thêm '-s').",
+      answerExplanation: "'five-year' đúng: cụm từ nằm giữa mạo từ 'a' và danh từ chính 'expansion plan' đóng vai trò tính từ ghép có dấu gạch nối để mô tả độ dài kế hoạch. Theo quy tắc cấu tạo từ tiếng Anh, danh từ chỉ đơn vị trong tính từ ghép có gạch nối luôn giữ dạng số ít ('five-year', không thêm '-s').",
+      choiceExplanations: [
+        "'five-years' sai vì thêm '-s' vào danh từ đơn vị 'year' bên trong tính từ ghép có dấu gạch nối.",
+        "'five-year' đúng: tính từ ghép chuẩn gồm số đếm + gạch nối + danh từ số ít, bổ nghĩa cho 'expansion plan'.",
+        "'five years' thiếu dấu gạch nối và ở dạng cụm danh từ số nhiều, không đứng trước 'expansion plan' để tạo cụm bổ nghĩa chuẩn sau 'a'.",
+        "'fifth-years' sai kép: dùng số thứ tự 'fifth' không đúng nghĩa độ dài 5 năm và lại thêm '-s' vào 'years'."
+      ],
+      tip: "Trước danh từ chính, tính từ ghép có gạch nối chỉ số lượng/thời gian luôn giữ đơn vị ở dạng SỐ ÍT (a five-year plan, a ten-minute break).",
+      grammarRule: "a/an + Number-SingularNoun + MainNoun"
+    },
+    1: {
+      explanation: "'two-hour' đúng: nằm giữa mạo từ 'a' và danh từ chính 'layover' (chặng quá cảnh), cần tính từ ghép có gạch nối để chỉ thời lượng hai tiếng. Danh từ đơn vị 'hour' trong tính từ ghép bắt buộc giữ dạng số ít.",
+      answerExplanation: "'two-hour' đúng: nằm giữa mạo từ 'a' và danh từ chính 'layover' (chặng quá cảnh), cần tính từ ghép có gạch nối để chỉ thời lượng hai tiếng. Danh từ đơn vị 'hour' trong tính từ ghép bắt buộc giữ dạng số ít.",
+      choiceExplanations: [
+        "'two-hour' đúng: tính từ ghép chuẩn (số đếm + gạch nối + danh từ số ít) bổ nghĩa cho danh từ 'layover'.",
+        "'two-hours' sai vì thêm '-s' vào danh từ đơn vị 'hour' bên trong tính từ ghép có gạch nối.",
+        "'two hours' là cụm danh từ thông thường (vd. 'lasts two hours'), không dùng làm tính từ ghép đứng giữa 'a' và 'layover'.",
+        "'second-hours' sai cả số thứ tự ('second' = thứ hai, không phải 2 tiếng) lẫn dạng số nhiều '-s'."
+      ],
+      tip: "Phân biệt hai vị trí: đứng sau động từ dùng số nhiều ('lasts two hours'); đứng trước danh từ có gạch nối dùng số ít ('a two-hour layover').",
+      grammarRule: "a/an + Number-SingularNoun + MainNoun"
+    },
     3: {
       explanation: "B. '40-page' đúng: tính từ ghép có dấu gạch nối đứng trước danh từ ('safety manual') phải giữ danh từ đơn vị ở dạng SỐ ÍT không thêm '-s' và không thêm '-ed'. A/C/D sai quy tắc tính từ ghép.",
       choiceExplanations: [
@@ -1639,6 +1711,42 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
   },
 
   'toeic-verb-collocations-business': {
+    0: {
+      explanation: "'meet' đúng: trong tiếng Anh thương mại, cụm động từ kết hợp cố định (collocation) đi với 'deadline' là 'meet a deadline' (= hoàn thành kịp hạn chót). Ba động từ còn lại không tạo nghĩa phù hợp với 'the launch deadline'.",
+      answerExplanation: "'meet' đúng: trong tiếng Anh thương mại, cụm động từ kết hợp cố định (collocation) đi với 'deadline' là 'meet a deadline' (= hoàn thành kịp hạn chót). Ba động từ còn lại không tạo nghĩa phù hợp với 'the launch deadline'.",
+      choiceExplanations: [
+        "'meet' đúng: collocation kinh điển 'meet a deadline' nghĩa là hoàn tất công việc đúng hạn ra mắt.",
+        "'visit' nghĩa là 'đến thăm/ghé thăm' (địa điểm, trang web, khách hàng), không kết hợp với 'deadline'.",
+        "'collect' nghĩa là 'thu thập/gom lại' (dữ liệu, tiền phí), không mang nghĩa hoàn thành kịp thời hạn.",
+        "'earn' nghĩa là 'kiếm được/đạt được' (thu nhập, lợi nhuận, sự tin tưởng), không dùng với 'deadline'."
+      ],
+      tip: "Học theo cụm đi với 'deadline': meet a deadline (kịp hạn), miss a deadline (trễ hạn), extend a deadline (gia hạn).",
+      grammarRule: "Collocation: meet + deadline/requirement/target"
+    },
+    1: {
+      explanation: "'place' đúng: cụm từ cố định trong giao dịch mua bán là 'place an order' (= đặt hàng). Khi nói đặt hàng trực tuyến hoặc qua điện thoại, tiếng Anh chuẩn luôn dùng động từ 'place'.",
+      answerExplanation: "'place' đúng: cụm từ cố định trong giao dịch mua bán là 'place an order' (= đặt hàng). Khi nói đặt hàng trực tuyến hoặc qua điện thoại, tiếng Anh chuẩn luôn dùng động từ 'place'.",
+      choiceExplanations: [
+        "'place' đúng: collocation chuẩn 'place an order' (= đặt mua hàng hóa hoặc dịch vụ).",
+        "'put' không kết hợp trực tiếp thành 'put an order' (nếu dùng trong văn nói phải có tiểu từ 'in': 'put an order in').",
+        "'set' thường đi với mục tiêu/giá/lịch trình ('set a goal/price/date'), không dùng với 'an order' theo nghĩa đặt mua.",
+        "'keep' mang nghĩa 'giữ/duy trì' ('keep records/inventory'), không có nghĩa khởi tạo đơn hàng mới."
+      ],
+      tip: "Nhóm cụm hay gặp với 'order': place an order (đặt hàng), cancel an order (hủy đơn), process/fulfill an order (xử lý đơn).",
+      grammarRule: "Collocation: place + an order"
+    },
+    2: {
+      explanation: "'conduct' đúng: câu cần một ngoại động từ đi trực tiếp với tân ngữ 'a full review' (= tiến hành một đợt rà soát toàn diện). 'conduct' là động từ chuẩn chuyên đi với 'review', 'survey', 'audit', 'inspection'.",
+      answerExplanation: "'conduct' đúng: câu cần một ngoại động từ đi trực tiếp với tân ngữ 'a full review' (= tiến hành một đợt rà soát toàn diện). 'conduct' là động từ chuẩn chuyên đi với 'review', 'survey', 'audit', 'inspection'.",
+      choiceExplanations: [
+        "'conduct' đúng: ngoại động từ trang trọng tạo cụm chuẩn 'conduct a full review' (= thực hiện đợt đánh giá/kiểm tra toàn diện).",
+        "'listen' là nội động từ (phải kèm giới từ 'to'), không nhận trực tiếp tân ngữ 'a full review' và sai nghĩa.",
+        "'stay' là nội động từ chỉ việc lưu trú/ở lại, không thể dùng với tân ngữ 'a full review'.",
+        "'arrive' là nội động từ chỉ việc đến nơi, vừa sai cấu trúc ngoại động từ vừa không hợp nghĩa kiểm toán."
+      ],
+      tip: "Gặp danh từ 'review, survey, audit, research, interview' → ưu tiên động từ trang trọng 'conduct' (hoặc 'carry out').",
+      grammarRule: "Collocation: conduct + review/survey/audit"
+    },
     3: {
       explanation: "A. 'waive' đúng: collocation kinh điển 'waive a fee/charge' = miễn phí/bỏ qua khoản phí. B. 'wave' = vẫy tay/sóng. C. 'wear' = mặc/hao mòn. D. 'wait' = chờ đợi.",
       choiceExplanations: [
@@ -2468,6 +2576,30 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       ],
       tip: "Thấy 'By + mốc thời gian tương lai' (end of this quarter/next month/Friday) → ưu tiên chọn 'will have + V3/ed'.",
       grammarRule: 'By + future time, S + will have + V3/ed'
+    },
+    1: {
+      explanation: "'will be meeting' đúng: cụm thời gian 'At this time next week' chỉ một thời điểm XÁC ĐỊNH ở tương lai. Để diễn tả hành động ĐANG diễn ra tại thời điểm đó ở tương lai, tiếng Anh dùng thì tương lai tiếp diễn 'will be + V-ing'.",
+      answerExplanation: "'will be meeting' đúng: cụm thời gian 'At this time next week' chỉ một thời điểm XÁC ĐỊNH ở tương lai. Để diễn tả hành động ĐANG diễn ra tại thời điểm đó ở tương lai, tiếng Anh dùng thì tương lai tiếp diễn 'will be + V-ing'.",
+      choiceExplanations: [
+        "'will be meeting' đúng: thì tương lai tiếp diễn (will be + V-ing), diễn tả các đại biểu sẽ đang họp tại Tokyo đúng giờ này tuần tới.",
+        "'have met' là thì hiện tại hoàn thành, gắn với hiện tại hoặc trải nghiệm tính đến nay, mâu thuẫn với mốc tương lai 'next week'.",
+        "'had met' là thì quá khứ hoàn thành, dùng cho việc xảy ra trước một mốc quá khứ chứ không dùng cho tuần tới.",
+        "'meet' là thì hiện tại đơn, chỉ thói quen hoặc lịch trình chung chung; không nhấn mạnh hành động đang diễn ra tại 'At this time next week'."
+      ],
+      tip: "Gặp 'At this time + mốc tương lai' (next week / tomorrow / at 3 p.m. Friday) → dùng thì tương lai tiếp diễn 'will be + V-ing'.",
+      grammarRule: "At this time + future time, S + will be + V-ing"
+    },
+    2: {
+      explanation: "'will have prepared' đúng: mệnh đề trạng ngữ chỉ thời gian 'By the time the client calls' dùng thì hiện tại đơn ('calls') để hướng tới mốc TƯƠNG LAI. Vế chính diễn tả công việc sẽ hoàn tất TRƯỚC mốc đó nên dùng thì tương lai hoàn thành 'will have + V3/ed'.",
+      answerExplanation: "'will have prepared' đúng: mệnh đề trạng ngữ chỉ thời gian 'By the time the client calls' dùng thì hiện tại đơn ('calls') để hướng tới mốc TƯƠNG LAI. Vế chính diễn tả công việc sẽ hoàn tất TRƯỚC mốc đó nên dùng thì tương lai hoàn thành 'will have + V3/ed'.",
+      choiceExplanations: [
+        "'prepare' là hiện tại đơn, không diễn tả sắc thái hoàn thành xong trước khi khách hàng gọi trong tương lai.",
+        "'will have prepared' đúng: thì tương lai hoàn thành (will have + V3/ed), nhấn mạnh bản báo giá sửa đổi sẽ sẵn sàng trước lúc khách gọi.",
+        "'prepared' là quá khứ đơn, mâu thuẫn về thì với mệnh đề hiện tại 'the client calls' mang nghĩa tương lai.",
+        "'preparing' (V-ing) thiếu trợ động từ nên không thể làm động từ chính chia thì sau chủ ngữ 'we'."
+      ],
+      tip: "Phân biệt hai mẫu 'By the time': + V(hiện tại đơn) → vế chính 'will have + V3/ed'; + V2/ed (quá khứ đơn) → vế chính 'had + V3/ed'.",
+      grammarRule: "By the time + S + V(present simple), S + will have + V3/ed"
     }
   },
 
@@ -2498,6 +2630,510 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       ],
       tip: "Mẫu dấu câu đặc trưng TOEIC Part 5/6: 'S + V; _____, S + V' → chọn trạng từ liên kết (therefore, however, moreover, consequently).",
       grammarRule: 'S + V; therefore, S + V'
+    }
+  },
+  'toeic-quantity-expressions': {
+    0: {
+      explanation: "'has' đúng: chủ ngữ bắt đầu bằng 'The number of + danh từ số nhiều' (mang nghĩa 'con số lượng khách tham quan'). Vì danh từ trung tâm là 'The number' (số ít) nên động từ chia số ít; kết hợp với phân từ 'increased' và 'this year' cần thì hiện tại hoàn thành 'has increased'.",
+      answerExplanation: "'has' đúng: chủ ngữ bắt đầu bằng 'The number of + danh từ số nhiều' (mang nghĩa 'con số lượng khách tham quan'). Vì danh từ trung tâm là 'The number' (số ít) nên động từ chia số ít; kết hợp với phân từ 'increased' và 'this year' cần thì hiện tại hoàn thành 'has increased'.",
+      choiceExplanations: [
+        "'have' là trợ động từ số nhiều, thường nhầm do đứng cạnh 'visitors'; cấu trúc 'The number of' luôn cần động từ số ít.",
+        "'has' đúng: trợ động từ số ít tạo thì hiện tại hoàn thành 'has increased', khớp hoàn toàn với danh từ trung tâm 'The number'.",
+        "'are' là động từ to be số nhiều; nếu dùng 'are increased' sẽ vừa sai số ít vừa tạo thể bị động không tự nhiên cho nội động từ 'increase' ở đây.",
+        "'were' là động từ to be quá khứ số nhiều, vừa sai số ít so với 'The number' vừa không khớp với trạng ngữ 'this year' trong ngữ cảnh kết quả hiện tại."
+      ],
+      tip: "Phân biệt kinh điển: 'The number of + N(số nhiều) + V(số ít)' (nói về con số); 'A number of + N(số nhiều) + V(số nhiều)' (nghĩa là 'một số/nhiều').",
+      grammarRule: "The number of + Plural N + Singular V"
+    },
+    1: {
+      explanation: "'have' đúng: cụm 'A number of + danh từ số nhiều' (= nhiều / một số) đóng vai trò lượng từ bổ nghĩa cho danh từ chính 'new safety rules' (số nhiều). Vì vậy động từ chia số nhiều; kết hợp 'been introduced' cần trợ động từ 'have' (hiện tại hoàn thành bị động).",
+      answerExplanation: "'have' đúng: cụm 'A number of + danh từ số nhiều' (= nhiều / một số) đóng vai trò lượng từ bổ nghĩa cho danh từ chính 'new safety rules' (số nhiều). Vì vậy động từ chia số nhiều; kết hợp 'been introduced' cần trợ động từ 'have' (hiện tại hoàn thành bị động).",
+      choiceExplanations: [
+        "'has' là trợ động từ số ít, chỉ dùng với 'The number of' chứ không dùng với 'A number of'.",
+        "'have' đúng: trợ động từ số nhiều khớp với 'A number of new safety rules', tạo thì hiện tại hoàn thành bị động 'have been introduced'.",
+        "'is' là động từ to be số ít, vừa sai hòa hợp số nhiều vừa sai ngữ pháp trước quá khứ phân từ 'been'.",
+        "'was' là động từ to be quá khứ số ít, không đứng trước 'been' để tạo cấu trúc bị động chuẩn và sai số nhiều."
+      ],
+      tip: "Gặp 'A number of + N(số nhiều)' → nghĩ ngay tới 'Several + N(số nhiều)' để nhớ luôn chia động từ số nhiều.",
+      grammarRule: "A number of + Plural N + Plural V"
+    },
+    3: {
+      explanation: "'Much' đúng: trong cụm 'much of the budget', 'budget' đang được xem như một tổng thể/khối ngân sách số ít (đi với động từ số ít 'was allocated'). Lưu ý 'budget' vẫn có thể là danh từ đếm được trong các ngữ cảnh khác (vd. 'two annual budgets'), nhưng ở đây chỉ một phần lớn của tổng ngân sách nên phải chọn 'Much'.",
+      answerExplanation: "'Much' đúng: trong cụm 'much of the budget', 'budget' đang được xem như một tổng thể/khối ngân sách số ít (đi với động từ số ít 'was allocated'). Lưu ý 'budget' vẫn có thể là danh từ đếm được trong các ngữ cảnh khác (vd. 'two annual budgets'), nhưng ở đây chỉ một phần lớn của tổng ngân sách nên phải chọn 'Much'.",
+      choiceExplanations: [
+        "'Many' chỉ đi với danh từ đếm được số nhiều (vd. 'many budgets', 'many items'), không hợp với danh từ số ít 'the budget' và động từ 'was'.",
+        "'Several' luôn dùng cho số lượng đếm được số nhiều (vd. 'several departments'), mâu thuẫn với 'the budget' và 'was allocated'.",
+        "'Much' đúng: lượng từ chỉ mức độ/phần lượng đi với danh từ được xem như một tổng thể/khối số ít ('much of the budget was allocated').",
+        "'Few' mang nghĩa 'rất ít' và bắt buộc đi với danh từ đếm được số nhiều (vd. 'few employees'), không khớp với 'the budget' và 'was'."
+      ],
+      tip: "Nhiều danh từ có thể dùng cả hai cách tùy ngữ cảnh (như 'budget', 'experience', 'work'). Khi đi với 'of the + N(số ít) + was/is', ưu tiên 'Much' thay vì Many/Several/Few.",
+      grammarRule: "Much of + the + Singular/Mass Noun + Singular V"
+    }
+  },
+  'toeic-another-other-others': {
+    0: {
+      explanation: "'another' đúng: sau chỗ trống là danh từ đếm được số ít 'meeting' và phía trước không có mạo từ hay từ hạn định khác. 'another' mang nghĩa 'một ... khác nữa' và đứng trực tiếp trước danh từ đếm được số ít.",
+      answerExplanation: "'another' đúng: sau chỗ trống là danh từ đếm được số ít 'meeting' và phía trước không có mạo từ hay từ hạn định khác. 'another' mang nghĩa 'một ... khác nữa' và đứng trực tiếp trước danh từ đếm được số ít.",
+      choiceExplanations: [
+        "'other' đứng trước danh từ số nhiều ('other meetings') hoặc danh từ không đếm được; muốn đi với danh từ số ít phải có mạo từ/từ hạn định trước đó (vd. 'the other meeting').",
+        "'another' đúng: từ hạn định đi trực tiếp trước danh từ đếm được số ít 'meeting' (= một cuộc họp khác).",
+        "'others' là đại từ số nhiều đứng một mình (đã bao hàm danh từ), không được đặt trước danh từ 'meeting'.",
+        "'the others' cũng là đại từ số nhiều chỉ những cái/người còn lại xác định, không đứng trực tiếp trước danh từ 'meeting'."
+      ],
+      tip: "Công thức nhanh: another + N(số ít); other + N(số nhiều/không đếm được); others = other + N(số nhiều) đứng một mình.",
+      grammarRule: "another + Singular Countable Noun"
+    },
+    1: {
+      explanation: "'other' đúng: phía sau chỗ trống là danh từ số nhiều 'documents' và phía trước có 'all'. Từ hạn định 'other' đứng sau 'all' và trước danh từ số nhiều để chỉ 'tất cả những tài liệu khác'.",
+      answerExplanation: "'other' đúng: phía sau chỗ trống là danh từ số nhiều 'documents' và phía trước có 'all'. Từ hạn định 'other' đứng sau 'all' và trước danh từ số nhiều để chỉ 'tất cả những tài liệu khác'.",
+      choiceExplanations: [
+        "'another' chỉ đi với danh từ đếm được số ít (vd. 'another document'), không dùng sau 'all' và trước 'documents' số nhiều.",
+        "'other' đúng: tính từ/từ hạn định đứng giữa 'all' và danh từ số nhiều 'documents', mang nghĩa 'các tài liệu khác'.",
+        "'others' là đại từ đứng một mình, không bao giờ đặt trực tiếp trước một danh từ khác như 'documents'.",
+        "'one another' là đại từ tương hỗ mang nghĩa 'lẫn nhau' (vd. 'help one another'), sai cả từ loại lẫn vị trí trước danh từ."
+      ],
+      tip: "Đã có danh từ số nhiều đứng ngay sau chỗ trống (như 'documents') → loại ngay 'another' và 'others', ưu tiên 'other'.",
+      grammarRule: "all + other + Plural Noun"
+    },
+    2: {
+      explanation: "'others' đúng: chỗ trống đứng một mình làm chủ ngữ cho động từ 'paid' ở vế đối lập ('Some clients..., while _____ paid by check'). Cần đại từ số nhiều không xác định 'others' (tương đương 'other clients').",
+      answerExplanation: "'others' đúng: chỗ trống đứng một mình làm chủ ngữ cho động từ 'paid' ở vế đối lập ('Some clients..., while _____ paid by check'). Cần đại từ số nhiều không xác định 'others' (tương đương 'other clients').",
+      choiceExplanations: [
+        "'other' là từ hạn định nên cần có danh từ đi sau (như 'other clients'), không thể đứng trơ một mình làm chủ ngữ.",
+        "'another' chỉ thay cho một đối tượng số ít (thường diễn đạt một khách hàng khác nữa), không hợp đối xứng tự nhiên với 'Some clients' số nhiều.",
+        "'others' đúng: đại từ số nhiều không xác định thay cho 'other clients', khớp cặp tương phản chuẩn 'Some..., while others...'.",
+        "'the other' (số ít) chỉ đối tượng duy nhất còn lại trong hai cái/người; nếu nói toàn bộ số khách còn lại phải dùng 'the others'."
+      ],
+      tip: "Cặp tương phản thông dụng: 'Some + N(số nhiều) ..., while others ...' (một số ..., trong khi những người/cái khác ...).",
+      grammarRule: "Some + Plural N, while others + V"
+    }
+  },
+  'toeic-collective-and-uncountable-nouns': {
+    0: {
+      explanation: "'equipment' đúng: trong tiếng Anh, 'equipment' (thiết bị) là danh từ không đếm được, không có hình thái số nhiều '-s' và không đi với 'an' hay 'many'. Sau cụm 'Much of the old printing' bắt buộc dùng dạng nguyên thể 'equipment'.",
+      answerExplanation: "'equipment' đúng: trong tiếng Anh, 'equipment' (thiết bị) là danh từ không đếm được, không có hình thái số nhiều '-s' và không đi với 'an' hay 'many'. Sau cụm 'Much of the old printing' bắt buộc dùng dạng nguyên thể 'equipment'.",
+      choiceExplanations: [
+        "'equipments' sai ngữ pháp vì danh từ không đếm được 'equipment' không bao giờ thêm '-s' để tạo số nhiều.",
+        "'equipment' đúng: danh từ không đếm được nguyên thể, khớp hoàn toàn với từ chỉ lượng 'Much of' đứng đầu câu.",
+        "'an equipment' sai vì không dùng mạo từ 'a/an' trực tiếp trước danh từ không đếm được (muốn đếm phải dùng 'a piece of equipment').",
+        "'many equipment' sai kép: lặp lượng từ sau 'Much of' và 'many' chỉ dùng cho danh từ đếm được số nhiều."
+      ],
+      tip: "Nhóm danh từ không đếm được hay gặp trong TOEIC: equipment, furniture, information, advice, feedback, luggage, merchandise (không thêm '-s').",
+      grammarRule: "much of + Uncountable Noun (no -s)"
+    },
+    1: {
+      explanation: "'a great deal of' đúng: danh từ chính phía sau là 'feedback' (ý kiến phản hồi) — một danh từ không đếm được. Chỉ có 'a great deal of' mới đi được với danh từ không đếm được trong câu khẳng định.",
+      answerExplanation: "'a great deal of' đúng: danh từ chính phía sau là 'feedback' (ý kiến phản hồi) — một danh từ không đếm được. Chỉ có 'a great deal of' mới đi được với danh từ không đếm được trong câu khẳng định.",
+      choiceExplanations: [
+        "'many' chỉ đi với danh từ đếm được số nhiều (vd. 'many comments'), không dùng với danh từ không đếm được 'feedback'.",
+        "'a great deal of' đúng: cụm lượng từ mang nghĩa 'rất nhiều', chuyên dùng trước danh từ không đếm được như 'positive feedback'.",
+        "'several' chỉ đi với danh từ đếm được số nhiều (vd. 'several suggestions'), không đi với 'feedback'.",
+        "'a few' cũng chỉ đi với danh từ đếm được số nhiều (vd. 'a few notes'), sai với danh từ không đếm được 'feedback'."
+      ],
+      tip: "Đổi sang lượng từ tương ứng: 'feedback/information/time' (không đếm được) đi với 'much / a great deal of / a little' chứ không đi với many/several/a few.",
+      grammarRule: "a great deal of + Uncountable Noun"
+    },
+    2: {
+      explanation: "'merchandise' đúng: 'merchandise' (hàng hóa) là danh từ không đếm được nên không thêm '-s', không dùng 'a' hay 'many', và hòa hợp với động từ số ít 'is insured'.",
+      answerExplanation: "'merchandise' đúng: 'merchandise' (hàng hóa) là danh từ không đếm được nên không thêm '-s', không dùng 'a' hay 'many', và hòa hợp với động từ số ít 'is insured'.",
+      choiceExplanations: [
+        "'merchandise' đúng: danh từ không đếm được dạng nguyên thể, khớp cả lượng từ 'All' lẫn động từ số ít 'is insured'.",
+        "'merchandises' sai vì 'merchandise' không có dạng số nhiều '-s' trong tiếng Anh chuẩn.",
+        "'a merchandise' sai vì không dùng mạo từ 'a' trước danh từ không đếm được (muốn chỉ một món dùng 'an item of merchandise').",
+        "'many merchandise' sai vì 'many' bắt buộc đi với danh từ đếm được số nhiều."
+      ],
+      tip: "Thấy 'All ___ + is' ở câu về kho bãi/hàng hóa → nghĩ ngay đến danh từ không đếm được như 'merchandise' hoặc 'equipment'.",
+      grammarRule: "All + Uncountable Noun + Singular V"
+    }
+  },
+  'toeic-causative-verbs': {
+    1: {
+      explanation: "'repaired' đúng: câu dùng cấu trúc sai khiến bị động 'have + tân ngữ chỉ vật + V3/ed' (có cái gì được ai đó làm cho). Trong câu, 'the office copier' là vật chịu tác động sửa chữa chứ không tự sửa được, nên phải chọn quá khứ phân từ 'repaired'.",
+      answerExplanation: "'repaired' đúng: câu dùng cấu trúc sai khiến bị động 'have + tân ngữ chỉ vật + V3/ed' (có cái gì được ai đó làm cho). Trong câu, 'the office copier' là vật chịu tác động sửa chữa chứ không tự sửa được, nên phải chọn quá khứ phân từ 'repaired'.",
+      choiceExplanations: [
+        "'repair' (V0) dùng trong mẫu sai khiến chủ động 'have + người + V0' (nhờ ai làm gì), sai khi tân ngữ là máy photocopy.",
+        "'to repair' (to-infinitive) không đứng sau 'have + vật' trong thể sai khiến (mẫu 'get + người + to V' mới dùng 'to V').",
+        "'repairing' (V-ing) diễn tả hành động đang diễn ra chủ động, không hợp với ý máy photocopy cần được sửa chữa.",
+        "'repaired' đúng: quá khứ phân từ (V3/ed) hoàn chỉnh thể sai khiến bị động 'have + the office copier (vật) + repaired (V3/ed)'."
+      ],
+      tip: "Phân vai nhanh với 'have' sai khiến: 'have + vật + V3/ed' (bị động: cho cái gì được sửa/in/gửi); 'have + người + V0' (chủ động: nhờ ai làm gì).",
+      grammarRule: "have + Thing (Object) + V3/ed"
+    },
+    2: {
+      explanation: "'to confirm' đúng: cấu trúc sai khiến/thuyết phục với 'get' khi tân ngữ là người hoặc bên thực hiện ('the vendor') tuân theo mẫu 'get + người/bên + to-infinitive' (= thuyết phục/nhờ ai làm gì).",
+      answerExplanation: "'to confirm' đúng: cấu trúc sai khiến/thuyết phục với 'get' khi tân ngữ là người hoặc bên thực hiện ('the vendor') tuân theo mẫu 'get + người/bên + to-infinitive' (= thuyết phục/nhờ ai làm gì).",
+      choiceExplanations: [
+        "'confirm' (V0 không 'to') đi với 'have/make/let + người', không dùng sau 'get + người'.",
+        "'to confirm' đúng: hoàn chỉnh cấu trúc chủ động 'get + the vendor (bên thực hiện) + to confirm [to V]'.",
+        "'confirmed' (V3/ed) dùng trong mẫu sai khiến bị động 'get + vật + V3/ed' (vd. 'get the schedule confirmed'), sai khi đứng sau tác nhân 'the vendor'.",
+        "'confirming' (V-ing) không chuẩn trong mẫu thuyết phục ai hoàn thành một việc cụ thể sau 'got the vendor'."
+      ],
+      tip: "Nhớ cặp đối lập: 'have + người + V0' (không 'to'), còn 'get + người + to V' (bắt buộc có 'to').",
+      grammarRule: "get + Person/Party + to-infinitive"
+    }
+  },
+  'toeic-used-to-forms': {
+    0: {
+      explanation: "'working' đúng: phía trước chỗ trống có 'is used to' (cấu trúc 'be used to' = đã quen với việc gì). Ở đây 'to' là giới từ chứ không phải dấu hiệu nguyên mẫu, nên động từ theo sau bắt buộc ở dạng danh động từ V-ing.",
+      answerExplanation: "'working' đúng: phía trước chỗ trống có 'is used to' (cấu trúc 'be used to' = đã quen với việc gì). Ở đây 'to' là giới từ chứ không phải dấu hiệu nguyên mẫu, nên động từ theo sau bắt buộc ở dạng danh động từ V-ing.",
+      choiceExplanations: [
+        "'work' (V0) chỉ đúng sau 'used to' khi KHÔNG có 'be/get' phía trước (nói về thói quen trong quá khứ: 'used to work').",
+        "'worked' (V2/V3) không thể đứng sau giới từ 'to' trong cụm 'be used to'.",
+        "'working' đúng: danh động từ (V-ing) theo sau giới từ 'to' trong cấu trúc 'be used to + V-ing' (= quen làm việc với khách quốc tế).",
+        "'works' là động từ chia hiện tại đơn ngôi thứ ba, sai ngữ pháp sau giới từ 'to'."
+      ],
+      tip: "Kiểm tra ngay trước 'used to': có 'be/get' (quen với) → V-ing / N; không có 'be/get' (đã từng) → V0.",
+      grammarRule: "be/get used to + V-ing/Noun"
+    },
+    1: {
+      explanation: "'rent' đúng: trong câu không có 'be' hay 'get' đứng trước 'used to', nên đây là cấu trúc diễn tả thói quen/trạng thái trong quá khứ ('đã từng thuê'). Theo sau 'used to' trong trường hợp này là động từ nguyên mẫu không 'to' (V0).",
+      answerExplanation: "'rent' đúng: trong câu không có 'be' hay 'get' đứng trước 'used to', nên đây là cấu trúc diễn tả thói quen/trạng thái trong quá khứ ('đã từng thuê'). Theo sau 'used to' trong trường hợp này là động từ nguyên mẫu không 'to' (V0).",
+      choiceExplanations: [
+        "'rent' đúng: động từ nguyên mẫu V0 hoàn chỉnh cấu trúc 'S + used to + V0' (= trước đây công ty từng thuê một kho nhỏ hơn).",
+        "'renting' (V-ing) chỉ dùng khi có 'be/get' phía trước ('is used to renting'), không dùng trực tiếp sau 'The company used to'.",
+        "'rented' (V2/V3) sai dạng động từ vì sau 'used to' luôn là nguyên mẫu V0.",
+        "'rents' (V-s) là dạng chia thì hiện tại đơn, không đứng sau 'to' trong 'used to'."
+      ],
+      tip: "Chủ ngữ + 'used to' đứng độc lập (không có be/get) → luôn chọn động từ nguyên mẫu V0 để nói về điều đã từng xảy ra.",
+      grammarRule: "S + used to + V0 (past habit/state)"
+    }
+  },
+  'toeic-verb-preposition-collocations': {
+    0: {
+      explanation: "'with' đúng: trong tiếng Anh thương mại chuẩn (cả Anh–Anh và Anh–Mỹ), động từ 'comply' (tuân thủ) luôn kết hợp với giới từ cố định 'with' trước danh từ chỉ tiêu chuẩn, luật lệ hoặc quy định ('comply with our quality standards').",
+      answerExplanation: "'with' đúng: trong tiếng Anh thương mại chuẩn (cả Anh–Anh và Anh–Mỹ), động từ 'comply' (tuân thủ) luôn kết hợp với giới từ cố định 'with' trước danh từ chỉ tiêu chuẩn, luật lệ hoặc quy định ('comply with our quality standards').",
+      choiceExplanations: [
+        "'to' là giới từ đi với các động từ đồng nghĩa như 'adhere to' hoặc 'conform to', không đi sau 'comply'.",
+        "'with' đúng: cụm động từ + giới từ cố định 'comply with' (= tuân thủ các tiêu chuẩn chất lượng).",
+        "'for' không kết hợp với 'comply' trong tiếng Anh chuẩn (dễ nhầm với cụm 'account for' hoặc 'apply for').",
+        "'on' không đi sau 'comply' (dễ nhầm với 'rely on' hoặc 'depend on')."
+      ],
+      tip: "Phân biệt bộ 3 động từ 'tuân thủ': comply WITH / adhere TO / abide BY (dễ bị trộn giới từ trong đề thi).",
+      grammarRule: "comply with + Noun"
+    },
+    1: {
+      explanation: "'from' đúng: động từ 'refrain' (kiềm chế, tránh làm gì) luôn đi kèm giới từ cố định 'from' và danh động từ V-ing ('refrain from smoking'). Đây là cấu trúc rất phổ biến trong biển báo và thông báo nội quy.",
+      answerExplanation: "'from' đúng: động từ 'refrain' (kiềm chế, tránh làm gì) luôn đi kèm giới từ cố định 'from' và danh động từ V-ing ('refrain from smoking'). Đây là cấu trúc rất phổ biến trong biển báo và thông báo nội quy.",
+      choiceExplanations: [
+        "'of' không kết hợp với 'refrain' (thường gặp trong 'consist of' hoặc 'approve of').",
+        "'to' không dùng sau 'refrain' để dẫn V-ing chỉ hành động cần tránh.",
+        "'from' đúng: cụm cố định 'refrain from + V-ing' (= vui lòng không hút thuốc gần lối thoát hiểm).",
+        "'with' không kết hợp với 'refrain' trong cấu trúc cấm hoặc hạn chế hành động."
+      ],
+      tip: "Nhớ nhóm động từ mang nghĩa ngăn/tránh đều đi với 'from + V-ing': refrain from, prevent/keep/stop someone from.",
+      grammarRule: "refrain from + V-ing"
+    },
+    2: {
+      explanation: "'to' đúng: động từ 'adhere' (tuân thủ chặt chẽ, bám sát) luôn đi với giới từ cố định 'to' trước danh từ chỉ quy tắc, chính sách hoặc quy định ('adhere to the dress code').",
+      answerExplanation: "'to' đúng: động từ 'adhere' (tuân thủ chặt chẽ, bám sát) luôn đi với giới từ cố định 'to' trước danh từ chỉ quy tắc, chính sách hoặc quy định ('adhere to the dress code').",
+      choiceExplanations: [
+        "'with' là giới từ của 'comply with', không dùng sau 'adhere'.",
+        "'to' đúng: cụm cố định 'adhere to' (= tuân thủ chặt chẽ quy định trang phục).",
+        "'for' không đi với 'adhere' trong nghĩa tuân thủ quy định.",
+        "'by' là giới từ của 'abide by', không dùng sau 'adhere'."
+      ],
+      tip: "Đặt cạnh nhau để khỏi nhầm: comply WITH = adhere TO = conform TO = abide BY.",
+      grammarRule: "adhere to + Noun"
+    }
+  },
+  'toeic-intransitive-active-verbs': {
+    0: {
+      explanation: "'occurred' đúng: 'occur' (xảy ra) là nội động từ (không có tân ngữ trực tiếp) nên không thể chia ở thể bị động. Kết hợp với dấu hiệu thời gian quá khứ 'yesterday's storm', ta chọn dạng quá khứ đơn chủ động 'occurred'.",
+      answerExplanation: "'occurred' đúng: 'occur' (xảy ra) là nội động từ (không có tân ngữ trực tiếp) nên không thể chia ở thể bị động. Kết hợp với dấu hiệu thời gian quá khứ 'yesterday's storm', ta chọn dạng quá khứ đơn chủ động 'occurred'.",
+      choiceExplanations: [
+        "'occurred' đúng: thì quá khứ đơn chủ động của nội động từ 'occur', khớp mốc thời gian trong cơn bão hôm qua.",
+        "'was occurred' sai ngữ pháp vì nội động từ 'occur' không bao giờ chuyển sang thể bị động.",
+        "'is occurred' sai kép: vừa dùng sai thể bị động với nội động từ, vừa lệch thì so với 'yesterday's storm'.",
+        "'has been occurred' sai cả thể bị động với nội động từ lẫn sự không phù hợp với mốc quá khứ xác định hôm qua."
+      ],
+      tip: "Các nội động từ chỉ việc xảy ra (occur, happen, take place, arise) không bao giờ dùng ở thể bị động.",
+      grammarRule: "Intransitive Verb (occur): active voice only"
+    },
+    2: {
+      explanation: "'arrived' đúng: 'arrive' (đến nơi) là nội động từ nên không dùng ở dạng bị động thông thường trong ngữ cảnh câu hỏi này. Dấu hiệu 'twenty minutes ago' xác định rõ thì quá khứ đơn chủ động 'arrived'.",
+      answerExplanation: "'arrived' đúng: 'arrive' (đến nơi) là nội động từ nên không dùng ở dạng bị động thông thường trong ngữ cảnh câu hỏi này. Dấu hiệu 'twenty minutes ago' xác định rõ thì quá khứ đơn chủ động 'arrived'.",
+      choiceExplanations: [
+        "'was arrived' sai vì 'arrive' là nội động từ, không chia bị động 'be + V3/ed' trong tiếng Anh hiện đại.",
+        "'arrived' đúng: thì quá khứ đơn chủ động phù hợp với chủ ngữ 'The keynote speaker' và mốc 'twenty minutes ago'.",
+        "'is arrived' sai trong tiếng Anh hiện đại vì 'arrive' không dùng cấu trúc bị động thông thường để diễn tả việc đến khách sạn.",
+        "'has been arrived' sai kép: vừa sai bị động với nội động từ vừa không đi với mốc quá khứ xác định 'twenty minutes ago'."
+      ],
+      tip: "Động từ di chuyển/xuất hiện phổ biến như 'arrive, appear, disappear, depart' trong câu thông thường luôn chia chủ động.",
+      grammarRule: "Intransitive Verb (arrive): active voice only"
+    },
+    3: {
+      explanation: "'consists' đúng: cụm 'consist of' (bao gồm, cấu thành từ) là nội động từ/cụm động từ chủ động, không chia bị động. Khi diễn tả thành phần cấu tạo của một tập thể thống nhất như 'The committee', động từ thường dùng số ít 'consists' (lưu ý thêm: một số danh từ tập hợp như 'committee' có thể chia số nhiều trong một vài ngữ cảnh Anh–Anh khi nhấn mạnh từng thành viên riêng lẻ).",
+      answerExplanation: "'consists' đúng: cụm 'consist of' (bao gồm, cấu thành từ) là nội động từ/cụm động từ chủ động, không chia bị động. Khi diễn tả thành phần cấu tạo của một tập thể thống nhất như 'The committee', động từ thường dùng số ít 'consists' (lưu ý thêm: một số danh từ tập hợp như 'committee' có thể chia số nhiều trong một vài ngữ cảnh Anh–Anh khi nhấn mạnh từng thành viên riêng lẻ).",
+      choiceExplanations: [
+        "'is consisted' sai vì 'consist of' không bao giờ dùng ở thể bị động (khác với 'be composed of' hoặc 'be made up of').",
+        "'consists' đúng: thể chủ động số ít, diễn tả hội đồng được cấu thành từ năm trưởng phòng.",
+        "'was consisted' sai ngữ pháp vì 'consist of' không có dạng bị động.",
+        "'consist' là dạng số nhiều, không ưu tiên khi nói về thành phần cấu tạo tổng thể của 'The committee' trong văn phong chuẩn TOEIC và Anh–Mỹ (dù Anh–Anh đôi khi dùng số nhiều với danh từ tập hợp trong ngữ cảnh nhấn mạnh cá nhân)."
+      ],
+      tip: "So sánh cấu trúc đồng nghĩa: 'consist of' (luôn chủ động), đối lập với 'be composed of / be made up of' (dùng bị động).",
+      grammarRule: "consist of (active, usually singular for collective body composition)"
+    }
+  },
+  'toeic-gerund-vs-infinitive-pairs': {
+    0: {
+      explanation: "'to return' đúng: câu là lời nhắc nhở lịch sự ('Please remember...') về một việc CẦN LÀM ngay sau đó (trả lại thẻ an ninh ở quầy lễ tân). Khi diễn tả việc nhớ phải làm điều gì chưa xảy ra, dùng 'remember + to-infinitive'.",
+      answerExplanation: "'to return' đúng: câu là lời nhắc nhở lịch sự ('Please remember...') về một việc CẦN LÀM ngay sau đó (trả lại thẻ an ninh ở quầy lễ tân). Khi diễn tả việc nhớ phải làm điều gì chưa xảy ra, dùng 'remember + to-infinitive'.",
+      choiceExplanations: [
+        "'return' (V0 không 'to') sai cấu trúc vì động từ 'remember' cần 'to V' hoặc 'V-ing' theo sau chứ không đi với V0.",
+        "'to return' đúng: 'remember to V' diễn tả việc nhớ thực hiện một nhiệm vụ sắp tới/cần làm.",
+        "'returning' (V-ing) dùng khi hồi tưởng lại một việc ĐÃ làm trong quá khứ (vd. 'I remember returning it yesterday'), không hợp với câu mệnh lệnh nhắc nhở 'Please remember...'.",
+        "'returned' (V2/V3) không thể đứng trực tiếp sau 'remember' như dạng bổ ngữ động từ."
+      ],
+      tip: "Phân biệt nhanh: 'remember + to V' = nhớ phải làm (chưa làm); 'remember + V-ing' = nhớ đã làm (đã xảy ra rồi).",
+      grammarRule: "remember + to V (future obligation/reminder)"
+    },
+    1: {
+      explanation: "'to inform' đúng: trong câu có thì hiện tại 'We regret' mở đầu một thông báo từ chối chính thức ('that your application was not selected'). Mẫu 'regret to inform' là công thức lịch sự cố định dùng khi người viết lấy làm tiếc phải báo tin không vui ngay tại thời điểm này; ngược lại, 'regret informing' dùng để hối tiếc về một lần đã thông báo trước đó (cần bối cảnh quá khứ/đính chính rõ ràng).",
+      answerExplanation: "'to inform' đúng: trong câu có thì hiện tại 'We regret' mở đầu một thông báo từ chối chính thức ('that your application was not selected'). Mẫu 'regret to inform' là công thức lịch sự cố định dùng khi người viết lấy làm tiếc phải báo tin không vui ngay tại thời điểm này; ngược lại, 'regret informing' dùng để hối tiếc về một lần đã thông báo trước đó (cần bối cảnh quá khứ/đính chính rõ ràng).",
+      choiceExplanations: [
+        "'inform' (V0 không 'to') sai ngữ pháp vì sau 'regret' không dùng động từ nguyên mẫu trần.",
+        "'informing' (V-ing) mang nghĩa hối tiếc về hành động thông báo ĐÃ thực hiện trước đó (vd. 'We regret informing you last week in error'); ngữ cảnh thư từ chối hiện tại không có dấu hiệu quá khứ hay đính chính nào như vậy.",
+        "'to inform' đúng: công thức lịch sự 'regret to inform/announce/tell' dùng khi bắt đầu thông báo một tin không vui ở hiện tại.",
+        "'informed' (V2/V3) sai dạng động từ, không dùng trực tiếp sau 'regret'."
+      ],
+      tip: "Tách bạch rõ ngữ cảnh: 'regret + to inform/tell/announce' = lấy làm tiếc khi thông báo tin xấu lúc này; 'regret + V-ing' = hối tiếc vì việc đã làm trước đó.",
+      grammarRule: "regret + to inform (delivering bad news now)"
+    }
+  },
+  'toeic-passive-reporting-verbs': {
+    1: {
+      explanation: "'to reach' đúng: câu sử dụng cấu trúc bị động với động từ tường thuật/dự báo 'S + be + projected + to V' (= được dự kiến/dự báo sẽ đạt mức nào đó). Sau 'is projected' bắt buộc dùng động từ nguyên mẫu có 'to'.",
+      answerExplanation: "'to reach' đúng: câu sử dụng cấu trúc bị động với động từ tường thuật/dự báo 'S + be + projected + to V' (= được dự kiến/dự báo sẽ đạt mức nào đó). Sau 'is projected' bắt buộc dùng động từ nguyên mẫu có 'to'.",
+      choiceExplanations: [
+        "'reach' (V0 không 'to') sai ngữ pháp sau dạng bị động 'is projected'.",
+        "'to reach' đúng: hoàn chỉnh cấu trúc chuẩn 'be projected + to V' (= doanh thu thường niên được dự báo sẽ đạt 12 triệu USD năm nay).",
+        "'reaching' (V-ing) không dùng sau 'be projected' trong cấu trúc dự báo.",
+        "'reached' (V3/ed) không thể đi trực tiếp ngay sau một phân từ bị động 'projected' mà không có cấu trúc phù hợp."
+      ],
+      tip: "Cấu trúc bị động dự báo hay ra đề TOEIC: S + be + expected / projected / scheduled / anticipated + to V.",
+      grammarRule: "S + be + projected + to V"
+    },
+    3: {
+      explanation: "'estimated' đúng: câu dùng cấu trúc bị động với chủ ngữ giả 'It is + V3/ed + that + mệnh đề' (= Người ta ước tính rằng...). Sau 'It is' đứng trước mệnh đề 'that over 1,000 attendees will join online', cần quá khứ phân từ 'estimated'.",
+      answerExplanation: "'estimated' đúng: câu dùng cấu trúc bị động với chủ ngữ giả 'It is + V3/ed + that + mệnh đề' (= Người ta ước tính rằng...). Sau 'It is' đứng trước mệnh đề 'that over 1,000 attendees will join online', cần quá khứ phân từ 'estimated'.",
+      choiceExplanations: [
+        "'estimate' (V0) sai dạng vì sau động từ to be 'is' không dùng nguyên mẫu trần.",
+        "'estimating' (V-ing) tạo thể chủ động tiếp diễn; chủ ngữ giả 'It' không tự thực hiện hành động ước tính.",
+        "'estimated' đúng: quá khứ phân từ (V3/ed) hoàn chỉnh mẫu bị động tường thuật 'It is estimated that...'.",
+        "'estimates' (V-s) là động từ chia thì hiện tại đơn, không đứng sau 'is'."
+      ],
+      tip: "Gặp mẫu đầu câu 'It is ___ that + S + V' để nêu nhận định/dự báo chung → chọn quá khứ phân từ V3/ed (estimated, expected, reported, believed).",
+      grammarRule: "It is + V3/ed (estimated/reported/expected) + that + Clause"
+    }
+  },
+  'toeic-time-prepositions-by-until': {
+    0: {
+      explanation: "'by' đúng: động từ 'must be completed' nhấn mạnh việc hoàn tất trước hoặc chậm nhất vào ngày 15/10 (hạn chót/deadline). Tiếng Anh dùng 'by' để đánh dấu hạn cuối hoàn thành một hành động.",
+      answerExplanation: "'by' đúng: động từ 'must be completed' nhấn mạnh việc hoàn tất trước hoặc chậm nhất vào ngày 15/10 (hạn chót/deadline). Tiếng Anh dùng 'by' để đánh dấu hạn cuối hoàn thành một hành động.",
+      choiceExplanations: [
+        "'until' diễn tả trạng thái/hành động kéo dài liên tục đến một mốc thời gian (vd. 'stay open until October 15'), không dùng để đặt hạn hoàn tất việc đăng ký.",
+        "'by' đúng: giới từ chỉ hạn chót (= chậm nhất là vào ngày 15/10), khớp chuẩn với 'must be completed'.",
+        "'while' là liên từ cần theo sau bởi mệnh đề (S + V) hoặc V-ing, không đi với mốc ngày 'October 15'.",
+        "'during' đi với một danh từ chỉ khoảng thời gian/sự kiện (vd. 'during October'), không dùng trước mốc ngày cụ thể."
+      ],
+      tip: "Hành động hoàn tất tại hạn chót (complete, submit, finish) → BY; trạng thái kéo dài liên tục (stay, wait, remain) → UNTIL.",
+      grammarRule: "by + deadline date/time"
+    },
+    1: {
+      explanation: "'until' đúng: cụm động từ 'will stay closed' diễn tả một trạng thái (đóng cửa) được DUY TRÌ liên tục cho tới mốc thời gian thứ Hai tuần sau. Do đó cần giới từ 'until' (= cho đến tận khi).",
+      answerExplanation: "'until' đúng: cụm động từ 'will stay closed' diễn tả một trạng thái (đóng cửa) được DUY TRÌ liên tục cho tới mốc thời gian thứ Hai tuần sau. Do đó cần giới từ 'until' (= cho đến tận khi).",
+      choiceExplanations: [
+        "'by' dùng cho hạn chót hoàn tất một hành động (vd. 'reopen by Monday'), không nhấn mạnh việc duy trì trạng thái đóng cửa liên tục.",
+        "'until' đúng: chỉ sự tiếp diễn không gián đoạn của trạng thái 'stay closed' tới hết thời điểm thứ Hai tới.",
+        "'for' phải đi với khoảng độ dài thời gian (vd. 'for three days'), không đứng trước mốc thời điểm 'next Monday'.",
+        "'within' cũng đi với khoảng độ dài thời gian (vd. 'within a week'), không dùng trước mốc thời điểm 'next Monday'."
+      ],
+      tip: "Nhìn động từ trước mốc thời gian: 'stay/remain/last/wait' → UNTIL; 'for/within' chỉ đi với khoảng độ dài (3 days, 2 hours).",
+      grammarRule: "stay/remain + state + until + point in time"
+    }
+  },
+  'toeic-so-such-too-enough': {
+    0: {
+      explanation: "'so' đúng: ngay sau chỗ trống chỉ có tính từ 'informative' (không kèm danh từ) và phía sau có mệnh đề kết quả mở đầu bằng 'that'. Công thức đúng là 'so + tính từ/trạng từ + that + mệnh đề'.",
+      answerExplanation: "'so' đúng: ngay sau chỗ trống chỉ có tính từ 'informative' (không kèm danh từ) và phía sau có mệnh đề kết quả mở đầu bằng 'that'. Công thức đúng là 'so + tính từ/trạng từ + that + mệnh đề'.",
+      choiceExplanations: [
+        "'such' cần một cụm danh từ theo sau (vd. 'such an informative presentation that...'), không đứng trực tiếp trước tính từ đơn lẻ 'informative'.",
+        "'so' đúng: hoàn chỉnh cấu trúc chỉ kết quả 'so + informative (adj) + that everyone took notes'.",
+        "'too' đi với 'to V' ('too ... to V' mang nghĩa quá ... đến nỗi không thể), không ghép với mệnh đề 'that'.",
+        "'very' chỉ nhấn mạnh mức độ thông thường, không kết hợp với mệnh đề hệ quả 'that everyone took notes'."
+      ],
+      tip: "So sánh nhanh với 'that': so + adj/adv + that; such + (a/an) + adj + N + that.",
+      grammarRule: "so + Adjective/Adverb + that + Clause"
+    },
+    1: {
+      explanation: "'such' đúng: ngay sau chỗ trống là một cụm danh từ đầy đủ có mạo từ 'a complex issue' và phía sau là mệnh đề kết quả 'that we hired a consultant'. Công thức chuẩn là 'such + a/an + tính từ + danh từ số ít + that'.",
+      answerExplanation: "'such' đúng: ngay sau chỗ trống là một cụm danh từ đầy đủ có mạo từ 'a complex issue' và phía sau là mệnh đề kết quả 'that we hired a consultant'. Công thức chuẩn là 'such + a/an + tính từ + danh từ số ít + that'.",
+      choiceExplanations: [
+        "'so' đứng trực tiếp trước tính từ hoặc trạng từ đơn lẻ (vd. 'so complex that...'), không đứng trước cụm 'a complex issue' theo trật tự thông thường.",
+        "'such' đúng: hoàn chỉnh mẫu 'such + a complex issue (cụm danh từ) + that we hired a consultant'.",
+        "'too' đi với 'to V' để chỉ mức độ quá mức gây trở ngại, không đi với mệnh đề hệ quả 'that'.",
+        "'enough' luôn đứng SAU tính từ (vd. 'complex enough') hoặc trước danh từ không có mạo từ theo kiểu này, không đứng trước 'a complex issue'."
+      ],
+      tip: "Nhìn ngay sau chỗ trống: thấy 'a/an + adj + N' (cụm danh từ) + 'that' → chọn ngay 'such'.",
+      grammarRule: "such + a/an + Adjective + Noun + that + Clause"
+    }
+  },
+  'toeic-adjective-preposition-collocations': {
+    0: {
+      explanation: "'to' đúng: tính từ 'subject' trong cấu trúc 'be subject to + danh từ' mang nghĩa 'tùy thuộc vào / chịu ảnh hưởng bởi / có thể thay đổi theo'. Đây là cụm cố định rất quen thuộc trong lịch trình và điều khoản hợp đồng.",
+      answerExplanation: "'to' đúng: tính từ 'subject' trong cấu trúc 'be subject to + danh từ' mang nghĩa 'tùy thuộc vào / chịu ảnh hưởng bởi / có thể thay đổi theo'. Đây là cụm cố định rất quen thuộc trong lịch trình và điều khoản hợp đồng.",
+      choiceExplanations: [
+        "'for' không kết hợp với 'subject' (thường gặp trong 'responsible for' hoặc 'eligible for').",
+        "'with' không dùng sau 'be subject' (thường gặp trong 'familiar with' hoặc 'consistent with').",
+        "'to' đúng: cụm cố định 'be subject to weather conditions' (= lịch trình đi lại tùy thuộc vào thời tiết).",
+        "'of' không kết hợp với 'subject' (thường gặp trong 'capable of' hoặc 'aware of')."
+      ],
+      tip: "Nhớ cụm điều khoản hay gặp trong TOEIC: 'be subject to change / approval / weather conditions'.",
+      grammarRule: "be subject to + Noun"
+    },
+    1: {
+      explanation: "'with' đúng: để diễn tả việc ai đó quen thuộc, nắm vững kiến thức hoặc kỹ năng về một công cụ/chủ đề ('accounting software'), tiếng Anh dùng cụm cố định 'be familiar with + thứ gì'.",
+      answerExplanation: "'with' đúng: để diễn tả việc ai đó quen thuộc, nắm vững kiến thức hoặc kỹ năng về một công cụ/chủ đề ('accounting software'), tiếng Anh dùng cụm cố định 'be familiar with + thứ gì'.",
+      choiceExplanations: [
+        "'to' dùng trong cấu trúc đảo ngược chủ ngữ 'something is familiar to someone' (= cái gì đó quen thuộc đối với ai), không khớp khi chủ ngữ là người 'Applicants'.",
+        "'with' đúng: 'be familiar with + phần mềm/kỹ năng' (= ứng viên nên thành thạo phần mềm kế toán).",
+        "'for' không kết hợp với 'familiar' trong nghĩa thành thạo kỹ năng.",
+        "'at' thường đi với 'good at' hoặc 'skilled at', không đi với 'familiar'."
+      ],
+      tip: "Phân biệt chủ ngữ với 'familiar': NGƯỜI + be familiar WITH + vật/kỹ năng; VẬT + be familiar TO + người.",
+      grammarRule: "Person + be familiar with + Noun"
+    }
+  },
+  'toeic-make-keep-find-object-adj': {
+    1: {
+      explanation: "'clean' đúng: câu sử dụng cấu trúc 'keep + tân ngữ (their workstations) + tính từ' để mô tả trạng thái cần duy trì của sự vật. Do đó chỗ trống cần tính từ 'clean' (sạch sẽ), không dùng trạng từ hay danh từ.",
+      answerExplanation: "'clean' đúng: câu sử dụng cấu trúc 'keep + tân ngữ (their workstations) + tính từ' để mô tả trạng thái cần duy trì của sự vật. Do đó chỗ trống cần tính từ 'clean' (sạch sẽ), không dùng trạng từ hay danh từ.",
+      choiceExplanations: [
+        "'clean' đúng: tính từ bổ nghĩa cho tân ngữ 'their workstations' trong cấu trúc 'keep + O + Adj'.",
+        "'cleanly' là trạng từ (mang nghĩa một cách gọn gàng/dứt khoát, vd. 'cut cleanly'), không phải tính từ nên không dùng để mô tả trạng thái của bàn làm việc sau 'keep + O'.",
+        "'cleanliness' là danh từ (sự sạch sẽ), sai chức năng bổ ngữ tính chất sau 'keep their workstations'.",
+        "'cleaner of' sai ngữ pháp vì 'cleaner' là dạng so sánh hơn/danh từ người dọn dẹp và 'of' ở cuối câu không có tân ngữ."
+      ],
+      tip: "Với các động từ 'keep / make / find / leave + O + ___' chỉ trạng thái của tân ngữ → chọn tính từ (clean, quiet, open), tránh nhầm trạng từ đuôi '-ly'.",
+      grammarRule: "keep + Object + Adjective"
+    },
+    2: {
+      explanation: "'helpful' đúng: cấu trúc 'find + tân ngữ (the onboarding checklist) + (trạng từ mức độ) + tính từ' diễn tả đánh giá/cảm nhận về một vật. Trạng từ 'extremely' chỉ bổ nghĩa mức độ, nên từ loại chính cần điền là tính từ 'helpful'.",
+      answerExplanation: "'helpful' đúng: cấu trúc 'find + tân ngữ (the onboarding checklist) + (trạng từ mức độ) + tính từ' diễn tả đánh giá/cảm nhận về một vật. Trạng từ 'extremely' chỉ bổ nghĩa mức độ, nên từ loại chính cần điền là tính từ 'helpful'.",
+      choiceExplanations: [
+        "'help' là động từ hoặc danh từ, không đóng vai trò tính từ mô tả danh sách hướng dẫn sau 'found + O + extremely'.",
+        "'helpful' đúng: tính từ hoàn chỉnh cấu trúc 'find + O + Adj' (= thấy danh sách hướng dẫn cực kỳ hữu ích).",
+        "'helpfully' là trạng từ bổ nghĩa cho động từ thường, không dùng làm bổ ngữ tính chất sau 'found + tân ngữ'.",
+        "'helpfulness' là danh từ (sự hữu ích), không phù hợp ngữ pháp sau trạng từ 'extremely' trong cấu trúc 'find + O + Adj'."
+      ],
+      tip: "Trạng từ mức độ (very, extremely, quite, highly) đứng trước chỗ trống không làm đổi từ loại cần điền: 'find + O + adv + ADJ'.",
+      grammarRule: "find + Object + (Adverb) + Adjective"
+    }
+  },
+  'toeic-reduced-relative-clauses': {
+    0: {
+      explanation: "'wishing' đúng: câu đã có động từ chính chia thì là 'must sign up'. Phần đứng giữa 'Employees' và 'must sign up' là mệnh đề quan hệ rút gọn bổ nghĩa cho 'Employees'. Vì nhân viên CHỦ ĐỘNG có mong muốn tham gia ('Employees who wish...'), ta rút gọn bằng hiện tại phân từ V-ing ('wishing').",
+      answerExplanation: "'wishing' đúng: câu đã có động từ chính chia thì là 'must sign up'. Phần đứng giữa 'Employees' và 'must sign up' là mệnh đề quan hệ rút gọn bổ nghĩa cho 'Employees'. Vì nhân viên CHỦ ĐỘNG có mong muốn tham gia ('Employees who wish...'), ta rút gọn bằng hiện tại phân từ V-ing ('wishing').",
+      choiceExplanations: [
+        "'wish' (V0) là động từ nguyên mẫu/hiện tại, không thể chèn vào làm mệnh đề phụ khi không có đại từ quan hệ 'who'.",
+        "'wishes' (V-s) vừa sai số ít so với 'Employees' vừa thiếu đại từ quan hệ 'who'.",
+        "'wishing' đúng: hiện tại phân từ (V-ing) rút gọn mệnh đề quan hệ chủ động 'who wish to join the wellness program'.",
+        "'wished' (V3/ed) là rút gọn bị động (hoặc quá khứ), sai nghĩa vì nhân viên chủ động muốn tham gia chứ không 'bị muốn'."
+      ],
+      tip: "Khi câu đã có động từ chính: xác định mối quan hệ chủ động/bị động của danh từ đứng trước rồi rút gọn 'who/which + V' → V-ing (chủ động) hoặc V3/ed (bị động).",
+      grammarRule: "Noun + V-ing (active reduced relative clause)"
+    },
+    1: {
+      explanation: "'purchased' đúng: câu đã có động từ chính là 'are non-refundable'. Cụm '_____ during the clearance sale' là mệnh đề quan hệ rút gọn dạng bị động bổ nghĩa cho 'All items' (tức 'All items that were purchased during the clearance sale' → 'All items purchased during the clearance sale'). Vì hàng hóa ĐƯỢC mua (bị động), cần dùng quá khứ phân từ V3/ed.",
+      answerExplanation: "'purchased' đúng: câu đã có động từ chính là 'are non-refundable'. Cụm '_____ during the clearance sale' là mệnh đề quan hệ rút gọn dạng bị động bổ nghĩa cho 'All items' (tức 'All items that were purchased during the clearance sale' → 'All items purchased during the clearance sale'). Vì hàng hóa ĐƯỢC mua (bị động), cần dùng quá khứ phân từ V3/ed.",
+      choiceExplanations: [
+        "'purchase' (V0) không thể đứng làm động từ thứ hai chen trước 'are' khi thiếu đại từ quan hệ.",
+        "'purchasing' (V-ing) là rút gọn chủ động (= đang/tự mua), sai nghĩa vì hàng hóa không tự đi mua.",
+        "'purchased' đúng: quá khứ phân từ (V3/ed) rút gọn mệnh đề quan hệ bị động 'items that were purchased' → 'items purchased'.",
+        "'to purchase' (to-infinitive) mang nghĩa mục đích/dự định ('hàng để mua'), không diễn tả các mặt hàng đã được mua trong đợt xả kho."
+      ],
+      tip: "Muốn chọn V-ing hay V3/ed cho mệnh đề rút gọn, hãy khôi phục lại mệnh đề gốc đầy đủ ('items that were purchased' → bị động → 'purchased'), không đoán máy móc chỉ dựa vào giới từ đi sau.",
+      grammarRule: "Noun + V3/ed (reduced passive relative clause: N + that be + V3/ed)"
+    }
+  },
+  'toeic-cause-concession-prep-conj': {
+    0: {
+      explanation: "'Despite' đúng: ngay sau chỗ trống là một cụm danh từ 'the heavy traffic' (không có động từ chia thì). Xét ý nghĩa, kẹt xe nhưng vẫn đến đúng giờ là quan hệ TƯƠNG PHẢN/NHƯỢNG BỘ, vì vậy cần giới từ 'Despite'.",
+      answerExplanation: "'Despite' đúng: ngay sau chỗ trống là một cụm danh từ 'the heavy traffic' (không có động từ chia thì). Xét ý nghĩa, kẹt xe nhưng vẫn đến đúng giờ là quan hệ TƯƠNG PHẢN/NHƯỢNG BỘ, vì vậy cần giới từ 'Despite'.",
+      choiceExplanations: [
+        "'Although' là liên từ phụ thuộc chỉ tương phản nên bắt buộc phải theo sau bởi một mệnh đề đầy đủ (S + V), không đi với cụm danh từ 'the heavy traffic'.",
+        "'Even though' cũng là liên từ chỉ tương phản đòi hỏi mệnh đề S + V (vd. 'Even though the traffic was heavy').",
+        "'Despite' đúng: giới từ chỉ sự nhượng bộ (= mặc dù), đi trực tiếp trước cụm danh từ 'the heavy traffic'.",
+        "'Because' là liên từ chỉ nguyên nhân, vừa sai từ loại trước cụm danh từ (cần mệnh đề S + V) vừa ngược nghĩa tương phản của câu."
+      ],
+      tip: "Trước khi chọn từ nối, kiểm tra hai bước: (1) sau chỗ trống là cụm N hay mệnh đề S + V? (2) hai vế chỉ nguyên nhân hay tương phản?",
+      grammarRule: "Despite + Noun Phrase (concession)"
+    },
+    1: {
+      explanation: "'due to' đúng: phía sau chỗ trống là cụm danh từ 'a power outage' (không có động từ chia thì) nêu nguyên nhân cửa hàng đóng sớm. Trong ba lựa chọn chỉ nguyên nhân, chỉ 'due to' đi được trực tiếp với cụm danh từ, còn 'because' và 'since' đều đòi hỏi mệnh đề S + V.",
+      answerExplanation: "'due to' đúng: phía sau chỗ trống là cụm danh từ 'a power outage' (không có động từ chia thì) nêu nguyên nhân cửa hàng đóng sớm. Trong ba lựa chọn chỉ nguyên nhân, chỉ 'due to' đi được trực tiếp với cụm danh từ, còn 'because' và 'since' đều đòi hỏi mệnh đề S + V.",
+      choiceExplanations: [
+        "'because' là liên từ chỉ nguyên nhân nên cần một mệnh đề có S + V phía sau (muốn dùng với cụm danh từ phải thêm 'of': 'because of a power outage').",
+        "'due to' đúng: cụm giới từ chỉ nguyên nhân đi trực tiếp trước cụm danh từ 'a power outage' (= do mất điện). Trong tiếng Anh hiện đại và TOEIC, 'due to' dùng rất phổ biến tương đương 'because of'.",
+        "'since' là liên từ chỉ nguyên nhân (hoặc thời gian), bắt buộc đi với mệnh đề S + V khi chỉ lý do chứ không đứng trước cụm danh từ 'a power outage'.",
+        "'although' là liên từ chỉ sự tương phản, vừa sai cấu trúc trước cụm danh từ vừa sai logic nhân–quả của câu."
+      ],
+      tip: "Phân biệt rõ: 'due to / because of' + cụm danh từ; 'because / since' + mệnh đề đầy đủ (S + V).",
+      grammarRule: "due to / because of + Noun Phrase"
+    }
+  },
+  'toeic-who-whom-whose-which': {
+    0: {
+      explanation: "'who' đúng: danh từ tiền tố là 'The manager' (chỉ người) và ngay sau chỗ trống là động từ chia thì 'supervises'. Chỗ trống cần đại từ quan hệ làm CHỦ NGỮ thay cho danh từ chỉ người → chọn 'who'.",
+      answerExplanation: "'who' đúng: danh từ tiền tố là 'The manager' (chỉ người) và ngay sau chỗ trống là động từ chia thì 'supervises'. Chỗ trống cần đại từ quan hệ làm CHỦ NGỮ thay cho danh từ chỉ người → chọn 'who'.",
+      choiceExplanations: [
+        "'who' đúng: đại từ quan hệ chỉ người đảm nhiệm vai trò chủ ngữ cho động từ 'supervises'.",
+        "'whom' chỉ làm tân ngữ chỉ người (vd. 'whom we hired'), không đứng ngay trước động từ 'supervises' để làm chủ ngữ.",
+        "'whose' diễn tả quan hệ sở hữu và bắt buộc có danh từ đứng sau ('whose + N'), không đứng trước động từ 'supervises'.",
+        "'which' dùng thay cho vật hoặc sự việc, không dùng thay cho danh từ chỉ người 'The manager'."
+      ],
+      tip: "Mẹo chốt nhanh: Người + ___ + V (thiếu chủ ngữ) → WHO; Người + ___ + S + V (thiếu tân ngữ) → WHOM; N1 + ___ + N2 (sở hữu) → WHOSE.",
+      grammarRule: "Person + who + Verb"
+    },
+    1: {
+      explanation: "'whose' đúng: phía trước là danh từ 'The supplier' (nhà cung cấp) và ngay sau là danh từ 'prices' (mức giá của nhà cung cấp đó). Để nối hai danh từ bằng quan hệ SỞ HỮU ('giá của nhà cung cấp'), tiếng Anh dùng đại từ quan hệ sở hữu 'whose'.",
+      answerExplanation: "'whose' đúng: phía trước là danh từ 'The supplier' (nhà cung cấp) và ngay sau là danh từ 'prices' (mức giá của nhà cung cấp đó). Để nối hai danh từ bằng quan hệ SỞ HỮU ('giá của nhà cung cấp'), tiếng Anh dùng đại từ quan hệ sở hữu 'whose'.",
+      choiceExplanations: [
+        "'who' thay cho người làm chủ ngữ/tân ngữ, không diễn tả quan hệ sở hữu trước danh từ 'prices'.",
+        "'whom' thay cho người làm tân ngữ, không mang nghĩa sở hữu trước danh từ 'prices'.",
+        "'whose' đúng: đại từ quan hệ sở hữu dùng được cho cả người lẫn tổ chức/vật ('whose prices' = mức giá của nhà cung cấp đó).",
+        "'which' không mang nghĩa sở hữu khi đặt giữa 'The supplier' và danh từ 'prices'."
+      ],
+      tip: "Khi hai danh từ kẹp hai bên chỗ trống và danh từ sau thuộc về danh từ trước (supplier's prices) → chọn 'whose'.",
+      grammarRule: "Noun1 + whose + Noun2"
+    }
+  },
+  'toeic-conjunctive-adverbs-punctuation': {
+    0: {
+      explanation: "'however' đúng: chỗ trống nằm giữa dấu chấm phẩy (;) và dấu phẩy (,) nối hai mệnh đề độc lập mang nghĩa tương phản (máy in nhanh ↔ lại phải thay mực thường xuyên). Vị trí dấu câu này yêu cầu một trạng từ liên kết (conjunctive adverb) như 'however'.",
+      answerExplanation: "'however' đúng: chỗ trống nằm giữa dấu chấm phẩy (;) và dấu phẩy (,) nối hai mệnh đề độc lập mang nghĩa tương phản (máy in nhanh ↔ lại phải thay mực thường xuyên). Vị trí dấu câu này yêu cầu một trạng từ liên kết (conjunctive adverb) như 'however'.",
+      choiceExplanations: [
+        "'although' là liên từ phụ thuộc, không đứng cô lập giữa ';' và ',' để chuyển ý cho mệnh đề độc lập phía sau.",
+        "'however' đúng: trạng từ liên kết chỉ sự tương phản (= tuy nhiên), đặt chuẩn xác giữa ';' và ','.",
+        "'despite' là giới từ nhượng bộ, chỉ đứng trước cụm danh từ hoặc V-ing chứ không đứng giữa ';' và ',' trước mệnh đề.",
+        "'but' là liên từ đẳng lập (FANBOYS), dùng sau dấu phẩy (', but') chứ không đứng giữa dấu chấm phẩy và dấu phẩy ('; but,')."
+      ],
+      tip: "Nhận diện dấu câu vàng: 'S + V; _____, S + V' → chọn trạng từ liên kết (however, therefore, moreover, nevertheless).",
+      grammarRule: "S + V; however, S + V"
+    }
+  },
+  'toeic-parallel-structure': {
+    0: {
+      explanation: "'affordable' đúng: liên từ đẳng lập 'and' nối ba từ miêu tả song song cho 'The new tablet'. Hai mục đứng trước đều là tính từ ('lightweight', 'durable'), nên mục thứ ba cũng phải cùng từ loại TÍNH TỪ là 'affordable' (giá cả phải chăng).",
+      answerExplanation: "'affordable' đúng: liên từ đẳng lập 'and' nối ba từ miêu tả song song cho 'The new tablet'. Hai mục đứng trước đều là tính từ ('lightweight', 'durable'), nên mục thứ ba cũng phải cùng từ loại TÍNH TỪ là 'affordable' (giá cả phải chăng).",
+      choiceExplanations: [
+        "'afford' là động từ (đủ khả năng chi trả), phá vỡ chuỗi song song gồm các tính từ.",
+        "'affording' là dạng phân từ V-ing không đứng làm tính từ miêu tả giá cả hợp lý song song với 'lightweight, durable'.",
+        "'affordable' đúng: tính từ đuôi '-able' (= giá phải chăng), tạo chuỗi song song chuẩn 'lightweight, durable, and affordable'.",
+        "'affordably' là trạng từ đuôi '-ly', không làm bổ ngữ tính chất sau linking verb 'is' và lệch dạng với hai tính từ đứng trước."
+      ],
+      tip: "Trong danh sách 'X, Y, and ___', kiểm tra từ loại của X và Y rồi giữ nguyên cùng dạng (Adj–Adj–Adj, N–N–N, V-ing–V-ing–V-ing).",
+      grammarRule: "Adjective, Adjective, and Adjective (parallel structure)"
     }
   }
 };

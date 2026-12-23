@@ -1,12 +1,12 @@
-# GRAM-002 BATCH 1 FINALIZATION & SCOPE LOCK REPORT (Phase 2.6)
+# GRAM-002 BATCH 1 FINALIZATION & PHASE 3 IMPLEMENTATION RECORD
 
-- **Owner Approval Date:** `2026-12-23`
+- **Owner Approval Date:** `2026-12-23` (Phase 2.6 commit `27bf1b5f69b55eb4c692c75e440f49d4270e176a`, Run `51239667306` SUCCESS, Deployment `8779945448`)
 - **Repository:** `vuphuc1996/Toeic` · **Branch:** `main` *(backup branch `candidate` untouched)*
-- **Runtime Baseline SHA:** `0c05433d053c1095fddd08bc3f7b01e68091a640` (Phase 2.3 QA Run `50792884344` SUCCESS, Deployment `8725589103` SUCCESS)
-- **Documentation HEAD Prior to Phase 2.6:** `edc20729b936468e40b5c4339def646eb60b03a3` (Phase 2.5 QA Run `50796131678` SUCCESS, Deployment `8726006373` SUCCESS)
-- **Batch 1 Status:** **`OWNER_APPROVED_FOR_IMPLEMENTATION`**
-- **Implementation Status:** **`NOT_STARTED`** *(Zero runtime, data, audio, QA, or workflow files modified; Batch 1 is NOT implemented or deployed.)*
+- **Runtime Baseline Prior to Phase 3:** `0c05433d053c1095fddd08bc3f7b01e68091a640` (Phase 2.3 QA Run `50792884344` SUCCESS, Deployment `8725589103` SUCCESS)
+- **Batch 1 Status:** **`IMPLEMENTED_LOCAL_VERIFIED_NOT_PUSHED`** *(Phase 3 complete locally on all 50 locked questions; awaiting commit/push to `main` and remote CI/Pages verification.)*
+- **Implementation Status:** **`COMPLETE_LOCAL`** (`50/50` curated overrides added in `assets/js/modules/grammar-overrides.js`; `1,200/1,200` Batch 1 permutation assertions + `480/480` pilot assertions PASS; fallback `503 → 453`; `14/14` QA scripts EXIT=0)
 - **Pilot Status:** `19/20` `APPROVED` (`2026-12-21`); pilot `#4` (`parts-of-speech-ex-1`) remains `EXCLUDED_FROM_PILOT_SIGN_OFF_PENDING_STEM_REMEDIATION`.
+- **Detailed Phase 3 Reports:** `docs/reports/PHASE_3_BATCH1_IMPLEMENTATION_REPORT.md` & `.json`.
 
 ---
 
@@ -35,7 +35,7 @@
 - **Category distribution (`= 50`):** `WORD: 12`, `VERB: 14`, `MODIFIER: 10`, `CLAUSE: 8`, `SENTENCE: 4`, `TENSE: 2`
 - **CEFR distribution (`= 50`):** `B1: 24`, `B2: 26` (`0` `A2`, `0` `C1`)
 - **Readiness tier:** **`50/50`** Tier 1 (`hasRT`), **`50/50`** currently generic fallback
-- **Fallback baseline impact:** `503` current → projected **`453`** after Batch 1 implementation (`164` Tier 1 → `114` remaining Tier 1)
+- **Fallback baseline impact:** `503` baseline → **`453`** verified after Phase 3 Batch 1 implementation (`164` Tier 1 → `114` remaining Tier 1)
 - **Lesson spread (`23` unique lessons, max `3` per lesson):**
   - **`6` lessons × `3` questions = `18`:** `toeic-quantity-expressions`, `toeic-another-other-others`, `toeic-collective-and-uncountable-nouns`, `toeic-verb-collocations-business`, `toeic-verb-preposition-collocations`, `toeic-intransitive-active-verbs`.
   - **`15` lessons × `2` questions = `30`:** `toeic-causative-verbs`, `toeic-used-to-forms`, `toeic-gerund-vs-infinitive-pairs`, `toeic-passive-reporting-verbs`, `toeic-time-prepositions-by-until`, `toeic-so-such-too-enough`, `toeic-adjective-preposition-collocations`, `toeic-make-keep-find-object-adj`, `toeic-compound-adjectives-hyphen`, `toeic-reduced-relative-clauses`, `toeic-cause-concession-prep-conj`, `toeic-noun-clauses-that-whether`, `toeic-who-whom-whose-which`, `toeic-correlative-conjunctions`, `toeic-future-perfect-continuous`.

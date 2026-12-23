@@ -1,15 +1,14 @@
-# GRAM-002 BATCH ROADMAP (Remaining `503` Questions — Phase 2.6 Batch 1 Scope Locked)
+# GRAM-002 BATCH ROADMAP (Remaining `453` Questions After Phase 3 Batch 1 — Local Verified, `NOT_PUSHED`)
 
-- **Updated:** `2026-12-23` (Phase 2.6 — Owner Approval Record & Batch 1 Scope Lock)
+- **Updated:** `2026-12-23` (Phase 3 — Batch 1 Implemented & Verified Locally, `NOT_PUSHED`)
 - **Branch:** `main` (`candidate` kept as backup-only; no active development)
-- **Runtime Baseline SHA:** `0c05433d053c1095fddd08bc3f7b01e68091a640` (Phase 2.3 QA Run `50792884344` SUCCESS, Deployment `8725589103` SUCCESS)
-- **Documentation HEAD Prior to Phase 2.6:** `edc20729b936468e40b5c4339def646eb60b03a3` (Phase 2.5 QA Run `50796131678` SUCCESS, Deployment `8726006373` SUCCESS)
-- **Historical Baseline Reference:** Initial roadmap snapshot was computed at `91e324d` on `candidate`; counts below were re-verified directly at `main` `0c05433d053c1095fddd08bc3f7b01e68091a640` in Phase 2.4.
-- **Scope:** **SCOPE LOCKED — `IMPLEMENTATION_NOT_STARTED`.** Zero questions among the remaining `503` have been edited yet.
-- **Verified Live Baseline (`data/grammar/lessons.json` + `grammar-overrides.js` at `0c05433d...`):**
+- **HEAD Prior to Phase 3:** `27bf1b5f69b55eb4c692c75e440f49d4270e176a` (Phase 2.6 QA Run `51239667306` SUCCESS, Deployment `8779945448`)
+- **Runtime Baseline Prior to Phase 3:** `0c05433d053c1095fddd08bc3f7b01e68091a640` (Phase 2.3 QA Run `50792884344` SUCCESS, Deployment `8725589103` SUCCESS)
+- **Historical Baseline Reference:** Initial roadmap snapshot was computed at `91e324d` on `candidate`; counts below were re-verified directly at `main` `0c05433d...` (503 baseline) and after Phase 3 Batch 1 (`453` verified).
+- **Scope:** **Batch 1 (`50` items) COMPLETE LOCALLY (`NOT_PUSHED`); Batches 2–10 (`453` items) NOT_STARTED.**
+- **Verified Live Baseline vs Local Phase 3 State (`data/grammar/lessons.json` unchanged):**
   - **Total lessons / questions:** **`154` lessons / `667` questions**
-  - **Total remaining generic fallback questions:** **`503`** across **`135` lessons** (`0` English-only remaining after pilot; `0` empty stems; `0` duplicate stems)
-  - **Projected remaining fallback after Batch 1:** **`453`** (`503 - 50`)
+  - **Generic fallback questions:** `503` (remote baseline `27bf1b5f...`) → **`453`** verified locally after Phase 3 Batch 1 (`-50` exact)
   - **By readiness tier (`164 + 87 + 252 = 503`):**
     - **Tier 1 (`hasRT`, tip or grammarRule already present):** **`164`** (`35` lessons; **`B1: 66`, `B2: 79`, `C1: 19`** — **`0` `A2` items**)
     - **Tier 2A (`noRT_ge60`, solid base `>= 60` chars, no tip/rule):** **`87`**
@@ -24,7 +23,7 @@
 | Batch | Size | Priority | Status | Primary Tier & Mix | Categories / Focus | CEFR Mix | Key Dependency | Risk |
 | :--- | ---: | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Pre-Batch (Pilot Polish)** | `20` *(pilot)* | **P1** | **Phase 2.3 DEPLOYED · 19 APPROVED / 1 DEFERRED** | 4 wording fixes (`#1, #7, #15, #18`) + `prompt` stem fix in `test_grammar_shuffle_explanations.mjs` + JSON backfill (`#2, #3`) | Pilot `#1–#3, #5–#20` approved `2026-12-21`; `#4` deferred for stem cleanup | `A1–C1` | Completed (`0c05433d`, Run `50792884344`) | Low |
-| **Batch 1** | **50** | **P1** | **`OWNER_APPROVED_FOR_IMPLEMENTATION`** *(`NOT_STARTED`)* | Tier 1 (`hasRT`, locked `2026-12-23`; 6 replacements applied vs Phase 2.4) | `WORD` (12), `VERB` (14), `MODIFIER` (10), `CLAUSE` (8), `SENTENCE` (4), `TENSE` (2) | **`B1–B2`** (`B1: 24`, `B2: 26`) | Locked `50`-ID scope (`GRAM002_BATCH1_FINALIZATION.md`); awaiting implementation turn | Low |
+| **Batch 1** | **50** | **P1** | **`COMPLETE_LOCAL` *(`NOT_PUSHED`)* ** | Tier 1 (`hasRT`, locked `2026-12-23`; 6 replacements applied vs Phase 2.4) | `WORD` (12), `VERB` (14), `MODIFIER` (10), `CLAUSE` (8), `SENTENCE` (4), `TENSE` (2) | **`B1–B2`** (`B1: 24`, `B2: 26`) | `1,200/1,200` perms, `480/480` pilot, `503 → 453`, `14/14` QA PASS; awaiting push | Low |
 | **Batch 2** | **55** | **P1** | `PLANNED` | Tier 1 (`hasRT`, remaining high-value) | `VERB` (14), `CLAUSE` (14), `MODIFIER` (12), `SENTENCE` (8), `WORD` (5), `OTHER` (2) | `B1–B2` | Batch 1 sign-off | Low |
 | **Batch 3** | **59** | **P1** | `PLANNED` | Tier 1 (`hasRT`, remainder) | `CLAUSE` (12), `VERB` (12), `SENTENCE` (11), `MODIFIER` (10), `WORD` (6), `OTHER` (6), `TENSE` (2) | `B1–C1` | Batch 2 sign-off | Low–Med (`C1` nuances) |
 | **Batch 4** | **45** | **P2** | `PLANNED` | Tier 2A (`noRT_ge60`, solid base needing tip/rule + distractors) | `WORD` (12), `VERB` (10), `CLAUSE` (11), `MODIFIER` (5), `SENTENCE` (4), `TENSE` (3) | `A2–B2` | Editorial rule-consistency check vs lesson theory | Low–Med |
