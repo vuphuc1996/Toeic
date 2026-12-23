@@ -108,9 +108,10 @@ git push origin main
 
 ## 8. Phase 4A.1 — Semantic Quality Correction & CI Integration (`2026-12-23`)
 
-- **Baseline HEAD đã xác minh:** `34a709368e66b7eb27c5124e7632075590e15105`
+- **Baseline HEAD trước Phase 4A.1:** `34a709368e66b7eb27c5124e7632075590e15105`
+- **Owner-pushed baseline sau Phase 4A.1 (baseline của Phase 4B):** `a0e74f6ec08d8a9089157e9f5d74af0aa8e33f83`
 - **Backup branch `candidate`:** `120259d96773bca267c0f9e918e4c398a45f14ba` — **KHÔNG THAY ĐỔI**
-- **Trạng thái GitHub:** `COMMIT: NOT_COMMITTED` · `PUSH: NOT_PUSHED` · `DEPLOY: NOT_VERIFIED` (môi trường container không có `.git`, `gh` CLI hoặc GitHub token)
+- **Trạng thái GitHub:** Đã được chủ sở hữu xác nhận push lên `main` ở commit baseline `a0e74f6ec08d8a9089157e9f5d74af0aa8e33f83` (trong container không có `.git` nên không tự kiểm tra GitHub API trực tiếp)
 
 ### 8.1. Bảng KPI Phase 4A.1 (Xác minh thực tế)
 
@@ -118,8 +119,8 @@ git push origin main
 | :--- | :---: | :---: |
 | `DISTRACTOR_EXPLANATIONS_AUDITED` | **1.053 / 1.053** (`351` câu `v2` × `3` phương án sai) | PASS |
 | `SEMANTICALLY_CORRECT` (sau chỉnh sửa) | **1.053 / 1.053** (biên soạn lại thủ công toàn bộ `1.028` distractor template/regex; `1.369` `choiceExplanations` được cập nhật + `11` tinh chỉnh chính xác) | PASS |
-| `NEEDS_REWRITE` (trước → sau) | **1.028 → 0** (`452` filler ngữ cảnh + `576` template/regex; gồm `54` lỗi gán nhãn `v_ed_as_passive`, `10` `adj_like`, `38` `noun_like`) | PASS |
-| `KNOWN_FALSE_GRAMMAR_LABELS_FIXED` | **PASS** (`conditionals-q1`: `will arrive`, `arrived`, `had arrived`; `present-simple-q1`: `has opened`, `opened`, `will opening`; `reduced-relative-participial-clauses-toeic-q5`: `worked`; `toeic-part5-causative-verbs-q1`: `practiced`) | PASS |
+| `NEEDS_REWRITE` (trước → sau) | **1.028 → 0** (`452` filler ngữ cảnh + `576` template/regex; gồm **`54`** lỗi gán nhãn `v_ed_as_passive` = `2` mục nêu tên riêng [`reduced-relative-participial-clauses-toeic-q5` `'worked'`, `toeic-part5-causative-verbs-q1` `'practiced'`] + `52` mục còn lại; `10` `adj_like`; `38` `noun_like`; **đã xác minh `0` lỗi `v_ed_as_passive` còn sót lại trong Phase 4B**) | PASS |
+| `KNOWN_FALSE_GRAMMAR_LABELS_FIXED` | **PASS** (`conditionals-q1`: `will arrive`, `arrived`, `had arrived`; `present-simple-q1`: `has opened`, `opened`, `will opening`; `reduced-relative-participial-clauses-toeic-q5`: `worked`; `toeic-part5-causative-verbs-q1`: `practiced`; `0` còn sót trên toàn bộ `1.078` câu sau Phase 4B) | PASS |
 | `CHOICE_EXPLANATION_REGRESSION` | **0** (`0` boilerplate cũ, `0` rò rỉ chữ cái `A/B/C/D`, `4` giải thích Việt duy nhất/câu, `explanation === answerExplanation`) | PASS |
 | `QUESTION_SOURCE_DEFECT` | **37+ mục ghi nhận** (không sửa `stem`/`choices`/`answerIndex` trong Phase 4A.1 — liệt kê ở Mục 8.2 để chủ sở hữu xét duyệt ở Phase 4B) | RECORDED |
 | `BATCH1_PERMUTATION` | **1.200 / 1.200** (`50` câu × `24` hoán vị) | PASS |

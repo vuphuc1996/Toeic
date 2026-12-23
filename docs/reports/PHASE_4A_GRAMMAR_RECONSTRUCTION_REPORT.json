@@ -132,11 +132,12 @@
     "baselineHead": "34a709368e66b7eb27c5124e7632075590e15105",
     "candidateBranch": "120259d96773bca267c0f9e918e4c398a45f14ba",
     "candidateStatus": "UNCHANGED",
+    "ownerPushedBaselineCommit": "a0e74f6ec08d8a9089157e9f5d74af0aa8e33f83",
     "status": {
-      "COMMIT": "NOT_COMMITTED",
-      "PUSH": "NOT_PUSHED",
-      "DEPLOY": "NOT_VERIFIED",
-      "REASON": "No .git directory, gh CLI, or GitHub token is available in the container environment."
+      "COMMIT": "OWNER_REPORTED_COMMITTED",
+      "PUSH": "OWNER_REPORTED_PUSHED",
+      "BASELINE_FOR_PHASE_4B": "a0e74f6ec08d8a9089157e9f5d74af0aa8e33f83",
+      "NOTE": "Updated during Phase 4B reconciliation to match owner-supplied Phase 4B baseline commit SHA. Container has no .git/gh/token to independently verify GitHub API."
     },
     "kpis": {
       "DISTRACTOR_EXPLANATIONS_AUDITED": "1053 / 1053",
@@ -149,7 +150,7 @@
         "possibleAlternativeInBroadContext": 4,
         "syntheticOrUngrammaticalDistractorsNote": "Multiple legacy synthetic distractors documented in markdown report section 8.2; no stem/choices/answerIndex modified in Phase 4A.1."
       },
-      "KNOWN_FALSE_GRAMMAR_LABELS_FIXED": "PASS (conditionals-q1, present-simple-q1, reduced-relative-participial-clauses-toeic-q5, toeic-part5-causative-verbs-q1, plus 52 v_ed_as_passive / 10 adj_like / 38 noun_like / 452 generic contextual fillers)",
+      "KNOWN_FALSE_GRAMMAR_LABELS_FIXED": "PASS (54 total v_ed_as_passive = 2 individually named [reduced-relative-participial-clauses-toeic-q5 'worked', toeic-part5-causative-verbs-q1 'practiced'] + 52 others; plus conditionals-q1 and present-simple-q1 counted separately; plus 10 adj_like, 38 noun_like, and 452 generic contextual fillers; verified 0 residual v_ed_as_passive labels in Phase 4B)",
       "CHOICE_EXPLANATION_REGRESSION": 0,
       "BATCH1_PERMUTATION": "1200 / 1200",
       "PILOT_PERMUTATION": "480 / 480",

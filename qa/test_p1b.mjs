@@ -78,11 +78,11 @@ async function main() {
           qs: l0.questions.map(q => ({ ans: q.answerIndex, exp: q.explanation }))
         };
       });
-      assert.equal(initInfo.qCount, 5, `Expected 5 questions rendered, got ${initInfo.qCount}`);
-      assert(initInfo.headerText.includes('Bài tập nhanh (5 câu)') && initInfo.headerText.includes('Đã trả lời 0/5 câu'));
+      assert.equal(initInfo.qCount, 7, `Expected 7 questions rendered, got ${initInfo.qCount}`);
+      assert(initInfo.headerText.includes('Bài tập nhanh (7 câu)') && initInfo.headerText.includes('Đã trả lời 0/7 câu'));
       assert.equal(initInfo.okChipsBefore, 0, 'Answer style leaked before selecting choice');
       assert.equal(initInfo.expBefore, 0, 'Explanation leaked before selecting choice');
-      results['1_2_all_5_questions_no_pre_leak'] = 'PASS';
+      results['1_2_all_7_questions_no_pre_leak'] = 'PASS';
 
       // Pick RIGHT on Q1 (qi=0)
       await pg.click(`#gram-quiz [data-act=gans][data-arg="${initInfo.id}:0:${initInfo.qs[0].ans}"]`);
@@ -111,22 +111,24 @@ async function main() {
       assert(q4Check.exp.includes('D.') && q4Check.exp.includes('Đáp án đúng') && q4Check.exp.includes('trật tự'), `Q4 explanation missing or letter not remapped to D: ${q4Check.exp}`);
       results['4_wrong_feedback_and_q4_exp'] = 'PASS';
 
-      // Answer Q2, Q3, Q5 right and click Đánh dấu đã học -> score must be 4/5
+      // Answer Q2, Q3, Q5, Q6, Q7 right and click Đánh dấu đã học -> score must be 6/7
       await pg.click(`#gram-quiz [data-act=gans][data-arg="${initInfo.id}:1:${initInfo.qs[1].ans}"]`);
       await pg.click(`#gram-quiz [data-act=gans][data-arg="${initInfo.id}:2:${initInfo.qs[2].ans}"]`);
       await pg.click(`#gram-quiz [data-act=gans][data-arg="${initInfo.id}:4:${initInfo.qs[4].ans}"]`);
+      await pg.click(`#gram-quiz [data-act=gans][data-arg="${initInfo.id}:5:${initInfo.qs[5].ans}"]`);
+      await pg.click(`#gram-quiz [data-act=gans][data-arg="${initInfo.id}:6:${initInfo.qs[6].ans}"]`);
       await pg.click('[data-act=gdone]');
-      await pg.waitForSelector('.badge-warn');
+      await pg.waitForSelector('.badge-ok, .badge-warn');
       const doneCheck = await pg.evaluate(async (lid) => {
         const { ctx } = await import('./assets/js/modules/screens.js');
         return {
           score: ctx.progress?.grammarScore?.[lid],
-          badge: document.querySelector('#gres [aria-current=true] .badge-warn')?.textContent || ''
+          badge: document.querySelector('#gres [aria-current=true] .badge-ok, #gres [aria-current=true] .badge-warn')?.textContent || ''
         };
       }, initInfo.id);
-      assert.deepEqual(doneCheck.score, { correct: 4, total: 5 }, `Expected 4/5 grammarScore, got ${JSON.stringify(doneCheck)}`);
-      assert(doneCheck.badge.includes('4/5'), `Expected 4/5 badge in lesson list, got ${doneCheck.badge}`);
-      results['5_score_4_of_5_persisted'] = 'PASS';
+      assert.deepEqual(doneCheck.score, { correct: 6, total: 7 }, `Expected 6/7 grammarScore, got ${JSON.stringify(doneCheck)}`);
+      assert(doneCheck.badge.includes('6/7'), `Expected 6/7 badge in lesson list, got ${doneCheck.badge}`);
+      results['5_score_6_of_7_persisted'] = 'PASS';
 
       assert.equal(errs.length, 0, `Grammar desktop errors: ${errs.join('; ')}`);
       await ctx.close();
@@ -202,7 +204,7 @@ async function main() {
           small
         };
       }, w < 768);
-      assert.equal(geom.qCount, 5, `${w}x${h}: expected 5 questions`);
+      assert.equal(geom.qCount, 7, `${w}x${h}: expected 7 questions`);
       assert.equal(geom.ov, 0, `${w}x${h}: horizontal overflow ${geom.ov}`);
       assert(geom.dlgOv <= 1, `${w}x${h}: modal overflow ${geom.dlgOv}`);
       assert.equal(geom.small, 0, `${w}x${h}: ${geom.small} quiz chips smaller than 44px`);

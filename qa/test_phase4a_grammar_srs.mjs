@@ -168,7 +168,7 @@ async function runDataAndShuffleChecks() {
     }
   }
 
-  assert.equal(totalQ, 770, `Expected 770 questions, got ${totalQ}`);
+  assert.equal(totalQ, 1078, `Expected 1078 questions, got ${totalQ}`);
   assert.equal(replacedCount, 351, `Expected 351 replaced questions, got ${replacedCount}`);
   assert.equal(normalizedCount, 244, `Expected 244 unchanged normalized questions (+1 replaced), got ${normalizedCount}`);
   assert.equal(lessonsWithEx, 58, `Expected 58 lessons with exercises, got ${lessonsWithEx}`);
@@ -436,7 +436,7 @@ async function runPlaywrightUiTest() {
       exLeakedExp: document.querySelectorAll('#gram-exercises [data-gram-ex-exp]').length,
       ex0Ans: document.querySelector('#gram-exercises [data-gram-ex="0"] [data-act="gexans"]')?.dataset?.arg || ''
     }));
-    assert.equal(init.quizCount, 5);
+    assert.equal(init.quizCount, 7);
     assert.equal(init.exCount, 2);
     assert(init.exTitle.includes('Bài tập nền tảng (2 câu)'));
     assert.equal(init.exLeakedOk, 0);
@@ -457,7 +457,7 @@ async function runPlaywrightUiTest() {
       exHeader: document.querySelector('#gram-exercises .sm.mut')?.textContent || '',
       exExpVisible: Boolean(document.querySelector('#gram-exercises [data-gram-ex-exp="0"]'))
     }));
-    assert(afterAns.quizHeader.includes('Đã trả lời 0/5'), 'Answering exercises[] must NOT mutate #gram-quiz');
+    assert(afterAns.quizHeader.includes('Đã trả lời 0/7'), 'Answering exercises[] must NOT mutate #gram-quiz');
     assert(afterAns.exHeader.includes('Đã trả lời 1/2') && afterAns.exHeader.includes('Đúng 1/1'));
     assert.equal(afterAns.exExpVisible, true);
 
@@ -474,7 +474,7 @@ async function runPlaywrightUiTest() {
       await pg.waitForSelector('#gram-quiz [data-gram-q="0"] [disabled]');
     }
     const afterQuizAns = await pg.evaluate(() => document.querySelector('#gram-quiz .sm.mut')?.textContent || '');
-    assert(afterQuizAns.includes('Đã trả lời 1/5'), `Expected quiz 1/5 before exercise reset, got: ${afterQuizAns}`);
+    assert(afterQuizAns.includes('Đã trả lời 1/7'), `Expected quiz 1/7 before exercise reset, got: ${afterQuizAns}`);
 
     // Reset exercises[] independently
     await pg.click('#gram-exercises [data-act="gexreset"]');
@@ -484,7 +484,7 @@ async function runPlaywrightUiTest() {
       quizHeader: document.querySelector('#gram-quiz .sm.mut')?.textContent || ''
     }));
     assert(afterReset.exHeader.includes('Đã trả lời 0/2'));
-    assert(afterReset.quizHeader.includes('Đã trả lời 1/5'), 'Resetting #gram-exercises must NOT clear #gram-quiz progress');
+    assert(afterReset.quizHeader.includes('Đã trả lời 1/7'), 'Resetting #gram-exercises must NOT clear #gram-quiz progress');
     assert.equal(errs.length, 0, `Page errors: ${errs.join('; ')}`);
 
     return { quizCount: init.quizCount, exCount: init.exCount, persistence: 'PASS', resetIndependence: 'PASS', pageErrors: errs.length };

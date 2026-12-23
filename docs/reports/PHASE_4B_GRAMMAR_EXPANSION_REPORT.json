@@ -1,0 +1,2832 @@
+{
+  "phase": "4B",
+  "title": "Grammar Content Expansion (308 New Questions)",
+  "date": "2026-12-23",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "baselineHead": "a0e74f6ec08d8a9089157e9f5d74af0aa8e33f83",
+  "candidateBranch": "120259d96773bca267c0f9e918e4c398a45f14ba",
+  "candidateStatus": "UNCHANGED",
+  "status": {
+    "COMMIT": "NOT_COMMITTED",
+    "PUSH": "NOT_PUSHED",
+    "DEPLOY": "NOT_VERIFIED",
+    "REASON": "No .git directory, gh CLI, or GitHub token is available in the container environment."
+  },
+  "kpis": {
+    "LESSONS_COVERED": "154 / 154",
+    "EXISTING_QUESTIONS_PRESERVED": 770,
+    "NEW_QUESTIONS_ADDED": 308,
+    "TOTAL_QUESTIONS_AFTER": 1078,
+    "QUESTIONS_PER_LESSON": 7,
+    "NEW_CHOICE_EXPLANATIONS": 1232,
+    "PRESERVED_EXERCISES": 169,
+    "LESSONS_WITH_EXERCISES": 58,
+    "UNIQUE_IDS_TOTAL": 1247,
+    "UNIQUE_STEMS_TOTAL": 1078,
+    "NEW_ANSWER_INDEX_DISTRIBUTION": [
+      77,
+      77,
+      77,
+      77
+    ],
+    "SHUFFLE_PERMUTATION_CHECKS_NEW": 7392,
+    "SHUFFLE_PERMUTATION_CHECKS_V2": 8424,
+    "RESIDUAL_V_ED_AS_PASSIVE_LABELS": 0,
+    "DUPLICATE_STEMS_REMAINING": 0,
+    "NEAR_DUPLICATE_PAIRS_JACCARD_GE_058": 0,
+    "DATA_MANIFEST_SHA1": "88 / 88 PASS",
+    "BUILD": "PASS",
+    "LINT": "PASS (0 warnings, 0 errors)",
+    "QA_SCRIPTS_PASSED": "15 / 15 local scripts PASS (run_qa.mjs skipped to avoid overwriting transient qa/REPORT_LATEST.md & qa/screenshots/)",
+    "SRS_INTEGRATION": "PASS (1,247 unique keys; new -p4b-1/-p4b-2 persisted cleanly without mutating existing records or exercises[])",
+    "RUNTIME_JS_CHANGED": false,
+    "PROTECTED_DATA_INTEGRITY": "PASS (vocabulary, practice, readings, listening, ielts, learning-path, robot, verbs, assets/listening untouched)"
+  },
+  "hashes": {
+    "dataGrammarLessonsSha1": {
+      "before": "61c2df213fc01f1a812976f700cecef954f290d7",
+      "after": "c7beeb1a1a5b6f302cdfced36302159709430daf"
+    },
+    "dataGrammarLessonsSha256": {
+      "after": "16561e45ccb18006109f24039bb93ba15fb192365ab06568b2049fca1e6ca084"
+    },
+    "dataTreeSha256": {
+      "fileCount": 89,
+      "before": "24f03d2f571b78bf5f99cb2cd796cf251cedb5a56afc426bea592c29ecbda811",
+      "after": "50c7f358564f96e7b1ddce236d1100ae988371a86b2e2dc96fb9df4ef244096c"
+    },
+    "listeningAssetsSha256": {
+      "fileCount": 13,
+      "unchanged": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    },
+    "protectedDirectories": {
+      "data_all": {
+        "count": 89,
+        "sha256": "50c7f358564f96e7b1ddce236d1100ae988371a86b2e2dc96fb9df4ef244096c"
+      },
+      "data/grammar": {
+        "count": 1,
+        "sha256": "ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57"
+      },
+      "data/vocabulary": {
+        "count": 65,
+        "sha256": "953faa5174a61138c8082caf4372941a464a8ebd9dd18744f33db72fb8fb1820"
+      },
+      "data/practice": {
+        "count": 1,
+        "sha256": "0bf56656dfdb3d24b8ff86369758624db0c78fc2c2d8e1d0fab51cb321c38ea9"
+      },
+      "data/readings": {
+        "count": 1,
+        "sha256": "7189ef7fcc6dc7c90341c471c10a68f0e12f1b2f069f7540c77887b1da7ed7c0"
+      },
+      "data/listening": {
+        "count": 1,
+        "sha256": "8f36695afa74b8082d2c2deb0c4dee2f3ec54c347da48daecb1b848757d4089c"
+      },
+      "data/ielts": {
+        "count": 4,
+        "sha256": "f1dad3b1e1b6fea709ab81057e8e70cafa957389e8d36a517b78be99884fb41d"
+      },
+      "data/learning-path": {
+        "count": 11,
+        "sha256": "a1a24f8c21a83615a5ebce03400189dba2028f8f24cc6d5345faf4c3fc52c751"
+      },
+      "data/robot": {
+        "count": 1,
+        "sha256": "96ed76c6909d2a4a35721f7bb1d450cf0a50069920ed061eb587d4224b22ba89"
+      },
+      "data/verbs": {
+        "count": 1,
+        "sha256": "577acf27b31f28f4a5c0eea6c06919d9078ccadb1741bd118b584aa87df18090"
+      },
+      "assets/listening": {
+        "count": 13,
+        "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+      }
+    }
+  },
+  "phase4a1Reconciliation": {
+    "vEdAsPassiveTotal": 54,
+    "breakdown": "2 individually named (reduced-relative-participial-clauses-toeic-q5 'worked', toeic-part5-causative-verbs-q1 'practiced') + 52 others; conditionals-q1 and present-simple-q1 counted separately",
+    "verifiedResidualCountAcross1078Questions": 0,
+    "ownerPushedBaselineSha": "a0e74f6ec08d8a9089157e9f5d74af0aa8e33f83"
+  },
+  "polishedItemsBeforeApply": [
+    {
+      "id": "relative-clauses-p4b-1",
+      "change": "'The vendor' → 'The consultant'",
+      "reason": "Đảm bảo 'who' (chỉ người) là đáp án duy nhất đúng."
+    },
+    {
+      "id": "batch025-articles-institutional-nouns-toeic-p4b-2",
+      "change": "Làm rõ stem 'hired _____ experienced advisor...' với lựa chọn ['a','an','many','few']",
+      "reason": "Tránh mơ hồ ngữ cảnh và đảm bảo 'an' duy nhất đúng."
+    },
+    {
+      "id": "batch026-quantifiers-toeic-p4b-2",
+      "change": "Thay nhiễu 'many'/'several' → 'much'/'every'",
+      "reason": "Tránh đa đáp án để 'enough' duy nhất đúng."
+    },
+    {
+      "id": "toeic-part5-participle-adjectives-p4b-2",
+      "change": "'updated updates' → 'updated reports'",
+      "reason": "Loại bỏ lặp từ thiếu tự nhiên trong stem."
+    },
+    {
+      "id": "toeic-part5-relative-pronouns-p4b-2",
+      "change": "'The courier partner' → 'The regional manager'",
+      "reason": "Khớp hoàn toàn với cụm đại từ quan hệ chỉ người 'with whom'."
+    },
+    {
+      "id": "toeic-noun-clauses-that-whether-p4b-2",
+      "change": "Thay nhiễu 'that' → 'whose'",
+      "reason": "Tránh 'that' cũng có thể đúng trong ngữ cảnh rộng, để 'when' duy nhất đúng."
+    },
+    {
+      "id": "toeic-make-keep-find-object-adj-p4b-2",
+      "change": "Thay cụm 'far more clear' → 'far more accessible' (['access','accessibly','accessible','accessibility'])",
+      "reason": "Câu tiếng Anh tự nhiên và chuẩn TOEIC hơn."
+    },
+    {
+      "id": "toeic-such-as-including-like-p4b-1",
+      "change": "Thay nhiễu 'for example' → 'instead of'",
+      "reason": "Tránh 'for example' có thể gây tranh luận, để 'such as' duy nhất đúng."
+    },
+    {
+      "id": "toeic-comparatives-and-modifiers-p4b-1",
+      "change": "'dropped even shorter' → 'became even shorter'",
+      "reason": "Collocation tiếng Anh tự nhiên."
+    },
+    {
+      "id": "toeic-conditionals-type1-and-unless-p4b-2",
+      "change": "'your team need' → 'the client need'",
+      "reason": "Loại bỏ mơ hồ danh từ tập hợp AmE/BrE ('team')."
+    },
+    {
+      "id": "toeic-quantifiers-another-other-p4b-1",
+      "change": "Thay nhiễu 'the other' → 'each'",
+      "reason": "Đảm bảo 'other' duy nhất đúng."
+    }
+  ],
+  "testsExecuted": {
+    "npmRunBuild": "PASS",
+    "npmRunLint": "PASS (25 runtime, 18 qa, 5 core JSON, 0 warnings, 0 errors)",
+    "test_phase4b_grammar_expansion": "PASS (PHASE4B_GRAMMAR_EXPANSION_PASS; 154 lessons, 1078 total, 308 new, 1232 choiceExplanations, 7392 perm checks, 88/88 manifest SHA-1, 1247 unique SRS keys, Playwright UI persistence + reload)",
+    "test_phase4a_grammar_srs": "PASS (PHASE4A_GRAMMAR_SRS_PASS; 8424 perm checks, 88/88 manifest SHA-1, SRS idempotence, Playwright UI 7 questions + 2 exercises independence)",
+    "test_grammar_shuffle_explanations": "PASS (1078 questions, 7546 total checks, 480 pilot, 1200 batch1, 0 failures)",
+    "test_p1b": "PASS (7 questions desktop + 6/7 persisted + responsive 390/320/768)",
+    "test_quality_corrections": "PASS (1078 questions, 0 cloned, 0 dup stems, partial 1/7, 6 viewports x 9 screens)",
+    "test_srs_classification": "PASS (21/21)",
+    "test_flashcard_learning_flow": "PASS (20/20)",
+    "test_hardening_phase": "PASS (22/22)",
+    "test_data_cache_update": "PASS (6/6)",
+    "test_storage_integrity": "PASS (8/8)",
+    "test_p0": "PASS",
+    "test_p1a": "PASS",
+    "test_finalization": "PASS",
+    "test_master_task": "PASS",
+    "test_global_loading_and_interaction_lock": "PASS (5/5)"
+  },
+  "changedFiles": [
+    "data/grammar/lessons.json",
+    "data/manifest.json",
+    "package.json",
+    "qa/test_phase4b_grammar_expansion.mjs",
+    "qa/test_phase4a_grammar_srs.mjs",
+    "qa/test_p1b.mjs",
+    "qa/test_quality_corrections.mjs",
+    "qa/test_srs_classification.mjs",
+    "qa/test_flashcard_learning_flow.mjs",
+    "qa/test_hardening_phase.mjs",
+    ".github/workflows/qa.yml",
+    "docs/reports/PHASE_4A_GRAMMAR_RECONSTRUCTION_REPORT.md",
+    "docs/reports/PHASE_4A_GRAMMAR_RECONSTRUCTION_REPORT.json",
+    "docs/reports/PHASE_4B_GRAMMAR_EXPANSION_REPORT.md",
+    "docs/reports/PHASE_4B_GRAMMAR_EXPANSION_REPORT.json"
+  ],
+  "recommendedCommitMessage": "feat(grammar): add 308 lesson-aligned questions across 154 lessons",
+  "allNewQuestionIds": [
+    "sentence-svo-p4b-1",
+    "sentence-svo-p4b-2",
+    "parts-of-speech-p4b-1",
+    "parts-of-speech-p4b-2",
+    "nouns-countability-p4b-1",
+    "nouns-countability-p4b-2",
+    "subject-verb-agreement-p4b-1",
+    "subject-verb-agreement-p4b-2",
+    "present-simple-p4b-1",
+    "present-simple-p4b-2",
+    "past-simple-p4b-1",
+    "past-simple-p4b-2",
+    "future-forms-p4b-1",
+    "future-forms-p4b-2",
+    "present-perfect-p4b-1",
+    "present-perfect-p4b-2",
+    "auxiliaries-p4b-1",
+    "auxiliaries-p4b-2",
+    "modal-verbs-p4b-1",
+    "modal-verbs-p4b-2",
+    "articles-p4b-1",
+    "articles-p4b-2",
+    "prepositions-time-p4b-1",
+    "prepositions-time-p4b-2",
+    "prepositions-place-p4b-1",
+    "prepositions-place-p4b-2",
+    "passive-voice-p4b-1",
+    "passive-voice-p4b-2",
+    "gerund-infinitive-p4b-1",
+    "gerund-infinitive-p4b-2",
+    "conditionals-p4b-1",
+    "conditionals-p4b-2",
+    "relative-clauses-p4b-1",
+    "relative-clauses-p4b-2",
+    "adjective-adverb-p4b-1",
+    "adjective-adverb-p4b-2",
+    "conjunctions-p4b-1",
+    "conjunctions-p4b-2",
+    "comparatives-p4b-1",
+    "comparatives-p4b-2",
+    "question-forms-p4b-1",
+    "question-forms-p4b-2",
+    "parallel-structure-toeic-p4b-1",
+    "parallel-structure-toeic-p4b-2",
+    "participial-adjectives-toeic-p4b-1",
+    "participial-adjectives-toeic-p4b-2",
+    "verb-patterns-toeic-p4b-1",
+    "verb-patterns-toeic-p4b-2",
+    "relative-clause-reference-toeic-p4b-1",
+    "relative-clause-reference-toeic-p4b-2",
+    "determiners-quantifiers-toeic-p4b-1",
+    "determiners-quantifiers-toeic-p4b-2",
+    "advanced-subject-verb-agreement-toeic-p4b-1",
+    "advanced-subject-verb-agreement-toeic-p4b-2",
+    "dependent-prepositions-business-toeic-p4b-1",
+    "dependent-prepositions-business-toeic-p4b-2",
+    "pronouns-reference-agreement-toeic-p4b-1",
+    "pronouns-reference-agreement-toeic-p4b-2",
+    "perfect-tense-sequence-toeic-p4b-1",
+    "perfect-tense-sequence-toeic-p4b-2",
+    "reduced-relative-participial-clauses-toeic-p4b-1",
+    "reduced-relative-participial-clauses-toeic-p4b-2",
+    "transition-connectors-part6-toeic-p4b-1",
+    "transition-connectors-part6-toeic-p4b-2",
+    "text-cohesion-part6-toeic-p4b-1",
+    "text-cohesion-part6-toeic-p4b-2",
+    "conditional-forms-business-toeic-p4b-1",
+    "conditional-forms-business-toeic-p4b-2",
+    "reported-speech-workplace-toeic-p4b-1",
+    "reported-speech-workplace-toeic-p4b-2",
+    "comparatives-business-reporting-toeic-p4b-1",
+    "comparatives-business-reporting-toeic-p4b-2",
+    "countability-quantifiers-toeic-p4b-1",
+    "countability-quantifiers-toeic-p4b-2",
+    "gerund-infinitive-business-verbs-toeic-p4b-1",
+    "gerund-infinitive-business-verbs-toeic-p4b-2",
+    "passive-reporting-process-toeic-p4b-1",
+    "passive-reporting-process-toeic-p4b-2",
+    "relative-clauses-reference-toeic-p4b-1",
+    "relative-clauses-reference-toeic-p4b-2",
+    "prepositions-time-deadlines-toeic-p4b-1",
+    "prepositions-time-deadlines-toeic-p4b-2",
+    "batch025-parallel-structure-toeic-p4b-1",
+    "batch025-parallel-structure-toeic-p4b-2",
+    "batch025-inversion-negative-adverbials-toeic-p4b-1",
+    "batch025-inversion-negative-adverbials-toeic-p4b-2",
+    "batch025-subjunctive-recommendation-toeic-p4b-1",
+    "batch025-subjunctive-recommendation-toeic-p4b-2",
+    "batch025-causative-have-get-toeic-p4b-1",
+    "batch025-causative-have-get-toeic-p4b-2",
+    "batch025-noun-clause-connectors-toeic-p4b-1",
+    "batch025-noun-clause-connectors-toeic-p4b-2",
+    "batch025-reduced-adverbial-clauses-toeic-p4b-1",
+    "batch025-reduced-adverbial-clauses-toeic-p4b-2",
+    "batch025-articles-institutional-nouns-toeic-p4b-1",
+    "batch025-articles-institutional-nouns-toeic-p4b-2",
+    "batch025-concessive-contrast-connectors-toeic-p4b-1",
+    "batch025-concessive-contrast-connectors-toeic-p4b-2",
+    "batch025-verb-complement-meaning-toeic-p4b-1",
+    "batch025-verb-complement-meaning-toeic-p4b-2",
+    "batch026-conditionals-toeic-p4b-1",
+    "batch026-conditionals-toeic-p4b-2",
+    "batch026-passive-operations-toeic-p4b-1",
+    "batch026-passive-operations-toeic-p4b-2",
+    "batch026-relative-clauses-toeic-p4b-1",
+    "batch026-relative-clauses-toeic-p4b-2",
+    "batch026-modals-policy-toeic-p4b-1",
+    "batch026-modals-policy-toeic-p4b-2",
+    "batch026-comparatives-toeic-p4b-1",
+    "batch026-comparatives-toeic-p4b-2",
+    "batch026-contrast-connectors-toeic-p4b-1",
+    "batch026-contrast-connectors-toeic-p4b-2",
+    "batch026-quantifiers-toeic-p4b-1",
+    "batch026-quantifiers-toeic-p4b-2",
+    "batch026-reported-speech-toeic-p4b-1",
+    "batch026-reported-speech-toeic-p4b-2",
+    "toeic-part5-noun-suffixes-p4b-1",
+    "toeic-part5-noun-suffixes-p4b-2",
+    "toeic-part5-adjective-suffixes-p4b-1",
+    "toeic-part5-adjective-suffixes-p4b-2",
+    "toeic-part5-adverb-placement-p4b-1",
+    "toeic-part5-adverb-placement-p4b-2",
+    "toeic-part5-correlative-conjunctions-p4b-1",
+    "toeic-part5-correlative-conjunctions-p4b-2",
+    "toeic-part5-preposition-vs-conjunction-p4b-1",
+    "toeic-part5-preposition-vs-conjunction-p4b-2",
+    "toeic-part5-participle-adjectives-p4b-1",
+    "toeic-part5-participle-adjectives-p4b-2",
+    "toeic-part5-causative-verbs-p4b-1",
+    "toeic-part5-causative-verbs-p4b-2",
+    "toeic-part5-subjunctive-mood-p4b-1",
+    "toeic-part5-subjunctive-mood-p4b-2",
+    "toeic-part5-inversion-conditionals-p4b-1",
+    "toeic-part5-inversion-conditionals-p4b-2",
+    "toeic-part5-relative-pronouns-p4b-1",
+    "toeic-part5-relative-pronouns-p4b-2",
+    "toeic-part5-subject-verb-agreement-complex-p4b-1",
+    "toeic-part5-subject-verb-agreement-complex-p4b-2",
+    "toeic-part5-time-tense-markers-p4b-1",
+    "toeic-part5-time-tense-markers-p4b-2",
+    "toeic-subjunctive-mood-p4b-1",
+    "toeic-subjunctive-mood-p4b-2",
+    "toeic-negative-inversion-p4b-1",
+    "toeic-negative-inversion-p4b-2",
+    "toeic-causative-verbs-p4b-1",
+    "toeic-causative-verbs-p4b-2",
+    "toeic-reduced-relative-clauses-p4b-1",
+    "toeic-reduced-relative-clauses-p4b-2",
+    "toeic-correlative-conjunctions-p4b-1",
+    "toeic-correlative-conjunctions-p4b-2",
+    "toeic-quantity-expressions-p4b-1",
+    "toeic-quantity-expressions-p4b-2",
+    "toeic-time-prepositions-by-until-p4b-1",
+    "toeic-time-prepositions-by-until-p4b-2",
+    "toeic-cause-concession-prep-conj-p4b-1",
+    "toeic-cause-concession-prep-conj-p4b-2",
+    "toeic-another-other-others-p4b-1",
+    "toeic-another-other-others-p4b-2",
+    "toeic-used-to-forms-p4b-1",
+    "toeic-used-to-forms-p4b-2",
+    "toeic-so-such-too-enough-p4b-1",
+    "toeic-so-such-too-enough-p4b-2",
+    "toeic-future-perfect-continuous-p4b-1",
+    "toeic-future-perfect-continuous-p4b-2",
+    "toeic-participial-clauses-p4b-1",
+    "toeic-participial-clauses-p4b-2",
+    "toeic-cleft-emphasis-p4b-1",
+    "toeic-cleft-emphasis-p4b-2",
+    "toeic-adjective-preposition-collocations-p4b-1",
+    "toeic-adjective-preposition-collocations-p4b-2",
+    "toeic-verb-preposition-collocations-p4b-1",
+    "toeic-verb-preposition-collocations-p4b-2",
+    "toeic-noun-clauses-that-whether-p4b-1",
+    "toeic-noun-clauses-that-whether-p4b-2",
+    "toeic-compound-prepositions-phrases-p4b-1",
+    "toeic-compound-prepositions-phrases-p4b-2",
+    "toeic-comparison-modifiers-p4b-1",
+    "toeic-comparison-modifiers-p4b-2",
+    "toeic-demonstrative-pronouns-comparison-p4b-1",
+    "toeic-demonstrative-pronouns-comparison-p4b-2",
+    "toeic-intransitive-active-verbs-p4b-1",
+    "toeic-intransitive-active-verbs-p4b-2",
+    "toeic-conjunctive-adverbs-punctuation-p4b-1",
+    "toeic-conjunctive-adverbs-punctuation-p4b-2",
+    "toeic-make-keep-find-object-adj-p4b-1",
+    "toeic-make-keep-find-object-adj-p4b-2",
+    "toeic-collective-and-uncountable-nouns-p4b-1",
+    "toeic-collective-and-uncountable-nouns-p4b-2",
+    "toeic-preposition-vs-conjunction-time-p4b-1",
+    "toeic-preposition-vs-conjunction-time-p4b-2",
+    "toeic-gerund-vs-infinitive-pairs-p4b-1",
+    "toeic-gerund-vs-infinitive-pairs-p4b-2",
+    "toeic-parallel-structure-p4b-1",
+    "toeic-parallel-structure-p4b-2",
+    "toeic-passive-modal-perfect-p4b-1",
+    "toeic-passive-modal-perfect-p4b-2",
+    "toeic-compound-adjectives-hyphen-p4b-1",
+    "toeic-compound-adjectives-hyphen-p4b-2",
+    "toeic-such-as-including-like-p4b-1",
+    "toeic-such-as-including-like-p4b-2",
+    "toeic-even-still-yet-already-p4b-1",
+    "toeic-even-still-yet-already-p4b-2",
+    "toeic-verb-collocations-business-p4b-1",
+    "toeic-verb-collocations-business-p4b-2",
+    "toeic-who-whom-whose-which-p4b-1",
+    "toeic-who-whom-whose-which-p4b-2",
+    "toeic-passive-reporting-verbs-p4b-1",
+    "toeic-passive-reporting-verbs-p4b-2",
+    "toeic-despite-although-whereas-p4b-1",
+    "toeic-despite-although-whereas-p4b-2",
+    "toeic-inversion-negative-adverbs-p4b-1",
+    "toeic-inversion-negative-adverbs-p4b-2",
+    "toeic-subjunctive-demand-suggest-p4b-1",
+    "toeic-subjunctive-demand-suggest-p4b-2",
+    "toeic-participle-clauses-dangling-p4b-1",
+    "toeic-participle-clauses-dangling-p4b-2",
+    "toeic-comparative-parallel-the-more-p4b-1",
+    "toeic-comparative-parallel-the-more-p4b-2",
+    "toeic-compound-prepositions-owing-to-p4b-1",
+    "toeic-compound-prepositions-owing-to-p4b-2",
+    "toeic-causative-have-get-make-let-p4b-1",
+    "toeic-causative-have-get-make-let-p4b-2",
+    "toeic-pronouns-reflexive-indefinite-p4b-1",
+    "toeic-pronouns-reflexive-indefinite-p4b-2",
+    "toeic-cleft-sentences-emphasis-p4b-1",
+    "toeic-cleft-sentences-emphasis-p4b-2",
+    "toeic-correlative-conjunctions-agreement-p4b-1",
+    "toeic-correlative-conjunctions-agreement-p4b-2",
+    "toeic-make-used-to-vs-be-used-to-p4b-1",
+    "toeic-make-used-to-vs-be-used-to-p4b-2",
+    "toeic-conditional-inversions-types-123-p4b-1",
+    "toeic-conditional-inversions-types-123-p4b-2",
+    "toeic-parallel-structure-precision-p4b-1",
+    "toeic-parallel-structure-precision-p4b-2",
+    "toeic-purpose-result-clauses-p4b-1",
+    "toeic-purpose-result-clauses-p4b-2",
+    "toeic-advanced-prepositions-space-time-p4b-1",
+    "toeic-advanced-prepositions-space-time-p4b-2",
+    "toeic-compound-nouns-adjectives-p4b-1",
+    "toeic-compound-nouns-adjectives-p4b-2",
+    "toeic-linking-verbs-and-preparatory-it-p4b-1",
+    "toeic-linking-verbs-and-preparatory-it-p4b-2",
+    "toeic-non-defining-relative-prep-whom-which-p4b-1",
+    "toeic-non-defining-relative-prep-whom-which-p4b-2",
+    "toeic-sv-agreement-fractions-number-of-p4b-1",
+    "toeic-sv-agreement-fractions-number-of-p4b-2",
+    "toeic-emphatic-do-and-so-neither-agreement-p4b-1",
+    "toeic-emphatic-do-and-so-neither-agreement-p4b-2",
+    "toeic-confusing-word-pairs-mastery-p4b-1",
+    "toeic-confusing-word-pairs-mastery-p4b-2",
+    "toeic-past-modals-deduction-regret-p4b-1",
+    "toeic-past-modals-deduction-regret-p4b-2",
+    "toeic-concession-no-matter-however-p4b-1",
+    "toeic-concession-no-matter-however-p4b-2",
+    "toeic-gerund-vs-infinitive-meaning-p4b-1",
+    "toeic-gerund-vs-infinitive-meaning-p4b-2",
+    "toeic-wish-would-rather-it-is-time-p4b-1",
+    "toeic-wish-would-rather-it-is-time-p4b-2",
+    "toeic-essential-phrasal-verbs-business-p4b-1",
+    "toeic-essential-phrasal-verbs-business-p4b-2",
+    "toeic-adverbs-position-and-degree-p4b-1",
+    "toeic-adverbs-position-and-degree-p4b-2",
+    "toeic-too-and-enough-structures-p4b-1",
+    "toeic-too-and-enough-structures-p4b-2",
+    "toeic-equal-comparison-and-multiples-p4b-1",
+    "toeic-equal-comparison-and-multiples-p4b-2",
+    "toeic-with-absolute-phrase-p4b-1",
+    "toeic-with-absolute-phrase-p4b-2",
+    "toeic-mixed-conditionals-real-unreal-p4b-1",
+    "toeic-mixed-conditionals-real-unreal-p4b-2",
+    "toeic-uncountable-business-nouns-p4b-1",
+    "toeic-uncountable-business-nouns-p4b-2",
+    "toeic-quantifiers-few-little-most-almost-p4b-1",
+    "toeic-quantifiers-few-little-most-almost-p4b-2",
+    "toeic-active-vs-passive-participles-feelings-p4b-1",
+    "toeic-active-vs-passive-participles-feelings-p4b-2",
+    "toeic-perfect-participle-having-v3-p4b-1",
+    "toeic-perfect-participle-having-v3-p4b-2",
+    "toeic-modal-verbs-advice-necessity-p4b-1",
+    "toeic-modal-verbs-advice-necessity-p4b-2",
+    "toeic-indirect-questions-embedded-p4b-1",
+    "toeic-indirect-questions-embedded-p4b-2",
+    "toeic-prepositions-of-time-by-until-within-p4b-1",
+    "toeic-prepositions-of-time-by-until-within-p4b-2",
+    "toeic-noun-modifiers-vs-adjectives-p4b-1",
+    "toeic-noun-modifiers-vs-adjectives-p4b-2",
+    "toeic-collective-and-paired-nouns-p4b-1",
+    "toeic-collective-and-paired-nouns-p4b-2",
+    "toeic-word-form-suffixes-550-p4b-1",
+    "toeic-word-form-suffixes-550-p4b-2",
+    "toeic-prep-time-by-until-within-p4b-1",
+    "toeic-prep-time-by-until-within-p4b-2",
+    "toeic-conjunction-vs-preposition-550-p4b-1",
+    "toeic-conjunction-vs-preposition-550-p4b-2",
+    "toeic-sv-agreement-traps-p4b-1",
+    "toeic-sv-agreement-traps-p4b-2",
+    "toeic-pronouns-reflexive-possessive-p4b-1",
+    "toeic-pronouns-reflexive-possessive-p4b-2",
+    "toeic-tenses-present-perfect-vs-past-p4b-1",
+    "toeic-tenses-present-perfect-vs-past-p4b-2",
+    "toeic-passive-voice-in-business-p4b-1",
+    "toeic-passive-voice-in-business-p4b-2",
+    "toeic-comparatives-and-modifiers-p4b-1",
+    "toeic-comparatives-and-modifiers-p4b-2",
+    "toeic-conditionals-type1-and-unless-p4b-1",
+    "toeic-conditionals-type1-and-unless-p4b-2",
+    "toeic-quantifiers-another-other-p4b-1",
+    "toeic-quantifiers-another-other-p4b-2"
+  ],
+  "lessons": [
+    {
+      "index": 1,
+      "id": "sentence-svo",
+      "title": "Cấu trúc câu cơ bản: S + V + O",
+      "level": "A1–A2",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "sentence-svo-p4b-1",
+        "sentence-svo-p4b-2"
+      ]
+    },
+    {
+      "index": 2,
+      "id": "parts-of-speech",
+      "title": "Các loại từ: Noun, Verb, Adjective, Adverb",
+      "level": "A1–B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "parts-of-speech-p4b-1",
+        "parts-of-speech-p4b-2"
+      ]
+    },
+    {
+      "index": 3,
+      "id": "nouns-countability",
+      "title": "Danh từ đếm được và không đếm được",
+      "level": "A2–B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "nouns-countability-p4b-1",
+        "nouns-countability-p4b-2"
+      ]
+    },
+    {
+      "index": 4,
+      "id": "subject-verb-agreement",
+      "title": "Sự hòa hợp chủ ngữ – động từ",
+      "level": "A2–B1",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "subject-verb-agreement-p4b-1",
+        "subject-verb-agreement-p4b-2"
+      ]
+    },
+    {
+      "index": 5,
+      "id": "present-simple",
+      "title": "Thì hiện tại đơn (Present Simple)",
+      "level": "A1–A2",
+      "category": "TENSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "present-simple-p4b-1",
+        "present-simple-p4b-2"
+      ]
+    },
+    {
+      "index": 6,
+      "id": "past-simple",
+      "title": "Thì quá khứ đơn (Past Simple)",
+      "level": "A2–B1",
+      "category": "TENSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "past-simple-p4b-1",
+        "past-simple-p4b-2"
+      ]
+    },
+    {
+      "index": 7,
+      "id": "future-forms",
+      "title": "Diễn tả tương lai: will và be going to",
+      "level": "A2–B1",
+      "category": "TENSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "future-forms-p4b-1",
+        "future-forms-p4b-2"
+      ]
+    },
+    {
+      "index": 8,
+      "id": "present-perfect",
+      "title": "Thì hiện tại hoàn thành (Present Perfect)",
+      "level": "B1–B2",
+      "category": "TENSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "present-perfect-p4b-1",
+        "present-perfect-p4b-2"
+      ]
+    },
+    {
+      "index": 9,
+      "id": "auxiliaries",
+      "title": "Trợ động từ be, do, have",
+      "level": "A2–B1",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "auxiliaries-p4b-1",
+        "auxiliaries-p4b-2"
+      ]
+    },
+    {
+      "index": 10,
+      "id": "modal-verbs",
+      "title": "Động từ khuyết thiếu (Modal Verbs)",
+      "level": "B1–B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "modal-verbs-p4b-1",
+        "modal-verbs-p4b-2"
+      ]
+    },
+    {
+      "index": 11,
+      "id": "articles",
+      "title": "Mạo từ a, an, the và không dùng mạo từ",
+      "level": "A2–B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "articles-p4b-1",
+        "articles-p4b-2"
+      ]
+    },
+    {
+      "index": 12,
+      "id": "prepositions-time",
+      "title": "Giới từ thời gian: at, on, in",
+      "level": "A2–B1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "prepositions-time-p4b-1",
+        "prepositions-time-p4b-2"
+      ]
+    },
+    {
+      "index": 13,
+      "id": "prepositions-place",
+      "title": "Giới từ địa điểm: at, on, in",
+      "level": "A2–B1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "prepositions-place-p4b-1",
+        "prepositions-place-p4b-2"
+      ]
+    },
+    {
+      "index": 14,
+      "id": "passive-voice",
+      "title": "Câu bị động (Passive Voice)",
+      "level": "B1–B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "passive-voice-p4b-1",
+        "passive-voice-p4b-2"
+      ]
+    },
+    {
+      "index": 15,
+      "id": "gerund-infinitive",
+      "title": "Gerund và Infinitive: V-ing / to V",
+      "level": "B1–B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "gerund-infinitive-p4b-1",
+        "gerund-infinitive-p4b-2"
+      ]
+    },
+    {
+      "index": 16,
+      "id": "conditionals",
+      "title": "Câu điều kiện loại 0 và loại 1",
+      "level": "B1–B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "conditionals-p4b-1",
+        "conditionals-p4b-2"
+      ]
+    },
+    {
+      "index": 17,
+      "id": "relative-clauses",
+      "title": "Mệnh đề quan hệ: who, which, that, whose",
+      "level": "B1–B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "relative-clauses-p4b-1",
+        "relative-clauses-p4b-2"
+      ]
+    },
+    {
+      "index": 18,
+      "id": "adjective-adverb",
+      "title": "Phân biệt tính từ và trạng từ",
+      "level": "B1–B2",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "adjective-adverb-p4b-1",
+        "adjective-adverb-p4b-2"
+      ]
+    },
+    {
+      "index": 19,
+      "id": "conjunctions",
+      "title": "Liên từ: because, although, while, therefore",
+      "level": "B1–B2",
+      "category": "OTHER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "conjunctions-p4b-1",
+        "conjunctions-p4b-2"
+      ]
+    },
+    {
+      "index": 20,
+      "id": "comparatives",
+      "title": "So sánh hơn và so sánh nhất",
+      "level": "A2–B1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "comparatives-p4b-1",
+        "comparatives-p4b-2"
+      ]
+    },
+    {
+      "index": 21,
+      "id": "question-forms",
+      "title": "Câu hỏi Yes/No và Wh-questions",
+      "level": "A2–B1",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 2,
+      "newIds": [
+        "question-forms-p4b-1",
+        "question-forms-p4b-2"
+      ]
+    },
+    {
+      "index": 22,
+      "id": "parallel-structure-toeic",
+      "title": "Cấu trúc song song trong danh sách và liên từ",
+      "level": "B1–B2",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "parallel-structure-toeic-p4b-1",
+        "parallel-structure-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 23,
+      "id": "participial-adjectives-toeic",
+      "title": "Phân từ làm tính từ: -ed và -ing",
+      "level": "B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "participial-adjectives-toeic-p4b-1",
+        "participial-adjectives-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 24,
+      "id": "verb-patterns-toeic",
+      "title": "Mẫu động từ thường gặp trong TOEIC",
+      "level": "B1–B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "verb-patterns-toeic-p4b-1",
+        "verb-patterns-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 25,
+      "id": "relative-clause-reference-toeic",
+      "title": "Mệnh đề quan hệ và đại từ tham chiếu",
+      "level": "B1–B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "relative-clause-reference-toeic-p4b-1",
+        "relative-clause-reference-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 26,
+      "id": "determiners-quantifiers-toeic",
+      "title": "Từ hạn định và lượng từ trong TOEIC",
+      "level": "B1–B2",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "determiners-quantifiers-toeic-p4b-1",
+        "determiners-quantifiers-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 27,
+      "id": "advanced-subject-verb-agreement-toeic",
+      "title": "Hòa hợp chủ ngữ – động từ nâng cao",
+      "level": "B1–B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "advanced-subject-verb-agreement-toeic-p4b-1",
+        "advanced-subject-verb-agreement-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 28,
+      "id": "dependent-prepositions-business-toeic",
+      "title": "Giới từ đi kèm động từ, tính từ và danh từ",
+      "level": "B1–B2",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "dependent-prepositions-business-toeic-p4b-1",
+        "dependent-prepositions-business-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 29,
+      "id": "pronouns-reference-agreement-toeic",
+      "title": "Đại từ và sự quy chiếu trong văn bản công việc",
+      "level": "B1–B2",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "pronouns-reference-agreement-toeic-p4b-1",
+        "pronouns-reference-agreement-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 30,
+      "id": "perfect-tense-sequence-toeic",
+      "title": "Thì hoàn thành và trình tự thời gian",
+      "level": "B1–B2",
+      "category": "TENSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "perfect-tense-sequence-toeic-p4b-1",
+        "perfect-tense-sequence-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 31,
+      "id": "reduced-relative-participial-clauses-toeic",
+      "title": "Mệnh đề quan hệ rút gọn và phân từ",
+      "level": "B1–B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "reduced-relative-participial-clauses-toeic-p4b-1",
+        "reduced-relative-participial-clauses-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 32,
+      "id": "transition-connectors-part6-toeic",
+      "title": "Từ nối và trạng từ chuyển ý trong văn bản",
+      "level": "B1–B2",
+      "category": "OTHER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "transition-connectors-part6-toeic-p4b-1",
+        "transition-connectors-part6-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 33,
+      "id": "text-cohesion-part6-toeic",
+      "title": "Liên kết ý và quy chiếu trong TOEIC Part 6",
+      "level": "B1–B2",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "text-cohesion-part6-toeic-p4b-1",
+        "text-cohesion-part6-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 34,
+      "id": "conditional-forms-business-toeic",
+      "title": "Câu điều kiện trong tình huống công việc",
+      "level": "B1–B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "conditional-forms-business-toeic-p4b-1",
+        "conditional-forms-business-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 35,
+      "id": "reported-speech-workplace-toeic",
+      "title": "Câu tường thuật trong email và thông báo",
+      "level": "B1–B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "reported-speech-workplace-toeic-p4b-1",
+        "reported-speech-workplace-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 36,
+      "id": "comparatives-business-reporting-toeic",
+      "title": "So sánh hơn, nhất và cấu trúc so sánh kép",
+      "level": "A2–B2",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "comparatives-business-reporting-toeic-p4b-1",
+        "comparatives-business-reporting-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 37,
+      "id": "countability-quantifiers-toeic",
+      "title": "Danh từ đếm được, không đếm được và lượng từ",
+      "level": "A2–B2",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "countability-quantifiers-toeic-p4b-1",
+        "countability-quantifiers-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 38,
+      "id": "gerund-infinitive-business-verbs-toeic",
+      "title": "Gerund và infinitive sau động từ công việc",
+      "level": "B1–B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "gerund-infinitive-business-verbs-toeic-p4b-1",
+        "gerund-infinitive-business-verbs-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 39,
+      "id": "passive-reporting-process-toeic",
+      "title": "Câu bị động trong báo cáo và quy trình",
+      "level": "B1–B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "passive-reporting-process-toeic-p4b-1",
+        "passive-reporting-process-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 40,
+      "id": "relative-clauses-reference-toeic",
+      "title": "Mệnh đề quan hệ và cách rút gọn",
+      "level": "B1–B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "relative-clauses-reference-toeic-p4b-1",
+        "relative-clauses-reference-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 41,
+      "id": "prepositions-time-deadlines-toeic",
+      "title": "Giới từ thời gian, hạn chót và lịch trình",
+      "level": "A2–B2",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "prepositions-time-deadlines-toeic-p4b-1",
+        "prepositions-time-deadlines-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 42,
+      "id": "batch025-parallel-structure-toeic",
+      "title": "Cấu trúc song song trong danh sách và phép so sánh",
+      "level": "B1–B2",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "batch025-parallel-structure-toeic-p4b-1",
+        "batch025-parallel-structure-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 43,
+      "id": "batch025-inversion-negative-adverbials-toeic",
+      "title": "Đảo ngữ với trạng từ phủ định",
+      "level": "B2",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "batch025-inversion-negative-adverbials-toeic-p4b-1",
+        "batch025-inversion-negative-adverbials-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 44,
+      "id": "batch025-subjunctive-recommendation-toeic",
+      "title": "Giả định thức sau động từ đề xuất",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "batch025-subjunctive-recommendation-toeic-p4b-1",
+        "batch025-subjunctive-recommendation-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 45,
+      "id": "batch025-causative-have-get-toeic",
+      "title": "Cấu trúc nhờ/thuê người khác thực hiện",
+      "level": "B1–B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "batch025-causative-have-get-toeic-p4b-1",
+        "batch025-causative-have-get-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 46,
+      "id": "batch025-noun-clause-connectors-toeic",
+      "title": "Mệnh đề danh từ và từ nối",
+      "level": "B1–B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "batch025-noun-clause-connectors-toeic-p4b-1",
+        "batch025-noun-clause-connectors-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 47,
+      "id": "batch025-reduced-adverbial-clauses-toeic",
+      "title": "Rút gọn mệnh đề trạng ngữ",
+      "level": "B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "batch025-reduced-adverbial-clauses-toeic-p4b-1",
+        "batch025-reduced-adverbial-clauses-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 48,
+      "id": "batch025-articles-institutional-nouns-toeic",
+      "title": "Mạo từ với danh từ tổ chức và địa điểm",
+      "level": "B1–B2",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "batch025-articles-institutional-nouns-toeic-p4b-1",
+        "batch025-articles-institutional-nouns-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 49,
+      "id": "batch025-concessive-contrast-connectors-toeic",
+      "title": "Liên từ nhượng bộ và tương phản nâng cao",
+      "level": "B1–B2",
+      "category": "OTHER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "batch025-concessive-contrast-connectors-toeic-p4b-1",
+        "batch025-concessive-contrast-connectors-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 50,
+      "id": "batch025-verb-complement-meaning-toeic",
+      "title": "Động từ thay đổi nghĩa theo V-ing và to-infinitive",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 3,
+      "newIds": [
+        "batch025-verb-complement-meaning-toeic-p4b-1",
+        "batch025-verb-complement-meaning-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 51,
+      "id": "batch026-conditionals-toeic",
+      "title": "Điều kiện thực tế và unless trong thông báo công việc",
+      "level": "B1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "batch026-conditionals-toeic-p4b-1",
+        "batch026-conditionals-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 52,
+      "id": "batch026-passive-operations-toeic",
+      "title": "Câu bị động trong quy trình và thông báo",
+      "level": "B1",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "batch026-passive-operations-toeic-p4b-1",
+        "batch026-passive-operations-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 53,
+      "id": "batch026-relative-clauses-toeic",
+      "title": "Mệnh đề quan hệ trong mô tả nhân sự và dịch vụ",
+      "level": "B1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "batch026-relative-clauses-toeic-p4b-1",
+        "batch026-relative-clauses-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 54,
+      "id": "batch026-modals-policy-toeic",
+      "title": "Modal verbs trong quy định và yêu cầu",
+      "level": "B1",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "batch026-modals-policy-toeic-p4b-1",
+        "batch026-modals-policy-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 55,
+      "id": "batch026-comparatives-toeic",
+      "title": "So sánh trong báo cáo và lựa chọn nhà cung cấp",
+      "level": "B1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "batch026-comparatives-toeic-p4b-1",
+        "batch026-comparatives-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 56,
+      "id": "batch026-contrast-connectors-toeic",
+      "title": "Liên từ tương phản và nhượng bộ",
+      "level": "B2",
+      "category": "OTHER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "batch026-contrast-connectors-toeic-p4b-1",
+        "batch026-contrast-connectors-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 57,
+      "id": "batch026-quantifiers-toeic",
+      "title": "Lượng từ trong báo cáo tồn kho và ngân sách",
+      "level": "B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "batch026-quantifiers-toeic-p4b-1",
+        "batch026-quantifiers-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 58,
+      "id": "batch026-reported-speech-toeic",
+      "title": "Reported speech trong email và thông báo",
+      "level": "B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 4,
+      "newIds": [
+        "batch026-reported-speech-toeic-p4b-1",
+        "batch026-reported-speech-toeic-p4b-2"
+      ]
+    },
+    {
+      "index": 59,
+      "id": "toeic-part5-noun-suffixes",
+      "title": "Hậu tố danh từ thông dụng trong TOEIC",
+      "level": "A2",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-part5-noun-suffixes-p4b-1",
+        "toeic-part5-noun-suffixes-p4b-2"
+      ]
+    },
+    {
+      "index": 60,
+      "id": "toeic-part5-adjective-suffixes",
+      "title": "Hậu tố tính từ thông dụng trong TOEIC",
+      "level": "A2",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-part5-adjective-suffixes-p4b-1",
+        "toeic-part5-adjective-suffixes-p4b-2"
+      ]
+    },
+    {
+      "index": 61,
+      "id": "toeic-part5-adverb-placement",
+      "title": "Vị trí trạng từ (-ly) trong câu TOEIC",
+      "level": "B1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-part5-adverb-placement-p4b-1",
+        "toeic-part5-adverb-placement-p4b-2"
+      ]
+    },
+    {
+      "index": 62,
+      "id": "toeic-part5-correlative-conjunctions",
+      "title": "Liên từ tương quan (Both...and / Either...or / Neither...nor)",
+      "level": "B1",
+      "category": "OTHER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-part5-correlative-conjunctions-p4b-1",
+        "toeic-part5-correlative-conjunctions-p4b-2"
+      ]
+    },
+    {
+      "index": 63,
+      "id": "toeic-part5-preposition-vs-conjunction",
+      "title": "Phân biệt Giới từ và Liên từ (Despite vs Although / During vs While)",
+      "level": "B1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-part5-preposition-vs-conjunction-p4b-1",
+        "toeic-part5-preposition-vs-conjunction-p4b-2"
+      ]
+    },
+    {
+      "index": 64,
+      "id": "toeic-part5-participle-adjectives",
+      "title": "Tính từ phân từ V-ing và V-ed",
+      "level": "B1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-part5-participle-adjectives-p4b-1",
+        "toeic-part5-participle-adjectives-p4b-2"
+      ]
+    },
+    {
+      "index": 65,
+      "id": "toeic-part5-causative-verbs",
+      "title": "Cấu trúc cầu khiến (Have / Get / Make / Let)",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-part5-causative-verbs-p4b-1",
+        "toeic-part5-causative-verbs-p4b-2"
+      ]
+    },
+    {
+      "index": 66,
+      "id": "toeic-part5-subjunctive-mood",
+      "title": "Thức giả định với động từ đề xuất/yêu cầu",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-part5-subjunctive-mood-p4b-1",
+        "toeic-part5-subjunctive-mood-p4b-2"
+      ]
+    },
+    {
+      "index": 67,
+      "id": "toeic-part5-inversion-conditionals",
+      "title": "Đảo ngữ câu điều kiện (Should / Were / Had)",
+      "level": "C1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-part5-inversion-conditionals-p4b-1",
+        "toeic-part5-inversion-conditionals-p4b-2"
+      ]
+    },
+    {
+      "index": 68,
+      "id": "toeic-part5-relative-pronouns",
+      "title": "Đại từ quan hệ và Trạng từ quan hệ (who, whom, whose, which, where)",
+      "level": "B1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-part5-relative-pronouns-p4b-1",
+        "toeic-part5-relative-pronouns-p4b-2"
+      ]
+    },
+    {
+      "index": 69,
+      "id": "toeic-part5-subject-verb-agreement-complex",
+      "title": "Hòa hợp chủ ngữ – động từ với cụm giới từ và định lượng",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-part5-subject-verb-agreement-complex-p4b-1",
+        "toeic-part5-subject-verb-agreement-complex-p4b-2"
+      ]
+    },
+    {
+      "index": 70,
+      "id": "toeic-part5-time-tense-markers",
+      "title": "Dấu hiệu nhận biết thì qua trạng từ thời gian",
+      "level": "A2",
+      "category": "TENSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-part5-time-tense-markers-p4b-1",
+        "toeic-part5-time-tense-markers-p4b-2"
+      ]
+    },
+    {
+      "index": 71,
+      "id": "toeic-subjunctive-mood",
+      "title": "Thức giả định (Subjunctive): suggest / recommend / insist + that + S + V0",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-subjunctive-mood-p4b-1",
+        "toeic-subjunctive-mood-p4b-2"
+      ]
+    },
+    {
+      "index": 72,
+      "id": "toeic-negative-inversion",
+      "title": "Đảo ngữ phủ định & điều kiện (Negative & Conditional Inversion)",
+      "level": "C1",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-negative-inversion-p4b-1",
+        "toeic-negative-inversion-p4b-2"
+      ]
+    },
+    {
+      "index": 73,
+      "id": "toeic-causative-verbs",
+      "title": "Thể sai khiến (Causative): have / get / make / let",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-causative-verbs-p4b-1",
+        "toeic-causative-verbs-p4b-2"
+      ]
+    },
+    {
+      "index": 74,
+      "id": "toeic-reduced-relative-clauses",
+      "title": "Rút gọn mệnh đề quan hệ (Reduced Relative Clauses)",
+      "level": "B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-reduced-relative-clauses-p4b-1",
+        "toeic-reduced-relative-clauses-p4b-2"
+      ]
+    },
+    {
+      "index": 75,
+      "id": "toeic-correlative-conjunctions",
+      "title": "Liên từ tương quan (Correlative Conjunctions): both/either/neither/not only",
+      "level": "B1",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-correlative-conjunctions-p4b-1",
+        "toeic-correlative-conjunctions-p4b-2"
+      ]
+    },
+    {
+      "index": 76,
+      "id": "toeic-quantity-expressions",
+      "title": "Từ chỉ số lượng: a number of vs. the number of / most vs. almost",
+      "level": "B2",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-quantity-expressions-p4b-1",
+        "toeic-quantity-expressions-p4b-2"
+      ]
+    },
+    {
+      "index": 77,
+      "id": "toeic-time-prepositions-by-until",
+      "title": "Giới từ thời gian dễ nhầm: by vs. until / during vs. while vs. for",
+      "level": "B1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-time-prepositions-by-until-p4b-1",
+        "toeic-time-prepositions-by-until-p4b-2"
+      ]
+    },
+    {
+      "index": 78,
+      "id": "toeic-cause-concession-prep-conj",
+      "title": "Nguyên nhân & Nhượng bộ: because vs. because of / although vs. despite",
+      "level": "B1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-cause-concession-prep-conj-p4b-1",
+        "toeic-cause-concession-prep-conj-p4b-2"
+      ]
+    },
+    {
+      "index": 79,
+      "id": "toeic-another-other-others",
+      "title": "Phân biệt another / other / the other / others",
+      "level": "B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-another-other-others-p4b-1",
+        "toeic-another-other-others-p4b-2"
+      ]
+    },
+    {
+      "index": 80,
+      "id": "toeic-used-to-forms",
+      "title": "Phân biệt used to V0 / be used to V-ing / be used to V0",
+      "level": "B1",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-used-to-forms-p4b-1",
+        "toeic-used-to-forms-p4b-2"
+      ]
+    },
+    {
+      "index": 81,
+      "id": "toeic-so-such-too-enough",
+      "title": "Cấu trúc mức độ: so...that / such...that / too...to / enough",
+      "level": "B1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-so-such-too-enough-p4b-1",
+        "toeic-so-such-too-enough-p4b-2"
+      ]
+    },
+    {
+      "index": 82,
+      "id": "toeic-future-perfect-continuous",
+      "title": "Thì Tương lai hoàn thành & Tương lai tiếp diễn (Future Perfect & Continuous)",
+      "level": "B2",
+      "category": "TENSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-future-perfect-continuous-p4b-1",
+        "toeic-future-perfect-continuous-p4b-2"
+      ]
+    },
+    {
+      "index": 83,
+      "id": "toeic-participial-clauses",
+      "title": "Mệnh đề phân từ đầu câu (Participial Clauses): V-ing / V3-ed",
+      "level": "C1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-participial-clauses-p4b-1",
+        "toeic-participial-clauses-p4b-2"
+      ]
+    },
+    {
+      "index": 84,
+      "id": "toeic-cleft-emphasis",
+      "title": "Câu chẻ nhấn mạnh (Cleft Sentences): It is ... that / What ... is",
+      "level": "B2",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-cleft-emphasis-p4b-1",
+        "toeic-cleft-emphasis-p4b-2"
+      ]
+    },
+    {
+      "index": 85,
+      "id": "toeic-adjective-preposition-collocations",
+      "title": "Tính từ + Giới từ cố định trong TOEIC (Adjective + Preposition)",
+      "level": "B2",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-adjective-preposition-collocations-p4b-1",
+        "toeic-adjective-preposition-collocations-p4b-2"
+      ]
+    },
+    {
+      "index": 86,
+      "id": "toeic-verb-preposition-collocations",
+      "title": "Động từ + Giới từ cố định trong TOEIC (Verb + Preposition)",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-verb-preposition-collocations-p4b-1",
+        "toeic-verb-preposition-collocations-p4b-2"
+      ]
+    },
+    {
+      "index": 87,
+      "id": "toeic-noun-clauses-that-whether",
+      "title": "Mệnh đề danh ngữ (Noun Clauses): that / whether / what / how",
+      "level": "B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-noun-clauses-that-whether-p4b-1",
+        "toeic-noun-clauses-that-whether-p4b-2"
+      ]
+    },
+    {
+      "index": 88,
+      "id": "toeic-compound-prepositions-phrases",
+      "title": "Cụm giới từ học thuật thường gặp (Compound Prepositions)",
+      "level": "B2",
+      "category": "OTHER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-compound-prepositions-phrases-p4b-1",
+        "toeic-compound-prepositions-phrases-p4b-2"
+      ]
+    },
+    {
+      "index": 89,
+      "id": "toeic-comparison-modifiers",
+      "title": "Từ nhấn mạnh So sánh hơn & So sánh nhất (Comparison Modifiers)",
+      "level": "B2",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-comparison-modifiers-p4b-1",
+        "toeic-comparison-modifiers-p4b-2"
+      ]
+    },
+    {
+      "index": 90,
+      "id": "toeic-demonstrative-pronouns-comparison",
+      "title": "Đại từ thay thế trong So sánh: that vs. those",
+      "level": "C1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-demonstrative-pronouns-comparison-p4b-1",
+        "toeic-demonstrative-pronouns-comparison-p4b-2"
+      ]
+    },
+    {
+      "index": 91,
+      "id": "toeic-intransitive-active-verbs",
+      "title": "Nội động từ không bao giờ chia Bị động (Intransitive Verbs)",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-intransitive-active-verbs-p4b-1",
+        "toeic-intransitive-active-verbs-p4b-2"
+      ]
+    },
+    {
+      "index": 92,
+      "id": "toeic-conjunctive-adverbs-punctuation",
+      "title": "Trạng từ liên kết & Dấu câu: however / therefore / otherwise / meanwhile",
+      "level": "B1",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-conjunctive-adverbs-punctuation-p4b-1",
+        "toeic-conjunctive-adverbs-punctuation-p4b-2"
+      ]
+    },
+    {
+      "index": 93,
+      "id": "toeic-make-keep-find-object-adj",
+      "title": "Động từ + Tân ngữ + Tính từ (make / keep / find / leave + O + Adj)",
+      "level": "B1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-make-keep-find-object-adj-p4b-1",
+        "toeic-make-keep-find-object-adj-p4b-2"
+      ]
+    },
+    {
+      "index": 94,
+      "id": "toeic-collective-and-uncountable-nouns",
+      "title": "Danh từ không đếm được kinh điển trong TOEIC (Uncountable Nouns)",
+      "level": "B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-collective-and-uncountable-nouns-p4b-1",
+        "toeic-collective-and-uncountable-nouns-p4b-2"
+      ]
+    },
+    {
+      "index": 95,
+      "id": "toeic-preposition-vs-conjunction-time",
+      "title": "Mệnh đề rút gọn sau Liên từ thời gian (When / While / Before / After / Once + V-ing/V3)",
+      "level": "B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-preposition-vs-conjunction-time-p4b-1",
+        "toeic-preposition-vs-conjunction-time-p4b-2"
+      ]
+    },
+    {
+      "index": 96,
+      "id": "toeic-gerund-vs-infinitive-pairs",
+      "title": "Động từ đi kèm V-ing vs. to V (remember / stop / regret / try)",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-gerund-vs-infinitive-pairs-p4b-1",
+        "toeic-gerund-vs-infinitive-pairs-p4b-2"
+      ]
+    },
+    {
+      "index": 97,
+      "id": "toeic-parallel-structure",
+      "title": "Cấu trúc song song (Parallel Structure): A, B, and C",
+      "level": "B1",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-parallel-structure-p4b-1",
+        "toeic-parallel-structure-p4b-2"
+      ]
+    },
+    {
+      "index": 98,
+      "id": "toeic-passive-modal-perfect",
+      "title": "Động từ khuyết thiếu hoàn thành (Modal + have + V3): should have / must have",
+      "level": "C1",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-passive-modal-perfect-p4b-1",
+        "toeic-passive-modal-perfect-p4b-2"
+      ]
+    },
+    {
+      "index": 99,
+      "id": "toeic-compound-adjectives-hyphen",
+      "title": "Tính từ ghép có gạch nối (Compound Adjectives): 3-year / well-known / cost-effective",
+      "level": "B1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-compound-adjectives-hyphen-p4b-1",
+        "toeic-compound-adjectives-hyphen-p4b-2"
+      ]
+    },
+    {
+      "index": 100,
+      "id": "toeic-such-as-including-like",
+      "title": "Liệt kê ví dụ: such as / including / for example",
+      "level": "B1",
+      "category": "OTHER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-such-as-including-like-p4b-1",
+        "toeic-such-as-including-like-p4b-2"
+      ]
+    },
+    {
+      "index": 101,
+      "id": "toeic-even-still-yet-already",
+      "title": "Trạng từ thời gian & mức độ: already / yet / still / anymore",
+      "level": "B1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-even-still-yet-already-p4b-1",
+        "toeic-even-still-yet-already-p4b-2"
+      ]
+    },
+    {
+      "index": 102,
+      "id": "toeic-verb-collocations-business",
+      "title": "Cụm Động-Danh từ kinh điển trong TOEIC (Collocations)",
+      "level": "B2",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-verb-collocations-business-p4b-1",
+        "toeic-verb-collocations-business-p4b-2"
+      ]
+    },
+    {
+      "index": 103,
+      "id": "toeic-who-whom-whose-which",
+      "title": "Phân biệt nhanh Đại từ quan hệ: who / whom / whose / which / where",
+      "level": "B1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-who-whom-whose-which-p4b-1",
+        "toeic-who-whom-whose-which-p4b-2"
+      ]
+    },
+    {
+      "index": 104,
+      "id": "toeic-passive-reporting-verbs",
+      "title": "Bị động với động từ tường thuật (It is expected/believed/reported that...)",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-passive-reporting-verbs-p4b-1",
+        "toeic-passive-reporting-verbs-p4b-2"
+      ]
+    },
+    {
+      "index": 105,
+      "id": "toeic-despite-although-whereas",
+      "title": "Liên từ tương phản: whereas / while vs. although / even though",
+      "level": "B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-despite-although-whereas-p4b-1",
+        "toeic-despite-although-whereas-p4b-2"
+      ]
+    },
+    {
+      "index": 106,
+      "id": "toeic-inversion-negative-adverbs",
+      "title": "Đảo ngữ với trạng từ phủ định (Seldom, Rarely, Not only, Never)",
+      "level": "C1",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-inversion-negative-adverbs-p4b-1",
+        "toeic-inversion-negative-adverbs-p4b-2"
+      ]
+    },
+    {
+      "index": 107,
+      "id": "toeic-subjunctive-demand-suggest",
+      "title": "Thức giả định (Subjunctive) với Suggest, Recommend, Insist, Essential",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-subjunctive-demand-suggest-p4b-1",
+        "toeic-subjunctive-demand-suggest-p4b-2"
+      ]
+    },
+    {
+      "index": 108,
+      "id": "toeic-participle-clauses-dangling",
+      "title": "Mệnh đề phân từ (V-ing / V3-ed đầu câu) & Lỗi đồng chủ ngữ",
+      "level": "C1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-participle-clauses-dangling-p4b-1",
+        "toeic-participle-clauses-dangling-p4b-2"
+      ]
+    },
+    {
+      "index": 109,
+      "id": "toeic-comparative-parallel-the-more",
+      "title": "So sánh kép (The more... the more...) & Nhấn mạnh so sánh",
+      "level": "B2",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-comparative-parallel-the-more-p4b-1",
+        "toeic-comparative-parallel-the-more-p4b-2"
+      ]
+    },
+    {
+      "index": 110,
+      "id": "toeic-compound-prepositions-owing-to",
+      "title": "Giới từ ghép (Owing to, Prior to, Pursuant to, Regardless of)",
+      "level": "B2",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-compound-prepositions-owing-to-p4b-1",
+        "toeic-compound-prepositions-owing-to-p4b-2"
+      ]
+    },
+    {
+      "index": 111,
+      "id": "toeic-causative-have-get-make-let",
+      "title": "Thể sai khiến (Have / Get / Make / Let)",
+      "level": "B1",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-causative-have-get-make-let-p4b-1",
+        "toeic-causative-have-get-make-let-p4b-2"
+      ]
+    },
+    {
+      "index": 112,
+      "id": "toeic-pronouns-reflexive-indefinite",
+      "title": "Đại từ phản thân (-self/-selves) & Đại từ bất định (another, other, the other)",
+      "level": "B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-pronouns-reflexive-indefinite-p4b-1",
+        "toeic-pronouns-reflexive-indefinite-p4b-2"
+      ]
+    },
+    {
+      "index": 113,
+      "id": "toeic-cleft-sentences-emphasis",
+      "title": "Câu chẻ nhấn mạnh (It is/was ... that/who ...)",
+      "level": "B2",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-cleft-sentences-emphasis-p4b-1",
+        "toeic-cleft-sentences-emphasis-p4b-2"
+      ]
+    },
+    {
+      "index": 114,
+      "id": "toeic-correlative-conjunctions-agreement",
+      "title": "Liên từ tương quan & Sự hòa hợp chủ-vị (Either/or, Neither/nor, Not only/but also)",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-correlative-conjunctions-agreement-p4b-1",
+        "toeic-correlative-conjunctions-agreement-p4b-2"
+      ]
+    },
+    {
+      "index": 115,
+      "id": "toeic-make-used-to-vs-be-used-to",
+      "title": "Phân biệt Used to V0 vs Be/Get used to V-ing",
+      "level": "B1",
+      "category": "TENSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-make-used-to-vs-be-used-to-p4b-1",
+        "toeic-make-used-to-vs-be-used-to-p4b-2"
+      ]
+    },
+    {
+      "index": 116,
+      "id": "toeic-conditional-inversions-types-123",
+      "title": "Đảo ngữ câu điều kiện Loại 1, 2, 3 (Should / Were / Had)",
+      "level": "C1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-conditional-inversions-types-123-p4b-1",
+        "toeic-conditional-inversions-types-123-p4b-2"
+      ]
+    },
+    {
+      "index": 117,
+      "id": "toeic-parallel-structure-precision",
+      "title": "Cấu trúc song song (Parallelism) với And, Or, But, Than",
+      "level": "B2",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-parallel-structure-precision-p4b-1",
+        "toeic-parallel-structure-precision-p4b-2"
+      ]
+    },
+    {
+      "index": 118,
+      "id": "toeic-purpose-result-clauses",
+      "title": "Mệnh đề chỉ mục đích & kết quả (So that, In order to, So...that, Such...that)",
+      "level": "B1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-purpose-result-clauses-p4b-1",
+        "toeic-purpose-result-clauses-p4b-2"
+      ]
+    },
+    {
+      "index": 119,
+      "id": "toeic-advanced-prepositions-space-time",
+      "title": "Giới từ nâng cao trong TOEIC (Throughout, Amidst, Alongside, Beyond)",
+      "level": "B2",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-advanced-prepositions-space-time-p4b-1",
+        "toeic-advanced-prepositions-space-time-p4b-2"
+      ]
+    },
+    {
+      "index": 120,
+      "id": "toeic-compound-nouns-adjectives",
+      "title": "Danh từ ghép & Tính từ ghép (Compound Nouns & Adjectives)",
+      "level": "B2",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-compound-nouns-adjectives-p4b-1",
+        "toeic-compound-nouns-adjectives-p4b-2"
+      ]
+    },
+    {
+      "index": 121,
+      "id": "toeic-linking-verbs-and-preparatory-it",
+      "title": "Động từ nối (Linking Verbs) & Chủ ngữ giả 'It'",
+      "level": "B1",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-linking-verbs-and-preparatory-it-p4b-1",
+        "toeic-linking-verbs-and-preparatory-it-p4b-2"
+      ]
+    },
+    {
+      "index": 122,
+      "id": "toeic-non-defining-relative-prep-whom-which",
+      "title": "Mệnh đề quan hệ sau giới từ (in which, for whom, by which) & dấu phẩy",
+      "level": "C1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-non-defining-relative-prep-whom-which-p4b-1",
+        "toeic-non-defining-relative-prep-whom-which-p4b-2"
+      ]
+    },
+    {
+      "index": 123,
+      "id": "toeic-sv-agreement-fractions-number-of",
+      "title": "Hòa hợp chủ-vị: A number of vs The number of, Phần trăm & Phân số",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-sv-agreement-fractions-number-of-p4b-1",
+        "toeic-sv-agreement-fractions-number-of-p4b-2"
+      ]
+    },
+    {
+      "index": 124,
+      "id": "toeic-emphatic-do-and-so-neither-agreement",
+      "title": "Nhấn mạnh với Do/Does/Did & Cấu trúc đồng tình So/Neither",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-emphatic-do-and-so-neither-agreement-p4b-1",
+        "toeic-emphatic-do-and-so-neither-agreement-p4b-2"
+      ]
+    },
+    {
+      "index": 125,
+      "id": "toeic-confusing-word-pairs-mastery",
+      "title": "Phân biệt các cặp từ dễ nhầm nhất trong TOEIC (Beside/Besides, Late/Lately, Economic/Economical)",
+      "level": "B2",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-confusing-word-pairs-mastery-p4b-1",
+        "toeic-confusing-word-pairs-mastery-p4b-2"
+      ]
+    },
+    {
+      "index": 126,
+      "id": "toeic-past-modals-deduction-regret",
+      "title": "Động từ khuyết thiếu quá khứ (Must have / Should have / Could have V3)",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-past-modals-deduction-regret-p4b-1",
+        "toeic-past-modals-deduction-regret-p4b-2"
+      ]
+    },
+    {
+      "index": 127,
+      "id": "toeic-concession-no-matter-however",
+      "title": "Mệnh đề nhượng bộ nâng cao (No matter what/how, However + Adj/Adv)",
+      "level": "C1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-concession-no-matter-however-p4b-1",
+        "toeic-concession-no-matter-however-p4b-2"
+      ]
+    },
+    {
+      "index": 128,
+      "id": "toeic-gerund-vs-infinitive-meaning",
+      "title": "Động từ đổi nghĩa khi đi với V-ing vs To-V (Remember, Forget, Regret, Stop, Try)",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-gerund-vs-infinitive-meaning-p4b-1",
+        "toeic-gerund-vs-infinitive-meaning-p4b-2"
+      ]
+    },
+    {
+      "index": 129,
+      "id": "toeic-wish-would-rather-it-is-time",
+      "title": "Cấu trúc giả định với Wish, Would rather & It's high time",
+      "level": "B2",
+      "category": "TENSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-wish-would-rather-it-is-time-p4b-1",
+        "toeic-wish-would-rather-it-is-time-p4b-2"
+      ]
+    },
+    {
+      "index": 130,
+      "id": "toeic-essential-phrasal-verbs-business",
+      "title": "Cụm động từ TOEIC cốt lõi (Call off, Put off, Carry out, Turn down, Look into)",
+      "level": "B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-essential-phrasal-verbs-business-p4b-1",
+        "toeic-essential-phrasal-verbs-business-p4b-2"
+      ]
+    },
+    {
+      "index": 131,
+      "id": "toeic-adverbs-position-and-degree",
+      "title": "Vị trí Trạng từ & Trạng từ mức độ (Virtually, Barely, Merely, Precisely)",
+      "level": "B2",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-adverbs-position-and-degree-p4b-1",
+        "toeic-adverbs-position-and-degree-p4b-2"
+      ]
+    },
+    {
+      "index": 132,
+      "id": "toeic-too-and-enough-structures",
+      "title": "Cấu trúc Too & Enough (Adj + enough vs Enough + Noun)",
+      "level": "A2",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-too-and-enough-structures-p4b-1",
+        "toeic-too-and-enough-structures-p4b-2"
+      ]
+    },
+    {
+      "index": 133,
+      "id": "toeic-equal-comparison-and-multiples",
+      "title": "So sánh bằng & Bội số (As...as, Twice as...as, The same as)",
+      "level": "B1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-equal-comparison-and-multiples-p4b-1",
+        "toeic-equal-comparison-and-multiples-p4b-2"
+      ]
+    },
+    {
+      "index": 134,
+      "id": "toeic-with-absolute-phrase",
+      "title": "Cấu trúc mở rộng với 'With + O + V-ing / V3-ed / Adj'",
+      "level": "C1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-with-absolute-phrase-p4b-1",
+        "toeic-with-absolute-phrase-p4b-2"
+      ]
+    },
+    {
+      "index": 135,
+      "id": "toeic-mixed-conditionals-real-unreal",
+      "title": "Câu điều kiện hỗn hợp (Quá khứ ảnh hưởng Hiện tại)",
+      "level": "C1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-mixed-conditionals-real-unreal-p4b-1",
+        "toeic-mixed-conditionals-real-unreal-p4b-2"
+      ]
+    },
+    {
+      "index": 136,
+      "id": "toeic-uncountable-business-nouns",
+      "title": "Danh từ không đếm được dễ bẫy trong TOEIC (Equipment, Information, Furniture, Luggage, Advice)",
+      "level": "B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-uncountable-business-nouns-p4b-1",
+        "toeic-uncountable-business-nouns-p4b-2"
+      ]
+    },
+    {
+      "index": 137,
+      "id": "toeic-quantifiers-few-little-most-almost",
+      "title": "Phân biệt Few/A few, Little/A little & Most vs Almost",
+      "level": "B2",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-quantifiers-few-little-most-almost-p4b-1",
+        "toeic-quantifiers-few-little-most-almost-p4b-2"
+      ]
+    },
+    {
+      "index": 138,
+      "id": "toeic-active-vs-passive-participles-feelings",
+      "title": "Tính từ phân từ -ing (bản chất) vs -ed (cảm nhận) trong TOEIC",
+      "level": "B1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-active-vs-passive-participles-feelings-p4b-1",
+        "toeic-active-vs-passive-participles-feelings-p4b-2"
+      ]
+    },
+    {
+      "index": 139,
+      "id": "toeic-perfect-participle-having-v3",
+      "title": "Phân từ hoàn thành (Having + V3 / Having been + V3)",
+      "level": "C1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-perfect-participle-having-v3-p4b-1",
+        "toeic-perfect-participle-having-v3-p4b-2"
+      ]
+    },
+    {
+      "index": 140,
+      "id": "toeic-modal-verbs-advice-necessity",
+      "title": "Động từ khuyết thiếu chỉ nghĩa vụ & lời khuyên (Must, Have to, Needn't, Ought to)",
+      "level": "A2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-modal-verbs-advice-necessity-p4b-1",
+        "toeic-modal-verbs-advice-necessity-p4b-2"
+      ]
+    },
+    {
+      "index": 141,
+      "id": "toeic-indirect-questions-embedded",
+      "title": "Câu hỏi gián tiếp & Mệnh đề nhúng (Could you tell me where / Do you know when...)",
+      "level": "B1",
+      "category": "SENTENCE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-indirect-questions-embedded-p4b-1",
+        "toeic-indirect-questions-embedded-p4b-2"
+      ]
+    },
+    {
+      "index": 142,
+      "id": "toeic-prepositions-of-time-by-until-within",
+      "title": "Phân biệt chuẩn xác By, Until, Within, During & For",
+      "level": "B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-prepositions-of-time-by-until-within-p4b-1",
+        "toeic-prepositions-of-time-by-until-within-p4b-2"
+      ]
+    },
+    {
+      "index": 143,
+      "id": "toeic-noun-modifiers-vs-adjectives",
+      "title": "Danh từ bổ nghĩa cho Danh từ (Noun Adjuncts) trong văn bản công sở",
+      "level": "B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-noun-modifiers-vs-adjectives-p4b-1",
+        "toeic-noun-modifiers-vs-adjectives-p4b-2"
+      ]
+    },
+    {
+      "index": 144,
+      "id": "toeic-collective-and-paired-nouns",
+      "title": "Danh từ tập hợp & Danh từ luôn ở dạng số nhiều (Staff, Committee, Proceeds, Goods)",
+      "level": "B2",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-collective-and-paired-nouns-p4b-1",
+        "toeic-collective-and-paired-nouns-p4b-2"
+      ]
+    },
+    {
+      "index": 145,
+      "id": "toeic-word-form-suffixes-550",
+      "title": "Đuôi từ loại (Word Form) ăn điểm Part 5",
+      "level": "B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-word-form-suffixes-550-p4b-1",
+        "toeic-word-form-suffixes-550-p4b-2"
+      ]
+    },
+    {
+      "index": 146,
+      "id": "toeic-prep-time-by-until-within",
+      "title": "Bẫy giới từ thời gian: By, Until, Within, During, For",
+      "level": "B1",
+      "category": "OTHER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-prep-time-by-until-within-p4b-1",
+        "toeic-prep-time-by-until-within-p4b-2"
+      ]
+    },
+    {
+      "index": 147,
+      "id": "toeic-conjunction-vs-preposition-550",
+      "title": "Liên từ vs Giới từ (Although vs Despite / Because vs Because of)",
+      "level": "B1",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-conjunction-vs-preposition-550-p4b-1",
+        "toeic-conjunction-vs-preposition-550-p4b-2"
+      ]
+    },
+    {
+      "index": 148,
+      "id": "toeic-sv-agreement-traps",
+      "title": "Hòa hợp Chủ ngữ - Động từ (Bẫy cụm giới từ xen giữa)",
+      "level": "B1",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-sv-agreement-traps-p4b-1",
+        "toeic-sv-agreement-traps-p4b-2"
+      ]
+    },
+    {
+      "index": 149,
+      "id": "toeic-pronouns-reflexive-possessive",
+      "title": "Đại từ nhân xưng, Sở hữu & Phản thân",
+      "level": "B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-pronouns-reflexive-possessive-p4b-1",
+        "toeic-pronouns-reflexive-possessive-p4b-2"
+      ]
+    },
+    {
+      "index": 150,
+      "id": "toeic-tenses-present-perfect-vs-past",
+      "title": "Thì Hiện tại hoàn thành vs Quá khứ đơn",
+      "level": "B1",
+      "category": "TENSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-tenses-present-perfect-vs-past-p4b-1",
+        "toeic-tenses-present-perfect-vs-past-p4b-2"
+      ]
+    },
+    {
+      "index": 151,
+      "id": "toeic-passive-voice-in-business",
+      "title": "Câu Bị động thực chiến (Active vs Passive)",
+      "level": "B1",
+      "category": "VERB",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-passive-voice-in-business-p4b-1",
+        "toeic-passive-voice-in-business-p4b-2"
+      ]
+    },
+    {
+      "index": 152,
+      "id": "toeic-comparatives-and-modifiers",
+      "title": "So sánh hơn/nhất & Từ nhấn mạnh (Much, Far, Even)",
+      "level": "B1",
+      "category": "MODIFIER",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-comparatives-and-modifiers-p4b-1",
+        "toeic-comparatives-and-modifiers-p4b-2"
+      ]
+    },
+    {
+      "index": 153,
+      "id": "toeic-conditionals-type1-and-unless",
+      "title": "Câu điều kiện thực tế (If, Unless, Provided that, Should)",
+      "level": "B2",
+      "category": "CLAUSE",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-conditionals-type1-and-unless-p4b-1",
+        "toeic-conditionals-type1-and-unless-p4b-2"
+      ]
+    },
+    {
+      "index": 154,
+      "id": "toeic-quantifiers-another-other",
+      "title": "Phân biệt Another, Other, The other, Others",
+      "level": "B1",
+      "category": "WORD",
+      "existingQuestions": 5,
+      "newQuestionsAdded": 2,
+      "totalQuestionsAfter": 7,
+      "preservedExercises": 0,
+      "newIds": [
+        "toeic-quantifiers-another-other-p4b-1",
+        "toeic-quantifiers-another-other-p4b-2"
+      ]
+    }
+  ]
+}

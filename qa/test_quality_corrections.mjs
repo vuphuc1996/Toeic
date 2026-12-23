@@ -202,7 +202,7 @@ async function main() {
       }, q0Ans.id);
       assert.equal(afterSecondClick.seen, 1, 'Locked Grammar option logged duplicate review entry on 2nd click!');
 
-      // Click Đánh dấu đã học with 1/5 answered -> saves grammarPartial, NOT grammar[id]
+      // Click Đánh dấu đã học with 1/7 answered -> saves grammarPartial, NOT grammar[id]
       await pg.click('[data-act=gdone]');
       await pg.waitForTimeout(100);
       const partialCheck = await pg.evaluate(async (id) => {
@@ -217,9 +217,9 @@ async function main() {
           bankGramCount: Object.values(bank.items).filter(x => x.kind === 'grammar' && x.sourceId === id).length
         };
       }, q0Ans.id);
-      assert.equal(partialCheck.inGrammarDone, false, 'Incomplete 1/5 lesson was falsely marked complete!');
-      assert.equal(partialCheck.hasGrammarScore, false, 'Incomplete 1/5 lesson falsely wrote grammarScore!');
-      assert.deepEqual({ answered: partialCheck.partial?.answered, total: partialCheck.partial?.total }, { answered: 1, total: 5 });
+      assert.equal(partialCheck.inGrammarDone, false, 'Incomplete 1/7 lesson was falsely marked complete!');
+      assert.equal(partialCheck.hasGrammarScore, false, 'Incomplete 1/7 lesson falsely wrote grammarScore!');
+      assert.deepEqual({ answered: partialCheck.partial?.answered, total: partialCheck.partial?.total }, { answered: 1, total: 7 });
       assert.equal(partialCheck.bankGramCount, 1, 'Unanswered questions entered questionReviewBank!');
 
       // Click Làm lại bài tập -> re-enables options and unlocks new attempt
