@@ -1,10 +1,11 @@
-# GRAM-002 BATCH ROADMAP (Remaining `503` Questions — Phase 2.5 Finalized Scope)
+# GRAM-002 BATCH ROADMAP (Remaining `503` Questions — Phase 2.6 Batch 1 Scope Locked)
 
-- **Updated:** `2026-12-21` (Phase 2.5 — Owner Sign-off & Batch 1 Finalization)
+- **Updated:** `2026-12-23` (Phase 2.6 — Owner Approval Record & Batch 1 Scope Lock)
 - **Branch:** `main` (`candidate` kept as backup-only; no active development)
 - **Runtime Baseline SHA:** `0c05433d053c1095fddd08bc3f7b01e68091a640` (Phase 2.3 QA Run `50792884344` SUCCESS, Deployment `8725589103` SUCCESS)
+- **Documentation HEAD Prior to Phase 2.6:** `edc20729b936468e40b5c4339def646eb60b03a3` (Phase 2.5 QA Run `50796131678` SUCCESS, Deployment `8726006373` SUCCESS)
 - **Historical Baseline Reference:** Initial roadmap snapshot was computed at `91e324d` on `candidate`; counts below were re-verified directly at `main` `0c05433d053c1095fddd08bc3f7b01e68091a640` in Phase 2.4.
-- **Scope:** **PLANNING & SIGN-OFF ONLY.** Zero questions among the remaining `503` have been edited yet.
+- **Scope:** **SCOPE LOCKED — `IMPLEMENTATION_NOT_STARTED`.** Zero questions among the remaining `503` have been edited yet.
 - **Verified Live Baseline (`data/grammar/lessons.json` + `grammar-overrides.js` at `0c05433d...`):**
   - **Total lessons / questions:** **`154` lessons / `667` questions**
   - **Total remaining generic fallback questions:** **`503`** across **`135` lessons** (`0` English-only remaining after pilot; `0` empty stems; `0` duplicate stems)
@@ -23,7 +24,7 @@
 | Batch | Size | Priority | Status | Primary Tier & Mix | Categories / Focus | CEFR Mix | Key Dependency | Risk |
 | :--- | ---: | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Pre-Batch (Pilot Polish)** | `20` *(pilot)* | **P1** | **Phase 2.3 DEPLOYED · 19 APPROVED / 1 DEFERRED** | 4 wording fixes (`#1, #7, #15, #18`) + `prompt` stem fix in `test_grammar_shuffle_explanations.mjs` + JSON backfill (`#2, #3`) | Pilot `#1–#3, #5–#20` approved `2026-12-21`; `#4` deferred for stem cleanup | `A1–C1` | Completed (`0c05433d`, Run `50792884344`) | Low |
-| **Batch 1** | **50** | **P1** | **`READY_FOR_OWNER_FINAL_APPROVAL`** | Tier 1 (`hasRT`, core Part 5 high-frequency; `q-advt-1 → q-ca2-2`, `q-quant-3 → q-quant-4`) | `WORD` (12), `VERB` (14), `MODIFIER` (10), `CLAUSE` (8), `SENTENCE` (4), `TENSE` (2) | **`B1–B2`** (`B1: 24`, `B2: 26`) | Owner approval of final 50-item list (`GRAM002_BATCH1_FINALIZATION.md`) | Low |
+| **Batch 1** | **50** | **P1** | **`OWNER_APPROVED_FOR_IMPLEMENTATION`** *(`NOT_STARTED`)* | Tier 1 (`hasRT`, locked `2026-12-23`; 6 replacements applied vs Phase 2.4) | `WORD` (12), `VERB` (14), `MODIFIER` (10), `CLAUSE` (8), `SENTENCE` (4), `TENSE` (2) | **`B1–B2`** (`B1: 24`, `B2: 26`) | Locked `50`-ID scope (`GRAM002_BATCH1_FINALIZATION.md`); awaiting implementation turn | Low |
 | **Batch 2** | **55** | **P1** | `PLANNED` | Tier 1 (`hasRT`, remaining high-value) | `VERB` (14), `CLAUSE` (14), `MODIFIER` (12), `SENTENCE` (8), `WORD` (5), `OTHER` (2) | `B1–B2` | Batch 1 sign-off | Low |
 | **Batch 3** | **59** | **P1** | `PLANNED` | Tier 1 (`hasRT`, remainder) | `CLAUSE` (12), `VERB` (12), `SENTENCE` (11), `MODIFIER` (10), `WORD` (6), `OTHER` (6), `TENSE` (2) | `B1–C1` | Batch 2 sign-off | Low–Med (`C1` nuances) |
 | **Batch 4** | **45** | **P2** | `PLANNED` | Tier 2A (`noRT_ge60`, solid base needing tip/rule + distractors) | `WORD` (12), `VERB` (10), `CLAUSE` (11), `MODIFIER` (5), `SENTENCE` (4), `TENSE` (3) | `A2–B2` | Editorial rule-consistency check vs lesson theory | Low–Med |
@@ -47,9 +48,13 @@ Any question needing stem cleanup or source data edits goes into a **separate ba
 2. **`parts-of-speech-ex-2`** (Tier 2B): `"We need a _____ solution. Chọn dạng đúng của ‘rely’. "` — identical trailing Vietnamese instruction + trailing space pattern.
 3. **`q-mka-1`** (`toeic-make-keep-find-object-adj`, Tier 1 `MODIFIER / B1`): `"Automated templates make report writing much _____."` (`efficient`) — `much` should not modify positive-degree gradable adjective `efficient` (needs `more efficient` in source data).
 
-> **Valid-alternative exclusions from Batch 1 (kept in later Tier 1 review queue, not edited):**
-> - `q-advt-1` (`Has the finance director approved the Q3 budget _____?` — `already` can be valid in surprise questions).
-> - `q-quant-3` (`_____ every seat in the auditorium was occupied.` — `Most every` occurs in some informal AmE).
+> **Valid-alternative / variety / edge-case exclusions from Batch 1 (deferred review queue, not edited, history preserved):**
+> - `q-advt-1` (`Has the finance director approved the Q3 budget _____?` — `already` can be valid in surprise questions) → replaced by `q-ca2-2`.
+> - `q-quant-3` (`_____ every seat in the auditorium was occupied.` — `Most every` occurs in some informal AmE) → replaced by `q-quant-4`.
+> - `q-subj-1` (`The director recommended that the marketing team _____ a new survey.` — BrE indicative `conducts` / collective `team` nuance) → replaced by `q-vp-1`.
+> - `q-subj-2` (`It is imperative that all safety equipment _____ inspected weekly.` — BrE indicative `is` acceptable) → replaced by `q-int-3`.
+> - `q-subj-5` (`It is mandatory that the form _____ signed by a supervisor.` — BrE indicative `is` attested in official UK guidance) → replaced by `q-prv-4`.
+> - `q-caus-1` (`The manager had the assistant _____ the meeting minutes.` — `have + person + V-ing` `sending` grammatically possible without single-event lock) → replaced by `q-prv-2`.
 
 ---
 

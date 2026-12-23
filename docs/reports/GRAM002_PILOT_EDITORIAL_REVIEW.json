@@ -457,5 +457,18 @@
       "parts-of-speech-ex-1"
     ],
     "note": "Historical AI review status preserved in items[].aiReviewStatus (from commitReviewed 91e324de...)."
+  },
+  "documentationHeadBeforePhase26": "edc20729b936468e40b5c4339def646eb60b03a3",
+  "phase25QaRunId": 50796131678,
+  "phase25DeploymentId": 8726006373,
+  "batch1ScopeLock": {
+    "phase": "2.6",
+    "ownerApprovedDate": "2026-12-23",
+    "batch1Status": "OWNER_APPROVED_FOR_IMPLEMENTATION",
+    "implementationStatus": "NOT_STARTED",
+    "runtimeModified": false,
+    "lockedQuestionCount": 50,
+    "scopeDoc": "docs/reports/GRAM002_BATCH1_FINALIZATION.md",
+    "note": "Pilot #4 (parts-of-speech-ex-1) remains EXCLUDED_FROM_PILOT_SIGN_OFF_PENDING_STEM_REMEDIATION. Batch 1 scope is locked and not yet implemented."
   }
 }

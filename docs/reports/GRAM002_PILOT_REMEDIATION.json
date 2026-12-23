@@ -1202,5 +1202,46 @@
       }
     ],
     "note": "Owner approved 19/20 pilot items on 2026-12-21 based on Google AI and ChatGPT review. This approval does NOT authorize modifying data/grammar/lessons.json."
+  },
+  "documentationHeadBeforePhase26": "edc20729b936468e40b5c4339def646eb60b03a3",
+  "phase25QaRunId": 50796131678,
+  "phase25DeploymentId": 8726006373,
+  "batch1ScopeLock": {
+    "phase": "2.6",
+    "ownerApprovedDate": "2026-12-23",
+    "batch1Status": "OWNER_APPROVED_FOR_IMPLEMENTATION",
+    "implementationStatus": "NOT_STARTED",
+    "runtimeModified": false,
+    "runtimeBaselineSha": "0c05433d053c1095fddd08bc3f7b01e68091a640",
+    "lockedQuestionCount": 50,
+    "uniqueLessonCount": 23,
+    "lessonSpread": {
+      "threePerLesson": 6,
+      "twoPerLesson": 15,
+      "onePerLesson": 2
+    },
+    "categoryDistribution": {
+      "WORD": 12,
+      "VERB": 14,
+      "MODIFIER": 10,
+      "CLAUSE": 8,
+      "SENTENCE": 4,
+      "TENSE": 2
+    },
+    "cefrDistribution": {
+      "B1": 24,
+      "B2": 26
+    },
+    "projectedFallbackAfterBatch1": 453,
+    "replacements": [
+      "q-advt-1 -> q-ca2-2",
+      "q-quant-3 -> q-quant-4",
+      "q-subj-1 -> q-vp-1",
+      "q-subj-2 -> q-int-3",
+      "q-subj-5 -> q-prv-4",
+      "q-caus-1 -> q-prv-2"
+    ],
+    "scopeDoc": "docs/reports/GRAM002_BATCH1_FINALIZATION.md",
+    "note": "Owner approval locks the 50-item Batch 1 scope only. Zero Batch 1 questions have been implemented or deployed yet."
   }
 }

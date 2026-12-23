@@ -1,9 +1,10 @@
 # DECISION LOG — Product & Architecture Decisions
 
-- **Updated:** `2026-12-21` (Phase 2.5 — Owner Sign-off & Batch 1 Finalization)
+- **Updated:** `2026-12-23` (Phase 2.6 — Owner Approval Record & Batch 1 Scope Lock)
 - **Repository:** `vuphuc1996/Toeic` | **Branch:** `main`
 - **Current Runtime Baseline SHA:** `0c05433d053c1095fddd08bc3f7b01e68091a640`
-- **Latest Verified CI/CD:** QA Run **`50792884344`** (`push`, `main`) — **SUCCESS** | Deployment **`8725589103`** (`github-pages`, `main`) — **SUCCESS** | Live `build-sha.txt`: `0c05433d053c1095fddd08bc3f7b01e68091a640`
+- **Documentation HEAD Prior to Phase 2.6:** `edc20729b936468e40b5c4339def646eb60b03a3` (Phase 2.5 QA Run **`50796131678`** — **SUCCESS** | Deployment **`8726006373`** — **SUCCESS**)
+- **Latest Runtime CI/CD:** QA Run **`50792884344`** (`push`, `main`) — **SUCCESS** | Deployment **`8725589103`** (`github-pages`, `main`) — **SUCCESS**
 - **Historical Context (preserved):** Earlier Phase 2.1 baseline was tracked on `candidate` (`91e324de9a4cb4a6122cffd483e224d402aad201`, Run #4 `50731864828`, Pages #1145 `50731863684`). Branch `candidate` is now backup-only; no further edits are made on `candidate`.
 
 ---
@@ -59,3 +60,23 @@
   - Stage C positive test (`Run 50772294294`) and Stage D cutover (`Run 50776414045`, commit `e15df32d...`) confirmed QA-gated deploy on `main`.
   - Phase 2.3 push (`Run 50792884344`, commit `0c05433d053c1095fddd08bc3f7b01e68091a640`) deployed automatically to Deployment **`8725589103`** with live `build-sha.txt` matching `0c05433d053c1095fddd08bc3f7b01e68091a640` and no dynamic `pages build and deployment` run.
   - GitHub Environment `github-pages` branch policy permits **only** branch `main` (`custom_branch_policies: true`, `protected_branches: false`).
+
+## DEC-011 (`GRAM-002` Batch 1): Owner Approval & 50-Question Scope Lock
+- **Status:** **`OWNER_APPROVED_FOR_IMPLEMENTATION`** (`IMPLEMENTATION_NOT_STARTED`; runtime unchanged at `0c05433d053c1095fddd08bc3f7b01e68091a640`)
+- **Owner Approval Date:** `2026-12-23` (following Phase 2.5.1 and Phase 2.5.2 read-only quality gates)
+- **Scope Summary:**
+  - `50` unique Tier 1 (`hasRT`) generic fallback items across **`23` lessons** (`6 × 3 = 18`, `15 × 2 = 30`, `2 × 1 = 2`; max `3`/lesson).
+  - **Categories:** `WORD 12`, `VERB 14`, `MODIFIER 10`, `CLAUSE 8`, `SENTENCE 4`, `TENSE 2`.
+  - **CEFR:** `B1 24`, `B2 26`.
+  - **Fallback impact (projected):** `503 → 453` (`0` Batch 1 items implemented yet).
+- **Substitutions Recorded (cumulative through Phase 2.5.2):**
+  - `q-advt-1 → q-ca2-2` (`already` valid in surprise questions)
+  - `q-quant-3 → q-quant-4` (`Most every` occurs in some informal AmE)
+  - `q-subj-1 → q-vp-1` (BrE indicative `conducts` / collective `team` nuance)
+  - `q-subj-2 → q-int-3` (BrE indicative `is` after `It is imperative that`)
+  - `q-subj-5 → q-prv-4` (BrE indicative `is` in UK policy writing after `It is mandatory that`)
+  - `q-caus-1 → q-prv-2` (`have + person + V-ing` `sending` grammatically possible without single-event lock)
+- **Retained with mandatory authoring guidance:** `q-gvi-2` (`regret to inform` vs `regret informing`), `q-quant-4` (`much of the budget` as singular whole/mass in context — do not claim `budget` is always uncountable), `q-rrc-2` (reduced passive relative clause rule; drop preposition-based shortcut tip), plus notes on `q-int-4`, `q-cc-2`, `q-corr-1`, `q-mka-2`, `q-caus-2`.
+- **Deferred / excluded from Batch 1:** `q-advt-1`, `q-quant-3`, `q-subj-1`, `q-subj-2`, `q-subj-5`, `q-caus-1` (deferred editorial review queue), and protected-data stem backlog `parts-of-speech-ex-1` (pilot `#4`), `parts-of-speech-ex-2`, `q-mka-1`.
+- **Authoritative scope document:** `docs/reports/GRAM002_BATCH1_FINALIZATION.md`.
+- **Guardrail:** This approval authorizes **future** Batch 1 implementation only in `assets/js/modules/grammar-overrides.js` + `qa/test_grammar_shuffle_explanations.mjs` — **NOT** `data/grammar/lessons.json` — and **NO** Batch 1 edits have been made in Phase 2.6.
