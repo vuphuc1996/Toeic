@@ -8,15 +8,20 @@
   "candidateBranch": "120259d96773bca267c0f9e918e4c398a45f14ba",
   "candidateStatus": "UNCHANGED",
   "phase6aCommit": "d580cadd542b8153a2a036e98a0ddce3edb48475",
+  "phase6a1Commit": "c8f7cd10cdfd6d034efa12481c97e741c7640579",
   "status": {
     "PHASE_6A_COMMIT": "COMMITTED",
     "PHASE_6A_PUSH": "PUSHED",
     "PHASE_6A_CI_RUN_51489621267": "FAILED_AT_QA_TEST_P1B_LINE_130",
     "PHASE_6A_DEPLOY": "SKIPPED",
-    "PHASE_6A1_FIX_COMMIT": "NOT_COMMITTED",
-    "PHASE_6A1_FIX_PUSH": "NOT_PUSHED",
-    "RELEASE_STATUS": "PENDING_CI_AND_DEPLOY",
-    "REASON": "Phase 6A was committed/pushed at d580cadd542b8153a2a036e98a0ddce3edb48475 and failed CI Run 51489621267 at qa/test_p1b.mjs:130. Phase 6A.1 fix is verified locally; container has no .git, gh CLI, or GitHub token to commit/push and observe the new CI/deploy run."
+    "FIX_COMMIT": "COMMITTED",
+    "FIX_COMMIT_SHA": "c8f7cd10cdfd6d034efa12481c97e741c7640579",
+    "FIX_PUSH": "PUSHED",
+    "CI_RUN_51491974197": "SUCCESS",
+    "QA_JOB_159129781461": "SUCCESS",
+    "DEPLOY_JOB_159131673675": "SUCCESS",
+    "RELEASE_STATUS": "COMPLETE_AND_DEPLOYED",
+    "REASON": "Phase 6A (d580cadd542b8153a2a036e98a0ddce3edb48475) failed CI Run 51489621267 at qa/test_p1b.mjs:130. Phase 6A.1 fix (c8f7cd10cdfd6d034efa12481c97e741c7640579) passed GitHub Actions Run 51491974197 (QA job 159129781461 SUCCESS, Deploy job 159131673675 SUCCESS) and live Pages build-sha.txt matches c8f7cd10cdfd6d034efa12481c97e741c7640579. Phase 6A.2 restored 19 auto-generated QA artifacts to parent commit d580cadd542b8153a2a036e98a0ddce3edb48475 and finalized reports."
   },
   "scope": {
     "targetFile": "data/practice/part5-sentence-completion.json",
@@ -3083,9 +3088,15 @@
   },
   "phase6a1Stabilization": {
     "date": "2026-12-23",
+    "fixCommitSha": "c8f7cd10cdfd6d034efa12481c97e741c7640579",
     "failedRunId": "51489621267",
     "failedAt": "qa/test_p1b.mjs:130",
     "error": "Expected 6/7 badge in lesson list, got '' (while grammarScore was {correct: 6, total: 7})",
+    "resolvedByRunId": "51491974197",
+    "qaJobId": "159129781461",
+    "deployJobId": "159131673675",
+    "pagesDeploymentId": "8809730188",
+    "pagesUrl": "https://vuphuc1996.github.io/Toeic/",
     "rootCause": "In qa/test_p1b.mjs (lines 121 and 168), after clicking [data-act=gdone], screens.js:445 calls grammarDone() synchronously and then awaits persistProgress() (async IndexedDB) before redraw() re-renders #gres. Generic waitForSelector('.badge-ok, .badge-warn') resolved immediately against pre-existing feedback badges inside #gram-quiz before #gres updated.",
     "fixFiles": [
       "qa/test_p1b.mjs"
@@ -3099,7 +3110,41 @@
       "listeningSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
       "swCacheVersion": "toeic-workspace-shell-v2.96.18-r19"
     },
-    "recommendedCommitMessage": "test(qa): stabilize grammar progress badge assertion"
+    "commitMessage": "test(qa): add resilient wait and diagnostics for grammar quiz test"
+  },
+  "phase6a2Closeout": {
+    "date": "2026-12-23",
+    "restoredFromCommit": "d580cadd542b8153a2a036e98a0ddce3edb48475",
+    "restoredArtifactsCount": 19,
+    "restoredArtifacts": [
+      "qa/REPORT_LATEST.md",
+      "qa/screenshots/1024x768-dashboard.png",
+      "qa/screenshots/1180x820-dashboard.png",
+      "qa/screenshots/1366x768-buddy-report.png",
+      "qa/screenshots/1366x768-dashboard.png",
+      "qa/screenshots/1366x768-eval.png",
+      "qa/screenshots/1366x768-onboarding.png",
+      "qa/screenshots/1440x900-dashboard.png",
+      "qa/screenshots/1920x1080-dashboard.png",
+      "qa/screenshots/320x740-eval.png",
+      "qa/screenshots/375x812-eval.png",
+      "qa/screenshots/390x844-dictionary-open.png",
+      "qa/screenshots/390x844-dictionary.png",
+      "qa/screenshots/430x932-dashboard.png",
+      "qa/screenshots/600x900-dashboard.png",
+      "qa/screenshots/768x1024-dashboard.png",
+      "qa/screenshots/768x1024-eval.png",
+      "qa/screenshots/820x1180-dashboard.png",
+      "qa/screenshots/844x390-dashboard.png"
+    ],
+    "preservedFixFiles": [
+      "qa/test_p1b.mjs"
+    ],
+    "postCleanupChecks": {
+      "npmRunBuild": "PASS",
+      "npmRunLint": "PASS (25 runtime, 20 qa, 5 core JSON, 0 warnings, 0 errors)"
+    },
+    "recommendedCommitMessage": "chore(qa): finalize phase 6a release reports and clean artifacts"
   },
   "phase6aChangedFiles": [
     "data/practice/part5-sentence-completion.json",
@@ -3124,5 +3169,28 @@
     "docs/reports/PHASE_6A_PART5_DEVELOPMENT_REPORT.md",
     "docs/reports/PHASE_6A_PART5_DEVELOPMENT_REPORT.json"
   ],
-  "recommendedCommitMessage": "test(qa): stabilize grammar progress badge assertion"
+  "phase6a2ChangedFiles": [
+    "qa/REPORT_LATEST.md",
+    "qa/screenshots/1024x768-dashboard.png",
+    "qa/screenshots/1180x820-dashboard.png",
+    "qa/screenshots/1366x768-buddy-report.png",
+    "qa/screenshots/1366x768-dashboard.png",
+    "qa/screenshots/1366x768-eval.png",
+    "qa/screenshots/1366x768-onboarding.png",
+    "qa/screenshots/1440x900-dashboard.png",
+    "qa/screenshots/1920x1080-dashboard.png",
+    "qa/screenshots/320x740-eval.png",
+    "qa/screenshots/375x812-eval.png",
+    "qa/screenshots/390x844-dictionary-open.png",
+    "qa/screenshots/390x844-dictionary.png",
+    "qa/screenshots/430x932-dashboard.png",
+    "qa/screenshots/600x900-dashboard.png",
+    "qa/screenshots/768x1024-dashboard.png",
+    "qa/screenshots/768x1024-eval.png",
+    "qa/screenshots/820x1180-dashboard.png",
+    "qa/screenshots/844x390-dashboard.png",
+    "docs/reports/PHASE_6A_PART5_DEVELOPMENT_REPORT.md",
+    "docs/reports/PHASE_6A_PART5_DEVELOPMENT_REPORT.json"
+  ],
+  "recommendedCommitMessage": "chore(qa): finalize phase 6a release reports and clean artifacts"
 }
