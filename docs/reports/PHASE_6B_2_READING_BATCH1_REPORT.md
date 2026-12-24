@@ -2,12 +2,16 @@
 
 - **Ngày thực hiện:** `2026-12-23`
 - **Repository:** `vuphuc1996/Toeic`
-- **Branch làm việc:** `main` (Baseline HEAD xác minh trên GitHub: `84985fdca72bb961a2ac4787c4f0ed184bd48d50`)
+- **Branch làm việc:** `main` (Baseline trước Batch 1: `84985fdca72bb961a2ac4787c4f0ed184bd48d50` · Batch 1 remote HEAD đã xác minh: `1b87c09ab23885eae2bff686f48a03383c9a3204`)
 - **Backup branch `candidate`:** `120259d96773bca267c0f9e918e4c398a45f14ba` — **KHÔNG THAY ĐỔI**
-- **Trạng thái Git cục bộ / Remote:**
-  - `COMMIT: NOT_COMMITTED`
-  - `PUSH: NOT_PUSHED`
-  - *Lý do:* Môi trường container không có thư mục `.git`, không có `gh` CLI và không có GitHub token để commit/push lên remote.
+- **Trạng thái Git & Phát hành đã xác minh trên GitHub (Phase 6B.2.1 Closeout):**
+  - `COMMIT: COMMITTED`
+  - `COMMIT_SHA: 1b87c09ab23885eae2bff686f48a03383c9a3204`
+  - `PUSH: PUSHED`
+  - `CI_RUN_51529928963: SUCCESS`
+  - `QA_JOB_159253582849: SUCCESS`
+  - `DEPLOY_JOB_159255609445: SUCCESS`
+  - `RELEASE_STATUS: COMPLETE_AND_DEPLOYED` (GitHub Pages đã xác nhận triển khai đúng SHA `1b87c09ab23885eae2bff686f48a03383c9a3204`)
 
 ---
 
@@ -22,12 +26,20 @@
 | Passages được enrich mới ở Batch 1 | 0 | **15** (5 Part 6 + 10 Part 7) | Đúng giới hạn |
 | Câu hỏi được enrich mới ở Batch 1 | 0 | **75 / 75** (25 Part 6 + 50 Part 7) | Đúng giới hạn `<= 75` |
 | Số `singleAnswerReason` / bộ `optionExplanations` thêm mới | 0 / 0 | **75 / 75** (300 giải thích lựa chọn) | Đầy đủ |
-| Passages `approved`/`verified` còn lại chưa enrich | 79 | **64** (`approved`, không còn `verified` thiếu) | Chính xác |
+| Passages `approved`/`verified` còn lại chưa enrich | 79 | **64** (`63 approved` + `1 verified`: `lr-part7-550-05`) | Chính xác |
 | Passages ngoài pilot & ngoài Batch 1 (Part 6/7 + archived Part 5) | 137 | **137** giữ nguyên 100% | Bảo toàn |
 | `data/readings/reading-library.json` SHA-1 | `1671168907277e6f4f908e0d6d006fccdd91007e` | `2e105ee830b0f0d131e0b1f26b008b815087294c` | Khớp `data/manifest.json` |
 | `data/readings` SHA-256 | `44d73854d94b9fdcbb706ab76efc81cdbe6c37f1dc3e94fd5bd669a7d5ad0945` | `f73aa6c3be649541d5d2e45a0f5270bdd34b6bd767ae33be62cfa808f6030e27` | Đã đồng bộ |
 | `data/` SHA-256 (89 tệp) | `96f592147d9da098486521c8effd1e6fc2ebcc5ef54a436773965eb8e1c91745` | `9facb4a66245d0aaf06608539bf3fb403ba4b1982b447f2905b9ec1cd84c2708` | Đã đồng bộ |
 | 9 thư mục dữ liệu/âm thanh bảo vệ khác | Khớp baseline | **9 / 9** giữ nguyên 100% SHA-256 | Bảo toàn |
+
+### Phân rã tồn đọng `approved` / `verified` chưa enrich (64 passages)
+
+| Trạng thái (`editorialStatus`) | Part 6 | Part 7 | Tổng | Ghi chú |
+| :--- | :---: | :---: | :---: | :--- |
+| `approved` pending | 10 | 53 | **63** | Chưa có `singleAnswerReason` & `optionExplanations` |
+| `verified` pending | 0 | 1 | **1** | Duy nhất `lr-part7-550-05` (giữ nguyên `verified`, chưa enrich trong 6B.2.1) |
+| **Tổng pending** | **10** | **54** | **64** | Loại trừ đúng 25 passages đã enrich (10 pilot 6B.1 + 15 Batch 1 6B.2) |
 
 ---
 
@@ -69,12 +81,12 @@
 - **Danh sách tệp thay đổi:**
   - `data/readings/reading-library.json`: thêm `singleAnswerReason` và `optionExplanations` cho 15 passages (75 câu hỏi) Batch 1.
   - `data/manifest.json`: cập nhật SHA-1 của `data/readings/reading-library.json`.
-  - `qa/test_phase6b2_reading_batch1.mjs`: bộ kiểm thử mới cho Phase 6B.2.
+  - `qa/test_phase6b2_reading_batch1.mjs`: bộ kiểm thử Phase 6B.2 (bổ sung assertion phân rã tồn đọng 63 `approved` + 1 `verified` `lr-part7-550-05` trong Phase 6B.2.1).
   - `qa/test_phase6b1_reading_pilot.mjs`: miễn trừ có kiểm soát 15 ID Batch 1 trong kiểm tra non-pilot.
   - `package.json`: bổ sung `node qa/test_phase6b2_reading_batch1.mjs` vào `scripts.qa`.
   - `qa/test_phase5_vocabulary.mjs`, `qa/test_phase6a_part5.mjs`, `qa/test_hardening_phase.mjs`, `qa/test_srs_classification.mjs`, `qa/test_flashcard_learning_flow.mjs`, `.github/workflows/qa.yml`: đồng bộ hash `data/readings` / `data/`.
-  - `docs/reports/PHASE_6B_2_READING_BATCH1_REPORT.md` & `.json`: báo cáo kết quả Batch 1.
-  - *Không sửa runtime JS/CSS/HTML và không phát hiện lỗi runtime mới.*
+  - `docs/reports/PHASE_6B_2_READING_BATCH1_REPORT.md` & `.json`: báo cáo kết quả Batch 1 và hiệu đính tồn kho Phase 6B.2.1.
+  - *Không sửa `data/readings/reading-library.json`, `data/manifest.json`, runtime JS/CSS/HTML trong đợt closeout 6B.2.1 và không phát hiện lỗi runtime mới.*
 - **Kết quả chạy kiểm thử:**
   - `npm run build` & `npm run lint` (`0 warnings, 0 errors`): **PASS**.
   - `node qa/test_phase6b2_reading_batch1.mjs`: **PASS** (Playwright E2E trên `#/reading` Part 6 `lr-part6-550-03` & Part 7 Triple Passage `lr-part7-triple-conference-refund`, `#/review` Review Bank, và `#/mocktest` renderer; `0` `pageerror`).

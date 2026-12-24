@@ -4,14 +4,20 @@
   "date": "2026-12-23",
   "repository": "vuphuc1996/Toeic",
   "branch": "main",
-  "verifiedRemoteMainHead": "84985fdca72bb961a2ac4787c4f0ed184bd48d50",
+  "baselineRemoteMainHeadBeforeBatch1": "84985fdca72bb961a2ac4787c4f0ed184bd48d50",
+  "verifiedRemoteMainHead": "1b87c09ab23885eae2bff686f48a03383c9a3204",
   "candidateBranch": "candidate",
   "candidateCommit": "120259d96773bca267c0f9e918e4c398a45f14ba",
   "candidateModified": false,
   "gitStatus": {
-    "COMMIT": "NOT_COMMITTED",
-    "PUSH": "NOT_PUSHED",
-    "reason": "Môi trường thực thi container không có thư mục .git cục bộ, không có gh CLI và không có GitHub token để đẩy lên remote."
+    "COMMIT": "COMMITTED",
+    "COMMIT_SHA": "1b87c09ab23885eae2bff686f48a03383c9a3204",
+    "PUSH": "PUSHED",
+    "CI_RUN_51529928963": "SUCCESS",
+    "QA_JOB_159253582849": "SUCCESS",
+    "DEPLOY_JOB_159255609445": "SUCCESS",
+    "RELEASE_STATUS": "COMPLETE_AND_DEPLOYED",
+    "githubPagesDeploymentSha": "1b87c09ab23885eae2bff686f48a03383c9a3204"
   },
   "baseline": {
     "readingLibraryPath": "data/readings/reading-library.json",
@@ -26,6 +32,24 @@
     "previouslyEnrichedIn6B1": 10,
     "eligibleBeforeBatch1": 79,
     "remainingApprovedVerifiedAfterBatch1": 64,
+    "remainingPendingBreakdown": {
+      "approvedPending": {
+        "part6": 10,
+        "part7": 53,
+        "total": 63
+      },
+      "verifiedPending": {
+        "part6": 0,
+        "part7": 1,
+        "total": 1,
+        "passageIds": ["lr-part7-550-05"]
+      },
+      "totalPending": {
+        "part6": 10,
+        "part7": 54,
+        "total": 64
+      }
+    },
     "hashes": {
       "readingLibrarySha1Before": "1671168907277e6f4f908e0d6d006fccdd91007e",
       "readingLibrarySha1After": "2e105ee830b0f0d131e0b1f26b008b815087294c",
@@ -80,7 +104,7 @@
   "modifiedFiles": [
     { "path": "data/readings/reading-library.json", "reason": "Bổ sung singleAnswerReason và optionExplanations cho đúng 15 passages / 75 câu hỏi Batch 1." },
     { "path": "data/manifest.json", "reason": "Cập nhật SHA-1 của data/readings/reading-library.json (16711689... -> 2e105ee8...)." },
-    { "path": "qa/test_phase6b2_reading_batch1.mjs", "reason": "Tạo bộ kiểm thử chất lượng dữ liệu, 1.800 hoán vị và Playwright E2E cho Phase 6B.2." },
+    { "path": "qa/test_phase6b2_reading_batch1.mjs", "reason": "Tạo bộ kiểm thử chất lượng dữ liệu, 1.800 hoán vị, Playwright E2E và assertion phân rã tồn đọng 63 approved + 1 verified (lr-part7-550-05)." },
     { "path": "qa/test_phase6b1_reading_pilot.mjs", "reason": "Mở rộng danh sách miễn trừ có kiểm soát cho 15 ID Batch 1 trong kiểm tra phạm vi chưa enrich." },
     { "path": "package.json", "reason": "Thêm node qa/test_phase6b2_reading_batch1.mjs vào script npm run qa." },
     { "path": "qa/test_phase5_vocabulary.mjs", "reason": "Cập nhật hash bảo vệ data/readings sau Batch 1." },
@@ -89,8 +113,8 @@
     { "path": "qa/test_srs_classification.mjs", "reason": "Cập nhật BASELINE_DATA_SHA256 sau Batch 1." },
     { "path": "qa/test_flashcard_learning_flow.mjs", "reason": "Cập nhật BASELINE_DATA_SHA256 sau Batch 1." },
     { "path": ".github/workflows/qa.yml", "reason": "Cập nhật DATA_SHA và SITE_DATA_SHA baseline cho CI." },
-    { "path": "docs/reports/PHASE_6B_2_READING_BATCH1_REPORT.md", "reason": "Báo cáo tổng kết Phase 6B.2." },
-    { "path": "docs/reports/PHASE_6B_2_READING_BATCH1_REPORT.json", "reason": "Báo cáo dữ liệu cấu trúc JSON cho Phase 6B.2." }
+    { "path": "docs/reports/PHASE_6B_2_READING_BATCH1_REPORT.md", "reason": "Báo cáo tổng kết Phase 6B.2 và hiệu đính tồn kho / trạng thái release Phase 6B.2.1." },
+    { "path": "docs/reports/PHASE_6B_2_READING_BATCH1_REPORT.json", "reason": "Báo cáo dữ liệu cấu trúc JSON cho Phase 6B.2 và hiệu đính Phase 6B.2.1." }
   ],
   "verification": {
     "build": "PASS",

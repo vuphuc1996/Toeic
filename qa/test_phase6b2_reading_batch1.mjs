@@ -177,7 +177,17 @@ function checkBatch1DataAndFormatting() {
   let batch1Questions = 0;
   let pilotCount = 0;
   let pilotQuestions = 0;
+  let enrichedTotal = 0;
   let remainingApprovedVerified = 0;
+  let remainingApproved = 0;
+  let remainingVerified = 0;
+  let remainingApprovedPart6 = 0;
+  let remainingApprovedPart7 = 0;
+  let remainingVerifiedPart6 = 0;
+  let remainingVerifiedPart7 = 0;
+  const remainingVerifiedIds = [];
+  const pendingIds = new Set();
+  const enrichedIds = new Set();
   let permChecks = 0;
   const seenReasons = new Set();
   const all24 = permutations4();
@@ -187,17 +197,54 @@ function checkBatch1DataAndFormatting() {
     const isBatch1 = BATCH1_6B2_IDS.has(r.id);
     assert(!(isPilot && isBatch1), `Passage cannot be in both 6B.1 and 6B.2: ${r.id}`);
 
+    const questions = r.questions || [];
+    const hasAllEnrichedFields = questions.length > 0 && questions.every(q =>
+      typeof q.singleAnswerReason === 'string' &&
+      q.singleAnswerReason.trim().length > 0 &&
+      Array.isArray(q.optionExplanations) &&
+      q.optionExplanations.length === 4
+    );
+
     if (isPilot) pilotCount++;
     if (isBatch1) {
       batch1Count++;
       assert(['approved', 'verified'].includes(r.editorialStatus), `Ineligible status on Batch 1 ${r.id}: ${r.editorialStatus}`);
       if (r.part === 'Part 6') batch1P6++;
       if (r.part === 'Part 7') batch1P7++;
-    } else if (!isPilot && ['approved', 'verified'].includes(r.editorialStatus)) {
-      remainingApprovedVerified++;
     }
 
-    for (const [qi, q] of (r.questions || []).entries()) {
+    if (isPilot || isBatch1) {
+      assert(hasAllEnrichedFields, `Expected enriched passage ${r.id} to have complete explanations`);
+      enrichedTotal++;
+      enrichedIds.add(r.id);
+    } else if (['approved', 'verified'].includes(r.editorialStatus)) {
+      assert(!hasAllEnrichedFields, `Pending passage ${r.id} must not be treated as enriched`);
+      remainingApprovedVerified++;
+      pendingIds.add(r.id);
+      if (r.editorialStatus === 'approved') {
+        remainingApproved++;
+        if (r.part === 'Part 6') remainingApprovedPart6++;
+        else if (r.part === 'Part 7') remainingApprovedPart7++;
+        else assert.fail(`Unexpected part for pending approved passage ${r.id}: ${r.part}`);
+      } else {
+        remainingVerified++;
+        remainingVerifiedIds.push(r.id);
+        if (r.part === 'Part 6') remainingVerifiedPart6++;
+        else if (r.part === 'Part 7') remainingVerifiedPart7++;
+        else assert.fail(`Unexpected part for pending verified passage ${r.id}: ${r.part}`);
+      }
+    }
+
+    if (r.id === 'lr-part7-550-05') {
+      assert.equal(r.editorialStatus, 'verified', 'lr-part7-550-05 must remain editorialStatus=verified');
+      assert.equal(r.part, 'Part 7', 'lr-part7-550-05 must remain Part 7');
+      for (const [qi, q] of questions.entries()) {
+        assert.equal(q.singleAnswerReason, undefined, `lr-part7-550-05#${qi} must not have singleAnswerReason`);
+        assert.equal(q.optionExplanations, undefined, `lr-part7-550-05#${qi} must not have optionExplanations`);
+      }
+    }
+
+    for (const [qi, q] of questions.entries()) {
       assert(Array.isArray(q.choices) && q.choices.length === 4, `Bad choices on ${r.id}#${qi}`);
       assert(Number.isInteger(q.answerIndex) && q.answerIndex >= 0 && q.answerIndex < 4, `Invalid answerIndex on ${r.id}#${qi}`);
       assert(String(q.explanation || '').trim().length > 0, `Missing legacy explanation on ${r.id}#${qi}`);
@@ -243,14 +290,26 @@ function checkBatch1DataAndFormatting() {
     }
   }
 
+  for (const id of enrichedIds) {
+    assert(!pendingIds.has(id), `Enriched passage ${id} must not be counted as pending`);
+  }
+
   assert.equal(pilotCount, EXPECTED_PILOT_PASSAGES);
   assert.equal(pilotQuestions, EXPECTED_PILOT_QUESTIONS);
   assert.equal(batch1Count, EXPECTED_BATCH1_PASSAGES);
   assert.equal(batch1P6, 5);
   assert.equal(batch1P7, 10);
   assert.equal(batch1Questions, EXPECTED_BATCH1_QUESTIONS);
+  assert.equal(enrichedTotal, EXPECTED_PILOT_PASSAGES + EXPECTED_BATCH1_PASSAGES);
   assert.equal(permChecks, EXPECTED_BATCH1_QUESTIONS * 24);
   assert.equal(remainingApprovedVerified, 64);
+  assert.equal(remainingApproved, 63);
+  assert.equal(remainingVerified, 1);
+  assert.equal(remainingApprovedPart6, 10);
+  assert.equal(remainingApprovedPart7, 53);
+  assert.equal(remainingVerifiedPart6, 0);
+  assert.equal(remainingVerifiedPart7, 1);
+  assert.deepEqual(remainingVerifiedIds, ['lr-part7-550-05']);
 
   return {
     totalPassages: readings.length,
@@ -261,8 +320,16 @@ function checkBatch1DataAndFormatting() {
     batch1P6,
     batch1P7,
     batch1Questions,
+    enrichedTotal,
     permChecks,
-    remainingApprovedVerified
+    remainingApprovedVerified,
+    remainingApproved,
+    remainingVerified,
+    remainingApprovedPart6,
+    remainingApprovedPart7,
+    remainingVerifiedPart6,
+    remainingVerifiedPart7,
+    remainingVerifiedIds
   };
 }
 
