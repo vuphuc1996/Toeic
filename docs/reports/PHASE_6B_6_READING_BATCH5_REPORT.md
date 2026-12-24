@@ -2,14 +2,22 @@
 
 - **Ngày thực hiện:** `2026-12-24`
 - **Repository:** `vuphuc1996/Toeic`
-- **Branch làm việc:** `main` (Baseline remote HEAD đã xác minh trước Batch 5: `d1935b1f89f0fb389ba603707f137df96d31d998`)
+- **Branch làm việc:** `main` (Baseline trước Batch 5: `d1935b1f89f0fb389ba603707f137df96d31d998` · Batch 5 Implementation HEAD đã xác minh trên GitHub: `07984b79b4c0286929f53000909cd240c9a3ae6c`)
 - **Backup branch `candidate`:** `120259d96773bca267c0f9e918e4c398a45f14ba` — **KHÔNG THAY ĐỔI**
-- **Trạng thái Git / CI / Deploy trong sandbox hiện tại (không có `.git`, `gh`, hay GitHub token):**
+- **Trạng thái Phát hành của Implementation Batch 5 (`feat(reading): add batch 5 reading materials and update QA test suite`, parent `d1935b1f89f0fb389ba603707f137df96d31d998`):**
+  - `COMMIT: COMMITTED` (`COMMIT_SHA: 07984b79b4c0286929f53000909cd240c9a3ae6c`)
+  - `PUSH: PUSHED`
+  - `CI_RUN: SUCCESS` (`CI_RUN_ID: 51565706496`)
+  - `QA_JOB_STATUS: SUCCESS` (`QA_JOB_ID: 159371695553`)
+  - `DEPLOY_JOB_STATUS: SUCCESS` (`DEPLOY_JOB_ID: 159382848373`)
+  - `DEPLOY_STATUS: DEPLOYED` (`DEPLOYED_SHA: 07984b79b4c0286929f53000909cd240c9a3ae6c`)
+  - `PAGES_DEPLOYMENT: SUCCESS`
+  - *Ghi chú lịch sử:* Trạng thái `NOT_COMMITTED` / `NOT_PUSHED` ban đầu trong bản báo cáo trước chỉ phản ánh môi trường sandbox offline tại thời điểm lập báo cáo, không phản ánh trạng thái GitHub sau khi implementation commit `07984b79b4c0286929f53000909cd240c9a3ae6c` được push, kiểm tra và deploy thành công.
+- **Trạng thái Documentation Closeout Phase 6B.6.1 (tách biệt với implementation commit Batch 5; sandbox hiện tại không có `.git`, `gh`, hay GitHub token):**
   - `COMMIT: NOT_COMMITTED`
   - `PUSH: NOT_PUSHED`
   - `CI_RUN: NOT_TRIGGERED`
   - `DEPLOY_STATUS: NOT_DEPLOYED`
-  - *Ghi chú:* Baseline remote trước Batch 5 đã xác minh trên GitHub: Phase 6B.5 implementation `7ff4772ec1767db880b9cbb17934bb3b773d7721`, Phase 6B.5.1 documentation closeout `d1935b1f89f0fb389ba603707f137df96d31d998` (Actions run `51562858167` SUCCESS, QA job `159362119485` SUCCESS, Deploy job `159364703635` SUCCESS, GitHub Pages SUCCESS).
 
 ---
 
